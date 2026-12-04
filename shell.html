@@ -3942,6 +3942,25 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   /* 이 권 .js 받기: 큰 띠가 아니라 작은 버튼으로 */
   #aiOverlay .ai-save-btns { justify-content: flex-start; }
   #aiOverlay #aiExpDl.ai-btn { flex: 0 0 auto; width: auto; height: var(--ai-h); padding: 0 12px; font-size: 12.5px; font-weight: 600; white-space: nowrap; line-height: 1; border-radius: var(--ai-r); }
+  /* ⋯ 안의 목록·내보내기(고급)는 작은 토글 하나로 접어 둠 */
+  #aiOverlay .ai-adv { margin: 0 0 4px; }
+  #aiOverlay .ai-adv > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 8px; border-radius: 6px; font-size: 11.5px; font-weight: 600; color: var(--text-faint); user-select: none; }
+  #aiOverlay .ai-adv > summary::-webkit-details-marker { display: none; }
+  #aiOverlay .ai-adv > summary::before { content: '▸'; font-size: 10px; transition: transform .15s; }
+  #aiOverlay .ai-adv[open] > summary::before { transform: rotate(90deg); }
+  #aiOverlay .ai-adv > summary small { font-weight: 400; opacity: .8; }
+  #aiOverlay .ai-adv > summary:hover { color: var(--accent-dark); }
+  #aiOverlay .ai-adv-body { display: flex; flex-direction: column; gap: 2px; padding-top: 4px; }
+  /* .js 받기 옆 버튼들 · 백업 · 상태 확인 */
+  #aiOverlay .ai-save-btns .ai-btn:not(#aiExpDl) { flex: 0 0 auto; min-width: 0; height: var(--ai-h); padding: 0 12px; font-size: 12.5px; font-weight: 600; white-space: nowrap; line-height: 1; border-radius: var(--ai-r); }
+  #aiOverlay .ai-save-btns .ai-btn small { font-weight: 500; opacity: .7; }
+  #aiOverlay .ai-bkpanel, #aiOverlay .ai-verify { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--border-soft); border-radius: 10px; background: color-mix(in srgb, var(--text-faint) 8%, transparent); font-size: 12.5px; line-height: 1.6; color: var(--text-sub); }
+  #aiOverlay .ai-bkpanel .ai-hint { margin: 0 0 6px; }
+  #aiOverlay .ai-vf-line { margin: 1px 0; }
+  #aiOverlay .ai-vf-line[data-tone="ok"] { color: var(--ok); }
+  #aiOverlay .ai-vf-line[data-tone="warn"] { color: var(--bad); }
+  #aiOverlay .ai-vf-gh { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border-soft); }
+  #aiOverlay .ai-vf-gh input { flex: 1 1 14em; min-width: 0; height: var(--ai-h); padding: 0 10px; border: 1px solid var(--border); border-radius: var(--ai-r); background: var(--card-bg); color: var(--text); font-size: 12.5px; }
 </style>
 </head>
 <body>
@@ -3974,10 +3993,13 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
         <!-- 원문 넣기 · 코딩 · 저장 (예전 1·2단계를 하나로 합침) -->
         <section class="ai-step" id="aiStep1">
           <header class="ai-step-h">
-            <div class="ai-step-t"><h3>원문 넣기 · 코딩 · 저장</h3><p>작품·권·행을 고르면 아래 목록에 놓여요. 원문을 붙여넣고 ‘자동 코딩 시작’을 누르세요. 이미 코딩된 행은 건너뛰어요.</p></div>
+            <div class="ai-step-t"><h3>원문 넣기 · 코딩 · 저장</h3><p id="aiStepHint"></p></div>
             <details class="ai-more" id="aiMore">
               <summary aria-label="더보기" title="더보기">⋯</summary>
               <div class="ai-more-panel">
+                <details class="ai-adv" id="aiAdv">
+                  <summary>고급 <small>— 목록 정리 · 내보내기</small></summary>
+                  <div class="ai-adv-body">
                 <div class="ai-more-grp"><b>목록</b>
                   <button type="button" class="ai-link" id="aiAutoFailed">실패한 행만 다시</button>
                   <button type="button" class="ai-link" id="aiQDone">저장된 행 치우기</button>
@@ -3988,6 +4010,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                   <button type="button" class="ai-link" id="aiExpCopy">변경분 코드 복사</button>
                   <button type="button" class="ai-link" id="aiExpJson">.json 받기 (wrap_data.py용)</button>
                 </div>
+                  </div>
+                </details>
                   <details class="ai-bulk ai-manual ai-view" id="aiView">
                     <summary>결과 보기 <small id="aiViewCnt"></small></summary>
                     <div class="ai-manual-body">
@@ -3998,28 +4022,9 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                       <div class="ai-qsend"><button type="button" class="ai-link" id="aiViewCopy">지금 보이는 내용 복사</button></div>
                     </div>
                   </details>
-                  <details class="ai-bulk ai-manual" id="aiBk">
-                    <summary>수정분 백업 <small id="aiBkCnt"></small></summary>
-                    <div class="ai-manual-body">
-                      <p class="ai-hint" id="aiBkInfo"></p>
-                      <div class="ai-qsend"><select id="aiBkGen" aria-label="복원할 백업 회차"></select><button type="button" class="ai-link" id="aiBkRestore">백업 복원</button><button type="button" class="ai-link ai-danger" id="aiBkDel">백업 삭제</button></div>
-                    </div>
-                  </details>
                   <details class="ai-bulk ai-manual ai-settings" id="aiSettings">
-                    <summary>설정 · 다른 방법 <small>— 새 작품 추가, Gemini 키·모델, Claude로 코딩하기</small></summary>
+                    <summary>설정 · 다른 방법 <small>— Gemini 키·모델, Claude로 코딩하기</small></summary>
                     <div class="ai-manual-body">
-                      <div class="ai-newwork" id="aiNewWork">
-                        <h4>새 작품 추가</h4>
-                        <p class="ai-hint">목록에 없는 책을 작품으로 등록해요. 등록하면 위 ‘작품’ 목록에 나타나고, 코딩한 행은 이 브라우저에 저장돼요. 파일(.js)로 받아 두면 나중에 서재에 연결할 수 있어요.</p>
-                        <div class="ai-grid2">
-                          <label class="ai-f"><span>작품 이름</span><input type="text" id="aiNwName" placeholder="예: 아이네이스" autocomplete="off"></label>
-                          <label class="ai-f"><span>글 종류</span><select id="aiNwKind"><option value="ltr">알파벳 · 띄어쓰기 있음 (왼→오)</option><option value="rtl">오른쪽→왼쪽 (히브리어 등)</option><option value="cjk">한자 · 띄어쓰기 없음</option></select></label>
-                          <label class="ai-f"><span>나누는 단위</span><input type="text" id="aiNwUnit" value="권" placeholder="권 · 장 · 회" autocomplete="off"></label>
-                          <label class="ai-f"><span>전체 개수</span><input type="number" id="aiNwMax" min="1" max="999" value="12"></label>
-                        </div>
-                        <div class="ai-qsend"><button type="button" class="ai-btn" id="aiNwAdd">작품 추가</button><span class="ai-hint" id="aiNwMsg" aria-live="polite"></span></div>
-                        <div class="ai-nw-list" id="aiNwList"></div>
-                      </div>
                       <div class="ai-seg" id="aiSeg" role="tablist" aria-label="코딩 방식">
                         <button type="button" role="tab" data-mode="gem" class="on">Gemini 자동</button>
                         <button type="button" role="tab" data-mode="claude">Claude에게 맡기기</button>
@@ -4080,14 +4085,46 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
           </header>
           <div class="ai-pickwrap">
         <div class="ai-pick">
-        <label class="ai-f ai-pk-work"><span>작품</span><select id="aiWork"></select></label>
+        <label class="ai-f ai-pk-work"><span>작품 <button type="button" class="ai-link" id="aiNwOpen">＋ 새 책</button></span><select id="aiWork"></select></label>
         <label class="ai-f ai-pk-book"><span id="aiBookLbl">권</span><input id="aiBook" type="text" inputmode="numeric" data-list="aiBookList" autocomplete="off" placeholder="번호"><datalist id="aiBookList"></datalist></label>
         <label class="ai-f ai-pk-line"><span id="aiLineLbl">행 (절)</span><input id="aiLine" type="text" inputmode="numeric" data-list="aiLineList" autocomplete="off" placeholder="번호"><datalist id="aiLineList"></datalist></label>
         <p class="ai-status ai-pickinfo" id="aiStatus" aria-live="polite"></p>
       </div>
           </div>
-          <div class="ai-qinfo" id="aiQInfo" hidden></div>
+          <style>
+.ai-overlay[data-how="plain"] #aiGoWrap{display:none}
+.ai-overlay:not([data-how="plain"]) #aiPlainWrap{display:none}
+#aiHow{margin:12px 0 6px}
+.ai-overlay[data-how="plain"] #aiDockBtns .ai-main-act:not(.ai-plain-act),.ai-overlay[data-how="plain"] #aiDockTxt{display:none}
+.ai-overlay:not([data-how="plain"]) #aiDockBtns .ai-plain-act{display:none}
+.ai-newwork[hidden]{display:none!important}
+.ai-overlay .ai-newwork{margin:12px 0;padding:14px;border:1px solid color-mix(in srgb,var(--text-faint) 35%,transparent);border-radius:12px}
+.ai-nw-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.ai-nw-head h4{margin:0}
+.ai-q .qs.plain{color:var(--text-main);background:color-mix(in srgb,var(--text-faint) 14%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--text-faint) 45%,transparent)}
+</style>
+<div class="ai-newwork" id="aiNewWork" hidden>
+  <div class="ai-nw-head"><h4>새 책 추가</h4><button type="button" class="ai-link" id="aiNwClose">닫기</button></div>
+  <div class="ai-grid2">
+    <label class="ai-f"><span>책 이름</span><input type="text" id="aiNwName" placeholder="예: 아이네이스" autocomplete="off"></label>
+    <label class="ai-f"><span>글 종류</span><select id="aiNwKind"><option value="ltr">알파벳 · 띄어쓰기 있음 (왼→오)</option><option value="rtl">오른쪽→왼쪽 (히브리어 등)</option><option value="cjk">한자 · 띄어쓰기 없음</option></select></label>
+  </div>
+  <details class="ai-sub"><summary>나누는 단위 · 개수 <small>— 기본 ‘권’ 12개, 나중에도 번호를 직접 넣을 수 있어요</small></summary>
+    <div class="ai-grid2">
+      <label class="ai-f"><span>나누는 단위</span><input type="text" id="aiNwUnit" value="권" placeholder="권 · 장 · 회" autocomplete="off"></label>
+      <label class="ai-f"><span>전체 개수</span><input type="number" id="aiNwMax" min="1" max="999" value="12"></label>
+    </div>
+  </details>
+  <div class="ai-qsend"><button type="button" class="ai-btn ai-primary" id="aiNwAdd">추가하고 바로 시작</button><span class="ai-hint" id="aiNwMsg" aria-live="polite"></span></div>
+  <div class="ai-nw-list" id="aiNwList"></div>
+</div>
+<div class="ai-seg" id="aiHow" role="tablist" aria-label="정보 넣는 방식">
+  <button type="button" role="tab" data-how="plain">원문만 먼저 넣기</button>
+  <button type="button" role="tab" data-how="ai">AI로 코딩</button>
+</div>
+<div class="ai-qinfo" id="aiQInfo" hidden></div>
           <div id="aiQ"></div>
+          <div class="ai-go" id="aiPlainWrap"><p class="ai-hint">목록에 넣은 원문을 단어로 나눠 그대로 저장해요. 이미 코딩된 행은 건드리지 않아요. 아래 ‘원문 저장’을 누르세요.</p><div class="ai-main-act ai-plain-act"><button type="button" class="ai-btn ai-primary" id="aiPlainGo">원문 저장</button></div></div>
           <div class="ai-go" id="aiGoWrap">
             <div class="ai-main-act"><button type="button" class="ai-btn ai-primary" id="aiAutoGo">자동 코딩 시작</button><button type="button" class="ai-btn" id="aiAutoDlNow" hidden>⬇ 지금까지 .js 받기</button></div>
             <div class="ai-prog" id="aiProg" hidden>
@@ -4102,6 +4139,19 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
           <div class="ai-save" id="aiSaveBar">
             <div class="ai-save-btns">
               <button type="button" class="ai-btn ai-primary" id="aiExpDl">⬇ 이 권 .js 받기</button>
+              <button type="button" class="ai-btn" id="aiBkToggle" aria-expanded="false" title="‘.js 받기’를 누른 때의 파일 복사본 (최근 2회, 넘으면 오래된 것부터 자동 삭제)">백업 파일 <small id="aiBkCnt"></small></button>
+              <button type="button" class="ai-btn" id="aiChkBtn" title="지금 내용이 진짜 저장됐는지 · 브라우저에 남아 있는지 · 프로젝트/GitHub 파일과 같은지 확인">↻ 상태 확인</button>
+              <button type="button" class="ai-btn" id="aiLoadBtn" title="이미 가지고 있는 data-lines….js를 불러와 이 권의 바탕으로 삼기">📂 파일 불러오기</button>
+              <input type="file" id="aiLoadFile" accept=".js,.json,text/javascript,application/json" hidden>
+            </div>
+            <div class="ai-bkpanel" id="aiBk" hidden>
+              <p class="ai-hint" id="aiBkInfo"></p>
+              <div class="ai-qsend"><select id="aiBkGen" aria-label="백업 회차"></select><button type="button" class="ai-link" id="aiBkDl">백업 .js 받기</button><button type="button" class="ai-link" id="aiBkRestore">브라우저로 복원</button><button type="button" class="ai-link ai-danger" id="aiBkDel">백업 삭제</button></div>
+            </div>
+            <div class="ai-verify" id="aiVerify" hidden>
+              <div id="aiVfLines"></div>
+              <div class="ai-vf-gh"><input id="aiGhRepo" type="text" placeholder="GitHub 저장소  예: 아이디/저장소@main:data" spellcheck="false" autocomplete="off" aria-label="GitHub 저장소"><button type="button" class="ai-link" id="aiGhBtn">GitHub 푸시 확인</button></div>
+              <div id="aiVfGh"></div>
             </div>
             <p class="ai-hint" id="aiSaveHint"></p>
           </div>
@@ -5552,7 +5602,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
     html =
       '<p class="word-greek">' + w.g + '</p>' +
       '<div class="pos-vocab-row">' +
-      '<p class="meta">기본형: ' + w.lemma + ' · ' + w.pos + '</p>' +
+      (w.lemma || w.pos ? '<p class="meta">기본형: ' + (w.lemma || '-') + ' · ' + (w.pos || '-') + '</p>' : '<p class="meta">아직 분석 전이에요 — 정보 추가에서 ‘AI로 코딩’을 하면 채워져요</p>') +
       '<div class="vocab-actions"><button class="vocab-save-btn" type="button"></button></div>' +
       '</div>' +
       (w.parse ? '<p class="meta">' + w.parse + '</p>' : '') +
@@ -9293,9 +9343,9 @@ function initSections(g) {
     host.appendChild(i); loadArt(s.img);
   });
 }
-/* 출처 토글: 작은 명화 감상 아이콘(누르고 있는 동안 그림만 보임) + 올리면 펼쳐지는 출처 */
+/* 출처 토글: 작은 명화 감상 아이콘(누르면 명화 감상 창이 열림) + 올리면 펼쳐지는 출처 */
 function capHTML(body) {
-  return '<button type="button" class="cap-peek" aria-label="명화 감상: 누르고 있는 동안 글자를 숨기고 그림만 보입니다" title="누르고 있는 동안 그림만 보기">'
+  return '<button type="button" class="cap-peek" aria-label="명화 감상: 눌러서 그림을 크게 봅니다" title="눌러서 명화 감상">'
     + '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1.5" y="2.5" width="15" height="13" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 13l3.8-4.2 2.7 2.8 2-2.1 2.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="12.2" cy="6.4" r="1.1" fill="currentColor"/></svg></button>'
     + '<div class="cap-body">' + (body || '') + '</div>';
 }
@@ -9359,7 +9409,7 @@ function artFadeIn(g, v) {
 }
 (function () {   // 캡션: 터치에서는 눌러서 펼치고, 다른 곳을 누르면 접는다 (마우스는 올리면 펼침)
   const c = document.getElementById('bgCap'); if (!c) return;
-  c.addEventListener('click', e => { if (e.target.closest('.cap-peek')) { e.stopPropagation(); return; } c.classList.toggle('open'); e.stopPropagation(); });
+  c.addEventListener('click', e => { if (e.target.closest('.cap-peek')) { e.stopPropagation(); c.classList.remove('open'); if (window.openArtView) openArtView(); return; } c.classList.toggle('open'); e.stopPropagation(); });
   document.addEventListener('click', () => c.classList.remove('open'));
   c.addEventListener('keydown', e => { if (e.key === 'Escape') { c.classList.remove('open'); c.blur(); } });
 })();
@@ -10035,9 +10085,11 @@ function goToLine(viewId, idx) {
   // ---- 새 작품 추가 (설정 · 다른 방법) ----
   const nwName = $('aiNwName'), nwUnit = $('aiNwUnit'), nwMax = $('aiNwMax'), nwKind = $('aiNwKind'), nwMsg = $('aiNwMsg'), nwList = $('aiNwList');
   function openNewWork() {
-    $('aiMore').open = true; $('aiSettings').open = true;
-    setTimeout(() => { $('aiNewWork').scrollIntoView({ block: 'center', behavior: 'smooth' }); nwName.focus({ preventScroll: true }); }, 60);
+    const box = $('aiNewWork'); box.hidden = false;
+    setTimeout(() => { box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); nwName.focus({ preventScroll: true }); }, 60);
   }
+  $('aiNwOpen').addEventListener('click', openNewWork);
+  $('aiNwClose').addEventListener('click', () => { $('aiNewWork').hidden = true; });
   function nwRender() {
     nwList.textContent = '';
     loadCW().forEach(c => {
@@ -10064,8 +10116,8 @@ function goToLine(viewId, idx) {
     let name = ascii ? ascii.charAt(0).toUpperCase() + ascii.slice(1) : 'Work' + (list.length + 1);
     while (list.some(x => x.name === name) || (typeof EXTRA_WORKS !== 'undefined' && Object.keys(EXTRA_WORKS).some(k => EXTRA_WORKS[k].name === name))) name += '2';   // 파일 이름이 겹치지 않게
     const c = { key: 'cw_' + Date.now().toString(36), label, unit, max, kind: nwKind.value, name };
-    list.push(c); saveCW(list); regCW(c); fillWorkSelect(); selWork.value = c.key; onWork(true);
-    nwName.value = ''; nwMsg.textContent = '‘' + label + '’을(를) 추가했어요. 위 ‘작품’에서 골라 두었어요.'; nwRender();
+    list.push(c); saveCW(list); regCW(c); fillWorkSelect(); selWork.value = c.key; onWork(true).then(() => { inBook.value = '1'; return onBook(); });
+    nwName.value = ''; nwMsg.textContent = ''; nwRender(); $('aiNewWork').hidden = true; qMsg('‘' + label + '’을(를) 추가했어요. 1' + unit + '이 골라져 있으니 아래에 원문을 붙여넣으세요.');
     ov.querySelector('.ai-pick').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   });
   nwName.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); $('aiNwAdd').click(); } });
@@ -10180,12 +10232,13 @@ function goToLine(viewId, idx) {
     setStatus(ok ? 'JSON을 복사했어요. data 파일의 배열에 이어 붙이면 돼요.' : '복사하지 못했어요.');
   });
   btnDel.addEventListener('click', async () => {
-    if (!S.isUser) return;
+    if (!S.isUser || busyMsg()) return;
     const inBase = S.ch && (__baseLines[S.ch.dataVar] || []).some(l => l.ref === S.ref);
     if (!confirm('내가 넣은 이 행의 내용을 지울까요? ' + (inBase ? '(원본 행으로 돌아가요)' : '(이 행이 사라져요)'))) return;
     const store = loadUserLines();
     if (store[S.storeKey]) { delete store[S.storeKey][S.ref]; if (!Object.keys(store[S.storeKey]).length) delete store[S.storeKey]; }
     saveUserLines(store);
+    bkDrop(S.ref);
     applyToChapter(); await loadLines(); S.dirty = false; refresh();
   });
 
@@ -10214,16 +10267,20 @@ function goToLine(viewId, idx) {
   function qInfo(r) {
     const n = parseInt(r.n, 10); if (!(n > 0)) return null;
     const found = S.lines.find(l => refLineNo(l.ref) === n), ref = found ? found.ref : refOf(n);
-    const mine = !!mineMap()[ref];
+    const mine = !!mineMap()[ref], ml = mineMap()[ref];
     const base = !!(S.ch && (__baseLines[S.ch.dataVar] || []).some(l => l.ref === ref));
-    return { n, found: !!found, ref, mine, base };
+    return { n, found: !!found, ref, mine, base, plain: !!((found && found.plain) || (ml && ml.plain)) };
   }
   function qState(r) {
     const inf = qInfo(r);
     if (!inf) return ['번호 필요', 'warn'];
-    if (r.d && !r.force) return ['저장됨 ✓', 'ok'];
+    if (inf.found) r.lost = false;
+    // ‘저장됨’은 지금 실제로 그 행이 있을 때만 인정한다 (저장창이 열린 사이 지워졌거나 저장분이 사라졌으면 저장 안 된 것으로 되돌려 다시 코딩할 수 있게)
+    if (r.d && !r.force) { if (inf.found) return ['저장됨 ✓', 'ok']; r.d = false; r.lost = true; }
     if (r.f) return ['실패', 'warn'];
+    if (r.lost && !inf.found) return ['저장 안 됨 — 사라졌어요', 'warn'];
     if (Q.filter(x => parseInt(x.n, 10) === inf.n && x.t.trim()).length > 1) return ['번호 중복', 'warn'];
+    if (inf.plain && !r.force) return r.t.trim() ? ['원문만 저장됨', 'plain'] : ['', ''];
     if (inf.found && r.force && r.t.trim()) return ['덮어쓰기 예정', 'redo'];
     if (inf.mine) return ['저장됨 ✓', 'ok'];
     if (inf.found) return r.t.trim() ? ['이미 코딩됨', 'done'] : ['', ''];
@@ -10263,7 +10320,7 @@ function goToLine(viewId, idx) {
     const t = d.querySelector('.qt'); if (t) t.readOnly = !!inf && inf.found && !r.force && r.t.trim() !== '' && (st[1] === 'done' || st[1] === 'ok');
     const qa = d.querySelector('.qa');
     if (qa) {
-      const exists = !!inf && inf.found && !!r.t.trim(), fb = qa.querySelector('[data-act="force"]'), db = qa.querySelector('[data-act="del"]');
+      const exists = !!inf && inf.found && !!r.t.trim() && st[1] !== 'plain', fb = qa.querySelector('[data-act="force"]'), db = qa.querySelector('[data-act="del"]');
       fb.hidden = !exists; fb.textContent = r.force ? '다시 코딩 취소' : '다시 코딩'; fb.classList.toggle('on', !!r.force);
       db.hidden = !(inf && inf.mine); db.textContent = inf && inf.base ? '내 저장본 지우기' : '저장본 지우기';
       qa.hidden = fb.hidden && db.hidden;
@@ -10276,15 +10333,15 @@ function goToLine(viewId, idx) {
     const qd = $('aiQDone') || el.querySelector('#aiQDone');
     if (isNaN(S.book) || !S.storeKey) { el.hidden = true; el.dataset.k = ''; return; }
     const base = S.ch ? (__baseLines[S.ch.dataVar] || []).length : 0, mine = Object.keys(mineMap()).length;
-    const done = Q.filter(r => r.t.trim() && qState(r)[1] === 'done').length;
+    const done = Q.filter(r => r.t.trim() && qState(r)[1] === 'done').length, plainN = Object.keys(mineMap()).filter(k => mineMap()[k] && mineMap()[k].plain).length;
     const clearable = Q.filter(r => { const c = qState(r)[1]; return c === 'ok' || c === 'done'; }).length;
     if (qd) qd.textContent = '코딩된 행 치우기' + (clearable ? ' (' + clearable + ')' : '');
     // 내용이 그대로면 다시 그리지 않는다: 1초마다 버튼을 떼었다 붙이면 누르는 사이에 버튼이 바뀌어 클릭이 씹혀서 두 번 눌러야 했다
-    const key = [S.storeKey, base, mine, done, clearable].join('|');
+    const key = [S.storeKey, base, mine, done, clearable, plainN].join('|');
     if (el.dataset.k === key && !el.hidden && (!qd || qd.parentNode === el)) return;
     el.dataset.k = key; el.textContent = '';
     const t = document.createElement('span'); t.innerHTML = '이 ' + S.work.unit + ' — data 파일에 코딩된 행 <b>' + base + '</b>개 · 이 브라우저에만 저장된 행 <b>' + mine + '</b>개'
-      + (done ? ' · 목록의 <b>이미 코딩됨 ' + done + '행</b>은 자동 코딩에서 건너뛰어요' : '');
+      + (plainN ? ' · 그중 <b>원문만 저장 ' + plainN + '행</b>(AI로 코딩하면 채워져요)' : '') + (done ? ' · 목록의 <b>이미 코딩됨 ' + done + '행</b>은 자동 코딩에서 건너뛰어요' : '');
     el.appendChild(t);
     if (qd) el.appendChild(qd);   // ⋯ 메뉴에 있던 ‘코딩된 행 치우기’를 저장분 지우기 바로 옆으로
     if (mine) { const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-link ai-danger'; b.dataset.act = 'clearmine'; b.textContent = '브라우저 저장분 ' + mine + '행 모두 지우기'; el.appendChild(b); }
@@ -10314,6 +10371,27 @@ function goToLine(viewId, idx) {
     const row = focusI != null ? qEl.children[focusI] : null, f = row && row.querySelector('.qt');
     if (f) { const c = caret == null ? f.value.length : Math.min(caret, f.value.length); f.focus(); f.setSelectionRange(c, c); f.scrollIntoView({ block: 'nearest' }); }
   }
+  // 원문만 저장해 둔 행(plain)은 목록이 비었거나 다른 기기·새 파일에서 열어도 목록에 다시 올라온다 → AI 코딩은 이 목록의 행만 대상으로 한다
+  function qRestorePlain() {
+    if (isNaN(S.book) || S.loading || !Array.isArray(S.lines)) return false;
+    let add = false;
+    S.lines.forEach(l => {
+      if (!l || !l.plain || !Array.isArray(l.words)) return;
+      const n = refLineNo(l.ref); if (isNaN(n)) return;
+      const txt = l.words.map(w => w && w.g).join(joiner());
+      if (!txt.trim()) return;
+      const ex = Q.find(r => parseInt(r.n, 10) === n);
+      if (ex && ex.t.trim()) return;
+      if (ex) ex.t = txt; else Q.push({ n: String(n), t: txt, d: false, f: false });
+      add = true;
+    });
+    if (add) {
+      while (Q.length && !Q[Q.length - 1].t.trim()) Q.pop();
+      Q.sort((a, b) => (parseInt(a.n, 10) || 1e9) - (parseInt(b.n, 10) || 1e9));
+      qTail(); qSave();
+    }
+    return add;
+  }
   function qSync() {
     if (window.__aiViewSoon) window.__aiViewSoon();
     if (Date.now() - specAt > 30000) loadSpec();
@@ -10321,8 +10399,9 @@ function goToLine(viewId, idx) {
     if (key !== qKey) {
       qKey = key; qi = -1;
       Q = isNaN(S.book) ? [] : (qStore()[key] || []).map(r => ({ n: String(r.n), t: String(r.t), d: !!r.d, f: !!r.f, auto: !!r.auto, redo: !!r.redo }));
-      qRender();
+      qRestorePlain(); qRender();
     } else {
+      if (qRestorePlain()) { qRender(); return; }
       // 맨 끝의 빈 칸이 이미 있는 행 번호로 남아 있으면(권을 불러오기 전에 만들어진 칸) 다음 새 번호로 바꾼다
       const L = Q[Q.length - 1];
       if (L && !L.t.trim() && !L.touched && !L.d) { const inf = qInfo(L); if (inf && inf.found) { L.n = String(qNextFrom(Q.length - 2)); qRender(); return; } }
@@ -10350,7 +10429,7 @@ function goToLine(viewId, idx) {
       if (!r.t.trim() || r.auto) { r.t = ex; r.auto = !!ex; d.querySelector('.qt').value = ex; }
       r.redo = !!ex;
     } else { r.t = e.target.value; r.auto = false; }
-    r.d = false; r.f = false; if (e.target.classList.contains('qn')) r.force = false;
+    r.d = false; r.f = false; r.lost = false; if (e.target.classList.contains('qn')) r.force = false;
     qSave(); qEl.querySelectorAll('.ai-q').forEach((x, k) => paintQ(x, k)); qInfoBar();
   });
   const qnOf = t => { if (!t || !t.closest) return null; if (t.matches('select.qn')) return t; const w = t.closest('.mac-dd'); return w ? w.querySelector('select.qn') : null; };
@@ -10464,12 +10543,14 @@ function goToLine(viewId, idx) {
   }
   // 이 브라우저에 저장된(잘못 쌓인) 한 행을 지운다. data 파일에 있는 원본은 그대로.
   async function qDelLocal(i) {
+    if (busyMsg()) return;
     const r = Q[i], inf = qInfo(r); if (!inf || !inf.mine) return;
     if (!confirm(inf.n + '행(' + inf.ref + ')의 이 브라우저 저장본을 지울까요?\n' + (inf.base ? '→ data 파일에 있는 원본 행으로 돌아가요.' : '→ 이 행이 사라져요.') + '\n(이미 data 파일에 반영한 내용은 그대로예요)')) return;
     const store = loadUserLines(), ch = S.ch;
     [S.storeKey, ch ? 'draft:' + ch.workKey + ':' + ch.book : null].forEach(k => { if (k && store[k]) { delete store[k][inf.ref]; if (!Object.keys(store[k]).length) delete store[k]; } });
     if (!saveUserLines(store)) { qMsg('지우지 못했어요. 브라우저 저장 공간을 확인해 주세요.'); return; }
     r.d = false; r.f = false; r.force = false; S.dirty = false;
+    await bkDrop(inf.ref);
     applyToChapter(); await loadLines(); refresh(true); qSave(); qSync(); unsavedSync();
     qMsg(inf.n + '행의 브라우저 저장본을 지웠어요' + (inf.base ? ' (원본 행으로 돌아갔어요).' : '.'));
   }
@@ -10621,9 +10702,10 @@ function goToLine(viewId, idx) {
     const mineN = Object.keys(userLinesFor(ch.dataVar)).length;
     if (!mineN && !allowNoChanges) { qMsg('브라우저에 남아 있는 수정분이 없어요. 이 권은 현재 불러온 데이터 파일과 같은 상태예요.'); return null; }
     // 직전에 받은 파일로 옮겨 둔 백업 행 중 지금 원본(base)에 없는 행은 새 수정분이 있어도 함께 담는다 — 안 그러면 파일을 아직 교체/새로고침하지 않은 상태에서 한 행만 고쳐 받을 때 이전 행이 전부 사라진다
-    const mineAll = userLinesFor(ch.dataVar), bkE = bkLoad()[ch.dataVar], bkLines = bkE ? bkAllLines(bkE) : {};
+    const mineAll = userLinesFor(ch.dataVar), bkE = await bkEntry(ch.dataVar), bkLines = {};
+    bkGens(bkE).slice().reverse().forEach(g => { bkRows(g).forEach(l => { if (l && l.ref) bkLines[l.ref] = l; }); });
     const baseRefs = new Set(base.map(l => l && l.ref)), rescue = {};
-    Object.keys(bkLines).forEach(r => { if (!(r in mineAll) && !baseRefs.has(r)) rescue[r] = bkLines[r]; });
+    Object.keys(bkLines).forEach(r => { if (!(r in mineAll) && !baseRefs.has(r) && !(bkE && bkE.dropped && bkE.dropped[r])) rescue[r] = bkLines[r]; });
     const fromBk = Object.keys(rescue).length;
     const extraObj = {}; (extraRows || []).forEach(l => { if (l && l.ref && !baseRefs.has(l.ref) && !(l.ref in mineAll) && !(l.ref in rescue)) extraObj[l.ref] = l; });
     const merged = mergeUserLines(base, ch.dataVar, Object.assign({}, extraObj, rescue, mineAll));
@@ -10683,7 +10765,7 @@ function goToLine(viewId, idx) {
     const js = '// 이 파일은 shell.html의 정보 추가 → 새 작품(' + S.work.label + ')으로 만들었습니다 (' + new Date().toISOString().slice(0, 10) + ').\r\n'
       + "window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};\r\n"
       + "window.__RAW_CHAPTER_DATA['" + id + "'] = " + body + ';\r\n';
-    download(id + '.js', js, 'text/javascript'); qMsg(id + '.js 를 받았어요 (' + rows.length + '행). 브라우저의 저장분은 그대로 남겨 뒀어요.');
+    download(id + '.js', js, 'text/javascript'); bkPush({ js, fileId: id, merged: rows }).catch(() => {}); qMsg(id + '.js 를 받았어요 (' + rows.length + '행). 브라우저의 저장분은 그대로 남겨 뒀어요. 백업 파일에도 복사해 뒀어요.');
   }
   function saveSync() {
     const btn = $('aiExpDl'), hint = $('aiSaveHint'); if (!btn || !hint) return;
@@ -10724,9 +10806,8 @@ function goToLine(viewId, idx) {
     if (window.__RAW_CHAPTER_DATA) window.__RAW_CHAPTER_DATA[x.fileId] = x.merged;
   }
   const expectedFileName = () => { const W = EXTRA_WORKS[S.work.key]; return S.ch ? CHAPTER_DATA_IDS[S.ch.dataVar] + '.js' : (W && !isNaN(S.book) ? 'data-lines' + W.name + S.book + '.js' : ''); };
-  const BK_KEY = 'userLinesBackup';
-  function bkLoad() { try { return JSON.parse(localStorage.getItem(BK_KEY) || '{}') || {}; } catch (e) { return {}; } }
-  function bkSave(o) { try { localStorage.setItem(BK_KEY, JSON.stringify(o)); return true; } catch (e) { return false; } }
+  let expBusy = false;   // ‘.js 받기’의 저장 창이 열려 있거나 파일을 쓰는 중
+  const busyMsg = () => { if (!expBusy) return false; qMsg('파일 저장 창이 아직 열려 있거나 저장 중이에요. 저장하거나 취소한 뒤에 지워 주세요. (지금 지우면 파일에 담길 내용이 사라져요)'); return true; };
   // ---- 프로젝트 파일에 아직 반영되지 않은 브라우저 수정본 추적 ----
   function mineCount() { return Object.keys(userLinesFor(S.storeKey)).length; }
   // '파일로 받은 행' 기록(localStorage 'userLinesExported'): 받은 뒤에도 수정분은 브라우저에 그대로 두고(화면에 계속 보이도록),
@@ -10752,7 +10833,7 @@ function goToLine(viewId, idx) {
     const todo = Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r)).length, f = Q.filter(r => r.f).length;
     t.textContent = auto.run ? '코딩 중…' : todo ? '코딩할 행 ' + todo + '개' + (f ? ' · 실패 ' + f : '') : '코딩할 행 없음 — 원문을 붙여넣으세요';
   }
-  { const mv = document.querySelector('.ai-main-act'); if (mv) $('aiDockBtns').appendChild(mv); }
+  { const mv = $('aiAutoGo') && $('aiAutoGo').closest('.ai-main-act'), pv = $('aiPlainGo') && $('aiPlainGo').closest('.ai-main-act'); if (mv) $('aiDockBtns').appendChild(mv); if (pv) $('aiDockBtns').appendChild(pv); }
   setInterval(() => { if (ov.classList.contains('show')) { unsavedSync(); dockSync(); specSync(); saveSync(); bkSync(); if (!auto.run) qInfoBar(); } }, 1000);
   $('aiUnsavedDl').addEventListener('click', () => $('aiExpDl').click());
   window.addEventListener('beforeunload', e => { if (auto.run || unsavedN() > 0) { e.preventDefault(); e.returnValue = ''; } });
@@ -10778,55 +10859,256 @@ function goToLine(viewId, idx) {
     { const ex = expLoad(); if (ex[S.storeKey]) { delete ex[S.storeKey]; expSave(ex); } }
     applyToChapter(); await loadLines(); refresh(true); qSync();
   }
-  // ---- 수정분 백업(최근 3회): 전체 파일을 받을 때마다 브라우저의 수정분을 여기로 옮기고, 가장 오래된 회차부터 밀어낸다 ----
-  const BK_GENS = 3;
-  const bkGens = e => (e && e.lines ? [{ at: e.at, file: e.file, lines: e.lines }] : []).concat(e && Array.isArray(e.gens) ? e.gens.filter(g => g && g.lines) : []).slice(0, BK_GENS);   // 최신 회차가 앞
-  const bkAllLines = e => bkGens(e).slice().reverse().reduce((acc, g) => Object.assign(acc, g.lines), {});   // 모든 회차를 합친 행 (최신이 우선)
+  // ---- 백업 파일(최근 2회): ‘.js 받기’를 누를 때마다 그때 받은 파일 전체를 복사해 두고, 3번째부터는 가장 오래된 것부터 자동으로 지운다 (파일이 커서 IndexedDB에 둔다) ----
+  const BK_GENS = 2;
+  const bkStore = (function () {
+    const LS = 'classicsBackupFiles';
+    let dbp = null;
+    function db() {
+      if (dbp) return dbp;
+      dbp = new Promise((res, rej) => {
+        if (!window.indexedDB) { rej(new Error('no idb')); return; }
+        const q = indexedDB.open('classicsBackup', 1);
+        q.onupgradeneeded = () => { q.result.createObjectStore('bk', { keyPath: 'key' }); };
+        q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error);
+      });
+      return dbp;
+    }
+    const lsAll = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch (e) { return {}; } };
+    const lsPut = o => { try { localStorage.setItem(LS, JSON.stringify(o)); return true; } catch (e) { return false; } };
+    return {
+      async get(key) {
+        try { const d = await db(); return await new Promise((res, rej) => { const q = d.transaction('bk').objectStore('bk').get(key); q.onsuccess = () => res(q.result || null); q.onerror = () => rej(q.error); }); }
+        catch (e) { return lsAll()[key] || null; }
+      },
+      async put(entry) {
+        try { const d = await db(); await new Promise((res, rej) => { const t = d.transaction('bk', 'readwrite'); t.objectStore('bk').put(entry); t.oncomplete = () => res(); t.onerror = () => rej(t.error); t.onabort = () => rej(t.error); }); return true; }
+        catch (e) { const o = lsAll(); o[entry.key] = entry; return lsPut(o); }
+      },
+      async del(key) {
+        try { const d = await db(); await new Promise((res, rej) => { const t = d.transaction('bk', 'readwrite'); t.objectStore('bk').delete(key); t.oncomplete = () => res(); t.onerror = () => rej(t.error); }); } catch (e) {}
+        const o = lsAll(); if (o[key]) { delete o[key]; lsPut(o); }
+      }
+    };
+  })();
+  const BKC = {};   // 저장 키 → 백업 항목 (메모리 사본)
+  async function bkEntry(key, reload) { if (!reload && BKC[key] !== undefined) return BKC[key]; return (BKC[key] = await bkStore.get(key)); }
+  const bkGens = e => (e && Array.isArray(e.gens) ? e.gens.filter(g => g && typeof g.js === 'string') : []).slice(0, BK_GENS);   // 최신 회차가 앞
+  function parseDataJs(text) {   // data-lines….js(또는 .json) 글에서 행 배열을 꺼낸다. 못 읽으면 null
+    try {
+      const t = String(text).replace(/^\uFEFF/, '');
+      let a = t.indexOf('= ['); a = a >= 0 ? a + 2 : t.search(/^\s*\[/m);
+      if (a < 0) return null;
+      const z = t.lastIndexOf(']'); if (z < a) return null;
+      const arr = JSON.parse(t.slice(a, z + 1)); return Array.isArray(arr) ? arr : null;
+    } catch (e) { return null; }
+  }
+  const bkRowsCache = new WeakMap();
+  const bkRows = g => { let r = bkRowsCache.get(g); if (!r) { r = parseDataJs(g.js) || []; bkRowsCache.set(g, r); } return r; };
   const fmtAt = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0') + ' ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); };
-  async function rotateMine() {   // 반환: 백업해 둔 행 수 (0 = 새로 받은 행 없음, -1 = 저장 공간 문제로 백업은 못 함)
-    // 예전에는 여기서 브라우저의 수정분을 지워 백업으로 '옮겼다' → 받은 파일을 data 폴더에 넣기 전에 새로고침하면 화면에서 행이 사라졌다.
-    // 이제는 수정분을 브라우저에 그대로 두고(화면에 계속 보임), 이번에 새로 받은 행만 백업에 복사해 두고 '받은 행'으로 표시한다.
-    const key = S.storeKey, ch = S.ch, fresh = freshRows(key), n = Object.keys(fresh).length;
+  async function bkPush(x) {   // 방금 받은(저장한) 파일 전체를 백업에 복사. 직전 백업과 내용이 같으면 시각만 갱신. 반환: 성공 여부
+    const key = S.storeKey; if (!key || !x || !x.js) return false;
+    const e = (await bkEntry(key, true)) || { key }, gens = bkGens(e).slice();
+    const g = { at: new Date().toISOString(), file: x.fileId + '.js', js: x.js, rows: x.merged.length };
+    if (gens[0] && gens[0].js === x.js) gens[0] = g; else gens.unshift(g);
+    e.key = key; e.gens = gens.slice(0, BK_GENS); e.dropped = {};   // 3번째부터는 가장 오래된 것을 자동으로 버림
+    const ok = await bkStore.put(e); BKC[key] = e; bkSync(); return ok;
+  }
+  async function bkDrop(ref) {   // 일부러 지운 행이 다음 .js 받기 때 백업에서 되살아나지 않게 표시
+    const key = S.storeKey, e = key ? await bkEntry(key) : null; if (!e || !bkGens(e).length) return;
+    e.dropped = Object.assign({}, e.dropped || {}); e.dropped[ref] = 1; await bkStore.put(e);
+  }
+  async function rotateMine() {   // 이번에 받은 행을 ‘파일로 받은 행’으로 표시한다 (수정분은 브라우저에 그대로 둠). 반환: 표시한 행 수
+    const key = S.storeKey, fresh = freshRows(key), n = Object.keys(fresh).length;
     if (!key || !n) return 0;
     const ex = expLoad(); ex[key] = Object.assign({}, ex[key] || {});
     Object.keys(fresh).forEach(r => { ex[key][r] = lineSig(fresh[r]); });
     expSave(ex);
-    const bk = bkLoad(), prevG = bkGens(bk[key]);
-    bk[key] = { at: new Date().toISOString(), file: ch ? fileOf(ch) : '', lines: fresh, gens: prevG.slice(0, BK_GENS - 1) };   // 직전 회차들은 한 칸씩 뒤로 밀고, 3회를 넘으면 가장 오래된 것을 버린다
-    const okBk = bkSave(bk);   // 백업을 못 써도 수정분은 브라우저에 그대로 있으니 잃는 건 없다
-    applyToChapter(); await loadLines(); refresh(true); qSync(); bkSync(); unsavedSync();
-    return okBk ? n : -1;
+    applyToChapter(); await loadLines(); refresh(true); qSync(); unsavedSync();
+    return n;
   }
   function bkSync() {
     const box = $('aiBk'); if (!box) return;
-    const e = S.storeKey ? bkLoad()[S.storeKey] : null, gens = bkGens(e), n = gens.length, sel = $('aiBkGen');
-    const sig = gens.map(g => g.at + ':' + Object.keys(g.lines).length).join('|');
+    const key = S.storeKey, sel = $('aiBkGen');
+    if (key && BKC[key] === undefined) { BKC[key] = null; bkEntry(key, true).then(() => { sel.dataset.sig = ''; }); }
+    const gens = key ? bkGens(BKC[key]) : [], n = gens.length;
+    const sig = key + '|' + gens.map(g => g.at + ':' + g.rows).join('|');
     if (sel.dataset.sig !== sig) {   // 1초마다 불리므로 내용이 바뀐 때만 다시 그린다 (열어 둔 목록이 닫히지 않게)
       const keep = sel.value;
       sel.textContent = ''; sel.dataset.sig = sig;
-      gens.forEach((g, i) => { const o = document.createElement('option'); o.value = String(i); o.textContent = (i === 0 ? '최신' : i + '회 전') + ' · ' + Object.keys(g.lines).length + '행 · ' + fmtAt(g.at); sel.appendChild(o); });
+      gens.forEach((g, i) => { const o = document.createElement('option'); o.value = String(i); o.textContent = (i === 0 ? '최신' : i + '회 전') + ' · ' + g.rows + '행 · ' + fmtAt(g.at); sel.appendChild(o); });
       if (keep && sel.querySelector('option[value="' + keep + '"]')) sel.value = keep;
     }
     sel.hidden = !n;
-    $('aiBkCnt').textContent = n ? '— ' + n + '회분 · 최신 ' + Object.keys(gens[0].lines).length + '행 · ' + fmtAt(gens[0].at) : '— 없음';
+    $('aiBkCnt').textContent = n ? '(' + n + ')' : '';
     $('aiBkInfo').textContent = n
-      ? (gens[0].file || '이 권') + ' 전체 파일을 받을 때마다 그때의 수정분을 최근 ' + BK_GENS + '회까지 보관해요. 파일을 교체했는데 내용이 이상하면 회차를 골라 ‘백업 복원’으로 브라우저에 되돌릴 수 있어요.'
-      : '아직 백업이 없어요. 이 권의 ‘이 권 전체 받기’를 누를 때마다 그때의 수정분이 최근 ' + BK_GENS + '회까지 여기에 보관돼요.';
-    $('aiBkRestore').disabled = !n; $('aiBkDel').disabled = !n;
+      ? (gens[0].file || '이 권') + ' 를 ‘.js 받기’로 받을 때마다 그 파일 전체를 최근 ' + BK_GENS + '회까지 복사해 둬요. ' + (BK_GENS + 1) + '번째부터는 가장 오래된 것부터 자동으로 지워져요.'
+      : '아직 백업이 없어요. 이 권의 ‘.js 받기’를 누를 때마다 그때 받은 파일이 최근 ' + BK_GENS + '회까지 여기에 복사돼요.';
+    $('aiBkDl').disabled = !n; $('aiBkRestore').disabled = !n; $('aiBkDel').disabled = !n;
   }
+  $('aiBkToggle').addEventListener('click', () => { const p = $('aiBk'); p.hidden = !p.hidden; $('aiBkToggle').setAttribute('aria-expanded', String(!p.hidden)); bkSync(); });
+  const bkPicked = () => bkGens(BKC[S.storeKey])[parseInt($('aiBkGen').value, 10) || 0] || null;
+  $('aiBkDl').addEventListener('click', () => {
+    const g = bkPicked(); if (!g) return;
+    const d = new Date(g.at), pad = n => String(n).padStart(2, '0');
+    download(String(g.file || 'data-lines').replace(/\.js$/i, '') + '-백업-' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()) + '.js', g.js, 'text/javascript');
+    qMsg('백업(' + fmtAt(g.at) + ', ' + g.rows + '행)을 파일로 받았어요.');
+  });
   $('aiBkRestore').addEventListener('click', async () => {
-    const bk = bkLoad(), gens = bkGens(bk[S.storeKey]), g = gens[parseInt($('aiBkGen').value, 10) || 0]; if (!g) return;
-    const store = loadUserLines(); store[S.storeKey] = Object.assign({}, g.lines, store[S.storeKey] || {});
+    const g = bkPicked(); if (!g) return;
+    if (busyMsg()) return;
+    const rows = bkRows(g).filter(l => l && l.ref && Array.isArray(l.words) && !(S.ch && isForeignRow(S.ch, l)));
+    if (!rows.length) { qMsg('이 백업에서 행을 읽지 못했어요.'); return; }
+    const key = S.storeKey, store = loadUserLines(), mineNow = store[key] || {};
+    let put = 0;
+    rows.forEach(l => {
+      if (l.ref in mineNow) return;   // 지금 고친 행이 있으면 그쪽을 우선
+      const cur = S.lines.find(x => x.ref === l.ref);
+      if (cur && canon(cur) === canon(l)) return;   // 이미 같은 내용
+      mineNow[l.ref] = l; put++;
+    });
+    if (!put) { qMsg('백업과 다른 행이 없어요 (지금 화면이 백업과 같아요).'); return; }
+    store[key] = mineNow;
     if (!saveUserLines(store)) { qMsg('브라우저 저장 공간이 부족해서 복원하지 못했어요.'); return; }
     applyToChapter(); await loadLines(); refresh(true); qSync(); unsavedSync(); saveSync();
-    qMsg('백업(' + fmtAt(g.at) + ') ' + Object.keys(g.lines).length + '행을 수정분으로 되돌렸어요 (지금 고친 행이 있으면 그쪽을 우선했어요). 백업은 그대로 남아 있어요.');
+    qMsg('백업(' + fmtAt(g.at) + ')에서 ' + put + '행을 브라우저 수정분으로 되돌렸어요 (지금 고친 행이 있으면 그쪽을 우선했어요). 백업은 그대로 남아 있어요.');
   });
-  $('aiBkDel').addEventListener('click', () => {
-    const bk = bkLoad(), e = bk[S.storeKey]; if (!e) return;
-    if (!confirm('이 권의 수정분 백업 ' + bkGens(e).length + '회분(' + Object.keys(bkAllLines(e)).length + '행)을 모두 지울까요?\n받은 data 파일을 이미 교체해서 확인했을 때만 지우세요.')) return;
-    delete bk[S.storeKey]; bkSave(bk); bkSync(); qMsg('수정분 백업을 지웠어요.');
+  $('aiBkDel').addEventListener('click', async () => {
+    if (busyMsg()) return;
+    const key = S.storeKey, e = BKC[key]; if (!e || !bkGens(e).length) return;
+    if (!confirm('이 권의 백업 파일 ' + bkGens(e).length + '회분을 모두 지울까요?\n받은 data 파일을 이미 교체해서 확인했을 때만 지우세요.')) return;
+    await bkStore.del(key); BKC[key] = null; bkSync(); qMsg('백업 파일을 지웠어요.');
   });
-  $('aiExpDl').addEventListener('click', async () => {
+
+  // ---- ↻ 상태 확인 · 📂 파일 불러오기 · GitHub 푸시 확인 ----
+  const GH_KEY = 'aiGhRepo';
+  const canon = v => JSON.stringify(v, (k, x) => {   // 키 순서·내부(_) 값에 상관없이 같은 내용이면 같은 글이 되게
+    if (k && k[0] === '_') return undefined;
+    if (x && typeof x === 'object' && !Array.isArray(x)) { const o = {}; Object.keys(x).sort().forEach(q => { o[q] = x[q]; }); return o; }
+    return x;
+  });
+  function diffRows(local, remote) {
+    const L = {}, R = {}; local.forEach(l => { if (l && l.ref) L[l.ref] = canon(l); }); remote.forEach(l => { if (l && l.ref) R[l.ref] = canon(l); });
+    const d = { onlyLocal: [], changed: [], onlyRemote: [], same: 0 };
+    Object.keys(L).forEach(r => { if (!(r in R)) d.onlyLocal.push(r); else if (L[r] !== R[r]) d.changed.push(r); else d.same++; });
+    Object.keys(R).forEach(r => { if (!(r in L)) d.onlyRemote.push(r); });
+    return d;
+  }
+  const refsText = a => { const t = a.slice().sort((p, q) => refLineNo(p) - refLineNo(q)); return t.slice(0, 8).map(r => refLineNo(r)).join(', ') + (t.length > 8 ? ' 외 ' + (t.length - 8) + '개' : ''); };
+  const vfRow = (box, tone, text) => { const d = document.createElement('div'); d.className = 'ai-vf-line'; if (tone) d.dataset.tone = tone; d.textContent = text; box.appendChild(d); return d; };
+  function describeDiff(box, d, name, what) {   // what: 비교 대상 이름 (예: '프로젝트 data 파일', 'GitHub')
+    if (!d.onlyLocal.length && !d.changed.length && !d.onlyRemote.length) { vfRow(box, 'ok', '✓ ' + what + '의 ' + name + ' 가 지금 내용과 같아요 (' + d.same + '행).'); return; }
+    if (d.onlyLocal.length) vfRow(box, 'warn', '⚠ ' + what + '에 아직 없는 행 ' + d.onlyLocal.length + '개 (' + refsText(d.onlyLocal) + ') — 아직 반영·푸시되지 않았어요.');
+    if (d.changed.length) vfRow(box, 'warn', '⚠ ' + what + '와 내용이 다른 행 ' + d.changed.length + '개 (' + refsText(d.changed) + ').');
+    if (d.onlyRemote.length) vfRow(box, 'warn', '⚠ ' + what + '에만 있고 지금 화면엔 없는 행 ' + d.onlyRemote.length + '개 (' + refsText(d.onlyRemote) + ') — ‘📂 파일 불러오기’로 가져올 수 있어요.');
+    if (d.same) vfRow(box, '', '같은 행 ' + d.same + '개.');
+  }
+  function ghPrefill() {
+    const inp = $('aiGhRepo'); if (!inp || inp.value) return;
+    let v = ''; try { v = localStorage.getItem(GH_KEY) || ''; } catch (e) {}
+    if (!v && /\.github\.io$/i.test(location.hostname)) { const seg = location.pathname.split('/')[1]; v = location.hostname.split('.')[0] + '/' + (seg && !/\.html?$/i.test(seg) ? seg : location.hostname); }
+    inp.value = v;
+  }
+  async function ghCheck(x0) {
+    const out = $('aiVfGh'); out.textContent = '';
+    const spec = $('aiGhRepo').value.trim(); try { localStorage.setItem(GH_KEY, spec); } catch (e) {}
+    const m = spec.match(/^([\w.-]+)\/([\w.-]+?)(?:@([^\s:]+))?(?::(\S+))?$/);
+    if (!m) { vfRow(out, 'warn', '저장소를 “아이디/저장소” 모양으로 적어 주세요. 브랜치는 @main, 폴더는 :data 처럼 덧붙일 수 있어요.'); return; }
+    if (isNaN(S.book) || !S.ch || S.work.custom) { vfRow(out, 'warn', 'data 파일이 있는 작품·권을 먼저 고르세요.'); return; }
+    const row = vfRow(out, '', 'GitHub 확인 중…');
+    const fileId = CHAPTER_DATA_IDS[S.ch.dataVar], dir = (m[4] || 'data').replace(/^\/+|\/+$/g, ''), path = (dir ? dir + '/' : '') + fileId + '.js';
+    const api = 'https://api.github.com/repos/' + m[1] + '/' + m[2], enc = path.split('/').map(encodeURIComponent).join('/');
+    try {
+      const r = await fetch(api + '/contents/' + enc + (m[3] ? '?ref=' + encodeURIComponent(m[3]) : ''), { headers: { Accept: 'application/vnd.github.raw+json' }, cache: 'no-store' });
+      out.textContent = '';
+      if (r.status === 404) { vfRow(out, 'warn', 'GitHub에서 ' + m[1] + '/' + m[2] + (m[3] ? '@' + m[3] : '') + ' 의 ' + path + ' 를 찾지 못했어요 — 아직 푸시하지 않았거나, 비공개 저장소이거나, 폴더·브랜치 이름이 달라요.'); return; }
+      if (r.status === 403 || r.status === 429) { vfRow(out, 'warn', 'GitHub 조회 한도에 걸렸어요 (로그인 없이는 시간당 60회). 잠시 뒤 다시 눌러 주세요.'); return; }
+      if (!r.ok) { vfRow(out, 'warn', 'GitHub 조회 실패 (HTTP ' + r.status + ').'); return; }
+      const rows = parseDataJs(await r.text());
+      if (!rows) { vfRow(out, 'warn', 'GitHub의 ' + path + ' 에서 행 배열을 읽지 못했어요.'); return; }
+      normalizeChapterData(rows, 'github');
+      const x = x0 || await exportBuild(true); if (!x) { vfRow(out, 'warn', '지금 내용을 만들지 못했어요.'); return; }
+      describeDiff(out, diffRows(x.merged, rows), path, 'GitHub');
+      try {
+        const c = await fetch(api + '/commits?path=' + encodeURIComponent(path) + (m[3] ? '&sha=' + encodeURIComponent(m[3]) : '') + '&per_page=1', { cache: 'no-store' });
+        if (c.ok) { const j = await c.json(), k = j && j[0]; if (k && k.commit) vfRow(out, '', '마지막 커밋: ' + fmtAt(k.commit.committer && k.commit.committer.date) + ' · ' + String(k.commit.message || '').split('\n')[0].slice(0, 60)); }
+      } catch (e) {}
+    } catch (e) { out.textContent = ''; vfRow(out, 'warn', 'GitHub에 연결하지 못했어요: ' + (e && e.message ? e.message : e)); }
+  }
+  async function verifyState() {
+    const pn = $('aiVerify'), box = $('aiVfLines'); pn.hidden = false; box.textContent = ''; $('aiVfGh').textContent = ''; ghPrefill();
+    if (isNaN(S.book) || !S.storeKey) { vfRow(box, 'warn', '위에서 작품·권을 먼저 고르세요.'); return; }
+    if (S.loading) { vfRow(box, '', '불러오는 중이에요. 잠시 뒤 다시 눌러 주세요.'); return; }
+    const wait = vfRow(box, '', '확인 중…');
+    const key = S.storeKey, where = S.work.label + ' ' + S.book + S.work.unit;
+    const mine = userLinesFor(key), mineN = Object.keys(mine).length, freshN = Object.keys(freshRows(key)).length;   // 브라우저 저장소를 캐시 없이 다시 읽은 값
+    const gens = bkGens(await bkEntry(key, true));
+    const out = [['', where + ' — ' + new Date().toLocaleTimeString() + ' 기준']];
+    if (mineN) out.push([freshN ? 'warn' : 'ok', '브라우저(localStorage)에 내 수정분 ' + mineN + '행이 있어요. 그중 .js로 받은 행 ' + (mineN - freshN) + ' · 아직 안 받은 행 ' + freshN + (freshN ? ' → ‘이 권 .js 받기’를 눌러야 파일로 남아요.' : ' ✓')]);
+    else out.push(['', '브라우저(localStorage)에는 이 권의 수정분이 없어요 — 지금 화면은 data 파일 그대로예요.']);
+    out.push([gens.length ? 'ok' : '', gens.length ? '백업 파일 ' + gens.length + '회분 · 최신 ' + gens[0].rows + '행 · ' + fmtAt(gens[0].at) : '백업 파일 없음 (‘.js 받기’를 누르면 생겨요)']);
+    let x = null, extra = null;
+    if (!S.work.custom && S.ch) {
+      x = await exportBuild(true);
+      if (x) {
+        let srv = null, why = '';
+        try {
+          const r = await fetch('data/' + x.fileId + '.js?t=' + Date.now(), { cache: 'no-store' });
+          if (!r.ok) why = 'HTTP ' + r.status; else { srv = parseDataJs(await r.text()); if (!srv) why = '행 배열을 읽지 못함'; }
+        } catch (e) { why = location.protocol === 'file:' ? '이 페이지가 file://로 열려 있어요' : String(e && e.message ? e.message : e); }
+        if (srv) { normalizeChapterData(srv, 'server'); extra = d => describeDiff(d, diffRows(x.merged, srv), x.fileId + '.js', '프로젝트 폴더(서버)'); }
+        else out.push(['', '프로젝트의 ' + x.fileId + '.js 를 직접 읽지 못했어요 (' + why + '). ‘📂 파일 불러오기’로 가진 파일을 골라 비교하세요.']);
+      }
+    } else out.push(['', '이 권은 서재에 연결된 화면이 없어 브라우저 저장분만 있어요.']);
+    wait.remove(); out.forEach(o => vfRow(box, o[0], o[1])); if (extra) extra(box);
+    if ($('aiGhRepo').value.trim() && x) await ghCheck(x);
+  }
+  $('aiChkBtn').addEventListener('click', verifyState);
+  $('aiGhBtn').addEventListener('click', () => ghCheck());
+  ghPrefill();
+  $('aiLoadBtn').addEventListener('click', () => { if (isNaN(S.book)) { qMsg('위에서 작품·권을 먼저 고르세요.'); return; } if (S.loading) { qMsg('불러오는 중이에요. 잠시 뒤 다시 눌러 주세요.'); return; } $('aiLoadFile').click(); });
+  $('aiLoadFile').addEventListener('change', async e => {
+    const f = e.target.files && e.target.files[0]; e.target.value = ''; if (!f) return;
+    const rows = parseDataJs(await f.text());
+    if (!rows) { qMsg('파일에서 행 배열을 읽지 못했어요. data-lines….js 또는 .json 파일을 골라 주세요.'); return; }
+    let own = rows.filter(l => l && typeof l.ref === 'string' && Array.isArray(l.words));
+    if (!own.length) { qMsg('파일에 행이 없어요.'); return; }
+    const wrong = own.filter(l => { const b = refBookOf(l.ref); return b !== null && b !== S.book; }).length;
+    if (wrong > own.length / 2 && !confirm('이 파일은 ' + S.book + S.work.unit + ' 파일이 아닌 것 같아요 (행의 절반 넘게 다른 ' + S.work.unit + ' 번호예요).\n그래도 불러올까요?')) return;
+    normalizeChapterData(own, 'load ' + f.name);
+    const key = S.storeKey;
+    if (S.work.custom) {   // 서재에 연결되지 않은 작품: 브라우저 저장분으로 들여온다
+      own = own.filter(l => { const b = refBookOf(l.ref); return b === null || b === S.book; });
+      const store = loadUserLines(), k = 'draft:' + S.work.key + ':' + S.book, cur = store[k] = store[k] || {};
+      let add = 0, chg = 0;
+      own.forEach(l => { if (!cur[l.ref]) add++; else if (canon(cur[l.ref]) !== canon(l)) chg++; else return; cur[l.ref] = l; });
+      if (!saveUserLines(store)) { qMsg('브라우저 저장 공간이 부족해서 불러오지 못했어요.'); return; }
+      await loadLines(); refresh(true); qSync(); unsavedSync(); saveSync();
+      qMsg(f.name + '에서 ' + own.length + '행을 읽었어요 (새 행 ' + add + ' · 바뀐 행 ' + chg + ').'); return;
+    }
+    if (!S.ch) ensureChapter();
+    const ch = S.ch; if (!ch) { qMsg('이 권의 화면을 만들지 못했어요.'); return; }
+    own = own.filter(l => !isForeignRow(ch, l));
+    await loadChapterData(ch.dataVar);
+    const base = (__baseLines[ch.dataVar] || []).slice(), at = new Map(base.map((l, i) => [l.ref, i]));
+    let add = 0, chg = 0; const fileMap = {};
+    own.forEach(l => {
+      fileMap[l.ref] = l;
+      if (!at.has(l.ref)) { at.set(l.ref, base.length); base.push(l); add++; }
+      else if (canon(base[at.get(l.ref)]) !== canon(l)) { base[at.get(l.ref)] = l; chg++; }
+    });
+    base.sort((p, q) => refLineNo(p.ref) - refLineNo(q.ref));
+    __baseLines[ch.dataVar] = base;
+    if (window.__RAW_CHAPTER_DATA) window.__RAW_CHAPTER_DATA[CHAPTER_DATA_IDS[ch.dataVar]] = base;
+    // 브라우저 수정분 중 파일과 똑같은 행은 ‘파일에 있음’으로 표시, 다른 행은 그대로 둔다
+    const mineNow = userLinesFor(key), ex = expLoad(); ex[key] = Object.assign({}, ex[key] || {});
+    let same = 0, diff = 0;
+    Object.keys(mineNow).forEach(r => { const fl = fileMap[r]; if (!fl) return; if (canon(mineNow[r]) === canon(fl)) { ex[key][r] = lineSig(mineNow[r]); same++; } else diff++; });
+    expSave(ex);
+    applyToChapter(); await loadLines(); refresh(true); qSync(); unsavedSync(); saveSync();
+    qMsg(f.name + '에서 ' + own.length + '행을 불러왔어요 (새 행 ' + add + ' · 바뀐 행 ' + chg + '). 브라우저 수정분 중 파일과 같은 ' + same + '행은 ‘파일에 있음’으로 표시했고' + (diff ? ', 파일과 다른 ' + diff + '행은 그대로 남겨 뒀어요(다음 ‘.js 받기’에 얹혀요)' : '') + '.\n이 화면에만 반영돼요 — 새로고침하면 data 폴더의 파일 기준으로 돌아가요. 이어서 코딩한 뒤 ‘.js 받기’를 누르면 불러온 내용 + 새 내용이 전체 파일로 나와요.');
+  });
+  async function doExpDl() {
     if (S.work.custom) { customExport(); return; }
     const want = expectedFileName();
     // 저장 위치 선택창은 클릭 직후에 열어야 하므로 데이터를 만들기 전에 먼저 띄운다 (파일 이름에 권 번호 포함)
@@ -10846,15 +11128,17 @@ function goToLine(viewId, idx) {
       } catch (e) { qMsg('고른 위치에 저장하지 못했어요: ' + (e && e.message ? e.message : e) + ' — 다시 눌러 주세요. 수정분은 그대로 남겨 뒀어요.'); return; }
     } else download(name, x.js, 'text/javascript');
     adoptExported(x);
+    const bkOk = await bkPush(x);
     const moved = await rotateMine();
     qMsg(name + ' 전체 파일을 ' + how + ' (' + x.merged.length + '행). ' + (pk.handle ? (pk.handle.name.toLowerCase() !== name.toLowerCase() ? '⚠ 파일 이름이 ' + name + ' 이 아니에요 — data 폴더에 넣을 때 이름을 확인하세요. ' : '') : 'data 폴더의 같은 이름 파일을 이 파일로 교체한 뒤 새로고침하세요.')
       + (x.fromBk ? '\n(이번엔 새 수정분이 없어서 직전 백업 ' + x.fromBk + '행을 포함해 받았어요.)' : '')
       + (joined ? '\n고른 파일에만 있던 ' + joined + '행을 합쳐서 저장했어요.' : '')
       + (x.foreignN ? '\n이 파일은 ' + x.ch.book + '권 행만 담았어요. 다른 권 번호가 붙은 행 ' + x.foreignN + '개는 뺐어요.' : '')
-      + (moved > 0 ? '\n수정분 ' + moved + '행은 백업(최근 3회)에도 복사해 뒀어요 (⋯ → ‘수정분 백업’). 브라우저에도 그대로 남아 있어서, 파일을 교체하기 전에 새로고침해도 화면에는 계속 보여요. data 폴더의 파일을 교체해 확인한 뒤에 ‘수정분 삭제’로 비우세요.' : '')
-      + (moved < 0 ? '\n⚠ 브라우저 저장 공간 문제로 백업은 못 만들었어요. 수정분은 브라우저에 그대로 있어요.' : '')
+      + '\n' + (bkOk ? '받은 파일 전체를 백업 파일에도 복사해 뒀어요 (최근 ' + BK_GENS + '회, 옆의 ‘백업 파일’).' : '⚠ 브라우저 저장 공간 문제로 백업 파일은 못 만들었어요.')
+      + (moved > 0 ? '\n수정분 ' + moved + '행은 브라우저에도 그대로 남아 있어요. data 폴더의 파일을 교체해 확인한 뒤에 ‘수정분 삭제’로 비우세요.' : '')
       );
-  });
+  }
+  $('aiExpDl').addEventListener('click', async () => { if (expBusy) return; expBusy = true; try { await doExpDl(); } finally { expBusy = false; } });
   // 더보기(구석 드롭다운): 바깥을 누르거나 항목을 고르면 닫는다
   document.addEventListener('click', e => { const mo = $('aiMore'); if (mo && mo.open && !mo.contains(e.target)) mo.open = false; });
   ['aiSettings', 'aiManual'].forEach(id => { const d = $(id); if (d) d.addEventListener('toggle', () => { if (d.open) $('aiMore').open = true; }); });   // 코드가 설정/직접 입력을 펼치면 구석 드롭다운도 같이 연다
@@ -10893,9 +11177,10 @@ function goToLine(viewId, idx) {
     qMsg(x.fileId + '.json을 받았어요 (' + x.merged.length + '행). wrap_data.py용 json을 갱신할 때 쓰세요.');
   });
   async function clearMineFromBrowser() {
+    if (busyMsg()) return;
     const n = mineCount();
     if (!n) { qMsg('비울 내 수정본이 없어요.'); return; }
-    if (!confirm('이 권의 내 수정본 ' + n + '행을 브라우저에서 지울까요?\n내 PC에 바로 저장했거나, VS Code의 data 파일에 다운로드/복사 내용을 반영한 것을 확인한 뒤에만 지우세요.')) return;
+    if (!confirm((unsavedN() ? '⚠ 아직 .js로 받지 않은 행이 ' + unsavedN() + '개 있어요. 지우면 사라져요.\n\n' : '') + '이 권의 내 수정본 ' + n + '행을 브라우저에서 지울까요?\n내 PC에 바로 저장했거나, VS Code의 data 파일에 다운로드/복사 내용을 반영한 것을 확인한 뒤에만 지우세요.')) return;
     try { await clearMine(); qMsg('내 수정본 ' + n + '행을 브라우저에서 비웠어요.'); }
     catch (e) { qMsg('수정본을 비우지 못했어요: ' + e.message); }
   }
@@ -10905,7 +11190,8 @@ function goToLine(viewId, idx) {
   // ---- 코딩된 정보 직접 보기: 이 권의 '내 수정본'을 data 파일에 들어가는 모양(JSON) 그대로 보여 주고, 자동 코딩과 같은 기준으로 검수 표시를 단다 ----
   const viewEl = $('aiView'), viewBox = $('aiViewBox'), viewCnt = $('aiViewCnt'), viewWarns = $('aiViewWarns'), viewOnly = $('aiViewOnlyWarn');
   let viewT = 0;
-  function viewReview(row) {   // checkLine(자동 코딩이 쓰는 검사)로 저장된 행을 다시 본다 → { hard, soft }
+  function viewReview(row) {
+    if (row && row.plain) return { hard: [], soft: [] };   // 원문만 저장한 행은 검사하지 않음   // checkLine(자동 코딩이 쓰는 검사)로 저장된 행을 다시 본다 → { hard, soft }
     const n = refLineNo(row.ref), q = Q.find(r => parseInt(r.n, 10) === n && r.t && r.t.trim());
     const words = Array.isArray(row.words) ? row.words : [];
     const src = q ? String(q.t).normalize('NFC') : words.map(w => w && w.g).join('');   // 입력해 둔 원문이 없으면 글자 비교는 건너뜀
@@ -10985,6 +11271,7 @@ function goToLine(viewId, idx) {
         }
         __baseLines[x.ch.dataVar] = x.merged;
         if (window.__RAW_CHAPTER_DATA) window.__RAW_CHAPTER_DATA[x.fileId] = x.merged;
+        await bkPush(x);
         qMsg(expected + '에 전체 ' + x.merged.length + '행을 저장했어요. 브라우저 수정분은 안전을 위해 그대로 남겨 뒀어요.');
       } catch (e) {
         qMsg(e && e.name === 'AbortError' ? '파일 선택을 취소했어요. 원본 파일은 변경하지 않았습니다.' : '파일을 저장하지 못했어요: ' + (e && e.message ? e.message : e) + ' — 맨 아래 ‘이 권 전체 받기’를 이용하세요.');
@@ -11179,6 +11466,38 @@ function goToLine(viewId, idx) {
   P.chips.addEventListener('click', e => { const b = e.target.closest('[data-n]'); if (b) focusRow(parseInt(b.dataset.n, 10)); });
   $('aiProgRetry').addEventListener('click', () => { if (!auto.run) startAuto(true); });
 
+  // ---- 정보 넣는 방식: 원문만 먼저 / AI로 코딩 ----
+  const HOW_HINT = {
+    plain: '원문(예문)만 먼저 저장해 둬요. AI를 쓰지 않아서 번역·단어 분석은 비어 있고, 읽기 화면에서는 글만 보여요. 나중에 ‘AI로 코딩’으로 바꾸면 저장해 둔 행을 채워 줘요.',
+    ai: '원문을 붙여넣고 ‘자동 코딩 시작’을 누르면 AI가 번역과 단어별 분석을 만들어요. 이미 코딩된 행은 건너뛰고, 원문만 저장해 둔 행은 채워 줘요.'
+  };
+  function setHow(m) {
+    m = m === 'ai' ? 'ai' : 'plain'; ov.dataset.how = m;
+    ov.querySelectorAll('#aiHow button').forEach(b => { const on = b.dataset.how === m; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
+    $('aiStepHint').textContent = HOW_HINT[m];
+    try { localStorage.setItem('aiHow', m); } catch (e) {}
+  }
+  ov.querySelectorAll('#aiHow button').forEach(b => b.addEventListener('click', () => setHow(b.dataset.how)));
+  { let h = 'plain'; try { h = localStorage.getItem('aiHow') || 'plain'; } catch (e) {} setHow(h); }
+  $('aiPlainGo').addEventListener('click', async () => {
+    if (auto.run) { qMsg('자동 코딩이 진행 중이에요. 끝나거나 멈춘 뒤에 눌러 주세요.'); return; }
+    if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
+    const rows = Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r));
+    if (!rows.length) { qMsg('저장할 행이 없어요. 원문을 붙여넣고 행 번호를 확인하세요 (이미 코딩된 행은 건드리지 않아요).'); return; }
+    ensureChapter();
+    const store = loadUserLines(), bag = (store[S.storeKey] = store[S.storeKey] || {}); let n = 0;
+    rows.forEach(r => {
+      const text = r.t.normalize('NFC').trim();
+      const toks = isSanguo() ? Array.from(text).filter(c => !PUNCT.test(c)) : text.split(/\s+/).filter(Boolean);
+      if (!toks.length) return;
+      const ref = refOf(parseInt(r.n, 10));
+      bag[ref] = { ref, trans: '', words: toks.map(g => ({ g })), plain: true }; n++;
+    });
+    if (!saveUserLines(store)) { qMsg('저장하지 못했어요. 브라우저 저장 공간을 확인해 주세요.'); return; }
+    applyToChapter(); await loadLines(); refresh(true); qSync();
+    qMsg('원문 ' + n + '행을 저장했어요. 번역·단어 분석은 비어 있어요 — ‘AI로 코딩’으로 바꿔 시작하면 채워져요.');
+  });
+
   // 한 행만 자동 코딩(실패한 행 다시 · 이미 코딩된 행 다시): 행의 ‘자동’ 버튼
   function qAutoOne(i) {
     const r = Q[i], n = r ? parseInt(r.n, 10) : NaN;
@@ -11187,7 +11506,7 @@ function goToLine(viewId, idx) {
     if (auto.run) { qMsg('자동 코딩이 진행 중이에요. 끝나거나 멈춘 뒤에 눌러 주세요.'); return; }
     if (!gemCfg().key) { $('aiSettings').open = true; $('aiGemKey').focus(); qMsg('API 키가 없어요. 아래 설정에 Gemini 키를 넣어 주세요.'); return; }
     const st = qState(r)[1], inf = qInfo(r);
-    if ((st === 'ok' || st === 'done' || (inf && inf.found)) && !confirm('이미 코딩된 ' + n + '행을 자동 코딩으로 다시 만들어 덮어쓸까요?')) return;
+    if ((st === 'ok' || st === 'done' || (inf && inf.found && !inf.plain)) && !confirm('이미 코딩된 ' + n + '행을 자동 코딩으로 다시 만들어 덮어쓸까요?')) return;
     startAuto(false, n);
   }
   async function autoRun(onlyFailed, onlyN) {
@@ -11264,7 +11583,7 @@ function goToLine(viewId, idx) {
         const x = await exportBuild(true);
         if (x) {
           download(x.fileId + '.js', x.js, 'text/javascript'); adoptExported(x); doneMsg += '\n⬇ ' + x.fileId + '.js 전체 파일(' + x.merged.length + '행)을 내려받았어요. data 폴더의 같은 이름 파일을 교체하세요.';
-          { const mv = await rotateMine(); if (mv > 0) doneMsg += '\n수정분 ' + mv + '행은 백업(최근 3회)에도 복사해 뒀어요 (⋯ → 수정분 백업). 브라우저에도 그대로 남아 있어요.'; }
+          { await bkPush(x); const mv = await rotateMine(); doneMsg += '\n받은 파일 전체를 백업 파일에도 복사해 뒀어요 (최근 ' + BK_GENS + '회)' + (mv > 0 ? ', 수정분 ' + mv + '행은 브라우저에도 그대로 남아 있어요' : '') + '.'; }
         }
       } catch (e) { doneMsg += '\n⚠ .js 자동 다운로드 실패: ' + (e && e.message ? e.message : e) + ' — 맨 아래 ‘이 권 전체 받기’ 버튼으로 직접 받으세요.'; }
     }
