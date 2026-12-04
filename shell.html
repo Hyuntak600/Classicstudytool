@@ -3987,7 +3987,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
       <button type="button" class="ai-x" onclick="closeAddInfo()" aria-label="닫기">✕</button>
     </div>
     <div class="ai-body">
-      <div class="ai-unsaved" id="aiUnsaved" hidden><span id="aiUnsavedTxt"></span><div class="ai-unsaved-actions"><button type="button" class="ai-btn ai-primary" id="aiUnsavedDl">지금 .js 받기</button><button type="button" class="ai-btn ai-danger" id="aiUnsavedClear">수정분 삭제</button></div></div>
+      <div class="ai-unsaved" id="aiUnsaved" hidden><span id="aiUnsavedTxt"></span><div class="ai-unsaved-actions"><button type="button" class="ai-btn ai-primary" id="aiUnsavedDl">내보내기</button><button type="button" class="ai-btn ai-danger" id="aiUnsavedClear">삭제</button></div></div>
       <div class="ai-steps">
 
         <!-- 원문 넣기 · 코딩 · 저장 (예전 1·2단계를 하나로 합침) -->
@@ -4001,14 +4001,14 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                   <summary>고급 <small>— 목록 정리 · 내보내기</small></summary>
                   <div class="ai-adv-body">
                 <div class="ai-more-grp"><b>목록</b>
-                  <button type="button" class="ai-link" id="aiAutoFailed">실패한 행만 다시</button>
-                  <button type="button" class="ai-link" id="aiQDone">저장된 행 치우기</button>
-                  <button type="button" class="ai-link ai-danger" id="aiQClear">목록 비우기</button>
+                  <button type="button" class="ai-link" id="aiAutoFailed">재시도</button>
+                  <button type="button" class="ai-link" id="aiQDone" title="저장·코딩이 끝난 행만 목록에서 지워요">정리</button>
+                  <button type="button" class="ai-link ai-danger" id="aiQClear" title="목록 전체를 지워요 (저장된 행과 data 파일은 그대로)">지우기</button>
                 </div>
-                <div class="ai-more-grp"><b>내보내기 (고급)</b>
-                  <button type="button" class="ai-link" id="aiExpSave" hidden>원본 .js 파일 골라서 덮어쓰기</button>
-                  <button type="button" class="ai-link" id="aiExpCopy">변경분 코드 복사</button>
-                  <button type="button" class="ai-link" id="aiExpJson">.json 받기 (wrap_data.py용)</button>
+                <div class="ai-more-grp"><b>내보내기</b>
+                  <button type="button" class="ai-link" id="aiExpSave" hidden title="원본 .js 파일을 골라서 덮어써요">덮어쓰기</button>
+                  <button type="button" class="ai-link" id="aiExpCopy" title="변경분 코드를 복사해요">복사</button>
+                  <button type="button" class="ai-link" id="aiExpJson" title=".json 파일로 내보내요 (wrap_data.py용)">JSON</button>
                 </div>
                   </div>
                 </details>
@@ -4019,15 +4019,15 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                       <div class="ai-view-bar"><label class="ai-chk"><input type="checkbox" id="aiViewOnlyWarn"> 경고 행만 보기</label></div>
                       <div class="ai-view-warns" id="aiViewWarns" hidden></div>
                       <textarea id="aiViewBox" class="ai-viewbox" readonly spellcheck="false" wrap="off" aria-label="코딩된 정보(JSON)"></textarea>
-                      <div class="ai-qsend"><button type="button" class="ai-link" id="aiViewCopy">지금 보이는 내용 복사</button></div>
+                      <div class="ai-qsend"><button type="button" class="ai-link" id="aiViewCopy">복사</button></div>
                     </div>
                   </details>
                   <details class="ai-bulk ai-manual ai-settings" id="aiSettings">
                     <summary>설정 · 다른 방법 <small>— Gemini 키·모델, Claude로 코딩하기</small></summary>
                     <div class="ai-manual-body">
                       <div class="ai-seg" id="aiSeg" role="tablist" aria-label="코딩 방식">
-                        <button type="button" role="tab" data-mode="gem" class="on">Gemini 자동</button>
-                        <button type="button" role="tab" data-mode="claude">Claude에게 맡기기</button>
+                        <button type="button" role="tab" data-mode="gem" class="on">Gemini</button>
+                        <button type="button" role="tab" data-mode="claude">Claude</button>
                       </div>
                       <div class="ai-pane" id="aiPaneGem">
                         <div class="ai-grid2">
@@ -4037,8 +4037,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                           </label>
                           <label class="ai-f"><span>API 키</span><span class="ai-key"><input type="password" id="aiGemKey" class="ai-gem" placeholder="aistudio.google.com에서 발급" autocomplete="off" spellcheck="false"><button type="button" class="ai-eye" id="aiGemKeyEye" aria-label="키 보기" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></span></label>
                         </div>
-                        <div class="ai-keynote"><label class="ai-chk"><input type="checkbox" id="aiGemKeySave"> 이 기기에 키 저장</label><span id="aiGemKeyHint"></span><button type="button" class="ai-link" id="aiGemKeyTest">키 확인</button><span id="aiGemKeyRes" aria-live="polite"></span><button type="button" class="ai-link" id="aiGemKeyClear">키 지우기</button><small>키는 Google(Gemini) 서버로만 전송돼요. 백업(내보내기) 파일에는 들어가지 않아요.</small></div>
-                        <div class="ai-keynote"><span id="aiSpecState"></span><button type="button" class="ai-link" id="aiSpecPick2">규칙 파일 선택</button></div>
+                        <div class="ai-keynote"><label class="ai-chk"><input type="checkbox" id="aiGemKeySave"> 이 기기에 키 저장</label><span id="aiGemKeyHint"></span><button type="button" class="ai-link" id="aiGemKeyTest">확인</button><span id="aiGemKeyRes" aria-live="polite"></span><button type="button" class="ai-link" id="aiGemKeyClear" title="저장된 API 키 삭제">삭제</button><small>키는 Google(Gemini) 서버로만 전송돼요. 백업(내보내기) 파일에는 들어가지 않아요.</small></div>
+                        <div class="ai-keynote"><span id="aiSpecState"></span><button type="button" class="ai-link" id="aiSpecPick2" title="규칙 파일 선택">선택</button></div>
                         <div class="ai-opts">
                           <label class="ai-chk" title="503(과부하)·429(한도 초과)·404(모델 종료)가 나오면 무료 모델 목록의 다음 모델로 바꿔 계속해요"><input type="checkbox" id="aiGemRotate" checked> 오류 나면 다음 모델로 자동 전환</label>
                           <label class="ai-chk"><input type="checkbox" id="aiGemCtx" checked> 앞 2행 참고</label>
@@ -4046,23 +4046,23 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                           <label class="ai-chk">요청 간격 <input type="number" id="aiGemGap" min="1" max="120" style="width:3.6em"> 초</label>
                         </div>
                         <div class="ai-opts"><label class="ai-chk">변경분 자동 다운로드 <input type="number" id="aiGemCk" min="0" max="500" style="width:3.6em">행마다 <small>(기본 25행 · 0이면 끔 · 받은 파일의 내용을 VS Code data 파일 맨 아래에 추가)</small></label></div>
-                        <div class="ai-opts"><label class="ai-chk"><input type="checkbox" id="aiGemAutoDl"> 자동 코딩이 끝나면 .js 파일 자동 다운로드 (끄면 끝난 뒤 버튼으로 받기)</label></div>
+                        <div class="ai-opts"><label class="ai-chk"><input type="checkbox" id="aiGemAutoDl"> 자동 코딩이 끝나면 .js 파일 자동 다운로드 (끄면 끝난 뒤 ‘내보내기’ 버튼으로)</label></div>
                       </div>
                       <div class="ai-pane" id="aiPaneClaude" hidden>
                         <p class="ai-hint">① 요청을 복사해 Claude에 붙여넣고 → ② Claude가 돌려준 JSON을 아래에 붙여넣어 저장해요.</p>
                         <div class="ai-qsend">
-                          <button type="button" class="ai-btn ai-primary" id="aiQCopy">Claude에게 보낼 요청 복사</button>
+                          <button type="button" class="ai-btn ai-primary" id="aiQCopy" title="Claude에게 보낼 요청 복사">복사</button>
                           <label class="ai-chk"><input type="checkbox" id="aiQWithSpec" checked> 규칙 전문 포함</label>
-                          <button type="button" class="ai-link" id="aiQSpecPick">규칙 파일 직접 선택</button>
+                          <button type="button" class="ai-link" id="aiQSpecPick" title="규칙 파일 직접 선택">선택</button>
                           <input type="file" id="aiQSpecFile" accept=".md,.txt,text/markdown,text/plain" hidden>
                         </div>
                         <label class="ai-f ai-wide"><span>Claude가 돌려준 JSON</span><textarea id="aiImp" rows="3" spellcheck="false" placeholder="Claude의 답에 있는 JSON(코드블록째 붙여넣어도 돼요)"></textarea></label>
                         <div class="ai-qsend">
-                          <button type="button" class="ai-btn ai-primary" id="aiImpGo">가져와서 저장</button>
+                          <button type="button" class="ai-btn ai-primary" id="aiImpGo">가져오기</button>
                           <label class="ai-chk"><input type="checkbox" id="aiImpOver"> 같은 번호는 덮어쓰기</label>
                         </div>
                       </div>
-                      <div class="ai-step-foot"><button type="button" class="ai-link ai-danger" id="aiMineClear">내 수정본 비우기</button><small>파일로 내보낸 뒤에만 지우세요</small></div>
+                      <div class="ai-step-foot"><button type="button" class="ai-link ai-danger" id="aiMineClear">삭제</button><small>내보낸 뒤에만 삭제하세요</small></div>
                     </div>
                   </details>
                   <details class="ai-bulk ai-manual" id="aiManual">
@@ -4070,11 +4070,11 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                     <div class="ai-manual-body">
                        <p class="ai-hint">행 번호는 위 ‘행’ 칸에서 고르세요.</p>
                       <label class="ai-f ai-wide"><span>원문</span><textarea id="aiSrc" class="ai-src" rows="3" spellcheck="false" placeholder="이 행의 원문을 그대로 붙여넣으세요"></textarea></label>
-                      <div class="ai-row"><button type="button" class="ai-btn" id="aiSplit">단어로 나누기</button></div>
+                      <div class="ai-row"><button type="button" class="ai-btn" id="aiSplit">나누기</button></div>
                       <label class="ai-f ai-wide"><span>번역 (행 전체)</span><textarea id="aiTrans" rows="2" spellcheck="false" placeholder="이 행 전체의 한국어 번역"></textarea></label>
                       <div class="ai-words-head">
                         <span id="aiWordCount">단어 0개</span>
-                        <span class="ai-words-tools"><button type="button" class="ai-link" id="aiToggleAll">모두 펼치기</button><button type="button" class="ai-link" id="aiAddWord">+ 단어 추가</button></span>
+                        <span class="ai-words-tools"><button type="button" class="ai-link" id="aiToggleAll">펼치기</button><button type="button" class="ai-link" id="aiAddWord">추가</button></span>
                       </div>
                       <div id="aiWords"></div>
                     </div>
@@ -4085,7 +4085,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
           </header>
           <div class="ai-pickwrap">
         <div class="ai-pick">
-        <label class="ai-f ai-pk-work"><span>작품 <button type="button" class="ai-link" id="aiNwOpen">＋ 새 책</button></span><select id="aiWork"></select></label>
+        <label class="ai-f ai-pk-work"><span>작품 <button type="button" class="ai-link" id="aiNwOpen">새책</button></span><select id="aiWork"></select></label>
         <label class="ai-f ai-pk-book"><span id="aiBookLbl">권</span><input id="aiBook" type="text" inputmode="numeric" data-list="aiBookList" autocomplete="off" placeholder="번호"><datalist id="aiBookList"></datalist></label>
         <label class="ai-f ai-pk-line"><span id="aiLineLbl">행 (절)</span><input id="aiLine" type="text" inputmode="numeric" data-list="aiLineList" autocomplete="off" placeholder="번호"><datalist id="aiLineList"></datalist></label>
         <p class="ai-status ai-pickinfo" id="aiStatus" aria-live="polite"></p>
@@ -4095,6 +4095,12 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 .ai-overlay[data-how="plain"] #aiGoWrap{display:none}
 .ai-overlay:not([data-how="plain"]) #aiPlainWrap{display:none}
 #aiHow{margin:12px 0 6px}
+.ai-pickact{display:flex;justify-content:flex-end;margin:2px 0 0}
+#aiQClearAll[hidden]{display:none!important}
+.ai-q.is-stripped .qt{box-shadow:inset 3px 0 0 var(--ok)}
+.ai-q.is-stripped .qs{white-space:nowrap}
+.ai-overlay[data-how="plain"] .ai-q .qa,.ai-overlay[data-how="plain"] .ai-q [data-act="auto"],.ai-overlay[data-how="plain"] .ai-q [data-act="go"],.ai-overlay[data-how="plain"] #aiQInfo [data-act="clearmine"],.ai-overlay[data-how="plain"] #aiQDone{display:none!important}
+.ai-overlay:not([data-how="plain"]) .ai-plain-only{display:none!important}
 .ai-overlay[data-how="plain"] #aiDockBtns .ai-main-act:not(.ai-plain-act),.ai-overlay[data-how="plain"] #aiDockTxt{display:none}
 .ai-overlay:not([data-how="plain"]) #aiDockBtns .ai-plain-act{display:none}
 .ai-newwork[hidden]{display:none!important}
@@ -4115,42 +4121,42 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
       <label class="ai-f"><span>전체 개수</span><input type="number" id="aiNwMax" min="1" max="999" value="12"></label>
     </div>
   </details>
-  <div class="ai-qsend"><button type="button" class="ai-btn ai-primary" id="aiNwAdd">추가하고 바로 시작</button><span class="ai-hint" id="aiNwMsg" aria-live="polite"></span></div>
+  <div class="ai-qsend"><button type="button" class="ai-btn ai-primary" id="aiNwAdd">추가</button><span class="ai-hint" id="aiNwMsg" aria-live="polite"></span></div>
   <div class="ai-nw-list" id="aiNwList"></div>
 </div>
 <div class="ai-seg" id="aiHow" role="tablist" aria-label="정보 넣는 방식">
-  <button type="button" role="tab" data-how="plain">원문만 먼저 넣기</button>
-  <button type="button" role="tab" data-how="ai">AI로 코딩</button>
+  <button type="button" role="tab" data-how="plain">원문</button>
+  <button type="button" role="tab" data-how="ai">코딩</button>
 </div>
 <div class="ai-qinfo" id="aiQInfo" hidden></div>
           <div id="aiQ"></div>
-          <div class="ai-go" id="aiPlainWrap"><p class="ai-hint">목록에 넣은 원문을 단어로 나눠 그대로 저장해요. 이미 코딩된 행은 건드리지 않아요. 아래 ‘원문 저장’을 누르세요.</p><div class="ai-main-act ai-plain-act"><button type="button" class="ai-btn ai-primary" id="aiPlainGo">원문 저장</button></div></div>
+          <div class="ai-go" id="aiPlainWrap"><p class="ai-hint">① 원문을 붙여넣고 → ② ‘저장’ (브라우저에 저장하고 곧바로 파일로 내보내요) → ③ ‘지우기’로 이 목록만 지우고 다음 행을 이어서 넣으세요. 지워도 저장된 원문과 data 파일은 그대로예요.</p><div class="ai-main-act ai-plain-act"><button type="button" class="ai-btn ai-primary" id="aiPlainGo">저장</button><button type="button" class="ai-btn" id="aiPlainDl">내보내기</button><button type="button" class="ai-btn" id="aiQClearAll" hidden>지우기</button></div></div>
           <div class="ai-go" id="aiGoWrap">
-            <div class="ai-main-act"><button type="button" class="ai-btn ai-primary" id="aiAutoGo">자동 코딩 시작</button><button type="button" class="ai-btn" id="aiAutoDlNow" hidden>⬇ 지금까지 .js 받기</button></div>
+            <div class="ai-main-act"><button type="button" class="ai-btn ai-primary" id="aiAutoGo">시작</button><button type="button" class="ai-btn" id="aiAutoDlNow" hidden>내보내기</button></div>
             <div class="ai-prog" id="aiProg" hidden>
               <div class="ai-prog-top"><b id="aiProgTxt">0 / 0행</b><span id="aiProgEta"></span></div>
               <div class="ai-prog-bar" aria-hidden="true"><i class="ok" id="aiProgOk"></i><i class="bad" id="aiProgBad"></i></div>
               <div class="ai-prog-msg" id="aiProgMsg" aria-live="polite"></div>
               <div class="ai-prog-btns" id="aiProgBtns"><button type="button" class="ai-btn" id="aiProgPause">일시정지</button><button type="button" class="ai-btn" id="aiProgStop">중단</button></div>
-              <div class="ai-prog-fail" id="aiProgFail" hidden><span>실패한 행</span><span id="aiProgChips"></span><button type="button" class="ai-link" id="aiProgRetry">실패한 행만 다시</button></div>
+              <div class="ai-prog-fail" id="aiProgFail" hidden><span>실패한 행</span><span id="aiProgChips"></span><button type="button" class="ai-link" id="aiProgRetry">재시도</button></div>
             </div>
           </div>
           <p class="ai-status ai-result" id="aiQMsg" aria-live="polite"></p>
           <div class="ai-save" id="aiSaveBar">
             <div class="ai-save-btns">
-              <button type="button" class="ai-btn ai-primary" id="aiExpDl">⬇ 이 권 .js 받기</button>
-              <button type="button" class="ai-btn" id="aiBkToggle" aria-expanded="false" title="‘.js 받기’를 누른 때의 파일 복사본 (최근 2회, 넘으면 오래된 것부터 자동 삭제)">백업 파일 <small id="aiBkCnt"></small></button>
-              <button type="button" class="ai-btn" id="aiChkBtn" title="지금 내용이 진짜 저장됐는지 · 브라우저에 남아 있는지 · 프로젝트/GitHub 파일과 같은지 확인">↻ 상태 확인</button>
-              <button type="button" class="ai-btn" id="aiLoadBtn" title="이미 가지고 있는 data-lines….js를 불러와 이 권의 바탕으로 삼기">📂 파일 불러오기</button>
+              <button type="button" class="ai-btn ai-primary" id="aiExpDl">내보내기</button>
+              <button type="button" class="ai-btn" id="aiBkToggle" aria-expanded="false" title="내보낼 때마다 만든 파일 복사본 (최근 2회, 넘으면 오래된 것부터 자동 삭제)">백업 <small id="aiBkCnt"></small></button>
+              <button type="button" class="ai-btn" id="aiChkBtn" title="지금 내용이 진짜 저장됐는지 · 브라우저에 남아 있는지 · 프로젝트/GitHub 파일과 같은지 확인">확인</button>
+              <button type="button" class="ai-btn" id="aiLoadBtn" title="이미 가지고 있는 data-lines….js를 불러와 이 권의 바탕으로 삼기">불러오기</button>
               <input type="file" id="aiLoadFile" accept=".js,.json,text/javascript,application/json" hidden>
             </div>
             <div class="ai-bkpanel" id="aiBk" hidden>
               <p class="ai-hint" id="aiBkInfo"></p>
-              <div class="ai-qsend"><select id="aiBkGen" aria-label="백업 회차"></select><button type="button" class="ai-link" id="aiBkDl">백업 .js 받기</button><button type="button" class="ai-link" id="aiBkRestore">브라우저로 복원</button><button type="button" class="ai-link ai-danger" id="aiBkDel">백업 삭제</button></div>
+              <div class="ai-qsend"><select id="aiBkGen" aria-label="백업 회차"></select><button type="button" class="ai-link" id="aiBkDl">내보내기</button><button type="button" class="ai-link" id="aiBkRestore" title="브라우저로 복원">복원</button><button type="button" class="ai-link ai-danger" id="aiBkDel">삭제</button></div>
             </div>
             <div class="ai-verify" id="aiVerify" hidden>
               <div id="aiVfLines"></div>
-              <div class="ai-vf-gh"><input id="aiGhRepo" type="text" placeholder="GitHub 저장소  예: 아이디/저장소@main:data" spellcheck="false" autocomplete="off" aria-label="GitHub 저장소"><button type="button" class="ai-link" id="aiGhBtn">GitHub 푸시 확인</button></div>
+              <div class="ai-vf-gh"><input id="aiGhRepo" type="text" placeholder="GitHub 저장소  예: 아이디/저장소@main:data" spellcheck="false" autocomplete="off" aria-label="GitHub 저장소"><button type="button" class="ai-link" id="aiGhBtn" title="GitHub 푸시 확인">푸시</button></div>
               <div id="aiVfGh"></div>
             </div>
             <p class="ai-hint" id="aiSaveHint"></p>
@@ -4162,9 +4168,9 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
       <div class="ai-dock" id="aiDock"><span class="ai-dock-txt" id="aiDockTxt"></span><span class="ai-dock-btns" id="aiDockBtns"></span></div>
     </div>
     <div class="ai-foot">
-      <button type="button" class="ai-btn ai-danger" id="aiDelete" hidden>내 항목 삭제</button>
+      <button type="button" class="ai-btn ai-danger" id="aiDelete" hidden>삭제</button>
       <span class="ai-spacer"></span>
-      <button type="button" class="ai-btn" id="aiCopy" disabled>JSON 복사</button>
+      <button type="button" class="ai-btn" id="aiCopy" disabled>복사</button>
       <button type="button" class="ai-btn ai-primary" id="aiSave" disabled>저장</button>
     </div>
   </div>
@@ -5381,6 +5387,7 @@ async function loadChapterData(varName) {
   { const exCh2 = STUDY_CHAPTERS.find(c => c.dataVar === varName);
     if (exCh2 && exCh2.extra && Array.isArray(base)) { const kept = base.filter(l => !isForeignRow(exCh2, l)); (window.__foreignDropped = window.__foreignDropped || {})[varName] = base.length - kept.length; base = kept; } }
   __baseLines[varName] = base;
+  { const o = (window.__origBaseRefs = window.__origBaseRefs || {}); if (!(varName in o)) o[varName] = new Set(base.map(l => l && l.ref)); }   // ‘내보내기’ 뒤에 원본이 바뀌어도 진짜 파일에 있던 행은 이걸로 구분
   window[varName] = mergeUserLines(base, varName);
   return window[varName];
 }
@@ -5602,7 +5609,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
     html =
       '<p class="word-greek">' + w.g + '</p>' +
       '<div class="pos-vocab-row">' +
-      (w.lemma || w.pos ? '<p class="meta">기본형: ' + (w.lemma || '-') + ' · ' + (w.pos || '-') + '</p>' : '<p class="meta">아직 분석 전이에요 — 정보 추가에서 ‘AI로 코딩’을 하면 채워져요</p>') +
+      (w.lemma || w.pos ? '<p class="meta">기본형: ' + (w.lemma || '-') + ' · ' + (w.pos || '-') + '</p>' : '<p class="meta">아직 분석 전이에요 — 정보 추가에서 ‘코딩’을 하면 채워져요</p>') +
       '<div class="vocab-actions"><button class="vocab-save-btn" type="button"></button></div>' +
       '</div>' +
       (w.parse ? '<p class="meta">' + w.parse + '</p>' : '') +
@@ -10170,7 +10177,7 @@ function goToLine(viewId, idx) {
     const ds = wordsEl.querySelectorAll('.ai-w'); if (!ds.length) return;
     const open = Array.from(ds).some(d => !d.open);
     ds.forEach(d => { d.open = open; });
-    btnAll.textContent = open ? '모두 접기' : '모두 펼치기';
+    btnAll.textContent = open ? '접기' : '펼치기';
   });
 
   // 저장 / 복사 / 삭제
@@ -10257,6 +10264,15 @@ function goToLine(viewId, idx) {
     if (n > 0) return n + 1;
     const nums = lineNos(); return nums.length ? Math.max.apply(null, nums) + 1 : 1;
   }
+  // 페르세우스에서 긁어오면 5행마다 줄 맨 앞에 그 행 번호가 붙어 온다(55abcd). 이 행의 번호와 같을 때만 숫자를 지운다.
+  // 확인 시점: 글을 처음 넣을 때(붙여넣기·입력), 번호를 바꿀 때, 줄을 가르거나 합쳐 번호가 밀렸을 때(그릴 때 전부 다시 확인)
+  function qLeadStrip(r) {
+    if (!r || r.d) return false;
+    const n = parseInt(r.n, 10); if (!(n > 0)) return false;
+    const m = String(r.t).match(/^\s*(\d{1,4})[ \t\u00a0]*(?=[^\s\d])/);
+    if (!m || parseInt(m[1], 10) !== n) return false;
+    r.t = r.t.slice(m[0].length); r.strip = m[1]; return true;   // 지운 숫자를 행에 기록해 두고 상태 칸에 표시한다
+  }
   function qTail() { if (!Q.length || Q[Q.length - 1].t.trim()) Q.push({ n: String(qNextFrom(Q.length - 1)), t: '' }); }
   // 이 행 번호가 지금 어떤 상태인지: 이미 있는 행인지(found) / 이 브라우저에 내가 저장한 것이 있는지(mine) / data 파일(원본)에 있는지(base)
   let _mineCache = null, _mineKey = '', _mineVer = -1;
@@ -10269,7 +10285,8 @@ function goToLine(viewId, idx) {
     const found = S.lines.find(l => refLineNo(l.ref) === n), ref = found ? found.ref : refOf(n);
     const mine = !!mineMap()[ref], ml = mineMap()[ref];
     const base = !!(S.ch && (__baseLines[S.ch.dataVar] || []).some(l => l.ref === ref));
-    return { n, found: !!found, ref, mine, base, plain: !!((found && found.plain) || (ml && ml.plain)) };
+    const orig = S.ch && (window.__origBaseRefs || {})[S.ch.dataVar], real = !!(orig && orig.has(ref));
+    return { n, found: !!found, ref, mine, base, real, plain: !!((found && found.plain) || (ml && ml.plain)) };
   }
   function qState(r) {
     const inf = qInfo(r);
@@ -10280,13 +10297,13 @@ function goToLine(viewId, idx) {
     if (r.f) return ['실패', 'warn'];
     if (r.lost && !inf.found) return ['저장 안 됨 — 사라졌어요', 'warn'];
     if (Q.filter(x => parseInt(x.n, 10) === inf.n && x.t.trim()).length > 1) return ['번호 중복', 'warn'];
-    if (inf.plain && !r.force) return r.t.trim() ? ['원문만 저장됨', 'plain'] : ['', ''];
+    if (inf.plain && !r.force) return r.t.trim() ? ['원문 저장됨', 'plain'] : ['', ''];
     if (inf.found && r.force && r.t.trim()) return ['덮어쓰기 예정', 'redo'];
     if (inf.mine) return ['저장됨 ✓', 'ok'];
     if (inf.found) return r.t.trim() ? ['이미 코딩됨', 'done'] : ['', ''];
     return r.t.trim() ? ['새 행', ''] : ['', ''];
   }
-  // 자동 코딩·Claude 요청에 포함할 행인가: 이미 코딩된 행(파일에 있음/저장됨)은 ‘다시 코딩’을 눌러 허용한 것만
+  // 자동 코딩·Claude 요청에 포함할 행인가: 이미 코딩된 행(파일에 있음/저장됨)은 ‘재코딩’을 눌러 허용한 것만
   const qTodo = r => { const st = qState(r); return st[1] !== 'ok' && st[1] !== 'done' && st[0] !== '번호 중복'; };
   // 행 번호 드롭다운: 처음엔 고른 번호 하나만 넣어 두고, 포커스/클릭할 때 전체 목록(기존 행 · 새 행)을 채운다 (행이 많아도 가볍게)
   function qNumInit(sel, v) {
@@ -10314,6 +10331,8 @@ function goToLine(viewId, idx) {
   function paintQ(d, i) {
     const r = Q[i], st = qState(r), s = d.querySelector('.qs'), inf = qInfo(r);
     s.textContent = st[0]; s.className = 'qs ' + st[1];
+    if (r.strip && r.t.trim()) { s.textContent = (st[0] ? st[0] + ' · ' : '') + '번호 ' + r.strip + ' 지움'; s.title = '자동으로 지운 숫자: ' + r.strip + ' (줄 앞에 붙어 있었고 행 번호와 같아서)'; } else s.removeAttribute('title');
+    d.classList.toggle('is-stripped', !!(r.strip && r.t.trim()));
     d.classList.toggle('on', i === qi);
     d.classList.toggle('is-done', st[1] === 'done' || (st[1] === 'ok' && !!inf && inf.found));
     d.classList.toggle('is-redo', st[1] === 'redo');
@@ -10321,33 +10340,36 @@ function goToLine(viewId, idx) {
     const qa = d.querySelector('.qa');
     if (qa) {
       const exists = !!inf && inf.found && !!r.t.trim() && st[1] !== 'plain', fb = qa.querySelector('[data-act="force"]'), db = qa.querySelector('[data-act="del"]');
-      fb.hidden = !exists; fb.textContent = r.force ? '다시 코딩 취소' : '다시 코딩'; fb.classList.toggle('on', !!r.force);
-      db.hidden = !(inf && inf.mine); db.textContent = inf && inf.base ? '내 저장본 지우기' : '저장본 지우기';
+      fb.hidden = !exists; fb.textContent = r.force ? '취소' : '재코딩'; fb.classList.toggle('on', !!r.force);
+      db.hidden = !(inf && (inf.mine || (inf.base && !inf.real))); db.textContent = '삭제';
       qa.hidden = fb.hidden && db.hidden;
     }
   }
   // 이 권의 현황 줄 + 브라우저에만 저장된 행 지우기
   function qInfoBar() {
+    const ca = $('aiQClearAll'); if (ca) { const cn = isNaN(S.book) ? 0 : Q.filter(r => r.t.trim()).length; ca.hidden = !cn; ca.textContent = '지우기'; ca.title = '이 목록 ' + cn + '행만 지워요 (저장된 행과 data 파일은 그대로)'; }
     const el = $('aiQInfo'); if (!el) return;
     // ‘코딩된 행 치우기’ 버튼은 이 줄 안으로 옮겨 오는데, 줄을 비우기 전에 먼저 붙잡아 둔다 (비우면 문서에서 떨어져 영영 못 찾게 됨)
     const qd = $('aiQDone') || el.querySelector('#aiQDone');
     if (isNaN(S.book) || !S.storeKey) { el.hidden = true; el.dataset.k = ''; return; }
-    const base = S.ch ? (__baseLines[S.ch.dataVar] || []).length : 0, mine = Object.keys(mineMap()).length;
+    const ob = S.ch && (window.__origBaseRefs || {})[S.ch.dataVar], base = S.ch ? (ob ? ob.size : (__baseLines[S.ch.dataVar] || []).length) : 0, mine = Object.keys(mineMap()).length;
     const done = Q.filter(r => r.t.trim() && qState(r)[1] === 'done').length, plainN = Object.keys(mineMap()).filter(k => mineMap()[k] && mineMap()[k].plain).length;
     const clearable = Q.filter(r => { const c = qState(r)[1]; return c === 'ok' || c === 'done'; }).length;
-    if (qd) qd.textContent = '코딩된 행 치우기' + (clearable ? ' (' + clearable + ')' : '');
+    if (qd) { qd.textContent = '정리'; qd.title = '저장·코딩이 끝난 행만 목록에서 지워요' + (clearable ? ' (' + clearable + '행)' : ''); }
     // 내용이 그대로면 다시 그리지 않는다: 1초마다 버튼을 떼었다 붙이면 누르는 사이에 버튼이 바뀌어 클릭이 씹혀서 두 번 눌러야 했다
-    const key = [S.storeKey, base, mine, done, clearable, plainN].join('|');
+    const plainRows = Q.filter(r => r.t.trim() && qState(r)[1] === 'plain').length;
+    const key = [S.storeKey, base, mine, done, clearable, plainN, plainRows].join('|');
     if (el.dataset.k === key && !el.hidden && (!qd || qd.parentNode === el)) return;
     el.dataset.k = key; el.textContent = '';
     const t = document.createElement('span'); t.innerHTML = '이 ' + S.work.unit + ' — data 파일에 코딩된 행 <b>' + base + '</b>개 · 이 브라우저에만 저장된 행 <b>' + mine + '</b>개'
-      + (plainN ? ' · 그중 <b>원문만 저장 ' + plainN + '행</b>(AI로 코딩하면 채워져요)' : '') + (done ? ' · 목록의 <b>이미 코딩됨 ' + done + '행</b>은 자동 코딩에서 건너뛰어요' : '');
+      + (plainN ? ' · 그중 <b>원문만 저장 ' + plainN + '행</b>(코딩하면 채워져요)' : '') + (done ? ' · 목록의 <b>이미 코딩됨 ' + done + '행</b>은 자동 코딩에서 건너뛰어요' : '');
     el.appendChild(t);
     if (qd) el.appendChild(qd);   // ⋯ 메뉴에 있던 ‘코딩된 행 치우기’를 저장분 지우기 바로 옆으로
-    if (mine) { const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-link ai-danger'; b.dataset.act = 'clearmine'; b.textContent = '브라우저 저장분 ' + mine + '행 모두 지우기'; el.appendChild(b); }
+    if (mine) { const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-link ai-danger'; b.dataset.act = 'clearmine'; b.textContent = '삭제'; b.title = '이 브라우저에 저장된 ' + mine + '행을 삭제해요 (data 파일은 그대로)'; el.appendChild(b); }
     el.hidden = false;
   }
   function qRender(focusI, caret) {
+    { const k = Q.filter(qLeadStrip).length; if (k) { qSave(); try { qMsg('줄 앞에 붙은 행 번호를 자동으로 지웠어요 (' + k + '행).'); } catch (e) {} } }
     qEl.textContent = '';
     if (isNaN(S.book)) { const p = document.createElement('p'); p.className = 'ai-empty'; p.textContent = '먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'; qEl.appendChild(p); return; }
     qTail();
@@ -10372,8 +10394,10 @@ function goToLine(viewId, idx) {
     if (f) { const c = caret == null ? f.value.length : Math.min(caret, f.value.length); f.focus(); f.setSelectionRange(c, c); f.scrollIntoView({ block: 'nearest' }); }
   }
   // 원문만 저장해 둔 행(plain)은 목록이 비었거나 다른 기기·새 파일에서 열어도 목록에 다시 올라온다 → AI 코딩은 이 목록의 행만 대상으로 한다
+  let qRestKey = '';
   function qRestorePlain() {
-    if (isNaN(S.book) || S.loading || !Array.isArray(S.lines)) return false;
+    if (ov.dataset.how !== 'ai' || isNaN(S.book) || S.loading || !Array.isArray(S.lines)) return false;
+    const rk = S.work.key + ':' + S.book; if (qRestKey === rk) return false; qRestKey = rk;
     let add = false;
     S.lines.forEach(l => {
       if (!l || !l.plain || !Array.isArray(l.words)) return;
@@ -10398,8 +10422,8 @@ function goToLine(viewId, idx) {
     const key = S.work.key + ':' + (isNaN(S.book) ? '' : S.book);
     if (key !== qKey) {
       qKey = key; qi = -1;
-      Q = isNaN(S.book) ? [] : (qStore()[key] || []).map(r => ({ n: String(r.n), t: String(r.t), d: !!r.d, f: !!r.f, auto: !!r.auto, redo: !!r.redo }));
-      qRestorePlain(); qRender();
+      Q = isNaN(S.book) ? [] : (qStore()[key] || []).map(r => ({ n: String(r.n), t: String(r.t), d: !!r.d, f: !!r.f, auto: !!r.auto, redo: !!r.redo, strip: r.strip ? String(r.strip) : '' }));
+      qRestKey = ''; qRestorePlain(); qRender();
     } else {
       if (qRestorePlain()) { qRender(); return; }
       // 맨 끝의 빈 칸이 이미 있는 행 번호로 남아 있으면(권을 불러오기 전에 만들어진 칸) 다음 새 번호로 바꾼다
@@ -10428,7 +10452,12 @@ function goToLine(viewId, idx) {
       const n = parseInt(r.n, 10), ex = n > 0 ? qExist(n) : '';
       if (!r.t.trim() || r.auto) { r.t = ex; r.auto = !!ex; d.querySelector('.qt').value = ex; }
       r.redo = !!ex;
-    } else { r.t = e.target.value; r.auto = false; }
+      if (qLeadStrip(r)) d.querySelector('.qt').value = r.t;
+    } else {
+      r.t = e.target.value; r.auto = false; if (!r.t.trim()) r.strip = '';
+      const c0 = e.target.selectionStart, len0 = r.t.length;
+      if (qLeadStrip(r)) { const cut = len0 - r.t.length, c1 = Math.max(0, (c0 == null ? r.t.length : c0) - cut); e.target.value = r.t; try { e.target.setSelectionRange(c1, c1); } catch (er) {} try { qMsg('줄 앞에 붙은 행 번호를 자동으로 지웠어요.'); } catch (er) {} }
+    }
     r.d = false; r.f = false; r.lost = false; if (e.target.classList.contains('qn')) r.force = false;
     qSave(); qEl.querySelectorAll('.ai-q').forEach((x, k) => paintQ(x, k)); qInfoBar();
   });
@@ -10444,7 +10473,9 @@ function goToLine(viewId, idx) {
   // Enter(글 가운데): 커서 앞/뒤로 상자를 둘로 가른다. 뒤쪽 이어진 번호는 하나씩 밀린다.
   function qSplit(i, pos) {
     const r = Q[i];
-    const left = r.t.slice(0, pos).replace(/\s+$/, ''), right = r.t.slice(pos).replace(/^\s+/, '');
+    let left = r.t.slice(0, pos).replace(/\s+$/, ''), right = r.t.slice(pos).replace(/^\s+/, '');
+    { const fx = qFixQuotes([left, right]); left = fx.rows[0]; right = fx.rows[1]; }
+    if (!left.trim() || !right.trim()) { r.t = (left + right).normalize('NFC'); r.d = false; r.f = false; qSave(); qRender(i, r.t.length); return; }   // 따옴표만 남는 쪽은 만들지 않는다
     const newN = String(qNextFrom(i));
     qChain(i).forEach(j => { Q[j].n = String(parseInt(Q[j].n, 10) + 1); Q[j].d = false; Q[j].f = false; });
     r.t = left.normalize('NFC'); r.d = false; r.f = false;
@@ -10472,7 +10503,7 @@ function goToLine(viewId, idx) {
     if (el.readOnly && (e.key === 'Enter' || e.key === 'Backspace' || e.key === 'Delete') && !(e.key === 'Enter' && (e.ctrlKey || e.metaKey))) {
       e.preventDefault();
       if (e.key === 'Enter') { const nx = qEl.children[i + 1], f2 = nx && nx.querySelector('.qt'); if (f2) f2.focus(); }
-      else qMsg('이미 코딩된 행이에요. 고치려면 행의 ‘다시 코딩’을 먼저 누르세요.');
+      else qMsg('이미 코딩된 행이에요. 고치려면 행의 ‘재코딩’을 먼저 누르세요.');
       return;
     }
     if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); if (Q[i].t.trim()) qGo(i); else setStatus('코딩할 원문을 먼저 입력하세요.'); return; }
@@ -10493,6 +10524,44 @@ function goToLine(viewId, idx) {
       e.preventDefault(); qMerge(i);
     }
   });
+  // 따옴표가 행 사이에서 혼자 떨어지지 않게: 행 맨 앞의 닫는 따옴표는 윗행 끝으로, 행 맨 끝의 여는 따옴표는 아랫행 앞으로 옮긴다.
+  // 곧은 따옴표(")는 열림/닫힘을 순서대로 세어 가린다. ’ 는 그리스어 생략표(ἀλλ’)와 같아서 ‘뒤에 글자가 안 붙은 맨 앞’일 때만 닫는 따옴표로 본다.
+  // 따옴표만 있던 행은 비게 되니 호출한 쪽에서 버린다. 반환: { rows: 같은 길이의 새 글 배열, moved: 옮긴 따옴표 수 }
+  function qFixQuotes(arr) {
+    const OPEN = /[“‘«„「『〈《‹]/, CLOSE = /[”’»」』〉》›]/, a = arr.map(s => String(s == null ? '' : s));
+    let moved = 0, open = false;
+    for (let i = 0; i < a.length; i++) {
+      let t = a[i];
+      if (i > 0) {
+        let lead = '';
+        for (;;) {
+          const m = t.match(/^\s*(\S)/); if (!m) break;
+          const c = m[1], nx = t.slice(m[0].length, m[0].length + 1);
+          if (CLOSE.test(c) && (c !== '’' || !nx || !/[\p{L}\p{N}]/u.test(nx))) { lead += c; t = t.slice(m[0].length); moved++; }
+          else if (c === '"' && open) { lead += c; t = t.slice(m[0].length); open = false; moved++; }
+          else break;
+        }
+        if (lead) { a[i - 1] = a[i - 1].replace(/\s+$/, '') + lead; t = t.replace(/^\s+/, ''); }
+      }
+      if (i < a.length - 1) {
+        let tail = '';
+        for (;;) {
+          const m = t.match(/(\S)\s*$/); if (!m) break;
+          const c = m[1];
+          if (OPEN.test(c)) { tail = c + tail; t = t.slice(0, t.length - m[0].length); moved++; }
+          else if (c === '"') {
+            const cnt = (t.match(/"/g) || []).length, before = open !== ((cnt - 1) % 2 === 1);   // 이 따옴표를 만나기 전에 열려 있었나
+            if (before) break;
+            tail = c + tail; t = t.slice(0, t.length - m[0].length); moved++;
+          } else break;
+        }
+        if (tail) { a[i + 1] = tail + a[i + 1].replace(/^\s+/, ''); t = t.replace(/\s+$/, ''); }
+      }
+      a[i] = t;
+      open = open !== (((t.match(/"/g) || []).length % 2) === 1);
+    }
+    return { rows: a, moved };
+  }
   const NUMPFX = /^\s*[\[(]?(?:\d+[:.])?(\d{1,4})[\])]?[.:)\s\t]+(?=\S)/;
   qEl.addEventListener('paste', e => {
     if (!e.target.classList || !e.target.classList.contains('qt')) return;
@@ -10509,7 +10578,9 @@ function goToLine(viewId, idx) {
       else { ent.push({ n: pend, t: s }); if (pend) found++; }
       pend = null;
     });
-    const items = ent.filter(x => x.t);
+    const items0 = ent.filter(x => x.t), fx = qFixQuotes(items0.map(x => x.t));
+    items0.forEach((x, k) => { x.t = fx.rows[k]; });
+    const items = items0.filter(x => x.t.trim());   // 따옴표만 있던 행은 윗행·아랫행에 붙고 사라진다
     if (!items.length) return;
     let n = parseInt(Q[i].n, 10); if (!(n > 0)) n = qNextFrom(i - 1);
     const empty = !Q[i].t.trim();
@@ -10517,7 +10588,7 @@ function goToLine(viewId, idx) {
     const made = items.map(x => { if (x.n > 0) cur = x.n; const r = { n: String(cur), t: x.t }; cur++; return r; });
     if (empty) { const f = made.shift(); Q[i].n = f.n; Q[i].t = f.t; Q[i].d = false; Q[i].f = false; }
     Q.splice.apply(Q, [i + 1, 0].concat(made));
-    if (found) qMsg('붙여넣은 글에서 행 번호 ' + found + '개를 읽어 반영했어요. 번호가 없는 줄은 앞 번호에 이어 붙였어요.');
+    { const note = fx.moved ? '따옴표 ' + fx.moved + '개를 옮겨 붙였어요 (닫는 따옴표는 윗행 끝, 여는 따옴표는 아랫행 앞).' : ''; if (found || note) qMsg((found ? '붙여넣은 글에서 행 번호 ' + found + '개를 읽어 반영했어요. 번호가 없는 줄은 앞 번호에 이어 붙였어요.' : '') + (found && note ? ' ' : '') + note); }
     qTail(); qSave(); qRender(Q.length - 1);
   });
   qEl.addEventListener('click', e => {
@@ -10527,10 +10598,24 @@ function goToLine(viewId, idx) {
     else if (b.dataset.act === 'auto') qAutoOne(i);
     else if (b.dataset.act === 'force') qForce(i);
     else if (b.dataset.act === 'del') qDelLocal(i);
-    else { Q.splice(i, 1); if (qi === i) qi = -1; else if (qi > i) qi--; qSave(); qRender(); }
+    else {
+      Q.splice(i, 1); if (qi === i) qi = -1; else if (qi > i) qi--; qSave();
+      if (!Q.length || Q[Q.length - 1].t.trim()) qRender();   // 맨 끝에 빈 칸이 새로 필요하면 다시 그린다
+      else { b.closest('.ai-q').remove(); qEl.querySelectorAll('.ai-q').forEach((x, k) => { x.dataset.i = String(k); paintQ(x, k); }); qInfoBar(); }
+    }
   });
+  function qClearAll() {
+    if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
+    const rows = Q.filter(r => r.t.trim()); if (!rows.length) { qMsg('지울 행이 없어요.'); return; }
+    const loose = rows.filter(r => { const c = qState(r)[1]; return c !== 'ok' && c !== 'done' && c !== 'plain'; }).length;
+    // 저장된 행(원문 저장·코딩·파일에 있음)뿐이면 잃을 게 없으니 묻지 않는다. 저장 안 한 글이 섞였을 때만 확인
+    if (loose && !confirm('아직 저장하지 않은 글 ' + loose + '행이 사라져요. 그래도 지울까요?\n(저장된 행과 data 파일은 그대로예요)')) return;
+    Q.length = 0; qi = -1; qRestKey = S.work.key + ':' + S.book; qSave(); qRender(0);   // 빈 칸에 커서를 두고, 번호는 저장된 마지막 행 다음부터 이어진다
+    qMsg('목록 ' + rows.length + '행을 지웠어요. 저장된 행과 data 파일은 그대로예요 — 다음 원문을 붙여넣으세요.');
+  }
+  $('aiQClearAll').addEventListener('click', qClearAll);
   $('aiQDone').addEventListener('click', () => { Q = Q.filter(r => { const c = qState(r)[1]; return c !== 'ok' && c !== 'done'; }); qi = -1; qSave(); qRender(); });
-  $('aiQDone').textContent = '코딩된 행 치우기';
+  $('aiQDone').textContent = '정리';
   // 이미 코딩된 행을 다시 코딩해 덮어쓸지: 행마다 직접 눌러야 허용된다
   function qForce(i) {
     const r = Q[i], inf = qInfo(r); if (!inf || !inf.found) return;
@@ -10544,15 +10629,19 @@ function goToLine(viewId, idx) {
   // 이 브라우저에 저장된(잘못 쌓인) 한 행을 지운다. data 파일에 있는 원본은 그대로.
   async function qDelLocal(i) {
     if (busyMsg()) return;
-    const r = Q[i], inf = qInfo(r); if (!inf || !inf.mine) return;
-    if (!confirm(inf.n + '행(' + inf.ref + ')의 이 브라우저 저장본을 지울까요?\n' + (inf.base ? '→ data 파일에 있는 원본 행으로 돌아가요.' : '→ 이 행이 사라져요.') + '\n(이미 data 파일에 반영한 내용은 그대로예요)')) return;
+    const r = Q[i], inf = qInfo(r); if (!inf || !(inf.mine || (inf.base && !inf.real))) return;
+    const adopted = inf.base && !inf.real;   // 진짜 data 파일에는 없고, 방금 받은 .js·브라우저에만 있는 행
+    if (!confirm(adopted
+      ? inf.n + '행(' + inf.ref + ')은 아직 data 파일에 없고, 이 브라우저(방금 받은 .js 포함)에만 있어요.\n→ 완전히 지워요. 화면과 다음에 받는 .js에서도 사라져요.\n(컴퓨터에 있는 data 파일은 건드리지 않아요)'
+      : inf.n + '행(' + inf.ref + ')의 이 브라우저 저장본을 지울까요?\n' + (inf.base ? '→ data 파일에 있는 원본 행으로 돌아가요.' : '→ 이 행이 사라져요.') + '\n(이미 data 파일에 반영한 내용은 그대로예요)')) return;
     const store = loadUserLines(), ch = S.ch;
     [S.storeKey, ch ? 'draft:' + ch.workKey + ':' + ch.book : null].forEach(k => { if (k && store[k]) { delete store[k][inf.ref]; if (!Object.keys(store[k]).length) delete store[k]; } });
     if (!saveUserLines(store)) { qMsg('지우지 못했어요. 브라우저 저장 공간을 확인해 주세요.'); return; }
+    if (adopted && S.ch) { const dv = S.ch.dataVar, fid = CHAPTER_DATA_IDS[dv], keep = l => !(l && l.ref === inf.ref); if (__baseLines[dv]) __baseLines[dv] = __baseLines[dv].filter(keep); if (window.__RAW_CHAPTER_DATA && Array.isArray(window.__RAW_CHAPTER_DATA[fid])) window.__RAW_CHAPTER_DATA[fid] = window.__RAW_CHAPTER_DATA[fid].filter(keep); }
     r.d = false; r.f = false; r.force = false; S.dirty = false;
     await bkDrop(inf.ref);
     applyToChapter(); await loadLines(); refresh(true); qSave(); qSync(); unsavedSync();
-    qMsg(inf.n + '행의 브라우저 저장본을 지웠어요' + (inf.base ? ' (원본 행으로 돌아갔어요).' : '.'));
+    qMsg(adopted ? inf.n + '행을 완전히 지웠어요.' : inf.n + '행의 브라우저 저장본을 지웠어요' + (inf.base ? ' (원본 행으로 돌아갔어요).' : '.'));
   }
   // 맨 위에서 고른 행을 목록에 놓고 그 행으로 이동한다 (이미 있으면 그 행을 짚어 주고, 없으면 새 줄을 만든다)
   function qPickLine(n) {
@@ -10588,7 +10677,7 @@ function goToLine(viewId, idx) {
     qMsg((rows.length ? rows.length + '개 행을 목록에 추가했어요.' : '') + (skip ? (rows.length ? ' ' : '') + '이미 목록에 있는 ' + skip + '개 번호는 건너뛰었어요.' : ''));
   };
   $('aiQInfo').addEventListener('click', e => { if (e.target.closest('[data-act="clearmine"]')) clearMineFromBrowser(); });
-  $('aiQClear').addEventListener('click', () => { if (Q.some(r => r.t.trim()) && !confirm('일괄 입력 목록을 모두 비울까요? (저장된 행 데이터는 그대로예요)')) return; Q = []; qi = -1; qSave(); qRender(); });
+  $('aiQClear').addEventListener('click', qClearAll);
 
   // ---- 규칙 파일(같은 폴더의 classics_data_generation_prompt.md)을 읽어 요청에 붙이고, Claude의 JSON 답을 한꺼번에 가져온다 ----
   const SPEC_FILE = 'classics_data_generation_prompt.md';
@@ -10754,7 +10843,7 @@ function goToLine(viewId, idx) {
   const customFile = () => 'data-lines' + S.work.name + S.book;
   function customSync(btn, hint) {
     const n = isNaN(S.book) ? 0 : customLines().length;
-    btn.disabled = !n; btn.textContent = '⬇ 이 권 .js 받기'; btn.title = isNaN(S.book) ? '' : customFile() + '.js';
+    btn.disabled = !n; btn.textContent = '내보내기'; btn.title = isNaN(S.book) ? '' : customFile() + '.js';
     hint.textContent = isNaN(S.book) ? '위에서 ' + S.work.unit + ' 번호를 고르면 이 권의 파일을 받을 수 있어요.'
       : n ? S.work.label + ' ' + S.book + S.work.unit + ' — ' + n + '행이 이 브라우저에 저장돼 있어요. 받은 ' + customFile() + '.js 는 shell.html과 같은 위치의 data 폴더에 보관하세요.'
       : S.work.label + ' ' + S.book + S.work.unit + '은 아직 저장된 행이 없어요. 한 행이라도 코딩해서 저장하면 파일을 받을 수 있어요.';
@@ -10772,7 +10861,7 @@ function goToLine(viewId, idx) {
     if (S.work.custom) { customSync(btn, hint); return; }
     const ch = S.ch, others = newChs();
     btn.disabled = !ch;
-    { const en = expectedFileName(); btn.textContent = '⬇ 이 권 .js 받기'; btn.title = ch ? fileOf(ch) + (isNewCh(ch) ? ' (새 파일)' : ' (덮어쓰기용)') : (en || ''); }
+    { const en = expectedFileName(); btn.textContent = '내보내기'; btn.title = ch ? fileOf(ch) + (isNewCh(ch) ? ' (새 파일)' : ' (덮어쓰기용)') : (en || ''); }
     let h;
     if (!ch) h = isNaN(S.book) ? '위에서 ' + S.work.unit + ' 번호를 고르면 이 권의 파일을 받을 수 있어요.' : S.work.label + ' ' + S.book + S.work.unit + '은 아직 저장된 행이 없어요. 한 행이라도 코딩해서 저장하면 data 파일이 자동으로 만들어져요.';
     else if (isNewCh(ch)) h = '새 권이에요. ' + fileOf(ch) + ' 를 shell.html과 같은 위치의 data 폴더에 넣으면 끝이에요. 서재에서 이 권의 칸을 누르면 그 이름의 파일을 찾아 바로 열어요.';
@@ -10806,7 +10895,7 @@ function goToLine(viewId, idx) {
     if (window.__RAW_CHAPTER_DATA) window.__RAW_CHAPTER_DATA[x.fileId] = x.merged;
   }
   const expectedFileName = () => { const W = EXTRA_WORKS[S.work.key]; return S.ch ? CHAPTER_DATA_IDS[S.ch.dataVar] + '.js' : (W && !isNaN(S.book) ? 'data-lines' + W.name + S.book + '.js' : ''); };
-  let expBusy = false;   // ‘.js 받기’의 저장 창이 열려 있거나 파일을 쓰는 중
+  let expBusy = false;   // ‘내보내기’의 저장 창이 열려 있거나 파일을 쓰는 중
   const busyMsg = () => { if (!expBusy) return false; qMsg('파일 저장 창이 아직 열려 있거나 저장 중이에요. 저장하거나 취소한 뒤에 지워 주세요. (지금 지우면 파일에 담길 내용이 사라져요)'); return true; };
   // ---- 프로젝트 파일에 아직 반영되지 않은 브라우저 수정본 추적 ----
   function mineCount() { return Object.keys(userLinesFor(S.storeKey)).length; }
@@ -10825,7 +10914,7 @@ function goToLine(viewId, idx) {
   function unsavedSync() {
     const b = $('aiUnsaved'); if (!b || !S.storeKey) return;
     const n = unsavedN(), btn = $('aiUnsavedDl');
-    if (n > 0) { b.hidden = false; b.classList.remove('ok'); $('aiUnsavedTxt').textContent = '브라우저 수정본 ' + n + '개가 남아 있어요. 파일로 동기화하기 전까지 이 브라우저에만 저장됩니다.'; btn.textContent = '전체 .js 받기'; btn.dataset.mode = 'dl'; }
+    if (n > 0) { b.hidden = false; b.classList.remove('ok'); $('aiUnsavedTxt').textContent = '브라우저 수정본 ' + n + '개가 남아 있어요. 내보내기 전까지 이 브라우저에만 저장됩니다.'; btn.textContent = '내보내기'; btn.dataset.mode = 'dl'; }
     else b.hidden = true;
   }
   function dockSync() {
@@ -10855,11 +10944,11 @@ function goToLine(viewId, idx) {
     const store = loadUserLines(), chapter = S.ch;
     if (store[S.storeKey]) delete store[S.storeKey];
     if (chapter) delete store['draft:' + chapter.workKey + ':' + chapter.book];
-    if (!saveUserLines(store)) throw new Error('브라우저 저장 공간 때문에 수정본을 비우지 못했어요.');
+    if (!saveUserLines(store)) throw new Error('브라우저 저장 공간 때문에 수정본을 삭제하지 못했어요.');
     { const ex = expLoad(); if (ex[S.storeKey]) { delete ex[S.storeKey]; expSave(ex); } }
     applyToChapter(); await loadLines(); refresh(true); qSync();
   }
-  // ---- 백업 파일(최근 2회): ‘.js 받기’를 누를 때마다 그때 받은 파일 전체를 복사해 두고, 3번째부터는 가장 오래된 것부터 자동으로 지운다 (파일이 커서 IndexedDB에 둔다) ----
+  // ---- 백업 파일(최근 2회): ‘내보내기’를 누를 때마다 그때 받은 파일 전체를 복사해 두고, 3번째부터는 가장 오래된 것부터 자동으로 지운다 (파일이 커서 IndexedDB에 둔다) ----
   const BK_GENS = 2;
   const bkStore = (function () {
     const LS = 'classicsBackupFiles';
@@ -10942,8 +11031,8 @@ function goToLine(viewId, idx) {
     sel.hidden = !n;
     $('aiBkCnt').textContent = n ? '(' + n + ')' : '';
     $('aiBkInfo').textContent = n
-      ? (gens[0].file || '이 권') + ' 를 ‘.js 받기’로 받을 때마다 그 파일 전체를 최근 ' + BK_GENS + '회까지 복사해 둬요. ' + (BK_GENS + 1) + '번째부터는 가장 오래된 것부터 자동으로 지워져요.'
-      : '아직 백업이 없어요. 이 권의 ‘.js 받기’를 누를 때마다 그때 받은 파일이 최근 ' + BK_GENS + '회까지 여기에 복사돼요.';
+      ? (gens[0].file || '이 권') + ' 를 ‘내보내기’로 받을 때마다 그 파일 전체를 최근 ' + BK_GENS + '회까지 복사해 둬요. ' + (BK_GENS + 1) + '번째부터는 가장 오래된 것부터 자동으로 지워져요.'
+      : '아직 백업이 없어요. 이 권의 ‘내보내기’를 누를 때마다 그때 받은 파일이 최근 ' + BK_GENS + '회까지 여기에 복사돼요.';
     $('aiBkDl').disabled = !n; $('aiBkRestore').disabled = !n; $('aiBkDel').disabled = !n;
   }
   $('aiBkToggle').addEventListener('click', () => { const p = $('aiBk'); p.hidden = !p.hidden; $('aiBkToggle').setAttribute('aria-expanded', String(!p.hidden)); bkSync(); });
@@ -11044,9 +11133,9 @@ function goToLine(viewId, idx) {
     const mine = userLinesFor(key), mineN = Object.keys(mine).length, freshN = Object.keys(freshRows(key)).length;   // 브라우저 저장소를 캐시 없이 다시 읽은 값
     const gens = bkGens(await bkEntry(key, true));
     const out = [['', where + ' — ' + new Date().toLocaleTimeString() + ' 기준']];
-    if (mineN) out.push([freshN ? 'warn' : 'ok', '브라우저(localStorage)에 내 수정분 ' + mineN + '행이 있어요. 그중 .js로 받은 행 ' + (mineN - freshN) + ' · 아직 안 받은 행 ' + freshN + (freshN ? ' → ‘이 권 .js 받기’를 눌러야 파일로 남아요.' : ' ✓')]);
+    if (mineN) out.push([freshN ? 'warn' : 'ok', '브라우저(localStorage)에 내 수정분 ' + mineN + '행이 있어요. 그중 .js로 받은 행 ' + (mineN - freshN) + ' · 아직 안 받은 행 ' + freshN + (freshN ? ' → ‘내보내기’를 눌러야 파일로 남아요.' : ' ✓')]);
     else out.push(['', '브라우저(localStorage)에는 이 권의 수정분이 없어요 — 지금 화면은 data 파일 그대로예요.']);
-    out.push([gens.length ? 'ok' : '', gens.length ? '백업 파일 ' + gens.length + '회분 · 최신 ' + gens[0].rows + '행 · ' + fmtAt(gens[0].at) : '백업 파일 없음 (‘.js 받기’를 누르면 생겨요)']);
+    out.push([gens.length ? 'ok' : '', gens.length ? '백업 파일 ' + gens.length + '회분 · 최신 ' + gens[0].rows + '행 · ' + fmtAt(gens[0].at) : '백업 파일 없음 (‘내보내기’를 누르면 생겨요)']);
     let x = null, extra = null;
     if (!S.work.custom && S.ch) {
       x = await exportBuild(true);
@@ -11106,17 +11195,17 @@ function goToLine(viewId, idx) {
     Object.keys(mineNow).forEach(r => { const fl = fileMap[r]; if (!fl) return; if (canon(mineNow[r]) === canon(fl)) { ex[key][r] = lineSig(mineNow[r]); same++; } else diff++; });
     expSave(ex);
     applyToChapter(); await loadLines(); refresh(true); qSync(); unsavedSync(); saveSync();
-    qMsg(f.name + '에서 ' + own.length + '행을 불러왔어요 (새 행 ' + add + ' · 바뀐 행 ' + chg + '). 브라우저 수정분 중 파일과 같은 ' + same + '행은 ‘파일에 있음’으로 표시했고' + (diff ? ', 파일과 다른 ' + diff + '행은 그대로 남겨 뒀어요(다음 ‘.js 받기’에 얹혀요)' : '') + '.\n이 화면에만 반영돼요 — 새로고침하면 data 폴더의 파일 기준으로 돌아가요. 이어서 코딩한 뒤 ‘.js 받기’를 누르면 불러온 내용 + 새 내용이 전체 파일로 나와요.');
+    qMsg(f.name + '에서 ' + own.length + '행을 불러왔어요 (새 행 ' + add + ' · 바뀐 행 ' + chg + '). 브라우저 수정분 중 파일과 같은 ' + same + '행은 ‘파일에 있음’으로 표시했고' + (diff ? ', 파일과 다른 ' + diff + '행은 그대로 남겨 뒀어요(다음 ‘내보내기’에 얹혀요)' : '') + '.\n이 화면에만 반영돼요 — 새로고침하면 data 폴더의 파일 기준으로 돌아가요. 이어서 코딩한 뒤 ‘내보내기’를 누르면 불러온 내용 + 새 내용이 전체 파일로 나와요.');
   });
-  async function doExpDl() {
+  async function doExpDl(pre, savedN) {   // pre: 클릭 직후 미리 받아 둔 저장 위치(저장 버튼에서 넘어올 때), savedN: 방금 저장한 원문 행 수
     if (S.work.custom) { customExport(); return; }
     const want = expectedFileName();
     // 저장 위치 선택창은 클릭 직후에 열어야 하므로 데이터를 만들기 전에 먼저 띄운다 (파일 이름에 권 번호 포함)
-    const pk = S.ch ? await pickSaveHandle(want) : { handle: null };
-    if (pk.cancel) { qMsg('저장 위치 선택을 취소했어요. 파일은 받지 않았고 수정분도 그대로예요.'); return; }
+    const pk = pre || (S.ch ? await pickSaveHandle(want) : { handle: null });
+    if (pk.cancel) { qMsg('저장 위치 선택을 취소했어요. 파일은 내보내지 않았고 수정분도 그대로예요.'); return; }
     let x = await exportBuild(true); if (!x) return;
     const name = x.fileId + '.js';
-    let how = '받았어요', joined = 0;
+    let how = '내보냈어요', joined = 0;
     if (pk.handle) {
       try {
         // 고른 파일에 이미 있는 행이 이번 내용에 없으면(예: 이 화면이 예전 원본을 들고 있을 때) 줄어든 채로 덮어쓰지 않게 먼저 확인한다
@@ -11130,12 +11219,12 @@ function goToLine(viewId, idx) {
     adoptExported(x);
     const bkOk = await bkPush(x);
     const moved = await rotateMine();
-    qMsg(name + ' 전체 파일을 ' + how + ' (' + x.merged.length + '행). ' + (pk.handle ? (pk.handle.name.toLowerCase() !== name.toLowerCase() ? '⚠ 파일 이름이 ' + name + ' 이 아니에요 — data 폴더에 넣을 때 이름을 확인하세요. ' : '') : 'data 폴더의 같은 이름 파일을 이 파일로 교체한 뒤 새로고침하세요.')
+    qMsg((savedN ? '원문 ' + savedN + '행을 저장했어요. ' : '') + name + ' 전체 파일을 ' + how + ' (' + x.merged.length + '행). ' + (pk.handle ? (pk.handle.name.toLowerCase() !== name.toLowerCase() ? '⚠ 파일 이름이 ' + name + ' 이 아니에요 — data 폴더에 넣을 때 이름을 확인하세요. ' : '') : 'data 폴더의 같은 이름 파일을 이 파일로 교체한 뒤 새로고침하세요.')
       + (x.fromBk ? '\n(이번엔 새 수정분이 없어서 직전 백업 ' + x.fromBk + '행을 포함해 받았어요.)' : '')
       + (joined ? '\n고른 파일에만 있던 ' + joined + '행을 합쳐서 저장했어요.' : '')
       + (x.foreignN ? '\n이 파일은 ' + x.ch.book + '권 행만 담았어요. 다른 권 번호가 붙은 행 ' + x.foreignN + '개는 뺐어요.' : '')
-      + '\n' + (bkOk ? '받은 파일 전체를 백업 파일에도 복사해 뒀어요 (최근 ' + BK_GENS + '회, 옆의 ‘백업 파일’).' : '⚠ 브라우저 저장 공간 문제로 백업 파일은 못 만들었어요.')
-      + (moved > 0 ? '\n수정분 ' + moved + '행은 브라우저에도 그대로 남아 있어요. data 폴더의 파일을 교체해 확인한 뒤에 ‘수정분 삭제’로 비우세요.' : '')
+      + '\n' + (bkOk ? '받은 파일 전체를 백업 파일에도 복사해 뒀어요 (최근 ' + BK_GENS + '회, 옆의 ‘백업’).' : '⚠ 브라우저 저장 공간 문제로 백업 파일은 못 만들었어요.')
+      + (moved > 0 ? '\n내보낸 ' + moved + '행은 브라우저에도 그대로 있어요. 다음 행을 넣으려면 ‘지우기’를 누르세요 (목록만 지워져요).' : '')
       );
   }
   $('aiExpDl').addEventListener('click', async () => { if (expBusy) return; expBusy = true; try { await doExpDl(); } finally { expBusy = false; } });
@@ -11162,7 +11251,7 @@ function goToLine(viewId, idx) {
     const ok = await copyExportText(x.js);
     qMsg(ok
       ? x.updates.length + '행 변경분 코드를 복사했어요. VS Code의 data/' + x.fileId + '.js 맨 아래에 붙여넣고 저장하세요. 수정분은 추가와 기존 행 교체를 ref 기준으로 처리하며, 브라우저에도 계속 보존돼요.'
-      : '코드를 클립보드에 복사하지 못했어요. 브라우저의 클립보드 권한을 확인하거나 맨 아래 ‘이 권 전체 받기’를 이용하세요.');
+      : '코드를 클립보드에 복사하지 못했어요. 브라우저의 클립보드 권한을 확인하거나 맨 아래 ‘내보내기’를 이용하세요.');
   });
   // 자동 코딩이 끝나면 .js 를 자동으로 받을지 (선택은 이 브라우저에 기억)
   (function () {
@@ -11179,10 +11268,10 @@ function goToLine(viewId, idx) {
   async function clearMineFromBrowser() {
     if (busyMsg()) return;
     const n = mineCount();
-    if (!n) { qMsg('비울 내 수정본이 없어요.'); return; }
+    if (!n) { qMsg('삭제할 수정본이 없어요.'); return; }
     if (!confirm((unsavedN() ? '⚠ 아직 .js로 받지 않은 행이 ' + unsavedN() + '개 있어요. 지우면 사라져요.\n\n' : '') + '이 권의 내 수정본 ' + n + '행을 브라우저에서 지울까요?\n내 PC에 바로 저장했거나, VS Code의 data 파일에 다운로드/복사 내용을 반영한 것을 확인한 뒤에만 지우세요.')) return;
-    try { await clearMine(); qMsg('내 수정본 ' + n + '행을 브라우저에서 비웠어요.'); }
-    catch (e) { qMsg('수정본을 비우지 못했어요: ' + e.message); }
+    try { await clearMine(); qMsg('내 수정본 ' + n + '행을 브라우저에서 삭제했어요.'); }
+    catch (e) { qMsg('수정본을 삭제하지 못했어요: ' + e.message); }
   }
   $('aiMineClear').addEventListener('click', clearMineFromBrowser);
   $('aiUnsavedClear').addEventListener('click', clearMineFromBrowser);
@@ -11274,7 +11363,7 @@ function goToLine(viewId, idx) {
         await bkPush(x);
         qMsg(expected + '에 전체 ' + x.merged.length + '행을 저장했어요. 브라우저 수정분은 안전을 위해 그대로 남겨 뒀어요.');
       } catch (e) {
-        qMsg(e && e.name === 'AbortError' ? '파일 선택을 취소했어요. 원본 파일은 변경하지 않았습니다.' : '파일을 저장하지 못했어요: ' + (e && e.message ? e.message : e) + ' — 맨 아래 ‘이 권 전체 받기’를 이용하세요.');
+        qMsg(e && e.name === 'AbortError' ? '파일 선택을 취소했어요. 원본 파일은 변경하지 않았습니다.' : '파일을 저장하지 못했어요: ' + (e && e.message ? e.message : e) + ' — 맨 아래 ‘내보내기’를 이용하세요.');
       }
     });
   } else {
@@ -11468,8 +11557,8 @@ function goToLine(viewId, idx) {
 
   // ---- 정보 넣는 방식: 원문만 먼저 / AI로 코딩 ----
   const HOW_HINT = {
-    plain: '원문(예문)만 먼저 저장해 둬요. AI를 쓰지 않아서 번역·단어 분석은 비어 있고, 읽기 화면에서는 글만 보여요. 나중에 ‘AI로 코딩’으로 바꾸면 저장해 둔 행을 채워 줘요.',
-    ai: '원문을 붙여넣고 ‘자동 코딩 시작’을 누르면 AI가 번역과 단어별 분석을 만들어요. 이미 코딩된 행은 건너뛰고, 원문만 저장해 둔 행은 채워 줘요.'
+    plain: '원문과 행 번호만 저장해요. ‘저장’을 누르면 브라우저에 저장하고 곧바로 파일로 내보내요. AI를 쓰지 않아서 번역·단어 분석은 비어 있고, 나중에 ‘코딩’으로 바꾸면 저장해 둔 행만 채워 줘요.',
+    ai: '원문을 붙여넣고 ‘시작’을 누르면 AI가 번역과 단어별 분석을 만들어요. 이미 코딩된 행은 건너뛰고, 원문만 저장해 둔 행은 채워 줘요.'
   };
   function setHow(m) {
     m = m === 'ai' ? 'ai' : 'plain'; ov.dataset.how = m;
@@ -11477,11 +11566,13 @@ function goToLine(viewId, idx) {
     $('aiStepHint').textContent = HOW_HINT[m];
     try { localStorage.setItem('aiHow', m); } catch (e) {}
   }
-  ov.querySelectorAll('#aiHow button').forEach(b => b.addEventListener('click', () => setHow(b.dataset.how)));
+  ov.querySelectorAll('#aiHow button').forEach(b => b.addEventListener('click', () => { setHow(b.dataset.how); qRestKey = ''; qSync(); }));
+  $('aiPlainDl').addEventListener('click', () => $('aiExpDl').click());
   { let h = 'plain'; try { h = localStorage.getItem('aiHow') || 'plain'; } catch (e) {} setHow(h); }
   $('aiPlainGo').addEventListener('click', async () => {
     if (auto.run) { qMsg('자동 코딩이 진행 중이에요. 끝나거나 멈춘 뒤에 눌러 주세요.'); return; }
     if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
+    if (expBusy) { qMsg('파일 저장 창이 아직 열려 있거나 저장 중이에요. 저장하거나 취소한 뒤에 눌러 주세요.'); return; }
     const rows = Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r));
     if (!rows.length) { qMsg('저장할 행이 없어요. 원문을 붙여넣고 행 번호를 확인하세요 (이미 코딩된 행은 건드리지 않아요).'); return; }
     ensureChapter();
@@ -11494,8 +11585,15 @@ function goToLine(viewId, idx) {
       bag[ref] = { ref, trans: '', words: toks.map(g => ({ g })), plain: true }; n++;
     });
     if (!saveUserLines(store)) { qMsg('저장하지 못했어요. 브라우저 저장 공간을 확인해 주세요.'); return; }
-    applyToChapter(); await loadLines(); refresh(true); qSync();
-    qMsg('원문 ' + n + '행을 저장했어요. 번역·단어 분석은 비어 있어요 — ‘AI로 코딩’으로 바꿔 시작하면 채워져요.');
+    // 저장 → 파일 내보내기를 한 번에. 저장 위치 창은 클릭 직후에만 열 수 있어서 다른 await보다 먼저 연다
+    expBusy = true;
+    try {
+      const pk = (S.ch && !S.work.custom) ? await pickSaveHandle(expectedFileName()) : { handle: null };
+      applyToChapter(); await loadLines(); refresh(true); qSync();
+      if (pk.cancel) { qMsg('원문 ' + n + '행을 저장했어요. 파일 내보내기는 취소했어요 — ‘내보내기’를 누르면 다시 할 수 있어요.'); return; }
+      await doExpDl(pk, n);
+    } catch (e) { qMsg('원문 ' + n + '행은 저장했지만 파일로 내보내지 못했어요: ' + (e && e.message ? e.message : e) + ' — ‘내보내기’를 눌러 다시 해 주세요.'); }
+    finally { expBusy = false; }
   });
 
   // 한 행만 자동 코딩(실패한 행 다시 · 이미 코딩된 행 다시): 행의 ‘자동’ 버튼
@@ -11516,10 +11614,10 @@ function goToLine(viewId, idx) {
     if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
     if (S.loading) { qMsg('불러오는 중이에요. 잠시 뒤 다시 눌러 주세요.'); return; }
     if (!SPEC) await loadSpec();
-    if (!SPEC) { $('aiSettings').open = true; qMsg('규칙 파일(' + SPEC_FILE + ')을 찾지 못했어요. 설정의 ‘규칙 파일 선택’으로 한 번 불러오면 이 브라우저에 저장돼서 다음부터는 묻지 않아요.'); const b = $('aiSpecPick2'); if (b) b.focus(); return; }
+    if (!SPEC) { $('aiSettings').open = true; qMsg('규칙 파일(' + SPEC_FILE + ')을 찾지 못했어요. 설정의 ‘선택’으로 한 번 불러오면 이 브라우저에 저장돼서 다음부터는 묻지 않아요.'); const b = $('aiSpecPick2'); if (b) b.focus(); return; }
     const rows = (onlyN ? Q.filter(r => r.t.trim() && parseInt(r.n, 10) === onlyN).slice(0, 1) : Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r) && (!onlyFailed || r.f))).map(r => ({ n: parseInt(r.n, 10), t: r.t.normalize('NFC').trim() }));
     const skipDone = onlyN ? 0 : Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qState(r)[1] === 'done').length;
-    if (!rows.length) { qMsg(onlyFailed ? '다시 할 실패한 행이 없어요.' : '처리할 행이 없어요 (이미 코딩됐거나 저장됐거나 번호가 없는 행은 건너뛰어요' + (skipDone ? ' — 이미 코딩됨 ' + skipDone + '행' : '') + '). 다시 코딩하려면 그 행의 ‘다시 코딩’을 누르세요.'); return; }
+    if (!rows.length) { qMsg(onlyFailed ? '다시 할 실패한 행이 없어요.' : '처리할 행이 없어요 (이미 코딩됐거나 저장됐거나 번호가 없는 행은 건너뛰어요' + (skipDone ? ' — 이미 코딩됨 ' + skipDone + '행' : '') + '). 다시 코딩하려면 그 행의 ‘재코딩’을 누르세요.'); return; }
     auto.run = true; auto.stop = false; $('aiAutoGo').textContent = '멈추기';
     let lock = null; try { lock = await navigator.wakeLock.request('screen'); } catch (e) {}
     const log = [], failed = [], reasons = {}; let streak = 0, lastReq = 0, fatal = false, okN = 0, rotN = 0, curModel = g.model;
@@ -11572,24 +11670,24 @@ function goToLine(viewId, idx) {
     if (auto.ctl) auto.ctl.abort();
     if (lock) try { lock.release(); } catch (e) {}
     if (auto.prog) { const cnt = {}; Object.keys(reasons).forEach(k => { cnt[reasons[k]] = (cnt[reasons[k]] || 0) + 1; }); auto.prog.why = Object.keys(cnt).map(r => r + ' (' + cnt[r] + '행)').join(' / '); }
-    auto.run = false; $('aiAutoGo').textContent = '자동 코딩 시작'; progEnd({ stopped: auto.stop, fatal });
+    auto.run = false; $('aiAutoGo').textContent = '시작'; progEnd({ stopped: auto.stop, fatal });
     applyToChapter(); await loadLines(); refresh(true); qSync();
     let doneMsg = ((auto.stop ? '멈췄어요. ' : fatal ? '중단했어요. ' : '끝났어요. ') + (skipDone ? '이미 코딩된 ' + skipDone + '행은 건너뛰었어요. ' : '') + '저장 ' + okN + '행' + (failed.length ? ', 실패 ' + failed.length + '행(' + failed.join(', ') + ')' : '') + '.\n' + log.slice(-6).join('\n')
-      + '\n다 끝나면 맨 아래 ‘이 권 전체 받기’로 파일을 받아 data 폴더의 같은 이름 파일을 교체하세요.');
+      + '\n다 끝나면 맨 아래 ‘내보내기’로 파일을 받아 data 폴더의 같은 이름 파일을 교체하세요.');
     // 선택한 경우 자동 코딩이 끝났을 때 변경분 동기화 코드도 내려받는다.
     const dlCb = $('aiGemAutoDl');
-    if (okN > 0 && dlCb && dlCb.checked && !window.showSaveFilePicker) {   // 저장 위치 선택창은 클릭으로만 열 수 있어서, 지원 브라우저에서는 아래 ‘지금까지 .js 받기’ 버튼으로 받게 한다
+    if (okN > 0 && dlCb && dlCb.checked && !window.showSaveFilePicker) {   // 저장 위치 선택창은 클릭으로만 열 수 있어서, 지원 브라우저에서는 아래 ‘내보내기’ 버튼으로 받게 한다
       try {
         const x = await exportBuild(true);
         if (x) {
           download(x.fileId + '.js', x.js, 'text/javascript'); adoptExported(x); doneMsg += '\n⬇ ' + x.fileId + '.js 전체 파일(' + x.merged.length + '행)을 내려받았어요. data 폴더의 같은 이름 파일을 교체하세요.';
           { await bkPush(x); const mv = await rotateMine(); doneMsg += '\n받은 파일 전체를 백업 파일에도 복사해 뒀어요 (최근 ' + BK_GENS + '회)' + (mv > 0 ? ', 수정분 ' + mv + '행은 브라우저에도 그대로 남아 있어요' : '') + '.'; }
         }
-      } catch (e) { doneMsg += '\n⚠ .js 자동 다운로드 실패: ' + (e && e.message ? e.message : e) + ' — 맨 아래 ‘이 권 전체 받기’ 버튼으로 직접 받으세요.'; }
+      } catch (e) { doneMsg += '\n⚠ .js 자동 다운로드 실패: ' + (e && e.message ? e.message : e) + ' — 맨 아래 ‘내보내기’ 버튼으로 직접 받으세요.'; }
     }
     { const nb = $('aiAutoDlNow'); const auto_dl_done = doneMsg.indexOf('내려받았어요') >= 0;
       if (nb) nb.hidden = !(okN > 0 && !auto_dl_done);
-      if (nb && !nb.hidden) doneMsg += '\n⬇ ‘자동 코딩 시작’ 옆의 ‘지금까지 .js 받기’ 버튼을 누르면 저장 위치를 골라 ' + (expectedFileName() || '이 권의 파일') + ' 로 저장할 수 있어요.'; }
+      if (nb && !nb.hidden) doneMsg += '\n⬇ ‘시작’ 옆의 ‘내보내기’ 버튼을 누르면 저장 위치를 골라 ' + (expectedFileName() || '이 권의 파일') + ' 로 저장할 수 있어요.'; }
     qMsg(doneMsg);
   }
   async function startAuto(onlyFailed, onlyN) {
@@ -11598,7 +11696,7 @@ function goToLine(viewId, idx) {
     if (pf.status === 404 && gemCfg().rotate) { for (const id of gemPool()) { if (id === pf.model) continue; const r2 = await gemPing(id); if (r2.ok) { gemModelSet(id); gemSave(); pf = r2; break; } } }
     keyRes(pf);
     if (pf.block) { $('aiSettings').open = true; qMsg(pf.msg); return; }
-    autoRun(onlyFailed, onlyN).catch(e => { auto.run = false; $('aiAutoGo').textContent = '자동 코딩 시작'; progEnd({ fatal: true }); qMsg('자동 코딩 중 오류가 나서 멈췄어요: ' + (e && e.message ? e.message : e)); });
+    autoRun(onlyFailed, onlyN).catch(e => { auto.run = false; $('aiAutoGo').textContent = '시작'; progEnd({ fatal: true }); qMsg('자동 코딩 중 오류가 나서 멈췄어요: ' + (e && e.message ? e.message : e)); });
   }
   $('aiAutoGo').addEventListener('click', () => {
     if (auto.run) { autoStop(); return; }
@@ -11618,7 +11716,7 @@ function goToLine(viewId, idx) {
     }
     if (!S.dirty) { inLine.value = ''; fillForm(null); }
     await onWork(false);
-    unsavedSync(); dockSync(); if (!SPEC) loadSpec().then(specSync); // (키가 없을 때의 안내는 ‘자동 코딩 시작’을 눌렀을 때만 설정을 열어 줌 — 열자마자 드롭다운이 입력칸을 가리지 않도록)
+    unsavedSync(); dockSync(); if (!SPEC) loadSpec().then(specSync); // (키가 없을 때의 안내는 ‘시작’을 눌렀을 때만 설정을 열어 줌 — 열자마자 드롭다운이 입력칸을 가리지 않도록)
     if (!(window.matchMedia && matchMedia('(pointer: coarse)').matches)) { const f = document.querySelector('#aiQ .qt'); if (f) f.focus(); }
   };
   window.closeAddInfo = function () { ov.classList.remove('show'); document.documentElement.style.overflow = ''; };
