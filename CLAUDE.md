@@ -1,0 +1,123 @@
+# 서재 (Seojae) — 고전 원문 학습 도구
+
+고전·성경 1차 사료를 **단어별 문법 분석**과 함께 읽는 학습 웹앱. 사용자 중심·공부 중심이 원칙이다.
+수익 목표: 광고(AdSense) → 일 방문자 1,000명 돌파 후 Pro 구독.
+운영자는 호주(멜버른) 거주, 한국어 사용자. **대화·주석·커밋 메시지는 한국어**로 한다.
+
+## 1. 기술 스택 (확정)
+
+- **프레임워크 없음.** 순수 HTML/CSS/JS, 빌드 단계 없음. Next.js/React/Vite로 갈아엎지 않는다.
+- 메인 앱은 단일 파일 `shell.html` (약 820KB, 1만 2천 줄+). CSS·JS가 인라인이다.
+- 원문 데이터는 `data/` 폴더의 `*.js` 파일들이며, 챕터를 열 때 `loadChapterData()`가 `<script>` 태그로 동적 로드한다. (`CHAPTER_DATA_IDS`가 변수명↔파일 매핑)
+- 사용자 데이터(단어장·메모·내 번역·시험기록·큐)는 전부 **브라우저 localStorage**. 서버·계정 없음.
+- 정적 호스팅 전제(Cloudflare Pages). 서버 코드 없음.
+
+## 2. 파일 구조
+
+```
+shell.html       메인 앱 (SPA형, 뷰 전환은 showView())
+index.html       shell.html로 리다이렉트만 함 (SEO에는 불리 — 3단계에서 정리 대상)
+about.html / privacy.html / contact.html   정책 페이지 3종 (AdSense 심사용)
+manifest.json    PWA 매니페스트 (아이콘: img/icon-192.png, icon-512.png, icon-maskable-512.png)
+sw.js            서비스 워커 "해제용". 예전 설치분 정리용이므로 **지우지 말 것**
+data/            작품·권별 분석 데이터 *.js  (Claude Code가 직접 확인할 것)
+classics_data_generation_prompt.md   6개 작품 공통 데이터 생성 규격 (v5)
+iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스어 전용)
+```
+
+## 3. 현재 작품·데이터 상태
+
+| key | 작품 | 언어 | 비고 |
+|---|---|---|---|
+| iliad | 일리아스 | 그리스어 | 1·6·24권 등 일부 분석 완료, 24권 구성 |
+| meta | 변신 이야기 | 라틴어 | 1·14권 데이터 |
+| genesis | 창세기 | 히브리어 | 1장만 (히브리어는 RTL) |
+| cid | 엘 시드의 노래 | 고대 카스티야어 | 1칸타르 |
+| lusiadas | 우스 루지아다스 | 고전 포르투갈어 | 1권 |
+| sanguo | 삼국지연의 | 문언문(중국어) | `gloss_kr` 대신 `meaning` 필드, 병음·훈음 있음 |
+
+- 행 수 테이블은 `LINE_COUNTS`, 학습 가능 챕터는 `STUDY_CHAPTERS`, 작품 매핑은 `EXTRA_WORKS` / `VOCAB_LINE_SOURCES`.
+- 행 객체 스키마: `{ ref, trans, words:[{ g, pos, lemma, principalParts?, parse, gloss_kr, gloss_en, syntax, background, etymology }] }`
+  - `principalParts`는 동사에서 파생된 모든 형태(분사·부정사 포함)에 필수, 6슬롯 `–` 구분, 미상은 `(미상)`.
+  - `ref`는 정확히 `작품명 권.행`. **앱이 ref 끝 숫자로 행을 식별**하므로 끝에 다른 글자를 붙이지 않는다.
+  - 서술 필드(trans/syntax/background/etymology/gloss_kr)는 한국어 문장. 외국어는 삽입 용어로만.
+- **새 데이터 생성은 반드시 위 두 프롬프트 파일의 규칙을 따른다.** 어원은 4요소·4문장 이상·실명 인용(LSJ/Chantraine/Beekes/Frisk), 쪽수·항목번호 날조 금지.
+- 데이터는 AI 생성 초안이다. **정확성이 신뢰의 핵심**이므로 UI에서 "AI 생성 참고 해설"로 구분 표시한다(§5).
+
+## 4. 앱 아키텍처 메모
+
+- 단어 클릭 → `openSheet()` / `renderInfo(w, panel, el, block, memoKey, vocabCtx)`가 패널을 그린다.
+- 행 렌더: `buildLines(linesArr, containerId, ...)` 안의 `fillLine()`. 내 번역 키는 `mytrans::<containerId>::<ref>`, 메모 키는 `memo::…`.
+- 단어장: `localStorage.vocabData` = `{ workKey: { book: [ {ref,wIdx,g,lemma,pos,gloss_kr,parse,principalParts,…} ] } }`. 암기 상태 `vocabMemorized`, 시험 `quizSessions`.
+- "정보 추가" 오버레이(`#aiOverlay`): 새 행 입력·AI 코딩·내보내기. 큐는 `localStorage.aiQueues`.
+  - **원문 목록과 코딩 목록은 완전히 별개**다. 키: 코딩 `work:book`, 원문 `work:book|plain`. `qRestorePlain()`은 의도적으로 `return false` 처리했다(원문→코딩 자동 복사 금지). 되살리지 말 것.
+  - 번호 격자 팝업은 `NumGrid()`. 하나/여러 개 전환은 제거했고, "처음 → 끝 클릭 시 사이 채움 / 선택칸 재클릭 시 해제" 한 가지 동작이다. 코딩 안 된 행(`unc`)은 초록색, "코딩 안 된 행 모두 선택" 버튼 있음. 판정은 `window.__aiIsCoded(n)` (plain 행은 코딩 안 된 것).
+- 폰트는 작품별 클래스(`GREEK_FONT_CLASSES` 등)로 처리.
+- **자동 코딩(`autoRun`)은 시작한 작품·권을 `RUN`으로 고정한다.** 실행 중 `S.book`/`S.storeKey`가 바뀌면 `moved()`가 감지해 즉시 멈추고 아무것도 저장하지 않는다. 실행 중에는 작품·권·행 선택칸을 잠근다(`.ai-running`). (과거 버그: 코딩 도중 권을 바꾸면 4권의 4행이 5권 4행으로 저장돼 5권 데이터 맨 앞에 끼어들었다.) 비동기 저장 코드를 새로 쓸 때는 `S.*`를 저장 시점에 다시 읽지 말고 시작 시점 값을 쓴다.
+
+## 5. 최근 추가된 모듈 (shell.html 맨 아래)
+
+`<style id="sj-patch-css">`, `<script id="sj-patch-js">`, `<script id="sj-layout-js">` 세 블록이 후반 추가분이다. 맨 위 `CFG` 객체에서 설정한다.
+
+- **③ 학습 아웃풋**
+  - 행마다 `❝ 인용·내보내기` 버튼: 범위 선택 → 인용 복사(`Hom. Il. 1.1–3` 형식, NFC 정규화), `.md`, `.docx`(외부 라이브러리 없는 무압축 ZIP 직접 생성, 2단 대역 표, 히브리어 RTL).
+  - Anki: 단어장 첫 화면(전체)·챕터 화면(해당 챕터)에 `.tsv` / `.csv`. 열: 원문형, 원형, 품사·파싱, 주요형, 뜻, 예문, 예문 번역, 언어학 설명, Tags. Anki 가져오기 시 "HTML 허용".
+- **④ 신뢰도·수익화**
+  - 단어 패널을 "사전·형태 정보" / "AI 생성 참고 해설(통사·배경·어원)"로 시각 분리, 각 항목에 `내 해석으로 덮어쓰기`(키 `sjov::<memoKey>::<field>`).
+  - 푸터: About & License / Privacy / Contact 링크, Ko-fi 버튼, 작품별 추천 도서(Amazon **검색 URL** + 제휴 태그, ASIN 날조 없음).
+- `renderInfo`와 `fillLine`에 훅 한 줄씩(`SJ_decoratePanel`, `SJ_makeCiteBtn`)만 걸려 있다. 원본 로직은 건드리지 않았다.
+
+**배포 전에 사람이 채워야 하는 값**
+1. `CFG.kofi` (Ko-fi 주소), `CFG.amazonTag` (Amazon Associates 태그. 가입 가능 여부는 운영자가 직접 확인)
+2. `contact.html`의 이메일
+3. `about.html`의 원문 출처/판본 표(`[확인]` 표시 칸)
+
+## 6. 로드맵 (이 순서, 한 번에 하나씩)
+
+> 원칙: **1단계 ①~④를 하나씩, 이번 주 안에 배포 버튼부터 누른다.** 전부 한꺼번에 하지 않는다.
+
+### 1단계 — 인프라 & 검색 등록
+1. Cloudflare Pages 무료 배포 (정적, 빌드 없음, 출력 디렉터리 = 프로젝트 루트)
+2. 개인 도메인 연결, HTTPS 강제
+3. Cloudflare 무료 봇 차단 활성화 (Bot Fight Mode 등 무료 범위 안에서). 정상 검색봇(Googlebot)이 막히지 않는지 반드시 확인
+4. `sitemap.xml`, `robots.txt` 작성 → Google Search Console 등록·사이트맵 제출
+5. Google AdSense 승인 신청 (정책 페이지 3종 선행 완료). 정산 계좌는 호주 AUD 계좌 연결 — 지급 통화·세금 정보 요건은 AdSense 안내를 직접 확인할 것
+- **알려진 장애물:** 현재 SPA + 인라인 데이터 + `index.html` 리다이렉트 구조라 크롤러가 볼 URL이 거의 없다. 사이트맵에 넣을 **정적 URL 생성**이 사실상 선행 과제다(3단계 "SEO 정적 페이지"와 연결). AdSense 승인에도 불리할 수 있다.
+- `sw.js`(해제용)와 `manifest.json`의 `start_url`·아이콘 경로가 배포 경로에서 깨지지 않는지 확인.
+
+### 2단계 — 콘텐츠 & 다국어 확장
+- 작품 추가 순서: **성경 전체(SBLGNT 헬라어 · OSHB 히브리어) → 삼국지(한문) → 변신 이야기(라틴어) → 엘 시드 → 우스 루지아다스**
+  - 새 언어/작품마다 먼저 **데이터 생성 프롬프트 규격**(신약 헬라어·히브리어 성경용)을 만들고, `WORKS_WITH_*`, `LINE_COUNTS`, `STUDY_CHAPTERS`, `VOCAB_LINE_SOURCES`, 폰트 클래스에 등록한다.
+  - **라이선스:** SBLGNT(SBL & Faithlife)와 OSHB의 현재 이용 조건을 **직접 확인**하고 `about.html`에 출처·조건을 정확히 적는다. 확인 전에 추측으로 적지 않는다.
+- 다국어 URL 분리: `/ko/`(기본), `/en/`, `/es/`, `/pt/`, `/ja/`, `/de/`. UI 문구와 해설 언어를 분리하고 `hreflang`을 단다. 해설 데이터는 언어별로 따로 생성(번역본은 정확성 검수 표시).
+
+### 3단계 — 시각화 & 바이럴
+- `graph.json` 기반 핵심 고전·성경 개념 연결망 시각화 페이지 (Claude Code graphify 스킬 사용). 별도 정적 페이지로 추가, 메인 앱은 건드리지 않는다.
+- SEO 정적 페이지: 데이터 JSON → 행/단어별 정적 HTML 자동 생성 스크립트.
+- 1~2월 신학기 시즌에 맞춰 레딧(r/latin, r/AncientGreek, r/languagelearning)과 15초 화면 녹화 숏폼(틱톡·릴스) 홍보. 각 커뮤니티의 자기홍보 규칙을 먼저 읽을 것.
+
+### 4단계 — Pro 유료 플랜 (일 방문자 1,000명 돌파 **후** 도입)
+- 월 $4.99 / 연 $39.99
+  1. PC·아이패드·폰 실시간 클라우드 동기화 (Supabase, 현재 localStorage 키들을 서버로)
+  2. 출판용 대역 PDF/Word 조판 (③의 .docx 내보내기를 확장)
+  3. 내 전자책(EPUB/PDF) 업로드 리더기
+  4. 100% 광고 제거
+- 광고는 학습 화면에 넣지 않는다. 무료층의 정적 SEO 페이지 하단 위주.
+
+## 7. 작업 규칙 (Claude Code용)
+
+- **기존 기능을 깨지 않는다.** `shell.html`은 거대한 단일 파일이다. 수정은 `str_replace`로 정확한 부분만, 고유 문자열인지 확인하고 한다. 통째로 다시 쓰지 않는다.
+- 수정 후 인라인 스크립트 문법 검사(주석 제거 후 `node --check`), 가능하면 브라우저로 실제 동작 확인.
+- 새 기능은 가능한 한 `sj-patch-*` 블록 쪽에 모으고, 원본 로직에 거는 훅은 최소로.
+- localStorage 키를 바꾸거나 스키마를 바꿀 때는 **마이그레이션**을 같이 쓴다(사용자 단어장·메모가 날아가면 안 됨). 백업 내보내기/가져오기 기능과 호환 유지.
+- 데이터에서 날조 금지: 서지 쪽수·항목번호, 존재 불확실한 PIE 재구, 가짜 ASIN/URL.
+- 외부 요청 없는 구조를 유지한다(오프라인 동작, 개인정보 최소). AdSense·Analytics를 붙이면 `privacy.html`을 같이 갱신한다.
+- 접근성·모바일: 기존이 폰 하단 시트(`word-sheet`) 기준으로 설계돼 있다. 새 UI도 모바일 먼저.
+- 한국어 UI 문구는 짧고 담백하게. 설명 문구를 늘어놓지 않는다(운영자가 정보 추가 화면의 안내문을 의도적으로 걷어냈다).
+
+## 8. 열린 질문 (운영자에게 확인할 것)
+
+- `data/` 폴더의 실제 파일 목록과 각 작품 데이터의 판본·출처
+- 도메인명, Ko-fi 계정, Amazon Associates 가입 가능 여부
+- OSHB·SBLGNT 사용 시 `about.html`에 넣을 정확한 표기 문구
+- 다국어 확장 시 해설 번역을 누가/어떻게 검수할지
