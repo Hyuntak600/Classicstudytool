@@ -12536,13 +12536,14 @@ function ensureDlg() {
   if ($('#sjExpOv')) return;
   var d = document.createElement('div'); d.id = 'sjExpOv'; d.className = 'sj-ov';
   d.innerHTML = '<div class="sj-card" role="dialog" aria-modal="true" aria-label="구절 내보내기"><button class="sj-x" type="button" aria-label="닫기">×</button><h3>구절 내보내기</h3><p class="sj-cite" id="sjCite"></p>' +
-    '<div class="sj-row"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label></div>' +
+    '<div class="sj-row"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label><button type="button" class="sj-link" id="sjAll">권 전체 선택</button></div>' +
     '<div class="sj-row"><label>번역 <select id="sjTr"><option value="mine">내 번역만</option><option value="mine-app">내 번역 (없으면 앱 번역)</option><option value="app">앱 번역</option><option value="none">원문만</option></select></label></div>' +
     '<div class="sj-row sj-btns"><button type="button" id="sjCopy">📋 인용 복사</button><button type="button" id="sjMd">⬇ .md</button><button type="button" id="sjDocx">⬇ .docx</button></div><p class="sj-st" id="sjSt" aria-live="polite"></p></div>';
   document.body.appendChild(d);
   d.addEventListener('click', function (e) { if (e.target === d || e.target.className === 'sj-x') d.classList.remove('show'); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.classList.remove('show'); });
   ['sjFrom', 'sjTo', 'sjTr'].forEach(function (id) { $('#' + id).addEventListener('change', function () { if (id === 'sjFrom' && +$('#sjTo').value < +$('#sjFrom').value) $('#sjTo').value = $('#sjFrom').value; if (id === 'sjTo' && +$('#sjTo').value < +$('#sjFrom').value) $('#sjFrom').value = $('#sjTo').value; refresh(); }); });
+  $('#sjAll').onclick = function () { $('#sjFrom').value = 0; $('#sjTo').value = S.lines.length - 1; refresh(); };
   $('#sjCopy').onclick = doCopy; $('#sjMd').onclick = doMd; $('#sjDocx').onclick = doDocx;
 }
 function trMode() { return $('#sjTr').value; }
@@ -12607,21 +12608,36 @@ async function ankiRows(scopes) {
       var ln = byRef[it.ref], w = ln && ln.words && ln.words[it.wIdx] || {}, ex = '', cite = abbr(sc.book, lineNo(it.ref));
       if (ln) ex = (ln.words || []).map(function (x, i) { var t = esc(nfc(x.g)); return i === it.wIdx ? '<b>' + t + '</b>' : t; }).join((WORK[sc.workKey] || {}).nospace ? '' : ' ') + '<br><small>(' + esc(cite) + ')</small>';
       var ling = [w.syntax ? '<b>통사</b> ' + w.syntax : '', w.background ? '<b>배경</b> ' + w.background : '', w.etymology ? '<b>어원</b> ' + w.etymology : ''].filter(Boolean).join('<br><br>');
-      rows.push([
-        esc(nfc(it.g)), esc(nfc(it.lemma || '')), esc([it.pos, it.parse].filter(Boolean).join(' · ')), esc(nfc(it.principalParts || it.root || '')),
-        esc(nfc((it.gloss_kr || '') + (it.gloss_en ? ' (' + it.gloss_en + ')' : ''))), ex, esc(ln && ln.trans || ''), ling, sc.workKey + '_' + sc.book
-      ]);
+      var memo = '';
+      try {
+        var cc = STUDY_CHAPTERS.find(function (c) { return c.workKey === sc.workKey && c.book === Number(sc.book); });
+        if (cc) memo = localStorage.getItem('memoc::' + cc.containerId + '::' + it.ref + '::' + it.wIdx);
+        if (memo === null && !(typeof isAmbigLegacyRef === 'function' && isAmbigLegacyRef(it.ref))) memo = localStorage.getItem('memo::' + it.ref + '::' + it.wIdx);
+      } catch (e) { memo = ''; }
+      memo = (memo || '').trim();
+      var meaning = esc(nfc((it.gloss_kr || '') + (it.gloss_en ? ' (' + it.gloss_en + ')' : '')));
+      var front = '<div style="font-size:1.5em"><b>' + esc(nfc(it.g)) + '</b></div>' + (ex ? '<br>' + ex : '');
+      var back = [
+        '<b>' + esc(nfc(it.lemma || '')) + '</b>',
+        esc([it.pos, it.parse].filter(Boolean).join(' · ')),
+        it.principalParts || it.root ? esc(nfc(it.principalParts || it.root)) : '',
+        '<b>뜻</b> ' + meaning,
+        ln && ln.trans ? '<b>예문 번역</b> ' + esc(ln.trans) : '',
+        ling,
+        memo ? '<b>내 메모</b> ' + esc(memo).replace(/\n/g, '<br>') : ''
+      ].filter(Boolean).join('<br>');
+      rows.push([front, back, sc.workKey + '_' + sc.book]);
     });
   }
   return rows;
 }
-var AH = ['앞면(원문형)', '원형', '품사·파싱', '주요형/어근', '뜻', '예문', '예문 번역', '언어학 설명', 'Tags'];
+var AH = ['앞면', '뒷면', 'Tags'];
 function flat(t, tsv) { t = String(t).replace(/\r?\n/g, '<br>'); return tsv ? t.replace(/\t/g, ' ') : t; }
 async function ankiDownload(scopes, kind, st) {
   var rows = await ankiRows(scopes);
   if (!rows.length) { st('저장된 단어가 없어요.'); return; }
   var out, tsv = kind === 'tsv';
-  if (tsv) out = '#separator:tab\n#html:true\n#columns:' + AH.join('\t') + '\n#tags column:9\n' + rows.map(function (r) { return r.map(function (c) { return flat(c, true); }).join('\t'); }).join('\n') + '\n';
+  if (tsv) out = '#separator:tab\n#html:true\n#columns:' + AH.join('\t') + '\n#tags column:3\n' + rows.map(function (r) { return r.map(function (c) { return flat(c, true); }).join('\t'); }).join('\n') + '\n';
   else out = '\ufeff' + [AH].concat(rows).map(function (r) { return r.map(function (c) { return '"' + flat(c, false).replace(/"/g, '""') + '"'; }).join(','); }).join('\r\n') + '\r\n';
   download('seojae_anki_' + new Date().toISOString().slice(0, 10) + '.' + kind, tsv ? 'text/tab-separated-values;charset=utf-8' : 'text/csv;charset=utf-8', out);
   st(rows.length + '개 단어를 내려받았어요. Anki에서 가져올 때 "HTML 허용"을 켜 주세요.');
@@ -12644,6 +12660,7 @@ function initAnki() {
 /* ---------- ④-1 단어 패널: 사전·형태 정보 vs AI 해설 분리 + 내 해석 덮어쓰기 ---------- */
 var AIF = { 'Syntax 분석': 'syntax', '배경': 'background', '어원': 'etymology' };
 window.SJ_decoratePanel = function (panel, w, memoKey) {
+  return; /* 단어 패널은 원래 모양 그대로 둔다 (AI 박스·덮어쓰기 버튼 사용 안 함) */
   try {
     var labs = [].slice.call(panel.querySelectorAll('.field-label')).filter(function (l) { return AIF[l.textContent.trim()]; });
     var row = panel.querySelector('.pos-vocab-row');
