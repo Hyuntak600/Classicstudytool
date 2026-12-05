@@ -4002,8 +4002,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                   <div class="ai-adv-body">
                 <div class="ai-more-grp"><b>목록</b>
                   <button type="button" class="ai-link" id="aiAutoFailed">재시도</button>
-                  <button type="button" class="ai-link" id="aiQDone" title="저장·코딩이 끝난 행만 목록에서 지워요">정리</button>
-                  <button type="button" class="ai-link ai-danger" id="aiQClear" title="목록 전체를 지워요 (저장된 행과 data 파일은 그대로)">지우기</button>
+                  <button type="button" class="ai-link ai-danger" id="aiQClear" title="코딩·내보내기가 끝난 행만 목록에서 지워요 (실패·내보내기 전 행은 그대로)">지우기</button>
                 </div>
                 <div class="ai-more-grp"><b>내보내기</b>
                   <button type="button" class="ai-link" id="aiExpSave" hidden title="원본 .js 파일을 골라서 덮어써요">덮어쓰기</button>
@@ -4101,7 +4100,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 #aiOverlay #aiSaveBar #aiExpDl{display:none!important}
 .ai-q.is-stripped .qt{box-shadow:inset 3px 0 0 var(--ok)}
 .ai-q.is-stripped .qs{white-space:nowrap}
-.ai-overlay[data-how="plain"] .ai-q .qa,.ai-overlay[data-how="plain"] .ai-q [data-act="auto"],.ai-overlay[data-how="plain"] .ai-q [data-act="go"],.ai-overlay[data-how="plain"] #aiQInfo [data-act="clearmine"],.ai-overlay[data-how="plain"] #aiQDone{display:none!important}
+.ai-overlay[data-how="plain"] .ai-q .qa,.ai-overlay[data-how="plain"] .ai-q [data-act="auto"],.ai-overlay[data-how="plain"] .ai-q [data-act="go"],.ai-overlay[data-how="plain"] #aiQInfo [data-act="clearmine"]{display:none!important}
 .ai-overlay:not([data-how="plain"]) .ai-plain-only{display:none!important}
 .ai-overlay[data-how="plain"] #aiDockBtns .ai-main-act:not(.ai-plain-act),.ai-overlay[data-how="plain"] #aiDockTxt{display:none}
 .ai-overlay:not([data-how="plain"]) #aiDockBtns .ai-plain-act{display:none}
@@ -4135,10 +4134,10 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 </div>
 <div class="ai-qinfo" id="aiQInfo" hidden></div>
           <div id="aiQ"></div>
-          <div class="ai-go" id="aiPlainWrap"><p class="ai-hint">① 원문을 붙여넣고 → ② ‘저장’ (이 브라우저에 확정 저장) → ③ ‘내보내기’ (data 파일로 받기) → ④ ‘지우기’로 이 목록만 지우고 다음 행을 이어서 넣으세요. 지워도 저장된 원문과 data 파일은 그대로예요.</p><div class="ai-main-act ai-plain-act"><button type="button" class="ai-btn ai-primary" id="aiPlainGo">저장</button><button type="button" class="ai-btn" id="aiPlainDl">내보내기</button><button type="button" class="ai-btn" id="aiQClearAll" hidden>지우기</button></div></div>
+          <div class="ai-go" id="aiPlainWrap"><p class="ai-hint">① 원문을 붙여넣고 → ② ‘저장’ (이 브라우저에 확정 저장) → ③ ‘내보내기’ (data 파일로 받기) → ④ ‘지우기’로 저장·내보내기가 끝난 행만 목록에서 지우고 다음 행을 이어서 넣으세요. 내보내기 전 행은 남아요.</p><div class="ai-main-act ai-plain-act"><button type="button" class="ai-btn ai-primary" id="aiPlainGo">저장</button><button type="button" class="ai-btn" id="aiPlainDl">내보내기</button><button type="button" class="ai-btn" id="aiQClearAll" hidden>지우기</button></div></div>
           <div class="ai-go" id="aiGoWrap">
-            <p class="ai-hint">① 원문을 붙여넣고 → ② ‘시작’(또는 ‘알아서 끝까지’)으로 코딩 (행마다 이 브라우저에 자동 저장돼요) → ③ ‘내보내기’로 파일 받기 → ④ ‘지우기’로 이 목록만 지우고 다음 행을 이어서 넣으세요. 지워도 저장된 행과 data 파일은 그대로예요.</p>
-            <div class="ai-main-act"><button type="button" class="ai-btn ai-primary" id="aiAutoGo">시작</button><button type="button" class="ai-btn" id="aiAutoSmart" title="아직 코딩 안 된 행을 전부 알아서 처리해요. 실패하면 바로 다음 행으로 넘어가고, 끝나면 실패한 행을 자동으로 다시 돌려요 (최대 3번)">알아서 끝까지</button><button type="button" class="ai-btn" id="aiAutoDlNow">내보내기</button><button type="button" class="ai-btn" id="aiAutoClear" hidden>지우기</button></div>
+            <p class="ai-hint">① 원문을 붙여넣고 → ② ‘코딩’으로 끝까지 코딩 (행마다 이 브라우저에 자동 저장돼요) → ③ ‘내보내기’로 파일 받기 → ④ ‘지우기’로 코딩·내보내기가 끝난 행만 목록에서 지우고 다음 행을 이어서 넣으세요. 실패한 행과 내보내기 전 행은 남아요.</p>
+            <div class="ai-main-act"><button type="button" class="ai-btn ai-primary" id="aiAutoGo" title="아직 코딩 안 된 행을 전부 알아서 처리해요. 실패하면 바로 다음 행으로 넘어가고, 끝나면 실패한 행을 자동으로 다시 돌려요">코딩</button><button type="button" class="ai-btn" id="aiAutoDlNow">내보내기</button><button type="button" class="ai-btn" id="aiAutoClear" hidden>지우기</button></div>
             <div class="ai-prog" id="aiProg" hidden>
               <div class="ai-prog-top"><b id="aiProgTxt">0 / 0행</b><span id="aiProgEta"></span></div>
               <div class="ai-prog-bar" aria-hidden="true"><i class="ok" id="aiProgOk"></i><i class="bad" id="aiProgBad"></i></div>
@@ -5297,9 +5296,59 @@ function normalizeChapterData(data, ctxLabel) {
    없는 ref는 행 번호 순서에 맞게 끼워 넣는다. */
 const USER_LINES_KEY = 'userLines';
 const __baseLines = {};
-function loadUserLines() { try { return JSON.parse(localStorage.getItem(USER_LINES_KEY) || '{}') || {}; } catch (e) { return {}; } }
+/* 저장 위치: IndexedDB('classicsUserData' · 'kv' · 'userLines'). localStorage는 약 5MB뿐이라 코딩한 행이 쌓이면 가득 차서,
+   수정본은 용량이 훨씬 큰 IndexedDB에 둔다. 화면 코드는 예전처럼 동기 함수(loadUserLines/saveUserLines)를 쓰므로
+   전체를 메모리에 글(문자열)로 들고 있다가 IndexedDB에 잠깐 모아 쓴다. 예전 localStorage 'userLines'는 처음 열 때 IndexedDB로 옮기고 지운다.
+   IndexedDB를 못 쓰는 브라우저면 예전처럼 localStorage에 저장한다. */
 var __ulVer = 0;   // 수정본이 저장될 때마다 올라가는 번호 (정보 추가 목록이 상태를 다시 계산할 때 쓴다)
-function saveUserLines(o) { try { localStorage.setItem(USER_LINES_KEY, JSON.stringify(o)); __ulVer++; return true; } catch (e) { return false; } }
+var __ulStr = null, __ulReady = false, __ulLS = false, __ulErr = false, __ulT = 0, __ulDirtyFlag = false, __ulBusy = Promise.resolve();
+const __ulWaiters = [];
+function __ulWhenReady(f) { if (__ulReady) f(); else __ulWaiters.push(f); }
+function __ulIdb() { return new Promise((res, rej) => { if (!window.indexedDB) { rej(new Error('no idb')); return; } const q = indexedDB.open('classicsUserData', 1); q.onupgradeneeded = () => { q.result.createObjectStore('kv'); }; q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); }
+async function __ulPut(str) { const d = await __ulIdb(); try { await new Promise((res, rej) => { const t = d.transaction('kv', 'readwrite'); t.objectStore('kv').put(str, USER_LINES_KEY); t.oncomplete = () => res(); t.onerror = () => rej(t.error); t.onabort = () => rej(t.error); }); } finally { d.close(); } }
+async function __ulGet() { const d = await __ulIdb(); try { const v = await new Promise((res, rej) => { const q = d.transaction('kv').objectStore('kv').get(USER_LINES_KEY); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); return typeof v === 'string' ? v : null; } finally { d.close(); } }
+function __ulFlush() {   // 모아 둔 수정본을 지금 IndexedDB에 쓴다. 끝나면 resolve되는 Promise
+  clearTimeout(__ulT); __ulT = 0;
+  if (!__ulDirtyFlag || __ulStr == null) return __ulBusy;
+  __ulDirtyFlag = false; const s = __ulStr;
+  __ulBusy = __ulBusy.then(() => __ulPut(s)).catch(e => { __ulDirtyFlag = true; if (!__ulErr) { __ulErr = true; alert('수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요: ' + (e && e.message ? e.message : e) + '\n\n잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.'); } });
+  return __ulBusy;
+}
+function loadUserLines() {
+  let s = __ulStr;
+  if (s == null && !__ulReady) { try { s = localStorage.getItem(USER_LINES_KEY); } catch (e) {} }   // 아직 IndexedDB를 읽는 중이면 예전 값을 잠깐 보여 준다
+  try { return JSON.parse(s || '{}') || {}; } catch (e) { return {}; }
+}
+function saveUserLines(o) {
+  let str; try { str = JSON.stringify(o); } catch (e) { return false; }
+  if (__ulLS) { try { localStorage.setItem(USER_LINES_KEY, str); __ulStr = str; __ulVer++; return true; } catch (e) { return false; } }
+  if (!__ulReady) return false;
+  __ulStr = str; __ulVer++; __ulDirtyFlag = true; clearTimeout(__ulT); __ulT = setTimeout(__ulFlush, 400);
+  return true;
+}
+function __ulImport(str, merge) {   // 백업 파일의 수정본을 합치거나(merge) 바꾼다. 끝나면 resolve되는 Promise
+  let next;
+  try { next = merge ? mergeUserLinesStore(__ulStr != null ? __ulStr : '{}', str) : str; JSON.parse(next || '{}'); } catch (e) { return Promise.reject(new Error('수정본 내용을 읽지 못했어요')); }
+  if (__ulLS) { try { localStorage.setItem(USER_LINES_KEY, next); __ulStr = next; __ulVer++; return Promise.resolve(); } catch (e) { return Promise.reject(e); } }
+  __ulStr = next; __ulVer++; __ulDirtyFlag = true; return __ulFlush();
+}
+addEventListener('pagehide', () => { if (__ulT) __ulFlush(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden && __ulT) __ulFlush(); });
+(async function __ulBoot() {
+  let legacy = null; try { legacy = localStorage.getItem(USER_LINES_KEY); } catch (e) {}
+  let cur = null, idbOk = true;
+  try { cur = await __ulGet(); } catch (e) { idbOk = false; }
+  if (!idbOk) { __ulLS = true; __ulStr = legacy; }
+  else {
+    __ulStr = legacy ? (cur ? mergeUserLinesStore(legacy, cur) : legacy) : cur;
+    if (legacy) {   // 예전 localStorage 값을 IndexedDB로 옮기고, 잘 옮겨졌을 때만 지운다
+      try { await __ulPut(__ulStr || '{}'); try { localStorage.removeItem(USER_LINES_KEY); } catch (e) {} }
+      catch (e) { __ulLS = true; }
+    }
+  }
+  __ulReady = true; __ulVer++;
+  __ulWaiters.splice(0).forEach(f => { try { f(); } catch (e) {} });
+})();
 function refLineNo(ref) { const m = String(ref || '').match(/(\d+)(?:\s*[-–]\s*\d+)?\s*$/); return m ? parseInt(m[1], 10) : NaN; }  // 앞 글자(작품·권 표기)가 틀려도 행 번호만 읽는다. 323-4 같은 합친 행은 323
 /* ---------- 행 표기 통일 ----------
    data 의 ref 문자열은 'Iliad 1.302', 'Metamorphoses 571', 'Verg. Aen. 2.561'처럼 앞부분(작품·권)이 제각각일 수 있다.
@@ -7846,6 +7895,7 @@ function collectBackupData() {
     if (key === 'aiGem') { try { const o = JSON.parse(val); delete o.key; val = JSON.stringify(o); } catch (e) {} }   // API 키는 백업 파일에 넣지 않는다
     data[key] = val;
   }
+  if (__ulStr) data[USER_LINES_KEY] = __ulStr;   // 수정본은 IndexedDB에 있어서 따로 넣는다
   return data;
 }
 // 백업 내용을 사람이 읽을 수 있게 요약한다 (가져오기 전 확인창·내보낸 뒤 안내에 쓴다)
@@ -7947,12 +7997,12 @@ function importAllData(file) {
     if (!merge) { try { saveJsonFile('classics-study-before-import-' + new Date().toISOString().slice(0, 10) + '.json', { app: 'classics-study-tool', version: 2, exportedAt: new Date().toISOString(), data: collectBackupData() }); } catch (e) {} }
     try {
       if (merge) {
-        Object.keys(data).forEach(key => { if (SKIP.indexOf(key) < 0) localStorage.setItem(key, key === USER_LINES_KEY ? mergeUserLinesStore(localStorage.getItem(key), data[key]) : mergeStored(localStorage.getItem(key), data[key])); });
+        Object.keys(data).forEach(key => { if (SKIP.indexOf(key) < 0 && key !== USER_LINES_KEY) localStorage.setItem(key, mergeStored(localStorage.getItem(key), data[key])); });
       } else {
         // API 키는 백업 파일에 없으므로, 전체 대체로 지워지지 않게 현재 값을 다시 넣어 준다
         let myKey = null; try { myKey = JSON.parse(snap.aiGem || '{}').key || null; } catch (e) {}
         localStorage.clear();
-        Object.keys(data).forEach(key => localStorage.setItem(key, data[key]));
+        Object.keys(data).forEach(key => { if (key !== USER_LINES_KEY) localStorage.setItem(key, data[key]); });
         SKIP.forEach(k => { if (!(k in data) && snap[k] != null) localStorage.setItem(k, snap[k]); });
         if (myKey) { let o = {}; try { o = JSON.parse(localStorage.getItem('aiGem') || '{}') || {}; } catch (e) {} o.key = myKey; localStorage.setItem('aiGem', JSON.stringify(o)); }
         else if (!('aiGem' in data) && snap.aiGem != null) localStorage.setItem('aiGem', snap.aiGem);
@@ -7962,8 +8012,9 @@ function importAllData(file) {
       alert('가져오는 중 저장 공간이 부족하거나 문제가 생겼어요. ' + (ok ? '가져오기 전 상태로 되돌렸어요. 필요 없는 메모·수정분 백업을 정리한 뒤 다시 시도하세요.' : '되돌리기에도 실패했어요. 방금 내려받은 안전 백업 파일을 다시 가져와 주세요.'));
       return;
     }
-    alert('가져오기가 완료되었습니다 (' + sum.text + '). 페이지를 새로고침합니다.');
-    location.reload();
+    const finish = () => { alert('가져오기가 완료되었습니다 (' + sum.text + '). 페이지를 새로고침합니다.'); location.reload(); };
+    if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => alert('수정본(IndexedDB)을 가져오지 못했어요: ' + (e && e.message ? e.message : e) + '\n나머지 내용은 가져왔어요.'));
+    else finish();
   };
   reader.onerror = () => alert('파일을 읽는 중 문제가 발생했습니다.');
   reader.readAsText(file);
@@ -8911,10 +8962,13 @@ function addUserChapter(workKey, book) {   // 정보 추가에서 새 권의 첫
     }
   } catch (e) {}   // 서재에서 칸을 눌러 data 파일이 확인된 권
   // 예전에 '임시(draft)'로만 저장돼 있던 새 권의 행도 챕터로 올린다
-  try {
-    const st = loadUserLines();
-    Object.keys(st).forEach(k => { const mm = k.match(/^draft:([a-z]+):(\d+)$/); if (mm && st[k] && Object.keys(st[k]).length) addUserChapter(mm[1], parseInt(mm[2], 10)); });
-  } catch (e) {}
+  function promoteDrafts() {
+    try {
+      const st = loadUserLines();
+      Object.keys(st).forEach(k => { const mm = k.match(/^draft:([a-z]+):(\d+)$/); if (mm && st[k] && Object.keys(st[k]).length) addUserChapter(mm[1], parseInt(mm[2], 10)); });
+    } catch (e) {}
+  }
+  promoteDrafts(); __ulWhenReady(promoteDrafts);
 })();
 
 // 챕터마다: 글꼴 목록 채우기 + 번역 토글/모두 닫기/맨 위로 + 글꼴 선택기 연결
@@ -10272,13 +10326,25 @@ function goToLine(viewId, idx) {
   // 일괄 입력: 행마다 앞에 번호 칸. 줄 끝에서 Enter → 그 행이 확정되고 다음 번호의 새 행이 열린다.
   // 여러 줄을 붙여넣으면 번호가 이어서 붙는다. ‘코딩’을 누르면 아래 입력 폼으로 그 행이 넘어간다.
   const qEl = $('aiQ'), QKEY = 'aiQueues';
-  let Q = [], qKey = '', qi = -1;
+  let Q = [], qKey = '', qi = -1;   // Q = 지금 화면에 보이는 목록 (코딩 탭이면 코딩 목록, 원문 탭이면 원문 목록)
   const qStore = () => { try { return JSON.parse(localStorage.getItem(QKEY) || '{}') || {}; } catch (e) { return {}; } };
+  // 코딩 목록과 원문 목록은 서로 다른 목록이다: 저장 키만 다르게('…|plain') 두고 메모리에는 둘 다 들고 있어서, 코딩이 돌아가는 동안에도 원문 탭에서 따로 입력·저장·지우기를 할 수 있다
+  const QS = {};
+  const qMode = () => (ov.dataset.how === 'ai' ? 'ai' : 'plain');
+  const qBaseKey = () => S.work.key + ':' + (isNaN(S.book) ? '' : S.book);
+  const qFullKey = () => qBaseKey() + (qMode() === 'plain' ? '|plain' : '');
+  const qAiKey = () => S.work.key + ':' + (isNaN(S.book) ? '' : S.book);
+  function qGetQ(key) {
+    if (!QS[key]) QS[key] = isNaN(S.book) ? [] : (qStore()[key] || []).map(r => ({ n: String(r.n), t: String(r.t), d: !!r.d, f: !!r.f, auto: !!r.auto, redo: !!r.redo, strip: r.strip ? String(r.strip) : '' }));
+    return QS[key];
+  }
+  const qAiQueue = () => qGetQ(qAiKey());   // 자동 코딩이 보는 목록 (화면이 원문 탭이어도 코딩 목록)
+  const qLookup = n => qAiQueue().find(r => parseInt(r.n, 10) === n && r.t && r.t.trim()) || Q.find(r => parseInt(r.n, 10) === n && r.t && r.t.trim());
   let _qSaveT = 0, _dupMap = null;
   function qSaveNow() {
     clearTimeout(_qSaveT); _qSaveT = 0;
-    const s = qStore(), rows = Q.filter(r => r.t.trim()).map(r => Object.assign({}, r, { force: undefined }));
-    if (rows.length) s[qKey] = rows; else delete s[qKey];
+    const s = qStore();
+    Object.keys(QS).forEach(k => { const rows = QS[k].filter(r => r.t.trim()).map(r => Object.assign({}, r, { force: undefined })); if (rows.length) s[k] = rows; else delete s[k]; });
     try { localStorage.setItem(QKEY, JSON.stringify(s)); } catch (e) {}
   }
   // 글자를 칠 때마다 저장소 전체를 읽고 쓰면 느려지므로 잠깐 모았다가 한 번만 쓴다 (창을 닫거나 탭을 떠날 때는 바로 쓴다)
@@ -10393,15 +10459,14 @@ function goToLine(viewId, idx) {
   }
   // 이 권의 현황 줄 + 브라우저에만 저장된 행 지우기
   function qInfoBar() {
-    { const cn = isNaN(S.book) ? 0 : Q.filter(r => r.t.trim()).length; [$('aiQClearAll'), $('aiAutoClear')].forEach(ca => { if (ca) { ca.hidden = !cn; ca.textContent = '지우기'; ca.title = '이 목록 ' + cn + '행만 지워요 (저장된 행과 data 파일은 그대로)'; } }); }
+    { const cn = isNaN(S.book) ? 0 : Q.filter(r => r.t.trim()).length; [$('aiQClearAll'), $('aiAutoClear')].forEach(ca => { if (ca) { ca.hidden = !cn; ca.textContent = '지우기'; ca.title = '코딩·내보내기가 끝난 행만 목록에서 지워요 (실패·내보내기 전 행은 그대로)'; } }); }
     const el = $('aiQInfo'); if (!el) return;
     // ‘코딩된 행 치우기’ 버튼은 이 줄 안으로 옮겨 오는데, 줄을 비우기 전에 먼저 붙잡아 둔다 (비우면 문서에서 떨어져 영영 못 찾게 됨)
-    const qd = $('aiQDone') || el.querySelector('#aiQDone');
+    const qd = null;
     if (isNaN(S.book) || !S.storeKey) { el.hidden = true; el.dataset.k = ''; return; }
     const ob = S.ch && (window.__origBaseRefs || {})[S.ch.dataVar], base = S.ch ? (ob ? ob.size : (__baseLines[S.ch.dataVar] || []).length) : 0, mine = Object.keys(mineMap()).length;
     const done = Q.filter(r => r.t.trim() && qState(r)[1] === 'done').length, plainN = Object.keys(mineMap()).filter(k => mineMap()[k] && mineMap()[k].plain).length;
     const clearable = Q.filter(r => { const c = qState(r)[1]; return c === 'ok' || c === 'done'; }).length;
-    if (qd) { qd.textContent = '정리'; qd.title = '저장·코딩이 끝난 행만 목록에서 지워요' + (clearable ? ' (' + clearable + '행)' : ''); }
     // 내용이 그대로면 다시 그리지 않는다: 1초마다 버튼을 떼었다 붙이면 누르는 사이에 버튼이 바뀌어 클릭이 씹혀서 두 번 눌러야 했다
     const plainRows = Q.filter(r => r.t.trim() && qState(r)[1] === 'plain').length;
     const key = [S.storeKey, base, mine, done, clearable, plainN, plainRows].join('|');
@@ -10410,7 +10475,6 @@ function goToLine(viewId, idx) {
     const t = document.createElement('span'); t.innerHTML = '이 ' + S.work.unit + ' — data 파일에 코딩된 행 <b>' + base + '</b>개 · 이 브라우저에만 저장된 행 <b>' + mine + '</b>개'
       + (plainN ? ' · 그중 <b>원문만 저장 ' + plainN + '행</b>(코딩하면 채워져요)' : '') + (done ? ' · 목록의 <b>이미 코딩됨 ' + done + '행</b>은 자동 코딩에서 건너뛰어요' : '');
     el.appendChild(t);
-    if (qd) el.appendChild(qd);   // ⋯ 메뉴에 있던 ‘코딩된 행 치우기’를 저장분 지우기 바로 옆으로
     if (mine) { const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-link ai-danger'; b.dataset.act = 'clearmine'; b.textContent = '삭제'; b.title = '이 브라우저에 저장된 ' + mine + '행을 삭제해요 (data 파일은 그대로)'; el.appendChild(b); }
     el.hidden = false;
   }
@@ -10465,10 +10529,10 @@ function goToLine(viewId, idx) {
   function qSync() {
     if (window.__aiViewSoon) window.__aiViewSoon();
     if (Date.now() - specAt > 30000) loadSpec();
-    const key = S.work.key + ':' + (isNaN(S.book) ? '' : S.book);
+    const key = qFullKey();
     if (key !== qKey) {
-      qKey = key; qi = -1;
-      Q = isNaN(S.book) ? [] : (qStore()[key] || []).map(r => ({ n: String(r.n), t: String(r.t), d: !!r.d, f: !!r.f, auto: !!r.auto, redo: !!r.redo, strip: r.strip ? String(r.strip) : '' }));
+      qKey = key; qi = -1; _dupMap = null;
+      Q = isNaN(S.book) ? [] : qGetQ(key);
       qRestKey = ''; qRestorePlain(); qRender();
     } else {
       if (qRestorePlain()) { qRender(); return; }
@@ -10652,21 +10716,31 @@ function goToLine(viewId, idx) {
       else { b.closest('.ai-q').remove(); qEl.querySelectorAll('.ai-q').forEach((x, k) => { x.dataset.i = String(k); paintQ(x, k); }); qInfoBar(); }
     }
   });
+  // 목록에서 지워도 되는 행: 코딩(또는 원문 저장)이 끝났고, 그 내용이 data 파일에 있거나 내보내기까지 된 행. 실패·미저장·내보내기 전 행은 남긴다
+  function qExportedRow(r) {
+    const inf = qInfo(r); if (!inf || !inf.found || r.force) return false;
+    const c = qState(r)[1]; if (c !== 'ok' && c !== 'done' && c !== 'plain') return false;
+    if (!inf.mine) return true;
+    const ex = (expLoad()[S.storeKey] || {})[inf.ref];
+    return ex === lineSig(mineMap()[inf.ref]);
+  }
   function qClearAll() {
-    if (auto.run) { qMsg('자동 코딩이 진행 중이에요. 끝나거나 멈춘 뒤에 지워 주세요.'); return; }
+    if (auto.run && qMode() === 'ai') { qMsg('자동 코딩이 진행 중이에요. 끝나거나 멈춘 뒤에 지워 주세요. (원문 탭의 목록은 지금도 지울 수 있어요)'); return; }
     if (busyMsg()) return;
     if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
     const rows = Q.filter(r => r.t.trim()); if (!rows.length) { qMsg('지울 행이 없어요.'); return; }
-    const loose = rows.filter(r => { const c = qState(r)[1]; return c !== 'ok' && c !== 'done' && c !== 'plain'; }).length;
-    // 저장된 행(원문 저장·코딩·파일에 있음)뿐이면 잃을 게 없으니 묻지 않는다. 저장 안 한 글이 섞였을 때만 확인
-    if (loose && !confirm('아직 저장하지 않은 글 ' + loose + '행이 사라져요. 그래도 지울까요?\n(저장된 행과 data 파일은 그대로예요)')) return;
-    Q.length = 0; qi = -1; qRestKey = S.work.key + ':' + S.book; qSave(); qRender(0);   // 빈 칸에 커서를 두고, 번호는 저장된 마지막 행 다음부터 이어진다
-    qMsg('목록 ' + rows.length + '행을 지웠어요. 저장된 행과 data 파일은 그대로예요 — 다음 원문을 붙여넣으세요.');
+    const gone = new Set(rows.filter(qExportedRow));
+    const failN = rows.filter(r => !gone.has(r) && qState(r)[1] === 'warn' && r.f).length;
+    const waitN = rows.filter(r => !gone.has(r) && qInfo(r) && qInfo(r).mine && (qState(r)[1] === 'ok' || qState(r)[1] === 'plain')).length;
+    const tail = (failN ? ' 실패 ' + failN + '행' : '') + (waitN ? (failN ? ',' : '') + ' 내보내기 전 ' + waitN + '행' : '');
+    const what = qMode() === 'ai' ? '코딩' : '저장';
+    if (!gone.size) { qMsg('지울 행이 없어요. ' + what + '이 끝나고 내보내기까지 한 행만 지워져요.' + (tail ? ' (남은 행:' + tail + ')' : '')); return; }
+    { const keep = Q.filter(r => r.t.trim() && !gone.has(r)); Q.length = 0; keep.forEach(r => Q.push(r)); }
+    qi = -1; qRestKey = S.work.key + ':' + S.book; qSave(); qRender(Q.length);
+    qMsg(what + '·내보내기가 끝난 ' + gone.size + '행을 목록에서 지웠어요.' + (tail ? ' 남겨 둔 행:' + tail + '.' : '') + ' 저장된 행과 data 파일은 그대로예요.');
   }
   $('aiQClearAll').addEventListener('click', qClearAll);
   $('aiAutoClear').addEventListener('click', qClearAll);
-  $('aiQDone').addEventListener('click', () => { Q = Q.filter(r => { const c = qState(r)[1]; return c !== 'ok' && c !== 'done'; }); qi = -1; qSave(); qRender(); });
-  $('aiQDone').textContent = '정리';
   // 이미 코딩된 행을 다시 코딩해 덮어쓸지: 행마다 직접 눌러야 허용된다
   function qForce(i) {
     const r = Q[i], inf = qInfo(r); if (!inf || !inf.found) return;
@@ -10817,7 +10891,7 @@ function goToLine(viewId, idx) {
       words.forEach(x => normalizeWordFields(x, 'import ' + want));
       const line = Object.assign({ ref: want }, it, { ref: want, trans: String(it.trans || ''), words });
       mine[want] = line; saved.push(line);
-      const row = Q.find(r => parseInt(r.n, 10) === n && r.t.trim());
+      const row = qAiQueue().find(r => parseInt(r.n, 10) === n && r.t.trim());
       if (row) { row.d = true; row.force = false; }
       if (row && strip(row.t) !== strip(words.map(x => x.g).join(''))) warn.push(n);
     });
@@ -11058,6 +11132,22 @@ function goToLine(viewId, idx) {
   async function bkDrop(ref) {   // 일부러 지운 행이 다음 .js 받기 때 백업에서 되살아나지 않게 표시
     const key = S.storeKey, e = key ? await bkEntry(key) : null; if (!e || !bkGens(e).length) return;
     e.dropped = Object.assign({}, e.dropped || {}); e.dropped[ref] = 1; await bkStore.put(e);
+  }
+  // 브라우저 저장 공간이 모자랄 때: 이미 파일로 내보냈고 백업에도 들어 있는 행만 브라우저에서 비운다 (파일·백업에는 그대로). 반환: 비운 행 수
+  async function freeExportedRows() {
+    const key = S.storeKey; if (!key) return 0;
+    const e = await bkEntry(key, true), g = bkGens(e)[0]; if (!g) return 0;
+    const have = new Set(bkRows(g).map(l => l && l.ref));
+    const store = loadUserLines(), ex = expLoad(), exk = Object.assign({}, ex[key] || {}), ch = S.ch;
+    let n = 0;
+    [key, ch ? 'draft:' + ch.workKey + ':' + ch.book : null].forEach(k => {
+      const m = k && store[k]; if (!m) return;
+      Object.keys(m).forEach(ref => { if (exk[ref] && exk[ref] === lineSig(m[ref]) && have.has(ref)) { delete m[ref]; delete exk[ref]; n++; } });
+      if (!Object.keys(m).length) delete store[k];
+    });
+    if (!n || !saveUserLines(store)) return 0;
+    ex[key] = exk; expSave(ex);
+    return n;
   }
   async function rotateMine() {   // 이번에 받은 행을 ‘파일로 받은 행’으로 표시한다 (수정분은 브라우저에 그대로 둠). 반환: 표시한 행 수
     const key = S.storeKey, fresh = freshRows(key), n = Object.keys(fresh).length;
@@ -11333,7 +11423,7 @@ function goToLine(viewId, idx) {
   let viewT = 0;
   function viewReview(row) {
     if (row && row.plain) return { hard: [], soft: [] };   // 원문만 저장한 행은 검사하지 않음   // checkLine(자동 코딩이 쓰는 검사)로 저장된 행을 다시 본다 → { hard, soft }
-    const n = refLineNo(row.ref), q = Q.find(r => parseInt(r.n, 10) === n && r.t && r.t.trim());
+    const n = refLineNo(row.ref), q = qLookup(n);
     const words = Array.isArray(row.words) ? row.words : [];
     const src = q ? String(q.t).normalize('NFC') : words.map(w => w && w.g).join('');   // 입력해 둔 원문이 없으면 글자 비교는 건너뜀
     try { return checkLine(row, src); } catch (e) { return { hard: [], soft: [] }; }
@@ -11507,7 +11597,7 @@ function goToLine(viewId, idx) {
     const out = [], join = isSanguo() ? '' : ' ';
     for (let k = n - 2; k < n; k++) {
       if (k < 1) continue;
-      const l = S.lines.find(x => refLineNo(x.ref) === k), qr = Q.find(r => parseInt(r.n, 10) === k && r.t.trim());
+      const l = S.lines.find(x => refLineNo(x.ref) === k), qr = qLookup(k);
       const txt = l && l.words && l.words.length ? l.words.map(w => w.g).join(join) : (qr ? qr.t.normalize('NFC').trim() : '');
       if (txt) out.push(k + '행: ' + txt + (l && l.trans ? '  → ' + l.trans : ''));
     }
@@ -11582,7 +11672,6 @@ function goToLine(viewId, idx) {
       P.eta.textContent = (p.fatal ? '중단됨' : p.stopped ? '멈춤' : '끝남') + ' · 걸린 시간 ' + fmtT(active);
       P.msg.textContent = p.why || ''; P.msg.style.whiteSpace = p.why ? 'normal' : '';
     }
-    { const sb = $('aiAutoSmart'); if (sb) sb.textContent = auto.run ? '멈추기' : '알아서 끝까지'; }
     P.btns.hidden = !auto.run; P.pause.textContent = auto.pause ? '이어하기' : '일시정지';
     P.fail.hidden = auto.run || !st.failed.length;
     if (p.chipN !== st.failed.length) { p.chipN = st.failed.length; P.chips.textContent = ''; st.failed.forEach(n => { const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-chip'; b.dataset.n = String(n); b.textContent = n + '행'; b.title = (p.reasons && p.reasons[n]) || ''; P.chips.appendChild(b); }); }
@@ -11611,7 +11700,7 @@ function goToLine(viewId, idx) {
   // ---- 정보 넣는 방식: 원문만 먼저 / AI로 코딩 ----
   const HOW_HINT = {
     plain: '원문과 행 번호만 저장해요. ‘저장’은 이 브라우저에 저장만 하고, 파일로 받는 건 ‘내보내기’예요. AI를 쓰지 않아서 번역·단어 분석은 비어 있고, 나중에 ‘코딩’으로 바꾸면 저장해 둔 행만 채워 줘요.',
-    ai: '원문을 붙여넣고 ‘시작’을 누르면 AI가 번역과 단어별 분석을 만들어요. 이미 코딩된 행은 건너뛰고, 원문만 저장해 둔 행은 채워 줘요.'
+    ai: '원문을 붙여넣고 ‘코딩’을 누르면 AI가 번역과 단어별 분석을 만들어요. 이미 코딩된 행은 건너뛰고, 원문만 저장해 둔 행은 채워 줘요.'
   };
   function setHow(m) {
     m = m === 'ai' ? 'ai' : 'plain'; ov.dataset.how = m;
@@ -11623,7 +11712,6 @@ function goToLine(viewId, idx) {
   $('aiPlainDl').addEventListener('click', () => $('aiExpDl').click());
   { let h = 'plain'; try { h = localStorage.getItem('aiHow') || 'plain'; } catch (e) {} setHow(h); }
   $('aiPlainGo').addEventListener('click', async () => {
-    if (auto.run) { qMsg('자동 코딩이 진행 중이에요. 끝나거나 멈춘 뒤에 눌러 주세요.'); return; }
     if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
     if (expBusy) { qMsg('파일 저장 창이 아직 열려 있거나 저장 중이에요. 저장하거나 취소한 뒤에 눌러 주세요.'); return; }
     const rows = Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r));
@@ -11660,8 +11748,9 @@ function goToLine(viewId, idx) {
     if (S.loading) { qMsg('불러오는 중이에요. 잠시 뒤 다시 눌러 주세요.'); return; }
     if (!SPEC) await loadSpec();
     if (!SPEC) { $('aiSettings').open = true; qMsg('규칙 파일(' + SPEC_FILE + ')을 찾지 못했어요. 설정의 ‘선택’으로 한 번 불러오면 이 브라우저에 저장돼서 다음부터는 묻지 않아요.'); const b = $('aiSpecPick2'); if (b) b.focus(); return; }
-    const rows = (onlyN ? Q.filter(r => r.t.trim() && parseInt(r.n, 10) === onlyN).slice(0, 1) : Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r) && (!onlyFailed || r.f))).map(r => ({ n: parseInt(r.n, 10), t: r.t.normalize('NFC').trim() }));
-    const skipDone = onlyN ? 0 : Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qState(r)[1] === 'done').length;
+    const AQ = qAiQueue();   // 화면이 원문 탭이어도 코딩 목록만 대상으로 한다
+    const rows = (onlyN ? AQ.filter(r => r.t.trim() && parseInt(r.n, 10) === onlyN).slice(0, 1) : AQ.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r) && (!onlyFailed || r.f))).map(r => ({ n: parseInt(r.n, 10), t: r.t.normalize('NFC').trim() }));
+    const skipDone = onlyN ? 0 : AQ.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qState(r)[1] === 'done').length;
     if (!rows.length) { qMsg(onlyFailed ? '다시 할 실패한 행이 없어요.' : '처리할 행이 없어요 (이미 코딩됐거나 저장됐거나 번호가 없는 행은 건너뛰어요' + (skipDone ? ' — 이미 코딩됨 ' + skipDone + '행' : '') + '). 다시 코딩하려면 그 행의 ‘재코딩’을 누르세요.'); return; }
     auto.run = true; auto.stop = false; $('aiAutoGo').textContent = '멈추기';
     let lock = null; try { lock = await navigator.wakeLock.request('screen'); } catch (e) {}
@@ -11678,7 +11767,7 @@ function goToLine(viewId, idx) {
     round++; const roundFailed = [], okBefore = okN;
     for (const row of queue) {
       if (auto.stop || fatal) break;
-      { const cur0 = Q.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = qState(cur0)[1]; if (c0 === 'ok' || c0 === 'done') continue; } }   // 실행 중에 직접 저장했거나 이미 코딩된 행은 덮어쓰지 않는다
+      { const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = qState(cur0)[1]; if (c0 === 'ok' || c0 === 'done') continue; } }   // 실행 중에 직접 저장했거나 이미 코딩된 행은 덮어쓰지 않는다
       const want = refOf(row.n); let fb = '', saved = false, why = '', rate = 0;
       for (let a = 1; a <= maxA && !auto.stop; a++) {
         await pauseGate(); if (auto.stop) break; const wait = g.gap * 1000 - (Date.now() - lastReq); if (wait > 0) await sleep(wait); if (auto.stop) break; lastReq = Date.now();
@@ -11707,14 +11796,19 @@ function goToLine(viewId, idx) {
         const line = Object.assign({ ref: want }, obj, { ref: want, trans: String(obj.trans || '').trim(), words });
         ensureChapter();
         const store = loadUserLines(); (store[S.storeKey] = store[S.storeKey] || {})[want] = line;
-        if (!saveUserLines(store)) { fatal = true; why = '브라우저 저장 공간이 가득 찼어요'; break; }
+        if (!saveUserLines(store)) {
+          const freed = await freeExportedRows();
+          const st2 = loadUserLines(); (st2[S.storeKey] = st2[S.storeKey] || {})[want] = line;
+          if (!freed || !saveUserLines(st2)) { fatal = true; why = '브라우저 저장 공간이 가득 찼어요' + (freed ? '' : ' — 내보내기까지 끝난 행이 없어요. 먼저 ‘내보내기’를 누른 뒤 다시 ‘코딩’을 누르세요.'); break; }
+          log.push('♻ 저장 공간이 모자라 내보내기·백업이 끝난 ' + freed + '행을 브라우저에서 비웠어요 (파일과 백업에는 그대로 있어요)');
+        }
         saved = true; okN++; rotN = 0; streak = 0; { const fi = failed.indexOf(row.n); if (fi >= 0) { failed.splice(fi, 1); delete reasons[row.n]; } } 
-        const qr = Q.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qr) { qr.d = true; qr.f = false; qr.force = false; qSave(); }
+        const qr = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qr) { qr.d = true; qr.f = false; qr.force = false; qSave(); }
         log.push('✓ ' + row.n + '행' + (chk.soft.length ? ' (문장 수 일부 미달)' : '')); qSync();
         if (ckEvery() && okN % ckEvery() === 0) { try { log.push(await checkpoint(okN + '행째')); } catch (e) { log.push('⚠ 변경분 다운로드 실패: ' + e.message); } }
         break;
       }
-      if (!saved && !auto.stop) { streak++; if (failed.indexOf(row.n) < 0) failed.push(row.n); roundFailed.push(row); const qf = Q.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qf) { qf.f = true; qSave(); qSync(); } reasons[row.n] = friendly(why); log.push('✗ ' + row.n + '행 — ' + reasons[row.n]); if (smart && streak >= 8 && !fatal) { streak = 0; log.push('⏳ 연달아 실패 — 30초 쉬었다 이어가요.'); await nap(30000); } else if (!smart && streak >= 5 && !fatal) { auto.pause = true; streak = 0; log.push('⏸ 연달아 5행 실패 — 자동 일시정지했어요. 키·네트워크를 확인하고 ‘이어하기’를 누르세요.'); try { if (okN) log.push(await checkpoint('일시정지')); } catch (e) {} } }
+      if (!saved && !auto.stop) { streak++; if (failed.indexOf(row.n) < 0) failed.push(row.n); roundFailed.push(row); const qf = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qf) { qf.f = true; qSave(); qSync(); } reasons[row.n] = friendly(why); log.push('✗ ' + row.n + '행 — ' + reasons[row.n]); if (smart && streak >= 8 && !fatal) { streak = 0; log.push('⏳ 연달아 실패 — 30초 쉬었다 이어가요.'); await nap(30000); } else if (!smart && streak >= 5 && !fatal) { auto.pause = true; streak = 0; log.push('⏸ 연달아 5행 실패 — 자동 일시정지했어요. 키·네트워크를 확인하고 ‘이어하기’를 누르세요.'); try { if (okN) log.push(await checkpoint('일시정지')); } catch (e) {} } }
     }
     if (!smart || auto.stop || fatal || !roundFailed.length || round >= 4 || (round > 1 && okN === okBefore)) break;
     log.push('↻ 실패한 ' + roundFailed.length + '행을 자동으로 다시 해요 (' + round + '번째 재시도)');
@@ -11725,7 +11819,7 @@ function goToLine(viewId, idx) {
     if (auto.ctl) auto.ctl.abort();
     if (lock) try { lock.release(); } catch (e) {}
     if (auto.prog) { const cnt = {}; Object.keys(reasons).forEach(k => { cnt[reasons[k]] = (cnt[reasons[k]] || 0) + 1; }); auto.prog.why = Object.keys(cnt).map(r => r + ' (' + cnt[r] + '행)').join(' / '); }
-    auto.run = false; $('aiAutoGo').textContent = '시작'; progEnd({ stopped: auto.stop, fatal });
+    auto.run = false; $('aiAutoGo').textContent = '코딩'; progEnd({ stopped: auto.stop, fatal });
     applyToChapter(); await loadLines(); refresh(true); qSync();
     let doneMsg = ((auto.stop ? '멈췄어요. ' : fatal ? '중단했어요. ' : '끝났어요. ') + (skipDone ? '이미 코딩된 ' + skipDone + '행은 건너뛰었어요. ' : '') + '저장 ' + okN + '행' + (failed.length ? ', 실패 ' + failed.length + '행(' + failed.join(', ') + ')' : '') + '.\n' + log.slice(-6).join('\n')
       + '\n다 끝나면 맨 아래 ‘내보내기’로 파일을 받아 data 폴더의 같은 이름 파일을 교체하세요.');
@@ -11741,7 +11835,7 @@ function goToLine(viewId, idx) {
       } catch (e) { doneMsg += '\n⚠ .js 자동 다운로드 실패: ' + (e && e.message ? e.message : e) + ' — 맨 아래 ‘내보내기’ 버튼으로 직접 받으세요.'; }
     }
     { const nb = $('aiAutoDlNow'); const auto_dl_done = doneMsg.indexOf('내려받았어요') >= 0;
-      if (nb && okN > 0 && !auto_dl_done) doneMsg += '\n⬇ ‘시작’ 옆의 ‘내보내기’ 버튼을 누르면 저장 위치를 골라 ' + (expectedFileName() || '이 권의 파일') + ' 로 저장할 수 있어요.'; }
+      if (nb && okN > 0 && !auto_dl_done) doneMsg += '\n⬇ ‘코딩’ 옆의 ‘내보내기’ 버튼을 누르면 저장 위치를 골라 ' + (expectedFileName() || '이 권의 파일') + ' 로 저장할 수 있어요.'; }
     qMsg(doneMsg);
   }
   async function startAuto(onlyFailed, onlyN, smart) {
@@ -11750,19 +11844,14 @@ function goToLine(viewId, idx) {
     if (pf.status === 404 && gemCfg().rotate) { for (const id of gemPool()) { if (id === pf.model) continue; const r2 = await gemPing(id); if (r2.ok) { gemModelSet(id); gemSave(); pf = r2; break; } } }
     keyRes(pf);
     if (pf.block) { $('aiSettings').open = true; qMsg(pf.msg); return; }
-    autoRun(onlyFailed, onlyN, smart).catch(e => { auto.run = false; $('aiAutoGo').textContent = '시작'; progEnd({ fatal: true }); qMsg('자동 코딩 중 오류가 나서 멈췄어요: ' + (e && e.message ? e.message : e)); });
+    autoRun(onlyFailed, onlyN, smart).catch(e => { auto.run = false; $('aiAutoGo').textContent = '코딩'; progEnd({ fatal: true }); qMsg('자동 코딩 중 오류가 나서 멈췄어요: ' + (e && e.message ? e.message : e)); });
   }
   $('aiAutoGo').addEventListener('click', () => {
     if (auto.run) { autoStop(); return; }
     if (!gemCfg().key) { $('aiSettings').open = true; $('aiGemKey').focus(); qMsg('API 키가 없어요. 아래 설정에 Gemini 키를 넣어 주세요.'); return; }
-    startAuto(false);
-  });
-  $('aiAutoFailed').addEventListener('click', () => { if (!auto.run) startAuto(true); });
-  $('aiAutoSmart').addEventListener('click', () => {
-    if (auto.run) { autoStop(); return; }
-    if (!gemCfg().key) { $('aiSettings').open = true; $('aiGemKey').focus(); qMsg('API 키가 없어요. 아래 설정에 Gemini 키를 넣어 주세요.'); return; }
     startAuto(false, undefined, true);
   });
+  $('aiAutoFailed').addEventListener('click', () => { if (!auto.run) startAuto(true); });
 
   // 열기 / 닫기
   window.openAddInfo = async function () {
@@ -11775,7 +11864,7 @@ function goToLine(viewId, idx) {
     }
     if (!S.dirty) { inLine.value = ''; fillForm(null); }
     await onWork(false);
-    unsavedSync(); dockSync(); if (!SPEC) loadSpec().then(specSync); // (키가 없을 때의 안내는 ‘시작’을 눌렀을 때만 설정을 열어 줌 — 열자마자 드롭다운이 입력칸을 가리지 않도록)
+    unsavedSync(); dockSync(); if (!SPEC) loadSpec().then(specSync); // (키가 없을 때의 안내는 ‘코딩’을 눌렀을 때만 설정을 열어 줌 — 열자마자 드롭다운이 입력칸을 가리지 않도록)
     if (!(window.matchMedia && matchMedia('(pointer: coarse)').matches)) { const f = document.querySelector('#aiQ .qt'); if (f) f.focus(); }
   };
   window.closeAddInfo = function () { ov.classList.remove('show'); document.documentElement.style.overflow = ''; };
