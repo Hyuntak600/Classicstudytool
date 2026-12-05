@@ -4112,6 +4112,9 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 .ai-overlay .ai-newwork{margin:12px 0;padding:14px;border:1px solid color-mix(in srgb,var(--text-faint) 35%,transparent);border-radius:12px}
 .ai-nw-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .ai-nw-head h4{margin:0}
+.ai-overlay[data-how="plain"] .ai-q.is-done .qt{opacity:1;cursor:text}
+.ai-q .qs.edit{color:var(--text-main);background:color-mix(in srgb,var(--ok) 12%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ok) 45%,transparent)}
+.ai-q .qs.edited{font-weight:600;color:var(--ok);background:var(--ok-light)}
 .ai-q .qs.plain{color:var(--text-main);background:color-mix(in srgb,var(--text-faint) 14%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--text-faint) 45%,transparent)}
 </style>
 <div class="ai-newwork" id="aiNewWork" hidden>
@@ -10140,7 +10143,7 @@ function goToLine(viewId, idx) {
   async function onBook() {
     const n = parseInt(inBook.value, 10);
     S.book = n > 0 ? n : NaN;
-    if (!isNaN(S.book)) { try { localStorage.setItem('aiLastPick', JSON.stringify({ work: S.work.key, book: S.book })); } catch (e) {} }   // 마지막 작품·권 기억
+    if (!isNaN(S.book)) { try { localStorage.setItem('aiLastPick', JSON.stringify({ work: S.work.key, book: S.book })); } catch (e) {} hsSave(qMode()); }   // 마지막 작품·권 기억 (탭별로도)
     if (isNaN(S.book)) { S.lines = []; S.ch = null; dlLine.textContent = ''; refresh(); return; }
     S.loading = true; S.lines = []; S.ch = null; S.storeKey = '';   // 서재 패치: 불러오는 동안 이전 권의 행·저장 키가 남아 새 권 행으로 저장되지 않게 비운다
     refresh();
@@ -10457,7 +10460,7 @@ function goToLine(viewId, idx) {
     const mine = !!mineMap()[ref], ml = mineMap()[ref];
     const base = !!(S.ch && baseHas(ref));
     const orig = S.ch && (window.__origBaseRefs || {})[S.ch.dataVar], real = !!(orig && orig.has(ref));
-    return { n, found: !!found, ref, mine, base, real, plain: !!((found && found.plain) || (ml && ml.plain)), copyOf: (found && !found.plain && qMode() === 'plain') ? (_cp.map.get(ref) || 0) : 0 };
+    return { n, found: !!found, ref, mine, base, real, plain: !!((found && found.plain) || (ml && ml.plain)), copyOf: (found && !found.plain && qMode() === 'plain') ? (_cp.map.get(ref) || 0) : 0, edited: !!(found && found._edited) };
   }
   function qState(r) {
     const inf = qInfo(r);
@@ -10472,6 +10475,12 @@ function goToLine(viewId, idx) {
       if (!r.t.trim()) return ['', ''];
       return cpSame(r) ? [inf.copyOf + '권과 같은 복사본 — 새 원문을 넣어 주세요', 'warn'] : [inf.copyOf + '권 복사본 · 덮어써요', 'redo'];
     }
+    if (qMode() === 'plain' && inf.found && !inf.plain && !r.force) {   // 서재 패치: 원문 탭에서는 코딩된 행도 재코딩 없이 바로 고친다 → 고치면 ‘수정됨’
+      const cur = r.t.normalize('NFC').trim();
+      if (!cur) return ['', ''];
+      if (cur !== qExistRaw(inf.n)) return ['수정됨 · 저장 전', 'edit'];
+      if (inf.edited) return ['수정됨', 'edited'];
+    }
     if (inf.plain && !r.force) { if (qMode() === 'ai') return r.t.trim() ? ['새 행', ''] : ['', '']; return r.t.trim() ? ['원문 저장됨', 'plain'] : ['', '']; }
     if (inf.found && r.force && r.t.trim()) return ['덮어쓰기 예정', 'redo'];
     if (inf.mine) return ['저장됨 ✓', 'ok'];
@@ -10479,7 +10488,7 @@ function goToLine(viewId, idx) {
     return r.t.trim() ? ['새 행', ''] : ['', ''];
   }
   // 자동 코딩·Claude 요청에 포함할 행인가: 이미 코딩된 행(파일에 있음/저장됨)은 ‘재코딩’을 눌러 허용한 것만
-  const qTodo = r => { const st = qState(r); return st[1] !== 'ok' && st[1] !== 'done' && st[0] !== '번호 중복' && !cpSame(r); };
+  const qTodo = r => { const st = qState(r); return st[1] !== 'ok' && st[1] !== 'done' && st[0] !== '번호 중복' && st[1] !== 'edited' && !cpSame(r); };
   // 행 번호 드롭다운: 처음엔 고른 번호 하나만 넣어 두고, 포커스/클릭할 때 전체 목록(기존 행 · 새 행)을 채운다 (행이 많아도 가볍게)
   function qNumInit(sel, v) {
     const n = parseInt(v, 10), o = document.createElement('option');
@@ -10517,7 +10526,7 @@ function goToLine(viewId, idx) {
     d.classList.toggle('on', i === qi);
     d.classList.toggle('is-done', st[1] === 'done' || (st[1] === 'ok' && !!inf && inf.found));
     d.classList.toggle('is-redo', st[1] === 'redo');
-    const t = d.querySelector('.qt'); if (t) t.readOnly = !!inf && inf.found && !r.force && r.t.trim() !== '' && (st[1] === 'done' || st[1] === 'ok');
+    const t = d.querySelector('.qt'); if (t) t.readOnly = qMode() !== 'plain' && !!inf && inf.found && !r.force && r.t.trim() !== '' && (st[1] === 'done' || st[1] === 'ok');
     { /* 서재 패치: 자동 코딩 목록에 올라간 행만 수정 잠금 (권·행 이동은 자유) */
       const lk = !!(auto.run && auto.lockSet && qKey === auto.lockKey && auto.lockSet.has(parseInt(r.n, 10)));
       d.classList.toggle('is-locked', lk);
@@ -10542,7 +10551,7 @@ function goToLine(viewId, idx) {
     if (isNaN(S.book) || !S.storeKey) { el.hidden = true; el.dataset.k = ''; return; }
     const ob = S.ch && (window.__origBaseRefs || {})[S.ch.dataVar], base = S.ch ? (ob ? ob.size : (__baseLines[S.ch.dataVar] || []).length) : 0, mine = Object.keys(mineMap()).length;
     const done = Q.filter(r => r.t.trim() && qState(r)[1] === 'done').length, plainN = Object.keys(mineMap()).filter(k => mineMap()[k] && mineMap()[k].plain).length;
-    const clearable = Q.filter(r => { const c = qState(r)[1]; return c === 'ok' || c === 'done'; }).length;
+    const clearable = Q.filter(r => { const c = qState(r)[1]; return c === 'ok' || c === 'done' || c === 'edited'; }).length;
     // 내용이 그대로면 다시 그리지 않는다: 1초마다 버튼을 떼었다 붙이면 누르는 사이에 버튼이 바뀌어 클릭이 씹혀서 두 번 눌러야 했다
     const plainRows = Q.filter(r => r.t.trim() && qState(r)[1] === 'plain').length;
     const key = [S.storeKey, base, mine, done, clearable, plainN, plainRows].join('|');
@@ -11789,13 +11798,28 @@ function goToLine(viewId, idx) {
     plain: '원문과 행 번호만 저장해요. ‘저장’은 이 브라우저에 저장만 하고, 파일로 받는 건 ‘내보내기’예요. AI를 쓰지 않아서 번역·단어 분석은 비어 있고, 나중에 ‘코딩’으로 바꾸면 저장해 둔 행만 채워 줘요.',
     ai: '원문을 붙여넣고 ‘코딩’을 누르면 AI가 번역과 단어별 분석을 만들어요. 이미 코딩된 행은 건너뛰고, 원문만 저장해 둔 행은 채워 줘요.'
   };
+  // 서재 패치: 원문 탭과 코딩 탭은 작품·권 선택을 따로 기억한다 (원문은 5권, 코딩은 4권처럼). 탭을 바꾸면 그 탭에서 마지막으로 고른 작품·권으로 돌아간다.
+  const HSKEY = 'aiPickByHow';
+  function hsAll() { try { return JSON.parse(localStorage.getItem(HSKEY) || '{}') || {}; } catch (e) { return {}; } }
+  function hsGet(m) { const v = hsAll()[m]; return v && byKey[v.work] && v.book > 0 ? v : null; }
+  function hsSave(m) { if (!S.work || isNaN(S.book)) return; try { const a = hsAll(); a[m] = { work: S.work.key, book: S.book }; localStorage.setItem(HSKEY, JSON.stringify(a)); } catch (e) {} }
   function setHow(m) {
     m = m === 'ai' ? 'ai' : 'plain'; ov.dataset.how = m;
     ov.querySelectorAll('#aiHow button').forEach(b => { const on = b.dataset.how === m; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
     $('aiStepHint').textContent = HOW_HINT[m];
     try { localStorage.setItem('aiHow', m); } catch (e) {}
   }
-  ov.querySelectorAll('#aiHow button').forEach(b => b.addEventListener('click', () => { setHow(b.dataset.how); qRestKey = ''; qSync(); }));
+  ov.querySelectorAll('#aiHow button').forEach(b => b.addEventListener('click', async () => {
+    const to = b.dataset.how === 'ai' ? 'ai' : 'plain', from = ov.dataset.how === 'ai' ? 'ai' : 'plain';
+    if (to !== from) {
+      const sv = hsGet(to), differs = !!sv && (sv.work !== S.work.key || sv.book !== S.book);
+      if (differs && S.dirty && !confirm('지금 입력 중인 행이 저장되지 않았어요. 버리고 다른 ' + S.work.unit + '으로 넘어갈까요?')) return;
+      hsSave(from); setHow(to);
+      if (differs) { selWork.value = sv.work; inBook.value = String(sv.book); inLine.value = ''; S.dirty = false; qRestKey = ''; await onWork(false); return; }
+      hsSave(to);   // 이 탭에 따로 기억해 둔 선택이 없으면 지금 선택을 시작점으로 삼고, 이후로는 서로 따로 움직인다
+    } else setHow(to);
+    qRestKey = ''; qSync();
+  }));
   $('aiPlainDl').addEventListener('click', () => $('aiExpDl').click());
   { let h = 'plain'; try { h = localStorage.getItem('aiHow') || 'plain'; } catch (e) {} setHow(h); }
   $('aiPlainGo').addEventListener('click', async () => {
@@ -11805,18 +11829,29 @@ function goToLine(viewId, idx) {
     const rows = Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r));
     if (!rows.length) { qMsg('저장할 행이 없어요. 원문을 붙여넣고 행 번호를 확인하세요 (이미 코딩된 행은 건드리지 않아요).'); return; }
     ensureChapter();
-    const store = loadUserLines(), bag = (store[S.storeKey] = store[S.storeKey] || {}); let n = 0;
+    const store = loadUserLines(), bag = (store[S.storeKey] = store[S.storeKey] || {}); let n = 0, en = 0;
     rows.forEach(r => {
       const text = r.t.normalize('NFC').trim();
       const toks = isSanguo() ? Array.from(text).filter(c => !PUNCT.test(c)) : text.split(/\s+/).filter(Boolean);
       if (!toks.length) return;
       let ref = refOf(parseInt(r.n, 10));
       { const rb = refBookOf(ref); if (rb !== null && rb !== S.book && (!S.ch || S.ch.extra)) ref = refFor(parseInt(r.n, 10)); }   // 다른 권 ref로는 저장하지 않는다
+      const old = lineByNo(parseInt(r.n, 10));
+      if (old && !old.plain && old.ref === ref && Array.isArray(old.words) && old.words.length && !_cp.map.has(ref)) {
+        // 코딩된 행의 원문 수정: 그대로인 낱말은 분석을 살리고, 바뀐 낱말만 새로 비운다 (번역 등 나머지는 그대로)
+        const pool = old.words; let from = 0;
+        const words = toks.map(g => {
+          for (let j = from; j < pool.length; j++) if (pool[j] && String(pool[j].g || '').normalize('NFC') === g) { from = j + 1; return JSON.parse(JSON.stringify(pool[j])); }
+          return { g };
+        });
+        bag[ref] = Object.assign(JSON.parse(JSON.stringify(old)), { words, _edited: 1 }); n++; en++;
+        return;
+      }
       bag[ref] = { ref, trans: '', words: toks.map(g => ({ g })), plain: true }; n++;
     });
     if (!saveUserLines(store)) { qMsg('저장하지 못했어요. 브라우저 저장 공간을 확인해 주세요.'); return; }
     applyToChapter(); await loadLines(); refresh(true); qSync();
-    qMsg('원문 ' + n + '행을 이 브라우저에 저장했어요. 파일로 받으려면 ‘내보내기’를 누르세요.');
+    qMsg('원문 ' + n + '행을 이 브라우저에 저장했어요' + (en ? ' (그중 코딩된 행 수정 ' + en + '행 — 바뀐 낱말만 분석을 비웠어요)' : '') + '. 파일로 받으려면 ‘내보내기’를 누르세요.');
   });
 
   // 한 행만 자동 코딩(실패한 행 다시 · 이미 코딩된 행 다시): 행의 ‘자동’ 버튼
@@ -11964,7 +11999,7 @@ function goToLine(viewId, idx) {
     const ch = act ? STUDY_CHAPTERS.find(c => c.viewId === act.id) : null;
     if (ch) { selWork.value = ch.workKey; inBook.value = String(ch.book); }
     else {   // 읽는 화면이 아니면(서재·앱을 새로 켠 직후 등) 마지막으로 작업하던 작품·권으로 연다
-      try { const lp = JSON.parse(localStorage.getItem('aiLastPick') || 'null'); if (lp && byKey[lp.work] && lp.book > 0) { selWork.value = lp.work; inBook.value = String(lp.book); } } catch (e) {}
+      try { const lp = hsGet(qMode()) || JSON.parse(localStorage.getItem('aiLastPick') || 'null'); if (lp && byKey[lp.work] && lp.book > 0) { selWork.value = lp.work; inBook.value = String(lp.book); } } catch (e) {}
     }
     if (!S.dirty) { inLine.value = ''; fillForm(null); }
     await onWork(false);
