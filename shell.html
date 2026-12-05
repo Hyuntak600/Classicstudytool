@@ -4113,8 +4113,11 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   <div class="ai-nw-head"><h4>새 책 추가</h4><button type="button" class="ai-link" id="aiNwClose">닫기</button></div>
   <div class="ai-grid2">
     <label class="ai-f"><span>책 이름</span><input type="text" id="aiNwName" placeholder="예: 아이네이스" autocomplete="off"></label>
+    <label class="ai-f"><span>작가</span><input type="text" id="aiNwAuthor" placeholder="예: 베르길리우스" autocomplete="off"></label>
+    <label class="ai-f"><span>파일 이름 (영문)</span><input type="text" id="aiNwFile" placeholder="예: Aeneid" autocomplete="off" spellcheck="false" maxlength="30"></label>
     <label class="ai-f"><span>글 종류</span><select id="aiNwKind"><option value="ltr">알파벳 · 띄어쓰기 있음 (왼→오)</option><option value="rtl">오른쪽→왼쪽 (히브리어 등)</option><option value="cjk">한자 · 띄어쓰기 없음</option></select></label>
   </div>
+  <p class="ai-hint" id="aiNwFilePrev" style="margin:2px 0 8px"></p>
   <details class="ai-sub"><summary>나누는 단위 · 개수 <small>— 기본 ‘권’ 12개, 나중에도 번호를 직접 넣을 수 있어요</small></summary>
     <div class="ai-grid2">
       <label class="ai-f"><span>나누는 단위</span><input type="text" id="aiNwUnit" value="권" placeholder="권 · 장 · 회" autocomplete="off"></label>
@@ -9907,12 +9910,12 @@ function goToLine(viewId, idx) {
   const saveCW = a => { try { localStorage.setItem(CW_KEY, JSON.stringify(a)); } catch (e) {} };
   function regCW(c) {
     if (!c || !c.key || !c.label || byKey[c.key]) return;
-    const w = { key: c.key, label: c.label, unit: c.unit || '권', max: c.max || 12, prefix: c.label + ' ', sep: '.', custom: true, name: c.name || 'Work', rtl: c.kind === 'rtl', nospace: c.kind === 'cjk' };
+    const w = { key: c.key, label: c.label, unit: c.unit || '권', max: c.max || 12, prefix: c.label + ' ', sep: '.', custom: true, author: c.author || '', name: c.name || 'Work', rtl: c.kind === 'rtl', nospace: c.kind === 'cjk' };
     WORKS.push(w); byKey[w.key] = w;
   }
   function fillWorkSelect() {
     selWork.textContent = '';
-    WORKS.forEach(w => { const o = document.createElement('option'); o.value = w.key; o.textContent = w.label; selWork.appendChild(o); });
+    WORKS.forEach(w => { const o = document.createElement('option'); o.value = w.key; o.textContent = w.label + (w.custom && w.author ? ' · ' + w.author : ''); selWork.appendChild(o); });
     const n = document.createElement('option'); n.value = '__new__'; n.textContent = '＋ 새 작품 추가…'; selWork.appendChild(n);
   }
   loadCW().forEach(regCW); fillWorkSelect();
@@ -10090,7 +10093,18 @@ function goToLine(viewId, idx) {
     onWork(true);
   });
   // ---- 새 작품 추가 (설정 · 다른 방법) ----
-  const nwName = $('aiNwName'), nwUnit = $('aiNwUnit'), nwMax = $('aiNwMax'), nwKind = $('aiNwKind'), nwMsg = $('aiNwMsg'), nwList = $('aiNwList');
+  const nwName = $('aiNwName'), nwUnit = $('aiNwUnit'), nwMax = $('aiNwMax'), nwKind = $('aiNwKind'), nwMsg = $('aiNwMsg'), nwList = $('aiNwList'),
+        nwAuthor = $('aiNwAuthor'), nwFile = $('aiNwFile'), nwPrev = $('aiNwFilePrev');
+  const nwFileOk = v => /^[A-Za-z][A-Za-z0-9]*$/.test(v);
+  const nwTaken = v => loadCW().some(x => x.name === v) || WORKS.some(w => w.name === v) || (typeof EXTRA_WORKS !== 'undefined' && Object.keys(EXTRA_WORKS).some(k => EXTRA_WORKS[k].name === v));
+  function nwPreview() {
+    const v = nwFile.value.trim();
+    if (!v) { nwPrev.textContent = '파일 이름은 영문자로 시작하는 영문·숫자만 쓸 수 있어요. 저장되는 파일: data/data-lines' + '〈파일 이름〉' + '〈번호〉.js'; return; }
+    if (!nwFileOk(v)) { nwPrev.textContent = '⚠ 영문자로 시작하고 영문·숫자만 쓸 수 있어요 (공백·한글·기호 불가).'; return; }
+    if (nwTaken(v)) { nwPrev.textContent = '⚠ 이미 쓰고 있는 파일 이름이에요. 다른 이름을 적어 주세요.'; return; }
+    nwPrev.textContent = '저장되는 파일: data/data-lines' + v + '1.js, data-lines' + v + '2.js …';
+  }
+  nwFile.addEventListener('input', nwPreview); nwPreview();
   function openNewWork() {
     const box = $('aiNewWork'); box.hidden = false;
     setTimeout(() => { box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); nwName.focus({ preventScroll: true }); }, 60);
@@ -10101,7 +10115,7 @@ function goToLine(viewId, idx) {
     nwList.textContent = '';
     loadCW().forEach(c => {
       const row = document.createElement('div'); row.className = 'ai-nw-row';
-      const t = document.createElement('span'); t.textContent = c.label + ' · ' + c.max + c.unit + ' · ' + (c.kind === 'rtl' ? '오른쪽→왼쪽' : c.kind === 'cjk' ? '한자' : '알파벳');
+      const t = document.createElement('span'); t.textContent = c.label + (c.author ? ' (' + c.author + ')' : '') + ' · ' + c.max + c.unit + ' · data-lines' + (c.name || '?') + '…' + ' · ' + (c.kind === 'rtl' ? '오른쪽→왼쪽' : c.kind === 'cjk' ? '한자' : '알파벳');
       const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-link ai-danger'; b.textContent = '삭제';
       b.addEventListener('click', () => {
         if (!confirm('‘' + c.label + '’ 작품을 목록에서 지울까요?\n이 브라우저에 저장해 둔 행은 지워지지 않아요.')) return;
@@ -10118,16 +10132,19 @@ function goToLine(viewId, idx) {
     const label = nwName.value.trim();
     if (!label) { nwMsg.textContent = '작품 이름을 적어 주세요.'; nwName.focus(); return; }
     if (WORKS.some(w => w.label === label)) { nwMsg.textContent = '같은 이름의 작품이 이미 있어요.'; return; }
+    const author = nwAuthor.value.trim(), name = nwFile.value.trim();
+    if (!author) { nwMsg.textContent = '작가를 적어 주세요.'; nwAuthor.focus(); return; }
+    if (!name) { nwMsg.textContent = '저장할 파일 이름(영문)을 적어 주세요.'; nwFile.focus(); return; }
+    if (!nwFileOk(name)) { nwMsg.textContent = '파일 이름은 영문자로 시작하는 영문·숫자만 쓸 수 있어요.'; nwFile.focus(); return; }
+    if (nwTaken(name)) { nwMsg.textContent = '이미 쓰고 있는 파일 이름이에요. 다른 이름을 적어 주세요.'; nwFile.focus(); return; }
     const unit = nwUnit.value.trim() || '권', max = Math.min(999, Math.max(1, parseInt(nwMax.value, 10) || 1));
-    const list = loadCW(), ascii = label.replace(/[^A-Za-z0-9]/g, '');
-    let name = ascii ? ascii.charAt(0).toUpperCase() + ascii.slice(1) : 'Work' + (list.length + 1);
-    while (list.some(x => x.name === name) || (typeof EXTRA_WORKS !== 'undefined' && Object.keys(EXTRA_WORKS).some(k => EXTRA_WORKS[k].name === name))) name += '2';   // 파일 이름이 겹치지 않게
-    const c = { key: 'cw_' + Date.now().toString(36), label, unit, max, kind: nwKind.value, name };
+    const list = loadCW();
+    const c = { key: 'cw_' + Date.now().toString(36), label, author, unit, max, kind: nwKind.value, name };
     list.push(c); saveCW(list); regCW(c); fillWorkSelect(); selWork.value = c.key; onWork(true).then(() => { inBook.value = '1'; return onBook(); });
-    nwName.value = ''; nwMsg.textContent = ''; nwRender(); $('aiNewWork').hidden = true; qMsg('‘' + label + '’을(를) 추가했어요. 1' + unit + '이 골라져 있으니 아래에 원문을 붙여넣으세요.');
+    nwName.value = ''; nwAuthor.value = ''; nwFile.value = ''; nwPreview(); nwMsg.textContent = ''; nwRender(); $('aiNewWork').hidden = true; qMsg('‘' + label + '’(' + author + ')을(를) 추가했어요. 파일은 data-lines' + name + '1.js 처럼 저장돼요. 1' + unit + '이 골라져 있으니 아래에 원문을 붙여넣으세요.');
     ov.querySelector('.ai-pick').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   });
-  nwName.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); $('aiNwAdd').click(); } });
+  [nwName, nwAuthor, nwFile].forEach((el, i, a) => el.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); if (i < a.length - 1) a[i + 1].focus(); else $('aiNwAdd').click(); } }));
   nwRender();
   // change(포커스를 잃을 때)는 값이 실제로 바뀐 경우에만 다시 그린다 — 안 그러면 상태줄의 링크를 누르는 순간 링크가 지워져 클릭이 사라진다
   const numOf = el => { const n = parseInt(el.value, 10); return n > 0 ? n : NaN; };
@@ -10254,10 +10271,36 @@ function goToLine(viewId, idx) {
   const qEl = $('aiQ'), QKEY = 'aiQueues';
   let Q = [], qKey = '', qi = -1;
   const qStore = () => { try { return JSON.parse(localStorage.getItem(QKEY) || '{}') || {}; } catch (e) { return {}; } };
-  function qSave() {
+  let _qSaveT = 0, _dupMap = null;
+  function qSaveNow() {
+    clearTimeout(_qSaveT); _qSaveT = 0;
     const s = qStore(), rows = Q.filter(r => r.t.trim()).map(r => Object.assign({}, r, { force: undefined }));
     if (rows.length) s[qKey] = rows; else delete s[qKey];
     try { localStorage.setItem(QKEY, JSON.stringify(s)); } catch (e) {}
+  }
+  // 글자를 칠 때마다 저장소 전체를 읽고 쓰면 느려지므로 잠깐 모았다가 한 번만 쓴다 (창을 닫거나 탭을 떠날 때는 바로 쓴다)
+  function qSave() { _dupMap = null; clearTimeout(_qSaveT); _qSaveT = setTimeout(qSaveNow, 350); }
+  addEventListener('pagehide', () => { if (_qSaveT) qSaveNow(); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden && _qSaveT) qSaveNow(); });
+  let _qBarT = 0;
+  const qInfoBarSoon = () => { clearTimeout(_qBarT); _qBarT = setTimeout(() => qInfoBar(), 250); };
+  // 행 번호 → 행 / 데이터 파일의 ref 집합 / 번호별 입력 개수를 한 번만 만들어 두고 쓴다 (행마다 전체를 훑지 않게)
+  let _lnSrc = null, _lnLen = -1, _lnMap = null, _bsSrc = null, _bsLen = -1, _bsSet = null;
+  function lineByNo(n) {
+    if (_lnSrc !== S.lines || _lnLen !== (S.lines ? S.lines.length : -1) || !_lnMap) {
+      _lnSrc = S.lines; _lnLen = S.lines ? S.lines.length : -1; _lnMap = new Map();
+      (S.lines || []).forEach(l => { const k = refLineNo(l.ref); if (!isNaN(k) && !_lnMap.has(k)) _lnMap.set(k, l); });
+    }
+    return _lnMap.get(n);
+  }
+  function baseHas(ref) {
+    const arr = S.ch ? (__baseLines[S.ch.dataVar] || []) : [];
+    if (_bsSrc !== arr || _bsLen !== arr.length || !_bsSet) { _bsSrc = arr; _bsLen = arr.length; _bsSet = new Set(arr.map(l => l.ref)); }
+    return _bsSet.has(ref);
+  }
+  function dupCount(n) {
+    if (!_dupMap) { _dupMap = new Map(); Q.forEach(x => { if (x.t.trim()) { const k = parseInt(x.n, 10); _dupMap.set(k, (_dupMap.get(k) || 0) + 1); } }); }
+    return _dupMap.get(n) || 0;
   }
   function qNextFrom(i) {
     const n = i >= 0 && Q[i] ? parseInt(Q[i].n, 10) : NaN;
@@ -10282,9 +10325,9 @@ function goToLine(viewId, idx) {
   }
   function qInfo(r) {
     const n = parseInt(r.n, 10); if (!(n > 0)) return null;
-    const found = S.lines.find(l => refLineNo(l.ref) === n), ref = found ? found.ref : refOf(n);
+    const found = lineByNo(n), ref = found ? found.ref : refOf(n);
     const mine = !!mineMap()[ref], ml = mineMap()[ref];
-    const base = !!(S.ch && (__baseLines[S.ch.dataVar] || []).some(l => l.ref === ref));
+    const base = !!(S.ch && baseHas(ref));
     const orig = S.ch && (window.__origBaseRefs || {})[S.ch.dataVar], real = !!(orig && orig.has(ref));
     return { n, found: !!found, ref, mine, base, real, plain: !!((found && found.plain) || (ml && ml.plain)) };
   }
@@ -10296,7 +10339,7 @@ function goToLine(viewId, idx) {
     if (r.d && !r.force) { if (inf.found) return ['저장됨 ✓', 'ok']; r.d = false; r.lost = true; }
     if (r.f) return ['실패', 'warn'];
     if (r.lost && !inf.found) return ['저장 안 됨 — 사라졌어요', 'warn'];
-    if (Q.filter(x => parseInt(x.n, 10) === inf.n && x.t.trim()).length > 1) return ['번호 중복', 'warn'];
+    if (dupCount(inf.n) > 1) return ['번호 중복', 'warn'];
     if (inf.plain && !r.force) return r.t.trim() ? ['원문 저장됨', 'plain'] : ['', ''];
     if (inf.found && r.force && r.t.trim()) return ['덮어쓰기 예정', 'redo'];
     if (inf.mine) return ['저장됨 ✓', 'ok'];
@@ -10325,7 +10368,7 @@ function goToLine(viewId, idx) {
   }
   // 이미 있는 행의 원문(단어 g를 이어 붙인 것). 없으면 ''
   function qExist(n) {
-    const f = S.lines.find(l => refLineNo(l.ref) === n);
+    const f = lineByNo(n);
     return f && f.words && f.words.length ? f.words.map(w => w.g || '').join(joiner()).normalize('NFC') : '';
   }
   function paintQ(d, i) {
@@ -10445,8 +10488,8 @@ function goToLine(viewId, idx) {
   }
   qEl.addEventListener('input', e => {
     const d = e.target.closest('.ai-q'); if (!d) return;
-    const i = +d.dataset.i, r = Q[i];
-    if (e.target.classList.contains('qn')) {
+    const i = +d.dataset.i, r = Q[i], wasFilled = !!r.t.trim(), isNum = e.target.classList.contains('qn');
+    if (isNum) {
       // 번호를 고르면: 기존 행이면 그 원문을 불러오고(다시 코딩 가능), 새 행이면 자동으로 채운 글만 비운다
       r.n = e.target.value.trim(); r.touched = true;
       const n = parseInt(r.n, 10), ex = n > 0 ? qExist(n) : '';
@@ -10459,7 +10502,9 @@ function goToLine(viewId, idx) {
       if (qLeadStrip(r)) { const cut = len0 - r.t.length, c1 = Math.max(0, (c0 == null ? r.t.length : c0) - cut); e.target.value = r.t; try { e.target.setSelectionRange(c1, c1); } catch (er) {} try { qMsg('줄 앞에 붙은 행 번호를 자동으로 지웠어요.'); } catch (er) {} }
     }
     r.d = false; r.f = false; r.lost = false; if (e.target.classList.contains('qn')) r.force = false;
-    qSave(); qEl.querySelectorAll('.ai-q').forEach((x, k) => paintQ(x, k)); qInfoBar();
+    qSave();
+    if (isNum || wasFilled !== !!r.t.trim()) { qEl.querySelectorAll('.ai-q').forEach((x, k) => paintQ(x, k)); qInfoBar(); }   // 번호가 바뀌거나 빈 칸↔글 전환일 때만 전체 갱신
+    else { paintQ(d, i); qInfoBarSoon(); }                                                                             // 평소 타자 칠 때는 그 행만
   });
   const qnOf = t => { if (!t || !t.closest) return null; if (t.matches('select.qn')) return t; const w = t.closest('.mac-dd'); return w ? w.querySelector('select.qn') : null; };
   ['click', 'focusin', 'keydown'].forEach(ev => qEl.addEventListener(ev, e => { const s = qnOf(e.target); if (s) qNumFill(s); }, true));
@@ -10703,7 +10748,7 @@ function goToLine(viewId, idx) {
     qMsg('규칙 파일을 불러왔어요 (' + f.name + ', ' + s.length.toLocaleString() + '자). 다음부터는 저장된 사본을 써요.');
   });
   const LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '히브리어', cid: '고대 카스티야어', lusiadas: '포르투갈어', sanguo: '문언문(고전 중국어)' };
-  const refOf = n => { const f = S.lines.find(l => refLineNo(l.ref) === n); return f ? f.ref : refFor(n); };
+  const refOf = n => { const f = lineByNo(n); return f ? f.ref : refFor(n); };
   $('aiQCopy').addEventListener('click', async () => {
     if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
     const rows = Q.filter(r => r.t.trim()), bad = rows.filter(r => !(parseInt(r.n, 10) > 0));
@@ -10851,7 +10896,7 @@ function goToLine(viewId, idx) {
   function customExport() {
     const rows = customLines(); if (!rows.length) { qMsg('저장된 행이 없어요. 한 행이라도 코딩해서 저장하면 파일을 받을 수 있어요.'); return; }
     const id = customFile(), body = JSON.stringify(rows, (k, v) => (k && k[0] === '_' ? undefined : v), 2).replace(/\n/g, '\r\n');
-    const js = '// 이 파일은 shell.html의 정보 추가 → 새 작품(' + S.work.label + ')으로 만들었습니다 (' + new Date().toISOString().slice(0, 10) + ').\r\n'
+    const js = '// 이 파일은 shell.html의 정보 추가 → 새 작품(' + S.work.label + (S.work.author ? ', 작가: ' + S.work.author : '') + ')으로 만들었습니다 (' + new Date().toISOString().slice(0, 10) + ').\r\n'
       + "window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};\r\n"
       + "window.__RAW_CHAPTER_DATA['" + id + "'] = " + body + ';\r\n';
     download(id + '.js', js, 'text/javascript'); bkPush({ js, fileId: id, merged: rows }).catch(() => {}); qMsg(id + '.js 를 받았어요 (' + rows.length + '행). 브라우저의 저장분은 그대로 남겨 뒀어요. 백업 파일에도 복사해 뒀어요.');
