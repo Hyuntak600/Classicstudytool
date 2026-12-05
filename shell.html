@@ -10142,7 +10142,8 @@ function goToLine(viewId, idx) {
     S.book = n > 0 ? n : NaN;
     if (!isNaN(S.book)) { try { localStorage.setItem('aiLastPick', JSON.stringify({ work: S.work.key, book: S.book })); } catch (e) {} }   // 마지막 작품·권 기억
     if (isNaN(S.book)) { S.lines = []; S.ch = null; dlLine.textContent = ''; refresh(); return; }
-    S.loading = true; refresh();
+    S.loading = true; S.lines = []; S.ch = null; S.storeKey = '';   // 서재 패치: 불러오는 동안 이전 권의 행·저장 키가 남아 새 권 행으로 저장되지 않게 비운다
+    refresh();
     const ok = await loadLines();
     if (!ok) return;
     S.loading = false; refresh();
@@ -10416,13 +10417,47 @@ function goToLine(viewId, idx) {
     if (_mineCache && _mineKey === S.storeKey && _mineVer === __ulVer) return _mineCache;
     _mineCache = userLinesFor(S.storeKey); _mineKey = S.storeKey; _mineVer = __ulVer; return _mineCache;
   }
+  // 서재 패치: 다른 권에서 복사돼 들어온 행 찾기. 같은 작품의 더 앞 권에 '같은 행 번호'가 원문·번역까지 똑같이 있으면 복사본으로 본다
+  // (예전에 코딩 도중 권을 바꿔 4권 4행이 5권 4행으로 저장된 경우). 복사본은 '이미 코딩됨'으로 잠그지 않고 새 원문으로 덮어쓸 수 있다.
+  var _cp = { map: new Map(), src: null, ver: -1, sk: '' };
+  const cpSig = l => (Array.isArray(l.words) ? l.words.map(w => (w && w.g) || '').join(' ') : '').normalize('NFC') + '\u0001' + String(l.trans || '').trim();
+  function cpScan() {
+    if (isNaN(S.book) || S.loading || !Array.isArray(S.lines)) return;
+    if (_cp.src === S.lines && _cp.ver === __ulVer && _cp.sk === S.storeKey) return;
+    _cp.src = S.lines; _cp.ver = __ulVer; _cp.sk = S.storeKey;
+    const lines = S.lines, sk = S.storeKey, book = S.book, work = S.work.key, mine = new Map();
+    lines.forEach(l => { if (l && !l.plain && Array.isArray(l.words) && l.words.length) { const n = refLineNo(l.ref); if (!isNaN(n) && !mine.has(n)) mine.set(n, l); } });
+    if (!mine.size) { if (_cp.map.size) { _cp.map = new Map(); } return; }
+    (async () => {
+      const found = new Map();
+      for (const c of STUDY_CHAPTERS) {
+        if (c.workKey !== work || !(c.book < book)) continue;
+        let arr = window[c.dataVar];
+        if (!arr) { try { arr = await loadChapterData(c.dataVar); } catch (e) { arr = null; } }
+        if (!Array.isArray(arr)) continue;
+        arr.forEach(o => {
+          if (!o || o.plain || !Array.isArray(o.words) || !o.words.length) return;
+          const m = mine.get(refLineNo(o.ref));
+          if (m && !found.has(m.ref) && cpSig(m) === cpSig(o)) found.set(m.ref, c.book);
+        });
+      }
+      if (S.storeKey !== sk || S.lines !== lines) return;   // 그 사이 권을 바꿨으면 버린다
+      const same = found.size === _cp.map.size && Array.from(found.keys()).every(k => _cp.map.get(k) === found.get(k));
+      _cp.map = found; if (!same) { try { qSync(); } catch (e) {} }
+    })();
+  }
+  function cpSame(r) {   // 복사본인데 원문 칸이 아직 복사된 그대로인 행
+    if (qMode() !== 'plain' || !r.t.trim()) return false;
+    const inf = qInfo(r); if (!inf || !inf.copyOf || inf.plain || r.force) return false;
+    return r.t.normalize('NFC').trim() === qExistRaw(inf.n);
+  }
   function qInfo(r) {
     const n = parseInt(r.n, 10); if (!(n > 0)) return null;
     const found = lineByNo(n), ref = found ? found.ref : refOf(n);
     const mine = !!mineMap()[ref], ml = mineMap()[ref];
     const base = !!(S.ch && baseHas(ref));
     const orig = S.ch && (window.__origBaseRefs || {})[S.ch.dataVar], real = !!(orig && orig.has(ref));
-    return { n, found: !!found, ref, mine, base, real, plain: !!((found && found.plain) || (ml && ml.plain)) };
+    return { n, found: !!found, ref, mine, base, real, plain: !!((found && found.plain) || (ml && ml.plain)), copyOf: (found && !found.plain && qMode() === 'plain') ? (_cp.map.get(ref) || 0) : 0 };
   }
   function qState(r) {
     const inf = qInfo(r);
@@ -10433,6 +10468,10 @@ function goToLine(viewId, idx) {
     if (r.f) return ['실패', 'warn'];
     if (r.lost && !inf.found) return ['저장 안 됨 — 사라졌어요', 'warn'];
     if (dupCount(inf.n) > 1) return ['번호 중복', 'warn'];
+    if (inf.copyOf && !inf.plain && !r.force) {   // 서재 패치: 앞 권에서 복사된 행 — 새 원문을 넣으면 덮어쓴다
+      if (!r.t.trim()) return ['', ''];
+      return cpSame(r) ? [inf.copyOf + '권과 같은 복사본 — 새 원문을 넣어 주세요', 'warn'] : [inf.copyOf + '권 복사본 · 덮어써요', 'redo'];
+    }
     if (inf.plain && !r.force) { if (qMode() === 'ai') return r.t.trim() ? ['새 행', ''] : ['', '']; return r.t.trim() ? ['원문 저장됨', 'plain'] : ['', '']; }
     if (inf.found && r.force && r.t.trim()) return ['덮어쓰기 예정', 'redo'];
     if (inf.mine) return ['저장됨 ✓', 'ok'];
@@ -10440,7 +10479,7 @@ function goToLine(viewId, idx) {
     return r.t.trim() ? ['새 행', ''] : ['', ''];
   }
   // 자동 코딩·Claude 요청에 포함할 행인가: 이미 코딩된 행(파일에 있음/저장됨)은 ‘재코딩’을 눌러 허용한 것만
-  const qTodo = r => { const st = qState(r); return st[1] !== 'ok' && st[1] !== 'done' && st[0] !== '번호 중복'; };
+  const qTodo = r => { const st = qState(r); return st[1] !== 'ok' && st[1] !== 'done' && st[0] !== '번호 중복' && !cpSame(r); };
   // 행 번호 드롭다운: 처음엔 고른 번호 하나만 넣어 두고, 포커스/클릭할 때 전체 목록(기존 행 · 새 행)을 채운다 (행이 많아도 가볍게)
   function qNumInit(sel, v) {
     const n = parseInt(v, 10), o = document.createElement('option');
@@ -10460,9 +10499,15 @@ function goToLine(viewId, idx) {
     sel.value = cur > 0 ? String(cur) : '';
   }
   // 이미 있는 행의 원문(단어 g를 이어 붙인 것). 없으면 ''
-  function qExist(n) {
+  function qExistRaw(n) {
     const f = lineByNo(n);
     return f && f.words && f.words.length ? f.words.map(w => w.g || '').join(joiner()).normalize('NFC') : '';
+  }
+  // 서재 패치: 원문 탭에서, 아래 번호 권에서 복사돼 들어온 행은 그 원문을 불러오지 않는다 (새 원문을 바로 넣을 수 있게)
+  function qExist(n) {
+    const f = lineByNo(n);
+    if (f && !f.plain && qMode() === 'plain' && _cp.map.has(f.ref)) return '';
+    return qExistRaw(n);
   }
   function paintQ(d, i) {
     const r = Q[i], st = qState(r), s = d.querySelector('.qs'), inf = qInfo(r);
@@ -10560,6 +10605,7 @@ function goToLine(viewId, idx) {
   }
   function qSync() {
     if (window.__aiViewSoon) window.__aiViewSoon();
+    cpScan();
     if (Date.now() - specAt > 30000) loadSpec();
     const key = qFullKey();
     if (key !== qKey) {
@@ -11754,6 +11800,7 @@ function goToLine(viewId, idx) {
   { let h = 'plain'; try { h = localStorage.getItem('aiHow') || 'plain'; } catch (e) {} setHow(h); }
   $('aiPlainGo').addEventListener('click', async () => {
     if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
+    if (S.loading) { qMsg('불러오는 중이에요. 잠시 뒤 다시 눌러 주세요.'); return; }
     if (expBusy) { qMsg('파일 저장 창이 아직 열려 있거나 저장 중이에요. 저장하거나 취소한 뒤에 눌러 주세요.'); return; }
     const rows = Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r));
     if (!rows.length) { qMsg('저장할 행이 없어요. 원문을 붙여넣고 행 번호를 확인하세요 (이미 코딩된 행은 건드리지 않아요).'); return; }
@@ -11763,7 +11810,8 @@ function goToLine(viewId, idx) {
       const text = r.t.normalize('NFC').trim();
       const toks = isSanguo() ? Array.from(text).filter(c => !PUNCT.test(c)) : text.split(/\s+/).filter(Boolean);
       if (!toks.length) return;
-      const ref = refOf(parseInt(r.n, 10));
+      let ref = refOf(parseInt(r.n, 10));
+      { const rb = refBookOf(ref); if (rb !== null && rb !== S.book && (!S.ch || S.ch.extra)) ref = refFor(parseInt(r.n, 10)); }   // 다른 권 ref로는 저장하지 않는다
       bag[ref] = { ref, trans: '', words: toks.map(g => ({ g })), plain: true }; n++;
     });
     if (!saveUserLines(store)) { qMsg('저장하지 못했어요. 브라우저 저장 공간을 확인해 주세요.'); return; }
