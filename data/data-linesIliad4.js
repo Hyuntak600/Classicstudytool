@@ -5216,7 +5216,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad4'] = [
     "trans": "",
     "words": [
       {
-        "g": "185οὐκ"
+        "g": "οὐκ"
       },
       {
         "g": "ἐν"
