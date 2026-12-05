@@ -4005,7 +4005,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                   <div class="ai-adv-body">
                 <div class="ai-more-grp"><b>목록</b>
                   <button type="button" class="ai-link" id="aiAutoFailed">재시도</button>
-                  <button type="button" class="ai-link ai-danger" id="aiQClear" title="코딩·내보내기가 끝난 행만 목록에서 지워요 (실패·내보내기 전 행은 그대로)">지우기</button>
+                  <button type="button" class="ai-link ai-danger" id="aiQClear" title="코딩 저장이 끝난 행만 목록에서 지워요 (저장 안 된 행·실패한 행은 그대로)">저장된 행 지우기</button>
+                  <button type="button" class="ai-link ai-danger" id="aiQClearEvery2" title="목록의 모든 행을 지워요 (저장된 행과 data 파일은 그대로)">전체 지우기</button>
                 </div>
                 <div class="ai-more-grp"><b>내보내기</b>
                   <button type="button" class="ai-link" id="aiExpSave" hidden title="원본 .js 파일을 골라서 덮어써요">덮어쓰기</button>
@@ -4098,7 +4099,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 .ai-overlay:not([data-how="plain"]) #aiPlainWrap{display:none}
 #aiHow{margin:12px 0 6px}
 .ai-pickact{display:flex;justify-content:flex-end;margin:2px 0 0}
-#aiQClearAll[hidden],#aiAutoClear[hidden]{display:none!important}
+#aiQClearAll[hidden],#aiAutoClear[hidden],#aiQClearEvery[hidden],#aiAutoClearEvery[hidden]{display:none!important}
 #aiAutoDlNow:disabled{opacity:.45;cursor:default}
 #aiOverlay #aiSaveBar #aiExpDl{display:none!important}
 .ai-q.is-stripped .qt{box-shadow:inset 3px 0 0 var(--ok)}
@@ -4137,10 +4138,10 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 </div>
 <div class="ai-qinfo" id="aiQInfo" hidden></div>
           <div id="aiQ"></div>
-          <div class="ai-go" id="aiPlainWrap"><p class="ai-hint">① 원문을 붙여넣고 → ② ‘저장’ (이 브라우저에 확정 저장) → ③ ‘내보내기’ (data 파일로 받기) → ④ ‘지우기’로 저장·내보내기가 끝난 행만 목록에서 지우고 다음 행을 이어서 넣으세요. 내보내기 전 행은 남아요.</p><div class="ai-main-act ai-plain-act"><button type="button" class="ai-btn ai-primary" id="aiPlainGo">저장</button><button type="button" class="ai-btn" id="aiPlainDl">내보내기</button><button type="button" class="ai-btn" id="aiQClearAll" hidden>지우기</button></div></div>
+          <div class="ai-go" id="aiPlainWrap"><p class="ai-hint">① 원문을 붙여넣고 → ② ‘저장’ (이 브라우저에 확정 저장) → ③ ‘내보내기’ (data 파일로 받기) → ④ ‘지우기’로 저장·내보내기가 끝난 행만 목록에서 지우고 다음 행을 이어서 넣으세요. 내보내기 전 행은 남아요.</p><div class="ai-main-act ai-plain-act"><button type="button" class="ai-btn ai-primary" id="aiPlainGo">저장</button><button type="button" class="ai-btn" id="aiPlainDl">내보내기</button><button type="button" class="ai-btn" id="aiQClearAll" hidden>저장된 행 지우기</button><button type="button" class="ai-btn" id="aiQClearEvery" hidden>전체 지우기</button></div></div>
           <div class="ai-go" id="aiGoWrap">
             <p class="ai-hint">① 원문을 붙여넣고 → ② ‘코딩’으로 끝까지 코딩 (행마다 이 브라우저에 자동 저장돼요) → ③ ‘내보내기’로 파일 받기 → ④ ‘지우기’로 코딩·내보내기가 끝난 행만 목록에서 지우고 다음 행을 이어서 넣으세요. 실패한 행과 내보내기 전 행은 남아요.</p>
-            <div class="ai-main-act"><button type="button" class="ai-btn ai-primary" id="aiAutoGo" title="아직 코딩 안 된 행을 전부 알아서 처리해요. 실패하면 바로 다음 행으로 넘어가고, 끝나면 실패한 행을 자동으로 다시 돌려요">코딩</button><button type="button" class="ai-btn" id="aiAutoDlNow">내보내기</button><button type="button" class="ai-btn" id="aiAutoClear" hidden>지우기</button></div>
+            <div class="ai-main-act"><button type="button" class="ai-btn ai-primary" id="aiAutoGo" title="아직 코딩 안 된 행을 전부 알아서 처리해요. 실패하면 바로 다음 행으로 넘어가고, 끝나면 실패한 행을 자동으로 다시 돌려요">코딩</button><button type="button" class="ai-btn" id="aiAutoDlNow">내보내기</button><button type="button" class="ai-btn" id="aiAutoClear" hidden>저장된 행 지우기</button><button type="button" class="ai-btn" id="aiAutoClearEvery" hidden>전체 지우기</button></div>
             <div class="ai-prog" id="aiProg" hidden>
               <div class="ai-prog-top"><b id="aiProgTxt">0 / 0행</b><span id="aiProgEta"></span></div>
               <div class="ai-prog-bar" aria-hidden="true"><i class="ok" id="aiProgOk"></i><i class="bad" id="aiProgBad"></i></div>
@@ -10488,7 +10489,8 @@ function goToLine(viewId, idx) {
   }
   // 이 권의 현황 줄 + 브라우저에만 저장된 행 지우기
   function qInfoBar() {
-    { const cn = isNaN(S.book) ? 0 : Q.filter(r => r.t.trim()).length; [$('aiQClearAll'), $('aiAutoClear')].forEach(ca => { if (ca) { ca.hidden = !cn; ca.textContent = '지우기'; ca.title = '코딩·내보내기가 끝난 행만 목록에서 지워요 (실패·내보내기 전 행은 그대로)'; } }); }
+    { const cn = isNaN(S.book) ? 0 : Q.filter(r => r.t.trim()).length; [$('aiQClearAll'), $('aiAutoClear')].forEach(ca => { if (ca) { ca.hidden = !cn; ca.textContent = '저장된 행 지우기'; ca.title = '코딩 저장이 끝난 행만 목록에서 지워요 (저장 안 된 행·실패한 행은 그대로)'; } });
+      [$('aiQClearEvery'), $('aiAutoClearEvery')].forEach(ca => { if (ca) { ca.hidden = !cn; ca.textContent = '전체 지우기'; ca.title = '목록의 모든 행을 지워요 (저장된 행과 data 파일은 그대로)'; } }); }
     const el = $('aiQInfo'); if (!el) return;
     // ‘코딩된 행 치우기’ 버튼은 이 줄 안으로 옮겨 오는데, 줄을 비우기 전에 먼저 붙잡아 둔다 (비우면 문서에서 떨어져 영영 못 찾게 됨)
     const qd = null;
@@ -10754,23 +10756,31 @@ function goToLine(viewId, idx) {
     const ex = (expLoad()[S.storeKey] || {})[inf.ref];
     return ex === lineSig(mineMap()[inf.ref]);
   }
-  function qClearAll() {
+  function qClearAll(mode) {
     if (auto.run && qMode() === 'ai') { qMsg('자동 코딩이 진행 중이에요. 끝나거나 멈춘 뒤에 지워 주세요. (원문 탭의 목록은 지금도 지울 수 있어요)'); return; }
     if (busyMsg()) return;
     if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
     const rows = Q.filter(r => r.t.trim()); if (!rows.length) { qMsg('지울 행이 없어요.'); return; }
-    // 1) 목록에 저장된 행이 있으면 그 행들만 목록에서 뺀다  2) 저장된 행이 하나도 없으면 목록 전체를 비운다
-    const saved = rows.filter(r => { const inf = qInfo(r); return inf && inf.found && !r.force; });
-    const gone = new Set(saved.length ? saved : rows);
+    // 서재 패치: ‘저장된 행 지우기’(저장·코딩이 끝난 행만)와 ‘전체 지우기’(목록 전부)를 따로 둔다. 저장된 행이 없다고 전체를 지우지 않는다.
+    const isSaved = r => { const inf = qInfo(r); return !!inf && !r.force && (inf.found || inf.mine); };
+    if (mode === 'all') {
+      const unsaved = rows.filter(r => !isSaved(r)).length;
+      if (!confirm('목록 ' + rows.length + '행을 모두 지울까요?' + (unsaved ? '\n저장 안 된 ' + unsaved + '행도 목록에서 사라져요.' : '') + '\n(이미 저장된 행과 data 파일은 그대로예요)')) return;
+      Q.length = 0; qi = -1; qSave(); qRender(Q.length);
+      qMsg('목록 ' + rows.length + '행을 모두 지웠어요. 저장된 행과 data 파일은 그대로예요.');
+      return;
+    }
+    const gone = new Set(rows.filter(isSaved));
+    if (!gone.size) { qMsg('저장된 행이 아직 없어요. 목록을 전부 비우려면 ‘전체 지우기’를 누르세요.'); return; }
     const left = rows.length - gone.size;
     { const keep = Q.filter(r => r.t.trim() && !gone.has(r)); Q.length = 0; keep.forEach(r => Q.push(r)); }
     qi = -1; qSave(); qRender(Q.length);
-    qMsg(saved.length
-      ? '저장된 ' + gone.size + '행을 목록에서 뺐어요.' + (left ? ' 저장 안 된 ' + left + '행은 남겨 뒀어요.' : '') + ' 저장된 행과 data 파일은 그대로예요.'
-      : '저장된 행이 없어서 목록 ' + gone.size + '행을 모두 비웠어요.');
+    qMsg('저장된 ' + gone.size + '행을 목록에서 뺐어요.' + (left ? ' 저장 안 된 ' + left + '행은 남겨 뒀어요.' : '') + ' 저장된 행과 data 파일은 그대로예요.');
   }
-  $('aiQClearAll').addEventListener('click', qClearAll);
-  $('aiAutoClear').addEventListener('click', qClearAll);
+  $('aiQClearAll').addEventListener('click', () => qClearAll('saved'));
+  $('aiQClearEvery').addEventListener('click', () => qClearAll('all'));
+  $('aiAutoClear').addEventListener('click', () => qClearAll('saved'));
+  $('aiAutoClearEvery').addEventListener('click', () => qClearAll('all'));
   // 이미 코딩된 행을 다시 코딩해 덮어쓸지: 행마다 직접 눌러야 허용된다
   function qForce(i) {
     const r = Q[i], inf = qInfo(r); if (!inf || !inf.found) return;
@@ -10832,7 +10842,8 @@ function goToLine(viewId, idx) {
     qMsg((rows.length ? rows.length + '개 행을 목록에 추가했어요.' : '') + (skip ? (rows.length ? ' ' : '') + '이미 목록에 있는 ' + skip + '개 번호는 건너뛰었어요.' : ''));
   };
   $('aiQInfo').addEventListener('click', e => { if (e.target.closest('[data-act="clearmine"]')) clearMineFromBrowser(); });
-  $('aiQClear').addEventListener('click', qClearAll);
+  $('aiQClear').addEventListener('click', () => qClearAll('saved'));
+  $('aiQClearEvery2').addEventListener('click', () => qClearAll('all'));
 
   // ---- 규칙 파일(같은 폴더의 classics_data_generation_prompt.md)을 읽어 요청에 붙이고, Claude의 JSON 답을 한꺼번에 가져온다 ----
   const SPEC_FILE = 'classics_data_generation_prompt.md';
