@@ -10472,6 +10472,12 @@ function goToLine(viewId, idx) {
     d.classList.toggle('is-done', st[1] === 'done' || (st[1] === 'ok' && !!inf && inf.found));
     d.classList.toggle('is-redo', st[1] === 'redo');
     const t = d.querySelector('.qt'); if (t) t.readOnly = !!inf && inf.found && !r.force && r.t.trim() !== '' && (st[1] === 'done' || st[1] === 'ok');
+    { /* 서재 패치: 자동 코딩 목록에 올라간 행만 수정 잠금 (권·행 이동은 자유) */
+      const lk = !!(auto.run && auto.lockSet && qKey === auto.lockKey && auto.lockSet.has(parseInt(r.n, 10)));
+      d.classList.toggle('is-locked', lk);
+      if (lk && t) t.readOnly = true;
+      d.querySelectorAll('select.qn, button[data-act]').forEach(b => { if (lk) { b.disabled = true; b.dataset.rl = '1'; } else if (b.dataset.rl) { b.disabled = false; delete b.dataset.rl; } });
+    }
     const qa = d.querySelector('.qa');
     if (qa) {
       const exists = !!inf && inf.found && !!r.t.trim() && st[1] !== 'plain', fb = qa.querySelector('[data-act="force"]'), db = qa.querySelector('[data-act="del"]');
@@ -11783,8 +11789,16 @@ function goToLine(viewId, idx) {
     if (window.__aiBakReset) window.__aiBakReset();
     const show = s => (auto.prog && (auto.prog.msg = s), qMsg('자동 코딩 ' + (okN + failed.length) + '/' + rows.length + ' — ' + s + (log.length ? '\n' + log.slice(-5).join('\n') : '')));
     const w = S.work;
-    const RUN = { key: S.storeKey, book: S.book, work: S.work.key };   // 서재 패치: 시작한 작품·권을 고정
-    const moved = () => S.storeKey !== RUN.key || S.book !== RUN.book || S.work.key !== RUN.work;
+    const RUN = { key: S.storeKey, book: S.book, work: S.work.key };
+    /* 서재 패치: 자동 코딩은 시작한 작품·권을 따로 쥐고(RC) 돌아간다. 화면에서 작품·권·행을 바꿔도 서로 영향이 없다.
+       S를 읽는 동기 코드는 inRun()으로 감싸 그동안만 S를 RC로 바꿨다가 바로 되돌린다(중간에 await가 없어서 화면 조작과 섞이지 않는다). */
+    const RC = { work: S.work, book: S.book, ch: S.ch, storeKey: S.storeKey, lines: S.lines };
+    const CTXK = ['work', 'book', 'ch', 'storeKey', 'lines'];
+    const inRun = fn => { const sv = {}; CTXK.forEach(k => { sv[k] = S[k]; S[k] = RC[k]; }); try { return fn(); } finally { RC.ch = S.ch; RC.storeKey = S.storeKey; CTXK.forEach(k => { S[k] = sv[k]; }); } };
+    const sameView = () => S.work === RC.work && S.book === RC.book;
+    const moved = () => false;
+    auto.lockKey = qAiKey(); auto.lockSet = new Set(rows.map(r => r.n));   // 코딩 목록에 올라간 행은 끝날 때까지 수정 못 하게 잠근다
+    qEl.querySelectorAll('.ai-q').forEach((d, i) => { try { paintQ(d, i); } catch (e) {} });
     const abortMoved = () => { auto.stop = true; fatal = true; log.push('⛔ 코딩 도중 작품·권이 바뀌어 안전하게 멈췄어요 (시작: ' + RUN.book + w.unit + '). 다른 권에는 저장하지 않았어요.'); };
     progStart(rows.length, g.gap, () => ({ ok: okN, failed })); auto.prog.reasons = reasons;
     const nap = async ms => { const t0 = Date.now(); while (Date.now() - t0 < ms && !auto.stop) await sleep(400); };
@@ -11795,15 +11809,15 @@ function goToLine(viewId, idx) {
     for (const row of queue) {
       if (auto.stop || fatal) break;
       if (moved()) { abortMoved(); break; }
-      { const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = qState(cur0)[1]; if (c0 === 'ok' || c0 === 'done') continue; } }   // 실행 중에 직접 저장했거나 이미 코딩된 행은 덮어쓰지 않는다
-      const want = refOf(row.n); let fb = '', saved = false, why = '', rate = 0;
+      { const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') continue; } }   // 실행 중에 직접 저장했거나 이미 코딩된 행은 덮어쓰지 않는다
+      const want = inRun(() => refOf(row.n)); let fb = '', saved = false, why = '', rate = 0;
       for (let a = 1; a <= maxA && !auto.stop; a++) {
         await pauseGate(); if (auto.stop) break; const wait = g.gap * 1000 - (Date.now() - lastReq); if (wait > 0) await sleep(wait); if (auto.stop) break; lastReq = Date.now();
         show(row.n + '행 요청 중 (' + curModel + ', 시도 ' + a + '/' + maxA + ')');
         const user = ['이번 요청: 시스템 지시의 「데이터 생성 규칙」을 예외 없이 적용해 아래 한 줄의 JSON을 만들어 주세요.',
-          '- 작품: ' + w.label + ' (' + (LANG[w.key] || '') + '), ' + S.book + w.unit,
+          '- 작품: ' + w.label + ' (' + (LANG[w.key] || '') + '), ' + RUN.book + w.unit,
           '- ref는 정확히 "' + want + '" 로 쓰세요. ' + w.unit + ' 번호와 행 번호는 확정되어 있으니 되묻지 마세요.',
-          '- 원문은 1줄이므로 ref 객체 1개를 담은 JSON 배열을 출력하세요. 아래 원문 텍스트만 쓰고, JSON 외의 설명은 쓰지 마세요.', '', '원문: ' + row.t + (g.ctx ? ctxFor(row.n) : ''),
+          '- 원문은 1줄이므로 ref 객체 1개를 담은 JSON 배열을 출력하세요. 아래 원문 텍스트만 쓰고, JSON 외의 설명은 쓰지 마세요.', '', '원문: ' + row.t + (g.ctx ? inRun(() => ctxFor(row.n)) : ''),
           fb ? '\n이전 응답의 문제점 — 반드시 고쳐서 처음부터 다시 완전한 JSON을 출력하세요: ' + fb : ''].join('\n');
         let res;
         try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel); }
@@ -11815,26 +11829,27 @@ function goToLine(viewId, idx) {
           fb = '(통신 오류였음, 같은 요청을 다시)'; why = e.message; await nap(smart ? 1500 : 8000); continue;
         }
         if (res.finish === 'MAX_TOKENS') { fb = '응답이 길어서 중간에 잘렸어요. 기준 문장 수는 지키되 불필요한 반복을 줄이세요.'; why = '응답이 잘림'; continue; }
-        let obj; try { obj = parseImport(res.text)[0]; } catch (e) { fb = 'JSON 파싱 실패(' + e.message + '). 문자열 안의 큰따옴표는 \\"로 이스케이프하세요.'; why = 'JSON 파싱 실패'; continue; }
-        const chk = checkLine(obj, row.t);
+        let obj; try { obj = inRun(() => parseImport(res.text))[0]; } catch (e) { fb = 'JSON 파싱 실패(' + e.message + '). 문자열 안의 큰따옴표는 \\"로 이스케이프하세요.'; why = 'JSON 파싱 실패'; continue; }
+        const chk = inRun(() => checkLine(obj, row.t));
         if (chk.hard.length || (chk.soft.length && a < maxA)) { fb = chk.hard.concat(chk.soft).join(' | '); why = fb; continue; }
         if (chk.soft.length && !$('aiGemSoft').checked) { why = chk.soft.join(' | '); break; }
         const words = obj.words.filter(x => x && typeof x.g === 'string' && x.g.trim());
-        fixSlots(words); words.forEach(x => normalizeWordFields(x, 'auto ' + want));
+        inRun(() => { fixSlots(words); words.forEach(x => normalizeWordFields(x, 'auto ' + want)); });
         if (moved() || (refBookOf(want) !== null && refBookOf(want) !== RUN.book)) { abortMoved(); break; }   // 저장 직전 최종 확인
         const line = Object.assign({ ref: want }, obj, { ref: want, trans: String(obj.trans || '').trim(), words });
-        ensureChapter();
-        const store = loadUserLines(); (store[S.storeKey] = store[S.storeKey] || {})[want] = line;
+        { const hadCh = !!RC.ch; inRun(ensureChapter); if (!hadCh && RC.ch) { try { setBookList(); } catch (e) {} } }
+        const SK = RC.storeKey;
+        const store = loadUserLines(); (store[SK] = store[SK] || {})[want] = line;
         if (!saveUserLines(store)) {
-          const freed = await freeExportedRows();
-          const st2 = loadUserLines(); (st2[S.storeKey] = st2[S.storeKey] || {})[want] = line;
+          const freed = sameView() ? await freeExportedRows() : 0;
+          const st2 = loadUserLines(); (st2[SK] = st2[SK] || {})[want] = line;
           if (!freed || !saveUserLines(st2)) { fatal = true; why = '브라우저 저장 공간이 가득 찼어요' + (freed ? '' : ' — 내보내기까지 끝난 행이 없어요. 먼저 ‘내보내기’를 누른 뒤 다시 ‘코딩’을 누르세요.'); break; }
           log.push('♻ 저장 공간이 모자라 내보내기·백업이 끝난 ' + freed + '행을 브라우저에서 비웠어요 (파일과 백업에는 그대로 있어요)');
         }
         saved = true; okN++; rotN = 0; streak = 0; { const fi = failed.indexOf(row.n); if (fi >= 0) { failed.splice(fi, 1); delete reasons[row.n]; } } 
         const qr = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qr) { qr.d = true; qr.f = false; qr.force = false; qSave(); }
         log.push('✓ ' + row.n + '행' + (chk.soft.length ? ' (문장 수 일부 미달)' : '')); qSync();
-        if (ckEvery() && okN % ckEvery() === 0) { try { log.push(await checkpoint(okN + '행째')); } catch (e) { log.push('⚠ 변경분 다운로드 실패: ' + e.message); } }
+        if (ckEvery() && okN % ckEvery() === 0) { try { log.push(!sameView() && isNewCh(RC.ch) ? '⏭ 다른 권을 보는 중이라 이번 중간 파일 받기는 건너뛰었어요' : await inRun(() => checkpoint(okN + '행째'))); } catch (e) { log.push('⚠ 변경분 다운로드 실패: ' + e.message); } }
         break;
       }
       if (!saved && !auto.stop) { streak++; if (failed.indexOf(row.n) < 0) failed.push(row.n); roundFailed.push(row); const qf = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qf) { qf.f = true; qSave(); qSync(); } reasons[row.n] = friendly(why); log.push('✗ ' + row.n + '행 — ' + reasons[row.n]); if (smart && streak >= 8 && !fatal) { streak = 0; log.push('⏳ 연달아 실패 — 30초 쉬었다 이어가요.'); await nap(30000); } else if (!smart && streak >= 5 && !fatal) { auto.pause = true; streak = 0; log.push('⏸ 연달아 5행 실패 — 자동 일시정지했어요. 키·네트워크를 확인하고 ‘이어하기’를 누르세요.'); try { if (okN) log.push(await checkpoint('일시정지')); } catch (e) {} } }
@@ -11848,13 +11863,13 @@ function goToLine(viewId, idx) {
     if (auto.ctl) auto.ctl.abort();
     if (lock) try { lock.release(); } catch (e) {}
     if (auto.prog) { const cnt = {}; Object.keys(reasons).forEach(k => { cnt[reasons[k]] = (cnt[reasons[k]] || 0) + 1; }); auto.prog.why = Object.keys(cnt).map(r => r + ' (' + cnt[r] + '행)').join(' / '); }
-    auto.run = false; ov.classList.remove('ai-running'); $('aiAutoGo').textContent = '코딩'; progEnd({ stopped: auto.stop, fatal });
-    applyToChapter(); await loadLines(); refresh(true); qSync();
+    auto.run = false; auto.lockSet = null; auto.lockKey = ''; ov.classList.remove('ai-running'); $('aiAutoGo').textContent = '코딩'; progEnd({ stopped: auto.stop, fatal });
+    inRun(applyToChapter); await loadLines(); refresh(true); qSync();
     let doneMsg = ((auto.stop ? '멈췄어요. ' : fatal ? '중단했어요. ' : '끝났어요. ') + (skipDone ? '이미 코딩된 ' + skipDone + '행은 건너뛰었어요. ' : '') + '저장 ' + okN + '행' + (failed.length ? ', 실패 ' + failed.length + '행(' + failed.join(', ') + ')' : '') + '.\n' + log.slice(-6).join('\n')
       + '\n다 끝나면 맨 아래 ‘내보내기’로 파일을 받아 data 폴더의 같은 이름 파일을 교체하세요.');
     // 선택한 경우 자동 코딩이 끝났을 때 변경분 동기화 코드도 내려받는다.
     const dlCb = $('aiGemAutoDl');
-    if (okN > 0 && dlCb && dlCb.checked && !window.showSaveFilePicker) {   // 저장 위치 선택창은 클릭으로만 열 수 있어서, 지원 브라우저에서는 아래 ‘내보내기’ 버튼으로 받게 한다
+    if (okN > 0 && dlCb && dlCb.checked && !window.showSaveFilePicker && sameView()) {   // 저장 위치 선택창은 클릭으로만 열 수 있어서, 지원 브라우저에서는 아래 ‘내보내기’ 버튼으로 받게 한다
       try {
         const x = await exportBuild(true);
         if (x) {
@@ -11864,7 +11879,8 @@ function goToLine(viewId, idx) {
       } catch (e) { doneMsg += '\n⚠ .js 자동 다운로드 실패: ' + (e && e.message ? e.message : e) + ' — 맨 아래 ‘내보내기’ 버튼으로 직접 받으세요.'; }
     }
     { const nb = $('aiAutoDlNow'); const auto_dl_done = doneMsg.indexOf('내려받았어요') >= 0;
-      if (nb && okN > 0 && !auto_dl_done) doneMsg += '\n⬇ ‘코딩’ 옆의 ‘내보내기’ 버튼을 누르면 저장 위치를 골라 ' + (expectedFileName() || '이 권의 파일') + ' 로 저장할 수 있어요.'; }
+      if (nb && okN > 0 && !auto_dl_done) doneMsg += '\n⬇ ‘코딩’ 옆의 ‘내보내기’ 버튼을 누르면 저장 위치를 골라 ' + (inRun(expectedFileName) || '이 권의 파일') + ' 로 저장할 수 있어요.'; }
+    if (okN > 0 && !sameView()) doneMsg += '\n다른 권을 보고 계셔서 자동 내려받기는 건너뛰었어요. 코딩한 ' + RUN.book + w.unit + '으로 돌아가 ‘내보내기’를 누르세요.';
     qMsg(doneMsg);
   }
   async function startAuto(onlyFailed, onlyN, smart) {
@@ -11873,7 +11889,7 @@ function goToLine(viewId, idx) {
     if (pf.status === 404 && gemCfg().rotate) { for (const id of gemPool()) { if (id === pf.model) continue; const r2 = await gemPing(id); if (r2.ok) { gemModelSet(id); gemSave(); pf = r2; break; } } }
     keyRes(pf);
     if (pf.block) { $('aiSettings').open = true; qMsg(pf.msg); return; }
-    autoRun(onlyFailed, onlyN, smart).catch(e => { auto.run = false; ov.classList.remove('ai-running'); $('aiAutoGo').textContent = '코딩'; progEnd({ fatal: true }); qMsg('자동 코딩 중 오류가 나서 멈췄어요: ' + (e && e.message ? e.message : e)); });
+    autoRun(onlyFailed, onlyN, smart).catch(e => { auto.run = false; auto.lockSet = null; auto.lockKey = ''; ov.classList.remove('ai-running'); $('aiAutoGo').textContent = '코딩'; progEnd({ fatal: true }); qMsg('자동 코딩 중 오류가 나서 멈췄어요: ' + (e && e.message ? e.message : e)); });
   }
   $('aiAutoGo').addEventListener('click', () => {
     if (auto.run) { autoStop(); return; }
@@ -12446,8 +12462,7 @@ if ('serviceWorker' in navigator) {
 .mac-ng-cell.unc:not(.sel):not(.cur){background:var(--ok-light);border-color:color-mix(in srgb,var(--ok) 45%,transparent)}
 .mac-ng-lg i.unc{background:var(--ok-light);border:1px solid color-mix(in srgb,var(--ok) 55%,transparent)}
 .mac-ng-unc{border:1px solid var(--ok);background:var(--ok-light);color:var(--ok);border-radius:8px;font-size:12px;padding:3px 10px;cursor:pointer;margin-right:8px}
-.ai-overlay.ai-running .ai-pickwrap .ai-pick{pointer-events:none;opacity:.55}
-.ai-overlay.ai-running .ai-pickwrap::after{content:'코딩 중에는 작품·권을 바꿀 수 없어요. 멈춘 뒤 바꾸세요.';display:block;font-size:12px;color:var(--text-sub);margin-top:4px}
+.ai-q.is-locked{opacity:.6}
 </style>
 <script id="sj-patch-js">
 /* ===== 서재 추가 모듈: ③ 학습 아웃풋(인용 복사·2단 대역·Anki) / ④ 신뢰도·후원 ===== */
