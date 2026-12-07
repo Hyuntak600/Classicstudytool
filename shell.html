@@ -4047,6 +4047,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                           <label class="ai-chk"><input type="checkbox" id="aiGemCtx" checked> 앞 2행 참고</label>
                           <label class="ai-chk"><input type="checkbox" id="aiGemSoft" checked> 문장 수 미달이어도 저장</label>
                           <label class="ai-chk">요청 간격 <input type="number" id="aiGemGap" min="1" max="120" style="width:3.6em"> 초</label>
+                          <label class="ai-chk" title="응답을 기다리는 동안 다음 행 요청을 미리 보내요. 요청 간격은 그대로 지켜서 분당 요청 수는 늘지 않아요. 1이면 한 행씩 차례로.">동시 요청 <select id="aiGemPar"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
+                          <label class="ai-chk" title="여러 행을 한 요청에 묶어 보내 요청 수를 줄여요. 묶음 응답이 규칙에 못 미친 행은 자동으로 한 행씩 다시 요청해요. 1이면 한 행씩.">한 번에 <select id="aiGemBatch"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select> 행</label>
                         </div>
                         <div class="ai-opts"><label class="ai-chk">변경분 자동 다운로드 <input type="number" id="aiGemCk" min="0" max="500" style="width:3.6em">행마다 <small>(기본 25행 · 0이면 끔 · 받은 파일의 내용을 VS Code data 파일 맨 아래에 추가)</small></label></div>
                         <div class="ai-opts"><label class="ai-chk"><input type="checkbox" id="aiGemAutoDl"> 자동 코딩이 끝나면 .js 파일 자동 다운로드 (끄면 끝난 뒤 ‘내보내기’ 버튼으로)</label></div>
@@ -4113,6 +4115,9 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 .ai-nw-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .ai-nw-head h4{margin:0}
 .ai-overlay[data-how="plain"] .ai-q.is-done .qt{opacity:1;cursor:text}
+.ai-q.qf-hide{display:none!important}
+.ai-qf{display:flex;align-items:center;gap:10px;margin:0 0 8px;padding:6px 10px;border-radius:10px;font-size:12.5px;color:var(--text-main);background:color-mix(in srgb,var(--ok) 10%,transparent);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent)}
+.ai-qf[hidden]{display:none}
 .ai-q .qs.edit{color:var(--text-main);background:color-mix(in srgb,var(--ok) 12%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ok) 45%,transparent)}
 .ai-q .qs.edited{font-weight:600;color:var(--ok);background:var(--ok-light)}
 .ai-q .qs.plain{color:var(--text-main);background:color-mix(in srgb,var(--text-faint) 14%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--text-faint) 45%,transparent)}
@@ -10112,6 +10117,7 @@ function goToLine(viewId, idx) {
     if (S.loading) { setStatus('불러오는 중…'); return; }
     const n = parseInt(inLine.value, 10);
     S.line = n > 0 ? n : NaN;
+    hsSave(qMode());   // 서재 패치: 이 탭의 작품·권·행을 기억
     S.target = null; S.ref = ''; S.isUser = false;
     btnSave.disabled = true; btnCopy.disabled = true; btnDel.hidden = true;
     const w = S.work;
@@ -10406,9 +10412,40 @@ function goToLine(viewId, idx) {
   }
   // 페르세우스에서 긁어오면 5행마다 줄 맨 앞에 그 행 번호가 붙어 온다(55abcd). 이 행의 번호와 같을 때만 숫자를 지운다.
   // 확인 시점: 글을 처음 넣을 때(붙여넣기·입력), 번호를 바꿀 때, 줄을 가르거나 합쳐 번호가 밀렸을 때(그릴 때 전부 다시 확인)
+  // 서재 패치: 따옴표 뒤에 행 번호가 붙어 오는 경우(”55 … / ’55 … / “55 …).
+  //  · 닫는 따옴표는 윗행(번호 n-1) 끝으로 올린다. 곧은 따옴표(' ")는 윗행에서 열려 있으면(홀수 개) 닫는 것으로 본다.
+  //  · 여는 따옴표는 이 행 앞에 그대로 두고 건너뛴다.
+  //  · 따옴표를 처리한 뒤 숫자가 이 행 번호와 같을 때만 숫자를 지운다.
+  var _qqMoved = 0, _qqOnly = 0;
+  const QOPEN_RE = /[“‘«„「『〈《‹]/, QCLOSE_RE = /[”’»」』〉》›]/;
+  const QLEAD_RE = /^(\s*)([“‘«„「『〈《‹”’»」』〉》›"']+)[ \t\u00a0]*(\d{1,4})(?=[ \t\u00a0]*[^\s\d])/;
+  function qLeadQuoteNum(r, n) {
+    const m = String(r.t).match(QLEAD_RE); if (!m) return false;
+    const prev = Q.find(x => x !== r && parseInt(x.n, 10) === n - 1 && x.t.trim()) || null;
+    let up = '', stay = '', pt = prev ? prev.t : '';
+    for (const c of m[2]) {
+      let closing;
+      if (QOPEN_RE.test(c)) closing = false;
+      else if (QCLOSE_RE.test(c)) closing = true;
+      else closing = !!prev && ((pt + up).split(c).length - 1) % 2 === 1;   // 곧은 따옴표: 윗행에서 열려 있으면 닫는 것
+      if (closing && prev) up += c; else stay += c;
+    }
+    const same = parseInt(m[3], 10) === n;
+    if (!up && !same) return false;
+    const rest = r.t.slice(m[0].length).replace(/^[ \t\u00a0]+/, '');
+    r.t = same ? stay + rest : m[1] + stay + m[3] + (rest ? ' ' + rest : '');
+    if (same) r.strip = m[3];
+    if (up) {
+      prev.t = prev.t.replace(/\s+$/, '') + up; prev.d = false; prev.f = false; _qqMoved += up.length;
+      try { const pe = qEl.children[Q.indexOf(prev)], inp = pe && pe.querySelector('.qt'); if (inp) inp.value = prev.t; } catch (e) {}
+      if (!same) _qqOnly++;
+    }
+    return true;
+  }
   function qLeadStrip(r) {
     if (!r || r.d) return false;
     const n = parseInt(r.n, 10); if (!(n > 0)) return false;
+    if (qLeadQuoteNum(r, n)) return true;
     const m = String(r.t).match(/^\s*(\d{1,4})[ \t\u00a0]*(?=[^\s\d])/);
     if (!m || parseInt(m[1], 10) !== n) return false;
     r.t = r.t.slice(m[0].length); r.strip = m[1]; return true;   // 지운 숫자를 행에 기록해 두고 상태 칸에 표시한다
@@ -10454,7 +10491,17 @@ function goToLine(viewId, idx) {
     const inf = qInfo(r); if (!inf || !inf.copyOf || inf.plain || r.force) return false;
     return r.t.normalize('NFC').trim() === qExistRaw(inf.n);
   }
+  // 서재 패치: 같은 번호의 행 정보는 (행 데이터·저장소·모드가 그대로인 동안) 한 번만 계산한다 — 행이 많을 때 그릴 때마다 행마다 여러 번 계산하던 것을 줄임
+  var _qi = { src: null, len: -1, ver: -1, sk: '', mode: '', cp: null, base: null, blen: -1, osz: -1, map: new Map() };
   function qInfo(r) {
+    const n = parseInt(r.n, 10); if (!(n > 0)) return null;
+    const base = S.ch ? (__baseLines[S.ch.dataVar] || null) : null, ob = S.ch && (window.__origBaseRefs || {})[S.ch.dataVar], mode = qMode(), q = _qi;
+    if (q.src !== S.lines || q.len !== (S.lines ? S.lines.length : -1) || q.ver !== __ulVer || q.sk !== S.storeKey || q.mode !== mode || q.cp !== _cp.map || q.base !== base || q.blen !== (base ? base.length : -1) || q.osz !== (ob ? ob.size : -1)) {
+      q.src = S.lines; q.len = S.lines ? S.lines.length : -1; q.ver = __ulVer; q.sk = S.storeKey; q.mode = mode; q.cp = _cp.map; q.base = base; q.blen = base ? base.length : -1; q.osz = ob ? ob.size : -1; q.map = new Map();
+    }
+    let v = q.map.get(n); if (!v) { v = qInfoRaw(r); q.map.set(n, v); } return v;
+  }
+  function qInfoRaw(r) {
     const n = parseInt(r.n, 10); if (!(n > 0)) return null;
     const found = lineByNo(n), ref = found ? found.ref : refOf(n);
     const mine = !!mineMap()[ref], ml = mineMap()[ref];
@@ -10518,8 +10565,34 @@ function goToLine(viewId, idx) {
     if (f && !f.plain && qMode() === 'plain' && _cp.map.has(f.ref)) return '';
     return qExistRaw(n);
   }
+  // 서재 패치: 맨 위 ‘행’에서 여러 개를 고르면(원문 탭) 목록에는 고른 행만 보인다. 나머지 행은 지우지 않고 숨기며, ‘전체 보기’로 되돌린다.
+  var QF = { key: '', hide: new Set() };
+  const qfOn = () => { if (QF.key !== qKey || !QF.hide.size) return false; const qs = new Set(Q); for (const r of QF.hide) if (qs.has(r)) return true; return false; };
+  function qfBar() {
+    let bar = document.getElementById('aiQfBar');
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'aiQfBar'; bar.className = 'ai-qf'; bar.hidden = true;
+      const t = document.createElement('span'), b = document.createElement('button'); b.type = 'button'; b.className = 'ai-link'; b.textContent = '전체 보기';
+      b.addEventListener('click', () => { QF = { key: '', hide: new Set() }; qEl.querySelectorAll('.ai-q').forEach((d, i) => { try { paintQ(d, i); } catch (e) {} }); qfBar(); });
+      bar.append(t, b); qEl.parentNode.insertBefore(bar, qEl);
+    }
+    const on = qfOn(); let n = 0; if (on) { const qs = new Set(Q); QF.hide.forEach(r => { if (qs.has(r)) n++; }); }
+    if (!on && QF.hide.size) QF = { key: '', hide: new Set() };
+    bar.hidden = !on;
+    if (on) bar.firstChild.textContent = '고른 행만 보는 중 — 숨긴 행 ' + n + '개';
+  }
+  window.__aiQFlush = nums => {   // 여러 행 고르기 마무리: (원문 탭이면) 고른 행만 보이게 정하고, 목록을 한 번만 그린다
+    _qBulk = false;
+    if (isNaN(S.book) || S.loading) return;
+    const want = new Set((nums || []).map(n => parseInt(n, 10)).filter(n => n > 0));
+    if (qMode() === 'plain' && want.size >= 2) { const last = Q[Q.length - 1]; QF = { key: qKey, hide: new Set(Q.filter(r => !want.has(parseInt(r.n, 10)) && (r.t.trim() || r !== last))) }; }
+    qRender();
+    const idx = Q.findIndex(r => want.has(parseInt(r.n, 10)));
+    if (idx >= 0 && qEl.children[idx]) { qi = idx; qEl.querySelectorAll('.ai-q.on').forEach(x => x.classList.remove('on')); qEl.children[idx].classList.add('on'); qEl.children[idx].scrollIntoView({ block: 'nearest' }); }
+  };
   function paintQ(d, i) {
     const r = Q[i], st = qState(r), s = d.querySelector('.qs'), inf = qInfo(r);
+    d.classList.toggle('qf-hide', QF.key === qKey && QF.hide.has(r));
     s.textContent = st[0]; s.className = 'qs ' + st[1];
     if (r.strip && r.t.trim()) { s.textContent = (st[0] ? st[0] + ' · ' : '') + '번호 ' + r.strip + ' 지움'; s.title = '자동으로 지운 숫자: ' + r.strip + ' (줄 앞에 붙어 있었고 행 번호와 같아서)'; } else s.removeAttribute('title');
     d.classList.toggle('is-stripped', !!(r.strip && r.t.trim()));
@@ -10531,7 +10604,8 @@ function goToLine(viewId, idx) {
       const lk = !!(auto.run && auto.lockSet && qKey === auto.lockKey && auto.lockSet.has(parseInt(r.n, 10)));
       d.classList.toggle('is-locked', lk);
       if (lk && t) t.readOnly = true;
-      d.querySelectorAll('select.qn, button[data-act]').forEach(b => { if (lk) { b.disabled = true; b.dataset.rl = '1'; } else if (b.dataset.rl) { b.disabled = false; delete b.dataset.rl; } });
+      if (lk) { d.querySelectorAll('select.qn, button[data-act]').forEach(b => { b.disabled = true; b.dataset.rl = '1'; }); d.dataset.rlk = '1'; }
+      else if (d.dataset.rlk) { d.querySelectorAll('select.qn, button[data-act]').forEach(b => { if (b.dataset.rl) { b.disabled = false; delete b.dataset.rl; } }); delete d.dataset.rlk; }
     }
     const qa = d.querySelector('.qa');
     if (qa) {
@@ -10543,6 +10617,7 @@ function goToLine(viewId, idx) {
   }
   // 이 권의 현황 줄 + 브라우저에만 저장된 행 지우기
   function qInfoBar() {
+    qfBar();
     { const cn = isNaN(S.book) ? 0 : Q.filter(r => r.t.trim()).length; [$('aiQClearAll'), $('aiAutoClear')].forEach(ca => { if (ca) { ca.hidden = !cn; ca.textContent = '저장된 행 지우기'; ca.title = '코딩 저장이 끝난 행만 목록에서 지워요 (저장 안 된 행·실패한 행은 그대로)'; } });
       [$('aiQClearEvery'), $('aiAutoClearEvery')].forEach(ca => { if (ca) { ca.hidden = !cn; ca.textContent = '전체 지우기'; ca.title = '목록의 모든 행을 지워요 (저장된 행과 data 파일은 그대로)'; } }); }
     const el = $('aiQInfo'); if (!el) return;
@@ -10564,8 +10639,9 @@ function goToLine(viewId, idx) {
     el.hidden = false;
   }
   function qRender(focusI, caret) {
-    { const k = Q.filter(qLeadStrip).length; if (k) { qSave(); try { qMsg('줄 앞에 붙은 행 번호를 자동으로 지웠어요 (' + k + '행).'); } catch (e) {} } }
+    { _qqMoved = 0; _qqOnly = 0; const k = Q.filter(qLeadStrip).length; if (k) { qSave(); try { const nums = k - _qqOnly; qMsg([nums > 0 ? '줄 앞에 붙은 행 번호를 자동으로 지웠어요 (' + nums + '행).' : '', _qqMoved ? '닫는 따옴표 ' + _qqMoved + '개를 윗행 끝으로 옮겼어요.' : ''].filter(Boolean).join(' ')); } catch (e) {} } }
     qEl.textContent = '';
+    const frag = document.createDocumentFragment();
     if (isNaN(S.book)) { const p = document.createElement('p'); p.className = 'ai-empty'; p.textContent = '먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'; qEl.appendChild(p); return; }
     qTail();
     Q.forEach((r, i) => {
@@ -10582,8 +10658,9 @@ function goToLine(viewId, idx) {
       const db = document.createElement('button'); db.type = 'button'; db.className = 'ai-link ai-danger'; db.dataset.act = 'del'; db.title = '이 브라우저에 저장된 이 행의 내용을 지움 (data 파일은 그대로)';
       qa.append(fb, db);
       const au = document.createElement('button'); au.type = 'button'; au.className = 'ai-link'; au.dataset.act = 'auto'; au.textContent = '자동'; au.title = '이 행만 자동 코딩 (실패했거나 다시 하고 싶은 행)';
-      d.append(n, t, s, qa, au, go, x); qEl.appendChild(d); paintQ(d, i);
+      d.append(n, t, s, qa, au, go, x); frag.appendChild(d); paintQ(d, i);
     });
+    qEl.appendChild(frag);
     qInfoBar();
     const row = focusI != null ? qEl.children[focusI] : null, f = row && row.querySelector('.qt');
     if (f) { const c = caret == null ? f.value.length : Math.min(caret, f.value.length); f.focus(); f.setSelectionRange(c, c); f.scrollIntoView({ block: 'nearest' }); }
@@ -10685,6 +10762,7 @@ function goToLine(viewId, idx) {
   // Backspace(맨 앞): 이 상자를 위 상자에 합친다. 상자는 최소 1개 — 맨 위 상자에서는 아무 일도 없다.
   function qMerge(i) {
     if (i < 1) return;
+    if (QF.hide.has(Q[i]) || QF.hide.has(Q[i - 1])) return;   // 숨긴 행과는 합치지 않는다
     const p = Q[i - 1], c = Q[i];
     const pn = parseInt(p.n, 10), cn = parseInt(c.n, 10);
     const chain = (pn > 0 && cn === pn + 1) ? qChain(i) : [];
@@ -10707,7 +10785,8 @@ function goToLine(viewId, idx) {
     }
     if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); if (Q[i].t.trim()) qGo(i); else setStatus('코딩할 원문을 먼저 입력하세요.'); return; }
     if ((e.key === 'ArrowUp' || e.key === 'ArrowDown') && !e.shiftKey && !e.altKey && !e.ctrlKey && !e.metaKey) {
-      const to = qEl.children[i + (e.key === 'ArrowUp' ? -1 : 1)], f = to && to.querySelector('.qt');
+      const dir = e.key === 'ArrowUp' ? -1 : 1; let kk = i + dir; while (qEl.children[kk] && qEl.children[kk].classList.contains('qf-hide')) kk += dir;
+      const to = qEl.children[kk], f = to && to.querySelector('.qt');
       if (f) { e.preventDefault(); f.focus(); const c = Math.min(a == null ? 0 : a, f.value.length); f.setSelectionRange(c, c); }
       return;
     }
@@ -10864,17 +10943,21 @@ function goToLine(viewId, idx) {
     qMsg(adopted ? inf.n + '행을 완전히 지웠어요.' : inf.n + '행의 브라우저 저장본을 지웠어요' + (inf.base ? ' (원본 행으로 돌아갔어요).' : '.'));
   }
   // 맨 위에서 고른 행을 목록에 놓고 그 행으로 이동한다 (이미 있으면 그 행을 짚어 주고, 없으면 새 줄을 만든다)
+  var _qBulk = false;   // 번호 격자에서 여러 개를 고르는 동안: 중간에 다시 그리지 않고 마지막에 한 번만 그린다
+  window.__aiQBulk = on => { _qBulk = !!on; };
   function qPickLine(n) {
     if (!(n > 0) || isNaN(S.book) || S.loading) return;
     let i = Q.findIndex(r => parseInt(r.n, 10) === n);
     if (i < 0) {
       const ex = qExist(n), row = { n: String(n), t: ex, auto: !!ex }, last = Q.length - 1;
       if (last >= 0 && !Q[last].t.trim()) Q.splice(last, 0, row); else Q.push(row);   // 맨 끝의 빈 칸 앞에 끼운다
-      i = Q.indexOf(row); qSave(); qRender();
+      i = Q.indexOf(row); qSave(); if (!_qBulk) qRender();
     }
     qi = i;
+    if (_qBulk) return;
+    if (QF.hide.has(Q[i])) { QF.hide.delete(Q[i]); qfBar(); }
     const d = qEl.children[i]; if (!d) return;
-    qEl.querySelectorAll('.ai-q').forEach((x, k) => paintQ(x, k));
+    qEl.querySelectorAll('.ai-q.on').forEach(x => x.classList.remove('on')); d.classList.add('on');   // 선택 표시만 바꾼다 (모든 행을 다시 계산하지 않음)
     d.scrollIntoView({ block: 'center', behavior: 'smooth' });
     d.classList.remove('flash'); void d.offsetWidth; d.classList.add('flash'); setTimeout(() => d.classList.remove('flash'), 1600);
     const f = d.querySelector('.qt'); if (f && !f.readOnly) f.focus({ preventScroll: true });
@@ -10892,7 +10975,7 @@ function goToLine(viewId, idx) {
     if (rows.length) {
       let at = Q.findIndex(r => parseInt(r.n, 10) === afterNum);
       if (at >= 0) at += 1; else { at = Q.length; if (at > 0 && !Q[at - 1].t.trim()) at -= 1; }   // 맨 끝의 빈 칸 앞에 끼운다
-      Q.splice(at, 0, ...rows); qSave(); qRender(at);
+      Q.splice(at, 0, ...rows); qSave(); if (!_qBulk) qRender(at);
     }
     qMsg((rows.length ? rows.length + '개 행을 목록에 추가했어요.' : '') + (skip ? (rows.length ? ' ' : '') + '이미 목록에 있는 ' + skip + '개 번호는 건너뛰었어요.' : ''));
   };
@@ -11624,10 +11707,10 @@ function goToLine(viewId, idx) {
   const gemPool = () => GEM_MODELS.filter(m => m.free).map(m => m.id);
   const gemCfg = () => { let c = {}, sk = ''; try { c = JSON.parse(localStorage.getItem('aiGem') || '{}') || {}; } catch (e) {} try { sk = sessionStorage.getItem('aiGemKey') || ''; } catch (e) {}
     const el = $('aiGemKey'), typed = el ? el.value.trim() : '';
-    return { key: typed || c.key || sk, keySave: c.keySave !== undefined ? !!c.keySave : !!c.key, model: c.model || 'gemini-3.5-flash-lite', gap: c.gap || 7, soft: c.soft !== false, ctx: c.ctx !== false, rotate: c.rotate !== false }; };
+    return { key: typed || c.key || sk, keySave: c.keySave !== undefined ? !!c.keySave : !!c.key, model: c.model || 'gemini-3.5-flash-lite', gap: c.gap || 7, par: Math.min(4, Math.max(1, parseInt(c.par, 10) || 3)), batch: Math.min(4, Math.max(1, parseInt(c.batch, 10) || 2)), soft: c.soft !== false, ctx: c.ctx !== false, rotate: c.rotate !== false }; };
   const gemModelVal = () => { const v = $('aiGemModel').value; return v === '__custom' ? $('aiGemModelCustom').value.trim() : v; };
   const gemSave = () => { const key = $('aiGemKey').value.trim(), keep = $('aiGemKeySave').checked;
-    try { localStorage.setItem('aiGem', JSON.stringify({ key: keep ? key : '', keySave: keep, model: gemModelVal() || 'gemini-3.5-flash-lite', gap: parseInt($('aiGemGap').value, 10) || 7, soft: $('aiGemSoft').checked, ctx: $('aiGemCtx').checked, rotate: $('aiGemRotate').checked })); } catch (e) {}
+    try { localStorage.setItem('aiGem', JSON.stringify({ key: keep ? key : '', keySave: keep, model: gemModelVal() || 'gemini-3.5-flash-lite', gap: parseInt($('aiGemGap').value, 10) || 7, par: parseInt($('aiGemPar').value, 10) || 3, batch: parseInt($('aiGemBatch').value, 10) || 2, soft: $('aiGemSoft').checked, ctx: $('aiGemCtx').checked, rotate: $('aiGemRotate').checked })); } catch (e) {}
     try { if (!keep && key) sessionStorage.setItem('aiGemKey', key); else sessionStorage.removeItem('aiGemKey'); } catch (e) {} };
   function keyHint() { $('aiGemKeyHint').textContent = $('aiGemKeySave').checked ? '이 기기의 브라우저에 저장돼요. 공용·남의 기기에서는 끄세요.' : '저장 안 함 — 이 탭을 닫으면 지워져요.'; }
   const gemModelSet = id => { const sel = $('aiGemModel'), known = GEM_MODELS.some(m => m.id === id); sel.value = known ? id : '__custom'; $('aiGemModelCustom').hidden = known; if (!known) $('aiGemModelCustom').value = id; };
@@ -11636,10 +11719,10 @@ function goToLine(viewId, idx) {
     sel.innerHTML = '<optgroup label="무료 (돌려 쓰기)">' + GEM_MODELS.filter(m => m.free).map(m => '<option value="' + m.id + '">' + m.label + '</option>').join('') + '</optgroup>'
       + '<optgroup label="유료일 수 있음">' + GEM_MODELS.filter(m => !m.free).map(m => '<option value="' + m.id + '">' + m.label + '</option>').join('') + '</optgroup>'
       + '<option value="__custom">직접 입력…</option>';
-    const g = gemCfg(); $('aiGemKey').value = g.key; $('aiGemKeySave').checked = g.keySave; keyHint(); gemModelSet(g.model); $('aiGemGap').value = g.gap; $('aiGemSoft').checked = g.soft; $('aiGemCtx').checked = g.ctx; $('aiGemRotate').checked = g.rotate;
+    const g = gemCfg(); $('aiGemKey').value = g.key; $('aiGemKeySave').checked = g.keySave; keyHint(); gemModelSet(g.model); $('aiGemGap').value = g.gap; $('aiGemPar').value = String(g.par); $('aiGemBatch').value = String(g.batch); $('aiGemSoft').checked = g.soft; $('aiGemCtx').checked = g.ctx; $('aiGemRotate').checked = g.rotate;
     sel.addEventListener('change', () => { const c = sel.value === '__custom'; $('aiGemModelCustom').hidden = !c; if (c) $('aiGemModelCustom').focus(); });
   })();
-  ['aiGemKey', 'aiGemKeySave', 'aiGemModel', 'aiGemModelCustom', 'aiGemGap', 'aiGemSoft', 'aiGemCtx', 'aiGemRotate'].forEach(id => $(id).addEventListener('change', gemSave));
+  ['aiGemKey', 'aiGemKeySave', 'aiGemModel', 'aiGemModelCustom', 'aiGemGap', 'aiGemPar', 'aiGemBatch', 'aiGemSoft', 'aiGemCtx', 'aiGemRotate'].forEach(id => $(id).addEventListener('change', gemSave));
   $('aiGemKeySave').addEventListener('change', keyHint);
   $('aiGemKeyClear').addEventListener('click', () => { $('aiGemKey').value = ''; gemSave(); try { sessionStorage.removeItem('aiGemKey'); } catch (e) {} qMsg('저장된 API 키를 지웠어요.'); });
   // ---- 키·모델 미리 확인 (토큰을 쓰지 않는 모델 조회 요청) ----
@@ -11802,7 +11885,7 @@ function goToLine(viewId, idx) {
   const HSKEY = 'aiPickByHow';
   function hsAll() { try { return JSON.parse(localStorage.getItem(HSKEY) || '{}') || {}; } catch (e) { return {}; } }
   function hsGet(m) { const v = hsAll()[m]; return v && byKey[v.work] && v.book > 0 ? v : null; }
-  function hsSave(m) { if (!S.work || isNaN(S.book)) return; try { const a = hsAll(); a[m] = { work: S.work.key, book: S.book }; localStorage.setItem(HSKEY, JSON.stringify(a)); } catch (e) {} }
+  function hsSave(m) { if (!S.work || isNaN(S.book)) return; try { const a = hsAll(), ln = parseInt(inLine.value, 10); a[m] = { work: S.work.key, book: S.book, line: ln > 0 ? ln : 0 }; localStorage.setItem(HSKEY, JSON.stringify(a)); } catch (e) {} }
   function setHow(m) {
     m = m === 'ai' ? 'ai' : 'plain'; ov.dataset.how = m;
     ov.querySelectorAll('#aiHow button').forEach(b => { const on = b.dataset.how === m; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
@@ -11812,10 +11895,11 @@ function goToLine(viewId, idx) {
   ov.querySelectorAll('#aiHow button').forEach(b => b.addEventListener('click', async () => {
     const to = b.dataset.how === 'ai' ? 'ai' : 'plain', from = ov.dataset.how === 'ai' ? 'ai' : 'plain';
     if (to !== from) {
-      const sv = hsGet(to), differs = !!sv && (sv.work !== S.work.key || sv.book !== S.book);
+      const sv = hsGet(to), differs = !!sv && (sv.work !== S.work.key || sv.book !== S.book), wantLine = sv && sv.line > 0 ? String(sv.line) : '';
       if (differs && S.dirty && !confirm('지금 입력 중인 행이 저장되지 않았어요. 버리고 다른 ' + S.work.unit + '으로 넘어갈까요?')) return;
       hsSave(from); setHow(to);
-      if (differs) { selWork.value = sv.work; inBook.value = String(sv.book); inLine.value = ''; S.dirty = false; qRestKey = ''; await onWork(false); return; }
+      if (differs) { selWork.value = sv.work; inBook.value = String(sv.book); inLine.value = wantLine; S.dirty = false; qRestKey = ''; await onWork(false); return; }
+      if (sv && inLine.value.trim() !== wantLine) { inLine.value = wantLine; refresh(); }   // 같은 권이어도 그 탭에서 보던 행으로
       hsSave(to);   // 이 탭에 따로 기억해 둔 선택이 없으면 지금 선택을 시작점으로 삼고, 이후로는 서로 따로 움직인다
     } else setHow(to);
     qRestKey = ''; qSync();
@@ -11878,7 +11962,7 @@ function goToLine(viewId, idx) {
     if (!rows.length) { qMsg(onlyFailed ? '다시 할 실패한 행이 없어요.' : '처리할 행이 없어요 (이미 코딩됐거나 저장됐거나 번호가 없는 행은 건너뛰어요' + (skipDone ? ' — 이미 코딩됨 ' + skipDone + '행' : '') + '). 다시 코딩하려면 그 행의 ‘재코딩’을 누르세요.'); return; }
     auto.run = true; auto.stop = false; $('aiAutoGo').textContent = '멈추기'; ov.classList.add('ai-running');
     let lock = null; try { lock = await navigator.wakeLock.request('screen'); } catch (e) {}
-    const log = [], failed = [], reasons = {}; let streak = 0, lastReq = 0, fatal = false, okN = 0, rotN = 0, curModel = g.model;
+    const log = [], failed = [], reasons = {}; let ckBusy = false, holdUntil = 0, streak = 0, lastReq = 0, fatal = false, okN = 0, rotN = 0, curModel = g.model;
     const pool = gemPool(), switchModel = why0 => { const i = pool.indexOf(curModel), nx = pool[(i + 1) % pool.length]; if (!nx || nx === curModel) return false; log.push('↻ ' + why0 + ' — ' + curModel + ' → ' + nx); curModel = nx; gemModelSet(nx); gemSave(); return true; };
     if (window.__aiBakReset) window.__aiBakReset();
     const show = s => (auto.prog && (auto.prog.msg = s), qMsg('자동 코딩 ' + (okN + failed.length) + '/' + rows.length + ' — ' + s + (log.length ? '\n' + log.slice(-5).join('\n') : '')));
@@ -11897,16 +11981,39 @@ function goToLine(viewId, idx) {
     progStart(rows.length, g.gap, () => ({ ok: okN, failed })); auto.prog.reasons = reasons;
     const nap = async ms => { const t0 = Date.now(); while (Date.now() - t0 < ms && !auto.stop) await sleep(400); };
     const maxA = smart ? 2 : 3;   // ‘알아서’ 모드: 한 행에 두 번만 시도하고 안 되면 바로 다음 행으로
+    // 서재 패치: 한 행의 결과를 검사 통과 후 저장하는 부분 (한 행 요청과 묶음 요청이 같이 쓴다)
+    const commitRow = async (row, obj, want, chk) => {
+        const words = obj.words.filter(x => x && typeof x.g === 'string' && x.g.trim());
+        inRun(() => { fixSlots(words); words.forEach(x => normalizeWordFields(x, 'auto ' + want)); });
+        if (moved() || (refBookOf(want) !== null && refBookOf(want) !== RUN.book)) { abortMoved(); return { ok: false }; }   // 저장 직전 최종 확인
+        const line = Object.assign({ ref: want }, obj, { ref: want, trans: String(obj.trans || '').trim(), words });
+        { const hadCh = !!RC.ch; inRun(ensureChapter); if (!hadCh && RC.ch) { try { setBookList(); } catch (e) {} } }
+        const SK = RC.storeKey;
+        const store = loadUserLines(); (store[SK] = store[SK] || {})[want] = line;
+        if (!saveUserLines(store)) {
+          const freed = sameView() ? await freeExportedRows() : 0;
+          const st2 = loadUserLines(); (st2[SK] = st2[SK] || {})[want] = line;
+          if (!freed || !saveUserLines(st2)) { fatal = true; return { ok: false, why: '브라우저 저장 공간이 가득 찼어요' + (freed ? '' : ' — 내보내기까지 끝난 행이 없어요. 먼저 ‘내보내기’를 누른 뒤 다시 ‘코딩’을 누르세요.') }; }
+          log.push('♻ 저장 공간이 모자라 내보내기·백업이 끝난 ' + freed + '행을 브라우저에서 비웠어요 (파일과 백업에는 그대로 있어요)');
+        }
+        okN++; rotN = 0; streak = 0; { const fi = failed.indexOf(row.n); if (fi >= 0) { failed.splice(fi, 1); delete reasons[row.n]; } } 
+        const qr = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qr) { qr.d = true; qr.f = false; qr.force = false; qSave(); }
+        log.push('✓ ' + row.n + '행' + (chk.soft.length ? ' (문장 수 일부 미달)' : '')); qSync();
+        if (ckEvery() && okN % ckEvery() === 0 && !ckBusy) { ckBusy = true; try { log.push(!sameView() && isNewCh(RC.ch) ? '⏭ 다른 권을 보는 중이라 이번 중간 파일 받기는 건너뛰었어요' : await inRun(() => checkpoint(okN + '행째'))); } catch (e) { log.push('⚠ 변경분 다운로드 실패: ' + e.message); } finally { ckBusy = false; } }
+        return { ok: true };
+    };
     let queue = rows, round = 0;
     for (;;) {
     round++; const roundFailed = [], okBefore = okN;
-    for (const row of queue) {
-      if (auto.stop || fatal) break;
-      if (moved()) { abortMoved(); break; }
-      { const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') continue; } }   // 실행 중에 직접 저장했거나 이미 코딩된 행은 덮어쓰지 않는다
+    const doRow = async row => {   // 서재 패치: 한 행 처리. 아래 작업자들이 동시에 여러 행을 이 함수로 돌린다
+      if (auto.stop || fatal) return;
+      if (moved()) { abortMoved(); return; }
+      { const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') return; } }   // 실행 중에 직접 저장했거나 이미 코딩된 행은 덮어쓰지 않는다
       const want = inRun(() => refOf(row.n)); let fb = '', saved = false, why = '', rate = 0;
       for (let a = 1; a <= maxA && !auto.stop; a++) {
-        await pauseGate(); if (auto.stop) break; const wait = g.gap * 1000 - (Date.now() - lastReq); if (wait > 0) await sleep(wait); if (auto.stop) break; lastReq = Date.now();
+        await pauseGate(); if (auto.stop) break;
+        { const slot = Math.max(Date.now(), lastReq + g.gap * 1000, holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }   // 요청 시작 시각 사이는 항상 ‘요청 간격’ 이상 (동시 요청이어도 분당 요청 수는 같음)
+        if (auto.stop) break;
         show(row.n + '행 요청 중 (' + curModel + ', 시도 ' + a + '/' + maxA + ')');
         const user = ['이번 요청: 시스템 지시의 「데이터 생성 규칙」을 예외 없이 적용해 아래 한 줄의 JSON을 만들어 주세요.',
           '- 작품: ' + w.label + ' (' + (LANG[w.key] || '') + '), ' + RUN.book + w.unit,
@@ -11918,7 +12025,7 @@ function goToLine(viewId, idx) {
         catch (e) {
           if (auto.stop) break;
           if (g.rotate && [404, 429, 500, 502, 503, 504].indexOf(e.status) >= 0 && rotN < pool.length * 2 && switchModel('HTTP ' + e.status)) { rotN++; why = e.message; a--; continue; }
-          if (e.status === 429 && ++rate <= (smart ? 1 : 8)) { const ws = smart ? 12 : 35; show(row.n + '행 — 요청 한도에 걸려 ' + ws + '초 기다려요 (' + rate + '/' + (smart ? 1 : 8) + ')'); await nap(ws * 1000); a--; continue; }
+          if (e.status === 429 && ++rate <= (smart ? 1 : 8)) { const ws = smart ? 12 : 35; show(row.n + '행 — 요청 한도에 걸려 ' + ws + '초 기다려요 (' + rate + '/' + (smart ? 1 : 8) + ')'); holdUntil = Math.max(holdUntil, Date.now() + ws * 1000); await nap(ws * 1000); a--; continue; }   // 한도에 걸리면 다른 작업자도 같이 쉰다
           if ([400, 401, 403, 404].indexOf(e.status) >= 0) { fatal = true; why = e.message + ' — 키·모델 이름을 확인하세요.'; break; }
           fb = '(통신 오류였음, 같은 요청을 다시)'; why = e.message; await nap(smart ? 1500 : 8000); continue;
         }
@@ -11927,27 +12034,60 @@ function goToLine(viewId, idx) {
         const chk = inRun(() => checkLine(obj, row.t));
         if (chk.hard.length || (chk.soft.length && a < maxA)) { fb = chk.hard.concat(chk.soft).join(' | '); why = fb; continue; }
         if (chk.soft.length && !$('aiGemSoft').checked) { why = chk.soft.join(' | '); break; }
-        const words = obj.words.filter(x => x && typeof x.g === 'string' && x.g.trim());
-        inRun(() => { fixSlots(words); words.forEach(x => normalizeWordFields(x, 'auto ' + want)); });
-        if (moved() || (refBookOf(want) !== null && refBookOf(want) !== RUN.book)) { abortMoved(); break; }   // 저장 직전 최종 확인
-        const line = Object.assign({ ref: want }, obj, { ref: want, trans: String(obj.trans || '').trim(), words });
-        { const hadCh = !!RC.ch; inRun(ensureChapter); if (!hadCh && RC.ch) { try { setBookList(); } catch (e) {} } }
-        const SK = RC.storeKey;
-        const store = loadUserLines(); (store[SK] = store[SK] || {})[want] = line;
-        if (!saveUserLines(store)) {
-          const freed = sameView() ? await freeExportedRows() : 0;
-          const st2 = loadUserLines(); (st2[SK] = st2[SK] || {})[want] = line;
-          if (!freed || !saveUserLines(st2)) { fatal = true; why = '브라우저 저장 공간이 가득 찼어요' + (freed ? '' : ' — 내보내기까지 끝난 행이 없어요. 먼저 ‘내보내기’를 누른 뒤 다시 ‘코딩’을 누르세요.'); break; }
-          log.push('♻ 저장 공간이 모자라 내보내기·백업이 끝난 ' + freed + '행을 브라우저에서 비웠어요 (파일과 백업에는 그대로 있어요)');
-        }
-        saved = true; okN++; rotN = 0; streak = 0; { const fi = failed.indexOf(row.n); if (fi >= 0) { failed.splice(fi, 1); delete reasons[row.n]; } } 
-        const qr = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qr) { qr.d = true; qr.f = false; qr.force = false; qSave(); }
-        log.push('✓ ' + row.n + '행' + (chk.soft.length ? ' (문장 수 일부 미달)' : '')); qSync();
-        if (ckEvery() && okN % ckEvery() === 0) { try { log.push(!sameView() && isNewCh(RC.ch) ? '⏭ 다른 권을 보는 중이라 이번 중간 파일 받기는 건너뛰었어요' : await inRun(() => checkpoint(okN + '행째'))); } catch (e) { log.push('⚠ 변경분 다운로드 실패: ' + e.message); } }
+        const cr = await commitRow(row, obj, want, chk);
+        if (cr.ok) saved = true; else if (cr.why) why = cr.why;
         break;
       }
       if (!saved && !auto.stop) { streak++; if (failed.indexOf(row.n) < 0) failed.push(row.n); roundFailed.push(row); const qf = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qf) { qf.f = true; qSave(); qSync(); } reasons[row.n] = friendly(why); log.push('✗ ' + row.n + '행 — ' + reasons[row.n]); if (smart && streak >= 8 && !fatal) { streak = 0; log.push('⏳ 연달아 실패 — 30초 쉬었다 이어가요.'); await nap(30000); } else if (!smart && streak >= 5 && !fatal) { auto.pause = true; streak = 0; log.push('⏸ 연달아 5행 실패 — 자동 일시정지했어요. 키·네트워크를 확인하고 ‘이어하기’를 누르세요.'); try { if (okN) log.push(await checkpoint('일시정지')); } catch (e) {} } }
-    }
+    };
+    const markFail = (row, why0) => { streak++; if (failed.indexOf(row.n) < 0) failed.push(row.n); roundFailed.push(row); const qf = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qf) { qf.f = true; qSave(); qSync(); } reasons[row.n] = friendly(why0); log.push('✗ ' + row.n + '행 — ' + reasons[row.n]); };
+    // 서재 패치: 여러 행을 한 요청에 묶어 보낸다. 응답이 없거나 잘렸거나 규칙에 못 미친 행은 한 행씩 다시 요청한다(기존 경로).
+    const doBatch = async grp => {
+      if (auto.stop || fatal) return;
+      const rowsB = grp.filter(row => { const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') return false; } return true; });
+      if (rowsB.length < 2) { for (const r of rowsB) { if (auto.stop || fatal) break; await doRow(r); } return; }
+      const wants = rowsB.map(r => inRun(() => refOf(r.n)));
+      let got = null, rate = 0;
+      for (let a = 1; a <= 2 && !auto.stop && !fatal && !got; a++) {
+        await pauseGate(); if (auto.stop) break;
+        { const slot = Math.max(Date.now(), lastReq + g.gap * 1000, holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }
+        if (auto.stop) break;
+        show(rowsB.map(r => r.n).join('·') + '행을 묶어 요청 중 (' + curModel + ')');
+        const user = ['이번 요청: 시스템 지시의 「데이터 생성 규칙」을 예외 없이 적용해, 아래 ' + rowsB.length + '줄 각각에 대한 JSON 객체를 만들어 주세요.',
+          '- 작품: ' + w.label + ' (' + (LANG[w.key] || '') + '), ' + RUN.book + w.unit,
+          '- 출력은 ref 객체 ' + rowsB.length + '개를 아래 줄 순서대로 담은 JSON 배열 하나입니다. 각 객체의 ref는 아래에 적힌 값을 정확히 그대로 쓰세요. ' + w.unit + ' 번호와 행 번호는 확정되어 있으니 되묻지 마세요.',
+          '- 줄마다 규칙을 똑같이 적용하고, 마지막 줄까지 첫 줄과 같은 밀도로 쓰세요. 아래 원문 텍스트만 쓰고, JSON 외의 설명은 쓰지 마세요.', '', '원문 (ref | 원문):']
+          .concat(rowsB.map((r, k) => wants[k] + ' | ' + r.t)).join('\n') + (g.ctx ? inRun(() => ctxFor(rowsB[0].n)) : '');
+        let res;
+        try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel); }
+        catch (e) {
+          if (auto.stop) break;
+          if (g.rotate && [404, 429, 500, 502, 503, 504].indexOf(e.status) >= 0 && rotN < pool.length * 2 && switchModel('HTTP ' + e.status)) { rotN++; a--; continue; }
+          if (e.status === 429 && ++rate <= (smart ? 1 : 8)) { const ws = smart ? 12 : 35; show(rowsB[0].n + '행 묶음 — 요청 한도에 걸려 ' + ws + '초 기다려요 (' + rate + '/' + (smart ? 1 : 8) + ')'); holdUntil = Math.max(holdUntil, Date.now() + ws * 1000); await nap(ws * 1000); a--; continue; }
+          if ([400, 401, 403, 404].indexOf(e.status) >= 0) break;   // 키·모델 문제는 한 행 요청 쪽에서 같은 방식으로 처리하고 알려 준다
+          await nap(smart ? 1500 : 8000); continue;
+        }
+        if (res.finish === 'MAX_TOKENS') break;   // 응답이 잘렸으면 한 행씩
+        try { got = inRun(() => parseImport(res.text)); } catch (e) { got = null; break; }
+      }
+      const leftover = [];
+      if (Array.isArray(got) && got.length) {
+        const byRef = new Map(); got.forEach(o => { if (o && typeof o.ref === 'string') byRef.set(o.ref.trim(), o); });
+        for (let k = 0; k < rowsB.length; k++) {
+          const row = rowsB[k], want = wants[k];
+          if (auto.stop || fatal) break;
+          const obj = byRef.get(want) || (got.length === rowsB.length ? got[k] : null);
+          if (!obj || typeof obj !== 'object' || !Array.isArray(obj.words)) { leftover.push(row); continue; }
+          const chk = inRun(() => checkLine(obj, row.t));
+          if (chk.hard.length || chk.soft.length) { leftover.push(row); continue; }   // 규칙에 못 미치면 한 행씩 다시 (거기에는 재시도·보완 경로가 있다)
+          const cr = await commitRow(row, obj, want, chk);
+          if (!cr.ok && cr.why) markFail(row, cr.why);
+        }
+      } else rowsB.forEach(r => leftover.push(r));
+      if (leftover.length && !auto.stop && !fatal) log.push('↩ 묶음 요청에서 ' + leftover.map(r => r.n).join('·') + '행은 한 행씩 다시 했어요');
+      for (const row of leftover) { if (auto.stop || fatal) break; await doRow(row); }
+    };
+    { let nx = 0; const B = round > 1 ? 1 : Math.max(1, Math.min(g.batch || 1, 4)), nW = Math.max(1, Math.min(g.par || 1, Math.ceil(queue.length / B))); const worker = async () => { while (nx < queue.length && !auto.stop && !fatal) { const grp = queue.slice(nx, nx + B); nx += B; if (grp.length > 1) await doBatch(grp); else await doRow(grp[0]); } }; await Promise.all(Array.from({ length: nW }, () => worker())); }
     if (!smart || auto.stop || fatal || !roundFailed.length || round >= 4 || (round > 1 && okN === okBefore)) break;
     log.push('↻ 실패한 ' + roundFailed.length + '행을 자동으로 다시 해요 (' + round + '번째 재시도)');
     show('실패한 ' + roundFailed.length + '행을 20초 뒤 다시 시작해요'); await nap(20000);
@@ -11997,11 +12137,13 @@ function goToLine(viewId, idx) {
     ov.classList.add('show'); document.documentElement.style.overflow = 'hidden';
     const act = document.querySelector('.view.active');
     const ch = act ? STUDY_CHAPTERS.find(c => c.viewId === act.id) : null;
-    if (ch) { selWork.value = ch.workKey; inBook.value = String(ch.book); }
+    const hv = hsGet(qMode());   // 서재 패치: 이 탭에서 마지막으로 하던 작품·권·행이 있으면 그곳으로 연다
+    if (hv) { selWork.value = hv.work; inBook.value = String(hv.book); }
+    else if (ch) { selWork.value = ch.workKey; inBook.value = String(ch.book); }
     else {   // 읽는 화면이 아니면(서재·앱을 새로 켠 직후 등) 마지막으로 작업하던 작품·권으로 연다
       try { const lp = hsGet(qMode()) || JSON.parse(localStorage.getItem('aiLastPick') || 'null'); if (lp && byKey[lp.work] && lp.book > 0) { selWork.value = lp.work; inBook.value = String(lp.book); } } catch (e) {}
     }
-    if (!S.dirty) { inLine.value = ''; fillForm(null); }
+    if (!S.dirty) { inLine.value = hv && hv.line > 0 ? String(hv.line) : ''; fillForm(null); }
     await onWork(false);
     unsavedSync(); dockSync(); if (!SPEC) loadSpec().then(specSync); // (키가 없을 때의 안내는 ‘코딩’을 눌렀을 때만 설정을 열어 줌 — 열자마자 드롭다운이 입력칸을 가리지 않도록)
     if (!(window.matchMedia && matchMedia('(pointer: coarse)').matches)) { const f = document.querySelector('#aiQ .qt'); if (f) f.focus(); }
@@ -12399,8 +12541,12 @@ document.addEventListener('keydown', e => {
     NumGrid({ owner: el, anchor: el, items, filtered: typed, current: [v], multi: !isBook, captions: isBook && items.some(i => i.cap), anchorIsInput: true, enterNeedsMove: true,
       label: isBook ? '권 고르기' : '행 고르기', exText: isBook ? '코딩된 권' : '기존 행', inqText: '목록에 있음', uncText: isBook ? '' : '코딩 안 된 행',
       onApply: vals => {
-        picking = true; el.value = vals[0]; el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true })); picking = false;
-        if (vals.length > 1 && window.__aiQInsertNums) window.__aiQInsertNums(vals.slice(1), parseInt(vals[0], 10));   // 여러 개: 나머지도 목록에 한꺼번에
+        const multi = vals.length > 1 && !isBook && !!window.__aiQFlush;
+        if (multi) window.__aiQBulk(true);   // 고르는 동안 목록은 한 번만 다시 그린다
+        try {
+          picking = true; el.value = vals[0]; el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true })); picking = false;
+          if (vals.length > 1 && window.__aiQInsertNums) window.__aiQInsertNums(vals.slice(1), parseInt(vals[0], 10));   // 여러 개: 나머지도 목록에 한꺼번에
+        } finally { picking = false; if (multi) window.__aiQFlush(vals); }   // 원문 탭: 목록에는 고른 행만 보인다
       },
       onClose: refocus => { if (refocus) el.focus({ preventScroll: true }); } });
   };
