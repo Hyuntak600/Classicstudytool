@@ -10516,8 +10516,10 @@ function goToLine(viewId, idx) {
   function qQuoteOnlyJoin(i) {   // 따옴표만 있는 행(번호 없음): 닫는 따옴표는 윗행 끝, 여는 따옴표는 아랫행 앞으로 붙이고 그 행은 없앤다. 아래 번호는 하나씩 올린다
     if (typeof auto !== 'undefined' && auto.run) return false;
     const r = Q[i]; if (!r || r.d || !/^[\s“”‘’«»„「」『』〈〉《》‹›"']+$/.test(String(r.t)) || !String(r.t).trim()) return false;
-    const n = parseInt(r.n, 10); if (!(n > 0)) return false;
-    const nx = Q[i + 1], hasNx = !!(nx && nx.t.trim()), prev = Q.find(x => x !== r && parseInt(x.n, 10) === n - 1 && x.t.trim()) || null;
+    const n = parseInt(r.n, 10);   // 번호가 없어도 닫는 따옴표는 윗행으로 올린다
+    let prev = null; for (let k = i - 1; k >= 0; k--) { if (Q[k].t.trim()) { prev = Q[k]; break; } }   // 서재 패치: 번호가 아니라 목록에서 바로 위 글 있는 행에 붙인다 (번호가 벌어져 있어도 동작)
+    if (!prev && n > 0) prev = Q.find(x => x !== r && parseInt(x.n, 10) === n - 1 && x.t.trim()) || null;
+    const nx = Q[i + 1], hasNx = !!(nx && nx.t.trim());
     let up = '', down = '', pt = prev ? prev.t : '';
     for (const c of String(r.t).replace(/\s+/g, '')) {
       let closing;
@@ -10528,14 +10530,14 @@ function goToLine(viewId, idx) {
     }
     if (down && !hasNx) return false;   // 여는 따옴표를 붙일 아랫행이 없으면 그대로 둔다
     if (up) { prev.t = prev.t.replace(/\s+$/, '') + up; prev.d = false; prev.f = false; _qqMoved += up.length; }
-    const chain = nx && parseInt(nx.n, 10) === n + 1 ? qChain(i + 1) : [];
+    const chain = nx && n > 0 && parseInt(nx.n, 10) === n + 1 ? qChain(i + 1) : [];
     if (down) {   // 아랫행을 이 행으로 끌어올린다 (‘’245 와 같은 방식)
       r.t = (down + nx.t.replace(/^\s+/, '')).normalize('NFC'); r.d = false; r.f = false;
       chain.forEach(j => { Q[j].n = String(parseInt(Q[j].n, 10) - 1); Q[j].d = false; Q[j].f = false; Q[j].reviewed = false; });
       Q.splice(i + 1, 1);
       if (qi > i + 1) qi--; else if (qi === i + 1) qi = i;
     } else {
-      if (nx && parseInt(nx.n, 10) === n + 1) [i + 1].concat(chain).forEach(j => { Q[j].n = String(parseInt(Q[j].n, 10) - 1); Q[j].d = false; Q[j].f = false; Q[j].reviewed = false; });
+      if (nx && n > 0 && parseInt(nx.n, 10) === n + 1) [i + 1].concat(chain).forEach(j => { Q[j].n = String(parseInt(Q[j].n, 10) - 1); Q[j].d = false; Q[j].f = false; Q[j].reviewed = false; });
       Q.splice(i, 1);
       if (qi > i) qi--; else if (qi === i) qi = Math.max(0, Math.min(i, Q.length - 1));
     }
@@ -10918,6 +10920,14 @@ function goToLine(viewId, idx) {
     } else if (e.key === 'Backspace' && a === b && a > 0 && a === el.value.length && i < Q.length - 1 && Q[i + 1].t.trim() && QONLY_RE.test(el.value)) {
       e.preventDefault(); qMerge(i + 1);   // 따옴표만 남은 행: 따옴표 뒤에서 백스페이스 → 아랫행을 이 행으로 끌어올린다
     }
+  });
+  // 서재 패치: 따옴표만 남은 행은 입력칸을 벗어날 때(Enter·클릭) 바로 정리한다. 해당 행일 때만 다시 그린다.
+  qEl.addEventListener('focusout', e => {
+    const t = e.target; if (!t || !t.classList || !t.classList.contains('qt')) return;
+    const d = t.closest('.ai-q'); if (!d) return;
+    const r = Q[+d.dataset.i]; if (!r || !r.t.trim() || !QONLY_RE.test(r.t)) return;
+    _qqMoved = 0;
+    if (qQuoteOnlyJoin(+d.dataset.i)) { qSave(); qRender(); try { qMsg('따옴표만 있던 행을 윗행에 붙였어요.'); } catch (er) {} }
   });
   // 따옴표가 행 사이에서 혼자 떨어지지 않게: 행 맨 앞의 닫는 따옴표는 윗행 끝으로, 행 맨 끝의 여는 따옴표는 아랫행 앞으로 옮긴다.
   // 곧은 따옴표(")는 열림/닫힘을 순서대로 세어 가린다. ’ 는 그리스어 생략표(ἀλλ’)와 같아서 ‘뒤에 글자가 안 붙은 맨 앞’일 때만 닫는 따옴표로 본다.
