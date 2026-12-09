@@ -4051,7 +4051,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                           <label class="ai-chk" title="응답을 기다리는 동안 다음 행 요청을 미리 보내요. 요청 간격은 그대로 지켜서 분당 요청 수는 늘지 않아요. 1이면 한 행씩 차례로.">동시 요청 <select id="aiGemPar"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
                           <label class="ai-chk" title="여러 행을 한 요청에 묶어 보내 요청 수를 줄여요. 묶음 응답이 규칙에 못 미친 행은 자동으로 한 행씩 다시 요청해요. 1이면 한 행씩.">한 번에 <select id="aiGemBatch"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select> 행</label>
                         </div>
-                        <div class="ai-opts"><label class="ai-chk">변경분 자동 다운로드 <input type="number" id="aiGemCk" min="0" max="500" style="width:3.6em">행마다 <small>(기본 25행 · 0이면 끔 · 받은 파일의 내용을 VS Code data 파일 맨 아래에 추가)</small></label></div>
+                        <div class="ai-opts"><label class="ai-chk">변경분 자동 다운로드 <input type="number" id="aiGemCk" min="0" max="500" style="width:3.6em">행마다 <small>(기본 끔 · 0이면 끔 · 받은 파일의 내용을 VS Code data 파일 맨 아래에 추가)</small></label></div>
                         <div class="ai-opts"><label class="ai-chk"><input type="checkbox" id="aiGemAutoDl"> 코딩이 끝난 권마다 .js 파일 자동 다운로드 (끄면 ‘내보내기’로 직접)</label></div>
                       </div>
                       <div class="ai-pane" id="aiPaneClaude" hidden>
@@ -10060,6 +10060,7 @@ function goToLine(viewId, idx) {
   // 서재 패치: ‘코딩됨’ 판정 — 원문만 저장된 행, 원문 탭에서 고쳐 ‘수정됨’이 된 행(_edited), 분석이 통째로 빈 낱말이 섞인 행은 코딩 안 된 것으로 본다
   const lnCoded = l => !!(l && !l.plain && !l._edited && Array.isArray(l.words) && l.words.length && l.words.every(w => w && (w.pos || w.lemma || w.gloss_kr || w.meaning)));
   window.__aiIsCoded = n => lnCoded((S.lines || []).find(x => refLineNo(x.ref) === n));
+  window.__aiHasLine = n => !!(S.lines || []).find(x => refLineNo(x.ref) === n);   // 원문(또는 코딩)이 저장돼 있는 행인지 — 원문 탭의 번호 격자가 쓴다
   const bookLen = () => { const a = LINE_COUNTS[S.work.key]; return (a && a[S.book - 1]) || 0; };   // 이 권의 전체 행 수(모르면 0)
   function refFor(n) {   // 기존 행의 ref 모양을 따라 만들고, 없으면 작품별 기본 규칙
     const sample = S.lines.find(l => /^(.*?)(\d+)(\D+)(\d+)$/.test(l.ref || ''));
@@ -11079,7 +11080,7 @@ function goToLine(viewId, idx) {
   // ---- 규칙 파일(같은 폴더의 classics_data_generation_prompt.md)을 읽어 요청에 붙이고, Claude의 JSON 답을 한꺼번에 가져온다 ----
   const SPEC_FILE = 'classics_data_generation_prompt.md';
   let SPEC = '', specAt = 0, specFrom = '';
-  const msgEl = $('aiQMsg'), qMsg = s => { msgEl.textContent = s || ''; msgEl.dataset.tone = !s ? '' : /중단|실패 [1-9]|오류|못 |없어요|HTTP|아닌 것/.test(s) ? 'warn' : /끝났어요|받았어요|반영|저장했/.test(s) ? 'ok' : ''; };
+  const msgEl = $('aiQMsg'), qMsg = s => { msgEl.textContent = s || ''; msgEl.dataset.run = /^(자동 코딩 \d+\/\d+ — |끝났어요[ .—]|멈췄어요\.|중단했어요\.)/.test(s || '') ? '1' : ''; msgEl.dataset.tone = !s ? '' : /중단|실패 [1-9]|오류|못 |없어요|HTTP|아닌 것/.test(s) ? 'warn' : /끝났어요|받았어요|반영|저장했/.test(s) ? 'ok' : ''; };
   const specOk = s => typeof s === 'string' && s.length > 500 && s.indexOf('§A') >= 0;
   async function loadSpec() {
     specAt = Date.now();
@@ -11332,7 +11333,7 @@ function goToLine(viewId, idx) {
   setInterval(() => { if (ov.classList.contains('show')) { unsavedSync(); dockSync(); specSync(); saveSync(); bkSync(); if (!auto.run) qInfoBar(); } }, 1000);
   $('aiUnsavedDl').addEventListener('click', () => $('aiExpDl').click());
   window.addEventListener('beforeunload', e => { if (auto.run || unsavedN() > 0) { e.preventDefault(); e.returnValue = ''; } });
-  const ckInp = $('aiGemCk'); try { const v = localStorage.getItem('aiCk'); ckInp.value = v === null ? '25' : v; } catch (e) { ckInp.value = '25'; }
+  const ckInp = $('aiGemCk'); try { let v = localStorage.getItem('aiCk'); if (localStorage.getItem('aiCkOff') !== '1') { v = '0'; localStorage.setItem('aiCk', '0'); localStorage.setItem('aiCkOff', '1'); } ckInp.value = v === null ? '0' : v; } catch (e) { ckInp.value = '0'; }   // 기본값 끔(0): 예전에 저장된 25도 한 번 0으로 바꾼다
   ckInp.addEventListener('change', () => { try { localStorage.setItem('aiCk', ckInp.value); } catch (e) {} });
   const ckEvery = () => Math.max(0, parseInt(ckInp.value, 10) || 0);
   async function checkpoint(tag) {
@@ -11891,11 +11892,16 @@ function goToLine(viewId, idx) {
     on: true,
     main: ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'],   // 주력: 앞쪽 모델을 우선, 막히면 뒤쪽
     last: ['gemini-3.6-flash', 'gemini-3-flash'],                // 최후 수단
-    rpm: { main: 12, last: 4 },                                  // 키·모델당 분당 상한 (실제 한도 15 / 5보다 낮게)
+    rpm: { main: 12, last: 4 },                                  // 키·모델당 분당 상한 (실제 한도 15 / 5보다 낮게). 429가 나면 그 칸만 자동으로 더 낮추고, 잘 되면 조금씩 되돌린다
+    rpd: { main: 495, last: 19 },                                // 키·모델당 하루 상한 (실제 500 / 20). 이 기기에서 센 요청 수 기준 — 유료 결제로 한도가 늘었으면 rpdGuard를 false로
+    rpdGuard: true,
     heavyThinkBudget: 256, maxOut: 65536,
-    tpm: 220000, cpt: 1.8,      // 키·모델당 분당 입력 토큰 상한(실제 250K보다 낮게) · 글자 수→토큰 어림값(글자/1.8, 보수적)
-    workersPerKey: 4            // 키 하나당 동시 요청 수. 요청 하나가 오래 걸려서 키 수만큼만 돌리면 한도를 10%도 못 쓴다
+    tpm: 220000, cpt: 1.8,      // 키·모델당 분당 입력 토큰 상한(실제 250K보다 낮게) · 글자 수→토큰 어림값. 어림값은 응답의 실제 토큰 수로 계속 보정한다
+    workersPerKey: 12, maxWorkers: 40,   // 요청 하나가 30~60초 걸리므로 분당 한도를 다 쓰려면 키당 10개 안팎의 동시 요청이 필요하다 (시작 시각은 아래 예약표가 한도 안으로 맞춘다)
+    timeoutMs: 180000,          // 이 시간 안에 응답이 없으면 끊고 다른 칸으로 다시 (멈춘 요청 하나가 작업자를 붙잡지 않게)
+    spillMs: 20000              // 주력 칸들이 이만큼(ms) 넘게 밀려 있을 때만 최후 수단 모델로 넘친다
   };
+
   const GEM_CHUNK = { maxLines: 3, maxWords: 24 };   // 한 요청에 묶는 행 수 상한 · 단어 수 상한 (잘리면 자동으로 절반씩 나눠 다시)
   const GEM_GREEK = '\n\n[고전 그리스어 형태 분석 원칙 — 위 규칙에 더해 반드시 지킬 것]\n' + [
     '1) 어형을 어간+어미로 먼저 나누고, 증강(ἐ-)·중복(λε-)·호메로스식 무증강형·-σκ- 반복형을 걷어 낸 뒤 lemma를 정한다. lemma는 사전 표제형(동사는 현재 1인칭 단수)으로 쓴다.',
@@ -11924,12 +11930,34 @@ function goToLine(viewId, idx) {
   }
   const gemNextReset = () => { try { const n = new Date(), pt = new Date(n.toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })), nx = new Date(pt); nx.setHours(24, 0, 0, 0); return Date.now() + (nx - pt) + 60000; } catch (e) { return Date.now() + 3 * 3600000; } };   // 일일 한도(RPD)는 태평양시 자정에 초기화 — 그때까지 그 키·모델은 다시 두드리지 않는다 (거절된 요청도 사용량에 잡히는 것으로 보임)
   const gemNoSchema = new Set(), gemDead = new Set();   // 스키마를 못 받는 모델 · 404(없는 모델)
-  const gemB = {};   // '키|모델' → { next: 다음 요청 가능 시각, cool: 이 시각까지 쉼, daily: 일일 한도로 쉼 }
-  const gemBk = (k, m) => gemB[k + '|' + m] || (gemB[k + '|' + m] = { next: 0, cool: 0, daily: false, log: [] });
-  const gemIntv = m => 60000 / (GEM_ROUTE.last.indexOf(m) >= 0 ? GEM_ROUTE.rpm.last : GEM_ROUTE.rpm.main) + 150;
+  const gemB = {};   // '키|모델' → 칸 상태 { next: 다음 요청 가능 시각, cool: 이 시각까지 쉼, daily: 일일 한도로 쉼, rpm/tpm: 지금 쓰는 분당 상한, used: 오늘 보낸 수 }
+  const gemPT = () => { try { return new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }); } catch (e) { return new Date().toISOString().slice(0, 10); } };
+  const gemHash = x => { let h = 5381; for (let i = 0; i < x.length; i++) h = ((h << 5) + h + x.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };   // 키 원문은 저장하지 않고 짧은 해시만 쓴다
+  let gemDay = null, gemDayT = 0;
+  function gemDayGet() {   // 오늘(태평양시 기준) 보낸 요청 수와 일일 한도로 막힌 칸 — 새로고침·재시작해도 이어지도록 localStorage에 둔다
+    const today = gemPT();
+    if (!gemDay || gemDay.d !== today) {
+      let o = null; try { o = JSON.parse(localStorage.getItem('aiGemDay') || 'null'); } catch (e) {}
+      gemDay = o && o.d === today && o.c ? o : { d: today, c: {}, x: {} };
+      if (!gemDay.x) gemDay.x = {};
+    }
+    return gemDay;
+  }
+  function gemDaySave() { if (gemDayT) return; gemDayT = setTimeout(() => { gemDayT = 0; try { localStorage.setItem('aiGemDay', JSON.stringify(gemDay)); } catch (e) {} }, 1500); }
+  const gemBk = (k, m) => {
+    const id = k + '|' + m, day = gemDayGet(); let b = gemB[id];
+    if (!b) {
+      const heavy = GEM_ROUTE.last.indexOf(m) >= 0, did = gemHash(k) + '|' + m, rpm = heavy ? GEM_ROUTE.rpm.last : GEM_ROUTE.rpm.main;
+      b = gemB[id] = { next: 0, cool: 0, daily: false, log: [], did, heavy, rpm, rpmMax: rpm, tpm: GEM_ROUTE.tpm, rpd: heavy ? GEM_ROUTE.rpd.last : GEM_ROUTE.rpd.main, used: day.c[did] || 0, day: day.d, okRun: 0 };
+      if (day.x[did]) { b.daily = true; b.cool = gemNextReset(); }
+    }
+    if (b.day !== day.d) { b.day = day.d; b.used = 0; if (b.daily) { b.daily = false; b.cool = 0; } }   // 태평양시 자정이 지나면 하루치 초기화
+    return b;
+  };
+  const gemIntvB = b => 60000 / Math.max(1, b.rpm) + 150;
   const gemSleep = async (ms, signal) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { if ((signal && signal.aborted) || (typeof auto !== 'undefined' && auto.stop)) throw new DOMException('Aborted', 'AbortError'); await new Promise(r => setTimeout(r, Math.min(300, ms - (Date.now() - t0) + 1))); } };
   function gemTpmAt(b, now, tok) {   // 이 칸에 입력 토큰 tok를 더 보내도 최근 60초 합이 상한 안인 가장 이른 시각
-    const lim = GEM_ROUTE.tpm; b.log = b.log.filter(x => x.t > now - 60000);
+    const lim = b.tpm; b.log = b.log.filter(x => x.t > now - 60000);
     let sum = 0; b.log.forEach(x => { sum += x.n; });
     if (tok >= lim || sum + tok <= lim) return now;
     const need = sum + tok - lim; let acc = 0;
@@ -11937,48 +11965,69 @@ function goToLine(viewId, idx) {
     return now + 60000;
   }
   function gemAcquire(single, tok) {   // 이번 요청을 보낼 (키, 모델)을 고르고 그 칸의 다음 시각을 동기적으로 예약한다 (동시 워커끼리 겹치지 않음)
+    // 모든 칸 중 가장 일찍 보낼 수 있는 칸을 고른다. 쉬는 중인 칸은 쉬는 시간이 끝난 시각으로 계산하고, 최후 수단 모델은 spillMs만큼 늦은 것으로 쳐서 주력이 많이 밀릴 때만 쓴다.
     const keys = gemKeys().filter(k => !gemKS.bad[k]); if (!keys.length) return { nokey: true };
-    const now = Date.now(), rot = gemKS.i++ % keys.length, tiers = single ? [[single]] : [GEM_ROUTE.main, GEM_ROUTE.last];
-    for (const tier of tiers) {
-      const ms = tier.filter(m => !gemDead.has(m)); let best = null, minute = Infinity;
-      keys.forEach((k, ki) => ms.forEach((m, mi) => {
-        const b = gemBk(k, m);
-        if (b.cool > now) { if (!b.daily) minute = Math.min(minute, b.cool); return; }
-        const at = Math.max(now, b.next, gemTpmAt(b, now, tok || 0)), sc = at + mi * 2000 + ((ki - rot + keys.length) % keys.length) * 10;   // 같은 시각이면 앞쪽 모델·돌아가며 다른 키
-        if (!best || sc < best.sc) best = { k, m, at, sc, b };
-      }));
-      if (best) { best.b.next = best.at + gemIntv(best.m); best.b.log.push({ t: best.at, n: tok || 0 }); return { key: best.k, model: best.m, at: best.at }; }
-      if (minute < Infinity) return { wait: minute - now };   // 분당 한도로 잠깐 쉬는 칸이 있으면 다음 단계로 넘어가지 않고 기다린다
-    }
-    return { daily: true };
+    const now = Date.now(), rot = gemKS.i++ % keys.length;
+    const tiers = single ? [{ ms: [single], pen: 0 }] : [{ ms: GEM_ROUTE.main, pen: 0 }, { ms: GEM_ROUTE.last, pen: GEM_ROUTE.spillMs }];
+    let best = null;
+    tiers.forEach(t => t.ms.filter(m => !gemDead.has(m)).forEach((m, mi) => keys.forEach((k, ki) => {
+      const b = gemBk(k, m);
+      if (b.daily || (GEM_ROUTE.rpdGuard && b.used >= b.rpd)) return;   // 오늘 치를 다 쓴 칸은 건드리지 않는다 (거절돼도 사용량에 잡힌다)
+      const at = Math.max(now, b.next, b.cool, gemTpmAt(b, now, tok || 0)), sc = at + t.pen + mi * 2000 + ((ki - rot + keys.length) % keys.length) * 10;   // 같은 시각이면 앞쪽 모델·돌아가며 다른 키
+      if (!best || sc < best.sc) best = { k, m, at, sc, b };
+    })));
+    if (!best) return { daily: true };
+    const ent = { t: best.at, n: tok || 0 }, bb = best.b;
+    bb.next = best.at + gemIntvB(bb); bb.log.push(ent); bb.used++;
+    { const dy = gemDayGet(); dy.c[bb.did] = bb.used; gemDaySave(); }
+    return { key: best.k, model: best.m, at: best.at, b: bb, ent };
   }
+  const GEM_TOK = { k: 1 };   // 입력 토큰 어림값 보정 배수 — 응답의 실제 promptTokenCount로 계속 맞춘다
   async function gemCall(sys, user, signal, modelId, opts) {
     const g = gemCfg(), sg = !!(opts && opts.sg), routed = GEM_ROUTE.on && !(opts && opts.fixed), sysFull = sys + (opts && opts.greek ? GEM_GREEK : '');
-    let last = null, n5 = 0;
-    const tok = Math.ceil((sysFull.length + user.length + 600) / GEM_ROUTE.cpt);   // 입력 토큰 어림값 (TPM 제한용)
-    for (let at = 0; at < 40; at++) {
-      if (signal && signal.aborted) throw new DOMException('Aborted', 'AbortError');
+    let last = null, n5 = 0, nNet = 0;
+    const est = Math.max(1, Math.ceil((sysFull.length + user.length + 600) / GEM_ROUTE.cpt));   // 입력 토큰 어림값 (TPM 제한용)
+    const stopped = () => (signal && signal.aborted) || (typeof auto !== 'undefined' && auto.stop);
+    for (let at = 0; at < 60; at++) {
+      if (stopped()) throw new DOMException('Aborted', 'AbortError');
+      const tok = Math.ceil(est * GEM_TOK.k * 1.1);
       const pick = gemAcquire(routed ? null : (modelId || g.model), tok);
       if (pick.nokey) { const e = new Error('HTTP 401 API 키가 없거나 모두 거절됐어요'); e.status = 401; throw e; }
       if (pick.daily) { const e = new Error('HTTP 429 모든 키·모델의 일일 한도(PerDay)가 소진됐어요'); e.status = 429; e.daily = true; throw e; }
-      if (pick.wait !== undefined) { await gemSleep(Math.min(pick.wait, 30000) + 50, signal); continue; }
       const w0 = pick.at - Date.now(); if (w0 > 0) await gemSleep(w0, signal);
-      const key = pick.key, model = pick.model, tc = gemThinkCfg(model, opts && opts.wk), useSc = !gemNoSchema.has(model);
+      const key = pick.key, model = pick.model, b = pick.b;
+      if (b.daily || b.cool > Date.now() + 100) { b.used = Math.max(0, b.used - 1); continue; }   // 기다리는 사이 이 칸이 한도에 걸렸으면 다른 칸으로
+      const tc = gemThinkCfg(model, opts && opts.wk), useSc = !gemNoSchema.has(model);
       const mv = /gemini-(\d+)\.(\d+)/.exec(model), noTemp = mv && (+mv[1] > 3 || (+mv[1] === 3 && +mv[2] >= 6));
       const gc = Object.assign({ responseMimeType: 'application/json', maxOutputTokens: gemMaxOut[model] || GEM_ROUTE.maxOut }, noTemp ? {} : { temperature: 0.4 });
       if (tc) gc.thinkingConfig = tc;
       if (useSc) gc.responseSchema = gemSchema(sg);
-      const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent', {
-        method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
-        body: JSON.stringify({ systemInstruction: { parts: [{ text: useSc ? sysFull + gemKeyNote(sg) : sysFull }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: gc })
-      });
+      const ac = new AbortController(), t0 = Date.now(); let timedOut = false, r, d = null, body = '';
+      const iv = setInterval(() => { if (stopped()) ac.abort(); else if (Date.now() - t0 > GEM_ROUTE.timeoutMs) { timedOut = true; ac.abort(); } }, 500);   // 멈추기를 누르면 날아가던 요청도 바로 끊고, 너무 오래 걸리는 요청도 끊는다
+      try {
+        r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent', {
+          method: 'POST', signal: ac.signal, headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+          body: JSON.stringify({ systemInstruction: { parts: [{ text: useSc ? sysFull + gemKeyNote(sg) : sysFull }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: gc })
+        });
+        if (r.ok) d = await r.json(); else body = await r.text();
+      } catch (err) {
+        if (stopped()) throw new DOMException('Aborted', 'AbortError');
+        const e = new Error(timedOut ? 'HTTP 504 응답이 ' + Math.round(GEM_ROUTE.timeoutMs / 1000) + '초 안에 오지 않아 끊었어요' : 'HTTP 0 네트워크 오류: ' + (err && err.message ? err.message : err));
+        e.status = timedOut ? 504 : 0; last = e;
+        b.cool = Math.max(b.cool, Date.now() + (timedOut ? 10000 : 3000 * (nNet + 1)));   // 이 칸은 잠깐 쉬고 다른 칸으로 바로 다시
+        if (++nNet <= 4) continue;
+        throw e;
+      } finally { clearInterval(iv); }
       if (r.ok) {
-        const d = await r.json(), c = d.candidates && d.candidates[0];
+        const c = d.candidates && d.candidates[0];
         if (!c) { const e = new Error('응답이 비었어요' + (d.promptFeedback ? ' ' + JSON.stringify(d.promptFeedback).slice(0, 120) : '')); e.status = 0; throw e; }
+        const um = d.usageMetadata;
+        if (um && um.promptTokenCount) { pick.ent.n = um.promptTokenCount; GEM_TOK.k = Math.min(3, Math.max(0.5, GEM_TOK.k * 0.7 + 0.3 * um.promptTokenCount / est)); }   // 실제 입력 토큰으로 TPM 장부와 어림값을 고친다
+        if (++b.okRun >= 40 && b.rpm < b.rpmMax) { b.rpm++; b.okRun = 0; }   // 잘 되면 429 때문에 낮춘 분당 상한을 하나씩 되돌린다
         const text = ((c.content && c.content.parts) || []).filter(p => !p.thought).map(p => p.text || '').join('');
         return { text: gemExpand(text), finish: c.finishReason, model };
       }
-      const body = await r.text(), e = new Error('HTTP ' + r.status + ' ' + body.slice(0, 240)); e.status = r.status; last = e;
+      const e = new Error('HTTP ' + r.status + ' ' + body.slice(0, 240)); e.status = r.status; last = e;
       if (r.status === 400) {   // 이 모델이 못 받는 옵션만 빼고 다시 (다른 슬롯을 예약하므로 간격은 그대로 지켜진다)
         if (tc && /thinking/i.test(body)) { gemThinkStage[model] = (gemThinkStage[model] || 0) + 1; continue; }
         if (/max.?output/i.test(body) && (gemMaxOut[model] || GEM_ROUTE.maxOut) > 30000) { gemMaxOut[model] = 30000; continue; }
@@ -11988,12 +12037,20 @@ function goToLine(viewId, idx) {
       }
       if (r.status === 401 || r.status === 403) { gemKS.bad[key] = 1; continue; }
       if (r.status === 404) { gemDead.add(model); continue; }
-      if (r.status === 429) {   // 이 키·모델만 쉬게 하고 바로 다른 키·모델로
-        const daily = /PerDay|per day/i.test(body), rd = /"retryDelay":\s*"(\d+(?:\.\d+)?)s"/.exec(body), b = gemBk(key, model);
-        b.daily = daily; b.cool = Date.now() + (daily ? gemNextReset() - Date.now() : Math.min(60000, Math.max(5000, rd ? +rd[1] * 1000 + 500 : 20000)));
+      if (r.status === 429) {   // 어떤 한도인지 가려서 이 칸만 쉬게 하고 바로 다른 키·모델로
+        const daily = /PerDay|per day/i.test(body), tpmHit = !daily && /InputToken|input_token|TokensPerMinute|tokens_per_minute/i.test(body), rd = /"retryDelay":\s*"(\d+(?:\.\d+)?)s"/.exec(body);
+        b.okRun = 0;
+        if (daily) { b.daily = true; b.cool = gemNextReset(); const dy = gemDayGet(); dy.x[b.did] = 1; gemDaySave(); }   // 일일 한도는 태평양시 자정까지, 다음에 열어도 기억한다
+        else {
+          b.cool = Date.now() + Math.min(60000, Math.max(5000, rd ? +rd[1] * 1000 + 500 : 20000));
+          if (tpmHit) b.tpm = Math.max(100000, Math.floor(b.tpm * 0.85)); else b.rpm = Math.max(b.heavy ? 2 : 4, b.rpm - 1);   // 걸린 한도만 낮춰서 다음부터는 안 걸리게
+        }
         continue;
       }
-      if (r.status >= 500 && n5++ < 2) { await gemSleep(1500, signal); continue; }
+      if (r.status >= 500) {   // 과부하·서버 오류: 이 칸은 잠깐 쉬고 다른 칸으로 (같은 칸을 바로 두드리지 않는다)
+        b.cool = Math.max(b.cool, Date.now() + (r.status === 503 ? 8000 : 3000) + Math.floor(Math.random() * 1500));
+        if (n5++ < 4) continue;
+      }
       throw e;
     }
     throw last || new Error('HTTP 0 요청에 실패했어요');
@@ -12363,7 +12420,7 @@ function goToLine(viewId, idx) {
       for (const row of leftover) { if (auto.stop || fatal) break; await doRow(row); }
     };
     { let nx = 0; const chunkOn = round === 1 && (g.batch || 1) > 1, mxL = chunkOn ? GEM_CHUNK.maxLines : 1,
-        nW = GEM_ROUTE.on ? Math.max(1, keep && round === 1 ? nKeys * GEM_ROUTE.workersPerKey : Math.min(nKeys * GEM_ROUTE.workersPerKey, Math.ceil(queue.length / mxL))) : Math.max(1, Math.min(g.fast ? Math.min(8, 4 * nKeys) : g.par || 1, keep && round === 1 ? 8 : Math.ceil(queue.length / mxL)));
+        nW = GEM_ROUTE.on ? Math.max(1, keep && round === 1 ? Math.min(GEM_ROUTE.maxWorkers, nKeys * GEM_ROUTE.workersPerKey) : Math.min(Math.min(GEM_ROUTE.maxWorkers, nKeys * GEM_ROUTE.workersPerKey), Math.ceil(queue.length / mxL))) : Math.max(1, Math.min(g.fast ? Math.min(8, 4 * nKeys) : g.par || 1, keep && round === 1 ? 8 : Math.ceil(queue.length / mxL)));
       const wc = t => sgRun ? Array.from(t).filter(c => !PUNCT.test(c)).length : t.split(/\s+/).filter(Boolean).length;
       const take = () => { const out = []; let n = 0; while (nx < queue.length && out.length < mxL) { const c = wc(queue[nx].t); if (out.length && n + c > GEM_CHUNK.maxWords) break; out.push(queue[nx]); n += c; nx++; } return out; };
       const worker = async () => { while (!auto.stop && !fatal) { if (nx >= queue.length && !kpRefill()) break; if (nx >= queue.length) break; const grp = take(); if (grp.length > 1) await doBatch(grp); else await doRow(grp[0]); } };
@@ -12689,7 +12746,7 @@ document.addEventListener('keydown', e => {
     ['pointerdown', 'touchstart', 'click'].forEach(ev => menu.addEventListener(ev, e => e.stopPropagation()));
     const modeBtns = [['하나', false], ['여러 개', true]].map(([t, m]) => { const b = btn('', t); b.addEventListener('click', () => setMode(m)); seg.appendChild(b); return b; });
     if (o.multi && o.uncText) {   // 코딩 안 된 행만 한 번에 선택/해제
-      const ub = btn('mac-ng-unc', '코딩 안 된 행 모두 선택');
+      const ub = btn('mac-ng-unc', o.uncBtn || '코딩 안 된 행 모두 선택');
       ub.addEventListener('click', () => { const ks = []; items.forEach((it, k) => { if (it.unc) ks.push(k); }); const all = ks.length && ks.every(k => sel.has(items[k].v)); ks.forEach(k => setCell(k, !all)); lastIdx = -1; sync(); });
       head.appendChild(ub);
     }
@@ -12825,10 +12882,10 @@ document.addEventListener('keydown', e => {
       if (active && active.owner === sel) { active.close(true); return; }
       if (sel.classList.contains('qn')) {   // 일괄 입력 목록의 행 번호: 격자 + 여러 개 선택
         const used = new Set(Array.from(document.querySelectorAll('#aiQ .ai-q')).filter(d => d.querySelector('select.qn') !== sel && d.querySelector('.qt') && d.querySelector('.qt').value.trim()).map(d => d.querySelector('select.qn').value).filter(Boolean));
-        const items = [];
-        Array.from(sel.options).forEach(op => { if (!op.value) return; const og = op.parentNode && op.parentNode.tagName === 'OPTGROUP' ? op.parentNode.label : ''; const cod = og.indexOf('기존') === 0 && window.__aiIsCoded(+op.value); items.push({ v: op.value, ex: cod, unc: !cod, inq: used.has(op.value) }); });
+        const items = [], pl = ov.getAttribute('data-how') === 'plain';
+        Array.from(sel.options).forEach(op => { if (!op.value) return; const og = op.parentNode && op.parentNode.tagName === 'OPTGROUP' ? op.parentNode.label : ''; const cod = pl ? window.__aiHasLine(+op.value) : og.indexOf('기존') === 0 && window.__aiIsCoded(+op.value); items.push({ v: op.value, ex: cod, unc: !cod, inq: used.has(op.value) }); });
         wrap.classList.add('open');
-        NumGrid({ owner: sel, anchor: wrap, items, current: [sel.value], multi: true, label: '행 번호 고르기', exText: '기존 행 (원문을 불러와요)', inqText: '다른 줄에 있음', uncText: '코딩 안 된 행',
+        NumGrid({ owner: sel, anchor: wrap, items, current: [sel.value], multi: true, label: '행 번호 고르기', exText: pl ? '원문 저장된 행' : '기존 행 (원문을 불러와요)', inqText: '다른 줄에 있음', uncText: pl ? '원문 저장 안 된 행' : '코딩 안 된 행', uncBtn: pl ? '원문 저장 안 된 행 모두 선택' : '',
           onApply: vals => {
             const first = vals[0];
             if (sel.value !== first && Array.from(sel.options).some(op => op.value === first)) { sel.value = first; sel.dispatchEvent(new Event('input', { bubbles: true })); sel.dispatchEvent(new Event('change', { bubbles: true })); }
@@ -12864,15 +12921,15 @@ document.addEventListener('keydown', e => {
     if (v && !list.length) list = all.filter(x => x.value.indexOf(v) >= 0);
     if (list.length === 1 && list[0].value === v && !showAll) list = [];
     if (!list.length) { if (active && active.owner === el) active.close(); return; }
-    const isBook = el.id === 'aiBook', typed = !!v && !showAll;
+    const isBook = el.id === 'aiBook', typed = !!v && !showAll, pl = !isBook && ov.getAttribute('data-how') === 'plain';   // 원문 탭: 코딩 여부가 아니라 원문이 저장됐는지로 구분
     const used = new Set(Array.from(document.querySelectorAll('#aiQ .ai-q')).filter(d => d.querySelector('.qt') && d.querySelector('.qt').value.trim()).map(d => d.querySelector('select.qn').value).filter(Boolean));
     const items = list.slice(0, 1500).map(x => {
       const lb = x.label && x.label !== x.value ? x.label : '';
-      return { v: x.value, ex: /^있음/.test(lb), unc: !isBook && !/^있음/.test(lb), inq: !isBook && used.has(x.value), cap: isBook ? lb.replace(/^있음\s*·?\s*/, '') : '', tip: lb };
+      return { v: x.value, ex: pl ? !!lb : /^있음/.test(lb), unc: !isBook && (pl ? !lb : !/^있음/.test(lb)), inq: !isBook && used.has(x.value), cap: isBook ? lb.replace(/^있음\s*·?\s*/, '') : '', tip: lb };
     });
     if (active && active.owner === el) { active.setRows(items, typed); return; }
     NumGrid({ owner: el, anchor: el, items, filtered: typed, current: [v], multi: !isBook, captions: isBook && items.some(i => i.cap), anchorIsInput: true, enterNeedsMove: true,
-      label: isBook ? '권 고르기' : '행 고르기', exText: isBook ? '코딩된 권' : '기존 행', inqText: '목록에 있음', uncText: isBook ? '' : '코딩 안 된 행',
+      label: isBook ? '권 고르기' : '행 고르기', exText: isBook ? '코딩된 권' : pl ? '원문 저장된 행' : '기존 행', inqText: '목록에 있음', uncText: isBook ? '' : pl ? '원문 저장 안 된 행' : '코딩 안 된 행', uncBtn: pl ? '원문 저장 안 된 행 모두 선택' : '',
       onApply: vals => {
         const multi = vals.length > 1 && !isBook && !!window.__aiQFlush;
         if (multi) window.__aiQBulk(true);   // 고르는 동안 목록은 한 번만 다시 그린다
@@ -13493,6 +13550,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 #aiOverlay .ai-dock>.ai-prog{flex:1 1 100%;margin:0;padding:0 0 6px;border:0;background:none;border-radius:0}
 #aiOverlay .ai-dock>.ai-prog .ai-prog-bar{margin:6px 0 4px}
 #aiOverlay .ai-dock>.ai-prog .ai-prog-btns{display:none!important}
+.ai-overlay[data-how="plain"] #aiQMsg[data-run="1"],.ai-overlay[data-how="plain"] #aiOverlay .ai-dock>.ai-prog,.ai-overlay[data-how="plain"] .ai-dock>.ai-prog{display:none!important}
 </style>
 <script id="sj-ai-slim-js">
 (function(){var d=document.getElementById('aiDock'),p=document.getElementById('aiProg');if(d&&p)d.insertBefore(p,d.firstChild);})();
