@@ -653,7 +653,6 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   }
   .jump-nav button:hover { background: var(--accent-light); color: var(--accent-dark); }
   .jump-nav button.active { background: var(--accent); color: #fff; }
-  .jump-nav button.jump-end { margin-top: 3px; padding-top: 5px; border-top: 1px solid var(--border-soft); border-radius: 0 0 6px 6px; color: var(--accent-dark); }
   @media (max-width: 640px) {
     .jump-nav { right: 4px; padding: 6px 3px; gap: 2px; max-height: 60vh; }
     .jump-nav button { font-size: 9.5px; padding: 2px 4px; }
@@ -4997,7 +4996,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   <div class="cs-card">
     <div class="cs-badge" id="csBadge"></div>
     <h1>아직 준비 중입니다</h1>
-    <p class="desc" id="csDesc">이 권은 아직 원문·문법 분석 데이터가 채워지지 않았습니다.<br>1권과 같은 형식으로 원문 데이터를 추가하면 자동으로 학습 화면이 완성됩니다.</p>
+    <p class="desc" id="csDesc">이 권은 아직 준비 중이에요.<br>곧 추가할 예정이니, 지금은 다른 권을 먼저 읽어 보세요.</p>
     <button class="cs-cta" onclick="showView('view-hub')">다른 권 보러 가기</button>
   </div>
 </div>
@@ -6054,12 +6053,13 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
     nav.appendChild(btn);
     buttons.push({ idx, btn });
   }
-  // 맨 아래 ‘끝’ 버튼: 이 권의 마지막 행으로 바로 이동
-  {
+  // 맨 아래 버튼: 이 권의 마지막 행 번호로 바로 이동 (다른 버튼과 같은 숫자 모양)
+  if ((linesArr.length - 1) % 50 !== 0) {
     const lastIdx = linesArr.length - 1, endBtn = document.createElement('button');
-    endBtn.type = 'button'; endBtn.className = 'jump-end'; endBtn.textContent = '끝';
-    const lastRef = linesArr[lastIdx] && linesArr[lastIdx].ref;
-    endBtn.title = '마지막 행' + (lastRef ? ' · ' + fmtRef(lastRef, workKey, book) : '');
+    endBtn.type = 'button';
+    const lastRef = linesArr[lastIdx] && linesArr[lastIdx].ref, lastNo = refLineNo(lastRef);
+    endBtn.textContent = isNaN(lastNo) ? String(lastIdx + 1) : String(lastNo);
+    if (lastRef) endBtn.title = fmtRef(lastRef, workKey, book);
     endBtn.addEventListener('click', () => {
       const api = window.__lineApi && window.__lineApi[containerId];
       if (api) api.hydrateRange(Math.max(0, lastIdx - 24), lastIdx);
@@ -8345,13 +8345,11 @@ function bookUnitLabel(accentKey) {
   return accentKey === 'genesis' ? '장' : (accentKey === 'cid' ? '칸타르' : (accentKey === 'sanguo' ? '回' : '권'));
 }
 
-const CS_DESC_DEFAULT = '이 권은 아직 원문·문법 분석 데이터가 채워지지 않았습니다.<br>1권과 같은 형식으로 원문 데이터를 추가하면 자동으로 학습 화면이 완성됩니다.';
+const CS_DESC_DEFAULT = '이 권은 아직 준비 중이에요.<br>곧 추가할 예정이니, 지금은 다른 권을 먼저 읽어 보세요.';
 function showComingSoon(work, book, accentKey, missingFile) {
   const view = document.getElementById('view-comingsoon');
   const descEl = document.getElementById('csDesc');
-  if (descEl) descEl.innerHTML = missingFile
-    ? '<b>data/' + missingFile + '</b> 파일을 찾지 못했어요.<br>이 이름으로 파일을 shell.html과 같은 위치의 data 폴더에 넣고 다시 누르면 바로 열려요.'
-    : CS_DESC_DEFAULT;
+  if (descEl) { descEl.innerHTML = CS_DESC_DEFAULT; descEl.title = missingFile ? 'data/' + missingFile : ''; }   // 운영자용 파일 이름은 화면에 드러내지 않고 마우스를 올리면 보이게
   view.classList.remove('theme-iliad', 'theme-meta', 'theme-genesis', 'theme-cid', 'theme-lusiadas', 'theme-sanguo');
   const themeMap = { meta: 'theme-meta', genesis: 'theme-genesis', cid: 'theme-cid', lusiadas: 'theme-lusiadas', sanguo: 'theme-sanguo' };
   const themeClass = themeMap[accentKey] || 'theme-iliad';
@@ -10488,6 +10486,30 @@ function goToLine(viewId, idx) {
     }
     return true;
   }
+  // 따옴표 + 행 번호만 있는 행(예: ‘’245): 번호가 이 행 번호와 같으면 번호를 지우고, 닫는 따옴표는 윗행 끝으로 올리고, 아랫행을 이 행으로 끌어올린다.
+  // 반환: 합쳤으면 커서를 둘 자리(여는 따옴표 뒤), 아니면 -1
+  const QNUMONLY_RE = /^(\s*)([“”‘’«»„「」『』〈〉《》‹›"']+)[ \t\u00a0]*(\d{1,4})\s*$/;
+  function qQuoteNumJoin(i) {
+    const r = Q[i], nx = Q[i + 1]; if (!r || !nx || r.d) return -1;
+    const n = parseInt(r.n, 10); if (!(n > 0) || !nx.t.trim()) return -1;
+    const m = String(r.t).match(QNUMONLY_RE); if (!m || parseInt(m[3], 10) !== n) return -1;
+    const prev = Q.find(x => x !== r && x !== nx && parseInt(x.n, 10) === n - 1 && x.t.trim()) || null;
+    let up = '', stay = '', pt = prev ? prev.t : '';
+    for (const c of m[2]) {
+      let closing;
+      if (QOPEN_RE.test(c)) closing = false;
+      else if (QCLOSE_RE.test(c)) closing = true;
+      else closing = !!prev && ((pt + up).split(c).length - 1) % 2 === 1;
+      if (closing && prev) up += c; else stay += c;
+    }
+    if (up) { prev.t = prev.t.replace(/\s+$/, '') + up; prev.d = false; prev.f = false; _qqMoved += up.length; }
+    const chain = parseInt(nx.n, 10) === n + 1 ? qChain(i + 1) : [];
+    r.t = (stay + nx.t.replace(/^\s+/, '')).normalize('NFC'); r.strip = m[3]; r.d = false; r.f = false;
+    chain.forEach(j => { Q[j].n = String(parseInt(Q[j].n, 10) - 1); Q[j].d = false; Q[j].f = false; Q[j].reviewed = false; });
+    Q.splice(i + 1, 1);
+    if (qi > i + 1) qi--; else if (qi === i + 1) qi = i;
+    return stay.length;
+  }
   function qLeadStrip(r) {
     if (!r || r.d) return false;
     const n = parseInt(r.n, 10); if (!(n > 0)) return false;
@@ -10688,6 +10710,7 @@ function goToLine(viewId, idx) {
     el.hidden = false;
   }
   function qRender(focusI, caret) {
+    { _qqMoved = 0; let jn = 0; for (let i = 0; i < Q.length - 1; i++) { if (qQuoteNumJoin(i) >= 0) { jn++; i--; } } if (jn) { qSave(); try { qMsg('따옴표 옆에 붙은 행 번호 ' + jn + '개를 지우고 아랫행을 올렸어요.'); } catch (e) {} } }
     { _qqMoved = 0; _qqOnly = 0; const k = Q.filter(qLeadStrip).length; if (k) { qSave(); try { const nums = k - _qqOnly; qMsg([nums > 0 ? '줄 앞에 붙은 행 번호를 자동으로 지웠어요 (' + nums + '행).' : '', _qqMoved ? '닫는 따옴표 ' + _qqMoved + '개를 윗행 끝으로 옮겼어요.' : ''].filter(Boolean).join(' ')); } catch (e) {} } }
     qEl.textContent = '';
     const frag = document.createDocumentFragment();
@@ -10781,6 +10804,7 @@ function goToLine(viewId, idx) {
     } else {
       r.t = e.target.value; r.auto = false; if (!r.t.trim()) r.strip = '';
       const c0 = e.target.selectionStart, len0 = r.t.length;
+      { const jc = qQuoteNumJoin(i); if (jc >= 0) { qSave(); qRender(i, jc); try { qMsg('따옴표 옆에 붙은 행 번호를 지우고 아랫행을 올렸어요.'); } catch (er) {} return; } }
       if (qLeadStrip(r)) { const cut = len0 - r.t.length, c1 = Math.max(0, (c0 == null ? r.t.length : c0) - cut); e.target.value = r.t; try { e.target.setSelectionRange(c1, c1); } catch (er) {} try { qMsg('줄 앞에 붙은 행 번호를 자동으로 지웠어요.'); } catch (er) {} }
     }
     r.d = false; r.f = false; r.lost = false; if (e.target.classList.contains('qn')) { r.force = false; r.ef = 0; }
@@ -10815,6 +10839,7 @@ function goToLine(viewId, idx) {
     qSave(); qRender(i + 1, 0);
   }
   // Backspace(맨 앞): 이 상자를 위 상자에 합친다. 상자는 최소 1개 — 맨 위 상자에서는 아무 일도 없다.
+  const QONLY_RE = /^[\s“”‘’«»„「」『』〈〉《》‹›"']+$/, QOPEN_ONLY_RE = /^[\s“‘«„「『〈《‹"']+$/;   // 따옴표(와 공백)만 있는 행
   function qMerge(i) {
     if (i < 1) return;
     if (QF.hide.has(Q[i]) || QF.hide.has(Q[i - 1])) return;   // 숨긴 행과는 합치지 않는다
@@ -10822,7 +10847,7 @@ function goToLine(viewId, idx) {
     const pn = parseInt(p.n, 10), cn = parseInt(c.n, 10);
     const chain = (pn > 0 && cn === pn + 1) ? qChain(i) : [];
     const pt = p.t.replace(/\s+$/, ''), ct = c.t.replace(/^\s+/, '');
-    const sep = (pt && ct && S.work.key !== 'sanguo' && !S.work.nospace) ? ' ' : '';   // 한문은 띄어쓰기 없음
+    const sep = (pt && ct && S.work.key !== 'sanguo' && !S.work.nospace && !QOPEN_ONLY_RE.test(pt)) ? ' ' : '';   // 한문은 띄어쓰기 없음
     p.t = (pt + sep + ct).normalize('NFC'); p.d = false; p.f = false;
     chain.forEach(j => { Q[j].n = String(parseInt(Q[j].n, 10) - 1); Q[j].d = false; Q[j].f = false; Q[j].reviewed = false; });
     Q.splice(i, 1);
@@ -10855,6 +10880,8 @@ function goToLine(viewId, idx) {
       qSave(); qRender(i + 1);
     } else if (e.key === 'Backspace' && a === 0 && b === 0 && i > 0) {
       e.preventDefault(); qMerge(i);
+    } else if (e.key === 'Backspace' && a === b && a > 0 && a === el.value.length && i < Q.length - 1 && Q[i + 1].t.trim() && QONLY_RE.test(el.value)) {
+      e.preventDefault(); qMerge(i + 1);   // 따옴표만 남은 행: 따옴표 뒤에서 백스페이스 → 아랫행을 이 행으로 끌어올린다
     }
   });
   // 따옴표가 행 사이에서 혼자 떨어지지 않게: 행 맨 앞의 닫는 따옴표는 윗행 끝으로, 행 맨 끝의 여는 따옴표는 아랫행 앞으로 옮긴다.
@@ -10906,7 +10933,7 @@ function goToLine(viewId, idx) {
     let pend = null, found = 0; const ent = [];
     lines.forEach(s => {
       if (/^\d{1,4}$/.test(s)) { pend = parseInt(s, 10); return; }
-      const m = s.match(NUMPFX);
+      const m = s.match(NUMPFX) || s.match(/^\s*(\d{1,4})(?=\p{L})/u);   // 번호가 글자에 바로 붙은 줄(555ὣς…)도 번호로 읽는다
       if (m) { ent.push({ n: parseInt(m[1], 10), t: s.slice(m[0].length).trim() }); found++; }
       else { ent.push({ n: pend, t: s }); if (pend) found++; }
       pend = null;
@@ -11010,6 +11037,7 @@ function goToLine(viewId, idx) {
   function qPickLine(n) {
     if (!(n > 0) || isNaN(S.book) || S.loading) return;
     let i = Q.findIndex(r => parseInt(r.n, 10) === n);
+    if (i >= 0 && !Q[i].t.trim()) { const ex1 = qExist(n); if (ex1) { Q[i].t = ex1; Q[i].auto = true; Q[i].d = false; Q[i].f = false; qSave(); if (!_qBulk) qRender(); } }   // 같은 번호의 빈 칸이 있으면 기존 원문을 채운다
     if (i < 0) {
       const ex = qExist(n), row = { n: String(n), t: ex, auto: !!ex }, last = Q.length - 1;
       if (last >= 0 && !Q[last].t.trim()) Q.splice(last, 0, row); else Q.push(row);   // 맨 끝의 빈 칸 앞에 끼운다
@@ -11029,6 +11057,9 @@ function goToLine(viewId, idx) {
   // 번호 격자에서 여러 개를 골랐을 때: afterNum 행 바로 뒤(없으면 맨 끝 빈 칸 앞)에 새 줄을 끼운다. 이미 목록에 있는 번호는 건너뛴다.
   window.__aiQInsertNums = (nums, afterNum) => {
     if (isNaN(S.book) || S.loading) return;
+    // 첫 번호(afterNum)의 칸이 이미 빈 칸으로 있으면(새 책의 맨 끝 빈 칸이 1번인 경우 등) 그 칸에 원문을 채운다 — 안 채우면 1행이 빈 채로 남고 나머지가 그 아래에 붙는다
+    let filled = false;
+    { const fr = Q.find(r => parseInt(r.n, 10) === afterNum); if (fr && !fr.t.trim()) { const ex0 = qExist(afterNum); if (ex0) { fr.t = ex0; fr.auto = true; fr.d = false; fr.f = false; filled = true; } } }
     const have = new Set(Q.map(r => parseInt(r.n, 10)).filter(n => n > 0)), full = new Set(Q.filter(r => r.t.trim()).map(r => parseInt(r.n, 10))), rows = []; let skip = 0;
     (nums || []).map(n => parseInt(n, 10)).filter(n => n > 0).forEach(n => {
       if (have.has(n)) { if (full.has(n)) skip++; return; }
@@ -11038,7 +11069,7 @@ function goToLine(viewId, idx) {
       let at = Q.findIndex(r => parseInt(r.n, 10) === afterNum);
       if (at >= 0) at += 1; else { at = Q.length; if (at > 0 && !Q[at - 1].t.trim()) at -= 1; }   // 맨 끝의 빈 칸 앞에 끼운다
       Q.splice(at, 0, ...rows); qSave(); if (!_qBulk) qRender(at);
-    }
+    } else if (filled) { qSave(); if (!_qBulk) qRender(); }
     qMsg((rows.length ? rows.length + '개 행을 목록에 추가했어요.' : '') + (skip ? (rows.length ? ' ' : '') + '이미 목록에 있는 ' + skip + '개 번호는 건너뛰었어요.' : ''));
   };
   $('aiQInfo').addEventListener('click', e => { if (e.target.closest('[data-act="clearmine"]')) clearMineFromBrowser(); });
@@ -13451,6 +13482,20 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   window.addEventListener('load', function () { setTimeout(fromHash, 0); });
   window.addEventListener('hashchange', fromHash);
 })();
+</script>
+<style id="sj-ai-slim-css">
+/* 정보 추가: 위쪽 수정본 배너·정보 줄 제거(아래 버튼과 중복), 진행 표시는 아래 고정 바로 */
+#aiOverlay #aiUnsaved{display:none!important}
+#aiOverlay #aiQInfo{margin:4px 0 6px;padding:0;background:none;border:0;justify-content:flex-end}
+#aiOverlay #aiQInfo>span{display:none}
+.ai-overlay:not([data-how="plain"]) #aiQInfo{display:none!important}
+#aiOverlay .ai-dock{flex-wrap:wrap}
+#aiOverlay .ai-dock>.ai-prog{flex:1 1 100%;margin:0;padding:0 0 6px;border:0;background:none;border-radius:0}
+#aiOverlay .ai-dock>.ai-prog .ai-prog-bar{margin:6px 0 4px}
+#aiOverlay .ai-dock>.ai-prog .ai-prog-btns{display:none!important}
+</style>
+<script id="sj-ai-slim-js">
+(function(){var d=document.getElementById('aiDock'),p=document.getElementById('aiProg');if(d&&p)d.insertBefore(p,d.firstChild);})();
 </script>
 </body>
 </html>
