@@ -1,4 +1,4 @@
-// 이 파일은 shell.html의 정보 추가 → data 파일로 내보내기로 만들었습니다 (2026-12-05).
+// 이 파일은 shell.html의 정보 추가 → data 파일로 내보내기로 만들었습니다 (2026-12-07).
 // data-lines….json 도 따로 관리한다면 그쪽도 같은 내용으로 갱신하세요 (wrap_data.py가 json으로 이 파일을 덮어씁니다).
 window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [

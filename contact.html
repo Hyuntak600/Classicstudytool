@@ -1,15 +1,41 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact · 서재</title><meta name="robots" content="index,follow">
-<style>:root{--bg:#faf9f5;--card:#fff;--text:#262219;--sub:#8a8069;--accent:#8a6a26;--line:#e6ddc4}
-@media(prefers-color-scheme:dark){:root{--bg:#1c1a15;--card:#26231c;--text:#ece6d6;--sub:#a89f86;--accent:#d8bd77;--line:#3a352a}}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 "Pretendard Variable","Noto Sans KR",system-ui,sans-serif}
-main{max-width:720px;margin:0 auto;padding:32px 20px 64px}h1{font-family:"Noto Serif KR",serif;margin:.2em 0}h2{margin-top:2em;font-size:1.1rem;border-bottom:1px solid var(--line);padding-bottom:4px}
-a{color:var(--accent)}table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
-.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;color:var(--sub);font-size:.88rem}nav a{margin-right:14px}</style></head>
-<body><main><nav><a href="shell.html">← 서재로</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></nav>
+<style>
+:root{--bg:#fafaf8;--text:#1b1d23;--sub:#555a67;--accent:#2f5aa0;--line:#dcdcd5;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#121316;--text:#e9e9e6;--sub:#a0a4b0;--accent:#8fb0ee;--line:#33363f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 "Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;word-break:keep-all;text-wrap:pretty;-webkit-font-smoothing:antialiased}
+.wrap{max-width:40rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;align-items:baseline;font-size:.875rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+nav .back{margin-right:auto}
+nav a{color:var(--sub);text-decoration:none}
+nav a:hover,nav a[aria-current]{color:var(--text)}
+nav a[aria-current]{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
+h1{font:700 2rem/1.25 "Pretendard Variable",Pretendard,system-ui,sans-serif;letter-spacing:-.01em;margin:3rem 0 1rem;text-wrap:balance}
+h2{font-size:.8125rem;font-weight:600;letter-spacing:.06em;color:var(--sub);margin:2.75rem 0 .5rem}
+p{margin:0 0 1rem}
+.lead{font-size:1.0625rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+.scroll{overflow-x:auto;margin:.5rem 0 1rem}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.9rem;line-height:1.6}
+th{font-weight:600;color:var(--sub);font-size:.8125rem;text-align:left;padding:.5rem .75rem .5rem 0;border-bottom:1px solid var(--text)}
+td{padding:.7rem .75rem .7rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+.todo{color:var(--sub);font-style:normal;border-bottom:1px dashed var(--sub)}
+.mail{font-size:1.25rem;font-weight:600}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.8125rem;color:var(--sub)}
+</style></head>
+<body><div class="wrap">
+<nav><a class="back" href="shell.html">← 서재</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<main>
 <h1>Contact</h1>
-<p>오류 제보, 원문·분석 정정 요청, 제휴·후원 문의 모두 아래로 보내 주세요.</p>
-<p><b>이메일</b>: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a> <span class="note">← 실제 주소로 교체</span></p>
+<p class="lead">오류 제보, 원문·분석 정정 요청, 제휴·후원 문의 모두 아래로 보내 주세요.</p>
+<!-- 운영자 메모: YOUR_EMAIL@example.com 을 실제 주소로 교체 (두 곳) -->
+<p class="mail"><a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
 <h2>오류 제보 시 알려 주시면 좋은 정보</h2>
-<p>작품·권·행 번호(예: 일리아스 1.1), 해당 단어, 어떤 부분이 틀렸다고 보시는지, 근거(사전·논문의 저작명과 항목)를 함께 적어 주시면 빠르게 확인할 수 있습니다. 보통 1주일 안에 답하며, 확인된 정정은 반영합니다.</p><p class="note">최종 수정: 2026년 12월 5일</p></main></body></html>
+<p>작품·권·행 번호(예: 일리아스 1.1), 해당 단어, 어떤 부분이 틀렸다고 보시는지, 근거(사전·논문의 저작명과 항목)를 함께 적어 주시면 빠르게 확인할 수 있습니다. 보통 1주일 안에 답하며, 확인된 정정은 반영합니다.</p>
+</main>
+<footer>최종 수정 2026년 12월 5일</footer>
+</div></body></html>

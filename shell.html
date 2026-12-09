@@ -231,7 +231,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#F4F4F1" id="themeColorMeta">
+<meta name="theme-color" content="#FAFAF8" id="themeColorMeta">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="서재">
@@ -4046,12 +4046,13 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
                           <label class="ai-chk" title="503(과부하)·429(한도 초과)·404(모델 종료)가 나오면 무료 모델 목록의 다음 모델로 바꿔 계속해요"><input type="checkbox" id="aiGemRotate" checked> 오류 나면 다음 모델로 자동 전환</label>
                           <label class="ai-chk"><input type="checkbox" id="aiGemCtx" checked> 앞 2행 참고</label>
                           <label class="ai-chk"><input type="checkbox" id="aiGemSoft" checked> 문장 수 미달이어도 저장</label>
-                          <label class="ai-chk">요청 간격 <input type="number" id="aiGemGap" min="1" max="120" style="width:3.6em"> 초</label>
+                          <label class="ai-chk" title="동시 요청 4개, 간격은 4초 이하에서 시작해 잘 되면 2초까지 줄이고, 요청 한도(429)에 걸리면 늘려요. 끄면 아래 값을 그대로 써요."><input type="checkbox" id="aiGemFast" checked> 속도 자동 조절</label>
+<label class="ai-chk">요청 간격 <input type="number" id="aiGemGap" min="1" max="120" style="width:3.6em"> 초</label>
                           <label class="ai-chk" title="응답을 기다리는 동안 다음 행 요청을 미리 보내요. 요청 간격은 그대로 지켜서 분당 요청 수는 늘지 않아요. 1이면 한 행씩 차례로.">동시 요청 <select id="aiGemPar"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
                           <label class="ai-chk" title="여러 행을 한 요청에 묶어 보내 요청 수를 줄여요. 묶음 응답이 규칙에 못 미친 행은 자동으로 한 행씩 다시 요청해요. 1이면 한 행씩.">한 번에 <select id="aiGemBatch"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select> 행</label>
                         </div>
                         <div class="ai-opts"><label class="ai-chk">변경분 자동 다운로드 <input type="number" id="aiGemCk" min="0" max="500" style="width:3.6em">행마다 <small>(기본 25행 · 0이면 끔 · 받은 파일의 내용을 VS Code data 파일 맨 아래에 추가)</small></label></div>
-                        <div class="ai-opts"><label class="ai-chk"><input type="checkbox" id="aiGemAutoDl"> 자동 코딩이 끝나면 .js 파일 자동 다운로드 (끄면 끝난 뒤 ‘내보내기’ 버튼으로)</label></div>
+                        <div class="ai-opts"><label class="ai-chk"><input type="checkbox" id="aiGemAutoDl"> 코딩이 끝난 권마다 .js 파일 자동 다운로드 (끄면 ‘내보내기’로 직접)</label></div>
                       </div>
                       <div class="ai-pane" id="aiPaneClaude" hidden>
                         <p class="ai-hint">① 요청을 복사해 Claude에 붙여넣고 → ② Claude가 돌려준 JSON을 아래에 붙여넣어 저장해요.</p>
@@ -4149,7 +4150,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
           <div class="ai-go" id="aiPlainWrap"><p class="ai-hint">① 원문을 붙여넣고 → ② ‘저장’ (이 브라우저에 확정 저장) → ③ ‘내보내기’ (data 파일로 받기) → ④ ‘지우기’로 저장·내보내기가 끝난 행만 목록에서 지우고 다음 행을 이어서 넣으세요. 내보내기 전 행은 남아요.</p><div class="ai-main-act ai-plain-act"><button type="button" class="ai-btn ai-primary" id="aiPlainGo">저장</button><button type="button" class="ai-btn" id="aiPlainDl">내보내기</button><button type="button" class="ai-btn" id="aiQClearAll" hidden>저장된 행 지우기</button><button type="button" class="ai-btn" id="aiQClearEvery" hidden>전체 지우기</button></div></div>
           <div class="ai-go" id="aiGoWrap">
             <p class="ai-hint">① 원문을 붙여넣고 → ② ‘코딩’으로 끝까지 코딩 (행마다 이 브라우저에 자동 저장돼요) → ③ ‘내보내기’로 파일 받기 → ④ ‘지우기’로 코딩·내보내기가 끝난 행만 목록에서 지우고 다음 행을 이어서 넣으세요. 실패한 행과 내보내기 전 행은 남아요.</p>
-            <div class="ai-main-act"><button type="button" class="ai-btn ai-primary" id="aiAutoGo" title="아직 코딩 안 된 행을 전부 알아서 처리해요. 실패하면 바로 다음 행으로 넘어가고, 끝나면 실패한 행을 자동으로 다시 돌려요">코딩</button><button type="button" class="ai-btn" id="aiAutoDlNow">내보내기</button><button type="button" class="ai-btn" id="aiAutoClear" hidden>저장된 행 지우기</button><button type="button" class="ai-btn" id="aiAutoClearEvery" hidden>전체 지우기</button></div>
+            <div class="ai-main-act"><button type="button" class="ai-btn ai-primary" id="aiAutoGo" title="아직 코딩 안 된 행을 전부 알아서 처리해요. 실패하면 바로 다음 행으로 넘어가고, 끝나면 실패한 행을 자동으로 다시 돌려요">코딩</button><button type="button" class="ai-btn" id="aiAutoKeep" aria-pressed="true" title="켜 두면 저장해 둔 원문을 이 권부터 뒤 권까지 끝날 때까지 이어서 코딩해요">계속</button><button type="button" class="ai-btn" id="aiAutoDlNow">내보내기</button><button type="button" class="ai-btn" id="aiAutoClear" hidden>저장된 행 지우기</button><button type="button" class="ai-btn" id="aiAutoClearEvery" hidden>전체 지우기</button></div>
             <div class="ai-prog" id="aiProg" hidden>
               <div class="ai-prog-top"><b id="aiProgTxt">0 / 0행</b><span id="aiProgEta"></span></div>
               <div class="ai-prog-bar" aria-hidden="true"><i class="ok" id="aiProgOk"></i><i class="bad" id="aiProgBad"></i></div>
@@ -4210,6 +4211,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
         <button class="site-nav-link" id="memoViewBtn" onclick="openMemoHome()">메모 모아보기</button>
         <button class="site-nav-link" id="bookmarkViewBtn" onclick="openBookmarks()">북마크 모아보기</button>
         <button class="site-nav-link" id="addInfoBtn" onclick="openAddInfo()">정보 추가</button>
+        <button class="site-nav-link" id="sjExpMenuBtn" onclick="SJ_openExport()">인용·내보내기</button>
         <button class="site-nav-link" id="bgToggle" onclick="toggleGalleryBg()">배경 끄기</button>
         <button class="site-nav-link" id="artViewBtn" onclick="openArtView()">명화 감상</button>
         <button class="site-nav-link" id="artSetBtn" onclick="openArtSettings()">배경 그림 설정</button>
@@ -4732,7 +4734,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
         <button class="vocab-backup-btn" id="stProbeBtn" type="button">정확히 재기</button>
         <button class="vocab-backup-btn" type="button" onclick="openMemoHome()">메모 모아보기</button>
       </div>
-      <p class="vocab-backup-hint">단어장·메모·내 번역·수정분은 모두 이 브라우저(localStorage)에만 저장돼요. 가득 차면 새 내용이 저장되지 않으니, 80%가 넘기 전에 위의 백업 파일로 내보내 두세요.</p>
+      <p class="vocab-backup-hint">모두 이 브라우저에만 저장돼요. 코딩·수정한 행은 IndexedDB, 단어장·메모·내 번역 등은 localStorage(위 % 기준)를 써요. 80%가 넘기 전에 위의 백업 파일로 내보내 두세요.</p>
     </div>
   </details>
 </div>
@@ -4789,7 +4791,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   <button class="back-link" id="vocabWordsBack">← 챕터 목록으로</button>
   <div class="vocab-words-header">
     <h1 id="vocabWordsTitle"></h1>
-    <button class="vocab-quiz-btn" id="vocabQuizBtn">✎ 시험보기</button>
+    <button class="vocab-quiz-btn" id="vocabQuizBtn">시험보기</button>
   </div>
   <p class="subtitle" id="vocabWordsSubtitle"></p>
   <div class="vocab-search-row">
@@ -4817,8 +4819,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
         <option value="memorized">암기한 것만</option>
       </select>
     </div>
-    <button type="button" class="vocab-range-btn" id="vocabFlashRangeBtn">🎯 범위: 전체</button>
-    <button class="vocab-flash-start-btn" id="vocabFlashStartBtn">🗂 플래시카드 연습</button>
+    <button type="button" class="vocab-range-btn" id="vocabFlashRangeBtn">범위: 전체</button>
+    <button class="vocab-flash-start-btn" id="vocabFlashStartBtn">플래시카드 연습</button>
   </div>
   <div class="vocab-word-table" id="vocabWordTable"></div>
 </div>
@@ -4841,7 +4843,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
         <button type="button" class="vocab-rate-btn yes" id="vocabFlashRateYes">알았어요<kbd>2</kbd></button>
       </div>
       <div class="vocab-flash-modal-mem-row" id="vocabFlashModalMemRow">
-        <div class="vocab-mem-crown" id="vocabFlashModalCrown">👑 완전 암기</div>
+        <div class="vocab-mem-crown" id="vocabFlashModalCrown">완전 암기</div>
         <div class="vocab-mem-boxes">
           <button type="button" class="vocab-mem-box" id="vocabFlashModalMemG2k" data-dir="g2k">
             <span class="vocab-mem-box-check">✓</span><span class="vocab-mem-box-label">그리스어</span>
@@ -4857,7 +4859,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
       </div>
     </div>
     <div class="vocab-flash-modal-done" id="vocabFlashModalDone">
-      <p class="quiz-result-score" style="font-size:32px;">🎉</p>
+      <p class="quiz-result-score" style="font-size:32px;">✓</p>
       <p class="quiz-result-label" style="margin-bottom:22px;">모든 단어를 다 살펴봤어요.</p>
       <div class="vocab-flash-modal-nav">
         <button class="vocab-flash-modal-nav-btn" id="vocabFlashModalRestartBtn">처음부터 다시</button>
@@ -4906,7 +4908,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <div id="quizFormBody">
       <div class="quiz-setup-row">
         <label class="quiz-setup-label">단어 범위</label>
-        <button type="button" class="vocab-range-btn" id="quizRangeBtn">🎯 범위: 전체</button>
+        <button type="button" class="vocab-range-btn" id="quizRangeBtn">범위: 전체</button>
         <span class="quiz-setup-hint" id="quizRangeHint"></span>
       </div>
       <div class="quiz-setup-row">
@@ -4983,7 +4985,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   <h1 id="vocabQuizDetailTitle"></h1>
   <p class="subtitle" id="vocabQuizDetailSubtitle"></p>
   <div class="quiz-detail-actions" id="vocabQuizDetailActions" style="display:none">
-    <button type="button" class="wrongnote-btn" id="vocabWrongRetryBtn">🔁 오답노트 단어만 다시 공부하기</button>
+    <button type="button" class="wrongnote-btn" id="vocabWrongRetryBtn">오답노트 단어만 다시 공부하기</button>
   </div>
   <div class="quiz-detail-list" id="vocabQuizDetailList"></div>
 </div>
@@ -5003,8 +5005,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   <p>고전 원문을 천천히, 제대로 읽기 위한 학습 도구</p>
   <nav class="sj-foot-nav" aria-label="정책 및 정보"><a href="about.html">About &amp; License</a><a href="privacy.html">Privacy Policy</a><a href="contact.html">Contact</a></nav>
   <p class="sj-foot-ai">단어별 분석·해설은 AI의 도움으로 생성한 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요.</p>
-  <a id="sjKofi" class="sj-kofi" href="https://ko-fi.com/YOUR_KOFI_ID" target="_blank" rel="noopener">☕ Support on Ko-fi · 서재 후원하기</a>
-  <details class="sj-books"><summary>📚 Further Reading · 추천 원서/문법서 (제휴 링크)</summary><div id="sjBooks"></div>
+  <a id="sjKofi" class="sj-kofi" href="https://ko-fi.com/YOUR_KOFI_ID" target="_blank" rel="noopener">Support on Ko-fi · 서재 후원하기</a>
+  <details class="sj-books"><summary>Further Reading · 추천 원서/문법서 (제휴 링크)</summary><div id="sjBooks"></div>
   <p class="sj-disc">이 링크로 구매하시면 서재가 소정의 수수료를 받을 수 있으며, 구매 가격에는 영향이 없습니다.</p></details>
 </footer>
 
@@ -5509,6 +5511,10 @@ function autoGrowMemoBox(textarea) {
    데스크톱: 행 안의 패널이 접힌 뒤(전환이 끝나고) 내용을 비운다. 닫히는 도중에 내용이 먼저 사라지면 뚝 끊겨 보인다.
    폰(너비 640px 이하): 행 안이 아니라 화면 아래에서 올라오는 시트 하나를 본문에 만들어 재사용한다.
    (.line-block 이 content-visibility 로 레이아웃이 격리돼 있어, 행 안에서는 fixed 배치가 어긋나기 때문) */
+const __pendingSaves = new Set();   // 입력 후 대기 중인 메모·내 번역 저장
+function __flushPendingSaves() { [...__pendingSaves].forEach(f => { try { f(); } catch (e) {} }); }
+addEventListener('pagehide', __flushPendingSaves);
+document.addEventListener('visibilitychange', () => { if (document.hidden) __flushPendingSaves(); });
 var PANEL_CLEAR_MS = 380;
 /* 단어를 눌러 다른 패널이 접히거나 펼쳐질 때 레이아웃이 움직여도, 누른 지점(기준 요소)이 화면에서 제자리에 있도록
    전환이 끝날 때까지 매 프레임 스크롤을 보정한다. 사용자가 직접 스크롤·입력하면 즉시 중단한다. */
@@ -5733,7 +5739,8 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
     autoGrowMemoBox(textarea);
     status.textContent = '';
     clearTimeout(memoSaveTimer);
-    memoSaveTimer = setTimeout(() => {
+    const runMemoSave = () => {
+      __pendingSaves.delete(runMemoSave); clearTimeout(memoSaveTimer);
       try {
         localStorage.setItem(memoKey, textarea.value);
         status.textContent = '저장됨';
@@ -5742,7 +5749,8 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
         status.textContent = '저장 실패 — 저장 공간이 찼을 수 있어요 (단어장 화면 → 저장 공간)';
       }
       setTimeout(() => { status.textContent = ''; }, 4000);
-    }, 500);
+    };
+    __pendingSaves.add(runMemoSave); memoSaveTimer = setTimeout(runMemoSave, 500);
   });
 
   if (vocabCtx) {
@@ -5795,7 +5803,6 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
     refTxt.textContent = fmtRef(line.ref, workKey, book);
     ref.appendChild(refTxt);
     ref.appendChild(makeBookmarkBtn(containerId, line.ref, block));
-    if (window.SJ_makeCiteBtn) ref.appendChild(window.SJ_makeCiteBtn(linesArr, containerId, workKey, book, line));
     block.appendChild(ref);
 
     const greekLine = document.createElement('div');
@@ -5824,7 +5831,8 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
     myTransTextarea.addEventListener('input', () => {
       myTransStatus.textContent = '';
       clearTimeout(myTransSaveTimer);
-      myTransSaveTimer = setTimeout(() => {
+      const runTransSave = () => {
+        __pendingSaves.delete(runTransSave); clearTimeout(myTransSaveTimer);
         try {
           localStorage.setItem(myTransKey, myTransTextarea.value);
           myTransStatus.textContent = '저장됨';
@@ -5832,7 +5840,8 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
           myTransStatus.textContent = '저장 실패 — 저장 공간이 찼을 수 있어요 (단어장 화면 → 저장 공간)';
         }
         setTimeout(() => { myTransStatus.textContent = ''; }, 4000);
-      }, 500);
+      };
+      __pendingSaves.add(runTransSave); myTransSaveTimer = setTimeout(runTransSave, 500);
     });
 
     const infoPanel = document.createElement('div');
@@ -6227,11 +6236,18 @@ function loadVocabData() {
   try {
     return JSON.parse(localStorage.getItem('vocabData') || '{}');
   } catch (e) {
+    // 깨진 값이 다음 저장에 덮어써져 사라지지 않게 원본을 한 번 따로 남겨 둔다
+    try { const raw = localStorage.getItem('vocabData'); if (raw && localStorage.getItem('vocabDataCorrupt') === null) localStorage.setItem('vocabDataCorrupt', raw); } catch (e2) {}
     return {};
   }
 }
+let __lsWarnAt = 0;
+function lsFailWarn() {   // 저장 실패를 조용히 넘기지 않고 알린다(30초에 한 번)
+  if (Date.now() - __lsWarnAt < 30000) return; __lsWarnAt = Date.now();
+  alert('저장 공간이 가득 차서 방금 변경이 저장되지 않았어요.\n단어장 화면에서 백업을 내려받고, 필요 없는 메모를 정리해 주세요.');
+}
 function saveVocabDataObj(data) {
-  try { localStorage.setItem('vocabData', JSON.stringify(data)); } catch (e) { /* 저장 실패 시 무시 */ }
+  try { localStorage.setItem('vocabData', JSON.stringify(data)); return true; } catch (e) { lsFailWarn(); return false; }
 }
 function getVocabList(workKey, book) {
   const data = loadVocabData();
@@ -6296,7 +6312,14 @@ async function migrateVocabParseData() {
       });
     }
   }
-  if (changed) saveVocabDataObj(data);
+  if (changed) {   // 기다리는 동안 사용자가 단어를 바꿨을 수 있으니, 최신값을 다시 읽어 빠진 필드만 채워 저장한다
+    const cur = loadVocabData();
+    Object.keys(cur).forEach(wk => Object.keys(cur[wk] || {}).forEach(b => (cur[wk][b] || []).forEach(it => {
+      const src = ((data[wk] || {})[b] || []).find(x => x.ref === it.ref && x.wIdx === it.wIdx); if (!src) return;
+      ['parse', 'principalParts', 'root'].forEach(f => { if (it[f] === undefined && src[f] !== undefined) it[f] = src[f]; });
+    })));
+    saveVocabDataObj(cur);
+  }
 }
 
 // 예전에 저장된 시험 기록(session.results)에도 parse·principalParts 필드를 같은 방식으로 채워 넣는다.
@@ -6419,7 +6442,7 @@ function loadVocabMemorized() {
   }
 }
 function saveVocabMemorizedObj(data) {
-  try { localStorage.setItem('vocabMemorized', JSON.stringify(data)); } catch (e) { /* 저장 실패 시 무시 */ }
+  try { localStorage.setItem('vocabMemorized', JSON.stringify(data)); } catch (e) { lsFailWarn(); }
 }
 function vocabMemKey(item) { return item.ref + '::' + item.wIdx; }
 
@@ -6473,7 +6496,7 @@ function rateSrs(workKey, book, item, dir, know) {
   if (know) { cur.b = Math.min(SRS_DAYS.length - 1, cur.b + 1); cur.due = now + SRS_DAYS[cur.b] * 86400000; }
   else { cur.b = 0; cur.m = (cur.m || 0) + 1; cur.due = now; }
   cur.t = now; e[dir] = cur;
-  try { localStorage.setItem('vocabSrs', JSON.stringify(d)); } catch (err) { /* 저장 실패 시 무시 */ }
+  try { localStorage.setItem('vocabSrs', JSON.stringify(d)); } catch (err) { lsFailWarn(); }
 }
 function srsStatusText(workKey, book, item, dir) {
   const e = srsEntry(srsBucket(loadSrs(), workKey, book), item, dir);
@@ -6583,7 +6606,7 @@ function wireMemToggleRow(workKey, book, item, row) {
   const checkSlot = row.querySelector('.vocab-word-check');
   const crown = document.createElement('span');
   crown.className = 'vocab-row-crown';
-  crown.textContent = '👑';
+  crown.textContent = '✓';
   crown.setAttribute('aria-label', '그리스어·한국어 모두 암기 완료');
   checkSlot.appendChild(crown);
 
@@ -6650,7 +6673,7 @@ function openVocabWords(workKey, book, workLabel, chapterLabel) {
   const flashRangeBtn = document.getElementById('vocabFlashRangeBtn');
   const updateFlashRangeBtn = () => {
     const label = describeVocabRangeSelection(list, vocabFlashRangeSelection);
-    flashRangeBtn.textContent = '🎯 범위: ' + label;
+    flashRangeBtn.textContent = '범위: ' + label;
     flashRangeBtn.classList.toggle('narrowed', label !== '전체');
   };
   updateFlashRangeBtn();
@@ -7121,7 +7144,7 @@ function loadQuizSessions() {
   }
 }
 function saveQuizSessionsObj(data) {
-  try { localStorage.setItem('vocabQuizSessions', JSON.stringify(data)); } catch (e) { /* 저장 실패 시 무시 */ }
+  try { localStorage.setItem('vocabQuizSessions', JSON.stringify(data)); } catch (e) { lsFailWarn(); }
 }
 function getQuizSessions(workKey, book) {
   const data = loadQuizSessions();
@@ -7202,7 +7225,7 @@ function renderQuizSessionList(workKey, book, workLabel, chapterLabel) {
     // 이 차시에서 틀린 문항 수. 있을 때만 이 차시 전용 오답노트 버튼을 보여준다.
     const wrongInSession = (s.results || []).filter(r => !r.correct).length;
     const wrongBtnHtml = wrongInSession > 0
-      ? '<button type="button" class="quiz-session-wrongnote-btn">📕 오답노트 (' + wrongInSession + ')</button>'
+      ? '<button type="button" class="quiz-session-wrongnote-btn">오답노트 (' + wrongInSession + ')</button>'
       : '';
     row.innerHTML =
       '<div class="quiz-session-main"><div class="quiz-session-name">' + (i + 1) + '차시</div>' +
@@ -7305,7 +7328,7 @@ function openQuizSessionDetail(workKey, book, session, sessionNum, workLabel, ch
   retryActions.style.display = canRetry ? '' : 'none';
   retryBtn.onclick = null;
   if (canRetry) {
-    retryBtn.textContent = '🔁 오답노트 ' + results.length + '개 다시 공부하기';
+    retryBtn.textContent = '오답노트 ' + results.length + '개 다시 공부하기';
     retryBtn.onclick = () => {
       const vocabList = getVocabList(workKey, book);
       const seen = new Set();
@@ -7434,7 +7457,7 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
     const quizRangeHint = document.getElementById('quizRangeHint');
     const updateQuizRangeBtn = () => {
       const label = describeVocabRangeSelection(allWords, quizRangeSelection);
-      quizRangeBtn.textContent = '🎯 범위: ' + label;
+      quizRangeBtn.textContent = '범위: ' + label;
       quizRangeBtn.classList.toggle('narrowed', label !== '전체');
       quizRangeHint.textContent = quizRangeSelection ? ('선택한 ' + fullList.length + '개 단어 안에서만 문제를 냅니다.') : '전체 저장된 단어 중에서 문제를 냅니다.';
     };
@@ -8007,13 +8030,14 @@ function importAllData(file) {
     const head = '백업 파일: ' + when + '\n내용: ' + sum.text + ' (' + fmtSize(sum.total) + ')\n\n';
     const merge = confirm(head + '[확인] 병합: 이 기기의 데이터는 그대로 두고 백업 내용을 합칩니다 (기기 간 옮길 때 추천)\n[취소] 다음 단계에서 "전체 대체"를 고를 수 있습니다');
     if (!merge && !confirm(head + '이 기기의 단어장·시험 기록·메모가 백업 파일 내용으로 모두 대체됩니다.\n(대체 전에 지금 데이터를 안전 백업 파일로 먼저 내려받아요.) 계속할까요?')) return;
-    const SKIP = ['theme', 'galleryBg', 'lastBackupAt'];
+    const SKIP = ['theme', 'galleryBg', 'lastBackupAt', 'memoAmbigCleanup1'];
     let snap;
     try { snap = snapshotLS(); } catch (e) { alert('현재 데이터를 읽지 못해 가져오기를 중단했어요.'); return; }
     // 저장 공간 점검: 병합은 (현재 + 백업)이 상한, 전체 대체는 백업 크기만큼 필요하다. 넘칠 수 있으면 미리 알린다.
     const cur = lsUsage().total, limit = LS_FREE_MEASURED != null ? cur + LS_FREE_MEASURED : LS_LIMIT_GUESS, need = merge ? cur + sum.total : sum.total;
     if (need > limit * 0.95 && !confirm('저장 공간이 부족할 수 있어요.\n필요 약 ' + fmtSize(need) + ' / 사용 가능 약 ' + fmtSize(limit) + '\n실패하면 가져오기 전 상태로 되돌려요. 계속할까요?')) return;
     if (!merge) { try { saveJsonFile('classics-study-before-import-' + new Date().toISOString().slice(0, 10) + '.json', { app: 'classics-study-tool', version: 2, exportedAt: new Date().toISOString(), data: collectBackupData() }); } catch (e) {} }
+    if (!merge && !confirm('안전 백업 파일(classics-study-before-import-…json)이 내려받기 폴더에 저장됐는지 확인해 주세요.\n저장된 것을 확인했으면 [확인]을 눌러 대체를 진행합니다.')) return;
     try {
       if (merge) {
         Object.keys(data).forEach(key => { if (SKIP.indexOf(key) < 0 && key !== USER_LINES_KEY) localStorage.setItem(key, mergeStored(localStorage.getItem(key), data[key])); });
@@ -8802,6 +8826,10 @@ function renderStorage() {
       const li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span');
       a.textContent = LS_CAT_LABEL[c]; b.textContent = fmtSize(u.by[c]); li.appendChild(a); li.appendChild(b); el.appendChild(li);
     });
+    if (!__ulLS && __ulStr && __ulStr.length > 2) {   // 코딩·수정한 행은 IndexedDB에 있어 위 % 에는 안 들어간다
+      const li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span');
+      a.textContent = '코딩·수정한 행 (IndexedDB, % 제외)'; b.textContent = fmtSize(__ulStr.length); li.appendChild(a); li.appendChild(b); el.appendChild(li);
+    }
   });
   set('stWarn', el => {
     el.hidden = pct < 80;
@@ -10016,7 +10044,9 @@ function goToLine(viewId, idx) {
     }
   }
   const lineNos = () => S.lines.map(l => refLineNo(l.ref)).filter(n => !isNaN(n));
-  window.__aiIsCoded = n => { const l = (S.lines || []).find(x => refLineNo(x.ref) === n); return !!(l && !l.plain && Array.isArray(l.words) && l.words.length); };
+  // 서재 패치: ‘코딩됨’ 판정 — 원문만 저장된 행, 원문 탭에서 고쳐 ‘수정됨’이 된 행(_edited), 분석이 통째로 빈 낱말이 섞인 행은 코딩 안 된 것으로 본다
+  const lnCoded = l => !!(l && !l.plain && !l._edited && Array.isArray(l.words) && l.words.length && l.words.every(w => w && (w.pos || w.lemma || w.gloss_kr || w.meaning)));
+  window.__aiIsCoded = n => lnCoded((S.lines || []).find(x => refLineNo(x.ref) === n));
   const bookLen = () => { const a = LINE_COUNTS[S.work.key]; return (a && a[S.book - 1]) || 0; };   // 이 권의 전체 행 수(모르면 0)
   function refFor(n) {   // 기존 행의 ref 모양을 따라 만들고, 없으면 작품별 기본 규칙
     const sample = S.lines.find(l => /^(.*?)(\d+)(\D+)(\d+)$/.test(l.ref || ''));
@@ -10041,7 +10071,8 @@ function goToLine(viewId, idx) {
     // 행 목록: 이 권의 전체 행 수(1~N)를 미리 다 깔고, 이미 있는 행에는 '있음'을 붙인다. 전체 수를 모르는 권(삼국지연의 등)은 있는 행만.
     const have = new Set(lineNos()), N = bookLen();
     const all = N ? Array.from({ length: Math.max(N, ...have) }, (_, i) => i + 1) : Array.from(have).sort((a, b) => a - b);
-    all.forEach(n => { const o = document.createElement('option'); o.value = String(n); if (have.has(n)) o.label = window.__aiIsCoded(n) ? '있음' : '원문만'; dlLine.appendChild(o); });
+    const bn = new Map(); S.lines.forEach(l => { const k = refLineNo(l.ref); if (!isNaN(k) && !bn.has(k)) bn.set(k, l); });
+    all.forEach(n => { const o = document.createElement('option'); o.value = String(n); if (have.has(n)) { const l = bn.get(n); o.label = lnCoded(l) ? '있음' : (l && l.plain ? '원문만' : '수정됨'); } dlLine.appendChild(o); });
     return true;
   }
   function setBookList() {
@@ -10358,11 +10389,11 @@ function goToLine(viewId, idx) {
   const qFullKey = () => qBaseKey() + (qMode() === 'plain' ? '|plain' : '');
   const qAiKey = () => S.work.key + ':' + (isNaN(S.book) ? '' : S.book);
   function qGetQ(key) {
-    if (!QS[key]) QS[key] = isNaN(S.book) ? [] : (qStore()[key] || []).map(r => ({ n: String(r.n), t: String(r.t), d: !!r.d, f: !!r.f, auto: !!r.auto, redo: !!r.redo, strip: r.strip ? String(r.strip) : '' }));
+    if (!QS[key]) QS[key] = isNaN(S.book) ? [] : (qStore()[key] || []).map(r => ({ n: String(r.n), t: String(r.t), d: !!r.d, f: !!r.f, auto: !!r.auto, redo: !!r.redo, strip: r.strip ? String(r.strip) : '', ef: r.ef ? 1 : 0, force: !!r.ef }));
     return QS[key];
   }
   const qAiQueue = () => qGetQ(qAiKey());   // 자동 코딩이 보는 목록 (화면이 원문 탭이어도 코딩 목록)
-  const qLookup = n => qAiQueue().find(r => parseInt(r.n, 10) === n && r.t && r.t.trim()) || Q.find(r => parseInt(r.n, 10) === n && r.t && r.t.trim());
+  const qLookup = n => qAiQueue().find(r => parseInt(r.n, 10) === n && r.t && r.t.trim()) || (String(qKey).replace(/\|plain$/, '') === qAiKey() ? Q.find(r => parseInt(r.n, 10) === n && r.t && r.t.trim()) : undefined);
   let _qSaveT = 0, _dupMap = null;
   function qSaveNow() {
     clearTimeout(_qSaveT); _qSaveT = 0;
@@ -10513,6 +10544,7 @@ function goToLine(viewId, idx) {
     const inf = qInfo(r);
     if (!inf) return ['번호 필요', 'warn'];
     if (inf.found) r.lost = false;
+    if (qMode() === 'ai' && inf.found && !inf.plain && !r.force && r.t.trim()) { const fl = lineByNo(inf.n); if (fl && !fl.plain && !lnCoded(fl)) return ['수정된 행 · 코딩 필요', '']; }   // 서재 패치: 고쳐서 분석이 비어 있는 행은 코딩 안 된 것
     // ‘저장됨’은 지금 실제로 그 행이 있을 때만 인정한다 (저장창이 열린 사이 지워졌거나 저장분이 사라졌으면 저장 안 된 것으로 되돌려 다시 코딩할 수 있게)
     if (r.d && !r.force) { if (inf.found) return ['저장됨 ✓', 'ok']; r.d = false; r.lost = true; }
     if (r.f) return ['실패', 'warn'];
@@ -10593,13 +10625,15 @@ function goToLine(viewId, idx) {
   function paintQ(d, i) {
     const r = Q[i], st = qState(r), s = d.querySelector('.qs'), inf = qInfo(r);
     d.classList.toggle('qf-hide', QF.key === qKey && QF.hide.has(r));
-    s.textContent = st[0]; s.className = 'qs ' + st[1];
-    if (r.strip && r.t.trim()) { s.textContent = (st[0] ? st[0] + ' · ' : '') + '번호 ' + r.strip + ' 지움'; s.title = '자동으로 지운 숫자: ' + r.strip + ' (줄 앞에 붙어 있었고 행 번호와 같아서)'; } else s.removeAttribute('title');
+    const lab = (qMode() === 'ai' && (st[1] === 'ok' || st[1] === 'done')) ? '✓ 코딩됨' : st[0];   // 서재 패치: 코딩 탭은 원문 탭처럼 상태만 조용히 보여 준다
+    s.textContent = lab; s.className = 'qs ' + st[1];
+    if (r.strip && r.t.trim()) { s.textContent = (lab ? lab + ' · ' : '') + '번호 ' + r.strip + ' 지움'; s.title = '자동으로 지운 숫자: ' + r.strip + ' (줄 앞에 붙어 있었고 행 번호와 같아서)'; } else s.removeAttribute('title');
     d.classList.toggle('is-stripped', !!(r.strip && r.t.trim()));
+    { const tap = qMode() === 'ai' && !!inf && inf.found && !inf.plain && !!r.t.trim() && (st[1] === 'ok' || st[1] === 'done' || (st[1] === 'redo' && r.force)); s.classList.toggle('qs-tap', tap); if (tap && !(r.strip && r.t.trim())) s.title = r.force ? '눌러서 다시 코딩 취소' : '눌러서 이 행 다시 코딩'; }   // 상태 글자를 누르면 재코딩 켜기/끄기 (행마다 버튼을 두지 않는다)
     d.classList.toggle('on', i === qi);
     d.classList.toggle('is-done', st[1] === 'done' || (st[1] === 'ok' && !!inf && inf.found));
     d.classList.toggle('is-redo', st[1] === 'redo');
-    const t = d.querySelector('.qt'); if (t) t.readOnly = qMode() !== 'plain' && !!inf && inf.found && !r.force && r.t.trim() !== '' && (st[1] === 'done' || st[1] === 'ok');
+    const t = d.querySelector('.qt'); if (t) t.readOnly = false;   // 서재 패치: 코딩된 행도 원문 탭처럼 바로 고친다 (고치면 아래 input 핸들러가 재코딩 대상으로 표시)
     { /* 서재 패치: 자동 코딩 목록에 올라간 행만 수정 잠금 (권·행 이동은 자유) */
       const lk = !!(auto.run && auto.lockSet && qKey === auto.lockKey && auto.lockSet.has(parseInt(r.n, 10)));
       d.classList.toggle('is-locked', lk);
@@ -10658,7 +10692,9 @@ function goToLine(viewId, idx) {
       const db = document.createElement('button'); db.type = 'button'; db.className = 'ai-link ai-danger'; db.dataset.act = 'del'; db.title = '이 브라우저에 저장된 이 행의 내용을 지움 (data 파일은 그대로)';
       qa.append(fb, db);
       const au = document.createElement('button'); au.type = 'button'; au.className = 'ai-link'; au.dataset.act = 'auto'; au.textContent = '자동'; au.title = '이 행만 자동 코딩 (실패했거나 다시 하고 싶은 행)';
-      d.append(n, t, s, qa, au, go, x); frag.appendChild(d); paintQ(d, i);
+      const qm = document.createElement('span'); qm.className = 'qm'; qm.append(au, qa);
+      const mo = document.createElement('button'); mo.type = 'button'; mo.className = 'ai-link'; mo.dataset.act = 'more'; mo.textContent = '⋯'; mo.title = '자동 · 재코딩 · 삭제'; mo.setAttribute('aria-label', '더보기');
+      d.append(n, t, s, qm, mo, go, x); frag.appendChild(d); paintQ(d, i);
     });
     qEl.appendChild(frag);
     qInfoBar();
@@ -10732,7 +10768,11 @@ function goToLine(viewId, idx) {
       const c0 = e.target.selectionStart, len0 = r.t.length;
       if (qLeadStrip(r)) { const cut = len0 - r.t.length, c1 = Math.max(0, (c0 == null ? r.t.length : c0) - cut); e.target.value = r.t; try { e.target.setSelectionRange(c1, c1); } catch (er) {} try { qMsg('줄 앞에 붙은 행 번호를 자동으로 지웠어요.'); } catch (er) {} }
     }
-    r.d = false; r.f = false; r.lost = false; if (e.target.classList.contains('qn')) r.force = false;
+    r.d = false; r.f = false; r.lost = false; if (e.target.classList.contains('qn')) { r.force = false; r.ef = 0; }
+    if (!isNum && qMode() === 'ai') {   // 서재 패치: 코딩된 행의 글을 고치면 ‘재코딩’을 따로 누르지 않아도 다시 코딩할 행이 된다
+      const inf0 = qInfo(r), cur0 = r.t.normalize('NFC').trim();
+      if (inf0 && inf0.found && !inf0.plain && cur0) { if (cur0 !== qExistRaw(inf0.n)) { r.force = true; r.ef = 1; } else if (r.ef) { r.force = false; r.ef = 0; } }
+    }
     qSave();
     if (isNum || wasFilled !== !!r.t.trim()) { qEl.querySelectorAll('.ai-q').forEach((x, k) => paintQ(x, k)); qInfoBar(); }   // 번호가 바뀌거나 빈 칸↔글 전환일 때만 전체 갱신
     else { paintQ(d, i); qInfoBarSoon(); }                                                                             // 평소 타자 칠 때는 그 행만
@@ -10780,7 +10820,7 @@ function goToLine(viewId, idx) {
     if (el.readOnly && (e.key === 'Enter' || e.key === 'Backspace' || e.key === 'Delete') && !(e.key === 'Enter' && (e.ctrlKey || e.metaKey))) {
       e.preventDefault();
       if (e.key === 'Enter') { const nx = qEl.children[i + 1], f2 = nx && nx.querySelector('.qt'); if (f2) f2.focus(); }
-      else qMsg('이미 코딩된 행이에요. 고치려면 행의 ‘재코딩’을 먼저 누르세요.');
+      else qMsg('코딩 중인 행이에요. 끝나거나 멈춘 뒤에 고칠 수 있어요.');
       return;
     }
     if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); if (Q[i].t.trim()) qGo(i); else setStatus('코딩할 원문을 먼저 입력하세요.'); return; }
@@ -10876,11 +10916,18 @@ function goToLine(viewId, idx) {
     else if (b.dataset.act === 'auto') qAutoOne(i);
     else if (b.dataset.act === 'force') qForce(i);
     else if (b.dataset.act === 'del') qDelLocal(i);
+    else if (b.dataset.act === 'more') b.closest('.ai-q').classList.toggle('qm-open');
     else {
       Q.splice(i, 1); if (qi === i) qi = -1; else if (qi > i) qi--; qSave();
       if (!Q.length || Q[Q.length - 1].t.trim()) qRender();   // 맨 끝에 빈 칸이 새로 필요하면 다시 그린다
       else { b.closest('.ai-q').remove(); qEl.querySelectorAll('.ai-q').forEach((x, k) => { x.dataset.i = String(k); paintQ(x, k); }); qInfoBar(); }
     }
+  });
+  qEl.addEventListener('click', e => {   // 서재 패치: 코딩된 행의 상태 글자(✓ 코딩됨)를 누르면 다시 코딩 켜기/끄기
+    const s = e.target.closest('.qs.qs-tap'); if (!s || qMode() !== 'ai') return;
+    const d = s.closest('.ai-q'), i = +d.dataset.i, r = Q[i], inf = qInfo(r); if (!r || !inf) return;
+    if (r.force && r.ef) { const ex = qExistRaw(inf.n); r.force = false; r.ef = 0; if (ex) { r.t = ex; r.auto = true; } qSave(); qRender(i); return; }
+    qForce(i);
   });
   // 목록에서 지워도 되는 행: 코딩(또는 원문 저장)이 끝났고, 그 내용이 data 파일에 있거나 내보내기까지 된 행. 실패·미저장·내보내기 전 행은 남긴다
   function qExportedRow(r) {
@@ -10920,7 +10967,7 @@ function goToLine(viewId, idx) {
     const r = Q[i], inf = qInfo(r); if (!inf || !inf.found) return;
     if (!r.force) {
       if (!confirm('이미 코딩된 ' + inf.n + '행(' + inf.ref + ')을 다시 코딩해서 덮어쓸까요?\n' + (inf.base ? 'data 파일에 있는 내용 대신 새 결과가 이 브라우저에 저장돼요.' : '이 브라우저에 저장된 내용이 새 결과로 바뀌어요.'))) return;
-      r.force = true; r.d = false; r.f = false;
+      r.force = true; r.ef = 0; r.d = false; r.f = false;
       if (!r.t.trim()) { const ex = qExist(inf.n); if (ex) { r.t = ex; r.auto = true; qSave(); qRender(i); return; } }
     } else r.force = false;
     qEl.querySelectorAll('.ai-q').forEach((d, k) => paintQ(d, k)); qInfoBar(); dockSync();
@@ -11390,7 +11437,7 @@ function goToLine(viewId, idx) {
     await bkStore.del(key); BKC[key] = null; bkSync(); qMsg('백업 파일을 지웠어요.');
   });
 
-  // ---- ↻ 상태 확인 · 📂 파일 불러오기 · GitHub 푸시 확인 ----
+  // ---- ↻ 상태 확인 · 파일 불러오기 · GitHub 푸시 확인 ----
   const GH_KEY = 'aiGhRepo';
   const canon = v => JSON.stringify(v, (k, x) => {   // 키 순서·내부(_) 값에 상관없이 같은 내용이면 같은 글이 되게
     if (k && k[0] === '_') return undefined;
@@ -11410,7 +11457,7 @@ function goToLine(viewId, idx) {
     if (!d.onlyLocal.length && !d.changed.length && !d.onlyRemote.length) { vfRow(box, 'ok', '✓ ' + what + '의 ' + name + ' 가 지금 내용과 같아요 (' + d.same + '행).'); return; }
     if (d.onlyLocal.length) vfRow(box, 'warn', '⚠ ' + what + '에 아직 없는 행 ' + d.onlyLocal.length + '개 (' + refsText(d.onlyLocal) + ') — 아직 반영·푸시되지 않았어요.');
     if (d.changed.length) vfRow(box, 'warn', '⚠ ' + what + '와 내용이 다른 행 ' + d.changed.length + '개 (' + refsText(d.changed) + ').');
-    if (d.onlyRemote.length) vfRow(box, 'warn', '⚠ ' + what + '에만 있고 지금 화면엔 없는 행 ' + d.onlyRemote.length + '개 (' + refsText(d.onlyRemote) + ') — ‘📂 파일 불러오기’로 가져올 수 있어요.');
+    if (d.onlyRemote.length) vfRow(box, 'warn', '⚠ ' + what + '에만 있고 지금 화면엔 없는 행 ' + d.onlyRemote.length + '개 (' + refsText(d.onlyRemote) + ') — ‘파일 불러오기’로 가져올 수 있어요.');
     if (d.same) vfRow(box, '', '같은 행 ' + d.same + '개.');
   }
   function ghPrefill() {
@@ -11467,7 +11514,7 @@ function goToLine(viewId, idx) {
           if (!r.ok) why = 'HTTP ' + r.status; else { srv = parseDataJs(await r.text()); if (!srv) why = '행 배열을 읽지 못함'; }
         } catch (e) { why = location.protocol === 'file:' ? '이 페이지가 file://로 열려 있어요' : String(e && e.message ? e.message : e); }
         if (srv) { normalizeChapterData(srv, 'server'); extra = d => describeDiff(d, diffRows(x.merged, srv), x.fileId + '.js', '프로젝트 폴더(서버)'); }
-        else out.push(['', '프로젝트의 ' + x.fileId + '.js 를 직접 읽지 못했어요 (' + why + '). ‘📂 파일 불러오기’로 가진 파일을 골라 비교하세요.']);
+        else out.push(['', '프로젝트의 ' + x.fileId + '.js 를 직접 읽지 못했어요 (' + why + '). ‘파일 불러오기’로 가진 파일을 골라 비교하세요.']);
       }
     } else out.push(['', '이 권은 서재에 연결된 화면이 없어 브라우저 저장분만 있어요.']);
     wait.remove(); out.forEach(o => vfRow(box, o[0], o[1])); if (extra) extra(box);
@@ -11707,10 +11754,10 @@ function goToLine(viewId, idx) {
   const gemPool = () => GEM_MODELS.filter(m => m.free).map(m => m.id);
   const gemCfg = () => { let c = {}, sk = ''; try { c = JSON.parse(localStorage.getItem('aiGem') || '{}') || {}; } catch (e) {} try { sk = sessionStorage.getItem('aiGemKey') || ''; } catch (e) {}
     const el = $('aiGemKey'), typed = el ? el.value.trim() : '';
-    return { key: typed || c.key || sk, keySave: c.keySave !== undefined ? !!c.keySave : !!c.key, model: c.model || 'gemini-3.5-flash-lite', gap: c.gap || 7, par: Math.min(4, Math.max(1, parseInt(c.par, 10) || 3)), batch: Math.min(4, Math.max(1, parseInt(c.batch, 10) || 2)), soft: c.soft !== false, ctx: c.ctx !== false, rotate: c.rotate !== false }; };
+    return { key: typed || c.key || sk, keySave: c.keySave !== undefined ? !!c.keySave : !!c.key, model: c.model || 'gemini-3.5-flash-lite', gap: c.gap || 7, par: Math.min(4, Math.max(1, parseInt(c.par, 10) || 3)), batch: Math.min(4, Math.max(1, parseInt(c.batch, 10) || 2)), soft: c.soft !== false, ctx: c.ctx !== false, rotate: c.rotate !== false, fast: c.fast !== false }; };
   const gemModelVal = () => { const v = $('aiGemModel').value; return v === '__custom' ? $('aiGemModelCustom').value.trim() : v; };
   const gemSave = () => { const key = $('aiGemKey').value.trim(), keep = $('aiGemKeySave').checked;
-    try { localStorage.setItem('aiGem', JSON.stringify({ key: keep ? key : '', keySave: keep, model: gemModelVal() || 'gemini-3.5-flash-lite', gap: parseInt($('aiGemGap').value, 10) || 7, par: parseInt($('aiGemPar').value, 10) || 3, batch: parseInt($('aiGemBatch').value, 10) || 2, soft: $('aiGemSoft').checked, ctx: $('aiGemCtx').checked, rotate: $('aiGemRotate').checked })); } catch (e) {}
+    try { localStorage.setItem('aiGem', JSON.stringify({ key: keep ? key : '', keySave: keep, model: gemModelVal() || 'gemini-3.5-flash-lite', gap: parseInt($('aiGemGap').value, 10) || 7, par: parseInt($('aiGemPar').value, 10) || 3, batch: parseInt($('aiGemBatch').value, 10) || 2, soft: $('aiGemSoft').checked, ctx: $('aiGemCtx').checked, rotate: $('aiGemRotate').checked, fast: $('aiGemFast').checked })); } catch (e) {}
     try { if (!keep && key) sessionStorage.setItem('aiGemKey', key); else sessionStorage.removeItem('aiGemKey'); } catch (e) {} };
   function keyHint() { $('aiGemKeyHint').textContent = $('aiGemKeySave').checked ? '이 기기의 브라우저에 저장돼요. 공용·남의 기기에서는 끄세요.' : '저장 안 함 — 이 탭을 닫으면 지워져요.'; }
   const gemModelSet = id => { const sel = $('aiGemModel'), known = GEM_MODELS.some(m => m.id === id); sel.value = known ? id : '__custom'; $('aiGemModelCustom').hidden = known; if (!known) $('aiGemModelCustom').value = id; };
@@ -11719,22 +11766,24 @@ function goToLine(viewId, idx) {
     sel.innerHTML = '<optgroup label="무료 (돌려 쓰기)">' + GEM_MODELS.filter(m => m.free).map(m => '<option value="' + m.id + '">' + m.label + '</option>').join('') + '</optgroup>'
       + '<optgroup label="유료일 수 있음">' + GEM_MODELS.filter(m => !m.free).map(m => '<option value="' + m.id + '">' + m.label + '</option>').join('') + '</optgroup>'
       + '<option value="__custom">직접 입력…</option>';
-    const g = gemCfg(); $('aiGemKey').value = g.key; $('aiGemKeySave').checked = g.keySave; keyHint(); gemModelSet(g.model); $('aiGemGap').value = g.gap; $('aiGemPar').value = String(g.par); $('aiGemBatch').value = String(g.batch); $('aiGemSoft').checked = g.soft; $('aiGemCtx').checked = g.ctx; $('aiGemRotate').checked = g.rotate;
+    const g = gemCfg(); $('aiGemKey').value = g.key; $('aiGemKeySave').checked = g.keySave; keyHint(); gemModelSet(g.model); $('aiGemGap').value = g.gap; $('aiGemPar').value = String(g.par); $('aiGemBatch').value = String(g.batch); $('aiGemSoft').checked = g.soft; $('aiGemCtx').checked = g.ctx; $('aiGemRotate').checked = g.rotate; $('aiGemFast').checked = g.fast;
     sel.addEventListener('change', () => { const c = sel.value === '__custom'; $('aiGemModelCustom').hidden = !c; if (c) $('aiGemModelCustom').focus(); });
   })();
-  ['aiGemKey', 'aiGemKeySave', 'aiGemModel', 'aiGemModelCustom', 'aiGemGap', 'aiGemPar', 'aiGemBatch', 'aiGemSoft', 'aiGemCtx', 'aiGemRotate'].forEach(id => $(id).addEventListener('change', gemSave));
+  ['aiGemKey', 'aiGemKeySave', 'aiGemModel', 'aiGemModelCustom', 'aiGemGap', 'aiGemPar', 'aiGemBatch', 'aiGemSoft', 'aiGemCtx', 'aiGemRotate', 'aiGemFast'].forEach(id => $(id).addEventListener('change', gemSave));
   $('aiGemKeySave').addEventListener('change', keyHint);
   $('aiGemKeyClear').addEventListener('click', () => { $('aiGemKey').value = ''; gemSave(); try { sessionStorage.removeItem('aiGemKey'); } catch (e) {} qMsg('저장된 API 키를 지웠어요.'); });
   // ---- 키·모델 미리 확인 (토큰을 쓰지 않는 모델 조회 요청) ----
   async function gemPing(model) {
-    const g = gemCfg(), m = model || gemModelVal() || g.model;
-    try {
-      const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m), { headers: { 'x-goog-api-key': g.key } });
-      if (r.ok || r.status === 429) return { ok: true, model: m, msg: '✓ 키·모델 정상 (' + m + ')' + (r.status === 429 ? ' — 지금은 요청 한도에 걸려 있어요' : '') };
-      if (r.status === 404) return { ok: false, block: true, status: 404, model: m, msg: '✗ 모델 ‘' + m + '’을 찾을 수 없어요 — 설정에서 다른 모델을 고르세요.' };
-      if (r.status === 400 || r.status === 401 || r.status === 403) return { ok: false, block: true, status: r.status, model: m, msg: '✗ API 키가 올바르지 않거나 권한이 없어요 (HTTP ' + r.status + ') — aistudio.google.com에서 키를 다시 확인하세요.' };
-      return { ok: false, block: false, model: m, msg: '⚠ 확인하지 못했어요 (HTTP ' + r.status + ') — 그래도 시작은 할 수 있어요.' };
-    } catch (e) { return { ok: false, block: false, model: m, msg: '⚠ Google 서버에 연결하지 못했어요 — 인터넷 연결을 확인하세요.' }; }
+    const g = gemCfg(), m = model || gemModelVal() || g.model, keys = gemKeys();
+    const one = async key => { try { return (await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m), { headers: { 'x-goog-api-key': key } })).status; } catch (e) { return -1; } };
+    const sts = await Promise.all(keys.map(one));
+    sts.forEach((st, i) => { if (st === 400 || st === 401 || st === 403) gemKS.bad[keys[i]] = 1; else delete gemKS.bad[keys[i]]; });
+    const good = sts.filter(st => st >= 200 && st < 300 || st === 429).length, lim = sts.filter(st => st === 429).length, st0 = sts[0];
+    if (good) return { ok: true, model: m, msg: '✓ 키·모델 정상 (' + m + ')' + (keys.length > 1 ? ' — 키 ' + keys.length + '개 중 ' + good + '개 사용 가능' : '') + (lim === good ? ' — 지금은 요청 한도에 걸려 있어요' : '') };
+    if (sts.indexOf(404) >= 0) return { ok: false, block: true, status: 404, model: m, msg: '✗ 모델 ‘' + m + '’을 찾을 수 없어요 — 설정에서 다른 모델을 고르세요.' };
+    if (sts.length && sts.every(st => st === 400 || st === 401 || st === 403)) return { ok: false, block: true, status: st0, model: m, msg: '✗ API 키가 올바르지 않거나 권한이 없어요 (HTTP ' + st0 + ') — aistudio.google.com에서 키를 다시 확인하세요.' };
+    if (sts.length && sts.every(st => st === -1)) return { ok: false, block: false, model: m, msg: '⚠ Google 서버에 연결하지 못했어요 — 인터넷 연결을 확인하세요.' };
+    return { ok: false, block: false, model: m, msg: '⚠ 확인하지 못했어요 (HTTP ' + st0 + ') — 그래도 시작은 할 수 있어요.' };
   }
   function keyRes(r) { const el = $('aiGemKeyRes'); el.textContent = r.msg; el.style.color = r.ok ? 'var(--ok)' : r.block ? 'var(--bad)' : ''; }
   $('aiGemKeyTest').addEventListener('click', async () => {
@@ -11749,17 +11798,79 @@ function goToLine(viewId, idx) {
     let m = 'gem'; try { m = localStorage.getItem('aiMode') || 'gem'; } catch (e) {}
     set(m === 'claude' ? 'claude' : 'gem');
   })();
-  async function gemCall(sys, user, signal, modelId) {
-    const g = gemCfg(), model = modelId || g.model;
+  /* 서재 패치(속도): ① 키 여러 개(쉼표·공백으로 구분해 한 칸에 붙여넣기) 라운드 로빈 + 429면 즉시 다음 키
+     ② thinking 끄기 ③ responseSchema + 짧은 키 응답을 받자마자 원래 키 이름으로 되돌리는 어댑터.
+     어댑터가 원래 이름으로 복원한 JSON 문자열을 돌려주므로 아래 parseImport·checkLine·저장 쪽은 그대로다. */
+  const gemKeys = () => { const seen = new Set(); return String(gemCfg().key || '').split(/[\s,;]+/).map(x => x.trim()).filter(k => k && !seen.has(k) && seen.add(k)); };
+  const gemKS = { i: 0, cool: {}, bad: {} };   // 키별 라운드 로빈 위치 · 쉬는 시간 · 잘못된 키 표시 (메모리에만 둠)
+  function gemPickKeys() {   // 이번 요청에서 시도할 키 순서: 순번대로 돌리되 한도에 걸려 쉬는 키는 뒤로
+    const all = gemKeys(), ok = all.filter(k => !gemKS.bad[k]), list = ok.length ? ok : all;
+    if (!list.length) return [];
+    const st = gemKS.i++ % list.length, ord = list.slice(st).concat(list.slice(0, st)), now = Date.now();
+    return ord.filter(k => (gemKS.cool[k] || 0) <= now).concat(ord.filter(k => (gemKS.cool[k] || 0) > now).sort((a, b) => gemKS.cool[a] - gemKS.cool[b]));
+  }
+  const GEM_LK = { ref: 'rf', trans: 't', words: 'w' };
+  const GEM_WK = { g: 'g', pos: 'p', lemma: 'l', root: 'rt', principalParts: 'pp', parse: 'ps', gloss_kr: 'k', gloss_en: 'e', syntax: 'sx', background: 'bg', etymology: 'et', freq_prose: 'fq', pinyin: 'py', kr_reading: 'kr', meaning: 'm', simplified: 'sm' };
+  const GEM_REV = (o => { const r = {}; Object.keys(o).forEach(k => { r[o[k]] = k; }); return r; });
+  const GEM_LREV = GEM_REV(GEM_LK), GEM_WREV = GEM_REV(GEM_WK);
+  const GEM_WSTD = ['g', 'p', 'l', 'pp', 'ps', 'k', 'e', 'sx', 'bg', 'et', 'rt', 'fq'], GEM_WSG = ['g', 'p', 'l', 'py', 'kr', 'sx', 'm', 'bg', 'et', 'sm'];
+  const GEM_RSTD = ['g', 'p', 'l', 'ps', 'k', 'e', 'sx', 'bg', 'et'], GEM_RSG = ['g', 'p', 'l', 'py', 'kr', 'sx', 'm', 'bg', 'et', 'sm'];
+  function gemSchema(sg) {
+    const T = { type: 'STRING' }, order = sg ? GEM_WSG : GEM_WSTD, props = {}; order.forEach(k => { props[k] = T; });
+    return { type: 'ARRAY', items: { type: 'OBJECT', properties: { rf: T, t: T, w: { type: 'ARRAY', items: { type: 'OBJECT', properties: props, required: sg ? GEM_RSG : GEM_RSTD, propertyOrdering: order } } }, required: ['rf', 't', 'w'], propertyOrdering: ['rf', 't', 'w'] } };
+  }
+  const gemKeyNote = sg => '\n\n[이번 요청 한정 · 출력 키 약어] 응답 JSON의 키 이름은 아래 약어만 쓰세요(값에 대한 규칙은 위 지시 그대로이고 키 이름만 다릅니다). 행: rf=ref, t=trans, w=words. 단어: '
+    + (sg ? 'g=g, p=pos, l=lemma, py=pinyin, kr=kr_reading, sx=syntax, m=meaning, bg=background, et=etymology, sm=simplified' : 'g=g, p=pos, l=lemma, rt=root, pp=principalParts, ps=parse, k=gloss_kr, e=gloss_en, sx=syntax, bg=background, et=etymology, fq=freq_prose')
+    + '. 해당 없는 선택 필드의 키는 아예 쓰지 마세요.';
+  function gemExpand(text) {   // 짧은 키 → 원래 키. 이미 원래 키거나 JSON이 아니면(잘린 응답 등) 손대지 않는다
+    let d; try { d = JSON.parse(text); } catch (e) { return text; }
+    const ren = (o, m) => { if (!o || typeof o !== 'object' || Array.isArray(o)) return o; const r = {}; Object.keys(o).forEach(k => { r[Object.prototype.hasOwnProperty.call(m, k) ? m[k] : k] = o[k]; }); return r; };
+    const one = l => { const x = ren(l, GEM_LREV); if (x && Array.isArray(x.words)) x.words = x.words.map(w => ren(w, GEM_WREV)); return x; };
+    return JSON.stringify(Array.isArray(d) ? d.map(one) : one(d));
+  }
+  // 서재 패치: thinking은 끄지 않고 작게 허용한다 (히브리어 어근·빈야님, 문언문 허사·통가자 같은 문맥 판단용).
+  // 2.5 계열은 토큰 예산(512 = 2.5 Flash-Lite의 최소값), 3.x는 thinkingLevel low. 작품별로 바꾸려면 byWork에 { genesis: 1024, iliad: 0 }처럼 적는다 (0 = 끔).
+  const GEM_THINK = { budget: 512, byWork: {} };
+  function gemThinkCfg(model, wk) {
+    const mv = /gemini-(\d+)\.(\d+)/.exec(model); if (!mv) return null;
+    const b = (wk && Object.prototype.hasOwnProperty.call(GEM_THINK.byWork, wk)) ? GEM_THINK.byWork[wk] : GEM_THINK.budget;
+    if (+mv[1] === 2) return +mv[2] >= 5 ? { thinkingBudget: b } : null;
+    return { thinkingLevel: b > 0 || (+mv[1] === 3 && +mv[2] >= 7) ? 'low' : 'minimal' };   // 3.7 이상은 minimal 불가라고 알려져 low
+  }
+  const gemNoThink = new Set(), gemNoSchema = new Set();   // 400으로 거절된 모델은 그 옵션을 빼고 기억
+  async function gemCall(sys, user, signal, modelId, opts) {
+    const g = gemCfg(), model = modelId || g.model, sg = !!(opts && opts.sg);
     const mv = /gemini-(\d+)\.(\d+)/.exec(model), noTemp = mv && (+mv[1] > 3 || (+mv[1] === 3 && +mv[2] >= 6));
-    const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent', {
-      method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-goog-api-key': g.key },
-      body: JSON.stringify({ systemInstruction: { parts: [{ text: sys }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: Object.assign({ responseMimeType: 'application/json', maxOutputTokens: 30000 }, noTemp ? {} : { temperature: 0.4 }) })
-    });
-    if (!r.ok) { const e = new Error('HTTP ' + r.status + ' ' + (await r.text()).slice(0, 240)); e.status = r.status; throw e; }
-    const d = await r.json(), c = d.candidates && d.candidates[0];
-    if (!c) { const e = new Error('응답이 비었어요' + (d.promptFeedback ? ' ' + JSON.stringify(d.promptFeedback).slice(0, 120) : '')); e.status = 0; throw e; }
-    return { text: ((c.content && c.content.parts) || []).map(p => p.text || '').join(''), finish: c.finishReason };
+    const keys = gemPickKeys(); if (!keys.length) { const e = new Error('HTTP 401 API 키가 없어요'); e.status = 401; throw e; }
+    let last = null;
+    for (let ki = 0; ki < keys.length; ki++) {
+      const key = keys[ki];
+      for (let tryN = 0; tryN < 3; tryN++) {
+        const tc = gemNoThink.has(model) ? null : gemThinkCfg(model, opts && opts.wk), useSc = !gemNoSchema.has(model);
+        const gc = Object.assign({ responseMimeType: 'application/json', maxOutputTokens: 30000 }, noTemp ? {} : { temperature: 0.4 });
+        if (tc) gc.thinkingConfig = tc;
+        if (useSc) gc.responseSchema = gemSchema(sg);
+        const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent', {
+          method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+          body: JSON.stringify({ systemInstruction: { parts: [{ text: useSc ? sys + gemKeyNote(sg) : sys }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: gc })
+        });
+        if (r.ok) {
+          const d = await r.json(), c = d.candidates && d.candidates[0];
+          if (!c) { const e = new Error('응답이 비었어요' + (d.promptFeedback ? ' ' + JSON.stringify(d.promptFeedback).slice(0, 120) : '')); e.status = 0; throw e; }
+          const text = ((c.content && c.content.parts) || []).filter(p => !p.thought).map(p => p.text || '').join('');
+          return { text: gemExpand(text), finish: c.finishReason };
+        }
+        const body = await r.text(), e = new Error('HTTP ' + r.status + ' ' + body.slice(0, 240)); e.status = r.status; last = e;
+        if (r.status === 400 && tryN < 2) {   // 이 모델이 thinking·스키마 옵션을 못 받으면 그 옵션만 빼고 같은 키로 다시
+          if (tc && /thinking/i.test(body)) { gemNoThink.add(model); continue; }
+          if (useSc && /schema|propertyOrdering|response_?mime/i.test(body)) { gemNoSchema.add(model); continue; }
+        }
+        if (r.status === 429) { gemKS.cool[key] = Date.now() + (/PerDay|per day|daily/i.test(body) ? 30 * 60000 : 20000); break; }   // 이 키는 쉬게 하고 바로 다음 키로
+        if (r.status === 400 || r.status === 401 || r.status === 403) { if (/API key|API_KEY|permission|PERMISSION/i.test(body) || r.status !== 400) gemKS.bad[key] = 1; break; }
+        throw e;   // 404·5xx 등 모델 쪽 문제는 기존대로 모델 전환 로직이 처리
+      }
+    }
+    throw last;   // 모든 키가 한도 초과/거절 — 기존 429·키 오류 처리로 넘김
   }
   // ---- 자동 코딩 공용: 상태·대기·앞 행 참고·검사·필드 정리 (파일에서 빠져 있던 정의를 규칙 파일 기준으로 채움) ----
   const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -11879,7 +11990,7 @@ function goToLine(viewId, idx) {
   // ---- 정보 넣는 방식: 원문만 먼저 / AI로 코딩 ----
   const HOW_HINT = {
     plain: '원문과 행 번호만 저장해요. ‘저장’은 이 브라우저에 저장만 하고, 파일로 받는 건 ‘내보내기’예요. AI를 쓰지 않아서 번역·단어 분석은 비어 있고, 나중에 ‘코딩’으로 바꾸면 저장해 둔 행만 채워 줘요.',
-    ai: '원문을 붙여넣고 ‘코딩’을 누르면 AI가 번역과 단어별 분석을 만들어요. 이미 코딩된 행은 건너뛰고, 원문만 저장해 둔 행은 채워 줘요.'
+    ai: '원문을 붙여넣고 ‘코딩’을 누르면 AI가 번역과 단어별 분석을 만들어요. 이미 코딩된 행은 건너뛰고(상태 글자를 누르거나 원문을 고치면 다시 코딩), 원문만 저장해 둔 행은 채워 줘요.'
   };
   // 서재 패치: 원문 탭과 코딩 탭은 작품·권 선택을 따로 기억한다 (원문은 5권, 코딩은 4권처럼). 탭을 바꾸면 그 탭에서 마지막으로 고른 작품·권으로 돌아간다.
   const HSKEY = 'aiPickByHow';
@@ -11949,35 +12060,55 @@ function goToLine(viewId, idx) {
     if ((st === 'ok' || st === 'done' || (inf && inf.found && !inf.plain)) && !confirm('이미 코딩된 ' + n + '행을 자동 코딩으로 다시 만들어 덮어쓸까요?')) return;
     startAuto(false, n);
   }
-  async function autoRun(onlyFailed, onlyN, smart) {
+  // 서재 패치: ‘계속’ 모드 — 코딩 목록이 끝나도 이 권에서 아직 코딩 안 된 원문 행을 번호순으로 이어서 코딩한다 (멈추기를 누르거나 더 할 행이 없을 때까지)
+  const kpOn = () => { try { return localStorage.getItem('aiAutoKeep') !== '0'; } catch (e) { return true; } };
+  function kpPlainRows(skip) {   // 지금 S(작품·권)에서 원문만 저장돼 있고 코딩 안 된 행을 번호순으로. 자동 코딩 중에는 inRun 안에서 부른다
+    const live = loadUserLines()[S.storeKey] || {}, cand = new Map(), jn = joiner();
+    const put = l => {
+      if (!l || !Array.isArray(l.words) || !l.words.length || lnCoded(l)) return;
+      const n = refLineNo(l.ref); if (!(n > 0) || skip.has(n) || cand.has(n)) return;
+      const lv = live[l.ref]; if (lv && lnCoded(lv)) return;   // 그사이 코딩됐으면 건너뛴다
+      const t = l.words.map(w => (w && w.g) || '').join(jn).normalize('NFC').trim(); if (t) cand.set(n, t);
+    };
+    (S.lines || []).forEach(put); Object.keys(live).forEach(k => put(live[k]));
+    return Array.from(cand.keys()).sort((a, b) => a - b).map(n => ({ n, t: cand.get(n), kp: true }));
+  }
+  const pace = { gap: 0, ok: 0, slowAt: 0 };   // 자동 조절 중인 요청 간격(초)
+  const paceReset = () => { const g = gemCfg(); pace.gap = g.fast ? Math.min(g.gap, 4) : g.gap; pace.ok = 0; pace.slowAt = 0; };
+  const paceOk = () => { if (gemCfg().fast && ++pace.ok >= 3) { pace.ok = 0; pace.gap = Math.max(Math.min(2, pace.gap), pace.gap - 0.5); } };
+  const paceSlow = () => { if (!gemCfg().fast || Date.now() - pace.slowAt < 10000) return; pace.slowAt = Date.now(); pace.ok = 0; pace.gap = Math.min(30, pace.gap * 2); };   // 동시에 온 429는 한 번만 센다
+  async function autoRun(onlyFailed, onlyN, smart, tgt) {   // tgt: 이어서 코딩하는 다음 권(화면과 무관). 없으면 지금 고른 권
     const g = gemCfg();
     if (!g.key) { qMsg('Gemini API 키를 먼저 입력하세요 (aistudio.google.com → Get API key).'); return; }
-    if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
-    if (S.loading) { qMsg('불러오는 중이에요. 잠시 뒤 다시 눌러 주세요.'); return; }
+    if (!tgt && isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
+    if (!tgt && S.loading) { qMsg('불러오는 중이에요. 잠시 뒤 다시 눌러 주세요.'); return; }
     if (!SPEC) await loadSpec();
     if (!SPEC) { $('aiSettings').open = true; qMsg('규칙 파일(' + SPEC_FILE + ')을 찾지 못했어요. 설정의 ‘선택’으로 한 번 불러오면 이 브라우저에 저장돼서 다음부터는 묻지 않아요.'); const b = $('aiSpecPick2'); if (b) b.focus(); return; }
-    const AQ = qAiQueue();   // 화면이 원문 탭이어도 코딩 목록만 대상으로 한다
+    const AQ = tgt ? [] : qAiQueue();   // 화면이 원문 탭이어도 코딩 목록만 대상으로 한다. 이어서 하는 권은 저장된 원문만 (행 번호가 섞이지 않게)
+    const base = tgt || { work: S.work, book: S.book, ch: S.ch, storeKey: S.storeKey, lines: S.lines };
     const rows = (onlyN ? AQ.filter(r => r.t.trim() && parseInt(r.n, 10) === onlyN).slice(0, 1) : AQ.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r) && (!onlyFailed || r.f))).map(r => ({ n: parseInt(r.n, 10), t: r.t.normalize('NFC').trim() }));
+    const keep = !onlyN && !onlyFailed && kpOn(), tried = new Set(rows.map(r => r.n));
+    if (keep) withCtx(base, () => kpPlainRows(tried)).forEach(r => { rows.push(r); tried.add(r.n); });
     const skipDone = onlyN ? 0 : AQ.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qState(r)[1] === 'done').length;
-    if (!rows.length) { qMsg(onlyFailed ? '다시 할 실패한 행이 없어요.' : '처리할 행이 없어요 (이미 코딩됐거나 저장됐거나 번호가 없는 행은 건너뛰어요' + (skipDone ? ' — 이미 코딩됨 ' + skipDone + '행' : '') + '). 다시 코딩하려면 그 행의 ‘재코딩’을 누르세요.'); return; }
+    if (!rows.length) { qMsg(keep ? '코딩할 행이 없어요. 이 ' + S.work.unit + '에 코딩 안 된 원문 행이 없어요 (원문 탭에서 먼저 저장하세요).' : onlyFailed ? '다시 할 실패한 행이 없어요.' : '처리할 행이 없어요 (이미 코딩됐거나 저장됐거나 번호가 없는 행은 건너뛰어요' + (skipDone ? ' — 이미 코딩됨 ' + skipDone + '행' : '') + '). 다시 코딩하려면 그 행의 ‘재코딩’을 누르세요.'); return { empty: true, work: base.work, book: base.book }; }
     auto.run = true; auto.stop = false; $('aiAutoGo').textContent = '멈추기'; ov.classList.add('ai-running');
     let lock = null; try { lock = await navigator.wakeLock.request('screen'); } catch (e) {}
-    const log = [], failed = [], reasons = {}; let ckBusy = false, holdUntil = 0, streak = 0, lastReq = 0, fatal = false, okN = 0, rotN = 0, curModel = g.model;
+    const log = [], failed = [], reasons = {}; let ckBusy = false, holdUntil = 0, streak = 0, kpBad = 0, lastReq = 0, fatal = false, okN = 0, rotN = 0, curModel = g.model;
     const pool = gemPool(), switchModel = why0 => { const i = pool.indexOf(curModel), nx = pool[(i + 1) % pool.length]; if (!nx || nx === curModel) return false; log.push('↻ ' + why0 + ' — ' + curModel + ' → ' + nx); curModel = nx; gemModelSet(nx); gemSave(); return true; };
     if (window.__aiBakReset) window.__aiBakReset();
     const show = s => (auto.prog && (auto.prog.msg = s), qMsg('자동 코딩 ' + (okN + failed.length) + '/' + rows.length + ' — ' + s + (log.length ? '\n' + log.slice(-5).join('\n') : '')));
-    const w = S.work;
-    const RUN = { key: S.storeKey, book: S.book, work: S.work.key };
+    const w = base.work, sgRun = w.key === 'sanguo' || !!w.nospace, nKeys = Math.max(1, gemKeys().length);   // 서재 패치(속도): 키 개수만큼 동시 실행·요청 간격을 늘린다
+    const RUN = { key: base.storeKey, book: base.book, work: w.key };
     /* 서재 패치: 자동 코딩은 시작한 작품·권을 따로 쥐고(RC) 돌아간다. 화면에서 작품·권·행을 바꿔도 서로 영향이 없다.
        S를 읽는 동기 코드는 inRun()으로 감싸 그동안만 S를 RC로 바꿨다가 바로 되돌린다(중간에 await가 없어서 화면 조작과 섞이지 않는다). */
-    const RC = { work: S.work, book: S.book, ch: S.ch, storeKey: S.storeKey, lines: S.lines };
+    const RC = Object.assign({}, base);
     const CTXK = ['work', 'book', 'ch', 'storeKey', 'lines'];
     const inRun = fn => { const sv = {}; CTXK.forEach(k => { sv[k] = S[k]; S[k] = RC[k]; }); try { return fn(); } finally { RC.ch = S.ch; RC.storeKey = S.storeKey; CTXK.forEach(k => { S[k] = sv[k]; }); } };
     const sameView = () => S.work === RC.work && S.book === RC.book;
     const moved = () => false;
-    auto.lockKey = qAiKey(); auto.lockSet = new Set(rows.map(r => r.n));   // 코딩 목록에 올라간 행은 끝날 때까지 수정 못 하게 잠근다
+    auto.lockKey = tgt ? '' : qAiKey(); auto.lockSet = new Set(rows.map(r => r.n));   // 코딩 목록에 올라간 행은 끝날 때까지 수정 못 하게 잠근다
     qEl.querySelectorAll('.ai-q').forEach((d, i) => { try { paintQ(d, i); } catch (e) {} });
-    const abortMoved = () => { auto.stop = true; fatal = true; log.push('⛔ 코딩 도중 작품·권이 바뀌어 안전하게 멈췄어요 (시작: ' + RUN.book + w.unit + '). 다른 권에는 저장하지 않았어요.'); };
+    const abortMoved = () => { auto.stop = true; fatal = true; log.push('코딩 도중 작품·권이 바뀌어 안전하게 멈췄어요 (시작: ' + RUN.book + w.unit + '). 다른 권에는 저장하지 않았어요.'); };
     progStart(rows.length, g.gap, () => ({ ok: okN, failed })); auto.prog.reasons = reasons;
     const nap = async ms => { const t0 = Date.now(); while (Date.now() - t0 < ms && !auto.stop) await sleep(400); };
     const maxA = smart ? 2 : 3;   // ‘알아서’ 모드: 한 행에 두 번만 시도하고 안 되면 바로 다음 행으로
@@ -11994,25 +12125,38 @@ function goToLine(viewId, idx) {
           const freed = sameView() ? await freeExportedRows() : 0;
           const st2 = loadUserLines(); (st2[SK] = st2[SK] || {})[want] = line;
           if (!freed || !saveUserLines(st2)) { fatal = true; return { ok: false, why: '브라우저 저장 공간이 가득 찼어요' + (freed ? '' : ' — 내보내기까지 끝난 행이 없어요. 먼저 ‘내보내기’를 누른 뒤 다시 ‘코딩’을 누르세요.') }; }
-          log.push('♻ 저장 공간이 모자라 내보내기·백업이 끝난 ' + freed + '행을 브라우저에서 비웠어요 (파일과 백업에는 그대로 있어요)');
+          log.push('저장 공간이 모자라 내보내기·백업이 끝난 ' + freed + '행을 브라우저에서 비웠어요 (파일과 백업에는 그대로 있어요)');
         }
-        okN++; rotN = 0; streak = 0; { const fi = failed.indexOf(row.n); if (fi >= 0) { failed.splice(fi, 1); delete reasons[row.n]; } } 
-        const qr = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qr) { qr.d = true; qr.f = false; qr.force = false; qSave(); }
+        okN++; rotN = 0; streak = 0; kpBad = 0; { const fi = failed.indexOf(row.n); if (fi >= 0) { failed.splice(fi, 1); delete reasons[row.n]; } } 
+        const qr = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qr) { qr.d = true; qr.f = false; qr.force = false; qr.ef = 0; qSave(); }
         log.push('✓ ' + row.n + '행' + (chk.soft.length ? ' (문장 수 일부 미달)' : '')); qSync();
         if (ckEvery() && okN % ckEvery() === 0 && !ckBusy) { ckBusy = true; try { log.push(!sameView() && isNewCh(RC.ch) ? '⏭ 다른 권을 보는 중이라 이번 중간 파일 받기는 건너뛰었어요' : await inRun(() => checkpoint(okN + '행째'))); } catch (e) { log.push('⚠ 변경분 다운로드 실패: ' + e.message); } finally { ckBusy = false; } }
         return { ok: true };
     };
     let queue = rows, round = 0;
+    const codedNow = n => { const l = (loadUserLines()[RC.storeKey] || {})[inRun(() => refOf(n))]; return lnCoded(l); };
+    const kpRefill = () => {   // 계속 모드: 큐가 비면 그사이 새로 생긴 행(코딩 목록·원문 저장)을 이어서 붙인다
+      if (!keep || queue !== rows || auto.stop || fatal) return false;
+      const add = [];
+      AQ.forEach(r => { const n = parseInt(r.n, 10); if (n > 0 && r.t.trim() && !tried.has(n) && inRun(() => qTodo(r))) { add.push({ n, t: r.t.normalize('NFC').trim() }); tried.add(n); } });
+      inRun(() => kpPlainRows(tried)).forEach(r => { add.push(r); tried.add(r.n); });
+      if (!add.length) return false;
+      add.forEach(r => { rows.push(r); if (auto.lockSet) auto.lockSet.add(r.n); });
+      if (auto.prog) auto.prog.total = rows.length;
+      log.push('새로 생긴 ' + add.length + '행을 이어서 해요');
+      return true;
+    };
     for (;;) {
     round++; const roundFailed = [], okBefore = okN;
     const doRow = async row => {   // 서재 패치: 한 행 처리. 아래 작업자들이 동시에 여러 행을 이 함수로 돌린다
       if (auto.stop || fatal) return;
       if (moved()) { abortMoved(); return; }
       { const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') return; } }   // 실행 중에 직접 저장했거나 이미 코딩된 행은 덮어쓰지 않는다
+      if (row.kp && !onlyN && codedNow(row.n)) return;
       const want = inRun(() => refOf(row.n)); let fb = '', saved = false, why = '', rate = 0;
       for (let a = 1; a <= maxA && !auto.stop; a++) {
         await pauseGate(); if (auto.stop) break;
-        { const slot = Math.max(Date.now(), lastReq + g.gap * 1000, holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }   // 요청 시작 시각 사이는 항상 ‘요청 간격’ 이상 (동시 요청이어도 분당 요청 수는 같음)
+        { const slot = Math.max(Date.now(), lastReq + pace.gap * 1000 / nKeys, holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }   // 요청 시작 시각 사이는 항상 ‘요청 간격’ 이상 (동시 요청이어도 분당 요청 수는 같음)
         if (auto.stop) break;
         show(row.n + '행 요청 중 (' + curModel + ', 시도 ' + a + '/' + maxA + ')');
         const user = ['이번 요청: 시스템 지시의 「데이터 생성 규칙」을 예외 없이 적용해 아래 한 줄의 JSON을 만들어 주세요.',
@@ -12021,9 +12165,10 @@ function goToLine(viewId, idx) {
           '- 원문은 1줄이므로 ref 객체 1개를 담은 JSON 배열을 출력하세요. 아래 원문 텍스트만 쓰고, JSON 외의 설명은 쓰지 마세요.', '', '원문: ' + row.t + (g.ctx ? inRun(() => ctxFor(row.n)) : ''),
           fb ? '\n이전 응답의 문제점 — 반드시 고쳐서 처음부터 다시 완전한 JSON을 출력하세요: ' + fb : ''].join('\n');
         let res;
-        try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel); }
+        try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel, { sg: sgRun, wk: w.key }); paceOk(); }
         catch (e) {
           if (auto.stop) break;
+          if (e.status === 429) paceSlow();
           if (g.rotate && [404, 429, 500, 502, 503, 504].indexOf(e.status) >= 0 && rotN < pool.length * 2 && switchModel('HTTP ' + e.status)) { rotN++; why = e.message; a--; continue; }
           if (e.status === 429 && ++rate <= (smart ? 1 : 8)) { const ws = smart ? 12 : 35; show(row.n + '행 — 요청 한도에 걸려 ' + ws + '초 기다려요 (' + rate + '/' + (smart ? 1 : 8) + ')'); holdUntil = Math.max(holdUntil, Date.now() + ws * 1000); await nap(ws * 1000); a--; continue; }   // 한도에 걸리면 다른 작업자도 같이 쉰다
           if ([400, 401, 403, 404].indexOf(e.status) >= 0) { fatal = true; why = e.message + ' — 키·모델 이름을 확인하세요.'; break; }
@@ -12038,19 +12183,19 @@ function goToLine(viewId, idx) {
         if (cr.ok) saved = true; else if (cr.why) why = cr.why;
         break;
       }
-      if (!saved && !auto.stop) { streak++; if (failed.indexOf(row.n) < 0) failed.push(row.n); roundFailed.push(row); const qf = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qf) { qf.f = true; qSave(); qSync(); } reasons[row.n] = friendly(why); log.push('✗ ' + row.n + '행 — ' + reasons[row.n]); if (smart && streak >= 8 && !fatal) { streak = 0; log.push('⏳ 연달아 실패 — 30초 쉬었다 이어가요.'); await nap(30000); } else if (!smart && streak >= 5 && !fatal) { auto.pause = true; streak = 0; log.push('⏸ 연달아 5행 실패 — 자동 일시정지했어요. 키·네트워크를 확인하고 ‘이어하기’를 누르세요.'); try { if (okN) log.push(await checkpoint('일시정지')); } catch (e) {} } }
+      if (!saved && !auto.stop) { streak++; kpBad++; if (keep && kpBad >= 16 && !fatal) { fatal = true; log.push('연달아 ' + kpBad + '행이 실패해서 멈췄어요. 일일 한도·키·네트워크를 확인하세요.'); } if (failed.indexOf(row.n) < 0) failed.push(row.n); roundFailed.push(row); const qf = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qf) { qf.f = true; qSave(); qSync(); } reasons[row.n] = friendly(why); log.push('✗ ' + row.n + '행 — ' + reasons[row.n]); if (smart && streak >= 8 && !fatal) { streak = 0; log.push('⏳ 연달아 실패 — 30초 쉬었다 이어가요.'); await nap(30000); } else if (!smart && streak >= 5 && !fatal) { auto.pause = true; streak = 0; log.push('⏸ 연달아 5행 실패 — 자동 일시정지했어요. 키·네트워크를 확인하고 ‘이어하기’를 누르세요.'); try { if (okN) log.push(await checkpoint('일시정지')); } catch (e) {} } }
     };
-    const markFail = (row, why0) => { streak++; if (failed.indexOf(row.n) < 0) failed.push(row.n); roundFailed.push(row); const qf = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qf) { qf.f = true; qSave(); qSync(); } reasons[row.n] = friendly(why0); log.push('✗ ' + row.n + '행 — ' + reasons[row.n]); };
+    const markFail = (row, why0) => { streak++; kpBad++; if (keep && kpBad >= 16 && !fatal) { fatal = true; log.push('연달아 ' + kpBad + '행이 실패해서 멈췄어요. 일일 한도·키·네트워크를 확인하세요.'); } if (failed.indexOf(row.n) < 0) failed.push(row.n); roundFailed.push(row); const qf = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (qf) { qf.f = true; qSave(); qSync(); } reasons[row.n] = friendly(why0); log.push('✗ ' + row.n + '행 — ' + reasons[row.n]); };
     // 서재 패치: 여러 행을 한 요청에 묶어 보낸다. 응답이 없거나 잘렸거나 규칙에 못 미친 행은 한 행씩 다시 요청한다(기존 경로).
     const doBatch = async grp => {
       if (auto.stop || fatal) return;
-      const rowsB = grp.filter(row => { const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') return false; } return true; });
+      const rowsB = grp.filter(row => { if (row.kp && !onlyN && codedNow(row.n)) return false; const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') return false; } return true; });
       if (rowsB.length < 2) { for (const r of rowsB) { if (auto.stop || fatal) break; await doRow(r); } return; }
       const wants = rowsB.map(r => inRun(() => refOf(r.n)));
       let got = null, rate = 0;
       for (let a = 1; a <= 2 && !auto.stop && !fatal && !got; a++) {
         await pauseGate(); if (auto.stop) break;
-        { const slot = Math.max(Date.now(), lastReq + g.gap * 1000, holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }
+        { const slot = Math.max(Date.now(), lastReq + pace.gap * 1000 / nKeys, holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }
         if (auto.stop) break;
         show(rowsB.map(r => r.n).join('·') + '행을 묶어 요청 중 (' + curModel + ')');
         const user = ['이번 요청: 시스템 지시의 「데이터 생성 규칙」을 예외 없이 적용해, 아래 ' + rowsB.length + '줄 각각에 대한 JSON 객체를 만들어 주세요.',
@@ -12059,9 +12204,10 @@ function goToLine(viewId, idx) {
           '- 줄마다 규칙을 똑같이 적용하고, 마지막 줄까지 첫 줄과 같은 밀도로 쓰세요. 아래 원문 텍스트만 쓰고, JSON 외의 설명은 쓰지 마세요.', '', '원문 (ref | 원문):']
           .concat(rowsB.map((r, k) => wants[k] + ' | ' + r.t)).join('\n') + (g.ctx ? inRun(() => ctxFor(rowsB[0].n)) : '');
         let res;
-        try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel); }
+        try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel, { sg: sgRun, wk: w.key }); paceOk(); }
         catch (e) {
           if (auto.stop) break;
+          if (e.status === 429) paceSlow();
           if (g.rotate && [404, 429, 500, 502, 503, 504].indexOf(e.status) >= 0 && rotN < pool.length * 2 && switchModel('HTTP ' + e.status)) { rotN++; a--; continue; }
           if (e.status === 429 && ++rate <= (smart ? 1 : 8)) { const ws = smart ? 12 : 35; show(rowsB[0].n + '행 묶음 — 요청 한도에 걸려 ' + ws + '초 기다려요 (' + rate + '/' + (smart ? 1 : 8) + ')'); holdUntil = Math.max(holdUntil, Date.now() + ws * 1000); await nap(ws * 1000); a--; continue; }
           if ([400, 401, 403, 404].indexOf(e.status) >= 0) break;   // 키·모델 문제는 한 행 요청 쪽에서 같은 방식으로 처리하고 알려 준다
@@ -12087,7 +12233,7 @@ function goToLine(viewId, idx) {
       if (leftover.length && !auto.stop && !fatal) log.push('↩ 묶음 요청에서 ' + leftover.map(r => r.n).join('·') + '행은 한 행씩 다시 했어요');
       for (const row of leftover) { if (auto.stop || fatal) break; await doRow(row); }
     };
-    { let nx = 0; const B = round > 1 ? 1 : Math.max(1, Math.min(g.batch || 1, 4)), nW = Math.max(1, Math.min(g.par || 1, Math.ceil(queue.length / B))); const worker = async () => { while (nx < queue.length && !auto.stop && !fatal) { const grp = queue.slice(nx, nx + B); nx += B; if (grp.length > 1) await doBatch(grp); else await doRow(grp[0]); } }; await Promise.all(Array.from({ length: nW }, () => worker())); }
+    { let nx = 0; const B = round > 1 ? 1 : Math.max(1, Math.min(g.batch || 1, 4)), nW = Math.max(1, Math.min(g.fast ? Math.min(8, 4 * nKeys) : g.par || 1, keep && round === 1 ? 8 : Math.ceil(queue.length / B))); const worker = async () => { while (!auto.stop && !fatal) { if (nx >= queue.length && !kpRefill()) break; if (nx >= queue.length) break; const grp = queue.slice(nx, nx + B); nx += B; if (grp.length > 1) await doBatch(grp); else await doRow(grp[0]); } }; await Promise.all(Array.from({ length: nW }, () => worker())); }
     if (!smart || auto.stop || fatal || !roundFailed.length || round >= 4 || (round > 1 && okN === okBefore)) break;
     log.push('↻ 실패한 ' + roundFailed.length + '행을 자동으로 다시 해요 (' + round + '번째 재시도)');
     show('실패한 ' + roundFailed.length + '행을 20초 뒤 다시 시작해요'); await nap(20000);
@@ -12098,12 +12244,12 @@ function goToLine(viewId, idx) {
     if (lock) try { lock.release(); } catch (e) {}
     if (auto.prog) { const cnt = {}; Object.keys(reasons).forEach(k => { cnt[reasons[k]] = (cnt[reasons[k]] || 0) + 1; }); auto.prog.why = Object.keys(cnt).map(r => r + ' (' + cnt[r] + '행)').join(' / '); }
     auto.run = false; auto.lockSet = null; auto.lockKey = ''; ov.classList.remove('ai-running'); $('aiAutoGo').textContent = '코딩'; progEnd({ stopped: auto.stop, fatal });
-    inRun(applyToChapter); await loadLines(); refresh(true); qSync();
-    let doneMsg = ((auto.stop ? '멈췄어요. ' : fatal ? '중단했어요. ' : '끝났어요. ') + (skipDone ? '이미 코딩된 ' + skipDone + '행은 건너뛰었어요. ' : '') + '저장 ' + okN + '행' + (failed.length ? ', 실패 ' + failed.length + '행(' + failed.join(', ') + ')' : '') + '.\n' + log.slice(-6).join('\n')
+    inRun(applyToChapter); if (!S.loading) { await loadLines(); refresh(true); } qSync();
+    let doneMsg = ((auto.stop ? '멈췄어요. ' : fatal ? '중단했어요. ' : keep ? '끝났어요 — 이 ' + w.unit + '에 코딩 안 된 원문 행이 더 없어요. ' : '끝났어요. ') + (skipDone ? '이미 코딩된 ' + skipDone + '행은 건너뛰었어요. ' : '') + '저장 ' + okN + '행' + (failed.length ? ', 실패 ' + failed.length + '행(' + failed.join(', ') + ')' : '') + '.\n' + log.slice(-6).join('\n')
       + '\n다 끝나면 맨 아래 ‘내보내기’로 파일을 받아 data 폴더의 같은 이름 파일을 교체하세요.');
     // 선택한 경우 자동 코딩이 끝났을 때 변경분 동기화 코드도 내려받는다.
     const dlCb = $('aiGemAutoDl');
-    if (okN > 0 && dlCb && dlCb.checked && !window.showSaveFilePicker && sameView()) {   // 저장 위치 선택창은 클릭으로만 열 수 있어서, 지원 브라우저에서는 아래 ‘내보내기’ 버튼으로 받게 한다
+    if (!keep && okN > 0 && dlCb && dlCb.checked && !window.showSaveFilePicker && sameView()) {   // 저장 위치 선택창은 클릭으로만 열 수 있어서, 지원 브라우저에서는 아래 ‘내보내기’ 버튼으로 받게 한다
       try {
         const x = await exportBuild(true);
         if (x) {
@@ -12116,6 +12262,57 @@ function goToLine(viewId, idx) {
       if (nb && okN > 0 && !auto_dl_done) doneMsg += '\n⬇ ‘코딩’ 옆의 ‘내보내기’ 버튼을 누르면 저장 위치를 골라 ' + (inRun(expectedFileName) || '이 권의 파일') + ' 로 저장할 수 있어요.'; }
     if (okN > 0 && !sameView()) doneMsg += '\n다른 권을 보고 계셔서 자동 내려받기는 건너뛰었어요. 코딩한 ' + RUN.book + w.unit + '으로 돌아가 ‘내보내기’를 누르세요.';
     qMsg(doneMsg);
+    return { work: w, book: RC.book, ctx: Object.assign({}, RC), okN, failed: failed.slice(), stop: auto.stop, fatal, keep };
+  }
+  function withCtx(c, fn) {   // 잠깐 S를 c로 바꿔 동기 함수를 부른다
+    const keys = ['work', 'book', 'ch', 'storeKey', 'lines'], sv = {};
+    keys.forEach(k => { sv[k] = S[k]; S[k] = c[k]; });
+    try { return fn(); } finally { keys.forEach(k => { S[k] = sv[k]; }); }
+  }
+  async function nextBookCtx(work, after) {   // 같은 작품의 뒤 권 중 코딩 안 된 원문이 저장돼 있는 첫 권
+    for (let b = after + 1; b <= work.max && !auto.stop; b++) {
+      const ch = chFor(work.key, b), storeKey = ch ? ch.dataVar : 'draft:' + work.key + ':' + b;
+      let lines = [];
+      if (ch) { try { lines = await loadChapterData(ch.dataVar); } catch (e) { lines = []; } }
+      else { const d = loadUserLines()[storeKey] || {}; lines = Object.keys(d).map(k => d[k]); }
+      const c = { work, book: b, ch, storeKey, lines };
+      if (withCtx(c, () => kpPlainRows(new Set())).length) return c;
+    }
+    return null;
+  }
+  async function saveBookFile(c) {   // 끝난 권 하나를 data 파일로 내려받는다
+    if (!c.ch) return '⚠ ' + c.book + c.work.unit + ': 자동으로 받지 못했어요. 그 권을 골라 ‘내보내기’를 누르세요.';
+    try {
+      const x = await withCtx(c, () => exportBuild(true));   // exportBuild는 첫 await 전에 S.ch를 잡아 둔다
+      if (!x) return '⚠ ' + c.book + c.work.unit + ': 파일을 만들지 못했어요. 그 권에서 ‘내보내기’를 누르세요.';
+      download(x.fileId + '.js', x.js, 'text/javascript'); await bkPush(x);
+      return '⬇ ' + x.fileId + '.js (' + x.merged.length + '행)';
+    } catch (e) { return '⚠ ' + c.book + c.work.unit + ' 파일 받기 실패: ' + (e && e.message ? e.message : e); }
+  }
+  async function runBooks(onlyFailed, onlyN, smart) {   // ‘계속’이 켜져 있으면 권이 끝날 때마다 다음 권으로 넘어간다
+    paceReset();
+    let r = await autoRun(onlyFailed, onlyN, smart);
+    if (!r || onlyN || onlyFailed || !kpOn()) return;
+    const report = [];
+    for (;;) {
+      if (!r.empty) {
+        let t = r.book + r.work.unit + ': 저장 ' + r.okN + '행' + (r.failed.length ? ', 실패 ' + r.failed.join(', ') + '행' : '');
+        const cb = $('aiGemAutoDl');
+        if (r.okN > 0 && cb && cb.checked) t += ' · ' + await saveBookFile(r.ctx);
+        report.push(t);
+        if (r.stop || r.fatal) break;
+      }
+      // 다음 권을 찾는 동안에도 ‘실행 중’으로 두어 두 번 시작되지 않게 하고, ‘멈추기’가 먹게 한다
+      auto.run = true; auto.stop = false; ov.classList.add('ai-running'); $('aiAutoGo').textContent = '멈추기';
+      const next = await nextBookCtx(r.work, r.book);
+      if (next) { const until = Date.now() + pace.gap * 1000; while (Date.now() < until && !auto.stop) await sleep(400); }
+      const stopped = auto.stop;
+      auto.run = false; ov.classList.remove('ai-running'); $('aiAutoGo').textContent = '코딩';
+      if (!next || stopped) break;
+      r = await autoRun(false, undefined, smart, next);
+      if (!r) break;
+    }
+    if (report.length) qMsg((r && r.fatal ? '중단했어요.' : r && r.stop ? '멈췄어요.' : '끝났어요.') + '\n' + report.join('\n') + '\n파일을 직접 받으려면 그 권을 고르고 ‘내보내기’를 누르세요.');
   }
   async function startAuto(onlyFailed, onlyN, smart) {
     gemSave();
@@ -12123,8 +12320,10 @@ function goToLine(viewId, idx) {
     if (pf.status === 404 && gemCfg().rotate) { for (const id of gemPool()) { if (id === pf.model) continue; const r2 = await gemPing(id); if (r2.ok) { gemModelSet(id); gemSave(); pf = r2; break; } } }
     keyRes(pf);
     if (pf.block) { $('aiSettings').open = true; qMsg(pf.msg); return; }
-    autoRun(onlyFailed, onlyN, smart).catch(e => { auto.run = false; auto.lockSet = null; auto.lockKey = ''; ov.classList.remove('ai-running'); $('aiAutoGo').textContent = '코딩'; progEnd({ fatal: true }); qMsg('자동 코딩 중 오류가 나서 멈췄어요: ' + (e && e.message ? e.message : e)); });
+    runBooks(onlyFailed, onlyN, smart).catch(e => { auto.run = false; auto.lockSet = null; auto.lockKey = ''; ov.classList.remove('ai-running'); $('aiAutoGo').textContent = '코딩'; progEnd({ fatal: true }); qMsg('자동 코딩 중 오류가 나서 멈췄어요: ' + (e && e.message ? e.message : e)); });
   }
+  { const kb = $('aiAutoKeep'); if (kb) { const paint = () => kb.setAttribute('aria-pressed', kpOn() ? 'true' : 'false'); paint();
+    kb.addEventListener('click', () => { if (auto.run) { qMsg('코딩이 도는 중에는 바꿀 수 없어요. 멈춘 뒤에 눌러 주세요.'); return; } try { localStorage.setItem('aiAutoKeep', kpOn() ? '0' : '1'); } catch (e) {} paint(); }); } }
   $('aiAutoGo').addEventListener('click', () => {
     if (auto.run) { autoStop(); return; }
     if (!gemCfg().key) { $('aiSettings').open = true; $('aiGemKey').focus(); qMsg('API 키가 없어요. 아래 설정에 Gemini 키를 넣어 주세요.'); return; }
@@ -12668,6 +12867,10 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <style id="sj-patch-css">
+#aiOverlay #aiAutoKeep{flex:0 0 auto}
+#aiOverlay #aiAutoKeep[aria-pressed="true"]{border-color:var(--accent,#8a6a26);color:var(--accent,#8a6a26)}
+#aiOverlay #aiAutoKeep[aria-pressed="false"]{opacity:.65}
+#aiOverlay.ai-running #aiAutoKeep{pointer-events:none;opacity:.5}
 /* 구절 내보내기 창(9999) 위에도 드롭다운 목록이 보이게 */
 .mac-dd-menu{z-index:10000!important}
 .sj-cite-btn{margin-left:8px;border:1px solid var(--border);background:var(--card-bg);color:var(--text-sub);border-radius:999px;font-size:.72rem;padding:2px 10px;cursor:pointer}
@@ -12703,6 +12906,111 @@ if ('serviceWorker' in navigator) {
 .mac-ng-lg i.unc{background:var(--ok-light);border:1px solid color-mix(in srgb,var(--ok) 55%,transparent)}
 .mac-ng-unc{border:1px solid var(--ok);background:var(--ok-light);color:var(--ok);border-radius:8px;font-size:12px;padding:3px 10px;cursor:pointer;margin-right:8px}
 .ai-q.is-locked{opacity:.6}
+/* 버튼·드롭다운 공통 모양 */
+.sj-btn,.vocab-backup-btn,#aiOverlay .ai-btn,.mac-ng-unc{border-radius:8px!important;font-size:13px!important;font-weight:600;min-height:34px;cursor:pointer}
+.sj-btn,.vocab-backup-btn,#aiOverlay .ai-btn:not(.ai-primary){border:1px solid var(--border)!important;background:var(--card-bg);color:var(--text-main)}
+.sj-btn:hover,.vocab-backup-btn:hover,#aiOverlay .ai-btn:not(.ai-primary):hover{border-color:var(--accent)!important}
+.sj-btns .sj-btn{flex:1}
+select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid var(--border)!important;min-height:34px;font-size:13px}
+.sj-card{max-height:calc(100dvh - 32px);overflow-y:auto}
+.sj-h4{margin:14px 0 8px;padding-top:12px;border-top:1px solid var(--border);font-size:.9rem}
+
+/* 코딩 목록 행: 자동·재코딩·삭제는 ⋯ 안으로 */
+#aiOverlay #aiQ .ai-q .qm{display:none;gap:4px;align-items:center;flex:none}
+#aiOverlay #aiQ .ai-q.qm-open .qm{display:flex}
+#aiOverlay #aiQ .ai-q [data-act="more"]{width:var(--ai-h);height:var(--ai-h);min-height:0;padding:0;font-size:14px;line-height:1;border-radius:var(--ai-r);color:var(--text-sub);background:color-mix(in srgb,var(--text-faint) 14%,transparent);border:1px solid transparent}
+#aiOverlay #aiQ .ai-q.qm-open [data-act="more"]{color:var(--accent)}
+.ai-overlay[data-how="plain"] .ai-q [data-act="more"]{display:none!important}
+@media(max-width:640px){
+#aiOverlay #aiQ .ai-q{grid-template-columns:auto auto 1fr auto auto auto;grid-template-areas:"n s . mo go x" "t t t t t t" "a a a a a a"}
+#aiOverlay #aiQ .ai-q .qm{grid-area:a;justify-content:flex-end}
+#aiOverlay #aiQ .ai-q [data-act="more"]{grid-area:mo}
+}
+/* 코딩 탭 행도 원문 탭처럼: 번호 · 원문 · 상태 · ✕ 만 (행별 코딩·자동·재코딩·삭제·⋯ 버튼은 숨김) */
+#aiOverlay #aiQ .ai-q :is(.qm,.qa,[data-act="more"],[data-act="go"],[data-act="auto"],[data-act="force"],[data-act="del"]){display:none!important}
+.ai-overlay:not([data-how="plain"]) #aiQ .ai-q .qs.ok,.ai-overlay:not([data-how="plain"]) #aiQ .ai-q .qs.done{background:transparent;box-shadow:none;min-width:0;padding:3px 2px;font-weight:500}
+.ai-overlay:not([data-how="plain"]) #aiQ .ai-q .qs.done{color:var(--text-sub)}
+.ai-overlay:not([data-how="plain"]) #aiQ .ai-q.is-done .qt{cursor:text}
+.ai-overlay:not([data-how="plain"]) #aiQInfo [data-act="clearmine"]{display:none!important}   /* 위 경고 배너의 ‘삭제’와 같은 기능이라 숨김 (원문 탭과 동일) */
+#aiQ .ai-q .qs.qs-tap{cursor:pointer}
+#aiQ .ai-q .qs.qs-tap:hover{color:var(--accent)}
+/* 내보내기 미리보기 */
+#sjPrev{width:100%;box-sizing:border-box;min-height:9rem;max-height:40vh;resize:vertical;margin:.25rem 0 .5rem;padding:.5rem .6rem;font:13px/1.6 var(--sans,system-ui);color:inherit;background:transparent;border:1px solid var(--border,#ddd3b8);border-radius:8px;white-space:pre;overflow:auto}
+</style>
+<style id="sj-clean-css">
+/* ===== 정리 레이어 (맨 마지막): 단색 · 윤곽선 · 움직임 최소화 =====
+   금색 그라데이션, 큰 그림자, 떠오르는 애니메이션, 그림 표지를 걷고 한 가지 포인트색만 쓴다.
+   이 블록을 통째로 지우면 이전 모양으로 돌아간다. */
+:root{
+  --radius-sm:6px;--radius-md:8px;--radius-lg:10px;
+  --sans:"Pretendard Variable",Pretendard,system-ui,-apple-system,"Segoe UI","Noto Sans","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Hebrew",sans-serif;
+  --shadow-sm:none;--shadow-md:0 1px 2px rgba(16,20,30,.06);--shadow-lg:0 12px 32px -12px rgba(16,20,30,.3);--soft-shadow:none;--gilt:var(--accent);
+}
+:root:not([data-theme="dark"]){
+  --bg:#fafaf8;--bg-alt:#f2f2ee;--card-bg:#fff;--border:#dcdcd5;--border-soft:#e8e8e2;
+  --text-main:#1b1d23;--text-sub:#555a67;--text-faint:#8a8f9b;
+  --accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--on-accent:#fff;
+}
+:root[data-theme="dark"]{
+  --bg:#121316;--bg-alt:#181a1f;--card-bg:#1c1e24;--border:#33363f;--border-soft:#272a32;
+  --text-main:#e9e9e6;--text-sub:#a0a4b0;--text-faint:#767b88;
+  --accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--on-accent:#0d1626;
+  --shadow-lg:0 12px 32px -12px rgba(0,0,0,.6);
+}
+/* 그라데이션 버튼 → 단색 */
+.controls-row button.active,.jump-nav button.active,.vocab-save-btn.saved,.vocab-flash-start-btn,.vocab-quiz-btn,.vocab-flash-modal-nav-btn.primary,
+.quiz-dir-btn.active,.quiz-start-btn,.quiz-result-actions button,.cs-cta,.mac-tile.ready,.vocab-rate-btn.yes,.ai-primary,.ai-primary:hover:not(:disabled),
+.ai-btn.ai-primary,.ai-btn.ai-primary:hover:not(:disabled),#aiOverlay .ai-btn.ai-primary,#aiOverlay .ai-btn.ai-primary:hover:not(:disabled),
+:root[data-theme="dark"] .ai-btn.ai-primary,:root[data-theme="dark"] #aiOverlay .ai-btn.ai-primary,:root[data-theme="dark"] .controls-row button.active,
+:root:not([data-theme="dark"]) .controls-row button.active,.ai-num,:root:not([data-theme="dark"]) .ai-num,.mac-dd-item.hi,.mac-ng-cell.sel,.mac-ng-cell.sel:hover,
+.mac-ng-foot button.go,:root[data-theme="dark"] .mac-ng-foot button.go,#artPeekBtn{
+  background:var(--accent)!important;background-image:none!important;color:var(--on-accent)!important;border-color:transparent!important;box-shadow:none!important;text-shadow:none!important;
+}
+#aiOverlay #aiExpDl.ai-btn.ai-primary,#aiOverlay #aiExpDl.ai-btn.ai-primary:hover:not(:disabled){background:transparent!important;color:var(--accent-dark)!important;border:1px solid var(--accent)!important}
+/* 머리글·바닥글 */
+.site-header{background:var(--bg)!important;-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom:1px solid var(--border)!important}
+.brand-mark{background:var(--text-main)!important;color:var(--bg)!important;border:0;border-radius:6px;box-shadow:none!important;transform:none!important}
+.brand-text{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--text-main)}
+.site-nav-link{border-radius:6px;min-height:36px;background:transparent;border:1px solid var(--border);color:var(--text-sub)}
+.site-nav-link:hover{background:var(--bg-alt);border-color:var(--border);color:var(--text-main)}
+.site-footer{border-top:1px solid var(--border)!important;background:none!important;padding-top:28px}
+.site-footer p{color:var(--text-faint);font-size:12px;line-height:1.6}
+.site-footer a{font-size:13px;color:var(--text-sub);text-decoration:none;margin:0 8px}
+.site-footer a:hover{color:var(--text-main);text-decoration:underline}
+#view-hub h1{font-size:38px;font-weight:700;letter-spacing:-.01em}
+#view-hub h1::after,.hub-kicker::before{display:none!important}
+.hub-kicker{font-style:normal}
+.shelf-group{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--text-faint)}
+.shelf-group::after{background:var(--border-soft)!important}
+/* 읽기 화면 · 패널 · 창 */
+.greek-line{border:1px solid var(--border-soft)!important;border-radius:8px!important;box-shadow:none!important;animation:none!important}
+.greek-line:hover{border-color:var(--border)!important;box-shadow:none!important}
+.info-panel-inner{border:1px solid var(--border)!important;border-radius:10px!important;box-shadow:none!important}
+.word-sheet .info-panel-inner{border-radius:14px 14px 0 0!important;box-shadow:0 -8px 28px -12px rgba(16,20,30,.28)!important}
+.book-badge{border-radius:6px}
+#aiOverlay{-webkit-backdrop-filter:none;backdrop-filter:none}
+#aiOverlay .ai-card{border:1px solid var(--border)!important;border-radius:12px!important;box-shadow:var(--shadow-lg)!important}
+#aiOverlay .ai-step{border:1px solid var(--border-soft)!important;border-radius:10px!important;box-shadow:none!important}
+#aiOverlay .ai-step > .ai-step-h{border-radius:10px 10px 0 0}
+#aiOverlay .ai-f input,#aiOverlay .ai-f select,#aiOverlay .ai-btn{border-radius:8px}
+.art-pick-btn{background:var(--card-bg);color:var(--text-main);border:1px solid var(--border);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+#artPicker{background:var(--card-bg);border:1px solid var(--border);border-radius:10px;box-shadow:var(--shadow-lg);-webkit-backdrop-filter:none;backdrop-filter:none}
+.art-opt.on,.art-opt:hover{background:var(--accent-light)}
+/* 움직임 · 떠오름 제거 */
+#view-hub.active .hub-header,#view-hub.active .bookshelf>*,body[data-nav="fwd"] .view.active,body[data-nav="back"] .view.active,#artPicker:not([hidden]),#aiOverlay.show,#aiOverlay.show .ai-card{animation:none!important}
+#view-hub .shelf:hover,.mac-tile:hover,.mac-tile.ready:hover,.mac-tile:active{transform:none!important}
+.mac-tile{transition:border-color .15s,color .15s!important}
+.legend .dot.ready{background:var(--accent)!important}
+.legend .dot.pending{background:var(--border)!important}
+.shelf-body-inner .legend{border-top:0}
+.shelf-set-btn{border-radius:6px}
+:root:not([data-theme="dark"]) #view-iliad1,:root:not([data-theme="dark"]) #view-iliad6,:root:not([data-theme="dark"]) #view-iliad24,:root:not([data-theme="dark"]) #view-meta1,:root:not([data-theme="dark"]) #view-meta14,:root:not([data-theme="dark"]) #view-sanguo1,:root:not([data-theme="dark"]) #view-genesis1,:root:not([data-theme="dark"]) #view-cid1,:root:not([data-theme="dark"]) #view-lusiadas1,:root:not([data-theme="dark"]) #view-comingsoon{--accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--border:#dcdcd5;--border-soft:#e8e8e2}
+:root[data-theme="dark"] #view-iliad1,:root[data-theme="dark"] #view-iliad6,:root[data-theme="dark"] #view-iliad24,:root[data-theme="dark"] #view-meta1,:root[data-theme="dark"] #view-meta14,:root[data-theme="dark"] #view-sanguo1,:root[data-theme="dark"] #view-genesis1,:root[data-theme="dark"] #view-cid1,:root[data-theme="dark"] #view-lusiadas1,:root[data-theme="dark"] #view-comingsoon{--accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--border:#33363f;--border-soft:#272a32}
+:root #aiOverlay{--ai-link-c:var(--accent-dark)}
+:root:not([data-theme="dark"]) .ai-seg button.on,#aiOverlay #aiAutoKeep[aria-pressed="true"]{color:var(--accent-dark)}
+#view-hub .shelf,#view-hub #shelfGenesis,#view-hub #shelfIliad{border:0;border-radius:14px;box-shadow:0 10px 30px -14px rgba(20,22,30,.35);overflow:hidden}
+#view-hub .shelf-body-inner{background:var(--bg-alt)}
+.mac-tile{transition:border-color .15s,color .15s,background .15s!important}
 </style>
 <script id="sj-patch-js">
 /* ===== 서재 추가 모듈: ③ 학습 아웃풋(인용 복사·2단 대역·Anki) / ④ 신뢰도·후원 ===== */
@@ -12792,16 +13100,19 @@ var S = null;
 function ensureDlg() {
   if ($('#sjExpOv')) return;
   var d = document.createElement('div'); d.id = 'sjExpOv'; d.className = 'sj-ov';
-  d.innerHTML = '<div class="sj-card" role="dialog" aria-modal="true" aria-label="구절 내보내기"><button class="sj-x" type="button" aria-label="닫기">×</button><h3>구절 내보내기</h3><p class="sj-cite" id="sjCite"></p>' +
-    '<div class="sj-row"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label><button type="button" class="sj-link" id="sjAll">권 전체 선택</button></div>' +
+  d.innerHTML = '<div class="sj-card" role="dialog" aria-modal="true" aria-label="인용·내보내기"><button class="sj-x" type="button" aria-label="닫기">×</button><h3>인용·내보내기</h3><p class="sj-st" id="sjNone">구절은 작품의 권 화면에서 열면 내보낼 수 있어요.</p><div id="sjPass"><p class="sj-cite" id="sjCite"></p>' +
+    '<div class="sj-row"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label><button type="button" class="sj-btn" id="sjAll">권 전체</button></div>' +
     '<div class="sj-row"><label>번역 <select id="sjTr"><option value="mine">내 번역만</option><option value="mine-app">내 번역 (없으면 앱 번역)</option><option value="app">앱 번역</option><option value="none">원문만</option></select></label></div>' +
-    '<div class="sj-row sj-btns"><button type="button" id="sjCopy">📋 인용 복사</button><button type="button" id="sjMd">⬇ .md</button><button type="button" id="sjDocx">⬇ .docx</button></div><p class="sj-st" id="sjSt" aria-live="polite"></p></div>';
+    '<div class="sj-row"><label>미리보기 <select id="sjPv"><option value="copy">인용 복사</option><option value="md">.md</option><option value="docx">.docx (표)</option></select></label></div><textarea id="sjPrev" readonly aria-label="내보내기 미리보기" dir="auto"></textarea>' +
+    '<div class="sj-row sj-btns"><button type="button" class="sj-btn" id="sjCopy">인용 복사</button><button type="button" class="sj-btn" id="sjMd">.md</button><button type="button" class="sj-btn" id="sjDocx">.docx</button></div><p class="sj-st" id="sjSt" aria-live="polite"></p></div>' +
+    '<h4 class="sj-h4">단어장 (Anki)</h4><div class="sj-row"><label>범위 <select id="sjScope"></select></label></div><div class="sj-row sj-btns"><button type="button" class="sj-btn" data-k="tsv">.tsv</button><button type="button" class="sj-btn" data-k="csv">.csv</button></div><p class="sj-st" id="sjAnkiSt" aria-live="polite"></p></div>';
   document.body.appendChild(d);
   d.addEventListener('click', function (e) { if (e.target === d || e.target.className === 'sj-x') d.classList.remove('show'); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.classList.remove('show'); });
   ['sjFrom', 'sjTo', 'sjTr'].forEach(function (id) { $('#' + id).addEventListener('change', function () { if (id === 'sjFrom' && +$('#sjTo').value < +$('#sjFrom').value) $('#sjTo').value = $('#sjFrom').value; if (id === 'sjTo' && +$('#sjTo').value < +$('#sjFrom').value) $('#sjFrom').value = $('#sjTo').value; refresh(); }); });
   $('#sjAll').onclick = function () { $('#sjFrom').value = 0; $('#sjTo').value = S.lines.length - 1; refresh(); };
-  $('#sjCopy').onclick = doCopy; $('#sjMd').onclick = doMd; $('#sjDocx').onclick = doDocx;
+  $('#sjPv').addEventListener('change', refresh); $('#sjCopy').onclick = doCopy; $('#sjMd').onclick = doMd; $('#sjDocx').onclick = doDocx;
+  d.querySelectorAll('[data-k]').forEach(function (b) { b.onclick = function () { var st = function (t) { $('#sjAnkiSt').textContent = t; }; ankiDownload(ankiScopes(), b.getAttribute('data-k'), st).catch(function (er) { st('내보내지 못했어요: ' + er.message); }); }; });
 }
 function trMode() { return $('#sjTr').value; }
 function getRows() {
@@ -12819,11 +13130,30 @@ function citeOf(rows) {
   var c = f(S.book, a); return rows.length > 1 && z !== a ? c + '–' + z.replace(/^\d+[-–]/, '') : c;
 }
 function status(t) { $('#sjSt').textContent = t; }
-function refresh() { var r = getRows(); $('#sjCite').textContent = citeOf(r) + ' · ' + r.length + '행'; status(''); }
-function doCopy() {
-  var r = getRows(), c = citeOf(r), m = trMode(), tr = r.map(function (x) { return x.tr; }).filter(Boolean);
+function copyText2(r) {
+  var c = citeOf(r), m = trMode(), tr = r.map(function (x) { return x.tr; }).filter(Boolean);
   var t = r.map(function (x) { return x.text; }).join('\n') + '\n(' + c + ')';
   if (m !== 'none' && tr.length) t += '\n\n' + tr.join('\n') + '\n(' + (m === 'app' ? '번역' : '내 번역') + ', ' + c + ')';
+  return t;
+}
+function mdText(r) {
+  var c = citeOf(r), has = trMode() !== 'none', cl = function (t) { return String(t).replace(/\|/g, '\\|').replace(/\n/g, ' '); };
+  var rtl = (WORK[S.workKey] || {}).rtl;
+  return '# ' + c + '\n\n' + (has ? '| 원문 | 내 번역 |\n|---|---|\n' : '| 원문 |\n|---|\n') +
+    r.map(function (x) { var o = (rtl ? '<span dir="rtl">' + cl(x.text) + '</span>' : cl(x.text)); return '| ' + x.n + '  ' + o + (has ? ' | ' + cl(x.tr) : '') + ' |'; }).join('\n') + '\n';
+}
+function docxText(r) {
+  var c = citeOf(r), has = trMode() !== 'none';
+  return c + '\n' + (has ? '원문 · ' + c + '\t내 번역' : '원문 · ' + c) + '\n' + r.map(function (x) { return x.n + '  ' + x.text + (has ? '\t' + x.tr : ''); }).join('\n') + '\n서재에서 내보냄 · 번역은 학습자 본인의 것이며 원문 판본은 About & License 페이지를 참고하세요.';
+}
+function refresh() {
+  var r = getRows(); $('#sjCite').textContent = citeOf(r) + ' · ' + r.length + '행'; status('');
+  var k = $('#sjPv').value, pv = $('#sjPrev');
+  pv.value = k === 'md' ? mdText(r) : k === 'docx' ? docxText(r) : copyText2(r);
+  pv.dir = (WORK[S.workKey] || {}).rtl ? 'rtl' : 'auto';
+}
+function doCopy() {
+  var r = getRows(), c = citeOf(r), t = copyText2(r);
   copyText(t).then(function () { status('복사했어요 — 원문 ' + r.length + '행, ' + c); }, function () { status('복사에 실패했어요. 브라우저 권한을 확인해 주세요.'); });
 }
 function fname(c, ext) { return 'seojae_' + c.replace(/[^\w\-.]+/g, '_').replace(/_+/g, '_') + '.' + ext; }
@@ -12839,19 +13169,28 @@ function doDocx() {
   try { download(fname(c, 'docx'), 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', docxBlob(S, r, c, trMode() !== 'none')); status('.docx 파일을 내려받았어요.'); }
   catch (e) { status('docx 생성에 실패했어요: ' + e.message); }
 }
-window.SJ_makeCiteBtn = function (linesArr, containerId, workKey, book, line) {
-  var b = document.createElement('button'); b.type = 'button'; b.className = 'sj-cite-btn'; b.textContent = '❝ 인용·내보내기';
-  b.title = '이 행(과 이어지는 구절)을 인용 표기와 함께 복사하거나 대역 문서로 내려받기';
-  b.addEventListener('click', function (e) {
-    e.stopPropagation(); ensureDlg();
-    S = { lines: linesArr, containerId: containerId, workKey: workKey, book: book };
-    var opts = linesArr.map(function (l, i) { return '<option value="' + i + '">' + esc(lineNo(l.ref)) + '</option>'; }).join('');
-    $('#sjFrom').innerHTML = opts; $('#sjTo').innerHTML = opts;
-    var idx = Math.max(0, linesArr.indexOf(line)); $('#sjFrom').value = idx; $('#sjTo').value = idx;
-    refresh(); $('#sjExpOv').classList.add('show');
-  });
-  return b;
+window.SJ_openExport = function () {   // 지금 보는 권의 구절 + 단어장 Anki를 한 창에서
+  ensureDlg();
+  var ch = STUDY_CHAPTERS.find(function (c) { var v = document.getElementById(c.viewId); return v && v.classList.contains('active'); });
+  var lines = ch && window[ch.dataVar];
+  S = lines && lines.length ? { lines: lines, containerId: ch.containerId, workKey: ch.workKey, book: ch.book } : null;
+  $('#sjPass').hidden = !S; $('#sjNone').hidden = !!S;
+  if (S) {
+    var idx = 0;   // 화면 위쪽에 보이는 첫 행
+    for (var k = 0; k < lines.length; k++) { var el = document.getElementById(ch.containerId + '-line-' + k); if (el && el.getBoundingClientRect().bottom > 90) { idx = k; break; } }
+    var opts = lines.map(function (l, n) { return '<option value="' + n + '">' + esc(lineNo(l.ref)) + '</option>'; }).join('');
+    $('#sjFrom').innerHTML = opts; $('#sjTo').innerHTML = opts; $('#sjFrom').value = idx; $('#sjTo').value = idx; refresh();
+  }
+  $('#sjScope').innerHTML = (S ? '<option value="ch">이 권</option>' : '') + '<option value="all">전체 단어장</option>';
+  $('#sjAnkiSt').textContent = ''; $('#sjExpOv').classList.add('show');
 };
+function ankiScopes() {
+  var d = loadVocabData(), sc = [], one = $('#sjScope').value === 'ch';
+  Object.keys(d).forEach(function (wk) { Object.keys(d[wk]).forEach(function (b) {
+    if (d[wk][b].length && (!one || (wk === S.workKey && String(b) === String(S.book)))) sc.push({ workKey: wk, book: b, items: d[wk][b] });
+  }); });
+  return sc;
+}
 
 /* ---------- ③-3 Anki 내보내기 ---------- */
 async function ankiRows(scopes) {
@@ -12935,7 +13274,7 @@ window.SJ_decoratePanel = function (panel, w, memoKey) {
       var draw = function () {
         var ov = get(); bar.innerHTML = '';
         val.innerHTML = ov ? esc(ov).replace(/\n/g, '<br>') : orig; sec.classList.toggle('mine', !!ov);
-        var b1 = document.createElement('button'); b1.type = 'button'; b1.className = 'sj-link'; b1.textContent = '✎ 내 메모로 수정';
+        var b1 = document.createElement('button'); b1.type = 'button'; b1.className = 'sj-link'; b1.textContent = '내 메모로 수정';
         b1.onclick = edit; bar.appendChild(b1);
         if (ov) { var b2 = document.createElement('button'); b2.type = 'button'; b2.className = 'sj-link'; b2.textContent = '↺ AI 해설로 되돌리기'; b2.onclick = function () { try { localStorage.removeItem(k); } catch (e) {} draw(); }; bar.appendChild(b2); var tag = document.createElement('span'); tag.className = 'sj-mine-tag'; tag.textContent = '내 메모'; bar.appendChild(tag); }
       };
@@ -12960,14 +13299,14 @@ var BOOKS = {
   '삼국지연의': ['三国演义 罗贯中', 'Three Kingdoms Luo Guanzhong Moss Roberts']
 };
 function initFooter() {
-  var k = $('#sjKofi'); if (k) k.href = CFG.kofi;
+  var k = $('#sjKofi'); if (k) { if (CFG.kofi.indexOf('YOUR') < 0) k.href = CFG.kofi; else k.style.display = 'none'; }
   var el = $('#sjBooks'); if (!el) return;
   var tag = CFG.amazonTag && CFG.amazonTag.indexOf('YOUR') < 0 ? '&tag=' + encodeURIComponent(CFG.amazonTag) : '';
   el.innerHTML = Object.keys(BOOKS).map(function (wk) {
     return '<div class="sj-bk"><b>' + esc(wk) + '</b><ul>' + BOOKS[wk].map(function (q) { return '<li><a href="' + CFG.amazonHost + '/s?k=' + encodeURIComponent(q) + tag + '" target="_blank" rel="sponsored noopener noreferrer">' + esc(q) + '</a></li>'; }).join('') + '</ul></div>';
   }).join('');
 }
-initAnki(); initFooter();
+initFooter();
 })();
 
 </script>
@@ -12998,7 +13337,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
         path = '/' + c.workKey + '/' + c.book + '/'; h = '#/' + c.workKey + '/' + c.book;
       }
       document.title = t; setMeta('meta[name="description"]', 'content', d);
-      setMeta('#sjOgTitle', 'content', t); setMeta('#sjOgDesc', 'content', d); setMeta('#sjCanonical', 'href', SITE + path);
+      setMeta('#sjOgTitle', 'content', t); setMeta('#sjOgDesc', 'content', d); if (SITE.indexOf('YOUR') < 0) setMeta('#sjCanonical', 'href', SITE + path);
       if (!/^#embed=/.test(location.hash) && history.replaceState) history.replaceState(null, '', location.pathname + location.search + h);
     } catch (e) {}
   };
