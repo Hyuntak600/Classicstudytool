@@ -269,8 +269,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     --radius-sm: 8px;
     --radius-md: 14px;
     --radius-lg: 20px;
-    --serif: "EB Garamond", "Noto Serif KR", "Times New Roman", serif;
-    --sans: "Pretendard Variable", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --serif: "EB Garamond", "Noto Serif KR", serif;
+    --sans: "Pretendard Variable", "Noto Sans KR", sans-serif;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
@@ -539,7 +539,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     from { opacity: 0; transform: translateY(10px) scale(0.85); }
     to { opacity: 1; transform: translateY(0) scale(1); }
   }
-  .legend { display: flex; gap: 18px; font-size: 12px; color: var(--text-sub); margin: 4px 4px 24px 42px; opacity: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Pretendard Variable", "Noto Sans KR", sans-serif; }
+  .legend { display: flex; gap: 18px; font-size: 12px; color: var(--text-sub); margin: 4px 4px 24px 42px; opacity: 0; font-family: "Pretendard Variable", "Noto Sans KR", sans-serif; }
   .shelf.open .legend { animation: fadeSlideIn 0.5s var(--ease-mac) 0.15s forwards; }
   .legend span { display: inline-flex; align-items: center; gap: 6px; }
   .dot { width: 8px; height: 8px; border-radius: 50%; position: relative; }
@@ -653,6 +653,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   }
   .jump-nav button:hover { background: var(--accent-light); color: var(--accent-dark); }
   .jump-nav button.active { background: var(--accent); color: #fff; }
+  .jump-nav button.jump-end { margin-top: 3px; padding-top: 5px; border-top: 1px solid var(--border-soft); border-radius: 0 0 6px 6px; color: var(--accent-dark); }
   @media (max-width: 640px) {
     .jump-nav { right: 4px; padding: 6px 3px; gap: 2px; max-height: 60vh; }
     .jump-nav button { font-size: 9.5px; padding: 2px 4px; }
@@ -2249,7 +2250,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
      학습 가능/준비 중을 따로 나누지 않고 권 번호 순서대로 한 격자에 놓는다.
      학습 가능한 권은 작품 색(--accent)을 입힌 스쿼클 아이콘, 준비 중인 권은 같은 크기의 회색 아이콘. */
   .mac-picker {
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Pretendard Variable", "Noto Sans KR", sans-serif;
+    font-family: "Pretendard Variable", "Noto Sans KR", sans-serif;
     opacity: 0;
     margin-bottom: 4px;
   }
@@ -3077,7 +3078,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 
   /* 코딩된 정보 보기: 파일에 들어가는 JSON을 그대로 읽는 칸 */
   .ai-viewbox { display: block; width: 100%; box-sizing: border-box; height: 320px; max-height: 60vh; resize: vertical; margin: 8px 0 0; padding: 8px 10px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Noto Sans Mono CJK KR", monospace; font-size: 12px; line-height: 1.55; tab-size: 2; white-space: pre; overflow: auto;
+    font-family: "Noto Sans Mono CJK KR", monospace; font-size: 12px; line-height: 1.55; tab-size: 2; white-space: pre; overflow: auto;
     color: var(--text-main); background: var(--bg); border: 1px solid var(--border); border-radius: 7px; }
   .ai-viewbox:focus { outline: none; border-color: var(--accent); }
   .ai-view .ai-qsend { margin-top: 6px; }
@@ -6052,6 +6053,20 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
     });
     nav.appendChild(btn);
     buttons.push({ idx, btn });
+  }
+  // 맨 아래 ‘끝’ 버튼: 이 권의 마지막 행으로 바로 이동
+  {
+    const lastIdx = linesArr.length - 1, endBtn = document.createElement('button');
+    endBtn.type = 'button'; endBtn.className = 'jump-end'; endBtn.textContent = '끝';
+    const lastRef = linesArr[lastIdx] && linesArr[lastIdx].ref;
+    endBtn.title = '마지막 행' + (lastRef ? ' · ' + fmtRef(lastRef, workKey, book) : '');
+    endBtn.addEventListener('click', () => {
+      const api = window.__lineApi && window.__lineApi[containerId];
+      if (api) api.hydrateRange(Math.max(0, lastIdx - 24), lastIdx);
+      const target = document.getElementById(containerId + '-line-' + lastIdx);
+      if (target) target.scrollIntoView({ block: 'start' });
+    });
+    nav.appendChild(endBtn);
   }
   view.appendChild(nav);
 
@@ -11261,7 +11276,15 @@ function goToLine(viewId, idx) {
     Object.keys(mine).forEach(r => { if (ex[r] !== lineSig(mine[r])) out[r] = mine[r]; });
     return out;
   }
-  function unsavedN() { return Object.keys(freshRows(S.storeKey)).length; }
+  // 정보 추가 창이 열려 있는 동안 1초마다 불리므로, 저장본(__ulVer)·내보낸 기록·권이 그대로면 이전 결과를 쓴다
+  // (예전에는 매번 저장본 전체를 JSON.parse하고 모든 행을 JSON.stringify+해시했다)
+  let _unKey = '', _unVal = 0;
+  function unsavedN() {
+    let ek = ''; try { ek = localStorage.getItem(EXP_KEY) || ''; } catch (e) {}
+    const k = S.storeKey + '|' + __ulVer + '|' + ek;
+    if (k === _unKey) return _unVal;
+    _unVal = Object.keys(freshRows(S.storeKey)).length; _unKey = k; return _unVal;
+  }
   function unsavedSync() {
     const b = $('aiUnsaved'); if (!b || !S.storeKey) return;
     const n = unsavedN(), btn = $('aiUnsavedDl');
@@ -12797,7 +12820,7 @@ document.addEventListener('keydown', e => {
     sel.addEventListener('keydown', e => { if (active && active.owner === sel) return; if (!sel.disabled && (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowDown' || e.key === 'ArrowUp') && !e.altKey && !e.ctrlKey && !e.metaKey) { e.preventDefault(); openIt(); } });
   }
   document.querySelectorAll('select').forEach(enhance);
-  new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => { if (n.nodeType !== 1) return; if (n.tagName === 'SELECT') enhance(n); else if (n.querySelectorAll) n.querySelectorAll('select').forEach(enhance); }))).observe(document.body, { childList: true, subtree: true });
+  new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => { if (n.nodeType !== 1) return; if (n.closest && n.closest('.line-block')) return; if (n.tagName === 'SELECT') enhance(n); else if (n.querySelectorAll) n.querySelectorAll('select').forEach(enhance); }))).observe(document.body, { childList: true, subtree: true });
 
   if (!ov) return;
   /* ② 권·행 번호 추천 목록 (datalist 대체) */
@@ -13023,7 +13046,7 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
    이 블록을 통째로 지우면 이전 모양으로 돌아간다. */
 :root{
   --radius-sm:6px;--radius-md:8px;--radius-lg:10px;
-  --sans:"Pretendard Variable",Pretendard,system-ui,-apple-system,"Segoe UI","Noto Sans","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Hebrew",sans-serif;
+  --sans:"Pretendard Variable",Pretendard,"Noto Sans","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Hebrew",sans-serif;
   --shadow-sm:none;--shadow-md:0 1px 2px rgba(16,20,30,.06);--shadow-lg:0 12px 32px -12px rgba(16,20,30,.3);--soft-shadow:none;--gilt:var(--accent);
 }
 :root:not([data-theme="dark"]){
