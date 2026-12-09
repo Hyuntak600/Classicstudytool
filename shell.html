@@ -11842,7 +11842,7 @@ function goToLine(viewId, idx) {
     tpm: 220000, cpt: 1.8,      // 키·모델당 분당 입력 토큰 상한(실제 250K보다 낮게) · 글자 수→토큰 어림값(글자/1.8, 보수적)
     workersPerKey: 4            // 키 하나당 동시 요청 수. 요청 하나가 오래 걸려서 키 수만큼만 돌리면 한도를 10%도 못 쓴다
   };
-  const GEM_CHUNK = { maxLines: 8, maxWords: 48 };   // 한 요청에 묶는 행 수 상한 · 단어 수 상한 (잘리면 자동으로 절반씩 나눠 다시)
+  const GEM_CHUNK = { maxLines: 3, maxWords: 24 };   // 한 요청에 묶는 행 수 상한 · 단어 수 상한 (잘리면 자동으로 절반씩 나눠 다시)
   const GEM_GREEK = '\n\n[고전 그리스어 형태 분석 원칙 — 위 규칙에 더해 반드시 지킬 것]\n' + [
     '1) 어형을 어간+어미로 먼저 나누고, 증강(ἐ-)·중복(λε-)·호메로스식 무증강형·-σκ- 반복형을 걷어 낸 뒤 lemma를 정한다. lemma는 사전 표제형(동사는 현재 1인칭 단수)으로 쓴다.',
     '2) 불규칙·이형 어간 동사(εἰμί, εἶμι, οἶδα, φημί, λείπω–ἔλιπον–λέλοιπα, φεύγω–ἔφυγον, ἔρχομαι–ἦλθον 등)는 현재·부정과거·완료 어간이 서로 다르다. 어간 교체(e급/o급/영급)를 확인한 뒤 parse를 정하고, principalParts는 확인된 형태만 쓰고 모르면 (미상).',
@@ -11983,8 +11983,8 @@ function goToLine(viewId, idx) {
     words.forEach((x, i) => { if (!x) return; need.forEach(f => { if (!String(x[f] == null ? '' : x[f]).trim()) (lack[f] = lack[f] || []).push(i + 1); }); });
     Object.keys(lack).forEach(f => soft.push(f + ' 누락: ' + lack[f].slice(0, 6).join(',') + '번째'));
     const short = [];
-    words.forEach((x, i) => { if (!x) return; ['background', 'etymology'].forEach(f => { const n = sentN(x[f]); if (n < 3) short.push((i + 1) + '번째(' + (x.g || '?') + ') ' + f + ' ' + n + '문장'); }); });
-    if (short.length) soft.push('background/etymology는 3문장 이상이어야 함: ' + short.slice(0, 5).join('; ') + (short.length > 5 ? ' 외 ' + (short.length - 5) + '건' : ''));
+    words.forEach((x, i) => { if (!x) return; ['background', 'etymology'].forEach(f => { const n = sentN(x[f]); if (n < (f === 'etymology' ? 4 : 3)) short.push((i + 1) + '번째(' + (x.g || '?') + ') ' + f + ' ' + n + '문장'); }); });
+    if (short.length) soft.push('background는 3문장 이상, etymology는 4문장 이상이어야 함: ' + short.slice(0, 5).join('; ') + (short.length > 5 ? ' 외 ' + (short.length - 5) + '건' : ''));
     return { hard, soft };
   }
   function fixSlots(words) {
@@ -12300,7 +12300,7 @@ function goToLine(viewId, idx) {
           const obj = byRef.get(want) || (got.length === rowsB.length ? got[k] : null);
           if (!obj || typeof obj !== 'object' || !Array.isArray(obj.words)) { leftover.push(row); continue; }
           const chk = inRun(() => checkLine(obj, row.t));
-          if (chk.hard.length || (chk.soft.length && !$('aiGemSoft').checked)) { leftover.push(row); continue; }   // 규칙에 못 미치면 한 행씩 다시 (거기에는 재시도·보완 경로가 있다)
+          if (chk.hard.length || chk.soft.length) { leftover.push(row); continue; }   // 규칙에 못 미치면(문장 수 미달 포함) 한 행씩 다시 (거기에는 재시도·보완 경로가 있다)
           const cr = await commitRow(row, obj, want, chk);
           if (!cr.ok && cr.why) markFail(row, cr.why);
         }
