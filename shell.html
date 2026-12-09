@@ -4117,6 +4117,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 .ai-nw-head h4{margin:0}
 .ai-overlay[data-how="plain"] .ai-q.is-done .qt{opacity:1;cursor:text}
 .ai-q.qf-hide{display:none!important}
+#aiOverlay #aiQ .ai-q [data-act="align"]{display:none;grid-area:a;justify-self:end;flex:none;white-space:nowrap;font-size:12.5px}
+#aiOverlay[data-how="plain"] #aiQ .ai-q:is(:focus-within,.al-gap) [data-act="align"]{display:inline-block}
 .ai-qf{display:flex;align-items:center;gap:10px;margin:0 0 8px;padding:6px 10px;border-radius:10px;font-size:12.5px;color:var(--text-main);background:color-mix(in srgb,var(--ok) 10%,transparent);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent)}
 .ai-qf[hidden]{display:none}
 .ai-q .qs.edit{color:var(--text-main);background:color-mix(in srgb,var(--ok) 12%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ok) 45%,transparent)}
@@ -10511,6 +10513,34 @@ function goToLine(viewId, idx) {
     if (qi > i + 1) qi--; else if (qi === i + 1) qi = i;
     return stay.length;
   }
+  function qQuoteOnlyJoin(i) {   // 따옴표만 있는 행(번호 없음): 닫는 따옴표는 윗행 끝, 여는 따옴표는 아랫행 앞으로 붙이고 그 행은 없앤다. 아래 번호는 하나씩 올린다
+    if (typeof auto !== 'undefined' && auto.run) return false;
+    const r = Q[i]; if (!r || r.d || !/^[\s“”‘’«»„「」『』〈〉《》‹›"']+$/.test(String(r.t)) || !String(r.t).trim()) return false;
+    const n = parseInt(r.n, 10); if (!(n > 0)) return false;
+    const nx = Q[i + 1], hasNx = !!(nx && nx.t.trim()), prev = Q.find(x => x !== r && parseInt(x.n, 10) === n - 1 && x.t.trim()) || null;
+    let up = '', down = '', pt = prev ? prev.t : '';
+    for (const c of String(r.t).replace(/\s+/g, '')) {
+      let closing;
+      if (QOPEN_RE.test(c)) closing = false;
+      else if (QCLOSE_RE.test(c)) closing = true;
+      else closing = ((pt + up).split(c).length - 1) % 2 === 1;
+      if (closing && prev) up += c; else down += c;
+    }
+    if (down && !hasNx) return false;   // 여는 따옴표를 붙일 아랫행이 없으면 그대로 둔다
+    if (up) { prev.t = prev.t.replace(/\s+$/, '') + up; prev.d = false; prev.f = false; _qqMoved += up.length; }
+    const chain = nx && parseInt(nx.n, 10) === n + 1 ? qChain(i + 1) : [];
+    if (down) {   // 아랫행을 이 행으로 끌어올린다 (‘’245 와 같은 방식)
+      r.t = (down + nx.t.replace(/^\s+/, '')).normalize('NFC'); r.d = false; r.f = false;
+      chain.forEach(j => { Q[j].n = String(parseInt(Q[j].n, 10) - 1); Q[j].d = false; Q[j].f = false; Q[j].reviewed = false; });
+      Q.splice(i + 1, 1);
+      if (qi > i + 1) qi--; else if (qi === i + 1) qi = i;
+    } else {
+      if (nx && parseInt(nx.n, 10) === n + 1) [i + 1].concat(chain).forEach(j => { Q[j].n = String(parseInt(Q[j].n, 10) - 1); Q[j].d = false; Q[j].f = false; Q[j].reviewed = false; });
+      Q.splice(i, 1);
+      if (qi > i) qi--; else if (qi === i) qi = Math.max(0, Math.min(i, Q.length - 1));
+    }
+    return true;
+  }
   function qLeadStrip(r) {
     if (!r || r.d) return false;
     const n = parseInt(r.n, 10); if (!(n > 0)) return false;
@@ -10669,6 +10699,7 @@ function goToLine(viewId, idx) {
     d.classList.toggle('is-stripped', !!(r.strip && r.t.trim()));
     { const tap = qMode() === 'ai' && !!inf && inf.found && !inf.plain && !!r.t.trim() && (st[1] === 'ok' || st[1] === 'done' || (st[1] === 'redo' && r.force)); s.classList.toggle('qs-tap', tap); if (tap && !(r.strip && r.t.trim())) s.title = r.force ? '눌러서 다시 코딩 취소' : '눌러서 이 행 다시 코딩'; }   // 상태 글자를 누르면 재코딩 켜기/끄기 (행마다 버튼을 두지 않는다)
     d.classList.toggle('on', i === qi);
+    { const a = parseInt(r.n, 10), b = i > 0 ? parseInt(Q[i - 1].n, 10) : NaN; d.classList.toggle('al-gap', !!r.t.trim() && b > 0 && a !== b + 1); }   // 번호가 끊긴 행
     d.classList.toggle('is-done', st[1] === 'done' || (st[1] === 'ok' && !!inf && inf.found));
     d.classList.toggle('is-redo', st[1] === 'redo');
     const t = d.querySelector('.qt'); if (t) t.readOnly = false;   // 서재 패치: 코딩된 행도 원문 탭처럼 바로 고친다 (고치면 아래 input 핸들러가 재코딩 대상으로 표시)
@@ -10711,6 +10742,7 @@ function goToLine(viewId, idx) {
     el.hidden = false;
   }
   function qRender(focusI, caret) {
+    { let qo = 0; _qqMoved = 0; for (let i = 0; i < Q.length; i++) { if (qQuoteOnlyJoin(i)) { qo++; i--; } } if (qo) { qSave(); try { qMsg('따옴표만 있던 행 ' + qo + '개를 윗행·아랫행에 붙였어요.'); } catch (e) {} } }
     { _qqMoved = 0; let jn = 0; for (let i = 0; i < Q.length - 1; i++) { if (qQuoteNumJoin(i) >= 0) { jn++; i--; } } if (jn) { qSave(); try { qMsg('따옴표 옆에 붙은 행 번호 ' + jn + '개를 지우고 아랫행을 올렸어요.'); } catch (e) {} } }
     { _qqMoved = 0; _qqOnly = 0; const k = Q.filter(qLeadStrip).length; if (k) { qSave(); try { const nums = k - _qqOnly; qMsg([nums > 0 ? '줄 앞에 붙은 행 번호를 자동으로 지웠어요 (' + nums + '행).' : '', _qqMoved ? '닫는 따옴표 ' + _qqMoved + '개를 윗행 끝으로 옮겼어요.' : ''].filter(Boolean).join(' ')); } catch (e) {} } }
     qEl.textContent = '';
@@ -10733,7 +10765,9 @@ function goToLine(viewId, idx) {
       const au = document.createElement('button'); au.type = 'button'; au.className = 'ai-link'; au.dataset.act = 'auto'; au.textContent = '자동'; au.title = '이 행만 자동 코딩 (실패했거나 다시 하고 싶은 행)';
       const qm = document.createElement('span'); qm.className = 'qm'; qm.append(au, qa);
       const mo = document.createElement('button'); mo.type = 'button'; mo.className = 'ai-link'; mo.dataset.act = 'more'; mo.textContent = '⋯'; mo.title = '자동 · 재코딩 · 삭제'; mo.setAttribute('aria-label', '더보기');
-      d.append(n, t, s, qm, mo, go, x); frag.appendChild(d); paintQ(d, i);
+      const al = document.createElement('button'); al.type = 'button'; al.className = 'ai-link'; al.dataset.act = 'align'; al.textContent = '번호 정렬'; al.title = '이 행부터 아래 번호를 차례로 다시 매기기';
+      al.addEventListener('pointerdown', e => e.preventDefault()); al.addEventListener('mousedown', e => e.preventDefault());   // 누르는 순간 입력칸 포커스가 빠져 버튼이 숨지 않게
+      d.append(n, t, s, qm, mo, go, al, x); frag.appendChild(d); paintQ(d, i);
     });
     qEl.appendChild(frag);
     qInfoBar();
@@ -10891,8 +10925,24 @@ function goToLine(viewId, idx) {
   function qFixQuotes(arr) {
     const OPEN = /[“‘«„「『〈《‹]/, CLOSE = /[”’»」』〉》›]/, a = arr.map(s => String(s == null ? '' : s));
     let moved = 0, open = false;
+    const QONLY = /^[\s“”‘’«»„「」『』〈〉《》‹›"']*[“”‘’«»„「」『』〈〉《》‹›"'][\s“”‘’«»„「」『』〈〉《》‹›"']*$/;
     for (let i = 0; i < a.length; i++) {
       let t = a[i];
+      if (QONLY.test(t)) {   // 따옴표만 있는 행: 닫는 따옴표는 윗행 끝으로, 여는 따옴표는 아랫행 앞으로 (‘’ 처럼 섞여 있어도 글자마다 가른다)
+        let up = '', down = '';
+        for (const c of t.replace(/\s+/g, '')) {
+          if (OPEN.test(c)) down += c;
+          else if (CLOSE.test(c)) up += c;
+          else if (c === '"' && open) { up += c; open = false; }
+          else down += c;
+        }
+        let k = i - 1; while (k >= 0 && !a[k].trim()) k--;   // 앞에서 이미 비워진 행은 건너뛰고 그 위의 글 있는 행으로
+        if (up && k < 0) { down = up + down; up = ''; }
+        if (up) { a[k] = a[k].replace(/\s+$/, '') + up; moved += up.length; up = ''; }
+        if (down && i < a.length - 1) { a[i + 1] = down + a[i + 1].replace(/^\s+/, ''); moved += down.length; down = ''; }
+        if (/"/.test(down)) open = true;   // 옮길 곳이 없어 남은 곧은 여는 따옴표
+        a[i] = up + down; continue;
+      }
       if (i > 0) {
         let lead = '';
         for (;;) {
@@ -10934,6 +10984,7 @@ function goToLine(viewId, idx) {
     let pend = null, found = 0; const ent = [];
     lines.forEach(s => {
       if (/^\d{1,4}$/.test(s)) { pend = parseInt(s, 10); return; }
+      { const qm = s.match(QNUMONLY_RE); if (qm) { ent.push({ n: null, t: qm[2] }); pend = parseInt(qm[3], 10); return; } }   // ‘’50 : 따옴표는 윗행·아랫행으로 보내고 50은 다음 줄의 번호로
       const m = s.match(NUMPFX) || s.match(/^\s*(\d{1,4})(?=\p{L})/u);   // 번호가 글자에 바로 붙은 줄(555ὣς…)도 번호로 읽는다
       if (m) { ent.push({ n: parseInt(m[1], 10), t: s.slice(m[0].length).trim() }); found++; }
       else { ent.push({ n: pend, t: s }); if (pend) found++; }
@@ -10959,6 +11010,7 @@ function goToLine(viewId, idx) {
     else if (b.dataset.act === 'auto') qAutoOne(i);
     else if (b.dataset.act === 'force') qForce(i);
     else if (b.dataset.act === 'del') qDelLocal(i);
+    else if (b.dataset.act === 'align') qAlign(i);
     else if (b.dataset.act === 'more') b.closest('.ai-q').classList.toggle('qm-open');
     else {
       Q.splice(i, 1); if (qi === i) qi = -1; else if (qi > i) qi--; qSave();
@@ -11005,6 +11057,68 @@ function goToLine(viewId, idx) {
   $('aiQClearEvery').addEventListener('click', () => qClearAll('all'));
   $('aiAutoClear').addEventListener('click', () => qClearAll('saved'));
   $('aiAutoClearEvery').addEventListener('click', () => qClearAll('all'));
+  // 서재 패치: 번호 정렬 — 고른 행부터 아래를 연속 번호로 다시 매긴다. 이 브라우저에 ‘원문만’ 저장된 행은 저장 번호도 함께 옮긴다.
+  async function qAlign(i) {
+    if (qMode() !== 'plain' || isNaN(S.book) || S.loading || busyMsg()) return;
+    if (auto.run) { qMsg('자동 코딩이 진행 중이에요. 끝나거나 멈춘 뒤에 눌러 주세요.'); return; }
+    if (qfOn()) { qMsg('고른 행만 보는 중이에요. ‘전체 보기’를 누른 뒤 정렬해 주세요.'); return; }
+    const first = Q[i]; if (!first || !first.t.trim()) return;
+    const prev = i > 0 ? parseInt(Q[i - 1].n, 10) : NaN;
+    const ans = prompt('이 행의 번호는? 아래 행들은 이어서 매겨요.', String(prev > 0 ? prev + 1 : parseInt(first.n, 10) || 1));
+    if (ans === null) return;
+    const start = /^\s*\d+\s*$/.test(ans) ? parseInt(ans, 10) : 0;
+    if (!(start > 0)) { qMsg('번호를 숫자로 못 읽었어요.'); return; }
+    const rows = Q.slice(i).filter(r => r.t.trim());
+    const above = new Set(Q.slice(0, i).filter(r => r.t.trim()).map(r => parseInt(r.n, 10)));
+    const ob = (S.ch && (window.__origBaseRefs || {})[S.ch.dataVar]) || new Set();
+    const norm = t => t.normalize('NFC').trim().split(/\s+/).join(' ');
+    const same = (a, b) => isSanguo() ? Array.from(a).filter(c => !PUNCT.test(c)).join('') === b.replace(/\s+/g, '') : norm(a) === norm(b);
+    const moves = rows.map((r, k) => {
+      const from = parseInt(r.n, 10), to = start + k, l = from > 0 ? lineByNo(from) : null;
+      const saved = (from !== to && l && l.plain && same(r.t, qExistRaw(from))) ? l : null;   // 이 목록 행이 그대로 저장돼 있는 경우만
+      return { r, from, to, saved };
+    });
+    const changed = moves.filter(m => m.from !== m.to);
+    if (!changed.length) { qMsg('번호가 이미 맞아요.'); return; }
+    const clash = changed.find(m => above.has(m.to));
+    if (clash) { qMsg(clash.to + '행이 위에 이미 있어 정렬할 수 없어요. 시작 번호를 확인해 주세요.'); return; }
+    const coded = changed.find(m => { const l = lineByNo(m.to); return l && !l.plain; });
+    if (coded) { qMsg(coded.to + '행은 이미 코딩된 행이라 정렬할 수 없어요. 시작 번호를 확인해 주세요.'); return; }
+    const leaving = new Set(moves.filter(m => m.saved).map(m => m.saved.ref));
+    const over = changed.filter(m => { const l = lineByNo(m.to); return l && !leaving.has(l.ref) && !same(m.r.t, qExistRaw(m.to)); }).map(m => m.to);
+    const nSaved = moves.filter(m => m.saved).length;
+    if (!confirm(changed.length + '개 행의 번호를 바꿔요 (' + start + '~' + (start + rows.length - 1) + ').\n예: ' + changed[0].from + ' → ' + changed[0].to
+      + (nSaved ? '\n저장해 둔 원문 ' + nSaved + '행의 번호도 함께 옮겨요.' : '')
+      + (over.length ? '\n' + over.slice(0, 5).join(', ') + (over.length > 5 ? ' …' : '') + '행에 저장된 다른 원문이 있어요. 새 원문으로 바뀔 수 있어요.' : ''))) return;
+    let kept = 0;
+    if (nSaved) {
+      const store = loadUserLines(), keys = [S.storeKey, S.ch ? 'draft:' + S.ch.workKey + ':' + S.ch.book : null].filter(Boolean);
+      const gone = new Set(), put = new Map();
+      moves.forEach(m => {
+        if (!m.saved) return;
+        const ref = refOf(m.to);
+        put.set(ref, Object.assign(JSON.parse(JSON.stringify(m.saved)), { ref }));
+        if (ob.has(m.saved.ref)) kept++; else gone.add(m.saved.ref);
+      });
+      keys.forEach(k => { if (store[k]) { gone.forEach(ref => delete store[k][ref]); put.forEach((v, ref) => delete store[k][ref]); } });
+      const bag = (store[S.storeKey] = store[S.storeKey] || {});
+      put.forEach((v, ref) => { bag[ref] = v; });
+      if (!saveUserLines(store)) { qMsg('저장하지 못해서 번호를 바꾸지 않았어요. 브라우저 저장 공간을 확인해 주세요.'); return; }
+      const dropped = Array.from(gone).filter(ref => !put.has(ref));
+      if (S.ch && dropped.length) {   // 파일로 받아 둔 행이 옛 번호에 남지 않게
+        const dv = S.ch.dataVar, fid = CHAPTER_DATA_IDS[dv], keep = l => !(l && dropped.indexOf(l.ref) >= 0);
+        if (__baseLines[dv]) __baseLines[dv] = __baseLines[dv].filter(keep);
+        if (window.__RAW_CHAPTER_DATA && Array.isArray(window.__RAW_CHAPTER_DATA[fid])) window.__RAW_CHAPTER_DATA[fid] = window.__RAW_CHAPTER_DATA[fid].filter(keep);
+      }
+      for (const ref of dropped) { try { await bkDrop(ref); } catch (e) {} }
+    }
+    moves.forEach(m => { if (m.from !== m.to) { m.r.n = String(m.to); m.r.d = false; m.r.f = false; m.r.lost = false; m.r.force = false; m.r.ef = 0; m.r.strip = ''; m.r.touched = true; } });
+    Q.splice(i, Q.length - i, ...rows); qi = -1;
+    qRender(); qSave();
+    try { const mp = JSON.parse(localStorage.getItem('aiPlainLast') || '{}') || {}; mp[qKey] = Math.max.apply(null, Q.map(r => parseInt(r.n, 10) || 0)); localStorage.setItem('aiPlainLast', JSON.stringify(mp)); } catch (e) {}
+    if (nSaved) { applyToChapter(); await loadLines(); refresh(true); unsavedSync(); }
+    qMsg(changed.length + '개 행의 번호를 정렬했어요.' + (nSaved < changed.length ? ' 저장 안 된 행은 ‘저장’을 눌러 주세요.' : '') + (kept ? ' data 파일에 있는 옛 번호 행은 직접 확인해 주세요.' : ''));
+  }
   // 이미 코딩된 행을 다시 코딩해 덮어쓸지: 행마다 직접 눌러야 허용된다
   function qForce(i) {
     const r = Q[i], inf = qInfo(r); if (!inf || !inf.found) return;
@@ -12866,13 +12980,20 @@ document.addEventListener('keydown', e => {
   }
 
   /* ① select */
+  // 서재 패치(속도): 목록의 행 번호 칸은 모양이 모두 같으므로 한 번만 잰다. 행마다 재면서 화면을 바꾸면 행이 많을 때 몇 초씩 멈춘다.
+  let qnBox = null;
   function enhance(sel) {
     if (sel._mac || sel.multiple || sel.size > 1 || sel.hasAttribute('data-native') || !sel.parentNode) return; sel._mac = true;
-    const parent = sel.parentNode, cs = getComputedStyle(sel);
-    const full = /%$/.test(cs.width) || (sel.offsetWidth > 0 && parent.clientWidth > 0 && sel.offsetWidth >= parent.clientWidth - 2);
+    const parent = sel.parentNode, qn = sel.classList.contains('qn');
+    let box = qn && qnBox && qnBox.w === window.innerWidth ? qnBox : null;
+    if (!box) {
+      const cs = getComputedStyle(sel);
+      box = { w: window.innerWidth, full: /%$/.test(cs.width) || (sel.offsetWidth > 0 && parent.clientWidth > 0 && sel.offsetWidth >= parent.clientWidth - 2), isFlex: /flex/.test(getComputedStyle(parent).display), flex: cs.flex, alignSelf: cs.alignSelf };
+      if (qn && sel.offsetWidth > 0) qnBox = box;   // 화면에 보일 때 잰 값만 기억
+    }
+    const full = box.full;
     const wrap = document.createElement('span'); wrap.className = 'mac-dd' + (full ? ' full' : '');
-    const pcs = getComputedStyle(parent);
-    if (/flex/.test(pcs.display)) { wrap.style.flex = cs.flex; wrap.style.alignSelf = cs.alignSelf; wrap.style.minWidth = '0'; }
+    if (box.isFlex) { wrap.style.flex = box.flex; wrap.style.alignSelf = box.alignSelf; wrap.style.minWidth = '0'; }
     parent.insertBefore(wrap, sel); wrap.appendChild(sel);
     const hit = document.createElement('span'); hit.className = 'mac-dd-hit'; hit.setAttribute('aria-hidden', 'true'); wrap.appendChild(hit);
     const dis = () => wrap.classList.toggle('dis', sel.disabled); dis();
