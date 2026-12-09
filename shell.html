@@ -11744,6 +11744,7 @@ function goToLine(viewId, idx) {
     { id: 'gemini-3.5-flash-lite', label: 'Gemini 3.5 Flash-Lite', free: true },
     { id: 'gemini-3.5-flash', label: 'Gemini 3.5 Flash', free: true },
     { id: 'gemini-3.1-flash-lite', label: 'Gemini 3.1 Flash-Lite', free: true },
+    { id: 'gemini-3-flash', label: 'Gemini 3 Flash', free: true },
     { id: 'gemini-3-flash-preview', label: 'Gemini 3 Flash (preview)', free: true },
     { id: 'gemini-2.5-flash-lite', label: 'Gemini 2.5 Flash-Lite (10/16 종료 예정)', free: true },
     { id: 'gemini-2.5-flash', label: 'Gemini 2.5 Flash (10/16 종료 예정)', free: true },
@@ -11828,49 +11829,108 @@ function goToLine(viewId, idx) {
     const one = l => { const x = ren(l, GEM_LREV); if (x && Array.isArray(x.words)) x.words = x.words.map(w => ren(w, GEM_WREV)); return x; };
     return JSON.stringify(Array.isArray(d) ? d.map(one) : one(d));
   }
-  // 서재 패치: thinking은 끄지 않고 작게 허용한다 (히브리어 어근·빈야님, 문언문 허사·통가자 같은 문맥 판단용).
-  // 2.5 계열은 토큰 예산(512 = 2.5 Flash-Lite의 최소값), 3.x는 thinkingLevel low. 작품별로 바꾸려면 byWork에 { genesis: 1024, iliad: 0 }처럼 적는다 (0 = 끔).
+  /* 서재 패치(고속 라우팅 · 키별 속도 제어 · 고전 그리스어 원칙)
+     - 주력(RPD 500): main 모델을 키마다 돌려 쓰고, 한 키·모델이 막히면 같은 키의 다른 main 모델 또는 다음 키로 즉시 넘긴다.
+     - 최후 수단(RPD 20): main이 전부 일일 한도로 막혔을 때만 last 모델을 쓴다. 분당 한도(RPM)로 잠깐 막힌 것은 기다린다.
+     - 한도는 '키(=프로젝트) × 모델' 단위로 따로 센다. 요청 시작 간격을 60초/rpm 이상으로 벌려 분당 한도 초과(429)를 미리 막는다. */
+  const GEM_ROUTE = {
+    on: true,
+    main: ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'],   // 주력: 앞쪽 모델을 우선, 막히면 뒤쪽
+    last: ['gemini-3.6-flash', 'gemini-3-flash'],                // 최후 수단
+    rpm: { main: 12, last: 4 },                                  // 키·모델당 분당 상한 (실제 한도 15 / 5보다 낮게)
+    heavyThinkBudget: 256, maxOut: 65536
+  };
+  const GEM_CHUNK = { maxLines: 8, maxWords: 48 };   // 한 요청에 묶는 행 수 상한 · 단어 수 상한 (잘리면 자동으로 절반씩 나눠 다시)
+  const GEM_GREEK = '\n\n[고전 그리스어 형태 분석 원칙 — 위 규칙에 더해 반드시 지킬 것]\n' + [
+    '1) 어형을 어간+어미로 먼저 나누고, 증강(ἐ-)·중복(λε-)·호메로스식 무증강형·-σκ- 반복형을 걷어 낸 뒤 lemma를 정한다. lemma는 사전 표제형(동사는 현재 1인칭 단수)으로 쓴다.',
+    '2) 불규칙·이형 어간 동사(εἰμί, εἶμι, οἶδα, φημί, λείπω–ἔλιπον–λέλοιπα, φεύγω–ἔφυγον, ἔρχομαι–ἦλθον 등)는 현재·부정과거·완료 어간이 서로 다르다. 어간 교체(e급/o급/영급)를 확인한 뒤 parse를 정하고, principalParts는 확인된 형태만 쓰고 모르면 (미상).',
+    '3) 시제는 접미·어간으로 가린다: -σ-(미래·부정과거), -κ-(완료), -θη-/-θε-(부정과거 수동), 중복(완료). 부정과거는 시제가 아니라 상(aspect)이며, 직설법 이외의 법에는 증강이 없다. 중간태와 수동태가 같은 형태면 mp로 쓴다.',
+    '4) 분사는 pos=분사, parse=시제.태.part.수.격.성.으로 쓰고 어미로 판별한다: -ων/-οντος(현재 능동), -ας/-αντος(부정과거 능동), -ως/-οτος(완료 능동), -μενος(중간·수동), -θείς(부정과거 수동). 격·수·성은 수식하는 명사와 일치하는지 확인하고, 속격 절대구문도 살핀다. 분사에도 principalParts가 필요하다.',
+    '5) 격은 어미가 겹치므로 문맥의 통사 기능으로 확정한다: 주어·서술어는 주격, 소유·분리·부분은 속격, 간접목적·도구·처소는 여격, 직접목적·방향은 대격, 부름은 호격. 중성은 주격=대격이고, 중성 복수 주어는 단수 동사를 취한다. 전치사의 지배격을 반드시 확인한다.',
+    '6) 법은 어미로 구분한다: 접속법(장모음, 호메로스는 단모음 -ομεν/-ετε도 쓰며 κε/ἄν과 함께), 희구법(-οι-/-αι-/-ειη-), 명령법. 부정사 어미는 -ειν, -σαι, -ναι, -μεναι/-μεν(호메로스).',
+    '7) 호메로스 방언: 속격 -οιο/-εω/-άων, 여격 복수 -ῃσι(ν)/-οισι(ν), 전치사의 부사적 용법과 분리(tmesis), 모음 축약 없는 형태를 구분해 parse의 영어 괄호주에 밝힌다.',
+    '8) 중의적이면 가능한 해석을 parse에 병기하고 문맥상 맞는 것을 gloss에 반영한다. g는 원문 글자(악센트·기식·엘리전)를 그대로 복사한다.'
+  ].join('\n');
   const GEM_THINK = { budget: 512, byWork: {} };
+  const gemThinkStage = {};   // 모델별: 0=기본 설정, 1=한 단계 낮춤, 2=thinking 설정 빼기 (400으로 거절되면 올린다)
+  const gemMaxOut = {};       // 400으로 거절된 모델은 30000으로 낮춘다
   function gemThinkCfg(model, wk) {
+    const st = gemThinkStage[model] || 0;
+    if (GEM_ROUTE.on && GEM_ROUTE.last.indexOf(model) >= 0) {   // 최후 수단 모델: 지연을 막으려고 생각 예산을 256으로 제한
+      if (st === 0) return { thinkingBudget: GEM_ROUTE.heavyThinkBudget };
+      return st === 1 ? { thinkingLevel: 'low' } : null;
+    }
+    if (st >= 1) return null;
     const mv = /gemini-(\d+)\.(\d+)/.exec(model); if (!mv) return null;
     const b = (wk && Object.prototype.hasOwnProperty.call(GEM_THINK.byWork, wk)) ? GEM_THINK.byWork[wk] : GEM_THINK.budget;
     if (+mv[1] === 2) return +mv[2] >= 5 ? { thinkingBudget: b } : null;
     return { thinkingLevel: b > 0 || (+mv[1] === 3 && +mv[2] >= 7) ? 'low' : 'minimal' };   // 3.7 이상은 minimal 불가라고 알려져 low
   }
-  const gemNoThink = new Set(), gemNoSchema = new Set();   // 400으로 거절된 모델은 그 옵션을 빼고 기억
-  async function gemCall(sys, user, signal, modelId, opts) {
-    const g = gemCfg(), model = modelId || g.model, sg = !!(opts && opts.sg);
-    const mv = /gemini-(\d+)\.(\d+)/.exec(model), noTemp = mv && (+mv[1] > 3 || (+mv[1] === 3 && +mv[2] >= 6));
-    const keys = gemPickKeys(); if (!keys.length) { const e = new Error('HTTP 401 API 키가 없어요'); e.status = 401; throw e; }
-    let last = null;
-    for (let ki = 0; ki < keys.length; ki++) {
-      const key = keys[ki];
-      for (let tryN = 0; tryN < 3; tryN++) {
-        const tc = gemNoThink.has(model) ? null : gemThinkCfg(model, opts && opts.wk), useSc = !gemNoSchema.has(model);
-        const gc = Object.assign({ responseMimeType: 'application/json', maxOutputTokens: 30000 }, noTemp ? {} : { temperature: 0.4 });
-        if (tc) gc.thinkingConfig = tc;
-        if (useSc) gc.responseSchema = gemSchema(sg);
-        const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent', {
-          method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
-          body: JSON.stringify({ systemInstruction: { parts: [{ text: useSc ? sys + gemKeyNote(sg) : sys }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: gc })
-        });
-        if (r.ok) {
-          const d = await r.json(), c = d.candidates && d.candidates[0];
-          if (!c) { const e = new Error('응답이 비었어요' + (d.promptFeedback ? ' ' + JSON.stringify(d.promptFeedback).slice(0, 120) : '')); e.status = 0; throw e; }
-          const text = ((c.content && c.content.parts) || []).filter(p => !p.thought).map(p => p.text || '').join('');
-          return { text: gemExpand(text), finish: c.finishReason };
-        }
-        const body = await r.text(), e = new Error('HTTP ' + r.status + ' ' + body.slice(0, 240)); e.status = r.status; last = e;
-        if (r.status === 400 && tryN < 2) {   // 이 모델이 thinking·스키마 옵션을 못 받으면 그 옵션만 빼고 같은 키로 다시
-          if (tc && /thinking/i.test(body)) { gemNoThink.add(model); continue; }
-          if (useSc && /schema|propertyOrdering|response_?mime/i.test(body)) { gemNoSchema.add(model); continue; }
-        }
-        if (r.status === 429) { gemKS.cool[key] = Date.now() + (/PerDay|per day|daily/i.test(body) ? 30 * 60000 : 20000); break; }   // 이 키는 쉬게 하고 바로 다음 키로
-        if (r.status === 400 || r.status === 401 || r.status === 403) { if (/API key|API_KEY|permission|PERMISSION/i.test(body) || r.status !== 400) gemKS.bad[key] = 1; break; }
-        throw e;   // 404·5xx 등 모델 쪽 문제는 기존대로 모델 전환 로직이 처리
-      }
+  const gemNoSchema = new Set(), gemDead = new Set();   // 스키마를 못 받는 모델 · 404(없는 모델)
+  const gemB = {};   // '키|모델' → { next: 다음 요청 가능 시각, cool: 이 시각까지 쉼, daily: 일일 한도로 쉼 }
+  const gemBk = (k, m) => gemB[k + '|' + m] || (gemB[k + '|' + m] = { next: 0, cool: 0, daily: false });
+  const gemIntv = m => 60000 / (GEM_ROUTE.last.indexOf(m) >= 0 ? GEM_ROUTE.rpm.last : GEM_ROUTE.rpm.main) + 150;
+  const gemSleep = async (ms, signal) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { if ((signal && signal.aborted) || (typeof auto !== 'undefined' && auto.stop)) throw new DOMException('Aborted', 'AbortError'); await new Promise(r => setTimeout(r, Math.min(300, ms - (Date.now() - t0) + 1))); } };
+  function gemAcquire(single) {   // 이번 요청을 보낼 (키, 모델)을 고르고 그 칸의 다음 시각을 동기적으로 예약한다 (동시 워커끼리 겹치지 않음)
+    const keys = gemKeys().filter(k => !gemKS.bad[k]); if (!keys.length) return { nokey: true };
+    const now = Date.now(), rot = gemKS.i++ % keys.length, tiers = single ? [[single]] : [GEM_ROUTE.main, GEM_ROUTE.last];
+    for (const tier of tiers) {
+      const ms = tier.filter(m => !gemDead.has(m)); let best = null, minute = Infinity;
+      keys.forEach((k, ki) => ms.forEach((m, mi) => {
+        const b = gemBk(k, m);
+        if (b.cool > now) { if (!b.daily) minute = Math.min(minute, b.cool); return; }
+        const at = Math.max(now, b.next), sc = at + mi * 2000 + ((ki - rot + keys.length) % keys.length) * 10;   // 같은 시각이면 앞쪽 모델·돌아가며 다른 키
+        if (!best || sc < best.sc) best = { k, m, at, sc, b };
+      }));
+      if (best) { best.b.next = best.at + gemIntv(best.m); return { key: best.k, model: best.m, at: best.at }; }
+      if (minute < Infinity) return { wait: minute - now };   // 분당 한도로 잠깐 쉬는 칸이 있으면 다음 단계로 넘어가지 않고 기다린다
     }
-    throw last;   // 모든 키가 한도 초과/거절 — 기존 429·키 오류 처리로 넘김
+    return { daily: true };
+  }
+  async function gemCall(sys, user, signal, modelId, opts) {
+    const g = gemCfg(), sg = !!(opts && opts.sg), routed = GEM_ROUTE.on && !(opts && opts.fixed), sysFull = sys + (opts && opts.greek ? GEM_GREEK : '');
+    let last = null, n5 = 0;
+    for (let at = 0; at < 40; at++) {
+      if (signal && signal.aborted) throw new DOMException('Aborted', 'AbortError');
+      const pick = gemAcquire(routed ? null : (modelId || g.model));
+      if (pick.nokey) { const e = new Error('HTTP 401 API 키가 없거나 모두 거절됐어요'); e.status = 401; throw e; }
+      if (pick.daily) { const e = new Error('HTTP 429 모든 키·모델의 일일 한도(PerDay)가 소진됐어요'); e.status = 429; e.daily = true; throw e; }
+      if (pick.wait !== undefined) { await gemSleep(Math.min(pick.wait, 30000) + 50, signal); continue; }
+      const w0 = pick.at - Date.now(); if (w0 > 0) await gemSleep(w0, signal);
+      const key = pick.key, model = pick.model, tc = gemThinkCfg(model, opts && opts.wk), useSc = !gemNoSchema.has(model);
+      const mv = /gemini-(\d+)\.(\d+)/.exec(model), noTemp = mv && (+mv[1] > 3 || (+mv[1] === 3 && +mv[2] >= 6));
+      const gc = Object.assign({ responseMimeType: 'application/json', maxOutputTokens: gemMaxOut[model] || GEM_ROUTE.maxOut }, noTemp ? {} : { temperature: 0.4 });
+      if (tc) gc.thinkingConfig = tc;
+      if (useSc) gc.responseSchema = gemSchema(sg);
+      const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent', {
+        method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+        body: JSON.stringify({ systemInstruction: { parts: [{ text: useSc ? sysFull + gemKeyNote(sg) : sysFull }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: gc })
+      });
+      if (r.ok) {
+        const d = await r.json(), c = d.candidates && d.candidates[0];
+        if (!c) { const e = new Error('응답이 비었어요' + (d.promptFeedback ? ' ' + JSON.stringify(d.promptFeedback).slice(0, 120) : '')); e.status = 0; throw e; }
+        const text = ((c.content && c.content.parts) || []).filter(p => !p.thought).map(p => p.text || '').join('');
+        return { text: gemExpand(text), finish: c.finishReason, model };
+      }
+      const body = await r.text(), e = new Error('HTTP ' + r.status + ' ' + body.slice(0, 240)); e.status = r.status; last = e;
+      if (r.status === 400) {   // 이 모델이 못 받는 옵션만 빼고 다시 (다른 슬롯을 예약하므로 간격은 그대로 지켜진다)
+        if (tc && /thinking/i.test(body)) { gemThinkStage[model] = (gemThinkStage[model] || 0) + 1; continue; }
+        if (/max.?output/i.test(body) && (gemMaxOut[model] || GEM_ROUTE.maxOut) > 30000) { gemMaxOut[model] = 30000; continue; }
+        if (useSc && /schema|propertyOrdering|response_?mime/i.test(body)) { gemNoSchema.add(model); continue; }
+        if (/API key|API_KEY|permission|PERMISSION/i.test(body)) { gemKS.bad[key] = 1; continue; }
+        throw e;
+      }
+      if (r.status === 401 || r.status === 403) { gemKS.bad[key] = 1; continue; }
+      if (r.status === 404) { gemDead.add(model); continue; }
+      if (r.status === 429) {   // 이 키·모델만 쉬게 하고 바로 다른 키·모델로
+        const daily = /PerDay|per day|daily/i.test(body), rd = /"retryDelay":\s*"(\d+(?:\.\d+)?)s"/.exec(body), b = gemBk(key, model);
+        b.daily = daily; b.cool = Date.now() + (daily ? 30 * 60000 : Math.min(60000, Math.max(5000, rd ? +rd[1] * 1000 + 500 : 20000)));
+        continue;
+      }
+      if (r.status >= 500 && n5++ < 2) { await gemSleep(1500, signal); continue; }
+      throw e;
+    }
+    throw last || new Error('HTTP 0 요청에 실패했어요');
   }
   // ---- 자동 코딩 공용: 상태·대기·앞 행 참고·검사·필드 정리 (파일에서 빠져 있던 정의를 규칙 파일 기준으로 채움) ----
   const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -12156,7 +12216,7 @@ function goToLine(viewId, idx) {
       const want = inRun(() => refOf(row.n)); let fb = '', saved = false, why = '', rate = 0;
       for (let a = 1; a <= maxA && !auto.stop; a++) {
         await pauseGate(); if (auto.stop) break;
-        { const slot = Math.max(Date.now(), lastReq + pace.gap * 1000 / nKeys, holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }   // 요청 시작 시각 사이는 항상 ‘요청 간격’ 이상 (동시 요청이어도 분당 요청 수는 같음)
+        { const slot = Math.max(Date.now(), lastReq + (GEM_ROUTE.on ? 0 : pace.gap * 1000 / nKeys), holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }   // 요청 시작 시각 사이는 항상 ‘요청 간격’ 이상 (동시 요청이어도 분당 요청 수는 같음)
         if (auto.stop) break;
         show(row.n + '행 요청 중 (' + curModel + ', 시도 ' + a + '/' + maxA + ')');
         const user = ['이번 요청: 시스템 지시의 「데이터 생성 규칙」을 예외 없이 적용해 아래 한 줄의 JSON을 만들어 주세요.',
@@ -12165,11 +12225,12 @@ function goToLine(viewId, idx) {
           '- 원문은 1줄이므로 ref 객체 1개를 담은 JSON 배열을 출력하세요. 아래 원문 텍스트만 쓰고, JSON 외의 설명은 쓰지 마세요.', '', '원문: ' + row.t + (g.ctx ? inRun(() => ctxFor(row.n)) : ''),
           fb ? '\n이전 응답의 문제점 — 반드시 고쳐서 처음부터 다시 완전한 JSON을 출력하세요: ' + fb : ''].join('\n');
         let res;
-        try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel, { sg: sgRun, wk: w.key }); paceOk(); }
+        try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel, { sg: sgRun, wk: w.key, greek: /그리스어/.test(LANG[w.key] || '') }); paceOk(); }
         catch (e) {
           if (auto.stop) break;
           if (e.status === 429) paceSlow();
-          if (g.rotate && [404, 429, 500, 502, 503, 504].indexOf(e.status) >= 0 && rotN < pool.length * 2 && switchModel('HTTP ' + e.status)) { rotN++; why = e.message; a--; continue; }
+          if (e.daily) { fatal = true; why = e.message; log.push('⛔ 모든 키·모델의 일일 한도(RPD)가 소진돼 멈췄어요. 내일 다시 이어서 하세요.'); break; }
+          if (g.rotate && !GEM_ROUTE.on && [404, 429, 500, 502, 503, 504].indexOf(e.status) >= 0 && rotN < pool.length * 2 && switchModel('HTTP ' + e.status)) { rotN++; why = e.message; a--; continue; }
           if (e.status === 429 && ++rate <= (smart ? 1 : 8)) { const ws = smart ? 12 : 35; show(row.n + '행 — 요청 한도에 걸려 ' + ws + '초 기다려요 (' + rate + '/' + (smart ? 1 : 8) + ')'); holdUntil = Math.max(holdUntil, Date.now() + ws * 1000); await nap(ws * 1000); a--; continue; }   // 한도에 걸리면 다른 작업자도 같이 쉰다
           if ([400, 401, 403, 404].indexOf(e.status) >= 0) { fatal = true; why = e.message + ' — 키·모델 이름을 확인하세요.'; break; }
           fb = '(통신 오류였음, 같은 요청을 다시)'; why = e.message; await nap(smart ? 1500 : 8000); continue;
@@ -12192,10 +12253,10 @@ function goToLine(viewId, idx) {
       const rowsB = grp.filter(row => { if (row.kp && !onlyN && codedNow(row.n)) return false; const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') return false; } return true; });
       if (rowsB.length < 2) { for (const r of rowsB) { if (auto.stop || fatal) break; await doRow(r); } return; }
       const wants = rowsB.map(r => inRun(() => refOf(r.n)));
-      let got = null, rate = 0;
+      let got = null, rate = 0, split = false;
       for (let a = 1; a <= 2 && !auto.stop && !fatal && !got; a++) {
         await pauseGate(); if (auto.stop) break;
-        { const slot = Math.max(Date.now(), lastReq + pace.gap * 1000 / nKeys, holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }
+        { const slot = Math.max(Date.now(), lastReq + (GEM_ROUTE.on ? 0 : pace.gap * 1000 / nKeys), holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }
         if (auto.stop) break;
         show(rowsB.map(r => r.n).join('·') + '행을 묶어 요청 중 (' + curModel + ')');
         const user = ['이번 요청: 시스템 지시의 「데이터 생성 규칙」을 예외 없이 적용해, 아래 ' + rowsB.length + '줄 각각에 대한 JSON 객체를 만들어 주세요.',
@@ -12204,18 +12265,20 @@ function goToLine(viewId, idx) {
           '- 줄마다 규칙을 똑같이 적용하고, 마지막 줄까지 첫 줄과 같은 밀도로 쓰세요. 아래 원문 텍스트만 쓰고, JSON 외의 설명은 쓰지 마세요.', '', '원문 (ref | 원문):']
           .concat(rowsB.map((r, k) => wants[k] + ' | ' + r.t)).join('\n') + (g.ctx ? inRun(() => ctxFor(rowsB[0].n)) : '');
         let res;
-        try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel, { sg: sgRun, wk: w.key }); paceOk(); }
+        try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel, { sg: sgRun, wk: w.key, greek: /그리스어/.test(LANG[w.key] || '') }); paceOk(); }
         catch (e) {
           if (auto.stop) break;
           if (e.status === 429) paceSlow();
-          if (g.rotate && [404, 429, 500, 502, 503, 504].indexOf(e.status) >= 0 && rotN < pool.length * 2 && switchModel('HTTP ' + e.status)) { rotN++; a--; continue; }
+          if (e.daily) { fatal = true; log.push('⛔ 모든 키·모델의 일일 한도(RPD)가 소진돼 멈췄어요. 내일 다시 이어서 하세요.'); break; }
+          if (g.rotate && !GEM_ROUTE.on && [404, 429, 500, 502, 503, 504].indexOf(e.status) >= 0 && rotN < pool.length * 2 && switchModel('HTTP ' + e.status)) { rotN++; a--; continue; }
           if (e.status === 429 && ++rate <= (smart ? 1 : 8)) { const ws = smart ? 12 : 35; show(rowsB[0].n + '행 묶음 — 요청 한도에 걸려 ' + ws + '초 기다려요 (' + rate + '/' + (smart ? 1 : 8) + ')'); holdUntil = Math.max(holdUntil, Date.now() + ws * 1000); await nap(ws * 1000); a--; continue; }
           if ([400, 401, 403, 404].indexOf(e.status) >= 0) break;   // 키·모델 문제는 한 행 요청 쪽에서 같은 방식으로 처리하고 알려 준다
           await nap(smart ? 1500 : 8000); continue;
         }
-        if (res.finish === 'MAX_TOKENS') break;   // 응답이 잘렸으면 한 행씩
+        if (res.finish === 'MAX_TOKENS') { split = true; break; }   // 응답이 잘렸으면 절반씩 나눠 다시 (한 행씩 전부 다시 보내지 않음)
         try { got = inRun(() => parseImport(res.text)); } catch (e) { got = null; break; }
       }
+      if (split && rowsB.length > 1 && !auto.stop && !fatal) { const h = Math.ceil(rowsB.length / 2); log.push('✂ 응답이 길어 ' + rowsB.length + '행 묶음을 ' + h + '+' + (rowsB.length - h) + '행으로 나눠요'); await doBatch(rowsB.slice(0, h)); await doBatch(rowsB.slice(h)); return; }
       const leftover = [];
       if (Array.isArray(got) && got.length) {
         const byRef = new Map(); got.forEach(o => { if (o && typeof o.ref === 'string') byRef.set(o.ref.trim(), o); });
@@ -12225,7 +12288,7 @@ function goToLine(viewId, idx) {
           const obj = byRef.get(want) || (got.length === rowsB.length ? got[k] : null);
           if (!obj || typeof obj !== 'object' || !Array.isArray(obj.words)) { leftover.push(row); continue; }
           const chk = inRun(() => checkLine(obj, row.t));
-          if (chk.hard.length || chk.soft.length) { leftover.push(row); continue; }   // 규칙에 못 미치면 한 행씩 다시 (거기에는 재시도·보완 경로가 있다)
+          if (chk.hard.length || (chk.soft.length && !$('aiGemSoft').checked)) { leftover.push(row); continue; }   // 규칙에 못 미치면 한 행씩 다시 (거기에는 재시도·보완 경로가 있다)
           const cr = await commitRow(row, obj, want, chk);
           if (!cr.ok && cr.why) markFail(row, cr.why);
         }
@@ -12233,7 +12296,12 @@ function goToLine(viewId, idx) {
       if (leftover.length && !auto.stop && !fatal) log.push('↩ 묶음 요청에서 ' + leftover.map(r => r.n).join('·') + '행은 한 행씩 다시 했어요');
       for (const row of leftover) { if (auto.stop || fatal) break; await doRow(row); }
     };
-    { let nx = 0; const B = round > 1 ? 1 : Math.max(1, Math.min(g.batch || 1, 4)), nW = Math.max(1, Math.min(g.fast ? Math.min(8, 4 * nKeys) : g.par || 1, keep && round === 1 ? 8 : Math.ceil(queue.length / B))); const worker = async () => { while (!auto.stop && !fatal) { if (nx >= queue.length && !kpRefill()) break; if (nx >= queue.length) break; const grp = queue.slice(nx, nx + B); nx += B; if (grp.length > 1) await doBatch(grp); else await doRow(grp[0]); } }; await Promise.all(Array.from({ length: nW }, () => worker())); }
+    { let nx = 0; const chunkOn = round === 1 && (g.batch || 1) > 1, mxL = chunkOn ? GEM_CHUNK.maxLines : 1,
+        nW = GEM_ROUTE.on ? Math.max(1, keep && round === 1 ? nKeys : Math.min(nKeys, Math.ceil(queue.length / mxL))) : Math.max(1, Math.min(g.fast ? Math.min(8, 4 * nKeys) : g.par || 1, keep && round === 1 ? 8 : Math.ceil(queue.length / mxL)));
+      const wc = t => sgRun ? Array.from(t).filter(c => !PUNCT.test(c)).length : t.split(/\s+/).filter(Boolean).length;
+      const take = () => { const out = []; let n = 0; while (nx < queue.length && out.length < mxL) { const c = wc(queue[nx].t); if (out.length && n + c > GEM_CHUNK.maxWords) break; out.push(queue[nx]); n += c; nx++; } return out; };
+      const worker = async () => { while (!auto.stop && !fatal) { if (nx >= queue.length && !kpRefill()) break; if (nx >= queue.length) break; const grp = take(); if (grp.length > 1) await doBatch(grp); else await doRow(grp[0]); } };
+      await Promise.all(Array.from({ length: nW }, () => worker())); }
     if (!smart || auto.stop || fatal || !roundFailed.length || round >= 4 || (round > 1 && okN === okBefore)) break;
     log.push('↻ 실패한 ' + roundFailed.length + '행을 자동으로 다시 해요 (' + round + '번째 재시도)');
     show('실패한 ' + roundFailed.length + '행을 20초 뒤 다시 시작해요'); await nap(20000);
