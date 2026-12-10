@@ -3868,6 +3868,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   .sc-empty { font-size: 13px; color: var(--text-sub); padding: 18px 4px; line-height: 1.6; }
   .sc-preview { position: relative; width: 100%; border-radius: 12px; overflow: hidden; background-color: #222; cursor: grab; touch-action: none; user-select: none; box-shadow: inset 0 0 0 2px rgba(20,14,6,0.85); }
   .sc-preview.drag { cursor: grabbing; }
+  .sc-preview { align-self: center; max-width: 260px; flex: none; }
+  .sc-preview .sc-pv-text { justify-content: flex-end; padding-bottom: 8%; }
   .sc-pv-text { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 5%; pointer-events: none; color: #efdca0; font-weight: 500; text-shadow: 0 1px 6px rgba(0,0,0,0.5); }
   .sc-pv-text small { font-size: 0.42em; margin-top: 4px; color: #cdbf9c; font-weight: 600; }
   .sc-zoom { display: flex; align-items: center; gap: 12px; font-size: 12.5px; color: var(--text-sub); }
@@ -4234,7 +4236,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   <div class="hub-header">
     <div class="hub-kicker">Ελληνικά<span class="div-dot">·</span><wbr>Latina<span class="div-dot">·</span><wbr>עברית<span class="div-dot">·</span><wbr>Castellano<span class="div-dot">·</span><wbr>Português<span class="div-dot">·</span><wbr>文言文</div>
     <h1>서재</h1>
-    <p class="subtitle">권을 선택하면 원문과 단어별 문법 분석을 함께 볼 수 있습니다.</p>
+    <p class="subtitle">언어를 고르면 그 언어의 책이 나옵니다.</p>
   </div>
 
   <div class="bookshelf">
@@ -8110,6 +8112,8 @@ function toggleShelf(shelfId) {
   const shelf = document.getElementById(shelfId);
   const head = shelf.querySelector('.shelf-head');
   const nowOpen = !shelf.classList.contains('open');
+  const lang = shelf.closest('.lang');
+  if (nowOpen && lang) lang.querySelectorAll('.shelf.open').forEach(o => { o.classList.remove('open'); o.querySelector('.shelf-head').setAttribute('aria-expanded', 'false'); });
   shelf.classList.toggle('open', nowOpen);
   head.setAttribute('aria-expanded', String(nowOpen));
 }
@@ -8117,8 +8121,8 @@ function toggleShelf(shelfId) {
 /* ---------- 서재 표지 설정 ---------- */
 // 서재 카드 위에 깔리는 그림을 권마다 올려 둔 그림 중에서 고르고, 보일 부분(위치·확대)을 직접 정한다.
 const SHELF_COVER_DEFAULT = {            // 설정을 하기 전, 지금 CSS 가 쓰고 있는 표지 값
-  shelfGenesis: { img: 'img/genesis1.jpg', x: 58, y: 18, z: 2 },
-  shelfIliad:   { img: 'img/iliad24.jpg',  x: 100, y: 36, z: 1 }
+  shelfGenesis: { img: 'img/genesis1.jpg', x: 68, y: 30, z: 0 },   // z 0 = 칸 꽉 채우기
+  shelfIliad:   { img: 'img/iliad24.jpg',  x: 50, y: 50, z: 0 }
 };
 function loadShelfCovers() { try { return JSON.parse(localStorage.getItem('shelfCover') || '{}') || {}; } catch (e) { return {}; } }
 function saveShelfCovers(m) { try { localStorage.setItem('shelfCover', JSON.stringify(m)); } catch (e) {} }
@@ -8139,7 +8143,7 @@ function shelfImages(shelfId) {          // 그 서재의 각 권에 등록된 �
 function coverFade(head) {               // 왼쪽 제목 글자가 읽히도록 서재 바탕색으로 덮는 그라데이션
   const m = /rgba?\((\d+),\s*(\d+),\s*(\d+)/.exec(getComputedStyle(head).backgroundColor) || [0, 29, 26, 22];
   const c = a => 'rgba(' + m[1] + ',' + m[2] + ',' + m[3] + ',' + a + ')';
-  return 'linear-gradient(90deg,' + c(1) + ' 0%,' + c(1) + ' 34%,' + c(0.5) + ' 52%,' + c(0) + ' 82%)';
+  return 'linear-gradient(0deg,' + c(0.95) + ' 0%,' + c(0.55) + ' 34%,' + c(0) + ' 62%)';
 }
 function paintCover(el, grad, c) {
   el.style.backgroundImage = grad + ', url("' + c.img + '")';
@@ -8155,9 +8159,10 @@ function applyShelfCover(shelfId) {
   const head = document.querySelector('#' + shelfId + ' .shelf-head'); if (!head) return;
   const c = loadShelfCovers()[shelfId];
   if (!c) { ['backgroundImage', 'backgroundSize', 'backgroundPosition'].forEach(p => { head.style[p] = ''; }); return; }
+  if (!c.p) { head.style.backgroundImage = coverFade(head) + ', url("' + c.img + '")'; head.style.backgroundSize = '100% 100%, cover'; head.style.backgroundPosition = '0 0, center'; return; }
   paintCover(head, coverFade(head), c);
   if (!head._coverRO && window.ResizeObserver) {
-    head._coverRO = new ResizeObserver(() => { const cc = loadShelfCovers()[shelfId]; if (cc && cc.l !== undefined) paintCover(head, coverFade(head), cc); });
+    head._coverRO = new ResizeObserver(() => { const cc = loadShelfCovers()[shelfId]; if (cc && cc.p) paintCover(head, coverFade(head), cc); });
     head._coverRO.observe(head);
   }
 }
@@ -8169,6 +8174,7 @@ function scLoad(cfg) {                   // 설정값을 미리보기에 불러�
   im.onload = () => {
     if (scState.cfg.img !== cfg.img) return; scState.nat = { w: im.naturalWidth, h: im.naturalHeight };
     const c = scState.cfg;
+    if (!c.z) c.z = scCoverZ();
     if (c.l === undefined) {              // 퍼센트 값 → 자유 위치 값 (보이는 모습은 그대로)
       const ihF = scImgH() / scState.boxH;
       c.l = (1 - c.z) * (c.x / 100); c.t = (1 - ihF) * (c.y / 100);
@@ -8252,7 +8258,7 @@ function openShelfCover(shelfId) {
   const ov = scEls(), shelf = document.getElementById(shelfId), head = shelf.querySelector('.shelf-head');
   scState.shelf = shelfId; scState.nat = null; scState.isDefault = false;
   const hw = head.offsetWidth || 740, hh = head.offsetHeight || 140;
-  const pw = Math.min(560, window.innerWidth - 80);
+  const pw = Math.min(260, window.innerWidth - 80);
   scState.boxW = pw; scState.boxH = Math.round(pw * hh / hw);
   const pv = document.getElementById('scPreview'); pv.style.height = scState.boxH + 'px';
   const t = shelf.querySelector('.work-title'), l = shelf.querySelector('.work-lang');
@@ -8280,9 +8286,9 @@ function openShelfCover(shelfId) {
       b.onclick = () => scPick(it.img); th.appendChild(b);
     });
     const saved = loadShelfCovers()[shelfId] || SHELF_COVER_DEFAULT[shelfId];
-    const start = saved && imgs.some(i => i.img === saved.img) ? saved : null;
+    const start = saved && (saved.p || !loadShelfCovers()[shelfId]) && imgs.some(i => i.img === saved.img) ? saved : null;
     if (start) { scState.isDefault = !loadShelfCovers()[shelfId] && !!SHELF_COVER_DEFAULT[shelfId]; scLoad(start);
-    } else scPick(imgs[0].img);
+    } else scPick(saved && imgs.some(i => i.img === saved.img) ? saved.img : imgs[0].img);
   }
   requestAnimationFrame(() => ov.classList.add('show'));
 }
@@ -8290,13 +8296,41 @@ function closeShelfCover() { const ov = document.getElementById('scOverlay'); if
 function saveShelfCover() {
   const m = loadShelfCovers(); const c = scState.cfg; if (!c) return;
   if (scState.isDefault) { delete m[scState.shelf]; saveShelfCovers(m); applyShelfCover(scState.shelf); closeShelfCover(); return; }
-  m[scState.shelf] = { img: c.img, l: +c.l.toFixed(4), t: +c.t.toFixed(4), z: +c.z.toFixed(3) };
+  m[scState.shelf] = { img: c.img, p: 1, l: +c.l.toFixed(4), t: +c.t.toFixed(4), z: +c.z.toFixed(3) };
   saveShelfCovers(m); applyShelfCover(scState.shelf); closeShelfCover();
 }
 function resetShelfCover() {             // 창은 닫지 않고, 미리보기만 기본 표지로 되돌린다. 저장을 눌러야 적용된다
   const d = SHELF_COVER_DEFAULT[scState.shelf]; if (!d) return;
   scState.isDefault = true; scLoad({ img: d.img, x: d.x, y: d.y, z: d.z });
 }
+/* ---------- 메인 메뉴: 언어 칸 → 책 칸(황금비) → 권 목록 ---------- */
+// 새 책은 기존 .shelf 마크업을 추가하고 아래 books 에 id 를 넣으면 된다.
+const LANG_SHELVES = [
+  { id: 'langHe', name: 'עברית מקראית', code: 'he', books: ['shelfGenesis'] },
+  { id: 'langGrc', name: 'Αρχαία Ελληνικά', code: 'el', books: ['shelfIliad'] },
+  { id: 'langLa', name: 'Lingua Latina Classica', code: 'la', books: ['shelfMeta'] },
+  { id: 'langEs', name: 'Castellano antiguo', code: 'es', books: ['shelfCid'] },
+  { id: 'langPt', name: 'Português clássico', code: 'pt', books: ['shelfLusiadas'] },
+  { id: 'langZh', name: '古典漢語', code: 'zh-Hant', books: ['shelfSanguo'] }
+];
+(function buildLangShelves() {
+  const wrap = document.querySelector('#view-hub .bookshelf'); if (!wrap) return;
+  LANG_SHELVES.forEach(L => {
+    const books = L.books.map(id => document.getElementById(id)).filter(Boolean); if (!books.length) return;
+    const lang = document.createElement('div'); lang.className = 'lang'; lang.id = L.id;
+    lang.innerHTML = '<button type="button" class="lang-head" aria-expanded="false"><span class="lang-text"><h2 class="work-title"></h2><span class="work-lang"></span></span>'
+      + '<svg class="shelf-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
+      + '<div class="lang-body"><div class="lang-body-inner"><div class="book-row"></div></div></div>';
+    const title = lang.querySelector('.work-title'); title.textContent = L.name; title.lang = L.code;
+    lang.querySelector('.work-lang').textContent = books.map(b => b.querySelector('.work-title').textContent).join(', ');
+    const head = lang.querySelector('.lang-head');
+    head.onclick = () => head.setAttribute('aria-expanded', String(lang.classList.toggle('open')));
+    books.forEach(b => lang.querySelector('.book-row').appendChild(b));
+    wrap.appendChild(lang);
+  });
+  wrap.querySelectorAll(':scope > .shelf-group').forEach(g => g.remove());
+})();
+
 // 각 서재의 '학습 가능 / 준비 중' 줄 맨 오른쪽에 작은 (설정) 버튼을 붙이고, 저장해 둔 표지를 적용한다
 document.querySelectorAll('.shelf').forEach(sh => {
   const lg = sh.querySelector('.legend'); if (!lg || lg.querySelector('.shelf-set-btn')) return;
@@ -13398,6 +13432,57 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 #view-hub .shelf,#view-hub #shelfGenesis,#view-hub #shelfIliad{border:0;border-radius:14px;box-shadow:0 10px 30px -14px rgba(20,22,30,.35);overflow:hidden}
 #view-hub .shelf-body-inner{background:var(--bg-alt)}
 .mac-tile{transition:border-color .15s,color .15s,background .15s!important}
+</style>
+<style id="sj-lang-css">
+/* ===== 메인 메뉴: 언어 칸 → 황금비 책 칸 → 권 목록 ===== */
+#view-hub .lang{margin:0 0 20px;border-radius:14px;overflow:hidden;background:var(--bg-alt);box-shadow:0 10px 30px -14px rgba(20,22,30,.35)}
+#view-hub .lang-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:112px;padding:26px 28px;border:0;cursor:pointer;text-align:left;font:inherit;color:#eadfc6;background-color:#26242a;background-repeat:no-repeat}
+#view-hub .lang-head:focus-visible,#view-hub .lang .shelf .shelf-head:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
+#view-hub .lang-head .work-title{margin:0;color:#efdca0}
+#view-hub .lang-head .work-title{text-transform:none}
+#view-hub .lang-head .work-lang{display:block;margin-top:4px;color:#cdbf9c}
+#view-hub .lang-head .shelf-chevron{flex:none;color:#e3c987;transition:transform .36s}
+#view-hub .lang.open>.lang-head .shelf-chevron{transform:rotate(180deg)}
+#view-hub #langHe .lang-head{background-color:#1d1a16}
+#view-hub #langGrc .lang-head{background-color:#26242a}
+#view-hub #langLa .lang-head{background-color:#4a1a16}
+#view-hub #langEs .lang-head{background-color:#3a3128}
+#view-hub #langPt .lang-head{background-color:#34475f}
+#view-hub #langZh .lang-head{background-color:#2a2723}
+/* 언어 서랍: 책 서랍과 같은 곡선 */
+.lang-body{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .5s cubic-bezier(.618,0,.382,1),visibility 0s .5s}
+.lang.open>.lang-body{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .5s cubic-bezier(.618,0,.382,1),visibility 0s}
+.lang-body-inner{overflow:hidden;min-height:0}
+.book-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));column-gap:14px;padding:18px 18px 4px;transform:translateY(-14px);transition:transform .5s cubic-bezier(.618,0,.382,1)}
+.lang.open .book-row{transform:none}
+/* 책 칸(황금비 1 : 1.618). .shelf 는 상자를 없애고, 표지는 칸에, 권 목록은 칸들 아래 한 줄 전체에 놓는다 */
+#view-hub .lang .shelf{display:contents}
+#view-hub .lang .shelf .shelf-head{order:0;position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;width:100%;max-width:190px;min-height:0;aspect-ratio:1/1.618;margin:0 0 14px;padding:14px;border:0;border-radius:10px;overflow:hidden;text-align:left;box-shadow:0 10px 22px -12px rgba(20,22,30,.55);background-repeat:no-repeat}
+#view-hub .lang .shelf .shelf-head::after{top:8px;left:8px;right:auto;bottom:auto;box-sizing:border-box;max-width:calc(100% - 16px);padding:4px 9px;border-radius:8px;font-size:10px;line-height:1.35;text-align:left;word-break:keep-all}
+#view-hub .lang .shelf .shelf-head-text{flex:none;width:100%;word-break:keep-all}
+#view-hub .lang .shelf.open .shelf-head{box-shadow:0 0 0 3px var(--bg-alt),0 0 0 5px var(--accent)}
+#view-hub .lang .shelf .shelf-chevron,#view-hub .lang .shelf .spine-bar{display:none}
+#view-hub .lang .shelf .work-title{margin:0;font-size:20px;line-height:1.3;word-break:keep-all}
+#view-hub .lang .shelf .work-lang{display:block;margin-top:6px;font-size:11.5px;line-height:1.45}
+#view-hub .lang .shelf .shelf-ready-summary{margin-top:8px;color:#e3c987}
+#view-hub #shelfGenesis .shelf-head,#view-hub .lang #shelfGenesis .shelf-head{background-color:#1d1a16;background-image:linear-gradient(0deg,rgba(29,26,22,.95),rgba(29,26,22,0) 62%),url("img/genesis1.jpg");background-size:100% 100%,cover;background-position:0 0,68% 30%}
+#view-hub .lang #shelfIliad .shelf-head{background-color:#26242a;background-image:linear-gradient(0deg,rgba(38,36,42,.95),rgba(38,36,42,0) 62%),url("img/iliad24.jpg");background-size:100% 100%,cover;background-position:0 0,center}
+#view-hub .lang #shelfMeta .shelf-head{background:#4a1a16}
+#view-hub .lang #shelfCid .shelf-head{background:#3a3128}
+#view-hub .lang #shelfLusiadas .shelf-head{background:#34475f}
+#view-hub .lang #shelfSanguo .shelf-head{background:#2a2723}
+#view-hub .lang .shelf .shelf-body{order:1;grid-column:1/-1}
+#view-hub .lang .shelf:not(.open) .shelf-body{visibility:hidden;transition:grid-template-rows .5s cubic-bezier(.618,0,.382,1),visibility 0s .5s}
+#view-hub .lang .shelf .shelf-body-inner{min-height:0;background:transparent}
+#view-hub .lang .book-grid{padding:12px 0 20px}
+#view-hub .lang .book-grid::before{display:none}
+#view-hub .lang .legend{margin:0 0 16px}
+@media (max-width:560px){
+  #view-hub .lang-head{padding:22px 18px;min-height:104px}
+  #view-hub .lang-head .work-title,#view-hub .lang-head:hover .work-title{font-size:21px}
+  .book-row{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;padding:14px 14px 2px}
+}
+@media (prefers-reduced-motion:reduce){.lang-body,.book-row{transition-duration:.5s!important}.lang-head .shelf-chevron{transition-duration:.36s!important}}
 </style>
 <script id="sj-patch-js">
 /* ===== 서재 추가 모듈: ③ 학습 아웃풋(인용 복사·2단 대역·Anki) / ④ 신뢰도·후원 ===== */
