@@ -231,6 +231,15 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<style id="sj-boot-css">
+/* 첫 화면: 새 디자인(파일 끝의 패치)이 다 적용될 때까지 옛 모습을 보이지 않게 가린다 */
+html.sj-boot body>*{opacity:0!important;pointer-events:none!important;transition:none!important;animation:none!important}
+html.sj-boot body::after{content:"서재";position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px;letter-spacing:.2em;opacity:.45}
+</style>
+<script>
+document.documentElement.classList.add('sj-boot');
+setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }, 10000);   // 중간에 오류가 나도 화면은 열리게
+</script>
 <meta name="theme-color" content="#FAFAF8" id="themeColorMeta">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -281,7 +290,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     -webkit-font-smoothing: antialiased;
     position: relative;
   }
-  #view-hub, #view-iliad1, #view-iliad6, #view-iliad24, #view-meta1, #view-meta14, :is(#view-genesis1,.heb-view), #view-cid1, #view-lusiadas1, #view-comingsoon { position: relative; z-index: 1; }
+  #view-hub, #view-iliad1, :is(#view-iliad6,.gnt-view), #view-iliad24, #view-meta1, #view-meta14, :is(#view-genesis1,.heb-view), #view-cid1, #view-lusiadas1, #view-comingsoon { position: relative; z-index: 1; }
   ::selection { background: var(--accent-light); color: var(--accent-dark); }
 
   /* ---------- 사이트 헤더/푸터 ---------- */
@@ -718,32 +727,32 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 
   /* ---------- 일리아드: 그리스어 글꼴 선택 ---------- */
   #view-iliad1.gfont-cardo .greek-line, #view-iliad1.gfont-cardo .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-cardo .greek-line, :is(#view-iliad6,#view-iliad24).gfont-cardo .info-panel .word-greek { font-family: "Cardo", var(--serif); }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-cardo .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-cardo .info-panel .word-greek { font-family: "Cardo", var(--serif); }
   #view-iliad1.gfont-gentium .greek-line, #view-iliad1.gfont-gentium .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-gentium .greek-line, :is(#view-iliad6,#view-iliad24).gfont-gentium .info-panel .word-greek { font-family: "Gentium Book Plus", var(--serif); }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-gentium .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-gentium .info-panel .word-greek { font-family: "Gentium Book Plus", var(--serif); }
   #view-iliad1.gfont-cormorant .greek-line, #view-iliad1.gfont-cormorant .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-cormorant .greek-line, :is(#view-iliad6,#view-iliad24).gfont-cormorant .info-panel .word-greek { font-family: "Cormorant Garamond", var(--serif); font-style: normal; }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-cormorant .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-cormorant .info-panel .word-greek { font-family: "Cormorant Garamond", var(--serif); font-style: normal; }
   #view-iliad1.gfont-oldstandard .greek-line, #view-iliad1.gfont-oldstandard .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-oldstandard .greek-line, :is(#view-iliad6,#view-iliad24).gfont-oldstandard .info-panel .word-greek { font-family: "Old Standard TT", var(--serif); }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-oldstandard .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-oldstandard .info-panel .word-greek { font-family: "Old Standard TT", var(--serif); }
   #view-iliad1.gfont-alegreya .greek-line, #view-iliad1.gfont-alegreya .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-alegreya .greek-line, :is(#view-iliad6,#view-iliad24).gfont-alegreya .info-panel .word-greek { font-family: "Alegreya", var(--serif); }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-alegreya .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-alegreya .info-panel .word-greek { font-family: "Alegreya", var(--serif); }
   #view-iliad1.gfont-didot .greek-line, #view-iliad1.gfont-didot .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-didot .greek-line, :is(#view-iliad6,#view-iliad24).gfont-didot .info-panel .word-greek { font-family: "GFS Didot", var(--serif); }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-didot .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-didot .info-panel .word-greek { font-family: "GFS Didot", var(--serif); }
   #view-iliad1.gfont-neohellenic .greek-line, #view-iliad1.gfont-neohellenic .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-neohellenic .greek-line, :is(#view-iliad6,#view-iliad24).gfont-neohellenic .info-panel .word-greek { font-family: "GFS Neohellenic", var(--serif); }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-neohellenic .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-neohellenic .info-panel .word-greek { font-family: "GFS Neohellenic", var(--serif); }
   #view-iliad1.gfont-tinos .greek-line, #view-iliad1.gfont-tinos .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-tinos .greek-line, :is(#view-iliad6,#view-iliad24).gfont-tinos .info-panel .word-greek { font-family: "Tinos", var(--serif); }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-tinos .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-tinos .info-panel .word-greek { font-family: "Tinos", var(--serif); }
   #view-iliad1.gfont-notoserif .greek-line, #view-iliad1.gfont-notoserif .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-notoserif .greek-line, :is(#view-iliad6,#view-iliad24).gfont-notoserif .info-panel .word-greek { font-family: "Noto Serif", var(--serif); }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-notoserif .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-notoserif .info-panel .word-greek { font-family: "Noto Serif", var(--serif); }
   #view-iliad1.gfont-alegreyaitalic .greek-line, #view-iliad1.gfont-alegreyaitalic .info-panel .word-greek,
-  :is(#view-iliad6,#view-iliad24).gfont-alegreyaitalic .greek-line, :is(#view-iliad6,#view-iliad24).gfont-alegreyaitalic .info-panel .word-greek { font-family: "Alegreya", var(--serif); font-style: italic; }
-  #view-iliad1.gfont-cormorant .greek-line, :is(#view-iliad6,#view-iliad24).gfont-cormorant .greek-line { font-size: 29px; }
-  #view-iliad1.gfont-alegreya .greek-line, :is(#view-iliad6,#view-iliad24).gfont-alegreya .greek-line { font-size: 28px; }
-  #view-iliad1.gfont-didot .greek-line, :is(#view-iliad6,#view-iliad24).gfont-didot .greek-line { font-size: 26px; letter-spacing: 0.01em; }
-  #view-iliad1.gfont-neohellenic .greek-line, :is(#view-iliad6,#view-iliad24).gfont-neohellenic .greek-line,
-  #view-iliad1.gfont-tinos .greek-line, :is(#view-iliad6,#view-iliad24).gfont-tinos .greek-line,
-  #view-iliad1.gfont-notoserif .greek-line, :is(#view-iliad6,#view-iliad24).gfont-notoserif .greek-line { font-size: 26px; }
-  #view-iliad1.gfont-alegreyaitalic .greek-line, :is(#view-iliad6,#view-iliad24).gfont-alegreyaitalic .greek-line { font-size: 28px; }
+  :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-alegreyaitalic .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-alegreyaitalic .info-panel .word-greek { font-family: "Alegreya", var(--serif); font-style: italic; }
+  #view-iliad1.gfont-cormorant .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-cormorant .greek-line { font-size: 29px; }
+  #view-iliad1.gfont-alegreya .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-alegreya .greek-line { font-size: 28px; }
+  #view-iliad1.gfont-didot .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-didot .greek-line { font-size: 26px; letter-spacing: 0.01em; }
+  #view-iliad1.gfont-neohellenic .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-neohellenic .greek-line,
+  #view-iliad1.gfont-tinos .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-tinos .greek-line,
+  #view-iliad1.gfont-notoserif .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-notoserif .greek-line { font-size: 26px; }
+  #view-iliad1.gfont-alegreyaitalic .greek-line, :is(#view-iliad6,#view-iliad24,.gnt-view).gfont-alegreyaitalic .greek-line { font-size: 28px; }
 
   /* ---------- 변신 이야기·엘 시드·루지아다스: 라틴어 계열 글꼴 선택 (라틴/스페인어/포르투갈어 공통) ---------- */
   #view-meta1.lfont-cinzel .greek-line, #view-meta1.lfont-cinzel .info-panel .word-greek,
@@ -2125,7 +2134,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   #topInfoIliad:hover, #topInfoMeta:hover, #topInfoIliad6:hover, #topInfoIliad24:hover, #topInfoMeta14:hover, #topInfoGenesis1:hover { color: var(--accent); }
 
   /* 작품별 테마 색 */
-  #view-iliad1, #view-iliad6, #view-iliad24 { --accent: #b3903f; --accent-dark: #8a6a26; --accent-light: #f7edd2; --accent-2: #d8bd77; --border: #e6ddc4; --border-soft: #efe9d8; }
+  #view-iliad1, :is(#view-iliad6,.gnt-view), #view-iliad24 { --accent: #b3903f; --accent-dark: #8a6a26; --accent-light: #f7edd2; --accent-2: #d8bd77; --border: #e6ddc4; --border-soft: #efe9d8; }
   #view-meta1, #view-meta14 { --accent: #9c8a5c; --accent-dark: #6f6038; --accent-light: #f1ead4; --accent-2: #c2ac74; --border: #e2dac0; --border-soft: #ece5d1; }
   #view-sanguo1 { --accent: #9c2b2b; --accent-dark: #6e1c1c; --accent-light: #f5e0d9; --accent-2: #c15a45; --border: #e6c9be; --border-soft: #f0ddd4; }
   .shelf.theme-iliad { --accent: #b3903f; --accent-dark: #8a6a26; --accent-light: #f7edd2; --accent-2: #d8bd77; }
@@ -2220,7 +2229,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
   [data-theme="dark"] #view-comingsoon.theme-iliad,
   [data-theme="dark"] #view-iliad1,
 [data-theme="dark"] #view-iliad24,
-  [data-theme="dark"] #view-iliad6 { --accent: #D9AC52; --accent-dark: #F0CE8C; --accent-light: #34280F; --accent-2: #C79A44; }
+  [data-theme="dark"] :is(#view-iliad6,.gnt-view) { --accent: #D9AC52; --accent-dark: #F0CE8C; --accent-light: #34280F; --accent-2: #C79A44; }
   [data-theme="dark"] .shelf.theme-meta,
   [data-theme="dark"] #view-comingsoon.theme-meta,
   [data-theme="dark"] #view-meta1,
@@ -4158,6 +4167,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
             <div class="ai-prog" id="aiProg" hidden>
               <div class="ai-prog-top"><b id="aiProgTxt">0 / 0행</b><span id="aiProgEta"></span></div>
               <div class="ai-prog-bar" aria-hidden="true"><i class="ok" id="aiProgOk"></i><i class="bad" id="aiProgBad"></i></div>
+              <div class="ai-prog-now" id="aiProgNow" hidden><span id="aiProgNowTxt"></span><button type="button" class="ai-btn" id="aiProgGo">지금 행 보기</button></div>
               <div class="ai-prog-msg" id="aiProgMsg" aria-live="polite"></div>
               <div class="ai-prog-btns" id="aiProgBtns"><button type="button" class="ai-btn" id="aiProgPause">일시정지</button><button type="button" class="ai-btn" id="aiProgStop">중단</button></div>
               <div class="ai-prog-fail" id="aiProgFail" hidden><span>실패한 행</span><span id="aiProgChips"></span><button type="button" class="ai-link" id="aiProgRetry">재시도</button></div>
@@ -4234,9 +4244,8 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 <!-- ================= 서재(허브) 화면 ================= -->
 <div id="view-hub" class="view active">
   <div class="hub-header">
-    <div class="hub-kicker">Ελληνικά<span class="div-dot">·</span><wbr>Latina<span class="div-dot">·</span><wbr>עברית<span class="div-dot">·</span><wbr>Castellano<span class="div-dot">·</span><wbr>Português<span class="div-dot">·</span><wbr>文言文</div>
+    <div class="hub-kicker">Ελληνικά<span class="div-dot">·</span><wbr>Latina<span class="div-dot">·</span><wbr>עִבְרִית<span class="div-dot">·</span><wbr>Castellano<span class="div-dot">·</span><wbr>Português<span class="div-dot">·</span><wbr>文言文</div>
     <h1>서재</h1>
-    <p class="subtitle">언어를 고르면 그 언어의 책이 나옵니다.</p>
   </div>
 
   <div class="bookshelf">
@@ -4391,6 +4400,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <button id="transToggleIliad">번역 전체 보기</button>
     <button id="myTransToggleIliad">내 번역 보기</button>
     <button id="closeAllInfoIliad" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
+    <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
       <button type="button" class="font-pop-btn" aria-haspopup="true" aria-expanded="false" aria-label="글꼴 설정" title="글꼴 설정">Aa</button>
       <div class="font-pop-panel" role="group" aria-label="글꼴 설정">
@@ -4429,6 +4439,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <button id="transToggleIliad6">번역 전체 보기</button>
     <button id="myTransToggleIliad6">내 번역 보기</button>
     <button id="closeAllInfoIliad6" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
+    <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
       <button type="button" class="font-pop-btn" aria-haspopup="true" aria-expanded="false" aria-label="글꼴 설정" title="글꼴 설정">Aa</button>
       <div class="font-pop-panel" role="group" aria-label="글꼴 설정">
@@ -4467,6 +4478,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <button id="transToggleIliad24">번역 전체 보기</button>
     <button id="myTransToggleIliad24">내 번역 보기</button>
     <button id="closeAllInfoIliad24" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
+    <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
       <button type="button" class="font-pop-btn" aria-haspopup="true" aria-expanded="false" aria-label="글꼴 설정" title="글꼴 설정">Aa</button>
       <div class="font-pop-panel" role="group" aria-label="글꼴 설정">
@@ -4505,6 +4517,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <button id="transToggleMeta">번역 전체 보기</button>
     <button id="myTransToggleMeta">내 번역 보기</button>
     <button id="closeAllInfoMeta" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
+    <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
       <button type="button" class="font-pop-btn" aria-haspopup="true" aria-expanded="false" aria-label="글꼴 설정" title="글꼴 설정">Aa</button>
       <div class="font-pop-panel" role="group" aria-label="글꼴 설정">
@@ -4542,6 +4555,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <button id="transToggleMeta14">번역 전체 보기</button>
     <button id="myTransToggleMeta14">내 번역 보기</button>
     <button id="closeAllInfoMeta14" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
+    <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
       <button type="button" class="font-pop-btn" aria-haspopup="true" aria-expanded="false" aria-label="글꼴 설정" title="글꼴 설정">Aa</button>
       <div class="font-pop-panel" role="group" aria-label="글꼴 설정">
@@ -4579,6 +4593,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <button id="transToggleGenesis1">번역 전체 보기</button>
     <button id="myTransToggleGenesis1">내 번역 보기</button>
     <button id="closeAllInfoGenesis1" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
+    <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
       <button type="button" class="font-pop-btn" aria-haspopup="true" aria-expanded="false" aria-label="글꼴 설정" title="글꼴 설정">Aa</button>
       <div class="font-pop-panel" role="group" aria-label="글꼴 설정">
@@ -4616,6 +4631,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <button id="transToggleCid1">번역 전체 보기</button>
     <button id="myTransToggleCid1">내 번역 보기</button>
     <button id="closeAllInfoCid1" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
+    <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
       <button type="button" class="font-pop-btn" aria-haspopup="true" aria-expanded="false" aria-label="글꼴 설정" title="글꼴 설정">Aa</button>
       <div class="font-pop-panel" role="group" aria-label="글꼴 설정">
@@ -4653,6 +4669,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <button id="transToggleLusiadas1">번역 전체 보기</button>
     <button id="myTransToggleLusiadas1">내 번역 보기</button>
     <button id="closeAllInfoLusiadas1" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
+    <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
       <button type="button" class="font-pop-btn" aria-haspopup="true" aria-expanded="false" aria-label="글꼴 설정" title="글꼴 설정">Aa</button>
       <div class="font-pop-panel" role="group" aria-label="글꼴 설정">
@@ -4690,6 +4707,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
     <button id="transToggleSanguo1">번역 전체 보기</button>
     <button id="myTransToggleSanguo1">내 번역 보기</button>
     <button id="closeAllInfoSanguo1" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
+    <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
       <button type="button" class="font-pop-btn" aria-haspopup="true" aria-expanded="false" aria-label="글꼴 설정" title="글꼴 설정">Aa</button>
       <div class="font-pop-panel" role="group" aria-label="글꼴 설정">
@@ -5193,6 +5211,79 @@ const HEB_BOOKS = [{"unit":"장","key":"exodus","name":"Exodus","label":"출애�
   {"unit":"장","key":"malachi","name":"Malachi","label":"말라기","sec":"예언서","abbr":"Mal.","counts":[14,17,24]}];
 const HEB_KEYS = new Set(HEB_BOOKS.map(b => b.key));
 const isHeb = k => k === 'genesis' || HEB_KEYS.has(k);
+// 신약(성경 그리스어): 본문 OpenGNT (CC BY-SA 4.0)
+const GNT_BOOKS = [{"unit":"장","key":"matthew","name":"Matthew","label":"마태복음","sec":"복음서","abbr":"Matt.","counts":[25,23,17,25,48,34,29,34,38,42,30,50,58,36,39,28,27,35,30,34,46,46,39,51,46,75,66,20]},
+  {"unit":"장","key":"mark","name":"Mark","label":"마가복음","sec":"복음서","abbr":"Mark","counts":[45,28,35,41,43,56,37,38,50,52,33,44,37,72,47,20]},
+  {"unit":"장","key":"luke","name":"Luke","label":"누가복음","sec":"복음서","abbr":"Luke","counts":[80,52,38,44,39,49,50,56,62,42,54,59,35,35,32,31,37,43,48,47,38,71,56,53]},
+  {"unit":"장","key":"john","name":"John","label":"요한복음","sec":"복음서","abbr":"John","counts":[51,25,36,54,47,71,53,59,41,42,57,50,38,31,27,33,26,40,42,31,25]},
+  {"unit":"장","key":"acts","name":"Acts","label":"사도행전","sec":"역사서","abbr":"Acts","counts":[26,47,26,37,42,15,60,40,43,48,30,25,52,28,41,40,34,28,40,38,40,30,35,27,27,32,44,31]},
+  {"unit":"장","key":"romans","name":"Romans","label":"로마서","sec":"바울서신","abbr":"Rom.","counts":[32,29,31,25,21,23,25,39,33,21,36,21,14,23,33,27]},
+  {"unit":"장","key":"corinthiansa","name":"CorinthiansA","label":"고린도전서","sec":"바울서신","abbr":"1Cor.","counts":[31,16,23,21,13,20,40,13,27,33,34,31,13,40,58,24]},
+  {"unit":"장","key":"corinthiansb","name":"CorinthiansB","label":"고린도후서","sec":"바울서신","abbr":"2Cor.","counts":[24,17,18,18,21,18,16,24,15,18,33,21,13]},
+  {"unit":"장","key":"galatians","name":"Galatians","label":"갈라디아서","sec":"바울서신","abbr":"Gal.","counts":[24,21,29,31,26,18]},
+  {"unit":"장","key":"ephesians","name":"Ephesians","label":"에베소서","sec":"바울서신","abbr":"Eph.","counts":[23,22,21,32,33,24]},
+  {"unit":"장","key":"philippians","name":"Philippians","label":"빌립보서","sec":"바울서신","abbr":"Phil.","counts":[30,30,21,23]},
+  {"unit":"장","key":"colossians","name":"Colossians","label":"골로새서","sec":"바울서신","abbr":"Col.","counts":[29,23,25,18]},
+  {"unit":"장","key":"thessaloniansa","name":"ThessaloniansA","label":"데살로니가전서","sec":"바울서신","abbr":"1Thess.","counts":[10,20,13,18,28]},
+  {"unit":"장","key":"thessaloniansb","name":"ThessaloniansB","label":"데살로니가후서","sec":"바울서신","abbr":"2Thess.","counts":[12,17,18]},
+  {"unit":"장","key":"timothya","name":"TimothyA","label":"디모데전서","sec":"바울서신","abbr":"1Tim.","counts":[20,15,16,16,25,21]},
+  {"unit":"장","key":"timothyb","name":"TimothyB","label":"디모데후서","sec":"바울서신","abbr":"2Tim.","counts":[18,26,17,22]},
+  {"unit":"장","key":"titus","name":"Titus","label":"디도서","sec":"바울서신","abbr":"Titus","counts":[16,15,15]},
+  {"unit":"장","key":"philemon","name":"Philemon","label":"빌레몬서","sec":"바울서신","abbr":"Phlm.","counts":[25]},
+  {"unit":"장","key":"hebrews","name":"Hebrews","label":"히브리서","sec":"공동서신","abbr":"Heb.","counts":[14,18,19,16,14,20,28,13,28,39,40,29,25]},
+  {"unit":"장","key":"james","name":"James","label":"야고보서","sec":"공동서신","abbr":"Jas.","counts":[27,26,18,17,20]},
+  {"unit":"장","key":"petera","name":"PeterA","label":"베드로전서","sec":"공동서신","abbr":"1Pet.","counts":[25,25,22,19,14]},
+  {"unit":"장","key":"peterb","name":"PeterB","label":"베드로후서","sec":"공동서신","abbr":"2Pet.","counts":[21,22,18]},
+  {"unit":"장","key":"johna","name":"JohnA","label":"요한일서","sec":"공동서신","abbr":"1John","counts":[10,29,24,21,21]},
+  {"unit":"장","key":"johnb","name":"JohnB","label":"요한이서","sec":"공동서신","abbr":"2John","counts":[13]},
+  {"unit":"장","key":"johnc","name":"JohnC","label":"요한삼서","sec":"공동서신","abbr":"3John","counts":[15]},
+  {"unit":"장","key":"jude","name":"Jude","label":"유다서","sec":"공동서신","abbr":"Jude","counts":[25]},
+  {"unit":"장","key":"revelation","name":"Revelation","label":"요한계시록","sec":"예언서","abbr":"Rev.","counts":[20,29,22,11,14,17,17,13,21,11,19,18,18,20,8,21,18,24,21,15,27,21]}];
+// 70인역: 본문 Brenton (eBible.org, 퍼블릭 도메인). 신약과 같은 방식(그리스어 · 원문)으로 다룬다
+GNT_BOOKS.push(
+  {"unit":"장","key":"lxxgenesis","name":"LxxGenesis","label":"70인역 창세기","title":"창세기","sec":"모세오경","abbr":"LXX Gen","lxx":1,"counts":[31,25,24,26,32,22,24,22,29,32,32,20,18,24,21,16,27,33,38,18,34,24,20,67,34,35,46,22,35,43,54,33,20,31,29,43,36,30,23,23,57,38,34,34,28,34,31,22,33,26]},
+  {"unit":"장","key":"lxxexodus","name":"LxxExodus","label":"70인역 출애굽기","title":"출애굽기","sec":"모세오경","abbr":"LXX Exod","lxx":1,"counts":[22,25,22,31,23,30,29,28,35,29,10,51,22,31,27,36,16,27,25,26,37,30,33,18,40,37,21,43,46,38,18,35,23,35,35,38,21,27,23,38]},
+  {"unit":"장","key":"lxxleviticus","name":"LxxLeviticus","label":"70인역 레위기","title":"레위기","sec":"모세오경","abbr":"LXX Lev","lxx":1,"counts":[17,16,17,35,26,23,38,36,24,20,47,8,59,57,33,34,16,30,37,27,24,33,44,23,55,46,34]},
+  {"unit":"장","key":"lxxnumbers","name":"LxxNumbers","label":"70인역 민수기","title":"민수기","sec":"모세오경","abbr":"LXX Num","lxx":1,"counts":[54,34,51,49,31,27,89,26,23,36,35,16,33,45,41,35,28,32,22,29,35,41,30,25,18,65,23,31,39,17,54,42,56,29,34,13]},
+  {"unit":"장","key":"lxxdeuteronomy","name":"LxxDeuteronomy","label":"70인역 신명기","title":"신명기","sec":"모세오경","abbr":"LXX Deut","lxx":1,"counts":[46,37,29,49,33,25,26,20,29,22,32,31,19,29,23,22,20,22,21,20,23,29,26,22,19,19,26,68,29,20,30,52,29,12]},
+  {"unit":"장","key":"lxxjoshua","name":"LxxJoshua","label":"70인역 여호수아","title":"여호수아","sec":"역사서","abbr":"LXX Josh","lxx":1,"counts":[18,24,17,24,15,27,26,29,27,42,23,24,32,15,63,10,18,28,51,9,45,34,16,33]},
+  {"unit":"장","key":"lxxjudges","name":"LxxJudges","label":"70인역 사사기","title":"사사기","sec":"역사서","abbr":"LXX Judg","lxx":1,"counts":[36,23,31,24,31,40,25,35,57,18,40,15,25,20,20,31,13,31,30,48,25]},
+  {"unit":"장","key":"lxxruth","name":"LxxRuth","label":"70인역 룻기","title":"룻기","sec":"역사서","abbr":"LXX Ruth","lxx":1,"counts":[22,23,18,22]},
+  {"unit":"장","key":"lxxkingdomsa","name":"LxxKingdomsA","label":"70인역 사무엘상","title":"사무엘상","sec":"역사서","abbr":"LXX 1Kgdms","lxx":1,"counts":[28,36,21,22,12,21,17,22,27,27,15,25,23,52,35,23,54,29,24,42,16,23,28,23,44,25,12,25,11,31,13]},
+  {"unit":"장","key":"lxxkingdomsb","name":"LxxKingdomsB","label":"70인역 사무엘하","title":"사무엘하","sec":"역사서","abbr":"LXX 2Kgdms","lxx":1,"counts":[27,32,39,12,25,23,29,18,13,19,27,31,39,33,37,23,29,32,44,26,22,51,39,25]},
+  {"unit":"장","key":"lxxkingdomsc","name":"LxxKingdomsC","label":"70인역 열왕기상","title":"열왕기상","sec":"역사서","abbr":"LXX 3Kgdms","lxx":1,"counts":[53,46,28,19,32,36,50,66,28,29,43,33,34,31,34,34,24,46,21,29,43,54]},
+  {"unit":"장","key":"lxxkingdomsd","name":"LxxKingdomsD","label":"70인역 열왕기하","title":"열왕기하","sec":"역사서","abbr":"LXX 4Kgdms","lxx":1,"counts":[18,25,27,44,27,33,20,29,37,36,20,22,25,29,38,20,41,37,37,21,26,20,37,20,30]},
+  {"unit":"장","key":"lxxchroniclesa","name":"LxxChroniclesA","label":"70인역 역대상","title":"역대상","sec":"역사서","abbr":"LXX 1Chr","lxx":1,"counts":[54,55,24,43,41,66,40,40,44,14,47,41,14,17,29,43,27,17,19,8,30,19,32,31,31,32,34,21,30]},
+  {"unit":"장","key":"lxxchroniclesb","name":"LxxChroniclesB","label":"70인역 역대하","title":"역대하","sec":"역사서","abbr":"LXX 2Chr","lxx":1,"counts":[18,17,17,22,14,42,22,18,31,19,23,16,23,14,19,14,19,34,11,37,20,12,21,27,28,23,9,27,36,27,21,33,25,33,27,23]},
+  {"unit":"장","key":"lxxesdrasb","name":"LxxEsdrasB","label":"70인역 에스라·느헤미야","title":"에스라·느헤미야","sec":"역사서","abbr":"LXX 2Esd","lxx":1,"counts":[11,70,13,24,17,22,28,36,15,44,11,20,37,17,19,19,73,18,37,40,36,47,31]},
+  {"unit":"장","key":"lxxesther","name":"LxxEsther","label":"70인역 에스더","title":"에스더","sec":"역사서","abbr":"LXX Esth","lxx":1,"counts":[22,23,15,17,14,14,10,17,32,3]},
+  {"unit":"편","key":"lxxpsalms","name":"LxxPsalms","label":"70인역 시편","title":"시편","sec":"시가서","abbr":"LXX Ps","lxx":1,"counts":[6,12,9,9,13,11,18,10,39,7,9,6,7,5,11,15,51,15,10,14,32,6,10,22,12,14,9,11,13,25,11,22,23,28,13,40,23,14,18,14,12,5,27,18,12,10,15,21,23,21,11,7,9,24,14,12,12,18,14,9,13,12,11,14,20,8,36,37,6,24,20,28,23,11,13,21,72,13,20,17,8,19,13,14,17,7,19,53,17,16,16,5,23,11,13,12,9,9,5,8,29,22,35,45,48,43,14,31,7,10,10,9,26,9,10,2,29,176,7,8,9,4,8,5,6,5,6,8,8,3,18,3,3,21,26,9,8,24,14,10,8,12,15,21,10,11,9,14,9,6,7]},
+  {"unit":"장","key":"lxxproverbs","name":"LxxProverbs","label":"70인역 잠언","title":"잠언","sec":"시가서","abbr":"LXX Prov","lxx":1,"counts":[33,22,35,27,23,35,27,36,18,32,31,28,25,35,33,33,28,22,29,30,31,29,35,62,28,28,27,28,27,0,31]},
+  {"unit":"장","key":"lxxecclesiastes","name":"LxxEcclesiastes","label":"70인역 전도서","title":"전도서","sec":"시가서","abbr":"LXX Eccl","lxx":1,"counts":[18,26,22,17,19,12,29,17,18,20,10,14]},
+  {"unit":"장","key":"lxxsong","name":"LxxSong","label":"70인역 아가","title":"아가","sec":"시가서","abbr":"LXX Song","lxx":1,"counts":[17,17,11,16,16,12,14,14]},
+  {"unit":"장","key":"lxxjob","name":"LxxJob","label":"70인역 욥기","title":"욥기","sec":"시가서","abbr":"LXX Job","lxx":1,"counts":[22,13,26,21,27,30,21,22,35,22,20,25,28,22,35,22,16,21,29,29,34,30,17,25,6,14,23,28,25,31,40,22,33,37,16,33,24,41,30,32,26,17]},
+  {"unit":"장","key":"lxxhosea","name":"LxxHosea","label":"70인역 호세아","title":"호세아","sec":"예언서","abbr":"LXX Hos","lxx":1,"counts":[9,25,5,19,15,11,16,14,17,15,11,15,15,10]},
+  {"unit":"장","key":"lxxamos","name":"LxxAmos","label":"70인역 아모스","title":"아모스","sec":"예언서","abbr":"LXX Amos","lxx":1,"counts":[15,16,15,13,27,14,17,14,15]},
+  {"unit":"장","key":"lxxmicah","name":"LxxMicah","label":"70인역 미가","title":"미가","sec":"예언서","abbr":"LXX Mic","lxx":1,"counts":[16,13,12,14,14,16,20]},
+  {"unit":"장","key":"lxxjoel","name":"LxxJoel","label":"70인역 요엘","title":"요엘","sec":"예언서","abbr":"LXX Joel","lxx":1,"counts":[20,27,5,21]},
+  {"unit":"장","key":"lxxobadiah","name":"LxxObadiah","label":"70인역 오바댜","title":"오바댜","sec":"예언서","abbr":"LXX Obad","lxx":1,"counts":[21]},
+  {"unit":"장","key":"lxxjonah","name":"LxxJonah","label":"70인역 요나","title":"요나","sec":"예언서","abbr":"LXX Jonah","lxx":1,"counts":[16,11,10,11]},
+  {"unit":"장","key":"lxxnahum","name":"LxxNahum","label":"70인역 나훔","title":"나훔","sec":"예언서","abbr":"LXX Nah","lxx":1,"counts":[14,14,19]},
+  {"unit":"장","key":"lxxhabakkuk","name":"LxxHabakkuk","label":"70인역 하박국","title":"하박국","sec":"예언서","abbr":"LXX Hab","lxx":1,"counts":[17,20,19]},
+  {"unit":"장","key":"lxxzephaniah","name":"LxxZephaniah","label":"70인역 스바냐","title":"스바냐","sec":"예언서","abbr":"LXX Zeph","lxx":1,"counts":[18,15,20]},
+  {"unit":"장","key":"lxxhaggai","name":"LxxHaggai","label":"70인역 학개","title":"학개","sec":"예언서","abbr":"LXX Hag","lxx":1,"counts":[15,23]},
+  {"unit":"장","key":"lxxzechariah","name":"LxxZechariah","label":"70인역 스가랴","title":"스가랴","sec":"예언서","abbr":"LXX Zech","lxx":1,"counts":[17,17,10,14,11,15,14,23,17,12,17,14,9,21]},
+  {"unit":"장","key":"lxxmalachi","name":"LxxMalachi","label":"70인역 말라기","title":"말라기","sec":"예언서","abbr":"LXX Mal","lxx":1,"counts":[14,17,24]},
+  {"unit":"장","key":"lxxisaiah","name":"LxxIsaiah","label":"70인역 이사야","title":"이사야","sec":"예언서","abbr":"LXX Isa","lxx":1,"counts":[31,21,26,6,30,13,25,23,20,34,16,6,22,32,9,14,14,7,25,6,17,25,18,23,12,21,13,29,24,33,9,20,24,17,10,22,38,22,8,31,29,25,28,28,25,13,15,22,26,11,23,15,12,17,13,11,21,14,21,22,11,12,19,11,25,24]},
+  {"unit":"장","key":"lxxjeremiah","name":"LxxJeremiah","label":"70인역 예레미야","title":"예레미야","sec":"예언서","abbr":"LXX Jer","lxx":1,"counts":[19,37,25,31,31,30,34,23,25,25,23,17,27,22,21,21,27,23,15,18,14,30,40,10,20,28,46,64,7,33,44,38,24,22,17,32,24,40,44,13,22,19,32,21,28,18,16,18,22,13,35,34]},
+  {"unit":"장","key":"lxxlamentations","name":"LxxLamentations","label":"70인역 애가","title":"애가","sec":"예언서","abbr":"LXX Lam","lxx":1,"counts":[22,22,66,22,22]},
+  {"unit":"장","key":"lxxezekiel","name":"LxxEzekiel","label":"70인역 에스겔","title":"에스겔","sec":"예언서","abbr":"LXX Ezek","lxx":1,"counts":[28,10,27,17,17,14,27,18,11,22,25,28,23,23,8,63,24,32,14,44,37,31,49,27,17,21,36,26,21,26,18,32,33,31,15,38,28,23,29,49,26,20,27,31,25,24,23,35]},
+  {"unit":"장","key":"lxxdaniel","name":"LxxDaniel","label":"70인역 다니엘","title":"다니엘","sec":"예언서","abbr":"LXX Dan","lxx":1,"counts":[21,49,97,37,30,29,28,27,27,21,45,13]},
+);
+const GNT_KEYS = new Set(GNT_BOOKS.map(b => b.key));
+const isGnt = k => GNT_KEYS.has(k);
+const isBible = k => isHeb(k) || isGnt(k);
+const isSrcBook = k => HEB_KEYS.has(k) || GNT_KEYS.has(k);   // 원문만 있는 책
 const CHAPTER_DATA_IDS = {
   linesIliad:     'data-linesIliad',
   linesIliad6:    'data-linesIliad6',
@@ -5442,6 +5533,7 @@ function isAmbigLegacyRef(ref) {
 }
 var REF_FMT = { iliad: ['Iliad ', '.'], meta: ['Metamorphoses ', '.'], genesis: ['창세기 ', ':'], cid: ['Cid ', '.'], lusiadas: ['Lusiadas ', '.'], sanguo: ['삼국지연의 ', '回.'] };
 HEB_BOOKS.forEach(b => { REF_FMT[b.key] = [b.label + ' ', ':']; });
+GNT_BOOKS.forEach(b => { REF_FMT[b.key] = [b.label + ' ', ':']; });
 function fmtRef(ref, workKey, book) {
   const f = REF_FMT[workKey], b = parseInt(book, 10);
   if (!f || isNaN(b)) return String(ref || '');
@@ -5530,6 +5622,7 @@ async function loadChapterData(varName) {
 // 작품별 구글 폰트 그룹 (기본 UI 폰트는 <head>에서 항상 로드, 나머지는 여기서 지연 로드)
 const WORK_FONT_GROUP = { iliad: 'greek', meta: 'latin', cid: 'latin', lusiadas: 'latin', genesis: 'hebrew', sanguo: 'chinese' };
 HEB_BOOKS.forEach(b => { WORK_FONT_GROUP[b.key] = 'hebrew'; });
+GNT_BOOKS.forEach(b => { WORK_FONT_GROUP[b.key] = 'greek'; });
 const WORK_FONT_URLS = {
   greek: 'https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,400..700;1,400..700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Alegreya:ital,wght@0,400..900;1,400..900&family=GFS+Didot&family=GFS+Neohellenic&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Serif:ital,wght@0,400..700;1,400..700&display=swap',
   latin: 'https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=MedievalSharp&family=Cinzel:wght@400..700&family=IM+Fell+English&family=Cormorant+Garamond:ital,wght@0,400..700;1,400..700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Marcellus&family=Uncial+Antiqua&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Herr+Von+Muellerhoff&display=swap',
@@ -5882,15 +5975,16 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
     try { savedMyTrans = localStorage.getItem(myTransKey); } catch (e) { savedMyTrans = null; }
     myTransBox.innerHTML =
       '<div class="my-trans-inner"><div class="pad">' +
-      '<p class="my-trans-label">내 번역</p>' +
-      '<textarea placeholder="이 행을 직접 번역해서 적어보세요"></textarea>' +
+      '<div class="mt-grow"><textarea rows="1" placeholder="내 번역" aria-label="내 번역"></textarea></div>' +
       '<div class="my-trans-actions"><span class="my-trans-status"></span></div>' +
       '</div></div>';
     const myTransTextarea = myTransBox.querySelector('textarea');
     myTransTextarea.value = savedMyTrans !== null ? savedMyTrans : '';
+    myTransTextarea.parentNode.dataset.v = myTransTextarea.value;
     const myTransStatus = myTransBox.querySelector('.my-trans-status');
     let myTransSaveTimer = null;
     myTransTextarea.addEventListener('input', () => {
+      myTransTextarea.parentNode.dataset.v = myTransTextarea.value;
       myTransStatus.textContent = '';
       clearTimeout(myTransSaveTimer);
       const runTransSave = () => {
@@ -6089,15 +6183,22 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
   const old = view.querySelector('.jump-nav[data-for="' + containerId + '"]');
   if (old) old.remove();
 
-  // 행이 50개 미만이면 바로가기가 필요 없으니 만들지 않는다.
-  if (!linesArr || linesArr.length < 50) return;
+  // 모든 권·장에 만든다. 숫자 간격은 행 수에 맞춘다.
+  if (!linesArr || linesArr.length < 2) return;
+  const len = linesArr.length, step = len <= 12 ? 1 : len <= 30 ? 5 : len <= 100 ? 10 : len <= 200 ? 20 : 50;
 
   const nav = document.createElement('div');
   nav.className = 'jump-nav';
   nav.dataset.for = containerId;
 
+  const pick = document.createElement('button');
+  pick.type = 'button'; pick.className = 'jn-pick'; pick.textContent = '#';
+  pick.title = '번호 골라 이동'; pick.setAttribute('aria-label', '번호 골라 이동');
+  pick.addEventListener('click', () => { if (window.__rowPicker) window.__rowPicker(pick, containerId, linesArr); });
+  nav.appendChild(pick);
+
   const buttons = [];
-  for (let idx = 0; idx < linesArr.length; idx += 50) {
+  for (let idx = 0; idx < linesArr.length; idx += step) {
     const btn = document.createElement('button');
     btn.type = 'button';
     // 표시는 '배열 순번'이 아니라 그 자리 행의 실제 번호(ref)로 한다.
@@ -6106,28 +6207,18 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
     const ln = refLineNo(linesArr[idx] && linesArr[idx].ref);
     btn.textContent = isNaN(ln) ? String(idx + 1) : String(ln);
     if (linesArr[idx] && linesArr[idx].ref) btn.title = fmtRef(linesArr[idx].ref, workKey, book);
-    btn.addEventListener('click', () => {
-      const target = document.getElementById(containerId + '-line-' + idx);
-      const api = window.__lineApi && window.__lineApi[containerId];
-      if (api) api.hydrateRange(idx - 14, idx + 10);
-      if (target) target.scrollIntoView({ block: 'start' });
-    });
+    btn.addEventListener('click', () => window.__jumpTo(containerId, idx));
     nav.appendChild(btn);
     buttons.push({ idx, btn });
   }
   // 맨 아래 버튼: 이 권의 마지막 행 번호로 바로 이동 (다른 버튼과 같은 숫자 모양)
-  if ((linesArr.length - 1) % 50 !== 0) {
+  if ((linesArr.length - 1) % step !== 0) {
     const lastIdx = linesArr.length - 1, endBtn = document.createElement('button');
     endBtn.type = 'button';
     const lastRef = linesArr[lastIdx] && linesArr[lastIdx].ref, lastNo = refLineNo(lastRef);
     endBtn.textContent = isNaN(lastNo) ? String(lastIdx + 1) : String(lastNo);
     if (lastRef) endBtn.title = fmtRef(lastRef, workKey, book);
-    endBtn.addEventListener('click', () => {
-      const api = window.__lineApi && window.__lineApi[containerId];
-      if (api) api.hydrateRange(Math.max(0, lastIdx - 24), lastIdx);
-      const target = document.getElementById(containerId + '-line-' + lastIdx);
-      if (target) target.scrollIntoView({ block: 'start' });
-    });
+    endBtn.addEventListener('click', () => window.__jumpTo(containerId, lastIdx));
     nav.appendChild(endBtn);
   }
   view.appendChild(nav);
@@ -6351,6 +6442,11 @@ const VOCAB_LINE_SOURCES = {
 };
 
 HEB_BOOKS.forEach(b => { VOCAB_LINE_SOURCES[b.key] = { 1: 'lines' + b.name + '1' }; });
+GNT_BOOKS.forEach(b => {
+  VOCAB_WORKS.push({ key: b.key, label: b.label, chapters: [ { book: 1, label: '1' + b.unit } ] });
+  WORK_LANG_LABEL[b.key] = '그리스어'; WORKS_WITH_PARSE.add(b.key); WORKS_WITH_PPARTS.add(b.key); WORKS_WITH_BETA_CODE.add(b.key);
+  VOCAB_LINE_SOURCES[b.key] = { 1: 'lines' + b.name + '1' };
+});
 
 // ref -> words 배열 조회용 인덱스를 만든다 (문법 분석 정보 역참조용)
 function buildRefWordIndex(linesArr) {
@@ -8370,8 +8466,18 @@ function resetShelfCover() {             // 창은 닫지 않고, 미리보기�
 /* ---------- 메인 메뉴: 언어 칸 → 책 칸(황금비) → 권 목록 ---------- */
 // 새 책은 기존 .shelf 마크업을 추가하고 아래 books 에 id 를 넣으면 된다.
 const LANG_SHELVES = [
-  { id: 'langHe', name: 'עברית מקראית', code: 'he', books: ['shelfGenesis'] },
-  { id: 'langGrc', name: 'Αρχαία Ελληνικά', code: 'el', books: ['shelfIliad'] },
+  { id: 'langHe', name: 'עִבְרִית מִקְרָאִית', code: 'he', books: ['shelfGenesis'] },
+  // 그리스어는 한 칸으로 묶고 안에서 방언·시대별로 나눈다. 책이 없는 갈래는 '준비 중'
+  { id: 'langGrc', name: 'Αρχαία Ελληνικά', code: 'el', books: [], groups: [
+    { id: 'grcAttic',  name: 'Ἀττική',  ko: '애틱 (고전기)', books: [] },
+    { id: 'grcHomer',  name: 'Ὁμηρική', ko: '호메로스',      books: ['shelfIliad'] },
+    { id: 'grcDoric',  name: 'Δωρική',  ko: '도리스',        books: [] },
+    { id: 'grcIonic',  name: 'Ἰωνική',  ko: '이오니아',      books: [] },
+    { id: 'grcKoine',  name: 'Κοινή',   ko: '코이네',        books: [], groups: [
+      { id: 'grcNT',  name: 'Καινὴ Διαθήκη', ko: '신약',   books: [] },
+      { id: 'grcLXX', name: 'Ἑβδομήκοντα',   ko: '70인역', books: [] }
+    ] }
+  ] },
   { id: 'langLa', name: 'Lingua Latina Classica', code: 'la', books: ['shelfMeta'] },
   { id: 'langEs', name: 'Castellano antiguo', code: 'es', books: ['shelfCid'] },
   { id: 'langPt', name: 'Português clássico', code: 'pt', books: ['shelfLusiadas'] },
@@ -8393,19 +8499,59 @@ const LANG_SHELVES = [
   const order = ['Genesis'].concat(HEB_BOOKS.map(b => b.name));   // HEB_BOOKS 는 한글 성경 순서
   LANG_SHELVES[0].books.sort((x, y) => order.indexOf(x.slice(5)) - order.indexOf(y.slice(5)));
 })();
+(function addGreekBibleShelves() {
+  const gen = document.getElementById('shelfGenesis'), koine = LANG_SHELVES.find(x => x.id === 'langGrc').groups.find(x => x.id === 'grcKoine'); if (!gen) return;
+  const chevron = gen.querySelector('.shelf-chevron').outerHTML;
+  GNT_BOOKS.forEach(b => {
+    const id = 'shelf' + b.name, el = document.createElement('div');
+    el.className = 'shelf theme-iliad heb-book gnt-book'; el.id = id; el.dataset.sec = b.sec;
+    el.innerHTML = '<button class="shelf-head" aria-expanded="false"><span class="shelf-head-text"><h2 class="work-title">' + (b.title || b.label) + '</h2><span class="work-lang">' + b.sec + ' · ' + b.counts.length + b.unit + '</span></span>' + chevron + '</button>'
+      + '<div class="shelf-body"><div class="shelf-body-inner"><div class="book-grid" id="' + b.key + 'Grid"></div><div class="legend"><span>원문 · 해설 추가 중</span></div></div></div>';
+    el.querySelector('.shelf-head').onclick = () => toggleShelf(id);
+    gen.parentNode.appendChild(el);
+    koine.groups[b.lxx ? 1 : 0].books.push(id);
+  });
+})();
 (function buildLangShelves() {
   const wrap = document.querySelector('#view-hub .bookshelf'); if (!wrap) return;
+  const CHEV = '<svg class="shelf-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const summary = books => books.length > 3 ? books[0].querySelector('.work-title').textContent + ' 외 ' + (books.length - 1) + '권' : books.map(b => b.querySelector('.work-title').textContent).join(', ');
+  const find = ids => ids.map(id => document.getElementById(id)).filter(Boolean);
+  function panel(id, name, code, sub, inner) {
+    const el = document.createElement('div'); el.className = 'lang'; el.id = id;
+    el.innerHTML = '<button type="button" class="lang-head" aria-expanded="false"><span class="lang-text"><h2 class="work-title"></h2><span class="work-lang"></span></span>' + CHEV + '</button>'
+      + '<div class="lang-body"><div class="lang-body-inner"><div class="' + inner + '"></div></div></div>';
+    const title = el.querySelector('.work-title'); title.textContent = name; title.lang = code;
+    el.querySelector('.work-lang').textContent = sub;
+    const head = el.querySelector('.lang-head');
+    head.onclick = () => head.setAttribute('aria-expanded', String(el.classList.toggle('open')));
+    return el;
+  }
+  const fill = (el, books) => books.forEach(b => el.querySelector('.book-row').appendChild(b));
+  function group(g, code) {
+    if (g.groups) {
+      const el = panel(g.id, g.name, code, g.ko + ' · ' + g.groups.map(x => x.ko).join(', '), 'sub-list');
+      g.groups.forEach(x => el.querySelector('.sub-list').appendChild(group(x, code)));
+      el.classList.add('sub');
+      return el;
+    }
+    const books = find(g.books);
+    const el = panel(g.id, g.name, code, g.ko + ' · ' + (books.length ? summary(books) : '준비 중'), 'book-row');
+    el.classList.add('sub');
+    if (books.length) fill(el, books);
+    else { el.classList.add('empty'); el.querySelector('.lang-head').disabled = true; }
+    return el;
+  }
   LANG_SHELVES.forEach(L => {
-    const books = L.books.map(id => document.getElementById(id)).filter(Boolean); if (!books.length) return;
-    const lang = document.createElement('div'); lang.className = 'lang'; lang.id = L.id;
-    lang.innerHTML = '<button type="button" class="lang-head" aria-expanded="false"><span class="lang-text"><h2 class="work-title"></h2><span class="work-lang"></span></span>'
-      + '<svg class="shelf-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
-      + '<div class="lang-body"><div class="lang-body-inner"><div class="book-row"></div></div></div>';
-    const title = lang.querySelector('.work-title'); title.textContent = L.name; title.lang = L.code;
-    lang.querySelector('.work-lang').textContent = books.length > 3 ? books[0].querySelector('.work-title').textContent + ' 외 ' + (books.length - 1) + '권' : books.map(b => b.querySelector('.work-title').textContent).join(', ');
-    const head = lang.querySelector('.lang-head');
-    head.onclick = () => head.setAttribute('aria-expanded', String(lang.classList.toggle('open')));
-    books.forEach(b => lang.querySelector('.book-row').appendChild(b));
+    if (L.groups) {
+      const lang = panel(L.id, L.name, L.code, L.groups.map(g => g.ko.split(' ')[0]).join(' · '), 'sub-list');
+      L.groups.forEach(g => lang.querySelector('.sub-list').appendChild(group(g, L.code)));
+      wrap.appendChild(lang);
+      return;
+    }
+    const books = find(L.books); if (!books.length) return;
+    const lang = panel(L.id, L.name, L.code, summary(books), 'book-row');
+    fill(lang, books);
     wrap.appendChild(lang);
   });
   wrap.querySelectorAll(':scope > .shelf-group').forEach(g => g.remove());
@@ -8425,6 +8571,7 @@ document.querySelectorAll('.shelf').forEach(sh => {
 var hubScrollY = 0;
 var VIEW_HIST = [], __navBack = false;
 function showView(viewId) {
+  ensureStudyView(viewId);
   const prevView = document.querySelector('.view.active');
   if (prevView && prevView.id === 'view-hub') hubScrollY = window.scrollY;
   if (!__navBack && prevView && prevView.id !== viewId) { VIEW_HIST.push(prevView.id); if (VIEW_HIST.length > 40) VIEW_HIST.shift(); }
@@ -8458,7 +8605,7 @@ function goBackView() {
 /* ---------- 작품별 권/장 단위 라벨 ----------
    showComingSoon과 buildBookGrid(닫힌 상태 요약)가 같은 규칙을 쓰도록 한 곳으로 모음 */
 function bookUnitLabel(accentKey) {
-  return accentKey === 'psalms' ? '편' : isHeb(accentKey) ? '장' : (accentKey === 'cid' ? '칸타르' : (accentKey === 'sanguo' ? '回' : '권'));
+  return (accentKey === 'psalms' || accentKey === 'lxxpsalms') ? '편' : isBible(accentKey) ? '장' : (accentKey === 'cid' ? '칸타르' : (accentKey === 'sanguo' ? '回' : '권'));
 }
 
 const CS_DESC_DEFAULT = '이 권은 아직 준비 중이에요.<br>곧 추가할 예정이니, 지금은 다른 권을 먼저 읽어 보세요.';
@@ -8505,7 +8652,7 @@ async function openBookFromFile(workKey, book, workName, tile) {
     catch (e) { delete __chapterScriptPromises[fileId]; showComingSoon(workName, book, workKey, fileId + '.js'); return; }
     const ch = addExtraChapter(workKey, book, true);
     if (!ch) { showComingSoon(workName, book, workKey, fileId + '.js'); return; }
-    if (!isHeb(workKey)) rememberFileBook(workKey, book);
+    if (!isBible(workKey)) rememberFileBook(workKey, book);
     showStudyView(ch.viewId);
   } finally {
     __probingBooks[key] = false;
@@ -8529,7 +8676,7 @@ function buildBookGrid(containerId, total, readyViewMap, workName, accentKey) {
     const isReady = !!readyViewMap[n];
     const tile = document.createElement('button');
     tile.type = 'button';
-    const textOnly = HEB_KEYS.has(accentKey) || (accentKey === 'genesis' && n > 1);
+    const textOnly = isSrcBook(accentKey) || (accentKey === 'genesis' && n > 1);
     tile.className = 'mac-tile' + (textOnly ? ' src' : (isReady ? ' ready' : ''));
     if (isReady && !textOnly) tile.dataset.view = readyViewMap[n];
     tile.textContent = n;
@@ -8542,7 +8689,7 @@ function buildBookGrid(containerId, total, readyViewMap, workName, accentKey) {
 
   const summaryEl = document.getElementById(containerId.replace(/Grid$/, 'ReadySummary'));
   if (summaryEl) {
-    summaryEl.textContent = readyNums.length && !HEB_KEYS.has(accentKey) ? readyNums.map(n => n + unit).join(', ') + ' 학습 가능' : '';
+    summaryEl.textContent = readyNums.length && !isSrcBook(accentKey) ? readyNums.map(n => n + unit).join(', ') + ' 학습 가능' : '';
   }
 }
 
@@ -9050,24 +9197,46 @@ const EXTRA_WORKS = {
   lusiadas: { name: 'Lusiadas', tmpl: 'linesLusiadas1', unit: n => '제' + n + '권',      grid: ['lusiadasGrid', 10, '우스 루지아다스'] },
   sanguo:   { name: 'Sanguo',   tmpl: 'linesSanguo1',   unit: n => '제' + n + '회',      grid: ['sanguoGrid', 120, '삼국지연의'] }
 };
+/* 구약·신약의 읽기 화면은 그 책을 처음 열 때 만든다(ensureStudyView). 여기서는 목록에만 올린다. */
+const HEB_BASE_HTML = document.getElementById('view-genesis1').outerHTML;
+const GNT_BASE_HTML = document.getElementById('view-iliad6').outerHTML;
 HEB_BOOKS.forEach(b => {
-  const gen = document.getElementById('view-genesis1'), last = Array.from(document.querySelectorAll('.heb-view')).pop();
   const id = 'view-' + b.key + '1', N = b.name + '1';
-  const html = gen.outerHTML.replace('id="view-genesis1"', 'id="' + id + '"').replace(/Genesis1/g, N).replace(/hebrewFontSelect/g, 'hebrewFontSelect' + N)
-    .replace('<h1>창세기 ', '<h1>' + b.label + ' ').replace('>1장</span>', '>1' + b.unit + '</span>')
-    .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기(RTL) · 단어별 해설은 순서대로 추가 중입니다</p>');
-  last.insertAdjacentHTML('afterend', html);
   CHAPTER_DATA_IDS['lines' + N] = 'data-lines' + N;
   STUDY_CHAPTERS.push({ dataVar: 'lines' + N, containerId: 'linesContainer' + N, viewId: id, workKey: b.key, book: 1,
     transToggleId: 'transToggle' + N, myTransToggleId: 'myTransToggle' + N, closeAllInfoId: 'closeAllInfo' + N, topInfoId: 'topInfo' + N,
-    font: null, hebrewSelectId: 'hebrewFontSelect' + N });
+    font: null, hebrewSelectId: 'hebrewFontSelect' + N, pending: true,
+    tpl: () => HEB_BASE_HTML.replace('id="view-genesis1"', 'id="' + id + '"').replace(/Genesis1/g, N).replace(/hebrewFontSelect/g, 'hebrewFontSelect' + N)
+      .replace('<h1>창세기 ', '<h1>' + b.label + ' ').replace('>1장</span>', '>1' + b.unit + '</span>')
+      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기(RTL) · 단어별 해설은 순서대로 추가 중입니다</p>') });
   EXTRA_WORKS[b.key] = { name: b.name, tmpl: 'lines' + N, unit: n => n + b.unit, grid: [b.key + 'Grid', b.counts.length, b.label] };
 });
+GNT_BOOKS.forEach(b => {
+  const id = 'view-' + b.key + '1', N = b.name + '1';
+  CHAPTER_DATA_IDS['lines' + N] = 'data-lines' + N;
+  STUDY_CHAPTERS.push({ dataVar: 'lines' + N, containerId: 'linesContainer' + N, viewId: id, workKey: b.key, book: 1,
+    transToggleId: 'transToggle' + N, myTransToggleId: 'myTransToggle' + N, closeAllInfoId: 'closeAllInfo' + N, topInfoId: 'topInfo' + N,
+    font: { selectId: 'greekFontSelect' + N, viewId: id, classes: null, prefix: 'gfont-', storageKey: 'greekFontChoice' + N }, pending: true,
+    tpl: () => GNT_BASE_HTML.replace('id="view-iliad6"', 'id="' + id + '"').replace('class="view study-view"', 'class="view study-view gnt-view"')
+      .replace(/Iliad6/g, N).replace(/greekFontSelect6/g, 'greekFontSelect' + N)
+      .replace('<h1>일리아드 ', '<h1>' + b.label + ' ').replace('>6권</span>', '>1' + b.unit + '</span>')
+      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기 · 본문 ' + (b.lxx ? 'Brenton 70인역 (퍼블릭 도메인)' : 'OpenGNT (CC BY-SA 4.0)') + ' · 해설은 순서대로 추가 중</p>') });
+  EXTRA_WORKS[b.key] = { name: b.name, tmpl: 'lines' + N, unit: n => n + b.unit, grid: [b.key + 'Grid', b.counts.length, b.label] };
+});
+function ensureStudyView(viewId) {
+  const ch = STUDY_CHAPTERS.find(c => c.viewId === viewId);
+  if (!ch || !ch.pending) return;
+  const last = Array.from(document.querySelectorAll('.study-view')).pop();
+  last.insertAdjacentHTML('afterend', ch.tpl());
+  ch.pending = false;
+  initStudyChapter(ch);
+}
 // 복제할 원본 화면은 글꼴 선택기 등이 손대지기 전(아직 깨끗한 상태)에 HTML 문자열로 떠 둔다
 const VIEW_TEMPLATES = {};
 Object.keys(EXTRA_WORKS).forEach(wk => {
   const t = STUDY_CHAPTERS.find(c => c.dataVar === EXTRA_WORKS[wk].tmpl), el = t && document.getElementById(t.viewId);
   if (t && el) VIEW_TEMPLATES[wk] = { ch: t, html: el.outerHTML };
+  else if (t && t.tpl) VIEW_TEMPLATES[wk] = { ch: t, get html() { return t.tpl(); } };
 });
 // 원본 화면에 걸린 CSS 규칙(#view-iliad6 …)을 새 id로 복제해 같은 자리에 끼워 넣는다
 function cloneStudyCss(idMap) {
@@ -9098,7 +9267,7 @@ function addExtraChapter(workKey, book, fromManifest) {
   let html = T.html.replace(/\b(id|for|aria-controls|aria-labelledby)="([^"]*)"/g, (all, a, v) => idMap[v] ? a + '="' + idMap[v] + '"' : all);
   html = html.replace(/(<span class="book-badge">)[^<]*(<\/span>)/, '$1' + W.unit(book) + '$2');
   if (workKey === 'genesis' && book > 1) html = html.replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기(RTL) · 단어별 해설은 순서대로 추가 중입니다</p>');
-  const sameWork = STUDY_CHAPTERS.filter(c => c.workKey === workKey), anchor = document.getElementById(sameWork[sameWork.length - 1].viewId);
+  const sameWork = STUDY_CHAPTERS.filter(c => c.workKey === workKey), anchor = document.getElementById(sameWork[sameWork.length - 1].viewId) || Array.from(document.querySelectorAll('.study-view')).pop();
   if (!anchor) return null;
   anchor.insertAdjacentHTML('afterend', html);
   cloneStudyCss(idMap);
@@ -9120,8 +9289,10 @@ function addExtraChapter(workKey, book, fromManifest) {
   }
   return ch;
 }
-function rebuildBookGrid(workKey) {
+function rebuildBookGrid(workKey, now) {
   const w = EXTRA_WORKS[workKey], g = w && w.grid; if (!g || !document.getElementById(g[0])) return;
+  const el = document.getElementById(g[0]);
+  if (!now && isSrcBook(workKey) && !el.firstChild) return;   // 원문 책의 장 칸은 책을 처음 누를 때 만든다
   const map = {}; let top = g[1];
   STUDY_CHAPTERS.forEach(c => { if (c.workKey === workKey) { map[c.book] = c.viewId; if (c.book > top) top = c.book; } });
   buildBookGrid(g[0], top, map, g[2], workKey);
@@ -9167,10 +9338,11 @@ function addUserChapter(workKey, book) {   // 정보 추가에서 새 권의 첫
 // (원문 단어를 실제로 화면에 그리는 buildLines()는 챕터마다 수천 개의 DOM 요소를 만들기 때문에
 //  무거운 작업임. 사용자가 그 챕터를 펼칠 때(showStudyView)만 데이터를 불러와 그린다.)
 function initStudyChapter(ch) {
-  if (ch.font) ch.font.classes = ch.workKey === 'iliad' ? GREEK_FONT_CLASSES : (ch.workKey === 'sanguo' ? CHINESE_FONT_CLASSES : LATIN_FONT_CLASSES);
+  if (ch.font) ch.font.classes = (ch.workKey === 'iliad' || isGnt(ch.workKey)) ? GREEK_FONT_CLASSES : (ch.workKey === 'sanguo' ? CHINESE_FONT_CLASSES : LATIN_FONT_CLASSES);
   ch.showTrans = { value: false };
   ch.showMyTrans = { value: false };
   ch.built = false;
+  if (ch.pending) return;   // 화면은 처음 열 때 만든다
   setupTransToggle(ch.transToggleId, ch.containerId, ch.showTrans);
   setupMyTransToggle(ch.myTransToggleId, ch.containerId, ch.showMyTrans);
   setupCloseAllInfo(ch.closeAllInfoId, ch.containerId);
@@ -9186,6 +9358,7 @@ STUDY_READY = true;
 // 챕터 화면으로 들어갈 때 호출: 처음 열 때만 (1) 해당 작품 폰트 그룹, (2) 원문 데이터 파일을
 // 불러온 뒤 buildLines를 실행하고, 그 다음부터는 이미 그려진 내용을 그대로 재사용한다.
 function showStudyView(viewId, noRestore) {
+  ensureStudyView(viewId);
   const ch = STUDY_CHAPTERS.find(c => c.viewId === viewId);
   if (!ch) { showView(viewId); return; }
 
@@ -9215,7 +9388,7 @@ function showStudyView(viewId, noRestore) {
   });
 }
 
-Object.keys(EXTRA_WORKS).forEach(rebuildBookGrid);   // 기존 권 + 새로 등록된 권 모두 책장에 표시
+Object.keys(EXTRA_WORKS).forEach(k => rebuildBookGrid(k));   // 기존 권 + 새로 등록된 권 모두 책장에 표시
 
 /* ---------- 나란히 보기 (좌우 병렬 비교) ----------
    각 권의 화면(.study-view)을 그대로 좌우 칸으로 옮겨 놓는 방식이라 번역 보기·글꼴·단어 창이 칸마다 따로 동작한다.
@@ -9377,6 +9550,7 @@ Object.keys(EXTRA_WORKS).forEach(rebuildBookGrid);   // 기존 권 + 새로 등�
   }
 
   function enter(leftId, rightId) {
+    ensureStudyView(leftId); ensureStudyView(rightId);
     const hdB = (document.querySelector('.site-header') || { getBoundingClientRect: () => ({ bottom: 58 }) }).getBoundingClientRect().bottom;
     const snapL = snapLine(leftId, 150, hdB);
     window.scrollTo(0, 0);
@@ -10132,6 +10306,7 @@ function goToLine(viewId, idx) {
     { key: 'sanguo',   label: '삼국지연의',      unit: '회',     max: 120, prefix: '삼국지연의 ',     sep: '回.' }
   ];
   HEB_BOOKS.forEach(b => WORKS.push({ key: b.key, label: b.label, unit: b.unit, max: b.counts.length, prefix: b.label + ' ', sep: ':' }));
+  GNT_BOOKS.forEach(b => WORKS.push({ key: b.key, label: b.label, unit: b.unit, max: b.counts.length, prefix: b.label + ' ', sep: ':' }));
   const byKey = {}; WORKS.forEach(w => { byKey[w.key] = w; });
   // 권(장)마다 전체 행 수 — 행 번호 드롭다운을 미리 채우는 데 쓴다. 판본에 따라 1~수 행씩 다를 수 있다.
   // iliad: 표준 그리스어 텍스트(합계 15,693행) · meta: Tarrant OCT 기준(합계 11,995행) · genesis: 마소라 본문 절 번호(합계 1,533절;
@@ -10145,6 +10320,7 @@ function goToLine(viewId, idx) {
     lusiadas: [848, 904, 1144, 832, 800, 792, 696, 792, 760, 1248]
   };
   HEB_BOOKS.forEach(b => { LINE_COUNTS[b.key] = b.counts; });
+  GNT_BOOKS.forEach(b => { LINE_COUNTS[b.key] = b.counts; });
   const F = {
     g: { label: '원문 형태 (g)' }, pos: { label: '품사' }, lemma: { label: '표제어 (lemma)', wide: 1 }, root: { label: '어근 (root)', wide: 1 },
     principalParts: { label: '주요형 (동사)', wide: 1 }, parse: { label: '문법 분석 (parse)', wide: 1 },
@@ -10179,7 +10355,7 @@ function goToLine(viewId, idx) {
     if ((S.work.key === 'sanguo' || !!S.work.nospace)) return ['g', 'pos', 'lemma', 'pinyin', 'kr_reading', 'syntax', 'meaning', 'background', 'etymology', 'simplified'];
     const k = ['g', 'pos', 'lemma'];
     if (isHeb(S.work.key)) k.push('root');
-    if (S.work.key === 'iliad' || S.work.key === 'meta') k.push('principalParts');
+    if (S.work.key === 'iliad' || S.work.key === 'meta' || isGnt(S.work.key)) k.push('principalParts');
     return k.concat(['parse', 'gloss_kr', 'gloss_en', 'syntax', 'background', 'etymology']);
   }
   function setStatus(msg, linkLabel, linkFn) {
@@ -10233,7 +10409,7 @@ function goToLine(viewId, idx) {
     for (let i = 1; i <= S.work.max; i++) {
       const o = document.createElement('option'); o.value = String(i);
       const len = (LINE_COUNTS[S.work.key] || [])[i - 1];
-      const lb = (chFor(S.work.key, i) ? '있음' : '') + (chFor(S.work.key, i) && len ? ' · ' : '') + (len ? len + (isHeb(S.work.key) ? '절' : '행') : '');
+      const lb = (chFor(S.work.key, i) ? '있음' : '') + (chFor(S.work.key, i) && len ? ' · ' : '') + (len ? len + (isBible(S.work.key) ? '절' : '행') : '');
       if (lb) o.label = lb;
       dlBook.appendChild(o);
     }
@@ -10306,7 +10482,7 @@ function goToLine(viewId, idx) {
     btnSave.disabled = true; btnCopy.disabled = true; btnDel.hidden = true;
     const w = S.work;
     if (isNaN(S.book)) { setStatus(w.unit + ' 번호를 입력하거나 목록에서 고르세요.'); return; }
-    const nums = lineNos(), pl = qMode() === 'plain', u = isHeb(w.key) ? '절' : '행', codedN = S.lines.filter(lnCoded).length;
+    const nums = lineNos(), pl = qMode() === 'plain', u = isBible(w.key) ? '절' : '행', codedN = S.lines.filter(lnCoded).length;
     if (isNaN(S.line)) {
       setStatus(w.label + ' ' + S.book + w.unit + (bookLen() ? ' · 전체 ' + bookLen() + u : '') + (pl
         ? ' · 원문 있는 ' + u + ' ' + nums.length + '개'
@@ -11392,6 +11568,7 @@ function goToLine(viewId, idx) {
   });
   const LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '히브리어', cid: '고대 카스티야어', lusiadas: '포르투갈어', sanguo: '문언문(고전 중국어)' };
   HEB_BOOKS.forEach(b => { LANG[b.key] = '히브리어'; });
+  GNT_BOOKS.forEach(b => { LANG[b.key] = '코이네 그리스어'; });
   const refOf = n => { const f = lineByNo(n); return f ? f.ref : refFor(n); };
   $('aiQCopy').addEventListener('click', async () => {
     if (isNaN(S.book)) { qMsg('먼저 위에서 ' + S.work.unit + ' 번호를 고르세요.'); return; }
@@ -11618,6 +11795,7 @@ function goToLine(viewId, idx) {
     const t = $('aiDockTxt'); if (!t) return;
     const todo = Q.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r)).length, f = Q.filter(r => r.f).length;
     { const nb = $('aiAutoDlNow'), ex = $('aiExpDl'); if (nb && ex) nb.disabled = ex.disabled || auto.run; }
+    if (window.__aiGuide && window.__aiGuide(auto.run, f)) return;
     t.textContent = auto.run ? '코딩 중…' : todo ? '코딩할 행 ' + todo + '개' + (f ? ' · 실패 ' + f : '') : '코딩할 행 없음 — 원문을 붙여넣으세요';
   }
   { const mv = $('aiAutoGo') && $('aiAutoGo').closest('.ai-main-act'), pv = $('aiPlainGo') && $('aiPlainGo').closest('.ai-main-act'); if (mv) $('aiDockBtns').appendChild(mv); if (pv) $('aiDockBtns').appendChild(pv); }
@@ -12304,7 +12482,18 @@ function goToLine(viewId, idx) {
     return b;
   };
   const gemIntvB = b => 60000 / Math.max(1, b.rpm) + 150;
-  const gemSleep = async (ms, signal) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { if ((signal && signal.aborted) || (typeof auto !== 'undefined' && (auto.stop || auto.fatal))) throw new DOMException('Aborted', 'AbortError'); await new Promise(r => setTimeout(r, Math.min(300, ms - (Date.now() - t0) + 1))); } };
+  /* 뒤로 간 탭에서는 브라우저가 setTimeout을 초~분 단위로 늦춘다. 자동 코딩의 대기는 작업 스레드(Worker)의 타이머로 잰다. */
+  const bgDelay = (() => {
+    let w = null, seq = 0; const waiting = new Map();
+    const done = id => { const f = waiting.get(id); if (f) { waiting.delete(id); f(); } };
+    try {
+      w = new Worker(URL.createObjectURL(new Blob(['onmessage=e=>setTimeout(()=>postMessage(e.data[0]),e.data[1])'], { type: 'text/javascript' })));
+      w.onmessage = e => done(e.data);
+      w.onerror = () => { w = null; Array.from(waiting.keys()).forEach(done); };
+    } catch (e) { w = null; }
+    return ms => new Promise(r => { if (!w) { setTimeout(r, ms); return; } const id = ++seq; waiting.set(id, r); w.postMessage([id, ms]); });
+  })();
+  const gemSleep = async (ms, signal) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { if ((signal && signal.aborted) || (typeof auto !== 'undefined' && (auto.stop || auto.fatal))) throw new DOMException('Aborted', 'AbortError'); await bgDelay((Math.min(300, ms - (Date.now() - t0) + 1))); } };
   function gemTpmAt(b, now, tok) {   // 이 칸에 입력 토큰 tok를 더 보내도 최근 60초 합이 상한 안인 가장 이른 시각
     const lim = b.tpm; b.log = b.log.filter(x => x.t > now - 60000);
     let sum = 0; b.log.forEach(x => { sum += x.n; });
@@ -12405,7 +12594,7 @@ function goToLine(viewId, idx) {
     throw last || new Error('HTTP 0 요청에 실패했어요');
   }
   // ---- 자동 코딩 공용: 상태·대기·앞 행 참고·검사·필드 정리 (파일에서 빠져 있던 정의를 규칙 파일 기준으로 채움) ----
-  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const sleep = ms => bgDelay(ms);
   const auto = { run: false, stop: false, fatal: false, pause: false, ctl: null, prog: null, tick: 0 };   // fatal: 한 작업자가 치명 오류(일일 한도·키 오류 등)를 만나면 켜서 나머지 작업자·날아가는 요청도 모두 멈춘다
   const FIELDS_STD = ['g', 'pos', 'lemma', 'root', 'principalParts', 'parse', 'gloss_kr', 'gloss_en', 'syntax', 'background', 'etymology', 'freq_prose'];
   const FIELDS_SG = ['g', 'pos', 'lemma', 'pinyin', 'kr_reading', 'syntax', 'meaning', 'background', 'etymology', 'simplified'];
@@ -12495,10 +12684,38 @@ function goToLine(viewId, idx) {
       P.eta.textContent = (p.fatal ? '중단됨' : p.stopped ? '멈춤' : '끝남') + ' · 걸린 시간 ' + fmtT(active);
       P.msg.textContent = p.why || ''; P.msg.style.whiteSpace = p.why ? 'normal' : '';
     }
+    paintNow(p);
     P.btns.hidden = !auto.run; P.pause.textContent = auto.pause ? '이어하기' : '일시정지';
     P.fail.hidden = auto.run || !st.failed.length;
     if (p.chipN !== st.failed.length) { p.chipN = st.failed.length; P.chips.textContent = ''; st.failed.forEach(n => { const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-chip'; b.dataset.n = String(n); b.textContent = n + '행'; b.title = (p.reasons && p.reasons[n]) || ''; P.chips.appendChild(b); }); }
   }
+  function paintNow(p) {
+    const box = $('aiProgNow'), c = auto.run && p.now;
+    box.hidden = !c;
+    qEl.querySelectorAll('.ai-q.ai-now').forEach(d => d.classList.remove('ai-now'));
+    if (!c) return;
+    $('aiProgNowTxt').textContent = c.work.label + ' ' + c.book + c.work.unit + ' · ' + c.n + (c.last > c.n ? '–' + c.last : '') + (isBible(c.work.key) ? '절' : '행') + ' 코딩 중';
+    if (qMode() === 'ai' && S.work === c.work && S.book === c.book) {
+      const i = Q.findIndex(r => parseInt(r.n, 10) === c.n && r.t.trim());
+      if (i >= 0 && qEl.children[i]) qEl.children[i].classList.add('ai-now');
+    }
+  }
+  async function goNow() {   // 지금 코딩 중인 행으로: 목록에 있으면 목록에서, 없으면 읽기 화면에서
+    const c = auto.prog && auto.prog.now; if (!c) return;
+    if (qMode() === 'ai' && S.work === c.work && S.book === c.book && Q.some(r => parseInt(r.n, 10) === c.n && r.t.trim())) { focusRow(c.n); return; }
+    window.closeAddInfo();
+    const findCh = () => STUDY_CHAPTERS.find(x => x.workKey === c.work.key && x.book === c.book);
+    let ch = findCh();
+    if (!ch) { try { await loadChapterScript('data-lines' + EXTRA_WORKS[c.work.key].name + c.book); addExtraChapter(c.work.key, c.book, true); } catch (e) {} ch = findCh(); }
+    if (!ch) { qMsg('이 ' + c.work.unit + '의 읽기 화면이 아직 없어요. 첫 행이 저장되면 열 수 있어요.'); return; }
+    showStudyView(ch.viewId, true);
+    for (let k = 0; k < 60; k++) {
+      const arr = window[ch.dataVar], i = arr ? arr.findIndex(l => l && refLineNo(l.ref) === c.n) : -1;
+      if (i >= 0 && document.getElementById(ch.containerId + '-line-' + i)) { window.__jumpTo(ch.containerId, i); return; }
+      await sleep(100);
+    }
+  }
+  $('aiProgGo').addEventListener('click', goNow);
   function progStart(total, gap, get) { clearInterval(auto.tick); auto.pause = false; auto.prog = { total, gap, get, t0: Date.now(), paused: 0, gated: false, gateT: 0, tEnd: 0, stopped: false, fatal: false, msg: '', chipN: -1 }; progPaint(); auto.tick = setInterval(progPaint, 500); }
   function progEnd(info) { clearInterval(auto.tick); auto.pause = false; if (auto.prog) { auto.prog.tEnd = Date.now(); auto.prog.gated = false; auto.prog.stopped = !!(info && info.stopped); auto.prog.fatal = !!(info && info.fatal); } progPaint(); }
   async function pauseGate() {
@@ -12606,6 +12823,12 @@ function goToLine(viewId, idx) {
     (S.lines || []).forEach(put); Object.keys(live).forEach(k => put(live[k]));
     return Array.from(cand.keys()).sort((a, b) => a - b).map(n => ({ n, t: cand.get(n), kp: true }));
   }
+  window.__aiTodo = () => {   // 코딩 안내: 지금 고른 장에서 코딩할 행 수
+    if (!S.work || isNaN(S.book) || S.loading) return null;
+    const set = new Set(qAiQueue().filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r)).map(r => parseInt(r.n, 10)));
+    kpPlainRows(set).forEach(r => set.add(r.n));
+    return { n: set.size, key: S.work.key, label: S.work.label, book: S.book, unit: S.work.unit, next: kpOn() };
+  };
   const pace = { gap: 0, ok: 0, slowAt: 0 };   // 자동 조절 중인 요청 간격(초)
   const paceReset = () => { const g = gemCfg(); pace.gap = g.fast ? Math.min(g.gap, 4) : g.gap; pace.ok = 0; pace.slowAt = 0; };
   const paceOk = () => { if (gemCfg().fast && ++pace.ok >= 3) { pace.ok = 0; pace.gap = Math.max(Math.min(2, pace.gap), pace.gap - 0.5); } };
@@ -12619,17 +12842,28 @@ function goToLine(viewId, idx) {
     if (!SPEC) { $('aiSettings').open = true; qMsg('규칙 파일(' + SPEC_FILE + ')을 찾지 못했어요. 설정의 ‘선택’으로 한 번 불러오면 이 브라우저에 저장돼서 다음부터는 묻지 않아요.'); const b = $('aiSpecPick2'); if (b) b.focus(); return; }
     const AQ = tgt ? [] : qAiQueue();   // 화면이 원문 탭이어도 코딩 목록만 대상으로 한다. 이어서 하는 권은 저장된 원문만 (행 번호가 섞이지 않게)
     const base = tgt || { work: S.work, book: S.book, ch: S.ch, storeKey: S.storeKey, lines: S.lines };
+    let log0 = '';
     const rows = (onlyN ? AQ.filter(r => r.t.trim() && parseInt(r.n, 10) === onlyN).slice(0, 1) : AQ.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qTodo(r) && (!onlyFailed || r.f))).map(r => ({ n: parseInt(r.n, 10), t: r.t.normalize('NFC').trim() }));
-    const keep = !onlyN && !onlyFailed && kpOn(), tried = new Set(rows.map(r => r.n));
+    const savedSkip = n => {   // 지금 S(작품·권)에 n행 분석이 이미 저장돼 있으면 true
+      if (onlyN) return false;
+      const q = AQ.find(r => parseInt(r.n, 10) === n && r.t.trim());
+      if (q && q.force && !q.ef) return false;   // '재코딩'을 직접 누른 행
+      if (q) { const inf = qInfo(q); if (inf && inf.copyOf) return false; }   // 앞 권에서 잘못 복사돼 들어온 행은 다시 만든다
+      const live = (loadUserLines()[S.storeKey] || {})[refOf(n)];
+      return lnCoded(live || (S.lines || []).find(l => l && refLineNo(l.ref) === n));
+    };
+    { const before = rows.length; const left = withCtx(base, () => rows.filter(r => !savedSkip(r.n))); rows.length = 0; left.forEach(r => rows.push(r)); if (before > rows.length) log0 = '이미 저장된 ' + (before - rows.length) + '행은 건너뛰어요'; }
+    const keep = !onlyN && !onlyFailed, tried = new Set(rows.map(r => r.n));
     if (keep) withCtx(base, () => kpPlainRows(tried)).forEach(r => { rows.push(r); tried.add(r.n); });
     const skipDone = onlyN ? 0 : AQ.filter(r => r.t.trim() && parseInt(r.n, 10) > 0 && qState(r)[1] === 'done').length;
     if (!rows.length) { qMsg(keep ? '코딩할 행이 없어요. 이 ' + S.work.unit + '에 코딩 안 된 원문 행이 없어요 (원문 탭에서 먼저 저장하세요).' : onlyFailed ? '다시 할 실패한 행이 없어요.' : '처리할 행이 없어요 (이미 코딩됐거나 저장됐거나 번호가 없는 행은 건너뛰어요' + (skipDone ? ' — 이미 코딩됨 ' + skipDone + '행' : '') + '). 다시 코딩하려면 그 행의 ‘재코딩’을 누르세요.'); return { empty: true, work: base.work, book: base.book }; }
     auto.run = true; auto.stop = false; auto.fatal = false; $('aiAutoGo').textContent = '멈추기'; ov.classList.add('ai-running');
     let lock = null; try { lock = await navigator.wakeLock.request('screen'); } catch (e) {}
-    const log = [], failed = [], reasons = {}; let ckBusy = false, holdUntil = 0, streak = 0, kpBad = 0, lastReq = 0, fatal = false, okN = 0, rotN = 0, curModel = g.model;
+    const log = log0 ? [log0] : [], failed = [], reasons = {}; let ckBusy = false, holdUntil = 0, streak = 0, kpBad = 0, lastReq = 0, fatal = false, okN = 0, rotN = 0, curModel = g.model;
     const pool = gemPool(), switchModel = why0 => { const i = pool.indexOf(curModel), nx = pool[(i + 1) % pool.length]; if (!nx || nx === curModel) return false; log.push('↻ ' + why0 + ' — ' + curModel + ' → ' + nx); curModel = nx; gemModelSet(nx); gemSave(); return true; };
     if (window.__aiBakReset) window.__aiBakReset();
-    const show = s => (auto.prog && (auto.prog.msg = s), qMsg('자동 코딩 ' + (okN + failed.length) + '/' + rows.length + ' — ' + s + (log.length ? '\n' + log.slice(-5).join('\n') : '')));
+    const show = s => (auto.prog && (auto.prog.msg = s), qMsg('자동 코딩 ' + base.work.label + ' ' + base.book + base.work.unit + ' · ' + (okN + failed.length) + '/' + rows.length + ' — ' + s + (log.length ? '\n' + log.slice(-5).join('\n') : '')));
+    const nowAt = (row, cnt) => { if (auto.prog) { auto.prog.now = { work: base.work, book: base.book, n: row.n, last: row.n + (cnt || 1) - 1, t: row.t }; progPaint(); } };
     const w = base.work, sgRun = w.key === 'sanguo' || !!w.nospace, nKeys = Math.max(1, gemKeys().length);   // 서재 패치(속도): 키 개수만큼 동시 실행·요청 간격을 늘린다
     const RUN = { key: base.storeKey, book: base.book, work: w.key };
     /* 서재 패치: 자동 코딩은 시작한 작품·권을 따로 쥐고(RC) 돌아간다. 화면에서 작품·권·행을 바꿔도 서로 영향이 없다.
@@ -12685,13 +12919,14 @@ function goToLine(viewId, idx) {
       if (auto.stop || fatal) return;
       if (moved()) { abortMoved(); return; }
       { const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') return; } }   // 실행 중에 직접 저장했거나 이미 코딩된 행은 덮어쓰지 않는다
-      if (row.kp && !onlyN && codedNow(row.n)) return;
+      if (inRun(() => savedSkip(row.n))) return;
       const want = inRun(() => refOf(row.n)); let fb = '', saved = false, why = '', rate = 0;
       for (let a = 1; a <= maxA && !auto.stop && !fatal; a++) {
         await pauseGate(); if (auto.stop || fatal) break;
         { const slot = Math.max(Date.now(), lastReq + (GEM_ROUTE.on ? 0 : pace.gap * 1000 / nKeys), holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }   // 요청 시작 시각 사이는 항상 ‘요청 간격’ 이상 (동시 요청이어도 분당 요청 수는 같음)
         if (auto.stop || fatal) break;
-        show(row.n + '행 요청 중 (' + curModel + ', 시도 ' + a + '/' + maxA + ')');
+        nowAt(row);
+        show(row.n + '행 요청 중 (' + curModel + ', 시도 ' + a + '/' + maxA + ')' + (why ? ' · 앞 시도: ' + String(why).slice(0, 70) : ''));
         const user = ['이번 요청: 시스템 지시의 「데이터 생성 규칙」을 예외 없이 적용해 아래 한 줄의 JSON을 만들어 주세요.',
           '- 작품: ' + w.label + ' (' + (LANG[w.key] || '') + '), ' + RUN.book + w.unit,
           '- ref는 정확히 "' + want + '" 로 쓰세요. ' + w.unit + ' 번호와 행 번호는 확정되어 있으니 되묻지 마세요.',
@@ -12723,14 +12958,15 @@ function goToLine(viewId, idx) {
     // 서재 패치: 여러 행을 한 요청에 묶어 보낸다. 응답이 없거나 잘렸거나 규칙에 못 미친 행은 한 행씩 다시 요청한다(기존 경로).
     const doBatch = async grp => {
       if (auto.stop || fatal) return;
-      const rowsB = grp.filter(row => { if (row.kp && !onlyN && codedNow(row.n)) return false; const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') return false; } return true; });
+      const rowsB = grp.filter(row => { if (inRun(() => savedSkip(row.n))) return false; const cur0 = AQ.find(r => parseInt(r.n, 10) === row.n && r.t.trim()); if (cur0 && !onlyN) { const c0 = inRun(() => qState(cur0))[1]; if (c0 === 'ok' || c0 === 'done') return false; } return true; });
       if (rowsB.length < 2) { for (const r of rowsB) { if (auto.stop || fatal) break; await doRow(r); } return; }
       const wants = rowsB.map(r => inRun(() => refOf(r.n)));
-      let got = null, rate = 0, split = false;
+      let got = null, rate = 0, split = false, why1 = '';   // why1: 묶음을 다시 하게 된 이유
       for (let a = 1; a <= 2 && !auto.stop && !fatal && !got; a++) {
         await pauseGate(); if (auto.stop || fatal) break;
         { const slot = Math.max(Date.now(), lastReq + (GEM_ROUTE.on ? 0 : pace.gap * 1000 / nKeys), holdUntil); lastReq = slot; const wait = slot - Date.now(); if (wait > 0) await sleep(wait); }
         if (auto.stop || fatal) break;
+        nowAt(rowsB[0], rowsB.length);
         show(rowsB.map(r => r.n).join('·') + '행을 묶어 요청 중 (' + curModel + ')');
         const user = ['이번 요청: 시스템 지시의 「데이터 생성 규칙」을 예외 없이 적용해, 아래 ' + rowsB.length + '줄 각각에 대한 JSON 객체를 만들어 주세요.',
           '- 작품: ' + w.label + ' (' + (LANG[w.key] || '') + '), ' + RUN.book + w.unit,
@@ -12741,6 +12977,7 @@ function goToLine(viewId, idx) {
         try { auto.ctl = new AbortController(); res = await gemCall(SPEC, user, auto.ctl.signal, curModel, { sg: sgRun, wk: w.key, greek: /그리스어/.test(LANG[w.key] || '') }); paceOk(); }
         catch (e) {
           if (auto.stop || fatal) break;   // 다른 작업자가 이미 치명 오류로 멈췄으면 같은 오류를 또 기록하거나 재시도하지 않는다
+          why1 = (e.status ? 'HTTP ' + e.status + ' ' : '') + (e.message || '통신 오류');
           if (e.status === 429) paceSlow();
           if (e.daily) { fatal = auto.fatal = true; log.push('⛔ 모든 키·모델의 일일 한도(RPD)가 소진돼 멈췄어요. 내일 다시 이어서 하세요.'); break; }
           if (g.rotate && !GEM_ROUTE.on && [404, 429, 500, 502, 503, 504].indexOf(e.status) >= 0 && rotN < pool.length * 2 && switchModel('HTTP ' + e.status)) { rotN++; a--; continue; }
@@ -12749,7 +12986,7 @@ function goToLine(viewId, idx) {
           await nap(smart ? 1500 : 8000); continue;
         }
         if (res.finish === 'MAX_TOKENS') { split = true; break; }   // 응답이 잘렸으면 절반씩 나눠 다시 (한 행씩 전부 다시 보내지 않음)
-        try { got = inRun(() => parseImport(res.text)); } catch (e) { got = null; break; }
+        try { got = inRun(() => parseImport(res.text)); } catch (e) { got = null; why1 = 'JSON 파싱 실패'; break; }
       }
       if (split && rowsB.length > 1 && !auto.stop && !fatal) { const h = Math.ceil(rowsB.length / 2); log.push('✂ 응답이 길어 ' + rowsB.length + '행 묶음을 ' + h + '+' + (rowsB.length - h) + '행으로 나눠요'); await doBatch(rowsB.slice(0, h)); await doBatch(rowsB.slice(h)); return; }
       const leftover = [];
@@ -12759,14 +12996,14 @@ function goToLine(viewId, idx) {
           const row = rowsB[k], want = wants[k];
           if (auto.stop || fatal) break;
           const obj = byRef.get(want) || (got.length === rowsB.length ? got[k] : null);
-          if (!obj || typeof obj !== 'object' || !Array.isArray(obj.words)) { leftover.push(row); continue; }
+          if (!obj || typeof obj !== 'object' || !Array.isArray(obj.words)) { why1 = why1 || '응답에 그 행이 없음'; leftover.push(row); continue; }
           const chk = inRun(() => checkLine(obj, row.t));
-          if (chk.hard.length || chk.soft.length) { leftover.push(row); continue; }   // 규칙에 못 미치면(문장 수 미달 포함) 한 행씩 다시 (거기에는 재시도·보완 경로가 있다)
+          if (chk.hard.length || chk.soft.length) { why1 = why1 || chk.hard.concat(chk.soft)[0]; leftover.push(row); continue; }   // 규칙에 못 미치면(문장 수 미달 포함) 한 행씩 다시 (거기에는 재시도·보완 경로가 있다)
           const cr = await commitRow(row, obj, want, chk);
           if (!cr.ok && cr.why) markFail(row, cr.why);
         }
-      } else rowsB.forEach(r => leftover.push(r));
-      if (leftover.length && !auto.stop && !fatal) log.push('↩ 묶음 요청에서 ' + leftover.map(r => r.n).join('·') + '행은 한 행씩 다시 했어요');
+      } else { why1 = why1 || (split ? '응답이 잘림' : '빈 응답'); rowsB.forEach(r => leftover.push(r)); }
+      if (leftover.length && !auto.stop && !fatal) log.push('↩ 묶음 요청에서 ' + leftover.map(r => r.n).join('·') + '행은 한 행씩 다시 해요' + (why1 ? ' (이유: ' + String(why1).slice(0, 70) + ')' : ''));
       for (const row of leftover) { if (auto.stop || fatal) break; await doRow(row); }
     };
     { let nx = 0; const chunkOn = round === 1 && (g.batch || 1) > 1, mxL = chunkOn ? GEM_CHUNK.maxLines : 1,
@@ -12946,6 +13183,7 @@ function openQuickSearch() {
   (async () => {
     const idx = [];
     for (const c of STUDY_CHAPTERS) {
+      if (isSrcBook(c.workKey) && !window[c.dataVar]) continue;   // 필요한 것만 읽는다: 열어 본 원문 책만 검색
       try {
         await peekChapter(c, a => a.forEach((l, i) => idx.push({ v: c.viewId, i, ref: l.ref, fr: fmtRef(l.ref, c.workKey, c.book), trans: l.trans || '',
           hay: qsNorm(l.ref + ' ' + fmtRef(l.ref, c.workKey, c.book) + ' ' + (l.trans || '') + ' ' + (l.words || []).map(w => (w.g || '') + ' ' + (w.lemma || '') + ' ' + (w.gloss_kr || '') + ' ' + (w.gloss_en || '')).join(' ')) })));
@@ -13411,12 +13649,17 @@ document.addEventListener('keydown', e => {
 /* 서비스 워커(오프라인 캐시)는 사용하지 않는다. 예전에 설치된 서비스 워커·캐시가 남아 있으면 한 번만 지우고 새로고침한다. */
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
+    var held = navigator.serviceWorker.controller;
     navigator.serviceWorker.getRegistrations().then(function (regs) {
+      regs = regs.filter(function (r) { var w = r.active || r.waiting || r.installing; return w && /\/sw\.js$/.test(w.scriptURL); });   // 이 앱의 것만
       if (!regs.length) return;
       return Promise.all(regs.map(function (r) { return r.unregister(); }))
         .then(function () { return window.caches ? caches.keys() : []; })
         .then(function (keys) { return Promise.all(keys.filter(function (k) { return k.indexOf('seojae-') === 0; }).map(function (k) { return caches.delete(k); })); })
-        .then(function () { location.reload(); });
+        .then(function () {
+          if (!held || !/\/sw\.js$/.test(held.scriptURL) || sessionStorage.getItem('sjSwReloaded')) return;
+          sessionStorage.setItem('sjSwReloaded', '1'); location.reload();
+        });
     }).catch(function () {});
   });
 }
@@ -13559,8 +13802,8 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 .legend .dot.pending{background:var(--border)!important}
 .shelf-body-inner .legend{border-top:0}
 .shelf-set-btn{border-radius:6px}
-:root:not([data-theme="dark"]) #view-iliad1,:root:not([data-theme="dark"]) #view-iliad6,:root:not([data-theme="dark"]) #view-iliad24,:root:not([data-theme="dark"]) #view-meta1,:root:not([data-theme="dark"]) #view-meta14,:root:not([data-theme="dark"]) #view-sanguo1,:root:not([data-theme="dark"]) :is(#view-genesis1,.heb-view),:root:not([data-theme="dark"]) #view-cid1,:root:not([data-theme="dark"]) #view-lusiadas1,:root:not([data-theme="dark"]) #view-comingsoon{--accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--border:#dcdcd5;--border-soft:#e8e8e2}
-:root[data-theme="dark"] #view-iliad1,:root[data-theme="dark"] #view-iliad6,:root[data-theme="dark"] #view-iliad24,:root[data-theme="dark"] #view-meta1,:root[data-theme="dark"] #view-meta14,:root[data-theme="dark"] #view-sanguo1,:root[data-theme="dark"] :is(#view-genesis1,.heb-view),:root[data-theme="dark"] #view-cid1,:root[data-theme="dark"] #view-lusiadas1,:root[data-theme="dark"] #view-comingsoon{--accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--border:#33363f;--border-soft:#272a32}
+:root:not([data-theme="dark"]) #view-iliad1,:root:not([data-theme="dark"]) :is(#view-iliad6,.gnt-view),:root:not([data-theme="dark"]) #view-iliad24,:root:not([data-theme="dark"]) #view-meta1,:root:not([data-theme="dark"]) #view-meta14,:root:not([data-theme="dark"]) #view-sanguo1,:root:not([data-theme="dark"]) :is(#view-genesis1,.heb-view),:root:not([data-theme="dark"]) #view-cid1,:root:not([data-theme="dark"]) #view-lusiadas1,:root:not([data-theme="dark"]) #view-comingsoon{--accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--border:#dcdcd5;--border-soft:#e8e8e2}
+:root[data-theme="dark"] #view-iliad1,:root[data-theme="dark"] :is(#view-iliad6,.gnt-view),:root[data-theme="dark"] #view-iliad24,:root[data-theme="dark"] #view-meta1,:root[data-theme="dark"] #view-meta14,:root[data-theme="dark"] #view-sanguo1,:root[data-theme="dark"] :is(#view-genesis1,.heb-view),:root[data-theme="dark"] #view-cid1,:root[data-theme="dark"] #view-lusiadas1,:root[data-theme="dark"] #view-comingsoon{--accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--border:#33363f;--border-soft:#272a32}
 :root #aiOverlay{--ai-link-c:var(--accent-dark)}
 :root:not([data-theme="dark"]) .ai-seg button.on,#aiOverlay #aiAutoKeep[aria-pressed="true"]{color:var(--accent-dark)}
 #view-hub .shelf,#view-hub #shelfGenesis,#view-hub #shelfIliad{border:0;border-radius:14px;box-shadow:0 10px 30px -14px rgba(20,22,30,.35);overflow:hidden}
@@ -13610,6 +13853,34 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 #view-hub .lang .heb-book[data-sec="율법서"] .shelf-head{background:#1d1a16}
 #view-hub .lang .heb-book[data-sec="성문서"] .shelf-head{background:#3b2f45}
 #view-hub .lang .heb-book .shelf-head::after{content:none}
+/* 그리스어 갈래: 책과 같은 직사각형 칸. 내용은 누른 칸이 있는 줄 아래에 */
+#view-hub .sub-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));column-gap:14px;padding:18px 18px 4px}
+#view-hub .lang.sub{display:contents}
+#view-hub .lang.sub>.lang-head{flex-direction:column;justify-content:flex-end;align-items:flex-start;width:100%;max-width:190px;min-height:0;aspect-ratio:1/1.618;margin:0 0 14px;padding:14px;border-radius:10px;background-color:#33313a;box-shadow:0 10px 22px -12px rgba(20,22,30,.55)}
+#view-hub #grcKoine.sub>.lang-head{background-color:#20343a}
+#view-hub #grcHomer.sub>.lang-head{background-color:#26242a}
+#view-hub #grcNT.sub>.lang-head{background-color:#20343a}
+#view-hub #grcLXX.sub>.lang-head{background-color:#34475f}
+#view-hub .lang .gnt-book[data-sec="모세오경"] .shelf-head{background:#1d1a16}
+#view-hub .lang .gnt-book[data-sec="시가서"] .shelf-head{background:#3b2f45}
+#view-hub .lang .gnt-book[data-sec="예언서"] .shelf-head{background:#2b3554}
+#view-hub .lang.sub>.lang-head .lang-text{width:100%;word-break:keep-all}
+#view-hub .lang.sub>.lang-head .work-title{font-size:21px;line-height:1.3}
+#view-hub .lang.sub>.lang-head .work-lang{margin-top:6px;font-size:11.5px;line-height:1.45}
+#view-hub .lang.sub>.lang-head .shelf-chevron{display:none}
+#view-hub .lang.sub.open>.lang-head{box-shadow:0 0 0 3px var(--bg-alt),0 0 0 5px var(--accent)}
+#view-hub .lang.sub.empty>.lang-head{cursor:default;opacity:.55}
+#view-hub .lang.sub>.lang-body{grid-column:1/-1}
+#view-hub .lang.sub.open>.lang-body{margin-bottom:14px;border:1px solid var(--border);border-radius:12px;background:var(--bg)}
+@media (max-width:560px){#view-hub .sub-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;padding:14px 14px 2px}}
+.lang:not(.open) .lang>.lang-body{visibility:hidden}
+/* 닫힌 칸 속은 배치를 계산하지 않는다(시작·스크롤을 가볍게). 접히는 동안은 보이게 둔다 */
+.lang>.lang-body>.lang-body-inner{transition:content-visibility 0s;transition-behavior:allow-discrete}
+.lang:not(.open)>.lang-body>.lang-body-inner{content-visibility:hidden;transition:content-visibility 0s .5s;transition-behavior:allow-discrete}
+#view-hub .lang .gnt-book .shelf-head{background:#20343a}
+#view-hub .lang .gnt-book[data-sec="복음서"] .shelf-head{background:#1d1a16}
+#view-hub .lang .gnt-book[data-sec="바울서신"] .shelf-head{background:#2f3d2c}
+#view-hub .lang .gnt-book[data-sec="공동서신"] .shelf-head{background:#43342a}
 .mac-tile.src{box-shadow:inset 0 0 0 1px var(--accent);color:var(--accent-dark)}
 #view-hub .lang .shelf:not(.open) .shelf-body{visibility:hidden;transition:grid-template-rows .5s cubic-bezier(.618,0,.382,1),visibility 0s .5s}
 #view-hub .lang .shelf .shelf-body-inner{min-height:0;background:transparent}
@@ -13673,6 +13944,7 @@ var WORK = {
   sanguo:   { abbr: function (b, n) { return 'Sanguo yanyi ' + b + '.' + n; }, font: 'SimSun', nospace: true }
 };
 HEB_BOOKS.forEach(function (h) { WORK[h.key] = { abbr: function (b, n) { return h.abbr + ' ' + b + ':' + n; }, font: 'Times New Roman', rtl: true }; });
+GNT_BOOKS.forEach(function (h) { WORK[h.key] = { abbr: function (b, n) { return h.abbr + ' ' + b + ':' + n; }, font: 'Palatino Linotype' }; });
 function lineNo(ref) { var m = String(ref || '').match(/(\d+(?:\s*[-–]\s*\d+)?)\s*$/); return m ? m[1].replace(/\s+/g, '') : String(ref || ''); }
 function lineText(line, wk) { return nfc((line.words || []).map(function (w) { return w.g; }).join(WORK[wk] && WORK[wk].nospace ? '' : ' ')); }
 function download(name, mime, data) {
@@ -13965,6 +14237,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   var LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '고전 히브리어', cid: '고대 카스티야어', lusiadas: '고전 포르투갈어', sanguo: '문언문' };
   var UNIT = { iliad: '권', meta: '권', genesis: '장', cid: '칸타르', lusiadas: '권', sanguo: '회' };
   HEB_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = '고전 히브리어'; UNIT[b.key] = b.unit; });
+  GNT_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = '코이네 그리스어'; UNIT[b.key] = b.unit; });
   var BASE_T = document.title, BASE_D = (document.querySelector('meta[name="description"]') || {}).content || '';
   function viewOf(wk, bk) { var c = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (x) { return x.workKey === wk && String(x.book) === String(bk); })[0]; return c && c.viewId; }
   function chapOf(viewId) { return (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (x) { return x.viewId === viewId; })[0]; }
@@ -13985,7 +14258,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   };
   function fromHash() {
     var m = /^#\/([a-z]+)\/(\d+)\/?$/.exec(location.hash); if (!m) return;
-    var v = viewOf(m[1], m[2]); if (v && typeof showView === 'function' && document.getElementById(v)) showView(v);
+    var v = viewOf(m[1], m[2]); if (v && typeof showView === 'function') { ensureStudyView(v); if (document.getElementById(v)) showView(v); }
   }
   window.addEventListener('load', function () { setTimeout(fromHash, 0); });
   window.addEventListener('hashchange', fromHash);
@@ -14046,6 +14319,311 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   new MutationObserver(() => boxes().forEach(el => { el.type = store.type; })).observe(store, { attributes: true, attributeFilter: ['type'] });
   store.focus = () => first.focus();
   fill(split(store.value));
+})();
+</script>
+<style id="sj-patch-ux-css">
+/* 번역 · 내 번역 칸을 낮게 */
+.trans-box:has(.pad:empty){display:none}
+.trans-box.show,.my-trans-box.show{margin-bottom:6px}
+.trans-box-inner{font-size:14.5px;line-height:1.55}
+.trans-box-inner .pad{padding:6px 11px}
+.my-trans-box .my-trans-inner{border:0;background:transparent}
+.my-trans-box .my-trans-inner .pad{padding:0}
+.mt-grow{display:grid}
+.mt-grow::after,.my-trans-box .mt-grow textarea{grid-area:1/1;box-sizing:border-box;min-width:0;min-height:0;padding:5px 10px;font-family:var(--sans);font-size:14px;line-height:1.5;border:1px solid var(--border);border-radius:var(--radius-sm);white-space:pre-wrap;overflow-wrap:anywhere}
+.mt-grow::after{content:attr(data-v) " ";visibility:hidden}
+.my-trans-box .mt-grow textarea{resize:none;overflow:hidden;background:var(--card-bg)}
+@media (pointer:coarse){.mt-grow::after,.my-trans-box .mt-grow textarea{font-size:16px}}
+.my-trans-box .my-trans-actions{height:auto;margin:0;justify-content:flex-end}
+.my-trans-box .my-trans-status:empty{display:none}
+</style>
+<script id="sj-patch-ux-js">
+(function () {
+  /* 누른 책이 있는 줄 바로 아래에 장 목록을 놓는다 */
+  function place(row) {
+    var list = Array.prototype.filter.call(row.children, function (c) { return c.classList.contains('shelf'); });
+    var cols = getComputedStyle(row).gridTemplateColumns.split(' ').length || 1;
+    list.forEach(function (sh, i) {
+      var head = sh.querySelector('.shelf-head'), body = sh.querySelector('.shelf-body');
+      head.style.order = 2 * i;
+      body.style.order = sh.classList.contains('open') ? 2 * Math.min(list.length - 1, i - i % cols + cols - 1) + 1 : 9999;
+    });
+  }
+  function placeSubs(list) {
+    var subs = Array.prototype.slice.call(list.children);
+    var cols = getComputedStyle(list).gridTemplateColumns.split(' ').length || 1;
+    subs.forEach(function (g, i) {
+      g.querySelector('.lang-head').style.order = 2 * i;
+      g.querySelector('.lang-body').style.order = g.classList.contains('open') ? 2 * Math.min(subs.length - 1, i - i % cols + cols - 1) + 1 : 9999;
+    });
+  }
+  document.querySelectorAll('#view-hub .sub-list').forEach(function (list) {
+    Array.prototype.forEach.call(list.children, function (g) {
+      var head = g.querySelector('.lang-head');
+      head.onclick = function () {
+        var open = !g.classList.contains('open');
+        if (open) Array.prototype.forEach.call(list.children, function (o) { o.classList.remove('open'); o.querySelector('.lang-head').setAttribute('aria-expanded', 'false'); });
+        g.classList.toggle('open', open); head.setAttribute('aria-expanded', String(open));
+        if (open) { placeSubs(list); head.scrollIntoView({ block: 'nearest' }); }
+      };
+    });
+  });
+  function placeAll() { document.querySelectorAll('#view-hub .sub-list').forEach(placeSubs); document.querySelectorAll('#view-hub .book-row').forEach(place); }
+  var orig = window.toggleShelf;
+  window.toggleShelf = function (id) {
+    var sh = document.getElementById(id), row = sh.closest('.book-row');
+    var grid = sh.querySelector('.book-grid');
+    if (grid && !grid.firstChild) rebuildBookGrid(grid.id.replace(/Grid$/, ''), true);
+    if (!row) { orig(id); return; }
+    var head = sh.querySelector('.shelf-head'), body = sh.querySelector('.shelf-body');
+    if (sh.classList.contains('open')) { orig(id); return; }
+    var before = head.getBoundingClientRect().top;
+    var others = Array.prototype.map.call(row.querySelectorAll('.shelf.open .shelf-body'), function (b) { b.style.transition = 'none'; return b; });
+    orig(id); place(row);
+    window.scrollBy({ top: head.getBoundingClientRect().top - before, behavior: 'instant' });
+    requestAnimationFrame(function () { others.forEach(function (b) { b.style.transition = ''; }); });
+    setTimeout(function () {
+      if (!sh.classList.contains('open')) return;
+      var d = Math.min(body.getBoundingClientRect().bottom - window.innerHeight + 16, head.getBoundingClientRect().top - 76);
+      if (d > 0) window.scrollBy({ top: d, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    }, 540);
+  };
+  var timer;
+  window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(placeAll, 120); });
+  // 위치 계산은 누를 때 한다(시작을 가볍게). 처음에는 순서만 정해 둔다
+  document.querySelectorAll('#view-hub .sub-list').forEach(function (list) {
+    Array.prototype.forEach.call(list.children, function (g, i) { g.querySelector('.lang-head').style.order = 2 * i; g.querySelector('.lang-body').style.order = 9999; });
+  });
+  document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('#view-hub .lang-head')) requestAnimationFrame(placeAll); });
+
+})();
+</script>
+<style id="sj-patch-jump-css">
+.jump-nav .jn-pick{font-size:14px;font-weight:700;color:var(--accent);border-bottom:1px solid var(--border);border-radius:0;align-self:stretch}
+.row-pick{position:fixed;z-index:1200;top:50%;transform:translateY(-50%);box-sizing:border-box;width:min(380px,calc(100vw - 64px));max-height:min(76vh,620px);display:flex;flex-direction:column;gap:10px;padding:12px;background:var(--card-bg);color:var(--text-main);border:1px solid var(--border);border-radius:14px;box-shadow:0 18px 50px -12px rgba(0,0,0,.45)}
+.row-pick input{box-sizing:border-box;width:100%;padding:9px 12px;font:16px var(--sans);color:var(--text-main);background:var(--bg-alt);border:1px solid var(--border);border-radius:8px}
+.row-pick .rp-grid{overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;align-content:start}
+.row-pick .rp-grid button{min-height:42px;font:600 14px var(--sans);color:var(--text-main);background:var(--bg-alt);border:1px solid var(--border);border-radius:8px;cursor:pointer}
+.row-pick .rp-grid button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+</style>
+<script id="sj-patch-jump-js">
+(function () {
+  var box = null;
+  function close() { if (box) { box.remove(); box = null; } }
+  /* 행이 그려지며 높이가 바뀌므로, 잠깐 동안 같은 행에 다시 맞춘다. 사용자가 스크롤하면 바로 그만둔다. */
+  var stop = null;
+  window.__jumpTo = function (containerId, i) {
+    var api = window.__lineApi && window.__lineApi[containerId];
+    var t = document.getElementById(containerId + '-line-' + i);
+    if (!t) return;
+    if (stop) stop();
+    var timers = [], evs = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+    function cancel() { timers.forEach(clearTimeout); evs.forEach(function (n) { window.removeEventListener(n, cancel, true); }); stop = null; }
+    function fix() { if (api) api.hydrateRange(i - 14, i + 10); t.scrollIntoView({ block: 'start', behavior: 'instant' }); }
+    fix();
+    [30, 90, 180, 320, 520, 800].forEach(function (ms) { timers.push(setTimeout(fix, ms)); });
+    timers.push(setTimeout(cancel, 850));
+    setTimeout(function () { if (stop === cancel) evs.forEach(function (n) { window.addEventListener(n, cancel, true); }); }, 0);
+    stop = cancel;
+  };
+  window.__rowPicker = function (btn, containerId, linesArr) {
+    if (box) { close(); return; }
+    var view = btn.closest('.view');
+    var nos = linesArr.map(function (l, i) { var n = refLineNo(l && l.ref); return isNaN(n) ? i + 1 : n; });
+    function go(i) { close(); window.__jumpTo(containerId, i); }
+    box = document.createElement('div'); box.className = 'row-pick';
+    box.style.setProperty('--accent', getComputedStyle(view).getPropertyValue('--accent'));
+    box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', '번호 골라 이동');
+    var input = document.createElement('input'); input.type = 'text'; input.inputMode = 'numeric'; input.placeholder = '번호 입력 후 Enter';
+    var grid = document.createElement('div'); grid.className = 'rp-grid';
+    var top = view.classList.contains('split-pane') ? view.getBoundingClientRect().top + 90 : 150, cur = 0;
+    for (var k = 0; k < nos.length; k++) {
+      var el = document.getElementById(containerId + '-line-' + k);
+      if (el && el.getBoundingClientRect().top <= top) cur = k; else if (el) break;
+    }
+    nos.forEach(function (n, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = n;
+      if (i === cur) b.className = 'on';
+      b.addEventListener('click', function () { go(i); });
+      grid.appendChild(b);
+    });
+    input.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter') return;
+      var i = nos.indexOf(parseInt(input.value, 10));
+      if (i >= 0) go(i); else { input.value = ''; input.placeholder = '없는 번호예요'; }
+    });
+    box.appendChild(input); box.appendChild(grid);
+    box.style.right = Math.max(8, window.innerWidth - btn.closest('.jump-nav').getBoundingClientRect().left + 8) + 'px';
+    document.body.appendChild(box);
+    var on = grid.querySelector('.on'); if (on) grid.scrollTop = on.offsetTop - grid.offsetTop - grid.clientHeight / 2;
+    if (matchMedia('(pointer: fine)').matches) input.focus({ preventScroll: true });
+  };
+  document.addEventListener('pointerdown', function (e) { if (box && !box.contains(e.target) && !e.target.closest('.jn-pick')) close(); }, true);
+  document.addEventListener('keydown', function (e) { if (box && e.key === 'Escape') { e.stopPropagation(); close(); } }, true);
+  window.addEventListener('popstate', close);
+  window.addEventListener('hashchange', close);
+})();
+</script>
+<style id="sj-patch-wide-css">
+/* 화면 폭을 다 쓴다 */
+.site-header-inner,.site-footer,#view-hub,.study-view:not(.split-pane),
+#view-vocab,#view-vocab-chapters,#view-vocab-words,#view-vocab-quiz-home,#view-vocab-quiz-detail,#view-vocab-quiz-session,#view-memos,#view-bookmarks{max-width:none}
+@media (min-width:800px){
+  .site-header-inner,#view-hub{padding-left:clamp(20px,3vw,56px);padding-right:clamp(20px,3vw,56px)}
+  .study-view:not(.split-pane),#view-vocab,#view-vocab-chapters,#view-vocab-words,#view-vocab-quiz-home,#view-vocab-quiz-detail,#view-vocab-quiz-session,#view-memos,#view-bookmarks{padding-left:clamp(56px,4vw,72px);padding-right:clamp(56px,4vw,72px)}
+  #view-hub .lang .mac-tiles{grid-template-columns:repeat(auto-fill,minmax(58px,1fr))}
+  #view-hub .lang .mac-tiles .mac-tile{font-size:17px}
+}
+</style>
+<style id="sj-patch-ainow-css">
+#aiOverlay #aiProg{box-sizing:border-box;width:100%;min-width:0;max-width:100%}
+#aiOverlay .ai-prog-now{display:flex;align-items:center;gap:8px;margin:6px 0;width:100%;min-width:0}
+#aiOverlay .ai-prog-now[hidden]{display:none}
+#aiOverlay #aiProgNowTxt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700;font-size:14px}
+#aiOverlay #aiProgGo{flex:none}
+#aiOverlay #aiQ .ai-q.ai-now{outline:3px solid #2c5594;outline-offset:-1px;border-radius:8px;background:color-mix(in srgb,#2c5594 16%,transparent)}
+</style>
+<style id="sj-patch-size-css">
+/* 보기 크기: 상자 크기(--bs)와 화면 폭(--pw)을 직접 조절 */
+#view-hub .book-row,#view-hub .sub-list{grid-template-columns:repeat(auto-fill,minmax(calc(138px * var(--bs,1)),1fr))}
+#view-hub .lang .shelf .shelf-head,#view-hub .lang.sub>.lang-head{max-width:calc(190px * var(--bs,1))}
+#view-hub .lang-head{min-height:calc(112px * var(--bs,1))}
+#view-hub .lang.sub>.lang-head{min-height:0}
+#view-hub .lang .shelf .work-title,#view-hub .lang.sub>.lang-head .work-title{font-size:calc(20px * var(--bs,1))}
+@media (min-width:800px){
+  #view-hub .lang .mac-tiles{grid-template-columns:repeat(auto-fill,minmax(calc(58px * var(--bs,1)),1fr))}
+  #view-hub .lang .mac-tiles .mac-tile{font-size:calc(17px * var(--bs,1))}
+}
+@media (max-width:560px){
+  #view-hub .book-row,#view-hub .sub-list{grid-template-columns:repeat(auto-fill,minmax(min(calc(138px * var(--bs,1)),100%),1fr))}
+}
+@media (min-width:800px){.site-header-inner,#view-hub,.study-view:not(.split-pane),
+#view-vocab,#view-vocab-chapters,#view-vocab-words,#view-vocab-quiz-home,#view-vocab-quiz-detail,#view-vocab-quiz-session,#view-memos,#view-bookmarks{max-width:var(--pw,none)}}
+@media (max-width:799px){#sjSizeBox label+label{display:none}}
+#sjSizeBox{position:fixed;z-index:1100;top:64px;right:12px;width:min(300px,calc(100vw - 24px));box-sizing:border-box;padding:14px;background:var(--card-bg);color:var(--text-main);border:1px solid var(--border);border-radius:12px;box-shadow:0 18px 50px -14px rgba(0,0,0,.45);font:13px var(--sans)}
+#sjSizeBox[hidden]{display:none}
+#sjSizeBox label{display:block;margin-bottom:12px;font-weight:600}
+#sjSizeBox input{display:block;width:100%;margin-top:6px}
+#sjSizeBox button{width:100%;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--bg-alt);color:var(--text-main);cursor:pointer;font:inherit}
+</style>
+<script id="sj-patch-size-js">
+(function () {
+  var KEY = 'sjViewSize', v = { box: 100, width: 100 };
+  try { Object.assign(v, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+  function apply() {
+    var r = document.documentElement.style;
+    r.setProperty('--bs', Math.min(150, Math.max(60, v.box || 100)) / 100);
+    if (v.width >= 100) r.removeProperty('--pw'); else r.setProperty('--pw', Math.max(40, v.width) + 'vw');
+  }
+  apply();
+  var search = Array.prototype.filter.call(document.querySelectorAll('.site-header-inner button'), function (b) { return b.textContent.trim().indexOf('검색') === 0; })[0];
+  var menu = document.getElementById('sjExpMenuBtn');
+  if (!menu) return;
+  var open = document.createElement('button'); open.type = 'button'; open.className = menu.className; open.id = 'sjSizeBtn'; open.textContent = '화면 크기';
+  menu.parentNode.insertBefore(open, menu);
+  var box = document.createElement('div'); box.id = 'sjSizeBox'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', '화면 크기');
+  box.innerHTML = '<label>상자 크기 <span id="sjBoxOut"></span><input type="range" id="sjBoxRange" min="60" max="150" step="5"></label>'
+    + '<label>화면 폭 <span id="sjWidthOut"></span><input type="range" id="sjWidthRange" min="40" max="100" step="5"></label>'
+    + '<button type="button" id="sjSizeReset">처음 크기로</button>';
+  document.body.appendChild(box);
+  var br = box.querySelector('#sjBoxRange'), wr = box.querySelector('#sjWidthRange');
+  function sync() { br.value = v.box; wr.value = v.width; box.querySelector('#sjBoxOut').textContent = v.box + '%'; box.querySelector('#sjWidthOut').textContent = v.width + '%'; }
+  function save() { apply(); sync(); try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} window.dispatchEvent(new Event('resize')); }
+  br.addEventListener('input', function () { v.box = +br.value; save(); });
+  wr.addEventListener('input', function () { v.width = +wr.value; save(); });
+  box.querySelector('#sjSizeReset').addEventListener('click', function () { v = { box: 100, width: 100 }; save(); });
+  open.addEventListener('click', function (e) { e.stopPropagation(); box.hidden = !box.hidden; sync(); });
+  document.addEventListener('pointerdown', function (e) { if (!box.hidden && !box.contains(e.target) && e.target !== open) box.hidden = true; }, true);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.hidden = true; });
+})();
+</script>
+<style id="sj-patch-zoom-css">
+/* Ctrl+휠 확대·축소: 본문 화면 전체에 적용(위 메뉴와 팝업은 그대로 — 위치가 어긋나지 않게) */
+.view,.site-footer{zoom:var(--sjz,1)}
+#sjZoomTag{position:fixed;left:12px;bottom:12px;z-index:9999;border:0;border-radius:999px;padding:8px 14px;background:rgba(28,28,32,.88);color:#fff;font-size:13px;cursor:pointer}
+#sjZoomTag[hidden]{display:none}
+</style>
+<script id="sj-patch-zoom-js">
+(function () {
+  var KEY = 'sjZoom', z = 100, acc = 0, timer = 0;
+  try { z = +localStorage.getItem(KEY) || 100; } catch (e) {}
+  var tag = document.createElement('button'); tag.type = 'button'; tag.id = 'sjZoomTag'; tag.hidden = true; document.body.appendChild(tag);
+  function apply() { if (z === 100) document.documentElement.style.removeProperty('--sjz'); else document.documentElement.style.setProperty('--sjz', z / 100); }
+  function set(next, x, y) {
+    next = Math.min(200, Math.max(50, next));
+    var at = x == null ? null : document.elementFromPoint(x, y), top = at ? at.getBoundingClientRect().top : 0;
+    z = next; apply();
+    if (at) window.scrollBy({ top: at.getBoundingClientRect().top - top, behavior: 'instant' });   // 보던 자리를 유지
+    try { localStorage.setItem(KEY, z); } catch (e) {}
+    tag.textContent = z + '%' + (z === 100 ? '' : ' · 처음 크기'); tag.hidden = false;
+    clearTimeout(timer); timer = setTimeout(function () { tag.hidden = true; }, 2000);
+    window.dispatchEvent(new Event('resize'));
+  }
+  z = Math.min(200, Math.max(50, z)); apply();
+  window.addEventListener('wheel', function (e) {
+    if (!e.ctrlKey && !e.metaKey) return;
+    e.preventDefault();
+    acc += e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY;
+    if (Math.abs(acc) < 50) return;
+    var dir = acc < 0 ? 10 : -10; acc = 0;
+    set(z + dir, e.clientX, e.clientY);
+  }, { passive: false, capture: true });
+  document.addEventListener('keydown', function (e) { if ((e.ctrlKey || e.metaKey) && e.key === '0' && z !== 100) set(100); });
+  tag.addEventListener('click', function () { set(100); });
+  var reset = document.getElementById('sjSizeReset'); if (reset) reset.addEventListener('click', function () { if (z !== 100) set(100); });
+})();
+</script>
+<style id="sj-patch-guide-css">
+#sjGuide{margin:10px 0;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#2a5494 9%,transparent);font-size:13.5px;line-height:1.7}
+.sj-guide-more{display:flex;gap:16px;flex-wrap:wrap;margin:6px 0 0}
+.ai-overlay[data-how="plain"] #sjGuide,.ai-overlay[data-how="plain"] .sj-guide-more{display:none}
+.ai-overlay:not([data-how="plain"]):not(.sj-paste) #aiQ.sj-empty{display:none}
+.ai-overlay:not([data-how="plain"]):not(.sj-files) #aiSaveBar{display:none}
+#aiOverlay[data-how="ai"] .ai-dock{flex-wrap:wrap}
+#aiOverlay[data-how="ai"] .ai-dock #aiDockTxt{display:block;flex:1 1 100%;font-size:13px}
+#aiOverlay[data-how="ai"] #aiDockBtns{flex:1 1 100%}
+#aiOverlay[data-how="ai"] #aiDockBtns .ai-main-act{flex:1;flex-wrap:wrap}
+#aiOverlay[data-how="ai"] #aiDockBtns #aiAutoGo{flex:1 1 100%!important;min-height:48px;font-size:15px}
+#aiOverlay #aiDockBtns #aiAutoKeep{flex:1 1 auto;border:0!important;background:none!important;color:var(--text-main)!important;justify-content:flex-start;text-align:left;padding-left:2px;box-shadow:none!important}
+#aiOverlay #aiDockBtns #aiAutoKeep::before{content:"☐";margin-right:7px;font-size:17px}
+#aiOverlay #aiDockBtns #aiAutoKeep[aria-pressed="true"]::before{content:"☑"}
+#aiOverlay #aiDockBtns #aiAutoDlNow{flex:0 0 auto}
+</style>
+<script id="sj-patch-guide-js">
+(function () {
+  var ov = document.getElementById('aiOverlay'), q = document.getElementById('aiQ'), go = document.getElementById('aiAutoGo'), keep = document.getElementById('aiAutoKeep'), pick = ov && ov.querySelector('.ai-pickwrap');
+  if (!ov || !q || !go || !keep || !pick) return;
+  var guide = document.createElement('div'); guide.id = 'sjGuide';
+  guide.innerHTML = '① 위에서 작품과 장을 고르고<br>② 아래 <b>파란 버튼</b>을 누르세요 (한 절씩 자동 저장)<br>③ 끝나면 <b>내보내기</b>로 파일을 받으세요';
+  pick.insertAdjacentElement('afterend', guide);
+  var more = document.createElement('div'); more.className = 'sj-guide-more';
+  more.innerHTML = '<button type="button" class="ai-link" data-t="sj-paste">원문 직접 붙여넣기</button><button type="button" class="ai-link" data-t="sj-files">백업 · 불러오기</button>';
+  q.insertAdjacentElement('beforebegin', more);
+  more.addEventListener('click', function (e) { var b = e.target.closest('[data-t]'); if (b) ov.classList.toggle(b.dataset.t); });
+  function empty() { q.classList.toggle('sj-empty', !Array.prototype.some.call(q.querySelectorAll('.qt'), function (t) { return (t.value || '').trim(); })); }
+  window.__aiGuide = function (running, failed) {
+    empty();
+    var unit = document.getElementById('aiDockTxt'), nm = keep.firstChild;
+    if (ov.dataset.how !== 'ai') return false;
+    var i = window.__aiTodo && window.__aiTodo();
+    var word = i && typeof isBible === 'function' && isBible(i.key) ? '절' : '행';
+    var kt = '끝나면 다음 ' + (i ? i.unit : '장') + '도 이어서';
+    if (keep.textContent !== kt) keep.textContent = kt;
+    if (running) { unit.textContent = '코딩 중이에요. 창을 닫아도 계속돼요.'; return true; }
+    if (!i) { unit.textContent = '작품과 장을 고르세요'; go.textContent = '코딩 시작'; return true; }
+    var where = i.label + ' ' + i.book + i.unit;
+    unit.textContent = (i.n ? where + ' · 코딩 안 된 ' + word + ' ' + i.n + '개' : where + '에는 코딩할 ' + word + '이 없어요') + (failed ? ' · 실패 ' + failed + '개' : '');
+    go.textContent = i.n ? where + ' 코딩 시작' : (i.next ? '다음 ' + i.unit + '부터 코딩' : '코딩 시작');
+    return true;
+  };
+  ov.addEventListener('click', function () { setTimeout(function () { if (ov.classList.contains('show') && !ov.classList.contains('ai-running')) window.__aiGuide(false, 0); }, 60); });
+})();
+</script>
+<script id="sj-boot-done">
+(function () {
+  function show() { requestAnimationFrame(function () { document.documentElement.classList.remove('sj-boot'); }); }
+  // 특정 장 주소(#/…)로 열면 그 장이 뜬 뒤에 걷는다
+  if (/^#\//.test(location.hash)) window.addEventListener('load', function () { setTimeout(show, 30); }); else show();
 })();
 </script>
 </body>
