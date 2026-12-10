@@ -1,0 +1,20 @@
+// Vg2Jn — 원문 묶음. 장별 파일(data-linesVg2Jn{번호}.js)이 있으면 그쪽을 먼저 읽는다
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+(function (d) {
+d['data-linesVg2Jn1'] = d['data-linesVg2Jn1'] || [
+{"ref":"불가타 요한2서 1:1","trans":"","words":[{"g":"Senior"},{"g":"Electæ"},{"g":"dominæ,"},{"g":"et"},{"g":"natis"},{"g":"ejus,"},{"g":"quos"},{"g":"ego"},{"g":"diligo"},{"g":"in"},{"g":"veritate,"},{"g":"et"},{"g":"non"},{"g":"ego"},{"g":"solus,"},{"g":"sed"},{"g":"et"},{"g":"omnes"},{"g":"qui"},{"g":"cognoverunt"},{"g":"veritatem,"}],"plain":true},
+{"ref":"불가타 요한2서 1:2","trans":"","words":[{"g":"propter"},{"g":"veritatem,"},{"g":"quæ"},{"g":"permanet"},{"g":"in"},{"g":"nobis,"},{"g":"et"},{"g":"nobiscum"},{"g":"erit"},{"g":"in"},{"g":"æternum."}],"plain":true},
+{"ref":"불가타 요한2서 1:3","trans":"","words":[{"g":"Sit"},{"g":"vobiscum"},{"g":"gratia,"},{"g":"misericordia,"},{"g":"pax"},{"g":"a"},{"g":"Deo"},{"g":"Patre,"},{"g":"et"},{"g":"a"},{"g":"Christo"},{"g":"Jesu"},{"g":"Filio"},{"g":"Patris"},{"g":"in"},{"g":"veritate,"},{"g":"et"},{"g":"caritate."}],"plain":true},
+{"ref":"불가타 요한2서 1:4","trans":"","words":[{"g":"Gavisus"},{"g":"sum"},{"g":"valde,"},{"g":"quoniam"},{"g":"inveni"},{"g":"de"},{"g":"filiis"},{"g":"tuis"},{"g":"ambulantes"},{"g":"in"},{"g":"veritate,"},{"g":"sicut"},{"g":"mandatum"},{"g":"accepimus"},{"g":"a"},{"g":"Patre."}],"plain":true},
+{"ref":"불가타 요한2서 1:5","trans":"","words":[{"g":"Et"},{"g":"nunc"},{"g":"rogo"},{"g":"te"},{"g":"domina,"},{"g":"non"},{"g":"tamquam"},{"g":"mandatum"},{"g":"novum"},{"g":"scribens"},{"g":"tibi,"},{"g":"sed"},{"g":"quod"},{"g":"habuimus"},{"g":"ab"},{"g":"initio,"},{"g":"ut"},{"g":"diligamus"},{"g":"alterutrum."}],"plain":true},
+{"ref":"불가타 요한2서 1:6","trans":"","words":[{"g":"Et"},{"g":"hæc"},{"g":"est"},{"g":"caritas,"},{"g":"ut"},{"g":"ambulemus"},{"g":"secundum"},{"g":"mandata"},{"g":"ejus."},{"g":"Hoc"},{"g":"est"},{"g":"enim"},{"g":"mandatum,"},{"g":"ut"},{"g":"quemadmodum"},{"g":"audistis"},{"g":"ab"},{"g":"initio,"},{"g":"in"},{"g":"eo"},{"g":"ambuletis."}],"plain":true},
+{"ref":"불가타 요한2서 1:7","trans":"","words":[{"g":"Quoniam"},{"g":"multi"},{"g":"seductores"},{"g":"exierunt"},{"g":"in"},{"g":"mundum,"},{"g":"qui"},{"g":"non"},{"g":"confitentur"},{"g":"Jesum"},{"g":"Christum"},{"g":"venisse"},{"g":"in"},{"g":"carnem:"},{"g":"hic"},{"g":"est"},{"g":"seductor,"},{"g":"et"},{"g":"antichristus."}],"plain":true},
+{"ref":"불가타 요한2서 1:8","trans":"","words":[{"g":"Videte"},{"g":"vosmetipsos,"},{"g":"ne"},{"g":"perdatis"},{"g":"quæ"},{"g":"operati"},{"g":"estis:"},{"g":"sed"},{"g":"ut"},{"g":"mercedem"},{"g":"plenam"},{"g":"accipiatis."}],"plain":true},
+{"ref":"불가타 요한2서 1:9","trans":"","words":[{"g":"Omnis"},{"g":"qui"},{"g":"recedit,"},{"g":"et"},{"g":"non"},{"g":"permanet"},{"g":"in"},{"g":"doctrina"},{"g":"Christi,"},{"g":"Deum"},{"g":"non"},{"g":"habet:"},{"g":"qui"},{"g":"permanet"},{"g":"in"},{"g":"doctrina,"},{"g":"hic"},{"g":"et"},{"g":"Patrem"},{"g":"et"},{"g":"Filium"},{"g":"habet."}],"plain":true},
+{"ref":"불가타 요한2서 1:10","trans":"","words":[{"g":"Si"},{"g":"quis"},{"g":"venit"},{"g":"ad"},{"g":"vos,"},{"g":"et"},{"g":"hanc"},{"g":"doctrinam"},{"g":"non"},{"g":"affert,"},{"g":"nolite"},{"g":"recipere"},{"g":"eum"},{"g":"in"},{"g":"domum,"},{"g":"nec"},{"g":"Ave"},{"g":"ei"},{"g":"dixeritis."}],"plain":true},
+{"ref":"불가타 요한2서 1:11","trans":"","words":[{"g":"Qui"},{"g":"enim"},{"g":"dicit"},{"g":"illi"},{"g":"Ave,"},{"g":"communicat"},{"g":"operibus"},{"g":"ejus"},{"g":"malignis."}],"plain":true},
+{"ref":"불가타 요한2서 1:12","trans":"","words":[{"g":"Plura"},{"g":"habens"},{"g":"vobis"},{"g":"scribere,"},{"g":"nolui"},{"g":"per"},{"g":"cartam"},{"g":"et"},{"g":"atramentum:"},{"g":"spero"},{"g":"enim"},{"g":"me"},{"g":"futurum"},{"g":"apud"},{"g":"vos,"},{"g":"et"},{"g":"os"},{"g":"ad"},{"g":"os"},{"g":"loqui:"},{"g":"ut"},{"g":"gaudium"},{"g":"vestrum"},{"g":"plenum"},{"g":"sit."}],"plain":true},
+{"ref":"불가타 요한2서 1:13","trans":"","words":[{"g":"Salutant"},{"g":"te"},{"g":"filii"},{"g":"sororis"},{"g":"tuæ"},{"g":"Electæ."}],"plain":true}
+];
+d['data-bookVg2Jn'] = true;
+})(window.__RAW_CHAPTER_DATA);
