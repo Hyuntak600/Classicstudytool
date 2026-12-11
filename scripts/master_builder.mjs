@@ -1100,9 +1100,10 @@ function validateRow(rawRow, sourceRow, work) {
     }
 
     // --- 이하 Soft 경고 (저장 허용 + data/.review-notes.json 기록) ---
+    // 기능어는 출력 토큰 절감을 위해 background·syntax 최소 1문장 허용 (내용어는 3문장 유지)
     const isFuncGrc = lang === 'greek' && isGreekFunctionWord(w);
-    const minSyntax = isFuncGrc ? 2 : 3;
-    const minBg = isFuncGrc ? 2 : 3;
+    const minSyntax = isFuncGrc ? 1 : 3;
+    const minBg = isFuncGrc ? 1 : 3;
     const minEtym = 4;
 
     const synSents = sents(w.syntax);
@@ -1200,9 +1201,12 @@ function buildSystemPrompt(work) {
 
   if (work.langGroup === 'greek') {
     const lex = getGreekLexicon();
-    const lexSection = (lex.etyRule || lex.fnRule)
-      ? `\n\n[토큰 절약 렉시콘(@사전) 및 기능어 축약 규칙 — shell.html GEM_ETY 연동]${lex.etyRule}${lex.fnRule}`
-      : '';
+    const compactFnRule =
+      `\n10) 기능어(관사·전치사·접속사·소사·불변화사 및 비활용 @사전 기능어: καί·δέ·μέν·γάρ·οὐ·ἀλλά·ἄρα·δή·τε·οὐδέ·εἰ·γε·ἐπεί·ἐν·ἐπί·εἰς·κατά·παρά·πρός·ἔπειτα 등; 단 ἐγώ·σύ·ὅς·εἰμί·τις·αὐτός·πᾶς는 제외)는 토큰 절약을 위해 분량을 최소화한다: ` +
+      `syntax는 이 문맥의 격지배·절연결 핵심 1~2문장(형식 표기 1개 포함), background는 15~40자 내외의 짧은 1문장(이 절에서의 기능적·수사적 역할 한 줄만, 장면 반복·일반론 금지)으로 작성한다. 명사·동사·형용사·분사·대명사·부사·고유명사는 기존 3문장+ 기준을 유지한다.`;
+    const lexSection = lex.etyRule
+      ? `\n\n[토큰 절약 렉시콘(@사전) 및 기능어 최소화 규칙 — shell.html GEM_ETY 연동]${lex.etyRule}${compactFnRule}`
+      : `\n\n[기능어 최소화 규칙]${compactFnRule}`;
     return `${commonHeader}
 
 [그리스어 스키마 — iliad_prompt_v6.md 준수]
@@ -1218,9 +1222,9 @@ function buildSystemPrompt(work) {
 - parse: 영어 약어 점 구분(끝에 점). 정동사 "3rd.sg.aor.subj.act.", 명사/형용사/대명사/관사 "sg.acc.f.", 분사 "pres.act.part.sg.nom.m.", 부정사 "aor.act.inf.", 불변화사 "coord.conj."/"prep.+gen." 등. 방언 이례형은 영어 괄호주 병기.
 - gloss_kr: 모든 단어에 필수. 문맥에 맞는 간결한 한국어 뜻(기능어도 반드시 기재).
 - gloss_en: 모든 단어에 필수. 문맥에 맞는 간결한 영어 뜻(기능어도 반드시 기재).
-- syntax: **반드시 마침표(.)로 끝나는 독립된 3문장 이상**(기능어 관사·전치사·접속사·소사 및 비활용 @사전 기능어는 2문장). 문학 해석 금지. LFG/생성문법/OT/HPSG/화용론 중 1개 이상 실제 적용 + 반드시 형식 표기 1개 이상 포함(예: [PRED 'ἀείδω<SUBJ,OBJ>', ...], [CP ... [VP ...]]).
-- background: 3문장 이상(위 기능어는 2문장). 장면·인물·서사·수사적 효과 중심.
-- etymology: **@사전 대상 표제어(아래 규칙 9 참고)는 글자 그대로 "@사전" 한 단어만 출력한다.** 그 외 일반 단어는 4문장 이상, 4요소 순서(①PIE 재구형 *h₁/*h₂/*h₃·애블라우트 등급 또는 선그리스어 기층 ②서로 다른 언어 동계어 ≥2개 ③구체적 음운·의미 변화 예시 ④현대어 흔적 또는 "직접 남은 형태 미확인").
+- syntax: 내용어는 **반드시 마침표(.)로 끝나는 독립된 3문장 이상**, 기능어는 **핵심 1~2문장으로 최소화**. 문학 해석 금지. LFG/생성문법/OT/HPSG/화용론 중 1개 이상 실제 적용 + 형식 표기 1개 이상 포함(예: [PRED 'ἀείδω<SUBJ,OBJ>', ...], [CP ... [VP ...]]).
+- background: 내용어는 3문장 이상(장면·인물·서사·수사적 효과 중심), 기능어는 **짧은 1문장(15~40자)으로 최소화**(절 연결·강조 역할만 한 줄, 장면 반복 금지).
+- etymology: **@사전 대상 표제어(아래 규칙 9 및 사용자 프롬프트 마스터 사전 목록 참고)는 글자 그대로 "@사전" 한 단어만 출력한다.** 그 외 미등록 단어는 4문장 이상, 4요소 순서(①PIE 재구형 *h₁/*h₂/*h₃·애블라우트 등급 또는 선그리스어 기층 ②서로 다른 언어 동계어 ≥2개 ③구체적 음운·의미 변화 예시 ④현대어 흔적 또는 "직접 남은 형태 미확인").
   반드시 실명 인용 ≥1회: LSJ, Chantraine(DELG), Beekes(EDG), Frisk(GEW), BDAG, Muraoka 중 선택. 같은 응답 내 재등장 표제어는 "(○○ 항목 참조)" 가능.${lexSection}`;
   }
 
