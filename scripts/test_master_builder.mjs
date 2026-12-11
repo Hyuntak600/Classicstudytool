@@ -28,8 +28,11 @@ import {
   atomicWriteJsFile,
   loadShellMetadata,
   buildSystemPrompt,
+  buildUserPrompt,
   isTemporaryRateLimitError,
   parseArgs,
+  expandCompactRow,
+  lookupFixedGreekFunctionWord,
 } from './master_builder.mjs';
 
 test('shell.html 메타데이터 파싱: 197개 작품 및 CHAPTER_DATA_IDS 예외 매핑 확인', () => {
@@ -532,4 +535,92 @@ test('HTTP 429 일시 속도/지출예방 제한 분류 및 --wait-429 / --429-b
   assert.equal(customOpts.wait429, false);
   assert.deepEqual(customOpts.rateLimitBackoffSec, [30, 60]);
 });
+
+test('초압축 토큰 4대 최적화: 단축 키 복원 · et/pp 생략 자동채움 · batchSize=6 · 고정 기능어 3키', () => {
+  const meta = loadShellMetadata();
+  const iliad = meta.byKey.get('iliad');
+
+  // (3) 기본 batchSize=6 & 압축된 그리스어 systemPrompt (<2,500자)
+  assert.equal(parseArgs([]).batchSize, 6);
+  const grkSys = buildSystemPrompt(iliad);
+  assert.ok(grkSys.length < 2500, `그리스어 systemPrompt 압축 부족: ${grkSys.length}자`);
+
+  // (4) 고정 기능어 판정 (καὶ, δ᾽ 포함 / 다격 전치사 ἐπί 제외)
+  assert.equal(lookupFixedGreekFunctionWord('καὶ')?.lemma, 'καί');
+  assert.equal(lookupFixedGreekFunctionWord('δ᾽')?.lemma, 'δέ');
+  assert.equal(lookupFixedGreekFunctionWord('ἐπί'), null);
+
+  // (1)+(2)+(4) 단축 키 + 고정 기능어 3키(g,k,s) + 사전보유 동사 et/pp 키 생략 -> 정식 스키마 완전 복원
+  const compactRow = {
+    r: 'Iliad 20.1',
+    t: '그리고 그들이 싸웠다.',
+    w: [
+      { g: 'καὶ', k: '그리고', s: '[CONJ καὶ] 앞뒤 절을 대등하게 연결한다.' },
+      {
+        g: 'μάρναντο',
+        p: '동사',
+        l: 'μάρναμαι',
+        pa: '3rd.pl.impf.ind.mid.',
+        k: '싸웠다',
+        e: 'fought',
+        s: "[VP μάρναντο] 복수 주어와 일치하는 정동사다. 미완료 상을 표지한다. 서사 배경 동작을 나타낸다.",
+        b: '치열한 전투 장면을 묘사한다. 두 진영의 대치를 강조한다. 호메로스 서사의 긴장감을 높인다.',
+        // et(etymology) 및 pp(principalParts) 모두 생략 -> 마스터 사전에서 자동 채움
+      },
+    ],
+  };
+
+  const expanded = expandCompactRow(compactRow);
+  assert.equal(expanded.ref, 'Iliad 20.1');
+  assert.equal(expanded.words[0].gloss_kr, '그리고');
+
+  const res = validateRow(
+    compactRow,
+    { ref: 'Iliad 20.1', words: [{ g: 'καὶ' }, { g: 'μάρναντο' }], plain: true },
+    iliad
+  );
+  assert.equal(res.ok, true, `압축 행 검증 실패: ${res.hardErrors.join(' | ')}`);
+  const w0 = res.cleanedRow.words[0];
+  assert.equal(w0.pos, '접속사');
+  assert.equal(w0.lemma, 'καί');
+  assert.equal(w0.parse, 'coord.conj.');
+  assert.equal(w0.gloss_en, 'and');
+  assert.ok(w0.background.length >= 10);
+  assert.ok(w0.etymology.length >= 80);
+
+  const w1 = res.cleanedRow.words[1];
+  assert.ok(w1.principalParts && w1.principalParts.split(' – ').length === 6, `6슬롯 자동채움 실패: ${w1.principalParts}`);
+  assert.ok(w1.etymology.length >= 80, '마스터 사전 어원 자동채움 실패');
+
+  // 미등록 단어에서 et 생략 -> 여전히 Hard 차단
+  const unregRes = validateRow(
+    {
+      r: 'Iliad 20.1',
+      t: '임시 번역',
+      w: [
+        {
+          g: 'ζζζ',
+          p: '명사',
+          l: 'ζζζ_미등록어',
+          pa: 'sg.nom.m.',
+          k: '임시',
+          e: 'temp',
+          s: '[DP ζζζ] 주어다. 둘째 문장이다. 셋째 문장이다.',
+          b: '첫째 배경이다. 둘째 배경이다. 셋째 배경이다.',
+        },
+      ],
+    },
+    { ref: 'Iliad 20.1', words: [{ g: 'ζζζ' }], plain: true },
+    iliad
+  );
+  assert.equal(unregRes.ok, false);
+
+  // userPrompt에 [고정기능어]와 [사전보유] 압축 힌트가 분리 출력되는지 확인
+  const up = buildUserPrompt(iliad, 20, [
+    { ref: 'Iliad 20.1', words: [{ g: 'καὶ' }, { g: 'μάρναντο' }] },
+  ]);
+  assert.ok(up.includes('[고정기능어(g,k,s만 출력)]: καὶ'));
+  assert.ok(up.includes('[사전보유(문맥일치 시 괄호 키 생략)]: μάρναντο→μάρναμαι(et,pp)'));
+});
+
 

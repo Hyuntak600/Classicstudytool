@@ -45,15 +45,15 @@ const USD_TO_AUD = 1.55;
 const DEFAULT_MAX_RUN_AUD = 2.50;
 const DEFAULT_MONTHLY_CAP_AUD = 12.00;
 const MAX_CONSECUTIVE_ERRORS = 3;
-const DEFAULT_BATCH_SIZE = 2;
+const DEFAULT_BATCH_SIZE = 6;
 const DEFAULT_CONCURRENCY = 3;
 const MAX_RETRIES = 0; // 재시도 0회 직진 원칙
 const API_TIMEOUT_MS = 120_000;
 const BATCH_PRICE_MULTIPLIER = 0.5; // Gemini Batch API 공식 50% 할인
 const BATCH_SAFETY_MARGIN = 1.25;   // 미수집 Batch 예산 예약 및 사전 차단 시 25% 안전 마진
 const MAX_INLINE_BATCH_BYTES = 15 * 1024 * 1024; // Google 20MB 한도 대비 15MB 안전 상한
-const EST_IN_TOKENS_PER_ROW = 1450;  // Iliad 2.15 실측치(1,408) 기반 보수적 추정
-const EST_OUT_TOKENS_PER_ROW = 3150; // Iliad 2.15 3.8-flash 실측치(3,057) 기반 보수적 추정
+const EST_IN_TOKENS_PER_ROW = 550;   // 6행 묶음 + 압축 프롬프트 실측(~280) 기반 보수적 추정
+const EST_OUT_TOKENS_PER_ROW = 1350; // 1줄 압축 JSON + 사전생략 + 고정기능어 실측(~680) 기반 보수적 추정
 const TZ_AU = 'Australia/Melbourne';
 
 // Google Gemini 공식 활성 모델 ID 및 단가 (USD per 1M tokens, 2026-12 기준)
@@ -774,11 +774,99 @@ const NAMED_CITATIONS = {
   chinese: /(說文解字|설문해자|허신|許慎|Baxter|Sagart|Schuessler|廣韻|광운|高明|古文字類編|고문자유편|Karlgren|칼그렌|王力|왕력|段玉裁|단옥재|집운|集韻|옥편|玉篇)/i,
 };
 
-// 그리스어 기능어 판정 (shell.html isFnWord + GEM_ETY 연동: 기능어는 syntax/background 각 2문장)
+// 그리스어 기능어 판정 (shell.html isFnWord + GEM_ETY 연동: 기능어는 syntax/background 최소화)
 const GREEK_FUNC_POS = new Set(['관사', '전치사', '접속사', '소사', '불변화사', '정관사', '접속사(불변화사)']);
 const GREEK_FUNC_WORDS = new Set(['καί', 'καὶ', 'δέ', 'δὲ', 'δʼ', "δ'", 'μέν', 'μὲν', 'γάρ', 'γὰρ', 'οὐ', 'οὐκ', 'οὐχ', 'ἀλλά', 'ἀλλὰ', 'ἀλλʼ', "ἀλλ'", 'ἄρα', 'ἄρ', 'ῥα', 'δή', 'δὴ', 'τε', 'τέ', 'τʼ', "τ'"]);
 
+// 100% 비모호·비활용 그리스어 고정 기능어 사전 (AI는 g, k, s 3개 키만 출력 -> 나머지 6개 필드 무료 자동 채움)
+// 주의: 복수 격지배 전치사(ἐπί/κατά/παρά/πρός 등) 및 동음이의어(ὡς/ὅς/ὁ 등)는 제외
+const FIXED_GREEK_FUNC_SPECS = [
+  { forms: ['καί', 'καὶ'], pos: '접속사', lemma: 'καί', parse: 'coord.conj.', gloss_en: 'and', background: '앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.' },
+  { forms: ['δέ', 'δὲ', 'δ᾽'], pos: '접속사', lemma: 'δέ', parse: 'postpos.conj.', gloss_en: 'and / but', background: '서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.' },
+  { forms: ['μέν', 'μὲν'], pos: '소사', lemma: 'μέν', parse: 'postpos.part.', gloss_en: 'on the one hand / indeed', background: '후행하는 δέ 등과 호응해 대조·강조의 틀을 여는 후치 소사이다.' },
+  { forms: ['γάρ', 'γὰρ'], pos: '접속사', lemma: 'γάρ', parse: 'postpos.conj.', gloss_en: 'for', background: '앞선 진술의 이유나 배경 설명을 도입하는 후치 접속사이다.' },
+  { forms: ['τε', 'τέ', 'τὲ', 'τ᾽'], pos: '접속사', lemma: 'τε', parse: 'enclitic.conj.', gloss_en: 'and', background: '어구나 절을 긴밀하게 병렬 연결하는 전접 접속사이다.' },
+  { forms: ['ἀλλά', 'ἀλλὰ', 'ἀλλ᾽'], pos: '접속사', lemma: 'ἀλλά', parse: 'advers.conj.', gloss_en: 'but', background: '앞선 진술을 강하게 반전시키거나 화제를 전환하는 역접 접속사이다.' },
+  { forms: ['οὐ', 'οὐκ', 'οὐχ', 'οὔ', 'οὐχί', 'οὐχὶ'], pos: '부사', lemma: 'οὐ', parse: 'neg.adv.', gloss_en: 'not', background: '객관적 사실이나 직설법 진술을 부정하는 기본 부정 부사이다.' },
+  { forms: ['οὐδέ', 'οὐδὲ', 'οὐδ᾽'], pos: '접속사', lemma: 'οὐδέ', parse: 'neg.conj.', gloss_en: 'and not / nor', background: '앞선 부정이나 문맥을 이어받아 부정을 추가·강조하는 접속사이다.' },
+  { forms: ['οὔτε', 'οὔτ᾽', 'οὔθ᾽'], pos: '접속사', lemma: 'οὔτε', parse: 'neg.conj.', gloss_en: 'neither / nor', background: '짝을 이루어 둘 이상의 요소를 병렬 부정하는 접속사이다.' },
+  { forms: ['μή', 'μὴ'], pos: '부사', lemma: 'μή', parse: 'neg.adv.', gloss_en: 'not', background: '금지·의지·조건 등 비사실적 서법을 부정하는 부사이다.' },
+  { forms: ['μηδέ', 'μηδὲ', 'μηδ᾽'], pos: '접속사', lemma: 'μηδέ', parse: 'neg.conj.', gloss_en: 'and not / nor', background: '명령·금지·조건 문맥에서 부정을 연속·강조하는 접속사이다.' },
+  { forms: ['ἄρα', 'ἄρ', 'ἄρ᾽', 'ῥα', 'ῥά', 'ῥὰ', 'ῥ᾽'], pos: '소사', lemma: 'ἄρα', parse: 'enclitic.part.', gloss_en: 'then / accordingly', background: '앞선 사건과의 자연스러운 인과·서사적 연결을 표시하는 소사이다.' },
+  { forms: ['δή', 'δὴ'], pos: '소사', lemma: 'δή', parse: 'emph.part.', gloss_en: 'indeed / now', background: '직전 어구나 절의 시점·확실성을 강조하는 소사이다.' },
+  { forms: ['γε', 'γέ', 'γὲ', 'γ᾽'], pos: '소사', lemma: 'γε', parse: 'enclitic.part.', gloss_en: 'at least / indeed', background: '직전 단어를 한정하거나 강조하는 전접 소사이다.' },
+  { forms: ['περ', 'πέρ', 'πὲρ'], pos: '소사', lemma: 'περ', parse: 'enclitic.part.', gloss_en: 'very / even though', background: '직전 어구의 의미를 강화하거나 양보의 뉘앙스를 더하는 전접 소사이다.' },
+  { forms: ['αὐτάρ', 'αὐτὰρ'], pos: '접속사', lemma: 'αὐτάρ', parse: 'coord.conj.', gloss_en: 'but / yet', background: '호메로스 서사시에서 장면을 빠르게 전환하는 역접·전환 접속사이다.' },
+  { forms: ['ἀτάρ', 'ἀτὰρ'], pos: '접속사', lemma: 'ἀτάρ', parse: 'advers.conj.', gloss_en: 'but / however', background: '앞선 진술과 대비되는 내용을 도입하는 전환 접속사이다.' },
+  { forms: ['ἐπεί', 'ἐπεὶ'], pos: '접속사', lemma: 'ἐπεί', parse: 'subord.conj.', gloss_en: 'when / since', background: '시간적 선행이나 원인을 나타내는 종속절을 이끄는 접속사이다.' },
+  { forms: ['εἰ'], pos: '접속사', lemma: 'εἰ', parse: 'cond.conj.', gloss_en: 'if', background: '가정이나 조건을 제시하는 종속절을 이끄는 조건 접속사이다.' },
+  { forms: ['ἔπειτα', 'ἔπειτ᾽', 'ἔπειθ᾽'], pos: '부사', lemma: 'ἔπειτα', parse: 'temp.adv.', gloss_en: 'then / next', background: '서사 진행상 뒤이어 일어나는 동작의 순서를 표시하는 시간 부사이다.' },
+  { forms: ['νῦν', 'νυν'], pos: '부사', lemma: 'νῦν', parse: 'temp.adv.', gloss_en: 'now', background: '발화 시점이나 현재 상황으로 초점을 모으는 시간 부사이다.' },
+  { forms: ['ἐν', 'ἐνί', 'ἐνὶ', 'εἰν', 'εἰνί', 'εἰνὶ'], pos: '전치사', lemma: 'ἐν', parse: 'prep.+dat.', gloss_en: 'in / among', background: '여격과 결합해 정지된 공간적 위치나 범위를 지정하는 전치사이다.' },
+  { forms: ['ἐκ', 'ἐξ'], pos: '전치사', lemma: 'ἐκ', parse: 'prep.+gen.', gloss_en: 'out of / from', background: '속격과 결합해 출발점이나 유래를 나타내는 전치사이다.' },
+  { forms: ['ἀπό', 'ἀπὸ', 'ἀπ᾽', 'ἀφ᾽'], pos: '전치사', lemma: 'ἀπό', parse: 'prep.+gen.', gloss_en: 'from / away from', background: '속격과 결합해 분리나 이탈의 기점을 표시하는 전치사이다.' },
+  { forms: ['εἰς', 'ἐς'], pos: '전치사', lemma: 'εἰς', parse: 'prep.+acc.', gloss_en: 'into / to', background: '대격과 결합해 동작의 도달점과 방향을 나타내는 전치사이다.' },
+  { forms: ['σύν', 'σὺν', 'ξύν', 'ξὺν'], pos: '전치사', lemma: 'σύν', parse: 'prep.+dat.', gloss_en: 'with', background: '여격과 결합해 동반이나 수단을 나타내는 전치사이다.' },
+  { forms: ['πρό', 'πρὸ'], pos: '전치사', lemma: 'πρό', parse: 'prep.+gen.', gloss_en: 'before / in front of', background: '속격과 결합해 공간적·시간적 선행이나 보호를 나타내는 전치사이다.' },
+  { forms: ['ἄν'], pos: '소사', lemma: 'ἄν', parse: 'modal.part.', gloss_en: '(modal particle)', background: '동사의 서법에 조건적·잠재적 의미를 부여하는 양태 소사이다.' },
+  { forms: ['κε', 'κέ', 'κὲ', 'κεν', 'κέν', 'κὲν', 'κ᾽'], pos: '소사', lemma: 'κε', parse: 'enclitic.part.', gloss_en: '(modal particle)', background: '호메로스 서사시에서 조건·잠재 서법을 표시하는 전접 양태 소사이다.' },
+];
+
+const FIXED_GREEK_FUNC_MAP = new Map();
+for (const spec of FIXED_GREEK_FUNC_SPECS) {
+  for (const f of spec.forms) {
+    FIXED_GREEK_FUNC_MAP.set(normalizeGreekSurface(f), spec);
+  }
+}
+
+function lookupFixedGreekFunctionWord(surface) {
+  const norm = normalizeGreekSurface(surface);
+  return norm ? (FIXED_GREEK_FUNC_MAP.get(norm) || null) : null;
+}
+
+// 압축 JSON 단축 키 -> 정식 스키마 키 복원 (기존 전체 키 응답과 100% 하위 호환)
+const COMPACT_WORD_KEY_MAP = {
+  p: 'pos',
+  l: 'lemma',
+  pp: 'principalParts',
+  rt: 'root',
+  pa: 'parse',
+  k: 'gloss_kr',
+  e: 'gloss_en',
+  s: 'syntax',
+  b: 'background',
+  et: 'etymology',
+  py: 'pinyin',
+  kr: 'kr_reading',
+  m: 'meaning',
+  si: 'simplified',
+};
+
+function expandCompactWord(srcW) {
+  if (!srcW || typeof srcW !== 'object') return srcW;
+  const out = {};
+  for (const [k, v] of Object.entries(srcW)) {
+    const mapped = COMPACT_WORD_KEY_MAP[k] || k;
+    if (out[mapped] === undefined) out[mapped] = v;
+  }
+  return out;
+}
+
+function expandCompactRow(rawRow) {
+  if (!rawRow || typeof rawRow !== 'object') return rawRow;
+  const out = { ...rawRow };
+  if (out.ref === undefined && typeof out.r === 'string') out.ref = out.r;
+  if (out.trans === undefined && typeof out.t === 'string') out.trans = out.t;
+  if (out.textcrit === undefined && typeof out.tc === 'string') out.textcrit = out.tc;
+  if (out.words === undefined && Array.isArray(out.w)) out.words = out.w;
+  if (Array.isArray(out.words)) {
+    out.words = out.words.map(expandCompactWord);
+  }
+  return out;
+}
+
 function isGreekFunctionWord(w) {
+  if (lookupFixedGreekFunctionWord(w.g)) return true;
   const pos = String(w.pos || '').trim();
   if (GREEK_FUNC_POS.has(pos) || /관사|전치사|접속사|소사|불변화사/.test(pos)) return true;
   const lex = getGreekLexicon();
@@ -790,16 +878,30 @@ function isGreekFunctionWord(w) {
 }
 
 /**
- * 그리스어 마스터 렉시콘(@사전) 치환:
- * - 우선순위 1: shell.html의 GEM_ETY (45개 검수본)
- * - 우선순위 2: data/lexicon-greek.json (코퍼스·3.8-flash 엄선 6,300+ 표제어 어원 및 1,560+ 동사 6슬롯)
- * - 표제어가 사전에 있고 모델이 "@사전"으로 지정(또는 GEM_ETY 일치)하면 검수본으로 자동 치환
- * - 사전에 없는 단어에 모델이 "@사전"을 오용하면 빈 문자열로 비워 Hard 차단
+ * 그리스어 마스터 렉시콘(@사전 / 키 생략) + 고정 기능어 자동 채움:
+ * - (0) 100% 비모호 고정 기능어(καί, δέ, μέν 등)는 누락된 pos/lemma/parse/gloss_en/background 자동 채움
+ * - (1) 우선순위 1: shell.html의 GEM_ETY (45개 검수본)
+ * - (2) 우선순위 2: data/lexicon-greek.json (코퍼스·3.8-flash 엄선 7,100+ 표제어 어원 및 1,900+ 동사 6슬롯)
+ * - 표제어가 사전에 있고 모델이 "@사전"을 쓰거나 키(et/pp)를 생략하면 검수본으로 자동 채움
+ * - 사전에 없는 단어에 모델이 "@사전"을 오용하거나 키를 생략하면 빈 문자열 유지 -> Hard 차단
  */
 function expandGreekLexiconWord(w) {
+  const fixedFn = lookupFixedGreekFunctionWord(w.g);
+  if (fixedFn) {
+    if (!String(w.pos || '').trim()) w.pos = fixedFn.pos;
+    if (!String(w.lemma || '').trim()) w.lemma = fixedFn.lemma;
+    if (!String(w.parse || '').trim()) w.parse = fixedFn.parse;
+    if (!String(w.gloss_en || '').trim()) w.gloss_en = fixedFn.gloss_en;
+    if (!String(w.background || '').trim()) w.background = fixedFn.background;
+  }
+
   const shellLex = getGreekLexicon();
   const extLex = getExternalGreekLexicon();
-  const key = getGreekLexiconKey(w);
+  let key = getGreekLexiconKey(w);
+  if ((!key || (!shellLex.entries[key] && !extLex.byLemma[key])) && w.g) {
+    const mappedLk = extLex.surfaceToLemma[normalizeGreekSurface(w.g)];
+    if (mappedLk) key = shellLex.aliases[mappedLk] || mappedLk;
+  }
   const shellEntry = shellLex.entries[key];
   const extEntry = extLex.byLemma[key];
 
@@ -819,7 +921,7 @@ function expandGreekLexiconWord(w) {
     w.etymology = '';
   }
 
-  // 동사 6슬롯 principalParts도 사전에 검수본이 있으면 @사전 치환 (또는 누락 보완)
+  // 동사 6슬롯 principalParts도 사전에 검수본이 있으면 @사전 또는 키 생략 시 자동 채움
   if (extEntry && extEntry.principalParts && isVerbDerived(w)) {
     if (isPpTag || !String(w.principalParts || '').trim()) {
       w.principalParts = extEntry.principalParts;
@@ -989,6 +1091,8 @@ function validateRow(rawRow, sourceRow, work) {
   if (!rawRow || typeof rawRow !== 'object') {
     return { ok: false, hardErrors: ['행 데이터가 객체가 아님'], softWarnings, cleanedRow: null };
   }
+
+  rawRow = expandCompactRow(rawRow);
 
   // 1) ref 검증
   const refRes = checkRef(rawRow, sourceRow.ref);
@@ -1201,77 +1305,61 @@ function reorderWordFields(w, lang) {
 // ============================================================================
 function buildSystemPrompt(work) {
   const commonHeader = `너는 고전문헌학·역사언어학 박사과정(Oxford DPhil) 수준의 원문 분석 전문가다.
-반드시 순수 JSON 배열만 출력하라(마크다운 코드펜스·설명·인사 금지).
-입력으로 주어지는 각 행(절)을 빠짐없이 1:1로 대응하는 JSON 객체 배열로 반환하며, 각 행의 "ref"는 입력과 한 글자도 틀리지 않게 그대로 복사한다.
-모든 서술형 필드(trans, syntax, background, etymology, gloss_kr/meaning)는 예외 없이 한국어 문장으로만 작성한다(원문 문자, 재구형, 동계어 형태, 서지 저작명, LFG/OT/HPSG 형식표기만 예외).
-"meter" 필드는 현재 비활성화 상태이므로 절대 생성하지 않는다.
-관사·전치사·접속사·소사 같은 기능어도 절대 빈 값("", null, "-", "해당없음")이나 한두 단어로 때우지 않는다.
-서지 인용 시 "학자들에 따르면", "일설에는" 같은 익명 표현을 금지하고 반드시 언어별 지정 서지를 실명으로 인용하되, 쪽수·항목번호는 절대 날조하지 않는다.
-작품 정보: ${work.label} (${work.dialectNote})`;
+반드시 들여쓰기·줄바꿈 없는 한 줄(minified) 순수 JSON 배열만 출력하라(여백·마크다운 코드펜스·설명·인사 금지).
+입력 각 행(절)에 1:1 대응하는 객체 배열을 반환하며, 각 행의 "r"(ref)은 입력 문자열과 100% 일치시킨다.
+모든 서술형 필드(t, s, b, et, k/m)는 한국어 문장으로 작성한다(원문·재구형·동계어·서지명·형식표기만 예외).
+"meter" 필드는 비활성화 상태이므로 절대 생성하지 않는다.
+서지 인용 시 "학자들에 따르면", "일설에는" 같은 익명 표현을 금지하고 지정 서지를 실명으로 인용하되 쪽수·항목번호를 날조하지 않는다.
+작품: ${work.label} (${work.dialectNote})`;
 
   if (work.langGroup === 'greek') {
-    const lex = getGreekLexicon();
-    const compactFnRule =
-      `\n10) 기능어(관사·전치사·접속사·소사·불변화사 및 비활용 @사전 기능어: καί·δέ·μέν·γάρ·οὐ·ἀλλά·ἄρα·δή·τε·οὐδέ·εἰ·γε·ἐπεί·ἐν·ἐπί·εἰς·κατά·παρά·πρός·ἔπειτα 등; 단 ἐγώ·σύ·ὅς·εἰμί·τις·αὐτός·πᾶς는 제외)는 토큰 절약을 위해 분량을 최소화한다: ` +
-      `syntax는 이 문맥의 격지배·절연결 핵심 1~2문장(형식 표기 1개 포함), background는 15~40자 내외의 짧은 1문장(이 절에서의 기능적·수사적 역할 한 줄만, 장면 반복·일반론 금지)으로 작성한다. 명사·동사·형용사·분사·대명사·부사·고유명사는 기존 3문장+ 기준을 유지한다.`;
-    const lexSection = lex.etyRule
-      ? `\n\n[토큰 절약 렉시콘(@사전) 및 기능어 최소화 규칙 — shell.html GEM_ETY 연동]${lex.etyRule}${compactFnRule}`
-      : `\n\n[기능어 최소화 규칙]${compactFnRule}`;
     return `${commonHeader}
 
-[그리스어 스키마 — iliad_prompt_v6.md 준수]
-행 객체: { "ref": "<입력 ref 그대로>", "trans": "자연스러운 한국어 문어체 번역", "words": [ ... ] } (사본 이문 특기사항 있을 때만 선택 필드 "textcrit")
-단어 객체 필드 순서: g, pos, lemma, principalParts(동사 파생형만), parse, gloss_kr, gloss_en, syntax, background, etymology
-- g: 입력 원문 형태 그대로 보존(악센트·기식·엘리전·대소문자 유지). 구두점은 단어에 포함하지 않거나 입력 토큰을 존중.
-- pos: 명사, 명사(고유), 명사(부칭), 동사, 분사, 부정사, 형용사, 부사, 대명사, 관사, 전치사, 접속사, 소사, 수사, 감탄사 중 선택.
-- lemma: 명사 "μῆνις, μήνιδος, ἡ" / 형용사 "αἰνός, αἰνή, αἰνόν" / 동사 현재 1인칭 단수 "ἀείδω" (방언형은 괄호 병기).
-- principalParts: 정동사·분사·부정사·명령법·접속법·희구법 등 **동사에서 파생된 모든 형태에 필수**.
-  반드시 정확히 6슬롯(구분자 " – " 5개) 한 줄 문자열: 현재 – 미래 – 부정과거능동 – 완료능동 – 완료중/수동 – 부정과거수동.
-  **중요**: 미확인·비존재 슬롯을 건너뛰거나 "–"·"-"로 비워두면 오류로 차단된다. 반드시 모든 빈 슬롯에 "(미상)"을 채워 정확히 6슬롯을 유지하라.
-  올바른 예시: "φημί – φήσω – ἔφησα – (미상) – (미상) – (미상)", "λύω – λύσω – ἔλυσα – λέλυκα – λέλυμαι – ἐλύθην". 비동사에는 필드를 생략한다.
-- parse: 영어 약어 점 구분(끝에 점). 정동사 "3rd.sg.aor.subj.act.", 명사/형용사/대명사/관사 "sg.acc.f.", 분사 "pres.act.part.sg.nom.m.", 부정사 "aor.act.inf.", 불변화사 "coord.conj."/"prep.+gen." 등. 방언 이례형은 영어 괄호주 병기.
-- gloss_kr: 모든 단어에 필수. 문맥에 맞는 간결한 한국어 뜻(기능어도 반드시 기재).
-- gloss_en: 모든 단어에 필수. 문맥에 맞는 간결한 영어 뜻(기능어도 반드시 기재).
-- syntax: 내용어는 **반드시 마침표(.)로 끝나는 독립된 3문장 이상**, 기능어는 **핵심 1~2문장으로 최소화**. 문학 해석 금지. LFG/생성문법/OT/HPSG/화용론 중 1개 이상 실제 적용 + 형식 표기 1개 이상 포함(예: [PRED 'ἀείδω<SUBJ,OBJ>', ...], [CP ... [VP ...]]).
-- background: 내용어는 3문장 이상(장면·인물·서사·수사적 효과 중심), 기능어는 **짧은 1문장(15~40자)으로 최소화**(절 연결·강조 역할만 한 줄, 장면 반복 금지).
-- etymology: **@사전 대상 표제어(아래 규칙 9 및 사용자 프롬프트 마스터 사전 목록 참고)는 글자 그대로 "@사전" 한 단어만 출력한다.** 그 외 미등록 단어는 4문장 이상, 4요소 순서(①PIE 재구형 *h₁/*h₂/*h₃·애블라우트 등급 또는 선그리스어 기층 ②서로 다른 언어 동계어 ≥2개 ③구체적 음운·의미 변화 예시 ④현대어 흔적 또는 "직접 남은 형태 미확인").
-  반드시 실명 인용 ≥1회: LSJ, Chantraine(DELG), Beekes(EDG), Frisk(GEW), BDAG, Muraoka 중 선택. 같은 응답 내 재등장 표제어는 "(○○ 항목 참조)" 가능.${lexSection}`;
+[그리스어 압축 스키마 — 한 줄 JSON, 단축 키 사용]
+행 객체: {"r":"<입력 ref 그대로>","t":"자연스러운 한국어 문어체 번역","w":[...]} (사본 이문 특기 시만 선택 "tc")
+단어 단축 키: g(원문), p(pos), l(lemma), pp(principalParts:동사류만), pa(parse), k(gloss_kr), e(gloss_en), s(syntax), b(background), et(etymology)
+- g: 입력 원문 형태 그대로 보존(악센트·기식·엘리전 유지). 구두점 단독 토큰 제외.
+- p: 명사, 명사(고유), 명사(부칭), 동사, 분사, 부정사, 형용사, 부사, 대명사, 관사, 전치사, 접속사, 소사, 수사, 감탄사.
+- l: 명사 "μῆνις, μήνιδος, ἡ" / 형용사 "αἰνός, αἰνή, αἰνόν" / 동사 현재 1인칭 단수 "ἀείδω".
+- pp(동사 파생형 필수, 비동사 생략): 정확히 6슬롯(" – " 구분자 5개, 빈 슬롯 "(미상)" 필수, 예: "φημί – φήσω – ἔφησα – (미상) – (미상) – (미상)").
+- pa: 영어 약어 점 구분(끝에 점, 예: "3rd.sg.aor.subj.act.", "sg.acc.f.", "pres.act.part.sg.nom.m.").
+- k/e: 모든 단어 필수(문맥 한국어 뜻 / 간결한 영어 뜻).
+- s(구문): 내용어는 3문장+, 기능어는 핵심 1~2문장. 문학 해석 금지. LFG/생성문법/OT/HPSG 형식표기 ≥1개 포함(예: [PRED '...'], [CP ...]).
+- b(배경): 내용어는 3문장+, 일반 기능어는 15~40자 짧은 1문장(장면 반복·일반론 금지).
+- et(어원): 미등록 단어만 4문장+, 4요소(①PIE 재구형/선그리스어 ②동계어 ≥2개 ③음운·의미 변화 ④현대어 흔적) + 실명 서지 ≥1회(LSJ, Chantraine(DELG), Beekes(EDG), Frisk(GEW), BDAG, Muraoka).
+[토큰 초절감 2대 규칙 — @사전 자동 채움]
+1) 사용자 프롬프트 [고정기능어] 단어: p, l, pa, e, b, et가 사전으로 자동 채워지므로 {"g":"...","k":"문맥 한국어 뜻","s":"핵심 구문 1~2문장 [형식표기]"} 3개 키만 출력하라.
+2) 사용자 프롬프트 [사전보유] 단어: 문맥상 표제어(l)가 맞으면 et 키(및 pp 표시 동사는 pp 키)를 아예 생략하라(수집기가 검수본으로 자동 채움; 동음이의어·미등록어만 직접 작성, 미등록어에 "@사전" 사용 금지).`;
   }
 
   if (work.langGroup === 'latin') {
     return `${commonHeader}
 
-[라틴어 스키마 — classics_data_generation_prompt.md 그룹 A 준수]
-행 객체: { "ref": "<입력 ref 그대로>", "trans": "자연스러운 한국어 문어체 번역", "words": [ ... ] } (선택: "textcrit")
-단어 객체 필드 순서: g, pos, lemma, principalParts(동사 파생형만), parse, gloss_kr, gloss_en, syntax, background, etymology
-- lemma: 명사 주격·속격·성 / 형용사 "novus, -a, -um" / 동사 현재 1인칭 단수.
-- principalParts: 정동사·분사·부정사·동명사·동형용사 등 **동사에서 파생된 모든 형태에 필수**.
-  반드시 정확히 4슬롯(구분자 " – " 3개) 한 줄 문자열: 현재1인칭 – 부정사 – 완료1인칭 – 목적분사/과거분사.
-  **중요**: 미확인 슬롯을 "–"·"-"로 비우거나 생략하지 말고 반드시 "(미상)"으로 채워 정확히 4슬롯 유지(예: "sum – esse – fui – (미상)"). 비동사에는 필드 생략.
-- parse: 영어 약어 점 구분(예: "3rd.sg.perf.ind.act.", "sg.abl.f.", "pres.act.part.sg.nom.m.").
-- gloss_kr: 모든 단어에 필수. 문맥에 맞는 간결한 한국어 뜻.
-- gloss_en: 모든 단어에 필수. 문맥에 맞는 간결한 영어 뜻.
-- syntax: **반드시 마침표(.)로 끝나는 독립된 3문장 이상**, 문학 해석 금지, LFG/생성문법/OT/HPSG 중 ≥1 적용 + 형식 표기(AVM/괄호트리/OT/HPSG) ≥1 포함.
-- background: 3문장 이상. 장면·역사·수사·서사 맥락 중심.
-- etymology: 4문장 이상, 4요소(①PIE 재구형 후두음/애블라우트 ②동계어 ≥2개 언어 ③구체 음운·의미 변화 ④현대 로망스어·영어 흔적).
-  실명 인용 ≥1회: OLD, de Vaan(EDL), Ernout-Meillet(DELL) 중 선택.`;
+[라틴어 압축 스키마 — 한 줄 JSON, 단축 키 사용]
+행 객체: {"r":"<입력 ref 그대로>","t":"자연스러운 한국어 문어체 번역","w":[...]} (선택 "tc")
+단어 단축 키: g(원문), p(pos), l(lemma), pp(principalParts:동사류만), pa(parse), k(gloss_kr), e(gloss_en), s(syntax), b(background), et(etymology)
+- l: 명사 주격·속격·성 / 형용사 "novus, -a, -um" / 동사 현재 1인칭 단수.
+- pp(정동사·분사·부정사·동명사·동형용사 필수, 비동사 생략): 정확히 4슬롯(" – " 3개, 빈 슬롯 "(미상)" 필수, 예: "sum – esse – fui – (미상)").
+- pa: 영어 약어 점 구분(예: "3rd.sg.perf.ind.act.", "sg.abl.f.").
+- k/e: 모든 단어 필수(문맥 한국어 뜻 / 영어 뜻).
+- s: 3문장+(기능어 1~2문장), 문학 해석 금지, LFG/생성문법/OT/HPSG 형식표기 ≥1 포함.
+- b: 3문장+(기능어 15~40자 1문장). 장면·역사·수사·서사 맥락 중심.
+- et: 4문장+, 4요소(①PIE 재구형 ②동계어 ≥2개 ③음운·의미 변화 ④로망스어·영어 흔적) + 실명 인용 ≥1회(OLD, de Vaan(EDL), Ernout-Meillet(DELL), Blaise).`;
   }
 
   if (work.langGroup === 'hebrew') {
     return `${commonHeader}
 
-[히브리어 스키마 — classics_data_generation_prompt.md §1.3 준수]
-행 객체: { "ref": "<입력 ref 그대로>", "trans": "개역성경체 한국어 번역", "words": [ ... ] }
-단어 객체 필드 순서: g, pos, lemma, root, parse, gloss_kr, gloss_en, syntax, background, etymology
-- **root**: 모든 단어에 필수! 삼자음 어근 표기(예: "ב־ר־א", "ר־א־שׁ", 불변화사는 관련 어근 또는 원형 표기).
-- **principalParts**: 히브리어에는 개념이 없으므로 절대 생성하지 않는다(필드 생략).
-- pos: 명사, 동사, 형용사, 전치사+명사, 접속사+동사, 대명사, 부사, 전치사, 접속사, 소사 등.
-- lemma: 표제형(성 표시 가능, 예: "רֵאשִׁית, רֵאשִׁית, נ׳").
-- parse: 영어 약어 점 구분. 동사 "어간.상.인칭.성.수."(예: "qal.perf.3.m.sg.", 어간 qal/niph/piel/pual/hiph/hoph/hitp, 상 perf/impf/ptc/impv/inf.cstr/inf.abs), 명사/전치사 결합형 "prep.sg.f." 등.
-- syntax: 3문장 이상, 문학·신학 해석 금지, LFG/생성문법/OT/HPSG 중 ≥1 적용 + 형식 표기(AVM/괄호트리) ≥1 포함.
-- background: 3문장 이상. 성경 서사·신학·역사적 맥락 중심.
-- etymology: 4문장 이상, 4요소(①셈조어 재구형 ②아카드어·우가릿어·아람어·아랍어 중 동계어 ≥2개 ③어간(binyan) 파생 의미분화·음운변화 ④현대 히브리어 일상표현/기도문/지명).
-  실명 인용 ≥1회: HALOT, BDB, Joüon-Muraoka 중 선택.`;
+[히브리어 압축 스키마 — 한 줄 JSON, 단축 키 사용]
+행 객체: {"r":"<입력 ref 그대로>","t":"개역성경체 한국어 번역","w":[...]}
+단어 단축 키: g(원문), p(pos), l(lemma), rt(root:필수), pa(parse), k(gloss_kr), e(gloss_en), s(syntax), b(background), et(etymology)
+- rt(root): 모든 단어 필수! 삼자음 어근 표기(예: "ב־ר־א", 불변화사는 관련 어근/원형).
+- pp(principalParts): 히브리어에는 없으므로 절대 생성 금지.
+- pa: 영어 약어 점 구분(예: "qal.perf.3.m.sg.", "prep.sg.f.").
+- k/e: 모든 단어 필수.
+- s: 3문장+, 문학·신학 해석 금지, LFG/생성문법/OT/HPSG 형식표기 ≥1 포함.
+- b: 3문장+. 성경 서사·신학·역사 맥락 중심.
+- et: 4문장+, 4요소(①셈조어 재구형 ②동계어 ≥2개 ③어간 파생·음운변화 ④현대 히브리어 흔적) + 실명 인용 ≥1회(HALOT, BDB, Joüon-Muraoka).`;
   }
 
   if (work.langGroup === 'romance_es' || work.langGroup === 'romance_pt') {
@@ -1280,35 +1368,29 @@ function buildSystemPrompt(work) {
     const langLabel = isEs ? '고대 카스티야어(엘 시드의 노래)' : '고전 포르투갈어(우스 루지아다스)';
     return `${commonHeader}
 
-[로망스어(${langLabel}) 스키마 — classics_data_generation_prompt.md 그룹 A 준수]
-행 객체: { "ref": "<입력 ref 그대로>", "trans": "자연스러운 한국어 문어체 번역", "words": [ ... ] }
-단어 객체 필드 순서: g, pos, lemma, parse, gloss_kr, gloss_en, syntax, background, etymology
-- **principalParts / root**: 로망스어에서는 절대 생성하지 않는다(필드 생략).
-- lemma: 근대형 대응 및 고어형 병기.
-- parse: 명사·형용사·관사는 "수.성."(예: "sg.f.", "pl.m."), 동사는 정동사 약어(예: "3rd.sg.perf.ind.act.").
-- syntax: 3문장 이상, 문학 해석 금지, LFG/생성문법/OT/HPSG 중 ≥1 적용 + 형식 표기(AVM/괄호트리) ≥1 포함.
-- background: 3문장 이상. 중세·르네상스 서사·역사·수사적 맥락 중심.
-- etymology: 4문장 이상, 4요소(①라틴어 어원형 ②타 로망스어 반사형 ≥2개 ③구체적 음운변화 예: 어두 f→h, 이중모음화, 유성음화 등 ④현대형·관용구).
-  실명 인용 ≥1회: ${citeList} 중 선택.`;
+[로망스어(${langLabel}) 압축 스키마 — 한 줄 JSON, 단축 키 사용]
+행 객체: {"r":"<입력 ref 그대로>","t":"자연스러운 한국어 문어체 번역","w":[...]}
+단어 단축 키: g(원문), p(pos), l(lemma), pa(parse), k(gloss_kr), e(gloss_en), s(syntax), b(background), et(etymology)
+- pp(principalParts) / rt(root): 절대 생성 금지.
+- l: 근대형 대응 및 고어형 병기.
+- pa: 명사·형용사·관사 "수.성."(예: "sg.f."), 동사 정동사 약어(예: "3rd.sg.perf.ind.act.").
+- k/e: 모든 단어 필수.
+- s: 3문장+, 문학 해석 금지, 형식표기 ≥1 포함.
+- b: 3문장+. 중세·르네상스 서사·역사 맥락 중심.
+- et: 4문장+, 4요소(①라틴어 어원형 ②타 로망스어 반사형 ≥2개 ③음운변화 ④현대형) + 실명 인용 ≥1회(${citeList}).`;
   }
 
   // 그룹 B: 고전 중국어 (삼국지연의)
   return `${commonHeader}
 
-[고전 중국어(삼국지연의) 스키마 — classics_data_generation_prompt.md §2 그룹 B 준수]
-행 객체: { "ref": "<입력 ref 그대로>", "trans": "고전소설체 한국어 번역(~라, ~더라)", "words": [ ... ] }
-단어 객체 필드 순서 고정: g, pos, lemma, pinyin, kr_reading, syntax, meaning, background, etymology, simplified
-- 절대 금지 필드: parse, gloss_en, gloss_kr, principalParts, root (하나라도 넣으면 오류).
-- g: 원문 한자(번체, 형태소 단위).
-- lemma: 특별한 사전형 없으면 g와 동일.
-- pinyin: 현대 표준중국어 성조부호 병음(예: "liú", "fēn").
-- kr_reading: 훈+음(예: "나눌 분", 복합어는 쉼표 구분 "말씀 화, 말씀 설").
-- meaning: 문맥상 한국어 뜻풀이.
-- simplified: 간체자(번체와 동일해도 반드시 값 채움).
-- syntax: 3문장 이상, 문언문 어순·생략 성분·논항구조를 LFG/생성문법으로 분석 + 형식 표기(AVM 또는 괄호트리) ≥1 포함. 사상·문학 해석 금지.
-- background: 3문장 이상. 삼국지연의 서사·역사·사상적 맥락 중심.
-- etymology: 4문장 이상, 4요소(①육서 조자원리+부수/성부+갑골문/금문 ②동계 한자 ≥2개 ③자형 변천 및 상고한어 Baxter-Sagart→중고한어 廣韻→현대음 변화 ④현대 중국어/한국 한자어/일본어/성어 흔적).
-  실명 인용 ≥1회: 說文解字(허신), Baxter-Sagart, Schuessler, 廣韻, 高明(古文字類編) 중 선택.`;
+[고전 중국어(삼국지연의) 압축 스키마 — 한 줄 JSON, 단축 키 사용]
+행 객체: {"r":"<입력 ref 그대로>","t":"고전소설체 한국어 번역(~라, ~더라)","w":[...]}
+단어 단축 키: g(번체 한자), p(pos), l(lemma), py(pinyin), kr(kr_reading), s(syntax), m(meaning), b(background), et(etymology), si(simplified)
+- 절대 금지 키: pa/parse, e/gloss_en, k/gloss_kr, pp/principalParts, rt/root.
+- py: 성조부호 병음(예: "liú"), kr: 훈+음(예: "나눌 분"), si(simplified): 간체자(동일해도 필수).
+- s: 3문장+, 문언문 어순·생략 성분 형식표기 ≥1 포함.
+- b: 3문장+. 서사·역사·사상 맥락 중심.
+- et: 4문장+, 4요소(①육서/갑골문 ②동계 한자 ≥2개 ③상고→중고→현대음 변화 ④현대 흔적) + 실명 인용 ≥1회(說文解字(허신), Baxter-Sagart, Schuessler, 廣韻, 高明).`;
 }
 
 function buildUserPrompt(work, book, batchRows) {
@@ -1321,33 +1403,42 @@ function buildUserPrompt(work, book, batchRows) {
       : rawTokens.filter(t => !isPunctOnly(t));
     if (work.langGroup === 'greek') allGreekTokens.push(...tokens);
     const joined = work.langGroup === 'chinese' ? rawTokens.join('') : rawTokens.join(' ');
-    return `- ref: "${r.ref}"\n  원문: ${joined}\n  분석 대상 토큰 목록(${tokens.length}): ${JSON.stringify(tokens)}`;
+    return `- r:"${r.ref}" | ${joined} | tokens(${tokens.length}):${JSON.stringify(tokens)}`;
   }).join('\n');
 
   let lexHintBlock = '';
   if (work.langGroup === 'greek' && allGreekTokens.length > 0) {
     const extLex = getExternalGreekLexicon();
     const seen = new Set();
-    const hints = [];
+    const fixedFnTokens = [];
+    const dictHints = [];
     for (const tok of allGreekTokens) {
       const norm = normalizeGreekSurface(tok);
       if (!norm || seen.has(norm)) continue;
       seen.add(norm);
+      if (lookupFixedGreekFunctionWord(tok)) {
+        fixedFnTokens.push(tok);
+        continue;
+      }
       const lk = extLex.surfaceToLemma[norm];
       const entry = lk ? extLex.byLemma[lk] : null;
       if (!entry) continue;
-      const fields = entry.principalParts ? 'etymology:"@사전", principalParts:"@사전"' : 'etymology:"@사전"';
-      hints.push(`- ${tok} → lemma="${entry.lemma}" (${fields})`);
+      const omitTag = entry.principalParts ? 'et,pp' : 'et';
+      dictHints.push(`${tok}→${entry.lemma}(${omitTag})`);
     }
-    if (hints.length > 0) {
-      lexHintBlock =
-        `\n\n[마스터 사전 보유 어휘 — 문맥상 아래 표제어(lemma)가 맞으면 해당 필드에 글자 그대로 "@사전"만 출력해 토큰을 절약하고, 동음이의어·다른 표제어일 때만 직접 작성하라]:\n` +
-        hints.join('\n');
+    const hintParts = [];
+    if (fixedFnTokens.length > 0) {
+      hintParts.push(`[고정기능어(g,k,s만 출력)]: ${fixedFnTokens.join(', ')}`);
+    }
+    if (dictHints.length > 0) {
+      hintParts.push(`[사전보유(문맥일치 시 괄호 키 생략)]: ${dictHints.join('; ')}`);
+    }
+    if (hintParts.length > 0) {
+      lexHintBlock = `\n\n${hintParts.join('\n')}`;
     }
   }
 
-  return `다음 ${work.label} ${book}${work.unit}의 ${batchRows.length}개 행을 규격에 맞춰 분석하고, 정확히 ${batchRows.length}개 객체가 담긴 JSON 배열만 출력하라.
-각 행의 "ref" 값은 입력된 문자열과 100% 일치해야 하며, 구두점만으로 된 단독 기호는 분석 대상에서 제외한다.
+  return `${work.label} ${book}${work.unit} ${batchRows.length}행 분석. 정확히 ${batchRows.length}객체 한 줄(minified) JSON 배열만 출력(구두점 단독 토큰 제외, "r" 100% 일치):
 
 ${linesText}${lexHintBlock}`;
 }
@@ -2191,9 +2282,8 @@ async function runBuild(meta, opts) {
           const arr = Array.isArray(parsed) ? parsed : [parsed];
           const byRefOut = new Map();
           for (const item of arr) {
-            if (item && typeof item.ref === 'string') {
-              byRefOut.set(item.ref.trim(), item);
-            }
+            const refKey = typeof item?.ref === 'string' ? item.ref : (typeof item?.r === 'string' ? item.r : '');
+            if (refKey) byRefOut.set(refKey.trim(), item);
           }
 
           let batchSavedCount = 0;
@@ -2657,7 +2747,8 @@ async function runBatchCollect(meta, opts) {
       const arr = Array.isArray(decoded) ? decoded : [decoded];
       const byRefOut = new Map();
       for (const cand of arr) {
-        if (cand && typeof cand.ref === 'string') byRefOut.set(cand.ref.trim(), cand);
+        const refKey = typeof cand?.ref === 'string' ? cand.ref : (typeof cand?.r === 'string' ? cand.r : '');
+        if (refKey) byRefOut.set(refKey.trim(), cand);
       }
 
       for (let k = 0; k < item.refs.length; k++) {
@@ -2803,6 +2894,8 @@ export {
   extractJsonFromText,
   isTemporaryRateLimitError,
   parseArgs,
+  expandCompactRow,
+  lookupFixedGreekFunctionWord,
 };
 
 const isDirectRun = process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
