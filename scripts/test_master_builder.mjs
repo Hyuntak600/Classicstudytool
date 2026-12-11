@@ -615,12 +615,12 @@ test('초압축 토큰 4대 최적화: 단축 키 복원 · et/pp 생략 자동�
   );
   assert.equal(unregRes.ok, false);
 
-  // userPrompt에 [고정기능어]와 [사전보유] 압축 힌트가 분리 출력되는지 확인
+  // userPrompt에 [사전보유] "@" 압축 힌트가 출력되는지 확인
   const up = buildUserPrompt(iliad, 20, [
     { ref: 'Iliad 20.1', words: [{ g: 'καὶ' }, { g: 'μάρναντο' }] },
   ]);
-  assert.ok(up.includes('[고정기능어(g,k,s만 출력)]: καὶ'));
-  assert.ok(up.includes('[사전보유(문맥일치 시 괄호 키 생략)]: μάρναντο→μάρναμαι(et,pp)'));
+  assert.ok(up.includes('[사전보유'));
+  assert.ok(up.includes('μάρναντο→μάρναμαι(et,pp="@")'));
 });
 
 

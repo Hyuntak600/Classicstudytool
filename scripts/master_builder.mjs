@@ -819,8 +819,13 @@ const FIXED_GREEK_FUNC_SPECS = [
   { forms: ['πρίν', 'πρὶν'], pos: '접속사', lemma: 'πρίν', parse: 'subord.conj.', gloss_en: 'before', background: '시간적 선후 관계를 표시하는 부사·접속사이다.' },
   { forms: ['οὕνεκα', 'οὕνεκ᾽'], pos: '접속사', lemma: 'οὕνεκα', parse: 'subord.conj.', gloss_en: 'because', background: '이유나 원인을 제시하는 종속 접속사이다.' },
   { forms: ['εἵνεκα', 'ἕνεκα', 'εἵνεκ᾽', 'ἕνεκ᾽'], pos: '전치사', lemma: 'ἕνεκα', parse: 'prep.+gen.', gloss_en: 'for the sake of / because of', background: '속격과 결합해 목적이나 이유를 나타내는 후치 전치사이다.' },
-  { forms: ['αἰ'], pos: '접속사', lemma: 'αἰ', parse: 'cond.conj.', gloss_en: 'if', background: '호메로스 방언에서 조건이나 기원을 이끄는 접속사이다.' },
+  { forms: ['αἰ', 'αἴ'], pos: '접속사', lemma: 'αἰ', parse: 'cond.conj.', gloss_en: 'if', background: '호메로스 방언에서 조건이나 기원을 이끄는 접속사이다.' },
   { forms: ['ἤν'], pos: '접속사', lemma: 'ἐάν', parse: 'cond.conj.', gloss_en: 'if', background: '접속법과 결합해 가정 조건절을 이끄는 축약 접속사이다.' },
+  { forms: ['ἤδη'], pos: '부사', lemma: 'ἤδη', parse: 'temp.adv.', gloss_en: 'already / now', background: '사태의 즉각적 도래나 완료된 시점을 표시하는 시간 부사이다.' },
+  { forms: ['ἠδέ', 'ἠδὲ', 'ἠδ᾽'], pos: '접속사', lemma: 'ἠδέ', parse: 'coord.conj.', gloss_en: 'and', background: '호메로스 서사시에서 명사나 구를 대등하게 잇는 시적 접속사이다.' },
+  { forms: ['ὅθι'], pos: '부사', lemma: 'ὅθι', parse: 'rel.adv.', gloss_en: 'where', background: '장소를 지시하는 호메로스 관계 부사이다.' },
+  { forms: ['ὁπότε', 'ὁπότ᾽', 'ὁππότε', 'ὁππότ᾽'], pos: '접속사', lemma: 'ὁπότε', parse: 'subord.conj.', gloss_en: 'whenever / when', background: '일반적·반복적 시간 조건을 이끄는 종속 접속사이다.' },
+  { forms: ['ὣς'], pos: '부사', lemma: 'ὣς', parse: 'dem.adv.', gloss_en: 'thus / so', background: '앞선 발언이나 장면을 요약·전환하는 호메로스 지시 부사이다.' },
 ];
 
 const FIXED_GREEK_FUNC_MAP = new Map();
@@ -889,12 +894,12 @@ function isGreekFunctionWord(w) {
 }
 
 /**
- * 그리스어 마스터 렉시콘(@사전 / 키 생략) + 고정 기능어 자동 채움:
+ * 그리스어 마스터 렉시콘("@" / "@사전" / 키 생략) + 고정 기능어 자동 채움:
  * - (0) 100% 비모호 고정 기능어(καί, δέ, μέν 등)는 누락된 pos/lemma/parse/gloss_en/background 자동 채움
  * - (1) 우선순위 1: shell.html의 GEM_ETY (45개 검수본)
  * - (2) 우선순위 2: data/lexicon-greek.json (코퍼스·3.8-flash 엄선 7,100+ 표제어 어원 및 1,900+ 동사 6슬롯)
- * - 표제어가 사전에 있고 모델이 "@사전"을 쓰거나 키(et/pp)를 생략하면 검수본으로 자동 채움
- * - 사전에 없는 단어에 모델이 "@사전"을 오용하거나 키를 생략하면 빈 문자열 유지 -> Hard 차단
+ * - 표제어가 사전에 있고 모델이 "@" 또는 "@사전"을 쓰거나 키(et/pp)를 생략하면 검수본으로 자동 채움
+ * - 사전에 없는 단어에 모델이 "@" 또는 "@사전"을 오용하거나 키를 생략하면 빈 문자열 유지 -> Hard 차단
  */
 function expandGreekLexiconWord(w) {
   const fixedFn = lookupFixedGreekFunctionWord(w.g);
@@ -916,8 +921,8 @@ function expandGreekLexiconWord(w) {
   const shellEntry = shellLex.entries[key];
   const extEntry = extLex.byLemma[key];
 
-  const isEtyTag = /^\s*@사전\s*$/.test(String(w.etymology || ''));
-  const isPpTag = /^\s*@사전\s*$/.test(String(w.principalParts || ''));
+  const isEtyTag = /^\s*@(?:사전)?\s*$/.test(String(w.etymology || ''));
+  const isPpTag = /^\s*@(?:사전)?\s*$/.test(String(w.principalParts || ''));
 
   let matched = false;
   if (shellEntry && shellEntry.t) {
@@ -932,7 +937,7 @@ function expandGreekLexiconWord(w) {
     w.etymology = '';
   }
 
-  // 동사 6슬롯 principalParts도 사전에 검수본이 있으면 @사전 또는 키 생략 시 자동 채움
+  // 동사 6슬롯 principalParts도 사전에 검수본이 있으면 "@" / "@사전" 또는 키 생략 시 자동 채움
   if (extEntry && extEntry.principalParts && isVerbDerived(w)) {
     if (isPpTag || !String(w.principalParts || '').trim()) {
       w.principalParts = extEntry.principalParts;
@@ -1336,12 +1341,10 @@ function buildSystemPrompt(work) {
 - pa: 영어 약어 점 구분(끝에 점, 예: "3rd.sg.aor.subj.act.", "sg.acc.f.", "pres.act.part.sg.nom.m.").
 - k/e: 모든 단어 필수(문맥 한국어 뜻 / 간결한 영어 뜻).
 - s(구문): 군더더기 없이 핵심 1~2문장(형식표기 ≥1개 포함, 예: [PRED '...'], [CP ...]). 문학 해석 금지.
-- b(배경): 내용어는 핵심 1~2문장(장면·인물·수사적 효과), 일반 기능어는 짧은 1문장(15~35자, 장면 반복 금지).
-- et(어원): [사전보유]에 없는 미등록 단어만 4문장(①PIE ②동계어≥2 ③변화 ④현대흔적 + 실명서지: LSJ/Chantraine/Beekes/Frisk/BDAG/Muraoka).
-[토큰 초절감 2대 규칙 — @사전 자동 채움]
-1) 일반 단어([고정기능어]에 없는 모든 단어 — 명사·동사·형용사·분사·대명사·부사·관사 ὁ/ἡ/τό·다격전치사 포함): 반드시 g, p, l, pa, k, e, s, b 8개 키를 전부 출력하라(누락 시 오류 차단!). 단, [사전보유] 목록과 문맥 표제어가 일치하면 et 키(및 pp 표시 동사는 pp 키)를 절대 출력하지 마라(자동 채움). 미등록어만 et·pp 작성(미등록어에 "@사전" 금지).
-2) [고정기능어] 목록에 명시된 단어만: {"g":"...","k":"...","s":"..."} 3개 키만 출력한다.
-출력 예시(한 줄): [{"r":"Iliad 1.1","t":"분노를 노래하소서.","w":[{"g":"μῆνιν","p":"명사","l":"μῆνις, μήνιδος, ἡ","pa":"sg.acc.f.","k":"분노를","e":"wrath","s":"[DP μῆνιν] 타동사의 직접목적어이며 문두 강조 위치다.","b":"서사시 전체를 관통하는 아킬레우스의 신적 분노를 첫 단어로 선언한다."},{"g":"καὶ","k":"그리고","s":"[CONJ καὶ] 두 절을 대등하게 연결한다."}]}]`;
+- b(배경): 내용어는 핵심 1~2문장(장면·인물·수사적 효과), 기능어는 짧은 1문장(15~35자, 장면 반복 금지).
+- et(어원): 아래 [사전보유] 목록에 있는 표제어와 문맥이 일치하면 글자 그대로 "@" 한 글자만 출력한다(@사전 자동 치환). 목록에 없는 미등록 단어는 반드시 4문장(①PIE ②동계어≥2 ③변화 ④현대흔적 + 실명서지: LSJ/Chantraine/Beekes/Frisk/BDAG/Muraoka)을 직접 작성한다(미등록어에 "@" 금지).
+- **필수 준수**: 모든 단어(관사·전치사·접속사·소사 포함)에 g, p, l, pa, k, e, s, b, et 9개 키(동사·분사·부정사는 pp 포함 10개 키)를 빠짐없이 출력하라! 키 하나라도 누락되면 오류 차단된다.
+출력 예시(한 줄): [{"r":"Iliad 1.1","t":"분노를 노래하소서.","w":[{"g":"μῆνιν","p":"명사","l":"μῆνις, μήνιδος, ἡ","pa":"sg.acc.f.","k":"분노를","e":"wrath","s":"[DP μῆνιν] 타동사의 직접목적어이며 문두 강조 위치다.","b":"아킬레우스의 신적 분노를 첫 단어로 선언한다.","et":"@"},{"g":"ἄειδε","p":"동사","l":"ἀείδω","pp":"@","pa":"2nd.sg.pres.imp.act.","k":"노래하라","e":"sing","s":"[VP ἄειδε] 무사에게 요청하는 2인칭 단수 명령법 정동사다.","b":"서사시 전통의 무사 소환 동사다.","et":"@"}]}]`;
   }
 
   if (work.langGroup === 'latin') {
@@ -1422,35 +1425,23 @@ function buildUserPrompt(work, book, batchRows) {
   if (work.langGroup === 'greek' && allGreekTokens.length > 0) {
     const extLex = getExternalGreekLexicon();
     const seen = new Set();
-    const fixedFnTokens = [];
     const dictHints = [];
     for (const tok of allGreekTokens) {
       const norm = normalizeGreekSurface(tok);
       if (!norm || seen.has(norm)) continue;
       seen.add(norm);
-      if (lookupFixedGreekFunctionWord(tok)) {
-        fixedFnTokens.push(tok);
-        continue;
-      }
       const lk = extLex.surfaceToLemma[norm];
       const entry = lk ? extLex.byLemma[lk] : null;
       if (!entry) continue;
-      const omitTag = entry.principalParts ? 'et,pp' : 'et';
-      dictHints.push(`${tok}→${entry.lemma}(${omitTag})`);
-    }
-    const hintParts = [];
-    if (fixedFnTokens.length > 0) {
-      hintParts.push(`[고정기능어(g,k,s만 출력)]: ${fixedFnTokens.join(', ')}`);
+      const tag = entry.principalParts ? 'et,pp' : 'et';
+      dictHints.push(`${tok}→${entry.lemma}(${tag}="@")`);
     }
     if (dictHints.length > 0) {
-      hintParts.push(`[사전보유(문맥일치 시 괄호 키 생략)]: ${dictHints.join('; ')}`);
-    }
-    if (hintParts.length > 0) {
-      lexHintBlock = `\n\n${hintParts.join('\n')}`;
+      lexHintBlock = `\n\n[사전보유 — 문맥 표제어 일치 시 괄호 필드에 "@"만 출력, 미등록어는 직접 작성]: ${dictHints.join('; ')}`;
     }
   }
 
-  return `${work.label} ${book}${work.unit} ${batchRows.length}행 분석. 정확히 ${batchRows.length}객체 한 줄(minified) JSON 배열만 출력(구두점 단독 토큰 제외, "r" 100% 일치):
+  return `${work.label} ${book}${work.unit} ${batchRows.length}행 분석. 정확히 ${batchRows.length}객체 한 줄(minified) JSON 배열만 출력(구두점 단독 토큰 제외, "r" 100% 일치, 모든 단어 9개 필수키 완비):
 
 ${linesText}${lexHintBlock}`;
 }
