@@ -58248,28 +58248,76 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
  },
  {
   "ref": "Iliad 24.655",
-  "trans": "",
+  "trans": "그리고 시신을 돌려주는 일이 지체될 수도 있을 것이다.",
   "words": [
    {
-    "g": "καί"
+    "g": "καί",
+    "pos": "접속사",
+    "lemma": "καί",
+    "parse": "conj.",
+    "gloss_kr": "그리고",
+    "gloss_en": "and",
+    "syntax": "[CP καί] 문장을 연결하는 접속사이다.",
+    "background": "앞선 상황에 대한 부연을 도입한다.",
+    "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
-    "g": "κεν"
+    "g": "κεν",
+    "pos": "소사",
+    "lemma": "κε",
+    "parse": "particle",
+    "gloss_kr": "~할 수도 있는",
+    "gloss_en": "might",
+    "syntax": "[PART κεν] 가정법과 결합하여 가능성을 나타낸다.",
+    "background": "미래의 불확실한 상황을 가정한다.",
+    "etymology": "κε(ν)는 접속법·희구법·미래와 함께 가능성·조건을 더하는 후접 소사로, 아티카의 ἄν에 해당하는 호메로스 형태다. 확정된 PIE 재구형이 없고 ἄν과 같은 어원인지도 확정되지 않았다. 아이올리스·키프로스 방언의 κε·κα와 같은 계열로 보는 설이 있다. 다른 인도유럽어에서 분명한 동계어는 제시하기 어렵고, 고전기 이후에는 ἄν에 밀려 현대 그리스어에 남아 있지 않다. 용법은 Denniston(The Greek Particles)과 LSJ에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
-    "g": "ἀνάβλησις"
+    "g": "ἀνάβλησις",
+    "pos": "명사",
+    "lemma": "ἀνάβλησις, ἀναβλήσιος, ἡ",
+    "parse": "sg.nom.f.",
+    "gloss_kr": "지체",
+    "gloss_en": "delay",
+    "syntax": "[NP ἀνάβλησις] 문장의 주어이다.",
+    "background": "시신 인도 과정의 지연 가능성을 언급한다.",
+    "etymology": "①PIE *gʷel- ②산스크리트어 gila- ③접두사 ἀνά와 βολή의 결합 ④현대 그리스어 ἀνάβληση (Chantraine)"
    },
    {
-    "g": "λύσιος"
+    "g": "λύσιος",
+    "pos": "명사",
+    "lemma": "λύσις, λύσιος, ἡ",
+    "parse": "sg.gen.f.",
+    "gloss_kr": "돌려줌의",
+    "gloss_en": "of ransoming",
+    "syntax": "[NP λύσιος] ἀνάβλησις를 수식하는 속격 명사구이다.",
+    "background": "헥토르의 시신을 되찾는 행위를 지칭한다.",
+    "etymology": "①PIE *leu- ②라틴어 solvo, 고대영어 losian ③어근 *leu-의 명사화 ④현대 영어 loose (Beekes)"
    },
    {
-    "g": "νεκροῖο"
+    "g": "νεκροῖο",
+    "pos": "명사",
+    "lemma": "νεκρός, νεκροῦ, ὁ",
+    "parse": "sg.gen.m.",
+    "gloss_kr": "시신의",
+    "gloss_en": "of the corpse",
+    "syntax": "[NP νεκροῖο] λύσιος의 목적격 속격이다.",
+    "background": "죽은 헥토르의 육체를 의미한다.",
+    "etymology": "PIE 어근 *neḱ-('죽음, 시체', cf. 라틴어 nex, neco, 산스크리트어 naś-, 아베스타어 nasu-)에서 유래하였다. Chantraine(DELG)은 PIE 어근 *neḱ-에 형용사/명사 형성 접미사 *-ro-가 결합하여 νεκρός('죽은 자, 시체')가 되었음을 입증한다. Beekes(EDG)도 PIE *neḱ- 어근의 어원적 정당성을 지지하며 동계어 체계를 제시한다. 현대 그리스어에서 νεκρός(nekros - 죽은, 시신)로 일상적으로 활발히 사용되고 있으며, 의학/학술 어휘(necrosis 등)의 어원이 되었다."
    },
    {
-    "g": "γένηται."
+    "g": "γένηται",
+    "pos": "동사",
+    "lemma": "γίγνομαι",
+    "principalParts": "γίγνομαι – γενήσομαι – ἐγενόμην – γέγονα – γεγένημαι – ἐγενήθην",
+    "parse": "3rd.sg.aor.subj.mid.",
+    "gloss_kr": "일어날 것이다",
+    "gloss_en": "might happen",
+    "syntax": "[VP γένηται] 주어와 호응하는 가정법 정동사이다.",
+    "background": "사건의 발생 가능성을 서술한다.",
+    "etymology": "①PIE *ǵenh₁- ②라틴어 gigno, 산스크리트어 jánati ③어근 *ǵenh₁-의 중동태 ④현대 영어 genesis (Frisk)"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "Iliad 24.656",
