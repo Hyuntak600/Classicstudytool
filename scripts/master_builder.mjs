@@ -810,6 +810,17 @@ const FIXED_GREEK_FUNC_SPECS = [
   { forms: ['πρό', 'πρὸ'], pos: '전치사', lemma: 'πρό', parse: 'prep.+gen.', gloss_en: 'before / in front of', background: '속격과 결합해 공간적·시간적 선행이나 보호를 나타내는 전치사이다.' },
   { forms: ['ἄν'], pos: '소사', lemma: 'ἄν', parse: 'modal.part.', gloss_en: '(modal particle)', background: '동사의 서법에 조건적·잠재적 의미를 부여하는 양태 소사이다.' },
   { forms: ['κε', 'κέ', 'κὲ', 'κεν', 'κέν', 'κὲν', 'κ᾽'], pos: '소사', lemma: 'κε', parse: 'enclitic.part.', gloss_en: '(modal particle)', background: '호메로스 서사시에서 조건·잠재 서법을 표시하는 전접 양태 소사이다.' },
+  { forms: ['ὄφρα', 'ὄφρ᾽'], pos: '접속사', lemma: 'ὄφρα', parse: 'subord.conj.', gloss_en: 'so that / until', background: '호메로스 서사시에서 목적절이나 시간절을 이끄는 종속 접속사이다.' },
+  { forms: ['ἵνα', 'ἵν᾽'], pos: '접속사', lemma: 'ἵνα', parse: 'subord.conj.', gloss_en: 'in order that', background: '접속법·희구법과 결합해 목적을 나타내는 종속 접속사이다.' },
+  { forms: ['ὅτε', 'ὅτ᾽'], pos: '접속사', lemma: 'ὅτε', parse: 'subord.conj.', gloss_en: 'when', background: '사건이 일어난 시점을 지정하는 시간 종속 접속사이다.' },
+  { forms: ['ὅτι'], pos: '접속사', lemma: 'ὅτι', parse: 'subord.conj.', gloss_en: 'that / because', background: '명사절이나 이유 종속절을 도입하는 접속사이다.' },
+  { forms: ['τότε', 'τότ᾽'], pos: '부사', lemma: 'τότε', parse: 'temp.adv.', gloss_en: 'then', background: '서사의 전환 시점을 지시하는 시간 부사이다.' },
+  { forms: ['ἔτι', 'ἔτ᾽'], pos: '부사', lemma: 'ἔτι', parse: 'temp.adv.', gloss_en: 'still / yet', background: '동작이나 상태의 지속·추가를 표시하는 부사이다.' },
+  { forms: ['πρίν', 'πρὶν'], pos: '접속사', lemma: 'πρίν', parse: 'subord.conj.', gloss_en: 'before', background: '시간적 선후 관계를 표시하는 부사·접속사이다.' },
+  { forms: ['οὕνεκα', 'οὕνεκ᾽'], pos: '접속사', lemma: 'οὕνεκα', parse: 'subord.conj.', gloss_en: 'because', background: '이유나 원인을 제시하는 종속 접속사이다.' },
+  { forms: ['εἵνεκα', 'ἕνεκα', 'εἵνεκ᾽', 'ἕνεκ᾽'], pos: '전치사', lemma: 'ἕνεκα', parse: 'prep.+gen.', gloss_en: 'for the sake of / because of', background: '속격과 결합해 목적이나 이유를 나타내는 후치 전치사이다.' },
+  { forms: ['αἰ'], pos: '접속사', lemma: 'αἰ', parse: 'cond.conj.', gloss_en: 'if', background: '호메로스 방언에서 조건이나 기원을 이끄는 접속사이다.' },
+  { forms: ['ἤν'], pos: '접속사', lemma: 'ἐάν', parse: 'cond.conj.', gloss_en: 'if', background: '접속법과 결합해 가정 조건절을 이끄는 축약 접속사이다.' },
 ];
 
 const FIXED_GREEK_FUNC_MAP = new Map();
@@ -1324,13 +1335,13 @@ function buildSystemPrompt(work) {
 - pp(동사 파생형 필수, 비동사 생략): 정확히 6슬롯(" – " 구분자 5개, 빈 슬롯 "(미상)" 필수, 예: "φημί – φήσω – ἔφησα – (미상) – (미상) – (미상)").
 - pa: 영어 약어 점 구분(끝에 점, 예: "3rd.sg.aor.subj.act.", "sg.acc.f.", "pres.act.part.sg.nom.m.").
 - k/e: 모든 단어 필수(문맥 한국어 뜻 / 간결한 영어 뜻).
-- s(구문): 내용어는 3문장+, 기능어는 핵심 1~2문장. 문학 해석 금지. LFG/생성문법/OT/HPSG 형식표기 ≥1개 포함(예: [PRED '...'], [CP ...]).
-- b(배경): 내용어는 3문장+, 일반 기능어는 15~40자 짧은 1문장(장면 반복·일반론 금지).
-- et(어원): 미등록 단어만 4문장+, 4요소(①PIE 재구형/선그리스어 ②동계어 ≥2개 ③음운·의미 변화 ④현대어 흔적) + 실명 서지 ≥1회(LSJ, Chantraine(DELG), Beekes(EDG), Frisk(GEW), BDAG, Muraoka).
+- s(구문): 군더더기 없이 핵심 1~2문장(형식표기 ≥1개 포함, 예: [PRED '...'], [CP ...]). 문학 해석 금지.
+- b(배경): 내용어는 핵심 1~2문장(장면·인물·수사적 효과), 일반 기능어는 짧은 1문장(15~35자, 장면 반복 금지).
+- et(어원): [사전보유]에 없는 미등록 단어만 4문장(①PIE ②동계어≥2 ③변화 ④현대흔적 + 실명서지: LSJ/Chantraine/Beekes/Frisk/BDAG/Muraoka).
 [토큰 초절감 2대 규칙 — @사전 자동 채움]
-1) 일반 단어(명사·동사·형용사·분사·부정사·대명사·부사·관사·다격전치사 등 [고정기능어]에 없는 모든 단어): 반드시 g, p, l, pa, k, e, s, b 8개 키를 전부 출력하라(누락 시 오류 차단!). 단, [사전보유] 목록과 문맥 표제어가 일치하면 et 키(및 pp 표시 동사는 pp 키)만 생략한다. 미등록 단어는 et(및 동사류 pp)를 직접 작성하며 미등록어에 "@사전" 사용 금지.
-2) [고정기능어] 목록에 명시된 단어만: p, l, pa, e, b, et가 자동 채워지므로 {"g":"...","k":"...","s":"..."} 3개 키만 출력한다.
-출력 예시(한 줄): [{"r":"Iliad 1.1","t":"분노를 노래하소서.","w":[{"g":"μῆνιν","p":"명사","l":"μῆνις, μήνιδος, ἡ","pa":"sg.acc.f.","k":"분노를","e":"wrath","s":"[DP μῆνιν] 목적어다. 문두 강조 위치다. 타동사 논항이다.","b":"서사시의 핵심 주제어다. 아킬레우스의 신적 분노를 뜻한다. 첫 단어로 주제를 선언한다."},{"g":"καὶ","k":"그리고","s":"[CONJ καὶ] 두 절을 대등하게 연결한다."}]}]`;
+1) 일반 단어([고정기능어]에 없는 모든 단어 — 명사·동사·형용사·분사·대명사·부사·관사 ὁ/ἡ/τό·다격전치사 포함): 반드시 g, p, l, pa, k, e, s, b 8개 키를 전부 출력하라(누락 시 오류 차단!). 단, [사전보유] 목록과 문맥 표제어가 일치하면 et 키(및 pp 표시 동사는 pp 키)를 절대 출력하지 마라(자동 채움). 미등록어만 et·pp 작성(미등록어에 "@사전" 금지).
+2) [고정기능어] 목록에 명시된 단어만: {"g":"...","k":"...","s":"..."} 3개 키만 출력한다.
+출력 예시(한 줄): [{"r":"Iliad 1.1","t":"분노를 노래하소서.","w":[{"g":"μῆνιν","p":"명사","l":"μῆνις, μήνιδος, ἡ","pa":"sg.acc.f.","k":"분노를","e":"wrath","s":"[DP μῆνιν] 타동사의 직접목적어이며 문두 강조 위치다.","b":"서사시 전체를 관통하는 아킬레우스의 신적 분노를 첫 단어로 선언한다."},{"g":"καὶ","k":"그리고","s":"[CONJ καὶ] 두 절을 대등하게 연결한다."}]}]`;
   }
 
   if (work.langGroup === 'latin') {
