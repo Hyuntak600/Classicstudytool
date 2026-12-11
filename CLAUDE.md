@@ -121,3 +121,16 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 - 도메인명, Ko-fi 계정, Amazon Associates 가입 가능 여부
 - OSHB·SBLGNT 사용 시 `about.html`에 넣을 정확한 표기 문구
 - 다국어 확장 시 해설 번역을 누가/어떻게 검수할지
+
+## 9. 데이터 자동화 파이프라인 & Claude Code 슬래시 명령 (2026-12 구축)
+
+- **일리아드 전권 100.0% (15,642/15,642행) 완결**, 오뒷세이아·헤로도토스 진행 중. 상세 다국어 구축 표준 매뉴얼은 `WORKFLOW.md`, 사업 계획서는 `BUSINESS.md` 참고.
+- **무료 마스터 렉시콘**: `data/lexicon-greek.json` (7,195 표제어 · 2,008 동사 6슬롯 · 27,777 비모호 어형 매핑). 2~3권 완료마다 `node scripts/build_greek_lexicon.mjs`로 무료 확장.
+- **방식 1 — 추가 API 과금 A$0 직접 채우기 (Claude Code / Antigravity 자체 할당량 활용)**:
+  - 슬래시 명령: `/fill odyssey` (`.claude/commands/fill.md`), `/status`, `/lexicon`
+  - 헬퍼 스크립트: `scripts/direct_fill.mjs` (`--next`로 미완성 20행 + `[고정기능어]`·`[사전보유]` 힌트 추출 → 초압축 JSON 직접 작성 → `--apply=- --push-on-book`으로 정식 스키마 복원·검증·`node --check`·Atomic Write·권 완료 시 자동 `git push`).
+  - **초압축 규칙**: 고정 기능어 45어군은 `{"g","k","s"}` 3키만 출력, `[사전보유]` 단어는 `"et":"@"`(동사는 `"pp":"@"`) 1글자만 출력해 AI 출력 토큰을 4~5배 절감한다.
+- **방식 2 — Gemini Batch API 50% 반값 대량 자동화 (유료 API 키 사용 시)**:
+  - `scripts/master_builder.mjs` (v4.1: `gemini-3.1-flash-lite` Batch 50%, 실측 약 A$0.00086/행, 5중 과금 방어막, `--wait-429` 자동 대기·재시도) + `scripts/auto_roll.mjs` (청크 분할 자동 순환 + 즉시 `git push`).
+  - 검증 스위트: `node --test scripts/test_master_builder.mjs` (15/15 통과 필수).
+
