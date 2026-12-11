@@ -6,6 +6,7 @@
 data/.cost-ledger.json
 data/.review-notes.json
 data/.build-progress.json
+data/.batch-jobs.json
 data/*.tmp.js
 data/*.tmp.json
 

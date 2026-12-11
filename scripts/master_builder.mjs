@@ -5,7 +5,11 @@
  * - 기준 문서: CLAUDE.md, classics_data_generation_prompt.md (v5), iliad_prompt_v6.md (v6), shell.html
  * - 외부 npm 의존성 없음 (Node.js 22 내장 fetch/fs/vm/child_process 사용)
  * - shell.html은 읽기 전용으로만 파싱하며 절대 수정하지 않음
- * - 기본 모델: gemini-2.5-flash-lite / --quality 옵션 시: gemini-2.5-flash
+ * - 활성 모델 (2026-12 기준):
+ *   · 기본(lite)    : gemini-3.1-flash-lite ($0.25 / $1.50 per 1M, 최저가)
+ *   · 고품질(quality): gemini-3.5-flash-lite ($0.30 / $2.50 per 1M, --quality)
+ *   · 상위(flash)   : gemini-3.8-flash      ($0.75 / $3.75 per 1M, --model=flash, 12/31까지 특가)
+ * - Batch API 50% 반값 모드 지원 (--batch-submit / --batch-status / --batch-collect)
  * - Explicit Context Caching 미사용 (32K 미만 프롬프트)
  * - 2행(절) 단위 × 동시 3개 병렬 호출 × 재시도 0회
  * - 검증 통합: checkRef, sents, BANNED 필터, 그리스어 6슬롯 / 라틴어 4슬롯 principalParts,
@@ -35,6 +39,7 @@ const ENV_PATH = path.join(ROOT_DIR, '.env');
 const COST_LEDGER_PATH = path.join(DATA_DIR, '.cost-ledger.json');
 const REVIEW_NOTES_PATH = path.join(DATA_DIR, '.review-notes.json');
 const BUILD_PROGRESS_PATH = path.join(DATA_DIR, '.build-progress.json');
+const BATCH_JOBS_PATH = path.join(DATA_DIR, '.batch-jobs.json');
 
 const USD_TO_AUD = 1.55;
 const DEFAULT_MAX_RUN_AUD = 2.50;
@@ -44,25 +49,61 @@ const DEFAULT_BATCH_SIZE = 2;
 const DEFAULT_CONCURRENCY = 3;
 const MAX_RETRIES = 0; // 재시도 0회 직진 원칙
 const API_TIMEOUT_MS = 120_000;
+const BATCH_PRICE_MULTIPLIER = 0.5; // Gemini Batch API 공식 50% 할인
+const MAX_INLINE_BATCH_BYTES = 15 * 1024 * 1024; // Google 20MB 한도 대비 15MB 안전 상한
+const EST_IN_TOKENS_PER_ROW = 700;  // countTokens 실측치(670) 기반 보수적 추정
+const EST_OUT_TOKENS_PER_ROW = 2700; // countTokens 실측치(2580) 기반 보수적 추정
 const TZ_AU = 'Australia/Melbourne';
 
-// Google Gemini 공식 모델 ID 및 단가 (USD per 1M tokens)
+// Google Gemini 공식 활성 모델 ID 및 단가 (USD per 1M tokens, 2026-12 기준)
 const MODELS = {
   lite: {
-    id: 'gemini-2.5-flash-lite',
-    inputPer1M: 0.10,
-    cachedInputPer1M: 0.01,
-    outputPer1M: 0.40,
-    thinkingBudget: 0,
+    key: 'lite',
+    id: 'gemini-3.1-flash-lite',
+    inputPer1M: 0.25,
+    cachedInputPer1M: 0.025,
+    outputPer1M: 1.50,
+    thinkingLevel: 'minimal',
+    batchDiscount: 0.5,
   },
   quality: {
-    id: 'gemini-2.5-flash',
+    key: 'quality',
+    id: 'gemini-3.5-flash-lite',
     inputPer1M: 0.30,
     cachedInputPer1M: 0.03,
     outputPer1M: 2.50, // thinking 토큰 포함 과금
-    thinkingBudget: 1024,
+    thinkingLevel: 'minimal',
+    batchDiscount: 0.5,
+  },
+  flash: {
+    key: 'flash',
+    id: 'gemini-3.8-flash',
+    inputPer1M: 0.75, // 2026-12-31까지 프로모션 단가 (2027-01-01부터 $1.50/$7.50)
+    cachedInputPer1M: 0.075,
+    outputPer1M: 3.75, // thinking 토큰 포함 과금
+    thinkingLevel: 'low', // gemini-3.8-flash는 minimal 미지원 (low가 최소)
+    batchDiscount: 0.5,
   },
 };
+
+function resolveModelConfig(opts = {}) {
+  const raw = String(opts.model || '').trim().toLowerCase();
+  if (raw) {
+    if (raw === 'lite' || raw === '3.1' || raw === '3.1-flash-lite' || raw === 'gemini-3.1-flash-lite') {
+      return MODELS.lite;
+    }
+    if (raw === 'quality' || raw === '3.5' || raw === '3.5-flash-lite' || raw === 'gemini-3.5-flash-lite') {
+      return MODELS.quality;
+    }
+    if (raw === 'flash' || raw === '3.8' || raw === '3.8-flash' || raw === 'gemini-3.8-flash') {
+      return MODELS.flash;
+    }
+    throw new Error(
+      `지원하지 않는 모델 지정입니다: '${opts.model}' (허용: lite|3.1-flash-lite, quality|3.5-flash-lite, flash|3.8-flash)`
+    );
+  }
+  return opts.quality ? MODELS.quality : MODELS.lite;
+}
 
 // ============================================================================
 // 2. 시간·환경변수·CLI 인자 유틸
@@ -143,6 +184,11 @@ function parseArgs(argv) {
     detail: false,
     dryRun: false,
     quality: false,
+    model: '',
+    batchSubmit: false,
+    batchStatus: false,
+    batchCollect: false,
+    job: '',
     help: false,
     works: null,
     books: null,
@@ -160,7 +206,14 @@ function parseArgs(argv) {
     else if (arg === '--detail' || arg === '-d') opts.detail = true;
     else if (arg === '--dry-run') opts.dryRun = true;
     else if (arg === '--quality' || arg === '-q') opts.quality = true;
+    else if (arg === '--batch-submit') opts.batchSubmit = true;
+    else if (arg === '--batch-status') opts.batchStatus = true;
+    else if (arg === '--batch-collect') opts.batchCollect = true;
     else if (arg === '--help' || arg === '-h') opts.help = true;
+    else if (arg.startsWith('--model=')) opts.model = arg.slice(8).trim();
+    else if (arg === '--model' || arg === '-m') opts.model = nextVal().trim();
+    else if (arg.startsWith('--job=')) opts.job = arg.slice(6).trim();
+    else if (arg === '--job') opts.job = nextVal().trim();
     else if (arg.startsWith('--work=')) opts.works = arg.slice(7).split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
     else if (arg === '--work' || arg === '-w') opts.works = nextVal().split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
     else if (arg.startsWith('--book=')) opts.books = parseBookFilter(arg.slice(7));
@@ -194,19 +247,28 @@ function printHelp() {
   --work=<key[,key2]>       특정 작품만 조회/처리 (예: --work=iliad,herodotus,genesis)
   --book=<N|A-B|A,B>        특정 권·장만 처리 (예: --book=4 또는 --book=1-3)
   --limit=<N>               이번 실행에서 처리할 최대 행 수 제한
-  --quality, -q             고품질 모델 사용 (gemini-2.5-flash; 기본: gemini-2.5-flash-lite)
+  --quality, -q             고품질 모델 사용 (${MODELS.quality.id}; 기본: ${MODELS.lite.id})
+  --model=<별칭|ID>, -m     모델 직접 지정: lite(${MODELS.lite.id}) | quality(${MODELS.quality.id}) | flash(${MODELS.flash.id})
   --max-aud=<금액>          1회 실행 요금 상한 AUD (기본: A$${DEFAULT_MAX_RUN_AUD.toFixed(2)})
   --monthly-cap-aud=<금액>  월 누적 요금 상한 AUD (기본: A$${DEFAULT_MONTHLY_CAP_AUD.toFixed(2)})
   --batch-size=<N>          API 1회 호출당 행 수 (기본: ${DEFAULT_BATCH_SIZE})
-  --concurrency=<N>         동시 병렬 호출 수 (기본: ${DEFAULT_CONCURRENCY})
-  --dry-run                 API 호출 없이 처리 예정 배치만 확인
+  --concurrency=<N>         실시간 모드 동시 병렬 호출 수 (기본: ${DEFAULT_CONCURRENCY})
+  --dry-run                 API 호출 없이 처리 예정 배치 및 예상 비용만 확인
   --help, -h                도움말 출력
+
+Batch API 50% 반값 비동기 모드:
+  --batch-submit            미완성 행을 Gemini Batch API(50% 할인) 작업으로 제출 (data/.batch-jobs.json 기록)
+  --batch-status            제출된 Batch API 작업 상태 조회 (무료)
+  --batch-collect           완료된 Batch API 결과 수집 · 검증 · Atomic Write 저장 · 50% 단가 장부 기록
+  --job=<batches/...>       특정 Batch 작업 ID만 지정 (미지정 시 미수집 작업 전체 대상)
 
 예시:
   node scripts/master_builder.mjs --status
-  node scripts/master_builder.mjs --status --work=iliad --detail
-  node scripts/master_builder.mjs --work=iliad --book=4 --max-aud=1.00
-  node scripts/master_builder.mjs --work=herodotus --book=1 --quality --limit=12
+  node scripts/master_builder.mjs --work=iliad --book=2,4,6 --max-aud=1.00
+  node scripts/master_builder.mjs --work=iliad --book=3 --model=quality --limit=10
+  node scripts/master_builder.mjs --work=iliad --book=3 --batch-submit --max-aud=2.50
+  node scripts/master_builder.mjs --batch-status
+  node scripts/master_builder.mjs --batch-collect
 `);
 }
 
@@ -787,7 +849,10 @@ function validateRow(rawRow, sourceRow, work) {
     return { ok: false, hardErrors, softWarnings, cleanedRow: null };
   }
 
-  const srcWordCount = Array.isArray(sourceRow.words) ? sourceRow.words.length : 0;
+  const isPunctOnly = s => /^[\p{P}\p{S}\s]+$/u.test(String(s || '').trim());
+  const srcWordCount = Array.isArray(sourceRow.words)
+    ? sourceRow.words.filter(w => w && w.g && !isPunctOnly(w.g)).length
+    : 0;
   if (work.langGroup !== 'chinese' && srcWordCount >= 4) {
     const minExpected = Math.max(2, Math.floor(srcWordCount * 0.6));
     if (rawRow.words.length < minExpected) {
@@ -989,10 +1054,11 @@ function buildSystemPrompt(work) {
 - pos: 명사, 명사(고유), 명사(부칭), 동사, 분사, 부정사, 형용사, 부사, 대명사, 관사, 전치사, 접속사, 소사, 수사, 감탄사 중 선택.
 - lemma: 명사 "μῆνις, μήνιδος, ἡ" / 형용사 "αἰνός, αἰνή, αἰνόν" / 동사 현재 1인칭 단수 "ἀείδω" (방언형은 괄호 병기).
 - principalParts: 정동사·분사·부정사·명령법·접속법·희구법 등 **동사에서 파생된 모든 형태에 필수**.
-  반드시 정확히 6슬롯을 " – "로 구분한 한 줄 문자열: 현재 – 미래 – 부정과거능동 – 완료능동 – 완료중/수동 – 부정과거수동.
-  미확인 슬롯은 생략하지 말고 "(미상)"으로 채워 6슬롯을 유지한다. 비동사에는 필드를 생략한다.
+  반드시 정확히 6슬롯(구분자 " – " 5개) 한 줄 문자열: 현재 – 미래 – 부정과거능동 – 완료능동 – 완료중/수동 – 부정과거수동.
+  **중요**: 미확인·비존재 슬롯을 건너뛰거나 "–"·"-"로 비워두면 오류로 차단된다. 반드시 모든 빈 슬롯에 "(미상)"을 채워 정확히 6슬롯을 유지하라.
+  올바른 예시: "φημί – φήσω – ἔφησα – (미상) – (미상) – (미상)", "λύω – λύσω – ἔλυσα – λέλυκα – λέλυμαι – ἐλύθην". 비동사에는 필드를 생략한다.
 - parse: 영어 약어 점 구분(끝에 점). 정동사 "3rd.sg.aor.subj.act.", 명사/형용사/대명사/관사 "sg.acc.f.", 분사 "pres.act.part.sg.nom.m.", 부정사 "aor.act.inf.", 불변화사 "coord.conj."/"prep.+gen." 등. 방언 이례형은 영어 괄호주 병기.
-- syntax: 3문장 이상(기능어 관사·전치사·접속사·소사 및 καί/δέ/μέν/γάρ/οὐ/ἀλλά/ἄρα/δή는 2문장 이상). 문학 해석 금지. LFG/생성문법/OT/HPSG/화용론 중 1개 이상 실제 적용 + 반드시 형식 표기 1개 이상 포함(예: [PRED 'ἀείδω<SUBJ,OBJ>', ...], [CP ... [VP ...]]).
+- syntax: **반드시 마침표(.)로 끝나는 독립된 3문장 이상**(기능어 관사·전치사·접속사·소사 및 καί/δέ/μέν/γάρ/οὐ/ἀλλά/ἄρα/δή는 2문장 이상). 문학 해석 금지. LFG/생성문법/OT/HPSG/화용론 중 1개 이상 실제 적용 + 반드시 형식 표기 1개 이상 포함(예: [PRED 'ἀείδω<SUBJ,OBJ>', ...], [CP ... [VP ...]]).
 - background: 3문장 이상(위 기능어는 2문장 이상). 장면·인물·서사·수사적 효과 중심.
 - etymology: 4문장 이상, 4요소 순서(①PIE 재구형 *h₁/*h₂/*h₃·애블라우트 등급 또는 선그리스어 기층 ②서로 다른 언어 동계어 ≥2개 ③구체적 음운·의미 변화 예시 ④현대어 흔적 또는 "직접 남은 형태 미확인").
   반드시 실명 인용 ≥1회: LSJ, Chantraine(DELG), Beekes(EDG), Frisk(GEW), BDAG, Muraoka 중 선택. 같은 응답 내 재등장 표제어는 "(○○ 항목 참조)" 가능.`;
@@ -1006,10 +1072,10 @@ function buildSystemPrompt(work) {
 단어 객체 필드 순서: g, pos, lemma, principalParts(동사 파생형만), parse, gloss_kr, gloss_en, syntax, background, etymology
 - lemma: 명사 주격·속격·성 / 형용사 "novus, -a, -um" / 동사 현재 1인칭 단수.
 - principalParts: 정동사·분사·부정사·동명사·동형용사 등 **동사에서 파생된 모든 형태에 필수**.
-  반드시 정확히 4슬롯을 " – "로 구분한 한 줄 문자열: 현재1인칭 – 부정사 – 완료1인칭 – 목적분사/과거분사.
-  미확인 슬롯은 "(미상)"으로 채워 4슬롯 유지. 비동사에는 필드 생략.
+  반드시 정확히 4슬롯(구분자 " – " 3개) 한 줄 문자열: 현재1인칭 – 부정사 – 완료1인칭 – 목적분사/과거분사.
+  **중요**: 미확인 슬롯을 "–"·"-"로 비우거나 생략하지 말고 반드시 "(미상)"으로 채워 정확히 4슬롯 유지(예: "sum – esse – fui – (미상)"). 비동사에는 필드 생략.
 - parse: 영어 약어 점 구분(예: "3rd.sg.perf.ind.act.", "sg.abl.f.", "pres.act.part.sg.nom.m.").
-- syntax: 3문장 이상, 문학 해석 금지, LFG/생성문법/OT/HPSG 중 ≥1 적용 + 형식 표기(AVM/괄호트리/OT/HPSG) ≥1 포함.
+- syntax: **반드시 마침표(.)로 끝나는 독립된 3문장 이상**, 문학 해석 금지, LFG/생성문법/OT/HPSG 중 ≥1 적용 + 형식 표기(AVM/괄호트리/OT/HPSG) ≥1 포함.
 - background: 3문장 이상. 장면·역사·수사·서사 맥락 중심.
 - etymology: 4문장 이상, 4요소(①PIE 재구형 후두음/애블라우트 ②동계어 ≥2개 언어 ③구체 음운·의미 변화 ④현대 로망스어·영어 흔적).
   실명 인용 ≥1회: OLD, de Vaan(EDL), Ernout-Meillet(DELL) 중 선택.`;
@@ -1070,14 +1136,18 @@ function buildSystemPrompt(work) {
 }
 
 function buildUserPrompt(work, book, batchRows) {
+  const isPunctOnly = s => /^[\p{P}\p{S}\s]+$/u.test(String(s || '').trim());
   const linesText = batchRows.map(r => {
-    const tokens = Array.isArray(r.words) ? r.words.map(w => w.g).filter(Boolean) : [];
-    const joined = work.langGroup === 'chinese' ? tokens.join('') : tokens.join(' ');
-    return `- ref: "${r.ref}"\n  원문: ${joined}\n  토큰 목록(${tokens.length}): ${JSON.stringify(tokens)}`;
+    const rawTokens = Array.isArray(r.words) ? r.words.map(w => w.g).filter(Boolean) : [];
+    const tokens = work.langGroup === 'chinese'
+      ? rawTokens
+      : rawTokens.filter(t => !isPunctOnly(t));
+    const joined = work.langGroup === 'chinese' ? rawTokens.join('') : rawTokens.join(' ');
+    return `- ref: "${r.ref}"\n  원문: ${joined}\n  분석 대상 토큰 목록(${tokens.length}): ${JSON.stringify(tokens)}`;
   }).join('\n');
 
   return `다음 ${work.label} ${book}${work.unit}의 ${batchRows.length}개 행을 규격에 맞춰 분석하고, 정확히 ${batchRows.length}개 객체가 담긴 JSON 배열만 출력하라.
-각 행의 "ref" 값은 입력된 문자열과 100% 일치해야 한다.
+각 행의 "ref" 값은 입력된 문자열과 100% 일치해야 하며, 구두점만으로 된 단독 기호는 분석 대상에서 제외한다.
 
 ${linesText}`;
 }
@@ -1118,7 +1188,7 @@ function getMonthBucket(ledger, monthKey) {
   return ledger.months[monthKey];
 }
 
-function calcCallCost(modelCfg, usageMetadata) {
+function calcCallCost(modelCfg, usageMetadata, { batch = false } = {}) {
   const promptTokens = usageMetadata?.promptTokenCount || 0;
   const cachedInputTokens = usageMetadata?.cachedContentTokenCount || 0;
   const uncachedInputTokens = Math.max(0, promptTokens - cachedInputTokens);
@@ -1126,10 +1196,12 @@ function calcCallCost(modelCfg, usageMetadata) {
   const thoughtTokens = usageMetadata?.thoughtsTokenCount || 0;
   const outputTokens = candidatesTokens + thoughtTokens;
 
+  // Batch API는 입력·출력 50% 할인 적용 (캐시 적중 토큰은 공식 정책상 일반 캐시 단가 유지)
+  const mult = batch ? (modelCfg.batchDiscount ?? BATCH_PRICE_MULTIPLIER) : 1.0;
   const costUsd =
-    (uncachedInputTokens * modelCfg.inputPer1M +
+    (uncachedInputTokens * modelCfg.inputPer1M * mult +
       cachedInputTokens * modelCfg.cachedInputPer1M +
-      outputTokens * modelCfg.outputPer1M) / 1_000_000;
+      outputTokens * modelCfg.outputPer1M * mult) / 1_000_000;
   const costAud = costUsd * USD_TO_AUD;
 
   return {
@@ -1139,7 +1211,18 @@ function calcCallCost(modelCfg, usageMetadata) {
     thoughtTokens,
     costUsd,
     costAud,
+    batch,
   };
+}
+
+function estimateBatchCostAud(modelCfg, rowCount, { batch = true } = {}) {
+  const usage = {
+    promptTokenCount: rowCount * EST_IN_TOKENS_PER_ROW,
+    cachedContentTokenCount: 0,
+    candidatesTokenCount: rowCount * EST_OUT_TOKENS_PER_ROW,
+    thoughtsTokenCount: 0,
+  };
+  return calcCallCost(modelCfg, usage, { batch }).costAud;
 }
 
 function recordUsageInLedger(ledger, monthKey, modelId, costInfo) {
@@ -1153,13 +1236,14 @@ function recordUsageInLedger(ledger, monthKey, modelId, costInfo) {
     target.costUsd = Number((target.costUsd + costInfo.costUsd).toFixed(8));
     target.costAud = Number((target.costAud + costInfo.costAud).toFixed(8));
   }
-  if (!m.byModel[modelId]) {
-    m.byModel[modelId] = { calls: 0, inputTokens: 0, outputTokens: 0, costAud: 0 };
+  const bucketKey = costInfo.batch ? `${modelId}:batch` : modelId;
+  if (!m.byModel[bucketKey]) {
+    m.byModel[bucketKey] = { calls: 0, inputTokens: 0, outputTokens: 0, costAud: 0 };
   }
-  m.byModel[modelId].calls += 1;
-  m.byModel[modelId].inputTokens += costInfo.inputTokens;
-  m.byModel[modelId].outputTokens += costInfo.outputTokens;
-  m.byModel[modelId].costAud = Number((m.byModel[modelId].costAud + costInfo.costAud).toFixed(8));
+  m.byModel[bucketKey].calls += 1;
+  m.byModel[bucketKey].inputTokens += costInfo.inputTokens;
+  m.byModel[bucketKey].outputTokens += costInfo.outputTokens;
+  m.byModel[bucketKey].costAud = Number((m.byModel[bucketKey].costAud + costInfo.costAud).toFixed(8));
 }
 
 function appendReviewNotes(notesBuffer) {
@@ -1195,7 +1279,7 @@ function updateBuildProgress(chapterState, work, book, lastRef, sessionSavedCoun
 }
 
 // ============================================================================
-// 8. Gemini REST API 호출 (재시도 0회, Explicit Caching 미사용)
+// 8. Gemini REST API 호출 (실시간 Standard + 50% 반값 Batch API)
 // ============================================================================
 function extractJsonFromText(text) {
   const trimmed = String(text || '').trim();
@@ -1205,9 +1289,18 @@ function extractJsonFromText(text) {
   return JSON.parse(candidate);
 }
 
-async function callGeminiOnce({ apiKey, modelCfg, systemPrompt, userPrompt }) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelCfg.id)}:generateContent`;
-  const body = {
+function buildGenerateContentBody({ modelCfg, systemPrompt, userPrompt }) {
+  const generationConfig = {
+    temperature: 0.2,
+    maxOutputTokens: 32768,
+    responseMimeType: 'application/json',
+  };
+  if (modelCfg.thinkingLevel) {
+    generationConfig.thinkingConfig = { thinkingLevel: modelCfg.thinkingLevel };
+  } else if (typeof modelCfg.thinkingBudget === 'number') {
+    generationConfig.thinkingConfig = { thinkingBudget: modelCfg.thinkingBudget };
+  }
+  return {
     systemInstruction: {
       parts: [{ text: systemPrompt }],
     },
@@ -1217,15 +1310,24 @@ async function callGeminiOnce({ apiKey, modelCfg, systemPrompt, userPrompt }) {
         parts: [{ text: userPrompt }],
       },
     ],
-    generationConfig: {
-      temperature: 0.2,
-      maxOutputTokens: 32768,
-      responseMimeType: 'application/json',
-      thinkingConfig: {
-        thinkingBudget: modelCfg.thinkingBudget,
-      },
-    },
+    generationConfig,
   };
+}
+
+function parseGenerateContentData(modelCfg, data, { batch = false } = {}) {
+  const usage = calcCallCost(modelCfg, data?.usageMetadata, { batch });
+  const cand = data?.candidates?.[0];
+  const finishReason = cand?.finishReason || 'UNKNOWN';
+  const textOut = (cand?.content?.parts || [])
+    .filter(p => !p.thought && typeof p.text === 'string')
+    .map(p => p.text)
+    .join('');
+  return { finishReason, textOut, usage };
+}
+
+async function callGeminiOnce({ apiKey, modelCfg, systemPrompt, userPrompt }) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelCfg.id)}:generateContent`;
+  const body = buildGenerateContentBody({ modelCfg, systemPrompt, userPrompt });
 
   // 재시도 0회: 실패 시 즉시 반환하여 호출자가 연속 에러 카운트 처리
   const res = await fetch(url, {
@@ -1257,15 +1359,100 @@ async function callGeminiOnce({ apiKey, modelCfg, systemPrompt, userPrompt }) {
     throw new Error(`API 응답 JSON 파싱 실패: ${e.message}`);
   }
 
-  const usage = calcCallCost(modelCfg, data.usageMetadata);
-  const cand = data.candidates?.[0];
-  const finishReason = cand?.finishReason || 'UNKNOWN';
-  const textOut = (cand?.content?.parts || [])
-    .filter(p => !p.thought && typeof p.text === 'string')
-    .map(p => p.text)
-    .join('');
+  return parseGenerateContentData(modelCfg, data, { batch: false });
+}
 
-  return { finishReason, textOut, usage };
+function loadBatchJobs() {
+  const store = readJsonSafe(BATCH_JOBS_PATH, { updatedAt: '', jobs: [] });
+  if (!Array.isArray(store.jobs)) store.jobs = [];
+  return store;
+}
+
+function saveBatchJobs(store) {
+  store.updatedAt = getAuTimestamp();
+  atomicWriteJson(BATCH_JOBS_PATH, store);
+}
+
+/**
+ * Gemini Batch API 완료 객체에서 inlinedResponses 배열을 추출한다.
+ * (API 버전에 따라 response.inlinedResponses 또는 metadata.output.inlinedResponses 경로 모두 지원)
+ */
+function extractBatchResponses(opData) {
+  const state = opData?.metadata?.state || opData?.state || (opData?.done ? 'BATCH_STATE_SUCCEEDED' : 'BATCH_STATE_PENDING');
+  const stats = opData?.metadata?.batchStats || opData?.batchStats || null;
+  const list =
+    opData?.response?.inlinedResponses?.inlinedResponses ||
+    opData?.metadata?.output?.inlinedResponses?.inlinedResponses ||
+    opData?.output?.inlinedResponses?.inlinedResponses ||
+    null;
+  return {
+    done: Boolean(opData?.done) || ['BATCH_STATE_SUCCEEDED', 'BATCH_STATE_FAILED', 'BATCH_STATE_CANCELLED', 'BATCH_STATE_EXPIRED'].includes(state),
+    state,
+    stats,
+    error: opData?.error || null,
+    responses: Array.isArray(list) ? list : null,
+  };
+}
+
+async function submitGeminiBatch({ apiKey, modelCfg, displayName, inlinedRequests }) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelCfg.id)}:batchGenerateContent`;
+  const payload = {
+    batch: {
+      display_name: displayName,
+      input_config: {
+        requests: {
+          requests: inlinedRequests,
+        },
+      },
+    },
+  };
+  const bodyStr = JSON.stringify(payload);
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'x-goog-api-key': apiKey,
+    },
+    body: bodyStr,
+    signal: AbortSignal.timeout(API_TIMEOUT_MS),
+  });
+
+  const rawText = await res.text();
+  if (!res.ok) {
+    let errMsg = `HTTP ${res.status}`;
+    try {
+      const parsedErr = JSON.parse(rawText);
+      if (parsedErr?.error?.message) errMsg += `: ${parsedErr.error.message}`;
+    } catch {
+      errMsg += `: ${rawText.slice(0, 200)}`;
+    }
+    throw new Error(`Batch 제출 실패 (${errMsg})`);
+  }
+  return JSON.parse(rawText);
+}
+
+async function fetchGeminiBatchStatus({ apiKey, jobName }) {
+  const cleanName = String(jobName || '').replace(/^\/+/, '');
+  const url = `https://generativelanguage.googleapis.com/v1beta/${cleanName}`;
+  const res = await fetch(url, {
+    method: 'GET',
+    headers: {
+      'x-goog-api-key': apiKey,
+    },
+    signal: AbortSignal.timeout(API_TIMEOUT_MS),
+  });
+  const rawText = await res.text();
+  if (!res.ok) {
+    let errMsg = `HTTP ${res.status}`;
+    try {
+      const parsedErr = JSON.parse(rawText);
+      if (parsedErr?.error?.message) errMsg += `: ${parsedErr.error.message}`;
+    } catch {
+      errMsg += `: ${rawText.slice(0, 200)}`;
+    }
+    throw new Error(`Batch 조회 실패 (${errMsg})`);
+  }
+  return JSON.parse(rawText);
 }
 
 // ============================================================================
@@ -1355,28 +1542,34 @@ function runStatus(meta, opts) {
   const monthStats = getMonthBucket(ledger, monthKey);
   const reviewNotes = readJsonSafe(REVIEW_NOTES_PATH, null);
   const progress = readJsonSafe(BUILD_PROGRESS_PATH, null);
+  const batchStore = loadBatchJobs();
+  const pendingBatches = batchStore.jobs.filter(j => !j.collected);
 
   const apiKey = process.env.GEMINI_API_KEY || '';
   const keyStatus = isPlaceholderApiKey(apiKey)
     ? '미설정 (.env 파일에 실제 API 키 입력 필요)'
     : `설정됨 (길이 ${apiKey.length}자, 앞4자=${apiKey.slice(0, 4)}****)`;
 
-  const activeModel = opts.quality ? MODELS.quality : MODELS.lite;
+  const activeModel = resolveModelConfig(opts);
 
   console.log('========================================================================================');
   console.log(' 서재(Seojae) 전 작품 데이터 자동화 현황 (--status · 유료 API 호출 0회)');
   console.log('========================================================================================');
   console.log(` 기준 시각 : ${getAuTimestamp()}`);
   console.log(` API 키    : ${keyStatus}`);
-  console.log(` 기본 모델 : ${MODELS.lite.id} (입력 $${MODELS.lite.inputPer1M}/1M, 출력 $${MODELS.lite.outputPer1M}/1M)`);
+  console.log(` 기본 모델 : ${MODELS.lite.id} (입력 $${MODELS.lite.inputPer1M}/1M, 출력 $${MODELS.lite.outputPer1M}/1M · Batch 50% 할인)`);
   console.log(` 고품질    : ${MODELS.quality.id} (--quality, 입력 $${MODELS.quality.inputPer1M}/1M, 출력 $${MODELS.quality.outputPer1M}/1M)`);
-  console.log(` 실행 설정 : 배치 ${opts.batchSize}행 × 병렬 ${opts.concurrency} × 재시도 ${MAX_RETRIES}회 (Explicit Caching OFF)`);
+  console.log(` 상위 모델 : ${MODELS.flash.id} (--model=flash, 입력 $${MODELS.flash.inputPer1M}/1M, 출력 $${MODELS.flash.outputPer1M}/1M, 12/31 특가)`);
+  console.log(` 실행 설정 : 배치 ${opts.batchSize}행 × 병렬 ${opts.concurrency} × 재시도 ${MAX_RETRIES}회 | Batch API 50% 지원`);
   console.log(` 요금 한도 : 1회 A$${opts.maxAud.toFixed(2)} | 월 누적(${monthKey}) A$${monthStats.costAud.toFixed(4)} / A$${opts.monthlyCapAud.toFixed(2)} (1 USD = ${USD_TO_AUD} AUD)`);
   if (progress?.lastRef) {
     console.log(` 최근 재개 : ${progress.lastWork} ${progress.lastBook}권 (${progress.lastRef}) @ ${progress.updatedAt}`);
   }
   if (reviewNotes) {
     console.log(` 검수 노트 : ${fmtNum(reviewNotes.items?.length || 0)}행 / Soft 경고 ${fmtNum(reviewNotes.totalWarnings || 0)}건 (data/.review-notes.json)`);
+  }
+  if (pendingBatches.length > 0) {
+    console.log(` Batch 작업: 미수집 ${pendingBatches.length}건 (조회: --batch-status / 수집: --batch-collect)`);
   }
   console.log('----------------------------------------------------------------------------------------');
 
@@ -1511,7 +1704,7 @@ async function runBuild(meta, opts) {
     process.exit(1);
   }
 
-  const modelCfg = opts.quality ? MODELS.quality : MODELS.lite;
+  const modelCfg = resolveModelConfig(opts);
   const monthKey = getAuMonthKey();
   const ledger = loadCostLedger(opts.monthlyCapAud);
   const monthBucket = getMonthBucket(ledger, monthKey);
@@ -1799,6 +1992,389 @@ async function runBuild(meta, opts) {
 }
 
 // ============================================================================
+// 10.5. Gemini Batch API 50% 반값 비동기 파이프라인
+//       (--batch-submit / --batch-status / --batch-collect)
+// ============================================================================
+async function runBatchSubmit(meta, opts) {
+  const apiKey = process.env.GEMINI_API_KEY || '';
+  if (!opts.dryRun && isPlaceholderApiKey(apiKey)) {
+    console.error('[차단] GEMINI_API_KEY가 설정되지 않았습니다.');
+    process.exit(1);
+  }
+
+  const modelCfg = resolveModelConfig(opts);
+  const monthKey = getAuMonthKey();
+  const ledger = loadCostLedger(opts.monthlyCapAud);
+  const monthBucket = getMonthBucket(ledger, monthKey);
+  const remainingMonthlyAud = Math.max(0, opts.monthlyCapAud - monthBucket.costAud);
+
+  if (!opts.dryRun && remainingMonthlyAud <= 0) {
+    console.error(`[브레이크 작동] 월 누적 한도 도달: ${monthKey} 누적 A$${monthBucket.costAud.toFixed(4)} >= A$${opts.monthlyCapAud.toFixed(2)}`);
+    process.exit(0);
+  }
+
+  const budgetCapAud = opts.dryRun ? opts.maxAud : Math.min(opts.maxAud, remainingMonthlyAud);
+  const targetWorks = opts.works
+    ? meta.works.filter(w => opts.works.includes(w.key))
+    : meta.works;
+
+  if (targetWorks.length === 0) {
+    console.error(`[오류] 대상 작품을 찾을 수 없습니다: ${opts.works?.join(', ')}`);
+    process.exit(1);
+  }
+
+  const inlinedRequests = [];
+  const manifestItems = [];
+  let totalRows = 0;
+  let approxBytes = 256;
+  let stopReason = '대상 전량 포함';
+
+  outerBatch:
+  for (const work of targetWorks) {
+    const systemPrompt = buildSystemPrompt(work);
+
+    for (let book = 1; book <= work.bookCount; book++) {
+      if (opts.books && !opts.books.has(book)) continue;
+
+      const chapterState = loadChapterState(meta, work, book);
+      if (chapterState.rows.length === 0) continue;
+
+      const pendingRows = chapterState.rows.filter(r => !isRowCoded(r));
+      if (pendingRows.length === 0) continue;
+
+      for (let i = 0; i < pendingRows.length; i += opts.batchSize) {
+        if (totalRows >= opts.limit) {
+          stopReason = `행 수 제한 도달(--limit=${opts.limit})`;
+          break outerBatch;
+        }
+        const remainLimit = Number.isFinite(opts.limit) ? Math.max(0, opts.limit - totalRows) : opts.batchSize;
+        const slice = pendingRows.slice(i, i + Math.min(opts.batchSize, remainLimit));
+        if (slice.length === 0) break outerBatch;
+
+        const nextRows = totalRows + slice.length;
+        const nextEstAud = estimateBatchCostAud(modelCfg, nextRows, { batch: true });
+        if (totalRows > 0 && nextEstAud > budgetCapAud) {
+          stopReason = `예산 상한 도달(추정 A$${nextEstAud.toFixed(4)} > 한도 A$${budgetCapAud.toFixed(2)})`;
+          break outerBatch;
+        }
+
+        const key = `${work.key}:${book}:${inlinedRequests.length}`;
+        const userPrompt = buildUserPrompt(work, book, slice);
+        const reqObj = {
+          request: buildGenerateContentBody({ modelCfg, systemPrompt, userPrompt }),
+          metadata: { key },
+        };
+        const reqBytes = Buffer.byteLength(JSON.stringify(reqObj), 'utf8') + 2;
+        if (inlinedRequests.length > 0 && approxBytes + reqBytes > MAX_INLINE_BATCH_BYTES) {
+          stopReason = `인라인 Batch 크기 상한 도달(${(approxBytes / 1024 / 1024).toFixed(2)}MB)`;
+          break outerBatch;
+        }
+
+        inlinedRequests.push(reqObj);
+        manifestItems.push({
+          key,
+          workKey: work.key,
+          book,
+          fileId: chapterState.fileId,
+          refs: slice.map(r => r.ref),
+        });
+        totalRows = nextRows;
+        approxBytes += reqBytes;
+      }
+    }
+  }
+
+  const estBatchAud = estimateBatchCostAud(modelCfg, totalRows, { batch: true });
+  const estStdAud = estimateBatchCostAud(modelCfg, totalRows, { batch: false });
+
+  console.log('==============================================================================');
+  console.log(` 서재(Seojae) Batch API 50% 반값 제출 ${opts.dryRun ? '[DRY-RUN]' : ''}`);
+  console.log(` 모델     : ${modelCfg.id} (Batch 단가: 입력 $${(modelCfg.inputPer1M * 0.5).toFixed(3)}/1M, 출력 $${(modelCfg.outputPer1M * 0.5).toFixed(3)}/1M)`);
+  console.log(` 대상     : ${inlinedRequests.length}개 요청 / ${totalRows}행 (${(approxBytes / 1024).toFixed(1)} KB)`);
+  console.log(` 추정비용 : Batch 약 A$${estBatchAud.toFixed(4)} (일반 A$${estStdAud.toFixed(4)} 대비 50% 절감) | 한도 A$${budgetCapAud.toFixed(2)}`);
+  console.log(` 구성사유 : ${stopReason}`);
+  console.log('==============================================================================');
+
+  if (inlinedRequests.length === 0) {
+    console.log('[알림] 제출할 미완성(plain) 행이 없습니다.');
+    return;
+  }
+
+  if (opts.dryRun) {
+    const preview = manifestItems.slice(0, 8);
+    for (const it of preview) {
+      console.log(`  [DRY-RUN] ${it.key} -> ${it.refs.join(', ')}`);
+    }
+    if (manifestItems.length > preview.length) {
+      console.log(`  ... 외 ${manifestItems.length - preview.length}개 요청 생략`);
+    }
+    return;
+  }
+
+  const workTag = (opts.works || ['all']).join('-').slice(0, 24);
+  const displayName = `seojae-${workTag}-${totalRows}rows-${Date.now()}`;
+  const created = await submitGeminiBatch({
+    apiKey,
+    modelCfg,
+    displayName,
+    inlinedRequests,
+  });
+
+  const jobName = created.name || created.metadata?.name;
+  if (!jobName) {
+    throw new Error(`Batch 작업 이름을 응답에서 찾지 못했습니다: ${JSON.stringify(created).slice(0, 300)}`);
+  }
+
+  const store = loadBatchJobs();
+  store.jobs.push({
+    name: jobName,
+    displayName,
+    modelKey: modelCfg.key,
+    modelId: modelCfg.id,
+    createdAt: getAuTimestamp(),
+    state: created.metadata?.state || created.state || 'BATCH_STATE_PENDING',
+    requestCount: inlinedRequests.length,
+    rowCount: totalRows,
+    estimatedCostAud: Number(estBatchAud.toFixed(6)),
+    collected: false,
+    collectedAt: null,
+    items: manifestItems,
+  });
+  saveBatchJobs(store);
+
+  console.log(`\n[제출 완료] 작업 ID: ${jobName}`);
+  console.log(`  상태 확인 : node scripts/master_builder.mjs --batch-status`);
+  console.log(`  결과 수집 : node scripts/master_builder.mjs --batch-collect`);
+}
+
+async function runBatchStatus(opts) {
+  const apiKey = process.env.GEMINI_API_KEY || '';
+  if (isPlaceholderApiKey(apiKey)) {
+    console.error('[차단] GEMINI_API_KEY가 설정되지 않았습니다.');
+    process.exit(1);
+  }
+
+  const store = loadBatchJobs();
+  const targets = opts.job
+    ? store.jobs.filter(j => j.name === opts.job || j.name.endsWith(`/${opts.job}`))
+    : store.jobs;
+
+  if (targets.length === 0) {
+    console.log('[알림] 기록된 Batch 작업이 없습니다 (data/.batch-jobs.json).');
+    return;
+  }
+
+  console.log('========================================================================================');
+  console.log(' 서재(Seojae) Batch API 작업 상태 조회 (무료)');
+  console.log('========================================================================================');
+
+  for (const job of targets) {
+    if (job.collected && !opts.job) {
+      console.log(`  [수집완료] ${job.name} | ${job.modelId} | ${job.rowCount}행 | ${job.collectedAt}`);
+      continue;
+    }
+    try {
+      const op = await fetchGeminiBatchStatus({ apiKey, jobName: job.name });
+      const parsed = extractBatchResponses(op);
+      job.state = parsed.state;
+      job.lastCheckedAt = getAuTimestamp();
+      const s = parsed.stats;
+      const statStr = s
+        ? `성공 ${s.successfulRequestCount || 0} / 실패 ${s.failedRequestCount || 0} / 전체 ${s.requestCount || job.requestCount}`
+        : `요청 ${job.requestCount}건`;
+      const readyMark = parsed.done && parsed.state === 'BATCH_STATE_SUCCEEDED' ? '✓수집가능' : parsed.state;
+      console.log(`  [${readyMark}] ${job.name} | ${job.modelId} | ${job.rowCount}행 (${statStr}) | 추정 A$${Number(job.estimatedCostAud || 0).toFixed(4)}`);
+    } catch (err) {
+      console.error(`  [조회실패] ${job.name}: ${err.message}`);
+    }
+  }
+  saveBatchJobs(store);
+}
+
+async function runBatchCollect(meta, opts) {
+  const apiKey = process.env.GEMINI_API_KEY || '';
+  if (isPlaceholderApiKey(apiKey)) {
+    console.error('[차단] GEMINI_API_KEY가 설정되지 않았습니다.');
+    process.exit(1);
+  }
+
+  const store = loadBatchJobs();
+  const targets = opts.job
+    ? store.jobs.filter(j => j.name === opts.job || j.name.endsWith(`/${opts.job}`))
+    : store.jobs.filter(j => !j.collected);
+
+  if (targets.length === 0) {
+    console.log('[알림] 수집할 미완료 Batch 작업이 없습니다.');
+    return;
+  }
+
+  const monthKey = getAuMonthKey();
+  const ledger = loadCostLedger(opts.monthlyCapAud);
+  const monthBucket = getMonthBucket(ledger, monthKey);
+
+  for (const job of targets) {
+    console.log(`\n▶ Batch 작업 확인: ${job.name} (${job.modelId}, ${job.rowCount}행)`);
+    const op = await fetchGeminiBatchStatus({ apiKey, jobName: job.name });
+    const parsed = extractBatchResponses(op);
+    job.state = parsed.state;
+    job.lastCheckedAt = getAuTimestamp();
+
+    if (!parsed.done) {
+      console.log(`  [진행 중] 현재 상태: ${parsed.state} — 완료 후 다시 --batch-collect 를 실행하세요.`);
+      continue;
+    }
+
+    if (parsed.error || (parsed.state !== 'BATCH_STATE_SUCCEEDED' && !parsed.responses)) {
+      console.error(`  [작업 실패] 상태=${parsed.state} 오류=${JSON.stringify(parsed.error || {})}`);
+      job.collected = true;
+      job.collectedAt = getAuTimestamp();
+      continue;
+    }
+
+    if (!Array.isArray(parsed.responses)) {
+      console.error(`  [수집 실패] 응답에 inlinedResponses가 없습니다.`);
+      continue;
+    }
+
+    const modelCfg = MODELS[job.modelKey] || resolveModelConfig({ model: job.modelId });
+    const itemByKey = new Map(job.items.map(it => [it.key, it]));
+    const chapterCache = new Map();
+    const dirtyChapters = new Set();
+    const reviewNotes = [];
+
+    let savedRows = 0;
+    let failedRows = 0;
+    let softWarnRows = 0;
+    let callsCounted = 0;
+    let jobCostUsd = 0;
+    let jobCostAud = 0;
+
+    for (let idx = 0; idx < parsed.responses.length; idx++) {
+      const entry = parsed.responses[idx];
+      const metaKey = entry?.metadata?.key;
+      const item = (metaKey && itemByKey.get(metaKey)) || job.items[idx];
+      if (!item) continue;
+
+      if (entry.error || !entry.response) {
+        failedRows += item.refs.length;
+        console.warn(`  [배치 항목 실패] ${item.key} (${item.refs.join(', ')}): ${entry?.error?.message || '응답 없음'}`);
+        continue;
+      }
+
+      const apiRes = parseGenerateContentData(modelCfg, entry.response, { batch: true });
+      callsCounted += 1;
+      jobCostUsd += apiRes.usage.costUsd;
+      jobCostAud += apiRes.usage.costAud;
+      recordUsageInLedger(ledger, monthKey, modelCfg.id, apiRes.usage);
+
+      if (apiRes.finishReason !== 'STOP') {
+        failedRows += item.refs.length;
+        console.warn(`  [잘림 차단] ${item.key} finishReason=${apiRes.finishReason}`);
+        continue;
+      }
+
+      let decoded;
+      try {
+        decoded = extractJsonFromText(apiRes.textOut);
+      } catch (e) {
+        failedRows += item.refs.length;
+        console.warn(`  [JSON 파싱 실패] ${item.key}: ${e.message}`);
+        continue;
+      }
+
+      const work = meta.byKey.get(item.workKey);
+      if (!work) continue;
+      const chapKey = `${item.workKey}:${item.book}`;
+      if (!chapterCache.has(chapKey)) {
+        chapterCache.set(chapKey, { work, book: item.book, state: loadChapterState(meta, work, item.book), lastRef: null });
+      }
+      const chapEntry = chapterCache.get(chapKey);
+      const rows = chapEntry.state.rows;
+      const rowIdxByRef = new Map(rows.map((r, rIdx) => [String(r.ref || '').trim(), rIdx]));
+
+      const arr = Array.isArray(decoded) ? decoded : [decoded];
+      const byRefOut = new Map();
+      for (const cand of arr) {
+        if (cand && typeof cand.ref === 'string') byRefOut.set(cand.ref.trim(), cand);
+      }
+
+      for (let k = 0; k < item.refs.length; k++) {
+        const ref = item.refs[k].trim();
+        const rIdx = rowIdxByRef.get(ref);
+        if (rIdx === undefined) continue;
+        const sourceRow = rows[rIdx];
+        if (isRowCoded(sourceRow)) continue; // 이미 완성된 행은 덮어쓰지 않음
+
+        const candidate = byRefOut.get(ref) || (arr.length === item.refs.length ? arr[k] : null);
+        const v = validateRow(candidate, sourceRow, work);
+        if (!v.ok) {
+          failedRows += 1;
+          console.warn(`  [불완전 행 차단] ${ref}: ${v.hardErrors.slice(0, 3).join(' | ')}`);
+          continue;
+        }
+
+        rows[rIdx] = v.cleanedRow;
+        dirtyChapters.add(chapKey);
+        chapEntry.lastRef = ref;
+        savedRows += 1;
+
+        if (v.softWarnings.length > 0) {
+          softWarnRows += 1;
+          reviewNotes.push({
+            timestamp: getAuTimestamp(),
+            fileId: chapEntry.state.fileId,
+            workKey: work.key,
+            book: item.book,
+            ref,
+            model: `${modelCfg.id}:batch`,
+            warnings: v.softWarnings,
+          });
+        }
+      }
+    }
+
+    for (const chapKey of dirtyChapters) {
+      const chapEntry = chapterCache.get(chapKey);
+      saveChapterState(chapEntry.state);
+      updateBuildProgress(chapEntry.state, chapEntry.work, chapEntry.book, chapEntry.lastRef, savedRows);
+    }
+    if (reviewNotes.length > 0) {
+      appendReviewNotes(reviewNotes);
+    }
+
+    ledger.sessions.push({
+      startedAt: job.createdAt,
+      endedAt: getAuTimestamp(),
+      model: `${modelCfg.id}:batch`,
+      calls: callsCounted,
+      savedRows,
+      failedRows,
+      softWarnRows,
+      costUsd: Number(jobCostUsd.toFixed(6)),
+      costAud: Number(jobCostAud.toFixed(6)),
+      stopReason: `Batch 수집 완료 (${job.name})`,
+    });
+    if (ledger.sessions.length > 100) {
+      ledger.sessions = ledger.sessions.slice(-100);
+    }
+    atomicWriteJson(COST_LEDGER_PATH, ledger);
+
+    job.collected = true;
+    job.collectedAt = getAuTimestamp();
+    job.actualCostAud = Number(jobCostAud.toFixed(6));
+    job.savedRows = savedRows;
+    job.failedRows = failedRows;
+
+    console.log(
+      `  [수집 완료] 저장 ${savedRows}행 (Soft 경고 ${softWarnRows}행) | 보류 ${failedRows}행 | ` +
+      `실제 50% 비용 A$${jobCostAud.toFixed(5)} (월 누적 A$${monthBucket.costAud.toFixed(4)} / A$${opts.monthlyCapAud.toFixed(2)})`
+    );
+  }
+
+  saveBatchJobs(store);
+}
+
+// ============================================================================
 // 11. 엔트리포인트
 // ============================================================================
 async function main() {
@@ -1809,10 +2385,25 @@ async function main() {
     return;
   }
 
+  if (opts.batchStatus) {
+    await runBatchStatus(opts);
+    return;
+  }
+
   const meta = loadShellMetadata();
 
   if (opts.status) {
     runStatus(meta, opts);
+    return;
+  }
+
+  if (opts.batchSubmit) {
+    await runBatchSubmit(meta, opts);
+    return;
+  }
+
+  if (opts.batchCollect) {
+    await runBatchCollect(meta, opts);
     return;
   }
 
@@ -1822,7 +2413,12 @@ async function main() {
 export {
   MODELS,
   USD_TO_AUD,
+  BATCH_PRICE_MULTIPLIER,
   BANNED,
+  resolveModelConfig,
+  buildGenerateContentBody,
+  extractBatchResponses,
+  estimateBatchCostAud,
   checkRef,
   sents,
   isVerbDerived,
@@ -1832,7 +2428,12 @@ export {
   calcCallCost,
   atomicWriteJsFile,
   loadShellMetadata,
+  loadChapterState,
+  isRowCoded,
   buildSystemPrompt,
+  buildUserPrompt,
+  callGeminiOnce,
+  extractJsonFromText,
 };
 
 const isDirectRun = process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;

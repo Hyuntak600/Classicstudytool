@@ -13,6 +13,9 @@ import path from 'node:path';
 import {
   MODELS,
   USD_TO_AUD,
+  resolveModelConfig,
+  buildGenerateContentBody,
+  extractBatchResponses,
   checkRef,
   sents,
   validatePrincipalParts,
@@ -210,26 +213,93 @@ test('validateRow: 히브리어(root 필수) 및 문언문 그룹 B 스키마 �
   ]);
 });
 
-test('calcCallCost: USD -> AUD(1.55) 정확한 요금 산정 (thinking + cached 포함)', () => {
+test('calcCallCost: USD -> AUD(1.55) 정확한 요금 산정 (일반 + Batch 50% 할인 + thinking/cached)', () => {
   const lite = calcCallCost(MODELS.lite, {
     promptTokenCount: 1_000_000,
     cachedContentTokenCount: 200_000,
     candidatesTokenCount: 500_000,
     thoughtsTokenCount: 0,
   });
-  // (0.8M * 0.10 + 0.2M * 0.01 + 0.5M * 0.40) = 0.08 + 0.002 + 0.20 = $0.282 USD
-  assert.ok(Math.abs(lite.costUsd - 0.282) < 1e-9);
-  assert.ok(Math.abs(lite.costAud - 0.282 * USD_TO_AUD) < 1e-9);
+  // gemini-3.1-flash-lite ($0.25/$1.50, cached $0.025):
+  // (0.8M * 0.25 + 0.2M * 0.025 + 0.5M * 1.50) = 0.20 + 0.005 + 0.75 = $0.955 USD
+  assert.ok(Math.abs(lite.costUsd - 0.955) < 1e-9);
+  assert.ok(Math.abs(lite.costAud - 0.955 * USD_TO_AUD) < 1e-9);
 
-  const flash = calcCallCost(MODELS.quality, {
+  // Batch 50% 할인 (캐시 적중 토큰은 일반 캐시 단가 유지)
+  const liteBatch = calcCallCost(
+    MODELS.lite,
+    {
+      promptTokenCount: 1_000_000,
+      cachedContentTokenCount: 200_000,
+      candidatesTokenCount: 500_000,
+      thoughtsTokenCount: 0,
+    },
+    { batch: true }
+  );
+  // (0.8M * 0.125 + 0.2M * 0.025 + 0.5M * 0.75) = 0.10 + 0.005 + 0.375 = $0.480 USD
+  assert.ok(Math.abs(liteBatch.costUsd - 0.48) < 1e-9);
+  assert.ok(Math.abs(liteBatch.costAud - 0.48 * USD_TO_AUD) < 1e-9);
+
+  const quality = calcCallCost(MODELS.quality, {
     promptTokenCount: 100_000,
     cachedContentTokenCount: 0,
     candidatesTokenCount: 40_000,
     thoughtsTokenCount: 10_000,
   });
-  // (0.1M * 0.30 + 0.05M * 2.50) = 0.03 + 0.125 = $0.155 USD
-  assert.ok(Math.abs(flash.costUsd - 0.155) < 1e-9);
-  assert.ok(Math.abs(flash.costAud - 0.155 * USD_TO_AUD) < 1e-9);
+  // gemini-3.5-flash-lite ($0.30/$2.50): (0.1M * 0.30 + 0.05M * 2.50) = 0.03 + 0.125 = $0.155 USD
+  assert.ok(Math.abs(quality.costUsd - 0.155) < 1e-9);
+  assert.ok(Math.abs(quality.costAud - 0.155 * USD_TO_AUD) < 1e-9);
+
+  const flashBatch = calcCallCost(
+    MODELS.flash,
+    {
+      promptTokenCount: 1_000_000,
+      cachedContentTokenCount: 0,
+      candidatesTokenCount: 1_000_000,
+      thoughtsTokenCount: 0,
+    },
+    { batch: true }
+  );
+  // gemini-3.8-flash Batch ($0.375/$1.875): $2.25 USD
+  assert.ok(Math.abs(flashBatch.costUsd - 2.25) < 1e-9);
+});
+
+test('resolveModelConfig & buildGenerateContentBody: 3종 활성 모델 및 thinkingLevel 설정 확인', () => {
+  assert.equal(resolveModelConfig({}).id, 'gemini-3.1-flash-lite');
+  assert.equal(resolveModelConfig({ quality: true }).id, 'gemini-3.5-flash-lite');
+  assert.equal(resolveModelConfig({ model: '3.5-flash-lite' }).id, 'gemini-3.5-flash-lite');
+  assert.equal(resolveModelConfig({ model: 'flash' }).id, 'gemini-3.8-flash');
+  assert.equal(resolveModelConfig({ model: 'gemini-3.8-flash' }).id, 'gemini-3.8-flash');
+  assert.throws(() => resolveModelConfig({ model: 'unknown-model' }));
+
+  const body = buildGenerateContentBody({
+    modelCfg: MODELS.quality,
+    systemPrompt: 'SYS',
+    userPrompt: 'USR',
+  });
+  assert.equal(body.generationConfig.responseMimeType, 'application/json');
+  assert.deepEqual(body.generationConfig.thinkingConfig, { thinkingLevel: 'minimal' });
+});
+
+test('extractBatchResponses: response 및 metadata.output 양쪽 경로 호환 추출', () => {
+  const fromResp = extractBatchResponses({
+    done: true,
+    metadata: { state: 'BATCH_STATE_SUCCEEDED', batchStats: { requestCount: '2', successfulRequestCount: '2' } },
+    response: { inlinedResponses: { inlinedResponses: [{ metadata: { key: 'k1' }, response: {} }] } },
+  });
+  assert.equal(fromResp.done, true);
+  assert.equal(fromResp.state, 'BATCH_STATE_SUCCEEDED');
+  assert.equal(fromResp.responses.length, 1);
+
+  const fromMeta = extractBatchResponses({
+    metadata: {
+      state: 'BATCH_STATE_SUCCEEDED',
+      output: { inlinedResponses: { inlinedResponses: [{ metadata: { key: 'k2' }, response: {} }] } },
+    },
+  });
+  assert.equal(fromMeta.done, true);
+  assert.equal(fromMeta.responses.length, 1);
+  assert.equal(fromMeta.responses[0].metadata.key, 'k2');
 });
 
 test('atomicWriteJsFile: 정상 JS 원자적 저장 및 문법 오류 파일 차단·원본 보존', () => {
