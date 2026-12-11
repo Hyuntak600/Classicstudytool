@@ -1,0 +1,8 @@
+# 헤로도토스 1권 작업 기록
+# 상태: 준비 완료, 본 작업(1단계 1.278부터) 아직 시작 전
+# 백업: data/data-linesHerodotus1.js.bak (작업 전 원본)
+# 1단계: ref 1.278 → 1.31 거꾸로 syntax·background 재작성 (+ 비어 있는 gloss_kr, 누락 principalParts, 실명 인용 없는 어원 보완)
+# 2단계: ref 1.279 ~ 1.710 새로 채우기 (원문: data/data-bookHerodotus.js)
+# 다음 할 일: 역사 1.278 (화면 1.84.3)
+# 기준: 1.1~1.30 평균 syntax 70자·background 53자 → 단어당 syntax ≥110자, background ≥90자, 각 3문장 이상, 형식 표기 필수
+# 아래에 ref마다 "시각  단계  ref  (화면)  완료" 줄이 추가된다.
