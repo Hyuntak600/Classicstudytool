@@ -309,6 +309,27 @@ Batch API 50% 반값 비동기 모드:
 // 3. shell.html 파싱 — CHAPTER_DATA_IDS / HEB_BOOKS / GNT_BOOKS / EXTRA_WORKS
 // ============================================================================
 let _cachedGreekLexicon = null;
+let _cachedExternalGreekLexicon = null;
+const GREEK_LEXICON_PATH = path.join(DATA_DIR, 'lexicon-greek.json');
+
+function normalizeGreekSurface(raw) {
+  return String(raw || '')
+    .replace(/[.,;·:!?«»"'()[\]—–-]/g, '')
+    .replace(/[‘’`′]/g, '᾽')
+    .trim()
+    .normalize('NFC')
+    .toLowerCase();
+}
+
+function getExternalGreekLexicon() {
+  if (!_cachedExternalGreekLexicon) {
+    const data = readJsonSafe(GREEK_LEXICON_PATH, null);
+    _cachedExternalGreekLexicon = (data && data.byLemma && data.surfaceToLemma)
+      ? data
+      : { meta: null, byLemma: {}, surfaceToLemma: {} };
+  }
+  return _cachedExternalGreekLexicon;
+}
 
 function parseGreekLexiconFromHtml(html) {
   const startToken = 'const GEM_ETY = {';
@@ -759,22 +780,45 @@ function isGreekFunctionWord(w) {
 }
 
 /**
- * shell.html의 GEM_ETY(45개 고빈도 그리스어 검수 어원 사전) 치환:
- * - 표제어가 사전에 있으면 검수된 어원 문구로 자동 채움 (토큰 절약 + 품질 균일화)
- * - 사전에 없는 단어에 모델이 "@사전"을 썼으면 빈 문자열로 비워 Hard 차단
+ * 그리스어 마스터 렉시콘(@사전) 치환:
+ * - 우선순위 1: shell.html의 GEM_ETY (45개 검수본)
+ * - 우선순위 2: data/lexicon-greek.json (코퍼스·3.8-flash 엄선 6,300+ 표제어 어원 및 1,560+ 동사 6슬롯)
+ * - 표제어가 사전에 있고 모델이 "@사전"으로 지정(또는 GEM_ETY 일치)하면 검수본으로 자동 치환
+ * - 사전에 없는 단어에 모델이 "@사전"을 오용하면 빈 문자열로 비워 Hard 차단
  */
 function expandGreekLexiconWord(w) {
-  const lex = getGreekLexicon();
+  const shellLex = getGreekLexicon();
+  const extLex = getExternalGreekLexicon();
   const key = getGreekLexiconKey(w);
-  const entry = lex.entries[key];
-  if (entry && entry.t) {
-    w.etymology = entry.t;
-    return true;
-  }
-  if (/^\s*@사전\s*$/.test(String(w.etymology || ''))) {
+  const shellEntry = shellLex.entries[key];
+  const extEntry = extLex.byLemma[key];
+
+  const isEtyTag = /^\s*@사전\s*$/.test(String(w.etymology || ''));
+  const isPpTag = /^\s*@사전\s*$/.test(String(w.principalParts || ''));
+
+  let matched = false;
+  if (shellEntry && shellEntry.t) {
+    w.etymology = shellEntry.t;
+    matched = true;
+  } else if (extEntry && extEntry.etymology) {
+    if (isEtyTag || !String(w.etymology || '').trim()) {
+      w.etymology = extEntry.etymology;
+    }
+    matched = true;
+  } else if (isEtyTag) {
     w.etymology = '';
   }
-  return false;
+
+  // 동사 6슬롯 principalParts도 사전에 검수본이 있으면 @사전 치환 (또는 누락 보완)
+  if (extEntry && extEntry.principalParts && isVerbDerived(w)) {
+    if (isPpTag || !String(w.principalParts || '').trim()) {
+      w.principalParts = extEntry.principalParts;
+    }
+  } else if (isPpTag) {
+    w.principalParts = '';
+  }
+
+  return matched;
 }
 
 /**
@@ -1255,19 +1299,43 @@ function buildSystemPrompt(work) {
 
 function buildUserPrompt(work, book, batchRows) {
   const isPunctOnly = s => /^[\p{P}\p{S}\s]+$/u.test(String(s || '').trim());
+  const allGreekTokens = [];
   const linesText = batchRows.map(r => {
     const rawTokens = Array.isArray(r.words) ? r.words.map(w => w.g).filter(Boolean) : [];
     const tokens = work.langGroup === 'chinese'
       ? rawTokens
       : rawTokens.filter(t => !isPunctOnly(t));
+    if (work.langGroup === 'greek') allGreekTokens.push(...tokens);
     const joined = work.langGroup === 'chinese' ? rawTokens.join('') : rawTokens.join(' ');
     return `- ref: "${r.ref}"\n  원문: ${joined}\n  분석 대상 토큰 목록(${tokens.length}): ${JSON.stringify(tokens)}`;
   }).join('\n');
 
+  let lexHintBlock = '';
+  if (work.langGroup === 'greek' && allGreekTokens.length > 0) {
+    const extLex = getExternalGreekLexicon();
+    const seen = new Set();
+    const hints = [];
+    for (const tok of allGreekTokens) {
+      const norm = normalizeGreekSurface(tok);
+      if (!norm || seen.has(norm)) continue;
+      seen.add(norm);
+      const lk = extLex.surfaceToLemma[norm];
+      const entry = lk ? extLex.byLemma[lk] : null;
+      if (!entry) continue;
+      const fields = entry.principalParts ? 'etymology:"@사전", principalParts:"@사전"' : 'etymology:"@사전"';
+      hints.push(`- ${tok} → lemma="${entry.lemma}" (${fields})`);
+    }
+    if (hints.length > 0) {
+      lexHintBlock =
+        `\n\n[마스터 사전 보유 어휘 — 문맥상 아래 표제어(lemma)가 맞으면 해당 필드에 글자 그대로 "@사전"만 출력해 토큰을 절약하고, 동음이의어·다른 표제어일 때만 직접 작성하라]:\n` +
+        hints.join('\n');
+    }
+  }
+
   return `다음 ${work.label} ${book}${work.unit}의 ${batchRows.length}개 행을 규격에 맞춰 분석하고, 정확히 ${batchRows.length}개 객체가 담긴 JSON 배열만 출력하라.
 각 행의 "ref" 값은 입력된 문자열과 100% 일치해야 하며, 구두점만으로 된 단독 기호는 분석 대상에서 제외한다.
 
-${linesText}`;
+${linesText}${lexHintBlock}`;
 }
 
 // ============================================================================

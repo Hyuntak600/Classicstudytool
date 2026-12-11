@@ -462,11 +462,11 @@ test('Greek GEM_ETY 렉시콘(@사전): shell.html 파싱 · 자동 치환 · �
   assert.ok(okRes.cleanedRow.words[1].etymology.includes('*h₁eǵʰs'));
   assert.equal(okRes.cleanedRow.words[0].etymology.includes('@사전'), false);
 
-  // 2) 사전에 없는 단어에 @사전 오용 -> Hard 차단
-  const badRes = validateRow(
+  // 2) 마스터 렉시콘(data/lexicon-greek.json)의 어원 + 동사 6슬롯 @사전 치환 검증
+  const masterRes = validateRow(
     {
       ref: 'Iliad 3.266',
-      trans: '분노를',
+      trans: '그가 말했으니',
       words: [
         {
           g: 'μῆνιν',
@@ -482,6 +482,32 @@ test('Greek GEM_ETY 렉시콘(@사전): shell.html 파싱 · 자동 치환 · �
       ],
     },
     { ref: 'Iliad 3.266', words: [{ g: 'μῆνιν' }], plain: true },
+    iliad
+  );
+  assert.equal(masterRes.ok, true);
+  assert.equal(masterRes.cleanedRow.words[0].etymology.includes('@사전'), false);
+  assert.ok(masterRes.cleanedRow.words[0].etymology.length >= 80);
+
+  // 3) 사전에 전혀 없는 단어에 @사전 오용 -> Hard 차단
+  const badRes = validateRow(
+    {
+      ref: 'Iliad 3.266',
+      trans: '임시',
+      words: [
+        {
+          g: 'ζζζ',
+          pos: '명사',
+          lemma: 'ζζζ_미등록표제어',
+          parse: 'sg.nom.m.',
+          gloss_kr: '임시',
+          gloss_en: 'temp',
+          syntax: "[DP ζζζ] 주어다. 둘째 문장이다. 셋째 문장이다.",
+          background: '첫째 배경이다. 둘째 배경이다. 셋째 배경이다.',
+          etymology: '@사전',
+        },
+      ],
+    },
+    { ref: 'Iliad 3.266', words: [{ g: 'ζζζ' }], plain: true },
     iliad
   );
   assert.equal(badRes.ok, false);
