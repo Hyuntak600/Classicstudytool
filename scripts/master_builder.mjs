@@ -308,8 +308,51 @@ Batch API 50% 반값 비동기 모드:
 // ============================================================================
 // 3. shell.html 파싱 — CHAPTER_DATA_IDS / HEB_BOOKS / GNT_BOOKS / EXTRA_WORKS
 // ============================================================================
+let _cachedGreekLexicon = null;
+
+function parseGreekLexiconFromHtml(html) {
+  const startToken = 'const GEM_ETY = {';
+  const endToken = 'const isFnWord =';
+  const s = html.indexOf(startToken);
+  const e = s >= 0 ? html.indexOf(endToken, s) : -1;
+  if (s < 0 || e < 0) {
+    return { entries: {}, aliases: {}, etyRule: '', fnRule: '' };
+  }
+  const block = html.slice(s, e);
+  const lexCtx = {};
+  vm.runInNewContext(
+    `${block}\n` +
+    `this.GEM_ETY = GEM_ETY;\n` +
+    `this.GEM_ETY_ALIAS = GEM_ETY_ALIAS;\n` +
+    `this.GEM_ETY_RULE = GEM_ETY_RULE;\n` +
+    `this.GEM_FN_RULE = GEM_FN_RULE;\n`,
+    lexCtx
+  );
+  return {
+    entries: lexCtx.GEM_ETY || {},
+    aliases: lexCtx.GEM_ETY_ALIAS || {},
+    etyRule: String(lexCtx.GEM_ETY_RULE || ''),
+    fnRule: String(lexCtx.GEM_FN_RULE || ''),
+  };
+}
+
+function getGreekLexicon() {
+  if (!_cachedGreekLexicon) {
+    const html = fs.readFileSync(SHELL_HTML_PATH, 'utf8');
+    _cachedGreekLexicon = parseGreekLexiconFromHtml(html);
+  }
+  return _cachedGreekLexicon;
+}
+
+function getGreekLexiconKey(w) {
+  const lex = getGreekLexicon();
+  const l = String((w && w.lemma) || '').split(/[,/]/)[0].replace(/\(.*$/, '').trim().normalize('NFC');
+  return lex.aliases[l] || l;
+}
+
 function loadShellMetadata() {
   const html = fs.readFileSync(SHELL_HTML_PATH, 'utf8');
+  _cachedGreekLexicon = parseGreekLexiconFromHtml(html);
 
   const extractBetween = (startToken, endToken) => {
     const s = html.indexOf(startToken);
@@ -700,16 +743,38 @@ const NAMED_CITATIONS = {
   chinese: /(說文解字|설문해자|허신|許慎|Baxter|Sagart|Schuessler|廣韻|광운|高明|古文字類編|고문자유편|Karlgren|칼그렌|王力|왕력|段玉裁|단옥재|집운|集韻|옥편|玉篇)/i,
 };
 
-// 그리스어 기능어 판정 (iliad_prompt_v6.md §5.3/§5.4: 기능어는 syntax/background 각 2문장 허용)
+// 그리스어 기능어 판정 (shell.html isFnWord + GEM_ETY 연동: 기능어는 syntax/background 각 2문장)
 const GREEK_FUNC_POS = new Set(['관사', '전치사', '접속사', '소사', '불변화사', '정관사', '접속사(불변화사)']);
 const GREEK_FUNC_WORDS = new Set(['καί', 'καὶ', 'δέ', 'δὲ', 'δʼ', "δ'", 'μέν', 'μὲν', 'γάρ', 'γὰρ', 'οὐ', 'οὐκ', 'οὐχ', 'ἀλλά', 'ἀλλὰ', 'ἀλλʼ', "ἀλλ'", 'ἄρα', 'ἄρ', 'ῥα', 'δή', 'δὴ', 'τε', 'τέ', 'τʼ', "τ'"]);
 
 function isGreekFunctionWord(w) {
   const pos = String(w.pos || '').trim();
-  if (GREEK_FUNC_POS.has(pos)) return true;
+  if (GREEK_FUNC_POS.has(pos) || /관사|전치사|접속사|소사|불변화사/.test(pos)) return true;
+  const lex = getGreekLexicon();
+  const lexEntry = lex.entries[getGreekLexiconKey(w)];
+  if (lexEntry && !lexEntry.full) return true;
   const gClean = String(w.g || '').replace(/[.,;·:!?«»"'()[\]]/g, '').trim().toLowerCase();
   const lemmaClean = String(w.lemma || '').split(/[,(\s]/)[0].trim().toLowerCase();
   return GREEK_FUNC_WORDS.has(gClean) || GREEK_FUNC_WORDS.has(lemmaClean);
+}
+
+/**
+ * shell.html의 GEM_ETY(45개 고빈도 그리스어 검수 어원 사전) 치환:
+ * - 표제어가 사전에 있으면 검수된 어원 문구로 자동 채움 (토큰 절약 + 품질 균일화)
+ * - 사전에 없는 단어에 모델이 "@사전"을 썼으면 빈 문자열로 비워 Hard 차단
+ */
+function expandGreekLexiconWord(w) {
+  const lex = getGreekLexicon();
+  const key = getGreekLexiconKey(w);
+  const entry = lex.entries[key];
+  if (entry && entry.t) {
+    w.etymology = entry.t;
+    return true;
+  }
+  if (/^\s*@사전\s*$/.test(String(w.etymology || ''))) {
+    w.etymology = '';
+  }
+  return false;
 }
 
 /**
@@ -960,6 +1025,11 @@ function validateRow(rawRow, sourceRow, work) {
         softWarnings.push({ word: wLabel, code: 'FORBIDDEN_FIELD_STRIPPED', message: `비히브리어 금지 필드(root) 제거` });
       }
 
+      // 그리스어 기능어·고빈도어 @사전 렉시콘 자동 치환 (shell.html GEM_ETY와 100% 동일 규칙)
+      if (lang === 'greek') {
+        expandGreekLexiconWord(w);
+      }
+
       const reqA = ['g', 'pos', 'lemma', 'parse', 'gloss_kr', 'gloss_en', 'syntax', 'background', 'etymology'];
       if (lang === 'hebrew') reqA.push('root');
       for (const rk of reqA) {
@@ -1085,6 +1155,10 @@ function buildSystemPrompt(work) {
 작품 정보: ${work.label} (${work.dialectNote})`;
 
   if (work.langGroup === 'greek') {
+    const lex = getGreekLexicon();
+    const lexSection = (lex.etyRule || lex.fnRule)
+      ? `\n\n[토큰 절약 렉시콘(@사전) 및 기능어 축약 규칙 — shell.html GEM_ETY 연동]${lex.etyRule}${lex.fnRule}`
+      : '';
     return `${commonHeader}
 
 [그리스어 스키마 — iliad_prompt_v6.md 준수]
@@ -1098,10 +1172,10 @@ function buildSystemPrompt(work) {
   **중요**: 미확인·비존재 슬롯을 건너뛰거나 "–"·"-"로 비워두면 오류로 차단된다. 반드시 모든 빈 슬롯에 "(미상)"을 채워 정확히 6슬롯을 유지하라.
   올바른 예시: "φημί – φήσω – ἔφησα – (미상) – (미상) – (미상)", "λύω – λύσω – ἔλυσα – λέλυκα – λέλυμαι – ἐλύθην". 비동사에는 필드를 생략한다.
 - parse: 영어 약어 점 구분(끝에 점). 정동사 "3rd.sg.aor.subj.act.", 명사/형용사/대명사/관사 "sg.acc.f.", 분사 "pres.act.part.sg.nom.m.", 부정사 "aor.act.inf.", 불변화사 "coord.conj."/"prep.+gen." 등. 방언 이례형은 영어 괄호주 병기.
-- syntax: **반드시 마침표(.)로 끝나는 독립된 3문장 이상**(기능어 관사·전치사·접속사·소사 및 καί/δέ/μέν/γάρ/οὐ/ἀλλά/ἄρα/δή는 2문장 이상). 문학 해석 금지. LFG/생성문법/OT/HPSG/화용론 중 1개 이상 실제 적용 + 반드시 형식 표기 1개 이상 포함(예: [PRED 'ἀείδω<SUBJ,OBJ>', ...], [CP ... [VP ...]]).
-- background: 3문장 이상(위 기능어는 2문장 이상). 장면·인물·서사·수사적 효과 중심.
-- etymology: 4문장 이상, 4요소 순서(①PIE 재구형 *h₁/*h₂/*h₃·애블라우트 등급 또는 선그리스어 기층 ②서로 다른 언어 동계어 ≥2개 ③구체적 음운·의미 변화 예시 ④현대어 흔적 또는 "직접 남은 형태 미확인").
-  반드시 실명 인용 ≥1회: LSJ, Chantraine(DELG), Beekes(EDG), Frisk(GEW), BDAG, Muraoka 중 선택. 같은 응답 내 재등장 표제어는 "(○○ 항목 참조)" 가능.`;
+- syntax: **반드시 마침표(.)로 끝나는 독립된 3문장 이상**(기능어 관사·전치사·접속사·소사 및 비활용 @사전 기능어는 2문장). 문학 해석 금지. LFG/생성문법/OT/HPSG/화용론 중 1개 이상 실제 적용 + 반드시 형식 표기 1개 이상 포함(예: [PRED 'ἀείδω<SUBJ,OBJ>', ...], [CP ... [VP ...]]).
+- background: 3문장 이상(위 기능어는 2문장). 장면·인물·서사·수사적 효과 중심.
+- etymology: **@사전 대상 표제어(아래 규칙 9 참고)는 글자 그대로 "@사전" 한 단어만 출력한다.** 그 외 일반 단어는 4문장 이상, 4요소 순서(①PIE 재구형 *h₁/*h₂/*h₃·애블라우트 등급 또는 선그리스어 기층 ②서로 다른 언어 동계어 ≥2개 ③구체적 음운·의미 변화 예시 ④현대어 흔적 또는 "직접 남은 형태 미확인").
+  반드시 실명 인용 ≥1회: LSJ, Chantraine(DELG), Beekes(EDG), Frisk(GEW), BDAG, Muraoka 중 선택. 같은 응답 내 재등장 표제어는 "(○○ 항목 참조)" 가능.${lexSection}`;
   }
 
   if (work.langGroup === 'latin') {
@@ -2570,6 +2644,8 @@ export {
   BATCH_PRICE_MULTIPLIER,
   BATCH_SAFETY_MARGIN,
   BANNED,
+  getGreekLexicon,
+  expandGreekLexiconWord,
   getEffectiveModelPricing,
   getPendingBatchReservation,
   resolveModelConfig,

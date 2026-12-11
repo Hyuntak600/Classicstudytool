@@ -14,6 +14,7 @@ import {
   MODELS,
   USD_TO_AUD,
   BATCH_SAFETY_MARGIN,
+  getGreekLexicon,
   getEffectiveModelPricing,
   getPendingBatchReservation,
   resolveModelConfig,
@@ -410,7 +411,78 @@ test('buildSystemPrompt: 6개 언어 그룹별 프롬프트 분기 및 32K 미�
     assert.ok(p.length > 500 && p.length < 10_000, `${key} 프롬프트 길이 이상: ${p.length}`);
   }
   assert.ok(buildSystemPrompt(meta.byKey.get('iliad')).includes('6슬롯'));
+  assert.ok(buildSystemPrompt(meta.byKey.get('iliad')).includes('@사전'));
   assert.ok(buildSystemPrompt(meta.byKey.get('meta')).includes('4슬롯'));
   assert.ok(buildSystemPrompt(meta.byKey.get('genesis')).includes('root'));
   assert.ok(buildSystemPrompt(meta.byKey.get('sanguo')).includes('simplified'));
+});
+
+test('Greek GEM_ETY 렉시콘(@사전): shell.html 파싱 · 자동 치환 · 오용 차단 검증', () => {
+  const meta = loadShellMetadata();
+  const iliad = meta.byKey.get('iliad');
+  const lex = getGreekLexicon();
+  assert.ok(Object.keys(lex.entries).length >= 40, `GEM_ETY 항목 수 부족: ${Object.keys(lex.entries).length}`);
+  assert.equal(lex.aliases['ἐξ'], 'ἐκ');
+
+  // 1) @사전 정상 치환 (직접 키 'δέ' + 별칭 'ἐξ' -> 'ἐκ')
+  const okRes = validateRow(
+    {
+      ref: 'Iliad 3.266',
+      trans: '그런데 그 밖에서',
+      words: [
+        {
+          g: 'δέ',
+          pos: '소사',
+          lemma: 'δέ',
+          parse: 'enclitic.part.',
+          gloss_kr: '그런데',
+          gloss_en: 'but',
+          syntax: "[CP [C' δέ]] 절 이행 소사다. 정보구조상 화제 전환을 표지한다.",
+          background: '서사 전개를 잇는 후치 소사다. 호메로스 문체에서 빈번하다.',
+          etymology: '@사전',
+        },
+        {
+          g: 'ἐξ',
+          pos: '전치사',
+          lemma: 'ἐξ',
+          parse: 'prep.+gen.',
+          gloss_kr: '~로부터',
+          gloss_en: 'out of',
+          syntax: "[PP [P' ἐξ [DP ...]]] 속격을 지배한다. 출처 논항을 도입한다.",
+          background: '모음 앞에서 쓰이는 ἐκ의 이형이다. 공간적 출발점을 명시한다.',
+          etymology: '@사전',
+        },
+      ],
+    },
+    { ref: 'Iliad 3.266', words: [{ g: 'δέ' }, { g: 'ἐξ' }], plain: true },
+    iliad
+  );
+  assert.equal(okRes.ok, true);
+  assert.ok(okRes.cleanedRow.words[0].etymology.includes('Denniston'));
+  assert.ok(okRes.cleanedRow.words[1].etymology.includes('*h₁eǵʰs'));
+  assert.equal(okRes.cleanedRow.words[0].etymology.includes('@사전'), false);
+
+  // 2) 사전에 없는 단어에 @사전 오용 -> Hard 차단
+  const badRes = validateRow(
+    {
+      ref: 'Iliad 3.266',
+      trans: '분노를',
+      words: [
+        {
+          g: 'μῆνιν',
+          pos: '명사',
+          lemma: 'μῆνις, μήνιδος, ἡ',
+          parse: 'sg.acc.f.',
+          gloss_kr: '분노',
+          gloss_en: 'wrath',
+          syntax: "[DP μῆνιν] 목적어다. 둘째 문장이다. 셋째 문장이다.",
+          background: '첫째 배경이다. 둘째 배경이다. 셋째 배경이다.',
+          etymology: '@사전',
+        },
+      ],
+    },
+    { ref: 'Iliad 3.266', words: [{ g: 'μῆνιν' }], plain: true },
+    iliad
+  );
+  assert.equal(badRes.ok, false);
 });
