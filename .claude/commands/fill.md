@@ -11,7 +11,7 @@ argument-hint: "<workKey> [book] [batchRows=20]"
 1. **외부 유료 API(Gemini 등)를 절대 호출하지 않는다.** (비용 A$0 유지)
 2. **`shell.html`은 절대 수정하지 않는다.**
 3. **권(Book) 하나가 100% 끝날 때마다 즉시 `git commit && git push origin main`** 하고, 멈추지 말고 **다음 미완성 권으로 자동 진입**한다.
-4. 그리스어 작품은 **2권 완료마다** `node scripts/build_greek_lexicon.mjs`를 무료 실행해 `data/lexicon-greek.json`을 갱신·푸시한다.
+4. 그리스어 작품은 **2권 완료마다** `node scripts/build_greek_lexicon.mjs`를 무료 실행해 `data/lexicons/lexicon-greek.json`을 갱신·푸시한다.
 
 ## 반복 실행 절차 (할당량 소진 또는 전권 완료까지 계속 반복)
 1. **미완성 15~20행 + 마스터 사전 힌트 추출**:
