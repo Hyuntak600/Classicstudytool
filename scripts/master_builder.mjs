@@ -325,7 +325,7 @@ const GREEK_LEXICON_PATH = path.join(DATA_DIR, 'lexicon-greek.json');
 function normalizeGreekSurface(raw) {
   return String(raw || '')
     .replace(/[.,;·:!?«»"'()[\]—–-]/g, '')
-    .replace(/[‘’`′]/g, '᾽')
+    .replace(/[‘’`′ʼ]/g, '᾽')
     .trim()
     .normalize('NFC')
     .toLowerCase();
@@ -799,7 +799,7 @@ const FIXED_GREEK_FUNC_SPECS = [
   { forms: ['αὐτάρ', 'αὐτὰρ'], pos: '접속사', lemma: 'αὐτάρ', parse: 'coord.conj.', gloss_en: 'but / yet', background: '호메로스 서사시에서 장면을 빠르게 전환하는 역접·전환 접속사이다.' },
   { forms: ['ἀτάρ', 'ἀτὰρ'], pos: '접속사', lemma: 'ἀτάρ', parse: 'advers.conj.', gloss_en: 'but / however', background: '앞선 진술과 대비되는 내용을 도입하는 전환 접속사이다.' },
   { forms: ['ἐπεί', 'ἐπεὶ'], pos: '접속사', lemma: 'ἐπεί', parse: 'subord.conj.', gloss_en: 'when / since', background: '시간적 선행이나 원인을 나타내는 종속절을 이끄는 접속사이다.' },
-  { forms: ['εἰ'], pos: '접속사', lemma: 'εἰ', parse: 'cond.conj.', gloss_en: 'if', background: '가정이나 조건을 제시하는 종속절을 이끄는 조건 접속사이다.' },
+  { forms: ['εἰ', 'εἴ'], pos: '접속사', lemma: 'εἰ', parse: 'cond.conj.', gloss_en: 'if', background: '가정이나 조건을 제시하는 종속절을 이끄는 조건 접속사이다.' },
   { forms: ['ἔπειτα', 'ἔπειτ᾽', 'ἔπειθ᾽'], pos: '부사', lemma: 'ἔπειτα', parse: 'temp.adv.', gloss_en: 'then / next', background: '서사 진행상 뒤이어 일어나는 동작의 순서를 표시하는 시간 부사이다.' },
   { forms: ['νῦν', 'νυν'], pos: '부사', lemma: 'νῦν', parse: 'temp.adv.', gloss_en: 'now', background: '발화 시점이나 현재 상황으로 초점을 모으는 시간 부사이다.' },
   { forms: ['ἐν', 'ἐνί', 'ἐνὶ', 'εἰν', 'εἰνί', 'εἰνὶ'], pos: '전치사', lemma: 'ἐν', parse: 'prep.+dat.', gloss_en: 'in / among', background: '여격과 결합해 정지된 공간적 위치나 범위를 지정하는 전치사이다.' },
@@ -808,7 +808,7 @@ const FIXED_GREEK_FUNC_SPECS = [
   { forms: ['εἰς', 'ἐς'], pos: '전치사', lemma: 'εἰς', parse: 'prep.+acc.', gloss_en: 'into / to', background: '대격과 결합해 동작의 도달점과 방향을 나타내는 전치사이다.' },
   { forms: ['σύν', 'σὺν', 'ξύν', 'ξὺν'], pos: '전치사', lemma: 'σύν', parse: 'prep.+dat.', gloss_en: 'with', background: '여격과 결합해 동반이나 수단을 나타내는 전치사이다.' },
   { forms: ['πρό', 'πρὸ'], pos: '전치사', lemma: 'πρό', parse: 'prep.+gen.', gloss_en: 'before / in front of', background: '속격과 결합해 공간적·시간적 선행이나 보호를 나타내는 전치사이다.' },
-  { forms: ['ἄν'], pos: '소사', lemma: 'ἄν', parse: 'modal.part.', gloss_en: '(modal particle)', background: '동사의 서법에 조건적·잠재적 의미를 부여하는 양태 소사이다.' },
+  { forms: ['ἄν', 'ἂν'], pos: '소사', lemma: 'ἄν', parse: 'modal.part.', gloss_en: '(modal particle)', background: '동사의 서법에 조건적·잠재적 의미를 부여하는 양태 소사이다.' },
   { forms: ['κε', 'κέ', 'κὲ', 'κεν', 'κέν', 'κὲν', 'κ᾽'], pos: '소사', lemma: 'κε', parse: 'enclitic.part.', gloss_en: '(modal particle)', background: '호메로스 서사시에서 조건·잠재 서법을 표시하는 전접 양태 소사이다.' },
   { forms: ['ὄφρα', 'ὄφρ᾽'], pos: '접속사', lemma: 'ὄφρα', parse: 'subord.conj.', gloss_en: 'so that / until', background: '호메로스 서사시에서 목적절이나 시간절을 이끄는 종속 접속사이다.' },
   { forms: ['ἵνα', 'ἵν᾽'], pos: '접속사', lemma: 'ἵνα', parse: 'subord.conj.', gloss_en: 'in order that', background: '접속법·희구법과 결합해 목적을 나타내는 종속 접속사이다.' },

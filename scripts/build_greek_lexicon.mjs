@@ -35,7 +35,7 @@ const GREEK_CITE_RE = /\b(LSJ|Liddell|Chantraine|DELG|Beekes|EDG|Frisk|GEW|Smyth
 function normalizeGreekSurface(raw) {
   return String(raw || '')
     .replace(/[.,;·:!?«»"'()[\]—–-]/g, '')
-    .replace(/[‘’`′]/g, '᾽') // 아포스트로피·엘리전 기호 통일
+    .replace(/[‘’`′ʼ]/g, '᾽') // 아포스트로피·엘리전 기호 통일
     .trim()
     .normalize('NFC')
     .toLowerCase();
