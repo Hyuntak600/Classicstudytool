@@ -88,7 +88,7 @@ function runNode(scriptPath, args) {
 
 function runGit(args) {
   const res = spawnSync('git', args, { cwd: ROOT_DIR, env: process.env, encoding: 'utf8' });
-  return { status: res.status ?? 1, stdout: (res.stdout || '').trim(), stderr: (res.stderr || '').trim() };
+  return { status: res.status ?? 1, stdout: (res.stdout || '').trimEnd(), stderr: (res.stderr || '').trim() };
 }
 
 function getUncollectedJobs() {
@@ -134,7 +134,8 @@ function pushChangedDataFiles(label) {
   if (!st.stdout) return false;
   const changed = st.stdout
     .split('\n')
-    .map(l => l.trim().slice(3).trim())
+    .filter(Boolean)
+    .map(l => l.slice(3).trim().replace(/^"(.*)"$/, '$1'))
     .filter(f => f.startsWith('data/data-lines') || f.startsWith('data/lexicon-'));
   if (changed.length === 0) return false;
 
@@ -157,6 +158,15 @@ function pushChangedDataFiles(label) {
 async function waitAndCollectPending(opts, label) {
   while (getUncollectedJobs().length > 0) {
     const st = runNode(BUILDER_PATH, ['--batch-status']);
+    const combined = `${st.stdout}\n${st.stderr}`;
+    if (/HTTP\s*403|Spend cap breached/i.test(combined)) {
+      console.log('\n==============================================================================');
+      console.log(' [프로젝트 지출 한도 도달(HTTP 403)] Google AI Studio 프로젝트 Spend Cap이 발동되었습니다.');
+      console.log('  · 미수집 Batch 작업은 data/.batch-jobs.json에 안전하게 보관되어 있습니다.');
+      console.log('  · Google AI Studio Billing/Spend 확인·조정 후 --batch-collect로 무료 수거 가능합니다.');
+      console.log('==============================================================================');
+      process.exit(43);
+    }
     if (st.status !== 0) {
       console.error('[경고] --batch-status 실패, 잠시 후 재확인합니다.');
       await sleep(opts.pollSec);
