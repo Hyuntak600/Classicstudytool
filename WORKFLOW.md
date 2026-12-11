@@ -219,7 +219,14 @@ GEMINI_API_KEY="$GEMINI_API_KEY_REAL" node scripts/master_builder.mjs --batch-co
 git add data/data-lines<Work><N>.js
 git commit -m "Build <Work> Book <N> via gemini-3.1-flash-lite Batch (<saved>/<total> rows, A\$<cost>)"
 git push origin main
+
+# 8. [추천] 자동 순환 러너 (429 자동 대기·재시도 + 청크 분할 + 수집·Push + 무료 렉시콘 자동 갱신)
+GEMINI_API_KEY="$GEMINI_API_KEY_REAL" node scripts/auto_roll.mjs \
+  --work=iliad --book=18-24 --model=lite --monthly-cap-aud=15.00 \
+  --chunk-rows=450 --pace-sec=45 --push
 ```
+
+> **429 일시 제한 자동 복구**: `--batch-submit`은 기본적으로 `--wait-429`가 켜져 있어 Google의 10분 롤링 속도/지출예방 제한(`HTTP 429`)이 발생하면 `120초 → 240초 → 420초`(총 13분) 자동 대기 후 과금 없이 재시도합니다. 13분 뒤에도 지속되면 종료 코드 `42`와 멱등 재개 명령을 출력하고 안전 정지합니다.
 
 ### 절대 준수해야 할 과금 · 안전 수칙
 1. **Batch 50% + 최저가 모델(`--model=lite`) 고정**: 특별한 고품질 시드 렉시콘 제작(Tier 1) 외에는 본문 대량 생산에 상위 모델이나 실시간 일반 API를 쓰지 않습니다.

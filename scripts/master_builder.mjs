@@ -230,6 +230,8 @@ function parseArgs(argv) {
     monthlyCapAud: DEFAULT_MONTHLY_CAP_AUD,
     batchSize: DEFAULT_BATCH_SIZE,
     concurrency: DEFAULT_CONCURRENCY,
+    wait429: true,
+    rateLimitBackoffSec: [120, 240, 420],
   };
 
   for (let i = 0; i < argv.length; i++) {
@@ -242,7 +244,13 @@ function parseArgs(argv) {
     else if (arg === '--batch-submit') opts.batchSubmit = true;
     else if (arg === '--batch-status') opts.batchStatus = true;
     else if (arg === '--batch-collect') opts.batchCollect = true;
+    else if (arg === '--wait-429') opts.wait429 = true;
+    else if (arg === '--no-wait-429') opts.wait429 = false;
     else if (arg === '--help' || arg === '-h') opts.help = true;
+    else if (arg.startsWith('--429-backoff=')) {
+      const parsed = arg.slice(14).split(',').map(v => parseInt(v.trim(), 10)).filter(n => Number.isFinite(n) && n >= 0);
+      if (parsed.length > 0) opts.rateLimitBackoffSec = parsed;
+    }
     else if (arg.startsWith('--model=')) opts.model = arg.slice(8).trim();
     else if (arg === '--model' || arg === '-m') opts.model = nextVal().trim();
     else if (arg.startsWith('--job=')) opts.job = arg.slice(6).trim();
@@ -294,6 +302,8 @@ Batch API 50% 반값 비동기 모드:
   --batch-status            제출된 Batch API 작업 상태 조회 (무료)
   --batch-collect           완료된 Batch API 결과 수집 · 검증 · Atomic Write 저장 · 50% 단가 장부 기록
   --job=<batches/...>       특정 Batch 작업 ID만 지정 (미지정 시 미수집 작업 전체 대상)
+  --wait-429 / --no-wait-429  Batch 제출 시 일시적 429(속도/지출예방 제한) 자동 대기·재시도 (기본: 켜짐)
+  --429-backoff=<초,...>    429 대기 간격(초) 목록 (기본: 120,240,420 = 총 13분)
 
 예시:
   node scripts/master_builder.mjs --status
@@ -1624,6 +1634,15 @@ function extractBatchResponses(opData) {
   };
 }
 
+function isTemporaryRateLimitError(status, message = '') {
+  if (status === 429 || status === 503) return true;
+  return /HTTP\s*(?:429|503)|temporarily rate-limited|RESOURCE_EXHAUSTED|wait before retrying/i.test(String(message || ''));
+}
+
+function sleepMs(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
 async function submitGeminiBatch({ apiKey, modelCfg, displayName, inlinedRequests }) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelCfg.id)}:batchGenerateContent`;
   const payload = {
@@ -1656,7 +1675,10 @@ async function submitGeminiBatch({ apiKey, modelCfg, displayName, inlinedRequest
     } catch {
       errMsg += `: ${rawText.slice(0, 200)}`;
     }
-    throw new Error(`Batch 제출 실패 (${errMsg})`);
+    const err = new Error(`Batch 제출 실패 (${errMsg})`);
+    err.httpStatus = res.status;
+    err.isTemporaryRateLimit = isTemporaryRateLimitError(res.status, errMsg);
+    throw err;
   }
   return JSON.parse(rawText);
 }
@@ -2417,12 +2439,48 @@ async function runBatchSubmit(meta, opts) {
 
   const workTag = (opts.works || ['all']).join('-').slice(0, 24);
   const displayName = `seojae-${workTag}-${totalRows}rows-${Date.now()}`;
-  const created = await submitGeminiBatch({
-    apiKey,
-    modelCfg,
-    displayName,
-    inlinedRequests,
-  });
+  const backoffs = opts.wait429 ? (opts.rateLimitBackoffSec || [120, 240, 420]) : [];
+  let created = null;
+  let lastRateLimitErr = null;
+
+  for (let attempt = 0; attempt <= backoffs.length; attempt++) {
+    try {
+      created = await submitGeminiBatch({
+        apiKey,
+        modelCfg,
+        displayName,
+        inlinedRequests,
+      });
+      lastRateLimitErr = null;
+      break;
+    } catch (err) {
+      if (!err?.isTemporaryRateLimit) throw err;
+      lastRateLimitErr = err;
+      if (attempt < backoffs.length) {
+        const waitSec = backoffs[attempt];
+        console.log(
+          `\n[429 일시 제한] Google 속도/지출예방 제한 감지 (${err.message})` +
+          `\n  · 현재 로컬 실비: A$${monthBucket.costAud.toFixed(4)} / A$${opts.monthlyCapAud.toFixed(2)} (거절된 제출은 과금 0원)` +
+          `\n  · ${waitSec}초 대기 후 자동 재시도 (${attempt + 1}/${backoffs.length})...`
+        );
+        if (waitSec > 0) await sleepMs(waitSec * 1000);
+      }
+    }
+  }
+
+  if (!created && lastRateLimitErr) {
+    const workArg = opts.works?.length ? `--work=${opts.works.join(',')} ` : '';
+    const bookArg = opts.books?.size ? `--book=${Array.from(opts.books).sort((a, b) => a - b).join(',')} ` : '';
+    console.log('\n==============================================================================');
+    console.log(' [안전 일시중지] Google 429 속도/월지출예방 제한이 지속되어 제출을 보류합니다.');
+    console.log(`  · 거절 사유    : ${lastRateLimitErr.message}`);
+    console.log(`  · 로컬 누적실비: A$${monthBucket.costAud.toFixed(4)} / A$${opts.monthlyCapAud.toFixed(2)} (이번 거절 건 과금 A$0)`);
+    console.log('  · 확인 사항    : ① 10분 롤링 속도 제한이면 잠시 후 아래 명령으로 그대로 재개됩니다.');
+    console.log('                   ② Google AI Studio Billing/Spend에서 실제 프로젝트 월 한도도 확인하세요.');
+    console.log(`  · 재개 명령    : node scripts/master_builder.mjs ${workArg}${bookArg}--model=${modelCfg.key} --batch-submit --max-aud=${opts.maxAud.toFixed(2)} --monthly-cap-aud=${opts.monthlyCapAud.toFixed(2)}`);
+    console.log('==============================================================================');
+    process.exit(42);
+  }
 
   const jobName = created.name || created.metadata?.name;
   if (!jobName) {
@@ -2743,6 +2801,8 @@ export {
   buildUserPrompt,
   callGeminiOnce,
   extractJsonFromText,
+  isTemporaryRateLimitError,
+  parseArgs,
 };
 
 const isDirectRun = process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;

@@ -28,6 +28,8 @@ import {
   atomicWriteJsFile,
   loadShellMetadata,
   buildSystemPrompt,
+  isTemporaryRateLimitError,
+  parseArgs,
 } from './master_builder.mjs';
 
 test('shell.html 메타데이터 파싱: 197개 작품 및 CHAPTER_DATA_IDS 예외 매핑 확인', () => {
@@ -512,3 +514,22 @@ test('Greek GEM_ETY 렉시콘(@사전): shell.html 파싱 · 자동 치환 · �
   );
   assert.equal(badRes.ok, false);
 });
+
+test('HTTP 429 일시 속도/지출예방 제한 분류 및 --wait-429 / --429-backoff CLI 파싱', () => {
+  assert.equal(
+    isTemporaryRateLimitError(429, 'HTTP 429: Your project is temporarily rate-limited to prevent exceeding its monthly spending cap.'),
+    true
+  );
+  assert.equal(isTemporaryRateLimitError(503, 'Service Unavailable'), true);
+  assert.equal(isTemporaryRateLimitError(400, 'API key not valid'), false);
+  assert.equal(isTemporaryRateLimitError(404, 'Model not found'), false);
+
+  const defOpts = parseArgs(['--batch-submit']);
+  assert.equal(defOpts.wait429, true);
+  assert.deepEqual(defOpts.rateLimitBackoffSec, [120, 240, 420]);
+
+  const customOpts = parseArgs(['--batch-submit', '--no-wait-429', '--429-backoff=30,60']);
+  assert.equal(customOpts.wait429, false);
+  assert.deepEqual(customOpts.rateLimitBackoffSec, [30, 60]);
+});
+
