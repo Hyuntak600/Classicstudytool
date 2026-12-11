@@ -96,6 +96,10 @@ test('principalParts: 그리스어 6슬롯 · 라틴어 4슬롯 · 히브리어/
   const hebRes = validatePrincipalParts(hebStrip, 'hebrew');
   assert.equal(hebRes.ok, true);
   assert.equal('principalParts' in hebStrip, false);
+
+  // 회귀 방지: 그리스어 소사(enclitic.part.)를 분사(participle)로 오인해 principalParts를 요구하면 안 됨
+  const grkParticle = { g: 'δέ', pos: '소사', parse: 'enclitic.part.' };
+  assert.equal(validatePrincipalParts(grkParticle, 'greek').ok, true);
 });
 
 test('validateRow: Hard 오류 차단 vs Soft 경고 관대 저장 분기', () => {

@@ -488,6 +488,8 @@ function refLineNo(ref) {
 function isRowCoded(row) {
   if (!row || typeof row !== 'object') return false;
   if (row.plain) return false;
+  // 인접 행에 병합되어 의도적으로 비워둔 플레이스홀더(예: Iliad 6.257, plain 아님 & words:[])는 완료 처리해 API 낭비 방지
+  if (Array.isArray(row.words) && row.words.length === 0) return true;
   if (!Array.isArray(row.words) || row.words.length === 0) return false;
   // 기존 레거시 코딩 행 포함: 최소 1개 단어가 품사·뜻/구문 정보를 가지면 완성 행으로 판정
   const w0 = row.words[0];
@@ -767,7 +769,12 @@ function isVerbDerived(w) {
   const pos = String(w.pos || '').trim();
   const parse = String(w.parse || '').toLowerCase();
   if (/(동사|분사|부정사)/.test(pos)) return true;
-  if (/\b(ind|subj|opt|imp|inf|part|ptc|ger|gerund|supine)\b/.test(parse)) return true;
+  // 소사·불변화사·접속사·전치사·관사·감탄사·부사·명사·대명사·수사의 'part.'는 particle(소사)이므로 분사로 오인하지 않음
+  if (/^(소사|불변화사|접속사|전치사|관사|정관사|감탄사|부사|대명사|수사|명사)/.test(pos)) return false;
+  if (/\b(ind|subj|opt|imp|inf|ptc|ger|gerund|supine)\b/.test(parse)) return true;
+  if (/\bpart\b/.test(parse) && !/\b(enclitic|modal|adv|neg|interrog|emph|coord|subord|postpos)\.part\b/.test(parse)) {
+    return true;
+  }
   if (/\b(aor|impf|fut|perf|plup|futperf)\b/.test(parse) && /\b(act|mid|pass|mp|dep)\b/.test(parse)) return true;
   return false;
 }
