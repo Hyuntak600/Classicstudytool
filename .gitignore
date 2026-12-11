@@ -1,0 +1,15 @@
+# 환경변수 및 API 키 (절대 커밋 금지)
+.env
+.env.local
+
+# 마스터 빌더 런타임 상태·비용·검수 기록
+data/.cost-ledger.json
+data/.review-notes.json
+data/.build-progress.json
+data/*.tmp.js
+data/*.tmp.json
+
+# OS / 편집기 임시 파일
+.DS_Store
+Thumbs.db
+node_modules/

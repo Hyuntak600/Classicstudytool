@@ -1,0 +1,1844 @@
+#!/usr/bin/env node
+/**
+ * 서재(Seojae) 전 작품 원문 데이터 자동화 마스터 빌더
+ * ----------------------------------------------------------------------------
+ * - 기준 문서: CLAUDE.md, classics_data_generation_prompt.md (v5), iliad_prompt_v6.md (v6), shell.html
+ * - 외부 npm 의존성 없음 (Node.js 22 내장 fetch/fs/vm/child_process 사용)
+ * - shell.html은 읽기 전용으로만 파싱하며 절대 수정하지 않음
+ * - 기본 모델: gemini-2.5-flash-lite / --quality 옵션 시: gemini-2.5-flash
+ * - Explicit Context Caching 미사용 (32K 미만 프롬프트)
+ * - 2행(절) 단위 × 동시 3개 병렬 호출 × 재시도 0회
+ * - 검증 통합: checkRef, sents, BANNED 필터, 그리스어 6슬롯 / 라틴어 4슬롯 principalParts,
+ *   히브리어 root 필수, 언어별 실명 서지 인용, node --check + .tmp.js -> rename Atomic Write
+ * - 3중 요금 브레이크 (1 USD = 1.55 AUD, 호주 멜버른 AEDT/AEST 기준 월별 집계):
+ *   (1) 1회 실행 한도 (기본 A$2.50, --max-aud)
+ *   (2) 월 누적 총한도 A$12.00 (--monthly-cap-aud)
+ *   (3) 연속 3회 에러 시 즉시 안전 종료
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+// ============================================================================
+// 1. 경로 및 상수 설정
+// ============================================================================
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT_DIR = path.resolve(__dirname, '..');
+const DATA_DIR = path.join(ROOT_DIR, 'data');
+const SHELL_HTML_PATH = path.join(ROOT_DIR, 'shell.html');
+const ENV_PATH = path.join(ROOT_DIR, '.env');
+
+const COST_LEDGER_PATH = path.join(DATA_DIR, '.cost-ledger.json');
+const REVIEW_NOTES_PATH = path.join(DATA_DIR, '.review-notes.json');
+const BUILD_PROGRESS_PATH = path.join(DATA_DIR, '.build-progress.json');
+
+const USD_TO_AUD = 1.55;
+const DEFAULT_MAX_RUN_AUD = 2.50;
+const DEFAULT_MONTHLY_CAP_AUD = 12.00;
+const MAX_CONSECUTIVE_ERRORS = 3;
+const DEFAULT_BATCH_SIZE = 2;
+const DEFAULT_CONCURRENCY = 3;
+const MAX_RETRIES = 0; // 재시도 0회 직진 원칙
+const API_TIMEOUT_MS = 120_000;
+const TZ_AU = 'Australia/Melbourne';
+
+// Google Gemini 공식 모델 ID 및 단가 (USD per 1M tokens)
+const MODELS = {
+  lite: {
+    id: 'gemini-2.5-flash-lite',
+    inputPer1M: 0.10,
+    cachedInputPer1M: 0.01,
+    outputPer1M: 0.40,
+    thinkingBudget: 0,
+  },
+  quality: {
+    id: 'gemini-2.5-flash',
+    inputPer1M: 0.30,
+    cachedInputPer1M: 0.03,
+    outputPer1M: 2.50, // thinking 토큰 포함 과금
+    thinkingBudget: 1024,
+  },
+};
+
+// ============================================================================
+// 2. 시간·환경변수·CLI 인자 유틸
+// ============================================================================
+function getAuMonthKey(date = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: TZ_AU,
+    year: 'numeric',
+    month: '2-digit',
+  }).formatToParts(date);
+  const y = parts.find(p => p.type === 'year')?.value || '2026';
+  const m = parts.find(p => p.type === 'month')?.value || '01';
+  return `${y}-${m}`;
+}
+
+function getAuTimestamp(date = new Date()) {
+  return new Intl.DateTimeFormat('sv-SE', {
+    timeZone: TZ_AU,
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: false,
+  }).format(date).replace(' ', 'T') + ' (Australia/Melbourne)';
+}
+
+function loadDotEnv() {
+  if (!fs.existsSync(ENV_PATH)) return;
+  const raw = fs.readFileSync(ENV_PATH, 'utf8');
+  for (const line of raw.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) continue;
+    const eqIdx = trimmed.indexOf('=');
+    if (eqIdx <= 0) continue;
+    const key = trimmed.slice(0, eqIdx).trim();
+    let val = trimmed.slice(eqIdx + 1).trim();
+    if (
+      (val.startsWith('"') && val.endsWith('"')) ||
+      (val.startsWith("'") && val.endsWith("'"))
+    ) {
+      val = val.slice(1, -1);
+    }
+    if (!(key in process.env) || !process.env[key]) {
+      process.env[key] = val;
+    }
+  }
+}
+
+function isPlaceholderApiKey(key) {
+  if (!key) return true;
+  const k = key.trim();
+  return !k || k.includes('[여기에_API키_붙여넣기]') || k.includes('YOUR_API_KEY') || k.length < 15;
+}
+
+function parseBookFilter(raw) {
+  if (!raw) return null;
+  const set = new Set();
+  for (const part of String(raw).split(',')) {
+    const p = part.trim();
+    if (!p) continue;
+    const range = /^(\d+)-(\d+)$/.exec(p);
+    if (range) {
+      const a = parseInt(range[1], 10);
+      const b = parseInt(range[2], 10);
+      for (let i = Math.min(a, b); i <= Math.max(a, b); i++) set.add(i);
+    } else if (/^\d+$/.test(p)) {
+      set.add(parseInt(p, 10));
+    }
+  }
+  return set.size > 0 ? set : null;
+}
+
+function parseArgs(argv) {
+  const opts = {
+    status: false,
+    detail: false,
+    dryRun: false,
+    quality: false,
+    help: false,
+    works: null,
+    books: null,
+    limit: Infinity,
+    maxAud: DEFAULT_MAX_RUN_AUD,
+    monthlyCapAud: DEFAULT_MONTHLY_CAP_AUD,
+    batchSize: DEFAULT_BATCH_SIZE,
+    concurrency: DEFAULT_CONCURRENCY,
+  };
+
+  for (let i = 0; i < argv.length; i++) {
+    const arg = argv[i];
+    const nextVal = () => (i + 1 < argv.length ? argv[++i] : '');
+    if (arg === '--status' || arg === '-s') opts.status = true;
+    else if (arg === '--detail' || arg === '-d') opts.detail = true;
+    else if (arg === '--dry-run') opts.dryRun = true;
+    else if (arg === '--quality' || arg === '-q') opts.quality = true;
+    else if (arg === '--help' || arg === '-h') opts.help = true;
+    else if (arg.startsWith('--work=')) opts.works = arg.slice(7).split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
+    else if (arg === '--work' || arg === '-w') opts.works = nextVal().split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
+    else if (arg.startsWith('--book=')) opts.books = parseBookFilter(arg.slice(7));
+    else if (arg === '--book' || arg === '-b') opts.books = parseBookFilter(nextVal());
+    else if (arg.startsWith('--limit=')) opts.limit = Math.max(1, parseInt(arg.slice(8), 10) || Infinity);
+    else if (arg === '--limit') opts.limit = Math.max(1, parseInt(nextVal(), 10) || Infinity);
+    else if (arg.startsWith('--max-aud=')) opts.maxAud = Math.max(0.01, parseFloat(arg.slice(10)) || DEFAULT_MAX_RUN_AUD);
+    else if (arg === '--max-aud') opts.maxAud = Math.max(0.01, parseFloat(nextVal()) || DEFAULT_MAX_RUN_AUD);
+    else if (arg.startsWith('--monthly-cap-aud=')) opts.monthlyCapAud = Math.max(0.01, parseFloat(arg.slice(18)) || DEFAULT_MONTHLY_CAP_AUD);
+    else if (arg === '--monthly-cap-aud') opts.monthlyCapAud = Math.max(0.01, parseFloat(nextVal()) || DEFAULT_MONTHLY_CAP_AUD);
+    else if (arg.startsWith('--batch-size=')) opts.batchSize = Math.max(1, parseInt(arg.slice(13), 10) || DEFAULT_BATCH_SIZE);
+    else if (arg === '--batch-size') opts.batchSize = Math.max(1, parseInt(nextVal(), 10) || DEFAULT_BATCH_SIZE);
+    else if (arg.startsWith('--concurrency=')) opts.concurrency = Math.max(1, parseInt(arg.slice(14), 10) || DEFAULT_CONCURRENCY);
+    else if (arg === '--concurrency') opts.concurrency = Math.max(1, parseInt(nextVal(), 10) || DEFAULT_CONCURRENCY);
+    else {
+      console.error(`[오류] 알 수 없는 옵션: ${arg}`);
+      process.exit(1);
+    }
+  }
+  return opts;
+}
+
+function printHelp() {
+  console.log(`
+서재(Seojae) 전 작품 데이터 자동화 마스터 빌더
+사용법: node scripts/master_builder.mjs [옵션]
+
+주요 옵션:
+  --status, -s              전 작품 현황 및 비용 장부 조회 (API 호출 0회)
+  --detail, -d              --status와 함께 사용 시 작품·권별 세부 현황 출력
+  --work=<key[,key2]>       특정 작품만 조회/처리 (예: --work=iliad,herodotus,genesis)
+  --book=<N|A-B|A,B>        특정 권·장만 처리 (예: --book=4 또는 --book=1-3)
+  --limit=<N>               이번 실행에서 처리할 최대 행 수 제한
+  --quality, -q             고품질 모델 사용 (gemini-2.5-flash; 기본: gemini-2.5-flash-lite)
+  --max-aud=<금액>          1회 실행 요금 상한 AUD (기본: A$${DEFAULT_MAX_RUN_AUD.toFixed(2)})
+  --monthly-cap-aud=<금액>  월 누적 요금 상한 AUD (기본: A$${DEFAULT_MONTHLY_CAP_AUD.toFixed(2)})
+  --batch-size=<N>          API 1회 호출당 행 수 (기본: ${DEFAULT_BATCH_SIZE})
+  --concurrency=<N>         동시 병렬 호출 수 (기본: ${DEFAULT_CONCURRENCY})
+  --dry-run                 API 호출 없이 처리 예정 배치만 확인
+  --help, -h                도움말 출력
+
+예시:
+  node scripts/master_builder.mjs --status
+  node scripts/master_builder.mjs --status --work=iliad --detail
+  node scripts/master_builder.mjs --work=iliad --book=4 --max-aud=1.00
+  node scripts/master_builder.mjs --work=herodotus --book=1 --quality --limit=12
+`);
+}
+
+// ============================================================================
+// 3. shell.html 파싱 — CHAPTER_DATA_IDS / HEB_BOOKS / GNT_BOOKS / EXTRA_WORKS
+// ============================================================================
+function loadShellMetadata() {
+  const html = fs.readFileSync(SHELL_HTML_PATH, 'utf8');
+
+  const extractBetween = (startToken, endToken) => {
+    const s = html.indexOf(startToken);
+    if (s < 0) throw new Error(`shell.html에서 '${startToken}'을 찾을 수 없습니다.`);
+    const e = html.indexOf(endToken, s);
+    if (e < 0) throw new Error(`shell.html에서 '${endToken}'을 찾을 수 없습니다.`);
+    return html.slice(s, e);
+  };
+
+  const hebCode = extractBetween('const HEB_BOOKS = [', 'const HEB_KEYS =');
+  const gntCode = extractBetween('const GNT_BOOKS = [', 'const GNT_KEYS =');
+
+  // CHAPTER_DATA_IDS 정적 매핑 추출
+  const cdiStart = html.indexOf('const CHAPTER_DATA_IDS = {');
+  const cdiEnd = html.indexOf('};', cdiStart) + 2;
+  const cdiCode = html.slice(cdiStart, cdiEnd);
+
+  // EXTRA_WORKS 정적 매핑 추출
+  const ewStart = html.indexOf('const EXTRA_WORKS = {');
+  const ewEnd = html.indexOf('};', ewStart) + 2;
+  const ewCode = html.slice(ewStart, ewEnd);
+
+  // STUDY_CHAPTERS 초기 정적 항목 추출 (iliad 1권 -> data-linesIliad 등 예외 매핑 보존)
+  const scStart = html.indexOf('const STUDY_CHAPTERS = [');
+  const scEnd = html.indexOf('];', scStart) + 2;
+  const scCode = html.slice(scStart, scEnd);
+
+  // 핵심 6대 작품 LINE_COUNTS 추출
+  const lcStart = html.indexOf('const LINE_COUNTS = {');
+  const lcEnd = html.indexOf('};', lcStart) + 2;
+  const lcCode = html.slice(lcStart, lcEnd);
+
+  const ctx = {};
+  vm.runInNewContext(
+    `${hebCode}\n${gntCode}\n${cdiCode}\n${ewCode}\n${scCode}\n${lcCode}\n` +
+    `this.HEB_BOOKS = HEB_BOOKS;\n` +
+    `this.GNT_BOOKS = GNT_BOOKS;\n` +
+    `this.CHAPTER_DATA_IDS = CHAPTER_DATA_IDS;\n` +
+    `this.EXTRA_WORKS = EXTRA_WORKS;\n` +
+    `this.STUDY_CHAPTERS = STUDY_CHAPTERS;\n` +
+    `this.LINE_COUNTS = LINE_COUNTS;\n`,
+    ctx
+  );
+
+  // 정적 CHAPTER_DATA_IDS 기반 예외 (workKey:book -> fileId) 매핑 구성
+  const staticFileIdMap = new Map();
+  for (const ch of ctx.STUDY_CHAPTERS) {
+    const fid = ctx.CHAPTER_DATA_IDS[ch.dataVar];
+    if (fid) staticFileIdMap.set(`${ch.workKey}:${ch.book}`, fid);
+  }
+
+  // 전 작품 카탈로그 생성 (핵심 6대 작품 + HEB_BOOKS 38 + GNT_BOOKS 153 = 총 197개)
+  const works = [];
+
+  // (A) 핵심 6대 작품
+  const coreDefs = [
+    {
+      key: 'iliad', name: 'Iliad', label: '일리아드', unit: '권',
+      category: 'core', categoryLabel: '핵심 6대 작품',
+      langGroup: 'greek', dialectNote: '호메로스 서사시 그리스어 (일리아스 v6 규격 적용)',
+      refPrefix: 'Iliad ', refSep: '.', bookCount: 24,
+      counts: ctx.LINE_COUNTS.iliad || [],
+    },
+    {
+      key: 'meta', name: 'Meta', label: '변신 이야기', unit: '권',
+      category: 'core', categoryLabel: '핵심 6대 작품',
+      langGroup: 'latin', dialectNote: '고전 라틴어 서사시 (오비디우스 Metamorphoses)',
+      refPrefix: 'Metamorphoses ', refSep: '.', bookCount: 15,
+      counts: ctx.LINE_COUNTS.meta || [],
+    },
+    {
+      key: 'genesis', name: 'Genesis', label: '창세기', unit: '장',
+      category: 'core', categoryLabel: '핵심 6대 작품',
+      langGroup: 'hebrew', dialectNote: '성경 히브리어 (Westminster Leningrad Codex)',
+      refPrefix: '창세기 ', refSep: ':', bookCount: 50,
+      counts: ctx.LINE_COUNTS.genesis || [],
+    },
+    {
+      key: 'cid', name: 'Cid', label: '엘 시드의 노래', unit: '칸타르',
+      category: 'core', categoryLabel: '핵심 6대 작품',
+      langGroup: 'romance_es', dialectNote: '고대 카스티야어 서사시 (Cantar de mio Cid)',
+      refPrefix: 'Cid ', refSep: '.', bookCount: 3,
+      counts: ctx.LINE_COUNTS.cid || [],
+    },
+    {
+      key: 'lusiadas', name: 'Lusiadas', label: '우스 루지아다스', unit: '권',
+      category: 'core', categoryLabel: '핵심 6대 작품',
+      langGroup: 'romance_pt', dialectNote: '고전 포르투갈어 서사시 (Os Lusíadas)',
+      refPrefix: 'Lusiadas ', refSep: '.', bookCount: 10,
+      counts: ctx.LINE_COUNTS.lusiadas || [],
+    },
+    {
+      key: 'sanguo', name: 'Sanguo', label: '삼국지연의', unit: '회',
+      category: 'core', categoryLabel: '핵심 6대 작품',
+      langGroup: 'chinese', dialectNote: '고전 중국어 문언문/백화문 (그룹 B 스키마)',
+      refPrefix: '삼국지연의 ', refSep: '回.', bookCount: 120,
+      counts: [],
+    },
+  ];
+  works.push(...coreDefs);
+
+  // (B) 히브리 구약 성경 38권 (창세기 제외)
+  for (const b of ctx.HEB_BOOKS) {
+    works.push({
+      key: b.key, name: b.name, label: b.label, unit: b.unit || '장',
+      category: 'hebrew_ot', categoryLabel: '히브리 구약 성경 (창세기 제외)',
+      langGroup: 'hebrew', dialectNote: `성경 히브리어 (${b.label}, ${b.sec})`,
+      refPrefix: `${b.label} `, refSep: ':', bookCount: b.counts.length,
+      counts: b.counts,
+    });
+  }
+
+  // (C) GNT_BOOKS (신약 헬라어, 70인역, 그리스 고전, 라틴 고전/교부, 불가타)
+  for (const b of ctx.GNT_BOOKS) {
+    let category = 'greek_nt';
+    let categoryLabel = '신약 성경 (헬라어)';
+    let langGroup = 'greek';
+    let dialectNote = `코이네 성경 헬라어 (${b.label})`;
+
+    if (b.lat) {
+      langGroup = 'latin';
+      if (b.grp === 'laVgOT') {
+        category = 'latin_vulgate_ot';
+        categoryLabel = '불가타 구약 (라틴어)';
+        dialectNote = `클레멘스 불가타 성경 라틴어 (${b.label})`;
+      } else if (b.grp === 'laVgNT') {
+        category = 'latin_vulgate_nt';
+        categoryLabel = '불가타 신약 (라틴어)';
+        dialectNote = `클레멘스 불가타 성경 라틴어 (${b.label})`;
+      } else {
+        category = 'latin_classic';
+        categoryLabel = '라틴 고전·교부';
+        dialectNote = `${b.lang || '고전 라틴어'} (${b.sec} · ${b.label})`;
+      }
+    } else if (b.lxx) {
+      category = 'greek_lxx';
+      categoryLabel = '70인역 구약 (LXX 헬라어)';
+      dialectNote = `70인역(LXX) 헬라어 (${b.label})`;
+    } else if (b.grp) {
+      category = 'greek_classic';
+      categoryLabel = '그리스 고전 (서사·역사·철학·비극)';
+      dialectNote = `${b.lang || '고대 그리스어'} (${b.sec} · ${b.label})`;
+    }
+
+    works.push({
+      key: b.key, name: b.name, label: b.label, unit: b.unit || '장',
+      category, categoryLabel, langGroup, dialectNote,
+      refPrefix: `${b.label} `, refSep: b.sep || ':',
+      bookCount: b.counts.length, counts: b.counts,
+      line1: !!b.line1,
+    });
+  }
+
+  function getFileId(work, book) {
+    const special = staticFileIdMap.get(`${work.key}:${book}`);
+    if (special) return special;
+    return `data-lines${work.name}${book}`;
+  }
+
+  return {
+    works,
+    byKey: new Map(works.map(w => [w.key, w])),
+    chapterDataIds: ctx.CHAPTER_DATA_IDS,
+    getFileId,
+  };
+}
+
+// ============================================================================
+// 4. 데이터 파일 읽기 / 병합 / Atomic Write (node --check + .tmp.js -> rename)
+// ============================================================================
+function refLineNo(ref) {
+  const m = String(ref || '').match(/(\d+)(?:\s*[-–]\s*\d+)?\s*$/);
+  return m ? parseInt(m[1], 10) : Number.MAX_SAFE_INTEGER;
+}
+
+function isRowCoded(row) {
+  if (!row || typeof row !== 'object') return false;
+  if (row.plain) return false;
+  if (!Array.isArray(row.words) || row.words.length === 0) return false;
+  // 기존 레거시 코딩 행 포함: 최소 1개 단어가 품사·뜻/구문 정보를 가지면 완성 행으로 판정
+  const w0 = row.words[0];
+  return Boolean(w0 && w0.pos && (w0.syntax || w0.gloss_kr || w0.meaning || w0.etymology));
+}
+
+// book 파일 캐시 (data-book*.js 는 한 번만 평가해 재사용)
+const bookBundleCache = new Map();
+
+function evalRawChapterFile(filePath) {
+  const code = fs.readFileSync(filePath, 'utf8');
+  // 단일 챕터 파일(data-lines*.js) 고속 파싱 경로: 순수 JSON 배열이면 vm 오버헤드 생략
+  if (!code.includes('(function') && !code.includes('data-book')) {
+    const keyRe = /window\.__RAW_CHAPTER_DATA\['([^']+)'\]\s*=\s*\[/g;
+    const match = keyRe.exec(code);
+    if (match && !keyRe.exec(code)) {
+      const fileId = match[1];
+      const arrStart = match.index + match[0].length - 1;
+      const arrEnd = code.lastIndexOf('];');
+      if (arrEnd > arrStart) {
+        try {
+          const arr = JSON.parse(code.slice(arrStart, arrEnd + 1));
+          const out = { [fileId]: arr };
+          if (code.includes(`'delta:${fileId}'`) || code.includes(`"delta:${fileId}"`)) {
+            out[`delta:${fileId}`] = true;
+          }
+          return out;
+        } catch {
+          // 폴백: 아래 vm 평가 수행
+        }
+      }
+    }
+  }
+  const ctx = { window: {} };
+  vm.runInNewContext(code, ctx, { filename: filePath });
+  return ctx.window.__RAW_CHAPTER_DATA || {};
+}
+
+function getBookBundle(work) {
+  const bundlePath = path.join(DATA_DIR, `data-book${work.name}.js`);
+  if (!fs.existsSync(bundlePath)) return null;
+  if (bookBundleCache.has(bundlePath)) return bookBundleCache.get(bundlePath);
+  const data = evalRawChapterFile(bundlePath);
+  bookBundleCache.set(bundlePath, data);
+  return data;
+}
+
+/**
+ * 특정 (work, book)의 현재 행 배열과 저장 모드(delta vs full)를 로드한다.
+ * shell.html의 loadChapterScript() 병합 규칙과 100% 동일하게 동작한다.
+ */
+function loadChapterState(meta, work, book) {
+  const fileId = meta.getFileId(work, book);
+  const linePath = path.join(DATA_DIR, `${fileId}.js`);
+  const hasLineFile = fs.existsSync(linePath);
+
+  const bundle = getBookBundle(work);
+  const bundleRows = bundle && Array.isArray(bundle[fileId]) ? bundle[fileId] : null;
+
+  let lineRows = null;
+  let existingIsDelta = false;
+  if (hasLineFile) {
+    const raw = evalRawChapterFile(linePath);
+    existingIsDelta = Boolean(raw[`delta:${fileId}`]);
+    if (Array.isArray(raw[fileId])) {
+      lineRows = raw[fileId];
+    }
+  }
+
+  let rows = [];
+  if (bundleRows && lineRows) {
+    // 원문 묶음(bundle) 위에 장 파일(lineRows)의 완성 행을 덮어씀
+    const byRef = new Map(bundleRows.map(r => [r.ref, r]));
+    for (const r of lineRows) {
+      if (!r || !r.ref) continue;
+      if (!r.plain || !byRef.has(r.ref)) {
+        byRef.set(r.ref, r);
+      }
+    }
+    rows = Array.from(byRef.values()).sort((a, b) => refLineNo(a.ref) - refLineNo(b.ref));
+  } else if (lineRows) {
+    rows = lineRows.slice();
+  } else if (bundleRows) {
+    rows = bundleRows.slice();
+  }
+
+  // 저장 형식 결정:
+  // - data-book 번들이 있고 (장 파일이 아직 없거나 기존 장 파일이 delta 형식)이면 delta 모드로 저장
+  // - 그 외(번들 없는 Iliad/Cid/Sanguo/Meta1 또는 이미 전체 배열이 들어있는 장 파일)는 full 모드로 저장
+  const useDeltaMode = Boolean(bundleRows && (!hasLineFile || existingIsDelta));
+
+  return {
+    fileId,
+    linePath,
+    hasLineFile,
+    hasBundle: Boolean(bundleRows),
+    existingIsDelta,
+    useDeltaMode,
+    rows,
+  };
+}
+
+/**
+ * Atomic Write + node --check 문법 검증
+ * 1) data/<fileId>.tmp.js 에 기록
+ * 2) node --check 로 JS 문법 검증 (실패 시 .tmp.js 삭제 후 예외 throw, 기존 파일 무손상)
+ * 3) fs.renameSync 로 원자적 교체
+ */
+function atomicWriteJsFile(finalPath, jsContent) {
+  const dir = path.dirname(finalPath);
+  const base = path.basename(finalPath, '.js');
+  const tmpPath = path.join(dir, `${base}.tmp.js`);
+  fs.writeFileSync(tmpPath, jsContent, 'utf8');
+  try {
+    execFileSync(process.execPath, ['--check', tmpPath], {
+      stdio: 'pipe',
+      timeout: 30_000,
+    });
+  } catch (err) {
+    try { fs.unlinkSync(tmpPath); } catch (_) {}
+    const stderr = err?.stderr ? String(err.stderr).trim() : err.message;
+    throw new Error(`node --check 문법 검증 실패 (${path.basename(finalPath)}): ${stderr}`);
+  }
+  fs.renameSync(tmpPath, finalPath);
+}
+
+function saveChapterState(chapterState) {
+  const { fileId, linePath, useDeltaMode, rows } = chapterState;
+  const sorted = rows.slice().sort((a, b) => refLineNo(a.ref) - refLineNo(b.ref));
+
+  let jsContent;
+  if (useDeltaMode) {
+    // delta 모드: 완성된(!plain) 행만 저장 -> 미완성/실패 행은 data-book*.js의 plain:true 상태로 유지
+    const codedOnly = sorted.filter(r => isRowCoded(r));
+    const jsonStr = JSON.stringify(codedOnly, null, 1);
+    jsContent =
+      `window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};\n` +
+      `window.__RAW_CHAPTER_DATA['delta:${fileId}'] = true;\n` +
+      `window.__RAW_CHAPTER_DATA['${fileId}'] = ${jsonStr};\n`;
+  } else {
+    // full 모드: 완성 행 + 미완성(plain:true) 행 전체를 정렬 보존
+    const jsonStr = JSON.stringify(sorted, null, 1);
+    jsContent =
+      `window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};\n` +
+      `window.__RAW_CHAPTER_DATA['${fileId}'] = ${jsonStr};\n`;
+  }
+
+  atomicWriteJsFile(linePath, jsContent);
+}
+
+function atomicWriteJson(filePath, obj) {
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  const tmpPath = `${filePath}.tmp.json`;
+  fs.writeFileSync(tmpPath, JSON.stringify(obj, null, 2) + '\n', 'utf8');
+  fs.renameSync(tmpPath, filePath);
+}
+
+function readJsonSafe(filePath, fallback) {
+  if (!fs.existsSync(filePath)) return fallback;
+  try {
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch {
+    return fallback;
+  }
+}
+
+// ============================================================================
+// 5. herodotus-tools.js 통합 검증 엔진
+//    (checkRef, sents, BANNED 필터, principalParts 6/4슬롯, 실명 서지 인용)
+// ============================================================================
+const BANNED = {
+  // 필수 필드 전체가 이 값이면 불완전(Hard Error)으로 차단
+  hardPlaceholders: new Set([
+    '', '-', '--', '—', '–', '...', '…', 'n/a', 'na', 'null', 'undefined', 'none',
+    '없음', '해당없음', '해당 없음', '미상', '(미상)', '미정', 'tbd', 'todo', '?',
+  ]),
+  // 통사/배경 필드에 복붙·생략 성의없는 표현이 나오면 차단(Hard Error)
+  lazyCopy: [
+    /^나머지는\s*비슷/i,
+    /^위와\s*같음\.?$/i,
+    /^동일함\.?$/i,
+    /^상동\.?$/i,
+    /^생략\.?$/i,
+  ],
+  // 서지 인용 익명화 표현 (Soft 경고 -> .review-notes.json 기록)
+  anonymousCitation: [
+    /학자들에\s*따르면/,
+    /학자들은\s*(?:보통|대체로|일반적으로)?/,
+    /일설에는/,
+    /일부\s*학설에\s*따르면/,
+    /일부\s*연구자들은/,
+    /학계에서는/,
+    /전통적으로\s*여겨/,
+    /according\s+to\s+(?:some\s+)?scholars/i,
+    /scholars\s+(?:say|believe|argue)/i,
+  ],
+  // 현재 비활성화 필드 (§A-5)
+  disabledRowFields: ['meter'],
+};
+
+// 언어별 지정 서지(실명 인용 검사 정규식)
+const NAMED_CITATIONS = {
+  greek: /\b(LSJ|Liddell|Chantraine|DELG|Beekes|EDG|Frisk|GEW|Smyth|BDAG|Muraoka|Denniston|Kühner|Goodwin|Cunliffe|Autenrieth|West|Kirk|Leaf|Janko)\b/i,
+  latin: /\b(OLD|Oxford Latin|de Vaan|EDL|Ernout|Meillet|DELL|Lewis|Short|TLL|Pinkster|Woodcock|Gildersleeve|Walde|Hofmann|Blaise|Tarrant)\b/i,
+  hebrew: /\b(HALOT|BDB|Brown-Driver-Briggs|Joüon|Jouon|Muraoka|Gesenius|GKC|Waltke|O'Connor|TWOT|TDOT|Koehler|Baumgartner|Bauer-Leander)\b/i,
+  romance_es: /\b(Corominas|DCECH|Penny|Menéndez Pidal|Menendez Pidal|DRAE|RAE|Alvar|Lapesa)\b/i,
+  romance_pt: /\b(Houaiss|Machado|DELP|Cunha|DELPu|Nascentes|Bueno|Vázquez Cuesta|Said Ali)\b/i,
+  chinese: /(說文解字|설문해자|허신|許慎|Baxter|Sagart|Schuessler|廣韻|광운|高明|古文字類編|고문자유편|Karlgren|칼그렌|王力|왕력|段玉裁|단옥재|집운|集韻|옥편|玉篇)/i,
+};
+
+// 그리스어 기능어 판정 (iliad_prompt_v6.md §5.3/§5.4: 기능어는 syntax/background 각 2문장 허용)
+const GREEK_FUNC_POS = new Set(['관사', '전치사', '접속사', '소사', '불변화사', '정관사', '접속사(불변화사)']);
+const GREEK_FUNC_WORDS = new Set(['καί', 'καὶ', 'δέ', 'δὲ', 'δʼ', "δ'", 'μέν', 'μὲν', 'γάρ', 'γὰρ', 'οὐ', 'οὐκ', 'οὐχ', 'ἀλλά', 'ἀλλὰ', 'ἀλλʼ', "ἀλλ'", 'ἄρα', 'ἄρ', 'ῥα', 'δή', 'δὴ', 'τε', 'τέ', 'τʼ', "τ'"]);
+
+function isGreekFunctionWord(w) {
+  const pos = String(w.pos || '').trim();
+  if (GREEK_FUNC_POS.has(pos)) return true;
+  const gClean = String(w.g || '').replace(/[.,;·:!?«»"'()[\]]/g, '').trim().toLowerCase();
+  const lemmaClean = String(w.lemma || '').split(/[,(\s]/)[0].trim().toLowerCase();
+  return GREEK_FUNC_WORDS.has(gClean) || GREEK_FUNC_WORDS.has(lemmaClean);
+}
+
+/**
+ * 한국어/다국어 문장 수 계산 (herodotus-tools.js sents() 통합)
+ * 약어(e.g., sg., nom., aor., Pl., Il. 등)와 장절 숫자(1.1, 1.76.1)에 속지 않고 실제 문장 수를 센다.
+ */
+function sents(text) {
+  if (typeof text !== 'string') return 0;
+  let s = text.trim();
+  if (!s) return 0;
+
+  // 괄호 안 형식표기([PRED ...], [CP ...]) 내부 마침표/줄임표 마스킹
+  s = s.replace(/\[[^\]]*\]/g, m => m.replace(/[.!?]/g, '_'));
+  // 숫자.숫자 (예: 1.76.1, §1.2) 마스킹
+  s = s.replace(/\d+\.\d+(?:\.\d+)*/g, 'NUM');
+  // 줄임표(...) 마스킹
+  s = s.replace(/\.{2,}/g, '…');
+  // 학술/문법 약어 마침표 마스킹
+  s = s.replace(
+    /\b(e\.g|i\.e|cf|ca|vs|etc|al|ff|sg|pl|du|nom|gen|dat|acc|voc|abl|loc|inst|act|mid|pass|mp|ind|subj|opt|imp|part|ptc|inf|pres|impf|fut|aor|perf|plup|futperf|1st|2nd|3rd|m|f|n|conj|adv|prep|pron|art|neg|coord|subord|qal|niph|piel|pual|hiph|hoph|hitp|Hom|Il|Od|Hdt|Pl|Arist|Soph|Thuc|Verg|Aen|Ov|Met|Caes|Cic|Hor|Aug|Gen|Exod|Matt|Mark|Luke|John|Rom|Cor|LXX|Vulg)\./gi,
+    '$1_'
+  );
+
+  // 한국어 종결어미 + 문장부호 또는 일반 마침표/물음표/느낌표 기준 분리
+  const parts = s
+    .split(/(?:[.!?]+(?:\s+|$)|(?<=[다요음함임됨라까냐지])\.(?:\s*|$))/)
+    .map(p => p.trim())
+    .filter(p => p.length >= 2);
+  return parts.length;
+}
+
+/**
+ * ref 무결성 검증 (herodotus-tools.js checkRef() 통합)
+ */
+function checkRef(row, expectedRef) {
+  if (!row || typeof row.ref !== 'string') {
+    return { ok: false, reason: 'ref 필드가 문자열이 아님' };
+  }
+  const actual = row.ref.trim();
+  const expected = String(expectedRef || '').trim();
+  if (actual !== expected) {
+    return { ok: false, reason: `ref 불일치 (기대: "${expected}", 실제: "${actual}")` };
+  }
+  if (!/\d+$/.test(actual)) {
+    return { ok: false, reason: `ref 끝이 숫자가 아님 ("${actual}")` };
+  }
+  if (/\d+\s*[-–/]\s*\d+\s*$/.test(actual) || /[(\[]/.test(actual)) {
+    return { ok: false, reason: `ref에 금지된 범위/괄호 표기 포함 ("${actual}")` };
+  }
+  return { ok: true };
+}
+
+/**
+ * 동사 파생형 판정 (정동사·분사·부정사·명령법·접속법·희구법 등)
+ */
+function isVerbDerived(w) {
+  const pos = String(w.pos || '').trim();
+  const parse = String(w.parse || '').toLowerCase();
+  if (/(동사|분사|부정사)/.test(pos)) return true;
+  if (/\b(ind|subj|opt|imp|inf|part|ptc|ger|gerund|supine)\b/.test(parse)) return true;
+  if (/\b(aor|impf|fut|perf|plup|futperf)\b/.test(parse) && /\b(act|mid|pass|mp|dep)\b/.test(parse)) return true;
+  return false;
+}
+
+/**
+ * principalParts 검증 (그리스어 6슬롯 / 라틴어 4슬롯 / 히브리어·로망스어·중국어 생략)
+ */
+function validatePrincipalParts(w, langGroup) {
+  if (langGroup === 'hebrew' || langGroup === 'romance_es' || langGroup === 'romance_pt' || langGroup === 'chinese') {
+    if ('principalParts' in w) {
+      delete w.principalParts;
+      return { ok: true, soft: `${langGroup} 스키마에서 금지된 principalParts 필드를 자동 제거함` };
+    }
+    return { ok: true };
+  }
+
+  const expectedSlots = langGroup === 'greek' ? 6 : 4;
+  const verbLike = isVerbDerived(w);
+
+  if (!verbLike) {
+    // 비동사에 불필요한 빈 principalParts가 들어온 경우 정리
+    if (w.principalParts === '' || w.principalParts === null) delete w.principalParts;
+    return { ok: true };
+  }
+
+  if (w.principalParts === undefined || w.principalParts === null || String(w.principalParts).trim() === '') {
+    return { ok: false, hard: `동사 파생형("${w.g}", pos="${w.pos}", parse="${w.parse}")에 principalParts 누락` };
+  }
+
+  // 배열로 잘못 온 경우 정규화
+  let ppStr = Array.isArray(w.principalParts)
+    ? w.principalParts.map(x => String(x || '').trim()).join(' – ')
+    : String(w.principalParts).trim();
+
+  // 구분자 분리: " – ", " — ", " - " 우선, 라틴어 4슬롯은 쉼표 구분도 허용 후 " – "로 통일
+  let slots = ppStr.split(/\s*[–—]\s*/).map(s => s.trim()).filter(Boolean);
+  if (slots.length !== expectedSlots) {
+    const byHyphen = ppStr.split(/\s+-\s+/).map(s => s.trim()).filter(Boolean);
+    if (byHyphen.length === expectedSlots) slots = byHyphen;
+  }
+  if (langGroup === 'latin' && slots.length !== expectedSlots) {
+    const byComma = ppStr.split(/\s*,\s*/).map(s => s.trim()).filter(Boolean);
+    if (byComma.length === expectedSlots) slots = byComma;
+  }
+
+  if (slots.length !== expectedSlots) {
+    return {
+      ok: false,
+      hard: `${langGroup} principalParts 슬롯 수 오류 ("${w.g}": ${slots.length}슬롯, 필요: ${expectedSlots}슬롯, 값="${ppStr}")`,
+    };
+  }
+
+  // 빈 슬롯이나 의미없는 하이픈 슬롯 차단 ("(미상)"은 허용)
+  for (const sl of slots) {
+    if (!sl || sl === '-' || sl === '—' || sl === '–') {
+      return {
+        ok: false,
+        hard: `principalParts 내 빈/하이픈 슬롯 발견 ("${w.g}": "${ppStr}") — 미상 슬롯은 "(미상)"이어야 함`,
+      };
+    }
+  }
+
+  // 표준 " – " 구분자로 정규화
+  w.principalParts = slots.join(' – ');
+  return { ok: true };
+}
+
+function hasFormalSyntaxNotation(syntaxText) {
+  if (!syntaxText) return false;
+  return /(\[(?:PRED|CP|TP|DP|NP|VP|PP|IP|vP|C'|T'|HEAD|SUBJ|OBJ|ADJUNCT|COMP|OBL|Spec|AppP|GenP|XP)|≫|>>|<NP|<SUBJ|<OBJ|\bAVM\b|\bt[ᵢⱼ_])/i.test(syntaxText);
+}
+
+function isEtymologyCrossRef(text) {
+  if (!text) return false;
+  return /항목\s*참조|위\s*항목\s*참조|\(참조\)/.test(text);
+}
+
+function isHardPlaceholder(val) {
+  if (val === undefined || val === null) return true;
+  const s = String(val).trim().toLowerCase();
+  return BANNED.hardPlaceholders.has(s);
+}
+
+/**
+ * 행(row) 전체 검증:
+ * - hardErrors.length > 0 -> 절대 저장 금지! plain: true로 남겨 다음 실행 때 재처리
+ * - hardErrors.length === 0 && softWarnings.length > 0 -> 관대한 저장 + .review-notes.json 기록
+ */
+function validateRow(rawRow, sourceRow, work) {
+  const hardErrors = [];
+  const softWarnings = [];
+
+  if (!rawRow || typeof rawRow !== 'object') {
+    return { ok: false, hardErrors: ['행 데이터가 객체가 아님'], softWarnings, cleanedRow: null };
+  }
+
+  // 1) ref 검증
+  const refRes = checkRef(rawRow, sourceRow.ref);
+  if (!refRes.ok) hardErrors.push(refRes.reason);
+
+  // 2) trans 검증
+  const trans = typeof rawRow.trans === 'string' ? rawRow.trans.trim() : '';
+  if (isHardPlaceholder(trans) || trans.length < 2) {
+    hardErrors.push('trans(번역) 누락 또는 공백');
+  } else if (!/[가-힣]/.test(trans)) {
+    hardErrors.push('trans에 한국어 문장이 없음');
+  }
+
+  // 3) words 배열 존재 및 잘림(truncation) 검증
+  if (!Array.isArray(rawRow.words) || rawRow.words.length === 0) {
+    hardErrors.push('words 배열이 비어 있음');
+    return { ok: false, hardErrors, softWarnings, cleanedRow: null };
+  }
+
+  const srcWordCount = Array.isArray(sourceRow.words) ? sourceRow.words.length : 0;
+  if (work.langGroup !== 'chinese' && srcWordCount >= 4) {
+    const minExpected = Math.max(2, Math.floor(srcWordCount * 0.6));
+    if (rawRow.words.length < minExpected) {
+      hardErrors.push(`토큰 잘림 의심: 원문 ${srcWordCount}단어 대비 응답 ${rawRow.words.length}단어`);
+    }
+  }
+
+  const lang = work.langGroup;
+  const isGroupB = lang === 'chinese';
+  const cleanedWords = [];
+
+  for (let idx = 0; idx < rawRow.words.length; idx++) {
+    const srcW = rawRow.words[idx];
+    if (!srcW || typeof srcW !== 'object') {
+      hardErrors.push(`words[${idx}]가 객체가 아님`);
+      continue;
+    }
+
+    // 문자열 정규화 (shell.html normalizeWordFields 규칙과 정합)
+    const w = {};
+    for (const [k, v] of Object.entries(srcW)) {
+      if (v === undefined || v === null) continue;
+      if (k === 'principalParts' && Array.isArray(v)) {
+        w[k] = v.map(x => String(x ?? '').trim()).filter(Boolean).join(' – ');
+      } else if (typeof v === 'string') {
+        w[k] = v.trim();
+      } else if (typeof v === 'number' || typeof v === 'boolean') {
+        w[k] = k === 'freq_prose' ? v : String(v);
+      } else if (Array.isArray(v)) {
+        w[k] = v.map(x => String(x ?? '').trim()).filter(Boolean).join(', ');
+      } else {
+        w[k] = JSON.stringify(v);
+      }
+    }
+
+    const wLabel = w.g || `words[${idx}]`;
+
+    // 언어 그룹별 스키마 엄수 및 필수 필드 검사
+    if (isGroupB) {
+      // 그룹 B (문언문/삼국지연의): g, pos, lemma, pinyin, kr_reading, syntax, meaning, background, etymology, simplified
+      const forbiddenB = ['parse', 'gloss_en', 'gloss_kr', 'principalParts', 'root'];
+      for (const fk of forbiddenB) {
+        if (fk in w) {
+          delete w[fk];
+          softWarnings.push({ word: wLabel, code: 'FORBIDDEN_FIELD_STRIPPED', message: `그룹 B 금지 필드(${fk}) 제거` });
+        }
+      }
+      const reqB = ['g', 'pos', 'lemma', 'pinyin', 'kr_reading', 'syntax', 'meaning', 'background', 'etymology', 'simplified'];
+      for (const rk of reqB) {
+        if (isHardPlaceholder(w[rk])) {
+          hardErrors.push(`"${wLabel}" 필수 필드 누락/공백: ${rk}`);
+        }
+      }
+    } else {
+      // 그룹 A (그리스어·라틴어·히브리어·로망스어)
+      const forbiddenA = ['pinyin', 'kr_reading', 'meaning', 'simplified'];
+      for (const fk of forbiddenA) {
+        if (fk in w) {
+          delete w[fk];
+          softWarnings.push({ word: wLabel, code: 'FORBIDDEN_FIELD_STRIPPED', message: `그룹 A 금지 필드(${fk}) 제거` });
+        }
+      }
+      if (lang !== 'hebrew' && 'root' in w) {
+        delete w.root;
+        softWarnings.push({ word: wLabel, code: 'FORBIDDEN_FIELD_STRIPPED', message: `비히브리어 금지 필드(root) 제거` });
+      }
+
+      const reqA = ['g', 'pos', 'lemma', 'parse', 'gloss_kr', 'gloss_en', 'syntax', 'background', 'etymology'];
+      if (lang === 'hebrew') reqA.push('root');
+      for (const rk of reqA) {
+        if (isHardPlaceholder(w[rk])) {
+          hardErrors.push(`"${wLabel}" 필수 필드 누락/공백: ${rk}`);
+        }
+      }
+
+      // principalParts 검사 (그리스어 6슬롯, 라틴어 4슬롯, 히브리어/로망스어 생략)
+      const ppRes = validatePrincipalParts(w, lang);
+      if (!ppRes.ok && ppRes.hard) {
+        hardErrors.push(ppRes.hard);
+      } else if (ppRes.soft) {
+        softWarnings.push({ word: wLabel, code: 'PPARTS_CLEANED', message: ppRes.soft });
+      }
+    }
+
+    // 복붙/성의없는 생략 차단 (Hard Error)
+    for (const field of ['syntax', 'background']) {
+      const val = w[field] || '';
+      if (BANNED.lazyCopy.some(re => re.test(val))) {
+        hardErrors.push(`"${wLabel}" ${field}에 금지된 생략 표현("${val}")`);
+      }
+    }
+
+    // --- 이하 Soft 경고 (저장 허용 + data/.review-notes.json 기록) ---
+    const isFuncGrc = lang === 'greek' && isGreekFunctionWord(w);
+    const minSyntax = isFuncGrc ? 2 : 3;
+    const minBg = isFuncGrc ? 2 : 3;
+    const minEtym = 4;
+
+    const synSents = sents(w.syntax);
+    if (w.syntax && synSents < minSyntax) {
+      softWarnings.push({ word: wLabel, code: 'SYNTAX_SENTS', message: `syntax ${synSents}문장 (기준 ≥${minSyntax})` });
+    }
+    if (w.syntax && !hasFormalSyntaxNotation(w.syntax)) {
+      softWarnings.push({ word: wLabel, code: 'SYNTAX_FORMAL', message: 'syntax에 형식 표기(AVM/괄호트리/OT/HPSG) 미검출' });
+    }
+
+    const bgSents = sents(w.background);
+    if (w.background && bgSents < minBg) {
+      softWarnings.push({ word: wLabel, code: 'BG_SENTS', message: `background ${bgSents}문장 (기준 ≥${minBg})` });
+    }
+
+    const etym = w.etymology || '';
+    const isCrossRef = isEtymologyCrossRef(etym);
+    if (etym && !isCrossRef) {
+      const etymSents = sents(etym);
+      if (etymSents < minEtym) {
+        softWarnings.push({ word: wLabel, code: 'ETYM_SENTS', message: `etymology ${etymSents}문장 (기준 ≥${minEtym})` });
+      }
+      const citeRe = NAMED_CITATIONS[lang];
+      const combined = `${etym} ${w.syntax || ''}`;
+      if (citeRe && !citeRe.test(combined)) {
+        softWarnings.push({ word: wLabel, code: 'NO_NAMED_CITATION', message: `${lang} 지정 서지 실명 인용 미검출` });
+      }
+    }
+
+    // 익명 서지 인용 필터 (BANNED.anonymousCitation)
+    for (const re of BANNED.anonymousCitation) {
+      if (re.test(etym) || re.test(w.syntax || '')) {
+        softWarnings.push({ word: wLabel, code: 'BANNED_ANON_CITE', message: `익명 학설 표현 감지: ${re.source}` });
+        break;
+      }
+    }
+
+    // 한국어 서술 체크
+    for (const f of ['syntax', 'background', 'etymology']) {
+      if (w[f] && !/[가-힣]/.test(w[f])) {
+        softWarnings.push({ word: wLabel, code: 'NON_KOREAN_PROSE', message: `${f}에 한국어 미포함` });
+      }
+    }
+
+    // 지정된 필드 순서대로 재조립
+    cleanedWords.push(reorderWordFields(w, lang));
+  }
+
+  if (hardErrors.length > 0) {
+    return { ok: false, hardErrors, softWarnings, cleanedRow: null };
+  }
+
+  const cleanedRow = {
+    ref: sourceRow.ref,
+    trans,
+  };
+  if (typeof rawRow.textcrit === 'string' && rawRow.textcrit.trim() && !isHardPlaceholder(rawRow.textcrit)) {
+    cleanedRow.textcrit = rawRow.textcrit.trim();
+  }
+  // meter 필드는 §A-5에 따라 비활성화 상태이므로 절대 넣지 않음
+  cleanedRow.words = cleanedWords;
+
+  return { ok: true, hardErrors: [], softWarnings, cleanedRow };
+}
+
+function reorderWordFields(w, lang) {
+  const order = lang === 'chinese'
+    ? ['g', 'pos', 'lemma', 'pinyin', 'kr_reading', 'syntax', 'meaning', 'background', 'etymology', 'simplified']
+    : lang === 'hebrew'
+      ? ['g', 'pos', 'lemma', 'root', 'parse', 'gloss_kr', 'gloss_en', 'syntax', 'background', 'etymology']
+      : (lang === 'romance_es' || lang === 'romance_pt')
+        ? ['g', 'pos', 'lemma', 'parse', 'gloss_kr', 'gloss_en', 'syntax', 'background', 'etymology']
+        : ['g', 'pos', 'lemma', 'principalParts', 'parse', 'gloss_kr', 'gloss_en', 'syntax', 'background', 'etymology'];
+
+  const out = {};
+  for (const k of order) {
+    if (w[k] !== undefined) out[k] = w[k];
+  }
+  if (w.freq_prose !== undefined) out.freq_prose = w.freq_prose;
+  return out;
+}
+
+// ============================================================================
+// 6. 언어별 시스템 프롬프트 생성 (32K 미만, Explicit Context Caching 미사용)
+// ============================================================================
+function buildSystemPrompt(work) {
+  const commonHeader = `너는 고전문헌학·역사언어학 박사과정(Oxford DPhil) 수준의 원문 분석 전문가다.
+반드시 순수 JSON 배열만 출력하라(마크다운 코드펜스·설명·인사 금지).
+입력으로 주어지는 각 행(절)을 빠짐없이 1:1로 대응하는 JSON 객체 배열로 반환하며, 각 행의 "ref"는 입력과 한 글자도 틀리지 않게 그대로 복사한다.
+모든 서술형 필드(trans, syntax, background, etymology, gloss_kr/meaning)는 예외 없이 한국어 문장으로만 작성한다(원문 문자, 재구형, 동계어 형태, 서지 저작명, LFG/OT/HPSG 형식표기만 예외).
+"meter" 필드는 현재 비활성화 상태이므로 절대 생성하지 않는다.
+관사·전치사·접속사·소사 같은 기능어도 절대 빈 값("", null, "-", "해당없음")이나 한두 단어로 때우지 않는다.
+서지 인용 시 "학자들에 따르면", "일설에는" 같은 익명 표현을 금지하고 반드시 언어별 지정 서지를 실명으로 인용하되, 쪽수·항목번호는 절대 날조하지 않는다.
+작품 정보: ${work.label} (${work.dialectNote})`;
+
+  if (work.langGroup === 'greek') {
+    return `${commonHeader}
+
+[그리스어 스키마 — iliad_prompt_v6.md 준수]
+행 객체: { "ref": "<입력 ref 그대로>", "trans": "자연스러운 한국어 문어체 번역", "words": [ ... ] } (사본 이문 특기사항 있을 때만 선택 필드 "textcrit")
+단어 객체 필드 순서: g, pos, lemma, principalParts(동사 파생형만), parse, gloss_kr, gloss_en, syntax, background, etymology
+- g: 입력 원문 형태 그대로 보존(악센트·기식·엘리전·대소문자 유지). 구두점은 단어에 포함하지 않거나 입력 토큰을 존중.
+- pos: 명사, 명사(고유), 명사(부칭), 동사, 분사, 부정사, 형용사, 부사, 대명사, 관사, 전치사, 접속사, 소사, 수사, 감탄사 중 선택.
+- lemma: 명사 "μῆνις, μήνιδος, ἡ" / 형용사 "αἰνός, αἰνή, αἰνόν" / 동사 현재 1인칭 단수 "ἀείδω" (방언형은 괄호 병기).
+- principalParts: 정동사·분사·부정사·명령법·접속법·희구법 등 **동사에서 파생된 모든 형태에 필수**.
+  반드시 정확히 6슬롯을 " – "로 구분한 한 줄 문자열: 현재 – 미래 – 부정과거능동 – 완료능동 – 완료중/수동 – 부정과거수동.
+  미확인 슬롯은 생략하지 말고 "(미상)"으로 채워 6슬롯을 유지한다. 비동사에는 필드를 생략한다.
+- parse: 영어 약어 점 구분(끝에 점). 정동사 "3rd.sg.aor.subj.act.", 명사/형용사/대명사/관사 "sg.acc.f.", 분사 "pres.act.part.sg.nom.m.", 부정사 "aor.act.inf.", 불변화사 "coord.conj."/"prep.+gen." 등. 방언 이례형은 영어 괄호주 병기.
+- syntax: 3문장 이상(기능어 관사·전치사·접속사·소사 및 καί/δέ/μέν/γάρ/οὐ/ἀλλά/ἄρα/δή는 2문장 이상). 문학 해석 금지. LFG/생성문법/OT/HPSG/화용론 중 1개 이상 실제 적용 + 반드시 형식 표기 1개 이상 포함(예: [PRED 'ἀείδω<SUBJ,OBJ>', ...], [CP ... [VP ...]]).
+- background: 3문장 이상(위 기능어는 2문장 이상). 장면·인물·서사·수사적 효과 중심.
+- etymology: 4문장 이상, 4요소 순서(①PIE 재구형 *h₁/*h₂/*h₃·애블라우트 등급 또는 선그리스어 기층 ②서로 다른 언어 동계어 ≥2개 ③구체적 음운·의미 변화 예시 ④현대어 흔적 또는 "직접 남은 형태 미확인").
+  반드시 실명 인용 ≥1회: LSJ, Chantraine(DELG), Beekes(EDG), Frisk(GEW), BDAG, Muraoka 중 선택. 같은 응답 내 재등장 표제어는 "(○○ 항목 참조)" 가능.`;
+  }
+
+  if (work.langGroup === 'latin') {
+    return `${commonHeader}
+
+[라틴어 스키마 — classics_data_generation_prompt.md 그룹 A 준수]
+행 객체: { "ref": "<입력 ref 그대로>", "trans": "자연스러운 한국어 문어체 번역", "words": [ ... ] } (선택: "textcrit")
+단어 객체 필드 순서: g, pos, lemma, principalParts(동사 파생형만), parse, gloss_kr, gloss_en, syntax, background, etymology
+- lemma: 명사 주격·속격·성 / 형용사 "novus, -a, -um" / 동사 현재 1인칭 단수.
+- principalParts: 정동사·분사·부정사·동명사·동형용사 등 **동사에서 파생된 모든 형태에 필수**.
+  반드시 정확히 4슬롯을 " – "로 구분한 한 줄 문자열: 현재1인칭 – 부정사 – 완료1인칭 – 목적분사/과거분사.
+  미확인 슬롯은 "(미상)"으로 채워 4슬롯 유지. 비동사에는 필드 생략.
+- parse: 영어 약어 점 구분(예: "3rd.sg.perf.ind.act.", "sg.abl.f.", "pres.act.part.sg.nom.m.").
+- syntax: 3문장 이상, 문학 해석 금지, LFG/생성문법/OT/HPSG 중 ≥1 적용 + 형식 표기(AVM/괄호트리/OT/HPSG) ≥1 포함.
+- background: 3문장 이상. 장면·역사·수사·서사 맥락 중심.
+- etymology: 4문장 이상, 4요소(①PIE 재구형 후두음/애블라우트 ②동계어 ≥2개 언어 ③구체 음운·의미 변화 ④현대 로망스어·영어 흔적).
+  실명 인용 ≥1회: OLD, de Vaan(EDL), Ernout-Meillet(DELL) 중 선택.`;
+  }
+
+  if (work.langGroup === 'hebrew') {
+    return `${commonHeader}
+
+[히브리어 스키마 — classics_data_generation_prompt.md §1.3 준수]
+행 객체: { "ref": "<입력 ref 그대로>", "trans": "개역성경체 한국어 번역", "words": [ ... ] }
+단어 객체 필드 순서: g, pos, lemma, root, parse, gloss_kr, gloss_en, syntax, background, etymology
+- **root**: 모든 단어에 필수! 삼자음 어근 표기(예: "ב־ר־א", "ר־א־שׁ", 불변화사는 관련 어근 또는 원형 표기).
+- **principalParts**: 히브리어에는 개념이 없으므로 절대 생성하지 않는다(필드 생략).
+- pos: 명사, 동사, 형용사, 전치사+명사, 접속사+동사, 대명사, 부사, 전치사, 접속사, 소사 등.
+- lemma: 표제형(성 표시 가능, 예: "רֵאשִׁית, רֵאשִׁית, נ׳").
+- parse: 영어 약어 점 구분. 동사 "어간.상.인칭.성.수."(예: "qal.perf.3.m.sg.", 어간 qal/niph/piel/pual/hiph/hoph/hitp, 상 perf/impf/ptc/impv/inf.cstr/inf.abs), 명사/전치사 결합형 "prep.sg.f." 등.
+- syntax: 3문장 이상, 문학·신학 해석 금지, LFG/생성문법/OT/HPSG 중 ≥1 적용 + 형식 표기(AVM/괄호트리) ≥1 포함.
+- background: 3문장 이상. 성경 서사·신학·역사적 맥락 중심.
+- etymology: 4문장 이상, 4요소(①셈조어 재구형 ②아카드어·우가릿어·아람어·아랍어 중 동계어 ≥2개 ③어간(binyan) 파생 의미분화·음운변화 ④현대 히브리어 일상표현/기도문/지명).
+  실명 인용 ≥1회: HALOT, BDB, Joüon-Muraoka 중 선택.`;
+  }
+
+  if (work.langGroup === 'romance_es' || work.langGroup === 'romance_pt') {
+    const isEs = work.langGroup === 'romance_es';
+    const citeList = isEs ? 'Corominas(DCECH), Penny' : 'Houaiss, Machado(DELP), Cunha(DELPu)';
+    const langLabel = isEs ? '고대 카스티야어(엘 시드의 노래)' : '고전 포르투갈어(우스 루지아다스)';
+    return `${commonHeader}
+
+[로망스어(${langLabel}) 스키마 — classics_data_generation_prompt.md 그룹 A 준수]
+행 객체: { "ref": "<입력 ref 그대로>", "trans": "자연스러운 한국어 문어체 번역", "words": [ ... ] }
+단어 객체 필드 순서: g, pos, lemma, parse, gloss_kr, gloss_en, syntax, background, etymology
+- **principalParts / root**: 로망스어에서는 절대 생성하지 않는다(필드 생략).
+- lemma: 근대형 대응 및 고어형 병기.
+- parse: 명사·형용사·관사는 "수.성."(예: "sg.f.", "pl.m."), 동사는 정동사 약어(예: "3rd.sg.perf.ind.act.").
+- syntax: 3문장 이상, 문학 해석 금지, LFG/생성문법/OT/HPSG 중 ≥1 적용 + 형식 표기(AVM/괄호트리) ≥1 포함.
+- background: 3문장 이상. 중세·르네상스 서사·역사·수사적 맥락 중심.
+- etymology: 4문장 이상, 4요소(①라틴어 어원형 ②타 로망스어 반사형 ≥2개 ③구체적 음운변화 예: 어두 f→h, 이중모음화, 유성음화 등 ④현대형·관용구).
+  실명 인용 ≥1회: ${citeList} 중 선택.`;
+  }
+
+  // 그룹 B: 고전 중국어 (삼국지연의)
+  return `${commonHeader}
+
+[고전 중국어(삼국지연의) 스키마 — classics_data_generation_prompt.md §2 그룹 B 준수]
+행 객체: { "ref": "<입력 ref 그대로>", "trans": "고전소설체 한국어 번역(~라, ~더라)", "words": [ ... ] }
+단어 객체 필드 순서 고정: g, pos, lemma, pinyin, kr_reading, syntax, meaning, background, etymology, simplified
+- 절대 금지 필드: parse, gloss_en, gloss_kr, principalParts, root (하나라도 넣으면 오류).
+- g: 원문 한자(번체, 형태소 단위).
+- lemma: 특별한 사전형 없으면 g와 동일.
+- pinyin: 현대 표준중국어 성조부호 병음(예: "liú", "fēn").
+- kr_reading: 훈+음(예: "나눌 분", 복합어는 쉼표 구분 "말씀 화, 말씀 설").
+- meaning: 문맥상 한국어 뜻풀이.
+- simplified: 간체자(번체와 동일해도 반드시 값 채움).
+- syntax: 3문장 이상, 문언문 어순·생략 성분·논항구조를 LFG/생성문법으로 분석 + 형식 표기(AVM 또는 괄호트리) ≥1 포함. 사상·문학 해석 금지.
+- background: 3문장 이상. 삼국지연의 서사·역사·사상적 맥락 중심.
+- etymology: 4문장 이상, 4요소(①육서 조자원리+부수/성부+갑골문/금문 ②동계 한자 ≥2개 ③자형 변천 및 상고한어 Baxter-Sagart→중고한어 廣韻→현대음 변화 ④현대 중국어/한국 한자어/일본어/성어 흔적).
+  실명 인용 ≥1회: 說文解字(허신), Baxter-Sagart, Schuessler, 廣韻, 高明(古文字類編) 중 선택.`;
+}
+
+function buildUserPrompt(work, book, batchRows) {
+  const linesText = batchRows.map(r => {
+    const tokens = Array.isArray(r.words) ? r.words.map(w => w.g).filter(Boolean) : [];
+    const joined = work.langGroup === 'chinese' ? tokens.join('') : tokens.join(' ');
+    return `- ref: "${r.ref}"\n  원문: ${joined}\n  토큰 목록(${tokens.length}): ${JSON.stringify(tokens)}`;
+  }).join('\n');
+
+  return `다음 ${work.label} ${book}${work.unit}의 ${batchRows.length}개 행을 규격에 맞춰 분석하고, 정확히 ${batchRows.length}개 객체가 담긴 JSON 배열만 출력하라.
+각 행의 "ref" 값은 입력된 문자열과 100% 일치해야 한다.
+
+${linesText}`;
+}
+
+// ============================================================================
+// 7. 요금 장부 / 검수 노트 / 진행률 관리 (3중 요금 브레이크)
+// ============================================================================
+function loadCostLedger(monthlyCapAud) {
+  const empty = {
+    usdToAud: USD_TO_AUD,
+    monthlyCapAud,
+    months: {},
+    total: { calls: 0, inputTokens: 0, cachedInputTokens: 0, outputTokens: 0, thoughtTokens: 0, costUsd: 0, costAud: 0 },
+    sessions: [],
+  };
+  const ledger = readJsonSafe(COST_LEDGER_PATH, empty);
+  if (!ledger.months) ledger.months = {};
+  if (!ledger.total) ledger.total = empty.total;
+  if (!Array.isArray(ledger.sessions)) ledger.sessions = [];
+  ledger.usdToAud = USD_TO_AUD;
+  ledger.monthlyCapAud = monthlyCapAud;
+  return ledger;
+}
+
+function getMonthBucket(ledger, monthKey) {
+  if (!ledger.months[monthKey]) {
+    ledger.months[monthKey] = {
+      calls: 0,
+      inputTokens: 0,
+      cachedInputTokens: 0,
+      outputTokens: 0,
+      thoughtTokens: 0,
+      costUsd: 0,
+      costAud: 0,
+      byModel: {},
+    };
+  }
+  return ledger.months[monthKey];
+}
+
+function calcCallCost(modelCfg, usageMetadata) {
+  const promptTokens = usageMetadata?.promptTokenCount || 0;
+  const cachedInputTokens = usageMetadata?.cachedContentTokenCount || 0;
+  const uncachedInputTokens = Math.max(0, promptTokens - cachedInputTokens);
+  const candidatesTokens = usageMetadata?.candidatesTokenCount || 0;
+  const thoughtTokens = usageMetadata?.thoughtsTokenCount || 0;
+  const outputTokens = candidatesTokens + thoughtTokens;
+
+  const costUsd =
+    (uncachedInputTokens * modelCfg.inputPer1M +
+      cachedInputTokens * modelCfg.cachedInputPer1M +
+      outputTokens * modelCfg.outputPer1M) / 1_000_000;
+  const costAud = costUsd * USD_TO_AUD;
+
+  return {
+    inputTokens: promptTokens,
+    cachedInputTokens,
+    outputTokens,
+    thoughtTokens,
+    costUsd,
+    costAud,
+  };
+}
+
+function recordUsageInLedger(ledger, monthKey, modelId, costInfo) {
+  const m = getMonthBucket(ledger, monthKey);
+  for (const target of [m, ledger.total]) {
+    target.calls += 1;
+    target.inputTokens += costInfo.inputTokens;
+    target.cachedInputTokens += costInfo.cachedInputTokens;
+    target.outputTokens += costInfo.outputTokens;
+    target.thoughtTokens += costInfo.thoughtTokens;
+    target.costUsd = Number((target.costUsd + costInfo.costUsd).toFixed(8));
+    target.costAud = Number((target.costAud + costInfo.costAud).toFixed(8));
+  }
+  if (!m.byModel[modelId]) {
+    m.byModel[modelId] = { calls: 0, inputTokens: 0, outputTokens: 0, costAud: 0 };
+  }
+  m.byModel[modelId].calls += 1;
+  m.byModel[modelId].inputTokens += costInfo.inputTokens;
+  m.byModel[modelId].outputTokens += costInfo.outputTokens;
+  m.byModel[modelId].costAud = Number((m.byModel[modelId].costAud + costInfo.costAud).toFixed(8));
+}
+
+function appendReviewNotes(notesBuffer) {
+  if (!notesBuffer.length) return;
+  const existing = readJsonSafe(REVIEW_NOTES_PATH, { updatedAt: '', totalWarnings: 0, items: [] });
+  if (!Array.isArray(existing.items)) existing.items = [];
+  existing.items.push(...notesBuffer);
+  existing.totalWarnings = existing.items.reduce((acc, it) => acc + (it.warnings?.length || 0), 0);
+  existing.updatedAt = getAuTimestamp();
+  atomicWriteJson(REVIEW_NOTES_PATH, existing);
+}
+
+function updateBuildProgress(chapterState, work, book, lastRef, sessionSavedCount) {
+  const prog = readJsonSafe(BUILD_PROGRESS_PATH, { updatedAt: '', chapters: {} });
+  if (!prog.chapters) prog.chapters = {};
+  const total = chapterState.rows.length;
+  const coded = chapterState.rows.filter(isRowCoded).length;
+  prog.updatedAt = getAuTimestamp();
+  prog.lastWork = work.key;
+  prog.lastBook = book;
+  prog.lastFileId = chapterState.fileId;
+  prog.lastRef = lastRef;
+  prog.lastSessionSaved = sessionSavedCount;
+  prog.chapters[chapterState.fileId] = {
+    workKey: work.key,
+    book,
+    total,
+    coded,
+    plain: total - coded,
+    updatedAt: prog.updatedAt,
+  };
+  atomicWriteJson(BUILD_PROGRESS_PATH, prog);
+}
+
+// ============================================================================
+// 8. Gemini REST API 호출 (재시도 0회, Explicit Caching 미사용)
+// ============================================================================
+function extractJsonFromText(text) {
+  const trimmed = String(text || '').trim();
+  // responseMimeType: application/json 이지만 방어적으로 코드펜스 제거 지원
+  const fenced = /^```(?:json)?\s*([\s\S]*?)\s*```$/i.exec(trimmed);
+  const candidate = fenced ? fenced[1].trim() : trimmed;
+  return JSON.parse(candidate);
+}
+
+async function callGeminiOnce({ apiKey, modelCfg, systemPrompt, userPrompt }) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelCfg.id)}:generateContent`;
+  const body = {
+    systemInstruction: {
+      parts: [{ text: systemPrompt }],
+    },
+    contents: [
+      {
+        role: 'user',
+        parts: [{ text: userPrompt }],
+      },
+    ],
+    generationConfig: {
+      temperature: 0.2,
+      maxOutputTokens: 32768,
+      responseMimeType: 'application/json',
+      thinkingConfig: {
+        thinkingBudget: modelCfg.thinkingBudget,
+      },
+    },
+  };
+
+  // 재시도 0회: 실패 시 즉시 반환하여 호출자가 연속 에러 카운트 처리
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'x-goog-api-key': apiKey,
+    },
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(API_TIMEOUT_MS),
+  });
+
+  const rawText = await res.text();
+  if (!res.ok) {
+    let errMsg = `HTTP ${res.status}`;
+    try {
+      const parsedErr = JSON.parse(rawText);
+      if (parsedErr?.error?.message) errMsg += `: ${parsedErr.error.message}`;
+    } catch {
+      errMsg += `: ${rawText.slice(0, 200)}`;
+    }
+    throw new Error(errMsg);
+  }
+
+  let data;
+  try {
+    data = JSON.parse(rawText);
+  } catch (e) {
+    throw new Error(`API 응답 JSON 파싱 실패: ${e.message}`);
+  }
+
+  const usage = calcCallCost(modelCfg, data.usageMetadata);
+  const cand = data.candidates?.[0];
+  const finishReason = cand?.finishReason || 'UNKNOWN';
+  const textOut = (cand?.content?.parts || [])
+    .filter(p => !p.thought && typeof p.text === 'string')
+    .map(p => p.text)
+    .join('');
+
+  return { finishReason, textOut, usage };
+}
+
+// ============================================================================
+// 9. 전 작품 현황 조회 (--status, API 호출 0회)
+// ============================================================================
+function scanWorkStatus(meta, work) {
+  let chaptersPresent = 0;
+  let totalRows = 0;
+  let codedRows = 0;
+  let plainRows = 0;
+  const chapterDetails = [];
+
+  for (let b = 1; b <= work.bookCount; b++) {
+    const st = loadChapterState(meta, work, b);
+    const total = st.rows.length;
+    if (total === 0) continue;
+    chaptersPresent += 1;
+    let coded = 0;
+    for (const r of st.rows) {
+      if (isRowCoded(r)) coded += 1;
+    }
+    const plain = total - coded;
+    totalRows += total;
+    codedRows += coded;
+    plainRows += plain;
+    chapterDetails.push({
+      book: b,
+      fileId: st.fileId,
+      mode: st.useDeltaMode ? 'delta' : 'full',
+      total,
+      coded,
+      plain,
+    });
+  }
+
+  return {
+    work,
+    chaptersPresent,
+    totalRows,
+    codedRows,
+    plainRows,
+    chapterDetails,
+  };
+}
+
+function displayWidth(str) {
+  let w = 0;
+  for (const ch of String(str)) {
+    const cp = ch.codePointAt(0);
+    // 한글·한자·전각 기호는 터미널 폭 2칸 계산
+    if (
+      (cp >= 0x1100 && cp <= 0x11ff) ||
+      (cp >= 0x3000 && cp <= 0x9fff) ||
+      (cp >= 0xac00 && cp <= 0xd7af) ||
+      (cp >= 0xff01 && cp <= 0xff60)
+    ) {
+      w += 2;
+    } else {
+      w += 1;
+    }
+  }
+  return w;
+}
+
+function padEndW(str, width) {
+  const s = String(str);
+  return s + ' '.repeat(Math.max(0, width - displayWidth(s)));
+}
+
+function padStartW(str, width) {
+  const s = String(str);
+  return ' '.repeat(Math.max(0, width - displayWidth(s))) + s;
+}
+
+function fmtNum(n) {
+  return Number(n || 0).toLocaleString('en-AU');
+}
+
+function fmtPct(part, total) {
+  if (!total) return '0.0%';
+  return ((part / total) * 100).toFixed(1) + '%';
+}
+
+function runStatus(meta, opts) {
+  const monthKey = getAuMonthKey();
+  const ledger = loadCostLedger(opts.monthlyCapAud);
+  const monthStats = getMonthBucket(ledger, monthKey);
+  const reviewNotes = readJsonSafe(REVIEW_NOTES_PATH, null);
+  const progress = readJsonSafe(BUILD_PROGRESS_PATH, null);
+
+  const apiKey = process.env.GEMINI_API_KEY || '';
+  const keyStatus = isPlaceholderApiKey(apiKey)
+    ? '미설정 (.env 파일에 실제 API 키 입력 필요)'
+    : `설정됨 (길이 ${apiKey.length}자, 앞4자=${apiKey.slice(0, 4)}****)`;
+
+  const activeModel = opts.quality ? MODELS.quality : MODELS.lite;
+
+  console.log('========================================================================================');
+  console.log(' 서재(Seojae) 전 작품 데이터 자동화 현황 (--status · 유료 API 호출 0회)');
+  console.log('========================================================================================');
+  console.log(` 기준 시각 : ${getAuTimestamp()}`);
+  console.log(` API 키    : ${keyStatus}`);
+  console.log(` 기본 모델 : ${MODELS.lite.id} (입력 $${MODELS.lite.inputPer1M}/1M, 출력 $${MODELS.lite.outputPer1M}/1M)`);
+  console.log(` 고품질    : ${MODELS.quality.id} (--quality, 입력 $${MODELS.quality.inputPer1M}/1M, 출력 $${MODELS.quality.outputPer1M}/1M)`);
+  console.log(` 실행 설정 : 배치 ${opts.batchSize}행 × 병렬 ${opts.concurrency} × 재시도 ${MAX_RETRIES}회 (Explicit Caching OFF)`);
+  console.log(` 요금 한도 : 1회 A$${opts.maxAud.toFixed(2)} | 월 누적(${monthKey}) A$${monthStats.costAud.toFixed(4)} / A$${opts.monthlyCapAud.toFixed(2)} (1 USD = ${USD_TO_AUD} AUD)`);
+  if (progress?.lastRef) {
+    console.log(` 최근 재개 : ${progress.lastWork} ${progress.lastBook}권 (${progress.lastRef}) @ ${progress.updatedAt}`);
+  }
+  if (reviewNotes) {
+    console.log(` 검수 노트 : ${fmtNum(reviewNotes.items?.length || 0)}행 / Soft 경고 ${fmtNum(reviewNotes.totalWarnings || 0)}건 (data/.review-notes.json)`);
+  }
+  console.log('----------------------------------------------------------------------------------------');
+
+  const targetWorks = opts.works
+    ? meta.works.filter(w => opts.works.includes(w.key))
+    : meta.works;
+
+  if (targetWorks.length === 0) {
+    console.log(`[알림] 일치하는 작품 키가 없습니다: ${opts.works?.join(', ')}`);
+    return;
+  }
+
+  const scanned = targetWorks.map(w => scanWorkStatus(meta, w));
+
+  // 핵심 6대 작품 개별 표시
+  const coreItems = scanned.filter(s => s.work.category === 'core');
+  if (coreItems.length > 0) {
+    console.log('\n[핵심 6대 작품 현황]');
+    console.log(
+      padEndW('키', 11) +
+      padEndW('작품명', 18) +
+      padEndW('스키마', 12) +
+      padStartW('권/장', 7) +
+      padStartW('전체행', 10) +
+      padStartW('완성(!plain)', 14) +
+      padStartW('남은(plain)', 13) +
+      padStartW('진행률', 9)
+    );
+    console.log('-'.repeat(94));
+    for (const s of coreItems) {
+      const w = s.work;
+      console.log(
+        padEndW(w.key, 11) +
+        padEndW(w.label, 18) +
+        padEndW(w.langGroup, 12) +
+        padStartW(`${s.chaptersPresent}/${w.bookCount}`, 7) +
+        padStartW(fmtNum(s.totalRows), 10) +
+        padStartW(fmtNum(s.codedRows), 14) +
+        padStartW(fmtNum(s.plainRows), 13) +
+        padStartW(fmtPct(s.codedRows, s.totalRows), 9)
+      );
+    }
+  }
+
+  // 확장 작품 카테고리별 요약
+  const extItems = scanned.filter(s => s.work.category !== 'core');
+  if (extItems.length > 0) {
+    const byCat = new Map();
+    for (const s of extItems) {
+      const k = s.work.category;
+      if (!byCat.has(k)) {
+        byCat.set(k, { label: s.work.categoryLabel, works: 0, chapters: 0, total: 0, coded: 0, plain: 0, inProgress: [] });
+      }
+      const c = byCat.get(k);
+      c.works += 1;
+      c.chapters += s.chaptersPresent;
+      c.total += s.totalRows;
+      c.coded += s.codedRows;
+      c.plain += s.plainRows;
+      if (s.codedRows > 0) c.inProgress.push(s);
+    }
+
+    console.log('\n[확장 작품 카테고리별 현황]');
+    console.log(
+      padEndW('카테고리', 34) +
+      padStartW('작품수', 8) +
+      padStartW('권/장', 8) +
+      padStartW('전체행', 10) +
+      padStartW('완성(!plain)', 14) +
+      padStartW('남은(plain)', 13) +
+      padStartW('진행률', 9)
+    );
+    console.log('-'.repeat(96));
+    for (const c of byCat.values()) {
+      console.log(
+        padEndW(c.label, 34) +
+        padStartW(fmtNum(c.works), 8) +
+        padStartW(fmtNum(c.chapters), 8) +
+        padStartW(fmtNum(c.total), 10) +
+        padStartW(fmtNum(c.coded), 14) +
+        padStartW(fmtNum(c.plain), 13) +
+        padStartW(fmtPct(c.coded, c.total), 9)
+      );
+      for (const ip of c.inProgress) {
+        console.log(
+          `  ↳ 진행 중: ${ip.work.key} (${ip.work.label}) — 완성 ${fmtNum(ip.codedRows)} / ${fmtNum(ip.totalRows)} (${fmtPct(ip.codedRows, ip.totalRows)})`
+        );
+      }
+    }
+  }
+
+  // --detail 또는 --work 지정 시 권/장별 세부 출력
+  if (opts.detail || opts.works) {
+    console.log('\n[작품·권별 세부 현황]');
+    for (const s of scanned) {
+      console.log(`\n▶ ${s.work.key} (${s.work.label}, ${s.work.langGroup}) — 완성 ${fmtNum(s.codedRows)} / ${fmtNum(s.totalRows)} (${fmtPct(s.codedRows, s.totalRows).trim()})`);
+      for (const ch of s.chapterDetails) {
+        if (opts.books && !opts.books.has(ch.book)) continue;
+        const mark = ch.plain === 0 ? '✓완료' : (ch.coded > 0 ? '◐진행' : '○대기');
+        console.log(
+          `  ${mark} ${String(ch.book).padStart(3)}${s.work.unit} [${ch.fileId}.js, ${ch.mode.padEnd(5)}] ` +
+          `완성 ${String(ch.coded).padStart(4)} / ${String(ch.total).padStart(4)} (남음 ${String(ch.plain).padStart(4)})`
+        );
+      }
+    }
+  }
+
+  // 전체 총합
+  const grandWorks = scanned.length;
+  const grandChaps = scanned.reduce((a, s) => a + s.chaptersPresent, 0);
+  const grandTotal = scanned.reduce((a, s) => a + s.totalRows, 0);
+  const grandCoded = scanned.reduce((a, s) => a + s.codedRows, 0);
+  const grandPlain = scanned.reduce((a, s) => a + s.plainRows, 0);
+
+  console.log('\n==============================================================================');
+  console.log(
+    ` 전체 합계: ${fmtNum(grandWorks)}개 작품 | ${fmtNum(grandChaps)}개 권/장 | ` +
+    `총 ${fmtNum(grandTotal)}행 | 완성 ${fmtNum(grandCoded)}행 | 남음 ${fmtNum(grandPlain)}행 (${fmtPct(grandCoded, grandTotal).trim()})`
+  );
+  console.log(` 활성 모델 선택 시 단가: ${activeModel.id} (기본 실행 예시: node scripts/master_builder.mjs --work=iliad --book=4 --max-aud=1.00)`);
+  console.log('==============================================================================');
+}
+
+// ============================================================================
+// 10. 메인 자동화 빌드 루프 (2행 배치 × 병렬 3 × 재시도 0 × 3중 브레이크)
+// ============================================================================
+async function runBuild(meta, opts) {
+  const apiKey = process.env.GEMINI_API_KEY || '';
+  if (!opts.dryRun && isPlaceholderApiKey(apiKey)) {
+    console.error('[차단] .env 파일의 GEMINI_API_KEY가 아직 설정되지 않았습니다.');
+    console.error('       프로젝트 루트의 .env 파일을 열어 실제 Google Gemini API 키를 붙여넣은 뒤 다시 실행하세요.');
+    process.exit(1);
+  }
+
+  const modelCfg = opts.quality ? MODELS.quality : MODELS.lite;
+  const monthKey = getAuMonthKey();
+  const ledger = loadCostLedger(opts.monthlyCapAud);
+  const monthBucket = getMonthBucket(ledger, monthKey);
+
+  // 시작 전 월 누적 한도 브레이크 사전 점검
+  if (!opts.dryRun && monthBucket.costAud >= opts.monthlyCapAud) {
+    console.error(`[브레이크 작동] 월 누적 한도 도달: ${monthKey} 누적 A$${monthBucket.costAud.toFixed(4)} >= A$${opts.monthlyCapAud.toFixed(2)}`);
+    process.exit(0);
+  }
+
+  const targetWorks = opts.works
+    ? meta.works.filter(w => opts.works.includes(w.key))
+    : meta.works;
+
+  if (targetWorks.length === 0) {
+    console.error(`[오류] 대상 작품을 찾을 수 없습니다: ${opts.works?.join(', ')}`);
+    process.exit(1);
+  }
+
+  let interrupted = false;
+  const onSignal = sig => {
+    if (!interrupted) {
+      interrupted = true;
+      console.log(`\n[신호 수신: ${sig}] 현재 진행 중인 웨이브 저장 후 안전 종료합니다...`);
+    }
+  };
+  process.on('SIGINT', onSignal);
+  process.on('SIGTERM', onSignal);
+
+  const sessionStart = getAuTimestamp();
+  let sessionCostAud = 0;
+  let sessionCostUsd = 0;
+  let sessionCalls = 0;
+  let sessionSavedRows = 0;
+  let sessionFailedRows = 0;
+  let sessionSoftWarnRows = 0;
+  let consecutiveErrors = 0;
+  let stopReason = '완료';
+
+  console.log('==============================================================================');
+  console.log(` 서재(Seojae) 마스터 빌더 시작 ${opts.dryRun ? '[DRY-RUN]' : ''}`);
+  console.log(` 모델: ${modelCfg.id} | 배치: ${opts.batchSize}행 × 병렬 ${opts.concurrency} | 재시도: ${MAX_RETRIES}회`);
+  console.log(` 브레이크: 1회 A$${opts.maxAud.toFixed(2)} | 월(${monthKey}) A$${monthBucket.costAud.toFixed(4)}/A$${opts.monthlyCapAud.toFixed(2)} | 연속에러 ${MAX_CONSECUTIVE_ERRORS}회`);
+  console.log('==============================================================================');
+
+  const checkBrakes = () => {
+    if (interrupted) return '사용자 중단 신호(SIGINT/SIGTERM)';
+    if (sessionSavedRows + sessionFailedRows >= opts.limit) return `행 수 제한 도달(--limit=${opts.limit})`;
+    if (!opts.dryRun) {
+      if (sessionCostAud >= opts.maxAud) {
+        return `1회 실행 요금 한도 도달 (A$${sessionCostAud.toFixed(4)} >= A$${opts.maxAud.toFixed(2)})`;
+      }
+      if (monthBucket.costAud >= opts.monthlyCapAud) {
+        return `월 누적 요금 한도 도달 (${monthKey} A$${monthBucket.costAud.toFixed(4)} >= A$${opts.monthlyCapAud.toFixed(2)})`;
+      }
+      if (consecutiveErrors >= MAX_CONSECUTIVE_ERRORS) {
+        return `연속 에러 ${consecutiveErrors}회 도달 (최대 ${MAX_CONSECUTIVE_ERRORS}회)`;
+      }
+    }
+    return null;
+  };
+
+  outerLoop:
+  for (const work of targetWorks) {
+    const systemPrompt = buildSystemPrompt(work);
+
+    for (let book = 1; book <= work.bookCount; book++) {
+      if (opts.books && !opts.books.has(book)) continue;
+
+      const brakeBeforeChapter = checkBrakes();
+      if (brakeBeforeChapter) {
+        stopReason = brakeBeforeChapter;
+        break outerLoop;
+      }
+
+      const chapterState = loadChapterState(meta, work, book);
+      if (chapterState.rows.length === 0) continue;
+
+      // 이미 완성된 행(!plain)은 100% 건너뛰고 미완성 행만 추출
+      const pendingIndices = [];
+      for (let idx = 0; idx < chapterState.rows.length; idx++) {
+        if (!isRowCoded(chapterState.rows[idx])) {
+          pendingIndices.push(idx);
+        }
+      }
+      if (pendingIndices.length === 0) continue;
+
+      console.log(
+        `\n▶ [${work.key}] ${work.label} ${book}${work.unit} (${chapterState.fileId}.js, ${chapterState.useDeltaMode ? 'delta' : 'full'}) ` +
+        `— 남은 행 ${pendingIndices.length}/${chapterState.rows.length}`
+      );
+
+      // 2행 단위 배치 생성
+      const batches = [];
+      const remainingAllowance = Math.max(0, opts.limit - (sessionSavedRows + sessionFailedRows));
+      const cappedPending = Number.isFinite(remainingAllowance)
+        ? pendingIndices.slice(0, remainingAllowance)
+        : pendingIndices;
+
+      for (let i = 0; i < cappedPending.length; i += opts.batchSize) {
+        batches.push(cappedPending.slice(i, i + opts.batchSize));
+      }
+
+      // 동시 3개 병렬 호출 웨이브 단위로 실행
+      for (let wIdx = 0; wIdx < batches.length; wIdx += opts.concurrency) {
+        const brake = checkBrakes();
+        if (brake) {
+          stopReason = brake;
+          break outerLoop;
+        }
+
+        const wave = batches.slice(wIdx, wIdx + opts.concurrency);
+
+        if (opts.dryRun) {
+          for (const batchIdxList of wave) {
+            const refs = batchIdxList.map(i => chapterState.rows[i].ref).join(', ');
+            console.log(`  [DRY-RUN] 배치 호출 예정 (${batchIdxList.length}행): ${refs}`);
+            sessionSavedRows += batchIdxList.length;
+          }
+          continue;
+        }
+
+        const wavePromises = wave.map(async batchIdxList => {
+          const sourceRows = batchIdxList.map(i => chapterState.rows[i]);
+          const userPrompt = buildUserPrompt(work, book, sourceRows);
+          try {
+            const apiRes = await callGeminiOnce({ apiKey, modelCfg, systemPrompt, userPrompt });
+            return { ok: true, batchIdxList, sourceRows, apiRes };
+          } catch (err) {
+            return { ok: false, batchIdxList, sourceRows, error: err.message || String(err) };
+          }
+        });
+
+        const waveResults = await Promise.all(wavePromises);
+        let waveDirty = false;
+        let lastSavedRef = null;
+        const waveReviewNotes = [];
+
+        for (const res of waveResults) {
+          const refSummary = res.sourceRows.map(r => r.ref).join(', ');
+
+          if (!res.ok) {
+            consecutiveErrors += 1;
+            sessionFailedRows += res.sourceRows.length;
+            console.error(`  [API 실패 · 재시도 0회] (${refSummary}) -> ${res.error} [연속에러 ${consecutiveErrors}/${MAX_CONSECUTIVE_ERRORS}]`);
+            continue;
+          }
+
+          // 토큰·요금 누적 기록 (응답을 받았으면 검증 통과 여부와 무관하게 실제 API 과금 기록)
+          const u = res.apiRes.usage;
+          sessionCalls += 1;
+          sessionCostUsd += u.costUsd;
+          sessionCostAud += u.costAud;
+          recordUsageInLedger(ledger, monthKey, modelCfg.id, u);
+
+          // 토큰 한도 잘림(MAX_TOKENS) 또는 비정상 종료 차단
+          if (res.apiRes.finishReason !== 'STOP') {
+            consecutiveErrors += 1;
+            sessionFailedRows += res.sourceRows.length;
+            console.error(
+              `  [잘림 차단 · 저장 안 함] (${refSummary}) finishReason=${res.apiRes.finishReason} ` +
+              `in=${u.inputTokens} out=${u.outputTokens} (A$${u.costAud.toFixed(5)}) -> plain:true 유지`
+            );
+            continue;
+          }
+
+          let parsed;
+          try {
+            parsed = extractJsonFromText(res.apiRes.textOut);
+          } catch (parseErr) {
+            consecutiveErrors += 1;
+            sessionFailedRows += res.sourceRows.length;
+            console.error(
+              `  [JSON 파싱 실패 · 저장 안 함] (${refSummary}) ${parseErr.message} ` +
+              `(A$${u.costAud.toFixed(5)}) -> plain:true 유지`
+            );
+            continue;
+          }
+
+          const arr = Array.isArray(parsed) ? parsed : [parsed];
+          const byRefOut = new Map();
+          for (const item of arr) {
+            if (item && typeof item.ref === 'string') {
+              byRefOut.set(item.ref.trim(), item);
+            }
+          }
+
+          let batchSavedCount = 0;
+          for (let k = 0; k < res.batchIdxList.length; k++) {
+            const rowIdx = res.batchIdxList[k];
+            const sourceRow = res.sourceRows[k];
+            const candidate = byRefOut.get(sourceRow.ref.trim()) || (arr.length === res.batchIdxList.length ? arr[k] : null);
+
+            const v = validateRow(candidate, sourceRow, work);
+            if (!v.ok) {
+              sessionFailedRows += 1;
+              console.warn(
+                `  [불완전 행 차단 -> plain:true 유지] ${sourceRow.ref}: ${v.hardErrors.slice(0, 3).join(' | ')}`
+              );
+              continue;
+            }
+
+            // 유효 행 반영 (plain 속성 없음!)
+            chapterState.rows[rowIdx] = v.cleanedRow;
+            waveDirty = true;
+            batchSavedCount += 1;
+            sessionSavedRows += 1;
+            lastSavedRef = sourceRow.ref;
+
+            if (v.softWarnings.length > 0) {
+              sessionSoftWarnRows += 1;
+              waveReviewNotes.push({
+                timestamp: getAuTimestamp(),
+                fileId: chapterState.fileId,
+                workKey: work.key,
+                book,
+                ref: sourceRow.ref,
+                model: modelCfg.id,
+                warnings: v.softWarnings,
+              });
+            }
+          }
+
+          if (batchSavedCount > 0) {
+            consecutiveErrors = 0;
+            console.log(
+              `  [저장 ${batchSavedCount}/${res.sourceRows.length}] (${refSummary}) ` +
+              `in=${u.inputTokens} out=${u.outputTokens} | A$${u.costAud.toFixed(5)} ` +
+              `(세션 A$${sessionCostAud.toFixed(4)} / 월 A$${monthBucket.costAud.toFixed(4)})`
+            );
+          } else {
+            consecutiveErrors += 1;
+            console.warn(`  [배치 전량 보류] (${refSummary}) [연속에러 ${consecutiveErrors}/${MAX_CONSECUTIVE_ERRORS}]`);
+          }
+        }
+
+        // 웨이브 단위로 Atomic Write + node --check + 장부/진행률/검수노트 갱신
+        if (waveDirty) {
+          try {
+            saveChapterState(chapterState);
+            updateBuildProgress(chapterState, work, book, lastSavedRef, sessionSavedRows);
+          } catch (writeErr) {
+            consecutiveErrors = MAX_CONSECUTIVE_ERRORS;
+            stopReason = `파일 쓰기/문법 검증 실패: ${writeErr.message}`;
+            console.error(`  [치명적 오류] ${writeErr.message}`);
+            atomicWriteJson(COST_LEDGER_PATH, ledger);
+            break outerLoop;
+          }
+        }
+
+        if (waveReviewNotes.length > 0) {
+          appendReviewNotes(waveReviewNotes);
+        }
+        atomicWriteJson(COST_LEDGER_PATH, ledger);
+      }
+    }
+  }
+
+  // 세션 종료 요약 기록
+  if (!opts.dryRun && sessionCalls > 0) {
+    ledger.sessions.push({
+      startedAt: sessionStart,
+      endedAt: getAuTimestamp(),
+      model: modelCfg.id,
+      calls: sessionCalls,
+      savedRows: sessionSavedRows,
+      failedRows: sessionFailedRows,
+      softWarnRows: sessionSoftWarnRows,
+      costUsd: Number(sessionCostUsd.toFixed(6)),
+      costAud: Number(sessionCostAud.toFixed(6)),
+      stopReason,
+    });
+    if (ledger.sessions.length > 100) {
+      ledger.sessions = ledger.sessions.slice(-100);
+    }
+    atomicWriteJson(COST_LEDGER_PATH, ledger);
+  }
+
+  console.log('\n==============================================================================');
+  console.log(` 종료 사유 : ${stopReason}`);
+  console.log(` 처리 결과 : 저장 ${sessionSavedRows}행 (Soft 경고 ${sessionSoftWarnRows}행) | 보류(plain 유지) ${sessionFailedRows}행`);
+  console.log(` 이번 비용 : A$${sessionCostAud.toFixed(4)} (US$${sessionCostUsd.toFixed(4)}) | API 호출 ${sessionCalls}회`);
+  console.log(` 월간 누적 : ${monthKey} A$${monthBucket.costAud.toFixed(4)} / A$${opts.monthlyCapAud.toFixed(2)}`);
+  console.log('==============================================================================');
+}
+
+// ============================================================================
+// 11. 엔트리포인트
+// ============================================================================
+async function main() {
+  loadDotEnv();
+  const opts = parseArgs(process.argv.slice(2));
+  if (opts.help) {
+    printHelp();
+    return;
+  }
+
+  const meta = loadShellMetadata();
+
+  if (opts.status) {
+    runStatus(meta, opts);
+    return;
+  }
+
+  await runBuild(meta, opts);
+}
+
+export {
+  MODELS,
+  USD_TO_AUD,
+  BANNED,
+  checkRef,
+  sents,
+  isVerbDerived,
+  validatePrincipalParts,
+  validateRow,
+  reorderWordFields,
+  calcCallCost,
+  atomicWriteJsFile,
+  loadShellMetadata,
+  buildSystemPrompt,
+};
+
+const isDirectRun = process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+if (isDirectRun) {
+  main().catch(err => {
+    console.error('[치명적 오류]', err);
+    process.exit(1);
+  });
+}
