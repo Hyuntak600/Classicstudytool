@@ -50,9 +50,10 @@ const DEFAULT_CONCURRENCY = 3;
 const MAX_RETRIES = 0; // 재시도 0회 직진 원칙
 const API_TIMEOUT_MS = 120_000;
 const BATCH_PRICE_MULTIPLIER = 0.5; // Gemini Batch API 공식 50% 할인
+const BATCH_SAFETY_MARGIN = 1.25;   // 미수집 Batch 예산 예약 및 사전 차단 시 25% 안전 마진
 const MAX_INLINE_BATCH_BYTES = 15 * 1024 * 1024; // Google 20MB 한도 대비 15MB 안전 상한
-const EST_IN_TOKENS_PER_ROW = 700;  // countTokens 실측치(670) 기반 보수적 추정
-const EST_OUT_TOKENS_PER_ROW = 2700; // countTokens 실측치(2580) 기반 보수적 추정
+const EST_IN_TOKENS_PER_ROW = 1450;  // Iliad 2.15 실측치(1,408) 기반 보수적 추정
+const EST_OUT_TOKENS_PER_ROW = 3150; // Iliad 2.15 3.8-flash 실측치(3,057) 기반 보수적 추정
 const TZ_AU = 'Australia/Melbourne';
 
 // Google Gemini 공식 활성 모델 ID 및 단가 (USD per 1M tokens, 2026-12 기준)
@@ -78,13 +79,45 @@ const MODELS = {
   flash: {
     key: 'flash',
     id: 'gemini-3.8-flash',
-    inputPer1M: 0.75, // 2026-12-31까지 프로모션 단가 (2027-01-01부터 $1.50/$7.50)
+    inputPer1M: 0.75, // 2026-12-31(UTC)까지 프로모션 단가
     cachedInputPer1M: 0.075,
     outputPer1M: 3.75, // thinking 토큰 포함 과금
+    promoUntil: '2026-12-31',
+    postPromoPricing: {
+      inputPer1M: 1.50,
+      cachedInputPer1M: 0.15,
+      outputPer1M: 7.50,
+    },
     thinkingLevel: 'low', // gemini-3.8-flash는 minimal 미지원 (low가 최소)
     batchDiscount: 0.5,
   },
 };
+
+function getUtcDateKey(date = new Date()) {
+  return date.toISOString().slice(0, 10);
+}
+
+/**
+ * 프로모션 종료일(promoUntil) 경과 시 자동으로 정가(postPromoPricing)로 전환해
+ * 요금 장부 과소계산 및 한도 초과 과금을 원천 차단한다.
+ */
+function getEffectiveModelPricing(modelCfg, now = new Date()) {
+  const todayUtc = getUtcDateKey(now);
+  if (modelCfg.promoUntil && modelCfg.postPromoPricing && todayUtc > modelCfg.promoUntil) {
+    return {
+      inputPer1M: modelCfg.postPromoPricing.inputPer1M,
+      cachedInputPer1M: modelCfg.postPromoPricing.cachedInputPer1M,
+      outputPer1M: modelCfg.postPromoPricing.outputPer1M,
+      promoExpired: true,
+    };
+  }
+  return {
+    inputPer1M: modelCfg.inputPer1M,
+    cachedInputPer1M: modelCfg.cachedInputPer1M,
+    outputPer1M: modelCfg.outputPer1M,
+    promoExpired: false,
+  };
+}
 
 function resolveModelConfig(opts = {}) {
   const raw = String(opts.model || '').trim().toLowerCase();
@@ -1188,7 +1221,8 @@ function getMonthBucket(ledger, monthKey) {
   return ledger.months[monthKey];
 }
 
-function calcCallCost(modelCfg, usageMetadata, { batch = false } = {}) {
+function calcCallCost(modelCfg, usageMetadata, { batch = false, now = new Date() } = {}) {
+  const pricing = getEffectiveModelPricing(modelCfg, now);
   const promptTokens = usageMetadata?.promptTokenCount || 0;
   const cachedInputTokens = usageMetadata?.cachedContentTokenCount || 0;
   const uncachedInputTokens = Math.max(0, promptTokens - cachedInputTokens);
@@ -1199,9 +1233,9 @@ function calcCallCost(modelCfg, usageMetadata, { batch = false } = {}) {
   // Batch API는 입력·출력 50% 할인 적용 (캐시 적중 토큰은 공식 정책상 일반 캐시 단가 유지)
   const mult = batch ? (modelCfg.batchDiscount ?? BATCH_PRICE_MULTIPLIER) : 1.0;
   const costUsd =
-    (uncachedInputTokens * modelCfg.inputPer1M * mult +
-      cachedInputTokens * modelCfg.cachedInputPer1M +
-      outputTokens * modelCfg.outputPer1M * mult) / 1_000_000;
+    (uncachedInputTokens * pricing.inputPer1M * mult +
+      cachedInputTokens * pricing.cachedInputPer1M +
+      outputTokens * pricing.outputPer1M * mult) / 1_000_000;
   const costAud = costUsd * USD_TO_AUD;
 
   return {
@@ -1212,17 +1246,18 @@ function calcCallCost(modelCfg, usageMetadata, { batch = false } = {}) {
     costUsd,
     costAud,
     batch,
+    promoExpired: pricing.promoExpired,
   };
 }
 
-function estimateBatchCostAud(modelCfg, rowCount, { batch = true } = {}) {
+function estimateBatchCostAud(modelCfg, rowCount, { batch = true, now = new Date() } = {}) {
   const usage = {
     promptTokenCount: rowCount * EST_IN_TOKENS_PER_ROW,
     cachedContentTokenCount: 0,
     candidatesTokenCount: rowCount * EST_OUT_TOKENS_PER_ROW,
     thoughtsTokenCount: 0,
   };
-  return calcCallCost(modelCfg, usage, { batch }).costAud;
+  return calcCallCost(modelCfg, usage, { batch, now }).costAud;
 }
 
 function recordUsageInLedger(ledger, monthKey, modelId, costInfo) {
@@ -1371,6 +1406,44 @@ function loadBatchJobs() {
 function saveBatchJobs(store) {
   store.updatedAt = getAuTimestamp();
   atomicWriteJson(BATCH_JOBS_PATH, store);
+}
+
+/**
+ * 아직 수집(--batch-collect)되지 않은 진행 중 Batch 작업들의
+ * (1) 안전마진(×1.25) 포함 예약 예산(reservedAud)
+ * (2) 중복 제출 방지용 대기 행 집합(queuedRefs)
+ * 을 집계한다.
+ */
+function getPendingBatchReservation(batchStore = loadBatchJobs()) {
+  const jobs = Array.isArray(batchStore?.jobs) ? batchStore.jobs : [];
+  const terminalFailed = new Set(['BATCH_STATE_FAILED', 'BATCH_STATE_CANCELLED', 'BATCH_STATE_EXPIRED']);
+  let reservedAud = 0;
+  let activeJobsCount = 0;
+  const queuedRefs = new Set();
+
+  for (const job of jobs) {
+    if (job.collected) continue;
+    if (terminalFailed.has(job.state)) continue;
+    activeJobsCount += 1;
+    const est = Number(job.estimatedCostAud || 0);
+    const res = Number.isFinite(Number(job.reservedCostAud)) && Number(job.reservedCostAud) > 0
+      ? Number(job.reservedCostAud)
+      : est * BATCH_SAFETY_MARGIN;
+    reservedAud += res;
+    if (Array.isArray(job.items)) {
+      for (const it of job.items) {
+        if (Array.isArray(it.refs)) {
+          for (const r of it.refs) queuedRefs.add(String(r).trim());
+        }
+      }
+    }
+  }
+
+  return {
+    reservedAud: Number(reservedAud.toFixed(6)),
+    activeJobsCount,
+    queuedRefs,
+  };
 }
 
 /**
@@ -1543,7 +1616,7 @@ function runStatus(meta, opts) {
   const reviewNotes = readJsonSafe(REVIEW_NOTES_PATH, null);
   const progress = readJsonSafe(BUILD_PROGRESS_PATH, null);
   const batchStore = loadBatchJobs();
-  const pendingBatches = batchStore.jobs.filter(j => !j.collected);
+  const batchRes = getPendingBatchReservation(batchStore);
 
   const apiKey = process.env.GEMINI_API_KEY || '';
   const keyStatus = isPlaceholderApiKey(apiKey)
@@ -1551,6 +1624,10 @@ function runStatus(meta, opts) {
     : `설정됨 (길이 ${apiKey.length}자, 앞4자=${apiKey.slice(0, 4)}****)`;
 
   const activeModel = resolveModelConfig(opts);
+  const flashPrice = getEffectiveModelPricing(MODELS.flash);
+  const flashNote = flashPrice.promoExpired
+    ? '프로모션 종료 · 정가 적용 중'
+    : `${MODELS.flash.promoUntil}까지 반값 특가`;
 
   console.log('========================================================================================');
   console.log(' 서재(Seojae) 전 작품 데이터 자동화 현황 (--status · 유료 API 호출 0회)');
@@ -1559,17 +1636,21 @@ function runStatus(meta, opts) {
   console.log(` API 키    : ${keyStatus}`);
   console.log(` 기본 모델 : ${MODELS.lite.id} (입력 $${MODELS.lite.inputPer1M}/1M, 출력 $${MODELS.lite.outputPer1M}/1M · Batch 50% 할인)`);
   console.log(` 고품질    : ${MODELS.quality.id} (--quality, 입력 $${MODELS.quality.inputPer1M}/1M, 출력 $${MODELS.quality.outputPer1M}/1M)`);
-  console.log(` 상위 모델 : ${MODELS.flash.id} (--model=flash, 입력 $${MODELS.flash.inputPer1M}/1M, 출력 $${MODELS.flash.outputPer1M}/1M, 12/31 특가)`);
+  console.log(` 상위 모델 : ${MODELS.flash.id} (--model=flash, 입력 $${flashPrice.inputPer1M}/1M, 출력 $${flashPrice.outputPer1M}/1M, ${flashNote})`);
   console.log(` 실행 설정 : 배치 ${opts.batchSize}행 × 병렬 ${opts.concurrency} × 재시도 ${MAX_RETRIES}회 | Batch API 50% 지원`);
-  console.log(` 요금 한도 : 1회 A$${opts.maxAud.toFixed(2)} | 월 누적(${monthKey}) A$${monthStats.costAud.toFixed(4)} / A$${opts.monthlyCapAud.toFixed(2)} (1 USD = ${USD_TO_AUD} AUD)`);
+  console.log(
+    ` 요금 한도 : 1회 A$${opts.maxAud.toFixed(2)} | 월 누적(${monthKey}) A$${monthStats.costAud.toFixed(4)}` +
+    (batchRes.reservedAud > 0 ? ` + 진행Batch예약 A$${batchRes.reservedAud.toFixed(4)}` : '') +
+    ` / A$${opts.monthlyCapAud.toFixed(2)} (1 USD = ${USD_TO_AUD} AUD)`
+  );
   if (progress?.lastRef) {
     console.log(` 최근 재개 : ${progress.lastWork} ${progress.lastBook}권 (${progress.lastRef}) @ ${progress.updatedAt}`);
   }
   if (reviewNotes) {
     console.log(` 검수 노트 : ${fmtNum(reviewNotes.items?.length || 0)}행 / Soft 경고 ${fmtNum(reviewNotes.totalWarnings || 0)}건 (data/.review-notes.json)`);
   }
-  if (pendingBatches.length > 0) {
-    console.log(` Batch 작업: 미수집 ${pendingBatches.length}건 (조회: --batch-status / 수집: --batch-collect)`);
+  if (batchRes.activeJobsCount > 0) {
+    console.log(` Batch 작업: 미수집 ${batchRes.activeJobsCount}건 · 대기행 ${batchRes.queuedRefs.size}행 · 예약예산 A$${batchRes.reservedAud.toFixed(4)} (--batch-status / --batch-collect)`);
   }
   console.log('----------------------------------------------------------------------------------------');
 
@@ -1705,13 +1786,19 @@ async function runBuild(meta, opts) {
   }
 
   const modelCfg = resolveModelConfig(opts);
+  const pricing = getEffectiveModelPricing(modelCfg);
   const monthKey = getAuMonthKey();
   const ledger = loadCostLedger(opts.monthlyCapAud);
   const monthBucket = getMonthBucket(ledger, monthKey);
+  const batchRes = getPendingBatchReservation();
+  const effectiveMonthlyUsed = monthBucket.costAud + batchRes.reservedAud;
 
-  // 시작 전 월 누적 한도 브레이크 사전 점검
-  if (!opts.dryRun && monthBucket.costAud >= opts.monthlyCapAud) {
-    console.error(`[브레이크 작동] 월 누적 한도 도달: ${monthKey} 누적 A$${monthBucket.costAud.toFixed(4)} >= A$${opts.monthlyCapAud.toFixed(2)}`);
+  // 시작 전 월 누적 한도 브레이크 사전 점검 (진행 중 Batch 예약 예산 포함)
+  if (!opts.dryRun && effectiveMonthlyUsed >= opts.monthlyCapAud) {
+    console.error(
+      `[브레이크 작동] 월 누적 한도 도달: ${monthKey} 실사용 A$${monthBucket.costAud.toFixed(4)} + 진행Batch예약 A$${batchRes.reservedAud.toFixed(4)} ` +
+      `= A$${effectiveMonthlyUsed.toFixed(4)} >= A$${opts.monthlyCapAud.toFixed(2)}`
+    );
     process.exit(0);
   }
 
@@ -1746,8 +1833,15 @@ async function runBuild(meta, opts) {
 
   console.log('==============================================================================');
   console.log(` 서재(Seojae) 마스터 빌더 시작 ${opts.dryRun ? '[DRY-RUN]' : ''}`);
-  console.log(` 모델: ${modelCfg.id} | 배치: ${opts.batchSize}행 × 병렬 ${opts.concurrency} | 재시도: ${MAX_RETRIES}회`);
-  console.log(` 브레이크: 1회 A$${opts.maxAud.toFixed(2)} | 월(${monthKey}) A$${monthBucket.costAud.toFixed(4)}/A$${opts.monthlyCapAud.toFixed(2)} | 연속에러 ${MAX_CONSECUTIVE_ERRORS}회`);
+  console.log(` 모델: ${modelCfg.id} ($${pricing.inputPer1M}/$${pricing.outputPer1M} per 1M) | 배치: ${opts.batchSize}행 × 병렬 ${opts.concurrency} | 재시도: ${MAX_RETRIES}회`);
+  if (pricing.promoExpired) {
+    console.log(` [주의] ${modelCfg.id} 프로모션(${modelCfg.promoUntil})이 종료되어 정가($${pricing.inputPer1M}/$${pricing.outputPer1M})로 안전 집계됩니다.`);
+  }
+  console.log(
+    ` 브레이크: 1회 A$${opts.maxAud.toFixed(2)} | 월(${monthKey}) A$${monthBucket.costAud.toFixed(4)}` +
+    (batchRes.reservedAud > 0 ? `+Batch예약 A$${batchRes.reservedAud.toFixed(4)}` : '') +
+    `/A$${opts.monthlyCapAud.toFixed(2)} | 연속에러 ${MAX_CONSECUTIVE_ERRORS}회`
+  );
   console.log('==============================================================================');
 
   const checkBrakes = () => {
@@ -1757,8 +1851,8 @@ async function runBuild(meta, opts) {
       if (sessionCostAud >= opts.maxAud) {
         return `1회 실행 요금 한도 도달 (A$${sessionCostAud.toFixed(4)} >= A$${opts.maxAud.toFixed(2)})`;
       }
-      if (monthBucket.costAud >= opts.monthlyCapAud) {
-        return `월 누적 요금 한도 도달 (${monthKey} A$${monthBucket.costAud.toFixed(4)} >= A$${opts.monthlyCapAud.toFixed(2)})`;
+      if (monthBucket.costAud + batchRes.reservedAud >= opts.monthlyCapAud) {
+        return `월 누적 요금 한도 도달 (${monthKey} A$${(monthBucket.costAud + batchRes.reservedAud).toFixed(4)} >= A$${opts.monthlyCapAud.toFixed(2)})`;
       }
       if (consecutiveErrors >= MAX_CONSECUTIVE_ERRORS) {
         return `연속 에러 ${consecutiveErrors}회 도달 (최대 ${MAX_CONSECUTIVE_ERRORS}회)`;
@@ -1783,12 +1877,21 @@ async function runBuild(meta, opts) {
       const chapterState = loadChapterState(meta, work, book);
       if (chapterState.rows.length === 0) continue;
 
-      // 이미 완성된 행(!plain)은 100% 건너뛰고 미완성 행만 추출
+      // 이미 완성된 행(!plain) 및 진행 중 Batch 대기 행은 100% 건너뜀 (이중 과금 원천 차단)
       const pendingIndices = [];
+      let skippedQueued = 0;
       for (let idx = 0; idx < chapterState.rows.length; idx++) {
-        if (!isRowCoded(chapterState.rows[idx])) {
-          pendingIndices.push(idx);
+        const r = chapterState.rows[idx];
+        if (!isRowCoded(r)) {
+          if (batchRes.queuedRefs.has(String(r.ref || '').trim())) {
+            skippedQueued += 1;
+          } else {
+            pendingIndices.push(idx);
+          }
         }
+      }
+      if (skippedQueued > 0) {
+        console.log(`  [중복 과금 방지] ${work.key} ${book}${work.unit}: 진행 중 Batch 대기열 ${skippedQueued}행 자동 건너뜀`);
       }
       if (pendingIndices.length === 0) continue;
 
@@ -1808,15 +1911,37 @@ async function runBuild(meta, opts) {
         batches.push(cappedPending.slice(i, i + opts.batchSize));
       }
 
-      // 동시 3개 병렬 호출 웨이브 단위로 실행
-      for (let wIdx = 0; wIdx < batches.length; wIdx += opts.concurrency) {
+      // 동시 3개 병렬 호출 웨이브 단위로 실행 (발사 전 사전 예산 체크로 오버슈트 차단)
+      for (let wIdx = 0; wIdx < batches.length; ) {
         const brake = checkBrakes();
         if (brake) {
           stopReason = brake;
           break outerLoop;
         }
 
-        const wave = batches.slice(wIdx, wIdx + opts.concurrency);
+        let wave = batches.slice(wIdx, wIdx + opts.concurrency);
+        if (!opts.dryRun) {
+          const remainRun = Math.max(0, opts.maxAud - sessionCostAud);
+          const remainMonth = Math.max(0, opts.monthlyCapAud - (monthBucket.costAud + batchRes.reservedAud));
+          const remainBudget = Math.min(remainRun, remainMonth);
+          const safeWave = [];
+          let estAcc = 0;
+          for (const b of wave) {
+            const estB = estimateBatchCostAud(modelCfg, b.length, { batch: false });
+            if (estAcc + estB <= remainBudget) {
+              safeWave.push(b);
+              estAcc += estB;
+            } else {
+              break;
+            }
+          }
+          if (safeWave.length === 0) {
+            stopReason = `사전 예산 브레이크 작동 (남은 한도 A$${remainBudget.toFixed(4)} < 다음 배치 추정 A$${estimateBatchCostAud(modelCfg, wave[0].length, { batch: false }).toFixed(4)})`;
+            break outerLoop;
+          }
+          wave = safeWave;
+        }
+        wIdx += wave.length;
 
         if (opts.dryRun) {
           for (const batchIdxList of wave) {
@@ -2003,17 +2128,24 @@ async function runBatchSubmit(meta, opts) {
   }
 
   const modelCfg = resolveModelConfig(opts);
+  const pricing = getEffectiveModelPricing(modelCfg);
   const monthKey = getAuMonthKey();
   const ledger = loadCostLedger(opts.monthlyCapAud);
   const monthBucket = getMonthBucket(ledger, monthKey);
-  const remainingMonthlyAud = Math.max(0, opts.monthlyCapAud - monthBucket.costAud);
+  const batchStore = loadBatchJobs();
+  const batchRes = getPendingBatchReservation(batchStore);
+  const effectiveMonthlyUsed = monthBucket.costAud + batchRes.reservedAud;
+  const remainingMonthlyAud = Math.max(0, opts.monthlyCapAud - effectiveMonthlyUsed);
 
   if (!opts.dryRun && remainingMonthlyAud <= 0) {
-    console.error(`[브레이크 작동] 월 누적 한도 도달: ${monthKey} 누적 A$${monthBucket.costAud.toFixed(4)} >= A$${opts.monthlyCapAud.toFixed(2)}`);
+    console.error(
+      `[브레이크 작동] 월 누적 한도 도달: ${monthKey} 실사용 A$${monthBucket.costAud.toFixed(4)} + 진행Batch예약 A$${batchRes.reservedAud.toFixed(4)} ` +
+      `= A$${effectiveMonthlyUsed.toFixed(4)} >= A$${opts.monthlyCapAud.toFixed(2)}`
+    );
     process.exit(0);
   }
 
-  const budgetCapAud = opts.dryRun ? opts.maxAud : Math.min(opts.maxAud, remainingMonthlyAud);
+  const budgetCapAud = Math.min(opts.maxAud, remainingMonthlyAud);
   const targetWorks = opts.works
     ? meta.works.filter(w => opts.works.includes(w.key))
     : meta.works;
@@ -2026,6 +2158,7 @@ async function runBatchSubmit(meta, opts) {
   const inlinedRequests = [];
   const manifestItems = [];
   let totalRows = 0;
+  let skippedQueuedTotal = 0;
   let approxBytes = 256;
   let stopReason = '대상 전량 포함';
 
@@ -2039,7 +2172,15 @@ async function runBatchSubmit(meta, opts) {
       const chapterState = loadChapterState(meta, work, book);
       if (chapterState.rows.length === 0) continue;
 
-      const pendingRows = chapterState.rows.filter(r => !isRowCoded(r));
+      const pendingRows = [];
+      for (const r of chapterState.rows) {
+        if (isRowCoded(r)) continue;
+        if (batchRes.queuedRefs.has(String(r.ref || '').trim())) {
+          skippedQueuedTotal += 1;
+          continue;
+        }
+        pendingRows.push(r);
+      }
       if (pendingRows.length === 0) continue;
 
       for (let i = 0; i < pendingRows.length; i += opts.batchSize) {
@@ -2053,8 +2194,9 @@ async function runBatchSubmit(meta, opts) {
 
         const nextRows = totalRows + slice.length;
         const nextEstAud = estimateBatchCostAud(modelCfg, nextRows, { batch: true });
-        if (totalRows > 0 && nextEstAud > budgetCapAud) {
-          stopReason = `예산 상한 도달(추정 A$${nextEstAud.toFixed(4)} > 한도 A$${budgetCapAud.toFixed(2)})`;
+        const nextReservedAud = nextEstAud * BATCH_SAFETY_MARGIN;
+        if (nextReservedAud > budgetCapAud) {
+          stopReason = `예산 안전상한 도달(추정×${BATCH_SAFETY_MARGIN} A$${nextReservedAud.toFixed(4)} > 잔여한도 A$${budgetCapAud.toFixed(2)})`;
           break outerBatch;
         }
 
@@ -2085,18 +2227,23 @@ async function runBatchSubmit(meta, opts) {
   }
 
   const estBatchAud = estimateBatchCostAud(modelCfg, totalRows, { batch: true });
+  const estReservedAud = estBatchAud * BATCH_SAFETY_MARGIN;
   const estStdAud = estimateBatchCostAud(modelCfg, totalRows, { batch: false });
 
   console.log('==============================================================================');
   console.log(` 서재(Seojae) Batch API 50% 반값 제출 ${opts.dryRun ? '[DRY-RUN]' : ''}`);
-  console.log(` 모델     : ${modelCfg.id} (Batch 단가: 입력 $${(modelCfg.inputPer1M * 0.5).toFixed(3)}/1M, 출력 $${(modelCfg.outputPer1M * 0.5).toFixed(3)}/1M)`);
-  console.log(` 대상     : ${inlinedRequests.length}개 요청 / ${totalRows}행 (${(approxBytes / 1024).toFixed(1)} KB)`);
-  console.log(` 추정비용 : Batch 약 A$${estBatchAud.toFixed(4)} (일반 A$${estStdAud.toFixed(4)} 대비 50% 절감) | 한도 A$${budgetCapAud.toFixed(2)}`);
+  console.log(` 모델     : ${modelCfg.id} (Batch 단가: 입력 $${(pricing.inputPer1M * 0.5).toFixed(3)}/1M, 출력 $${(pricing.outputPer1M * 0.5).toFixed(3)}/1M)`);
+  if (pricing.promoExpired) {
+    console.log(` [주의]   : ${modelCfg.id} 프로모션(${modelCfg.promoUntil}) 종료 — 정가 기준 50% 단가로 안전 집계`);
+  }
+  console.log(` 대상     : ${inlinedRequests.length}개 요청 / ${totalRows}행 (${(approxBytes / 1024).toFixed(1)} KB)${skippedQueuedTotal > 0 ? ` | 중복대기 제외 ${skippedQueuedTotal}행` : ''}`);
+  console.log(` 추정비용 : Batch 약 A$${estBatchAud.toFixed(4)} (안전예약×${BATCH_SAFETY_MARGIN}=A$${estReservedAud.toFixed(4)}, 일반 A$${estStdAud.toFixed(4)} 대비 50% 절감)`);
+  console.log(` 잔여한도 : 이번 상한 A$${budgetCapAud.toFixed(2)} (월 누적 A$${monthBucket.costAud.toFixed(4)} + 기존예약 A$${batchRes.reservedAud.toFixed(4)} / A$${opts.monthlyCapAud.toFixed(2)})`);
   console.log(` 구성사유 : ${stopReason}`);
   console.log('==============================================================================');
 
   if (inlinedRequests.length === 0) {
-    console.log('[알림] 제출할 미완성(plain) 행이 없습니다.');
+    console.log('[알림] 제출할 미완성(plain) 행이 없거나 잔여 안전 예산 한도를 초과했습니다.');
     return;
   }
 
@@ -2125,8 +2272,7 @@ async function runBatchSubmit(meta, opts) {
     throw new Error(`Batch 작업 이름을 응답에서 찾지 못했습니다: ${JSON.stringify(created).slice(0, 300)}`);
   }
 
-  const store = loadBatchJobs();
-  store.jobs.push({
+  batchStore.jobs.push({
     name: jobName,
     displayName,
     modelKey: modelCfg.key,
@@ -2136,11 +2282,12 @@ async function runBatchSubmit(meta, opts) {
     requestCount: inlinedRequests.length,
     rowCount: totalRows,
     estimatedCostAud: Number(estBatchAud.toFixed(6)),
+    reservedCostAud: Number(estReservedAud.toFixed(6)),
     collected: false,
     collectedAt: null,
     items: manifestItems,
   });
-  saveBatchJobs(store);
+  saveBatchJobs(batchStore);
 
   console.log(`\n[제출 완료] 작업 ID: ${jobName}`);
   console.log(`  상태 확인 : node scripts/master_builder.mjs --batch-status`);
@@ -2414,7 +2561,10 @@ export {
   MODELS,
   USD_TO_AUD,
   BATCH_PRICE_MULTIPLIER,
+  BATCH_SAFETY_MARGIN,
   BANNED,
+  getEffectiveModelPricing,
+  getPendingBatchReservation,
   resolveModelConfig,
   buildGenerateContentBody,
   extractBatchResponses,

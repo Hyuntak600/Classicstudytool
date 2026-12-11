@@ -53,10 +53,10 @@ node scripts/master_builder.mjs --batch-collect
 
 | 항목 | 설정 |
 |---|---|
-| 활성 모델 | 기본 `gemini-3.1-flash-lite`($0.25/$1.50) / `--quality` `gemini-3.5-flash-lite`($0.30/$2.50) / `--model=flash` `gemini-3.8-flash`($0.75/$3.75) |
-| Batch API (50% 할인) | `--batch-submit` → `--batch-status` → `--batch-collect` (입력·출력 50% 반값 과금, 동일 검증·Atomic Write 적용) |
-| 호출 단위 | 2행(절) 배치 × 동시 3병렬 × 재시도 0회 (`thinkingLevel: minimal`) |
-| 3중 요금 브레이크 | ① 1회 A$2.50(`--max-aud`) ② 월 누적 A$12.00(1 USD = 1.55 AUD, AEDT/AEST 기준) ③ 연속 3회 에러 즉시 중단 |
+| 활성 모델 | 기본 `gemini-3.1-flash-lite`($0.25/$1.50) / `--quality` `gemini-3.5-flash-lite`($0.30/$2.50) / `--model=flash` `gemini-3.8-flash`($0.75/$3.75, **2026-12-31까지 특가 → 2027-01-01부터 $1.50/$7.50 자동 전환**) |
+| Batch API (50% 할인) | `--batch-submit` → `--batch-status` → `--batch-collect` (입력·출력 50% 반값, 미수집 작업 예산×1.25 사전 예약, 대기 행 중복 제출 자동 차단) |
+| 호출 단위 | 2행(절) 배치 × 동시 3병렬 × 재시도 0회 (`3.1/3.5`: `minimal`, `3.8-flash`: `low`) |
+| 5중 요금 브레이크 | ① 1회 A$2.50(`--max-aud`) + 웨이브 사전 예산 축소/차단 ② 월 누적 A$12.00 (실사용 + 진행 중 Batch 예약×1.25 합산, 1 USD = 1.55 AUD) ③ 프로모션 만료 자동 정가 전환 ④ 대기 Batch 행 중복 과금 차단 ⑤ 연속 3회 에러 즉시 중단 |
 | Hard 차단 | `MAX_TOKENS` 잘림, `ref` 불일치, 필수 필드 공백, 그리스어 6슬롯/라틴어 4슬롯 `principalParts` 오류, 히브리어 `root` 누락 → 저장 금지(`plain: true` 유지) |
 | Soft 저장 | 필수 필드 충족 + 문장 수/실명 서지 인용 미달만 있을 때 → 저장 후 `data/.review-notes.json` 기록 |
 | Atomic Write | `data/*.tmp.js` 쓰기 → `node --check` 문법 검증 → `rename` 원자적 교체 |

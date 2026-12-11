@@ -13,6 +13,9 @@ import path from 'node:path';
 import {
   MODELS,
   USD_TO_AUD,
+  BATCH_SAFETY_MARGIN,
+  getEffectiveModelPricing,
+  getPendingBatchReservation,
   resolveModelConfig,
   buildGenerateContentBody,
   extractBatchResponses,
@@ -250,7 +253,7 @@ test('calcCallCost: USD -> AUD(1.55) 정확한 요금 산정 (일반 + Batch 50%
   assert.ok(Math.abs(quality.costUsd - 0.155) < 1e-9);
   assert.ok(Math.abs(quality.costAud - 0.155 * USD_TO_AUD) < 1e-9);
 
-  const flashBatch = calcCallCost(
+  const flashBatchPromo = calcCallCost(
     MODELS.flash,
     {
       promptTokenCount: 1_000_000,
@@ -258,10 +261,78 @@ test('calcCallCost: USD -> AUD(1.55) 정확한 요금 산정 (일반 + Batch 50%
       candidatesTokenCount: 1_000_000,
       thoughtsTokenCount: 0,
     },
-    { batch: true }
+    { batch: true, now: new Date('2026-12-31T23:59:59Z') }
   );
-  // gemini-3.8-flash Batch ($0.375/$1.875): $2.25 USD
-  assert.ok(Math.abs(flashBatch.costUsd - 2.25) < 1e-9);
+  // 2026-12-31까지 gemini-3.8-flash Batch ($0.375/$1.875): $2.25 USD
+  assert.equal(flashBatchPromo.promoExpired, false);
+  assert.ok(Math.abs(flashBatchPromo.costUsd - 2.25) < 1e-9);
+
+  const flashBatchPostPromo = calcCallCost(
+    MODELS.flash,
+    {
+      promptTokenCount: 1_000_000,
+      cachedContentTokenCount: 0,
+      candidatesTokenCount: 1_000_000,
+      thoughtsTokenCount: 0,
+    },
+    { batch: true, now: new Date('2027-01-01T00:00:00Z') }
+  );
+  // 2027-01-01부터 정가($1.50/$7.50) 자동 전환 -> Batch 50% ($0.75/$3.75): $4.50 USD
+  assert.equal(flashBatchPostPromo.promoExpired, true);
+  assert.ok(Math.abs(flashBatchPostPromo.costUsd - 4.5) < 1e-9);
+});
+
+test('getEffectiveModelPricing & getPendingBatchReservation: 프로모션 만료 및 진행 중 Batch 중복/예산 단속', () => {
+  const before = getEffectiveModelPricing(MODELS.flash, new Date('2026-12-31T12:00:00Z'));
+  assert.equal(before.promoExpired, false);
+  assert.equal(before.inputPer1M, 0.75);
+  assert.equal(before.outputPer1M, 3.75);
+
+  const after = getEffectiveModelPricing(MODELS.flash, new Date('2027-01-01T00:00:01Z'));
+  assert.equal(after.promoExpired, true);
+  assert.equal(after.inputPer1M, 1.5);
+  assert.equal(after.outputPer1M, 7.5);
+
+  const res = getPendingBatchReservation({
+    jobs: [
+      {
+        name: 'batches/active1',
+        state: 'BATCH_STATE_RUNNING',
+        collected: false,
+        estimatedCostAud: 1.0,
+        reservedCostAud: 1.25,
+        items: [{ refs: ['Iliad 3.266', 'Iliad 3.267'] }],
+      },
+      {
+        name: 'batches/active2_fallback',
+        state: 'BATCH_STATE_PENDING',
+        collected: false,
+        estimatedCostAud: 0.8,
+        items: [{ refs: ['Iliad 3.268'] }],
+      },
+      {
+        name: 'batches/done_collected',
+        state: 'BATCH_STATE_SUCCEEDED',
+        collected: true,
+        estimatedCostAud: 5.0,
+        reservedCostAud: 6.25,
+        items: [{ refs: ['Iliad 2.15'] }],
+      },
+      {
+        name: 'batches/failed_ignored',
+        state: 'BATCH_STATE_FAILED',
+        collected: false,
+        estimatedCostAud: 3.0,
+        items: [{ refs: ['Iliad 4.374'] }],
+      },
+    ],
+  });
+  assert.equal(res.activeJobsCount, 2);
+  assert.ok(Math.abs(res.reservedAud - (1.25 + 0.8 * BATCH_SAFETY_MARGIN)) < 1e-9);
+  assert.equal(res.queuedRefs.has('Iliad 3.266'), true);
+  assert.equal(res.queuedRefs.has('Iliad 3.268'), true);
+  assert.equal(res.queuedRefs.has('Iliad 2.15'), false);
+  assert.equal(res.queuedRefs.has('Iliad 4.374'), false);
 });
 
 test('resolveModelConfig & buildGenerateContentBody: 3종 활성 모델 및 thinkingLevel 설정 확인', () => {
@@ -279,6 +350,13 @@ test('resolveModelConfig & buildGenerateContentBody: 3종 활성 모델 및 thin
   });
   assert.equal(body.generationConfig.responseMimeType, 'application/json');
   assert.deepEqual(body.generationConfig.thinkingConfig, { thinkingLevel: 'minimal' });
+
+  const bodyFlash = buildGenerateContentBody({
+    modelCfg: MODELS.flash,
+    systemPrompt: 'SYS',
+    userPrompt: 'USR',
+  });
+  assert.deepEqual(bodyFlash.generationConfig.thinkingConfig, { thinkingLevel: 'low' });
 });
 
 test('extractBatchResponses: response 및 metadata.output 양쪽 경로 호환 추출', () => {
