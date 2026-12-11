@@ -27,6 +27,9 @@ import {
   calcCallCost,
   atomicWriteJsFile,
   loadShellMetadata,
+  getWorkDataDir,
+  loadChapterState,
+  getExternalGreekLexicon,
   buildSystemPrompt,
   buildUserPrompt,
   isTemporaryRateLimitError,
@@ -622,5 +625,45 @@ test('초압축 토큰 4대 최적화: 단축 키 복원 · et/pp 생략 자동�
   assert.ok(up.includes('[사전보유'));
   assert.ok(up.includes('μάρναντο→μάρναμαι(et,pp="@")'));
 });
+
+test('2단계 폴더 구조(data/<lang>/<work>/ 및 data/lexicons/): 5개 언어군 경로 해석·로드 검증', () => {
+  const meta = loadShellMetadata();
+
+  const iliad = meta.byKey.get('iliad');
+  assert.ok(getWorkDataDir(iliad).endsWith(path.join('data', 'greek', 'iliad')));
+  const il1 = loadChapterState(meta, iliad, 1);
+  assert.ok(il1.linePath.endsWith(path.join('data', 'greek', 'iliad', 'data-linesIliad.js')));
+  assert.ok(il1.rows.length > 600);
+
+  const odyssey = meta.byKey.get('odyssey');
+  const od2 = loadChapterState(meta, odyssey, 2);
+  assert.ok(od2.linePath.endsWith(path.join('data', 'greek', 'odyssey', 'data-linesOdyssey2.js')));
+  assert.equal(od2.hasBundle, true);
+  assert.equal(od2.rows.length, 434);
+
+  const metaWork = meta.byKey.get('meta');
+  assert.ok(getWorkDataDir(metaWork).endsWith(path.join('data', 'latin', 'meta')));
+  assert.ok(loadChapterState(meta, metaWork, 1).rows.length > 0);
+
+  const vg1ch = meta.byKey.get('vg1ch');
+  assert.ok(getWorkDataDir(vg1ch).endsWith(path.join('data', 'latin', 'vg1ch')));
+  assert.equal(loadChapterState(meta, vg1ch, 1).hasBundle, true);
+
+  const genesis = meta.byKey.get('genesis');
+  assert.ok(getWorkDataDir(genesis).endsWith(path.join('data', 'hebrew', 'genesis')));
+  assert.ok(loadChapterState(meta, genesis, 1).rows.length > 0);
+
+  const cid = meta.byKey.get('cid');
+  assert.ok(getWorkDataDir(cid).endsWith(path.join('data', 'romance', 'cid')));
+  assert.ok(loadChapterState(meta, cid, 1).rows.length > 0);
+
+  const sanguo = meta.byKey.get('sanguo');
+  assert.ok(getWorkDataDir(sanguo).endsWith(path.join('data', 'chinese', 'sanguo')));
+  assert.ok(loadChapterState(meta, sanguo, 1).rows.length > 0);
+
+  const lex = getExternalGreekLexicon();
+  assert.ok(Object.keys(lex.byLemma).length > 7000, 'data/lexicons/lexicon-greek.json 로드 실패');
+});
+
 
 

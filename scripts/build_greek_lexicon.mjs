@@ -8,7 +8,7 @@
  *   충족하는 어원(etymology)과 동사 6슬롯(principalParts)만 엄선해 추출
  * - 동음이의어 보호: 어형(surface) -> 표제어(lemma) 매핑은 코퍼스 내 지배적 일치율 ≥85%인
  *   경우에만 자동 힌트 후보로 등록(동음이의어는 AI가 문맥상 직접 판단)
- * - 출력: data/lexicon-greek.json (master_builder.mjs가 자동 로드해 동적 @사전 치환에 사용)
+ * - 출력: data/lexicons/lexicon-greek.json (master_builder.mjs가 자동 로드해 동적 @사전 치환에 사용)
  */
 
 import fs from 'node:fs';
@@ -28,7 +28,7 @@ import {
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
-const LEXICON_OUT_PATH = path.join(ROOT_DIR, 'data', 'lexicon-greek.json');
+const LEXICON_OUT_PATH = path.join(ROOT_DIR, 'data', 'lexicons', 'lexicon-greek.json');
 
 const GREEK_CITE_RE = /\b(LSJ|Liddell|Chantraine|DELG|Beekes|EDG|Frisk|GEW|Smyth|BDAG|Muraoka|Denniston|Kühner|Goodwin|Cunliffe|Autenrieth|West|Kirk|Leaf|Janko)\b/i;
 
@@ -242,6 +242,7 @@ function main() {
     surfaceToLemma,
   };
 
+  fs.mkdirSync(path.dirname(LEXICON_OUT_PATH), { recursive: true });
   const tmpPath = `${LEXICON_OUT_PATH}.tmp.json`;
   fs.writeFileSync(tmpPath, JSON.stringify(out), 'utf8');
   fs.renameSync(tmpPath, LEXICON_OUT_PATH);
@@ -250,7 +251,7 @@ function main() {
   console.log('==============================================================================');
   console.log(' 서재(Seojae) 그리스어 마스터 렉시콘 생성 완료 (유료 API 호출 0회)');
   console.log('==============================================================================');
-  console.log(` 출력 파일    : data/lexicon-greek.json (${sizeMb} MB)`);
+  console.log(` 출력 파일    : data/lexicons/lexicon-greek.json (${sizeMb} MB)`);
   console.log(` 스캔 코퍼스  : 완성 ${scannedRows.toLocaleString()}행 / ${scannedWords.toLocaleString()}단어`);
   console.log(` 엄선 표제어  : ${out.meta.lemmaCount.toLocaleString()}개 (검수 기준 통과 어원만 수록)`);
   console.log(` 동사 6슬롯   : ${ppCount.toLocaleString()}개 표제어`);

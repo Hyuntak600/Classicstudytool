@@ -320,7 +320,7 @@ Batch API 50% 반값 비동기 모드:
 // ============================================================================
 let _cachedGreekLexicon = null;
 let _cachedExternalGreekLexicon = null;
-const GREEK_LEXICON_PATH = path.join(DATA_DIR, 'lexicon-greek.json');
+const GREEK_LEXICON_PATH = path.join(DATA_DIR, 'lexicons', 'lexicon-greek.json');
 
 function normalizeGreekSurface(raw) {
   return String(raw || '')
@@ -602,8 +602,15 @@ function evalRawChapterFile(filePath) {
   return ctx.window.__RAW_CHAPTER_DATA || {};
 }
 
+function getWorkDataDir(work) {
+  const langDir = work.langGroup && work.langGroup.startsWith('romance')
+    ? 'romance'
+    : (work.langGroup || 'misc');
+  return path.join(DATA_DIR, langDir, work.key);
+}
+
 function getBookBundle(work) {
-  const bundlePath = path.join(DATA_DIR, `data-book${work.name}.js`);
+  const bundlePath = path.join(getWorkDataDir(work), `data-book${work.name}.js`);
   if (!fs.existsSync(bundlePath)) return null;
   if (bookBundleCache.has(bundlePath)) return bookBundleCache.get(bundlePath);
   const data = evalRawChapterFile(bundlePath);
@@ -617,7 +624,7 @@ function getBookBundle(work) {
  */
 function loadChapterState(meta, work, book) {
   const fileId = meta.getFileId(work, book);
-  const linePath = path.join(DATA_DIR, `${fileId}.js`);
+  const linePath = path.join(getWorkDataDir(work), `${fileId}.js`);
   const hasLineFile = fs.existsSync(linePath);
 
   const bundle = getBookBundle(work);
@@ -668,12 +675,13 @@ function loadChapterState(meta, work, book) {
 
 /**
  * Atomic Write + node --check 문법 검증
- * 1) data/<fileId>.tmp.js 에 기록
+ * 1) data/<lang>/<work>/<fileId>.tmp.js 에 기록
  * 2) node --check 로 JS 문법 검증 (실패 시 .tmp.js 삭제 후 예외 throw, 기존 파일 무손상)
  * 3) fs.renameSync 로 원자적 교체
  */
 function atomicWriteJsFile(finalPath, jsContent) {
   const dir = path.dirname(finalPath);
+  fs.mkdirSync(dir, { recursive: true });
   const base = path.basename(finalPath, '.js');
   const tmpPath = path.join(dir, `${base}.tmp.js`);
   fs.writeFileSync(tmpPath, jsContent, 'utf8');
@@ -897,7 +905,7 @@ function isGreekFunctionWord(w) {
  * 그리스어 마스터 렉시콘("@" / "@사전" / 키 생략) + 고정 기능어 자동 채움:
  * - (0) 100% 비모호 고정 기능어(καί, δέ, μέν 등)는 누락된 pos/lemma/parse/gloss_en/background 자동 채움
  * - (1) 우선순위 1: shell.html의 GEM_ETY (45개 검수본)
- * - (2) 우선순위 2: data/lexicon-greek.json (코퍼스·3.8-flash 엄선 7,100+ 표제어 어원 및 1,900+ 동사 6슬롯)
+ * - (2) 우선순위 2: data/lexicons/lexicon-greek.json (코퍼스·3.8-flash 엄선 7,100+ 표제어 어원 및 1,900+ 동사 6슬롯)
  * - 표제어가 사전에 있고 모델이 "@" 또는 "@사전"을 쓰거나 키(et/pp)를 생략하면 검수본으로 자동 채움
  * - 사전에 없는 단어에 모델이 "@" 또는 "@사전"을 오용하거나 키를 생략하면 빈 문자열 유지 -> Hard 차단
  */
@@ -2888,6 +2896,7 @@ export {
   calcCallCost,
   atomicWriteJsFile,
   loadShellMetadata,
+  getWorkDataDir,
   loadChapterState,
   saveChapterState,
   isRowCoded,

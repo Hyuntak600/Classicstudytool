@@ -9,6 +9,8 @@ data/.build-progress.json
 data/.batch-jobs.json
 data/*.tmp.js
 data/*.tmp.json
+data/**/*.tmp.js
+data/**/*.tmp.json
 
 # OS / 편집기 임시 파일
 .DS_Store

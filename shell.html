@@ -5405,7 +5405,35 @@ const CHAPTER_DATA_IDS = {
 // 요청하면(같은 세션 안에서 두 챕터가 같은 파일을 참조하는 등) 이미 진행
 // 중인 로드를 그대로 재사용해 중복 <script> 삽입을 막는다.
 const __chapterScriptPromises = {};
-// 원문만 있는 작품·성경은 작품(성경은 책) 하나 = data/data-book{name}.js 하나. 장별 파일(data-lines{name}{장}.js)이 있으면 그쪽이 우선
+// 2단계 폴더 구조(data/<lang>/<work>/) 경로 해석기 — window.__RAW_CHAPTER_DATA[fileId] 키는 그대로 유지
+const __DATA_WORK_DIRS = (() => {
+  const entries = [
+    { name: 'Iliad', dir: 'greek/iliad' },
+    { name: 'Meta', dir: 'latin/meta' },
+    { name: 'Genesis', dir: 'hebrew/genesis' },
+    { name: 'Cid', dir: 'romance/cid' },
+    { name: 'Lusiadas', dir: 'romance/lusiadas' },
+    { name: 'Sanguo', dir: 'chinese/sanguo' },
+  ];
+  HEB_BOOKS.forEach(b => entries.push({ name: b.name, dir: 'hebrew/' + b.key }));
+  GNT_BOOKS.forEach(b => entries.push({ name: b.name, dir: (b.lat ? 'latin/' : 'greek/') + b.key }));
+  return new Map(entries.map(e => [e.name, e.dir]));
+})();
+function resolveDataSubpath(fileId) {
+  const s = String(fileId || '');
+  let name = '';
+  if (s.startsWith('data-book')) name = s.slice(9);
+  else if (s.startsWith('data-lines')) {
+    const rest = s.slice(10);
+    name = __DATA_WORK_DIRS.has(rest) ? rest : rest.replace(/\d+$/, '');
+  }
+  const dir = name && __DATA_WORK_DIRS.get(name);
+  return dir ? dir + '/' + s + '.js' : s + '.js';
+}
+function resolveDataUrl(fileId) {
+  return 'data/' + resolveDataSubpath(fileId);
+}
+// 원문만 있는 작품·성경은 작품(성경은 책) 하나 = data/<lang>/<work>/data-book{name}.js 하나. 장별 파일(data-lines{name}{장}.js)이 있으면 그쪽이 우선
 // (해설을 넣어 내보낸 장 파일이 원문 묶음보다 먼저 읽힌다).
 function loadChapterScript(fileId) {
   const b = HEB_BOOKS.concat(GNT_BOOKS, { name: 'Genesis' }, { name: 'Meta' }, { name: 'Lusiadas' }).find(x => new RegExp('^data-lines' + x.name + '\\d+$').test(fileId));
@@ -5416,7 +5444,7 @@ function loadChapterScript(fileId) {
     if (raw[bookId] && !raw[fileId]) { delete raw[bookId]; delete __chapterScriptPromises[bookId]; }   // 데이터를 비운 뒤 다시 읽기
     return loadScriptFile(bookId).then(() => {
       const data = window.__RAW_CHAPTER_DATA[fileId];
-      if (!data) throw new Error('data/' + bookId + '.js 에 ' + fileId + ' 가 없습니다.');
+      if (!data) throw new Error(resolveDataUrl(bookId) + ' 에 ' + fileId + ' 가 없습니다.');
       return data;
     });
   };
@@ -5437,7 +5465,7 @@ function loadScriptFile(fileId) {
   }
   if (__chapterScriptPromises[fileId]) return __chapterScriptPromises[fileId];
 
-  const url = 'data/' + fileId + '.js';
+  const url = resolveDataUrl(fileId);
   const fail = () => new Error(url + ' 파일을 찾을 수 없거나 불러오지 못했습니다. shell.html과 같은 위치에 data 폴더가 있는지 확인하세요.');
   const done = (resolve, reject) => {
     const data = window.__RAW_CHAPTER_DATA && window.__RAW_CHAPTER_DATA[fileId];
@@ -8745,7 +8773,7 @@ const CS_DESC_DEFAULT = '이 권은 아직 준비 중이에요.<br>곧 추가할
 function showComingSoon(work, book, accentKey, missingFile) {
   const view = document.getElementById('view-comingsoon');
   const descEl = document.getElementById('csDesc');
-  if (descEl) { descEl.innerHTML = CS_DESC_DEFAULT; descEl.title = missingFile ? 'data/' + missingFile : ''; }   // 운영자용 파일 이름은 화면에 드러내지 않고 마우스를 올리면 보이게
+  if (descEl) { descEl.innerHTML = CS_DESC_DEFAULT; descEl.title = missingFile ? resolveDataUrl(String(missingFile).replace(/\.js$/i, '')) : ''; }   // 운영자용 파일 이름은 화면에 드러내지 않고 마우스를 올리면 보이게
   view.classList.remove('theme-iliad', 'theme-meta', 'theme-genesis', 'theme-cid', 'theme-lusiadas', 'theme-sanguo');
   const themeMap = { meta: 'theme-meta', genesis: 'theme-genesis', cid: 'theme-cid', lusiadas: 'theme-lusiadas', sanguo: 'theme-sanguo' };
   const themeClass = themeMap[accentKey] || (HEB_KEYS.has(accentKey) ? 'theme-genesis' : 'theme-iliad');
@@ -11953,7 +11981,7 @@ function goToLine(viewId, idx) {
     const x = exportPatch(); if (!x) return '';
     const suffix = String(tag).replace(/[^\w가-힣-]+/g, '-');
     download(x.fileId + '-동기화-' + suffix + '.js', x.js, 'text/javascript');
-    return '⬇ 변경분 파일 다운로드 (' + tag + ', 수정 ' + x.updates.length + '행) — 파일 안의 코드를 VS Code data/' + x.fileId + '.js 맨 아래에 추가하세요';
+    return '⬇ 변경분 파일 다운로드 (' + tag + ', 수정 ' + x.updates.length + '행) — 파일 안의 코드를 VS Code ' + resolveDataUrl(x.fileId) + ' 맨 아래에 추가하세요';
   }
   async function clearMine() {
     const store = loadUserLines(), chapter = S.ch;
@@ -12136,7 +12164,7 @@ function goToLine(viewId, idx) {
     if (!m) { vfRow(out, 'warn', '저장소를 “아이디/저장소” 모양으로 적어 주세요. 브랜치는 @main, 폴더는 :data 처럼 덧붙일 수 있어요.'); return; }
     if (isNaN(S.book) || !S.ch || S.work.custom) { vfRow(out, 'warn', 'data 파일이 있는 작품·권을 먼저 고르세요.'); return; }
     const row = vfRow(out, '', 'GitHub 확인 중…');
-    const fileId = CHAPTER_DATA_IDS[S.ch.dataVar], dir = (m[4] || 'data').replace(/^\/+|\/+$/g, ''), path = (dir ? dir + '/' : '') + fileId + '.js';
+    const fileId = CHAPTER_DATA_IDS[S.ch.dataVar], dir = (m[4] || 'data').replace(/^\/+|\/+$/g, ''), path = (dir ? dir + '/' : '') + resolveDataSubpath(fileId);
     const api = 'https://api.github.com/repos/' + m[1] + '/' + m[2], enc = path.split('/').map(encodeURIComponent).join('/');
     try {
       const r = await fetch(api + '/contents/' + enc + (m[3] ? '?ref=' + encodeURIComponent(m[3]) : ''), { headers: { Accept: 'application/vnd.github.raw+json' }, cache: 'no-store' });
@@ -12173,7 +12201,7 @@ function goToLine(viewId, idx) {
       if (x) {
         let srv = null, why = '';
         try {
-          const r = await fetch('data/' + x.fileId + '.js?t=' + Date.now(), { cache: 'no-store' });
+          const r = await fetch(resolveDataUrl(x.fileId) + '?t=' + Date.now(), { cache: 'no-store' });
           if (!r.ok) why = 'HTTP ' + r.status; else { srv = parseDataJs(await r.text()); if (!srv) why = '행 배열을 읽지 못함'; }
         } catch (e) { why = location.protocol === 'file:' ? '이 페이지가 file://로 열려 있어요' : String(e && e.message ? e.message : e); }
         if (srv) { normalizeChapterData(srv, 'server'); extra = d => describeDiff(d, diffRows(x.merged, srv), x.fileId + '.js', '프로젝트 폴더(서버)'); }
@@ -12281,7 +12309,7 @@ function goToLine(viewId, idx) {
     const x = exportPatch(); if (!x) return;
     const ok = await copyExportText(x.js);
     qMsg(ok
-      ? x.updates.length + '행 변경분 코드를 복사했어요. VS Code의 data/' + x.fileId + '.js 맨 아래에 붙여넣고 저장하세요. 수정분은 추가와 기존 행 교체를 ref 기준으로 처리하며, 브라우저에도 계속 보존돼요.'
+      ? x.updates.length + '행 변경분 코드를 복사했어요. VS Code의 ' + resolveDataUrl(x.fileId) + ' 맨 아래에 붙여넣고 저장하세요. 수정분은 추가와 기존 행 교체를 ref 기준으로 처리하며, 브라우저에도 계속 보존돼요.'
       : '코드를 클립보드에 복사하지 못했어요. 브라우저의 클립보드 권한을 확인하거나 맨 아래 ‘내보내기’를 이용하세요.');
   });
   // 자동 코딩이 끝나면 .js 를 자동으로 받을지 (선택은 이 브라우저에 기억)
@@ -13307,7 +13335,7 @@ async function peekChapter(c, fn) {
   if (!wasLoaded && !c.built) {   // 열어 보지 않은 권은 메모리에서 되돌려 놓는다
     const id = CHAPTER_DATA_IDS[c.dataVar];
     try { delete window[c.dataVar]; delete __baseLines[c.dataVar]; delete window.__RAW_CHAPTER_DATA[id]; delete __chapterScriptPromises[id]; } catch (e) {}
-    document.querySelectorAll('script[src="data/' + id + '.js"]').forEach(n => n.remove());
+    document.querySelectorAll('script[src="' + resolveDataUrl(id) + '"]').forEach(n => n.remove());
   }
   return out;
 }

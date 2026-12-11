@@ -9,10 +9,10 @@
 기존 LLM 원문 구축 방식은 모든 행의 모든 단어마다 어원(4문장)·동사 변화형·기능어 설명을 매번 새로 생성해 **토큰 비용이 폭증하고 품질 편차(환각·서지 날조)가 커지는 문제**가 있었습니다. 서재 워크플로우는 아래 **4대 기둥**으로 이를 해결합니다.
 
 1. **마스터 렉시콘(`@사전`) 선구축 + 문맥 검증 분리**
-   - 고빈도 표제어의 어원(`etymology`)과 동사 주요변화형(`principalParts` / `root`)을 별도 JSON(`data/lexicon-<lang>.json`)에 검수본으로 사전 축적합니다.
+   - 고빈도 표제어의 어원(`etymology`)과 동사 주요변화형(`principalParts` / `root`)을 별도 JSON(`data/lexicons/lexicon-<lang>.json`)에 검수본으로 사전 축적합니다.
    - 본문 분석 시 AI에게는 해당 배치에 등장하는 사전에 등록된 어휘 목록만 힌트로 전달합니다. AI는 긴 어원을 새로 쓰지 않고 **문맥상 그 표제어가 맞는지(동음이의어 여부)만 판정해 `"@사전"` 한 단어만 출력**하며, 수집 단계에서 검증된 검수본으로 자동 치환됩니다.
 2. **2-Tier 모델 분업 (고품질 선제작 + 최저가 대량 생산)**
-   - **Tier 1 (상위 모델 · 소액 1회 투자)**: 코퍼스 최빈출 300~500개 표제어·기능어·핵심 동사 변화형을 `gemini-3.8-flash` 등 상위 모델 Batch로 **딱 1번만** 박사급 품질로 제작해 `data/lexicon-<lang>.json`(`source: "llm38"` / `"manual"`)에 고정합니다.
+   - **Tier 1 (상위 모델 · 소액 1회 투자)**: 코퍼스 최빈출 300~500개 표제어·기능어·핵심 동사 변화형을 `gemini-3.8-flash` 등 상위 모델 Batch로 **딱 1번만** 박사급 품질로 제작해 `data/lexicons/lexicon-<lang>.json`(`source: "llm38"` / `"manual"`)에 고정합니다.
    - **Tier 2 (최저가 모델 · 본문 전량 생산)**: 본문 전권은 `gemini-3.1-flash-lite` **Batch API (50% 반값)**로 파싱·구문·배경·`@사전` 문맥 판정을 수행합니다.
 3. **기능어(Function Words) 최소화 + 고정 기능어 3키 자동 채움**
    - 일반 관사·전치사·접속사·소사·허사는 `syntax` 1~2문장, `background` 15~40자 짧은 1문장으로 최소화합니다.
@@ -70,7 +70,7 @@ flowchart LR
 
 ### Step 2. 고빈도 렉시콘 Tier-1 선제작 (소액 1회 투자, 약 A\$0.30~0.80)
 - Step 1에서 뽑은 **기능어 + 최빈출 미등록 표제어 300~500개**를 상위 모델(`gemini-3.8-flash` Batch 50%)로 **딱 1번만** 생성합니다.
-- 생성 결과는 반드시 자동 검증(실명 서지·4요소 어원·동사 슬롯 수·한국어 서술)을 통과시켜 `data/lexicon-<lang>.json`에 `source: "llm38"`(사람이 직접 손본 항목은 `source: "manual"`)으로 병합합니다.
+- 생성 결과는 반드시 자동 검증(실명 서지·4요소 어원·동사 슬롯 수·한국어 서술)을 통과시켜 `data/lexicons/lexicon-<lang>.json`에 `source: "llm38"`(사람이 직접 손본 항목은 `source: "manual"`)으로 병합합니다.
 - **보존 우선순위 원칙**:
   1. `source: "shell"` / `"manual"` (최우선, 점수 10,000)
   2. `source: "llm38"` (상위 모델 제작본, 점수 5,000 — 이후 무료 리빌드 시 절대 덮어쓰지 않음)
@@ -82,7 +82,7 @@ flowchart LR
 | # | 위치 (`scripts/master_builder.mjs`) | 적용 내용 |
 |---|---|---|
 | 1 | `is<Lang>FunctionWord(w)` | 해당 언어의 기능어 품사·어형 판정기 등록 (활용 설명이 필요한 핵심 대명사는 제외) |
-| 2 | `loadExternalLexicon(lang)` / `expandLexiconWord(w, lang)` | `data/lexicon-<lang>.json` 로드, `"@사전"` 출력 시 `etymology` 및 동사 `principalParts`/`root` 자동 치환 |
+| 2 | `loadExternalLexicon(lang)` / `expandLexiconWord(w, lang)` | `data/lexicons/lexicon-<lang>.json` 로드, `"@사전"` 출력 시 `etymology` 및 동사 `principalParts`/`root` 자동 치환 |
 | 3 | `buildSystemPrompt(work)` | ① `gloss_kr`·`gloss_en`(그룹 B는 `meaning`·`kr_reading`) 명시 ② 동사 변화형 슬롯 `(미상)` 채움 예시 ③ 기능어 `syntax` 1~2문장 / `background` 15~40자 1문장 규칙 ④ `@사전` 규칙 |
 | 4 | `buildUserPrompt(work, book, batchRows)` | 구두점 단독 토큰 필터 + 배치 토큰과 매칭되는 `[마스터 사전 보유 어휘]` 힌트 블록 자동 첨부 |
 | 5 | `validateRow` + `test_master_builder.mjs` | 기능어 `minSyntax=1, minBg=1`, 비동사 POS의 `isVerbDerived` 오탐 방지, 회귀 테스트 추가 후 `node --test scripts/test_master_builder.mjs` 100% 통과 확인 |
@@ -107,7 +107,7 @@ flowchart LR
    - 수집 시 `node --check` 문법 검증 + `.tmp.js → rename` Atomic Write가 자동 수행됩니다.
    - **1권/1배치 완료될 때마다 즉시 `git add → git commit → git push origin main`**으로 결과물을 원격에 안전 저장합니다.
 3. **무료 렉시콘 주기적 리빌드 (복리 절감 루프)**:
-   - 2~3권이 완료될 때마다 `node scripts/build_<lang>_lexicon.mjs`를 재실행(API 비용 A\$0)해 새로 축적된 고품질 어원·변화형을 `data/lexicon-<lang>.json`에 자동 반영하고 푸시합니다.
+   - 2~3권이 완료될 때마다 `node scripts/build_<lang>_lexicon.mjs`를 재실행(API 비용 A\$0)해 새로 축적된 고품질 어원·변화형을 `data/lexicons/lexicon-<lang>.json`에 자동 반영하고 푸시합니다.
    - **효과**: 작품이 진행될수록 렉시콘 커버리지가 60% → 75% → 85%+로 올라가며 **뒤로 갈수록 행당 비용이 계속 낮아집니다.**
 
 ### Step 6. 보류 행(Held Rows) 일괄 정리 & 최종 검수
@@ -156,20 +156,20 @@ flowchart LR
 
 ### 4.2 라틴어 처음부터 실행 순서 (Step-by-Step)
 1. **무료 시드 추출 (`scripts/build_latin_lexicon.mjs`)**:
-   - `scripts/build_greek_lexicon.mjs`를 복제·일반화해 `data/lexicon-latin.json` 생성기 작성.
+   - `scripts/build_greek_lexicon.mjs`를 복제·일반화해 `data/lexicons/lexicon-latin.json` 생성기 작성.
    - 기존 `meta` 343행에서 검수 기준 통과 표제어·4슬롯 먼저 추출(A\$0).
 2. **코퍼스 빈도 추출 + Tier-1 선제작 (약 A\$0.40~0.60)**:
    - `meta` + 라틴 고전 + 불가타 전체 원문에서 최빈출 표제어 400개(기능어 ~60어 + 고빈도 동사 4슬롯 ~150어 + 핵심 명사/형용사 ~190어) 추출.
-   - `gemini-3.8-flash` Batch 50%로 1회 생성 → 자동 검증 → `data/lexicon-latin.json`에 `source: "llm38"`로 병합.
+   - `gemini-3.8-flash` Batch 50%로 1회 생성 → 자동 검증 → `data/lexicons/lexicon-latin.json`에 `source: "llm38"`로 병합.
    - **기대 효과**: 시작 전부터 라틴어 전체 토큰의 **약 60~70%**가 `@사전` 렉시콘에 적중!
 3. **`master_builder.mjs` 라틴어 배선**:
-   - `isLatinFunctionWord`, `data/lexicon-latin.json` 로더, 라틴어 `buildSystemPrompt` 기능어 최소화 & `@사전` 규칙, `buildUserPrompt` 라틴어 힌트 블록, `validateRow` 기능어 기준 및 유닛 테스트 추가.
+   - `isLatinFunctionWord`, `data/lexicons/lexicon-latin.json` 로더, 라틴어 `buildSystemPrompt` 기능어 최소화 & `@사전` 규칙, `buildUserPrompt` 라틴어 힌트 블록, `validateRow` 기능어 기준 및 유닛 테스트 추가.
 4. **파일럿 검증 (`meta` 1권 10행)**:
    - `GEMINI_API_KEY="$GEMINI_API_KEY_REAL" node scripts/master_builder.mjs --work=meta --book=1 --limit=10 --model=lite --batch-submit --max-aud=0.50 --monthly-cap-aud=15.00`
    - 통과율 ≥95%, 4슬롯 정확도, `@사전` 치환율, 행당 단가 확인.
 5. **우선순위 순차 생산 & 렉시콘 복리 확장**:
    - 추천 순서: `meta` (변신 이야기 1~15권) → 주요 라틴 고전(베르길리우스·키케로·카이사르·아우구스티누스 등) → 불가타 성경(복음서·창세기·시편·서신서 순).
-   - 2~3권 완료마다 `node scripts/build_latin_lexicon.mjs` 재실행(무료) → `data/lexicon-latin.json` 자동 비대화 → 이후 권 단가 추가 하락.
+   - 2~3권 완료마다 `node scripts/build_latin_lexicon.mjs` 재실행(무료) → `data/lexicons/lexicon-latin.json` 자동 비대화 → 이후 권 단가 추가 하락.
    - **예상 원가**: 10,301행(`meta` 잔여 전권) 기준 행당 ~A\$0.0017 적용 시 **약 A\$17.50** (Batch 50% + 렉시콘 + 기능어 최소화 기준; 기존 `3.8-flash` 단독 대비 ~A\$100 → ~A\$17.5로 절감).
 
 ---
@@ -177,7 +177,7 @@ flowchart LR
 ## 5. 기타 언어권별 핵심 주의사항
 
 ### 5.1 성경 히브리어 (`hebrew`)
-- **어근 중심 렉시콘 (`data/lexicon-hebrew.json`)**: 표제어(`lemma`)뿐만 아니라 **삼자음 어근(`root`, 예: `ב־ר־א`, `א־מ־ר`) 단위**로 어원을 캐싱하면 동일 어근 파생어(동사 7어간 + 파생 명사)의 적중률이 극대화됩니다.
+- **어근 중심 렉시콘 (`data/lexicons/lexicon-hebrew.json`)**: 표제어(`lemma`)뿐만 아니라 **삼자음 어근(`root`, 예: `ב־ר־א`, `א־מ־ר`) 단위**로 어원을 캐싱하면 동일 어근 파생어(동사 7어간 + 파생 명사)의 적중률이 극대화됩니다.
 - **접두사 결합형 주의**: 히브리어 원문 토큰은 `וַיֹּאמֶר`(접속사+동사), `בְּרֵאשִׁית`(전치사+명사), `הָאָרֶץ`(관사+명사)처럼 결합된 형태가 많습니다. `surfaceToLemma` 매핑 시 니쿠드(모음부호) 정규화 및 접두사 결합형과 단독 기능어를 구분해야 합니다.
 - **`principalParts` 절대 금지**: 검증기에서 비허용으로 차단하고 `root` 필드를 모든 단어 필수로 강제합니다.
 - **서지**: `HALOT`, `BDB`, `Joüon-Muraoka`, `Gesenius(GKC)`, `Waltke-O'Connor`.
@@ -189,7 +189,7 @@ flowchart LR
 
 ### 5.3 고전 중국어 (`chinese` · 그룹 B)
 - **완전 별도 스키마(그룹 B)**: `g, pos, lemma, pinyin, kr_reading, syntax, meaning, background, etymology, simplified` 10개 필드 고정 (`parse`, `gloss_kr`, `gloss_en`, `principalParts`, `root` 절대 금지).
-- **단자(單字) 기반 렉시콘의 엄청난 효율**: 한문은 형태 변화(굴절)가 없으므로 `data/lexicon-chinese.json`을 한자(번체 `g`) 기준으로 구축하면, **상위 1,500~2,000자만 확보해도 `삼국지연의` 120회 전체 글자의 90%+**에서 `pinyin`, `kr_reading`, `simplified`, `etymology`를 `@사전`으로 재사용할 수 있습니다! (단, 다독음자·품사전성자 예: `長`, `樂`, `行`, `爲`, `與`, `使`는 동음이의어 보호 목록으로 분리해 문맥상 AI가 `pinyin`/`meaning`을 직접 확정)
+- **단자(單字) 기반 렉시콘의 엄청난 효율**: 한문은 형태 변화(굴절)가 없으므로 `data/lexicons/lexicon-chinese.json`을 한자(번체 `g`) 기준으로 구축하면, **상위 1,500~2,000자만 확보해도 `삼국지연의` 120회 전체 글자의 90%+**에서 `pinyin`, `kr_reading`, `simplified`, `etymology`를 `@사전`으로 재사용할 수 있습니다! (단, 다독음자·품사전성자 예: `長`, `樂`, `行`, `爲`, `與`, `使`는 동음이의어 보호 목록으로 분리해 문맥상 AI가 `pinyin`/`meaning`을 직접 확정)
 - **문언 허사 최소화**: `之, 乎, 者, 也, 矣, 焉, 哉, 於, 以, 而, 則, 乃, 遂, 亦` 등은 `background` 1문장, `syntax` 1~2문장으로 최소화.
 
 ---
@@ -221,7 +221,7 @@ GEMINI_API_KEY="$GEMINI_API_KEY_REAL" node scripts/master_builder.mjs --batch-st
 GEMINI_API_KEY="$GEMINI_API_KEY_REAL" node scripts/master_builder.mjs --batch-collect --monthly-cap-aud=15.00
 
 # 7. 완료 즉시 Git 커밋 & 푸시 (1권/1배치 완료마다 필수)
-git add data/data-lines<Work><N>.js
+git add data/<lang>/<work>/data-lines<Work><N>.js
 git commit -m "Build <Work> Book <N> via gemini-3.1-flash-lite Batch (<saved>/<total> rows, A\$<cost>)"
 git push origin main
 
@@ -249,5 +249,5 @@ GEMINI_API_KEY="$GEMINI_API_KEY_REAL" node scripts/auto_roll.mjs \
 - [ ] **스키마 & 특수 필드 정의**: 그룹 A/B 선택, 특수 필드(예: 산스크리트어 `dhātu` 어근 / 아랍어 삼자음 `root` / 고대영어 강변화 동사 4슬롯) 및 금지 필드 확정
 - [ ] **지정 실명 서지(`NAMED_CITATIONS`) 등록**: 예) 산스크리트어 `Monier-Williams, Mayrhofer(EWAia), Whitney`, 고대영어 `Bosworth-Toller, OED, Hogg`, 아랍어 `Lane, Wehr, Lisān al-ʿArab, Wright`
 - [ ] **기능어 목록 + 동음이의어 보호 목록 작성**: `is<Lang>FunctionWord()` 구현 및 `minSyntax=1, minBg=1` 배선
-- [ ] **마스터 렉시콘 구축**: `scripts/build_<lang>_lexicon.mjs` + 최빈출 300~500어 Tier-1 선제작 → `data/lexicon-<lang>.json`
+- [ ] **마스터 렉시콘 구축**: `scripts/build_<lang>_lexicon.mjs` + 최빈출 300~500어 Tier-1 선제작 → `data/lexicons/lexicon-<lang>.json`
 - [ ] **회귀 테스트 & 10행 파일럿 통과**: `scripts/test_master_builder.mjs` 케이스 추가 후 10행 파일럿 통과율 ≥95% 확인 뒤 본량 Batch 개시

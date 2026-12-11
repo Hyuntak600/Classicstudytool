@@ -136,7 +136,7 @@ function pushChangedDataFiles(label) {
     .split('\n')
     .filter(Boolean)
     .map(l => l.slice(3).trim().replace(/^"(.*)"$/, '$1'))
-    .filter(f => f.startsWith('data/data-lines') || f.startsWith('data/lexicon-'));
+    .filter(f => f.startsWith('data/') && (path.basename(f).startsWith('data-lines') || path.basename(f).startsWith('lexicon-')));
   if (changed.length === 0) return false;
 
   runGit(['add', ...changed]);

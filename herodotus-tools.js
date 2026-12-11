@@ -2,8 +2,8 @@
 const fs = require('fs');
 const { execFileSync } = require('child_process');
 const ROOT = 'C:/Users/Windows10/Desktop/Classicstudytool';
-const F = ROOT + '/data/data-linesHerodotus1.js';
-const BOOK = ROOT + '/data/data-bookHerodotus.js';
+const F = ROOT + '/data/greek/herodotus/data-linesHerodotus1.js';
+const BOOK = ROOT + '/data/greek/herodotus/data-bookHerodotus.js';
 const PROG = ROOT + '/herodotus-progress.txt';
 const HMAP = JSON.parse(fs.readFileSync(__dirname + '/herodotus-hmap.json', 'utf8'));
 const KEY = 'data-linesHerodotus1';
