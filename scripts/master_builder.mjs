@@ -45,7 +45,7 @@ const USD_TO_AUD = 1.55;
 const DEFAULT_MAX_RUN_AUD = 2.50;
 const DEFAULT_MONTHLY_CAP_AUD = 12.00;
 const MAX_CONSECUTIVE_ERRORS = 3;
-const DEFAULT_BATCH_SIZE = 6;
+const DEFAULT_BATCH_SIZE = 4;
 const DEFAULT_CONCURRENCY = 3;
 const MAX_RETRIES = 0; // 재시도 0회 직진 원칙
 const API_TIMEOUT_MS = 120_000;
@@ -1328,8 +1328,9 @@ function buildSystemPrompt(work) {
 - b(배경): 내용어는 3문장+, 일반 기능어는 15~40자 짧은 1문장(장면 반복·일반론 금지).
 - et(어원): 미등록 단어만 4문장+, 4요소(①PIE 재구형/선그리스어 ②동계어 ≥2개 ③음운·의미 변화 ④현대어 흔적) + 실명 서지 ≥1회(LSJ, Chantraine(DELG), Beekes(EDG), Frisk(GEW), BDAG, Muraoka).
 [토큰 초절감 2대 규칙 — @사전 자동 채움]
-1) 사용자 프롬프트 [고정기능어] 단어: p, l, pa, e, b, et가 사전으로 자동 채워지므로 {"g":"...","k":"문맥 한국어 뜻","s":"핵심 구문 1~2문장 [형식표기]"} 3개 키만 출력하라.
-2) 사용자 프롬프트 [사전보유] 단어: 문맥상 표제어(l)가 맞으면 et 키(및 pp 표시 동사는 pp 키)를 아예 생략하라(수집기가 검수본으로 자동 채움; 동음이의어·미등록어만 직접 작성, 미등록어에 "@사전" 사용 금지).`;
+1) 일반 단어(명사·동사·형용사·분사·부정사·대명사·부사·관사·다격전치사 등 [고정기능어]에 없는 모든 단어): 반드시 g, p, l, pa, k, e, s, b 8개 키를 전부 출력하라(누락 시 오류 차단!). 단, [사전보유] 목록과 문맥 표제어가 일치하면 et 키(및 pp 표시 동사는 pp 키)만 생략한다. 미등록 단어는 et(및 동사류 pp)를 직접 작성하며 미등록어에 "@사전" 사용 금지.
+2) [고정기능어] 목록에 명시된 단어만: p, l, pa, e, b, et가 자동 채워지므로 {"g":"...","k":"...","s":"..."} 3개 키만 출력한다.
+출력 예시(한 줄): [{"r":"Iliad 1.1","t":"분노를 노래하소서.","w":[{"g":"μῆνιν","p":"명사","l":"μῆνις, μήνιδος, ἡ","pa":"sg.acc.f.","k":"분노를","e":"wrath","s":"[DP μῆνιν] 목적어다. 문두 강조 위치다. 타동사 논항이다.","b":"서사시의 핵심 주제어다. 아킬레우스의 신적 분노를 뜻한다. 첫 단어로 주제를 선언한다."},{"g":"καὶ","k":"그리고","s":"[CONJ καὶ] 두 절을 대등하게 연결한다."}]}]`;
   }
 
   if (work.langGroup === 'latin') {
@@ -1575,10 +1576,9 @@ function updateBuildProgress(chapterState, work, book, lastRef, sessionSavedCoun
 // 8. Gemini REST API 호출 (실시간 Standard + 50% 반값 Batch API)
 // ============================================================================
 function extractJsonFromText(text) {
-  const trimmed = String(text || '').trim();
-  // responseMimeType: application/json 이지만 방어적으로 코드펜스 제거 지원
-  const fenced = /^```(?:json)?\s*([\s\S]*?)\s*```$/i.exec(trimmed);
-  const candidate = fenced ? fenced[1].trim() : trimmed;
+  let candidate = String(text || '').trim();
+  // responseMimeType: application/json 이지만 방어적으로 앞/뒤 stray 코드펜스 제거 지원
+  candidate = candidate.replace(/^```(?:json)?\s*/i, '').replace(/\s*```+$/g, '').trim();
   return JSON.parse(candidate);
 }
 

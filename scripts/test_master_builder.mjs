@@ -540,10 +540,10 @@ test('초압축 토큰 4대 최적화: 단축 키 복원 · et/pp 생략 자동�
   const meta = loadShellMetadata();
   const iliad = meta.byKey.get('iliad');
 
-  // (3) 기본 batchSize=6 & 압축된 그리스어 systemPrompt (<2,500자)
-  assert.equal(parseArgs([]).batchSize, 6);
+  // (3) 기본 batchSize=4 & 압축된 그리스어 systemPrompt (<3,000자)
+  assert.equal(parseArgs([]).batchSize, 4);
   const grkSys = buildSystemPrompt(iliad);
-  assert.ok(grkSys.length < 2500, `그리스어 systemPrompt 압축 부족: ${grkSys.length}자`);
+  assert.ok(grkSys.length < 3000, `그리스어 systemPrompt 압축 부족: ${grkSys.length}자`);
 
   // (4) 고정 기능어 판정 (καὶ, δ᾽ 포함 / 다격 전치사 ἐπί 제외)
   assert.equal(lookupFixedGreekFunctionWord('καὶ')?.lemma, 'καί');
