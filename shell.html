@@ -234,7 +234,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 <style id="sj-boot-css">
 /* 첫 화면: 새 디자인(파일 끝의 패치)이 다 적용될 때까지 옛 모습을 보이지 않게 가린다 */
 html.sj-boot body>*{opacity:0!important;pointer-events:none!important;transition:none!important;animation:none!important}
-html.sj-boot body::after{content:"서재";position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px;letter-spacing:.2em;opacity:.45}
+html.sj-boot body::after{content:"Unstolen";position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px;letter-spacing:.2em;opacity:.45}
 </style>
 <script>
 document.documentElement.classList.add('sj-boot');
@@ -243,11 +243,11 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
 <meta name="theme-color" content="#FAFAF8" id="themeColorMeta">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="서재">
-<title>서재 · 고전 원문 학습 도구</title>
+<meta name="apple-mobile-web-app-title" content="Unstolen">
+<title>Unstolen · 고전 원문 학습 도구</title>
 <meta name="description" content="일리아스·변신 이야기·창세기 등 고전 원문을 단어별 문법 분석과 한국어 번역으로 읽는 무료 학습 도구.">
 <link rel="canonical" href="https://YOUR-DOMAIN.example/shell.html" id="sjCanonical">
-<meta property="og:type" content="website"><meta property="og:site_name" content="서재"><meta property="og:title" content="서재 · 고전 원문 학습 도구" id="sjOgTitle"><meta property="og:description" content="고전 원문을 단어별 문법 분석과 함께 읽는 학습 도구." id="sjOgDesc">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Unstolen"><meta property="og:title" content="Unstolen · 고전 원문 학습 도구" id="sjOgTitle"><meta property="og:description" content="고전 원문을 단어별 문법 분석과 함께 읽는 학습 도구." id="sjOgDesc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- 서재(허브) 화면과 공통 UI에 쓰는 기본 폰트만 즉시 로드. 작품별(그리스어/라틴어/히브리어)
@@ -4250,7 +4250,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
 
   <div class="bookshelf">
 
-    <div class="shelf-group">성경</div>
+    <div class="shelf-group">성서 <span class="sg-en">Sacred Texts</span></div>
 
     <div class="shelf theme-genesis" id="shelfGenesis">
       <button class="shelf-head" onclick="toggleShelf('shelfGenesis')" aria-expanded="false">
@@ -4275,7 +4275,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
       </div>
     </div>
 
-    <div class="shelf-group">고전</div>
+    <div class="shelf-group">고전 문학 <span class="sg-en">Classics</span></div>
 
     <div class="shelf theme-iliad" id="shelfIliad">
       <button class="shelf-head" onclick="toggleShelf('shelfIliad')" aria-expanded="false">
@@ -14860,5 +14860,26 @@ html.sj-zoomed .view.split-pane [id^="linesContainer"]:not([id*="-"]){width:auto
   if (/^#\//.test(location.hash)) window.addEventListener('load', function () { setTimeout(show, 30); }); else show();
 })();
 </script>
+
+<!-- ===== Unstolen 패치 (2026-12-12): 고서 톤 · 책 제목 세리프 · 명화 노출 · 분류 구분 ===== -->
+<style id="sj-patch-unstolen-css">
+  #view-hub .shelf-group { font-family: var(--serif); font-style: normal; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: none; color: #4b3a27; margin: 40px 0 14px; }
+  #view-hub .shelf-group::before, #view-hub .shelf-group::after { content: ""; flex: 0 0 28px; height: 1px; background: #b38a3e; }
+  #view-hub .shelf-group .sg-en { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 12px; color: #6b5230; letter-spacing: .04em; }
+  #view-hub .shelf .shelf-head { min-height: 150px; }
+  #view-hub .work-title { font-family: var(--serif); font-size: 40px; font-weight: 600; letter-spacing: .02em; line-height: 1.1; text-shadow: 0 2px 6px rgba(0,0,0,.55); }
+  #view-hub .shelf .shelf-head::before { opacity: .12 !important; }
+  #view-hub .shelf-head { box-shadow: inset 0 0 0 2px rgba(20,14,6,.7); }
+  #view-hub .shelf-head > .spine-bar { display: none; }
+  @media (max-width: 640px) { #view-hub .work-title { font-size: 30px; } #view-hub .shelf .shelf-head { min-height: 128px; } }
+</style>
+<style id="sj-patch-codex-css">
+  /* 고서 판형: 책 표지는 세로로 긴 황금비 1:1.618 (폭 : 높이). 책 줄 격자 안의 표지에 적용 */
+  #view-hub .bookshelf .book-row .shelf-head { aspect-ratio: 1 / 1.618 !important; height: auto !important; min-height: 0 !important; max-width: none !important;
+    padding: 14px 12px; justify-content: flex-end; border-radius: 3px 8px 8px 3px;
+    box-shadow: inset 0 0 0 2px #2a1f15, inset 0 0 0 3px #b38a3e, inset 0 0 0 4px #2a1f15, 0 10px 22px -12px rgba(30,20,8,.6); }
+  #view-hub .bookshelf .book-row .shelf-head .work-title { color: #f4e7c4; text-shadow: 0 2px 0 #1a130c, 0 0 10px rgba(0,0,0,.6); }
+  #view-hub .bookshelf .book-row .shelf-head-text { background: linear-gradient(180deg, rgba(42,31,21,0), rgba(42,31,21,.8)); padding: 10px 8px 8px; border-top: 1px solid #b38a3e; border-bottom: 1px solid #b38a3e; }
+</style>
 </body>
 </html>
