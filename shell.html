@@ -4258,7 +4258,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
         <span class="spine-bar"></span>
         <span class="shelf-head-text">
           <h2 class="work-title">창세기</h2>
-          <span class="work-lang">구약성경 · 모세오경 · 고전 히브리어</span>
+          <span class="work-lang">율법서 · 50장</span>
         </span>
         <span class="work-inscr" lang="he" dir="rtl" aria-hidden="true">בְּרֵאשִׁית</span>
         <svg class="shelf-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -4283,7 +4283,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
         <span class="spine-bar"></span>
         <span class="shelf-head-text">
           <h2 class="work-title">일리아드</h2>
-          <span class="work-lang">그리스어 · 호메로스</span>
+          <span class="work-lang">서사시 · 24권</span>
         </span>
         <svg class="shelf-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none">
           <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -15074,6 +15074,11 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
   #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::after{animation-duration:.16s!important}
   #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head .lang-text{animation-duration:.45s!important}
   #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.book-row>.shelf>.shelf-head{animation-duration:.5s!important}
+}
+/* 휴대폰에서 손가락으로 누르는 칸은 44px 이상(WCAG 2.5.8 권장). 바닥 링크는 자리는 그대로 두고 누르는 범위만 넓힌다 */
+@media (max-width:640px){
+  .site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn{min-height:44px}
+  .sj-foot-nav a{display:inline-block;position:relative;padding:12px 2px;margin:-12px 0}
 }
 </style>
 <script id="sj-patch-unstolen-js">

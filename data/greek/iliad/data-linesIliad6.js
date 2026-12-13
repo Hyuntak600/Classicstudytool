@@ -24506,7 +24506,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
         "endymology": "크다를 뜻하는 mega와 마음을 뜻하는 ctor의 합성어이다."
       },
       {
-        "g": "toῖό",
+        "g": "τοῖό",
         "pos": "대명사",
         "lemma": "ὁ, ἡ, τό / toios",
         "parse": "sg. gen. m. (epic form of τοιούτου or toio)",
@@ -29069,7 +29069,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
         "etymology": "동일한 잠자리를 뜻하는 어근에서 유래한 그리스어 고전 명사이다."
       },
       {
-        "g": "마λακοῖς",
+        "g": "μαλακοῖς",
         "pos": "형용사",
         "lemma": "μαλακός, ή, όν",
         "parse": "pl. dat. n.",
@@ -33023,7 +33023,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
         "etymology": "부정 접두사 a-(*n-)와 ‘숨기다, 잊다’를 뜻하는 어근 *lath-(cf. λανθάνω)의 결합에서 유래하여 ‘숨겨지지 않은, 망각되지 않은’이라는 원뜻을 지닌다. LSJ는 이 형용사가 PIE *n-lh₂-tÉh₂- 형태에서 비롯되었으며 후두음 h₂가 포함된 애블라우트 영급 구조를 반영한다고 설명한다. 동계어로 라틴어 latere(숨어 있다)의 반의어 계통이 이에 대응한다. 현대 영어의 aletheic(진리의)이나 철학적 용어 알레테이아(aletheia)로 직접적인 어원적 흔적이 남아 있다."
       },
       {
-        "g": "μυθήsασθαι,",
+        "g": "μυθήσασθαι,",
         "pos": "동사",
         "lemma": "μυθέομαι",
         "principalParts": [

@@ -1,0 +1,4 @@
+code files: 11
+  AST cache: 0/11 files served from cache (0%); 11 to extract
+  warning: 2 code file(s) yielded no symbols (0.03 MB) \u2014 a data file, or source this extractor models no symbols for: scripts/test_master_builder.mjs, sw.js
+Graph: 188 nodes, 460 edges, 10 communities

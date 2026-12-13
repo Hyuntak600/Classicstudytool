@@ -1,0 +1,5 @@
+# graphify 범위: 데이터 파일은 제외 (2,000개+ 데이터 파일은 그래프 대상 아님)
+data/
+img/
+graphify-out/
+*.bak

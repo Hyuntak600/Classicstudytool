@@ -1310,7 +1310,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad20'] = [
     "etymology": "θεός는 확정된 PIE 재구형이 없는 명사로, *dʰeh₁s-(신성한 것)에서 왔다는 설이 있으며 이 경우 라틴어 fānum(신전)·fēstus(축제의)·fēriae(휴일)와 같은 어근이 된다. 이 어근을 *dʰeh₁-(놓다, 세우다)와 연결하는 설명도 있으나 모두 확정적이지 않다. 라틴어 deus는 θεός와 같은 어원이 아니라 *dyēus, 곧 Ζεύς 계열이므로 두 단어의 모양이 닮은 것은 우연으로 본다. 어두 *dʰ가 그리스어에서 무성 유기음 θ로 나타난 것이 이 설의 음운 근거이며, 여성형은 θεά다. 영어 theology(θεολογία), atheism(ἄθεος), enthusiasm(ἐνθουσιασμός), pantheon(πάνθειον)에 이 어간이 남아 있고 현대 그리스어 θεός로 그대로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
-    "g": "ἀγοrὴν",
+    "g": "ἀγορὴν",
     "pos": "명사",
     "lemma": "ἀγορά",
     "parse": "sg.acc.f.",
@@ -23675,7 +23675,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad20'] = [
     "etymology": "Beekes(EDG)와 Chantraine(DELG)에 따르면 PIE 어근 *gʰeu-('쏟다, 붓다', e-급 어간)에서 유래한다. 산스크리트어 hotṛ-('제관, 붓는 자'), 고트어 giutan('쏟다'), 현대 독일어 gießen('붓다')이 확실한 동계어를 이룬다. 부정과거 어간에서 자음 반모음 *w가 이행음 (u) 형태로 보존되어 ἔχευε(sigmatic aorist의 변형 혹은 un-sigmatic e-grade aorist)의 어간 구조를 완성하였다. 고대 그리스의 헌주(futile/chē-) 의식 용어 및 현대 어휘 futility(라술 futis에서 유래) 등과 원근의 어원적 관계를 공유한다."
    },
    {
-    "g": "mυρίον",
+    "g": "μυρίον",
     "pos": "형용사",
     "lemma": "μυρίος",
     "parse": "sg.nom.n.",
@@ -27621,7 +27621,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad20'] = [
     "etymology": "@ET: ①PIE *eghs- '밖으로' ②그리스어 ἔσχατος '가장 먼' ③파생 접미사 -ιή 결합 ④영어 eschatology의 어원(Chantraine/Beekes)"
    },
    {
-    "g": "poluάϊκος",
+    "g": "πολυάϊκος",
     "pos": "형용사",
     "lemma": "πολυάϊξ",
     "parse": "gen.sg.m.",
@@ -32308,7 +32308,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad20'] = [
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *gʷhren-('마음, 횡격막')에 기원하며, 후두음이론상 후두음 성분은 동반되지 않는다. 라틴어에 직접 대응하는 동계어는 희박하나, 고대 아일랜드어 brú('배, 자궁')가 동일 어근에서 분기된 것으로 추정된다. 어원적으로 호흡이나 신체 내부 장기(횡격막)를 가리키던 의미에서 추상적 '마음'과 '지성'으로의 의미 전이(semantic shift)를 겪었다. 현대 그리스어에는 직접적인 일상 명사로 남아 있지 않으나, 의학 용어인 phrenology(골상학)나 schizophrenia(조현병, 어근 phren-) 등의 학술 외래어로 전 세계에 흔적을 남기고 있다."
    },
    {
-    "g": "eἱμένος",
+    "g": "εἱμένος",
     "pos": "분사",
     "lemma": "ἕννυμι",
     "principalParts": "ἕννυμι – ἕσσω – ἕσσα – εἷμαι – εἵμην – ἕσθην",
@@ -33264,7 +33264,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad20'] = [
     "etymology": "PIE 어근 *h₁eugʰ-('맹세하다, 주장하다')에서 파생되었으며, Beekes(EDG)는 이 단어가 인도-이란어군(cf. 산스크리트어 óhate '주장하다')과 동계어임을 지적한다. Chantraine(DELG)은 이 단어가 고대 그리스어에서 '자부하다'라는 의미로 의미 전이를 겪었음을 설명하며, PIE 어근의 종교적 맥락이 세속적 맥락으로 확장된 사례로 분류한다. 음운적으로는 PIE의 *h₁e-가 그리스어에서 εὔ-로 변화하는 과정을 거쳤다. 현대 그리스어에서는 εὐχή('기도')라는 명사로 의미가 축소되어 남아 있으며, 동사로서의 '자부하다'라는 의미는 고어화되었다."
    },
    {
-    "g": "tὸν",
+    "g": "τὸν",
     "pos": "대명사",
     "lemma": "ὁ, ἡ, τό",
     "parse": "sg.acc.m.",
