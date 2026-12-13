@@ -689,12 +689,12 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .greek-line:hover { border-color: var(--accent-light); box-shadow: var(--shadow-md); }
   #view-meta1 .greek-line, #view-meta1 .info-panel .word-greek,
   :is(#view-meta14,.lat-view) .greek-line, :is(#view-meta14,.lat-view) .info-panel .word-greek { font-family: "UnifrakturMaguntia", "MedievalSharp", var(--serif); font-style: normal; font-size: 28px; letter-spacing: 0.01em; }
-  #view-sanguo1 .greek-line, #view-sanguo1 .info-panel .word-greek { font-family: "Noto Serif SC", "Noto Serif TC", var(--serif); font-style: normal; font-size: 27px; letter-spacing: 0; line-height: 2.3; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]) .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"]) .info-panel .word-greek { font-family: "Noto Serif SC", "Noto Serif TC", var(--serif); font-style: normal; font-size: 27px; letter-spacing: 0; line-height: 2.3; }
   /* 한자는 원래 띄어쓰기 없이 죽 이어지는 글이므로, 다른 작품처럼 단어마다 여백을 두지 않고
      붙여서 흐르게 하되, 클릭 가능한 단위 표시는 다른 작품과 동일하게 점선 밑줄로 보여준다. */
-  #view-sanguo1 .greek-word { margin-right: 2px; padding-bottom: 2px; border-bottom: 2px solid transparent; border-radius: 3px; transition: background-color var(--dur-state) var(--ease-mac), color var(--dur-press) var(--ease-mac); }
-  #view-sanguo1 .greek-word.active { background: color-mix(in srgb, var(--text-main) 8%, transparent); }
-  #view-sanguo1 .greek-word.has-memo::after { top: 2px; right: -1px; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]) .greek-word { margin-right: 2px; padding-bottom: 2px; border-bottom: 2px solid transparent; border-radius: 3px; transition: background-color var(--dur-state) var(--ease-mac), color var(--dur-press) var(--ease-mac); }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]) .greek-word.active { background: color-mix(in srgb, var(--text-main) 8%, transparent); }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]) .greek-word.has-memo::after { top: 2px; right: -1px; }
   :is(#view-genesis1,.heb-view) .greek-line { direction: rtl; text-align: right; font-family: "Frank Ruhl Libre", "Noto Serif Hebrew", var(--serif); font-size: 27px; letter-spacing: 0; }
   :is(#view-genesis1,.heb-view) .greek-word { margin-right: 0; margin-left: 16px; }
   :is(#view-genesis1,.heb-view) .info-panel .word-greek { direction: rtl; text-align: right; font-family: "Frank Ruhl Libre", "Noto Serif Hebrew", var(--serif); font-size: 26px; }
@@ -818,13 +818,13 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   #view-meta1.lfont-cursive .info-panel .word-greek, :is(#view-meta14,.lat-view).lfont-cursive .info-panel .word-greek, #view-cid1.lfont-cursive .info-panel .word-greek, #view-lusiadas1.lfont-cursive .info-panel .word-greek { font-size: 30px; }
 
   /* ---------- 삼국지연의: 중국어(고전 문언문) 글꼴 선택 ---------- */
-  #view-sanguo1.cfont-notots .greek-line, #view-sanguo1.cfont-notots .info-panel .word-greek { font-family: "Noto Serif TC", var(--serif); font-size: 27px; }
-  #view-sanguo1.cfont-zcoolxiaowei .greek-line, #view-sanguo1.cfont-zcoolxiaowei .info-panel .word-greek { font-family: "ZCOOL XiaoWei", var(--serif); font-size: 28px; }
-  #view-sanguo1.cfont-mashan .greek-line, #view-sanguo1.cfont-mashan .info-panel .word-greek { font-family: "Ma Shan Zheng", cursive; font-size: 32px; line-height: 2.5; }
-  #view-sanguo1.cfont-zhimangxing .greek-line, #view-sanguo1.cfont-zhimangxing .info-panel .word-greek { font-family: "Zhi Mang Xing", cursive; font-size: 32px; line-height: 2.5; }
-  #view-sanguo1.cfont-longcang .greek-line, #view-sanguo1.cfont-longcang .info-panel .word-greek { font-family: "Long Cang", cursive; font-size: 32px; line-height: 2.5; }
-  #view-sanguo1.cfont-liujian .greek-line, #view-sanguo1.cfont-liujian .info-panel .word-greek { font-family: "Liu Jian Mao Cao", cursive; font-size: 30px; line-height: 2.4; }
-  #view-sanguo1.cfont-zcoolqingke .greek-line, #view-sanguo1.cfont-zcoolqingke .info-panel .word-greek { font-family: "ZCOOL QingKe HuangYou", var(--sans); font-size: 27px; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-notots .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-notots .info-panel .word-greek { font-family: "Noto Serif TC", var(--serif); font-size: 27px; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-zcoolxiaowei .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-zcoolxiaowei .info-panel .word-greek { font-family: "ZCOOL XiaoWei", var(--serif); font-size: 28px; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-mashan .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-mashan .info-panel .word-greek { font-family: "Ma Shan Zheng", cursive; font-size: 32px; line-height: 2.5; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-zhimangxing .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-zhimangxing .info-panel .word-greek { font-family: "Zhi Mang Xing", cursive; font-size: 32px; line-height: 2.5; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-longcang .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-longcang .info-panel .word-greek { font-family: "Long Cang", cursive; font-size: 32px; line-height: 2.5; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-liujian .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-liujian .info-panel .word-greek { font-family: "Liu Jian Mao Cao", cursive; font-size: 30px; line-height: 2.4; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-zcoolqingke .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"]).cfont-zcoolqingke .info-panel .word-greek { font-family: "ZCOOL QingKe HuangYou", var(--sans); font-size: 27px; }
 
   .greek-font-select-wrap, .latin-font-select-wrap, .chinese-font-select-wrap { display: flex; align-items: center; gap: 8px; margin-left: auto; }
   .greek-font-select-wrap label, .latin-font-select-wrap label, .chinese-font-select-wrap label { font-size: 12px; color: var(--text-sub); white-space: nowrap; }
@@ -2136,7 +2136,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   /* 작품별 테마 색 */
   #view-iliad1, :is(#view-iliad6,.gnt-view), #view-iliad24 { --accent: #b3903f; --accent-dark: #8a6a26; --accent-light: #f7edd2; --accent-2: #d8bd77; --border: #e6ddc4; --border-soft: #efe9d8; }
   #view-meta1, :is(#view-meta14,.lat-view) { --accent: #9c8a5c; --accent-dark: #6f6038; --accent-light: #f1ead4; --accent-2: #c2ac74; --border: #e2dac0; --border-soft: #ece5d1; }
-  #view-sanguo1 { --accent: #9c2b2b; --accent-dark: #6e1c1c; --accent-light: #f5e0d9; --accent-2: #c15a45; --border: #e6c9be; --border-soft: #f0ddd4; }
+  :is(#view-sanguo1,[id^="view-sanguozhi"]) { --accent: #9c2b2b; --accent-dark: #6e1c1c; --accent-light: #f5e0d9; --accent-2: #c15a45; --border: #e6c9be; --border-soft: #f0ddd4; }
   .shelf.theme-iliad { --accent: #b3903f; --accent-dark: #8a6a26; --accent-light: #f7edd2; --accent-2: #d8bd77; }
   .shelf.theme-meta  { --accent: #9c8a5c; --accent-dark: #6f6038; --accent-light: #f1ead4; --accent-2: #c2ac74; }
   .shelf.theme-genesis { --accent: #5a6f9e; --accent-dark: #3c4d75; --accent-light: #e8ecf6; --accent-2: #8b9bc4; }
@@ -2245,7 +2245,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   [data-theme="dark"] #view-lusiadas1 { --accent: #6BBFA0; --accent-dark: #A8DFC8; --accent-light: #17302A; --accent-2: #4FA184; }
   [data-theme="dark"] .shelf.theme-sanguo,
   [data-theme="dark"] #view-comingsoon.theme-sanguo,
-  [data-theme="dark"] #view-sanguo1 { --accent: #D97D6E; --accent-dark: #EFB7A9; --accent-light: #341C17; --accent-2: #C0604A; }
+  [data-theme="dark"] :is(#view-sanguo1,[id^="view-sanguozhi"]) { --accent: #D97D6E; --accent-dark: #EFB7A9; --accent-light: #341C17; --accent-2: #C0604A; }
 
   /* 좁은 화면: 헤더 버튼이 두 줄로 꺾이지 않게 */
   .site-nav-link { white-space: nowrap; }
@@ -2396,7 +2396,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   :root[data-theme="dark"] :is(#view-genesis1,.heb-view) { --border: #313c5a; --border-soft: #232c45; }
   :root[data-theme="dark"] #view-cid1 { --border: #4d2e26; --border-soft: #37231d; }
   :root[data-theme="dark"] #view-lusiadas1 { --border: #264a40; --border-soft: #1c342d; }
-  :root[data-theme="dark"] #view-sanguo1 { --border: #4d2c25; --border-soft: #36221d; }
+  :root[data-theme="dark"] :is(#view-sanguo1,[id^="view-sanguozhi"]) { --border: #4d2c25; --border-soft: #36221d; }
   /* 밝은 금색·하늘색 바탕 위의 흰 글자는 다크에서 대비가 낮아 어두운 잉크색으로 */
   :root[data-theme="dark"] .controls-row button.active,
   :root[data-theme="dark"] .jump-nav button.active,
@@ -3531,7 +3531,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   #shelfMeta .shelf-head::after { content: "팔레트 · 티치아노, 신화화"; }
   #shelfCid .shelf-head::after { content: "팔레트 · 벨라스케스"; }
   #shelfLusiadas .shelf-head::after { content: "팔레트 · 터너 〈전함 테메레르〉"; }
-  #shelfSanguo .shelf-head::after { content: "팔레트 · 송대 수묵 산수"; }
+  :is(#shelfSanguo,#shelfSanguozhi) .shelf-head::after { content: "팔레트 · 송대 수묵 산수"; }
 
   /* 변신 이야기: 티치아노의 진홍과 군청 */
   #shelfMeta .shelf-head { background-color: #3a1411;
@@ -3547,12 +3547,12 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     background-image: radial-gradient(circle 120px at 84% 66%, #f6d27a 0%, rgba(232, 150, 72, 0.8) 38%, transparent 100%),
       linear-gradient(180deg, #243349 0%, #5d7285 58%, #c79a5e 100%); }
   /* 삼국지연의: 먹빛 산수와 비단 */
-  #shelfSanguo .shelf-head { background-color: #cfc4a4;
+  :is(#shelfSanguo,#shelfSanguozhi) .shelf-head { background-color: #cfc4a4;
     background-image: linear-gradient(90deg, #1f1d1a 0%, #1f1d1a 30%, rgba(31, 29, 26, 0.15) 68%, rgba(31, 29, 26, 0) 100%),
       radial-gradient(ellipse 36% 64% at 88% 118%, #4f564d, transparent 72%),
       radial-gradient(ellipse 30% 52% at 66% 124%, #7d8379, transparent 72%),
       linear-gradient(180deg, #ddd3b6, #bdb293); }
-  #shelfSanguo .shelf-head::after { background: linear-gradient(#c8432f, #962a1c); color: #f6e7c8; border-color: #5f1a10; font-style: normal; }
+  :is(#shelfSanguo,#shelfSanguozhi) .shelf-head::after { background: linear-gradient(#c8432f, #962a1c); color: #f6e7c8; border-color: #5f1a10; font-style: normal; }
 
   /* 그림 표지(성경·일리아스)는 기존 이미지 위에 같은 액자 규칙만 얹는다 */
   #shelfGenesis, #shelfIliad { border-radius: 0; }
@@ -3704,7 +3704,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   body::after { content: none; }
 
   /* 글꼴: 한글에는 기울임·자간 장식을 쓰지 않는다 (한글은 기울임 서체가 없어 억지로 비스듬해져 어색했음) */
-  .shelf-group, .site-footer p, .line-ref, #view-hub .shelf-head::after, #shelfSanguo .shelf-head::after { font-style: normal; }
+  .shelf-group, .site-footer p, .line-ref, #view-hub .shelf-head::after, :is(#shelfSanguo,#shelfSanguozhi) .shelf-head::after { font-style: normal; }
   .shelf-group { font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: var(--text-sub); }
   .site-footer p { font-family: var(--sans); font-size: 12px; }
   .line-ref { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0.02em; color: var(--accent-dark); }
@@ -3731,12 +3731,12 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   #view-hub .shelf .shelf-head::before { display: none; }
   #view-hub .shelf-head::after { right: 56px; bottom: 12px; padding: 4px 11px; border: 0; border-radius: 999px; box-shadow: none; font-family: var(--sans); font-size: 11px; font-weight: 500;
     color: #f3e8cd; background: rgba(20, 14, 6, 0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
-  #view-hub #shelfSanguo .shelf-head::after { background: rgba(160, 52, 34, 0.85); color: #fbeed6; border: 0; }
+  #view-hub :is(#shelfSanguo,#shelfSanguozhi) .shelf-head::after { background: rgba(160, 52, 34, 0.85); color: #fbeed6; border: 0; }
   #view-hub .shelf-body-inner { border-top: 0; box-shadow: none; background: var(--bg-alt); }
   #view-hub #shelfMeta .shelf-head { background-image: none; background-color: #4a1a16; }
   #view-hub #shelfCid .shelf-head { background-image: none; background-color: #3a3128; }
   #view-hub #shelfLusiadas .shelf-head { background-image: none; background-color: #34475f; }
-  #view-hub #shelfSanguo .shelf-head { background-image: none; background-color: #2a2723; }
+  #view-hub :is(#shelfSanguo,#shelfSanguozhi) .shelf-head { background-image: none; background-color: #2a2723; }
 
   /* 읽기·패널·창: 모서리를 부드럽게, 윤곽선 대신 그림자 */
   .greek-line { border: 1px solid var(--border-soft); border-left: 1px solid var(--border-soft); border-radius: 16px; box-shadow: var(--soft-shadow); }
@@ -3894,7 +3894,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   @media (prefers-reduced-motion: reduce) { .sc-overlay, .sc-modal { transition: none; } }
 
   /* 8) 열릴 때 제목 카드 아래 모서리가 확 각지던 것 → 닫힌 상태의 둥근 모서리가 서랍과 같은 속도로 서서히 펴짐 (물방울이 커지듯) */
-  #view-hub .shelf, #view-hub #shelfGenesis, #view-hub #shelfIliad, #view-hub #shelfMeta, #view-hub #shelfCid, #view-hub #shelfLusiadas, #view-hub #shelfSanguo { background: var(--bg-alt); }   /* 둥근 모서리 뒤가 서랍과 같은 색이라 끊겨 보이지 않음 */
+  #view-hub .shelf, #view-hub #shelfGenesis, #view-hub #shelfIliad, #view-hub #shelfMeta, #view-hub #shelfCid, #view-hub #shelfLusiadas, #view-hub :is(#shelfSanguo,#shelfSanguozhi) { background: var(--bg-alt); }   /* 둥근 모서리 뒤가 서랍과 같은 색이라 끊겨 보이지 않음 */
   #view-hub .shelf .shelf-head { border-radius: 0 0 20px 20px;
     transition: background 0.36s cubic-bezier(0.2, 0.8, 0.2, 1), border-radius 0.5s cubic-bezier(0.618, 0, 0.382, 1); }
   #view-hub .shelf.open .shelf-head { border-radius: 0; }
@@ -4380,6 +4380,27 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
       <div class="shelf-body">
         <div class="shelf-body-inner">
           <div class="book-grid" id="sanguoGrid"></div>
+          <div class="legend">
+            <span><span class="dot ready"></span>학습 가능</span>
+            <span><span class="dot pending"></span>준비 중</span>
+          </div>
+        </div>
+      </div>
+    </div>
+<div class="shelf theme-sanguo" id="shelfSanguozhi">
+      <button class="shelf-head" onclick="toggleShelf('shelfSanguozhi')" aria-expanded="false">
+        <span class="spine-bar"></span>
+        <span class="shelf-head-text">
+          <h2 class="work-title">정사 삼국지</h2>
+          <span class="work-lang">문언문(고전 중국어) · 진수</span>
+        </span>
+        <svg class="shelf-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <div class="shelf-body">
+        <div class="shelf-body-inner">
+          <div class="book-grid" id="sanguozhiGrid"></div>
           <div class="legend">
             <span><span class="dot ready"></span>학습 가능</span>
             <span><span class="dot pending"></span>준비 중</span>
@@ -5389,6 +5410,7 @@ const SINGLE = new Set(GNT_BOOKS.filter(b => b.line1).map(b => b.key));   // 한
 const SPEAKERS = {"oedipus":{"1":{"1":"Οἰδίπους","14":"Ἱερεύς","58":"Οἰδίπους","78":"Ἱερεύς","80":"Οἰδίπους","82":"Ἱερεύς","84":"Οἰδίπους","87":"Κρέων","89":"Οἰδίπους","91":"Κρέων","93":"Οἰδίπους","95":"Κρέων","99":"Οἰδίπους","100":"Κρέων","102":"Οἰδίπους","103":"Κρέων","105":"Οἰδίπους","106":"Κρέων","108":"Οἰδίπους","110":"Κρέων","112":"Οἰδίπους","114":"Κρέων","116":"Οἰδίπους","118":"Κρέων","120":"Οἰδίπους","122":"Κρέων","124":"Οἰδίπους","126":"Κρέων","128":"Οἰδίπους","130":"Κρέων","132":"Οἰδίπους","147":"Ἱερεύς","151":"Χορός","216":"Οἰδίπους","276":"Χορός","280":"Οἰδίπους","282":"Χορός","283":"Οἰδίπους","284":"Χορός","287":"Οἰδίπους","290":"Χορός","291":"Οἰδίπους","292":"Χορός","293":"Οἰδίπους","294":"Χορός","296":"Οἰδίπους","297":"Χορός","300":"Οἰδίπους","316":"Τειρεσίας","319":"Οἰδίπους","320":"Τειρεσίας","322":"Οἰδίπους","324":"Τειρεσίας","326":"Οἰδίπους","328":"Τειρεσίας","330":"Οἰδίπους","332":"Τειρεσίας","334":"Οἰδίπους","337":"Τειρεσίας","339":"Οἰδίπους","341":"Τειρεσίας","342":"Οἰδίπους","343":"Τειρεσίας","345":"Οἰδίπους","350":"Τειρεσίας","354":"Οἰδίπους","356":"Τειρεσίας","357":"Οἰδίπους","358":"Τειρεσίας","359":"Οἰδίπους","360":"Τειρεσίας","361":"Οἰδίπους","362":"Τειρεσίας","363":"Οἰδίπους","364":"Τειρεσίας","365":"Οἰδίπους","366":"Τειρεσίας","368":"Οἰδίπους","369":"Τειρεσίας","370":"Οἰδίπους","372":"Τειρεσίας","374":"Οἰδίπους","376":"Τειρεσίας","378":"Οἰδίπους","379":"Τειρεσίας","380":"Οἰδίπους","404":"Χορός","408":"Τειρεσίας","429":"Οἰδίπους","432":"Τειρεσίας","433":"Οἰδίπους","435":"Τειρεσίας","437":"Οἰδίπους","438":"Τειρεσίας","439":"Οἰδίπους","440":"Τειρεσίας","441":"Οἰδίπους","442":"Τειρεσίας","443":"Οἰδίπους","444":"Τειρεσίας","445":"Οἰδίπους","447":"Τειρεσίας","463":"Χορός","513":"Κρέων","523":"Χορός","525":"Κρέων","527":"Χορός","528":"Κρέων","530":"Χορός","532":"Οἰδίπους","543":"Κρέων","545":"Οἰδίπους","547":"Κρέων","548":"Οἰδίπους","549":"Κρέων","551":"Οἰδίπους","553":"Κρέων","555":"Οἰδίπους","557":"Κρέων","558":"Οἰδίπους","559":"Κρέων","560":"Οἰδίπους","561":"Κρέων","562":"Οἰδίπους","563":"Κρέων","564":"Οἰδίπους","565":"Κρέων","566":"Οἰδίπους","567":"Κρέων","568":"Οἰδίπους","569":"Κρέων","570":"Οἰδίπους","571":"Κρέων","572":"Οἰδίπους","574":"Κρέων","576":"Οἰδίπους","577":"Κρέων","578":"Οἰδίπους","579":"Κρέων","580":"Οἰδίπους","581":"Κρέων","582":"Οἰδίπους","583":"Κρέων","616":"Χορός","618":"Οἰδίπους","622":"Κρέων","623":"Οἰδίπους","625":"Κρέων","626":"Κρέων / Οἰδίπους","627":"Κρέων / Οἰδίπους","628":"Κρέων / Οἰδίπους","629":"Κρέων / Οἰδίπους","630":"Κρέων","631":"Χορός","634":"Ἰοκάστη","639":"Κρέων","642":"Οἰδίπους","644":"Κρέων","646":"Ἰοκάστη","649":"Χορός","650":"Οἰδίπους","651":"Χορός","652":"Οἰδίπους","653":"Χορός","654":"Οἰδίπους","655":"Χορός","657":"Οἰδίπους","660":"Χορός","668":"Οἰδίπους","673":"Κρέων","676":"Οἰδίπους","677":"Κρέων","679":"Χορός","680":"Ἰοκάστη","681":"Χορός","682":"Ἰοκάστη","683":"Χορός","684":"Ἰοκάστη","685":"Χορός","687":"Οἰδίπους","690":"Χορός","697":"Ἰοκάστη","700":"Οἰδίπους","702":"Ἰοκάστη","703":"Οἰδίπους","704":"Ἰοκάστη","705":"Οἰδίπους","707":"Ἰοκάστη","726":"Οἰδίπους","728":"Ἰοκάστη","729":"Οἰδίπους","731":"Ἰοκάστη","732":"Οἰδίπους","733":"Ἰοκάστη","735":"Οἰδίπους","736":"Ἰοκάστη","738":"Οἰδίπους","739":"Ἰοκάστη","740":"Οἰδίπους","742":"Ἰοκάστη","744":"Οἰδίπους","746":"Ἰοκάστη","747":"Οἰδίπους","749":"Ἰοκάστη","750":"Οἰδίπους","752":"Ἰοκάστη","754":"Οἰδίπους","756":"Ἰοκάστη","757":"Οἰδίπους","758":"Ἰοκάστη","765":"Οἰδίπους","766":"Ἰοκάστη","767":"Οἰδίπους","769":"Ἰοκάστη","771":"Οἰδίπους","834":"Χορός","836":"Οἰδίπους","838":"Ἰοκάστη","839":"Οἰδίπους","841":"Ἰοκάστη","842":"Οἰδίπους","848":"Ἰοκάστη","859":"Οἰδίπους","861":"Ἰοκάστη","863":"Χορός","911":"Ἰοκάστη","924":"Ἄγγελος","927":"Χορός","929":"Ἄγγελος","931":"Ἰοκάστη","934":"Ἄγγελος","935":"Ἰοκάστη","936":"Ἄγγελος","938":"Ἰοκάστη","939":"Ἄγγελος","941":"Ἰοκάστη","942":"Ἄγγελος","943":"Ἰοκάστη","944":"Ἄγγελος","945":"Ἰοκάστη","950":"Οἰδίπους","952":"Ἰοκάστη","954":"Οἰδίπους","955":"Ἰοκάστη","957":"Οἰδίπους","958":"Ἄγγελος","960":"Οἰδίπους","961":"Ἄγγελος","962":"Οἰδίπους","963":"Ἄγγελος","964":"Οἰδίπους","973":"Ἰοκάστη","974":"Οἰδίπους","975":"Ἰοκάστη","976":"Οἰδίπους","977":"Ἰοκάστη","984":"Οἰδίπους","987":"Ἰοκάστη","988":"Οἰδίπους","989":"Ἄγγελος","990":"Οἰδίπους","991":"Ἄγγελος","992":"Οἰδίπους","993":"Ἄγγελος","994":"Οἰδίπους","1000":"Ἄγγελος","1001":"Οἰδίπους","1002":"Ἄγγελος","1004":"Οἰδίπους","1005":"Ἄγγελος","1007":"Οἰδίπους","1008":"Ἄγγελος","1009":"Οἰδίπους","1010":"Ἄγγελος","1011":"Οἰδίπους","1012":"Ἄγγελος","1013":"Οἰδίπους","1014":"Ἄγγελος","1015":"Οἰδίπους","1016":"Ἄγγελος","1017":"Οἰδίπους","1018":"Ἄγγελος","1019":"Οἰδίπους","1020":"Ἄγγελος","1021":"Οἰδίπους","1022":"Ἄγγελος","1023":"Οἰδίπους","1024":"Ἄγγελος","1025":"Οἰδίπους","1026":"Ἄγγελος","1027":"Οἰδίπους","1028":"Ἄγγελος","1029":"Οἰδίπους","1030":"Ἄγγελος","1031":"Οἰδίπους","1032":"Ἄγγελος","1033":"Οἰδίπους","1034":"Ἄγγελος","1035":"Οἰδίπους","1036":"Ἄγγελος","1037":"Οἰδίπους","1038":"Ἄγγελος","1039":"Οἰδίπους","1040":"Ἄγγελος","1041":"Οἰδίπους","1042":"Ἄγγελος","1043":"Οἰδίπους","1044":"Ἄγγελος","1045":"Οἰδίπους","1046":"Ἄγγελος","1047":"Οἰδίπους","1051":"Χορός","1054":"Οἰδίπους","1056":"Ἰοκάστη","1058":"Οἰδίπους","1060":"Ἰοκάστη","1062":"Οἰδίπους","1064":"Ἰοκάστη","1065":"Οἰδίπους","1066":"Ἰοκάστη","1067":"Οἰδίπους","1068":"Ἰοκάστη","1069":"Οἰδίπους","1071":"Ἰοκάστη","1073":"Χορός","1076":"Οἰδίπους","1086":"Χορός","1110":"Οἰδίπους","1117":"Χορός","1119":"Οἰδίπους","1120":"Ἄγγελος","1121":"Οἰδίπους","1123":"Θεράπων","1124":"Οἰδίπους","1125":"Θεράπων","1126":"Οἰδίπους","1127":"Θεράπων","1128":"Οἰδίπους","1129":"Θεράπων","1130":"Οἰδίπους","1131":"Θεράπων","1132":"Ἄγγελος","1141":"Θεράπων","1142":"Ἄγγελος","1144":"Θεράπων","1145":"Ἄγγελος","1146":"Θεράπων","1147":"Οἰδίπους","1149":"Θεράπων","1150":"Οἰδίπους","1151":"Θεράπων","1152":"Οἰδίπους","1153":"Θεράπων","1154":"Οἰδίπους","1155":"Θεράπων","1156":"Οἰδίπους","1157":"Θεράπων","1158":"Οἰδίπους","1159":"Θεράπων","1160":"Οἰδίπους","1161":"Θεράπων","1162":"Οἰδίπους","1163":"Θεράπων","1164":"Οἰδίπους","1165":"Θεράπων","1166":"Οἰδίπους","1167":"Θεράπων","1168":"Οἰδίπους","1169":"Θεράπων","1170":"Οἰδίπους","1171":"Θεράπων","1173":"Οἰδίπους / Θεράπων","1174":"Οἰδίπους / Θεράπων","1175":"Οἰδίπους / Θεράπων","1176":"Οἰδίπους / Θεράπων","1177":"Οἰδίπους","1178":"Θεράπων","1182":"Οἰδίπους","1186":"Χορός","1223":"Ἐξάγγελος","1232":"Χορός","1234":"Ἐξάγγελος","1236":"Χορός","1237":"Ἐξάγγελος","1285":"Χορός","1286":"Ἐξάγγελος","1297":"Χορός","1308":"Οἰδίπους","1312":"Χορός","1313":"Οἰδίπους","1319":"Χορός","1321":"Οἰδίπους","1327":"Χορός","1329":"Οἰδίπους","1336":"Χορός","1337":"Οἰδίπους","1346":"Χορός","1349":"Οἰδίπους","1356":"Χορός","1357":"Οἰδίπους","1367":"Χορός","1369":"Οἰδίπους","1416":"Χορός","1419":"Οἰδίπους","1422":"Κρέων","1432":"Οἰδίπους","1435":"Κρέων","1436":"Οἰδίπους","1438":"Κρέων","1440":"Οἰδίπους","1442":"Κρέων","1444":"Οἰδίπους","1445":"Κρέων","1446":"Οἰδίπους","1476":"Κρέων","1478":"Οἰδίπους","1515":"Κρέων","1516":"Οἰδίπους / Κρέων","1517":"Οἰδίπους / Κρέων","1518":"Οἰδίπους / Κρέων","1519":"Οἰδίπους / Κρέων","1520":"Οἰδίπους / Κρέων","1521":"Οἰδίπους / Κρέων","1522":"Οἰδίπους / Κρέων","1524":"Χορός"}},"thucydides":{"5":{"343":"ΑΘ.","344":"ΜΗΛ.","345":"ΑΘ.","346":"ΜΗΛ.","347":"ΑΘ.","348":"ΑΘ.","349":"ΜΗΛ.","350":"ΑΘ.","351":"ΜΗΛ.","352":"ΑΘ.","353":"ΜΗΛ.","354":"ΑΘ.","355":"ΜΗΛ.","356":"ΑΘ.","357":"ΜΗΛ.","358":"ΑΘ.","359":"ΜΗΛ.","360":"ΑΘ.","361":"ΑΘ.","362":"ΜΗΛ.","363":"ΑΘ.","364":"ΑΘ.","365":"ΑΘ.","366":"ΑΘ.","367":"ΜΗΛ.","368":"ΑΘ.","369":"ΜΗΛ.","370":"ΑΘ.","371":"ΜΗΛ.","373":"ΑΘ.","374":"ΑΘ.","375":"ΑΘ.","376":"ΑΘ.","377":"ΑΘ."}}};
 const isGnt = k => GNT_KEYS.has(k);
 const isBible = k => isHeb(k) || (isGnt(k) && !VERSE_KEYS.has(k));   // 장·절로 세는 책
+const HAN_KEYS = new Set(['sanguo', 'sanguozhi']);   // 한문: 띄어쓰기 없음, 중국어 필드
 const isSrcBook = k => HEB_KEYS.has(k) || GNT_KEYS.has(k);   // 원문만 있는 책
 const CHAPTER_DATA_IDS = {
   linesIliad:     'data-linesIliad',
@@ -5399,7 +5421,8 @@ const CHAPTER_DATA_IDS = {
   linesGenesis1:  'data-linesGenesis1',
   linesCid1:      'data-linesCid1',
   linesLusiadas1: 'data-linesLusiadas1',
-  linesSanguo1:   'data-linesSanguo1'
+  linesSanguo1:   'data-linesSanguo1',
+  linesSanguozhi1: 'data-linesSanguozhi1'
 };
 
 // data/{fileId}.js 를 <script> 태그로 동적 로드한다. 같은 파일을 두 번
@@ -5415,6 +5438,7 @@ const __DATA_WORK_DIRS = (() => {
     { name: 'Cid', dir: 'romance/cid' },
     { name: 'Lusiadas', dir: 'romance/lusiadas' },
     { name: 'Sanguo', dir: 'chinese/sanguo' },
+    { name: 'Sanguozhi', dir: 'chinese/sanguozhi' },
   ];
   HEB_BOOKS.forEach(b => entries.push({ name: b.name, dir: 'hebrew/' + b.key }));
   GNT_BOOKS.forEach(b => entries.push({ name: b.name, dir: (b.lat ? 'latin/' : 'greek/') + b.key }));
@@ -5676,7 +5700,7 @@ function isAmbigLegacyRef(ref) {
   const b = +m[1], n = +m[2];
   return (b === 1 && n >= 293 && n <= 304) || (b === 4 && n >= 435 && n <= 440) || (b === 6 && n >= 718 && n <= 804) || (b === 23 && n >= 751 && n <= 755);
 }
-var REF_FMT = { iliad: ['Iliad ', '.'], meta: ['Metamorphoses ', '.'], genesis: ['창세기 ', ':'], cid: ['Cid ', '.'], lusiadas: ['Lusiadas ', '.'], sanguo: ['삼국지연의 ', '回.'] };
+var REF_FMT = { iliad: ['Iliad ', '.'], meta: ['Metamorphoses ', '.'], genesis: ['창세기 ', ':'], cid: ['Cid ', '.'], lusiadas: ['Lusiadas ', '.'], sanguo: ['삼국지연의 ', '回.'], sanguozhi: ['정사삼국지 ', '권.'] };
 HEB_BOOKS.forEach(b => { REF_FMT[b.key] = [b.label + ' ', ':']; });
 GNT_BOOKS.forEach(b => { REF_FMT[b.key] = [b.label + ' ', b.sep || ':']; });
 function fmtRef(ref, workKey, book) {
@@ -5698,7 +5722,7 @@ function userLinesFor(storeKey) {
 /* 권별 저장: ref에서 권 번호를 읽어(예: 'Iliad 2.15' → 2, '삼국지연의 1回.3' → 1), 새로 만든 권(정보 추가로 생긴 권)의 파일·화면에
    다른 권의 행이 섞여 들어가지 않게 한다. (프로젝트에 원래 있던 권은 데이터 파일에 번호가 틀린 ref가 있어서 건드리지 않는다.) */
 function refBookOf(ref) {
-  const m = /(\d+)\s*(?:回)?[.:]\s*\d+(?:\s*[-–]\s*\d+)?\s*$/.exec(String(ref || ''));
+  const m = /(\d+)\s*(?:回|권)?[.:]\s*\d+(?:\s*[-–]\s*\d+)?\s*$/.exec(String(ref || ''));
   return m ? parseInt(m[1], 10) : null;
 }
 function isForeignRow(ch, line) {
@@ -5769,7 +5793,7 @@ async function loadChapterData(varName) {
 }
 
 // 작품별 구글 폰트 그룹 (기본 UI 폰트는 <head>에서 항상 로드, 나머지는 여기서 지연 로드)
-const WORK_FONT_GROUP = { iliad: 'greek', meta: 'latin', cid: 'latin', lusiadas: 'latin', genesis: 'hebrew', sanguo: 'chinese' };
+const WORK_FONT_GROUP = { iliad: 'greek', meta: 'latin', cid: 'latin', lusiadas: 'latin', genesis: 'hebrew', sanguo: 'chinese', sanguozhi: 'chinese' };
 HEB_BOOKS.forEach(b => { WORK_FONT_GROUP[b.key] = 'hebrew'; });
 GNT_BOOKS.forEach(b => { WORK_FONT_GROUP[b.key] = b.lat ? 'latin' : 'greek'; });
 const WORK_FONT_URLS = {
@@ -5949,7 +5973,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
 
   let html;
   if (w.background) {
-    const isSanguo = vocabCtx && vocabCtx.workKey === 'sanguo';
+    const isSanguo = vocabCtx && HAN_KEYS.has(vocabCtx.workKey);
     // principalParts는 항상 문자열(" – "로 구분된 한 줄)이어야 정상 동작한다.
     // 데이터 생성 과정에서 실수로 배열/숫자/빈 문자열 등으로 들어가면 .split()이 던지는
     // TypeError 때문에 renderInfo 전체가 멈춰 정보 패널이 비어 보이는 문제가 있었다.
@@ -6164,7 +6188,7 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
     line.words.forEach((w, wIdx) => {
       let coreText = w.g;
       let trailText = '';
-      if (workKey === 'sanguo') {
+      if (HAN_KEYS.has(workKey)) {
         if (PUNCT_ONLY_RE.test(w.g)) {
           // 단어 전체가 문장부호(및 공백)뿐인 토큰: 밑줄 없는 일반 텍스트로만 표시한다.
           greekLine.appendChild(document.createTextNode(w.g));
@@ -6525,7 +6549,8 @@ const VOCAB_WORKS = [
   { key: 'genesis', label: '창세기', chapters: [ { book: 1, label: '1장' } ] },
   { key: 'cid', label: '엘 시드의 노래', chapters: [ { book: 1, label: '제1 칸타르' } ] },
   { key: 'lusiadas', label: '우스 루지아다스', chapters: [ { book: 1, label: '제1권' } ] },
-  { key: 'sanguo', label: '삼국지연의', chapters: [ { book: 1, label: '제1회' } ] }
+  { key: 'sanguo', label: '삼국지연의', chapters: [ { book: 1, label: '제1회' } ] },
+  { key: 'sanguozhi', label: '정사 삼국지', chapters: [ { book: 1, label: '1권' } ] }
 ];
 
 // 단어장/시험/플래시카드 화면에서 "그리스어" 같은 언어 이름을 하드코딩하지 않고
@@ -6536,7 +6561,7 @@ const WORK_LANG_LABEL = {
   genesis: '히브리어',
   cid: '고대 스페인어',
   lusiadas: '포르투갈어',
-  sanguo: '한자'
+  sanguo: '한자', sanguozhi: '한자'
 };
 function langLabel(workKey) {
   return WORK_LANG_LABEL[workKey] || '원문';
@@ -6589,7 +6614,8 @@ const VOCAB_LINE_SOURCES = {
   genesis: { 1: 'linesGenesis1' },
   cid: { 1: 'linesCid1' },
   lusiadas: { 1: 'linesLusiadas1' },
-  sanguo: { 1: 'linesSanguo1' }
+  sanguo: { 1: 'linesSanguo1' },
+  sanguozhi: { 1: 'linesSanguozhi1' }
 };
 
 HEB_BOOKS.forEach(b => { VOCAB_LINE_SOURCES[b.key] = { 1: 'lines' + b.name + '1' }; });
@@ -8641,7 +8667,7 @@ const LANG_SHELVES = [
   ] },
   { id: 'langEs', name: 'Castellano antiguo', code: 'es', books: ['shelfCid'] },
   { id: 'langPt', name: 'Português clássico', code: 'pt', books: ['shelfLusiadas'] },
-  { id: 'langZh', name: '古典漢語', code: 'zh-Hant', books: ['shelfSanguo'] }
+  { id: 'langZh', name: '古典漢語', code: 'zh-Hant', books: ['shelfSanguo', 'shelfSanguozhi'] }
 ];
 (function addHebrewShelves() {
   const gen = document.getElementById('shelfGenesis'); if (!gen) return;
@@ -8777,7 +8803,7 @@ function showComingSoon(work, book, accentKey, missingFile) {
   const descEl = document.getElementById('csDesc');
   if (descEl) { descEl.innerHTML = CS_DESC_DEFAULT; descEl.title = missingFile ? resolveDataUrl(String(missingFile).replace(/\.js$/i, '')) : ''; }   // 운영자용 파일 이름은 화면에 드러내지 않고 마우스를 올리면 보이게
   view.classList.remove('theme-iliad', 'theme-meta', 'theme-genesis', 'theme-cid', 'theme-lusiadas', 'theme-sanguo');
-  const themeMap = { meta: 'theme-meta', genesis: 'theme-genesis', cid: 'theme-cid', lusiadas: 'theme-lusiadas', sanguo: 'theme-sanguo' };
+  const themeMap = { meta: 'theme-meta', genesis: 'theme-genesis', cid: 'theme-cid', lusiadas: 'theme-lusiadas', sanguo: 'theme-sanguo', sanguozhi: 'theme-sanguo' };
   const themeClass = themeMap[accentKey] || (HEB_KEYS.has(accentKey) ? 'theme-genesis' : 'theme-iliad');
   view.classList.add(themeClass);
   document.getElementById('csBadge').textContent = work + ' · ' + book + bookUnitLabel(accentKey);
@@ -8872,7 +8898,7 @@ function inferChapterFromRef(ref) {
   for (const wk of Object.keys(REF_FMT)) {
     const pre = REF_FMT[wk][0];
     if (ref.indexOf(pre) !== 0) continue;
-    const m = ref.slice(pre.length).match(/^(\d+)\s*(?:回)?[.:]\s*\d/);
+    const m = ref.slice(pre.length).match(/^(\d+)\s*(?:回|권)?[.:]\s*\d/);
     if (!m) return null;
     return STUDY_CHAPTERS.find(c => c.workKey === wk && c.book === parseInt(m[1], 10)) || null;
   }
@@ -9181,7 +9207,7 @@ async function bmLoadTexts(token) {
         if (e.ch !== ch) return;
         const f = byRef.get(e.ref); if (!f) return;
         e.idx = f.i; e.trans = f.l.trans || '';
-        e.greek = (f.l.words || []).map(w => w.g).join(ch.workKey === 'sanguo' ? '' : ' ');
+        e.greek = (f.l.words || []).map(w => w.g).join(HAN_KEYS.has(ch.workKey) ? '' : ' ');
       });
     } catch (err) {}
     if (token !== BM_UI.token) return;
@@ -9361,9 +9387,18 @@ const EXTRA_WORKS = {
   sanguo:   { name: 'Sanguo',   tmpl: 'linesSanguo1',   unit: n => '제' + n + '회',      grid: ['sanguoGrid', 120, '삼국지연의'] }
 };
 /* 구약·신약의 읽기 화면은 그 책을 처음 열 때 만든다(ensureStudyView). 여기서는 목록에만 올린다. */
+const SGZ_BASE_HTML = document.getElementById('view-sanguo1').outerHTML;
 const HEB_BASE_HTML = document.getElementById('view-genesis1').outerHTML;
 const GNT_BASE_HTML = document.getElementById('view-iliad6').outerHTML;
 const LAT_BASE_HTML = document.getElementById('view-meta14').outerHTML;
+/* 정사 삼국지: 삼국지연의 화면을 본떠 처음 열 때 만든다 */
+STUDY_CHAPTERS.push({ dataVar: 'linesSanguozhi1', containerId: 'linesContainerSanguozhi1', viewId: 'view-sanguozhi1', workKey: 'sanguozhi', book: 1,
+  transToggleId: 'transToggleSanguozhi1', myTransToggleId: 'myTransToggleSanguozhi1', closeAllInfoId: 'closeAllInfoSanguozhi1', topInfoId: 'topInfoSanguozhi1',
+  font: { selectId: 'chineseFontSelectZhi1', viewId: 'view-sanguozhi1', classes: null, prefix: 'cfont-', storageKey: 'chineseFontChoiceZhi1' }, pending: true,
+  tpl: () => {
+    return SGZ_BASE_HTML.replace('id="view-sanguo1"', 'id="view-sanguozhi1"').replace(/Sanguo1/g, 'Sanguozhi1').replace(/chineseFontSelect1/g, 'chineseFontSelectZhi1')
+      .replace('<h1>삼국지연의 ', '<h1>정사 삼국지 ').replace('>제1회</span>', '>1권</span>'); } });
+EXTRA_WORKS.sanguozhi = { name: 'Sanguozhi', tmpl: 'linesSanguozhi1', unit: n => n + '권', grid: ['sanguozhiGrid', 65, '정사 삼국지'] };
 HEB_BOOKS.forEach(b => {
   const id = 'view-' + b.key + '1', N = b.name + '1';
   CHAPTER_DATA_IDS['lines' + N] = 'data-lines' + N;
@@ -9476,6 +9511,7 @@ function addUserChapter(workKey, book) {   // 정보 추가에서 새 권의 첫
   return ch;
 }
 (function registerExtraChaptersAtStartup() {
+  for (let n = 2; n <= 11; n++) addExtraChapter('sanguozhi', n, true);   // data 파일이 있는 정사 삼국지 권(권을 더하면 끝 번호만 올린다)
   loadUserChapters().forEach(e => { if (e) addExtraChapter(e.workKey, e.book, false); });
   loadFileBooks().forEach(e => { if (e) addExtraChapter(e.workKey, e.book, true); });
   // 한 번만: 예전에 다른 권 메모가 이 구간 ref로 잘못 복사돼 들어온 것(권별 키 값이 예전 키 값과 같은 것)을 지운다
@@ -9506,7 +9542,7 @@ function addUserChapter(workKey, book) {   // 정보 추가에서 새 권의 첫
 // (원문 단어를 실제로 화면에 그리는 buildLines()는 챕터마다 수천 개의 DOM 요소를 만들기 때문에
 //  무거운 작업임. 사용자가 그 챕터를 펼칠 때(showStudyView)만 데이터를 불러와 그린다.)
 function initStudyChapter(ch) {
-  if (ch.font) ch.font.classes = (ch.workKey === 'iliad' || (isGnt(ch.workKey) && !LAT_KEYS.has(ch.workKey))) ? GREEK_FONT_CLASSES : (ch.workKey === 'sanguo' ? CHINESE_FONT_CLASSES : LATIN_FONT_CLASSES);
+  if (ch.font) ch.font.classes = (ch.workKey === 'iliad' || (isGnt(ch.workKey) && !LAT_KEYS.has(ch.workKey))) ? GREEK_FONT_CLASSES : (HAN_KEYS.has(ch.workKey) ? CHINESE_FONT_CLASSES : LATIN_FONT_CLASSES);
   ch.showTrans = { value: false };
   ch.showMyTrans = { value: false };
   ch.built = false;
@@ -9557,6 +9593,37 @@ function showStudyView(viewId, noRestore) {
 }
 
 Object.keys(EXTRA_WORKS).forEach(k => rebuildBookGrid(k));   // 기존 권 + 새로 등록된 권 모두 책장에 표시
+
+/* 책장이 화면에 보이면, 아직 등록 안 된 권의 data 파일이 있는지 미리 확인해 칸 색을 켠다(작품마다 한 번).
+   원문만 있는 책과 창세기 2장 이후는 칸 모양이 따로 있어 제외한다. */
+async function hasBookFile(workKey, book) {
+  const name = EXTRA_WORKS[workKey].name, fileId = 'data-lines' + name + book;
+  // 웹 서버: 내용은 받지 않고 있는지만 묻는다. 묶음 파일(data-book)이 있는 작품과 file:// 은 실제로 읽어 확인한다.
+  if (location.protocol !== 'file:' && name !== 'Meta' && name !== 'Lusiadas') {
+    const res = await fetch(resolveDataUrl(fileId), { method: 'HEAD', cache: 'no-cache' });
+    return res.ok && !/text\/html/i.test(res.headers.get('content-type') || '');   // 없는 파일에 index.html을 주는 서버 대비
+  }
+  try { await loadChapterScript(fileId); return true; }
+  catch (e) { delete __chapterScriptPromises[fileId]; return false; }
+}
+async function markBooksWithFiles(workKey) {
+  const todo = [];
+  for (let n = 1; n <= EXTRA_WORKS[workKey].grid[1]; n++)
+    if (!STUDY_CHAPTERS.some(c => c.workKey === workKey && c.book === n)) todo.push(n);
+  for (let i = 0; i < todo.length; i += 6) {
+    await Promise.all(todo.slice(i, i + 6).map(async n => {
+      try {
+        if (await hasBookFile(workKey, n) && addExtraChapter(workKey, n, true)) rememberFileBook(workKey, n);
+      } catch (e) { /* 확인하지 못한 권은 예전처럼 눌렀을 때 확인한다 */ }
+    }));
+  }
+}
+if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
+  if (isSrcBook(wk) || wk === 'genesis') return;
+  const grid = document.getElementById(EXTRA_WORKS[wk].grid[0]); if (!grid) return;
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); markBooksWithFiles(wk); } });
+  io.observe(grid);
+});
 
 /* ---------- 나란히 보기 (좌우 병렬 비교) ----------
    각 권의 화면(.study-view)을 그대로 좌우 칸으로 옮겨 놓는 방식이라 번역 보기·글꼴·단어 창이 칸마다 따로 동작한다.
@@ -10471,7 +10538,8 @@ function goToLine(viewId, idx) {
     { key: 'genesis',  label: '창세기',          unit: '장',     max: 50,  prefix: '창세기 ',         sep: ':' },
     { key: 'cid',      label: '엘 시드의 노래',  unit: '칸타르', max: 3,   prefix: 'Cid ',            sep: '.' },
     { key: 'lusiadas', label: '우스 루지아다스', unit: '권',     max: 10,  prefix: 'Lusiadas ',       sep: '.' },
-    { key: 'sanguo',   label: '삼국지연의',      unit: '회',     max: 120, prefix: '삼국지연의 ',     sep: '回.' }
+    { key: 'sanguo',   label: '삼국지연의',      unit: '회',     max: 120, prefix: '삼국지연의 ',     sep: '回.' },
+  { key: 'sanguozhi', label: '정사 삼국지', unit: '권', max: 65,  prefix: '정사삼국지 ',     sep: '권.' }
   ];
   HEB_BOOKS.forEach(b => WORKS.push({ key: b.key, label: b.label, unit: b.unit, max: b.counts.length, prefix: b.label + ' ', sep: ':' }));
   GNT_BOOKS.forEach(b => WORKS.push({ key: b.key, label: b.label, unit: b.unit, max: b.counts.length, prefix: b.label + ' ', sep: b.sep || ':' }));
@@ -10518,9 +10586,9 @@ function goToLine(viewId, idx) {
   const S = { work: WORKS[0], book: NaN, line: NaN, ch: null, storeKey: '', lines: [], target: null, ref: '', isUser: false, words: [], dirty: false, token: 0, loading: false };
 
   const chFor = (wk, b) => STUDY_CHAPTERS.find(c => c.workKey === wk && c.book === b) || null;
-  const joiner = () => ((S.work.key === 'sanguo' || !!S.work.nospace) ? '' : ' ');
+  const joiner = () => ((HAN_KEYS.has(S.work.key) || !!S.work.nospace) ? '' : ' ');
   function fieldKeys() {
-    if ((S.work.key === 'sanguo' || !!S.work.nospace)) return ['g', 'pos', 'lemma', 'pinyin', 'kr_reading', 'syntax', 'meaning', 'background', 'etymology', 'simplified'];
+    if ((HAN_KEYS.has(S.work.key) || !!S.work.nospace)) return ['g', 'pos', 'lemma', 'pinyin', 'kr_reading', 'syntax', 'meaning', 'background', 'etymology', 'simplified'];
     const k = ['g', 'pos', 'lemma'];
     if (isHeb(S.work.key)) k.push('root');
     if (S.work.key === 'iliad' || S.work.key === 'meta' || isGnt(S.work.key)) k.push('principalParts');
@@ -10765,7 +10833,7 @@ function goToLine(viewId, idx) {
   const PUNCT = /[\s。，、；：！？「」『』（）〈〉《》．,.;:!?()"'“”‘’—…·]/;
   btnSplit.addEventListener('click', () => {
     const text = src.value.normalize('NFC');
-    const tokens = (S.work.key === 'sanguo' || !!S.work.nospace) ? Array.from(text).filter(c => !PUNCT.test(c)) : text.trim().split(/\s+/).filter(Boolean);
+    const tokens = (HAN_KEYS.has(S.work.key) || !!S.work.nospace) ? Array.from(text).filter(c => !PUNCT.test(c)) : text.trim().split(/\s+/).filter(Boolean);
     const pool = {};
     S.words.forEach(w => { (pool[w.g] = pool[w.g] || []).push(w); });
     S.words = tokens.map(t => (pool[t] && pool[t].length ? pool[t].shift() : { g: t }));
@@ -11366,7 +11434,7 @@ function goToLine(viewId, idx) {
     const pn = parseInt(p.n, 10), cn = parseInt(c.n, 10);
     const chain = (pn > 0 && cn === pn + 1) ? qChain(i) : [];
     const pt = p.t.replace(/\s+$/, ''), ct = c.t.replace(/^\s+/, '');
-    const sep = (pt && ct && S.work.key !== 'sanguo' && !S.work.nospace && !QOPEN_ONLY_RE.test(pt)) ? ' ' : '';   // 한문은 띄어쓰기 없음
+    const sep = (pt && ct && !HAN_KEYS.has(S.work.key) && !S.work.nospace && !QOPEN_ONLY_RE.test(pt)) ? ' ' : '';   // 한문은 띄어쓰기 없음
     p.t = (pt + sep + ct).normalize('NFC'); p.d = false; p.f = false;
     chain.forEach(j => { Q[j].n = String(parseInt(Q[j].n, 10) - 1); Q[j].d = false; Q[j].f = false; Q[j].reviewed = false; });
     Q.splice(i, 1);
@@ -11734,7 +11802,7 @@ function goToLine(viewId, idx) {
     SPEC = s; specFrom = '직접 고른 파일'; try { localStorage.setItem('aiSpec', s); } catch (err) {}
     qMsg('규칙 파일을 불러왔어요 (' + f.name + ', ' + s.length.toLocaleString() + '자). 다음부터는 저장된 사본을 써요.');
   });
-  const LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '히브리어', cid: '고대 카스티야어', lusiadas: '포르투갈어', sanguo: '문언문(고전 중국어)' };
+  const LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '히브리어', cid: '고대 카스티야어', lusiadas: '포르투갈어', sanguo: '문언문(고전 중국어)', sanguozhi: '문언문(고전 중국어)' };
   HEB_BOOKS.forEach(b => { LANG[b.key] = '히브리어'; });
   GNT_BOOKS.forEach(b => { LANG[b.key] = b.lang || '코이네 그리스어'; });
   const refOf = n => { const f = lineByNo(n); return f ? f.ref : refFor(n); };
@@ -12767,7 +12835,7 @@ function goToLine(viewId, idx) {
   const auto = { run: false, stop: false, fatal: false, pause: false, ctl: null, prog: null, tick: 0 };   // fatal: 한 작업자가 치명 오류(일일 한도·키 오류 등)를 만나면 켜서 나머지 작업자·날아가는 요청도 모두 멈춘다
   const FIELDS_STD = ['g', 'pos', 'lemma', 'root', 'principalParts', 'parse', 'gloss_kr', 'gloss_en', 'syntax', 'background', 'etymology', 'freq_prose'];
   const FIELDS_SG = ['g', 'pos', 'lemma', 'pinyin', 'kr_reading', 'syntax', 'meaning', 'background', 'etymology', 'simplified'];
-  const isSanguo = () => S.work && (S.work.key === 'sanguo' || !!S.work.nospace);
+  const isSanguo = () => S.work && (HAN_KEYS.has(S.work.key) || !!S.work.nospace);
   function sentN(s) {
     s = String(s == null ? '' : s).trim(); if (!s) return 0;
     s = s.replace(/([.!?]["'”’)]*)(\s+|$)/g, '$1\u0001').replace(/([。！？]+["'”’」』)]*)/g, '$1\u0001');
@@ -13033,7 +13101,7 @@ function goToLine(viewId, idx) {
     if (window.__aiBakReset) window.__aiBakReset();
     const show = s => (auto.prog && (auto.prog.msg = s), qMsg('자동 코딩 ' + base.work.label + ' ' + base.book + base.work.unit + ' · ' + (okN + failed.length) + '/' + rows.length + ' — ' + s + (log.length ? '\n' + log.slice(-5).join('\n') : '')));
     const nowAt = (row, cnt) => { if (auto.prog) { auto.prog.now = { work: base.work, book: base.book, n: row.n, last: row.n + (cnt || 1) - 1, t: row.t }; progPaint(); } };
-    const w = base.work, sgRun = w.key === 'sanguo' || !!w.nospace, nKeys = Math.max(1, gemKeys().length);   // 서재 패치(속도): 키 개수만큼 동시 실행·요청 간격을 늘린다
+    const w = base.work, sgRun = HAN_KEYS.has(w.key) || !!w.nospace, nKeys = Math.max(1, gemKeys().length);   // 서재 패치(속도): 키 개수만큼 동시 실행·요청 간격을 늘린다
     const RUN = { key: base.storeKey, book: base.book, work: w.key };
     /* 서재 패치: 자동 코딩은 시작한 작품·권을 따로 쥐고(RC) 돌아간다. 화면에서 작품·권·행을 바꿔도 서로 영향이 없다.
        S를 읽는 동기 코드는 inRun()으로 감싸 그동안만 S를 RC로 바꿨다가 바로 되돌린다(중간에 await가 없어서 화면 조작과 섞이지 않는다). */
@@ -13971,8 +14039,8 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 .legend .dot.pending{background:var(--border)!important}
 .shelf-body-inner .legend{border-top:0}
 .shelf-set-btn{border-radius:6px}
-:root:not([data-theme="dark"]) #view-iliad1,:root:not([data-theme="dark"]) :is(#view-iliad6,.gnt-view),:root:not([data-theme="dark"]) #view-iliad24,:root:not([data-theme="dark"]) #view-meta1,:root:not([data-theme="dark"]) :is(#view-meta14,.lat-view),:root:not([data-theme="dark"]) #view-sanguo1,:root:not([data-theme="dark"]) :is(#view-genesis1,.heb-view),:root:not([data-theme="dark"]) #view-cid1,:root:not([data-theme="dark"]) #view-lusiadas1,:root:not([data-theme="dark"]) #view-comingsoon{--accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--border:#dcdcd5;--border-soft:#e8e8e2}
-:root[data-theme="dark"] #view-iliad1,:root[data-theme="dark"] :is(#view-iliad6,.gnt-view),:root[data-theme="dark"] #view-iliad24,:root[data-theme="dark"] #view-meta1,:root[data-theme="dark"] :is(#view-meta14,.lat-view),:root[data-theme="dark"] #view-sanguo1,:root[data-theme="dark"] :is(#view-genesis1,.heb-view),:root[data-theme="dark"] #view-cid1,:root[data-theme="dark"] #view-lusiadas1,:root[data-theme="dark"] #view-comingsoon{--accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--border:#33363f;--border-soft:#272a32}
+:root:not([data-theme="dark"]) #view-iliad1,:root:not([data-theme="dark"]) :is(#view-iliad6,.gnt-view),:root:not([data-theme="dark"]) #view-iliad24,:root:not([data-theme="dark"]) #view-meta1,:root:not([data-theme="dark"]) :is(#view-meta14,.lat-view),:root:not([data-theme="dark"]) :is(#view-sanguo1,[id^="view-sanguozhi"]),:root:not([data-theme="dark"]) :is(#view-genesis1,.heb-view),:root:not([data-theme="dark"]) #view-cid1,:root:not([data-theme="dark"]) #view-lusiadas1,:root:not([data-theme="dark"]) #view-comingsoon{--accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--border:#dcdcd5;--border-soft:#e8e8e2}
+:root[data-theme="dark"] #view-iliad1,:root[data-theme="dark"] :is(#view-iliad6,.gnt-view),:root[data-theme="dark"] #view-iliad24,:root[data-theme="dark"] #view-meta1,:root[data-theme="dark"] :is(#view-meta14,.lat-view),:root[data-theme="dark"] :is(#view-sanguo1,[id^="view-sanguozhi"]),:root[data-theme="dark"] :is(#view-genesis1,.heb-view),:root[data-theme="dark"] #view-cid1,:root[data-theme="dark"] #view-lusiadas1,:root[data-theme="dark"] #view-comingsoon{--accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--border:#33363f;--border-soft:#272a32}
 :root #aiOverlay{--ai-link-c:var(--accent-dark)}
 :root:not([data-theme="dark"]) .ai-seg button.on,#aiOverlay #aiAutoKeep[aria-pressed="true"]{color:var(--accent-dark)}
 #view-hub .shelf,#view-hub #shelfGenesis,#view-hub #shelfIliad{border:0;border-radius:14px;box-shadow:0 10px 30px -14px rgba(20,22,30,.35);overflow:hidden}
@@ -14016,7 +14084,7 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 #view-hub .lang #shelfMeta .shelf-head{background:#4a1a16}
 #view-hub .lang #shelfCid .shelf-head{background:#3a3128}
 #view-hub .lang #shelfLusiadas .shelf-head{background:#34475f}
-#view-hub .lang #shelfSanguo .shelf-head{background:#2a2723}
+#view-hub .lang :is(#shelfSanguo,#shelfSanguozhi) .shelf-head{background:#2a2723}
 #view-hub .lang .shelf .shelf-body{order:1;grid-column:1/-1}
 #view-hub .lang .heb-book .shelf-head{background:#2b3554}
 #view-hub .lang .heb-book[data-sec="율법서"] .shelf-head{background:#1d1a16}
@@ -14112,7 +14180,8 @@ var WORK = {
   genesis:  { abbr: function (b, n) { return 'Gen. ' + b + ':' + n; }, font: 'Times New Roman', rtl: true },
   cid:      { abbr: function (b, n) { return 'Cid, cantar ' + b + ', v. ' + n; }, font: 'Times New Roman' },
   lusiadas: { abbr: function (b, n) { return 'Cam. Lus. ' + b + '.' + n; }, font: 'Times New Roman' },
-  sanguo:   { abbr: function (b, n) { return 'Sanguo yanyi ' + b + '.' + n; }, font: 'SimSun', nospace: true }
+  sanguo:   { abbr: function (b, n) { return 'Sanguo yanyi ' + b + '.' + n; }, font: 'SimSun', nospace: true },
+    sanguozhi: { abbr: function (b, n) { return 'Sanguozhi ' + b + '.' + n; }, font: 'SimSun', nospace: true }
 };
 HEB_BOOKS.forEach(function (h) { WORK[h.key] = { abbr: function (b, n) { return h.abbr + ' ' + b + ':' + n; }, font: 'Times New Roman', rtl: true }; });
 GNT_BOOKS.forEach(function (h) { WORK[h.key] = { abbr: function (b, n) { var nm = rowName(h.key, +b, +n); if (nm) return h.abbr + ' ' + (PAGE_CITED.has(h.key) || h.line1 ? nm : b + '.' + nm); if (h.line1) return h.abbr + ' ' + n; if (h.steph) return h.abbr + ' ' + b + locRow(h.key, +n); return h.sep ? h.abbr + (/\d$/.test(h.abbr) ? '.' : ' ') + b + h.sep + n : h.abbr + ' ' + b + ':' + n; }, font: 'Palatino Linotype' }; });
@@ -14404,9 +14473,9 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 (function () {
   'use strict';
   var SITE = 'https://YOUR-DOMAIN.example';   /* build.mjs가 SITE_URL로 덮어쓴다 */
-  var NAME = { iliad: '일리아스', meta: '변신 이야기', genesis: '창세기', cid: '엘 시드의 노래', lusiadas: '우스 루지아다스', sanguo: '삼국지연의' };
-  var LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '고전 히브리어', cid: '고대 카스티야어', lusiadas: '고전 포르투갈어', sanguo: '문언문' };
-  var UNIT = { iliad: '권', meta: '권', genesis: '장', cid: '칸타르', lusiadas: '권', sanguo: '회' };
+  var NAME = { iliad: '일리아스', meta: '변신 이야기', genesis: '창세기', cid: '엘 시드의 노래', lusiadas: '우스 루지아다스', sanguo: '삼국지연의', sanguozhi: '정사 삼국지' };
+  var LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '고전 히브리어', cid: '고대 카스티야어', lusiadas: '고전 포르투갈어', sanguo: '문언문', sanguozhi: '문언문' };
+  var UNIT = { iliad: '권', meta: '권', genesis: '장', cid: '칸타르', lusiadas: '권', sanguo: '회', sanguozhi: '권' };
   HEB_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = '고전 히브리어'; UNIT[b.key] = b.unit; });
   GNT_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = b.lang || '코이네 그리스어'; UNIT[b.key] = b.unit; });
   var BASE_T = document.title, BASE_D = (document.querySelector('meta[name="description"]') || {}).content || '';
