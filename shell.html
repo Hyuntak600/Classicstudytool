@@ -4211,7 +4211,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   <div class="site-header-inner">
     <button class="brand" onclick="showView('view-hub')">
       <span class="brand-mark">Φ</span>
-      <span class="brand-text">Classics Library</span>
+      <span class="brand-text" lang="en">Unstolen</span>
       <span class="cur-line" id="curLine" aria-hidden="true"></span>
     </button>
     <button class="site-nav-link" onclick="showView('view-hub')">서재로 가기</button>
@@ -4245,7 +4245,8 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
 <div id="view-hub" class="view active">
   <div class="hub-header">
     <div class="hub-kicker">Ελληνικά<span class="div-dot">·</span><wbr>Latina<span class="div-dot">·</span><wbr>עִבְרִית<span class="div-dot">·</span><wbr>Castellano<span class="div-dot">·</span><wbr>Português<span class="div-dot">·</span><wbr>文言文</div>
-    <h1>서재</h1>
+    <h1 lang="en">Unstolen</h1>
+    <p class="uv-hub-sub">고전 원문을 천천히, 제대로 읽기 위한 학습 도구</p>
   </div>
 
   <div class="bookshelf">
@@ -5027,9 +5028,9 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   <p>고전 원문을 천천히, 제대로 읽기 위한 학습 도구</p>
   <nav class="sj-foot-nav" aria-label="정책 및 정보"><a href="about.html">About &amp; License</a><a href="privacy.html">Privacy Policy</a><a href="contact.html">Contact</a></nav>
   <p class="sj-foot-ai">단어별 분석·해설은 AI의 도움으로 생성한 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요.</p>
-  <a id="sjKofi" class="sj-kofi" href="https://ko-fi.com/YOUR_KOFI_ID" target="_blank" rel="noopener">Support on Ko-fi · 서재 후원하기</a>
+  <a id="sjKofi" class="sj-kofi" href="https://ko-fi.com/YOUR_KOFI_ID" target="_blank" rel="noopener">Ko-fi로 Unstolen 후원하기</a>
   <details class="sj-books"><summary>Further Reading · 추천 원서/문법서 (제휴 링크)</summary><div id="sjBooks"></div>
-  <p class="sj-disc">이 링크로 구매하시면 서재가 소정의 수수료를 받을 수 있으며, 구매 가격에는 영향이 없습니다.</p></details>
+  <p class="sj-disc">이 링크로 구매하시면 Unstolen이 소정의 수수료를 받을 수 있으며, 구매 가격에는 영향이 없습니다.</p></details>
 </footer>
 
 <!-- ============================================================
@@ -8620,8 +8621,9 @@ const LANG_SHELVES = [
   { id: 'langHe', name: 'עִבְרִית מִקְרָאִית', code: 'he', books: ['shelfGenesis'] },
   // 그리스어는 한 칸으로 묶고 안에서 방언·시대별로 나눈다. 책이 없는 갈래는 '준비 중'
   { id: 'langGrc', name: 'Αρχαία Ελληνικά', code: 'el', books: [], groups: [
-    { id: 'grcAttic',  name: 'Ἀττική',  ko: '애틱 (고전기)', books: [] },
+    // 시대 순: 호메로스(서사시) → 애틱(고전기)
     { id: 'grcHomer',  name: 'Ὁμηρική', ko: '호메로스',      books: ['shelfIliad'] },
+    { id: 'grcAttic',  name: 'Ἀττική',  ko: '애틱 (고전기)', books: [] },
     { id: 'grcDoric',  name: 'Δωρική',  ko: '도리스',        books: [] },
     { id: 'grcIonic',  name: 'Ἰωνική',  ko: '이오니아',      books: [] },
     { id: 'grcKoine',  name: 'Κοινή',   ko: '코이네',        books: [], groups: [
@@ -14096,6 +14098,8 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 'use strict';
 /* ▼▼ 여기 값만 본인 것으로 바꾸면 됩니다 ▼▼ */
 var CFG = { kofi: 'https://ko-fi.com/YOUR_KOFI_ID', amazonTag: 'YOUR-TAG-20', amazonHost: 'https://www.amazon.com' };
+/* Pro 기능 플래그. 전부 false = 아직 판매하지 않음. 켜기 전에 privacy.html·terms.html·refund.html 갱신 필수 */
+var PRO = { enabled: false, sync: false, typesetExport: false, ebookReader: false, adFree: false };
 /* ▲▲ */
 var $ = function (s, r) { return (r || document).querySelector(s); };
 var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -14507,54 +14511,95 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 <script id="sj-patch-ux-js">
 (function () {
   /* 누른 책이 있는 줄 바로 아래에 장 목록을 놓는다 */
-  function place(row) {
+  function colsOf(el) { return getComputedStyle(el).gridTemplateColumns.split(' ').length || 1; }
+  function place(row, cols) {
     var list = Array.prototype.filter.call(row.children, function (c) { return c.classList.contains('shelf'); });
-    var cols = getComputedStyle(row).gridTemplateColumns.split(' ').length || 1;
+    cols = cols || colsOf(row);
     list.forEach(function (sh, i) {
       var head = sh.querySelector('.shelf-head'), body = sh.querySelector('.shelf-body');
       head.style.order = 2 * i;
-      body.style.order = sh.classList.contains('open') ? 2 * Math.min(list.length - 1, i - i % cols + cols - 1) + 1 : 9999;
+      body.style.order = (sh.classList.contains('open') || sh.classList.contains('uv-closing')) ? 2 * Math.min(list.length - 1, i - i % cols + cols - 1) + 1 : 9999;   // 접히는 동안은 제자리
     });
   }
-  function placeSubs(list) {
+  function placeSubs(list, cols) {
     var subs = Array.prototype.slice.call(list.children);
-    var cols = getComputedStyle(list).gridTemplateColumns.split(' ').length || 1;
+    cols = cols || colsOf(list);
     subs.forEach(function (g, i) {
       g.querySelector('.lang-head').style.order = 2 * i;
-      g.querySelector('.lang-body').style.order = g.classList.contains('open') ? 2 * Math.min(subs.length - 1, i - i % cols + cols - 1) + 1 : 9999;
+      g.querySelector('.lang-body').style.order = (g.classList.contains('open') || g.classList.contains('uv-closing')) ? 2 * Math.min(subs.length - 1, i - i % cols + cols - 1) + 1 : 9999;   // 접히는 동안은 제자리
     });
+  }
+  /* 접기: 닫을 때·다른 칸으로 옮길 때 0.3초 동안 .uv-closing 을 붙여 거꾸로 거둬 넣는다(모양은 sj-patch-unstolen-css).
+     옮길 때는 접기가 끝난 뒤 새 칸을 연다. 실제로 열리는 순간 'uv-open' 을 보내 카메라(sj-patch-unstolen-js)가 따라간다 */
+  var FOLD_MS = 300;
+  function opened(head) { head.dispatchEvent(new CustomEvent('uv-open', { bubbles: true })); }
+  function fold(el, head, done) {
+    el.classList.remove('open'); el.classList.add('uv-closing'); head.setAttribute('aria-expanded', 'false');
+    clearTimeout(el._uvFold);
+    el._uvFold = setTimeout(function () { el._uvFold = 0; el.classList.remove('uv-closing'); done(); }, FOLD_MS);
+  }
+  function unfold(el) { if (el._uvFold) { clearTimeout(el._uvFold); el._uvFold = 0; } el.classList.remove('uv-closing'); }
+  // 한 목록(box)에서 열기 예약은 하나만. 예약된 칸을 또 누르면 그대로 둔다(두 번 누름)
+  function reserve(box, el, head, go, busy) {
+    head.setAttribute('aria-expanded', 'true');
+    if (!busy) { box._uvPending = null; go(); return; }
+    box._uvPending = el; box._uvPendHead = head;
+    box._uvNext = setTimeout(function () { box._uvPending = null; go(); }, FOLD_MS);
+  }
+  function unreserve(box) {
+    clearTimeout(box._uvNext);
+    if (box._uvPending) box._uvPendHead.setAttribute('aria-expanded', 'false');
+    box._uvPending = null;
   }
   document.querySelectorAll('#view-hub .bookshelf, #view-hub .sub-list').forEach(function (list) {
     Array.prototype.forEach.call(list.children, function (g) {
       var head = g.querySelector('.lang-head');
       head.onclick = function () {
-        if (g.classList.contains('empty')) return;
-        var open = !g.classList.contains('open');
-        if (open) Array.prototype.forEach.call(list.children, function (o) { o.classList.remove('open'); o.querySelector('.lang-head').setAttribute('aria-expanded', 'false'); });
-        g.classList.toggle('open', open); head.setAttribute('aria-expanded', String(open));
-        if (open) { placeSubs(list); head.scrollIntoView({ block: 'nearest' }); }
+        if (g.classList.contains('empty') || list._uvPending === g) return;
+        unreserve(list);
+        if (g.classList.contains('open')) { fold(g, head, function () { placeSubs(list); }); return; }   // 닫기
+        unfold(g);                                                       // 접히던 칸을 다시 누르면 바로 다시 연다
+        var busy = false;
+        Array.prototype.forEach.call(list.children, function (o) {
+          if (o === g) return;
+          if (o.classList.contains('open')) { fold(o, o.querySelector('.lang-head'), function () { placeSubs(list); }); busy = true; }
+          else if (o.classList.contains('uv-closing')) busy = true;
+        });
+        // 화면 맞추기는 카메라가 한다(예전 scrollIntoView 는 동작 줄이기에서 순간 이동이라 뺐다)
+        reserve(list, g, head, function () { g.classList.add('open'); placeSubs(list); opened(head); }, busy);
       };
     });
   });
-  function placeAll() { document.querySelectorAll('#view-hub .bookshelf, #view-hub .sub-list').forEach(placeSubs); document.querySelectorAll('#view-hub .book-row').forEach(place); }
+  // 펼쳐져 보이는 목록만, 열 수를 모두 먼저 읽고 순서를 나중에 쓴다. 닫힌 칸 속까지 재면 숨은 표지 수백 개를 매번 배치했다
+  // (닫힌 칸은 열 때 이 함수가 다시 돌며 그때 놓인다)
+  function shown(el) { return !el.closest('.lang:not(.open) > .lang-body'); }
+  function placeAll() {
+    var lists = Array.prototype.filter.call(document.querySelectorAll('#view-hub .bookshelf, #view-hub .sub-list'), shown);
+    var rows = Array.prototype.filter.call(document.querySelectorAll('#view-hub .book-row'), shown);
+    var lc = lists.map(colsOf), rc = rows.map(colsOf);
+    lists.forEach(function (l, i) { placeSubs(l, lc[i]); });
+    rows.forEach(function (r, i) { place(r, rc[i]); });
+  }
   var orig = window.toggleShelf;
   window.toggleShelf = function (id) {
     var sh = document.getElementById(id), row = sh.closest('.book-row');
     var grid = sh.querySelector('.book-grid');
     if (grid && !grid.firstChild) rebuildBookGrid(grid.id.replace(/Grid$/, ''), true);
     if (!row) { orig(id); return; }
-    var head = sh.querySelector('.shelf-head'), body = sh.querySelector('.shelf-body');
-    if (sh.classList.contains('open')) { orig(id); return; }
-    var before = head.getBoundingClientRect().top;
-    var others = Array.prototype.map.call(row.querySelectorAll('.shelf.open .shelf-body'), function (b) { b.style.transition = 'none'; return b; });
-    orig(id); place(row);
-    window.scrollBy({ top: head.getBoundingClientRect().top - before, behavior: 'instant' });
-    requestAnimationFrame(function () { others.forEach(function (b) { b.style.transition = ''; }); });
-    setTimeout(function () {
-      if (!sh.classList.contains('open')) return;
-      var d = Math.min(body.getBoundingClientRect().bottom - window.innerHeight + 16, head.getBoundingClientRect().top - 76);
-      if (d > 0) window.scrollBy({ top: d, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
-    }, 540);
+    var head = sh.querySelector('.shelf-head');
+    if (row._uvPending === sh) return;
+    unreserve(row);
+    if (sh.classList.contains('open')) { fold(sh, head, function () { place(row); }); return; }   // 닫기
+    unfold(sh);
+    // 다른 책이 열려 있으면 그 장 목록을 접은 뒤 연다(예전: 앞 책을 transition:none 으로 바로 끄고 화면을 맞췄다)
+    var busy = false;
+    Array.prototype.forEach.call(row.querySelectorAll('.shelf.open, .shelf.uv-closing'), function (o) {
+      if (o === sh) return;
+      busy = true;
+      if (o.classList.contains('open')) fold(o, o.querySelector('.shelf-head'), function () { place(row); });
+    });
+    // 펼친 장 목록까지 화면을 맞추는 것은 sj-patch-unstolen-js 카메라('uv-open')
+    reserve(row, sh, head, function () { orig(id); place(row); opened(head); }, busy);
   };
   var timer;
   window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(placeAll, 120); });
@@ -14861,25 +14906,272 @@ html.sj-zoomed .view.split-pane [id^="linesContainer"]:not([id*="-"]){width:auto
 })();
 </script>
 
-<!-- ===== Unstolen 패치 (2026-12-12): 고서 톤 · 책 제목 세리프 · 명화 노출 · 분류 구분 ===== -->
+<!-- ===== Unstolen 홈 (2026-12-13): 언어 칸 = 황금 직사각형(먹빛) · 갈래 = 계통도(stemma) · 책 = 세로 황금비 표지. 금색 없음, 선은 청금석 ===== -->
 <style id="sj-patch-unstolen-css">
-  #view-hub .shelf-group { font-family: var(--serif); font-style: normal; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: none; color: #4b3a27; margin: 40px 0 14px; }
-  #view-hub .shelf-group::before, #view-hub .shelf-group::after { content: ""; flex: 0 0 28px; height: 1px; background: #b38a3e; }
-  #view-hub .shelf-group .sg-en { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 12px; color: #6b5230; letter-spacing: .04em; }
-  #view-hub .shelf .shelf-head { min-height: 150px; }
-  #view-hub .work-title { font-family: var(--serif); font-size: 40px; font-weight: 600; letter-spacing: .02em; line-height: 1.1; text-shadow: 0 2px 6px rgba(0,0,0,.55); }
-  #view-hub .shelf .shelf-head::before { opacity: .12 !important; }
-  #view-hub .shelf-head { box-shadow: inset 0 0 0 2px rgba(20,14,6,.7); }
-  #view-hub .shelf-head > .spine-bar { display: none; }
-  @media (max-width: 640px) { #view-hub .work-title { font-size: 30px; } #view-hub .shelf .shelf-head { min-height: 128px; } }
+/* 60-30-10: 종이(바탕 --bg) · 먹빛 언어 칸 · 청금석 선(열 때만) */
+:root{--uv-ink:#2B2119;--uv-ink-2:#6A5A48;--uv-on-dark:#F3ECDD;--uv-lapis:#2F4699;--uv-ease:cubic-bezier(.618,0,.382,1)}
+:root[data-theme="dark"]{--uv-ink:#EDE2CB;--uv-ink-2:#B5A68A;--uv-lapis:#93A6E6}
+
+/* 머리띠: 글자 상표, 글자 버튼. 표제가 보이는 동안 상표는 숨긴다(같은 이름 두 번) */
+.site-header-inner>.brand .brand-mark{display:none}
+.site-header-inner>.brand .brand-text{display:inline;font-family:var(--serif);font-size:21px;font-weight:600;line-height:1;letter-spacing:0;text-transform:none;color:var(--uv-ink);transition:opacity .25s}
+html.uv-mast .site-header-inner>.brand .brand-text{opacity:0}
+html.uv-mast .site-header-inner>.brand:focus-visible .brand-text{opacity:1}
+.site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn{border-color:transparent;background:transparent;color:var(--uv-ink-2)}
+.site-header-inner>.site-nav-link:hover,.site-header-inner .nav-more-btn:hover{border-color:transparent;background:transparent;color:var(--uv-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.site-header-inner>.site-nav-link:focus-visible,.site-header-inner .nav-more-btn:focus-visible,.site-header-inner>.brand:focus-visible{outline:2px solid var(--uv-ink);outline-offset:2px}
+body:has(#view-hub.active) .site-footer>p:first-child{display:none}
+
+/* 표제 */
+#view-hub .hub-kicker{display:none}
+#view-hub .hub-header{margin:6px 0 calc(40px * var(--bs,1))}
+#view-hub .hub-header h1{margin:0;font-family:var(--serif);font-size:clamp(48px,7vw,76px);font-weight:600;line-height:.95;letter-spacing:-.005em;color:var(--uv-ink)}
+#view-hub .hub-header .uv-hub-sub{margin:14px 0 0;font-family:"Noto Serif KR",var(--serif);font-size:15px;line-height:1.6;color:var(--uv-ink-2)}
+
+/* ① 언어 칸 = 황금 직사각형. 이름은 큰 정사각형(61.8%) 안에, 첫 분할선과 첫 사분원은 늘 보이고 열면 나선이 끝까지 그어진다 */
+#view-hub .bookshelf>.lang>.lang-head{padding:calc(18px * var(--bs,1)) 20px;border-radius:2px;background-image:none;overflow:visible;box-shadow:0 1px 1px rgba(20,12,4,.3),0 8px 14px -10px rgba(20,12,4,.55)}
+#view-hub .bookshelf>.lang.open>.lang-head{z-index:1;box-shadow:0 1px 1px rgba(20,12,4,.3),0 8px 14px -10px rgba(20,12,4,.55)}
+:root[data-theme="dark"] #view-hub .bookshelf>.lang>.lang-head,:root[data-theme="dark"] #view-hub .bookshelf>.lang.open>.lang-head{box-shadow:inset 0 0 0 1px rgba(237,226,203,.09)}
+#view-hub #langHe>.lang-head{background-color:#1F1C1A}
+#view-hub #langGrc>.lang-head{background-color:#233A2E}
+#view-hub #langLa>.lang-head{background-color:#561E18}
+#view-hub #langEs>.lang-head{background-color:#45301F}
+#view-hub #langPt>.lang-head{background-color:#2C4260}
+#view-hub #langZh>.lang-head{background-color:#2E2620}
+#view-hub .bookshelf>.lang>.lang-head .lang-text{position:relative;z-index:1;width:auto;max-width:58%}
+#view-hub .bookshelf>.lang>.lang-head .work-title{font-family:var(--serif);font-size:calc(24px * var(--bs,1));font-weight:500;line-height:1.15;letter-spacing:0;color:var(--uv-on-dark);text-shadow:none}
+#view-hub .bookshelf>.lang>.lang-head .uv-ko{display:block;margin-top:7px;font-family:"Noto Serif KR",var(--serif);font-size:calc(14px * var(--bs,1));font-weight:500;line-height:1.35;color:rgba(243,236,221,.9)}
+#view-hub .bookshelf>.lang>.lang-head .work-lang{margin-top:3px;font-family:var(--sans);font-size:12px;line-height:1.4;color:rgba(243,236,221,.66)}
+#view-hub .bookshelf>.lang>.lang-head .uv-phi{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#view-hub .bookshelf>.lang>.lang-head .uv-phi path{fill:none;stroke:var(--uv-on-dark);stroke-width:6;opacity:.2;transition:opacity .3s}
+#view-hub .bookshelf>.lang>.lang-head .uv-phi .uv-a{stroke-dasharray:1;stroke-dashoffset:.5955;transition:stroke-dashoffset .45s var(--uv-ease),opacity .3s}
+#view-hub .bookshelf>.lang>.lang-head .uv-phi .uv-g{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .25s var(--uv-ease),opacity .3s}
+#view-hub .bookshelf>.lang>.lang-head:hover .uv-phi path{opacity:.38}
+/* 열면: 나선은 일정한 속도로(1초), 분할선은 그 칸의 사분원이 그어지는 동안 함께 */
+#view-hub .bookshelf>.lang.open>.lang-head .uv-phi path{opacity:.5}
+#view-hub .bookshelf>.lang.open>.lang-head .uv-phi .uv-a{stroke-dashoffset:0;transition:stroke-dashoffset 1s linear,opacity .3s}
+#view-hub .bookshelf>.lang.open>.lang-head .uv-phi .uv-g{stroke-dashoffset:0;transition:stroke-dashoffset var(--t) linear var(--d),opacity .3s}
+#view-hub .uv-phi .uv-g1{--d:0s;--t:.42s}#view-hub .uv-phi .uv-g2{--d:.42s;--t:.26s}#view-hub .uv-phi .uv-g3{--d:.68s;--t:.16s}#view-hub .uv-phi .uv-g4{--d:.84s;--t:.1s}#view-hub .uv-phi .uv-g5{--d:.94s;--t:.06s}
+#view-hub .bookshelf>.lang>.lang-head:focus-visible{outline:2px solid var(--uv-ink);outline-offset:3px}
+/* 열린 칸 밑에서 선이 내려온다(칸 → ㄱ자 연결선 → 줄기). 가로 길이 --uv-f 는 칸의 위치(스크립트가 잼) */
+#view-hub .bookshelf>.lang>.lang-head::after{content:"";position:absolute;left:20px;top:100%;width:1.5px;height:13px;background:var(--uv-lapis);transform:scaleY(0);transform-origin:top;pointer-events:none}
+#view-hub .bookshelf>.lang.open>.lang-head::after{transform:scaleY(1);transition:transform .12s linear .08s}
+#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.sub-list::before,#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.book-row::before{content:"";position:absolute;top:0;left:20px;box-sizing:content-box;width:calc(var(--uv-f,0) * 100%);height:12px;border-right:1.5px solid var(--uv-lapis);border-bottom:1.5px solid var(--uv-lapis);pointer-events:none}
+
+/* ② 갈래 = 계통도. 상자 없이 종이 위에 줄기와 가지 */
+#view-hub .bookshelf .sub-list{--uv-t0:.15s;display:block;position:relative;margin:0;padding:12px 0 6px 46px;border:0;background:none;transform:none}
+#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.sub-list{--uv-t0:.5s;padding:calc(22px * var(--bs,1)) 0 calc(14px * var(--bs,1)) 46px}
+#view-hub .bookshelf .lang.sub>.lang-head{position:relative;display:block;width:100%;aspect-ratio:auto!important;height:auto;min-height:0;margin:0;padding:6px 0 12px;border-radius:0!important;background:none!important;box-shadow:none!important;outline:0;color:var(--uv-ink);text-align:left}
+#view-hub .bookshelf .lang.sub>.lang-head::before{content:"";position:absolute;left:-26px;top:0;bottom:0;width:1.5px;background:var(--uv-lapis);transform-origin:top}
+#view-hub .bookshelf .lang.sub>.lang-head::after{content:"";position:absolute;left:-26px;top:21px;width:20px;height:1.5px;background:var(--uv-lapis);transform-origin:left;transition:height .2s,top .2s}
+#view-hub .bookshelf .sub-list>.lang.sub:first-child>.lang-head::before{top:-12px}
+#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.sub-list>.lang.sub:first-child>.lang-head::before{top:-10px}
+#view-hub .bookshelf .sub-list>.lang.sub:last-child>.lang-head::before{bottom:auto;height:22.5px}
+#view-hub .bookshelf .sub-list>.lang.sub>.lang-body{position:relative;margin:0}
+#view-hub .bookshelf .sub-list>.lang.sub:not(:last-child)>.lang-body::before{content:"";position:absolute;left:-26px;top:0;bottom:0;width:1.5px;background:var(--uv-lapis)}
+#view-hub .bookshelf .lang.sub>.lang-head .lang-text{display:grid;grid-template-columns:minmax(0,calc(200px * var(--bs,1))) minmax(0,calc(140px * var(--bs,1))) minmax(0,1fr);column-gap:16px;align-items:baseline;width:100%;max-width:none}
+#view-hub .bookshelf .lang.sub>.lang-head .work-title{margin:0;font-family:var(--serif);font-size:calc(27px * var(--bs,1));font-weight:500;line-height:1.1;letter-spacing:0;color:var(--uv-ink);text-shadow:none;transition:color .2s}
+#view-hub .bookshelf .lang.sub .lang.sub>.lang-head .work-title{font-size:calc(23px * var(--bs,1))}
+#view-hub .bookshelf .lang.sub>.lang-head .uv-ko{display:block;margin:0;font-family:"Noto Serif KR",var(--serif);font-size:calc(14px * var(--bs,1));font-weight:600;line-height:1.4;color:var(--uv-ink)}
+#view-hub .bookshelf .lang.sub>.lang-head .work-lang{display:block;margin:0;font-family:var(--sans);font-size:13px;line-height:1.45;color:var(--uv-ink-2)}
+#view-hub .bookshelf .lang.sub:not(.empty)>.lang-head:hover .work-title,#view-hub .bookshelf .lang.sub.open>.lang-head .work-title{color:var(--uv-lapis)}
+#view-hub .bookshelf .lang.sub.open>.lang-head::after{top:20.5px;height:2.5px}
+#view-hub .bookshelf .lang.sub.empty>.lang-head{opacity:1}
+#view-hub .bookshelf .lang.sub.empty>.lang-head .lang-text{opacity:.45}
+#view-hub .bookshelf .lang.sub.open>.lang-head{outline:0}
+#view-hub .bookshelf .lang.sub>.lang-head:focus-visible{outline:2px solid var(--uv-ink);outline-offset:4px}
+/* 책 줄: 갈래 안에서는 이름 밑 세로선, 언어 칸 바로 밑에서는 ㄴ자 묶음선 */
+#view-hub .bookshelf .lang.sub>.lang-body .book-row{position:relative;margin:0;padding:8px 0 20px 22px;border:0;border-left:1.5px solid var(--uv-lapis);background:none}
+#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.book-row{position:relative;margin:0;padding:calc(24px * var(--bs,1)) 0 calc(16px * var(--bs,1)) 46px;border:0;background:none}
+#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.book-row::after{content:"";position:absolute;left:20px;top:12px;bottom:28px;width:18px;border-left:1.5px solid var(--uv-lapis);border-bottom:1.5px solid var(--uv-lapis);transform-origin:top;pointer-events:none}
+
+/* 펼침: ㄱ자 연결선 → 줄기가 위에서 아래로 → 가지 → 이름이 찍힌다. 마디마다 0.11초 */
+#view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.sub-list::before,#view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.book-row::before{animation:uvElbow .32s linear .2s backwards}
+#view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.book-row::after{animation:uvTrunk .4s linear .5s backwards}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::before{animation:uvTrunk .11s linear backwards;animation-delay:calc(var(--uv-t0) + var(--uv-i,0) * .11s)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::after{animation:uvBranch .16s linear backwards;animation-delay:calc(var(--uv-t0) + var(--uv-i,0) * .11s + .09s)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head .lang-text{animation:uvInk .45s var(--uv-ease) backwards;animation-delay:calc(var(--uv-t0) + var(--uv-i,0) * .11s + .2s)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.book-row>.shelf>.shelf-head{animation:uvCover .5s var(--uv-ease) backwards;animation-delay:calc(var(--uv-t1,.15s) + var(--uv-j,0) * 61.8ms)}
+#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.book-row{--uv-t1:.6s}
+@keyframes uvElbow{0%{clip-path:inset(0 0 100% calc(100% - 2px))}35%{clip-path:inset(0 0 0 calc(100% - 2px))}100%{clip-path:inset(0 0 0 0)}}
+@keyframes uvTrunk{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes uvBranch{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes uvInk{from{clip-path:inset(-8px 100% -8px 0)}to{clip-path:inset(-8px 0 -8px 0)}}
+@keyframes uvCover{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+#view-hub .sub-list>.lang.sub:nth-child(2){--uv-i:1}#view-hub .sub-list>.lang.sub:nth-child(3){--uv-i:2}#view-hub .sub-list>.lang.sub:nth-child(4){--uv-i:3}#view-hub .sub-list>.lang.sub:nth-child(5){--uv-i:4}#view-hub .sub-list>.lang.sub:nth-child(6){--uv-i:5}#view-hub .sub-list>.lang.sub:nth-child(7){--uv-i:6}#view-hub .sub-list>.lang.sub:nth-child(n+8){--uv-i:7}
+#view-hub .book-row>.shelf:nth-child(2){--uv-j:1}#view-hub .book-row>.shelf:nth-child(3){--uv-j:2}#view-hub .book-row>.shelf:nth-child(4){--uv-j:3}#view-hub .book-row>.shelf:nth-child(5){--uv-j:4}#view-hub .book-row>.shelf:nth-child(6){--uv-j:5}#view-hub .book-row>.shelf:nth-child(7){--uv-j:6}#view-hub .book-row>.shelf:nth-child(8){--uv-j:7}#view-hub .book-row>.shelf:nth-child(n+9){--uv-j:8}
+
+/* 접기(닫을 때·다른 칸으로 옮길 때 0.3초, 스크립트 sj-patch-ux-js 가 .uv-closing 을 붙였다 뗀다): 그린 순서의 거꾸로
+   표지·이름(아래부터) → 가지 → 줄기(아래에서 위로) → ㄱ자 연결선 → 칸 밑 선, 서랍은 뒤따라 닫힌다. 옮길 때는 접힌 뒤 새 칸이 열린다.
+   --uv-r·--uv-jr = 아래에서 센 순번(sj-patch-unstolen-js). 동작 줄이기에서도 보이도록 !important */
+#view-hub .bookshelf .lang.uv-closing>.lang-body{transition:grid-template-rows .22s cubic-bezier(.4,0,.6,1) .08s,visibility 0s .3s!important}
+#view-hub .bookshelf .lang.uv-closing>.lang-body>.lang-body-inner{content-visibility:visible}
+#view-hub .bookshelf .lang.uv-closing .lang.open>.lang-body{visibility:visible}
+#view-hub .bookshelf .lang.uv-closing .book-row{transform:none}
+#view-hub .bookshelf .lang.uv-closing .sub-list>.lang.sub>.lang-head .lang-text{animation:uvInkOut .1s cubic-bezier(.5,0,1,1) calc(var(--uv-r,0) * 20ms) forwards!important}
+#view-hub .bookshelf .lang.uv-closing .sub-list>.lang.sub>.lang-head::after{animation:uvBranchOut .06s linear calc(var(--uv-r,0) * 20ms + 40ms) forwards!important}
+#view-hub .bookshelf .lang.uv-closing .sub-list>.lang.sub>.lang-head::before{animation:uvTrunkOut .05s linear calc(var(--uv-r,0) * 20ms + 70ms) forwards!important}
+#view-hub .bookshelf .lang.uv-closing .book-row>.shelf>.shelf-head{animation:uvCoverOut .1s cubic-bezier(.5,0,1,1) calc(var(--uv-jr,0) * 15ms) forwards!important}
+#view-hub .bookshelf .lang.uv-closing .shelf.open>.shelf-body{opacity:0;transition:opacity .12s!important}
+#view-hub .bookshelf>.lang.uv-closing>.lang-body>.lang-body-inner>.book-row::after{animation:uvTrunkOut .07s linear .12s forwards!important}
+#view-hub .bookshelf>.lang.uv-closing>.lang-body>.lang-body-inner>.sub-list::before,#view-hub .bookshelf>.lang.uv-closing>.lang-body>.lang-body-inner>.book-row::before{animation:uvElbowOut .07s linear .19s forwards!important}
+#view-hub .bookshelf>.lang.uv-closing>.lang-head::after{transition:transform .05s linear .25s!important}
+/* 책을 바꿀 때: 앞 책의 장 목록이 흐려지며 닫힌다 */
+#view-hub .bookshelf .shelf.uv-closing>.shelf-body{transition:grid-template-rows .22s cubic-bezier(.4,0,.6,1) .08s,visibility 0s .3s!important}
+#view-hub .bookshelf .shelf.uv-closing>.shelf-body>.shelf-body-inner{opacity:0;transition:opacity .14s!important}
+@keyframes uvInkOut{from{clip-path:inset(-8px 0 -8px 0)}to{clip-path:inset(-8px 100% -8px 0)}}
+@keyframes uvBranchOut{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@keyframes uvTrunkOut{from{transform:scaleY(1)}to{transform:scaleY(0)}}
+@keyframes uvElbowOut{0%{clip-path:inset(0 0 0 0)}65%{clip-path:inset(0 0 0 calc(100% - 2px))}100%{clip-path:inset(0 0 100% calc(100% - 2px))}}
+@keyframes uvCoverOut{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 100% 0)}}
+
+/* ③ 책 = 세로로 긴 황금비 표지 1 : 1.618. 테는 금박 대신 민박(색 없이 눌러 찍은 선) */
+#view-hub .shelf .shelf-head::before{opacity:.12!important}
+#view-hub .shelf-head>.spine-bar{display:none}
+#view-hub .bookshelf .book-row .shelf-head{aspect-ratio:1/1.618!important;height:auto!important;min-height:0!important;max-width:none!important;margin:0 0 14px;padding:14px 12px;justify-content:flex-end;border-radius:2px 6px 6px 2px;
+  box-shadow:inset 0 0 0 3px rgba(0,0,0,.28),inset 0 0 0 4px rgba(243,236,221,.3),0 1px 1px rgba(20,12,4,.3),0 10px 18px -12px rgba(20,12,4,.65)}
+#view-hub .bookshelf .book-row .shelf-head .work-title{color:var(--uv-on-dark);text-shadow:0 1px 0 rgba(0,0,0,.6),0 0 10px rgba(0,0,0,.5)}
+#view-hub .bookshelf .book-row .shelf-head .work-lang,#view-hub .bookshelf .book-row .shelf-head .shelf-ready-summary{color:rgba(243,236,221,.75)}
+#view-hub .bookshelf .book-row .shelf-head-text{background:linear-gradient(180deg,rgba(20,14,8,0),rgba(20,14,8,.78));padding:10px 8px 8px;border-top:1px solid rgba(243,236,221,.3);border-bottom:1px solid rgba(243,236,221,.3)}
+#view-hub .bookshelf .book-row .shelf-head::after{top:4px;left:4px;right:4px;bottom:auto;max-width:none;padding:7px 8px 18px;border:0;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;
+  background:linear-gradient(rgba(18,12,6,.8),rgba(18,12,6,0));color:#EBDDB8;font-family:var(--serif);font-size:10.5px;font-style:normal;font-weight:400;line-height:1.35;opacity:0;transition:opacity .3s}
+#view-hub .bookshelf .book-row .shelf-head:hover::after,#view-hub .bookshelf .book-row .shelf-head:focus-visible::after,#view-hub .bookshelf .book-row .shelf.open>.shelf-head::after{opacity:1}
+#view-hub .bookshelf .book-row .shelf.open>.shelf-head{outline:2px solid var(--uv-on-dark);outline-offset:-7px}
+
+@media (max-width:560px){
+  #view-hub .hub-header{margin-bottom:28px}
+  #view-hub .hub-header .uv-hub-sub{font-size:14px}
+  #view-hub .bookshelf>.lang>.lang-head{padding:12px 13px}
+  #view-hub .bookshelf>.lang>.lang-head .lang-text{max-width:none}
+  #view-hub .bookshelf>.lang>.lang-head .work-title{font-size:18px}
+  #view-hub .bookshelf>.lang>.lang-head .uv-ko{margin-top:5px;font-size:12.5px}
+  #view-hub .bookshelf>.lang>.lang-head .work-lang{display:none}
+  #view-hub .bookshelf .sub-list,#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.sub-list,#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.book-row{padding-left:40px}
+  #view-hub .bookshelf .lang.sub>.lang-head::before,#view-hub .bookshelf .lang.sub>.lang-head::after,#view-hub .bookshelf .sub-list>.lang.sub:not(:last-child)>.lang-body::before{left:-20px}
+  #view-hub .bookshelf .lang.sub>.lang-head::after{top:18px;width:14px}
+  #view-hub .bookshelf .lang.sub.open>.lang-head::after{top:17.5px}
+  #view-hub .bookshelf .sub-list>.lang.sub:last-child>.lang-head::before{height:19.5px}
+  #view-hub .bookshelf .lang.sub>.lang-head .lang-text{display:block}
+  #view-hub .bookshelf .lang.sub>.lang-head .work-title{display:block;margin-bottom:2px;font-size:23px}
+  #view-hub .bookshelf .lang.sub .lang.sub>.lang-head .work-title{font-size:20px}
+  #view-hub .bookshelf .lang.sub>.lang-head .uv-ko{display:inline;margin-right:8px;font-size:13px}
+  #view-hub .bookshelf .lang.sub>.lang-head .work-lang{display:inline;font-size:12px}
+  #view-hub .bookshelf .lang.sub>.lang-body .book-row{padding-left:16px}
+}
+/* 동작 줄이기(Windows '애니메이션 효과' 끔 등)에서도 제자리에서 그어지는 선·찍히는 글자는 남긴다 — 화면이 움직이지 않으므로.
+   맨 위 전역 규칙(*{…0.001ms!important})을 이 칸들만 되돌린다. 화면 이동(카메라)은 스크립트에서 즉시 이동 */
+@media (prefers-reduced-motion:reduce){
+  #view-hub .bookshelf>.lang>.lang-head .uv-phi path{transition-duration:.3s!important}
+  #view-hub .bookshelf>.lang>.lang-head .uv-phi .uv-a{transition-duration:.45s,.3s!important}
+  #view-hub .bookshelf>.lang>.lang-head .uv-phi .uv-g{transition-duration:.25s,.3s!important}
+  #view-hub .bookshelf>.lang.open>.lang-head .uv-phi .uv-a{transition-duration:1s,.3s!important}
+  #view-hub .bookshelf>.lang.open>.lang-head .uv-phi .uv-g{transition-duration:var(--t),.3s!important}
+  #view-hub .bookshelf>.lang.open>.lang-head::after{transition-duration:.12s!important}
+  #view-hub .bookshelf .lang.sub>.lang-head::after{transition-duration:.2s!important}
+  #view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.sub-list::before,#view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.book-row::before{animation-duration:.32s!important}
+  #view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.book-row::after{animation-duration:.4s!important}
+  #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::before{animation-duration:.11s!important}
+  #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::after{animation-duration:.16s!important}
+  #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head .lang-text{animation-duration:.45s!important}
+  #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.book-row>.shelf>.shelf-head{animation-duration:.5s!important}
+}
 </style>
-<style id="sj-patch-codex-css">
-  /* 고서 판형: 책 표지는 세로로 긴 황금비 1:1.618 (폭 : 높이). 책 줄 격자 안의 표지에 적용 */
-  #view-hub .bookshelf .book-row .shelf-head { aspect-ratio: 1 / 1.618 !important; height: auto !important; min-height: 0 !important; max-width: none !important;
-    padding: 14px 12px; justify-content: flex-end; border-radius: 3px 8px 8px 3px;
-    box-shadow: inset 0 0 0 2px #2a1f15, inset 0 0 0 3px #b38a3e, inset 0 0 0 4px #2a1f15, 0 10px 22px -12px rgba(30,20,8,.6); }
-  #view-hub .bookshelf .book-row .shelf-head .work-title { color: #f4e7c4; text-shadow: 0 2px 0 #1a130c, 0 0 10px rgba(0,0,0,.6); }
-  #view-hub .bookshelf .book-row .shelf-head-text { background: linear-gradient(180deg, rgba(42,31,21,0), rgba(42,31,21,.8)); padding: 10px 8px 8px; border-top: 1px solid #b38a3e; border-bottom: 1px solid #b38a3e; }
-</style>
+<script id="sj-patch-unstolen-js">
+/* 언어 칸: 황금 분할 도형을 넣고 한국어 이름을 단다. 갈래: '한국어 이름 · 들어 있는 책'을 둘로 나눈다.
+   열린 칸에서 내려오는 연결선의 가로 위치(--uv-f)를 잰다. 열 때 화면(카메라)이 펼쳐진 곳을 따라간다.
+   데이터·저장값은 건드리지 않음 */
+(function () {
+  var shelf = document.querySelector('#view-hub .bookshelf'); if (!shelf) return;
+  var KO = { langHe: '성서 히브리어', langGrc: '고대 그리스어', langLa: '라틴어', langEs: '고대 스페인어', langPt: '고전 포르투갈어', langZh: '고전 한문' };
+  // 1618 × 1000 황금 직사각형: 첫 분할선(늘 보임) + 다섯 번 더 나누는 선(열 때 하나씩) + 사분원 여섯 개를 이은 황금 나선(앞 40.45%가 첫 사분원)
+  var PHI = '<svg class="uv-phi" viewBox="0 0 1618 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">'
+    + '<path class="uv-g0" d="M1000 0V1000"/>'
+    + '<path class="uv-g uv-g1" pathLength="1" d="M1000 618H1618"/><path class="uv-g uv-g2" pathLength="1" d="M1236 618V1000"/>'
+    + '<path class="uv-g uv-g3" pathLength="1" d="M1236 764H1000"/><path class="uv-g uv-g4" pathLength="1" d="M1146 764V618"/>'
+    + '<path class="uv-g uv-g5" pathLength="1" d="M1146 708H1236"/>'
+    + '<path class="uv-a" pathLength="1" d="M0 1000A1000 1000 0 0 1 1000 0A618 618 0 0 1 1618 618A382 382 0 0 1 1236 1000A236 236 0 0 1 1000 764A146 146 0 0 1 1146 618A90 90 0 0 1 1236 708"/></svg>';
+  // 들어 있는 책은 '대표 책 외 N권'으로 통일(언어 칸·갈래 모두, 운영자 요청). 대표는 첫 책, 그리스어·라틴어 칸은 정해 둔 책
+  var REP = { langGrc: 'shelfIliad', langLa: 'shelfMeta' };
+  function holds(el) {
+    var list = el.querySelectorAll('.shelf'); if (!list.length) return '준비 중';
+    var rep = REP[el.id] && document.getElementById(REP[el.id]);
+    var t = (rep && el.contains(rep) ? rep : list[0]).querySelector('.work-title'), name = t ? t.textContent.trim() : '';
+    return list.length > 1 ? name + ' 외 ' + (list.length - 1) + '권' : name;
+  }
+  function addKo(head, text) {
+    var wl = head.querySelector('.work-lang'); if (!wl || head.querySelector('.uv-ko')) return;
+    var s = document.createElement('span'); s.className = 'uv-ko'; s.textContent = text; wl.parentNode.insertBefore(s, wl);
+  }
+  var tops = [];
+  Array.prototype.forEach.call(shelf.children, function (L) {
+    var head = L.classList.contains('lang') && L.querySelector(':scope > .lang-head'); if (!head) return;
+    if (KO[L.id]) addKo(head, KO[L.id]);
+    var wl = head.querySelector('.work-lang'); if (wl) wl.textContent = holds(L);
+    if (!head.querySelector('.uv-phi')) head.insertAdjacentHTML('afterbegin', PHI);
+    tops.push(L);
+  });
+  Array.prototype.forEach.call(shelf.querySelectorAll('.lang.sub'), function (S) {
+    var head = S.querySelector(':scope > .lang-head'), wl = head && head.querySelector('.work-lang'); if (!wl) return;
+    var t = wl.textContent, i = t.indexOf(' · '); if (i < 0) return;
+    addKo(head, t.slice(0, i)); wl.textContent = holds(S);
+  });
+  // 접을 때 아래에서부터 거두는 순번(갈래 --uv-r 최대 4, 표지 --uv-jr 최대 6). 목록은 처음 만든 뒤 바뀌지 않는다
+  Array.prototype.forEach.call(shelf.querySelectorAll('.sub-list'), function (l) {
+    var n = l.children.length;
+    Array.prototype.forEach.call(l.children, function (c, i) { c.style.setProperty('--uv-r', Math.min(4, n - 1 - i)); });
+  });
+  Array.prototype.forEach.call(shelf.querySelectorAll('.book-row'), function (r) {
+    var s = r.querySelectorAll(':scope > .shelf'), n = s.length;
+    Array.prototype.forEach.call(s, function (c, j) { c.style.setProperty('--uv-jr', Math.min(6, n - 1 - j)); });
+  });
+  function place() {
+    tops.forEach(function (L) {
+      var head = L.querySelector(':scope > .lang-head'), body = L.querySelector(':scope > .lang-body'); if (!head || !body) return;
+      var b = body.getBoundingClientRect(); if (!b.width) return;
+      var f = (head.getBoundingClientRect().left - b.left) / b.width;
+      L.style.setProperty('--uv-f', Math.max(0, Math.min(1, f)).toFixed(4));
+    });
+  }
+  place();
+  if (window.ResizeObserver) new ResizeObserver(place).observe(shelf); else window.addEventListener('resize', place);
+
+  // 카메라: 펼친 내용이 화면 밖으로 나가면 그만큼만 부드럽게 따라 내려간다(눌린 칸은 화면 위에 남긴다). 사용자가 스크롤하면 바로 멈춘다.
+  // 운영자 요청(2026-12-13): 동작 줄이기(Windows '애니메이션 효과' 끔)에서도 순간 이동하지 않고 부드럽게. 출발·도착이 가장 느린 사인 곡선
+  var cam = 0;
+  function stopCam() { if (cam) { cancelAnimationFrame(cam); cam = 0; } }
+  ['wheel', 'touchstart', 'keydown'].forEach(function (ev) { window.addEventListener(ev, stopCam, { passive: true }); });
+  function ease(k) { return (1 - Math.cos(Math.PI * k)) / 2; }
+  function glide(dy) {
+    stopCam();
+    var from = window.scrollY, to = Math.max(0, from + dy); dy = to - from; if (Math.abs(dy) < 4) return;
+    var t0 = performance.now(), dur = Math.min(1100, 600 + Math.abs(dy) * .45);
+    cam = requestAnimationFrame(function step() {
+      var k = Math.min(1, (performance.now() - t0) / dur);
+      window.scrollTo({ top: from + dy * ease(k), behavior: 'instant' });
+      cam = k < 1 ? requestAnimationFrame(step) : 0;
+    });
+  }
+  function follow(head, body, isBook) {
+    var inner = body && body.firstElementChild; if (!inner) return;
+    var hdr = document.querySelector('.site-header'), top = (hdr ? hdr.getBoundingClientRect().bottom : 0) + 16;
+    var r = head.getBoundingClientRect(), b = body.getBoundingClientRect();
+    var need = Math.max(r.bottom, b.top) + inner.scrollHeight + 28 - window.innerHeight;   // 다 펼쳐졌을 때의 아랫단
+    // 화면 위에 남길 것: 언어·갈래는 누른 칸, 책은 장 고르기 판(표지 줄 맨 끝에 열리므로 멀 수 있다)
+    var room = (isBook ? b.top : r.top) - top;
+    var dy = need > 0 ? Math.min(need, room) : (room < 0 ? room : 0);
+    if (dy) glide(dy);
+  }
+  // 칸·책이 실제로 열리는 순간(sj-patch-ux-js 가 'uv-open' 을 보낸다. 다른 칸을 접는 중이었으면 다 접힌 뒤)
+  shelf.addEventListener('uv-open', function (e) {
+    var head = e.target, isBook = head.classList.contains('shelf-head'), host = head.parentElement;
+    follow(head, host.querySelector(isBook ? ':scope > .shelf-body' : ':scope > .lang-body'), isBook);
+  });
+
+  var mast = document.querySelector('#view-hub .hub-header h1');
+  if (mast && 'IntersectionObserver' in window) new IntersectionObserver(function (es) {
+    document.documentElement.classList.toggle('uv-mast', es[es.length - 1].isIntersecting);
+  }, { rootMargin: '-64px 0px 0px 0px' }).observe(mast);
+})();
+</script>
 </body>
 </html>
