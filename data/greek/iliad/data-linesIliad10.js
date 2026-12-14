@@ -25760,7 +25760,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad10'] = [
         "etymology": "PIE 재구형 *ḱlew-('듣다')에서 유래하며, 영급 어간에 후두음적 영향이 없는 고유한 형태다. 산스크리트어 śru-('듣다'), 라틴어 clueō('이름 불리다'), 영어 hear와 동계 관계를 형성한다. 현대 영어의 'acoustics(음향학)' 계열 어휘들과 깊은 어원적 연관성을 지닌다."
       },
       {
-        "g": "Pallὰς",
+        "g": "Παλλὰς",
         "pos": "명사(고유)",
         "lemma": "Παλλάς, Παλλάδος, ἡ",
         "parse": "sg.nom.f.",
@@ -39480,7 +39480,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad10'] = [
         "etymology": ""
       },
       {
-        "g": "inheritdoc",
+        "g": "χερσὶ",
         "pos": "명사",
         "lemma": "χείρ, χειρός, ἡ",
         "parse": "pl.dat.f.",
@@ -44770,7 +44770,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad10'] = [
         "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
       },
       {
-        "g": "ξυνέηke",
+        "g": "ξυνέηκε",
         "pos": "동사",
         "lemma": "συνίημι",
         "principalParts": "συνίημι – συνήσω – συνῆκα – συνῆκα – — – συνείθην",
@@ -45476,7 +45476,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad10'] = [
     "trans": "그리고 사람들은 고통스러운 살육 속에서 숨을 헐떡이고 있었다,",
     "words": [
       {
-        "g": "ἄνδras",
+        "g": "ἄνδράς",
         "pos": "명사",
         "lemma": "ἀνήρ, ἀνδρός, ὁ",
         "parse": "pl.acc.m.",

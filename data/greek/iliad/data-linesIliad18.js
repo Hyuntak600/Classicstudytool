@@ -17972,7 +17972,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad18'] = [
     "etymology": "①PIE *snā- '흐르다' ②산스크리트어 snāti, 라틴어 nare ③물에 둘러싸인 땅이라는 의미로 변화 ④Frisk(GEW)에 따르면 그리스어 고유의 지리적 명칭이다."
    },
    {
-    "g": "tὴν",
+    "g": "τὴν",
     "pos": "대명사",
     "lemma": "ὁ",
     "parse": "sg.acc.f.",

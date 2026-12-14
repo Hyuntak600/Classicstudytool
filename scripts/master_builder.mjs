@@ -603,6 +603,11 @@ function evalRawChapterFile(filePath) {
 }
 
 function getWorkDataDir(work) {
+  // 한문(langGroup 'chinese')은 data/hanmun 아래. 폴더를 옮기기 전 data/chinese 만 있으면 그쪽을 쓴다
+  if (work.langGroup === 'chinese') {
+    const han = path.join(DATA_DIR, 'hanmun', work.key), old = path.join(DATA_DIR, 'chinese', work.key);
+    return fs.existsSync(han) || !fs.existsSync(old) ? han : old;
+  }
   const langDir = work.langGroup && work.langGroup.startsWith('romance')
     ? 'romance'
     : (work.langGroup || 'misc');

@@ -658,7 +658,7 @@ test('2단계 폴더 구조(data/<lang>/<work>/ 및 data/lexicons/): 5개 언어
   assert.ok(loadChapterState(meta, cid, 1).rows.length > 0);
 
   const sanguo = meta.byKey.get('sanguo');
-  assert.ok(getWorkDataDir(sanguo).endsWith(path.join('data', 'chinese', 'sanguo')));
+  assert.ok(/[\\/]data[\\/](hanmun|chinese)[\\/]sanguo$/.test(getWorkDataDir(sanguo)));
   assert.ok(loadChapterState(meta, sanguo, 1).rows.length > 0);
 
   const lex = getExternalGreekLexicon();
