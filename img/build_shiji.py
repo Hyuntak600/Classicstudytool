@@ -127,10 +127,19 @@ def fetch_volume_html(vol: int, user_agent: str) -> str:
     return data["parse"]["text"]["*"]
 
 
+# 본문 앞에 딸려 오는 링크 글자(註釋版, 인물 이름 링크 張良·項羽 등): 구두점이 하나도 없는 짧은 단락은 본문이 시작되기 전까지 버린다
+SHIJI_NAV_RE = re.compile(r"^[^，。、；！？「」『』]{1,12}$")  # 蘇秦弟:代厲 처럼 반각 쌍점이 낀 링크도 포함
+
+
 def split_sentences(paragraphs: list[str]) -> list[str]:
     sentences = []
+    started = False
     for p in paragraphs:
         clean = re.sub(r"\s+", "", p)
+        if not started and SHIJI_NAV_RE.match(clean):
+            continue
+        if clean:
+            started = True
         if not clean:
             continue
         parts = SENTENCE_END_RE.split(clean)

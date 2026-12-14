@@ -4,16 +4,17 @@
 서재(Seojae) raw 챕터 데이터(data-lines*.js) 통합 생성 스크립트.
 
 지원 작품 (shell.html 옆에 두고 더블클릭 또는 CLI 실행):
-  - sunzi      : 《손자병법(孫子兵法)》 13편 -> data/hanmun/sunzi/data-linesSunzi1~13.js
-  - lunyu      : 《논어(論語)》 20편 -> data/hanmun/lunyu/data-linesLunyu1~20.js
-  - mengzi     : 《맹자(孟子)》 14편 -> data/hanmun/mengzi/data-linesMengzi1~14.js
-  - daodejing  : 《도덕경(道德經, 王弼本)》 81장 -> data/hanmun/daodejing/data-linesDaodejing1~81.js
-  - houhanshu  : 《후한서(後漢書)》 1~90권 -> data/hanmun/houhanshu/data-linesHouhanshu1~90.js
-  - xihanyanyi : 《서한연의(초한지)》 1~101회 -> data/hanmun/xihanyanyi/data-linesXihanyanyi1~101.js
-  - samguksagi : 《삼국사기(三國史記)》 1~50권 -> data/hanmun/samguksagi/data-linesSamguksagi1~50.js
-  - samgukyusa : 《삼국유사(三國遺事)》 1~5권 -> data/hanmun/samgukyusa/data-linesSamgukyusa1~5.js
-  - jingbirok  : 《징비록(懲毖錄)》 1~16권 -> data/hanmun/jingbirok/data-linesJingbirok1~16.js
-  - core4      : 손자병법 + 논어 + 맹자 + 도덕경 일괄 생성
+  - sunzi         : 《손자병법(孫子兵法)》 13편 -> data/hanmun/sunzi/data-linesSunzi1~13.js
+  - lunyu         : 《논어(論語)》 20편 -> data/hanmun/lunyu/data-linesLunyu1~20.js
+  - mengzi        : 《맹자(孟子)》 14편 -> data/hanmun/mengzi/data-linesMengzi1~14.js
+  - daodejing     : 《도덕경(道德經, 王弼本)》 81장 -> data/hanmun/daodejing/data-linesDaodejing1~81.js
+  - houhanshu     : 《후한서(後漢書)》 1~90권 -> data/hanmun/houhanshu/data-linesHouhanshu1~90.js
+  - xihanyanyi    : 《서한연의(초한지)》 1~101회 -> data/hanmun/xihanyanyi/data-linesXihanyanyi1~101.js
+  - samguksagi    : 《삼국사기(三國史記)》 1~50권 -> data/hanmun/samguksagi/data-linesSamguksagi1~50.js
+  - samgukyusa    : 《삼국유사(三國遺事)》 1~5권 -> data/hanmun/samgukyusa/data-linesSamgukyusa1~5.js
+  - jingbirok     : 《징비록(懲毖錄)》 1~16권 -> data/hanmun/jingbirok/data-linesJingbirok1~16.js
+  - hunminjeongeum: 《훈민정음(訓民正音)》 해례본 8편 -> data/hanmun/hunminjeongeum/data-linesHunminjeongeum1~8.js
+  - core4         : 손자병법 + 논어 + 맹자 + 도덕경 일괄 생성
 """
 
 import argparse
@@ -22,6 +23,7 @@ import re
 import sys
 import time
 import traceback
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -29,7 +31,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 API_URL = "https://zh.wikisource.org/w/api.php"
-DEFAULT_USER_AGENT = "SeojaeDataBuilder/1.4 (https://zh.wikisource.org; contact@example.com)"
+DEFAULT_USER_AGENT = "SeojaeDataBuilder/1.5 (https://zh.wikisource.org; contact@example.com)"
 BASE_DIR = Path(__file__).resolve().parent
 HANMUN_DIR = BASE_DIR / "data" / "hanmun"
 CHINESE_DIR = HANMUN_DIR if HANMUN_DIR.exists() or not (BASE_DIR / "data" / "chinese").exists() else (BASE_DIR / "data" / "chinese")
@@ -96,6 +98,17 @@ MENGZI_CHAPTERS = [
     (14, ["孟子/盡心下"]),
 ]
 
+HUNMIN_SECTIONS = [
+    (1, "例義", ("訓民正音",)),
+    (2, "制字解", ("制字解",)),
+    (3, "初聲解", ("初聲解",)),
+    (4, "中聲解", ("中聲解",)),
+    (5, "終聲解", ("終聲解",)),
+    (6, "合字解", ("合字解",)),
+    (7, "用字例", ("用字例",)),
+    (8, "鄭麟趾序", ("序",)),
+]
+
 HOUHANSU_SPLIT_VOLS = {1, 10, 28, 30, 40, 60, 74, 79, 80, 82}
 
 CHINESE_NUMS = {
@@ -105,6 +118,58 @@ CHINESE_NUMS = {
 INT_TO_CHINESE = {v: k for k, v in CHINESE_NUMS.items()}
 
 VOID_TAGS = {"br", "hr", "img", "input", "meta", "link", "wbr"}
+
+
+def is_hangul_choseong(ch: str) -> bool:
+    cp = ord(ch)
+    return (0x1100 <= cp <= 0x115F) or (0xA960 <= cp <= 0xA97F)
+
+
+def is_hangul_jungseong(ch: str) -> bool:
+    cp = ord(ch)
+    return (0x1160 <= cp <= 0x11A7) or (0xD7B0 <= cp <= 0xD7C6)
+
+
+def is_hangul_jongseong(ch: str) -> bool:
+    cp = ord(ch)
+    return (0x11A8 <= cp <= 0x11FF) or (0xD7CB <= cp <= 0xD7FB)
+
+
+def is_hangul_syllable_unit(unit: str) -> bool:
+    if not unit:
+        return False
+    cp = ord(unit[0])
+    if 0xAC00 <= cp <= 0xD7A3:
+        return True
+    return len(unit) >= 2 and is_hangul_choseong(unit[0]) and is_hangul_jungseong(unit[1])
+
+
+def iter_graphemes(text: str) -> list[str]:
+    """옛한글 첫가끝(NFD) 자모 조합과 방점(〮, 〯)을 한 글자 단위로 묶어 반환한다."""
+    units: list[str] = []
+    i = 0
+    n = len(text)
+    while i < n:
+        ch = text[i]
+        if is_hangul_choseong(ch) and i + 1 < n and is_hangul_jungseong(text[i + 1]):
+            buf = [ch, text[i + 1]]
+            i += 2
+            while i < n and is_hangul_jongseong(text[i]):
+                buf.append(text[i])
+                i += 1
+            while i < n and (ord(text[i]) in (0x302E, 0x302F) or unicodedata.combining(text[i]) > 0):
+                buf.append(text[i])
+                i += 1
+            units.append("".join(buf))
+            continue
+
+        buf = [ch]
+        i += 1
+        while i < n and (ord(text[i]) in (0x302E, 0x302F) or unicodedata.combining(text[i]) > 0):
+            buf.append(text[i])
+            i += 1
+        units.append("".join(buf))
+    return units
 
 
 def int_to_chinese(n: int) -> str:
@@ -302,25 +367,32 @@ def split_sentences(paragraphs: list[str], strip_lunyu_prefix: bool = False) -> 
             else:
                 i += 1
             chunk = chunk.strip()
-            if chunk and any(ch not in PUNCT_CHARS for ch in chunk):
+            if chunk and chunk not in NAV_ARTIFACTS and any(ch not in PUNCT_CHARS for ch in chunk):
                 sentences.append(chunk)
     return sentences
 
 
-def tokenize_sentence(sentence: str) -> list[dict]:
-    tokens = []
+def tokenize_sentence(sentence: str, group_hangul_words: bool = False) -> list[dict]:
+    tokens: list[dict] = []
     pending_prefix = ""
-    for ch in sentence:
-        if ch in PUNCT_CHARS:
-            if ch in OPENING_QUOTES and not tokens:
-                pending_prefix += ch
+    prev_was_hangul_syllable = False
+    for unit in iter_graphemes(sentence):
+        if unit in PUNCT_CHARS:
+            prev_was_hangul_syllable = False
+            if unit in OPENING_QUOTES and not tokens:
+                pending_prefix += unit
             elif tokens:
-                tokens[-1]["g"] += ch
+                tokens[-1]["g"] += unit
             else:
-                pending_prefix += ch
+                pending_prefix += unit
         else:
-            tokens.append({"g": pending_prefix + ch})
-            pending_prefix = ""
+            is_syll = is_hangul_syllable_unit(unit)
+            if group_hangul_words and is_syll and prev_was_hangul_syllable and not pending_prefix and tokens:
+                tokens[-1]["g"] += unit
+            else:
+                tokens.append({"g": pending_prefix + unit})
+                pending_prefix = ""
+            prev_was_hangul_syllable = is_syll
     if pending_prefix:
         if tokens:
             tokens[-1]["g"] += pending_prefix
@@ -329,7 +401,13 @@ def tokenize_sentence(sentence: str) -> list[dict]:
     return tokens
 
 
-def write_chapter_js(out_dir: Path, key: str, ref_prefix: str, sentences: list[str]) -> Path:
+def write_chapter_js(
+    out_dir: Path,
+    key: str,
+    ref_prefix: str,
+    sentences: list[str],
+    group_hangul_words: bool = False,
+) -> Path:
     if not sentences:
         raise RuntimeError(f"{key}: 추출된 본문 문장이 없습니다.")
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -342,7 +420,7 @@ def write_chapter_js(out_dir: Path, key: str, ref_prefix: str, sentences: list[s
         row = {
             "ref": f"{ref_prefix}.{idx}",
             "trans": "",
-            "words": tokenize_sentence(sent),
+            "words": tokenize_sentence(sent, group_hangul_words=group_hangul_words),
             "plain": True,
         }
         comma = "," if idx < len(sentences) else ""
@@ -532,6 +610,38 @@ def build_jingbirok(vols: list[int], out_base: Path, user_agent: str, delay: flo
             time.sleep(delay)
 
 
+def build_hunminjeongeum(out_base: Path, user_agent: str):
+    html_text = fetch_page_html(["訓民正音"], user_agent)
+    parser = WikisourceSectionParser(include_li=False, stop_headings=("校勘記", "注釋"))
+    parser.feed(html_text)
+    parser.close()
+
+    out_dir = out_base / "hunminjeongeum"
+    for num, label, keys in HUNMIN_SECTIONS:
+        try:
+            paras: list[str] = []
+            for h, section_paras in parser.sections:
+                if not section_paras:
+                    continue
+                if num == 8:
+                    if h.strip() == "序":
+                        paras.extend(section_paras)
+                elif any(k in h for k in keys):
+                    paras.extend(section_paras)
+
+            sents = split_sentences(paras)
+            path = write_chapter_js(
+                out_dir,
+                f"data-linesHunminjeongeum{num}",
+                f"훈민정음 {num}편",
+                sents,
+                group_hangul_words=True,
+            )
+            print(f"[완료] 훈민정음 {num}편 ({label}) -> {path.name} ({len(sents)}문장)")
+        except Exception as exc:
+            print(f"[실패] 훈민정음 {num}편 ({label}): {exc}")
+
+
 def parse_volumes(raw: str, max_vol: int) -> list[int]:
     text = raw.strip().lower()
     if not text:
@@ -558,7 +668,8 @@ def main():
         nargs="?",
         choices=[
             "sunzi", "lunyu", "mengzi", "daodejing", "houhanshu",
-            "xihanyanyi", "samguksagi", "samgukyusa", "jingbirok", "core4",
+            "xihanyanyi", "samguksagi", "samgukyusa", "jingbirok",
+            "hunminjeongeum", "core4",
         ],
         help="수집할 작품 (core4 = 손자병법+논어+맹자+도덕경)",
     )
@@ -585,7 +696,8 @@ def main():
             print("  [7] 서한연의 / 초한지 (1~101회 선택)")
             print("  [8] 삼국사기 (한국 한문, 1~50권 선택)")
             print("  [9] 삼국유사 (한국 한문, 1~5권 선택)")
-            print("  [10] 징비록 (한국 한문, 1~16권 선택)\n")
+            print("  [10] 징비록 (한국 한문, 1~16권 선택)")
+            print("  [11] 훈민정음 해례본 (한국 한문, 8편 전체)\n")
             choice = input("번호 선택 [Enter=6]: ").strip() or "6"
             mapping = {
                 "1": "sunzi",
@@ -598,6 +710,7 @@ def main():
                 "8": "samguksagi",
                 "9": "samgukyusa",
                 "10": "jingbirok",
+                "11": "hunminjeongeum",
             }
             target = mapping.get(choice)
             if not target:
@@ -613,7 +726,7 @@ def main():
                 raw = input("삼국사기 권 번호 (예: 1-28 41-50 / 추천 본기+열전: rec / 전체: all) [Enter=rec]: ").strip().lower() or "rec"
                 vols = (list(range(1, 29)) + list(range(41, 51))) if raw == "rec" else parse_volumes(raw, 50)
             elif target == "samgukyusa":
-                raw = input("삼국유사 권 번호 (예: 1-5 / 전체: all) [Enter=all]: ").strip() or "all"
+                raw = input("삼국유사 권 번호 (1-5 / 전체: all) [Enter=all]: ").strip() or "all"
                 vols = parse_volumes(raw, 5)
             elif target == "jingbirok":
                 raw = input("징비록 권 번호 (본편 1-2 / 전체: all) [Enter=all]: ").strip() or "all"
@@ -647,6 +760,8 @@ def main():
         elif target == "jingbirok":
             j_vols = sorted(set(v for v in (vols or list(range(1, 17))) if 1 <= v <= 16))
             build_jingbirok(j_vols, args.out_dir, args.user_agent, args.delay)
+        elif target == "hunminjeongeum":
+            build_hunminjeongeum(args.out_dir, args.user_agent)
     except Exception:
         print("\n[오류 발생]")
         traceback.print_exc()
