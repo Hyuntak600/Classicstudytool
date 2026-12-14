@@ -1,0 +1,7 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro77'] = [
+{"ref":"동 카스무후 77장.1","trans":"","words":[{"g":"Prazer"},{"g":"das"},{"g":"dôres"},{"g":"velhas."}],"plain":true},
+{"ref":"동 카스무후 77장.2","trans":"","words":[{"g":"Contando"},{"g":"aquella"},{"g":"crise"},{"g":"do"},{"g":"meu"},{"g":"amor"},{"g":"adolescente,"},{"g":"sinto"},{"g":"uma"},{"g":"cousa"},{"g":"que"},{"g":"não"},{"g":"sei"},{"g":"se"},{"g":"explico"},{"g":"bem,"},{"g":"e"},{"g":"é"},{"g":"que"},{"g":"as"},{"g":"dôres"},{"g":"daquella"},{"g":"quadra,"},{"g":"a"},{"g":"tal"},{"g":"ponto"},{"g":"se"},{"g":"espiritualisaram"},{"g":"com"},{"g":"o"},{"g":"tempo,"},{"g":"que"},{"g":"chegam"},{"g":"a"},{"g":"diluir-se"},{"g":"no"},{"g":"prazer."}],"plain":true},
+{"ref":"동 카스무후 77장.3","trans":"","words":[{"g":"Não"},{"g":"é"},{"g":"claro"},{"g":"isto,"},{"g":"mas"},{"g":"nem"},{"g":"tudo"},{"g":"é"},{"g":"claro"},{"g":"na"},{"g":"vida"},{"g":"ou"},{"g":"nos"},{"g":"livros."}],"plain":true},
+{"ref":"동 카스무후 77장.4","trans":"","words":[{"g":"A"},{"g":"verdade"},{"g":"é"},{"g":"que"},{"g":"sinto"},{"g":"um"},{"g":"gosto"},{"g":"particular"},{"g":"em"},{"g":"referir"},{"g":"tal"},{"g":"aborrecimento,"},{"g":"quando"},{"g":"é"},{"g":"certo"},{"g":"que"},{"g":"elle"},{"g":"me"},{"g":"lembra"},{"g":"outros"},{"g":"que"},{"g":"não"},{"g":"quizera"},{"g":"lembrar"},{"g":"por"},{"g":"nada."}],"plain":true}
+];

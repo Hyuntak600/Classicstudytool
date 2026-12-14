@@ -1,0 +1,14 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro45'] = [
+{"ref":"동 카스무후 45장.1","trans":"","words":[{"g":"Abane"},{"g":"a"},{"g":"cabeça,"},{"g":"leitor."}],"plain":true},
+{"ref":"동 카스무후 45장.2","trans":"","words":[{"g":"Abane"},{"g":"a"},{"g":"cabeça,"},{"g":"leitor;"},{"g":"faça"},{"g":"todos"},{"g":"os"},{"g":"gestos"},{"g":"de"},{"g":"incredulidade."}],"plain":true},
+{"ref":"동 카스무후 45장.3","trans":"","words":[{"g":"Chegue"},{"g":"a"},{"g":"deitar"},{"g":"fóra"},{"g":"este"},{"g":"livro,"},{"g":"se"},{"g":"o"},{"g":"tédio"},{"g":"já"},{"g":"o"},{"g":"não"},{"g":"obrigou"},{"g":"a"},{"g":"isso"},{"g":"antes;"},{"g":"tudo"},{"g":"é"},{"g":"possivel."}],"plain":true},
+{"ref":"동 카스무후 45장.4","trans":"","words":[{"g":"Mas,"},{"g":"se"},{"g":"o"},{"g":"não"},{"g":"fez"},{"g":"antes"},{"g":"e"},{"g":"só"},{"g":"agora,"},{"g":"fio"},{"g":"que"},{"g":"torne"},{"g":"a"},{"g":"pegar"},{"g":"do"},{"g":"livro"},{"g":"e"},{"g":"que"},{"g":"o"},{"g":"abra"},{"g":"na"},{"g":"mesma"},{"g":"pagina,"},{"g":"sem"},{"g":"crer"},{"g":"por"},{"g":"isso"},{"g":"na"},{"g":"veracidade"},{"g":"do"},{"g":"autor."}],"plain":true},
+{"ref":"동 카스무후 45장.5","trans":"","words":[{"g":"Todavia,"},{"g":"não"},{"g":"ha"},{"g":"nada"},{"g":"mais"},{"g":"exacto."}],"plain":true},
+{"ref":"동 카스무후 45장.6","trans":"","words":[{"g":"Foi"},{"g":"assim"},{"g":"mesmo"},{"g":"que"},{"g":"Capitú"},{"g":"falou,"},{"g":"com"},{"g":"taes"},{"g":"palavras"},{"g":"e"},{"g":"maneiras."}],"plain":true},
+{"ref":"동 카스무후 45장.7","trans":"","words":[{"g":"Falou"},{"g":"do"},{"g":"primeiro"},{"g":"filho,"},{"g":"como"},{"g":"se"},{"g":"fosse"},{"g":"a"},{"g":"primeira"},{"g":"boneca."}],"plain":true},
+{"ref":"동 카스무후 45장.8","trans":"","words":[{"g":"Quanto"},{"g":"ao"},{"g":"meu"},{"g":"espanto,"},{"g":"se"},{"g":"tambem"},{"g":"foi"},{"g":"grande,"},{"g":"veiu"},{"g":"de"},{"g":"mistura"},{"g":"com"},{"g":"uma"},{"g":"sensação"},{"g":"exquisita."}],"plain":true},
+{"ref":"동 카스무후 45장.9","trans":"","words":[{"g":"Percorreu-me"},{"g":"um"},{"g":"fluido."}],"plain":true},
+{"ref":"동 카스무후 45장.10","trans":"","words":[{"g":"Aquella"},{"g":"ameaça"},{"g":"de"},{"g":"um"},{"g":"primeiro"},{"g":"filho,"},{"g":"o"},{"g":"primeiro"},{"g":"filho"},{"g":"de"},{"g":"Capitú,"},{"g":"o"},{"g":"casamento"},{"g":"della"},{"g":"com"},{"g":"outro,"},{"g":"portanto,"},{"g":"a"},{"g":"separação"},{"g":"absoluta,"},{"g":"a"},{"g":"perda,"},{"g":"a"},{"g":"anniquilação,"},{"g":"tudo"},{"g":"isso"},{"g":"produzia"},{"g":"um"},{"g":"tal"},{"g":"effeito,"},{"g":"que"},{"g":"não"},{"g":"achei"},{"g":"palavra"},{"g":"nem"},{"g":"gesto;"},{"g":"fiquei"},{"g":"estupido."}],"plain":true},
+{"ref":"동 카스무후 45장.11","trans":"","words":[{"g":"Capitú"},{"g":"sorria;"},{"g":"eu"},{"g":"via"},{"g":"o"},{"g":"primeiro"},{"g":"filho"},{"g":"brincando"},{"g":"no"},{"g":"chão..."}],"plain":true}
+];

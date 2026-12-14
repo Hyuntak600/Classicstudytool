@@ -654,7 +654,7 @@ test('2단계 폴더 구조(data/<lang>/<work>/ 및 data/lexicons/): 5개 언어
   assert.ok(loadChapterState(meta, genesis, 1).rows.length > 0);
 
   const cid = meta.byKey.get('cid');
-  assert.ok(getWorkDataDir(cid).endsWith(path.join('data', 'romance', 'cid')));
+  assert.ok(getWorkDataDir(cid).endsWith(path.join('data', 'spanish', 'cid')));
   assert.ok(loadChapterState(meta, cid, 1).rows.length > 0);
 
   const sanguo = meta.byKey.get('sanguo');

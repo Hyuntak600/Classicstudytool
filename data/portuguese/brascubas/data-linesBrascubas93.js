@@ -1,0 +1,26 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesBrascubas93'] = [
+{"ref":"브라스 쿠바스 93장.1","trans":"","words":[{"g":"O"},{"g":"jantar"}],"plain":true},
+{"ref":"브라스 쿠바스 93장.2","trans":"","words":[{"g":"Que"},{"g":"supplicio"},{"g":"que"},{"g":"foi"},{"g":"o"},{"g":"jantar!"}],"plain":true},
+{"ref":"브라스 쿠바스 93장.3","trans":"","words":[{"g":"Felizmente,"},{"g":"Sabina"},{"g":"fez-me"},{"g":"sentar"},{"g":"ao"},{"g":"pé"},{"g":"da"},{"g":"filha"},{"g":"do"},{"g":"Damasceno,"},{"g":"uma"},{"g":"D."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.4","trans":"","words":[{"g":"Eulalia,"},{"g":"ou"},{"g":"mais"},{"g":"familiarmente"},{"g":"Nhã-lóló,"},{"g":"moça"},{"g":"bem"},{"g":"graciosa,"},{"g":"um"},{"g":"tanto"},{"g":"acanhada"},{"g":"a"},{"g":"principio,"},{"g":"mas"},{"g":"só"},{"g":"a"},{"g":"principio."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.5","trans":"","words":[{"g":"Faltava-lhe"},{"g":"elegancia,"},{"g":"mas"},{"g":"compensava-a"},{"g":"com"},{"g":"os"},{"g":"olhos,"},{"g":"que"},{"g":"eram"},{"g":"soberbos"},{"g":"e"},{"g":"só"},{"g":"tinham"},{"g":"o"},{"g":"defeito"},{"g":"de"},{"g":"se"},{"g":"não"},{"g":"arrancarem"},{"g":"de"},{"g":"mim,"},{"g":"excepto"},{"g":"quando"},{"g":"desciam"},{"g":"ao"},{"g":"prato;"},{"g":"mas"},{"g":"Nhã-lóló"},{"g":"comia"},{"g":"tão"},{"g":"pouco,"},{"g":"que"},{"g":"quasi"},{"g":"não"},{"g":"olhava"},{"g":"para"},{"g":"o"},{"g":"prato."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.6","trans":"","words":[{"g":"De"},{"g":"noite"},{"g":"cantou;"},{"g":"a"},{"g":"voz"},{"g":"era"},{"g":"como"},{"g":"dizia"},{"g":"o"},{"g":"pae,"},{"g":"«muito"},{"g":"mimosa»."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.7","trans":"","words":[{"g":"Não"},{"g":"obstante,"},{"g":"esquivei-me."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.8","trans":"","words":[{"g":"Sabina"},{"g":"veiu"},{"g":"até"},{"g":"á"},{"g":"porta,"},{"g":"e"},{"g":"perguntou-me"},{"g":"que"},{"g":"tal"},{"g":"achára"},{"g":"a"},{"g":"filha"},{"g":"do"},{"g":"Damasceno."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.9","trans":"","words":[{"g":"--Assim,"},{"g":"assim."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.10","trans":"","words":[{"g":"--Muito"},{"g":"sympathica,"},{"g":"não"},{"g":"é?"}],"plain":true},
+{"ref":"브라스 쿠바스 93장.11","trans":"","words":[{"g":"acudiu"},{"g":"ella;"},{"g":"falta-lhe"},{"g":"um"},{"g":"pouco"},{"g":"mais"},{"g":"de"},{"g":"corte."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.12","trans":"","words":[{"g":"Mas"},{"g":"que"},{"g":"coração!"}],"plain":true},
+{"ref":"브라스 쿠바스 93장.13","trans":"","words":[{"g":"é"},{"g":"uma"},{"g":"perola."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.14","trans":"","words":[{"g":"Bem"},{"g":"boa"},{"g":"noiva"},{"g":"para"},{"g":"você."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.15","trans":"","words":[{"g":"--Não"},{"g":"gosto"},{"g":"de"},{"g":"perolas."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.16","trans":"","words":[{"g":"--Casmurro!"}],"plain":true},
+{"ref":"브라스 쿠바스 93장.17","trans":"","words":[{"g":"Para"},{"g":"quando"},{"g":"é"},{"g":"que"},{"g":"você"},{"g":"se"},{"g":"guarda?"}],"plain":true},
+{"ref":"브라스 쿠바스 93장.18","trans":"","words":[{"g":"para"},{"g":"quando"},{"g":"estiver"},{"g":"a"},{"g":"cair"},{"g":"de"},{"g":"maduro,"},{"g":"já"},{"g":"sei."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.19","trans":"","words":[{"g":"Pois,"},{"g":"meu"},{"g":"rico,"},{"g":"quer"},{"g":"você"},{"g":"queira"},{"g":"quer"},{"g":"não,"},{"g":"ha"},{"g":"de"},{"g":"casar"},{"g":"com"},{"g":"Nhã-lóló."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.20","trans":"","words":[{"g":"E"},{"g":"dizia"},{"g":"isto"},{"g":"a"},{"g":"bater-me"},{"g":"na"},{"g":"face"},{"g":"com"},{"g":"os"},{"g":"dedos,"},{"g":"meiga"},{"g":"como"},{"g":"uma"},{"g":"pomba,"},{"g":"e"},{"g":"ao"},{"g":"mesmo"},{"g":"tempo"},{"g":"intimativa"},{"g":"e"},{"g":"resoluta."}],"plain":true},
+{"ref":"브라스 쿠바스 93장.21","trans":"","words":[{"g":"Santo"},{"g":"Deus!"}],"plain":true},
+{"ref":"브라스 쿠바스 93장.22","trans":"","words":[{"g":"seria"},{"g":"esse"},{"g":"o"},{"g":"motivo"},{"g":"da"},{"g":"reconciliação?"}],"plain":true},
+{"ref":"브라스 쿠바스 93장.23","trans":"","words":[{"g":"Fiquei"},{"g":"um"},{"g":"pouco"},{"g":"desconsolado"},{"g":"com"},{"g":"a"},{"g":"idéa,"},{"g":"mas"},{"g":"uma"},{"g":"voz"},{"g":"mysteriosa"},{"g":"chamava-me"},{"g":"á"},{"g":"casa"},{"g":"do"},{"g":"Lobo"},{"g":"Neves,"},{"g":"disse"},{"g":"adeus"},{"g":"a"},{"g":"Sabina"},{"g":"e"},{"g":"ás"},{"g":"suas"},{"g":"ameaças."}],"plain":true}
+];

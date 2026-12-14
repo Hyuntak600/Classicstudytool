@@ -124,7 +124,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 
 ## 9. 데이터 자동화 파이프라인 & Claude Code 슬래시 명령 (2026-12 구축)
 
-- **2단계 데이터 폴더 구조 (`data/<lang>/<work>/`)**: `data/greek/<work>/`, `data/latin/<work>/`, `data/hebrew/<work>/`, `data/romance/<work>/`, `data/chinese/<work>/`, 그리고 공통 사전 `data/lexicons/lexicon-<lang>.json`으로 정리되어 있다. (`shell.html`의 `resolveDataUrl(fileId)` 및 `scripts/master_builder.mjs`의 `getWorkDataDir(work)`가 자동 매핑하며, `window.__RAW_CHAPTER_DATA[fileId]` 및 `localStorage` 키는 기존과 100% 동일.)
+- **2단계 데이터 폴더 구조 (`data/<lang>/<work>/`)**: `data/greek/<work>/`, `data/latin/<work>/`, `data/hebrew/<work>/`, `data/spanish/<work>/`, `data/portuguese/<work>/`, `data/hanmun/<work>/`, 그리고 공통 사전 `data/lexicons/lexicon-<lang>.json`으로 정리되어 있다. (`shell.html`의 `resolveDataUrl(fileId)` 및 `scripts/master_builder.mjs`의 `getWorkDataDir(work)`가 자동 매핑하며, `window.__RAW_CHAPTER_DATA[fileId]` 및 `localStorage` 키는 기존과 100% 동일.)
 - **일리아드 전권 100.0% (15,642/15,642행) 완결**, 오뒷세이아·헤로도토스 진행 중. 상세 다국어 구축 표준 매뉴얼은 `WORKFLOW.md`, 사업 계획서는 `BUSINESS.md` 참고.
 - **무료 마스터 렉시콘**: `data/lexicons/lexicon-greek.json` (7,195 표제어 · 2,008 동사 6슬롯 · 27,777 비모호 어형 매핑). 2~3권 완료마다 `node scripts/build_greek_lexicon.mjs`로 무료 확장.
 - **방식 1 — 추가 API 과금 A$0 직접 채우기 (Claude Code / Antigravity 자체 할당량 활용)**:

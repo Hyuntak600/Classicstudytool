@@ -1,0 +1,10 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro28'] = [
+{"ref":"동 카스무후 28장.1","trans":"","words":[{"g":"Na"},{"g":"rua."}],"plain":true},
+{"ref":"동 카스무후 28장.2","trans":"","words":[{"g":"José"},{"g":"Dias"},{"g":"ia"},{"g":"tão"},{"g":"contente"},{"g":"que"},{"g":"trocou"},{"g":"o"},{"g":"homem"},{"g":"dos"},{"g":"momentos"},{"g":"graves,"},{"g":"como"},{"g":"era"},{"g":"á"},{"g":"rua,"},{"g":"pelo"},{"g":"homem"},{"g":"dobradiço"},{"g":"e"},{"g":"inquieto."}],"plain":true},
+{"ref":"동 카스무후 28장.3","trans":"","words":[{"g":"Mexia-se"},{"g":"todo,"},{"g":"falava"},{"g":"de"},{"g":"tudo,"},{"g":"fazia-me"},{"g":"parar"},{"g":"a"},{"g":"cada"},{"g":"passo"},{"g":"deante"},{"g":"de"},{"g":"um"},{"g":"mostrador"},{"g":"ou"},{"g":"de"},{"g":"um"},{"g":"cartaz"},{"g":"de"},{"g":"theatro."}],"plain":true},
+{"ref":"동 카스무후 28장.4","trans":"","words":[{"g":"Contava-me"},{"g":"o"},{"g":"enredo"},{"g":"de"},{"g":"algumas"},{"g":"peças,"},{"g":"recitava"},{"g":"monologos"},{"g":"em"},{"g":"verso."}],"plain":true},
+{"ref":"동 카스무후 28장.5","trans":"","words":[{"g":"Fez"},{"g":"os"},{"g":"recados"},{"g":"todos,"},{"g":"pagou"},{"g":"contas,"},{"g":"recebeu"},{"g":"alugueis"},{"g":"de"},{"g":"casa;"},{"g":"para"},{"g":"si"},{"g":"comprou"},{"g":"um"},{"g":"vigesimo"},{"g":"de"},{"g":"loteria."}],"plain":true},
+{"ref":"동 카스무후 28장.6","trans":"","words":[{"g":"Afinal,"},{"g":"o"},{"g":"homem"},{"g":"tezo"},{"g":"rendeu"},{"g":"o"},{"g":"flexivel,"},{"g":"e"},{"g":"passou"},{"g":"a"},{"g":"falar"},{"g":"pausado,"},{"g":"com"},{"g":"superlativos."}],"plain":true},
+{"ref":"동 카스무후 28장.7","trans":"","words":[{"g":"Não"},{"g":"vi"},{"g":"que"},{"g":"a"},{"g":"mudança"},{"g":"era"},{"g":"natural;"},{"g":"temi"},{"g":"que"},{"g":"houvesse"},{"g":"mudado"},{"g":"a"},{"g":"resolução"},{"g":"assentada,"},{"g":"e"},{"g":"entrei"},{"g":"a"},{"g":"tratal-o"},{"g":"com"},{"g":"palavras"},{"g":"e"},{"g":"gestos"},{"g":"carinhosos,"},{"g":"até"},{"g":"entrarmos"},{"g":"no"},{"g":"omnibus."}],"plain":true}
+];

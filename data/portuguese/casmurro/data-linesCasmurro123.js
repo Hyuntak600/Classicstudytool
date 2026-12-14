@@ -1,0 +1,15 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro123'] = [
+{"ref":"동 카스무후 123장.1","trans":"","words":[{"g":"Olhos"},{"g":"de"},{"g":"ressaca."}],"plain":true},
+{"ref":"동 카스무후 123장.2","trans":"","words":[{"g":"Emfim,"},{"g":"chegou"},{"g":"a"},{"g":"hora"},{"g":"da"},{"g":"encommendação"},{"g":"e"},{"g":"da"},{"g":"partida."}],"plain":true},
+{"ref":"동 카스무후 123장.3","trans":"","words":[{"g":"Sancha"},{"g":"quiz"},{"g":"despedir-se"},{"g":"do"},{"g":"marido,"},{"g":"e"},{"g":"o"},{"g":"desespero"},{"g":"daquelle"},{"g":"lance"},{"g":"consternou"},{"g":"a"},{"g":"todos."}],"plain":true},
+{"ref":"동 카스무후 123장.4","trans":"","words":[{"g":"Muitos"},{"g":"homem"},{"g":"choravam"},{"g":"tambem,"},{"g":"as"},{"g":"mulheres"},{"g":"todas."}],"plain":true},
+{"ref":"동 카스무후 123장.5","trans":"","words":[{"g":"Só"},{"g":"Capitú,"},{"g":"amparando"},{"g":"a"},{"g":"viuva,"},{"g":"parecia"},{"g":"vencer-se"},{"g":"a"},{"g":"si"},{"g":"mesma."}],"plain":true},
+{"ref":"동 카스무후 123장.6","trans":"","words":[{"g":"Consolava"},{"g":"a"},{"g":"outra,"},{"g":"queria"},{"g":"arrancal-a"},{"g":"dalli."}],"plain":true},
+{"ref":"동 카스무후 123장.7","trans":"","words":[{"g":"A"},{"g":"confusão"},{"g":"era"},{"g":"geral."}],"plain":true},
+{"ref":"동 카스무후 123장.8","trans":"","words":[{"g":"No"},{"g":"meio"},{"g":"della,"},{"g":"Capitú"},{"g":"olhou"},{"g":"alguns"},{"g":"instantes"},{"g":"para"},{"g":"o"},{"g":"cadaver"},{"g":"tão"},{"g":"fixa,"},{"g":"tão"},{"g":"apaixonadamente"},{"g":"fixa,"},{"g":"que"},{"g":"não"},{"g":"admira"},{"g":"lhe"},{"g":"saltassem"},{"g":"algumas"},{"g":"lagrimas"},{"g":"poucas"},{"g":"e"},{"g":"caladas..."}],"plain":true},
+{"ref":"동 카스무후 123장.9","trans":"","words":[{"g":"As"},{"g":"minhas"},{"g":"cessaram"},{"g":"logo."}],"plain":true},
+{"ref":"동 카스무후 123장.10","trans":"","words":[{"g":"Fiquei"},{"g":"a"},{"g":"ver"},{"g":"as"},{"g":"della;"},{"g":"Capitú"},{"g":"enxugou-as"},{"g":"depressa,"},{"g":"olhando"},{"g":"a"},{"g":"furto"},{"g":"para"},{"g":"a"},{"g":"gente"},{"g":"que"},{"g":"estava"},{"g":"na"},{"g":"sala."}],"plain":true},
+{"ref":"동 카스무후 123장.11","trans":"","words":[{"g":"Redobrou"},{"g":"de"},{"g":"caricias"},{"g":"para"},{"g":"a"},{"g":"amiga,"},{"g":"e"},{"g":"quiz"},{"g":"leval-a;"},{"g":"mas"},{"g":"o"},{"g":"cadaver"},{"g":"parece"},{"g":"que"},{"g":"a"},{"g":"retinha"},{"g":"tambem."}],"plain":true},
+{"ref":"동 카스무후 123장.12","trans":"","words":[{"g":"Momento"},{"g":"houve"},{"g":"em"},{"g":"que"},{"g":"os"},{"g":"olhos"},{"g":"de"},{"g":"Capitú"},{"g":"fitaram"},{"g":"o"},{"g":"defuncto,"},{"g":"quaes"},{"g":"os"},{"g":"da"},{"g":"viuva,"},{"g":"sem"},{"g":"o"},{"g":"pranto"},{"g":"nem"},{"g":"palavras"},{"g":"desta,"},{"g":"mas"},{"g":"grandes"},{"g":"e"},{"g":"abertos,"},{"g":"como"},{"g":"a"},{"g":"vaga"},{"g":"do"},{"g":"mar"},{"g":"lá"},{"g":"fóra,"},{"g":"como"},{"g":"se"},{"g":"quizesse"},{"g":"tragar"},{"g":"tambem"},{"g":"o"},{"g":"nadador"},{"g":"da"},{"g":"manhã."}],"plain":true}
+];

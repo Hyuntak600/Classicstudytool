@@ -1,0 +1,23 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro23'] = [
+{"ref":"동 카스무후 23장.1","trans":"","words":[{"g":"Prazo"},{"g":"dado."}],"plain":true},
+{"ref":"동 카스무후 23장.2","trans":"","words":[{"g":"--Preciso"},{"g":"falar-lhe"},{"g":"amanhã,"},{"g":"sem"},{"g":"falta;"},{"g":"escolha"},{"g":"o"},{"g":"logar"},{"g":"e"},{"g":"diga-me."}],"plain":true},
+{"ref":"동 카스무후 23장.3","trans":"","words":[{"g":"Creio"},{"g":"que"},{"g":"José"},{"g":"Dias"},{"g":"achou"},{"g":"desusado"},{"g":"este"},{"g":"meu"},{"g":"falar."}],"plain":true},
+{"ref":"동 카스무후 23장.4","trans":"","words":[{"g":"O"},{"g":"tom"},{"g":"não"},{"g":"me"},{"g":"sairia"},{"g":"tão"},{"g":"imperativo"},{"g":"como"},{"g":"eu"},{"g":"receiava,"},{"g":"mas"},{"g":"as"},{"g":"palavras"},{"g":"o"},{"g":"eram,"},{"g":"e"},{"g":"o"},{"g":"não"},{"g":"interrogar,"},{"g":"não"},{"g":"pedir,"},{"g":"não"},{"g":"hesitar,"},{"g":"como"},{"g":"era"},{"g":"proprio"},{"g":"da"},{"g":"creança"},{"g":"e"},{"g":"do"},{"g":"meu"},{"g":"estylo"},{"g":"habitual,"},{"g":"certamente"},{"g":"lhe"},{"g":"deu"},{"g":"ideia"},{"g":"de"},{"g":"uma"},{"g":"pessoa"},{"g":"nova"},{"g":"e"},{"g":"de"},{"g":"uma"},{"g":"nova"},{"g":"situação."}],"plain":true},
+{"ref":"동 카스무후 23장.5","trans":"","words":[{"g":"Foi"},{"g":"no"},{"g":"corredor,"},{"g":"quando"},{"g":"iamos"},{"g":"para"},{"g":"o"},{"g":"chá;"},{"g":"José"},{"g":"Dias"},{"g":"vinha"},{"g":"andando"},{"g":"cheio"},{"g":"da"},{"g":"leitura"},{"g":"de"},{"g":"Walter"},{"g":"Scott"},{"g":"que"},{"g":"fizera"},{"g":"a"},{"g":"minha"},{"g":"mãe"},{"g":"e"},{"g":"a"},{"g":"prima"},{"g":"Justina."}],"plain":true},
+{"ref":"동 카스무후 23장.6","trans":"","words":[{"g":"Lia"},{"g":"cantado"},{"g":"e"},{"g":"compassado."}],"plain":true},
+{"ref":"동 카스무후 23장.7","trans":"","words":[{"g":"Os"},{"g":"castellos"},{"g":"e"},{"g":"os"},{"g":"parques"},{"g":"saíam"},{"g":"maiores"},{"g":"da"},{"g":"bocca"},{"g":"delle,"},{"g":"os"},{"g":"lagos"},{"g":"tinham"},{"g":"mais"},{"g":"agua"},{"g":"e"},{"g":"a"},{"g":"«abobada"},{"g":"celeste»"},{"g":"contava"},{"g":"alguns"},{"g":"milhares"},{"g":"mais"},{"g":"de"},{"g":"estrellas"},{"g":"centelhantes."}],"plain":true},
+{"ref":"동 카스무후 23장.8","trans":"","words":[{"g":"Nos"},{"g":"dialogos,"},{"g":"alternava"},{"g":"o"},{"g":"som"},{"g":"das"},{"g":"vozes,"},{"g":"que"},{"g":"eram"},{"g":"levemente"},{"g":"grossas"},{"g":"ou"},{"g":"finas,"},{"g":"conforme"},{"g":"o"},{"g":"sexo"},{"g":"dos"},{"g":"interlocutores,"},{"g":"e"},{"g":"reproduziam"},{"g":"com"},{"g":"moderação"},{"g":"a"},{"g":"ternura"},{"g":"e"},{"g":"a"},{"g":"colera."}],"plain":true},
+{"ref":"동 카스무후 23장.9","trans":"","words":[{"g":"Ao"},{"g":"despedir-se"},{"g":"de"},{"g":"mim,"},{"g":"na"},{"g":"varanda,"},{"g":"disse-me"},{"g":"elle:"}],"plain":true},
+{"ref":"동 카스무후 23장.10","trans":"","words":[{"g":"--Amanhã,"},{"g":"na"},{"g":"rua."}],"plain":true},
+{"ref":"동 카스무후 23장.11","trans":"","words":[{"g":"Tenho"},{"g":"umas"},{"g":"compras"},{"g":"que"},{"g":"fazer,"},{"g":"você"},{"g":"póde"},{"g":"ir"},{"g":"commigo,"},{"g":"pedirei"},{"g":"a"},{"g":"mamãe."}],"plain":true},
+{"ref":"동 카스무후 23장.12","trans":"","words":[{"g":"É"},{"g":"dia"},{"g":"de"},{"g":"licção?"}],"plain":true},
+{"ref":"동 카스무후 23장.13","trans":"","words":[{"g":"--A"},{"g":"licção"},{"g":"foi"},{"g":"hoje."}],"plain":true},
+{"ref":"동 카스무후 23장.14","trans":"","words":[{"g":"--Perfeitamente."}],"plain":true},
+{"ref":"동 카스무후 23장.15","trans":"","words":[{"g":"Não"},{"g":"lhe"},{"g":"pergunto"},{"g":"o"},{"g":"que"},{"g":"é;"},{"g":"affirmo"},{"g":"desde"},{"g":"já"},{"g":"que"},{"g":"é"},{"g":"materia"},{"g":"grave"},{"g":"e"},{"g":"pura."}],"plain":true},
+{"ref":"동 카스무후 23장.16","trans":"","words":[{"g":"--Sim,"},{"g":"senhor."}],"plain":true},
+{"ref":"동 카스무후 23장.17","trans":"","words":[{"g":"--Até"},{"g":"amanhã."}],"plain":true},
+{"ref":"동 카스무후 23장.18","trans":"","words":[{"g":"Fez-se"},{"g":"tudo"},{"g":"o"},{"g":"melhor"},{"g":"possivel."}],"plain":true},
+{"ref":"동 카스무후 23장.19","trans":"","words":[{"g":"Houve"},{"g":"só"},{"g":"uma"},{"g":"alteração:"},{"g":"minha"},{"g":"mãe"},{"g":"achou"},{"g":"o"},{"g":"dia"},{"g":"quente"},{"g":"e"},{"g":"não"},{"g":"consentiu"},{"g":"que"},{"g":"eu"},{"g":"fosse"},{"g":"a"},{"g":"pé;"},{"g":"entrámos"},{"g":"no"},{"g":"omnibus,"},{"g":"á"},{"g":"porta"},{"g":"de"},{"g":"casa."}],"plain":true},
+{"ref":"동 카스무후 23장.20","trans":"","words":[{"g":"--Não"},{"g":"importa,"},{"g":"disse-me"},{"g":"José"},{"g":"Dias;"},{"g":"podemos"},{"g":"apear-nos"},{"g":"á"},{"g":"porta"},{"g":"do"},{"g":"Passeio"},{"g":"Publico."}],"plain":true}
+];

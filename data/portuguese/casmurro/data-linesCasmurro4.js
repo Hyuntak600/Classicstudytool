@@ -1,0 +1,15 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro4'] = [
+{"ref":"동 카스무후 4장.1","trans":"","words":[{"g":"Um"},{"g":"dever"},{"g":"amarissimo!"}],"plain":true},
+{"ref":"동 카스무후 4장.2","trans":"","words":[{"g":"José"},{"g":"Dias"},{"g":"amava"},{"g":"os"},{"g":"superlativos."}],"plain":true},
+{"ref":"동 카스무후 4장.3","trans":"","words":[{"g":"Era"},{"g":"um"},{"g":"modo"},{"g":"de"},{"g":"dar"},{"g":"feição"},{"g":"monumental"},{"g":"ás"},{"g":"ideias;"},{"g":"não"},{"g":"as"},{"g":"havendo,"},{"g":"servir"},{"g":"a"},{"g":"prolongar"},{"g":"as"},{"g":"phrases."}],"plain":true},
+{"ref":"동 카스무후 4장.4","trans":"","words":[{"g":"Levantou-se"},{"g":"para"},{"g":"ir"},{"g":"buscar"},{"g":"o"},{"g":"gamão,"},{"g":"que"},{"g":"estava"},{"g":"no"},{"g":"interior"},{"g":"da"},{"g":"casa."}],"plain":true},
+{"ref":"동 카스무후 4장.5","trans":"","words":[{"g":"Cosi-me"},{"g":"muito"},{"g":"á"},{"g":"parede,"},{"g":"e"},{"g":"vi-o"},{"g":"passar"},{"g":"com"},{"g":"as"},{"g":"suas"},{"g":"calças"},{"g":"brancas"},{"g":"engommadas,"},{"g":"presilhas,"},{"g":"rodaque"},{"g":"e"},{"g":"gravata"},{"g":"de"},{"g":"mola."}],"plain":true},
+{"ref":"동 카스무후 4장.6","trans":"","words":[{"g":"Foi"},{"g":"dos"},{"g":"ultimos"},{"g":"que"},{"g":"usaram"},{"g":"presilhas"},{"g":"no"},{"g":"Rio"},{"g":"de"},{"g":"Janeiro,"},{"g":"e"},{"g":"talvez"},{"g":"neste"},{"g":"mundo."}],"plain":true},
+{"ref":"동 카스무후 4장.7","trans":"","words":[{"g":"Trazia"},{"g":"as"},{"g":"calças"},{"g":"curtas"},{"g":"para"},{"g":"que"},{"g":"lhe"},{"g":"ficassem"},{"g":"bem"},{"g":"esticadas."}],"plain":true},
+{"ref":"동 카스무후 4장.8","trans":"","words":[{"g":"A"},{"g":"gravata"},{"g":"de"},{"g":"setim"},{"g":"preto,"},{"g":"com"},{"g":"um"},{"g":"aro"},{"g":"de"},{"g":"aço"},{"g":"por"},{"g":"dentro,"},{"g":"immobilisava-lhe"},{"g":"o"},{"g":"pescoço;"},{"g":"era"},{"g":"então"},{"g":"moda."}],"plain":true},
+{"ref":"동 카스무후 4장.9","trans":"","words":[{"g":"O"},{"g":"rodaque"},{"g":"de"},{"g":"chita,"},{"g":"veste"},{"g":"caseira"},{"g":"o"},{"g":"leve,"},{"g":"parecia"},{"g":"nelle"},{"g":"uma"},{"g":"casaca"},{"g":"de"},{"g":"cerimonia."}],"plain":true},
+{"ref":"동 카스무후 4장.10","trans":"","words":[{"g":"Era"},{"g":"magro,"},{"g":"chupado,"},{"g":"com"},{"g":"um"},{"g":"principio"},{"g":"de"},{"g":"calva;"},{"g":"teria"},{"g":"os"},{"g":"seus"},{"g":"cincoenta"},{"g":"e"},{"g":"cinco"},{"g":"annos."}],"plain":true},
+{"ref":"동 카스무후 4장.11","trans":"","words":[{"g":"Levantou-se"},{"g":"com"},{"g":"o"},{"g":"passo"},{"g":"vagaroso"},{"g":"do"},{"g":"costume,"},{"g":"não"},{"g":"aquelle"},{"g":"vagar"},{"g":"arrastado"},{"g":"dos"},{"g":"preguiçosos,"},{"g":"mas"},{"g":"um"},{"g":"vagar"},{"g":"calculado"},{"g":"e"},{"g":"deduzido,"},{"g":"um"},{"g":"syllogismo"},{"g":"completo,"},{"g":"a"},{"g":"premissa"},{"g":"antes"},{"g":"da"},{"g":"consequencia,"},{"g":"a"},{"g":"consequencia"},{"g":"antes"},{"g":"da"},{"g":"conclusão."}],"plain":true},
+{"ref":"동 카스무후 4장.12","trans":"","words":[{"g":"Um"},{"g":"dever"},{"g":"amarissimo!"}],"plain":true}
+];

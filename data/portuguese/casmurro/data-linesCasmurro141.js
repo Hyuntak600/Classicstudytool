@@ -1,0 +1,13 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro141'] = [
+{"ref":"동 카스무후 141장.1","trans":"","words":[{"g":"A"},{"g":"solução."}],"plain":true},
+{"ref":"동 카스무후 141장.2","trans":"","words":[{"g":"Aqui"},{"g":"está"},{"g":"o"},{"g":"que"},{"g":"fizemos."}],"plain":true},
+{"ref":"동 카스무후 141장.3","trans":"","words":[{"g":"Pegámos"},{"g":"em"},{"g":"nós"},{"g":"e"},{"g":"fomos"},{"g":"para"},{"g":"a"},{"g":"Europa,"},{"g":"não"},{"g":"passear,"},{"g":"nem"},{"g":"ver"},{"g":"nada,"},{"g":"novo"},{"g":"nem"},{"g":"velho;"},{"g":"parámos"},{"g":"na"},{"g":"Suissa."}],"plain":true},
+{"ref":"동 카스무후 141장.4","trans":"","words":[{"g":"Uma"},{"g":"professora"},{"g":"do"},{"g":"Rio-Grande,"},{"g":"que"},{"g":"foi"},{"g":"comnosco,"},{"g":"ficou"},{"g":"de"},{"g":"companhia"},{"g":"a"},{"g":"Capitú,"},{"g":"ensinando"},{"g":"a"},{"g":"lingua"},{"g":"materna"},{"g":"a"},{"g":"Ezequiel,"},{"g":"que"},{"g":"apprenderia"},{"g":"o"},{"g":"resto"},{"g":"nas"},{"g":"escolas"},{"g":"do"},{"g":"paiz."}],"plain":true},
+{"ref":"동 카스무후 141장.5","trans":"","words":[{"g":"Assim"},{"g":"regulada"},{"g":"a"},{"g":"vida,"},{"g":"tornei"},{"g":"ao"},{"g":"Brazil."}],"plain":true},
+{"ref":"동 카스무후 141장.6","trans":"","words":[{"g":"Ao"},{"g":"cabo"},{"g":"de"},{"g":"alguns"},{"g":"mezes,"},{"g":"Capitú"},{"g":"começára"},{"g":"a"},{"g":"escrever-me"},{"g":"cartas,"},{"g":"a"},{"g":"que"},{"g":"respondi"},{"g":"com"},{"g":"brevidade"},{"g":"e"},{"g":"sequidão."}],"plain":true},
+{"ref":"동 카스무후 141장.7","trans":"","words":[{"g":"As"},{"g":"della"},{"g":"eram"},{"g":"submissas,"},{"g":"sem"},{"g":"odio,"},{"g":"acaso"},{"g":"affectuosas,"},{"g":"e"},{"g":"para"},{"g":"o"},{"g":"fim"},{"g":"saudosas;"},{"g":"pedia-me"},{"g":"que"},{"g":"a"},{"g":"fosse"},{"g":"ver."}],"plain":true},
+{"ref":"동 카스무후 141장.8","trans":"","words":[{"g":"Embarquei"},{"g":"um"},{"g":"anno"},{"g":"depois,"},{"g":"mas"},{"g":"não"},{"g":"a"},{"g":"procurei,"},{"g":"e"},{"g":"repeti"},{"g":"a"},{"g":"viagem"},{"g":"com"},{"g":"o"},{"g":"mesmo"},{"g":"resultado."}],"plain":true},
+{"ref":"동 카스무후 141장.9","trans":"","words":[{"g":"Na"},{"g":"volta,"},{"g":"os"},{"g":"que"},{"g":"se"},{"g":"lembravam"},{"g":"della,"},{"g":"queriam"},{"g":"noticias,"},{"g":"e"},{"g":"eu"},{"g":"dava-lh'as,"},{"g":"como"},{"g":"se"},{"g":"acabasse"},{"g":"de"},{"g":"viver"},{"g":"com"},{"g":"ella;"},{"g":"naturalmente"},{"g":"as"},{"g":"viagens"},{"g":"eram"},{"g":"feitas"},{"g":"com"},{"g":"o"},{"g":"intuito"},{"g":"de"},{"g":"simular"},{"g":"isto"},{"g":"mesmo,"},{"g":"e"},{"g":"enganar"},{"g":"a"},{"g":"opinião."}],"plain":true},
+{"ref":"동 카스무후 141장.10","trans":"","words":[{"g":"Um"},{"g":"dia,"},{"g":"finalmente..."}],"plain":true}
+];

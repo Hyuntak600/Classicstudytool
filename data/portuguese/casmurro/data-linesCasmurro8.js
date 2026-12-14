@@ -1,0 +1,10 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro8'] = [
+{"ref":"동 카스무후 8장.1","trans":"","words":[{"g":"É"},{"g":"tempo!"}],"plain":true},
+{"ref":"동 카스무후 8장.2","trans":"","words":[{"g":"Mas"},{"g":"é"},{"g":"tempo"},{"g":"de"},{"g":"tomar"},{"g":"áquella"},{"g":"tarde"},{"g":"de"},{"g":"Novembro,"},{"g":"uma"},{"g":"tarde"},{"g":"clara"},{"g":"e"},{"g":"fresca,"},{"g":"socegada"},{"g":"como"},{"g":"a"},{"g":"nossa"},{"g":"casa"},{"g":"e"},{"g":"o"},{"g":"trecho"},{"g":"da"},{"g":"rua"},{"g":"em"},{"g":"que"},{"g":"moravamos."}],"plain":true},
+{"ref":"동 카스무후 8장.3","trans":"","words":[{"g":"Verdadeiramente"},{"g":"foi"},{"g":"o"},{"g":"principio"},{"g":"da"},{"g":"minha"},{"g":"vida;"},{"g":"tudo"},{"g":"o"},{"g":"que"},{"g":"succedera"},{"g":"antes"},{"g":"foi"},{"g":"como"},{"g":"o"},{"g":"pintar"},{"g":"e"},{"g":"vestir"},{"g":"das"},{"g":"pessoas"},{"g":"que"},{"g":"tinham"},{"g":"de"},{"g":"entrar"},{"g":"em"},{"g":"scena,"},{"g":"o"},{"g":"accender"},{"g":"das"},{"g":"luzes,"},{"g":"o"},{"g":"preparo"},{"g":"das"},{"g":"rabecas,"},{"g":"a"},{"g":"symphonia..."}],"plain":true},
+{"ref":"동 카스무후 8장.4","trans":"","words":[{"g":"Agora"},{"g":"é"},{"g":"que"},{"g":"eu"},{"g":"ia"},{"g":"começar"},{"g":"a"},{"g":"minha"},{"g":"opera."}],"plain":true},
+{"ref":"동 카스무후 8장.5","trans":"","words":[{"g":"«A"},{"g":"vida"},{"g":"é"},{"g":"uma"},{"g":"opera,»"},{"g":"dizia-me"},{"g":"um"},{"g":"velho"},{"g":"tenor"},{"g":"italiano"},{"g":"que"},{"g":"aqui"},{"g":"viveu"},{"g":"e"},{"g":"morreu..."}],"plain":true},
+{"ref":"동 카스무후 8장.6","trans":"","words":[{"g":"E"},{"g":"explicou-me"},{"g":"um"},{"g":"dia"},{"g":"a"},{"g":"definição,"},{"g":"em"},{"g":"tal"},{"g":"maneira"},{"g":"que"},{"g":"me"},{"g":"fez"},{"g":"crer"},{"g":"nella."}],"plain":true},
+{"ref":"동 카스무후 8장.7","trans":"","words":[{"g":"Talvez"},{"g":"valha"},{"g":"a"},{"g":"pena"},{"g":"dal-a;"},{"g":"é"},{"g":"só"},{"g":"um"},{"g":"capitulo."}],"plain":true}
+];

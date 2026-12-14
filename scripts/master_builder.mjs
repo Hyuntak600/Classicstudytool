@@ -608,8 +608,9 @@ function getWorkDataDir(work) {
     const han = path.join(DATA_DIR, 'hanmun', work.key), old = path.join(DATA_DIR, 'chinese', work.key);
     return fs.existsSync(han) || !fs.existsSync(old) ? han : old;
   }
-  const langDir = work.langGroup && work.langGroup.startsWith('romance')
-    ? 'romance'
+  // 로망스어는 언어별 폴더: 스페인어 data/spanish, 포르투갈어 data/portuguese
+  const langDir = work.langGroup === 'romance_es' ? 'spanish'
+    : work.langGroup === 'romance_pt' ? 'portuguese'
     : (work.langGroup || 'misc');
   return path.join(DATA_DIR, langDir, work.key);
 }

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>표지 관리 · Unstolen</title>
+<!-- 운영자용 페이지. 사이트 어디에도 링크하지 않는다.
+     img/covers/covers.js 를 읽어 책마다 표지 그림·위치·그림 정보를 보여 주고 고칠 수 있게 한다.
+     고친 내용은 이 브라우저에 초안(coverDraft)으로 저장되고, 같은 브라우저에서 shell.html 을 열면 초안대로 보인다.
+     확정: "covers.js 내려받기" → img/covers/covers.js 로 바꿔 넣기 → node scripts/fetch_covers.mjs (새로 고른 그림 받기) -->
+<style>
+:root{--ink:#24201b;--ink2:#5b544b;--faint:#8d857a;--line:#e4ddd1;--paper:#faf8f4;--card:#fff;--accent:#2f5d8a;--warn:#a3402e}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 "Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:10px 16px;background:#fff;border-bottom:1px solid var(--line)}
+header h1{margin:0 8px 0 0;font:600 17px/1 "EB Garamond",Georgia,serif}
+header select,header input[type=search]{height:32px;padding:0 8px;border:1px solid var(--line);border-radius:6px;background:#fff;font:inherit}
+header label{display:flex;gap:4px;align-items:center;color:var(--ink2)}
+button{height:32px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font:inherit;cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+#status{margin-left:auto;color:var(--faint);font-size:12.5px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(520px,1fr));gap:14px;padding:16px}
+.card{display:grid;grid-template-columns:170px 1fr;gap:14px;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.card.dirty{border-color:var(--accent)}
+.cover{position:relative;width:170px;height:275px;border-radius:4px;overflow:hidden;background:#2b2723 no-repeat;color:#f3ecdd}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,18,16,.95),rgba(20,18,16,0) 62%)}
+.cover .t{position:absolute;left:12px;right:10px;bottom:12px}
+.cover .o{display:block;font:500 16px/1.2 "EB Garamond","Noto Serif TC","Noto Serif Hebrew",Georgia,serif;color:#efdca0;overflow-wrap:anywhere}
+.cover .k{display:block;margin-top:4px;font-size:11.5px}
+.cover .none{position:absolute;top:10px;left:10px;font-size:11px;color:#b8ada0}
+.meta h2{margin:0;font-size:15px}
+.meta .sub{margin:0 0 8px;color:var(--faint);font-size:12px}
+.f{display:grid;grid-template-columns:62px 1fr;gap:4px 8px;align-items:center}
+.f label{color:var(--ink2);font-size:12px}
+.f input{width:100%;height:28px;padding:0 7px;border:1px solid var(--line);border-radius:5px;font:inherit;font-size:13px}
+.f input[type=range]{padding:0;border:0;height:22px}
+.row{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.warn{color:var(--warn);font-size:12px}
+a{color:var(--accent)}
+dialog{width:min(980px,96vw);max-height:90vh;padding:0;border:1px solid var(--line);border-radius:10px}
+dialog .hd{display:flex;gap:8px;padding:12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff}
+dialog .hd input{flex:1;height:32px;padding:0 8px;border:1px solid var(--line);border-radius:6px;font:inherit}
+#results{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;padding:12px}
+.res{display:flex;flex-direction:column;gap:4px;padding:6px;border:1px solid var(--line);border-radius:6px;font-size:12px}
+.res img{width:100%;height:170px;object-fit:cover;background:#eee;border-radius:4px}
+.res .lic{font-weight:600}
+.res.ok .lic{color:#2e7d4f}.res.no .lic{color:var(--warn)}
+.res.no img{opacity:.5}
+@media (max-width:600px){main{grid-template-columns:1fr;padding:10px}.card{grid-template-columns:120px 1fr}.cover{width:120px;height:194px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>표지 관리</h1>
+  <select id="grp" aria-label="갈래"><option value="">전체</option></select>
+  <input type="search" id="q" placeholder="책 이름 찾기" aria-label="책 이름 찾기">
+  <label><input type="checkbox" id="onlyEmpty"> 그림 없는 책만</label>
+  <label><input type="checkbox" id="onlyDirty"> 고친 것만</label>
+  <button class="primary" id="export">covers.js 내려받기</button>
+  <button id="reset">초안 지우기</button>
+  <span id="status"></span>
+</header>
+<main id="list"></main>
+
+<dialog id="dlg">
+  <div class="hd"><input id="cq" type="search" placeholder="위키미디어 공용 검색어 (영어가 잘 찾아짐)"><button id="cgo" class="primary">찾기</button><button id="cclose">닫기</button></div>
+  <p style="margin:8px 12px 0;color:#8d857a;font-size:12px">퍼블릭 도메인·CC0만 고를 수 있습니다. 소장처는 그림 설명 페이지(출처 링크)에서 확인해 직접 적어 주세요.</p>
+  <div id="results"></div>
+</dialog>
+
+<script src="img/covers/covers.js"></script>
+<script>
+(function () {
+  var BASE = window.__COVERS || {}, KEY = 'coverDraft';
+  var data = JSON.parse(JSON.stringify(BASE));
+  try { var d = JSON.parse(localStorage.getItem(KEY) || 'null'); if (d) Object.keys(d).forEach(function (k) { data[k] = d[k]; }); } catch (e) {}
+  var FIELDS = [['img', '그림 파일'], ['title', '그림 제목'], ['artist', '화가'], ['year', '연도'], ['holder', '소장처'], ['license', '라이선스'], ['source', '출처'], ['note', '메모']];
+  var GROUPS = { langHe: '히브리어 성경', grcKoine: '그리스어 성경', grcLxx: '70인역', grcHomer: '호메로스', grcAttic: '아티카', grcIonic: '이오니아', laClassic: '라틴 고전', laLate: '후기 라틴', laVgOT: '불가타 구약', laVgNT: '불가타 신약', langEs: '스페인어', langPt: '포르투갈어', zhWy: '문언문', zhBh: '백화문', zhKr: '한국 한문' };
+  var $ = function (id) { return document.getElementById(id); }, list = $('list');
+  var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+
+  var groups = {}; Object.keys(data).forEach(function (k) { groups[data[k].group || ''] = 1; });
+  Object.keys(groups).forEach(function (g) { var o = document.createElement('option'); o.value = g; o.textContent = GROUPS[g] || g || '(기타)'; $('grp').appendChild(o); });
+
+  function isDirty(k) { return JSON.stringify(data[k]) !== JSON.stringify(BASE[k]); }
+  function save() {
+    var d = {}; Object.keys(data).forEach(function (k) { if (isDirty(k)) d[k] = data[k]; });
+    var n = Object.keys(d).length;
+    try { if (n) localStorage.setItem(KEY, JSON.stringify(Object.assign({}, BASE, d))); else localStorage.removeItem(KEY); } catch (e) {}
+    $('status').textContent = n ? '고친 책 ' + n + '권 · 이 브라우저에 초안 저장됨 (shell.html 에서 바로 보임)' : '고친 것 없음';
+  }
+  function paint(card, k) {
+    var c = data[k], box = card.querySelector('.cover'), src = c.preview || c.img;
+    box.style.backgroundImage = src ? 'url("' + src + '")' : 'none';
+    box.style.backgroundSize = c.zoom > 100 ? 'auto ' + c.zoom + '%' : 'cover';
+    box.style.backgroundPosition = (c.x == null ? 50 : c.x) + '% ' + (c.y == null ? 50 : c.y) + '%';
+    box.querySelector('.none').hidden = !!src;
+    card.classList.toggle('dirty', isDirty(k));
+    var w = card.querySelector('.warn'), msg = [];
+    if (src && !/public domain|cc0/i.test(c.license || '')) msg.push('라이선스 확인 필요');
+    if (src && !c.holder) msg.push('소장처 비어 있음');
+    if (c.fetch) msg.push('새 그림: 확정 후 fetch_covers.mjs 로 받아야 함');
+    w.textContent = msg.join(' · ');
+  }
+  function card(k) {
+    var c = data[k], el = document.createElement('section'); el.className = 'card'; el.dataset.k = k;
+    el.innerHTML = '<div class="cover"><span class="none">그림 없음</span><span class="t"><span class="o">' + esc(c.orig || c.name) + '</span><span class="k">' + esc(c.name) + (c.author ? ' · ' + esc(c.author) : '') + '</span></span></div>'
+      + '<div class="meta"><h2>' + esc(c.name) + '</h2><p class="sub">' + esc(k) + ' · ' + esc(GROUPS[c.group] || c.group || '') + '</p><div class="f">'
+      + FIELDS.map(function (f) { return '<label>' + f[1] + '</label><input data-f="' + f[0] + '" value="' + esc(c[f[0]]) + '">'; }).join('')
+      + '<label>가로</label><input type="range" min="0" max="100" data-f="x" value="' + (c.x == null ? 50 : c.x) + '">'
+      + '<label>세로</label><input type="range" min="0" max="100" data-f="y" value="' + (c.y == null ? 50 : c.y) + '">'
+      + '<label>확대</label><input type="range" min="100" max="300" step="5" data-f="zoom" value="' + (c.zoom || 100) + '">'
+      + '</div><div class="row"><button data-a="find">공용에서 찾기</button>' + (c.source ? '<a href="' + esc(c.source) + '" target="_blank" rel="noopener" style="align-self:center">출처 열기</a>' : '')
+      + '<button data-a="undo">되돌리기</button><button data-a="clear">그림 빼기</button></div><p class="warn"></p></div>';
+    el.addEventListener('input', function (e) {
+      var f = e.target.dataset.f; if (!f) return;
+      c[f] = e.target.type === 'range' ? +e.target.value : e.target.value;
+      if (f === 'img') delete c.preview;
+      paint(el, k); save();
+    });
+    el.addEventListener('click', function (e) {
+      var a = e.target.dataset.a; if (!a) return;
+      if (a === 'find') openFind(k);
+      if (a === 'undo') { data[k] = JSON.parse(JSON.stringify(BASE[k])); el.replaceWith(card(k)); save(); }
+      if (a === 'clear') { ['img', 'title', 'artist', 'year', 'holder', 'license', 'source', 'preview', 'fetch'].forEach(function (f) { c[f] = ''; }); delete c.preview; delete c.fetch; el.replaceWith(card(k)); save(); }
+    });
+    paint(el, k);
+    return el;
+  }
+  function render() {
+    var g = $('grp').value, q = $('q').value.trim().toLowerCase(), oe = $('onlyEmpty').checked, od = $('onlyDirty').checked;
+    list.textContent = '';
+    Object.keys(data).forEach(function (k) {
+      var c = data[k];
+      if (g && c.group !== g) return;
+      if (q && (c.name + ' ' + (c.orig || '') + ' ' + k).toLowerCase().indexOf(q) < 0) return;
+      if (oe && (c.img || c.preview)) return;
+      if (od && !isDirty(k)) return;
+      list.appendChild(card(k));
+    });
+  }
+  ['grp', 'q', 'onlyEmpty', 'onlyDirty'].forEach(function (id) { $(id).addEventListener('input', render); });
+
+  /* 위키미디어 공용 검색: 라이선스·작가·날짜를 함께 받아 퍼블릭 도메인만 고를 수 있게 */
+  var cur = null;
+  function openFind(k) { cur = k; var c = data[k]; $('cq').value = (c.title || c.orig || c.name || '') + ''; $('results').textContent = ''; $('dlg').showModal(); search(); }
+  $('cclose').onclick = function () { $('dlg').close(); };
+  $('cgo').onclick = search; $('cq').onkeydown = function (e) { if (e.key === 'Enter') search(); };
+  function strip(h) { var d = document.createElement('div'); d.innerHTML = h || ''; return (d.textContent || '').replace(/\s+/g, ' ').trim(); }
+  function search() {
+    var q = $('cq').value.trim(); if (!q) return; $('results').textContent = '찾는 중…';
+    var u = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=24&gsrsearch=' + encodeURIComponent(q + ' filetype:bitmap')
+      + '&prop=imageinfo&iiprop=url|extmetadata|size&iiurlheight=640';
+    fetch(u).then(function (r) { return r.json(); }).then(function (j) {
+      var pages = Object.values((j.query || {}).pages || {}); $('results').textContent = pages.length ? '' : '결과 없음';
+      pages.forEach(function (p) {
+        var ii = (p.imageinfo || [])[0]; if (!ii) return; var m = ii.extmetadata || {}, g = function (x) { return strip((m[x] || {}).value); };
+        var lic = g('LicenseShortName'), ok = /public domain|^cc0/i.test(lic);
+        var info = { title: g('ObjectName') || p.title.replace(/^File:|\.\w+$/g, ''), artist: g('Artist').slice(0, 80), year: g('DateTimeOriginal').replace(/date QS.*$/, '').slice(0, 40), license: lic, source: ii.descriptionurl, thumb: ii.thumburl };
+        var el = document.createElement('div'); el.className = 'res ' + (ok ? 'ok' : 'no');
+        el.innerHTML = '<img loading="lazy" alt="" src="' + esc(ii.thumburl) + '"><b>' + esc(info.title.slice(0, 60)) + '</b><span>' + esc(info.artist) + ' ' + esc(info.year) + '</span><span class="lic">' + esc(lic || '라이선스 정보 없음') + '</span>'
+          + '<span>' + ii.width + '×' + ii.height + '</span><a href="' + esc(info.source) + '" target="_blank" rel="noopener">설명 페이지</a>' + (ok ? '<button>이 그림 쓰기</button>' : '');
+        if (ok) el.querySelector('button').onclick = function () {
+          var c = data[cur]; c.preview = info.thumb; c.fetch = info.thumb; c.img = 'img/covers/' + cur.replace(/^shelf/, '').toLowerCase() + '.jpg';
+          c.title = info.title; c.artist = info.artist; c.year = info.year; c.license = info.license; c.source = info.source; c.holder = ''; c.x = 50; c.y = 50; c.zoom = 100;
+          $('dlg').close(); var old = list.querySelector('[data-k="' + cur + '"]'); if (old) old.replaceWith(card(cur)); save();
+        };
+        $('results').appendChild(el);
+      });
+    }).catch(function () { $('results').textContent = '검색하지 못했습니다(인터넷 연결 또는 요청 제한). 잠시 뒤 다시 해 보세요.'; });
+  }
+
+  $('export').onclick = function () {
+    var out = {}; Object.keys(data).forEach(function (k) { out[k] = Object.assign({}, data[k]); delete out[k].preview; });
+    var head = '/* 서재 책 표지 목록 — 책마다 그림 파일, 보이는 위치(x·y %, zoom=확대 %, 100이면 칸 꽉 채움. z 는 앱 안 표지 설정과 맞추는 값이라 0 그대로)와 그림 정보.\n'
+      + '   편집은 covers.html(관리용 페이지)에서 하고 "covers.js 내려받기"로 이 파일을 바꾼다.\n'
+      + '   새 그림을 고르면 fetch 에 받을 주소가 들어간다 → node scripts/fetch_covers.mjs 로 img/covers/ 에 받는다.\n'
+      + '   퍼블릭 도메인(또는 CC0)만 쓴다. */\nwindow.__COVERS = ';
+    var blob = new Blob([head + JSON.stringify(out, null, 1) + ';\n'], { type: 'text/javascript' }), a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = 'covers.js'; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  };
+  $('reset').onclick = function () { if (!confirm('이 브라우저에 저장된 표지 초안을 지울까요? (covers.js 는 그대로)')) return; localStorage.removeItem(KEY); data = JSON.parse(JSON.stringify(BASE)); render(); save(); };
+  render(); save();
+})();
+</script>
+</body>
+</html>

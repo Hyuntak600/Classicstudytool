@@ -1,0 +1,26 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro143'] = [
+{"ref":"동 카스무후 143장.1","trans":"","words":[{"g":"O"},{"g":"ultimo"},{"g":"superlativo."}],"plain":true},
+{"ref":"동 카스무후 143장.2","trans":"","words":[{"g":"Não"},{"g":"foi"},{"g":"o"},{"g":"ultimo"},{"g":"superlativo"},{"g":"de"},{"g":"José"},{"g":"Dias."}],"plain":true},
+{"ref":"동 카스무후 143장.3","trans":"","words":[{"g":"Outros"},{"g":"teve"},{"g":"que"},{"g":"não"},{"g":"vale"},{"g":"a"},{"g":"pena"},{"g":"escrever"},{"g":"aqui,"},{"g":"até"},{"g":"que"},{"g":"veiu"},{"g":"o"},{"g":"ultimo,"},{"g":"o"},{"g":"melhor"},{"g":"delles,"},{"g":"o"},{"g":"mais"},{"g":"doce,"},{"g":"o"},{"g":"que"},{"g":"lhe"},{"g":"fez"},{"g":"da"},{"g":"morte"},{"g":"um"},{"g":"pedaço"},{"g":"de"},{"g":"vida."}],"plain":true},
+{"ref":"동 카스무후 143장.4","trans":"","words":[{"g":"Já"},{"g":"então"},{"g":"morava"},{"g":"commigo;"},{"g":"posto"},{"g":"que"},{"g":"minha"},{"g":"mãe"},{"g":"lhe"},{"g":"deixasse"},{"g":"uma"},{"g":"pequena"},{"g":"lembrança,"},{"g":"veiu"},{"g":"dizer-me"},{"g":"que,"},{"g":"com"},{"g":"legado"},{"g":"ou"},{"g":"sem"},{"g":"elle,"},{"g":"não"},{"g":"se"},{"g":"separaria"},{"g":"de"},{"g":"mim."}],"plain":true},
+{"ref":"동 카스무후 143장.5","trans":"","words":[{"g":"Talvez"},{"g":"a"},{"g":"esperança"},{"g":"delle"},{"g":"fosse"},{"g":"enterrar-me."}],"plain":true},
+{"ref":"동 카스무후 143장.6","trans":"","words":[{"g":"Correspondia-se"},{"g":"com"},{"g":"Capitú,"},{"g":"a"},{"g":"quem"},{"g":"pedia"},{"g":"que"},{"g":"lhe"},{"g":"mandasse"},{"g":"o"},{"g":"retrato"},{"g":"de"},{"g":"Ezequiel;"},{"g":"mas"},{"g":"Capitú"},{"g":"ia"},{"g":"adiando"},{"g":"a"},{"g":"remessa"},{"g":"de"},{"g":"correio"},{"g":"a"},{"g":"correio,"},{"g":"até"},{"g":"que"},{"g":"elle"},{"g":"não"},{"g":"pediu"},{"g":"mais"},{"g":"nada,"},{"g":"a"},{"g":"não"},{"g":"ser"},{"g":"o"},{"g":"coração"},{"g":"do"},{"g":"joven"},{"g":"estudante;"},{"g":"pedia-lhe"},{"g":"tambem"},{"g":"que"},{"g":"não"},{"g":"deixasse"},{"g":"de"},{"g":"falar"},{"g":"a"},{"g":"Ezequiel"},{"g":"no"},{"g":"velho"},{"g":"amigo"},{"g":"do"},{"g":"pae"},{"g":"e"},{"g":"do"},{"g":"avô,"},{"g":"«destinado"},{"g":"pelo"},{"g":"ceu"},{"g":"a"},{"g":"amar"},{"g":"o"},{"g":"mesmo"},{"g":"sangue.»"}],"plain":true},
+{"ref":"동 카스무후 143장.7","trans":"","words":[{"g":"Era"},{"g":"assim"},{"g":"que"},{"g":"elle"},{"g":"preparava"},{"g":"os"},{"g":"cuidados"},{"g":"da"},{"g":"terceira"},{"g":"geração;"},{"g":"mas"},{"g":"a"},{"g":"morte"},{"g":"veiu"},{"g":"antes"},{"g":"de"},{"g":"Ezequiel."}],"plain":true},
+{"ref":"동 카스무후 143장.8","trans":"","words":[{"g":"A"},{"g":"doença"},{"g":"foi"},{"g":"rapida."}],"plain":true},
+{"ref":"동 카스무후 143장.9","trans":"","words":[{"g":"Mandei"},{"g":"chamar"},{"g":"um"},{"g":"medico"},{"g":"homeopatha."}],"plain":true},
+{"ref":"동 카스무후 143장.10","trans":"","words":[{"g":"--Não,"},{"g":"Bentinho,"},{"g":"disse"},{"g":"elle;"},{"g":"basta"},{"g":"um"},{"g":"allopatha;"},{"g":"em"},{"g":"todas"},{"g":"as"},{"g":"escolas"},{"g":"se"},{"g":"morre."}],"plain":true},
+{"ref":"동 카스무후 143장.11","trans":"","words":[{"g":"Demais,"},{"g":"foram"},{"g":"ideias"},{"g":"da"},{"g":"mocidade,"},{"g":"que"},{"g":"o"},{"g":"tempo"},{"g":"levou;"},{"g":"converto-me"},{"g":"á"},{"g":"fé"},{"g":"de"},{"g":"meus"},{"g":"paes."}],"plain":true},
+{"ref":"동 카스무후 143장.12","trans":"","words":[{"g":"A"},{"g":"allopathia"},{"g":"é"},{"g":"o"},{"g":"catholicismo"},{"g":"da"},{"g":"medicina..."}],"plain":true},
+{"ref":"동 카스무후 143장.13","trans":"","words":[{"g":"Morreu"},{"g":"sereno,"},{"g":"após"},{"g":"uma"},{"g":"agonia"},{"g":"curta."}],"plain":true},
+{"ref":"동 카스무후 143장.14","trans":"","words":[{"g":"Pouco"},{"g":"antes"},{"g":"ouviu"},{"g":"que"},{"g":"o"},{"g":"ceu"},{"g":"estava"},{"g":"lindo,"},{"g":"e"},{"g":"pediu"},{"g":"que"},{"g":"abrissemos"},{"g":"a"},{"g":"janella."}],"plain":true},
+{"ref":"동 카스무후 143장.15","trans":"","words":[{"g":"--Não,"},{"g":"o"},{"g":"ar"},{"g":"póde"},{"g":"fazer-lhe"},{"g":"mal."}],"plain":true},
+{"ref":"동 카스무후 143장.16","trans":"","words":[{"g":"--Que"},{"g":"mal?"}],"plain":true},
+{"ref":"동 카스무후 143장.17","trans":"","words":[{"g":"Ar"},{"g":"é"},{"g":"vida."}],"plain":true},
+{"ref":"동 카스무후 143장.18","trans":"","words":[{"g":"Abrimos"},{"g":"a"},{"g":"janella."}],"plain":true},
+{"ref":"동 카스무후 143장.19","trans":"","words":[{"g":"Realmente,"},{"g":"estava"},{"g":"um"},{"g":"ceu"},{"g":"azul"},{"g":"e"},{"g":"claro."}],"plain":true},
+{"ref":"동 카스무후 143장.20","trans":"","words":[{"g":"José"},{"g":"Dias"},{"g":"soergueu-se"},{"g":"e"},{"g":"olhou"},{"g":"para"},{"g":"fóra;"},{"g":"após"},{"g":"alguns"},{"g":"instantes,"},{"g":"deixou"},{"g":"cair"},{"g":"a"},{"g":"cabeça,"},{"g":"murmurando:"},{"g":"Lindissimo!"}],"plain":true},
+{"ref":"동 카스무후 143장.21","trans":"","words":[{"g":"Foi"},{"g":"a"},{"g":"ultima"},{"g":"palavra"},{"g":"que"},{"g":"proferiu"},{"g":"neste"},{"g":"mundo."}],"plain":true},
+{"ref":"동 카스무후 143장.22","trans":"","words":[{"g":"Pobre"},{"g":"José"},{"g":"Dias!"}],"plain":true},
+{"ref":"동 카스무후 143장.23","trans":"","words":[{"g":"Porque"},{"g":"hei"},{"g":"de"},{"g":"negar"},{"g":"que"},{"g":"chorei"},{"g":"por"},{"g":"elle?"}],"plain":true}
+];

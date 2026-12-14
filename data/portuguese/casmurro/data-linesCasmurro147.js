@@ -1,0 +1,17 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro147'] = [
+{"ref":"동 카스무후 147장.1","trans":"","words":[{"g":"A"},{"g":"exposição"},{"g":"retrospectiva."}],"plain":true},
+{"ref":"동 카스무후 147장.2","trans":"","words":[{"g":"Já"},{"g":"sabes"},{"g":"que"},{"g":"a"},{"g":"minha"},{"g":"alma,"},{"g":"por"},{"g":"mais"},{"g":"lacerada"},{"g":"que"},{"g":"tenha"},{"g":"sido,"},{"g":"não"},{"g":"ficou"},{"g":"ahi"},{"g":"para"},{"g":"um"},{"g":"canto"},{"g":"como"},{"g":"uma"},{"g":"flor"},{"g":"livida"},{"g":"e"},{"g":"solitaria."}],"plain":true},
+{"ref":"동 카스무후 147장.3","trans":"","words":[{"g":"Não"},{"g":"lhe"},{"g":"dei"},{"g":"essa"},{"g":"côr"},{"g":"ou"},{"g":"descôr."}],"plain":true},
+{"ref":"동 카스무후 147장.4","trans":"","words":[{"g":"Vivi"},{"g":"o"},{"g":"melhor"},{"g":"que"},{"g":"pude,"},{"g":"sem"},{"g":"me"},{"g":"faltarem"},{"g":"amigas"},{"g":"que"},{"g":"me"},{"g":"consolassem"},{"g":"da"},{"g":"primeira."}],"plain":true},
+{"ref":"동 카스무후 147장.5","trans":"","words":[{"g":"Caprichos"},{"g":"de"},{"g":"pouca"},{"g":"dura,"},{"g":"é"},{"g":"verdade."}],"plain":true},
+{"ref":"동 카스무후 147장.6","trans":"","words":[{"g":"Ellas"},{"g":"é"},{"g":"que"},{"g":"me"},{"g":"deixavam"},{"g":"como"},{"g":"pessoas"},{"g":"que"},{"g":"assistem"},{"g":"a"},{"g":"uma"},{"g":"exposição"},{"g":"retrospectiva,"},{"g":"e,"},{"g":"ou"},{"g":"se"},{"g":"fartam"},{"g":"de"},{"g":"vel-a,"},{"g":"ou"},{"g":"a"},{"g":"luz"},{"g":"da"},{"g":"sala"},{"g":"esmorece."}],"plain":true},
+{"ref":"동 카스무후 147장.7","trans":"","words":[{"g":"Uma"},{"g":"só"},{"g":"dessas"},{"g":"visitas"},{"g":"tinha"},{"g":"carro"},{"g":"á"},{"g":"porta"},{"g":"e"},{"g":"cocheiro"},{"g":"de"},{"g":"libré."}],"plain":true},
+{"ref":"동 카스무후 147장.8","trans":"","words":[{"g":"As"},{"g":"outras"},{"g":"iam"},{"g":"modestamente,"},{"g":"_calcante"},{"g":"pede_,"},{"g":"e,"},{"g":"se"},{"g":"chovia,"},{"g":"eu"},{"g":"é"},{"g":"que"},{"g":"ia"},{"g":"buscar"},{"g":"um"},{"g":"carro"},{"g":"de"},{"g":"praça,"},{"g":"e"},{"g":"as"},{"g":"mettia"},{"g":"dentro,"},{"g":"com"},{"g":"grandes"},{"g":"despedidas,"},{"g":"e"},{"g":"maiores"},{"g":"recommendações:"}],"plain":true},
+{"ref":"동 카스무후 147장.9","trans":"","words":[{"g":"--Levas"},{"g":"o"},{"g":"catalogo?"}],"plain":true},
+{"ref":"동 카스무후 147장.10","trans":"","words":[{"g":"--Levo;"},{"g":"até"},{"g":"amanhã."}],"plain":true},
+{"ref":"동 카스무후 147장.11","trans":"","words":[{"g":"--Até"},{"g":"amanhã."}],"plain":true},
+{"ref":"동 카스무후 147장.12","trans":"","words":[{"g":"Não"},{"g":"voltavam"},{"g":"mais."}],"plain":true},
+{"ref":"동 카스무후 147장.13","trans":"","words":[{"g":"Eu"},{"g":"ficava"},{"g":"á"},{"g":"porta,"},{"g":"esperando,"},{"g":"ia"},{"g":"até"},{"g":"á"},{"g":"esquina,"},{"g":"espiava,"},{"g":"consultava"},{"g":"o"},{"g":"relogio,"},{"g":"e"},{"g":"não"},{"g":"via"},{"g":"nada"},{"g":"nem"},{"g":"ninguem."}],"plain":true},
+{"ref":"동 카스무후 147장.14","trans":"","words":[{"g":"Então,"},{"g":"se"},{"g":"apparecia"},{"g":"outra"},{"g":"visita,"},{"g":"dava-lhe"},{"g":"o"},{"g":"braço,"},{"g":"entravamos,"},{"g":"mostrava-lhe"},{"g":"as"},{"g":"paizagens,"},{"g":"os"},{"g":"quadros"},{"g":"historicos"},{"g":"ou"},{"g":"de"},{"g":"genero,"},{"g":"uma"},{"g":"aquarella,"},{"g":"um"},{"g":"pastel,"},{"g":"uma"},{"g":"_gouache_,"},{"g":"e"},{"g":"tambem"},{"g":"esta"},{"g":"cançava,"},{"g":"e"},{"g":"ia"},{"g":"embora"},{"g":"com"},{"g":"o"},{"g":"catalogo"},{"g":"na"},{"g":"mão...."}],"plain":true}
+];

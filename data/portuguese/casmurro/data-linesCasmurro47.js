@@ -1,0 +1,19 @@
+window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
+window.__RAW_CHAPTER_DATA['data-linesCasmurro47'] = [
+{"ref":"동 카스무후 47장.1","trans":"","words":[{"g":"«A"},{"g":"senhora"},{"g":"saiu.»"}],"plain":true},
+{"ref":"동 카스무후 47장.2","trans":"","words":[{"g":"--Está"},{"g":"bom,"},{"g":"acabou,"},{"g":"disso"},{"g":"eu"},{"g":"finalmente;"},{"g":"mas,"},{"g":"explique-me"},{"g":"só"},{"g":"uma"},{"g":"cousa,"},{"g":"porque"},{"g":"é"},{"g":"que"},{"g":"você"},{"g":"me"},{"g":"perguntou"},{"g":"se"},{"g":"eu"},{"g":"tinha"},{"g":"medo"},{"g":"de"},{"g":"apanhar?"}],"plain":true},
+{"ref":"동 카스무후 47장.3","trans":"","words":[{"g":"--Não"},{"g":"foi"},{"g":"por"},{"g":"nada,"},{"g":"respondeu"},{"g":"Capitú,"},{"g":"depois"},{"g":"de"},{"g":"alguma"},{"g":"hesitação..."}],"plain":true},
+{"ref":"동 카스무후 47장.4","trans":"","words":[{"g":"Para"},{"g":"que"},{"g":"bolir"},{"g":"nisso?"}],"plain":true},
+{"ref":"동 카스무후 47장.5","trans":"","words":[{"g":"--Diga"},{"g":"sempre."}],"plain":true},
+{"ref":"동 카스무후 47장.6","trans":"","words":[{"g":"Foi"},{"g":"por"},{"g":"causa"},{"g":"do"},{"g":"seminario?"}],"plain":true},
+{"ref":"동 카스무후 47장.7","trans":"","words":[{"g":"--Foi;"},{"g":"ouvi"},{"g":"dizer"},{"g":"que"},{"g":"lá"},{"g":"dão"},{"g":"pancada..."}],"plain":true},
+{"ref":"동 카스무후 47장.8","trans":"","words":[{"g":"Não?"}],"plain":true},
+{"ref":"동 카스무후 47장.9","trans":"","words":[{"g":"Eu"},{"g":"tambem"},{"g":"não"},{"g":"creio."}],"plain":true},
+{"ref":"동 카스무후 47장.10","trans":"","words":[{"g":"A"},{"g":"explicação"},{"g":"agradou-me;"},{"g":"não"},{"g":"tinha"},{"g":"outra."}],"plain":true},
+{"ref":"동 카스무후 47장.11","trans":"","words":[{"g":"Se,"},{"g":"como"},{"g":"penso,"},{"g":"Capitú"},{"g":"não"},{"g":"disse"},{"g":"a"},{"g":"verdade,"},{"g":"força"},{"g":"é"},{"g":"reconhecer"},{"g":"que"},{"g":"não"},{"g":"podia"},{"g":"dizel-a,"},{"g":"e"},{"g":"a"},{"g":"mentira"},{"g":"é"},{"g":"dessas"},{"g":"creadas"},{"g":"que"},{"g":"se"},{"g":"dão"},{"g":"pressa"},{"g":"em"},{"g":"responder"},{"g":"ás"},{"g":"visitas"},{"g":"que"},{"g":"«a"},{"g":"senhora"},{"g":"saiu»,"},{"g":"quando"},{"g":"a"},{"g":"senhora"},{"g":"não"},{"g":"quer"},{"g":"falar"},{"g":"a"},{"g":"ninguem."}],"plain":true},
+{"ref":"동 카스무후 47장.12","trans":"","words":[{"g":"Ha"},{"g":"nessa"},{"g":"cumplicidade"},{"g":"um"},{"g":"gosto"},{"g":"particular;"},{"g":"o"},{"g":"peccado"},{"g":"em"},{"g":"commum"},{"g":"eguala"},{"g":"por"},{"g":"instantes"},{"g":"a"},{"g":"condição"},{"g":"das"},{"g":"pessoas,"},{"g":"não"},{"g":"contando"},{"g":"o"},{"g":"prazer"},{"g":"que"},{"g":"dá"},{"g":"a"},{"g":"cara"},{"g":"das"},{"g":"visitas"},{"g":"enganadas,"},{"g":"e"},{"g":"as"},{"g":"costas"},{"g":"com"},{"g":"que"},{"g":"ellas"},{"g":"descem..."}],"plain":true},
+{"ref":"동 카스무후 47장.13","trans":"","words":[{"g":"A"},{"g":"verdade"},{"g":"não"},{"g":"saiu,"},{"g":"ficou"},{"g":"em"},{"g":"casa,"},{"g":"no"},{"g":"coração"},{"g":"de"},{"g":"Capitú,"},{"g":"cochilando"},{"g":"o"},{"g":"seu"},{"g":"arrependimento."}],"plain":true},
+{"ref":"동 카스무후 47장.14","trans":"","words":[{"g":"E"},{"g":"eu"},{"g":"não"},{"g":"desci"},{"g":"triste"},{"g":"nem"},{"g":"zangado;"},{"g":"achei"},{"g":"a"},{"g":"creada"},{"g":"galante,"},{"g":"appetecivel,"},{"g":"melhor"},{"g":"que"},{"g":"a"},{"g":"ama."}],"plain":true},
+{"ref":"동 카스무후 47장.15","trans":"","words":[{"g":"As"},{"g":"andorinhas"},{"g":"vinham"},{"g":"agora"},{"g":"em"},{"g":"sentido"},{"g":"contrario,"},{"g":"ou"},{"g":"não"},{"g":"seriam"},{"g":"as"},{"g":"mesmas."}],"plain":true},
+{"ref":"동 카스무후 47장.16","trans":"","words":[{"g":"Nós"},{"g":"é"},{"g":"que"},{"g":"eramos"},{"g":"os"},{"g":"mesmos;"},{"g":"alli"},{"g":"ficámos"},{"g":"sommando"},{"g":"as"},{"g":"nossas"},{"g":"illusões,"},{"g":"os"},{"g":"nossos"},{"g":"temores,"},{"g":"começando"},{"g":"já"},{"g":"a"},{"g":"sommar"},{"g":"as"},{"g":"nossas"},{"g":"saudades."}],"plain":true}
+];

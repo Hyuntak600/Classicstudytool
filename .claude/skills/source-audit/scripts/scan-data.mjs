@@ -3,7 +3,7 @@
 //  ③ 닫는 따옴표 겹침  ④ 파일 권 번호와 ref 권 번호가 다른 행(ref를 고치면 메모·내 번역 키가 바뀌므로 마이그레이션 필요)
 import fs from 'node:fs'; import path from 'node:path';
 const D = process.argv[2] || 'data', only = process.argv[3]; const GR = '[\\u0370-\\u03FF\\u1F00-\\u1FFF]';
-const G_BAD = { greek: /[A-Za-z가-힣ㄱ-ㆎ]/, latin: /[Ͱ-Ͽἀ-῿가-힣]/, romance: /[Ͱ-Ͽἀ-῿가-힣]/, hebrew: /[A-Za-zͰ-Ͽἀ-῿가-힣]/, chinese: /[가-힣]/ };
+const G_BAD = { greek: /[A-Za-z가-힣ㄱ-ㆎ]/, latin: /[Ͱ-Ͽἀ-῿가-힣]/, spanish: /[Ͱ-Ͽἀ-῿가-힣]/, portuguese: /[Ͱ-Ͽἀ-῿가-힣]/, hebrew: /[A-Za-zͰ-Ͽἀ-῿가-힣]/, chinese: /[가-힣]/ };
 const INSIDE = new RegExp(GR + '[A-Za-z\\uAC00-\\uD7A3]+' + GR), LATMIX = new RegExp(GR + '[A-Za-z]|[A-Za-z]' + GR), JUNK = /\b(inheritdoc|undefined|null|NaN)\b/;
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.js') ? [path.join(d, e.name)] : []);
 const hit = { g: [], dict: [], quote: [], ref: [] }; const cnt = {};
