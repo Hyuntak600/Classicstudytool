@@ -40,6 +40,10 @@ SENTENCE_END_RE = re.compile(r"([。！？][」』》〉）\]\"'’”]*)")
 PUNCT_CHARS = set("，、；：。！？「」『』《》〈〉（）()[]\"'’”‘“·—…．.︰﹔")
 OPENING_QUOTES = set("「『《〈（([‘“")
 INLINE_NOTE_RE = re.compile(r"〈[^〉]*〉")
+# 위키문헌 화면에서 딸려 오는 것들: 각주 번호 [一], 주석본 링크(註疏·註釋版), 후한서 이현 주석 문단(注[一]… / 注)
+FOOTNOTE_MARK_RE = re.compile(r"[\[［][一二三四五六七八九十百零]+[\]］]")
+NAV_ARTIFACTS = {"註疏", "註釋版", "注釋版", "注疏", "注"}
+COMMENTARY_PARA_RE = re.compile(r"^注\s*[\[［]")
 LUNYU_NUM_PREFIX_RE = re.compile(r"^[一二三四五六七八九十百零]+之[一二三四五六七八九十百零]+\s*")
 
 SUNZI_CHAPTERS = [
@@ -343,11 +347,16 @@ def fetch_page_html(candidates: list[str], user_agent: str) -> str:
 
 
 def clean_paragraph(text: str, strip_lunyu_prefix: bool = False) -> str:
+    if COMMENTARY_PARA_RE.match(text.strip()):
+        return ""
     cleaned = INLINE_NOTE_RE.sub("", text)
+    cleaned = FOOTNOTE_MARK_RE.sub("", cleaned)
     cleaned = re.sub(r"^〈[^〉]*$", "", cleaned)
     if strip_lunyu_prefix:
         cleaned = LUNYU_NUM_PREFIX_RE.sub("", cleaned)
     cleaned = re.sub(r"\s+", "", cleaned)
+    if cleaned in NAV_ARTIFACTS:
+        return ""
     return cleaned.strip()
 
 
