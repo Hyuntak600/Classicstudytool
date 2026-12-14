@@ -1,0 +1,41 @@
+# 사이트 배포: 공개 파일만 public/ 에 모아(scripts/build_public.mjs) GitHub Pages 로 올린다.
+# 저장소 전체를 그대로 올리면 BUSINESS.md·CLAUDE.md·scripts/ 같은 내부 파일이 공개된다.
+# 쓰려면 저장소 Settings → Pages → Source 를 "GitHub Actions" 로 바꾼다.
+# 도메인: 저장소 Settings → Secrets and variables → Actions → Variables 에 SITE_URL (끝에 / 없이). 없으면 github.io 주소.
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 공개 파일 모으기
+        run: node scripts/build_public.mjs
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://hyuntak600.github.io/Classicstudytool' }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4
