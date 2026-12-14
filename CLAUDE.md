@@ -77,7 +77,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 > 원칙: **1단계 ①~④를 하나씩, 이번 주 안에 배포 버튼부터 누른다.** 전부 한꺼번에 하지 않는다.
 
 ### 1단계 — 인프라 & 검색 등록
-1. Cloudflare Pages 무료 배포 (정적, 빌드 없음, 출력 디렉터리 = 프로젝트 루트)
+1. Cloudflare Pages 무료 배포. 빌드 명령 `node scripts/build_public.mjs`, 출력 디렉터리 `public`, 환경 변수 `SITE_URL`=실제 도메인. 이 스크립트가 공개 파일만 모으고 robots.txt·sitemap.xml·canonical 을 만든다(저장소 루트를 그대로 올리면 BUSINESS.md·CLAUDE.md·scripts/ 가 공개된다). 공개 목록을 바꿀 때는 스크립트의 PAGES/FILES/DIRS 를 고친다
 2. 개인 도메인 연결, HTTPS 강제
 3. Cloudflare 무료 봇 차단 활성화 (Bot Fight Mode 등 무료 범위 안에서). 정상 검색봇(Googlebot)이 막히지 않는지 반드시 확인
 4. `sitemap.xml`, `robots.txt` 작성 → Google Search Console 등록·사이트맵 제출

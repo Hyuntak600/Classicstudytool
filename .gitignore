@@ -16,3 +16,6 @@ data/**/*.tmp.json
 .DS_Store
 Thumbs.db
 node_modules/
+
+# 공개 배포 폴더(scripts/build_public.mjs 가 만든다)
+public/
