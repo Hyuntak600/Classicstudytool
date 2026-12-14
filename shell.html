@@ -3976,6 +3976,11 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   #aiOverlay .ai-vf-gh { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border-soft); }
   #aiOverlay .ai-vf-gh input { flex: 1 1 14em; min-width: 0; height: var(--ai-h); padding: 0 10px; border: 1px solid var(--border); border-radius: var(--ai-r); background: var(--card-bg); color: var(--text); font-size: 12.5px; }
 </style>
+<style id="sj-apo-css">/* 외경이 든 장 칸: 점선 테두리 + 아래 작은 표시 */
+.mac-tile.apo,.mac-tile.apo-part{position:relative;border-style:dashed!important}
+.mac-tile.apo{opacity:.72}
+.mac-tile.apo::after,.mac-tile.apo-part::after{content:"외경";position:absolute;left:0;right:0;bottom:1px;font-size:9px;line-height:1;letter-spacing:0;opacity:.75;pointer-events:none;bottom:5px}
+.mac-tile.apo-part::after{content:"일부"}</style>
 <style id="sj-boot-css">/* 첫 화면: 새 디자인이 다 입혀질 때까지 서재를 그리지 않는다(읽는 동안 수천 칸을 여러 번 배치하던 시간도 아낌). 닫힌 칸 안은 열 때까지 배치하지 않는다 — 이 규칙은 문서 끝의 같은 규칙보다 먼저 읽혀야 효과가 있다 */
 html:not(.sj-ready) #view-hub .bookshelf{display:none}
 html:not(.sj-ready) #view-hub>*{visibility:hidden}
@@ -8943,6 +8948,14 @@ async function openBookFromFile(workKey, book, workName, tile) {
   }
 }
 
+// 개신교 정경(66권) 밖의 외경이 들어 있는 장: 장 칸에 표시만 한다(본문은 그대로). all = 장 전체, 문자열 = 일부(어느 절인지)
+const APOCRYPHA_CH = {
+  lxxesther: { 1: '1:1 앞 모르드개의 꿈(부가 A)', 3: '3:13 뒤 왕의 첫 조서(부가 B)', 4: '4:17 뒤 모르드개·에스더의 기도(부가 C)', 5: '5:1–2 왕 앞에 선 에스더(부가 D)', 8: '8:12 뒤 왕의 둘째 조서(부가 E)', 10: '10:3 뒤 꿈 풀이(부가 F)' },
+  lxxdaniel: { 3: '3:24–90 아사랴의 기도와 세 젊은이의 노래' },
+  lxxpsalms: { 151: 'all' },
+  vgest: { 10: '10:4–13 모르드개의 꿈 풀이', 11: 'all', 12: 'all', 13: 'all', 14: 'all', 15: 'all', 16: 'all' },
+  vgdan: { 3: '3:24–90 아사랴의 기도와 세 젊은이의 노래', 13: 'all', 14: 'all' }
+};
 function buildBookGrid(containerId, total, readyViewMap, workName, accentKey) {
   const grid = document.getElementById(containerId);
   grid.innerHTML = '';
@@ -8965,6 +8978,8 @@ function buildBookGrid(containerId, total, readyViewMap, workName, accentKey) {
     tile.textContent = n;
     tile.setAttribute('aria-label', workName + ' ' + n + unit + (textOnly ? ' (원문)' : (isReady ? ' (학습 가능)' : ' (준비 중)')));
     tile.addEventListener('click', () => isReady ? showStudyView(readyViewMap[n]) : openBookFromFile(accentKey, n, workName, tile));
+    const apo = APOCRYPHA_CH[accentKey] && APOCRYPHA_CH[accentKey][n];
+    if (apo) { tile.classList.add(apo === 'all' ? 'apo' : 'apo-part'); tile.title = apo === 'all' ? '외경' : '일부 외경: ' + apo; tile.setAttribute('aria-label', tile.getAttribute('aria-label') + (apo === 'all' ? ' · 외경' : ' · 일부 외경')); }
     const hw = HAN_WORKS.find(w => w.key === accentKey) || ROM_WORKS.find(w => w.key === accentKey), part = (accentKey === 'sanguozhi' && { 1: '魏書 위서 1–30', 31: '蜀書 촉서 31–45', 46: '吳書 오서 46–65' }[n]) || (hw && hw.parts && hw.parts[n]);
     if (part) { const h = document.createElement('div'); h.textContent = part; h.style.cssText = 'grid-column:1/-1;flex-basis:100%;width:100%;font-size:13px;opacity:.7;margin-top:6px'; group.appendChild(h); }
     group.appendChild(tile);
