@@ -25,7 +25,7 @@ from pathlib import Path
 API_URL = "https://zh.wikisource.org/w/api.php"
 DEFAULT_USER_AGENT = "SeojaeDataBuilder/1.0 (https://zh.wikisource.org; contact@example.com)"
 BASE_DIR = Path(__file__).resolve().parent
-DEFAULT_OUT_DIR = BASE_DIR / "data" / "chinese"
+DEFAULT_OUT_DIR = (BASE_DIR / "data" / "hanmun") if (BASE_DIR / "data" / "hanmun").exists() or not (BASE_DIR / "data" / "chinese").exists() else (BASE_DIR / "data" / "chinese")
 
 # 문장 종결 부호 및 뒤따르는 닫는 괄호/따옴표
 SENTENCE_END_RE = re.compile(r"([。！？][」』》〉）\]\"'’”]*)")
@@ -241,7 +241,7 @@ def main():
     ap.add_argument("volumes", nargs="*", type=int, help="변환할 권 번호 (예: 7 8 92)")
     ap.add_argument("--range", nargs=2, type=int, metavar=("START", "END"), help="범위 지정 (예: --range 1 12)")
     ap.add_argument("--all", action="store_true", help="1~130권 전체 변환")
-    ap.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR, help="출력 폴더 (기본: ./data/chinese)")
+    ap.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR, help="출력 폴더 (기본: ./data/hanmun)")
     ap.add_argument("--delay", type=float, default=0.5, help="요청 간 대기 시간(초, 기본: 0.5)")
     ap.add_argument("--user-agent", default=DEFAULT_USER_AGENT, help="Wikimedia API 요청용 User-Agent")
     args = ap.parse_args()
