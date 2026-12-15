@@ -14670,16 +14670,17 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   HEB_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = '고전 히브리어'; UNIT[b.key] = b.unit; });
   HAN_WORKS.forEach(function (w) { NAME[w.key] = w.label; LANG[w.key] = '한문'; UNIT[w.key] = w.unit; });
   GNT_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = b.lang || '코이네 그리스어'; UNIT[b.key] = b.unit; });
+  if (typeof ROM_WORKS !== 'undefined') ROM_WORKS.forEach(function (w) { NAME[w.key] = w.label; LANG[w.key] = w.lang === 'pt' ? '포르투갈어' : '스페인어'; UNIT[w.key] = w.unit; });
   var BASE_T = document.title, BASE_D = (document.querySelector('meta[name="description"]') || {}).content || '';
   function viewOf(wk, bk) { var c = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (x) { return x.workKey === wk && String(x.book) === String(bk); })[0]; return c && c.viewId; }
   function chapOf(viewId) { return (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (x) { return x.viewId === viewId; })[0]; }
   function setMeta(sel, attr, v) { var e = document.querySelector(sel); if (e) e.setAttribute(attr, v); }
   window.SJ_route = function (viewId) {
     try {
-      var c = chapOf(viewId), t = BASE_T, d = BASE_D, path = '/shell.html', h = '';
+      var c = chapOf(viewId), t = BASE_T, d = BASE_D, path = '/shell', h = '';
       if (c) {
         var nm = NAME[c.workKey] || c.workKey, u = UNIT[c.workKey] || '권';
-        t = nm + ' ' + c.book + u + ' · 단어별 문법 분석 | 서재';
+        t = nm + ' ' + c.book + u + ' · 단어별 문법 분석 | Unstolen';
         d = nm + ' ' + c.book + u + ' — ' + (LANG[c.workKey] || '') + ' 원문을 단어별 문법 분석과 한국어 번역으로 읽는 학습 페이지입니다. 해설은 AI가 생성한 참고 자료입니다.';
         path = '/' + c.workKey + '/' + c.book + '/'; h = '#/' + c.workKey + '/' + c.book;
       }
@@ -14690,7 +14691,8 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   };
   function fromHash() {
     var m = /^#\/([a-z]+)\/(\d+)\/?$/.exec(location.hash); if (!m) return;
-    var v = viewOf(m[1], m[2]); if (v && typeof showView === 'function') { ensureStudyView(v); if (document.getElementById(v)) showView(v); }
+    var v = viewOf(m[1], m[2]); if (v && typeof showView === 'function') { ensureStudyView(v); if (document.getElementById(v)) (typeof showStudyView === 'function' ? showStudyView : showView)(v); }   // showStudyView 라야 처음 여는 권의 데이터를 읽는다
+    else if (!v && typeof openBookFromFile === 'function' && typeof EXTRA_WORKS !== 'undefined' && EXTRA_WORKS[m[1]]) openBookFromFile(m[1], +m[2], EXTRA_WORKS[m[1]].grid[2]);   // 아직 한 번도 안 연 권(정적 페이지의 '앱에서 읽기')
   }
   window.addEventListener('load', function () { setTimeout(fromHash, 0); });
   window.addEventListener('hashchange', fromHash);

@@ -95,7 +95,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 
 ### 3단계 — 시각화 & 바이럴
 - `graph.json` 기반 핵심 고전·성경 개념 연결망 시각화 페이지 (Claude Code graphify 스킬 사용). 별도 정적 페이지로 추가, 메인 앱은 건드리지 않는다.
-- SEO 정적 페이지: 데이터 JSON → 행/단어별 정적 HTML 자동 생성 스크립트.
+- SEO 정적 페이지 ✓(2026-12-15): `scripts/build_seo_pages.mjs`가 배포 때 `/library/`, `/<작품>/`, `/<작품>/<권>/` 를 만든다(build_public.mjs 가 부름, sitemap 포함). 작품 목록은 `data/catalog.json` — **작품·권을 새로 등록하면 `node scripts/dump_catalog.mjs`(헤드리스 Edge로 shell.html 의 실제 목록을 읽음)를 다시 돌려 커밋**. 번역도 분석도 없는 원문만의 장은 `noindex,follow`, 사이트맵에서 뺀다.
 - 1~2월 신학기 시즌에 맞춰 레딧(r/latin, r/AncientGreek, r/languagelearning)과 15초 화면 녹화 숏폼(틱톡·릴스) 홍보. 각 커뮤니티의 자기홍보 규칙을 먼저 읽을 것.
 
 ### 4단계 — Pro 유료 플랜 (일 방문자 1,000명 돌파 **후** 도입)

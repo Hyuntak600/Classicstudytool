@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildSeoPages } from './build_seo_pages.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'public');
@@ -39,15 +40,19 @@ for (const [dir, ok, skip] of DIRS) {
   })(dir);
 }
 
-// canonical: 자리표시 도메인을 실제 도메인으로. (shell.html 안의 SITE 변수는 그대로 둔다 — 바꾸면
-// 아직 없는 /iliad/1/ 같은 정적 주소로 canonical 이 바뀐다)
+// 정적 SEO 페이지(/library/, /<작품>/, /<작품>/<권>/). 앱 화면의 canonical 이 이 주소를 가리킨다
+const seo = buildSeoPages({ root: ROOT, out: OUT, site: SITE });
+console.log(`정적 페이지 ${seo.pages}개 (${(seo.bytes / 1e6).toFixed(1)}MB), 그중 원문만이라 색인 안 함 ${seo.thin}개`);
+
+// canonical: 자리표시 도메인을 실제 도메인으로. 앱의 작품·권 화면은 위 정적 주소를 canonical 로 쓴다(sj-route-js 의 SITE)
 if (SITE) {
   const fix = (f, from, to) => { const p = path.join(OUT, f); const s = fs.readFileSync(p, 'utf8'); if (!s.includes(from)) { console.warn('canonical 못 찾음:', f); return; } fs.writeFileSync(p, s.replace(from, to)); };
   fix('shell.html', 'href="https://YOUR-DOMAIN.example/shell.html"', `href="${SITE}/shell"`);
   fix('index.html', 'rel="canonical" href="shell.html"', `rel="canonical" href="${SITE}/shell"`);
+  fix('shell.html', "var SITE = 'https://YOUR-DOMAIN.example';", `var SITE = '${SITE}';`);
   const today = new Date().toISOString().slice(0, 10);
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + INDEXED.map(u => `  <url><loc>${SITE}/${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n');
+    + INDEXED.concat(seo.urls).map(u => `  <url><loc>${SITE}/${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n');
 } else {
   console.warn('SITE_URL 이 없어 canonical·sitemap.xml 을 만들지 않았습니다.');
 }
