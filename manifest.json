@@ -1,6 +1,6 @@
 {
-  "name": "서재 · 고전 원문 학습 도구",
-  "short_name": "서재",
+  "name": "Unstolen · 고전 원문 학습 도구",
+  "short_name": "Unstolen",
   "description": "고전 원문을 단어별 문법 분석과 함께 읽는 학습 도구",
   "start_url": "./shell.html",
   "scope": "./",

@@ -98,7 +98,7 @@
 
 #### 1단계: 출시 준비 (1~2주)
 1. 도메인 구입 → Actions 변수 SITE_URL 설정 → HTTPS 강제 확인
-2. 사이트 이름 하나로 통일: Unstolen인지 서재인지 (CLAUDE.md, 페이지 제목, 앱 이름 manifest 등)
+2. ✓ 브랜드 Unstolen으로 확정(2026-12-15): 정책 페이지 6종·manifest 이름 바꿈. "서재"는 앱 안 책장 화면 이름으로만
 3. contact 이메일, Ko-fi 주소를 실제 값으로 채움. Amazon은 가입이 된 다음에
 4. about.html 출처 표의 [확인] 칸 마감: 엘 시드 판본, 변신 이야기 14권, 삼국지, 위키문헌 링크 재확인
 5. 약관(terms)·환불(refund)은 Pro 전까지 noindex 유지, 개인정보 문구를 실제 호스팅·도메인 기준으로 고침
