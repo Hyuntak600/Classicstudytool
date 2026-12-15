@@ -3976,13 +3976,12 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   #aiOverlay .ai-vf-gh { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border-soft); }
   #aiOverlay .ai-vf-gh input { flex: 1 1 14em; min-width: 0; height: var(--ai-h); padding: 0 10px; border: 1px solid var(--border); border-radius: var(--ai-r); background: var(--card-bg); color: var(--text); font-size: 12.5px; }
 </style>
-<style id="sj-apo-css">/* 외경이 든 장 칸: 점선 테두리 + 아래 작은 표시 */
-.mac-tile.apo,.mac-tile.apo-part{position:relative;border-style:dashed!important}
-.mac-tile.apo{opacity:.72}
-.mac-tile.apo::after,.mac-tile.apo-part::after{content:"외경";position:absolute;left:0;right:0;bottom:1px;font-size:9px;line-height:1;letter-spacing:0;opacity:.75;pointer-events:none;bottom:5px}
-.mac-tile.apo-part::after{content:"일부"}
-.mac-tile.lxx-plus{position:relative;border-style:dotted!important}
-.mac-tile.lxx-plus::after{content:"70인";position:absolute;left:0;right:0;bottom:5px;font-size:9px;line-height:1;letter-spacing:0;opacity:.75;pointer-events:none}</style>
+<style id="sj-apo-css">/* 외경·70인역 부가가 든 장 칸: 숫자 오른쪽 위 작은 점. 설명은 칸 아래 한 줄(.apo-note) */
+.mac-tile.apo,.mac-tile.apo-part,.mac-tile.lxx-plus{position:relative}
+.mac-tile.apo::after,.mac-tile.apo-part::after,.mac-tile.lxx-plus::after{content:"";position:absolute;top:6px;right:6px;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.45;pointer-events:none}
+.mac-tile.apo{color:var(--sub,#777)}
+.apo-note{margin:8px 2px 0;font-size:12px;color:var(--sub,#777)}
+.apo-note::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.6;margin-right:6px;vertical-align:middle}</style>
 <style id="sj-boot-css">/* 첫 화면: 새 디자인이 다 입혀질 때까지 서재를 그리지 않는다(읽는 동안 수천 칸을 여러 번 배치하던 시간도 아낌). 닫힌 칸 안은 열 때까지 배치하지 않는다 — 이 규칙은 문서 끝의 같은 규칙보다 먼저 읽혀야 효과가 있다 */
 html:not(.sj-ready) #view-hub .bookshelf{display:none}
 html:not(.sj-ready) #view-hub>*{visibility:hidden}
@@ -9009,6 +9008,11 @@ function buildBookGrid(containerId, total, readyViewMap, workName, accentKey) {
     group.appendChild(tile);
   }
   picker.appendChild(group);
+  if (group.querySelector('.apo, .apo-part, .lxx-plus')) {   // 외경 등이 든 장이 있으면 한 줄 설명
+    const note = document.createElement('p'); note.className = 'apo-note';
+    note.textContent = group.querySelector('.lxx-plus') ? '히브리어 본문에 없고 70인역에만 있는 부분이 든 장' : '외경이 들어 있는 장';
+    picker.appendChild(note);
+  }
   grid.appendChild(picker);
 
   const summaryEl = document.getElementById(containerId.replace(/Grid$/, 'ReadySummary'));
@@ -15275,6 +15279,8 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   background:linear-gradient(rgba(18,12,6,.8),rgba(18,12,6,0));color:#EBDDB8;font-family:var(--serif);font-size:10.5px;font-style:normal;font-weight:400;line-height:1.35;opacity:0;transition:opacity .3s}
 #view-hub .bookshelf .book-row .shelf-head:hover::after,#view-hub .bookshelf .book-row .shelf-head:focus-visible::after,#view-hub .bookshelf .book-row .shelf.open>.shelf-head::after{opacity:1}
 #view-hub .shelf .shelf-head::after{content:attr(data-cap) !important}
+/* 한문 책만 빨간 띠로 남던 옛 규칙을 덮어 다른 책과 같게 */
+#view-hub .bookshelf .book-row :is(#shelfSanguo,#shelfSanguozhi,.han-shelf) .shelf-head::after{background:linear-gradient(rgba(18,12,6,.8),rgba(18,12,6,0));color:#EBDDB8;border:0}
 #view-hub .shelf .shelf-head:not([data-cap])::after{content:none !important}
 #view-hub .bookshelf .book-row .shelf.open>.shelf-head{outline:2px solid var(--uv-on-dark);outline-offset:-7px}
 
