@@ -91,6 +91,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 - 작품 추가 순서: **성경 전체(SBLGNT 헬라어 · OSHB 히브리어) → 삼국지(한문) → 변신 이야기(라틴어) → 엘 시드 → 우스 루지아다스**
   - 새 언어/작품마다 먼저 **데이터 생성 프롬프트 규격**(신약 헬라어·히브리어 성경용)을 만들고, `WORKS_WITH_*`, `LINE_COUNTS`, `STUDY_CHAPTERS`, `VOCAB_LINE_SOURCES`, 폰트 클래스에 등록한다.
   - **라이선스:** SBLGNT(SBL & Faithlife)와 OSHB의 현재 이용 조건을 **직접 확인**하고 `about.html`에 출처·조건을 정확히 적는다. 확인 전에 추측으로 적지 않는다.
+- **화면 문구 번역 ✓(2026-12-15)**: ko·en·zh-Hans·zh-Hant·es·pt·ru·de·fr·it. shell.html 문구는 한국어 그대로 두고, `sj-i18n-boot`(머리)가 `?lang=` → `localStorage.uiLang` → 브라우저 언어 순으로 고른 뒤 `i18n/<언어>.js` 를 읽고, `sj-i18n-js`(끝)가 그려진 글자를 사전으로 바꾼다(원문·번역·해설 칸은 안 건드림). 메뉴 ⋯ 맨 위에 언어 선택. **UI 문구를 새로 넣거나 바꾸면** `node scripts/i18n_harvest.mjs`(→ `i18n/keys.json`) → 빠진 키를 `i18n/<언어>.json` 9개에 채움 → `node scripts/i18n_build.mjs`(→ `.js`, 자리표시 `{n}` 검사) → 셋 다 커밋. 숫자 뒤에 붙는 조각(" words")은 서양어에서 앞 공백, 순수 단위("개")는 빈 문자열.
 - 다국어 URL 분리: `/ko/`(기본), `/en/`, `/es/`, `/pt/`, `/ja/`, `/de/`. UI 문구와 해설 언어를 분리하고 `hreflang`을 단다. 해설 데이터는 언어별로 따로 생성(번역본은 정확성 검수 표시).
 
 ### 3단계 — 시각화 & 바이럴
