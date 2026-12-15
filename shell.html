@@ -15643,6 +15643,159 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   else { var cs = document.createElement('script'); cs.src = 'data/coverage.js'; cs.onload = cvAll; document.head.appendChild(cs); }
 })();
 </script>
+<style id="sj-study-css">
+/* 워크시트 인쇄 · 문맥 복습 · 스캔션 기호 (sj-study-js) */
+.sj-scan{display:flex;gap:4px;margin:0 0 4px}
+.sj-scan button{min-width:32px;height:28px;padding:0 8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:15px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols";cursor:pointer}
+.sj-scan button:hover{background:var(--bg-alt)}
+#sjPrintDlg,#sjRecall{position:fixed;inset:0;z-index:9000;display:flex;align-items:center;justify-content:center;background:rgba(20,16,10,.35);padding:16px}
+#sjPrintDlg .box,#sjRecall .box{width:min(520px,100%);max-height:88vh;overflow:auto;background:var(--bg);color:var(--text-main);border-radius:14px;padding:20px 20px 16px;box-shadow:0 12px 40px rgba(0,0,0,.18)}
+#sjPrintDlg h2,#sjRecall h2{margin:0 0 12px;font:500 18px/1.3 var(--serif)}
+#sjPrintDlg label{display:inline-flex;align-items:center;gap:6px;margin:0 12px 10px 0;font-size:14px}
+#sjPrintDlg input[type=number]{width:5.5em;padding:6px 8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main)}
+.sj-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:12px}
+.sj-row button{padding:8px 16px;border:1px solid var(--border);border-radius:999px;background:var(--bg);color:var(--text-main);font-size:14px;cursor:pointer}
+.sj-row button.pri{background:var(--text-main);color:var(--bg);border-color:var(--text-main)}
+#sjRecall .ctx{font:20px/1.8 var(--serif);margin:6px 0 4px}
+#sjRecall .ctx b{border-bottom:2px solid currentColor;font-weight:600}
+#sjRecall .cite{font-size:12px;color:var(--text-sub)}
+#sjRecall .ans{margin-top:14px;padding-top:12px;border-top:1px solid var(--border);font-size:15px;line-height:1.6}
+#sjRecall .ans small{display:block;color:var(--text-sub);margin-top:4px}
+#sjRecall .count{font-size:12px;color:var(--text-sub);margin-bottom:8px}
+#sjPrint{display:none}
+@media print{
+  html.sj-printing body>*:not(#sjPrint){display:none!important}
+  html.sj-printing #sjPrint{display:block;color:#000;background:#fff;font-size:12pt}
+  #sjPrint h1{font:600 16pt/1.3 serif;margin:0 0 2pt}
+  #sjPrint .meta{font:9pt/1.4 sans-serif;color:#555;margin:0 0 14pt}
+  #sjPrint .ln{break-inside:avoid;margin:0 0 6pt}
+  #sjPrint .ref{font:8.5pt sans-serif;color:#666}
+  #sjPrint .tx{font-size:15pt;line-height:1.9}
+  #sjPrint .tr{font-size:10pt;color:#333;margin-top:2pt}
+  #sjPrint .rule{height:calc(var(--n,2) * 24pt);background:repeating-linear-gradient(transparent 0 23pt,#bbb 23pt 24pt)}
+  @page{margin:16mm 15mm}
+}
+</style>
+<div id="sjPrint" aria-hidden="true"></div>
+<script id="sj-study-js">
+/* 학습 도구 3종. 원본 로직은 건드리지 않고 이벤트 위임·버튼 추가만 한다.
+   ① 워크시트 인쇄: 화면의 행은 보이는 것만 그려지므로(가상 스크롤) 데이터에서 바로 인쇄용 문서를 만든다. 히브리어는 dir=rtl 유지
+   ② 문맥 복습: 단어장 챕터 화면에서, 단어가 나온 원문 구절 속에서 뜻을 떠올린 뒤 확인
+   ③ 스캔션 기호: 메모·내 번역 입력창 위에 — ⏑ ‖ 삽입 */
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  function activeChapter() {
+    var v = $('.view.active.study-view'); if (!v) return null;
+    return STUDY_CHAPTERS.find(function (c) { return c.viewId === v.id; }) || null;
+  }
+  function isRtl(wk) { return wk === 'genesis' || (typeof HEB_BOOKS !== 'undefined' && HEB_BOOKS.some(function (b) { return b.key === wk; })); }
+  function gap(words) { return words && words[0] && /[\u3400-\u9fff\uf900-\ufaff]/.test(words[0].g || '') ? '' : ' '; }   // 한문은 띄우지 않는다
+  function close(id) { var d = document.getElementById(id); if (d) d.remove(); }
+
+  /* ① 워크시트 인쇄 */
+  function addPrintBtn(v) {
+    var cite = v && v.querySelector('.cite-open'); if (!cite || v.querySelector('.sj-print-open')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cite-open sj-print-open'; b.textContent = '워크시트 인쇄';
+    b.addEventListener('click', openPrint); cite.insertAdjacentElement('afterend', b);
+  }
+  async function openPrint() {
+    var ch = activeChapter(); if (!ch) return;
+    var lines = []; try { lines = await loadChapterData(ch.dataVar) || []; } catch (e) {}
+    if (!lines.length) { alert('이 권의 원문을 불러오지 못했어요.'); return; }
+    close('sjPrintDlg');
+    var d = document.createElement('div'); d.id = 'sjPrintDlg'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'sjPrintH');
+    d.innerHTML = '<div class="box"><h2 id="sjPrintH">워크시트 인쇄</h2>'
+      + '<label>처음 <input type="number" id="sjPA" min="1" max="' + lines.length + '" value="1"></label>'
+      + '<label>끝 <input type="number" id="sjPB" min="1" max="' + lines.length + '" value="' + Math.min(lines.length, 30) + '"></label><br>'
+      + '<label><input type="checkbox" id="sjPT"> 번역 같이</label>'
+      + '<label>필기 줄 <input type="number" id="sjPN" min="0" max="6" value="2"></label>'
+      + '<div class="sj-row"><button type="button" data-a="x">닫기</button><button type="button" class="pri" data-a="p">인쇄</button></div></div>';
+    d.addEventListener('click', function (e) {
+      var a = e.target.getAttribute && e.target.getAttribute('data-a');
+      if (e.target === d || a === 'x') close('sjPrintDlg');
+      if (a === 'p') { doPrint(ch, lines, +$('#sjPA').value || 1, +$('#sjPB').value || lines.length, $('#sjPT').checked, Math.max(0, Math.min(6, +$('#sjPN').value || 0))); close('sjPrintDlg'); }
+    });
+    document.body.appendChild(d); $('#sjPA').focus();
+  }
+  function doPrint(ch, lines, a, b, withTrans, n) {
+    if (a > b) { var t = a; a = b; b = t; }
+    var v = document.getElementById(ch.viewId), h = v && v.querySelector('h1'), rtl = isRtl(ch.workKey);
+    var w0 = v && v.querySelector('.line-block:not(.dehyd) .word, .line-block:not(.dehyd) [class*="word"]'), font = w0 ? getComputedStyle(w0).fontFamily : 'serif';
+    var out = '<h1>' + esc(h ? h.textContent.replace(/\s+/g, ' ').trim() : '') + '</h1><p class="meta">' + esc(fmtRef(lines[a - 1].ref, ch.workKey, ch.book)) + ' – ' + esc(fmtRef(lines[b - 1].ref, ch.workKey, ch.book)) + ' · Unstolen</p>';
+    for (var i = a - 1; i < b && i < lines.length; i++) {
+      var l = lines[i], txt = (l.words || []).map(function (w) { return w.g; }).join(gap(l.words)).normalize('NFC');
+      out += '<div class="ln"><div class="ref">' + esc(fmtRef(l.ref, ch.workKey, ch.book)) + '</div><div class="tx" dir="' + (rtl ? 'rtl' : 'ltr') + '" style="font-family:' + esc(font) + '">' + esc(txt) + '</div>'
+        + (withTrans && l.trans ? '<div class="tr">' + esc(l.trans) + '</div>' : '') + (n ? '<div class="rule" style="--n:' + n + '"></div>' : '') + '</div>';
+    }
+    var p = $('#sjPrint'); p.innerHTML = out;
+    document.documentElement.classList.add('sj-printing');
+    var done = function () { document.documentElement.classList.remove('sj-printing'); p.innerHTML = ''; window.removeEventListener('afterprint', done); };
+    window.addEventListener('afterprint', done);
+    setTimeout(function () { window.print(); setTimeout(done, 1500); }, 60);
+  }
+  if (typeof showStudyView === 'function') {
+    var sv0 = showStudyView;
+    window.showStudyView = showStudyView = function (viewId) { var r = sv0.apply(this, arguments); addPrintBtn(document.getElementById(viewId)); return r; };
+  }
+
+  /* ② 문맥 복습 */
+  function addRecallBtn() {
+    var q = $('#vocabQuizBtn'); if (!q || $('#sjRecallBtn')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.id = 'sjRecallBtn'; b.className = q.className; b.textContent = '문맥 복습';
+    b.addEventListener('click', openRecall); q.insertAdjacentElement('afterend', b);
+  }
+  async function openRecall() {
+    var st = vocabWordsViewState || {}, items = (st.list || []).slice(); if (!items.length) { alert('이 권에 저장한 단어가 없어요.'); return; }
+    var vn = VOCAB_LINE_SOURCES[st.workKey] && VOCAB_LINE_SOURCES[st.workKey][st.book], lines = [];
+    try { if (vn) lines = await loadChapterData(vn) || []; } catch (e) {}
+    var byRef = {}; lines.forEach(function (l) { byRef[l.ref] = l; });
+    for (var i = items.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = items[i]; items[i] = items[j]; items[j] = t; }
+    var k = 0, shown = false, rtl = isRtl(st.workKey);
+    close('sjRecall');
+    var d = document.createElement('div'); d.id = 'sjRecall'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'sjRecallH');
+    document.body.appendChild(d);
+    function draw() {
+      var it = items[k], ln = byRef[it.ref], ctx;
+      if (ln) ctx = (ln.words || []).map(function (w, i) { var g = esc(String(w.g).normalize('NFC')); return i === it.wIdx ? '<b>' + g + '</b>' : g; }).join(gap(ln.words));
+      else ctx = '<b>' + esc(it.g) + '</b>';
+      var ans = shown ? '<div class="ans"><b>' + esc(it.lemma || it.g) + '</b> — ' + esc(it.gloss_kr || '') + (it.gloss_en ? ' (' + esc(it.gloss_en) + ')' : '')
+        + '<small>' + esc([it.pos, it.parse].filter(Boolean).join(' · ')) + '</small>' + (ln && ln.trans ? '<small>' + esc(ln.trans) + '</small>' : '') + '</div>' : '';
+      d.innerHTML = '<div class="box"><h2 id="sjRecallH">문맥 복습</h2><div class="count">' + (k + 1) + ' / ' + items.length + '</div>'
+        + '<div class="ctx" dir="' + (rtl ? 'rtl' : 'ltr') + '">' + ctx + '</div><div class="cite">' + esc(fmtRef(it.ref, st.workKey, st.book)) + '</div>' + ans
+        + '<div class="sj-row"><button type="button" data-a="x">닫기</button>' + (shown ? '<button type="button" class="pri" data-a="n">' + (k + 1 < items.length ? '다음' : '처음부터') + '</button>' : '<button type="button" class="pri" data-a="s">뜻 보기</button>') + '</div></div>';
+      var f = d.querySelector('.pri'); if (f) f.focus();
+    }
+    d.addEventListener('click', function (e) {
+      var a = e.target.getAttribute && e.target.getAttribute('data-a');
+      if (e.target === d || a === 'x') { close('sjRecall'); return; }
+      if (a === 's') { shown = true; draw(); }
+      if (a === 'n') { shown = false; k = (k + 1) % items.length; draw(); }
+    });
+    draw();
+  }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close('sjRecall'); close('sjPrintDlg'); } });
+  addRecallBtn();
+
+  /* ③ 스캔션 기호 */
+  var MARKS = [['—', '장음'], ['⏑', '단음'], ['‖', '휴지']];
+  document.addEventListener('focusin', function (e) {
+    var ta = e.target; if (!ta || ta.tagName !== 'TEXTAREA' || !(ta.classList.contains('memo-box') || ta.closest('.mt-grow'))) return;
+    var host = ta.closest('.mt-grow') || ta; if (host.previousElementSibling && host.previousElementSibling.classList.contains('sj-scan')) return;
+    var bar = document.createElement('div'); bar.className = 'sj-scan'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', '운율 기호');
+    MARKS.forEach(function (m) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = m[0]; b.title = m[1] + ' ' + m[0]; b.setAttribute('aria-label', m[1]);
+      b.addEventListener('mousedown', function (ev) { ev.preventDefault(); });   // 입력창 포커스 유지
+      b.addEventListener('click', function () {
+        var s = ta.selectionStart, en = ta.selectionEnd; ta.setRangeText(m[0], s, en, 'end'); ta.focus();
+        ta.dispatchEvent(new Event('input', { bubbles: true }));
+      });
+      bar.appendChild(b);
+    });
+    host.parentNode.insertBefore(bar, host);
+  });
+})();
+</script>
 <script id="sj-boot-ready">document.documentElement.classList.add('sj-ready')</script>
 </body>
 </html>
