@@ -51,7 +51,7 @@ for (const s of plan) {
   }
   for (const a of s.actions || []) {
     if (typeof a === 'number') { await sleep(a); continue; }
-    const r = await ev(a); if (r !== undefined && r !== null) console.log(`  [${s.name}] ${String(r).slice(0, 300)}`);
+    const r = await ev(a); if (r !== undefined && r !== null) console.log(`  [${s.name}] ${String(r).slice(0, +(process.env.SHOT_MAX||300))}`);
   }
   const m = await pg.send('Page.getLayoutMetrics');
   const cs = m.result.cssContentSize || m.result.contentSize;

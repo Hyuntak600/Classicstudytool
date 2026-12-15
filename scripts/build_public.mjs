@@ -19,7 +19,8 @@ const PAGES = ['shell.html', 'index.html', 'about.html', 'privacy.html', 'contac
 const FILES = ['manifest.json', 'sw.js', 'classics_data_generation_prompt.md'];   // 규격 파일은 '정보 추가'가 불러 쓴다
 const DIRS = [
   ['data', /\.(js|json)$/i, /(^|\/)\.|\.tmp\.js$/],          // 원문 데이터. 숨김 파일(.cost-ledger 등)·임시 파일 제외
-  ['img', /\.(jpe?g|png|webp|svg|gif|ico|js)$/i, null],     // 그림과 covers.js. img/ 안의 .py 등은 제외
+  ['img', /\.(jpe?g|png|webp|svg|gif|ico|js)$/i, null],
+  ['i18n', /\.js$/i, null],                                 // 화면 문구 사전(i18n/<언어>.js). keys.json·<언어>.json 은 원본이라 올리지 않는다     // 그림과 covers.js. img/ 안의 .py 등은 제외
 ];
 // 색인할 주소(Cloudflare Pages 는 .html 을 뗀 주소로 보낸다). 초안 약관 3종은 noindex 라 넣지 않는다
 const INDEXED = ['shell', 'about', 'privacy', 'contact'];

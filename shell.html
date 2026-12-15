@@ -3987,6 +3987,27 @@ html:not(.sj-ready) #view-hub .bookshelf{display:none}
 html:not(.sj-ready) #view-hub>*{visibility:hidden}
 #view-hub .shelf:not(.open):not(.uv-closing)>.shelf-body,#view-hub .lang:not(.open):not(.uv-closing)>.lang-body{content-visibility:hidden}</style>
 <script>document.addEventListener('DOMContentLoaded',function(){document.documentElement.classList.add('sj-ready')})</script>
+<script id="sj-i18n-boot">
+/* 화면 언어: ?lang= → 저장한 선택(uiLang) → 브라우저 언어. 한국어가 아니면 사전(i18n/<언어>.js)을 첫 그리기 전에 읽는다. 번역은 body 끝 sj-i18n-js */
+(function () {
+  var L = ['ko', 'en', 'zh-Hans', 'zh-Hant', 'es', 'pt', 'ru', 'de', 'fr', 'it'];
+  function pick(t) {
+    t = String(t || '').toLowerCase(); if (!t) return '';
+    if (/^zh/.test(t)) return /hant|tw|hk|mo/.test(t) ? 'zh-Hant' : 'zh-Hans';
+    var b = t.split('-')[0]; return L.indexOf(b) >= 0 ? b : '';
+  }
+  var q = (location.search.match(/[?&]lang=([\w-]+)/) || [])[1], lang = '';
+  for (var i = 0; i < L.length; i++) if (q && L[i].toLowerCase() === q.toLowerCase()) lang = L[i];
+  if (lang) try { localStorage.setItem('uiLang', lang); } catch (e) {}
+  if (!lang) try { lang = localStorage.getItem('uiLang') || ''; } catch (e) {}
+  if (L.indexOf(lang) < 0) { lang = ''; var nl = navigator.languages || [navigator.language]; for (var j = 0; j < nl.length && !lang; j++) lang = pick(nl[j]); }
+  if (!lang) lang = 'en';   // 지원하지 않는 언어의 브라우저는 영어로
+  window.UI_LANG = lang;
+  document.documentElement.lang = lang;
+  document.documentElement.setAttribute('data-ui', lang);
+  if (lang !== 'ko') document.write('<script src="i18n/' + lang + '.js"><\/script>');
+})();
+</script>
 </head>
 <body>
 <script>
@@ -15796,6 +15817,103 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
     });
     host.parentNode.insertBefore(bar, host);
   });
+})();
+</script>
+<style id="sj-i18n-css">
+/* 다른 언어 화면: 한문 편명의 한글 독음은 숨기고 한자만 */
+html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj-ch-title small{display:none}
+.sj-lang-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sj-lang-row select{font:inherit;font-size:14px;padding:4px 6px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main)}
+</style>
+<script id="sj-i18n-js">
+/* 화면 문구 번역. shell.html 의 문구는 그대로 두고, 그려진 글자(텍스트·placeholder·title·aria-label)를 사전으로 바꾼다.
+   사전 키는 scripts/i18n_harvest.mjs 가 모은 한국어 문구(i18n/keys.json), 값은 i18n/<언어>.json → i18n/<언어>.js.
+   찾는 순서: ① 그대로 ② 숫자를 {0}{1}…로 바꾼 틀 ③ ' · '로 나눈 조각마다 ④ "이름 숫자단위"(마태복음 5장) ⑤ "이름: 값"
+   원문·번역·해설 같은 내용(.trans-box·.field-val·.gloss·원문 단어·입력칸)은 건드리지 않는다. */
+(function () {
+  'use strict';
+  var LANG = window.UI_LANG || 'ko';
+  var NAMES = { ko: '한국어', en: 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文', es: 'Español', pt: 'Português', ru: 'Русский', de: 'Deutsch', fr: 'Français', it: 'Italiano' };
+  var LABEL = { ko: '언어', en: 'Language', 'zh-Hans': '语言', 'zh-Hant': '語言', es: 'Idioma', pt: 'Idioma', ru: 'Язык', de: 'Sprache', fr: 'Langue', it: 'Lingua' };
+
+  function addSwitcher() {
+    var menu = document.getElementById('navMoreMenu'); if (!menu || document.getElementById('sjLangSel')) return;
+    var row = document.createElement('div'); row.className = 'nav-more-row sj-lang-row';
+    var lab = document.createElement('label'); lab.htmlFor = 'sjLangSel'; lab.textContent = LABEL[LANG] || 'Language'; lab.setAttribute('data-noi18n', '');
+    var sel = document.createElement('select'); sel.id = 'sjLangSel'; sel.setAttribute('data-noi18n', '');
+    Object.keys(NAMES).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = NAMES[k]; o.lang = k; if (k === LANG) o.selected = true; sel.appendChild(o); });
+    sel.addEventListener('change', function () {
+      try { localStorage.setItem('uiLang', sel.value); } catch (e) {}
+      location.href = location.pathname + location.search.replace(/([?&])lang=[\w-]+&?/, '$1').replace(/[?&]$/, '') + location.hash;
+    });
+    row.appendChild(lab); row.appendChild(sel); menu.insertBefore(row, menu.firstChild);
+  }
+  window.SJ_setLang = function (l) { try { localStorage.setItem('uiLang', l); } catch (e) {} location.reload(); };
+
+  var D = (window.__I18N || {})[LANG];
+  if (LANG !== 'ko' && !D) { LANG = window.UI_LANG = 'ko'; document.documentElement.lang = 'ko'; document.documentElement.setAttribute('data-ui', 'ko'); }   // 사전을 못 읽으면 한국어로
+  if (LANG === 'ko') { addSwitcher(); return; }
+
+  var H = /[가-힣]/, NUM = /(?<!\d)\d+(?:[.,:]\d+)*(?![\d인])/g, cache = new Map();
+  var UNIT = /^(.+?) (\d+)(장|권|편|회|막|칸타르)$/, REF = /^(.+?) (\d+[:.]\d+(?:[–-]\d+)?)$/, TAIL = /^(.+?) (\d+)$/;
+  function fill(tpl, nums) { return tpl.replace(/\{(\d+)\}/g, function (_, i) { return nums[+i] != null ? nums[+i] : ''; }); }
+  function tr(s) {
+    if (!H.test(s)) return null;
+    if (cache.has(s)) return cache.get(s);
+    var r = null, t = s.trim(), m;
+    if (D[t] != null) r = D[t];
+    if (r == null) { var nums = t.match(NUM); if (nums) { var k = 0, tpl = t.replace(NUM, function () { return '{' + (k++) + '}'; }); if (D[tpl] != null) r = fill(D[tpl], nums); } }
+    if (r == null && t.indexOf(' · ') > 0) { var ok = false, seg = t.split(' · ').map(function (p) { var x = tr(p); if (x != null) ok = true; return x != null ? x : p; }); if (ok) r = seg.join(' · '); }
+    if (r == null && (m = /^(.+?) 외 (\d+)(권|개|건)$/.exec(t)) && D['외 {0}'] != null) { var nm = H.test(m[1]) ? tr(m[1]) : m[1]; r = (nm != null ? nm : m[1]) + fill(D['외 {0}'], [m[2]]); }   // "창세기 외 38권" = 창세기와 38권 더
+    if (r == null && (m = UNIT.exec(t))) { var a = tr(m[1]), u = D['{0}' + m[3]]; if (a != null || u != null) r = (a != null ? a : m[1]) + ' ' + (u != null ? fill(u, [m[2]]) : m[2] + m[3]); }
+    if (r == null && (m = REF.exec(t) || TAIL.exec(t))) { var b = tr(m[1]); if (b != null) r = b + ' ' + m[2]; }
+    if (r == null && (m = /^([^:：]{1,24})[:：]\s*(.+)$/.exec(t))) { var c = D[m[1].trim()]; if (c != null) r = c + ': ' + m[2]; }
+    if (r == null && /\d/.test(t)) {   // ⑥ 숫자 앞뒤로 이어 붙인 조각: "12개 행을 추가했어요" → "12" + "개 행을 추가했어요"의 번역
+      var hit = false, out = t.split(/((?<!\d)\d+(?:[.,:]\d+)*)/).map(function (p) { if (!H.test(p)) return p; var q = p.trim(), x = D[q]; if (x == null) return p; hit = true; return p.slice(0, p.indexOf(q)) + x + p.slice(p.indexOf(q) + q.length); });
+      if (hit) r = out.join('');
+    }
+    if (r != null && t !== s) r = s.slice(0, s.indexOf(t)) + r + s.slice(s.indexOf(t) + t.length);   // 앞뒤 공백 유지
+    cache.set(s, r);
+    return r;
+  }
+  window.SJ_t = function (s) { var r = tr(String(s)); return r != null ? r : s; };
+
+  var SKIP = '.trans-box,.field-val,.gloss,.word-greek,textarea,script,style,noscript,[data-noi18n],[lang]:not(html):not(option),[contenteditable="true"]';
+  var ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
+  function doText(n) { var p = n.parentElement; if (!p || p.closest(SKIP)) return; var r = tr(n.nodeValue); if (r != null && r !== n.nodeValue) n.nodeValue = r; }
+  function doAttrs(el) {
+    if (el.closest && el.closest('[data-noi18n]')) return;
+    for (var i = 0; i < ATTRS.length; i++) { var v = el.getAttribute(ATTRS[i]); if (v && H.test(v)) { var r = tr(v); if (r != null) el.setAttribute(ATTRS[i], r); } }
+  }
+  function walk(root) {
+    if (!root) return;
+    if (root.nodeType === 3) { doText(root); return; }
+    if (root.nodeType !== 1 || root.closest(SKIP)) return;
+    doAttrs(root);
+    var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, {
+      acceptNode: function (n) { return n.nodeType === 1 && n.matches(SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; } });
+    for (var n; (n = tw.nextNode());) { if (n.nodeType === 3) { if (H.test(n.nodeValue)) doText(n); } else doAttrs(n); }
+  }
+  function title() { var r = tr(document.title); if (r != null) document.title = r; }
+
+  // 알림창 문구
+  ['alert', 'confirm', 'prompt'].forEach(function (f) { var o = window[f]; if (typeof o !== 'function') return; window[f] = function (msg) { var a = [].slice.call(arguments); if (typeof msg === 'string') a[0] = String(msg).split('\n').map(window.SJ_t).join('\n'); return o.apply(window, a); }; });
+
+  var pending = new Set(), sched = false;
+  function flush() { sched = false; var list = Array.from(pending); pending.clear(); list.forEach(function (n) { if (n.isConnected) walk(n); }); title(); }
+  new MutationObserver(function (ms) {
+    for (var i = 0; i < ms.length; i++) {
+      var m = ms[i];
+      if (m.type === 'childList') m.addedNodes.forEach(function (n) { pending.add(n); });
+      else if (m.type === 'characterData') pending.add(m.target);
+      else if (m.type === 'attributes' && m.target.getAttribute(m.attributeName) && H.test(m.target.getAttribute(m.attributeName))) pending.add(m.target);
+    }
+    if (pending.size && !sched) { sched = true; Promise.resolve().then(flush); }
+  }).observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS });
+  new MutationObserver(title).observe(document.querySelector('title') || document.head, { childList: true, characterData: true, subtree: true });
+
+  addSwitcher();
+  walk(document.body); title();
 })();
 </script>
 <script id="sj-boot-ready">document.documentElement.classList.add('sj-ready')</script>
