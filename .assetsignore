@@ -1,0 +1,23 @@
+# Cloudflare(Wrangler)가 저장소 뿌리를 그대로 정적 파일로 올릴 때 빼는 목록(안전망).
+# 정상 배포는 build_public.mjs 가 만든 public/ 만 올린다. 이 파일은 그 설정이 빠졌을 때 내부 파일이 공개되는 걸 막는다.
+.git
+.github
+.claude
+.env*
+.gitignore
+.graphifyignore
+.assetsignore
+*.md
+!classics_data_generation_prompt.md
+*.py
+*.txt
+!robots.txt
+*.mjs
+*.cjs
+herodotus-*
+scripts
+design
+graphify-out
+__pycache__
+covers.html
+node_modules
