@@ -114,8 +114,8 @@ export function buildSeoPages({ root, out, site }) {
       const n = c.book, label = `${w.title} ${n}${unit}`;
       const analyzed = rows.some(r => r.words.some(x => x.gloss_kr || x.meaning));
       const firstTr = (rows.find(r => r.trans) || {}).trans || '';
-      // 번역도 분석도 없는 원문만의 장은 공개 원문과 똑같은 얇은 페이지라 색인하지 않는다(따라가기는 허용). 번역·분석이 붙으면 저절로 색인된다
-      const noindex = !firstTr && !analyzed; if (noindex) thin++;
+      const noindex = false;   // 원문만 있는 장도 색인한다(운영자 결정 2026-12-15: 광고 없이 검색 유입이 목표, 원문 자체가 내용)
+      if (!firstTr && !analyzed) thin++;
       const title = `${label} 원문${firstTr ? '·번역' : ''}${analyzed ? '·단어 분석' : ''} | Unstolen`;
       const desc = (firstTr ? `${label}: ${firstTr}`.slice(0, 120) + '… ' : '') + `${w.langName} 원문${analyzed ? '을 단어별 문법 분석과 함께' : '을'} 읽는 학습 페이지.`;
       const lines = rows.map(r => {

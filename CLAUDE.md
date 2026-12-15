@@ -3,7 +3,7 @@
 > **브랜드는 Unstolen** (운영자 결정, 2026-12-15). 공개 페이지·제목·manifest·정책 문서의 서비스 이름은 Unstolen. "서재"는 앱 안의 책장(허브) 화면 이름으로만 쓴다(예: "서재로 가기"). 한국어 조사는 받침 있는 말로: Unstolen은/이/을.
 
 고전·성경 1차 사료를 **단어별 문법 분석**과 함께 읽는 학습 웹앱. 사용자 중심·공부 중심이 원칙이다.
-수익 목표: 광고(AdSense) → 일 방문자 1,000명 돌파 후 Pro 구독.
+수익 목표: **광고(AdSense)는 하지 않는다**(운영자 결정 2026-12-15). 목표는 검색 유입 → Pro 구독(결제 수단 미정). 원문만 있는 장도 원문 자체가 내용이므로 색인·공개하고, 해설이 없어도 메모·내 번역은 열어 둔다.
 운영자는 호주(멜버른) 거주, 한국어 사용자. **대화·주석·커밋 메시지는 한국어**로 한다.
 
 ## 1. 기술 스택 (확정)
@@ -83,7 +83,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 2. 개인 도메인 연결, HTTPS 강제
 3. Cloudflare 무료 봇 차단 활성화 (Bot Fight Mode 등 무료 범위 안에서). 정상 검색봇(Googlebot)이 막히지 않는지 반드시 확인
 4. `sitemap.xml`, `robots.txt` 작성 → Google Search Console 등록·사이트맵 제출
-5. Google AdSense 승인 신청 (정책 페이지 3종 선행 완료). 정산 계좌는 호주 AUD 계좌 연결 — 지급 통화·세금 정보 요건은 AdSense 안내를 직접 확인할 것
+5. ~~Google AdSense 승인 신청~~ — 하지 않기로 함(2026-12-15). 아래 문장은 기록용. (정책 페이지 3종 선행 완료). 정산 계좌는 호주 AUD 계좌 연결 — 지급 통화·세금 정보 요건은 AdSense 안내를 직접 확인할 것
 - **알려진 장애물:** 현재 SPA + 인라인 데이터 + `index.html` 리다이렉트 구조라 크롤러가 볼 URL이 거의 없다. 사이트맵에 넣을 **정적 URL 생성**이 사실상 선행 과제다(3단계 "SEO 정적 페이지"와 연결). AdSense 승인에도 불리할 수 있다.
 - `sw.js`(해제용)와 `manifest.json`의 `start_url`·아이콘 경로가 배포 경로에서 깨지지 않는지 확인.
 
@@ -95,7 +95,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 
 ### 3단계 — 시각화 & 바이럴
 - `graph.json` 기반 핵심 고전·성경 개념 연결망 시각화 페이지 (Claude Code graphify 스킬 사용). 별도 정적 페이지로 추가, 메인 앱은 건드리지 않는다.
-- SEO 정적 페이지 ✓(2026-12-15): `scripts/build_seo_pages.mjs`가 배포 때 `/library/`, `/<작품>/`, `/<작품>/<권>/` 를 만든다(build_public.mjs 가 부름, sitemap 포함). 작품 목록은 `data/catalog.json` — **작품·권을 새로 등록하면 `node scripts/dump_catalog.mjs`(헤드리스 Edge로 shell.html 의 실제 목록을 읽음)를 다시 돌려 커밋**. 번역도 분석도 없는 원문만의 장은 `noindex,follow`, 사이트맵에서 뺀다.
+- SEO 정적 페이지 ✓(2026-12-15): `scripts/build_seo_pages.mjs`가 배포 때 `/library/`, `/<작품>/`, `/<작품>/<권>/` 를 만든다(build_public.mjs 가 부름, sitemap 포함). 작품 목록은 `data/catalog.json` — **작품·권을 새로 등록하면 `node scripts/dump_catalog.mjs`(헤드리스 Edge로 shell.html 의 실제 목록을 읽음)를 다시 돌려 커밋**. 원문만 있는 장도 색인한다(광고 없이 검색 유입이 목표 — 운영자 결정).
 - 1~2월 신학기 시즌에 맞춰 레딧(r/latin, r/AncientGreek, r/languagelearning)과 15초 화면 녹화 숏폼(틱톡·릴스) 홍보. 각 커뮤니티의 자기홍보 규칙을 먼저 읽을 것.
 
 ### 4단계 — Pro 유료 플랜 (일 방문자 1,000명 돌파 **후** 도입)

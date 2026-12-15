@@ -6107,7 +6107,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
     html =
       '<p class="word-greek">' + w.g + '</p>' +
       '<div class="pos-vocab-row">' +
-      (w.lemma || w.pos ? '<p class="meta">기본형: ' + (w.lemma || '-') + ' · ' + (w.pos || '-') + '</p>' : '<p class="meta">아직 분석 전이에요 — 정보 추가에서 ‘코딩’을 하면 채워져요</p>') +
+      (w.lemma || w.pos ? '<p class="meta">기본형: ' + (w.lemma || '-') + ' · ' + (w.pos || '-') + '</p>' : '') +
       '<div class="vocab-actions"><button class="vocab-save-btn" type="button"></button></div>' +
       '</div>' +
       (w.parse ? '<p class="meta">' + w.parse + '</p>' : '') +
@@ -9589,7 +9589,7 @@ HEB_BOOKS.forEach(b => {
     font: null, hebrewSelectId: 'hebrewFontSelect' + N, pending: true,
     tpl: () => HEB_BASE_HTML.replace('id="view-genesis1"', 'id="' + id + '"').replace(/Genesis1/g, N).replace(/hebrewFontSelect/g, 'hebrewFontSelect' + N)
       .replace('<h1>창세기 ', '<h1>' + b.label + ' ').replace('>1장</span>', '>1' + b.unit + '</span>')
-      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기(RTL) · 단어별 해설은 순서대로 추가 중입니다</p>') });
+      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기(RTL)</p>') });
   EXTRA_WORKS[b.key] = { name: b.name, tmpl: 'lines' + N, unit: n => n + b.unit, grid: [b.key + 'Grid', b.counts.length, b.label] };
 });
 GNT_BOOKS.forEach(b => {
@@ -9601,11 +9601,11 @@ GNT_BOOKS.forEach(b => {
     tpl: () => b.lat ? LAT_BASE_HTML.replace('id="view-meta14"', 'id="' + id + '"').replace('class="view study-view"', 'class="view study-view lat-view"')
       .replace(/Meta14/g, N).replace(/latinFontSelect14/g, 'latinFontSelect' + N).replace('UnifrakturMaguntia (고딕체, 기본)', 'EB Garamond (기본)')
       .replace('<h1>변신 이야기 ', '<h1>' + b.label + ' ').replace('>14권</span>', '>1' + b.unit + '</span>')
-      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기 · 본문 ' + b.note + ' · 해설은 순서대로 추가 중</p>')
+      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기 · 본문 ' + b.note + '</p>')
     : GNT_BASE_HTML.replace('id="view-iliad6"', 'id="' + id + '"').replace('class="view study-view"', 'class="view study-view gnt-view"')
       .replace(/Iliad6/g, N).replace(/greekFontSelect6/g, 'greekFontSelect' + N)
       .replace('<h1>일리아드 ', '<h1>' + b.label + ' ').replace('>6권</span>', '>1' + b.unit + '</span>')
-      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기 · 본문 ' + (b.note || (b.lxx ? 'Brenton 70인역 (퍼블릭 도메인)' : 'OpenGNT (CC BY-SA 4.0)')) + ' · 해설은 순서대로 추가 중</p>') });
+      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기 · 본문 ' + (b.note || (b.lxx ? 'Brenton 70인역 (퍼블릭 도메인)' : 'OpenGNT (CC BY-SA 4.0)')) + '</p>') });
   EXTRA_WORKS[b.key] = { name: b.name, tmpl: 'lines' + N, unit: n => n + b.unit, grid: [b.key + 'Grid', b.counts.length, b.label] };
 });
 function ensureStudyView(viewId) {
@@ -9653,7 +9653,7 @@ function addExtraChapter(workKey, book, fromManifest) {
   if (document.getElementById(m(T0.viewId))) return null;
   const tplHtml = () => { let html = T.html.replace(/\b(id|for|aria-controls|aria-labelledby)="([^"]*)"/g, (all, a, v) => idMap[v] ? a + '="' + idMap[v] + '"' : all);
   html = html.replace(/(<span class="book-badge">)[^<]*(<\/span>)/, '$1' + W.unit(book) + '$2');
-  if (workKey === 'genesis' && book > 1) html = html.replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기(RTL) · 단어별 해설은 순서대로 추가 중입니다</p>');
+  if (workKey === 'genesis' && book > 1) html = html.replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기(RTL)</p>');
   return html; };
   ch = {
     dataVar: 'lines' + W.name + book, containerId: m(T0.containerId), viewId: m(T0.viewId), workKey, book,

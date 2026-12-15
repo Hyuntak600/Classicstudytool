@@ -42,7 +42,7 @@ for (const [dir, ok, skip] of DIRS) {
 
 // 정적 SEO 페이지(/library/, /<작품>/, /<작품>/<권>/). 앱 화면의 canonical 이 이 주소를 가리킨다
 const seo = buildSeoPages({ root: ROOT, out: OUT, site: SITE });
-console.log(`정적 페이지 ${seo.pages}개 (${(seo.bytes / 1e6).toFixed(1)}MB), 그중 원문만이라 색인 안 함 ${seo.thin}개`);
+console.log(`정적 페이지 ${seo.pages}개 (${(seo.bytes / 1e6).toFixed(1)}MB), 그중 원문만 있는 장 ${seo.thin}개`);
 
 // canonical: 자리표시 도메인을 실제 도메인으로. 앱의 작품·권 화면은 위 정적 주소를 canonical 로 쓴다(sj-route-js 의 SITE)
 if (SITE) {
