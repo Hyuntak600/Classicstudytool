@@ -19,7 +19,7 @@ const keys = new Map();   // 키 → 출처
 const add = (s, src) => {
   s = norm(s);
   if (!s || !HANGUL.test(s) || s.length > 160) return;
-  if (/[{};=<>]|=>|\(\)|\$\{|\\n|^\/\/|^\/\*/.test(s.replace(/\{\d+\}/g, ''))) return;   // 코드 조각({0} 틀은 허용)
+  if (/[{};=<>]|=>|\(\)|\$\{|\\n|^\/\/|^\/\*/.test(s.replace(/\{\d+\}/g, 'N'))) return;   // 코드 조각({0} 틀은 허용. '({0})' 가 빈 괄호 '()' 로 걸리지 않게 N 으로 바꿔 검사)
   if (/^[-–·•]\s/.test(s) || /^#/.test(s)) return;                   // 프롬프트 목록 줄
   if (!keys.has(s)) keys.set(s, src);
 };

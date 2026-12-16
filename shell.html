@@ -7299,7 +7299,7 @@ function openVocabWords(workKey, book, workLabel, chapterLabel) {
   const refreshReviewLabel = () => {
     const c = reviewCounts(list, workKey, book, vocabFlashState.direction);
     const opt = document.querySelector('#vocabFlashOrderSelect option[value="review"]');
-    if (opt) opt.textContent = '복습 순 (복습 ' + c.due + ' · 새 ' + c.fresh + ')';
+    if (opt) opt.textContent = SJ_f('복습 순 (복습 {0} · 새 {1})', c.due, c.fresh);
   };
   refreshReviewLabel();
   window.__refreshReviewLabel = refreshReviewLabel;
