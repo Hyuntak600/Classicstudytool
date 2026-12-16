@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildSeoPages } from './build_seo_pages.mjs';
+import { buildSearchIndex } from './build_search_index.mjs';
 import { translatePage, POLICY_PAGES } from './i18n_harvest_pages.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -19,7 +20,7 @@ const SITE = (process.env.SITE_URL || '').replace(/\/+$/, '');
 const PAGES = ['shell.html', 'index.html', 'about.html', 'privacy.html', 'contact.html', 'terms.html', 'refund.html', 'security.html'];
 const FILES = ['manifest.json', 'sw.js', 'classics_data_generation_prompt.md', 'policy.css'];   // policy.css: 정책 페이지 공통 스타일   // 규격 파일은 '정보 추가'가 불러 쓴다
 const DIRS = [
-  ['data', /\.(js|json)$/i, /(^|\/)\.|\.tmp\.js$/],          // 원문 데이터. 숨김 파일(.cost-ledger 등)·임시 파일 제외
+  ['data', /\.(js|json)$/i, /(^|\/)\.|\.tmp\.js$|\/_search\.js$/],   // 원문 데이터. 숨김 파일(.cost-ledger 등)·임시 파일·로컬 검색 색인 제외(색인은 아래에서 새로 만든다)
   ['img', /\.(jpe?g|png|webp|svg|gif|ico|js)$/i, null],
   ['i18n', /\.js$/i, null],                                 // 화면 문구 사전(i18n/<언어>.js). keys.json·<언어>.json·pages/ 는 원본이라 올리지 않는다
 ];
@@ -72,6 +73,9 @@ for (const f of POLICY_PAGES) {
 console.log(`정책 페이지 언어판 ${PLANGS.length * POLICY_PAGES.length}개` + (policyMiss.size ? ` — 번역 없는 문구 ${policyMiss.size}개: ` + [...policyMiss].slice(0, 8).join(' | ') : ''));
 
 // 정적 SEO 페이지(/library/, /<작품>/, /<작품>/<권>/). 앱 화면의 canonical 이 이 주소를 가리킨다
+// 빠른 검색 색인: 작품마다 data/<언어>/<작품>/_search.js (앱은 원문 대신 이것만 읽는다)
+n += buildSearchIndex({ root: ROOT, out: OUT }).works;
+
 const seo = buildSeoPages({ root: ROOT, out: OUT, site: SITE });
 console.log(`정적 페이지 ${seo.pages}개 (${(seo.bytes / 1e6).toFixed(1)}MB), 그중 원문만 있는 장 ${seo.thin}개`);
 console.log("  언어별: " + Object.entries(seo.perLang).map(([l, c]) => l + " " + c).join(" · "));

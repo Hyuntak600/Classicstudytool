@@ -154,6 +154,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 | 정책 페이지 6종(about·privacy·contact·terms·refund·security) | 원본 한국어 + `build_public.mjs` 가 `/<폴더>/` 언어판 생성, 공통 스타일 `policy.css` | 10개 |
 | 표지 그림·설명 | `img/covers/covers.js` → 서재 표지 캡션 + about 표지 출처 표 | 10개 |
 | 사이트맵·리디렉션 | `sitemap.xml`(색인) → `sitemap-core.xml`·`sitemap-chapters.xml`, `_redirects`, `robots.txt` | — |
+| 빠른 검색 색인 | `build_search_index.mjs` → `data/<언어>/<작품>/_search.js`. build_public 이 배포 때 public/ 에 새로 만든다(로컬 파일은 gitignore, 없으면 앱이 원문을 직접 읽음). 검색은 '이 작품'이 기본, '전체'는 눌렀을 때만 | — |
 
 ### 10.2 무엇을 바꿨나 → 같이 할 일
 - **앱 화면 문구(버튼·안내·메뉴)**: `node scripts/i18n_harvest.mjs` → 빠진 키를 `i18n/<언어>.json` 9개에 채움 → `node scripts/i18n_build.mjs`(빠진 키 0 확인). 번역은 짧게 — 메뉴 글자가 길면 휴대폰 머리말이 넘친다(프랑스어 "Aller à la Bibliothèque" 때문에 ⋯ 메뉴가 잘린 적 있음).
