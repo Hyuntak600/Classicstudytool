@@ -91,7 +91,7 @@
     var c = C[k]; if (!c.img) return;
     var what = [T(c.artist), c.title && Q[0] + T(c.title) + Q[1], T(c.year)].filter(Boolean).map(esc).join(', ');
     var tr = document.createElement('tr');
-    tr.innerHTML = '<td>' + esc(T(c.name)) + '</td><td>' + (c.source ? '<a href="' + esc(c.source) + '">' + what + '</a>' : what) + (c.license ? ' · ' + esc(c.license) : '') + '</td><td>' + esc(T(c.holder)) + '</td>';
+    tr.innerHTML = '<td>' + esc(T(c.name)) + '</td><td>' + (c.source ? '<a href="' + esc(c.source) + '">' + what + '</a>' : what) + (c.license ? ' · ' + esc(c.license === 'Public domain' && D && D['퍼블릭 도메인'] ? D['퍼블릭 도메인'] : c.license) : '') + '</td><td>' + esc(T(c.holder)) + '</td>';
     t.appendChild(tr);
   });
 })();

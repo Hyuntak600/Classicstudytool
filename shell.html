@@ -3822,10 +3822,21 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .site-header-inner { justify-content: flex-start; gap: 8px; }
   .site-header-inner .brand { margin-right: auto; }
   /* 3) 모바일 컨트롤 바: 글자가 …로 잘리던 것 → 줄바꿈으로 전부 보이게 */
+  /*    → (2026-12-16) 줄바꿈하면 버튼이 2~3줄로 뚱뚱해져 고정 바가 화면을 먹음. 한 줄 가로 스크롤 + 오른쪽 흐림, Aa 는 밖에 고정 (sj-ctl-js 가 .ctl-scroll 로 감쌈) */
+  .controls-row .ctl-scroll { display: contents; }
+  @media (max-width: 480px) { .study-view > .subtitle { display: none; } }   /* 휴대폰: 제목·권 표시로 충분, 설명 한 줄은 읽을 자리를 먹음 */
+  html.hdr-t1 .site-header-inner > .site-nav-link[onclick="showView('view-hub')"] { display: none; }
+  html.hdr-t2 .site-header-inner > .site-nav-link[onclick="openQuickSearch()"] { font-size: 0; width: 34px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
+  html.hdr-t2 .site-header-inner > .site-nav-link[onclick="openQuickSearch()"]::before { content: ""; width: 17px; height: 17px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l4.5 4.5'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l4.5 4.5'/%3E%3C/svg%3E") center/contain no-repeat; }
   @media (max-width: 480px) {
-    .controls-row { flex-wrap: wrap; row-gap: 6px; }
-    .controls-row { gap: 4px; }
-    .controls-row button:not(.font-pop-btn) { flex: 1 1 auto; overflow: visible; text-overflow: clip; white-space: nowrap; padding: 8px 6px; font-size: 11.5px; letter-spacing: -0.02em; }
+    .controls-row, .controls-row.sticky { flex-wrap: nowrap !important; gap: 6px; }
+    .controls-row .ctl-scroll { display: flex; gap: 6px; flex: 1 1 auto; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 2px 0;
+      -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
+    .controls-row .ctl-scroll.at-end { -webkit-mask-image: none; mask-image: none; }
+    .controls-row:has(> .ctl-scroll:not(.at-end)) > .font-pop::before { content: "›"; position: absolute; left: -15px; top: 50%; transform: translateY(-55%); font-size: 20px; line-height: 1; color: var(--text-sub); pointer-events: none; }   /* 옆으로 더 있다는 표시 */
+    .controls-row .ctl-scroll::-webkit-scrollbar { display: none; }
+    .controls-row .ctl-scroll > button { flex: none; overflow: visible; text-overflow: clip; white-space: nowrap; padding: 7px 12px; font-size: 12.5px; letter-spacing: -0.01em; }
+    .controls-row .font-pop { margin-left: 0; }
   }
   /* 4) 정보 추가 창: 상단 고정 줄이 위로 18px 떠서 어두운 띠가 보이던 것 */
   .ai-body > .ai-pick { top: -18px; }
@@ -3988,6 +3999,8 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 #view-hub .shelf:not(.open):not(.uv-closing)>.shelf-body,#view-hub .lang:not(.open):not(.uv-closing)>.lang-body{content-visibility:hidden}</style>
 <script>document.addEventListener('DOMContentLoaded',function(){document.documentElement.classList.add('sj-ready')})</script>
 <script id="sj-i18n-boot">
+/* SJ_f('{0} 단어장', 값…): 값을 끼워 넣는 문장은 이어 붙이지 말고 틀째 번역한다(조각으로 붙이면 번역기가 못 찾음). 값 안의 한국어도 SJ_t 로 옮긴다 */
+window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_t || function (x) { return x; }; return t(k).replace(/\{(\d)\}/g, function (_, i) { var v = a[+i]; return v == null ? '' : t(String(v)); }); };
 /* 화면 언어: ?lang= → 저장한 선택(uiLang) → 브라우저 언어. 한국어가 아니면 사전(i18n/<언어>.js)을 첫 그리기 전에 읽는다. 번역은 body 끝 sj-i18n-js */
 (function () {
   var L = ['ko', 'en', 'zh-Hans', 'zh-Hant', 'es', 'pt', 'ru', 'de', 'fr', 'it'];
@@ -4449,11 +4462,11 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-iliad1" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>일리아드 <span class="book-badge">1권</span></h1>
-  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화)</p>
 
   <div class="controls-row sticky">
-    <button id="transToggleIliad">번역 전체 보기</button>
-    <button id="myTransToggleIliad">내 번역 보기</button>
+    <button id="transToggleIliad" aria-pressed="false">번역</button>
+    <button id="myTransToggleIliad" aria-pressed="false">내 번역</button>
     <button id="closeAllInfoIliad" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
     <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
@@ -4488,11 +4501,11 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-iliad6" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>일리아드 <span class="book-badge">6권</span></h1>
-  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화)</p>
 
   <div class="controls-row sticky">
-    <button id="transToggleIliad6">번역 전체 보기</button>
-    <button id="myTransToggleIliad6">내 번역 보기</button>
+    <button id="transToggleIliad6" aria-pressed="false">번역</button>
+    <button id="myTransToggleIliad6" aria-pressed="false">내 번역</button>
     <button id="closeAllInfoIliad6" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
     <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
@@ -4527,11 +4540,11 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-iliad24" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>일리아드 <span class="book-badge">24권</span></h1>
-  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화)</p>
 
   <div class="controls-row sticky">
-    <button id="transToggleIliad24">번역 전체 보기</button>
-    <button id="myTransToggleIliad24">내 번역 보기</button>
+    <button id="transToggleIliad24" aria-pressed="false">번역</button>
+    <button id="myTransToggleIliad24" aria-pressed="false">내 번역</button>
     <button id="closeAllInfoIliad24" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
     <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
@@ -4566,11 +4579,11 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-meta1" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>변신 이야기 <span class="book-badge">1권</span></h1>
-  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화)</p>
 
   <div class="controls-row sticky">
-    <button id="transToggleMeta">번역 전체 보기</button>
-    <button id="myTransToggleMeta">내 번역 보기</button>
+    <button id="transToggleMeta" aria-pressed="false">번역</button>
+    <button id="myTransToggleMeta" aria-pressed="false">내 번역</button>
     <button id="closeAllInfoMeta" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
     <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
@@ -4604,11 +4617,11 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-meta14" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>변신 이야기 <span class="book-badge">14권</span></h1>
-  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격·시제·어미변화)</p>
 
   <div class="controls-row sticky">
-    <button id="transToggleMeta14">번역 전체 보기</button>
-    <button id="myTransToggleMeta14">내 번역 보기</button>
+    <button id="transToggleMeta14" aria-pressed="false">번역</button>
+    <button id="myTransToggleMeta14" aria-pressed="false">내 번역</button>
     <button id="closeAllInfoMeta14" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
     <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
@@ -4642,11 +4655,11 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-genesis1" class="view study-view heb-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>창세기 <span class="book-badge">1장</span></h1>
-  <p class="subtitle">원문 읽기(RTL) + 단어별 문법 분석(품사·어근·인칭·성·수) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기(RTL) + 단어별 문법 분석(품사·어근·인칭·성·수)</p>
 
   <div class="controls-row sticky">
-    <button id="transToggleGenesis1">번역 전체 보기</button>
-    <button id="myTransToggleGenesis1">내 번역 보기</button>
+    <button id="transToggleGenesis1" aria-pressed="false">번역</button>
+    <button id="myTransToggleGenesis1" aria-pressed="false">내 번역</button>
     <button id="closeAllInfoGenesis1" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
     <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
@@ -4680,11 +4693,11 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-cid1" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>엘 시드의 노래 <span class="book-badge">제1 칸타르</span></h1>
-  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격 소실기 고대 스페인어) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (격 소실기 고대 스페인어)</p>
 
   <div class="controls-row sticky">
-    <button id="transToggleCid1">번역 전체 보기</button>
-    <button id="myTransToggleCid1">내 번역 보기</button>
+    <button id="transToggleCid1" aria-pressed="false">번역</button>
+    <button id="myTransToggleCid1" aria-pressed="false">내 번역</button>
     <button id="closeAllInfoCid1" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
     <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
@@ -4718,11 +4731,11 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-lusiadas1" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>우스 루지아다스 <span class="book-badge">제1권</span></h1>
-  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (8행 옥타브 운율) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기 + 단어별 문법 분석 (8행 옥타브 운율)</p>
 
   <div class="controls-row sticky">
-    <button id="transToggleLusiadas1">번역 전체 보기</button>
-    <button id="myTransToggleLusiadas1">내 번역 보기</button>
+    <button id="transToggleLusiadas1" aria-pressed="false">번역</button>
+    <button id="myTransToggleLusiadas1" aria-pressed="false">내 번역</button>
     <button id="closeAllInfoLusiadas1" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
     <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
@@ -4756,11 +4769,11 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-sanguo1" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>삼국지연의 <span class="book-badge">제1회</span></h1>
-  <p class="subtitle">원문 읽기 + 글자·구절별 문법 분석 (한자문어) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기 + 글자·구절별 문법 분석 (한자문어)</p>
 
   <div class="controls-row sticky">
-    <button id="transToggleSanguo1">번역 전체 보기</button>
-    <button id="myTransToggleSanguo1">내 번역 보기</button>
+    <button id="transToggleSanguo1" aria-pressed="false">번역</button>
+    <button id="myTransToggleSanguo1" aria-pressed="false">내 번역</button>
     <button id="closeAllInfoSanguo1" aria-label="모든 단어 창 닫기"><span class="lbl-full">모든 단어 창 닫기</span><span class="lbl-short">모두 닫기</span></button>
     <button type="button" class="cite-open" onclick="SJ_openExport()">인용하기</button>
     <div class="font-pop">
@@ -6564,7 +6577,7 @@ function setupTransToggle(buttonId, containerId, showTransRef) {
   btn.addEventListener('click', () => {
     anchorReadingLine(containerId);
     showTransRef.value = !showTransRef.value;
-    btn.textContent = showTransRef.value ? '번역 전체 숨기기' : '번역 전체 보기';
+    btn.setAttribute('aria-pressed', String(showTransRef.value));   // 글자는 '번역' 그대로, 켜짐·꺼짐은 버튼 색으로
     btn.classList.toggle('active', showTransRef.value);
     document.querySelectorAll('#' + containerId + ' .trans-box').forEach(tb => {
       tb.classList.toggle('show', showTransRef.value);
@@ -6577,7 +6590,7 @@ function setupMyTransToggle(buttonId, containerId, showMyTransRef) {
   btn.addEventListener('click', () => {
     anchorReadingLine(containerId);
     showMyTransRef.value = !showMyTransRef.value;
-    btn.textContent = showMyTransRef.value ? '내 번역 숨기기' : '내 번역 보기';
+    btn.setAttribute('aria-pressed', String(showMyTransRef.value));
     btn.classList.toggle('active', showMyTransRef.value);
     document.querySelectorAll('#' + containerId + ' .my-trans-box').forEach(tb => {
       tb.classList.toggle('show', showMyTransRef.value);
@@ -6890,7 +6903,7 @@ function openVocabHome() {
 function openVocabChapters(workKey) {
   const work = VOCAB_WORKS.find(w => w.key === workKey);
   if (!work) return;
-  document.getElementById('vocabChaptersTitle').textContent = work.label + ' 단어장';
+  document.getElementById('vocabChaptersTitle').textContent = SJ_f('{0} 단어장', work.label);
   const container = document.getElementById('vocabChapterList');
   container.innerHTML = '';
   const data = loadVocabData();
@@ -7067,7 +7080,7 @@ function renderVocabWordRows(list, workKey, book) {
         '<span class="vocab-word-ref">' + fmtRef(item.ref, workKey, book) + '</span>' +
       '</button>' +
       '<button type="button" class="vocab-word-gloss vocab-word-toggle">' +
-        '<span class="vocab-word-toggle-icon"></span><span class="vocab-word-toggle-text">' + (item.gloss_kr || '') + glossEn + '</span>' +
+        '<span class="vocab-word-toggle-icon"></span><span class="vocab-word-toggle-text">' + ((window.UI_LANG || 'ko') !== 'ko' && item.gloss_en ? item.gloss_en : (item.gloss_kr || '') + glossEn) + '</span>' +
       '</button>';
     wireMemToggleRow(workKey, book, item, row);
     container.appendChild(row);
@@ -7123,7 +7136,7 @@ function wireMemToggleRow(workKey, book, item, row) {
 }
 
 function openVocabWords(workKey, book, workLabel, chapterLabel) {
-  document.getElementById('vocabWordsTitle').textContent = workLabel + ' ' + chapterLabel + ' 단어장';
+  document.getElementById('vocabWordsTitle').textContent = SJ_f('{0} {1} 단어장', workLabel, chapterLabel);
   const list = getVocabList(workKey, book).slice().sort((a, b) => a.savedAt - b.savedAt);
   document.getElementById('vocabWordsSubtitle').textContent = list.length + '개의 단어가 저장되어 있습니다.';
 
@@ -7131,7 +7144,7 @@ function openVocabWords(workKey, book, workLabel, chapterLabel) {
   const dirSelect = document.getElementById('vocabFlashDirSelect');
   dirSelect.querySelector('option[value="g2k"]').textContent = langLabel(workKey) + ' → 한국어';
   dirSelect.querySelector('option[value="k2g"]').textContent = '한국어 → ' + langLabel(workKey);
-  document.getElementById('vocabWordsSearchInput').placeholder = langLabel(workKey) + '·원형·뜻으로 검색';
+  document.getElementById('vocabWordsSearchInput').placeholder = SJ_f('{0}·원형·뜻으로 검색', langLabel(workKey));
 
   document.getElementById('vocabFlashControls').style.display = list.length === 0 ? 'none' : '';
   document.getElementById('vocabFlashDirSelect').value = vocabFlashState.direction;
@@ -7256,7 +7269,7 @@ function renderFlashModalCard() {
   const lang = langLabel(s.workKey);
   let label, mainText, answerText;
   if (s.direction === 'g2k') {
-    label = '이 ' + lang + ' 단어의 뜻은 무엇일까요?';
+    label = SJ_f('이 {0} 단어의 뜻은 무엇일까요?', lang);
     mainText = item.g;
     answerText = glossFull;
   } else {
@@ -7484,7 +7497,7 @@ function renderVocabRangeList() {
       '<span class="vocab-range-item-checkmark">✓</span>' +
       '<span class="vocab-range-item-num">' + (i + 1) + '</span>' +
       '<span class="vocab-range-item-g">' + item.g + '</span>' +
-      '<span class="vocab-range-item-gloss">' + (item.gloss_kr || '') + glossEn + '</span>' +
+      '<span class="vocab-range-item-gloss">' + glossFullText(item) + '</span>' +
       '<span class="vocab-range-item-ref">' + (vocabRangePickerState.ctx ? fmtRef(item.ref, vocabRangePickerState.ctx.workKey, vocabRangePickerState.ctx.book) : item.ref) + '</span>';
     container.appendChild(row);
   });
@@ -7839,7 +7852,7 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
   let fullList = allWords;
   const total = allWords.length;
 
-  document.getElementById('vocabQuizHomeTitle').textContent = workLabel + ' ' + chapterLabel + ' 시험보기';
+  document.getElementById('vocabQuizHomeTitle').textContent = SJ_f('{0} {1} 시험보기', workLabel, chapterLabel);
   document.getElementById('vocabQuizHomeSubtitle').textContent = '저장한 단어로 스스로 실력을 확인해보세요.';
 
   // "그리스어 → 한국어" 같은 방향 버튼 라벨을 이 작품의 실제 언어 이름으로 채우고,
@@ -8042,7 +8055,7 @@ function renderQuizQuestion() {
   const lang = langLabel(currentQuiz.workKey);
   let label, mainText, answerText;
   if (q.direction === 'g2k') {
-    label = '이 ' + lang + ' 단어의 뜻은 무엇일까요?';
+    label = SJ_f('이 {0} 단어의 뜻은 무엇일까요?', lang);
     mainText = w.g;
     answerText = glossFull;
   } else if (q.direction === 'parse') {
@@ -8399,6 +8412,7 @@ setupBetaCodeInput(document.getElementById('quizAnswerInput'));
 /* ---------- 책장 스파인 토글 ---------- */
 // 한국어 뜻 + (영어 뜻) 형태로 합쳐주는 공통 헬퍼 (플래시카드/시험 화면에서 공용으로 사용)
 function glossFullText(item) {
+  if ((window.UI_LANG || 'ko') !== 'ko' && item.gloss_en) return item.gloss_en;   // 한국어가 아닌 화면: 영어 뜻이 있으면 그것만 (없으면 한국어 뜻이라도)
   return (item.gloss_kr || '') + (item.gloss_en ? ' (' + item.gloss_en + ')' : '');
 }
 
@@ -8791,8 +8805,8 @@ const LANG_SHELVES = [
       { id: 'laVgAp', name: 'Apocrypha', ko: '외경', books: [] }   // 개신교 정경(66권) 밖: 따로 둔다
     ] }
   ] },
-  { id: 'langEs', name: 'Español clásico', code: 'es', books: ['shelfCid'] },
-  { id: 'langPt', name: 'Português clássico', code: 'pt', books: ['shelfLusiadas'] },
+  { id: 'langEs', name: 'Español Clásico', code: 'es', books: ['shelfCid'] },
+  { id: 'langPt', name: 'Português Clássico', code: 'pt', books: ['shelfLusiadas'] },
   { id: 'langZh', name: '漢字文語', code: 'zh-Hant', books: [], groups: [
     { id: 'zhWy', name: '文言文', ko: '문언문', books: ['shelfSanguozhi'] },
     { id: 'zhBh', name: '白話文', ko: '백화문', books: ['shelfSanguo'] },
@@ -9466,8 +9480,9 @@ function renderStorage() {
   const pct = Math.min(100, Math.round(u.total / limit * 100)), measured = LS_FREE_MEASURED != null;
   const set = (id, fn) => { const el = document.getElementById(id); if (el) fn(el); };
   set('stFill', el => { el.style.width = Math.max(1, pct) + '%'; el.className = 'st-fill' + (pct >= 95 ? ' bad' : pct >= 80 ? ' warn' : ''); });
-  set('stSummary', el => { el.textContent = '— ' + pct + '% 사용' + (measured ? '' : ' (추정)'); });
-  set('stText', el => { el.textContent = fmtSize(u.total) + ' 사용 / ' + (measured ? '약 ' + fmtSize(limit) + ' 중 ' + fmtSize(LS_FREE_MEASURED) + ' 남음' : '보통 약 5 MB까지 (정확히 재기로 확인)'); });
+  const T = (k, ...a) => (window.SJ_t ? window.SJ_t(k) : k).replace(/\{(\d)\}/g, (_, i) => a[i]);   // 숫자·크기를 끼워 넣는 문장은 틀째 번역한다
+  set('stSummary', el => { el.textContent = '— ' + T(measured ? '{0}% 사용' : '{0}% 사용 (추정)', pct); });
+  set('stText', el => { el.textContent = measured ? T('{0} 사용 / 약 {1} 중 {2} 남음', fmtSize(u.total), fmtSize(limit), fmtSize(LS_FREE_MEASURED)) : T('{0} 사용 / 보통 약 5 MB까지 (정확히 재기로 확인)', fmtSize(u.total)); });
   set('stList', el => {
     el.textContent = '';
     Object.keys(LS_CAT_LABEL).filter(c => u.by[c] > 0).sort((a, b) => u.by[b] - u.by[a]).forEach(c => {
@@ -15377,6 +15392,11 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   .site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn{min-height:44px}
   .sj-foot-nav a{display:inline-block;position:relative;padding:12px 2px;margin:-12px 0}
 }
+/* 아주 좁은 폰(360px 이하): 번역된 메뉴 글자(프랑스어·영어·독일어)가 길어 ⋯ 메뉴가 화면 밖으로 밀리지 않게 간격·글자를 줄인다 */
+@media (max-width:360px){
+  .site-header-inner{padding-left:6px!important;padding-right:6px!important;gap:0!important}
+  .site-header-inner>.site-nav-link{padding-left:6px!important;padding-right:6px!important;font-size:12.5px!important}
+}
 </style>
 <script id="sj-patch-unstolen-js">
 /* 언어 칸: 황금 분할 도형을 넣고 한국어 이름을 단다. 갈래: '한국어 이름 · 들어 있는 책'을 둘로 나눈다.
@@ -15624,8 +15644,9 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
       var n = +tile.textContent, name = list[n - 1]; if (!name || tile.querySelector('span')) return;
       tile.textContent = ''; var b = document.createElement('b'), s = document.createElement('span'), rd = READ[key] && READ[key][n - 1];
       b.textContent = n; s.textContent = name; s.lang = hanLang(key); tile.appendChild(b); tile.appendChild(s);
+      if ((window.UI_LANG || 'ko') !== 'ko') rd = '';   // 한국어 독음은 한국어 화면에서만
       if (rd) { var k = document.createElement('small'); k.textContent = rd; tile.appendChild(k); }
-      tile.setAttribute('aria-label', tile.getAttribute('aria-label') + ' ' + name + (rd ? ' ' + rd : ''));
+      tile.setAttribute('aria-label', tile.getAttribute('aria-label') + ' · ' + name + (rd ? ' ' + rd : ''));   // ' · ' 로 이어야 번역기가 앞부분을 따로 옮긴다
     });
   }
   function viewTitle(viewId) {
@@ -15733,7 +15754,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   /* ① 워크시트 인쇄 */
   function addPrintBtn(v) {
     var cite = v && v.querySelector('.cite-open'); if (!cite || v.querySelector('.sj-print-open')) return;
-    var b = document.createElement('button'); b.type = 'button'; b.className = 'cite-open sj-print-open'; b.textContent = '워크시트 인쇄';
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cite-open sj-print-open'; b.textContent = '인쇄'; b.title = '워크시트 인쇄';
     b.addEventListener('click', openPrint); cite.insertAdjacentElement('afterend', b);
   }
   async function openPrint() {
@@ -15839,6 +15860,35 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
 .sj-lang-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .sj-lang-row select{font:inherit;font-size:14px;padding:4px 6px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main)}
 </style>
+<script id="sj-ctl-js">
+/* 읽기 화면 컨트롤 줄: Aa(글꼴) 를 뺀 버튼을 .ctl-scroll 로 감싼다. 휴대폰에선 한 줄 가로 스크롤(CSS), 넓은 화면에선 display:contents 라 그대로.
+   나중에 들어오는 버튼(나란히·인쇄 등)도 MutationObserver 로 같은 칸에 옮긴다. Aa 팝오버가 스크롤 칸에 잘리지 않게 Aa 는 밖에 둔다. */
+(function () {
+  function wrap(row) {
+    var sc = row.querySelector(":scope > .ctl-scroll");
+    if (!sc) { sc = document.createElement("div"); sc.className = "ctl-scroll"; row.insertBefore(sc, row.firstChild); sc.addEventListener("scroll", function () { edge(sc); }, { passive: true }); if (window.ResizeObserver) new ResizeObserver(function () { edge(sc); }).observe(sc); }   // 숨은 화면에선 폭이 0 이라 보일 때 다시 잰다
+    Array.prototype.slice.call(row.children).forEach(function (el) { if (el !== sc && !el.classList.contains("font-pop")) sc.appendChild(el); });
+    edge(sc);
+  }
+  function edge(sc) { sc.classList.toggle("at-end", sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 4); }
+  function all() { document.querySelectorAll(".controls-row").forEach(wrap); }
+  var mo = new MutationObserver(function (ms) { var rows = new Set(); ms.forEach(function (m) { if (m.target.classList && m.target.classList.contains("controls-row")) rows.add(m.target); }); rows.forEach(wrap); });
+  function start() { all(); document.querySelectorAll(".controls-row").forEach(function (r) { mo.observe(r, { childList: true }); }); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+  window.addEventListener("resize", function () { document.querySelectorAll(".ctl-scroll").forEach(edge); });
+
+  /* 머리말: 언어에 따라 글자가 길어 로고가 "U…" 로 잘리던 것. 넘칠 때만 ① '서재로 가기' 숨김(로고가 같은 일) ② 검색을 돋보기로 */
+  var inner = document.querySelector(".site-header-inner");
+  function over() { var t = inner.querySelector(".brand-text"); return inner.scrollWidth > inner.clientWidth + 1 || (t && t.scrollWidth > t.clientWidth + 1); }
+  function fit() {
+    if (!inner) return; var h = document.documentElement;
+    h.classList.remove("hdr-t1", "hdr-t2");
+    if (over()) { h.classList.add("hdr-t1"); if (over()) h.classList.add("hdr-t2"); }
+  }
+  var ft = 0; function fitSoon() { clearTimeout(ft); ft = setTimeout(fit, 60); }
+  if (inner) { new MutationObserver(fitSoon).observe(inner, { childList: true, subtree: true, characterData: true }); window.addEventListener("resize", fitSoon); window.addEventListener("load", fitSoon); fitSoon(); }
+})();
+</script>
 <script id="sj-i18n-js">
 /* 화면 문구 번역. shell.html 의 문구는 그대로 두고, 그려진 글자(텍스트·placeholder·title·aria-label)를 사전으로 바꾼다.
    사전 키는 scripts/i18n_harvest.mjs 가 모은 한국어 문구(i18n/keys.json), 값은 i18n/<언어>.json → i18n/<언어>.js.
@@ -15855,6 +15905,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
     var row = document.createElement('div'); row.className = 'nav-more-row sj-lang-row';
     var lab = document.createElement('label'); lab.htmlFor = 'sjLangSel'; lab.textContent = LABEL[LANG] || 'Language'; lab.setAttribute('data-noi18n', '');
     var sel = document.createElement('select'); sel.id = 'sjLangSel'; sel.setAttribute('data-noi18n', '');
+    sel.setAttribute('translate', 'no'); sel.classList.add('notranslate');   // 브라우저 자동 번역(크롬 등)이 '한국어'만 'Korean'·'Coréen' 으로 바꾸지 않게
     Object.keys(NAMES).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = NAMES[k]; o.lang = k; if (k === LANG) o.selected = true; sel.appendChild(o); });
     sel.addEventListener('change', function () {
       try { localStorage.setItem('uiLang', sel.value); } catch (e) {}
@@ -15902,13 +15953,15 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
     if (el.tagName === 'A') { var hr = el.getAttribute('href'); if (hr && /^(about|privacy|contact|terms|refund|security)\.html/.test(hr)) el.setAttribute('href', PDIR + '/' + hr); }
     for (var i = 0; i < ATTRS.length; i++) { var v = el.getAttribute(ATTRS[i]); if (v && H.test(v)) { var r = tr(v); if (r != null) el.setAttribute(ATTRS[i], r); } }
   }
+  var FIELD = 'textarea,input';   // 입력칸 내용은 안 건드리지만 placeholder·aria-label 은 옮긴다
   function walk(root) {
     if (!root) return;
     if (root.nodeType === 3) { doText(root); return; }
+    if (root.nodeType === 1 && root.matches(FIELD)) { doAttrs(root); return; }
     if (root.nodeType !== 1 || root.closest(SKIP)) return;
     doAttrs(root);
     var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, {
-      acceptNode: function (n) { return n.nodeType === 1 && n.matches(SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; } });
+      acceptNode: function (n) { if (n.nodeType === 1 && n.matches(SKIP)) { if (n.matches(FIELD)) doAttrs(n); return NodeFilter.FILTER_REJECT; } return NodeFilter.FILTER_ACCEPT; } });
     for (var n; (n = tw.nextNode());) { if (n.nodeType === 3) { if (H.test(n.nodeValue)) doText(n); } else doAttrs(n); }
   }
   function title() { var r = tr(document.title); if (r != null) document.title = r; }
