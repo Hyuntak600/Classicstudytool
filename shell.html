@@ -253,7 +253,10 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
 <!-- 서재(허브) 화면과 공통 UI에 쓰는 기본 폰트만 즉시 로드. 작품별(그리스어/라틴어/히브리어)
      장식 폰트 26종은 해당 작품 화면에 처음 들어갈 때 loadFontGroup()이 동적으로 추가함
      (스크립트 하단 WORK_FONT_URLS 참고). -->
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- 휴대폰 속도(2026-12-16): 글꼴 CSS 가 첫 화면을 막지 않게 print 로 받아 다 받으면 all 로 바꾼다(그 사이엔 시스템 글꼴, display=swap 과 같은 결과) -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <style>
   :root {
     --bg: #faf9f5;
@@ -5485,6 +5488,7 @@ Object.keys(ROW_LABELS).forEach(k => { ROW_LABELS[k] = ROW_LABELS[k].map(t => t.
 const PAGE_CITED = new Set(['ethics', 'republic', 'symposium', 'apology']);   // 쪽 번호만으로 인용 (권 번호를 붙이지 않음)
 GNT_BOOKS.forEach(b => { if (b.dir && !ROW_LABELS[b.key]) ROW_LABELS[b.key] = []; });   // 교부·유대: 절 번호는 읽어 온 행의 sec 에서
 const rowName = (key, book, n) => {
+  if (key === 'lusiadas') return n > 0 ? Math.ceil(n / 8) + '.' + ((n - 1) % 8 + 1) : undefined;   // 8행 1연(오타바 리마): 행 번호 → 연.행 (데이터 ref 는 원래 행 번호를 지켜 빠진 행이 있어도 밀리지 않음)
   const L = ROW_LABELS[key]; if (!L) return;
   let a = L[book - 1];
   if (!a) { const b = GNT_BOOKS.find(x => x.key === key), rows = b && b.dir && (window.__RAW_CHAPTER_DATA || {})['data-lines' + b.name + book]; if (rows && rows.length && rows[0].sec != null) a = L[book - 1] = rows.map(r => r.sec); }
@@ -6053,23 +6057,45 @@ function ensureSheet() {
   sheetPad = sheetEl.querySelector('.pad');
   document.body.appendChild(sheetScrim);
   document.body.appendChild(sheetEl);
-  // 아래로 끌어내려 닫기 (시트 맨 위에서 시작한 드래그만)
+  // 아래로 끌어내려 닫기(2026-12-16 다시 짬): 손잡이·머리(위 44px)는 언제나, 본문은 맨 위까지 올렸을 때만.
+  // 손가락을 그대로 따라가고 배경도 같이 옅어진다. 놓을 때 높이의 1/4 넘게 내렸거나 빠르게 튕기면 미끄러지듯 닫고, 아니면 제자리로.
+  // 동작 줄이기 환경에서도 미끄러지게 인라인 transition 을 쓴다(운영자 PC 가 reduce). 본문 맨 위에서 아래로 끌 때 iOS 고무줄 스크롤과 다투지 않게 preventDefault
   const inner = sheetEl.querySelector('.info-panel-inner');
-  let y0 = null, dy = 0;
+  let y0 = null, dy = 0, drag = false, pts = [];
+  const EASE = 'cubic-bezier(.22,.8,.24,1)';
+  const anim = (to, ms, done) => {
+    sheetEl.style.transition = 'transform ' + ms + 'ms ' + EASE; sheetScrim.style.transition = 'opacity ' + ms + 'ms ' + EASE;
+    sheetEl.style.transform = 'translateY(' + to + 'px)'; sheetScrim.style.opacity = to > 0 ? '0' : '1';
+    setTimeout(() => { if (done) done(); sheetEl.style.transition = sheetEl.style.transform = sheetScrim.style.transition = sheetScrim.style.opacity = ''; }, ms + 20);
+  };
   sheetEl.addEventListener('touchstart', e => {
-    y0 = (inner.scrollTop <= 0 && e.touches.length === 1) ? e.touches[0].clientY : null; dy = 0;
+    if (e.touches.length !== 1) { y0 = null; return; }
+    const t = e.touches[0], onHead = t.clientY - sheetEl.getBoundingClientRect().top < 44;
+    y0 = (onHead || inner.scrollTop <= 0) ? t.clientY : null; dy = 0; drag = false; pts = [[t.clientY, e.timeStamp]];
   }, { passive: true });
   sheetEl.addEventListener('touchmove', e => {
     if (y0 === null) return;
-    dy = e.touches[0].clientY - y0;
-    if (dy > 0) { sheetEl.classList.add('dragging'); sheetEl.style.transform = 'translateY(' + dy + 'px)'; }
-  }, { passive: true });
-  sheetEl.addEventListener('touchend', () => {
+    const y = e.touches[0].clientY;
+    if (!drag) {
+      if (y - y0 > 6) { drag = true; y0 = y; sheetEl.classList.add('dragging'); sheetScrim.style.transition = 'none'; }
+      else { if (y - y0 < -4) y0 = null; return; }   // 위로 밀면 그냥 본문 스크롤
+    }
+    if (e.cancelable) e.preventDefault();
+    dy = Math.max(0, y - y0);
+    sheetEl.style.transform = 'translateY(' + dy + 'px)';
+    sheetScrim.style.opacity = String(Math.max(0, 1 - dy / (sheetEl.offsetHeight || 1)));
+    pts.push([y, e.timeStamp]); if (pts.length > 5) pts.shift();
+  }, { passive: false });
+  const dragEnd = () => {
     if (y0 === null) return;
-    sheetEl.classList.remove('dragging'); sheetEl.style.transform = '';
-    if (dy > 90) closeSheet();
-    y0 = null; dy = 0;
-  });
+    const was = drag; y0 = null; drag = false; if (!was) return;
+    sheetEl.classList.remove('dragging');
+    const h = sheetEl.offsetHeight || 1, a = pts[0], b = pts[pts.length - 1], v = a && b && b[1] > a[1] ? (b[0] - a[0]) / (b[1] - a[1]) : 0;
+    if (dy > h * 0.25 || v > 0.5) anim(h, Math.round(Math.max(160, Math.min(320, (h - dy) / Math.max(v, 1.2)))), closeSheet);
+    else anim(0, 240);
+    dy = 0;
+  };
+  sheetEl.addEventListener('touchend', dragEnd); sheetEl.addEventListener('touchcancel', dragEnd);
 }
 /* 폰: 아래 시트가 올라오면 누른 단어가 시트에 가려지거나 화면 밖으로 밀리지 않도록, 시트 위쪽 보이는 영역 가운데로 단어를 옮겨 준다.
    시트를 닫을 때, 그 뒤로 사용자가 스크롤하지 않았다면 원래 읽던 자리로 되돌린다. */
@@ -7790,15 +7816,15 @@ function openQuizSessionDetail(workKey, book, session, sessionNum, workLabel, ch
       // 그 사이 단어장에서 정보를 수정했다면 최신 정보(원형 포함)로 보여준다.
       const word = wrongOnly ? wrongWordFromResult(workKey, book, r, vocabListForLookup) : null;
       const g = word ? word.g : r.g;
-      const glossKrText = (word ? word.gloss_kr : r.gloss_kr) || '';
       const glossEnText = word ? word.gloss_en : r.gloss_en;
-      const parseText = word ? word.parse : r.parse;
-      const ppartsText = word ? word.principalParts : r.principalParts;
+      const glossKrText = ((window.UI_LANG || 'ko') !== 'ko' && glossEnText) ? '' : ((word ? word.gloss_kr : r.gloss_kr) || '');   // 한국어가 아닌 화면: 영어 뜻만
+      const parseText = window.SJ_gramL ? SJ_gramL(word ? word.parse : r.parse) : (word ? word.parse : r.parse);
+      const ppartsText = window.SJ_gramL ? SJ_gramL(word ? word.principalParts : r.principalParts) : (word ? word.principalParts : r.principalParts);
       const lemmaText = word ? word.lemma : null;
 
       const row = document.createElement('div');
       row.className = 'quiz-detail-item';
-      const glossEn = glossEnText ? ' <span class="en">(' + glossEnText + ')</span>' : '';
+      const glossEn = glossEnText ? (glossKrText ? ' <span class="en">(' + glossEnText + ')</span>' : glossEnText) : '';
       const parseLine = parseText ? '<span class="quiz-detail-parse">문법 분석 · ' + parseText + '</span>' : '';
       const ppartsLine = ppartsText ? '<span class="quiz-detail-parse">주요형 · ' + ppartsText + '</span>' : '';
       const lemmaLine = (lemmaText && lemmaText !== g) ? '<span class="quiz-detail-parse">원형 · ' + lemmaText + '</span>' : '';
@@ -8952,6 +8978,7 @@ function showView(viewId) {
 
 /* 바로 전에 보던 화면으로 돌아간다 (메모·북마크 모아보기 등). 읽던 권이면 읽던 행으로, 없으면 서재로. */
 function goBackView() {
+  if (window.SJ_canBack && window.SJ_canBack()) { history.back(); return; }   // 방문 기록이 있으면 기기 '뒤로'와 같은 길로
   const cur = document.querySelector('.view.active');
   let id = null;
   while (VIEW_HIST.length) {
@@ -9718,7 +9745,7 @@ function addExtraChapter(workKey, book, fromManifest) {
 function rebuildBookGrid(workKey, now) {
   const w = EXTRA_WORKS[workKey], g = w && w.grid; if (!g || !document.getElementById(g[0])) return;
   const el = document.getElementById(g[0]);
-  if (!now && isSrcBook(workKey) && !el.firstChild) return;   // 원문 책의 장 칸은 책을 처음 누를 때 만든다
+  if (!now && !el.firstChild) return;   // 장 칸은 책을 처음 누를 때 만든다(toggleShelf). 예전엔 원문 책만 — 휴대폰 첫 화면에서 장 칸 1,300개를 미리 만드느라 느렸다(2026-12-16)
   const map = {}; let top = g[1];
   STUDY_CHAPTERS.forEach(c => { if (c.workKey === workKey) { map[c.book] = c.viewId; if (c.book > top) top = c.book; } });
   buildBookGrid(g[0], top, map, g[2], workKey);
@@ -14247,6 +14274,16 @@ if ('serviceWorker' in navigator) {
 select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid var(--border)!important;min-height:34px;font-size:13px}
 .sj-card{max-height:calc(100dvh - 32px);overflow-y:auto}
 .sj-h4{margin:14px 0 8px;padding-top:12px;border-top:1px solid var(--border);font-size:.9rem}
+/* 한국어가 아닌 화면: 한국어 AI 해설 접힘 칸 */
+/* 폰: 행 칸이 양옆으로 24px 번지는데 화면 여백은 20px → 4px 넘침(문서 폭 394). 여백만큼만 번지게 */
+@media (max-width:640px){.study-view .line-block{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
+.sj-edge-back{position:fixed;left:0;top:50%;z-index:300;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;padding-bottom:3px;box-sizing:border-box;background:var(--card-bg);color:var(--text-sub);box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;pointer-events:none}
+.sj-edge-back.go{background:var(--text-main);color:var(--bg)}
+.sj-ko-notes{margin:14px 0 4px;border-top:1px solid var(--border);padding-top:10px}
+.sj-ko-notes>summary{cursor:pointer;font-size:12.5px;color:var(--text-sub);list-style:none;display:flex;align-items:center;gap:6px;min-height:32px}
+.sj-ko-notes>summary::-webkit-details-marker{display:none}
+.sj-ko-notes>summary::before{content:"›";display:inline-block;transition:transform .2s;font-size:15px}
+.sj-ko-notes[open]>summary::before{transform:rotate(90deg)}
 /* 인용 (2026-12-16): 본문 인용·참고문헌 두 칸 */
 .sj-row input#sjName{flex:1;min-width:0;padding:5px 8px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text-main);font:inherit;font-size:.9rem}
 #sjExpOv .sj-row{justify-content:flex-start;margin-top:0}
@@ -14490,7 +14527,11 @@ var WORK = {
   meta:     { abbr: function (b, n) { return 'Ov. Met. ' + b + '.' + n; }, font: 'Palatino Linotype' },
   genesis:  { abbr: function (b, n) { return 'Gen. ' + b + ':' + n; }, font: 'Times New Roman', rtl: true },
   cid:      { abbr: function (b, n) { return 'Cid, cantar ' + b + ', v. ' + n; }, font: 'Times New Roman' },
-  lusiadas: { abbr: function (b, n) { return 'Cam. Lus. ' + b + '.' + n; }, font: 'Times New Roman' },
+  lusiadas: { abbr: function (b, n) { return 'Cam. Lus. ' + b + '.' + (rowName('lusiadas', +b, +n) || n); }, font: 'Times New Roman',
+    range: function (b, a, z) {   // 곡.연(.행): 연 전체면 1.1–2, 한 연 안이면 1.1.1–4, 걸치면 1.1.5–2.3
+      a = +a; z = +z; var sa = Math.ceil(a / 8), sz = Math.ceil(z / 8), va = (a - 1) % 8 + 1, vz = (z - 1) % 8 + 1, P = 'Cam. Lus. ' + b + '.';
+      if (va === 1 && vz === 8) return P + sa + (sz !== sa ? '–' + sz : '');
+      return sa === sz ? P + sa + '.' + va + '–' + vz : P + sa + '.' + va + '–' + sz + '.' + vz; } },
   sanguo:   { abbr: function (b, n) { return 'Sanguo yanyi ' + b + '.' + n; }, font: 'SimSun', nospace: true },
     sanguozhi: { abbr: function (b, n) { return 'Sanguozhi ' + b + '.' + n; }, font: 'SimSun', nospace: true }
 };
@@ -14728,7 +14769,8 @@ function getRows() {
   return out;
 }
 function citeOf(rows) {
-  var f = (WORK[S.workKey] || { abbr: function (b, n) { return b + '.' + n; } }).abbr, a = rows[0].n, z = rows[rows.length - 1].n;
+  var W = WORK[S.workKey] || { abbr: function (b, n) { return b + '.' + n; } }, f = W.abbr, a = rows[0].n, z = rows[rows.length - 1].n;
+  if (W.range && rows.length > 1 && z !== a) return W.range(S.book, a, z);
   var c = f(S.book, a); return rows.length > 1 && z !== a ? c + '–' + z.replace(/^\d+[-–]/, '') : c;
 }
 function status(t) { $('#sjSt').textContent = t; }
@@ -14771,7 +14813,7 @@ window.SJ_openExport = function () {   // 지금 보는 권의 구절 + 단어�
   if (S) {
     var idx = 0;   // 화면 위쪽에 보이는 첫 행
     for (var k = 0; k < lines.length; k++) { var el = document.getElementById(ch.containerId + '-line-' + k); if (el && el.getBoundingClientRect().bottom > 90) { idx = k; break; } }
-    var opts = lines.map(function (l, n) { return '<option value="' + n + '">' + esc(lineNo(l.ref)) + '</option>'; }).join('');
+    var opts = lines.map(function (l, n) { var no = lineNo(l.ref); return '<option value="' + n + '">' + esc(/^\d+$/.test(no) ? rowLabel(S.workKey, no, S.book) : no) + '</option>'; }).join('');
     $('#sjFrom').innerHTML = opts; $('#sjTo').innerHTML = opts; $('#sjFrom').value = idx; $('#sjTo').value = idx;
     $('#sjStyle').value = lsGet('sjCiteStyle', '') || defStyle(); if (!$('#sjStyle').value) $('#sjStyle').value = defStyle();
     $('#sjTr').value = lsGet('sjCiteTr', 'none'); if (!$('#sjTr').value) $('#sjTr').value = 'none';
@@ -14851,7 +14893,63 @@ function initAnki() {
 
 /* ---------- ④-1 단어 패널: 사전·형태 정보 vs AI 해설 분리 + 내 해석 덮어쓰기 ---------- */
 var AIF = { 'Syntax 분석': 'syntax', '배경': 'background', '어원': 'etymology' };
+/* 한국어가 아닌 화면의 단어 패널(2026-12-16 운영자: "영어권 사람에게 한국어 단어 설명은 말이 안 됨")
+   ① 뜻은 영어 뜻(gloss_en)만 ② 파싱의 한국어 문법 용어는 고전학 영어 약어로 ③ 한국어로만 쓴 AI 해설(통사·배경·어원·의미·훈음)은
+   '한국어 해설' 접힘 칸에 넣어 기본으로 닫는다(펼친 상태는 기억). 데이터는 건드리지 않는다 */
+/* i18n:off */
+var GRAM_EN = {'단수':'sg.','복수':'pl.','쌍수':'dual','양수':'dual','남성':'masc.','여성':'fem.','중성':'neut.','주격':'nom.','속격':'gen.','여격':'dat.','대격':'acc.','호격':'voc.','탈격':'abl.',
+  '직설법':'ind.','가정법':'subj.','접속법':'subj.','희구법':'opt.','기원법':'opt.','명령법':'imper.','부정사':'inf.','분사':'ptcp.','1인칭':'1st','2인칭':'2nd','3인칭':'3rd',
+  '현재':'pres.','미완료':'impf.','미래':'fut.','부정과거':'aor.','제2부정과거':'2nd aor.','완료':'perf.','과거완료':'plpf.','대과거':'plpf.',
+  '능동태':'act.','능동':'act.','중간태':'mid.','중간':'mid.','중동태':'mid.','중동':'mid.','수동태':'pass.','수동':'pass.','중간수동태':'mid./pass.','중간수동':'mid./pass.',
+  '명사':'noun','보통명사':'common noun','고유명사':'proper noun','대명사':'pron.','지시대명사':'demonstr. pron.','형용사':'adj.','부사':'adv.','부사적':'adverbial','전치사':'prep.','접속사':'conj.','등위접속사':'coord. conj.','종속접속사':'subord. conj.',
+  '불변화사':'particle','소사':'particle','강조소사':'emphatic particle','감탄사':'interj.','정관사':'def. art.','수사':'numeral','전접어':'enclitic','접어':'clitic','후쇄사':'postpositive','후치':'postpositive',
+  '비교급':'comp.','최상급':'superl.','비교':'comparison','불변화':'indecl.','관계':'rel.','지시':'demonstr.','의문':'interrog.','상관':'correl.','부정':'neg.','등위':'coord.','연결':'connective','강조':'emphatic',
+  '서사시형':'epic form','서사시':'epic','호메로스식':'Homeric','호메로스':'Homeric','이오니아':'Ionic','이오니아형':'Ionic form','모음탈락':'elision','엘리전':'elision','탈락':'elision','탈락형':'elided form','어말탈락':'apocope',
+  '접두모음':'augment','중복':'reduplication','축약':'contraction','축약형':'contracted form','비축약':'uncontracted','분철':'uncontracted','유기음화':'aspiration','기식동화':'aspiration','분리전철':'tmesis','명사화':'substantival',
+  '단축형':'short form','강세형':'emphatic form','반복형':'iterative','확장형':'extended form','연장형':'lengthened form','이형태':'variant','접두사':'prefix','어미':'ending','모음':'vowel','시그마':'sigma','악센트':'accent',
+  '+대격':'+acc.','+여격':'+dat.','+속격':'+gen.','+탈격':'+abl.','시간':'time','장소':'place','방향':'direction','양태':'manner','정도':'degree','목적':'purpose','이유':'cause','이유의':'causal','조건':'condition','대조':'contrast',
+  '선택':'alternative','선언':'disjunctive','추론':'inferential','권유':'hortatory','동격':'apposition','주어':'subject','수식':'modifying','지배':'governs','용법':'use','의미':'sense','형태':'form','기원':'origin','생략':'ellipsis',
+  '장소부사':'adv. of place','시간부사':'adv. of time','또는':'or','앞':'before','미상':'unattested'};
+/* i18n:on */
+function gramEn(t) { return String(t).replace(/\+?[0-9]*[가-힣]+式?/g, function (k) { var b = k.replace(/式$/, ''); return GRAM_EN[k] || GRAM_EN[b] || (window.SJ_t ? SJ_t(b) : b); }); }
+/* 품사: 사전(i18n)으로 낱말마다 옮긴다(명사(고유) → Noun(proper)). 데이터의 오타 몇 개는 바른 말로 */
+/* i18n:off */
+var POS_FIX = { '형사': '형용사', '형형사': '형용사', '불화사': '불변화사', '형조사': '형용사', '형소사': '불변화사', '소사': '불변화사' };   // '소사'는 사전에서 小史(간략한 역사)라 품사로는 불변화사
+/* i18n:on */
+function posL(p) { return String(p).replace(/[가-힣]+/g, function (k) { k = POS_FIX[k] || k; return window.SJ_t ? SJ_t(k) : k; }); }
+/* 단어장·시험 화면도 같은 규칙을 쓰게: 한국어 화면이면 그대로 돌려준다 */
+window.SJ_gramL = function (t) { return t && (window.UI_LANG || 'ko') !== 'ko' ? gramEn(t) : t; };
+window.SJ_posL = function (t) { return t && (window.UI_LANG || 'ko') !== 'ko' ? posL(t) : t; };
+var KO_NOTE = { 'Syntax 분석': 1, '배경': 1, '어원': 1, '의미 해석': 1, '훈음(訓音)': 1 };
+function foreignPanel(panel, w) {
+  if ((window.UI_LANG || 'ko') === 'ko') return;
+  var H = /[가-힣]/;
+  [].forEach.call(panel.querySelectorAll('.field-label'), function (lab) {
+    var t = lab.textContent.trim(), val = lab.nextElementSibling; if (!val || !val.classList.contains('field-val')) return;
+    if (t === '뜻' && w.gloss_en) { val.textContent = w.gloss_en; val.lang = 'en'; }
+    else if (t === 'Parsing' && H.test(val.textContent)) { val.textContent = gramEn(val.textContent); val.lang = 'en'; }
+  });
+  var pt = panel.querySelector('.pos-tag'); if (pt && w.pos && H.test(w.pos)) { pt.textContent = posL(w.pos); pt.setAttribute('data-noi18n', ''); }
+  [].forEach.call(panel.querySelectorAll('.field-label'), function (lab) {   // 원형·주요형 칸에 섞인 한국어 문법 설명(예: 호메로스式 속격)
+    var v = lab.nextElementSibling, t = lab.textContent.trim();
+    if (v && v.classList.contains('field-val') && (t === '원형' || t === '기본형(사전형)' || t === '어근 (Root)' || / Principal Parts$/.test(t)) && H.test(v.textContent)) v.textContent = gramEn(v.textContent);
+  });
+  var g = panel.querySelector('p.gloss'); if (g && w.gloss_en && w.gloss === undefined && w.meaning === undefined) { g.textContent = w.gloss_en; g.lang = 'en'; }
+  [].forEach.call(panel.querySelectorAll('p.meta'), function (m) {
+    if (w.parse && m.textContent === w.parse) { m.textContent = gramEn(w.parse); m.lang = 'en'; }
+    else if (/^기본형: /.test(m.textContent)) { m.textContent = (window.SJ_t ? SJ_t('원형') : '원형') + ': ' + gramEn(w.lemma || '-') + ' · ' + posL(w.pos || '-'); m.setAttribute('data-noi18n', ''); }
+  });
+  var labs = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { var v = l.nextElementSibling; return KO_NOTE[l.textContent.trim()] && v && v.classList.contains('field-val') && H.test(v.textContent); });
+  if (!labs.length) return;
+  var d = document.createElement('details'); d.className = 'sj-ko-notes';
+  var sm = document.createElement('summary'); sm.textContent = '한국어 해설 (AI)'; d.appendChild(sm);
+  labs[0].parentNode.insertBefore(d, labs[0]);
+  labs.forEach(function (l) { var v = l.nextElementSibling; d.appendChild(l); d.appendChild(v); });
+  try { d.open = localStorage.getItem('sjKoNotes') === '1'; } catch (e) {}
+  d.addEventListener('toggle', function () { try { localStorage.setItem('sjKoNotes', d.open ? '1' : '0'); } catch (e) {} });
+}
 window.SJ_decoratePanel = function (panel, w, memoKey) {
+  try { foreignPanel(panel, w); } catch (e) {}
   return; /* 단어 패널은 원래 모양 그대로 둔다 (AI 박스·덮어쓰기 버튼 사용 안 함) */
   try {
     var labs = [].slice.call(panel.querySelectorAll('.field-label')).filter(function (l) { return AIF[l.textContent.trim()]; });
@@ -14927,12 +15025,32 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   function viewOf(wk, bk) { var c = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (x) { return x.workKey === wk && String(x.book) === String(bk); })[0]; return c && c.viewId; }
   function chapOf(viewId) { return (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (x) { return x.viewId === viewId; })[0]; }
   function setMeta(sel, attr, v) { var e = document.querySelector(sel); if (e) e.setAttribute(attr, v); }
+  /* 방문 기록(2026-12-16): 예전엔 replaceState 만 써서 휴대폰의 '뒤로'(가장자리 쓸기·뒤로 버튼)가 앱을 나가 버렸다.
+     화면이 바뀌면 pushState, 처음·뒤로 온 화면은 replaceState. 뒤로 가면 popstate 로 그 화면을 다시 연다 */
+  var lastV = null, popping = false, depth = 0;
+  function nav(url, viewId) {
+    var st = { sjv: viewId, d: depth };
+    if (lastV === null || popping || viewId === lastV) history.replaceState(st, '', url);
+    else { depth++; st.d = depth; history.pushState(st, '', url); }
+    lastV = viewId;
+  }
+  window.SJ_canBack = function () { return depth > 0; };
+  window.addEventListener('popstate', function (e) {
+    var s = e.state; if (!s || !s.sjv) return;
+    depth = s.d || 0; popping = true; __navBack = true;
+    try {
+      if (s.sjv === lastV) return;
+      if (typeof ensureStudyView === 'function') ensureStudyView(s.sjv);
+      if (!document.getElementById(s.sjv)) { showView('view-hub'); return; }
+      (STUDY_CHAPTERS.some(function (c) { return c.viewId === s.sjv; }) ? showStudyView : showView)(s.sjv);
+    } catch (er) {} finally { popping = false; __navBack = false; }
+  });
   window.SJ_route = function (viewId) {
     try {
       var ST = window.__SJ_STATIC;
       if (ST) {   // 정적 장 페이지 위에 뜬 앱: 그 장이면 주소·제목·canonical(정적 페이지 것)을 그대로 두고, 다른 화면이면 앱 주소로 바꾼다(<base> 기준 상대 주소)
         var c0 = chapOf(viewId), same = c0 && c0.workKey === ST.work && String(c0.book) === String(ST.book);
-        if (history.replaceState) history.replaceState(null, '', same ? location.pathname + '#/' + ST.work + '/' + ST.book : 'shell.html?lang=' + (window.UI_LANG || 'ko') + (c0 ? '#/' + c0.workKey + '/' + c0.book : ''));
+        nav(same ? location.pathname + '#/' + ST.work + '/' + ST.book : 'shell.html?lang=' + (window.UI_LANG || 'ko') + (c0 ? '#/' + c0.workKey + '/' + c0.book : ''), viewId);
         if (same) return;
       }
       var c = chapOf(viewId), t = BASE_T, d = BASE_D, path = '/shell', h = '';
@@ -14944,16 +15062,47 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
       }
       document.title = t; setMeta('meta[name="description"]', 'content', d);
       setMeta('#sjOgTitle', 'content', t); setMeta('#sjOgDesc', 'content', d); if (SITE.indexOf('YOUR') < 0) setMeta('#sjCanonical', 'href', SITE + path);
-      if (!ST && !/^#embed=/.test(location.hash) && history.replaceState) history.replaceState(null, '', location.pathname + location.search + h);
+      if (!ST && !/^#embed=/.test(location.hash)) nav(location.pathname + location.search + h, viewId);
     } catch (e) {}
   };
   function fromHash() {
     var m = /^#\/([a-z]+)\/(\d+)\/?$/.exec(location.hash); if (!m) return;
-    var v = viewOf(m[1], m[2]); if (v && typeof showView === 'function') { ensureStudyView(v); if (document.getElementById(v)) (typeof showStudyView === 'function' ? showStudyView : showView)(v); }   // showStudyView 라야 처음 여는 권의 데이터를 읽는다
+    var v = viewOf(m[1], m[2]); var ve = v && document.getElementById(v); if (ve && ve.classList.contains('active')) return;   // 뒤로·앞으로(popstate)가 이미 연 화면: 두 번 열면 읽던 자리가 맨 위로 튄다
+    if (v && typeof showView === 'function') { ensureStudyView(v); if (document.getElementById(v)) (typeof showStudyView === 'function' ? showStudyView : showView)(v); }   // showStudyView 라야 처음 여는 권의 데이터를 읽는다
     else if (!v && typeof openBookFromFile === 'function' && typeof EXTRA_WORKS !== 'undefined' && EXTRA_WORKS[m[1]]) openBookFromFile(m[1], +m[2], EXTRA_WORKS[m[1]].grid[2]);   // 아직 한 번도 안 연 권(정적 페이지의 '앱에서 읽기')
   }
   window.addEventListener('load', function () { setTimeout(fromHash, 0); });
   window.addEventListener('hashchange', fromHash);
+  // 처음 화면을 방문 기록의 바닥으로: 그래야 첫 이동(서재 → 권)부터 '뒤로'로 돌아온다. 정적 장 페이지·embed 는 첫 SJ_route 가 정한다
+  (function () {
+    if (window.__SJ_STATIC || /^#embed=/.test(location.hash)) return;
+    var a = document.querySelector('.view.active'); if (!a) return;
+    lastV = a.id; try { history.replaceState({ sjv: a.id, d: 0 }, '', location.href); } catch (e) {}
+  })();
+  /* 홈 화면에 추가한 iOS 앱(standalone)에는 사파리의 가장자리 쓸기 '뒤로'가 없다 → 왼쪽 끝(22px)에서 오른쪽으로 쓸면 앞 화면으로.
+     브라우저(사파리·크롬)에선 기기 자체 동작이 이미 방문 기록을 따라가므로 겹치지 않게 켜지 않는다 */
+  if (navigator.standalone === true) (function () {
+    var sx = null, sy = 0, dx = 0, ind = null;
+    function show(x) {
+      if (!ind) { ind = document.createElement('div'); ind.className = 'sj-edge-back'; ind.setAttribute('aria-hidden', 'true'); ind.textContent = '‹'; document.body.appendChild(ind); }
+      var k = Math.min(1, x / 80); ind.style.transition = 'none'; ind.style.opacity = String(k); ind.style.transform = 'translate(' + (Math.min(x, 96) * .6 - 30) + 'px,-50%) scale(' + (.7 + .3 * k) + ')';
+      ind.classList.toggle('go', x > 70);
+    }
+    function hide() { if (!ind) return; ind.style.transition = 'opacity .2s, transform .2s'; ind.style.opacity = '0'; ind.style.transform = 'translate(-30px,-50%) scale(.7)'; }
+    document.addEventListener('touchstart', function (e) {
+      var t = e.touches[0]; sx = null;
+      if (e.touches.length !== 1 || t.clientX > 22) return;
+      var cur = document.querySelector('.view.active'); if (cur && cur.id === 'view-hub' && !(window.SJ_canBack && window.SJ_canBack())) return;
+      sx = t.clientX; sy = t.clientY; dx = 0;
+    }, { passive: true });
+    document.addEventListener('touchmove', function (e) {
+      if (sx === null) return; var t = e.touches[0]; dx = t.clientX - sx;
+      if (Math.abs(t.clientY - sy) > Math.max(30, dx)) { sx = null; hide(); return; }
+      if (dx > 0) show(dx);
+    }, { passive: true });
+    function end() { if (sx === null) return; sx = null; hide(); if (dx > 70 && typeof goBackView === 'function') goBackView(); }
+    document.addEventListener('touchend', end); document.addEventListener('touchcancel', function () { sx = null; hide(); });
+  })();
 })();
 </script>
 <style id="sj-ai-slim-css">
@@ -15105,7 +15254,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   window.toggleShelf = function (id) {
     var sh = document.getElementById(id), row = sh.closest('.book-row');
     var grid = sh.querySelector('.book-grid');
-    if (grid && !grid.firstChild) rebuildBookGrid(grid.id.replace(/Grid$/, ''), true);
+    if (grid && !grid.firstChild) { rebuildBookGrid(grid.id.replace(/Grid$/, ''), true); if (typeof decorateGalleryTiles === 'function') decorateGalleryTiles(); }
     if (!row) { orig(id); return; }
     var head = sh.querySelector('.shelf-head');
     if (row._uvPending === sh) return;
@@ -15661,16 +15810,16 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
     var s = r.querySelectorAll(':scope > .shelf'), n = s.length;
     Array.prototype.forEach.call(s, function (c, j) { c.style.setProperty('--uv-jr', Math.min(6, n - 1 - j)); });
   });
-  function place() {
-    tops.forEach(function (L) {
-      var head = L.querySelector(':scope > .lang-head'), body = L.querySelector(':scope > .lang-body'); if (!head || !body) return;
-      var b = body.getBoundingClientRect(); if (!b.width) return;
-      var f = (head.getBoundingClientRect().left - b.left) / b.width;
-      L.style.setProperty('--uv-f', Math.max(0, Math.min(1, f)).toFixed(4));
+  function place() {   // 먼저 모두 재고 나서 한꺼번에 쓴다(재기·쓰기를 번갈아 하면 칸마다 레이아웃을 다시 계산함)
+    var fs = tops.map(function (L) {
+      var head = L.querySelector(':scope > .lang-head'), body = L.querySelector(':scope > .lang-body'); if (!head || !body) return null;
+      var b = body.getBoundingClientRect(); if (!b.width) return null;
+      return (head.getBoundingClientRect().left - b.left) / b.width;
     });
+    tops.forEach(function (L, i) { if (fs[i] != null) L.style.setProperty('--uv-f', Math.max(0, Math.min(1, fs[i])).toFixed(4)); });
   }
-  place();
-  if (window.ResizeObserver) new ResizeObserver(place).observe(shelf); else window.addEventListener('resize', place);
+  if (window.ResizeObserver) new ResizeObserver(place).observe(shelf);   // 처음 한 번도 ResizeObserver 가 레이아웃 뒤에 불러 준다
+  else { place(); window.addEventListener('resize', place); }
 
   // 카메라: 펼친 내용이 화면 밖으로 나가면 그만큼만 부드럽게 따라 내려간다(눌린 칸은 화면 위에 남긴다). 사용자가 스크롤하면 바로 멈춘다.
   // 운영자 요청(2026-12-13): 동작 줄이기(Windows '애니메이션 효과' 끔)에서도 순간 이동하지 않고 부드럽게. 출발·도착이 가장 느린 사인 곡선
@@ -16032,8 +16181,8 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
       var it = items[k], ln = byRef[it.ref], ctx;
       if (ln) ctx = (ln.words || []).map(function (w, i) { var g = esc(String(w.g).normalize('NFC')); return i === it.wIdx ? '<b>' + g + '</b>' : g; }).join(gap(ln.words));
       else ctx = '<b>' + esc(it.g) + '</b>';
-      var ans = shown ? '<div class="ans"><b>' + esc(it.lemma || it.g) + '</b> — ' + esc(it.gloss_kr || '') + (it.gloss_en ? ' (' + esc(it.gloss_en) + ')' : '')
-        + '<small>' + esc([it.pos, it.parse].filter(Boolean).join(' · ')) + '</small>' + (ln && ln.trans ? '<small>' + esc(ln.trans) + '</small>' : '') + '</div>' : '';
+      var ans = shown ? '<div class="ans"><b>' + esc(it.lemma || it.g) + '</b> — ' + esc(glossFullText(it))
+        + '<small data-noi18n>' + esc([window.SJ_posL ? SJ_posL(it.pos) : it.pos, window.SJ_gramL ? SJ_gramL(it.parse) : it.parse].filter(Boolean).join(' · ')) + '</small>' + (ln && ln.trans ? '<small>' + esc(ln.trans) + '</small>' : '') + '</div>' : '';
       d.innerHTML = '<div class="box"><h2 id="sjRecallH">문맥 복습</h2><div class="count">' + (k + 1) + ' / ' + items.length + '</div>'
         + '<div class="ctx" dir="' + (rtl ? 'rtl' : 'ltr') + '">' + ctx + '</div><div class="cite">' + esc(fmtRef(it.ref, st.workKey, st.book)) + '</div>' + ans
         + '<div class="sj-row"><button type="button" data-a="x">닫기</button>' + (shown ? '<button type="button" class="pri" data-a="n">' + (k + 1 < items.length ? '다음' : '처음부터') + '</button>' : '<button type="button" class="pri" data-a="s">뜻 보기</button>') + '</div></div>';
@@ -16083,7 +16232,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
     var sc = row.querySelector(":scope > .ctl-scroll");
     if (!sc) { sc = document.createElement("div"); sc.className = "ctl-scroll"; row.insertBefore(sc, row.firstChild); sc.addEventListener("scroll", function () { edge(sc); }, { passive: true }); if (window.ResizeObserver) new ResizeObserver(function () { edge(sc); }).observe(sc); }   // 숨은 화면에선 폭이 0 이라 보일 때 다시 잰다
     Array.prototype.slice.call(row.children).forEach(function (el) { if (el !== sc && !el.classList.contains("font-pop")) sc.appendChild(el); });
-    edge(sc);
+    requestAnimationFrame(function () { edge(sc); });   // 바로 재면 줄마다 레이아웃을 강제한다 — 다음 프레임에 한 번에
   }
   function edge(sc) { sc.classList.toggle("at-end", sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 4); }
   function all() { document.querySelectorAll(".controls-row").forEach(wrap); }

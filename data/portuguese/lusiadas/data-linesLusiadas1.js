@@ -524,3 +524,6 @@ window.__RAW_CHAPTER_DATA['data-linesLusiadas1'] = [
     ]
   }
 ];
+
+// 1연(8행)만 분석된 '변경분' 파일: 나머지 1곡 840행은 data-bookLusiadas.js 원문에서 합쳐 읽는다(앱의 loadChapterScript delta 규칙)
+window.__RAW_CHAPTER_DATA['delta:data-linesLusiadas1'] = true;

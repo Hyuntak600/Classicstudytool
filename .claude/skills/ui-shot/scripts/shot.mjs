@@ -43,6 +43,7 @@ for (const s of plan) {
   // 기본은 이 PC 설정(애니메이션 효과 꺼짐 → reduce). motion:"full"이면 동작 켜진 일반 사용자 환경을 흉내
   const rm = s.reducedMotion ? 'reduce' : s.motion === 'full' ? 'no-preference' : null;
   await pg.send('Emulation.setEmulatedMedia', { features: rm ? [{ name: 'prefers-reduced-motion', value: rm }] : [] });
+  await pg.send('Emulation.setCPUThrottlingRate', { rate: s.cpu || 1 });   // cpu: 4 = 중급 휴대폰 흉내
   if (!s.noNav) {
     await pg.send('Page.navigate', { url: URL + (s.hash || '') });
     for (let i = 0; i < 80; i++) { if (await ev('document.readyState') === 'complete') break; await sleep(150); }
