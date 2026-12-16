@@ -98,7 +98,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 
 ### 3단계 — 시각화 & 바이럴
 - `graph.json` 기반 핵심 고전·성경 개념 연결망 시각화 페이지 (Claude Code graphify 스킬 사용). 별도 정적 페이지로 추가, 메인 앱은 건드리지 않는다.
-- SEO 정적 페이지 ✓(2026-12-15): `scripts/build_seo_pages.mjs`가 배포 때 `/library/`, `/<작품>/`, `/<작품>/<권>/` 를 만든다(build_public.mjs 가 부름, sitemap 포함). 작품 목록은 `data/catalog.json` — **작품·권을 새로 등록하면 `node scripts/dump_catalog.mjs`(헤드리스 Edge로 shell.html 의 실제 목록을 읽음)를 다시 돌려 커밋**. 원문만 있는 장도 색인한다(광고 없이 검색 유입이 목표 — 운영자 결정).
+- SEO 정적 페이지 ✓(2026-12-15): `scripts/build_seo_pages.mjs`가 배포 때 `/library/`, `/<작품>/`, `/<작품>/<권>/` 를 만든다(build_public.mjs 가 부름, sitemap 포함). 작품 목록은 `data/catalog.json` — **작품·권을 새로 등록하면 `node scripts/dump_catalog.mjs`(헤드리스 Edge로 shell.html 의 실제 목록을 읽음)를 다시 돌려 커밋**. 원문만 있는 장도 색인한다(광고 없이 검색 유입이 목표 — 운영자 결정). 사이트맵은 `sitemap.xml`(색인) → `sitemap-core.xml`(앱·정책·목록·작품·각 작품 첫 장) + `sitemap-chapters.xml`(나머지 장). 장 단위 정적 페이지가 없는 8개 언어의 `/<언어>/<작품>/<권>/` 은 `public/_redirects` 가 그 언어 앱으로 302. 정적 페이지에서 앱으로 JS 자동 이동은 아직 넣지 않았다(구글은 JS를 실행해 리디렉션으로 보고 정적 주소가 색인에서 빠질 수 있음 — 운영자 결정 대기, 2026-12-16).
 - 1~2월 신학기 시즌에 맞춰 레딧(r/latin, r/AncientGreek, r/languagelearning)과 15초 화면 녹화 숏폼(틱톡·릴스) 홍보. 각 커뮤니티의 자기홍보 규칙을 먼저 읽을 것.
 
 ### 4단계 — Pro 유료 플랜 (일 방문자 1,000명 돌파 **후** 도입)

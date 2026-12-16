@@ -83,12 +83,31 @@ if (SITE) {
   fix('shell.html', 'href="https://YOUR-DOMAIN.example/shell.html"', `href="${SITE}/shell"`);
   fix('index.html', 'rel="canonical" href="shell.html"', `rel="canonical" href="${SITE}/shell"`);
   fix('shell.html', "var SITE = 'https://YOUR-DOMAIN.example';", `var SITE = '${SITE}';`);
+  // 사이트맵 3단: sitemap.xml(색인 파일) → sitemap-core.xml(앱·정책·작품 목록·작품 페이지·각 작품 첫 장) + sitemap-chapters.xml(나머지 장).
+  // 실제로 만든 정적 페이지만 넣는다. '/'(index.html)는 shell 로 넘기는 페이지라 넣지 않고 /shell 을 넣는다(넘기는 주소는 Search Console 에서 오류로 잡힘)
   const today = new Date().toISOString().slice(0, 10);
-  fs.writeFileSync(path.join(OUT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + INDEXED.concat(policyUrls, seo.urls).map(u => `  <url><loc>${SITE}/${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n');
+  const DIRSET = new Set(PLANGS.map(p => p[1]));
+  const chap = u => { const seg = u.replace(/\/$/, '').split('/'); if (DIRSET.has(seg[0])) seg.shift(); return seg.length === 2 && /^\d+$/.test(seg[1]) ? { k: u.slice(0, u.length - seg.join('/').length - 1) + seg[0], n: +seg[1] } : null; };
+  const first = {};
+  for (const u of seo.urls) { const c = chap(u); if (c && (first[c.k] == null || c.n < first[c.k])) first[c.k] = c.n; }
+  const core = [...INDEXED, ...policyUrls], rest = [];
+  for (const u of seo.urls) { const c = chap(u); (!c || c.n === first[c.k] ? core : rest).push(u); }
+  const urlset = list => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + list.map(u => `  <url><loc>${SITE}/${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n';
+  fs.writeFileSync(path.join(OUT, 'sitemap-core.xml'), urlset(core));
+  fs.writeFileSync(path.join(OUT, 'sitemap-chapters.xml'), urlset(rest));
+  fs.writeFileSync(path.join(OUT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + ['sitemap-core.xml', 'sitemap-chapters.xml'].map(f => `  <sitemap><loc>${SITE}/${f}</loc><lastmod>${today}</lastmod></sitemap>`).join('\n') + '\n</sitemapindex>\n');
+  console.log(`사이트맵: core ${core.length}개 · chapters ${rest.length}개 (sitemap.xml 은 둘을 가리키는 색인)`);
 } else {
   console.warn('SITE_URL 이 없어 canonical·sitemap.xml 을 만들지 않았습니다.');
 }
+// _redirects(Cloudflare 정적 파일 규칙): 장 단위 정적 페이지가 없는 8개 언어의 /<언어>/<작품>/<권>/ 은 그 언어 앱의 같은 권으로 보낸다(302, 사이트맵에는 없음).
+// 한국어는 뿌리 경로라 /ko/... 로 들어오면 뿌리로 옮긴다. 정적 파일 전체를 shell.html 로 받는 SPA 방식(/* /shell.html 200)은 쓰지 않는다:
+// shell.html 의 상대 경로(data/·i18n/·img/)가 깊은 주소에서 깨지고, 없는 주소가 모두 200 이 되어 Search Console 에 '소프트 404' 로 잡힌다
+const FULL_DIRS = new Set(['en']);
+fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n'
+  + PLANGS.filter(([, dir]) => !FULL_DIRS.has(dir)).map(([ui, dir]) => `/${dir}/:work/:n/ /shell.html?lang=${ui}#/:work/:n 302\n/${dir}/:work/:n /shell.html?lang=${ui}#/:work/:n 302`).join('\n') + '\n');
 fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n' + (SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''));
 
 // Cloudflare 무료 플랜: 배포 1회 파일 20,000개까지
