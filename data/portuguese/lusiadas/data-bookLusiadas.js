@@ -5452,6 +5452,7 @@ d['data-linesLusiadas7'] = d['data-linesLusiadas7'] || [
 {"ref":"Lusiadas 7.116","trans":"","words":[{"g":"O"},{"g":"furor"},{"g":"vão"},{"g":"dos"},{"g":"ventos"},{"g":"repugnantes:"}],"plain":true},
 {"ref":"Lusiadas 7.117","trans":"","words":[{"g":"Depois"},{"g":"que"},{"g":"a"},{"g":"larga"},{"g":"terra"},{"g":"lhe"},{"g":"aparece,"}],"plain":true},
 {"ref":"Lusiadas 7.118","trans":"","words":[{"g":"Fim"},{"g":"de"},{"g":"suas"},{"g":"porfias"},{"g":"tão"},{"g":"constantes,"}],"plain":true},
+{"ref":"Lusiadas 7.119","trans":"","words":[{"g":"Onde"},{"g":"vêm"},{"g":"semear"},{"g":"de"},{"g":"Cristo"},{"g":"a"},{"g":"lei,"}],"plain":true},
 {"ref":"Lusiadas 7.120","trans":"","words":[{"g":"E"},{"g":"dar"},{"g":"novo"},{"g":"costume"},{"g":"e"},{"g":"novo"},{"g":"Rei."}],"plain":true},
 {"ref":"Lusiadas 7.121","trans":"","words":[{"g":"Tanto"},{"g":"que"},{"g":"à"},{"g":"nova"},{"g":"terra"},{"g":"se"},{"g":"chegaram,"}],"plain":true},
 {"ref":"Lusiadas 7.122","trans":"","words":[{"g":"Leves"},{"g":"embarcações"},{"g":"de"},{"g":"pescadores"}],"plain":true},

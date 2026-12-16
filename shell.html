@@ -6727,6 +6727,12 @@ ROM_WORKS.forEach(w => { WORK_LANG_LABEL[w.key] = w.R.label; });
 function langLabel(workKey) {
   return WORK_LANG_LABEL[workKey] || '원문';
 }
+/* 방향 이름(2026-12-17): 한국어가 아닌 화면에선 '한국어' 자리에 '뜻'(영어 뜻을 보여 주므로), 언어 이름은 그 화면 말로.
+   한국어 화면은 예전과 같은 글자 */
+function uiKo() { return (window.UI_LANG || 'ko') === 'ko'; }
+function meanLabel() { return uiKo() ? '한국어' : (window.SJ_t ? SJ_t('뜻') : '뜻'); }
+function langLabelL(workKey) { const l = langLabel(workKey); return uiKo() || !window.SJ_t ? l : SJ_t(l); }
+function gramL(t) { return window.SJ_gramL ? SJ_gramL(t) : t; }
 // principalParts(주요형) 개념이 있는 작품만 시험/플래시카드에 "주요형" 문제 유형을 보여준다
 // (그리스어 6주요형, 라틴어 4주요형만 해당 — 히브리어/로망스어/중국어는 이 개념 자체가 없음).
 const WORKS_WITH_PPARTS = new Set(['iliad', 'meta']);
@@ -6910,21 +6916,98 @@ function toggleVocabWord(workKey, book, ref, wIdx, w) {
 }
 
 /* ---------- 단어장: 작품 목록 ---------- */
-function openVocabHome() {
-  const container = document.getElementById('vocabWorkList');
+/* 단어장 첫 화면(2026-12-17 다시 짬): 맨 위 요약(오늘 복습·외운 단어·연속 학습일)·[오늘 복습 시작]·최근 12주 달력,
+   자주 틀린 단어, 저장한 작품만(외운 비율 막대). 권 목록은 저장된 데이터에서 직접 읽는다
+   (예전엔 VOCAB_WORKS 의 고정 권만 세어서, 이번 접속에 안 연 권에 저장한 단어가 안 보였다) */
+function vocabWorkName(wk) { const vw = VOCAB_WORKS.find(w => w.key === wk); return vw ? vw.label : (EXTRA_WORKS[wk] && EXTRA_WORKS[wk].grid ? EXTRA_WORKS[wk].grid[2] : wk); }
+function vocabChapLabel(wk, b) {
+  const vw = VOCAB_WORKS.find(w => w.key === wk), c = vw && vw.chapters.find(x => String(x.book) === String(b));
+  if (c) return c.label; const W = EXTRA_WORKS[wk]; return W && W.unit ? W.unit(+b) : String(b);
+}
+function vocabBooksOf(wk, data) {
+  const o = data[wk]; if (!o || typeof o !== 'object' || Array.isArray(o)) return [];
+  return Object.keys(o).filter(b => Array.isArray(o[b]) && o[b].length).map(b => isNaN(+b) ? b : +b).sort((x, y) => x - y);
+}
+function vocabMemG2k(mem, wk, b, it) { const e = mem[wk] && mem[wk][b] && mem[wk][b][vocabMemKey(it)]; return e === true || !!(e && e.g2k); }
+function vocabOverview() {
+  const data = loadVocabData(), srs = loadSrs(), mem = loadVocabMemorized(), now = Date.now();
+  const works = [], due = [], fresh = [], wrong = [];
+  let total = 0, memN = 0;
+  Object.keys(data).forEach(wk => {
+    const books = vocabBooksOf(wk, data); if (!books.length) return;
+    const w = { wk, name: vocabWorkName(wk), books: [], n: 0, mem: 0, due: 0 };
+    books.forEach(b => {
+      const bucket = srsBucket(srs, wk, b), qw = getVocabWrongCounts(wk, b), bk = { b, n: 0, mem: 0, due: 0 };
+      data[wk][b].forEach(it => {
+        const e = srsEntry(bucket, it, 'g2k'), e2 = srsEntry(bucket, it, 'k2g'), m = vocabMemG2k(mem, wk, b, it), x = { it, wk, b, e };
+        bk.n++; if (m) bk.mem++;
+        if (!e) fresh.push(x); else if (e.due <= now) { due.push(x); bk.due++; }
+        const miss = Math.max(((e && e.m) || 0) + ((e2 && e2.m) || 0), qw[vocabMemKey(it)] || 0);
+        if (miss) wrong.push({ it, wk, b, miss });
+      });
+      w.books.push(bk); w.n += bk.n; w.mem += bk.mem; w.due += bk.due;
+    });
+    total += w.n; memN += w.mem; works.push(w);
+  });
+  due.sort((x, y) => (y.e.m || 0) - (x.e.m || 0) || x.e.due - y.e.due);
+  fresh.sort((x, y) => (x.it.savedAt || 0) - (y.it.savedAt || 0));
+  wrong.sort((x, y) => y.miss - x.miss);
+  works.sort((x, y) => y.n - x.n);
+  return { works, due, fresh, wrong, total, memN };
+}
+const VOCAB_NEW_PER_DAY = 10;   // 오늘 복습에 섞는 새 단어 수
+function vocabSessionList(xs) { return xs.map(x => Object.assign({}, x.it, { _wk: x.wk, _bk: x.b })); }
+function renderVocabCal() {   // 최근 12주(오늘 포함) 칸 달력: 열 = 주, 행 = 요일
+  const log = loadStudyLog(), end = new Date(), start = new Date(end); start.setDate(end.getDate() - 83 - end.getDay());
+  let h = '';
+  for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
+    const k = dayKey(d), n = (log[k] && log[k][0]) || 0, lv = n === 0 ? 0 : n < 10 ? 1 : n < 30 ? 2 : n < 60 ? 3 : 4;
+    h += '<i class="l' + lv + '" title="' + k + ' · ' + n + '"></i>';
+  }
+  return '<div class="vh-cal" aria-hidden="true">' + h + '</div>';
+}
+function vT(t) { return window.SJ_t ? SJ_t(t) : t; }   // 한국어 화면엔 SJ_t 가 없다
+function renderVocabHome() {
+  const container = document.getElementById('vocabWorkList'), ov = vocabOverview();
+  let top = document.getElementById('vocabHomeTop');   // 요약·틀린 단어는 작품 목록 카드 바깥(위)에
+  if (!top) { top = document.createElement('div'); top.id = 'vocabHomeTop'; container.parentNode.insertBefore(top, container); }
+  const todayList = ov.due.concat(ov.fresh.slice(0, VOCAB_NEW_PER_DAY)), streak = studyStreak();
+  let h = '<section class="vh-sum">'
+    + '<div class="vh-stats">'
+    + '<div><b>' + ov.due.length + '</b><span>' + vT('복습할 차례') + '</span></div>'
+    + '<div><b>' + ov.memN + '<small>/' + ov.total + '</small></b><span>' + vT('외운 단어') + '</span></div>'
+    + '<div><b>' + streak + '</b><span>' + vT('연속 학습일') + '</span></div>'
+    + '</div>'
+    + (todayList.length
+      ? '<button type="button" class="vocab-flash-start-btn vh-go" id="vhGo">' + SJ_f('오늘 복습 시작 ({0})', todayList.length) + '</button>'
+      : '<p class="vh-none">' + vT(ov.total ? '오늘 복습할 단어가 없어요' : '본문에서 단어를 누르고 저장하면 여기에 모입니다.') + '</p>')
+    + renderVocabCal() + '</section>';
+  if (ov.wrong.length) {
+    h += '<h2 class="vh-h">' + vT('자주 틀린 단어') + '</h2><div class="vh-wrong">'
+      + ov.wrong.slice(0, 8).map((x, i) => '<button type="button" class="vh-wrow" data-i="' + i + '"><span class="vh-wg">' + escHtml(x.it.g) + '</span><span class="vh-wm">' + escHtml(glossFullText(x.it)) + '</span><span class="vh-wn">' + SJ_f('{0}번 틀림', x.miss) + '</span></button>').join('')
+      + '</div><button type="button" class="vocab-range-btn vh-wgo" id="vhWrongGo">' + SJ_f('틀린 단어 공부하기 ({0})', Math.min(ov.wrong.length, 30)) + '</button>';
+  }
+  if (ov.works.length) h += '<h2 class="vh-h">' + vT('작품') + '</h2>';
+  top.innerHTML = h;
   container.innerHTML = '';
-  const data = loadVocabData();
-  VOCAB_WORKS.forEach(work => {
-    let total = 0;
-    work.chapters.forEach(ch => { total += ((data[work.key] && data[work.key][ch.book]) || []).length; });
-    const btn = document.createElement('button');
+  container.hidden = !ov.works.length;
+  ov.works.forEach(w => {
+    const btn = document.createElement('button'), pct = w.n ? Math.round(w.mem / w.n * 100) : 0;
     btn.className = 'vocab-work-item';
-    btn.innerHTML =
-      '<span class="vocab-work-name">' + work.label + '</span>' +
-      '<span class="vocab-work-count">' + total + '개 저장됨</span>';
-    btn.addEventListener('click', () => openVocabChapters(work.key));
+    btn.innerHTML = '<span class="vocab-work-name">' + escHtml(w.name) + '<span class="vh-bar"><i style="width:' + pct + '%"></i></span></span>'
+      + '<span class="vocab-work-count">' + SJ_f('{0}개 · 외움 {1}', w.n, w.mem) + (w.due ? ' · ' + SJ_f('복습 {0}', w.due) : '') + '</span>';
+    btn.addEventListener('click', () => openVocabChapters(w.wk));
     container.appendChild(btn);
   });
+  const go = document.getElementById('vhGo');
+  if (go) go.onclick = () => openVocabFlashModal(vocabSessionList(todayList), todayList[0].wk, todayList[0].b, 'g2k', null, true);
+  const wg = document.getElementById('vhWrongGo');
+  if (wg) wg.onclick = () => { const xs = ov.wrong.slice(0, 30); openVocabFlashModal(vocabSessionList(xs), xs[0].wk, xs[0].b, 'g2k', null, true); };
+  top.querySelectorAll('.vh-wrow').forEach(b => b.onclick = () => { const x = ov.wrong[+b.dataset.i]; openVocabWords(x.wk, x.b, vocabWorkName(x.wk), vocabChapLabel(x.wk, x.b)); });
+}
+function escHtml(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]); }
+function openVocabHome() {
+  renderVocabHome();
   renderStorage();
   showView('view-vocab');
 }
@@ -6936,15 +7019,18 @@ function openVocabChapters(workKey) {
   document.getElementById('vocabChaptersTitle').textContent = SJ_f('{0} 단어장', work.label);
   const container = document.getElementById('vocabChapterList');
   container.innerHTML = '';
-  const data = loadVocabData();
-  work.chapters.forEach(ch => {
-    const count = ((data[workKey] && data[workKey][ch.book]) || []).length;
+  const data = loadVocabData(), mem = loadVocabMemorized();
+  const books = vocabBooksOf(workKey, data);   // 저장한 단어가 있는 권 먼저(번호순), 나머지 등록된 권은 뒤에
+  work.chapters.forEach(ch => { if (books.indexOf(ch.book) < 0) books.push(ch.book); });
+  books.forEach(b => {
+    const list = (data[workKey] && data[workKey][b]) || [], count = list.length, label = vocabChapLabel(workKey, b);
+    const m = list.filter(it => vocabMemG2k(mem, workKey, b, it)).length, pct = count ? Math.round(m / count * 100) : 0;
     const btn = document.createElement('button');
     btn.className = 'vocab-chapter-item';
     btn.innerHTML =
-      '<span class="vocab-chapter-name">' + ch.label + '</span>' +
-      '<span class="vocab-chapter-count">' + count + '개</span>';
-    btn.addEventListener('click', () => openVocabWords(workKey, ch.book, work.label, ch.label));
+      '<span class="vocab-chapter-name">' + escHtml(label) + (count ? '<span class="vh-bar"><i style="width:' + pct + '%"></i></span>' : '') + '</span>' +
+      '<span class="vocab-chapter-count">' + (count ? SJ_f('{0}개 · 외움 {1}', count, m) : SJ_f('{0}개', 0)) + '</span>';
+    btn.addEventListener('click', () => openVocabWords(workKey, b, work.label, label));
     container.appendChild(btn);
   });
   showView('view-vocab-chapters');
@@ -6975,7 +7061,8 @@ function getVocabMemDirs(workKey, book, item) {
   return { g2k: !!entry.g2k, k2g: !!entry.k2g };
 }
 // 한 방향만 암기 여부를 바꾼다. 두 방향 다 꺼지면 저장 공간에서 아예 지운다.
-function setVocabMemDir(workKey, book, item, dir, value) {
+function setVocabMemDir(workKey, book, item, dir, value, fromSrs) {
+  if (!fromSrs) srsFromMem(workKey, book, item, dir, value);   // 직접 체크·해제도 복습 기록에 반영(2026-12-17)
   const data = loadVocabMemorized();
   if (!data[workKey]) data[workKey] = {};
   if (!data[workKey][book]) data[workKey][book] = {};
@@ -6989,10 +7076,9 @@ function setVocabMemDir(workKey, book, item, dir, value) {
   }
   saveVocabMemorizedObj(data);
 }
-// 단어 목록의 "암기완료" 필터·흐리게 표시는 두 방향 모두 외웠을 때만(=완전한 메달) 인정한다.
+// '외움'(목록 필터·흐리게·첫 화면 수)은 뜻(원문 → 뜻)을 외웠을 때. 두 방향 다 외우면 플래시카드에 왕관(2026-12-17 바꿈, 예전엔 두 방향 다여야 외움)
 function isVocabMemorized(workKey, book, item) {
-  const dirs = getVocabMemDirs(workKey, book, item);
-  return dirs.g2k && dirs.k2g;
+  return getVocabMemDirs(workKey, book, item).g2k;
 }
 function setVocabMemorized(workKey, book, item, memorized) {
   setVocabMemDir(workKey, book, item, 'g2k', memorized);
@@ -7012,11 +7098,41 @@ function rateSrs(workKey, book, item, dir, know) {
   if (!d[workKey][book]) d[workKey][book] = {};
   const key = vocabMemKey(item);
   const e = d[workKey][book][key] = d[workKey][book][key] || {};
-  const cur = e[dir] || { b: 0, m: 0 }, now = Date.now();
-  if (know) { cur.b = Math.min(SRS_DAYS.length - 1, cur.b + 1); cur.due = now + SRS_DAYS[cur.b] * 86400000; }
+  const cur = e[dir] || { b: 0, m: 0 }, now = Date.now(), fresh = !e[dir], top = SRS_DAYS.length - 1;
+  // 알았어요: 새 단어이거나 복습할 차례가 된 단어만 한 칸 위로(같은 자리에서 여러 번 눌러 '외움'이 되지 않게, 2026-12-17)
+  if (know) { if (fresh || !cur.due || cur.due <= now) { cur.b = Math.min(top, cur.b + 1); cur.due = now + SRS_DAYS[cur.b] * 86400000; } }
   else { cur.b = 0; cur.m = (cur.m || 0) + 1; cur.due = now; }
   cur.t = now; e[dir] = cur;
   try { localStorage.setItem('vocabSrs', JSON.stringify(d)); } catch (err) { lsFailWarn(); }
+  // 외움과 하나로: 마지막 칸(30일)에 오르면 그 방향은 외움, 틀리면 외움 해제
+  const was = getVocabMemDirs(workKey, book, item)[dir];
+  if (know && cur.b === top && !was) setVocabMemDir(workKey, book, item, dir, true, true);
+  else if (!know && was) setVocabMemDir(workKey, book, item, dir, false, true);
+  logStudy(know);
+}
+// 직접 '외움' 체크 → 마지막 칸(30일 뒤 복습), 해제 → 한 칸 아래로 내려 곧 다시 복습
+function srsFromMem(workKey, book, item, dir, value) {
+  const d = loadSrs(); if (!d[workKey]) d[workKey] = {}; if (!d[workKey][book]) d[workKey][book] = {};
+  const key = vocabMemKey(item), e = d[workKey][book][key] = d[workKey][book][key] || {}, top = SRS_DAYS.length - 1, now = Date.now();
+  const cur = e[dir] || { b: 0, m: 0 };
+  if (value) { cur.b = top; cur.due = now + SRS_DAYS[top] * 86400000; }
+  else { if (!e[dir]) return; cur.b = Math.max(0, Math.min(cur.b, top - 1)); cur.due = now; }
+  cur.t = now; e[dir] = cur;
+  try { localStorage.setItem('vocabSrs', JSON.stringify(d)); } catch (err) { lsFailWarn(); }
+}
+/* 날짜별 학습 기록 vocabLog = { 'YYYY-MM-DD': [본 단어 수, 맞힌 수] } (기기 현지 날짜). 연속 학습일·달력용 */
+function dayKey(t) { const x = t ? new Date(t) : new Date(); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); }
+function loadStudyLog() { try { const o = JSON.parse(localStorage.getItem('vocabLog') || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
+function logStudy(know) {
+  const o = loadStudyLog(), k = dayKey(), v = Array.isArray(o[k]) ? o[k] : [0, 0];
+  v[0]++; if (know) v[1]++; o[k] = v;
+  try { localStorage.setItem('vocabLog', JSON.stringify(o)); } catch (e) {}
+}
+function studyStreak() {   // 오늘(안 했으면 어제)부터 거꾸로 이어진 날 수
+  const o = loadStudyLog(), d = new Date(); let n = 0;
+  if (!o[dayKey(d)]) d.setDate(d.getDate() - 1);
+  while (o[dayKey(d)] && o[dayKey(d)][0] > 0) { n++; d.setDate(d.getDate() - 1); }
+  return n;
 }
 function srsStatusText(workKey, book, item, dir) {
   const e = srsEntry(srsBucket(loadSrs(), workKey, book), item, dir);
@@ -7172,8 +7288,8 @@ function openVocabWords(workKey, book, workLabel, chapterLabel) {
 
   // "그리스어 → 한국어" 같은 방향 라벨을 이 작품의 실제 언어 이름으로 채운다
   const dirSelect = document.getElementById('vocabFlashDirSelect');
-  dirSelect.querySelector('option[value="g2k"]').textContent = langLabel(workKey) + ' → 한국어';
-  dirSelect.querySelector('option[value="k2g"]').textContent = '한국어 → ' + langLabel(workKey);
+  dirSelect.querySelector('option[value="g2k"]').textContent = langLabelL(workKey) + ' → ' + meanLabel();
+  dirSelect.querySelector('option[value="k2g"]').textContent = meanLabel() + ' → ' + langLabelL(workKey);
   document.getElementById('vocabWordsSearchInput').placeholder = SJ_f('{0}·원형·뜻으로 검색', langLabel(workKey));
 
   document.getElementById('vocabFlashControls').style.display = list.length === 0 ? 'none' : '';
@@ -7261,10 +7377,11 @@ function openVocabWords(workKey, book, workLabel, chapterLabel) {
    ============================================================ */
 let currentFlashSession = null;
 
-function openVocabFlashModal(list, workKey, book, direction, displayList) {
+function openVocabFlashModal(list, workKey, book, direction, displayList, home) {
   if (!list.length) return;
-  currentFlashSession = { list: list.slice(), baseLen: list.length, displayList: displayList || list, workKey, book, direction, index: 0, known: 0, missed: 0, retry: {} };
-  document.querySelector('#vocabFlashModalMemG2k .vocab-mem-box-label').textContent = langLabel(workKey);
+  currentFlashSession = { list: list.slice(), baseLen: list.length, displayList: displayList || list, workKey, book, direction, index: 0, known: 0, missed: 0, retry: {}, home: !!home };
+  document.querySelector('#vocabFlashModalMemG2k .vocab-mem-box-label').textContent = langLabelL(workKey);
+  document.querySelector('#vocabFlashModalMemK2g .vocab-mem-box-label').textContent = meanLabel();
   document.getElementById('vocabFlashModalBody').style.display = '';
   document.getElementById('vocabFlashModalDone').classList.remove('show');
   document.getElementById('vocabFlashModalOverlay').classList.add('show');
@@ -7274,6 +7391,7 @@ function openVocabFlashModal(list, workKey, book, direction, displayList) {
 function closeVocabFlashModal() {
   document.getElementById('vocabFlashModalOverlay').classList.remove('show');
   // 모달에서 암기 체크한 내용을 목록 화면에도 반영 (검색어/필터 상태는 그대로 유지)
+  if (currentFlashSession && currentFlashSession.home) { currentFlashSession = null; renderVocabHome(); return; }
   if (currentFlashSession) {
     applyVocabWordsFilter();
     if (window.__refreshReviewLabel) window.__refreshReviewLabel();
@@ -7295,6 +7413,10 @@ function renderFlashModalCard() {
   document.getElementById('vocabFlashModalDone').classList.remove('show');
 
   const item = s.list[s.index];
+  if (item._wk !== undefined && (item._wk !== s.workKey || item._bk !== s.book)) {   // 오늘 복습: 여러 작품이 섞임
+    s.workKey = item._wk; s.book = item._bk;
+    document.querySelector('#vocabFlashModalMemG2k .vocab-mem-box-label').textContent = langLabelL(s.workKey);
+  }
   const glossFull = glossFullText(item);
   const lang = langLabel(s.workKey);
   let label, mainText, answerText;
@@ -7319,10 +7441,10 @@ function renderFlashModalCard() {
     answerHtml += '<span class="vocab-flash-modal-parse">뜻 · ' + glossFull + '</span>';
   }
   if (item.parse) {
-    answerHtml += '<span class="vocab-flash-modal-parse">문법 분석 · ' + item.parse + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">문법 분석 · ' + gramL(item.parse) + '</span>';
   }
   if (item.principalParts) {
-    answerHtml += '<span class="vocab-flash-modal-parse">주요형 · ' + item.principalParts + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">주요형 · ' + gramL(item.principalParts) + '</span>';
   }
   const lemmaText = item.lemma || '';
   const showLemma = lemmaText && lemmaText !== mainText && lemmaText !== answerText;
@@ -7719,8 +7841,8 @@ function deleteQuizSession(workKey, book, id) {
 // g2k/k2g 라벨은 "그리스어" 같은 이름을 하드코딩하지 않고 workKey에 맞는 언어 이름을 붙인다.
 function directionLabel(dir, workKey) {
   const map = {
-    g2k: langLabel(workKey) + ' → 한국어',
-    k2g: '한국어 → ' + langLabel(workKey),
+    g2k: langLabelL(workKey) + ' → ' + meanLabel(),
+    k2g: meanLabel() + ' → ' + langLabelL(workKey),
     parse: '문법 분석(파싱)',
     pparts: '주요형(Principal Parts)'
   };
@@ -7891,8 +8013,8 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
   const dirBtnK2g = document.querySelector('.quiz-dir-btn[data-dir="k2g"]');
   const dirBtnParse = document.querySelector('.quiz-dir-btn[data-dir="parse"]');
   const dirBtnPparts = document.querySelector('.quiz-dir-btn[data-dir="pparts"]');
-  dirBtnG2k.textContent = langLabel(workKey) + ' → 한국어';
-  dirBtnK2g.textContent = '한국어 → ' + langLabel(workKey);
+  dirBtnG2k.textContent = langLabelL(workKey) + ' → ' + meanLabel();
+  dirBtnK2g.textContent = meanLabel() + ' → ' + langLabelL(workKey);
   const showParseBtn = WORKS_WITH_PARSE.has(workKey);
   const showPpartsBtn = WORKS_WITH_PPARTS.has(workKey);
   dirBtnParse.style.display = showParseBtn ? '' : 'none';
@@ -8091,11 +8213,11 @@ function renderQuizQuestion() {
   } else if (q.direction === 'parse') {
     label = '이 단어를 문법적으로 분석해보세요 (격·시제·인칭·수 등)';
     mainText = w.g;
-    answerText = w.parse || '';
+    answerText = gramL(w.parse || '');
   } else if (q.direction === 'pparts') {
     label = '이 단어의 주요형(Principal Parts)은 무엇일까요?';
     mainText = w.g;
-    answerText = w.principalParts || '';
+    answerText = gramL(w.principalParts || '');
   } else {
     label = '이 뜻에 해당하는 ' + lang + ' 단어는 무엇일까요?';
     mainText = glossFull;
@@ -8114,7 +8236,7 @@ function renderQuizQuestion() {
   }
   // '파싱' 문제 자체는 답이 곧 문법 분석 정보이므로 중복해서 보여주지 않는다.
   if (q.direction !== 'parse' && w.parse) {
-    answerHtml += '<span class="quiz-answer-parse">문법 분석 · ' + w.parse + '</span>';
+    answerHtml += '<span class="quiz-answer-parse">문법 분석 · ' + gramL(w.parse) + '</span>';
   }
   // 원형(사전형)이 있고 이미 화면에 표시된 내용과 다르면 항상 같이 보여준다
   const lemmaText = w.lemma || '';
@@ -8238,6 +8360,9 @@ function gradeAnswer(isCorrect) {
     gloss_kr: w.gloss_kr, gloss_en: w.gloss_en, parse: w.parse, principalParts: w.principalParts,
     direction: q.direction, correct: isCorrect, userAnswer
   });
+  // 시험 답도 복습 기록에(뜻·역방향 문제). 파싱·주요형은 날짜 기록만
+  if (q.direction === 'g2k' || q.direction === 'k2g') rateSrs(currentQuiz.workKey, currentQuiz.book, w, q.direction, isCorrect);
+  else logStudy(isCorrect);
   currentQuiz.index++;
   renderQuizQuestion();
 }
@@ -9473,7 +9598,7 @@ const LS_LIMIT_GUESS = 5 * 1024 * 1024;
 const LS_CAT_LABEL = { vocab: '단어장', quiz: '시험·암기 기록', memo: '메모', bookmark: '북마크', mytrans: '내 번역', edits: '내 수정분 (정보 추가)', backup: '수정분 백업', other: '그 밖 (설정·읽던 위치 등)' };
 function lsCategory(k) {
   if (k === 'vocabData') return 'vocab';
-  if (k === 'vocabQuizSessions' || k === 'vocabSrs' || k === 'vocabMemorized') return 'quiz';
+  if (k === 'vocabQuizSessions' || k === 'vocabSrs' || k === 'vocabMemorized' || k === 'vocabLog') return 'quiz';
   if (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0) return 'memo';
   if (k.indexOf('mytrans::') === 0) return 'mytrans';
   if (k === BM_KEY) return 'bookmark';
@@ -14277,6 +14402,31 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 /* 한국어가 아닌 화면: 한국어 AI 해설 접힘 칸 */
 /* 폰: 행 칸이 양옆으로 24px 번지는데 화면 여백은 20px → 4px 넘침(문서 폭 394). 여백만큼만 번지게 */
 @media (max-width:640px){.study-view .line-block{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
+/* 폰 단어장(2026-12-17): 플래시카드 선택칸 3개가 한 줄을 고집해 레이아웃 폭이 522~563px로 늘고(고정 창까지 잘림), 머리 버튼도 넘쳤다 */
+@media (max-width:640px){.vocab-flash-selects{flex-wrap:wrap}.vocab-flash-selects>*{flex:1 1 auto;min-width:0}.vocab-flash-select{max-width:100%}
+.vocab-flash-modal-answer-wrap{flex-direction:column;align-items:stretch;gap:10px}.vocab-flash-modal-answer-wrap>*{max-width:100%}
+.vocab-words-header{flex-wrap:wrap;gap:8px}.vocab-words-header h1{flex:1 0 100%}.vocab-words-header .vocab-quiz-btn{flex:1 1 0}}
+/* 단어장 첫 화면 요약 */
+.vh-sum{margin:6px 0 22px;padding:16px;border:1px solid var(--border-soft);border-radius:var(--radius-lg,14px);background:var(--card-bg)}
+.vh-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-bottom:14px}
+.vh-stats b{display:block;font-size:26px;line-height:1.15;font-weight:700;color:var(--text-main);font-variant-numeric:tabular-nums}
+.vh-stats b small{font-size:13px;font-weight:500;color:var(--text-sub);margin-left:1px}
+.vh-stats span{font-size:12px;color:var(--text-sub)}
+.vh-go{width:100%;min-height:46px;font-size:15px}
+.vh-none{margin:0;text-align:center;color:var(--text-sub);font-size:14px}
+.vh-cal{display:grid;grid-template-rows:repeat(7,11px);grid-auto-flow:column;grid-auto-columns:11px;gap:3px;margin:14px auto 0;width:max-content}
+.vh-cal i{display:block;border-radius:2px;background:color-mix(in srgb,var(--text-faint) 16%,transparent)}
+.vh-cal i.l1{background:color-mix(in srgb,var(--accent) 30%,transparent)}.vh-cal i.l2{background:color-mix(in srgb,var(--accent) 52%,transparent)}
+.vh-cal i.l3{background:color-mix(in srgb,var(--accent) 76%,transparent)}.vh-cal i.l4{background:var(--accent)}
+.vh-h{font-size:15px;margin:20px 0 8px;color:var(--text-main)}
+.vh-wrong{border:1px solid var(--border-soft);border-radius:12px;overflow:hidden;background:var(--card-bg)}
+.vh-wrow{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:baseline;width:100%;padding:11px 14px;border:0;border-top:1px solid var(--border-soft);background:none;text-align:left;cursor:pointer;color:inherit;font:inherit}
+.vh-wrow:first-child{border-top:0}
+.vh-wg{font-family:var(--serif);font-size:17px}.vh-wm{font-size:13px;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.vh-wn{font-size:12px;color:#b4442f;white-space:nowrap}
+.vh-wgo{margin-top:10px}
+.vh-bar{display:block;height:4px;margin-top:7px;border-radius:2px;background:color-mix(in srgb,var(--text-faint) 18%,transparent);overflow:hidden;max-width:220px}
+.vh-bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
 .sj-edge-back{position:fixed;left:0;top:50%;z-index:300;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;padding-bottom:3px;box-sizing:border-box;background:var(--card-bg);color:var(--text-sub);box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;pointer-events:none}
 .sj-edge-back.go{background:var(--text-main);color:var(--bg)}
 .sj-ko-notes{margin:14px 0 4px;border-top:1px solid var(--border);padding-top:10px}
