@@ -26,15 +26,15 @@ function collect() {
   const BASE = {
     iliad: ['일리아스', '고대 그리스어', 'grc', '권', '호메로스', 'Iliad'], meta: ['변신 이야기', '라틴어', 'la', '권', '오비디우스', 'Meta'],
     genesis: ['창세기', '고전 히브리어', 'he', '장', '', 'Genesis'], cid: ['엘 시드의 노래', '고대 카스티야어', 'es', '칸타르', '', 'Cid'],
-    lusiadas: ['우스 루지아다스', '고전 포르투갈어', 'pt', '권', '루이스 드 카몽이스', 'Lusiadas'], sanguo: ['삼국지연의', '한문', 'zh-Hant', '회', '나관중', 'Sanguo'],
-    sanguozhi: ['정사 삼국지', '한문', 'zh-Hant', '권', '진수', 'Sanguozhi']
+    lusiadas: ['우스 루지아다스', '고전 포르투갈어', 'pt', '권', '루이스 드 카몽이스', 'Lusiadas'], sanguo: ['삼국지연의', '한자문어', 'zh-Hant', '회', '나관중', 'Sanguo'],
+    sanguozhi: ['정사 삼국지', '한자문어', 'zh-Hant', '권', '진수', 'Sanguozhi']
   };
   const W = {};
   const put = (key, o) => { W[key] = Object.assign(W[key] || {}, o); };
   Object.entries(BASE).forEach(([k, v]) => put(k, { title: v[0], langName: v[1], lang: v[2], unit: v[3], author: v[4], name: v[5] }));
   HEB_BOOKS.forEach(b => put(b.key, { title: b.label, langName: '고전 히브리어', lang: 'he', unit: b.unit, name: b.name, cat: b.sec || '', note: b.note || '', max: (b.counts || []).length }));
   GNT_BOOKS.forEach(b => put(b.key, { title: b.label, langName: b.lang || (b.lat ? '라틴어' : '코이네 그리스어'), lang: b.lat ? 'la' : 'grc', unit: b.unit, name: b.name, cat: b.sec || '', note: b.note || '', abbr: b.abbr || '', max: (b.counts || []).length }));
-  (typeof HAN_WORKS !== 'undefined' ? HAN_WORKS : []).forEach(w => put(w.key, { title: w.label, langName: '한문', lang: w.grp === 'kr' ? 'ko-Hani' : 'zh-Hant', unit: w.unit, name: w.name, cat: w.genre || '', author: w.author || '', orig: w.orig || '', max: w.max }));
+  (typeof HAN_WORKS !== 'undefined' ? HAN_WORKS : []).forEach(w => put(w.key, { title: w.label, langName: '한자문어', lang: w.grp === 'kr' ? 'ko-Hani' : 'zh-Hant', unit: w.unit, name: w.name, cat: w.genre || '', author: w.author || '', orig: w.orig || '', max: w.max }));
   (typeof ROM_WORKS !== 'undefined' ? ROM_WORKS : []).forEach(w => put(w.key, { title: w.label, langName: w.lang === 'pt' ? '포르투갈어' : '스페인어', lang: w.lang, unit: w.unit, name: w.name, cat: w.genre || '', author: w.author || '', orig: w.orig || '', max: w.max }));
   if (typeof ORIG !== 'undefined') Object.values(W).forEach(w => { const o = ORIG['shelf' + w.name]; if (o && !w.orig) w.orig = o[1]; });
   Object.entries(EXTRA_WORKS).forEach(([k, e]) => { if (W[k] && !W[k].max) W[k].max = e.grid[1]; });

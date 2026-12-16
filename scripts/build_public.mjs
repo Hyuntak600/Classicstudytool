@@ -17,7 +17,7 @@ const SITE = (process.env.SITE_URL || '').replace(/\/+$/, '');
 
 // 공개할 것: 이 목록에 없는 파일은 올라가지 않는다
 const PAGES = ['shell.html', 'index.html', 'about.html', 'privacy.html', 'contact.html', 'terms.html', 'refund.html', 'security.html'];
-const FILES = ['manifest.json', 'sw.js', 'classics_data_generation_prompt.md'];   // 규격 파일은 '정보 추가'가 불러 쓴다
+const FILES = ['manifest.json', 'sw.js', 'classics_data_generation_prompt.md', 'policy.css'];   // policy.css: 정책 페이지 공통 스타일   // 규격 파일은 '정보 추가'가 불러 쓴다
 const DIRS = [
   ['data', /\.(js|json)$/i, /(^|\/)\.|\.tmp\.js$/],          // 원문 데이터. 숨김 파일(.cost-ledger 등)·임시 파일 제외
   ['img', /\.(jpe?g|png|webp|svg|gif|ico|js)$/i, null],
@@ -58,7 +58,7 @@ for (const f of POLICY_PAGES) {
     const D = { ...JSON.parse(fs.readFileSync(path.join(ROOT, 'i18n', ui + '.json'), 'utf8')), ...JSON.parse(fs.readFileSync(path.join(ROOT, 'i18n', 'pages', ui + '.json'), 'utf8')) };
     let s = translatePage(src, D, policyMiss)
       .replace('<html lang="ko"', `<html lang="${ui}"`)
-      .replace('td:first-child{font-weight:600;white-space:nowrap}', 'td:first-child{font-weight:600;min-width:7rem;max-width:11rem}')   // 번역된 작품명은 길어서 한 줄로 두면 다른 칸이 찌그러진다
+      .replace('href="policy.css"', 'href="../policy.css"')
       .replace(/href="shell\.html"/g, `href="../shell.html?lang=${ui}"`)
       .replace(/deed\.ko"/g, `deed.${cc}"`)
       .replace('<script src="img/covers/covers.js"></script>', `<script>window.UI_LANG=${JSON.stringify(ui)}</script><script src="../i18n/${ui}.js"></script><script src="../img/covers/covers.js"></script>`)

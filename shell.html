@@ -3996,9 +3996,10 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
     if (/^zh/.test(t)) return /hant|tw|hk|mo/.test(t) ? 'zh-Hant' : 'zh-Hans';
     var b = t.split('-')[0]; return L.indexOf(b) >= 0 ? b : '';
   }
-  var q = (location.search.match(/[?&]lang=([\w-]+)/) || [])[1], lang = '';
+  var ST = window.__SJ_STATIC;   // 정적 장 페이지(/iliad/1/, /en/iliad/1/)가 이 앱을 같은 주소에 띄운 경우: 그 페이지의 언어로(저장은 안 함)
+  var q = ST ? ST.lang : (location.search.match(/[?&]lang=([\w-]+)/) || [])[1], lang = '';
   for (var i = 0; i < L.length; i++) if (q && L[i].toLowerCase() === q.toLowerCase()) lang = L[i];
-  if (lang) try { localStorage.setItem('uiLang', lang); } catch (e) {}
+  if (lang && !ST) try { localStorage.setItem('uiLang', lang); } catch (e) {}
   if (!lang) try { lang = localStorage.getItem('uiLang') || ''; } catch (e) {}
   if (L.indexOf(lang) < 0) { lang = ''; var nl = navigator.languages || [navigator.language]; for (var j = 0; j < nl.length && !lang; j++) lang = pick(nl[j]); }
   if (!lang) lang = 'en';   // 지원하지 않는 언어의 브라우저는 영어로
@@ -8795,7 +8796,7 @@ const LANG_SHELVES = [
   { id: 'langZh', name: '漢字文語', code: 'zh-Hant', books: [], groups: [
     { id: 'zhWy', name: '文言文', ko: '문언문', books: ['shelfSanguozhi'] },
     { id: 'zhBh', name: '白話文', ko: '백화문', books: ['shelfSanguo'] },
-    { id: 'zhKr', name: '韓國漢字文語', ko: '한국 한자문어', books: [] }   // 삼국사기 등은 HAN_WORKS 에 grp: 'kr' 로 넣으면 여기 붙는다
+    { id: 'zhKr', name: '韓國漢文', ko: '한국 한문', books: [] }   // 삼국사기 등은 HAN_WORKS 에 grp: 'kr' 로 넣으면 여기 붙는다
   ] }
 ];
 (function addHebrewShelves() {
@@ -12012,7 +12013,7 @@ function goToLine(viewId, idx) {
   });
   const LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '히브리어', cid: '고대 카스티야어', lusiadas: '포르투갈어', sanguo: '한자문어(문언문)', sanguozhi: '한자문어(문언문)' };
   HEB_BOOKS.forEach(b => { LANG[b.key] = '히브리어'; });
-  HAN_WORKS.forEach(w => { LANG[w.key] = { wy: '한자문어(문언문)', bh: '한자문어(백화문)', kr: '한자문어(한국 문헌)' }[w.grp]; });
+  HAN_WORKS.forEach(w => { LANG[w.key] = { wy: '한자문어(문언문)', bh: '한자문어(백화문)', kr: '한국 한문' }[w.grp]; });
   ROM_WORKS.forEach(w => { LANG[w.key] = w.R.label; });
   GNT_BOOKS.forEach(b => { LANG[b.key] = b.lang || '코이네 그리스어'; });
   const refOf = n => { const f = lineByNo(n); return f ? f.ref : refFor(n); };
@@ -14698,6 +14699,12 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   function setMeta(sel, attr, v) { var e = document.querySelector(sel); if (e) e.setAttribute(attr, v); }
   window.SJ_route = function (viewId) {
     try {
+      var ST = window.__SJ_STATIC;
+      if (ST) {   // 정적 장 페이지 위에 뜬 앱: 그 장이면 주소·제목·canonical(정적 페이지 것)을 그대로 두고, 다른 화면이면 앱 주소로 바꾼다(<base> 기준 상대 주소)
+        var c0 = chapOf(viewId), same = c0 && c0.workKey === ST.work && String(c0.book) === String(ST.book);
+        if (history.replaceState) history.replaceState(null, '', same ? location.pathname + '#/' + ST.work + '/' + ST.book : 'shell.html?lang=' + (window.UI_LANG || 'ko') + (c0 ? '#/' + c0.workKey + '/' + c0.book : ''));
+        if (same) return;
+      }
       var c = chapOf(viewId), t = BASE_T, d = BASE_D, path = '/shell', h = '';
       if (c) {
         var nm = NAME[c.workKey] || c.workKey, u = UNIT[c.workKey] || '권';
@@ -14707,7 +14714,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
       }
       document.title = t; setMeta('meta[name="description"]', 'content', d);
       setMeta('#sjOgTitle', 'content', t); setMeta('#sjOgDesc', 'content', d); if (SITE.indexOf('YOUR') < 0) setMeta('#sjCanonical', 'href', SITE + path);
-      if (!/^#embed=/.test(location.hash) && history.replaceState) history.replaceState(null, '', location.pathname + location.search + h);
+      if (!ST && !/^#embed=/.test(location.hash) && history.replaceState) history.replaceState(null, '', location.pathname + location.search + h);
     } catch (e) {}
   };
   function fromHash() {
@@ -15851,11 +15858,12 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
     Object.keys(NAMES).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = NAMES[k]; o.lang = k; if (k === LANG) o.selected = true; sel.appendChild(o); });
     sel.addEventListener('change', function () {
       try { localStorage.setItem('uiLang', sel.value); } catch (e) {}
+      if (window.__SJ_STATIC) { location.href = 'shell.html?lang=' + sel.value + location.hash; return; }   // 정적 장 페이지는 언어가 고정이라 앱 주소로
       location.href = location.pathname + location.search.replace(/([?&])lang=[\w-]+&?/, '$1').replace(/[?&]$/, '') + location.hash;
     });
     row.appendChild(lab); row.appendChild(sel); menu.insertBefore(row, menu.firstChild);
   }
-  window.SJ_setLang = function (l) { try { localStorage.setItem('uiLang', l); } catch (e) {} location.reload(); };
+  window.SJ_setLang = function (l) { try { localStorage.setItem('uiLang', l); } catch (e) {} if (window.__SJ_STATIC) location.href = 'shell.html?lang=' + l + location.hash; else location.reload(); };
 
   var D = (window.__I18N || {})[LANG];
   if (LANG !== 'ko' && !D) { LANG = window.UI_LANG = 'ko'; document.documentElement.lang = 'ko'; document.documentElement.setAttribute('data-ui', 'ko'); }   // 사전을 못 읽으면 한국어로

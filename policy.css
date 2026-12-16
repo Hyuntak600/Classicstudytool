@@ -1,0 +1,57 @@
+/* 정책 페이지 6종(about·privacy·contact·terms·refund·security)과 언어판 공통 스타일. 색·글꼴은 앱(shell.html)과 같게:
+   배경 #fafaf8, 글자 #1b1d23, 강조 #2f5aa0, 제목은 EB Garamond(한글은 Noto Serif KR), 본문은 Noto Sans KR */
+:root{--bg:#fafaf8;--bg-alt:#f2f2ee;--text:#1b1d23;--sub:#555a67;--faint:#7d828e;--accent:#2f5aa0;--line:#dcdcd5;
+  --serif:"EB Garamond","Noto Serif KR","Noto Serif TC",Georgia,serif;
+  --sans:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#141519;--bg-alt:#1c1d22;--text:#e9e9e6;--sub:#a6aab5;--faint:#7f8390;--accent:#93b2ec;--line:#30333b}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+/* 머리말: 앱 상단 바와 같은 높이·글꼴 */
+.bar{border-bottom:1px solid var(--line)}
+.bar-in{max-width:40rem;margin:0 auto;min-height:64px;padding:0 1.25rem;display:flex;align-items:center;gap:.25rem 1.25rem;flex-wrap:wrap}
+.brand{font:600 21px/1 var(--serif);color:var(--text);text-decoration:none;margin-right:auto;padding:.75rem 0}
+.bar nav{display:flex;gap:1.25rem}
+.bar nav a{color:var(--sub);text-decoration:none;font-size:.9375rem;padding:.75rem 0}
+.bar nav a:hover{color:var(--text)}
+.bar nav a[aria-current]{color:var(--text);box-shadow:inset 0 -2px 0 var(--text)}
+
+/* 본문 */
+main{max-width:40rem;margin:0 auto;padding:3.5rem 1.25rem 3rem}
+h1{font:500 clamp(2.125rem,7vw,2.75rem)/1.12 var(--serif);letter-spacing:-.005em;margin:0 0 1.25rem;text-wrap:balance}
+h2{font:600 1.375rem/1.3 var(--serif);margin:3rem 0 .75rem;text-wrap:balance}
+h3{font:600 1.0625rem/1.4 var(--sans);margin:2rem 0 .5rem}
+p,ul,ol{margin:0 0 1rem}
+ul,ol{padding-left:1.25rem}
+li{margin:.25rem 0}
+.lead{font-size:1.125rem;line-height:1.7}
+strong{font-weight:600}
+.todo{color:var(--sub);border-bottom:1px dashed var(--faint)}
+.mail{font:500 clamp(1.375rem,5vw,1.75rem)/1.3 var(--serif);margin:1.5rem 0 2rem}
+.mail a{text-decoration:none;border-bottom:1px solid currentColor}
+
+/* 표: 넓은 화면은 표, 휴대폰은 한 행씩 세로로 */
+.scroll{margin:1rem 0 1.5rem}
+table{border-collapse:collapse;width:100%;font-size:.9375rem;line-height:1.6}
+th{font-weight:600;color:var(--sub);font-size:.8125rem;text-align:left;padding:0 1rem .5rem 0;border-bottom:1px solid var(--text)}
+td{padding:.875rem 1rem .875rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font:600 1.0625rem/1.4 var(--serif);min-width:7rem;max-width:12rem}
+td+td+td{color:var(--sub);font-size:.875rem}
+@media(max-width:600px){
+  table,tbody,tr,td{display:block;width:auto}
+  tr:has(th){display:none}
+  tr{padding:1rem 0;border-bottom:1px solid var(--line)}
+  td{padding:0;border:0;max-width:none}
+  td:first-child{margin-bottom:.25rem}
+  td+td+td{margin-top:.375rem}
+}
+
+/* 꼬리말 */
+.foot{max-width:40rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;border-top:1px solid var(--line);font-size:.8125rem;line-height:1.6;color:var(--faint)}
+.foot nav{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin-bottom:.5rem}
+.foot nav a{color:var(--sub);text-decoration:none;padding:.25rem 0}
+.foot nav a:hover{color:var(--text);text-decoration:underline}
+.foot p{margin:0}

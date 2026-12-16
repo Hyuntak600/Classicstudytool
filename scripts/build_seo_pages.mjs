@@ -13,7 +13,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&am
 const CJK = /[\u3400-\u9fff\uf900-\ufaff]/, HANGUL = /[가-힣]/;
 const joinWords = ws => ws.map(w => w.g || '').join(ws[0] && CJK.test(ws[0].g || '') ? '' : ' ').normalize('NFC');
 const RTL = new Set(['he']);
-const LANG_ORDER = [['he', '히브리어'], ['grc', '그리스어'], ['la', '라틴어'], ['zh-Hant', '한자문어'], ['ko-Hani', '한자문어(한국)'], ['es', '스페인어'], ['pt', '포르투갈어']];
+const LANG_ORDER = [['he', '히브리어'], ['grc', '그리스어'], ['la', '라틴어'], ['zh-Hant', '한자문어'], ['ko-Hani', '한국 한문'], ['es', '스페인어'], ['pt', '포르투갈어']];
 
 // 페이지 언어: ui = 앱 사전 코드(?lang=), dir = 주소 앞부분, hl = hreflang
 const LANGS = [
@@ -28,7 +28,7 @@ const NATIVE = { ko: '한국어', en: 'English', 'zh-Hans': '简体中文', 'zh-
 const S = {
   ko: { lib: '작품 목록', libTitle: '작품 목록 — 고전·성경 원문 읽기 | Unstolen', libDesc: '히브리어·그리스어·라틴어·한자문어·스페인어·포르투갈어 고전과 성경 원문을 번역·단어 분석과 함께 읽는 Unstolen의 전체 작품 목록.',
     count: '원문 {0}종', workTitle: '{0} 원문 읽기 | Unstolen', workDesc: '{0} — {1} 원문을 {2}별로 읽는 학습 페이지. {3}{2} 수록.', open: '앱에서 읽기', openA: '앱에서 단어별 분석으로 읽기', tapApp: '',
-    foot: '단어별 분석·해설은 AI의 도움으로 만든 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요. 원문 출처와 라이선스는 {0}에 있습니다.', langs: '다른 언어', hanKr: '한자문어(한국)' },
+    foot: '단어별 분석·해설은 AI의 도움으로 만든 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요. 원문 출처와 라이선스는 {0}에 있습니다.', langs: '다른 언어', hanKr: '한국 한문' },
   en: { lib: 'All works', libTitle: 'All works — read classical and biblical texts in the original | Unstolen', libDesc: 'Every text on Unstolen: Hebrew, Greek, Latin, Literary Chinese, Spanish and Portuguese classics and the Bible in the original language, with a free word-by-word study app.',
     count: '{0} texts', workTitle: '{0} — original text | Unstolen', workDesc: '{0}: the original {1} text, {3} sections, with a free word-by-word study app.', chTitle: '{0} — original {1} text{2} | Unstolen', chGloss: ' with word glosses',
     chDesc: '{0} in the original {1}. Read it line by line, then open the study app for word-by-word grammar.', open: 'Read in the study app', openA: 'Read in the study app', tapApp: '',
@@ -136,7 +136,18 @@ function rowsOf(root, c, cache) {
 
 // rel = 'library' | '<key>' | '<key>/<n>' (언어 앞부분 없이). alts = [{ L, rel }] 같은 내용의 언어판들
 const relOf = (L, rel) => (L.dir ? L.dir + '/' : '') + rel + '/';
-const page = ({ L, rel, title, desc, site, alts, ld, body }) => {
+// 장 페이지는 JS가 되면 같은 주소에서 앱(shell.html)으로 바뀐다: 로딩 표시 → shell.html 을 받아 <base> 를 넣고 document.write.
+// 다른 주소로 보내지 않으므로(리디렉션 아님) 구글이 그린 화면도 이 주소의 것이고, 정적 페이지의 제목·설명·canonical·hreflang 을 앱 머리에 옮겨 둔다.
+// 받기에 실패하거나 12초가 넘으면 정적 페이지를 그대로 보여 준다. ?static 을 붙이면 정적 페이지만 본다
+const BOOT_CSS = 'html.sj-boot body{visibility:hidden}html.sj-boot::after{content:"";position:fixed;left:50%;top:42%;width:26px;height:26px;margin:-13px;border:2px solid rgba(120,110,90,.25);border-top-color:#7a6440;border-radius:50%;animation:sjspin .8s linear infinite}@keyframes sjspin{to{transform:rotate(360deg)}}';
+const bootHead = (S, up, keep) => `<style>${BOOT_CSS}</style>
+<script>(function(){var d=document.documentElement;if(!window.fetch||!history.replaceState||/[?&]static\\b/.test(location.search))return;d.classList.add('sj-boot');
+var S=${JSON.stringify(S)},K=${JSON.stringify(keep).replace(/</g, '\\u003c')},B=${JSON.stringify(up)};function fail(){d.classList.remove('sj-boot')}var t=setTimeout(fail,12000);
+fetch(B+'shell.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){if(!d.classList.contains('sj-boot'))return;clearTimeout(t);
+h=h.replace(/<title>[\\s\\S]*?<\\/title>/,'').replace(/<meta name="description"[^>]*>/,'').replace(/<link rel="canonical"[^>]*>/,'').replace('<head>',function(){return '<head><base href="'+B+'"><script>window.__SJ_STATIC='+JSON.stringify(S)+'<\\/script>'+K});
+history.replaceState(null,'',location.pathname+'#/'+S.work+'/'+S.book);document.open();document.write(h);document.close()}).catch(fail)})()</script>
+`;
+const page = ({ L, rel, title, desc, site, alts, ld, body, boot }) => {
   const depth = relOf(L, rel).split('/').length - 1, up = '../'.repeat(depth), s = S[L.ui];
   const abs = r => site ? site + '/' + r : '';
   const canonical = abs(relOf(L, rel));
@@ -151,7 +162,7 @@ const page = ({ L, rel, title, desc, site, alts, ld, body }) => {
 ${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n<meta property="og:url" content="${esc(canonical)}">\n` : ''}${hreflang}<meta property="og:type" content="article"><meta property="og:site_name" content="Unstolen"><meta property="og:locale" content="${L.hl.replace('-', '_')}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <link rel="icon" href="${up}img/icon-192.png"><link rel="manifest" href="${up}manifest.json">
 <style>${CSS}</style>
-${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n` : ''}</head>
+${boot ? bootHead(boot, up, `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">` + (canonical ? `<link rel="canonical" href="${esc(canonical)}">` : '') + hreflang) : ''}${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n` : ''}</head>
 <body><div class="wrap">
 <header><a class="brand" href="${app}">Unstolen</a><a href="${up}${L.dir ? L.dir + '/' : ''}library/">${esc(s.lib)}</a><a href="${pol}about.html">About</a></header>
 <main>
@@ -223,7 +234,7 @@ export function buildSeoPages({ root, out, site }) {
             { '@type': 'ListItem', position: 1, name: s.lib, item: site ? site + '/' + relOf(L, 'library') : undefined },
             { '@type': 'ListItem', position: 2, name: wn, item: site ? site + '/' + relOf(L, key) : undefined },
             { '@type': 'ListItem', position: 3, name: ko ? `${n}${w.unit || '권'}` : unitName(L, w, key, n) }] }] };
-        write(L, `${key}/${n}`, page({ L, rel: `${key}/${n}`, title, desc, site, alts: chAlts, ld, body:
+        write(L, `${key}/${n}`, page({ L, rel: `${key}/${n}`, title, desc, site, alts: chAlts, ld, boot: { lang: L.ui, work: key, book: n }, body:
           `<p class="crumb"><a href="../../library/">${esc(s.lib)}</a> › <a href="../">${esc(wn)}</a></p>
 <h1>${esc(label)}</h1>
 <p class="sub">${esc(ko ? [w.langName, w.orig, w.author || w.cat, w.note].filter(Boolean).join(' · ') : subLine(L, w))}</p>
