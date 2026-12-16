@@ -12,6 +12,16 @@ data/*.tmp.json
 data/**/*.tmp.js
 data/**/*.tmp.json
 
+# Python bytecode and cache directories
+__pycache__/
+*.pyc
+
+# Graphify generated cache
+/graphify-out/cache/
+
+# Gemini-generated temporary Python scripts
+gemini-code-*.py
+
 # OS / 편집기 임시 파일
 .DS_Store
 Thumbs.db
