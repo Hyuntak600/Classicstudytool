@@ -7299,7 +7299,7 @@ function openVocabWords(workKey, book, workLabel, chapterLabel) {
   const refreshReviewLabel = () => {
     const c = reviewCounts(list, workKey, book, vocabFlashState.direction);
     const opt = document.querySelector('#vocabFlashOrderSelect option[value="review"]');
-    if (opt) opt.textContent = '복습 순 (복습 ' + c.due + ' · 새 ' + c.fresh + ')';
+    if (opt) opt.textContent = SJ_f('복습 순 (복습 {0} · 새 {1})', c.due, c.fresh);
   };
   refreshReviewLabel();
   window.__refreshReviewLabel = refreshReviewLabel;
@@ -9520,7 +9520,7 @@ function renderBookmarkList() {
     head.appendChild(loc);
     main.appendChild(head);
     if (e.greek) { const g = document.createElement('div'); g.className = 'bm-greek'; g.textContent = e.greek; if (e.ch && isHeb(e.ch.workKey)) g.dir = 'rtl'; main.appendChild(g); }
-    if (e.trans) { const t = document.createElement('div'); t.className = 'bm-trans'; t.textContent = e.trans; main.appendChild(t); }
+    if (e.trans && (window.UI_LANG || 'ko') === 'ko') { const t = document.createElement('div'); t.className = 'bm-trans'; t.textContent = e.trans; main.appendChild(t); }
     const act = document.createElement('div'); act.className = 'memo-actions2';
     if (e.ch) { const go = document.createElement('button'); go.type = 'button'; go.className = 'memo-link'; go.textContent = '그 행으로 이동'; go.addEventListener('click', () => bmGo(e)); act.appendChild(go); }
     const del = document.createElement('button'); del.type = 'button'; del.className = 'memo-link danger'; del.textContent = '북마크 해제';
@@ -9599,7 +9599,7 @@ const LS_CAT_LABEL = { vocab: '단어장', quiz: '시험·암기 기록', memo: 
 function lsCategory(k) {
   if (k === 'vocabData') return 'vocab';
   if (k === 'vocabQuizSessions' || k === 'vocabSrs' || k === 'vocabMemorized' || k === 'vocabLog') return 'quiz';
-  if (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0) return 'memo';
+  if (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0 || k.indexOf('memof::') === 0) return 'memo';
   if (k.indexOf('mytrans::') === 0) return 'mytrans';
   if (k === BM_KEY) return 'bookmark';
   if (k === 'userLinesBackup') return 'backup';
@@ -14429,6 +14429,10 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 .vh-bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
 .sj-edge-back{position:fixed;left:0;top:50%;z-index:300;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;padding-bottom:3px;box-sizing:border-box;background:var(--card-bg);color:var(--text-sub);box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;pointer-events:none}
 .sj-edge-back.go{background:var(--text-main);color:var(--bg)}
+.sj-fmemo{display:block;width:100%;min-height:44px;resize:vertical;font-family:var(--sans);font-size:13.5px;color:var(--text-main);border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;box-sizing:border-box;background:var(--bg-alt);margin:2px 0 8px}
+.sj-fmemo:focus{outline:none;border-color:var(--accent);background:var(--card-bg)}
+/* 한국어가 아닌 화면: 앱 번역은 한국어뿐이라 번역 버튼·번역 칸을 뺀다(2026-12-17 운영자) */
+html:not([lang="ko"]) button[id^="transToggle"],html:not([lang="ko"]) .trans-box{display:none!important}
 .sj-ko-notes{margin:14px 0 4px;border-top:1px solid var(--border);padding-top:10px}
 .sj-ko-notes>summary{cursor:pointer;font-size:12.5px;color:var(--text-sub);list-style:none;display:flex;align-items:center;gap:6px;min-height:32px}
 .sj-ko-notes>summary::-webkit-details-marker{display:none}
@@ -14881,7 +14885,7 @@ function ensureDlg() {
   var d = document.createElement('div'); d.id = 'sjExpOv'; d.className = 'sj-ov';
   d.innerHTML = '<div class="sj-card" role="dialog" aria-modal="true" aria-label="인용"><button class="sj-x" type="button" aria-label="닫기">×</button><h3>인용</h3><p class="sj-st" id="sjNone">구절은 작품의 권 화면에서 열면 내보낼 수 있어요.</p><div id="sjPass"><p class="sj-cite" id="sjCite" data-noi18n></p>' +
     '<div class="sj-row"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label><button type="button" class="sj-btn sj-mini" id="sjAll">권 전체</button></div>' +
-    '<div class="sj-row"><label>인용할 글 <select id="sjTr"><option value="none">원문</option><option value="mine">내 번역</option><option value="mine-app">내 번역 (없으면 앱 번역)</option><option value="app">앱 번역</option></select></label></div>' +
+    '<div class="sj-row"><label>인용할 글 <select id="sjTr"><option value="none">원문</option><option value="mine">내 번역</option>' + ((window.UI_LANG || 'ko') === 'ko' ? '<option value="mine-app">내 번역 (없으면 앱 번역)</option><option value="app">앱 번역</option>' : '') + '</select></label></div>' +
     '<div class="sj-row"><label>양식 <select id="sjStyle">' + CITE_STYLES.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + '</option>'; }).join('') + '</select></label></div>' +
     '<div class="sj-row" id="sjNameRow"><label>번역자 <input id="sjName" type="text" autocomplete="name" placeholder="비우면 ‘필자 역’"></label></div>' +
     '<div class="sj-out"><div class="sj-out-h"><b>본문 인용</b><button type="button" class="sj-btn sj-mini" data-copy="in">복사</button></div><div class="sj-out-v" id="sjInText" data-noi18n></div></div>' +
@@ -14991,7 +14995,8 @@ async function ankiRows(scopes) {
     sc.items.forEach(function (it) {
       var ln = byRef[it.ref], w = ln && ln.words && ln.words[it.wIdx] || {}, ex = '', cite = abbr(sc.book, lineNo(it.ref));
       if (ln) ex = (ln.words || []).map(function (x, i) { var t = esc(nfc(x.g)); return i === it.wIdx ? '<b>' + t + '</b>' : t; }).join((WORK[sc.workKey] || {}).nospace ? '' : ' ') + '<br><small>(' + esc(cite) + ')</small>';
-      var ling = [w.syntax ? '<b>통사</b> ' + w.syntax : '', w.background ? '<b>배경</b> ' + w.background : '', w.etymology ? '<b>어원</b> ' + w.etymology : ''].filter(Boolean).join('<br><br>');
+      var KO = (window.UI_LANG || 'ko') === 'ko';   // 한국어가 아닌 화면: 한국어 해설·예문 번역·한국어 뜻은 빼고 영어 뜻만(2026-12-17)
+      var ling = !KO ? '' : [w.syntax ? '<b>통사</b> ' + w.syntax : '', w.background ? '<b>배경</b> ' + w.background : '', w.etymology ? '<b>어원</b> ' + w.etymology : ''].filter(Boolean).join('<br><br>');
       var memo = '';
       try {
         var cc = STUDY_CHAPTERS.find(function (c) { return c.workKey === sc.workKey && c.book === Number(sc.book); });
@@ -14999,16 +15004,16 @@ async function ankiRows(scopes) {
         if (memo === null && !(typeof isAmbigLegacyRef === 'function' && isAmbigLegacyRef(it.ref))) memo = localStorage.getItem('memo::' + it.ref + '::' + it.wIdx);
       } catch (e) { memo = ''; }
       memo = (memo || '').trim();
-      var meaning = esc(nfc((it.gloss_kr || '') + (it.gloss_en ? ' (' + it.gloss_en + ')' : '')));
+      var meaning = esc(nfc(!KO && it.gloss_en ? it.gloss_en : (it.gloss_kr || '') + (it.gloss_en ? ' (' + it.gloss_en + ')' : '')));
       var front = '<div style="font-size:1.5em"><b>' + esc(nfc(it.g)) + '</b></div>' + (ex ? '<br>' + ex : '');
       var back = [
         '<b>' + esc(nfc(it.lemma || '')) + '</b>',
         esc([it.pos, it.parse].filter(Boolean).join(' · ')),
         it.principalParts || it.root ? esc(nfc(it.principalParts || it.root)) : '',
-        '<b>뜻</b> ' + meaning,
-        ln && ln.trans ? '<b>예문 번역</b> ' + esc(ln.trans) : '',
+        '<b>' + TT('뜻') + '</b> ' + meaning,
+        KO && ln && ln.trans ? '<b>예문 번역</b> ' + esc(ln.trans) : '',
         ling,
-        memo ? '<b>내 메모</b> ' + esc(memo).replace(/\n/g, '<br>') : ''
+        memo ? '<b>' + TT('내 메모') + '</b> ' + esc(memo).replace(/\n/g, '<br>') : ''
       ].filter(Boolean).join('<br>');
       rows.push([front, back, sc.workKey + '_' + sc.book]);
     });
@@ -15070,8 +15075,7 @@ function posL(p) { return String(p).replace(/[가-힣]+/g, function (k) { k = PO
 /* 단어장·시험 화면도 같은 규칙을 쓰게: 한국어 화면이면 그대로 돌려준다 */
 window.SJ_gramL = function (t) { return t && (window.UI_LANG || 'ko') !== 'ko' ? gramEn(t) : t; };
 window.SJ_posL = function (t) { return t && (window.UI_LANG || 'ko') !== 'ko' ? posL(t) : t; };
-var KO_NOTE = { 'Syntax 분석': 1, '배경': 1, '어원': 1, '의미 해석': 1, '훈음(訓音)': 1 };
-function foreignPanel(panel, w) {
+function foreignPanel(panel, w, memoKey) {
   if ((window.UI_LANG || 'ko') === 'ko') return;
   var H = /[가-힣]/;
   [].forEach.call(panel.querySelectorAll('.field-label'), function (lab) {
@@ -15089,17 +15093,38 @@ function foreignPanel(panel, w) {
     if (w.parse && m.textContent === w.parse) { m.textContent = gramEn(w.parse); m.lang = 'en'; }
     else if (/^기본형: /.test(m.textContent)) { m.textContent = (window.SJ_t ? SJ_t('원형') : '원형') + ': ' + gramEn(w.lemma || '-') + ' · ' + posL(w.pos || '-'); m.setAttribute('data-noi18n', ''); }
   });
-  var labs = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { var v = l.nextElementSibling; return KO_NOTE[l.textContent.trim()] && v && v.classList.contains('field-val') && H.test(v.textContent); });
-  if (!labs.length) return;
-  var d = document.createElement('details'); d.className = 'sj-ko-notes';
-  var sm = document.createElement('summary'); sm.textContent = '한국어 해설 (AI)'; d.appendChild(sm);
-  labs[0].parentNode.insertBefore(d, labs[0]);
-  labs.forEach(function (l) { var v = l.nextElementSibling; d.appendChild(l); d.appendChild(v); });
-  try { d.open = localStorage.getItem('sjKoNotes') === '1'; } catch (e) {}
-  d.addEventListener('toggle', function () { try { localStorage.setItem('sjKoNotes', d.open ? '1' : '0'); } catch (e) {} });
+  /* 한국어 해설 빼고 내 메모 칸으로(2026-12-17 운영자: "어차피 못 읽으니 한국어는 전부 빼고 완전히 분리, 그 칸들은 빈칸으로 두고 직접 채우는 메모장")
+     Syntax·배경·어원(+ 한문의 의미 해석, 영어 뜻이 없을 때의 뜻)은 한국어 글을 지우고 칸마다 따로 저장되는 빈 메모로 바꾼다. 훈음(한국어 읽기)은 뺀다.
+     세 칸(Syntax·배경·어원)은 데이터에 없어도 늘 보인다. 저장 키: memof::<memoKey>::<칸>. 데이터는 건드리지 않는다 */
+  var mk = memoKey || w.g;
+  [].slice.call(panel.querySelectorAll('.field-label')).forEach(function (lab) {
+    var t = lab.textContent.trim(), v = lab.nextElementSibling; if (!v || !v.classList.contains('field-val')) return;
+    if (t === '훈음(訓音)') { v.remove(); lab.remove(); return; }
+    var f = FMEMO_FIELD[t];
+    if (f && (f !== 'meaning' || H.test(v.textContent))) v.replaceWith(fmemoBox(mk, f));
+  });
+  [].forEach.call(panel.querySelectorAll('p.gloss'), function (g) { if (H.test(g.textContent)) { var l = document.createElement('p'); l.className = 'field-label'; l.textContent = '뜻'; g.replaceWith(l); l.insertAdjacentElement('afterend', fmemoBox(mk, 'meaning')); } });
+  var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
+  ['Syntax 분석', '배경', '어원'].forEach(function (t) {
+    var has = [].some.call(panel.querySelectorAll('.field-label'), function (l) { return l.textContent.trim() === t; });
+    if (has || !memoLab) return;
+    var l = document.createElement('p'); l.className = 'field-label'; l.textContent = t;
+    memoLab.parentNode.insertBefore(l, memoLab); memoLab.parentNode.insertBefore(fmemoBox(mk, FMEMO_FIELD[t]), memoLab);
+  });
+}
+var FMEMO_FIELD = { 'Syntax 분석': 'syntax', '배경': 'background', '어원': 'etymology', '의미 해석': 'meaning', '뜻': 'meaning' };
+function fmemoBox(mk, f) {
+  var k = 'memof::' + mk + '::' + f, ta = document.createElement('textarea'), timer = null;
+  ta.className = 'sj-fmemo'; ta.rows = 2; ta.setAttribute('data-noi18n', '');
+  ta.placeholder = window.SJ_t ? SJ_t('여기에 직접 적어 보세요') : '여기에 직접 적어 보세요';
+  try { ta.value = localStorage.getItem(k) || ''; } catch (e) {}
+  var save = function () { clearTimeout(timer); try { var x = ta.value; x.trim() ? localStorage.setItem(k, x) : localStorage.removeItem(k); } catch (e) {} };
+  ta.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(save, 400); });
+  ta.addEventListener('blur', save);
+  return ta;
 }
 window.SJ_decoratePanel = function (panel, w, memoKey) {
-  try { foreignPanel(panel, w); } catch (e) {}
+  try { foreignPanel(panel, w, memoKey); } catch (e) {}
   return; /* 단어 패널은 원래 모양 그대로 둔다 (AI 박스·덮어쓰기 버튼 사용 안 함) */
   try {
     var labs = [].slice.call(panel.querySelectorAll('.field-label')).filter(function (l) { return AIF[l.textContent.trim()]; });
@@ -16280,13 +16305,13 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
     d.innerHTML = '<div class="box"><h2 id="sjPrintH">워크시트 인쇄</h2>'
       + '<label>처음 <input type="number" id="sjPA" min="1" max="' + lines.length + '" value="1"></label>'
       + '<label>끝 <input type="number" id="sjPB" min="1" max="' + lines.length + '" value="' + Math.min(lines.length, 30) + '"></label><br>'
-      + '<label><input type="checkbox" id="sjPT"> 번역 같이</label>'
+      + ((window.UI_LANG || 'ko') === 'ko' ? '<label><input type="checkbox" id="sjPT"> 번역 같이</label>' : '')
       + '<label>필기 줄 <input type="number" id="sjPN" min="0" max="6" value="2"></label>'
       + '<div class="sj-row"><button type="button" data-a="x">닫기</button><button type="button" class="pri" data-a="p">인쇄</button></div></div>';
     d.addEventListener('click', function (e) {
       var a = e.target.getAttribute && e.target.getAttribute('data-a');
       if (e.target === d || a === 'x') close('sjPrintDlg');
-      if (a === 'p') { doPrint(ch, lines, +$('#sjPA').value || 1, +$('#sjPB').value || lines.length, $('#sjPT').checked, Math.max(0, Math.min(6, +$('#sjPN').value || 0))); close('sjPrintDlg'); }
+      if (a === 'p') { doPrint(ch, lines, +$('#sjPA').value || 1, +$('#sjPB').value || lines.length, !!($('#sjPT') && $('#sjPT').checked), Math.max(0, Math.min(6, +$('#sjPN').value || 0))); close('sjPrintDlg'); }
     });
     document.body.appendChild(d); $('#sjPA').focus();
   }
@@ -16332,7 +16357,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
       if (ln) ctx = (ln.words || []).map(function (w, i) { var g = esc(String(w.g).normalize('NFC')); return i === it.wIdx ? '<b>' + g + '</b>' : g; }).join(gap(ln.words));
       else ctx = '<b>' + esc(it.g) + '</b>';
       var ans = shown ? '<div class="ans"><b>' + esc(it.lemma || it.g) + '</b> — ' + esc(glossFullText(it))
-        + '<small data-noi18n>' + esc([window.SJ_posL ? SJ_posL(it.pos) : it.pos, window.SJ_gramL ? SJ_gramL(it.parse) : it.parse].filter(Boolean).join(' · ')) + '</small>' + (ln && ln.trans ? '<small>' + esc(ln.trans) + '</small>' : '') + '</div>' : '';
+        + '<small data-noi18n>' + esc([window.SJ_posL ? SJ_posL(it.pos) : it.pos, window.SJ_gramL ? SJ_gramL(it.parse) : it.parse].filter(Boolean).join(' · ')) + '</small>' + (ln && ln.trans && (window.UI_LANG || 'ko') === 'ko' ? '<small>' + esc(ln.trans) + '</small>' : '') + '</div>' : '';
       d.innerHTML = '<div class="box"><h2 id="sjRecallH">문맥 복습</h2><div class="count">' + (k + 1) + ' / ' + items.length + '</div>'
         + '<div class="ctx" dir="' + (rtl ? 'rtl' : 'ltr') + '">' + ctx + '</div><div class="cite">' + esc(fmtRef(it.ref, st.workKey, st.book)) + '</div>' + ans
         + '<div class="sj-row"><button type="button" data-a="x">닫기</button>' + (shown ? '<button type="button" class="pri" data-a="n">' + (k + 1 < items.length ? '다음' : '처음부터') + '</button>' : '<button type="button" class="pri" data-a="s">뜻 보기</button>') + '</div></div>';
