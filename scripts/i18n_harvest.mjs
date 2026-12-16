@@ -31,7 +31,8 @@ for (const m of markup.matchAll(/>([^<>]+)</g)) add(m[1].replace(/&amp;/g, '&').
 for (const m of markup.matchAll(/\b(?:placeholder|title|aria-label|alt)="([^"]+)"/g)) add(m[1], 'attr');
 const PROMPT_FN = /(buildPrompt|PROMPT|prompt\s*=|systemInstruction|규격)/;
 for (const block of html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)) {
-  const js = block[1].replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:\\'"])\/\/.*$/gm, '$1');
+  // /* i18n:off */ … /* i18n:on */ 사이는 화면 문구가 아니다(예: 인용문을 한국어 학술 양식으로 만드는 코드)
+  const js = block[1].replace(/\/\* i18n:off \*\/[\s\S]*?\/\* i18n:on \*\//g, '').replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:\\'"])\/\/.*$/gm, '$1');
   for (const m of js.matchAll(/'((?:[^'\\\n]|\\.)*)'|"((?:[^"\\\n]|\\.)*)"|`((?:[^`\\]|\\.)*)`/g)) {
     const raw = m[1] ?? m[2] ?? m[3] ?? '';
     if (raw !== raw.trim() || raw.length > 120) continue;            // 이어 붙이는 조각·긴 프롬프트
@@ -53,7 +54,7 @@ const proc = BROWSER && spawn(BROWSER, ['--headless=new', `--remote-debugging-po
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 function grab() {   // 페이지 안에서 실행
-  const SKIP = '.trans-box,.field-val,.gloss,.word-greek,textarea,script,style,noscript,[lang]:not(html),.memo-box,.cap-body';
+  const SKIP = '.trans-box,.field-val,.gloss,.word-greek,textarea,script,style,noscript,[lang]:not(html),.memo-box,.cap-body,[data-noi18n]';
   const out = new Set(), H = /[가-힣]/;
   const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   for (let n; (n = tw.nextNode());) {
