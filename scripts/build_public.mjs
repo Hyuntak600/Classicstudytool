@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildSeoPages } from './build_seo_pages.mjs';
+import { translatePage, POLICY_PAGES } from './i18n_harvest_pages.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'public');
@@ -20,7 +21,7 @@ const FILES = ['manifest.json', 'sw.js', 'classics_data_generation_prompt.md']; 
 const DIRS = [
   ['data', /\.(js|json)$/i, /(^|\/)\.|\.tmp\.js$/],          // 원문 데이터. 숨김 파일(.cost-ledger 등)·임시 파일 제외
   ['img', /\.(jpe?g|png|webp|svg|gif|ico|js)$/i, null],
-  ['i18n', /\.js$/i, null],                                 // 화면 문구 사전(i18n/<언어>.js). keys.json·<언어>.json 은 원본이라 올리지 않는다     // 그림과 covers.js. img/ 안의 .py 등은 제외
+  ['i18n', /\.js$/i, null],                                 // 화면 문구 사전(i18n/<언어>.js). keys.json·<언어>.json·pages/ 는 원본이라 올리지 않는다
 ];
 // 색인할 주소(Cloudflare Pages 는 .html 을 뗀 주소로 보낸다). 초안 약관 3종은 noindex 라 넣지 않는다
 const INDEXED = ['shell', 'about', 'privacy', 'contact'];
@@ -41,9 +42,40 @@ for (const [dir, ok, skip] of DIRS) {
   })(dir);
 }
 
+// 정책 페이지 언어판: /en/about.html 등. 문구는 i18n/pages/<언어>.json(문단 단위), 없으면 앱 사전 i18n/<언어>.json 에서 찾는다.
+// 사전을 고치려면 node scripts/i18n_harvest_pages.mjs 로 키를 다시 모은 뒤 빠진 문단을 9개 언어에 채운다
+// [사전 언어, 폴더, CC 라이선스 해설 언어]. 폴더 이름은 build_seo_pages.mjs·shell.html(sj-i18n-js 의 PDIR)과 같아야 한다
+const PLANGS = [['en', 'en', 'en'], ['zh-Hans', 'zh', 'zh-hans'], ['zh-Hant', 'zh-hant', 'zh-hant'], ['es', 'es', 'es'], ['pt', 'pt', 'pt'], ['ru', 'ru', 'ru'], ['de', 'de', 'de'], ['fr', 'fr', 'fr'], ['it', 'it', 'it']];
+const POLICY_INDEXED = ['about', 'privacy', 'contact'];   // 나머지(약관 초안 3종)는 noindex
+const policyUrls = [], policyMiss = new Set();
+const alt = (name) => !SITE ? '' : ['<link rel="alternate" hreflang="ko" href="' + SITE + '/' + name + '">']
+  .concat(PLANGS.map(([ui, dir]) => `<link rel="alternate" hreflang="${ui}" href="${SITE}/${dir}/${name}">`), [`<link rel="alternate" hreflang="x-default" href="${SITE}/en/${name}">`]).join('\n');
+for (const f of POLICY_PAGES) {
+  const name = f.replace(/\.html$/, ''), idx = POLICY_INDEXED.includes(name), src = fs.readFileSync(path.join(ROOT, f), 'utf8');
+  const head = (dir) => !(SITE && idx) ? '' : `<link rel="canonical" href="${SITE}/${dir ? dir + '/' : ''}${name}">\n` + alt(name) + '\n';
+  if (head('')) { const p = path.join(OUT, f); fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('</head>', head('') + '</head>')); }
+  for (const [ui, dir, cc] of PLANGS) {
+    const D = { ...JSON.parse(fs.readFileSync(path.join(ROOT, 'i18n', ui + '.json'), 'utf8')), ...JSON.parse(fs.readFileSync(path.join(ROOT, 'i18n', 'pages', ui + '.json'), 'utf8')) };
+    let s = translatePage(src, D, policyMiss)
+      .replace('<html lang="ko"', `<html lang="${ui}"`)
+      .replace('td:first-child{font-weight:600;white-space:nowrap}', 'td:first-child{font-weight:600;min-width:7rem;max-width:11rem}')   // 번역된 작품명은 길어서 한 줄로 두면 다른 칸이 찌그러진다
+      .replace(/href="shell\.html"/g, `href="../shell.html?lang=${ui}"`)
+      .replace(/deed\.ko"/g, `deed.${cc}"`)
+      .replace('<script src="img/covers/covers.js"></script>', `<script>window.UI_LANG=${JSON.stringify(ui)}</script><script src="../i18n/${ui}.js"></script><script src="../img/covers/covers.js"></script>`)
+      .replace('</head>', head(dir) + '</head>');
+    if (/[가-힣]/.test(s.replace(/<script[\s\S]*?<\/script>|<!--[\s\S]*?-->/g, ''))) policyMiss.add(`${dir}/${f}: 한국어 남음`);
+    fs.mkdirSync(path.join(OUT, dir), { recursive: true });
+    fs.writeFileSync(path.join(OUT, dir, f), s);
+    if (idx) policyUrls.push(`${dir}/${name}`);
+  }
+}
+console.log(`정책 페이지 언어판 ${PLANGS.length * POLICY_PAGES.length}개` + (policyMiss.size ? ` — 번역 없는 문구 ${policyMiss.size}개: ` + [...policyMiss].slice(0, 8).join(' | ') : ''));
+
 // 정적 SEO 페이지(/library/, /<작품>/, /<작품>/<권>/). 앱 화면의 canonical 이 이 주소를 가리킨다
 const seo = buildSeoPages({ root: ROOT, out: OUT, site: SITE });
 console.log(`정적 페이지 ${seo.pages}개 (${(seo.bytes / 1e6).toFixed(1)}MB), 그중 원문만 있는 장 ${seo.thin}개`);
+console.log("  언어별: " + Object.entries(seo.perLang).map(([l, c]) => l + " " + c).join(" · "));
+if (seo.mixed.length) console.warn(`  한국어가 섞인 다른 언어 페이지 ${seo.mixed.length}개: ` + seo.mixed.slice(0, 10).join(", "));
 
 // canonical: 자리표시 도메인을 실제 도메인으로. 앱의 작품·권 화면은 위 정적 주소를 canonical 로 쓴다(sj-route-js 의 SITE)
 if (SITE) {
@@ -53,10 +85,14 @@ if (SITE) {
   fix('shell.html', "var SITE = 'https://YOUR-DOMAIN.example';", `var SITE = '${SITE}';`);
   const today = new Date().toISOString().slice(0, 10);
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + INDEXED.concat(seo.urls).map(u => `  <url><loc>${SITE}/${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n');
+    + INDEXED.concat(policyUrls, seo.urls).map(u => `  <url><loc>${SITE}/${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n');
 } else {
   console.warn('SITE_URL 이 없어 canonical·sitemap.xml 을 만들지 않았습니다.');
 }
 fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n' + (SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''));
 
-console.log(`public/ 에 파일 ${n}개${SITE ? ' + robots.txt·sitemap.xml (' + SITE + ')' : ' + robots.txt'}`);
+// Cloudflare 무료 플랜: 배포 1회 파일 20,000개까지
+const total = (function count(d) { return fs.readdirSync(d, { withFileTypes: true }).reduce((a, e) => a + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0); })(OUT);
+console.log(`public/ 전체 파일 ${total}개 (Cloudflare 무료 한도 20,000)`);
+if (total > 20000) { console.error("파일 수가 Cloudflare 무료 한도를 넘었습니다"); process.exitCode = 1; }
+console.log(`public/ 에 복사한 파일 ${n}개${SITE ? ' + robots.txt·sitemap.xml (' + SITE + ')' : ' + robots.txt'}`);

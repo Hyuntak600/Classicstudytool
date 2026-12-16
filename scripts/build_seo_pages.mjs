@@ -1,17 +1,78 @@
-// 정적 SEO 페이지: 작품·권마다 원문과 한국어 번역을 담은 HTML 을 만든다(검색엔진이 읽을 수 있는 주소).
-// 앱(shell.html)은 한 장짜리 SPA 라 크롤러가 볼 주소가 거의 없다. 이 페이지들이 검색 유입 입구가 되고, 단어 분석은 앱으로 보낸다.
-//   /library/          전체 작품 목록
-//   /<work>/           작품 하나의 권·장 목록
-//   /<work>/<n>/       권·장 하나의 원문·번역 (앱 주소 shell.html#/<work>/<n> 과 같은 짝)
+// 정적 SEO 페이지: 검색엔진이 읽을 수 있는 언어별 주소를 만든다. 앱(shell.html)은 한 장짜리 SPA 라 크롤러가 볼 주소가 거의 없다.
+//   한국어(뿌리, 기존 주소 유지)   /library/  /<work>/  /<work>/<n>/        원문 + 한국어 번역 + 단어 뜻
+//   영어                          /en/library/  /en/<work>/  /en/<work>/<n>/  원문 + 영어 단어 뜻(gloss_en 이 있는 낱말만)
+//   그 밖 8개 언어(/zh/ /zh-hant/ /es/ /pt/ /ru/ /de/ /fr/ /it/)   서재·작품 페이지까지. 권 번호는 앱(shell.html?lang=…#/<work>/<n>)으로 바로 연다
+// 한국어가 아닌 페이지에는 한국어 문장(행 번역·해설·한국어 뜻)을 넣지 않는다. 화면 문구는 i18n/<언어>.json(앱과 같은 사전)과 아래 S 표.
+// 모든 페이지에 자기 canonical 과 서로를 가리키는 hreflang(x-default = 영어)을 단다.
+// Cloudflare 무료 한도(배포 1회 파일 20,000개) 때문에 권·장 페이지는 한국어·영어만 만든다. 유료로 바꾸면 FULL 에 언어를 더한다.
 // build_public.mjs 가 부른다. 작품 목록은 data/catalog.json(scripts/dump_catalog.mjs 로 만듦).
 import fs from 'node:fs';
 import path from 'node:path';
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const CJK = /[\u3400-\u9fff\uf900-\ufaff]/;
+const CJK = /[\u3400-\u9fff\uf900-\ufaff]/, HANGUL = /[가-힣]/;
 const joinWords = ws => ws.map(w => w.g || '').join(ws[0] && CJK.test(ws[0].g || '') ? '' : ' ').normalize('NFC');
 const RTL = new Set(['he']);
-const LANG_ORDER = [['he', '히브리어'], ['grc', '그리스어'], ['la', '라틴어'], ['zh-Hant', '한문'], ['ko-Hani', '한문(한국)'], ['es', '스페인어'], ['pt', '포르투갈어']];
+const LANG_ORDER = [['he', '히브리어'], ['grc', '그리스어'], ['la', '라틴어'], ['zh-Hant', '한자문어'], ['ko-Hani', '한자문어(한국)'], ['es', '스페인어'], ['pt', '포르투갈어']];
+
+// 페이지 언어: ui = 앱 사전 코드(?lang=), dir = 주소 앞부분, hl = hreflang
+const LANGS = [
+  { ui: 'ko', dir: '', hl: 'ko' }, { ui: 'en', dir: 'en', hl: 'en' },
+  { ui: 'zh-Hans', dir: 'zh', hl: 'zh-Hans' }, { ui: 'zh-Hant', dir: 'zh-hant', hl: 'zh-Hant' },
+  { ui: 'es', dir: 'es', hl: 'es' }, { ui: 'pt', dir: 'pt', hl: 'pt' }, { ui: 'ru', dir: 'ru', hl: 'ru' },
+  { ui: 'de', dir: 'de', hl: 'de' }, { ui: 'fr', dir: 'fr', hl: 'fr' }, { ui: 'it', dir: 'it', hl: 'it' }];
+const FULL = new Set(['ko', 'en']);   // 권·장 페이지까지 만드는 언어
+const NATIVE = { ko: '한국어', en: 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文', es: 'Español', pt: 'Português', ru: 'Русский', de: 'Deutsch', fr: 'Français', it: 'Italiano' };
+
+// 정적 페이지 전용 문구. {0}… 자리표시
+const S = {
+  ko: { lib: '작품 목록', libTitle: '작품 목록 — 고전·성경 원문 읽기 | Unstolen', libDesc: '히브리어·그리스어·라틴어·한자문어·스페인어·포르투갈어 고전과 성경 원문을 번역·단어 분석과 함께 읽는 Unstolen의 전체 작품 목록.',
+    count: '원문 {0}종', workTitle: '{0} 원문 읽기 | Unstolen', workDesc: '{0} — {1} 원문을 {2}별로 읽는 학습 페이지. {3}{2} 수록.', open: '앱에서 읽기', openA: '앱에서 단어별 분석으로 읽기', tapApp: '',
+    foot: '단어별 분석·해설은 AI의 도움으로 만든 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요. 원문 출처와 라이선스는 {0}에 있습니다.', langs: '다른 언어', hanKr: '한자문어(한국)' },
+  en: { lib: 'All works', libTitle: 'All works — read classical and biblical texts in the original | Unstolen', libDesc: 'Every text on Unstolen: Hebrew, Greek, Latin, Literary Chinese, Spanish and Portuguese classics and the Bible in the original language, with a free word-by-word study app.',
+    count: '{0} texts', workTitle: '{0} — original text | Unstolen', workDesc: '{0}: the original {1} text, {3} sections, with a free word-by-word study app.', chTitle: '{0} — original {1} text{2} | Unstolen', chGloss: ' with word glosses',
+    chDesc: '{0} in the original {1}. Read it line by line, then open the study app for word-by-word grammar.', open: 'Read in the study app', openA: 'Read in the study app', tapApp: '',
+    foot: 'Word glosses and notes are AI-assisted reference material. Check dictionaries and critical editions before citing in scholarly work. Sources and licenses: {0}.', langs: 'Other languages', hanKr: 'Literary Chinese (Korea)' },
+  'zh-Hans': { lib: '作品目录', libTitle: '作品目录 — 阅读古典与圣经原文 | Unstolen', libDesc: 'Unstolen 全部作品：希伯来语、希腊语、拉丁语、汉文、西班牙语、葡萄牙语的古典与圣经原文，配有免费的逐词学习应用。',
+    count: '原文 {0} 种', workTitle: '{0} 原文阅读 | Unstolen', workDesc: '{0}：{1}原文，共 {3} 部分，可在免费学习应用中逐词阅读。', open: '在学习应用中阅读', openA: '在学习应用中阅读', tapApp: '点击编号，即在学习应用中打开。',
+    foot: '逐词分析与解说是借助 AI 生成的参考资料。学术引用前请用词典和校勘本核对。原文出处与许可：{0}。', langs: '其他语言', hanKr: '汉文（韩国）' },
+  'zh-Hant': { lib: '作品目錄', libTitle: '作品目錄 — 閱讀古典與聖經原文 | Unstolen', libDesc: 'Unstolen 全部作品：希伯來語、希臘語、拉丁語、漢文、西班牙語、葡萄牙語的古典與聖經原文，附免費的逐詞學習應用程式。',
+    count: '原文 {0} 種', workTitle: '{0} 原文閱讀 | Unstolen', workDesc: '{0}：{1}原文，共 {3} 部分，可在免費學習應用程式中逐詞閱讀。', open: '在學習應用程式中閱讀', openA: '在學習應用程式中閱讀', tapApp: '點選編號，即在學習應用程式中開啟。',
+    foot: '逐詞分析與解說是藉助 AI 產生的參考資料。學術引用前請用辭典和校勘本核對。原文出處與授權：{0}。', langs: '其他語言', hanKr: '漢文（韓國）' },
+  es: { lib: 'Todas las obras', libTitle: 'Todas las obras — textos clásicos y bíblicos en su lengua original | Unstolen', libDesc: 'Todas las obras de Unstolen: clásicos hebreos, griegos, latinos, chinos, españoles y portugueses y la Biblia en su lengua original, con una app de estudio palabra por palabra gratuita.',
+    count: '{0} textos', workTitle: '{0} — texto original | Unstolen', workDesc: '{0}: el texto original en {1}, {3} secciones, con una app de estudio palabra por palabra gratuita.', open: 'Leer en la app de estudio', openA: 'Leer en la app de estudio', tapApp: 'Toca un número para abrirlo en la app de estudio.',
+    foot: 'Los análisis y notas son material de referencia hecho con ayuda de IA. Antes de citar en trabajos académicos, contrasta con diccionarios y ediciones críticas. Fuentes y licencias: {0}.', langs: 'Otros idiomas', hanKr: 'Chino literario (Corea)' },
+  pt: { lib: 'Todas as obras', libTitle: 'Todas as obras — textos clássicos e bíblicos no original | Unstolen', libDesc: 'Todas as obras do Unstolen: clássicos hebraicos, gregos, latinos, chineses, espanhóis e portugueses e a Bíblia no original, com um app de estudo palavra por palavra gratuito.',
+    count: '{0} textos', workTitle: '{0} — texto original | Unstolen', workDesc: '{0}: o texto original em {1}, {3} seções, com um app de estudo palavra por palavra gratuito.', open: 'Ler no app de estudo', openA: 'Ler no app de estudo', tapApp: 'Toque num número para abrir no app de estudo.',
+    foot: 'As análises e notas são material de referência feito com ajuda de IA. Antes de citar em trabalhos acadêmicos, confira em dicionários e edições críticas. Fontes e licenças: {0}.', langs: 'Outros idiomas', hanKr: 'Chinês literário (Coreia)' },
+  ru: { lib: 'Все произведения', libTitle: 'Все произведения — классические и библейские тексты в оригинале | Unstolen', libDesc: 'Все тексты Unstolen: еврейская, греческая, латинская, китайская, испанская и португальская классика и Библия в оригинале, с бесплатным приложением для пословного разбора.',
+    count: 'Текстов: {0}', workTitle: '{0} — оригинальный текст | Unstolen', workDesc: '{0}: оригинальный текст ({1}), разделов: {3}. Пословный разбор — в бесплатном учебном приложении.', open: 'Читать в учебном приложении', openA: 'Читать в учебном приложении', tapApp: 'Нажмите номер, чтобы открыть его в учебном приложении.',
+    foot: 'Пословный разбор и пояснения — справочный материал, созданный с помощью ИИ. Перед научным цитированием сверяйтесь со словарями и критическими изданиями. Источники и лицензии: {0}.', langs: 'Другие языки', hanKr: 'Вэньянь (Корея)' },
+  de: { lib: 'Alle Werke', libTitle: 'Alle Werke — klassische und biblische Texte im Original | Unstolen', libDesc: 'Alle Texte auf Unstolen: hebräische, griechische, lateinische, chinesische, spanische und portugiesische Klassiker und die Bibel im Original, mit einer kostenlosen Lern-App Wort für Wort.',
+    count: '{0} Texte', workTitle: '{0} — Originaltext | Unstolen', workDesc: '{0}: der Originaltext ({1}), {3} Abschnitte, mit einer kostenlosen Lern-App Wort für Wort.', open: 'In der Lern-App lesen', openA: 'In der Lern-App lesen', tapApp: 'Tippe auf eine Nummer, um sie in der Lern-App zu öffnen.',
+    foot: 'Wortanalysen und Erläuterungen sind mit KI-Hilfe erstelltes Referenzmaterial. Vor wissenschaftlichem Zitieren mit Wörterbüchern und kritischen Ausgaben prüfen. Quellen und Lizenzen: {0}.', langs: 'Andere Sprachen', hanKr: 'Schriftchinesisch (Korea)' },
+  fr: { lib: 'Toutes les œuvres', libTitle: 'Toutes les œuvres — textes classiques et bibliques en version originale | Unstolen', libDesc: 'Toutes les œuvres d’Unstolen : classiques hébreux, grecs, latins, chinois, espagnols et portugais et la Bible dans la langue originale, avec une application d’étude mot à mot gratuite.',
+    count: '{0} textes', workTitle: '{0} — texte original | Unstolen', workDesc: '{0} : le texte original ({1}), {3} sections, avec une application d’étude mot à mot gratuite.', open: 'Lire dans l’application d’étude', openA: 'Lire dans l’application d’étude', tapApp: 'Touchez un numéro pour l’ouvrir dans l’application d’étude.',
+    foot: 'Les analyses et notes sont des documents de référence produits avec l’aide de l’IA. Avant toute citation savante, vérifiez dans les dictionnaires et les éditions critiques. Sources et licences : {0}.', langs: 'Autres langues', hanKr: 'Chinois classique (Corée)' },
+  it: { lib: 'Tutte le opere', libTitle: 'Tutte le opere — testi classici e biblici in lingua originale | Unstolen', libDesc: 'Tutte le opere di Unstolen: classici ebraici, greci, latini, cinesi, spagnoli e portoghesi e la Bibbia in lingua originale, con un’app di studio parola per parola gratuita.',
+    count: '{0} testi', workTitle: '{0} — testo originale | Unstolen', workDesc: '{0}: il testo originale ({1}), {3} sezioni, con un’app di studio parola per parola gratuita.', open: 'Leggi nell’app di studio', openA: 'Leggi nell’app di studio', tapApp: 'Tocca un numero per aprirlo nell’app di studio.',
+    foot: 'Analisi e note sono materiale di consultazione prodotto con l’aiuto dell’IA. Prima di citare in lavori accademici, verifica su dizionari ed edizioni critiche. Fonti e licenze: {0}.', langs: 'Altre lingue', hanKr: 'Cinese letterario (Corea)' }
+};
+// 권·장 이름. psalm = 시편류의 '편'
+const UNITS = {
+  ko: null,
+  en: { 권: 'Book {0}', 장: 'Chapter {0}', 편: 'Chapter {0}', psalm: 'Psalm {0}', 회: 'Chapter {0}', 막: 'Act {0}', 연설: 'Speech {0}', 칸타르: 'Cantar {0}' },
+  'zh-Hans': { 권: '第{0}卷', 장: '第{0}章', 편: '第{0}篇', psalm: '第{0}篇', 회: '第{0}回', 막: '第{0}幕', 연설: '第{0}篇演说', 칸타르: '第{0}歌' },
+  'zh-Hant': { 권: '第{0}卷', 장: '第{0}章', 편: '第{0}篇', psalm: '第{0}篇', 회: '第{0}回', 막: '第{0}幕', 연설: '第{0}篇演說', 칸타르: '第{0}歌' },
+  es: { 권: 'Libro {0}', 장: 'Capítulo {0}', 편: 'Capítulo {0}', psalm: 'Salmo {0}', 회: 'Capítulo {0}', 막: 'Acto {0}', 연설: 'Discurso {0}', 칸타르: 'Cantar {0}' },
+  pt: { 권: 'Livro {0}', 장: 'Capítulo {0}', 편: 'Capítulo {0}', psalm: 'Salmo {0}', 회: 'Capítulo {0}', 막: 'Ato {0}', 연설: 'Discurso {0}', 칸타르: 'Cantar {0}' },
+  ru: { 권: 'Книга {0}', 장: 'Глава {0}', 편: 'Глава {0}', psalm: 'Псалом {0}', 회: 'Глава {0}', 막: 'Действие {0}', 연설: 'Речь {0}', 칸타르: 'Песнь {0}' },
+  de: { 권: 'Buch {0}', 장: 'Kapitel {0}', 편: 'Kapitel {0}', psalm: 'Psalm {0}', 회: 'Kapitel {0}', 막: 'Akt {0}', 연설: 'Rede {0}', 칸타르: 'Cantar {0}' },
+  fr: { 권: 'Livre {0}', 장: 'Chapitre {0}', 편: 'Chapitre {0}', psalm: 'Psaume {0}', 회: 'Chapitre {0}', 막: 'Acte {0}', 연설: 'Discours {0}', 칸타르: 'Cantar {0}' },
+  it: { 권: 'Libro {0}', 장: 'Capitolo {0}', 편: 'Capitolo {0}', psalm: 'Salmo {0}', 회: 'Capitolo {0}', 막: 'Atto {0}', 연설: 'Orazione {0}', 칸타르: 'Cantar {0}' }
+};
+const PSALMS = new Set(['psalms', 'lxxpsalms', 'vgpsa']);
+const fmt = (t, ...a) => String(t).replace(/\{(\d)\}/g, (_, i) => a[+i] == null ? '' : a[+i]);
 
 const CSS = `:root{--bg:#fafaf8;--text:#1b1d23;--sub:#5a5f6b;--accent:#2f5aa0;--line:#dcdcd5;color-scheme:light dark}
 @media(prefers-color-scheme:dark){:root{--bg:#121316;--text:#e9e9e6;--sub:#a0a4b0;--accent:#8fb0ee;--line:#33363f}}
@@ -49,7 +110,8 @@ h1{font:700 1.9rem/1.25 "Pretendard Variable",Pretendard,system-ui,sans-serif;ma
 h2{font-size:.85rem;font-weight:600;color:var(--sub);margin:2.25rem 0 .25rem}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.8rem;color:var(--sub)}
-footer a{color:var(--sub)}`;
+footer a{color:var(--sub)}
+.alt{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.2rem .8rem}`;
 
 function loadFile(file, cache) {
   if (cache.has(file)) return cache.get(file);
@@ -72,32 +134,53 @@ function rowsOf(root, c, cache) {
   return Array.isArray(rows) ? rows.filter(r => r && Array.isArray(r.words) && r.words.length) : [];
 }
 
-const page = ({ depth, title, desc, canonical, ld, body, noindex }) => {
-  const up = '../'.repeat(depth);
+// rel = 'library' | '<key>' | '<key>/<n>' (언어 앞부분 없이). alts = [{ L, rel }] 같은 내용의 언어판들
+const relOf = (L, rel) => (L.dir ? L.dir + '/' : '') + rel + '/';
+const page = ({ L, rel, title, desc, site, alts, ld, body }) => {
+  const depth = relOf(L, rel).split('/').length - 1, up = '../'.repeat(depth), s = S[L.ui];
+  const abs = r => site ? site + '/' + r : '';
+  const canonical = abs(relOf(L, rel));
+  const enAlt = alts.find(a => a.L.ui === 'en');
+  const hreflang = site ? alts.map(a => `<link rel="alternate" hreflang="${a.L.hl}" href="${esc(abs(relOf(a.L, a.rel)))}">`).join('\n')
+    + (enAlt ? `\n<link rel="alternate" hreflang="x-default" href="${esc(abs(relOf(enAlt.L, enAlt.rel)))}">` : '') + '\n' : '';
+  const others = alts.filter(a => a.L !== L);
+  const app = `${up}shell.html?lang=${L.ui}`, pol = up + (L.dir ? L.dir + "/" : "");   // 정책 페이지도 언어판(build_public.mjs 가 만든다)
   return `<!DOCTYPE html>
-<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">${noindex ? '<meta name="robots" content="noindex,follow">' : ''}
-${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n<meta property="og:url" content="${esc(canonical)}">\n` : ''}<meta property="og:type" content="article"><meta property="og:site_name" content="Unstolen"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
+<html lang="${L.hl}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
+${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n<meta property="og:url" content="${esc(canonical)}">\n` : ''}${hreflang}<meta property="og:type" content="article"><meta property="og:site_name" content="Unstolen"><meta property="og:locale" content="${L.hl.replace('-', '_')}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <link rel="icon" href="${up}img/icon-192.png"><link rel="manifest" href="${up}manifest.json">
 <style>${CSS}</style>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n` : ''}</head>
 <body><div class="wrap">
-<header><a class="brand" href="${up}shell.html">Unstolen</a><a href="${up}library/">작품 목록</a><a href="${up}about.html">About</a></header>
+<header><a class="brand" href="${app}">Unstolen</a><a href="${up}${L.dir ? L.dir + '/' : ''}library/">${esc(s.lib)}</a><a href="${pol}about.html">About</a></header>
 ${body}
-<footer>단어별 분석·해설은 AI의 도움으로 만든 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요. 원문 출처와 라이선스는 <a href="${up}about.html">About &amp; License</a>에 있습니다. · <a href="${up}privacy.html">Privacy</a> · <a href="${up}contact.html">Contact</a></footer>
+<footer>${esc(s.foot).replace('{0}', `<a href="${pol}about.html">About &amp; License</a>`)} · <a href="${pol}privacy.html">Privacy</a> · <a href="${pol}contact.html">Contact</a>
+${others.length ? `<div class="alt"><span>${esc(s.langs)}:</span>${others.map(a => `<a href="${up}${relOf(a.L, a.rel)}" hreflang="${a.L.hl}" lang="${a.L.hl}">${esc(NATIVE[a.L.ui])}</a>`).join('')}</div>` : ''}</footer>
 </div></body></html>
 `;
 };
 
 export function buildSeoPages({ root, out, site }) {
   const cat = JSON.parse(fs.readFileSync(path.join(root, 'data', 'catalog.json'), 'utf8'));
-  const url = rel => site ? site + '/' + rel : '';
-  const urls = [], cache = new Map(), done = {};
-  let thin = 0;   // done[key] = [{ book, rows }]
+  const D = {}; for (const L of LANGS) if (L.ui !== 'ko') D[L.ui] = JSON.parse(fs.readFileSync(path.join(root, 'i18n', L.ui + '.json'), 'utf8'));
+  for (const L of LANGS) if (L.dir && cat.works[L.dir]) throw new Error(`작품 키 '${L.dir}' 가 언어 주소와 겹칩니다`);
+  const tr = (L, ko) => L.ui === 'ko' || ko == null || ko === '' ? ko : (D[L.ui][ko] != null ? D[L.ui][ko] : null);
+  const urls = [], cache = new Map(), done = {}, perLang = {}, mixed = [];
+  let thin = 0, pages = 0, bytes = 0;
   const byWork = {};
   cat.chapters.forEach(c => (byWork[c.key] = byWork[c.key] || []).push(c));
-  let pages = 0, bytes = 0;
-  const write = (rel, html) => { const p = path.join(out, rel, 'index.html'); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, html); pages++; bytes += Buffer.byteLength(html); };
+  const write = (L, rel, html) => {
+    // 한국어가 아닌 페이지: 원문(lang 이 달린 칸)과 '한국어' 언어 링크를 빼고 한글이 남으면 기록
+    if (L.ui !== 'ko' && HANGUL.test(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<p class="tx"[^>]*>[\s\S]*?<\/p>|<small lang="[^"]*">[^<]*<\/small>|<a [^>]*lang="ko"[^>]*>[^<]*<\/a>/g, ''))) mixed.push(relOf(L, rel));
+    const p = path.join(out, relOf(L, rel), 'index.html'); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, html);
+    pages++; bytes += Buffer.byteLength(html); perLang[L.ui] = (perLang[L.ui] || 0) + 1; urls.push(relOf(L, rel));
+  };
+  const unitName = (L, w, key, n) => L.ui === 'ko' ? `${n}${w.unit || '권'}` : fmt(UNITS[L.ui][PSALMS.has(key) && w.unit === '편' ? 'psalm' : (w.unit || '권')] || UNITS[L.ui]['권'], n);
+  const workName = (L, w) => tr(L, w.title) || w.orig || w.name || w.title;
+  // 한국어가 아닌 페이지에 넣어도 되는 글자만(번역이 없으면 버린다)
+  const safe = (L, v) => { const t = tr(L, v); return t && !(L.ui !== 'ko' && HANGUL.test(t)) ? t : ''; };
+  const subLine = (L, w) => [safe(L, w.langName), w.orig, safe(L, w.author || w.cat), safe(L, w.note)].filter(Boolean).join(' · ');
 
   for (const [key, chs] of Object.entries(byWork)) {
     const w = cat.works[key]; if (!w) continue;
@@ -105,58 +188,77 @@ export function buildSeoPages({ root, out, site }) {
     for (const c of chs) { const rows = rowsOf(root, c, cache); if (rows.length) have.push({ c, rows }); }
     cache.clear();   // 작품이 바뀌면 묶음을 비운다(메모리)
     if (!have.length) continue;
-    done[key] = have.map(h => h.c.book);
-    const unit = w.unit || '권', dir = RTL.has(w.lang) ? 'rtl' : 'ltr';
-    const author = w.author || w.cat || '';
-    const book = { '@type': 'Book', name: w.title, ...(w.orig ? { alternateName: w.orig } : {}), inLanguage: w.lang, ...(w.author ? { author: { '@type': 'Person', name: w.author } } : {}), url: url(key + '/') || undefined };
+    done[key] = true;
+    const dir = RTL.has(w.lang) ? 'rtl' : 'ltr';
+    const workAlts = LANGS.map(L => ({ L, rel: key }));
 
+    // 권·장 페이지: 한국어·영어
     have.forEach(({ c, rows }, i) => {
-      const n = c.book, label = `${w.title} ${n}${unit}`;
-      const analyzed = rows.some(r => r.words.some(x => x.gloss_kr || x.meaning));
-      const firstTr = (rows.find(r => r.trans) || {}).trans || '';
-      const noindex = false;   // 원문만 있는 장도 색인한다(운영자 결정 2026-12-15: 광고 없이 검색 유입이 목표, 원문 자체가 내용)
-      if (!firstTr && !analyzed) thin++;
-      const title = `${label} 원문${firstTr ? '·번역' : ''}${analyzed ? '·단어 분석' : ''} | Unstolen`;
-      const desc = (firstTr ? `${label}: ${firstTr}`.slice(0, 120) + '… ' : '') + `${w.langName} 원문${analyzed ? '을 단어별 문법 분석과 함께' : '을'} 읽는 학습 페이지.`;
-      const lines = rows.map(r => {
-        const ref = r.sec != null ? `${w.title} ${n}.${r.sec}` : r.ref;
-        const wd = r.words.filter(x => x.lemma && (x.gloss_kr || x.meaning));
-        return `<div class="ln" id="l${lineNo(r.ref)}"><div class="ref">${esc(ref)}</div><p class="tx" lang="${esc(w.lang)}" dir="${dir}">${esc(joinWords(r.words))}</p>`
-          + (r.trans ? `<p class="tr">${esc(r.trans)}</p>` : '')
-          + (wd.length ? `<p class="wd">${wd.map(x => `<b lang="${esc(w.lang)}">${esc(String(x.g).normalize('NFC'))}</b> <i lang="${esc(w.lang)}">${esc(String(x.lemma).normalize('NFC'))}</i> — ${esc(x.gloss_kr || x.meaning)}`).join(' · ')}</p>` : '')
-          + '</div>';
-      }).join('\n');
-      const prev = have[i - 1], next = have[i + 1];
-      const ld = { '@context': 'https://schema.org', '@graph': [
-        { '@type': 'Chapter', name: label, position: n, inLanguage: [w.lang, 'ko'], isPartOf: book, url: url(`${key}/${n}/`) || undefined, publisher: { '@type': 'Organization', name: 'Unstolen' } },
-        { '@type': 'BreadcrumbList', itemListElement: [
-          { '@type': 'ListItem', position: 1, name: '작품 목록', item: url('library/') || undefined },
-          { '@type': 'ListItem', position: 2, name: w.title, item: url(key + '/') || undefined },
-          { '@type': 'ListItem', position: 3, name: `${n}${unit}` }] }] };
-      write(`${key}/${n}`, page({ depth: 2, title, desc, canonical: url(`${key}/${n}/`), ld, noindex, body:
-        `<p class="crumb"><a href="../../library/">작품 목록</a> › <a href="../">${esc(w.title)}</a></p>
+      const n = c.book, prev = have[i - 1], next = have[i + 1];
+      const chAlts = LANGS.filter(L => FULL.has(L.ui)).map(L => ({ L, rel: `${key}/${n}` }));
+      for (const L of LANGS.filter(L => FULL.has(L.ui))) {
+        const ko = L.ui === 'ko', s = S[L.ui], wn = workName(L, w), label = ko ? `${w.title} ${n}${w.unit || '권'}` : `${wn} ${unitName(L, w, key, n)}`;
+        const lem = x => { const t = String(x.lemma || '').normalize('NFC'); if (ko) return t; const c = t.replace(/\s*[(（][^()（）]*[가-힣][^()（）]*[)）]/g, '').trim(); return HANGUL.test(c) ? '' : c; };
+        const gloss = x => ko ? (x.gloss_kr || x.meaning) : (x.gloss_en && !HANGUL.test(x.gloss_en) ? x.gloss_en : '');
+        const analyzed = rows.some(r => r.words.some(x => gloss(x)));
+        const firstTr = ko ? (rows.find(r => r.trans) || {}).trans || '' : '';
+        if (ko && !firstTr && !analyzed) thin++;
+        const langName = ko ? w.langName : safe(L, w.langName);
+        const title = ko ? `${label} 원문${firstTr ? '·번역' : ''}${analyzed ? '·단어 분석' : ''} | Unstolen` : fmt(s.chTitle, label, langName, analyzed ? s.chGloss : '');
+        const desc = ko ? (firstTr ? `${label}: ${firstTr}`.slice(0, 120) + '… ' : '') + `${w.langName} 원문${analyzed ? '을 단어별 문법 분석과 함께' : '을'} 읽는 학습 페이지.` : fmt(s.chDesc, label, langName);
+        const lines = rows.map(r => {
+          const ref = r.sec != null ? `${ko ? w.title : wn} ${n}.${r.sec}` : (ko || !HANGUL.test(r.ref || '') ? r.ref : `${wn} ${n}.${lineNo(r.ref)}`);
+          const wd = r.words.filter(x => x.lemma && gloss(x));
+          return `<div class="ln" id="l${lineNo(r.ref)}"><div class="ref">${esc(ref)}</div><p class="tx" lang="${esc(w.lang)}" dir="${dir}">${esc(joinWords(r.words))}</p>`
+            + (ko && r.trans ? `<p class="tr">${esc(r.trans)}</p>` : '')
+            + (wd.length ? `<p class="wd">${wd.map(x => `<b lang="${esc(w.lang)}">${esc(String(x.g).normalize('NFC'))}</b> ${lem(x) ? `<i lang="${esc(w.lang)}">${esc(lem(x))}</i> ` : ''}— ${esc(gloss(x))}`).join(' · ')}</p>` : '')
+            + '</div>';
+        }).join('\n');
+        const up = L.dir ? '../../../' : '../../';
+        const ld = { '@context': 'https://schema.org', '@graph': [
+          { '@type': 'Chapter', name: label, position: n, inLanguage: [w.lang, L.hl], isPartOf: { '@type': 'Book', name: wn, ...(w.orig ? { alternateName: w.orig } : {}), inLanguage: w.lang, url: site ? site + '/' + relOf(L, key) : undefined }, url: site ? site + '/' + relOf(L, `${key}/${n}`) : undefined, publisher: { '@type': 'Organization', name: 'Unstolen' } },
+          { '@type': 'BreadcrumbList', itemListElement: [
+            { '@type': 'ListItem', position: 1, name: s.lib, item: site ? site + '/' + relOf(L, 'library') : undefined },
+            { '@type': 'ListItem', position: 2, name: wn, item: site ? site + '/' + relOf(L, key) : undefined },
+            { '@type': 'ListItem', position: 3, name: ko ? `${n}${w.unit || '권'}` : unitName(L, w, key, n) }] }] };
+        write(L, `${key}/${n}`, page({ L, rel: `${key}/${n}`, title, desc, site, alts: chAlts, ld, body:
+          `<p class="crumb"><a href="../../library/">${esc(s.lib)}</a> › <a href="../">${esc(wn)}</a></p>
 <h1>${esc(label)}</h1>
-<p class="sub">${esc([w.langName, w.orig, author, w.note].filter(Boolean).join(' · '))}</p>
-<a class="open" href="../../shell.html#/${esc(key)}/${n}">앱에서 ${analyzed ? '단어별 분석으로 ' : ''}읽기</a>
+<p class="sub">${esc(ko ? [w.langName, w.orig, w.author || w.cat, w.note].filter(Boolean).join(' · ') : subLine(L, w))}</p>
+<a class="open" href="${up}shell.html?lang=${L.ui}#/${esc(key)}/${n}">${esc(ko ? (analyzed ? s.openA : s.open) : s.open)}</a>
 ${lines}
-<nav class="pager">${prev ? `<a href="../${prev.c.book}/">← ${prev.c.book}${esc(unit)}</a>` : '<span></span>'}${next ? `<a href="../${next.c.book}/">${next.c.book}${esc(unit)} →</a>` : '<span></span>'}</nav>` }));
-      if (!noindex) urls.push(`${key}/${n}/`);
+<nav class="pager">${prev ? `<a href="../${prev.c.book}/">← ${esc(ko ? prev.c.book + (w.unit || '권') : unitName(L, w, key, prev.c.book))}</a>` : '<span></span>'}${next ? `<a href="../${next.c.book}/">${esc(ko ? next.c.book + (w.unit || '권') : unitName(L, w, key, next.c.book))} →</a>` : '<span></span>'}</nav>` }));
+      }
     });
 
-    write(key, page({ depth: 1, title: `${w.title}${w.orig ? ' (' + w.orig + ')' : ''} 원문 읽기 | Unstolen`, desc: `${w.title} — ${w.langName} 원문을 ${unit}별로 읽는 학습 페이지. ${have.length}${unit} 수록.`,
-      canonical: url(key + '/'), ld: { '@context': 'https://schema.org', ...book }, body:
-      `<p class="crumb"><a href="../library/">작품 목록</a></p>
-<h1>${esc(w.title)}</h1>
-<p class="sub">${esc([w.langName, w.orig, author, w.note].filter(Boolean).join(' · '))}</p>
-<ul class="grid">${have.map(h => `<li><a href="${h.c.book}/" aria-label="${esc(w.title + ' ' + h.c.book + unit)}">${h.c.book}</a></li>`).join('')}</ul>` }));
-    urls.push(key + '/');
+    // 작품 페이지: 10개 언어. 권·장 페이지가 없는 언어는 번호가 앱으로 바로 간다
+    for (const L of LANGS) {
+      const ko = L.ui === 'ko', s = S[L.ui], wn = workName(L, w), full = FULL.has(L.ui);
+      const langName = ko ? w.langName : safe(L, w.langName);
+      const up = L.dir ? '../../' : '../';
+      const href = n => full ? `${n}/` : `${up}shell.html?lang=${L.ui}#/${key}/${n}`;
+      write(L, key, page({ L, rel: key, site, alts: workAlts,
+        title: fmt(s.workTitle, wn + (w.orig ? ` (${w.orig})` : '')),
+        desc: fmt(s.workDesc, wn, langName, ko ? (w.unit || '권') : '', have.length),
+        ld: { '@context': 'https://schema.org', '@type': 'Book', name: wn, ...(w.orig ? { alternateName: w.orig } : {}), inLanguage: w.lang, url: site ? site + '/' + relOf(L, key) : undefined },
+        body: `<p class="crumb"><a href="../library/">${esc(s.lib)}</a></p>
+<h1>${esc(wn)}</h1>
+<p class="sub">${esc(ko ? [w.langName, w.orig, w.author || w.cat, w.note].filter(Boolean).join(' · ') : subLine(L, w))}</p>
+${s.tapApp ? `<p class="sub">${esc(s.tapApp)}</p>\n` : ''}<a class="open" href="${up}shell.html?lang=${L.ui}#/${esc(key)}/${have[0].c.book}">${esc(s.open)}</a>
+<ul class="grid">${have.map(h => `<li><a href="${href(h.c.book)}" aria-label="${esc(ko ? w.title + ' ' + h.c.book + (w.unit || '권') : wn + ' ' + unitName(L, w, key, h.c.book))}">${h.c.book}</a></li>`).join('')}</ul>` }));
+    }
   }
 
-  // 전체 작품 목록: 언어별
-  const groups = LANG_ORDER.map(([lang, name]) => [name, Object.entries(cat.works).filter(([k, w]) => w.lang === lang && done[k])]).filter(g => g[1].length);
-  write('library', page({ depth: 1, title: '작품 목록 — 고전·성경 원문 읽기 | Unstolen', desc: '히브리어·그리스어·라틴어·한문·스페인어·포르투갈어 고전과 성경 원문을 번역·단어 분석과 함께 읽는 Unstolen의 전체 작품 목록.',
-    canonical: url('library/'), body: `<h1>작품 목록</h1>\n<p class="sub">원문 ${Object.keys(done).length}종</p>\n`
-      + groups.map(([name, ws]) => `<h2>${esc(name)}</h2><ul class="works">${ws.map(([k, w]) => `<li><a href="../${k}/">${esc(w.title)}</a>${w.orig ? ` <small lang="${esc(w.lang)}">${esc(w.orig)}</small>` : ''}</li>`).join('')}</ul>`).join('\n') }));
-  urls.unshift('library/');
-  return { urls, pages, bytes, thin };
+  // 전체 작품 목록: 10개 언어
+  const libAlts = LANGS.map(L => ({ L, rel: 'library' }));
+  for (const L of LANGS) {
+    const s = S[L.ui];
+    const groups = LANG_ORDER.map(([lang, name]) => [lang === 'ko-Hani' ? s.hanKr : (tr(L, name) || name), Object.entries(cat.works).filter(([k, w]) => w.lang === lang && done[k])]).filter(g => g[1].length);
+    write(L, 'library', page({ L, rel: 'library', site, alts: libAlts, title: s.libTitle, desc: s.libDesc,
+      body: `<h1>${esc(s.lib)}</h1>\n<p class="sub">${esc(fmt(s.count, Object.keys(done).length))}</p>\n`
+        + groups.map(([name, ws]) => `<h2>${esc(name)}</h2><ul class="works">${ws.map(([k, w]) => `<li><a href="../${k}/">${esc(workName(L, w))}</a>${w.orig ? ` <small lang="${esc(w.lang)}">${esc(w.orig)}</small>` : ''}</li>`).join('')}</ul>`).join('\n') }));
+  }
+  // 목록 페이지가 사이트맵 앞쪽에
+  urls.sort((a, b) => (b.endsWith('library/') - a.endsWith('library/')));
+  return { urls, pages, bytes, thin, perLang, mixed };
 }

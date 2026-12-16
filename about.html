@@ -100,11 +100,21 @@ footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);font-
 /* 표지 출처는 img/covers/covers.js 한 곳에서 관리한다(표지 관리 페이지에서 고친 내용이 그대로 여기 나온다) */
 (function () {
   var C = window.__COVERS || {}, t = document.getElementById('coverCredits'), esc = function (x) { return String(x || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  // 언어판(/en/about.html 등)은 배포 때 UI_LANG 과 i18n/<언어>.js 를 앞에 넣는다. 그림 정보를 그 사전으로 바꾼다(연도는 숫자 틀)
+  var L = window.UI_LANG, D = L && (window.__I18N || {})[L], NUM = /\d+/g;
+  function T(s) {
+    if (!s || !D) return s; if (D[s] != null) return D[s];
+    var n = s.match(NUM), k = 0, tp = n && s.replace(NUM, function () { return '{' + (k++) + '}'; });
+    if (!n || D[tp] == null) return s;
+    var r = D[tp].replace(/\{(\d+)\}/g, function (_, i) { return n[+i]; });
+    return L === 'en' ? r.replace(/\b(\d+)th\b/g, function (m, x) { var h = x % 100, u = x % 10; return x + (h > 10 && h < 14 ? 'th' : u === 1 ? 'st' : u === 2 ? 'nd' : u === 3 ? 'rd' : 'th'); }) : r;
+  }
+  var Q = !D || /^zh/.test(L) ? ['〈', '〉'] : ['“', '”'];
   Object.keys(C).forEach(function (k) {
     var c = C[k]; if (!c.img) return;
-    var what = [c.artist, c.title && '〈' + c.title + '〉', c.year].filter(Boolean).map(esc).join(', ');
+    var what = [T(c.artist), c.title && Q[0] + T(c.title) + Q[1], T(c.year)].filter(Boolean).map(esc).join(', ');
     var tr = document.createElement('tr');
-    tr.innerHTML = '<td>' + esc(c.name) + '</td><td>' + (c.source ? '<a href="' + esc(c.source) + '">' + what + '</a>' : what) + (c.license ? ' · ' + esc(c.license) : '') + '</td><td>' + esc(c.holder) + '</td>';
+    tr.innerHTML = '<td>' + esc(T(c.name)) + '</td><td>' + (c.source ? '<a href="' + esc(c.source) + '">' + what + '</a>' : what) + (c.license ? ' · ' + esc(c.license) : '') + '</td><td>' + esc(T(c.holder)) + '</td>';
     t.appendChild(tr);
   });
 })();

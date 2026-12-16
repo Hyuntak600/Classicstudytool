@@ -4283,7 +4283,7 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 
   <div class="bookshelf">
 
-    <div class="shelf-group">성서 <span class="sg-en">Sacred Texts</span></div>
+    <div class="shelf-group">성경 <span class="sg-en">Sacred Texts</span></div>
 
     <div class="shelf theme-genesis" id="shelfGenesis">
       <button class="shelf-head" onclick="toggleShelf('shelfGenesis')" aria-expanded="false">
@@ -4755,7 +4755,7 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <div id="view-sanguo1" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>삼국지연의 <span class="book-badge">제1회</span></h1>
-  <p class="subtitle">원문 읽기 + 글자·구절별 문법 분석 (한문) · 스크롤하며 전체 보기</p>
+  <p class="subtitle">원문 읽기 + 글자·구절별 문법 분석 (한자문어) · 스크롤하며 전체 보기</p>
 
   <div class="controls-row sticky">
     <button id="transToggleSanguo1">번역 전체 보기</button>
@@ -8795,7 +8795,7 @@ const LANG_SHELVES = [
   { id: 'langZh', name: '漢文', code: 'zh-Hant', books: [], groups: [
     { id: 'zhWy', name: '文言文', ko: '문언문', books: ['shelfSanguozhi'] },
     { id: 'zhBh', name: '白話文', ko: '백화문', books: ['shelfSanguo'] },
-    { id: 'zhKr', name: '韓國漢文', ko: '한국 한문', books: [] }   // 삼국사기 등은 HAN_WORKS 에 grp: 'kr' 로 넣으면 여기 붙는다
+    { id: 'zhKr', name: '韓國漢文', ko: '한국 한자문어', books: [] }   // 삼국사기 등은 HAN_WORKS 에 grp: 'kr' 로 넣으면 여기 붙는다
   ] }
 ];
 (function addHebrewShelves() {
@@ -12010,9 +12010,9 @@ function goToLine(viewId, idx) {
     SPEC = s; specFrom = '직접 고른 파일'; try { localStorage.setItem('aiSpec', s); } catch (err) {}
     qMsg('규칙 파일을 불러왔어요 (' + f.name + ', ' + s.length.toLocaleString() + '자). 다음부터는 저장된 사본을 써요.');
   });
-  const LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '히브리어', cid: '고대 카스티야어', lusiadas: '포르투갈어', sanguo: '한문(문언문)', sanguozhi: '한문(문언문)' };
+  const LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '히브리어', cid: '고대 카스티야어', lusiadas: '포르투갈어', sanguo: '한자문어(문언문)', sanguozhi: '한자문어(문언문)' };
   HEB_BOOKS.forEach(b => { LANG[b.key] = '히브리어'; });
-  HAN_WORKS.forEach(w => { LANG[w.key] = { wy: '한문(문언문)', bh: '한문(백화문)', kr: '한문(한국 문헌)' }[w.grp]; });
+  HAN_WORKS.forEach(w => { LANG[w.key] = { wy: '한자문어(문언문)', bh: '한자문어(백화문)', kr: '한자문어(한국 문헌)' }[w.grp]; });
   ROM_WORKS.forEach(w => { LANG[w.key] = w.R.label; });
   GNT_BOOKS.forEach(b => { LANG[b.key] = b.lang || '코이네 그리스어'; });
   const refOf = n => { const f = lineByNo(n); return f ? f.ref : refFor(n); };
@@ -14686,10 +14686,10 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   'use strict';
   var SITE = 'https://YOUR-DOMAIN.example';   /* build.mjs가 SITE_URL로 덮어쓴다 */
   var NAME = { iliad: '일리아스', meta: '변신 이야기', genesis: '창세기', cid: '엘 시드의 노래', lusiadas: '우스 루지아다스', sanguo: '삼국지연의', sanguozhi: '정사 삼국지' };
-  var LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '고전 히브리어', cid: '고대 카스티야어', lusiadas: '고전 포르투갈어', sanguo: '한문', sanguozhi: '한문' };
+  var LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '고전 히브리어', cid: '고대 카스티야어', lusiadas: '고전 포르투갈어', sanguo: '한자문어', sanguozhi: '한자문어' };
   var UNIT = { iliad: '권', meta: '권', genesis: '장', cid: '칸타르', lusiadas: '권', sanguo: '회', sanguozhi: '권' };
   HEB_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = '고전 히브리어'; UNIT[b.key] = b.unit; });
-  HAN_WORKS.forEach(function (w) { NAME[w.key] = w.label; LANG[w.key] = '한문'; UNIT[w.key] = w.unit; });
+  HAN_WORKS.forEach(function (w) { NAME[w.key] = w.label; LANG[w.key] = '한자문어'; UNIT[w.key] = w.unit; });
   GNT_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = b.lang || '코이네 그리스어'; UNIT[b.key] = b.unit; });
   if (typeof ROM_WORKS !== 'undefined') ROM_WORKS.forEach(function (w) { NAME[w.key] = w.label; LANG[w.key] = w.lang === 'pt' ? '포르투갈어' : '스페인어'; UNIT[w.key] = w.unit; });
   var BASE_T = document.title, BASE_D = (document.querySelector('meta[name="description"]') || {}).content || '';
@@ -15377,7 +15377,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
    데이터·저장값은 건드리지 않음 */
 (function () {
   var shelf = document.querySelector('#view-hub .bookshelf'); if (!shelf) return;
-  var KO = { langHe: '성서 히브리어', langGrc: '고대 그리스어', langLa: '라틴어', langEs: '고전 스페인어', langPt: '고전 포르투갈어', langZh: '한문' };
+  var KO = { langHe: '성경 히브리어', langGrc: '고대 그리스어', langLa: '라틴어', langEs: '고전 스페인어', langPt: '고전 포르투갈어', langZh: '한자문어' };
   // 1618 × 1000 황금 직사각형: 첫 분할선(늘 보임) + 다섯 번 더 나누는 선(열 때 하나씩) + 사분원 여섯 개를 이은 황금 나선(앞 40.45%가 첫 사분원)
   var PHI = '<svg class="uv-phi" viewBox="0 0 1618 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">'
     + '<path class="uv-g0" d="M1000 0V1000"/>'
@@ -15559,7 +15559,14 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   /* 책 표지 기본 그림은 img/covers/covers.js 에서. 같은 브라우저에서 covers.html 로 고치는 중이면 그 초안(coverDraft)을 먼저 보여 준다 */
   var coverDraft = false;
   function coverList() { try { var d = JSON.parse(localStorage.getItem('coverDraft') || 'null'); if (d) { coverDraft = true; return d; } } catch (e) {} return window.__COVERS || {}; }
-  function coverCredit(c) { return [c.title && '〈' + c.title + '〉', c.artist, c.year, c.holder].filter(Boolean).join(' · '); }
+  // 그림 정보는 화면 언어로(사전 i18n/<언어>.js 의 표지 항목, 연도는 숫자 틀 "{0}년경"). 한국어 화면에는 SJ_t 가 없어 그대로 둔다
+  function ct(s) {
+    if (!s || !window.SJ_t) return s;
+    var r = window.SJ_t(s);
+    return window.UI_LANG === 'en' ? r.replace(/\b(\d+)th\b/g, function (m, n) { var t = n % 100, u = n % 10; return n + (t > 10 && t < 14 ? 'th' : u === 1 ? 'st' : u === 2 ? 'nd' : u === 3 ? 'rd' : 'th'); }) : r;   // 3th → 3rd
+  }
+  function cq(s) { return /^(ko|zh)/.test(window.UI_LANG || 'ko') ? '〈' + s + '〉' : '“' + s + '”'; }
+  function coverCredit(c) { return [c.title && cq(ct(c.title)), ct(c.artist), ct(c.year), ct(c.holder)].filter(Boolean).join(' · '); }
   window.__sjDefaultCover = function (id) {
     var head = document.querySelector('#' + id + ' > .shelf-head'), c = coverList()[id]; if (!head) return;
     head.removeAttribute('data-cap');
@@ -15570,8 +15577,8 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
     head.style.backgroundSize = '100% 100%, ' + (c.zoom > 100 ? 'auto ' + c.zoom + '%' : 'cover');
     head.style.backgroundPosition = '0 0, ' + (c.x == null ? 50 : c.x) + '% ' + (c.y == null ? 50 : c.y) + '%';
     head.style.backgroundRepeat = 'no-repeat';
-    head.title = '표지: ' + coverCredit(c);
-    var cap = [c.artist, c.title && '〈' + c.title + '〉', c.year].filter(Boolean).join(' '); if (cap) head.setAttribute('data-cap', cap);
+    head.title = ct('표지') + ': ' + coverCredit(c);
+    var cap = [ct(c.artist), c.title && cq(ct(c.title)), ct(c.year)].filter(Boolean).join(' '); if (cap) head.setAttribute('data-cap', cap);
   };
   function paintCovers() {
     var mine = typeof loadShelfCovers === 'function' ? loadShelfCovers() : {}, list = coverList();
@@ -15881,8 +15888,10 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   var SKIP = '.trans-box,.field-val,.gloss,.word-greek,textarea,script,style,noscript,[data-noi18n],[lang]:not(html):not(option),[contenteditable="true"]';
   var ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
   function doText(n) { var p = n.parentElement; if (!p || p.closest(SKIP)) return; var r = tr(n.nodeValue); if (r != null && r !== n.nodeValue) n.nodeValue = r; }
+  var PDIR = { 'zh-Hans': 'zh', 'zh-Hant': 'zh-hant' }[LANG] || LANG;   // 정책 페이지 언어판 폴더(build_public.mjs 가 만든다)
   function doAttrs(el) {
     if (el.closest && el.closest('[data-noi18n]')) return;
+    if (el.tagName === 'A') { var hr = el.getAttribute('href'); if (hr && /^(about|privacy|contact|terms|refund|security)\.html/.test(hr)) el.setAttribute('href', PDIR + '/' + hr); }
     for (var i = 0; i < ATTRS.length; i++) { var v = el.getAttribute(ATTRS[i]); if (v && H.test(v)) { var r = tr(v); if (r != null) el.setAttribute(ATTRS[i], r); } }
   }
   function walk(root) {
