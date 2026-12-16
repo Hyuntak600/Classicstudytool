@@ -16278,7 +16278,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
 /* 학습 도구 3종. 원본 로직은 건드리지 않고 이벤트 위임·버튼 추가만 한다.
    ① 워크시트 인쇄: 화면의 행은 보이는 것만 그려지므로(가상 스크롤) 데이터에서 바로 인쇄용 문서를 만든다. 히브리어는 dir=rtl 유지
    ② 문맥 복습: 단어장 챕터 화면에서, 단어가 나온 원문 구절 속에서 뜻을 떠올린 뒤 확인
-   ③ 스캔션 기호: 메모·내 번역 입력창 위에 — ⏑ ‖ 삽입 */
+   ③ 스캔션 기호: 그리스어·라틴어 작품의 행 '내 번역' 입력창 위에 — ⏑ ‖ 삽입 */
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -16377,8 +16377,10 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   /* ③ 스캔션 기호 */
   var MARKS = [['—', '장음'], ['⏑', '단음'], ['‖', '휴지']];
   document.addEventListener('focusin', function (e) {
-    var ta = e.target; if (!ta || ta.tagName !== 'TEXTAREA' || !(ta.classList.contains('memo-box') || ta.closest('.mt-grow'))) return;
-    var host = ta.closest('.mt-grow') || ta; if (host.previousElementSibling && host.previousElementSibling.classList.contains('sj-scan')) return;
+    // 행 단위(내 번역 칸)에서만, 운율이 있는 그리스어·라틴어 작품에서만 보인다. 단어 메모에는 안 붙인다
+    var ta = e.target; if (!ta || ta.tagName !== 'TEXTAREA' || !ta.closest('.mt-grow')) return;
+    if (!ta.closest('#view-iliad1, #view-iliad6, #view-iliad24, .gnt-view, #view-meta1, #view-meta14, .lat-view')) return;
+    var host = ta.closest('.mt-grow'); if (host.previousElementSibling && host.previousElementSibling.classList.contains('sj-scan')) return;
     var bar = document.createElement('div'); bar.className = 'sj-scan'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', '운율 기호');
     MARKS.forEach(function (m) {
       var b = document.createElement('button'); b.type = 'button'; b.textContent = m[0]; b.title = m[1] + ' ' + m[0]; b.setAttribute('aria-label', m[1]);
