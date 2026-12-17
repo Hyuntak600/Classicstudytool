@@ -14951,7 +14951,7 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 var CFG = { kofi: 'https://ko-fi.com/YOUR_KOFI_ID', amazonTag: 'YOUR-TAG-20', amazonHost: 'https://www.amazon.com',   /* amazonTag·amazonHost 는 예전 설정(호환용) */
   aff: {
     /* Amazon 어소시에이트: 스토어마다 따로 가입. 받은 태그를 넣는다(예: 'unstolen-20'). 빈 칸이면 태그 없이 연결 */
-    amazon: { 'amazon.com': 'unstolenclass-20', 'amazon.co.uk': 'unstolenclass-20', 'amazon.ca': '', 'amazon.com.au': '', 'amazon.in': '', 'amazon.de': 'unstolenclass-20', 'amazon.fr': 'unstolenclass-20', 'amazon.it': 'unstolenclass-20', 'amazon.es': 'unstolenclass-20', 'amazon.nl': 'unstolenclass-20', 'amazon.pl': 'unstolenclass-20', 'amazon.com.mx': '', 'amazon.com.br': '' },
+    amazon: { 'amazon.com': 'unstolenclass-20', 'amazon.co.uk': 'unstolenclass-20', 'amazon.ca': 'unstolenclass-20', 'amazon.com.au': '', 'amazon.in': '', 'amazon.de': 'unstolenclass-20', 'amazon.fr': 'unstolenclass-20', 'amazon.it': 'unstolenclass-20', 'amazon.es': 'unstolenclass-20', 'amazon.nl': 'unstolenclass-20', 'amazon.pl': 'unstolenclass-20', 'amazon.se': '', 'amazon.com.mx': '', 'amazon.com.br': '' },
     /* 언어별 서점: 가입 후 받은 링크 형식에 맞춰 url({q}=검색어) 또는 wrap({url}=서점 주소, 제휴망 딥링크)을 고치고 on:true */
     shops: {
       aladin:       { on: false, name: '알라딘',        url: 'https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord={q}', wrap: '' },
@@ -15750,10 +15750,19 @@ var AFF_SHOPS = { ko: ['amazon', 'aladin', 'yes24', 'kyobo'], en: ['amazon', 'bo
   es: ['amazon', 'casadellibro'], pt: ['amazon', 'wook', 'estante'], ru: ['ozon', 'labirint', 'amazon'], de: ['amazon', 'thalia'], fr: ['amazon', 'fnac'], it: ['amazon', 'ibs'] };
 function affLang() { var l = (document.documentElement.getAttribute('lang') || 'ko'); return AFF_SHOPS[l] ? l : (l.indexOf('zh') === 0 ? (/hant|tw|hk/i.test(l) ? 'zh-Hant' : 'zh-Hans') : (AFF_SHOPS[l.split('-')[0]] ? l.split('-')[0] : 'ko')); }
 function affAmazon(L) {
-  var A = (CFG.aff && CFG.aff.amazon) || {}, nav = (navigator.language || '').toLowerCase();
-  var reg = nav.split('-')[0] === L.split('-')[0].toLowerCase() ? { 'en-gb': 'amazon.co.uk', 'en-ie': 'amazon.co.uk', 'en-au': 'amazon.com.au', 'en-nz': 'amazon.com.au', 'en-ca': 'amazon.ca', 'en-in': 'amazon.in', 'fr-ca': 'amazon.ca', 'es-mx': 'amazon.com.mx', 'es-us': 'amazon.com', 'pt-pt': 'amazon.es' }[nav] : '';
+  // 매장은 브라우저 언어 설정의 나라(en-CA → .ca, es-AR → .com)로 고르고, 나라가 없으면 화면 언어로 고른다. 태그 없는 매장은 amazon.com 으로.
+  var A = (CFG.aff && CFG.aff.amazon) || {};
+  var navs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(function (x) { return String(x || '').toLowerCase(); });
+  var withReg = navs.filter(function (x) { return /^[a-z]{2,3}-([a-z]{2}|419)\b/.test(x); })[0] || '';
+  var nl = withReg.split('-')[0], rg = withReg.split('-')[1] || '';
+  var BY = { gb: 'amazon.co.uk', ie: 'amazon.co.uk', au: 'amazon.com.au', nz: 'amazon.com.au', ca: 'amazon.ca', 'in': 'amazon.in', us: 'amazon.com', mx: 'amazon.com.mx', br: 'amazon.com.br',
+    de: 'amazon.de', at: 'amazon.de', fr: 'amazon.fr', lu: 'amazon.fr', it: 'amazon.it', es: 'amazon.es', pt: 'amazon.es', nl: 'amazon.nl', pl: 'amazon.pl',
+    ch: { fr: 'amazon.fr', it: 'amazon.it' }[nl] || 'amazon.de', be: nl === 'nl' ? 'amazon.nl' : 'amazon.fr', se: ['amazon.se', 'amazon.de'] };
+  // 자기 매장이 없는 유럽 나라는 배송되는 가까운 유럽 매장으로
+  'dk fi no is cz sk hu ro bg gr si hr lt lv ee cy mt li'.split(' ').forEach(function (c) { BY[c] = 'amazon.de'; });
+  var reg = rg ? [].concat(BY[rg] || 'amazon.com') : null;
   var def = { en: 'amazon.com', de: 'amazon.de', fr: 'amazon.fr', it: 'amazon.it', es: 'amazon.es', pt: 'amazon.com.br' }[L] || 'amazon.com';
-  var cands = [reg, def, 'amazon.com'].filter(Boolean);
+  var cands = (reg || [def]).concat('amazon.com');
   function tag(s) { var t = A[s] || ''; if (!t && s === 'amazon.com' && CFG.amazonTag && CFG.amazonTag.indexOf('YOUR') < 0) t = CFG.amazonTag; return t; }
   for (var i = 0; i < cands.length; i++) if (tag(cands[i])) return { host: cands[i], tag: tag(cands[i]) };
   return { host: cands[0], tag: '' };
