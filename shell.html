@@ -3904,11 +3904,13 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .sc-body { padding: 16px 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
   .sc-label { font-size: 12.5px; font-weight: 600; color: var(--text-sub); }
   .sc-label span { font-weight: 400; color: var(--text-faint); margin-left: 6px; }
-  .sc-thumbs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 6px; }
-  .sc-thumb { flex: none; width: 96px; border: 2px solid transparent; border-radius: 10px; padding: 0; background: var(--bg-alt); cursor: pointer; overflow: hidden; text-align: left; font: inherit; color: var(--text-sub); }
-  .sc-thumb img { display: block; width: 100%; height: 62px; object-fit: cover; }
-  .sc-thumb span { display: block; padding: 4px 6px 5px; font-size: 10.5px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .sc-thumb.on { border-color: var(--accent, #b3903f); }
+  .sc-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; max-height: 296px; overflow-y: auto; padding: 2px 2px 6px; }
+  .sc-thumb { position: relative; min-width: 0; border: 0; border-radius: 6px; padding: 0; background: none; cursor: pointer; text-align: left; font: inherit; color: var(--text-sub); }
+  .sc-thumb img { display: block; width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; border-radius: 6px; background: var(--bg-alt); box-shadow: inset 0 0 0 1px var(--border); }
+  .sc-thumb span { display: block; padding: 4px 1px 0; font-size: 11.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sc-thumb.on img { outline: 2px solid var(--accent, #b3903f); outline-offset: 1px; }
+  .sc-thumb.on span { color: var(--text-main); font-weight: 600; }
+  .sc-thumb.on::after { content: "✓"; position: absolute; right: 5px; top: 5px; width: 18px; height: 18px; border-radius: 50%; background: var(--accent); color: var(--on-accent, #fff); font: 700 11px/18px var(--sans); text-align: center; }
   .sc-empty { font-size: 13px; color: var(--text-sub); padding: 18px 4px; line-height: 1.6; }
   .sc-preview { position: relative; width: 100%; border-radius: 12px; overflow: hidden; background-color: #222; cursor: grab; touch-action: none; user-select: none; box-shadow: inset 0 0 0 2px rgba(20,14,6,0.85); }
   .sc-preview.drag { cursor: grabbing; }
@@ -8931,11 +8933,21 @@ const SHELF_COVER_DEFAULT = {            // 설정을 하기 전, 지금 CSS 가
   shelfIliad:   { img: 'img/iliad24.jpg',  x: 50, y: 50, z: 0 }
 };
 Object.keys(window.__COVERS || {}).forEach(id => { const c = window.__COVERS[id]; if (c.img) SHELF_COVER_DEFAULT[id] = { img: c.img, x: c.x, y: c.y, z: 0 }; });
+/* 고르기 창의 작은 그림: img/thumbs/ 에 360px 줄인 판(scripts 없이 미리 만들어 둠). 없으면 원본으로 */
+function SJ_thumb(src) { return /^img\//.test(src || '') && !/^img\/thumbs\//.test(src) ? 'img/thumbs/' + src.slice(4).replace(/\.\w+$/, '.jpg') : src; }
+window.SJ_imgErr = function (im) { var o = im.getAttribute('data-o'); if (o && im.getAttribute('src') !== o) { im.setAttribute('src', o); return; } var t = im.closest('.ap-t'); if (t) t.remove(); else im.style.visibility = 'hidden'; };
+function SJ_shelfOfView(v) {             // 'view-iliad3' → 'shelfIliad' (표지가 있는 책 중 가장 길게 맞는 것)
+  var best = '', bl = 0; v = String(v || '');
+  Object.keys(window.__COVERS || {}).forEach(function (id) { var p = shelfPrefix(id); if (v.indexOf(p) === 0 && /^[0-9_-]*$/.test(v.slice(p.length)) && p.length > bl) { best = id; bl = p.length; } });
+  return best;
+}
 function loadShelfCovers() { try { return JSON.parse(localStorage.getItem('shelfCover') || '{}') || {}; } catch (e) { return {}; } }
 function saveShelfCovers(m) { try { localStorage.setItem('shelfCover', JSON.stringify(m)); } catch (e) {} }
 function shelfPrefix(shelfId) { return 'view-' + shelfId.replace(/^shelf/, '').toLowerCase(); }
 function shelfImages(shelfId) {          // 그 서재의 각 권에 등록된 그림
   const pre = shelfPrefix(shelfId), out = [], seen = {};
+  const cv = (window.__COVERS || {})[shelfId];   // 책 표지(covers.js)를 맨 앞에
+  if (cv && cv.img) { out.push({ img: cv.img, label: SJ_t(cv.title || '표지') }); seen[cv.img] = 1; }
   Object.keys(GALLERY).forEach(k => {
     if (k.indexOf(pre) !== 0) return;
     const g = GALLERY[k], list = g.img ? [{ img: g.img, cap: g.cap }] : (g.sections || []).map(x => ({ img: x.img, cap: x.cap || g.cap }));
@@ -9090,7 +9102,8 @@ function openShelfCover(shelfId) {
     th.style.display = ''; body.querySelectorAll('.sc-label').forEach(n => n.style.display = '');
     imgs.forEach(it => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'sc-thumb'; b.dataset.img = it.img; b.title = it.label;
-      b.innerHTML = '<img alt="" src="' + it.img + '"><span></span>'; b.querySelector('span').textContent = it.label;
+      b.innerHTML = '<img alt="" loading="lazy" decoding="async" onerror="SJ_imgErr(this)"><span></span>'; b.querySelector('span').textContent = it.label;
+      const im0 = b.querySelector('img'); im0.setAttribute('data-o', it.img); im0.src = SJ_thumb(it.img);
       b.onclick = () => scPick(it.img); th.appendChild(b);
     });
     const saved = loadShelfCovers()[shelfId] || SHELF_COVER_DEFAULT[shelfId];
@@ -10759,6 +10772,11 @@ window.addEventListener('resize', updateBgArt);
   function artOf(id) {   // 그림 id → { id, src, title, cap, preset }  ('p:…' = 처음부터 있는 그림, 그 밖 = 내가 올린 그림)
     if (!id) return null;
     if (String(id).indexOf('p:') === 0) { const p = PRESETS.find(x => 'p:' + x.id === id); return p && { id, src: p.img, title: p.title, cap: p.cap, preset: true }; }
+    if (String(id).indexOf('c:') === 0) {   // 책 표지(covers.js) — 'c:shelfIliad'
+      const c = (window.__COVERS || {})[String(id).slice(2)]; if (!c || !c.img) return null;
+      const t = SJ_t(c.title || ''), by = [c.artist, c.year].filter(Boolean).map(x => SJ_t(x)).join(' · ');
+      return { id, src: c.img, title: t || SJ_t('표지'), cap: '<b>' + esc(t) + '</b>' + (by ? esc(by) : '') + (c.holder ? '<small>' + esc(SJ_t(c.holder)) + '</small>' : ''), preset: true };
+    }
     const x = lib.find(y => y.id === id); return x && { id, src: urlOf(x), title: x.title || '제목 없음', cap: capOf(x) };
   }
   const newId = () => 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
@@ -10806,8 +10824,8 @@ window.addEventListener('resize', updateBgArt);
       '.ap-body{padding-top:4px}' +
       '.ap-h{margin:4px 0 8px;font:600 12px var(--sans);letter-spacing:.04em;color:var(--text-sub)}' +
       '.ap-note{margin:-2px 0 8px;font-size:12px;color:var(--text-sub)}' +
-      '.ap-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}' +
-      '.ap-grid-s{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}' +
+      '.ap-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px 10px}' +
+      '.ap-grid-s{grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}' +
       '.ap-t{position:relative;min-width:0}' +
       '.ap-b{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;width:100%;cursor:pointer;-webkit-tap-highlight-color:transparent}' +
       '.ap-img{position:relative;display:block;aspect-ratio:3/2;border-radius:6px;overflow:hidden;background:var(--card-bg);box-shadow:inset 0 0 0 1px var(--border)}' +
@@ -10866,11 +10884,13 @@ window.addEventListener('resize', updateBgArt);
     const hueOf = id => { const i = artIds.indexOf(id); return i < 0 ? -1 : (i * 67 + 30) % 360; };
     if (sel.art && !tOf(sel.art)) sel.art = null;
     const whole = curWhole(v);
-    let items = PRESETS.map(p => artOf('p:' + p.id)).concat(lib.map(a => artOf(a.id))).filter(Boolean);
+    const shv = SJ_shelfOfView(v);   // 이 책의 표지를 앞쪽에
+    let items = [shv ? artOf('c:' + shv) : null].concat(PRESETS.map(p => artOf('p:' + p.id)), lib.map(a => artOf(a.id))).filter(Boolean);
+    items = items.filter((t, i) => items.findIndex(u => u.src === t.src) === i);
     if (baseArt) items = [{ id: 'base', src: baseArt.img, title: capTitle(baseArt.cap) || SJ_t('기본 그림'), preset: true, base: true }].concat(items.filter(t => t.src !== baseArt.img));
     const tile = (t, on, act) => '<div class="ap-t' + (on ? ' on' : '') + '">' +
       '<button type="button" class="ap-b" data-a="' + act + '" data-id="' + esc(t.id) + '" aria-pressed="' + on + '" title="' + esc(t.title) + '">' +
-      '<span class="ap-img"><img src="' + esc(t.src) + '" alt="" loading="lazy" onerror="this.closest(\'.ap-t\').remove()"></span>' +
+      '<span class="ap-img"><img src="' + esc(SJ_thumb(t.src)) + '" data-o="' + esc(t.src) + '" alt="" loading="lazy" decoding="async" onerror="SJ_imgErr(this)"></span>' +
       '<span class="ap-l">' + esc(t.title) + '</span></button>' +
       (act === 'whole' && !t.preset ? '<button type="button" class="ap-del" data-a="del" data-id="' + esc(t.id) + '" aria-label="' + esc(SJ_t('삭제')) + '">✕</button>' : '') + '</div>';
     const offTile = '<div class="ap-t' + (whole === 'off' ? ' on' : '') + '"><button type="button" class="ap-b" data-a="whole" data-id="off" aria-pressed="' + (whole === 'off') + '">' +
