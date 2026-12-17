@@ -4269,6 +4269,76 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
   } catch (e) { /* 저장 공간을 못 쓰면 다음에 다시 시도 */ }
 })();
 </script>
+<script id="sj-ilref-js">
+/* 2026-12-18: 일리아스 6권·24권 데이터에서 몇몇 행의 ref 앞 권 번호가 잘못 찍혀 있었다(24권 끝의 'Iliad 6.718'·'Iliad 23.751' 등 57행,
+   6권의 'Iliad 1.293'~'1.304'·'Iliad 4.435'~'4.440', 'Iliad 6.323-4'). 데이터를 바로잡았고, 저장된 메모·내 번역·스캔션·단어장·
+   북마크·시험 기록이 옛 ref 를 가리키면 한 번 새 ref 로 옮긴다. 옛 백업을 가져올 때도 같은 변환을 쓴다. */
+(function () {
+  var FLAG = 'sjMig_ilref1';
+  function in24(n) { return (n >= 718 && n <= 780) || (n >= 791 && n <= 804); }
+  function fix(b, n, sc) {
+    // b: ref 앞 권 번호, n: 행 번호, sc: 이 값이 속한 권(24·6·null)
+    if (b === '6' && n > 529 && in24(n)) return 'Iliad 24.' + n;                  // 6권에 없는 번호라 어디서든 24권
+    if (sc === 24 && (b === '23' && n >= 751 && n <= 755)) return 'Iliad 24.' + n;
+    if (sc === 6 && b === '1' && n >= 293 && n <= 304) return 'Iliad 6.' + n;
+    if (sc === 6 && b === '4' && n >= 435 && n <= 440) return 'Iliad 6.' + n;
+    return null;
+  }
+  var RE = /Iliad (\d+)\.(\d+)(-4)?(?!\d)/g, HINT = /Iliad (?:6\.(?:323-4|7[2-9]\d|71[89]|8\d\d)|23\.75[1-5]|1\.(?:29[3-9]|30[0-4])|4\.(?:43[5-9]|440))(?!\d)/;
+  function rs(s, sc) {
+    if (typeof s !== 'string' || !HINT.test(s)) return s;
+    return s.replace(RE, function (m, b, n, d) {
+      if (d) return (b === '6' && n === '323') ? 'Iliad 6.323' : m;
+      var r = fix(b, +n, sc); return r || m;
+    });
+  }
+  function scOfKey(k) { var m = /linesContainerIliad(24|6)(?!\d)/.exec(k); return m ? +m[1] : null; }
+  function walk(v, sc, pk) {
+    if (typeof v === 'string') return rs(v, sc);
+    if (Array.isArray(v)) return v.map(function (x) { return walk(x, sc, null); });
+    if (v && typeof v === 'object') {
+      var s2 = sc;
+      if (typeof v.containerId === 'string' && scOfKey(v.containerId)) s2 = scOfKey(v.containerId);
+      if (v.workKey === 'iliad' && (+v.book === 24 || +v.book === 6)) s2 = +v.book;
+      var o = {}, k;
+      for (k in v) {
+        var cs = s2;
+        if (pk === 'iliad' && (k === '24' || k === '6')) cs = +k;
+        var nk = rs(k, cs);
+        if (!(nk in o) || nk === k) o[nk] = walk(v[k], cs, k);
+      }
+      return o;
+    }
+    return v;
+  }
+  function val(k, s) {
+    if (typeof s !== 'string' || !HINT.test(s)) return s;
+    var c = s.charAt(0), sc = scOfKey(k);
+    if (c === '{' || c === '[') { try { return JSON.stringify(walk(JSON.parse(s), sc, null)); } catch (e) {} }
+    return rs(s, sc);
+  }
+  function rewriteMap(src) {
+    var out = {}, k;
+    for (k in src) { var nk = rs(k, scOfKey(k)); if (!(nk in out) || nk === k) out[nk] = val(k, src[k]); }
+    return out;
+  }
+  function needs(src) { for (var k in src) if (HINT.test(k) || HINT.test(String(src[k]))) return true; return false; }
+  window.SJ_ilref = { FLAG: FLAG, rewriteMap: rewriteMap, needs: needs };
+  try {
+    if (localStorage.getItem(FLAG)) return;
+    var snap = {}, i, key;
+    for (i = 0; i < localStorage.length; i++) { key = localStorage.key(i); if (key != null) snap[key] = localStorage.getItem(key); }
+    if (needs(snap)) {
+      var next = rewriteMap(snap), undo = {};
+      for (key in snap) if (!(key in next) || next[key] !== snap[key]) undo[key] = snap[key];
+      try { localStorage.setItem('sjMigUndo_ilref1', JSON.stringify(undo)); } catch (e) {}
+      for (key in snap) if (!(key in next)) localStorage.removeItem(key);
+      for (key in next) if (next[key] !== snap[key]) localStorage.setItem(key, next[key]);
+    }
+    localStorage.setItem(FLAG, '1');
+  } catch (e) { /* 저장 공간을 못 쓰면 다음에 다시 시도 */ }
+})();
+</script>
 <script id="sj-i18n-boot">
 /* SJ_f('{0} 단어장', 값…): 값을 끼워 넣는 문장은 이어 붙이지 말고 틀째 번역한다(조각으로 붙이면 번역기가 못 찾음). 값 안의 한국어도 SJ_t 로 옮긴다 */
 window.SJ_t = window.SJ_t || function (x) { return x; };   // 한국어 화면: 그대로 돌려줌 (다른 언어는 sj-i18n-js 가 덮어씀)
@@ -9035,6 +9105,7 @@ function importAllData(file) {
     if (window.SJ_ptJoin && !(SJ_ptJoin.FLAG in data)) { if (SJ_ptJoin.needs(data)) { const nd = SJ_ptJoin.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_ptJoin.FLAG] = '1'; }
     if (window.SJ_m14ref && !(SJ_m14ref.FLAG in data)) { if (SJ_m14ref.needs(data)) { const nd = SJ_m14ref.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_m14ref.FLAG] = '1'; }
     if (window.SJ_bc124 && !(SJ_bc124.FLAG in data)) { if (SJ_bc124.needs(data)) { const nd = SJ_bc124.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_bc124.FLAG] = '1'; }
+    if (window.SJ_ilref && !(SJ_ilref.FLAG in data)) { if (SJ_ilref.needs(data)) { const nd = SJ_ilref.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_ilref.FLAG] = '1'; }
     const sum = summarizeBackupData(data);
     if (!sum.keys) { SJ_notify('백업 파일에 가져올 내용이 없어요.'); return; }
     const when = parsed.exportedAt ? new Date(parsed.exportedAt).toLocaleString('ko-KR') : '날짜 정보 없음';

@@ -25244,7 +25244,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.293",
+    "ref": "Iliad 6.293",
     "trans": "그것들 중 하나를 집어 들고서 헤카베는 아테나에게 선물로 가져갔으니,",
     "words": [
       {
@@ -25327,7 +25327,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.294",
+    "ref": "Iliad 6.294",
     "trans": "그것은 수놓은 무늬들로 가장 아름다웠고 또한 가장 컸으니,",
     "words": [
       {
@@ -25399,7 +25399,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.295",
+    "ref": "Iliad 6.295",
     "trans": "그리고 별처럼 빛나고 있었다. 그러나 그는 다른 이들보다 맨 아래에 누워 있었다.",
     "words": [
       {
@@ -25493,7 +25493,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.296",
+    "ref": "Iliad 6.296",
     "trans": "그녀는 나아갔고, 많은 나이든 여인들이 뒤따라 서둘러 갔다.",
     "words": [
       {
@@ -25576,7 +25576,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.297",
+    "ref": "Iliad 6.297",
     "trans": "그녀들이 성벽 높은 곳에 있는 아테나의 신전에 이르렀을 때,",
     "words": [
       {
@@ -25681,7 +25681,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.298",
+    "ref": "Iliad 6.298",
     "trans": "그들에게 아름다운 뺨을 가진 테아노가 문을 열어 주었으니,",
     "words": [
       {
@@ -25742,7 +25742,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.299",
+    "ref": "Iliad 6.299",
     "trans": "말을 잘 다루는 안테노어의 아내이자 키세우스의 딸인 그녀를,",
     "words": [
       {
@@ -25792,7 +25792,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.300",
+    "ref": "Iliad 6.300",
     "trans": "트로이아인들이 그녀를 아테나의 여사제로 임명하였던 것이다.",
     "words": [
       {
@@ -25864,7 +25864,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.301",
+    "ref": "Iliad 6.301",
     "trans": "그리고 그들은 모두 아테나를 향해 손을 들어 올렸다.",
     "words": [
       {
@@ -25947,7 +25947,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.302",
+    "ref": "Iliad 6.302",
     "trans": "그리고 아름다운 뺨을 가진 테아노는 페플로스를 집어 들고서,",
     "words": [
       {
@@ -26030,7 +26030,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.303",
+    "ref": "Iliad 6.303",
     "trans": "아름다운 머리결을 가진 아테나의 무릎 위에 그것을 올려놓고서,",
     "words": [
       {
@@ -26091,7 +26091,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 1.304",
+    "ref": "Iliad 6.304",
     "trans": "그리고 그녀는 기원하며 위대한 제우스의 딸에게 빌었다.",
     "words": [
       {
@@ -27744,7 +27744,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 6.323-4",
+    "ref": "Iliad 6.323",
     "trans": "아르 거의 여인 헬렌은 시녀들과 시종 여인들 곁에 앉아서",
     "words": [
       {
@@ -37656,7 +37656,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 4.435",
+    "ref": "Iliad 6.435",
     "trans": "세 번 그들에게 다가가서 이 시도들을 하였으니 가장 용맹한 자들이여,",
     "words": [
       {
@@ -37750,7 +37750,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 4.436",
+    "ref": "Iliad 6.436",
     "trans": "아이아스 두 사람과 크게 이름난 이도메네우스 곁에,",
     "words": [
       {
@@ -37822,7 +37822,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 4.437",
+    "ref": "Iliad 6.437",
     "trans": "그리고 아트레우스의 두 아들과 투데우스의 용맹한 아들 곁에,",
     "words": [
       {
@@ -37905,7 +37905,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 4.438",
+    "ref": "Iliad 6.438",
     "trans": "어쩌면 누군가 그들에게 신탁의 내용을 잘 아는 자로서 일러주었거나,",
     "words": [
       {
@@ -37999,7 +37999,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 4.439",
+    "ref": "Iliad 6.439",
     "trans": "아니면 그들의 마음 스스로가 그들을 부추기고 재촉하는지.",
     "words": [
       {
@@ -38093,7 +38093,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
     ]
   },
   {
-    "ref": "Iliad 4.440",
+    "ref": "Iliad 6.440",
     "trans": "그러자 그에게 대답하였다, 커다란 투구의 둥근 눈부신 헥토르가.",
     "words": [
       {

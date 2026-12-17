@@ -64064,7 +64064,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.718",
+  "ref": "Iliad 24.718",
   "trans": "이렇게 말씀하시니, 그들은 흩어져서 아픔(수레)에게 길을 비켜주었다.",
   "words": [
    {
@@ -64161,7 +64161,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.719",
+  "ref": "Iliad 24.719",
   "trans": "그들은 시신을 영광스러운 방으로 들여와서, 번쩍이는 침상 위에 눕히고,",
   "words": [
    {
@@ -64267,7 +64267,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.720",
+  "ref": "Iliad 24.720",
   "trans": "구멍이 뚫린(끈을 엮는) 침상 위에 눕히고, 그 곁에는 슬픔의 노래를 부를 아오ιδούς(악사/애도자)들을 앉혔다.",
   "words": [
    {
@@ -64363,7 +64363,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.721",
+  "ref": "Iliad 24.721",
   "trans": "애곡하는 이들을 이끄는 자들과, 그리고 슬픈 노래를",
   "words": [
    {
@@ -64435,7 +64435,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.722",
+  "ref": "Iliad 24.722",
   "trans": "그들 중 어떤 이들은 곡을 하였고, 그 위에 여인들은 신음하였다.",
   "words": [
    {
@@ -64531,7 +64531,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.723",
+  "ref": "Iliad 24.723",
   "trans": "그들 가운데 팔이 흰 안드라마케가 곡을 이끌었으니",
   "words": [
    {
@@ -64604,7 +64604,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.724",
+  "ref": "Iliad 24.724",
   "trans": "살인자 헥토르의 머리를 두 손에 감싸 쥐고서:",
   "words": [
    {
@@ -64677,7 +64677,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.725",
+  "ref": "Iliad 24.725",
   "trans": "\"내 남편이여, 그대는 젊어서 삶을 잃었으니, 그로 인해 나를 과부로",
   "words": [
    {
@@ -64783,7 +64783,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.726",
+  "ref": "Iliad 24.726",
   "trans": "너는 궁궐 안에 없구나. 아직 어린 철없는 아이가",
   "words": [
    {
@@ -64878,7 +64878,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.727",
+  "ref": "Iliad 24.727",
   "trans": "우리 두 사람이 낳은 불행한 아이인데, 나는 생각하지 않는다",
   "words": [
    {
@@ -64985,7 +64985,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.728",
+  "ref": "Iliad 24.728",
   "trans": "청춘에 도달할 것이라고; 그 전에 이 성읍이 완전히",
   "words": [
    {
@@ -65080,7 +65080,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.729",
+  "ref": "Iliad 24.729",
   "trans": "파괴될 것이기 때문이라. 참으로 너는 죽었나니, 도시의 수호자인",
   "words": [
    {
@@ -65187,7 +65187,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.730",
+  "ref": "Iliad 24.730",
   "trans": "구해 주었으며, 정숙한 아내들과 철없는 아이들을 지켜 주었던.",
   "words": [
    {
@@ -65283,7 +65283,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.731",
+  "ref": "Iliad 24.731",
   "trans": "그 여인들은 곧 움푹 파인 배들에 실려 가버릴 것이요,",
   "words": [
    {
@@ -65367,7 +65367,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.732",
+  "ref": "Iliad 24.732",
   "trans": "그리고 나 또한 그들과 함께 가리라. 그러나 너, 내 아이야, 너는 나 자신과 함께",
   "words": [
    {
@@ -65505,7 +65505,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.733",
+  "ref": "Iliad 24.733",
   "trans": "따라올 것이니, 거기서 너는 무참한 노역들을 치르게 되리라,",
   "words": [
    {
@@ -65579,7 +65579,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.734",
+  "ref": "Iliad 24.734",
   "trans": "무자비한 주인을 위해 노역하며; 아니면 아카이오이인들 중 누군가가",
   "words": [
    {
@@ -65663,7 +65663,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.735",
+  "ref": "Iliad 24.735",
   "trans": "손으로 그를 잡아 탑 위에서 내던져 끔찍한 파멸에 이르게 하리니,",
   "words": [
    {
@@ -65748,7 +65748,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.736",
+  "ref": "Iliad 24.736",
   "trans": "누구든, 그분의 친형제나 혹은 아버지나 아들을 헥토르가 죽였던 이라면 —",
   "words": [
    {
@@ -65833,7 +65833,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.737",
+  "ref": "Iliad 24.737",
   "trans": "혹은 아버지를 혹은 심지어 아들을 말이다, 아카이오이 군사들 중 참으로 많은 이들이",
   "words": [
    {
@@ -65938,7 +65938,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.738",
+  "ref": "Iliad 24.738",
   "trans": "헥토르의 손바닥 안에서 이빨로 끝없는 땅을 물었으니 말이다.",
   "words": [
    {
@@ -66022,7 +66022,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.739",
+  "ref": "Iliad 24.739",
   "trans": "참으로 그대의 아버지는 파멸적인 전투에서 부드러운 분이 아니셨기에,",
   "words": [
    {
@@ -66128,7 +66128,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.740",
+  "ref": "Iliad 24.740",
   "trans": "그러므로 백성들도 성읍 전역에서 그를 애도하는 것이다.",
   "words": [
    {
@@ -66223,7 +66223,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.741",
+  "ref": "Iliad 24.741",
   "trans": "토케우시(부모님)에게는 잊지 못할 통곡과 슬픔을 남겨 주었구나,",
   "words": [
    {
@@ -66310,7 +66310,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.742",
+  "ref": "Iliad 24.742",
   "trans": "헥토르여! 그러나 내게는 무엇보다도 쓰라린 슬픔들이 남겨지겠지요.",
   "words": [
    {
@@ -66397,7 +66397,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.743",
+  "ref": "Iliad 24.743",
   "trans": "그대는 죽어가면서 침상에서 내게 손을 내밀어 주지도 않았고,",
   "words": [
    {
@@ -66495,7 +66495,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.744",
+  "ref": "Iliad 24.744",
   "trans": "내게 그 어떤 지혜로운 말씀도 일러주지 않았기에,",
   "words": [
    {
@@ -66614,7 +66614,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.745",
+  "ref": "Iliad 24.745",
   "trans": "밤낮으로 눈물을 흘리며 기억하곤 했을 텐데.",
   "words": [
    {
@@ -66702,7 +66702,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.746",
+  "ref": "Iliad 24.746",
   "trans": "이렇게 그녀가 눈물을 흘리며 말하니, 여인들도 그에 화답하여 통곡하였다.",
   "words": [
    {
@@ -66789,7 +66789,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.747",
+  "ref": "Iliad 24.747",
   "trans": "그러자 그들 앞에서 헤카베가 다시 애원의 통곡을 시작하였다.",
   "words": [
    {
@@ -66876,7 +66876,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.748",
+  "ref": "Iliad 24.748",
   "trans": "“헥토르여, 내 마음속에 내 모든 자식들보다 훨씬 더 사랑스러운 이여,",
   "words": [
    {
@@ -66966,7 +66966,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.749",
+  "ref": "Iliad 24.749",
   "trans": "참으로 그대는 살아있을 때에도 신들에게 사랑을 받았었지오,",
   "words": [
    {
@@ -67076,7 +67076,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.750",
+  "ref": "Iliad 24.750",
   "trans": "그들은 비록 죽음의 운명 속에서도 너를 보살펴 주었구나.”",
   "words": [
    {
@@ -67196,7 +67196,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 23.751",
+  "ref": "Iliad 24.751",
   "trans": "발 빠른 아킬레우스께서는 내 다른 아들들도 붙잡는 대로 마르지 않는 바다 건너에서",
   "words": [
    {
@@ -67298,7 +67298,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 23.752",
+  "ref": "Iliad 24.752",
   "trans": "사로잡는 대로 마르지 않는 바다 건너 사모스 섬으로, 임브로스로, 그리고 안개 낀 렘노스로 팔아넘겼소.",
   "words": [
    {
@@ -67388,7 +67388,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 23.753",
+  "ref": "Iliad 24.753",
   "trans": "사모스로, 임브로스로, 그리고 안개 낀 렘노스로 말이오.",
   "words": [
    {
@@ -67478,7 +67478,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 23.754",
+  "ref": "Iliad 24.754",
   "trans": "그러나 당신의 아들(헥토르)은 날카로운 청동 무기로 생명을 거두어 가신 뒤에,",
   "words": [
    {
@@ -67568,7 +67568,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 23.755",
+  "ref": "Iliad 24.755",
   "trans": "내 친구(헥토르)의 무덤 주위를 (아킬레우스는) 사정없이 끌고 다녔었지오.",
   "words": [
    {
@@ -69454,7 +69454,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.776",
+  "ref": "Iliad 24.776",
   "trans": "그렇게 울며 말하니, 끝없는 백성들이 그 뒤에서 흐느껴 울었다.",
   "words": [
    {
@@ -69551,7 +69551,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.777",
+  "ref": "Iliad 24.777",
   "trans": "백성들 가운데서 늙은이 프리아모스가 그들에게 말을 꺼내어 일렀다.",
   "words": [
    {
@@ -69647,7 +69647,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.778",
+  "ref": "Iliad 24.778",
   "trans": "“트이아인들이여, 이제 성 안으로 나무를 끌고 오라, 마음속으로",
   "words": [
    {
@@ -69764,7 +69764,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.779",
+  "ref": "Iliad 24.779",
   "trans": "아르골리스인들의 은밀한 매복을 두려워 마라. 진실로 아킬레우스가",
   "words": [
    {
@@ -69848,7 +69848,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.780",
+  "ref": "Iliad 24.780",
   "trans": "나를 보낼 때 검은 배들로부터 이같이 명령하셨기 때문이다.”",
   "words": [
    {
@@ -70844,7 +70844,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.791",
+  "ref": "Iliad 24.791",
   "trans": "우선 그들은 검은 포도주로 불길이 미친 곳의 붉은 숯불을 모두 껐으니,",
   "words": [
    {
@@ -70927,7 +70927,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.792",
+  "ref": "Iliad 24.792",
   "trans": "불의 기세가 미친 전 영역을. 그러고 나서 그 뒤에",
   "words": [
    {
@@ -71010,7 +71010,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.793",
+  "ref": "Iliad 24.793",
   "trans": "하얀 뼈를 형제들과 동료들이 거두어 모았으니,",
   "words": [
    {
@@ -71093,7 +71093,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.794",
+  "ref": "Iliad 24.794",
   "trans": "슬피 눈물 흘리며, 그들의 뺨 위로 싱싱한 눈물이 흘러내렸다.",
   "words": [
    {
@@ -71165,7 +71165,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.795",
+  "ref": "Iliad 24.795",
   "trans": "그리고 그 유골을 취하여 그들은 황금 궤 속에 넣었으니,",
   "words": [
    {
@@ -71259,7 +71259,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.796",
+  "ref": "Iliad 24.796",
   "trans": "부드러운 자주빛 옷으로 덮어두고,",
   "words": [
    {
@@ -71310,7 +71310,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.797",
+  "ref": "Iliad 24.797",
   "trans": "곧바로 깊은 구덩이에 눕히고, 그 위에",
   "words": [
    {
@@ -71416,7 +71416,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.798",
+  "ref": "Iliad 24.798",
   "trans": "크고 빽빽한 돌들로 평평하게 덮었으니,",
   "words": [
    {
@@ -71467,7 +71467,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.799",
+  "ref": "Iliad 24.799",
   "trans": "날쌔게 봉분을 쌓고, 사방에는 파수꾼들이 앉아 있었으니,",
   "words": [
    {
@@ -71574,7 +71574,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.800",
+  "ref": "Iliad 24.800",
   "trans": "혹시라도 잘 무장된 아하이오이인들이 쳐들어올세라.",
   "words": [
    {
@@ -71636,7 +71636,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.801",
+  "ref": "Iliad 24.801",
   "trans": "그들은 무덤을 쌓아 올린 후 다시 돌아갔다. 그러고 나서",
   "words": [
    {
@@ -71732,7 +71732,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.802",
+  "ref": "Iliad 24.802",
   "trans": "잘 모여들어서는 영광스러운 향연을 즐겼으니,",
   "words": [
    {
@@ -71795,7 +71795,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.803",
+  "ref": "Iliad 24.803",
   "trans": "제우스의 보살핌을 받는 왕 프리아모스의 궁전에서.",
   "words": [
    {
@@ -71856,7 +71856,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad24'] = [
   ]
  },
  {
-  "ref": "Iliad 6.804",
+  "ref": "Iliad 24.804",
   "trans": "이렇게 그들은 말말을 길들이는 헥토르의 무덤을 돌보았다.",
   "words": [
    {
