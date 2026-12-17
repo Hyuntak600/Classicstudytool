@@ -17455,6 +17455,48 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 @media (pointer:coarse){#navMoreMenu .site-nav-link,#navMoreMenu .nav-more-row{min-height:44px}#navMoreMenu .sj-sub-list .site-nav-link{min-height:42px}}
 @media (max-width:600px){#navMoreMenu{width:min(280px,calc(100vw - 24px))}}
 </style>
+<style id="sj-color-css">
+/* 색 60 · 30 · 10 (2026-12-17)
+   60 바탕: 따뜻한 종이색  --paper(=--bg)
+   30 보조: 먹빛 글자 · 가는 선 · 살짝 진한 종이 칸  --ink(=--text-main) --rule(=--border) --panel(=--bg-alt)
+   10 포인트: 청금석 하나. 주 버튼 · 선택된 것 · 링크 · 지금 행 표시 · 포커스에만  --accent
+   작품별 금색·붉은색·초록색 포인트는 쓰지 않는다(서재 언어 칸의 바탕색은 예외) */
+:root:not([data-theme="dark"]){
+  --paper:#faf8f3;--panel:#f2eee5;--ink:#2B2119;--ink-2:#5a4c3c;--rule:#ddd5c6;--rule-soft:#ebe5d9;--lapis:#2F4699;
+  --bg:var(--paper);--bg-alt:var(--panel);--card-bg:#fffdf9;--border:var(--rule);--border-soft:var(--rule-soft);
+  --text-main:var(--ink);--text-sub:var(--ink-2);--text-faint:#76664f;
+  --accent:var(--lapis);--accent-dark:#24387d;--accent-2:var(--lapis);--accent-light:#e9ecf6;--on-accent:#fff;
+  --ink-light:#e9ecf6;--ink-dark:#24387d;--gilt:var(--lapis);--focus-ring:0 0 0 3px color-mix(in srgb,var(--lapis) 35%,transparent);
+}
+:root[data-theme="dark"]{
+  --paper:#14120f;--panel:#1a1713;--ink:#EDE2CB;--ink-2:#B5A68A;--rule:#3a342a;--rule-soft:#2b261e;--lapis:#93A6E6;
+  --bg:var(--paper);--bg-alt:var(--panel);--card-bg:#201c17;--border:var(--rule);--border-soft:var(--rule-soft);
+  --text-main:var(--ink);--text-sub:var(--ink-2);--text-faint:#9a8c74;
+  --accent:var(--lapis);--accent-dark:#b8c4f0;--accent-2:var(--lapis);--accent-light:#232a42;--on-accent:#10162b;
+  --ink-light:#232a42;--ink-dark:#b8c4f0;--gilt:var(--lapis);--focus-ring:0 0 0 3px color-mix(in srgb,var(--lapis) 45%,transparent);
+}
+/* 작품·서가마다 따로 잡던 포인트 색을 청금석 하나로 (바탕·선은 위 값 그대로 물려받음) */
+:is([id^="view-"],.gnt-view,.lat-view,.heb-view,.han-view,.shelf,#aiOverlay,.mac-ng){
+  --accent:var(--lapis)!important;--accent-dark:var(--ink-dark)!important;--accent-2:var(--lapis)!important;--accent-light:var(--ink-light)!important;
+  --border:var(--rule)!important;--border-soft:var(--rule-soft)!important;
+}
+/* 링크: 본문 안 글자 링크만 청금석. 머리말·꼬리말은 먹빛 그대로 */
+.view a:not([class]),.info-panel a:not([class]),.sj-books a{color:var(--accent-dark);text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent);text-underline-offset:2px}
+.view a:not([class]):hover,.info-panel a:not([class]):hover,.sj-books a:hover{text-decoration-color:currentColor}
+/* 포커스: 어디서나 같은 청금석 테두리 */
+:is(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--accent)!important;outline-offset:2px}
+.sj-toast :focus-visible{outline-color:currentColor!important}
+/* 남아 있던 다른 색 */
+.split-bar .sb-x:hover{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+.split-bar .sb-close:hover{background:color-mix(in srgb,var(--bad) 10%,var(--card-bg));border-color:color-mix(in srgb,var(--bad) 45%,transparent);color:var(--bad)}
+#aiOverlay[data-how="ai"],.mac-ng.ng-ai{--how:var(--accent)}
+#aiOverlay #aiQ .ai-q.ai-now{outline-color:var(--accent)}
+.art-pick-btn{color:var(--text-main);background:color-mix(in srgb,var(--card-bg) 92%,transparent);border-color:var(--border);box-shadow:none}
+#artPicker{border-color:var(--border)}
+.sc-thumb.on img{outline-color:var(--accent)}
+/* 보조 버튼은 한 크기 */
+.vocab-backup-btn{min-height:34px;padding:6px 12px}
+</style>
 <script id="sj-menu2-js">
 /* 화면 크기: 따로 뜨던 상자를 메뉴 안 그 줄 밑에 펼친다. 안에서 누른 것이 메뉴를 닫지 않게 한다 */
 (function () {
