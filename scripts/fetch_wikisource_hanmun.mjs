@@ -53,14 +53,15 @@ function shape(html) {
 function textOf(html, keepTables = false) {
   const $ = cheerio.load(html);
   const root = $('.mw-parser-output').first();
-  const cut = root.find('*').filter((_, e) => /^校勘[記记]$/.test($(e).text().trim())).first();   // 校勘記 부터 끝까지 뺀다
+  // 校勘記 부터 끝까지 뺀다. 머리틀·목차의 '校勘記' 링크에서 자르면 본문이 통째로 사라지므로 링크는 빼고 마지막 것을 쓴다.
+  const cut = root.find('h2,h3,h4,.mw-heading,p,b,dt,div,span').filter((_, e) => /^校勘[記记]$/.test($(e).text().trim()) && !$(e).closest('a').length && !$(e).find('a').length).last();
   if (cut.length) { cut.nextAll().remove(); cut.parentsUntil(root).each((_, p) => { $(p).nextAll().remove(); }); cut.remove(); }
   root.find('style,script,link,sup,.reference,.references,.mw-references-wrap,.mw-editsection,.ws-noexport,.noprint,.navbox,.toc,#toc,#headerContainer,#headertemplate,.headertemplate,.wst-header,.ws-header,[class*="license"],[class*="License"],.mw-heading,h1,h2,h3,h4,h5,h6' + (keepTables ? '' : ',table')).remove();
   if (keepTables) root.find('td,th,tr').each((_, e) => { $(e).append('\n'); });   // 소제목은 편집자가 붙인 것이라 뺀다
   root.find('br').replaceWith('\n');
   root.find('p,div,dd,dt,li,h1,h2,h3,h4,h5,h6,pre,blockquote').each((_, e) => { $(e).append('\n'); });
   return root.text().split('\n')
-    .map(s => s.replace(/\[\s*\d+\s*\]/g, '').replace(/[ \t\u00a0\u3000]+/g, ' ').trim())
+    .map(s => s.replace(/\[\s*\d+\s*\]|\[[一二三四五六七八九十百〇]+\]/g, '').replace(/[ \t\u00a0\u3000]+/g, ' ').trim())
     .map(s => /[\u3400-\u9fff]/.test(s) ? s.replace(/ (?=[\u3000-\u303f\uff00-\uffef\u3400-\u9fff])|(?<=[\u3000-\u303f\uff00-\uffef\u3400-\u9fff]) /g, '') : s)
     .filter(s => s && /[\u3400-\u9fff]/.test(s) && !DROP.test(s));
 }
