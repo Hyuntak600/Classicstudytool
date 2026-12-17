@@ -4428,6 +4428,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
         <button class="site-nav-link" id="bookmarkViewBtn" onclick="openBookmarks()">북마크 모아보기</button>
         <button class="site-nav-link" id="addInfoBtn" onclick="openAddInfo()">정보 추가</button>
         <button class="site-nav-link" id="sjExpMenuBtn" onclick="SJ_openExport()">인용·내보내기</button>
+        <button class="site-nav-link" id="sjPrintMenuBtn" onclick="window.SJ_openPrint&&SJ_openPrint()">워크시트 인쇄</button>
         <button class="site-nav-link" id="bgToggle" onclick="toggleGalleryBg()">배경 끄기</button>
         <button class="site-nav-link" id="artViewBtn" onclick="openArtView()">명화 감상</button>
         <button class="site-nav-link" id="artSetBtn" onclick="openArtSettings()">배경 그림 설정</button>
@@ -14924,6 +14925,26 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 .line-block.bookmarked .greek-line{box-shadow:inset 3px 0 0 var(--accent)!important}
 :is(#view-genesis1,.heb-view) .line-block.bookmarked .greek-line{box-shadow:inset -3px 0 0 var(--accent)!important}
 @media (max-width:640px){.study-view .greek-line{padding:12px 13px!important}}
+/* 행간(2026-12-17): 행 상자 사이가 62px(상자 아래 10 + 선 위아래 26·26)로 너무 떨어져 보임 → 14px. 상자가 행을 나누므로 사이 선은 뺀다.
+   원문 줄 높이 2.15(폰 2) → 1.7(폰 1.65). 히브리어 점·한자 초서체·라틴 필기체는 조금 더 둔다. 스캔션을 켠 행은 sj-study-css 의 줄 높이가 이긴다 */
+.study-view .line-block{padding-top:0;margin-top:8px;border-top:0;background:none;contain-intrinsic-size:auto 120px}
+.study-view .line-block:first-of-type{margin-top:0}
+.study-view .greek-line{line-height:1.7;padding:10px 16px!important;margin-bottom:6px!important}
+:is(#view-genesis1,.heb-view) .greek-line{line-height:1.95}
+:is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-line{line-height:1.8}
+:is(#view-sanguo1,[id^="view-sanguozhi"],.han-view)[class*="cfont-"] .greek-line{line-height:1.9}
+:is(#view-meta1,#view-meta14,.lat-view,#view-cid1,#view-lusiadas1).lfont-cursive .greek-line:not(.sj-scanned){line-height:1.85}
+@media (max-width:640px){
+  .study-view .greek-line{line-height:1.65;padding:8px 12px!important}
+  /* 휴대폰: 번호 바는 위아래로 움직일 때만 보이고 1.2초 뒤 사라짐. 손가락을 대고 있으면 그대로 */
+  .jump-nav{opacity:0;pointer-events:none;transition:opacity .3s ease}
+  html.sj-jn-show .jump-nav{opacity:1;pointer-events:auto;transition-duration:.12s}
+  /* 위 버튼은 번역·내 번역·모두 닫기·Aa 넷만. 인용·인쇄는 ⋯ 메뉴로 */
+  .controls-row .cite-open{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){.jump-nav{transition:none!important}}
+@media (min-width:641px){#sjPrintMenuBtn{display:none!important}}
+body:not(:has(.study-view.active)) #sjPrintMenuBtn{display:none!important}
 .info-panel-inner{border:1px solid var(--border)!important;border-radius:10px!important;box-shadow:none!important}
 .word-sheet .info-panel-inner{border-radius:14px 14px 0 0!important;box-shadow:0 -8px 28px -12px rgba(43,33,25,.28)!important}
 .book-badge{border-radius:6px}
@@ -17209,6 +17230,7 @@ html.uv-mast .site-header-inner>.brand .brand-text .uvl-t{opacity:0}
     var b = document.createElement('button'); b.type = 'button'; b.className = 'cite-open sj-print-open'; b.textContent = '인쇄'; b.title = '워크시트 인쇄';
     b.addEventListener('click', openPrint); cite.insertAdjacentElement('afterend', b);
   }
+  window.SJ_openPrint = function () { return openPrint(); };
   async function openPrint() {
     var ch = activeChapter(); if (!ch) return;
     var lines = []; try { lines = await loadChapterData(ch.dataVar) || []; } catch (e) {}
@@ -17601,7 +17623,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   }
   var theme = $('themeToggle'), themeRow = theme && theme.closest('.nav-more-row'), lang = menu.querySelector('.sj-lang');
   var order = [
-    head('내 기록'), $('memoViewBtn'), $('bookmarkViewBtn'), $('sjExpMenuBtn'),
+    head('내 기록'), $('memoViewBtn'), $('bookmarkViewBtn'), $('sjExpMenuBtn'), $('sjPrintMenuBtn'),
     head('화면'), themeRow, $('sjSizeBtn'), sub('sjBgSubBtn', '배경 그림', [$('bgToggle'), $('artSetBtn'), $('artViewBtn')]), lang
   ];
   var add = $('addInfoBtn');
@@ -17698,5 +17720,21 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 })();
 </script>
 <script id="sj-boot-ready">document.documentElement.classList.add('sj-ready')</script>
+<script id="sj-jn-js">
+/* 휴대폰(640px 이하)에서 행 번호 바: 스크롤할 때 보이고 1.2초 쉬면 사라짐. 바에 손가락·포인터가 있는 동안은 계속 보임 */
+(function () {
+  var mq = window.matchMedia('(max-width:640px)'), root = document.documentElement, t = 0, hold = false;
+  function show(e) { if (!mq.matches) return; var g = e && e.target; if (g && g.closest && g.closest('.word-sheet,.info-panel,#navMoreMenu,[role="dialog"]')) return; root.classList.add('sj-jn-show'); clearTimeout(t); if (!hold) t = setTimeout(hide, 1200); }
+  function hide() { if (!hold) root.classList.remove('sj-jn-show'); }
+  window.addEventListener('scroll', show, { passive: true, capture: true });
+  function inNav(e) { return e.target && e.target.closest && e.target.closest('.jump-nav'); }
+  document.addEventListener('pointerdown', function (e) { if (inNav(e)) { hold = true; clearTimeout(t); root.classList.add('sj-jn-show'); } }, true);
+  function up() { if (hold) { hold = false; clearTimeout(t); t = setTimeout(hide, 1200); } }
+  document.addEventListener('pointerup', up, true); document.addEventListener('pointercancel', up, true);
+  document.addEventListener('focusin', function (e) { if (inNav(e)) { clearTimeout(t); root.classList.add('sj-jn-show'); } });
+  document.addEventListener('focusout', function (e) { if (inNav(e)) { clearTimeout(t); t = setTimeout(hide, 1200); } });
+  (mq.addEventListener ? mq.addEventListener('change', function () { if (!mq.matches) root.classList.remove('sj-jn-show'); }) : 0);
+})();
+</script>
 </body>
 </html>
