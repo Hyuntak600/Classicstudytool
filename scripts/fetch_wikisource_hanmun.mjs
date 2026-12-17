@@ -16,8 +16,8 @@ const UA = 'GenericTextFetcher/1.0 (batch script; public-domain texts)';
 const pad = (n, w) => String(n).padStart(w, '0');
 
 const WORKS = {
-  shiji:      { name: 'Shiji',      ref: '사기 ',     max: 130, tables: n => n >= 13 && n <= 22, titles: n => [[`史記/卷${pad(n, 3)}`]] },
-  houhanshu:  { name: 'Houhanshu',  ref: '후한서 ',   max: 120, tables: () => false, titles: n => [[`後漢書/卷${n}上`, `後漢書/卷${n}下`], [`後漢書/卷${n}`]] },
+  shiji:      { name: 'Shiji',      ref: '사기 ',     max: 130, tables: n => n >= 13 && n <= 22, notes: 'long', titles: n => [[`史記/卷${pad(n, 3)}`]] },
+  houhanshu:  { name: 'Houhanshu',  ref: '후한서 ',   max: 120, tables: () => false, notes: 'all', titles: n => [[`後漢書/卷${n}上`, `後漢書/卷${n}下`], [`後漢書/卷${n}`]] },
   samguksagi: { name: 'Samguksagi', ref: '삼국사기 ', max: 50,  tables: n => n >= 29 && n <= 31, titles: n => [[`三國史記/卷${pad(n, 2)}`]] },
 };
 
@@ -66,6 +66,24 @@ function textOf(html, keepTables = false) {
     .filter(s => s && /[\u3400-\u9fff]/.test(s) && !DROP.test(s));
 }
 
+// 〈…〉 안에 섞여 온 주석(후한서 李賢注, 사기 三家注)을 뺀다. mode 'all' = 모두, 'long' = 9자 이상이거나 【索隱】 등이 붙은 것만(짧은 편명 표시는 둔다).
+function stripNotes(s, mode) {
+  if (!mode) return s;
+  let out = '', depth = 0, buf = '';
+  for (const ch of s) {
+    if (ch === '〈') { if (depth === 0) buf = ''; depth++; buf += ch; continue; }
+    if (depth > 0) { buf += ch; if (ch === '〉' && --depth === 0) { const inner = buf.slice(1, -1); if (!(mode === 'all' || inner.length > 8 || inner.includes('【'))) out += buf; } continue; }
+    out += ch;
+  }
+  return depth > 0 ? out + buf : out;
+}
+// 페이지의 줄들을 문장으로: 문장부호 없이 끝나는 줄(제목 등)만 끊고, 나머지는 이어 붙인 뒤 주석을 빼고 나눈다.
+function toSentences(rawLines, mode) {
+  const joined = rawLines.filter(t => !/\*$/.test(t)).map(t => t + (/[\p{L}\p{N}]$/u.test(t) ? '\n' : '')).join('');
+  return stripNotes(joined, mode).split('\n').flatMap(x => sentences(x.replace(/^[，、；：\s]+/, '')))
+    .map(x => x.replace(/^[，、；：]+/, '')).filter(x => /[\p{L}\p{N}]/u.test(x));
+}
+
 const END = '。！？', CLOSE = '」』”’）〉》】］〕', OPEN = '「『《（〈“‘【［〔';
 function sentences(line) {
   const out = []; let buf = '';
@@ -93,7 +111,7 @@ function words(s) {
   return toks.map(g => ({ g }));
 }
 
-export { textOf, sentences, words, shape };
+export { textOf, sentences, words, shape, stripNotes, toSentences };
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) await main();
 
 async function main() {
@@ -114,18 +132,18 @@ for (const key of keys) {
       if (!j.parse) { report.push(`${key} ${n}: ${t} 읽기 실패`); continue; }
       src.push(`「${j.parse.title}」(판 ${j.parse.revid})`);
       htmls.push(j.parse.text);
-      for (const l of textOf(j.parse.text)) lines.push(...sentences(l));
+      lines.push(...toSentences(textOf(j.parse.text), w.notes));
     }
     let chars = lines.join('').length;
     if (chars < 300 && !w.tables(n)) {
       const again = [];
-      for (const h of htmls) for (const l of textOf(h, true)) again.push(...sentences(l));
+      for (const h of htmls) again.push(...toSentences(textOf(h, true), w.notes));
       if (again.join('').length >= 300) { lines = again; chars = again.join('').length; how = ' — 본문이 표 틀 안에 있어 표째 읽음'; }
     }
     if (chars < 300) { report.push(`${key} ${n}: 본문이 ${chars}자뿐 — ${w.tables(n) ? '표 권이라' : '읽지 못해'} 건너뜀 (${src.join(', ')}; ${htmls.map(shape).join(' / ')})`); continue; }
     const rows = lines.map((s, i) => JSON.stringify({ ref: `${w.ref}${n}권.${i + 1}`, trans: '', words: words(s), plain: true }));
     const head = `// ${w.ref}${n}권 — 원문만. 본문: 위키문헌(zh.wikisource.org) ${src.join(', ')}, ${today} 받음. `
-      + `원작은 퍼블릭 도메인, 위키문헌의 구두점·교감은 CC BY-SA 4.0. 각주·머리틀은 걷어 냄. scripts/fetch_wikisource_hanmun.mjs 로 받음.\n`;
+      + `원작은 퍼블릭 도메인, 위키문헌의 구두점·교감은 CC BY-SA 4.0. 각주·머리틀·주석(〈〉 안)은 걷어 냄. scripts/fetch_wikisource_hanmun.mjs 로 받음.\n`;
     fs.writeFileSync(file, head + `window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};\nwindow.__RAW_CHAPTER_DATA['${id}'] = [\n${rows.join(',\n')}\n];\n`);
     report.push(`${key} ${n}: ${rows.length}행${how} (${src.join(', ')})`);
     console.log(report[report.length - 1]);
