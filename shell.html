@@ -641,7 +641,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     align-items: center;
     gap: 3px;
     max-height: 72vh;
-    overflow-y: auto;
+    overflow: hidden;
     padding: 8px 4px;
     background: color-mix(in srgb, var(--card-bg) 95%, transparent);
     border: 1px solid var(--border-soft);
@@ -6547,7 +6547,10 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
 
   // 모든 권·장에 만든다. 숫자 간격은 행 수에 맞춘다.
   if (!linesArr || linesArr.length < 2) return;
-  const len = linesArr.length, step = len <= 12 ? 1 : len <= 30 ? 5 : len <= 100 ? 10 : len <= 200 ? 20 : 50;
+  // 숫자 간격: 화면 높이에 들어가는 만큼만(바 안에 스크롤이 생기지 않게). 1500행 권이면 100 간격 등으로 자동 조정
+  const len = linesArr.length, narrowJ = (window.innerWidth || 1000) <= 640;
+  const maxBtns = Math.min(24, Math.max(6, Math.floor(((window.innerHeight || 700) * (narrowJ ? 0.6 : 0.72) - 16) / (narrowJ ? 18 : 22)) - 1));
+  const step = [1, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 5000].find(n => Math.ceil(len / n) <= maxBtns) || Math.ceil(len / maxBtns);
 
   const nav = document.createElement('div');
   nav.className = 'jump-nav';
