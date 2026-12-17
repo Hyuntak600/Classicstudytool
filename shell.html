@@ -15913,13 +15913,13 @@ function SJ_translitToggle(box, lang, fields) {
   var sw = document.createElement('button'); sw.type = 'button'; sw.className = 'sj-tl-sw';
   tip.appendChild(map); tip.appendChild(sw); wrap.appendChild(ic); wrap.appendChild(tip);
   function paint() { var on = tlOn(lang); ic.classList.toggle('off', !on); sw.setAttribute('aria-pressed', on ? 'true' : 'false'); sw.textContent = (lang === 'grc' ? 'αβ' : lang === 'la' ? 'ā' : 'א') + ' ' + (on ? 'ON' : 'OFF'); }
-  var timer = 0, shownAt = 0;
-  function show(ms) { clearTimeout(timer); if (tip.hidden) shownAt = Date.now(); tip.hidden = false; ic.setAttribute('aria-expanded', 'true'); timer = setTimeout(hide, ms || 3500); }
-  function hide() { clearTimeout(timer); tip.hidden = true; ic.setAttribute('aria-expanded', 'false'); }
-  ic.addEventListener('mouseenter', function () { show(3500); });
+  var timer = 0, byClick = false;
+  function show(ms) { clearTimeout(timer); tip.hidden = false; ic.setAttribute('aria-expanded', 'true'); timer = setTimeout(hide, ms || 3500); }
+  function hide() { clearTimeout(timer); byClick = false; tip.hidden = true; ic.setAttribute('aria-expanded', 'false'); }
+  ic.addEventListener('mouseenter', function () { if (!byClick) show(3500); });
   wrap.addEventListener('mouseleave', function () { clearTimeout(timer); timer = setTimeout(hide, 600); });
   tip.addEventListener('mouseenter', function () { clearTimeout(timer); });
-  ic.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (tip.hidden || Date.now() - shownAt < 600) show(4000); else hide(); });   // 마우스 올림 직후의 누름은 닫지 않는다
+  ic.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (byClick && !tip.hidden) { hide(); return; } byClick = true; show(4000); });   // 마우스 올림으로 열린 것은 누르면 그대로 열려 있고, 누름으로 연 것만 다시 누르면 닫힌다
   sw.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); try { localStorage.setItem('sjTranslit:' + lang, tlOn(lang) ? '0' : '1'); } catch (x) {} paint(); show(2500); if (tlOn(lang)) fields.forEach(function (f) { f.dispatchEvent(new Event('blur')); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !tip.hidden) hide(); });
   paint();
