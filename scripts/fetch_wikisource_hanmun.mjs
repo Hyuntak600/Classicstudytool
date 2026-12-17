@@ -1,0 +1,125 @@
+#!/usr/bin/env node
+/* 위키문헌(zh.wikisource.org)에서 한문 사서의 빠진 권을 받아 원문만(plain) 데이터로 쓴다.
+   인터넷이 되는 곳(GitHub Actions: .github/workflows/fetch-hanmun.yml)에서 돌린다.
+     node scripts/fetch_wikisource_hanmun.mjs [작품키,…] [--limit=N]
+   - 이미 있는 data/hanmun/<key>/data-lines<Name><n>.js 는 건드리지 않는다(빠진 권만).
+   - 문장(。！？) 단위로 나누고, 한 글자를 낱말 하나로, 문장부호는 앞 글자에 붙인다(여는 괄호는 뒷글자).
+   - 각주·머리틀·라이선스 상자·표는 걷어 낸다. 표만 있는 권(사기 表, 삼국사기 年表)은 건너뛰고 기록한다.
+   - 파일 첫 줄에 출처(문서 제목·판 번호·받은 날)를 적는다. 원작은 퍼블릭 도메인, 위키문헌의 구두점·교감은 CC BY-SA 4.0. */
+import fs from 'node:fs';
+import path from 'node:path';
+import * as cheerio from 'cheerio';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const API = 'https://zh.wikisource.org/w/api.php';
+const UA = 'GenericTextFetcher/1.0 (batch script; public-domain texts)';
+const pad = (n, w) => String(n).padStart(w, '0');
+
+const WORKS = {
+  shiji:      { name: 'Shiji',      ref: '사기 ',     max: 130, titles: n => [[`史記/卷${pad(n, 3)}`]] },
+  houhanshu:  { name: 'Houhanshu',  ref: '후한서 ',   max: 120, titles: n => [[`後漢書/卷${n}上`, `後漢書/卷${n}下`], [`後漢書/卷${n}`]] },
+  samguksagi: { name: 'Samguksagi', ref: '삼국사기 ', max: 50,  titles: n => [[`三國史記/卷${pad(n, 2)}`]] },
+};
+
+const args = process.argv.slice(2);
+const keys = (args.find(a => !a.startsWith('--')) || Object.keys(WORKS).join(',')).split(',').filter(k => WORKS[k]);
+const limit = +((args.find(a => a.startsWith('--limit=')) || '=0').split('=')[1]) || Infinity;
+const today = new Date().toISOString().slice(0, 10);
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function api(params) {
+  const url = API + '?' + new URLSearchParams({ format: 'json', formatversion: '2', ...params });
+  for (let i = 0; i < 6; i++) {
+    await sleep(1200);
+    const r = await fetch(url, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA } });
+    if (r.status === 429 || r.status >= 500) { await sleep(5000 * (i + 1)); continue; }
+    if (!r.ok) throw new Error(r.status + ' ' + url);
+    return r.json();
+  }
+  throw new Error('재시도 끝: ' + url);
+}
+
+async function exists(titles) {
+  const j = await api({ action: 'query', titles: titles.join('|') });
+  return (j.query.pages || []).every(p => !p.missing && !p.invalid);
+}
+
+const DROP = /[◄►←→]|姊妹|维基|維基|數據項|数据项|本作品|公有領域|公有领域|授權|授权|版權|版权|License|PD-old|上一卷|下一卷|返回/;
+function textOf(html) {
+  const $ = cheerio.load(html);
+  const root = $('.mw-parser-output').first();
+  root.find('style,script,link,sup,.reference,.references,.mw-references-wrap,.mw-editsection,.ws-noexport,.noprint,.navbox,.toc,#toc,#headerContainer,#headertemplate,.headertemplate,.wst-header,.ws-header,[class*="license"],[class*="License"],.mw-heading .mw-headline-number,table').remove();
+  root.find('br').replaceWith('\n');
+  root.find('p,div,dd,dt,li,h1,h2,h3,h4,h5,h6,pre,blockquote').each((_, e) => { $(e).append('\n'); });
+  return root.text().split('\n')
+    .map(s => s.replace(/\[\s*\d+\s*\]/g, '').replace(/[ \t\u00a0\u3000]+/g, ' ').trim())
+    .map(s => /[\u3400-\u9fff]/.test(s) ? s.replace(/ (?=[\u3000-\u303f\uff00-\uffef\u3400-\u9fff])|(?<=[\u3000-\u303f\uff00-\uffef\u3400-\u9fff]) /g, '') : s)
+    .filter(s => s && /[\u3400-\u9fff]/.test(s) && !DROP.test(s));
+}
+
+const END = '。！？', CLOSE = '」』”’）〉》】］〕', OPEN = '「『《（〈“‘【［〔';
+function sentences(line) {
+  const out = []; let buf = '';
+  const cs = [...line];
+  for (let i = 0; i < cs.length; i++) {
+    buf += cs[i];
+    if (END.includes(cs[i])) {
+      while (i + 1 < cs.length && (CLOSE.includes(cs[i + 1]) || END.includes(cs[i + 1]))) buf += cs[++i];
+      out.push(buf); buf = '';
+    } else if (cs[i] === '；' && [...buf].length > 120) { out.push(buf); buf = ''; }
+  }
+  if (buf.trim()) out.push(buf);
+  return out.map(s => s.trim()).filter(Boolean);
+}
+function words(s) {
+  const toks = []; let pend = '';
+  for (const ch of s) {
+    if (ch === ' ') continue;
+    if ('「『'.includes(ch) && toks.length && !pend) { toks[toks.length - 1] += ch; continue; }   // 따옴표는 앞 글자에(기존 데이터와 같게)
+    if (OPEN.includes(ch)) { pend += ch; continue; }
+    if (/[\p{L}\p{N}]/u.test(ch)) { toks.push(pend + ch); pend = ''; continue; }
+    if (pend) pend += ch; else if (toks.length) toks[toks.length - 1] += ch; else pend += ch;
+  }
+  if (pend) { if (toks.length) toks[toks.length - 1] += pend; else toks.push(pend); }
+  return toks.map(g => ({ g }));
+}
+
+export { textOf, sentences, words };
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) await main();
+
+async function main() {
+const report = [];
+let done = 0;
+for (const key of keys) {
+  const w = WORKS[key], dir = path.join(ROOT, 'data', 'hanmun', key);
+  fs.mkdirSync(dir, { recursive: true });
+  for (let n = 1; n <= w.max && done < limit; n++) {
+    const id = `data-lines${w.name}${n}`, file = path.join(dir, id + '.js');
+    if (fs.existsSync(file)) continue;
+    let titles = null;
+    for (const cand of w.titles(n)) if (await exists(cand)) { titles = cand; break; }
+    if (!titles) { report.push(`${key} ${n}: 위키문헌에 문서 없음`); continue; }
+    const lines = [], src = [];
+    for (const t of titles) {
+      const j = await api({ action: 'parse', page: t, redirects: '1', prop: 'text|revid', disablelimitreport: '1', disableeditsection: '1' });
+      if (!j.parse) { report.push(`${key} ${n}: ${t} 읽기 실패`); continue; }
+      src.push(`「${j.parse.title}」(판 ${j.parse.revid})`);
+      for (const l of textOf(j.parse.text)) lines.push(...sentences(l));
+    }
+    const chars = lines.join('').length;
+    if (chars < 300) { report.push(`${key} ${n}: 본문이 ${chars}자뿐 — 표 위주라 건너뜀 (${src.join(', ')})`); continue; }
+    const rows = lines.map((s, i) => JSON.stringify({ ref: `${w.ref}${n}권.${i + 1}`, trans: '', words: words(s), plain: true }));
+    const head = `// ${w.ref}${n}권 — 원문만. 본문: 위키문헌(zh.wikisource.org) ${src.join(', ')}, ${today} 받음. `
+      + `원작은 퍼블릭 도메인, 위키문헌의 구두점·교감은 CC BY-SA 4.0. 각주·머리틀은 걷어 냄. scripts/fetch_wikisource_hanmun.mjs 로 받음.\n`;
+    fs.writeFileSync(file, head + `window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};\nwindow.__RAW_CHAPTER_DATA['${id}'] = [\n${rows.join(',\n')}\n];\n`);
+    report.push(`${key} ${n}: ${rows.length}행 (${src.join(', ')})`);
+    console.log(report[report.length - 1]);
+    done++;
+  }
+}
+fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
+const log = path.join(ROOT, 'docs', 'hanmun-sources.md');
+const prev = fs.existsSync(log) ? fs.readFileSync(log, 'utf8') : '# 한문 원문 받은 기록\n\n위키문헌(zh.wikisource.org)에서 scripts/fetch_wikisource_hanmun.mjs 로 받은 권과 그 문서·판 번호. 원작은 퍼블릭 도메인, 위키문헌의 구두점·교감은 CC BY-SA 4.0.\n';
+fs.writeFileSync(log, prev + `\n## ${today}\n\n` + report.map(r => '- ' + r).join('\n') + '\n');
+console.log('\n' + report.join('\n'));
+}
