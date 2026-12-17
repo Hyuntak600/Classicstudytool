@@ -954,12 +954,11 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     margin: 0 0 12px;
   }
   .info-panel .field-label {
-    font-size: 10.5px;
-    color: var(--text-faint);
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    margin: 12px 0 3px;
-    font-weight: 700;
+    font-size: 12.5px;
+    color: var(--text-sub);
+    letter-spacing: 0;
+    margin: 14px 0 3px;
+    font-weight: 600;
   }
   .info-panel .field-label:first-of-type { margin-top: 0; }
   .info-panel .field-val { font-size: 15px; margin: 0; }
@@ -2324,7 +2323,6 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .vocab-flash-start-btn, .vocab-quiz-btn { border: none; border-radius: 8px; color: #fff; background: linear-gradient(180deg, color-mix(in srgb, var(--accent-2) 80%, #fff), var(--accent)); box-shadow: inset 0 0.5px 0 rgba(255,255,255,.55), 0 1px 3px rgba(0,0,0,.2); }
   .vocab-search-input { border-radius: 8px; }
   .info-panel-inner { border-radius: 12px; border: 0.5px solid var(--border); }
-  .info-panel .field-label { border-top: 0.5px solid var(--border-soft); padding-top: 6px; }
 
   /* ===== 권 아이콘 정보 / 이어 읽기 / 빠른 검색 ===== */
   .kbd { font-size: 11px; opacity: .6; margin-left: 4px; }
@@ -4098,6 +4096,40 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 </script>
 </head>
 <body>
+<script id="sj-notify-js">
+/* 앱 안 알림(2026-12-17 AI 티 감사): 브라우저 기본 alert 창 대신 화면 아래 한 줄 알림.
+   SJ_notify(글, { action:'버튼 글', onAction:fn, kind:'error'|'info' }) · 문구는 사전(SJ_t)에 있으면 화면 언어로 */
+(function () {
+  function T(s) { return window.SJ_t ? SJ_t(s) : s; }
+  window.SJ_notify = function (msg, o) {
+    o = o || {};
+    var t = document.getElementById('sjToast');
+    if (!t) { t = document.createElement('div'); t.id = 'sjToast'; t.className = 'sj-toast'; t.setAttribute('role', 'status'); t.setAttribute('aria-live', 'polite'); document.body.appendChild(t); }
+    t.className = 'sj-toast' + (o.kind === 'error' ? ' err' : '');
+    t.setAttribute('role', o.kind === 'error' ? 'alert' : 'status');
+    t.textContent = '';
+    var p = document.createElement('span'); p.className = 'sj-toast-msg'; p.textContent = String(T(msg)); t.appendChild(p);
+    if (o.action && o.onAction) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sj-toast-act'; b.textContent = T(o.action); b.onclick = function () { t.hidden = true; o.onAction(); }; t.appendChild(b); }
+    var x = document.createElement('button'); x.type = 'button'; x.className = 'sj-toast-x'; x.setAttribute('aria-label', T('닫기')); x.textContent = '×'; x.onclick = function () { t.hidden = true; }; t.appendChild(x);
+    t.hidden = false; clearTimeout(t._h);
+    t._h = setTimeout(function () { t.hidden = true; }, o.ms || (o.kind === 'error' ? 9000 : 5000));
+  };
+  /* 원문 칸의 상태: 불러오는 중 · 준비 중(서재로) · 실패(다시 시도) */
+  window.SJ_chapterState = function (box, kind, retry) {
+    if (!box) return;
+    var M = { loading: ['원문을 불러오는 중…'], empty: ['이 권은 아직 원문 데이터가 준비 중이에요.', '서재로 가기'], error: ['원문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.', '다시 시도'] }[kind];
+    box.innerHTML = '';
+    var d = document.createElement('div'); d.className = 'sj-state sj-state-' + kind; d.setAttribute('role', kind === 'error' ? 'alert' : 'status');
+    var p = document.createElement('p'); p.textContent = T(M[0]); d.appendChild(p);
+    if (M[1]) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'sj-state-btn'; b.textContent = T(M[1]);
+      b.onclick = kind === 'error' ? function () { SJ_chapterState(box, 'loading'); retry && retry(); } : function () { if (window.showView) showView('view-hub'); };
+      d.appendChild(b);
+    }
+    box.appendChild(d);
+  };
+})();
+</script>
 <script>
   // 첫 페인트 전에 테마를 동기적으로 정해서 "밝았다가 어두워지는" 깜빡임을 막는다.
   (function () {
@@ -5849,7 +5881,7 @@ function __ulFlush() {   // 모아 둔 수정본을 지금 IndexedDB에 쓴다. 
   clearTimeout(__ulT); __ulT = 0;
   if (!__ulDirtyFlag || __ulStr == null) return __ulBusy;
   __ulDirtyFlag = false; const s = __ulStr;
-  __ulBusy = __ulBusy.then(() => __ulPut(s)).catch(e => { __ulDirtyFlag = true; if (!__ulErr) { __ulErr = true; alert('수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요: ' + (e && e.message ? e.message : e) + '\n\n잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.'); } });
+  __ulBusy = __ulBusy.then(() => __ulPut(s)).catch(e => { __ulDirtyFlag = true; if (!__ulErr) { __ulErr = true; SJ_notify('수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요: ' + (e && e.message ? e.message : e) + '\n\n잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.'); } });
   return __ulBusy;
 }
 function loadUserLines() {
@@ -6223,7 +6255,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
     // TypeError 때문에 renderInfo 전체가 멈춰 정보 패널이 비어 보이는 문제가 있었다.
     // 여기서 타입을 먼저 확인해 그런 경우에도 죽지 않고 안전하게 폴백하도록 방어한다.
     const hasValidPParts = typeof w.principalParts === 'string' && w.principalParts.trim().length > 0;
-    const originLabel = hasValidPParts ? (w.principalParts.split(' – ').length + ' Principal Parts') : (w.root ? '어근 (Root)' : '원형');
+    const originLabel = hasValidPParts ? ('주요형 ' + w.principalParts.split(' – ').length + '개') : (w.root ? '어근' : '원형');
     const originVal = hasValidPParts ? w.principalParts : (w.root ? w.root : w.lemma);
     const showOrigin = !isSanguo || hasValidPParts || w.root;
     html =
@@ -6233,12 +6265,12 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
       '<div class="vocab-actions"><button class="vocab-save-btn" type="button"></button></div>' +
       '</div>' +
       (showOrigin ? '<p class="field-label">' + originLabel + '</p><p class="field-val">' + originVal + '</p>' : '') +
-      (w.root ? '<p class="field-label">기본형(사전형)</p><p class="field-val">' + w.lemma + '</p>' : '') +
-      (w.parse ? '<p class="field-label">Parsing</p><p class="field-val">' + w.parse + '</p>' : '') +
+      (w.root ? '<p class="field-label">원형</p><p class="field-val">' + w.lemma + '</p>' : '') +
+      (w.parse ? '<p class="field-label">형태 분석</p><p class="field-val">' + w.parse + '</p>' : '') +
       (w.meaning !== undefined
-        ? '<p class="field-label">의미 해석</p><p class="field-val">' + w.meaning + '</p>'
+        ? '<p class="field-label">뜻</p><p class="field-val">' + w.meaning + '</p>'
         : '<p class="field-label">뜻</p><p class="field-val">' + w.gloss_kr + ' <span class="en">(' + w.gloss_en + ')</span></p>') +
-      '<p class="field-label">Syntax 분석</p>' +
+      '<p class="field-label">문장 속 역할</p>' +
       '<p class="field-val">' + w.syntax + '</p>' +
       (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
       (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
@@ -6264,7 +6296,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
       '</div>' +
       (w.parse ? '<p class="meta">' + w.parse + '</p>' : '') +
       '<p class="gloss">' + (w.gloss !== undefined ? w.gloss : (w.meaning !== undefined ? w.meaning : (w.gloss_kr || '') + (w.gloss_en ? ' (' + w.gloss_en + ')' : ''))) + '</p>' +
-      (w.syntax ? '<p class="field-label">Syntax 분석</p><p class="field-val">' + w.syntax + '</p>' : '') +
+      (w.syntax ? '<p class="field-label">문장 속 역할</p><p class="field-val">' + w.syntax + '</p>' : '') +
       (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
       (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
       (w.simplified ? '<p class="field-label">간체자</p><p class="field-val">' + w.simplified + '</p>' : '');
@@ -6276,7 +6308,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
   }
 
   html +=
-    '<p class="field-label">Memo</p>' +
+    '<p class="field-label">내 메모</p>' +
     '<textarea class="memo-box" placeholder="이 단어에 대한 메모를 자유롭게 입력하세요"></textarea>' +
     '<div class="memo-actions"><span class="memo-status"></span></div>';
 
@@ -6855,7 +6887,7 @@ function loadVocabData() {
 let __lsWarnAt = 0;
 function lsFailWarn() {   // 저장 실패를 조용히 넘기지 않고 알린다(30초에 한 번)
   if (Date.now() - __lsWarnAt < 30000) return; __lsWarnAt = Date.now();
-  alert('저장 공간이 가득 차서 방금 변경이 저장되지 않았어요.\n단어장 화면에서 백업을 내려받고, 필요 없는 메모를 정리해 주세요.');
+  SJ_notify('저장 공간이 가득 차서 방금 변경이 저장되지 않았어요.\n단어장 화면에서 백업을 내려받고, 필요 없는 메모를 정리해 주세요.');
 }
 function saveVocabDataObj(data) {
   try { localStorage.setItem('vocabData', JSON.stringify(data)); return true; } catch (e) { lsFailWarn(); return false; }
@@ -7447,7 +7479,8 @@ function openVocabWords(workKey, book, workLabel, chapterLabel) {
       scopedList = scopedList.filter(item => getVocabMemDirs(workKey, book, item)[direction]);
     }
     if (!scopedList.length) {
-      alert(vocabFlashRangeSelection ? '선택한 범위 안에는 조건에 맞는 단어가 없습니다.' : '아직 암기 체크된 단어가 없습니다. "전체"로 먼저 연습해보세요.');
+      if (vocabFlashRangeSelection) SJ_notify('선택한 범위 안에는 조건에 맞는 단어가 없습니다.');
+      else SJ_notify('외운 단어가 아직 없어요.', { action: '전체로 연습', onAction: () => { const sel = document.getElementById('vocabFlashScopeSelect'); if (sel) sel.value = 'all'; vocabFlashState.scope = 'all'; document.getElementById('vocabFlashStartBtn').click(); } });
       return;
     }
     const sessionList = vocabFlashState.order === 'random' ? shuffleArray(scopedList)
@@ -7779,7 +7812,7 @@ document.getElementById('vocabRangeApplyBtn').addEventListener('click', () => {
   const from = parseInt(document.getElementById('vocabRangeFromInput').value, 10);
   const to = parseInt(document.getElementById('vocabRangeToInput').value, 10);
   const { list } = vocabRangePickerState;
-  if (isNaN(from) || isNaN(to) || from < 1 || to < 1) { alert('시작·끝 번호를 입력하세요.'); return; }
+  if (isNaN(from) || isNaN(to) || from < 1 || to < 1) { SJ_notify('시작·끝 번호를 입력하세요.'); return; }
   const lo = Math.min(from, to), hi = Math.max(from, to);
   vocabRangePickerState.checked = new Set();
   list.forEach((item, i) => {
@@ -7803,7 +7836,7 @@ document.getElementById('vocabRangeModalOverlay').addEventListener('click', (e) 
 });
 document.getElementById('vocabRangeConfirmBtn').addEventListener('click', () => {
   const { list, checked, onConfirm } = vocabRangePickerState;
-  if (checked.size === 0) { alert('최소 1개 단어를 선택하세요.'); return; }
+  if (checked.size === 0) { SJ_notify('최소 1개 단어를 선택하세요.'); return; }
   const selection = checked.size === list.length ? null : new Set(checked);
   closeVocabRangePicker();
   if (onConfirm) onConfirm(selection);
@@ -8704,7 +8737,7 @@ function saveJsonFile(name, payload) {
 }
 function exportAllData() {
   let data;
-  try { data = collectBackupData(); } catch (e) { alert('데이터를 내보내는 중 문제가 발생했습니다.'); return; }
+  try { data = collectBackupData(); } catch (e) { SJ_notify('데이터를 내보내는 중 문제가 발생했습니다.'); return; }
   const sum = summarizeBackupData(data);
   saveJsonFile('classics-study-backup-' + new Date().toISOString().slice(0, 10) + '.json', { app: 'classics-study-tool', version: 2, exportedAt: new Date().toISOString(), data });
   try { localStorage.setItem('lastBackupAt', String(Date.now())); } catch (e) {}
@@ -8753,22 +8786,22 @@ function importAllData(file) {
   const reader = new FileReader();
   reader.onload = () => {
     let parsed;
-    try { parsed = JSON.parse(reader.result); } catch (e) { alert('올바른 백업 파일이 아닙니다.'); return; }
+    try { parsed = JSON.parse(reader.result); } catch (e) { SJ_notify('올바른 백업 파일이 아닙니다.'); return; }
     const data = parsed && typeof parsed === 'object' && parsed.data ? parsed.data : parsed;
-    if (!data || typeof data !== 'object' || Array.isArray(data)) { alert('올바른 백업 파일이 아닙니다.'); return; }
+    if (!data || typeof data !== 'object' || Array.isArray(data)) { SJ_notify('올바른 백업 파일이 아닙니다.'); return; }
     if (parsed.app && parsed.app !== 'classics-study-tool' && !confirm(SJ_f('이 앱의 백업 파일이 아닌 것 같아요 ({0}). 그래도 가져올까요?', parsed.app))) return;
     Object.keys(data).forEach(k => { if (typeof data[k] !== 'string') data[k] = data[k] == null ? '' : JSON.stringify(data[k]); });
     // 2026-12-17 행 합치기 이전에 만든 백업이면 옛 행 번호를 새 번호로 옮겨서 넣는다(sj-remap-js)
     if (window.SJ_ptJoin && !(SJ_ptJoin.FLAG in data)) { if (SJ_ptJoin.needs(data)) { const nd = SJ_ptJoin.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_ptJoin.FLAG] = '1'; }
     const sum = summarizeBackupData(data);
-    if (!sum.keys) { alert('백업 파일에 가져올 내용이 없어요.'); return; }
+    if (!sum.keys) { SJ_notify('백업 파일에 가져올 내용이 없어요.'); return; }
     const when = parsed.exportedAt ? new Date(parsed.exportedAt).toLocaleString('ko-KR') : '날짜 정보 없음';
     const head = SJ_f('백업 파일: {0}\n내용: {1} ({2})', when, sum.text, fmtSize(sum.total)) + '\n\n';
     const merge = confirm(head + '[확인] 병합: 이 기기의 데이터는 그대로 두고 백업 내용을 합칩니다 (기기 간 옮길 때 추천)\n[취소] 다음 단계에서 "전체 대체"를 고를 수 있습니다');
     if (!merge && !confirm(head + '이 기기의 단어장·시험 기록·메모가 백업 파일 내용으로 모두 대체됩니다.\n(대체 전에 지금 데이터를 안전 백업 파일로 먼저 내려받아요.) 계속할까요?')) return;
     const SKIP = ['theme', 'galleryBg', 'lastBackupAt', 'memoAmbigCleanup1'];
     let snap;
-    try { snap = snapshotLS(); } catch (e) { alert('현재 데이터를 읽지 못해 가져오기를 중단했어요.'); return; }
+    try { snap = snapshotLS(); } catch (e) { SJ_notify('현재 데이터를 읽지 못해 가져오기를 중단했어요.'); return; }
     // 저장 공간 점검: 병합은 (현재 + 백업)이 상한, 전체 대체는 백업 크기만큼 필요하다. 넘칠 수 있으면 미리 알린다.
     const cur = lsUsage().total, limit = LS_FREE_MEASURED != null ? cur + LS_FREE_MEASURED : LS_LIMIT_GUESS, need = merge ? cur + sum.total : sum.total;
     if (need > limit * 0.95 && !confirm(SJ_f('저장 공간이 부족할 수 있어요.\n필요 약 {0} / 사용 가능 약 {1}\n실패하면 가져오기 전 상태로 되돌려요. 계속할까요?', fmtSize(need), fmtSize(limit)))) return;
@@ -8788,14 +8821,14 @@ function importAllData(file) {
       }
     } catch (e) {
       const ok = restoreLS(snap);
-      alert('가져오는 중 저장 공간이 부족하거나 문제가 생겼어요. ' + (ok ? '가져오기 전 상태로 되돌렸어요. 필요 없는 메모·수정분 백업을 정리한 뒤 다시 시도하세요.' : '되돌리기에도 실패했어요. 방금 내려받은 안전 백업 파일을 다시 가져와 주세요.'));
+      SJ_notify('가져오는 중 저장 공간이 부족하거나 문제가 생겼어요. ' + (ok ? '가져오기 전 상태로 되돌렸어요. 필요 없는 메모·수정분 백업을 정리한 뒤 다시 시도하세요.' : '되돌리기에도 실패했어요. 방금 내려받은 안전 백업 파일을 다시 가져와 주세요.'));
       return;
     }
-    const finish = () => { alert(SJ_f('가져오기가 완료되었습니다 ({0}). 페이지를 새로고침합니다.', sum.text)); location.reload(); };
-    if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => alert('수정본(IndexedDB)을 가져오지 못했어요: ' + (e && e.message ? e.message : e) + '\n나머지 내용은 가져왔어요.'));
+    const finish = () => { SJ_notify(SJ_f('가져오기가 완료되었습니다 ({0}). 페이지를 새로고침합니다.', sum.text)); setTimeout(() => location.reload(), 1600); };
+    if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => SJ_notify('수정본(IndexedDB)을 가져오지 못했어요: ' + (e && e.message ? e.message : e) + '\n나머지 내용은 가져왔어요.'));
     else finish();
   };
-  reader.onerror = () => alert('파일을 읽는 중 문제가 발생했습니다.');
+  reader.onerror = () => SJ_notify('파일을 읽는 중 문제가 발생했습니다.');
   reader.readAsText(file);
 }
 
@@ -9524,7 +9557,7 @@ function bmLoad() {
 }
 function bmSave() {
   try { localStorage.setItem(BM_KEY, JSON.stringify(BM_CACHE || {})); return true; }
-  catch (e) { alert('북마크를 저장하지 못했어요. 저장 공간이 찼을 수 있어요 (단어장 화면 → 저장 공간).'); return false; }
+  catch (e) { SJ_notify('북마크를 저장하지 못했어요. 저장 공간이 찼을 수 있어요 (단어장 화면 → 저장 공간).'); return false; }
 }
 const bmKey = (cid, ref) => cid + '::' + ref;
 const bmHas = (cid, ref) => !!bmLoad()[bmKey(cid, ref)];
@@ -10042,18 +10075,18 @@ function showStudyView(viewId, noRestore) {
   // 데이터가 아직 없으니 로딩 표시를 먼저 보여주고, 화면 자체는 바로 전환한다
   // (사용자가 클릭하자마자 반응이 있어야 느리다는 느낌이 안 든다)
   const container = document.getElementById(ch.containerId);
-  if (container) container.innerHTML = '<p class="chapter-loading">원문을 불러오는 중…</p>';
+  SJ_chapterState(container, 'loading');
   showView(viewId);
   if (!noRestore) restorePos(viewId);
 
   loadChapterData(ch.dataVar).then(linesArr => {
-    if (!linesArr || !linesArr.length) { if (container) container.innerHTML = '<p class="chapter-loading">이 권은 아직 원문 데이터가 준비 중이에요.</p>'; return; }
+    if (!linesArr || !linesArr.length) { SJ_chapterState(container, 'empty'); return; }
     ch.built = true;
     buildLines(linesArr, ch.containerId, ch.showTrans, ch.showMyTrans, ch.workKey, ch.book);
     if (window.__updateCurLine) requestAnimationFrame(window.__updateCurLine);
   }).catch(err => {
     console.error(err);
-    if (container) container.innerHTML = '<p class="chapter-loading">원문을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.</p>';
+    SJ_chapterState(container, 'error', () => { const f = CHAPTER_DATA_IDS[ch.dataVar]; if (f && typeof __chapterScriptPromises !== 'undefined') delete __chapterScriptPromises[f]; showStudyView(viewId, true); });
   });
 }
 
@@ -10106,13 +10139,13 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
     loadFontGroup(ch.workKey);
     if (ch.built) return;
     const box = document.getElementById(ch.containerId);
-    if (box && !box.children.length) box.innerHTML = '<p class="chapter-loading">원문을 불러오는 중…</p>';
+    if (box && !box.children.length) SJ_chapterState(box, 'loading');
     loadChapterData(ch.dataVar).then(arr => {
       if (ch.built) return;
-      if (!arr || !arr.length) { if (box) box.innerHTML = '<p class="chapter-loading">이 권은 아직 원문 데이터가 준비 중이에요.</p>'; return; }
+      if (!arr || !arr.length) { SJ_chapterState(box, 'empty'); return; }
       ch.built = true;
       buildLines(arr, ch.containerId, ch.showTrans, ch.showMyTrans, ch.workKey, ch.book);
-    }).catch(err => { console.error(err); if (box) box.innerHTML = '<p class="chapter-loading">원문을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.</p>'; });
+    }).catch(err => { console.error(err); SJ_chapterState(box, 'error', () => { const f = CHAPTER_DATA_IDS[ch.dataVar]; if (f && typeof __chapterScriptPromises !== 'undefined') delete __chapterScriptPromises[f]; ensureBuilt(ch); }); });
   }
   function park(id) {   // 원래 자리에 표시를 남기고 화면을 꺼낸다
     const v = document.getElementById(id), ph = document.createComment('split-home');
@@ -14749,6 +14782,19 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 #view-hub .shelf,#view-hub #shelfGenesis,#view-hub #shelfIliad{border:0;border-radius:14px;box-shadow:0 10px 30px -14px rgba(20,22,30,.35);overflow:hidden}
 #view-hub .shelf-body-inner{background:var(--bg-alt)}
 .mac-tile{transition:border-color .15s,color .15s,background .15s!important}
+/* 앱 안 알림 · 원문 칸 상태(불러오는 중 / 준비 중 / 실패) */
+.sj-toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10050;display:flex;align-items:center;gap:10px;max-width:min(560px,calc(100vw - 24px));padding:10px 8px 10px 16px;background:var(--text-main);color:var(--bg);border-radius:10px;font-size:14px;line-height:1.5;box-shadow:var(--shadow-lg)}
+.sj-toast[hidden]{display:none}
+.sj-toast.err{background:#7a2a1f;color:#fff}
+.sj-toast-msg{flex:1;white-space:pre-line}
+.sj-toast-act{flex:none;background:transparent;color:inherit;border:1px solid currentColor;border-radius:7px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer}
+.sj-toast-x{flex:none;background:none;border:0;color:inherit;font-size:20px;line-height:1;width:32px;height:32px;border-radius:7px;cursor:pointer;opacity:.8}
+.sj-toast :focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.sj-state{padding:40px 16px;text-align:center;color:var(--text-sub);font-size:15px}
+.sj-state p{margin:0 0 14px}
+.sj-state-loading p{color:var(--text-faint)}
+.sj-state-btn{background:transparent;color:var(--accent-dark);border:1px solid var(--accent);border-radius:8px;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
+.sj-state-btn:hover{background:var(--accent-light)}
 </style>
 <style id="sj-lang-css">
 /* ===== 메인 메뉴: 언어 칸 → 황금비 책 칸 → 권 목록 ===== */
@@ -15248,7 +15294,7 @@ function initAnki() {
 }
 
 /* ---------- ④-1 단어 패널: 사전·형태 정보 vs AI 해설 분리 + 내 해석 덮어쓰기 ---------- */
-var AIF = { 'Syntax 분석': 'syntax', '배경': 'background', '어원': 'etymology' };
+var AIF = { '문장 속 역할': 'syntax', '배경': 'background', '어원': 'etymology' };
 /* 한국어가 아닌 화면의 단어 패널(2026-12-16 운영자: "영어권 사람에게 한국어 단어 설명은 말이 안 됨")
    ① 뜻은 영어 뜻(gloss_en)만 ② 파싱의 한국어 문법 용어는 고전학 영어 약어로 ③ 한국어로만 쓴 AI 해설(통사·배경·어원·의미·훈음)은
    '한국어 해설' 접힘 칸에 넣어 기본으로 닫는다(펼친 상태는 기억). 데이터는 건드리지 않는다 */
@@ -15282,12 +15328,12 @@ function foreignPanel(panel, w, memoKey) {
   [].forEach.call(panel.querySelectorAll('.field-label'), function (lab) {
     var t = lab.textContent.trim(), val = lab.nextElementSibling; if (!val || !val.classList.contains('field-val')) return;
     if (t === '뜻' && w.gloss_en) { val.textContent = w.gloss_en; val.lang = 'en'; }
-    else if (t === 'Parsing' && H.test(val.textContent)) { val.textContent = gramEn(val.textContent); val.lang = 'en'; }
+    else if (t === '형태 분석' && H.test(val.textContent)) { val.textContent = gramEn(val.textContent); val.lang = 'en'; }
   });
   var pt = panel.querySelector('.pos-tag'); if (pt && w.pos && H.test(w.pos)) { pt.textContent = posL(w.pos); pt.setAttribute('data-noi18n', ''); }
   [].forEach.call(panel.querySelectorAll('.field-label'), function (lab) {   // 원형·주요형 칸에 섞인 한국어 문법 설명(예: 호메로스式 속격)
     var v = lab.nextElementSibling, t = lab.textContent.trim();
-    if (v && v.classList.contains('field-val') && (t === '원형' || t === '기본형(사전형)' || t === '어근 (Root)' || / Principal Parts$/.test(t)) && H.test(v.textContent)) v.textContent = gramEn(v.textContent);
+    if (v && v.classList.contains('field-val') && (t === '원형' || t === '어근' || /^주요형 \d+개$/.test(t)) && H.test(v.textContent)) v.textContent = gramEn(v.textContent);
   });
   var g = panel.querySelector('p.gloss'); if (g && w.gloss_en && w.gloss === undefined && w.meaning === undefined) { g.textContent = w.gloss_en; g.lang = 'en'; }
   [].forEach.call(panel.querySelectorAll('p.meta'), function (m) {
@@ -15306,16 +15352,16 @@ function foreignPanel(panel, w, memoKey) {
   });
   [].forEach.call(panel.querySelectorAll('p.gloss'), function (g) { if (H.test(g.textContent)) { var l = document.createElement('p'); l.className = 'field-label'; l.textContent = '뜻'; g.replaceWith(l); l.insertAdjacentElement('afterend', fmemoBox(mk, 'meaning')); } });
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
-  ['Syntax 분석', '배경', '어원'].forEach(function (t) {
+  ['문장 속 역할', '배경', '어원'].forEach(function (t) {
     var has = [].some.call(panel.querySelectorAll('.field-label'), function (l) { return l.textContent.trim() === t; });
     if (has || !memoLab) return;
     var l = document.createElement('p'); l.className = 'field-label'; l.textContent = t;
     memoLab.parentNode.insertBefore(l, memoLab); memoLab.parentNode.insertBefore(fmemoBox(mk, FMEMO_FIELD[t]), memoLab);
   });
 }
-var FMEMO_FIELD = { 'Syntax 분석': 'syntax', '배경': 'background', '어원': 'etymology', '의미 해석': 'meaning', '뜻': 'meaning' };
+var FMEMO_FIELD = { '문장 속 역할': 'syntax', '배경': 'background', '어원': 'etymology', '의미 해석': 'meaning', '뜻': 'meaning' };
 /* 아직 코딩 안 된 단어(원문만 있는 행): 코딩하면 채워질 칸을 미리 빈 메모로 둔다(2026-12-17 운영자). 저장 키는 foreignPanel 과 같은 memof::<memoKey>::<칸> */
-var PLAIN_FIELDS = [['원형', 'lemma', 1], ['품사', 'pos', 1], ['Parsing', 'parse', 1], ['뜻', 'meaning', 1], ['Syntax 분석', 'syntax', 2], ['배경', 'background', 2], ['어원', 'etymology', 2]];
+var PLAIN_FIELDS = [['원형', 'lemma', 1], ['품사', 'pos', 1], ['형태 분석', 'parse', 1], ['뜻', 'meaning', 1], ['문장 속 역할', 'syntax', 2], ['배경', 'background', 2], ['어원', 'etymology', 2]];
 function plainPanel(panel, w, memoKey) {
   if (w.pos || w.lemma || w.gloss_kr || w.gloss_en || w.meaning !== undefined || w.gloss !== undefined || w.parse || w.background || w.syntax) return;
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
@@ -15374,7 +15420,7 @@ window.SJ_decoratePanel = function (panel, w, memoKey) {
       var edit = function () {
         bar.innerHTML = ''; var ta = document.createElement('textarea'); ta.className = 'sj-ov-ta'; ta.value = get(); ta.placeholder = '내 메모를 적으세요 (비우고 저장하면 AI 해설로 돌아갑니다)'; ta.rows = 4;
         var ok = document.createElement('button'), no = document.createElement('button'); ok.type = no.type = 'button'; ok.className = no.className = 'sj-link'; ok.textContent = '저장'; no.textContent = '취소';
-        ok.onclick = function () { try { var v = ta.value.trim(); v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) { alert('저장 공간이 부족해요.'); } draw(); }; no.onclick = draw;
+        ok.onclick = function () { try { var v = ta.value.trim(); v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) { SJ_notify('저장 공간이 부족해요.'); } draw(); }; no.onclick = draw;
         bar.appendChild(ta); bar.appendChild(ok); bar.appendChild(no); ta.focus();
       };
       draw();
@@ -16540,7 +16586,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   async function openPrint() {
     var ch = activeChapter(); if (!ch) return;
     var lines = []; try { lines = await loadChapterData(ch.dataVar) || []; } catch (e) {}
-    if (!lines.length) { alert('이 권의 원문을 불러오지 못했어요.'); return; }
+    if (!lines.length) { SJ_notify('이 권의 원문을 불러오지 못했어요.'); return; }
     close('sjPrintDlg');
     var d = document.createElement('div'); d.id = 'sjPrintDlg'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'sjPrintH');
     d.innerHTML = '<div class="box"><h2 id="sjPrintH">워크시트 인쇄</h2>'
@@ -16584,7 +16630,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
     b.addEventListener('click', openRecall); q.insertAdjacentElement('afterend', b);
   }
   async function openRecall() {
-    var st = vocabWordsViewState || {}, items = (st.list || []).slice(); if (!items.length) { alert('이 권에 저장한 단어가 없어요.'); return; }
+    var st = vocabWordsViewState || {}, items = (st.list || []).slice(); if (!items.length) { SJ_notify('이 권에 저장한 단어가 없어요.'); return; }
     var vn = VOCAB_LINE_SOURCES[st.workKey] && VOCAB_LINE_SOURCES[st.workKey][st.book], lines = [];
     try { if (vn) lines = await loadChapterData(vn) || []; } catch (e) {}
     var byRef = {}; lines.forEach(function (l) { byRef[l.ref] = l; });
