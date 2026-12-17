@@ -4192,6 +4192,75 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
   } catch (e) { /* 저장 공간을 못 쓰면 다음에 다시 시도 */ }
 })();
 </script>
+<script id="sj-remap3-js">
+/* 2026-12-17: 브라스 쿠바스 원문(구텐베르크 #54829)에서 124장 제목이 'CAPIULO CXXIV' 로 잘못 찍혀 있어 124장 글이 123장 끝(28~43행)에
+   붙어 있었다. 123장은 1~27행만 남기고 29~43행을 124장 1~15행으로 옮겼다(28행은 제목 줄이라 없앰). 저장된 메모·내 번역·단어장·
+   북마크·시험 기록이 옛 123장 28~43행을 가리키면 새 124장 행으로 한 번 옮긴다. 옛 백업을 가져올 때도 같은 변환을 쓴다. */
+(function () {
+  var FLAG = 'sjMig_bc124', OLD = '브라스 쿠바스 123장.', NEW = '브라스 쿠바스 124장.';
+  var RE = /(linesContainerBrascubas123::)?브라스 쿠바스 123장\.(\d+)(?!\d)/g, RE1 = /브라스 쿠바스 123장\.(2[89]|3\d|4[0-3])(?!\d)/;
+  function nn(n) { return n === 28 ? 1 : n - 28; }
+  function rs(s) {
+    if (typeof s !== 'string' || !RE1.test(s)) return s;
+    return s.replace(RE, function (m, pre, n) { n = +n; if (n < 28 || n > 43) return m; return (pre ? 'linesContainerBrascubas124::' : '') + NEW + nn(n); });
+  }
+  function moved(ref) { return typeof ref === 'string' && RE1.test(ref) && new RegExp('^' + OLD + '\\d+$').test(ref); }
+  function walk(v) {
+    if (typeof v === 'string') return rs(v);
+    if (Array.isArray(v)) return v.map(walk);
+    if (v && typeof v === 'object') {
+      var mv = moved(v.ref), o = {}, k;
+      for (k in v) { var nk = rs(k); if (!(nk in o)) o[nk] = walk(v[k]); }
+      if (mv) {
+        if (o.book === 123 || o.book === '123') o.book = typeof o.book === 'number' ? 124 : '124';
+        ['containerId', 'viewId', 'dataVar'].forEach(function (f) { if (typeof o[f] === 'string') o[f] = o[f].replace(/(Brascubas|brascubas)123$/, '$1124'); });
+      }
+      return o;
+    }
+    return v;
+  }
+  function fixVocab(j) {
+    var b = j && j.brascubas, a = b && b['123'];
+    if (!Array.isArray(a)) return j;
+    var stay = [], go = [];
+    a.forEach(function (e) { (e && moved(e.ref) ? go : stay).push(e); });
+    if (go.length) { b['123'] = stay; b['124'] = (Array.isArray(b['124']) ? b['124'] : []).concat(go); }
+    return j;
+  }
+  function val(k, s) {
+    if (typeof s !== 'string' || !RE1.test(s)) return s;
+    var c = s.charAt(0);
+    if (c === '{' || c === '[') { try { var j = JSON.parse(s); if (k === 'vocabData') j = fixVocab(j); return JSON.stringify(walk(j)); } catch (e) {} }
+    return rs(s);
+  }
+  function rewriteMap(src) {
+    var out = {}, k;
+    for (k in src) {
+      var nk = rs(k), nv = val(k, src[k]);
+      if (nk in out && nk !== k) {
+        var a = out[nk], isJ = function (x) { return typeof x === 'string' && /^[\[{]/.test(x); };
+        if (typeof a === 'string' && typeof nv === 'string' && !isJ(a) && !isJ(nv) && nv.trim()) out[nk] = a.trim() ? a + '\n' + nv : nv;
+      } else if (!(nk in out) || nk === k) out[nk] = nv;
+    }
+    return out;
+  }
+  function needs(src) { for (var k in src) if (RE1.test(k) || RE1.test(String(src[k]))) return true; return false; }
+  window.SJ_bc124 = { FLAG: FLAG, rewriteMap: rewriteMap, needs: needs };
+  try {
+    if (localStorage.getItem(FLAG)) return;
+    var snap = {}, i, key;
+    for (i = 0; i < localStorage.length; i++) { key = localStorage.key(i); if (key != null) snap[key] = localStorage.getItem(key); }
+    if (needs(snap)) {
+      var next = rewriteMap(snap), undo = {};
+      for (key in snap) if (!(key in next) || next[key] !== snap[key]) undo[key] = snap[key];
+      try { localStorage.setItem('sjMigUndo_bc124', JSON.stringify(undo)); } catch (e) {}
+      for (key in snap) if (!(key in next)) localStorage.removeItem(key);
+      for (key in next) if (next[key] !== snap[key]) localStorage.setItem(key, next[key]);
+    }
+    localStorage.setItem(FLAG, '1');
+  } catch (e) { /* 저장 공간을 못 쓰면 다음에 다시 시도 */ }
+})();
+</script>
 <script id="sj-i18n-boot">
 /* SJ_f('{0} 단어장', 값…): 값을 끼워 넣는 문장은 이어 붙이지 말고 틀째 번역한다(조각으로 붙이면 번역기가 못 찾음). 값 안의 한국어도 SJ_t 로 옮긴다 */
 window.SJ_t = window.SJ_t || function (x) { return x; };   // 한국어 화면: 그대로 돌려줌 (다른 언어는 sj-i18n-js 가 덮어씀)
@@ -8955,6 +9024,7 @@ function importAllData(file) {
     // 2026-12-17 행 합치기 이전에 만든 백업이면 옛 행 번호를 새 번호로 옮겨서 넣는다(sj-remap-js)
     if (window.SJ_ptJoin && !(SJ_ptJoin.FLAG in data)) { if (SJ_ptJoin.needs(data)) { const nd = SJ_ptJoin.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_ptJoin.FLAG] = '1'; }
     if (window.SJ_m14ref && !(SJ_m14ref.FLAG in data)) { if (SJ_m14ref.needs(data)) { const nd = SJ_m14ref.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_m14ref.FLAG] = '1'; }
+    if (window.SJ_bc124 && !(SJ_bc124.FLAG in data)) { if (SJ_bc124.needs(data)) { const nd = SJ_bc124.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_bc124.FLAG] = '1'; }
     const sum = summarizeBackupData(data);
     if (!sum.keys) { SJ_notify('백업 파일에 가져올 내용이 없어요.'); return; }
     const when = parsed.exportedAt ? new Date(parsed.exportedAt).toLocaleString('ko-KR') : '날짜 정보 없음';
