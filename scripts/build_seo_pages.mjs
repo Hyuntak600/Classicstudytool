@@ -89,7 +89,7 @@ const CSS = `:root{--bg:#fafaf8;--text:#1b1d23;--sub:#5a5f6b;--accent:#2f5aa0;--
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 "Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
 .wrap{max-width:44rem;margin:0 auto;padding:1.25rem 1.25rem 4rem}
 header{display:flex;align-items:center;gap:1rem;padding-bottom:.9rem;border-bottom:1px solid var(--line);font-size:.875rem}
-header .brand{display:block;line-height:0;margin-right:auto}header .brand img{display:block;height:25px;width:auto}
+header .brand{font:500 1.3rem/1 "EB Garamond",Georgia,"Times New Roman",serif;color:var(--text);text-decoration:none;margin-right:auto}
 header a{color:var(--sub);text-decoration:none}
 .crumb{font-size:.8125rem;color:var(--sub);margin:1.5rem 0 0}
 .crumb a{color:var(--sub)}
@@ -182,7 +182,7 @@ ${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n<meta property="
 <style>${CSS}</style>
 ${boot ? bootHead(boot, up, `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">` + (canonical ? `<link rel="canonical" href="${esc(canonical)}">` : '') + hreflang) : ''}${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n` : ''}</head>
 <body><div class="wrap">
-<header><a class="brand" href="${app}"><img src="${up}img/logo.svg" alt="Unstolen" width="124" height="25"></a><a href="${up}${L.dir ? L.dir + '/' : ''}library/">${esc(s.lib)}</a><a href="${pol}about.html">About</a></header>
+<header><a class="brand" href="${app}" lang="en">Unstolen</a><a href="${up}${L.dir ? L.dir + '/' : ''}library/">${esc(s.lib)}</a><a href="${pol}about.html">About</a></header>
 <main>
 ${body}
 </main>
