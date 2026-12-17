@@ -8632,7 +8632,7 @@ function updateBackupHint() {
   if (!t) { el.textContent = '아직 백업한 적이 없어요.'; return; }
   const d = Math.floor((Date.now() - t) / 86400000);
   el.textContent = '마지막 백업: ' + (d <= 0 ? '오늘' : d + '일 전') + (d >= 14 ? ' — 오래됐어요, 한 번 더 백업해 두세요.' : '');
-  try { const u = lsUsage(), lim = LS_FREE_MEASURED != null ? u.total + LS_FREE_MEASURED : LS_LIMIT_GUESS, pct = Math.round(u.total / lim * 100); if (pct >= 80) el.textContent += ' ⚠ 저장 공간 ' + pct + '% 사용 중 — 지금 내보내기를 권해요.'; } catch (e) {}
+  try { const u = lsUsage(), lim = LS_FREE_MEASURED != null ? u.total + LS_FREE_MEASURED : LS_LIMIT_GUESS, pct = Math.round(u.total / lim * 100); if (pct >= 80) el.textContent += ' ' + SJ_f('⚠ 저장 공간 {0}% 사용 중 — 지금 내보내기를 권해요.', pct); } catch (e) {}
 }
 
 // 두 값을 합친다: 객체는 안쪽까지 합치고, 배열은 중복 없이 이어 붙이고, 글(메모 등)은 더 긴 쪽을 남긴다.
@@ -8669,12 +8669,12 @@ function importAllData(file) {
     try { parsed = JSON.parse(reader.result); } catch (e) { alert('올바른 백업 파일이 아닙니다.'); return; }
     const data = parsed && typeof parsed === 'object' && parsed.data ? parsed.data : parsed;
     if (!data || typeof data !== 'object' || Array.isArray(data)) { alert('올바른 백업 파일이 아닙니다.'); return; }
-    if (parsed.app && parsed.app !== 'classics-study-tool' && !confirm('이 앱의 백업 파일이 아닌 것 같아요 (' + parsed.app + '). 그래도 가져올까요?')) return;
+    if (parsed.app && parsed.app !== 'classics-study-tool' && !confirm(SJ_f('이 앱의 백업 파일이 아닌 것 같아요 ({0}). 그래도 가져올까요?', parsed.app))) return;
     Object.keys(data).forEach(k => { if (typeof data[k] !== 'string') data[k] = data[k] == null ? '' : JSON.stringify(data[k]); });
     const sum = summarizeBackupData(data);
     if (!sum.keys) { alert('백업 파일에 가져올 내용이 없어요.'); return; }
     const when = parsed.exportedAt ? new Date(parsed.exportedAt).toLocaleString('ko-KR') : '날짜 정보 없음';
-    const head = '백업 파일: ' + when + '\n내용: ' + sum.text + ' (' + fmtSize(sum.total) + ')\n\n';
+    const head = SJ_f('백업 파일: {0}\n내용: {1} ({2})', when, sum.text, fmtSize(sum.total)) + '\n\n';
     const merge = confirm(head + '[확인] 병합: 이 기기의 데이터는 그대로 두고 백업 내용을 합칩니다 (기기 간 옮길 때 추천)\n[취소] 다음 단계에서 "전체 대체"를 고를 수 있습니다');
     if (!merge && !confirm(head + '이 기기의 단어장·시험 기록·메모가 백업 파일 내용으로 모두 대체됩니다.\n(대체 전에 지금 데이터를 안전 백업 파일로 먼저 내려받아요.) 계속할까요?')) return;
     const SKIP = ['theme', 'galleryBg', 'lastBackupAt', 'memoAmbigCleanup1'];
@@ -8702,7 +8702,7 @@ function importAllData(file) {
       alert('가져오는 중 저장 공간이 부족하거나 문제가 생겼어요. ' + (ok ? '가져오기 전 상태로 되돌렸어요. 필요 없는 메모·수정분 백업을 정리한 뒤 다시 시도하세요.' : '되돌리기에도 실패했어요. 방금 내려받은 안전 백업 파일을 다시 가져와 주세요.'));
       return;
     }
-    const finish = () => { alert('가져오기가 완료되었습니다 (' + sum.text + '). 페이지를 새로고침합니다.'); location.reload(); };
+    const finish = () => { alert(SJ_f('가져오기가 완료되었습니다 ({0}). 페이지를 새로고침합니다.', sum.text)); location.reload(); };
     if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => alert('수정본(IndexedDB)을 가져오지 못했어요: ' + (e && e.message ? e.message : e) + '\n나머지 내용은 가져왔어요.'));
     else finish();
   };
@@ -9316,7 +9316,7 @@ function renderMemoList() {
   const list = memoFiltered(), CAP = 200;
   box.textContent = '';
   document.getElementById('memoCount').textContent = MEMO_UI.entries.length
-    ? (list.length === MEMO_UI.entries.length ? '메모 ' + list.length + '개' : '메모 ' + MEMO_UI.entries.length + '개 중 ' + list.length + '개') : '';
+    ? (list.length === MEMO_UI.entries.length ? SJ_f('메모 {0}개', list.length) : SJ_f('메모 {0}개 중 {1}개', MEMO_UI.entries.length, list.length)) : '';
   if (!list.length) {
     const p = document.createElement('p'); p.className = 'memo-empty';
     p.textContent = MEMO_UI.entries.length ? '검색 결과가 없어요.' : '아직 메모가 없어요. 원문의 단어를 눌러 정보 창 아래 Memo 칸에 적으면 여기에 모여요.';
@@ -9345,7 +9345,7 @@ function renderMemoList() {
     main.appendChild(head); main.appendChild(tx); main.appendChild(act);
     item.appendChild(cb); item.appendChild(main); box.appendChild(item);
   });
-  if (list.length > CAP) { const p = document.createElement('p'); p.className = 'memo-empty'; p.textContent = '앞의 ' + CAP + '개만 보여요. 검색이나 권 선택으로 좁혀 보세요.'; box.appendChild(p); }
+  if (list.length > CAP) { const p = document.createElement('p'); p.className = 'memo-empty'; p.textContent = SJ_f('앞의 {0}개만 보여요. 검색이나 권 선택으로 좁혀 보세요.', CAP); box.appendChild(p); }
   memoSelSync();
 }
 function memoSelSync() {
@@ -9417,7 +9417,7 @@ function openMemoHome() {
   const del = document.getElementById('memoDelSel');
   if (del) del.addEventListener('click', () => {
     const list = MEMO_UI.entries.filter(e => MEMO_UI.sel.has(e.key)); if (!list.length) return;
-    if (!confirm('선택한 메모 ' + list.length + '개를 삭제할까요?\n삭제하면 되돌릴 수 없어요. 필요하면 먼저 단어장 화면에서 백업 파일로 내보내 두세요.')) return;
+    if (!confirm(SJ_f('선택한 메모 {0}개를 삭제할까요?\n삭제하면 되돌릴 수 없어요. 필요하면 먼저 단어장 화면에서 백업 파일로 내보내 두세요.', list.length))) return;
     deleteMemoEntries(list);
   });
 })();
@@ -9504,7 +9504,7 @@ function renderBookmarkList() {
   const list = bmFiltered(), CAP = 200;
   box.textContent = '';
   document.getElementById('bmCount').textContent = BM_UI.entries.length
-    ? (list.length === BM_UI.entries.length ? '북마크 ' + list.length + '개' : '북마크 ' + BM_UI.entries.length + '개 중 ' + list.length + '개') : '';
+    ? (list.length === BM_UI.entries.length ? SJ_f('북마크 {0}개', list.length) : SJ_f('북마크 {0}개 중 {1}개', BM_UI.entries.length, list.length)) : '';
   const clr = document.getElementById('bmClearAll'); if (clr) clr.disabled = !list.length;
   if (!list.length) {
     const p = document.createElement('p'); p.className = 'memo-empty';
@@ -9530,7 +9530,7 @@ function renderBookmarkList() {
     main.appendChild(act);
     item.appendChild(star); item.appendChild(main); box.appendChild(item);
   });
-  if (list.length > CAP) { const p = document.createElement('p'); p.className = 'memo-empty'; p.textContent = '앞의 ' + CAP + '개만 보여요. 검색이나 권 선택으로 좁혀 보세요.'; box.appendChild(p); }
+  if (list.length > CAP) { const p = document.createElement('p'); p.className = 'memo-empty'; p.textContent = SJ_f('앞의 {0}개만 보여요. 검색이나 권 선택으로 좁혀 보세요.', CAP); box.appendChild(p); }
 }
 function bmRemove(list) {
   const m = bmLoad(), backup = {};
@@ -9587,7 +9587,7 @@ function openBookmarks() {
   if (sel) sel.addEventListener('change', () => { BM_UI.chKey = sel.value; renderBookmarkList(); });
   if (clr) clr.addEventListener('click', () => {
     const list = bmFiltered(); if (!list.length) return;
-    if (!confirm('보이는 북마크 ' + list.length + '개를 모두 해제할까요?')) return;
+    if (!confirm(SJ_f('보이는 북마크 {0}개를 모두 해제할까요?', list.length))) return;
     bmRemove(list);
   });
 })();
@@ -16503,6 +16503,10 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
     if (r == null && (m = UNIT.exec(t))) { var a = tr(m[1]), u = D['{0}' + m[3]]; if (a != null || u != null) r = (a != null ? a : m[1]) + ' ' + (u != null ? fill(u, [m[2]]) : m[2] + m[3]); }
     if (r == null && (m = REF.exec(t) || TAIL.exec(t))) { var b = tr(m[1]); if (b != null) r = b + ' ' + m[2]; }
     if (r == null && (m = /^([^:：]{1,24})[:：]\s*(.+)$/.exec(t))) { var c = D[m[1].trim()]; if (c != null) r = c + ': ' + m[2]; }
+    if (r == null && /\d\s?(권|장|편|회|막|칸타르|부)(?![가-힣])/.test(t)) {   // ⑤-2 "…3권 …" 처럼 숫자+단위가 끼어 있으면 그 부분을 "Book 3" 틀로 먼저 바꾼다
+      var t2 = t.replace(/(?:제\s?)?(?<!\d)(\d+)\s?(권|장|편|회|막|칸타르|부)(?![가-힣])/g, function (x, n, u) { var v = D['{0}' + u]; return v != null ? fill(v, [n]) : x; });
+      if (t2 !== t) { r = H.test(t2) ? tr(t2) : t2; if (r == null) r = t2; }
+    }
     if (r == null && /\d/.test(t)) {   // ⑥ 숫자 앞뒤로 이어 붙인 조각: "12개 행을 추가했어요" → "12" + "개 행을 추가했어요"의 번역
       var hit = false, out = t.split(/((?<!\d)\d+(?:[.,:]\d+)*)/).map(function (p) { if (!H.test(p)) return p; var q = p.trim(), x = D[q]; if (x == null) return p; hit = true; return p.slice(0, p.indexOf(q)) + x + p.slice(p.indexOf(q) + q.length); });
       if (hit) r = out.join('');
