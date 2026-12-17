@@ -147,9 +147,10 @@ const relOf = (L, rel) => (L.dir ? L.dir + '/' : '') + rel + '/';
 // 장 페이지는 JS가 되면 같은 주소에서 앱(shell.html)으로 바뀐다: 로딩 표시 → shell.html 을 받아 <base> 를 넣고 document.write.
 // 다른 주소로 보내지 않으므로(리디렉션 아님) 구글이 그린 화면도 이 주소의 것이고, 정적 페이지의 제목·설명·canonical·hreflang 을 앱 머리에 옮겨 둔다.
 // 받기에 실패하거나 12초가 넘으면 정적 페이지를 그대로 보여 준다. ?static 을 붙이면 정적 페이지만 본다
-const BOOT_CSS = 'html.sj-boot body{visibility:hidden}html.sj-boot::after{content:"";position:fixed;left:50%;top:42%;width:26px;height:26px;margin:-13px;border:2px solid rgba(120,110,90,.25);border-top-color:#7a6440;border-radius:50%;animation:sjspin .8s linear infinite}@keyframes sjspin{to{transform:rotate(360deg)}}';
+// 기다리는 화면은 shell.html 의 것(종이 바탕·로고·청금석 줄)을 그대로 쓴다 — 정적 페이지에서 앱으로 바뀔 때 화면이 이어진다. main() 이 shell.html 에서 읽어 넣는다
+let BOOT_CSS = '';
 const bootHead = (S, up, keep) => `<style>${BOOT_CSS}</style>
-<script>(function(){var d=document.documentElement;if(!window.fetch||!history.replaceState||/[?&]static\\b/.test(location.search))return;d.classList.add('sj-boot');
+<script>(function(){var d=document.documentElement;if(!window.fetch||!history.replaceState||/[?&]static\\b/.test(location.search))return;d.classList.add('sj-boot');try{d.setAttribute('data-theme',localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))}catch(e){}
 var S=${JSON.stringify(S)},K=${JSON.stringify(keep).replace(/</g, '\\u003c')},B=${JSON.stringify(up)};function fail(){d.classList.remove('sj-boot')}var t=setTimeout(fail,12000);
 fetch(B+'shell.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){if(!d.classList.contains('sj-boot'))return;clearTimeout(t);
 h=h.replace(/<title>[\\s\\S]*?<\\/title>/,'').replace(/<meta name="description"[^>]*>/,'').replace(/<link rel="canonical"[^>]*>/,'').replace('<head>',function(){return '<head><base href="'+B+'"><script>window.__SJ_STATIC='+JSON.stringify(S)+'<\\/script>'+K});
@@ -184,6 +185,8 @@ ${others.length ? `<div class="alt notranslate" translate="no"><span translate="
 
 export function buildSeoPages({ root, out, site }) {
   const cat = JSON.parse(fs.readFileSync(path.join(root, 'data', 'catalog.json'), 'utf8'));
+  { const sh = fs.readFileSync(path.join(root, 'shell.html'), 'utf8'), a = sh.indexOf('html.sj-boot body>*{'), b = sh.indexOf('</style>', a);
+    BOOT_CSS = a > 0 && b > a ? sh.slice(a, b).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '') : 'html.sj-boot body>*{visibility:hidden}'; }
   const D = {}; for (const L of LANGS) if (L.ui !== 'ko') D[L.ui] = JSON.parse(fs.readFileSync(path.join(root, 'i18n', L.ui + '.json'), 'utf8'));
   for (const L of LANGS) if (L.dir && cat.works[L.dir]) throw new Error(`작품 키 '${L.dir}' 가 언어 주소와 겹칩니다`);
   const tr = (L, ko) => L.ui === 'ko' || ko == null || ko === '' ? ko : (D[L.ui][ko] != null ? D[L.ui][ko] : null);
