@@ -1,0 +1,23 @@
+{
+ "works": {
+  "aeneid": {
+   "author": "Virgilio",
+   "intro": "L'Eneide di Virgilio, poema epico latino in esametri dattilici (29–19 a.C.): 12 libri su Enea, che fugge da Troia e naviga verso l'Italia per fondare il popolo romano.\n\nI primi sei libri raccontano il suo viaggio, l'amore per Didone di Cartagine e la discesa agli inferi; gli ultimi sei la guerra nel Lazio contro Turno. Scritta sotto Augusto, è il poema centrale della letteratura latina e un classico delle lezioni di latino.\n\nSu Unstolen puoi leggere l'intero testo latino riga per riga. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "iliad": {
+   "author": "Omero",
+   "intro": "L'Iliade di Omero, poema epico greco in esametri dattilici (VIII secolo a.C. circa): 24 libri sull'ira di Achille nel decimo anno della guerra di Troia.\n\nSpesso considerata la prima opera della letteratura occidentale, segue Achille dopo la lite con Agamennone, Ettore che difende Troia, la morte di Patroclo e la supplica di Priamo per il corpo del figlio. È un poema sull'onore, il dolore, la morte e la riconciliazione.\n\nSu Unstolen puoi leggere il testo greco riga per riga, con parte del discorso, analisi morfologica e significato di ogni parola. Alcuni libri includono la traduzione riga per riga. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "lunyu": {
+   "intro": "I Dialoghi di Confucio (Lunyu, 論語), detti e brevi dialoghi di Confucio e dei suoi discepoli in cinese classico, raccolti dai seguaci dopo la sua morte, in 20 libri.\n\nParlano di studio, ren (umanità), riti, pietà filiale e buon governo, e si aprono con la celebre frase sulla gioia di studiare e mettere in pratica ciò che si è appreso. Per oltre duemila anni sono stati un testo centrale dell'educazione in Cina, Corea, Giappone e Vietnam.\n\nSu Unstolen puoi leggere l'intero testo in cinese classico riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "meta": {
+   "author": "Ovidio",
+   "intro": "Le Metamorfosi di Ovidio, poema latino in esametri dattilici (concluso intorno all'8 d.C.): 15 libri di miti di trasformazione, dalla creazione del mondo a Giulio Cesare.\n\nRiprende circa 250 miti, tra cui Apollo e Dafne, Narciso ed Eco, Piramo e Tisbe, Dedalo e Icaro, Orfeo ed Euridice. Da Shakespeare in poi pittori, poeti e drammaturghi vi hanno attinto più che a quasi ogni altro libro antico.\n\nSu Unstolen puoi leggere il testo latino riga per riga; i libri 1 e 14 riportano anche parte del discorso, analisi morfologica e significato di ogni parola. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "odyssey": {
+   "author": "Omero",
+   "intro": "L'Odissea di Omero, poema epico greco in esametri dattilici (VIII secolo a.C. circa): 24 libri sul viaggio decennale di Odisseo da Troia a Itaca.\n\nOdisseo affronta il Ciclope, Circe, le Sirene e le ombre dei morti, mentre la moglie Penelope resiste ai pretendenti e il figlio Telemaco parte in cerca di notizie. È una storia di astuzia, ospitalità, fedeltà e ritorno che ha segnato i racconti d'avventura.\n\nSu Unstolen puoi leggere il testo greco riga per riga; i libri 1–8 riportano anche parte del discorso, analisi morfologica e significato di ogni parola. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
+  }
+ }
+}

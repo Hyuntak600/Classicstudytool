@@ -1,0 +1,23 @@
+{
+ "works": {
+  "aeneid": {
+   "author": "Virgile",
+   "intro": "L'Énéide de Virgile, épopée latine en hexamètres dactyliques (29–19 av. J.-C.) : 12 livres sur Énée, qui fuit Troie en flammes et gagne l'Italie pour fonder le peuple romain.\n\nLes six premiers livres racontent son errance, son amour pour Didon de Carthage et sa descente aux Enfers ; les six derniers, la guerre dans le Latium contre Turnus. Écrite sous Auguste, c'est le poème central de la littérature latine et un classique des cours de latin.\n\nSur Unstolen, vous pouvez lire l'intégralité du texte latin ligne par ligne. Vous pouvez marquer les syllabes longues et brèves (scansion) à chaque vers. Chaque ligne laisse de la place pour votre propre traduction et vos notes."
+  },
+  "iliad": {
+   "author": "Homère",
+   "intro": "L'Iliade d'Homère, épopée grecque en hexamètres dactyliques (vers le VIIIe siècle av. J.-C.) : 24 chants sur la colère d'Achille, la dixième année de la guerre de Troie.\n\nSouvent considérée comme la première œuvre de la littérature occidentale, elle suit Achille après sa querelle avec Agamemnon, Hector défendant Troie, la mort de Patrocle et la supplication de Priam pour le corps de son fils. C'est un poème sur l'honneur, le deuil, la mort et la réconciliation.\n\nSur Unstolen, vous pouvez lire le texte grec ligne par ligne, avec la nature, l'analyse morphologique et le sens de chaque mot. Certains livres comportent une traduction ligne par ligne. Vous pouvez marquer les syllabes longues et brèves (scansion) à chaque vers. Chaque ligne laisse de la place pour votre propre traduction et vos notes."
+  },
+  "lunyu": {
+   "intro": "Les Entretiens de Confucius (Lunyu, 論語) : paroles et courts dialogues du Maître et de ses disciples en chinois classique, réunis après sa mort, en 20 livres.\n\nIls traitent de l'étude, du ren (humanité), des rites, de la piété filiale et du bon gouvernement, et s'ouvrent sur la célèbre phrase sur la joie d'étudier et de mettre en pratique. Pendant plus de deux mille ans, ils ont été un texte central de l'éducation en Chine, en Corée, au Japon et au Vietnam.\n\nSur Unstolen, vous pouvez lire l'intégralité du texte en chinois classique ligne par ligne. Chaque ligne laisse de la place pour votre propre traduction et vos notes."
+  },
+  "meta": {
+   "author": "Ovide",
+   "intro": "Les Métamorphoses d'Ovide, poème latin en hexamètres dactyliques (achevé vers 8 apr. J.-C.) : 15 livres de mythes de transformation, de la création du monde à Jules César.\n\nLe poème raconte quelque 250 mythes, dont Apollon et Daphné, Narcisse et Écho, Pyrame et Thisbé, Dédale et Icare, Orphée et Eurydice. Depuis Shakespeare, peintres, poètes et dramaturges y ont puisé plus que dans presque tout autre livre antique.\n\nSur Unstolen, vous pouvez lire le texte latin ligne par ligne ; les livres 1 et 14 donnent aussi la nature, l'analyse morphologique et le sens de chaque mot. Vous pouvez marquer les syllabes longues et brèves (scansion) à chaque vers. Chaque ligne laisse de la place pour votre propre traduction et vos notes."
+  },
+  "odyssey": {
+   "author": "Homère",
+   "intro": "L'Odyssée d'Homère, épopée grecque en hexamètres dactyliques (vers le VIIIe siècle av. J.-C.) : 24 chants sur le retour d'Ulysse, dix ans de voyage de Troie à Ithaque.\n\nUlysse affronte le Cyclope, Circé, les Sirènes et les ombres des morts, tandis que son épouse Pénélope tient tête aux prétendants et que son fils Télémaque part chercher des nouvelles. Un récit de ruse, d'hospitalité, de fidélité et de retour qui a marqué tous les récits d'aventure.\n\nSur Unstolen, vous pouvez lire le texte grec ligne par ligne ; les livres 1 à 8 donnent aussi la nature, l'analyse morphologique et le sens de chaque mot. Vous pouvez marquer les syllabes longues et brèves (scansion) à chaque vers. Chaque ligne laisse de la place pour votre propre traduction et vos notes."
+  }
+ }
+}

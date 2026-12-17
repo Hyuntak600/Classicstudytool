@@ -1,0 +1,23 @@
+{
+ "works": {
+  "aeneid": {
+   "author": "Vergil",
+   "intro": "Vergils Aeneis, ein lateinisches Epos in Hexametern (29–19 v. Chr.): 12 Bücher über Aeneas, der aus Troja nach Italien flieht, um das römische Volk zu begründen.\n\nDie ersten sechs Bücher erzählen von seinen Irrfahrten, seiner Liebe zu Dido von Karthago und dem Gang in die Unterwelt, die letzten sechs vom Krieg in Latium gegen Turnus. Unter Augustus entstanden, ist sie das zentrale Gedicht der lateinischen Literatur und fester Bestandteil des Lateinunterrichts.\n\nAuf Unstolen liest du den vollständigen lateinischen Text Zeile für Zeile. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "iliad": {
+   "author": "Homer",
+   "intro": "Homers Ilias, ein altgriechisches Epos in daktylischen Hexametern (um das 8. Jh. v. Chr.): 24 Gesänge über den Zorn des Achilleus im zehnten Jahr des Trojanischen Krieges.\n\nOft gilt sie als erstes Werk der europäischen Literatur. Sie folgt Achilleus nach seinem Streit mit Agamemnon, Hektor bei der Verteidigung Trojas, dem Tod des Patroklos und Priamos' Bitte um den Leichnam seines Sohnes – ein Gedicht über Ehre, Trauer, Tod und Versöhnung.\n\nAuf Unstolen liest du den griechischen Text Zeile für Zeile, mit Wortart, Formbestimmung und Bedeutung jedes Wortes. Einige Bücher enthalten Zeilenübersetzungen. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "lunyu": {
+   "intro": "Die Gespräche des Konfuzius (Lunyu, 論語), Aussprüche und kurze Dialoge von Konfuzius und seinen Schülern in klassischem Chinesisch, nach seinem Tod gesammelt, in 20 Büchern.\n\nSie handeln vom Lernen, von ren (Menschlichkeit), Ritus, kindlicher Pietät und guter Regierung und beginnen mit dem berühmten Satz über die Freude am Lernen und Üben. Über zweitausend Jahre waren sie ein Kerntext der Bildung in China, Korea, Japan und Vietnam.\n\nAuf Unstolen liest du den vollständigen klassisch-chinesischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "meta": {
+   "author": "Ovid",
+   "intro": "Ovids Metamorphosen, ein lateinisches Gedicht in Hexametern (um 8 n. Chr.): 15 Bücher Verwandlungsmythen, von der Erschaffung der Welt bis zu Julius Caesar.\n\nEs erzählt rund 250 Mythen neu, darunter Apollo und Daphne, Narziss und Echo, Pyramus und Thisbe, Daedalus und Ikarus sowie Orpheus und Eurydike. Seit Shakespeare haben Maler, Dichter und Dramatiker aus kaum einem antiken Buch so viel geschöpft.\n\nAuf Unstolen liest du den lateinischen Text Zeile für Zeile; die Bücher 1 und 14 enthalten zusätzlich Wortart, Formbestimmung und Bedeutung jedes Wortes. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "odyssey": {
+   "author": "Homer",
+   "intro": "Homers Odyssee, ein altgriechisches Epos in daktylischen Hexametern (um das 8. Jh. v. Chr.): 24 Gesänge über die zehnjährige Heimfahrt des Odysseus von Troja nach Ithaka.\n\nOdysseus begegnet dem Kyklopen, Kirke, den Sirenen und den Schatten der Toten, während seine Frau Penelope die Freier hinhält und sein Sohn Telemachos nach Nachricht sucht. Eine Geschichte über List, Gastfreundschaft, Treue und Heimkehr, die Abenteuererzählungen bis heute prägt.\n\nAuf Unstolen liest du den griechischen Text Zeile für Zeile; die Bücher 1–8 enthalten zusätzlich Wortart, Formbestimmung und Bedeutung jedes Wortes. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  }
+ }
+}

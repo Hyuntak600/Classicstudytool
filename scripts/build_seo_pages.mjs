@@ -72,11 +72,20 @@ const UNITS = {
   it: { 권: 'Libro {0}', 장: 'Capitolo {0}', 편: 'Capitolo {0}', psalm: 'Salmo {0}', 회: 'Capitolo {0}', 막: 'Atto {0}', 연설: 'Orazione {0}', 칸타르: 'Cantar {0}' }
 };
 const PSALMS = new Set(['psalms', 'lxxpsalms', 'vgpsa']);
+const BY_US = {"ko": "Unstolen이 쓴 소개입니다.", "en": "Introduction written by Unstolen.", "zh-Hans": "本介绍由 Unstolen 撰写。", "zh-Hant": "本介紹由 Unstolen 撰寫。", "es": "Introducción escrita por Unstolen.", "pt": "Introdução escrita pela Unstolen.", "ru": "Вступление написано Unstolen.", "de": "Einführung von Unstolen.", "fr": "Présentation rédigée par Unstolen.", "it": "Introduzione scritta da Unstolen."};
+const SUM_US = {"ko": "Unstolen 요약", "en": "Summary by Unstolen"};
+// 작품 소개·권 요약(data/seo/<언어>.json): { works: { 키: { intro: '문단\n\n문단', books: { '1': '요약' } } } }. 우리가 쓴 글이며 인용이 아니다
+const seoOf = (root, ui) => { try { return JSON.parse(fs.readFileSync(path.join(root, 'data', 'seo', ui + '.json'), 'utf8')).works || {}; } catch (e) { return {}; } };
+// 메타 설명 길이: 문장 끝에서 자르고, 안 되면 낱말 끝에서 자르고 '…'
+const clip = (t, n = 158) => { t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= n) return t;
+  const cut = t.slice(0, n), m = cut.match(/^[\s\S]*[.!?。！？](?=\s|$)/); if (m && m[0].length > n * 0.55) return m[0];
+  const sp = cut.lastIndexOf(' '); return (sp > n * 0.6 ? cut.slice(0, sp) : cut.slice(0, n - 1)).replace(/[,;:·—–-]+$/, '') + '…'; };
 const fmt = (t, ...a) => String(t).replace(/\{(\d)\}/g, (_, i) => a[+i] == null ? '' : a[+i]);
 
 const CSS = `:root{--bg:#fafaf8;--text:#1b1d23;--sub:#5a5f6b;--accent:#2f5aa0;--line:#dcdcd5;color-scheme:light dark}
 @media(prefers-color-scheme:dark){:root{--bg:#121316;--text:#e9e9e6;--sub:#a0a4b0;--accent:#8fb0ee;--line:#33363f}}
 *{box-sizing:border-box}
+.intro{margin:14px 0 20px;max-width:42em}.intro p{margin:0 0 10px}.by{font-size:12.5px;color:var(--sub);margin:4px 0 0}.sum{margin:10px 0 18px;max-width:42em;padding:0 0 0 12px;border-left:2px solid var(--line)}.sum p{margin:0}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 "Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
 .wrap{max-width:44rem;margin:0 auto;padding:1.25rem 1.25rem 4rem}
 header{display:flex;align-items:center;gap:1rem;padding-bottom:.9rem;border-bottom:1px solid var(--line);font-size:.875rem}
@@ -187,6 +196,7 @@ export function buildSeoPages({ root, out, site }) {
   const cat = JSON.parse(fs.readFileSync(path.join(root, 'data', 'catalog.json'), 'utf8'));
   { const sh = fs.readFileSync(path.join(root, 'shell.html'), 'utf8'), a = sh.indexOf('html.sj-boot body>*{'), b = sh.indexOf('</style>', a);
     BOOT_CSS = a > 0 && b > a ? sh.slice(a, b).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '') : 'html.sj-boot body>*{visibility:hidden}'; }
+  const SEO = {}; for (const L of LANGS) SEO[L.ui] = seoOf(root, L.ui);
   const D = {}; for (const L of LANGS) if (L.ui !== 'ko') D[L.ui] = JSON.parse(fs.readFileSync(path.join(root, 'i18n', L.ui + '.json'), 'utf8'));
   for (const L of LANGS) if (L.dir && cat.works[L.dir]) throw new Error(`작품 키 '${L.dir}' 가 언어 주소와 겹칩니다`);
   const tr = (L, ko) => L.ui === 'ko' || ko == null || ko === '' ? ko : (D[L.ui][ko] != null ? D[L.ui][ko] : null);
@@ -232,7 +242,9 @@ export function buildSeoPages({ root, out, site }) {
         if (ko && !firstTr && !analyzed) thin++;
         const langName = ko ? w.langName : safe(L, w.langName);
         const title = ko ? `${label} 원문${firstTr ? '·번역' : ''}${analyzed ? '·단어 분석' : ''} | Unstolen` : (firstTr && s.chTrTitle ? fmt(s.chTrTitle, label, langName) : fmt(s.chTitle, label, langName, analyzed ? s.chGloss : ''));
-        const desc = ko ? (firstTr ? `${label}: ${firstTr}`.slice(0, 120) + '… ' : '') + `${w.langName} 원문${analyzed ? '을 단어별 문법 분석과 함께' : '을'} 읽는 학습 페이지.` : (firstTr ? `“${firstTr.replace(/[,;:.]+$/, '')}…” `.slice(0, 90) : '') + fmt(s.chDesc, label, langName);
+        const sum = ((SEO[L.ui][key] || {}).books || {})[String(n)] || '';
+        const desc0 = ko ? (firstTr ? `${label}: ${firstTr}`.slice(0, 120) + '… ' : '') + `${w.langName} 원문${analyzed ? '을 단어별 문법 분석과 함께' : '을'} 읽는 학습 페이지.` : (firstTr ? `“${firstTr.replace(/[,;:.]+$/, '')}…” `.slice(0, 90) : '') + fmt(s.chDesc, label, langName);
+        const desc = sum ? clip(sum.length < 125 ? sum + ' ' + (ko ? `${w.langName} 원문${firstTr ? '과 번역' : ''}${analyzed ? ', 단어별 문법 분석' : ''}으로 읽기.` : fmt(s.chDesc, label, langName)) : sum) : desc0;
         const lines = rows.map(r => {
           const ref = r.sec != null ? `${ko ? w.title : wn} ${n}.${r.sec}` : (ko || !HANGUL.test(r.ref || '') ? r.ref : `${wn} ${n}.${lineNo(r.ref)}`);
           const wd = r.words.filter(x => x.lemma && gloss(x));
@@ -243,7 +255,7 @@ export function buildSeoPages({ root, out, site }) {
         }).join('\n');
         const up = L.dir ? '../../../' : '../../';
         const ld = { '@context': 'https://schema.org', '@graph': [
-          { '@type': 'Chapter', name: label, position: n, inLanguage: [w.lang, L.hl], isPartOf: { '@type': 'Book', name: wn, ...(w.orig ? { alternateName: w.orig } : {}), inLanguage: w.lang, url: site ? site + '/' + relOf(L, key) : undefined }, url: site ? site + '/' + relOf(L, `${key}/${n}`) : undefined, publisher: { '@type': 'Organization', name: 'Unstolen' } },
+          { '@type': 'Chapter', name: label, position: n, ...(sum ? { description: sum } : {}), inLanguage: [w.lang, L.hl], isPartOf: { '@type': 'Book', name: wn, ...(w.orig ? { alternateName: w.orig } : {}), inLanguage: w.lang, url: site ? site + '/' + relOf(L, key) : undefined }, url: site ? site + '/' + relOf(L, `${key}/${n}`) : undefined, publisher: { '@type': 'Organization', name: 'Unstolen' } },
           { '@type': 'BreadcrumbList', itemListElement: [
             { '@type': 'ListItem', position: 1, name: s.lib, item: site ? site + '/' + relOf(L, 'library') : undefined },
             { '@type': 'ListItem', position: 2, name: wn, item: site ? site + '/' + relOf(L, key) : undefined },
@@ -252,7 +264,7 @@ export function buildSeoPages({ root, out, site }) {
           `<p class="crumb"><a href="../../library/">${esc(s.lib)}</a> › <a href="../">${esc(wn)}</a></p>
 <h1>${esc(label)}</h1>
 <p class="sub">${esc(ko ? [w.langName, w.orig, w.author || w.cat, w.note].filter(Boolean).join(' · ') : subLine(L, w))}</p>
-<a class="open" href="${up}shell.html?lang=${L.ui}#/${esc(key)}/${n}">${esc(ko ? (analyzed ? s.openA : s.open) : s.open)}</a>
+${sum ? `<div class="sum"><p>${esc(sum)}</p><p class="by">${esc(SUM_US[L.ui] || '')}</p></div>\n` : ''}<a class="open" href="${up}shell.html?lang=${L.ui}#/${esc(key)}/${n}">${esc(ko ? (analyzed ? s.openA : s.open) : s.open)}</a>
 ${lines}
 <nav class="pager">${prev ? `<a href="../${prev.c.book}/">← ${esc(ko ? prev.c.book + (w.unit || '권') : unitName(L, w, key, prev.c.book))}</a>` : '<span></span>'}${next ? `<a href="../${next.c.book}/">${esc(ko ? next.c.book + (w.unit || '권') : unitName(L, w, key, next.c.book))} →</a>` : '<span></span>'}</nav>` }));
       }
@@ -263,15 +275,16 @@ ${lines}
       const ko = L.ui === 'ko', s = S[L.ui], wn = workName(L, w), full = FULL.has(L.ui);
       const langName = ko ? w.langName : safe(L, w.langName);
       const up = L.dir ? '../../' : '../';
+      const sx = SEO[L.ui][key] || {}, intro = sx.intro || '', auth = sx.author || (ko ? w.author : safe(L, w.author));
       const href = n => full ? `${n}/` : `${up}shell.html?lang=${L.ui}#/${key}/${n}`;
       write(L, key, page({ L, rel: key, site, alts: workAlts,
         title: fmt(s.workTitle, wn + (w.orig ? ` (${w.orig})` : '')),
-        desc: fmt(s.workDesc, wn, langName, ko ? (w.unit || '권') : '', have.length),
-        ld: { '@context': 'https://schema.org', '@type': 'Book', name: wn, ...(w.orig ? { alternateName: w.orig } : {}), inLanguage: w.lang, url: site ? site + '/' + relOf(L, key) : undefined },
+        desc: intro ? clip(intro.split(/\n\n+/)[0], 180) : fmt(s.workDesc, wn, langName, ko ? (w.unit || '권') : '', have.length),
+        ld: { '@context': 'https://schema.org', '@type': 'Book', name: wn, ...(w.orig ? { alternateName: w.orig } : {}), ...(auth ? { author: { '@type': 'Person', name: auth } } : {}), ...(intro ? { description: clip(intro, 300) } : {}), inLanguage: w.lang, isAccessibleForFree: true, publisher: { '@type': 'Organization', name: 'Unstolen' }, url: site ? site + '/' + relOf(L, key) : undefined },
         body: `<p class="crumb"><a href="../library/">${esc(s.lib)}</a></p>
 <h1>${esc(wn)}</h1>
 <p class="sub">${esc(ko ? [w.langName, w.orig, w.author || w.cat, w.note].filter(Boolean).join(' · ') : subLine(L, w))}</p>
-${s.tapApp ? `<p class="sub">${esc(s.tapApp)}</p>\n` : ''}<a class="open" href="${up}shell.html?lang=${L.ui}#/${esc(key)}/${have[0].c.book}">${esc(s.open)}</a>
+${intro ? `<section class="intro">${intro.split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('')}<p class="by">${esc(BY_US[L.ui])}</p></section>\n` : ''}${s.tapApp ? `<p class="sub">${esc(s.tapApp)}</p>\n` : ''}<a class="open" href="${up}shell.html?lang=${L.ui}#/${esc(key)}/${have[0].c.book}">${esc(s.open)}</a>
 <ul class="grid">${have.map(h => `<li><a href="${href(h.c.book)}" aria-label="${esc(ko ? w.title + ' ' + h.c.book + (w.unit || '권') : wn + ' ' + unitName(L, w, key, h.c.book))}">${h.c.book}</a></li>`).join('')}</ul>` }));
     }
   }
