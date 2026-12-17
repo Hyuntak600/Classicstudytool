@@ -16034,7 +16034,8 @@ function SJ_translitToggle(box, lang, fields) {
   function show(ms) { clearTimeout(timer); tip.hidden = false; ic.setAttribute('aria-expanded', 'true'); timer = setTimeout(hide, ms || 3500); }
   function hide() { clearTimeout(timer); byClick = false; tip.hidden = true; ic.setAttribute('aria-expanded', 'false'); }
   ic.addEventListener('mouseenter', function () { if (!byClick) show(3500); });
-  wrap.addEventListener('mouseleave', function () { clearTimeout(timer); timer = setTimeout(hide, 600); });
+  wrap.addEventListener('pointerleave', function (e) { if (e.pointerType === 'touch') return; clearTimeout(timer); timer = setTimeout(hide, 120); });   // 마우스가 떠나면 바로 닫는다(운영자 2026-12-18: 계속 떠 있어 넘어가기 불편)
+  wrap.addEventListener('focusout', function (e) { if (!wrap.contains(e.relatedTarget)) hide(); });
   tip.addEventListener('mouseenter', function () { clearTimeout(timer); });
   ic.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (byClick && !tip.hidden) { hide(); return; } byClick = true; show(4000); });   // 마우스 올림으로 열린 것은 누르면 그대로 열려 있고, 누름으로 연 것만 다시 누르면 닫힌다
   sw.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); try { localStorage.setItem('sjTranslit:' + lang, tlOn(lang) ? '0' : '1'); } catch (x) {} paint(); show(2500); if (tlOn(lang)) fields.forEach(function (f) { f.dispatchEvent(new Event('blur')); }); });
