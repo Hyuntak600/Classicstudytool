@@ -112,6 +112,8 @@ if (SITE) {
 const FULL_DIRS = new Set(['en']);
 fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n'
   + PLANGS.filter(([, dir]) => !FULL_DIRS.has(dir)).map(([ui, dir]) => `/${dir}/:work/:n/ /shell.html?lang=${ui}#/:work/:n 302\n/${dir}/:work/:n /shell.html?lang=${ui}#/:work/:n 302`).join('\n') + '\n');
+// _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 인라인 스크립트가 많아 아직 넣지 않는다
+fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n');
 fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n' + (SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''));
 
 // Cloudflare 무료 플랜: 배포 1회 파일 20,000개까지

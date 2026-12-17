@@ -6259,7 +6259,7 @@ function closeSheet() {
 
 // 단어 정보 칸에 HTML로 넣는 글: 허용한 짧은 서식(<sup> <sub> <i> <b> <em> <strong> <br>, 속성 없이)만 살리고 나머지 '<'는 글자로 보인다.
 // 가져온 JSON에 든 스크립트가 실행되지 않게 하고(보안 검토 2026-12-17), 통사 표기 '<SUBJ>' '<NP>' 같은 글이 태그로 먹혀 사라지던 것도 보이게 한다.
-const SJ_RICH_FIELDS = ['g', 'lemma', 'pos', 'parse', 'principalParts', 'gloss', 'meaning', 'gloss_kr', 'gloss_en', 'gloss_note', 'syntax', 'background', 'etymology', 'textcrit', 'pinyin', 'hun'];
+const SJ_RICH_FIELDS = ['g', 'lemma', 'pos', 'parse', 'principalParts', 'gloss', 'meaning', 'gloss_kr', 'gloss_en', 'gloss_note', 'syntax', 'background', 'etymology', 'textcrit', 'pinyin', 'hun', 'kr_reading', 'simplified', 'root'];
 function SJ_safeRich(s) { return typeof s === 'string' && s.indexOf('<') >= 0 ? s.replace(/<(?!\/?(?:sup|sub|i|b|em|strong|br)\s*\/?>)/gi, '&lt;') : s; }
 function SJ_safeWord(w) {
   if (!w || typeof w !== 'object') return w;
@@ -7378,16 +7378,17 @@ function renderVocabWordRows(list, workKey, book) {
     const row = document.createElement('div');
     const memorized = isVocabMemorized(workKey, book, item);
     row.className = 'vocab-word-row' + (memorized ? ' memorized' : '');
-    const glossEn = item.gloss_en ? ' <span class="en">(' + item.gloss_en + ')</span>' : '';
+    const sv = SJ_safeWord(item);   // 가져온 단어장의 태그가 실행되지 않게(보안 검토)
+    const glossEn = sv.gloss_en ? ' <span class="en">(' + sv.gloss_en + ')</span>' : '';
     row.innerHTML =
       '<span class="vocab-word-check"></span>' +
       '<span class="vocab-word-num">' + (i + 1) + '</span>' +
       '<button type="button" class="vocab-word-g vocab-word-toggle">' +
-        '<span class="vocab-word-toggle-main"><span class="vocab-word-toggle-icon"></span>' + item.g + '</span>' +
+        '<span class="vocab-word-toggle-main"><span class="vocab-word-toggle-icon"></span>' + sv.g + '</span>' +
         '<span class="vocab-word-ref">' + fmtRef(item.ref, workKey, book) + '</span>' +
       '</button>' +
       '<button type="button" class="vocab-word-gloss vocab-word-toggle">' +
-        '<span class="vocab-word-toggle-icon"></span><span class="vocab-word-toggle-text">' + ((window.UI_LANG || 'ko') !== 'ko' && item.gloss_en ? item.gloss_en : (item.gloss_kr || '') + glossEn) + '</span>' +
+        '<span class="vocab-word-toggle-icon"></span><span class="vocab-word-toggle-text">' + ((window.UI_LANG || 'ko') !== 'ko' && sv.gloss_en ? sv.gloss_en : (sv.gloss_kr || '') + glossEn) + '</span>' +
       '</button>';
     wireMemToggleRow(workKey, book, item, row);
     container.appendChild(row);
@@ -7598,20 +7599,20 @@ function renderFlashModalCard() {
 
   // 시험보기 화면과 같은 방식으로 답을 보여준다: k2g면 뜻도 같이, 문법 분석·주요형·원형이 있으면 같이 보여준다.
   const answerEl = document.getElementById('vocabFlashModalAnswer');
-  let answerHtml = answerText;
+  let answerHtml = SJ_safeRich(answerText);   // 단어장 항목은 가져오기로 들어올 수 있어 태그를 정제한다
   if (s.direction === 'k2g') {
-    answerHtml += '<span class="vocab-flash-modal-parse">뜻 · ' + glossFull + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">뜻 · ' + SJ_safeRich(glossFull) + '</span>';
   }
   if (item.parse) {
-    answerHtml += '<span class="vocab-flash-modal-parse">문법 분석 · ' + gramL(item.parse) + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">문법 분석 · ' + SJ_safeRich(gramL(item.parse)) + '</span>';
   }
   if (item.principalParts) {
-    answerHtml += '<span class="vocab-flash-modal-parse">주요형 · ' + gramL(item.principalParts) + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">주요형 · ' + SJ_safeRich(gramL(item.principalParts)) + '</span>';
   }
   const lemmaText = item.lemma || '';
   const showLemma = lemmaText && lemmaText !== mainText && lemmaText !== answerText;
   if (showLemma) {
-    answerHtml += '<span class="vocab-flash-modal-parse">원형 · ' + lemmaText + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">원형 · ' + SJ_safeRich(lemmaText) + '</span>';
   }
   answerEl.innerHTML = answerHtml;
   answerEl.classList.remove('show');
@@ -7810,8 +7811,8 @@ function renderVocabRangeList() {
       '<input type="checkbox" class="vocab-range-item-check" data-key="' + key + '"' + (checked.has(key) ? ' checked' : '') + '>' +
       '<span class="vocab-range-item-checkmark">✓</span>' +
       '<span class="vocab-range-item-num">' + (i + 1) + '</span>' +
-      '<span class="vocab-range-item-g">' + item.g + '</span>' +
-      '<span class="vocab-range-item-gloss">' + glossFullText(item) + '</span>' +
+      '<span class="vocab-range-item-g">' + SJ_safeRich(item.g) + '</span>' +
+      '<span class="vocab-range-item-gloss">' + SJ_safeRich(glossFullText(item)) + '</span>' +
       '<span class="vocab-range-item-ref">' + (vocabRangePickerState.ctx ? fmtRef(item.ref, vocabRangePickerState.ctx.workKey, vocabRangePickerState.ctx.book) : item.ref) + '</span>';
     container.appendChild(row);
   });
@@ -8390,21 +8391,21 @@ function renderQuizQuestion() {
   document.getElementById('quizCardRef').textContent = fmtRef(w.ref, currentQuiz.workKey, currentQuiz.book);
 
   const answerEl = document.getElementById('quizCardAnswer');
-  let answerHtml = answerText;
+  let answerHtml = SJ_safeRich(answerText);   // 단어장 항목 정제(보안)
   // '그리스어 단어를 입력해보세요'(k2g)·'주요형을 입력해보세요'(pparts) 문제는
   // 정답이 그리스어이므로, 정답을 보여줄 때 뜻과 함께 문제로 나온 단어(w)의 문법 분석도 보여준다.
   if (q.direction === 'k2g' || q.direction === 'pparts') {
-    answerHtml += '<span class="quiz-answer-parse">뜻 · ' + glossFull + '</span>';
+    answerHtml += '<span class="quiz-answer-parse">뜻 · ' + SJ_safeRich(glossFull) + '</span>';
   }
   // '파싱' 문제 자체는 답이 곧 문법 분석 정보이므로 중복해서 보여주지 않는다.
   if (q.direction !== 'parse' && w.parse) {
-    answerHtml += '<span class="quiz-answer-parse">문법 분석 · ' + gramL(w.parse) + '</span>';
+    answerHtml += '<span class="quiz-answer-parse">문법 분석 · ' + SJ_safeRich(gramL(w.parse)) + '</span>';
   }
   // 원형(사전형)이 있고 이미 화면에 표시된 내용과 다르면 항상 같이 보여준다
   const lemmaText = w.lemma || '';
   const showLemma = lemmaText && lemmaText !== mainText && lemmaText !== answerText;
   if (showLemma) {
-    answerHtml += '<span class="quiz-answer-parse">원형 · ' + lemmaText + '</span>';
+    answerHtml += '<span class="quiz-answer-parse">원형 · ' + SJ_safeRich(lemmaText) + '</span>';
   }
   answerEl.innerHTML = answerHtml;
   answerEl.classList.remove('show');
