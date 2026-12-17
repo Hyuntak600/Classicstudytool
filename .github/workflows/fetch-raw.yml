@@ -1,0 +1,43 @@
+# 원문 조사용: 저작권 없는 공개 원문을 받아 'raw-fetch' 가지에만 올린다(main·배포에는 들어가지 않음).
+# 손으로만 돌린다. 받는 곳은 아래 허용 목록의 사이트로 한정한다.
+name: Fetch raw sources
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: '받을 주소, 공백으로 구분 (이름=주소 형식)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: 받기
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          mkdir -p raw && cd raw
+          for pair in $URLS; do
+            name="${pair%%=*}"; url="${pair#*=}"
+            case "$name" in *[!A-Za-z0-9._-]*|'') echo "이름 거부: $name"; exit 1;; esac
+            host=$(printf '%s' "$url" | sed -E 's#^https://([^/]+)/.*#\1#')
+            case "$host" in
+              archive.org|*.archive.org|es.wikisource.org|zh.wikisource.org|la.wikisource.org|www.gutenberg.org|gutenberg.org) ;;
+              *) echo "허용 안 된 곳: $host"; exit 1;;
+            esac
+            curl -sSL --retry 3 -A 'SiteCheck/1.0 (generic client)' -o "$name" "$url" || echo "실패: $name"
+            echo "$name $(wc -c < "$name" 2>/dev/null)"
+          done
+      - name: raw-fetch 가지에 올리기
+        run: |
+          cd raw
+          git init -q -b raw-fetch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "raw fetch"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" raw-fetch
