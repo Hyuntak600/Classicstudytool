@@ -13526,7 +13526,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
   },
   {
     "ref": "Iliad 7.160",
-    "trans": "그들도 생각 깊게 Hector와 맞서려 하지 않았노라.",
+    "trans": "그들도 생각 깊게 헥토르와 맞서려 하지 않았노라.",
     "words": [
       {
         "g": "οὐδ᾽",
@@ -13719,7 +13719,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
   },
   {
     "ref": "Iliad 7.162",
-    "trans": "그중에서도 남들의 왕 Agamemnon이 가장 먼저 우뚝 솟아 일어났고,",
+    "trans": "그중에서도 남들의 왕 아가멤논이 가장 먼저 우뚝 솟아 일어났고,",
     "words": [
       {
         "g": "ὦρτο",
@@ -13805,7 +13805,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
   },
   {
     "ref": "Iliad 7.163",
-    "trans": "그 뒤를 이어 Tydeus의 아들 굳센 Diomedes가 일어났고,",
+    "trans": "그 뒤를 이어 튀데우스의 아들 굳센 디오메데스가 일어났고,",
     "words": [
       {
         "g": "τῷ",
@@ -13973,7 +13973,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
   },
   {
     "ref": "Iliad 7.165",
-    "trans": "그 뒤를 이어 Idomeneus와 Idomeneus의 종자이자",
+    "trans": "그 뒤를 이어 이도메네우스와 이도메네우스의 종자이자",
     "words": [
       {
         "g": "τοῖσι",
@@ -14056,7 +14056,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
   },
   {
     "ref": "Iliad 7.166",
-    "trans": "살인마 Enyalius에 필적하는 Meriones가 일어났더라.",
+    "trans": "살인마 에뉘알리오스에 필적하는 메리오네스가 일어났더라.",
     "words": [
       {
         "g": "Μηριόνης",
