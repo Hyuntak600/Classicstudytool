@@ -18,7 +18,7 @@ const SITE = (process.env.SITE_URL || '').replace(/\/+$/, '');
 
 // 공개할 것: 이 목록에 없는 파일은 올라가지 않는다
 const PAGES = ['shell.html', 'index.html', 'about.html', 'privacy.html', 'contact.html', 'terms.html', 'refund.html', 'security.html'];
-const FILES = ['manifest.json', 'sw.js', 'classics_data_generation_prompt.md', 'policy.css'];   // policy.css: 정책 페이지 공통 스타일   // 규격 파일은 '정보 추가'가 불러 쓴다
+const FILES = ['manifest.json', 'favicon.ico', 'sw.js', 'classics_data_generation_prompt.md', 'policy.css'];   // policy.css: 정책 페이지 공통 스타일   // 규격 파일은 '정보 추가'가 불러 쓴다
 const DIRS = [
   ['data', /\.(js|json)$/i, /(^|\/)\.|\.tmp\.js$|\/_search\.js$/],   // 원문 데이터. 숨김 파일(.cost-ledger 등)·임시 파일·로컬 검색 색인 제외(색인은 아래에서 새로 만든다)
   ['img', /\.(jpe?g|png|webp|svg|gif|ico|js)$/i, null],
@@ -63,6 +63,7 @@ for (const f of POLICY_PAGES) {
       .replace(/href="shell\.html"/g, `href="../shell.html?lang=${ui}"`)
       .replace(/deed\.ko"/g, `deed.${cc}"`)
       .replace('<script src="img/covers/covers.js"></script>', `<script>window.UI_LANG=${JSON.stringify(ui)}</script><script src="../i18n/${ui}.js"></script><script src="../img/covers/covers.js"></script>`)
+      .replace(/(src|href)="img\/(?!covers\/covers\.js)/g, '$1="../img/')
       .replace('</head>', head(dir) + '</head>');
     if (/[가-힣]/.test(s.replace(/<script[\s\S]*?<\/script>|<!--[\s\S]*?-->/g, ''))) policyMiss.add(`${dir}/${f}: 한국어 남음`);
     fs.mkdirSync(path.join(OUT, dir), { recursive: true });
@@ -87,6 +88,7 @@ if (SITE) {
   fix('shell.html', 'href="https://YOUR-DOMAIN.example/shell.html"', `href="${SITE}/shell"`);
   fix('index.html', 'rel="canonical" href="shell.html"', `rel="canonical" href="${SITE}/shell"`);
   fix('shell.html', "var SITE = 'https://YOUR-DOMAIN.example';", `var SITE = '${SITE}';`);
+  fix('shell.html', 'content="https://YOUR-DOMAIN.example/img/og-image.png"', `content="${SITE}/img/og-image.png"`);
   // 사이트맵 3단: sitemap.xml(색인 파일) → sitemap-core.xml(앱·정책·작품 목록·작품 페이지·각 작품 첫 장) + sitemap-chapters.xml(나머지 장).
   // 실제로 만든 정적 페이지만 넣는다. '/'(index.html)는 shell 로 넘기는 페이지라 넣지 않고 /shell 을 넣는다(넘기는 주소는 Search Console 에서 오류로 잡힘)
   const today = new Date().toISOString().slice(0, 10);
@@ -112,6 +114,8 @@ if (SITE) {
 const FULL_DIRS = new Set(['en']);
 fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n'
   + PLANGS.filter(([, dir]) => !FULL_DIRS.has(dir)).map(([ui, dir]) => `/${dir}/:work/:n/ /shell.html?lang=${ui}#/:work/:n 302\n/${dir}/:work/:n /shell.html?lang=${ui}#/:work/:n 302`).join('\n') + '\n');
+// _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 인라인 스크립트가 많아 아직 넣지 않는다
+fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n');
 fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n' + (SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''));
 
 // Cloudflare 무료 플랜: 배포 1회 파일 20,000개까지

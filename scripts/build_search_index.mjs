@@ -43,7 +43,7 @@ export function buildSearchIndex({ root = ROOT, out = root, log = console.log, o
   const DATA = path.join(root, 'data');
   let works = 0, rows = 0, bytes = 0;
   for (const lang of fs.readdirSync(DATA)) {
-    const ld = path.join(DATA, lang); if (!fs.statSync(ld).isDirectory() || lang === 'lexicons') continue;
+    const ld = path.join(DATA, lang); if (!fs.statSync(ld).isDirectory() || lang === 'lexicons' || lang === 'trans') continue;
     for (const work of fs.readdirSync(ld)) {
       const wd = path.join(ld, work); if ((only && lang + '/' + work !== only) || !fs.statSync(wd).isDirectory()) continue;
       const files = fs.readdirSync(wd).filter(f => /^data-(book|lines)[A-Za-z]+\d*\.js$/.test(f));

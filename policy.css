@@ -1,9 +1,9 @@
 /* 정책 페이지 6종(about·privacy·contact·terms·refund·security)과 언어판 공통 스타일. 색·글꼴은 앱(shell.html)과 같게:
-   배경 #fafaf8, 글자 #1b1d23, 강조 #2f5aa0, 제목은 EB Garamond(한글은 Noto Serif KR), 본문은 Noto Sans KR */
-:root{--bg:#fafaf8;--bg-alt:#f2f2ee;--text:#1b1d23;--sub:#555a67;--faint:#7d828e;--accent:#2f5aa0;--line:#dcdcd5;
+   배경 #faf8f3, 글자 #2B2119(먹빛), 강조 #2F4699(청금석), 제목은 EB Garamond(한글은 Noto Serif KR), 본문은 Noto Sans KR */
+:root{--bg:#faf8f3;--bg-alt:#f2eee5;--text:#2B2119;--sub:#5a4c3c;--faint:#76664f;--accent:#2F4699;--line:#ddd5c6;
   --serif:"EB Garamond","Noto Serif KR","Noto Serif TC",Georgia,serif;
   --sans:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--bg:#141519;--bg-alt:#1c1d22;--text:#e9e9e6;--sub:#a6aab5;--faint:#7f8390;--accent:#93b2ec;--line:#30333b}}
+@media(prefers-color-scheme:dark){:root{--bg:#14120f;--bg-alt:#1a1713;--text:#EDE2CB;--sub:#B5A68A;--faint:#9a8c74;--accent:#93A6E6;--line:#3a342a}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty;-webkit-font-smoothing:antialiased}
@@ -14,6 +14,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .bar{border-bottom:1px solid var(--line)}
 .bar-in{max-width:40rem;margin:0 auto;min-height:64px;padding:0 1.25rem;display:flex;align-items:center;gap:.25rem 1.25rem;flex-wrap:wrap}
 .brand{font:600 21px/1 var(--serif);color:var(--text);text-decoration:none;margin-right:auto;padding:.75rem 0}
+.brand img{display:block;height:25px;width:auto}
 .bar nav{display:flex;gap:1.25rem}
 .bar nav a{color:var(--sub);text-decoration:none;font-size:.9375rem;padding:.75rem 0}
 .bar nav a:hover{color:var(--text)}
