@@ -10380,10 +10380,10 @@ function chLabel(viewId) { const h = document.querySelector('#' + viewId + ' h1'
        { from: 1,   to: 118, img: 'img/iliad6a.jpg', cap: '<b>제목</b>…' },
        { from: 119, to: 236, img: 'img/iliad6b.jpg', cap: '<b>제목</b>…' } ] } */
 const GALLERY = {
-  'view-iliad1': { img: 'img/iliad1.jpg',
+  'view-iliad1': { img: 'img/iliad1.webp',
     cap: '<b>아가멤논과 아킬레우스의 다툼</b><em>The Quarrel between Agamemnon and Achilles</em><br>Giovanni Battista Gaulli (일 바치치오)<br>보베 우아즈 박물관' },
   'view-iliad24': { img: 'img/iliad24.jpg',
-    cap: '<b>일리아드 24권</b>' },
+    cap: '<b>프리아모스, 아킬레우스에게 헥토르의 시신을 청하다</b><em>Priam Begging Achilles for the Body of Hector</em><br>Alexander Ivanov · 1824<small>출처: Wikimedia Commons (퍼블릭 도메인)</small>' },
   'view-iliad6': { img: 'img/iliad6.jpg',
     cap: '<b>헥토르와 안드로마케, 아스티아낙스의 작별</b><em>The Farewell of Hector to Andromache and Astyanax</em><br>Carl Friedrich Deckler (1838–1918)<br>1918년 이전 · 소장처 미상<small>출처: Wikimedia Commons (퍼블릭 도메인)</small>' },
   'view-genesis1': { img: 'img/genesis1.jpg',
@@ -10573,7 +10573,7 @@ function updateBgArt() {
     if (!g.ratio) {
       const im = new Image();
       im.onload = () => { g.ratio = im.naturalHeight / im.naturalWidth; updateBgArt(); };
-      im.onerror = () => { g.missing = true; bgKey = ''; updateBgArt(); };
+      im.onerror = () => { g.missing = true; bgKey = ''; i.style.backgroundImage = 'none'; updateBgArt(); };   // 파일이 없으면 앞 권 그림이 남지 않게 비운다
       im.src = g.img;
     }
   }
@@ -10647,7 +10647,7 @@ window.addEventListener('resize', updateBgArt);
   const PRESETS = [
     { id: 'creation-adam', img: 'img/genesis1.jpg', title: '아담의 창조', by: '미켈란젤로 · 1512',
       cap: '<b>아담의 창조</b><em>Creazione di Adamo</em><br>Michelangelo Buonarroti · 1512년경 · 프레스코<br>시스티나 성당 천장, 바티칸 시국<small>출처: Wikimedia Commons (퍼블릭 도메인)</small>' },
-    { id: 'quarrel-agamemnon', img: 'img/iliad1.jpg', title: '아가멤논과 아킬레우스의 다툼', by: '바치치오',
+    { id: 'quarrel-agamemnon', img: 'img/iliad1.webp', title: '아가멤논과 아킬레우스의 다툼', by: '바치치오',
       cap: '<b>아가멤논과 아킬레우스의 다툼</b><em>The Quarrel between Agamemnon and Achilles</em><br>Giovanni Battista Gaulli (일 바치치오)<br>보베 우아즈 박물관' },
     { id: 'priam-achilles', img: 'img/iliad24.jpg', title: '프리아모스와 아킬레우스', by: '알렉산드르 이바노프 · 1824',
       cap: '<b>프리아모스, 아킬레우스에게 헥토르의 시신을 청하다</b><em>Priam Begging Achilles for the Body of Hector</em><br>Alexander Ivanov · 1824<small>출처: Wikimedia Commons (퍼블릭 도메인)</small>' },
