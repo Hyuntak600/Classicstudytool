@@ -6259,6 +6259,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
   blockEl.querySelectorAll('.greek-word').forEach(s => s.classList.remove('active'));
   if (el) el.classList.add('active');
 
+  const text = escHtml; // 가져온 단어 필드는 마크업이 아니라 텍스트로 표시한다.
   let html;
   if (w.background) {
     const isSanguo = vocabCtx && HAN_KEYS.has(vocabCtx.workKey);
@@ -6271,51 +6272,51 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
     const originVal = hasValidPParts ? w.principalParts : (w.root ? w.root : w.lemma);
     const showOrigin = !isSanguo || hasValidPParts || w.root;
     html =
-      '<p class="word-greek">' + w.g + '</p>' +
+      '<p class="word-greek">' + text(w.g) + '</p>' +
       '<div class="pos-vocab-row">' +
-      '<p class="pos-tag">' + w.pos + '</p>' +
+      '<p class="pos-tag">' + text(w.pos) + '</p>' +
       '<div class="vocab-actions"><button class="vocab-save-btn" type="button"></button></div>' +
       '</div>' +
-      (showOrigin ? '<p class="field-label">' + originLabel + '</p><p class="field-val">' + originVal + '</p>' : '') +
-      (w.root ? '<p class="field-label">원형</p><p class="field-val">' + w.lemma + '</p>' : '') +
-      (w.parse ? '<p class="field-label">형태 분석</p><p class="field-val">' + w.parse + '</p>' : '') +
+      (showOrigin ? '<p class="field-label">' + originLabel + '</p><p class="field-val">' + text(originVal) + '</p>' : '') +
+      (w.root ? '<p class="field-label">원형</p><p class="field-val">' + text(w.lemma) + '</p>' : '') +
+      (w.parse ? '<p class="field-label">형태 분석</p><p class="field-val">' + text(w.parse) + '</p>' : '') +
       (w.meaning !== undefined
-        ? '<p class="field-label">뜻</p><p class="field-val">' + w.meaning + '</p>'
-        : '<p class="field-label">뜻</p><p class="field-val">' + w.gloss_kr + ' <span class="en">(' + w.gloss_en + ')</span></p>') +
+        ? '<p class="field-label">뜻</p><p class="field-val">' + text(w.meaning) + '</p>'
+        : '<p class="field-label">뜻</p><p class="field-val">' + text(w.gloss_kr) + ' <span class="en">(' + text(w.gloss_en) + ')</span></p>') +
       '<p class="field-label">문장 속 역할</p>' +
-      '<p class="field-val">' + w.syntax + '</p>' +
-      (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
-      (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
-      (w.simplified ? '<p class="field-label">간체자</p><p class="field-val">' + w.simplified + '</p>' : '') +
+      '<p class="field-val">' + text(w.syntax) + '</p>' +
+      (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + text(w.pinyin) + '</p>' : '') +
+      (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + text(w.kr_reading) + '</p>' : '') +
+      (w.simplified ? '<p class="field-label">간체자</p><p class="field-val">' + text(w.simplified) + '</p>' : '') +
       '<p class="field-label">배경</p>' +
-      '<p class="field-val bg">' + w.background + '</p>';
+      '<p class="field-val bg">' + text(w.background) + '</p>';
     if (w.etymology) {
       html +=
         '<p class="field-label">어원</p>' +
-        '<p class="field-val bg">' + w.etymology + '</p>';
+        '<p class="field-val bg">' + text(w.etymology) + '</p>';
     }
     if (w.freq_prose !== undefined) {
       html +=
         '<p class="field-label">그리스 산문 전체 사용 빈도(추정)</p>' +
-        '<p class="field-val">' + w.freq_prose.toLocaleString() + '회</p>';
+        '<p class="field-val">' + text(w.freq_prose.toLocaleString()) + '회</p>';
     }
   } else {
     html =
-      '<p class="word-greek">' + w.g + '</p>' +
+      '<p class="word-greek">' + text(w.g) + '</p>' +
       '<div class="pos-vocab-row">' +
-      (w.lemma || w.pos ? '<p class="meta">기본형: ' + (w.lemma || '-') + ' · ' + (w.pos || '-') + '</p>' : '') +
+      (w.lemma || w.pos ? '<p class="meta">기본형: ' + text(w.lemma || '-') + ' · ' + text(w.pos || '-') + '</p>' : '') +
       '<div class="vocab-actions"><button class="vocab-save-btn" type="button"></button></div>' +
       '</div>' +
-      (w.parse ? '<p class="meta">' + w.parse + '</p>' : '') +
-      '<p class="gloss">' + (w.gloss !== undefined ? w.gloss : (w.meaning !== undefined ? w.meaning : (w.gloss_kr || '') + (w.gloss_en ? ' (' + w.gloss_en + ')' : ''))) + '</p>' +
-      (w.syntax ? '<p class="field-label">문장 속 역할</p><p class="field-val">' + w.syntax + '</p>' : '') +
-      (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
-      (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
-      (w.simplified ? '<p class="field-label">간체자</p><p class="field-val">' + w.simplified + '</p>' : '');
+      (w.parse ? '<p class="meta">' + text(w.parse) + '</p>' : '') +
+      '<p class="gloss">' + text(w.gloss !== undefined ? w.gloss : (w.meaning !== undefined ? w.meaning : (w.gloss_kr || '') + (w.gloss_en ? ' (' + w.gloss_en + ')' : ''))) + '</p>' +
+      (w.syntax ? '<p class="field-label">문장 속 역할</p><p class="field-val">' + text(w.syntax) + '</p>' : '') +
+      (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + text(w.pinyin) + '</p>' : '') +
+      (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + text(w.kr_reading) + '</p>' : '') +
+      (w.simplified ? '<p class="field-label">간체자</p><p class="field-val">' + text(w.simplified) + '</p>' : '');
     if (w.etymology) {
       html +=
         '<p class="field-label">어원</p>' +
-        '<p class="field-val bg">' + w.etymology + '</p>';
+        '<p class="field-val bg">' + text(w.etymology) + '</p>';
     }
   }
 
