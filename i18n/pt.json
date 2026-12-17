@@ -2151,4 +2151,7 @@
 "전체로 연습":"Praticar todas",
 "이 권은 아직 원문 데이터가 준비 중이에요.":"O texto deste livro ainda não está pronto.",
 "원문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.":"Não foi possível carregar o texto. Verifique sua conexão.",
-"다시 시도":"Tentar de novo"}
+"다시 시도":"Tentar de novo",
+"행 바로가기":"Ir para a linha",
+"{0}행으로 가기":"Ir para a linha {0}",
+"UnifrakturMaguntia (중세 고딕체)":"UnifrakturMaguntia (gótica medieval)"}

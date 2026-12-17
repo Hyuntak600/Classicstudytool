@@ -664,7 +664,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     transition: background var(--dur-press) var(--ease-mac), color var(--dur-press) var(--ease-mac);
   }
   .jump-nav button:hover { background: var(--accent-light); color: var(--accent-dark); }
-  .jump-nav button.active { background: var(--accent); color: #fff; }
+  .jump-nav button.active { background: var(--accent); color: var(--on-accent); }
   @media (max-width: 640px) {
     .jump-nav { right: 4px; padding: 6px 3px; gap: 2px; max-height: 60vh; }
     .jump-nav button { font-size: 9.5px; padding: 2px 4px; }
@@ -691,7 +691,9 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   }
   .greek-line:hover { border-color: var(--accent-light); box-shadow: var(--shadow-md); }
   #view-meta1 .greek-line, #view-meta1 .info-panel .word-greek,
-  :is(#view-meta14,.lat-view) .greek-line, :is(#view-meta14,.lat-view) .info-panel .word-greek { font-family: "UnifrakturMaguntia", "MedievalSharp", var(--serif); font-style: normal; font-size: 28px; letter-spacing: 0.01em; }
+  :is(#view-meta14,.lat-view) .greek-line, :is(#view-meta14,.lat-view) .info-panel .word-greek { font-family: "EB Garamond", var(--serif); font-style: normal; font-size: 27px; letter-spacing: 0; }
+  /* 라틴어 기본은 EB Garamond(로마 시대 글에 중세 독일 활자는 맞지 않음, AI 티 감사 3-18). 프락투어는 고르면 쓴다 */
+  .lfont-fraktur .greek-line, .lfont-fraktur .info-panel .word-greek { font-family: "UnifrakturMaguntia", "MedievalSharp", var(--serif) !important; font-size: 28px; letter-spacing: 0.01em; }
   :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .info-panel .word-greek { font-family: "Noto Serif SC", "Noto Serif TC", var(--serif); font-style: normal; font-size: 27px; letter-spacing: 0; line-height: 2.3; }
   /* 한자는 원래 띄어쓰기 없이 죽 이어지는 글이므로, 다른 작품처럼 단어마다 여백을 두지 않고
      붙여서 흐르게 하되, 클릭 가능한 단위 표시는 다른 작품과 동일하게 점선 밑줄로 보여준다. */
@@ -881,7 +883,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .controls-row button:active { transform: translateY(0) scale(0.96); }
   .controls-row button.active {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: white;
+    color: var(--on-accent);
     border-color: transparent;
     box-shadow: 0 3px 8px -3px color-mix(in srgb, var(--accent) 60%, transparent);
   }
@@ -1007,7 +1009,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .vocab-save-btn:active { transform: scale(0.96); }
   .vocab-save-btn.saved {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border-color: transparent;
   }
 
@@ -1226,7 +1228,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     align-items: center;
     gap: 6px;
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border: none;
     border-radius: 999px;
     padding: 8px 18px;
@@ -1479,7 +1481,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .vocab-flash-modal-nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
   .vocab-flash-modal-nav-btn.primary {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border-color: transparent;
   }
   .vocab-flash-modal-done {
@@ -1502,7 +1504,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     align-items: center;
     gap: 6px;
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border: none;
     border-radius: 999px;
     padding: 9px 18px;
@@ -1578,13 +1580,13 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .quiz-dir-btn:hover { border-color: var(--accent); color: var(--accent-dark); }
   .quiz-dir-btn.active {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border-color: transparent;
   }
   .quiz-start-btn {
     width: 100%;
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border: none;
     border-radius: var(--radius-sm);
     padding: 13px;
@@ -2069,7 +2071,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .quiz-result-actions { display: flex; gap: 10px; justify-content: center; }
   .quiz-result-actions button {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border: none;
     border-radius: 999px;
     padding: 11px 22px;
@@ -2125,15 +2127,22 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .my-trans-box textarea:focus { outline: none; border-color: var(--accent); background: var(--card-bg); }
   .my-trans-actions { display: flex; align-items: center; gap: 10px; margin-top: 8px; height: 18px; }
   .my-trans-status { font-size: 11.5px; line-height: 18px; color: var(--accent); font-weight: 500; }
-  #topInfoIliad, #topInfoMeta, #topInfoIliad6, #topInfoIliad24, #topInfoMeta14, #topInfoGenesis1 {
-    font-size: 12.5px;
+  /* '맨 위로'는 진짜 버튼(키보드·화면낭독기로도 누름). 작품마다 id 를 나열하지 않고 클래스 하나로 */
+  .sj-top-btn {
+    display: block;
+    margin: 40px auto 4px;
+    padding: 8px 14px;
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 13px;
     color: var(--text-faint);
-    text-align: center;
-    margin: 40px 0 4px;
     cursor: pointer;
     transition: color var(--dur-press) var(--ease-mac);
   }
-  #topInfoIliad:hover, #topInfoMeta:hover, #topInfoIliad6:hover, #topInfoIliad24:hover, #topInfoMeta14:hover, #topInfoGenesis1:hover { color: var(--accent); }
+  .sj-top-btn:hover { color: var(--accent); }
+  .sj-top-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   /* 작품별 테마 색 */
   #view-iliad1, :is(#view-iliad6,.gnt-view), #view-iliad24 { --accent: #b3903f; --accent-dark: #8a6a26; --accent-light: #f7edd2; --accent-2: #d8bd77; --border: #e6ddc4; --border-soft: #efe9d8; }
@@ -2288,7 +2297,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .mac-tile:hover { background: color-mix(in srgb, var(--text-faint) 28%, transparent); color: var(--text-main); }
   .mac-tile:active { transform: scale(0.94); }
   .mac-tile.ready {
-    color: #fff; font-size: 16px; font-weight: 700;
+    color: var(--on-accent); font-size: 16px; font-weight: 700;
     background: linear-gradient(180deg, color-mix(in srgb, var(--accent-2) 80%, #fff), var(--accent));
     box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.55), inset 0 -0.5px 0 rgba(0, 0, 0, 0.14), 0 1px 3px rgba(0, 0, 0, 0.2);
     text-shadow: 0 0.5px 1px rgba(0, 0, 0, 0.22);
@@ -2319,7 +2328,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .vocab-work-item:hover, .vocab-chapter-item:hover { background: var(--bg-alt); transform: none; box-shadow: none; }
   .vocab-backup-btn, .vocab-words-filter-btn, .vocab-flash-select, .vocab-range-btn, .vocab-save-btn { border: none; border-radius: 8px; background: color-mix(in srgb, var(--text-faint) 16%, transparent); }
   .vocab-backup-btn:hover, .vocab-words-filter-btn:hover, .vocab-flash-select:hover, .vocab-range-btn:hover { background: color-mix(in srgb, var(--text-faint) 28%, transparent); }
-  .vocab-words-filter-btn.active { background: var(--accent); color: #fff; }
+  .vocab-words-filter-btn.active { background: var(--accent); color: var(--on-accent); }
   .vocab-flash-start-btn, .vocab-quiz-btn { border: none; border-radius: 8px; color: #fff; background: linear-gradient(180deg, color-mix(in srgb, var(--accent-2) 80%, #fff), var(--accent)); box-shadow: inset 0 0.5px 0 rgba(255,255,255,.55), 0 1px 3px rgba(0,0,0,.2); }
   .vocab-search-input { border-radius: 8px; }
   .info-panel-inner { border-radius: 12px; border: 0.5px solid var(--border); }
@@ -2975,7 +2984,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .mac-dd-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .mac-dd-h { flex: none; font-size: 11.5px; opacity: .65; }
   .mac-dd-item.sel::before { content: "✓"; position: absolute; left: 8px; top: 50%; transform: translateY(-50%); font-size: 12px; font-weight: 700; }
-  .mac-dd-item.hi { color: #fff; background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000)); }
+  .mac-dd-item.hi { color: var(--on-accent); background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000)); }
   :root[data-theme="dark"] .mac-dd-item.hi { color: #1d1409; background: var(--accent-2); }
   .mac-dd-item.dis { opacity: .4; }
   .mac-dd-grp { padding: 7px 12px 3px; font-family: var(--sans); font-size: 11.5px; font-weight: 600; color: var(--text-faint); }
@@ -3399,7 +3408,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .mac-ng-cell.cur { box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 65%, transparent); }
   .mac-ng-cell.hi { outline: 2px solid var(--accent); outline-offset: 1px; }
   .mac-ng-cell.sel, .mac-ng-cell.sel:hover {
-    color: #fff; border-color: transparent;
+    color: var(--on-accent); border-color: transparent;
     background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000));
   }
   .mac-ng-cell.sel::after { background: #fff; }
@@ -3411,7 +3420,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .mac-ng-count b { color: var(--text-main); }
   .mac-ng-foot button { height: 30px; padding: 0 13px; border-radius: 8px; cursor: pointer; font: 600 12.5px var(--sans); color: var(--text-main); background: var(--card-bg); border: 1px solid var(--border); }
   .mac-ng-foot button:hover:not(:disabled) { border-color: var(--accent); }
-  .mac-ng-foot button.go { color: #fff; border-color: transparent; background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000)); }
+  .mac-ng-foot button.go { color: var(--on-accent); border-color: transparent; background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000)); }
   :root[data-theme="dark"] .mac-ng-foot button.go { color: #1d1409; background: linear-gradient(180deg, var(--accent-2), var(--accent)); }
   .mac-ng-foot button:disabled { opacity: .45; cursor: default; }
   @media (max-width: 640px) {
@@ -4600,7 +4609,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerIliad"></div>
 
-  <p id="topInfoIliad">↑ 맨 위로</p>
+  <button type="button" id="topInfoIliad" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 일리아드 6권 화면 ================= -->
@@ -4639,7 +4648,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerIliad6"></div>
 
-  <p id="topInfoIliad6">↑ 맨 위로</p>
+  <button type="button" id="topInfoIliad6" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 일리아드 24권 화면 ================= -->
@@ -4678,7 +4687,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerIliad24"></div>
 
-  <p id="topInfoIliad24">↑ 맨 위로</p>
+  <button type="button" id="topInfoIliad24" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 변신 이야기 1권 화면 ================= -->
@@ -4698,7 +4707,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
         <div class="latin-font-select-wrap">
       <label for="latinFontSelect1">글꼴</label>
       <select id="latinFontSelect1">
-        <option value="default">UnifrakturMaguntia (고딕체, 기본)</option>
+        <option value="default">EB Garamond (기본)</option>
+        <option value="fraktur">UnifrakturMaguntia (중세 고딕체)</option>
         <option value="cinzel">Cinzel (로마 비문체)</option>
         <option value="fell">IM Fell English (고체 활자체)</option>
         <option value="cormorant">Cormorant Garamond (우아한 세리프)</option>
@@ -4716,7 +4726,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerMeta"></div>
 
-  <p id="topInfoMeta">↑ 맨 위로</p>
+  <button type="button" id="topInfoMeta" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 변신 이야기 14권 화면 ================= -->
@@ -4736,7 +4746,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
         <div class="latin-font-select-wrap">
       <label for="latinFontSelect14">글꼴</label>
       <select id="latinFontSelect14">
-        <option value="default">UnifrakturMaguntia (고딕체, 기본)</option>
+        <option value="default">EB Garamond (기본)</option>
+        <option value="fraktur">UnifrakturMaguntia (중세 고딕체)</option>
         <option value="cinzel">Cinzel (로마 비문체)</option>
         <option value="fell">IM Fell English (고체 활자체)</option>
         <option value="cormorant">Cormorant Garamond (우아한 세리프)</option>
@@ -4754,7 +4765,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerMeta14"></div>
 
-  <p id="topInfoMeta14">↑ 맨 위로</p>
+  <button type="button" id="topInfoMeta14" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 창세기 1장 화면 ================= -->
@@ -4792,7 +4803,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerGenesis1"></div>
 
-  <p id="topInfoGenesis1">↑ 맨 위로</p>
+  <button type="button" id="topInfoGenesis1" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 엘 시드 제1 칸타르 화면 ================= -->
@@ -4812,7 +4823,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
         <div class="latin-font-select-wrap">
       <label for="latinFontSelectCid1">글꼴</label>
       <select id="latinFontSelectCid1">
-        <option value="default">UnifrakturMaguntia (고딕체, 기본)</option>
+        <option value="default">EB Garamond (기본)</option>
+        <option value="fraktur">UnifrakturMaguntia (중세 고딕체)</option>
         <option value="cinzel">Cinzel (로마 비문체)</option>
         <option value="fell">IM Fell English (고체 활자체)</option>
         <option value="cormorant">Cormorant Garamond (우아한 세리프)</option>
@@ -4830,7 +4842,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerCid1"></div>
 
-  <p id="topInfoCid1">↑ 맨 위로</p>
+  <button type="button" id="topInfoCid1" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 우스 루지아다스 제1권 화면 ================= -->
@@ -4850,7 +4862,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
         <div class="latin-font-select-wrap">
       <label for="latinFontSelectLusiadas1">글꼴</label>
       <select id="latinFontSelectLusiadas1">
-        <option value="default">UnifrakturMaguntia (고딕체, 기본)</option>
+        <option value="default">EB Garamond (기본)</option>
+        <option value="fraktur">UnifrakturMaguntia (중세 고딕체)</option>
         <option value="cinzel">Cinzel (로마 비문체)</option>
         <option value="fell">IM Fell English (고체 활자체)</option>
         <option value="cormorant">Cormorant Garamond (우아한 세리프)</option>
@@ -4868,7 +4881,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerLusiadas1"></div>
 
-  <p id="topInfoLusiadas1">↑ 맨 위로</p>
+  <button type="button" id="topInfoLusiadas1" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 삼국지연의 제1회 화면 ================= -->
@@ -4904,7 +4917,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerSanguo1"></div>
 
-  <p id="topInfoSanguo1">↑ 맨 위로</p>
+  <button type="button" id="topInfoSanguo1" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 단어장: 작품 목록 화면 ================= -->
@@ -6654,6 +6667,7 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
   const nav = document.createElement('div');
   nav.className = 'jump-nav';
   nav.dataset.for = containerId;
+  nav.setAttribute('role', 'navigation'); nav.setAttribute('aria-label', window.SJ_t ? SJ_t('행 바로가기') : '행 바로가기');
 
   // '#' 번호 입력 칸은 뺐다(운영자, 2026-12-17). 숫자 바만 둔다.
 
@@ -6667,6 +6681,7 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
     const ln = refLineNo(linesArr[idx] && linesArr[idx].ref);
     btn.textContent = isNaN(ln) ? String(idx + 1) : rowLabel(workKey, ln, book);
     if (linesArr[idx] && linesArr[idx].ref) btn.title = fmtRef(linesArr[idx].ref, workKey, book);
+    btn.setAttribute('aria-label', window.SJ_f ? SJ_f('{0}행으로 가기', btn.textContent) : btn.textContent + '행으로 가기');
     btn.addEventListener('click', () => window.__jumpTo(containerId, idx));
     nav.appendChild(btn);
     buttons.push({ idx, btn });
@@ -6678,6 +6693,7 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
     const lastRef = linesArr[lastIdx] && linesArr[lastIdx].ref, lastNo = refLineNo(lastRef);
     endBtn.textContent = isNaN(lastNo) ? String(lastIdx + 1) : rowLabel(workKey, lastNo, book);
     if (lastRef) endBtn.title = fmtRef(lastRef, workKey, book);
+    endBtn.setAttribute('aria-label', window.SJ_f ? SJ_f('{0}행으로 가기', endBtn.textContent) : endBtn.textContent + '행으로 가기');
     endBtn.addEventListener('click', () => window.__jumpTo(containerId, lastIdx));
     nav.appendChild(endBtn);
   }
@@ -6797,7 +6813,7 @@ function setupHebrewFontSelect(selectId, viewId) {
 
 /* ---------- 일리아드/변신 이야기: 그리스어·라틴어 글꼴 선택 ---------- */
 const GREEK_FONT_CLASSES = ['gfont-cardo', 'gfont-gentium', 'gfont-cormorant', 'gfont-oldstandard', 'gfont-alegreya', 'gfont-didot', 'gfont-neohellenic', 'gfont-tinos', 'gfont-notoserif', 'gfont-alegreyaitalic'];
-const LATIN_FONT_CLASSES = ['lfont-cinzel', 'lfont-fell', 'lfont-cormorant', 'lfont-garamond', 'lfont-oldstandard', 'lfont-marcellus', 'lfont-uncial', 'lfont-playfair', 'lfont-cursive'];
+const LATIN_FONT_CLASSES = ['lfont-fraktur', 'lfont-cinzel', 'lfont-fell', 'lfont-cormorant', 'lfont-garamond', 'lfont-oldstandard', 'lfont-marcellus', 'lfont-uncial', 'lfont-playfair', 'lfont-cursive'];
 const CHINESE_FONT_CLASSES = ['cfont-notots', 'cfont-zcoolxiaowei', 'cfont-mashan', 'cfont-zhimangxing', 'cfont-longcang', 'cfont-liujian', 'cfont-zcoolqingke'];
 function setupScriptFontSelect(selectId, viewId, classes, prefix, storageKey) {
   const select = document.getElementById(selectId);
@@ -10703,7 +10719,7 @@ window.addEventListener('resize', updateBgArt);
       '.ag-c{position:relative;height:30px;padding:0;border:1.5px solid var(--border);border-radius:6px;background:var(--card-bg);color:var(--text-main);font:600 11.5px var(--sans);cursor:pointer;-webkit-tap-highlight-color:transparent}' +
       '.ag-c.has{background:hsl(var(--h) 55% 52% / .30);border-color:hsl(var(--h) 55% 42%)}' +
       '.ag-c.has::after{content:"";position:absolute;top:2px;right:2px;width:5px;height:5px;border-radius:50%;background:hsl(var(--h) 60% 40%)}' +
-      '.ag-c.sel{background:var(--accent);border-color:var(--accent-dark);color:#fff}' +
+      '.ag-c.sel{background:var(--accent);border-color:var(--accent-dark);color: var(--on-accent)}' +
       '.ag-c.pend{outline:2.5px dashed var(--accent-dark);outline-offset:1px;background:var(--accent-light)}' +
       '.ag-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}' +
       '.ag-chips:empty{display:none}' +
@@ -10721,7 +10737,7 @@ window.addEventListener('resize', updateBgArt);
       '.ag-pb img{display:block;width:100%;height:84px;object-fit:cover;transition:opacity .15s}' +
       '.ag-pt{display:block;padding:5px 8px;font-size:11.5px;line-height:1.35;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
       '.ag-pic.on .ag-pt{font-weight:700;color:var(--text-main)}' +
-      '.ag-ck{display:none;position:absolute;left:6px;top:6px;padding:2px 8px;border-radius:999px;background:var(--accent);color:#fff;font:700 11px var(--sans);pointer-events:none}' +
+      '.ag-ck{display:none;position:absolute;left:6px;top:6px;padding:2px 8px;border-radius:999px;background:var(--accent);color: var(--on-accent);font:700 11px var(--sans);pointer-events:none}' +
       '.ag-pic.on .ag-ck{display:block}' +
       '.ag-dot{position:absolute;right:6px;bottom:32px;width:11px;height:11px;border-radius:50%;border:1.5px solid #fff;pointer-events:none}' +
       '.ag-pd{position:absolute;top:4px;right:4px;width:22px;height:22px;border:0;border-radius:50%;cursor:pointer;background:rgba(0,0,0,.55);color:#fff;font-size:11px}' +
@@ -10749,7 +10765,7 @@ window.addEventListener('resize', updateBgArt);
       '.ap-l{display:block;font-size:11.5px;line-height:1.3;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
       '.ap-t.on .ap-img{box-shadow:0 0 0 2px var(--accent)}' +
       '.ap-t.on .ap-l{color:var(--text-main);font-weight:600}' +
-      '.ap-t.on .ap-img::after{content:"✓";position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:var(--accent);color:#fff;font:700 11px/18px var(--sans);text-align:center}' +
+      '.ap-t.on .ap-img::after{content:"✓";position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:var(--accent);color: var(--on-accent);font:700 11px/18px var(--sans);text-align:center}' +
       '.ap-b:focus-visible .ap-img{outline:2px solid var(--accent);outline-offset:2px}' +
       '.ap-b:hover .ap-img img{filter:brightness(1.06)}' +
       '.ap-file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}' +
@@ -14572,13 +14588,13 @@ if ('serviceWorker' in navigator) {
 .sj-st{font-size:.8rem;color:var(--text-sub);margin:6px 0 0;min-height:1.1em}.sj-anki{display:block;margin-top:8px}
 .sj-obj-head{margin:10px 0 2px;font-size:.72rem;letter-spacing:.04em;color:var(--text-faint);text-transform:uppercase}
 .sj-ai-box{margin-top:14px;padding:10px 12px 12px;border:1px dashed var(--accent-2);background:var(--accent-light);border-radius:var(--radius-sm)}
-.sj-ai-head{font-size:.78rem;color:var(--accent-dark);margin-bottom:4px}.sj-ai-badge{background:var(--accent);color:#fff;border-radius:6px;padding:1px 7px;font-weight:700;margin-right:4px}
+.sj-ai-head{font-size:.78rem;color:var(--accent-dark);margin-bottom:4px}.sj-ai-badge{background:var(--accent);color: var(--on-accent);border-radius:6px;padding:1px 7px;font-weight:700;margin-right:4px}
 .sj-sec.mine .field-val{border-left:3px solid var(--ok);padding-left:8px}.sj-mine-tag{font-size:.7rem;background:var(--ok-light);color:var(--ok);border-radius:6px;padding:1px 6px}
 .sj-ov-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:2px 0 6px}.sj-link{border:0;background:none;color:var(--accent-dark);font-size:.78rem;cursor:pointer;text-decoration:underline;padding:0}
 .sj-ov-ta{width:100%;box-sizing:border-box;border:1px solid var(--border);border-radius:8px;padding:6px;font:inherit;background:var(--card-bg);color:var(--text-main)}
 .sj-foot-nav{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:10px 0}.sj-foot-nav a{color:var(--accent-dark)}
 .sj-foot-ai{font-size:.78rem;color:var(--text-sub);max-width:560px;margin:6px auto}
-.sj-kofi{display:inline-block;margin:10px 0;padding:8px 18px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.sj-kofi{display:inline-block;margin:10px 0;padding:8px 18px;border-radius:999px;background:var(--accent);color: var(--on-accent);text-decoration:none;font-weight:600}
 .sj-books{max-width:620px;margin:8px auto;text-align:left;font-size:.85rem}.sj-books summary{cursor:pointer;text-align:center;color:var(--text-sub)}
 .sj-bk{margin-top:10px}.sj-bk ul{margin:4px 0 0 18px;padding:0}.sj-disc{font-size:.72rem;color:var(--text-faint);text-align:center}
 
@@ -14795,6 +14811,13 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 .sj-state-loading p{color:var(--text-faint)}
 .sj-state-btn{background:transparent;color:var(--accent-dark);border:1px solid var(--accent);border-radius:8px;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
 .sj-state-btn:hover{background:var(--accent-light)}
+/* 행 바로가기: Tab 으로 갔을 때 자리가 보이게(all:unset 이 윤곽선을 지움) */
+.jump-nav button:focus-visible{outline:2px solid var(--accent)!important;outline-offset:1px;border-radius:4px}
+/* 개수·점수·행 번호는 숫자 폭을 맞춘다 */
+.vocab-work-count,.vocab-chapter-count,.quiz-result-score,.quiz-session-score,.vh-row b,.jump-nav button,.line-ref,.mac-tile{font-variant-numeric:tabular-nums}
+/* 좁은 표지에서 긴 번역 제목(Metamorphosen 등)이 밖으로 넘치지 않게 */
+#view-hub .lang .shelf .work-title,#view-hub .lang .shelf .work-lang{overflow-wrap:anywhere;hyphens:auto}
+#view-hub .lang .shelf .work-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
 </style>
 <style id="sj-lang-css">
 /* ===== 메인 메뉴: 언어 칸 → 황금비 책 칸 → 권 목록 ===== */
@@ -15734,7 +15757,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 .row-pick input{box-sizing:border-box;width:100%;padding:9px 12px;font:16px var(--sans);color:var(--text-main);background:var(--bg-alt);border:1px solid var(--border);border-radius:8px}
 .row-pick .rp-grid{overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;align-content:start}
 .row-pick .rp-grid button{min-height:42px;font:600 14px var(--sans);color:var(--text-main);background:var(--bg-alt);border:1px solid var(--border);border-radius:8px;cursor:pointer}
-.row-pick .rp-grid button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.row-pick .rp-grid button.on{background:var(--accent);border-color:var(--accent);color: var(--on-accent)}
 </style>
 <script id="sj-patch-jump-js">
 (function () {
@@ -16344,7 +16367,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
 /* 예전 범례 글자(학습 가능·준비 중·원문 · 해설 추가 중)는 숨기고 설정 버튼만 남긴다 */
 #view-hub .shelf .legend > span:not(:has(a,button)){display:none}
 /* 권 칸은 색으로만 구분: 해설 있음(진한 색) · 원문만(옅은 바탕) · 없음(거의 비어 보이게). 범례 글자 없음 */
-#view-hub .mac-tiles .mac-tile.cv-full{background:var(--accent)!important;color:#fff!important;box-shadow:none!important}
+#view-hub .mac-tiles .mac-tile.cv-full{background:var(--accent)!important;color: var(--on-accent)!important;box-shadow:none!important}
 #view-hub .mac-tiles .mac-tile.cv-plain{background:color-mix(in srgb,var(--accent) 14%,transparent)!important;color:var(--text-main)!important;box-shadow:none!important}
 #view-hub .mac-tiles .mac-tile.cv-none{background:transparent!important;color:var(--text-faint)!important;box-shadow:none!important;outline:0;opacity:.45}
 .cv-legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:10px 4px 0;font-size:12px;color:var(--text-sub)}
