@@ -19180,17 +19180,6 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
     "words": [
       {
-        "g": "561",
-        "pos": "numerus",
-        "lemma": "561",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 561",
-        "gloss_en": "line 561",
-        "syntax": "Syntaxis huius numeri ad locum versuum indicandum pertinet, functione adjunctorum textualium fungens in structura f-2.",
-        "background": "Hic numerus ordinem versus in Aeneide Vergiliana monstrat, ubi excidium Troiae narratur.",
-        "etymology": "Notatio numeralis arabica moderna, quae ordinem linearum in editionibus textuum classicorum servat."
-      },
-      {
         "g": "supposuere",
         "pos": "동사",
         "lemma": "subpono",
@@ -19266,17 +19255,6 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
     "words": [
       {
-        "g": "562",
-        "pos": "numerus",
-        "lemma": "562",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 562",
-        "gloss_en": "line 562",
-        "syntax": "Numerus versus in apparatu critico.",
-        "background": "Continuatio narrationis de clade Phrygiae.",
-        "etymology": "Notatio numeralis."
-      },
-      {
         "g": "cladis",
         "pos": "명사",
         "lemma": "clades, cladis, f.",
@@ -19351,17 +19329,6 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
     "words": [
       {
-        "g": "563",
-        "pos": "numerus",
-        "lemma": "563",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 563",
-        "gloss_en": "line 563",
-        "syntax": "Numerus versus.",
-        "background": "Continuatio sententiae de ratibus Ulixis.",
-        "etymology": "Notatio numeralis."
-      },
-      {
         "g": "Neritiaeque",
         "pos": "형용사",
         "lemma": "Neritius, -a, -um",
@@ -19424,17 +19391,6 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     "trans": "vultibus et laetis videre rigescere puppem",
     "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
     "words": [
-      {
-        "g": "564",
-        "pos": "numerus",
-        "lemma": "564",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 564",
-        "gloss_en": "line 564",
-        "syntax": "Numerus versus.",
-        "background": "Continuatio visionis mirabilis.",
-        "etymology": "Notatio numeralis."
-      },
       {
         "g": "vultibus",
         "pos": "명사",
@@ -19510,17 +19466,6 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     "trans": "vultibus Alcinoi saxumque increscere ligno.",
     "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
     "words": [
-      {
-        "g": "565",
-        "pos": "numerus",
-        "lemma": "565",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 565",
-        "gloss_en": "line 565",
-        "syntax": "Numerus versus.",
-        "background": "Conclusio episodi et metamorphosis.",
-        "etymology": "Notatio numeralis."
-      },
       {
         "g": "vultibus",
         "pos": "명사",
