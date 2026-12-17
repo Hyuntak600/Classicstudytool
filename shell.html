@@ -16019,10 +16019,12 @@ function SJ_lemmaPP(box, lang, mk, w) {
 var TL_GR = { a: 'α', b: 'β', g: 'γ', d: 'δ', e: 'ε', z: 'ζ', h: 'η', q: 'θ', i: 'ι', k: 'κ', l: 'λ', m: 'μ', n: 'ν', c: 'ξ', o: 'ο', p: 'π', r: 'ρ', s: 'σ', j: 'σ', t: 'τ', u: 'υ', f: 'φ', x: 'χ', y: 'ψ', w: 'ω' };
 var TL_GRM = { ')': '\u0313', '(': '\u0314', '/': '\u0301', '\\': '\u0300', '=': '\u0342', '|': '\u0345', '+': '\u0308' };
 var TL_RANK = { '\u0308': 0, '\u0313': 1, '\u0314': 1, '\u0301': 2, '\u0300': 2, '\u0342': 2, '\u0345': 3 };
-var TL_HE = { a: 'א', b: 'ב', g: 'ג', d: 'ד', h: 'ה', w: 'ו', v: 'ו', z: 'ז', x: 'ח', T: 'ט', y: 'י', k: 'כ', l: 'ל', m: 'מ', n: 'נ', s: 'ס', e: 'ע', p: 'פ', f: 'פ', c: 'צ', q: 'ק', r: 'ר', S: 'ש', $: 'ש', t: 'ת' };
+var TL_HE = { a: 'א', "'": 'א', b: 'ב', v: 'ב', g: 'ג', d: 'ד', h: 'ה', w: 'ו', z: 'ז', x: 'ח', H: 'ח', T: 'ט', y: 'י', k: 'כ', l: 'ל', m: 'מ', n: 'נ', s: 'ס', e: 'ע', '`': 'ע', p: 'פ', f: 'פ', c: 'צ', C: 'צ', q: 'ק', r: 'ר', S: 'ש', $: 'ש', t: 'ת' };   // 발음식(기본, 운영자 2026-12-18): 소리 나는 대로. 학술 음역(ʾ b g d h w z ḥ ṭ y k l m n s ʿ p ṣ q r š t)을 보고 직접 짬
+var TL_HE_IL = { t: 'א', c: 'ב', d: 'ג', s: 'ד', v: 'ה', u: 'ו', z: 'ז', j: 'ח', y: 'ט', h: 'י', f: 'כ', l: 'ך', k: 'ל', n: 'מ', o: 'ם', b: 'נ', i: 'ן', x: 'ס', g: 'ע', p: 'פ', ';': 'ף', m: 'צ', '.': 'ץ', e: 'ק', r: 'ר', a: 'ש', ',': 'ת' };   // 이스라엘 표준 자판(고를 때만). 끝 글자꼴은 자판 그대로
+function heLay() { try { return localStorage.getItem('sjHeLayout') === 'il' ? 'il' : 'ph'; } catch (e) { return 'ph'; } }
 var TL_HE_FIN = { 'כ': 'ך', 'מ': 'ם', 'נ': 'ן', 'פ': 'ף', 'צ': 'ץ' }, TL_HE_MID = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
 var TL_LA = { a: 'ā', e: 'ē', i: 'ī', o: 'ō', u: 'ū', y: 'ȳ', A: 'Ā', E: 'Ē', I: 'Ī', O: 'Ō', U: 'Ū', Y: 'Ȳ' };
-var TL_HINT = { grc: 'a→α  h→η  w→ω  q→θ  c→ξ  y→ψ  x→χ  f→φ   ) ( / \\ = | +', la: 'a_ → ā', hbo: 'a→א b→ב g→ג d→ד h→ה w→ו z→ז x→ח T→ט y→י k→כ l→ל m→מ n→נ s→ס e→ע p→פ c→צ q→ק r→ר S→ש t→ת' };
+var TL_HINT = { grc: 'a→α  h→η  w→ω  q→θ  c→ξ  y→ψ  x→χ  f→φ   ) ( / \\ = | +', la: 'a_ → ā', hbo: 'a \'→א  b v→ב  g→ג  d→ד  h→ה  w→ו  z→ז  x H→ח  T→ט  y→י  k→כ  l→ל  m→מ  n→נ  s→ס  e `→ע  p f→פ  c C→צ  q→ק  r→ר  S $→ש  t→ת' };
 var GR_LET = /[\u0370-\u03ff\u1f00-\u1fff]/;
 function tlMark(ch, m) {   // 글자 하나에 부호를 더한다. 같은 자리(숨표끼리·악센트끼리)는 바꿔 끼우고, 표준 순서로 다시 합친다
   var d = ch.normalize('NFD'), base = d[0], ms = d.slice(1).split('').filter(function (x) { return TL_RANK[x] !== TL_RANK[m]; });
@@ -16041,6 +16043,7 @@ function SJ_translit(lang, t) {
     return out.replace(/σ(?![\u0370-\u03ff\u1f00-\u1fff\u0300-\u036f])/g, 'ς').replace(/ς(?=[\u0370-\u03ff\u1f00-\u1fff])/g, 'σ');
   }
   if (lang === 'hbo') {
+    if (heLay() === 'il') { for (i = 0; i < t.length; i++) { ch = t[i]; out += TL_HE_IL[ch] || ch; } return out; }
     for (i = 0; i < t.length; i++) { ch = t[i]; out += TL_HE[ch] || ch; }
     return out.replace(/[כמנפצ](?![\u05d0-\u05ea\u0591-\u05c7])/g, function (c) { return TL_HE_FIN[c]; }).replace(/[ךםןףץ](?=[\u05d0-\u05ea])/g, function (c) { return TL_HE_MID[c]; });
   }
@@ -16087,7 +16090,12 @@ function SJ_translitToggle(box, lang, fields) {
   var map = document.createElement('span'); map.className = 'sj-tl-map'; map.dir = 'ltr'; map.textContent = TL_HINT[lang];
   var sw = document.createElement('button'); sw.type = 'button'; sw.className = 'sj-tl-sw';
   tip.appendChild(map); tip.appendChild(sw); wrap.appendChild(ic); wrap.appendChild(tip);
-  function paint() { var on = tlOn(lang); ic.classList.toggle('off', !on); sw.setAttribute('aria-pressed', on ? 'true' : 'false'); sw.textContent = (lang === 'grc' ? 'αβ' : lang === 'la' ? 'ā' : 'א') + ' ' + (on ? 'ON' : 'OFF'); }
+  var lay = null, HE_IL_HINT = 't→א c→ב d→ג s→ד v→ה u→ו z→ז j→ח y→ט h→י f→כ k→ל n→מ b→נ x→ס g→ע p→פ m→צ e→ק r→ר a→ש ,→ת  (l o i ; . → ך ם ן ף ץ)';
+  if (lang === 'hbo') {   // 히브리어: 발음식(기본) ↔ 이스라엘 표준 자판
+    lay = document.createElement('button'); lay.type = 'button'; lay.className = 'sj-tl-sw'; tip.appendChild(lay);
+    lay.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); try { localStorage.setItem('sjHeLayout', heLay() === 'il' ? 'ph' : 'il'); } catch (x) {} paint(); show(3500); });
+  }
+  function paint() { if (lay) { var il = heLay() === 'il'; map.textContent = il ? HE_IL_HINT : TL_HINT.hbo; lay.textContent = window.SJ_t ? SJ_t(il ? '이스라엘 자판' : '발음식 자판') : (il ? '이스라엘 자판' : '발음식 자판'); } var on = tlOn(lang); ic.classList.toggle('off', !on); sw.setAttribute('aria-pressed', on ? 'true' : 'false'); sw.textContent = (lang === 'grc' ? 'αβ' : lang === 'la' ? 'ā' : 'א') + ' ' + (on ? 'ON' : 'OFF'); }
   var timer = 0, byClick = false;
   function show(ms) { clearTimeout(timer); tip.hidden = false; ic.setAttribute('aria-expanded', 'true'); timer = setTimeout(hide, ms || 3500); }
   function hide() { clearTimeout(timer); byClick = false; tip.hidden = true; ic.setAttribute('aria-expanded', 'false'); }
