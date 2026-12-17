@@ -4,7 +4,7 @@
      node scripts/fetch_wikisource_hanmun.mjs [작품키,…] [--limit=N]
    - 이미 있는 data/hanmun/<key>/data-lines<Name><n>.js 는 건드리지 않는다(빠진 권만).
    - 문장(。！？) 단위로 나누고, 한 글자를 낱말 하나로, 문장부호는 앞 글자에 붙인다(여는 괄호는 뒷글자).
-   - 각주·머리틀·라이선스 상자·표는 걷어 낸다. 표만 있는 권(사기 表, 삼국사기 年表)은 건너뛰고 기록한다.
+   - 각주·머리틀·소제목·校勘記·라이선스 상자·표는 걷어 낸다. 표만 있는 권(사기 表, 삼국사기 年表)은 건너뛰고 기록한다.
    - 파일 첫 줄에 출처(문서 제목·판 번호·받은 날)를 적는다. 원작은 퍼블릭 도메인, 위키문헌의 구두점·교감은 CC BY-SA 4.0. */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -48,7 +48,9 @@ const DROP = /[◄►←→]|姊妹|维基|維基|數據項|数据项|本作品|
 function textOf(html) {
   const $ = cheerio.load(html);
   const root = $('.mw-parser-output').first();
-  root.find('style,script,link,sup,.reference,.references,.mw-references-wrap,.mw-editsection,.ws-noexport,.noprint,.navbox,.toc,#toc,#headerContainer,#headertemplate,.headertemplate,.wst-header,.ws-header,[class*="license"],[class*="License"],.mw-heading .mw-headline-number,table').remove();
+  const cut = root.find('*').filter((_, e) => /^校勘[記记]$/.test($(e).text().trim())).first();   // 校勘記 부터 끝까지 뺀다
+  if (cut.length) { cut.nextAll().remove(); cut.parentsUntil(root).each((_, p) => { $(p).nextAll().remove(); }); cut.remove(); }
+  root.find('style,script,link,sup,.reference,.references,.mw-references-wrap,.mw-editsection,.ws-noexport,.noprint,.navbox,.toc,#toc,#headerContainer,#headertemplate,.headertemplate,.wst-header,.ws-header,[class*="license"],[class*="License"],.mw-heading,h1,h2,h3,h4,h5,h6,table').remove();   // 소제목은 편집자가 붙인 것이라 뺀다
   root.find('br').replaceWith('\n');
   root.find('p,div,dd,dt,li,h1,h2,h3,h4,h5,h6,pre,blockquote').each((_, e) => { $(e).append('\n'); });
   return root.text().split('\n')
