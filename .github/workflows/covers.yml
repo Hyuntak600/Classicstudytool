@@ -1,0 +1,37 @@
+# 표지 그림 받기: covers.js 에 fetch 주소(위키미디어, 퍼블릭 도메인·CC0만)가 있으면 그림을 받아 img/covers/ 에 넣고 커밋한다.
+# 받은 뒤 사이트 배포(pages.yml)를 다시 돌린다.
+name: Fetch covers
+
+on:
+  push:
+    branches: [main]
+    paths: [img/covers/covers.js]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 그림 받기
+        run: |
+          if ! grep -q '"fetch"' img/covers/covers.js; then echo "받을 그림 없음"; exit 0; fi
+          node scripts/fetch_covers.mjs
+      - name: 커밋하고 배포 다시 돌리기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img/covers
+          git commit -m "표지 그림 받음 (fetch_covers)"
+          git push
+          gh workflow run pages.yml --ref main
