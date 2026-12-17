@@ -3961,8 +3961,7 @@ window.__COVERS = {
   "holder": "고궁박물원 (베이징)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Ma_Yuan_-_Water_Album_-_Ten_Thousand_Riplets_on_the_Yangzi.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ma_Yuan_-_Water_Album_-_Ten_Thousand_Riplets_on_the_Yangzi.jpg/960px-Ma_Yuan_-_Water_Album_-_Ten_Thousand_Riplets_on_the_Yangzi.jpg"
+  "note": ""
  },
  "shelfMengzi": {
   "name": "맹자",
@@ -3980,8 +3979,7 @@ window.__COVERS = {
   "holder": "고궁박물원 (베이징)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_(Start).jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Wang_Ximeng_-_A_Thousand_Li_of_River_(Start).jpg/960px-Wang_Ximeng_-_A_Thousand_Li_of_River_(Start).jpg"
+  "note": ""
  },
  "shelfDaodejing": {
   "name": "도덕경",
@@ -3999,8 +3997,7 @@ window.__COVERS = {
   "holder": "국립고궁박물원 (타이베이)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum,_Taipei.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum,_Taipei.jpg/960px-Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum,_Taipei.jpg"
+  "note": ""
  },
  "shelfSunzi": {
   "name": "손자병법",
@@ -4018,8 +4015,7 @@ window.__COVERS = {
   "holder": "",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Oroi-Jalatu.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Battle_of_Oroi-Jalatu.jpg/960px-Battle_of_Oroi-Jalatu.jpg"
+  "note": ""
  },
  "shelfSanguo": {
   "name": "삼국지연의",
