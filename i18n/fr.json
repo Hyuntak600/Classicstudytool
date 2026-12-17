@@ -2139,4 +2139,7 @@
 "② 그림 고르기":"② Choisir une image",
 "올렸어요.":"Image ajoutée.",
 "저장하지 못했어요. 브라우저 저장 공간을 확인하세요.":"Échec de l’enregistrement. Vérifiez le stockage du navigateur.",
-"행 구간 그림을 지우고 이 권 전체에 걸까요?":"Retirer les images par plages et utiliser celle-ci pour tout le livre ?"}
+"행 구간 그림을 지우고 이 권 전체에 걸까요?":"Retirer les images par plages et utiliser celle-ci pour tout le livre ?",
+"스캔션":"Scansion",
+"장단 아무거나":"Longue ou brève (anceps)",
+"음보 경계":"Limite de pied"}
