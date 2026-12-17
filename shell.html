@@ -6500,6 +6500,7 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
     });
 
     block.appendChild(greekLine);
+    if (window.SJ_scanLine) SJ_scanLine(block, ref, greekLine, workKey, containerId, line.ref);   // 운율 작품만: 행 번호 옆 스캔션 버튼
     block.appendChild(transBox);
     block.appendChild(myTransBox);
     block.appendChild(infoPanel);
@@ -9688,7 +9689,7 @@ const LS_CAT_LABEL = { vocab: '단어장', quiz: '시험·암기 기록', memo: 
 function lsCategory(k) {
   if (k === 'vocabData') return 'vocab';
   if (k === 'vocabQuizSessions' || k === 'vocabSrs' || k === 'vocabMemorized' || k === 'vocabLog') return 'quiz';
-  if (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0 || k.indexOf('memof::') === 0) return 'memo';
+  if (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0 || k.indexOf('memof::') === 0 || k.indexOf('scan::') === 0) return 'memo';
   if (k.indexOf('mytrans::') === 0) return 'mytrans';
   if (k === BM_KEY) return 'bookmark';
   if (k === 'userLinesBackup') return 'backup';
@@ -16454,6 +16455,21 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
 <style id="sj-study-css">
 /* 워크시트 인쇄 · 문맥 복습 · 스캔션 기호 (sj-study-js) */
 .sj-scan{display:flex;gap:4px;margin:0 0 4px}
+.sj-scan-btn{flex:none;height:22px;min-width:30px;margin:-3px 0 -3px 2px;padding:0 5px;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--text-faint);font:13px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;letter-spacing:-.05em;cursor:pointer;opacity:.55;font-style:normal}
+.line-block:hover .sj-scan-btn,.sj-scan-btn:focus-visible,.sj-scan-btn.has{opacity:1}
+.sj-scan-btn:hover{color:var(--accent-dark,var(--accent));background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.sj-scan-btn[aria-pressed="true"]{opacity:1;color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+.sj-scan-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+@media (pointer:coarse){.sj-scan-btn{height:30px;min-width:36px;opacity:.8}}
+.sj-scan-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:2px 0 6px}
+.sj-scan-row[hidden]{display:none}
+.sj-scan-in{flex:1 1 220px;min-width:0;height:30px;padding:0 8px;border:0;border-bottom:1px dashed var(--border);border-radius:0;background:transparent;color:var(--text-main);font:16px/1.2 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;letter-spacing:.08em}
+.sj-scan-in:focus{outline:none;border-bottom:1.5px solid var(--accent)}
+.sj-scan-in::placeholder{color:var(--text-faint);letter-spacing:.08em}
+.sj-scan-marks{display:flex;gap:3px}
+.sj-scan-marks button{min-width:28px;height:26px;padding:0 6px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:14px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;cursor:pointer}
+.sj-scan-marks button:hover{background:var(--bg-alt)}
+.sj-scan-marks button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .sj-scan button{min-width:32px;height:28px;padding:0 8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:15px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols";cursor:pointer}
 .sj-scan button:hover{background:var(--bg-alt)}
 #sjPrintDlg,#sjRecall{position:fixed;inset:0;z-index:9000;display:flex;align-items:center;justify-content:center;background:rgba(20,16,10,.35);padding:16px}
@@ -16489,7 +16505,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
 /* 학습 도구 3종. 원본 로직은 건드리지 않고 이벤트 위임·버튼 추가만 한다.
    ① 워크시트 인쇄: 화면의 행은 보이는 것만 그려지므로(가상 스크롤) 데이터에서 바로 인쇄용 문서를 만든다. 히브리어는 dir=rtl 유지
    ② 문맥 복습: 단어장 챕터 화면에서, 단어가 나온 원문 구절 속에서 뜻을 떠올린 뒤 확인
-   ③ 스캔션 기호: 그리스어·라틴어 작품의 행 '내 번역' 입력창 위에 — ⏑ ‖ 삽입 */
+   ③ 스캔션: 운율 작품(호메로스·오비디우스·베르길리우스·호라티우스·소포클레스)의 행 번호 옆 버튼 → 원문 밑 스캔션 줄 */
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -16585,25 +16601,58 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close('sjRecall'); close('sjPrintDlg'); } });
   addRecallBtn();
 
-  /* ③ 스캔션 기호 */
-  var MARKS = [['—', '장음'], ['⏑', '단음'], ['‖', '휴지']];
-  document.addEventListener('focusin', function (e) {
-    // 행 단위(내 번역 칸)에서만, 운율이 있는 그리스어·라틴어 작품에서만 보인다. 단어 메모에는 안 붙인다
-    var ta = e.target; if (!ta || ta.tagName !== 'TEXTAREA' || !ta.closest('.mt-grow')) return;
-    if (!ta.closest('#view-iliad1, #view-iliad6, #view-iliad24, .gnt-view, #view-meta1, #view-meta14, .lat-view')) return;
-    var host = ta.closest('.mt-grow'); if (host.previousElementSibling && host.previousElementSibling.classList.contains('sj-scan')) return;
-    var bar = document.createElement('div'); bar.className = 'sj-scan'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', '운율 기호');
-    MARKS.forEach(function (m) {
-      var b = document.createElement('button'); b.type = 'button'; b.textContent = m[0]; b.title = m[1] + ' ' + m[0]; b.setAttribute('aria-label', m[1]);
-      b.addEventListener('mousedown', function (ev) { ev.preventDefault(); });   // 입력창 포커스 유지
-      b.addEventListener('click', function () {
-        var s = ta.selectionStart, en = ta.selectionEnd; ta.setRangeText(m[0], s, en, 'end'); ta.focus();
-        ta.dispatchEvent(new Event('input', { bubbles: true }));
+  /* ③ 스캔션: 운율(장단)로 쓴 작품에서만, 행 번호 옆 버튼 → 원문 바로 밑에 그 행의 스캔션 줄
+     저장 키 scan::<containerId>::<ref>. 자동 판정은 하지 않는다(틀린 장단은 공부를 해친다) — 직접 적는 칸 */
+  var SCAN_WORKS = { iliad: 1, odyssey: 1, meta: 1, aeneid: 1, odes: 1, oedipus: 1 };
+  var MARKS = [['—', '장음'], ['⏑', '단음'], ['×', '장단 아무거나'], ['|', '음보 경계'], ['‖', '휴지']];
+  window.SJ_scanLine = function (block, refEl, lineEl, work, cid, ref) {
+    if (!SCAN_WORKS[work] || !refEl || !lineEl) return;
+    var key = 'scan::' + cid + '::' + ref, saved = '';
+    try { saved = localStorage.getItem(key) || ''; } catch (e) {}
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'sj-scan-btn'; btn.textContent = '—⏑';
+    btn.title = SJ_t('스캔션'); btn.setAttribute('aria-label', SJ_t('스캔션'));
+    var row = null, inp = null, timer = 0;
+    function build() {
+      row = document.createElement('div'); row.className = 'sj-scan-row';
+      inp = document.createElement('input'); inp.type = 'text'; inp.className = 'sj-scan-in';
+      inp.value = saved; inp.spellcheck = false; inp.autocomplete = 'off';
+      inp.placeholder = '— ⏑ ⏑ | — — | — ⏑ ⏑ | …'; inp.setAttribute('aria-label', SJ_t('스캔션'));
+      inp.addEventListener('click', function (e) { e.stopPropagation(); });
+      inp.addEventListener('input', function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          try { if (inp.value.trim()) localStorage.setItem(key, inp.value); else localStorage.removeItem(key); } catch (e) {}
+          btn.classList.toggle('has', !!inp.value.trim());
+        }, 400);
       });
-      bar.appendChild(b);
-    });
-    host.parentNode.insertBefore(bar, host);
-  });
+      var marks = document.createElement('div'); marks.className = 'sj-scan-marks'; marks.setAttribute('role', 'toolbar'); marks.setAttribute('aria-label', SJ_t('운율 기호'));
+      MARKS.forEach(function (m) {
+        var b = document.createElement('button'); b.type = 'button'; b.textContent = m[0]; b.title = SJ_t(m[1]); b.setAttribute('aria-label', SJ_t(m[1]));
+        b.addEventListener('mousedown', function (ev) { ev.preventDefault(); });   // 입력칸 포커스·커서 유지
+        b.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          var a = inp.selectionStart == null ? inp.value.length : inp.selectionStart, z = inp.selectionEnd == null ? a : inp.selectionEnd;
+          var t = (m[0] === '|' || m[0] === '‖') ? ' ' + m[0] + ' ' : m[0];
+          inp.setRangeText(t, a, z, 'end'); inp.focus(); inp.dispatchEvent(new Event('input', { bubbles: true }));
+        });
+        marks.appendChild(b);
+      });
+      row.appendChild(inp); row.appendChild(marks);
+      row.addEventListener('click', function (e) { e.stopPropagation(); });
+      lineEl.parentNode.insertBefore(row, lineEl.nextSibling);
+    }
+    function set(on, focus) {
+      if (on && !row) build();
+      if (row) row.hidden = !on;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on && focus) inp.focus();
+    }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!row || row.hidden, true); });
+    refEl.insertBefore(btn, refEl.children[1] || null);
+    btn.classList.toggle('has', !!saved);
+    set(!!saved, false);
+  };
 })();
 </script>
 <style id="sj-i18n-css">
