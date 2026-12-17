@@ -2184,4 +2184,13 @@
 "{0} 단어 입력":"Enter the {0} word",
 "원문만 있음":"Text only",
 "모든 행에 단어 분석":"Word analysis on every line",
-"단어 분석 {0}행":"Word analysis on {0} lines"}
+"단어 분석 {0}행":"Word analysis on {0} lines",
+"함께 읽을 책":"Books to read alongside",
+"제휴 링크":"affiliate links",
+"번역으로 읽기":"Read in translation",
+"원문 공부용":"For studying the original",
+"일부 링크는 제휴 링크예요. 이 링크로 사면 Unstolen이 수수료를 받을 수 있고, 가격은 같아요.":"Some links are affiliate links. If you buy through them, Unstolen may earn a commission at no extra cost to you.",
+"Unstolen은 아마존 어소시에이트로서 적격 구매에 대해 수수료를 받아요.":"As an Amazon Associate I earn from qualifying purchases.",
+"소개·라이선스":"About & License",
+"개인정보 처리방침":"Privacy Policy",
+"문의":"Contact"}
