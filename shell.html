@@ -625,7 +625,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   }
   .line-block {
     border-top: 1px solid var(--border-soft); padding-top: 26px; margin-top: 26px;
-    scroll-margin-top: 140px; /* 상단 sticky 헤더+컨트롤바에 가려지지 않도록 */
+    scroll-margin-top: var(--sj-stick, 140px); /* 상단 sticky 헤더+컨트롤바에 가려지지 않도록(높이는 sj-patch-jump-js 가 잰다) */
   }
   .line-block:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
 
@@ -3844,6 +3844,14 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   html.hdr-t1 .site-header-inner > .site-nav-link[onclick="showView('view-hub')"] { display: none; }
   html.hdr-t2 .site-header-inner > .site-nav-link[onclick="openQuickSearch()"] { font-size: 0; width: 34px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
   html.hdr-t2 .site-header-inner > .site-nav-link[onclick="openQuickSearch()"]::before { content: ""; width: 17px; height: 17px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l4.5 4.5'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l4.5 4.5'/%3E%3C/svg%3E") center/contain no-repeat; }
+  @media (min-width: 481px) and (max-width: 760px) {
+    .controls-row, .controls-row.sticky { flex-wrap: nowrap !important; }
+    .controls-row .ctl-scroll { display: flex; gap: 8px; flex: 1 1 auto; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 2px 0;
+      -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
+    .controls-row .ctl-scroll.at-end { -webkit-mask-image: none; mask-image: none; }
+    .controls-row .ctl-scroll::-webkit-scrollbar { display: none; }
+    .controls-row .ctl-scroll > button { flex: none; white-space: nowrap; }
+  }
   @media (max-width: 480px) {
     .controls-row, .controls-row.sticky { flex-wrap: nowrap !important; gap: 6px; }
     .controls-row .ctl-scroll { display: flex; gap: 6px; flex: 1 1 auto; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 2px 0;
@@ -4102,7 +4110,13 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
   window.UI_LANG = lang;
   document.documentElement.lang = lang;
   document.documentElement.setAttribute('data-ui', lang);
-  if (lang !== 'ko') document.write('<script src="i18n/' + lang + '.js"><\/script>');
+  if (lang !== 'ko') {
+    /* 한국어가 잠깐 보였다 바뀌지 않게: 번역이 끝날 때까지 본문을 가린다(sj-i18n-js 가 첫 번역 뒤 sj-wait 를 뗀다). 스크립트 오류에 대비해 3초 뒤에는 무조건 보인다 */
+    document.documentElement.classList.add('sj-wait');
+    document.write('<style id="sj-wait-css">html.sj-wait body{visibility:hidden}</style>');
+    setTimeout(function () { document.documentElement.classList.remove('sj-wait'); }, 3000);
+    document.write('<script src="i18n/' + lang + '.js"><\/script>');
+  }
 })();
 </script>
 </head>
@@ -9264,6 +9278,7 @@ function showView(viewId) {
   if (typeof updateBgArt === 'function') updateBgArt();
   window.scrollTo({ top: viewId === 'view-hub' ? hubScrollY : 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   if (window.__updateCurLine) requestAnimationFrame(window.__updateCurLine);
+  if (window.SJ_measureStick) requestAnimationFrame(window.SJ_measureStick);
 }
 
 /* 바로 전에 보던 화면으로 돌아간다 (메모·북마크 모아보기 등). 읽던 권이면 읽던 행으로, 없으면 서재로. */
@@ -10342,7 +10357,7 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
     ensureStudyView(leftId); ensureStudyView(rightId);
     const hdB = (document.querySelector('.site-header') || { getBoundingClientRect: () => ({ bottom: 58 }) }).getBoundingClientRect().bottom;
     const snapL = snapLine(leftId, 150, hdB);
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, behavior: 'instant' });
     const wrap = document.createElement('div'); wrap.id = 'splitWrap';
     wrap.innerHTML = '<div class="split-bar">' +
       '<span class="sb-grp"><button type="button" class="sb-side sb-l" title="왼쪽 권 바꾸기"></button><button type="button" class="sb-x sb-xl" title="왼쪽 칸 닫기 (오른쪽 권만 보기)" aria-label="왼쪽 칸 닫기"><svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg></button></span>' +
@@ -11060,8 +11075,14 @@ function restorePos(viewId) {
   __restoring = true; let tries = 0;
   const t = setInterval(() => {
     const el = document.getElementById(ch.containerId + '-line-' + m.idx);
-    if (el || ++tries > 60) { clearInterval(t); if (el) { const api = window.__lineApi && window.__lineApi[ch.containerId]; if (api) api.hydrateRange(m.idx - 14, m.idx + 10); el.scrollIntoView({ block: 'start' }); } setTimeout(() => { __restoring = false; }, 1200); }
+    if (el || ++tries > 60) { clearInterval(t); if (el) SJ_landOn(ch.containerId, m.idx, el); setTimeout(() => { __restoring = false; }, 1200); }
   }, 100);
+}
+/* 행으로 바로 간다: 부드럽게 미끄러지지 않고 그 자리에 선다. 행이 그려지며 높이가 바뀌어도 __jumpTo 가 잠깐 다시 맞춘다 */
+function SJ_landOn(containerId, idx, el) {
+  if (window.__jumpTo) { window.__jumpTo(containerId, idx); return; }
+  const api = window.__lineApi && window.__lineApi[containerId]; if (api) api.hydrateRange(idx - 14, idx + 10);
+  el.scrollIntoView({ block: 'start', behavior: 'instant' });
 }
 
 function goToLine(viewId, idx) {
@@ -11071,7 +11092,7 @@ function goToLine(viewId, idx) {
     const el = document.getElementById(ch.containerId + '-line-' + idx);
     if (el || ++tries > 50) {
       clearInterval(t);
-      if (el) { const api = window.__lineApi && window.__lineApi[ch.containerId]; if (api) api.hydrateRange(idx - 14, idx + 10); el.scrollIntoView({ block: 'start' }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1800); }
+      if (el) { SJ_landOn(ch.containerId, idx, el); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1800); }
     }
   }, 100);
 }
@@ -16174,6 +16195,15 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 <script id="sj-patch-jump-js">
 (function () {
   var box = null;
+  /* 행으로 갈 때 위에 남길 여백 = 고정 머리말 아래끝과 고정 컨트롤 바 아래끝 중 큰 쪽 + 12px (폭에 따라 바 높이가 달라진다) */
+  function measure() {
+    var h = document.querySelector('.site-header'), bar = document.querySelector('.view.active .controls-row.sticky');
+    var hb = h ? h.getBoundingClientRect().height : 58, top = bar ? parseFloat(getComputedStyle(bar).top) || 0 : 0;
+    var v = Math.round(Math.max(hb, bar ? top + bar.offsetHeight : 0) + 12);
+    if (v > 40 && v < 400) document.documentElement.style.setProperty('--sj-stick', v + 'px');
+  }
+  window.SJ_measureStick = measure;
+  window.addEventListener('resize', function () { requestAnimationFrame(measure); });
   function close() { if (box) { box.remove(); box = null; } }
   /* 행이 그려지며 높이가 바뀌므로, 잠깐 동안 같은 행에 다시 맞춘다. 사용자가 스크롤하면 바로 그만둔다. */
   var stop = null;
@@ -16185,6 +16215,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
     var timers = [], evs = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
     function cancel() { timers.forEach(clearTimeout); evs.forEach(function (n) { window.removeEventListener(n, cancel, true); }); stop = null; }
     function fix() { if (api) api.hydrateRange(i - 14, i + 10); t.scrollIntoView({ block: 'start', behavior: 'instant' }); }
+    measure();
     fix();
     [30, 90, 180, 320, 520, 800].forEach(function (ms) { timers.push(setTimeout(fix, ms)); });
     timers.push(setTimeout(cancel, 850));
@@ -17241,7 +17272,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
 
   var D = (window.__I18N || {})[LANG];
   if (LANG !== 'ko' && !D) { LANG = window.UI_LANG = 'ko'; document.documentElement.lang = 'ko'; document.documentElement.setAttribute('data-ui', 'ko'); }   // 사전을 못 읽으면 한국어로
-  if (LANG === 'ko') { addSwitcher(); return; }
+  if (LANG === 'ko') { document.documentElement.classList.remove('sj-wait'); addSwitcher(); return; }
 
   var H = /[가-힣]/, NUM = /(?<!\d)\d+(?:[.,:]\d+)*(?![\d인])/g, cache = new Map();
   var UNIT = /^(.+?) (\d+)(장|권|편|회|막|칸타르)$/, REF = /^(.+?) (\d+[:.]\d+(?:[–-]\d+)?)$/, TAIL = /^(.+?) (\d+)$/;
@@ -17310,7 +17341,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   new MutationObserver(title).observe(document.querySelector('title') || document.head, { childList: true, characterData: true, subtree: true });
 
   addSwitcher();
-  walk(document.body); title();
+  try { walk(document.body); title(); } finally { document.documentElement.classList.remove('sj-wait'); }   // 첫 번역이 끝나면 본문을 보인다
 })();
 </script>
 <style id="sj-menu-css">
