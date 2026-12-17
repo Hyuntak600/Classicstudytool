@@ -3199,6 +3199,8 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .info-panel:not(.show):not(.word-sheet) .info-panel-inner { border-width: 0; box-shadow: none; }
   /* ===== 키보드 이동 (추가) ===== */
   .greek-word.kb-cur { outline: none; background: color-mix(in srgb, var(--text-main) 12%, transparent); border-radius: 3px; }
+  .greek-word:focus { outline: none; }
+  .greek-word:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-radius: 3px; }
 
   /* ===== UI 마감: 모바일 헤더 · 허브 타이포 · 전시관 배경 ===== */
   /* 모바일 헤더: 노치/상태바 안전 영역, 더보기 메뉴가 화면 밖으로 나가지 않게, 손가락 크기 */
@@ -6384,6 +6386,17 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
   }
 }
 
+// 작품 키 → 원문 언어 코드(BCP 47). data/<언어>/<작품>/ 폴더 이름에서 고른다.
+const __SJ_LANG_DIR = { greek: 'grc', latin: 'la', hebrew: 'hbo', spanish: 'es', portuguese: 'pt', hanmun: 'lzh' };
+const __SJ_LANG_CACHE = new Map();
+function SJ_workLang(workKey) {
+  if (!workKey) return '';
+  if (__SJ_LANG_CACHE.has(workKey)) return __SJ_LANG_CACHE.get(workKey);
+  let lg = '';
+  for (const dir of __DATA_WORK_DIRS.values()) { const p = String(dir).split('/'); if (p[p.length - 1] === workKey) { lg = __SJ_LANG_DIR[p[0]] || ''; break; } }
+  __SJ_LANG_CACHE.set(workKey, lg);
+  return lg;
+}
 function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey, book) {
   const container = document.getElementById(containerId);
   container.innerHTML = '';
@@ -6431,6 +6444,7 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
 
     const greekLine = document.createElement('div');
     greekLine.className = 'greek-line';
+    { const lg = SJ_workLang(workKey); if (lg) greekLine.lang = lg; }   // 화면낭독기가 원문을 원문 언어 규칙으로 읽게
     // 산문의 아주 긴 문단: 원문 칸만 높이를 줄이고 안에서 스크롤 → 번역·내 번역·단어 정보가 바로 밑에 보이게
     if (Array.isArray(line.words) && line.words.reduce((n, w) => n + String(w && w.g || '').length + 1, 0) > 400) block.classList.add('sj-long');
 
@@ -6500,6 +6514,7 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
       const span = document.createElement('span');
       span.textContent = coreText;
       span.className = 'greek-word' + (w && w.it ? ' w-it' : '');   // 원문의 기울임(책 제목·외국어 등)
+      span.setAttribute('role', 'button'); span.tabIndex = (idx === 0 && !greekLine.querySelector('.greek-word')) ? 0 : -1;   // Tab 정지점은 하나, 나머지는 방향키로
       // 메모 키에 권(containerId)을 넣는다. 예전 키('memo::ref::wIdx')는 ref만 썼는데, 데이터 파일 안에
       // 다른 권의 ref가 잘못 섞여 있어서(예: 6권 파일의 'Iliad 1.293'~'1.304') 6권 메모가 1권에 나타났다.
       // 화면 표기는 fmtRef가 권 번호로 다시 만들기 때문에 눈에 띄지 않았다.
@@ -14246,6 +14261,9 @@ document.addEventListener('keydown', e => {
           jump = mk('div', 'mac-ng-jump'), grid = mk('div', 'mac-ng-grid'), foot = mk('div', 'mac-ng-foot'), count = mk('span', 'mac-ng-count'),
           clr = btn('', '해제'), go = btn('go', '적용');
     menu.setAttribute('role', 'dialog'); menu.setAttribute('aria-label', o.label || '번호 고르기'); grid.setAttribute('role', 'listbox');
+    const gid = 'macng' + Date.now().toString(36); grid.id = gid; if (o.multi) grid.setAttribute('aria-multiselectable', 'true');
+    const focusEl = document.activeElement && document.activeElement !== document.body ? document.activeElement : null;   // 창을 연 칸(포커스는 그대로 그 칸에 둔다)
+    if (focusEl) focusEl.setAttribute('aria-controls', gid);
     menu.addEventListener('mousedown', e => { e.preventDefault(); e.stopPropagation(); });   // 입력칸에서 포커스가 빠져 닫히지 않게
     ['pointerdown', 'touchstart', 'click'].forEach(ev => menu.addEventListener(ev, e => e.stopPropagation()));
     const modeBtns = [['하나', false], ['여러 개', true]].map(([t, m]) => { const b = btn('', t); b.addEventListener('click', () => setMode(m)); seg.appendChild(b); return b; });
@@ -14261,8 +14279,9 @@ document.addEventListener('keydown', e => {
     menu.append(title, head, jump, grid, foot);
     document.body.appendChild(menu);
 
-    const setHi = (k, scroll) => { if (hi >= 0 && cells[hi]) cells[hi].classList.remove('hi'); hi = k; if (k >= 0 && cells[k]) { cells[k].classList.add('hi'); if (scroll) cells[k].scrollIntoView({ block: 'nearest' }); } };
-    const setCell = (k, on) => { const v = items[k].v; if (on) sel.add(v); else sel.delete(v); cells[k].classList.toggle('sel', on); };
+    const setHi = (k, scroll) => { if (hi >= 0 && cells[hi]) cells[hi].classList.remove('hi'); hi = k; if (k >= 0 && cells[k]) { cells[k].classList.add('hi'); if (scroll) cells[k].scrollIntoView({ block: 'nearest' }); }
+      const ad = k >= 0 && cells[k] ? cells[k].id : null; [grid, focusEl].forEach(el => { if (!el) return; if (ad) el.setAttribute('aria-activedescendant', ad); else el.removeAttribute('aria-activedescendant'); }); };
+    const setCell = (k, on) => { const v = items[k].v; if (on) sel.add(v); else sel.delete(v); cells[k].classList.toggle('sel', on); cells[k].setAttribute('aria-selected', on ? 'true' : 'false'); };
     const range = (a, b, on) => { for (let k = Math.min(a, b); k <= Math.max(a, b); k++) setCell(k, on); };
     function sync() {
       const vs = Array.from(sel); go.disabled = clr.disabled = !vs.length; count.textContent = '';
@@ -14272,7 +14291,7 @@ document.addEventListener('keydown', e => {
     function paintMode() { modeBtns.forEach((b, i) => b.classList.toggle('on', (i === 1) === multi)); foot.hidden = !(o.multi && multi); sync(); }
     function setMode(m) {
       multi = m; try { localStorage.setItem(NG_KEY, m ? '1' : '0'); } catch (e) {}
-      if (!m) { sel.clear(); cells.forEach(c => c.classList.remove('sel')); }
+      if (!m) { sel.clear(); cells.forEach(c => { c.classList.remove('sel'); c.setAttribute('aria-selected', 'false'); }); }
       paintMode(); place();
     }
     function finish(vs) { const a = vs.slice().sort((x, y) => x - y); close(true); o.onApply(a); }
@@ -14294,7 +14313,8 @@ document.addEventListener('keydown', e => {
       if (!n) grid.appendChild(mk('div', 'mac-ng-empty', '해당하는 번호가 없어요'));
       items.forEach((it, k) => {
         const b = btn('mac-ng-cell' + (it.ex ? ' ex' : '') + (it.unc ? ' unc' : '') + (it.inq ? ' inq' : '') + (it.src ? ' src' : '') + (cur.has(it.v) ? ' cur' : '') + (sel.has(it.v) ? ' sel' : ''), it.v);
-        b.tabIndex = -1; b.dataset.k = String(k); b.setAttribute('role', 'option');
+        b.tabIndex = -1; b.dataset.k = String(k); b.setAttribute('role', 'option'); b.id = gid + '-' + k;
+        b.setAttribute('aria-selected', sel.has(it.v) || cur.has(it.v) ? 'true' : 'false');
         if (it.cap) b.appendChild(mk('small', '', it.cap));
         if (it.tip) b.title = it.tip;
         b.addEventListener('click', e => { if (supClick) return; onCell(k, e); });
@@ -14326,6 +14346,7 @@ document.addEventListener('keydown', e => {
     }
     function close(refocus) {
       if (!menu.isConnected) return; menu.remove(); if (active === api) active = null;
+      if (focusEl) { focusEl.removeAttribute('aria-activedescendant'); focusEl.removeAttribute('aria-controls'); }
       document.removeEventListener('pointerdown', onDoc, true); document.removeEventListener('keydown', onKey, true);
       document.removeEventListener('pointerup', onUp, true); document.removeEventListener('pointercancel', onUp, true);
       window.removeEventListener('resize', place); document.removeEventListener('scroll', onScroll, true);
@@ -14351,7 +14372,7 @@ document.addEventListener('keydown', e => {
       else if (k === ' ' && !o.anchorIsInput && hi >= 0) { e.preventDefault(); e.stopPropagation(); if (multi) { setCell(hi, !sel.has(items[hi].v)); lastIdx = hi; sync(); } else finish([items[hi].v]); }
       else if (k === 'Tab') close();
     }
-    clr.addEventListener('click', () => { sel.clear(); cells.forEach(c => c.classList.remove('sel')); sync(); });
+    clr.addEventListener('click', () => { sel.clear(); cells.forEach(c => { c.classList.remove('sel'); c.setAttribute('aria-selected', 'false'); }); sync(); });
     go.addEventListener('click', () => { if (sel.size) finish(Array.from(sel)); });
     // 마우스로 끌어서 연속 선택 (터치는 눌러서 하나씩 / Shift+클릭으로 범위)
     grid.addEventListener('pointerdown', e => {
@@ -14493,6 +14514,14 @@ document.addEventListener('keydown', e => {
   function words(block) { return block ? block.querySelectorAll('.greek-word') : []; }
   function isRtl(block) { var g = block && block.querySelector('.greek-line'); return !!g && getComputedStyle(g).direction === 'rtl'; }
   function clearMark() { document.querySelectorAll('.greek-word.kb-cur').forEach(function (e) { e.classList.remove('kb-cur'); }); }
+  /* roving tabindex: Tab 정지점을 지금 단어 하나로 옮기고, 키보드로 단어에 들어와 있으면 실제 포커스도 옮긴다 */
+  function rove(sp) {
+    var c = sp.closest('.line-block'); c = c && c.parentNode;
+    if (c) c.querySelectorAll('.greek-word[tabindex="0"]').forEach(function (e) { if (e !== sp) e.tabIndex = -1; });
+    sp.tabIndex = 0;
+    var a = document.activeElement;
+    if (a && a !== sp && a.classList && a.classList.contains('greek-word')) sp.focus({ preventScroll: true });
+  }
 
   function setCur(cid, i, wi, scroll) {
     var n = lineCount(cid); if (!n) return;
@@ -14503,6 +14532,7 @@ document.addEventListener('keydown', e => {
     cur = { cid: cid, i: i, wi: wi };
     clearMark();
     if (ws[wi]) ws[wi].classList.add('kb-cur');
+    if (ws[wi]) rove(ws[wi]);
     var target = ws[wi] || block;
     if (scroll !== false && target) {
       var r = target.getBoundingClientRect();
@@ -14537,7 +14567,7 @@ document.addEventListener('keydown', e => {
       else if (wi < 0) {
         if (cur.i > 0) { hydrate(cur.cid, cur.i - 1); setCur(cur.cid, cur.i - 1, words(blockAt(cur.cid, cur.i - 1)).length - 1); }
       } else setCur(cur.cid, cur.i, wi);
-    } else if (k === 'Enter' && cur) {
+    } else if ((k === 'Enter' || (k === ' ' && e.target.classList && e.target.classList.contains('greek-word'))) && cur) {
       if (e.target.closest && e.target.closest('button, a, summary')) return;
       var b = blockAt(cur.cid, cur.i), ws = words(b), sp = ws[cur.wi];
       if (!sp) return;
@@ -14550,6 +14580,14 @@ document.addEventListener('keydown', e => {
     }
   });
 
+  /* Tab 으로 단어에 들어오면 그 단어를 지금 위치로 삼는다 */
+  document.addEventListener('focusin', function (e) {
+    var sp = e.target; if (!sp.classList || !sp.classList.contains('greek-word')) return;
+    var block = sp.closest('.line-block'); if (!block || !block.id) return;
+    var ws = Array.prototype.slice.call(words(block));
+    cur = { cid: cidOf(block), i: +block.dataset.i, wi: ws.indexOf(sp) };
+    rove(sp);
+  });
   /* 마우스로 단어를 눌러도 키보드 위치가 따라오게 한다 */
   document.addEventListener('click', function (e) {
     var sp = e.target.closest && e.target.closest('.greek-word'); if (!sp) return;
