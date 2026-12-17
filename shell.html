@@ -4815,9 +4815,10 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
   <h1>단어장</h1>
   <p class="subtitle">단어를 클릭한 뒤 저장하기 버튼을 누르면 이곳에 모입니다. 작품을 선택하세요.</p>
   <div class="vocab-work-list" id="vocabWorkList"></div>
+  <h2 class="vh-h">백업</h2>
   <div class="vocab-backup-row">
-    <button class="vocab-backup-btn" id="vocabExportBtn" type="button">⬇ 백업 파일로 내보내기</button>
-    <button class="vocab-backup-btn" id="vocabImportBtn" type="button">⬆ 백업 파일 가져오기</button>
+    <button class="vocab-backup-btn" id="vocabExportBtn" type="button">백업 파일로 내보내기</button>
+    <button class="vocab-backup-btn" id="vocabImportBtn" type="button">백업 파일 가져오기</button>
     <input type="file" id="vocabImportInput" accept="application/json" style="display:none;">
   </div>
   <p class="vocab-backup-hint">단어장·시험 기록·메모·내 번역이 전부 이 브라우저에만 저장됩니다. 기기를 바꾸거나 캐시를 지우기 전에 내보내기로 백업해두세요.<br><span id="backupLast"></span></p>
@@ -6958,44 +6959,36 @@ function vocabOverview() {
 }
 const VOCAB_NEW_PER_DAY = 10;   // 오늘 복습에 섞는 새 단어 수
 function vocabSessionList(xs) { return xs.map(x => Object.assign({}, x.it, { _wk: x.wk, _bk: x.b })); }
-function renderVocabCal() {   // 최근 12주(오늘 포함) 칸 달력: 열 = 주, 행 = 요일
-  const log = loadStudyLog(), end = new Date(), start = new Date(end); start.setDate(end.getDate() - 83 - end.getDay());
-  let h = '';
-  for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
-    const k = dayKey(d), n = (log[k] && log[k][0]) || 0, lv = n === 0 ? 0 : n < 10 ? 1 : n < 30 ? 2 : n < 60 ? 3 : 4;
-    h += '<i class="l' + lv + '" title="' + k + ' · ' + n + '"></i>';
-  }
-  return '<div class="vh-cal" aria-hidden="true">' + h + '</div>';
-}
 function vT(t) { return window.SJ_t ? SJ_t(t) : t; }   // 한국어 화면엔 SJ_t 가 없다
 function renderVocabHome() {
   const container = document.getElementById('vocabWorkList'), ov = vocabOverview();
   let top = document.getElementById('vocabHomeTop');   // 요약·틀린 단어는 작품 목록 카드 바깥(위)에
   if (!top) { top = document.createElement('div'); top.id = 'vocabHomeTop'; container.parentNode.insertBefore(top, container); }
   const todayList = ov.due.concat(ov.fresh.slice(0, VOCAB_NEW_PER_DAY)), streak = studyStreak();
-  let h = '<section class="vh-sum">'
-    + '<div class="vh-stats">'
-    + '<div><b>' + ov.due.length + '</b><span>' + vT('복습할 차례') + '</span></div>'
-    + '<div><b>' + ov.memN + '<small>/' + ov.total + '</small></b><span>' + vT('외운 단어') + '</span></div>'
-    + '<div><b>' + streak + '</b><span>' + vT('연속 학습일') + '</span></div>'
-    + '</div>'
-    + (todayList.length
-      ? '<button type="button" class="vocab-flash-start-btn vh-go" id="vhGo">' + SJ_f('오늘 복습 시작 ({0})', todayList.length) + '</button>'
-      : '<p class="vh-none">' + vT(ov.total ? '오늘 복습할 단어가 없어요' : '본문에서 단어를 누르고 저장하면 여기에 모입니다.') + '</p>')
-    + renderVocabCal() + '</section>';
+  const nNew = Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY);
+  const row = (k, n) => '<div class="vh-row"><span>' + vT(k) + '</span><b>' + n + '</b></div>';
+  let h = '<h2 class="vh-h">' + vT('오늘') + '</h2>';
+  if (ov.total) {
+    h += '<div class="vh-card">' + row('복습할 차례', ov.due.length) + row('새 단어', nNew) + '</div>'
+      + (todayList.length
+        ? '<button type="button" class="vocab-flash-start-btn vh-go" id="vhGo">' + SJ_f('오늘 복습 시작 ({0})', todayList.length) + '</button>'
+        : '<p class="vh-none">' + vT('오늘 복습할 단어가 없어요') + '</p>')
+      + '<p class="vh-meta">' + vT('외운 단어') + ' ' + ov.memN + '/' + ov.total + ' · ' + vT('연속 학습일') + ' ' + streak + '</p>';
+  } else {
+    h += '<p class="vh-none">' + vT('본문에서 단어를 누르고 저장하면 여기에 모입니다.') + '</p>';
+  }
   if (ov.wrong.length) {
-    h += '<h2 class="vh-h">' + vT('자주 틀린 단어') + '</h2><div class="vh-wrong">'
-      + ov.wrong.slice(0, 8).map((x, i) => '<button type="button" class="vh-wrow" data-i="' + i + '"><span class="vh-wg">' + escHtml(x.it.g) + '</span><span class="vh-wm">' + escHtml(glossFullText(x.it)) + '</span><span class="vh-wn">' + SJ_f('{0}번 틀림', x.miss) + '</span></button>').join('')
-      + '</div><button type="button" class="vocab-range-btn vh-wgo" id="vhWrongGo">' + SJ_f('틀린 단어 공부하기 ({0})', Math.min(ov.wrong.length, 30)) + '</button>';
+    h += '<div class="vh-h vh-h2"><h2>' + vT('자주 틀린 단어') + '</h2><button type="button" class="vh-link" id="vhWrongGo">' + SJ_f('틀린 단어 공부하기 ({0})', Math.min(ov.wrong.length, 30)) + '</button></div>'
+      + '<div class="vh-card">' + ov.wrong.slice(0, 5).map((x, i) => '<button type="button" class="vh-wrow" data-i="' + i + '"><span class="vh-wg">' + escHtml(x.it.g) + '</span><span class="vh-wm">' + escHtml(glossFullText(x.it)) + '</span><span class="vh-wn">' + SJ_f('{0}번 틀림', x.miss) + '</span></button>').join('') + '</div>';
   }
   if (ov.works.length) h += '<h2 class="vh-h">' + vT('작품') + '</h2>';
   top.innerHTML = h;
   container.innerHTML = '';
   container.hidden = !ov.works.length;
   ov.works.forEach(w => {
-    const btn = document.createElement('button'), pct = w.n ? Math.round(w.mem / w.n * 100) : 0;
+    const btn = document.createElement('button');
     btn.className = 'vocab-work-item';
-    btn.innerHTML = '<span class="vocab-work-name">' + escHtml(w.name) + '<span class="vh-bar"><i style="width:' + pct + '%"></i></span></span>'
+    btn.innerHTML = '<span class="vocab-work-name">' + escHtml(w.name) + '</span>'
       + '<span class="vocab-work-count">' + SJ_f('{0}개 · 외움 {1}', w.n, w.mem) + (w.due ? ' · ' + SJ_f('복습 {0}', w.due) : '') + '</span>';
     btn.addEventListener('click', () => openVocabChapters(w.wk));
     container.appendChild(btn);
@@ -7025,11 +7018,11 @@ function openVocabChapters(workKey) {
   work.chapters.forEach(ch => { if (books.indexOf(ch.book) < 0) books.push(ch.book); });
   books.forEach(b => {
     const list = (data[workKey] && data[workKey][b]) || [], count = list.length, label = vocabChapLabel(workKey, b);
-    const m = list.filter(it => vocabMemG2k(mem, workKey, b, it)).length, pct = count ? Math.round(m / count * 100) : 0;
+    const m = list.filter(it => vocabMemG2k(mem, workKey, b, it)).length;
     const btn = document.createElement('button');
     btn.className = 'vocab-chapter-item';
     btn.innerHTML =
-      '<span class="vocab-chapter-name">' + escHtml(label) + (count ? '<span class="vh-bar"><i style="width:' + pct + '%"></i></span>' : '') + '</span>' +
+      '<span class="vocab-chapter-name">' + escHtml(label) + '</span>' +
       '<span class="vocab-chapter-count">' + (count ? SJ_f('{0}개 · 외움 {1}', count, m) : SJ_f('{0}개', 0)) + '</span>';
     btn.addEventListener('click', () => openVocabWords(workKey, b, work.label, label));
     container.appendChild(btn);
@@ -14408,26 +14401,26 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 .vocab-flash-modal-answer-wrap{flex-direction:column;align-items:stretch;gap:10px}.vocab-flash-modal-answer-wrap>*{max-width:100%}
 .vocab-words-header{flex-wrap:wrap;gap:8px}.vocab-words-header h1{flex:1 0 100%}.vocab-words-header .vocab-quiz-btn{flex:1 1 0}}
 /* 단어장 첫 화면 요약 */
-.vh-sum{margin:6px 0 22px;padding:16px;border:1px solid var(--border-soft);border-radius:var(--radius-lg,14px);background:var(--card-bg)}
-.vh-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-bottom:14px}
-.vh-stats b{display:block;font-size:26px;line-height:1.15;font-weight:700;color:var(--text-main);font-variant-numeric:tabular-nums}
-.vh-stats b small{font-size:13px;font-weight:500;color:var(--text-sub);margin-left:1px}
-.vh-stats span{font-size:12px;color:var(--text-sub)}
-.vh-go{width:100%;min-height:46px;font-size:15px}
-.vh-none{margin:0;text-align:center;color:var(--text-sub);font-size:14px}
-.vh-cal{display:grid;grid-template-rows:repeat(7,11px);grid-auto-flow:column;grid-auto-columns:11px;gap:3px;margin:14px auto 0;width:max-content}
-.vh-cal i{display:block;border-radius:2px;background:color-mix(in srgb,var(--text-faint) 16%,transparent)}
-.vh-cal i.l1{background:color-mix(in srgb,var(--accent) 30%,transparent)}.vh-cal i.l2{background:color-mix(in srgb,var(--accent) 52%,transparent)}
-.vh-cal i.l3{background:color-mix(in srgb,var(--accent) 76%,transparent)}.vh-cal i.l4{background:var(--accent)}
-.vh-h{font-size:15px;margin:20px 0 8px;color:var(--text-main)}
-.vh-wrong{border:1px solid var(--border-soft);border-radius:12px;overflow:hidden;background:var(--card-bg)}
-.vh-wrow{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:baseline;width:100%;padding:11px 14px;border:0;border-top:1px solid var(--border-soft);background:none;text-align:left;cursor:pointer;color:inherit;font:inherit}
-.vh-wrow:first-child{border-top:0}
+.vh-h{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--text-sub);margin:26px 0 8px;letter-spacing:.01em}
+#vocabHomeTop>.vh-h:first-child{margin-top:4px}
+.vh-h2{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.vh-h2 h2{font:inherit;color:inherit;margin:0}
+.vh-link{border:0;background:none;padding:0;font:600 13px var(--sans);color:var(--accent-dark,var(--accent));cursor:pointer;white-space:nowrap}
+.vh-link:hover{text-decoration:underline}
+.vh-card{background:var(--card-bg);border:1px solid var(--border-soft);border-radius:12px;box-shadow:var(--shadow-sm);overflow:hidden}
+.vh-row{display:flex;justify-content:space-between;align-items:baseline;padding:13px 18px;font-size:15px;color:var(--text-main)}
+.vh-row+.vh-row{border-top:.5px solid var(--border)}
+.vh-row b{font-weight:600;font-variant-numeric:tabular-nums}
+.vh-go{display:flex;justify-content:center;width:100%;min-height:44px;margin-top:10px;font-size:15px}
+.vh-none{margin:0;color:var(--text-sub);font-size:14px}
+.vh-meta{margin:8px 0 0;font-size:12.5px;color:var(--text-faint);font-variant-numeric:tabular-nums}
+.vh-wrow{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:baseline;width:100%;padding:12px 18px;border:0;background:none;text-align:left;cursor:pointer;color:inherit;font:inherit}
+.vh-wrow+.vh-wrow{border-top:.5px solid var(--border)}
+.vh-wrow:hover{background:var(--bg-alt)}
 .vh-wg{font-family:var(--serif);font-size:17px}.vh-wm{font-size:13px;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-.vh-wn{font-size:12px;color:#b4442f;white-space:nowrap}
-.vh-wgo{margin-top:10px}
-.vh-bar{display:block;height:4px;margin-top:7px;border-radius:2px;background:color-mix(in srgb,var(--text-faint) 18%,transparent);overflow:hidden;max-width:220px}
-.vh-bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
+.vh-wn{font-size:12px;color:var(--text-faint);white-space:nowrap}
+#view-vocab .vocab-work-count,#view-vocab-chapters .vocab-chapter-count{background:none;padding:0;font-weight:500;color:var(--text-sub)}
+#view-vocab .vocab-backup-row{margin-top:0}
 .sj-edge-back{position:fixed;left:0;top:50%;z-index:300;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;padding-bottom:3px;box-sizing:border-box;background:var(--card-bg);color:var(--text-sub);box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;pointer-events:none}
 .sj-edge-back.go{background:var(--text-main);color:var(--bg)}
 .sj-fmemo{display:block;width:100%;min-height:44px;resize:vertical;font-family:var(--sans);font-size:13.5px;color:var(--text-main);border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;box-sizing:border-box;background:var(--bg-alt);margin:2px 0 8px}

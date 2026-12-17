@@ -2123,4 +2123,6 @@
 "가져오기가 완료되었습니다 ({0}). 페이지를 새로고침합니다.":"Importação concluída ({0}). A página será recarregada.",
 "백업 파일: {0}\n내용: {1} ({2})":"Arquivo de backup: {0}\nConteúdo: {1} ({2})",
 "이 앱의 백업 파일이 아닌 것 같아요 ({0}). 그래도 가져올까요?":"Não parece um backup deste app ({0}). Importar mesmo assim?",
-"선택한 메모 {0}개를 삭제할까요?\n삭제하면 되돌릴 수 없어요. 필요하면 먼저 단어장 화면에서 백업 파일로 내보내 두세요.":"Excluir {0} notas escolhidas?\nNão dá para desfazer. Se precisar, exporte antes um backup em Vocabulário."}
+"선택한 메모 {0}개를 삭제할까요?\n삭제하면 되돌릴 수 없어요. 필요하면 먼저 단어장 화면에서 백업 파일로 내보내 두세요.":"Excluir {0} notas escolhidas?\nNão dá para desfazer. Se precisar, exporte antes um backup em Vocabulário.",
+"백업 파일로 내보내기":"Exportar backup",
+"백업 파일 가져오기":"Importar backup"}
