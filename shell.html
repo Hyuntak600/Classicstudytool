@@ -14668,27 +14668,36 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 :root{
   --radius-sm:6px;--radius-md:8px;--radius-lg:10px;
   --sans:"Pretendard Variable",Pretendard,"Noto Sans","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Hebrew",sans-serif;
-  --shadow-sm:none;--shadow-md:0 1px 2px rgba(16,20,30,.06);--shadow-lg:0 12px 32px -12px rgba(16,20,30,.3);--soft-shadow:none;--gilt:var(--accent);
+  --shadow-sm:none;--shadow-md:0 1px 2px rgba(43,33,25,.06);--shadow-lg:0 12px 32px -12px rgba(43,33,25,.3);--soft-shadow:none;--gilt:var(--accent);
 }
 :root:not([data-theme="dark"]){
-  --bg:#fafaf8;--bg-alt:#f2f2ee;--card-bg:#fff;--border:#dcdcd5;--border-soft:#e8e8e2;
-  --text-main:#1b1d23;--text-sub:#555a67;--text-faint:#8a8f9b;
-  --accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--on-accent:#fff;
+  /* 서재와 같은 한 벌: 종이 · 먹빛(#2B2119) · 청금석(#2F4699). 흐린 글자도 바탕에서 4.5:1 이상 */
+  --bg:#faf8f3;--bg-alt:#f2eee5;--card-bg:#fff;--border:#ddd5c6;--border-soft:#ebe5d9;
+  --text-main:#2B2119;--text-sub:#5a4c3c;--text-faint:#76664f;
+  --accent:#2F4699;--accent-dark:#24387d;--accent-2:#2F4699;--accent-light:#e9ecf6;--on-accent:#fff;
 }
 :root[data-theme="dark"]{
-  --bg:#121316;--bg-alt:#181a1f;--card-bg:#1c1e24;--border:#33363f;--border-soft:#272a32;
-  --text-main:#e9e9e6;--text-sub:#a0a4b0;--text-faint:#767b88;
-  --accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--on-accent:#0d1626;
+  --bg:#14120f;--bg-alt:#1a1713;--card-bg:#201c17;--border:#3a342a;--border-soft:#2b261e;
+  --text-main:#EDE2CB;--text-sub:#B5A68A;--text-faint:#9a8c74;
+  --accent:#93A6E6;--accent-dark:#b8c4f0;--accent-2:#93A6E6;--accent-light:#232a42;--on-accent:#10162b;
   --shadow-lg:0 12px 32px -12px rgba(0,0,0,.6);
 }
 /* 그라데이션 버튼 → 단색 */
-.controls-row button.active,.jump-nav button.active,.vocab-save-btn.saved,.vocab-flash-start-btn,.vocab-quiz-btn,.vocab-flash-modal-nav-btn.primary,
-.quiz-dir-btn.active,.quiz-start-btn,.quiz-result-actions button,.cs-cta,.mac-tile.ready,.vocab-rate-btn.yes,.ai-primary,.ai-primary:hover:not(:disabled),
+/* 화면마다 '하는 일' 버튼 하나만 채움. 켜짐·선택·저장됨 같은 상태는 연한 바탕으로 나눈다 */
+.vocab-quiz-btn,.vocab-flash-modal-nav-btn.primary,
+.quiz-start-btn,.quiz-result-actions button:first-child,.cs-cta,.vocab-rate-btn.yes,.ai-primary,.ai-primary:hover:not(:disabled),
 .ai-btn.ai-primary,.ai-btn.ai-primary:hover:not(:disabled),#aiOverlay .ai-btn.ai-primary,#aiOverlay .ai-btn.ai-primary:hover:not(:disabled),
-:root[data-theme="dark"] .ai-btn.ai-primary,:root[data-theme="dark"] #aiOverlay .ai-btn.ai-primary,:root[data-theme="dark"] .controls-row button.active,
-:root:not([data-theme="dark"]) .controls-row button.active,.ai-num,:root:not([data-theme="dark"]) .ai-num,.mac-dd-item.hi,.mac-ng-cell.sel,.mac-ng-cell.sel:hover,
+:root[data-theme="dark"] .ai-btn.ai-primary,:root[data-theme="dark"] #aiOverlay .ai-btn.ai-primary,.ai-num,:root:not([data-theme="dark"]) .ai-num,
 .mac-ng-foot button.go,:root[data-theme="dark"] .mac-ng-foot button.go,#artPeekBtn{
   background:var(--accent)!important;background-image:none!important;color:var(--on-accent)!important;border-color:transparent!important;box-shadow:none!important;text-shadow:none!important;
+}
+.vocab-flash-start-btn,.quiz-result-actions button:not(:first-child),
+#aiOverlay :is(#aiPlainGo,#aiUnsavedDl,#aiImpGo,#aiNwAdd,#aiQCopy).ai-btn.ai-primary,#aiOverlay :is(#aiPlainGo,#aiUnsavedDl,#aiImpGo,#aiNwAdd,#aiQCopy).ai-btn.ai-primary:hover:not(:disabled){
+  background:transparent!important;background-image:none!important;color:var(--accent-dark)!important;border:1px solid var(--accent)!important;box-shadow:none!important;text-shadow:none!important;
+}
+.controls-row button.active,:root:not([data-theme="dark"]) .controls-row button.active,:root[data-theme="dark"] .controls-row button.active,
+.jump-nav button.active,.vocab-save-btn.saved,.quiz-dir-btn.active,.mac-tile.ready,.mac-dd-item.hi,.mac-ng-cell.sel,.mac-ng-cell.sel:hover{
+  background:var(--accent-light)!important;background-image:none!important;color:var(--accent-dark)!important;border-color:var(--accent)!important;box-shadow:none!important;text-shadow:none!important;
 }
 #aiOverlay #aiExpDl.ai-btn.ai-primary,#aiOverlay #aiExpDl.ai-btn.ai-primary:hover:not(:disabled){background:transparent!important;color:var(--accent-dark)!important;border:1px solid var(--accent)!important}
 /* 머리글·바닥글 */
@@ -14707,10 +14716,15 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 .shelf-group{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--text-faint)}
 .shelf-group::after{background:var(--border-soft)!important}
 /* 읽기 화면 · 패널 · 창 */
-.greek-line{border:1px solid var(--border-soft)!important;border-radius:8px!important;box-shadow:none!important;animation:none!important}
-.greek-line:hover{border-color:var(--border)!important;box-shadow:none!important}
+/* 원문 행은 상자 없이 이어 읽는 글: 행 사이 선 한 겹과 행 번호로만 나눈다. 누를 수 있는 건 단어라 행 hover 없음 */
+.greek-line{border:0!important;border-radius:0!important;box-shadow:none!important;animation:none!important;background:transparent!important;padding:4px 0!important;margin-bottom:8px!important}
+.greek-line:hover{border:0!important;box-shadow:none!important}
+.line-block.flash .greek-line{background:var(--accent-light)!important;border-radius:6px!important}
+.line-block.bookmarked .greek-line{box-shadow:inset 3px 0 0 var(--accent)!important;padding-left:12px!important}
+:is(#view-genesis1,.heb-view) .line-block.bookmarked .greek-line{box-shadow:inset -3px 0 0 var(--accent)!important;padding-left:0!important;padding-right:12px!important}
+.line-block.sj-long .greek-line{padding-right:8px!important}
 .info-panel-inner{border:1px solid var(--border)!important;border-radius:10px!important;box-shadow:none!important}
-.word-sheet .info-panel-inner{border-radius:14px 14px 0 0!important;box-shadow:0 -8px 28px -12px rgba(16,20,30,.28)!important}
+.word-sheet .info-panel-inner{border-radius:14px 14px 0 0!important;box-shadow:0 -8px 28px -12px rgba(43,33,25,.28)!important}
 .book-badge{border-radius:6px}
 #aiOverlay{-webkit-backdrop-filter:none;backdrop-filter:none}
 #aiOverlay .ai-card{border:1px solid var(--border)!important;border-radius:12px!important;box-shadow:var(--shadow-lg)!important}
@@ -14728,8 +14742,8 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 .legend .dot.pending{background:var(--border)!important}
 .shelf-body-inner .legend{border-top:0}
 .shelf-set-btn{border-radius:6px}
-:root:not([data-theme="dark"]) #view-iliad1,:root:not([data-theme="dark"]) :is(#view-iliad6,.gnt-view),:root:not([data-theme="dark"]) #view-iliad24,:root:not([data-theme="dark"]) #view-meta1,:root:not([data-theme="dark"]) :is(#view-meta14,.lat-view),:root:not([data-theme="dark"]) :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view),:root:not([data-theme="dark"]) :is(#view-genesis1,.heb-view),:root:not([data-theme="dark"]) #view-cid1,:root:not([data-theme="dark"]) #view-lusiadas1,:root:not([data-theme="dark"]) #view-comingsoon{--accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--border:#dcdcd5;--border-soft:#e8e8e2}
-:root[data-theme="dark"] #view-iliad1,:root[data-theme="dark"] :is(#view-iliad6,.gnt-view),:root[data-theme="dark"] #view-iliad24,:root[data-theme="dark"] #view-meta1,:root[data-theme="dark"] :is(#view-meta14,.lat-view),:root[data-theme="dark"] :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view),:root[data-theme="dark"] :is(#view-genesis1,.heb-view),:root[data-theme="dark"] #view-cid1,:root[data-theme="dark"] #view-lusiadas1,:root[data-theme="dark"] #view-comingsoon{--accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--border:#33363f;--border-soft:#272a32}
+:root:not([data-theme="dark"]) #view-iliad1,:root:not([data-theme="dark"]) :is(#view-iliad6,.gnt-view),:root:not([data-theme="dark"]) #view-iliad24,:root:not([data-theme="dark"]) #view-meta1,:root:not([data-theme="dark"]) :is(#view-meta14,.lat-view),:root:not([data-theme="dark"]) :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view),:root:not([data-theme="dark"]) :is(#view-genesis1,.heb-view),:root:not([data-theme="dark"]) #view-cid1,:root:not([data-theme="dark"]) #view-lusiadas1,:root:not([data-theme="dark"]) #view-comingsoon{--accent:#2F4699;--accent-dark:#24387d;--accent-2:#2F4699;--accent-light:#e9ecf6;--border:#ddd5c6;--border-soft:#ebe5d9}
+:root[data-theme="dark"] #view-iliad1,:root[data-theme="dark"] :is(#view-iliad6,.gnt-view),:root[data-theme="dark"] #view-iliad24,:root[data-theme="dark"] #view-meta1,:root[data-theme="dark"] :is(#view-meta14,.lat-view),:root[data-theme="dark"] :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view),:root[data-theme="dark"] :is(#view-genesis1,.heb-view),:root[data-theme="dark"] #view-cid1,:root[data-theme="dark"] #view-lusiadas1,:root[data-theme="dark"] #view-comingsoon{--accent:#93A6E6;--accent-dark:#b8c4f0;--accent-2:#93A6E6;--accent-light:#232a42;--border:#3a342a;--border-soft:#2b261e}
 :root #aiOverlay{--ai-link-c:var(--accent-dark)}
 :root:not([data-theme="dark"]) .ai-seg button.on,#aiOverlay #aiAutoKeep[aria-pressed="true"]{color:var(--accent-dark)}
 #view-hub .shelf,#view-hub #shelfGenesis,#view-hub #shelfIliad{border:0;border-radius:14px;box-shadow:0 10px 30px -14px rgba(20,22,30,.35);overflow:hidden}
