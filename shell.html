@@ -14752,15 +14752,16 @@ html #view-vocab,html #view-vocab-chapters{max-width:calc(660px * var(--pwk,1))}
 .sj-edge-back.go{background:var(--text-main);color:var(--bg)}
 .sj-fmemo{display:block;width:100%;min-height:44px;resize:vertical;font-family:var(--sans);font-size:13.5px;color:var(--text-main);border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;box-sizing:border-box;background:var(--bg-alt);margin:2px 0 8px}
 .sj-fmemo-1{min-height:34px}
-.sj-plain{max-width:620px;margin:12px 0 4px;display:flex;flex-direction:column;gap:10px}
-.sj-plain-short{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px}
-.sj-plain-long{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
-.sj-pf{display:flex;flex-direction:column;gap:3px;min-width:0}
-.sj-pf-l{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--text-sub)}
-.sj-plain .sj-fmemo{margin:0;padding:6px 9px;font-size:13px;min-height:32px;line-height:1.45}
-.sj-plain .sj-fmemo-1{resize:none;height:32px;overflow:hidden;white-space:nowrap}
-.sj-plain-long .sj-fmemo{min-height:106px;resize:vertical}
-@media (max-width:640px){.sj-plain-long{grid-template-columns:1fr}.sj-plain-long .sj-fmemo{min-height:64px}}
+.sj-plain{max-width:560px;margin:10px 0 6px;display:flex;flex-direction:column;gap:6px}
+.sj-pf{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:start;column-gap:10px;min-width:0}
+.sj-pf-l{font-family:var(--sans);font-size:11.5px;font-weight:600;color:var(--text-sub);padding-top:5px;line-height:1.3}
+.sj-plain .sj-fmemo{margin:0;padding:4px 8px;font-size:13px;line-height:1.45;min-height:0;height:auto;background:transparent;border:1px solid color-mix(in srgb,var(--border) 75%,transparent);border-radius:5px;resize:none;overflow:hidden;transition:border-color .15s}
+.sj-plain .sj-fmemo:focus{outline:none;border-color:var(--accent);background:var(--card-bg)}
+.sj-plain .sj-fmemo-1{max-width:260px;white-space:pre-wrap}
+.sj-plain-panel .memo-actions{margin-left:102px;height:14px;margin-top:2px}
+.sj-plain-panel .sj-pf-l{margin:0}
+.sj-plain-panel .memo-box{margin:0;min-height:0;padding:6px 9px;font-size:13px;line-height:1.45;background:transparent;border:1px solid color-mix(in srgb,var(--border) 75%,transparent);border-radius:5px;resize:none;overflow:hidden}
+@media (max-width:420px){.sj-pf{grid-template-columns:76px minmax(0,1fr);column-gap:8px}.sj-plain-panel .memo-actions{margin-left:84px}.sj-plain .sj-fmemo-1{max-width:none}}
 .sj-fmemo:focus{outline:none;border-color:var(--accent);background:var(--card-bg)}
 /* 한국어가 아닌 화면: 앱 번역은 한국어뿐이라 번역 버튼·번역 칸을 뺀다(2026-12-17 운영자) */
 html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="ko"]) .trans-box:not(.sj-tr){display:none!important}
@@ -15512,20 +15513,29 @@ function plainPanel(panel, w, memoKey) {
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
   if (!memoLab) return;
   [].forEach.call(panel.querySelectorAll('p.gloss, p.meta'), function (g) { if (!g.textContent.trim()) g.remove(); });
-  // 한 장의 카드: 위 줄은 짧은 칸 4개(넓으면 4열, 좁으면 2열), 아래 줄은 긴 칸 3개(넓으면 3열, 폰은 1열)
+  // 한 열: 줄마다 왼쪽 이름, 오른쪽 칸. 짧은 칸은 한 줄, 긴 칸은 두 줄에서 시작해 글이 늘면 같이 커짐 (2026-12-17 운영자)
   var mk = memoKey || w.g, box = document.createElement('div'); box.className = 'sj-plain';
-  var shortG = document.createElement('div'); shortG.className = 'sj-plain-short';
-  var longG = document.createElement('div'); longG.className = 'sj-plain-long';
-  box.appendChild(shortG); box.appendChild(longG);
   memoLab.parentNode.insertBefore(box, memoLab);
   PLAIN_FIELDS.forEach(function (x) {
     var c = document.createElement('label'); c.className = 'sj-pf';
     var l = document.createElement('span'); l.className = 'sj-pf-l'; l.textContent = x[0];
-    var ta = fmemoBox(mk, x[1], x[2] === 1 ? 1 : 4); ta.placeholder = '';
+    var ta = fmemoBox(mk, x[1], x[2] === 1 ? 1 : 2); ta.placeholder = '';
+    if (x[2] !== 1) c.classList.add('sj-pf-long');
     c.appendChild(l); c.appendChild(ta);
-    (x[2] === 1 ? shortG : longG).appendChild(c);
+    box.appendChild(c);
+    SJ_autoGrow(ta);
   });
   panel.classList.add('sj-plain-panel');
+  // 내 메모도 같은 줄 모양으로 (저장 코드는 querySelector('.memo-box') 로 찾으므로 옮겨도 됨)
+  var mb = memoLab.nextElementSibling;
+  if (mb && mb.tagName === 'TEXTAREA') { var row = document.createElement('div'); row.className = 'sj-pf sj-pf-long sj-pf-memo'; memoLab.parentNode.insertBefore(row, memoLab); memoLab.className = 'sj-pf-l'; mb.rows = 2; row.appendChild(memoLab); row.appendChild(mb); box.appendChild(row); }
+}
+/* 글이 늘면 칸도 같이 커짐 (스크롤 없이). 숨은 패널에선 높이가 0 이라 보일 때 다시 잰다 */
+function SJ_autoGrow(ta) {
+  var fit = function () { if (!ta.offsetParent) return; ta.style.height = 'auto'; ta.style.height = (ta.scrollHeight + 2) + 'px'; };
+  ta.addEventListener('input', fit);
+  requestAnimationFrame(fit);
+  if (window.IntersectionObserver) { var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) fit(); }); io.observe(ta); }
 }
 function fmemoBox(mk, f, rows) {
   var k = 'memof::' + mk + '::' + f, ta = document.createElement('textarea'), timer = null;
