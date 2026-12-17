@@ -13,7 +13,7 @@ const DATA = path.join(ROOT, 'data');
 
 // 파일을 실행하지 않고 글자로 센다(빠름). 한 줄짜리든 들여쓴 JSON이든 "ref": 하나가 행 하나
 function scanFile(file) {
-  const txt = fs.readFileSync(file, 'utf8'), out = {}, re = /\[['"]((?:delta:)?data-lines[A-Za-z]+\d*)['"]\]\s*=(?!=)/g, marks = [];
+  const txt = fs.readFileSync(file, 'utf8'), out = {}, re = /\[['"]((?:delta:)?data-lines[A-Za-z0-9]+)['"]\]\s*=(?!=)/g, marks = [];
   let m; while ((m = re.exec(txt))) marks.push([m.index, m[1]]);
   marks.forEach(([at, key], i) => {
     if (out[key]) return;                                   // d['x'] = d['x'] || [ … ] 의 두 번째 표기는 건너뜀
@@ -23,6 +23,8 @@ function scanFile(file) {
   return out;
 }
 
+const CAT = JSON.parse(fs.readFileSync(path.join(DATA, 'catalog.json'), 'utf8'));
+const NAMES = Object.values(CAT.works || CAT).map(w => w && w.name).filter(n => n && /\d/.test(n)).sort((x, y) => y.length - x.length);
 const out = {};
 let files = 0;
 for (const lang of fs.readdirSync(DATA)) {
@@ -39,7 +41,12 @@ for (const lang of fs.readdirSync(DATA)) {
       }
     }
     for (const [k, v] of Object.entries(raw)) {
-      const m = /^data-lines([A-Za-z]+?)(\d*)$/.exec(k); if (!m || !v[1]) continue;
+      // 이름에 숫자가 든 작품(Vg1Sa 등)은 catalog 이름으로 먼저 가른다
+      let m = null;
+      const nm = NAMES.find(n => k.startsWith('data-lines' + n) && /^\d*$/.test(k.slice(10 + n.length)));
+      if (nm) m = [k, nm, k.slice(10 + nm.length)];
+      else m = /^data-lines([A-Za-z]+?)(\d*)$/.exec(k);
+      if (!m || !v[1]) continue;
       (out[m[1]] = out[m[1]] || {})[m[2] ? +m[2] : 1] = v;
     }
   }
