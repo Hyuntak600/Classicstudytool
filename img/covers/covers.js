@@ -4015,8 +4015,7 @@ window.__COVERS = {
   "holder": "고궁박물원 (베이징)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:The_Qianlong_Emperor_in_Ceremonial_Armour_on_Horseback.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Qianlong_Emperor_in_Ceremonial_Armour_on_Horseback.jpg/960px-The_Qianlong_Emperor_in_Ceremonial_Armour_on_Horseback.jpg"
+  "note": ""
  },
  "shelfSanguo": {
   "name": "삼국지연의",
@@ -4034,8 +4033,7 @@ window.__COVERS = {
   "holder": "고궁박물원 (베이징)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Shang_Xi,_Guan_Yu_Captures_General_Pang_De.JPG",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Shang_Xi%2C_Guan_Yu_Captures_General_Pang_De.JPG/960px-Shang_Xi%2C_Guan_Yu_Captures_General_Pang_De.JPG"
+  "note": ""
  },
  "shelfXihanyanyi": {
   "name": "서한연의",
@@ -4053,8 +4051,7 @@ window.__COVERS = {
   "holder": "보스턴 미술관",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Liu_Bang_enters_Guanzhong,_by_Zhao_Boju,_12th_century.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Liu_Bang_enters_Guanzhong%2C_by_Zhao_Boju%2C_12th_century.jpg/960px-Liu_Bang_enters_Guanzhong%2C_by_Zhao_Boju%2C_12th_century.jpg"
+  "note": ""
  },
  "shelfSamguksagi": {
   "name": "삼국사기",
@@ -4072,8 +4069,7 @@ window.__COVERS = {
   "holder": "삼성미술관 리움",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Jeong_Seon-Geumgangjeondo.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Jeong_Seon-Geumgangjeondo.jpg/960px-Jeong_Seon-Geumgangjeondo.jpg"
+  "note": ""
  },
  "shelfSamgukyusa": {
   "name": "삼국유사",
