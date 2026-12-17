@@ -1,0 +1,106 @@
+{
+ "works": {
+  "aeneid": {
+   "author": "Virgil",
+   "books": {
+    "1": "Juno's storm drives the Trojans to Carthage; Venus guides Aeneas, and Queen Dido welcomes them.",
+    "10": "A council of the gods; Aeneas returns, Turnus kills Pallas, and Aeneas kills Lausus and his father Mezentius.",
+    "11": "Pallas is buried and a truce is made; the warrior maiden Camilla fights for the Latins and is killed.",
+    "12": "Aeneas and Turnus meet in single combat; Juno is reconciled, and Aeneas kills Turnus.",
+    "2": "Aeneas tells of Troy's fall: the wooden horse, Laocoön and Sinon, the death of Priam and the loss of his wife Creusa.",
+    "3": "Aeneas tells of his wanderings through Thrace, Delos, Crete and Buthrotum, the Harpies and the Cyclopes, and his father Anchises' death in Sicily.",
+    "4": "Dido falls in love with Aeneas; Mercury orders him to leave for Italy, and Dido takes her own life.",
+    "5": "Funeral games for Anchises in Sicily; the Trojan women set fire to the ships, and the helmsman Palinurus is lost.",
+    "6": "Guided by the Sibyl of Cumae and the golden bough, Aeneas enters the underworld, meets Dido's shade and sees Rome's future heroes.",
+    "7": "The Trojans reach Latium and King Latinus; Juno sends the Fury Allecto, and war breaks out with Turnus.",
+    "8": "Aeneas seeks help from Evander on the site of future Rome; Venus brings him a shield showing Roman history.",
+    "9": "Turnus attacks the Trojan camp while Aeneas is away; the friends Nisus and Euryalus die on a night mission."
+   },
+   "intro": "Virgil's Aeneid, a Latin epic in dactylic hexameter (29–19 BC): 12 books on Aeneas, who flees burning Troy and sails to Italy to found the Roman people.\n\nThe first six books follow his wanderings, his love for Dido of Carthage and his descent to the underworld; the last six tell of the war in Latium against Turnus. Written under Augustus, it is the central poem of Latin literature and a staple of Latin classes.\n\nOn Unstolen you can read the full Latin text line by line. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
+  },
+  "iliad": {
+   "author": "Homer",
+   "books": {
+    "1": "Chryses' plea and Apollo's plague; Agamemnon takes Briseis from Achilles, who withdraws from the fighting and asks Thetis to win him honour from Zeus.",
+    "10": "A night raid: Odysseus and Diomedes capture the Trojan spy Dolon and kill the Thracian king Rhesus.",
+    "11": "Agamemnon's deeds in battle; he, Diomedes and Odysseus are wounded, and Nestor urges Patroclus to persuade Achilles.",
+    "12": "The Trojans storm the Achaean wall; Sarpedon breaches it and Hector smashes the gate with a stone.",
+    "13": "Poseidon secretly aids the Achaeans in the battle at the ships; Idomeneus distinguishes himself.",
+    "14": "Hera seduces Zeus and lulls him to sleep so that Poseidon can help the Achaeans; Ajax strikes Hector down with a stone.",
+    "15": "Zeus wakes and turns the tide; Apollo restores Hector, and the Trojans reach the ships while Ajax holds them off.",
+    "16": "Patroclus fights in Achilles' armour, kills Sarpedon and is slain by Hector with the help of Apollo and Euphorbus.",
+    "17": "Greeks and Trojans fight over the body of Patroclus; Hector takes Achilles' armour and Menelaus carries the body back.",
+    "18": "Achilles mourns Patroclus; Thetis asks Hephaestus for new armour, and the god forges the famous Shield of Achilles.",
+    "19": "Achilles is reconciled with Agamemnon and arms for battle; his horse Xanthus foretells his death.",
+    "2": "Zeus sends Agamemnon a deceptive dream; the army is tested and nearly sails home, Odysseus silences Thersites, and the Catalogue of Ships lists the forces.",
+    "20": "The gods join the fighting; Achilles meets Aeneas, whom Poseidon rescues, and slaughters the Trojans.",
+    "21": "Achilles fills the river Scamander with dead and fights the river god until Hephaestus drives it back with fire; the gods clash.",
+    "22": "Hector waits alone outside the walls; Achilles chases him three times around Troy, kills him and drags the body away.",
+    "23": "Patroclus' ghost asks for burial; Achilles holds his funeral and the funeral games.",
+    "24": "Priam goes by night to Achilles' hut to ransom Hector's body; the two weep together, and Troy mourns and buries Hector.",
+    "3": "Paris and Menelaus fight a duel for Helen, who names the Greek heroes from the walls of Troy; Aphrodite snatches Paris away from death.",
+    "4": "Pandarus breaks the truce by wounding Menelaus with an arrow; Agamemnon rallies his captains and the armies clash.",
+    "5": "The great deeds of Diomedes, who with Athena's help wounds Aphrodite and even Ares.",
+    "6": "Glaucus and Diomedes exchange armour as guest-friends; Hector returns to Troy and parts from Andromache and their son Astyanax.",
+    "7": "Hector and Ajax fight an undecided duel; a truce lets both sides burn their dead, and the Achaeans build a wall around their ships.",
+    "8": "Zeus forbids the gods to intervene; the Trojans drive the Achaeans back and camp on the plain by night.",
+    "9": "Odysseus, Phoenix and Ajax carry Agamemnon's offer of gifts to Achilles, who refuses to return to the war."
+   },
+   "intro": "Homer's Iliad, an ancient Greek epic in dactylic hexameter (c. 8th century BC): 24 books on the wrath of Achilles in the tenth year of the Trojan War.\n\nOften called the first work of Western literature, it follows Achilles after his quarrel with Agamemnon, Hector defending Troy, the death of Patroclus and Priam's plea for his son's body. It is a poem about honour, grief, death and reconciliation.\n\nOn Unstolen you can read the Greek text line by line, with part of speech, parsing and meaning for every word. Some books include line translations. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
+  },
+  "lunyu": {
+   "intro": "The Analects (Lunyu, 論語), sayings and short dialogues of Confucius and his disciples in Literary Chinese, compiled by his followers after his death, in 20 books.\n\nIt deals with learning, ren (humaneness), ritual, filial piety and good government, and opens with the famous line on the joy of learning and practising what one has learned. For over two thousand years it was a core text of education in China, Korea, Japan and Vietnam.\n\nOn Unstolen you can read the full Literary Chinese text line by line. Each line has room for your own translation and notes."
+  },
+  "meta": {
+   "author": "Ovid",
+   "books": {
+    "1": "The creation of the world, the four ages, the flood and Deucalion and Pyrrha, Apollo and Daphne, and Io.",
+    "10": "Orpheus loses Eurydice and sings of Ganymede, Hyacinthus, Pygmalion, Myrrha, and Venus and Adonis.",
+    "11": "The death of Orpheus; Midas and the golden touch, and the love of Ceyx and Alcyone.",
+    "12": "The Greeks sail for Troy; Cycnus, Nestor's tale of Caeneus and the Lapiths and Centaurs, and the death of Achilles.",
+    "13": "Ajax and Ulysses contest Achilles' armour; the sorrows of Hecuba, Aeneas sets out, and Acis, Galatea and Polyphemus.",
+    "14": "Glaucus and Scylla, Circe and Picus; Aeneas in Italy, Pomona and Vertumnus, and Romulus becomes a god.",
+    "15": "Numa and the teaching of Pythagoras; Hippolytus, Aesculapius comes to Rome, Julius Caesar is deified, and Ovid's epilogue.",
+    "2": "Phaethon drives the chariot of the Sun; Callisto, the raven and the crow, and Jupiter carries off Europa.",
+    "3": "Cadmus founds Thebes; Actaeon, Semele, Narcissus and Echo, and the death of Pentheus.",
+    "4": "The daughters of Minyas tell of Pyramus and Thisbe and of Salmacis and Hermaphroditus; Perseus rescues Andromeda.",
+    "5": "Perseus fights at his wedding feast; the Muses' contest with the Pierides, and Ceres and Proserpina.",
+    "6": "Arachne, Niobe, the Lycian peasants, Marsyas, and Tereus, Procne and Philomela.",
+    "7": "Medea helps Jason win the Golden Fleece and restores Aeson; Theseus in Athens, and Cephalus and Procris.",
+    "8": "Scylla betrays her father to Minos; Daedalus and Icarus, the Calydonian boar, Baucis and Philemon, and Erysichthon.",
+    "9": "Hercules wrestles Achelous, is poisoned by Nessus' robe and is deified; Byblis, and the transformation of Iphis."
+   },
+   "intro": "Ovid's Metamorphoses, a Latin poem in dactylic hexameter (finished c. AD 8): 15 books of myths of transformation, from the creation of the world to Julius Caesar.\n\nIt retells some 250 myths, among them Apollo and Daphne, Narcissus and Echo, Pyramus and Thisbe, Daedalus and Icarus, and Orpheus and Eurydice. From Shakespeare on, painters, poets and playwrights have drawn on it more than on almost any other ancient book.\n\nOn Unstolen you can read the Latin text line by line; books 1 and 14 also give part of speech, parsing and meaning for every word. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
+  },
+  "odyssey": {
+   "author": "Homer",
+   "books": {
+    "1": "The Muse is invoked; the gods decide Odysseus must return home, and Athena, disguised as Mentes, urges Telemachus to stand up to the suitors.",
+    "10": "Aeolus' bag of winds, the cannibal Laestrygonians, and a year with the enchantress Circe.",
+    "11": "In the land of the dead Odysseus consults Tiresias and meets his mother, Agamemnon and Achilles.",
+    "12": "The Sirens, Scylla and Charybdis, and the cattle of the Sun; his crew is lost and he drifts to Calypso's island.",
+    "13": "The Phaeacians carry Odysseus to Ithaca; Athena disguises him as an old beggar.",
+    "14": "Odysseus is welcomed by the loyal swineherd Eumaeus and tells him a false story of his life.",
+    "15": "Telemachus returns from Sparta and avoids the suitors' ambush; Eumaeus tells his own story.",
+    "16": "Odysseus reveals himself to Telemachus, and father and son plan the suitors' death.",
+    "17": "Odysseus enters his palace as a beggar; his old dog Argus recognises him and dies; the suitors insult him.",
+    "18": "Odysseus fights the beggar Irus; Penelope appears before the suitors and draws gifts from them.",
+    "19": "Penelope talks with the disguised Odysseus; the nurse Eurycleia recognises him by his scar.",
+    "2": "Telemachus calls an assembly in Ithaca, is mocked by the suitors and secretly sets sail in search of news of his father.",
+    "20": "Omens from Zeus; the suitors feast for the last time, and the seer Theoclymenus foresees their doom.",
+    "21": "Penelope sets the contest of the bow; none of the suitors can string it, but Odysseus does and shoots through the axes.",
+    "22": "Odysseus, Telemachus and their two loyal herdsmen kill the suitors.",
+    "23": "Penelope tests Odysseus with the secret of their bed, and husband and wife are reunited.",
+    "24": "The suitors' souls go down to Hades; Odysseus meets his father Laertes, and Athena makes peace in Ithaca.",
+    "3": "Telemachus visits Nestor at Pylos, who tells of the Greeks' return from Troy and of Agamemnon's murder.",
+    "4": "At Sparta Menelaus and Helen receive Telemachus; Menelaus tells of Proteus, and the suitors plot an ambush.",
+    "5": "Hermes orders Calypso to release Odysseus; he builds a raft, Poseidon wrecks it, and he swims ashore on Scheria.",
+    "6": "Athena sends the princess Nausicaa to the shore, where she finds Odysseus and guides him toward the city.",
+    "7": "Odysseus enters the palace of Alcinous and Arete and asks for help to go home.",
+    "8": "The Phaeacians hold games; the bard Demodocus sings of Ares and Aphrodite and of the wooden horse, and Odysseus weeps.",
+    "9": "Odysseus reveals his name and tells of the Cicones, the Lotus-eaters and the Cyclops Polyphemus."
+   },
+   "intro": "Homer's Odyssey, an ancient Greek epic in dactylic hexameter (c. 8th century BC): 24 books on Odysseus' ten-year journey home from Troy to Ithaca.\n\nOdysseus meets the Cyclops, Circe, the Sirens and the shades of the dead, while his wife Penelope holds off the suitors and his son Telemachus goes in search of news. It is a story of cunning, hospitality, loyalty and homecoming that has shaped adventure stories ever since.\n\nOn Unstolen you can read the Greek text line by line; books 1–8 also give part of speech, parsing and meaning for every word. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
+  }
+ }
+}

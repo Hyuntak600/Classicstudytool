@@ -1,0 +1,23 @@
+{
+ "works": {
+  "aeneid": {
+   "author": "Virgílio",
+   "intro": "A Eneida de Virgílio, épico latino em hexâmetros dactílicos (29–19 a.C.): 12 livros sobre Eneias, que foge de Troia e navega até a Itália para fundar o povo romano.\n\nOs seis primeiros livros narram as suas viagens, o amor por Dido de Cartago e a descida ao mundo dos mortos; os seis últimos, a guerra no Lácio contra Turno. Escrita sob Augusto, é o poema central da literatura latina e um clássico das aulas de latim.\n\nNo Unstolen você pode ler o texto latino completo, linha a linha. Você pode marcar sílabas longas e breves (escansão) em cada verso. Cada linha tem espaço para a sua própria tradução e notas."
+  },
+  "iliad": {
+   "author": "Homero",
+   "intro": "A Ilíada de Homero, poema épico grego em hexâmetros dactílicos (c. século VIII a.C.): 24 cantos sobre a ira de Aquiles no décimo ano da Guerra de Troia.\n\nMuitas vezes considerada a primeira obra da literatura ocidental, acompanha Aquiles após a disputa com Agamêmnon, Heitor defendendo Troia, a morte de Pátroclo e a súplica de Príamo pelo corpo do filho. É um poema sobre honra, luto, morte e reconciliação.\n\nNo Unstolen você pode ler o texto grego linha a linha, com a classe gramatical, a análise morfológica e o significado de cada palavra. Alguns livros incluem tradução linha a linha. Você pode marcar sílabas longas e breves (escansão) em cada verso. Cada linha tem espaço para a sua própria tradução e notas."
+  },
+  "lunyu": {
+   "intro": "Os Analectos (Lunyu, 論語), ditos e breves diálogos de Confúcio e seus discípulos em chinês clássico, compilados pelos seus seguidores após a sua morte, em 20 livros.\n\nTratam da aprendizagem, do ren (humanidade), dos ritos, da piedade filial e do bom governo, e abrem com a célebre frase sobre a alegria de aprender e praticar o que se aprendeu. Por mais de dois mil anos foram um texto central da educação na China, Coreia, Japão e Vietnã.\n\nNo Unstolen você pode ler o texto em chinês clássico completo, linha a linha. Cada linha tem espaço para a sua própria tradução e notas."
+  },
+  "meta": {
+   "author": "Ovídio",
+   "intro": "As Metamorfoses de Ovídio, poema latino em hexâmetros dactílicos (concluído c. 8 d.C.): 15 livros de mitos de transformação, da criação do mundo a Júlio César.\n\nReconta cerca de 250 mitos, entre eles Apolo e Dafne, Narciso e Eco, Píramo e Tisbe, Dédalo e Ícaro, e Orfeu e Eurídice. Desde Shakespeare, pintores, poetas e dramaturgos se inspiraram nele mais do que em quase qualquer outro livro antigo.\n\nNo Unstolen você pode ler o texto latino linha a linha; os livros 1 e 14 trazem também a classe gramatical, a análise morfológica e o significado de cada palavra. Você pode marcar sílabas longas e breves (escansão) em cada verso. Cada linha tem espaço para a sua própria tradução e notas."
+  },
+  "odyssey": {
+   "author": "Homero",
+   "intro": "A Odisseia de Homero, poema épico grego em hexâmetros dactílicos (c. século VIII a.C.): 24 cantos sobre a viagem de dez anos de Ulisses de Troia até Ítaca.\n\nUlisses enfrenta o Ciclope, Circe, as sereias e as sombras dos mortos, enquanto a esposa Penélope resiste aos pretendentes e o filho Telêmaco parte em busca de notícias. É uma história de astúcia, hospitalidade, lealdade e regresso que marcou as narrativas de aventura.\n\nNo Unstolen você pode ler o texto grego linha a linha; os livros 1 a 8 trazem também a classe gramatical, a análise morfológica e o significado de cada palavra. Você pode marcar sílabas longas e breves (escansão) em cada verso. Cada linha tem espaço para a sua própria tradução e notas."
+  }
+ }
+}
