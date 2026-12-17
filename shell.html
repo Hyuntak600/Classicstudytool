@@ -17356,6 +17356,49 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   menu.appendChild(frag); menu.classList.add('sj-menu-grouped');
 })();
 </script>
+<style id="sj-menu2-css">
+/* ⋯ 설정 메뉴 다시 짬 (2026-12-17 운영자: "설정칸도 완전 엉망") — 줄마다 상자가 붙어 있던 것을 걷고, 작은 제목과 가는 줄로만 나눈다.
+   모든 줄은 같은 높이·같은 왼쪽 선, 이름은 왼쪽, 값·단추는 오른쪽. 둥근 상자·그림자 없음 */
+#navMoreMenu{width:256px;min-width:0;max-width:calc(100vw - 24px);box-sizing:border-box;padding:4px 0;gap:0;background:var(--card-bg);-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid var(--border);border-radius:6px;box-shadow:none}
+#navMoreMenu .sj-menu-h{margin:0;padding:10px 16px 4px;font:600 11px/1.3 var(--sans);letter-spacing:.04em;text-transform:none;color:var(--text-faint)}
+#navMoreMenu .sj-menu-h:not(:first-child){border-top:1px solid var(--border);margin-top:4px;padding-top:12px}
+#navMoreMenu .sj-menu-sep{height:0;border-top:1px solid var(--border);margin:4px 0}
+#navMoreMenu .site-nav-link,#navMoreMenu .nav-more-row{display:flex;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box;width:100%;min-height:38px;margin:0;padding:0 16px;border:0;border-radius:0;background:transparent;color:var(--text-main);font:500 13.5px/1.3 var(--sans);text-align:left;white-space:normal;transition:background .12s}
+#navMoreMenu .site-nav-link:hover,#navMoreMenu .nav-more-row:hover{background:color-mix(in srgb,var(--text-faint) 14%,transparent)}
+#navMoreMenu .site-nav-link:focus-visible{outline:2px solid var(--text-sub);outline-offset:-2px}
+#navMoreMenu .nav-more-row>label{flex:1;padding:0;font:inherit;color:inherit;cursor:pointer}
+#navMoreMenu .theme-toggle{width:28px;height:28px;margin-right:-6px;border:0;border-radius:4px;background:transparent;color:var(--text-sub)}
+#navMoreMenu #bgToggle,#navMoreMenu #artViewBtn,#navMoreMenu #artSetBtn{display:none}
+body[data-art] #navMoreMenu #bgToggle,body[data-art] #navMoreMenu #artViewBtn,body.gallery-mode #navMoreMenu #artSetBtn{display:flex}
+body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){display:none}
+#navMoreMenu .sj-sub-btn>span,#navMoreMenu .sj-lang-lab{flex:1;min-width:0}
+#navMoreMenu .sj-lang-chev{margin-right:-2px}
+#navMoreMenu .sj-sub-list{margin:0;padding:0 0 4px;border:0;gap:0}
+#navMoreMenu .sj-sub-list .site-nav-link{min-height:34px;padding-left:28px;font-size:13px;color:var(--text-sub)}
+#navMoreMenu .sj-lang{border:0;margin:0;padding:0}
+#navMoreMenu .sj-lang-list{padding:0 12px 6px 22px;gap:0 4px}
+#navMoreMenu .sj-lang-opt{padding:7px 6px;border-radius:3px;font-size:13px}
+#navMoreMenu #sjSizeBox{position:static;width:auto;margin:0;padding:2px 16px 10px 28px;background:transparent;border:0;border-radius:0;box-shadow:none;font:13px/1.3 var(--sans);color:var(--text-sub)}
+#navMoreMenu #sjSizeBox label{margin-bottom:10px;font-weight:500}
+#navMoreMenu #sjSizeBox input{margin-top:4px}
+#navMoreMenu #sjSizeBox button{width:auto;padding:2px 0;border:0;border-radius:0;background:transparent;color:var(--text-sub);font-size:12.5px;text-decoration:underline;text-underline-offset:3px}
+#navMoreMenu .sj-menu-minor{font-size:12.5px;color:var(--text-sub)}
+@media (pointer:coarse){#navMoreMenu .site-nav-link,#navMoreMenu .nav-more-row{min-height:44px}#navMoreMenu .sj-sub-list .site-nav-link{min-height:42px}}
+@media (max-width:600px){#navMoreMenu{width:min(280px,calc(100vw - 24px))}}
+</style>
+<script id="sj-menu2-js">
+/* 화면 크기: 따로 뜨던 상자를 메뉴 안 그 줄 밑에 펼친다. 안에서 누른 것이 메뉴를 닫지 않게 한다 */
+(function () {
+  var menu = document.getElementById('navMoreMenu'), btn = document.getElementById('sjSizeBtn'), box = document.getElementById('sjSizeBox');
+  if (!menu || !btn || !box || box.parentNode === menu) return;
+  var CHEV = '<svg class="sj-lang-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  var t = btn.textContent; btn.classList.add('sj-sub-btn'); btn.innerHTML = '<span></span>' + CHEV; btn.firstChild.textContent = t;
+  btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'sjSizeBox');
+  btn.parentNode.insertBefore(box, btn.nextSibling);
+  box.addEventListener('click', function (e) { e.stopPropagation(); });
+  new MutationObserver(function () { var o = !box.hidden; btn.setAttribute('aria-expanded', String(o)); var c = btn.querySelector('.sj-lang-chev'); if (c) c.style.transform = o ? 'rotate(180deg)' : ''; }).observe(box, { attributes: true, attributeFilter: ['hidden'] });
+})();
+</script>
 <script id="sj-boot-ready">document.documentElement.classList.add('sj-ready')</script>
 </body>
 </html>
