@@ -625,7 +625,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   }
   .line-block {
     border-top: 1px solid var(--border-soft); padding-top: 26px; margin-top: 26px;
-    scroll-margin-top: 140px; /* 상단 sticky 헤더+컨트롤바에 가려지지 않도록 */
+    scroll-margin-top: var(--sj-stick, 140px); /* 상단 sticky 헤더+컨트롤바에 가려지지 않도록(높이는 sj-patch-jump-js 가 잰다) */
   }
   .line-block:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
 
@@ -664,7 +664,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     transition: background var(--dur-press) var(--ease-mac), color var(--dur-press) var(--ease-mac);
   }
   .jump-nav button:hover { background: var(--accent-light); color: var(--accent-dark); }
-  .jump-nav button.active { background: var(--accent); color: #fff; }
+  .jump-nav button.active { background: var(--accent); color: var(--on-accent); }
   @media (max-width: 640px) {
     .jump-nav { right: 4px; padding: 6px 3px; gap: 2px; max-height: 60vh; }
     .jump-nav button { font-size: 9.5px; padding: 2px 4px; }
@@ -691,7 +691,9 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   }
   .greek-line:hover { border-color: var(--accent-light); box-shadow: var(--shadow-md); }
   #view-meta1 .greek-line, #view-meta1 .info-panel .word-greek,
-  :is(#view-meta14,.lat-view) .greek-line, :is(#view-meta14,.lat-view) .info-panel .word-greek { font-family: "UnifrakturMaguntia", "MedievalSharp", var(--serif); font-style: normal; font-size: 28px; letter-spacing: 0.01em; }
+  :is(#view-meta14,.lat-view) .greek-line, :is(#view-meta14,.lat-view) .info-panel .word-greek { font-family: "EB Garamond", var(--serif); font-style: normal; font-size: 27px; letter-spacing: 0; }
+  /* 라틴어 기본은 EB Garamond(로마 시대 글에 중세 독일 활자는 맞지 않음, AI 티 감사 3-18). 프락투어는 고르면 쓴다 */
+  .lfont-fraktur .greek-line, .lfont-fraktur .info-panel .word-greek { font-family: "UnifrakturMaguntia", "MedievalSharp", var(--serif) !important; font-size: 28px; letter-spacing: 0.01em; }
   :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-line, :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .info-panel .word-greek { font-family: "Noto Serif SC", "Noto Serif TC", var(--serif); font-style: normal; font-size: 27px; letter-spacing: 0; line-height: 2.3; }
   /* 한자는 원래 띄어쓰기 없이 죽 이어지는 글이므로, 다른 작품처럼 단어마다 여백을 두지 않고
      붙여서 흐르게 하되, 클릭 가능한 단위 표시는 다른 작품과 동일하게 점선 밑줄로 보여준다. */
@@ -881,7 +883,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .controls-row button:active { transform: translateY(0) scale(0.96); }
   .controls-row button.active {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: white;
+    color: var(--on-accent);
     border-color: transparent;
     box-shadow: 0 3px 8px -3px color-mix(in srgb, var(--accent) 60%, transparent);
   }
@@ -954,12 +956,11 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     margin: 0 0 12px;
   }
   .info-panel .field-label {
-    font-size: 10.5px;
-    color: var(--text-faint);
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    margin: 12px 0 3px;
-    font-weight: 700;
+    font-size: 12.5px;
+    color: var(--text-sub);
+    letter-spacing: 0;
+    margin: 14px 0 3px;
+    font-weight: 600;
   }
   .info-panel .field-label:first-of-type { margin-top: 0; }
   .info-panel .field-val { font-size: 15px; margin: 0; }
@@ -1008,7 +1009,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .vocab-save-btn:active { transform: scale(0.96); }
   .vocab-save-btn.saved {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border-color: transparent;
   }
 
@@ -1227,7 +1228,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     align-items: center;
     gap: 6px;
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border: none;
     border-radius: 999px;
     padding: 8px 18px;
@@ -1480,7 +1481,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .vocab-flash-modal-nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
   .vocab-flash-modal-nav-btn.primary {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border-color: transparent;
   }
   .vocab-flash-modal-done {
@@ -1503,7 +1504,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
     align-items: center;
     gap: 6px;
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border: none;
     border-radius: 999px;
     padding: 9px 18px;
@@ -1579,13 +1580,13 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .quiz-dir-btn:hover { border-color: var(--accent); color: var(--accent-dark); }
   .quiz-dir-btn.active {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border-color: transparent;
   }
   .quiz-start-btn {
     width: 100%;
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border: none;
     border-radius: var(--radius-sm);
     padding: 13px;
@@ -2070,7 +2071,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .quiz-result-actions { display: flex; gap: 10px; justify-content: center; }
   .quiz-result-actions button {
     background: linear-gradient(155deg, var(--accent), var(--accent-dark));
-    color: #fff;
+    color: var(--on-accent);
     border: none;
     border-radius: 999px;
     padding: 11px 22px;
@@ -2126,15 +2127,22 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .my-trans-box textarea:focus { outline: none; border-color: var(--accent); background: var(--card-bg); }
   .my-trans-actions { display: flex; align-items: center; gap: 10px; margin-top: 8px; height: 18px; }
   .my-trans-status { font-size: 11.5px; line-height: 18px; color: var(--accent); font-weight: 500; }
-  #topInfoIliad, #topInfoMeta, #topInfoIliad6, #topInfoIliad24, #topInfoMeta14, #topInfoGenesis1 {
-    font-size: 12.5px;
+  /* '맨 위로'는 진짜 버튼(키보드·화면낭독기로도 누름). 작품마다 id 를 나열하지 않고 클래스 하나로 */
+  .sj-top-btn {
+    display: block;
+    margin: 40px auto 4px;
+    padding: 8px 14px;
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 13px;
     color: var(--text-faint);
-    text-align: center;
-    margin: 40px 0 4px;
     cursor: pointer;
     transition: color var(--dur-press) var(--ease-mac);
   }
-  #topInfoIliad:hover, #topInfoMeta:hover, #topInfoIliad6:hover, #topInfoIliad24:hover, #topInfoMeta14:hover, #topInfoGenesis1:hover { color: var(--accent); }
+  .sj-top-btn:hover { color: var(--accent); }
+  .sj-top-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   /* 작품별 테마 색 */
   #view-iliad1, :is(#view-iliad6,.gnt-view), #view-iliad24 { --accent: #b3903f; --accent-dark: #8a6a26; --accent-light: #f7edd2; --accent-2: #d8bd77; --border: #e6ddc4; --border-soft: #efe9d8; }
@@ -2289,7 +2297,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .mac-tile:hover { background: color-mix(in srgb, var(--text-faint) 28%, transparent); color: var(--text-main); }
   .mac-tile:active { transform: scale(0.94); }
   .mac-tile.ready {
-    color: #fff; font-size: 16px; font-weight: 700;
+    color: var(--on-accent); font-size: 16px; font-weight: 700;
     background: linear-gradient(180deg, color-mix(in srgb, var(--accent-2) 80%, #fff), var(--accent));
     box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.55), inset 0 -0.5px 0 rgba(0, 0, 0, 0.14), 0 1px 3px rgba(0, 0, 0, 0.2);
     text-shadow: 0 0.5px 1px rgba(0, 0, 0, 0.22);
@@ -2320,11 +2328,10 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .vocab-work-item:hover, .vocab-chapter-item:hover { background: var(--bg-alt); transform: none; box-shadow: none; }
   .vocab-backup-btn, .vocab-words-filter-btn, .vocab-flash-select, .vocab-range-btn, .vocab-save-btn { border: none; border-radius: 8px; background: color-mix(in srgb, var(--text-faint) 16%, transparent); }
   .vocab-backup-btn:hover, .vocab-words-filter-btn:hover, .vocab-flash-select:hover, .vocab-range-btn:hover { background: color-mix(in srgb, var(--text-faint) 28%, transparent); }
-  .vocab-words-filter-btn.active { background: var(--accent); color: #fff; }
+  .vocab-words-filter-btn.active { background: var(--accent); color: var(--on-accent); }
   .vocab-flash-start-btn, .vocab-quiz-btn { border: none; border-radius: 8px; color: #fff; background: linear-gradient(180deg, color-mix(in srgb, var(--accent-2) 80%, #fff), var(--accent)); box-shadow: inset 0 0.5px 0 rgba(255,255,255,.55), 0 1px 3px rgba(0,0,0,.2); }
   .vocab-search-input { border-radius: 8px; }
   .info-panel-inner { border-radius: 12px; border: 0.5px solid var(--border); }
-  .info-panel .field-label { border-top: 0.5px solid var(--border-soft); padding-top: 6px; }
 
   /* ===== 권 아이콘 정보 / 이어 읽기 / 빠른 검색 ===== */
   .kbd { font-size: 11px; opacity: .6; margin-left: 4px; }
@@ -2977,7 +2984,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .mac-dd-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .mac-dd-h { flex: none; font-size: 11.5px; opacity: .65; }
   .mac-dd-item.sel::before { content: "✓"; position: absolute; left: 8px; top: 50%; transform: translateY(-50%); font-size: 12px; font-weight: 700; }
-  .mac-dd-item.hi { color: #fff; background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000)); }
+  .mac-dd-item.hi { color: var(--on-accent); background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000)); }
   :root[data-theme="dark"] .mac-dd-item.hi { color: #1d1409; background: var(--accent-2); }
   .mac-dd-item.dis { opacity: .4; }
   .mac-dd-grp { padding: 7px 12px 3px; font-family: var(--sans); font-size: 11.5px; font-weight: 600; color: var(--text-faint); }
@@ -3192,6 +3199,8 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .info-panel:not(.show):not(.word-sheet) .info-panel-inner { border-width: 0; box-shadow: none; }
   /* ===== 키보드 이동 (추가) ===== */
   .greek-word.kb-cur { outline: none; background: color-mix(in srgb, var(--text-main) 12%, transparent); border-radius: 3px; }
+  .greek-word:focus { outline: none; }
+  .greek-word:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-radius: 3px; }
 
   /* ===== UI 마감: 모바일 헤더 · 허브 타이포 · 전시관 배경 ===== */
   /* 모바일 헤더: 노치/상태바 안전 영역, 더보기 메뉴가 화면 밖으로 나가지 않게, 손가락 크기 */
@@ -3401,7 +3410,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .mac-ng-cell.cur { box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 65%, transparent); }
   .mac-ng-cell.hi { outline: 2px solid var(--accent); outline-offset: 1px; }
   .mac-ng-cell.sel, .mac-ng-cell.sel:hover {
-    color: #fff; border-color: transparent;
+    color: var(--on-accent); border-color: transparent;
     background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000));
   }
   .mac-ng-cell.sel::after { background: #fff; }
@@ -3413,7 +3422,7 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .mac-ng-count b { color: var(--text-main); }
   .mac-ng-foot button { height: 30px; padding: 0 13px; border-radius: 8px; cursor: pointer; font: 600 12.5px var(--sans); color: var(--text-main); background: var(--card-bg); border: 1px solid var(--border); }
   .mac-ng-foot button:hover:not(:disabled) { border-color: var(--accent); }
-  .mac-ng-foot button.go { color: #fff; border-color: transparent; background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000)); }
+  .mac-ng-foot button.go { color: var(--on-accent); border-color: transparent; background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 94%, #000), color-mix(in srgb, var(--accent-dark) 90%, #000)); }
   :root[data-theme="dark"] .mac-ng-foot button.go { color: #1d1409; background: linear-gradient(180deg, var(--accent-2), var(--accent)); }
   .mac-ng-foot button:disabled { opacity: .45; cursor: default; }
   @media (max-width: 640px) {
@@ -3835,6 +3844,14 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   html.hdr-t1 .site-header-inner > .site-nav-link[onclick="showView('view-hub')"] { display: none; }
   html.hdr-t2 .site-header-inner > .site-nav-link[onclick="openQuickSearch()"] { font-size: 0; width: 34px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
   html.hdr-t2 .site-header-inner > .site-nav-link[onclick="openQuickSearch()"]::before { content: ""; width: 17px; height: 17px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l4.5 4.5'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l4.5 4.5'/%3E%3C/svg%3E") center/contain no-repeat; }
+  @media (min-width: 481px) and (max-width: 760px) {
+    .controls-row, .controls-row.sticky { flex-wrap: nowrap !important; }
+    .controls-row .ctl-scroll { display: flex; gap: 8px; flex: 1 1 auto; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 2px 0;
+      -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
+    .controls-row .ctl-scroll.at-end { -webkit-mask-image: none; mask-image: none; }
+    .controls-row .ctl-scroll::-webkit-scrollbar { display: none; }
+    .controls-row .ctl-scroll > button { flex: none; white-space: nowrap; }
+  }
   @media (max-width: 480px) {
     .controls-row, .controls-row.sticky { flex-wrap: nowrap !important; gap: 6px; }
     .controls-row .ctl-scroll { display: flex; gap: 6px; flex: 1 1 auto; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 2px 0;
@@ -3887,11 +3904,13 @@ setTimeout(function () { document.documentElement.classList.remove('sj-boot'); }
   .sc-body { padding: 16px 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
   .sc-label { font-size: 12.5px; font-weight: 600; color: var(--text-sub); }
   .sc-label span { font-weight: 400; color: var(--text-faint); margin-left: 6px; }
-  .sc-thumbs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 6px; }
-  .sc-thumb { flex: none; width: 96px; border: 2px solid transparent; border-radius: 10px; padding: 0; background: var(--bg-alt); cursor: pointer; overflow: hidden; text-align: left; font: inherit; color: var(--text-sub); }
-  .sc-thumb img { display: block; width: 100%; height: 62px; object-fit: cover; }
-  .sc-thumb span { display: block; padding: 4px 6px 5px; font-size: 10.5px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .sc-thumb.on { border-color: var(--accent, #b3903f); }
+  .sc-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; max-height: 296px; overflow-y: auto; padding: 2px 2px 6px; }
+  .sc-thumb { position: relative; min-width: 0; border: 0; border-radius: 6px; padding: 0; background: none; cursor: pointer; text-align: left; font: inherit; color: var(--text-sub); }
+  .sc-thumb img { display: block; width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; border-radius: 6px; background: var(--bg-alt); box-shadow: inset 0 0 0 1px var(--border); }
+  .sc-thumb span { display: block; padding: 4px 1px 0; font-size: 11.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sc-thumb.on img { outline: 2px solid var(--accent, #b3903f); outline-offset: 1px; }
+  .sc-thumb.on span { color: var(--text-main); font-weight: 600; }
+  .sc-thumb.on::after { content: "✓"; position: absolute; right: 5px; top: 5px; width: 18px; height: 18px; border-radius: 50%; background: var(--accent); color: var(--on-accent, #fff); font: 700 11px/18px var(--sans); text-align: center; }
   .sc-empty { font-size: 13px; color: var(--text-sub); padding: 18px 4px; line-height: 1.6; }
   .sc-preview { position: relative; width: 100%; border-radius: 12px; overflow: hidden; background-color: #222; cursor: grab; touch-action: none; user-select: none; box-shadow: inset 0 0 0 2px rgba(20,14,6,0.85); }
   .sc-preview.drag { cursor: grabbing; }
@@ -4005,6 +4024,72 @@ html:not(.sj-ready) #view-hub .bookshelf{display:none}
 html:not(.sj-ready) #view-hub>*{visibility:hidden}
 #view-hub .shelf:not(.open):not(.uv-closing)>.shelf-body,#view-hub .lang:not(.open):not(.uv-closing)>.lang-body{content-visibility:hidden}</style>
 <script>document.addEventListener('DOMContentLoaded',function(){document.documentElement.classList.add('sj-ready')})</script>
+<script id="sj-remap-js">
+/* 2026-12-17: 포르투갈어 산문(오스 마이아스·브라스 쿠바스·동 카스무후)에서 약어(v. Sr. D. …) 뒤에 잘못 끊긴 행 1,097개를
+   앞 행에 합쳤다. 그래서 그 뒤 행 번호가 당겨졌다. 저장된 메모·단어장·북마크·내 번역·시험 기록이 옛 행 번호를 가리키면
+   새 번호(합쳐진 행은 단어 위치도)로 한 번 옮긴다. 옛 백업 파일을 가져올 때도 같은 변환을 쓴다(importAllData).
+   표: { "<작품 장>": [[합쳐진 옛 행 번호, 새 행 안에서 그 행 첫 단어의 위치], …] } */
+(function () {
+  var FLAG = 'sjMig_ptJoin1', NAMES = '오스 마이아스|브라스 쿠바스|동 카스무후';
+  var RE = new RegExp('(' + NAMES + ') (\\d+)장\\.(\\d+)(?:::(\\d+))?', 'g'), RE1 = new RegExp('(' + NAMES + ') \\d+장\\.\\d');
+  var REF = new RegExp('^(' + NAMES + ') (\\d+)장\\.(\\d+)$');
+  var J = {"오스 마이아스 1장":[[2,21],[4,55],[8,7],[12,11],[13,12],[27,1],[72,51],[82,21],[84,30],[91,13],[92,15],[96,29],[112,36],[115,5],[127,2],[131,14],[132,21],[133,22],[154,10],[172,13],[174,21],[175,22],[176,33],[177,34],[191,26],[192,27],[213,21],[240,19],[247,14],[248,15],[265,24],[281,7],[292,10],[305,2],[306,3]],"오스 마이아스 10장":[[21,21],[28,33],[40,7],[148,9],[153,54],[157,5],[163,3],[165,2],[167,4],[171,4],[204,3],[210,3],[261,5],[286,7],[288,2],[291,7],[345,31],[357,10],[362,8],[367,4],[372,20],[374,1],[378,3],[385,5],[391,2],[395,5],[401,1],[408,37],[411,1],[436,1],[440,10],[444,1],[447,4],[476,25],[491,11],[508,13],[535,18],[608,20],[613,16],[633,2],[650,5],[655,1],[663,5],[670,13],[694,8],[723,3],[724,6],[775,2],[894,9],[917,11],[956,4],[975,20],[1003,8],[1011,19]],"오스 마이아스 11장":[[2,18],[12,4],[20,2],[21,3],[27,2],[28,4],[29,5],[32,26],[33,42],[43,2],[46,2],[47,17],[61,5],[101,4],[165,4],[195,5],[228,2],[245,7],[263,2],[282,16],[284,2],[286,6],[292,17],[294,3],[315,5],[329,5],[350,5],[358,3],[416,8],[432,13],[440,39],[458,16],[473,19],[475,21],[483,7],[491,20],[549,1],[551,1],[552,7],[562,13],[564,6],[591,41],[614,8],[620,16],[628,24],[637,3],[652,2],[677,7],[688,5],[696,7],[698,5],[700,1],[707,2],[712,7],[740,4],[743,13],[752,2],[834,3]],"오스 마이아스 12장":[[2,14],[52,6],[79,5],[83,7],[101,5],[164,4],[167,16],[169,2],[174,7],[177,3],[179,1],[185,16],[186,17],[190,4],[199,10],[204,5],[216,2],[218,2],[252,7],[266,4],[275,6],[283,5],[286,2],[300,7],[302,1],[303,7],[320,3],[347,6],[351,19],[353,2],[393,31],[396,2],[407,1],[412,3],[414,13],[416,7],[419,5],[421,4],[424,4],[427,10],[445,14],[446,19],[450,3],[453,5],[459,2],[464,2],[466,2],[468,2],[471,4],[475,2],[479,2],[485,2],[493,7],[503,1],[507,3],[518,10],[523,4],[529,9],[531,3],[554,2],[558,9],[559,19],[581,33],[600,8],[670,12],[832,12],[907,11]],"오스 마이아스 13장":[[2,19],[4,2],[10,33],[19,54],[68,6],[85,3],[87,1],[161,11],[177,11],[178,19],[338,12],[405,1],[418,5],[427,17]],"오스 마이아스 14장":[[7,14],[9,2],[21,2],[28,8],[112,2],[149,5],[168,4],[361,11],[497,23],[542,1],[544,24],[545,25],[551,22],[593,3],[630,9],[673,3],[718,17],[752,4],[757,2],[760,2],[763,2],[766,19],[768,10],[770,18],[772,6],[775,2],[779,8],[785,2],[793,6],[797,2],[805,2],[810,1],[813,21],[831,7],[841,17],[854,21],[865,13],[933,5],[965,32],[966,39],[997,12],[1044,14],[1055,5],[1066,3],[1098,18],[1118,2],[1126,2],[1128,7],[1156,13],[1167,15],[1168,22],[1170,8],[1177,28]],"오스 마이아스 15장":[[109,9],[128,6],[132,1],[304,7],[330,15],[450,1],[482,3],[557,2],[559,8],[560,21],[562,32],[569,18],[631,23],[633,28],[657,28],[772,13],[779,4],[782,2],[800,3],[807,7],[810,2],[825,16],[851,24],[870,6],[876,6],[880,2],[887,4],[893,20],[894,21],[926,22],[933,12],[950,2],[996,9],[1006,19],[1024,13],[1065,7],[1137,10],[1188,6],[1254,9],[1315,3],[1325,16],[1328,9],[1354,63],[1394,3],[1395,45],[1419,19],[1421,16],[1422,22],[1424,2],[1518,18],[1522,11],[1529,9],[1536,14],[1548,2],[1566,6],[1592,6],[1596,15],[1631,14],[1650,22],[1653,9],[1659,4],[1662,7],[1747,6],[1750,2],[1751,8],[1800,25],[1831,7],[1832,13],[1894,4],[1953,14]],"오스 마이아스 16장":[[2,8],[4,3],[12,4],[85,16],[106,4],[129,5],[224,8],[230,10],[234,18],[236,19],[241,3],[243,3],[250,2],[256,3],[262,4],[263,13],[269,2],[273,9],[285,1],[286,4],[288,4],[291,7],[294,2],[298,9],[301,2],[305,4],[308,2],[317,7],[319,15],[325,9],[326,18],[328,3],[332,2],[349,5],[355,2],[362,4],[364,4],[371,5],[387,3],[389,7],[402,14],[407,4],[411,6],[416,3],[422,7],[427,2],[433,13],[438,19],[440,9],[442,13],[449,3],[459,7],[465,6],[468,3],[483,3],[495,10],[496,18],[511,2],[519,10],[531,3],[537,29],[540,6],[542,1],[575,1],[576,10],[602,23],[752,23],[755,1],[762,9],[763,10],[767,4],[783,17],[785,1],[786,5],[787,15],[796,2],[800,10],[806,3],[809,1],[810,17],[812,1],[816,4],[824,3],[826,6],[832,2],[839,4],[841,7],[846,2],[854,2],[859,3],[861,2],[863,9],[864,18],[870,3],[875,3],[884,3],[886,6],[888,18],[891,2],[896,2],[900,5],[909,2],[923,5],[939,2],[946,4],[951,3],[969,2],[979,18],[984,7],[992,2],[994,3],[1008,4],[1030,10],[1043,5],[1045,9],[1047,10],[1052,24],[1056,17],[1067,3],[1070,3],[1077,2],[1079,3],[1081,6],[1091,5],[1101,12],[1118,12]],"오스 마이아스 17장":[[28,23],[76,2],[79,19],[103,2],[104,14],[128,16],[170,2],[213,5],[277,2],[278,18],[294,25],[303,8],[328,43],[334,22],[335,23],[337,6],[341,7],[355,2],[357,1],[381,9],[384,2],[402,12],[423,3],[426,8],[473,16],[508,6],[541,2],[548,5],[551,6],[616,9],[642,9],[649,1],[653,10],[667,5],[669,1],[695,4],[703,2],[704,14],[708,3],[713,5],[719,11],[737,21],[871,22],[879,3],[891,6],[893,5],[901,13],[906,6],[951,9],[985,4],[1043,2],[1047,18],[1102,2],[1103,3],[1107,18],[1108,19],[1111,7],[1112,8],[1131,10],[1140,4],[1142,9],[1143,10],[1158,19],[1207,3],[1222,4],[1241,2],[1243,1],[1244,18],[1248,27],[1252,2],[1255,6],[1265,11],[1310,1],[1356,10],[1429,20],[1431,6],[1433,2],[1436,49],[1442,2],[1446,5],[1477,9],[1498,12],[1501,6],[1504,17],[1506,16],[1513,4],[1517,6],[1520,1],[1528,2],[1536,6],[1538,1],[1542,2],[1548,1],[1563,24],[1588,10]],"오스 마이아스 18장":[[2,26],[102,5],[185,2],[207,4],[258,1],[259,5],[344,15],[345,39],[350,5],[353,1],[356,1],[359,16],[381,12],[382,21],[393,18],[428,8],[435,11],[451,9],[528,2],[605,3],[611,4],[644,7]],"오스 마이아스 2장":[[40,7],[47,2],[57,11],[61,40],[69,11],[74,15],[103,8],[106,29],[128,4],[152,2],[158,35],[166,27],[168,11],[372,2]],"오스 마이아스 3장":[[5,15],[21,2],[46,1],[52,9],[57,27],[63,2],[69,3],[80,3],[82,11],[84,10],[96,3],[98,15],[100,2],[101,7],[113,3],[122,10],[124,6],[127,7],[143,2],[146,3],[152,2],[153,11],[159,2],[160,6],[196,2],[198,14],[199,15],[238,8],[304,2],[305,4],[330,2],[331,4],[385,8],[390,7],[394,9],[398,3],[401,3],[420,1],[422,3],[429,14],[433,11],[435,6],[436,26],[438,12],[443,5],[449,6],[450,27],[452,8],[455,10],[458,6],[463,1],[468,2],[472,1],[477,4],[494,4],[511,8],[538,2],[544,1],[545,13],[550,2],[553,4],[556,25],[558,8],[568,2],[575,8],[577,1],[586,7],[603,3],[604,9],[660,7],[665,2],[674,13],[691,3],[694,6],[699,5],[722,3],[780,7],[782,24],[785,5],[786,6],[815,4]],"오스 마이아스 4장":[[3,5],[7,1],[8,14],[13,3],[15,2],[22,1],[26,6],[28,10],[31,74],[36,2],[37,16],[44,4],[45,16],[81,2],[82,16],[84,3],[119,75],[125,23],[147,10],[189,54],[191,9],[210,4],[211,20],[214,12],[224,4],[226,3],[228,7],[231,2],[239,7],[246,45],[370,3],[448,8]],"오스 마이아스 5장":[[3,28],[9,21],[40,5],[47,13],[65,5],[69,7],[155,15],[181,4],[185,3],[190,1],[245,4],[306,17],[324,7],[337,2],[349,15],[420,20],[466,13],[474,4],[505,47],[515,2],[519,4],[521,12],[528,2],[536,11],[544,2],[545,27],[546,59],[553,4],[576,2],[587,4],[588,13],[599,10],[605,4],[606,7],[612,53],[621,5],[642,1],[648,3],[655,2]],"오스 마이아스 6장":[[126,11],[128,1],[197,12],[234,9],[239,2],[260,4],[265,1],[266,5],[271,10],[286,1],[290,5],[518,9],[633,2],[657,10],[679,2],[682,2],[685,3],[686,13],[690,6],[692,2],[704,6],[712,7],[716,20]],"오스 마이아스 7장":[[12,4],[23,15],[26,10],[27,58],[39,2],[42,10],[43,14],[54,21],[55,32],[56,44],[58,17],[91,12],[121,27],[148,7],[149,35],[150,36],[153,3],[167,3],[250,25],[259,4],[290,2],[310,8],[352,33],[354,36],[363,6],[364,11],[411,2],[413,1],[447,2],[495,2],[515,16],[528,1],[545,2],[576,12]],"오스 마이아스 8장":[[3,22],[5,6],[7,6],[8,13],[11,8],[19,6],[118,15],[130,4],[133,7],[136,15],[145,7],[172,1],[195,2],[252,3],[255,2],[279,15],[289,6],[311,2],[312,6],[403,2],[404,6],[492,15],[503,4],[524,21],[525,25],[528,6],[551,2],[553,4],[558,1],[591,22],[592,23],[593,30],[594,31],[595,42],[610,2],[624,2],[684,7]],"오스 마이아스 9장":[[13,2],[23,4],[31,1],[67,2],[74,6],[76,3],[106,2],[377,1],[745,5],[786,3],[800,10],[804,2],[806,18],[831,3],[834,8],[835,13],[882,8],[885,4],[898,2],[923,16],[925,31],[991,15],[997,24],[999,7],[1001,7],[1003,1],[1145,27],[1168,8],[1172,5]],"브라스 쿠바스 10장":[[16,34],[22,21]],"브라스 쿠바스 101장":[[7,29]],"브라스 쿠바스 103장":[[5,3],[9,1],[14,3],[18,3],[24,13],[34,28],[36,6],[50,11]],"브라스 쿠바스 104장":[[6,1],[11,15],[14,11],[17,1],[30,4],[45,6],[48,1],[55,2]],"브라스 쿠바스 105장":[[3,1],[5,33],[8,21]],"브라스 쿠바스 106장":[[4,1],[16,8]],"브라스 쿠바스 109장":[[7,2],[24,12]],"브라스 쿠바스 11장":[[44,8]],"브라스 쿠바스 111장":[[5,5],[20,2],[25,1]],"브라스 쿠바스 114장":[[9,5]],"브라스 쿠바스 115장":[[7,28],[12,3]],"브라스 쿠바스 12장":[[19,21],[30,9],[60,8],[64,4],[81,1],[86,2],[87,8]],"브라스 쿠바스 125장":[[4,1]],"브라스 쿠바스 130장":[[2,4],[12,13]],"브라스 쿠바스 131장":[[15,13]],"브라스 쿠바스 142장":[[22,2]],"브라스 쿠바스 143장":[[6,4]],"브라스 쿠바스 144장":[[5,8],[9,9],[10,24],[12,8],[13,33]],"브라스 쿠바스 145장":[[3,18]],"브라스 쿠바스 147장":[[3,25]],"브라스 쿠바스 148장":[[4,50]],"브라스 쿠바스 150장":[[5,23]],"브라스 쿠바스 158장":[[7,10]],"브라스 쿠바스 16장":[[4,5]],"브라스 쿠바스 160장":[[10,7],[27,23],[28,39],[30,86]],"브라스 쿠바스 23장":[[16,1]],"브라스 쿠바스 25장":[[26,8],[34,17],[40,6]],"브라스 쿠바스 29장":[[10,7],[13,9],[26,1]],"브라스 쿠바스 3장":[[11,32]],"브라스 쿠바스 30장":[[5,1],[7,8],[8,13],[31,28],[33,1],[38,1],[41,9]],"브라스 쿠바스 31장":[[4,15]],"브라스 쿠바스 32장":[[7,4]],"브라스 쿠바스 33장":[[18,1],[29,1],[37,1]],"브라스 쿠바스 37장":[[17,3]],"브라스 쿠바스 38장":[[5,13]],"브라스 쿠바스 39장":[[9,6]],"브라스 쿠바스 40장":[[10,15]],"브라스 쿠바스 46장":[[28,11]],"브라스 쿠바스 47장":[[6,23],[7,26]],"브라스 쿠바스 48장":[[3,6]],"브라스 쿠바스 50장":[[3,4]],"브라스 쿠바스 59장":[[23,6],[24,7],[65,7]],"브라스 쿠바스 6장":[[18,27]],"브라스 쿠바스 61장":[[5,15]],"브라스 쿠바스 63장":[[57,33]],"브라스 쿠바스 7장":[[7,9]],"브라스 쿠바스 70장":[[2,1],[9,33],[16,1],[19,15],[22,1]],"브라스 쿠바스 73장":[[9,17],[12,16],[13,24]],"브라스 쿠바스 74장":[[2,3],[4,13],[17,15],[27,1],[36,1],[51,6]],"브라스 쿠바스 75장":[[3,28],[6,24],[10,7],[12,5]],"브라스 쿠바스 76장":[[3,15],[8,5],[11,11],[13,12]],"브라스 쿠바스 78장":[[16,17],[29,12]],"브라스 쿠바스 83장":[[30,3]],"브라스 쿠바스 84장":[[13,8]],"브라스 쿠바스 87장":[[9,8],[17,20],[21,6],[23,43],[24,44],[27,3],[28,4]],"브라스 쿠바스 88장":[[27,48],[28,66]],"브라스 쿠바스 91장":[[11,8]],"브라스 쿠바스 92장":[[12,12]],"브라스 쿠바스 93장":[[4,12]],"브라스 쿠바스 98장":[[6,7]],"동 카스무후 100장":[[45,1]],"동 카스무후 101장":[[7,1],[17,4]],"동 카스무후 102장":[[25,17]],"동 카스무후 11장":[[25,15]],"동 카스무후 110장":[[17,2]],"동 카스무후 114장":[[5,8],[13,4]],"동 카스무후 116장":[[9,5],[32,9]],"동 카스무후 129장":[[2,2],[4,1]],"동 카스무후 142장":[[13,5]],"동 카스무후 145장":[[4,2],[19,18]],"동 카스무후 148장":[[7,15],[17,8],[24,108]],"동 카스무후 16장":[[7,40],[9,15],[29,3],[37,1]],"동 카스무후 18장":[[96,1],[104,1],[107,1],[112,11],[115,1]],"동 카스무후 21장":[[5,7]],"동 카스무후 25장":[[14,1],[23,1],[88,14]],"동 카스무후 26장":[[10,4],[14,4],[31,1]],"동 카스무후 29장":[[13,11]],"동 카스무후 3장":[[22,2]],"동 카스무후 30장":[[5,5],[12,2]],"동 카스무후 32장":[[7,1]],"동 카스무후 34장":[[3,6],[18,1],[28,1]],"동 카스무후 35장":[[24,2],[26,2]],"동 카스무후 36장":[[26,3]],"동 카스무후 37장":[[37,12]],"동 카스무후 39장":[[25,26],[45,7],[52,4],[54,2]],"동 카스무후 41장":[[43,23]],"동 카스무후 44장":[[31,1],[47,9],[53,20]],"동 카스무후 46장":[[8,3]],"동 카스무후 50장":[[3,8],[16,20]],"동 카스무후 51장":[[12,18]],"동 카스무후 54장":[[9,8]],"동 카스무후 60장":[[9,49]],"동 카스무후 61장":[[13,6],[17,2],[41,16]],"동 카스무후 65장":[[14,4],[28,2],[29,5]],"동 카스무후 69장":[[3,23]],"동 카스무후 7장":[[2,1],[9,9]],"동 카스무후 80장":[[17,7]],"동 카스무후 84장":[[7,1]],"동 카스무후 93장":[[18,11],[58,7]],"동 카스무후 95장":[[24,6],[46,3]],"동 카스무후 96장":[[12,1],[40,27]],"동 카스무후 99장":[[4,12]]};
+  function map(nm, ch, n) {
+    var L = J[nm + ' ' + ch + '장'], c = 0, o = 0;
+    if (L) for (var i = 0; i < L.length; i++) { if (L[i][0] < n) c++; else { if (L[i][0] === n) { c++; o = L[i][1]; } break; } }
+    return [n - c, o];
+  }
+  function rs(s) {
+    if (typeof s !== 'string' || !RE1.test(s)) return s;
+    return s.replace(RE, function (m, nm, ch, n, w) { var r = map(nm, ch, +n); return nm + ' ' + ch + '장.' + r[0] + (w != null ? '::' + (+w + r[1]) : ''); });
+  }
+  function walk(v) {
+    if (typeof v === 'string') return rs(v);
+    if (Array.isArray(v)) return v.map(walk);
+    if (v && typeof v === 'object') {
+      var o = {}, k;
+      for (k in v) { var nk = rs(k); if (!(nk in o)) o[nk] = walk(v[k]); }
+      var m = typeof v.ref === 'string' && typeof v.wIdx === 'number' ? REF.exec(v.ref) : null;
+      if (m) { var r = map(m[1], m[2], +m[3]); o.ref = m[1] + ' ' + m[2] + '장.' + r[0]; o.wIdx = v.wIdx + r[1]; }
+      return o;
+    }
+    return v;
+  }
+  function val(s) {
+    if (typeof s !== 'string' || !RE1.test(s)) return s;
+    var c = s.charAt(0);
+    if (c === '{' || c === '[') { try { return JSON.stringify(walk(JSON.parse(s))); } catch (e) {} }
+    return rs(s);
+  }
+  // { 키: 값(글) } 묶음을 새 행 번호로 바꿔 돌려준다. 두 행이 한 행이 되어 키가 겹치면 글은 이어 붙이고, JSON은 먼저 것을 둔다.
+  function rewriteMap(src) {
+    var out = {}, k;
+    for (k in src) {
+      var nk = rs(k), nv = val(src[k]);
+      if (nk in out && nk !== k) {
+        var a = out[nk], isJ = function (x) { return typeof x === 'string' && /^[\[{]/.test(x); };
+        if (typeof a === 'string' && typeof nv === 'string' && !isJ(a) && !isJ(nv) && nv.trim()) out[nk] = a.trim() ? a + '\n' + nv : nv;
+      } else if (!(nk in out) || nk === k) out[nk] = nv;
+    }
+    return out;
+  }
+  function needs(src) { for (var k in src) if (RE1.test(k) || RE1.test(String(src[k]))) return true; return false; }
+  window.SJ_ptJoin = { FLAG: FLAG, rewriteMap: rewriteMap, needs: needs };
+  try {
+    if (localStorage.getItem(FLAG)) return;
+    var snap = {}, i;
+    for (i = 0; i < localStorage.length; i++) { var key = localStorage.key(i); if (key != null) snap[key] = localStorage.getItem(key); }
+    if (needs(snap)) {
+      var next = rewriteMap(snap), undo = {};
+      for (key in snap) if (!(key in next) || next[key] !== snap[key]) undo[key] = snap[key];
+      try { localStorage.setItem('sjMigUndo_ptJoin1', JSON.stringify(undo)); } catch (e) {}
+      for (key in snap) if (!(key in next)) localStorage.removeItem(key);
+      for (key in next) if (next[key] !== snap[key]) localStorage.setItem(key, next[key]);
+    }
+    localStorage.setItem(FLAG, '1');
+  } catch (e) { /* 저장 공간을 못 쓰면 다음에 다시 시도 */ }
+})();
+</script>
 <script id="sj-i18n-boot">
 /* SJ_f('{0} 단어장', 값…): 값을 끼워 넣는 문장은 이어 붙이지 말고 틀째 번역한다(조각으로 붙이면 번역기가 못 찾음). 값 안의 한국어도 SJ_t 로 옮긴다 */
 window.SJ_t = window.SJ_t || function (x) { return x; };   // 한국어 화면: 그대로 돌려줌 (다른 언어는 sj-i18n-js 가 덮어씀)
@@ -4027,11 +4112,51 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
   window.UI_LANG = lang;
   document.documentElement.lang = lang;
   document.documentElement.setAttribute('data-ui', lang);
-  if (lang !== 'ko') document.write('<script src="i18n/' + lang + '.js"><\/script>');
+  if (lang !== 'ko') {
+    /* 한국어가 잠깐 보였다 바뀌지 않게: 번역이 끝날 때까지 본문을 가린다(sj-i18n-js 가 첫 번역 뒤 sj-wait 를 뗀다). 스크립트 오류에 대비해 3초 뒤에는 무조건 보인다 */
+    document.documentElement.classList.add('sj-wait');
+    document.write('<style id="sj-wait-css">html.sj-wait body{visibility:hidden}</style>');
+    setTimeout(function () { document.documentElement.classList.remove('sj-wait'); }, 3000);
+    document.write('<script src="i18n/' + lang + '.js"><\/script>');
+  }
 })();
 </script>
 </head>
 <body>
+<script id="sj-notify-js">
+/* 앱 안 알림(2026-12-17 AI 티 감사): 브라우저 기본 alert 창 대신 화면 아래 한 줄 알림.
+   SJ_notify(글, { action:'버튼 글', onAction:fn, kind:'error'|'info' }) · 문구는 사전(SJ_t)에 있으면 화면 언어로 */
+(function () {
+  function T(s) { return window.SJ_t ? SJ_t(s) : s; }
+  window.SJ_notify = function (msg, o) {
+    o = o || {};
+    var t = document.getElementById('sjToast');
+    if (!t) { t = document.createElement('div'); t.id = 'sjToast'; t.className = 'sj-toast'; t.setAttribute('role', 'status'); t.setAttribute('aria-live', 'polite'); document.body.appendChild(t); }
+    t.className = 'sj-toast' + (o.kind === 'error' ? ' err' : '');
+    t.setAttribute('role', o.kind === 'error' ? 'alert' : 'status');
+    t.textContent = '';
+    var p = document.createElement('span'); p.className = 'sj-toast-msg'; p.textContent = String(T(msg)); t.appendChild(p);
+    if (o.action && o.onAction) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sj-toast-act'; b.textContent = T(o.action); b.onclick = function () { t.hidden = true; o.onAction(); }; t.appendChild(b); }
+    var x = document.createElement('button'); x.type = 'button'; x.className = 'sj-toast-x'; x.setAttribute('aria-label', T('닫기')); x.textContent = '×'; x.onclick = function () { t.hidden = true; }; t.appendChild(x);
+    t.hidden = false; clearTimeout(t._h);
+    t._h = setTimeout(function () { t.hidden = true; }, o.ms || (o.kind === 'error' ? 9000 : 5000));
+  };
+  /* 원문 칸의 상태: 불러오는 중 · 준비 중(서재로) · 실패(다시 시도) */
+  window.SJ_chapterState = function (box, kind, retry) {
+    if (!box) return;
+    var M = { loading: ['원문을 불러오는 중…'], empty: ['이 권은 아직 원문 데이터가 준비 중이에요.', '서재로 가기'], error: ['원문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.', '다시 시도'] }[kind];
+    box.innerHTML = '';
+    var d = document.createElement('div'); d.className = 'sj-state sj-state-' + kind; d.setAttribute('role', kind === 'error' ? 'alert' : 'status');
+    var p = document.createElement('p'); p.textContent = T(M[0]); d.appendChild(p);
+    if (M[1]) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'sj-state-btn'; b.textContent = T(M[1]);
+      b.onclick = kind === 'error' ? function () { SJ_chapterState(box, 'loading'); retry && retry(); } : function () { if (window.showView) showView('view-hub'); };
+      d.appendChild(b);
+    }
+    box.appendChild(d);
+  };
+})();
+</script>
 <script>
   // 첫 페인트 전에 테마를 동기적으로 정해서 "밝았다가 어두워지는" 깜빡임을 막는다.
   (function () {
@@ -4502,7 +4627,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerIliad"></div>
 
-  <p id="topInfoIliad">↑ 맨 위로</p>
+  <button type="button" id="topInfoIliad" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 일리아드 6권 화면 ================= -->
@@ -4541,7 +4666,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerIliad6"></div>
 
-  <p id="topInfoIliad6">↑ 맨 위로</p>
+  <button type="button" id="topInfoIliad6" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 일리아드 24권 화면 ================= -->
@@ -4580,7 +4705,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerIliad24"></div>
 
-  <p id="topInfoIliad24">↑ 맨 위로</p>
+  <button type="button" id="topInfoIliad24" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 변신 이야기 1권 화면 ================= -->
@@ -4600,7 +4725,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
         <div class="latin-font-select-wrap">
       <label for="latinFontSelect1">글꼴</label>
       <select id="latinFontSelect1">
-        <option value="default">UnifrakturMaguntia (고딕체, 기본)</option>
+        <option value="default">EB Garamond (기본)</option>
+        <option value="fraktur">UnifrakturMaguntia (중세 고딕체)</option>
         <option value="cinzel">Cinzel (로마 비문체)</option>
         <option value="fell">IM Fell English (고체 활자체)</option>
         <option value="cormorant">Cormorant Garamond (우아한 세리프)</option>
@@ -4618,7 +4744,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerMeta"></div>
 
-  <p id="topInfoMeta">↑ 맨 위로</p>
+  <button type="button" id="topInfoMeta" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 변신 이야기 14권 화면 ================= -->
@@ -4638,7 +4764,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
         <div class="latin-font-select-wrap">
       <label for="latinFontSelect14">글꼴</label>
       <select id="latinFontSelect14">
-        <option value="default">UnifrakturMaguntia (고딕체, 기본)</option>
+        <option value="default">EB Garamond (기본)</option>
+        <option value="fraktur">UnifrakturMaguntia (중세 고딕체)</option>
         <option value="cinzel">Cinzel (로마 비문체)</option>
         <option value="fell">IM Fell English (고체 활자체)</option>
         <option value="cormorant">Cormorant Garamond (우아한 세리프)</option>
@@ -4656,7 +4783,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerMeta14"></div>
 
-  <p id="topInfoMeta14">↑ 맨 위로</p>
+  <button type="button" id="topInfoMeta14" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 창세기 1장 화면 ================= -->
@@ -4694,7 +4821,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerGenesis1"></div>
 
-  <p id="topInfoGenesis1">↑ 맨 위로</p>
+  <button type="button" id="topInfoGenesis1" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 엘 시드 제1 칸타르 화면 ================= -->
@@ -4714,7 +4841,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
         <div class="latin-font-select-wrap">
       <label for="latinFontSelectCid1">글꼴</label>
       <select id="latinFontSelectCid1">
-        <option value="default">UnifrakturMaguntia (고딕체, 기본)</option>
+        <option value="default">EB Garamond (기본)</option>
+        <option value="fraktur">UnifrakturMaguntia (중세 고딕체)</option>
         <option value="cinzel">Cinzel (로마 비문체)</option>
         <option value="fell">IM Fell English (고체 활자체)</option>
         <option value="cormorant">Cormorant Garamond (우아한 세리프)</option>
@@ -4732,7 +4860,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerCid1"></div>
 
-  <p id="topInfoCid1">↑ 맨 위로</p>
+  <button type="button" id="topInfoCid1" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 우스 루지아다스 제1권 화면 ================= -->
@@ -4752,7 +4880,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
         <div class="latin-font-select-wrap">
       <label for="latinFontSelectLusiadas1">글꼴</label>
       <select id="latinFontSelectLusiadas1">
-        <option value="default">UnifrakturMaguntia (고딕체, 기본)</option>
+        <option value="default">EB Garamond (기본)</option>
+        <option value="fraktur">UnifrakturMaguntia (중세 고딕체)</option>
         <option value="cinzel">Cinzel (로마 비문체)</option>
         <option value="fell">IM Fell English (고체 활자체)</option>
         <option value="cormorant">Cormorant Garamond (우아한 세리프)</option>
@@ -4770,7 +4899,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerLusiadas1"></div>
 
-  <p id="topInfoLusiadas1">↑ 맨 위로</p>
+  <button type="button" id="topInfoLusiadas1" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 삼국지연의 제1회 화면 ================= -->
@@ -4806,14 +4935,14 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
   <div id="linesContainerSanguo1"></div>
 
-  <p id="topInfoSanguo1">↑ 맨 위로</p>
+  <button type="button" id="topInfoSanguo1" class="sj-top-btn">↑ 맨 위로</button>
 </div>
 
 <!-- ================= 단어장: 작품 목록 화면 ================= -->
 <div id="view-vocab" class="view">
   <button class="back-link" onclick="goBackView()">← 이전 화면</button>
   <h1>단어장</h1>
-  <p class="subtitle">단어를 클릭한 뒤 저장하기 버튼을 누르면 이곳에 모입니다. 작품을 선택하세요.</p>
+  <p class="subtitle">본문에서 단어를 누르고 ☆ 저장을 누르면 여기에 모여요.</p>
   <div class="vocab-work-list" id="vocabWorkList"></div>
   <h2 class="vh-h">백업</h2>
   <div class="vocab-backup-row">
@@ -4881,7 +5010,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 <div id="view-vocab-chapters" class="view">
   <button class="back-link" onclick="showView('view-vocab')">← 단어장으로</button>
   <h1 id="vocabChaptersTitle"></h1>
-  <p class="subtitle">챕터를 선택하면 저장한 단어 목록을 볼 수 있습니다.</p>
+  <p class="subtitle">권을 고르면 그 권에서 저장한 단어가 나와요.</p>
   <div class="vocab-chapter-list" id="vocabChapterList"></div>
 </div>
 
@@ -4897,8 +5026,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
     <input type="text" id="vocabWordsSearchInput" class="vocab-search-input" placeholder="원문·원형·뜻으로 검색" autocomplete="off">
     <div class="vocab-words-filter-group" id="vocabWordsFilterGroup">
       <button type="button" class="vocab-words-filter-btn active" data-filter="all">전체</button>
-      <button type="button" class="vocab-words-filter-btn" data-filter="memorized">암기완료</button>
-      <button type="button" class="vocab-words-filter-btn" data-filter="unmemorized">미완료</button>
+      <button type="button" class="vocab-words-filter-btn" data-filter="memorized">외움</button>
+      <button type="button" class="vocab-words-filter-btn" data-filter="unmemorized">안 외움</button>
     </div>
   </div>
   <p class="vocab-search-count" id="vocabWordsFilterCount"></p>
@@ -4915,7 +5044,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
       </select>
       <select class="vocab-flash-select" id="vocabFlashScopeSelect">
         <option value="all">전체</option>
-        <option value="memorized">암기한 것만</option>
+        <option value="memorized">외운 것만</option>
       </select>
     </div>
     <button type="button" class="vocab-range-btn" id="vocabFlashRangeBtn">범위: 전체</button>
@@ -5000,10 +5129,10 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 <div id="view-vocab-quiz-home" class="view">
   <button class="back-link" id="vocabQuizHomeBack">← 단어 목록으로</button>
   <h1 id="vocabQuizHomeTitle"></h1>
-  <p class="subtitle" id="vocabQuizHomeSubtitle">저장한 단어로 스스로 실력을 확인해보세요.</p>
+  <p class="subtitle" id="vocabQuizHomeSubtitle">저장한 단어로 얼마나 외웠는지 확인해요.</p>
 
   <div class="quiz-setup-card" id="quizSetupCard">
-    <p class="vocab-empty" id="quizEmptyMsg" style="display:none;">저장된 단어가 없어 시험을 만들 수 없습니다. 먼저 단어를 저장해보세요.</p>
+    <p class="vocab-empty" id="quizEmptyMsg" style="display:none;">저장한 단어가 없어서 시험을 만들 수 없어요.</p>
     <div id="quizFormBody">
       <div class="quiz-setup-row">
         <label class="quiz-setup-label">단어 범위</label>
@@ -5057,7 +5186,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
       <p class="quiz-card-main" id="quizCardMain"></p>
       <p class="quiz-card-ref" id="quizCardRef"></p>
     </div>
-    <input type="text" id="quizAnswerInput" class="quiz-answer-input" placeholder="정답을 입력해보세요" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <input type="text" id="quizAnswerInput" class="quiz-answer-input" placeholder="정답 입력" autocomplete="off" autocapitalize="off" spellcheck="false">
     <p class="quiz-beta-hint" id="quizBetaHint">로마자로 입력하면 자동으로 그리스어로 바뀝니다 · <code>a</code>=α <code>h</code>=η <code>q</code>=θ <code>w</code>=ω · 기식/억양: <code>)</code>=부드러운기식 <code>(</code>=거친기식 <code>/</code>=예각 <code>\</code>=억음 <code>=</code>=곡절 <code>|</code>=이오타하기 · <code>*</code>=다음 글자를 대문자로 (예: mh=nin → μῆνιν, *)axilh=os → Ἀχιλῆος)</p>
     <div><span class="quiz-auto-check" id="quizAutoCheck"></span></div>
     <div class="quiz-card-answer" id="quizCardAnswer"></div>
@@ -5102,11 +5231,10 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
 <footer class="site-footer">
   <p>고전 원문을 천천히, 제대로 읽기 위한 학습 도구</p>
-  <nav class="sj-foot-nav" aria-label="정책 및 정보"><a href="about.html">About &amp; License</a><a href="privacy.html">Privacy Policy</a><a href="contact.html">Contact</a></nav>
-  <p class="sj-foot-ai">단어별 분석·해설은 AI의 도움으로 생성한 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요.</p>
+  <nav class="sj-foot-nav" aria-label="정책 및 정보"><a href="about.html">소개·라이선스</a><a href="privacy.html">개인정보 처리방침</a><a href="contact.html">문의</a></nav>
+  <p class="sj-foot-ai">행 번역과 단어별 분석·해설은 AI의 도움으로 만든 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요.</p>
   <a id="sjKofi" class="sj-kofi" href="https://ko-fi.com/YOUR_KOFI_ID" target="_blank" rel="noopener">Ko-fi로 Unstolen 후원하기</a>
-  <details class="sj-books"><summary>Further Reading · 추천 원서/문법서 (제휴 링크)</summary><div id="sjBooks"></div>
-  <p class="sj-disc">이 링크로 구매하시면 Unstolen이 소정의 수수료를 받을 수 있으며, 구매 가격에는 영향이 없습니다.</p></details>
+  <p class="sj-aff-disc" style="display:none" data-noi18n></p>
 </footer>
 
 <!-- ============================================================
@@ -5783,7 +5911,7 @@ function __ulFlush() {   // 모아 둔 수정본을 지금 IndexedDB에 쓴다. 
   clearTimeout(__ulT); __ulT = 0;
   if (!__ulDirtyFlag || __ulStr == null) return __ulBusy;
   __ulDirtyFlag = false; const s = __ulStr;
-  __ulBusy = __ulBusy.then(() => __ulPut(s)).catch(e => { __ulDirtyFlag = true; if (!__ulErr) { __ulErr = true; alert('수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요: ' + (e && e.message ? e.message : e) + '\n\n잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.'); } });
+  __ulBusy = __ulBusy.then(() => __ulPut(s)).catch(e => { __ulDirtyFlag = true; if (!__ulErr) { __ulErr = true; SJ_notify('수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요: ' + (e && e.message ? e.message : e) + '\n\n잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.'); } });
   return __ulBusy;
 }
 function loadUserLines() {
@@ -5929,13 +6057,13 @@ async function loadChapterData(varName) {
 }
 // 화면 언어별 행 번역(AI 번역). 파일: data/trans/<언어>/<fileId>.js → window.__SJ_TR['<언어>:<fileId>'] = { 행번호: '번역', … }
 // 번역 파일을 새로 넣으면 아래 목록에 fileId 를 더한다. 한국어 화면은 data 의 trans 를 그대로 쓴다.
-const SJ_TR_AVAIL = { en: ['data-linesIliad'], es: ['data-linesIliad'], pt: ['data-linesIliad'] };
+const SJ_TR_AVAIL = { en: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5'], es: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], pt: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], de: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], fr: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], it: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], ru: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hans': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hant': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'] };
 function SJ_attachLineTrans(fileId, lines) {
   const L = window.UI_LANG || 'ko';
   if (L === 'ko' || !Array.isArray(lines) || !(SJ_TR_AVAIL[L] || []).includes(fileId)) return Promise.resolve();
   const k = L + ':' + fileId, put = () => {
     const m = window.__SJ_TR && window.__SJ_TR[k]; if (!m) return;
-    lines.forEach(l => { const n = l && l.ref && String(l.ref).match(/(\d+)\s*$/); if (n && m[n[1]] != null) Object.defineProperty(l, '_tr', { value: m[n[1]], configurable: true, writable: true }); });
+    lines.forEach(l => { const n = l && l.ref && String(l.ref).match(/(\d+(?:[-–]\d+)?)\s*$/); if (n && m[n[1]] != null) Object.defineProperty(l, '_tr', { value: m[n[1]], configurable: true, writable: true }); });
   };
   if (window.__SJ_TR && window.__SJ_TR[k]) { put(); return Promise.resolve(); }
   return new Promise(res => {
@@ -6145,7 +6273,18 @@ function closeSheet() {
   sheetTimer = setTimeout(() => { if (!sheetEl.classList.contains('show')) sheetPad.innerHTML = ''; }, PANEL_CLEAR_MS);
 }
 
+// 단어 정보 칸에 HTML로 넣는 글: 허용한 짧은 서식(<sup> <sub> <i> <b> <em> <strong> <br>, 속성 없이)만 살리고 나머지 '<'는 글자로 보인다.
+// 가져온 JSON에 든 스크립트가 실행되지 않게 하고(보안 검토 2026-12-17), 통사 표기 '<SUBJ>' '<NP>' 같은 글이 태그로 먹혀 사라지던 것도 보이게 한다.
+const SJ_RICH_FIELDS = ['g', 'lemma', 'pos', 'parse', 'principalParts', 'gloss', 'meaning', 'gloss_kr', 'gloss_en', 'gloss_note', 'syntax', 'background', 'etymology', 'textcrit', 'pinyin', 'hun', 'kr_reading', 'simplified', 'root'];
+function SJ_safeRich(s) { return typeof s === 'string' && s.indexOf('<') >= 0 ? s.replace(/<(?!\/?(?:sup|sub|i|b|em|strong|br)\s*\/?>)/gi, '&lt;') : s; }
+function SJ_safeWord(w) {
+  if (!w || typeof w !== 'object') return w;
+  let c = null;
+  SJ_RICH_FIELDS.forEach(k => { const v = w[k]; if (typeof v === 'string' && v.indexOf('<') >= 0) { const nv = SJ_safeRich(v); if (nv !== v) { if (!c) c = Object.assign({}, w); c[k] = nv; } } });
+  return c || w;
+}
 function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
+  w = SJ_safeWord(w);
   blockEl.querySelectorAll('.greek-word').forEach(s => s.classList.remove('active'));
   if (el) el.classList.add('active');
 
@@ -6157,7 +6296,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
     // TypeError 때문에 renderInfo 전체가 멈춰 정보 패널이 비어 보이는 문제가 있었다.
     // 여기서 타입을 먼저 확인해 그런 경우에도 죽지 않고 안전하게 폴백하도록 방어한다.
     const hasValidPParts = typeof w.principalParts === 'string' && w.principalParts.trim().length > 0;
-    const originLabel = hasValidPParts ? (w.principalParts.split(' – ').length + ' Principal Parts') : (w.root ? '어근 (Root)' : '원형');
+    const originLabel = hasValidPParts ? ('주요형 ' + w.principalParts.split(' – ').length + '개') : (w.root ? '어근' : '원형');
     const originVal = hasValidPParts ? w.principalParts : (w.root ? w.root : w.lemma);
     const showOrigin = !isSanguo || hasValidPParts || w.root;
     html =
@@ -6167,12 +6306,12 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
       '<div class="vocab-actions"><button class="vocab-save-btn" type="button"></button></div>' +
       '</div>' +
       (showOrigin ? '<p class="field-label">' + originLabel + '</p><p class="field-val">' + originVal + '</p>' : '') +
-      (w.root ? '<p class="field-label">기본형(사전형)</p><p class="field-val">' + w.lemma + '</p>' : '') +
-      (w.parse ? '<p class="field-label">Parsing</p><p class="field-val">' + w.parse + '</p>' : '') +
+      (w.root ? '<p class="field-label">원형</p><p class="field-val">' + w.lemma + '</p>' : '') +
+      (w.parse ? '<p class="field-label">형태 분석</p><p class="field-val">' + w.parse + '</p>' : '') +
       (w.meaning !== undefined
-        ? '<p class="field-label">의미 해석</p><p class="field-val">' + w.meaning + '</p>'
+        ? '<p class="field-label">뜻</p><p class="field-val">' + w.meaning + '</p>'
         : '<p class="field-label">뜻</p><p class="field-val">' + w.gloss_kr + ' <span class="en">(' + w.gloss_en + ')</span></p>') +
-      '<p class="field-label">Syntax 분석</p>' +
+      '<p class="field-label">문장 속 역할</p>' +
       '<p class="field-val">' + w.syntax + '</p>' +
       (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
       (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
@@ -6198,7 +6337,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
       '</div>' +
       (w.parse ? '<p class="meta">' + w.parse + '</p>' : '') +
       '<p class="gloss">' + (w.gloss !== undefined ? w.gloss : (w.meaning !== undefined ? w.meaning : (w.gloss_kr || '') + (w.gloss_en ? ' (' + w.gloss_en + ')' : ''))) + '</p>' +
-      (w.syntax ? '<p class="field-label">Syntax 분석</p><p class="field-val">' + w.syntax + '</p>' : '') +
+      (w.syntax ? '<p class="field-label">문장 속 역할</p><p class="field-val">' + w.syntax + '</p>' : '') +
       (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
       (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
       (w.simplified ? '<p class="field-label">간체자</p><p class="field-val">' + w.simplified + '</p>' : '');
@@ -6210,7 +6349,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
   }
 
   html +=
-    '<p class="field-label">Memo</p>' +
+    '<p class="field-label">내 메모</p>' +
     '<textarea class="memo-box" placeholder="이 단어에 대한 메모를 자유롭게 입력하세요"></textarea>' +
     '<div class="memo-actions"><span class="memo-status"></span></div>';
 
@@ -6274,6 +6413,17 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
   }
 }
 
+// 작품 키 → 원문 언어 코드(BCP 47). data/<언어>/<작품>/ 폴더 이름에서 고른다.
+const __SJ_LANG_DIR = { greek: 'grc', latin: 'la', hebrew: 'hbo', spanish: 'es', portuguese: 'pt', hanmun: 'lzh' };
+const __SJ_LANG_CACHE = new Map();
+function SJ_workLang(workKey) {
+  if (!workKey) return '';
+  if (__SJ_LANG_CACHE.has(workKey)) return __SJ_LANG_CACHE.get(workKey);
+  let lg = '';
+  for (const dir of __DATA_WORK_DIRS.values()) { const p = String(dir).split('/'); if (p[p.length - 1] === workKey) { lg = __SJ_LANG_DIR[p[0]] || ''; break; } }
+  __SJ_LANG_CACHE.set(workKey, lg);
+  return lg;
+}
 function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey, book) {
   const container = document.getElementById(containerId);
   container.innerHTML = '';
@@ -6303,7 +6453,7 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
   { // 다른 언어 화면: 이 권에 그 언어 번역이 있을 때만 '번역' 버튼을 보인다
     const chT = (typeof STUDY_CHAPTERS !== 'undefined') && STUDY_CHAPTERS.find(c => c.containerId === containerId);
     const tb = chT && document.getElementById(chT.transToggleId);
-    if (tb) { tb.classList.toggle('sj-has-tr', linesArr.some(l => l && l._tr != null)); tb.title = tb.classList.contains('sj-has-tr') ? SJ_t('AI 번역') : ''; }
+    if (tb) { tb.classList.toggle('sj-has-tr', linesArr.some(l => l && l._tr != null)); tb.title = ''; }
   }
 
   // 한 줄(line) 분량의 DOM을 만들어 container에 붙인다.
@@ -6321,13 +6471,14 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
 
     const greekLine = document.createElement('div');
     greekLine.className = 'greek-line';
+    { const lg = SJ_workLang(workKey); if (lg) greekLine.lang = lg; }   // 화면낭독기가 원문을 원문 언어 규칙으로 읽게
     // 산문의 아주 긴 문단: 원문 칸만 높이를 줄이고 안에서 스크롤 → 번역·내 번역·단어 정보가 바로 밑에 보이게
     if (Array.isArray(line.words) && line.words.reduce((n, w) => n + String(w && w.g || '').length + 1, 0) > 400) block.classList.add('sj-long');
 
     const transBox = document.createElement('div');
     transBox.className = 'trans-box' + (showTransRef.value ? ' show' : '');
     transBox.innerHTML = '<div class="trans-box-inner"><div class="pad"></div></div>';
-    if (line._tr != null) { transBox.classList.add('sj-tr'); transBox.querySelector('.pad').textContent = line._tr; transBox.querySelector('.pad').dataset.ai = SJ_t('AI 번역'); }
+    if (line._tr != null) { transBox.classList.add('sj-tr'); transBox.querySelector('.pad').textContent = line._tr; }
     else transBox.querySelector('.pad').textContent = line.trans;
 
     const myTransBox = document.createElement('div');
@@ -6390,6 +6541,7 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
       const span = document.createElement('span');
       span.textContent = coreText;
       span.className = 'greek-word' + (w && w.it ? ' w-it' : '');   // 원문의 기울임(책 제목·외국어 등)
+      span.setAttribute('role', 'button'); span.tabIndex = (idx === 0 && !greekLine.querySelector('.greek-word')) ? 0 : -1;   // Tab 정지점은 하나, 나머지는 방향키로
       // 메모 키에 권(containerId)을 넣는다. 예전 키('memo::ref::wIdx')는 ref만 썼는데, 데이터 파일 안에
       // 다른 권의 ref가 잘못 섞여 있어서(예: 6권 파일의 'Iliad 1.293'~'1.304') 6권 메모가 1권에 나타났다.
       // 화면 표기는 fmtRef가 권 번호로 다시 만들기 때문에 눈에 띄지 않았다.
@@ -6434,6 +6586,7 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
     });
 
     block.appendChild(greekLine);
+    if (window.SJ_scanLine) SJ_scanLine(block, ref, greekLine, workKey, containerId, line.ref);   // 운율 작품만: 행 번호 옆 스캔션 버튼
     block.appendChild(transBox);
     block.appendChild(myTransBox);
     block.appendChild(infoPanel);
@@ -6555,6 +6708,7 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
   const nav = document.createElement('div');
   nav.className = 'jump-nav';
   nav.dataset.for = containerId;
+  nav.setAttribute('role', 'navigation'); nav.setAttribute('aria-label', window.SJ_t ? SJ_t('행 바로가기') : '행 바로가기');
 
   // '#' 번호 입력 칸은 뺐다(운영자, 2026-12-17). 숫자 바만 둔다.
 
@@ -6568,6 +6722,7 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
     const ln = refLineNo(linesArr[idx] && linesArr[idx].ref);
     btn.textContent = isNaN(ln) ? String(idx + 1) : rowLabel(workKey, ln, book);
     if (linesArr[idx] && linesArr[idx].ref) btn.title = fmtRef(linesArr[idx].ref, workKey, book);
+    btn.setAttribute('aria-label', window.SJ_f ? SJ_f('{0}행으로 가기', btn.textContent) : btn.textContent + '행으로 가기');
     btn.addEventListener('click', () => window.__jumpTo(containerId, idx));
     nav.appendChild(btn);
     buttons.push({ idx, btn });
@@ -6579,6 +6734,7 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
     const lastRef = linesArr[lastIdx] && linesArr[lastIdx].ref, lastNo = refLineNo(lastRef);
     endBtn.textContent = isNaN(lastNo) ? String(lastIdx + 1) : rowLabel(workKey, lastNo, book);
     if (lastRef) endBtn.title = fmtRef(lastRef, workKey, book);
+    endBtn.setAttribute('aria-label', window.SJ_f ? SJ_f('{0}행으로 가기', endBtn.textContent) : endBtn.textContent + '행으로 가기');
     endBtn.addEventListener('click', () => window.__jumpTo(containerId, lastIdx));
     nav.appendChild(endBtn);
   }
@@ -6698,7 +6854,7 @@ function setupHebrewFontSelect(selectId, viewId) {
 
 /* ---------- 일리아드/변신 이야기: 그리스어·라틴어 글꼴 선택 ---------- */
 const GREEK_FONT_CLASSES = ['gfont-cardo', 'gfont-gentium', 'gfont-cormorant', 'gfont-oldstandard', 'gfont-alegreya', 'gfont-didot', 'gfont-neohellenic', 'gfont-tinos', 'gfont-notoserif', 'gfont-alegreyaitalic'];
-const LATIN_FONT_CLASSES = ['lfont-cinzel', 'lfont-fell', 'lfont-cormorant', 'lfont-garamond', 'lfont-oldstandard', 'lfont-marcellus', 'lfont-uncial', 'lfont-playfair', 'lfont-cursive'];
+const LATIN_FONT_CLASSES = ['lfont-fraktur', 'lfont-cinzel', 'lfont-fell', 'lfont-cormorant', 'lfont-garamond', 'lfont-oldstandard', 'lfont-marcellus', 'lfont-uncial', 'lfont-playfair', 'lfont-cursive'];
 const CHINESE_FONT_CLASSES = ['cfont-notots', 'cfont-zcoolxiaowei', 'cfont-mashan', 'cfont-zhimangxing', 'cfont-longcang', 'cfont-liujian', 'cfont-zcoolqingke'];
 function setupScriptFontSelect(selectId, viewId, classes, prefix, storageKey) {
   const select = document.getElementById(selectId);
@@ -6788,7 +6944,7 @@ function loadVocabData() {
 let __lsWarnAt = 0;
 function lsFailWarn() {   // 저장 실패를 조용히 넘기지 않고 알린다(30초에 한 번)
   if (Date.now() - __lsWarnAt < 30000) return; __lsWarnAt = Date.now();
-  alert('저장 공간이 가득 차서 방금 변경이 저장되지 않았어요.\n단어장 화면에서 백업을 내려받고, 필요 없는 메모를 정리해 주세요.');
+  SJ_notify('저장 공간이 가득 차서 방금 변경이 저장되지 않았어요.\n단어장 화면에서 백업을 내려받고, 필요 없는 메모를 정리해 주세요.');
 }
 function saveVocabDataObj(data) {
   try { localStorage.setItem('vocabData', JSON.stringify(data)); return true; } catch (e) { lsFailWarn(); return false; }
@@ -6993,20 +7149,20 @@ function renderVocabHome() {
   if (!top) { top = document.createElement('div'); top.id = 'vocabHomeTop'; container.parentNode.insertBefore(top, container); }
   const todayList = ov.due.concat(ov.fresh.slice(0, VOCAB_NEW_PER_DAY)), streak = studyStreak();
   const nNew = Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY);
-  const row = (k, n) => '<div class="vh-row"><span>' + vT(k) + '</span><b>' + n + '</b></div>';
+  const stat = (k, n) => '<div class="vh-stat"><b>' + n + '</b><span>' + vT(k) + '</span></div>';
   let h = '<h2 class="vh-h">' + vT('오늘') + '</h2>';
   if (ov.total) {
-    h += '<div class="vh-card">' + row('복습할 차례', ov.due.length) + row('새 단어', nNew) + '</div>'
+    h += '<div class="vh-today"><div class="vh-stats">' + stat('복습할 차례', ov.due.length) + stat('새 단어', nNew) + '</div>'
       + (todayList.length
-        ? '<button type="button" class="vocab-flash-start-btn vh-go" id="vhGo">' + SJ_f('오늘 복습 시작 ({0})', todayList.length) + '</button>'
+        ? '<button type="button" class="vh-go" id="vhGo">' + SJ_f('오늘 복습 시작 ({0})', todayList.length) + '</button>'
         : '<p class="vh-none">' + vT('오늘 복습할 단어가 없어요') + '</p>')
-      + '<p class="vh-meta">' + vT('외운 단어') + ' ' + ov.memN + '/' + ov.total + ' · ' + vT('연속 학습일') + ' ' + streak + '</p>';
+      + '</div><p class="vh-meta">' + vT('외운 단어') + ' ' + ov.memN + '/' + ov.total + ' · ' + vT('연속 학습일') + ' ' + streak + '</p>';
   } else {
     h += '<p class="vh-none">' + vT('본문에서 단어를 누르고 저장하면 여기에 모입니다.') + '</p>';
   }
   if (ov.wrong.length) {
     h += '<div class="vh-h vh-h2"><h2>' + vT('자주 틀린 단어') + '</h2><button type="button" class="vh-link" id="vhWrongGo">' + SJ_f('틀린 단어 공부하기 ({0})', Math.min(ov.wrong.length, 30)) + '</button></div>'
-      + '<div class="vh-card">' + ov.wrong.slice(0, 5).map((x, i) => '<button type="button" class="vh-wrow" data-i="' + i + '"><span class="vh-wg">' + escHtml(x.it.g) + '</span><span class="vh-wm">' + escHtml(glossFullText(x.it)) + '</span><span class="vh-wn">' + SJ_f('{0}번 틀림', x.miss) + '</span></button>').join('') + '</div>';
+      + '<div class="vh-list">' + ov.wrong.slice(0, 5).map((x, i) => '<button type="button" class="vh-wrow" data-i="' + i + '"><span class="vh-wg">' + escHtml(x.it.g) + '</span><span class="vh-wm">' + escHtml(glossFullText(x.it)) + '</span><span class="vh-wn">' + SJ_f('{0}번 틀림', x.miss) + '</span></button>').join('') + '</div>';
   }
   if (ov.works.length) h += '<h2 class="vh-h">' + vT('작품') + '</h2>';
   top.innerHTML = h;
@@ -7231,23 +7387,24 @@ function renderVocabWordRows(list, workKey, book) {
   const container = document.getElementById('vocabWordTable');
   container.innerHTML = '';
   if (list.length === 0) {
-    container.innerHTML = '<p class="vocab-empty">아직 저장된 단어가 없습니다. 원문에서 단어를 클릭한 뒤 저장해보세요.</p>';
+    container.innerHTML = '<div class="vocab-empty sj-empty"><p>저장한 단어가 아직 없어요. 본문에서 모르는 단어를 누르고 ☆를 누르면 여기에 모여요.</p><button type="button" class="sj-state-btn" onclick="showView(\'view-hub\')">서재로 가기</button></div>';
     return;
   }
   list.forEach((item, i) => {
     const row = document.createElement('div');
     const memorized = isVocabMemorized(workKey, book, item);
     row.className = 'vocab-word-row' + (memorized ? ' memorized' : '');
-    const glossEn = item.gloss_en ? ' <span class="en">(' + item.gloss_en + ')</span>' : '';
+    const sv = SJ_safeWord(item);   // 가져온 단어장의 태그가 실행되지 않게(보안 검토)
+    const glossEn = sv.gloss_en ? ' <span class="en">(' + sv.gloss_en + ')</span>' : '';
     row.innerHTML =
       '<span class="vocab-word-check"></span>' +
       '<span class="vocab-word-num">' + (i + 1) + '</span>' +
       '<button type="button" class="vocab-word-g vocab-word-toggle">' +
-        '<span class="vocab-word-toggle-main"><span class="vocab-word-toggle-icon"></span>' + item.g + '</span>' +
+        '<span class="vocab-word-toggle-main"><span class="vocab-word-toggle-icon"></span>' + sv.g + '</span>' +
         '<span class="vocab-word-ref">' + fmtRef(item.ref, workKey, book) + '</span>' +
       '</button>' +
       '<button type="button" class="vocab-word-gloss vocab-word-toggle">' +
-        '<span class="vocab-word-toggle-icon"></span><span class="vocab-word-toggle-text">' + ((window.UI_LANG || 'ko') !== 'ko' && item.gloss_en ? item.gloss_en : (item.gloss_kr || '') + glossEn) + '</span>' +
+        '<span class="vocab-word-toggle-icon"></span><span class="vocab-word-toggle-text">' + ((window.UI_LANG || 'ko') !== 'ko' && sv.gloss_en ? sv.gloss_en : (sv.gloss_kr || '') + glossEn) + '</span>' +
       '</button>';
     wireMemToggleRow(workKey, book, item, row);
     container.appendChild(row);
@@ -7305,7 +7462,7 @@ function wireMemToggleRow(workKey, book, item, row) {
 function openVocabWords(workKey, book, workLabel, chapterLabel) {
   document.getElementById('vocabWordsTitle').textContent = SJ_f('{0} {1} 단어장', workLabel, chapterLabel);
   const list = getVocabList(workKey, book).slice().sort((a, b) => a.savedAt - b.savedAt);
-  document.getElementById('vocabWordsSubtitle').textContent = SJ_f('{0}개의 단어가 저장되어 있습니다.', list.length);
+  document.getElementById('vocabWordsSubtitle').textContent = SJ_f('저장한 단어 {0}개', list.length);
 
   // "그리스어 → 한국어" 같은 방향 라벨을 이 작품의 실제 언어 이름으로 채운다
   const dirSelect = document.getElementById('vocabFlashDirSelect');
@@ -7370,7 +7527,7 @@ function openVocabWords(workKey, book, workLabel, chapterLabel) {
     vocabFlashState.scope = e.target.value;
   };
   document.getElementById('vocabFlashStartBtn').onclick = () => {
-    // "암기한 것만"을 고르면, 지금 선택한 방향(g2k/k2g) 기준으로 이미 암기 체크된 단어만 모은다.
+    // "외운 것만"을 고르면, 지금 선택한 방향(g2k/k2g) 기준으로 이미 암기 체크된 단어만 모은다.
     const direction = vocabFlashState.direction;
     let scopedList = list;
     if (vocabFlashRangeSelection) {
@@ -7380,7 +7537,8 @@ function openVocabWords(workKey, book, workLabel, chapterLabel) {
       scopedList = scopedList.filter(item => getVocabMemDirs(workKey, book, item)[direction]);
     }
     if (!scopedList.length) {
-      alert(vocabFlashRangeSelection ? '선택한 범위 안에는 조건에 맞는 단어가 없습니다.' : '아직 암기 체크된 단어가 없습니다. "전체"로 먼저 연습해보세요.');
+      if (vocabFlashRangeSelection) SJ_notify('고른 범위에 맞는 단어가 없어요.');
+      else SJ_notify('외운 단어가 아직 없어요.', { action: '전체로 연습', onAction: () => { const sel = document.getElementById('vocabFlashScopeSelect'); if (sel) sel.value = 'all'; vocabFlashState.scope = 'all'; document.getElementById('vocabFlashStartBtn').click(); } });
       return;
     }
     const sessionList = vocabFlashState.order === 'random' ? shuffleArray(scopedList)
@@ -7457,20 +7615,20 @@ function renderFlashModalCard() {
 
   // 시험보기 화면과 같은 방식으로 답을 보여준다: k2g면 뜻도 같이, 문법 분석·주요형·원형이 있으면 같이 보여준다.
   const answerEl = document.getElementById('vocabFlashModalAnswer');
-  let answerHtml = answerText;
+  let answerHtml = SJ_safeRich(answerText);   // 단어장 항목은 가져오기로 들어올 수 있어 태그를 정제한다
   if (s.direction === 'k2g') {
-    answerHtml += '<span class="vocab-flash-modal-parse">뜻 · ' + glossFull + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">뜻 · ' + SJ_safeRich(glossFull) + '</span>';
   }
   if (item.parse) {
-    answerHtml += '<span class="vocab-flash-modal-parse">문법 분석 · ' + gramL(item.parse) + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">문법 분석 · ' + SJ_safeRich(gramL(item.parse)) + '</span>';
   }
   if (item.principalParts) {
-    answerHtml += '<span class="vocab-flash-modal-parse">주요형 · ' + gramL(item.principalParts) + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">주요형 · ' + SJ_safeRich(gramL(item.principalParts)) + '</span>';
   }
   const lemmaText = item.lemma || '';
   const showLemma = lemmaText && lemmaText !== mainText && lemmaText !== answerText;
   if (showLemma) {
-    answerHtml += '<span class="vocab-flash-modal-parse">원형 · ' + lemmaText + '</span>';
+    answerHtml += '<span class="vocab-flash-modal-parse">원형 · ' + SJ_safeRich(lemmaText) + '</span>';
   }
   answerEl.innerHTML = answerHtml;
   answerEl.classList.remove('show');
@@ -7669,8 +7827,8 @@ function renderVocabRangeList() {
       '<input type="checkbox" class="vocab-range-item-check" data-key="' + key + '"' + (checked.has(key) ? ' checked' : '') + '>' +
       '<span class="vocab-range-item-checkmark">✓</span>' +
       '<span class="vocab-range-item-num">' + (i + 1) + '</span>' +
-      '<span class="vocab-range-item-g">' + item.g + '</span>' +
-      '<span class="vocab-range-item-gloss">' + glossFullText(item) + '</span>' +
+      '<span class="vocab-range-item-g">' + SJ_safeRich(item.g) + '</span>' +
+      '<span class="vocab-range-item-gloss">' + SJ_safeRich(glossFullText(item)) + '</span>' +
       '<span class="vocab-range-item-ref">' + (vocabRangePickerState.ctx ? fmtRef(item.ref, vocabRangePickerState.ctx.workKey, vocabRangePickerState.ctx.book) : item.ref) + '</span>';
     container.appendChild(row);
   });
@@ -7712,7 +7870,7 @@ document.getElementById('vocabRangeApplyBtn').addEventListener('click', () => {
   const from = parseInt(document.getElementById('vocabRangeFromInput').value, 10);
   const to = parseInt(document.getElementById('vocabRangeToInput').value, 10);
   const { list } = vocabRangePickerState;
-  if (isNaN(from) || isNaN(to) || from < 1 || to < 1) { alert('시작·끝 번호를 입력하세요.'); return; }
+  if (isNaN(from) || isNaN(to) || from < 1 || to < 1) { SJ_notify('시작·끝 번호를 입력하세요.'); return; }
   const lo = Math.min(from, to), hi = Math.max(from, to);
   vocabRangePickerState.checked = new Set();
   list.forEach((item, i) => {
@@ -7736,7 +7894,7 @@ document.getElementById('vocabRangeModalOverlay').addEventListener('click', (e) 
 });
 document.getElementById('vocabRangeConfirmBtn').addEventListener('click', () => {
   const { list, checked, onConfirm } = vocabRangePickerState;
-  if (checked.size === 0) { alert('최소 1개 단어를 선택하세요.'); return; }
+  if (checked.size === 0) { SJ_notify('최소 1개 단어를 선택하세요.'); return; }
   const selection = checked.size === list.length ? null : new Set(checked);
   closeVocabRangePicker();
   if (onConfirm) onConfirm(selection);
@@ -7877,7 +8035,7 @@ function renderQuizSessionList(workKey, book, workLabel, chapterLabel) {
   container.innerHTML = '';
   const sessions = getQuizSessions(workKey, book).slice().sort((a, b) => a.date - b.date);
   if (sessions.length === 0) {
-    container.innerHTML = '<p class="vocab-empty">아직 시험 기록이 없습니다.</p>';
+    container.innerHTML = '<p class="vocab-empty">아직 시험 기록이 없어요. 아래에서 첫 시험을 시작해요.</p>';
     return;
   }
   sessions.forEach((s, i) => {
@@ -7949,7 +8107,7 @@ function openQuizSessionDetail(workKey, book, session, sessionNum, workLabel, ch
   container.innerHTML = '';
   if (results.length === 0) {
     container.innerHTML = '<p class="vocab-empty">' +
-      (wrongOnly ? '이 차시에는 틀린 단어가 없습니다.' : '이 기록에는 문항별 상세 내역이 저장되어 있지 않습니다.') +
+      (wrongOnly ? '이 차시에는 틀린 단어가 없어요.' : '이 기록에는 문항별 내역이 없어요.') +
       '</p>';
   } else {
     // 단어장은 여기서 딱 한 번만 불러오고, 아래 forEach 안에서는 이 배열만 재사용한다.
@@ -8026,7 +8184,7 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
   const total = allWords.length;
 
   document.getElementById('vocabQuizHomeTitle').textContent = SJ_f('{0} {1} 시험보기', workLabel, chapterLabel);
-  document.getElementById('vocabQuizHomeSubtitle').textContent = '저장한 단어로 스스로 실력을 확인해보세요.';
+  document.getElementById('vocabQuizHomeSubtitle').textContent = '저장한 단어로 얼마나 외웠는지 확인해요.';
 
   // "그리스어 → 한국어" 같은 방향 버튼 라벨을 이 작품의 실제 언어 이름으로 채우고,
   // 이 작품에 아예 없는 개념(파싱/주요형)의 버튼은 숨긴다.
@@ -8048,8 +8206,8 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
     pparts: w => !!w.principalParts
   };
   const DIRECTION_UNAVAILABLE_MSG = {
-    parse: '문법 분석 정보가 있는 단어가 없어 파싱 시험을 만들 수 없습니다.',
-    pparts: '주요형(Principal Parts) 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.'
+    parse: '형태 분석이 있는 단어가 없어서 파싱 시험을 만들 수 없어요.',
+    pparts: '주요형이 있는 단어가 없어서 주요형 시험을 만들 수 없어요.'
   };
   const DIRECTION_AVAILABLE_MSG = {
     parse: n => SJ_f('문법 분석 정보가 있는 단어 {0}개 중에서 출제합니다.', n),
@@ -8078,10 +8236,10 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
 
   priorityHint.textContent = wrongWordCount > 0
     ? SJ_f('지난 시험에서 틀렸던 단어 {0}개가 있어요. 체크하면 이 단어들이 먼저 출제됩니다.', wrongWordCount)
-    : '아직 이 챕터에서 틀린 기록이 없습니다.';
+    : '아직 이 권에서 틀린 기록이 없어요.';
 
   if (total === 0) {
-    emptyMsg.textContent = '저장된 단어가 없어 시험을 만들 수 없습니다. 먼저 단어를 저장해보세요.';
+    emptyMsg.textContent = '저장한 단어가 없어서 시험을 만들 수 없어요.';
     emptyMsg.style.display = '';
     formBody.style.display = 'none';
   } else {
@@ -8159,7 +8317,7 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
 
       const sourceList = unionPoolFor(dirs);
       if (sourceList.length === 0) {
-        errEl.textContent = dirs.map(d => DIRECTION_UNAVAILABLE_MSG[d]).find(Boolean) || '출제할 수 있는 단어가 없습니다.';
+        errEl.textContent = dirs.map(d => DIRECTION_UNAVAILABLE_MSG[d]).find(Boolean) || '낼 수 있는 문제가 없어요.';
         return;
       }
 
@@ -8232,7 +8390,7 @@ function renderQuizQuestion() {
     mainText = w.g;
     answerText = glossFull;
   } else if (q.direction === 'parse') {
-    label = '이 단어를 문법적으로 분석해보세요 (격·시제·인칭·수 등)';
+    label = '이 단어의 형태를 분석하세요 (격·시제·인칭·수 등)';
     mainText = w.g;
     answerText = gramL(w.parse || '');
   } else if (q.direction === 'pparts') {
@@ -8249,21 +8407,21 @@ function renderQuizQuestion() {
   document.getElementById('quizCardRef').textContent = fmtRef(w.ref, currentQuiz.workKey, currentQuiz.book);
 
   const answerEl = document.getElementById('quizCardAnswer');
-  let answerHtml = answerText;
+  let answerHtml = SJ_safeRich(answerText);   // 단어장 항목 정제(보안)
   // '그리스어 단어를 입력해보세요'(k2g)·'주요형을 입력해보세요'(pparts) 문제는
   // 정답이 그리스어이므로, 정답을 보여줄 때 뜻과 함께 문제로 나온 단어(w)의 문법 분석도 보여준다.
   if (q.direction === 'k2g' || q.direction === 'pparts') {
-    answerHtml += '<span class="quiz-answer-parse">뜻 · ' + glossFull + '</span>';
+    answerHtml += '<span class="quiz-answer-parse">뜻 · ' + SJ_safeRich(glossFull) + '</span>';
   }
   // '파싱' 문제 자체는 답이 곧 문법 분석 정보이므로 중복해서 보여주지 않는다.
   if (q.direction !== 'parse' && w.parse) {
-    answerHtml += '<span class="quiz-answer-parse">문법 분석 · ' + gramL(w.parse) + '</span>';
+    answerHtml += '<span class="quiz-answer-parse">문법 분석 · ' + SJ_safeRich(gramL(w.parse)) + '</span>';
   }
   // 원형(사전형)이 있고 이미 화면에 표시된 내용과 다르면 항상 같이 보여준다
   const lemmaText = w.lemma || '';
   const showLemma = lemmaText && lemmaText !== mainText && lemmaText !== answerText;
   if (showLemma) {
-    answerHtml += '<span class="quiz-answer-parse">원형 · ' + lemmaText + '</span>';
+    answerHtml += '<span class="quiz-answer-parse">원형 · ' + SJ_safeRich(lemmaText) + '</span>';
   }
   answerEl.innerHTML = answerHtml;
   answerEl.classList.remove('show');
@@ -8272,13 +8430,13 @@ function renderQuizQuestion() {
   inputEl.value = '';
   inputEl.disabled = false;
   if (q.direction === 'g2k') {
-    inputEl.placeholder = '뜻을 한국어로 입력해보세요';
+    inputEl.placeholder = '뜻을 한국어로 입력';
   } else if (q.direction === 'parse') {
-    inputEl.placeholder = '문법 분석을 입력해보세요 (예: 단수 대격 여성)';
+    inputEl.placeholder = '형태 분석 입력 (예: 단수 대격 여성)';
   } else if (q.direction === 'pparts') {
-    inputEl.placeholder = SJ_f('주요형을 {0}로 입력해보세요 (예: λύω – λύσω – ἔλυσα …)', lang);
+    inputEl.placeholder = SJ_f('주요형을 {0}로 입력 (예: λύω – λύσω – ἔλυσα …)', lang);
   } else {
-    inputEl.placeholder = lang + ' 단어를 입력해보세요';
+    inputEl.placeholder = SJ_f('{0} 단어 입력', lang);
   }
   // 로마자 → 그리스어 자동 변환(베타 코드)은 그리스어(일리아드) 작품일 때만 켠다.
   // 다른 작품에서 켜지면 히브리어·중국어·스페인어·포르투갈어 답 입력이 그리스 문자로 잘못 바뀐다.
@@ -8397,7 +8555,7 @@ function finishQuizSession() {
   const resultCard = document.getElementById('quizResultCard');
   document.getElementById('quizResultScore').textContent = correctCount + ' / ' + questions.length;
   const pct = questions.length ? Math.round((correctCount / questions.length) * 100) : 0;
-  document.getElementById('quizResultLabel').textContent = SJ_f('정답률 {0}% · 수고하셨습니다.', pct);
+  document.getElementById('quizResultLabel').textContent = SJ_f('정답률 {0}% · 수고했어요.', pct);
   resultCard.classList.add('show');
 
   document.getElementById('quizResultBackBtn').onclick = () => {
@@ -8637,7 +8795,7 @@ function saveJsonFile(name, payload) {
 }
 function exportAllData() {
   let data;
-  try { data = collectBackupData(); } catch (e) { alert('데이터를 내보내는 중 문제가 발생했습니다.'); return; }
+  try { data = collectBackupData(); } catch (e) { SJ_notify('데이터를 내보내지 못했어요.'); return; }
   const sum = summarizeBackupData(data);
   saveJsonFile('classics-study-backup-' + new Date().toISOString().slice(0, 10) + '.json', { app: 'classics-study-tool', version: 2, exportedAt: new Date().toISOString(), data });
   try { localStorage.setItem('lastBackupAt', String(Date.now())); } catch (e) {}
@@ -8686,20 +8844,22 @@ function importAllData(file) {
   const reader = new FileReader();
   reader.onload = () => {
     let parsed;
-    try { parsed = JSON.parse(reader.result); } catch (e) { alert('올바른 백업 파일이 아닙니다.'); return; }
+    try { parsed = JSON.parse(reader.result); } catch (e) { SJ_notify('올바른 백업 파일이 아닙니다.'); return; }
     const data = parsed && typeof parsed === 'object' && parsed.data ? parsed.data : parsed;
-    if (!data || typeof data !== 'object' || Array.isArray(data)) { alert('올바른 백업 파일이 아닙니다.'); return; }
+    if (!data || typeof data !== 'object' || Array.isArray(data)) { SJ_notify('올바른 백업 파일이 아닙니다.'); return; }
     if (parsed.app && parsed.app !== 'classics-study-tool' && !confirm(SJ_f('이 앱의 백업 파일이 아닌 것 같아요 ({0}). 그래도 가져올까요?', parsed.app))) return;
     Object.keys(data).forEach(k => { if (typeof data[k] !== 'string') data[k] = data[k] == null ? '' : JSON.stringify(data[k]); });
+    // 2026-12-17 행 합치기 이전에 만든 백업이면 옛 행 번호를 새 번호로 옮겨서 넣는다(sj-remap-js)
+    if (window.SJ_ptJoin && !(SJ_ptJoin.FLAG in data)) { if (SJ_ptJoin.needs(data)) { const nd = SJ_ptJoin.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_ptJoin.FLAG] = '1'; }
     const sum = summarizeBackupData(data);
-    if (!sum.keys) { alert('백업 파일에 가져올 내용이 없어요.'); return; }
+    if (!sum.keys) { SJ_notify('백업 파일에 가져올 내용이 없어요.'); return; }
     const when = parsed.exportedAt ? new Date(parsed.exportedAt).toLocaleString('ko-KR') : '날짜 정보 없음';
     const head = SJ_f('백업 파일: {0}\n내용: {1} ({2})', when, sum.text, fmtSize(sum.total)) + '\n\n';
     const merge = confirm(head + '[확인] 병합: 이 기기의 데이터는 그대로 두고 백업 내용을 합칩니다 (기기 간 옮길 때 추천)\n[취소] 다음 단계에서 "전체 대체"를 고를 수 있습니다');
     if (!merge && !confirm(head + '이 기기의 단어장·시험 기록·메모가 백업 파일 내용으로 모두 대체됩니다.\n(대체 전에 지금 데이터를 안전 백업 파일로 먼저 내려받아요.) 계속할까요?')) return;
     const SKIP = ['theme', 'galleryBg', 'lastBackupAt', 'memoAmbigCleanup1'];
     let snap;
-    try { snap = snapshotLS(); } catch (e) { alert('현재 데이터를 읽지 못해 가져오기를 중단했어요.'); return; }
+    try { snap = snapshotLS(); } catch (e) { SJ_notify('현재 데이터를 읽지 못해 가져오기를 중단했어요.'); return; }
     // 저장 공간 점검: 병합은 (현재 + 백업)이 상한, 전체 대체는 백업 크기만큼 필요하다. 넘칠 수 있으면 미리 알린다.
     const cur = lsUsage().total, limit = LS_FREE_MEASURED != null ? cur + LS_FREE_MEASURED : LS_LIMIT_GUESS, need = merge ? cur + sum.total : sum.total;
     if (need > limit * 0.95 && !confirm(SJ_f('저장 공간이 부족할 수 있어요.\n필요 약 {0} / 사용 가능 약 {1}\n실패하면 가져오기 전 상태로 되돌려요. 계속할까요?', fmtSize(need), fmtSize(limit)))) return;
@@ -8719,14 +8879,14 @@ function importAllData(file) {
       }
     } catch (e) {
       const ok = restoreLS(snap);
-      alert('가져오는 중 저장 공간이 부족하거나 문제가 생겼어요. ' + (ok ? '가져오기 전 상태로 되돌렸어요. 필요 없는 메모·수정분 백업을 정리한 뒤 다시 시도하세요.' : '되돌리기에도 실패했어요. 방금 내려받은 안전 백업 파일을 다시 가져와 주세요.'));
+      SJ_notify('가져오는 중 저장 공간이 부족하거나 문제가 생겼어요. ' + (ok ? '가져오기 전 상태로 되돌렸어요. 필요 없는 메모·수정분 백업을 정리한 뒤 다시 시도하세요.' : '되돌리기에도 실패했어요. 방금 내려받은 안전 백업 파일을 다시 가져와 주세요.'));
       return;
     }
-    const finish = () => { alert(SJ_f('가져오기가 완료되었습니다 ({0}). 페이지를 새로고침합니다.', sum.text)); location.reload(); };
-    if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => alert('수정본(IndexedDB)을 가져오지 못했어요: ' + (e && e.message ? e.message : e) + '\n나머지 내용은 가져왔어요.'));
+    const finish = () => { SJ_notify(SJ_f('가져오기가 완료되었습니다 ({0}). 페이지를 새로고침합니다.', sum.text)); setTimeout(() => location.reload(), 1600); };
+    if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => SJ_notify('수정본(IndexedDB)을 가져오지 못했어요: ' + (e && e.message ? e.message : e) + '\n나머지 내용은 가져왔어요.'));
     else finish();
   };
-  reader.onerror = () => alert('파일을 읽는 중 문제가 발생했습니다.');
+  reader.onerror = () => SJ_notify('파일을 읽지 못했어요.');
   reader.readAsText(file);
 }
 
@@ -8773,11 +8933,21 @@ const SHELF_COVER_DEFAULT = {            // 설정을 하기 전, 지금 CSS 가
   shelfIliad:   { img: 'img/iliad24.jpg',  x: 50, y: 50, z: 0 }
 };
 Object.keys(window.__COVERS || {}).forEach(id => { const c = window.__COVERS[id]; if (c.img) SHELF_COVER_DEFAULT[id] = { img: c.img, x: c.x, y: c.y, z: 0 }; });
+/* 고르기 창의 작은 그림: img/thumbs/ 에 360px 줄인 판(scripts 없이 미리 만들어 둠). 없으면 원본으로 */
+function SJ_thumb(src) { return /^img\//.test(src || '') && !/^img\/thumbs\//.test(src) ? 'img/thumbs/' + src.slice(4).replace(/\.\w+$/, '.jpg') : src; }
+window.SJ_imgErr = function (im) { var o = im.getAttribute('data-o'); if (o && im.getAttribute('src') !== o) { im.setAttribute('src', o); return; } var t = im.closest('.ap-t'); if (t) t.remove(); else im.style.visibility = 'hidden'; };
+function SJ_shelfOfView(v) {             // 'view-iliad3' → 'shelfIliad' (표지가 있는 책 중 가장 길게 맞는 것)
+  var best = '', bl = 0; v = String(v || '');
+  Object.keys(window.__COVERS || {}).forEach(function (id) { var p = shelfPrefix(id); if (v.indexOf(p) === 0 && /^[0-9_-]*$/.test(v.slice(p.length)) && p.length > bl) { best = id; bl = p.length; } });
+  return best;
+}
 function loadShelfCovers() { try { return JSON.parse(localStorage.getItem('shelfCover') || '{}') || {}; } catch (e) { return {}; } }
 function saveShelfCovers(m) { try { localStorage.setItem('shelfCover', JSON.stringify(m)); } catch (e) {} }
 function shelfPrefix(shelfId) { return 'view-' + shelfId.replace(/^shelf/, '').toLowerCase(); }
 function shelfImages(shelfId) {          // 그 서재의 각 권에 등록된 그림
   const pre = shelfPrefix(shelfId), out = [], seen = {};
+  const cv = (window.__COVERS || {})[shelfId];   // 책 표지(covers.js)를 맨 앞에
+  if (cv && cv.img) { out.push({ img: cv.img, label: SJ_t(cv.title || '표지') }); seen[cv.img] = 1; }
   Object.keys(GALLERY).forEach(k => {
     if (k.indexOf(pre) !== 0) return;
     const g = GALLERY[k], list = g.img ? [{ img: g.img, cap: g.cap }] : (g.sections || []).map(x => ({ img: x.img, cap: x.cap || g.cap }));
@@ -8932,7 +9102,8 @@ function openShelfCover(shelfId) {
     th.style.display = ''; body.querySelectorAll('.sc-label').forEach(n => n.style.display = '');
     imgs.forEach(it => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'sc-thumb'; b.dataset.img = it.img; b.title = it.label;
-      b.innerHTML = '<img alt="" src="' + it.img + '"><span></span>'; b.querySelector('span').textContent = it.label;
+      b.innerHTML = '<img alt="" loading="lazy" decoding="async" onerror="SJ_imgErr(this)"><span></span>'; b.querySelector('span').textContent = it.label;
+      const im0 = b.querySelector('img'); im0.setAttribute('data-o', it.img); im0.src = SJ_thumb(it.img);
       b.onclick = () => scPick(it.img); th.appendChild(b);
     });
     const saved = loadShelfCovers()[shelfId] || SHELF_COVER_DEFAULT[shelfId];
@@ -9120,6 +9291,7 @@ function showView(viewId) {
   if (typeof updateBgArt === 'function') updateBgArt();
   window.scrollTo({ top: viewId === 'view-hub' ? hubScrollY : 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   if (window.__updateCurLine) requestAnimationFrame(window.__updateCurLine);
+  if (window.SJ_measureStick) requestAnimationFrame(window.SJ_measureStick);
 }
 
 /* 바로 전에 보던 화면으로 돌아간다 (메모·북마크 모아보기 등). 읽던 권이면 읽던 행으로, 없으면 서재로. */
@@ -9455,7 +9627,7 @@ function bmLoad() {
 }
 function bmSave() {
   try { localStorage.setItem(BM_KEY, JSON.stringify(BM_CACHE || {})); return true; }
-  catch (e) { alert('북마크를 저장하지 못했어요. 저장 공간이 찼을 수 있어요 (단어장 화면 → 저장 공간).'); return false; }
+  catch (e) { SJ_notify('북마크를 저장하지 못했어요. 저장 공간이 찼을 수 있어요 (단어장 화면 → 저장 공간).'); return false; }
 }
 const bmKey = (cid, ref) => cid + '::' + ref;
 const bmHas = (cid, ref) => !!bmLoad()[bmKey(cid, ref)];
@@ -9620,7 +9792,7 @@ const LS_CAT_LABEL = { vocab: '단어장', quiz: '시험·암기 기록', memo: 
 function lsCategory(k) {
   if (k === 'vocabData') return 'vocab';
   if (k === 'vocabQuizSessions' || k === 'vocabSrs' || k === 'vocabMemorized' || k === 'vocabLog') return 'quiz';
-  if (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0 || k.indexOf('memof::') === 0) return 'memo';
+  if (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0 || k.indexOf('memof::') === 0 || k.indexOf('scan::') === 0) return 'memo';
   if (k.indexOf('mytrans::') === 0) return 'mytrans';
   if (k === BM_KEY) return 'bookmark';
   if (k === 'userLinesBackup') return 'backup';
@@ -9955,6 +10127,15 @@ STUDY_CHAPTERS.forEach(initStudyChapter);
 setupHebrewFontSelect();
 STUDY_READY = true;
 
+// 화면 제목 아래 줄: 기능 소개 문구 대신 그 권의 사실(행 수 · 단어 분석이 있는 행 수). AI 티 감사 3-11
+function SJ_setSubtitle(ch, arr) {
+  const v = document.getElementById(ch.viewId), sub = v && v.querySelector('.subtitle');
+  if (!sub || !Array.isArray(arr)) return;
+  const n = arr.length, c = arr.filter(l => l && !l.plain && Array.isArray(l.words) && l.words.length && l.words.some(w => w && (w.pos || w.lemma || w.gloss_kr || w.meaning))).length;
+  const T = k => (window.SJ_t ? SJ_t(k) : k), F = (k, x) => (window.SJ_f ? SJ_f(k, x) : k.replace('{0}', x));
+  sub.textContent = F('{0}행', n) + ' · ' + (!c ? T('원문만 있음') : c === n ? T('모든 행에 단어 분석') : F('단어 분석 {0}행', c));
+  sub.setAttribute('data-noi18n', '');
+}
 // 챕터 화면으로 들어갈 때 호출: 처음 열 때만 (1) 해당 작품 폰트 그룹, (2) 원문 데이터 파일을
 // 불러온 뒤 buildLines를 실행하고, 그 다음부터는 이미 그려진 내용을 그대로 재사용한다.
 function showStudyView(viewId, noRestore) {
@@ -9973,18 +10154,19 @@ function showStudyView(viewId, noRestore) {
   // 데이터가 아직 없으니 로딩 표시를 먼저 보여주고, 화면 자체는 바로 전환한다
   // (사용자가 클릭하자마자 반응이 있어야 느리다는 느낌이 안 든다)
   const container = document.getElementById(ch.containerId);
-  if (container) container.innerHTML = '<p class="chapter-loading">원문을 불러오는 중…</p>';
+  SJ_chapterState(container, 'loading');
   showView(viewId);
   if (!noRestore) restorePos(viewId);
 
   loadChapterData(ch.dataVar).then(linesArr => {
-    if (!linesArr || !linesArr.length) { if (container) container.innerHTML = '<p class="chapter-loading">이 권은 아직 원문 데이터가 준비 중이에요.</p>'; return; }
+    if (!linesArr || !linesArr.length) { SJ_chapterState(container, 'empty'); return; }
     ch.built = true;
     buildLines(linesArr, ch.containerId, ch.showTrans, ch.showMyTrans, ch.workKey, ch.book);
+    SJ_setSubtitle(ch, linesArr);
     if (window.__updateCurLine) requestAnimationFrame(window.__updateCurLine);
   }).catch(err => {
     console.error(err);
-    if (container) container.innerHTML = '<p class="chapter-loading">원문을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.</p>';
+    SJ_chapterState(container, 'error', () => { const f = CHAPTER_DATA_IDS[ch.dataVar]; if (f && typeof __chapterScriptPromises !== 'undefined') delete __chapterScriptPromises[f]; showStudyView(viewId, true); });
   });
 }
 
@@ -10037,13 +10219,14 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
     loadFontGroup(ch.workKey);
     if (ch.built) return;
     const box = document.getElementById(ch.containerId);
-    if (box && !box.children.length) box.innerHTML = '<p class="chapter-loading">원문을 불러오는 중…</p>';
+    if (box && !box.children.length) SJ_chapterState(box, 'loading');
     loadChapterData(ch.dataVar).then(arr => {
       if (ch.built) return;
-      if (!arr || !arr.length) { if (box) box.innerHTML = '<p class="chapter-loading">이 권은 아직 원문 데이터가 준비 중이에요.</p>'; return; }
+      if (!arr || !arr.length) { SJ_chapterState(box, 'empty'); return; }
       ch.built = true;
       buildLines(arr, ch.containerId, ch.showTrans, ch.showMyTrans, ch.workKey, ch.book);
-    }).catch(err => { console.error(err); if (box) box.innerHTML = '<p class="chapter-loading">원문을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.</p>'; });
+      SJ_setSubtitle(ch, arr);
+    }).catch(err => { console.error(err); SJ_chapterState(box, 'error', () => { const f = CHAPTER_DATA_IDS[ch.dataVar]; if (f && typeof __chapterScriptPromises !== 'undefined') delete __chapterScriptPromises[f]; ensureBuilt(ch); }); });
   }
   function park(id) {   // 원래 자리에 표시를 남기고 화면을 꺼낸다
     const v = document.getElementById(id), ph = document.createComment('split-home');
@@ -10187,7 +10370,7 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
     ensureStudyView(leftId); ensureStudyView(rightId);
     const hdB = (document.querySelector('.site-header') || { getBoundingClientRect: () => ({ bottom: 58 }) }).getBoundingClientRect().bottom;
     const snapL = snapLine(leftId, 150, hdB);
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, behavior: 'instant' });
     const wrap = document.createElement('div'); wrap.id = 'splitWrap';
     wrap.innerHTML = '<div class="split-bar">' +
       '<span class="sb-grp"><button type="button" class="sb-side sb-l" title="왼쪽 권 바꾸기"></button><button type="button" class="sb-x sb-xl" title="왼쪽 칸 닫기 (오른쪽 권만 보기)" aria-label="왼쪽 칸 닫기"><svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg></button></span>' +
@@ -10312,10 +10495,10 @@ function chLabel(viewId) { const h = document.querySelector('#' + viewId + ' h1'
        { from: 1,   to: 118, img: 'img/iliad6a.jpg', cap: '<b>제목</b>…' },
        { from: 119, to: 236, img: 'img/iliad6b.jpg', cap: '<b>제목</b>…' } ] } */
 const GALLERY = {
-  'view-iliad1': { img: 'img/iliad1.jpg',
+  'view-iliad1': { img: 'img/iliad1.webp',
     cap: '<b>아가멤논과 아킬레우스의 다툼</b><em>The Quarrel between Agamemnon and Achilles</em><br>Giovanni Battista Gaulli (일 바치치오)<br>보베 우아즈 박물관' },
   'view-iliad24': { img: 'img/iliad24.jpg',
-    cap: '<b>일리아드 24권</b>' },
+    cap: '<b>프리아모스, 아킬레우스에게 헥토르의 시신을 청하다</b><em>Priam Begging Achilles for the Body of Hector</em><br>Alexander Ivanov · 1824<small>출처: Wikimedia Commons (퍼블릭 도메인)</small>' },
   'view-iliad6': { img: 'img/iliad6.jpg',
     cap: '<b>헥토르와 안드로마케, 아스티아낙스의 작별</b><em>The Farewell of Hector to Andromache and Astyanax</em><br>Carl Friedrich Deckler (1838–1918)<br>1918년 이전 · 소장처 미상<small>출처: Wikimedia Commons (퍼블릭 도메인)</small>' },
   'view-genesis1': { img: 'img/genesis1.jpg',
@@ -10505,7 +10688,7 @@ function updateBgArt() {
     if (!g.ratio) {
       const im = new Image();
       im.onload = () => { g.ratio = im.naturalHeight / im.naturalWidth; updateBgArt(); };
-      im.onerror = () => { g.missing = true; bgKey = ''; updateBgArt(); };
+      im.onerror = () => { g.missing = true; bgKey = ''; i.style.backgroundImage = 'none'; updateBgArt(); };   // 파일이 없으면 앞 권 그림이 남지 않게 비운다
       im.src = g.img;
     }
   }
@@ -10579,7 +10762,7 @@ window.addEventListener('resize', updateBgArt);
   const PRESETS = [
     { id: 'creation-adam', img: 'img/genesis1.jpg', title: '아담의 창조', by: '미켈란젤로 · 1512',
       cap: '<b>아담의 창조</b><em>Creazione di Adamo</em><br>Michelangelo Buonarroti · 1512년경 · 프레스코<br>시스티나 성당 천장, 바티칸 시국<small>출처: Wikimedia Commons (퍼블릭 도메인)</small>' },
-    { id: 'quarrel-agamemnon', img: 'img/iliad1.jpg', title: '아가멤논과 아킬레우스의 다툼', by: '바치치오',
+    { id: 'quarrel-agamemnon', img: 'img/iliad1.webp', title: '아가멤논과 아킬레우스의 다툼', by: '바치치오',
       cap: '<b>아가멤논과 아킬레우스의 다툼</b><em>The Quarrel between Agamemnon and Achilles</em><br>Giovanni Battista Gaulli (일 바치치오)<br>보베 우아즈 박물관' },
     { id: 'priam-achilles', img: 'img/iliad24.jpg', title: '프리아모스와 아킬레우스', by: '알렉산드르 이바노프 · 1824',
       cap: '<b>프리아모스, 아킬레우스에게 헥토르의 시신을 청하다</b><em>Priam Begging Achilles for the Body of Hector</em><br>Alexander Ivanov · 1824<small>출처: Wikimedia Commons (퍼블릭 도메인)</small>' },
@@ -10589,6 +10772,11 @@ window.addEventListener('resize', updateBgArt);
   function artOf(id) {   // 그림 id → { id, src, title, cap, preset }  ('p:…' = 처음부터 있는 그림, 그 밖 = 내가 올린 그림)
     if (!id) return null;
     if (String(id).indexOf('p:') === 0) { const p = PRESETS.find(x => 'p:' + x.id === id); return p && { id, src: p.img, title: p.title, cap: p.cap, preset: true }; }
+    if (String(id).indexOf('c:') === 0) {   // 책 표지(covers.js) — 'c:shelfIliad'
+      const c = (window.__COVERS || {})[String(id).slice(2)]; if (!c || !c.img) return null;
+      const t = SJ_t(c.title || ''), by = [c.artist, c.year].filter(Boolean).map(x => SJ_t(x)).join(' · ');
+      return { id, src: c.img, title: t || SJ_t('표지'), cap: '<b>' + esc(t) + '</b>' + (by ? esc(by) : '') + (c.holder ? '<small>' + esc(SJ_t(c.holder)) + '</small>' : ''), preset: true };
+    }
     const x = lib.find(y => y.id === id); return x && { id, src: urlOf(x), title: x.title || '제목 없음', cap: capOf(x) };
   }
   const newId = () => 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
@@ -10601,7 +10789,7 @@ window.addEventListener('resize', updateBgArt);
       '.ag-c{position:relative;height:30px;padding:0;border:1.5px solid var(--border);border-radius:6px;background:var(--card-bg);color:var(--text-main);font:600 11.5px var(--sans);cursor:pointer;-webkit-tap-highlight-color:transparent}' +
       '.ag-c.has{background:hsl(var(--h) 55% 52% / .30);border-color:hsl(var(--h) 55% 42%)}' +
       '.ag-c.has::after{content:"";position:absolute;top:2px;right:2px;width:5px;height:5px;border-radius:50%;background:hsl(var(--h) 60% 40%)}' +
-      '.ag-c.sel{background:var(--accent);border-color:var(--accent-dark);color:#fff}' +
+      '.ag-c.sel{background:var(--accent);border-color:var(--accent-dark);color: var(--on-accent)}' +
       '.ag-c.pend{outline:2.5px dashed var(--accent-dark);outline-offset:1px;background:var(--accent-light)}' +
       '.ag-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}' +
       '.ag-chips:empty{display:none}' +
@@ -10619,7 +10807,7 @@ window.addEventListener('resize', updateBgArt);
       '.ag-pb img{display:block;width:100%;height:84px;object-fit:cover;transition:opacity .15s}' +
       '.ag-pt{display:block;padding:5px 8px;font-size:11.5px;line-height:1.35;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
       '.ag-pic.on .ag-pt{font-weight:700;color:var(--text-main)}' +
-      '.ag-ck{display:none;position:absolute;left:6px;top:6px;padding:2px 8px;border-radius:999px;background:var(--accent);color:#fff;font:700 11px var(--sans);pointer-events:none}' +
+      '.ag-ck{display:none;position:absolute;left:6px;top:6px;padding:2px 8px;border-radius:999px;background:var(--accent);color: var(--on-accent);font:700 11px var(--sans);pointer-events:none}' +
       '.ag-pic.on .ag-ck{display:block}' +
       '.ag-dot{position:absolute;right:6px;bottom:32px;width:11px;height:11px;border-radius:50%;border:1.5px solid #fff;pointer-events:none}' +
       '.ag-pd{position:absolute;top:4px;right:4px;width:22px;height:22px;border:0;border-radius:50%;cursor:pointer;background:rgba(0,0,0,.55);color:#fff;font-size:11px}' +
@@ -10631,56 +10819,135 @@ window.addEventListener('resize', updateBgArt);
       '.ag-fold>.ag-fb{display:grid;gap:8px;padding:0 12px 12px}' +
       '.ag-msg{flex:1;min-width:0;font-size:12.5px;line-height:1.4;color:var(--text-sub)}' +
       '.ag-foot .ai-btn{flex:none}' +
-      '.ag-foot .ai-btn:disabled{opacity:.5;cursor:default}';
+      '.ag-foot .ai-btn:disabled{opacity:.5;cursor:default}' +
+      '.ap-card{max-width:560px}' +
+      '.ap-body{padding-top:4px}' +
+      '.ap-h{margin:4px 0 8px;font:600 12px var(--sans);letter-spacing:.04em;color:var(--text-sub)}' +
+      '.ap-note{margin:-2px 0 8px;font-size:12px;color:var(--text-sub)}' +
+      '.ap-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px 10px}' +
+      '.ap-grid-s{grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}' +
+      '.ap-t{position:relative;min-width:0}' +
+      '.ap-b{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;width:100%;cursor:pointer;-webkit-tap-highlight-color:transparent}' +
+      '.ap-img{position:relative;display:block;aspect-ratio:3/2;border-radius:6px;overflow:hidden;background:var(--card-bg);box-shadow:inset 0 0 0 1px var(--border)}' +
+      '.ap-img img{display:block;width:100%;height:100%;object-fit:cover}' +
+      '.ap-none{background:repeating-linear-gradient(135deg,transparent 0 6px,color-mix(in srgb,var(--text-faint,#999) 18%,transparent) 6px 7px),var(--card-bg)}' +
+      '.ap-plus{display:flex;align-items:center;justify-content:center;font:300 24px var(--sans);color:var(--text-sub);box-shadow:inset 0 0 0 1px var(--border);background:transparent}' +
+      '.ap-l{display:block;font-size:11.5px;line-height:1.3;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+      '.ap-t.on .ap-img{box-shadow:0 0 0 2px var(--accent)}' +
+      '.ap-t.on .ap-l{color:var(--text-main);font-weight:600}' +
+      '.ap-t.on .ap-img::after{content:"✓";position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:var(--accent);color: var(--on-accent);font:700 11px/18px var(--sans);text-align:center}' +
+      '.ap-b:focus-visible .ap-img{outline:2px solid var(--accent);outline-offset:2px}' +
+      '.ap-b:hover .ap-img img{filter:brightness(1.06)}' +
+      '.ap-file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}' +
+      '.ap-up:focus-within .ap-img{outline:2px solid var(--accent);outline-offset:2px}' +
+      '.ap-del{position:absolute;top:3px;left:3px;width:20px;height:20px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:10px;cursor:pointer;opacity:0;transition:opacity .12s}' +
+      '.ap-t:hover .ap-del,.ap-del:focus-visible{opacity:1}' +
+      '@media (hover:none){.ap-del{opacity:.85}}' +
+      '.ap-adv{margin-top:16px;border-top:1px solid var(--border)}' +
+      '.ap-adv>summary{display:flex;align-items:center;gap:6px;padding:12px 0 4px;cursor:pointer;list-style:none;font:600 13px var(--sans);color:var(--text-main)}' +
+      '.ap-adv>summary::-webkit-details-marker{display:none}' +
+      '.ap-adv>summary::after{content:"";margin-left:auto;width:7px;height:7px;border-right:1.5px solid var(--text-sub);border-bottom:1.5px solid var(--text-sub);transform:rotate(45deg);transition:transform .15s}' +
+      '.ap-adv[open]>summary::after{transform:rotate(-135deg)}' +
+      '.ap-n{min-width:18px;padding:0 5px;border-radius:9px;background:var(--accent-light);color:var(--accent-dark);font-size:11px;line-height:18px;text-align:center}' +
+      '.ap-advb{padding:6px 0 4px}' +
+      '.ap-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}' +
+      '.ap-mt{margin-top:14px}' +
+      '.ap-h2{font:600 12px var(--sans);color:var(--text-sub)}' +
+      '.ap-tools{display:flex;gap:10px}' +
+      '.ap-gs{display:grid;gap:6px;margin:14px 0 8px}' +
+      '.ap-g{display:flex;align-items:center;gap:8px;padding:6px 8px;border:1px solid var(--border);border-radius:8px}' +
+      '.ap-g img,.ap-gi{width:42px;height:28px;object-fit:cover;border-radius:4px;flex:none}' +
+      '.ap-gd{width:8px;height:8px;border-radius:50%;flex:none}' +
+      '.ap-gt{flex:1;min-width:0;font-size:12.5px;line-height:1.35;color:var(--text-main)}' +
+      '.ap-gt span{display:block;color:var(--text-sub);font-size:11.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+      '.ap-gx{position:static;opacity:.7;background:color-mix(in srgb,var(--text-faint,#999) 28%,transparent);color:var(--text-main)}' +
+      '.ap-msg{min-height:1.3em;margin:10px 0 0;font-size:12px;color:var(--text-sub)}' +
+      '.ap-msg:empty{min-height:0;margin:0}';
     document.head.appendChild(st);
   }
+  function curWhole(v) {   // 이 권 전체에 깔린 그림: 'off'(없음) · 'base'(처음 그림) · 그림 id
+    if (galleryOff[v]) return 'off';
+    const c = choice()[v]; if (c && artOf(c)) return c;
+    return BASE[v] && BASE[v].img ? 'base' : 'off';
+  }
+  // 2026-12-17 다시 짬: 위는 '이 권 전체' 그림 격자(누르면 바로 바뀜), 아래 접힌 칸에 '행 구간마다 다른 그림'
   function render() {
-    const v = document.body.dataset.bg, ch = choice(), cur = ch[v];
+    const v = document.body.dataset.bg;
     const body0 = ov.querySelector('.ai-body'), keep = body0 ? body0.scrollTop : 0;
+    const openAdv = !!ov.querySelector('#agAdv[open]');
     const secs = (secStore()[v] || []).slice().sort((p, q) => p.from - q.from);
     const name = typeof chLabel === 'function' ? chLabel(v) : v;
     const baseArt = BASE[v] && BASE[v].img ? BASE[v] : null;
-    const tOf = id => id === 'base' ? (baseArt && { src: baseArt.img, title: (baseArt.cap || '').replace(/<[^>]*>/g, ' ').trim().slice(0, 40) || '처음 그림' }) : artOf(id);
+    const capTitle = c => { const m = /<b>(.*?)<\/b>/.exec(c || ''); return m ? m[1].replace(/<[^>]*>/g, '') : ''; };
+    const tOf = id => id === 'base' ? (baseArt && { src: baseArt.img, title: capTitle(baseArt.cap) || SJ_t('기본 그림') }) : artOf(id);
     const artIds = []; secs.forEach(q => { if (artIds.indexOf(q.art) < 0) artIds.push(q.art); });
     const hueOf = id => { const i = artIds.indexOf(id); return i < 0 ? -1 : (i * 67 + 30) % 360; };
-    if (sel.art && !artOf(sel.art)) sel.art = null;
+    if (sel.art && !tOf(sel.art)) sel.art = null;
+    const whole = curWhole(v);
+    const shv = SJ_shelfOfView(v);   // 이 책의 표지를 앞쪽에
+    let items = [shv ? artOf('c:' + shv) : null].concat(PRESETS.map(p => artOf('p:' + p.id)), lib.map(a => artOf(a.id))).filter(Boolean);
+    items = items.filter((t, i) => items.findIndex(u => u.src === t.src) === i);
+    if (baseArt) items = [{ id: 'base', src: baseArt.img, title: capTitle(baseArt.cap) || SJ_t('기본 그림'), preset: true, base: true }].concat(items.filter(t => t.src !== baseArt.img));
+    const tile = (t, on, act) => '<div class="ap-t' + (on ? ' on' : '') + '">' +
+      '<button type="button" class="ap-b" data-a="' + act + '" data-id="' + esc(t.id) + '" aria-pressed="' + on + '" title="' + esc(t.title) + '">' +
+      '<span class="ap-img"><img src="' + esc(SJ_thumb(t.src)) + '" data-o="' + esc(t.src) + '" alt="" loading="lazy" decoding="async" onerror="SJ_imgErr(this)"></span>' +
+      '<span class="ap-l">' + esc(t.title) + '</span></button>' +
+      (act === 'whole' && !t.preset ? '<button type="button" class="ap-del" data-a="del" data-id="' + esc(t.id) + '" aria-label="' + esc(SJ_t('삭제')) + '">✕</button>' : '') + '</div>';
+    const offTile = '<div class="ap-t' + (whole === 'off' ? ' on' : '') + '"><button type="button" class="ap-b" data-a="whole" data-id="off" aria-pressed="' + (whole === 'off') + '">' +
+      '<span class="ap-img ap-none" aria-hidden="true"></span><span class="ap-l">' + SJ_t('없음') + '</span></button></div>';
+    const upTile = '<div class="ap-t"><label class="ap-b ap-up"><input type="file" id="artFile" accept="image/*" class="ap-file">' +
+      '<span class="ap-img ap-plus" aria-hidden="true">+</span><span class="ap-l">' + SJ_t('새 그림 올리기') + '</span></label></div>';
+    const grid = offTile + items.map(t => tile(t, whole === t.id, 'whole')).join('') + upTile;
     const cells = nums.map(n => { const q = secs.find(x => n >= x.from && n <= x.to);
-      return '<button type="button" class="ag-c' + (q ? ' has' : '') + '" data-a="cell" data-n="' + n + '"' + (q ? ' style="--h:' + hueOf(q.art) + '"' : '') + ' aria-label="' + n + '행' + (q ? ' · 그림 있음' : '') + '">' + n + '</button>'; }).join('');
+      return '<button type="button" class="ag-c' + (q ? ' has' : '') + '" data-a="cell" data-n="' + n + '"' + (q ? ' style="--h:' + hueOf(q.art) + '"' : '') + ' aria-label="' + n + '"' + '>' + n + '</button>'; }).join('');
     const groups = artIds.map(id => { const rs = secs.filter(q => q.art === id), t = tOf(id), h = hueOf(id);
-      return '<div style="display:flex;align-items:center;gap:10px;border:1px solid var(--border);border-radius:10px;padding:6px 8px;background:var(--bg)">' +
-        '<span style="width:10px;height:10px;border-radius:50%;flex:none;background:hsl(' + h + ' 60% 40%)"></span>' +
-        (t ? '<img src="' + t.src + '" alt="" style="width:54px;height:38px;object-fit:cover;border-radius:6px;flex:none">' : '<span style="width:54px;height:38px;flex:none"></span>') +
-        '<span style="flex:1;min-width:0;font-size:13px;line-height:1.4;color:var(--text-main)"><b>' + SJ_f('{0}행째', rs.map(rtxt).join(', ')) + '</b><br><span style="color:var(--text-sub);font-size:12px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + esc(t ? t.title : '') + '</span></span>' +
-        '<button type="button" data-a="artdel" data-id="' + esc(id) + '" aria-label="이 그림이 걸린 행 모두 지우기" style="width:26px;height:26px;border:0;border-radius:50%;cursor:pointer;background:color-mix(in srgb,var(--text-faint) 22%,transparent);color:var(--text-sub);font-size:11px;flex:none">✕</button></div>'; }).join('');
-    const items = PRESETS.map(p => artOf('p:' + p.id)).concat(lib.map(a => artOf(a.id))).filter(Boolean);
-    const tiles = items.map(t => { const on = sel.art === t.id, h = hueOf(t.id);
-      return '<div class="ag-pic' + (on ? ' on' : '') + '" data-id="' + esc(t.id) + '">' +
-        '<button type="button" class="ag-pb" data-a="pick" data-id="' + esc(t.id) + '" aria-pressed="' + on + '"><img src="' + esc(t.src) + '" alt="" onerror="this.closest(\'.ag-pic\').remove()"><span class="ag-pt">' + esc(t.title) + '</span></button>' +
-        '<span class="ag-ck">✓ 선택됨</span>' +
-        (h >= 0 ? '<span class="ag-dot" style="background:hsl(' + h + ' 60% 40%)" title="이 권에 걸려 있어요"></span>' : '') +
-        (t.preset ? '' : '<button type="button" class="ag-pd" data-a="del" data-id="' + esc(t.id) + '" aria-label="삭제">✕</button>') + '</div>'; }).join('');
+      return '<div class="ap-g"><span class="ap-gd" style="background:hsl(' + h + ' 60% 40%)"></span>' +
+        (t ? '<img src="' + esc(t.src) + '" alt="">' : '<span class="ap-gi"></span>') +
+        '<span class="ap-gt"><b>' + SJ_f('{0}행째', rs.map(rtxt).join(', ')) + '</b>' + (t ? '<span>' + esc(t.title) + '</span>' : '') + '</span>' +
+        '<button type="button" class="ap-del ap-gx" data-a="artdel" data-id="' + esc(id) + '" aria-label="' + esc(SJ_t('삭제')) + '">✕</button></div>'; }).join('');
+    const pickRow = items.map(t => tile(t, sel.art === t.id, 'pick')).join('');
     ov.querySelector('.ai-card').innerHTML =
-      '<div class="ai-head"><h2>' + SJ_t('배경 그림') + ' · ' + esc(SJ_t(name)) + '</h2><button type="button" class="ai-x" data-a="x" aria-label="닫기">✕</button></div>' +
-      '<div class="ai-body">' +
-      '<div class="ai-words-head"><span>① 그림을 걸 행 고르기</span><span class="ai-words-tools"><button type="button" class="ai-link" data-a="rclear">선택 해제</button><button type="button" class="ai-link ai-danger" data-a="erase">고른 행 그림 지우기</button></span></div>' +
-      '<p class="ag-hint" id="agHint"></p><div class="ag-chips" id="agChips"></div>' +
-      (nums.length ? '<div class="ag-grid">' + cells + '</div>' : '<p class="ai-empty">이 권의 행 목록을 불러오지 못했어요. 본문을 한 번 연 뒤 다시 시도해 주세요.</p>') +
-      '<div class="ag-key"><span><i style="background:var(--card-bg);border:1.5px solid var(--border)"></i>그림 없음</span><span><i style="background:hsl(40 55% 52% / .45);border:1.5px solid hsl(40 55% 42%)"></i>그림 있음 (그림마다 다른 색)</span><span><i style="background:var(--accent)"></i>고른 행</span></div>' +
-      (!secs.length && GALLERY[v] ? '<p class="ag-hint">지금은 이 권 전체에 그림이 깔려 있어요. 행을 골라 걸면 고른 행에만 깔려요.</p>' : '') +
-      '<div class="ag-sec"><div class="ai-words-head"><span>② 걸 그림 고르기</span></div>' +
-      '<div class="ag-lib">' + tiles + '</div>' +
-      '<details class="ag-fold" id="agNew"><summary>' + SJ_t('새 그림 올리기') + '</summary><div class="ag-fb">' +
-        '<label class="ai-f"><span>그림 파일</span><input type="file" id="artFile" accept="image/*"></label>' +
-        '<label class="ai-f"><span>제목</span><input id="artTitle" type="text" placeholder="예: 헥토르와 안드로마케의 작별"></label>' +
-        '<label class="ai-f"><span>작가 · 연도 · 출처 (선택)</span><input id="artBy" type="text" placeholder="예: 앵그르 · 1811 · Wikimedia Commons"></label>' +
-        '<div class="ai-qsend"><button type="button" class="ai-btn" data-a="up">올리고 선택하기</button></div></div></details></div>' +
-      ((secs.length || cur) ? '<details class="ag-fold"><summary>' + SJ_t('이 권에 걸린 그림 관리') + (artIds.length ? ' (' + artIds.length + ')' : '') + '</summary><div class="ag-fb">' +
-        (groups ? '<div style="display:grid;gap:8px">' + groups + '</div>' : '') +
-        '<div><button type="button" class="ai-link ai-danger" data-a="def">모두 지우고 처음 상태로</button></div></div></details>' : '') +
-      '</div>' +
-      '<div class="ai-foot ag-foot"><span class="ag-msg" id="artMsg"></span><button type="button" class="ai-btn ai-primary" data-a="apply" id="agApply" disabled></button></div>';
+      '<div class="ai-head"><h2>' + SJ_t('배경 그림') + ' · ' + esc(SJ_t(name)) + '</h2><button type="button" class="ai-x" data-a="x" aria-label="' + esc(SJ_t('닫기')) + '">✕</button></div>' +
+      '<div class="ai-body ap-body">' +
+      '<h3 class="ap-h">' + SJ_t('이 권 전체') + '</h3>' +
+      (secs.length ? '<p class="ap-note">' + SJ_t('지금은 행 구간 그림이 이 권 전체 그림 대신 보여요.') + '</p>' : '') +
+      '<div class="ap-grid" role="group">' + grid + '</div>' +
+      '<details class="ap-adv" id="agAdv"' + (openAdv || sel.ranges.length || sel.pend != null ? ' open' : '') + '><summary>' + SJ_t('행 구간마다 다른 그림') + (artIds.length ? ' <span class="ap-n">' + artIds.length + '</span>' : '') + '</summary><div class="ap-advb">' +
+        '<div class="ap-row"><span class="ap-h2">' + SJ_t('① 행 고르기') + '</span><span class="ap-tools"><button type="button" class="ai-link" data-a="rclear">' + SJ_t('선택 해제') + '</button><button type="button" class="ai-link ai-danger" data-a="erase">' + SJ_t('고른 행 그림 지우기') + '</button></span></div>' +
+        '<p class="ag-hint" id="agHint"></p><div class="ag-chips" id="agChips"></div>' +
+        (nums.length ? '<div class="ag-grid">' + cells + '</div>' : '<p class="ai-empty">' + SJ_t('이 권의 행 목록을 불러오지 못했어요. 본문을 한 번 연 뒤 다시 시도해 주세요.') + '</p>') +
+        '<div class="ap-row ap-mt"><span class="ap-h2">' + SJ_t('② 그림 고르기') + '</span></div>' +
+        '<div class="ap-grid ap-grid-s">' + pickRow + '</div>' +
+        '<div class="ap-row ap-mt"><button type="button" class="ai-btn ai-primary" data-a="apply" id="agApply" disabled></button></div>' +
+        (groups ? '<div class="ap-gs">' + groups + '</div><button type="button" class="ai-link ai-danger" data-a="def">' + SJ_t('모두 지우고 처음 상태로') + '</button>' : '') +
+      '</div></details>' +
+      '<p class="ap-msg" id="artMsg" role="status" aria-live="polite"></p>' +
+      '</div>';
     refreshSel();
     const nb = ov.querySelector('.ai-body'); if (nb) nb.scrollTop = keep;
+  }
+  async function upload(f) {   // 그림 파일을 올리고 이 권 전체 그림으로 건다 (제목은 파일 이름)
+    say(SJ_t('저장하는 중…'));
+    try {
+      const blob = await shrink(f), id = 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      const rec = { id, blob, at: Date.now(), title: String(f.name || '').replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ').trim().slice(0, 60), by: '', src: '' };
+      await tx('readwrite', s => s.put(rec)); await reload();
+      setWhole(document.body.dataset.bg, id); say(SJ_t('올렸어요.'));
+    } catch (err) { say(SJ_t('저장하지 못했어요. 브라우저 저장 공간을 확인하세요.')); }
+  }
+  function setWhole(v, id) {   // 이 권 전체 그림 바꾸기 ('off' = 배경 끄기, 'base' = 처음 그림)
+    const ch = choice(), st = secStore();
+    if (st[v] && st[v].length) {   // 구간 그림이 있으면 권 전체 그림이 가려지므로, 지우고 걸지 먼저 묻는다
+      if (!confirm(SJ_t('행 구간 그림을 지우고 이 권 전체에 걸까요?'))) return;
+      delete st[v]; setSecStore(st); sel.ranges = []; sel.pend = null;
+    }
+    if (id === 'off') { galleryOff[v] = 1; }
+    else {
+      delete galleryOff[v];
+      if (id === 'base') delete ch[v]; else ch[v] = id;
+    }
+    try { localStorage.setItem('galleryBg', JSON.stringify(galleryOff)); } catch (x) {}
+    setChoice(ch); apply(); render();
   }
   const say = t => { const m = ov && ov.querySelector('#artMsg'); if (m) m.textContent = t; };
   const inSel = n => sel.ranges.some(r => n >= r[0] && n <= r[1]);
@@ -10706,7 +10973,7 @@ window.addEventListener('resize', updateBgArt);
   }
   function refreshPics() {   // 그림 목록의 ‘선택됨’ 표시만 갱신
     if (!ov) return;
-    ov.querySelectorAll('.ag-pic').forEach(d => { const on = d.dataset.id === sel.art; d.classList.toggle('on', on); const b = d.querySelector('.ag-pb'); if (b) b.setAttribute('aria-pressed', on); });
+    ov.querySelectorAll('[data-a="pick"]').forEach(b => { const on = b.dataset.id === sel.art; b.setAttribute('aria-pressed', on); b.parentNode.classList.toggle('on', on); });
   }
   function addRange(f, t) {   // 겹치거나 맞닿은 구간은 하나로 합친다
     const all = sel.ranges.concat([[f, t]]).sort((p, q) => p[0] - q[0]), out = [];
@@ -10755,6 +11022,7 @@ window.addEventListener('resize', updateBgArt);
     }
     if (a === 'rdel') { sel.ranges.splice(+b.dataset.i, 1); return refreshSel(); }
     if (a === 'rclear') { sel.ranges = []; sel.pend = null; say(''); return refreshSel(); }
+    if (a === 'whole') { say(''); return setWhole(v, b.dataset.id); }
     if (a === 'pick') { sel.art = sel.art === b.dataset.id ? null : b.dataset.id; say(''); refreshPics(); return refreshSel(); }
     if (a === 'apply') return void paintRanges(sel.art);
     if (a === 'erase') {
@@ -10807,7 +11075,8 @@ window.addEventListener('resize', updateBgArt);
     injectCss(); sel.ranges = []; sel.pend = null; sel.art = null;
     await Promise.all([reload(), loadNums()]);
     ov = document.createElement('div'); ov.className = 'ai-overlay show'; ov.setAttribute('role', 'dialog');
-    ov.innerHTML = '<div class="ai-card"></div>'; ov.addEventListener('click', act);
+    ov.innerHTML = '<div class="ai-card ap-card"></div>'; ov.addEventListener('click', act);
+    ov.addEventListener('change', e => { if (e.target.id === 'artFile' && e.target.files[0]) upload(e.target.files[0]); });
     document.body.appendChild(ov); document.addEventListener('keydown', onKey, true); render();
   };
   try {   // 예전 ‘그림 바꾸기’로 고른 그림은 이 설정의 권 전체 그림으로 옮긴다
@@ -10826,8 +11095,14 @@ function restorePos(viewId) {
   __restoring = true; let tries = 0;
   const t = setInterval(() => {
     const el = document.getElementById(ch.containerId + '-line-' + m.idx);
-    if (el || ++tries > 60) { clearInterval(t); if (el) { const api = window.__lineApi && window.__lineApi[ch.containerId]; if (api) api.hydrateRange(m.idx - 14, m.idx + 10); el.scrollIntoView({ block: 'start' }); } setTimeout(() => { __restoring = false; }, 1200); }
+    if (el || ++tries > 60) { clearInterval(t); if (el) SJ_landOn(ch.containerId, m.idx, el); setTimeout(() => { __restoring = false; }, 1200); }
   }, 100);
+}
+/* 행으로 바로 간다: 부드럽게 미끄러지지 않고 그 자리에 선다. 행이 그려지며 높이가 바뀌어도 __jumpTo 가 잠깐 다시 맞춘다 */
+function SJ_landOn(containerId, idx, el) {
+  if (window.__jumpTo) { window.__jumpTo(containerId, idx); return; }
+  const api = window.__lineApi && window.__lineApi[containerId]; if (api) api.hydrateRange(idx - 14, idx + 10);
+  el.scrollIntoView({ block: 'start', behavior: 'instant' });
 }
 
 function goToLine(viewId, idx) {
@@ -10837,7 +11112,7 @@ function goToLine(viewId, idx) {
     const el = document.getElementById(ch.containerId + '-line-' + idx);
     if (el || ++tries > 50) {
       clearInterval(t);
-      if (el) { const api = window.__lineApi && window.__lineApi[ch.containerId]; if (api) api.hydrateRange(idx - 14, idx + 10); el.scrollIntoView({ block: 'start' }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1800); }
+      if (el) { SJ_landOn(ch.containerId, idx, el); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1800); }
     }
   }, 100);
 }
@@ -13898,7 +14173,7 @@ function runQS(q) {
   }
   list.innerHTML = '';
   const busy = document.getElementById('qsProg').textContent;
-  if (!qsHits.length) { list.innerHTML = '<div class="qs-empty">' + (n ? (busy ? '찾는 중…' : '결과가 없습니다') : '검색어를 입력하세요') + '</div>'; return; }
+  if (!qsHits.length) { list.innerHTML = '<div class="qs-empty">' + (n ? (busy ? '찾는 중…' : '결과가 없어요') : '검색어를 입력하세요') + '</div>'; return; }
   qsHits.forEach((e, k) => {
     const b = document.createElement('button'); b.className = 'qs-item' + (k === 0 ? ' sel' : '');
     const W = EXTRA_WORKS[e.wk];
@@ -14039,6 +14314,9 @@ document.addEventListener('keydown', e => {
           jump = mk('div', 'mac-ng-jump'), grid = mk('div', 'mac-ng-grid'), foot = mk('div', 'mac-ng-foot'), count = mk('span', 'mac-ng-count'),
           clr = btn('', '해제'), go = btn('go', '적용');
     menu.setAttribute('role', 'dialog'); menu.setAttribute('aria-label', o.label || '번호 고르기'); grid.setAttribute('role', 'listbox');
+    const gid = 'macng' + Date.now().toString(36); grid.id = gid; if (o.multi) grid.setAttribute('aria-multiselectable', 'true');
+    const focusEl = document.activeElement && document.activeElement !== document.body ? document.activeElement : null;   // 창을 연 칸(포커스는 그대로 그 칸에 둔다)
+    if (focusEl) focusEl.setAttribute('aria-controls', gid);
     menu.addEventListener('mousedown', e => { e.preventDefault(); e.stopPropagation(); });   // 입력칸에서 포커스가 빠져 닫히지 않게
     ['pointerdown', 'touchstart', 'click'].forEach(ev => menu.addEventListener(ev, e => e.stopPropagation()));
     const modeBtns = [['하나', false], ['여러 개', true]].map(([t, m]) => { const b = btn('', t); b.addEventListener('click', () => setMode(m)); seg.appendChild(b); return b; });
@@ -14054,8 +14332,9 @@ document.addEventListener('keydown', e => {
     menu.append(title, head, jump, grid, foot);
     document.body.appendChild(menu);
 
-    const setHi = (k, scroll) => { if (hi >= 0 && cells[hi]) cells[hi].classList.remove('hi'); hi = k; if (k >= 0 && cells[k]) { cells[k].classList.add('hi'); if (scroll) cells[k].scrollIntoView({ block: 'nearest' }); } };
-    const setCell = (k, on) => { const v = items[k].v; if (on) sel.add(v); else sel.delete(v); cells[k].classList.toggle('sel', on); };
+    const setHi = (k, scroll) => { if (hi >= 0 && cells[hi]) cells[hi].classList.remove('hi'); hi = k; if (k >= 0 && cells[k]) { cells[k].classList.add('hi'); if (scroll) cells[k].scrollIntoView({ block: 'nearest' }); }
+      const ad = k >= 0 && cells[k] ? cells[k].id : null; [grid, focusEl].forEach(el => { if (!el) return; if (ad) el.setAttribute('aria-activedescendant', ad); else el.removeAttribute('aria-activedescendant'); }); };
+    const setCell = (k, on) => { const v = items[k].v; if (on) sel.add(v); else sel.delete(v); cells[k].classList.toggle('sel', on); cells[k].setAttribute('aria-selected', on ? 'true' : 'false'); };
     const range = (a, b, on) => { for (let k = Math.min(a, b); k <= Math.max(a, b); k++) setCell(k, on); };
     function sync() {
       const vs = Array.from(sel); go.disabled = clr.disabled = !vs.length; count.textContent = '';
@@ -14065,7 +14344,7 @@ document.addEventListener('keydown', e => {
     function paintMode() { modeBtns.forEach((b, i) => b.classList.toggle('on', (i === 1) === multi)); foot.hidden = !(o.multi && multi); sync(); }
     function setMode(m) {
       multi = m; try { localStorage.setItem(NG_KEY, m ? '1' : '0'); } catch (e) {}
-      if (!m) { sel.clear(); cells.forEach(c => c.classList.remove('sel')); }
+      if (!m) { sel.clear(); cells.forEach(c => { c.classList.remove('sel'); c.setAttribute('aria-selected', 'false'); }); }
       paintMode(); place();
     }
     function finish(vs) { const a = vs.slice().sort((x, y) => x - y); close(true); o.onApply(a); }
@@ -14087,7 +14366,8 @@ document.addEventListener('keydown', e => {
       if (!n) grid.appendChild(mk('div', 'mac-ng-empty', '해당하는 번호가 없어요'));
       items.forEach((it, k) => {
         const b = btn('mac-ng-cell' + (it.ex ? ' ex' : '') + (it.unc ? ' unc' : '') + (it.inq ? ' inq' : '') + (it.src ? ' src' : '') + (cur.has(it.v) ? ' cur' : '') + (sel.has(it.v) ? ' sel' : ''), it.v);
-        b.tabIndex = -1; b.dataset.k = String(k); b.setAttribute('role', 'option');
+        b.tabIndex = -1; b.dataset.k = String(k); b.setAttribute('role', 'option'); b.id = gid + '-' + k;
+        b.setAttribute('aria-selected', sel.has(it.v) || cur.has(it.v) ? 'true' : 'false');
         if (it.cap) b.appendChild(mk('small', '', it.cap));
         if (it.tip) b.title = it.tip;
         b.addEventListener('click', e => { if (supClick) return; onCell(k, e); });
@@ -14119,6 +14399,7 @@ document.addEventListener('keydown', e => {
     }
     function close(refocus) {
       if (!menu.isConnected) return; menu.remove(); if (active === api) active = null;
+      if (focusEl) { focusEl.removeAttribute('aria-activedescendant'); focusEl.removeAttribute('aria-controls'); }
       document.removeEventListener('pointerdown', onDoc, true); document.removeEventListener('keydown', onKey, true);
       document.removeEventListener('pointerup', onUp, true); document.removeEventListener('pointercancel', onUp, true);
       window.removeEventListener('resize', place); document.removeEventListener('scroll', onScroll, true);
@@ -14144,7 +14425,7 @@ document.addEventListener('keydown', e => {
       else if (k === ' ' && !o.anchorIsInput && hi >= 0) { e.preventDefault(); e.stopPropagation(); if (multi) { setCell(hi, !sel.has(items[hi].v)); lastIdx = hi; sync(); } else finish([items[hi].v]); }
       else if (k === 'Tab') close();
     }
-    clr.addEventListener('click', () => { sel.clear(); cells.forEach(c => c.classList.remove('sel')); sync(); });
+    clr.addEventListener('click', () => { sel.clear(); cells.forEach(c => { c.classList.remove('sel'); c.setAttribute('aria-selected', 'false'); }); sync(); });
     go.addEventListener('click', () => { if (sel.size) finish(Array.from(sel)); });
     // 마우스로 끌어서 연속 선택 (터치는 눌러서 하나씩 / Shift+클릭으로 범위)
     grid.addEventListener('pointerdown', e => {
@@ -14286,6 +14567,14 @@ document.addEventListener('keydown', e => {
   function words(block) { return block ? block.querySelectorAll('.greek-word') : []; }
   function isRtl(block) { var g = block && block.querySelector('.greek-line'); return !!g && getComputedStyle(g).direction === 'rtl'; }
   function clearMark() { document.querySelectorAll('.greek-word.kb-cur').forEach(function (e) { e.classList.remove('kb-cur'); }); }
+  /* roving tabindex: Tab 정지점을 지금 단어 하나로 옮기고, 키보드로 단어에 들어와 있으면 실제 포커스도 옮긴다 */
+  function rove(sp) {
+    var c = sp.closest('.line-block'); c = c && c.parentNode;
+    if (c) c.querySelectorAll('.greek-word[tabindex="0"]').forEach(function (e) { if (e !== sp) e.tabIndex = -1; });
+    sp.tabIndex = 0;
+    var a = document.activeElement;
+    if (a && a !== sp && a.classList && a.classList.contains('greek-word')) sp.focus({ preventScroll: true });
+  }
 
   function setCur(cid, i, wi, scroll) {
     var n = lineCount(cid); if (!n) return;
@@ -14296,6 +14585,7 @@ document.addEventListener('keydown', e => {
     cur = { cid: cid, i: i, wi: wi };
     clearMark();
     if (ws[wi]) ws[wi].classList.add('kb-cur');
+    if (ws[wi]) rove(ws[wi]);
     var target = ws[wi] || block;
     if (scroll !== false && target) {
       var r = target.getBoundingClientRect();
@@ -14330,7 +14620,7 @@ document.addEventListener('keydown', e => {
       else if (wi < 0) {
         if (cur.i > 0) { hydrate(cur.cid, cur.i - 1); setCur(cur.cid, cur.i - 1, words(blockAt(cur.cid, cur.i - 1)).length - 1); }
       } else setCur(cur.cid, cur.i, wi);
-    } else if (k === 'Enter' && cur) {
+    } else if ((k === 'Enter' || (k === ' ' && e.target.classList && e.target.classList.contains('greek-word'))) && cur) {
       if (e.target.closest && e.target.closest('button, a, summary')) return;
       var b = blockAt(cur.cid, cur.i), ws = words(b), sp = ws[cur.wi];
       if (!sp) return;
@@ -14343,6 +14633,14 @@ document.addEventListener('keydown', e => {
     }
   });
 
+  /* Tab 으로 단어에 들어오면 그 단어를 지금 위치로 삼는다 */
+  document.addEventListener('focusin', function (e) {
+    var sp = e.target; if (!sp.classList || !sp.classList.contains('greek-word')) return;
+    var block = sp.closest('.line-block'); if (!block || !block.id) return;
+    var ws = Array.prototype.slice.call(words(block));
+    cur = { cid: cidOf(block), i: +block.dataset.i, wi: ws.indexOf(sp) };
+    rove(sp);
+  });
   /* 마우스로 단어를 눌러도 키보드 위치가 따라오게 한다 */
   document.addEventListener('click', function (e) {
     var sp = e.target.closest && e.target.closest('.greek-word'); if (!sp) return;
@@ -14391,15 +14689,16 @@ if ('serviceWorker' in navigator) {
 .sj-st{font-size:.8rem;color:var(--text-sub);margin:6px 0 0;min-height:1.1em}.sj-anki{display:block;margin-top:8px}
 .sj-obj-head{margin:10px 0 2px;font-size:.72rem;letter-spacing:.04em;color:var(--text-faint);text-transform:uppercase}
 .sj-ai-box{margin-top:14px;padding:10px 12px 12px;border:1px dashed var(--accent-2);background:var(--accent-light);border-radius:var(--radius-sm)}
-.sj-ai-head{font-size:.78rem;color:var(--accent-dark);margin-bottom:4px}.sj-ai-badge{background:var(--accent);color:#fff;border-radius:6px;padding:1px 7px;font-weight:700;margin-right:4px}
+.sj-ai-head{font-size:.78rem;color:var(--accent-dark);margin-bottom:4px}.sj-ai-badge{background:var(--accent);color: var(--on-accent);border-radius:6px;padding:1px 7px;font-weight:700;margin-right:4px}
 .sj-sec.mine .field-val{border-left:3px solid var(--ok);padding-left:8px}.sj-mine-tag{font-size:.7rem;background:var(--ok-light);color:var(--ok);border-radius:6px;padding:1px 6px}
 .sj-ov-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:2px 0 6px}.sj-link{border:0;background:none;color:var(--accent-dark);font-size:.78rem;cursor:pointer;text-decoration:underline;padding:0}
 .sj-ov-ta{width:100%;box-sizing:border-box;border:1px solid var(--border);border-radius:8px;padding:6px;font:inherit;background:var(--card-bg);color:var(--text-main)}
 .sj-foot-nav{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:10px 0}.sj-foot-nav a{color:var(--accent-dark)}
-.sj-foot-ai{font-size:.78rem;color:var(--text-sub);max-width:560px;margin:6px auto}
-.sj-kofi{display:inline-block;margin:10px 0;padding:8px 18px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
-.sj-books{max-width:620px;margin:8px auto;text-align:left;font-size:.85rem}.sj-books summary{cursor:pointer;text-align:center;color:var(--text-sub)}
-.sj-bk{margin-top:10px}.sj-bk ul{margin:4px 0 0 18px;padding:0}.sj-disc{font-size:.72rem;color:var(--text-faint);text-align:center}
+.site-footer .sj-foot-ai{font-size:.78rem;color:var(--text-sub);max-width:560px;margin:6px auto;text-align:center}
+.site-footer .sj-aff-disc{margin:6px auto;max-width:560px;text-align:center;font-size:.72rem;color:var(--text-faint)}
+.sj-kofi{display:inline-block;margin:10px 0;padding:8px 18px;border-radius:999px;background:var(--accent);color: var(--on-accent);text-decoration:none;font-weight:600}
+.sj-books{max-width:620px;margin:44px auto 12px;padding:18px 4px 0;border-top:1px solid var(--border-soft);text-align:left;font-size:.85rem}.sj-books-h{display:flex;align-items:center;gap:12px;margin-bottom:4px}.sj-books-h img{width:40px;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:inset 0 0 0 1px var(--border);flex:none}.sj-books-h h3{margin:0;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--text-main)}.sj-books .sj-disc{margin:12px 0 0;font-size:11.5px;line-height:1.5;color:var(--text-faint)}
+.sj-bk{margin-top:10px}.sj-bk ul{margin:4px 0 0;padding:0;list-style:none}.sj-bk li{display:flex;flex-wrap:wrap;gap:2px 10px;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border-soft)}.sj-bk-q{color:var(--text-main);overflow-wrap:anywhere}.sj-bk-shops{white-space:nowrap;color:var(--text-faint)}.sj-bk-shops a{color:var(--accent-dark)}.sj-disc{font-size:.72rem;color:var(--text-sub);text-align:center;margin:8px 0 0}
 
 #aiStep1{position:relative}
 #aiStep1 .ai-step-h{position:absolute;top:0;right:0;margin:0;padding:0;border:0;background:none;z-index:6}
@@ -14441,37 +14740,52 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 .vh-h2 h2{font:inherit;color:inherit;margin:0}
 .vh-link{border:0;background:none;padding:0;font:600 13px var(--sans);color:var(--accent-dark,var(--accent));cursor:pointer;white-space:nowrap}
 .vh-link:hover{text-decoration:underline}
-.vh-card{background:var(--card-bg);border:1px solid var(--border-soft);border-radius:12px;box-shadow:var(--shadow-sm);overflow:hidden}
-.vh-row{display:flex;justify-content:space-between;align-items:baseline;padding:13px 18px;font-size:15px;color:var(--text-main)}
-.vh-row+.vh-row{border-top:.5px solid var(--border)}
-.vh-row b{font-weight:600;font-variant-numeric:tabular-nums}
-.vh-go{display:flex;justify-content:center;width:100%;min-height:44px;margin-top:10px;font-size:15px}
+.vh-today{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.vh-stats{display:flex;gap:0}
+.vh-stat{display:flex;flex-direction:column;gap:2px;padding:0 28px 0 0}
+.vh-stat+.vh-stat{padding-left:28px;border-left:1px solid var(--border)}
+.vh-stat b{font-family:var(--serif);font-size:38px;font-weight:500;line-height:1;color:var(--text-main);font-variant-numeric:lining-nums tabular-nums}
+.vh-stat span{font-family:var(--sans);font-size:12px;color:var(--text-sub)}
+.vh-go{flex:0 0 auto;min-height:40px;padding:0 20px;border:1px solid var(--text-main);border-radius:3px;background:var(--text-main);color:var(--bg);font:600 14px var(--sans);cursor:pointer;white-space:nowrap}
+.vh-go:hover{background:var(--accent-dark,var(--text-main));border-color:var(--accent-dark,var(--text-main))}
+.vh-go:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.vh-today .vh-none{flex:0 1 auto;text-align:right}
 .vh-none{margin:0;color:var(--text-sub);font-size:14px}
 .vh-meta{margin:8px 0 0;font-size:12.5px;color:var(--text-faint);font-variant-numeric:tabular-nums}
-.vh-wrow{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:baseline;width:100%;padding:12px 18px;border:0;background:none;text-align:left;cursor:pointer;color:inherit;font:inherit}
-.vh-wrow+.vh-wrow{border-top:.5px solid var(--border)}
-.vh-wrow:hover{background:var(--bg-alt)}
-.vh-wg{font-family:var(--serif);font-size:17px}.vh-wm{font-size:13px;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-.vh-wn{font-size:12px;color:var(--text-faint);white-space:nowrap}
+.vh-list{border-top:1px solid var(--border)}
+.vh-wrow{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr) auto;gap:16px;align-items:baseline;width:100%;padding:9px 2px;border:0;border-bottom:1px solid var(--border-soft);background:none;text-align:left;cursor:pointer;color:inherit;font:inherit}
+.vh-wrow:hover .vh-wg{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.vh-wg{font-family:var(--serif);font-size:18px;color:var(--text-main)}.vh-wm{font-size:13.5px;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.vh-wn{font-size:12px;color:var(--text-faint);white-space:nowrap;font-variant-numeric:tabular-nums}
+/* 단어장 첫 화면: 읽기 화면처럼 좁은 단, 상자 대신 가는 줄(2026-12-17 운영자: "좌우로 길다란 박스가 별로") */
+html #view-vocab,html #view-vocab-chapters{max-width:calc(660px * var(--pwk,1))}
+#view-vocab .vocab-work-list,#view-vocab-chapters .vocab-chapter-list{background:none;border:0;border-top:1px solid var(--border);border-radius:0;box-shadow:none}
+#view-vocab .vocab-work-item,#view-vocab-chapters .vocab-chapter-item{padding:12px 2px;border-bottom:1px solid var(--border-soft)}
+#view-vocab .vocab-work-item+.vocab-work-item,#view-vocab-chapters .vocab-chapter-item+.vocab-chapter-item{border-top:0}
+#view-vocab .vocab-work-item:hover,#view-vocab-chapters .vocab-chapter-item:hover{background:none}
+#view-vocab .vocab-work-item:hover .vocab-work-name,#view-vocab-chapters .vocab-chapter-item:hover .vocab-chapter-name{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+#view-vocab .vocab-work-name{font-family:var(--serif);font-size:17px}
+@media (max-width:640px){.vh-today{flex-direction:column;align-items:stretch;gap:14px}.vh-stat{padding-right:22px}.vh-stat+.vh-stat{padding-left:22px}.vh-stat b{font-size:32px}.vh-go{align-self:flex-start}.vh-today .vh-none{text-align:left}
+.vh-wrow{grid-template-columns:minmax(0,max-content) minmax(0,1fr) auto;gap:10px}}
 #view-vocab .vocab-work-count,#view-vocab-chapters .vocab-chapter-count{background:none;padding:0;font-weight:500;color:var(--text-sub)}
 #view-vocab .vocab-backup-row{margin-top:0}
 .sj-edge-back{position:fixed;left:0;top:50%;z-index:300;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;padding-bottom:3px;box-sizing:border-box;background:var(--card-bg);color:var(--text-sub);box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;pointer-events:none}
 .sj-edge-back.go{background:var(--text-main);color:var(--bg)}
 .sj-fmemo{display:block;width:100%;min-height:44px;resize:vertical;font-family:var(--sans);font-size:13.5px;color:var(--text-main);border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;box-sizing:border-box;background:var(--bg-alt);margin:2px 0 8px}
 .sj-fmemo-1{min-height:34px}
-.sj-plain{max-width:620px;margin:12px 0 4px;display:flex;flex-direction:column;gap:10px}
-.sj-plain-short{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px}
-.sj-plain-long{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
-.sj-pf{display:flex;flex-direction:column;gap:3px;min-width:0}
-.sj-pf-l{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--text-sub)}
-.sj-plain .sj-fmemo{margin:0;padding:6px 9px;font-size:13px;min-height:32px;line-height:1.45}
-.sj-plain .sj-fmemo-1{resize:none;height:32px;overflow:hidden;white-space:nowrap}
-.sj-plain-long .sj-fmemo{min-height:106px;resize:vertical}
-@media (max-width:640px){.sj-plain-long{grid-template-columns:1fr}.sj-plain-long .sj-fmemo{min-height:64px}}
+.sj-plain{max-width:560px;margin:10px 0 6px;display:flex;flex-direction:column;gap:6px}
+.sj-pf{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:start;column-gap:10px;min-width:0}
+.sj-pf-l{font-family:var(--sans);font-size:11.5px;font-weight:600;color:var(--text-sub);padding-top:5px;line-height:1.3}
+.sj-plain .sj-fmemo{margin:0;padding:4px 8px;font-size:13px;line-height:1.45;min-height:0;height:auto;background:transparent;border:1px solid color-mix(in srgb,var(--border) 75%,transparent);border-radius:5px;resize:none;overflow:hidden;transition:border-color .15s}
+.sj-plain .sj-fmemo:focus{outline:none;border-color:var(--accent);background:var(--card-bg)}
+.sj-plain .sj-fmemo-1{max-width:260px;white-space:pre-wrap}
+.sj-plain-panel .memo-actions{margin-left:102px;height:14px;margin-top:2px}
+.sj-plain-panel .sj-pf-l{margin:0}
+.sj-plain-panel .memo-box{margin:0;min-height:0;padding:6px 9px;font-size:13px;line-height:1.45;background:transparent;border:1px solid color-mix(in srgb,var(--border) 75%,transparent);border-radius:5px;resize:none;overflow:hidden}
+@media (max-width:420px){.sj-pf{grid-template-columns:76px minmax(0,1fr);column-gap:8px}.sj-plain-panel .memo-actions{margin-left:84px}.sj-plain .sj-fmemo-1{max-width:none}}
 .sj-fmemo:focus{outline:none;border-color:var(--accent);background:var(--card-bg)}
 /* 한국어가 아닌 화면: 앱 번역은 한국어뿐이라 번역 버튼·번역 칸을 뺀다(2026-12-17 운영자) */
 html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="ko"]) .trans-box:not(.sj-tr){display:none!important}
-.trans-box.sj-tr .pad::after{content:attr(data-ai);display:block;margin-top:4px;font-size:11px;color:var(--text-faint)}
 .sj-ko-notes{margin:14px 0 4px;border-top:1px solid var(--border);padding-top:10px}
 .sj-ko-notes>summary{cursor:pointer;font-size:12.5px;color:var(--text-sub);list-style:none;display:flex;align-items:center;gap:6px;min-height:32px}
 .sj-ko-notes>summary::-webkit-details-marker{display:none}
@@ -14520,27 +14834,36 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 :root{
   --radius-sm:6px;--radius-md:8px;--radius-lg:10px;
   --sans:"Pretendard Variable",Pretendard,"Noto Sans","Noto Sans KR","Noto Sans JP","Noto Sans SC","Noto Sans Hebrew",sans-serif;
-  --shadow-sm:none;--shadow-md:0 1px 2px rgba(16,20,30,.06);--shadow-lg:0 12px 32px -12px rgba(16,20,30,.3);--soft-shadow:none;--gilt:var(--accent);
+  --shadow-sm:none;--shadow-md:0 1px 2px rgba(43,33,25,.06);--shadow-lg:0 12px 32px -12px rgba(43,33,25,.3);--soft-shadow:none;--gilt:var(--accent);
 }
 :root:not([data-theme="dark"]){
-  --bg:#fafaf8;--bg-alt:#f2f2ee;--card-bg:#fff;--border:#dcdcd5;--border-soft:#e8e8e2;
-  --text-main:#1b1d23;--text-sub:#555a67;--text-faint:#8a8f9b;
-  --accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--on-accent:#fff;
+  /* 서재와 같은 한 벌: 종이 · 먹빛(#2B2119) · 청금석(#2F4699). 흐린 글자도 바탕에서 4.5:1 이상 */
+  --bg:#faf8f3;--bg-alt:#f2eee5;--card-bg:#fff;--border:#ddd5c6;--border-soft:#ebe5d9;
+  --text-main:#2B2119;--text-sub:#5a4c3c;--text-faint:#76664f;
+  --accent:#2F4699;--accent-dark:#24387d;--accent-2:#2F4699;--accent-light:#e9ecf6;--on-accent:#fff;
 }
 :root[data-theme="dark"]{
-  --bg:#121316;--bg-alt:#181a1f;--card-bg:#1c1e24;--border:#33363f;--border-soft:#272a32;
-  --text-main:#e9e9e6;--text-sub:#a0a4b0;--text-faint:#767b88;
-  --accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--on-accent:#0d1626;
+  --bg:#14120f;--bg-alt:#1a1713;--card-bg:#201c17;--border:#3a342a;--border-soft:#2b261e;
+  --text-main:#EDE2CB;--text-sub:#B5A68A;--text-faint:#9a8c74;
+  --accent:#93A6E6;--accent-dark:#b8c4f0;--accent-2:#93A6E6;--accent-light:#232a42;--on-accent:#10162b;
   --shadow-lg:0 12px 32px -12px rgba(0,0,0,.6);
 }
 /* 그라데이션 버튼 → 단색 */
-.controls-row button.active,.jump-nav button.active,.vocab-save-btn.saved,.vocab-flash-start-btn,.vocab-quiz-btn,.vocab-flash-modal-nav-btn.primary,
-.quiz-dir-btn.active,.quiz-start-btn,.quiz-result-actions button,.cs-cta,.mac-tile.ready,.vocab-rate-btn.yes,.ai-primary,.ai-primary:hover:not(:disabled),
+/* 화면마다 '하는 일' 버튼 하나만 채움. 켜짐·선택·저장됨 같은 상태는 연한 바탕으로 나눈다 */
+.vocab-quiz-btn,.vocab-flash-modal-nav-btn.primary,
+.quiz-start-btn,.quiz-result-actions button:first-child,.cs-cta,.vocab-rate-btn.yes,.ai-primary,.ai-primary:hover:not(:disabled),
 .ai-btn.ai-primary,.ai-btn.ai-primary:hover:not(:disabled),#aiOverlay .ai-btn.ai-primary,#aiOverlay .ai-btn.ai-primary:hover:not(:disabled),
-:root[data-theme="dark"] .ai-btn.ai-primary,:root[data-theme="dark"] #aiOverlay .ai-btn.ai-primary,:root[data-theme="dark"] .controls-row button.active,
-:root:not([data-theme="dark"]) .controls-row button.active,.ai-num,:root:not([data-theme="dark"]) .ai-num,.mac-dd-item.hi,.mac-ng-cell.sel,.mac-ng-cell.sel:hover,
+:root[data-theme="dark"] .ai-btn.ai-primary,:root[data-theme="dark"] #aiOverlay .ai-btn.ai-primary,.ai-num,:root:not([data-theme="dark"]) .ai-num,
 .mac-ng-foot button.go,:root[data-theme="dark"] .mac-ng-foot button.go,#artPeekBtn{
   background:var(--accent)!important;background-image:none!important;color:var(--on-accent)!important;border-color:transparent!important;box-shadow:none!important;text-shadow:none!important;
+}
+.vocab-flash-start-btn,.quiz-result-actions button:not(:first-child),
+#aiOverlay :is(#aiPlainGo,#aiUnsavedDl,#aiImpGo,#aiNwAdd,#aiQCopy).ai-btn.ai-primary,#aiOverlay :is(#aiPlainGo,#aiUnsavedDl,#aiImpGo,#aiNwAdd,#aiQCopy).ai-btn.ai-primary:hover:not(:disabled){
+  background:transparent!important;background-image:none!important;color:var(--accent-dark)!important;border:1px solid var(--accent)!important;box-shadow:none!important;text-shadow:none!important;
+}
+.controls-row button.active,:root:not([data-theme="dark"]) .controls-row button.active,:root[data-theme="dark"] .controls-row button.active,
+.jump-nav button.active,.vocab-save-btn.saved,.quiz-dir-btn.active,.mac-tile.ready,.mac-dd-item.hi,.mac-ng-cell.sel,.mac-ng-cell.sel:hover{
+  background:var(--accent-light)!important;background-image:none!important;color:var(--accent-dark)!important;border-color:var(--accent)!important;box-shadow:none!important;text-shadow:none!important;
 }
 #aiOverlay #aiExpDl.ai-btn.ai-primary,#aiOverlay #aiExpDl.ai-btn.ai-primary:hover:not(:disabled){background:transparent!important;color:var(--accent-dark)!important;border:1px solid var(--accent)!important}
 /* 머리글·바닥글 */
@@ -14559,10 +14882,17 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 .shelf-group{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--text-faint)}
 .shelf-group::after{background:var(--border-soft)!important}
 /* 읽기 화면 · 패널 · 창 */
-.greek-line{border:1px solid var(--border-soft)!important;border-radius:8px!important;box-shadow:none!important;animation:none!important}
-.greek-line:hover{border-color:var(--border)!important;box-shadow:none!important}
+/* 원문 행은 상자 없이 이어 읽는 글: 행 사이 선 한 겹과 행 번호로만 나눈다. 누를 수 있는 건 단어라 행 hover 없음 */
+/* 원문 행 상자(2026-12-17 다시 넣음): 그림자·hover 들뜸·왼쪽 색띠·큰 둥근 모서리 없이, 종이 한 장 같은 평평한 면에 머리카락 선 한 겹.
+   배경 그림을 깔았을 때 글이 읽히도록 면은 거의 불투명. 책갈피는 안쪽 띠, 이동했을 때 깜빡임은 면 색으로만 */
+.greek-line{background:var(--card-bg)!important;background:color-mix(in srgb,var(--card-bg) 94%,transparent)!important;border:1px solid var(--border-soft)!important;border-radius:3px!important;box-shadow:none!important;animation:none!important;padding:14px 18px!important;margin-bottom:10px!important}
+.greek-line:hover{border-color:var(--border-soft)!important;box-shadow:none!important}
+.line-block.flash .greek-line{background:var(--accent-light)!important}
+.line-block.bookmarked .greek-line{box-shadow:inset 3px 0 0 var(--accent)!important}
+:is(#view-genesis1,.heb-view) .line-block.bookmarked .greek-line{box-shadow:inset -3px 0 0 var(--accent)!important}
+@media (max-width:640px){.study-view .greek-line{padding:12px 13px!important}}
 .info-panel-inner{border:1px solid var(--border)!important;border-radius:10px!important;box-shadow:none!important}
-.word-sheet .info-panel-inner{border-radius:14px 14px 0 0!important;box-shadow:0 -8px 28px -12px rgba(16,20,30,.28)!important}
+.word-sheet .info-panel-inner{border-radius:14px 14px 0 0!important;box-shadow:0 -8px 28px -12px rgba(43,33,25,.28)!important}
 .book-badge{border-radius:6px}
 #aiOverlay{-webkit-backdrop-filter:none;backdrop-filter:none}
 #aiOverlay .ai-card{border:1px solid var(--border)!important;border-radius:12px!important;box-shadow:var(--shadow-lg)!important}
@@ -14580,13 +14910,34 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 .legend .dot.pending{background:var(--border)!important}
 .shelf-body-inner .legend{border-top:0}
 .shelf-set-btn{border-radius:6px}
-:root:not([data-theme="dark"]) #view-iliad1,:root:not([data-theme="dark"]) :is(#view-iliad6,.gnt-view),:root:not([data-theme="dark"]) #view-iliad24,:root:not([data-theme="dark"]) #view-meta1,:root:not([data-theme="dark"]) :is(#view-meta14,.lat-view),:root:not([data-theme="dark"]) :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view),:root:not([data-theme="dark"]) :is(#view-genesis1,.heb-view),:root:not([data-theme="dark"]) #view-cid1,:root:not([data-theme="dark"]) #view-lusiadas1,:root:not([data-theme="dark"]) #view-comingsoon{--accent:#2f5aa0;--accent-dark:#244a86;--accent-2:#2f5aa0;--accent-light:#e8eef8;--border:#dcdcd5;--border-soft:#e8e8e2}
-:root[data-theme="dark"] #view-iliad1,:root[data-theme="dark"] :is(#view-iliad6,.gnt-view),:root[data-theme="dark"] #view-iliad24,:root[data-theme="dark"] #view-meta1,:root[data-theme="dark"] :is(#view-meta14,.lat-view),:root[data-theme="dark"] :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view),:root[data-theme="dark"] :is(#view-genesis1,.heb-view),:root[data-theme="dark"] #view-cid1,:root[data-theme="dark"] #view-lusiadas1,:root[data-theme="dark"] #view-comingsoon{--accent:#8fb0ee;--accent-dark:#b4cbf6;--accent-2:#8fb0ee;--accent-light:#222b3d;--border:#33363f;--border-soft:#272a32}
+:root:not([data-theme="dark"]) #view-iliad1,:root:not([data-theme="dark"]) :is(#view-iliad6,.gnt-view),:root:not([data-theme="dark"]) #view-iliad24,:root:not([data-theme="dark"]) #view-meta1,:root:not([data-theme="dark"]) :is(#view-meta14,.lat-view),:root:not([data-theme="dark"]) :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view),:root:not([data-theme="dark"]) :is(#view-genesis1,.heb-view),:root:not([data-theme="dark"]) #view-cid1,:root:not([data-theme="dark"]) #view-lusiadas1,:root:not([data-theme="dark"]) #view-comingsoon{--accent:#2F4699;--accent-dark:#24387d;--accent-2:#2F4699;--accent-light:#e9ecf6;--border:#ddd5c6;--border-soft:#ebe5d9}
+:root[data-theme="dark"] #view-iliad1,:root[data-theme="dark"] :is(#view-iliad6,.gnt-view),:root[data-theme="dark"] #view-iliad24,:root[data-theme="dark"] #view-meta1,:root[data-theme="dark"] :is(#view-meta14,.lat-view),:root[data-theme="dark"] :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view),:root[data-theme="dark"] :is(#view-genesis1,.heb-view),:root[data-theme="dark"] #view-cid1,:root[data-theme="dark"] #view-lusiadas1,:root[data-theme="dark"] #view-comingsoon{--accent:#93A6E6;--accent-dark:#b8c4f0;--accent-2:#93A6E6;--accent-light:#232a42;--border:#3a342a;--border-soft:#2b261e}
 :root #aiOverlay{--ai-link-c:var(--accent-dark)}
 :root:not([data-theme="dark"]) .ai-seg button.on,#aiOverlay #aiAutoKeep[aria-pressed="true"]{color:var(--accent-dark)}
 #view-hub .shelf,#view-hub #shelfGenesis,#view-hub #shelfIliad{border:0;border-radius:14px;box-shadow:0 10px 30px -14px rgba(20,22,30,.35);overflow:hidden}
 #view-hub .shelf-body-inner{background:var(--bg-alt)}
 .mac-tile{transition:border-color .15s,color .15s,background .15s!important}
+/* 앱 안 알림 · 원문 칸 상태(불러오는 중 / 준비 중 / 실패) */
+.sj-toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10050;display:flex;align-items:center;gap:10px;max-width:min(560px,calc(100vw - 24px));padding:10px 8px 10px 16px;background:var(--text-main);color:var(--bg);border-radius:10px;font-size:14px;line-height:1.5;box-shadow:var(--shadow-lg)}
+.sj-toast[hidden]{display:none}
+.sj-toast.err{background:#7a2a1f;color:#fff}
+.sj-toast-msg{flex:1;white-space:pre-line}
+.sj-toast-act{flex:none;background:transparent;color:inherit;border:1px solid currentColor;border-radius:7px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer}
+.sj-toast-x{flex:none;background:none;border:0;color:inherit;font-size:20px;line-height:1;width:32px;height:32px;border-radius:7px;cursor:pointer;opacity:.8}
+.sj-toast :focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.sj-state{padding:40px 16px;text-align:center;color:var(--text-sub);font-size:15px}
+.sj-state p{margin:0 0 14px}
+.sj-state-loading p{color:var(--text-faint)}
+.sj-state-btn{background:transparent;color:var(--accent-dark);border:1px solid var(--accent);border-radius:8px;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
+.sj-state-btn:hover{background:var(--accent-light)}
+.sj-empty p{margin:0 0 14px}
+/* 행 바로가기: Tab 으로 갔을 때 자리가 보이게(all:unset 이 윤곽선을 지움) */
+.jump-nav button:focus-visible{outline:2px solid var(--accent)!important;outline-offset:1px;border-radius:4px}
+/* 개수·점수·행 번호는 숫자 폭을 맞춘다 */
+.vocab-work-count,.vocab-chapter-count,.quiz-result-score,.quiz-session-score,.vh-stat b,.jump-nav button,.line-ref,.mac-tile{font-variant-numeric:tabular-nums}
+/* 좁은 표지에서 긴 번역 제목(Metamorphosen 등)이 밖으로 넘치지 않게 */
+#view-hub .lang .shelf .work-title,#view-hub .lang .shelf .work-lang{overflow-wrap:anywhere;hyphens:auto}
+#view-hub .lang .shelf .work-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
 </style>
 <style id="sj-lang-css">
 /* ===== 메인 메뉴: 언어 칸 → 황금비 책 칸 → 권 목록 ===== */
@@ -14706,7 +15057,31 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 (function () {
 'use strict';
 /* ▼▼ 여기 값만 본인 것으로 바꾸면 됩니다 ▼▼ */
-var CFG = { kofi: 'https://ko-fi.com/YOUR_KOFI_ID', amazonTag: 'YOUR-TAG-20', amazonHost: 'https://www.amazon.com' };
+var CFG = { kofi: 'https://ko-fi.com/YOUR_KOFI_ID', amazonTag: 'YOUR-TAG-20', amazonHost: 'https://www.amazon.com',   /* amazonTag·amazonHost 는 예전 설정(호환용) */
+  aff: {
+    /* Amazon 어소시에이트: 스토어마다 따로 가입. 받은 태그를 넣는다(예: 'unstolen-20'). 빈 칸이면 태그 없이 연결 */
+    amazon: { 'amazon.com': 'unstolenclass-20', 'amazon.co.uk': 'unstolenclass-20', 'amazon.ca': 'unstolenclass-20', 'amazon.com.au': 'unstolenclass-22', 'amazon.in': '', 'amazon.de': 'unstolenclass-20', 'amazon.fr': 'unstolenclass-20', 'amazon.it': 'unstolenclass-20', 'amazon.es': 'unstolenclass-20', 'amazon.nl': 'unstolenclass-20', 'amazon.pl': 'unstolenclass-20', 'amazon.se': '', 'amazon.com.mx': '', 'amazon.com.br': '', 'amazon.co.jp': '', 'amazon.sg': '' },
+    /* 언어별 서점: 가입 후 받은 링크 형식에 맞춰 url({q}=검색어) 또는 wrap({url}=서점 주소, 제휴망 딥링크)을 고치고 on:true */
+    shops: {
+      aladin:       { on: false, name: '알라딘',        url: 'https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord={q}', wrap: '' },
+      yes24:        { on: false, name: 'YES24',         url: 'https://www.yes24.com/Product/Search?domain=BOOK&query={q}', wrap: '' },
+      kyobo:        { on: false, name: '교보문고',      url: 'https://search.kyobobook.co.kr/search?keyword={q}', wrap: '' },
+      bookshop:     { on: false, name: 'Bookshop.org',  url: 'https://bookshop.org/search?keywords={q}', wrap: '' },
+      jd:           { on: false, name: '京东',          url: 'https://search.jd.com/Search?keyword={q}', wrap: '' },
+      dangdang:     { on: false, name: '当当',          url: 'https://search.dangdang.com/?key={q}', wrap: '' },
+      bookstw:      { on: false, name: '博客來',        url: 'https://search.books.com.tw/search/query/key/{q}', wrap: '' },
+      sanmin:       { on: false, name: '三民書局',      url: 'https://www.sanmin.com.tw/search?K={q}', wrap: '' },
+      ozon:         { on: false, name: 'Ozon',          url: 'https://www.ozon.ru/search/?text={q}', wrap: '' },
+      labirint:     { on: false, name: 'Лабиринт',      url: 'https://www.labirint.ru/search/{q}/', wrap: '' },
+      casadellibro: { on: false, name: 'Casa del Libro', url: '', wrap: '' },
+      wook:         { on: false, name: 'Wook',          url: '', wrap: '' },
+      estante:      { on: false, name: 'Estante Virtual', url: '', wrap: '' },
+      thalia:       { on: false, name: 'Thalia',        url: 'https://www.thalia.de/suche?sq={q}', wrap: '' },
+      fnac:         { on: false, name: 'Fnac',          url: 'https://www.fnac.com/SearchResult/ResultList.aspx?Search={q}', wrap: '' },
+      ibs:          { on: false, name: 'IBS',           url: '', wrap: '' }
+    }
+  }
+};
 /* Pro 기능 플래그. 전부 false = 아직 판매하지 않음. 켜기 전에 privacy.html·terms.html·refund.html 갱신 필수 */
 var PRO = { enabled: false, sync: false, typesetExport: false, ebookReader: false, adFree: false };
 /* ▲▲ */
@@ -15072,7 +15447,7 @@ async function ankiDownload(scopes, kind, st) {
 }
 function addAnki(anchor, getScopes) {
   var wrap = document.createElement('span'); wrap.className = 'sj-anki';
-  wrap.innerHTML = '<button type="button" class="vocab-backup-btn" data-k="tsv">🃏 Anki .tsv</button> <button type="button" class="vocab-backup-btn" data-k="csv">🃏 Anki .csv</button> <span class="sj-st"></span>';
+  wrap.innerHTML = '<button type="button" class="vocab-backup-btn" data-k="tsv">Anki .tsv</button> <button type="button" class="vocab-backup-btn" data-k="csv">Anki .csv</button> <span class="sj-st" role="status"></span>';
   var st = function (t) { wrap.querySelector('.sj-st').textContent = t; };
   wrap.addEventListener('click', function (e) { var k = e.target.getAttribute && e.target.getAttribute('data-k'); if (k) ankiDownload(getScopes(), k, st).catch(function (er) { st('실패: ' + er.message); }); });
   anchor.insertAdjacentElement('afterend', wrap);
@@ -15086,7 +15461,7 @@ function initAnki() {
 }
 
 /* ---------- ④-1 단어 패널: 사전·형태 정보 vs AI 해설 분리 + 내 해석 덮어쓰기 ---------- */
-var AIF = { 'Syntax 분석': 'syntax', '배경': 'background', '어원': 'etymology' };
+var AIF = { '문장 속 역할': 'syntax', '배경': 'background', '어원': 'etymology' };
 /* 한국어가 아닌 화면의 단어 패널(2026-12-16 운영자: "영어권 사람에게 한국어 단어 설명은 말이 안 됨")
    ① 뜻은 영어 뜻(gloss_en)만 ② 파싱의 한국어 문법 용어는 고전학 영어 약어로 ③ 한국어로만 쓴 AI 해설(통사·배경·어원·의미·훈음)은
    '한국어 해설' 접힘 칸에 넣어 기본으로 닫는다(펼친 상태는 기억). 데이터는 건드리지 않는다 */
@@ -15120,12 +15495,12 @@ function foreignPanel(panel, w, memoKey) {
   [].forEach.call(panel.querySelectorAll('.field-label'), function (lab) {
     var t = lab.textContent.trim(), val = lab.nextElementSibling; if (!val || !val.classList.contains('field-val')) return;
     if (t === '뜻' && w.gloss_en) { val.textContent = w.gloss_en; val.lang = 'en'; }
-    else if (t === 'Parsing' && H.test(val.textContent)) { val.textContent = gramEn(val.textContent); val.lang = 'en'; }
+    else if (t === '형태 분석' && H.test(val.textContent)) { val.textContent = gramEn(val.textContent); val.lang = 'en'; }
   });
   var pt = panel.querySelector('.pos-tag'); if (pt && w.pos && H.test(w.pos)) { pt.textContent = posL(w.pos); pt.setAttribute('data-noi18n', ''); }
   [].forEach.call(panel.querySelectorAll('.field-label'), function (lab) {   // 원형·주요형 칸에 섞인 한국어 문법 설명(예: 호메로스式 속격)
     var v = lab.nextElementSibling, t = lab.textContent.trim();
-    if (v && v.classList.contains('field-val') && (t === '원형' || t === '기본형(사전형)' || t === '어근 (Root)' || / Principal Parts$/.test(t)) && H.test(v.textContent)) v.textContent = gramEn(v.textContent);
+    if (v && v.classList.contains('field-val') && (t === '원형' || t === '어근' || /^주요형 \d+개$/.test(t)) && H.test(v.textContent)) v.textContent = gramEn(v.textContent);
   });
   var g = panel.querySelector('p.gloss'); if (g && w.gloss_en && w.gloss === undefined && w.meaning === undefined) { g.textContent = w.gloss_en; g.lang = 'en'; }
   [].forEach.call(panel.querySelectorAll('p.meta'), function (m) {
@@ -15144,35 +15519,44 @@ function foreignPanel(panel, w, memoKey) {
   });
   [].forEach.call(panel.querySelectorAll('p.gloss'), function (g) { if (H.test(g.textContent)) { var l = document.createElement('p'); l.className = 'field-label'; l.textContent = '뜻'; g.replaceWith(l); l.insertAdjacentElement('afterend', fmemoBox(mk, 'meaning')); } });
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
-  ['Syntax 분석', '배경', '어원'].forEach(function (t) {
+  ['문장 속 역할', '배경', '어원'].forEach(function (t) {
     var has = [].some.call(panel.querySelectorAll('.field-label'), function (l) { return l.textContent.trim() === t; });
     if (has || !memoLab) return;
     var l = document.createElement('p'); l.className = 'field-label'; l.textContent = t;
     memoLab.parentNode.insertBefore(l, memoLab); memoLab.parentNode.insertBefore(fmemoBox(mk, FMEMO_FIELD[t]), memoLab);
   });
 }
-var FMEMO_FIELD = { 'Syntax 분석': 'syntax', '배경': 'background', '어원': 'etymology', '의미 해석': 'meaning', '뜻': 'meaning' };
+var FMEMO_FIELD = { '문장 속 역할': 'syntax', '배경': 'background', '어원': 'etymology', '의미 해석': 'meaning', '뜻': 'meaning' };
 /* 아직 코딩 안 된 단어(원문만 있는 행): 코딩하면 채워질 칸을 미리 빈 메모로 둔다(2026-12-17 운영자). 저장 키는 foreignPanel 과 같은 memof::<memoKey>::<칸> */
-var PLAIN_FIELDS = [['원형', 'lemma', 1], ['품사', 'pos', 1], ['Parsing', 'parse', 1], ['뜻', 'meaning', 1], ['Syntax 분석', 'syntax', 2], ['배경', 'background', 2], ['어원', 'etymology', 2]];
+var PLAIN_FIELDS = [['원형', 'lemma', 1], ['품사', 'pos', 1], ['형태 분석', 'parse', 1], ['뜻', 'meaning', 1], ['문장 속 역할', 'syntax', 2], ['배경', 'background', 2], ['어원', 'etymology', 2]];
 function plainPanel(panel, w, memoKey) {
   if (w.pos || w.lemma || w.gloss_kr || w.gloss_en || w.meaning !== undefined || w.gloss !== undefined || w.parse || w.background || w.syntax) return;
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
   if (!memoLab) return;
   [].forEach.call(panel.querySelectorAll('p.gloss, p.meta'), function (g) { if (!g.textContent.trim()) g.remove(); });
-  // 한 장의 카드: 위 줄은 짧은 칸 4개(넓으면 4열, 좁으면 2열), 아래 줄은 긴 칸 3개(넓으면 3열, 폰은 1열)
+  // 한 열: 줄마다 왼쪽 이름, 오른쪽 칸. 짧은 칸은 한 줄, 긴 칸은 두 줄에서 시작해 글이 늘면 같이 커짐 (2026-12-17 운영자)
   var mk = memoKey || w.g, box = document.createElement('div'); box.className = 'sj-plain';
-  var shortG = document.createElement('div'); shortG.className = 'sj-plain-short';
-  var longG = document.createElement('div'); longG.className = 'sj-plain-long';
-  box.appendChild(shortG); box.appendChild(longG);
   memoLab.parentNode.insertBefore(box, memoLab);
   PLAIN_FIELDS.forEach(function (x) {
     var c = document.createElement('label'); c.className = 'sj-pf';
     var l = document.createElement('span'); l.className = 'sj-pf-l'; l.textContent = x[0];
-    var ta = fmemoBox(mk, x[1], x[2] === 1 ? 1 : 4); ta.placeholder = '';
+    var ta = fmemoBox(mk, x[1], x[2] === 1 ? 1 : 2); ta.placeholder = '';
+    if (x[2] !== 1) c.classList.add('sj-pf-long');
     c.appendChild(l); c.appendChild(ta);
-    (x[2] === 1 ? shortG : longG).appendChild(c);
+    box.appendChild(c);
+    SJ_autoGrow(ta);
   });
   panel.classList.add('sj-plain-panel');
+  // 내 메모도 같은 줄 모양으로 (저장 코드는 querySelector('.memo-box') 로 찾으므로 옮겨도 됨)
+  var mb = memoLab.nextElementSibling;
+  if (mb && mb.tagName === 'TEXTAREA') { var row = document.createElement('div'); row.className = 'sj-pf sj-pf-long sj-pf-memo'; memoLab.parentNode.insertBefore(row, memoLab); memoLab.className = 'sj-pf-l'; mb.rows = 2; row.appendChild(memoLab); row.appendChild(mb); box.appendChild(row); }
+}
+/* 글이 늘면 칸도 같이 커짐 (스크롤 없이). 숨은 패널에선 높이가 0 이라 보일 때 다시 잰다 */
+function SJ_autoGrow(ta) {
+  var fit = function () { if (!ta.offsetParent) return; ta.style.height = 'auto'; ta.style.height = (ta.scrollHeight + 2) + 'px'; };
+  ta.addEventListener('input', fit);
+  requestAnimationFrame(fit);
+  if (window.IntersectionObserver) { var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) fit(); }); io.observe(ta); }
 }
 function fmemoBox(mk, f, rows) {
   var k = 'memof::' + mk + '::' + f, ta = document.createElement('textarea'), timer = null;
@@ -15212,7 +15596,7 @@ window.SJ_decoratePanel = function (panel, w, memoKey) {
       var edit = function () {
         bar.innerHTML = ''; var ta = document.createElement('textarea'); ta.className = 'sj-ov-ta'; ta.value = get(); ta.placeholder = '내 메모를 적으세요 (비우고 저장하면 AI 해설로 돌아갑니다)'; ta.rows = 4;
         var ok = document.createElement('button'), no = document.createElement('button'); ok.type = no.type = 'button'; ok.className = no.className = 'sj-link'; ok.textContent = '저장'; no.textContent = '취소';
-        ok.onclick = function () { try { var v = ta.value.trim(); v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) { alert('저장 공간이 부족해요.'); } draw(); }; no.onclick = draw;
+        ok.onclick = function () { try { var v = ta.value.trim(); v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) { SJ_notify('저장 공간이 부족해요.'); } draw(); }; no.onclick = draw;
         bar.appendChild(ta); bar.appendChild(ok); bar.appendChild(no); ta.focus();
       };
       draw();
@@ -15220,23 +15604,342 @@ window.SJ_decoratePanel = function (panel, w, memoKey) {
   } catch (e) { /* 패널은 기본 표시로 폴백 */ }
 };
 
-/* ---------- ④-3 추천 도서·후원 ---------- */
-var BOOKS = {
-  '일리아드': ['Homer Iliad Oxford Classical Text Monro Allen', 'Pharr Homeric Greek', 'Cunliffe Lexicon of the Homeric Dialect', 'Chantraine Grammaire homérique'],
-  '변신 이야기': ['Ovid Metamorphoses Oxford Classical Text Tarrant', 'Allen and Greenough New Latin Grammar', 'Oxford Latin Dictionary'],
-  '창세기': ['Biblia Hebraica Stuttgartensia', 'Brown Driver Briggs Hebrew English Lexicon', "Waltke O'Connor Biblical Hebrew Syntax", 'Seow Grammar for Biblical Hebrew'],
-  '엘 시드의 노래': ['Poema de mio Cid edición crítica', 'Cantar de mio Cid Menéndez Pidal'],
-  '루지아다스': ['Os Lusíadas Camões edição comentada', 'The Lusiads Landeg White'],
-  '삼국지연의': ['三国演义 罗贯中', 'Three Kingdoms Luo Guanzhong Moss Roberts']
+/* ---------- ④-3 추천 도서·후원: 화면 언어별 서점, 지금 읽는 작품에 맞춘 목록 ----------
+   제휴 ID 붙여 넣는 곳은 맨 위 CFG.aff 하나뿐이다.
+   - Amazon: 스토어마다 따로 가입하고, 받은 태그를 CFG.aff.amazon['amazon.de'] 처럼 넣는다. 빈 칸이면 태그 없이 링크만 건다.
+   - 다른 서점: 가입 후 받은 링크 형식에 맞춰 url({q}=검색어) 또는 wrap({url}=서점 주소)을 고치고 on:true. */
+var AFF_WORKS = {"iliad":"homer|일리아스|호메로스||Homer",
+ "meta":"latin|변신 이야기|오비디우스||Ovid",
+ "genesis":"hebrew",
+ "cid":"spanish|엘 시드의 노래||Cantar de mio Cid",
+ "lusiadas":"portuguese|우스 루지아다스|루이스 드 카몽이스|Os Lusíadas",
+ "sanguo":"hanmun|삼국지연의|나관중|三國演義",
+ "sanguozhi":"hanmun|정사 삼국지|진수|三國志",
+ "exodus":"hebrew",
+ "leviticus":"hebrew",
+ "numbers":"hebrew",
+ "deuteronomy":"hebrew",
+ "joshua":"hebrew",
+ "judges":"hebrew",
+ "ruth":"hebrew",
+ "samuela":"hebrew",
+ "samuelb":"hebrew",
+ "kingsa":"hebrew",
+ "kingsb":"hebrew",
+ "chroniclesa":"hebrew",
+ "chroniclesb":"hebrew",
+ "ezra":"hebrew",
+ "nehemiah":"hebrew",
+ "esther":"hebrew",
+ "job":"hebrew",
+ "psalms":"hebrew",
+ "proverbs":"hebrew",
+ "ecclesiastes":"hebrew",
+ "song":"hebrew",
+ "isaiah":"hebrew",
+ "jeremiah":"hebrew",
+ "lamentations":"hebrew",
+ "ezekiel":"hebrew",
+ "daniel":"hebrew",
+ "hosea":"hebrew",
+ "joel":"hebrew",
+ "amos":"hebrew",
+ "obadiah":"hebrew",
+ "jonah":"hebrew",
+ "micah":"hebrew",
+ "nahum":"hebrew",
+ "habakkuk":"hebrew",
+ "zephaniah":"hebrew",
+ "haggai":"hebrew",
+ "zechariah":"hebrew",
+ "malachi":"hebrew",
+ "matthew":"nt",
+ "mark":"nt",
+ "luke":"nt",
+ "john":"nt",
+ "acts":"nt",
+ "romans":"nt",
+ "corinthiansa":"nt",
+ "corinthiansb":"nt",
+ "galatians":"nt",
+ "ephesians":"nt",
+ "philippians":"nt",
+ "colossians":"nt",
+ "thessaloniansa":"nt",
+ "thessaloniansb":"nt",
+ "timothya":"nt",
+ "timothyb":"nt",
+ "titus":"nt",
+ "philemon":"nt",
+ "hebrews":"nt",
+ "james":"nt",
+ "petera":"nt",
+ "peterb":"nt",
+ "johna":"nt",
+ "johnb":"nt",
+ "johnc":"nt",
+ "jude":"nt",
+ "revelation":"nt",
+ "lxxgenesis":"lxx",
+ "lxxexodus":"lxx",
+ "lxxleviticus":"lxx",
+ "lxxnumbers":"lxx",
+ "lxxdeuteronomy":"lxx",
+ "lxxjoshua":"lxx",
+ "lxxjudges":"lxx",
+ "lxxruth":"lxx",
+ "lxxkingdomsa":"lxx",
+ "lxxkingdomsb":"lxx",
+ "lxxkingdomsc":"lxx",
+ "lxxkingdomsd":"lxx",
+ "lxxchroniclesa":"lxx",
+ "lxxchroniclesb":"lxx",
+ "lxxesdrasb":"lxx",
+ "lxxesther":"lxx",
+ "lxxpsalms":"lxx",
+ "lxxproverbs":"lxx",
+ "lxxecclesiastes":"lxx",
+ "lxxsong":"lxx",
+ "lxxjob":"lxx",
+ "lxxhosea":"lxx",
+ "lxxamos":"lxx",
+ "lxxmicah":"lxx",
+ "lxxjoel":"lxx",
+ "lxxobadiah":"lxx",
+ "lxxjonah":"lxx",
+ "lxxnahum":"lxx",
+ "lxxhabakkuk":"lxx",
+ "lxxzephaniah":"lxx",
+ "lxxhaggai":"lxx",
+ "lxxzechariah":"lxx",
+ "lxxmalachi":"lxx",
+ "lxxisaiah":"lxx",
+ "lxxjeremiah":"lxx",
+ "lxxlamentations":"lxx",
+ "lxxezekiel":"lxx",
+ "lxxdaniel":"lxx",
+ "lxxtobit":"lxx",
+ "lxxjudith":"lxx",
+ "lxxwisdom":"lxx",
+ "lxxsirach":"lxx",
+ "lxxbaruch":"lxx",
+ "lxxletterjeremiah":"lxx",
+ "lxxsusanna":"lxx",
+ "lxxbel":"lxx",
+ "lxxmaccabeesa":"lxx",
+ "lxxmaccabeesb":"lxx",
+ "lxxmaccabeesc":"lxx",
+ "lxxmaccabeesd":"lxx",
+ "lxxesdrasa":"lxx",
+ "lxxmanasseh":"lxx",
+ "odyssey":"homer|오뒷세이아|호메로스||Homer",
+ "herodotus":"attic|역사|헤로도토스||Herodotus",
+ "apology":"attic|소크라테스의 변론|플라톤||Plato",
+ "symposium":"attic|향연|플라톤||Plato",
+ "republic":"attic|국가|플라톤||Plato",
+ "ethics":"attic|니코마코스 윤리학|아리스토텔레스||Aristotle",
+ "athpol":"attic|아테나이 정치체제|아리스토텔레스||Aristotle",
+ "oedipus":"attic|오이디푸스 왕|소포클레스||Sophocles",
+ "thucydides":"attic|전쟁사|투키디데스||Thucydides",
+ "josant":"koine|유대 고대사|요세푸스||Josephus",
+ "josvita":"koine|요세푸스 자서전|요세푸스||Josephus",
+ "josapion":"koine|아피온 반박문|요세푸스||Josephus",
+ "josbel":"koine|유대 전쟁사|요세푸스||Josephus",
+ "philoopif":"koine|천지창조에 관하여|필론||Philo",
+ "philomos":"koine|모세의 생애|필론||Philo",
+ "didache":"koine|디다케|사도 교부||Apostolic Fathers",
+ "clement":"koine|클레멘스 1서|로마의 클레멘스||Apostolic Fathers",
+ "ignatius":"koine|이그나티우스 서신|안디옥의 이그나티우스||Apostolic Fathers",
+ "justin":"koine|제1변증서|순교자 유스티누스||Justin Martyr",
+ "eusebius":"koine|교회사|에우세비우스||Eusebius",
+ "tertapol":"latelatin|호교론|테르툴리아누스||Tertullian",
+ "aeneid":"latin|아이네이스|베르길리우스||Vergil",
+ "gallic":"latin|갈리아 전기|카이사르||Caesar",
+ "conf":"latelatin|고백록|아우구스티누스||Augustine",
+ "catil":"latin|카틸리나 탄핵|키케로||Cicero",
+ "cael":"latin|카일리우스 변호|키케로||Cicero",
+ "odes":"latin|송가|호라티우스||Horace",
+ "vggen":"vulgate",
+ "vgexo":"vulgate",
+ "vglev":"vulgate",
+ "vgnum":"vulgate",
+ "vgdeu":"vulgate",
+ "vgjos":"vulgate",
+ "vgjdg":"vulgate",
+ "vgrut":"vulgate",
+ "vg1sa":"vulgate",
+ "vg2sa":"vulgate",
+ "vg1ki":"vulgate",
+ "vg2ki":"vulgate",
+ "vg1ch":"vulgate",
+ "vg2ch":"vulgate",
+ "vgezr":"vulgate",
+ "vgneh":"vulgate",
+ "vgest":"vulgate",
+ "vgjob":"vulgate",
+ "vgpsa":"vulgate",
+ "vgpro":"vulgate",
+ "vgecc":"vulgate",
+ "vgsng":"vulgate",
+ "vgisa":"vulgate",
+ "vgjer":"vulgate",
+ "vglam":"vulgate",
+ "vgezk":"vulgate",
+ "vgdan":"vulgate",
+ "vghos":"vulgate",
+ "vgjol":"vulgate",
+ "vgamo":"vulgate",
+ "vgoba":"vulgate",
+ "vgjon":"vulgate",
+ "vgmic":"vulgate",
+ "vgnam":"vulgate",
+ "vghab":"vulgate",
+ "vgzep":"vulgate",
+ "vghag":"vulgate",
+ "vgzec":"vulgate",
+ "vgmal":"vulgate",
+ "vgtob":"vulgate",
+ "vgjdt":"vulgate",
+ "vgwis":"vulgate",
+ "vgsir":"vulgate",
+ "vgbar":"vulgate",
+ "vg1ma":"vulgate",
+ "vg2ma":"vulgate",
+ "vgmat":"vulgate",
+ "vgmrk":"vulgate",
+ "vgluk":"vulgate",
+ "vgjhn":"vulgate",
+ "vgact":"vulgate",
+ "vgrom":"vulgate",
+ "vg1co":"vulgate",
+ "vg2co":"vulgate",
+ "vggal":"vulgate",
+ "vgeph":"vulgate",
+ "vgphp":"vulgate",
+ "vgcol":"vulgate",
+ "vg1th":"vulgate",
+ "vg2th":"vulgate",
+ "vg1ti":"vulgate",
+ "vg2ti":"vulgate",
+ "vgtit":"vulgate",
+ "vgphm":"vulgate",
+ "vgheb":"vulgate",
+ "vgjas":"vulgate",
+ "vg1pe":"vulgate",
+ "vg2pe":"vulgate",
+ "vg1jn":"vulgate",
+ "vg2jn":"vulgate",
+ "vg3jn":"vulgate",
+ "vgjud":"vulgate",
+ "vgrev":"vulgate",
+ "shiji":"hanmun|사기|사마천|史記",
+ "houhanshu":"hanmun|후한서|범엽|後漢書",
+ "lunyu":"hanmun|논어|공자|論語",
+ "mengzi":"hanmun|맹자|맹가|孟子",
+ "daodejing":"hanmun|도덕경|노자|道德經",
+ "sunzi":"hanmun|손자병법|손무|孫子兵法",
+ "xihanyanyi":"hanmun|서한연의|견위|西漢演義",
+ "samguksagi":"hanmun|삼국사기|김부식|三國史記",
+ "samgukyusa":"hanmun|삼국유사|일연|三國遺事",
+ "jingbirok":"hanmun|징비록|류성룡|懲毖錄",
+ "hunminjeongeum":"hanmun|훈민정음|세종·집현전 학사|訓民正音",
+ "lazarillo":"spanish|라사리요 데 토르메스||Lazarillo de Tormes",
+ "celestina":"spanish|셀레스티나|페르난도 데 로하스|La Celestina",
+ "quijote":"spanish|돈키호테|미겔 데 세르반테스|Don Quijote de la Mancha",
+ "brascubas":"portuguese|브라스 쿠바스의 사후 회고록|마샤두 지 아시스|Memórias Póstumas de Brás Cubas",
+ "casmurro":"portuguese|동 카스무후|마샤두 지 아시스|Dom Casmurro",
+ "osmaias":"portuguese|오스 마이아스|에사 드 케이로스|Os Maias"};
+var AFF_REF = {
+  homer: ['Homer Oxford Classical Text Monro Allen', 'Cunliffe Lexicon of the Homeric Dialect', 'Pharr Homeric Greek'],
+  attic: ['{au} Oxford Classical Texts', 'Liddell Scott Jones Greek-English Lexicon', 'Smyth Greek Grammar'],
+  koine: ['{au} Loeb Classical Library', 'Bauer Danker Greek-English Lexicon BDAG', 'Liddell Scott Jones Greek-English Lexicon'],
+  nt: ['Nestle-Aland Novum Testamentum Graece 28', 'Bauer Danker Greek-English Lexicon BDAG', 'Wallace Greek Grammar Beyond the Basics'],
+  lxx: ['Rahlfs Hanhart Septuaginta', 'Muraoka Greek-English Lexicon of the Septuagint'],
+  hebrew: ['Biblia Hebraica Stuttgartensia', 'Brown Driver Briggs Hebrew and English Lexicon', "Waltke O'Connor Biblical Hebrew Syntax"],
+  latin: ['{au} Oxford Classical Texts', 'Allen and Greenough New Latin Grammar', 'Oxford Latin Dictionary'],
+  latelatin: ['{au} Loeb Classical Library', 'Lewis and Short Latin Dictionary'],
+  vulgate: ['Biblia Sacra Vulgata Weber Gryson', 'Lewis and Short Latin Dictionary'],
+  hanmun: ['{orig}', 'Rouzer New Practical Primer of Literary Chinese', 'Pulleyblank Outline of Classical Chinese Grammar'],
+  spanish: ['{orig} edición crítica', 'Penny History of the Spanish Language'],
+  portuguese: ['{orig} edição crítica', 'Dicionário Houaiss da Língua Portuguesa']
 };
+var AFF_BIBLE = { ko: '개역개정 성경', en: 'ESV Bible', 'zh-Hans': '和合本 圣经', 'zh-Hant': '和合本 聖經', es: 'Biblia Reina Valera 1960', pt: 'Bíblia Almeida Revista e Atualizada', ru: 'Библия Синодальный перевод', de: 'Lutherbibel 2017', fr: 'Bible Segond 21', it: 'Bibbia Nuova Riveduta' };
+var AFF_SHOPS = { ko: ['amazon', 'aladin', 'yes24', 'kyobo'], en: ['amazon', 'bookshop'], 'zh-Hans': ['jd', 'dangdang', 'amazon'], 'zh-Hant': ['bookstw', 'sanmin', 'amazon'],
+  es: ['amazon', 'casadellibro'], pt: ['amazon', 'wook', 'estante'], ru: ['ozon', 'labirint', 'amazon'], de: ['amazon', 'thalia'], fr: ['amazon', 'fnac'], it: ['amazon', 'ibs'] };
+function affLang() { var l = (document.documentElement.getAttribute('lang') || 'ko'); return AFF_SHOPS[l] ? l : (l.indexOf('zh') === 0 ? (/hant|tw|hk/i.test(l) ? 'zh-Hant' : 'zh-Hans') : (AFF_SHOPS[l.split('-')[0]] ? l.split('-')[0] : 'ko')); }
+function affAmazon(L) {
+  // 매장은 브라우저 언어 설정의 나라(en-CA → .ca, es-AR → .com)로 고르고, 나라가 없으면 화면 언어로 고른다. 태그 없는 매장은 amazon.com 으로.
+  var A = (CFG.aff && CFG.aff.amazon) || {};
+  var navs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(function (x) { return String(x || '').toLowerCase(); });
+  // 주 언어(첫 번째)의 나라를 쓴다. 주 언어에 나라가 없으면 같은 언어의 나라 표기(fr → fr-FR)를 찾고, 그래도 없으면 언어로 나라를 짐작한다.
+  // (독일어 Firefox 기본값 'de, en-US, en' 에서 en-US 를 집어 미국 매장으로 가던 문제)
+  var RE = /^([a-z]{2,3})-([a-z]{2}|419)\b/, nl = (navs[0] || '').split('-')[0], m = RE.exec(navs[0] || '');
+  if (!m) navs.some(function (x) { var k = RE.exec(x); if (k && k[1] === nl) { m = k; return true; } return false; });
+  var rg = m ? m[2] : ({ de: 'de', fr: 'fr', it: 'it', es: 'es', pl: 'pl', nl: 'nl', sv: 'se', da: 'dk', fi: 'fi', nb: 'no', nn: 'no', no: 'no', el: 'gr', cs: 'cz', sk: 'sk', hu: 'hu', ro: 'ro', bg: 'bg', hr: 'hr', sl: 'si', et: 'ee', lv: 'lv', lt: 'lt' }[nl] || '');
+  var BY = { gb: 'amazon.co.uk', ie: 'amazon.co.uk', au: 'amazon.com.au', nz: 'amazon.com.au', ca: 'amazon.ca', 'in': 'amazon.in', us: 'amazon.com', mx: 'amazon.com.mx', br: 'amazon.com.br',
+    de: 'amazon.de', at: 'amazon.de', fr: 'amazon.fr', lu: 'amazon.fr', it: 'amazon.it', es: 'amazon.es', pt: 'amazon.es', nl: 'amazon.nl', pl: 'amazon.pl',
+    ch: { fr: 'amazon.fr', it: 'amazon.it' }[nl] || 'amazon.de', be: nl === 'nl' ? 'amazon.nl' : 'amazon.fr', se: 'amazon.se', jp: 'amazon.co.jp', sg: 'amazon.sg' };
+  // 자기 매장이 없는 유럽 나라는 배송되는 가까운 유럽 매장으로
+  'dk fi no is cz sk hu ro bg gr si hr lt lv ee cy mt li'.split(' ').forEach(function (c) { BY[c] = 'amazon.de'; });
+  var reg = rg ? [].concat(BY[rg] || 'amazon.com') : null;
+  var def = { en: 'amazon.com', de: 'amazon.de', fr: 'amazon.fr', it: 'amazon.it', es: 'amazon.es', pt: 'amazon.com.br' }[L] || 'amazon.com';
+  var cands = (reg || [def]).concat('amazon.com');
+  function tag(s) { var t = A[s] || ''; if (!t && s === 'amazon.com' && CFG.amazonTag && CFG.amazonTag.indexOf('YOUR') < 0) t = CFG.amazonTag; return t; }
+  // 자기 나라 아마존이 있는 곳(일본·멕시코·브라질·스웨덴·싱가포르)은 태그가 없어도 그 나라 매장으로(운영자 결정 2026-12-17). 가입하면 CFG.aff.amazon 에 태그만 넣는다
+  var OWN = { 'amazon.co.jp': 1, 'amazon.com.mx': 1, 'amazon.com.br': 1, 'amazon.se': 1, 'amazon.sg': 1 };
+  if (reg && OWN[reg[0]]) return { host: reg[0], tag: tag(reg[0]) };
+  for (var i = 0; i < cands.length; i++) if (tag(cands[i])) return { host: cands[i], tag: tag(cands[i]) };
+  return { host: cands[0], tag: '' };
+}
+function affLinks(q, L) {
+  var S = (CFG.aff && CFG.aff.shops) || {}, eq = encodeURIComponent(q);
+  return AFF_SHOPS[L].map(function (id) {
+    var url, name;
+    if (id === 'amazon') { var a = affAmazon(L); url = 'https://www.' + a.host + '/s?k=' + eq + (a.tag ? '&tag=' + encodeURIComponent(a.tag) : ''); name = 'Amazon'; }
+    else { var s = S[id]; if (!s || !s.on || !s.url) return ''; url = s.url.replace('{q}', eq); if (s.wrap) url = s.wrap.replace('{url}', encodeURIComponent(url)); name = s.name; }
+    return '<a href="' + esc(url) + '" target="_blank" rel="sponsored noopener noreferrer">' + esc(name) + '</a>';
+  }).filter(Boolean).slice(0, 3).join(' · ');
+}
+function affT(s) { var t = typeof SJ_t === 'function' ? SJ_t(s) : s; return t; }
+function affLocal(s, L) { if (!s) return ''; var t = affT(s); return (L !== 'ko' && /[가-힣]/.test(t)) ? '' : t; }
+function renderBooks(viewId) {
+  var view = document.getElementById(viewId), fd = $('.sj-aff-disc');
+  var box = document.querySelector('section.sj-books');
+  if (!box) { box = document.createElement('section'); box.className = 'sj-books'; box.setAttribute('data-noi18n', ''); box.innerHTML = '<div class="sj-books-h"><img alt="" loading="lazy" decoding="async"><h3></h3></div><div id="sjBooks"></div><p class="sj-disc"></p>'; }
+  var el = box.querySelector('#sjBooks');
+  var hide = function () { box.style.display = 'none'; if (fd) fd.style.display = 'none'; };
+  if (!view) { hide(); return; }
+  var ch = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (c) { return c.viewId === viewId; })[0];
+  var row = ch && AFF_WORKS[ch.workKey];
+  if (!row) { hide(); return; }
+  if (box.parentNode !== view) view.appendChild(box);   // 권 끝(마지막 행 아래)
+  var p = row.split('|'), g = p[0], L = affLang(), au = p[4] || '', orig = p[3] || '';
+  var tr = !p[1] ? AFF_BIBLE[L] : [affLocal(p[1], L), affLocal(p[2], L)].filter(Boolean).join(' ');
+  if (!tr && orig) tr = orig;
+  var refs = (AFF_REF[g] || []).map(function (q) { if (/\{au\}/.test(q) && !au) return ''; if (/\{orig\}/.test(q) && !orig) return ''; return q.replace('{au}', au).replace('{orig}', orig); }).filter(function (q, i, a) { return q && q !== tr && a.indexOf(q) === i; });
+  function item(q) { var l = affLinks(q, L); return l ? '<li><span class="sj-bk-q" lang="' + (/[\u3400-\u9fff]/.test(q) ? 'zh-Hant' : 'en') + '">' + esc(q) + '</span><span class="sj-bk-shops">' + l + '</span></li>' : ''; }
+  var h = '';
+  if (tr) h += '<div class="sj-bk"><b>' + esc(affT('번역으로 읽기')) + '</b><ul>' + item(tr).replace(' lang="en"', ' lang="' + L + '"') + '</ul></div>';
+  if (refs.length) h += '<div class="sj-bk"><b>' + esc(affT('원문 공부용')) + '</b><ul>' + refs.map(item).join('') + '</ul></div>';
+  el.innerHTML = h;
+  box.querySelector('h3').textContent = affT('이 작품 책으로 읽기');
+  var cv = (window.__COVERS || {})[typeof SJ_shelfOfView === 'function' ? SJ_shelfOfView(viewId) : ''], im = box.querySelector('.sj-books-h img');
+  if (cv && cv.img) { im.src = typeof SJ_thumb === 'function' ? SJ_thumb(cv.img) : cv.img; im.style.display = ''; } else im.style.display = 'none';
+  var dc = box.querySelector('.sj-disc');
+  if (dc) dc.textContent = affT('일부 링크는 제휴 링크예요. 이 링크로 사면 Unstolen이 수수료를 받을 수 있고, 가격은 같아요.') + ' ' + (function () { var EN = 'As an Amazon Associate I earn from qualifying purchases.', loc = affT('Unstolen은 아마존 어소시에이트로서 적격 구매에 대해 수수료를 받아요.');   /* 실제로 연결되는 스토어의 고지문을 쓴다 */
+    if (affAmazon(L).host !== 'amazon.com') return loc; return L === 'en' ? EN : /^(ko|ru|zh)/.test(L) ? loc + ' (' + EN + ')' : EN; })();
+  box.style.display = h ? '' : 'none';
+  if (fd) { fd.textContent = dc ? dc.textContent : ''; fd.style.display = h ? '' : 'none'; }
+}
 function initFooter() {
   var k = $('#sjKofi'); if (k) { if (CFG.kofi.indexOf('YOUR') < 0) k.href = CFG.kofi; else k.style.display = 'none'; }
-  var el = $('#sjBooks'); if (!el) return;
-  var tag = CFG.amazonTag && CFG.amazonTag.indexOf('YOUR') < 0 ? '&tag=' + encodeURIComponent(CFG.amazonTag) : '';
-  el.innerHTML = Object.keys(BOOKS).map(function (wk) {
-    return '<div class="sj-bk"><b>' + esc(wk) + '</b><ul>' + BOOKS[wk].map(function (q) { return '<li><a href="' + CFG.amazonHost + '/s?k=' + encodeURIComponent(q) + tag + '" target="_blank" rel="sponsored noopener noreferrer">' + esc(q) + '</a></li>'; }).join('') + '</ul></div>';
-  }).join('');
+  window.addEventListener('load', function () {
+    var r = window.SJ_route; if (typeof r !== 'function') return;
+    window.SJ_route = function (v) { var out = r.apply(this, arguments); try { renderBooks(v); } catch (e) {} return out; };
+    var cur = document.querySelector('.view.active'); if (cur) try { renderBooks(cur.id); } catch (e) {}
+  });
 }
+initAnki();   // 단어장 첫 화면·챕터 화면의 Anki 내보내기 버튼(호출이 빠져 버튼이 안 나오던 것, 미사용 코드 조사 2026-12-17)
 initFooter();
 })();
 
@@ -15526,11 +16229,20 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 .row-pick input{box-sizing:border-box;width:100%;padding:9px 12px;font:16px var(--sans);color:var(--text-main);background:var(--bg-alt);border:1px solid var(--border);border-radius:8px}
 .row-pick .rp-grid{overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;align-content:start}
 .row-pick .rp-grid button{min-height:42px;font:600 14px var(--sans);color:var(--text-main);background:var(--bg-alt);border:1px solid var(--border);border-radius:8px;cursor:pointer}
-.row-pick .rp-grid button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.row-pick .rp-grid button.on{background:var(--accent);border-color:var(--accent);color: var(--on-accent)}
 </style>
 <script id="sj-patch-jump-js">
 (function () {
   var box = null;
+  /* 행으로 갈 때 위에 남길 여백 = 고정 머리말 아래끝과 고정 컨트롤 바 아래끝 중 큰 쪽 + 12px (폭에 따라 바 높이가 달라진다) */
+  function measure() {
+    var h = document.querySelector('.site-header'), bar = document.querySelector('.view.active .controls-row.sticky');
+    var hb = h ? h.getBoundingClientRect().height : 58, top = bar ? parseFloat(getComputedStyle(bar).top) || 0 : 0;
+    var v = Math.round(Math.max(hb, bar ? top + bar.offsetHeight : 0) + 12);
+    if (v > 40 && v < 400) document.documentElement.style.setProperty('--sj-stick', v + 'px');
+  }
+  window.SJ_measureStick = measure;
+  window.addEventListener('resize', function () { requestAnimationFrame(measure); });
   function close() { if (box) { box.remove(); box = null; } }
   /* 행이 그려지며 높이가 바뀌므로, 잠깐 동안 같은 행에 다시 맞춘다. 사용자가 스크롤하면 바로 그만둔다. */
   var stop = null;
@@ -15542,6 +16254,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
     var timers = [], evs = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
     function cancel() { timers.forEach(clearTimeout); evs.forEach(function (n) { window.removeEventListener(n, cancel, true); }); stop = null; }
     function fix() { if (api) api.hydrateRange(i - 14, i + 10); t.scrollIntoView({ block: 'start', behavior: 'instant' }); }
+    measure();
     fix();
     [30, 90, 180, 320, 520, 800].forEach(function (ms) { timers.push(setTimeout(fix, ms)); });
     timers.push(setTimeout(cancel, 850));
@@ -16136,7 +16849,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
 /* 예전 범례 글자(학습 가능·준비 중·원문 · 해설 추가 중)는 숨기고 설정 버튼만 남긴다 */
 #view-hub .shelf .legend > span:not(:has(a,button)){display:none}
 /* 권 칸은 색으로만 구분: 해설 있음(진한 색) · 원문만(옅은 바탕) · 없음(거의 비어 보이게). 범례 글자 없음 */
-#view-hub .mac-tiles .mac-tile.cv-full{background:var(--accent)!important;color:#fff!important;box-shadow:none!important}
+#view-hub .mac-tiles .mac-tile.cv-full{background:var(--accent)!important;color: var(--on-accent)!important;box-shadow:none!important}
 #view-hub .mac-tiles .mac-tile.cv-plain{background:color-mix(in srgb,var(--accent) 14%,transparent)!important;color:var(--text-main)!important;box-shadow:none!important}
 #view-hub .mac-tiles .mac-tile.cv-none{background:transparent!important;color:var(--text-faint)!important;box-shadow:none!important;outline:0;opacity:.45}
 .cv-legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:10px 4px 0;font-size:12px;color:var(--text-sub)}
@@ -16307,6 +17020,21 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
 <style id="sj-study-css">
 /* 워크시트 인쇄 · 문맥 복습 · 스캔션 기호 (sj-study-js) */
 .sj-scan{display:flex;gap:4px;margin:0 0 4px}
+.sj-scan-btn{flex:none;height:22px;min-width:30px;margin:-3px 0 -3px 2px;padding:0 5px;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--text-faint);font:13px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;letter-spacing:-.05em;cursor:pointer;opacity:.55;font-style:normal}
+.line-block:hover .sj-scan-btn,.sj-scan-btn:focus-visible,.sj-scan-btn.has{opacity:1}
+.sj-scan-btn:hover{color:var(--accent-dark,var(--accent));background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.sj-scan-btn[aria-pressed="true"]{opacity:1;color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+.sj-scan-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+@media (pointer:coarse){.sj-scan-btn{height:30px;min-width:36px;opacity:.8}}
+.sj-scan-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:2px 0 6px}
+.sj-scan-row[hidden]{display:none}
+.sj-scan-in{flex:1 1 220px;min-width:0;height:30px;padding:0 8px;border:0;border-bottom:1px dashed var(--border);border-radius:0;background:transparent;color:var(--text-main);font:16px/1.2 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;letter-spacing:.08em}
+.sj-scan-in:focus{outline:none;border-bottom:1.5px solid var(--accent)}
+.sj-scan-in::placeholder{color:var(--text-faint);letter-spacing:.08em}
+.sj-scan-marks{display:flex;gap:3px}
+.sj-scan-marks button{min-width:28px;height:26px;padding:0 6px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:14px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;cursor:pointer}
+.sj-scan-marks button:hover{background:var(--bg-alt)}
+.sj-scan-marks button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .sj-scan button{min-width:32px;height:28px;padding:0 8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:15px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols";cursor:pointer}
 .sj-scan button:hover{background:var(--bg-alt)}
 #sjPrintDlg,#sjRecall{position:fixed;inset:0;z-index:9000;display:flex;align-items:center;justify-content:center;background:rgba(20,16,10,.35);padding:16px}
@@ -16342,7 +17070,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
 /* 학습 도구 3종. 원본 로직은 건드리지 않고 이벤트 위임·버튼 추가만 한다.
    ① 워크시트 인쇄: 화면의 행은 보이는 것만 그려지므로(가상 스크롤) 데이터에서 바로 인쇄용 문서를 만든다. 히브리어는 dir=rtl 유지
    ② 문맥 복습: 단어장 챕터 화면에서, 단어가 나온 원문 구절 속에서 뜻을 떠올린 뒤 확인
-   ③ 스캔션 기호: 그리스어·라틴어 작품의 행 '내 번역' 입력창 위에 — ⏑ ‖ 삽입 */
+   ③ 스캔션: 운율 작품(호메로스·오비디우스·베르길리우스·호라티우스·소포클레스)의 행 번호 옆 버튼 → 원문 밑 스캔션 줄 */
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -16363,7 +17091,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   async function openPrint() {
     var ch = activeChapter(); if (!ch) return;
     var lines = []; try { lines = await loadChapterData(ch.dataVar) || []; } catch (e) {}
-    if (!lines.length) { alert('이 권의 원문을 불러오지 못했어요.'); return; }
+    if (!lines.length) { SJ_notify('이 권의 원문을 불러오지 못했어요.'); return; }
     close('sjPrintDlg');
     var d = document.createElement('div'); d.id = 'sjPrintDlg'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'sjPrintH');
     d.innerHTML = '<div class="box"><h2 id="sjPrintH">워크시트 인쇄</h2>'
@@ -16407,7 +17135,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
     b.addEventListener('click', openRecall); q.insertAdjacentElement('afterend', b);
   }
   async function openRecall() {
-    var st = vocabWordsViewState || {}, items = (st.list || []).slice(); if (!items.length) { alert('이 권에 저장한 단어가 없어요.'); return; }
+    var st = vocabWordsViewState || {}, items = (st.list || []).slice(); if (!items.length) { SJ_notify('이 권에 저장한 단어가 없어요.'); return; }
     var vn = VOCAB_LINE_SOURCES[st.workKey] && VOCAB_LINE_SOURCES[st.workKey][st.book], lines = [];
     try { if (vn) lines = await loadChapterData(vn) || []; } catch (e) {}
     var byRef = {}; lines.forEach(function (l) { byRef[l.ref] = l; });
@@ -16438,25 +17166,58 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close('sjRecall'); close('sjPrintDlg'); } });
   addRecallBtn();
 
-  /* ③ 스캔션 기호 */
-  var MARKS = [['—', '장음'], ['⏑', '단음'], ['‖', '휴지']];
-  document.addEventListener('focusin', function (e) {
-    // 행 단위(내 번역 칸)에서만, 운율이 있는 그리스어·라틴어 작품에서만 보인다. 단어 메모에는 안 붙인다
-    var ta = e.target; if (!ta || ta.tagName !== 'TEXTAREA' || !ta.closest('.mt-grow')) return;
-    if (!ta.closest('#view-iliad1, #view-iliad6, #view-iliad24, .gnt-view, #view-meta1, #view-meta14, .lat-view')) return;
-    var host = ta.closest('.mt-grow'); if (host.previousElementSibling && host.previousElementSibling.classList.contains('sj-scan')) return;
-    var bar = document.createElement('div'); bar.className = 'sj-scan'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', '운율 기호');
-    MARKS.forEach(function (m) {
-      var b = document.createElement('button'); b.type = 'button'; b.textContent = m[0]; b.title = m[1] + ' ' + m[0]; b.setAttribute('aria-label', m[1]);
-      b.addEventListener('mousedown', function (ev) { ev.preventDefault(); });   // 입력창 포커스 유지
-      b.addEventListener('click', function () {
-        var s = ta.selectionStart, en = ta.selectionEnd; ta.setRangeText(m[0], s, en, 'end'); ta.focus();
-        ta.dispatchEvent(new Event('input', { bubbles: true }));
+  /* ③ 스캔션: 운율(장단)로 쓴 작품에서만, 행 번호 옆 버튼 → 원문 바로 밑에 그 행의 스캔션 줄
+     저장 키 scan::<containerId>::<ref>. 자동 판정은 하지 않는다(틀린 장단은 공부를 해친다) — 직접 적는 칸 */
+  var SCAN_WORKS = { iliad: 1, odyssey: 1, meta: 1, aeneid: 1, odes: 1, oedipus: 1 };
+  var MARKS = [['—', '장음'], ['⏑', '단음'], ['×', '장단 아무거나'], ['|', '음보 경계'], ['‖', '휴지']];
+  window.SJ_scanLine = function (block, refEl, lineEl, work, cid, ref) {
+    if (!SCAN_WORKS[work] || !refEl || !lineEl) return;
+    var key = 'scan::' + cid + '::' + ref, saved = '';
+    try { saved = localStorage.getItem(key) || ''; } catch (e) {}
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'sj-scan-btn'; btn.textContent = '—⏑';
+    btn.title = SJ_t('스캔션'); btn.setAttribute('aria-label', SJ_t('스캔션'));
+    var row = null, inp = null, timer = 0;
+    function build() {
+      row = document.createElement('div'); row.className = 'sj-scan-row';
+      inp = document.createElement('input'); inp.type = 'text'; inp.className = 'sj-scan-in';
+      inp.value = saved; inp.spellcheck = false; inp.autocomplete = 'off';
+      inp.placeholder = '— ⏑ ⏑ | — — | — ⏑ ⏑ | …'; inp.setAttribute('aria-label', SJ_t('스캔션'));
+      inp.addEventListener('click', function (e) { e.stopPropagation(); });
+      inp.addEventListener('input', function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          try { if (inp.value.trim()) localStorage.setItem(key, inp.value); else localStorage.removeItem(key); } catch (e) {}
+          btn.classList.toggle('has', !!inp.value.trim());
+        }, 400);
       });
-      bar.appendChild(b);
-    });
-    host.parentNode.insertBefore(bar, host);
-  });
+      var marks = document.createElement('div'); marks.className = 'sj-scan-marks'; marks.setAttribute('role', 'toolbar'); marks.setAttribute('aria-label', SJ_t('운율 기호'));
+      MARKS.forEach(function (m) {
+        var b = document.createElement('button'); b.type = 'button'; b.textContent = m[0]; b.title = SJ_t(m[1]); b.setAttribute('aria-label', SJ_t(m[1]));
+        b.addEventListener('mousedown', function (ev) { ev.preventDefault(); });   // 입력칸 포커스·커서 유지
+        b.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          var a = inp.selectionStart == null ? inp.value.length : inp.selectionStart, z = inp.selectionEnd == null ? a : inp.selectionEnd;
+          var t = (m[0] === '|' || m[0] === '‖') ? ' ' + m[0] + ' ' : m[0];
+          inp.setRangeText(t, a, z, 'end'); inp.focus(); inp.dispatchEvent(new Event('input', { bubbles: true }));
+        });
+        marks.appendChild(b);
+      });
+      row.appendChild(inp); row.appendChild(marks);
+      row.addEventListener('click', function (e) { e.stopPropagation(); });
+      lineEl.parentNode.insertBefore(row, lineEl.nextSibling);
+    }
+    function set(on, focus) {
+      if (on && !row) build();
+      if (row) row.hidden = !on;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on && focus) inp.focus();
+    }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!row || row.hidden, true); });
+    refEl.insertBefore(btn, refEl.children[1] || null);
+    btn.classList.toggle('has', !!saved);
+    set(!!saved, false);
+  };
 })();
 </script>
 <style id="sj-i18n-css">
@@ -16550,7 +17311,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
 
   var D = (window.__I18N || {})[LANG];
   if (LANG !== 'ko' && !D) { LANG = window.UI_LANG = 'ko'; document.documentElement.lang = 'ko'; document.documentElement.setAttribute('data-ui', 'ko'); }   // 사전을 못 읽으면 한국어로
-  if (LANG === 'ko') { addSwitcher(); return; }
+  if (LANG === 'ko') { document.documentElement.classList.remove('sj-wait'); addSwitcher(); return; }
 
   var H = /[가-힣]/, NUM = /(?<!\d)\d+(?:[.,:]\d+)*(?![\d인])/g, cache = new Map();
   var UNIT = /^(.+?) (\d+)(장|권|편|회|막|칸타르)$/, REF = /^(.+?) (\d+[:.]\d+(?:[–-]\d+)?)$/, TAIL = /^(.+?) (\d+)$/;
@@ -16619,7 +17380,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   new MutationObserver(title).observe(document.querySelector('title') || document.head, { childList: true, characterData: true, subtree: true });
 
   addSwitcher();
-  walk(document.body); title();
+  try { walk(document.body); title(); } finally { document.documentElement.classList.remove('sj-wait'); }   // 첫 번역이 끝나면 본문을 보인다
 })();
 </script>
 <style id="sj-menu-css">
@@ -16662,6 +17423,91 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   if (add) { var sep = document.createElement('div'); sep.className = 'sj-menu-sep'; frag.appendChild(sep); add.classList.add('sj-menu-minor'); frag.appendChild(add); }
   [].slice.call(menu.children).forEach(function (x) { frag.appendChild(x); });   // 묶음에 안 든 나머지는 맨 끝에 그대로
   menu.appendChild(frag); menu.classList.add('sj-menu-grouped');
+})();
+</script>
+<style id="sj-menu2-css">
+/* ⋯ 설정 메뉴 다시 짬 (2026-12-17 운영자: "설정칸도 완전 엉망") — 줄마다 상자가 붙어 있던 것을 걷고, 작은 제목과 가는 줄로만 나눈다.
+   모든 줄은 같은 높이·같은 왼쪽 선, 이름은 왼쪽, 값·단추는 오른쪽. 둥근 상자·그림자 없음 */
+#navMoreMenu{width:256px;min-width:0;max-width:calc(100vw - 24px);box-sizing:border-box;padding:4px 0;gap:0;background:var(--card-bg);-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid var(--border);border-radius:6px;box-shadow:none}
+#navMoreMenu .sj-menu-h{margin:0;padding:10px 16px 4px;font:600 11px/1.3 var(--sans);letter-spacing:.04em;text-transform:none;color:var(--text-faint)}
+#navMoreMenu .sj-menu-h:not(:first-child){border-top:1px solid var(--border);margin-top:4px;padding-top:12px}
+#navMoreMenu .sj-menu-sep{height:0;border-top:1px solid var(--border);margin:4px 0}
+#navMoreMenu .site-nav-link,#navMoreMenu .nav-more-row{display:flex;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box;width:100%;min-height:38px;margin:0;padding:0 16px;border:0;border-radius:0;background:transparent;color:var(--text-main);font:500 13.5px/1.3 var(--sans);text-align:left;white-space:normal;transition:background .12s}
+#navMoreMenu .site-nav-link:hover,#navMoreMenu .nav-more-row:hover{background:color-mix(in srgb,var(--text-faint) 14%,transparent)}
+#navMoreMenu .site-nav-link:focus-visible{outline:2px solid var(--text-sub);outline-offset:-2px}
+#navMoreMenu .nav-more-row>label{flex:1;padding:0;font:inherit;color:inherit;cursor:pointer}
+#navMoreMenu .theme-toggle{width:28px;height:28px;margin-right:-6px;border:0;border-radius:4px;background:transparent;color:var(--text-sub)}
+#navMoreMenu #bgToggle,#navMoreMenu #artViewBtn,#navMoreMenu #artSetBtn{display:none}
+body[data-art] #navMoreMenu #bgToggle,body[data-art] #navMoreMenu #artViewBtn,body.gallery-mode #navMoreMenu #artSetBtn{display:flex}
+body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){display:none}
+#navMoreMenu .sj-sub-btn>span,#navMoreMenu .sj-lang-lab{flex:1;min-width:0}
+#navMoreMenu .sj-lang-chev{margin-right:-2px}
+#navMoreMenu .sj-sub-list{margin:0;padding:0 0 4px;border:0;gap:0}
+#navMoreMenu .sj-sub-list .site-nav-link{min-height:34px;padding-left:28px;font-size:13px;color:var(--text-sub)}
+#navMoreMenu .sj-lang{border:0;margin:0;padding:0}
+#navMoreMenu .sj-lang-list{padding:0 12px 6px 22px;gap:0 4px}
+#navMoreMenu .sj-lang-opt{padding:7px 6px;border-radius:3px;font-size:13px}
+#navMoreMenu #sjSizeBox{position:static;width:auto;margin:0;padding:2px 16px 10px 28px;background:transparent;border:0;border-radius:0;box-shadow:none;font:13px/1.3 var(--sans);color:var(--text-sub)}
+#navMoreMenu #sjSizeBox label{margin-bottom:10px;font-weight:500}
+#navMoreMenu #sjSizeBox input{margin-top:4px}
+#navMoreMenu #sjSizeBox button{width:auto;padding:2px 0;border:0;border-radius:0;background:transparent;color:var(--text-sub);font-size:12.5px;text-decoration:underline;text-underline-offset:3px}
+#navMoreMenu .sj-menu-minor{font-size:12.5px;color:var(--text-sub)}
+@media (pointer:coarse){#navMoreMenu .site-nav-link,#navMoreMenu .nav-more-row{min-height:44px}#navMoreMenu .sj-sub-list .site-nav-link{min-height:42px}}
+@media (max-width:600px){#navMoreMenu{width:min(280px,calc(100vw - 24px))}}
+</style>
+<style id="sj-color-css">
+/* 색 60 · 30 · 10 (2026-12-17)
+   60 바탕: 따뜻한 종이색  --paper(=--bg)
+   30 보조: 먹빛 글자 · 가는 선 · 살짝 진한 종이 칸  --ink(=--text-main) --rule(=--border) --panel(=--bg-alt)
+   10 포인트: 청금석 하나. 주 버튼 · 선택된 것 · 링크 · 지금 행 표시 · 포커스에만  --accent
+   작품별 금색·붉은색·초록색 포인트는 쓰지 않는다(서재 언어 칸의 바탕색은 예외) */
+:root:not([data-theme="dark"]){
+  --paper:#faf8f3;--panel:#f2eee5;--ink:#2B2119;--ink-2:#5a4c3c;--rule:#ddd5c6;--rule-soft:#ebe5d9;--lapis:#2F4699;
+  --bg:var(--paper);--bg-alt:var(--panel);--card-bg:#fffdf9;--border:var(--rule);--border-soft:var(--rule-soft);
+  --text-main:var(--ink);--text-sub:var(--ink-2);--text-faint:#76664f;
+  --accent:var(--lapis);--accent-dark:#24387d;--accent-2:var(--lapis);--accent-light:#e9ecf6;--on-accent:#fff;
+  --ink-light:#e9ecf6;--ink-dark:#24387d;--gilt:var(--lapis);--focus-ring:0 0 0 3px color-mix(in srgb,var(--lapis) 35%,transparent);
+}
+:root[data-theme="dark"]{
+  --paper:#14120f;--panel:#1a1713;--ink:#EDE2CB;--ink-2:#B5A68A;--rule:#3a342a;--rule-soft:#2b261e;--lapis:#93A6E6;
+  --bg:var(--paper);--bg-alt:var(--panel);--card-bg:#201c17;--border:var(--rule);--border-soft:var(--rule-soft);
+  --text-main:var(--ink);--text-sub:var(--ink-2);--text-faint:#9a8c74;
+  --accent:var(--lapis);--accent-dark:#b8c4f0;--accent-2:var(--lapis);--accent-light:#232a42;--on-accent:#10162b;
+  --ink-light:#232a42;--ink-dark:#b8c4f0;--gilt:var(--lapis);--focus-ring:0 0 0 3px color-mix(in srgb,var(--lapis) 45%,transparent);
+}
+/* 작품·서가마다 따로 잡던 포인트 색을 청금석 하나로 (바탕·선은 위 값 그대로 물려받음) */
+:is([id^="view-"],.gnt-view,.lat-view,.heb-view,.han-view,.shelf,#aiOverlay,.mac-ng){
+  --accent:var(--lapis)!important;--accent-dark:var(--ink-dark)!important;--accent-2:var(--lapis)!important;--accent-light:var(--ink-light)!important;
+  --border:var(--rule)!important;--border-soft:var(--rule-soft)!important;
+}
+/* 링크: 본문 안 글자 링크만 청금석. 머리말·꼬리말은 먹빛 그대로 */
+.view a:not([class]),.info-panel a:not([class]),.sj-books a{color:var(--accent-dark);text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent);text-underline-offset:2px}
+.view a:not([class]):hover,.info-panel a:not([class]):hover,.sj-books a:hover{text-decoration-color:currentColor}
+/* 포커스: 어디서나 같은 청금석 테두리 */
+:is(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--accent)!important;outline-offset:2px}
+.sj-toast :focus-visible{outline-color:currentColor!important}
+/* 남아 있던 다른 색 */
+.split-bar .sb-x:hover{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+.split-bar .sb-close:hover{background:color-mix(in srgb,var(--bad) 10%,var(--card-bg));border-color:color-mix(in srgb,var(--bad) 45%,transparent);color:var(--bad)}
+#aiOverlay[data-how="ai"],.mac-ng.ng-ai{--how:var(--accent)}
+#aiOverlay #aiQ .ai-q.ai-now{outline-color:var(--accent)}
+.art-pick-btn{color:var(--text-main);background:color-mix(in srgb,var(--card-bg) 92%,transparent);border-color:var(--border);box-shadow:none}
+#artPicker{border-color:var(--border)}
+.sc-thumb.on img{outline-color:var(--accent)}
+/* 보조 버튼은 한 크기 */
+.vocab-backup-btn{min-height:34px;padding:6px 12px}
+</style>
+<script id="sj-menu2-js">
+/* 화면 크기: 따로 뜨던 상자를 메뉴 안 그 줄 밑에 펼친다. 안에서 누른 것이 메뉴를 닫지 않게 한다 */
+(function () {
+  var menu = document.getElementById('navMoreMenu'), btn = document.getElementById('sjSizeBtn'), box = document.getElementById('sjSizeBox');
+  if (!menu || !btn || !box || box.parentNode === menu) return;
+  var CHEV = '<svg class="sj-lang-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  var t = btn.textContent; btn.classList.add('sj-sub-btn'); btn.innerHTML = '<span></span>' + CHEV; btn.firstChild.textContent = t;
+  btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'sjSizeBox');
+  btn.parentNode.insertBefore(box, btn.nextSibling);
+  box.addEventListener('click', function (e) { e.stopPropagation(); });
+  new MutationObserver(function () { var o = !box.hidden; btn.setAttribute('aria-expanded', String(o)); var c = btn.querySelector('.sj-lang-chev'); if (c) c.style.transform = o ? 'rotate(180deg)' : ''; }).observe(box, { attributes: true, attributeFilter: ['hidden'] });
 })();
 </script>
 <script id="sj-boot-ready">document.documentElement.classList.add('sj-ready')</script>
