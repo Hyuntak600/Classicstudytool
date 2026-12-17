@@ -3916,16 +3916,17 @@ window.__COVERS = {
   "group": "zhWy",
   "img": "img/covers/shiji.jpg",
   "x": 50,
-  "y": 45,
+  "y": 50,
   "z": 0,
   "zoom": 100,
   "title": "한궁도",
   "artist": "조백구 (전칭)",
   "year": "남송",
   "holder": "국립고궁박물원 (타이베이)",
-  "license": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E8%B6%99%E4%BC%AF%E9%A7%92%E6%BC%A2%E5%AE%AE%E5%9C%96_%E8%BB%B8.jpg",
-  "note": ""
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Le_palais_Han_par_Zhao_Boju.jpg",
+  "note": "",
+  "fetch": "https://upload.wikimedia.org/wikipedia/commons/4/41/Le_palais_Han_par_Zhao_Boju.jpg"
  },
  "shelfHouhanshu": {
   "name": "후한서",
