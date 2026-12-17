@@ -15753,8 +15753,11 @@ function affAmazon(L) {
   // 매장은 브라우저 언어 설정의 나라(en-CA → .ca, es-AR → .com)로 고르고, 나라가 없으면 화면 언어로 고른다. 태그 없는 매장은 amazon.com 으로.
   var A = (CFG.aff && CFG.aff.amazon) || {};
   var navs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(function (x) { return String(x || '').toLowerCase(); });
-  var withReg = navs.filter(function (x) { return /^[a-z]{2,3}-([a-z]{2}|419)\b/.test(x); })[0] || '';
-  var nl = withReg.split('-')[0], rg = withReg.split('-')[1] || '';
+  // 주 언어(첫 번째)의 나라를 쓴다. 주 언어에 나라가 없으면 같은 언어의 나라 표기(fr → fr-FR)를 찾고, 그래도 없으면 언어로 나라를 짐작한다.
+  // (독일어 Firefox 기본값 'de, en-US, en' 에서 en-US 를 집어 미국 매장으로 가던 문제)
+  var RE = /^([a-z]{2,3})-([a-z]{2}|419)\b/, nl = (navs[0] || '').split('-')[0], m = RE.exec(navs[0] || '');
+  if (!m) navs.some(function (x) { var k = RE.exec(x); if (k && k[1] === nl) { m = k; return true; } return false; });
+  var rg = m ? m[2] : ({ de: 'de', fr: 'fr', it: 'it', es: 'es', pl: 'pl', nl: 'nl', sv: 'se', da: 'dk', fi: 'fi', nb: 'no', nn: 'no', no: 'no', el: 'gr', cs: 'cz', sk: 'sk', hu: 'hu', ro: 'ro', bg: 'bg', hr: 'hr', sl: 'si', et: 'ee', lv: 'lv', lt: 'lt' }[nl] || '');
   var BY = { gb: 'amazon.co.uk', ie: 'amazon.co.uk', au: 'amazon.com.au', nz: 'amazon.com.au', ca: 'amazon.ca', 'in': 'amazon.in', us: 'amazon.com', mx: 'amazon.com.mx', br: 'amazon.com.br',
     de: 'amazon.de', at: 'amazon.de', fr: 'amazon.fr', lu: 'amazon.fr', it: 'amazon.it', es: 'amazon.es', pt: 'amazon.es', nl: 'amazon.nl', pl: 'amazon.pl',
     ch: { fr: 'amazon.fr', it: 'amazon.it' }[nl] || 'amazon.de', be: nl === 'nl' ? 'amazon.nl' : 'amazon.fr', se: ['amazon.se', 'amazon.de'] };
