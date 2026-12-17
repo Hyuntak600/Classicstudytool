@@ -2130,4 +2130,13 @@
 "오답노트":"Fehler",
 "전체 ({0})":"Alle ({0})",
 "선택 삭제 ({0})":"Auswahl löschen ({0})",
-"AI 번역":"KI-Übersetzung"}
+"AI 번역":"KI-Übersetzung",
+"이 권 전체":"Ganzes Buch",
+"기본 그림":"Standardbild",
+"지금은 행 구간 그림이 이 권 전체 그림 대신 보여요.":"Statt des Bildes für das ganze Buch werden Bilder für Zeilenbereiche gezeigt.",
+"행 구간마다 다른 그림":"Bilder nach Zeilenbereich",
+"① 행 고르기":"① Zeilen wählen",
+"② 그림 고르기":"② Bild wählen",
+"올렸어요.":"Hochgeladen.",
+"저장하지 못했어요. 브라우저 저장 공간을 확인하세요.":"Speichern fehlgeschlagen. Prüfe den Browserspeicher.",
+"행 구간 그림을 지우고 이 권 전체에 걸까요?":"Bilder für Zeilenbereiche entfernen und dieses für das ganze Buch nutzen?"}

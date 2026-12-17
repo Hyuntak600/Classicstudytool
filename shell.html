@@ -10699,56 +10699,133 @@ window.addEventListener('resize', updateBgArt);
       '.ag-fold>.ag-fb{display:grid;gap:8px;padding:0 12px 12px}' +
       '.ag-msg{flex:1;min-width:0;font-size:12.5px;line-height:1.4;color:var(--text-sub)}' +
       '.ag-foot .ai-btn{flex:none}' +
-      '.ag-foot .ai-btn:disabled{opacity:.5;cursor:default}';
+      '.ag-foot .ai-btn:disabled{opacity:.5;cursor:default}' +
+      '.ap-card{max-width:560px}' +
+      '.ap-body{padding-top:4px}' +
+      '.ap-h{margin:4px 0 8px;font:600 12px var(--sans);letter-spacing:.04em;color:var(--text-sub)}' +
+      '.ap-note{margin:-2px 0 8px;font-size:12px;color:var(--text-sub)}' +
+      '.ap-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}' +
+      '.ap-grid-s{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}' +
+      '.ap-t{position:relative;min-width:0}' +
+      '.ap-b{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;width:100%;cursor:pointer;-webkit-tap-highlight-color:transparent}' +
+      '.ap-img{position:relative;display:block;aspect-ratio:3/2;border-radius:6px;overflow:hidden;background:var(--card-bg);box-shadow:inset 0 0 0 1px var(--border)}' +
+      '.ap-img img{display:block;width:100%;height:100%;object-fit:cover}' +
+      '.ap-none{background:repeating-linear-gradient(135deg,transparent 0 6px,color-mix(in srgb,var(--text-faint,#999) 18%,transparent) 6px 7px),var(--card-bg)}' +
+      '.ap-plus{display:flex;align-items:center;justify-content:center;font:300 24px var(--sans);color:var(--text-sub);box-shadow:inset 0 0 0 1px var(--border);background:transparent}' +
+      '.ap-l{display:block;font-size:11.5px;line-height:1.3;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+      '.ap-t.on .ap-img{box-shadow:0 0 0 2px var(--accent)}' +
+      '.ap-t.on .ap-l{color:var(--text-main);font-weight:600}' +
+      '.ap-t.on .ap-img::after{content:"✓";position:absolute;right:4px;top:4px;width:18px;height:18px;border-radius:50%;background:var(--accent);color:#fff;font:700 11px/18px var(--sans);text-align:center}' +
+      '.ap-b:focus-visible .ap-img{outline:2px solid var(--accent);outline-offset:2px}' +
+      '.ap-b:hover .ap-img img{filter:brightness(1.06)}' +
+      '.ap-file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}' +
+      '.ap-up:focus-within .ap-img{outline:2px solid var(--accent);outline-offset:2px}' +
+      '.ap-del{position:absolute;top:3px;left:3px;width:20px;height:20px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:10px;cursor:pointer;opacity:0;transition:opacity .12s}' +
+      '.ap-t:hover .ap-del,.ap-del:focus-visible{opacity:1}' +
+      '@media (hover:none){.ap-del{opacity:.85}}' +
+      '.ap-adv{margin-top:16px;border-top:1px solid var(--border)}' +
+      '.ap-adv>summary{display:flex;align-items:center;gap:6px;padding:12px 0 4px;cursor:pointer;list-style:none;font:600 13px var(--sans);color:var(--text-main)}' +
+      '.ap-adv>summary::-webkit-details-marker{display:none}' +
+      '.ap-adv>summary::after{content:"";margin-left:auto;width:7px;height:7px;border-right:1.5px solid var(--text-sub);border-bottom:1.5px solid var(--text-sub);transform:rotate(45deg);transition:transform .15s}' +
+      '.ap-adv[open]>summary::after{transform:rotate(-135deg)}' +
+      '.ap-n{min-width:18px;padding:0 5px;border-radius:9px;background:var(--accent-light);color:var(--accent-dark);font-size:11px;line-height:18px;text-align:center}' +
+      '.ap-advb{padding:6px 0 4px}' +
+      '.ap-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}' +
+      '.ap-mt{margin-top:14px}' +
+      '.ap-h2{font:600 12px var(--sans);color:var(--text-sub)}' +
+      '.ap-tools{display:flex;gap:10px}' +
+      '.ap-gs{display:grid;gap:6px;margin:14px 0 8px}' +
+      '.ap-g{display:flex;align-items:center;gap:8px;padding:6px 8px;border:1px solid var(--border);border-radius:8px}' +
+      '.ap-g img,.ap-gi{width:42px;height:28px;object-fit:cover;border-radius:4px;flex:none}' +
+      '.ap-gd{width:8px;height:8px;border-radius:50%;flex:none}' +
+      '.ap-gt{flex:1;min-width:0;font-size:12.5px;line-height:1.35;color:var(--text-main)}' +
+      '.ap-gt span{display:block;color:var(--text-sub);font-size:11.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+      '.ap-gx{position:static;opacity:.7;background:color-mix(in srgb,var(--text-faint,#999) 28%,transparent);color:var(--text-main)}' +
+      '.ap-msg{min-height:1.3em;margin:10px 0 0;font-size:12px;color:var(--text-sub)}' +
+      '.ap-msg:empty{min-height:0;margin:0}';
     document.head.appendChild(st);
   }
+  function curWhole(v) {   // 이 권 전체에 깔린 그림: 'off'(없음) · 'base'(처음 그림) · 그림 id
+    if (galleryOff[v]) return 'off';
+    const c = choice()[v]; if (c && artOf(c)) return c;
+    return BASE[v] && BASE[v].img ? 'base' : 'off';
+  }
+  // 2026-12-17 다시 짬: 위는 '이 권 전체' 그림 격자(누르면 바로 바뀜), 아래 접힌 칸에 '행 구간마다 다른 그림'
   function render() {
-    const v = document.body.dataset.bg, ch = choice(), cur = ch[v];
+    const v = document.body.dataset.bg;
     const body0 = ov.querySelector('.ai-body'), keep = body0 ? body0.scrollTop : 0;
+    const openAdv = !!ov.querySelector('#agAdv[open]');
     const secs = (secStore()[v] || []).slice().sort((p, q) => p.from - q.from);
     const name = typeof chLabel === 'function' ? chLabel(v) : v;
     const baseArt = BASE[v] && BASE[v].img ? BASE[v] : null;
-    const tOf = id => id === 'base' ? (baseArt && { src: baseArt.img, title: (baseArt.cap || '').replace(/<[^>]*>/g, ' ').trim().slice(0, 40) || '처음 그림' }) : artOf(id);
+    const capTitle = c => { const m = /<b>(.*?)<\/b>/.exec(c || ''); return m ? m[1].replace(/<[^>]*>/g, '') : ''; };
+    const tOf = id => id === 'base' ? (baseArt && { src: baseArt.img, title: capTitle(baseArt.cap) || SJ_t('기본 그림') }) : artOf(id);
     const artIds = []; secs.forEach(q => { if (artIds.indexOf(q.art) < 0) artIds.push(q.art); });
     const hueOf = id => { const i = artIds.indexOf(id); return i < 0 ? -1 : (i * 67 + 30) % 360; };
-    if (sel.art && !artOf(sel.art)) sel.art = null;
+    if (sel.art && !tOf(sel.art)) sel.art = null;
+    const whole = curWhole(v);
+    let items = PRESETS.map(p => artOf('p:' + p.id)).concat(lib.map(a => artOf(a.id))).filter(Boolean);
+    if (baseArt) items = [{ id: 'base', src: baseArt.img, title: capTitle(baseArt.cap) || SJ_t('기본 그림'), preset: true, base: true }].concat(items.filter(t => t.src !== baseArt.img));
+    const tile = (t, on, act) => '<div class="ap-t' + (on ? ' on' : '') + '">' +
+      '<button type="button" class="ap-b" data-a="' + act + '" data-id="' + esc(t.id) + '" aria-pressed="' + on + '" title="' + esc(t.title) + '">' +
+      '<span class="ap-img"><img src="' + esc(t.src) + '" alt="" loading="lazy" onerror="this.closest(\'.ap-t\').remove()"></span>' +
+      '<span class="ap-l">' + esc(t.title) + '</span></button>' +
+      (act === 'whole' && !t.preset ? '<button type="button" class="ap-del" data-a="del" data-id="' + esc(t.id) + '" aria-label="' + esc(SJ_t('삭제')) + '">✕</button>' : '') + '</div>';
+    const offTile = '<div class="ap-t' + (whole === 'off' ? ' on' : '') + '"><button type="button" class="ap-b" data-a="whole" data-id="off" aria-pressed="' + (whole === 'off') + '">' +
+      '<span class="ap-img ap-none" aria-hidden="true"></span><span class="ap-l">' + SJ_t('없음') + '</span></button></div>';
+    const upTile = '<div class="ap-t"><label class="ap-b ap-up"><input type="file" id="artFile" accept="image/*" class="ap-file">' +
+      '<span class="ap-img ap-plus" aria-hidden="true">+</span><span class="ap-l">' + SJ_t('새 그림 올리기') + '</span></label></div>';
+    const grid = offTile + items.map(t => tile(t, whole === t.id, 'whole')).join('') + upTile;
     const cells = nums.map(n => { const q = secs.find(x => n >= x.from && n <= x.to);
-      return '<button type="button" class="ag-c' + (q ? ' has' : '') + '" data-a="cell" data-n="' + n + '"' + (q ? ' style="--h:' + hueOf(q.art) + '"' : '') + ' aria-label="' + n + '행' + (q ? ' · 그림 있음' : '') + '">' + n + '</button>'; }).join('');
+      return '<button type="button" class="ag-c' + (q ? ' has' : '') + '" data-a="cell" data-n="' + n + '"' + (q ? ' style="--h:' + hueOf(q.art) + '"' : '') + ' aria-label="' + n + '"' + '>' + n + '</button>'; }).join('');
     const groups = artIds.map(id => { const rs = secs.filter(q => q.art === id), t = tOf(id), h = hueOf(id);
-      return '<div style="display:flex;align-items:center;gap:10px;border:1px solid var(--border);border-radius:10px;padding:6px 8px;background:var(--bg)">' +
-        '<span style="width:10px;height:10px;border-radius:50%;flex:none;background:hsl(' + h + ' 60% 40%)"></span>' +
-        (t ? '<img src="' + t.src + '" alt="" style="width:54px;height:38px;object-fit:cover;border-radius:6px;flex:none">' : '<span style="width:54px;height:38px;flex:none"></span>') +
-        '<span style="flex:1;min-width:0;font-size:13px;line-height:1.4;color:var(--text-main)"><b>' + SJ_f('{0}행째', rs.map(rtxt).join(', ')) + '</b><br><span style="color:var(--text-sub);font-size:12px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + esc(t ? t.title : '') + '</span></span>' +
-        '<button type="button" data-a="artdel" data-id="' + esc(id) + '" aria-label="이 그림이 걸린 행 모두 지우기" style="width:26px;height:26px;border:0;border-radius:50%;cursor:pointer;background:color-mix(in srgb,var(--text-faint) 22%,transparent);color:var(--text-sub);font-size:11px;flex:none">✕</button></div>'; }).join('');
-    const items = PRESETS.map(p => artOf('p:' + p.id)).concat(lib.map(a => artOf(a.id))).filter(Boolean);
-    const tiles = items.map(t => { const on = sel.art === t.id, h = hueOf(t.id);
-      return '<div class="ag-pic' + (on ? ' on' : '') + '" data-id="' + esc(t.id) + '">' +
-        '<button type="button" class="ag-pb" data-a="pick" data-id="' + esc(t.id) + '" aria-pressed="' + on + '"><img src="' + esc(t.src) + '" alt="" onerror="this.closest(\'.ag-pic\').remove()"><span class="ag-pt">' + esc(t.title) + '</span></button>' +
-        '<span class="ag-ck">✓ 선택됨</span>' +
-        (h >= 0 ? '<span class="ag-dot" style="background:hsl(' + h + ' 60% 40%)" title="이 권에 걸려 있어요"></span>' : '') +
-        (t.preset ? '' : '<button type="button" class="ag-pd" data-a="del" data-id="' + esc(t.id) + '" aria-label="삭제">✕</button>') + '</div>'; }).join('');
+      return '<div class="ap-g"><span class="ap-gd" style="background:hsl(' + h + ' 60% 40%)"></span>' +
+        (t ? '<img src="' + esc(t.src) + '" alt="">' : '<span class="ap-gi"></span>') +
+        '<span class="ap-gt"><b>' + SJ_f('{0}행째', rs.map(rtxt).join(', ')) + '</b>' + (t ? '<span>' + esc(t.title) + '</span>' : '') + '</span>' +
+        '<button type="button" class="ap-del ap-gx" data-a="artdel" data-id="' + esc(id) + '" aria-label="' + esc(SJ_t('삭제')) + '">✕</button></div>'; }).join('');
+    const pickRow = items.map(t => tile(t, sel.art === t.id, 'pick')).join('');
     ov.querySelector('.ai-card').innerHTML =
-      '<div class="ai-head"><h2>' + SJ_t('배경 그림') + ' · ' + esc(SJ_t(name)) + '</h2><button type="button" class="ai-x" data-a="x" aria-label="닫기">✕</button></div>' +
-      '<div class="ai-body">' +
-      '<div class="ai-words-head"><span>① 그림을 걸 행 고르기</span><span class="ai-words-tools"><button type="button" class="ai-link" data-a="rclear">선택 해제</button><button type="button" class="ai-link ai-danger" data-a="erase">고른 행 그림 지우기</button></span></div>' +
-      '<p class="ag-hint" id="agHint"></p><div class="ag-chips" id="agChips"></div>' +
-      (nums.length ? '<div class="ag-grid">' + cells + '</div>' : '<p class="ai-empty">이 권의 행 목록을 불러오지 못했어요. 본문을 한 번 연 뒤 다시 시도해 주세요.</p>') +
-      '<div class="ag-key"><span><i style="background:var(--card-bg);border:1.5px solid var(--border)"></i>그림 없음</span><span><i style="background:hsl(40 55% 52% / .45);border:1.5px solid hsl(40 55% 42%)"></i>그림 있음 (그림마다 다른 색)</span><span><i style="background:var(--accent)"></i>고른 행</span></div>' +
-      (!secs.length && GALLERY[v] ? '<p class="ag-hint">지금은 이 권 전체에 그림이 깔려 있어요. 행을 골라 걸면 고른 행에만 깔려요.</p>' : '') +
-      '<div class="ag-sec"><div class="ai-words-head"><span>② 걸 그림 고르기</span></div>' +
-      '<div class="ag-lib">' + tiles + '</div>' +
-      '<details class="ag-fold" id="agNew"><summary>' + SJ_t('새 그림 올리기') + '</summary><div class="ag-fb">' +
-        '<label class="ai-f"><span>그림 파일</span><input type="file" id="artFile" accept="image/*"></label>' +
-        '<label class="ai-f"><span>제목</span><input id="artTitle" type="text" placeholder="예: 헥토르와 안드로마케의 작별"></label>' +
-        '<label class="ai-f"><span>작가 · 연도 · 출처 (선택)</span><input id="artBy" type="text" placeholder="예: 앵그르 · 1811 · Wikimedia Commons"></label>' +
-        '<div class="ai-qsend"><button type="button" class="ai-btn" data-a="up">올리고 선택하기</button></div></div></details></div>' +
-      ((secs.length || cur) ? '<details class="ag-fold"><summary>' + SJ_t('이 권에 걸린 그림 관리') + (artIds.length ? ' (' + artIds.length + ')' : '') + '</summary><div class="ag-fb">' +
-        (groups ? '<div style="display:grid;gap:8px">' + groups + '</div>' : '') +
-        '<div><button type="button" class="ai-link ai-danger" data-a="def">모두 지우고 처음 상태로</button></div></div></details>' : '') +
-      '</div>' +
-      '<div class="ai-foot ag-foot"><span class="ag-msg" id="artMsg"></span><button type="button" class="ai-btn ai-primary" data-a="apply" id="agApply" disabled></button></div>';
+      '<div class="ai-head"><h2>' + SJ_t('배경 그림') + ' · ' + esc(SJ_t(name)) + '</h2><button type="button" class="ai-x" data-a="x" aria-label="' + esc(SJ_t('닫기')) + '">✕</button></div>' +
+      '<div class="ai-body ap-body">' +
+      '<h3 class="ap-h">' + SJ_t('이 권 전체') + '</h3>' +
+      (secs.length ? '<p class="ap-note">' + SJ_t('지금은 행 구간 그림이 이 권 전체 그림 대신 보여요.') + '</p>' : '') +
+      '<div class="ap-grid" role="group">' + grid + '</div>' +
+      '<details class="ap-adv" id="agAdv"' + (openAdv || sel.ranges.length || sel.pend != null ? ' open' : '') + '><summary>' + SJ_t('행 구간마다 다른 그림') + (artIds.length ? ' <span class="ap-n">' + artIds.length + '</span>' : '') + '</summary><div class="ap-advb">' +
+        '<div class="ap-row"><span class="ap-h2">' + SJ_t('① 행 고르기') + '</span><span class="ap-tools"><button type="button" class="ai-link" data-a="rclear">' + SJ_t('선택 해제') + '</button><button type="button" class="ai-link ai-danger" data-a="erase">' + SJ_t('고른 행 그림 지우기') + '</button></span></div>' +
+        '<p class="ag-hint" id="agHint"></p><div class="ag-chips" id="agChips"></div>' +
+        (nums.length ? '<div class="ag-grid">' + cells + '</div>' : '<p class="ai-empty">' + SJ_t('이 권의 행 목록을 불러오지 못했어요. 본문을 한 번 연 뒤 다시 시도해 주세요.') + '</p>') +
+        '<div class="ap-row ap-mt"><span class="ap-h2">' + SJ_t('② 그림 고르기') + '</span></div>' +
+        '<div class="ap-grid ap-grid-s">' + pickRow + '</div>' +
+        '<div class="ap-row ap-mt"><button type="button" class="ai-btn ai-primary" data-a="apply" id="agApply" disabled></button></div>' +
+        (groups ? '<div class="ap-gs">' + groups + '</div><button type="button" class="ai-link ai-danger" data-a="def">' + SJ_t('모두 지우고 처음 상태로') + '</button>' : '') +
+      '</div></details>' +
+      '<p class="ap-msg" id="artMsg" role="status" aria-live="polite"></p>' +
+      '</div>';
     refreshSel();
     const nb = ov.querySelector('.ai-body'); if (nb) nb.scrollTop = keep;
+  }
+  async function upload(f) {   // 그림 파일을 올리고 이 권 전체 그림으로 건다 (제목은 파일 이름)
+    say(SJ_t('저장하는 중…'));
+    try {
+      const blob = await shrink(f), id = 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      const rec = { id, blob, at: Date.now(), title: String(f.name || '').replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ').trim().slice(0, 60), by: '', src: '' };
+      await tx('readwrite', s => s.put(rec)); await reload();
+      setWhole(document.body.dataset.bg, id); say(SJ_t('올렸어요.'));
+    } catch (err) { say(SJ_t('저장하지 못했어요. 브라우저 저장 공간을 확인하세요.')); }
+  }
+  function setWhole(v, id) {   // 이 권 전체 그림 바꾸기 ('off' = 배경 끄기, 'base' = 처음 그림)
+    const ch = choice(), st = secStore();
+    if (st[v] && st[v].length) {   // 구간 그림이 있으면 권 전체 그림이 가려지므로, 지우고 걸지 먼저 묻는다
+      if (!confirm(SJ_t('행 구간 그림을 지우고 이 권 전체에 걸까요?'))) return;
+      delete st[v]; setSecStore(st); sel.ranges = []; sel.pend = null;
+    }
+    if (id === 'off') { galleryOff[v] = 1; }
+    else {
+      delete galleryOff[v];
+      if (id === 'base') delete ch[v]; else ch[v] = id;
+    }
+    try { localStorage.setItem('galleryBg', JSON.stringify(galleryOff)); } catch (x) {}
+    setChoice(ch); apply(); render();
   }
   const say = t => { const m = ov && ov.querySelector('#artMsg'); if (m) m.textContent = t; };
   const inSel = n => sel.ranges.some(r => n >= r[0] && n <= r[1]);
@@ -10774,7 +10851,7 @@ window.addEventListener('resize', updateBgArt);
   }
   function refreshPics() {   // 그림 목록의 ‘선택됨’ 표시만 갱신
     if (!ov) return;
-    ov.querySelectorAll('.ag-pic').forEach(d => { const on = d.dataset.id === sel.art; d.classList.toggle('on', on); const b = d.querySelector('.ag-pb'); if (b) b.setAttribute('aria-pressed', on); });
+    ov.querySelectorAll('[data-a="pick"]').forEach(b => { const on = b.dataset.id === sel.art; b.setAttribute('aria-pressed', on); b.parentNode.classList.toggle('on', on); });
   }
   function addRange(f, t) {   // 겹치거나 맞닿은 구간은 하나로 합친다
     const all = sel.ranges.concat([[f, t]]).sort((p, q) => p[0] - q[0]), out = [];
@@ -10823,6 +10900,7 @@ window.addEventListener('resize', updateBgArt);
     }
     if (a === 'rdel') { sel.ranges.splice(+b.dataset.i, 1); return refreshSel(); }
     if (a === 'rclear') { sel.ranges = []; sel.pend = null; say(''); return refreshSel(); }
+    if (a === 'whole') { say(''); return setWhole(v, b.dataset.id); }
     if (a === 'pick') { sel.art = sel.art === b.dataset.id ? null : b.dataset.id; say(''); refreshPics(); return refreshSel(); }
     if (a === 'apply') return void paintRanges(sel.art);
     if (a === 'erase') {
@@ -10875,7 +10953,8 @@ window.addEventListener('resize', updateBgArt);
     injectCss(); sel.ranges = []; sel.pend = null; sel.art = null;
     await Promise.all([reload(), loadNums()]);
     ov = document.createElement('div'); ov.className = 'ai-overlay show'; ov.setAttribute('role', 'dialog');
-    ov.innerHTML = '<div class="ai-card"></div>'; ov.addEventListener('click', act);
+    ov.innerHTML = '<div class="ai-card ap-card"></div>'; ov.addEventListener('click', act);
+    ov.addEventListener('change', e => { if (e.target.id === 'artFile' && e.target.files[0]) upload(e.target.files[0]); });
     document.body.appendChild(ov); document.addEventListener('keydown', onKey, true); render();
   };
   try {   // 예전 ‘그림 바꾸기’로 고른 그림은 이 설정의 권 전체 그림으로 옮긴다
