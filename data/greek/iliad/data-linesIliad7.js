@@ -21,7 +21,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "g": "εἰπὼν",
         "pos": "동사(분사)",
         "lemma": "λέγω",
-        "principalParts": "λέγω – λέξω – ἔλεξα (또チ εἶπον) – εἴρηκα – εἴρημαι – ἐρρέθην",
+        "principalParts": "λέγω – λέξω – ἔλεξα (또는 εἶπον) – εἴρηκα – εἴρημαι – ἐρρέθην",
         "parse": "aor.act.part.sg.nom.m.",
         "gloss_kr": "말하다, 이르다",
         "gloss_en": "having spoken",
@@ -4715,7 +4715,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "gloss_en": "Agamemnon",
         "syntax": "LFG f-구조에서 Ἀγαμέμνων는 주절의 [PRED 'Ἀγαμέμνων', SUBJ, CASE nom, θ-ROLE AGENT] 논항이다. c-구조상 [Spec,TP]에 위치한다.",
         "background": "아카이아 연합군의 총사령관으로서 헥토르의 행동에 호응하여 자신의 군대를 통제하는 권위를 발휘한다.",
-        "etymology": "ἄγαν ('매우')와 μéδομαι ('생각하다, 지배하다')의 합성어로, PIE 어근 *med-에 기반한다. Beekes(EDG) 참조."
+        "etymology": "ἄγαν ('매우')와 μέδομαι ('생각하다, 지배하다')의 합성어로, PIE 어근 *med-에 기반한다. Beekes(EDG) 참조."
       },
       {
         "g": "εἷσεν",
@@ -7903,7 +7903,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "pos": "동사",
         "lemma": "ἀνίστημι",
         "root": "stah₂",
-        "principalParts": "ἀνίστημι – ἀναστήσω – ἀνέστησα – ἀνέστηκα – ἀνέσταμαι – ἀνestḣthēn",
+        "principalParts": "ἀνίστημι – ἀναστήσω – ἀνέστησα – ἀνέστηκα – ἀνέσταμαι – ἀνεστάθην",
         "parse": "3rd.sg.impf.ind.mid. (or act. intransitive)",
         "gloss_kr": "그는 일어섰다",
         "gloss_en": "he stood up, he rose",
@@ -8566,7 +8566,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "sg.gen.f.",
         "gloss_kr": "승리의",
         "gloss_en": "of victory",
-        "syntax": "LFG f-구조에서 νίκης는 뒤의 명사 pείρατ᾽를 수식하는 소유격 한정사구로 [SPEC [PRED 'νίκη', CASE gen, θ-ROLE POSSESSOR]]로 분석된다. 생성문법에서는 [DP [D' pείρατ᾽ [NP νίκης]]] 속성 위치에 병합된다.",
+        "syntax": "LFG f-구조에서 νίκης는 뒤의 명사 πείρατ᾽를 수식하는 소유격 한정사구로 [SPEC [PRED 'νίκη', CASE gen, θ-ROLE POSSESSOR]]로 분석된다. 생성문법에서는 [DP [D' πείρατ᾽ [NP νίκης]]] 속성 위치에 병합된다.",
         "background": "전쟁에서 승패를 가르는 결정적 성과인 '승리'를 실체화하여, 그것이 인간의 무력만으로 좌우되는 것이 아님을 시사한다.",
         "etymology": "PIE 어근에서 유래한 명사로, 동계어로 고대 슬라브어 nika('승리') 등이 논의된다. 그리스 신화 속 승리의 여신 니케(Nike)의 이름의 원천이기도 하다."
       },
@@ -8639,7 +8639,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "adv.",
         "gloss_kr": "이렇게, 이와 같이",
         "gloss_en": "thus, so",
-        "syntax": "LFG 관점에서 ὣς는 전행의 발화 내용을 가리키는 지시부사로 주절 전체의 ADJUNCT 기능을 수행하며, f-구조상 [ADJUNCT [PRED 'ὡς', OBL-TYPE manner]]로 표시된다. 생성문법적으로 이 부사어는 [VP [AdvP ὣς] [V' каτεδύσετο ...]] 구조에서 부가어로 병합되며, 담화 정보구조상 이전 발화와의 인과적·사건적 연속성을 지시하는 회고적 직시어(retrospective deictic)로 기능한다.",
+        "syntax": "LFG 관점에서 ὣς는 전행의 발화 내용을 가리키는 지시부사로 주절 전체의 ADJUNCT 기능을 수행하며, f-구조상 [ADJUNCT [PRED 'ὡς', OBL-TYPE manner]]로 표시된다. 생성문법적으로 이 부사어는 [VP [AdvP ὣς] [V' κατεδύσετο ...]] 구조에서 부가어로 병합되며, 담화 정보구조상 이전 발화와의 인과적·사건적 연속성을 지시하는 회고적 직시어(retrospective deictic)로 기능한다.",
         "background": "이 행은 헥토르와의 일대결투를 자원하여 무장을 갖추는 메넬라오스의 긴장된 행동을 묘사하며, 호메로스 서사시에서 영웅들이 전투에 임할 때 거치는 전형적인 무장 장착(armuing scene)의 국면을 보여준다. ὣς라는 지시부사는 앞서 아가멤논의 만류와 메넬라오스의 결연한 대답을 매듭짓고 곧바로 물리적 행동으로 장면을 전환하는 극적 장치로 작용한다.",
         "etymology": "PIE 재구형 *swé-s('이와 같이', *swé 대명사 어근에 부사 접미사 *-s 결합)에서 유래하며, 후두음이론상 직접적인 후두음 성분은 재구되지 않는다. 동계어로 산스크리트어 svá(자신의) 및 라틴어 suus와 어원적 친족 관계를 갖는다. 그리스어 내부에서 ὡς는 양태·비교·결과를 나타내는 다기능 부사 및 접속사로 의미가 크게 확장되었다. 현대 그리스어에서도 유사한 지시적 용법의 부사 형태가 고전어 계승 양상으로 남아 있다."
       },
@@ -9423,7 +9423,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "sg.acc.m.",
         "gloss_kr": "그를",
         "gloss_en": "whom",
-        "syntax": "LFG f-구조에서 `τόν`은 관계절의 목적어(OBJ)이며, [PRED 'ὅς', CASE acc]로 분석된다. 생성문법적으로는 [CP [DP tόν] [IP ...]]와 같이 관계대명사가 문두로 이동한 구조를 가진다.",
+        "syntax": "LFG f-구조에서 `τόν`은 관계절의 목적어(OBJ)이며, [PRED 'ὅς', CASE acc]로 분석된다. 생성문법적으로는 [CP [DP τόν] [IP ...]]와 같이 관계대명사가 문두로 이동한 구조를 가진다.",
         "background": "헥토르를 지칭하는 관계대명사로, 그에 대한 다른 이들의 평가를 이어간다.",
         "etymology": "PIE *so/to-('그')에서 유래한다. Beekes(EDG)는 이 대명사가 그리스어에서 관계대명사로 발전했음을 설명한다. 현대 그리스어 *τον*으로 이어진다."
       },
@@ -12704,7 +12704,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "gloss_en": "best men, chieftains",
         "syntax": "LFG f-구조에서 προκαλίζετο 동사의 직접목적어 OBJ [PRED 'ἄριστος', CASE acc]로 기능한다.",
         "background": "그리스군의 핵심 영웅들을 지칭하며, 그들의 자존심을 자극하는 도발 대상이다.",
-        "etymology": "PIE *h₂ فروش- 형태의 최상급 접미사와 결합된 형용사로, 탁월함을 뜻한다(Chantraine, DELG)."
+        "etymology": "PIE 최상급 접미사와 결합된 형용사로, 탁월함을 뜻한다(Chantraine, DELG)."
       }
     ]
   },
@@ -14050,7 +14050,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "gloss_en": "of Idomeneus",
         "syntax": "LFG f-구조에서 Ἰδομενῆος는 소유 속격으로서 앞의 ὀπάων를 수식하며, [PRED 'Ἰδομενεύς', CASE gen, θ-ROLE POSS] AVM으로 분석된다. 생성문법적으로 명사구 내 [Spec,NP] 위치에서 소속 관계를 나타낸다.",
         "background": "메리오네스가 독립된 영웅이면서도 이도메네우스와 긴밀하게 결합된 종자이자 부관임을 명시하는 소유격 수식어다.",
-        "etymology": "Ἰδομενεύς의 호메로스식 장모음 속격형(-ῆος < *-eος). (위 165행 'Ἰδομενεὺς' 항목 참조)."
+        "etymology": "Ἰδομενεύς의 호메로스식 장모음 속격형(-ῆος < *-εος). (위 165행 'Ἰδομενεὺς' 항목 참조)."
       }
     ]
   },
@@ -14990,7 +14990,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "pl.dat.m. (Homeric dative plural)",
         "gloss_kr": "신들에게",
         "gloss_en": "to the gods",
-        "syntax": "LFG f-구조에서 θεοῖσι(호메로스식 여격 복수 어미 -οισι)는 간접 목적어 OBL/OBJ_GOAL로, [PRED 'θεός', CASE dat, θ-ROLE GOาล/RECIPIENT]로 분석된다.",
+        "syntax": "LFG f-구조에서 θεοῖσι(호메로스식 여격 복수 어미 -οισι)는 간접 목적어 OBL/OBJ_GOAL로, [PRED 'θεός', CASE dat, θ-ROLE GOAL/RECIPIENT]로 분석된다.",
         "background": "기도의 수신자인 신들을 향해 아카이오이 군사들이 전적으로 의존하고 있음을 보여준다. 영웅들의 결투 배후에 올림포스 신들의 개입과 의지가 작용함을 암시한다.",
         "etymology": "PIE *dhes-('신성한 것')에서 유래하며, 라틴어 festus('축제의')와 동계어이다. Beekes(EDG)는 인도유럽어 종교 어휘의 오랜 역사를 확인한다. 현대 그리스어 theós(θεός)로 이어져 '하나님, 신'을 뜻한다."
       },
@@ -15345,7 +15345,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "g": "πάλλεν",
         "pos": "동사",
         "lemma": "πάλλω",
-        "principalParts": "παλῶ – ἔπηλα – πέπαλκα – πέπalμαι – ἐπάλθην",
+        "principalParts": "παλῶ – ἔπηλα – πέπαλκα – πέπαλμαι – ἐπάλθην",
         "parse": "3rd.sg.impf.ind.act.",
         "gloss_kr": "흔들었다",
         "gloss_en": "shook",
@@ -15429,7 +15429,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "g": "ἔθορε",
         "pos": "동사",
         "lemma": "θρῴσκω",
-        "principalParts": "θoroῦμαι – ἔθορον – τέθορα – (미상) – (미상)",
+        "principalParts": "θοροῦμαι – ἔθορον – τέθορα – (미상) – (미상)",
         "parse": "3rd.sg.aor.ind.act.",
         "gloss_kr": "뛰어올랐다, 튀어나왔다",
         "gloss_en": "sprang out, leapt forth",
@@ -16386,7 +16386,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "gloss_en": "think, expect, imagine",
         "syntax": "LFG f-구조에서 δοκέω는 주절의 정동사로 [PRED 'δοκέω<SUBJ,XCOMP>', SUBJ [PRED 'pro', CASE nom], XCOMP [INF]] 구조를 지배한다. 생성문법적으로 상승 동사(raising verb) 성격을 지녀, 주어 pro는 기저에서 상위 절의 주제 논항으로 병합된다.",
         "background": "자신의 승리를 단순한 망상이 아니라 냉철한 기대이자 확신으로 규정하는 심리적 표현이다.",
-        "etymology": "PIE *dek-('받아들이다, 기대하다') 어근에서 파생되었으며, Beekes(EDG)는 명사 δόξα('의견, 영광')와의 밀접한 어원적 연관을 지적한다. 라틴어 decere('어울리다')와 동계어이며, 현대 그리스어 δοκῶ/δοκَر 의 어원으로 이어진다."
+        "etymology": "PIE *dek-('받아들이다, 기대하다') 어근에서 파생되었으며, Beekes(EDG)는 명사 δόξα('의견, 영광')와의 밀접한 어원적 연관을 지적한다. 라틴어 decere('어울리다')와 동계어이며, 현대 그리스어 δοκῶ의 어원으로 이어진다."
       },
       {
         "g": "νικησέμεν",
@@ -18845,7 +18845,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "gloss_en": "bearing, carrying",
         "syntax": "LFG f-구조에서 주어 Αἴας를 부가적으로 수식하는 동시상황 분사구 [ADJUNCT-PARTICIPLE]로, [PRED 'φέρω<SUBJ,OBJ>', SUBJ 아이아스, OBJ σάκος]이다. 생성문법상 [VP [DP σάκος] φέρων] 형태의 비정형 분사구다.",
         "background": "거대한 방패를 손에 들고 전진하는 아이아스의 압도적인 신체적 위용과 무장 상태를 시각적으로 선명하게 부각한다.",
-        "etymology": "① PIE *bher-('나르다, 지참하다')에서 유래한다. ② 산스크리트어 bharati, 라틴어 ferre, 영어 bear와 동계이다. ③ 물건을 '나르다, 지니다'라는 원뜻이 인도유럽어군 전반에 걸쳐 공통으로 보존된다. ④ 현대 그리스어 phero / fernó 계통의 조상 격인 핵심 어근이다. Beekes(EDG)는 این PIE 기본 어근의 보존력을 강조한다."
+        "etymology": "① PIE *bher-('나르다, 지참하다')에서 유래한다. ② 산스크리트어 bharati, 라틴어 ferre, 영어 bear와 동계이다. ③ 물건을 '나르다, 지니다'라는 원뜻이 인도유럽어군 전반에 걸쳐 공통으로 보존된다. ④ 현대 그리스어 phero / fernó 계통의 조상 격인 핵심 어근이다. Beekes(EDG)는 이 PIE 기본 어근의 보존력을 강조한다."
       },
       {
         "g": "σάκος",
@@ -19445,7 +19445,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "2nd.sg.fut.ind.mid.(act. meaning)",
         "gloss_kr": "너는 알게 되리라",
         "gloss_en": "you will know",
-        "syntax": "LFG f-구조에서 εἴσεαι는 주절의 PRED이며 [PRED 'οἶδα<SUBJ,OBJ>', SUBJ [PRED 'Ἕκτωρ', CASE nom], OBJ [PRED 'оἰόθεν ...']]로 표기된다. 생성문법적으로 미래 시제 어미와 중간태 형태소(-σ- + -εαι)가 결합하여 미래의 확실한 앎을 예언하는 구구조를 형성한다. θ-역할 배정에서 헥토르는 경험자(experiencer)가 된다.",
+        "syntax": "LFG f-구조에서 εἴσεαι는 주절의 PRED이며 [PRED 'οἶδα<SUBJ,OBJ>', SUBJ [PRED 'Ἕκτωρ', CASE nom], OBJ [PRED 'οἰόθεν ...']]로 표기된다. 생성문법적으로 미래 시제 어미와 중간태 형태소(-σ- + -εαι)가 결합하여 미래의 확실한 앎을 예언하는 구구조를 형성한다. θ-역할 배정에서 헥토르는 경험자(experiencer)가 된다.",
         "background": "상대방의 오만을 꺾고 진정한 실력자를 직접 체험하게 될 것이라는 경고의 메시지다.",
         "etymology": "PIE *weyd-('보다, 알다')에 소급하며 후두음 자질은 없다. 산스크리트어 veda, 라틴어 video, 영어 wit와 동계어다. 완료형 어간에서 의미가 파생되어 '알다'의 뜻을 지니는 대표적 동사로, 현대 그리스어 είδον/ξέρω의 어원적 기층이다."
       },
@@ -23474,7 +23474,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "gloss_en": "of men",
         "syntax": "LFG f-구조에서 속격 명사로 전령들의 관할 범위가 인간 세계 전반에 미침을 나타내며, [PRED 'ἀνήρ', CASE gen]으로 분석된다. 생성문법상 속격 보어로 투영된다.",
         "background": "신들(제우스)과 대비되는 인간(ἀνδρῶν)의 이원론적 구도를 형성하며, 영웅들의 싸움이 인간 전체의 비극으로 이어지는 국면을 환기한다.",
-        "etymology": "PIE *h₂َنر-/*h₂nér-('사람, 영웅')에서 유래하며, 산스크리트어 nar-와 동계어이다. Beekes(EDG)는 호메로스 형태의 자음 교체 양상을 분석한다."
+        "etymology": "PIE *h₂nér-('사람, 영웅')에서 유래하며, 산스크리트어 nar-와 동계어이다. Beekes(EDG)는 호메로스 형태의 자음 교체 양상을 분석한다."
       }
     ]
   },
@@ -23613,7 +23613,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
       {
         "g": "Ἰδαῖος",
         "pos": "명사",
-        "lemma": "Ἰδαῖos, Ἰδαίου, ὁ",
+        "lemma": "Ἰδαῖος, Ἰδαίου, ὁ",
         "parse": "sg.nom.m.",
         "gloss_kr": "이다이오스",
         "gloss_en": "Idaeus",
@@ -24432,7 +24432,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "sg.dat.f. (relative adverbial use)",
         "gloss_kr": "어디로, 어떤 방식으로",
         "gloss_en": "in which way, as",
-        "syntax": "LFG f-구조에서 이 관계사는 부사적 관계절을 이끌며 [PRED 'ὅς', CASE dat, FUNCTION relative-locative]로 표상된다. 생성문법의 관계절 투사(RelClause) 분석에 따르면 [CP [Spec ᾗᵢ] [C' ... [TP oὗτος πείσομαι tᵢ]]] 형태의 이동 구문을 형성하여 상대방이 이끄는 방식 그대로 따르겠다는 양태적 조건을 설정한다.",
+        "syntax": "LFG f-구조에서 이 관계사는 부사적 관계절을 이끌며 [PRED 'ὅς', CASE dat, FUNCTION relative-locative]로 표상된다. 생성문법의 관계절 투사(RelClause) 분석에 따르면 [CP [Spec ᾗᵢ] [C' ... [TP οὗτος πείσομαι tᵢ]]] 형태의 이동 구문을 형성하여 상대방이 이끄는 방식 그대로 따르겠다는 양태적 조건을 설정한다.",
         "background": "상대방이 제시하는 방식이나 규칙에 전적으로 따르겠다는 공정하고도 당당한 영웅적 승부사의 태도를 드러내는 관계부사적 용법이다.",
         "etymology": "① PIE 관계대명사 재구형 *yo-('어느, 저', e급)에서 직계로 유래한다. ② 산스크리트어 ya- 및 고대 슬라브어 계열 관계대명사와 완벽하게 일치하는 인도유럽어 공통 유산이다. ③ 여격 단수 여성형이 장소·방식 관계부사로 고착화되었다. ④ 현대 그리스어 관계대명사 및 접속사 체계의 시원 격인 형태다."
       },
@@ -25102,7 +25102,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "gloss_en": "to obey, to yield to",
         "syntax": "LFG 관점에서 이 부정사구는 형용사 ἀγαθὸν의 보어(XCOMP)로 기능하며 [PRED 'πείθω<SUBJ,OBJ>', SUBJ (PRO), OBJ νυκτὶ]로 분석된다. 생성문법적으로 통제구조(control structure)를 이루며, 무명 주어 PRO가 상위 비인칭 구문의 논항과 일치한다: [TP ἀγαθὸν [vP PRO νυκτὶ πιθέσθαι t ]].",
         "background": "이성적인 판단에 따라 충고나 자연의 섭리(밤)에 굴복하는 미덕을 뜻한다. 호메로스 서사시에서 영웅들이 지녀야 할 유연성과 신중함을 대변하는 핵심 동사이다.",
-        "etymology": "PIE 어근 *bheidh-('믿다, 신뢰하다, 설득하다', e급 어간)에 소급한다. 동계어로 라틴어 fīdō, 게르مان어파의 영어 bide 등이 있다. Chantraine(DELG)은 이 어근이 어형에 따라 능동과 중간태에서 의미 분화를 겪었음을 지적한다. 현대 그리스어 πείθω(설득하다)로 이어진다."
+        "etymology": "PIE 어근 *bheidh-('믿다, 신뢰하다, 설득하다', e급 어간)에 소급한다. 동계어로 라틴어 fīdō, 게르만어파의 영어 bide 등이 있다. Chantraine(DELG)은 이 어근이 어형에 따라 능동과 중간태에서 의미 분화를 겪었음을 지적한다. 현대 그리스어 πείθω(설득하다)로 이어진다."
       }
     ]
   },
@@ -25208,7 +25208,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
       {
         "g": "σούς",
         "pos": "형용사",
-        "lemma": "σόs, σή, σόν",
+        "lemma": "σός, σή, σόν",
         "parse": "pl.acc.m.",
         "gloss_kr": "그대의, 너의",
         "gloss_en": "your",
@@ -25734,7 +25734,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
       {
         "g": "ἐμαρνάσθην",
         "pos": "동사",
-        "lemma": "μαίνομαι / μαρνَμαι (또는 μαρναίομαι)",
+        "lemma": "μάρναμαι",
         "principalParts": "(미상) – (미상) – (미상) – (미상) – (미상) – ἐμαρνάσθην",
         "parse": "3rd.du.impf.ind.mid/pass. (or aor.)",
         "gloss_kr": "두 사람이 싸웠다",
@@ -28829,7 +28829,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
       {
         "g": "εἶλαρ",
         "pos": "명사",
-        "lemma": "εἶλαρ, εἱλάρṏς / εἱλᾰ́τος (or neuter noun in -ar)",
+        "lemma": "εἶλαρ, τό",
         "parse": "sg.acc.n.",
         "gloss_kr": "방어물, 피난처, 보호",
         "gloss_en": "defense, shelter",
@@ -29023,7 +29023,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "sg.nom.f.",
         "gloss_kr": "길, 통로",
         "gloss_en": "road, way",
-        "syntax": "LFG f-구조에서 ὁδός는 목적절의 주어(SUBJ)로 기능하며 [PRED 'εἶναι', SUBJ [PRED 'ὁδός', CASE nom, θ-ROLE THEME]]로 나타낸다. 생성문법적으로는 [TP ὁδὸς [VP tᵢ eἴη]] 구조에서 비대격 동사 εἶναι의 내적 논항으로 기저 병합되었다가 주어 자리로 이동했다.",
+        "syntax": "LFG f-구조에서 ὁδός는 목적절의 주어(SUBJ)로 기능하며 [PRED 'εἶναι', SUBJ [PRED 'ὁδός', CASE nom, θ-ROLE THEME]]로 나타낸다. 생성문법적으로는 [TP ὁδὸς [VP tᵢ εἴη]] 구조에서 비대격 동사 εἶναι의 내적 논항으로 기저 병합되었다가 주어 자리로 이동했다.",
         "background": "진영 내부로 진입하는 군사적·물류적 이동로를 상징하며, 요새의 방어력과 기동성을 조화시키려는 의도를 담고 있다.",
         "etymology": "PIE *h₂e(h₁)d-('가다, 걷다')에서 유래하며, 명사화된 이동 경로를 뜻한다. Beekes(EDG)는 리투아니아어 veda('그가 인도한다')와의 동계 관계를 제시하며, 그리스어 전반에서 길과 여정을 뜻하는 기본 어휘로 정착했음을 설명한다."
       },
@@ -34850,7 +34850,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "3rd.sg.pres.ind.act.",
         "gloss_kr": "마음에 들다, 기쁘게 하다",
         "gloss_en": "it pleases, is agreeable to",
-        "syntax": "LFG f-구조에서 이 단어는 1항 비인칭 혹은 주어 취급 술어이며, [PRED 'ἐπανδάνω<SUBJ,OBL>', SUBJ [PRED 'מבנה', θ-ROLE THEME], OBL-DAT [PRED 'ἐγώ', CASE dat]]로 분석된다. 생성문법상 경험주(experiencer)가 여격으로 배정되고 사건이나 생각이 주격 또는 명사구로 주어 자리를 차지하는 구문이다.",
+        "syntax": "LFG f-구조에서 이 단어는 1항 비인칭 혹은 주어 취급 술어이며, [PRED 'ἐπανδάνω<SUBJ,OBL>', SUBJ [PRED 'δομή', θ-ROLE THEME], OBL-DAT [PRED 'ἐγώ', CASE dat]]로 분석된다. 생성문법상 경험주(experiencer)가 여격으로 배정되고 사건이나 생각이 주격 또는 명사구로 주어 자리를 차지하는 구문이다.",
         "background": "아가멤논이 휴전 및 시체 화장 제안에 대해 전폭적으로 만족하고 찬성함을 나타내는 심리적 표현이다.",
         "etymology": "전치사 ἐπί와 동사 ἁνδάνω('기쁘게 하다, 만족시키다')의 합성어이다. Chantraine(DELG)은 PIE 재구형 *swād-('달콤하다, 맛좋다', cf. 라틴어 suāvis)에 기원한다고 분석하며, 그라스만 법칙 및 모음 교체가 일어난 형태이다. 현대 그리스어에는 직접 생존하지 않으나 고전 문헌학 연구에서 자주 다뤄진다."
       },
@@ -35828,7 +35828,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
       {
         "g": "Ἀργεῖοι",
         "pos": "명사",
-        "lemma": "Ἀργεῖος, Ἀργεíου, ὁ",
+        "lemma": "Ἀργεῖος, Ἀργείου, ὁ",
         "parse": "pl.nom.m.",
         "gloss_kr": "아르고스인들, 그리스군",
         "gloss_en": "Argives, Achaeans",
@@ -35901,7 +35901,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "g": "ὀτρύνοντο",
         "pos": "동사",
         "lemma": "ὀτρύνω",
-        "principalParts": "ὀτρύνω – ὀτρυνῶ – ὤτρυνα – ὠτρυнка – ὠτρυμμαι – ὠτρύνθην",
+        "principalParts": "ὀτρύνω – ὀτρυνῶ – ὤτρυνα – (미상) – (미상) – ὠτρύνθην",
         "parse": "3rd.pl.impf.ind.mid.",
         "gloss_kr": "서둘렀다, 독려했다, 분주히 움직였다",
         "gloss_en": "urged on, busied themselves",
@@ -36183,7 +36183,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "g": "ἤντεον",
         "pos": "동사",
         "lemma": "ἀντάω",
-        "principalParts": "ἀντάω – ἀντήσω – ἤντησα – ἠντήκακa – ἠντήμαι – ἠντήθην",
+        "principalParts": "ἀντάω – ἀντήσω – ἤντησα – ἤντηκα – ἠντήμαι – ἠντήθην",
         "parse": "3rd.pl.impf.ind.act.",
         "gloss_kr": "만났다, 마주하였다",
         "gloss_en": "met, encountered",
@@ -40774,7 +40774,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "3rd.sg.impf.ind.mid.",
         "gloss_kr": "꾀하였다, 계획하였다",
         "gloss_en": "was devising, contrived",
-        "syntax": "LFG f-구조에서 μήδετο는 주절의 서술어(PRED)로서 [PRED 'μήδομαι<SUBJ,OBJ>', SUBJ [PRED 'Ζεύς', CASE nom], OBJ [PRED 'κακά', CASE acc]] 구조를 지배한다. c-구조상 IP 내부의 V핵으로 투영되며, 생성문법적으로는 불완전상(imperfective aspect)을 나타내기 위해 TP 내부에서 과거 시제 자재와 결합한다: [TP Zεὺς [T' μήδετο [VP tᵢ ...]]]. 중간태(middle voice)는 주어가 자신의 마음 안에서 생각하고 책략을 꾸미는 내면적 행위성을 강조한다.",
+        "syntax": "LFG f-구조에서 μήδετο는 주절의 서술어(PRED)로서 [PRED 'μήδομαι<SUBJ,OBJ>', SUBJ [PRED 'Ζεύς', CASE nom], OBJ [PRED 'κακά', CASE acc]] 구조를 지배한다. c-구조상 IP 내부의 V핵으로 투영되며, 생성문법적으로는 불완전상(imperfective aspect)을 나타내기 위해 TP 내부에서 과거 시제 자재와 결합한다: [TP Ζεὺς [T' μήδετο [VP tᵢ ...]]]. 중간태(middle voice)는 주어가 자신의 마음 안에서 생각하고 책략을 꾸미는 내면적 행위성을 강조한다.",
         "background": "μήδετο는 지혜롭거나 때로는 간교한 계략을 마음속으로 골몰히 궁리할 때 쓰는 동사다. 지혜로운 신 제우스가 밤새 재앙을 '꾸미고 있었다'는 표현은, 인간들이 잠든 평화로운 시간에 신들의 세계에서 이미 비극의 각본이 쓰여지고 있음을 생생하게 보여준다. 미완료시제(imperfect)는 그 책략이 밤새 지속되었음을 나타낸다.",
         "etymology": "① PIE 재구형 *med-('측정하다, 숙고하다, 다스리다')에서 유래하며, 영급 또는 e급 어간 교체를 거쳤다(Chantraine, DELG). ② 라틴어 mederi('치유하다'), 모드(modus), 그리고 그리스어 μῆτις('지혜')와 동계어이다. ③ 동사 파생 과정에서 중간태 어미와 결합하며 인지적 활동을 나타내는 의미 전이를 겪었다. ④ 현대 그리스어에는 직접적인 동사 형태로 남아있지 않고 어원적으로 파생된 학술어 어근으로만 흔적이 남는다."
       },
@@ -40813,7 +40813,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "parse": "pl.acc.n. (used as adv.)",
         "gloss_kr": "무섭게, 끔찍하게",
         "gloss_en": "terribly, fearfully",
-        "syntax": "LFG f-구조에서 σμερδαλέα는 동사 kτυπέων의 양태 부가어(ADJUNCT)로서 [PRED 'σμερδαλέος', MOD kτυπέων] 기능을 수행한다. c-구조상 중성 복수 대격 형태가 부사적으로 전용되어 동사구를 수식하며, 생성문법적으로는 [VP [AP σμερδαλέα] kτυπέων] 구조에서 부사적 부가어로 병합된다. 화용적으로 청각적 공포를 극대화하는 수식어 역할을 한다.",
+        "syntax": "LFG f-구조에서 σμερδαλέα는 동사 kτυπέων의 양태 부가어(ADJUNCT)로서 [PRED 'σμερδαλέος', MOD κτυπέων] 기능을 수행한다. c-구조상 중성 복수 대격 형태가 부사적으로 전용되어 동사구를 수식하며, 생성문법적으로는 [VP [AP σμερδαλέα] κτυπέων] 구조에서 부사적 부가어로 병합된다. 화용적으로 청각적 공포를 극대화하는 수식어 역할을 한다.",
         "background": "σμερδαλέα는 듣는 이의 등골을 오싹하게 만드는 끔찍하고 거대한 소리나 현상에 붙는 표현이다. 제우스가 내리치는 벼락의 소리가 얼마나 위압적인지 묘사하며, 이 소리 하나로 인간들이 순식간에 공포에 빠져드는 계기가 된다. 호메로스 시가에서 신들의 현현이나 천체 현상은 언제나 인간에게 실존적 공포를 동반한다.",
         "etymology": "① PIE 재구형 *smerd-('두려워하다, 놀라다')에 기반하여 파생된 형용사 어간이다(Beekes, EDG). ② 고대 그리스어 σμεδρός('무서운'), 영어 smart의 어원적 계열과 원시 인도유럽어 차원에서 연결된다. ③ 시적 어휘로서 형용사 중성 복수형이 부사로 굳어지는 통사적 전이를 겪었다. ④ 현대 그리스어에는 일상적으로 쓰이지 않으며 고전 시가 독해에 국한된다."
       },
