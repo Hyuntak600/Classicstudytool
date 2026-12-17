@@ -6321,6 +6321,8 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
 
     const greekLine = document.createElement('div');
     greekLine.className = 'greek-line';
+    // 산문의 아주 긴 문단: 원문 칸만 높이를 줄이고 안에서 스크롤 → 번역·내 번역·단어 정보가 바로 밑에 보이게
+    if (Array.isArray(line.words) && line.words.reduce((n, w) => n + String(w && w.g || '').length + 1, 0) > 400) block.classList.add('sj-long');
 
     const transBox = document.createElement('div');
     transBox.className = 'trans-box' + (showTransRef.value ? ' show' : '');
@@ -6551,11 +6553,7 @@ function buildJumpNav(containerId, linesArr, workKey, book) {
   nav.className = 'jump-nav';
   nav.dataset.for = containerId;
 
-  const pick = document.createElement('button');
-  pick.type = 'button'; pick.className = 'jn-pick'; pick.textContent = '#';
-  pick.title = '번호 골라 이동'; pick.setAttribute('aria-label', '번호 골라 이동');
-  pick.addEventListener('click', () => { if (window.__rowPicker) window.__rowPicker(pick, containerId, linesArr); });
-  nav.appendChild(pick);
+  // '#' 번호 입력 칸은 뺐다(운영자, 2026-12-17). 숫자 바만 둔다.
 
   const buttons = [];
   for (let idx = 0; idx < linesArr.length; idx += step) {
@@ -15501,6 +15499,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 })();
 </script>
 <style id="sj-patch-jump-css">
+.line-block.sj-long .greek-line{max-height:max(200px,38vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:6px;border-bottom:1px dashed var(--border-soft)}
 .jump-nav .jn-pick{font-size:14px;font-weight:700;color:var(--accent);border-bottom:1px solid var(--border);border-radius:0;align-self:stretch}
 .row-pick{position:fixed;z-index:1200;top:50%;transform:translateY(-50%);box-sizing:border-box;width:min(380px,calc(100vw - 64px));max-height:min(76vh,620px);display:flex;flex-direction:column;gap:10px;padding:12px;background:var(--card-bg);color:var(--text-main);border:1px solid var(--border);border-radius:14px;box-shadow:0 18px 50px -12px rgba(0,0,0,.45)}
 .row-pick input{box-sizing:border-box;width:100%;padding:9px 12px;font:16px var(--sans);color:var(--text-main);background:var(--bg-alt);border:1px solid var(--border);border-radius:8px}
