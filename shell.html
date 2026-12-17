@@ -248,6 +248,8 @@ html[data-theme="dark"].sj-boot body::before,html[data-theme="dark"].sj-boot-out
 html.sj-boot-out body::after,html.sj-boot-out body::before{opacity:0!important}
 @keyframes sjBootRule{from{background-position:0 0,0 0}to{background-position:100% 0,0 0}}
 @media (prefers-reduced-motion:reduce){html.sj-boot body::before{animation:none;background-size:100% 100%,auto}}
+/* 2026-12-18: 휴대폰(사파리)에서 클래스를 떼어도 움직이던 가상 요소가 남는 일이 있어, 다 걷은 뒤에는 아예 지운다 */
+html.sj-booted body::before,html.sj-booted body::after{content:none!important;display:none!important;animation:none!important;background:none!important}
 </style>
 <script>
 (function () {
@@ -256,11 +258,14 @@ html.sj-boot-out body::after,html.sj-boot-out body::before{opacity:0!important}
   // 테마를 여기서 먼저 정해 기다리는 화면도 밤 모드를 따른다(아래 테마 스크립트가 같은 값을 다시 넣는다)
   try { var t = localStorage.getItem('theme') || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); d.setAttribute('data-theme', t); } catch (e) {}
   // 걷기: 옅어지는 동안만 덮개를 남긴다
+  function fin() { d.classList.remove('sj-boot', 'sj-boot-out'); d.classList.add('sj-booted'); }
   window.SJ_bootDone = function () {
-    if (!d.classList.contains('sj-boot')) return;
+    if (!d.classList.contains('sj-boot')) { if (!d.classList.contains('sj-boot-out')) fin(); return; }
     d.classList.add('sj-boot-out'); d.classList.remove('sj-boot');
-    setTimeout(function () { d.classList.remove('sj-boot-out'); }, 220);
+    setTimeout(fin, 220);
   };
+  // 뒤로 가기로 저장된 화면이 되살아날 때(사파리 bfcache) 기다리는 화면이 걸려 있으면 바로 걷는다
+  window.addEventListener('pageshow', function (e) { if (e.persisted) fin(); });
   setTimeout(window.SJ_bootDone, 10000);   // 중간에 오류가 나도 화면은 열리게
 })();
 </script>
@@ -16977,7 +16982,11 @@ html.sj-zoomed .view.split-pane [id^="linesContainer"]:not([id*="-"]){width:auto
 (function () {
   function show() { requestAnimationFrame(function () { if (window.SJ_bootDone) window.SJ_bootDone(); else document.documentElement.classList.remove('sj-boot'); }); }
   // 특정 장 주소(#/…)로 열면 그 장이 뜬 뒤에 걷는다
-  if (/^#\//.test(location.hash)) window.addEventListener('load', function () { setTimeout(show, 30); }); else show();
+  // load 가 이미 지났으면(정적 장 페이지가 앱으로 바뀔 때 사파리에서는 load 가 다시 오지 않기도 함) 바로 걷는다
+  if (/^#\//.test(location.hash) && document.readyState !== 'complete') {
+    window.addEventListener('load', function () { setTimeout(show, 30); });
+    setTimeout(show, 4000);
+  } else show();
 })();
 </script>
 
