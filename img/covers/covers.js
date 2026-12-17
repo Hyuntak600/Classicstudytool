@@ -3925,8 +3925,7 @@ window.__COVERS = {
   "holder": "국립고궁박물원 (타이베이)",
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E8%B6%99%E4%BC%AF%E9%A7%92%E6%BC%A2%E5%AE%AE%E5%9C%96_%E8%BB%B8.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/%E5%AE%8B%E8%B6%99%E4%BC%AF%E9%A7%92%E6%BC%A2%E5%AE%AE%E5%9C%96_%E8%BB%B8.jpg/960px-%E5%AE%8B%E8%B6%99%E4%BC%AF%E9%A7%92%E6%BC%A2%E5%AE%AE%E5%9C%96_%E8%BB%B8.jpg"
+  "note": ""
  },
  "shelfHouhanshu": {
   "name": "후한서",
@@ -3944,8 +3943,7 @@ window.__COVERS = {
   "holder": "캐나다 국립미술관 (오타와)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:The_Emperor_Guangwu_Fording_a_River_by_Qiu_Ying.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/The_Emperor_Guangwu_Fording_a_River_by_Qiu_Ying.jpg/960px-The_Emperor_Guangwu_Fording_a_River_by_Qiu_Ying.jpg"
+  "note": ""
  },
  "shelfLunyu": {
   "name": "논어",
@@ -4093,8 +4091,7 @@ window.__COVERS = {
   "holder": "덴리대학 중앙도서관 (일본)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Dream_Journey_to_the_Peach_Blossom_Land.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Dream_Journey_to_the_Peach_Blossom_Land.jpg/960px-Dream_Journey_to_the_Peach_Blossom_Land.jpg"
+  "note": ""
  },
  "shelfJingbirok": {
   "name": "징비록",
