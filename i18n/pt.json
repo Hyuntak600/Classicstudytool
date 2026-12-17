@@ -2125,4 +2125,8 @@
 "이 앱의 백업 파일이 아닌 것 같아요 ({0}). 그래도 가져올까요?":"Não parece um backup deste app ({0}). Importar mesmo assim?",
 "선택한 메모 {0}개를 삭제할까요?\n삭제하면 되돌릴 수 없어요. 필요하면 먼저 단어장 화면에서 백업 파일로 내보내 두세요.":"Excluir {0} notas escolhidas?\nNão dá para desfazer. Se precisar, exporte antes um backup em Vocabulário.",
 "백업 파일로 내보내기":"Exportar backup",
-"백업 파일 가져오기":"Importar backup"}
+"백업 파일 가져오기":"Importar backup",
+"오답노트 ({0})":"Erros ({0})",
+"오답노트":"Erros",
+"전체 ({0})":"Tudo ({0})",
+"선택 삭제 ({0})":"Excluir seleção ({0})"}
