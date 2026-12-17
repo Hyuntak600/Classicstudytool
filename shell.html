@@ -6483,7 +6483,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
       (w.meaning !== undefined
         ? '<p class="field-label">뜻</p><p class="field-val">' + w.meaning + '</p>'
         : '<p class="field-label">뜻</p><p class="field-val">' + w.gloss_kr + ' <span class="en">(' + w.gloss_en + ')</span></p>') +
-      '<p class="field-label">문장 속 역할</p>' +
+      '<p class="field-label">통사</p>' +
       '<p class="field-val">' + w.syntax + '</p>' +
       (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
       (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
@@ -6509,7 +6509,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
       '</div>' +
       (w.parse ? '<p class="meta">' + w.parse + '</p>' : '') +
       '<p class="gloss">' + (w.gloss !== undefined ? w.gloss : (w.meaning !== undefined ? w.meaning : (w.gloss_kr || '') + (w.gloss_en ? ' (' + w.gloss_en + ')' : ''))) + '</p>' +
-      (w.syntax ? '<p class="field-label">문장 속 역할</p><p class="field-val">' + w.syntax + '</p>' : '') +
+      (w.syntax ? '<p class="field-label">통사</p><p class="field-val">' + w.syntax + '</p>' : '') +
       (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
       (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
       (w.simplified ? '<p class="field-label">간체자</p><p class="field-val">' + w.simplified + '</p>' : '');
@@ -11413,7 +11413,7 @@ function goToLine(viewId, idx) {
     g: { label: '원문 형태 (g)' }, pos: { label: '품사' }, lemma: { label: '표제어 (lemma)', wide: 1 }, root: { label: '어근 (root)', wide: 1 },
     principalParts: { label: '주요형 (동사)', wide: 1 }, parse: { label: '문법 분석 (parse)', wide: 1 },
     gloss_kr: { label: '한국어 뜻' }, gloss_en: { label: '영어 뜻' },
-    syntax: { label: '구문 역할', wide: 1, area: 1 }, background: { label: '배경', wide: 1, area: 1 }, etymology: { label: '어원', wide: 1, area: 1 },
+    syntax: { label: '통사', wide: 1, area: 1 }, background: { label: '배경', wide: 1, area: 1 }, etymology: { label: '어원', wide: 1, area: 1 },
     pinyin: { label: '병음 (pinyin)' }, kr_reading: { label: '훈음' }, meaning: { label: '의미', wide: 1 }, simplified: { label: '간체자' }
   };
   const selWork = $('aiWork'), inBook = $('aiBook'), inLine = $('aiLine'), dlBook = $('aiBookList'), dlLine = $('aiLineList'),
@@ -14966,6 +14966,21 @@ html #view-vocab,html #view-vocab-chapters{max-width:calc(660px * var(--pwk,1))}
 .sj-pf>.sj-chips{grid-column:2;min-width:0}
 .sj-chips-par{flex-direction:row;align-items:center;gap:5px 0}
 .sj-chg{display:flex;flex-wrap:wrap;gap:4px}
+.sj-pf[hidden]{display:none}
+.sj-pp{display:flex;flex-wrap:wrap;gap:4px}
+.sj-pp-i{flex:1 1 6.5em;min-width:5.5em;max-width:10em;box-sizing:border-box;font:14px/1.4 "Gentium Plus","GFS Didot","Noto Serif","Times New Roman",serif;color:var(--text-main);padding:3px 7px;background:transparent;border:1px solid color-mix(in srgb,var(--border) 75%,transparent);border-radius:5px}
+.sj-pp-i::placeholder{font:11px/1.4 var(--sans);color:var(--text-sub);opacity:.75}
+.sj-pp-i:focus{outline:none;border-color:var(--accent)}
+.sj-tl{position:relative;display:inline-block;margin-left:5px;vertical-align:middle}
+.sj-tl-ic{display:inline-flex;align-items:center;justify-content:center;width:20px;height:18px;padding:0;border:0;background:transparent;color:var(--accent-dark,var(--accent));cursor:pointer;opacity:.75}
+.sj-tl-ic:hover,.sj-tl-ic[aria-expanded="true"]{opacity:1}
+.sj-tl-ic.off{color:var(--text-sub);opacity:.5}
+.sj-tl-tip{position:absolute;z-index:30;left:0;top:calc(100% + 4px);display:flex;flex-direction:column;gap:6px;width:max-content;max-width:min(300px,78vw);padding:7px 9px;background:var(--bg-card,var(--paper,#fff));border:1px solid var(--rule,var(--border));border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.08);font:11px/1.55 var(--sans);color:var(--text-sub);white-space:normal;text-align:left}
+.sj-tl-tip[hidden]{display:none}
+.sj-tl-map{word-spacing:.15em}
+.sj-tl-sw{align-self:flex-start;padding:1px 7px;font:500 11px/16px var(--sans);border:1px solid var(--rule,var(--border));border-radius:3px;background:transparent;color:var(--text-sub);cursor:pointer}
+.sj-tl-sw[aria-pressed="true"]{color:var(--accent-dark,var(--accent));border-color:var(--accent)}
+@media (pointer:coarse){.sj-tl-ic{width:28px;height:26px}.sj-tl-sw{line-height:24px;padding:0 10px}}
 .sj-chg+.sj-chg{margin-left:9px;padding-left:9px;border-left:1px solid var(--rule-soft,var(--border-soft))}
 .sj-chip{font:500 12px/1.2 var(--sans);padding:3px 7px;border:1px solid var(--rule,var(--border));border-radius:3px;background:transparent;color:var(--ink-2,var(--text-sub));cursor:pointer;white-space:nowrap}
 .sj-chip:hover{border-color:var(--accent);color:var(--accent-dark,var(--accent))}
@@ -15680,7 +15695,7 @@ function initAnki() {
 }
 
 /* ---------- ④-1 단어 패널: 사전·형태 정보 vs AI 해설 분리 + 내 해석 덮어쓰기 ---------- */
-var AIF = { '문장 속 역할': 'syntax', '배경': 'background', '어원': 'etymology' };
+var AIF = { '통사': 'syntax', '문장 속 역할': 'syntax', '배경': 'background', '어원': 'etymology' };
 /* 한국어가 아닌 화면의 단어 패널(2026-12-16 운영자: "영어권 사람에게 한국어 단어 설명은 말이 안 됨")
    ① 뜻은 영어 뜻(gloss_en)만 ② 파싱의 한국어 문법 용어는 고전학 영어 약어로 ③ 한국어로만 쓴 AI 해설(통사·배경·어원·의미·훈음)은
    '한국어 해설' 접힘 칸에 넣어 기본으로 닫는다(펼친 상태는 기억). 데이터는 건드리지 않는다 */
@@ -15738,16 +15753,16 @@ function foreignPanel(panel, w, memoKey) {
   });
   [].forEach.call(panel.querySelectorAll('p.gloss'), function (g) { if (H.test(g.textContent)) { var l = document.createElement('p'); l.className = 'field-label'; l.textContent = '뜻'; g.replaceWith(l); l.insertAdjacentElement('afterend', fmemoBox(mk, 'meaning')); } });
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
-  ['문장 속 역할', '배경', '어원'].forEach(function (t) {
+  ['통사', '배경', '어원'].forEach(function (t) {
     var has = [].some.call(panel.querySelectorAll('.field-label'), function (l) { return l.textContent.trim() === t; });
     if (has || !memoLab) return;
     var l = document.createElement('p'); l.className = 'field-label'; l.textContent = t;
     memoLab.parentNode.insertBefore(l, memoLab); memoLab.parentNode.insertBefore(fmemoBox(mk, FMEMO_FIELD[t]), memoLab);
   });
 }
-var FMEMO_FIELD = { '문장 속 역할': 'syntax', '배경': 'background', '어원': 'etymology', '의미 해석': 'meaning', '뜻': 'meaning' };
+var FMEMO_FIELD = { '통사': 'syntax', '문장 속 역할': 'syntax', '배경': 'background', '어원': 'etymology', '의미 해석': 'meaning', '뜻': 'meaning' };
 /* 아직 코딩 안 된 단어(원문만 있는 행): 코딩하면 채워질 칸을 미리 빈 메모로 둔다(2026-12-17 운영자). 저장 키는 foreignPanel 과 같은 memof::<memoKey>::<칸> */
-var PLAIN_FIELDS = [['원형', 'lemma', 1], ['품사', 'pos', 1], ['형태 분석', 'parse', 1], ['뜻', 'meaning', 1], ['문장 속 역할', 'syntax', 2], ['배경', 'background', 2], ['어원', 'etymology', 2]];
+var PLAIN_FIELDS = [['원형', 'lemma', 1], ['품사', 'pos', 1], ['형태 분석', 'parse', 1], ['뜻', 'meaning', 1], ['통사', 'syntax', 2], ['배경', 'background', 2], ['어원', 'etymology', 2]];
 function plainPanel(panel, w, memoKey, el) {
   if (w.pos || w.lemma || w.gloss_kr || w.gloss_en || w.meaning !== undefined || w.gloss !== undefined || w.parse || w.background || w.syntax) return;
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
@@ -15765,11 +15780,150 @@ function plainPanel(panel, w, memoKey, el) {
     box.appendChild(c);
     SJ_autoGrow(ta);
   });
-  try { var gl = el && el.closest && el.closest('[lang]'); SJ_gramPick(box, gl ? gl.lang : ''); } catch (e) {}
+  try { var gl = el && el.closest && el.closest('[lang]'), lg = gl ? gl.lang : ''; SJ_lemmaPP(box, lg, mk, w); SJ_gramPick(box, lg); } catch (e) {}
   panel.classList.add('sj-plain-panel');
   // 내 메모도 같은 줄 모양으로 (저장 코드는 querySelector('.memo-box') 로 찾으므로 옮겨도 됨)
   var mb = memoLab.nextElementSibling;
   if (mb && mb.tagName === 'TEXTAREA') { var row = document.createElement('div'); row.className = 'sj-pf sj-pf-long sj-pf-memo'; memoLab.parentNode.insertBefore(row, memoLab); memoLab.className = 'sj-pf-l'; mb.rows = 2; row.appendChild(memoLab); row.appendChild(mb); box.appendChild(row); }
+}
+/* 원형·주요형을 언어마다 맞춤으로 (2026-12-17 운영자: "lemma 도 각 언어에 맞춤으로, 동사는 principal part")
+   원형 칸 자리표시: 그리스어 명사 주격, 속격, 관사 / 형용사 남·여·중 / 동사 현재 1인칭 단수, 라틴어 rosa, -ae, f. · novus, -a, -um · amō,
+   히브리어 표제어만, 로망스어 현대형(옛 형), 한자는 그 글자. 동사·분사를 고르면 주요형 칸이 나온다: 그리스어 6칸, 라틴어 4칸.
+   저장은 예전과 같은 "a – b – c" 한 줄(memof::<memoKey>::principalParts), 빈 칸은 (미상). 히브리어는 주요형 대신 세 자음 어근(…::root) */
+var LEMMA_HINT = {
+  grc: { 명사: 'μῆνις, μήνιδος, ἡ', 형용사: 'καλός, -ή, -όν', 동사: 'λύω', 분사: 'λύω', 관사: 'ὁ, ἡ, τό', '': 'μῆνις, μήνιδος, ἡ' },
+  la: { 명사: 'rosa, -ae, f.', 형용사: 'novus, -a, -um', 동사: 'amō', 분사: 'amō', '': 'rosa, -ae, f.' },
+  hbo: { 동사: 'כָּתַב', '': 'מֶלֶךְ' },
+  es: { '': 'hacer (fazer)' }, pt: { '': 'formoso (fermoso)' }
+};
+var PP_SLOTS = { grc: ['현재', '미래', '부정과거 능동', '완료 능동', '완료 중수동', '부정과거 수동'], la: ['현재', '부정사', '완료', '목적분사'] };
+function ppLab(t) { var k = 'pp·' + t, r = window.SJ_t ? SJ_t(k) : k; return r === k ? t : r; }
+function SJ_lemmaPP(box, lang, mk, w) {
+  var rows = box.querySelectorAll('.sj-pf'), lemTa = null, parseRow = null;
+  [].forEach.call(rows, function (r) { var ta = r.querySelector('textarea'); if (!ta) return; if (ta.dataset.f === 'lemma') lemTa = ta; if (ta.dataset.f === 'parse') parseRow = r; });
+  if (lemTa && lang) { lemTa.lang = lang; lemTa.dir = 'auto'; }
+  var extra = null;
+  if (PP_SLOTS[lang]) {
+    var slots = PP_SLOTS[lang], k = 'memof::' + mk + '::principalParts';
+    extra = document.createElement('div'); extra.className = 'sj-pf sj-pf-pp';
+    var l = document.createElement('span'); l.className = 'sj-pf-l'; l.textContent = '주요형'; extra.appendChild(l);
+    var wrap = document.createElement('div'); wrap.className = 'sj-pp'; extra.appendChild(wrap);
+    var old = ''; try { old = localStorage.getItem(k) || ''; } catch (e) {}
+    var parts = old ? old.split(/\s*[–—]\s*/) : [];
+    var ins = slots.map(function (t, i) {
+      var x = document.createElement('input'); x.type = 'text'; x.className = 'sj-pp-i'; x.lang = lang; x.setAttribute('data-noi18n', '');
+      x.placeholder = ppLab(t); x.setAttribute('aria-label', (window.SJ_t ? SJ_t('주요형') : '주요형') + ' · ' + ppLab(t));
+      var v = (parts[i] || '').trim(); x.value = /^\(?미상\)?$/.test(v) ? '' : v; wrap.appendChild(x); return x;
+    });
+    var timer = null, save = function () {
+      clearTimeout(timer);
+      var vals = ins.map(function (x) { return x.value.trim(); });
+      try { vals.some(Boolean) ? localStorage.setItem(k, vals.map(function (v) { return v || '(미상)'; }).join(' – ')) : localStorage.removeItem(k); } catch (e) {}
+    };
+    ins.forEach(function (x) { x.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(save, 400); }); x.addEventListener('blur', save); });
+  } else if (lang === 'hbo') {
+    extra = document.createElement('label'); extra.className = 'sj-pf sj-pf-pp';
+    var l2 = document.createElement('span'); l2.className = 'sj-pf-l'; l2.textContent = '어근'; extra.appendChild(l2);
+    var rt = fmemoBox(mk, 'root', 1); rt.placeholder = 'כ־ת־ב'; rt.lang = 'hbo'; rt.dir = 'rtl'; rt.dataset.f = 'root'; extra.appendChild(rt); SJ_autoGrow(rt);
+  }
+  if (extra) { extra.hidden = true; (parseRow || rows[rows.length - 1]).insertAdjacentElement('afterend', extra); }
+  box.__onPos = function (pos) {
+    var h = LEMMA_HINT[lang];
+    if (lemTa) lemTa.placeholder = lang === 'lzh' ? String(w.g || '') : (h ? (h[pos] != null ? h[pos] : (pos ? '' : h[''] || '')) : '');
+    if (extra) { var verb = pos === '동사' || pos === '분사'; var hasVal = [].some.call(extra.querySelectorAll('input,textarea'), function (x) { return x.value.trim(); }); extra.hidden = !(verb || hasVal); }
+  };
+  box.__onPos('');
+  var tf = [lemTa].concat(extra ? [].slice.call(extra.querySelectorAll('input,textarea')) : []).filter(Boolean);
+  tf.forEach(function (f) { SJ_translitField(f, lang); });
+  SJ_translitToggle(box, lang, tf);
+}
+/* 원형·주요형·어근 칸 자판 변환 (2026-12-17 운영자: "일반 알파벳 자판에서도 페르세우스처럼 자동 변환, 자연스럽게")
+   그리스어: 베타 코드식(a→α h→η w→ω q→θ c→ξ y→ψ s·j→σ, 낱말 끝 ς), 모음 뒤 ) ( / \ = | + 로 숨표·악센트·이오타 하기·분음. 순서는 어떻게 쳐도 NFC 로 합쳐진다.
+   라틴어: 모음 뒤 _ → 장음(ā). 히브리어: 자음 글자 표(낱말 끝 글자꼴 자동). 로망스어·한문은 변환 없음(한문은 기기 입력기).
+   이미 그리스·히브리 글자인 것은 안 건드린다(붙여넣기 그대로). 지우기는 한 단계씩(부호 먼저, 그다음 글자). 끄기 단추는 언어마다 기억(sjTranslit:<언어>) */
+var TL_GR = { a: 'α', b: 'β', g: 'γ', d: 'δ', e: 'ε', z: 'ζ', h: 'η', q: 'θ', i: 'ι', k: 'κ', l: 'λ', m: 'μ', n: 'ν', c: 'ξ', o: 'ο', p: 'π', r: 'ρ', s: 'σ', j: 'σ', t: 'τ', u: 'υ', f: 'φ', x: 'χ', y: 'ψ', w: 'ω' };
+var TL_GRM = { ')': '\u0313', '(': '\u0314', '/': '\u0301', '\\': '\u0300', '=': '\u0342', '|': '\u0345', '+': '\u0308' };
+var TL_RANK = { '\u0308': 0, '\u0313': 1, '\u0314': 1, '\u0301': 2, '\u0300': 2, '\u0342': 2, '\u0345': 3 };
+var TL_HE = { a: 'א', b: 'ב', g: 'ג', d: 'ד', h: 'ה', w: 'ו', v: 'ו', z: 'ז', x: 'ח', T: 'ט', y: 'י', k: 'כ', l: 'ל', m: 'מ', n: 'נ', s: 'ס', e: 'ע', p: 'פ', f: 'פ', c: 'צ', q: 'ק', r: 'ר', S: 'ש', $: 'ש', t: 'ת' };
+var TL_HE_FIN = { 'כ': 'ך', 'מ': 'ם', 'נ': 'ן', 'פ': 'ף', 'צ': 'ץ' }, TL_HE_MID = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
+var TL_LA = { a: 'ā', e: 'ē', i: 'ī', o: 'ō', u: 'ū', y: 'ȳ', A: 'Ā', E: 'Ē', I: 'Ī', O: 'Ō', U: 'Ū', Y: 'Ȳ' };
+var TL_HINT = { grc: 'a→α  h→η  w→ω  q→θ  c→ξ  y→ψ  x→χ  f→φ   ) ( / \\ = | +', la: 'a_ → ā', hbo: 'a→א b→ב g→ג d→ד h→ה w→ו z→ז x→ח T→ט y→י k→כ l→ל m→מ n→נ s→ס e→ע p→פ c→צ q→ק r→ר S→ש t→ת' };
+var GR_LET = /[\u0370-\u03ff\u1f00-\u1fff]/;
+function tlMark(ch, m) {   // 글자 하나에 부호를 더한다. 같은 자리(숨표끼리·악센트끼리)는 바꿔 끼우고, 표준 순서로 다시 합친다
+  var d = ch.normalize('NFD'), base = d[0], ms = d.slice(1).split('').filter(function (x) { return TL_RANK[x] !== TL_RANK[m]; });
+  ms.push(m); ms.sort(function (x, y) { return TL_RANK[x] - TL_RANK[y]; });
+  return (base + ms.join('')).normalize('NFC');
+}
+function SJ_translit(lang, t) {
+  var out = '', i, ch;
+  if (lang === 'grc') {
+    for (i = 0; i < t.length; i++) {
+      ch = t[i]; var lo = ch.toLowerCase(), last = out.slice(-1);
+      if (TL_GR[lo]) out += ch === lo ? TL_GR[lo] : TL_GR[lo].toUpperCase();
+      else if (TL_GRM[ch] && last && GR_LET.test(last)) out = out.slice(0, -1) + tlMark(last, TL_GRM[ch]);
+      else out += ch;
+    }
+    return out.replace(/σ(?![\u0370-\u03ff\u1f00-\u1fff\u0300-\u036f])/g, 'ς').replace(/ς(?=[\u0370-\u03ff\u1f00-\u1fff])/g, 'σ');
+  }
+  if (lang === 'hbo') {
+    for (i = 0; i < t.length; i++) { ch = t[i]; out += TL_HE[ch] || ch; }
+    return out.replace(/[כמנפצ](?![\u05d0-\u05ea\u0591-\u05c7])/g, function (c) { return TL_HE_FIN[c]; }).replace(/[ךםןףץ](?=[\u05d0-\u05ea])/g, function (c) { return TL_HE_MID[c]; });
+  }
+  if (lang === 'la') return t.replace(/([aeiouyAEIOUY])_/g, function (_, v) { return TL_LA[v]; });
+  return t;
+}
+function tlOn(lang) { try { return localStorage.getItem('sjTranslit:' + lang) !== '0'; } catch (e) { return true; } }
+function SJ_translitField(el, lang) {
+  if (!TL_HINT[lang] || el.__tl) return; el.__tl = 1;
+  el.setAttribute('autocapitalize', 'off'); el.setAttribute('autocorrect', 'off'); el.setAttribute('autocomplete', 'off'); el.spellcheck = false;
+  var composing = false;
+  function run() {
+    if (!tlOn(lang)) return;
+    var v = el.value, nv = SJ_translit(lang, v); if (nv === v) return;
+    var pos = el.selectionStart == null ? v.length : el.selectionStart, np = SJ_translit(lang, v.slice(0, pos)).length;
+    el.value = nv; try { el.setSelectionRange(np, np); } catch (e) {}
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+  el.addEventListener('compositionstart', function () { composing = true; });
+  el.addEventListener('compositionend', function () { composing = false; run(); });
+  el.addEventListener('input', function (e) { if (!e.isTrusted || composing || e.isComposing || e.inputType === 'insertFromPaste' || e.inputType === 'insertFromDrop') return; run(); });
+  el.addEventListener('blur', function () { if (!composing) run(); });
+  function back(e) {   // 지우기: 부호가 붙은 글자면 부호 하나만
+    if (!tlOn(lang) || el.selectionStart !== el.selectionEnd || !el.selectionStart) return false;
+    var p = el.selectionStart, ch = el.value[p - 1], d = ch.normalize('NFD'); if (d.length < 2) return false;
+    var ms = d.slice(1).split(''); ms.sort(function (x, y) { return (TL_RANK[x] || 0) - (TL_RANK[y] || 0); }); ms.pop();
+    var nc = (d[0] + ms.join('')).normalize('NFC');
+    el.value = el.value.slice(0, p - 1) + nc + el.value.slice(p); var np = p - 1 + nc.length; el.setSelectionRange(np, np);
+    e.preventDefault(); el.dispatchEvent(new Event('input', { bubbles: true })); return true;
+  }
+  var hasBI = 'onbeforeinput' in el;
+  if (hasBI) el.addEventListener('beforeinput', function (e) { if (e.inputType === 'deleteContentBackward' && !e.isComposing) back(e); });
+  else el.addEventListener('keydown', function (e) { if (e.key === 'Backspace') back(e); });
+}
+/* 자판 안내: 이름 칸 옆 작은 아이콘 하나. 올리거나(마우스) 누르면(휴대폰) 열쇠 표와 켜기·끄기가 잠깐 떴다가 들어간다(운영자 2026-12-17).
+   변환 규칙은 공개된 베타 코드식 열쇠 배열을 보고 직접 짰다(다른 프로그램 코드 안 씀) */
+function SJ_translitToggle(box, lang, fields) {
+  if (!TL_HINT[lang] || !fields.length) return;
+  var wrap = document.createElement('span'); wrap.className = 'sj-tl'; wrap.setAttribute('data-noi18n', '');
+  var lab = window.SJ_t ? SJ_t('자판 변환') : '자판 변환';
+  var ic = document.createElement('button'); ic.type = 'button'; ic.className = 'sj-tl-ic'; ic.title = lab; ic.setAttribute('aria-label', lab); ic.setAttribute('aria-expanded', 'false');
+  ic.innerHTML = '<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><rect x="1.5" y="4" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M4 6.6h1M7 6.6h1M10 6.6h1M4 9.6h8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>';
+  var tip = document.createElement('span'); tip.className = 'sj-tl-tip'; tip.setAttribute('role', 'tooltip'); tip.hidden = true;
+  var map = document.createElement('span'); map.className = 'sj-tl-map'; map.dir = 'ltr'; map.textContent = TL_HINT[lang];
+  var sw = document.createElement('button'); sw.type = 'button'; sw.className = 'sj-tl-sw';
+  tip.appendChild(map); tip.appendChild(sw); wrap.appendChild(ic); wrap.appendChild(tip);
+  function paint() { var on = tlOn(lang); ic.classList.toggle('off', !on); sw.setAttribute('aria-pressed', on ? 'true' : 'false'); sw.textContent = (lang === 'grc' ? 'αβ' : lang === 'la' ? 'ā' : 'א') + ' ' + (on ? 'ON' : 'OFF'); }
+  var timer = 0;
+  function show(ms) { clearTimeout(timer); tip.hidden = false; ic.setAttribute('aria-expanded', 'true'); timer = setTimeout(hide, ms || 3500); }
+  function hide() { clearTimeout(timer); tip.hidden = true; ic.setAttribute('aria-expanded', 'false'); }
+  ic.addEventListener('mouseenter', function () { show(3500); });
+  wrap.addEventListener('mouseleave', function () { clearTimeout(timer); timer = setTimeout(hide, 600); });
+  tip.addEventListener('mouseenter', function () { clearTimeout(timer); });
+  ic.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (tip.hidden) show(4000); else hide(); });
+  sw.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); try { localStorage.setItem('sjTranslit:' + lang, tlOn(lang) ? '0' : '1'); } catch (x) {} paint(); show(2500); if (tlOn(lang)) fields.forEach(function (f) { f.dispatchEvent(new Event('blur')); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !tip.hidden) hide(); });
+  paint();
+  var first = fields[0].closest('.sj-pf'), l = first && first.querySelector('.sj-pf-l'); if (l) l.appendChild(wrap);
 }
 /* 품사·형태 분석 고르기 칩 (2026-12-17 운영자: "어차피 있는 것들이니까 드롭다운처럼 하기 쉽게"). 고르면 칸에 글로 적히고, 직접 적기도 그대로 된다 */
 var GR_POS = {
@@ -15813,6 +15967,7 @@ function SJ_gramPick(box, lang) {
   if (parseTa && GR_SETS[lang]) { parBox = document.createElement('div'); parBox.className = 'sj-chips sj-chips-par'; parseTa.insertAdjacentElement('afterend', parBox); }
   function draw() {
     var cur = grFind(posTa.value, posList);
+    if (box.__onPos) box.__onPos(cur);
     posBox.textContent = '';
     posList.forEach(function (t) { posBox.appendChild(chip(t, t === cur, function () { put(posTa, t === cur ? '' : grLab(t)); draw(); })); });
     if (!parBox) return;
@@ -17735,9 +17890,12 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   var ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
   function doText(n) { var p = n.parentElement; if (!p || p.closest(SKIP)) return; var r = tr(n.nodeValue); if (r != null && r !== n.nodeValue) n.nodeValue = r; }
   var PDIR = { 'zh-Hans': 'zh', 'zh-Hant': 'zh-hant' }[LANG] || LANG;   // 정책 페이지 언어판 폴더(build_public.mjs 가 만든다)
+  /* 언어판 폴더는 배포본에만 있다. 내 컴퓨터에서 shell.html 을 바로 열거나(file://) 저장소를 로컬 서버로 띄우면 없으므로 원본(뿌리) 페이지로 둔다.
+     한국어는 배포본에서도 뿌리 경로(/ko/ 는 뿌리로 301) */
+  var PDIR_OK = LANG !== 'ko' && /^https?:$/.test(location.protocol) && !/^(localhost|127\.|0\.0\.0\.0|\[::1\]|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname);
   function doAttrs(el) {
     if (el.closest && el.closest('[data-noi18n]')) return;
-    if (el.tagName === 'A') { var hr = el.getAttribute('href'); if (hr && /^(about|privacy|contact|terms|refund|security)\.html/.test(hr)) el.setAttribute('href', PDIR + '/' + hr); }
+    if (el.tagName === 'A') { var hr = el.getAttribute('href'); if (hr && /^(about|privacy|contact|terms|refund|security)\.html/.test(hr) && PDIR_OK) el.setAttribute('href', PDIR + '/' + hr); }
     for (var i = 0; i < ATTRS.length; i++) { var v = el.getAttribute(ATTRS[i]); if (v && H.test(v)) { var r = tr(v); if (r != null) el.setAttribute(ATTRS[i], r); } }
   }
   var FIELD = 'textarea,input';   // 입력칸 내용은 안 건드리지만 placeholder·aria-label 은 옮긴다
