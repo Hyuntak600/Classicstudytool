@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesCasmurro96'] = [
 {"ref":"동 카스무후 96장.48","trans":"","words":[{"g":"--Tambem"},{"g":"eu."}],"plain":true},
 {"ref":"동 카스무후 96장.49","trans":"","words":[{"g":"Vou"},{"g":"melhorar"},{"g":"o"},{"g":"meu"},{"g":"latim"},{"g":"e"},{"g":"saio;"},{"g":"nem"},{"g":"dou"},{"g":"theologia."}],"plain":true},
 {"ref":"동 카스무후 96장.50","trans":"","words":[{"g":"O"},{"g":"proprio"},{"g":"latim"},{"g":"não"},{"g":"é"},{"g":"preciso;"},{"g":"para"},{"g":"quê"},{"g":"no"},{"g":"commercio?"}],"plain":true},
-{"ref":"동 카스무후 96장.51","trans":"","words":[{"g":"--In"},{"g":"hoc"},{"g":"signo"},{"g":"vinces,"},{"g":"disse"},{"g":"eu"},{"g":"rindo."}],"plain":true},
+{"ref":"동 카스무후 96장.51","trans":"","words":[{"g":"--In","it":1},{"g":"hoc"},{"g":"signo"},{"g":"vinces,","it":1},{"g":"disse"},{"g":"eu"},{"g":"rindo."}],"plain":true},
 {"ref":"동 카스무후 96장.52","trans":"","words":[{"g":"Sentia-me"},{"g":"pilherico."}],"plain":true},
 {"ref":"동 카스무후 96장.53","trans":"","words":[{"g":"Oh!"}],"plain":true},
 {"ref":"동 카스무후 96장.54","trans":"","words":[{"g":"como"},{"g":"a"},{"g":"esperança"},{"g":"alegra"},{"g":"tudo."}],"plain":true},
