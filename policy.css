@@ -14,7 +14,6 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .bar{border-bottom:1px solid var(--line)}
 .bar-in{max-width:40rem;margin:0 auto;min-height:64px;padding:0 1.25rem;display:flex;align-items:center;gap:.25rem 1.25rem;flex-wrap:wrap}
 .brand{font:600 21px/1 var(--serif);color:var(--text);text-decoration:none;margin-right:auto;padding:.75rem 0}
-.brand img{display:block;height:25px;width:auto}
 .bar nav{display:flex;gap:1.25rem}
 .bar nav a{color:var(--sub);text-decoration:none;font-size:.9375rem;padding:.75rem 0}
 .bar nav a:hover{color:var(--text)}
