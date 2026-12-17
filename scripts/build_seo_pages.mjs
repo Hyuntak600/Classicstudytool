@@ -30,7 +30,7 @@ const S = {
     count: '원문 {0}종', workTitle: '{0} 원문 읽기 | Unstolen', workDesc: '{0} — {1} 원문을 {2}별로 읽는 학습 페이지. {3}{2} 수록.', open: '앱에서 읽기', openA: '앱에서 단어별 분석으로 읽기', tapApp: '',
     foot: '단어별 분석·해설은 AI의 도움으로 만든 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요. 원문 출처와 라이선스는 {0}에 있습니다.', langs: '다른 언어', hanKr: '한국 한문' },
   en: { lib: 'All works', libTitle: 'All works — read classical and biblical texts in the original | Unstolen', libDesc: 'Every text on Unstolen: Hebrew, Greek, Latin, Literary Chinese, Spanish and Portuguese classics and the Bible in the original language, with a free word-by-word study app.',
-    count: '{0} texts', workTitle: '{0} — original text | Unstolen', workDesc: '{0}: the original {1} text, {3} sections, with a free word-by-word study app.', chTitle: '{0} — original {1} text{2} | Unstolen', chGloss: ' with word glosses',
+    count: '{0} texts', workTitle: '{0} — original text | Unstolen', workDesc: '{0}: the original {1} text, {3} sections, with a free word-by-word study app.', chTitle: '{0} — original {1} text{2} | Unstolen', chGloss: ' with word glosses', chTrTitle: '{0} — {1} text with English translation | Unstolen',
     chDesc: '{0} in the original {1}. Read it line by line, then open the study app for word-by-word grammar.', open: 'Read in the study app', openA: 'Read in the study app', tapApp: '',
     foot: 'Word glosses and notes are AI-assisted reference material. Check dictionaries and critical editions before citing in scholarly work. Sources and licenses: {0}.', langs: 'Other languages', hanKr: 'Literary Chinese (Korea)' },
   'zh-Hans': { lib: '作品目录', libTitle: '作品目录 — 阅读古典与圣经原文 | Unstolen', libDesc: 'Unstolen 全部作品：希伯来语、希腊语、拉丁语、汉文、西班牙语、葡萄牙语的古典与圣经原文，配有免费的逐词学习应用。',
@@ -122,6 +122,14 @@ function loadFile(file, cache) {
 }
 const lineNo = ref => +((/(\d+)\s*$/.exec(ref || '') || [])[1] || 0);
 // 앱의 loadChapterScript 와 같은 순서: 장 파일 → (없거나 '변경분'만 있으면) 책 묶음
+// 행 번역 사전: data/trans/<언어>/<파일 이름> → { 행번호: 번역 }
+function trOf(root, ui, file) {
+  const f = path.join(root, 'data', 'trans', ui, path.basename(file || ''));
+  if (!file || !fs.existsSync(f)) return null;
+  const w = { __SJ_TR: {} }; new Function('window', fs.readFileSync(f, 'utf8'))(w);
+  const v = Object.values(w.__SJ_TR)[0]; return v && typeof v === 'object' ? v : null;
+}
+
 function rowsOf(root, c, cache) {
   const f = path.join(root, c.file);
   let rows = fs.existsSync(f) ? loadFile(f, cache) : null, delta = false;
@@ -214,16 +222,19 @@ export function buildSeoPages({ root, out, site }) {
         const lem = x => { const t = String(x.lemma || '').normalize('NFC'); if (ko) return t; const c = t.replace(/\s*[(（][^()（）]*[가-힣][^()（）]*[)）]/g, '').trim(); return HANGUL.test(c) ? '' : c; };
         const gloss = x => ko ? (x.gloss_kr || x.meaning) : (x.gloss_en && !HANGUL.test(x.gloss_en) ? x.gloss_en : '');
         const analyzed = rows.some(r => r.words.some(x => gloss(x)));
-        const firstTr = ko ? (rows.find(r => r.trans) || {}).trans || '' : '';
+        // 영어 행 번역(data/trans/en/<파일>.js)이 있으면 영어판에 같이 싣는다
+        const trMap = ko ? null : trOf(root, L.ui, c.file);
+        const trTxt = r => ko ? r.trans : (trMap && trMap[String(lineNo(r.ref))]) || '';
+        const firstTr = ko ? (rows.find(r => r.trans) || {}).trans || '' : (trMap ? trTxt(rows.find(r => trTxt(r)) || rows[0]) : '');
         if (ko && !firstTr && !analyzed) thin++;
         const langName = ko ? w.langName : safe(L, w.langName);
-        const title = ko ? `${label} 원문${firstTr ? '·번역' : ''}${analyzed ? '·단어 분석' : ''} | Unstolen` : fmt(s.chTitle, label, langName, analyzed ? s.chGloss : '');
-        const desc = ko ? (firstTr ? `${label}: ${firstTr}`.slice(0, 120) + '… ' : '') + `${w.langName} 원문${analyzed ? '을 단어별 문법 분석과 함께' : '을'} 읽는 학습 페이지.` : fmt(s.chDesc, label, langName);
+        const title = ko ? `${label} 원문${firstTr ? '·번역' : ''}${analyzed ? '·단어 분석' : ''} | Unstolen` : (firstTr && s.chTrTitle ? fmt(s.chTrTitle, label, langName) : fmt(s.chTitle, label, langName, analyzed ? s.chGloss : ''));
+        const desc = ko ? (firstTr ? `${label}: ${firstTr}`.slice(0, 120) + '… ' : '') + `${w.langName} 원문${analyzed ? '을 단어별 문법 분석과 함께' : '을'} 읽는 학습 페이지.` : (firstTr ? `“${firstTr.replace(/[,;:.]+$/, '')}…” `.slice(0, 90) : '') + fmt(s.chDesc, label, langName);
         const lines = rows.map(r => {
           const ref = r.sec != null ? `${ko ? w.title : wn} ${n}.${r.sec}` : (ko || !HANGUL.test(r.ref || '') ? r.ref : `${wn} ${n}.${lineNo(r.ref)}`);
           const wd = r.words.filter(x => x.lemma && gloss(x));
           return `<div class="ln" id="l${lineNo(r.ref)}"><div class="ref">${esc(ref)}</div><p class="tx" lang="${esc(w.lang)}" dir="${dir}">${esc(joinWords(r.words))}</p>`
-            + (ko && r.trans ? `<p class="tr">${esc(r.trans)}</p>` : '')
+            + (trTxt(r) ? `<p class="tr">${esc(trTxt(r))}</p>` : '')
             + (wd.length ? `<p class="wd">${wd.map(x => `<b lang="${esc(w.lang)}">${esc(String(x.g).normalize('NFC'))}</b> ${lem(x) ? `<i lang="${esc(w.lang)}">${esc(lem(x))}</i> ` : ''}— ${esc(gloss(x))}`).join(' · ')}</p>` : '')
             + '</div>';
         }).join('\n');
