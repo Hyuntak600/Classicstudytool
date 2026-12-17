@@ -17026,15 +17026,20 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
 .sj-scan-btn[aria-pressed="true"]{opacity:1;color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
 .sj-scan-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 @media (pointer:coarse){.sj-scan-btn{height:30px;min-width:36px;opacity:.8}}
-.sj-scan-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:2px 0 6px}
-.sj-scan-row[hidden]{display:none}
-.sj-scan-in{flex:1 1 220px;min-width:0;height:30px;padding:0 8px;border:0;border-bottom:1px dashed var(--border);border-radius:0;background:transparent;color:var(--text-main);font:16px/1.2 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;letter-spacing:.08em}
-.sj-scan-in:focus{outline:none;border-bottom:1.5px solid var(--accent)}
-.sj-scan-in::placeholder{color:var(--text-faint);letter-spacing:.08em}
-.sj-scan-marks{display:flex;gap:3px}
-.sj-scan-marks button{min-width:28px;height:26px;padding:0 6px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:14px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;cursor:pointer}
-.sj-scan-marks button:hover{background:var(--bg-alt)}
-.sj-scan-marks button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+/* 스캔션: 행 상자 안, 원문 음절마다 바로 위에 장단 기호. 빈 칸은 옅은 점, 누르면 — ⏑ × 순서. 음절 오른쪽 위를 누르면 | ‖ */
+.greek-line.sj-scanned{line-height:2.75}
+.sj-scanned .greek-word[data-scan-txt]{white-space:nowrap}
+.sj-scanned .sy{position:relative}
+.sj-scanned .sy .sm,.sj-scanned .sy .sd{position:absolute;bottom:calc(100% - .12em);height:1em;font:400 .5em/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;font-style:normal;letter-spacing:0;color:var(--accent);cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+.sj-scanned .sy .sm{left:0;right:0;text-align:center;padding:0 .1em}
+.sj-scanned .sy .sm::before{content:attr(data-m)}
+.sj-scanned .sy .sm[data-m=""]::before{content:"·";color:var(--text-faint);opacity:.55}
+.sj-scanned .sy .sm:hover::before{opacity:1}
+.sj-scanned .sy .sd{right:-.5em;width:1em;text-align:center;z-index:1}
+.sj-scanned .sy .sd::before{content:attr(data-d);color:var(--ink-2,var(--text-sub))}
+.sj-scanned .sy .sd[data-d=""]:hover::before{content:"|";opacity:.3}
+@media (pointer:coarse){.sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1.6em;padding-top:.3em;box-sizing:content-box}}
+.sj-scan-old{font:14px/1.4 var(--serif),"Segoe UI Symbol",serif;color:var(--text-faint);letter-spacing:.06em;margin:-6px 0 4px}
 .sj-scan button{min-width:32px;height:28px;padding:0 8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:15px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols";cursor:pointer}
 .sj-scan button:hover{background:var(--bg-alt)}
 #sjPrintDlg,#sjRecall{position:fixed;inset:0;z-index:9000;display:flex;align-items:center;justify-content:center;background:rgba(20,16,10,.35);padding:16px}
@@ -17166,57 +17171,123 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close('sjRecall'); close('sjPrintDlg'); } });
   addRecallBtn();
 
-  /* ③ 스캔션: 운율(장단)로 쓴 작품에서만, 행 번호 옆 버튼 → 원문 바로 밑에 그 행의 스캔션 줄
+  /* ③ 스캔션: 운율(장단)로 쓴 작품에서만, 행 번호 옆 버튼 → 행 상자 안 원문 음절 바로 위에 장단 기호
      저장 키 scan::<containerId>::<ref>. 자동 판정은 하지 않는다(틀린 장단은 공부를 해친다) — 직접 적는 칸 */
   var SCAN_WORKS = { iliad: 1, odyssey: 1, meta: 1, aeneid: 1, odes: 1, oedipus: 1 };
-  var MARKS = [['—', '장음'], ['⏑', '단음'], ['×', '장단 아무거나'], ['|', '음보 경계'], ['‖', '휴지']];
   window.SJ_scanLine = function (block, refEl, lineEl, work, cid, ref) {
     if (!SCAN_WORKS[work] || !refEl || !lineEl) return;
     var key = 'scan::' + cid + '::' + ref, saved = '';
     try { saved = localStorage.getItem(key) || ''; } catch (e) {}
+    // 저장 형식 v2: 음절 번호별 기호 {m:{번호:'—'|'⏑'|'×'}, d:{번호:'|'|'‖'}}. 예전 형식(직접 적은 글)은 그대로 위에 보여 준다
+    var st = { m: {}, d: {} }, legacy = '';
+    if (saved.indexOf('v2:') === 0) { try { var o = JSON.parse(saved.slice(3)); st.m = o.m || {}; st.d = o.d || {}; } catch (e) {} }
+    else legacy = saved.trim();
     var btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'sj-scan-btn'; btn.textContent = '—⏑';
     btn.title = SJ_t('스캔션'); btn.setAttribute('aria-label', SJ_t('스캔션'));
-    var row = null, inp = null, timer = 0;
+    var built = false, on = false, legEl = null;
+    function hasAny() { return Object.keys(st.m).length > 0 || Object.keys(st.d).length > 0; }
+    function save() {
+      try {
+        if (legacy) { localStorage.setItem(key + '::old', legacy); legacy = ''; if (legEl) legEl.remove(); }
+        if (hasAny()) localStorage.setItem(key, 'v2:' + JSON.stringify(st)); else localStorage.removeItem(key);
+      } catch (e) {}
+      btn.classList.toggle('has', hasAny());
+    }
+    var CYC = ['', '—', '⏑', '×'], DCYC = ['', '|', '‖'];
     function build() {
-      row = document.createElement('div'); row.className = 'sj-scan-row';
-      inp = document.createElement('input'); inp.type = 'text'; inp.className = 'sj-scan-in';
-      inp.value = saved; inp.spellcheck = false; inp.autocomplete = 'off';
-      inp.placeholder = '— ⏑ ⏑ | — — | — ⏑ ⏑ | …'; inp.setAttribute('aria-label', SJ_t('스캔션'));
-      inp.addEventListener('click', function (e) { e.stopPropagation(); });
-      inp.addEventListener('input', function () {
-        clearTimeout(timer);
-        timer = setTimeout(function () {
-          try { if (inp.value.trim()) localStorage.setItem(key, inp.value); else localStorage.removeItem(key); } catch (e) {}
-          btn.classList.toggle('has', !!inp.value.trim());
-        }, 400);
-      });
-      var marks = document.createElement('div'); marks.className = 'sj-scan-marks'; marks.setAttribute('role', 'toolbar'); marks.setAttribute('aria-label', SJ_t('운율 기호'));
-      MARKS.forEach(function (m) {
-        var b = document.createElement('button'); b.type = 'button'; b.textContent = m[0]; b.title = SJ_t(m[1]); b.setAttribute('aria-label', SJ_t(m[1]));
-        b.addEventListener('mousedown', function (ev) { ev.preventDefault(); });   // 입력칸 포커스·커서 유지
-        b.addEventListener('click', function (ev) {
-          ev.stopPropagation();
-          var a = inp.selectionStart == null ? inp.value.length : inp.selectionStart, z = inp.selectionEnd == null ? a : inp.selectionEnd;
-          var t = (m[0] === '|' || m[0] === '‖') ? ' ' + m[0] + ' ' : m[0];
-          inp.setRangeText(t, a, z, 'end'); inp.focus(); inp.dispatchEvent(new Event('input', { bubbles: true }));
+      built = true;
+      var n = 0;
+      lineEl.querySelectorAll('.greek-word').forEach(function (wEl) {
+        var txt = wEl.textContent, parts = SJ_syllables(txt, work);
+        if (!parts) return;
+        wEl.dataset.scanTxt = txt; wEl.textContent = '';
+        parts.forEach(function (p) {
+          var i = n++, sy = document.createElement('span'); sy.className = 'sy';
+          var sm = document.createElement('span'); sm.className = 'sm'; sm.dataset.m = st.m[i] || '';
+          sm.setAttribute('aria-hidden', 'true');
+          sm.addEventListener('click', function (e) {
+            e.stopPropagation(); e.preventDefault();
+            var v = CYC[(CYC.indexOf(sm.dataset.m) + 1) % CYC.length];
+            sm.dataset.m = v; if (v) st.m[i] = v; else delete st.m[i]; save();
+          });
+          var sd = document.createElement('span'); sd.className = 'sd'; sd.dataset.d = st.d[i] || '';
+          sd.setAttribute('aria-hidden', 'true');
+          sd.addEventListener('click', function (e) {
+            e.stopPropagation(); e.preventDefault();
+            var v = DCYC[(DCYC.indexOf(sd.dataset.d) + 1) % DCYC.length];
+            sd.dataset.d = v; if (v) st.d[i] = v; else delete st.d[i]; save();
+          });
+          sy.appendChild(sm); sy.appendChild(sd); sy.appendChild(document.createTextNode(p));
+          wEl.appendChild(sy);
         });
-        marks.appendChild(b);
       });
-      row.appendChild(inp); row.appendChild(marks);
-      row.addEventListener('click', function (e) { e.stopPropagation(); });
-      lineEl.parentNode.insertBefore(row, lineEl.nextSibling);
+      if (legacy) {
+        legEl = document.createElement('div'); legEl.className = 'sj-scan-old'; legEl.textContent = legacy;
+        lineEl.insertBefore(legEl, lineEl.firstChild);
+      }
     }
-    function set(on, focus) {
-      if (on && !row) build();
-      if (row) row.hidden = !on;
+    function unbuild() {
+      lineEl.querySelectorAll('.greek-word[data-scan-txt]').forEach(function (wEl) { wEl.textContent = wEl.dataset.scanTxt; delete wEl.dataset.scanTxt; });
+      if (legEl) { legEl.remove(); legEl = null; }
+      built = false;
+    }
+    function set(v) {
+      on = v;
+      if (on && !built) build();
+      if (!on && built) unbuild();
+      lineEl.classList.toggle('sj-scanned', on);
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-      if (on && focus) inp.focus();
     }
-    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!row || row.hidden, true); });
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!on); });
     refEl.insertBefore(btn, refEl.children[1] || null);
-    btn.classList.toggle('has', !!saved);
-    set(!!saved, false);
+    btn.classList.toggle('has', hasAny() || !!legacy);
+    if (hasAny() || legacy) set(true);
+  };
+  /* 그리스어·라틴어 음절 나누기(표시용). 모음·이중모음을 핵으로, 자음 하나는 뒤 음절로, 둘 이상은 마지막 하나(폐쇄음+유음은 둘)를 뒤로 */
+  var COMB = /[\u0300-\u036f\u0345\u1dc0-\u1dff]/;
+  var GR_V = 'αεηιουω', LA_V = 'aeiouy', STOPS = 'πβφτδθκγχpbtdcgf', LIQ = 'λρlr';
+  var GR_DI = { 'αι': 1, 'ει': 1, 'οι': 1, 'υι': 1, 'αυ': 1, 'ευ': 1, 'ηυ': 1, 'ου': 1, 'ωυ': 1 }, LA_DI = { 'ae': 1, 'au': 1, 'oe': 1 };
+  window.SJ_syllables = function (s, work) {
+    var greek = /[\u0370-\u03ff\u1f00-\u1fff]/.test(s), gs = [];
+    Array.from(s).forEach(function (c) { if (COMB.test(c) && gs.length) gs[gs.length - 1] += c; else gs.push(c); });
+    var info = gs.map(function (g) {
+      var d = g.normalize('NFD'), b = d.charAt(0).toLowerCase();
+      var t = (greek ? GR_V : LA_V).indexOf(b) >= 0 ? 'V' : (/\p{L}/u.test(b) ? 'C' : 'P');
+      return { g: g, b: b, t: t, mark: /[\u0313\u0314\u0300\u0301\u0342]/.test(d), dia: /\u0308/.test(d) };
+    });
+    if (!greek) info.forEach(function (x, i) {   // 라틴어: qu·gu+모음의 u, 낱말 첫머리·모음 사이의 i 는 자음
+      var p = info[i - 1], q = info[i + 1];
+      if (x.b === 'u' && p && (p.b === 'q' || (p.b === 'g' && i >= 2 && info[i - 2].t === 'C' && info[i - 2].b === 'n')) && q && q.t === 'V') x.t = 'C';
+      if (x.b === 'i' && q && q.t === 'V' && (!p || p.t === 'P' || p.t === 'V')) x.t = 'C';
+    });
+    var nuc = [];   // [시작, 끝]
+    info.forEach(function (x, i) {
+      if (x.t !== 'V') return;
+      var last = nuc[nuc.length - 1];
+      if (last && last[1] === i - 1 && last[0] === last[1] && !x.dia) {
+        var pr = info[i - 1], pair = pr.b + x.b;
+        if ((greek ? GR_DI[pair] && !pr.mark : LA_DI[pair])) { last[1] = i; return; }
+      }
+      nuc.push([i, i]);
+    });
+    if (!nuc.length) return null;
+    var cuts = [0];
+    for (var k = 0; k < nuc.length - 1; k++) {
+      var a = nuc[k][1] + 1, z = nuc[k + 1][0], cons = [];
+      for (var j = a; j < z; j++) if (info[j].t === 'C' && !(info[j].b === 'u' && j > 0 && /[qg]/.test(info[j - 1].b))) cons.push(j);   // qu·gu 는 자음 하나
+      var cut;
+      if (!cons.length) cut = a;
+      else if (cons.length === 1) cut = cons[0];
+      else {
+        var c1 = info[cons[cons.length - 2]].b, c2 = info[cons[cons.length - 1]].b;
+        cut = (STOPS.indexOf(c1) >= 0 && LIQ.indexOf(c2) >= 0) ? cons[cons.length - 2] : cons[cons.length - 1];
+      }
+      cuts.push(cut);
+    }
+    var out = [];
+    for (var m = 0; m < cuts.length; m++) out.push(gs.slice(cuts[m], m + 1 < cuts.length ? cuts[m + 1] : gs.length).join(''));
+    return out;
   };
 })();
 </script>
