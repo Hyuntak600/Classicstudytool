@@ -16552,6 +16552,48 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   walk(document.body); title();
 })();
 </script>
+<style id="sj-menu-css">
+/* 설정(⋯) 메뉴 묶음: 내 기록 · 화면, 정보 추가는 맨 아래 작게 (2026-12-17 운영자: 버튼이 너무 많고 번잡함) */
+.sj-menu-h{margin:6px 12px 2px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint)}
+.sj-menu-h:first-child{margin-top:2px}
+.sj-menu-sep{height:0;border-top:0.5px solid var(--border);margin:4px 6px}
+.nav-more-menu .sj-sub-btn{display:flex;align-items:center;gap:8px}
+.sj-sub-btn>span{flex:1;min-width:0}
+.sj-sub.open .sj-lang-chev{transform:rotate(180deg)}
+.sj-sub-list{display:flex;flex-direction:column;gap:2px;margin:0 0 2px 10px;padding-left:6px;border-left:1px solid var(--border)}
+.sj-sub-list[hidden]{display:none}
+.nav-more-menu .sj-sub-list .site-nav-link{font-size:13px;padding:8px 10px}
+.sj-menu-grouped .sj-lang{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.nav-more-menu .sj-menu-minor{font-size:12.5px;color:var(--text-sub);padding:8px 12px}
+</style>
+<script id="sj-menu-js">
+(function () {
+  var menu = document.getElementById('navMoreMenu'); if (!menu || menu.classList.contains('sj-menu-grouped')) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var CHEV = '<svg class="sj-lang-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  function head(t) { var h = document.createElement('p'); h.className = 'sj-menu-h'; h.textContent = t; return h; }
+  function sub(id, label, items) {   // 한 줄을 누르면 아래로 펼쳐지는 묶음 (메뉴는 닫히지 않음)
+    var wrap = document.createElement('div'); wrap.className = 'sj-sub';
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'site-nav-link sj-sub-btn'; b.id = id;
+    b.setAttribute('aria-expanded', 'false'); b.innerHTML = '<span></span>' + CHEV; b.firstChild.textContent = label;
+    var list = document.createElement('div'); list.className = 'sj-sub-list'; list.hidden = true;
+    items.forEach(function (x) { if (x) list.appendChild(x); });
+    b.addEventListener('click', function (e) { e.stopPropagation(); var o = list.hidden; list.hidden = !o; b.setAttribute('aria-expanded', String(o)); wrap.classList.toggle('open', o); });
+    wrap.appendChild(b); wrap.appendChild(list); return wrap;
+  }
+  var theme = $('themeToggle'), themeRow = theme && theme.closest('.nav-more-row'), lang = menu.querySelector('.sj-lang');
+  var order = [
+    head('내 기록'), $('memoViewBtn'), $('bookmarkViewBtn'), $('sjExpMenuBtn'),
+    head('화면'), themeRow, $('sjSizeBtn'), sub('sjBgSubBtn', '배경 그림', [$('bgToggle'), $('artSetBtn'), $('artViewBtn')]), lang
+  ];
+  var add = $('addInfoBtn');
+  var frag = document.createDocumentFragment();
+  order.forEach(function (x) { if (x) frag.appendChild(x); });
+  if (add) { var sep = document.createElement('div'); sep.className = 'sj-menu-sep'; frag.appendChild(sep); add.classList.add('sj-menu-minor'); frag.appendChild(add); }
+  [].slice.call(menu.children).forEach(function (x) { frag.appendChild(x); });   // 묶음에 안 든 나머지는 맨 끝에 그대로
+  menu.appendChild(frag); menu.classList.add('sj-menu-grouped');
+})();
+</script>
 <script id="sj-boot-ready">document.documentElement.classList.add('sj-ready')</script>
 </body>
 </html>
