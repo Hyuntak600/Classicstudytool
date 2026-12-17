@@ -2280,4 +2280,15 @@
 "천리강산도 (첫머리)":"Tausend Li Flüsse und Berge (Anfang)",
 "부춘산거도 (부분)":"Wohnen in den Fuchun-Bergen (Detail)",
 "평정이리회부전도 중 악뢰찰라도 전투":"Die Schlacht von Oroi-Jalatu, aus der Eroberung der Dsungarei",
-"청 궁정 화원 (카스틸리오네 등 원화)":"Qing-Hofmaler (nach Castiglione u. a.)"}
+"청 궁정 화원 (카스틸리오네 등 원화)":"Qing-Hofmaler (nach Castiglione u. a.)",
+"통사":"Syntax",
+"자판 변환":"Tastaturumwandlung",
+"pp·현재":"Präs.",
+"pp·미래":"Fut.",
+"pp·부정과거 능동":"Aor. Akt.",
+"pp·완료 능동":"Perf. Akt.",
+"pp·완료 중수동":"Perf. Med./Pass.",
+"pp·부정과거 수동":"Aor. Pass.",
+"pp·부정사":"Inf.",
+"pp·완료":"Perf.",
+"pp·목적분사":"Supin / PPP"}

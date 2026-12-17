@@ -2280,4 +2280,15 @@
 "천리강산도 (첫머리)":"Mille li de fleuves et de montagnes (début)",
 "부춘산거도 (부분)":"Demeure dans les monts Fuchun (détail)",
 "평정이리회부전도 중 악뢰찰라도 전투":"La bataille d’Oroi-Jalatu, des Conquêtes de la Dzoungarie",
-"청 궁정 화원 (카스틸리오네 등 원화)":"Peintres de la cour Qing (d’après Castiglione et al.)"}
+"청 궁정 화원 (카스틸리오네 등 원화)":"Peintres de la cour Qing (d’après Castiglione et al.)",
+"통사":"Syntaxe",
+"자판 변환":"Conversion clavier",
+"pp·현재":"prés.",
+"pp·미래":"fut.",
+"pp·부정과거 능동":"aor. act.",
+"pp·완료 능동":"parf. act.",
+"pp·완료 중수동":"parf. moy./pass.",
+"pp·부정과거 수동":"aor. pass.",
+"pp·부정사":"inf.",
+"pp·완료":"parf.",
+"pp·목적분사":"supin / PPP"}
