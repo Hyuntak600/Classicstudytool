@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { AUDIENCES, AT } from './seo_audiences.mjs';
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const CJK = /[\u3400-\u9fff\uf900-\ufaff]/, HANGUL = /[가-힣]/;
 const joinWords = ws => ws.map(w => w.g || '').join(ws[0] && CJK.test(ws[0].g || '') ? '' : ' ').normalize('NFC');
@@ -120,7 +121,13 @@ h2{font-size:.85rem;font-weight:600;color:var(--sub);margin:2.25rem 0 .25rem}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.8rem;color:var(--sub)}
 footer a{color:var(--sub)}
-.alt{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.2rem .8rem}`;
+.alt{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.2rem .8rem}
+.lead{font-size:1.05rem;max-width:40em;margin:.25rem 0 1rem}
+.pts{margin:0 0 1.5rem;padding-left:1.1rem;max-width:40em;color:var(--sub);font-size:.92rem}.pts li{margin:.15rem 0}
+.tag{font-size:.72rem;color:var(--sub);border:1px solid var(--line);border-radius:4px;padding:0 .3rem;margin-left:.35rem;white-space:nowrap}
+.bk{display:block;font-size:.8rem;margin:.1rem 0 .2rem}.bk a{color:var(--accent);margin-right:.5rem;text-decoration:none}
+.note{font-size:.85rem;color:var(--sub);max-width:40em;margin:1.5rem 0 0}
+.aud{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 1.25rem;padding:0;list-style:none}.aud a{display:block;padding:.3rem .75rem;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:.85rem}.aud a:hover{border-color:var(--sub)}`;
 
 function loadFile(file, cache) {
   if (cache.has(file)) return cache.get(file);
@@ -194,6 +201,7 @@ ${others.length ? `<div class="alt notranslate" translate="no"><span translate="
 
 export function buildSeoPages({ root, out, site }) {
   const cat = JSON.parse(fs.readFileSync(path.join(root, 'data', 'catalog.json'), 'utf8'));
+  const audKeys = a => a.groups.flatMap(g => g.items ? g.items.map(i => i[0]) : g.prefix ? Object.keys(cat.works).filter(k => k.startsWith(g.prefix)) : g.keys);
   { const sh = fs.readFileSync(path.join(root, 'shell.html'), 'utf8'), a = sh.indexOf('html.sj-boot body>*{'), b = sh.indexOf('</style>', a);
     BOOT_CSS = a > 0 && b > a ? sh.slice(a, b).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '') : 'html.sj-boot body>*{visibility:hidden}'; }
   const SEO = {}; for (const L of LANGS) SEO[L.ui] = seoOf(root, L.ui);
@@ -202,7 +210,7 @@ export function buildSeoPages({ root, out, site }) {
   const tr = (L, ko) => L.ui === 'ko' || ko == null || ko === '' ? ko : (D[L.ui][ko] != null ? D[L.ui][ko] : null);
   const urls = [], cache = new Map(), done = {}, perLang = {}, mixed = [];
   let thin = 0, pages = 0, bytes = 0;
-  const byWork = {};
+  const byWork = {}, info = {};
   cat.chapters.forEach(c => (byWork[c.key] = byWork[c.key] || []).push(c));
   const write = (L, rel, html) => {
     // 한국어가 아닌 페이지: 원문(lang 이 달린 칸)과 '한국어' 언어 링크를 빼고 한글이 남으면 기록
@@ -223,6 +231,10 @@ export function buildSeoPages({ root, out, site }) {
     cache.clear();   // 작품이 바뀌면 묶음을 비운다(메모리)
     if (!have.length) continue;
     done[key] = true;
+    info[key] = { books: new Set(have.map(h => h.c.book)),
+      aKo: have.some(h => h.rows.some(r => r.words.some(x => x.gloss_kr || x.meaning))),
+      aEn: have.some(h => h.rows.some(r => r.words.some(x => x.gloss_en && !HANGUL.test(x.gloss_en)))),
+      tr: Object.fromEntries(LANGS.map(L => [L.ui, L.ui === 'ko' ? have.some(h => h.rows.some(r => r.trans)) : have.some(h => h.c.file && fs.existsSync(path.join(root, 'data', 'trans', L.ui, path.basename(h.c.file))))])) };
     const dir = RTL.has(w.lang) ? 'rtl' : 'ltr';
     const workAlts = LANGS.map(L => ({ L, rel: key }));
 
@@ -284,8 +296,46 @@ ${lines}
         body: `<p class="crumb"><a href="../library/">${esc(s.lib)}</a></p>
 <h1>${esc(wn)}</h1>
 <p class="sub">${esc(ko ? [w.langName, w.orig, w.author || w.cat, w.note].filter(Boolean).join(' · ') : subLine(L, w))}</p>
-${intro ? `<section class="intro">${intro.split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('')}<p class="by">${esc(BY_US[L.ui])}</p></section>\n` : ''}${s.tapApp ? `<p class="sub">${esc(s.tapApp)}</p>\n` : ''}<a class="open" href="${up}shell.html?lang=${L.ui}#/${esc(key)}/${have[0].c.book}">${esc(s.open)}</a>
+${intro ? `<section class="intro">${intro.split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('')}<p class="by">${esc(BY_US[L.ui])}</p></section>\n` : ''}${(() => { const a = AUDIENCES.filter(x => audKeys(x).includes(key)); return a.length ? `<ul class="aud">${a.map(x => `<li><a href="${up}${L.dir ? L.dir + '/' : ''}learn/${x.slug}/">${esc(AT[L.ui][x.slug].name)}</a></li>`).join('')}</ul>\n` : ''; })()}${s.tapApp ? `<p class="sub">${esc(s.tapApp)}</p>\n` : ''}<a class="open" href="${up}shell.html?lang=${L.ui}#/${esc(key)}/${have[0].c.book}">${esc(s.open)}</a>
 <ul class="grid">${have.map(h => `<li><a href="${href(h.c.book)}" aria-label="${esc(ko ? w.title + ' ' + h.c.book + (w.unit || '권') : wn + ' ' + unitName(L, w, key, h.c.book))}">${h.c.book}</a></li>`).join('')}</ul>` }));
+    }
+  }
+
+  // 독자층별 소개 페이지 /learn/<slug>/ : 10개 언어 (scripts/seo_audiences.mjs)
+  for (const A of AUDIENCES) {
+    const alts = LANGS.map(L => ({ L, rel: `learn/${A.slug}` }));
+    for (const L of LANGS) {
+      const t = AT[L.ui], x = t[A.slug], ko = L.ui === 'ko', full = FULL.has(L.ui);
+      const up = L.dir ? '../../../' : '../../', dp = L.dir ? L.dir + '/' : '';
+      const tags = k => { const i = info[k]; return i ? [(ko ? i.aKo : i.aEn) ? t.tagA : '', i.tr[L.ui] ? t.tagT : ''].filter(Boolean).map(v => `<span class="tag">${esc(v)}</span>`).join('') : ''; };
+      const bookHref = (k, n) => full ? `${up}${dp}${k}/${n}/` : `${up}shell.html?lang=${L.ui}#/${k}/${n}`;
+      const listed = [];
+      const groups = A.groups.map(g => {
+        const rows = (g.items || audKeys({ groups: [g] }).map(k => [k, null])).filter(([k]) => done[k] && cat.works[k]).map(([k, bks]) => {
+          const w = cat.works[k]; listed.push(k);
+          const nb = (bks || []).filter(n => info[k].books.has(n));
+          return `<li><a href="${up}${dp}${k}/">${esc(workName(L, w))}</a>${w.orig ? ` <small lang="${esc(w.lang)}">${esc(w.orig)}</small>` : ''}${tags(k)}`
+            + (nb.length && info[k].books.size > 1 ? `<span class="bk">${esc(t.books)}: ${nb.map(n => `<a href="${bookHref(k, n)}">${esc(ko ? n + (w.unit || '권') : unitName(L, w, k, n))}</a>`).join('')}</span>` : '') + '</li>';
+        });
+        return rows.length ? `<h2>${esc(x.g[g.id])}</h2><ul class="works${g.items ? ' one' : ''}">${rows.join('')}</ul>` : '';
+      }).join('\n');
+      const others = AUDIENCES.filter(o => o !== A);
+      const ld = { '@context': 'https://schema.org', '@graph': [
+        { '@type': 'CollectionPage', name: x.h, description: x.d, inLanguage: L.hl, url: site ? site + '/' + relOf(L, `learn/${A.slug}`) : undefined, isAccessibleForFree: true,
+          audience: { '@type': A.slug === 'exams' ? 'EducationalAudience' : 'Audience', audienceType: x.name, ...(A.slug === 'exams' ? { educationalRole: 'student' } : {}) },
+          isPartOf: { '@type': 'WebSite', name: 'Unstolen', url: site || undefined },
+          mainEntity: { '@type': 'ItemList', numberOfItems: [...new Set(listed)].length, itemListElement: [...new Set(listed)].map((k, i) => ({ '@type': 'ListItem', position: i + 1, name: workName(L, cat.works[k]), url: site ? site + '/' + relOf(L, k) : undefined })) } },
+        { '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: S[L.ui].lib, item: site ? site + '/' + relOf(L, 'library') : undefined },
+          { '@type': 'ListItem', position: 2, name: x.name }] }] };
+      write(L, `learn/${A.slug}`, page({ L, rel: `learn/${A.slug}`, site, alts, title: x.t, desc: clip(x.d, 160), ld,
+        body: `<p class="crumb"><a href="${up}${dp}library/">${esc(S[L.ui].lib)}</a> › ${esc(t.nav)}</p>
+<h1>${esc(x.h)}</h1>
+<p class="lead">${esc(x.lead)}</p>
+<ul class="pts">${x.pts.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+<a class="open" href="${up}shell.html?lang=${L.ui}">${esc(S[L.ui].open)}</a>
+${groups}
+${x.note ? `<p class="note">${esc(x.note)}</p>\n` : ''}<h2>${esc(t.nav)}</h2><ul class="aud">${others.map(o => `<li><a href="../${o.slug}/">${esc(t[o.slug].name)}</a></li>`).join('')}</ul>` }));
     }
   }
 
@@ -295,7 +345,7 @@ ${intro ? `<section class="intro">${intro.split(/\n\n+/).map(p => `<p>${esc(p)}<
     const s = S[L.ui];
     const groups = LANG_ORDER.map(([lang, name]) => [lang === 'ko-Hani' ? s.hanKr : (tr(L, name) || name), Object.entries(cat.works).filter(([k, w]) => w.lang === lang && done[k])]).filter(g => g[1].length);
     write(L, 'library', page({ L, rel: 'library', site, alts: libAlts, title: s.libTitle, desc: s.libDesc,
-      body: `<h1>${esc(s.lib)}</h1>\n<p class="sub">${esc(fmt(s.count, Object.keys(done).length))}</p>\n`
+      body: `<h1>${esc(s.lib)}</h1>\n<p class="sub">${esc(fmt(s.count, Object.keys(done).length))}</p>\n<ul class="aud" aria-label="${esc(AT[L.ui].nav)}">${AUDIENCES.map(a => `<li><a href="../learn/${a.slug}/">${esc(AT[L.ui][a.slug].name)}</a></li>`).join('')}</ul>\n`
         + groups.map(([name, ws]) => `<h2>${esc(name)}</h2><ul class="works">${ws.map(([k, w]) => `<li><a href="../${k}/">${esc(workName(L, w))}</a>${w.orig ? ` <small lang="${esc(w.lang)}">${esc(w.orig)}</small>` : ''}</li>`).join('')}</ul>`).join('\n') }));
   }
   // 목록 페이지가 사이트맵 앞쪽에
