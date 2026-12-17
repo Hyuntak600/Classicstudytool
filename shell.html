@@ -14420,6 +14420,13 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 /* 한국어가 아닌 화면: 한국어 AI 해설 접힘 칸 */
 /* 폰: 행 칸이 양옆으로 24px 번지는데 화면 여백은 20px → 4px 넘침(문서 폭 394). 여백만큼만 번지게 */
 @media (max-width:640px){.study-view .line-block{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
+/* 폰(2026-12-17): 한 줄에 단어가 2~3개밖에 안 들어가 답답함 → 원문 글씨 80%, 원문 칸·행 좌우 여백과 단어 사이 간격을 줄임. 글씨 크기 설정(--read-scale)은 그대로 곱해진다 */
+@media (max-width:640px){
+  .study-view .line-block{padding-left:10px;padding-right:10px}
+  .study-view .greek-line{zoom:calc(var(--read-scale,1) * .8);padding:14px 14px;line-height:2}
+  .study-view .greek-word{margin-right:.42em}
+  :is(#view-genesis1,.heb-view) .greek-word{margin-left:.42em}
+}
 /* 폰 단어장(2026-12-17): 플래시카드 선택칸 3개가 한 줄을 고집해 레이아웃 폭이 522~563px로 늘고(고정 창까지 잘림), 머리 버튼도 넘쳤다 */
 @media (max-width:640px){.vocab-flash-selects{flex-wrap:wrap}.vocab-flash-selects>*{flex:1 1 auto;min-width:0}.vocab-flash-select{max-width:100%}
 .vocab-flash-modal-answer-wrap{flex-direction:column;align-items:stretch;gap:10px}.vocab-flash-modal-answer-wrap>*{max-width:100%}
