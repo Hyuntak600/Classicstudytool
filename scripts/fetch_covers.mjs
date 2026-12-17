@@ -24,14 +24,19 @@ for (const [id, c] of Object.entries(covers)) {
   const out = path.join(ROOT, c.img);
   if (!out.startsWith(path.join(ROOT, 'img', 'covers'))) { console.log('건너뜀(저장 경로)', id, c.img); fail++; continue; }
   try {
-    const r = await fetch(c.fetch, { headers: UA });
+    let r;
+    for (const wait of [0, 10000, 30000, 60000]) {   // 429(요청 너무 많음)이면 기다렸다 다시
+      if (wait) { console.log('  429, 기다림', wait / 1000 + '초'); await new Promise(z => setTimeout(z, wait)); }
+      r = await fetch(c.fetch, { headers: UA });
+      if (r.status !== 429) break;
+    }
     if (!r.ok) throw new Error('HTTP ' + r.status);
     const buf = Buffer.from(await r.arrayBuffer());
     fs.writeFileSync(out, buf);
     delete c.fetch; got++;
     console.log('받음', id, c.img, Math.round(buf.length / 1024) + 'KB');
   } catch (e) { console.log('실패', id, e.message); fail++; }
-  await new Promise(r => setTimeout(r, 600));   // 요청 제한(429) 피하기
+  await new Promise(r => setTimeout(r, 3000));   // 요청 제한(429) 피하기
 }
 fs.writeFileSync(FILE, head + 'window.__COVERS = ' + JSON.stringify(covers, null, 1) + ';\n');
 console.log(`완료: 받음 ${got} · 못 받음 ${fail}`);
