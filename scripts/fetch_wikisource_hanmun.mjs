@@ -102,8 +102,13 @@ function stripNotes(s, mode) {
 function toSentences(rawLines, mode) {
   const joined = rawLines.filter(t => !/\*$/.test(t)).map(t => t + (/[\p{L}\p{N}]$/u.test(t) ? '\n' : '')).join('');
   return stripNotes(joined, mode).split('\n').flatMap(x => sentences(x.replace(/^[，、；：\s]+/, '')))
-    .map(x => x.replace(/^[，、；：]+/, '')).filter(x => /[\p{L}\p{N}]/u.test(x));
+    .map(x => x.replace(/^[，、；：]+/, '')).filter(x => /[\p{L}\p{N}]/u.test(x))
+    .filter(x => !NOTTEXT.test(x))
+    .filter((x, i, arr) => { const c = arr.findIndex(y => PAGELINE.test(y)); return c < 0 || i < c; });
 }
+// 원문이 아닌 문장: 저작권 안내 틀, 'Publicdomain…false' 찌꺼기, 구두점 저작권 안내. 현대 교감기(「一四二三頁六行…」)는 거기서부터 끝까지 버린다.
+const NOTTEXT = /作品在全世界都屬於公有領域|^(Publicdomain|false)+$|^本作品原文沒有句讀|^今人為方便閱讀而添加標點|Template:|\{\{|\}\}/;
+const PAGELINE = /^[〇一二三四五六七八九]+頁[〇一二三四五六七八九]+行/;
 
 const END = '。！？', CLOSE = '」』”’）〉》】］〕', OPEN = '「『《（〈“‘【［〔';
 function sentences(line) {
