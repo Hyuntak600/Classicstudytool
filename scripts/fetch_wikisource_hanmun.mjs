@@ -16,9 +16,9 @@ const UA = 'GenericTextFetcher/1.0 (batch script; public-domain texts)';
 const pad = (n, w) => String(n).padStart(w, '0');
 
 const WORKS = {
-  shiji:      { name: 'Shiji',      ref: '사기 ',     max: 130, titles: n => [[`史記/卷${pad(n, 3)}`]] },
-  houhanshu:  { name: 'Houhanshu',  ref: '후한서 ',   max: 120, titles: n => [[`後漢書/卷${n}上`, `後漢書/卷${n}下`], [`後漢書/卷${n}`]] },
-  samguksagi: { name: 'Samguksagi', ref: '삼국사기 ', max: 50,  titles: n => [[`三國史記/卷${pad(n, 2)}`]] },
+  shiji:      { name: 'Shiji',      ref: '사기 ',     max: 130, tables: n => n >= 13 && n <= 22, titles: n => [[`史記/卷${pad(n, 3)}`]] },
+  houhanshu:  { name: 'Houhanshu',  ref: '후한서 ',   max: 120, tables: () => false, titles: n => [[`後漢書/卷${n}上`, `後漢書/卷${n}下`], [`後漢書/卷${n}`]] },
+  samguksagi: { name: 'Samguksagi', ref: '삼국사기 ', max: 50,  tables: n => n >= 29 && n <= 31, titles: n => [[`三國史記/卷${pad(n, 2)}`]] },
 };
 
 const args = process.argv.slice(2);
@@ -45,12 +45,18 @@ async function exists(titles) {
 }
 
 const DROP = /[◄►←→]|姊妹|维基|維基|數據項|数据项|本作品|公有領域|公有领域|授權|授权|版權|版权|License|PD-old|上一卷|下一卷|返回/;
-function textOf(html) {
+// 표가 아닌 권인데 본문이 거의 없으면 문서가 본문을 표 틀 안에 넣은 경우다 → keepTables 로 다시 읽는다.
+function shape(html) {
+  const $ = cheerio.load(html), r = $('.mw-parser-output').first();
+  return `표 ${r.find('table').length}개, 문단 ${r.find('p').length}개, dd ${r.find('dd').length}개, 한자 ${(r.text().match(/[\u3400-\u9fff]/g) || []).length}자`;
+}
+function textOf(html, keepTables = false) {
   const $ = cheerio.load(html);
   const root = $('.mw-parser-output').first();
   const cut = root.find('*').filter((_, e) => /^校勘[記记]$/.test($(e).text().trim())).first();   // 校勘記 부터 끝까지 뺀다
   if (cut.length) { cut.nextAll().remove(); cut.parentsUntil(root).each((_, p) => { $(p).nextAll().remove(); }); cut.remove(); }
-  root.find('style,script,link,sup,.reference,.references,.mw-references-wrap,.mw-editsection,.ws-noexport,.noprint,.navbox,.toc,#toc,#headerContainer,#headertemplate,.headertemplate,.wst-header,.ws-header,[class*="license"],[class*="License"],.mw-heading,h1,h2,h3,h4,h5,h6,table').remove();   // 소제목은 편집자가 붙인 것이라 뺀다
+  root.find('style,script,link,sup,.reference,.references,.mw-references-wrap,.mw-editsection,.ws-noexport,.noprint,.navbox,.toc,#toc,#headerContainer,#headertemplate,.headertemplate,.wst-header,.ws-header,[class*="license"],[class*="License"],.mw-heading,h1,h2,h3,h4,h5,h6' + (keepTables ? '' : ',table')).remove();
+  if (keepTables) root.find('td,th,tr').each((_, e) => { $(e).append('\n'); });   // 소제목은 편집자가 붙인 것이라 뺀다
   root.find('br').replaceWith('\n');
   root.find('p,div,dd,dt,li,h1,h2,h3,h4,h5,h6,pre,blockquote').each((_, e) => { $(e).append('\n'); });
   return root.text().split('\n')
@@ -86,7 +92,7 @@ function words(s) {
   return toks.map(g => ({ g }));
 }
 
-export { textOf, sentences, words };
+export { textOf, sentences, words, shape };
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) await main();
 
 async function main() {
@@ -101,20 +107,26 @@ for (const key of keys) {
     let titles = null;
     for (const cand of w.titles(n)) if (await exists(cand)) { titles = cand; break; }
     if (!titles) { report.push(`${key} ${n}: 위키문헌에 문서 없음`); continue; }
-    const lines = [], src = [];
+    let lines = [], src = [], htmls = [], how = '';
     for (const t of titles) {
       const j = await api({ action: 'parse', page: t, redirects: '1', prop: 'text|revid', disablelimitreport: '1', disableeditsection: '1' });
       if (!j.parse) { report.push(`${key} ${n}: ${t} 읽기 실패`); continue; }
       src.push(`「${j.parse.title}」(판 ${j.parse.revid})`);
+      htmls.push(j.parse.text);
       for (const l of textOf(j.parse.text)) lines.push(...sentences(l));
     }
-    const chars = lines.join('').length;
-    if (chars < 300) { report.push(`${key} ${n}: 본문이 ${chars}자뿐 — 표 위주라 건너뜀 (${src.join(', ')})`); continue; }
+    let chars = lines.join('').length;
+    if (chars < 300 && !w.tables(n)) {
+      const again = [];
+      for (const h of htmls) for (const l of textOf(h, true)) again.push(...sentences(l));
+      if (again.join('').length >= 300) { lines = again; chars = again.join('').length; how = ' — 본문이 표 틀 안에 있어 표째 읽음'; }
+    }
+    if (chars < 300) { report.push(`${key} ${n}: 본문이 ${chars}자뿐 — ${w.tables(n) ? '표 권이라' : '읽지 못해'} 건너뜀 (${src.join(', ')}; ${htmls.map(shape).join(' / ')})`); continue; }
     const rows = lines.map((s, i) => JSON.stringify({ ref: `${w.ref}${n}권.${i + 1}`, trans: '', words: words(s), plain: true }));
     const head = `// ${w.ref}${n}권 — 원문만. 본문: 위키문헌(zh.wikisource.org) ${src.join(', ')}, ${today} 받음. `
       + `원작은 퍼블릭 도메인, 위키문헌의 구두점·교감은 CC BY-SA 4.0. 각주·머리틀은 걷어 냄. scripts/fetch_wikisource_hanmun.mjs 로 받음.\n`;
     fs.writeFileSync(file, head + `window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};\nwindow.__RAW_CHAPTER_DATA['${id}'] = [\n${rows.join(',\n')}\n];\n`);
-    report.push(`${key} ${n}: ${rows.length}행 (${src.join(', ')})`);
+    report.push(`${key} ${n}: ${rows.length}행${how} (${src.join(', ')})`);
     console.log(report[report.length - 1]);
     done++;
   }
