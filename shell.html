@@ -17346,7 +17346,15 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 .sj-scanned .sy .sd{right:-.55em;width:1.1em;z-index:1}
 .sj-scanned .sy .sd::before{content:attr(data-d)}
 .sj-scanned .sy .sd[data-d=""]:hover::before{content:"|";opacity:.45}
-@media (pointer:coarse){.sj-scanned .sy .sm{min-width:30px;height:30px;line-height:30px}.sj-scanned .sy .sd{width:14px;right:-7px;height:30px;line-height:30px}.greek-line.sj-scanned{line-height:3.4}}
+/* 2026-12-17 휴대폰: 예전엔 표 자리를 폭 30px 로 키워서 좁은 음절끼리 동그라미가 겹치고 줄 위로 넘쳤다. 폭은 음절 크기에 맞추고,
+   누르는 범위는 위쪽으로만 늘린다(기호는 음절 바로 위에 그대로). 경계(| ‖) 칸도 옆 음절 표를 덮지 않게 좁힌다. */
+@media (pointer:coarse){
+  .greek-line.sj-scanned{line-height:3.3}
+  .sj-scanned .sy .sm,.sj-scanned .sy .sd{display:flex;align-items:flex-end;justify-content:center;height:1.75em;line-height:1.25;padding-bottom:.05em;box-sizing:border-box}
+  .sj-scanned .sy .sm{min-width:1.15em;max-width:1.6em;padding-left:0;padding-right:0}
+  .sj-scanned .sy .sd{width:.8em;right:-.4em}
+  .sj-scanned .sy .sm[data-m=""]::before{font-size:.8em;opacity:.8}
+}
 .sj-scan-old{font:14px/1.4 var(--serif),"Segoe UI Symbol",serif;color:var(--text-faint);letter-spacing:.06em;margin:-6px 0 4px}
 .sj-scan button{min-width:32px;height:28px;padding:0 8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:15px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols";cursor:pointer}
 .sj-scan button:hover{background:var(--bg-alt)}
