@@ -5470,6 +5470,48 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
   <div class="quiz-detail-list" id="vocabQuizDetailList"></div>
 </div>
 
+<!-- ================= 단어장: 작품(책) 요약 화면 (2026-12-18 다시 짬) ================= -->
+<div id="view-vocab-work" class="view">
+  <button class="back-link" onclick="openVocabHome()">← 단어장으로</button>
+  <h1 id="vwTitle"></h1>
+  <div class="vw-sum" id="vwSum"></div>
+  <div class="vw-bar" aria-hidden="true"><span id="vwBarFill"></span></div>
+  <div class="vw-actions">
+    <button type="button" class="vw-act" id="vwPracticeBtn"><b>연습하기</b><span>목록 · 가리기 · 입력</span></button>
+    <button type="button" class="vw-act" id="vwTestBtn"><b>시험보기</b><span>차수별 기록 · 오답노트</span></button>
+  </div>
+  <div class="vw-more" id="vwMore"></div>
+</div>
+
+<!-- ================= 단어장: 연습하기 ================= -->
+<div id="view-vocab-practice" class="view">
+  <button class="back-link" id="vpBack">← 요약으로</button>
+  <h1 id="vpTitle"></h1>
+  <div class="vp-tools">
+    <div class="vp-range-wrap">
+      <button type="button" class="vp-range-btn" id="vpRangeBtn" aria-haspopup="true" aria-expanded="false"></button>
+      <div class="vp-range-pop" id="vpRangePop" hidden></div>
+    </div>
+    <div class="vp-seg" id="vpStatus" role="group" aria-label="외운 정도">
+      <button type="button" data-v="all" class="on">전체</button>
+      <button type="button" data-v="todo">안 외움</button>
+      <button type="button" data-v="done">외움</button>
+    </div>
+  </div>
+  <div class="vp-tools">
+    <div class="vp-seg" id="vpHide" role="group" aria-label="가리기">
+      <button type="button" data-v="none" class="on">모두 보기</button>
+      <button type="button" data-v="g">원어 가리기</button>
+      <button type="button" data-v="m">뜻 가리기</button>
+    </div>
+    <button type="button" class="vp-tog" id="vpType" aria-pressed="false">입력</button>
+    <span class="sj-pf vp-kbd" id="vpKbd"><span class="sj-pf-l"></span></span>
+    <button type="button" class="vp-tog" id="vpFlash">카드로</button>
+  </div>
+  <p class="vp-count" id="vpCount"></p>
+  <div class="vp-list" id="vpList"></div>
+</div>
+
 <!-- ================= 준비 중 화면 ================= -->
 <div id="view-comingsoon" class="view">
   <button class="back-link" onclick="goBackView()">← 이전 화면</button>
@@ -16043,6 +16085,7 @@ function SJ_translitToggle(box, lang, fields) {
   paint();
   var first = fields[0].closest('.sj-pf'), l = first && first.querySelector('.sj-pf-l'); if (l) l.appendChild(wrap);
 }
+window.SJ_translitField = SJ_translitField; window.SJ_translitToggle = SJ_translitToggle; window.SJ_TL_HINT = TL_HINT;   // 단어장 연습하기(sj-vocab2-js)도 쓴다
 /* 품사·형태 분석 고르기 칩 (2026-12-17 운영자: "어차피 있는 것들이니까 드롭다운처럼 하기 쉽게"). 고르면 칸에 글로 적히고, 직접 적기도 그대로 된다 */
 var GR_POS = {
   grc: ['명사', '동사', '형용사', '대명사', '관사', '분사', '부사', '전치사', '접속사', '불변화사', '감탄사', '수사'],
@@ -18264,5 +18307,294 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
   (mq.addEventListener ? mq.addEventListener('change', function () { if (!mq.matches) root.classList.remove('sj-jn-show'); }) : 0);
 })();
 </script>
+<style id="sj-vocab2-css">
+/* 단어장 2026-12-18: 책 요약 → 연습하기·시험보기. 글자는 줄이고 숫자와 목록을 한눈에 */
+.vw-sum{display:flex;gap:0;margin:18px 0 10px}
+.vw-sum .vh-stat{padding:0 26px 0 0}
+.vw-sum .vh-stat+.vh-stat{padding-left:26px;border-left:1px solid var(--border)}
+.vw-bar{height:4px;background:var(--border-soft);border-radius:2px;overflow:hidden;margin:4px 0 22px;max-width:520px}
+.vw-bar span{display:block;height:100%;background:var(--accent);width:0}
+.vw-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:520px}
+.vw-act{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:18px 18px 16px;border:1px solid var(--border);border-radius:4px;background:var(--card-bg);color:var(--text-main);cursor:pointer;text-align:left}
+.vw-act b{font:600 17px var(--sans)}
+.vw-act span{font:12px var(--sans);color:var(--text-sub)}
+.vw-act:hover{border-color:var(--accent)}
+.vw-act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.vw-act:first-child{background:var(--text-main);border-color:var(--text-main);color:var(--bg)}
+.vw-act:first-child span{color:var(--bg);opacity:.75}
+.vw-more{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;max-width:520px}
+.vw-chip{min-height:34px;padding:0 12px;border:1px solid var(--border);border-radius:17px;background:transparent;color:var(--text-main);font:13px var(--sans);cursor:pointer}
+.vw-chip:hover{border-color:var(--accent)}
+.vw-chip b{font-weight:600;margin-left:4px}
+.vw-pick{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.28)}
+.vw-pick-card{width:100%;max-width:420px;max-height:70vh;overflow:auto;background:var(--bg);border-radius:10px 10px 0 0;padding:16px 16px 22px}
+.vw-pick-card h2{font:600 15px var(--sans);margin:0 0 10px}
+.vw-pick-card button.vw-pick-row{display:flex;justify-content:space-between;width:100%;min-height:44px;padding:0 4px;border:0;border-bottom:1px solid var(--border-soft);background:transparent;color:var(--text-main);font:15px var(--sans);cursor:pointer}
+.vw-pick-card button.vw-pick-row span{color:var(--text-sub);font-size:13px}
+@media (min-width:641px){.vw-pick{align-items:center}.vw-pick-card{border-radius:8px}}
+
+.vp-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+.vp-range-wrap{position:relative}
+.vp-range-btn{min-height:36px;padding:0 12px;border:1px solid var(--border);border-radius:4px;background:var(--card-bg);color:var(--text-main);font:14px var(--sans);cursor:pointer;max-width:70vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vp-range-btn::after{content:" ▾";color:var(--text-sub)}
+.vp-range-btn.narrow{border-color:var(--accent);color:var(--accent-dark)}
+.vp-range-pop{position:absolute;z-index:30;top:calc(100% + 4px);left:0;width:min(340px,86vw);max-height:60vh;overflow:auto;background:var(--card-bg);border:1px solid var(--border);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:8px}
+.vp-rg-all{display:flex;gap:6px;padding:2px 2px 8px;border-bottom:1px solid var(--border-soft);margin-bottom:6px}
+.vp-rg-all button{min-height:30px;padding:0 10px;border:1px solid var(--border);border-radius:15px;background:transparent;color:var(--text-main);font:12px var(--sans);cursor:pointer}
+.vp-rg-book{padding:4px 0 6px}
+.vp-rg-book>label{display:flex;align-items:center;gap:8px;min-height:34px;font:600 14px var(--sans);cursor:pointer}
+.vp-rg-book>label span{font-weight:400;color:var(--text-sub);font-size:12px}
+.vp-rg-parts{display:flex;flex-wrap:wrap;gap:6px;padding-left:26px}
+.vp-rg-parts label{display:inline-flex;align-items:center;gap:4px;min-height:30px;padding:0 9px;border:1px solid var(--border);border-radius:15px;font:12px var(--sans);cursor:pointer;color:var(--text-main)}
+.vp-rg-parts label:has(input:checked){border-color:var(--accent);background:var(--accent-light)}
+.vp-rg-parts input{position:absolute;opacity:0;pointer-events:none}
+.vp-seg{display:inline-flex;border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.vp-seg button{min-height:34px;padding:0 11px;border:0;background:transparent;color:var(--text-sub);font:13px var(--sans);cursor:pointer}
+.vp-seg button+button{border-left:1px solid var(--border)}
+.vp-seg button.on{background:var(--text-main);color:var(--bg)}
+.vp-tog{min-height:36px;padding:0 12px;border:1px solid var(--border);border-radius:4px;background:transparent;color:var(--text-main);font:13px var(--sans);cursor:pointer}
+.vp-tog[aria-pressed="true"]{background:var(--accent-light);border-color:var(--accent);color:var(--accent-dark)}
+.vp-kbd{display:inline-flex;align-items:center}
+.vp-kbd[hidden]{display:none}
+.vp-count{font:12px var(--sans);color:var(--text-sub);margin:6px 0 4px}
+.vp-list{border-top:1px solid var(--border)}
+.vp-row{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border-soft)}
+.vp-ck{width:28px;height:28px;border:1px solid var(--border);border-radius:50%;background:transparent;color:transparent;font:13px var(--sans);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.vp-ck.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#fff)}
+.vp-g{font-family:var(--serif);font-size:19px;line-height:1.3;color:var(--text-main);overflow-wrap:anywhere}
+.vp-g small{display:block;font:12px var(--sans);color:var(--text-sub);margin-top:2px}
+.vp-m{font:14px/1.45 var(--sans);color:var(--text-main);overflow-wrap:anywhere}
+.vp-row.done .vp-g,.vp-row.done .vp-m{opacity:.55}
+.vp-cover{display:block;width:100%;min-height:30px;border:0;border-radius:3px;background:var(--bg-alt);color:var(--text-faint);font:12px var(--sans);cursor:pointer;text-align:left;padding:0 10px}
+.vp-in{width:100%;min-height:34px;padding:0 9px;border:1px solid var(--border);border-radius:3px;background:var(--card-bg);color:var(--text-main);font:15px var(--sans);box-sizing:border-box}
+.vp-in.ok{border-color:#3d8b5a;background:color-mix(in srgb,#3d8b5a 10%,var(--card-bg))}
+.vp-in.no{border-color:#b54a3c;background:color-mix(in srgb,#b54a3c 9%,var(--card-bg))}
+.vp-ans{display:block;font:12px var(--sans);color:var(--text-sub);margin-top:3px}
+.vp-empty{padding:28px 0;color:var(--text-sub);font:14px var(--sans)}
+@media (max-width:640px){
+  .vw-sum .vh-stat{padding-right:18px}.vw-sum .vh-stat+.vh-stat{padding-left:18px}.vw-sum .vh-stat b{font-size:30px}
+  .vw-actions{gap:10px}.vw-act{padding:16px 14px 14px}
+  .vp-row{grid-template-columns:30px minmax(0,1fr) minmax(0,1.1fr);gap:8px}
+  .vp-g{font-size:17px}.vp-m{font-size:13px}
+  .vp-seg button{padding:0 9px}
+}
+</style>
+
+<script id="sj-vocab2-js">
+/* 단어장 다시 짜기 1단계 (운영자 2026-12-18): 단어장 → 책 → 요약(담은·외운·외울 것) → 연습하기 / 시험보기.
+   저장 형식은 그대로(vocabData·vocabMemorized·vocabSrs). 화면만 새로 그린다 */
+(function () {
+  if (typeof vocabOverview !== 'function') return;
+  var T = function (s) { return window.SJ_t ? SJ_t(s) : s; };
+  var F = function () { return SJ_f.apply(null, arguments); };
+  var $ = function (id) { return document.getElementById(id); };
+  var CH = 100;   // 연습 범위: 권 안에서 100행씩
+  var origChapters = openVocabChapters;
+  var cur = null;   // 지금 보는 작품
+
+  function workOv(wk) { var ov = vocabOverview(); return { ov: ov, w: ov.works.filter(function (w) { return w.wk === wk; })[0] }; }
+  function bookLabel(wk, b) { return vocabChapLabel(wk, b); }
+  function itemsOf(wk, b) {
+    var data = loadVocabData(), xs = ((data[wk] && data[wk][b]) || []).map(function (it, i) { return { it: it, b: b, n: refLineNo(it.ref), i: i }; });
+    xs.sort(function (x, y) { return (x.n || 0) - (y.n || 0) || (x.it.wIdx || 0) - (y.it.wIdx || 0) || x.i - y.i; });
+    return xs;
+  }
+  function chunkOf(n) { return isNaN(n) ? 0 : Math.floor((n - 1) / CH); }
+  function chunkLabel(c) { return (c * CH + 1) + '–' + ((c + 1) * CH); }
+
+  /* ---------- 책 요약 ---------- */
+  function openWork(wk) {
+    var r = workOv(wk), w = r.w;
+    if (!w) { openVocabHome(); return; }
+    cur = wk;
+    $('vwTitle').textContent = w.name;
+    var todo = w.n - w.mem;
+    var stat = function (k, n) { return '<div class="vh-stat"><b>' + n + '</b><span>' + T(k) + '</span></div>'; };
+    $('vwSum').innerHTML = stat('담은 단어', w.n) + stat('외운 단어', w.mem) + stat('외울 단어', todo);
+    $('vwBarFill').style.width = (w.n ? Math.round(w.mem / w.n * 100) : 0) + '%';
+    var due = r.ov.due.filter(function (x) { return x.wk === wk; }), wrong = r.ov.wrong.filter(function (x) { return x.wk === wk; });
+    var more = '';
+    if (due.length) more += '<button type="button" class="vw-chip" data-k="due">' + T('복습할 차례') + '<b>' + due.length + '</b></button>';
+    if (wrong.length) more += '<button type="button" class="vw-chip" data-k="wrong">' + T('자주 틀린 단어') + '<b>' + Math.min(wrong.length, 30) + '</b></button>';
+    if (w.books.length > 1 && VOCAB_WORKS.some(function (x) { return x.key === wk; })) more += '<button type="button" class="vw-chip" data-k="books">' + T('권별로 보기') + '</button>';
+    $('vwMore').innerHTML = more;
+    $('vwMore').querySelectorAll('.vw-chip').forEach(function (b) {
+      b.onclick = function () {
+        var k = b.dataset.k;
+        if (k === 'books') { origChapters(wk); return; }
+        var xs = k === 'due' ? due : wrong.slice(0, 30);
+        openVocabFlashModal(vocabSessionList(xs), xs[0].wk, xs[0].b, 'g2k', null, true);
+      };
+    });
+    $('vwPracticeBtn').onclick = function () { openPractice(wk); };
+    $('vwTestBtn').onclick = function () { pickBook(wk, w); };
+    showView('view-vocab-work');
+  }
+  function pickBook(wk, w) {
+    var go = function (b) { openVocabQuizHome(wk, b, w.name, bookLabel(wk, b)); };
+    if (w.books.length === 1) { go(w.books[0].b); return; }
+    var ov = document.createElement('div'); ov.className = 'vw-pick';
+    ov.innerHTML = '<div class="vw-pick-card" role="dialog" aria-modal="true"><h2>' + T('어느 권으로 볼까요?') + '</h2>'
+      + w.books.map(function (bk) { return '<button type="button" class="vw-pick-row" data-b="' + escHtml(bk.b) + '">' + escHtml(bookLabel(wk, bk.b)) + '<span>' + F('{0}개 · 외움 {1}', bk.n, bk.mem) + '</span></button>'; }).join('') + '</div>';
+    var close = function () { ov.remove(); document.removeEventListener('keydown', esc); };
+    var esc = function (e) { if (e.key === 'Escape') close(); };
+    ov.addEventListener('click', function (e) { if (e.target === ov) close(); var r = e.target.closest('.vw-pick-row'); if (r) { close(); var b = r.dataset.b; go(isNaN(+b) ? b : +b); } });
+    document.addEventListener('keydown', esc);
+    document.body.appendChild(ov);
+    var f = ov.querySelector('.vw-pick-row'); if (f) f.focus();
+  }
+
+  /* ---------- 연습하기 ---------- */
+  var P = { wk: null, sel: {}, status: 'all', hide: 'none', type: false, lim: 200 };
+  var tlFields = [], kbdLang = null;
+  function allSel(wk) {
+    var data = loadVocabData(), sel = {};
+    vocabBooksOf(wk, data).forEach(function (b) { itemsOf(wk, b).forEach(function (x) { sel[b + '|' + chunkOf(x.n)] = 1; }); });
+    return sel;
+  }
+  function openPractice(wk) {
+    if (P.wk !== wk) { P.wk = wk; P.sel = allSel(wk); P.status = 'all'; P.hide = 'none'; P.type = false; }
+    P.lim = 200;
+    $('vpTitle').textContent = vocabWorkName(wk);
+    $('vpBack').onclick = function () { openWork(wk); };
+    paintSeg(); buildRange(); renderList();
+    showView('view-vocab-practice');
+  }
+  function paintSeg() {
+    $('vpStatus').querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === P.status); });
+    $('vpHide').querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === P.hide); });
+    $('vpType').setAttribute('aria-pressed', P.type ? 'true' : 'false');
+    var lang = SJ_workLang(P.wk);
+    $('vpKbd').hidden = !(P.type && P.hide === 'g' && SJ_TL_HINT[lang]);
+    if (SJ_TL_HINT[lang] && kbdLang !== lang) { $('vpKbd').querySelector('.sj-pf-l').innerHTML = ''; SJ_translitToggle($('vpKbd'), lang, tlFields); kbdLang = lang; }   // 자판 안내 아이콘(정보 추가 화면과 같은 것)
+  }
+  function rangeText() {
+    var data = loadVocabData(), books = vocabBooksOf(P.wk, data), keys = Object.keys(P.sel), allN = Object.keys(allSel(P.wk)).length;
+    if (keys.length >= allN) return [T('모든 권'), false];
+    if (!keys.length) return [T('범위 없음'), true];
+    var byB = {};
+    keys.forEach(function (k) { var p = k.split('|'); (byB[p[0]] = byB[p[0]] || []).push(+p[1]); });
+    var parts = books.filter(function (b) { return byB[b]; }).map(function (b) {
+      var all = {}; itemsOf(P.wk, b).forEach(function (x) { all[chunkOf(x.n)] = 1; });
+      var full = Object.keys(all).length === byB[b].length;
+      return bookLabel(P.wk, b) + (full ? '' : ' ' + byB[b].sort(function (x, y) { return x - y; }).map(chunkLabel).join(', '));
+    });
+    return [parts.join(' · '), true];
+  }
+  function buildRange() {
+    var data = loadVocabData(), books = vocabBooksOf(P.wk, data), pop = $('vpRangePop');
+    var h = '<div class="vp-rg-all"><button type="button" data-a="all">' + T('모두 고르기') + '</button><button type="button" data-a="none">' + T('모두 풀기') + '</button></div>';
+    books.forEach(function (b) {
+      var xs = itemsOf(P.wk, b), cs = {};
+      xs.forEach(function (x) { var c = chunkOf(x.n); cs[c] = (cs[c] || 0) + 1; });
+      var ck = Object.keys(cs).map(Number).sort(function (x, y) { return x - y; });
+      var on = ck.filter(function (c) { return P.sel[b + '|' + c]; }).length;
+      h += '<div class="vp-rg-book"><label><input type="checkbox" data-b="' + escHtml(b) + '"' + (on === ck.length ? ' checked' : '') + (on && on < ck.length ? ' data-mixed="1"' : '') + '>' + escHtml(bookLabel(P.wk, b)) + ' <span>' + xs.length + '</span></label>';
+      if (ck.length > 1) h += '<div class="vp-rg-parts">' + ck.map(function (c) { return '<label><input type="checkbox" data-b="' + escHtml(b) + '" data-c="' + c + '"' + (P.sel[b + '|' + c] ? ' checked' : '') + '>' + chunkLabel(c) + ' · ' + cs[c] + '</label>'; }).join('') + '</div>';
+      h += '</div>';
+    });
+    pop.innerHTML = h;
+    pop.querySelectorAll('input[data-mixed]').forEach(function (i) { i.indeterminate = true; });
+    var t = rangeText(); $('vpRangeBtn').textContent = t[0]; $('vpRangeBtn').classList.toggle('narrow', t[1]);
+  }
+  function renderList() {
+    var data = loadVocabData(), mem = loadVocabMemorized(), lang = SJ_workLang(P.wk), out = [];
+    vocabBooksOf(P.wk, data).forEach(function (b) {
+      itemsOf(P.wk, b).forEach(function (x) {
+        if (!P.sel[b + '|' + chunkOf(x.n)]) return;
+        var m = vocabMemG2k(mem, P.wk, b, x.it);
+        if (P.status === 'todo' && m) return; if (P.status === 'done' && !m) return;
+        x.m = m; out.push(x);
+      });
+    });
+    $('vpCount').textContent = F('{0}개', out.length);
+    var list = $('vpList'); tlFields.length = Math.min(tlFields.length, 1);   // 맨 앞(숨은 칸)만 남기고 새로 그린 입력칸을 다시 넣는다
+    if (!out.length) { list.innerHTML = '<p class="vp-empty">' + T('고른 범위에 단어가 없어요') + '</p>'; return; }
+    var rtl = lang === 'hbo';
+    var cell = function (x, side) {
+      var it = x.it, lemma = it.lemma && normalizeForCompare(it.lemma) !== normalizeForCompare(it.g) ? it.lemma : '';
+      var shown = side === 'g'
+        ? '<div class="vp-g"' + (rtl ? ' dir="rtl"' : '') + '>' + escHtml(it.g) + (lemma ? '<small>' + escHtml(lemma) + '</small>' : '') + '</div>'
+        : '<div class="vp-m">' + escHtml(glossFullText(it)) + '</div>';
+      if (P.hide !== side) return shown;
+      if (P.type) return '<div><input class="vp-in" data-s="' + side + '"' + (side === 'g' && rtl ? ' dir="rtl"' : '') + ' enterkeyhint="done" aria-label="' + escHtml(T(side === 'g' ? '원어 입력' : '뜻 입력')) + '"><span class="vp-ans" hidden></span></div>';
+      return '<button type="button" class="vp-cover">' + T('눌러서 보기') + '</button><div hidden>' + shown + '</div>';
+    };
+    list.innerHTML = out.slice(0, P.lim).map(function (x, k) {
+      return '<div class="vp-row' + (x.m ? ' done' : '') + '" data-k="' + k + '"><button type="button" class="vp-ck' + (x.m ? ' on' : '') + '" aria-pressed="' + (x.m ? 'true' : 'false') + '" aria-label="' + escHtml(T('외움')) + '">✓</button>' + cell(x, 'g') + cell(x, 'm') + '</div>';
+    }).join('') + (out.length > P.lim ? '<button type="button" class="vp-tog vp-more">' + F('{0}개 더 보기', Math.min(200, out.length - P.lim)) + '</button>' : '');
+    list.__rows = out;
+    list.querySelectorAll('.vp-in').forEach(function (inp) { if (inp.dataset.s === 'g' && SJ_TL_HINT[lang]) { SJ_translitField(inp, lang); tlFields.push(inp); } });
+  }
+  /* 뜻 맞추기: 뜻 여러 개 중 하나면 맞음. 한국어 끝말(-하다·-다·-의·-적인·-게)과 띄어쓰기는 봐준다 (노래 = 노래하다) */
+  function koStem(t) { t = t.normalize('NFC'); return t.replace(/(하다|하는|하게|되다|이다|적인|적|스럽다|롭다|다|의|게)$/, ''); }
+  function meanMatch(typed, ans) {
+    if (answerTokensMatch(typed, ans)) return true;
+    var a = ans.split(/[,\/;()·、，\u2013\u2014]+/).map(normalizeForCompare).filter(Boolean), t = normalizeForCompare(typed);
+    if (!t) return false;
+    var ts = koStem(t);
+    return a.some(function (x) { var xs = koStem(x); return x === t || (ts.length >= 2 && xs === ts); });
+  }
+  window.SJ_vocabMeanMatch = meanMatch;
+  function check(inp) {
+    var row = inp.closest('.vp-row'), x = $('vpList').__rows[+row.dataset.k], it = x.it, v = inp.value.trim(), ans = inp.nextElementSibling;
+    if (!v) { inp.classList.remove('ok', 'no'); ans.hidden = true; return; }
+    var ok;
+    if (inp.dataset.s === 'g') { var nv = normalizeForCompare(v); ok = nv === normalizeForCompare(it.g) || (!!it.lemma && answerTokensMatch(v, it.lemma)); }
+    else ok = meanMatch(v, glossFullText(it));
+    inp.classList.toggle('ok', ok); inp.classList.toggle('no', !ok);
+    ans.hidden = ok; ans.textContent = ok ? '' : (inp.dataset.s === 'g' ? it.g + (it.lemma ? ' · ' + it.lemma : '') : glossFullText(it));
+    logStudy(ok);
+  }
+
+  function init() {
+    if (!$('view-vocab-practice')) return;
+    $('vpStatus').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; P.status = b.dataset.v; P.lim = 200; paintSeg(); renderList(); });
+    $('vpHide').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; P.hide = b.dataset.v; if (P.hide === 'none') P.type = false; paintSeg(); renderList(); });
+    $('vpType').addEventListener('click', function () { P.type = !P.type; if (P.type && P.hide === 'none') P.hide = 'm'; paintSeg(); renderList(); });
+    $('vpFlash').addEventListener('click', function () {
+      var xs = ($('vpList').__rows || []).map(function (x) { return { it: x.it, wk: P.wk, b: x.b }; });
+      if (xs.length) openVocabFlashModal(vocabSessionList(xs), P.wk, xs[0].b, 'g2k', null, true);
+    });
+    var btn = $('vpRangeBtn'), pop = $('vpRangePop');
+    btn.addEventListener('click', function (e) { e.stopPropagation(); pop.hidden = !pop.hidden; btn.setAttribute('aria-expanded', pop.hidden ? 'false' : 'true'); });
+    document.addEventListener('click', function (e) { if (!pop.hidden && !e.target.closest('.vp-range-wrap')) { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); } });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); } });
+    pop.addEventListener('click', function (e) {
+      var a = e.target.closest('button[data-a]'); if (!a) return;
+      P.sel = a.dataset.a === 'all' ? allSel(P.wk) : {}; P.lim = 200; buildRange(); renderList();
+    });
+    pop.addEventListener('change', function (e) {
+      var i = e.target; if (!i.dataset || i.dataset.b == null) return;
+      var b = i.dataset.b;
+      if (i.dataset.c != null) { if (i.checked) P.sel[b + '|' + i.dataset.c] = 1; else delete P.sel[b + '|' + i.dataset.c]; }
+      else itemsOf(P.wk, isNaN(+b) ? b : +b).forEach(function (x) { var k = b + '|' + chunkOf(x.n); if (i.checked) P.sel[k] = 1; else delete P.sel[k]; });
+      P.lim = 200; buildRange(); renderList();
+    });
+    var list = $('vpList');
+    list.addEventListener('click', function (e) {
+      var c = e.target.closest('.vp-cover'); if (c) { c.hidden = true; c.nextElementSibling.hidden = false; return; }
+      if (e.target.closest('.vp-more')) { P.lim += 200; renderList(); return; }
+      var ck = e.target.closest('.vp-ck'); if (!ck) return;
+      var row = ck.closest('.vp-row'), x = list.__rows[+row.dataset.k], on = !ck.classList.contains('on');
+      setVocabMemDir(P.wk, x.b, x.it, 'g2k', on); x.m = on;
+      ck.classList.toggle('on', on); ck.setAttribute('aria-pressed', on ? 'true' : 'false'); row.classList.toggle('done', on);
+    });
+    list.addEventListener('keydown', function (e) {
+      var i = e.target; if (!i.classList || !i.classList.contains('vp-in') || e.key !== 'Enter' || e.isComposing) return;
+      e.preventDefault(); check(i);
+      var all = Array.prototype.slice.call(list.querySelectorAll('.vp-in')), n = all[all.indexOf(i) + 1]; if (n && i.classList.contains('ok')) n.focus();
+    });
+    list.addEventListener('focusout', function (e) { var i = e.target; if (i.classList && i.classList.contains('vp-in') && i.value.trim() && !i.classList.contains('ok') && !i.classList.contains('no')) check(i); });
+    var dummy = document.createElement('input'); dummy.hidden = true; dummy.tabIndex = -1; $('vpKbd').appendChild(dummy); tlFields.push(dummy);
+  }
+
+  window.openVocabWork = openWork;
+  window.openVocabPractice = openPractice;
+  openVocabChapters = function (wk) { openWork(wk); };   // 단어장 첫 화면의 작품 단추 → 새 요약 화면
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
+
 </body>
 </html>
