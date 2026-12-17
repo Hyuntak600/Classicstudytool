@@ -12,7 +12,7 @@ window.__RAW_CHAPTER_DATA['data-linesCasmurro142'] = [
 {"ref":"동 카스무후 142장.10","trans":"","words":[{"g":"Agora,"},{"g":"adeus,"},{"g":"Bentinho,"},{"g":"não"},{"g":"sei"},{"g":"sé"},{"g":"me"},{"g":"verá"},{"g":"mais;"},{"g":"creio"},{"g":"que"},{"g":"vou"},{"g":"para"},{"g":"a"},{"g":"outra"},{"g":"Europa,"},{"g":"a"},{"g":"eterna..."}],"plain":true},
 {"ref":"동 카스무후 142장.11","trans":"","words":[{"g":"Não"},{"g":"foi"},{"g":"logo;"},{"g":"minha"},{"g":"mãe"},{"g":"embarcou"},{"g":"primeiro."}],"plain":true},
 {"ref":"동 카스무후 142장.12","trans":"","words":[{"g":"Procura"},{"g":"no"},{"g":"cemiterio"},{"g":"de"},{"g":"S."}],"plain":true},
-{"ref":"동 카스무후 142장.13","trans":"","words":[{"g":"João"},{"g":"Baptista"},{"g":"uma"},{"g":"sepultura"},{"g":"sem"},{"g":"nome,"},{"g":"com"},{"g":"esta"},{"g":"unica"},{"g":"indicação:"},{"g":"_Uma"},{"g":"santa._"},{"g":"É"},{"g":"ahi."}],"plain":true},
+{"ref":"동 카스무후 142장.13","trans":"","words":[{"g":"João"},{"g":"Baptista"},{"g":"uma"},{"g":"sepultura"},{"g":"sem"},{"g":"nome,"},{"g":"com"},{"g":"esta"},{"g":"unica"},{"g":"indicação:"},{"g":"Uma"},{"g":"santa."},{"g":"É"},{"g":"ahi."}],"plain":true},
 {"ref":"동 카스무후 142장.14","trans":"","words":[{"g":"Fiz"},{"g":"fazer"},{"g":"essa"},{"g":"inscripção"},{"g":"com"},{"g":"alguma"},{"g":"difficuldade."}],"plain":true},
 {"ref":"동 카스무후 142장.15","trans":"","words":[{"g":"O"},{"g":"esculptor"},{"g":"achou-a"},{"g":"exquisita;"},{"g":"o"},{"g":"administrador"},{"g":"do"},{"g":"cemiterio"},{"g":"consultou"},{"g":"o"},{"g":"vigario"},{"g":"da"},{"g":"parochia;"},{"g":"este"},{"g":"ponderou-me"},{"g":"que"},{"g":"as"},{"g":"santas"},{"g":"estão"},{"g":"no"},{"g":"altar"},{"g":"e"},{"g":"no"},{"g":"ceu."}],"plain":true},
 {"ref":"동 카스무후 142장.16","trans":"","words":[{"g":"--Mas,"},{"g":"perdão,"},{"g":"atalhei,"},{"g":"eu"},{"g":"não"},{"g":"quero"},{"g":"dizer"},{"g":"que"},{"g":"naquella"},{"g":"sepultura"},{"g":"está"},{"g":"uma"},{"g":"canonisada."}],"plain":true},
@@ -37,5 +37,5 @@ window.__RAW_CHAPTER_DATA['data-linesCasmurro142'] = [
 {"ref":"동 카스무후 142장.35","trans":"","words":[{"g":"José"},{"g":"Dias"},{"g":"assistiu"},{"g":"a"},{"g":"estas"},{"g":"diligencias,"},{"g":"com"},{"g":"grande"},{"g":"melancolia."}],"plain":true},
 {"ref":"동 카스무후 142장.36","trans":"","words":[{"g":"No"},{"g":"fim,"},{"g":"quando"},{"g":"saimos,"},{"g":"disse"},{"g":"mal"},{"g":"do"},{"g":"padre,"},{"g":"chamou-lhe"},{"g":"meticuloso."}],"plain":true},
 {"ref":"동 카스무후 142장.37","trans":"","words":[{"g":"Só"},{"g":"lhe"},{"g":"achava"},{"g":"desculpa"},{"g":"por"},{"g":"não"},{"g":"ter"},{"g":"conhecido"},{"g":"minha"},{"g":"mãe,"},{"g":"nem"},{"g":"elle"},{"g":"nem"},{"g":"os"},{"g":"outros"},{"g":"homens"},{"g":"do"},{"g":"cemiterio."}],"plain":true},
-{"ref":"동 카스무후 142장.38","trans":"","words":[{"g":"--Não"},{"g":"a"},{"g":"conheceram;"},{"g":"se"},{"g":"a"},{"g":"conhecessem,"},{"g":"mandariam"},{"g":"esculpir"},{"g":"_santissima._"}],"plain":true}
+{"ref":"동 카스무후 142장.38","trans":"","words":[{"g":"--Não"},{"g":"a"},{"g":"conheceram;"},{"g":"se"},{"g":"a"},{"g":"conhecessem,"},{"g":"mandariam"},{"g":"esculpir"},{"g":"santissima."}],"plain":true}
 ];

@@ -42,7 +42,7 @@ window.__RAW_CHAPTER_DATA['data-linesBrascubas15'] = [
 {"ref":"브라스 쿠바스 15장.40","trans":"","words":[{"g":"--Mas"},{"g":"essa"},{"g":"cruz,"},{"g":"observei"},{"g":"eu,"},{"g":"não"},{"g":"me"},{"g":"disseste"},{"g":"que"},{"g":"era"},{"g":"teu"},{"g":"pae"},{"g":"que..."}],"plain":true},
 {"ref":"브라스 쿠바스 15장.41","trans":"","words":[{"g":"Marcella"},{"g":"abanou"},{"g":"a"},{"g":"cabeça"},{"g":"com"},{"g":"um"},{"g":"ar"},{"g":"de"},{"g":"lastima:"}],"plain":true},
 {"ref":"브라스 쿠바스 15장.42","trans":"","words":[{"g":"--Não"},{"g":"percebeste*"},{"g":"que"},{"g":"era"},{"g":"mentira,"},{"g":"que"},{"g":"eu"},{"g":"dizia"},{"g":"isso"},{"g":"para"},{"g":"te"},{"g":"não"},{"g":"molestar?"}],"plain":true},
-{"ref":"브라스 쿠바스 15장.43","trans":"","words":[{"g":"Vem"},{"g":"cá,"},{"g":"_chiquito_,"},{"g":"não"},{"g":"sejas"},{"g":"assim"},{"g":"desconfiado"},{"g":"commigo..."}],"plain":true},
+{"ref":"브라스 쿠바스 15장.43","trans":"","words":[{"g":"Vem"},{"g":"cá,"},{"g":"chiquito,"},{"g":"não"},{"g":"sejas"},{"g":"assim"},{"g":"desconfiado"},{"g":"commigo..."}],"plain":true},
 {"ref":"브라스 쿠바스 15장.44","trans":"","words":[{"g":"Amei"},{"g":"a"},{"g":"outro;"},{"g":"que"},{"g":"importa,"},{"g":"se"},{"g":"acabou?"}],"plain":true},
 {"ref":"브라스 쿠바스 15장.45","trans":"","words":[{"g":"Um"},{"g":"dia,"},{"g":"quando"},{"g":"nos"},{"g":"separarmos..."}],"plain":true},
 {"ref":"브라스 쿠바스 15장.46","trans":"","words":[{"g":"--Não"},{"g":"digas"},{"g":"isso!"}],"plain":true},
