@@ -26500,7 +26500,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
   },
   {
     "ref": "Iliad 6.309",
-    "trans": "부디 성읍과 트로이아의 아내들과 어린아이들을 가엾게 여겨주소서.",
+    "trans": "당신께서 가엾게 여겨 주시기만 한다면 말입니다,",
     "words": [
       {
         "g": "ἤνις",
@@ -26574,7 +26574,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad6'] = [
   },
   {
     "ref": "Iliad 6.310",
-    "trans": "ἄστύ τε καὶ Τρώων ἀλόχους καὶ νήπια τέκνα.",
+    "trans": "이 성읍과 트로이아인들의 아내들과 어린 자식들을.",
     "words": [
       {
         "g": "ἄστύ",
