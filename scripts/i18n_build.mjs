@@ -23,3 +23,9 @@ for (const f of files) {
     `/* 자동 생성: scripts/i18n_build.mjs (원본 i18n/${f}) */\nwindow.__I18N=window.__I18N||{};window.__I18N[${JSON.stringify(lang)}]=${body};\n`);
   console.log(`${lang}.js  ${Object.keys(d).length}개` + (miss.length ? `  (빠진 키 ${miss.length})` : ''));
 }
+
+// 행 머리 표기의 작품 이름(예: 정사삼국지)이 사전마다 있는지 — 없으면 다른 언어 화면에 한국어가 남는다
+const { checkRefI18n } = await import('./check_ref_i18n.mjs');
+const rc = checkRefI18n();
+if (rc.bad.length) { console.error('⚠ 사전에 없는 행 머리 작품 이름:\n  ' + rc.bad.join('\n  ')); process.exitCode = 1; }
+else console.log(`행 머리 작품 이름 ${rc.count}개: 모든 언어에 있음`);
