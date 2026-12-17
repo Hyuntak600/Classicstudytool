@@ -8,6 +8,13 @@ const dataRoot = path.join(root, 'data');
 const reportPath = path.join(root, 'docs', 'data-check.md');
 const decoder = new TextDecoder('utf-8', { fatal: true });
 const workResults = new Map();
+// 원문이 아닌 줄: 위키문헌 저작권 틀, 현대 교감기, 전자책 정오표·편집 표시. 저작권 문제가 생길 수 있어 오류로 본다.
+const NOT_ORIGINAL = [
+  [/作品在全世界都屬於公有領域|^(?:Publicdomain|false)+$|^本作品原文沒有句讀|^今人為方便閱讀而添加標點/u, '위키문헌 저작권 안내 틀'],
+  [/^[〇一二三四五六七八九]+頁[〇一二三四五六七八九]+行/u, '현대 판본 교감기(쪽·행 표시)'],
+  [/Template:|\{\{|\}\}|\*[(\[]|[)\]]\*/u, '위키 틀·편집 표시 찌꺼기'],
+  [/Project ?Gutenberg|^Lista de erros corrigidos$|^Produced by /u, '전자책 제작 안내'],
+];
 const knownMojibake = /(?:\uFFFD|\u00C3[\u0080-\u00BF]|\u00C2[\u0080-\u00BF]|â(?:€|„|…|†|‡|ˆ|‰|‹|‘|’|“|”|•|–|—|˜|™|›)|ï»¿|ðŸ)/u;
 
 function posix(value) {
@@ -268,6 +275,11 @@ function inspectFile(file) {
             `행 ${rowNumber}${ref ? ` (${ref})` : ''}, 단어 ${wordIndex + 1}: g`, rowNumber);
         }
       });
+    }
+    if (Array.isArray(row.words)) {
+      const joined = row.words.map(word => (word && typeof word.g === 'string') ? word.g : '').join('');
+      const hit = NOT_ORIGINAL.find(([re]) => re.test(joined));
+      if (hit) addIssue(result, '오류', '원문 아닌 줄', relative, `행 ${rowNumber}${ref ? ` (${ref})` : ''}: ${hit[1]}`, rowNumber);
     }
     checkBlankStrings(row, result, relative, ref, rowNumber);
   });
