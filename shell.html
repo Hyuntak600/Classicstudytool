@@ -16459,7 +16459,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
     } catch (e) {}
   };
   function fromHash() {
-    var m = /^#\/([a-z]+)\/(\d+)\/?$/.exec(location.hash); if (!m) return;
+    var m = /^#\/([a-z][a-z0-9]*)\/(\d+)\/?$/.exec(location.hash); if (!m) return;   // vg1sa·lxx1sa 처럼 숫자가 든 작품 키도
     var v = viewOf(m[1], m[2]); var ve = v && document.getElementById(v); if (ve && ve.classList.contains('active')) return;   // 뒤로·앞으로(popstate)가 이미 연 화면: 두 번 열면 읽던 자리가 맨 위로 튄다
     if (v && typeof showView === 'function') { ensureStudyView(v); if (document.getElementById(v)) (typeof showStudyView === 'function' ? showStudyView : showView)(v); }   // showStudyView 라야 처음 여는 권의 데이터를 읽는다
     else if (!v && typeof openBookFromFile === 'function' && typeof EXTRA_WORKS !== 'undefined' && EXTRA_WORKS[m[1]]) openBookFromFile(m[1], +m[2], EXTRA_WORKS[m[1]].grid[2]);   // 아직 한 번도 안 연 권(정적 페이지의 '앱에서 읽기')
