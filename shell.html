@@ -14939,8 +14939,9 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
   /* 휴대폰: 번호 바는 위아래로 움직일 때만 보이고 1.2초 뒤 사라짐. 손가락을 대고 있으면 그대로 */
   .jump-nav{opacity:0;pointer-events:none;transition:opacity .3s ease}
   html.sj-jn-show .jump-nav{opacity:1;pointer-events:auto;transition-duration:.12s}
-  /* 위 버튼은 번역·내 번역·모두 닫기·Aa 넷만. 인용·인쇄는 ⋯ 메뉴로 */
-  .controls-row .cite-open{display:none!important}
+  /* 위 버튼은 번역·내 번역·모두 닫기·Aa 넷만. 인용·인쇄는 ⋯ 메뉴로, 나란히 보기는 좁은 화면에서 쓸 수 없어 숨김 */
+  .controls-row .cite-open,.controls-row .split-open{display:none!important}
+  .controls-row .lbl-full{display:none}.controls-row .lbl-short{display:inline}
 }
 @media (prefers-reduced-motion:reduce){.jump-nav{transition:none!important}}
 @media (min-width:641px){#sjPrintMenuBtn{display:none!important}}
