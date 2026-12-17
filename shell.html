@@ -7133,20 +7133,20 @@ function renderVocabHome() {
   if (!top) { top = document.createElement('div'); top.id = 'vocabHomeTop'; container.parentNode.insertBefore(top, container); }
   const todayList = ov.due.concat(ov.fresh.slice(0, VOCAB_NEW_PER_DAY)), streak = studyStreak();
   const nNew = Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY);
-  const row = (k, n) => '<div class="vh-row"><span>' + vT(k) + '</span><b>' + n + '</b></div>';
+  const stat = (k, n) => '<div class="vh-stat"><b>' + n + '</b><span>' + vT(k) + '</span></div>';
   let h = '<h2 class="vh-h">' + vT('오늘') + '</h2>';
   if (ov.total) {
-    h += '<div class="vh-card">' + row('복습할 차례', ov.due.length) + row('새 단어', nNew) + '</div>'
+    h += '<div class="vh-today"><div class="vh-stats">' + stat('복습할 차례', ov.due.length) + stat('새 단어', nNew) + '</div>'
       + (todayList.length
-        ? '<button type="button" class="vocab-flash-start-btn vh-go" id="vhGo">' + SJ_f('오늘 복습 시작 ({0})', todayList.length) + '</button>'
+        ? '<button type="button" class="vh-go" id="vhGo">' + SJ_f('오늘 복습 시작 ({0})', todayList.length) + '</button>'
         : '<p class="vh-none">' + vT('오늘 복습할 단어가 없어요') + '</p>')
-      + '<p class="vh-meta">' + vT('외운 단어') + ' ' + ov.memN + '/' + ov.total + ' · ' + vT('연속 학습일') + ' ' + streak + '</p>';
+      + '</div><p class="vh-meta">' + vT('외운 단어') + ' ' + ov.memN + '/' + ov.total + ' · ' + vT('연속 학습일') + ' ' + streak + '</p>';
   } else {
     h += '<p class="vh-none">' + vT('본문에서 단어를 누르고 저장하면 여기에 모입니다.') + '</p>';
   }
   if (ov.wrong.length) {
     h += '<div class="vh-h vh-h2"><h2>' + vT('자주 틀린 단어') + '</h2><button type="button" class="vh-link" id="vhWrongGo">' + SJ_f('틀린 단어 공부하기 ({0})', Math.min(ov.wrong.length, 30)) + '</button></div>'
-      + '<div class="vh-card">' + ov.wrong.slice(0, 5).map((x, i) => '<button type="button" class="vh-wrow" data-i="' + i + '"><span class="vh-wg">' + escHtml(x.it.g) + '</span><span class="vh-wm">' + escHtml(glossFullText(x.it)) + '</span><span class="vh-wn">' + SJ_f('{0}번 틀림', x.miss) + '</span></button>').join('') + '</div>';
+      + '<div class="vh-list">' + ov.wrong.slice(0, 5).map((x, i) => '<button type="button" class="vh-wrow" data-i="' + i + '"><span class="vh-wg">' + escHtml(x.it.g) + '</span><span class="vh-wm">' + escHtml(glossFullText(x.it)) + '</span><span class="vh-wn">' + SJ_f('{0}번 틀림', x.miss) + '</span></button>').join('') + '</div>';
   }
   if (ov.works.length) h += '<h2 class="vh-h">' + vT('작품') + '</h2>';
   top.innerHTML = h;
@@ -14697,18 +14697,33 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 .vh-h2 h2{font:inherit;color:inherit;margin:0}
 .vh-link{border:0;background:none;padding:0;font:600 13px var(--sans);color:var(--accent-dark,var(--accent));cursor:pointer;white-space:nowrap}
 .vh-link:hover{text-decoration:underline}
-.vh-card{background:var(--card-bg);border:1px solid var(--border-soft);border-radius:12px;box-shadow:var(--shadow-sm);overflow:hidden}
-.vh-row{display:flex;justify-content:space-between;align-items:baseline;padding:13px 18px;font-size:15px;color:var(--text-main)}
-.vh-row+.vh-row{border-top:.5px solid var(--border)}
-.vh-row b{font-weight:600;font-variant-numeric:tabular-nums}
-.vh-go{display:flex;justify-content:center;width:100%;min-height:44px;margin-top:10px;font-size:15px}
+.vh-today{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.vh-stats{display:flex;gap:0}
+.vh-stat{display:flex;flex-direction:column;gap:2px;padding:0 28px 0 0}
+.vh-stat+.vh-stat{padding-left:28px;border-left:1px solid var(--border)}
+.vh-stat b{font-family:var(--serif);font-size:38px;font-weight:500;line-height:1;color:var(--text-main);font-variant-numeric:lining-nums tabular-nums}
+.vh-stat span{font-family:var(--sans);font-size:12px;color:var(--text-sub)}
+.vh-go{flex:0 0 auto;min-height:40px;padding:0 20px;border:1px solid var(--text-main);border-radius:3px;background:var(--text-main);color:var(--bg);font:600 14px var(--sans);cursor:pointer;white-space:nowrap}
+.vh-go:hover{background:var(--accent-dark,var(--text-main));border-color:var(--accent-dark,var(--text-main))}
+.vh-go:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.vh-today .vh-none{flex:0 1 auto;text-align:right}
 .vh-none{margin:0;color:var(--text-sub);font-size:14px}
 .vh-meta{margin:8px 0 0;font-size:12.5px;color:var(--text-faint);font-variant-numeric:tabular-nums}
-.vh-wrow{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:baseline;width:100%;padding:12px 18px;border:0;background:none;text-align:left;cursor:pointer;color:inherit;font:inherit}
-.vh-wrow+.vh-wrow{border-top:.5px solid var(--border)}
-.vh-wrow:hover{background:var(--bg-alt)}
-.vh-wg{font-family:var(--serif);font-size:17px}.vh-wm{font-size:13px;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-.vh-wn{font-size:12px;color:var(--text-faint);white-space:nowrap}
+.vh-list{border-top:1px solid var(--border)}
+.vh-wrow{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr) auto;gap:16px;align-items:baseline;width:100%;padding:9px 2px;border:0;border-bottom:1px solid var(--border-soft);background:none;text-align:left;cursor:pointer;color:inherit;font:inherit}
+.vh-wrow:hover .vh-wg{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.vh-wg{font-family:var(--serif);font-size:18px;color:var(--text-main)}.vh-wm{font-size:13.5px;color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.vh-wn{font-size:12px;color:var(--text-faint);white-space:nowrap;font-variant-numeric:tabular-nums}
+/* 단어장 첫 화면: 읽기 화면처럼 좁은 단, 상자 대신 가는 줄(2026-12-17 운영자: "좌우로 길다란 박스가 별로") */
+html #view-vocab,html #view-vocab-chapters{max-width:calc(660px * var(--pwk,1))}
+#view-vocab .vocab-work-list,#view-vocab-chapters .vocab-chapter-list{background:none;border:0;border-top:1px solid var(--border);border-radius:0;box-shadow:none}
+#view-vocab .vocab-work-item,#view-vocab-chapters .vocab-chapter-item{padding:12px 2px;border-bottom:1px solid var(--border-soft)}
+#view-vocab .vocab-work-item+.vocab-work-item,#view-vocab-chapters .vocab-chapter-item+.vocab-chapter-item{border-top:0}
+#view-vocab .vocab-work-item:hover,#view-vocab-chapters .vocab-chapter-item:hover{background:none}
+#view-vocab .vocab-work-item:hover .vocab-work-name,#view-vocab-chapters .vocab-chapter-item:hover .vocab-chapter-name{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+#view-vocab .vocab-work-name{font-family:var(--serif);font-size:17px}
+@media (max-width:640px){.vh-today{flex-direction:column;align-items:stretch;gap:14px}.vh-stat{padding-right:22px}.vh-stat+.vh-stat{padding-left:22px}.vh-stat b{font-size:32px}.vh-go{align-self:flex-start}.vh-today .vh-none{text-align:left}
+.vh-wrow{grid-template-columns:minmax(0,max-content) minmax(0,1fr) auto;gap:10px}}
 #view-vocab .vocab-work-count,#view-vocab-chapters .vocab-chapter-count{background:none;padding:0;font-weight:500;color:var(--text-sub)}
 #view-vocab .vocab-backup-row{margin-top:0}
 .sj-edge-back{position:fixed;left:0;top:50%;z-index:300;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;padding-bottom:3px;box-sizing:border-box;background:var(--card-bg);color:var(--text-sub);box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;pointer-events:none}
@@ -14876,7 +14891,7 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 /* 행 바로가기: Tab 으로 갔을 때 자리가 보이게(all:unset 이 윤곽선을 지움) */
 .jump-nav button:focus-visible{outline:2px solid var(--accent)!important;outline-offset:1px;border-radius:4px}
 /* 개수·점수·행 번호는 숫자 폭을 맞춘다 */
-.vocab-work-count,.vocab-chapter-count,.quiz-result-score,.quiz-session-score,.vh-row b,.jump-nav button,.line-ref,.mac-tile{font-variant-numeric:tabular-nums}
+.vocab-work-count,.vocab-chapter-count,.quiz-result-score,.quiz-session-score,.vh-stat b,.jump-nav button,.line-ref,.mac-tile{font-variant-numeric:tabular-nums}
 /* 좁은 표지에서 긴 번역 제목(Metamorphosen 등)이 밖으로 넘치지 않게 */
 #view-hub .lang .shelf .work-title,#view-hub .lang .shelf .work-lang{overflow-wrap:anywhere;hyphens:auto}
 #view-hub .lang .shelf .work-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
