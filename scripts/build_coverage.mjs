@@ -26,7 +26,7 @@ function scanFile(file) {
 const out = {};
 let files = 0;
 for (const lang of fs.readdirSync(DATA)) {
-  const ld = path.join(DATA, lang); if (!fs.statSync(ld).isDirectory() || lang === 'lexicons') continue;
+  const ld = path.join(DATA, lang); if (!fs.statSync(ld).isDirectory() || lang === 'lexicons' || lang === 'trans') continue;
   for (const work of fs.readdirSync(ld)) {
     const wd = path.join(ld, work); if (!fs.statSync(wd).isDirectory()) continue;
     const names = fs.readdirSync(wd).filter(f => /^data-(book|lines).*\.js$/.test(f));
