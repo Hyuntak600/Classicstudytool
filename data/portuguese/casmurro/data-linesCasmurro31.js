@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesCasmurro31'] = [
 {"ref":"동 카스무후 31장.38","trans":"","words":[{"g":"--Cesar!"}],"plain":true},
 {"ref":"동 카스무후 31장.39","trans":"","words":[{"g":"Julio"},{"g":"Cesar!"}],"plain":true},
 {"ref":"동 카스무후 31장.40","trans":"","words":[{"g":"Grande"},{"g":"homem!"}],"plain":true},
-{"ref":"동 카스무후 31장.41","trans":"","words":[{"g":"_Tu"},{"g":"quoque,"},{"g":"Brute?_"}],"plain":true},
+{"ref":"동 카스무후 31장.41","trans":"","words":[{"g":"Tu"},{"g":"quoque,"},{"g":"Brute?"}],"plain":true},
 {"ref":"동 카스무후 31장.42","trans":"","words":[{"g":"Capitú"},{"g":"não"},{"g":"achava"},{"g":"bonito"},{"g":"o"},{"g":"perfil"},{"g":"de"},{"g":"Cesar,"},{"g":"mas"},{"g":"as"},{"g":"acções"},{"g":"citadas"},{"g":"por"},{"g":"José"},{"g":"Dias"},{"g":"davam-lhe"},{"g":"gestos"},{"g":"de"},{"g":"admiração."}],"plain":true},
 {"ref":"동 카스무후 31장.43","trans":"","words":[{"g":"Ficou"},{"g":"muito"},{"g":"tempo"},{"g":"com"},{"g":"a"},{"g":"cara"},{"g":"virada"},{"g":"para"},{"g":"elle."}],"plain":true},
 {"ref":"동 카스무후 31장.44","trans":"","words":[{"g":"Um"},{"g":"homem"},{"g":"que"},{"g":"podia"},{"g":"tudo!"}],"plain":true},
