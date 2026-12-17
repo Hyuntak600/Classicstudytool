@@ -6039,7 +6039,7 @@ async function loadChapterData(varName) {
 }
 // 화면 언어별 행 번역(AI 번역). 파일: data/trans/<언어>/<fileId>.js → window.__SJ_TR['<언어>:<fileId>'] = { 행번호: '번역', … }
 // 번역 파일을 새로 넣으면 아래 목록에 fileId 를 더한다. 한국어 화면은 data 의 trans 를 그대로 쓴다.
-const SJ_TR_AVAIL = { en: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], es: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], pt: ['data-linesIliad', 'data-linesIliad6'], de: ['data-linesIliad', 'data-linesIliad6'], fr: ['data-linesIliad', 'data-linesIliad6'], it: ['data-linesIliad', 'data-linesIliad6'], ru: ['data-linesIliad', 'data-linesIliad6'], 'zh-Hans': ['data-linesIliad', 'data-linesIliad6'], 'zh-Hant': ['data-linesIliad', 'data-linesIliad6'] };
+const SJ_TR_AVAIL = { en: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], es: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], pt: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], de: ['data-linesIliad', 'data-linesIliad6'], fr: ['data-linesIliad', 'data-linesIliad6'], it: ['data-linesIliad', 'data-linesIliad6'], ru: ['data-linesIliad', 'data-linesIliad6'], 'zh-Hans': ['data-linesIliad', 'data-linesIliad6'], 'zh-Hant': ['data-linesIliad', 'data-linesIliad6'] };
 function SJ_attachLineTrans(fileId, lines) {
   const L = window.UI_LANG || 'ko';
   if (L === 'ko' || !Array.isArray(lines) || !(SJ_TR_AVAIL[L] || []).includes(fileId)) return Promise.resolve();
