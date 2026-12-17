@@ -4113,6 +4113,86 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
   } catch (e) { /* 저장 공간을 못 쓰면 다음에 다시 시도 */ }
 })();
 </script>
+<script id="sj-remap2-js">
+/* 2026-12-17: 변신 이야기 14권 행 78개의 ref 가 'Verg. Aen. 2.561' 'Metamorphoses 5.516' 처럼 잘못 붙어 있어 모두
+   'Metamorphoses 14.<행>' 으로 고쳤다(행 번호는 그대로). 14.561~565 와 일리아스 6.461 은 맨 앞에 끼어 있던 행 번호 낱말을 빼서
+   그 행의 단어 위치가 하나씩 당겨졌다. 저장된 메모·내 번역·단어장·북마크·시험 기록을 새 ref·위치로 한 번 옮긴다.
+   'Metamorphoses 5.516' 처럼 다른 권(원문만 있는 장)에도 있는 ref 는 14권 칸(linesContainerMeta14)이나 meta 14권 단어장 안에서만 바꾼다. */
+(function () {
+  var FLAG = 'sjMig_m14ref1';
+  var M = {"Metamorphoses 5.516": "Metamorphoses 14.516", "Metamorphoses 5.517": "Metamorphoses 14.517", "Metamorphoses 5.518": "Metamorphoses 14.518", "Metamorphoses 5.519": "Metamorphoses 14.519", "Metamorphoses 5.520": "Metamorphoses 14.520", "Metamorphoses 5.521": "Metamorphoses 14.521", "Metamorphoses 5.522": "Metamorphoses 14.522", "Metamorphoses 5.523": "Metamorphoses 14.523", "Metamorphoses 5.524": "Metamorphoses 14.524", "Metamorphoses 5.525": "Metamorphoses 14.525", "Metamorphoses 13.526": "Metamorphoses 14.526", "Metamorphoses 13.527": "Metamorphoses 14.527", "Metamorphoses 13.528": "Metamorphoses 14.528", "Metamorphoses 13.529": "Metamorphoses 14.529", "Metamorphoses 13.530": "Metamorphoses 14.530", "Metamorphoses 13.531": "Metamorphoses 14.531", "Metamorphoses 13.532": "Metamorphoses 14.532", "Metamorphoses 13.533": "Metamorphoses 14.533", "Metamorphoses 13.534": "Metamorphoses 14.534", "Metamorphoses 13.535": "Metamorphoses 14.535", "Metamorphoses 13.536": "Metamorphoses 14.536", "Metamorphoses 13.537": "Metamorphoses 14.537", "Metamorphoses 13.538": "Metamorphoses 14.538", "Metamorphoses 13.539": "Metamorphoses 14.539", "Metamorphoses 13.540": "Metamorphoses 14.540", "Metamorphoses 5.541": "Metamorphoses 14.541", "Metamorphoses 5.542": "Metamorphoses 14.542", "Metamorphoses 5.543": "Metamorphoses 14.543", "Metamorphoses 5.544": "Metamorphoses 14.544", "Metamorphoses 5.545": "Metamorphoses 14.545", "Metamorphoses 15.546": "Metamorphoses 14.546", "Metamorphoses 15.547": "Metamorphoses 14.547", "Metamorphoses 15.548": "Metamorphoses 14.548", "Metamorphoses 15.550": "Metamorphoses 14.550", "Metamorphoses 5.551": "Metamorphoses 14.551", "Metamorphoses 5.552": "Metamorphoses 14.552", "Metamorphoses 5.553": "Metamorphoses 14.553", "Metamorphoses 5.554": "Metamorphoses 14.554", "Metamorphoses 5.555": "Metamorphoses 14.555", "Verg. Aen. 2.561": "Metamorphoses 14.561", "Verg. Aen. 2.562": "Metamorphoses 14.562", "Verg. Aen. 2.563": "Metamorphoses 14.563", "Verg. Aen. 2.564": "Metamorphoses 14.564", "Verg. Aen. 2.565": "Metamorphoses 14.565", "Metamorphoses 571": "Metamorphoses 14.571", "Metamorphoses 572": "Metamorphoses 14.572", "Metamorphoses 573": "Metamorphoses 14.573", "Metamorphoses 574": "Metamorphoses 14.574", "Metamorphoses 15.576": "Metamorphoses 14.576", "Metamorphoses 15.577": "Metamorphoses 14.577", "Metamorphoses 15.578": "Metamorphoses 14.578", "Metamorphoses 15.579": "Metamorphoses 14.579", "Metamorphoses 15.580": "Metamorphoses 14.580", "Iliades 781": "Metamorphoses 14.781", "Iliades 782": "Metamorphoses 14.782", "Iliades 783": "Metamorphoses 14.783", "Iliades 784": "Metamorphoses 14.784", "Iliades 785": "Metamorphoses 14.785", "Metamorphoses 7.786": "Metamorphoses 14.786", "Metamorphoses 7.787": "Metamorphoses 14.787", "Metamorphoses 7.788": "Metamorphoses 14.788", "Metamorphoses 7.789": "Metamorphoses 14.789", "Metamorphoses 7.790": "Metamorphoses 14.790", "Statius Thebais 8.791": "Metamorphoses 14.791", "Statius Thebais 8.792": "Metamorphoses 14.792", "Statius Thebais 8.793": "Metamorphoses 14.793", "Statius Thebais 8.794": "Metamorphoses 14.794", "Statius Thebais 8.795": "Metamorphoses 14.795", "Aeneis 1.806": "Metamorphoses 14.806", "Aeneis 1.807": "Metamorphoses 14.807", "Aeneis 1.808": "Metamorphoses 14.808", "Aeneis 1.809": "Metamorphoses 14.809", "Aeneis 1.810": "Metamorphoses 14.810", "Aeneis 4.811": "Metamorphoses 14.811", "Aeneis 4.812": "Metamorphoses 14.812", "Aeneis 4.813": "Metamorphoses 14.813", "Aeneis 4.814": "Metamorphoses 14.814", "Ovid Metamorphoses 15.815": "Metamorphoses 14.815"};
+  var SHIFT = { 'Metamorphoses 14.561': 1, 'Metamorphoses 14.562': 1, 'Metamorphoses 14.563': 1, 'Metamorphoses 14.564': 1, 'Metamorphoses 14.565': 1, 'Iliad 6.461': 1 };
+  var AMB = /^Metamorphoses (5|7|13|15)\.\d+$/;      // 원문만 있는 다른 권과 겹치는 ref
+  function esc(x) { return x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  var olds = Object.keys(M).sort(function (a, b) { return b.length - a.length; });
+  var RE = new RegExp('(' + olds.map(esc).join('|') + '|Metamorphoses 14\\.56[1-5]|Iliad 6\\.461)(?![\\d.])(::(\\d+))?', 'g');
+  function conv(ref, w, scoped) {
+    var nr = (M[ref] && (scoped || !AMB.test(ref))) ? M[ref] : ref;
+    if (w != null && SHIFT[nr] && w > 0) w = w - SHIFT[nr];
+    return [nr, w];
+  }
+  function rs(str, scoped) {
+    if (typeof str !== 'string') return str;
+    return str.replace(RE, function (m0, ref, tail, w) {
+      // 위치 이동은 '::위치' 가 붙은 키(메모 등)에만. 이미 새 ref 인 14.56x / 6.461 은 옛 위치만 당긴다.
+      var r = conv(ref, w != null ? +w : null, scoped);
+      return r[0] + (w != null ? '::' + r[1] : '');
+    });
+  }
+  function walk(v, scoped) {
+    if (typeof v === 'string') return rs(v, scoped);
+    if (Array.isArray(v)) return v.map(function (x) { return walk(x, scoped); });
+    if (v && typeof v === 'object') {
+      var sc = scoped || v.containerId === 'linesContainerMeta14' || (v.workKey === 'meta' && +v.book === 14);
+      var o = {}, k;
+      for (k in v) {
+        if (k === 'ref' || k === 'wIdx') continue;
+        o[rs(k, sc)] = walk(v[k], sc || (k === '14' && v === v));
+      }
+      if ('ref' in v) {
+        if (typeof v.ref === 'string' && typeof v.wIdx === 'number') { var r = conv(v.ref, v.wIdx, sc); o.ref = r[0]; o.wIdx = r[1]; }
+        else { o.ref = typeof v.ref === 'string' ? conv(v.ref, null, sc)[0] : v.ref; if ('wIdx' in v) o.wIdx = v.wIdx; }
+      } else if ('wIdx' in v) o.wIdx = v.wIdx;
+      return o;
+    }
+    return v;
+  }
+  function keyScoped(k) { return k.indexOf('linesContainerMeta14') >= 0; }
+  function val(k, s) {
+    if (typeof s !== 'string' || !RE.test(s)) { RE.lastIndex = 0; return s; }
+    RE.lastIndex = 0;
+    var c = s.charAt(0), sc = keyScoped(k);
+    if (c === '{' || c === '[') {
+      try {
+        var j = JSON.parse(s);
+        if (k === 'vocabData' && j && j.meta && j.meta['14']) { j.meta['14'] = walk(j.meta['14'], true); }
+        return JSON.stringify(walk(j, sc));
+      } catch (e) {}
+    }
+    return rs(s, sc);
+  }
+  function rewriteMap(src) {
+    var out = {}, k;
+    for (k in src) { var nk = rs(k, keyScoped(k)); if (!(nk in out) || nk === k) out[nk] = val(k, src[k]); }
+    return out;
+  }
+  function needs(src) { for (var k in src) { if (RE.test(k) || RE.test(String(src[k]))) { RE.lastIndex = 0; return true; } RE.lastIndex = 0; } return false; }
+  window.SJ_m14ref = { FLAG: FLAG, rewriteMap: rewriteMap, needs: needs };
+  try {
+    if (localStorage.getItem(FLAG)) return;
+    var snap = {}, i, key;
+    for (i = 0; i < localStorage.length; i++) { key = localStorage.key(i); if (key != null) snap[key] = localStorage.getItem(key); }
+    if (needs(snap)) {
+      var next = rewriteMap(snap), undo = {};
+      for (key in snap) if (!(key in next) || next[key] !== snap[key]) undo[key] = snap[key];
+      try { localStorage.setItem('sjMigUndo_m14ref1', JSON.stringify(undo)); } catch (e) {}
+      for (key in snap) if (!(key in next)) localStorage.removeItem(key);
+      for (key in next) if (next[key] !== snap[key]) localStorage.setItem(key, next[key]);
+    }
+    localStorage.setItem(FLAG, '1');
+  } catch (e) { /* 저장 공간을 못 쓰면 다음에 다시 시도 */ }
+})();
+</script>
 <script id="sj-i18n-boot">
 /* SJ_f('{0} 단어장', 값…): 값을 끼워 넣는 문장은 이어 붙이지 말고 틀째 번역한다(조각으로 붙이면 번역기가 못 찾음). 값 안의 한국어도 SJ_t 로 옮긴다 */
 window.SJ_t = window.SJ_t || function (x) { return x; };   // 한국어 화면: 그대로 돌려줌 (다른 언어는 sj-i18n-js 가 덮어씀)
@@ -8875,6 +8955,7 @@ function importAllData(file) {
     Object.keys(data).forEach(k => { if (typeof data[k] !== 'string') data[k] = data[k] == null ? '' : JSON.stringify(data[k]); });
     // 2026-12-17 행 합치기 이전에 만든 백업이면 옛 행 번호를 새 번호로 옮겨서 넣는다(sj-remap-js)
     if (window.SJ_ptJoin && !(SJ_ptJoin.FLAG in data)) { if (SJ_ptJoin.needs(data)) { const nd = SJ_ptJoin.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_ptJoin.FLAG] = '1'; }
+    if (window.SJ_m14ref && !(SJ_m14ref.FLAG in data)) { if (SJ_m14ref.needs(data)) { const nd = SJ_m14ref.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_m14ref.FLAG] = '1'; }
     const sum = summarizeBackupData(data);
     if (!sum.keys) { SJ_notify('백업 파일에 가져올 내용이 없어요.'); return; }
     const when = parsed.exportedAt ? new Date(parsed.exportedAt).toLocaleString('ko-KR') : '날짜 정보 없음';

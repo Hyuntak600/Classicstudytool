@@ -10083,6 +10083,8314 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
+    "ref": "Metamorphoses 14.131",
+    "trans": "",
+    "words": [
+      {
+        "g": "humanum"
+      },
+      {
+        "g": "dignare"
+      },
+      {
+        "g": "caput;"
+      },
+      {
+        "g": "neu"
+      },
+      {
+        "g": "nescius"
+      },
+      {
+        "g": "erres,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.132",
+    "trans": "",
+    "words": [
+      {
+        "g": "lux"
+      },
+      {
+        "g": "aeterna"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "carituraque"
+      },
+      {
+        "g": "fine"
+      },
+      {
+        "g": "dabatur,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.133",
+    "trans": "",
+    "words": [
+      {
+        "g": "si"
+      },
+      {
+        "g": "mea"
+      },
+      {
+        "g": "virginitas"
+      },
+      {
+        "g": "Phoebo"
+      },
+      {
+        "g": "patuisset"
+      },
+      {
+        "g": "amanti."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.134",
+    "trans": "",
+    "words": [
+      {
+        "g": "Dum"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "hanc"
+      },
+      {
+        "g": "sperat"
+      },
+      {
+        "g": "dum"
+      },
+      {
+        "g": "praecorrumpere"
+      },
+      {
+        "g": "donis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.135",
+    "trans": "",
+    "words": [
+      {
+        "g": "me"
+      },
+      {
+        "g": "cupit,"
+      },
+      {
+        "g": "“elige”"
+      },
+      {
+        "g": "ait,"
+      },
+      {
+        "g": "“virgo"
+      },
+      {
+        "g": "Cumaea,"
+      },
+      {
+        "g": "quid"
+      },
+      {
+        "g": "optes:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.136",
+    "trans": "",
+    "words": [
+      {
+        "g": "optatis"
+      },
+      {
+        "g": "potiere"
+      },
+      {
+        "g": "tuis.”"
+      },
+      {
+        "g": "Ego"
+      },
+      {
+        "g": "pulveris"
+      },
+      {
+        "g": "hausti"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.137",
+    "trans": "",
+    "words": [
+      {
+        "g": "ostendi"
+      },
+      {
+        "g": "cumulum:"
+      },
+      {
+        "g": "quot"
+      },
+      {
+        "g": "haberet"
+      },
+      {
+        "g": "corpora"
+      },
+      {
+        "g": "pulvis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.138",
+    "trans": "",
+    "words": [
+      {
+        "g": "tot"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "natales"
+      },
+      {
+        "g": "contingere"
+      },
+      {
+        "g": "vana"
+      },
+      {
+        "g": "rogavi;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.139",
+    "trans": "",
+    "words": [
+      {
+        "g": "excidit,"
+      },
+      {
+        "g": "ut"
+      },
+      {
+        "g": "peterem"
+      },
+      {
+        "g": "iuvenes"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "protinus"
+      },
+      {
+        "g": "annos."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.140",
+    "trans": "",
+    "words": [
+      {
+        "g": "Hos"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "ille"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "dabat"
+      },
+      {
+        "g": "aeternamque"
+      },
+      {
+        "g": "iuventam,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.141",
+    "trans": "",
+    "words": [
+      {
+        "g": "si"
+      },
+      {
+        "g": "venerem"
+      },
+      {
+        "g": "paterer:"
+      },
+      {
+        "g": "contempto"
+      },
+      {
+        "g": "munere"
+      },
+      {
+        "g": "Phoebi"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.142",
+    "trans": "",
+    "words": [
+      {
+        "g": "innuba"
+      },
+      {
+        "g": "permaneo;"
+      },
+      {
+        "g": "sed"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "felicior"
+      },
+      {
+        "g": "aetas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.143",
+    "trans": "",
+    "words": [
+      {
+        "g": "terga"
+      },
+      {
+        "g": "dedit,"
+      },
+      {
+        "g": "tremuloque"
+      },
+      {
+        "g": "gradu"
+      },
+      {
+        "g": "venit"
+      },
+      {
+        "g": "aegra"
+      },
+      {
+        "g": "senectus,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.144",
+    "trans": "",
+    "words": [
+      {
+        "g": "quae"
+      },
+      {
+        "g": "patienda"
+      },
+      {
+        "g": "diu"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "(nam"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "saecula"
+      },
+      {
+        "g": "septem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.145",
+    "trans": "",
+    "words": [
+      {
+        "g": "acta"
+      },
+      {
+        "g": "vides):"
+      },
+      {
+        "g": "superest,"
+      },
+      {
+        "g": "numeros"
+      },
+      {
+        "g": "ut"
+      },
+      {
+        "g": "pulveris"
+      },
+      {
+        "g": "aequem,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.146",
+    "trans": "",
+    "words": [
+      {
+        "g": "ter"
+      },
+      {
+        "g": "centum"
+      },
+      {
+        "g": "messes,"
+      },
+      {
+        "g": "ter"
+      },
+      {
+        "g": "centum"
+      },
+      {
+        "g": "musta"
+      },
+      {
+        "g": "videre."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.147",
+    "trans": "",
+    "words": [
+      {
+        "g": "Tempus"
+      },
+      {
+        "g": "erit,"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "de"
+      },
+      {
+        "g": "tanto"
+      },
+      {
+        "g": "me"
+      },
+      {
+        "g": "corpore"
+      },
+      {
+        "g": "parvam"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.148",
+    "trans": "",
+    "words": [
+      {
+        "g": "longa"
+      },
+      {
+        "g": "dies"
+      },
+      {
+        "g": "faciet"
+      },
+      {
+        "g": "consumptaque"
+      },
+      {
+        "g": "membra"
+      },
+      {
+        "g": "senecta"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.149",
+    "trans": "",
+    "words": [
+      {
+        "g": "ad"
+      },
+      {
+        "g": "minimum"
+      },
+      {
+        "g": "redigentur"
+      },
+      {
+        "g": "onus:"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "amata"
+      },
+      {
+        "g": "videbor"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.150",
+    "trans": "",
+    "words": [
+      {
+        "g": "nec"
+      },
+      {
+        "g": "placuisse"
+      },
+      {
+        "g": "deo;"
+      },
+      {
+        "g": "Phoebus"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "forsitan"
+      },
+      {
+        "g": "ipse"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.151",
+    "trans": "",
+    "words": [
+      {
+        "g": "vel"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "cognoscet"
+      },
+      {
+        "g": "vel"
+      },
+      {
+        "g": "dilexisse"
+      },
+      {
+        "g": "negabit:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.152",
+    "trans": "",
+    "words": [
+      {
+        "g": "usque"
+      },
+      {
+        "g": "adeo"
+      },
+      {
+        "g": "mutata"
+      },
+      {
+        "g": "ferar,"
+      },
+      {
+        "g": "nullique"
+      },
+      {
+        "g": "videnda,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.153",
+    "trans": "",
+    "words": [
+      {
+        "g": "voce"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "noscar;"
+      },
+      {
+        "g": "vocem"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "fata"
+      },
+      {
+        "g": "relinquent.”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.154",
+    "trans": "",
+    "words": [
+      {
+        "g": "Talia"
+      },
+      {
+        "g": "convexum"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "iter"
+      },
+      {
+        "g": "memorante"
+      },
+      {
+        "g": "Sibylla"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.155",
+    "trans": "",
+    "words": [
+      {
+        "g": "sedibus"
+      },
+      {
+        "g": "Euboicam"
+      },
+      {
+        "g": "Stygiis"
+      },
+      {
+        "g": "emergit"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "urbem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.156",
+    "trans": "",
+    "words": [
+      {
+        "g": "Troius"
+      },
+      {
+        "g": "Aeneas"
+      },
+      {
+        "g": "sacrisque"
+      },
+      {
+        "g": "ex"
+      },
+      {
+        "g": "more"
+      },
+      {
+        "g": "litatis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.157",
+    "trans": "",
+    "words": [
+      {
+        "g": "litora"
+      },
+      {
+        "g": "adit"
+      },
+      {
+        "g": "nondum"
+      },
+      {
+        "g": "nutricis"
+      },
+      {
+        "g": "habentia"
+      },
+      {
+        "g": "nomen."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.158",
+    "trans": "",
+    "words": [
+      {
+        "g": "Hic"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "substiterat"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "taedia"
+      },
+      {
+        "g": "longa"
+      },
+      {
+        "g": "laborum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.159",
+    "trans": "",
+    "words": [
+      {
+        "g": "Neritius"
+      },
+      {
+        "g": "Macareus,"
+      },
+      {
+        "g": "comes"
+      },
+      {
+        "g": "experientis"
+      },
+      {
+        "g": "Ulixei;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.160",
+    "trans": "",
+    "words": [
+      {
+        "g": "desertum"
+      },
+      {
+        "g": "quondam"
+      },
+      {
+        "g": "mediis"
+      },
+      {
+        "g": "e"
+      },
+      {
+        "g": "rupibus"
+      },
+      {
+        "g": "Aetnae"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.161",
+    "trans": "",
+    "words": [
+      {
+        "g": "noscit"
+      },
+      {
+        "g": "Achaemeniden"
+      },
+      {
+        "g": "improvisoque"
+      },
+      {
+        "g": "repertum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.162",
+    "trans": "",
+    "words": [
+      {
+        "g": "vivere"
+      },
+      {
+        "g": "miratus"
+      },
+      {
+        "g": "“qui"
+      },
+      {
+        "g": "de"
+      },
+      {
+        "g": "casusve"
+      },
+      {
+        "g": "deusve"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.163",
+    "trans": "",
+    "words": [
+      {
+        "g": "servat,"
+      },
+      {
+        "g": "Achaemenide?"
+      },
+      {
+        "g": "cur”"
+      },
+      {
+        "g": "inquit"
+      },
+      {
+        "g": "“barbara"
+      },
+      {
+        "g": "Graium"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.164",
+    "trans": "",
+    "words": [
+      {
+        "g": "prora"
+      },
+      {
+        "g": "vehit?"
+      },
+      {
+        "g": "petitur"
+      },
+      {
+        "g": "vestra"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "terra"
+      },
+      {
+        "g": "carina?”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.165",
+    "trans": "",
+    "words": [
+      {
+        "g": "Talia"
+      },
+      {
+        "g": "quaerenti"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "hirsutus"
+      },
+      {
+        "g": "amictu,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.166",
+    "trans": "",
+    "words": [
+      {
+        "g": "iam"
+      },
+      {
+        "g": "suus"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "spinis"
+      },
+      {
+        "g": "conserto"
+      },
+      {
+        "g": "tegmine"
+      },
+      {
+        "g": "nullis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.167",
+    "trans": "",
+    "words": [
+      {
+        "g": "fatur"
+      },
+      {
+        "g": "Achaemenides:"
+      },
+      {
+        "g": "“Iterum"
+      },
+      {
+        "g": "Polyphemon"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "illos"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.168",
+    "trans": "",
+    "words": [
+      {
+        "g": "adspiciam"
+      },
+      {
+        "g": "fluidos"
+      },
+      {
+        "g": "humano"
+      },
+      {
+        "g": "sanguine"
+      },
+      {
+        "g": "rictus,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.169",
+    "trans": "",
+    "words": [
+      {
+        "g": "hac"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "si"
+      },
+      {
+        "g": "potior"
+      },
+      {
+        "g": "domus"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "Ithacique"
+      },
+      {
+        "g": "carina,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.170",
+    "trans": "",
+    "words": [
+      {
+        "g": "si"
+      },
+      {
+        "g": "minus"
+      },
+      {
+        "g": "Aenean"
+      },
+      {
+        "g": "veneror"
+      },
+      {
+        "g": "genitore"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "umquam"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.171",
+    "trans": "",
+    "words": [
+      {
+        "g": "esse"
+      },
+      {
+        "g": "satis"
+      },
+      {
+        "g": "potero,"
+      },
+      {
+        "g": "praestem"
+      },
+      {
+        "g": "licet"
+      },
+      {
+        "g": "omnia,"
+      },
+      {
+        "g": "gratus."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.172",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quod"
+      },
+      {
+        "g": "loquor"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "spiro"
+      },
+      {
+        "g": "caelumque"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "sidera"
+      },
+      {
+        "g": "solis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.173",
+    "trans": "",
+    "words": [
+      {
+        "g": "respicio,"
+      },
+      {
+        "g": "possimne"
+      },
+      {
+        "g": "ingratus"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "impius"
+      },
+      {
+        "g": "esse?"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.174",
+    "trans": "",
+    "words": [
+      {
+        "g": "Ille"
+      },
+      {
+        "g": "dedit,"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "anima"
+      },
+      {
+        "g": "haec"
+      },
+      {
+        "g": "Cyclopis"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "ora"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.175",
+    "trans": "",
+    "words": [
+      {
+        "g": "venit,"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "ut"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "nunc"
+      },
+      {
+        "g": "lumen"
+      },
+      {
+        "g": "vitale"
+      },
+      {
+        "g": "relinquam,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.176",
+    "trans": "",
+    "words": [
+      {
+        "g": "aut"
+      },
+      {
+        "g": "tumulo"
+      },
+      {
+        "g": "aut"
+      },
+      {
+        "g": "certe"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "condar"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "alvo."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.177",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quid"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "tunc"
+      },
+      {
+        "g": "animi"
+      },
+      {
+        "g": "(nisi"
+      },
+      {
+        "g": "si"
+      },
+      {
+        "g": "timor"
+      },
+      {
+        "g": "abstulit"
+      },
+      {
+        "g": "omnem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.178",
+    "trans": "",
+    "words": [
+      {
+        "g": "sensum"
+      },
+      {
+        "g": "animumque)"
+      },
+      {
+        "g": "fuit,"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "vos"
+      },
+      {
+        "g": "petere"
+      },
+      {
+        "g": "alta"
+      },
+      {
+        "g": "relictus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.179",
+    "trans": "",
+    "words": [
+      {
+        "g": "aequora"
+      },
+      {
+        "g": "conspexi?"
+      },
+      {
+        "g": "Volui"
+      },
+      {
+        "g": "inclamare,"
+      },
+      {
+        "g": "sed"
+      },
+      {
+        "g": "hosti"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.180",
+    "trans": "",
+    "words": [
+      {
+        "g": "prodere"
+      },
+      {
+        "g": "me"
+      },
+      {
+        "g": "timui:"
+      },
+      {
+        "g": "vestrae"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "clamor"
+      },
+      {
+        "g": "Ulixis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.181",
+    "trans": "",
+    "words": [
+      {
+        "g": "paene"
+      },
+      {
+        "g": "rati"
+      },
+      {
+        "g": "nocuit."
+      },
+      {
+        "g": "Vidi,"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "monte"
+      },
+      {
+        "g": "revulsum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.182",
+    "trans": "",
+    "words": [
+      {
+        "g": "inmanem"
+      },
+      {
+        "g": "scopulum"
+      },
+      {
+        "g": "medias"
+      },
+      {
+        "g": "permisit"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "undas;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.183",
+    "trans": "",
+    "words": [
+      {
+        "g": "vidi"
+      },
+      {
+        "g": "iterum"
+      },
+      {
+        "g": "veluti"
+      },
+      {
+        "g": "tormenti"
+      },
+      {
+        "g": "viribus"
+      },
+      {
+        "g": "acta"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.184",
+    "trans": "",
+    "words": [
+      {
+        "g": "vasta"
+      },
+      {
+        "g": "Giganteo"
+      },
+      {
+        "g": "iaculantem"
+      },
+      {
+        "g": "saxa"
+      },
+      {
+        "g": "lacerto"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.185",
+    "trans": "",
+    "words": [
+      {
+        "g": "et,"
+      },
+      {
+        "g": "ne"
+      },
+      {
+        "g": "deprimeret"
+      },
+      {
+        "g": "fluctus"
+      },
+      {
+        "g": "ventusve"
+      },
+      {
+        "g": "carinam,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.186",
+    "trans": "",
+    "words": [
+      {
+        "g": "pertimui,"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "me"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "esse"
+      },
+      {
+        "g": "oblitus"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "illa."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.187",
+    "trans": "",
+    "words": [
+      {
+        "g": "Ut"
+      },
+      {
+        "g": "vero"
+      },
+      {
+        "g": "fuga"
+      },
+      {
+        "g": "vos"
+      },
+      {
+        "g": "a"
+      },
+      {
+        "g": "certa"
+      },
+      {
+        "g": "morte"
+      },
+      {
+        "g": "reduxit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.188",
+    "trans": "",
+    "words": [
+      {
+        "g": "ille"
+      },
+      {
+        "g": "quidem"
+      },
+      {
+        "g": "totam"
+      },
+      {
+        "g": "gemebundus"
+      },
+      {
+        "g": "obambulat"
+      },
+      {
+        "g": "Aetnam"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.189",
+    "trans": "",
+    "words": [
+      {
+        "g": "praetemptatque"
+      },
+      {
+        "g": "manu"
+      },
+      {
+        "g": "silvas"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "luminis"
+      },
+      {
+        "g": "orbus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.190",
+    "trans": "",
+    "words": [
+      {
+        "g": "rupibus"
+      },
+      {
+        "g": "incursat"
+      },
+      {
+        "g": "foedataque"
+      },
+      {
+        "g": "bracchia"
+      },
+      {
+        "g": "tabo"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.191",
+    "trans": "",
+    "words": [
+      {
+        "g": "in"
+      },
+      {
+        "g": "mare"
+      },
+      {
+        "g": "protendens"
+      },
+      {
+        "g": "gentem"
+      },
+      {
+        "g": "exsecratur"
+      },
+      {
+        "g": "Achivam"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.192",
+    "trans": "",
+    "words": [
+      {
+        "g": "atque"
+      },
+      {
+        "g": "ait:"
+      },
+      {
+        "g": "“O"
+      },
+      {
+        "g": "si"
+      },
+      {
+        "g": "quis"
+      },
+      {
+        "g": "referat"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "casus"
+      },
+      {
+        "g": "Ulixem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.193",
+    "trans": "",
+    "words": [
+      {
+        "g": "aut"
+      },
+      {
+        "g": "aliquem"
+      },
+      {
+        "g": "e"
+      },
+      {
+        "g": "sociis,"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "quem"
+      },
+      {
+        "g": "mea"
+      },
+      {
+        "g": "saeviat"
+      },
+      {
+        "g": "ira,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.194",
+    "trans": "",
+    "words": [
+      {
+        "g": "viscera"
+      },
+      {
+        "g": "cuius"
+      },
+      {
+        "g": "edam,"
+      },
+      {
+        "g": "cuius"
+      },
+      {
+        "g": "viventia"
+      },
+      {
+        "g": "dextra"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.195",
+    "trans": "",
+    "words": [
+      {
+        "g": "membra"
+      },
+      {
+        "g": "mea"
+      },
+      {
+        "g": "laniem,"
+      },
+      {
+        "g": "cuius"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "sanguis"
+      },
+      {
+        "g": "inundet"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.196",
+    "trans": "",
+    "words": [
+      {
+        "g": "guttur"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "elisi"
+      },
+      {
+        "g": "trepident"
+      },
+      {
+        "g": "sub"
+      },
+      {
+        "g": "dentibus"
+      },
+      {
+        "g": "artus:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.197",
+    "trans": "",
+    "words": [
+      {
+        "g": "quam"
+      },
+      {
+        "g": "nullum"
+      },
+      {
+        "g": "aut"
+      },
+      {
+        "g": "leve"
+      },
+      {
+        "g": "sit"
+      },
+      {
+        "g": "damnum"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "lucis"
+      },
+      {
+        "g": "ademptae!”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.198",
+    "trans": "",
+    "words": [
+      {
+        "g": "Haec"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "plura"
+      },
+      {
+        "g": "ferox;"
+      },
+      {
+        "g": "me"
+      },
+      {
+        "g": "luridus"
+      },
+      {
+        "g": "occupat"
+      },
+      {
+        "g": "horror"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.199",
+    "trans": "",
+    "words": [
+      {
+        "g": "spectantem"
+      },
+      {
+        "g": "vultus"
+      },
+      {
+        "g": "etiamnum"
+      },
+      {
+        "g": "caede"
+      },
+      {
+        "g": "madentes"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.200",
+    "trans": "",
+    "words": [
+      {
+        "g": "crudelesque"
+      },
+      {
+        "g": "manus"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "inanem"
+      },
+      {
+        "g": "luminis"
+      },
+      {
+        "g": "orbem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.201",
+    "trans": "",
+    "words": [
+      {
+        "g": "membraque"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "humano"
+      },
+      {
+        "g": "concretam"
+      },
+      {
+        "g": "sanguine"
+      },
+      {
+        "g": "barbam."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.202",
+    "trans": "",
+    "words": [
+      {
+        "g": "mors"
+      },
+      {
+        "g": "erat"
+      },
+      {
+        "g": "ante"
+      },
+      {
+        "g": "oculos,"
+      },
+      {
+        "g": "minimum"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "ipsa"
+      },
+      {
+        "g": "doloris:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.203",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "prensurum,"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "nunc"
+      },
+      {
+        "g": "mea"
+      },
+      {
+        "g": "viscera"
+      },
+      {
+        "g": "rebar"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.204",
+    "trans": "",
+    "words": [
+      {
+        "g": "in"
+      },
+      {
+        "g": "sua"
+      },
+      {
+        "g": "mersurum,"
+      },
+      {
+        "g": "mentique"
+      },
+      {
+        "g": "haerebat"
+      },
+      {
+        "g": "imago"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.205",
+    "trans": "",
+    "words": [
+      {
+        "g": "temporis"
+      },
+      {
+        "g": "illius,"
+      },
+      {
+        "g": "quo"
+      },
+      {
+        "g": "vidi"
+      },
+      {
+        "g": "bina"
+      },
+      {
+        "g": "meorum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.206",
+    "trans": "",
+    "words": [
+      {
+        "g": "ter"
+      },
+      {
+        "g": "quater"
+      },
+      {
+        "g": "adfligi"
+      },
+      {
+        "g": "sociorum"
+      },
+      {
+        "g": "corpora"
+      },
+      {
+        "g": "terrae,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.207",
+    "trans": "",
+    "words": [
+      {
+        "g": "cum"
+      },
+      {
+        "g": "super"
+      },
+      {
+        "g": "ipse"
+      },
+      {
+        "g": "iacens"
+      },
+      {
+        "g": "hirsuti"
+      },
+      {
+        "g": "more"
+      },
+      {
+        "g": "leonis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.208",
+    "trans": "",
+    "words": [
+      {
+        "g": "visceraque"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "carnes"
+      },
+      {
+        "g": "cumque"
+      },
+      {
+        "g": "albis"
+      },
+      {
+        "g": "ossa"
+      },
+      {
+        "g": "medullis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.209",
+    "trans": "",
+    "words": [
+      {
+        "g": "semianimesque"
+      },
+      {
+        "g": "artus"
+      },
+      {
+        "g": "avidam"
+      },
+      {
+        "g": "condebat"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "alvum."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.210",
+    "trans": "",
+    "words": [
+      {
+        "g": "Me"
+      },
+      {
+        "g": "tremor"
+      },
+      {
+        "g": "invasit:"
+      },
+      {
+        "g": "stabam"
+      },
+      {
+        "g": "sine"
+      },
+      {
+        "g": "sanguine"
+      },
+      {
+        "g": "maestus;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.211",
+    "trans": "",
+    "words": [
+      {
+        "g": "mandentemque"
+      },
+      {
+        "g": "videns"
+      },
+      {
+        "g": "eiectantemque"
+      },
+      {
+        "g": "cruentas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.212",
+    "trans": "",
+    "words": [
+      {
+        "g": "ore"
+      },
+      {
+        "g": "dapes"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "frusta"
+      },
+      {
+        "g": "mero"
+      },
+      {
+        "g": "glomerata"
+      },
+      {
+        "g": "vomentem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.213",
+    "trans": "",
+    "words": [
+      {
+        "g": "talia"
+      },
+      {
+        "g": "fingebam"
+      },
+      {
+        "g": "misero"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "fata"
+      },
+      {
+        "g": "parari"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.214",
+    "trans": "",
+    "words": [
+      {
+        "g": "perque"
+      },
+      {
+        "g": "dies"
+      },
+      {
+        "g": "multos"
+      },
+      {
+        "g": "latitans"
+      },
+      {
+        "g": "omnemque"
+      },
+      {
+        "g": "tremescens"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.215",
+    "trans": "",
+    "words": [
+      {
+        "g": "ad"
+      },
+      {
+        "g": "strepitum,"
+      },
+      {
+        "g": "mortemque"
+      },
+      {
+        "g": "timens"
+      },
+      {
+        "g": "cupidusque"
+      },
+      {
+        "g": "moriri,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.216",
+    "trans": "",
+    "words": [
+      {
+        "g": "glande"
+      },
+      {
+        "g": "famem"
+      },
+      {
+        "g": "pellens"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "mixta"
+      },
+      {
+        "g": "frondibus"
+      },
+      {
+        "g": "herba,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.217",
+    "trans": "",
+    "words": [
+      {
+        "g": "solus,"
+      },
+      {
+        "g": "inops,"
+      },
+      {
+        "g": "exspes,"
+      },
+      {
+        "g": "leto"
+      },
+      {
+        "g": "poenaeque"
+      },
+      {
+        "g": "relictus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.218",
+    "trans": "",
+    "words": [
+      {
+        "g": "hanc"
+      },
+      {
+        "g": "procul"
+      },
+      {
+        "g": "adspexi"
+      },
+      {
+        "g": "longo"
+      },
+      {
+        "g": "post"
+      },
+      {
+        "g": "tempore"
+      },
+      {
+        "g": "navem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.219",
+    "trans": "",
+    "words": [
+      {
+        "g": "oravique"
+      },
+      {
+        "g": "fugam"
+      },
+      {
+        "g": "gestu"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "litusque"
+      },
+      {
+        "g": "cucurri"
+      },
+      {
+        "g": "—"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.220",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "movi."
+      },
+      {
+        "g": "Graiumque"
+      },
+      {
+        "g": "ratis"
+      },
+      {
+        "g": "Troiana"
+      },
+      {
+        "g": "recepit!"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.221",
+    "trans": "",
+    "words": [
+      {
+        "g": "Tu"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "pande"
+      },
+      {
+        "g": "tuos,"
+      },
+      {
+        "g": "comitum"
+      },
+      {
+        "g": "gratissime,"
+      },
+      {
+        "g": "casus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.222",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "ducis"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "turbae,"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "tecum"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "credita"
+      },
+      {
+        "g": "ponto.”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.223",
+    "trans": "",
+    "words": [
+      {
+        "g": "Aeolon"
+      },
+      {
+        "g": "ille"
+      },
+      {
+        "g": "refert"
+      },
+      {
+        "g": "Tusco"
+      },
+      {
+        "g": "regnare"
+      },
+      {
+        "g": "profundo,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.224",
+    "trans": "",
+    "words": [
+      {
+        "g": "Aeolon"
+      },
+      {
+        "g": "Hippotaden,"
+      },
+      {
+        "g": "cohibentem"
+      },
+      {
+        "g": "carcere"
+      },
+      {
+        "g": "ventos;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.225",
+    "trans": "",
+    "words": [
+      {
+        "g": "quos"
+      },
+      {
+        "g": "bovis"
+      },
+      {
+        "g": "inclusos"
+      },
+      {
+        "g": "tergo,"
+      },
+      {
+        "g": "memorabile"
+      },
+      {
+        "g": "munus,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.226",
+    "trans": "",
+    "words": [
+      {
+        "g": "Dulichium"
+      },
+      {
+        "g": "sumpsisse"
+      },
+      {
+        "g": "ducem"
+      },
+      {
+        "g": "flatuque"
+      },
+      {
+        "g": "secundo"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.227",
+    "trans": "",
+    "words": [
+      {
+        "g": "lucibus"
+      },
+      {
+        "g": "isse"
+      },
+      {
+        "g": "novem"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "terram"
+      },
+      {
+        "g": "adspexisse"
+      },
+      {
+        "g": "petitam;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.228",
+    "trans": "",
+    "words": [
+      {
+        "g": "proxima"
+      },
+      {
+        "g": "post"
+      },
+      {
+        "g": "nonam"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "sese"
+      },
+      {
+        "g": "aurora"
+      },
+      {
+        "g": "moveret,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.229",
+    "trans": "",
+    "words": [
+      {
+        "g": "invidia"
+      },
+      {
+        "g": "socios"
+      },
+      {
+        "g": "praedaeque"
+      },
+      {
+        "g": "cupidine"
+      },
+      {
+        "g": "victos,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.230",
+    "trans": "",
+    "words": [
+      {
+        "g": "esse"
+      },
+      {
+        "g": "ratos"
+      },
+      {
+        "g": "aurum,"
+      },
+      {
+        "g": "dempsisse"
+      },
+      {
+        "g": "ligamina"
+      },
+      {
+        "g": "ventis;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.231",
+    "trans": "",
+    "words": [
+      {
+        "g": "cum"
+      },
+      {
+        "g": "quibus"
+      },
+      {
+        "g": "isse"
+      },
+      {
+        "g": "retro,"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "quas"
+      },
+      {
+        "g": "modo"
+      },
+      {
+        "g": "venerat"
+      },
+      {
+        "g": "undas,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.232",
+    "trans": "",
+    "words": [
+      {
+        "g": "Aeoliique"
+      },
+      {
+        "g": "ratem"
+      },
+      {
+        "g": "portus"
+      },
+      {
+        "g": "repetisse"
+      },
+      {
+        "g": "tyranni."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.233",
+    "trans": "",
+    "words": [
+      {
+        "g": "“Inde"
+      },
+      {
+        "g": "Lami"
+      },
+      {
+        "g": "veterem"
+      },
+      {
+        "g": "Laestrygonis”"
+      },
+      {
+        "g": "inquit"
+      },
+      {
+        "g": "“in"
+      },
+      {
+        "g": "urbem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.234",
+    "trans": "",
+    "words": [
+      {
+        "g": "venimus."
+      },
+      {
+        "g": "Antiphates"
+      },
+      {
+        "g": "terra"
+      },
+      {
+        "g": "regnabat"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "illa."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.235",
+    "trans": "",
+    "words": [
+      {
+        "g": "Missus"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "hunc"
+      },
+      {
+        "g": "ego"
+      },
+      {
+        "g": "sum,"
+      },
+      {
+        "g": "numero"
+      },
+      {
+        "g": "comitante"
+      },
+      {
+        "g": "duorum,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.236",
+    "trans": "",
+    "words": [
+      {
+        "g": "vixque"
+      },
+      {
+        "g": "fuga"
+      },
+      {
+        "g": "quaesita"
+      },
+      {
+        "g": "salus"
+      },
+      {
+        "g": "comitique"
+      },
+      {
+        "g": "mihique:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.237",
+    "trans": "",
+    "words": [
+      {
+        "g": "tertius"
+      },
+      {
+        "g": "e"
+      },
+      {
+        "g": "nobis"
+      },
+      {
+        "g": "Laestrygonis"
+      },
+      {
+        "g": "impia"
+      },
+      {
+        "g": "tinxit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.238",
+    "trans": "",
+    "words": [
+      {
+        "g": "ora"
+      },
+      {
+        "g": "cruore"
+      },
+      {
+        "g": "suo."
+      },
+      {
+        "g": "Fugientibus"
+      },
+      {
+        "g": "instat"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "agmen"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.239",
+    "trans": "",
+    "words": [
+      {
+        "g": "concitat"
+      },
+      {
+        "g": "Antiphates."
+      },
+      {
+        "g": "Coeunt"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "saxa"
+      },
+      {
+        "g": "trabesque"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.240",
+    "trans": "",
+    "words": [
+      {
+        "g": "coniciunt"
+      },
+      {
+        "g": "merguntque"
+      },
+      {
+        "g": "viros"
+      },
+      {
+        "g": "merguntque"
+      },
+      {
+        "g": "carinas."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.241",
+    "trans": "",
+    "words": [
+      {
+        "g": "Una"
+      },
+      {
+        "g": "tamen,"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "nos"
+      },
+      {
+        "g": "ipsumque"
+      },
+      {
+        "g": "vehebat"
+      },
+      {
+        "g": "Ulixen,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.242",
+    "trans": "",
+    "words": [
+      {
+        "g": "effugit."
+      },
+      {
+        "g": "Amissa"
+      },
+      {
+        "g": "sociorum"
+      },
+      {
+        "g": "parte"
+      },
+      {
+        "g": "dolentes"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.243",
+    "trans": "",
+    "words": [
+      {
+        "g": "multaque"
+      },
+      {
+        "g": "conquesti"
+      },
+      {
+        "g": "terris"
+      },
+      {
+        "g": "adlabimur"
+      },
+      {
+        "g": "illis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.244",
+    "trans": "",
+    "words": [
+      {
+        "g": "quas"
+      },
+      {
+        "g": "procul"
+      },
+      {
+        "g": "hinc"
+      },
+      {
+        "g": "cernis"
+      },
+      {
+        "g": "(procul"
+      },
+      {
+        "g": "hinc,"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "crede,"
+      },
+      {
+        "g": "videnda"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.245",
+    "trans": "",
+    "words": [
+      {
+        "g": "insula,"
+      },
+      {
+        "g": "visa"
+      },
+      {
+        "g": "mihi!),"
+      },
+      {
+        "g": "tuque"
+      },
+      {
+        "g": "o"
+      },
+      {
+        "g": "iustissime"
+      },
+      {
+        "g": "Troum,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.246",
+    "trans": "",
+    "words": [
+      {
+        "g": "nate"
+      },
+      {
+        "g": "dea"
+      },
+      {
+        "g": "(neque"
+      },
+      {
+        "g": "enim"
+      },
+      {
+        "g": "finito"
+      },
+      {
+        "g": "Marte"
+      },
+      {
+        "g": "vocandus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.247",
+    "trans": "",
+    "words": [
+      {
+        "g": "hostis"
+      },
+      {
+        "g": "es,"
+      },
+      {
+        "g": "Aenea),"
+      },
+      {
+        "g": "moneo,"
+      },
+      {
+        "g": "fuge"
+      },
+      {
+        "g": "litora"
+      },
+      {
+        "g": "Circes."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.248",
+    "trans": "",
+    "words": [
+      {
+        "g": "Nos"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "Circaeo"
+      },
+      {
+        "g": "religata"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "litore"
+      },
+      {
+        "g": "pinu,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.249",
+    "trans": "",
+    "words": [
+      {
+        "g": "Antiphatae"
+      },
+      {
+        "g": "memores"
+      },
+      {
+        "g": "inmansuetique"
+      },
+      {
+        "g": "Cyclopis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.250",
+    "trans": "",
+    "words": [
+      {
+        "g": "ire"
+      },
+      {
+        "g": "negabamus"
+      },
+      {
+        "g": "vel"
+      },
+      {
+        "g": "tecta"
+      },
+      {
+        "g": "ignota"
+      },
+      {
+        "g": "subire;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.251",
+    "trans": "",
+    "words": [
+      {
+        "g": "sorte"
+      },
+      {
+        "g": "sumus"
+      },
+      {
+        "g": "lecti,"
+      },
+      {
+        "g": "sors"
+      },
+      {
+        "g": "me"
+      },
+      {
+        "g": "fidumque"
+      },
+      {
+        "g": "Politen"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.252",
+    "trans": "",
+    "words": [
+      {
+        "g": "Eurylochumque"
+      },
+      {
+        "g": "simul"
+      },
+      {
+        "g": "nimiique"
+      },
+      {
+        "g": "Elpenora"
+      },
+      {
+        "g": "vini"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.253",
+    "trans": "",
+    "words": [
+      {
+        "g": "bisque"
+      },
+      {
+        "g": "novem"
+      },
+      {
+        "g": "socios"
+      },
+      {
+        "g": "Circaea"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "moenia"
+      },
+      {
+        "g": "misit."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.254",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quae"
+      },
+      {
+        "g": "simul"
+      },
+      {
+        "g": "attigimus"
+      },
+      {
+        "g": "stetimusque"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "limine"
+      },
+      {
+        "g": "tecti,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.255",
+    "trans": "",
+    "words": [
+      {
+        "g": "mille"
+      },
+      {
+        "g": "lupi"
+      },
+      {
+        "g": "mixtaeque"
+      },
+      {
+        "g": "lupis"
+      },
+      {
+        "g": "ursique"
+      },
+      {
+        "g": "leaeque"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.256",
+    "trans": "",
+    "words": [
+      {
+        "g": "occursu"
+      },
+      {
+        "g": "fecere"
+      },
+      {
+        "g": "metum,"
+      },
+      {
+        "g": "sed"
+      },
+      {
+        "g": "nulla"
+      },
+      {
+        "g": "timenda"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.257",
+    "trans": "",
+    "words": [
+      {
+        "g": "nullaque"
+      },
+      {
+        "g": "erat"
+      },
+      {
+        "g": "nostro"
+      },
+      {
+        "g": "factura"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "corpore"
+      },
+      {
+        "g": "vulnus."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.258",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quin"
+      },
+      {
+        "g": "etiam"
+      },
+      {
+        "g": "blandas"
+      },
+      {
+        "g": "movere"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "aera"
+      },
+      {
+        "g": "caudas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.259",
+    "trans": "",
+    "words": [
+      {
+        "g": "nostraque"
+      },
+      {
+        "g": "adulantes"
+      },
+      {
+        "g": "comitant"
+      },
+      {
+        "g": "vestigia,"
+      },
+      {
+        "g": "donec"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.260",
+    "trans": "",
+    "words": [
+      {
+        "g": "excipiunt"
+      },
+      {
+        "g": "famulae"
+      },
+      {
+        "g": "perque"
+      },
+      {
+        "g": "atria"
+      },
+      {
+        "g": "marmore"
+      },
+      {
+        "g": "tecta"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.261",
+    "trans": "",
+    "words": [
+      {
+        "g": "ad"
+      },
+      {
+        "g": "dominam"
+      },
+      {
+        "g": "ducunt:"
+      },
+      {
+        "g": "pulchro"
+      },
+      {
+        "g": "sedet"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "recessu,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.262",
+    "trans": "",
+    "words": [
+      {
+        "g": "sollemni"
+      },
+      {
+        "g": "solio,"
+      },
+      {
+        "g": "pallamque"
+      },
+      {
+        "g": "induta"
+      },
+      {
+        "g": "nitentem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.263",
+    "trans": "",
+    "words": [
+      {
+        "g": "insuper"
+      },
+      {
+        "g": "aurato"
+      },
+      {
+        "g": "circumvelatur"
+      },
+      {
+        "g": "amictu."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.264",
+    "trans": "",
+    "words": [
+      {
+        "g": "Nereides"
+      },
+      {
+        "g": "nymphaeque"
+      },
+      {
+        "g": "simul,"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "vellera"
+      },
+      {
+        "g": "motis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.265",
+    "trans": "",
+    "words": [
+      {
+        "g": "nulla"
+      },
+      {
+        "g": "trahunt"
+      },
+      {
+        "g": "digitis"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "fila"
+      },
+      {
+        "g": "sequentia"
+      },
+      {
+        "g": "ducunt:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.266",
+    "trans": "",
+    "words": [
+      {
+        "g": "gramina"
+      },
+      {
+        "g": "disponunt"
+      },
+      {
+        "g": "sparsosque"
+      },
+      {
+        "g": "sine"
+      },
+      {
+        "g": "ordine"
+      },
+      {
+        "g": "flores"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.267",
+    "trans": "",
+    "words": [
+      {
+        "g": "secernunt"
+      },
+      {
+        "g": "calathis"
+      },
+      {
+        "g": "variasque"
+      },
+      {
+        "g": "coloribus"
+      },
+      {
+        "g": "herbas;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.268",
+    "trans": "",
+    "words": [
+      {
+        "g": "ipsa"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "hae"
+      },
+      {
+        "g": "faciunt"
+      },
+      {
+        "g": "opus,"
+      },
+      {
+        "g": "exigit,"
+      },
+      {
+        "g": "ipsa,"
+      },
+      {
+        "g": "quis"
+      },
+      {
+        "g": "usus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.269",
+    "trans": "",
+    "words": [
+      {
+        "g": "quove"
+      },
+      {
+        "g": "sit"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "folio,"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "sit"
+      },
+      {
+        "g": "concordia"
+      },
+      {
+        "g": "mixtis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.270",
+    "trans": "",
+    "words": [
+      {
+        "g": "novit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "advertens"
+      },
+      {
+        "g": "pensas"
+      },
+      {
+        "g": "examinat"
+      },
+      {
+        "g": "herbas."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.271",
+    "trans": "",
+    "words": [
+      {
+        "g": "Haec"
+      },
+      {
+        "g": "ubi"
+      },
+      {
+        "g": "nos"
+      },
+      {
+        "g": "vidit,"
+      },
+      {
+        "g": "dicta"
+      },
+      {
+        "g": "acceptaque"
+      },
+      {
+        "g": "salute,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.272",
+    "trans": "",
+    "words": [
+      {
+        "g": "diffudit"
+      },
+      {
+        "g": "vultus"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "reddidit"
+      },
+      {
+        "g": "omina"
+      },
+      {
+        "g": "voce."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.273",
+    "trans": "",
+    "words": [
+      {
+        "g": "Nec"
+      },
+      {
+        "g": "mora,"
+      },
+      {
+        "g": "misceri"
+      },
+      {
+        "g": "tosti"
+      },
+      {
+        "g": "iubet"
+      },
+      {
+        "g": "hordea"
+      },
+      {
+        "g": "grani"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.274",
+    "trans": "",
+    "words": [
+      {
+        "g": "mellaque"
+      },
+      {
+        "g": "vimque"
+      },
+      {
+        "g": "meri"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "lacte"
+      },
+      {
+        "g": "coagula"
+      },
+      {
+        "g": "passo,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.275",
+    "trans": "",
+    "words": [
+      {
+        "g": "quique"
+      },
+      {
+        "g": "sub"
+      },
+      {
+        "g": "hac"
+      },
+      {
+        "g": "lateant"
+      },
+      {
+        "g": "furtim"
+      },
+      {
+        "g": "dulcedine,"
+      },
+      {
+        "g": "sucos"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.276",
+    "trans": "",
+    "words": [
+      {
+        "g": "adicit."
+      },
+      {
+        "g": "Accipimus"
+      },
+      {
+        "g": "sacra"
+      },
+      {
+        "g": "data"
+      },
+      {
+        "g": "pocula"
+      },
+      {
+        "g": "dextra."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.277",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quae"
+      },
+      {
+        "g": "simul"
+      },
+      {
+        "g": "arenti"
+      },
+      {
+        "g": "sitientes"
+      },
+      {
+        "g": "hausimus"
+      },
+      {
+        "g": "ore,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.278",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "tetigit"
+      },
+      {
+        "g": "summos"
+      },
+      {
+        "g": "virga"
+      },
+      {
+        "g": "dea"
+      },
+      {
+        "g": "dira"
+      },
+      {
+        "g": "capillos,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.279",
+    "trans": "",
+    "words": [
+      {
+        "g": "(et"
+      },
+      {
+        "g": "pudet"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "referam!)"
+      },
+      {
+        "g": "saetis"
+      },
+      {
+        "g": "horrescere"
+      },
+      {
+        "g": "coepi"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.280",
+    "trans": "",
+    "words": [
+      {
+        "g": "nec"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "posse"
+      },
+      {
+        "g": "loqui,"
+      },
+      {
+        "g": "pro"
+      },
+      {
+        "g": "verbis"
+      },
+      {
+        "g": "edere"
+      },
+      {
+        "g": "raucum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.281",
+    "trans": "",
+    "words": [
+      {
+        "g": "murmur"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "terram"
+      },
+      {
+        "g": "toto"
+      },
+      {
+        "g": "procumbere"
+      },
+      {
+        "g": "vultu;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.282",
+    "trans": "",
+    "words": [
+      {
+        "g": "osque"
+      },
+      {
+        "g": "meum"
+      },
+      {
+        "g": "sensi"
+      },
+      {
+        "g": "pando"
+      },
+      {
+        "g": "occallescere"
+      },
+      {
+        "g": "rostro,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.283",
+    "trans": "",
+    "words": [
+      {
+        "g": "colla"
+      },
+      {
+        "g": "tumere"
+      },
+      {
+        "g": "toris,"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "qua"
+      },
+      {
+        "g": "modo"
+      },
+      {
+        "g": "pocula"
+      },
+      {
+        "g": "parte"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.284",
+    "trans": "",
+    "words": [
+      {
+        "g": "sumpta"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "fuerant,"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "vestigia"
+      },
+      {
+        "g": "feci,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.285",
+    "trans": "",
+    "words": [
+      {
+        "g": "cumque"
+      },
+      {
+        "g": "eadem"
+      },
+      {
+        "g": "passis"
+      },
+      {
+        "g": "(tantum"
+      },
+      {
+        "g": "medicamina"
+      },
+      {
+        "g": "possunt!)"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.286",
+    "trans": "",
+    "words": [
+      {
+        "g": "claudor"
+      },
+      {
+        "g": "hara,"
+      },
+      {
+        "g": "solumque"
+      },
+      {
+        "g": "suis"
+      },
+      {
+        "g": "caruisse"
+      },
+      {
+        "g": "figura"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.287",
+    "trans": "",
+    "words": [
+      {
+        "g": "vidimus"
+      },
+      {
+        "g": "Eurylochum:"
+      },
+      {
+        "g": "solus"
+      },
+      {
+        "g": "data"
+      },
+      {
+        "g": "pocula"
+      },
+      {
+        "g": "fugit."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.288",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quae"
+      },
+      {
+        "g": "nisi"
+      },
+      {
+        "g": "vitasset,"
+      },
+      {
+        "g": "pecoris"
+      },
+      {
+        "g": "pars"
+      },
+      {
+        "g": "una"
+      },
+      {
+        "g": "manerem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.289",
+    "trans": "",
+    "words": [
+      {
+        "g": "nunc"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "saetigeri,"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "tantae"
+      },
+      {
+        "g": "cladis"
+      },
+      {
+        "g": "ab"
+      },
+      {
+        "g": "illo"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.290",
+    "trans": "",
+    "words": [
+      {
+        "g": "certior"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "Circen"
+      },
+      {
+        "g": "ultor"
+      },
+      {
+        "g": "venisset"
+      },
+      {
+        "g": "Ulixes."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.291",
+    "trans": "",
+    "words": [
+      {
+        "g": "Pacifer"
+      },
+      {
+        "g": "huic"
+      },
+      {
+        "g": "dederat"
+      },
+      {
+        "g": "florem"
+      },
+      {
+        "g": "Cyllenius"
+      },
+      {
+        "g": "album,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.292",
+    "trans": "",
+    "words": [
+      {
+        "g": "moly"
+      },
+      {
+        "g": "vocant"
+      },
+      {
+        "g": "superi,"
+      },
+      {
+        "g": "nigra"
+      },
+      {
+        "g": "radice"
+      },
+      {
+        "g": "tenetur;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.293",
+    "trans": "",
+    "words": [
+      {
+        "g": "tutus"
+      },
+      {
+        "g": "eo"
+      },
+      {
+        "g": "monitisque"
+      },
+      {
+        "g": "simul"
+      },
+      {
+        "g": "caelestibus"
+      },
+      {
+        "g": "intrat"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.294",
+    "trans": "",
+    "words": [
+      {
+        "g": "ille"
+      },
+      {
+        "g": "domum"
+      },
+      {
+        "g": "Circes,"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "insidiosa"
+      },
+      {
+        "g": "vocatus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.295",
+    "trans": "",
+    "words": [
+      {
+        "g": "pocula,"
+      },
+      {
+        "g": "conantem"
+      },
+      {
+        "g": "virga"
+      },
+      {
+        "g": "mulcere"
+      },
+      {
+        "g": "capillos"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.296",
+    "trans": "",
+    "words": [
+      {
+        "g": "reppulit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "stricto"
+      },
+      {
+        "g": "pavidam"
+      },
+      {
+        "g": "deterruit"
+      },
+      {
+        "g": "ense."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.297",
+    "trans": "",
+    "words": [
+      {
+        "g": "Inde"
+      },
+      {
+        "g": "fides"
+      },
+      {
+        "g": "dextraeque"
+      },
+      {
+        "g": "datae,"
+      },
+      {
+        "g": "thalamoque"
+      },
+      {
+        "g": "receptus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.298",
+    "trans": "",
+    "words": [
+      {
+        "g": "coniugii"
+      },
+      {
+        "g": "dotem"
+      },
+      {
+        "g": "sociorum"
+      },
+      {
+        "g": "corpora"
+      },
+      {
+        "g": "poscit."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.299",
+    "trans": "",
+    "words": [
+      {
+        "g": "Spargimur"
+      },
+      {
+        "g": "ignotae"
+      },
+      {
+        "g": "sucis"
+      },
+      {
+        "g": "melioribus"
+      },
+      {
+        "g": "herbae"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.300",
+    "trans": "",
+    "words": [
+      {
+        "g": "percutimurque"
+      },
+      {
+        "g": "caput"
+      },
+      {
+        "g": "conversae"
+      },
+      {
+        "g": "verbere"
+      },
+      {
+        "g": "virgae,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.301",
+    "trans": "",
+    "words": [
+      {
+        "g": "verbaque"
+      },
+      {
+        "g": "dicuntur"
+      },
+      {
+        "g": "dictis"
+      },
+      {
+        "g": "contraria"
+      },
+      {
+        "g": "verbis."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.302",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quo"
+      },
+      {
+        "g": "magis"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "canit,"
+      },
+      {
+        "g": "magis"
+      },
+      {
+        "g": "hoc"
+      },
+      {
+        "g": "tellure"
+      },
+      {
+        "g": "levati"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.303",
+    "trans": "",
+    "words": [
+      {
+        "g": "erigimur,"
+      },
+      {
+        "g": "saetaeque"
+      },
+      {
+        "g": "cadunt,"
+      },
+      {
+        "g": "bifidosque"
+      },
+      {
+        "g": "relinquit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.304",
+    "trans": "",
+    "words": [
+      {
+        "g": "rima"
+      },
+      {
+        "g": "pedes,"
+      },
+      {
+        "g": "redeunt"
+      },
+      {
+        "g": "umeri"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "subiecta"
+      },
+      {
+        "g": "lacertis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.305",
+    "trans": "",
+    "words": [
+      {
+        "g": "bracchia"
+      },
+      {
+        "g": "sunt:"
+      },
+      {
+        "g": "flentem"
+      },
+      {
+        "g": "flentes"
+      },
+      {
+        "g": "amplectimur"
+      },
+      {
+        "g": "ipsi"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.306",
+    "trans": "",
+    "words": [
+      {
+        "g": "haeremusque"
+      },
+      {
+        "g": "ducis"
+      },
+      {
+        "g": "collo"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "verba"
+      },
+      {
+        "g": "locuti"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.307",
+    "trans": "",
+    "words": [
+      {
+        "g": "ulla"
+      },
+      {
+        "g": "priora"
+      },
+      {
+        "g": "sumus"
+      },
+      {
+        "g": "quam"
+      },
+      {
+        "g": "nos"
+      },
+      {
+        "g": "testantia"
+      },
+      {
+        "g": "gratos."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.308",
+    "trans": "",
+    "words": [
+      {
+        "g": "Annua"
+      },
+      {
+        "g": "nos"
+      },
+      {
+        "g": "illic"
+      },
+      {
+        "g": "tenuit"
+      },
+      {
+        "g": "mora,"
+      },
+      {
+        "g": "multaque"
+      },
+      {
+        "g": "praesens"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.309",
+    "trans": "",
+    "words": [
+      {
+        "g": "tempore"
+      },
+      {
+        "g": "tam"
+      },
+      {
+        "g": "longo"
+      },
+      {
+        "g": "vidi,"
+      },
+      {
+        "g": "multa"
+      },
+      {
+        "g": "auribus"
+      },
+      {
+        "g": "hausi,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.310",
+    "trans": "",
+    "words": [
+      {
+        "g": "hoc"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "multis,"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "clam"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "rettulit"
+      },
+      {
+        "g": "una"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.311",
+    "trans": "",
+    "words": [
+      {
+        "g": "quattuor"
+      },
+      {
+        "g": "e"
+      },
+      {
+        "g": "famulis"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "talia"
+      },
+      {
+        "g": "sacra"
+      },
+      {
+        "g": "paratis."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.312",
+    "trans": "",
+    "words": [
+      {
+        "g": "Cum"
+      },
+      {
+        "g": "duce"
+      },
+      {
+        "g": "namque"
+      },
+      {
+        "g": "meo"
+      },
+      {
+        "g": "Circe"
+      },
+      {
+        "g": "dum"
+      },
+      {
+        "g": "sola"
+      },
+      {
+        "g": "moratur,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.313",
+    "trans": "",
+    "words": [
+      {
+        "g": "illa"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "niveo"
+      },
+      {
+        "g": "factum"
+      },
+      {
+        "g": "de"
+      },
+      {
+        "g": "marmore"
+      },
+      {
+        "g": "signum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.314",
+    "trans": "",
+    "words": [
+      {
+        "g": "ostendit"
+      },
+      {
+        "g": "iuvenale,"
+      },
+      {
+        "g": "gerens"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "vertice"
+      },
+      {
+        "g": "picum,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.315",
+    "trans": "",
+    "words": [
+      {
+        "g": "aede"
+      },
+      {
+        "g": "sacra"
+      },
+      {
+        "g": "positum"
+      },
+      {
+        "g": "multisque"
+      },
+      {
+        "g": "insigne"
+      },
+      {
+        "g": "coronis."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.316",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quis"
+      },
+      {
+        "g": "foret"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "quare"
+      },
+      {
+        "g": "sacra"
+      },
+      {
+        "g": "coleretur"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "aede,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.317",
+    "trans": "",
+    "words": [
+      {
+        "g": "cur"
+      },
+      {
+        "g": "hanc"
+      },
+      {
+        "g": "ferret"
+      },
+      {
+        "g": "avem,"
+      },
+      {
+        "g": "quaerenti"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "scire"
+      },
+      {
+        "g": "volenti"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.318",
+    "trans": "",
+    "words": [
+      {
+        "g": "“accipe”"
+      },
+      {
+        "g": "ait"
+      },
+      {
+        "g": "“Macareu,"
+      },
+      {
+        "g": "dominaeque"
+      },
+      {
+        "g": "potentia"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "sit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.319",
+    "trans": "",
+    "words": [
+      {
+        "g": "hinc"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "disce"
+      },
+      {
+        "g": "meae:"
+      },
+      {
+        "g": "tu"
+      },
+      {
+        "g": "dictis"
+      },
+      {
+        "g": "adice"
+      },
+      {
+        "g": "mentem!"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.320",
+    "trans": "",
+    "words": [
+      {
+        "g": "Picus"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "Ausoniis,"
+      },
+      {
+        "g": "proles"
+      },
+      {
+        "g": "Saturnia"
+      },
+      {
+        "g": "terris"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.321",
+    "trans": "",
+    "words": [
+      {
+        "g": "rex"
+      },
+      {
+        "g": "fuit,"
+      },
+      {
+        "g": "utilium"
+      },
+      {
+        "g": "bello"
+      },
+      {
+        "g": "studiosus"
+      },
+      {
+        "g": "equorum;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.322",
+    "trans": "",
+    "words": [
+      {
+        "g": "forma"
+      },
+      {
+        "g": "viro,"
+      },
+      {
+        "g": "quam"
+      },
+      {
+        "g": "cernis,"
+      },
+      {
+        "g": "erat:"
+      },
+      {
+        "g": "licet"
+      },
+      {
+        "g": "ipse"
+      },
+      {
+        "g": "decorem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.323",
+    "trans": "",
+    "words": [
+      {
+        "g": "adspicias"
+      },
+      {
+        "g": "fictaque"
+      },
+      {
+        "g": "probes"
+      },
+      {
+        "g": "ab"
+      },
+      {
+        "g": "imagine"
+      },
+      {
+        "g": "veram."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.324",
+    "trans": "",
+    "words": [
+      {
+        "g": "Par"
+      },
+      {
+        "g": "animus"
+      },
+      {
+        "g": "formae;"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "adhuc"
+      },
+      {
+        "g": "spectasse"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "annos"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.325",
+    "trans": "",
+    "words": [
+      {
+        "g": "quinquennem"
+      },
+      {
+        "g": "poterat"
+      },
+      {
+        "g": "Graia"
+      },
+      {
+        "g": "quater"
+      },
+      {
+        "g": "Elide"
+      },
+      {
+        "g": "pugnam."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.326",
+    "trans": "",
+    "words": [
+      {
+        "g": "Ille"
+      },
+      {
+        "g": "suos"
+      },
+      {
+        "g": "dryadas"
+      },
+      {
+        "g": "Latiis"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "montibus"
+      },
+      {
+        "g": "ortas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.327",
+    "trans": "",
+    "words": [
+      {
+        "g": "verterat"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "vultus,"
+      },
+      {
+        "g": "illum"
+      },
+      {
+        "g": "fontana"
+      },
+      {
+        "g": "petebant"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.328",
+    "trans": "",
+    "words": [
+      {
+        "g": "numina,"
+      },
+      {
+        "g": "naiades,"
+      },
+      {
+        "g": "quas"
+      },
+      {
+        "g": "Albula,"
+      },
+      {
+        "g": "quasque"
+      },
+      {
+        "g": "Numici,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.329",
+    "trans": "",
+    "words": [
+      {
+        "g": "quas"
+      },
+      {
+        "g": "Anienis"
+      },
+      {
+        "g": "aquae"
+      },
+      {
+        "g": "cursuque"
+      },
+      {
+        "g": "brevissimus"
+      },
+      {
+        "g": "Almo"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.330",
+    "trans": "",
+    "words": [
+      {
+        "g": "Narve"
+      },
+      {
+        "g": "tulit"
+      },
+      {
+        "g": "praeceps"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "opacae"
+      },
+      {
+        "g": "Farfarus"
+      },
+      {
+        "g": "umbrae,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.331",
+    "trans": "",
+    "words": [
+      {
+        "g": "quaeque"
+      },
+      {
+        "g": "colunt"
+      },
+      {
+        "g": "Scythicae"
+      },
+      {
+        "g": "stagnum"
+      },
+      {
+        "g": "nemorale"
+      },
+      {
+        "g": "Dianae"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.332",
+    "trans": "",
+    "words": [
+      {
+        "g": "finitimosque"
+      },
+      {
+        "g": "lacus;"
+      },
+      {
+        "g": "spretis"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "omnibus"
+      },
+      {
+        "g": "unam"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.333",
+    "trans": "",
+    "words": [
+      {
+        "g": "ille"
+      },
+      {
+        "g": "colit"
+      },
+      {
+        "g": "nymphen,"
+      },
+      {
+        "g": "quam"
+      },
+      {
+        "g": "quondam"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "colle"
+      },
+      {
+        "g": "Palati"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.334",
+    "trans": "",
+    "words": [
+      {
+        "g": "dicitur"
+      },
+      {
+        "g": "Ionio"
+      },
+      {
+        "g": "peperisse"
+      },
+      {
+        "g": "Venilia"
+      },
+      {
+        "g": "Iano."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.335",
+    "trans": "",
+    "words": [
+      {
+        "g": "Haec"
+      },
+      {
+        "g": "ubi"
+      },
+      {
+        "g": "nubilibus"
+      },
+      {
+        "g": "primum"
+      },
+      {
+        "g": "maturuit"
+      },
+      {
+        "g": "annis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.336",
+    "trans": "",
+    "words": [
+      {
+        "g": "praeposito"
+      },
+      {
+        "g": "cunctis"
+      },
+      {
+        "g": "Laurenti"
+      },
+      {
+        "g": "tradita"
+      },
+      {
+        "g": "Pico"
+      },
+      {
+        "g": "est,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.337",
+    "trans": "",
+    "words": [
+      {
+        "g": "rara"
+      },
+      {
+        "g": "quidem"
+      },
+      {
+        "g": "facie,"
+      },
+      {
+        "g": "sed"
+      },
+      {
+        "g": "rarior"
+      },
+      {
+        "g": "arte"
+      },
+      {
+        "g": "canendi,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.338",
+    "trans": "",
+    "words": [
+      {
+        "g": "unde"
+      },
+      {
+        "g": "Canens"
+      },
+      {
+        "g": "dicta"
+      },
+      {
+        "g": "est:"
+      },
+      {
+        "g": "silvas"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "saxa"
+      },
+      {
+        "g": "movere"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.339",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "mulcere"
+      },
+      {
+        "g": "feras"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "flumina"
+      },
+      {
+        "g": "longa"
+      },
+      {
+        "g": "morari"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.340",
+    "trans": "",
+    "words": [
+      {
+        "g": "ore"
+      },
+      {
+        "g": "suo"
+      },
+      {
+        "g": "volucresque"
+      },
+      {
+        "g": "vagas"
+      },
+      {
+        "g": "retinere"
+      },
+      {
+        "g": "solebat."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.341",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quae"
+      },
+      {
+        "g": "dum"
+      },
+      {
+        "g": "feminea"
+      },
+      {
+        "g": "modulatur"
+      },
+      {
+        "g": "carmina"
+      },
+      {
+        "g": "voce,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.342",
+    "trans": "",
+    "words": [
+      {
+        "g": "exierat"
+      },
+      {
+        "g": "tecto"
+      },
+      {
+        "g": "Laurentes"
+      },
+      {
+        "g": "Picus"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "agros,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.343",
+    "trans": "",
+    "words": [
+      {
+        "g": "indigenas"
+      },
+      {
+        "g": "fixurus"
+      },
+      {
+        "g": "apros,"
+      },
+      {
+        "g": "tergumque"
+      },
+      {
+        "g": "premebat"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.344",
+    "trans": "",
+    "words": [
+      {
+        "g": "acris"
+      },
+      {
+        "g": "equi,"
+      },
+      {
+        "g": "laevaque"
+      },
+      {
+        "g": "hastilia"
+      },
+      {
+        "g": "bina"
+      },
+      {
+        "g": "ferebat,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.345",
+    "trans": "",
+    "words": [
+      {
+        "g": "poeniceam"
+      },
+      {
+        "g": "fulvo"
+      },
+      {
+        "g": "chlamydem"
+      },
+      {
+        "g": "contractus"
+      },
+      {
+        "g": "ab"
+      },
+      {
+        "g": "auro."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.346",
+    "trans": "",
+    "words": [
+      {
+        "g": "Venerat"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "silvas"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "filia"
+      },
+      {
+        "g": "Solis"
+      },
+      {
+        "g": "easdem,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.347",
+    "trans": "",
+    "words": [
+      {
+        "g": "utque"
+      },
+      {
+        "g": "novas"
+      },
+      {
+        "g": "legeret"
+      },
+      {
+        "g": "fecundis"
+      },
+      {
+        "g": "collibus"
+      },
+      {
+        "g": "herbas,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.348",
+    "trans": "",
+    "words": [
+      {
+        "g": "nomine"
+      },
+      {
+        "g": "dicta"
+      },
+      {
+        "g": "suo"
+      },
+      {
+        "g": "Circaea"
+      },
+      {
+        "g": "reliquerat"
+      },
+      {
+        "g": "arva."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.349",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quae"
+      },
+      {
+        "g": "simul"
+      },
+      {
+        "g": "ac"
+      },
+      {
+        "g": "iuvenem,"
+      },
+      {
+        "g": "virgultis"
+      },
+      {
+        "g": "abdita,"
+      },
+      {
+        "g": "vidit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.350",
+    "trans": "",
+    "words": [
+      {
+        "g": "obstipuit:"
+      },
+      {
+        "g": "cecidere"
+      },
+      {
+        "g": "manu,"
+      },
+      {
+        "g": "quas"
+      },
+      {
+        "g": "legerat,"
+      },
+      {
+        "g": "herbae,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.351",
+    "trans": "",
+    "words": [
+      {
+        "g": "flammaque"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "totas"
+      },
+      {
+        "g": "visa"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "errare"
+      },
+      {
+        "g": "medullas."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.352",
+    "trans": "",
+    "words": [
+      {
+        "g": "Ut"
+      },
+      {
+        "g": "primum"
+      },
+      {
+        "g": "valido"
+      },
+      {
+        "g": "mentem"
+      },
+      {
+        "g": "conlegit"
+      },
+      {
+        "g": "ab"
+      },
+      {
+        "g": "aestu,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.353",
+    "trans": "",
+    "words": [
+      {
+        "g": "quid"
+      },
+      {
+        "g": "cuperet,"
+      },
+      {
+        "g": "fassura"
+      },
+      {
+        "g": "fuit:"
+      },
+      {
+        "g": "ne"
+      },
+      {
+        "g": "posset"
+      },
+      {
+        "g": "adire,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.354",
+    "trans": "",
+    "words": [
+      {
+        "g": "cursus"
+      },
+      {
+        "g": "equi"
+      },
+      {
+        "g": "fecit"
+      },
+      {
+        "g": "circumfususque"
+      },
+      {
+        "g": "satelles."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.355",
+    "trans": "",
+    "words": [
+      {
+        "g": "“Non”"
+      },
+      {
+        "g": "ait"
+      },
+      {
+        "g": "“effugies,"
+      },
+      {
+        "g": "vento"
+      },
+      {
+        "g": "rapiare"
+      },
+      {
+        "g": "licebit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.356",
+    "trans": "",
+    "words": [
+      {
+        "g": "si"
+      },
+      {
+        "g": "modo"
+      },
+      {
+        "g": "me"
+      },
+      {
+        "g": "novi,"
+      },
+      {
+        "g": "si"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "evanuit"
+      },
+      {
+        "g": "omnis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.357",
+    "trans": "",
+    "words": [
+      {
+        "g": "herbarum"
+      },
+      {
+        "g": "virtus"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "mea"
+      },
+      {
+        "g": "carmina"
+      },
+      {
+        "g": "fallunt.”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.358",
+    "trans": "",
+    "words": [
+      {
+        "g": "Dixit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "effigiem,"
+      },
+      {
+        "g": "nullo"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "corpore,"
+      },
+      {
+        "g": "falsi"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.359",
+    "trans": "",
+    "words": [
+      {
+        "g": "finxit"
+      },
+      {
+        "g": "apri"
+      },
+      {
+        "g": "praeterque"
+      },
+      {
+        "g": "oculos"
+      },
+      {
+        "g": "transcurrere"
+      },
+      {
+        "g": "regis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.360",
+    "trans": "",
+    "words": [
+      {
+        "g": "iussit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "densum"
+      },
+      {
+        "g": "trabibus"
+      },
+      {
+        "g": "nemus"
+      },
+      {
+        "g": "ire"
+      },
+      {
+        "g": "videri,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.361",
+    "trans": "",
+    "words": [
+      {
+        "g": "plurima"
+      },
+      {
+        "g": "qua"
+      },
+      {
+        "g": "silva"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "equo"
+      },
+      {
+        "g": "loca"
+      },
+      {
+        "g": "pervia"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "sunt."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.362",
+    "trans": "",
+    "words": [
+      {
+        "g": "Haud"
+      },
+      {
+        "g": "mora:"
+      },
+      {
+        "g": "continuo"
+      },
+      {
+        "g": "praedae"
+      },
+      {
+        "g": "petit"
+      },
+      {
+        "g": "inscius"
+      },
+      {
+        "g": "umbram"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.363",
+    "trans": "",
+    "words": [
+      {
+        "g": "Picus"
+      },
+      {
+        "g": "equique"
+      },
+      {
+        "g": "celer"
+      },
+      {
+        "g": "spumantia"
+      },
+      {
+        "g": "terga"
+      },
+      {
+        "g": "relinquit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.364",
+    "trans": "",
+    "words": [
+      {
+        "g": "spemque"
+      },
+      {
+        "g": "sequens"
+      },
+      {
+        "g": "vanam"
+      },
+      {
+        "g": "silva"
+      },
+      {
+        "g": "pedes"
+      },
+      {
+        "g": "errat"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "alta."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.365",
+    "trans": "",
+    "words": [
+      {
+        "g": "Concipit"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "preces"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "verba"
+      },
+      {
+        "g": "precantia"
+      },
+      {
+        "g": "dicit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.366",
+    "trans": "",
+    "words": [
+      {
+        "g": "ignotosque"
+      },
+      {
+        "g": "deos"
+      },
+      {
+        "g": "ignoto"
+      },
+      {
+        "g": "carmine"
+      },
+      {
+        "g": "adorat,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.367",
+    "trans": "",
+    "words": [
+      {
+        "g": "quo"
+      },
+      {
+        "g": "solet"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "niveae"
+      },
+      {
+        "g": "vultum"
+      },
+      {
+        "g": "confundere"
+      },
+      {
+        "g": "Lunae"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.368",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "patrio"
+      },
+      {
+        "g": "capiti"
+      },
+      {
+        "g": "bibulas"
+      },
+      {
+        "g": "subtexere"
+      },
+      {
+        "g": "nubes."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.369",
+    "trans": "",
+    "words": [
+      {
+        "g": "Tum"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "cantato"
+      },
+      {
+        "g": "densetur"
+      },
+      {
+        "g": "carmine"
+      },
+      {
+        "g": "caelum,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.370",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "nebulas"
+      },
+      {
+        "g": "exhalat"
+      },
+      {
+        "g": "humus,"
+      },
+      {
+        "g": "caecisque"
+      },
+      {
+        "g": "vagantur"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.371",
+    "trans": "",
+    "words": [
+      {
+        "g": "limitibus"
+      },
+      {
+        "g": "comites,"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "abest"
+      },
+      {
+        "g": "custodia"
+      },
+      {
+        "g": "regis."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.372",
+    "trans": "",
+    "words": [
+      {
+        "g": "Nacta"
+      },
+      {
+        "g": "locum"
+      },
+      {
+        "g": "tempusque"
+      },
+      {
+        "g": "“per,"
+      },
+      {
+        "g": "o,"
+      },
+      {
+        "g": "tua"
+      },
+      {
+        "g": "lumina”"
+      },
+      {
+        "g": "dixit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.373",
+    "trans": "",
+    "words": [
+      {
+        "g": "“quae"
+      },
+      {
+        "g": "mea"
+      },
+      {
+        "g": "ceperunt,"
+      },
+      {
+        "g": "perque"
+      },
+      {
+        "g": "hanc,"
+      },
+      {
+        "g": "pulcherrime,"
+      },
+      {
+        "g": "formam,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.374",
+    "trans": "",
+    "words": [
+      {
+        "g": "quae"
+      },
+      {
+        "g": "facit,"
+      },
+      {
+        "g": "ut"
+      },
+      {
+        "g": "supplex"
+      },
+      {
+        "g": "tibi"
+      },
+      {
+        "g": "sim"
+      },
+      {
+        "g": "dea,"
+      },
+      {
+        "g": "consule"
+      },
+      {
+        "g": "nostris"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.375",
+    "trans": "",
+    "words": [
+      {
+        "g": "ignibus"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "socerum,"
+      },
+      {
+        "g": "qui"
+      },
+      {
+        "g": "pervidet"
+      },
+      {
+        "g": "omnia,"
+      },
+      {
+        "g": "Solem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.376",
+    "trans": "",
+    "words": [
+      {
+        "g": "accipe,"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "durus"
+      },
+      {
+        "g": "Titanida"
+      },
+      {
+        "g": "despice"
+      },
+      {
+        "g": "Circen!”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.377",
+    "trans": "",
+    "words": [
+      {
+        "g": "Dixerat."
+      },
+      {
+        "g": "Ille"
+      },
+      {
+        "g": "ferox"
+      },
+      {
+        "g": "ipsamque"
+      },
+      {
+        "g": "precesque"
+      },
+      {
+        "g": "relinquit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.378",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "“quaecumque"
+      },
+      {
+        "g": "es”"
+      },
+      {
+        "g": "ait,"
+      },
+      {
+        "g": "“non"
+      },
+      {
+        "g": "sum"
+      },
+      {
+        "g": "tuus:"
+      },
+      {
+        "g": "altera"
+      },
+      {
+        "g": "captum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.379",
+    "trans": "",
+    "words": [
+      {
+        "g": "me"
+      },
+      {
+        "g": "tenet"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "teneat"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "longum,"
+      },
+      {
+        "g": "comprecor,"
+      },
+      {
+        "g": "aevum!"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.380",
+    "trans": "",
+    "words": [
+      {
+        "g": "Nec"
+      },
+      {
+        "g": "venere"
+      },
+      {
+        "g": "externa"
+      },
+      {
+        "g": "socialia"
+      },
+      {
+        "g": "foedera"
+      },
+      {
+        "g": "laedam,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.381",
+    "trans": "",
+    "words": [
+      {
+        "g": "dum"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "Ianigenam"
+      },
+      {
+        "g": "servabunt"
+      },
+      {
+        "g": "fata"
+      },
+      {
+        "g": "Canentem!”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.382",
+    "trans": "",
+    "words": [
+      {
+        "g": "Saepe"
+      },
+      {
+        "g": "retemptatis"
+      },
+      {
+        "g": "precibus"
+      },
+      {
+        "g": "Titania"
+      },
+      {
+        "g": "frustra"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.383",
+    "trans": "",
+    "words": [
+      {
+        "g": "“non"
+      },
+      {
+        "g": "impune"
+      },
+      {
+        "g": "feres,"
+      },
+      {
+        "g": "neque”"
+      },
+      {
+        "g": "ait"
+      },
+      {
+        "g": "“reddere"
+      },
+      {
+        "g": "Canenti,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.384",
+    "trans": "",
+    "words": [
+      {
+        "g": "laesaque"
+      },
+      {
+        "g": "quid"
+      },
+      {
+        "g": "faciat,"
+      },
+      {
+        "g": "quid"
+      },
+      {
+        "g": "amans,"
+      },
+      {
+        "g": "quid"
+      },
+      {
+        "g": "femina"
+      },
+      {
+        "g": "disces.”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.386",
+    "trans": "",
+    "words": [
+      {
+        "g": "Tum"
+      },
+      {
+        "g": "bis"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "occasum,"
+      },
+      {
+        "g": "bis"
+      },
+      {
+        "g": "se"
+      },
+      {
+        "g": "convertit"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "ortus,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.387",
+    "trans": "",
+    "words": [
+      {
+        "g": "ter"
+      },
+      {
+        "g": "iuvenem"
+      },
+      {
+        "g": "baculo"
+      },
+      {
+        "g": "tetigit,"
+      },
+      {
+        "g": "tria"
+      },
+      {
+        "g": "carmina"
+      },
+      {
+        "g": "dixit."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.388",
+    "trans": "",
+    "words": [
+      {
+        "g": "Ille"
+      },
+      {
+        "g": "fugit,"
+      },
+      {
+        "g": "sed"
+      },
+      {
+        "g": "se"
+      },
+      {
+        "g": "solito"
+      },
+      {
+        "g": "velocius"
+      },
+      {
+        "g": "ipse"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.389",
+    "trans": "",
+    "words": [
+      {
+        "g": "currere"
+      },
+      {
+        "g": "miratur:"
+      },
+      {
+        "g": "pennas"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "corpore"
+      },
+      {
+        "g": "vidit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.390",
+    "trans": "",
+    "words": [
+      {
+        "g": "seque"
+      },
+      {
+        "g": "novam"
+      },
+      {
+        "g": "subito"
+      },
+      {
+        "g": "Latiis"
+      },
+      {
+        "g": "accedere"
+      },
+      {
+        "g": "silvis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.391",
+    "trans": "",
+    "words": [
+      {
+        "g": "indignatus"
+      },
+      {
+        "g": "avem"
+      },
+      {
+        "g": "duro"
+      },
+      {
+        "g": "fera"
+      },
+      {
+        "g": "robora"
+      },
+      {
+        "g": "rostro"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.392",
+    "trans": "",
+    "words": [
+      {
+        "g": "figit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "iratus"
+      },
+      {
+        "g": "longis"
+      },
+      {
+        "g": "dat"
+      },
+      {
+        "g": "vulnera"
+      },
+      {
+        "g": "ramis."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.393",
+    "trans": "",
+    "words": [
+      {
+        "g": "Purpureum"
+      },
+      {
+        "g": "chlamydis"
+      },
+      {
+        "g": "pennae"
+      },
+      {
+        "g": "traxere"
+      },
+      {
+        "g": "colorem,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.394",
+    "trans": "",
+    "words": [
+      {
+        "g": "fibula"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "fuerat"
+      },
+      {
+        "g": "vestemque"
+      },
+      {
+        "g": "momorderat"
+      },
+      {
+        "g": "aurum,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.395",
+    "trans": "",
+    "words": [
+      {
+        "g": "pluma"
+      },
+      {
+        "g": "fit,"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "fulvo"
+      },
+      {
+        "g": "cervix"
+      },
+      {
+        "g": "praecingitur"
+      },
+      {
+        "g": "auro,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.396",
+    "trans": "",
+    "words": [
+      {
+        "g": "nec"
+      },
+      {
+        "g": "quicquam"
+      },
+      {
+        "g": "antiquum"
+      },
+      {
+        "g": "Pico"
+      },
+      {
+        "g": "nisi"
+      },
+      {
+        "g": "nomina"
+      },
+      {
+        "g": "restat."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.397",
+    "trans": "",
+    "words": [
+      {
+        "g": "Interea"
+      },
+      {
+        "g": "comites,"
+      },
+      {
+        "g": "clamato"
+      },
+      {
+        "g": "saepe"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "agros"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.398",
+    "trans": "",
+    "words": [
+      {
+        "g": "nequiquam"
+      },
+      {
+        "g": "Pico"
+      },
+      {
+        "g": "nullaque"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "parte"
+      },
+      {
+        "g": "reperto,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.399",
+    "trans": "",
+    "words": [
+      {
+        "g": "inveniunt"
+      },
+      {
+        "g": "Circen"
+      },
+      {
+        "g": "(nam"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "tenuaverat"
+      },
+      {
+        "g": "auras"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.400",
+    "trans": "",
+    "words": [
+      {
+        "g": "passaque"
+      },
+      {
+        "g": "erat"
+      },
+      {
+        "g": "nebulas"
+      },
+      {
+        "g": "ventis"
+      },
+      {
+        "g": "ac"
+      },
+      {
+        "g": "sole"
+      },
+      {
+        "g": "recludi)"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.401",
+    "trans": "",
+    "words": [
+      {
+        "g": "criminibusque"
+      },
+      {
+        "g": "premunt"
+      },
+      {
+        "g": "veris"
+      },
+      {
+        "g": "regemque"
+      },
+      {
+        "g": "reposcunt"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.402",
+    "trans": "",
+    "words": [
+      {
+        "g": "vimque"
+      },
+      {
+        "g": "ferunt"
+      },
+      {
+        "g": "saevisque"
+      },
+      {
+        "g": "parant"
+      },
+      {
+        "g": "incessere"
+      },
+      {
+        "g": "telis."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.403",
+    "trans": "",
+    "words": [
+      {
+        "g": "Illa"
+      },
+      {
+        "g": "nocens"
+      },
+      {
+        "g": "spargit"
+      },
+      {
+        "g": "virus"
+      },
+      {
+        "g": "sucosque"
+      },
+      {
+        "g": "veneni"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.404",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "Noctem"
+      },
+      {
+        "g": "noctisque"
+      },
+      {
+        "g": "deos"
+      },
+      {
+        "g": "Ereboque"
+      },
+      {
+        "g": "chaoque"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.405",
+    "trans": "",
+    "words": [
+      {
+        "g": "convocat"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "longis"
+      },
+      {
+        "g": "Hecaten"
+      },
+      {
+        "g": "ululatibus"
+      },
+      {
+        "g": "orat:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.406",
+    "trans": "",
+    "words": [
+      {
+        "g": "exsiluere"
+      },
+      {
+        "g": "loco"
+      },
+      {
+        "g": "(dictu"
+      },
+      {
+        "g": "mirabile)"
+      },
+      {
+        "g": "silvae,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.407",
+    "trans": "",
+    "words": [
+      {
+        "g": "ingemuitque"
+      },
+      {
+        "g": "solum,"
+      },
+      {
+        "g": "vicinaque"
+      },
+      {
+        "g": "palluit"
+      },
+      {
+        "g": "arbor,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.408",
+    "trans": "",
+    "words": [
+      {
+        "g": "sparsaque"
+      },
+      {
+        "g": "sanguineis"
+      },
+      {
+        "g": "maduerunt"
+      },
+      {
+        "g": "pabula"
+      },
+      {
+        "g": "guttis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.409",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "lapides"
+      },
+      {
+        "g": "visi"
+      },
+      {
+        "g": "mugitus"
+      },
+      {
+        "g": "edere"
+      },
+      {
+        "g": "raucos,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.410",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "latrare"
+      },
+      {
+        "g": "canes"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "humus"
+      },
+      {
+        "g": "serpentibus"
+      },
+      {
+        "g": "atris"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.411",
+    "trans": "",
+    "words": [
+      {
+        "g": "squalere"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "tenues"
+      },
+      {
+        "g": "animae"
+      },
+      {
+        "g": "volitare"
+      },
+      {
+        "g": "videntur."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.412",
+    "trans": "",
+    "words": [
+      {
+        "g": "Attonitum"
+      },
+      {
+        "g": "monstris"
+      },
+      {
+        "g": "vulgus"
+      },
+      {
+        "g": "pavet:"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "paventis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.413",
+    "trans": "",
+    "words": [
+      {
+        "g": "ora"
+      },
+      {
+        "g": "venenata"
+      },
+      {
+        "g": "tetigit"
+      },
+      {
+        "g": "mirantia"
+      },
+      {
+        "g": "virga,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.414",
+    "trans": "",
+    "words": [
+      {
+        "g": "cuius"
+      },
+      {
+        "g": "ab"
+      },
+      {
+        "g": "attactu"
+      },
+      {
+        "g": "variarum"
+      },
+      {
+        "g": "monstra"
+      },
+      {
+        "g": "ferarum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.415",
+    "trans": "",
+    "words": [
+      {
+        "g": "in"
+      },
+      {
+        "g": "iuvenes"
+      },
+      {
+        "g": "veniunt:"
+      },
+      {
+        "g": "nulli"
+      },
+      {
+        "g": "sua"
+      },
+      {
+        "g": "mansit"
+      },
+      {
+        "g": "imago."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.416",
+    "trans": "",
+    "words": [
+      {
+        "g": "Sparserat"
+      },
+      {
+        "g": "occiduus"
+      },
+      {
+        "g": "Tartessia"
+      },
+      {
+        "g": "litora"
+      },
+      {
+        "g": "Phoebus,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.417",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "frustra"
+      },
+      {
+        "g": "coniunx"
+      },
+      {
+        "g": "oculis"
+      },
+      {
+        "g": "animoque"
+      },
+      {
+        "g": "Canentis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.418",
+    "trans": "",
+    "words": [
+      {
+        "g": "exspectatus"
+      },
+      {
+        "g": "erat:"
+      },
+      {
+        "g": "famuli"
+      },
+      {
+        "g": "populusque"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "omnes"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.419",
+    "trans": "",
+    "words": [
+      {
+        "g": "discurrunt"
+      },
+      {
+        "g": "silvas"
+      },
+      {
+        "g": "atque"
+      },
+      {
+        "g": "obvia"
+      },
+      {
+        "g": "lumina"
+      },
+      {
+        "g": "portant;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.420",
+    "trans": "",
+    "words": [
+      {
+        "g": "nec"
+      },
+      {
+        "g": "satis"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "nymphae"
+      },
+      {
+        "g": "flere"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "lacerare"
+      },
+      {
+        "g": "capillos"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.421",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "dare"
+      },
+      {
+        "g": "plangorem"
+      },
+      {
+        "g": "(facit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "omnia)"
+      },
+      {
+        "g": "seque"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.422",
+    "trans": "",
+    "words": [
+      {
+        "g": "proripit"
+      },
+      {
+        "g": "ac"
+      },
+      {
+        "g": "Latios"
+      },
+      {
+        "g": "errat"
+      },
+      {
+        "g": "vesana"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "agros."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.423",
+    "trans": "",
+    "words": [
+      {
+        "g": "Sex"
+      },
+      {
+        "g": "illam"
+      },
+      {
+        "g": "noctes,"
+      },
+      {
+        "g": "tetidem"
+      },
+      {
+        "g": "redeuntia"
+      },
+      {
+        "g": "solis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.424",
+    "trans": "",
+    "words": [
+      {
+        "g": "lumina"
+      },
+      {
+        "g": "viderunt"
+      },
+      {
+        "g": "inopem"
+      },
+      {
+        "g": "somnique"
+      },
+      {
+        "g": "cibique"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.425",
+    "trans": "",
+    "words": [
+      {
+        "g": "per"
+      },
+      {
+        "g": "iuga,"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "valles,"
+      },
+      {
+        "g": "qua"
+      },
+      {
+        "g": "fors"
+      },
+      {
+        "g": "ducebat,"
+      },
+      {
+        "g": "euntem."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.426",
+    "trans": "",
+    "words": [
+      {
+        "g": "Ultimus"
+      },
+      {
+        "g": "adspexit"
+      },
+      {
+        "g": "Thybris"
+      },
+      {
+        "g": "luctuque"
+      },
+      {
+        "g": "viaque"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.427",
+    "trans": "",
+    "words": [
+      {
+        "g": "fessam"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "longa"
+      },
+      {
+        "g": "ponentem"
+      },
+      {
+        "g": "corpora"
+      },
+      {
+        "g": "ripa."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.428",
+    "trans": "",
+    "words": [
+      {
+        "g": "Illic"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "lacrimis"
+      },
+      {
+        "g": "ipso"
+      },
+      {
+        "g": "modulata"
+      },
+      {
+        "g": "dolore"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.429",
+    "trans": "",
+    "words": [
+      {
+        "g": "verba"
+      },
+      {
+        "g": "sono"
+      },
+      {
+        "g": "tenui"
+      },
+      {
+        "g": "maerens"
+      },
+      {
+        "g": "fundebat,"
+      },
+      {
+        "g": "ut"
+      },
+      {
+        "g": "olim"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.430",
+    "trans": "",
+    "words": [
+      {
+        "g": "carmina"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "moriens"
+      },
+      {
+        "g": "canit"
+      },
+      {
+        "g": "exequialia"
+      },
+      {
+        "g": "cygnus."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.431",
+    "trans": "",
+    "words": [
+      {
+        "g": "Luctibus"
+      },
+      {
+        "g": "extremis"
+      },
+      {
+        "g": "teneras"
+      },
+      {
+        "g": "liquefacta"
+      },
+      {
+        "g": "medullas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.432",
+    "trans": "",
+    "words": [
+      {
+        "g": "tabuit"
+      },
+      {
+        "g": "inque"
+      },
+      {
+        "g": "leves"
+      },
+      {
+        "g": "paulatim"
+      },
+      {
+        "g": "evanuit"
+      },
+      {
+        "g": "auras;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.433",
+    "trans": "",
+    "words": [
+      {
+        "g": "fama"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "signata"
+      },
+      {
+        "g": "loco"
+      },
+      {
+        "g": "est,"
+      },
+      {
+        "g": "quem"
+      },
+      {
+        "g": "rite"
+      },
+      {
+        "g": "Canentem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.434",
+    "trans": "",
+    "words": [
+      {
+        "g": "nomine"
+      },
+      {
+        "g": "de"
+      },
+      {
+        "g": "nymphae"
+      },
+      {
+        "g": "veteres"
+      },
+      {
+        "g": "dixere"
+      },
+      {
+        "g": "Camenae.”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.435",
+    "trans": "",
+    "words": [
+      {
+        "g": "Talia"
+      },
+      {
+        "g": "multa"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "longum"
+      },
+      {
+        "g": "narrata"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "annum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.436",
+    "trans": "",
+    "words": [
+      {
+        "g": "visaque"
+      },
+      {
+        "g": "sunt."
+      },
+      {
+        "g": "Resides"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "desuetudine"
+      },
+      {
+        "g": "tardi"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.437",
+    "trans": "",
+    "words": [
+      {
+        "g": "rursus"
+      },
+      {
+        "g": "inire"
+      },
+      {
+        "g": "fretum,"
+      },
+      {
+        "g": "rursus"
+      },
+      {
+        "g": "dare"
+      },
+      {
+        "g": "vela"
+      },
+      {
+        "g": "iubemur."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.438",
+    "trans": "",
+    "words": [
+      {
+        "g": "Ancipitesque"
+      },
+      {
+        "g": "vias"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "iter"
+      },
+      {
+        "g": "Titania"
+      },
+      {
+        "g": "vastum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.439",
+    "trans": "",
+    "words": [
+      {
+        "g": "dixerat"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "saevi"
+      },
+      {
+        "g": "restare"
+      },
+      {
+        "g": "pericula"
+      },
+      {
+        "g": "ponti."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.440",
+    "trans": "",
+    "words": [
+      {
+        "g": "Pertimui,"
+      },
+      {
+        "g": "fateor,"
+      },
+      {
+        "g": "nactusque"
+      },
+      {
+        "g": "hoc"
+      },
+      {
+        "g": "litus"
+      },
+      {
+        "g": "adhaesi.”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.441",
+    "trans": "",
+    "words": [
+      {
+        "g": "Finierat"
+      },
+      {
+        "g": "Macareus."
+      },
+      {
+        "g": "Urnaque"
+      },
+      {
+        "g": "Aeneia"
+      },
+      {
+        "g": "nutrix"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.442",
+    "trans": "",
+    "words": [
+      {
+        "g": "condita"
+      },
+      {
+        "g": "marmoreo"
+      },
+      {
+        "g": "tumulo"
+      },
+      {
+        "g": "breve"
+      },
+      {
+        "g": "carmen"
+      },
+      {
+        "g": "habebat:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.443",
+    "trans": "",
+    "words": [
+      {
+        "g": "HIC"
+      },
+      {
+        "g": "ME"
+      },
+      {
+        "g": "CAIETAM"
+      },
+      {
+        "g": "NOTAE"
+      },
+      {
+        "g": "PIETATIS"
+      },
+      {
+        "g": "ALUMNUS"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.444",
+    "trans": "",
+    "words": [
+      {
+        "g": "EREPTAM"
+      },
+      {
+        "g": "ARGOLICO"
+      },
+      {
+        "g": "QUO"
+      },
+      {
+        "g": "DEBUIT"
+      },
+      {
+        "g": "IGNE"
+      },
+      {
+        "g": "CREMAVIT."
+      }
+    ],
+    "plain": true
+  },
+  {
     "ref": "Metamorphoses 14.445",
     "trans": "풀 덮인 언덕에 매어두었던 밧줄이 풀리고,",
     "words": [
@@ -12395,7 +20703,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.476",
-    "trans": "(She) snatched me from the waves, but once again from my ancestral fields",
+    "trans": "파도에서 건져 내셨으나, 나는 다시 조상의 들판에서",
     "words": [
       {
         "g": "fluctibus",
@@ -12478,7 +20786,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.477",
-    "trans": "I am driven, and for an ancient wound, mindful, penalties",
+    "trans": "쫓겨나고, 옛 상처를 잊지 않은 자애로운 베누스가",
     "words": [
       {
         "g": "pellor",
@@ -12561,7 +20869,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.478",
-    "trans": "nourishing (or kindly) Venus exacts; and through the deep labors so great",
+    "trans": "그 벌을 거두어 가시니, 깊은 바다를 건너며 그토록 큰 고생을",
     "words": [
       {
         "g": "exigit",
@@ -12644,7 +20952,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.479",
-    "trans": "across the high seas I have endured, so great [labors] by land arms,",
+    "trans": "바다 위에서 견뎌 냈고, 뭍의 싸움에서도 그토록 큰 고생을 겪었기에,",
     "words": [
       {
         "g": "aequora",
@@ -12917,6 +21225,56 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
         "etymology": "인도유럽조어 존재를 뜻하는 어근 *es-와 상태 변화를 나타내는 *bʰuH-의 결합에서 유래한 완료형 어간 fui에 기원한다. 산스크리트어 bhávati('존재하다, 되다'), 고대 그리스어 φύω(phúo, '자라나다, 생기다'), 영어 be 등과 동계어이다. 라틴어의 완료 및 과거 완료 시제 체계의 근간을 이루며, 현대 로망스어군과 영어의 동사 구조 연구에서 핵심적인 위치를 차지한다."
       }
     ]
+  },
+  {
+    "ref": "Metamorphoses 14.481",
+    "trans": "",
+    "words": [
+      {
+        "g": "quos"
+      },
+      {
+        "g": "communis"
+      },
+      {
+        "g": "hiems"
+      },
+      {
+        "g": "importunusque"
+      },
+      {
+        "g": "Caphereus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.482",
+    "trans": "",
+    "words": [
+      {
+        "g": "mersit"
+      },
+      {
+        "g": "aquis,"
+      },
+      {
+        "g": "vellemque"
+      },
+      {
+        "g": "horum"
+      },
+      {
+        "g": "pars"
+      },
+      {
+        "g": "una"
+      },
+      {
+        "g": "fuissem."
+      }
+    ],
+    "plain": true
   },
   {
     "ref": "Metamorphoses 14.483",
@@ -13324,7 +21682,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.488",
-    "trans": "(suppose you wish!) may do? For while worse things are feared,",
+    "trans": "(그녀가 원한다고 쳐 보라) 더 할 수 있겠는가? 더 나쁜 일을 두려워하는 동안에는",
     "words": [
       {
         "g": "velle",
@@ -13407,7 +21765,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.489",
-    "trans": "there is a place for a wound: but when the lot of things is worst,",
+    "trans": "다칠 여지가 있으나, 처지가 가장 나쁠 때에는",
     "words": [
       {
         "g": "est",
@@ -13512,7 +21870,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.490",
-    "trans": "under feet is fear and the sum of evils is secure.",
+    "trans": "두려움은 발아래에 있고, 불행의 끝은 오히려 마음 편하다.",
     "words": [
       {
         "g": "sub",
@@ -13584,7 +21942,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.491",
-    "trans": "Let her listen herself though she may, and, what she does, may hate all",
+    "trans": "그녀가 직접 들어도 좋고, 지금 그러하듯 디오메데스를 따르는",
     "words": [
       {
         "g": "Audiat",
@@ -13678,7 +22036,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.492",
-    "trans": "sub Diomede men, the hatred nevertheless of that woman all",
+    "trans": "사내들을 모두 미워해도 좋다. 그래도 우리는 모두 그녀의 미움을",
     "words": [
       {
         "g": "sub",
@@ -13846,7 +22204,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.494",
-    "trans": "With such words Pleuronian Acmon",
+    "trans": "이런 말로 플레우론 사람 아크몬은 노한 베누스를",
     "words": [
       {
         "g": "Talibus",
@@ -13907,7 +22265,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
   },
   {
     "ref": "Metamorphoses 14.495",
-    "trans": "stirs up words and with goads revives her wrath.",
+    "trans": "부추기고, 가시 돋친 말로 그 분노를 다시 일깨운다.",
     "words": [
       {
         "g": "instimulat",
@@ -15517,7 +23875,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.516",
+    "ref": "Metamorphoses 14.516",
     "trans": "지금은 그것이 물이지만, 옛날에는 님프들이 차지했던 때가 있었노라.",
     "words": [
       {
@@ -15590,7 +23948,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.517",
+    "ref": "Metamorphoses 14.517",
     "trans": "아풀리아의 한 목동이 그 지역에서 달아나는 이들을",
     "words": [
       {
@@ -15662,7 +24020,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.518",
+    "ref": "Metamorphoses 14.518",
     "trans": "공포에 떨게 하고 갑작스러운 두려움으로 처음에는 놀라게 하였으나,",
     "words": [
       {
@@ -15736,7 +24094,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.519",
+    "ref": "Metamorphoses 14.519",
     "trans": "머지않아 정신이 돌아오고 뒤쫓는 자를 업신여기게 되자,",
     "words": [
       {
@@ -15821,7 +24179,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.520",
+    "ref": "Metamorphoses 14.520",
     "trans": "발을 움직여 박자에 맞춰 춤을 추었노라.",
     "words": [
       {
@@ -15894,7 +24252,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.521",
+    "ref": "Metamorphoses 14.521",
     "trans": "목동은 이들을 못마땅하게 여기며, 촌스러운 짓궂은 춤으로 흉내 내며",
     "words": [
       {
@@ -15967,7 +24325,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.522",
+    "ref": "Metamorphoses 14.522",
     "trans": "외설스러운 말로 시골스러운 욕설을 덧붙였으니,",
     "words": [
       {
@@ -16029,7 +24387,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.523",
+    "ref": "Metamorphoses 14.523",
     "trans": "목구멍이 나무로 뒤덮여 굳어질 때까지 그의 입은 다물어지지 않았으니,",
     "words": [
       {
@@ -16125,7 +24483,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.524",
+    "ref": "Metamorphoses 14.524",
     "trans": "나무와 그 수액을 통해 그의 성품을 알 수 있으니,",
     "words": [
       {
@@ -16199,7 +24557,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.525",
+    "ref": "Metamorphoses 14.525",
     "trans": "왜냐하면 올리브나무의 쓴 열매 속에는 그의 혀의 흔적이 남아 있기 때문이라.",
     "words": [
       {
@@ -16271,7 +24629,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.526",
+    "ref": "Metamorphoses 14.526",
     "trans": "말의 거친 가시 돋친 언사가 그 여자들에게 가라앉았네.",
     "words": [
       {
@@ -16333,7 +24691,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.527",
+    "ref": "Metamorphoses 14.527",
     "trans": "여기서 사절들이 돌아와 아이톨리아인들이 그에게 무기를 거절했다고 전하자,",
     "words": [
       {
@@ -16408,7 +24766,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.528",
+    "ref": "Metamorphoses 14.528",
     "trans": "아이톨리아의 무기를 갖지 못한 루툴루스인들은 그 힘 없이 전쟁을 치르며,",
     "words": [
       {
@@ -16515,7 +24873,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.529",
+    "ref": "Metamorphoses 14.529",
     "trans": "양쪽 진영 모두에서 엄청난 피가 흘러내리고,",
     "words": [
       {
@@ -16565,7 +24923,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.530",
+    "ref": "Metamorphoses 14.530",
     "trans": "보라, 턴루스는 소나무 숲을 향해 사나운... [비상한 돌진을 감행한다]",
     "words": [
       {
@@ -16661,7 +25019,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.531",
+    "ref": "Metamorphoses 14.531",
     "trans": "횃불들과, 파도가 자비를 베풀었던 그 불길들을 그들은 두려워한다.",
     "words": [
       {
@@ -16749,7 +25107,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.532",
+    "ref": "Metamorphoses 14.532",
     "trans": "그리고 이제 역청과 밀랍들과 불꽃의 다른 자양분들을",
     "words": [
       {
@@ -16832,7 +25190,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.533",
+    "ref": "Metamorphoses 14.533",
     "trans": "불의 신이 태우고 있었고, 높은 돛대를 타고 돛을 향해",
     "words": [
       {
@@ -16916,7 +25274,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.534",
+    "ref": "Metamorphoses 14.534",
     "trans": "나아갔으며, 굽은 선체의 뱃머리(좌우 벤치)들은 연기를 내뿜고 있었다.",
     "words": [
       {
@@ -16990,7 +25348,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.535",
+    "ref": "Metamorphoses 14.535",
     "trans": "그때 이 소나무들이 이다산 꼭대기에서 베어졌음을 기억하며...",
     "words": [
       {
@@ -17076,7 +25434,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.536",
+    "ref": "Metamorphoses 14.536",
     "trans": "신들의 거룩한 어머니께서는 두드려 울리는 청동 악기의 소리와 바람을 불어넣은 회양목 피리의 웅장한 소리로 공기를 가득 채우셨고,",
     "words": [
       {
@@ -17163,7 +25521,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.537",
+    "ref": "Metamorphoses 14.537",
     "trans": "바람을 불어넣은 회양목 피리의 웅장한 소리로 공기를 가득 채우셨고,",
     "words": [
       {
@@ -17251,7 +25609,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.538",
+    "ref": "Metamorphoses 14.538",
     "trans": "길들여진 사자들을 타고 가벼운 공중을 가로질러 오시어,",
     "words": [
       {
@@ -17342,7 +25700,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 13.539",
+    "ref": "Metamorphoses 14.539",
     "trans": "‘투르누스여, 너는 신성 모독적인 오른손으로 헛된 불길을 던지고 있구나!’ 하고 그녀가 말했다.",
     "words": [
       {
@@ -17401,14 +25759,14 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
         "syntax": "LFG f-구조에서 dextra는 동사 iactas의 도구적 부사어(OBLINE/ADJUNCT) 기능을 하며, 행위의 수단을 나타내는 탈격으로 지배된다. 생성문법상 PP 부가어로 분석되며, 전치사 없이 탈격 표지 자체로 도구(Instrument) 탸-역할을 수행한다. 형용사 여성형의 명사화 용법으로 로마 전통에서 '오른손'을 상징함.",
         "background": "dextra는 투르누스가 무기를 들고 공격을 감행하는 능동적이고 물리적인 신체 부위, 즉 '오른손'을 가리킨다. 고대 로마 문화에서 오른손은 힘, 맹세, 그리고 행위의 주체성을 상징하는 중요한 신체적 메타포다. 여신이 이 오른손을 직접 지목하며 비난하는 것은 그의 개별적 책임과 오만을 정면으로 겨냥하는 것이다.",
         "etymology": "① PIE 재구형 *deks-tero-('오른쪽의')에서 유래한 형용사의 여성형 명사화 용법. ② 동계어로 산스크리트어 dakshina('오른쪽의, 남쪽의'), 그리스어 dexiteros, 영어 dexterous. ③ 방향을 나타내는 어근에 비교급 및 형용사 접미사가 결합하여 신체 부위 명칭으로 전용됨. ④ 현대 영어의 'dexterity'(손재주, 민첩함), 'dexter'(오른쪽의) 등의 어원으로 생생하게 남아 있음."
-      },
+      }
     ]
   },
   {
-    "ref": "Metamorphoses 13.540",
+    "ref": "Metamorphoses 14.540",
     "trans": "‘내가 그 배들을 빼앗을 것이니, 내가 가만히 있는 한 그 불길이 배들을 태우지 못할 것이다!’",
     "words": [
-       {
+      {
         "g": "Turne",
         "pos": "명사",
         "lemma": "Turnus, -i, m.",
@@ -17515,7 +25873,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.541",
+    "ref": "Metamorphoses 14.541",
     "trans": "숲의 부서진 가지들과 나뭇가지들이 탐욕스럽게 타오른다.",
     "words": [
       {
@@ -17598,7 +25956,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.542",
+    "ref": "Metamorphoses 14.542",
     "trans": "여신이 말할 때 우뢰가 울렸고, 천둥소리에 이어",
     "words": [
       {
@@ -17677,7 +26035,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.543",
+    "ref": "Metamorphoses 14.543",
     "trans": "튀어 오르는 거친 우박과 함께 무거운 폭우가 쏟아져 내렸다.",
     "words": [
       {
@@ -17761,7 +26119,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.544",
+    "ref": "Metamorphoses 14.544",
     "trans": "아스트라에우스의 아들들이 대기와 갑작스러운 충돌로 부푼 바다를 요동치게 하고",
     "words": [
       {
@@ -17833,7 +26191,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.545",
+    "ref": "Metamorphoses 14.545",
     "trans": "아스트라에우스의 자식들은 혼란에 빠뜨리고 형제들은 전투 속으로 나아간다.",
     "words": [
       {
@@ -17928,7 +26286,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 15.546",
+    "ref": "Metamorphoses 14.546",
     "trans": "그리하여 대지의 어머니는 자신의 힘을 사용하여, 프뤼기아 배의 타르 칠한 밧줄을 끊어버리고,",
     "meter": "‒ ⏑ ⏑ | ‒ ‒ | ‒ ‖ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‒ (penthemimeral caesura)",
     "words": [
@@ -18069,7 +26427,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 15.547",
+    "ref": "Metamorphoses 14.547",
     "trans": "배들을 물결 위로 기울게 하고는 한가운데 바다 속으로 가라앉힙니다.",
     "meter": "‒ ⏑ ⏑ | ‒ ‒ | ‒ ‖ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‒ (penthemimeral caesura)",
     "words": [
@@ -18177,7 +26535,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 15.548",
+    "ref": "Metamorphoses 14.548",
     "trans": "단단한 참나무가 부드러워지고 목재가 살아 있는 살과 피의 몸으로 변하면서,",
     "meter": "‒ ⏑ ⏑ | ‒ ‒ | ‒ ‖ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‒ (penthemimeral caesura)",
     "words": [
@@ -18263,7 +26621,32 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 15.550",
+    "ref": "Metamorphoses 14.549",
+    "trans": "",
+    "words": [
+      {
+        "g": "robore"
+      },
+      {
+        "g": "mollito"
+      },
+      {
+        "g": "lignoque"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "corpora"
+      },
+      {
+        "g": "verso"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.550",
     "trans": "머리의 형상으로 굽은 선미들이 변해갑니다.",
     "meter": "‒ ⏑ ⏑ | ‒ ‒ | ‒ ‖ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‒ (penthemimeral caesura)",
     "words": [
@@ -18337,7 +26720,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.551",
+    "ref": "Metamorphoses 14.551",
     "trans": "그리고 수영하는 다리들은 노로 변하고,",
     "words": [
       {
@@ -18421,7 +26804,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.552",
+    "ref": "Metamorphoses 14.552",
     "trans": "이전에 등이었던 것은 넓은 가슴이 되고, 몸의 중앙에는 용골이 생기며,",
     "words": [
       {
@@ -18516,7 +26899,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.553",
+    "ref": "Metamorphoses 14.553",
     "trans": "배들에 비견되는 척추가 그 용도로 바뀌고,",
     "words": [
       {
@@ -18600,7 +26983,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.554",
+    "ref": "Metamorphoses 14.554",
     "trans": "부드러운 머리카락은 깃털이 되고, 돛대는 팔이 되며,",
     "words": [
       {
@@ -18684,7 +27067,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 5.555",
+    "ref": "Metamorphoses 14.555",
     "trans": "푸른빛은 예전 그대로의 빛깔이며, 그들이 일찍이 두려워했던...",
     "words": [
       {
@@ -19175,21 +27558,32 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Verg. Aen. 2.561",
-    "trans": "Manum supposuere, nisi siquae vehebat Achivos;",
-    "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
+    "ref": "Metamorphoses 14.560",
+    "trans": "",
     "words": [
       {
-        "g": "561",
-        "pos": "numerus",
-        "lemma": "561",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 561",
-        "gloss_en": "line 561",
-        "syntax": "Syntaxis huius numeri ad locum versuum indicandum pertinet, functione adjunctorum textualium fungens in structura f-2.",
-        "background": "Hic numerus ordinem versus in Aeneide Vergiliana monstrat, ubi excidium Troiae narratur.",
-        "etymology": "Notatio numeralis arabica moderna, quae ordinem linearum in editionibus textuum classicorum servat."
+        "g": "pertulerint"
       },
+      {
+        "g": "pelago,"
+      },
+      {
+        "g": "iactatis"
+      },
+      {
+        "g": "saepe"
+      },
+      {
+        "g": "carinis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.561",
+    "trans": "(배들 밑에) 손을 받쳐 주었으나, 아카이아인을 태운 배만은 예외였다.",
+    "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
+    "words": [
       {
         "g": "supposuere",
         "pos": "동사",
@@ -19261,21 +27655,10 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Verg. Aen. 2.562",
-    "trans": "cladis adhuc Phrygiae memores, odere Pelasgos",
+    "ref": "Metamorphoses 14.562",
+    "trans": "프뤼기아의 패배를 아직 잊지 않은 그들은 펠라스고이인(그리스인)을 미워하여,",
     "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
     "words": [
-      {
-        "g": "562",
-        "pos": "numerus",
-        "lemma": "562",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 562",
-        "gloss_en": "line 562",
-        "syntax": "Numerus versus in apparatu critico.",
-        "background": "Continuatio narrationis de clade Phrygiae.",
-        "etymology": "Notatio numeralis."
-      },
       {
         "g": "cladis",
         "pos": "명사",
@@ -19346,21 +27729,10 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Verg. Aen. 2.563",
-    "trans": "Neritiaeque ratis viderunt fragmina laetis",
+    "ref": "Metamorphoses 14.563",
+    "trans": "네리토스의 배(오디세우스의 배)가 부서진 조각들을 기쁜 얼굴로 바라보았고,",
     "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
     "words": [
-      {
-        "g": "563",
-        "pos": "numerus",
-        "lemma": "563",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 563",
-        "gloss_en": "line 563",
-        "syntax": "Numerus versus.",
-        "background": "Continuatio sententiae de ratibus Ulixis.",
-        "etymology": "Notatio numeralis."
-      },
       {
         "g": "Neritiaeque",
         "pos": "형용사",
@@ -19420,21 +27792,10 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Verg. Aen. 2.564",
-    "trans": "vultibus et laetis videre rigescere puppem",
+    "ref": "Metamorphoses 14.564",
+    "trans": "알키노오스의 배가 굳어 가는 것을 기쁜 얼굴로 보았으며,",
     "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
     "words": [
-      {
-        "g": "564",
-        "pos": "numerus",
-        "lemma": "564",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 564",
-        "gloss_en": "line 564",
-        "syntax": "Numerus versus.",
-        "background": "Continuatio visionis mirabilis.",
-        "etymology": "Notatio numeralis."
-      },
       {
         "g": "vultibus",
         "pos": "명사",
@@ -19506,21 +27867,10 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Verg. Aen. 2.565",
-    "trans": "vultibus Alcinoi saxumque increscere ligno.",
+    "ref": "Metamorphoses 14.565",
+    "trans": "그 나무 위로 돌이 자라나는 것도 보았다.",
     "meter": "— ⏑ ⏑ | — — | — ⏑ ⏑ | — ⏑ ⏑ | — ⏑ ⏑ | — —",
     "words": [
-      {
-        "g": "565",
-        "pos": "numerus",
-        "lemma": "565",
-        "parse": "cardinalis",
-        "gloss_kr": "versus 565",
-        "gloss_en": "line 565",
-        "syntax": "Numerus versus.",
-        "background": "Conclusio episodi et metamorphosis.",
-        "etymology": "Notatio numeralis."
-      },
       {
         "g": "vultibus",
         "pos": "명사",
@@ -20008,7 +28358,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 571",
+    "ref": "Metamorphoses 14.571",
     "trans": "전쟁을 치르고, 마침내 비너스가 승리한 자기 아들의 무기를 보며,",
     "meter": "‒⏑⏑ | ‒⏑⏑ | ‒‖⏑⏑ | ‒⏑⏑ | ‒⏑⏑ | ‒‒ (penthemimeral caesura)",
     "words": [
@@ -20073,7 +28423,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 572",
+    "ref": "Metamorphoses 14.572",
     "trans": "마침내 비너스가 승리한 자기 아들의 무기를 보고,",
     "meter": "‒⏑⏑ | ‒⏑⏑ | ‒‖⏑⏑ | ‒⏑⏑ | ‒⏑⏑ | ‒‒ (penthemimeral caesura)",
     "words": [
@@ -20147,7 +28497,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 573",
+    "ref": "Metamorphoses 14.573",
     "trans": "투르누스는 쓰러지고, 아르데아도 쓰러지며, 투르누스가 살아있을 때는 힘세다고 일컬어졌던 아르데아도 쓰러진다.",
     "meter": "‒⏑⏑ | ‒⏑⏑ | ‒‖⏑⏑ | ‒⏑⏑ | ‒⏑⏑ | ‒‒ (penthemimeral caesura)",
     "words": [
@@ -20268,7 +28618,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 574",
+    "ref": "Metamorphoses 14.574",
     "trans": "그러나 야만적인 칼이 그 도시를 빼앗아 가고 미지근한 재 속에 건물들이 숨겨졌을 때,",
     "meter": "‒⏑⏑ | ‒⏑⏑ | ‒‖⏑⏑ | ‒⏑⏑ | ‒⏑⏑ | ‒‒ (penthemimeral caesura)",
     "words": [
@@ -20387,7 +28737,32 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 15.576",
+    "ref": "Metamorphoses 14.575",
+    "trans": "",
+    "words": [
+      {
+        "g": "abstulit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "tepida"
+      },
+      {
+        "g": "latuerunt"
+      },
+      {
+        "g": "tecta"
+      },
+      {
+        "g": "favilla,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.576",
     "trans": "그때 비로소 잿더미 한가운데서 날렵하게 나는 불사조가 솟아올라, 퍼덕이는 날개로 재를 세차게 흩날립니다.",
     "meter": "‒ ⏑ ⏑ | ‒ ‒ | ‒ ‖ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‒ (penthemimeral caesura)",
     "words": [
@@ -20471,7 +28846,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 15.577",
+    "ref": "Metamorphoses 14.577",
     "trans": "(그것은) 위로 날아올라 퍼덕이는 날개로 재를 세차게 흩날립니다",
     "meter": "‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‖ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‒ (penthemimeral caesura)",
     "words": [
@@ -20547,7 +28922,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 15.578",
+    "ref": "Metamorphoses 14.578",
     "trans": "그리고 탄식 소리와 수척함과 창백함, 그리고 함락된 도시에 마땅히 어울리는 모든 비참함 속에서도, 그 도시의 이름만큼은 그곳에 그대로 남아 있었습니다. 아르데아는 스스로의 날개로 자신의 파멸을 슬퍼합니다",
     "meter": "‒ ‒ | ‒ ⏑ ⏑ | ‒ ‖ ‒ | ‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ⏆ (spondaic line, bucolic diaeresis)",
     "words": [
@@ -20650,11 +29025,11 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
         "syntax": "LFG f-구조에서 captam은 관계대명사절 내의 목적어 선행사 urbem을 수식하는 분사이며, [ATTR +] 자질을 가진다. 통사적으로 성·수·격 일치 제약에 따라 fem. acc. sg.를 취한다.",
         "background": "적에게 정복되어 주권과 영광을 상실한 아르데아의 비운의 역사적 현실을 직시하게 만든다.",
         "etymology": "PIE *kap- (잡다, 쥐다, e급)에서 유래하며, 산스크리트어 *kapati* 및 게르만어파의 동계어들과 연결된다. de Vaan(EDL)은 3상 승계 동사 체계에서의 변화를 설명한다. 현대 영어의 *capture*, *captive*에 흔적이 뚜렷하다."
-      },
+      }
     ]
   },
   {
-    "ref": "Metamorphoses 15.579",
+    "ref": "Metamorphoses 14.579",
     "trans": "(함락된) 도시에 마땅히 어울리는 모든 것(비참함) 속에서도, 그 도시의 이름만큼은 그곳에 그대로 남아 있었습니다",
     "meter": "‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‖ ‒ | ‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‒ (penthemimeral caesura)",
     "words": [
@@ -20751,8 +29126,8 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 15.580",
-    "trans": "urbis; et ipsa suis deplangitur Ardea pennis.",
+    "ref": "Metamorphoses 14.580",
+    "trans": "(남았다.) 그리고 아르데아(왜가리)는 제 날개를 쳐 스스로를 애도한다.",
     "meter": "‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‖ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ⏑ ⏑ | ‒ ‒ (penthemimeral caesura)",
     "words": [
       {
@@ -20834,6 +29209,5073 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
         "etymology": "PIE *pet-na-에서 유래하며 현대 영어 pen의 어원이다[cite: 3]."
       }
     ]
+  },
+  {
+    "ref": "Metamorphoses 14.581",
+    "trans": "",
+    "words": [
+      {
+        "g": "Iamque"
+      },
+      {
+        "g": "deos"
+      },
+      {
+        "g": "omnes"
+      },
+      {
+        "g": "ipsamque"
+      },
+      {
+        "g": "Aeneia"
+      },
+      {
+        "g": "virtus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.582",
+    "trans": "",
+    "words": [
+      {
+        "g": "Iunonem"
+      },
+      {
+        "g": "veteres"
+      },
+      {
+        "g": "finire"
+      },
+      {
+        "g": "coegerat"
+      },
+      {
+        "g": "iras,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.583",
+    "trans": "",
+    "words": [
+      {
+        "g": "cum,"
+      },
+      {
+        "g": "bene"
+      },
+      {
+        "g": "fundatis"
+      },
+      {
+        "g": "opibus"
+      },
+      {
+        "g": "crescentis"
+      },
+      {
+        "g": "Iuli,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.584",
+    "trans": "",
+    "words": [
+      {
+        "g": "tempestivus"
+      },
+      {
+        "g": "erat"
+      },
+      {
+        "g": "caelo"
+      },
+      {
+        "g": "Cythereius"
+      },
+      {
+        "g": "heros:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.585",
+    "trans": "",
+    "words": [
+      {
+        "g": "ambieratque"
+      },
+      {
+        "g": "Venus"
+      },
+      {
+        "g": "superos,"
+      },
+      {
+        "g": "colloque"
+      },
+      {
+        "g": "parentis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.586",
+    "trans": "",
+    "words": [
+      {
+        "g": "circumfusa"
+      },
+      {
+        "g": "sui"
+      },
+      {
+        "g": "“numquam"
+      },
+      {
+        "g": "mihi”"
+      },
+      {
+        "g": "dixerat"
+      },
+      {
+        "g": "“ullo"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.587",
+    "trans": "",
+    "words": [
+      {
+        "g": "tempore"
+      },
+      {
+        "g": "dure"
+      },
+      {
+        "g": "pater,"
+      },
+      {
+        "g": "nunc"
+      },
+      {
+        "g": "sis"
+      },
+      {
+        "g": "mitissimus,"
+      },
+      {
+        "g": "opto,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.588",
+    "trans": "",
+    "words": [
+      {
+        "g": "Aeneaeque"
+      },
+      {
+        "g": "meo,"
+      },
+      {
+        "g": "qui"
+      },
+      {
+        "g": "te"
+      },
+      {
+        "g": "de"
+      },
+      {
+        "g": "sanguine"
+      },
+      {
+        "g": "nostro"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.589",
+    "trans": "",
+    "words": [
+      {
+        "g": "fecit"
+      },
+      {
+        "g": "avum,"
+      },
+      {
+        "g": "quamvis"
+      },
+      {
+        "g": "parvum"
+      },
+      {
+        "g": "des,"
+      },
+      {
+        "g": "optime,"
+      },
+      {
+        "g": "numen,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.590",
+    "trans": "",
+    "words": [
+      {
+        "g": "dummodo"
+      },
+      {
+        "g": "des"
+      },
+      {
+        "g": "aliquod:"
+      },
+      {
+        "g": "satis"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "inamabile"
+      },
+      {
+        "g": "regnum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.591",
+    "trans": "",
+    "words": [
+      {
+        "g": "adspexisse"
+      },
+      {
+        "g": "semel,"
+      },
+      {
+        "g": "Stygios"
+      },
+      {
+        "g": "semel"
+      },
+      {
+        "g": "isse"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "amnes.”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.592",
+    "trans": "",
+    "words": [
+      {
+        "g": "Adsensere"
+      },
+      {
+        "g": "dei,"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "coniunx"
+      },
+      {
+        "g": "regia"
+      },
+      {
+        "g": "vultus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.593",
+    "trans": "",
+    "words": [
+      {
+        "g": "immotos"
+      },
+      {
+        "g": "tenuit"
+      },
+      {
+        "g": "placatoque"
+      },
+      {
+        "g": "adnuit"
+      },
+      {
+        "g": "ore;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.594",
+    "trans": "",
+    "words": [
+      {
+        "g": "tum"
+      },
+      {
+        "g": "pater"
+      },
+      {
+        "g": "“estis”"
+      },
+      {
+        "g": "ait"
+      },
+      {
+        "g": "“caelesti"
+      },
+      {
+        "g": "numine"
+      },
+      {
+        "g": "digni,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.595",
+    "trans": "",
+    "words": [
+      {
+        "g": "quaeque"
+      },
+      {
+        "g": "petis,"
+      },
+      {
+        "g": "pro"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "petis:"
+      },
+      {
+        "g": "cape,"
+      },
+      {
+        "g": "nata,"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "optas!”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.596",
+    "trans": "",
+    "words": [
+      {
+        "g": "Fatus"
+      },
+      {
+        "g": "erat:"
+      },
+      {
+        "g": "gaudet"
+      },
+      {
+        "g": "gratesque"
+      },
+      {
+        "g": "agit"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "parenti,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.597",
+    "trans": "",
+    "words": [
+      {
+        "g": "perque"
+      },
+      {
+        "g": "leves"
+      },
+      {
+        "g": "auras"
+      },
+      {
+        "g": "iunctis"
+      },
+      {
+        "g": "invecta"
+      },
+      {
+        "g": "columbis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.598",
+    "trans": "",
+    "words": [
+      {
+        "g": "litus"
+      },
+      {
+        "g": "adit"
+      },
+      {
+        "g": "Laurens,"
+      },
+      {
+        "g": "ubi"
+      },
+      {
+        "g": "tectus"
+      },
+      {
+        "g": "harundine"
+      },
+      {
+        "g": "serpit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.599",
+    "trans": "",
+    "words": [
+      {
+        "g": "in"
+      },
+      {
+        "g": "freta"
+      },
+      {
+        "g": "flumineis"
+      },
+      {
+        "g": "vicina"
+      },
+      {
+        "g": "Numicius"
+      },
+      {
+        "g": "undis."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.600",
+    "trans": "",
+    "words": [
+      {
+        "g": "Hunc"
+      },
+      {
+        "g": "iubet"
+      },
+      {
+        "g": "Aeneae,"
+      },
+      {
+        "g": "quaecumque"
+      },
+      {
+        "g": "obnoxia"
+      },
+      {
+        "g": "morti,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.601",
+    "trans": "",
+    "words": [
+      {
+        "g": "abluere"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "tacito"
+      },
+      {
+        "g": "deferre"
+      },
+      {
+        "g": "sub"
+      },
+      {
+        "g": "aequora"
+      },
+      {
+        "g": "cursu;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.602",
+    "trans": "",
+    "words": [
+      {
+        "g": "corniger"
+      },
+      {
+        "g": "exsequitur"
+      },
+      {
+        "g": "Veneris"
+      },
+      {
+        "g": "mandata"
+      },
+      {
+        "g": "suisque,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.603",
+    "trans": "",
+    "words": [
+      {
+        "g": "quidquid"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "Aenea"
+      },
+      {
+        "g": "fuerat"
+      },
+      {
+        "g": "mortale,"
+      },
+      {
+        "g": "repurgat"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.604",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "respergit"
+      },
+      {
+        "g": "aquis:"
+      },
+      {
+        "g": "pars"
+      },
+      {
+        "g": "optima"
+      },
+      {
+        "g": "restitit"
+      },
+      {
+        "g": "illi."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.605",
+    "trans": "",
+    "words": [
+      {
+        "g": "Lustratum"
+      },
+      {
+        "g": "genetrix"
+      },
+      {
+        "g": "divino"
+      },
+      {
+        "g": "corpus"
+      },
+      {
+        "g": "odore"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.606",
+    "trans": "",
+    "words": [
+      {
+        "g": "unxit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "ambrosia"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "dulci"
+      },
+      {
+        "g": "nectare"
+      },
+      {
+        "g": "mixta"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.607",
+    "trans": "",
+    "words": [
+      {
+        "g": "contigit"
+      },
+      {
+        "g": "os"
+      },
+      {
+        "g": "fecitque"
+      },
+      {
+        "g": "deum,"
+      },
+      {
+        "g": "quem"
+      },
+      {
+        "g": "turba"
+      },
+      {
+        "g": "Quirini"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.608",
+    "trans": "",
+    "words": [
+      {
+        "g": "nuncupat"
+      },
+      {
+        "g": "Indigetem"
+      },
+      {
+        "g": "temploque"
+      },
+      {
+        "g": "arisque"
+      },
+      {
+        "g": "recepit."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.609",
+    "trans": "",
+    "words": [
+      {
+        "g": "Inde"
+      },
+      {
+        "g": "sub"
+      },
+      {
+        "g": "Ascanii"
+      },
+      {
+        "g": "dicione"
+      },
+      {
+        "g": "binominis"
+      },
+      {
+        "g": "Alba"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.610",
+    "trans": "",
+    "words": [
+      {
+        "g": "resque"
+      },
+      {
+        "g": "Latina"
+      },
+      {
+        "g": "fuit."
+      },
+      {
+        "g": "Succedit"
+      },
+      {
+        "g": "Silvius"
+      },
+      {
+        "g": "illi."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.611",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quo"
+      },
+      {
+        "g": "satus"
+      },
+      {
+        "g": "antiquo"
+      },
+      {
+        "g": "tenuit"
+      },
+      {
+        "g": "repetita"
+      },
+      {
+        "g": "Latinus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.612",
+    "trans": "",
+    "words": [
+      {
+        "g": "nomina"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "sceptro."
+      },
+      {
+        "g": "Clarus"
+      },
+      {
+        "g": "subit"
+      },
+      {
+        "g": "Alba"
+      },
+      {
+        "g": "Latinum."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.613",
+    "trans": "",
+    "words": [
+      {
+        "g": "Epytus"
+      },
+      {
+        "g": "ex"
+      },
+      {
+        "g": "illo"
+      },
+      {
+        "g": "est;"
+      },
+      {
+        "g": "post"
+      },
+      {
+        "g": "hunc"
+      },
+      {
+        "g": "Capetusque"
+      },
+      {
+        "g": "Capysque,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.614",
+    "trans": "",
+    "words": [
+      {
+        "g": "sed"
+      },
+      {
+        "g": "Capys"
+      },
+      {
+        "g": "ante"
+      },
+      {
+        "g": "fuit."
+      },
+      {
+        "g": "Regnum"
+      },
+      {
+        "g": "Tiberinus"
+      },
+      {
+        "g": "ab"
+      },
+      {
+        "g": "illis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.615",
+    "trans": "",
+    "words": [
+      {
+        "g": "cepit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "Tusci"
+      },
+      {
+        "g": "demersus"
+      },
+      {
+        "g": "fluminis"
+      },
+      {
+        "g": "undis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.616",
+    "trans": "",
+    "words": [
+      {
+        "g": "nomina"
+      },
+      {
+        "g": "fecit"
+      },
+      {
+        "g": "aquae;"
+      },
+      {
+        "g": "de"
+      },
+      {
+        "g": "quo"
+      },
+      {
+        "g": "Remulusque"
+      },
+      {
+        "g": "feroxque"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.617",
+    "trans": "",
+    "words": [
+      {
+        "g": "Acrota"
+      },
+      {
+        "g": "sunt"
+      },
+      {
+        "g": "geniti."
+      },
+      {
+        "g": "Remulus"
+      },
+      {
+        "g": "maturior"
+      },
+      {
+        "g": "annis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.618",
+    "trans": "",
+    "words": [
+      {
+        "g": "fulmineo"
+      },
+      {
+        "g": "periit,"
+      },
+      {
+        "g": "imitator"
+      },
+      {
+        "g": "fulminis,"
+      },
+      {
+        "g": "ictu."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.619",
+    "trans": "",
+    "words": [
+      {
+        "g": "Fratre"
+      },
+      {
+        "g": "suo"
+      },
+      {
+        "g": "sceptrum"
+      },
+      {
+        "g": "moderatior"
+      },
+      {
+        "g": "Acrota"
+      },
+      {
+        "g": "forti"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.620",
+    "trans": "",
+    "words": [
+      {
+        "g": "tradit"
+      },
+      {
+        "g": "Aventino,"
+      },
+      {
+        "g": "qui,"
+      },
+      {
+        "g": "quo"
+      },
+      {
+        "g": "regnarat,"
+      },
+      {
+        "g": "eodem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.621",
+    "trans": "",
+    "words": [
+      {
+        "g": "monte"
+      },
+      {
+        "g": "iacet"
+      },
+      {
+        "g": "positus"
+      },
+      {
+        "g": "tribuitque"
+      },
+      {
+        "g": "vocabula"
+      },
+      {
+        "g": "monti."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.622",
+    "trans": "",
+    "words": [
+      {
+        "g": "Iamque"
+      },
+      {
+        "g": "Palatinae"
+      },
+      {
+        "g": "summam"
+      },
+      {
+        "g": "Proca"
+      },
+      {
+        "g": "gentis"
+      },
+      {
+        "g": "habebat."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.623",
+    "trans": "",
+    "words": [
+      {
+        "g": "Rege"
+      },
+      {
+        "g": "sub"
+      },
+      {
+        "g": "hoc"
+      },
+      {
+        "g": "Pomona"
+      },
+      {
+        "g": "fuit,"
+      },
+      {
+        "g": "qua"
+      },
+      {
+        "g": "nulla"
+      },
+      {
+        "g": "Latinas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.624",
+    "trans": "",
+    "words": [
+      {
+        "g": "inter"
+      },
+      {
+        "g": "hamadryadas"
+      },
+      {
+        "g": "coluit"
+      },
+      {
+        "g": "sollertius"
+      },
+      {
+        "g": "hortos"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.625",
+    "trans": "",
+    "words": [
+      {
+        "g": "nec"
+      },
+      {
+        "g": "fuit"
+      },
+      {
+        "g": "arborei"
+      },
+      {
+        "g": "studiosior"
+      },
+      {
+        "g": "altera"
+      },
+      {
+        "g": "fetus."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.626",
+    "trans": "",
+    "words": [
+      {
+        "g": "Unde"
+      },
+      {
+        "g": "tenet"
+      },
+      {
+        "g": "nomen:"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "silvas"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "amnes,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.627",
+    "trans": "",
+    "words": [
+      {
+        "g": "rus"
+      },
+      {
+        "g": "amat"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "ramos"
+      },
+      {
+        "g": "felicia"
+      },
+      {
+        "g": "poma"
+      },
+      {
+        "g": "ferentes."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.628",
+    "trans": "",
+    "words": [
+      {
+        "g": "Nec"
+      },
+      {
+        "g": "iaculo"
+      },
+      {
+        "g": "gravis"
+      },
+      {
+        "g": "est,"
+      },
+      {
+        "g": "sed"
+      },
+      {
+        "g": "adunca"
+      },
+      {
+        "g": "dextera"
+      },
+      {
+        "g": "falce,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.629",
+    "trans": "",
+    "words": [
+      {
+        "g": "qua"
+      },
+      {
+        "g": "modo"
+      },
+      {
+        "g": "luxuriem"
+      },
+      {
+        "g": "premit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "spatiantia"
+      },
+      {
+        "g": "passim"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.630",
+    "trans": "",
+    "words": [
+      {
+        "g": "bracchia"
+      },
+      {
+        "g": "compescit,"
+      },
+      {
+        "g": "fisso"
+      },
+      {
+        "g": "modo"
+      },
+      {
+        "g": "cortice"
+      },
+      {
+        "g": "lignum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.631",
+    "trans": "",
+    "words": [
+      {
+        "g": "inserit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "sucos"
+      },
+      {
+        "g": "alieno"
+      },
+      {
+        "g": "praestat"
+      },
+      {
+        "g": "alumno;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.632",
+    "trans": "",
+    "words": [
+      {
+        "g": "nec"
+      },
+      {
+        "g": "sentire"
+      },
+      {
+        "g": "sitim"
+      },
+      {
+        "g": "patitur"
+      },
+      {
+        "g": "bibulaeque"
+      },
+      {
+        "g": "recurvas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.633",
+    "trans": "",
+    "words": [
+      {
+        "g": "radicis"
+      },
+      {
+        "g": "fibras"
+      },
+      {
+        "g": "labentibus"
+      },
+      {
+        "g": "inrigat"
+      },
+      {
+        "g": "undis:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.634",
+    "trans": "",
+    "words": [
+      {
+        "g": "hic"
+      },
+      {
+        "g": "amor,"
+      },
+      {
+        "g": "hoc"
+      },
+      {
+        "g": "studium;"
+      },
+      {
+        "g": "veneris"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "nulla"
+      },
+      {
+        "g": "cupido"
+      },
+      {
+        "g": "est."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.635",
+    "trans": "",
+    "words": [
+      {
+        "g": "Vim"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "agrestum"
+      },
+      {
+        "g": "metuens"
+      },
+      {
+        "g": "pomaria"
+      },
+      {
+        "g": "claudit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.636",
+    "trans": "",
+    "words": [
+      {
+        "g": "intus"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "accessus"
+      },
+      {
+        "g": "prohibet"
+      },
+      {
+        "g": "refugitque"
+      },
+      {
+        "g": "viriles."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.637",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quid"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "satyri,"
+      },
+      {
+        "g": "saltatibus"
+      },
+      {
+        "g": "apta"
+      },
+      {
+        "g": "iuventus,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.638",
+    "trans": "",
+    "words": [
+      {
+        "g": "fecere"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "pinu"
+      },
+      {
+        "g": "praecincti"
+      },
+      {
+        "g": "cornua"
+      },
+      {
+        "g": "Panes"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.639",
+    "trans": "",
+    "words": [
+      {
+        "g": "Silenusque,"
+      },
+      {
+        "g": "suis"
+      },
+      {
+        "g": "semper"
+      },
+      {
+        "g": "iuvenalior"
+      },
+      {
+        "g": "annis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.640",
+    "trans": "",
+    "words": [
+      {
+        "g": "quique"
+      },
+      {
+        "g": "deus"
+      },
+      {
+        "g": "fures"
+      },
+      {
+        "g": "vel"
+      },
+      {
+        "g": "falce"
+      },
+      {
+        "g": "vel"
+      },
+      {
+        "g": "inguine"
+      },
+      {
+        "g": "terret,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.641",
+    "trans": "",
+    "words": [
+      {
+        "g": "ut"
+      },
+      {
+        "g": "poterentur"
+      },
+      {
+        "g": "ea?"
+      },
+      {
+        "g": "Sed"
+      },
+      {
+        "g": "enim"
+      },
+      {
+        "g": "superabat"
+      },
+      {
+        "g": "amando"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.642",
+    "trans": "",
+    "words": [
+      {
+        "g": "hos"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "Vertumnus"
+      },
+      {
+        "g": "neque"
+      },
+      {
+        "g": "erat"
+      },
+      {
+        "g": "felicior"
+      },
+      {
+        "g": "illis."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.643",
+    "trans": "",
+    "words": [
+      {
+        "g": "O"
+      },
+      {
+        "g": "quotiens"
+      },
+      {
+        "g": "habitu"
+      },
+      {
+        "g": "duri"
+      },
+      {
+        "g": "messoris"
+      },
+      {
+        "g": "aristas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.644",
+    "trans": "",
+    "words": [
+      {
+        "g": "corbe"
+      },
+      {
+        "g": "tulit"
+      },
+      {
+        "g": "verique"
+      },
+      {
+        "g": "fuit"
+      },
+      {
+        "g": "messoris"
+      },
+      {
+        "g": "imago!"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.645",
+    "trans": "",
+    "words": [
+      {
+        "g": "Tempora"
+      },
+      {
+        "g": "saepe"
+      },
+      {
+        "g": "gerens"
+      },
+      {
+        "g": "faeno"
+      },
+      {
+        "g": "religata"
+      },
+      {
+        "g": "recenti"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.646",
+    "trans": "",
+    "words": [
+      {
+        "g": "desectum"
+      },
+      {
+        "g": "poterat"
+      },
+      {
+        "g": "gramen"
+      },
+      {
+        "g": "versasse"
+      },
+      {
+        "g": "videri;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.647",
+    "trans": "",
+    "words": [
+      {
+        "g": "saepe"
+      },
+      {
+        "g": "manu"
+      },
+      {
+        "g": "stimulos"
+      },
+      {
+        "g": "rigida"
+      },
+      {
+        "g": "portabat,"
+      },
+      {
+        "g": "ut"
+      },
+      {
+        "g": "illum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.648",
+    "trans": "",
+    "words": [
+      {
+        "g": "iurasses"
+      },
+      {
+        "g": "fessos"
+      },
+      {
+        "g": "modo"
+      },
+      {
+        "g": "disiunxisse"
+      },
+      {
+        "g": "iuvencos."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.649",
+    "trans": "",
+    "words": [
+      {
+        "g": "Falce"
+      },
+      {
+        "g": "data"
+      },
+      {
+        "g": "frondator"
+      },
+      {
+        "g": "erat"
+      },
+      {
+        "g": "vitisque"
+      },
+      {
+        "g": "putator;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.650",
+    "trans": "",
+    "words": [
+      {
+        "g": "induerat"
+      },
+      {
+        "g": "scalas:"
+      },
+      {
+        "g": "lecturum"
+      },
+      {
+        "g": "poma"
+      },
+      {
+        "g": "putares;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.651",
+    "trans": "",
+    "words": [
+      {
+        "g": "miles"
+      },
+      {
+        "g": "erat"
+      },
+      {
+        "g": "gladio,"
+      },
+      {
+        "g": "piscator"
+      },
+      {
+        "g": "harundine"
+      },
+      {
+        "g": "sumpta."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.652",
+    "trans": "",
+    "words": [
+      {
+        "g": "Denique"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "multas"
+      },
+      {
+        "g": "aditum"
+      },
+      {
+        "g": "sibi"
+      },
+      {
+        "g": "saepe"
+      },
+      {
+        "g": "figuras"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.653",
+    "trans": "",
+    "words": [
+      {
+        "g": "repperit,"
+      },
+      {
+        "g": "ut"
+      },
+      {
+        "g": "caperet"
+      },
+      {
+        "g": "spectatae"
+      },
+      {
+        "g": "gaudia"
+      },
+      {
+        "g": "formae."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.654",
+    "trans": "",
+    "words": [
+      {
+        "g": "Ille"
+      },
+      {
+        "g": "etiam"
+      },
+      {
+        "g": "picta"
+      },
+      {
+        "g": "redimitus"
+      },
+      {
+        "g": "tempora"
+      },
+      {
+        "g": "mitra,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.655",
+    "trans": "",
+    "words": [
+      {
+        "g": "innitens"
+      },
+      {
+        "g": "baculo,"
+      },
+      {
+        "g": "positis"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "tempora"
+      },
+      {
+        "g": "canis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.656",
+    "trans": "",
+    "words": [
+      {
+        "g": "adsimulavit"
+      },
+      {
+        "g": "anum"
+      },
+      {
+        "g": "cultosque"
+      },
+      {
+        "g": "intravit"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "hortos"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.657",
+    "trans": "",
+    "words": [
+      {
+        "g": "pomaque"
+      },
+      {
+        "g": "mirata"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "“tanto”"
+      },
+      {
+        "g": "que"
+      },
+      {
+        "g": "“potentior!”"
+      },
+      {
+        "g": "inquit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.658",
+    "trans": "",
+    "words": [
+      {
+        "g": "paucaque"
+      },
+      {
+        "g": "laudatae"
+      },
+      {
+        "g": "dedit"
+      },
+      {
+        "g": "oscula,"
+      },
+      {
+        "g": "qualia"
+      },
+      {
+        "g": "numquam"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.659",
+    "trans": "",
+    "words": [
+      {
+        "g": "vera"
+      },
+      {
+        "g": "dedisset"
+      },
+      {
+        "g": "anus,"
+      },
+      {
+        "g": "glaebaque"
+      },
+      {
+        "g": "incurva"
+      },
+      {
+        "g": "resedit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.660",
+    "trans": "",
+    "words": [
+      {
+        "g": "suspiciens"
+      },
+      {
+        "g": "pandos"
+      },
+      {
+        "g": "autumni"
+      },
+      {
+        "g": "pondere"
+      },
+      {
+        "g": "ramos."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.661",
+    "trans": "",
+    "words": [
+      {
+        "g": "Ulmus"
+      },
+      {
+        "g": "erat"
+      },
+      {
+        "g": "contra"
+      },
+      {
+        "g": "speciosa"
+      },
+      {
+        "g": "nitentibus"
+      },
+      {
+        "g": "uvis:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.662",
+    "trans": "",
+    "words": [
+      {
+        "g": "quam"
+      },
+      {
+        "g": "socia"
+      },
+      {
+        "g": "postquam"
+      },
+      {
+        "g": "pariter"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "vite"
+      },
+      {
+        "g": "probavit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.663",
+    "trans": "",
+    "words": [
+      {
+        "g": "“at"
+      },
+      {
+        "g": "si"
+      },
+      {
+        "g": "staret”"
+      },
+      {
+        "g": "ait"
+      },
+      {
+        "g": "“caelebs"
+      },
+      {
+        "g": "sine"
+      },
+      {
+        "g": "palmite"
+      },
+      {
+        "g": "truncus,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.664",
+    "trans": "",
+    "words": [
+      {
+        "g": "nil"
+      },
+      {
+        "g": "praeter"
+      },
+      {
+        "g": "frondes,"
+      },
+      {
+        "g": "quare"
+      },
+      {
+        "g": "peteretur,"
+      },
+      {
+        "g": "haberet;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.665",
+    "trans": "",
+    "words": [
+      {
+        "g": "haec"
+      },
+      {
+        "g": "quoque,"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "iuncta"
+      },
+      {
+        "g": "est,"
+      },
+      {
+        "g": "vitis"
+      },
+      {
+        "g": "requiescit"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "illo:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.666",
+    "trans": "",
+    "words": [
+      {
+        "g": "si"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "nupta"
+      },
+      {
+        "g": "foret,"
+      },
+      {
+        "g": "terrae"
+      },
+      {
+        "g": "acclinata"
+      },
+      {
+        "g": "iaceret."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.667",
+    "trans": "",
+    "words": [
+      {
+        "g": "Tu"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "exemplo"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "tangeris"
+      },
+      {
+        "g": "arboris"
+      },
+      {
+        "g": "huius"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.668",
+    "trans": "",
+    "words": [
+      {
+        "g": "concubitusque"
+      },
+      {
+        "g": "fugis"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "te"
+      },
+      {
+        "g": "coniungere"
+      },
+      {
+        "g": "curas."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.669",
+    "trans": "",
+    "words": [
+      {
+        "g": "Atque"
+      },
+      {
+        "g": "utinam"
+      },
+      {
+        "g": "velles!"
+      },
+      {
+        "g": "Helene"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "pluribus"
+      },
+      {
+        "g": "esset"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.670",
+    "trans": "",
+    "words": [
+      {
+        "g": "sollicitata"
+      },
+      {
+        "g": "procis"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "Lapitheia"
+      },
+      {
+        "g": "movit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.671",
+    "trans": "",
+    "words": [
+      {
+        "g": "proelia"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "coniunx"
+      },
+      {
+        "g": "nimium"
+      },
+      {
+        "g": "tardantis"
+      },
+      {
+        "g": "Ulixei."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.672",
+    "trans": "",
+    "words": [
+      {
+        "g": "Nunc"
+      },
+      {
+        "g": "quoque,"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "fugias"
+      },
+      {
+        "g": "averserisque"
+      },
+      {
+        "g": "petentes,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.673",
+    "trans": "",
+    "words": [
+      {
+        "g": "mille"
+      },
+      {
+        "g": "viri"
+      },
+      {
+        "g": "cupiunt"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "semideique"
+      },
+      {
+        "g": "deique"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.674",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "quaecumque"
+      },
+      {
+        "g": "tenent"
+      },
+      {
+        "g": "Albanos"
+      },
+      {
+        "g": "numina"
+      },
+      {
+        "g": "montes."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.675",
+    "trans": "",
+    "words": [
+      {
+        "g": "Sed"
+      },
+      {
+        "g": "tu,"
+      },
+      {
+        "g": "si"
+      },
+      {
+        "g": "sapies,"
+      },
+      {
+        "g": "si"
+      },
+      {
+        "g": "te"
+      },
+      {
+        "g": "bene"
+      },
+      {
+        "g": "iungere"
+      },
+      {
+        "g": "anumque"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.676",
+    "trans": "",
+    "words": [
+      {
+        "g": "hanc"
+      },
+      {
+        "g": "audire"
+      },
+      {
+        "g": "voles,"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "te"
+      },
+      {
+        "g": "plus"
+      },
+      {
+        "g": "omnibus"
+      },
+      {
+        "g": "illis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.677",
+    "trans": "",
+    "words": [
+      {
+        "g": "plus"
+      },
+      {
+        "g": "quam"
+      },
+      {
+        "g": "credis,"
+      },
+      {
+        "g": "amo,"
+      },
+      {
+        "g": "vulgares"
+      },
+      {
+        "g": "reice"
+      },
+      {
+        "g": "taedas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.678",
+    "trans": "",
+    "words": [
+      {
+        "g": "Vertumnumque"
+      },
+      {
+        "g": "tori"
+      },
+      {
+        "g": "socium"
+      },
+      {
+        "g": "tibi"
+      },
+      {
+        "g": "selige!"
+      },
+      {
+        "g": "pro"
+      },
+      {
+        "g": "quo"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.679",
+    "trans": "",
+    "words": [
+      {
+        "g": "me"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "pignus"
+      },
+      {
+        "g": "habes"
+      },
+      {
+        "g": "(neque"
+      },
+      {
+        "g": "enim"
+      },
+      {
+        "g": "sibi"
+      },
+      {
+        "g": "notior"
+      },
+      {
+        "g": "ille"
+      },
+      {
+        "g": "est,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.680",
+    "trans": "",
+    "words": [
+      {
+        "g": "quam"
+      },
+      {
+        "g": "mihi);"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "passim"
+      },
+      {
+        "g": "toto"
+      },
+      {
+        "g": "vagus"
+      },
+      {
+        "g": "errat"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "orbe:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.681",
+    "trans": "",
+    "words": [
+      {
+        "g": "haec"
+      },
+      {
+        "g": "loca"
+      },
+      {
+        "g": "magna"
+      },
+      {
+        "g": "colit;"
+      },
+      {
+        "g": "nec,"
+      },
+      {
+        "g": "uti"
+      },
+      {
+        "g": "pars"
+      },
+      {
+        "g": "magna"
+      },
+      {
+        "g": "procorum,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.682",
+    "trans": "",
+    "words": [
+      {
+        "g": "quam"
+      },
+      {
+        "g": "modo"
+      },
+      {
+        "g": "vidit,"
+      },
+      {
+        "g": "amat:"
+      },
+      {
+        "g": "tu"
+      },
+      {
+        "g": "primus"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "ultimus"
+      },
+      {
+        "g": "illi"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.683",
+    "trans": "",
+    "words": [
+      {
+        "g": "ardor"
+      },
+      {
+        "g": "eris,"
+      },
+      {
+        "g": "solique"
+      },
+      {
+        "g": "suos"
+      },
+      {
+        "g": "tibi"
+      },
+      {
+        "g": "devovet"
+      },
+      {
+        "g": "annos."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.684",
+    "trans": "",
+    "words": [
+      {
+        "g": "Adde,"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "iuvenis,"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "naturale"
+      },
+      {
+        "g": "decoris"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.685",
+    "trans": "",
+    "words": [
+      {
+        "g": "munus"
+      },
+      {
+        "g": "habet"
+      },
+      {
+        "g": "formasque"
+      },
+      {
+        "g": "apte"
+      },
+      {
+        "g": "fingetur"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "omnes,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.686",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "erit"
+      },
+      {
+        "g": "iussus,"
+      },
+      {
+        "g": "iubeas"
+      },
+      {
+        "g": "licet"
+      },
+      {
+        "g": "omnia,"
+      },
+      {
+        "g": "fiet."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.687",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quid"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "amatis"
+      },
+      {
+        "g": "idem?"
+      },
+      {
+        "g": "quod,"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "tibi"
+      },
+      {
+        "g": "poma"
+      },
+      {
+        "g": "coluntur,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.688",
+    "trans": "",
+    "words": [
+      {
+        "g": "primus"
+      },
+      {
+        "g": "habet"
+      },
+      {
+        "g": "laetaque"
+      },
+      {
+        "g": "tenet"
+      },
+      {
+        "g": "tua"
+      },
+      {
+        "g": "munera"
+      },
+      {
+        "g": "dextra?"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.689",
+    "trans": "",
+    "words": [
+      {
+        "g": "Sed"
+      },
+      {
+        "g": "neque"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "fetus"
+      },
+      {
+        "g": "desiderat"
+      },
+      {
+        "g": "arbore"
+      },
+      {
+        "g": "demptos,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.690",
+    "trans": "",
+    "words": [
+      {
+        "g": "nec,"
+      },
+      {
+        "g": "quas"
+      },
+      {
+        "g": "hortus"
+      },
+      {
+        "g": "alit,"
+      },
+      {
+        "g": "cum"
+      },
+      {
+        "g": "sucis"
+      },
+      {
+        "g": "mitibus"
+      },
+      {
+        "g": "herbas,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.691",
+    "trans": "",
+    "words": [
+      {
+        "g": "nec"
+      },
+      {
+        "g": "quicquam,"
+      },
+      {
+        "g": "nisi"
+      },
+      {
+        "g": "te;"
+      },
+      {
+        "g": "miserere"
+      },
+      {
+        "g": "ardentis"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "ipsum,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.692",
+    "trans": "",
+    "words": [
+      {
+        "g": "quod"
+      },
+      {
+        "g": "petit,"
+      },
+      {
+        "g": "ore"
+      },
+      {
+        "g": "meo"
+      },
+      {
+        "g": "praesentem"
+      },
+      {
+        "g": "crede"
+      },
+      {
+        "g": "precari"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.693",
+    "trans": "",
+    "words": [
+      {
+        "g": "ultoresque"
+      },
+      {
+        "g": "deos"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "pectora"
+      },
+      {
+        "g": "dura"
+      },
+      {
+        "g": "perosam"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.694",
+    "trans": "",
+    "words": [
+      {
+        "g": "Idalien"
+      },
+      {
+        "g": "memoremque"
+      },
+      {
+        "g": "time"
+      },
+      {
+        "g": "Rhamnusidis"
+      },
+      {
+        "g": "iram!"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.695",
+    "trans": "",
+    "words": [
+      {
+        "g": "Quoque"
+      },
+      {
+        "g": "magis"
+      },
+      {
+        "g": "timeas"
+      },
+      {
+        "g": "(etenim"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "multa"
+      },
+      {
+        "g": "vetustas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.696",
+    "trans": "",
+    "words": [
+      {
+        "g": "scire"
+      },
+      {
+        "g": "dedit),"
+      },
+      {
+        "g": "referam"
+      },
+      {
+        "g": "tota"
+      },
+      {
+        "g": "notissima"
+      },
+      {
+        "g": "Cypro"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.697",
+    "trans": "",
+    "words": [
+      {
+        "g": "facta,"
+      },
+      {
+        "g": "quibus"
+      },
+      {
+        "g": "flecti"
+      },
+      {
+        "g": "facile"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "mitescere"
+      },
+      {
+        "g": "possis."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.698",
+    "trans": "",
+    "words": [
+      {
+        "g": "Viderat"
+      },
+      {
+        "g": "a"
+      },
+      {
+        "g": "veteris"
+      },
+      {
+        "g": "generosam"
+      },
+      {
+        "g": "sanguine"
+      },
+      {
+        "g": "Teucri"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.699",
+    "trans": "",
+    "words": [
+      {
+        "g": "Iphis"
+      },
+      {
+        "g": "Anaxareten,"
+      },
+      {
+        "g": "humili"
+      },
+      {
+        "g": "de"
+      },
+      {
+        "g": "stirpe"
+      },
+      {
+        "g": "creatus,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.700",
+    "trans": "",
+    "words": [
+      {
+        "g": "viderat"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "totis"
+      },
+      {
+        "g": "perceperat"
+      },
+      {
+        "g": "ossibus"
+      },
+      {
+        "g": "aestum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.701",
+    "trans": "",
+    "words": [
+      {
+        "g": "luctatusque"
+      },
+      {
+        "g": "diu,"
+      },
+      {
+        "g": "postquam"
+      },
+      {
+        "g": "ratione"
+      },
+      {
+        "g": "furorem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.702",
+    "trans": "",
+    "words": [
+      {
+        "g": "vincere"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "potuit,"
+      },
+      {
+        "g": "supplex"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "limina"
+      },
+      {
+        "g": "venit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.703",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "modo"
+      },
+      {
+        "g": "nutrici"
+      },
+      {
+        "g": "miserum"
+      },
+      {
+        "g": "confessus"
+      },
+      {
+        "g": "amorem,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.704",
+    "trans": "",
+    "words": [
+      {
+        "g": "ne"
+      },
+      {
+        "g": "sibi"
+      },
+      {
+        "g": "dura"
+      },
+      {
+        "g": "foret,"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "spes"
+      },
+      {
+        "g": "oravit"
+      },
+      {
+        "g": "alumnae,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.705",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "modo"
+      },
+      {
+        "g": "de"
+      },
+      {
+        "g": "multis"
+      },
+      {
+        "g": "blanditus"
+      },
+      {
+        "g": "cuique"
+      },
+      {
+        "g": "ministris"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.706",
+    "trans": "",
+    "words": [
+      {
+        "g": "sollicita"
+      },
+      {
+        "g": "petiit"
+      },
+      {
+        "g": "propensum"
+      },
+      {
+        "g": "voce"
+      },
+      {
+        "g": "favorem;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.707",
+    "trans": "",
+    "words": [
+      {
+        "g": "saepe"
+      },
+      {
+        "g": "ferenda"
+      },
+      {
+        "g": "dedit"
+      },
+      {
+        "g": "blandis"
+      },
+      {
+        "g": "sua"
+      },
+      {
+        "g": "verba"
+      },
+      {
+        "g": "tabellis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.708",
+    "trans": "",
+    "words": [
+      {
+        "g": "interdum"
+      },
+      {
+        "g": "madidas"
+      },
+      {
+        "g": "lacrimarum"
+      },
+      {
+        "g": "rore"
+      },
+      {
+        "g": "coronas"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.709",
+    "trans": "",
+    "words": [
+      {
+        "g": "postibus"
+      },
+      {
+        "g": "intendit"
+      },
+      {
+        "g": "posuitque"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "limine"
+      },
+      {
+        "g": "duro"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.710",
+    "trans": "",
+    "words": [
+      {
+        "g": "molle"
+      },
+      {
+        "g": "latus"
+      },
+      {
+        "g": "tristisque"
+      },
+      {
+        "g": "serae"
+      },
+      {
+        "g": "convicia"
+      },
+      {
+        "g": "fecit."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.711",
+    "trans": "",
+    "words": [
+      {
+        "g": "Saevior"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "freto"
+      },
+      {
+        "g": "surgente"
+      },
+      {
+        "g": "cadentibus"
+      },
+      {
+        "g": "Haedis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.712",
+    "trans": "",
+    "words": [
+      {
+        "g": "durior"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "ferro,"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "Noricus"
+      },
+      {
+        "g": "excoquit"
+      },
+      {
+        "g": "ignis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.713",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "saxo,"
+      },
+      {
+        "g": "quod"
+      },
+      {
+        "g": "adhuc"
+      },
+      {
+        "g": "vivum"
+      },
+      {
+        "g": "radice"
+      },
+      {
+        "g": "tenetur,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.714",
+    "trans": "",
+    "words": [
+      {
+        "g": "spernit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "inridet"
+      },
+      {
+        "g": "factisque"
+      },
+      {
+        "g": "inmitibus"
+      },
+      {
+        "g": "addit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.715",
+    "trans": "",
+    "words": [
+      {
+        "g": "verba"
+      },
+      {
+        "g": "superba"
+      },
+      {
+        "g": "ferox"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "spe"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "fraudat"
+      },
+      {
+        "g": "amantem."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.716",
+    "trans": "",
+    "words": [
+      {
+        "g": "Non"
+      },
+      {
+        "g": "tulit"
+      },
+      {
+        "g": "impatiens"
+      },
+      {
+        "g": "longi"
+      },
+      {
+        "g": "tormenta"
+      },
+      {
+        "g": "doloris"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.717",
+    "trans": "",
+    "words": [
+      {
+        "g": "Iphis"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "ante"
+      },
+      {
+        "g": "fores"
+      },
+      {
+        "g": "haec"
+      },
+      {
+        "g": "verba"
+      },
+      {
+        "g": "novissima"
+      },
+      {
+        "g": "dixit:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.718",
+    "trans": "",
+    "words": [
+      {
+        "g": "“Vincis,"
+      },
+      {
+        "g": "Anaxarete,"
+      },
+      {
+        "g": "neque"
+      },
+      {
+        "g": "erunt"
+      },
+      {
+        "g": "tibi"
+      },
+      {
+        "g": "taedia"
+      },
+      {
+        "g": "tandem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.719",
+    "trans": "",
+    "words": [
+      {
+        "g": "ulla"
+      },
+      {
+        "g": "ferenda"
+      },
+      {
+        "g": "mei:"
+      },
+      {
+        "g": "laetos"
+      },
+      {
+        "g": "molire"
+      },
+      {
+        "g": "triumphos"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.720",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "Paeana"
+      },
+      {
+        "g": "voca"
+      },
+      {
+        "g": "nitidaque"
+      },
+      {
+        "g": "incingere"
+      },
+      {
+        "g": "lauru!"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.721",
+    "trans": "",
+    "words": [
+      {
+        "g": "Vincis"
+      },
+      {
+        "g": "enim,"
+      },
+      {
+        "g": "moriorque"
+      },
+      {
+        "g": "libens:"
+      },
+      {
+        "g": "age,"
+      },
+      {
+        "g": "ferrea,"
+      },
+      {
+        "g": "gaude!"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.722",
+    "trans": "",
+    "words": [
+      {
+        "g": "Certe"
+      },
+      {
+        "g": "aliquid"
+      },
+      {
+        "g": "laudare"
+      },
+      {
+        "g": "mei"
+      },
+      {
+        "g": "cogeris"
+      },
+      {
+        "g": "amoris,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.724",
+    "trans": "",
+    "words": [
+      {
+        "g": "Non"
+      },
+      {
+        "g": "tamen"
+      },
+      {
+        "g": "ante"
+      },
+      {
+        "g": "tui"
+      },
+      {
+        "g": "curam"
+      },
+      {
+        "g": "fugisse"
+      },
+      {
+        "g": "memento,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.725",
+    "trans": "",
+    "words": [
+      {
+        "g": "quam"
+      },
+      {
+        "g": "vitam,"
+      },
+      {
+        "g": "geminaque"
+      },
+      {
+        "g": "simul"
+      },
+      {
+        "g": "mihi"
+      },
+      {
+        "g": "luce"
+      },
+      {
+        "g": "carendum"
+      },
+      {
+        "g": "est."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.726",
+    "trans": "",
+    "words": [
+      {
+        "g": "Nec"
+      },
+      {
+        "g": "tibi"
+      },
+      {
+        "g": "fama"
+      },
+      {
+        "g": "mei"
+      },
+      {
+        "g": "ventura"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "nuntia"
+      },
+      {
+        "g": "leti:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.727",
+    "trans": "",
+    "words": [
+      {
+        "g": "ipse"
+      },
+      {
+        "g": "ego,"
+      },
+      {
+        "g": "ne"
+      },
+      {
+        "g": "dubites,"
+      },
+      {
+        "g": "adero"
+      },
+      {
+        "g": "praesensque"
+      },
+      {
+        "g": "videbor,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.728",
+    "trans": "",
+    "words": [
+      {
+        "g": "corpore"
+      },
+      {
+        "g": "ut"
+      },
+      {
+        "g": "exanimi"
+      },
+      {
+        "g": "crudelia"
+      },
+      {
+        "g": "lumina"
+      },
+      {
+        "g": "pascas."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.729",
+    "trans": "",
+    "words": [
+      {
+        "g": "Si"
+      },
+      {
+        "g": "tamen,"
+      },
+      {
+        "g": "o"
+      },
+      {
+        "g": "superi,"
+      },
+      {
+        "g": "mortalia"
+      },
+      {
+        "g": "facta"
+      },
+      {
+        "g": "videtis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.730",
+    "trans": "",
+    "words": [
+      {
+        "g": "este"
+      },
+      {
+        "g": "mei"
+      },
+      {
+        "g": "memores"
+      },
+      {
+        "g": "(nihil"
+      },
+      {
+        "g": "ultra"
+      },
+      {
+        "g": "lingua"
+      },
+      {
+        "g": "precari"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.731",
+    "trans": "",
+    "words": [
+      {
+        "g": "sustinet)"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "longo"
+      },
+      {
+        "g": "facite"
+      },
+      {
+        "g": "ut"
+      },
+      {
+        "g": "narremur"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "aevo,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.732",
+    "trans": "",
+    "words": [
+      {
+        "g": "et,"
+      },
+      {
+        "g": "quae"
+      },
+      {
+        "g": "dempsistis"
+      },
+      {
+        "g": "vitae,"
+      },
+      {
+        "g": "date"
+      },
+      {
+        "g": "tempora"
+      },
+      {
+        "g": "famae!”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.733",
+    "trans": "",
+    "words": [
+      {
+        "g": "Dixit,"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "postes"
+      },
+      {
+        "g": "ornatos"
+      },
+      {
+        "g": "saepe"
+      },
+      {
+        "g": "coronis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.734",
+    "trans": "",
+    "words": [
+      {
+        "g": "umentes"
+      },
+      {
+        "g": "oculos"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "pallida"
+      },
+      {
+        "g": "bracchia"
+      },
+      {
+        "g": "tollens,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.735",
+    "trans": "",
+    "words": [
+      {
+        "g": "cum"
+      },
+      {
+        "g": "foribus"
+      },
+      {
+        "g": "laquei"
+      },
+      {
+        "g": "religaret"
+      },
+      {
+        "g": "vincula"
+      },
+      {
+        "g": "summis,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.736",
+    "trans": "",
+    "words": [
+      {
+        "g": "“haec"
+      },
+      {
+        "g": "tibi"
+      },
+      {
+        "g": "serta"
+      },
+      {
+        "g": "placent,"
+      },
+      {
+        "g": "crudelis"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "impia?”"
+      },
+      {
+        "g": "dixit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.737",
+    "trans": "",
+    "words": [
+      {
+        "g": "inseruitque"
+      },
+      {
+        "g": "caput,"
+      },
+      {
+        "g": "sed"
+      },
+      {
+        "g": "tum"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "versus"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "illam,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.738",
+    "trans": "",
+    "words": [
+      {
+        "g": "atque"
+      },
+      {
+        "g": "onus"
+      },
+      {
+        "g": "infelix"
+      },
+      {
+        "g": "elisa"
+      },
+      {
+        "g": "fauce"
+      },
+      {
+        "g": "pependit."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.739",
+    "trans": "",
+    "words": [
+      {
+        "g": "Icta"
+      },
+      {
+        "g": "pedum"
+      },
+      {
+        "g": "motu"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "adapertaque"
+      },
+      {
+        "g": "ianua"
+      },
+      {
+        "g": "factum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.741",
+    "trans": "",
+    "words": [
+      {
+        "g": "prodidit."
+      },
+      {
+        "g": "Exclamant"
+      },
+      {
+        "g": "famuli"
+      },
+      {
+        "g": "frustraque"
+      },
+      {
+        "g": "levatum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.742",
+    "trans": "",
+    "words": [
+      {
+        "g": "(nam"
+      },
+      {
+        "g": "pater"
+      },
+      {
+        "g": "occiderat)"
+      },
+      {
+        "g": "referunt"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "limina"
+      },
+      {
+        "g": "matris;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.743",
+    "trans": "",
+    "words": [
+      {
+        "g": "accipit"
+      },
+      {
+        "g": "illa"
+      },
+      {
+        "g": "sinu"
+      },
+      {
+        "g": "complexaque"
+      },
+      {
+        "g": "frigida"
+      },
+      {
+        "g": "nati"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.744",
+    "trans": "",
+    "words": [
+      {
+        "g": "membra"
+      },
+      {
+        "g": "sui"
+      },
+      {
+        "g": "postquam"
+      },
+      {
+        "g": "miserarum"
+      },
+      {
+        "g": "verba"
+      },
+      {
+        "g": "parentum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.745",
+    "trans": "",
+    "words": [
+      {
+        "g": "edidit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "matrum"
+      },
+      {
+        "g": "miserarum"
+      },
+      {
+        "g": "facta"
+      },
+      {
+        "g": "peregit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.746",
+    "trans": "",
+    "words": [
+      {
+        "g": "funera"
+      },
+      {
+        "g": "ducebat"
+      },
+      {
+        "g": "mediam"
+      },
+      {
+        "g": "lacrimosa"
+      },
+      {
+        "g": "per"
+      },
+      {
+        "g": "urbem"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.747",
+    "trans": "",
+    "words": [
+      {
+        "g": "luridaque"
+      },
+      {
+        "g": "arsuro"
+      },
+      {
+        "g": "portabat"
+      },
+      {
+        "g": "membra"
+      },
+      {
+        "g": "feretro."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.748",
+    "trans": "",
+    "words": [
+      {
+        "g": "Forte"
+      },
+      {
+        "g": "viae"
+      },
+      {
+        "g": "vicina"
+      },
+      {
+        "g": "domus,"
+      },
+      {
+        "g": "qua"
+      },
+      {
+        "g": "flebilis"
+      },
+      {
+        "g": "ibat"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.749",
+    "trans": "",
+    "words": [
+      {
+        "g": "pompa,"
+      },
+      {
+        "g": "fuit,"
+      },
+      {
+        "g": "duraeque"
+      },
+      {
+        "g": "sonus"
+      },
+      {
+        "g": "plangoris"
+      },
+      {
+        "g": "ad"
+      },
+      {
+        "g": "aures"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.750",
+    "trans": "",
+    "words": [
+      {
+        "g": "venit"
+      },
+      {
+        "g": "Anaxaretae,"
+      },
+      {
+        "g": "quam"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "deus"
+      },
+      {
+        "g": "ultor"
+      },
+      {
+        "g": "agebat:"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.751",
+    "trans": "",
+    "words": [
+      {
+        "g": "mota"
+      },
+      {
+        "g": "“tamen"
+      },
+      {
+        "g": "videamus”"
+      },
+      {
+        "g": "ait"
+      },
+      {
+        "g": "“miserabile"
+      },
+      {
+        "g": "funus”"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.752",
+    "trans": "",
+    "words": [
+      {
+        "g": "et"
+      },
+      {
+        "g": "patulis"
+      },
+      {
+        "g": "iniit"
+      },
+      {
+        "g": "tectum"
+      },
+      {
+        "g": "sublime"
+      },
+      {
+        "g": "fenestris;"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.753",
+    "trans": "",
+    "words": [
+      {
+        "g": "vixque"
+      },
+      {
+        "g": "bene"
+      },
+      {
+        "g": "impositum"
+      },
+      {
+        "g": "lecto"
+      },
+      {
+        "g": "prospexerat"
+      },
+      {
+        "g": "Iphin,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.754",
+    "trans": "",
+    "words": [
+      {
+        "g": "deriguere"
+      },
+      {
+        "g": "oculi,"
+      },
+      {
+        "g": "calidusque"
+      },
+      {
+        "g": "e"
+      },
+      {
+        "g": "corpore"
+      },
+      {
+        "g": "sanguis"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.755",
+    "trans": "",
+    "words": [
+      {
+        "g": "inducto"
+      },
+      {
+        "g": "pallore"
+      },
+      {
+        "g": "fugit,"
+      },
+      {
+        "g": "conataque"
+      },
+      {
+        "g": "retro"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.756",
+    "trans": "",
+    "words": [
+      {
+        "g": "ferre"
+      },
+      {
+        "g": "pedes"
+      },
+      {
+        "g": "haesit,"
+      },
+      {
+        "g": "conata"
+      },
+      {
+        "g": "avertere"
+      },
+      {
+        "g": "vultus"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.757",
+    "trans": "",
+    "words": [
+      {
+        "g": "hoc"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "potuit,"
+      },
+      {
+        "g": "paulatimque"
+      },
+      {
+        "g": "occupat"
+      },
+      {
+        "g": "artus,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.758",
+    "trans": "",
+    "words": [
+      {
+        "g": "quod"
+      },
+      {
+        "g": "fuit"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "duro"
+      },
+      {
+        "g": "iam"
+      },
+      {
+        "g": "pridem"
+      },
+      {
+        "g": "pectore,"
+      },
+      {
+        "g": "saxum."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.759",
+    "trans": "",
+    "words": [
+      {
+        "g": "Neve"
+      },
+      {
+        "g": "ea"
+      },
+      {
+        "g": "ficta"
+      },
+      {
+        "g": "putes,"
+      },
+      {
+        "g": "dominae"
+      },
+      {
+        "g": "sub"
+      },
+      {
+        "g": "imagine"
+      },
+      {
+        "g": "signum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.760",
+    "trans": "",
+    "words": [
+      {
+        "g": "servat"
+      },
+      {
+        "g": "adhuc"
+      },
+      {
+        "g": "Salamis:"
+      },
+      {
+        "g": "Veneris"
+      },
+      {
+        "g": "quoque"
+      },
+      {
+        "g": "nomine"
+      },
+      {
+        "g": "templum"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.761",
+    "trans": "",
+    "words": [
+      {
+        "g": "Prospicientis"
+      },
+      {
+        "g": "habet."
+      },
+      {
+        "g": "—"
+      },
+      {
+        "g": "Quorum"
+      },
+      {
+        "g": "memor,"
+      },
+      {
+        "g": "o"
+      },
+      {
+        "g": "mea,"
+      },
+      {
+        "g": "lentos"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.762",
+    "trans": "",
+    "words": [
+      {
+        "g": "pone,"
+      },
+      {
+        "g": "precor,"
+      },
+      {
+        "g": "fastus"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "amanti"
+      },
+      {
+        "g": "iungere,"
+      },
+      {
+        "g": "nymphe."
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.763",
+    "trans": "",
+    "words": [
+      {
+        "g": "Sic"
+      },
+      {
+        "g": "tibi"
+      },
+      {
+        "g": "nil"
+      },
+      {
+        "g": "vernum"
+      },
+      {
+        "g": "nascentia"
+      },
+      {
+        "g": "frigus"
+      },
+      {
+        "g": "adurat"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.764",
+    "trans": "",
+    "words": [
+      {
+        "g": "poma"
+      },
+      {
+        "g": "nec"
+      },
+      {
+        "g": "excutiant"
+      },
+      {
+        "g": "rapidi"
+      },
+      {
+        "g": "florentia"
+      },
+      {
+        "g": "venti!'"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.765",
+    "trans": "",
+    "words": [
+      {
+        "g": "Haec"
+      },
+      {
+        "g": "ubi"
+      },
+      {
+        "g": "nequiquam"
+      },
+      {
+        "g": "formae"
+      },
+      {
+        "g": "deus"
+      },
+      {
+        "g": "aptus"
+      },
+      {
+        "g": "anili"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.766",
+    "trans": "",
+    "words": [
+      {
+        "g": "edidit,"
+      },
+      {
+        "g": "in"
+      },
+      {
+        "g": "iuvenem"
+      },
+      {
+        "g": "rediit"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "anilia"
+      },
+      {
+        "g": "demit"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.767",
+    "trans": "",
+    "words": [
+      {
+        "g": "instrumenta"
+      },
+      {
+        "g": "sibi"
+      },
+      {
+        "g": "talisque"
+      },
+      {
+        "g": "apparuit"
+      },
+      {
+        "g": "illi,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.768",
+    "trans": "",
+    "words": [
+      {
+        "g": "qualis"
+      },
+      {
+        "g": "ubi"
+      },
+      {
+        "g": "oppositas"
+      },
+      {
+        "g": "nitidissima"
+      },
+      {
+        "g": "solis"
+      },
+      {
+        "g": "imago"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.769",
+    "trans": "",
+    "words": [
+      {
+        "g": "evicit"
+      },
+      {
+        "g": "nubes"
+      },
+      {
+        "g": "nullaque"
+      },
+      {
+        "g": "obstante"
+      },
+      {
+        "g": "reluxit,"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.770",
+    "trans": "",
+    "words": [
+      {
+        "g": "vimque"
+      },
+      {
+        "g": "parat:"
+      },
+      {
+        "g": "sed"
+      },
+      {
+        "g": "vi"
+      },
+      {
+        "g": "non"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "opus,"
+      },
+      {
+        "g": "inque"
+      },
+      {
+        "g": "figura"
+      }
+    ],
+    "plain": true
+  },
+  {
+    "ref": "Metamorphoses 14.771",
+    "trans": "",
+    "words": [
+      {
+        "g": "capta"
+      },
+      {
+        "g": "dei"
+      },
+      {
+        "g": "nymphe"
+      },
+      {
+        "g": "est"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "mutua"
+      },
+      {
+        "g": "vulnera"
+      },
+      {
+        "g": "sensit."
+      }
+    ],
+    "plain": true
   },
   {
     "ref": "Metamorphoses 14.772",
@@ -21487,7 +34929,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Iliades 781",
+    "ref": "Metamorphoses 14.781",
     "trans": "그럼에도 여신 스스로가 그곳을 열었으니",
     "textcrit": "사본전승상 786행과 787행의 순서에 관하여 일부 필사본 간 미세한 배열 차이가 존재하나, 편집본들은 현재의 구성을 정본으로 채택한다.",
     "words": [
@@ -21544,7 +34986,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Iliades 782",
+    "ref": "Metamorphoses 14.782",
     "trans": "사투르누스의 딸은 돌쩌귀를 돌리며 소리조차 내지 않았다.",
     "textcrit": "사본들 간에 cardine과 관련된 형용사 수식어의 미세한 이문이 있으나 의미 변화는 경미하다.",
     "words": [
@@ -21629,7 +35071,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Iliades 783",
+    "ref": "Metamorphoses 14.783",
     "trans": "오직 비너스만이 문짝의 빗장이 내려앉은 것을 알아차렸고",
     "textcrit": "사본에 따라 cecidisse와 관련된 어휘 배치가 미세하게 다르나 대의에는 변함이 없다.",
     "words": [
@@ -21702,7 +35144,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Iliades 784",
+    "ref": "Metamorphoses 14.784",
     "trans": "그곳은 닫혀 있었어야 했다, 신들의 행위를 무효로 돌리는 것이 허락되지 않는 한.",
     "textcrit": "789행과 790행에 걸쳐 문법적 구조가 복잡하게 얽혀 있어 편집본마다 구두점 위치에 미세한 논쟁이 존재한다.",
     "words": [
@@ -21798,7 +35240,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Iliades 785",
+    "ref": "Metamorphoses 14.785",
     "trans": "야누스의 성소가 인접해 있는 곳에 그것들이 자리를 잡고 있었다.",
     "textcrit": "Iano loca iuncta 테마는 오비디우스가 로마의 종교적 지리와 신화적 공간을 연결하는 전형적인 지형 묘사이다.",
     "words": [
@@ -21921,7 +35363,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 7.786",
+    "ref": "Metamorphoses 14.786",
     "trans": "아우소니아의 나이아드들은 차가운 샘물에서 흐르는 물과 함께 그를 맞아들였고,",
     "words": [
       {
@@ -21988,7 +35430,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 7.787",
+    "ref": "Metamorphoses 14.787",
     "trans": "그녀는 이들에게 도움을 청하였고, 요정들은 정의로운 청을 거절하지 않고",
     "words": [
       {
@@ -22083,7 +35525,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 7.788",
+    "ref": "Metamorphoses 14.788",
     "trans": "거절하지 않고 자신들의 샘에서 혈관과 물줄기를 쏟아내었다;",
     "words": [
       {
@@ -22151,7 +35593,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 7.789",
+    "ref": "Metamorphoses 14.789",
     "trans": "샘물들이 솟아났다; 그러나 아직 열려 있는 야누스의",
     "words": [
       {
@@ -22229,7 +35671,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Metamorphoses 7.790",
+    "ref": "Metamorphoses 14.790",
     "trans": "입구들은 열려 있지 않았으며, 물길이 길을 가로막고 있지도 않았다:",
     "words": [
       {
@@ -22330,7 +35772,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Statius Thebais 8.791",
+    "ref": "Metamorphoses 14.791",
     "trans": "흐리멍덩한 온천은 풍부한 유황 샘에 [그것들을] 제공하고,",
     "words": [
       {
@@ -22396,7 +35838,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Statius Thebais 8.792",
+    "ref": "Metamorphoses 14.792",
     "trans": "연기를 내뿜는 역청으로 속이 빈 맥동하는 정맥(물길)에 불을 지핀다.",
     "words": [
       {
@@ -22462,7 +35904,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Statius Thebais 8.793",
+    "ref": "Metamorphoses 14.793",
     "trans": "이 힘과 그 밖의 다른 힘으로 증기가 샘의 바닥까지 스며들었고,",
     "words": [
       {
@@ -22552,7 +35994,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Statius Thebais 8.794",
+    "ref": "Metamorphoses 14.794",
     "trans": "그리고 알프스의 추위에 감히 맞서던 물이여,",
     "words": [
       {
@@ -22642,7 +36084,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Statius Thebais 8.795",
+    "ref": "Metamorphoses 14.795",
     "trans": "너희는 불길 그 자체에도 굴복하지 않는구나!",
     "words": [
       {
@@ -22942,7 +36384,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
         "principalParts": "induo – induere – indui – indutum",
         "syntax": "LFG f-구조에서 indueret은 종속절의 PRED이며 [PRED 'induo<SUBJ, OBJ>', SUBJ [PRED 'miles'], OBJ [PRED 'arma']] 구조를 갖는다. 접속법 미완료시제(imperfect subjunctive)는 dum 접속사와 결합하여 동시성과 잠재적 상황을 나타낸다. 생성문법에서 C-T 복합체와 결합한 절 통사구조를 이룬다.",
         "background": "군사들이 급히 무기를 집어 들고 전열을 가추려던 긴박한 순간의 정황을 묘사한다.",
-        "etymology": "indu-(안으로)와 어원 미상의 -uere(입다, 두르다, cf. exuere)의 합성어이다. PIE 재구형 *du- 또는 *andh- 계통과의 관련성이 논의되며, de Vaan(EDL)은 형태론적 분석을 제공한다.",
+        "etymology": "indu-(안으로)와 어원 미상의 -uere(입다, 두르다, cf. exuere)의 합성어이다. PIE 재구형 *du- 또는 *andh- 계통과의 관련성이 논의되며, de Vaan(EDL)은 형태론적 분석을 제공한다."
       },
       {
         "g": "miles;",
@@ -23439,7 +36881,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Aeneis 1.806",
+    "ref": "Metamorphoses 14.806",
     "trans": "로마인이여, 너는 법을 세우려 하였으니, 투구 쓰신 마르스께서 이러한 말씀으로 아버지(유피테르)와 신들과 인간들의 부모에게 아뢰시되:",
     "words": [
       {
@@ -23517,7 +36959,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Aeneis 1.807",
+    "ref": "Metamorphoses 14.807",
     "trans": "이러한 말로 신들과 인간들의 부모에게 아뢰시되:",
     "words": [
       {
@@ -23583,7 +37025,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Aeneis 1.808",
+    "ref": "Metamorphoses 14.808",
     "trans": "“때가 이르렀나이다, 창조자 아버지시여, 위대한 기초 위에",
     "words": [
       {
@@ -23661,7 +37103,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Aeneis 1.809",
+    "ref": "Metamorphoses 14.809",
     "trans": "로마의 힘이 강성하고 오직 한 분의 통치자에 매달려 있사오니,",
     "words": [
       {
@@ -23763,7 +37205,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Aeneis 1.810",
+    "ref": "Metamorphoses 14.810",
     "trans": "보상을 (내게도, 가치 있는 내 손자에게도 약속되어 있었나이다!)",
     "words": [
       {
@@ -23841,7 +37283,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Aeneis 4.811",
+    "ref": "Metamorphoses 14.811",
     "trans": "그리고 토지들에서 거둬간 그를 하늘에 안치하소서.",
     "words": [
       {
@@ -23931,7 +37373,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Aeneis 4.812",
+    "ref": "Metamorphoses 14.812",
     "trans": "당신은 언젠가 신들의 평의회가 참석한 가운데 내게",
     "words": [
       {
@@ -24003,7 +37445,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Aeneis 4.813",
+    "ref": "Metamorphoses 14.813",
     "trans": "(내가 기억하고 또 기억하는 마음으로 경건한 말씀들을 기록해 두었기에)",
     "words": [
       {
@@ -24098,7 +37540,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Aeneis 4.814",
+    "ref": "Metamorphoses 14.814",
     "trans": "\"언젠가 네가 하늘의 푸른 곳으로 들어 올릴 이가 있으리라\"고",
     "words": [
       {
@@ -24204,7 +37646,7 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
-    "ref": "Ovid Metamorphoses 15.815",
+    "ref": "Metamorphoses 14.815",
     "trans": "너의 말들의 총합이 대단하기를!",
     "words": [
       {
@@ -26072,6 +39514,34 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
     ]
   },
   {
+    "ref": "Metamorphoses 14.837",
+    "trans": "",
+    "words": [
+      {
+        "g": "qui"
+      },
+      {
+        "g": "viret"
+      },
+      {
+        "g": "et"
+      },
+      {
+        "g": "templum"
+      },
+      {
+        "g": "Romani"
+      },
+      {
+        "g": "regis"
+      },
+      {
+        "g": "obumbrat.”"
+      }
+    ],
+    "plain": true
+  },
+  {
     "ref": "Metamorphoses 14.838",
     "trans": "\"그녀는 순종하며, 무지개를 닮은 반짝이는 호를 가로질러 땅으로 내려온 이리스를 명받은 말로 부른다.\"",
     "words": [
@@ -26232,6 +39702,28 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
         "etymology": "그리스어 Ἴρις(Iris, 무지개 및 여신 이름)에서 직접 유래한 외래 고유명사이다. 어원적으로 '무지개, 빛의 고리'를 뜻하며, 하늘에 찬란하게 펼쳐지는 광학적 현상과 신화적 인격신이 일치된 이름이다. 라틴어 시가 문학 속에서 고유의 고대 그리스 신화적 색채를 온전히 보존하며 수용되었고, 현대 영어의 iris(눈의 홍채, 붓꽃속 식물명) 및 무지개 관련 과학 용어의 어원이 되었다."
       }
     ]
+  },
+  {
+    "ref": "Metamorphoses 14.839",
+    "trans": "",
+    "words": [
+      {
+        "g": "Hersilien"
+      },
+      {
+        "g": "iussis"
+      },
+      {
+        "g": "compellat"
+      },
+      {
+        "g": "vocibus"
+      },
+      {
+        "g": "Iris."
+      }
+    ],
+    "plain": true
   },
   {
     "ref": "Metamorphoses 14.840",
@@ -27215,113 +40707,113 @@ window.__RAW_CHAPTER_DATA['data-linesMeta14'] = [
       }
     ]
   },
-{
-  "ref": "Metamorphoses 14.851",
-  "trans": "그녀는 (이름을) 바꾸어 호라라고 부르니, 그녀는 이제 퀴리누스와 결합한 여신이다.",
-  "words": [
-    {
-      "g": "mutat",
-      "pos": "동사",
-      "lemma": "muto, mutare, mutavi, mutatus",
-      "parse": "3rd.sg.pres.ind.act.",
-      "principalParts": "muto – mutare – mutavi – mutatus",
-      "gloss_kr": "바꾸다, 변경하다",
-      "gloss_en": "changes, alters",
-      "syntax": "LFG 관점에서 mutat은 주어와 목적어(nomen)를 논항으로 취하는 타동사 서술어로서 [PRED 'muto<SUBJ,OBJ>', SUBJ [PRED 'pro-drop'], OBJ [PRED 'nomen', CASE acc]]의 f-구조를 형성한다. 생성문법 관점에서 [TP [vP 주어 [v' mutat [VP nomen]]]]의 구조를 가지며, 역사적 현재시제를 통해 변신의 순간이 지닌 현장감을 부여한다.",
-      "background": "\"인간의 이름을 신성한 여신의 이름으로 바꾸어 부르는 결정적인 전환을 나타내며, 헤르실레가 지상의 정체성을 완전히 벗고 천상의 존재로 거듭나는 명명의 의식을 마무리한다.\"",
-      "etymology": "PIE 재구형 *mei-('바꾸다, 교환하다')에 기원하며, 산스크리트어 mithé 및 라틴어 communis와 동계어다. de Vaan(EDL)에 따르면 1변화 동사군으로 정착하여 변화와 교환을 뜻하는 어원의 어원이 되었다. 현대 영어의 'mutation' 및 로망스어군의 'mudar' 등에 온전한 흔적을 남겼다."
-    },
-    {
-      "g": "Horamque",
-      "pos": "명사",
-      "lemma": "Hora, Horae, f.",
-      "parse": "sg.acc.f.",
-      "gloss_kr": "호라를 (그리고 ~를)",
-      "gloss_en": "and Hora (as)",
-      "syntax": "LFG f-구조에서 Horam은 목적격보어로서 [PRED 'Hora', CASE acc, NUM sg, GEND f] 자질을 지니며, 접속사 -que에 의해 앞선 구와 통사적으로 결합한다. 생성문법적으로는 서술적 목적보어 구조 내에서 [VP mutat [OBJ nomen] [OC Horam]] 형태로 병합된다.",
-      "background": "\"헤르실레가 새롭게 부여받은 신격의 이름인 '호라(Hora)'를 가리키며, 시간 또는 계절의 여신이자 로물루스의 아내로서 영원히 함께 숭배되는 존재가 되었음을 선언한다.\"",
-      "etymology": "그리스어 ὥρα와 어원을 같이하는 고유명사적 전용이다. Chantraine 및 de Vaan에 따르면 PIE 재구형 *yeh₁-('년, 계절')에서 유래했다. 현대 영어의 'hour' 및 각국 언어의 시간 관련 어휘들의 근간이 되는 어원이다."
-    },
-    {
-      "g": "vocat",
-      "pos": "동사",
-      "lemma": "voco, vocare, vocavi, vocatus",
-      "parse": "3rd.sg.pres.ind.act.",
-      "principalParts": "voco – vocare – vocavi – vocatus",
-      "gloss_kr": "부르다, 명명하다",
-      "gloss_en": "calls, names",
-      "syntax": "LFG f-구조에서 vocat은 2중항/보어 동사로서 [PRED 'voco<SUBJ,OBJ,XCOMP>', SUBJ [PRED 'pro-drop'], OBJ [PRED 'nomen'], XCOMP [PRED 'Hora']]의 f-구조를 형성한다. 생성문법적으로는 [vP 주어 [v' vocat [VP nomen Horam]]]의 껍데기 구조(shell VP)를 통해 명명의 술어-논항 관계를 실현한다.",
-      "background": "\"단순히 소리내어 부르는 것을 넘어, 존재의 새로운 이름을 공식적으로 선언하고 그에 걸맞은 신성한 지위를 부여하는 명명식의 행위를 완성한다.\"",
-      "etymology": "PIE 재구형 *wekʷ-('말하다, 부르다')에서 유래하며, 산스크리트어 vāc 및 그리스어 ὄψ와 동계어다. de Vaan에 따르면 라틴어 1변화 동사 체계 속에서 소리 내어 부르거나 지칭하는 행위를 나타내는 대표적 어휘로 발달했다. 현대 영어의 'vocal', 'voice' 등의 뿌리이다."
-    },
-    {
-      "g": "quae",
-      "pos": "대명사",
-      "lemma": "qui, quae, quod",
-      "parse": "sg.nom.f.",
-      "gloss_kr": "그녀는 (그리고 그 여자는)",
-      "gloss_en": "who, she who",
-      "syntax": "LFG f-구조에서 quae는 관계대명사로서 선행사 Horam을 수식하는 관계절의 주어로 기능하며 [PRED 'qui', CASE nom, NUM sg, GEND f] 자질을 지닌다. 생성문법적으로는 관계절 [CP quaeᵢ [C' [TP tᵢ ...]]] 내에서 주격 [Spec, TP] 자리를 점하며 선행사와 일치한다.",
-      "background": "\"새로 태어난 여신 호라가 누구이며, 신화적 질서 속에서 남편 퀴리누스와 어떤 관계를 맺고 있는지를 부연 설명하는 관계절의 주어 역할을 한다.\"",
-      "etymology": "PIE 대명사 어근 *kʷo-/kʷi-에서 유래한 관계대명사 여성 주격형이다."
-    },
-    {
-      "g": "nunc",
-      "pos": "부사",
-      "lemma": "nunc",
-      "parse": "adv.",
-      "gloss_kr": "지금, 현재",
-      "gloss_en": "now, at present",
-      "syntax": "LFG f-구조에서 nunc는 시간 부사어로서 [ADJUNCT [PRED 'nunc']] 자질을 갖는다. 생성문법적으로는 VP 또는 vP의 부가어 자리에서 지상에서의 필멸의 삶과 대비되는 '현재의 천상적 신격 상태'라는 시제적·상황적 대조를 한정한다.",
-      "background": "\"과거에 지상에서 헤르실레라는 이름의 인간으로 살았던 시간과, '지금' 천상에서 퀴리누스의 아내이자 여신으로 존재하는 영원한 현재를 강렬하게 대비시킨다.\"",
-      "etymology": "PIE 재구형 *nu('지금')에 지시적 확장사인 -nc가 결합한 형태다. 그리스어 νῦν 및 영어의 'now'와 동계어다."
-    },
-    {
-      "g": "dea",
-      "pos": "명사",
-      "lemma": "dea, deae, f.",
-      "parse": "sg.nom.f.",
-      "gloss_kr": "여신으로",
-      "gloss_en": "as a goddess",
-      "syntax": "LFG f-구조에서 dea는 주격 보어로서 [PRED 'dea', CASE nom, NUM sg, GEND f] 자질을 지니며, 주어 quae의 속성을 규정한다. 생성문법적으로는 [TP quae [T' est [AP/NP dea]]] 구조에서 주어와 일치하는 서술격 명사구로 병합된다.",
-      "background": "\"인간 여성에 불과했던 헤르실레가 신들의 반열에 올라 공식적인 '여신'의 지위를 획득했음을 선언하는 신화적 절정의 표현이다.\"",
-      "etymology": "PIE 재구형 *deiwos('신, 빛나는 자')에서 유래한 deus의 여성형 파생 명사다. 현대 영어의 'deity' 및 스페인어 diosa 등에 온전히 보존되어 있다."
-    },
-    {
-      "g": "iuncta",
-      "pos": "분사",
-      "lemma": "iungo, iungere, iunxi, iunctus",
-      "parse": "perf.pass.part.sg.nom.f.",
-      "principalParts": "iungo – iungere – iunxi – iunctus",
-      "gloss_kr": "결합된, 결속된",
-      "gloss_en": "joined, united",
-      "syntax": "LFG f-구조에서 iuncta는 주격 보어 수식어 또는 서술적 수동분사로서 [PRED 'iungo<OBL,SUBJ>', SUBJ quae, OBL [PRED 'Quirinus', CASE abl]]의 자질을 지닌다. 생성문법적으로는 축약된 수동태 관계절 구문으로서 탈격 명사구 Quirino를 논항으로 지배한다.",
-      "background": "\"지상에서 부부의 연을 맺었던 로물루스와 헤르실레가 천상에서도 영원히 결합되어 분리되지 않는 신성한 부부의 모범을 이룬다는 것을 보여준다.\"",
-      "etymology": "PIE 재구형 *yeug-('잇다, 결합하다')에서 유래하며, 산스크리트어 yunákti 및 영어의 'yoke'와 동계어다. 현대 영어의 'junction' 및 'joint' 등의 어원이다."
-    },
-    {
-      "g": "Quirino",
-      "pos": "명사",
-      "lemma": "Quirinus, Quirini, m.",
-      "parse": "sg.abl.m.",
-      "gloss_kr": "퀴리누스와 (함께)",
-      "gloss_en": "with Quirinus",
-      "syntax": "LFG f-구조에서 Quirino는 수동분사 iuncta의 탈격 지배 목적어로서 [PRED 'Quirinus', CASE abl, NUM sg, GEND m] 자질을 지닌다. 생성문법적으로는 무전치사 탈격 구문으로서 결합의 대상이 되는 θ-역할을 수용한다.",
-      "background": "\"신격화된 로물루스의 천상적 이름인 '퀴리누스'를 가리키며, 로마의 첫 번째 왕이자 신이 된 남편과 아내가 천국에서 영원히 하나로 결합되어 있음을 강조한다.\"",
-      "etymology": "사비니 계통의 신명인 *quiris('창')에서 파생된 것으로 추정되며, 로마 초기 종교 제의에서 유래한 고유 명사다."
-    },
-    {
-      "g": "est",
-      "pos": "동사",
-      "lemma": "sum, esse, fui, -",
-      "parse": "3rd.sg.pres.ind.act.",
-      "principalParts": "sum – esse – fui – (미상)",
-      "gloss_kr": "~이다",
-      "gloss_en": "is",
-      "syntax": "LFG f-구조에서 est는 계사로서 [PRED 'sum<SUBJ,XCOMP>', SUBJ quae, XCOMP dea iuncta]의 자질구조를 완성한다. 생성문법적으로는 [TP quae [T' est [AP/NP dea iuncta]]] 구조에서 시제와 인칭 자질을 부여하는 기능적 핵의 역할을 수행한다.",
-      "background": "\"호라라는 여신이 현재 퀴리누스와 영원히 결합되어 존재하고 있다는 객관적이고 신성한 진실을 현재시제로 확정하는 서술의 마침표 역할을 한다.\"",
-      "etymology": "PIE 재구형 *h₁es-('존재하다, 이다')에서 유래하며, 산스크리트어 ásti 및 영어의 'is'와 완벽한 동계어를 이루는 인도유럽어족의 대표적 불규칙 계사다."
-    }
-  ]
-}
+  {
+    "ref": "Metamorphoses 14.851",
+    "trans": "그녀는 (이름을) 바꾸어 호라라고 부르니, 그녀는 이제 퀴리누스와 결합한 여신이다.",
+    "words": [
+      {
+        "g": "mutat",
+        "pos": "동사",
+        "lemma": "muto, mutare, mutavi, mutatus",
+        "parse": "3rd.sg.pres.ind.act.",
+        "principalParts": "muto – mutare – mutavi – mutatus",
+        "gloss_kr": "바꾸다, 변경하다",
+        "gloss_en": "changes, alters",
+        "syntax": "LFG 관점에서 mutat은 주어와 목적어(nomen)를 논항으로 취하는 타동사 서술어로서 [PRED 'muto<SUBJ,OBJ>', SUBJ [PRED 'pro-drop'], OBJ [PRED 'nomen', CASE acc]]의 f-구조를 형성한다. 생성문법 관점에서 [TP [vP 주어 [v' mutat [VP nomen]]]]의 구조를 가지며, 역사적 현재시제를 통해 변신의 순간이 지닌 현장감을 부여한다.",
+        "background": "\"인간의 이름을 신성한 여신의 이름으로 바꾸어 부르는 결정적인 전환을 나타내며, 헤르실레가 지상의 정체성을 완전히 벗고 천상의 존재로 거듭나는 명명의 의식을 마무리한다.\"",
+        "etymology": "PIE 재구형 *mei-('바꾸다, 교환하다')에 기원하며, 산스크리트어 mithé 및 라틴어 communis와 동계어다. de Vaan(EDL)에 따르면 1변화 동사군으로 정착하여 변화와 교환을 뜻하는 어원의 어원이 되었다. 현대 영어의 'mutation' 및 로망스어군의 'mudar' 등에 온전한 흔적을 남겼다."
+      },
+      {
+        "g": "Horamque",
+        "pos": "명사",
+        "lemma": "Hora, Horae, f.",
+        "parse": "sg.acc.f.",
+        "gloss_kr": "호라를 (그리고 ~를)",
+        "gloss_en": "and Hora (as)",
+        "syntax": "LFG f-구조에서 Horam은 목적격보어로서 [PRED 'Hora', CASE acc, NUM sg, GEND f] 자질을 지니며, 접속사 -que에 의해 앞선 구와 통사적으로 결합한다. 생성문법적으로는 서술적 목적보어 구조 내에서 [VP mutat [OBJ nomen] [OC Horam]] 형태로 병합된다.",
+        "background": "\"헤르실레가 새롭게 부여받은 신격의 이름인 '호라(Hora)'를 가리키며, 시간 또는 계절의 여신이자 로물루스의 아내로서 영원히 함께 숭배되는 존재가 되었음을 선언한다.\"",
+        "etymology": "그리스어 ὥρα와 어원을 같이하는 고유명사적 전용이다. Chantraine 및 de Vaan에 따르면 PIE 재구형 *yeh₁-('년, 계절')에서 유래했다. 현대 영어의 'hour' 및 각국 언어의 시간 관련 어휘들의 근간이 되는 어원이다."
+      },
+      {
+        "g": "vocat",
+        "pos": "동사",
+        "lemma": "voco, vocare, vocavi, vocatus",
+        "parse": "3rd.sg.pres.ind.act.",
+        "principalParts": "voco – vocare – vocavi – vocatus",
+        "gloss_kr": "부르다, 명명하다",
+        "gloss_en": "calls, names",
+        "syntax": "LFG f-구조에서 vocat은 2중항/보어 동사로서 [PRED 'voco<SUBJ,OBJ,XCOMP>', SUBJ [PRED 'pro-drop'], OBJ [PRED 'nomen'], XCOMP [PRED 'Hora']]의 f-구조를 형성한다. 생성문법적으로는 [vP 주어 [v' vocat [VP nomen Horam]]]의 껍데기 구조(shell VP)를 통해 명명의 술어-논항 관계를 실현한다.",
+        "background": "\"단순히 소리내어 부르는 것을 넘어, 존재의 새로운 이름을 공식적으로 선언하고 그에 걸맞은 신성한 지위를 부여하는 명명식의 행위를 완성한다.\"",
+        "etymology": "PIE 재구형 *wekʷ-('말하다, 부르다')에서 유래하며, 산스크리트어 vāc 및 그리스어 ὄψ와 동계어다. de Vaan에 따르면 라틴어 1변화 동사 체계 속에서 소리 내어 부르거나 지칭하는 행위를 나타내는 대표적 어휘로 발달했다. 현대 영어의 'vocal', 'voice' 등의 뿌리이다."
+      },
+      {
+        "g": "quae",
+        "pos": "대명사",
+        "lemma": "qui, quae, quod",
+        "parse": "sg.nom.f.",
+        "gloss_kr": "그녀는 (그리고 그 여자는)",
+        "gloss_en": "who, she who",
+        "syntax": "LFG f-구조에서 quae는 관계대명사로서 선행사 Horam을 수식하는 관계절의 주어로 기능하며 [PRED 'qui', CASE nom, NUM sg, GEND f] 자질을 지닌다. 생성문법적으로는 관계절 [CP quaeᵢ [C' [TP tᵢ ...]]] 내에서 주격 [Spec, TP] 자리를 점하며 선행사와 일치한다.",
+        "background": "\"새로 태어난 여신 호라가 누구이며, 신화적 질서 속에서 남편 퀴리누스와 어떤 관계를 맺고 있는지를 부연 설명하는 관계절의 주어 역할을 한다.\"",
+        "etymology": "PIE 대명사 어근 *kʷo-/kʷi-에서 유래한 관계대명사 여성 주격형이다."
+      },
+      {
+        "g": "nunc",
+        "pos": "부사",
+        "lemma": "nunc",
+        "parse": "adv.",
+        "gloss_kr": "지금, 현재",
+        "gloss_en": "now, at present",
+        "syntax": "LFG f-구조에서 nunc는 시간 부사어로서 [ADJUNCT [PRED 'nunc']] 자질을 갖는다. 생성문법적으로는 VP 또는 vP의 부가어 자리에서 지상에서의 필멸의 삶과 대비되는 '현재의 천상적 신격 상태'라는 시제적·상황적 대조를 한정한다.",
+        "background": "\"과거에 지상에서 헤르실레라는 이름의 인간으로 살았던 시간과, '지금' 천상에서 퀴리누스의 아내이자 여신으로 존재하는 영원한 현재를 강렬하게 대비시킨다.\"",
+        "etymology": "PIE 재구형 *nu('지금')에 지시적 확장사인 -nc가 결합한 형태다. 그리스어 νῦν 및 영어의 'now'와 동계어다."
+      },
+      {
+        "g": "dea",
+        "pos": "명사",
+        "lemma": "dea, deae, f.",
+        "parse": "sg.nom.f.",
+        "gloss_kr": "여신으로",
+        "gloss_en": "as a goddess",
+        "syntax": "LFG f-구조에서 dea는 주격 보어로서 [PRED 'dea', CASE nom, NUM sg, GEND f] 자질을 지니며, 주어 quae의 속성을 규정한다. 생성문법적으로는 [TP quae [T' est [AP/NP dea]]] 구조에서 주어와 일치하는 서술격 명사구로 병합된다.",
+        "background": "\"인간 여성에 불과했던 헤르실레가 신들의 반열에 올라 공식적인 '여신'의 지위를 획득했음을 선언하는 신화적 절정의 표현이다.\"",
+        "etymology": "PIE 재구형 *deiwos('신, 빛나는 자')에서 유래한 deus의 여성형 파생 명사다. 현대 영어의 'deity' 및 스페인어 diosa 등에 온전히 보존되어 있다."
+      },
+      {
+        "g": "iuncta",
+        "pos": "분사",
+        "lemma": "iungo, iungere, iunxi, iunctus",
+        "parse": "perf.pass.part.sg.nom.f.",
+        "principalParts": "iungo – iungere – iunxi – iunctus",
+        "gloss_kr": "결합된, 결속된",
+        "gloss_en": "joined, united",
+        "syntax": "LFG f-구조에서 iuncta는 주격 보어 수식어 또는 서술적 수동분사로서 [PRED 'iungo<OBL,SUBJ>', SUBJ quae, OBL [PRED 'Quirinus', CASE abl]]의 자질을 지닌다. 생성문법적으로는 축약된 수동태 관계절 구문으로서 탈격 명사구 Quirino를 논항으로 지배한다.",
+        "background": "\"지상에서 부부의 연을 맺었던 로물루스와 헤르실레가 천상에서도 영원히 결합되어 분리되지 않는 신성한 부부의 모범을 이룬다는 것을 보여준다.\"",
+        "etymology": "PIE 재구형 *yeug-('잇다, 결합하다')에서 유래하며, 산스크리트어 yunákti 및 영어의 'yoke'와 동계어다. 현대 영어의 'junction' 및 'joint' 등의 어원이다."
+      },
+      {
+        "g": "Quirino",
+        "pos": "명사",
+        "lemma": "Quirinus, Quirini, m.",
+        "parse": "sg.abl.m.",
+        "gloss_kr": "퀴리누스와 (함께)",
+        "gloss_en": "with Quirinus",
+        "syntax": "LFG f-구조에서 Quirino는 수동분사 iuncta의 탈격 지배 목적어로서 [PRED 'Quirinus', CASE abl, NUM sg, GEND m] 자질을 지닌다. 생성문법적으로는 무전치사 탈격 구문으로서 결합의 대상이 되는 θ-역할을 수용한다.",
+        "background": "\"신격화된 로물루스의 천상적 이름인 '퀴리누스'를 가리키며, 로마의 첫 번째 왕이자 신이 된 남편과 아내가 천국에서 영원히 하나로 결합되어 있음을 강조한다.\"",
+        "etymology": "사비니 계통의 신명인 *quiris('창')에서 파생된 것으로 추정되며, 로마 초기 종교 제의에서 유래한 고유 명사다."
+      },
+      {
+        "g": "est",
+        "pos": "동사",
+        "lemma": "sum, esse, fui, -",
+        "parse": "3rd.sg.pres.ind.act.",
+        "principalParts": "sum – esse – fui – (미상)",
+        "gloss_kr": "~이다",
+        "gloss_en": "is",
+        "syntax": "LFG f-구조에서 est는 계사로서 [PRED 'sum<SUBJ,XCOMP>', SUBJ quae, XCOMP dea iuncta]의 자질구조를 완성한다. 생성문법적으로는 [TP quae [T' est [AP/NP dea iuncta]]] 구조에서 시제와 인칭 자질을 부여하는 기능적 핵의 역할을 수행한다.",
+        "background": "\"호라라는 여신이 현재 퀴리누스와 영원히 결합되어 존재하고 있다는 객관적이고 신성한 진실을 현재시제로 확정하는 서술의 마침표 역할을 한다.\"",
+        "etymology": "PIE 재구형 *h₁es-('존재하다, 이다')에서 유래하며, 산스크리트어 ásti 및 영어의 'is'와 완벽한 동계어를 이루는 인도유럽어족의 대표적 불규칙 계사다."
+      }
+    ]
+  }
 ];
