@@ -66,6 +66,27 @@ function textOf(html, keepTables = false) {
     .filter(s => s && /[\u3400-\u9fff]/.test(s) && !DROP.test(s));
 }
 
+// 표 안의 낱말 '姊妹'·'返回' 등은 본문일 수 있어 좁게 거른다
+const ROWDROP = /姊妹[计計][划劃]|維基|维基|數據項|数据项|本作品|公有領域|公有领域|授權|授权|版權|版权|License|PD-old|上一卷|下一卷|^相關作品$|^相关作品$|返回頂部|返回顶部/;
+// 연표 권: 표의 한 줄(tr)을 원문 한 행으로. 칸은 전각 빈칸(　)으로 띄운다. 머리틀·자매 계획 표는 뺀다.
+function tableLines(html, mode) {
+  const $ = cheerio.load(html), root = $('.mw-parser-output').first(), out = [];
+  root.find('sup,.reference,.references,style,script').remove();
+  root.find('table').each((_, t) => {
+    if ($(t).find('table').length) return;                                   // 표를 감싼 바깥 틀
+    const tx = $(t).text();
+    if (/header|navbox|license/i.test($(t).attr('class') || '') || /[◄►]|姊妹[计計][划劃]|數據項|数据项/.test(tx)) return;
+    $(t).find('tr').each((_, tr) => {
+      const cells = $(tr).children('td,th').map((_, c) => stripNotes($(c).text(), mode || 'all').replace(/\[\s*\d+\s*\]/g, '').replace(/[\s\u00a0\u3000]+/g, '')).get()
+        .filter(x => /[\u3400-\u9fff0-9]/.test(x));
+      if (!cells.some(x => /[\u3400-\u9fff]/.test(x))) return;
+      const row = cells.join('　');
+      if (cells.length && !ROWDROP.test(row) && !row.includes('|')) out.push(row);
+    });
+  });
+  return out;
+}
+
 // 〈…〉 안에 섞여 온 주석(후한서 李賢注, 사기 三家注)을 뺀다. mode 'all' = 모두, 'long' = 9자 이상이거나 【索隱】 등이 붙은 것만(짧은 편명 표시는 둔다).
 function stripNotes(s, mode) {
   if (!mode) return s;
@@ -111,7 +132,7 @@ function words(s) {
   return toks.map(g => ({ g }));
 }
 
-export { textOf, sentences, words, shape, stripNotes, toSentences };
+export { textOf, sentences, words, shape, stripNotes, toSentences, tableLines };
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) await main();
 
 async function main() {
@@ -139,6 +160,10 @@ for (const key of keys) {
       const again = [];
       for (const h of htmls) again.push(...toSentences(textOf(h, true), w.notes));
       if (again.join('').length >= 300) { lines = again; chars = again.join('').length; how = ' — 본문이 표 틀 안에 있어 표째 읽음'; }
+    }
+    if (chars < 300 && w.tables(n)) {
+      const rows = htmls.flatMap(h => tableLines(h, w.notes));
+      if (rows.length >= 5) { lines = lines.concat(rows); chars = lines.join('').length; how = ` — 연표 권: 앞글 ${lines.length - rows.length}행 + 표 ${rows.length}줄(한 줄 = 표의 한 행, 칸은 전각 빈칸으로 띄움)`; }
     }
     if (chars < 300) { report.push(`${key} ${n}: 본문이 ${chars}자뿐 — ${w.tables(n) ? '표 권이라' : '읽지 못해'} 건너뜀 (${src.join(', ')}; ${htmls.map(shape).join(' / ')})`); continue; }
     const rows = lines.map((s, i) => JSON.stringify({ ref: `${w.ref}${n}권.${i + 1}`, trans: '', words: words(s), plain: true }));
