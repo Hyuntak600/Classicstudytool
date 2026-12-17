@@ -14776,12 +14776,14 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 .shelf-group::after{background:var(--border-soft)!important}
 /* 읽기 화면 · 패널 · 창 */
 /* 원문 행은 상자 없이 이어 읽는 글: 행 사이 선 한 겹과 행 번호로만 나눈다. 누를 수 있는 건 단어라 행 hover 없음 */
-.greek-line{border:0!important;border-radius:0!important;box-shadow:none!important;animation:none!important;background:transparent!important;padding:4px 0!important;margin-bottom:8px!important}
-.greek-line:hover{border:0!important;box-shadow:none!important}
-.line-block.flash .greek-line{background:var(--accent-light)!important;border-radius:6px!important}
-.line-block.bookmarked .greek-line{box-shadow:inset 3px 0 0 var(--accent)!important;padding-left:12px!important}
-:is(#view-genesis1,.heb-view) .line-block.bookmarked .greek-line{box-shadow:inset -3px 0 0 var(--accent)!important;padding-left:0!important;padding-right:12px!important}
-.line-block.sj-long .greek-line{padding-right:8px!important}
+/* 원문 행 상자(2026-12-17 다시 넣음): 그림자·hover 들뜸·왼쪽 색띠·큰 둥근 모서리 없이, 종이 한 장 같은 평평한 면에 머리카락 선 한 겹.
+   배경 그림을 깔았을 때 글이 읽히도록 면은 거의 불투명. 책갈피는 안쪽 띠, 이동했을 때 깜빡임은 면 색으로만 */
+.greek-line{background:var(--card-bg)!important;background:color-mix(in srgb,var(--card-bg) 94%,transparent)!important;border:1px solid var(--border-soft)!important;border-radius:3px!important;box-shadow:none!important;animation:none!important;padding:14px 18px!important;margin-bottom:10px!important}
+.greek-line:hover{border-color:var(--border-soft)!important;box-shadow:none!important}
+.line-block.flash .greek-line{background:var(--accent-light)!important}
+.line-block.bookmarked .greek-line{box-shadow:inset 3px 0 0 var(--accent)!important}
+:is(#view-genesis1,.heb-view) .line-block.bookmarked .greek-line{box-shadow:inset -3px 0 0 var(--accent)!important}
+@media (max-width:640px){.study-view .greek-line{padding:12px 13px!important}}
 .info-panel-inner{border:1px solid var(--border)!important;border-radius:10px!important;box-shadow:none!important}
 .word-sheet .info-panel-inner{border-radius:14px 14px 0 0!important;box-shadow:0 -8px 28px -12px rgba(43,33,25,.28)!important}
 .book-badge{border-radius:6px}
