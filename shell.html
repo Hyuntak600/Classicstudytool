@@ -4007,6 +4007,7 @@ html:not(.sj-ready) #view-hub>*{visibility:hidden}
 <script>document.addEventListener('DOMContentLoaded',function(){document.documentElement.classList.add('sj-ready')})</script>
 <script id="sj-i18n-boot">
 /* SJ_f('{0} 단어장', 값…): 값을 끼워 넣는 문장은 이어 붙이지 말고 틀째 번역한다(조각으로 붙이면 번역기가 못 찾음). 값 안의 한국어도 SJ_t 로 옮긴다 */
+window.SJ_t = window.SJ_t || function (x) { return x; };   // 한국어 화면: 그대로 돌려줌 (다른 언어는 sj-i18n-js 가 덮어씀)
 window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_t || function (x) { return x; }; return t(k).replace(/\{(\d)\}/g, function (_, i) { var v = a[+i]; return v == null ? '' : t(String(v)); }); };
 /* 화면 언어: ?lang= → 저장한 선택(uiLang) → 브라우저 언어. 한국어가 아니면 사전(i18n/<언어>.js)을 첫 그리기 전에 읽는다. 번역은 body 끝 sj-i18n-js */
 (function () {
@@ -7138,7 +7139,7 @@ function srsStatusText(workKey, book, item, dir) {
   const e = srsEntry(srsBucket(loadSrs(), workKey, book), item, dir);
   if (!e) return '새 단어';
   if (e.due <= Date.now()) return '복습할 차례';
-  return Math.max(1, Math.ceil((e.due - Date.now()) / 86400000)) + '일 뒤 복습';
+  return SJ_f('{0}일 뒤 복습', Math.max(1, Math.ceil((e.due - Date.now()) / 86400000)));
 }
 function reviewCounts(list, workKey, book, dir) {
   const bucket = srsBucket(loadSrs(), workKey, book), now = Date.now();
@@ -7202,7 +7203,7 @@ function applyVocabWordsFilter() {
   renderVocabWordRows(filtered, workKey, book);
   const countEl = document.getElementById('vocabWordsFilterCount');
   if (countEl) {
-    countEl.textContent = (filtered.length === list.length) ? '' : filtered.length + ' / ' + list.length + '개 표시 중';
+    countEl.textContent = (filtered.length === list.length) ? '' : SJ_f('{0} / {1}개 표시 중', filtered.length, list.length);
   }
 }
 
@@ -7284,7 +7285,7 @@ function wireMemToggleRow(workKey, book, item, row) {
 function openVocabWords(workKey, book, workLabel, chapterLabel) {
   document.getElementById('vocabWordsTitle').textContent = SJ_f('{0} {1} 단어장', workLabel, chapterLabel);
   const list = getVocabList(workKey, book).slice().sort((a, b) => a.savedAt - b.savedAt);
-  document.getElementById('vocabWordsSubtitle').textContent = list.length + '개의 단어가 저장되어 있습니다.';
+  document.getElementById('vocabWordsSubtitle').textContent = SJ_f('{0}개의 단어가 저장되어 있습니다.', list.length);
 
   // "그리스어 → 한국어" 같은 방향 라벨을 이 작품의 실제 언어 이름으로 채운다
   const dirSelect = document.getElementById('vocabFlashDirSelect');
@@ -7405,7 +7406,7 @@ function renderFlashModalCard() {
   if (s.index >= s.list.length) {
     document.getElementById('vocabFlashModalBody').style.display = 'none';
     const doneLab = document.querySelector('#vocabFlashModalDone .quiz-result-label');
-    if (doneLab) doneLab.textContent = (s.known || s.missed) ? '알았어요 ' + s.known + ' · 몰랐어요 ' + s.missed : '모든 단어를 다 살펴봤어요.';
+    if (doneLab) doneLab.textContent = (s.known || s.missed) ? SJ_f('알았어요 {0} · 몰랐어요 {1}', s.known, s.missed) : '모든 단어를 다 살펴봤어요.';
     document.getElementById('vocabFlashModalDone').classList.add('show');
     return;
   }
@@ -7425,7 +7426,7 @@ function renderFlashModalCard() {
     mainText = item.g;
     answerText = glossFull;
   } else {
-    label = '이 뜻에 해당하는 ' + lang + ' 단어는 무엇일까요?';
+    label = SJ_f('이 뜻에 해당하는 {0} 단어는 무엇일까요?', lang);
     mainText = glossFull;
     answerText = item.g;
   }
@@ -7917,12 +7918,12 @@ function openQuizSessionDetail(workKey, book, session, sessionNum, workLabel, ch
   const results = wrongOnly ? allResults.filter(r => !r.correct) : allResults;
 
   document.getElementById('vocabQuizDetailTitle').textContent =
-    workLabel + ' ' + chapterLabel + ' · ' + sessionNum + '차시' + (wrongOnly ? ' 오답노트' : ' 결과');
-  const dateStr = new Date(session.date).toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' }) +
-    ' ' + new Date(session.date).toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' });
+    SJ_t(workLabel) + ' ' + SJ_t(chapterLabel) + ' · ' + SJ_f(wrongOnly ? '{0}차시 오답노트' : '{0}차시 결과', sessionNum);
+  const dateStr = new Date(session.date).toLocaleDateString(window.UI_LANG || 'ko', { year: 'numeric', month: 'long', day: 'numeric' }) +
+    ' ' + new Date(session.date).toLocaleTimeString(window.UI_LANG || 'ko', { hour: '2-digit', minute: '2-digit' });
   document.getElementById('vocabQuizDetailSubtitle').textContent = wrongOnly
-    ? dateStr + ' · 이 차시에서 틀렸던 단어 ' + results.length + '개'
-    : dateStr + ' · ' + directionLabel(session.direction, workKey) + ' · ' + session.correct + ' / ' + session.total + '개 정답';
+    ? dateStr + ' · ' + SJ_f('이 차시에서 틀렸던 단어 {0}개', results.length)
+    : dateStr + ' · ' + SJ_t(directionLabel(session.direction, workKey)) + ' · ' + SJ_f('{0} / {1}개 정답', session.correct, session.total);
 
   const container = document.getElementById('vocabQuizDetailList');
   container.innerHTML = '';
@@ -7970,7 +7971,7 @@ function openQuizSessionDetail(workKey, book, session, sessionNum, workLabel, ch
   retryActions.style.display = canRetry ? '' : 'none';
   retryBtn.onclick = null;
   if (canRetry) {
-    retryBtn.textContent = '오답노트 ' + results.length + '개 다시 공부하기';
+    retryBtn.textContent = SJ_f('오답노트 {0}개 다시 공부하기', results.length);
     retryBtn.onclick = () => {
       const vocabList = getVocabList(workKey, book);
       const seen = new Set();
@@ -8031,8 +8032,8 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
     pparts: '주요형(Principal Parts) 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.'
   };
   const DIRECTION_AVAILABLE_MSG = {
-    parse: n => '문법 분석 정보가 있는 단어 ' + n + '개 중에서 출제합니다.',
-    pparts: n => '주요형 정보가 있는 단어 ' + n + '개 중에서 출제합니다.'
+    parse: n => SJ_f('문법 분석 정보가 있는 단어 {0}개 중에서 출제합니다.', n),
+    pparts: n => SJ_f('주요형 정보가 있는 단어 {0}개 중에서 출제합니다.', n)
   };
   const poolFor = (dir) => DIRECTION_FILTER[dir] ? fullList.filter(DIRECTION_FILTER[dir]) : fullList;
   // 여러 방향을 중복 선택했을 때: 선택된 방향 중 하나라도 만족하는 단어는 전부 출제 후보가 된다.
@@ -8056,7 +8057,7 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
   historySection.style.display = '';
 
   priorityHint.textContent = wrongWordCount > 0
-    ? '지난 시험에서 틀렸던 단어 ' + wrongWordCount + '개가 있어요. 체크하면 이 단어들이 먼저 출제됩니다.'
+    ? SJ_f('지난 시험에서 틀렸던 단어 {0}개가 있어요. 체크하면 이 단어들이 먼저 출제됩니다.', wrongWordCount)
     : '아직 이 챕터에서 틀린 기록이 없습니다.';
 
   if (total === 0) {
@@ -8088,9 +8089,9 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
       if (dirs.length === 1 && DIRECTION_AVAILABLE_MSG[dirs[0]]) {
         hint.textContent = available > 0 ? DIRECTION_AVAILABLE_MSG[dirs[0]](available) : DIRECTION_UNAVAILABLE_MSG[dirs[0]];
       } else if (dirs.length > 1) {
-        hint.textContent = '선택한 ' + dirs.length + '가지 유형이 섞여서, 저장된 단어 ' + available + '개 중에서 출제합니다.';
+        hint.textContent = SJ_f('선택한 {0}가지 유형이 섞여서, 저장된 단어 {1}개 중에서 출제합니다.', dirs.length, available);
       } else {
-        hint.textContent = '저장된 단어 ' + available + '개 중에서 출제합니다.';
+        hint.textContent = SJ_f('저장된 단어 {0}개 중에서 출제합니다.', available);
       }
     };
     updateQuizCountHint();
@@ -8101,7 +8102,7 @@ function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
       const label = describeVocabRangeSelection(allWords, quizRangeSelection);
       quizRangeBtn.textContent = '범위: ' + label;
       quizRangeBtn.classList.toggle('narrowed', label !== '전체');
-      quizRangeHint.textContent = quizRangeSelection ? ('선택한 ' + fullList.length + '개 단어 안에서만 문제를 냅니다.') : '전체 저장된 단어 중에서 문제를 냅니다.';
+      quizRangeHint.textContent = quizRangeSelection ? SJ_f('선택한 {0}개 단어 안에서만 문제를 냅니다.', fullList.length) : '전체 저장된 단어 중에서 문제를 냅니다.';
     };
     updateQuizRangeBtn();
     quizRangeBtn.onclick = () => {
@@ -8182,7 +8183,7 @@ function stopQuizSession() {
   const { workKey, book, workLabel, chapterLabel, direction, results, correctCount } = currentQuiz;
   const answeredCount = results.length;
   if (answeredCount > 0 && answeredCount < currentQuiz.questions.length) {
-    const ok = confirm('시험을 그만두시겠어요? 지금까지 채점한 ' + answeredCount + '문제까지만 기록에 저장됩니다.');
+    const ok = confirm(SJ_f('시험을 그만두시겠어요? 지금까지 채점한 {0}문제까지만 기록에 저장됩니다.', answeredCount));
     if (!ok) return;
   }
   if (answeredCount > 0) {
@@ -8219,7 +8220,7 @@ function renderQuizQuestion() {
     mainText = w.g;
     answerText = gramL(w.principalParts || '');
   } else {
-    label = '이 뜻에 해당하는 ' + lang + ' 단어는 무엇일까요?';
+    label = SJ_f('이 뜻에 해당하는 {0} 단어는 무엇일까요?', lang);
     mainText = glossFull;
     answerText = w.g;
   }
@@ -8255,7 +8256,7 @@ function renderQuizQuestion() {
   } else if (q.direction === 'parse') {
     inputEl.placeholder = '문법 분석을 입력해보세요 (예: 단수 대격 여성)';
   } else if (q.direction === 'pparts') {
-    inputEl.placeholder = '주요형을 ' + lang + '로 입력해보세요 (예: λύω – λύσω – ἔλυσα …)';
+    inputEl.placeholder = SJ_f('주요형을 {0}로 입력해보세요 (예: λύω – λύσω – ἔλυσα …)', lang);
   } else {
     inputEl.placeholder = lang + ' 단어를 입력해보세요';
   }
@@ -8376,7 +8377,7 @@ function finishQuizSession() {
   const resultCard = document.getElementById('quizResultCard');
   document.getElementById('quizResultScore').textContent = correctCount + ' / ' + questions.length;
   const pct = questions.length ? Math.round((correctCount / questions.length) * 100) : 0;
-  document.getElementById('quizResultLabel').textContent = '정답률 ' + pct + '% · 수고하셨습니다.';
+  document.getElementById('quizResultLabel').textContent = SJ_f('정답률 {0}% · 수고하셨습니다.', pct);
   resultCard.classList.add('show');
 
   document.getElementById('quizResultBackBtn').onclick = () => {
@@ -8599,11 +8600,11 @@ function summarizeBackupData(data) {
     else if (k === 'userLines') { try { const o = JSON.parse(v); cnt.edits = Object.keys(o || {}).reduce((s2, ck) => s2 + (o[ck] && typeof o[ck] === 'object' ? Object.keys(o[ck]).length : 0), 0); } catch (e) {} }
   });
   const parts = [];
-  if (vocab) parts.push('단어장 ' + vocab + '개');
-  if (cnt.memo) parts.push('메모 ' + cnt.memo + '개');
-  if (cnt.bm) parts.push('북마크 ' + cnt.bm + '개');
-  if (cnt.mytrans) parts.push('내 번역 ' + cnt.mytrans + '개');
-  if (cnt.edits) parts.push('수정분 ' + cnt.edits + '행');
+  if (vocab) parts.push(SJ_f('단어장 {0}개', vocab));
+  if (cnt.memo) parts.push(SJ_f('메모 {0}개', cnt.memo));
+  if (cnt.bm) parts.push(SJ_f('북마크 {0}개', cnt.bm));
+  if (cnt.mytrans) parts.push(SJ_f('내 번역 {0}개', cnt.mytrans));
+  if (cnt.edits) parts.push(SJ_f('수정분 {0}행', cnt.edits));
   return { total, text: parts.length ? parts.join(', ') : '내용 없음', keys: Object.keys(data).length };
 }
 function saveJsonFile(name, payload) {
@@ -8681,7 +8682,7 @@ function importAllData(file) {
     try { snap = snapshotLS(); } catch (e) { alert('현재 데이터를 읽지 못해 가져오기를 중단했어요.'); return; }
     // 저장 공간 점검: 병합은 (현재 + 백업)이 상한, 전체 대체는 백업 크기만큼 필요하다. 넘칠 수 있으면 미리 알린다.
     const cur = lsUsage().total, limit = LS_FREE_MEASURED != null ? cur + LS_FREE_MEASURED : LS_LIMIT_GUESS, need = merge ? cur + sum.total : sum.total;
-    if (need > limit * 0.95 && !confirm('저장 공간이 부족할 수 있어요.\n필요 약 ' + fmtSize(need) + ' / 사용 가능 약 ' + fmtSize(limit) + '\n실패하면 가져오기 전 상태로 되돌려요. 계속할까요?')) return;
+    if (need > limit * 0.95 && !confirm(SJ_f('저장 공간이 부족할 수 있어요.\n필요 약 {0} / 사용 가능 약 {1}\n실패하면 가져오기 전 상태로 되돌려요. 계속할까요?', fmtSize(need), fmtSize(limit)))) return;
     if (!merge) { try { saveJsonFile('classics-study-before-import-' + new Date().toISOString().slice(0, 10) + '.json', { app: 'classics-study-tool', version: 2, exportedAt: new Date().toISOString(), data: collectBackupData() }); } catch (e) {} }
     if (!merge && !confirm('안전 백업 파일(classics-study-before-import-…json)이 내려받기 폴더에 저장됐는지 확인해 주세요.\n저장된 것을 확인했으면 [확인]을 눌러 대체를 진행합니다.')) return;
     try {
@@ -9630,7 +9631,7 @@ function lsProbeFree() {
   } finally { try { localStorage.removeItem(K); } catch (e) {} }
   return best;
 }
-const fmtSize = n => n < 1024 ? n + '자' : (n < 1048576 ? Math.round(n / 1024) + ' KB' : (n / 1048576).toFixed(2) + ' MB');
+const fmtSize = n => n < 1024 ? SJ_f('{0}자', n) : (n < 1048576 ? Math.round(n / 1024) + ' KB' : (n / 1048576).toFixed(2) + ' MB');
 function renderStorage() {
   const u = lsUsage(), limit = LS_FREE_MEASURED != null ? u.total + LS_FREE_MEASURED : LS_LIMIT_GUESS;
   const pct = Math.min(100, Math.round(u.total / limit * 100)), measured = LS_FREE_MEASURED != null;
@@ -9653,9 +9654,9 @@ function renderStorage() {
   set('stWarn', el => {
     el.hidden = pct < 80;
     el.textContent = pct >= 95 ? '⚠ 저장 공간이 거의 다 찼어요. 곧 메모·번역·단어장이 저장되지 않을 수 있어요. 지금 백업 파일로 내보낸 뒤, 필요 없는 메모나 수정분 백업을 정리하세요.'
-      : '저장 공간이 ' + pct + '% 찼어요. 백업 파일로 내보내 두고, 필요 없는 메모나 수정분 백업을 정리해 두는 게 좋아요.';
+      : SJ_f('저장 공간이 {0}% 찼어요. 백업 파일로 내보내 두고, 필요 없는 메모나 수정분 백업을 정리해 두는 게 좋아요.', pct);
   });
-  set('memoStorageLine', el => { el.textContent = '저장 공간 ' + pct + '% 사용' + (measured ? '' : ' (추정)'); el.className = 'memo-storage' + (pct >= 80 ? ' warn' : ''); });
+  set('memoStorageLine', el => { el.textContent = SJ_f(measured ? '저장 공간 {0}% 사용' : '저장 공간 {0}% 사용 (추정)', pct); el.className = 'memo-storage' + (pct >= 80 ? ' warn' : ''); });
 }
 (function setupStorageUi() {
   const b = document.getElementById('stProbeBtn');
@@ -10629,7 +10630,7 @@ window.addEventListener('resize', updateBgArt);
       return '<div style="display:flex;align-items:center;gap:10px;border:1px solid var(--border);border-radius:10px;padding:6px 8px;background:var(--bg)">' +
         '<span style="width:10px;height:10px;border-radius:50%;flex:none;background:hsl(' + h + ' 60% 40%)"></span>' +
         (t ? '<img src="' + t.src + '" alt="" style="width:54px;height:38px;object-fit:cover;border-radius:6px;flex:none">' : '<span style="width:54px;height:38px;flex:none"></span>') +
-        '<span style="flex:1;min-width:0;font-size:13px;line-height:1.4;color:var(--text-main)"><b>' + rs.map(rtxt).join(', ') + '행</b><br><span style="color:var(--text-sub);font-size:12px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + esc(t ? t.title : '') + '</span></span>' +
+        '<span style="flex:1;min-width:0;font-size:13px;line-height:1.4;color:var(--text-main)"><b>' + SJ_f('{0}행째', rs.map(rtxt).join(', ')) + '</b><br><span style="color:var(--text-sub);font-size:12px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + esc(t ? t.title : '') + '</span></span>' +
         '<button type="button" data-a="artdel" data-id="' + esc(id) + '" aria-label="이 그림이 걸린 행 모두 지우기" style="width:26px;height:26px;border:0;border-radius:50%;cursor:pointer;background:color-mix(in srgb,var(--text-faint) 22%,transparent);color:var(--text-sub);font-size:11px;flex:none">✕</button></div>'; }).join('');
     const items = PRESETS.map(p => artOf('p:' + p.id)).concat(lib.map(a => artOf(a.id))).filter(Boolean);
     const tiles = items.map(t => { const on = sel.art === t.id, h = hueOf(t.id);
@@ -10639,7 +10640,7 @@ window.addEventListener('resize', updateBgArt);
         (h >= 0 ? '<span class="ag-dot" style="background:hsl(' + h + ' 60% 40%)" title="이 권에 걸려 있어요"></span>' : '') +
         (t.preset ? '' : '<button type="button" class="ag-pd" data-a="del" data-id="' + esc(t.id) + '" aria-label="삭제">✕</button>') + '</div>'; }).join('');
     ov.querySelector('.ai-card').innerHTML =
-      '<div class="ai-head"><h2>배경 그림 · ' + esc(name) + '</h2><button type="button" class="ai-x" data-a="x" aria-label="닫기">✕</button></div>' +
+      '<div class="ai-head"><h2>' + SJ_t('배경 그림') + ' · ' + esc(SJ_t(name)) + '</h2><button type="button" class="ai-x" data-a="x" aria-label="닫기">✕</button></div>' +
       '<div class="ai-body">' +
       '<div class="ai-words-head"><span>① 그림을 걸 행 고르기</span><span class="ai-words-tools"><button type="button" class="ai-link" data-a="rclear">선택 해제</button><button type="button" class="ai-link ai-danger" data-a="erase">고른 행 그림 지우기</button></span></div>' +
       '<p class="ag-hint" id="agHint"></p><div class="ag-chips" id="agChips"></div>' +
@@ -10648,12 +10649,12 @@ window.addEventListener('resize', updateBgArt);
       (!secs.length && GALLERY[v] ? '<p class="ag-hint">지금은 이 권 전체에 그림이 깔려 있어요. 행을 골라 걸면 고른 행에만 깔려요.</p>' : '') +
       '<div class="ag-sec"><div class="ai-words-head"><span>② 걸 그림 고르기</span></div>' +
       '<div class="ag-lib">' + tiles + '</div>' +
-      '<details class="ag-fold" id="agNew"><summary>새 그림 올리기</summary><div class="ag-fb">' +
+      '<details class="ag-fold" id="agNew"><summary>' + SJ_t('새 그림 올리기') + '</summary><div class="ag-fb">' +
         '<label class="ai-f"><span>그림 파일</span><input type="file" id="artFile" accept="image/*"></label>' +
         '<label class="ai-f"><span>제목</span><input id="artTitle" type="text" placeholder="예: 헥토르와 안드로마케의 작별"></label>' +
         '<label class="ai-f"><span>작가 · 연도 · 출처 (선택)</span><input id="artBy" type="text" placeholder="예: 앵그르 · 1811 · Wikimedia Commons"></label>' +
         '<div class="ai-qsend"><button type="button" class="ai-btn" data-a="up">올리고 선택하기</button></div></div></details></div>' +
-      ((secs.length || cur) ? '<details class="ag-fold"><summary>이 권에 걸린 그림 관리' + (artIds.length ? ' (' + artIds.length + '개)' : '') + '</summary><div class="ag-fb">' +
+      ((secs.length || cur) ? '<details class="ag-fold"><summary>' + SJ_t('이 권에 걸린 그림 관리') + (artIds.length ? ' (' + artIds.length + ')' : '') + '</summary><div class="ag-fb">' +
         (groups ? '<div style="display:grid;gap:8px">' + groups + '</div>' : '') +
         '<div><button type="button" class="ai-link ai-danger" data-a="def">모두 지우고 처음 상태로</button></div></div></details>' : '') +
       '</div>' +
@@ -10667,10 +10668,10 @@ window.addEventListener('resize', updateBgArt);
     if (!ov) return;
     ov.querySelectorAll('.ag-c').forEach(c => { const n = +c.dataset.n; c.classList.toggle('sel', inSel(n)); c.classList.toggle('pend', sel.pend === n); });
     const chips = ov.querySelector('#agChips');
-    if (chips) chips.innerHTML = sel.ranges.map((r, i) => '<span class="ag-chip">' + (r[0] === r[1] ? r[0] : r[0] + '–' + r[1]) + '행<button type="button" data-a="rdel" data-i="' + i + '" aria-label="선택 해제">✕</button></span>').join('');
+    if (chips) chips.innerHTML = sel.ranges.map((r, i) => '<span class="ag-chip">' + SJ_f('{0}행째', r[0] === r[1] ? r[0] : r[0] + '–' + r[1]) + '<button type="button" data-a="rdel" data-i="' + i + '" aria-label="' + SJ_t('선택 해제') + '">✕</button></span>').join('');
     const h = ov.querySelector('#agHint');
-    if (h) h.textContent = sel.pend != null ? sel.pend + '행부터 — 끝 행을 눌러 주세요. (같은 행을 한 번 더 누르면 그 한 줄만)'
-      : sel.ranges.length ? sel.ranges.length + '개 구간을 골랐어요. 칠해진 행도 골라서 덮어쓸 수 있어요.'
+    if (h) h.textContent = sel.pend != null ? SJ_f('{0}행부터 — 끝 행을 눌러 주세요. (같은 행을 한 번 더 누르면 그 한 줄만)', sel.pend)
+      : sel.ranges.length ? SJ_f('{0}개 구간을 골랐어요. 칠해진 행도 골라서 덮어쓸 수 있어요.', sel.ranges.length)
       : '시작 행 → 끝 행 순서로 누르면 구간이 돼요. 여러 구간을 골라도 되고, 고른 구간을 다시 누르면 해제돼요.';
     const e = ov.querySelector('[data-a="erase"]'); if (e) e.disabled = !sel.ranges.length;
     const ap = ov.querySelector('#agApply');
@@ -10679,7 +10680,7 @@ window.addEventListener('resize', updateBgArt);
       if (sel.pend != null) lab = '끝 행을 눌러 주세요';
       else if (!sel.ranges.length) lab = '① 행을 먼저 고르세요';
       else if (!sel.art) lab = '② 그림을 고르세요';
-      else { lab = '고른 행 ' + sel.ranges.length + '개 구간에 걸기'; ok = true; }
+      else { lab = SJ_f('고른 행 {0}개 구간에 걸기', sel.ranges.length); ok = true; }
       ap.textContent = lab; ap.disabled = !ok;
     }
   }
@@ -10707,7 +10708,7 @@ window.addEventListener('resize', updateBgArt);
     return out;
   }
   function needRanges() {
-    if (sel.pend != null) { say(sel.pend + '행부터 시작했어요. 끝 행을 눌러 구간을 마무리해 주세요.'); return true; }
+    if (sel.pend != null) { say(SJ_f('{0}행부터 시작했어요. 끝 행을 눌러 구간을 마무리해 주세요.', sel.pend)); return true; }
     if (!sel.ranges.length) { say('먼저 위 격자에서 행(시작 → 끝)을 골라 주세요.'); return true; }
     return false;
   }
@@ -10719,7 +10720,7 @@ window.addEventListener('resize', updateBgArt);
     sel.ranges.forEach(r => { list = subtract(list, r[0], r[1]); list.push({ id: newId(), from: r[0], to: r[1], art: artId }); });
     st[v] = tidy(list); setSecStore(st); sel.ranges = []; sel.pend = null;
     if (galleryOff[v]) { delete galleryOff[v]; try { localStorage.setItem('galleryBg', JSON.stringify(galleryOff)); } catch (x) {} }   // 배경을 꺼 둔 권이면 다시 켠다
-    apply(); render(); say(txt + '행에 걸었어요. (' + n + '개 구간) 다른 행에도 같은 그림을 이어서 걸 수 있어요.');
+    apply(); render(); say(SJ_f('{0}행에 걸었어요. ({1}개 구간) 다른 행에도 같은 그림을 이어서 걸 수 있어요.', txt, n));
     return true;
   }
   async function act(e) {
@@ -11045,7 +11046,7 @@ function goToLine(viewId, idx) {
     const w = S.words[i];
     d.querySelector('.n').textContent = String(i + 1);
     d.querySelector('.g').textContent = w.g || '—';
-    d.querySelector('small').textContent = [w.pos, w.gloss_kr || w.meaning].filter(Boolean).join(' · ');
+    d.querySelector('small').textContent = uiKo() ? [w.pos, w.gloss_kr || w.meaning].filter(Boolean).join(' · ') : [window.SJ_posL ? SJ_posL(w.pos) : w.pos, w.gloss_en || ''].filter(Boolean).join(' · ');
   }
   function renderWords() {
     wordsEl.textContent = '';
@@ -11097,27 +11098,27 @@ function goToLine(viewId, idx) {
     S.target = null; S.ref = ''; S.isUser = false;
     btnSave.disabled = true; btnCopy.disabled = true; btnDel.hidden = true;
     const w = S.work;
-    if (isNaN(S.book)) { setStatus(w.unit + ' 번호를 입력하거나 목록에서 고르세요.'); return; }
+    if (isNaN(S.book)) { setStatus(SJ_f('{0} 번호를 입력하거나 목록에서 고르세요.', w.unit)); return; }
     const nums = lineNos(), pl = qMode() === 'plain', u = isBible(w.key) ? '절' : '행', codedN = S.lines.filter(lnCoded).length;
     if (isNaN(S.line)) {
-      setStatus(w.label + ' ' + S.book + w.unit + (bookLen() ? ' · 전체 ' + bookLen() + u : '') + (pl
-        ? ' · 원문 있는 ' + u + ' ' + nums.length + '개'
-        : ' · 코딩된 ' + u + ' ' + codedN + '개 · 원문만 ' + (nums.length - codedN) + '개'));
+      setStatus(SJ_t(w.label) + ' ' + SJ_f('{0}' + w.unit, S.book) + (bookLen() ? ' · ' + SJ_f('전체 {0}' + u, bookLen()) : '') + (pl
+        ? ' · ' + SJ_f('원문 있는 ' + u + ' {0}개', nums.length)
+        : ' · ' + SJ_f('코딩된 ' + u + ' {0}개', codedN) + ' · ' + SJ_f('원문만 {0}개', nums.length - codedN)));
       return;
     }
     const found = S.lines.find(l => refLineNo(l.ref) === S.line) || null;
     S.target = found; S.ref = found ? found.ref : refFor(S.line);
     S.isUser = !!((loadUserLines()[S.storeKey] || {})[S.ref]);
-    const where = w.label + ' ' + S.book + w.unit + ' ' + S.line + u;
+    const where = SJ_t(w.label) + ' ' + SJ_f('{0}' + w.unit, S.book) + ' ' + (u === '절' ? SJ_f('{0}절째', S.line) : SJ_f('{0}행째', S.line));
     let msg, link = null;
-    if (found && pl) msg = where + ' — 원문이 저장돼 있어요.';
-    else if (found && lnCoded(found)) msg = where + ' — 코딩돼 있어요.';
-    else if (found) msg = where + ' — 원문만 있어요 (코딩 전).';
-    else msg = where + (pl ? ' — 아직 원문이 없어요.' : ' — 원문도 코딩도 아직 없어요.');
+    if (found && pl) msg = SJ_f('{0} — 원문이 저장돼 있어요.', where);
+    else if (found && lnCoded(found)) msg = SJ_f('{0} — 코딩돼 있어요.', where);
+    else if (found) msg = SJ_f('{0} — 원문만 있어요 (코딩 전).', where);
+    else msg = SJ_f(pl ? '{0} — 아직 원문이 없어요.' : '{0} — 원문도 코딩도 아직 없어요.', where);
     btnSave.disabled = false; btnCopy.disabled = false; btnDel.hidden = !S.isUser;
     if (!keepForm) {
       if (!S.dirty) fillForm(found);
-      else if (found) { msg += ' 지금 입력한 내용으로 덮어써요.'; link = ['기존 내용 불러오기', () => { fillForm(found); refresh(true); }]; }
+      else if (found) { msg += ' ' + SJ_t('지금 입력한 내용으로 덮어써요.'); link = ['기존 내용 불러오기', () => { fillForm(found); refresh(true); }]; }
     }
     if (link) setStatus(msg, link[0], link[1]); else setStatus(msg);
   }
@@ -11666,8 +11667,8 @@ function goToLine(viewId, idx) {
     const key = [S.storeKey, base, mine, done, clearable, plainN, plainRows].join('|');
     if (el.dataset.k === key && !el.hidden && (!qd || qd.parentNode === el)) return;
     el.dataset.k = key; el.textContent = '';
-    const t = document.createElement('span'); t.innerHTML = '이 ' + S.work.unit + ' — data 파일에 코딩된 행 <b>' + base + '</b>개 · 이 브라우저에만 저장된 행 <b>' + mine + '</b>개'
-      + (plainN ? ' · 그중 <b>원문만 저장 ' + plainN + '행</b>(코딩하면 채워져요)' : '') + (done ? ' · 목록의 <b>이미 코딩됨 ' + done + '행</b>은 자동 코딩에서 건너뛰어요' : '');
+    const t = document.createElement('span'); t.innerHTML = SJ_f('이 {0} — data 파일에 코딩된 행 <b>{1}</b>개', S.work.unit, base) + ' · ' + SJ_f('이 브라우저에만 저장된 행 <b>{0}</b>개', mine)
+      + (plainN ? ' · ' + SJ_f('그중 <b>원문만 저장 {0}행</b>(코딩하면 채워져요)', plainN) : '') + (done ? ' · ' + SJ_f('목록의 <b>이미 코딩됨 {0}행</b>은 자동 코딩에서 건너뛰어요', done) : '');
     el.appendChild(t);
     if (mine) { const b = document.createElement('button'); b.type = 'button'; b.className = 'ai-link ai-danger'; b.dataset.act = 'clearmine'; b.textContent = '삭제'; b.title = '이 브라우저에 저장된 ' + mine + '행을 삭제해요 (data 파일은 그대로)'; el.appendChild(b); }
     el.hidden = false;
@@ -12346,7 +12347,7 @@ function goToLine(viewId, idx) {
     if (S.work.custom) { customSync(btn, hint); return; }
     const ch = S.ch, others = newChs();
     btn.disabled = !ch;
-    { const en = expectedFileName(); btn.textContent = '내보내기'; btn.title = ch ? fileOf(ch) + (isNewCh(ch) ? ' (새 파일)' : ' (덮어쓰기용)') : (en || ''); }
+    { const en = expectedFileName(); btn.textContent = '내보내기'; btn.title = ch ? fileOf(ch) + ' (' + SJ_t(isNewCh(ch) ? '새 파일' : '덮어쓰기용') + ')' : (en || ''); }
     let h;
     if (!ch) h = isNaN(S.book) ? '위에서 ' + S.work.unit + ' 번호를 고르면 이 권의 파일을 받을 수 있어요.' : S.work.label + ' ' + S.book + S.work.unit + '은 아직 저장된 행이 없어요. 한 행이라도 코딩해서 저장하면 data 파일이 자동으로 만들어져요.';
     else if (isNewCh(ch)) h = '새 권이에요. ' + fileOf(ch) + ' 를 shell.html과 같은 위치의 data 폴더에 넣으면 끝이에요. 서재에서 이 권의 칸을 누르면 그 이름의 파일을 찾아 바로 열어요.';
@@ -16182,7 +16183,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
     box.querySelectorAll('.mac-tile').forEach(function (tile) {
       var n = +tile.textContent, name = list[n - 1]; if (!name || tile.querySelector('span')) return;
       tile.textContent = ''; var b = document.createElement('b'), s = document.createElement('span'), rd = READ[key] && READ[key][n - 1];
-      b.textContent = n; s.textContent = name; s.lang = hanLang(key); tile.appendChild(b); tile.appendChild(s);
+      b.textContent = n; var hl = hanLang(key); if (hl === 'ko' && window.SJ_t) { s.textContent = SJ_t(name); } else { s.textContent = name; s.lang = hl; } tile.appendChild(b); tile.appendChild(s);   // 한자 제목이 아닌 한국어 제목(이그나티우스 등)은 화면 언어로
       if ((window.UI_LANG || 'ko') !== 'ko') rd = '';   // 한국어 독음은 한국어 화면에서만
       if (rd) { var k = document.createElement('small'); k.textContent = rd; tile.appendChild(k); }
       tile.setAttribute('aria-label', tile.getAttribute('aria-label') + ' · ' + name + (rd ? ' ' + rd : ''));   // ' · ' 로 이어야 번역기가 앞부분을 따로 옮긴다
@@ -16191,7 +16192,7 @@ html.uv-mast .site-header-inner>.brand .brand-text{opacity:0;transition:opacity 
   function viewTitle(viewId) {
     var m = /^view-([a-z]+?)(\d+)$/.exec(viewId || ''), v = m && CH[m[1]] && document.getElementById(viewId); if (!v) return;
     var name = CH[m[1]][m[2] - 1], h = v.querySelector('h1'); if (!name || !h || v.querySelector('.sj-ch-title')) return;
-    var p = document.createElement('p'); p.className = 'sj-ch-title'; p.lang = hanLang(m[1]); p.textContent = name; h.parentNode.insertBefore(p, h.nextSibling);
+    var p = document.createElement('p'); p.className = 'sj-ch-title'; var hl2 = hanLang(m[1]); if (hl2 === 'ko' && window.SJ_t) p.textContent = SJ_t(name); else { p.lang = hl2; p.textContent = name; } h.parentNode.insertBefore(p, h.nextSibling);
     var rd = READ[m[1]] && READ[m[1]][m[2] - 1]; if (rd) { var k = document.createElement('small'); k.lang = 'ko'; k.textContent = rd; p.appendChild(k); }
   }
   if (typeof rebuildBookGrid === 'function') {
@@ -16454,7 +16455,9 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   function goLang(l) {
     try { localStorage.setItem('uiLang', l); } catch (e) {}
     if (window.__SJ_STATIC) { location.href = 'shell.html?lang=' + l + location.hash; return; }   // 정적 장 페이지는 언어가 고정이라 앱 주소로
-    location.href = location.pathname + location.search.replace(/([?&])lang=[\w-]+&?/, '$1').replace(/[?&]$/, '') + location.hash;
+    var q = location.search.replace(/([?&])lang=[\w-]+&?/, '$1').replace(/[?&]$/, '');
+    if (q === location.search) location.reload();   // 주소가 그대로(# 만 있음)면 href 대입으로는 새로 읽지 않는다
+    else location.href = location.pathname + q + location.hash;
   }
   // 언어 고르기: <select>를 쓰면 공용 드롭다운(mac-dd)과 아이폰 기본 선택창이 겹쳐 떠서, 메뉴 안에서 펼치는 목록으로 만든다
   function addSwitcher() {
