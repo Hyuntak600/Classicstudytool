@@ -4,20 +4,67 @@
    "author": "Virgilio",
    "intro": "La Eneida de Virgilio, épica latina en hexámetros dactílicos (29–19 a. C.): 12 libros sobre Eneas, que huye de Troya y navega a Italia para fundar el pueblo romano.\n\nLos seis primeros libros narran sus viajes, su amor por Dido de Cartago y su descenso al inframundo; los seis últimos, la guerra en el Lacio contra Turno. Escrita bajo Augusto, es el poema central de la literatura latina y un clásico de las clases de latín.\n\nEn Unstolen puedes leer el texto latino completo, línea a línea. Puedes marcar las sílabas largas y breves (escansión) en cada verso. Cada línea tiene espacio para tu propia traducción y tus notas."
   },
+  "cid": {
+   "intro": "El Cantar de mio Cid, poema épico anónimo en castellano medieval de hacia 1200: tres cantares y unos 3.700 versos, la epopeya más antigua conservada en español.\n\nDesterrado por su rey, Rodrigo Díaz de Vivar, el Cid, conquista Valencia y recupera su honra en las cortes frente a los infantes de Carrión, que ultrajaron a sus hijas. Basado en un personaje real del siglo XI, presenta un héroe mesurado y humano.\n\nEn Unstolen puedes leer el texto castellano medieval línea a línea, con la categoría, el análisis morfológico y el significado de cada palabra en el primer cantar. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "conf": {
+   "author": "Agustín de Hipona",
+   "intro": "Las Confesiones de Agustín, 13 libros escritos en latín hacia 397–400: una mirada a su propia vida contada como una oración dirigida a Dios.\n\nConfiesa el robo de peras de niño, sus estudios en Cartago y sus años maniqueos, a su madre Mónica y su conversión en un jardín de Milán al oír «Toma y lee». Los últimos libros meditan sobre la memoria, el tiempo y la creación del Génesis; a menudo se la llama la primera autobiografía de Occidente.\n\nEn Unstolen puedes leer el texto latino completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "daodejing": {
+   "author": "Laozi",
+   "intro": "El Daodejing (Tao Te Ching), atribuido a Laozi, es el clásico taoísta escrito en chino literario hacia el periodo de los Reinos Combatientes: unos 5.000 caracteres en 81 capítulos.\n\nEmpieza «El Dao que puede decirse no es el Dao constante» y habla del Dao sin nombre y de su poder (de), de la acción sin forzar (wuwei), de la suavidad y la humildad. Sus versos breves y densos lo han hecho el clásico chino más traducido.\n\nEn Unstolen puedes leer el texto en chino clásico completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "gallic": {
+   "author": "Julio César",
+   "intro": "La guerra de las Galias (Commentarii de Bello Gallico) de Julio César, relato en prosa latina clásica de las campañas en la Galia (58–50 a. C.): 8 libros, el último de Hircio.\n\nEmpieza «Toda la Galia está dividida en tres partes» y va de los helvecios y los germanos a las expediciones a Britania y el asedio de Alesia contra Vercingétorix. Escrito con sobriedad en tercera persona, es el primer texto en prosa clásico para estudiantes de latín.\n\nEn Unstolen puedes leer el texto latino completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "genesis": {
+   "intro": "Génesis, el primer libro de la Biblia hebrea y del Antiguo Testamento: 50 capítulos en hebreo bíblico, desde la creación del mundo hasta la muerte de José.\n\nPasa de la creación, el Edén, el diluvio y la torre de Babel a las historias de Abraham, Isaac, Jacob y José. Es fundamental para el judaísmo y el cristianismo, y es el primer texto que suele leer quien aprende hebreo bíblico.\n\nEn Unstolen puedes leer el texto hebreo línea a línea, con la categoría, el análisis morfológico y el significado de cada palabra en el capítulo 1. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
   "iliad": {
    "author": "Homero",
    "intro": "La Ilíada de Homero, poema épico griego en hexámetros dactílicos (hacia el siglo VIII a. C.): 24 cantos sobre la cólera de Aquiles en el décimo año de la guerra de Troya.\n\nConsiderada a menudo la primera obra de la literatura occidental, sigue a Aquiles tras su disputa con Agamenón, a Héctor defendiendo Troya, la muerte de Patroclo y la súplica de Príamo por el cuerpo de su hijo. Es un poema sobre el honor, el duelo, la muerte y la reconciliación.\n\nEn Unstolen puedes leer el texto griego línea a línea, con la categoría, el análisis morfológico y el significado de cada palabra. Algunos libros incluyen traducción por línea. Puedes marcar las sílabas largas y breves (escansión) en cada verso. Cada línea tiene espacio para tu propia traducción y tus notas."
   },
+  "john": {
+   "intro": "El Evangelio de Juan, cuarto evangelio del Nuevo Testamento: 21 capítulos en griego koiné de hacia finales del siglo I, que empieza «En el principio era el Verbo».\n\nNarra siete señales, los dichos «Yo soy», las conversaciones con Nicodemo y la samaritana, el largo discurso de despedida en la Última Cena y la Pasión y resurrección. Su vocabulario sencillo y sus frases cortas lo hacen el primer evangelio habitual para aprender griego.\n\nEn Unstolen puedes leer el texto griego koiné completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
   "lunyu": {
    "intro": "Las Analectas (Lunyu, 論語), dichos y breves diálogos de Confucio y sus discípulos en chino clásico, recopilados por sus seguidores tras su muerte, en 20 libros.\n\nTratan del aprendizaje, el ren (humanidad), los ritos, la piedad filial y el buen gobierno, y comienzan con la célebre frase sobre la alegría de aprender y practicar lo aprendido. Durante más de dos mil años fueron un texto central de la educación en China, Corea, Japón y Vietnam.\n\nEn Unstolen puedes leer el texto en chino clásico completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
   },
+  "lusiadas": {
+   "author": "Luís de Camões",
+   "intro": "Os Lusíadas de Luís de Camões, epopeya portuguesa publicada en 1572, en 10 cantos en octava real, la epopeya nacional de Portugal.\n\nSigue el viaje de Vasco da Gama a la India en 1497–1498 y entreteje por el camino la historia de Portugal. Célebre por el gigante Adamastor y la Isla de los Amores, fijó el modelo de la literatura en portugués.\n\nEn Unstolen puedes leer el texto portugués línea a línea, con la categoría, el análisis morfológico y el significado de cada palabra en el canto 1. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "matthew": {
+   "intro": "El Evangelio de Mateo, primer libro del Nuevo Testamento: 28 capítulos en griego koiné de finales del siglo I, desde la genealogía de Jesús hasta la resurrección.\n\nContiene el Sermón del Monte y el Padrenuestro, muchas parábolas, la Pasión y la Gran Comisión. Señala a menudo cómo se cumplen las profecías del Antiguo Testamento y es uno de los textos preferidos para aprender griego del Nuevo Testamento.\n\nEn Unstolen puedes leer el texto griego koiné completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "mengzi": {
+   "author": "Mencio",
+   "intro": "El Mengzi (Mencio): dichos y diálogos de Mencio (Meng Ke, siglo IV a. C.) y sus discípulos, clásico confuciano en chino literario, en 7 libros divididos en 14 partes.\n\nEn sus debates con gobernantes como el rey Hui de Liang defiende que la naturaleza humana es buena, que el rey debe gobernar con humanidad y justicia y que el pueblo es lo más importante. Es uno de los Cuatro Libros y se lee después de las Analectas.\n\nEn Unstolen puedes leer el texto en chino clásico completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
   "meta": {
    "author": "Ovidio",
-   "intro": "Las Metamorfosis de Ovidio, poema latino en hexámetros (hacia el 8 d. C.): 15 libros de mitos de transformación, desde la creación del mundo hasta Julio César.\n\nVuelve a contar unos 250 mitos, entre ellos Apolo y Dafne, Narciso y Eco, Píramo y Tisbe, Dédalo e Ícaro, y Orfeo y Eurídice. Desde Shakespeare, pintores, poetas y dramaturgos se han inspirado en él más que en casi cualquier otro libro antiguo.\n\nEn Unstolen puedes leer el texto latino línea a línea; los libros 1 y 14 incluyen además la categoría, el análisis morfológico y el significado de cada palabra. Puedes marcar las sílabas largas y breves (escansión) en cada verso. Cada línea tiene espacio para tu propia traducción y tus notas."
+   "intro": "Las Metamorfosis de Ovidio, poema latino en hexámetros (hacia el 8 d. C.): 15 libros de mitos de transformación, desde la creación del mundo hasta Julio César.\n\nVuelve a contar unos 250 mitos, entre ellos Apolo y Dafne, Narciso y Eco, Píramo y Tisbe, Dédalo e Ícaro, y Orfeo y Eurídice. Desde Shakespeare, pintores, poetas y dramaturgos se han inspirado en él más que en casi cualquier otro libro antiguo.\n\nEn Unstolen puedes leer el texto latino línea a línea, con la categoría, el análisis morfológico y el significado de cada palabra en los libros 1 y 14. Puedes marcar las sílabas largas y breves (escansión) en cada verso. Cada línea tiene espacio para tu propia traducción y tus notas."
   },
   "odyssey": {
    "author": "Homero",
-   "intro": "La Odisea de Homero, poema épico griego en hexámetros dactílicos (hacia el siglo VIII a. C.): 24 cantos sobre el viaje de diez años de Odiseo de Troya a Ítaca.\n\nOdiseo se enfrenta al Cíclope, a Circe, a las sirenas y a las sombras de los muertos, mientras su esposa Penélope resiste a los pretendientes y su hijo Telémaco sale en busca de noticias. Es una historia de astucia, hospitalidad, lealtad y regreso que ha marcado los relatos de aventuras.\n\nEn Unstolen puedes leer el texto griego línea a línea; los libros 1 a 8 incluyen además la categoría, el análisis morfológico y el significado de cada palabra. Puedes marcar las sílabas largas y breves (escansión) en cada verso. Cada línea tiene espacio para tu propia traducción y tus notas."
+   "intro": "La Odisea de Homero, poema épico griego en hexámetros dactílicos (hacia el siglo VIII a. C.): 24 cantos sobre el viaje de diez años de Odiseo de Troya a Ítaca.\n\nOdiseo se enfrenta al Cíclope, a Circe, a las sirenas y a las sombras de los muertos, mientras su esposa Penélope resiste a los pretendientes y su hijo Telémaco sale en busca de noticias. Es una historia de astucia, hospitalidad, lealtad y regreso que ha marcado los relatos de aventuras.\n\nEn Unstolen puedes leer el texto griego línea a línea, con la categoría, el análisis morfológico y el significado de cada palabra en los libros 1 a 8. Puedes marcar las sílabas largas y breves (escansión) en cada verso. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "psalms": {
+   "intro": "Los Salmos: 150 poemas en hebreo bíblico de los Escritos de la Biblia hebrea, una colección de oraciones e himnos reunidos durante varios siglos.\n\nDan gracias, se lamentan, confiesan y confían, y cantan al rey y al templo; muchos llevan el nombre de David. Se rezan a diario en el culto judío y cristiano, y muestran como ningún otro libro el paralelismo de la poesía hebrea.\n\nEn Unstolen puedes leer el texto hebreo completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "quijote": {
+   "author": "Miguel de Cervantes",
+   "intro": "Don Quijote de la Mancha, de Miguel de Cervantes, novela publicada en 1605 y 1615 en dos partes, 126 capítulos en total, considerada a menudo la primera novela moderna.\n\nAlonso Quijano, hidalgo que ha perdido el juicio leyendo libros de caballerías, sale como caballero andante con su escudero Sancho Panza y toma los molinos por gigantes. Entre la risa y la tristeza, la realidad y la ilusión, es la obra central de la literatura en español.\n\nEn Unstolen puedes leer el texto español completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "sanguo": {
+   "author": "Luo Guanzhong",
+   "intro": "El Romance de los Tres Reinos de Luo Guanzhong, novela de 120 capítulos de inicios de los Ming (siglo XIV): un siglo, de los Turbantes Amarillos a la unificación Jin.\n\nLiu Bei, Guan Yu y Zhang Fei se juran hermandad en el huerto de los melocotoneros; Cao Cao, Sun Quan y el estratega Zhuge Liang marcan la época. Es una de las cuatro grandes novelas clásicas chinas y la más leída de Asia oriental, en un chino literario sencillo.\n\nEn Unstolen puedes leer el texto en chino clásico línea a línea, con la categoría, el análisis morfológico y el significado de cada palabra en el capítulo 1. Cada línea tiene espacio para tu propia traducción y tus notas."
+  },
+  "sunzi": {
+   "author": "Sun Tzu",
+   "intro": "El arte de la guerra (Sunzi bingfa), atribuido a Sun Wu, es un tratado de estrategia en chino literario de hacia finales del periodo de Primaveras y Otoños, en 13 capítulos.\n\nEnseña a calcular antes de la batalla y sostiene que la mejor victoria se logra sin combatir. Célebre por «Conoce al enemigo y conócete a ti mismo, y en cien batallas no correrás peligro», hoy se lee también como clásico de la empresa y la negociación.\n\nEn Unstolen puedes leer el texto en chino clásico completo, línea a línea. Cada línea tiene espacio para tu propia traducción y tus notas."
   }
  }
 }

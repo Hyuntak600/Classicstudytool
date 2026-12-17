@@ -4,20 +4,67 @@
    "author": "Virgilio",
    "intro": "L'Eneide di Virgilio, poema epico latino in esametri dattilici (29–19 a.C.): 12 libri su Enea, che fugge da Troia e naviga verso l'Italia per fondare il popolo romano.\n\nI primi sei libri raccontano il suo viaggio, l'amore per Didone di Cartagine e la discesa agli inferi; gli ultimi sei la guerra nel Lazio contro Turno. Scritta sotto Augusto, è il poema centrale della letteratura latina e un classico delle lezioni di latino.\n\nSu Unstolen puoi leggere l'intero testo latino riga per riga. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
   },
+  "cid": {
+   "intro": "Il Cantar de mio Cid, poema epico anonimo in castigliano antico del 1200 circa: tre cantari e circa 3.700 versi, la più antica epopea conservata in spagnolo.\n\nEsiliato dal re, il cavaliere Rodrigo Díaz de Vivar, il Cid, conquista Valencia e ottiene giustizia in tribunale contro gli infanti di Carrión, che hanno oltraggiato le sue figlie. Ispirato a una figura reale dell'XI secolo, ritrae un eroe misurato e umano.\n\nSu Unstolen puoi leggere il testo castigliano antico riga per riga, con parte del discorso, analisi morfologica e significato di ogni parola nel primo cantare. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "conf": {
+   "author": "Agostino d'Ippona",
+   "intro": "Le Confessioni di Agostino, 13 libri scritti in latino intorno al 397–400: uno sguardo sulla propria vita in forma di preghiera rivolta a Dio.\n\nConfessa il furto delle pere da ragazzo, gli studi a Cartagine e gli anni manichei, ricorda la madre Monica e la conversione in un giardino di Milano dopo aver udito «Prendi e leggi». Gli ultimi libri meditano su memoria, tempo e creazione della Genesi; è spesso detta la prima autobiografia dell'Occidente.\n\nSu Unstolen puoi leggere l'intero testo latino riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "daodejing": {
+   "author": "Laozi",
+   "intro": "Il Daodejing (Tao Te Ching), attribuito a Laozi, è il classico taoista in cinese letterario dell'epoca degli Stati Combattenti circa: circa 5.000 caratteri in 81 capitoli.\n\nSi apre con «La Via che può essere detta non è la Via eterna» e parla del Dao senza nome e della sua virtù (de), dell'agire senza forzare (wuwei), della morbidezza e dell'umiltà. I versi brevi e densi ne hanno fatto il classico cinese più tradotto.\n\nSu Unstolen puoi leggere l'intero testo in cinese classico riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "gallic": {
+   "author": "Giulio Cesare",
+   "intro": "Il De bello Gallico di Giulio Cesare, resoconto in prosa latina classica delle campagne in Gallia del 58–50 a.C.: 8 libri, l'ultimo aggiunto da Irzio.\n\nSi apre con «La Gallia nel suo insieme è divisa in tre parti» e va dagli Elvezi e dai Germani alle spedizioni in Britannia e all'assedio di Alesia contro Vercingetorige. Scritto con sobrietà in terza persona, è il primo testo in prosa classico per chi studia il latino.\n\nSu Unstolen puoi leggere l'intero testo latino riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "genesis": {
+   "intro": "La Genesi, primo libro della Bibbia ebraica e dell'Antico Testamento: 50 capitoli in ebraico biblico, dalla creazione del mondo alla morte di Giuseppe.\n\nPassa dalla creazione, dall'Eden, dal diluvio e dalla torre di Babele alle storie di Abramo, Isacco, Giacobbe e Giuseppe. È fondamentale per ebraismo e cristianesimo ed è il primo testo che si legge studiando l'ebraico biblico.\n\nSu Unstolen puoi leggere il testo ebraico riga per riga, con parte del discorso, analisi morfologica e significato di ogni parola nel capitolo 1. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
   "iliad": {
    "author": "Omero",
    "intro": "L'Iliade di Omero, poema epico greco in esametri dattilici (VIII secolo a.C. circa): 24 libri sull'ira di Achille nel decimo anno della guerra di Troia.\n\nSpesso considerata la prima opera della letteratura occidentale, segue Achille dopo la lite con Agamennone, Ettore che difende Troia, la morte di Patroclo e la supplica di Priamo per il corpo del figlio. È un poema sull'onore, il dolore, la morte e la riconciliazione.\n\nSu Unstolen puoi leggere il testo greco riga per riga, con parte del discorso, analisi morfologica e significato di ogni parola. Alcuni libri includono la traduzione riga per riga. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
   },
+  "john": {
+   "intro": "Il Vangelo secondo Giovanni, quarto vangelo del Nuovo Testamento: 21 capitoli in greco della koinè della fine del I secolo circa, che si apre con «In principio era il Verbo».\n\nRacconta sette segni, i detti «Io sono», i dialoghi con Nicodemo e la samaritana, il lungo discorso d'addio dell'Ultima Cena, la Passione e la risurrezione. Il lessico semplice e le frasi brevi ne fanno di solito il primo vangelo letto in greco.\n\nSu Unstolen puoi leggere l'intero testo greco della koinè riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
   "lunyu": {
    "intro": "I Dialoghi di Confucio (Lunyu, 論語), detti e brevi dialoghi di Confucio e dei suoi discepoli in cinese classico, raccolti dai seguaci dopo la sua morte, in 20 libri.\n\nParlano di studio, ren (umanità), riti, pietà filiale e buon governo, e si aprono con la celebre frase sulla gioia di studiare e mettere in pratica ciò che si è appreso. Per oltre duemila anni sono stati un testo centrale dell'educazione in Cina, Corea, Giappone e Vietnam.\n\nSu Unstolen puoi leggere l'intero testo in cinese classico riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
   },
+  "lusiadas": {
+   "author": "Luís de Camões",
+   "intro": "I Lusiadi (Os Lusíadas) di Luís de Camões, poema epico portoghese pubblicato nel 1572, in 10 canti in ottava rima, l'epopea nazionale del Portogallo.\n\nSegue il viaggio di Vasco da Gama verso l'India nel 1497–1498 e intreccia lungo il cammino la storia del Portogallo. Famoso per il gigante Adamastor e l'Isola dell'Amore, è diventato il modello della letteratura in portoghese.\n\nSu Unstolen puoi leggere il testo portoghese riga per riga, con parte del discorso, analisi morfologica e significato di ogni parola nel canto 1. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "matthew": {
+   "intro": "Il Vangelo secondo Matteo, primo libro del Nuovo Testamento: 28 capitoli in greco della koinè della fine del I secolo, dalla genealogia di Gesù alla risurrezione.\n\nContiene il Discorso della montagna e il Padre nostro, molte parabole, la Passione e il mandato missionario. Sottolinea spesso il compiersi delle profezie dell'Antico Testamento ed è tra i testi preferiti per studiare il greco del Nuovo Testamento.\n\nSu Unstolen puoi leggere l'intero testo greco della koinè riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "mengzi": {
+   "author": "Mencio",
+   "intro": "Il Mengzi (Mencio): detti e dialoghi di Mencio (Meng Ke, IV secolo a.C.) e dei suoi discepoli, classico confuciano in cinese letterario, in 7 libri divisi in 14 parti.\n\nNei dibattiti con sovrani come il re Hui di Liang sostiene che la natura umana è buona, che il re deve governare con umanità e giustizia e che il popolo conta più di tutto. È uno dei Quattro Libri e si legge di solito dopo i Dialoghi.\n\nSu Unstolen puoi leggere l'intero testo in cinese classico riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
   "meta": {
    "author": "Ovidio",
-   "intro": "Le Metamorfosi di Ovidio, poema latino in esametri dattilici (concluso intorno all'8 d.C.): 15 libri di miti di trasformazione, dalla creazione del mondo a Giulio Cesare.\n\nRiprende circa 250 miti, tra cui Apollo e Dafne, Narciso ed Eco, Piramo e Tisbe, Dedalo e Icaro, Orfeo ed Euridice. Da Shakespeare in poi pittori, poeti e drammaturghi vi hanno attinto più che a quasi ogni altro libro antico.\n\nSu Unstolen puoi leggere il testo latino riga per riga; i libri 1 e 14 riportano anche parte del discorso, analisi morfologica e significato di ogni parola. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
+   "intro": "Le Metamorfosi di Ovidio, poema latino in esametri dattilici (concluso intorno all'8 d.C.): 15 libri di miti di trasformazione, dalla creazione del mondo a Giulio Cesare.\n\nRiprende circa 250 miti, tra cui Apollo e Dafne, Narciso ed Eco, Piramo e Tisbe, Dedalo e Icaro, Orfeo ed Euridice. Da Shakespeare in poi pittori, poeti e drammaturghi vi hanno attinto più che a quasi ogni altro libro antico.\n\nSu Unstolen puoi leggere il testo latino riga per riga, con parte del discorso, analisi morfologica e significato di ogni parola nei libri 1 e 14. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
   },
   "odyssey": {
    "author": "Omero",
-   "intro": "L'Odissea di Omero, poema epico greco in esametri dattilici (VIII secolo a.C. circa): 24 libri sul viaggio decennale di Odisseo da Troia a Itaca.\n\nOdisseo affronta il Ciclope, Circe, le Sirene e le ombre dei morti, mentre la moglie Penelope resiste ai pretendenti e il figlio Telemaco parte in cerca di notizie. È una storia di astuzia, ospitalità, fedeltà e ritorno che ha segnato i racconti d'avventura.\n\nSu Unstolen puoi leggere il testo greco riga per riga; i libri 1–8 riportano anche parte del discorso, analisi morfologica e significato di ogni parola. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
+   "intro": "L'Odissea di Omero, poema epico greco in esametri dattilici (VIII secolo a.C. circa): 24 libri sul viaggio decennale di Odisseo da Troia a Itaca.\n\nOdisseo affronta il Ciclope, Circe, le Sirene e le ombre dei morti, mentre la moglie Penelope resiste ai pretendenti e il figlio Telemaco parte in cerca di notizie. È una storia di astuzia, ospitalità, fedeltà e ritorno che ha segnato i racconti d'avventura.\n\nSu Unstolen puoi leggere il testo greco riga per riga, con parte del discorso, analisi morfologica e significato di ogni parola nei libri 1–8. Puoi segnare sillabe lunghe e brevi (scansione) in ogni verso. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "psalms": {
+   "intro": "I Salmi: 150 poesie in ebraico biblico tratte dagli Scritti della Bibbia ebraica, una raccolta di preghiere e inni formatasi nel corso di secoli.\n\nRingraziano, si lamentano, confessano e confidano, e cantano il re e il tempio; molti portano il nome di Davide. Pregati ogni giorno nel culto ebraico e cristiano, mostrano meglio di ogni altro libro il parallelismo della poesia ebraica.\n\nSu Unstolen puoi leggere l'intero testo ebraico riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "quijote": {
+   "author": "Miguel de Cervantes",
+   "intro": "Don Chisciotte di Miguel de Cervantes, romanzo spagnolo pubblicato nel 1605 e nel 1615 in due parti, 126 capitoli in tutto, spesso definito il primo romanzo moderno.\n\nAlonso Quijano, gentiluomo di campagna perso nei romanzi cavallereschi, parte come cavaliere errante con lo scudiero Sancho Panza e scambia i mulini a vento per giganti. Tra comicità e malinconia, realtà e illusione, è l'opera centrale della letteratura spagnola.\n\nSu Unstolen puoi leggere l'intero testo spagnolo riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "sanguo": {
+   "author": "Luo Guanzhong",
+   "intro": "Il Romanzo dei Tre Regni di Luo Guanzhong, romanzo in 120 capitoli compilato all'inizio dei Ming (XIV secolo): un secolo, dai Turbanti Gialli alla riunificazione dei Jin.\n\nLiu Bei, Guan Yu e Zhang Fei si giurano fratellanza nel giardino dei peschi; Cao Cao, Sun Quan e lo stratega Zhuge Liang segnano l'epoca. È uno dei quattro grandi romanzi classici cinesi e il più letto dell'Asia orientale, in un cinese letterario semplice.\n\nSu Unstolen puoi leggere il testo in cinese classico riga per riga, con parte del discorso, analisi morfologica e significato di ogni parola nel capitolo 1. Ogni riga ha spazio per la tua traduzione e le tue note."
+  },
+  "sunzi": {
+   "author": "Sun Tzu",
+   "intro": "L'arte della guerra (Sunzi bingfa), attribuita a Sun Wu, è un trattato di strategia in cinese letterario della tarda epoca delle Primavere e degli Autunni, in 13 capitoli.\n\nInsegna a calcolare prima della battaglia e ritiene che la vittoria migliore si ottenga senza combattere. Famosa per «Conosci il nemico e conosci te stesso, e in cento battaglie non sarai in pericolo», oggi si legge anche come classico di gestione e negoziazione.\n\nSu Unstolen puoi leggere l'intero testo in cinese classico riga per riga. Ogni riga ha spazio per la tua traduzione e le tue note."
   }
  }
 }
