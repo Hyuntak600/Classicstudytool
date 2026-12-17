@@ -3925,8 +3925,7 @@ window.__COVERS = {
   "holder": "국립고궁박물원 (타이베이)",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Le_palais_Han_par_Zhao_Boju.jpg",
-  "note": "",
-  "fetch": "https://upload.wikimedia.org/wikipedia/commons/4/41/Le_palais_Han_par_Zhao_Boju.jpg"
+  "note": ""
  },
  "shelfHouhanshu": {
   "name": "후한서",
