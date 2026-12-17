@@ -6257,7 +6257,18 @@ function closeSheet() {
   sheetTimer = setTimeout(() => { if (!sheetEl.classList.contains('show')) sheetPad.innerHTML = ''; }, PANEL_CLEAR_MS);
 }
 
+// 단어 정보 칸에 HTML로 넣는 글: 허용한 짧은 서식(<sup> <sub> <i> <b> <em> <strong> <br>, 속성 없이)만 살리고 나머지 '<'는 글자로 보인다.
+// 가져온 JSON에 든 스크립트가 실행되지 않게 하고(보안 검토 2026-12-17), 통사 표기 '<SUBJ>' '<NP>' 같은 글이 태그로 먹혀 사라지던 것도 보이게 한다.
+const SJ_RICH_FIELDS = ['g', 'lemma', 'pos', 'parse', 'principalParts', 'gloss', 'meaning', 'gloss_kr', 'gloss_en', 'gloss_note', 'syntax', 'background', 'etymology', 'textcrit', 'pinyin', 'hun'];
+function SJ_safeRich(s) { return typeof s === 'string' && s.indexOf('<') >= 0 ? s.replace(/<(?!\/?(?:sup|sub|i|b|em|strong|br)\s*\/?>)/gi, '&lt;') : s; }
+function SJ_safeWord(w) {
+  if (!w || typeof w !== 'object') return w;
+  let c = null;
+  SJ_RICH_FIELDS.forEach(k => { const v = w[k]; if (typeof v === 'string' && v.indexOf('<') >= 0) { const nv = SJ_safeRich(v); if (nv !== v) { if (!c) c = Object.assign({}, w); c[k] = nv; } } });
+  return c || w;
+}
 function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
+  w = SJ_safeWord(w);
   blockEl.querySelectorAll('.greek-word').forEach(s => s.classList.remove('active'));
   if (el) el.classList.add('active');
 
@@ -15378,7 +15389,7 @@ async function ankiDownload(scopes, kind, st) {
 }
 function addAnki(anchor, getScopes) {
   var wrap = document.createElement('span'); wrap.className = 'sj-anki';
-  wrap.innerHTML = '<button type="button" class="vocab-backup-btn" data-k="tsv">🃏 Anki .tsv</button> <button type="button" class="vocab-backup-btn" data-k="csv">🃏 Anki .csv</button> <span class="sj-st"></span>';
+  wrap.innerHTML = '<button type="button" class="vocab-backup-btn" data-k="tsv">Anki .tsv</button> <button type="button" class="vocab-backup-btn" data-k="csv">Anki .csv</button> <span class="sj-st" role="status"></span>';
   var st = function (t) { wrap.querySelector('.sj-st').textContent = t; };
   wrap.addEventListener('click', function (e) { var k = e.target.getAttribute && e.target.getAttribute('data-k'); if (k) ankiDownload(getScopes(), k, st).catch(function (er) { st('실패: ' + er.message); }); });
   anchor.insertAdjacentElement('afterend', wrap);
@@ -15853,6 +15864,7 @@ function initFooter() {
     var cur = document.querySelector('.view.active'); if (cur) try { renderBooks(cur.id); } catch (e) {}
   });
 }
+initAnki();   // 단어장 첫 화면·챕터 화면의 Anki 내보내기 버튼(호출이 빠져 버튼이 안 나오던 것, 미사용 코드 조사 2026-12-17)
 initFooter();
 })();
 
