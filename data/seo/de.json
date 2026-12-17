@@ -4,20 +4,67 @@
    "author": "Vergil",
    "intro": "Vergils Aeneis, ein lateinisches Epos in Hexametern (29–19 v. Chr.): 12 Bücher über Aeneas, der aus Troja nach Italien flieht, um das römische Volk zu begründen.\n\nDie ersten sechs Bücher erzählen von seinen Irrfahrten, seiner Liebe zu Dido von Karthago und dem Gang in die Unterwelt, die letzten sechs vom Krieg in Latium gegen Turnus. Unter Augustus entstanden, ist sie das zentrale Gedicht der lateinischen Literatur und fester Bestandteil des Lateinunterrichts.\n\nAuf Unstolen liest du den vollständigen lateinischen Text Zeile für Zeile. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
   },
+  "cid": {
+   "intro": "Das Cantar de mio Cid, ein anonymes Epos in Altkastilisch aus der Zeit um 1200: drei Cantares mit rund 3700 Versen, das älteste erhaltene Epos in spanischer Sprache.\n\nVom König verbannt, erobert der Ritter Rodrigo Díaz de Vivar, der Cid, Valencia und erstreitet vor Gericht seine Ehre gegen die Infanten von Carrión, die seine Töchter geschändet haben. Nach einer realen Gestalt des 11. Jh. zeichnet es einen maßvollen, menschlichen Helden.\n\nAuf Unstolen liest du den altkastilischen Text Zeile für Zeile, in dem ersten Cantar mit Wortart, Formbestimmung und Bedeutung jedes Wortes. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "conf": {
+   "author": "Augustinus",
+   "intro": "Augustinus' Bekenntnisse (Confessiones), 13 Bücher in Latein, um 397–400 geschrieben: ein Rückblick auf das eigene Leben in Form eines Gebets an Gott.\n\nEr bekennt den Birnendiebstahl als Junge, sein Studium in Karthago und die Jahre als Manichäer, erzählt von seiner Mutter Monika und der Bekehrung in einem Mailänder Garten nach dem Ruf „Nimm und lies“. Die letzten Bücher bedenken Gedächtnis, Zeit und die Schöpfung der Genesis; oft gilt es als erste Autobiographie des Abendlandes.\n\nAuf Unstolen liest du den vollständigen lateinischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "daodejing": {
+   "author": "Laozi",
+   "intro": "Das Daodejing (Tao Te King), Laozi zugeschrieben, ist der daoistische Klassiker in literarischem Chinesisch aus der Zeit der Streitenden Reiche: rund 5000 Zeichen in 81 Kapiteln.\n\nEs beginnt mit „Das Dao, das sich aussprechen lässt, ist nicht das ewige Dao“ und spricht vom namenlosen Dao und seiner Kraft (de), vom Nicht-Eingreifen (wuwei), von Weichheit und Demut. Seine knappen Sätze machten es zum meistübersetzten chinesischen Klassiker.\n\nAuf Unstolen liest du den vollständigen klassisch-chinesischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "gallic": {
+   "author": "Julius Caesar",
+   "intro": "Julius Caesars Gallischer Krieg (Commentarii de Bello Gallico), Bericht in klassischem Latein über die Feldzüge in Gallien 58–50 v. Chr.: 8 Bücher, das letzte von Hirtius.\n\nEr beginnt mit „Gallien als Ganzes ist in drei Teile geteilt“ und reicht von Helvetiern und Germanen über die Fahrten nach Britannien bis zur Belagerung von Alesia gegen Vercingetorix. In schlichter dritter Person geschrieben, ist er die klassische erste Prosalektüre im Lateinunterricht.\n\nAuf Unstolen liest du den vollständigen lateinischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "genesis": {
+   "intro": "Genesis, das erste Buch der Hebräischen Bibel und des Alten Testaments: 50 Kapitel in biblischem Hebräisch, von der Schöpfung bis zum Tod Josefs.\n\nEs führt von Schöpfung, Eden, Sintflut und Turmbau zu Babel zu den Geschichten von Abraham, Isaak, Jakob und Josef. Es ist grundlegend für Judentum und Christentum und meist der erste Text, den man im Bibelhebräisch liest.\n\nAuf Unstolen liest du den hebräischen Text Zeile für Zeile, in Kapitel 1 mit Wortart, Formbestimmung und Bedeutung jedes Wortes. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
   "iliad": {
    "author": "Homer",
    "intro": "Homers Ilias, ein altgriechisches Epos in daktylischen Hexametern (um das 8. Jh. v. Chr.): 24 Gesänge über den Zorn des Achilleus im zehnten Jahr des Trojanischen Krieges.\n\nOft gilt sie als erstes Werk der europäischen Literatur. Sie folgt Achilleus nach seinem Streit mit Agamemnon, Hektor bei der Verteidigung Trojas, dem Tod des Patroklos und Priamos' Bitte um den Leichnam seines Sohnes – ein Gedicht über Ehre, Trauer, Tod und Versöhnung.\n\nAuf Unstolen liest du den griechischen Text Zeile für Zeile, mit Wortart, Formbestimmung und Bedeutung jedes Wortes. Einige Bücher enthalten Zeilenübersetzungen. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
   },
+  "john": {
+   "intro": "Das Johannesevangelium, das vierte Evangelium des Neuen Testaments: 21 Kapitel in Koine-Griechisch vom Ende des 1. Jh., beginnend mit „Im Anfang war das Wort“.\n\nEs erzählt sieben Zeichen, die Ich-bin-Worte, die Gespräche mit Nikodemus und der Samariterin, die langen Abschiedsreden beim letzten Mahl sowie Passion und Auferstehung. Wegen seines einfachen Wortschatzes ist es oft das erste Evangelium beim Griechischlernen.\n\nAuf Unstolen liest du den vollständigen griechischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
   "lunyu": {
    "intro": "Die Gespräche des Konfuzius (Lunyu, 論語), Aussprüche und kurze Dialoge von Konfuzius und seinen Schülern in klassischem Chinesisch, nach seinem Tod gesammelt, in 20 Büchern.\n\nSie handeln vom Lernen, von ren (Menschlichkeit), Ritus, kindlicher Pietät und guter Regierung und beginnen mit dem berühmten Satz über die Freude am Lernen und Üben. Über zweitausend Jahre waren sie ein Kerntext der Bildung in China, Korea, Japan und Vietnam.\n\nAuf Unstolen liest du den vollständigen klassisch-chinesischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
   },
+  "lusiadas": {
+   "author": "Luís de Camões",
+   "intro": "Luís de Camões' Die Lusiaden (Os Lusíadas), ein portugiesisches Epos von 1572 in 10 Gesängen in Stanzen (Ottaverime), das Nationalepos Portugals.\n\nEs folgt Vasco da Gamas Fahrt nach Indien 1497–98 und erzählt unterwegs die Geschichte Portugals. Berühmt für den Riesen Adamastor und die Liebesinsel, wurde es zum Maßstab der portugiesischsprachigen Literatur.\n\nAuf Unstolen liest du den portugiesischen Text Zeile für Zeile, in Gesang 1 mit Wortart, Formbestimmung und Bedeutung jedes Wortes. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "matthew": {
+   "intro": "Das Matthäusevangelium, das erste Buch des Neuen Testaments: 28 Kapitel in Koine-Griechisch aus dem späten 1. Jh., vom Stammbaum Jesu bis zur Auferstehung.\n\nEs enthält die Bergpredigt und das Vaterunser, viele Gleichnisse, die Passion und den Missionsbefehl. Oft zeigt es, wie sich alttestamentliche Verheißungen erfüllen, und es ist ein beliebter Text zum Lernen des neutestamentlichen Griechisch.\n\nAuf Unstolen liest du den vollständigen griechischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "mengzi": {
+   "author": "Menzius",
+   "intro": "Das Mengzi (Menzius): Aussprüche und Gespräche des Menzius (Meng Ke, 4. Jh. v. Chr.) und seiner Schüler, ein konfuzianischer Klassiker, 7 Bücher in 14 Teilen.\n\nIm Streitgespräch mit Herrschern wie König Hui von Liang vertritt er, dass die menschliche Natur gut ist, dass ein König mit Menschlichkeit und Gerechtigkeit regieren soll und das Volk das Wichtigste ist. Es gehört zu den Vier Büchern und folgt meist auf die Gespräche.\n\nAuf Unstolen liest du den vollständigen klassisch-chinesischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
   "meta": {
    "author": "Ovid",
-   "intro": "Ovids Metamorphosen, ein lateinisches Gedicht in Hexametern (um 8 n. Chr.): 15 Bücher Verwandlungsmythen, von der Erschaffung der Welt bis zu Julius Caesar.\n\nEs erzählt rund 250 Mythen neu, darunter Apollo und Daphne, Narziss und Echo, Pyramus und Thisbe, Daedalus und Ikarus sowie Orpheus und Eurydike. Seit Shakespeare haben Maler, Dichter und Dramatiker aus kaum einem antiken Buch so viel geschöpft.\n\nAuf Unstolen liest du den lateinischen Text Zeile für Zeile; die Bücher 1 und 14 enthalten zusätzlich Wortart, Formbestimmung und Bedeutung jedes Wortes. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+   "intro": "Ovids Metamorphosen, ein lateinisches Gedicht in Hexametern (um 8 n. Chr.): 15 Bücher Verwandlungsmythen, von der Erschaffung der Welt bis zu Julius Caesar.\n\nEs erzählt rund 250 Mythen neu, darunter Apollo und Daphne, Narziss und Echo, Pyramus und Thisbe, Daedalus und Ikarus sowie Orpheus und Eurydike. Seit Shakespeare haben Maler, Dichter und Dramatiker aus kaum einem antiken Buch so viel geschöpft.\n\nAuf Unstolen liest du den lateinischen Text Zeile für Zeile, in den Büchern 1 und 14 mit Wortart, Formbestimmung und Bedeutung jedes Wortes. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
   },
   "odyssey": {
    "author": "Homer",
-   "intro": "Homers Odyssee, ein altgriechisches Epos in daktylischen Hexametern (um das 8. Jh. v. Chr.): 24 Gesänge über die zehnjährige Heimfahrt des Odysseus von Troja nach Ithaka.\n\nOdysseus begegnet dem Kyklopen, Kirke, den Sirenen und den Schatten der Toten, während seine Frau Penelope die Freier hinhält und sein Sohn Telemachos nach Nachricht sucht. Eine Geschichte über List, Gastfreundschaft, Treue und Heimkehr, die Abenteuererzählungen bis heute prägt.\n\nAuf Unstolen liest du den griechischen Text Zeile für Zeile; die Bücher 1–8 enthalten zusätzlich Wortart, Formbestimmung und Bedeutung jedes Wortes. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+   "intro": "Homers Odyssee, ein altgriechisches Epos in daktylischen Hexametern (um das 8. Jh. v. Chr.): 24 Gesänge über die zehnjährige Heimfahrt des Odysseus von Troja nach Ithaka.\n\nOdysseus begegnet dem Kyklopen, Kirke, den Sirenen und den Schatten der Toten, während seine Frau Penelope die Freier hinhält und sein Sohn Telemachos nach Nachricht sucht. Eine Geschichte über List, Gastfreundschaft, Treue und Heimkehr, die Abenteuererzählungen bis heute prägt.\n\nAuf Unstolen liest du den griechischen Text Zeile für Zeile, in den Büchern 1–8 mit Wortart, Formbestimmung und Bedeutung jedes Wortes. In jedem Vers kannst du lange und kurze Silben markieren (Skansion). Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "psalms": {
+   "intro": "Die Psalmen: 150 Gedichte in biblischem Hebräisch aus den Schriften der Hebräischen Bibel, eine über Jahrhunderte gewachsene Sammlung von Gebeten und Hymnen.\n\nSie danken, klagen, bekennen und vertrauen und besingen König und Tempel; viele tragen den Namen Davids. Bis heute täglich im jüdischen und christlichen Gottesdienst gebetet, zeigen sie am klarsten den Parallelismus hebräischer Dichtung.\n\nAuf Unstolen liest du den vollständigen hebräischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "quijote": {
+   "author": "Miguel de Cervantes",
+   "intro": "Miguel de Cervantes' Don Quijote, ein spanischer Roman, erschienen 1605 (Teil I) und 1615 (Teil II), insgesamt 126 Kapitel, oft als erster moderner Roman bezeichnet.\n\nDer Landedelmann Alonso Quijano, berauscht von Ritterromanen, zieht als fahrender Ritter mit seinem Knappen Sancho Panza los und hält Windmühlen für Riesen. Zwischen Komik und Trauer, Wirklichkeit und Täuschung wurde er zum zentralen Werk der spanischen Literatur.\n\nAuf Unstolen liest du den vollständigen spanischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "sanguo": {
+   "author": "Luo Guanzhong",
+   "intro": "Luo Guanzhongs Geschichte der Drei Reiche, ein Roman in 120 Kapiteln der frühen Ming-Zeit (14. Jh.): ein Jahrhundert von den Gelben Turbanen bis zur Einigung der Jin.\n\nLiu Bei, Guan Yu und Zhang Fei schwören im Pfirsichgarten Brüderschaft; Cao Cao, Sun Quan und der Stratege Zhuge Liang prägen die Zeit. Einer der Vier großen Romane Chinas und der meistgelesene Roman Ostasiens, in schlichtem literarischem Chinesisch.\n\nAuf Unstolen liest du den klassisch-chinesischen Text Zeile für Zeile, in Kapitel 1 mit Wortart, Formbestimmung und Bedeutung jedes Wortes. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
+  },
+  "sunzi": {
+   "author": "Sunzi",
+   "intro": "Die Kunst des Krieges (Sunzi bingfa), Sun Wu zugeschrieben, ist eine Strategieschrift in literarischem Chinesisch aus der späten Frühlings- und Herbstperiode, in 13 Kapiteln.\n\nSie lehrt Berechnung vor der Schlacht und hält den Sieg ohne Kampf für den besten. Berühmt ist „Kenne den Feind und kenne dich selbst, und in hundert Schlachten gerätst du nicht in Gefahr“; heute wird sie auch als Klassiker für Führung und Verhandlung gelesen.\n\nAuf Unstolen liest du den vollständigen klassisch-chinesischen Text Zeile für Zeile. Zu jeder Zeile kannst du eine eigene Übersetzung und Notizen festhalten."
   }
  }
 }

@@ -18,6 +18,24 @@
    },
    "intro": "Virgil's Aeneid, a Latin epic in dactylic hexameter (29–19 BC): 12 books on Aeneas, who flees burning Troy and sails to Italy to found the Roman people.\n\nThe first six books follow his wanderings, his love for Dido of Carthage and his descent to the underworld; the last six tell of the war in Latium against Turnus. Written under Augustus, it is the central poem of Latin literature and a staple of Latin classes.\n\nOn Unstolen you can read the full Latin text line by line. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
   },
+  "cid": {
+   "intro": "The Poem of the Cid (Cantar de mio Cid), an anonymous epic in Old Castilian from around 1200: three cantares, about 3,700 lines, the oldest surviving epic in Spanish.\n\nExiled by his king, the knight Rodrigo Díaz de Vivar, El Cid, takes Valencia and then wins back his honour in court against the Infantes of Carrión, who abused his daughters. Based on a real 11th-century figure, it draws a restrained, human hero.\n\nOn Unstolen you can read the Old Castilian text line by line, with part of speech, parsing and meaning for every word in the first cantar. Each line has room for your own translation and notes."
+  },
+  "conf": {
+   "author": "Augustine of Hippo",
+   "intro": "Augustine's Confessions, 13 books written in Latin around AD 397–400: a look back on his own life, told as a prayer addressed to God.\n\nHe confesses the theft of pears as a boy, his studies in Carthage and years as a Manichaean, his mother Monica, and his conversion in a Milan garden after hearing \"Take up and read\". The later books reflect on memory, time and creation in Genesis; it is often called the first Western autobiography.\n\nOn Unstolen you can read the full Latin text line by line. Each line has room for your own translation and notes."
+  },
+  "daodejing": {
+   "author": "Laozi",
+   "intro": "The Daodejing (Tao Te Ching), attributed to Laozi, is the Daoist classic written in Literary Chinese around the Warring States period: some 5,000 characters in 81 chapters.\n\nIt opens \"The Dao that can be spoken is not the constant Dao\" and speaks of the nameless Dao and its power (de), of non-forcing action (wuwei), softness and humility. Its short, dense lines have made it the most translated Chinese classic.\n\nOn Unstolen you can read the full Literary Chinese text line by line. Each line has room for your own translation and notes."
+  },
+  "gallic": {
+   "author": "Julius Caesar",
+   "intro": "Julius Caesar's Gallic War (Commentarii de Bello Gallico), his account in Classical Latin prose of the campaigns in Gaul, 58–50 BC: 8 books, the last added by Hirtius.\n\nIt opens \"All Gaul is divided into three parts\" and runs from the Helvetii and the Germans to the crossings to Britain and the siege of Alesia against Vercingetorix. Written in a plain third person, it is the classic first prose text for students of Latin.\n\nOn Unstolen you can read the full Latin text line by line. Each line has room for your own translation and notes."
+  },
+  "genesis": {
+   "intro": "Genesis, the first book of the Hebrew Bible and the Old Testament: 50 chapters in Biblical Hebrew, from the creation of the world to the death of Joseph.\n\nIt moves from creation, Eden, the Flood and the tower of Babel to the stories of Abraham, Isaac, Jacob and Joseph. It is foundational for Judaism and Christianity, and it is the text most learners of Biblical Hebrew read first.\n\nOn Unstolen you can read the Hebrew text line by line, with part of speech, parsing and meaning for every word in chapter 1. Each line has room for your own translation and notes."
+  },
   "iliad": {
    "author": "Homer",
    "books": {
@@ -48,8 +66,22 @@
    },
    "intro": "Homer's Iliad, an ancient Greek epic in dactylic hexameter (c. 8th century BC): 24 books on the wrath of Achilles in the tenth year of the Trojan War.\n\nOften called the first work of Western literature, it follows Achilles after his quarrel with Agamemnon, Hector defending Troy, the death of Patroclus and Priam's plea for his son's body. It is a poem about honour, grief, death and reconciliation.\n\nOn Unstolen you can read the Greek text line by line, with part of speech, parsing and meaning for every word. Some books include line translations. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
   },
+  "john": {
+   "intro": "The Gospel of John, the fourth gospel of the New Testament: 21 chapters in Koine Greek from around the end of the 1st century AD, opening \"In the beginning was the Word\".\n\nIt tells of seven signs, the \"I am\" sayings, the talks with Nicodemus and the Samaritan woman, the long farewell discourse at the Last Supper, and the Passion and resurrection. Its simple vocabulary and short sentences make it the usual first gospel for Greek learners.\n\nOn Unstolen you can read the full Koine Greek text line by line. Each line has room for your own translation and notes."
+  },
   "lunyu": {
    "intro": "The Analects (Lunyu, 論語), sayings and short dialogues of Confucius and his disciples in Literary Chinese, compiled by his followers after his death, in 20 books.\n\nIt deals with learning, ren (humaneness), ritual, filial piety and good government, and opens with the famous line on the joy of learning and practising what one has learned. For over two thousand years it was a core text of education in China, Korea, Japan and Vietnam.\n\nOn Unstolen you can read the full Literary Chinese text line by line. Each line has room for your own translation and notes."
+  },
+  "lusiadas": {
+   "author": "Luís de Camões",
+   "intro": "Luís de Camões's The Lusiads (Os Lusíadas), a Portuguese epic published in 1572, in 10 cantos of ottava rima, the national epic of Portugal.\n\nIt follows Vasco da Gama's voyage to India in 1497–98 and weaves in the history of Portugal along the way. Famous for the giant Adamastor and the Isle of Love, it set the standard for literature in Portuguese.\n\nOn Unstolen you can read the Portuguese text line by line, with part of speech, parsing and meaning for every word in canto 1. Each line has room for your own translation and notes."
+  },
+  "matthew": {
+   "intro": "The Gospel of Matthew, the first book of the New Testament: 28 chapters in Koine Greek from the late 1st century AD, from Jesus' genealogy and birth to the resurrection.\n\nIt contains the Sermon on the Mount and the Lord's Prayer, many parables, the Passion and the Great Commission. It often notes how Old Testament prophecy is fulfilled, and it is a favourite text for learners of New Testament Greek.\n\nOn Unstolen you can read the full Koine Greek text line by line. Each line has room for your own translation and notes."
+  },
+  "mengzi": {
+   "author": "Mencius",
+   "intro": "The Mengzi (Mencius): sayings and dialogues of Mencius (Meng Ke, 4th century BC) and his disciples, a Confucian classic in Literary Chinese, in 7 books split into 14 parts.\n\nIn debates with rulers such as King Hui of Liang he argues that human nature is good, that kings should govern by humaneness and righteousness, and that the people matter most. One of the Four Books, read after the Analects, it is known for its long, closely argued dialogues.\n\nOn Unstolen you can read the full Literary Chinese text line by line. Each line has room for your own translation and notes."
   },
   "meta": {
    "author": "Ovid",
@@ -70,7 +102,7 @@
     "8": "Scylla betrays her father to Minos; Daedalus and Icarus, the Calydonian boar, Baucis and Philemon, and Erysichthon.",
     "9": "Hercules wrestles Achelous, is poisoned by Nessus' robe and is deified; Byblis, and the transformation of Iphis."
    },
-   "intro": "Ovid's Metamorphoses, a Latin poem in dactylic hexameter (finished c. AD 8): 15 books of myths of transformation, from the creation of the world to Julius Caesar.\n\nIt retells some 250 myths, among them Apollo and Daphne, Narcissus and Echo, Pyramus and Thisbe, Daedalus and Icarus, and Orpheus and Eurydice. From Shakespeare on, painters, poets and playwrights have drawn on it more than on almost any other ancient book.\n\nOn Unstolen you can read the Latin text line by line; books 1 and 14 also give part of speech, parsing and meaning for every word. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
+   "intro": "Ovid's Metamorphoses, a Latin poem in dactylic hexameter (finished c. AD 8): 15 books of myths of transformation, from the creation of the world to Julius Caesar.\n\nIt retells some 250 myths, among them Apollo and Daphne, Narcissus and Echo, Pyramus and Thisbe, Daedalus and Icarus, and Orpheus and Eurydice. From Shakespeare on, painters, poets and playwrights have drawn on it more than on almost any other ancient book.\n\nOn Unstolen you can read the Latin text line by line, with part of speech, parsing and meaning for every word in books 1 and 14. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
   },
   "odyssey": {
    "author": "Homer",
@@ -100,7 +132,22 @@
     "8": "The Phaeacians hold games; the bard Demodocus sings of Ares and Aphrodite and of the wooden horse, and Odysseus weeps.",
     "9": "Odysseus reveals his name and tells of the Cicones, the Lotus-eaters and the Cyclops Polyphemus."
    },
-   "intro": "Homer's Odyssey, an ancient Greek epic in dactylic hexameter (c. 8th century BC): 24 books on Odysseus' ten-year journey home from Troy to Ithaca.\n\nOdysseus meets the Cyclops, Circe, the Sirens and the shades of the dead, while his wife Penelope holds off the suitors and his son Telemachus goes in search of news. It is a story of cunning, hospitality, loyalty and homecoming that has shaped adventure stories ever since.\n\nOn Unstolen you can read the Greek text line by line; books 1–8 also give part of speech, parsing and meaning for every word. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
+   "intro": "Homer's Odyssey, an ancient Greek epic in dactylic hexameter (c. 8th century BC): 24 books on Odysseus' ten-year journey home from Troy to Ithaca.\n\nOdysseus meets the Cyclops, Circe, the Sirens and the shades of the dead, while his wife Penelope holds off the suitors and his son Telemachus goes in search of news. It is a story of cunning, hospitality, loyalty and homecoming that has shaped adventure stories ever since.\n\nOn Unstolen you can read the Greek text line by line, with part of speech, parsing and meaning for every word in books 1–8. You can mark long and short syllables (scansion) on each line. Each line has room for your own translation and notes."
+  },
+  "psalms": {
+   "intro": "The Psalms: 150 poems in Biblical Hebrew from the Writings of the Hebrew Bible, a collection of prayers and hymns gathered over several centuries.\n\nThey give thanks, lament, confess and trust, and sing of the king and the temple; many carry the name of David. Still read daily in Jewish and Christian worship, they are the best place to see the paired lines (parallelism) of Hebrew poetry.\n\nOn Unstolen you can read the full Hebrew text line by line. Each line has room for your own translation and notes."
+  },
+  "quijote": {
+   "author": "Miguel de Cervantes",
+   "intro": "Miguel de Cervantes's Don Quixote, a Spanish novel published in 1605 (Part I) and 1615 (Part II), 126 chapters in all, often called the first modern novel.\n\nAlonso Quijano, a country gentleman lost in tales of chivalry, sets out as a knight errant with his squire Sancho Panza and takes windmills for giants. Moving between comedy and sorrow, reality and illusion, it became the central work of Spanish literature.\n\nOn Unstolen you can read the full Spanish text line by line. Each line has room for your own translation and notes."
+  },
+  "sanguo": {
+   "author": "Luo Guanzhong",
+   "intro": "Luo Guanzhong's Romance of the Three Kingdoms, a 120-chapter novel of the early Ming (14th c.): a century from the Yellow Turban rising to the Jin reunification.\n\nLiu Bei, Guan Yu and Zhang Fei swear brotherhood in the peach garden; Cao Cao, Sun Quan and the strategist Zhuge Liang shape the age. One of the Four Great Classical Novels, it is the most widely read novel in East Asia, written in a plain literary Chinese.\n\nOn Unstolen you can read the Literary Chinese text line by line, with part of speech, parsing and meaning for every word in chapter 1. Each line has room for your own translation and notes."
+  },
+  "sunzi": {
+   "author": "Sun Tzu",
+   "intro": "The Art of War (Sunzi bingfa), attributed to Sun Wu, is a treatise on strategy in Literary Chinese from around the late Spring and Autumn period, in 13 chapters.\n\nIt teaches calculation before battle and holds that the best victory is won without fighting. Famous for \"Know the enemy and know yourself, and in a hundred battles you will not be in danger\", it is also read today as a classic of business and negotiation.\n\nOn Unstolen you can read the full Literary Chinese text line by line. Each line has room for your own translation and notes."
   }
  }
 }
