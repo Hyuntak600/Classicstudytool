@@ -5213,11 +5213,10 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
 <footer class="site-footer">
   <p>고전 원문을 천천히, 제대로 읽기 위한 학습 도구</p>
-  <nav class="sj-foot-nav" aria-label="정책 및 정보"><a href="about.html">About &amp; License</a><a href="privacy.html">Privacy Policy</a><a href="contact.html">Contact</a></nav>
+  <nav class="sj-foot-nav" aria-label="정책 및 정보"><a href="about.html">소개·라이선스</a><a href="privacy.html">개인정보 처리방침</a><a href="contact.html">문의</a></nav>
   <p class="sj-foot-ai">단어별 분석·해설은 AI의 도움으로 생성한 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요.</p>
   <a id="sjKofi" class="sj-kofi" href="https://ko-fi.com/YOUR_KOFI_ID" target="_blank" rel="noopener">Ko-fi로 Unstolen 후원하기</a>
-  <details class="sj-books"><summary>Further Reading · 추천 원서/문법서 (제휴 링크)</summary><div id="sjBooks"></div>
-  <p class="sj-disc">이 링크로 구매하시면 Unstolen이 소정의 수수료를 받을 수 있으며, 구매 가격에는 영향이 없습니다.</p></details>
+  <details class="sj-books" style="display:none"><summary data-noi18n>함께 읽을 책 · 제휴 링크</summary><p class="sj-disc" data-noi18n></p><div id="sjBooks" data-noi18n></div></details>
 </footer>
 
 <!-- ============================================================
@@ -14607,7 +14606,7 @@ if ('serviceWorker' in navigator) {
 .sj-foot-ai{font-size:.78rem;color:var(--text-sub);max-width:560px;margin:6px auto}
 .sj-kofi{display:inline-block;margin:10px 0;padding:8px 18px;border-radius:999px;background:var(--accent);color: var(--on-accent);text-decoration:none;font-weight:600}
 .sj-books{max-width:620px;margin:8px auto;text-align:left;font-size:.85rem}.sj-books summary{cursor:pointer;text-align:center;color:var(--text-sub)}
-.sj-bk{margin-top:10px}.sj-bk ul{margin:4px 0 0 18px;padding:0}.sj-disc{font-size:.72rem;color:var(--text-faint);text-align:center}
+.sj-bk{margin-top:10px}.sj-bk ul{margin:4px 0 0;padding:0;list-style:none}.sj-bk li{display:flex;flex-wrap:wrap;gap:2px 10px;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border-soft)}.sj-bk-q{color:var(--text-main);overflow-wrap:anywhere}.sj-bk-shops{white-space:nowrap;color:var(--text-faint)}.sj-bk-shops a{color:var(--accent-dark)}.sj-disc{font-size:.72rem;color:var(--text-sub);text-align:center;margin:8px 0 0}
 
 #aiStep1{position:relative}
 #aiStep1 .ai-step-h{position:absolute;top:0;right:0;margin:0;padding:0;border:0;background:none;z-index:6}
@@ -14949,7 +14948,31 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
 (function () {
 'use strict';
 /* ▼▼ 여기 값만 본인 것으로 바꾸면 됩니다 ▼▼ */
-var CFG = { kofi: 'https://ko-fi.com/YOUR_KOFI_ID', amazonTag: 'YOUR-TAG-20', amazonHost: 'https://www.amazon.com' };
+var CFG = { kofi: 'https://ko-fi.com/YOUR_KOFI_ID', amazonTag: 'YOUR-TAG-20', amazonHost: 'https://www.amazon.com',   /* amazonTag·amazonHost 는 예전 설정(호환용) */
+  aff: {
+    /* Amazon 어소시에이트: 스토어마다 따로 가입. 받은 태그를 넣는다(예: 'unstolen-20'). 빈 칸이면 태그 없이 연결 */
+    amazon: { 'amazon.com': 'unstolenclass-20', 'amazon.co.uk': '', 'amazon.ca': '', 'amazon.com.au': '', 'amazon.in': '', 'amazon.de': '', 'amazon.fr': '', 'amazon.it': '', 'amazon.es': '', 'amazon.com.mx': '', 'amazon.com.br': '' },
+    /* 언어별 서점: 가입 후 받은 링크 형식에 맞춰 url({q}=검색어) 또는 wrap({url}=서점 주소, 제휴망 딥링크)을 고치고 on:true */
+    shops: {
+      aladin:       { on: false, name: '알라딘',        url: 'https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord={q}', wrap: '' },
+      yes24:        { on: false, name: 'YES24',         url: 'https://www.yes24.com/Product/Search?domain=BOOK&query={q}', wrap: '' },
+      kyobo:        { on: false, name: '교보문고',      url: 'https://search.kyobobook.co.kr/search?keyword={q}', wrap: '' },
+      bookshop:     { on: false, name: 'Bookshop.org',  url: 'https://bookshop.org/search?keywords={q}', wrap: '' },
+      jd:           { on: false, name: '京东',          url: 'https://search.jd.com/Search?keyword={q}', wrap: '' },
+      dangdang:     { on: false, name: '当当',          url: 'https://search.dangdang.com/?key={q}', wrap: '' },
+      bookstw:      { on: false, name: '博客來',        url: 'https://search.books.com.tw/search/query/key/{q}', wrap: '' },
+      sanmin:       { on: false, name: '三民書局',      url: 'https://www.sanmin.com.tw/search?K={q}', wrap: '' },
+      ozon:         { on: false, name: 'Ozon',          url: 'https://www.ozon.ru/search/?text={q}', wrap: '' },
+      labirint:     { on: false, name: 'Лабиринт',      url: 'https://www.labirint.ru/search/{q}/', wrap: '' },
+      casadellibro: { on: false, name: 'Casa del Libro', url: '', wrap: '' },
+      wook:         { on: false, name: 'Wook',          url: '', wrap: '' },
+      estante:      { on: false, name: 'Estante Virtual', url: '', wrap: '' },
+      thalia:       { on: false, name: 'Thalia',        url: 'https://www.thalia.de/suche?sq={q}', wrap: '' },
+      fnac:         { on: false, name: 'Fnac',          url: 'https://www.fnac.com/SearchResult/ResultList.aspx?Search={q}', wrap: '' },
+      ibs:          { on: false, name: 'IBS',           url: '', wrap: '' }
+    }
+  }
+};
 /* Pro 기능 플래그. 전부 false = 아직 판매하지 않음. 켜기 전에 privacy.html·terms.html·refund.html 갱신 필수 */
 var PRO = { enabled: false, sync: false, typesetExport: false, ebookReader: false, adFree: false };
 /* ▲▲ */
@@ -15463,22 +15486,317 @@ window.SJ_decoratePanel = function (panel, w, memoKey) {
   } catch (e) { /* 패널은 기본 표시로 폴백 */ }
 };
 
-/* ---------- ④-3 추천 도서·후원 ---------- */
-var BOOKS = {
-  '일리아드': ['Homer Iliad Oxford Classical Text Monro Allen', 'Pharr Homeric Greek', 'Cunliffe Lexicon of the Homeric Dialect', 'Chantraine Grammaire homérique'],
-  '변신 이야기': ['Ovid Metamorphoses Oxford Classical Text Tarrant', 'Allen and Greenough New Latin Grammar', 'Oxford Latin Dictionary'],
-  '창세기': ['Biblia Hebraica Stuttgartensia', 'Brown Driver Briggs Hebrew English Lexicon', "Waltke O'Connor Biblical Hebrew Syntax", 'Seow Grammar for Biblical Hebrew'],
-  '엘 시드의 노래': ['Poema de mio Cid edición crítica', 'Cantar de mio Cid Menéndez Pidal'],
-  '루지아다스': ['Os Lusíadas Camões edição comentada', 'The Lusiads Landeg White'],
-  '삼국지연의': ['三国演义 罗贯中', 'Three Kingdoms Luo Guanzhong Moss Roberts']
+/* ---------- ④-3 추천 도서·후원: 화면 언어별 서점, 지금 읽는 작품에 맞춘 목록 ----------
+   제휴 ID 붙여 넣는 곳은 맨 위 CFG.aff 하나뿐이다.
+   - Amazon: 스토어마다 따로 가입하고, 받은 태그를 CFG.aff.amazon['amazon.de'] 처럼 넣는다. 빈 칸이면 태그 없이 링크만 건다.
+   - 다른 서점: 가입 후 받은 링크 형식에 맞춰 url({q}=검색어) 또는 wrap({url}=서점 주소)을 고치고 on:true. */
+var AFF_WORKS = {"iliad":"homer|일리아스|호메로스||Homer",
+ "meta":"latin|변신 이야기|오비디우스||Ovid",
+ "genesis":"hebrew",
+ "cid":"spanish|엘 시드의 노래||Cantar de mio Cid",
+ "lusiadas":"portuguese|우스 루지아다스|루이스 드 카몽이스|Os Lusíadas",
+ "sanguo":"hanmun|삼국지연의|나관중|三國演義",
+ "sanguozhi":"hanmun|정사 삼국지|진수|三國志",
+ "exodus":"hebrew",
+ "leviticus":"hebrew",
+ "numbers":"hebrew",
+ "deuteronomy":"hebrew",
+ "joshua":"hebrew",
+ "judges":"hebrew",
+ "ruth":"hebrew",
+ "samuela":"hebrew",
+ "samuelb":"hebrew",
+ "kingsa":"hebrew",
+ "kingsb":"hebrew",
+ "chroniclesa":"hebrew",
+ "chroniclesb":"hebrew",
+ "ezra":"hebrew",
+ "nehemiah":"hebrew",
+ "esther":"hebrew",
+ "job":"hebrew",
+ "psalms":"hebrew",
+ "proverbs":"hebrew",
+ "ecclesiastes":"hebrew",
+ "song":"hebrew",
+ "isaiah":"hebrew",
+ "jeremiah":"hebrew",
+ "lamentations":"hebrew",
+ "ezekiel":"hebrew",
+ "daniel":"hebrew",
+ "hosea":"hebrew",
+ "joel":"hebrew",
+ "amos":"hebrew",
+ "obadiah":"hebrew",
+ "jonah":"hebrew",
+ "micah":"hebrew",
+ "nahum":"hebrew",
+ "habakkuk":"hebrew",
+ "zephaniah":"hebrew",
+ "haggai":"hebrew",
+ "zechariah":"hebrew",
+ "malachi":"hebrew",
+ "matthew":"nt",
+ "mark":"nt",
+ "luke":"nt",
+ "john":"nt",
+ "acts":"nt",
+ "romans":"nt",
+ "corinthiansa":"nt",
+ "corinthiansb":"nt",
+ "galatians":"nt",
+ "ephesians":"nt",
+ "philippians":"nt",
+ "colossians":"nt",
+ "thessaloniansa":"nt",
+ "thessaloniansb":"nt",
+ "timothya":"nt",
+ "timothyb":"nt",
+ "titus":"nt",
+ "philemon":"nt",
+ "hebrews":"nt",
+ "james":"nt",
+ "petera":"nt",
+ "peterb":"nt",
+ "johna":"nt",
+ "johnb":"nt",
+ "johnc":"nt",
+ "jude":"nt",
+ "revelation":"nt",
+ "lxxgenesis":"lxx",
+ "lxxexodus":"lxx",
+ "lxxleviticus":"lxx",
+ "lxxnumbers":"lxx",
+ "lxxdeuteronomy":"lxx",
+ "lxxjoshua":"lxx",
+ "lxxjudges":"lxx",
+ "lxxruth":"lxx",
+ "lxxkingdomsa":"lxx",
+ "lxxkingdomsb":"lxx",
+ "lxxkingdomsc":"lxx",
+ "lxxkingdomsd":"lxx",
+ "lxxchroniclesa":"lxx",
+ "lxxchroniclesb":"lxx",
+ "lxxesdrasb":"lxx",
+ "lxxesther":"lxx",
+ "lxxpsalms":"lxx",
+ "lxxproverbs":"lxx",
+ "lxxecclesiastes":"lxx",
+ "lxxsong":"lxx",
+ "lxxjob":"lxx",
+ "lxxhosea":"lxx",
+ "lxxamos":"lxx",
+ "lxxmicah":"lxx",
+ "lxxjoel":"lxx",
+ "lxxobadiah":"lxx",
+ "lxxjonah":"lxx",
+ "lxxnahum":"lxx",
+ "lxxhabakkuk":"lxx",
+ "lxxzephaniah":"lxx",
+ "lxxhaggai":"lxx",
+ "lxxzechariah":"lxx",
+ "lxxmalachi":"lxx",
+ "lxxisaiah":"lxx",
+ "lxxjeremiah":"lxx",
+ "lxxlamentations":"lxx",
+ "lxxezekiel":"lxx",
+ "lxxdaniel":"lxx",
+ "lxxtobit":"lxx",
+ "lxxjudith":"lxx",
+ "lxxwisdom":"lxx",
+ "lxxsirach":"lxx",
+ "lxxbaruch":"lxx",
+ "lxxletterjeremiah":"lxx",
+ "lxxsusanna":"lxx",
+ "lxxbel":"lxx",
+ "lxxmaccabeesa":"lxx",
+ "lxxmaccabeesb":"lxx",
+ "lxxmaccabeesc":"lxx",
+ "lxxmaccabeesd":"lxx",
+ "lxxesdrasa":"lxx",
+ "lxxmanasseh":"lxx",
+ "odyssey":"homer|오뒷세이아|호메로스||Homer",
+ "herodotus":"attic|역사|헤로도토스||Herodotus",
+ "apology":"attic|소크라테스의 변론|플라톤||Plato",
+ "symposium":"attic|향연|플라톤||Plato",
+ "republic":"attic|국가|플라톤||Plato",
+ "ethics":"attic|니코마코스 윤리학|아리스토텔레스||Aristotle",
+ "athpol":"attic|아테나이 정치체제|아리스토텔레스||Aristotle",
+ "oedipus":"attic|오이디푸스 왕|소포클레스||Sophocles",
+ "thucydides":"attic|전쟁사|투키디데스||Thucydides",
+ "josant":"koine|유대 고대사|요세푸스||Josephus",
+ "josvita":"koine|요세푸스 자서전|요세푸스||Josephus",
+ "josapion":"koine|아피온 반박문|요세푸스||Josephus",
+ "josbel":"koine|유대 전쟁사|요세푸스||Josephus",
+ "philoopif":"koine|천지창조에 관하여|필론||Philo",
+ "philomos":"koine|모세의 생애|필론||Philo",
+ "didache":"koine|디다케|사도 교부||Apostolic Fathers",
+ "clement":"koine|클레멘스 1서|로마의 클레멘스||Apostolic Fathers",
+ "ignatius":"koine|이그나티우스 서신|안디옥의 이그나티우스||Apostolic Fathers",
+ "justin":"koine|제1변증서|순교자 유스티누스||Justin Martyr",
+ "eusebius":"koine|교회사|에우세비우스||Eusebius",
+ "tertapol":"latelatin|호교론|테르툴리아누스||Tertullian",
+ "aeneid":"latin|아이네이스|베르길리우스||Vergil",
+ "gallic":"latin|갈리아 전기|카이사르||Caesar",
+ "conf":"latelatin|고백록|아우구스티누스||Augustine",
+ "catil":"latin|카틸리나 탄핵|키케로||Cicero",
+ "cael":"latin|카일리우스 변호|키케로||Cicero",
+ "odes":"latin|송가|호라티우스||Horace",
+ "vggen":"vulgate",
+ "vgexo":"vulgate",
+ "vglev":"vulgate",
+ "vgnum":"vulgate",
+ "vgdeu":"vulgate",
+ "vgjos":"vulgate",
+ "vgjdg":"vulgate",
+ "vgrut":"vulgate",
+ "vg1sa":"vulgate",
+ "vg2sa":"vulgate",
+ "vg1ki":"vulgate",
+ "vg2ki":"vulgate",
+ "vg1ch":"vulgate",
+ "vg2ch":"vulgate",
+ "vgezr":"vulgate",
+ "vgneh":"vulgate",
+ "vgest":"vulgate",
+ "vgjob":"vulgate",
+ "vgpsa":"vulgate",
+ "vgpro":"vulgate",
+ "vgecc":"vulgate",
+ "vgsng":"vulgate",
+ "vgisa":"vulgate",
+ "vgjer":"vulgate",
+ "vglam":"vulgate",
+ "vgezk":"vulgate",
+ "vgdan":"vulgate",
+ "vghos":"vulgate",
+ "vgjol":"vulgate",
+ "vgamo":"vulgate",
+ "vgoba":"vulgate",
+ "vgjon":"vulgate",
+ "vgmic":"vulgate",
+ "vgnam":"vulgate",
+ "vghab":"vulgate",
+ "vgzep":"vulgate",
+ "vghag":"vulgate",
+ "vgzec":"vulgate",
+ "vgmal":"vulgate",
+ "vgtob":"vulgate",
+ "vgjdt":"vulgate",
+ "vgwis":"vulgate",
+ "vgsir":"vulgate",
+ "vgbar":"vulgate",
+ "vg1ma":"vulgate",
+ "vg2ma":"vulgate",
+ "vgmat":"vulgate",
+ "vgmrk":"vulgate",
+ "vgluk":"vulgate",
+ "vgjhn":"vulgate",
+ "vgact":"vulgate",
+ "vgrom":"vulgate",
+ "vg1co":"vulgate",
+ "vg2co":"vulgate",
+ "vggal":"vulgate",
+ "vgeph":"vulgate",
+ "vgphp":"vulgate",
+ "vgcol":"vulgate",
+ "vg1th":"vulgate",
+ "vg2th":"vulgate",
+ "vg1ti":"vulgate",
+ "vg2ti":"vulgate",
+ "vgtit":"vulgate",
+ "vgphm":"vulgate",
+ "vgheb":"vulgate",
+ "vgjas":"vulgate",
+ "vg1pe":"vulgate",
+ "vg2pe":"vulgate",
+ "vg1jn":"vulgate",
+ "vg2jn":"vulgate",
+ "vg3jn":"vulgate",
+ "vgjud":"vulgate",
+ "vgrev":"vulgate",
+ "shiji":"hanmun|사기|사마천|史記",
+ "houhanshu":"hanmun|후한서|범엽|後漢書",
+ "lunyu":"hanmun|논어|공자|論語",
+ "mengzi":"hanmun|맹자|맹가|孟子",
+ "daodejing":"hanmun|도덕경|노자|道德經",
+ "sunzi":"hanmun|손자병법|손무|孫子兵法",
+ "xihanyanyi":"hanmun|서한연의|견위|西漢演義",
+ "samguksagi":"hanmun|삼국사기|김부식|三國史記",
+ "samgukyusa":"hanmun|삼국유사|일연|三國遺事",
+ "jingbirok":"hanmun|징비록|류성룡|懲毖錄",
+ "hunminjeongeum":"hanmun|훈민정음|세종·집현전 학사|訓民正音",
+ "lazarillo":"spanish|라사리요 데 토르메스||Lazarillo de Tormes",
+ "celestina":"spanish|셀레스티나|페르난도 데 로하스|La Celestina",
+ "quijote":"spanish|돈키호테|미겔 데 세르반테스|Don Quijote de la Mancha",
+ "brascubas":"portuguese|브라스 쿠바스의 사후 회고록|마샤두 지 아시스|Memórias Póstumas de Brás Cubas",
+ "casmurro":"portuguese|동 카스무후|마샤두 지 아시스|Dom Casmurro",
+ "osmaias":"portuguese|오스 마이아스|에사 드 케이로스|Os Maias"};
+var AFF_REF = {
+  homer: ['Homer Oxford Classical Text Monro Allen', 'Cunliffe Lexicon of the Homeric Dialect', 'Pharr Homeric Greek'],
+  attic: ['{au} Oxford Classical Texts', 'Liddell Scott Jones Greek-English Lexicon', 'Smyth Greek Grammar'],
+  koine: ['{au} Loeb Classical Library', 'Bauer Danker Greek-English Lexicon BDAG', 'Liddell Scott Jones Greek-English Lexicon'],
+  nt: ['Nestle-Aland Novum Testamentum Graece 28', 'Bauer Danker Greek-English Lexicon BDAG', 'Wallace Greek Grammar Beyond the Basics'],
+  lxx: ['Rahlfs Hanhart Septuaginta', 'Muraoka Greek-English Lexicon of the Septuagint'],
+  hebrew: ['Biblia Hebraica Stuttgartensia', 'Brown Driver Briggs Hebrew and English Lexicon', "Waltke O'Connor Biblical Hebrew Syntax"],
+  latin: ['{au} Oxford Classical Texts', 'Allen and Greenough New Latin Grammar', 'Oxford Latin Dictionary'],
+  latelatin: ['{au} Loeb Classical Library', 'Lewis and Short Latin Dictionary'],
+  vulgate: ['Biblia Sacra Vulgata Weber Gryson', 'Lewis and Short Latin Dictionary'],
+  hanmun: ['{orig}', 'Rouzer New Practical Primer of Literary Chinese', 'Pulleyblank Outline of Classical Chinese Grammar'],
+  spanish: ['{orig} edición crítica', 'Penny History of the Spanish Language'],
+  portuguese: ['{orig} edição crítica', 'Dicionário Houaiss da Língua Portuguesa']
 };
+var AFF_BIBLE = { ko: '개역개정 성경', en: 'ESV Bible', 'zh-Hans': '和合本 圣经', 'zh-Hant': '和合本 聖經', es: 'Biblia Reina Valera 1960', pt: 'Bíblia Almeida Revista e Atualizada', ru: 'Библия Синодальный перевод', de: 'Lutherbibel 2017', fr: 'Bible Segond 21', it: 'Bibbia Nuova Riveduta' };
+var AFF_SHOPS = { ko: ['amazon', 'aladin', 'yes24', 'kyobo'], en: ['amazon', 'bookshop'], 'zh-Hans': ['jd', 'dangdang', 'amazon'], 'zh-Hant': ['bookstw', 'sanmin', 'amazon'],
+  es: ['amazon', 'casadellibro'], pt: ['amazon', 'wook', 'estante'], ru: ['ozon', 'labirint', 'amazon'], de: ['amazon', 'thalia'], fr: ['amazon', 'fnac'], it: ['amazon', 'ibs'] };
+function affLang() { var l = (document.documentElement.getAttribute('lang') || 'ko'); return AFF_SHOPS[l] ? l : (l.indexOf('zh') === 0 ? (/hant|tw|hk/i.test(l) ? 'zh-Hant' : 'zh-Hans') : (AFF_SHOPS[l.split('-')[0]] ? l.split('-')[0] : 'ko')); }
+function affAmazon(L) {
+  var A = (CFG.aff && CFG.aff.amazon) || {}, nav = (navigator.language || '').toLowerCase();
+  var reg = nav.split('-')[0] === L.split('-')[0].toLowerCase() ? { 'en-gb': 'amazon.co.uk', 'en-ie': 'amazon.co.uk', 'en-au': 'amazon.com.au', 'en-nz': 'amazon.com.au', 'en-ca': 'amazon.ca', 'en-in': 'amazon.in', 'fr-ca': 'amazon.ca', 'es-mx': 'amazon.com.mx', 'es-us': 'amazon.com', 'pt-pt': 'amazon.es' }[nav] : '';
+  var def = { en: 'amazon.com', de: 'amazon.de', fr: 'amazon.fr', it: 'amazon.it', es: 'amazon.es', pt: 'amazon.com.br' }[L] || 'amazon.com';
+  var cands = [reg, def, 'amazon.com'].filter(Boolean);
+  function tag(s) { var t = A[s] || ''; if (!t && s === 'amazon.com' && CFG.amazonTag && CFG.amazonTag.indexOf('YOUR') < 0) t = CFG.amazonTag; return t; }
+  for (var i = 0; i < cands.length; i++) if (tag(cands[i])) return { host: cands[i], tag: tag(cands[i]) };
+  return { host: cands[0], tag: '' };
+}
+function affLinks(q, L) {
+  var S = (CFG.aff && CFG.aff.shops) || {}, eq = encodeURIComponent(q);
+  return AFF_SHOPS[L].map(function (id) {
+    var url, name;
+    if (id === 'amazon') { var a = affAmazon(L); url = 'https://www.' + a.host + '/s?k=' + eq + (a.tag ? '&tag=' + encodeURIComponent(a.tag) : ''); name = 'Amazon'; }
+    else { var s = S[id]; if (!s || !s.on || !s.url) return ''; url = s.url.replace('{q}', eq); if (s.wrap) url = s.wrap.replace('{url}', encodeURIComponent(url)); name = s.name; }
+    return '<a href="' + esc(url) + '" target="_blank" rel="sponsored noopener noreferrer">' + esc(name) + '</a>';
+  }).filter(Boolean).slice(0, 3).join(' · ');
+}
+function affT(s) { var t = typeof SJ_t === 'function' ? SJ_t(s) : s; return t; }
+function affLocal(s, L) { if (!s) return ''; var t = affT(s); return (L !== 'ko' && /[가-힣]/.test(t)) ? '' : t; }
+function renderBooks(viewId) {
+  var box = $('.sj-books'), el = $('#sjBooks'); if (!box || !el) return;
+  var ch = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (c) { return c.viewId === viewId; })[0];
+  var row = ch && AFF_WORKS[ch.workKey];
+  if (!row) { box.style.display = 'none'; return; }
+  var p = row.split('|'), g = p[0], L = affLang(), au = p[4] || '', orig = p[3] || '';
+  var tr = !p[1] ? AFF_BIBLE[L] : [affLocal(p[1], L), affLocal(p[2], L)].filter(Boolean).join(' ');
+  if (!tr && orig) tr = orig;
+  var refs = (AFF_REF[g] || []).map(function (q) { if (/\{au\}/.test(q) && !au) return ''; if (/\{orig\}/.test(q) && !orig) return ''; return q.replace('{au}', au).replace('{orig}', orig); }).filter(function (q, i, a) { return q && q !== tr && a.indexOf(q) === i; });
+  function item(q) { var l = affLinks(q, L); return l ? '<li><span class="sj-bk-q" lang="' + (/[\u3400-\u9fff]/.test(q) ? 'zh-Hant' : 'en') + '">' + esc(q) + '</span><span class="sj-bk-shops">' + l + '</span></li>' : ''; }
+  var h = '';
+  if (tr) h += '<div class="sj-bk"><b>' + esc(affT('번역으로 읽기')) + '</b><ul>' + item(tr).replace(' lang="en"', ' lang="' + L + '"') + '</ul></div>';
+  if (refs.length) h += '<div class="sj-bk"><b>' + esc(affT('원문 공부용')) + '</b><ul>' + refs.map(item).join('') + '</ul></div>';
+  el.innerHTML = h;
+  var sm = box.querySelector('summary'); if (sm) sm.textContent = affT('함께 읽을 책') + ' · ' + affT('제휴 링크');
+  var dc = box.querySelector('.sj-disc');
+  if (dc) dc.textContent = affT('일부 링크는 제휴 링크예요. 이 링크로 사면 Unstolen이 수수료를 받을 수 있고, 가격은 같아요.') + ' ' + (function () { var EN = 'As an Amazon Associate I earn from qualifying purchases.', loc = affT('Unstolen은 아마존 어소시에이트로서 적격 구매에 대해 수수료를 받아요.');   /* 실제로 연결되는 스토어의 고지문을 쓴다 */
+    if (affAmazon(L).host !== 'amazon.com') return loc; return L === 'en' ? EN : /^(ko|ru|zh)/.test(L) ? loc + ' (' + EN + ')' : EN; })();
+  box.style.display = h ? '' : 'none';
+}
 function initFooter() {
   var k = $('#sjKofi'); if (k) { if (CFG.kofi.indexOf('YOUR') < 0) k.href = CFG.kofi; else k.style.display = 'none'; }
-  var el = $('#sjBooks'); if (!el) return;
-  var tag = CFG.amazonTag && CFG.amazonTag.indexOf('YOUR') < 0 ? '&tag=' + encodeURIComponent(CFG.amazonTag) : '';
-  el.innerHTML = Object.keys(BOOKS).map(function (wk) {
-    return '<div class="sj-bk"><b>' + esc(wk) + '</b><ul>' + BOOKS[wk].map(function (q) { return '<li><a href="' + CFG.amazonHost + '/s?k=' + encodeURIComponent(q) + tag + '" target="_blank" rel="sponsored noopener noreferrer">' + esc(q) + '</a></li>'; }).join('') + '</ul></div>';
-  }).join('');
+  var box = $('.sj-books'); if (box) box.style.display = 'none';
+  window.addEventListener('load', function () {
+    var r = window.SJ_route; if (typeof r !== 'function') return;
+    window.SJ_route = function (v) { var out = r.apply(this, arguments); try { renderBooks(v); } catch (e) {} return out; };
+    var cur = document.querySelector('.view.active'); if (cur) try { renderBooks(cur.id); } catch (e) {}
+  });
 }
 initFooter();
 })();
