@@ -42,5 +42,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data docs
           git commit -m "한문 원문 받음 (위키문헌, fetch_wikisource_hanmun)"
+          git pull --rebase -q origin main
           git push
           gh workflow run pages.yml --ref main
