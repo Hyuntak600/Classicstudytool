@@ -14456,10 +14456,15 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 .sj-edge-back.go{background:var(--text-main);color:var(--bg)}
 .sj-fmemo{display:block;width:100%;min-height:44px;resize:vertical;font-family:var(--sans);font-size:13.5px;color:var(--text-main);border:1px solid var(--border);border-radius:var(--radius-sm);padding:8px 12px;box-sizing:border-box;background:var(--bg-alt);margin:2px 0 8px}
 .sj-fmemo-1{min-height:34px}
-.sj-plain-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
-.sj-plain-panel .field-label{margin:10px 0 3px;border-top:0;padding-top:0}
-.sj-plain-panel .sj-fmemo{margin:0;padding:6px 10px;min-height:32px}
-.sj-plain-panel .sj-fmemo-1{resize:none}
+.sj-plain{max-width:620px;margin:12px 0 4px;display:flex;flex-direction:column;gap:10px}
+.sj-plain-short{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px}
+.sj-plain-long{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.sj-pf{display:flex;flex-direction:column;gap:3px;min-width:0}
+.sj-pf-l{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--text-sub)}
+.sj-plain .sj-fmemo{margin:0;padding:6px 9px;font-size:13px;min-height:32px;line-height:1.45}
+.sj-plain .sj-fmemo-1{resize:none;height:32px;overflow:hidden;white-space:nowrap}
+.sj-plain-long .sj-fmemo{min-height:106px;resize:vertical}
+@media (max-width:640px){.sj-plain-long{grid-template-columns:1fr}.sj-plain-long .sj-fmemo{min-height:64px}}
 .sj-fmemo:focus{outline:none;border-color:var(--accent);background:var(--card-bg)}
 /* 한국어가 아닌 화면: 앱 번역은 한국어뿐이라 번역 버튼·번역 칸을 뺀다(2026-12-17 운영자) */
 html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="ko"]) .trans-box:not(.sj-tr){display:none!important}
@@ -15107,7 +15112,7 @@ function posL(p) { return String(p).replace(/[가-힣]+/g, function (k) { k = PO
 window.SJ_gramL = function (t) { return t && (window.UI_LANG || 'ko') !== 'ko' ? gramEn(t) : t; };
 window.SJ_posL = function (t) { return t && (window.UI_LANG || 'ko') !== 'ko' ? posL(t) : t; };
 function foreignPanel(panel, w, memoKey) {
-  if ((window.UI_LANG || 'ko') === 'ko') return;
+  if ((window.UI_LANG || 'ko') === 'ko' || panel.classList.contains('sj-plain-panel')) return;   // 코딩 안 된 단어는 plainPanel 이 이미 빈 칸을 다 둠
   var H = /[가-힣]/;
   [].forEach.call(panel.querySelectorAll('.field-label'), function (lab) {
     var t = lab.textContent.trim(), val = lab.nextElementSibling; if (!val || !val.classList.contains('field-val')) return;
@@ -15151,13 +15156,18 @@ function plainPanel(panel, w, memoKey) {
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
   if (!memoLab) return;
   [].forEach.call(panel.querySelectorAll('p.gloss, p.meta'), function (g) { if (!g.textContent.trim()) g.remove(); });
-  var mk = memoKey || w.g, grid = document.createElement('div'); grid.className = 'sj-plain-grid';
-  memoLab.parentNode.insertBefore(grid, memoLab);
+  // 한 장의 카드: 위 줄은 짧은 칸 4개(넓으면 4열, 좁으면 2열), 아래 줄은 긴 칸 3개(넓으면 3열, 폰은 1열)
+  var mk = memoKey || w.g, box = document.createElement('div'); box.className = 'sj-plain';
+  var shortG = document.createElement('div'); shortG.className = 'sj-plain-short';
+  var longG = document.createElement('div'); longG.className = 'sj-plain-long';
+  box.appendChild(shortG); box.appendChild(longG);
+  memoLab.parentNode.insertBefore(box, memoLab);
   PLAIN_FIELDS.forEach(function (x) {
-    var l = document.createElement('p'); l.className = 'field-label'; l.textContent = x[0];
-    var ta = fmemoBox(mk, x[1], x[2]); ta.placeholder = ''; ta.setAttribute('aria-label', x[0]);
-    if (x[2] === 1) { var c = document.createElement('div'); c.appendChild(l); c.appendChild(ta); grid.appendChild(c); }   // 짧은 칸 4개는 2열로
-    else { memoLab.parentNode.insertBefore(l, memoLab); memoLab.parentNode.insertBefore(ta, memoLab); }
+    var c = document.createElement('label'); c.className = 'sj-pf';
+    var l = document.createElement('span'); l.className = 'sj-pf-l'; l.textContent = x[0];
+    var ta = fmemoBox(mk, x[1], x[2] === 1 ? 1 : 4); ta.placeholder = '';
+    c.appendChild(l); c.appendChild(ta);
+    (x[2] === 1 ? shortG : longG).appendChild(c);
   });
   panel.classList.add('sj-plain-panel');
 }
