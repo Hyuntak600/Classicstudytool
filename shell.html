@@ -17141,18 +17141,20 @@ html.uv-mast .site-header-inner>.brand .brand-text .uvl-t{opacity:0}
 .sj-scan-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 @media (pointer:coarse){.sj-scan-btn{height:30px;min-width:36px;opacity:.8}}
 /* 스캔션: 행 상자 안, 원문 음절마다 바로 위에 장단 기호. 빈 칸은 옅은 점, 누르면 — ⏑ × 순서. 음절 오른쪽 위를 누르면 | ‖ */
-.greek-line.sj-scanned{line-height:2.75}
+.greek-line.sj-scanned{line-height:3.05}
 .sj-scanned .greek-word[data-scan-txt]{white-space:nowrap}
 .sj-scanned .sy{position:relative}
-.sj-scanned .sy .sm,.sj-scanned .sy .sd{position:absolute;bottom:calc(100% - .12em);height:1em;font:400 .5em/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;font-style:normal;letter-spacing:0;color:var(--accent);cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
-.sj-scanned .sy .sm{left:0;right:0;text-align:center;padding:0 .1em}
+/* 2026-12-17: 표 자리를 먹빛 동그라미로 크게 — 누를 곳이 보이게. 적은 표(— ⏑ × | ‖)도 같은 먹빛·크기 */
+.sj-scanned .sy .sm,.sj-scanned .sy .sd{position:absolute;bottom:calc(100% - .02em);height:1.25em;font:500 .74em/1.25 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif;font-style:normal;letter-spacing:0;color:var(--text-main);cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;border-radius:4px;text-align:center}
+.sj-scanned .sy .sm{left:50%;transform:translateX(-50%);min-width:1.35em;padding:0 .12em;box-sizing:border-box}
 .sj-scanned .sy .sm::before{content:attr(data-m)}
-.sj-scanned .sy .sm[data-m=""]::before{content:"·";color:var(--text-faint);opacity:.55}
+.sj-scanned .sy .sm[data-m=""]::before{content:"○";font-size:.72em;opacity:.7}
+.sj-scanned .sy .sm:hover,.sj-scanned .sy .sd:hover{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
 .sj-scanned .sy .sm:hover::before{opacity:1}
-.sj-scanned .sy .sd{right:-.5em;width:1em;text-align:center;z-index:1}
-.sj-scanned .sy .sd::before{content:attr(data-d);color:var(--ink-2,var(--text-sub))}
-.sj-scanned .sy .sd[data-d=""]:hover::before{content:"|";opacity:.3}
-@media (pointer:coarse){.sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1.6em;padding-top:.3em;box-sizing:content-box}}
+.sj-scanned .sy .sd{right:-.55em;width:1.1em;z-index:1}
+.sj-scanned .sy .sd::before{content:attr(data-d)}
+.sj-scanned .sy .sd[data-d=""]:hover::before{content:"|";opacity:.45}
+@media (pointer:coarse){.sj-scanned .sy .sm{min-width:30px;height:30px;line-height:30px}.sj-scanned .sy .sd{width:14px;right:-7px;height:30px;line-height:30px}.greek-line.sj-scanned{line-height:3.4}}
 .sj-scan-old{font:14px/1.4 var(--serif),"Segoe UI Symbol",serif;color:var(--text-faint);letter-spacing:.06em;margin:-6px 0 4px}
 .sj-scan button{min-width:32px;height:28px;padding:0 8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:15px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols";cursor:pointer}
 .sj-scan button:hover{background:var(--bg-alt)}
