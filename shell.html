@@ -17550,11 +17550,12 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 .sj-scanned .sy{position:relative;padding:0 .05em}
 .sj-scanned .sy .sm,.sj-scanned .sy .sd{position:absolute;display:flex;justify-content:center;overflow:hidden;font:inherit;font-style:normal;letter-spacing:0;line-height:1;color:var(--text-main);cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;border-radius:4px;box-sizing:border-box}
 .sj-scanned .sy .sm{left:0;right:0;bottom:calc(100% - .05em);height:1em;align-items:flex-end;padding-bottom:.06em}
-.sj-scanned .sy .sd{bottom:calc(100% + .9em);height:.74em;right:-.17em;width:.34em;align-items:center}
-.sj-scanned .sy .sm::before,.sj-scanned .sy .sd::before{font:500 .74em/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif}
+.sj-scanned .sy .sd{bottom:calc(100% + .9em);height:.78em;right:-.17em;width:.34em;align-items:center}
+.sj-scanned .sy .sm::before,.sj-scanned .sy .sd::before{font:500 .9em/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif}
+.sj-scanned .sy .sd::before{font-size:.8em}
 .sj-scanned .sy .sm::before{content:attr(data-m)}
 .sj-scanned .sy .sm[data-m="—"]::before{content:"–"}
-.sj-scanned .sy .sm[data-m=""]::before{content:"○";font-size:.52em;opacity:.65}
+.sj-scanned .sy .sm[data-m=""]::before{content:"○";font-size:.43em;opacity:.65}
 .sj-scanned .sy .sd::before{content:attr(data-d)}
 .sj-scanned .sy .sd[data-d=""]::before{content:"";width:1px;height:.36em;background:currentColor;opacity:0}
 .sj-scanned .sy .sm:hover,.sj-scanned .sy .sd:hover{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
@@ -17562,7 +17563,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 .sj-scanned .sy .sd[data-d=""]:hover::before{opacity:.55}
 /* 라틴어 모음 탈락(엘리시온): 떨어지는 음절은 옅게, 빈 장단 칸엔 ‿ */
 .sj-scanned .sy.el{color:var(--text-faint)}
-.sj-scanned .sy.el .sm[data-m=""]::before{content:"‿";font-size:.74em;opacity:.85}
+.sj-scanned .sy.el .sm[data-m=""]::before{content:"‿";font-size:.7em;opacity:.85}
 @media (pointer:coarse){
   .sj-scanned .greek-word[data-scan-txt]{padding-top:1.92em}
   .sj-scanned .sy .sm{height:1.16em}
