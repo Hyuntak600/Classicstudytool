@@ -230,6 +230,7 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
+<script>window.__SJ_BUILD='dev';window.__SJ_V=function(){var b=window.__SJ_BUILD;return b&&b!=='dev'?'?v='+b:''};</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <style id="sj-boot-css">
 /* 첫 화면: 새 디자인(파일 끝의 패치)이 다 적용될 때까지 옛 모습을 보이지 않게 가린다 */
@@ -4366,7 +4367,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
     document.documentElement.classList.add('sj-wait');
     document.write('<style id="sj-wait-css">html.sj-wait body{visibility:hidden}</style>');
     setTimeout(function () { document.documentElement.classList.remove('sj-wait'); }, 3000);
-    document.write('<script src="i18n/' + lang + '.js"><\/script>');
+    document.write('<script src="i18n/' + lang + '.js' + window.__SJ_V() + '"><\/script>');
   }
 })();
 </script>
@@ -15032,7 +15033,43 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+<script id="sj-version-js">
+/* 새 버전 확인: 배포할 때 build_public.mjs 가 __SJ_BUILD 와 version.json 에 같은 값을 넣는다.
+   브라우저가 예전 shell.html 을 들고 있으면 열 때 한 번 새로고침하고, 오래 열어 둔 화면에서 돌아왔을 때는 알림줄을 띄운다. */
+(function () {
+  var B = window.__SJ_BUILD; if (!B || B === 'dev' || !window.fetch) return;
+  var hidAt = 0, shown = false;
+  function bar() {
+    if (shown || !document.body) return; shown = true;
+    var T = window.SJ_t || function (x) { return x; };
+    var d = document.createElement('div'); d.className = 'sj-newver';
+    d.innerHTML = '<span></span><button type="button"></button><button type="button" class="x" aria-label="×">×</button>';
+    d.children[0].textContent = T('새 버전이 있어요');
+    d.children[1].textContent = T('새로고침');
+    d.children[1].onclick = function () { location.reload(); };
+    d.children[2].onclick = function () { d.remove(); };
+    document.body.appendChild(d);
+  }
+  function check(auto) {
+    fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j || !j.v || j.v === B) return;
+      var k = 'sjVerReload:' + j.v, done = false;
+      try { done = !!sessionStorage.getItem(k); if (auto && !done) sessionStorage.setItem(k, '1'); } catch (e) { done = true; }
+      if (auto && !done) { location.reload(); return; }
+      bar();
+    }).catch(function () {});
+  }
+  if (document.readyState === 'complete') check(true); else window.addEventListener('load', function () { check(true); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { hidAt = Date.now(); return; }
+    if (hidAt && Date.now() - hidAt > 10 * 60 * 1000) check(false);
+  });
+})();
+</script>
 <style id="sj-patch-css">
+.sj-newver{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;background:var(--card-bg);color:var(--text-main);border:1px solid var(--border);border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.12);font-size:14px;max-width:calc(100vw - 24px)}
+.sj-newver button{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:5px 12px;font:inherit;cursor:pointer;white-space:nowrap}
+.sj-newver button.x{background:none;color:inherit;opacity:.6;padding:4px 6px}
 .sj-nb{white-space:nowrap}
 #aiOverlay #aiAutoKeep{flex:0 0 auto}
 #aiOverlay #aiAutoKeep[aria-pressed="true"]{border-color:var(--accent,#8a6a26);color:var(--accent,#8a6a26)}
@@ -15597,7 +15634,7 @@ function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 function needDict(l) {   // 인용 언어의 사전(작품·저자·판본 이름)이 아직 없으면 읽는다
   window.__I18N = window.__I18N || {};
   if (l === 'ko' || window.__I18N[l]) return Promise.resolve();
-  return new Promise(function (res) { var s = document.createElement('script'); s.src = 'i18n/' + l + '.js'; s.onload = s.onerror = function () { res(); }; document.head.appendChild(s); });
+  return new Promise(function (res) { var s = document.createElement('script'); s.src = 'i18n/' + l + '.js' + (window.__SJ_V ? window.__SJ_V() : ''); s.onload = s.onerror = function () { res(); }; document.head.appendChild(s); });
 }
 function dictT(l, ko) { if (!ko) return ''; if (l === 'ko') return ko; var v = ((window.__I18N || {})[l] || {})[ko]; return v && !/[가-힣]/.test(v) ? v : ''; }
 
@@ -18250,7 +18287,8 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   var add = $('addInfoBtn');
   var frag = document.createDocumentFragment();
   order.forEach(function (x) { if (x) frag.appendChild(x); });
-  if (add) { var sep = document.createElement('div'); sep.className = 'sj-menu-sep'; frag.appendChild(sep); add.classList.add('sj-menu-minor'); frag.appendChild(add); }
+  // '정보 추가'는 당분간 메뉴에서 숨긴다(운영자 2026-12-18). 기능·저장분은 그대로, openAddInfo() 로는 열린다
+  if (add) { add.hidden = true; add.style.display = 'none'; }
   [].slice.call(menu.children).forEach(function (x) { frag.appendChild(x); });   // 묶음에 안 든 나머지는 맨 끝에 그대로
   menu.appendChild(frag); menu.classList.add('sj-menu-grouped');
 })();
