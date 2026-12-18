@@ -29,3 +29,7 @@ const { checkRefI18n } = await import('./check_ref_i18n.mjs');
 const rc = checkRefI18n();
 if (rc.bad.length) { console.error('⚠ 사전에 없는 행 머리 작품 이름:\n  ' + rc.bad.join('\n  ')); process.exitCode = 1; }
 else console.log(`행 머리 작품 이름 ${rc.count}개: 모든 언어에 있음`);
+const { checkPanelI18n } = await import('./check_ref_i18n.mjs');
+const pc = checkPanelI18n();
+if (pc.bad.length) { console.error('⚠ 사전에 없는 단어 정보 창 문구(칸 이름·칩):\n  ' + pc.bad.join('\n  ')); process.exitCode = 1; }
+else console.log(`단어 정보 창 문구 ${pc.count}개: 모든 언어에 있음`);
