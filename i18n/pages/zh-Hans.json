@@ -145,4 +145,15 @@
 "iPhone(Safari): 공유 버튼 → 홈 화면에 추가":"iPhone（Safari）：共享按钮 → 添加到主屏幕",
 "Android(Chrome): ⋮ 메뉴 → 홈 화면에 추가 또는 앱 설치":"Android（Chrome）：⋮ 菜单 → 添加到主屏幕 或 安装应用",
 "Karl Vollmöller, Poema del Cid nach der einzigen Madrider Handschrift (Niemeyer, 1879). <a href=\"https://archive.org/details/poemadelcidneuh00bivagoog\">Internet Archive 스캔본</a> 세 가지의 글자 인식 결과를 맞춰 옮김. 분석된 제1 칸타르 1~9행은 현대 교감본 표기":"Karl Vollmöller, Poema del Cid nach der einzigen Madrider Handschrift (Niemeyer, 1879). <a href=\"https://archive.org/details/poemadelcidneuh00bivagoog\">Internet Archive 扫描本</a>，比对三份扫描本的文字识别结果整理而成。已有分析的第一歌第1–9行采用现代校勘本写法",
-"퍼블릭 도메인(편집자 1922년 사망). 스캔에서 생긴 오자가 남아 있을 수 있음":"公有领域（编者卒于1922年）。可能仍有扫描造成的错字"}
+"퍼블릭 도메인(편집자 1922년 사망). 스캔에서 생긴 오자가 남아 있을 수 있음":"公有领域（编者卒于1922年）。可能仍有扫描造成的错字",
+"글꼴":"字体",
+"쓰는 곳":"用途",
+"글꼴 (만든 이)":"字体（设计者）",
+"라이선스":"许可",
+"화면 글자":"界面文字",
+"그리스어 원문":"希腊语原文",
+"라틴어·로망스어 원문":"拉丁语与罗曼语原文",
+"히브리어 원문":"希伯来语原文",
+"한문 원문":"文言原文",
+"Unstolen이 쓰는 글꼴은 모두 <a href=\"https://openfontlicense.org/\">SIL 오픈 폰트 라이선스(OFL) 1.1</a>로 배포되는 무료 글꼴이며, <a href=\"https://fonts.google.com/\">Google Fonts</a>에서 불러옵니다. OFL은 웹사이트에 넣어 쓰는 것과 다시 배포하는 것을 나라 제한 없이 허락합니다. 글꼴을 불러올 때 접속 정보가 Google에 전달될 수 있다는 점은 <a href=\"privacy.html\">개인정보 처리방침</a>에 적었습니다.":"Unstolen 使用的字体均为以 <a href=\"https://openfontlicense.org/\">SIL 开源字体许可（OFL）1.1</a> 发布的免费字体，从 <a href=\"https://fonts.google.com/\">Google Fonts</a> 加载。OFL 允许将字体嵌入网站使用和再分发，不限国家或地区。加载字体时访问信息可能会传送给 Google，这一点写在<a href=\"privacy.html\">隐私政策</a>中。"
+}

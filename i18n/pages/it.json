@@ -145,4 +145,15 @@
 "iPhone(Safari): 공유 버튼 → 홈 화면에 추가":"iPhone (Safari): pulsante Condividi → Aggiungi alla schermata Home",
 "Android(Chrome): ⋮ 메뉴 → 홈 화면에 추가 또는 앱 설치":"Android (Chrome): menu ⋮ → Aggiungi a schermata Home o Installa app",
 "Karl Vollmöller, Poema del Cid nach der einzigen Madrider Handschrift (Niemeyer, 1879). <a href=\"https://archive.org/details/poemadelcidneuh00bivagoog\">Internet Archive 스캔본</a> 세 가지의 글자 인식 결과를 맞춰 옮김. 분석된 제1 칸타르 1~9행은 현대 교감본 표기":"Karl Vollmöller, Poema del Cid nach der einzigen Madrider Handschrift (Niemeyer, 1879). <a href=\"https://archive.org/details/poemadelcidneuh00bivagoog\">scansioni di Internet Archive</a>: testo ottenuto confrontando l’OCR di tre scansioni. I versi 1–9 del Cantar 1, già analizzati, seguono un’edizione critica moderna",
-"퍼블릭 도메인(편집자 1922년 사망). 스캔에서 생긴 오자가 남아 있을 수 있음":"Pubblico dominio (il curatore morì nel 1922). Possono restare errori di scansione"}
+"퍼블릭 도메인(편집자 1922년 사망). 스캔에서 생긴 오자가 남아 있을 수 있음":"Pubblico dominio (il curatore morì nel 1922). Possono restare errori di scansione",
+"글꼴":"Caratteri",
+"쓰는 곳":"Uso",
+"글꼴 (만든 이)":"Carattere (designer)",
+"라이선스":"Licenza",
+"화면 글자":"Testo dell’interfaccia",
+"그리스어 원문":"Testi greci",
+"라틴어·로망스어 원문":"Testi latini e romanzi",
+"히브리어 원문":"Testi ebraici",
+"한문 원문":"Testi in cinese classico",
+"Unstolen이 쓰는 글꼴은 모두 <a href=\"https://openfontlicense.org/\">SIL 오픈 폰트 라이선스(OFL) 1.1</a>로 배포되는 무료 글꼴이며, <a href=\"https://fonts.google.com/\">Google Fonts</a>에서 불러옵니다. OFL은 웹사이트에 넣어 쓰는 것과 다시 배포하는 것을 나라 제한 없이 허락합니다. 글꼴을 불러올 때 접속 정보가 Google에 전달될 수 있다는 점은 <a href=\"privacy.html\">개인정보 처리방침</a>에 적었습니다.":"Tutti i caratteri usati da Unstolen sono gratuiti, distribuiti con la <a href=\"https://openfontlicense.org/\">SIL Open Font License (OFL) 1.1</a> e caricati da <a href=\"https://fonts.google.com/\">Google Fonts</a>. La OFL consente di incorporarli nei siti web e di ridistribuirli, senza limiti per paese. Il fatto che il caricamento dei caratteri possa inviare dati di connessione a Google è indicato nell’<a href=\"privacy.html\">informativa sulla privacy</a>."
+}

@@ -145,4 +145,15 @@
 "iPhone(Safari): 공유 버튼 → 홈 화면에 추가":"iPhone (Safari) : bouton Partager → Sur l’écran d’accueil",
 "Android(Chrome): ⋮ 메뉴 → 홈 화면에 추가 또는 앱 설치":"Android (Chrome) : menu ⋮ → Ajouter à l’écran d’accueil ou Installer l’application",
 "Karl Vollmöller, Poema del Cid nach der einzigen Madrider Handschrift (Niemeyer, 1879). <a href=\"https://archive.org/details/poemadelcidneuh00bivagoog\">Internet Archive 스캔본</a> 세 가지의 글자 인식 결과를 맞춰 옮김. 분석된 제1 칸타르 1~9행은 현대 교감본 표기":"Karl Vollmöller, Poema del Cid nach der einzigen Madrider Handschrift (Niemeyer, 1879). <a href=\"https://archive.org/details/poemadelcidneuh00bivagoog\">numérisations d’Internet Archive</a> : texte établi en comparant l’OCR de trois numérisations. Les vers 1–9 du chant 1, déjà analysés, suivent une édition critique moderne",
-"퍼블릭 도메인(편집자 1922년 사망). 스캔에서 생긴 오자가 남아 있을 수 있음":"Domaine public (l’éditeur est mort en 1922). Des erreurs de numérisation peuvent subsister"}
+"퍼블릭 도메인(편집자 1922년 사망). 스캔에서 생긴 오자가 남아 있을 수 있음":"Domaine public (l’éditeur est mort en 1922). Des erreurs de numérisation peuvent subsister",
+"글꼴":"Polices",
+"쓰는 곳":"Usage",
+"글꼴 (만든 이)":"Police (créateur)",
+"라이선스":"Licence",
+"화면 글자":"Texte de l’interface",
+"그리스어 원문":"Textes grecs",
+"라틴어·로망스어 원문":"Textes latins et romans",
+"히브리어 원문":"Textes hébreux",
+"한문 원문":"Textes en chinois classique",
+"Unstolen이 쓰는 글꼴은 모두 <a href=\"https://openfontlicense.org/\">SIL 오픈 폰트 라이선스(OFL) 1.1</a>로 배포되는 무료 글꼴이며, <a href=\"https://fonts.google.com/\">Google Fonts</a>에서 불러옵니다. OFL은 웹사이트에 넣어 쓰는 것과 다시 배포하는 것을 나라 제한 없이 허락합니다. 글꼴을 불러올 때 접속 정보가 Google에 전달될 수 있다는 점은 <a href=\"privacy.html\">개인정보 처리방침</a>에 적었습니다.":"Toutes les polices utilisées par Unstolen sont des polices gratuites publiées sous la <a href=\"https://openfontlicense.org/\">SIL Open Font License (OFL) 1.1</a> et chargées depuis <a href=\"https://fonts.google.com/\">Google Fonts</a>. L’OFL autorise leur intégration dans des sites web et leur redistribution, sans restriction de pays. Le fait que le chargement des polices puisse transmettre des données de connexion à Google est indiqué dans la <a href=\"privacy.html\">politique de confidentialité</a>."
+}
