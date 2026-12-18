@@ -168,7 +168,7 @@ let BOOT_CSS = '';
 const bootHead = (S, up, keep) => `<style>${BOOT_CSS}</style>
 <script>(function(){var d=document.documentElement;if(!window.fetch||!history.replaceState||/[?&]static\\b/.test(location.search))return;d.classList.add('sj-boot');try{d.setAttribute('data-theme',localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))}catch(e){}
 var S=${JSON.stringify(S)},K=${JSON.stringify(keep).replace(/</g, '\\u003c')},B=${JSON.stringify(up)};function fail(){d.classList.remove('sj-boot');d.classList.add('sj-booted')}var t=setTimeout(fail,12000);
-fetch(B+'shell.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){if(!d.classList.contains('sj-boot'))return;clearTimeout(t);
+fetch(B+'shell.html',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){if(!d.classList.contains('sj-boot'))return;clearTimeout(t);
 h=h.replace(/<title>[\\s\\S]*?<\\/title>/,'').replace(/<meta name="description"[^>]*>/,'').replace(/<link rel="canonical"[^>]*>/,'').replace('<head>',function(){return '<head><base href="'+B+'"><script>window.__SJ_STATIC='+JSON.stringify(S)+'<\\/script>'+K});
 history.replaceState(null,'',location.pathname+'#/'+S.work+'/'+S.book);document.open();document.write(h);document.close()}).catch(fail)})()</script>
 `;

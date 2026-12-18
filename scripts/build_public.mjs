@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execSync } from 'node:child_process';
 import { buildSeoPages } from './build_seo_pages.mjs';
 import { buildSearchIndex } from './build_search_index.mjs';
 import { translatePage, POLICY_PAGES } from './i18n_harvest_pages.mjs';
@@ -115,7 +116,19 @@ const FULL_DIRS = new Set(['en']);
 fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n'
   + PLANGS.filter(([, dir]) => !FULL_DIRS.has(dir)).map(([ui, dir]) => `/${dir}/:work/:n/ /shell.html?lang=${ui}#/:work/:n 302\n/${dir}/:work/:n /shell.html?lang=${ui}#/:work/:n 302`).join('\n') + '\n');
 // _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 인라인 스크립트가 많아 아직 넣지 않는다
-fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n');
+fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n/version.json\n  Cache-Control: no-store\n');
+// 새 버전 알림: shell.html 의 __SJ_BUILD 와 version.json 에 같은 값을 넣는다(sj-version-js 가 둘을 비교해 예전 화면이면 새로고침).
+{
+  let BUILD = (process.env.GITHUB_SHA || '').slice(0, 12);
+  if (!BUILD) { try { BUILD = execSync('git rev-parse --short=12 HEAD', { cwd: ROOT }).toString().trim(); } catch (e) {} }
+  if (!BUILD) BUILD = String(Date.now());
+  BUILD += '-' + Date.now().toString(36);
+  const sp = path.join(OUT, 'shell.html'), sh = fs.readFileSync(sp, 'utf8');
+  if (!sh.includes("window.__SJ_BUILD='dev'")) { console.error('shell.html 에 __SJ_BUILD 자리가 없습니다'); process.exitCode = 1; }
+  fs.writeFileSync(sp, sh.replace("window.__SJ_BUILD='dev'", `window.__SJ_BUILD='${BUILD}'`));
+  fs.writeFileSync(path.join(OUT, 'version.json'), JSON.stringify({ v: BUILD }) + '\n');
+  console.log('빌드 번호 ' + BUILD);
+}
 fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n' + (SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''));
 
 // Cloudflare 무료 플랜: 배포 1회 파일 20,000개까지
