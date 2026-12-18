@@ -18016,6 +18016,26 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
   .sj-scanned .sy .sd{bottom:calc(100% + 1.06em);height:.82em;right:-.18em;width:.36em}
   .sj-scanned .sy .sd[data-d=""]::before{opacity:.2}
 }
+/* 2026-12-18 운영자: 기호는 작고 가볍게(원문이 주인), 음보 막대는 기호와 같은 줄 가운데에, 기호 줄 전체가 기호 누르는 칸(낱말 여백이 낱말 창을 열지 않게) */
+.sj-scanned .greek-word[data-scan-txt]{padding-top:1.18em;pointer-events:none}
+.sj-scanned .greek-word[data-scan-txt] .sy{pointer-events:auto;padding:0}
+.sj-scanned .sy .sm,.sj-scanned .sy .sd{bottom:calc(100% - .08em);height:1.22em;align-items:center;padding:0;color:var(--text-sub)}
+.sj-scanned .sy .sd{right:-.15em;width:.3em;z-index:1}
+.sj-scanned .sy .sm::before{font:400 .6em/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif}
+.sj-scanned .sy .sm[data-m="⏑"]::before{font-size:.56em}
+.sj-scanned .sy .sm[data-m="×"]::before{font-size:.5em}
+.sj-scanned .sy .sm[data-m=""]::before{font-size:.3em;opacity:.5}
+.sj-scanned .sy .sd::before{font:400 .62em/1 var(--serif),"Segoe UI Symbol",serif}
+.sj-scanned .sy .sd[data-d=""]::before{height:.5em}
+.sj-scanned .sy.el .sm[data-m=""]::before{font-size:.5em}
+@media (pointer:coarse){
+  .sj-scanned .greek-word[data-scan-txt]{padding-top:1.32em}
+  .sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1.36em}
+  .sj-scanned .sy .sd{right:-.16em;width:.32em}
+}
+.sj-scan-btn{height:18px;min-width:24px;margin:-2px 0 -2px 2px;padding:0 4px;border-radius:5px;font-size:11px}
+.sj-scan-btn[aria-pressed="true"]{border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+@media (pointer:coarse){.sj-scan-btn{height:24px;min-width:28px}}
 .sj-scan-old{font:14px/1.4 var(--serif),"Segoe UI Symbol",serif;color:var(--text-faint);letter-spacing:.06em;margin:-6px 0 4px}
 .sj-scan button{min-width:32px;height:28px;padding:0 8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text-main);font:15px/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols";cursor:pointer}
 .sj-scan button:hover{background:var(--bg-alt)}
