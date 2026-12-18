@@ -19408,11 +19408,33 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 .qz .fc-top{margin:0 0 20px}
 .qz-kind{color:var(--text-sub)}
 .qz .fc-main.cz{font-size:20px;line-height:1.7;max-width:560px}
-.qz .cz-b{display:inline-block;min-width:3.2em;border-bottom:1.5px solid var(--accent);margin:0 .15em;color:transparent}
+.qz .cz-b{display:inline-block;min-width:3.2em;border-bottom:1.5px solid var(--accent);margin:0 .15em}
 .qz-hint{font:13px/1.5 var(--sans);color:var(--text-sub);margin:0 0 6px}
 .qz-hint b{font-weight:500;color:var(--text-faint);margin-right:4px}
 .qz .fc-in.wide{font-size:16px}
-#view-vocab-quiz-home .subtitle,#quizDirectionOptions+.quiz-setup-hint{display:none}
+/* 시험 설정·기록 화면도 책 요약·연습하기와 같은 폭과 모양으로. 설명 글은 숨긴다 */
+#view-vocab-quiz-home,#view-vocab-quiz-session,#view-vocab-quiz-detail{max-width:calc(660px * var(--pwk,1));margin:0 auto;padding:28px 20px 90px;box-sizing:border-box}
+@media (min-width:800px){#view-vocab-quiz-home,#view-vocab-quiz-session,#view-vocab-quiz-detail{padding-left:56px;padding-right:56px}}
+#view-vocab-quiz-home h1,#view-vocab-quiz-detail h1{font-family:var(--serif);font-size:30px;font-weight:600;margin:14px 0 6px}
+#view-vocab-quiz-home h1::after,#view-vocab-quiz-detail h1::after{content:'';display:block;width:48px;height:2px;margin-top:12px;background:var(--gilt,var(--accent));border-radius:2px}
+#view-vocab-quiz-home .back-link,#view-vocab-quiz-session .back-link,#view-vocab-quiz-detail .back-link{font-size:13px}
+#view-vocab-quiz-home .subtitle,#quizDirectionOptions+.quiz-setup-hint,#quizRangeHint,#quizCountHint,#quizPriorityHint{display:none}
+#view-vocab-quiz-home .quiz-setup-card{border:0;background:transparent;box-shadow:none;padding:6px 0 0;margin:18px 0 0}
+#view-vocab-quiz-home .quiz-setup-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 14px}
+#view-vocab-quiz-home .quiz-setup-label{flex:0 0 72px;margin:0;font:12px var(--sans);color:var(--text-faint)}
+#view-vocab-quiz-home .vocab-range-btn{border:0;border-bottom:1px dashed var(--border);border-radius:0;background:transparent;padding:4px 0;font:13px var(--sans);color:var(--text-main)}
+#view-vocab-quiz-home .quiz-count-input{width:64px;height:32px;border:0;border-bottom:1.5px solid var(--border);border-radius:0;background:transparent;padding:0 4px;font:15px var(--sans);text-align:center}
+#view-vocab-quiz-home .quiz-count-input:focus{border-bottom-color:var(--accent);outline:0}
+#view-vocab-quiz-home .quiz-direction-options{flex:1;display:flex;flex-wrap:wrap;gap:2px 12px}
+#view-vocab-quiz-home .quiz-dir-btn{min-height:32px;padding:0 2px;border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:var(--text-sub);font:13px var(--sans)}
+#view-vocab-quiz-home .quiz-dir-btn.active{background:transparent;color:var(--text-main);font-weight:600;border-bottom-color:var(--accent)}
+#view-vocab-quiz-home .quiz-priority-toggle{font:13px var(--sans);color:var(--text-sub);font-weight:400}
+#view-vocab-quiz-home .quiz-start-btn{display:block;width:100%;min-height:56px;margin:8px 0 0;border:1px solid var(--border);border-radius:6px;background:transparent;color:var(--text-main);font:500 18px var(--serif)}
+#view-vocab-quiz-home .quiz-start-btn:hover{border-color:var(--accent);color:var(--accent-dark)}
+#view-vocab-quiz-home .quiz-history-title{font:600 13px var(--sans);color:var(--text-faint);margin:34px 0 6px}
+#view-vocab-quiz-session .quiz-card.qz-on{border:0;background:transparent;box-shadow:none}
+.fc .fc-in:focus-visible{outline:0!important}
+@media (max-width:480px){#view-vocab-quiz-home .quiz-setup-label{flex-basis:100%}}
 </style>
 <script id="sj-quiz2-js">
 /* 시험보기 2단계(운영자 2026-12-18): '맞았어요/틀렸어요'를 스스로 누르던 것을 없애고 앱이 채점한다.
@@ -19554,13 +19576,14 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     else if (dir === 'cloze') {
       m.textContent = '…'; m.classList.add('cz'); m.dir = rtl ? 'rtl' : 'auto';
       h.innerHTML = '<b>' + esc(T('뜻')) + '</b>' + esc(glossFullText(w)); h.hidden = false;
+      var noLine = function () { if (my !== seq) return; m.textContent = glossFullText(w); m.classList.remove('cz'); m.classList.add('m'); h.hidden = true; };
       lineOf(Q.workKey, Q.book, w.ref).then(function (ln) {
         if (my !== seq) return;
         var ws = ln && ln.words;
-        if (!ws || !ws[w.wIdx]) { m.textContent = glossFullText(w); m.classList.remove('cz'); m.classList.add('m'); h.hidden = true; return; }
-        var sp = (WORK[Q.workKey] || {}).nospace ? '' : ' ';
-        m.innerHTML = ws.map(function (x, i) { return i === w.wIdx ? '<span class="cz-b">' + esc(x.g) + '</span>' : esc(x.g); }).join(sp);
-      });
+        if (!ws || !ws[w.wIdx]) { noLine(); return; }
+        var sp = lang === 'lzh' ? '' : ' ';
+        m.innerHTML = ws.map(function (x, i) { return i === w.wIdx ? '<span class="cz-b" aria-label="' + esc(T('빈칸')) + '">\u2003\u2003</span>' : esc(x.g); }).join(sp);
+      }).catch(noLine);
     } else { m.textContent = w.g; m.dir = rtl ? 'rtl' : 'auto'; }
     $('qzRef').textContent = fmtRef(w.ref, Q.workKey, Q.book);
     var inp = input(origIn && rtl, dir === 'parse' || dir === 'pparts');
@@ -19631,6 +19654,12 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
   function next() { var Q = currentQuiz; if (!Q) return; clearTimeout(autoT); if ($('qzRes').hidden) return; Q.index++; render(); }
 
   window.renderQuizQuestion = renderQuizQuestion = render;
+  // 시험 설정·결과에서 '뒤로'는 예전 권별 단어 목록이 아니라 책 요약으로
+  var origHome = openVocabQuizHome;
+  window.openVocabQuizHome = openVocabQuizHome = function (workKey, book, workLabel, chapterLabel) {
+    origHome(workKey, book, workLabel, chapterLabel);
+    if (typeof window.openVocabWork === 'function') { var bk = $('vocabQuizHomeBack'); bk.textContent = T('← 단어장으로'); bk.onclick = function () { window.openVocabWork(workKey); }; }
+  };
   var origFinish = finishQuizSession;
   window.finishQuizSession = finishQuizSession = function () {
     var Q = currentQuiz; if (!Q) return;
@@ -19638,6 +19667,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     origFinish();
     var data = loadQuizSessions(), list = data[Q.workKey] && data[Q.workKey][Q.book];
     if (list && list.length) { list[list.length - 1].part = part; saveQuizSessionsObj(data); }
+    if (typeof window.openVocabWork === 'function') $('quizResultBackBtn').onclick = function () { currentQuiz = null; window.openVocabWork(Q.workKey); };
     var lab = $('quizResultLabel');
     if (lab) lab.textContent = F('맞음 {0} · 거의 맞음 {1} · 틀림 {2}', ok, part, n - ok - part);
   };
