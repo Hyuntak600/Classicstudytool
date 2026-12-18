@@ -43,7 +43,7 @@ export function checkPanelI18n() {
   for (const t of [...flat(grab('GR_POS')), ...flat(grab('GR_SETS')), ...grab('GR_PERS'), ...grab('LZH_ROLES')]) if (H.test(t)) keys.add('g·' + t);
   for (const t of flat(grab('PP_SLOTS'))) if (H.test(t)) keys.add('pp·' + t);
   for (const t of flat(grab('FILL_FIELDS'))) if (typeof t === 'string' && H.test(t)) keys.add(t);
-  for (const t of ['주요형', '어근', '예: 명사 → 동사', '여기에 직접 적어 보세요', '내 메모', 'AI 해설', '직접 채우기']) keys.add(t);
+  for (const t of ['주요형', '어근', '예: 명사 → 동사', '여기에 직접 적어 보세요', '내 메모', 'AI 해설', '직접 채우기', '서재', '서재로']) keys.add(t);
   const dir = path.join(root, 'i18n'), bad = [];
   for (const f of fs.readdirSync(dir).filter(f => /^[a-z]{2}(-[A-Za-z]+)?\.json$/.test(f))) {
     const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
