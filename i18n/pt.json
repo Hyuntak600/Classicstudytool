@@ -2471,4 +2471,12 @@
 "g·목적어":"objeto",
 "g·보어":"complemento",
 "g·부사어":"adjunto adverbial",
-"g·관형어":"adjunto adnominal"}
+"g·관형어":"adjunto adnominal",
+"채점":"Corrigir",
+"맞은 걸로":"Contar como certa",
+"빈칸 채우기":"Preencher a lacuna",
+"원형이에요":"É o lema",
+"일부만 맞아요":"Certa em parte",
+"필요 없는 말이 섞였어요":"Há termos a mais",
+"형태 분석 입력":"Escreva a análise",
+"주요형 입력":"Escreva os tempos principais"}
