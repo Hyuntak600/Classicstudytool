@@ -6483,8 +6483,10 @@ function holdViewForCollapse(panels) {
   const seen = panels.find(p => { const r = p.getBoundingClientRect(); return r.height > 0 && r.bottom > vTop && r.top < vBottom; });
   if (!seen) return false;
   keepAnchored(seen, PANEL_CLEAR_MS + 140);
+  /* 2026-12-18 운영자: "열고 움직이고 닫는 것은 단어 창 없이 같은 만큼 움직였을 때와 같아야 한다. 처음과 끝에서만 보정."
+     닫은 뒤 원문 줄로 되돌아가던 부드러운 이동을 없앴다. 칸 윗변만 고정하므로 칸 아래 글이 그 자리로 올라온다 */
   const tok = anchorTok;
-  const blk = seen.closest('.line-block'), g = blk && blk.querySelector('.greek-line');
+  const blk = seen.closest('.line-block'), g = false && blk && blk.querySelector('.greek-line');
   if (g) setTimeout(() => {
     if (anchorTok !== tok) return;   // 그 사이 사용자가 직접 스크롤했거나 다른 고정이 시작됐으면 건드리지 않는다
     const r = g.getBoundingClientRect();
@@ -18197,6 +18199,19 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
   .sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1.36em}
   .sj-scanned .sy .sd{right:-.16em;width:.32em}
 }
+/* 2026-12-18 운영자 ① 기호 줄 높이만큼만 행이 위로 늘게(여백 줄임) ② 한 낱말 안 음절이 붙어 기호가 뭉치지 않게 음절마다 최소 폭
+   ③ 바꿀 때만 잠깐 파랗게 빛나고 끝나면 사라짐(누른 뒤에도 마우스가 그 위에 있어 파란 칸이 남던 것) */
+.sj-scanned .greek-word[data-scan-txt]{padding-top:.86em}
+.sj-scanned .sy .sm,.sj-scanned .sy .sd{height:.9em;bottom:calc(100% - .04em)}
+.sj-scanned .greek-word[data-scan-txt] .sy{display:inline-block;min-width:.66em;text-align:center}
+.sj-scanned .sy .sm:hover,.sj-scanned .sy .sd:hover{background:transparent;color:var(--text-main)}
+.sj-scanned .sy .sm.flash,.sj-scanned .sy .sd.flash{animation:sjScanFlash .55s ease-out}
+@keyframes sjScanFlash{0%{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent)}100%{background:transparent}}
+@media (pointer:coarse){
+  .sj-scanned .greek-word[data-scan-txt]{padding-top:1.02em}
+  .sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1.06em}
+}
+@media (prefers-reduced-motion:reduce){.sj-scanned .sy .sm.flash,.sj-scanned .sy .sd.flash{animation-duration:.25s}}
 .sj-scan-btn{height:18px;min-width:24px;margin:-2px 0 -2px 2px;padding:0 4px;border-radius:5px;font-size:11px}
 .sj-scan-btn[aria-pressed="true"]{border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
 @media (pointer:coarse){.sj-scan-btn{height:24px;min-width:28px}}
@@ -18405,6 +18420,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
           sm.addEventListener('click', function (e) {
             e.stopPropagation(); e.preventDefault();
             var v = CYC[(CYC.indexOf(sm.dataset.m) + 1) % CYC.length];
+            sm.classList.remove('flash'); void sm.offsetWidth; sm.classList.add('flash');
             sm.dataset.m = v; if (v) st.m[i] = v; else delete st.m[i]; save();
           });
           var sd = document.createElement('span'); sd.className = 'sd'; sd.dataset.d = st.d[i] || '';
@@ -18412,6 +18428,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
           sd.addEventListener('click', function (e) {
             e.stopPropagation(); e.preventDefault();
             var v = DCYC[(DCYC.indexOf(sd.dataset.d) + 1) % DCYC.length];
+            sd.classList.remove('flash'); void sd.offsetWidth; sd.classList.add('flash');
             sd.dataset.d = v; sy.classList.toggle('has-d', !!v); if (v) st.d[i] = v; else delete st.d[i]; save();
           });
           if (st.d[i]) sy.classList.add('has-d');
