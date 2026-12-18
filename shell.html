@@ -11545,7 +11545,7 @@ function goToLine(viewId, idx) {
     const t = e.target;
     const mb = t.closest && t.closest('#navMoreBtn');
     if (mb) { closeFontPops(); setMore(!more.classList.contains('open')); return; }
-    if (more && more.classList.contains('open') && (!t.closest('.nav-more-menu') || t.closest('button, label'))) setMore(false);
+    if (more && more.classList.contains('open') && (!t.closest('.nav-more-menu') || (t.closest('button, label') && !t.closest('.nav-more-row, #bgToggle')))) setMore(false);   // 켜고 끄는 줄(야간 열람실·배경 끄기)은 메뉴를 닫지 않는다
     const fb = t.closest && t.closest('.font-pop-btn');
     if (fb) {
       const pop = fb.closest('.font-pop'); const o = !pop.classList.contains('open');
