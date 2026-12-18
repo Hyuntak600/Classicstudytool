@@ -157,7 +157,7 @@
 "현재 Unstolen에는 회원가입이 없습니다. 단어장, 메모, 번역, 시험 기록은 이용자의 브라우저(localStorage)에만 저장됩니다. 기기를 바꾸거나 브라우저 데이터를 지우면 사라지므로, 백업 내보내기 기능을 이용해 주세요.",
 "호라티우스 송가",
 "호스팅",
-"화면 글꼴은 Google Fonts(fonts.googleapis.com, fonts.gstatic.com)에서 불러오므로, 방문 시 IP 주소 등 기본 접속 정보가 Google에 전달될 수 있습니다. 정보 추가 기능에서 공개 GitHub 저장소 주소를 입력하면 브라우저가 api.github.com에서 해당 파일을 직접 읽어 옵니다. 주소만 사용자 기기에 저장되며 토큰은 저장하지 않습니다.",
+"화면 글꼴은 Unstolen 사이트에 직접 올려 둔 파일을 쓰므로, 글꼴을 불러올 때 다른 회사(Google 등)에 접속 정보가 가지 않습니다. 정보 추가 기능에서 공개 GitHub 저장소 주소를 입력하면 브라우저가 api.github.com에서 해당 파일을 직접 읽어 옵니다. 주소만 사용자 기기에 저장되며 토큰은 저장하지 않습니다.",
 "화면 글자",
 "환불 정책",
 "환불 정책 · Unstolen",
@@ -181,5 +181,5 @@
 "Unstolen의 책 표지 그림은 <a href=\"https://commons.wikimedia.org/\">위키미디어 공용</a>에 퍼블릭 도메인으로 올라 있는 그림입니다. 표지 크기에 맞게 줄이고 잘라 썼습니다.",
 "Unstolen의 Pro는 디지털 구독입니다. 결제 후 실제로 제공된 기간에 대해서는 환불되지 않습니다. 단, 호주 소비자법에 따라 제공되지 않은 서비스나 결함에 대한 권리는 보장됩니다.",
 "Unstolen이 만든 것과 이용 조건",
-"Unstolen이 쓰는 글꼴은 모두 <a href=\"https://openfontlicense.org/\">SIL 오픈 폰트 라이선스(OFL) 1.1</a>로 배포되는 무료 글꼴이며, <a href=\"https://fonts.google.com/\">Google Fonts</a>에서 불러옵니다. OFL은 웹사이트에 넣어 쓰는 것과 다시 배포하는 것을 나라 제한 없이 허락합니다. 글꼴을 불러올 때 접속 정보가 Google에 전달될 수 있다는 점은 <a href=\"privacy.html\">개인정보 처리방침</a>에 적었습니다.",
+"Unstolen이 쓰는 글꼴은 모두 <a href=\"https://openfontlicense.org/\">SIL 오픈 폰트 라이선스(OFL) 1.1</a>로 배포되는 무료 글꼴입니다. <a href=\"https://fonts.google.com/\">Google Fonts</a>에서 받은 파일을 Unstolen 사이트에 직접 올려 두었고, 글꼴마다 라이선스 전문(OFL.txt)을 같이 두었습니다. OFL은 웹사이트에 넣어 쓰는 것과 다시 배포하는 것을 나라 제한 없이 허락합니다.",
 "Unstolen이 이용자 데이터를 다루는 방식과 취약점 제보 절차입니다."]

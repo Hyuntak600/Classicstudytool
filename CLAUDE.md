@@ -21,6 +21,7 @@ shell.html       메인 앱 (SPA형, 뷰 전환은 showView())
 index.html       shell.html로 리다이렉트만 함 (SEO에는 불리 — 3단계에서 정리 대상)
 about.html / privacy.html / contact.html   정책 페이지 3종 (AdSense 심사용)
 manifest.json    PWA 매니페스트 (아이콘: img/icon-192.png, icon-512.png, icon-maskable-512.png)
+fonts/           직접 올린 글꼴(woff2 조각 + OFL.txt, fonts/<묶음>.css). `node scripts/fetch_fonts.mjs` 로 다시 받는다. Google Fonts 요청 없음(2026-12-18). docs/font-licenses.md
 sw.js            서비스 워커 "해제용". 예전 설치분 정리용이므로 **지우지 말 것**
 data/            작품·권별 분석 데이터 *.js  (Claude Code가 직접 확인할 것)
 classics_data_generation_prompt.md   6개 작품 공통 데이터 생성 규격 (v5)
