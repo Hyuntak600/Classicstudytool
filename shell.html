@@ -19901,5 +19901,142 @@ body.sj-fold-zone #view-hub{cursor:pointer}
   }
 })();
 </script>
+<style id="sj-teamim-css">
+/* 히브리어 테아밈(운영자 2026-12-18): 기본은 숨김. 읽기 막대의 '테아밈' 에서 모두 보기 / 큰 끊김과 강세 / 끊김 맞히기 */
+.sj-tm-wrap{position:relative;flex:none}
+.sj-tm-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);z-index:31;min-width:190px;padding:6px 0;background:var(--card-bg);border:.5px solid var(--border);border-radius:10px;box-shadow:var(--shadow-lg)}
+.sj-tm-wrap.open .sj-tm-menu{display:block}
+.controls-row .sj-tm-menu button{display:block;width:100%;margin:0;padding:7px 14px;border:0;border-radius:0;background:none;box-shadow:none;text-align:left;font-size:13px;color:var(--text-main);transform:none;white-space:nowrap}
+.controls-row .sj-tm-menu button:hover{background:color-mix(in srgb,var(--text-faint) 10%,transparent);color:var(--text-main)}
+.controls-row .sj-tm-menu button[aria-checked="true"]{color:var(--accent-dark,var(--accent));font-weight:600}
+.greek-word.sj-tm-atn::after{content:'';display:inline-block;width:1.5px;height:.85em;margin-inline-start:.28em;vertical-align:-.08em;background:var(--accent);opacity:.75}
+.greek-word.sj-tm-sil::after{content:'׃';margin-inline-start:.06em;color:var(--accent);opacity:.75}
+.sj-tm-st{color:var(--accent)}
+.greek-line.sj-tm-q .greek-word{cursor:help}
+.greek-word.sj-tm-ok{color:var(--accent)}
+.greek-word.sj-tm-no{opacity:.45;text-decoration:line-through;text-decoration-thickness:1px}
+</style>
+<script id="sj-teamim-js">
+(function () {
+  // 악센트 층: data/hebrew/<책>/teamim.js (WLC 퍼블릭 도메인 본문, OSHB 파일에서 가져옴 — docs/hebrew-teamim-source.md)
+  var KEY = 'sjTeamim', MODES = ['off', 'all', 'major', 'guess'];
+  var LABEL = { off: '끄기', all: '악센트 모두 보기', major: '큰 끊김과 강세', guess: '끊김 맞히기' };
+  var mode = 'off';
+  try { mode = localStorage.getItem(KEY) || 'off'; } catch (e) {}
+  if (MODES.indexOf(mode) < 0) mode = 'off';
+  var T = function (s) { return window.SJ_t ? SJ_t(s) : s; };
+  var heb = function (k) { return typeof isHeb === 'function' && isHeb(k); };
+  var loading = {};
+  function load(k) {
+    var D = window.__TEAMIM || {};
+    if (D[k]) return Promise.resolve(D[k]);
+    if (loading[k]) return loading[k];
+    return (loading[k] = new Promise(function (res) {
+      var s = document.createElement('script');
+      s.src = 'data/hebrew/' + k + '/teamim.js' + (window.__SJ_BUILD ? '?v=' + window.__SJ_BUILD : '');
+      s.onload = function () { res((window.__TEAMIM || {})[k] || null); };
+      s.onerror = function () { delete loading[k]; res(null); };
+      document.head.appendChild(s);
+    }));
+  }
+  var ACC = /[\u0591-\u05AF]/;
+  var POS = /[\u0592\u0599\u059A\u05A0\u05A9\u05AE]/;   // 자리로만 붙는 악센트(앞·뒤에 붙음): 강세 자리를 알려 주지 않는다
+  // 낱말을 글자 묶음(자음 + 뒤따르는 점들)으로 나눈다
+  function clusters(s) {
+    var out = [], cur = '';
+    Array.from(s).forEach(function (ch) {
+      if (/[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]/.test(ch) && cur) cur += ch;
+      else { if (cur) out.push(cur); cur = ch; }
+    });
+    if (cur) out.push(cur);
+    return out;
+  }
+  function plainOf(sp) { if (sp.dataset.tmPlain == null) sp.dataset.tmPlain = sp.textContent; return sp.dataset.tmPlain; }
+  function reset(gl) {
+    gl.classList.remove('sj-tm-q', 'sj-tm-done');
+    Array.prototype.forEach.call(gl.querySelectorAll('.greek-word'), function (sp) {
+      if (sp.dataset.tmPlain != null && (sp.textContent !== sp.dataset.tmPlain || sp.firstElementChild)) sp.textContent = sp.dataset.tmPlain;
+      sp.classList.remove('sj-tm-atn', 'sj-tm-sil', 'sj-tm-ok', 'sj-tm-no');
+    });
+  }
+  function stressed(sp, acc) {   // 악센트를 뺀 글에서 강세 음절의 글자 묶음만 색을 입힌다
+    var cl = clusters(acc), hit = -1;
+    cl.forEach(function (c, i) { if (hit < 0 && ACC.test(c) && !POS.test(c)) hit = i; });
+    sp.textContent = '';
+    var buf = '';
+    cl.forEach(function (c, i) {
+      var t = c.replace(/[\u0591-\u05AF]/g, '');
+      if (i === hit) { if (buf) sp.appendChild(document.createTextNode(buf)); buf = ''; var e = document.createElement('span'); e.className = 'sj-tm-st'; e.textContent = t; sp.appendChild(e); }
+      else buf += t;
+    });
+    if (buf) sp.appendChild(document.createTextNode(buf));
+  }
+  function apply(gl) {
+    var info = gl._sjTm; if (!info) return;
+    reset(gl);
+    if (mode === 'off') return;
+    var D = (window.__TEAMIM || {})[info.k];
+    if (!D) { load(info.k).then(function (d) { if (d && mode !== 'off') document.querySelectorAll('.greek-line').forEach(function (g) { if (g._sjTm && g._sjTm.k === info.k) apply(g); }); }); return; }
+    var row = D[info.cv]; if (!row) return;
+    var acc = row.split(' '), sps = gl.querySelectorAll('.greek-word');
+    if (acc.length !== sps.length) return;   // 낱말 수가 다르면(데이터가 바뀜) 손대지 않는다
+    var atn = -1;
+    acc.forEach(function (a, i) { if (a.indexOf('\u0591') >= 0) atn = i; });
+    Array.prototype.forEach.call(sps, function (sp, i) {
+      plainOf(sp);
+      var a = acc[i]; if (!a || a === '_') return;
+      if (mode === 'all') sp.textContent = a;
+      else if (mode === 'major') stressed(sp, a);
+    });
+    var last = sps[sps.length - 1];
+    if (mode === 'major') { if (atn >= 0) sps[atn].classList.add('sj-tm-atn'); if (last) last.classList.add('sj-tm-sil'); }
+    if (mode === 'guess' && atn >= 0 && atn < sps.length - 1) { gl.classList.add('sj-tm-q'); gl._sjTmAtn = atn; }
+  }
+  function applyAll() { document.querySelectorAll('.greek-line').forEach(function (g) { if (g._sjTm) apply(g); }); syncMenus(); }
+  // 끊김 맞히기: 아트나흐가 있는 절에서 첫 누름은 답으로 받고(단어 창을 열지 않는다), 그 뒤로는 평소처럼
+  document.addEventListener('click', function (e) {
+    var sp = e.target.closest && e.target.closest('.greek-line.sj-tm-q:not(.sj-tm-done) .greek-word'); if (!sp) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    var gl = sp.closest('.greek-line'), sps = Array.prototype.slice.call(gl.querySelectorAll('.greek-word')), i = sps.indexOf(sp), atn = gl._sjTmAtn;
+    gl.classList.add('sj-tm-done');
+    sps[atn].classList.add('sj-tm-ok', 'sj-tm-atn');
+    if (i !== atn) sp.classList.add('sj-tm-no');
+  }, true);
+
+  function syncMenus() {
+    document.querySelectorAll('.sj-tm-menu button').forEach(function (b) { b.setAttribute('aria-checked', b.dataset.m === mode ? 'true' : 'false'); });
+    document.querySelectorAll('.sj-tm-btn').forEach(function (b) { b.setAttribute('aria-pressed', mode !== 'off' ? 'true' : 'false'); b.classList.toggle('active', mode !== 'off'); });
+  }
+  function addControl(view) {
+    var row = view && view.querySelector('.controls-row.sticky');
+    if (!row || row.querySelector('.sj-tm-wrap')) return;
+    var w = document.createElement('div'); w.className = 'sj-tm-wrap';
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'sj-tm-btn'; b.textContent = T('테아밈');
+    b.setAttribute('aria-haspopup', 'true'); b.setAttribute('aria-expanded', 'false');
+    var m = document.createElement('div'); m.className = 'sj-tm-menu'; m.setAttribute('role', 'menu');
+    MODES.forEach(function (k) {
+      var o = document.createElement('button'); o.type = 'button'; o.dataset.m = k; o.setAttribute('role', 'menuitemradio'); o.textContent = T(LABEL[k]);
+      o.addEventListener('click', function () { mode = k; try { localStorage.setItem(KEY, k); } catch (e) {} close(); applyAll(); });
+      m.appendChild(o);
+    });
+    function close() { w.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); }
+    b.addEventListener('click', function (e) { e.stopPropagation(); var o = !w.classList.contains('open'); w.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+    document.addEventListener('click', function (e) { if (!w.contains(e.target)) close(); });
+    w.appendChild(b); w.appendChild(m);
+    var fp = row.querySelector('.font-pop');
+    row.insertBefore(w, fp || null);
+    syncMenus();
+  }
+  var orig = window.SJ_scanLine;
+  window.SJ_scanLine = function (block, refEl, lineEl, work, cid, ref) {
+    if (orig) orig.apply(this, arguments);
+    if (!heb(work) || !lineEl) return;
+    var mm = /(\d+):(\d+)\s*$/.exec(ref || ''); if (!mm) return;
+    lineEl._sjTm = { k: work, cv: mm[1] + ':' + mm[2] };
+    addControl(block.closest('.view, .study-view'));
+    if (mode !== 'off') apply(lineEl);
+  };
+})();
+</script>
 </body>
 </html>
