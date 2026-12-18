@@ -5198,26 +5198,28 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
   <h1>단어장</h1>
   <p class="subtitle">본문에서 단어를 누르고 ☆ 저장을 누르면 여기에 모여요.</p>
   <div class="vocab-work-list" id="vocabWorkList"></div>
-  <h2 class="vh-h">백업</h2>
-  <div class="vocab-backup-row">
-    <button class="vocab-backup-btn" id="vocabExportBtn" type="button">백업 파일로 내보내기</button>
-    <button class="vocab-backup-btn" id="vocabImportBtn" type="button">백업 파일 가져오기</button>
-    <input type="file" id="vocabImportInput" accept="application/json" style="display:none;">
-  </div>
-  <p class="vocab-backup-hint">단어장·시험 기록·메모·내 번역이 전부 이 브라우저에만 저장됩니다. 기기를 바꾸거나 캐시를 지우기 전에 내보내기로 백업해두세요.<br><span id="backupLast"></span></p>
   <p class="st-warn" id="stWarn" hidden></p>
-  <details class="storage-box" id="storageBox">
-    <summary>저장 공간 <span id="stSummary"></span></summary>
-    <div class="storage-body">
-      <div class="st-bar"><div class="st-fill" id="stFill"></div></div>
-      <p class="st-text" id="stText"></p>
-      <ul class="st-list" id="stList"></ul>
-      <div class="vocab-backup-row">
-        <button class="vocab-backup-btn" id="stProbeBtn" type="button">정확히 재기</button>
-        <button class="vocab-backup-btn" type="button" onclick="openMemoHome()">메모 모아보기</button>
-      </div>
-      <p class="vocab-backup-hint">모두 이 브라우저에만 저장돼요. 코딩·수정한 행은 IndexedDB, 단어장·메모·내 번역 등은 localStorage(위 % 기준)를 써요. 80%가 넘기 전에 위의 백업 파일로 내보내 두세요.</p>
+  <details class="vh-more" id="vhMore">
+    <summary>백업 · 저장 공간</summary>
+    <div class="vocab-backup-row">
+      <button class="vocab-backup-btn" id="vocabExportBtn" type="button">백업 파일로 내보내기</button>
+      <button class="vocab-backup-btn" id="vocabImportBtn" type="button">백업 파일 가져오기</button>
+      <input type="file" id="vocabImportInput" accept="application/json" style="display:none;">
     </div>
+    <p class="vocab-backup-hint">단어장·시험 기록·메모·내 번역이 전부 이 브라우저에만 저장됩니다. 기기를 바꾸거나 캐시를 지우기 전에 내보내기로 백업해두세요.<br><span id="backupLast"></span></p>
+    <details class="storage-box" id="storageBox">
+      <summary>저장 공간 <span id="stSummary"></span></summary>
+      <div class="storage-body">
+        <div class="st-bar"><div class="st-fill" id="stFill"></div></div>
+        <p class="st-text" id="stText"></p>
+        <ul class="st-list" id="stList"></ul>
+        <div class="vocab-backup-row">
+          <button class="vocab-backup-btn" id="stProbeBtn" type="button">정확히 재기</button>
+          <button class="vocab-backup-btn" type="button" onclick="openMemoHome()">메모 모아보기</button>
+        </div>
+        <p class="vocab-backup-hint">모두 이 브라우저에만 저장돼요. 코딩·수정한 행은 IndexedDB, 단어장·메모·내 번역 등은 localStorage(위 % 기준)를 써요. 80%가 넘기 전에 위의 백업 파일로 내보내 두세요.</p>
+      </div>
+    </details>
   </details>
 </div>
 
@@ -5479,8 +5481,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
   <div class="vw-sum" id="vwSum"></div>
   <div class="vw-bar" aria-hidden="true"><span id="vwBarFill"></span></div>
   <div class="vw-actions">
-    <button type="button" class="vw-act" id="vwPracticeBtn"><b>연습하기</b><span>목록 · 가리기 · 입력</span></button>
-    <button type="button" class="vw-act" id="vwTestBtn"><b>시험보기</b><span>차수별 기록 · 오답노트</span></button>
+    <button type="button" class="vw-act" id="vwPracticeBtn">연습하기</button>
+    <button type="button" class="vw-act" id="vwTestBtn">시험보기</button>
   </div>
   <div class="vw-more" id="vwMore"></div>
 </div>
@@ -5509,8 +5511,8 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
     <button type="button" class="vp-tog" id="vpType" aria-pressed="false">입력</button>
     <span class="sj-pf vp-kbd" id="vpKbd"><span class="sj-pf-l"></span></span>
     <button type="button" class="vp-tog" id="vpFlash">카드로</button>
+    <span class="vp-count" id="vpCount"></span>
   </div>
-  <p class="vp-count" id="vpCount"></p>
   <div class="vp-list" id="vpList"></div>
 </div>
 
@@ -18748,6 +18750,66 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
   .vp-g{font-size:17px}.vp-m{font-size:13px}
   .vp-seg button{padding:0 9px}
 }
+/* 단어장 3차(2026-12-18): 새 화면도 가운데 좁은 칸, 상자 대신 얇은 줄과 글자 탭 */
+#view-vocab-work,#view-vocab-practice{max-width:calc(660px * var(--pwk,1));margin:0 auto;padding:28px 20px 90px;line-height:1.6;box-sizing:border-box}
+#view-vocab-practice{max-width:calc(720px * var(--pwk,1))}
+#view-vocab-work h1,#view-vocab-practice h1{font-family:var(--serif);font-size:30px;font-weight:600;letter-spacing:.01em;margin:14px 0 6px}
+#view-vocab-work h1::after,#view-vocab-practice h1::after{content:'';display:block;width:48px;height:2px;margin-top:12px;background:var(--gilt,var(--accent));border-radius:2px}
+#view-vocab-work .back-link,#view-vocab-practice .back-link{font-size:13px}
+@media (min-width:800px){#view-vocab-work,#view-vocab-practice{padding-left:56px;padding-right:56px}}
+#view-vocab.vh2-has .subtitle{display:none}
+.vh2-today{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:22px 0 6px;padding:12px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border-soft)}
+.vh2-today p{margin:0;font:14px var(--sans);color:var(--text-sub)}
+.vh2-today p b{font:500 22px var(--serif);color:var(--text-main);margin:0 4px 0 6px;font-variant-numeric:lining-nums tabular-nums}
+.vh2-go{display:flex;gap:8px;align-items:center}
+.vh2-btn{min-height:36px;padding:0 16px;border:1px solid var(--text-main);border-radius:18px;background:var(--text-main);color:var(--bg);font:600 13px var(--sans);cursor:pointer}
+.vh2-btn.q{background:transparent;color:var(--text-main);border-color:var(--border);font-weight:500}
+.vh2-btn:hover{border-color:var(--accent)}
+#view-vocab .vh-h.vh2-h{margin:26px 0 4px}
+#view-vocab .vocab-work-item.vh2-w{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:6px 14px;width:100%;padding:14px 2px 12px;text-align:left}
+.vh2-w .vocab-work-name{font:500 18px var(--serif);color:var(--text-main)}
+.vh2-w .vocab-work-count{font:12.5px var(--sans);color:var(--text-sub);font-variant-numeric:tabular-nums}
+.vh2-w .vh2-bar{grid-column:1/-1;height:3px;background:var(--border-soft);border-radius:2px;overflow:hidden}
+.vh2-w .vh2-bar i{display:block;height:100%;background:var(--accent)}
+.vh-more{margin-top:34px;border-top:1px solid var(--border-soft)}
+.vh-more>summary{cursor:pointer;list-style:none;padding:12px 2px;font:13px var(--sans);color:var(--text-sub)}
+.vh-more>summary::-webkit-details-marker{display:none}
+.vh-more>summary::after{content:' ▾';color:var(--text-faint)}
+.vh-more[open]>summary::after{content:' ▴'}
+.vh-more .vocab-backup-row{margin-top:4px}
+.vw-sum{margin:22px 0 12px}
+.vw-bar{max-width:none;margin:2px 0 26px}
+.vw-actions{max-width:none;gap:12px}
+#view-vocab-work .vw-act,#view-vocab-work .vw-act:first-child{align-items:center;justify-content:center;min-height:64px;padding:0 14px;border:1px solid var(--border);border-radius:6px;background:transparent;color:var(--text-main);font:500 19px var(--serif);letter-spacing:.02em}
+#view-vocab-work .vw-act:hover{border-color:var(--accent);color:var(--accent-dark)}
+.vw-more{max-width:none;margin-top:16px}
+#view-vocab-practice .vp-tools{gap:4px 14px;margin:14px 0 0;padding-bottom:8px}
+#view-vocab-practice .vp-tools+.vp-tools{margin-top:0;border-bottom:1px solid var(--border)}
+#view-vocab-practice .vp-range-btn{min-height:34px;padding:0 2px;border:0;border-bottom:1px solid var(--text-main);border-radius:0;background:transparent;font:600 14px var(--sans)}
+#view-vocab-practice .vp-range-btn.narrow{border-bottom-color:var(--accent);color:var(--accent-dark)}
+#view-vocab-practice .vp-seg{border:0;border-radius:0;gap:2px}
+#view-vocab-practice .vp-seg button{min-height:34px;padding:0 6px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--text-sub);font:13px var(--sans)}
+#view-vocab-practice .vp-seg button+button{border-left:0}
+#view-vocab-practice .vp-seg button.on{background:transparent;color:var(--text-main);font-weight:600;border-bottom-color:var(--accent)}
+#view-vocab-practice .vp-seg button:hover,#view-vocab-practice .vp-tog:hover{color:var(--text-main)}
+#view-vocab-practice .vp-tog{min-height:34px;padding:0 6px;border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:var(--text-sub)}
+#view-vocab-practice .vp-tog[aria-pressed="true"]{background:transparent;color:var(--text-main);font-weight:600;border-bottom-color:var(--accent)}
+#view-vocab-practice .vp-count{margin:0 0 0 auto}
+#view-vocab-practice .vp-list{border-top:0}
+#view-vocab-practice .vp-row{grid-template-columns:30px minmax(0,1fr) minmax(0,1fr);gap:14px;padding:11px 0}
+#view-vocab-practice .vp-ck{width:24px;height:24px;font-size:12px}
+#view-vocab-practice .vp-cover{min-height:30px;padding:0;border:0;border-bottom:1px dashed var(--border);border-radius:0;background:transparent;color:var(--text-faint)}
+#view-vocab-practice .vp-in{min-height:32px;padding:0 2px;border:0;border-bottom:1px solid var(--accent);border-radius:0;background:transparent;font-size:16px}
+#view-vocab-practice .vp-in:focus{outline:0;border-bottom-width:2px}
+#view-vocab-practice .vp-in.ok{border-bottom-color:#3d8b5a;background:transparent;color:#2f6f47}
+#view-vocab-practice .vp-in.no{border-bottom-color:#b54a3c;background:transparent}
+#view-vocab-practice .vp-more{margin:14px auto 0;display:block}
+@media (max-width:640px){
+  #view-vocab-work h1,#view-vocab-practice h1{font-size:26px}
+  #view-vocab-practice .vp-row{grid-template-columns:26px minmax(0,1fr) minmax(0,1fr);gap:10px}
+  #view-vocab-practice .vp-seg button,#view-vocab-practice .vp-tog{padding:0 4px}
+  #view-vocab-practice .vp-tools{gap:2px 8px}
+}
 </style>
 
 <script id="sj-vocab2-js">
@@ -18958,6 +19020,38 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     list.addEventListener('focusout', function (e) { var i = e.target; if (i.classList && i.classList.contains('vp-in') && i.value.trim() && !i.classList.contains('ok') && !i.classList.contains('no')) check(i); });
     var dummy = document.createElement('input'); dummy.hidden = true; dummy.tabIndex = -1; $('vpKbd').appendChild(dummy); tlFields.push(dummy);
   }
+
+  /* ---------- 단어장 첫 화면(3차): 작품 목록 먼저, 오늘 복습은 한 줄, 백업은 접어 둠 ---------- */
+  renderVocabHome = function () {
+    var container = $('vocabWorkList'), ov = vocabOverview(), view = $('view-vocab');
+    var top = $('vocabHomeTop');
+    if (!top) { top = document.createElement('div'); top.id = 'vocabHomeTop'; container.parentNode.insertBefore(top, container); }
+    view.classList.toggle('vh2-has', !!ov.total);
+    var todayList = ov.due.concat(ov.fresh.slice(0, VOCAB_NEW_PER_DAY)), h = '';
+    if (ov.total) {
+      h += '<div class="vh2-today"><p>' + T('오늘 복습') + '<b>' + todayList.length + '</b></p><div class="vh2-go">'
+        + (ov.wrong.length ? '<button type="button" class="vh2-btn q" id="vhWrongGo">' + T('자주 틀린 단어') + ' ' + Math.min(ov.wrong.length, 30) + '</button>' : '')
+        + (todayList.length ? '<button type="button" class="vh2-btn" id="vhGo">' + T('시작') + '</button>' : '')
+        + '</div></div><h2 class="vh-h vh2-h">' + T('작품') + '</h2>';
+    }
+    top.innerHTML = h;
+    container.innerHTML = '';
+    container.hidden = !ov.works.length;
+    ov.works.forEach(function (w) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'vocab-work-item vh2-w';
+      btn.innerHTML = '<span class="vocab-work-name">' + escHtml(w.name) + '</span>'
+        + '<span class="vocab-work-count">' + F('{0}개 · 외움 {1}', w.n, w.mem) + (w.due ? ' · ' + F('복습 {0}', w.due) : '') + '</span>'
+        + '<span class="vh2-bar" aria-hidden="true"><i style="width:' + (w.n ? Math.round(w.mem / w.n * 100) : 0) + '%"></i></span>';
+      btn.addEventListener('click', function () { openWork(w.wk); });
+      container.appendChild(btn);
+    });
+    var go = $('vhGo');
+    if (go) go.onclick = function () { openVocabFlashModal(vocabSessionList(todayList), todayList[0].wk, todayList[0].b, 'g2k', null, true); };
+    var wg = $('vhWrongGo');
+    if (wg) wg.onclick = function () { var xs = ov.wrong.slice(0, 30); openVocabFlashModal(vocabSessionList(xs), xs[0].wk, xs[0].b, 'g2k', null, true); };
+  };
 
   window.openVocabWork = openWork;
   window.openVocabPractice = openPractice;
