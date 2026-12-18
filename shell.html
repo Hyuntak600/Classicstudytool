@@ -14478,7 +14478,8 @@ function qsWB(fileId) {   // 'data-linesIliad' → iliad 1, 'data-linesLxxGenesi
   const m = /^data-lines([A-Za-z]+?)(\d*)$/.exec(fileId), k = m && qsNameKey[m[1]];
   return k ? [k, +(m[2] || 1)] : null;
 }
-function qsLoc(e) { if (e.fr && e.fr !== e.ref) return e.fr; const m = /(\d+)\D*$/.exec(e.ref); return m ? e.b + (/:/.test(e.ref) ? ':' : '.') + m[1] : e.ref; }
+function qsLoc(e) { if (e.fr && e.fr !== e.ref) return e.fr.replace(/^\D+\s(?=\d)/, '');   // '역사 7.137.2' → '7.137.2' (작품 이름은 앞에 이미 있음)
+  const m = /(\d+)\D*$/.exec(e.ref); return m ? e.b + (/:/.test(e.ref) ? ':' : '.') + m[1] : e.ref; }
 function qsDirs() {   // 데이터 폴더(작품) → 그 폴더의 장들
   if (qsGroups) return qsGroups;
   qsGroups = {};
@@ -14558,6 +14559,7 @@ function qsLoad() {
 }
 function qsReplan(q) { if (qsPlan(q).dirs.join('|') !== qsPlanKey) qsLoad(); else runQS(q); }
 function qsProgText(n) {   // 어디서 얼마나 찾는지 숫자로
+  if (!n) return '';   // 검색어가 없으면 아무것도 안 적는다(미리 읽는 중이라도)
   const busy = qsDone < qsTotal, many = qsN >= 1000, res = n ? SJ_f(many ? '결과 {0}개 이상' : '결과 {0}개', qsN) : '';
   if (!qsWide) return busy ? SJ_t('찾는 중…') : res;
   const w = busy ? (qsLbl ? SJ_f('{0} 작품 {1}/{2} 검색 중', qsLbl, qsDone, qsTotal) : SJ_f('작품 {0}/{1} 검색 중', qsDone, qsTotal))
