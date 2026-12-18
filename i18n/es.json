@@ -2471,4 +2471,12 @@
 "g·목적어":"objeto",
 "g·보어":"complemento",
 "g·부사어":"c. circunstancial",
-"g·관형어":"modificador"}
+"g·관형어":"modificador",
+"채점":"Corregir",
+"맞은 걸로":"Contar como correcta",
+"빈칸 채우기":"Rellenar el hueco",
+"원형이에요":"Es el lema",
+"일부만 맞아요":"Correcta en parte",
+"필요 없는 말이 섞였어요":"Sobran términos",
+"형태 분석 입력":"Escribe el análisis",
+"주요형 입력":"Escribe los tiempos principales"}

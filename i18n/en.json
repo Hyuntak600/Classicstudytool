@@ -2471,4 +2471,12 @@
 "g·목적어":"object",
 "g·보어":"complement",
 "g·부사어":"adverbial",
-"g·관형어":"attributive"}
+"g·관형어":"attributive",
+"채점":"Check",
+"맞은 걸로":"Count as correct",
+"빈칸 채우기":"Fill the blank",
+"원형이에요":"That's the lemma",
+"일부만 맞아요":"Partly right",
+"필요 없는 말이 섞였어요":"Extra terms added",
+"형태 분석 입력":"Type the parsing",
+"주요형 입력":"Type the principal parts"}

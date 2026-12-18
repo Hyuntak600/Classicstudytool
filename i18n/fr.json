@@ -2471,4 +2471,12 @@
 "g·목적어":"objet",
 "g·보어":"complément",
 "g·부사어":"circonstanciel",
-"g·관형어":"épithète"}
+"g·관형어":"épithète",
+"채점":"Corriger",
+"맞은 걸로":"Compter juste",
+"빈칸 채우기":"Texte à trous",
+"원형이에요":"C'est le lemme",
+"일부만 맞아요":"En partie juste",
+"필요 없는 말이 섞였어요":"Termes en trop",
+"형태 분석 입력":"Saisir l'analyse",
+"주요형 입력":"Saisir les temps primitifs"}

@@ -2471,4 +2471,12 @@
 "g·목적어":"Objekt",
 "g·보어":"Komplement",
 "g·부사어":"Adverbial",
-"g·관형어":"Attribut"}
+"g·관형어":"Attribut",
+"채점":"Prüfen",
+"맞은 걸로":"Als richtig werten",
+"빈칸 채우기":"Lücke füllen",
+"원형이에요":"Das ist die Grundform",
+"일부만 맞아요":"Teilweise richtig",
+"필요 없는 말이 섞였어요":"Zu viele Angaben",
+"형태 분석 입력":"Bestimmung eingeben",
+"주요형 입력":"Stammformen eingeben"}
