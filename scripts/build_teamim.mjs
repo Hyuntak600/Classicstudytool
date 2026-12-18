@@ -22,7 +22,7 @@ function readOshb(b) {
   const s = fs.readFileSync(path.join(OS, b + '.xml'), 'utf8'), V = {};
   const re = /<verse osisID="[^.]+\.(\d+)\.(\d+)">([\s\S]*?)<\/verse>/g; let m;
   while ((m = re.exec(s))) {
-    const toks = [], r2 = /<w [^>]*>([^<]*)<\/w>|<seg type="x-maqaf">־<\/seg>/g; let t;
+    const toks = [], r2 = /<w [^>]*>([^<]*)<\/w>|<seg type="x-maqq?a?ef">־<\/seg>/g; let t;
     while ((t = r2.exec(m[3]))) {
       if (t[1] != null) toks.push({ w: t[1].replace(/\//g, '') });
       else if (toks.length) toks[toks.length - 1].maq = 1;
