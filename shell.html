@@ -16078,15 +16078,15 @@ function foreignPanel(panel, w, memoKey) {
     var t = lab.textContent.trim(), v = lab.nextElementSibling; if (!v || !v.classList.contains('field-val')) return;
     if (t === '훈음(訓音)') { v.remove(); lab.remove(); return; }
     var f = FMEMO_FIELD[t];
-    if (f && (f !== 'meaning' || H.test(v.textContent))) v.replaceWith(fmemoBox(mk, f));
+    if (f && (f !== 'meaning' || H.test(v.textContent))) { var fb = fmemoBox(mk, f, 1); v.replaceWith(fb); SJ_autoGrow(fb); }
   });
-  [].forEach.call(panel.querySelectorAll('p.gloss'), function (g) { if (H.test(g.textContent)) { var l = document.createElement('p'); l.className = 'field-label'; l.textContent = '뜻'; g.replaceWith(l); l.insertAdjacentElement('afterend', fmemoBox(mk, 'meaning')); } });
+  [].forEach.call(panel.querySelectorAll('p.gloss'), function (g) { if (H.test(g.textContent)) { var l = document.createElement('p'); l.className = 'field-label'; l.textContent = '뜻'; g.replaceWith(l); var fb = fmemoBox(mk, 'meaning', 1); l.insertAdjacentElement('afterend', fb); SJ_autoGrow(fb); } });
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
   ['통사', '배경', '어원'].forEach(function (t) {
     var has = [].some.call(panel.querySelectorAll('.field-label'), function (l) { return l.textContent.trim() === t; });
     if (has || !memoLab) return;
     var l = document.createElement('p'); l.className = 'field-label'; l.textContent = t;
-    memoLab.parentNode.insertBefore(l, memoLab); memoLab.parentNode.insertBefore(fmemoBox(mk, FMEMO_FIELD[t]), memoLab);
+    memoLab.parentNode.insertBefore(l, memoLab); var fb = fmemoBox(mk, FMEMO_FIELD[t], 1); memoLab.parentNode.insertBefore(fb, memoLab); SJ_autoGrow(fb);
   });
 }
 /* 단어장 저장 단추는 단어 옆 오른쪽 위로(운영자 2026-12-18: 그 자리를 품사·원형에 쓰게). 단추와 그 동작은 그대로 옮기기만 한다 */
@@ -16196,10 +16196,7 @@ function studyMode(panel, w, memoKey, el) {
   var gl = el && el.closest && el.closest('[lang]'), lang = gl ? gl.lang : '', mk = memoKey || w.g;
   var mine = document.createElement('div'); mine.className = 'sj-mine-view';
   var box = buildFill(mk, lang, w); mine.appendChild(box);
-  var row = document.createElement('div'); row.className = 'sj-check-row';
-  var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'sj-check'; btn.textContent = SJ_tt('확인'); btn.setAttribute('data-noi18n', '');
-  var sc = document.createElement('span'); sc.className = 'sj-score'; sc.setAttribute('aria-live', 'polite');
-  row.appendChild(btn); row.appendChild(sc); mine.appendChild(row);
+  /* 2026-12-18 운영자: 여기는 시험이 아니다. 확인 단추 없이 메모처럼 적는 즉시 저장(fmemoBox). 맞히기는 단어장에서만 */
   ai.insertAdjacentElement('afterend', mine);
   /* 2026-12-18 운영자: 글자 단추 대신 전환 아이콘 하나만 윗줄에 */
   var swb = document.createElement('button'); swb.type = 'button'; swb.className = 'sj-swap'; swb.setAttribute('data-noi18n', '');
@@ -16214,8 +16211,6 @@ function studyMode(panel, w, memoKey, el) {
   }
   head.insertBefore(swb, head.querySelector('.vocab-actions'));
   set(panelMode(), false);
-  btn.addEventListener('click', function (e) { e.preventDefault(); gradeFill(box, w, lang, sc); });
-  box.addEventListener('input', function () { [].forEach.call(box.querySelectorAll('.sj-ans'), function (x) { x.remove(); }); sc.textContent = ''; });
 }
 /* 채점: 형태 분석은 낱말을 공통 표지로 바꿔 견준다(순서·약어·한국어 이름 상관없이). 원형은 악센트·대소문자·문장부호를 빼고 첫 표제어만 */
 var GR_TAG = {
@@ -16543,12 +16538,19 @@ function SJ_gramPick(box, lang) {
   var posBox = document.createElement('div'); posBox.className = 'sj-chips'; posTa.insertAdjacentElement('afterend', posBox);
   var parBox = null;
   if (parseTa && GR_SETS[lang]) { parBox = document.createElement('div'); parBox.className = 'sj-chips sj-chips-par'; parseTa.insertAdjacentElement('afterend', parBox); }
+  var posOpen = false;
   function draw() {
     var cur = grFind(posTa.value, posList);
     posTa.hidden = !!cur || !posTa.value.trim();
     if (box.__onPos) box.__onPos(cur);
     posBox.textContent = '';
-    posList.forEach(function (t) { posBox.appendChild(chip(t, t === cur, function () { put(posTa, t === cur ? '' : grLab(t)); draw(); })); });
+    var one = !!cur && !posOpen; posBox.classList.toggle('sj-pos-one', one);
+    if (one) {
+      var pill = document.createElement('button'); pill.type = 'button'; pill.className = 'pos-tag sj-pos-pill';
+      pill.textContent = grLab(cur); pill.setAttribute('data-noi18n', ''); pill.setAttribute('aria-expanded', 'false');
+      pill.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); posOpen = true; draw(); var c = posBox.querySelector('.sj-chip.on'); if (c) c.focus(); });
+      posBox.appendChild(pill);
+    } else posList.forEach(function (t) { posBox.appendChild(chip(t, t === cur, function () { if (t !== cur) put(posTa, grLab(t)); posOpen = false; draw(); var p = posBox.querySelector('.sj-pos-pill'); if (p) p.focus(); })); });
     if (!parBox) return;
     var groups = grGroups(lang, cur); parBox.textContent = ''; parBox.hidden = !groups.length;
     var toks = parseTa.value.trim() ? parseTa.value.trim().split(/\s+/) : [];
@@ -18869,10 +18871,6 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 .sj-panel .sj-pp{gap:6px 14px}
 .sj-panel .sj-pf>.sj-chips{margin:6px 0 0}
 .sj-plain-panel .memo-actions{margin-left:0}
-.sj-check-row{display:flex;align-items:center;gap:10px;margin:4px 0 14px}
-.sj-check{font:600 13px/1 var(--sans);padding:8px 16px;border:1px solid var(--uv-lapis);border-radius:999px;background:transparent;color:var(--uv-lapis);cursor:pointer}
-.sj-check:hover{background:var(--accent-light)}
-.sj-score{font:500 13px var(--sans);color:var(--text-sub)}
 .sj-ans{display:flex;gap:6px;align-items:baseline;margin:5px 0 0;font:13px/1.45 var(--sans);color:var(--text-sub)}
 .sj-ans b{font-weight:700;min-width:1em}
 .sj-ans.ok b{color:#2e7d4f}.sj-ans.no b{color:#b3261e}.sj-ans.part b{color:#b26a00}
@@ -18906,6 +18904,21 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 .sj-panel .sj-pp{gap:4px 12px}
 .sj-panel .sj-pp-i{flex:0 1 7.5em;min-width:5em;padding:1px 0 3px;border-bottom-color:color-mix(in srgb,var(--uv-lapis,var(--accent)) 24%,transparent)}
 @media (pointer:coarse){.sj-panel .sj-chip{padding:4px 8px;font-size:12px}}
+/* 2026-12-18 운영자(태블릿): 직접 채우기는 AI 화면과 똑같은 줄 간격·글자. 품사는 파란 칸 하나(누르면 펼침). AI 화면의 메모 칸도 한 줄로 촘촘하게 */
+.sj-panel .sj-plain{gap:0;margin:0 0 8px}
+.sj-panel .sj-plain>.sj-pf+.sj-pf{margin-top:11px}
+.sj-panel .sj-plain .sj-pf-l{font:600 12.5px/1.3 var(--sans);color:var(--text-sub);margin:0 0 3px}
+.sj-panel .sj-plain .sj-pf[data-f="pos"]>.sj-pf-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sj-panel .sj-plain .sj-pf[data-f="pos"]{margin-bottom:6px}
+.sj-panel .sj-plain .sj-pf[data-f="pos"]>.sj-chips{margin:0}
+.sj-panel .sj-plain textarea.sj-fmemo,.sj-panel .sj-plain textarea.memo-box{padding:0 0 2px;font-size:15px;line-height:1.5}
+.sj-panel .sj-plain .sj-pf-long textarea.sj-fmemo{font-size:14.5px}
+.sj-panel .sj-ai-view textarea.sj-fmemo{width:min(100%,15em);padding:0 0 2px;font-size:14.5px;line-height:1.5;border-bottom-color:color-mix(in srgb,var(--uv-lapis,var(--accent)) 24%,transparent)}
+@supports (field-sizing:content){.sj-panel .sj-ai-view textarea.sj-fmemo{field-sizing:content;width:auto;min-width:12em;max-width:100%}}
+.sj-panel .sj-ai-view .sj-fmemo::placeholder{opacity:.4}
+.sj-pos-pill.pos-tag{border:0;font-family:var(--sans);cursor:pointer;margin:0}
+.sj-pos-pill.pos-tag:hover{filter:brightness(.96)}
+.sj-pos-pill.pos-tag:focus-visible{outline:2px solid var(--uv-lapis,var(--accent));outline-offset:2px}
 /* 자판 그림 */
 .sj-tl-tip{max-width:min(330px,92vw)}
 .sj-kb{display:flex;flex-direction:column;gap:3px}
