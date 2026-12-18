@@ -18288,6 +18288,20 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
 .sj-lang-opt.on{background:color-mix(in srgb,var(--accent,var(--text-faint)) 16%,transparent);font-weight:600}
 @media (pointer:coarse){.sj-lang-opt{min-height:40px}}
 </style>
+<style id="sj-crbar-css">
+.controls-row button.cr-back{flex:none;display:inline-flex;align-items:center;gap:5px;min-height:34px;margin:0;padding:0 10px 0 2px;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--text-sub);font:500 13px var(--sans);cursor:pointer;white-space:nowrap;overflow:visible}
+.controls-row button.cr-back span:first-child{font-size:17px;line-height:1}
+.controls-row button.cr-back:hover{color:var(--accent-dark);background:transparent}
+.controls-row button.cr-back:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.controls-row.sticky:has(> .cr-back){gap:8px}
+@media (max-width:480px){.controls-row button.cr-back{padding:0 4px 0 0;min-width:24px}.controls-row button.cr-back .cr-back-l{display:none}}
+.font-pop-panel .fp-list{display:flex;flex-direction:column;gap:1px;max-height:min(46vh,340px);overflow-y:auto;overscroll-behavior:contain;margin:2px -6px 0}
+.font-pop-panel .fp-opt{display:block;width:100%;text-align:left;min-height:34px;padding:6px 10px 6px 28px;border:0;border-radius:6px;background:transparent;color:var(--text-main);font:14px var(--sans);cursor:pointer;position:relative;white-space:normal}
+.font-pop-panel .fp-opt:hover{background:var(--accent-light)}
+.font-pop-panel .fp-opt.on{color:var(--accent-dark);font-weight:600}
+.font-pop-panel .fp-opt.on::before{content:"✓";position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:12px}
+@media (pointer:coarse){.font-pop-panel .fp-opt{min-height:42px}}
+</style>
 <script id="sj-ctl-js">
 /* 읽기 화면 컨트롤 줄: Aa(글꼴) 를 뺀 버튼을 .ctl-scroll 로 감싼다. 휴대폰에선 한 줄 가로 스크롤(CSS), 넓은 화면에선 display:contents 라 그대로.
    나중에 들어오는 버튼(나란히·인쇄 등)도 MutationObserver 로 같은 칸에 옮긴다. Aa 팝오버가 스크롤 칸에 잘리지 않게 Aa 는 밖에 둔다. */
@@ -18295,10 +18309,51 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   function wrap(row) {
     var sc = row.querySelector(":scope > .ctl-scroll");
     if (!sc) { sc = document.createElement("div"); sc.className = "ctl-scroll"; row.insertBefore(sc, row.firstChild); sc.addEventListener("scroll", function () { edge(sc); }, { passive: true }); if (window.ResizeObserver) new ResizeObserver(function () { edge(sc); }).observe(sc); }   // 숨은 화면에선 폭이 0 이라 보일 때 다시 잰다
-    Array.prototype.slice.call(row.children).forEach(function (el) { if (el !== sc && !el.classList.contains("font-pop")) sc.appendChild(el); });
+    Array.prototype.slice.call(row.children).forEach(function (el) { if (el !== sc && !el.classList.contains("font-pop") && !el.classList.contains("cr-back")) sc.appendChild(el); });
+    addBack(row, sc);
     requestAnimationFrame(function () { edge(sc); });   // 바로 재면 줄마다 레이아웃을 강제한다 — 다음 프레임에 한 번에
   }
   function edge(sc) { sc.classList.toggle("at-end", sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 4); }
+  /* 떠다니는 컨트롤 줄 맨 왼쪽에 '← 서재' (운영자 2026-12-18). 그 화면의 '← 서재로' 링크와 같은 일을 한다 */
+  function addBack(row, sc) {
+    if (!row.classList.contains("sticky")) return;
+    var v = row.closest(".view"), bl = v && v.querySelector(":scope > .back-link");
+    if (!bl) return;
+    var b = row.querySelector(":scope > .cr-back");
+    if (!b) {
+      var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+      b = document.createElement("button"); b.type = "button"; b.className = "cr-back"; b.setAttribute("aria-label", T("서재로"));
+      b.innerHTML = '<span aria-hidden="true">←</span><span class="cr-back-l"></span>';
+      b.lastChild.textContent = T("서재");
+      b.addEventListener("click", function () { var l = v.querySelector(":scope > .back-link"); if (l) l.click(); else if (typeof showView === "function") showView("view-hub"); });
+    }
+    if (b.nextSibling !== sc) row.insertBefore(b, sc);
+  }
+  /* 글꼴(Aa): 작은 단추 한 번에 글꼴 목록이 바로 보이게. 예전엔 Aa → 큰 선택 단추 → 드롭다운으로 두 번 눌러야 했다 (운영자 2026-12-18).
+     원래 select 는 숨겨 두고(저장·적용 코드는 그대로) 목록 단추가 값을 바꾼 뒤 change 를 보낸다 */
+  function fontList(panel) {
+    if (panel.__fpl) { panel.querySelectorAll(".fp-list").forEach(function (l) { l.__sync(); }); return; }
+    panel.__fpl = 1;
+    panel.querySelectorAll("select").forEach(function (sel) {
+      if (sel.closest(".font-size-row")) return;
+      var box = sel.closest(".mac-dd") || sel;
+      var list = document.createElement("div"); list.className = "fp-list"; list.setAttribute("role", "radiogroup");
+      if (sel.id) { var lb = panel.querySelector('label[for="' + sel.id + '"]'); if (lb) { lb.id = lb.id || sel.id + "L"; list.setAttribute("aria-labelledby", lb.id); lb.removeAttribute("for"); } }
+      Array.prototype.forEach.call(sel.options, function (o) {
+        var b = document.createElement("button"); b.type = "button"; b.className = "fp-opt"; b.setAttribute("role", "radio"); b.dataset.v = o.value; b.textContent = o.text;
+        b.addEventListener("click", function () { if (sel.value !== o.value) { sel.value = o.value; sel.dispatchEvent(new Event("change", { bubbles: true })); } list.__sync(); });
+        list.appendChild(b);
+      });
+      list.__sync = function () { list.querySelectorAll(".fp-opt").forEach(function (b) { var on = b.dataset.v === sel.value; b.classList.toggle("on", on); b.setAttribute("aria-checked", on ? "true" : "false"); }); };
+      list.__sync();
+      box.style.display = "none";
+      box.parentNode.insertBefore(list, box.nextSibling);
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var fb = e.target.closest && e.target.closest(".font-pop-btn"); if (!fb) return;
+    var p = fb.closest(".font-pop"), panel = p && p.querySelector(".font-pop-panel"); if (panel) fontList(panel);
+  }, true);
   function all() { document.querySelectorAll(".controls-row").forEach(wrap); }
   var mo = new MutationObserver(function (ms) { var rows = new Set(); ms.forEach(function (m) { if (m.target.classList && m.target.classList.contains("controls-row")) rows.add(m.target); }); rows.forEach(wrap); });
   function start() { all(); document.querySelectorAll(".controls-row").forEach(function (r) { mo.observe(r, { childList: true }); }); }
