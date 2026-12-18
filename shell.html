@@ -19827,5 +19827,79 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 })();
 </script>
 
+<style id="sj-shelf-fold-css">
+/* 서재 장 목록(운영자 2026-12-18): 설정은 흰 판 안 오른쪽 아래, 양옆 빈 곳을 누르면 접힘, 긴 목록은 칸을 작게 */
+#view-hub .mac-tiles > .shelf-set-btn{grid-column:-2/-1;justify-self:end;align-self:end;aspect-ratio:auto;width:auto;height:auto;min-height:0;margin:0;padding:2px 4px;border:0;background:none!important;box-shadow:none;font:inherit;font-size:11.5px;font-weight:400;color:var(--text-faint);cursor:pointer}
+#view-hub .mac-tiles > .shelf-set-btn:hover{color:var(--text-main);text-decoration:underline;text-underline-offset:3px}
+#view-hub .mac-tiles.sj-titled > .shelf-set-btn{margin-top:6px}
+#view-hub .shelf.sj-setin .legend{display:none}
+#view-hub .shelf.sj-setin .book-grid{margin-bottom:16px}
+#view-hub .lang .mac-tiles.sj-many:not(.sj-titled){grid-template-columns:repeat(auto-fill,minmax(calc(46px * var(--bs,1)),1fr));gap:8px}
+#view-hub .lang .mac-tiles.sj-many:not(.sj-titled) .mac-tile{font-size:calc(14.5px * var(--bs,1))}
+body.sj-fold-zone #view-hub{cursor:pointer}
+</style>
+<script id="sj-shelf-fold-js">
+(function () {
+  var hub = document.getElementById('view-hub');
+  if (!hub) return;
+  // 설정 버튼을 그 책의 마지막 흰 판(.mac-tiles) 안으로. 판은 다시 그려질 때 비워지므로 버튼은 책장에 붙잡아 둔다
+  function placeSet(sh) {
+    if (!sh) return;
+    var b = sh._sjSet || sh.querySelector('.shelf-set-btn');
+    if (!b) return;
+    sh._sjSet = b;
+    var t = sh.querySelectorAll('.mac-tiles');
+    var box = t[t.length - 1];
+    if (!box) return;
+    box.classList.toggle('sj-many', box.querySelectorAll('.mac-tile').length > 60);
+    if (b.parentNode !== box || box.lastChild !== b) box.appendChild(b);
+    sh.classList.add('sj-setin');
+  }
+  function placeAll() { Array.prototype.forEach.call(hub.querySelectorAll('.shelf'), function (sh) { if (sh.querySelector('.mac-tiles')) placeSet(sh); }); }
+  hub.addEventListener('uv-open', function (e) { placeSet(e.target.closest && e.target.closest('.shelf')); });
+  var rb = window.rebuildBookGrid;
+  if (typeof rb === 'function') {
+    window.rebuildBookGrid = rebuildBookGrid = function (workKey) {
+      var r = rb.apply(this, arguments);
+      var g = document.getElementById(workKey + 'Grid');
+      placeSet(g && g.closest('.shelf'));
+      return r;
+    };
+  }
+  placeAll();
+
+  // 펼친 장 목록의 양옆 빈 곳: 흰 판과 같은 높이에서, 판 바깥 왼쪽·오른쪽
+  function zoneShelf(e) {
+    if (e.target.closest('a,button,input,select,textarea,label,.mac-tiles,.shelf-head,.lang-head,[role=button]')) return null;
+    var open = hub.querySelectorAll('.shelf.open');
+    for (var i = 0; i < open.length; i++) {
+      var t = open[i].querySelectorAll('.mac-tiles');
+      var box = t[t.length - 1];
+      if (!box) continue;
+      var r = box.getBoundingClientRect();
+      if (e.clientY >= r.top && e.clientY <= r.bottom && (e.clientX < r.left || e.clientX > r.right)) return open[i];
+    }
+    return null;
+  }
+  hub.addEventListener('click', function (e) {
+    var sh = zoneShelf(e);
+    if (!sh || typeof window.toggleShelf !== 'function') return;
+    var head = sh.querySelector('.shelf-head');
+    window.toggleShelf(sh.id);
+    if (head) {
+      var top = head.getBoundingClientRect().top;
+      if (top < 0) window.scrollBy({ top: top - 80, behavior: 'smooth' });
+    }
+  });
+  if (window.matchMedia && window.matchMedia('(hover: hover)').matches) {
+    var on = false;
+    hub.addEventListener('mousemove', function (e) {
+      var z = !!zoneShelf(e);
+      if (z !== on) { on = z; document.body.classList.toggle('sj-fold-zone', z); }
+    });
+    hub.addEventListener('mouseleave', function () { if (on) { on = false; document.body.classList.remove('sj-fold-zone'); } });
+  }
+})();
+</script>
 </body>
 </html>
