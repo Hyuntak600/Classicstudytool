@@ -17197,6 +17197,20 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
     clearTimeout(el._uvFold);
     el._uvFold = setTimeout(function () { el._uvFold = 0; el.classList.remove('uv-closing'); done(); }, FOLD_MS);
   }
+  // 열리는 칸 안에 이미 열려 있던 갈래는 제 이름이 다 찍힌 뒤에 보인다(--uv-d, 모양은 sj-patch-jump-css). 다 그린 뒤 표시를 걷는다
+  function lateNest(g) {
+    clearTimeout(g._uvLateT);
+    var marked = [];
+    (function walk(grp, base) {
+      var body = grp.querySelector(':scope>.lang-body'); if (!body) return;
+      if (base > 0) { body.style.setProperty('--uv-d', base.toFixed(2) + 's'); body.classList.add('uv-late'); marked.push(body); }
+      var sl = body.querySelector(':scope>.lang-body-inner>.sub-list'); if (!sl) return;
+      var t0 = parseFloat(getComputedStyle(sl).getPropertyValue('--uv-t0')) || .15;
+      Array.prototype.forEach.call(sl.children, function (s, i) { if (s.classList.contains('open')) walk(s, base + t0 + Math.min(i, 7) * .11 + .65); });
+    })(g, 0);
+    g.classList.add('uv-opening');
+    g._uvLateT = setTimeout(function () { g.classList.remove('uv-opening'); marked.forEach(function (b) { b.classList.remove('uv-late'); b.style.removeProperty('--uv-d'); }); }, 4000);
+  }
   function unfold(el) { if (el._uvFold) { clearTimeout(el._uvFold); el._uvFold = 0; } el.classList.remove('uv-closing'); }
   // 한 목록(box)에서 열기 예약은 하나만. 예약된 칸을 또 누르면 그대로 둔다(두 번 누름)
   function reserve(box, el, head, go, busy) {
@@ -17225,7 +17239,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
           else if (o.classList.contains('uv-closing')) busy = true;
         });
         // 화면 맞추기는 카메라가 한다(예전 scrollIntoView 는 동작 줄이기에서 순간 이동이라 뺐다)
-        reserve(list, g, head, function () { g.classList.add('open'); placeSubs(list); opened(head); }, busy);
+        reserve(list, g, head, function () { lateNest(g); g.classList.add('open'); placeSubs(list); opened(head); }, busy);
       };
     });
   });
@@ -17674,16 +17688,21 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 /* 펼침: ㄱ자 연결선 → 줄기가 위에서 아래로 → 가지 → 이름이 찍힌다. 마디마다 0.11초 */
 #view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.sub-list::before,#view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.book-row::before{animation:uvElbow .32s linear .2s backwards}
 #view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.book-row::after{animation:uvTrunk .4s linear .5s backwards}
-#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::before{animation:uvTrunk .11s linear backwards;animation-delay:calc(var(--uv-t0) + var(--uv-i,0) * .11s)}
-#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::after{animation:uvBranch .16s linear backwards;animation-delay:calc(var(--uv-t0) + var(--uv-i,0) * .11s + .09s)}
-#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head .lang-text{animation:uvInk .45s var(--uv-ease) backwards;animation-delay:calc(var(--uv-t0) + var(--uv-i,0) * .11s + .2s)}
-#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.book-row>.shelf>.shelf-head{animation:uvCover .5s var(--uv-ease) backwards;animation-delay:calc(var(--uv-t1,.15s) + var(--uv-j,0) * 61.8ms)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::before{animation:uvTrunk .11s linear backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t0) + var(--uv-i,0) * .11s)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::after{animation:uvBranch .16s linear backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t0) + var(--uv-i,0) * .11s + .09s)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head .lang-text{animation:uvInk .45s var(--uv-ease) backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t0) + var(--uv-i,0) * .11s + .2s)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.book-row>.shelf>.shelf-head{animation:uvCover .5s var(--uv-ease) backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t1,.15s) + var(--uv-j,0) * 61.8ms)}
 #view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.book-row{--uv-t1:.6s}
 @keyframes uvElbow{0%{clip-path:inset(0 0 100% calc(100% - 2px))}35%{clip-path:inset(0 0 0 calc(100% - 2px))}100%{clip-path:inset(0 0 0 0)}}
 @keyframes uvTrunk{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @keyframes uvBranch{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes uvInk{from{clip-path:inset(-8px 100% -8px 0)}to{clip-path:inset(-8px 0 -8px 0)}}
 @keyframes uvCover{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+/* 2026-12-18 운영자: 묶음을 열 때 안에 열려 있던 갈래·표지·장 목록이 제 이름보다 먼저 튀어나오지 않게. 스크립트(sj-patch-ux-js)가 열리는 칸 안의
+   열린 갈래 몸통에 .uv-late 와 --uv-d(그 갈래 이름이 다 찍힌 뒤의 시각)를 붙이고, 그 안의 그리기는 모두 --uv-d 만큼 늦게 시작한다 */
+#view-hub .bookshelf .lang-body.uv-late>.lang-body-inner{animation:uvLate .25s ease backwards;animation-delay:var(--uv-d,0s)}
+#view-hub .bookshelf .lang.uv-opening .shelf.open>.shelf-body>.shelf-body-inner{animation:uvLate .3s ease backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t1,.15s) + .55s)}
+@keyframes uvLate{from{opacity:0}to{opacity:1}}
 #view-hub .sub-list>.lang.sub:nth-child(2){--uv-i:1}#view-hub .sub-list>.lang.sub:nth-child(3){--uv-i:2}#view-hub .sub-list>.lang.sub:nth-child(4){--uv-i:3}#view-hub .sub-list>.lang.sub:nth-child(5){--uv-i:4}#view-hub .sub-list>.lang.sub:nth-child(6){--uv-i:5}#view-hub .sub-list>.lang.sub:nth-child(7){--uv-i:6}#view-hub .sub-list>.lang.sub:nth-child(n+8){--uv-i:7}
 #view-hub .book-row>.shelf:nth-child(2){--uv-j:1}#view-hub .book-row>.shelf:nth-child(3){--uv-j:2}#view-hub .book-row>.shelf:nth-child(4){--uv-j:3}#view-hub .book-row>.shelf:nth-child(5){--uv-j:4}#view-hub .book-row>.shelf:nth-child(6){--uv-j:5}#view-hub .book-row>.shelf:nth-child(7){--uv-j:6}#view-hub .book-row>.shelf:nth-child(8){--uv-j:7}#view-hub .book-row>.shelf:nth-child(n+9){--uv-j:8}
 
@@ -17764,6 +17783,8 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
   #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::after{animation-duration:.16s!important}
   #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head .lang-text{animation-duration:.45s!important}
   #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.book-row>.shelf>.shelf-head{animation-duration:.5s!important}
+  #view-hub .bookshelf .lang-body.uv-late>.lang-body-inner{animation-duration:.25s!important}
+  #view-hub .bookshelf .lang.uv-opening .shelf.open>.shelf-body>.shelf-body-inner{animation-duration:.3s!important}
 }
 /* 휴대폰에서 손가락으로 누르는 칸은 44px 이상(WCAG 2.5.8 권장). 바닥 링크는 자리는 그대로 두고 누르는 범위만 넓힌다 */
 @media (max-width:640px){
