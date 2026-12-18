@@ -8350,7 +8350,7 @@ function renderQuizSessionList(workKey, book, workLabel, chapterLabel) {
   container.innerHTML = '';
   const sessions = getQuizSessions(workKey, book).slice().sort((a, b) => a.date - b.date);
   if (sessions.length === 0) {
-    container.innerHTML = '<p class="vocab-empty">아직 시험 기록이 없어요. 아래에서 첫 시험을 시작해요.</p>';
+    container.innerHTML = '<p class="vocab-empty">아직 시험 기록이 없어요.</p>';
     return;
   }
   sessions.forEach((s, i) => {
@@ -19435,6 +19435,22 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 #view-vocab-quiz-session .quiz-card.qz-on{border:0;background:transparent;box-shadow:none}
 .fc .fc-in:focus-visible{outline:0!important}
 @media (max-width:480px){#view-vocab-quiz-home .quiz-setup-label{flex-basis:100%}}
+/* 실제 화면에서 본 뒤 손질: 예전 공통 규칙(!important)이 시작 버튼을 파랗게 채우고 고른 방향에 바탕을 깔았다 */
+#view-vocab-quiz-home #quizStartBtn{background:transparent!important;color:var(--text-main)!important;border:1px solid var(--border)!important;border-radius:6px}
+#view-vocab-quiz-home #quizStartBtn:hover{border-color:var(--accent)!important;color:var(--accent-dark)!important}
+#view-vocab-quiz-home .quiz-dir-btn.active{background:transparent!important;border:0!important;border-bottom:2px solid var(--accent)!important;color:var(--text-main)!important}
+#view-vocab-quiz-home .vocab-empty{padding:4px 0;text-align:left;font-size:13px;color:var(--text-faint)}
+.fc .fc-res{border-top:0;padding-top:4px}
+.fc button:focus-visible{outline:1px solid var(--border)!important;outline-offset:3px}
+/* 결과: 상자·그림자 없이 점수와 세 갈래 숫자, 그 밑에 할 일 */
+#view-vocab-quiz-session .quiz-result-card{border:0!important;background:transparent!important;box-shadow:none!important;padding:36px 0 0;text-align:center}
+#view-vocab-quiz-session .quiz-result-score{font:600 40px/1.1 var(--serif);color:var(--text-main)}
+#view-vocab-quiz-session .quiz-result-label{font:14px var(--sans);color:var(--text-sub);margin:8px 0 22px}
+#view-vocab-quiz-session .quiz-result-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px}
+#view-vocab-quiz-session .quiz-result-actions button{min-height:38px;padding:0 4px!important;border:0!important;border-bottom:1px solid transparent!important;border-radius:0!important;background:transparent!important;color:var(--text-sub)!important;font:15px var(--sans)!important}
+#view-vocab-quiz-session .quiz-result-actions button:hover{color:var(--text-main)!important;border-bottom-color:var(--text-faint)!important}
+#view-vocab-quiz-session .quiz-result-actions #qzWrongNote{color:var(--accent-dark)!important;border-bottom-color:var(--accent)!important}
+#view-vocab-quiz-session.qz-done #vocabQuizSessionBack{visibility:hidden}
 </style>
 <script id="sj-quiz2-js">
 /* 시험보기 2단계(운영자 2026-12-18): '맞았어요/틀렸어요'를 스스로 누르던 것을 없애고 앱이 채점한다.
@@ -19670,7 +19686,19 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     if (typeof window.openVocabWork === 'function') $('quizResultBackBtn').onclick = function () { currentQuiz = null; window.openVocabWork(Q.workKey); };
     var lab = $('quizResultLabel');
     if (lab) lab.textContent = F('맞음 {0} · 거의 맞음 {1} · 틀림 {2}', ok, part, n - ok - part);
+    // 틀린 것이 있으면 이 차수의 오답노트로 바로 간다
+    var acts = document.querySelector('#quizResultCard .quiz-result-actions'), old = $('qzWrongNote');
+    if (old) old.remove();
+    var sess = list && list[list.length - 1];
+    if (acts && sess && ok < n) {
+      var wb = document.createElement('button'); wb.type = 'button'; wb.id = 'qzWrongNote'; wb.textContent = T('오답노트');
+      wb.onclick = function () { currentQuiz = null; openQuizSessionDetail(Q.workKey, Q.book, sess, list.length, Q.workLabel, Q.chapterLabel, true); };
+      acts.insertBefore(wb, acts.firstChild);
+    }
+    var v = $('view-vocab-quiz-session'); if (v) v.classList.add('qz-done');
   };
+  var origStart2 = startQuizSession;
+  window.startQuizSession = startQuizSession = function () { var v = $('view-vocab-quiz-session'); if (v) v.classList.remove('qz-done'); return origStart2.apply(this, arguments); };
 })();
 </script>
 
