@@ -2411,4 +2411,13 @@
 "호팔":"Hophal",
 "희구법":"Optative",
 "히트파엘":"Hithpael",
-"히필":"Hiphil"}
+"히필":"Hiphil",
+"표지 설정":"Cover settings",
+"서재 표지 설정":"Library cover settings",
+"표지에 쓸 그림":"Cover image",
+"보일 부분":"Visible area",
+"끌어서 위치를 옮기세요 · 칸 밖으로 밀면 여백이 생기거나 그림이 잘려요":"Drag to move · pushing past the edge leaves a gap or crops the image",
+"크기":"Size",
+"꽉 채우기":"Fill",
+"전체 보이기":"Fit",
+"기본값으로":"Reset"}
