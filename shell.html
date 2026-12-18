@@ -16557,6 +16557,7 @@ function SJ_gramPick(box, lang) {
     var pick = groups.map(function (g) { for (var i = 0; i < toks.length; i++) { var f = grFind(toks[i], g); if (f) return f; } return ''; });
     var known = {}; groups.forEach(function (g) { g.forEach(function (t) { known[t] = 1; known[grLab(t)] = 1; }); });
     var extra = toks.filter(function (x) { return !known[x]; });
+    parseTa.hidden = !!groups.length && !extra.length;
     groups.forEach(function (g, gi) {
       var row = document.createElement('div'); row.className = 'sj-chg';
       g.forEach(function (t) {
@@ -17903,6 +17904,8 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 #view-hub .bookshelf .book-row .shelf-head.has-orig .work-title{margin-top:4px;font-family:"Noto Serif KR",var(--serif);font-size:calc(11.5px * var(--bs,1));font-weight:500;line-height:1.3;color:rgba(243,236,221,.88)}
 #view-hub .bookshelf .book-row .shelf-head.has-orig .work-title::after{display:none}
 #view-hub .bookshelf .book-row .shelf-head.has-orig .work-lang{font-size:9.5px;opacity:.85}
+/* 2026-12-18 운영자: 표지 제목 마지막 줄의 g·y·p 꼬리가 잘리던 것(줄 수 제한의 overflow:hidden). 아래로 여유를 두고 그만큼 당겨 자리는 그대로 */
+#view-hub .bookshelf .book-row .shelf-head .work-title,#view-hub .bookshelf .book-row .shelf-head.has-orig .work-title,#view-hub .shelf-head .work-orig{padding-bottom:.22em;margin-bottom:-.22em}
 /* 삼국지·정사 삼국지: 회·권 번호 옆에 회목·편명을 함께 */
 /* 삼국지·사기 등 편명이 있는 권: 옛 책 목차처럼. 번호(작게) · 한자 편명 · 한국어 독음(작게), 칸 대신 가는 밑줄.
    진행 상태는 왼쪽 가는 막대(분석 완료 진하게 / 분석 중 옅게), 원문만은 막대 없음, 아직 없음은 흐리게 */
@@ -18938,6 +18941,8 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 @supports (field-sizing:content){.sj-panel .sj-ai-view textarea.sj-fmemo{field-sizing:content;width:auto;min-width:12em;max-width:100%}}
 .sj-panel .sj-ai-view .sj-fmemo::placeholder{opacity:.4}
 .sj-pos-pill.pos-tag{border:0;font-family:var(--sans);cursor:pointer;margin:0}
+.sj-panel .sj-ai-view+.sj-mine-view+.field-label{margin-top:16px}
+.sj-panel .sj-plain .sj-pf-par>.sj-chips{margin-top:1px}
 .sj-pos-pill.pos-tag:hover{filter:brightness(.96)}
 .sj-pos-pill.pos-tag:focus-visible{outline:2px solid var(--uv-lapis,var(--accent));outline-offset:2px}
 /* 자판 그림 */
@@ -20071,6 +20076,50 @@ body.sj-fold-zone #view-hub{cursor:pointer}
     if (v) addControl(v); else setTimeout(function () { addControl(lineEl.closest('.view, .study-view')); }, 0);   // 행이 아직 화면에 붙기 전이면 붙은 뒤에
     if (mode !== 'off') apply(lineEl);
   };
+})();
+</script>
+<script id="sj-outside-close-js">
+/* 2026-12-18 운영자(태블릿): 단어 창 밖의 빈 곳을 누르면 열린 단어 창을 닫는다.
+   누름과 뗌이 둘 다 창 밖이고, 거의 움직이지 않았고(끌기·글 고르기 아님), 고른 글이 없을 때만. 창 안에서 누른 채 밖으로 나와 떼면 닫지 않는다.
+   다른 단어(그 단어로 바뀜)·운율 표시·단추·입력 칸·메뉴·창 위의 다른 겹창은 그대로. 폰 아래 시트는 원래대로 뒤 배경을 누르면 닫힌다. Esc 로도 닫는다 */
+(function () {
+  var SKIP = '.info-panel, .greek-line, .greek-word, .sj-scanned, a, button, input, textarea, select, label, summary, [role="button"], [role="dialog"], [role="menu"], [role="listbox"], [contenteditable=""], [contenteditable="true"], header, .site-header, .sheet-scrim, .word-sheet, .modal-overlay, .sj-tl-tip';
+  var down = null;
+  function openPanels() { return Array.prototype.slice.call(document.querySelectorAll('.info-panel.show:not(.word-sheet)')).filter(function (p) { return p.offsetParent; }); }
+  function overlayOpen() { return !!document.querySelector('.modal-overlay.show, #qsOverlay.show, #aiOverlay.show, [role="dialog"]:not([hidden]).show'); }
+  function closeAll(list) {
+    try { if (typeof holdViewForCollapse === 'function') holdViewForCollapse(list); } catch (e) {}
+    list.forEach(function (p) {
+      var row = p.closest('.line-block') || p.parentNode, pad = p.querySelector('.pad');
+      if (row) [].forEach.call(row.querySelectorAll('.greek-word.active'), function (s) { s.classList.remove('active'); });
+      if (typeof closeRowPanel === 'function') closeRowPanel(p, pad, null); else p.classList.remove('show');
+    });
+  }
+  document.addEventListener('pointerdown', function (e) {
+    down = null;
+    if (e.button !== 0 || !e.isPrimary) return;
+    var t = e.target;
+    if (!t || !t.closest || t.closest(SKIP) || overlayOpen() || !openPanels().length) return;
+    down = { x: e.clientX, y: e.clientY, t: Date.now() };
+  }, true);
+  document.addEventListener('pointercancel', function () { down = null; }, true);
+  document.addEventListener('pointerup', function (e) {
+    var d = down; down = null;
+    if (!d || !e.isPrimary) return;
+    var t = e.target;
+    if (!t || !t.closest || t.closest(SKIP)) return;
+    if (Math.abs(e.clientX - d.x) > 10 || Math.abs(e.clientY - d.y) > 10) return;   // 끌기·스크롤
+    var sel = window.getSelection && getSelection(); if (sel && !sel.isCollapsed && String(sel).trim()) return;   // 글 고르기
+    var list = openPanels(); if (list.length) closeAll(list);
+  }, true);
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || e.defaultPrevented || overlayOpen()) return;
+    var a = document.activeElement, list = openPanels(); if (!list.length) return;
+    if (a && a.closest && a.closest('.sj-tl-tip')) return;
+    var p = a && a.closest ? a.closest('.info-panel.show:not(.word-sheet)') : null;
+    closeAll(p ? [p] : list);
+    if (p) { var w = p.closest('.line-block'); w = w && w.querySelector('.greek-word'); if (w && w.focus) try { w.focus({ preventScroll: true }); } catch (x) {} }
+  });
 })();
 </script>
 </body>
