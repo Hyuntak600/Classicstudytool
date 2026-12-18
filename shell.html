@@ -18810,6 +18810,8 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 #view-vocab-practice .vp-row{grid-template-columns:30px minmax(0,1fr) minmax(0,1fr);gap:14px;padding:11px 0}
 #view-vocab-practice .vp-ck{width:24px;height:24px;font-size:12px}
 #view-vocab-practice .vp-cover{min-height:30px;padding:0;border:0;border-bottom:1px dashed var(--border);border-radius:0;background:transparent;color:var(--text-faint)}
+#view-vocab-practice .vp-row [hidden]{display:none!important}
+#view-vocab-practice .vp-hc{min-width:0}
 #view-vocab-practice .vp-in{min-height:32px;padding:0 2px;border:0;border-bottom:1px solid var(--accent);border-radius:0;background:transparent;font-size:16px}
 #view-vocab-practice .vp-in:focus{outline:0;border-bottom-width:2px}
 #view-vocab-practice .vp-in.ok{border-bottom-color:#3d8b5a;background:transparent;color:#2f6f47}
@@ -18961,7 +18963,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
         : '<div class="vp-m">' + escHtml(glossFullText(it)) + '</div>';
       if (P.hide !== side) return shown;
       if (P.type) return '<div><input class="vp-in" data-s="' + side + '"' + (side === 'g' && rtl ? ' dir="rtl"' : '') + ' enterkeyhint="done" aria-label="' + escHtml(T(side === 'g' ? '원어 입력' : '뜻 입력')) + '"><span class="vp-ans" hidden></span></div>';
-      return '<button type="button" class="vp-cover">' + T('눌러서 보기') + '</button><div hidden>' + shown + '</div>';
+      return '<div class="vp-hc"><button type="button" class="vp-cover">' + T('눌러서 보기') + '</button><div hidden>' + shown + '</div></div>';   // 한 칸으로 묶는다(따로 두면 격자 칸이 하나 더 생겨 뜻이 첫 칸으로 밀렸다)
     };
     list.innerHTML = out.slice(0, P.lim).map(function (x, k) {
       return '<div class="vp-row' + (x.m ? ' done' : '') + '" data-k="' + k + '"><button type="button" class="vp-ck' + (x.m ? ' on' : '') + '" aria-pressed="' + (x.m ? 'true' : 'false') + '" aria-label="' + escHtml(T('외움')) + '">✓</button>' + cell(x, 'g') + cell(x, 'm') + '</div>';
