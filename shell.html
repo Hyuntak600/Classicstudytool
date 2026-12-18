@@ -18157,7 +18157,11 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 #sjRecall .cite{font-size:12px;color:var(--text-sub)}
 #sjRecall .ans{margin-top:14px;padding-top:12px;border-top:1px solid var(--border);font-size:15px;line-height:1.6}
 #sjRecall .ans small{display:block;color:var(--text-sub);margin-top:4px}
-#sjRecall .count{font-size:12px;color:var(--text-sub);margin-bottom:8px}
+#sjRecall .count{font-size:12px;color:var(--text-sub);min-width:4.5em;text-align:center;font-variant-numeric:tabular-nums}
+#sjRecall .hd{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:8px}#sjRecall .hd h2{margin:0}
+#sjRecall .nav{display:inline-flex;align-items:center;gap:2px}
+#sjRecall .nav button{border:0;background:transparent;color:var(--text-sub);font:16px/1 var(--sans);width:32px;height:32px;border-radius:8px;cursor:pointer}
+#sjRecall .nav button:hover{color:var(--text-main);background:var(--accent-light)}
 #sjPrint{display:none}
 @media print{
   html.sj-printing body>*:not(#sjPrint){display:none!important}
@@ -18248,7 +18252,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
     try { if (vn) lines = await loadChapterData(vn) || []; } catch (e) {}
     var byRef = {}; lines.forEach(function (l) { byRef[l.ref] = l; });
     for (var i = items.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = items[i]; items[i] = items[j]; items[j] = t; }
-    var k = 0, shown = false, rtl = isRtl(st.workKey);
+    var k = 0, shown = false, seen = {}, rtl = isRtl(st.workKey);   // seen: 뜻을 본 카드(앞뒤로 돌아와도 그대로 펼쳐 둔다, 채점은 없다)
     close('sjRecall');
     var d = document.createElement('div'); d.id = 'sjRecall'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'sjRecallH');
     document.body.appendChild(d);
@@ -18258,16 +18262,30 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
       else ctx = '<b>' + esc(it.g) + '</b>';
       var ans = shown ? '<div class="ans"><b>' + esc(it.lemma || it.g) + '</b> — ' + esc(glossFullText(it))
         + '<small data-noi18n>' + esc([window.SJ_posL ? SJ_posL(it.pos) : it.pos, window.SJ_gramL ? SJ_gramL(it.parse) : it.parse].filter(Boolean).join(' · ')) + '</small>' + (ln && ln.trans && (window.UI_LANG || 'ko') === 'ko' ? '<small>' + esc(ln.trans) + '</small>' : '') + '</div>' : '';
-      d.innerHTML = '<div class="box"><h2 id="sjRecallH">문맥 복습</h2><div class="count">' + (k + 1) + ' / ' + items.length + '</div>'
+      d.innerHTML = '<div class="box"><div class="hd"><h2 id="sjRecallH">문맥 복습</h2><span class="nav"><button type="button" data-a="p" aria-label="이전" title="이전">←</button><span class="count">' + (k + 1) + ' / ' + items.length + '</span><button type="button" data-a="n" aria-label="다음" title="다음">→</button></span></div>'
         + '<div class="ctx" dir="' + (rtl ? 'rtl' : 'ltr') + '">' + ctx + '</div><div class="cite">' + esc(fmtRef(it.ref, st.workKey, st.book)) + '</div>' + ans
         + '<div class="sj-row"><button type="button" data-a="x">닫기</button>' + (shown ? '<button type="button" class="pri" data-a="n">' + (k + 1 < items.length ? '다음' : '처음부터') + '</button>' : '<button type="button" class="pri" data-a="s">뜻 보기</button>') + '</div></div>';
       var f = d.querySelector('.pri'); if (f) f.focus();
     }
+    function go(dlt) { k = (k + dlt + items.length) % items.length; shown = !!seen[k]; draw(); }   // 앞뒤로 오가기(운영자 2026-12-18)
+    function reveal() { shown = seen[k] = true; draw(); }
     d.addEventListener('click', function (e) {
-      var a = e.target.getAttribute && e.target.getAttribute('data-a');
+      var t = e.target.closest ? e.target.closest('[data-a]') : e.target, a = t && t.getAttribute && t.getAttribute('data-a');
       if (e.target === d || a === 'x') { close('sjRecall'); return; }
-      if (a === 's') { shown = true; draw(); }
-      if (a === 'n') { shown = false; k = (k + 1) % items.length; draw(); }
+      if (a === 's') reveal();
+      if (a === 'n') go(1);
+      if (a === 'p') go(-1);
+    });
+    d.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+      else if (e.key === ' ' && !shown) { e.preventDefault(); reveal(); }
+    });
+    var sx = null, sy = 0;   // 휴대폰: 옆으로 밀어 넘기기
+    d.addEventListener('touchstart', function (e) { if (e.touches.length === 1) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; } }, { passive: true });
+    d.addEventListener('touchend', function (e) {
+      if (sx == null) return; var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) go(dx < 0 ? 1 : -1);
     });
     draw();
   }
