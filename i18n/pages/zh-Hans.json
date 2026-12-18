@@ -155,5 +155,12 @@
 "라틴어·로망스어 원문":"拉丁语与罗曼语原文",
 "히브리어 원문":"希伯来语原文",
 "한문 원문":"文言原文",
-"Unstolen이 쓰는 글꼴은 모두 <a href=\"https://openfontlicense.org/\">SIL 오픈 폰트 라이선스(OFL) 1.1</a>로 배포되는 무료 글꼴입니다. <a href=\"https://fonts.google.com/\">Google Fonts</a>에서 받은 파일을 Unstolen 사이트에 직접 올려 두었고, 글꼴마다 라이선스 전문(OFL.txt)을 같이 두었습니다. OFL은 웹사이트에 넣어 쓰는 것과 다시 배포하는 것을 나라 제한 없이 허락합니다.":"Unstolen 使用的字体均为以 <a href=\"https://openfontlicense.org/\">SIL 开源字体许可（OFL）1.1</a> 发布的免费字体。从 <a href=\"https://fonts.google.com/\">Google Fonts</a> 获取的文件直接放在 Unstolen 网站上，每种字体都附有许可全文（OFL.txt）。OFL 允许将字体嵌入网站使用和再分发，不限国家或地区。"
+"Unstolen이 쓰는 글꼴은 모두 <a href=\"https://openfontlicense.org/\">SIL 오픈 폰트 라이선스(OFL) 1.1</a>로 배포되는 무료 글꼴입니다. <a href=\"https://fonts.google.com/\">Google Fonts</a>에서 받은 파일을 Unstolen 사이트에 직접 올려 두었고, 글꼴마다 라이선스 전문(OFL.txt)을 같이 두었습니다. OFL은 웹사이트에 넣어 쓰는 것과 다시 배포하는 것을 나라 제한 없이 허락합니다.":"Unstolen 使用的字体均为以 <a href=\"https://openfontlicense.org/\">SIL 开源字体许可（OFL）1.1</a> 发布的免费字体。从 <a href=\"https://fonts.google.com/\">Google Fonts</a> 获取的文件直接放在 Unstolen 网站上，每种字体都附有许可全文（OFL.txt）。OFL 允许将字体嵌入网站使用和再分发，不限国家或地区。",
+"히브리 성경 악센트(테아밈)":"希伯来圣经重音符号（te'amim）",
+"<a href=\"https://github.com/openscriptures/morphhb\">Open Scriptures Hebrew Bible</a> (morphhb 저장소의 wlc 폴더, Westminster Leningrad Codex 4.20). 2026년 12월 18일에 받았습니다.":"<a href=\"https://github.com/openscriptures/morphhb\">Open Scriptures Hebrew Bible</a>（morphhb 仓库的 wlc 文件夹，Westminster Leningrad Codex 4.20）。2026年12月18日下载。",
+"WLC 본문은 퍼블릭 도메인입니다. OSHB 파일은 <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>이며, 요구하는 출처 표기는 다음과 같습니다: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. 악센트가 붙은 본문만 가져와 이 사이트의 낱말 순서에 맞췄고, 원형·형태 분석 정보는 쓰지 않았습니다.":"WLC 正文属于公有领域。OSHB 文件采用 <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>，要求的署名如下：Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. 只取用带重音符号的正文并对齐本站的词序，未使用词元和形态分析数据。",
+"간체·번체 검색 대응표":"简繁检索对照表",
+"(BYVoid)의 TSCharacters·STCharacters 표":"（BYVoid）的 TSCharacters、STCharacters 表",
+". 라이선스 전문은":"。许可证全文见",
+"에 있습니다. 검색에 쓰도록 한 글자 대응만 추렸습니다.":"。仅保留单字对照，用于检索。"
 }

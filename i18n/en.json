@@ -2494,4 +2494,9 @@
 "결과 {0}개 이상":"{0}+ results",
 "{0} 작품 {1}개를 찾아봤어요":"Searched {1} {0} works",
 "작품 {0}개를 찾아봤어요":"Searched {0} works",
-"이 작품에서 찾아봤어요":"Searched this work"}
+"이 작품에서 찾아봤어요":"Searched this work",
+"테아밈":"Accents",
+"끄기":"Off",
+"악센트 모두 보기":"Show all accents",
+"큰 끊김과 강세":"Main breaks and stress",
+"끊김 맞히기":"Guess the break"}
