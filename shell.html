@@ -20033,7 +20033,8 @@ body.sj-fold-zone #view-hub{cursor:pointer}
     if (!heb(work) || !lineEl) return;
     var mm = /(\d+):(\d+)\s*$/.exec(ref || ''); if (!mm) return;
     lineEl._sjTm = { k: work, cv: mm[1] + ':' + mm[2] };
-    addControl(block.closest('.view, .study-view'));
+    var v = block.closest('.view, .study-view');
+    if (v) addControl(v); else setTimeout(function () { addControl(lineEl.closest('.view, .study-view')); }, 0);   // 행이 아직 화면에 붙기 전이면 붙은 뒤에
     if (mode !== 'off') apply(lineEl);
   };
 })();
