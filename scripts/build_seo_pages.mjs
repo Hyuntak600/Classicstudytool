@@ -193,7 +193,7 @@ ${boot ? bootHead(boot, up, `<title>${esc(title)}</title><meta name="description
 <main>
 ${body}
 </main>
-<footer>${esc(s.foot).replace('{0}', `<a href="${pol}about.html">About &amp; License</a>`)} · <a href="${pol}privacy.html">Privacy</a> · <a href="${pol}contact.html">Contact</a>
+<footer>${esc(s.foot).replace(/([.。])\s*(?=[^\s.。])/g, '$1<br>').replace('{0}', `<a href="${pol}about.html">About &amp; License</a>`)} · <a href="${pol}privacy.html">Privacy</a> · <a href="${pol}contact.html">Contact</a>
 ${others.length ? `<div class="alt notranslate" translate="no"><span translate="yes">${esc(s.langs)}:</span>${others.map(a => `<a href="${up}${relOf(a.L, a.rel)}" hreflang="${a.L.hl}" lang="${a.L.hl}">${esc(NATIVE[a.L.ui])}</a>`).join('')}</div>` : ''}</footer>
 </div></body></html>
 `;
