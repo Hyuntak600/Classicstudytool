@@ -15217,7 +15217,7 @@ if ('serviceWorker' in navigator) {
 .site-footer .sj-foot-ai{font-size:.78rem;color:var(--text-sub);max-width:560px;margin:6px auto;text-align:center}
 .site-footer .sj-aff-disc{margin:6px auto;max-width:560px;text-align:center;font-size:.72rem;color:var(--text-faint)}
 .sj-kofi{display:inline-block;margin:10px 0;padding:8px 18px;border-radius:999px;background:var(--accent);color: var(--on-accent);text-decoration:none;font-weight:600}
-.sj-books{max-width:620px;margin:44px auto 12px;padding:18px 4px 0;border-top:1px solid var(--border-soft);text-align:left;font-size:.85rem}.sj-books-h{display:flex;align-items:center;gap:12px;margin-bottom:4px}.sj-books-h img{width:40px;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:inset 0 0 0 1px var(--border);flex:none}.sj-books-h h3{margin:0;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--text-main)}.sj-books .sj-bk-aff{margin-left:auto;font-size:11px;color:var(--text-faint);white-space:nowrap}.sj-bk-row{margin:8px 0 0;line-height:1.6;color:var(--text-main);overflow-wrap:anywhere}.sj-bk-row b{display:block;font-size:11.5px;font-weight:600;color:var(--text-sub);margin-bottom:1px}.sj-bk-sep{color:var(--text-faint)}.sj-bk-more{font-size:11.5px;color:var(--text-faint)}.sj-bk-more a{color:inherit}
+.sj-books{max-width:620px;margin:44px auto 12px;padding:18px 4px 0;border-top:1px solid var(--border-soft);text-align:left;font-size:.85rem}.sj-books-h{display:flex;align-items:center;gap:12px;margin-bottom:4px}.sj-books-h img{width:40px;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:inset 0 0 0 1px var(--border);flex:none}.sj-books-h h3{margin:0;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--text-main)}.sj-books .sj-bk-aff{margin-left:auto;font-size:11px;color:var(--text-faint);white-space:nowrap}.sj-bk-row{margin:8px 0 0;line-height:1.6;color:var(--text-main);overflow-wrap:anywhere}.sj-bk-row b{display:block;font-size:11.5px;font-weight:600;color:var(--text-sub);margin-bottom:1px}.sj-bk-sep{color:var(--text-faint)}.sj-bk-it{display:block}.sj-bk-more{font-size:11.5px;color:var(--text-faint)}.sj-bk-more a{color:inherit}
 .sj-bk{margin-top:10px}.sj-bk ul{margin:4px 0 0;padding:0;list-style:none}.sj-bk li{display:flex;flex-wrap:wrap;gap:2px 10px;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border-soft)}.sj-bk-q{color:var(--text-main);overflow-wrap:anywhere}.sj-bk-shops{white-space:nowrap;color:var(--text-faint)}.sj-bk-shops a{color:var(--accent-dark)}.sj-disc{font-size:.72rem;color:var(--text-sub);text-align:center;margin:8px 0 0}
 
 #aiStep1{position:relative}
@@ -16940,6 +16940,58 @@ var AFF_REF = {
   spanish: ['{orig} edición crítica', 'Penny History of the Spanish Language'],
   portuguese: ['{orig} edição crítica', 'Dicionário Houaiss da Língua Portuguesa']
 };
+/* AFF_Q:begin — scripts/build_aff_q.mjs 가 만듦. 고치지 말고 스크립트를 돌릴 것 */
+var AFF_Q = {"iliad":{"en":"Homer Iliad","de":"Homer Ilias","fr":"Homère Iliade","it":"Omero Iliade","es":"Homero Ilíada","pt":"Homero Ilíada","ja":"イリアス ホメロス"},
+ "meta":{"en":"Ovid Metamorphoses","de":"Ovid Metamorphosen","fr":"Ovide Les Métamorphoses","it":"Ovidio Metamorfosi","es":"Ovidio Metamorfosis","pt":"Ovídio Metamorfoses","ja":"変身物語 オウィディウス"},
+ "cid":{"en":"The Poem of the Cid","de":"Cantar de mio Cid","fr":"Chanson de mon Cid","it":"Cantare del mio Cid","es":"Cantar de mio Cid","pt":"Cantar de Mio Cid","ja":"The Poem of the Cid"},
+ "lusiadas":{"en":"Luís de Camões Os Lusíadas","de":"Luís de Camões Os Lusíadas","fr":"Luís de Camões Os Lusíadas","it":"Luís de Camões Os Lusíadas","es":"Luís de Camões Os Lusíadas","pt":"Luís de Camões Os Lusíadas","ja":"Luís de Camões Os Lusíadas"},
+ "sanguo":{"en":"Luo Guanzhong Romance of the Three Kingdoms","de":"Luo Guanzhong Die Geschichte der Drei Reiche","fr":"Luo Guanzhong Les Trois Royaumes","it":"Luo Guanzhong Il romanzo dei Tre Regni","es":"Luo Guanzhong Romance de los Tres Reinos","pt":"Luo Guanzhong Romance dos Três Reinos","ja":"三国志演義","orig":"三國演義 Romance of the Three Kingdoms"},
+ "sanguozhi":{"en":"Chen Shou Records of the Three Kingdoms","de":"Chen Shou Aufzeichnungen der Drei Reiche","fr":"Chen Shou Chroniques des Trois Royaumes","it":"Chen Shou Cronache dei Tre Regni","es":"Chen Shou Registros de los Tres Reinos","pt":"Chen Shou Registros dos Três Reinos","ja":"三国志 陳寿","orig":"三國志 Records of the Three Kingdoms"},
+ "odyssey":{"en":"Homer Odyssey","de":"Homer Odyssee","fr":"Homère Odyssée","it":"Omero Odissea","es":"Homero Odisea","pt":"Homero Odisseia","ja":"オデュッセイア ホメロス"},
+ "herodotus":{"en":"Herodotus Histories","de":"Herodot Historien","fr":"Hérodote Histoires","it":"Erodoto Storie","es":"Heródoto Historia","pt":"Heródoto Histórias","ja":"歴史 ヘロドトス"},
+ "apology":{"en":"Plato Apology of Socrates","de":"Platon Apologie des Sokrates","fr":"Platon Apologie de Socrate","it":"Platone Apologia di Socrate","es":"Platón Apología de Sócrates","pt":"Platão Apologia de Sócrates","ja":"ソクラテスの弁明 プラトン"},
+ "symposium":{"en":"Plato Symposium","de":"Platon Symposion","fr":"Platon Le Banquet","it":"Platone Simposio","es":"Platón El banquete","pt":"Platão O Banquete","ja":"饗宴 プラトン"},
+ "republic":{"en":"Plato Republic","de":"Platon Politeia","fr":"Platon La République","it":"Platone Repubblica","es":"Platón República","pt":"Platão República","ja":"国家 プラトン"},
+ "ethics":{"en":"Aristotle Nicomachean Ethics","de":"Aristoteles Nikomachische Ethik","fr":"Aristote Éthique à Nicomaque","it":"Aristotele Etica Nicomachea","es":"Aristóteles Ética a Nicómaco","pt":"Aristóteles Ética a Nicômaco","ja":"ニコマコス倫理学 アリストテレス"},
+ "athpol":{"en":"Aristotle Constitution of the Athenians","de":"Aristoteles Der Staat der Athener","fr":"Aristote Constitution des Athéniens","it":"Aristotele Costituzione degli Ateniesi","es":"Aristóteles Constitución de los atenienses","pt":"Aristóteles Constituição dos atenienses","ja":"Aristotle Constitution of the Athenians"},
+ "oedipus":{"en":"Sophocles Oedipus the King","de":"Sophokles König Ödipus","fr":"Sophocle Œdipe roi","it":"Sofocle Edipo re","es":"Sófocles Edipo rey","pt":"Sófocles Édipo Rei","ja":"オイディプス王 ソポクレス"},
+ "thucydides":{"en":"Thucydides History of the Peloponnesian War","de":"Thukydides Der Peloponnesische Krieg","fr":"Thucydide La Guerre du Péloponnèse","it":"Tucidide La guerra del Peloponneso","es":"Tucídides Historia de la guerra del Peloponeso","pt":"Tucídides História da Guerra do Peloponeso","ja":"戦史 トゥキュディデス"},
+ "josant":{"en":"Josephus Jewish Antiquities","de":"Josephus Jüdische Altertümer","fr":"Flavius Josèphe Antiquités juives","it":"Giuseppe Flavio Antichità giudaiche","es":"Josefo Antigüedades judías","pt":"Josefo Antiguidades Judaicas","ja":"Josephus Jewish Antiquities"},
+ "josvita":{"en":"Life of Josephus","de":"Vita des Josephus","fr":"Flavius Josèphe Autobiographie de Josèphe","it":"Autobiografia di Giuseppe Flavio","es":"Autobiografía de Josefo","pt":"Autobiografia de Josefo","ja":"Life of Josephus"},
+ "josapion":{"en":"Josephus Against Apion","de":"Josephus Gegen Apion","fr":"Flavius Josèphe Contre Apion","it":"Giuseppe Flavio Contro Apione","es":"Josefo Contra Apión","pt":"Josefo Contra Apião","ja":"Josephus Against Apion"},
+ "josbel":{"en":"Josephus The Jewish War","de":"Josephus Der Jüdische Krieg","fr":"Flavius Josèphe La Guerre des Juifs","it":"Giuseppe Flavio La guerra giudaica","es":"Josefo La guerra de los judíos","pt":"Josefo A Guerra dos Judeus","ja":"Josephus The Jewish War"},
+ "philoopif":{"en":"Philo On the Creation of the World","de":"Philon Über die Weltschöpfung","fr":"Philon De la création du monde","it":"Filone La creazione del mondo","es":"Filón Sobre la creación del mundo","pt":"Fílon Sobre a criação do mundo","ja":"Philo On the Creation of the World"},
+ "philomos":{"en":"Philo Life of Moses","de":"Philon Über das Leben Mose","fr":"Philon Vie de Moïse","it":"Filone Vita di Mosè","es":"Filón Vida de Moisés","pt":"Fílon Vida de Moisés","ja":"Philo Life of Moses"},
+ "didache":{"en":"Didache","de":"Didache","fr":"Didachè","it":"Didachè","es":"Didajé","pt":"Didaquê","ja":"Didache"},
+ "clement":{"en":"Clement of Rome 1 Clement","de":"Clemens von Rom 1. Clemensbrief","fr":"Clément de Rome 1 Clément","it":"Clemente Romano 1 Clemente","es":"Clemente de Roma 1 Clemente","pt":"Clemente de Roma 1 Clemente","ja":"Clement of Rome 1 Clement"},
+ "ignatius":{"en":"Ignatius of Antioch Letters of Ignatius","de":"Ignatius von Antiochien Briefe des Ignatius","fr":"Ignace d'Antioche Lettres d'Ignace","it":"Ignazio di Antiochia Lettere di Ignazio","es":"Ignacio de Antioquía Cartas de Ignacio","pt":"Inácio de Antioquia Cartas de Inácio","ja":"Ignatius of Antioch Letters of Ignatius"},
+ "justin":{"en":"Justin Martyr First Apology","de":"Justin der Märtyrer Erste Apologie","fr":"Justin martyr Première Apologie","it":"Giustino martire Prima Apologia","es":"Justino Mártir Primera apología","pt":"Justino Mártir Primeira apologia","ja":"Justin Martyr First Apology"},
+ "eusebius":{"en":"Eusebius Church History","de":"Eusebius Kirchengeschichte","fr":"Eusèbe Histoire ecclésiastique","it":"Eusebio Storia ecclesiastica","es":"Eusebio Historia eclesiástica","pt":"Eusébio História eclesiástica","ja":"Eusebius Church History"},
+ "tertapol":{"en":"Tertullian Apology","de":"Tertullian Apologeticum","fr":"Tertullien Apologétique","it":"Tertulliano Apologetico","es":"Tertuliano Apologético","pt":"Tertuliano Apologético","ja":"Tertullian Apology"},
+ "aeneid":{"en":"Virgil Aeneid","de":"Vergil Aeneis","fr":"Virgile Énéide","it":"Virgilio Eneide","es":"Virgilio Eneida","pt":"Virgílio Eneida","ja":"アエネーイス ウェルギリウス"},
+ "gallic":{"en":"Caesar Gallic War","de":"Caesar Der Gallische Krieg","fr":"César La Guerre des Gaules","it":"Cesare La guerra gallica","es":"César La guerra de las Galias","pt":"César A Guerra das Gálias","ja":"ガリア戦記 カエサル"},
+ "conf":{"en":"Augustine Confessions","de":"Augustinus Bekenntnisse","fr":"Augustin Confessions","it":"Agostino Confessioni","es":"Agustín Confesiones","pt":"Agostinho Confissões","ja":"告白 アウグスティヌス"},
+ "catil":{"en":"Cicero Against Catiline","de":"Cicero Gegen Catilina","fr":"Cicéron Catilinaires","it":"Cicerone Catilinarie","es":"Cicerón Catilinarias","pt":"Cícero Catilinárias","ja":"Cicero Against Catiline"},
+ "cael":{"en":"Cicero Pro Caelio","de":"Cicero Für Caelius","fr":"Cicéron Pour Caelius","it":"Cicerone Pro Caelio","es":"Cicerón En defensa de Celio","pt":"Cícero Em defesa de Célio","ja":"Cicero Pro Caelio"},
+ "odes":{"en":"Horace Odes","de":"Horaz Oden","fr":"Horace Odes","it":"Orazio Odi","es":"Horacio Odas","pt":"Horácio Odes","ja":"Horace Odes"},
+ "shiji":{"en":"Sima Qian Records of the Grand Historian","de":"Sima Qian Aufzeichnungen des Historikers","fr":"Sima Qian Mémoires historiques","it":"Sima Qian Memorie di uno storico","es":"Sima Qian Memorias históricas","pt":"Sima Qian Registros do Historiador","ja":"史記 司馬遷","orig":"史記 Records of the Grand Historian"},
+ "houhanshu":{"en":"Fan Ye Book of the Later Han","de":"Fan Ye Buch der Späteren Han","fr":"Fan Ye Livre des Han postérieurs","it":"Fan Ye Libro degli Han posteriori","es":"Fan Ye Libro de los Han Posteriores","pt":"Fan Ye Livro dos Han Posteriores","ja":"後漢書","orig":"後漢書 Book of the Later Han"},
+ "lunyu":{"en":"Analects of Confucius","de":"Gespräche des Konfuzius","fr":"Entretiens de Confucius","it":"Dialoghi di Confucio","es":"Analectas de Confucio","pt":"Analectos de Confúcio","ja":"論語","orig":"論語 Analects of Confucius"},
+ "mengzi":{"en":"Mencius","de":"Mengzi","fr":"Mencius","it":"Mencio","es":"Mencio","pt":"Mêncio","ja":"孟子","orig":"孟子 Mencius"},
+ "daodejing":{"en":"Laozi Daodejing","de":"Laozi Daodejing","fr":"Laozi Tao-tö-king","it":"Laozi Daodejing","es":"Laozi Tao Te Ching","pt":"Laozi Tao Te Ching","ja":"老子","orig":"道德經 Daodejing"},
+ "sunzi":{"en":"Sun Wu The Art of War","de":"Sun Wu Die Kunst des Krieges","fr":"Sun Wu L'Art de la guerre","it":"Sun Wu L'arte della guerra","es":"Sun Wu El arte de la guerra","pt":"Sun Wu A Arte da Guerra","ja":"孫子","orig":"孫子兵法 The Art of War"},
+ "xihanyanyi":{"en":"Zhen Wei Romance of the Western Han","de":"Zhen Wei Roman der Westlichen Han","fr":"Zhen Wei Roman des Han occidentaux","it":"Zhen Wei Romanzo degli Han occidentali","es":"Zhen Wei Romance de los Han Occidentales","pt":"Zhen Wei Romance dos Han Ocidentais","ja":"西漢演義","orig":"西漢演義 Romance of the Western Han"},
+ "samguksagi":{"en":"Kim Busik Samguk sagi","de":"Kim Busik Samguk sagi","fr":"Kim Busik Samguk sagi","it":"Kim Busik Samguk sagi","es":"Kim Busik Samguk sagi","pt":"Kim Busik Samguk sagi","ja":"三國史記","orig":"三國史記 Samguk sagi"},
+ "samgukyusa":{"en":"Iryeon Samguk yusa","de":"Iryeon Samguk yusa","fr":"Iryeon Samguk yusa","it":"Iryeon Samguk yusa","es":"Iryeon Samguk yusa","pt":"Iryeon Samguk yusa","ja":"三國遺事","orig":"三國遺事 Samguk yusa"},
+ "jingbirok":{"en":"Yu Seong-ryong Jingbirok (Book of Corrections)","de":"Yu Seong-ryong Jingbirok (Buch der Berichtigungen)","fr":"Yu Seong-ryong Jingbirok (Livre des corrections)","it":"Yu Seong-ryong Jingbirok (Libro delle correzioni)","es":"Yu Seong-ryong Jingbirok (Libro de las correcciones)","pt":"Yu Seong-ryong Jingbirok (Livro das correções)","ja":"懲毖錄","orig":"懲毖錄 Jingbirok (Book of Corrections)"},
+ "hunminjeongeum":{"en":"Hunminjeongeum","de":"Hunminjeongeum","fr":"Hunminjeongeum","it":"Hunminjeongeum","es":"Hunminjeongeum","pt":"Hunminjeongeum","ja":"訓民正音","orig":"訓民正音 Hunminjeongeum"},
+ "lazarillo":{"en":"Lazarillo de Tormes","de":"Lazarillo de Tormes","fr":"Lazarillo de Tormes","it":"Lazarillo de Tormes","es":"Lazarillo de Tormes","pt":"Lazarilho de Tormes","ja":"Lazarillo de Tormes"},
+ "celestina":{"en":"Fernando de Rojas La Celestina","de":"Fernando de Rojas La Celestina","fr":"Fernando de Rojas La Célestine","it":"Fernando de Rojas La Celestina","es":"Fernando de Rojas La Celestina","pt":"Fernando de Rojas A Celestina","ja":"Fernando de Rojas La Celestina"},
+ "quijote":{"en":"Miguel de Cervantes Don Quixote","de":"Miguel de Cervantes Don Quijote","fr":"Miguel de Cervantes Don Quichotte","it":"Miguel de Cervantes Don Chisciotte","es":"Miguel de Cervantes Don Quijote","pt":"Miguel de Cervantes Dom Quixote","ja":"ドン・キホーテ セルバンテス"},
+ "brascubas":{"en":"Machado de Assis The Posthumous Memoirs of Brás Cubas","de":"Machado de Assis Die nachträglichen Memoiren des Brás Cubas","fr":"Machado de Assis Mémoires posthumes de Brás Cubas","it":"Machado de Assis Memorie postume di Brás Cubas","es":"Machado de Assis Memorias póstumas de Blas Cubas","pt":"Machado de Assis Memórias Póstumas de Brás Cubas","ja":"Machado de Assis The Posthumous Memoirs of Brás Cubas"},
+ "casmurro":{"en":"Machado de Assis Dom Casmurro","de":"Machado de Assis Dom Casmurro","fr":"Machado de Assis Dom Casmurro","it":"Machado de Assis Dom Casmurro","es":"Machado de Assis Dom Casmurro","pt":"Machado de Assis Dom Casmurro","ja":"Machado de Assis Dom Casmurro"},
+ "osmaias":{"en":"Eça de Queirós Os Maias","de":"Eça de Queirós Die Maias","fr":"Eça de Queirós Les Maia","it":"Eça de Queirós I Maia","es":"Eça de Queirós Los Maia","pt":"Eça de Queirós Os Maias","ja":"Eça de Queirós Os Maias"}};
+/* AFF_Q:end */
 var AFF_BIBLE = { ko: '개역개정 성경', en: 'ESV Bible', 'zh-Hans': '和合本 圣经', 'zh-Hant': '和合本 聖經', es: 'Biblia Reina Valera 1960', pt: 'Bíblia Almeida Revista e Atualizada', ru: 'Библия Синодальный перевод', de: 'Lutherbibel 2017', fr: 'Bible Segond 21', it: 'Bibbia Nuova Riveduta' };
 var AFF_SHOPS = { ko: ['amazon', 'aladin', 'yes24', 'kyobo'], en: ['amazon', 'bookshop'], 'zh-Hans': ['jd', 'dangdang', 'amazon'], 'zh-Hant': ['bookstw', 'sanmin', 'amazon'],
   es: ['amazon', 'casadellibro'], pt: ['amazon', 'wook', 'estante'], ru: ['ozon', 'labirint', 'amazon'], de: ['amazon', 'thalia'], fr: ['amazon', 'fnac'], it: ['amazon', 'ibs'] };
@@ -16958,6 +17010,21 @@ function affAmazon(L) {
     ch: { fr: 'amazon.fr', it: 'amazon.it' }[nl] || 'amazon.de', be: nl === 'nl' ? 'amazon.nl' : 'amazon.fr', se: 'amazon.se', jp: 'amazon.co.jp', sg: 'amazon.sg' };
   // 자기 매장이 없는 유럽 나라는 배송되는 가까운 유럽 매장으로
   'dk fi no is cz sk hu ro bg gr si hr lt lv ee cy mt li'.split(' ').forEach(function (c) { BY[c] = 'amazon.de'; });
+  // 사는 나라는 브라우저 언어보다 기기 시간대가 더 잘 맞는다(호주에 사는 한국어 사용자 = ko-KR + Australia/Melbourne → 호주 매장, 운영자 2026-12-18).
+  // 시간대로 매장 나라를 알 수 있으면 그걸 먼저 쓴다. 기기 안에서만 읽고 어디에도 보내지 않는다.
+  var tzc = (function () {
+    var z = ''; try { z = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    if (/^Australia\//.test(z)) return 'au';
+    var T = { 'Pacific/Auckland': 'nz', 'Pacific/Chatham': 'nz', 'Europe/London': 'gb', 'Europe/Belfast': 'gb', 'Europe/Dublin': 'ie', 'Asia/Tokyo': 'jp', 'Asia/Singapore': 'sg', 'Asia/Kolkata': 'in', 'Asia/Calcutta': 'in',
+      'Europe/Berlin': 'de', 'Europe/Vienna': 'at', 'Europe/Zurich': 'ch', 'Europe/Paris': 'fr', 'Europe/Luxembourg': 'lu', 'Europe/Rome': 'it', 'Europe/Madrid': 'es', 'Europe/Lisbon': 'pt',
+      'Europe/Amsterdam': 'nl', 'Europe/Brussels': 'be', 'Europe/Warsaw': 'pl', 'Europe/Stockholm': 'se', 'America/Sao_Paulo': 'br', 'America/Mexico_City': 'mx', 'America/Monterrey': 'mx', 'America/Tijuana': 'mx', 'America/Cancun': 'mx',
+      'Pacific/Honolulu': 'us', 'America/Anchorage': 'us', 'America/Phoenix': 'us' };
+    if (T[z]) return T[z];
+    if (/^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Montreal)$/.test(z)) return 'ca';
+    if (/^America\/(New_York|Chicago|Denver|Los_Angeles|Detroit|Boise|Indiana\/|Kentucky\/)/.test(z)) return 'us';
+    return '';
+  })();
+  if (tzc && BY[tzc]) rg = tzc;
   var reg = rg ? [].concat(BY[rg] || 'amazon.com') : null;
   var def = { en: 'amazon.com', de: 'amazon.de', fr: 'amazon.fr', it: 'amazon.it', es: 'amazon.es', pt: 'amazon.com.br' }[L] || 'amazon.com';
   var cands = (reg || [def]).concat('amazon.com');
@@ -16968,11 +17035,14 @@ function affAmazon(L) {
   for (var i = 0; i < cands.length; i++) if (tag(cands[i])) return { host: cands[i], tag: tag(cands[i]) };
   return { host: cands[0], tag: '' };
 }
-function affLinks(q, L) {
+// 아마존 검색어는 매장 나라의 언어로(호주 매장에 한국어 제목을 넣으면 아무것도 안 나옴, 운영자 2026-12-18). 보이는 이름은 화면 언어 그대로.
+function affStoreLang(host) { return { 'amazon.de': 'de', 'amazon.fr': 'fr', 'amazon.it': 'it', 'amazon.es': 'es', 'amazon.com.mx': 'es', 'amazon.com.br': 'pt', 'amazon.co.jp': 'ja' }[host] || 'en'; }
+var AFF_BIBLE_Q = { en: 'ESV Bible', de: 'Lutherbibel 2017', fr: 'Bible Segond 21', it: 'Bibbia Nuova Riveduta', es: 'Biblia Reina Valera 1960', pt: 'Bíblia Almeida Revista e Atualizada', ja: '聖書 新共同訳' };
+function affLinks(q, L, aq) {
   var S = (CFG.aff && CFG.aff.shops) || {}, eq = encodeURIComponent(q);
   return AFF_SHOPS[L].map(function (id) {
     var url, name;
-    if (id === 'amazon') { var a = affAmazon(L); url = 'https://www.' + a.host + '/s?k=' + eq + (a.tag ? '&tag=' + encodeURIComponent(a.tag) : ''); name = 'Amazon'; }
+    if (id === 'amazon') { var a = affAmazon(L); url = 'https://www.' + a.host + '/s?k=' + encodeURIComponent(aq || q) + (a.tag ? '&tag=' + encodeURIComponent(a.tag) : ''); name = 'Amazon'; }
     else { var s = S[id]; if (!s || !s.on || !s.url) return ''; url = s.url.replace('{q}', eq); if (s.wrap) url = s.wrap.replace('{url}', encodeURIComponent(url)); name = s.name; }
     return '<a href="' + esc(url) + '" target="_blank" rel="sponsored noopener noreferrer">' + esc(name) + '</a>';
   }).filter(Boolean).slice(0, 3).join(' · ');
@@ -16995,14 +17065,16 @@ function renderBooks(viewId) {
   if (!tr && orig) tr = orig;
   var refs = (AFF_REF[g] || []).map(function (q) { if (/\{au\}/.test(q) && !au) return ''; if (/\{orig\}/.test(q) && !orig) return ''; return q.replace('{au}', au).replace('{orig}', orig); }).filter(function (q, i, a) { return q && q !== tr && a.indexOf(q) === i; });
   // 책 제목 자체가 첫 서점 링크. 서점이 더 있으면 제목 뒤에 작게 붙인다(같은 'Amazon' 글자를 줄마다 되풀이하지 않음).
-  function item(q, lg) {
-    var l = affLinks(q, L); if (!l) return '';
+  var SL = affStoreLang(affAmazon(L).host), Q = (typeof AFF_Q !== 'undefined' && AFF_Q[ch.workKey]) || {};
+  function item(q, lg, aq) {
+    var l = affLinks(q, L, aq); if (!l) return '';
     var as = l.split(' · '), first = as[0].replace(/>[^<]*<\/a>$/, ' lang="' + (lg || (/[\u3400-\u9fff]/.test(q) ? 'zh-Hant' : 'en')) + '">' + esc(q) + '</a>');
-    return first + (as.length > 1 ? ' <span class="sj-bk-more">(' + as.slice(1).join(', ') + ')</span>' : '');
+    return '<span class="sj-bk-it">' + first + (as.length > 1 ? ' <span class="sj-bk-more">(' + as.slice(1).join(', ') + ')</span>' : '') + '</span>';
   }
-  var h = '', row = function (label, items) { items = items.filter(Boolean); return items.length ? '<p class="sj-bk-row"><b>' + esc(affT(label)) + '</b> ' + items.join('<span class="sj-bk-sep"> · </span>') + '</p>' : ''; };
-  if (tr) h += row('번역으로 읽기', [item(tr, L)]);
-  if (refs.length) h += row('원문 공부용', refs.map(function (q) { return item(q); }));
+  var h = '', row = function (label, items) { items = items.filter(Boolean); return items.length ? '<p class="sj-bk-row"><b>' + esc(affT(label)) + '</b> ' + items.join('') + '</p>' : ''; };   // 책마다 한 줄
+  var trQ = !p[1] ? (AFF_BIBLE_Q[SL] || AFF_BIBLE_Q.en) : (Q[SL] || Q.en || tr);
+  if (tr) h += row('번역으로 읽기', [item(tr, L, trQ)]);
+  if (refs.length) h += row('원문 공부용', refs.map(function (q) { return item(q, '', (orig && q === orig && SL !== 'ja' && Q.orig) || q); }));
   el.innerHTML = h;
   box.querySelector('h3').textContent = affT('이 작품 책으로 읽기');
   var cv = (window.__COVERS || {})[typeof SJ_shelfOfView === 'function' ? SJ_shelfOfView(viewId) : ''], im = box.querySelector('.sj-books-h img');

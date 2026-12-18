@@ -161,7 +161,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 - **앱 화면 문구(버튼·안내·메뉴)**: `node scripts/i18n_harvest.mjs` → 빠진 키를 `i18n/<언어>.json` 9개에 채움 → `node scripts/i18n_build.mjs`(빠진 키 0 확인). 번역은 짧게 — 메뉴 글자가 길면 휴대폰 머리말이 넘친다(프랑스어 "Aller à la Bibliothèque" 때문에 ⋯ 메뉴가 잘린 적 있음).
 - **정책 페이지 문구**: 한국어 원본 수정 → `node scripts/i18n_harvest_pages.mjs` → 바뀐 문단을 `i18n/pages/<언어>.json` 9개에 채움. 브라우저 스크립트가 쓰는 낱말(예: '퍼블릭 도메인')은 앱 사전 `i18n/<언어>.json` 에도 있어야 한다. 정책 페이지 머리말·꼬리말·글꼴은 6개가 같아야 하며 스타일은 `policy.css` 에서만 고친다(인라인 `<style>` 금지).
 - **표지**: 위키미디어 공용 **Public domain·CC0만**. 노출이 많은 그림 금지(복음주의 개신교 서비스 — 예: 모로 「아가」 교체함). 한 화가에 몰리지 않게(티소 21권 몰림이 문제였음), 너무 어두운 그림 피함. 넣은 뒤 `node scripts/i18n_harvest_pages.mjs` 로 `keys-covers.json` 을 다시 만들고 작품명·그림 제목·화가·연대·소장처를 9개 언어에 채움. 두 책이 같은 이미지 파일을 가리키지 않는지 확인.
-- **작품·권 추가**: CLAUDE.md §2단계 등록 → `node scripts/dump_catalog.mjs` → `data/catalog.json` 커밋. 표지·about 출처 표 행(+번역)·작품명 번역(9개 언어)을 같이 넣는다.
+- **작품·권 추가**: CLAUDE.md §2단계 등록 → `node scripts/dump_catalog.mjs` → `data/catalog.json` 커밋. 표지·about 출처 표 행(+번역)·작품명 번역(9개 언어)을 같이 넣는다. 아마존 검색어 표는 `node scripts/build_aff_q.mjs`(매장 나라 언어로 검색, shell.html 의 AFF_Q 를 다시 씀).
 - **CSS·레이아웃**: 10개 언어 × 폭 320·360·390에서 `document.documentElement.scrollWidth` 가 폭을 넘지 않는지 ui-shot 으로 잰다(프랑스어·독일어·영어가 가장 김). 정책 페이지도 휴대폰에서 표가 세로로 쌓이는지 본다.
 - **shell.html 의 주소·`<head>`·언어 처리**: 정적 장 페이지 부팅을 확인 — `/iliad/1/` 와 `/en/iliad/1/` 를 로컬 서버로 열어 ① 같은 주소에 앱 읽기 화면 ② canonical·hreflang 이 정적 페이지 것 ③ 다른 화면으로 가면 `shell.html?lang=…` ④ 페이지 오류 없음. 앱의 상대 경로(`data/` `i18n/` `img/`)는 정적 페이지가 넣는 `<base>` 기준으로 풀린다.
 - **용어**: 한국어 용어를 바꾸면 shell.html·`build_seo_pages.mjs`(LANG_ORDER·hanKr 등)·`dump_catalog.mjs`·`data/catalog.json`·9개 사전의 **키 이름**까지 같이 바꾼다(키가 바뀌면 번역이 끊긴다).
