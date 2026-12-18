@@ -16318,6 +16318,7 @@ function SJ_lemmaPP(box, lang, mk, w) {
     };
     ins.forEach(function (x) { x.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(save, 400); }); x.addEventListener('blur', save); });
     ppIns = ins;
+    SJ_foldField(extra, wrap, function () { var v = ins.map(function (x) { return x.value.trim(); }); return v.some(Boolean) ? v.map(function (x) { return x || '–'; }).join(' – ').replace(/(\s–\s–)+$/, '') : ''; }, lang);
     if (lemTa) ins[0].addEventListener('input', function () { if (!extra.hidden && lemTa.value !== ins[0].value) { lemTa.value = ins[0].value; lemTa.dispatchEvent(new Event('input')); } });   // 주요형 첫 칸 = 원형(동사는 원형 칸을 따로 안 보인다)
   } else if (lang === 'hbo') {
     extra = document.createElement('label'); extra.className = 'sj-pf sj-pf-pp';
@@ -16573,6 +16574,29 @@ function SJ_gramPick(box, lang) {
   if (parseTa) parseTa.addEventListener('input', function (e) { if (e.isTrusted) draw(); });
   draw();
   if (parseRow) parseRow.classList.add('sj-pf-par');
+  if (parseRow && parBox) SJ_foldField(parseRow, parBox, function () { return parBox.hidden ? '' : parseTa.value.trim(); }, '', parseTa);
+}
+/* 여러 칸 입력(주요형·형태 분석)을 품사처럼 접고 펴기 (2026-12-18 운영자: "principal part도 쓰고 나면 위의 품사처럼 접히던지")
+   값이 있고 초점이 칸 밖으로 나가면 AI 화면처럼 글 한 줄로, 그 글을 누르면 다시 칸이 펼쳐진다. 저장은 원래 칸이 그대로 한다 */
+function SJ_foldField(row, body, text, lang, alsoHide) {
+  if (!row || !body || row.__fold) return; row.__fold = 1;
+  var sum = document.createElement('button'); sum.type = 'button'; sum.className = 'sj-fold-sum'; sum.setAttribute('data-noi18n', '');
+  if (lang) sum.lang = lang;
+  sum.setAttribute('aria-expanded', 'false');
+  body.insertAdjacentElement('beforebegin', sum);
+  var open = true;
+  function set(o) {
+    var t = text();
+    open = o || !t;
+    sum.hidden = open; sum.textContent = t;
+    body.classList.toggle('sj-fold-hide', !open);
+    if (alsoHide) alsoHide.classList.toggle('sj-fold-hide', !open);
+  }
+  sum.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); set(true); var f = body.querySelector('input,.sj-chip.on,.sj-chip'); if (f) f.focus(); });
+  function away(e) { if (open && row.isConnected && !row.contains(e.target) && !row.closest('[hidden]')) set(false); }
+  document.addEventListener('pointerdown', away, true);
+  if (!alsoHide) row.addEventListener('focusout', function (e) { if (!e.relatedTarget || !row.contains(e.relatedTarget)) setTimeout(function () { if (!row.contains(document.activeElement)) set(false); }, 0); });
+  set(false);
 }
 /* 글이 늘면 칸도 같이 커짐 (스크롤 없이). 숨은 패널에선 높이가 0 이라 보일 때 다시 잰다 */
 function SJ_autoGrow(ta) {
@@ -18583,7 +18607,13 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   }, true);
   function all() { document.querySelectorAll(".controls-row").forEach(wrap); }
   var mo = new MutationObserver(function (ms) { var rows = new Set(); ms.forEach(function (m) { if (m.target.classList && m.target.classList.contains("controls-row")) rows.add(m.target); }); rows.forEach(wrap); });
-  function start() { all(); document.querySelectorAll(".controls-row").forEach(function (r) { mo.observe(r, { childList: true }); }); }
+  function hook(r) { if (r.__ctlHooked) return; r.__ctlHooked = 1; wrap(r); mo.observe(r, { childList: true }); }
+  function start() { document.querySelectorAll(".controls-row").forEach(hook); }
+  /* 일리아스 몇 권처럼 처음부터 있는 화면만 감싸고, 나중에 틀로 만드는 다른 작품 화면은 빠져 '← 서재' 가 없었다 (운영자 2026-12-18).
+     화면을 열 때마다 아직 안 감싼 컨트롤 줄을 감싼다 */
+  var _sv = window.showView;
+  if (typeof _sv === "function" && !_sv.__ctl) { window.showView = function () { var r = _sv.apply(this, arguments); try { start(); } catch (e) {} return r; }; window.showView.__ctl = 1; }
+  new MutationObserver(function () { var v = document.querySelector(".view.active"); if (v) v.querySelectorAll(".controls-row").forEach(hook); }).observe(document.body || document.documentElement, { childList: true });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   window.addEventListener("resize", function () { document.querySelectorAll(".ctl-scroll").forEach(edge); });
 
@@ -18941,6 +18971,12 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 @supports (field-sizing:content){.sj-panel .sj-ai-view textarea.sj-fmemo{field-sizing:content;width:auto;min-width:12em;max-width:100%}}
 .sj-panel .sj-ai-view .sj-fmemo::placeholder{opacity:.4}
 .sj-pos-pill.pos-tag{border:0;font-family:var(--sans);cursor:pointer;margin:0}
+.sj-fold-hide{display:none!important}
+.sj-panel .sj-fold-sum{display:block;max-width:100%;text-align:start;background:none;border:0;padding:0;margin:0;font:15px/1.5 "Gentium Plus","GFS Didot","Noto Serif",serif;color:var(--text-main);cursor:pointer;overflow-wrap:anywhere}
+.sj-panel .sj-fold-sum:not([lang]){font-family:var(--sans);font-size:14px}
+.sj-panel .sj-fold-sum:hover{color:var(--uv-lapis,var(--accent))}
+.sj-panel .sj-fold-sum:focus-visible{outline:2px solid var(--uv-lapis,var(--accent));outline-offset:2px}
+.sj-fold-sum[hidden]{display:none!important}
 .sj-panel .sj-ai-view+.sj-mine-view+.field-label{margin-top:16px}
 .sj-panel .sj-plain .sj-pf-par>.sj-chips{margin-top:1px}
 .sj-pos-pill.pos-tag:hover{filter:brightness(.96)}
