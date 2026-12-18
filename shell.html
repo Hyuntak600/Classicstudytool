@@ -16249,10 +16249,13 @@ var TL_GRM = { ')': '\u0313', '(': '\u0314', '/': '\u0301', '\\': '\u0300', '=':
 var TL_RANK = { '\u0308': 0, '\u0313': 1, '\u0314': 1, '\u0301': 2, '\u0300': 2, '\u0342': 2, '\u0345': 3 };
 var TL_HE = { a: 'א', "'": 'א', b: 'ב', v: 'ב', g: 'ג', d: 'ד', h: 'ה', w: 'ו', z: 'ז', x: 'ח', H: 'ח', T: 'ט', y: 'י', k: 'כ', l: 'ל', m: 'מ', n: 'נ', s: 'ס', e: 'ע', '`': 'ע', p: 'פ', f: 'פ', c: 'צ', C: 'צ', q: 'ק', r: 'ר', S: 'ש', $: 'ש', t: 'ת' };   // 발음식(기본, 운영자 2026-12-18): 소리 나는 대로. 학술 음역(ʾ b g d h w z ḥ ṭ y k l m n s ʿ p ṣ q r š t)을 보고 직접 짬
 var TL_HE_IL = { t: 'א', c: 'ב', d: 'ג', s: 'ד', v: 'ה', u: 'ו', z: 'ז', j: 'ח', y: 'ט', h: 'י', f: 'כ', l: 'ך', k: 'ל', n: 'מ', o: 'ם', b: 'נ', i: 'ן', x: 'ס', g: 'ע', p: 'פ', ';': 'ף', m: 'צ', '.': 'ץ', e: 'ק', r: 'ר', a: 'ש', ',': 'ת' };   // 이스라엘 표준 자판(고를 때만). 끝 글자꼴은 자판 그대로
+var TL_HEM = { '_': '\u05B7', A: '\u05B8', '3': '\u05B6', '2': '\u05B5', i: '\u05B4', o: '\u05B9', u: '\u05BB', ':': '\u05B0', '.': '\u05BC', '>': '\u05C1', '<': '\u05C2' };   // 니쿠드(운영자 2026-12-18): 자음 뒤에 친다. _ 파타흐(가로줄), A 카메츠, 3 세골(점 셋), 2 체레(점 둘), i 히렉, o 홀람, u 쿠부츠, : 셰바(점 둘 세로), . 다게쉬(w. = 슈렉), > 쉰 점, < 신 점
+var TL_HE_HATAF = { '\u05B7': '\u05B2', '\u05B8': '\u05B3', '\u05B6': '\u05B1' };   // 셰바 뒤에 _ A 3 → 하테프 모음
+function heCcc(c) { return c === '\u05BC' ? 0 : (c === '\u05C1' || c === '\u05C2') ? 1 : 2; }   // 글자 뒤 부호 순서: 다게쉬 → 쉰·신 점 → 모음
 function heLay() { try { return localStorage.getItem('sjHeLayout') === 'il' ? 'il' : 'ph'; } catch (e) { return 'ph'; } }
 var TL_HE_FIN = { 'כ': 'ך', 'מ': 'ם', 'נ': 'ן', 'פ': 'ף', 'צ': 'ץ' }, TL_HE_MID = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
 var TL_LA = { a: 'ā', e: 'ē', i: 'ī', o: 'ō', u: 'ū', y: 'ȳ', A: 'Ā', E: 'Ē', I: 'Ī', O: 'Ō', U: 'Ū', Y: 'Ȳ' };
-var TL_HINT = { grc: 'a→α  h→η  w→ω  q→θ  c→ξ  y→ψ  x→χ  f→φ   ) ( / \\ = | +', la: 'a_ → ā', hbo: 'a \'→א  b v→ב  g→ג  d→ד  h→ה  w→ו  z→ז  x H→ח  T→ט  y→י  k→כ  l→ל  m→מ  n→נ  s→ס  e `→ע  p f→פ  c C→צ  q→ק  r→ר  S $→ש  t→ת' };
+var TL_HINT = { grc: 'a→α  h→η  w→ω  q→θ  c→ξ  y→ψ  x→χ  f→φ   ) ( / \\ = | +', la: 'a_ → ā', hbo: 'a \'→א  b v→ב  g→ג  d→ד  h→ה  w→ו  z→ז  x H→ח  T→ט  y→י  k→כ  l→ל  m→מ  n→נ  s→ס  e `→ע  p f→פ  c C→צ  q→ק  r→ר  S $→ש  t→ת   ·   _ ◌ַ  A ◌ָ  3 ◌ֶ  2 ◌ֵ  i ◌ִ  o ◌ֹ  u ◌ֻ  : ◌ְ  :_ ◌ֲ  :A ◌ֳ  :3 ◌ֱ  . ◌ּ  > שׁ  < שׂ' };
 var GR_LET = /[\u0370-\u03ff\u1f00-\u1fff]/;
 function tlMark(ch, m) {   // 글자 하나에 부호를 더한다. 같은 자리(숨표끼리·악센트끼리)는 바꿔 끼우고, 표준 순서로 다시 합친다
   var d = ch.normalize('NFD'), base = d[0], ms = d.slice(1).split('').filter(function (x) { return TL_RANK[x] !== TL_RANK[m]; });
@@ -16272,8 +16275,16 @@ function SJ_translit(lang, t) {
   }
   if (lang === 'hbo') {
     if (heLay() === 'il') { for (i = 0; i < t.length; i++) { ch = t[i]; out += TL_HE_IL[ch] || ch; } return out; }
-    for (i = 0; i < t.length; i++) { ch = t[i]; out += TL_HE[ch] || ch; }
-    return out.replace(/[כמנפצ](?![\u05d0-\u05ea\u0591-\u05c7])/g, function (c) { return TL_HE_FIN[c]; }).replace(/[ךםןףץ](?=[\u05d0-\u05ea])/g, function (c) { return TL_HE_MID[c]; });
+    for (i = 0; i < t.length; i++) {
+      ch = t[i]; var lastH = out.slice(-1), mk = TL_HEM[ch];
+      if (mk && (mk === '\u05C1' || mk === '\u05C2') && (out.match(/([\u05d0-\u05ea])[\u05b0-\u05c2]*$/) || [])[1] !== 'ש') mk = null;   // 쉰·신 점은 ש 위에만
+      if (mk && /[\u05d0-\u05ea\u05b0-\u05c2]/.test(lastH)) {
+        if (TL_HE_HATAF[mk] && lastH === '\u05B0') out = out.slice(0, -1) + TL_HE_HATAF[mk];
+        else if (out.slice(-1) !== mk) out += mk;
+      } else out += TL_HE[ch] || ch;
+    }
+    out = out.replace(/[\u05d0-\u05ea][\u05b0-\u05c2]+/g, function (m) { return m[0] + m.slice(1).split('').sort(function (x, y) { return heCcc(x) - heCcc(y); }).join(''); });
+    return out.replace(/[כמנפצ](?=[\u0591-\u05c7]*(?![\u05d0-\u05ea\u0591-\u05c7]))/g, function (c) { return TL_HE_FIN[c]; }).replace(/[ךםןףץ](?=[\u0591-\u05c7]*[\u05d0-\u05ea])/g, function (c) { return TL_HE_MID[c]; });
   }
   if (lang === 'la') return t.replace(/([aeiouyAEIOUY])_/g, function (_, v) { return TL_LA[v]; });
   return t;
