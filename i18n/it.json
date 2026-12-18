@@ -2424,4 +2424,17 @@
 "서재":"Biblioteca",
 "서재로":"Torna alla biblioteca",
 "오늘 복습":"Ripasso di oggi",
-"백업 · 저장 공간":"Backup · Spazio"}
+"백업 · 저장 공간":"Backup · Spazio",
+"맞음":"Giusto",
+"거의 맞음":"Quasi",
+"틀림":"Sbagliato",
+"정답":"Risposta",
+"모르겠어요":"Non lo so",
+"원어 → 뜻":"Parola → significato",
+"뜻 → 원어":"Significato → parola",
+"이전":"Precedente",
+"오늘 다시 나와요":"Torna oggi",
+"맞음 {0} · 거의 맞음 {1} · 틀림 {2}":"Giuste {0} · Quasi {1} · Sbagliate {2}",
+"철자가 조금 달라요":"Grafia leggermente diversa",
+"오타가 있어요":"Piccolo refuso",
+"뜻이 일부만 맞아요":"In parte giusto"}

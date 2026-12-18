@@ -19072,6 +19072,232 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 </script>
+<style id="sj-flash2-css">
+/* 카드 연습 다시 짜기(운영자 2026-12-18): 입력 → 자동 채점 → 복습 점수 */
+.fc{display:flex;flex-direction:column;align-items:center;text-align:center}
+.fc-top{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin:-14px 0 22px;font:12px var(--sans);color:var(--text-faint)}
+.fc-prog{font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.fc-dir{border:0;border-bottom:1px dashed var(--border);background:none;padding:2px 0;font:inherit;color:var(--text-sub);cursor:pointer}
+.fc-dir:hover{color:var(--text-main)}
+.fc-main{font-family:var(--serif);font-size:30px;line-height:1.35;color:var(--text-main);margin:0 0 6px;overflow-wrap:anywhere}
+.fc-main.m{font-size:20px;font-family:var(--sans)}
+.fc-ref{font:11px var(--sans);color:var(--text-faint);letter-spacing:.03em;margin:0 0 24px}
+.fc .sj-pf.fc-kbd{display:flex;align-items:flex-end;gap:6px;width:100%;max-width:300px;margin:0 auto}
+.fc .sj-pf.fc-kbd .sj-pf-l{padding:0 0 6px;order:2}
+.fc-in{flex:1;min-width:0;min-height:40px;border:0;border-bottom:1.5px solid var(--accent);background:transparent;color:var(--text-main);font:18px var(--serif);text-align:center;padding:0 4px;border-radius:0}
+.fc-in:focus{outline:0;border-bottom-width:2px}
+.fc-in[readonly]{border-bottom-color:var(--border)}
+.fc-sub{display:flex;gap:18px;justify-content:center;margin:14px 0 0;font:13px var(--sans)}
+.fc-lnk{border:0;background:none;padding:6px 2px;font:inherit;color:var(--text-sub);cursor:pointer}
+.fc-lnk:hover{color:var(--text-main)}
+.fc-go{border:0;border-bottom:2px solid var(--accent);background:none;padding:6px 2px;font:600 14px var(--sans);color:var(--text-main);cursor:pointer}
+.fc-res{width:100%;margin:18px 0 0;padding:14px 0 0;border-top:1px solid var(--border-soft)}
+.fc-res[hidden],.fc-sub[hidden]{display:none}
+.fc-v{font:600 14px var(--sans);margin:0 0 6px}
+.fc-v.ok{color:#2f6f47}.fc-v.part{color:#9a6a12}.fc-v.no{color:#b54a3c}
+.fc-v small{font-weight:400;color:var(--text-sub);margin-left:6px}
+.fc-a{font:17px/1.45 var(--serif);color:var(--text-main);margin:0 0 6px;overflow-wrap:anywhere}
+.fc-x{font:12.5px/1.5 var(--sans);color:var(--text-sub);margin:0;overflow-wrap:anywhere}
+.fc-x b{font-weight:500;color:var(--text-faint);margin-right:4px}
+.fc-due{font:12px var(--sans);color:var(--text-faint);margin:8px 0 0}
+.fc-nav{display:flex;justify-content:space-between;width:100%;margin:22px 0 -8px}
+.fc-ar{width:36px;height:36px;border:0;background:none;color:var(--text-faint);font-size:18px;cursor:pointer;border-radius:50%}
+.fc-ar:hover:not(:disabled){color:var(--text-main);background:var(--bg-alt)}
+.fc-ar:disabled{opacity:.3;cursor:default}
+@media (max-width:480px){.fc-main{font-size:26px}.fc-main.m{font-size:18px}}
+</style>
+<script id="sj-flash2-js">
+/* 카드 연습 다시 짜기(운영자 2026-12-18): 스스로 '알았어요'를 누르던 것을 없애고, 답을 입력하면 앱이 채점한다.
+   채점: 악센트·숨표·장음 표시·니쿠드·대소문자는 무시, 뜻은 여러 뜻 중 하나·어간(노래=노래하다)이면 맞음, 작은 오타는 '거의 맞음'.
+   복습: 단어·방향마다 SM-2 식 점수(쉬움 정도 ef, 간격 iv일)를 두고 다음 복습 날짜를 정한다(vocabSrs 에 더해 저장, 예전 칸 b 도 같이 맞춘다) */
+(function () {
+  if (typeof openVocabFlashModal !== 'function') return;
+  var T = function (s) { return window.SJ_t ? SJ_t(s) : s; };
+  var F = function () { return SJ_f.apply(null, arguments); };
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return escHtml(String(s == null ? '' : s)); };
+
+  /* ---------- 채점 ---------- */
+  function lev(a, b) {
+    if (a === b) return 0; if (!a.length) return b.length; if (!b.length) return a.length;
+    var p = [], i, j; for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) { var q = [i]; for (j = 1; j <= b.length; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = q; }
+    return p[b.length];
+  }
+  function nG(s, lang) {
+    var x = normalizeForCompare(String(s || '')).replace(/ς/g, 'σ').replace(/ך/g, 'כ').replace(/ם/g, 'מ').replace(/ן/g, 'נ').replace(/ף/g, 'פ').replace(/ץ/g, 'צ');
+    if (lang === 'la') x = x.replace(/j/g, 'i').replace(/v/g, 'u');
+    return x;
+  }
+  var ART = /^\s*(to|the|a|an)\s+/i;
+  function lim(n) { return n >= 10 ? 2 : n >= 4 ? 1 : 0; }
+  function gradeWord(v, item, lang) {
+    var t = nG(v, lang); if (!t) return { s: 0 };
+    var targets = [item.g].concat(item.lemma ? String(item.lemma).split(/[,\u2013\u2014]/).slice(0, 1) : []).map(function (x) { return nG(x, lang); }).filter(Boolean);
+    if (targets.indexOf(t) >= 0) return { s: 1 };
+    for (var i = 0; i < targets.length; i++) if (lev(t, targets[i]) <= lim(targets[i].length)) return { s: 0.5, why: '철자가 조금 달라요' };
+    return { s: 0 };
+  }
+  function gradeMean(v, ans) {
+    var mm = window.SJ_vocabMeanMatch;
+    if (mm ? mm(v, ans) : answerTokensMatch(v, ans)) return { s: 1 };
+    var t = normalizeForCompare(v.replace(ART, '')); if (!t) return { s: 0 };
+    var toks = String(ans).split(/[,\/;()·、，\u2013\u2014]+/).map(function (x) { return normalizeForCompare(x.replace(ART, '')); }).filter(Boolean);
+    if (toks.indexOf(t) >= 0) return { s: 1 };
+    for (var i = 0; i < toks.length; i++) if (lev(t, toks[i]) <= lim(toks[i].length)) return { s: 0.5, why: '오타가 있어요' };
+    for (i = 0; i < toks.length; i++) { var a = toks[i]; if (t.length >= 2 && a.length >= 2 && (a.indexOf(t) >= 0 || t.indexOf(a) >= 0) && Math.min(a.length, t.length) / Math.max(a.length, t.length) >= 0.5) return { s: 0.5, why: '뜻이 일부만 맞아요' }; }
+    return { s: 0 };
+  }
+  // side: 'g' = 원어를 입력, 'm' = 뜻을 입력. 돌려주는 값 { s: 1 | 0.5 | 0, why }
+  window.SJ_gradeVocab = function (typed, item, side, lang) { var v = String(typed || '').trim(); if (!v) return { s: 0 }; return side === 'g' ? gradeWord(v, item, lang) : gradeMean(v, glossFullText(item)); };
+
+  /* ---------- 복습 점수 (SM-2 식) ---------- */
+  function boxOf(iv) { var b = 0; for (var i = 0; i < SRS_DAYS.length; i++) if (SRS_DAYS[i] <= iv) b = i; return b; }
+  // q: 5 맞음 · 3 거의 맞음 · 1 틀림 · 0 모르겠어요
+  window.rateSrsQ = function (workKey, book, item, dir, q) {
+    var d = loadSrs(); if (!d[workKey]) d[workKey] = {}; if (!d[workKey][book]) d[workKey][book] = {};
+    var key = vocabMemKey(item), e = d[workKey][book][key] = d[workKey][book][key] || {};
+    var fresh = !e[dir], cur = e[dir] || { b: 0, m: 0 }, now = Date.now(), top = SRS_DAYS.length - 1;
+    if (cur.ef == null) { cur.ef = 2.5; cur.iv = SRS_DAYS[cur.b || 0]; cur.n = cur.b || 0; }   // 예전 칸 기록 → 점수로 옮긴다
+    var due = fresh || !cur.due || cur.due <= now;
+    if (q < 3) { cur.n = 0; cur.iv = 0; cur.ef = Math.max(1.3, cur.ef - 0.2); cur.m = (cur.m || 0) + 1; cur.due = now; }
+    else if (due) {   // 아직 때가 안 된 단어를 맞혀도 간격은 그대로(같은 날 여러 번 맞혀 '외움'이 되지 않게)
+      cur.n = (cur.n || 0) + 1;
+      var iv = cur.n === 1 ? 1 : cur.n === 2 ? 3 : Math.round(Math.max(1, cur.iv || 1) * cur.ef);
+      if (q === 3 && cur.n > 2) iv = Math.max(cur.iv || 1, Math.round((cur.iv || 1) * 1.2));
+      cur.ef = Math.min(3, Math.max(1.3, cur.ef + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02))));
+      cur.iv = Math.min(365, iv); cur.due = now + cur.iv * 86400000;
+    }
+    cur.b = boxOf(cur.iv || 0); cur.q = q; cur.t = now; e[dir] = cur;
+    try { localStorage.setItem('vocabSrs', JSON.stringify(d)); } catch (err) { lsFailWarn(); }
+    var was = getVocabMemDirs(workKey, book, item)[dir];   // 간격이 30일을 넘으면 외움, 틀리면 외움 해제
+    if (q >= 3 && cur.b === top && !was) setVocabMemDir(workKey, book, item, dir, true, true);
+    else if (q < 3 && was) setVocabMemDir(workKey, book, item, dir, false, true);
+    logStudy(q >= 3);
+    return cur;
+  };
+  window.rateSrs = rateSrs = function (workKey, book, item, dir, know) { window.rateSrsQ(workKey, book, item, dir, know ? 4 : 1); };
+  var oldFromMem = srsFromMem;
+  window.srsFromMem = srsFromMem = function (workKey, book, item, dir, value) {
+    oldFromMem(workKey, book, item, dir, value);
+    var d = loadSrs(), e = d[workKey] && d[workKey][book] && d[workKey][book][vocabMemKey(item)], c = e && e[dir]; if (!c) return;
+    c.iv = SRS_DAYS[c.b || 0]; if (c.ef == null) c.ef = 2.5; c.n = c.b || 0;
+    try { localStorage.setItem('vocabSrs', JSON.stringify(d)); } catch (err) {}
+  };
+
+  /* ---------- 카드 ---------- */
+  var body = null, kbdLang = '', fields = [], autoT = 0;
+  function build() {
+    if (body) return;
+    body = document.createElement('div'); body.className = 'fc'; body.id = 'fcBody';
+    body.innerHTML = '<div class="fc-top"><span class="fc-prog" id="fcProg"></span><span aria-hidden="true">·</span><button type="button" class="fc-dir" id="fcDir"></button></div>'
+      + '<p class="fc-main" id="fcMain"></p><p class="fc-ref" id="fcRef"></p>'
+      + '<span class="sj-pf fc-kbd" id="fcKbd"><span class="sj-pf-l"></span></span>'
+      + '<div class="fc-sub" id="fcSub"><button type="button" class="fc-go" id="fcCheck"></button><button type="button" class="fc-lnk" id="fcSkip"></button></div>'
+      + '<div class="fc-res" id="fcRes" hidden><p class="fc-v" id="fcV"></p><p class="fc-a" id="fcA"></p><div id="fcX"></div><p class="fc-due" id="fcDue"></p>'
+      + '<div class="fc-sub"><button type="button" class="fc-go" id="fcNext"></button></div></div>'
+      + '<div class="fc-nav"><button type="button" class="fc-ar" id="fcPrev" aria-label="">←</button><button type="button" class="fc-ar" id="fcFwd" aria-label="">→</button></div>';
+    var card = document.querySelector('.vocab-flash-modal-card'); card.insertBefore(body, $('vocabFlashModalDone'));
+    $('fcCheck').onclick = function () { check(false); };
+    $('fcSkip').onclick = function () { check(true); };
+    $('fcNext').onclick = next;
+    $('fcPrev').onclick = function () { go(-1); };
+    $('fcFwd').onclick = function () { go(1); };
+    $('fcDir').onclick = function () { var s = currentFlashSession; if (!s) return; s.direction = s.direction === 'g2k' ? 'k2g' : 'g2k'; try { localStorage.setItem('sjFcDir', s.direction); } catch (e) {} render(); };
+  }
+  function input(rtl) {
+    var box = $('fcKbd'), old = box.querySelector('.fc-in'), inp = document.createElement('input');
+    inp.className = 'fc-in'; inp.setAttribute('enterkeyhint', 'done'); inp.autocomplete = 'off'; if (rtl) inp.dir = 'rtl';
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); if (inp.readOnly) next(); else check(false); } });
+    if (old) box.replaceChild(inp, old); else box.insertBefore(inp, box.firstChild);
+    return inp;
+  }
+  function render() {
+    var s = currentFlashSession; if (!s) return; build(); clearTimeout(autoT);
+    $('vocabFlashModalBody').style.display = 'none';
+    if (s.index >= s.list.length) {
+      body.style.display = 'none';
+      var lab = document.querySelector('#vocabFlashModalDone .quiz-result-label');
+      if (lab) lab.textContent = (s.known || s.part || s.missed) ? F('맞음 {0} · 거의 맞음 {1} · 틀림 {2}', s.known, s.part || 0, s.missed) : T('모든 단어를 다 살펴봤어요.');
+      $('vocabFlashModalDone').classList.add('show'); return;
+    }
+    body.style.display = ''; $('vocabFlashModalDone').classList.remove('show');
+    var item = s.list[s.index];
+    if (item._wk !== undefined && (item._wk !== s.workKey || item._bk !== s.book)) { s.workKey = item._wk; s.book = item._bk; }
+    var lang = SJ_workLang(s.workKey), g2k = s.direction === 'g2k', rtl = lang === 'hbo';
+    $('fcProg').textContent = (s.index + 1) + ' / ' + s.list.length;
+    $('fcDir').textContent = T(g2k ? '원어 → 뜻' : '뜻 → 원어');
+    var m = $('fcMain'); m.textContent = g2k ? item.g : glossFullText(item); m.classList.toggle('m', !g2k); m.dir = g2k && rtl ? 'rtl' : 'auto';
+    $('fcRef').textContent = fmtRef(item.ref, s.workKey, s.book) + ' · ' + T(srsStatusText(s.workKey, s.book, item, s.direction));
+    var inp = input(!g2k && rtl); inp.placeholder = T(g2k ? '뜻 입력' : '원어 입력'); inp.setAttribute('aria-label', inp.placeholder);
+    fields[0] = inp;
+    if (!g2k && SJ_TL_HINT[lang]) {
+      SJ_translitField(inp, lang);
+      if (kbdLang !== lang) { $('fcKbd').querySelector('.sj-pf-l').innerHTML = ''; SJ_translitToggle($('fcKbd'), lang, fields); kbdLang = lang; }
+      $('fcKbd').querySelector('.sj-pf-l').hidden = false;
+    } else $('fcKbd').querySelector('.sj-pf-l').hidden = true;
+    $('fcCheck').textContent = T('확인'); $('fcSkip').textContent = T('모르겠어요'); $('fcNext').textContent = T(s.index === s.list.length - 1 ? '완료' : '다음 →');
+    $('fcPrev').disabled = s.index === 0; $('fcPrev').setAttribute('aria-label', T('이전')); $('fcFwd').setAttribute('aria-label', T('다음'));
+    var done = s.graded && s.graded[s.index];
+    if (done && done.dir === s.direction) { inp.value = done.v; show(done, item, s); }
+    else { $('fcRes').hidden = true; $('fcSub').hidden = false; inp.readOnly = false; setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) {} }, 30); }
+  }
+  function show(r, item, s) {
+    var inp = $('fcKbd').querySelector('.fc-in'); inp.readOnly = true;
+    $('fcSub').hidden = true; $('fcRes').hidden = false;
+    var v = $('fcV'); v.className = 'fc-v ' + (r.s === 1 ? 'ok' : r.s ? 'part' : 'no');
+    v.innerHTML = esc(T(r.s === 1 ? '맞음' : r.s ? '거의 맞음' : r.skip ? '정답' : '틀림')) + (r.why ? '<small>' + esc(T(r.why)) + '</small>' : '');
+    var g2k = r.dir === 'g2k', gloss = glossFullText(item);
+    $('fcA').textContent = g2k ? gloss : item.g; $('fcA').dir = !g2k && SJ_workLang(s.workKey) === 'hbo' ? 'rtl' : 'auto';
+    var x = '';
+    if (item.lemma && item.lemma !== item.g) x += '<p class="fc-x"><b>' + esc(T('원형')) + '</b>' + SJ_safeRich(item.lemma) + '</p>';
+    if (item.parse) x += '<p class="fc-x"><b>' + esc(T('문법 분석')) + '</b>' + SJ_safeRich(gramL(item.parse)) + '</p>';
+    if (item.principalParts) x += '<p class="fc-x"><b>' + esc(T('주요형')) + '</b>' + SJ_safeRich(gramL(item.principalParts)) + '</p>';
+    $('fcX').innerHTML = x;
+    $('fcDue').textContent = r.iv ? F('{0}일 뒤 복습', r.iv) : r.s ? '' : T('오늘 다시 나와요');
+    setTimeout(function () { try { $('fcNext').focus({ preventScroll: true }); } catch (e) {} }, 30);
+  }
+  function check(skip) {
+    var s = currentFlashSession; if (!s || s.index >= s.list.length) return;
+    var inp = $('fcKbd').querySelector('.fc-in'); if (inp.readOnly) return;
+    var item = s.list[s.index], lang = SJ_workLang(s.workKey), v = inp.value.trim();
+    if (!skip && !v) { inp.focus(); return; }
+    var r = skip ? { s: 0 } : window.SJ_gradeVocab(v, item, s.direction === 'g2k' ? 'm' : 'g', lang);
+    r.skip = skip; r.v = v; r.dir = s.direction;
+    var c = window.rateSrsQ(s.workKey, s.book, item, s.direction, skip ? 0 : r.s === 1 ? 5 : r.s ? 3 : 1);
+    r.iv = r.s ? c.iv : 0;
+    if (r.s === 1) s.known++; else if (r.s) s.part = (s.part || 0) + 1; else {
+      s.missed++; var k = vocabMemKey(item); if (!s.retry[k]) { s.retry[k] = 1; s.list.push(item); }
+      if (typeof window.SJ_noteWrong === 'function') window.SJ_noteWrong(s, item, r);
+    }
+    (s.graded = s.graded || {})[s.index] = r;
+    show(r, item, s);
+    $('fcProg').textContent = (s.index + 1) + ' / ' + s.list.length;
+    if (r.s === 1) autoT = setTimeout(next, 900);   // 맞으면 잠깐 보여 주고 넘어간다
+  }
+  function next() { var s = currentFlashSession; if (!s) return; clearTimeout(autoT); s.index++; render(); }
+  function go(d) { var s = currentFlashSession; if (!s) return; var n = s.index + d; if (n < 0 || n > s.list.length) return; clearTimeout(autoT); s.index = n; render(); }
+
+  var origOpen = openVocabFlashModal;
+  window.openVocabFlashModal = openVocabFlashModal = function (list, workKey, book, direction, displayList, home) {
+    if (!list || !list.length) return;
+    var dd = null; try { dd = localStorage.getItem('sjFcDir'); } catch (e) {}
+    origOpen(list, workKey, book, dd === 'k2g' || dd === 'g2k' ? dd : direction, displayList, home);
+    if (currentFlashSession) { currentFlashSession.part = 0; currentFlashSession.graded = {}; }
+  };
+  window.renderFlashModalCard = renderFlashModalCard = render;
+  $('vocabFlashModalRestartBtn').addEventListener('click', function () { var s = currentFlashSession; if (s) { s.part = 0; s.graded = {}; render(); } });
+  // 예전 단축키(1·2 = 몰랐어요/알았어요, 스페이스 = 답 보기·외움)는 막고 새 동작만 쓴다
+  window.addEventListener('keydown', function (e) {
+    if (!$('vocabFlashModalOverlay').classList.contains('show') || !body || body.style.display === 'none') return;
+    var inField = e.target && e.target.tagName === 'INPUT', inp = $('fcKbd').querySelector('.fc-in'), locked = inp && inp.readOnly;
+    if (e.key === 'Escape') return;   // 닫기는 예전 그대로
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { if (inField && !locked) return; e.preventDefault(); e.stopImmediatePropagation(); go(e.key === 'ArrowRight' ? 1 : -1); return; }
+    if (e.key === '1' || e.key === '2' || e.key === ' ' || e.code === 'Space') { if (inField && !locked) { e.stopImmediatePropagation(); return; } e.stopImmediatePropagation(); if ((e.key === ' ' || e.code === 'Space') && locked) { e.preventDefault(); next(); } return; }
+    if (e.key === 'Enter' && locked && !inField && e.target.tagName !== 'BUTTON') { e.preventDefault(); next(); }
+  }, true);
+})();
+</script>
 
 </body>
 </html>
