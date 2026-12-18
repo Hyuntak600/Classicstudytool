@@ -19,7 +19,7 @@ const SITE = (process.env.SITE_URL || '').replace(/\/+$/, '');
 
 // 공개할 것: 이 목록에 없는 파일은 올라가지 않는다
 const PAGES = ['shell.html', 'index.html', 'about.html', 'privacy.html', 'contact.html', 'terms.html', 'refund.html', 'security.html'];
-const FILES = ['manifest.json', 'favicon.ico', 'sw.js', 'classics_data_generation_prompt.md', 'policy.css'];   // policy.css: 정책 페이지 공통 스타일   // 규격 파일은 '정보 추가'가 불러 쓴다
+const FILES = ['manifest.json', 'favicon.ico', 'sw.js', 'classics_data_generation_prompt.md', 'policy.css', 'licenses/OpenCC-LICENSE.txt'];   // OpenCC 라이선스 전문: 간체·번체 검색표(data/zh-fold.js)가 Apache 2.0 이라 같이 올린다   // policy.css: 정책 페이지 공통 스타일   // 규격 파일은 '정보 추가'가 불러 쓴다
 const DIRS = [
   ['data', /\.(js|json)$/i, /(^|\/)\.|\.tmp\.js$|\/_search\.js$/],   // 원문 데이터. 숨김 파일(.cost-ledger 등)·임시 파일·로컬 검색 색인 제외(색인은 아래에서 새로 만든다)
   ['img', /\.(jpe?g|png|webp|svg|gif|ico|js)$/i, null],

@@ -2377,6 +2377,21 @@ html.sj-booted body::before,html.sj-booted body::after{content:none!important;di
   .qs-scope button[aria-pressed="true"] { background: var(--text-main); border-color: var(--text-main); color: var(--bg); }
   .qs-prog { margin-left: auto; font-size: 12px; color: var(--text-faint); white-space: nowrap; }
   .qs-empty { padding: 18px; font-size: 13px; color: var(--text-faint); text-align: center; }
+  .qs-empty b { display: block; font-weight: 600; color: var(--text-sub); margin-bottom: 4px; }
+  /* 검색 입력 자판(운영자 2026-12-18): 고르면 그 언어 작품만 찾고, 영문 자판으로 그 글자를 친다 */
+  .qs-in { position: relative; display: flex; align-items: center; gap: 2px; border-bottom: 0.5px solid var(--border); padding-right: 8px; }
+  .qs-in .qs-input { flex: 1; min-width: 0; border-bottom: 0; }
+  .qs-kb { display: flex; align-items: center; gap: 1px; flex: none; }
+  .qs-kb button { border: 0; background: transparent; color: var(--text-faint); font: 500 12px/1 var(--sans); min-width: 26px; height: 26px; padding: 0 6px; border-radius: 6px; cursor: pointer; }
+  .qs-kb button[lang] { font: 15px/1 "Gentium Plus", "Frank Ruhl Libre", "Noto Serif Hebrew", var(--serif); }
+  .qs-kb button:hover { color: var(--text-main); }
+  .qs-kb button[aria-pressed="true"] { color: var(--accent-dark, var(--accent)); background: var(--accent-light); }
+  .qs-kb .qs-kbi { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; padding: 0; color: var(--accent-dark, var(--accent)); opacity: .75; }
+  .qs-kb .qs-kbi[hidden] { display: none; }
+  .qs-kbtip { position: absolute; right: 8px; top: calc(100% + 4px); z-index: 5; padding: 7px 9px; background: var(--card-bg); border: 0.5px solid var(--border); border-radius: 8px; box-shadow: var(--shadow-lg); }
+  .qs-kbtip[hidden] { display: none; }
+  .qs-card { position: relative; overflow: visible; } .qs-list { border-radius: 0 0 14px 14px; }
+  @media (pointer: coarse) { .qs-kb button { min-width: 30px; height: 30px; } }
   .line-block { content-visibility: auto; contain-intrinsic-size: auto 280px; }
   /* 단어 패널이 접히고 펼쳐지는 동안(keepAnchored 보정 중)에는 브라우저 기본 스크롤 앵커링을 끈다 — 이중 보정으로 인한 화면 튐 방지 */
   html.keep-anchoring, html.keep-anchoring body, html.keep-anchoring .split-pane, html.keep-anchoring .study-view { overflow-anchor: none; }
@@ -4421,7 +4436,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 
 <div id="bgArt"><i></i></div>
 <div id="bgCap" tabindex="0" role="note" aria-label="배경 그림 정보"></div>
-<div id="qsOverlay" onpointerdown="this._bd=(event.target===this)" onclick="if(event.target===this&&this._bd)closeQuickSearch()"><div class="qs-card" role="dialog" aria-modal="true" aria-label="빠른 검색"><input class="qs-input" id="qsInput" aria-label="빠른 검색" placeholder="단어, 번역, 행 번호 검색 (예: 1.34)" autocomplete="off"><div class="qs-scope" id="qsScope" role="group" aria-label="검색 범위"><button type="button" data-s="work" aria-pressed="true" onclick="qsSetScope('work')">이 작품</button><button type="button" data-s="all" aria-pressed="false" onclick="qsSetScope('all')">전체</button><span class="qs-prog" id="qsProg" aria-live="polite"></span></div><div class="qs-list" id="qsList"></div></div></div>
+<div id="qsOverlay" onpointerdown="this._bd=(event.target===this)" onclick="if(event.target===this&&this._bd)closeQuickSearch()"><div class="qs-card" role="dialog" aria-modal="true" aria-label="빠른 검색"><div class="qs-in"><input class="qs-input" id="qsInput" dir="auto" aria-label="빠른 검색" placeholder="단어, 번역, 행 번호 검색 (예: 1.34)" autocomplete="off" autocapitalize="off" spellcheck="false"><span class="qs-kb" id="qsKb" role="group" aria-label="입력 자판"><button type="button" data-l="" aria-pressed="true" title="자동" onclick="qsSetKb('')">자동</button><button type="button" data-l="grc" lang="grc" aria-pressed="false" title="그리스어 자판" aria-label="그리스어 자판" onclick="qsSetKb('grc')">α</button><button type="button" data-l="hbo" lang="he" aria-pressed="false" title="히브리어 자판" aria-label="히브리어 자판" onclick="qsSetKb('hbo')">א</button><button type="button" data-l="la" lang="la" aria-pressed="false" title="라틴어 장음 자판" aria-label="라틴어 장음 자판" onclick="qsSetKb('la')">ā</button><button type="button" class="qs-kbi" id="qsKbi" hidden title="자판 보기" aria-label="자판 보기" aria-expanded="false"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="1.5" y="4" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M4 6.6h1M7 6.6h1M10 6.6h1M4 9.6h8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></button></span><span class="qs-kbtip" id="qsKbTip" hidden></span></div><div class="qs-scope" id="qsScope" role="group" aria-label="검색 범위"><button type="button" data-s="work" aria-pressed="true" onclick="qsSetScope('work')">이 작품</button><button type="button" data-s="all" aria-pressed="false" onclick="qsSetScope('all')">전체</button><span class="qs-prog" id="qsProg" aria-live="polite"></span></div><div class="qs-list" id="qsList"></div></div></div>
 <div id="aiOverlay" class="ai-overlay" role="dialog" aria-modal="true" aria-labelledby="aiTitle" onpointerdown="this._bd=(event.target===this)" onclick="if(event.target===this&&this._bd)closeAddInfo()">
   <div class="ai-card">
     <div class="ai-head">
@@ -14492,22 +14507,86 @@ function qsLoadDir(dir) {
   });
 }
 function qsCurWork() { const v = document.querySelector('.view.active.study-view'), ch = v && chByView(v.id); return ch ? ch.workKey : ''; }
+// 무엇을 어느 언어로 찾는지 먼저 본다(운영자 2026-12-18): 그리스·히브리·한자로 치면 그 언어 작품만, 라틴 문자는 라틴어 작품부터.
+// 입력 자판을 고르면(α·א·ā) 감지 없이 그 언어 작품만 찾는다
+let qsKbLang = '', qsPlanKey = '', qsLbl = '', qsWide = false, qsHan = false, qsDone = 0, qsTotal = 0, qsN = 0, qsZh = null, qsZhP = null;
+const QS_GRP = d => { const p = d.split('/')[0]; return p === 'greek' ? 'greek' : p === 'hebrew' ? 'hebrew' : p === 'hanmun' ? 'han' : (p === 'latin' || p === 'spanish' || p === 'portuguese') ? 'latin' : 'other'; };
+const QS_LBL = { greek: '그리스어', hebrew: '히브리어', han: '한자문어' };
+function qsScript(q) {
+  if (/[\u0370-\u03ff\u1f00-\u1fff]/.test(q)) return 'greek';
+  if (/[\u0590-\u05ff\ufb1d-\ufb4f]/.test(q)) return 'hebrew';
+  if (/[\u3400-\u9fff\uf900-\ufaff]|[\ud840-\ud87f][\udc00-\udfff]/.test(q)) return 'han';
+  if (/[\uac00-\ud7af\u3130-\u318f]/.test(q)) return 'ko';
+  if (/[a-z\u00c0-\u024f]/i.test(q)) return 'latin';
+  return '';   // 숫자(행 번호)·빈 칸
+}
+function qsPlan(q) {
+  const G = qsDirs(), all = Object.keys(G), wk = qsCurWork(), mine = all.filter(d => G[d].some(c => c.workKey === wk));
+  const grp = { grc: 'greek', hbo: 'hebrew', la: 'latin' }[qsKbLang] || qsScript(q);
+  const only = qsKbLang === 'la' ? (d => d.startsWith('latin/')) : (grp === 'greek' || grp === 'hebrew' || grp === 'han') ? (d => QS_GRP(d) === grp) : null;
+  let dirs, lbl = '';
+  if (qsScope === 'work' && mine.length && (!only || mine.every(only))) dirs = mine;
+  else if (only) { dirs = mine.filter(only).concat(all.filter(d => only(d) && !mine.includes(d))); lbl = qsKbLang === 'la' ? '라틴어' : QS_LBL[grp]; }
+  else if (grp === 'latin') { const r = d => d.startsWith('latin/') ? 0 : QS_GRP(d) === 'latin' ? 1 : 2; dirs = mine.concat(all.filter(d => !mine.includes(d)).sort((x, y) => r(x) - r(y))); }
+  else dirs = mine.concat(all.filter(d => !mine.includes(d)));
+  return { dirs, lbl, han: grp === 'han', wide: dirs !== mine };
+}
+function qsZhLoad() {   // 간체·번체 대응표(OpenCC, Apache 2.0 — data/zh-fold.js 머리말)
+  if (qsZh || qsZhP) return qsZhP;
+  return qsZhP = new Promise(res => {
+    const s = document.createElement('script'); s.src = 'data/zh-fold.js';
+    s.onload = () => { s.remove(); const cp = [...(window.__SJ_ZHFOLD || '')], m = new Map(); for (let i = 0; i + 1 < cp.length; i += 2) m.set(cp[i], cp[i + 1]); delete window.__SJ_ZHFOLD; qsZh = m; res(m); runQS(document.getElementById('qsInput').value); };
+    s.onerror = () => { s.remove(); res(null); };
+    document.head.appendChild(s);
+  });
+}
+const qsZhFold = t => { let o = ''; for (const ch of t) o += qsZh.get(ch) || ch; return o; };
 function qsLoad() {
-  const gen = ++qsGen, G = qsDirs(), wk = qsCurWork(), inp = document.getElementById('qsInput'), prog = document.getElementById('qsProg');
-  const mine = Object.keys(G).filter(d => G[d].some(c => c.workKey === wk));
-  const dirs = qsScope === 'all' ? mine.concat(Object.keys(G).filter(d => !mine.includes(d))) : mine;
-  qsIndex = []; let done = 0;
-  const step = () => { prog.textContent = done < dirs.length ? SJ_f('{0}/{1}개 작품 검색함', done, dirs.length) : ''; };
-  step(); runQS(inp.value);
+  const inp = document.getElementById('qsInput'), P = qsPlan(inp.value), gen = ++qsGen;
+  qsPlanKey = P.dirs.join('|'); qsLbl = P.lbl; qsWide = P.wide; qsHan = P.han;
+  qsIndex = []; qsDone = 0; qsTotal = P.dirs.length;
+  if (P.han) qsZhLoad();
+  runQS(inp.value);
   (async () => {
-    for (let k = 0; k < dirs.length; k += 4) {
-      const parts = await Promise.all(dirs.slice(k, k + 4).map(qsLoadDir));
+    for (let k = 0; k < P.dirs.length; k += 4) {
+      const parts = await Promise.all(P.dirs.slice(k, k + 4).map(qsLoadDir));
       if (gen !== qsGen) return;
-      parts.forEach(a => { qsIndex = qsIndex.concat(a); done++; });
-      step(); runQS(inp.value);
+      parts.forEach(a => { if (a) qsIndex = qsIndex.concat(a); qsDone++; });
+      runQS(inp.value);
     }
   })();
 }
+function qsReplan(q) { if (qsPlan(q).dirs.join('|') !== qsPlanKey) qsLoad(); else runQS(q); }
+function qsProgText(n) {   // 어디서 얼마나 찾는지 숫자로
+  const busy = qsDone < qsTotal, many = qsN >= 1000, res = n ? SJ_f(many ? '결과 {0}개 이상' : '결과 {0}개', qsN) : '';
+  if (!qsWide) return busy ? SJ_t('찾는 중…') : res;
+  const w = busy ? (qsLbl ? SJ_f('{0} 작품 {1}/{2} 검색 중', qsLbl, qsDone, qsTotal) : SJ_f('작품 {0}/{1} 검색 중', qsDone, qsTotal))
+                 : (qsLbl ? SJ_f('{0} 작품 {1}개', qsLbl, qsTotal) : SJ_f('작품 {0}개', qsTotal));
+  return res ? w + ' · ' + res : w;
+}
+function qsKbChartShow(on) {
+  const tip = document.getElementById('qsKbTip'), ic = document.getElementById('qsKbi');
+  if (!on || !qsKbLang || !window.SJ_kbChart) { tip.hidden = true; ic.setAttribute('aria-expanded', 'false'); return; }
+  tip.textContent = ''; tip.appendChild(SJ_kbChart(qsKbLang)); tip.hidden = false; ic.setAttribute('aria-expanded', 'true');
+}
+function qsSetKb(l) {
+  qsKbLang = l;
+  const inp = document.getElementById('qsInput'), ic = document.getElementById('qsKbi');
+  document.querySelectorAll('#qsKb [data-l]').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === l ? 'true' : 'false'));
+  ic.hidden = !l; qsKbChartShow(false);
+  const g = { grc: 'greek', hbo: 'hebrew', la: 'latin' }[l], fk = g && Object.keys(WORK_FONT_GROUP).find(k => WORK_FONT_GROUP[k] === g);
+  if (fk) loadFontGroup(fk);
+  if (l && window.SJ_translit) inp.value = SJ_translit(l, inp.value);
+  qsLoad(); inp.focus();
+}
+(function () {   // 자판 그림: 마우스를 올리거나 누르면 보인다
+  const ic = document.getElementById('qsKbi'), tip = document.getElementById('qsKbTip'); let t = 0, byClick = false;
+  ic.addEventListener('mouseenter', () => { if (!byClick) { clearTimeout(t); qsKbChartShow(true); } });
+  ic.addEventListener('mouseleave', () => { if (!byClick) t = setTimeout(() => qsKbChartShow(false), 150); });
+  tip.addEventListener('mouseenter', () => clearTimeout(t));
+  tip.addEventListener('mouseleave', () => { if (!byClick) t = setTimeout(() => qsKbChartShow(false), 150); });
+  ic.addEventListener('click', e => { e.preventDefault(); byClick = !(byClick && !tip.hidden); qsKbChartShow(byClick); document.getElementById('qsInput').focus(); });
+})();
 function qsSetScope(s) {
   qsScope = s;
   document.querySelectorAll('#qsScope [data-s]').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === s ? 'true' : 'false'));
@@ -14528,24 +14607,41 @@ function closeQuickSearch(keepFocus) {
   if (!keepFocus && o && o.isConnected && typeof o.focus === 'function') { try { o.focus({ preventScroll: true }); } catch (e) {} }
 }
 function runQS(q) {
-  const list = document.getElementById('qsList'); if (!qsIndex) return;
-  const n = qsNorm(q).trim(); qsSel = 0; qsHits = [];
-  if (n) {   // 행 번호가 맞는 것을 먼저, 40개까지
-    const a = [], b = [], num = /\d/.test(n);   // 숫자가 없으면 행 번호 검색이 아니므로 40개를 채우면 바로 멈춘다(전체 33만 행)
-    for (const e of qsIndex) { const p = e.hay.indexOf(n); if (p < 0) continue; if (p < e.rl) { a.push(e); if (a.length >= 40) break; } else if (b.length < 40) b.push(e); else if (!num && a.length + b.length >= 40) break; }
-    qsHits = a.concat(b).slice(0, 40);
+  const list = document.getElementById('qsList'), prog = document.getElementById('qsProg'); if (!qsIndex) return;
+  const n = qsNorm(q).trim(); qsSel = 0; qsHits = []; qsN = 0;
+  if (n) {   // 행 번호가 맞는 것 → 본문이 그대로 맞는 것 → (한자) 간체·번체를 바꿔 맞는 것. 보여 주는 건 40개, 세는 건 1000개까지
+    const zf = qsHan && qsZh ? qsZhFold : null, nf = zf ? zf(n) : n, A = [], B = [], C = [];
+    for (const e of qsIndex) {
+      const p = e.hay.indexOf(n); let T;
+      if (p >= 0) T = p < e.rl ? A : B;
+      else if (zf) { if (e.hz === undefined) e.hz = zf(e.hay); if (e.hz.indexOf(nf) < 0) continue; T = C; }
+      else continue;
+      if (T.length < 40) T.push(e);
+      if (++qsN >= 1000) break;
+    }
+    qsHits = A.concat(B, C).slice(0, 40);
   }
+  prog.textContent = qsProgText(n);
   list.innerHTML = '';
-  const busy = document.getElementById('qsProg').textContent;
-  if (!qsHits.length) { list.innerHTML = '<div class="qs-empty">' + (n ? (busy ? '찾는 중…' : '결과가 없어요') : '검색어를 입력하세요') + '</div>'; return; }
+  if (!qsHits.length) {
+    const d = document.createElement('div'); d.className = 'qs-empty';
+    if (!n) d.textContent = SJ_t('검색어를 입력하세요');
+    else if (qsDone < qsTotal) d.textContent = SJ_t('찾는 중…');
+    else {
+      const b = document.createElement('b'); b.textContent = SJ_t('결과 없음'); d.appendChild(b);
+      d.appendChild(document.createTextNode(!qsWide ? SJ_t('이 작품에서 찾아봤어요') : qsLbl ? SJ_f('{0} 작품 {1}개를 찾아봤어요', qsLbl, qsTotal) : SJ_f('작품 {0}개를 찾아봤어요', qsTotal)));
+    }
+    list.appendChild(d); return;
+  }
   qsHits.forEach((e, k) => {
     const b = document.createElement('button'); b.className = 'qs-item' + (k === 0 ? ' sel' : '');
     const W = EXTRA_WORKS[e.wk];
     b.innerHTML = '<div class="r"><span></span> <span></span><span data-noi18n></span></div><div class="t"></div>';
     const sp = b.firstChild.children; sp[0].textContent = W ? W.grid[2] : e.wk; sp[1].textContent = W ? W.unit(e.b) : e.b; sp[2].textContent = ' · ' + qsLoc(e);
     const ko = (window.UI_LANG || 'ko') === 'ko';   // 번역 데이터는 한국어뿐이라 다른 언어 화면에서는 원문을 보여 준다
-    b.lastChild.textContent = ko ? (e.trans || e.text) : (e.text || e.trans);
-    b.lastChild.setAttribute('data-noi18n', '');
+    const tn = qsNorm(e.text), inText = !!n && (tn.indexOf(n) >= 0 || (qsHan && qsZh && qsZhFold(tn).indexOf(qsZhFold(n)) >= 0));   // 원문에서 맞았으면 원문을 보여 준다
+    b.lastChild.textContent = ko && !inText ? (e.trans || e.text) : (e.text || e.trans);
+    b.lastChild.setAttribute('data-noi18n', ''); b.lastChild.dir = 'auto';
     b.onclick = () => pickQS(e); list.appendChild(b);
   });
 }
@@ -14559,11 +14655,22 @@ function moveQS(d) {
   items[qsSel].classList.remove('sel'); qsSel = (qsSel + d + items.length) % items.length;
   items[qsSel].classList.add('sel'); items[qsSel].scrollIntoView({ block: 'nearest' });
 }
-document.getElementById('qsInput').addEventListener('input', e => { clearTimeout(qsTimer); qsTimer = setTimeout(() => { qsTimer = 0; runQS(e.target.value); }, 120); });
+(function () {
+  const inp = document.getElementById('qsInput'); let comp = false;
+  inp.addEventListener('compositionstart', () => { comp = true; });
+  inp.addEventListener('compositionend', () => { comp = false; inp.dispatchEvent(new Event('input')); });
+  inp.addEventListener('input', e => {
+    if (qsKbLang && window.SJ_translit && !comp && !e.isComposing && e.inputType !== 'insertFromPaste') {   // 고른 자판으로 바꿔 적는다(영문 자판 a→α 등)
+      const v = inp.value, nv = SJ_translit(qsKbLang, v);
+      if (nv !== v) { const pos = inp.selectionStart == null ? v.length : inp.selectionStart, np = SJ_translit(qsKbLang, v.slice(0, pos)).length; inp.value = nv; try { inp.setSelectionRange(np, np); } catch (x) {} }
+    }
+    clearTimeout(qsTimer); qsTimer = setTimeout(() => { qsTimer = 0; qsReplan(inp.value); }, 120);
+  });
+})();
 document.addEventListener('keydown', e => {
   const open = document.getElementById('qsOverlay').classList.contains('show');
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); open ? closeQuickSearch() : openQuickSearch(); }
-  else if (open && e.key === 'Escape') closeQuickSearch();
+  else if (open && e.key === 'Escape') { if (!document.getElementById('qsKbTip').hidden) qsKbChartShow(false); else closeQuickSearch(); }
   else if (open && e.key === 'Tab') {   // 검색창이 열려 있는 동안 Tab 이 뒤쪽 화면으로 빠지지 않게
     const f = [...document.querySelectorAll('#qsOverlay .qs-card input, #qsOverlay .qs-card button')].filter(x => !x.hidden && x.offsetParent !== null);
     if (f.length) { const i = f.indexOf(document.activeElement), n = e.shiftKey ? (i <= 0 ? f.length - 1 : i - 1) : (i < 0 || i >= f.length - 1 ? 0 : i + 1); e.preventDefault(); f[n].focus(); }
@@ -14571,7 +14678,7 @@ document.addEventListener('keydown', e => {
   else if (!open && e.key === 'Escape') closeSheet();
   else if (open && e.key === 'ArrowDown') { e.preventDefault(); moveQS(1); }
   else if (open && e.key === 'ArrowUp') { e.preventDefault(); moveQS(-1); }
-  else if (open && e.key === 'Enter') { if (qsTimer) { clearTimeout(qsTimer); qsTimer = 0; runQS(document.getElementById('qsInput').value); } if (qsHits[qsSel]) pickQS(qsHits[qsSel]); }
+  else if (open && e.key === 'Enter') { if (qsTimer) { clearTimeout(qsTimer); qsTimer = 0; qsReplan(document.getElementById('qsInput').value); } if (qsHits[qsSel]) pickQS(qsHits[qsSel]); }
 });
 
 </script>
@@ -16377,7 +16484,7 @@ function SJ_translitToggle(box, lang, fields) {
   paint();
   var first = fields[0].closest('.sj-pf'), l = first && first.querySelector('.sj-pf-l'); if (l) l.appendChild(wrap);
 }
-window.SJ_translitField = SJ_translitField; window.SJ_translitToggle = SJ_translitToggle; window.SJ_TL_HINT = TL_HINT;   // 단어장 연습하기(sj-vocab2-js)도 쓴다
+window.SJ_translitField = SJ_translitField; window.SJ_translitToggle = SJ_translitToggle; window.SJ_TL_HINT = TL_HINT; window.SJ_translit = SJ_translit; window.SJ_kbChart = kbChart;   // 빠른 검색 입력 자판도 쓴다   // 단어장 연습하기(sj-vocab2-js)도 쓴다
 /* 품사·형태 분석 고르기 칩 (2026-12-17 운영자: "어차피 있는 것들이니까 드롭다운처럼 하기 쉽게"). 고르면 칸에 글로 적히고, 직접 적기도 그대로 된다 */
 var GR_POS = {
   grc: ['명사', '동사', '형용사', '대명사', '관사', '분사', '부사', '전치사', '접속사', '불변화사', '감탄사', '수사'],
