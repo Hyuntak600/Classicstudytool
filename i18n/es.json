@@ -2424,4 +2424,17 @@
 "서재":"Biblioteca",
 "서재로":"Volver a la biblioteca",
 "오늘 복습":"Repaso de hoy",
-"백업 · 저장 공간":"Copia · Almacenamiento"}
+"백업 · 저장 공간":"Copia · Almacenamiento",
+"맞음":"Correcto",
+"거의 맞음":"Casi",
+"틀림":"Incorrecto",
+"정답":"Respuesta",
+"모르겠어요":"No lo sé",
+"원어 → 뜻":"Palabra → significado",
+"뜻 → 원어":"Significado → palabra",
+"이전":"Anterior",
+"오늘 다시 나와요":"Vuelve hoy",
+"맞음 {0} · 거의 맞음 {1} · 틀림 {2}":"Correctas {0} · Casi {1} · Incorrectas {2}",
+"철자가 조금 달라요":"Ortografía casi correcta",
+"오타가 있어요":"Pequeña errata",
+"뜻이 일부만 맞아요":"Parcialmente correcto"}
