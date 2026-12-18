@@ -1,11 +1,16 @@
 # 글꼴 출처와 라이선스 (2026-12-18 확인)
 
-모든 글꼴은 Google Fonts CDN(fonts.googleapis.com / fonts.gstatic.com)에서 최신판을 불러온다. 저장소에 글꼴 파일을 넣지 않는다.
+2026-12-18부터 글꼴을 **사이트에 직접 올려 둔다**(운영자: "글꼴 직접 올려줘"). 방문자 브라우저는 Google 에 글꼴을 요청하지 않는다.
+- `node scripts/fetch_fonts.mjs` 가 Google Fonts 에서 woff2 조각(글자 구역별 unicode-range)을 받아 `fonts/<글꼴>/` 에 두고 `fonts/ui.css`·`greek.css`·`latin.css`·`hebrew.css`·`chinese.css` 를 만든다. 각 폴더에 `OFL.txt`(라이선스 전문)를 같이 둔다 — OFL 은 글꼴을 다시 배포할 때 라이선스를 같이 두라고 한다.
+- `ui.css` 는 앱·정책 페이지가 바로 읽고, 나머지 넷은 작품 화면에 처음 들어갈 때 `loadFontGroup()` 이 읽는다. 브라우저는 화면에 나온 글자 구역의 조각만 받는다(한자 글꼴도 필요한 조각만).
+- 37개 글꼴, 조각 1,229개, 약 48MB. 배포 파일 수가 늘어난다(Cloudflare 무료 한도 20,000 — 빌드가 수를 알려 준다). 글꼴을 더하면 조각 수를 꼭 본다.
+- 조각 이름은 내용이 바뀌면 바뀌므로 `_headers` 에서 1년 캐시(immutable).
+
 라이선스는 google/fonts 저장소의 각 글꼴 `METADATA.pb` 로 확인했다(https://github.com/google/fonts, `ofl/<이름>/METADATA.pb`).
 
-- 37개 모두 **SIL Open Font License 1.1**. 웹 삽입·자체 호스팅·재배포 허용, 나라별 제한 없음. 글꼴 이름을 단 채로 따로 팔 수 없고, 고친 판은 예약 이름을 쓰지 말아야 한다(우리는 고치지 않음).
-- Tinos 는 예전에 Apache 2.0 이었으나 지금 Google Fonts 판은 OFL.
-- 지역 문제: 독일 뮌헨 지방법원(2022)은 Google Fonts CDN 이 방문자 IP 를 Google 에 보내는 것을 GDPR 위반으로 봤다. privacy.html "글꼴과 외부 요청"에 적어 두었다. EU 방문자가 늘면 자체 호스팅(OFL 이 허용)을 검토한다 — 한자 글꼴은 커서 부분 집합이 필요하다.
+- 37개 모두 **SIL Open Font License 1.1**. 웹 삽입·자체 호스팅·재배포 허용, 나라별 제한 없음. 글꼴 이름을 단 채로 따로 팔 수 없고, 고친 판은 예약 이름을 쓰지 말아야 한다(우리는 고치지 않고, 구글이 나눈 조각을 그대로 쓴다).
+- Tinos 는 예전에 Apache 2.0 이었으나 지금 Google Fonts 판은 OFL. OFL.txt 는 글꼴 자체 저장소(googlefonts/tinos)에서 받았다.
+- 예전엔 Google Fonts CDN 에서 불러와 방문자 IP 가 Google 에 갔다(독일 뮌헨 지방법원 2022, GDPR 위반 판단). 직접 올리면서 이 문제는 없어졌고 privacy.html 도 고쳤다.
 
 | 쓰는 곳 | 글꼴 | 만든 이 |
 |---|---|---|

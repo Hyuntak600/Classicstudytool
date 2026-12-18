@@ -279,15 +279,13 @@ html.sj-booted body::before,html.sj-booted body::after{content:none!important;di
 <meta name="description" content="일리아스·변신 이야기·창세기 등 고전 원문을 단어별 문법 분석과 한국어 번역으로 읽는 무료 학습 도구.">
 <link rel="canonical" href="https://YOUR-DOMAIN.example/shell.html" id="sjCanonical">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Unstolen"><meta property="og:title" content="Unstolen · 고전 원문 학습 도구" id="sjOgTitle"><meta property="og:description" content="고전 원문을 단어별 문법 분석과 함께 읽는 학습 도구." id="sjOgDesc"><meta property="og:image" content="https://YOUR-DOMAIN.example/img/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Unstolen Classics"><meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- 서재(허브) 화면과 공통 UI에 쓰는 기본 폰트만 즉시 로드. 작품별(그리스어/라틴어/히브리어)
      장식 폰트 26종은 해당 작품 화면에 처음 들어갈 때 loadFontGroup()이 동적으로 추가함
      (스크립트 하단 WORK_FONT_URLS 참고). -->
 <!-- 휴대폰 속도(2026-12-16): 글꼴 CSS 가 첫 화면을 막지 않게 print 로 받아 다 받으면 all 로 바꾼다(그 사이엔 시스템 글꼴, display=swap 과 같은 결과) -->
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="fonts/ui.css">
+<link href="fonts/ui.css" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="fonts/ui.css" rel="stylesheet"></noscript>
 <style>
   :root {
     --bg: #faf9f5;
@@ -6372,17 +6370,17 @@ function SJ_attachLineTrans(fileId, lines) {
   });
 }
 
-// 작품별 구글 폰트 그룹 (기본 UI 폰트는 <head>에서 항상 로드, 나머지는 여기서 지연 로드)
+// 작품별 글꼴 묶음(사이트에 직접 올린 fonts/<묶음>.css — scripts/fetch_fonts.mjs, 2026-12-18 Google Fonts 요청 없앰) (기본 UI 폰트는 <head>에서 항상 로드, 나머지는 여기서 지연 로드)
 const WORK_FONT_GROUP = { iliad: 'greek', meta: 'latin', cid: 'latin', lusiadas: 'latin', genesis: 'hebrew', sanguo: 'chinese', sanguozhi: 'chinese' };
 ROM_WORKS.forEach(w => { WORK_FONT_GROUP[w.key] = 'latin'; });
 HAN_WORKS.forEach(w => { WORK_FONT_GROUP[w.key] = 'chinese'; });
 HEB_BOOKS.forEach(b => { WORK_FONT_GROUP[b.key] = 'hebrew'; });
 GNT_BOOKS.forEach(b => { WORK_FONT_GROUP[b.key] = b.lat ? 'latin' : 'greek'; });
 const WORK_FONT_URLS = {
-  greek: 'https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,400..700;1,400..700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Alegreya:ital,wght@0,400..900;1,400..900&family=GFS+Didot&family=GFS+Neohellenic&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Serif:ital,wght@0,400..700;1,400..700&display=swap',
-  latin: 'https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=MedievalSharp&family=Cinzel:wght@400..700&family=IM+Fell+English&family=Cormorant+Garamond:ital,wght@0,400..700;1,400..700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Marcellus&family=Uncial+Antiqua&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Herr+Von+Muellerhoff&display=swap',
-  hebrew: 'https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400..700&family=Noto+Serif+Hebrew:wght@400..700&family=Cardo:wght@400;700&family=David+Libre:wght@400;500;700&family=Gveret+Levin&family=Suez+One&family=Rubik:wght@400..700&family=Heebo:wght@400..700&family=Miriam+Libre:wght@400;700&family=Alef:wght@400;700&display=swap',
-  chinese: 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Noto+Serif+TC:wght@400;700&family=ZCOOL+XiaoWei&family=Ma+Shan+Zheng&family=Zhi+Mang+Xing&family=Long+Cang&family=Liu+Jian+Mao+Cao&family=ZCOOL+QingKe+HuangYou&display=swap'
+  greek: 'fonts/greek.css',
+  latin: 'fonts/latin.css',
+  hebrew: 'fonts/hebrew.css',
+  chinese: 'fonts/chinese.css'
 };
 const _loadedFontGroups = new Set();
 function loadFontGroup(workKey) {
