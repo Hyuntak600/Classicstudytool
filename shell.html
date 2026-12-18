@@ -15987,6 +15987,7 @@ function topSave(panel) {
   var wg = panel.querySelector('.word-greek'), act = panel.querySelector('.vocab-actions'); if (!wg || !act || wg.parentNode.classList.contains('sj-whead')) return;
   var row = act.parentNode, head = document.createElement('div'); head.className = 'sj-whead';
   wg.parentNode.insertBefore(head, wg); head.appendChild(wg); head.appendChild(act);
+  if (/[\u0590-\u05FF]/.test(wg.textContent)) head.classList.add('sj-rtl');
   if (row && row.classList.contains('pos-vocab-row') && !row.textContent.trim() && !row.children.length) row.remove();
 }
 var FMEMO_FIELD = { '통사': 'syntax', '문장 속 역할': 'syntax', '배경': 'background', '어원': 'etymology', '의미 해석': 'meaning', '뜻': 'meaning' };
@@ -16009,7 +16010,7 @@ function buildFill(mk, lang, w) {
   list.forEach(function (x) {
     var c = document.createElement('label'); c.className = 'sj-pf'; c.dataset.f = x[1];
     var l = document.createElement('span'); l.className = 'sj-pf-l'; l.textContent = x[0];
-    var ta = fmemoBox(mk, x[1], x[2] === 1 ? 1 : 2); ta.placeholder = ''; ta.dataset.f = x[1];
+    var ta = fmemoBox(mk, x[1], 1); ta.placeholder = ''; ta.dataset.f = x[1];
     if (x[2] !== 1) c.classList.add('sj-pf-long');
     c.appendChild(l); c.appendChild(ta); box.appendChild(c);
     SJ_autoGrow(ta);
@@ -16059,15 +16060,12 @@ function plainPanel(panel, w, memoKey, el) {
   [].forEach.call(panel.querySelectorAll('p.gloss, p.meta'), function (g) { if (!g.textContent.trim()) g.remove(); });
   var mk = memoKey || w.g, gl = el && el.closest && el.closest('[lang]'), lg = gl ? gl.lang : '';
   var box = buildFill(mk, lg, w);
-  // 해설이 아직 없는 단어: 빈칸만 보이면 고장으로 읽히므로 한 줄로 알린다 (2026-12-18 운영자: 클레멘스 1서 "빈칸만 있음")
-  var note = document.createElement('p'); note.className = 'sj-noai';
-  note.textContent = (window.SJ_t ? SJ_t('AI 분석은 준비 중이에요. 아래에 직접 채워 볼 수 있어요.') : 'AI 분석은 준비 중이에요. 아래에 직접 채워 볼 수 있어요.');
-  memoLab.parentNode.insertBefore(note, memoLab);
+  // 해설이 없는 단어는 안내 문구 없이 내 칸만 (2026-12-18 운영자: "AI 분석은 준비 중" 멘트 빼기)
   memoLab.parentNode.insertBefore(box, memoLab);
   panel.classList.add('sj-plain-panel');
   // 내 메모도 같은 줄 모양으로 (저장 코드는 querySelector('.memo-box') 로 찾으므로 옮겨도 됨)
   var mb = memoLab.nextElementSibling;
-  if (mb && mb.tagName === 'TEXTAREA') { var row = document.createElement('div'); row.className = 'sj-pf sj-pf-long sj-pf-memo'; memoLab.parentNode.insertBefore(row, memoLab); memoLab.className = 'sj-pf-l'; mb.rows = 2; row.appendChild(memoLab); row.appendChild(mb); box.appendChild(row); }
+  if (mb && mb.tagName === 'TEXTAREA') { var row = document.createElement('div'); row.className = 'sj-pf sj-pf-long sj-pf-memo'; memoLab.parentNode.insertBefore(row, memoLab); memoLab.className = 'sj-pf-l'; mb.rows = 1; row.appendChild(memoLab); row.appendChild(mb); box.appendChild(row); }
 }
 /* ── AI 해설 / 직접 채우기 (2026-12-18 운영자: "AI 정보가 있는 곳과 내가 직접 쓰는 곳을 분리, 병기하지 말고 하나 보고 하나 닫고. 파싱은 몰래 보지 말고 직접 해 보게")
    코딩된 단어만 오른쪽 위에 전환이 생긴다. 직접 채우기에서는 AI 품사·원형·형태 분석·뜻·해설이 모두 숨고, 내 칸(memof::…)만 보인다.
@@ -16096,16 +16094,18 @@ function studyMode(panel, w, memoKey, el) {
   var sc = document.createElement('span'); sc.className = 'sj-score'; sc.setAttribute('aria-live', 'polite');
   row.appendChild(btn); row.appendChild(sc); mine.appendChild(row);
   ai.insertAdjacentElement('afterend', mine);
-  var seg = document.createElement('div'); seg.className = 'sj-mode'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', SJ_tt('보기 방식'));
-  var mk2 = function (m, t) { var b = document.createElement('button'); b.type = 'button'; b.textContent = SJ_tt(t); b.setAttribute('data-noi18n', ''); b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); set(m, true); }); seg.appendChild(b); return b; };
-  var bA = mk2('ai', 'AI 해설'), bM = mk2('mine', '직접 채우기');
+  /* 2026-12-18 운영자: 글자 단추 대신 전환 아이콘 하나만 윗줄에 */
+  var swb = document.createElement('button'); swb.type = 'button'; swb.className = 'sj-swap'; swb.setAttribute('data-noi18n', '');
+  swb.innerHTML = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 5.5h9.5M10 3l2.5 2.5L10 8M13 10.5H3.5M6 8l-2.5 2.5L6 13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  swb.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); set(mine.hidden ? 'mine' : 'ai', true); });
   function set(m, save) {
     ai.hidden = m === 'mine'; mine.hidden = m !== 'mine';
-    bA.setAttribute('aria-pressed', m !== 'mine' ? 'true' : 'false'); bM.setAttribute('aria-pressed', m === 'mine' ? 'true' : 'false');
+    var nx = SJ_tt(m === 'mine' ? 'AI 해설' : '직접 채우기');
+    swb.setAttribute('aria-pressed', m === 'mine' ? 'true' : 'false'); swb.title = nx; swb.setAttribute('aria-label', nx);
     if (save) { try { localStorage.setItem(PANEL_MODE_K, m); } catch (e) {} }
     refreshFill(m === 'mine' ? mine : ai);
   }
-  head.insertBefore(seg, head.querySelector('.vocab-actions'));
+  head.insertBefore(swb, head.querySelector('.vocab-actions'));
   set(panelMode(), false);
   btn.addEventListener('click', function (e) { e.preventDefault(); gradeFill(box, w, lang, sc); });
   box.addEventListener('input', function () { [].forEach.call(box.querySelectorAll('.sj-ans'), function (x) { x.remove(); }); sc.textContent = ''; });
@@ -16248,11 +16248,10 @@ var TL_GR = { a: 'α', b: 'β', g: 'γ', d: 'δ', e: 'ε', z: 'ζ', h: 'η', q: 
 var TL_GRM = { ')': '\u0313', '(': '\u0314', '/': '\u0301', '\\': '\u0300', '=': '\u0342', '|': '\u0345', '+': '\u0308' };
 var TL_RANK = { '\u0308': 0, '\u0313': 1, '\u0314': 1, '\u0301': 2, '\u0300': 2, '\u0342': 2, '\u0345': 3 };
 var TL_HE = { a: 'א', "'": 'א', b: 'ב', v: 'ב', g: 'ג', d: 'ד', h: 'ה', w: 'ו', z: 'ז', x: 'ח', H: 'ח', T: 'ט', y: 'י', k: 'כ', l: 'ל', m: 'מ', n: 'נ', s: 'ס', e: 'ע', '`': 'ע', p: 'פ', f: 'פ', c: 'צ', C: 'צ', q: 'ק', r: 'ר', S: 'ש', $: 'ש', t: 'ת' };   // 발음식(기본, 운영자 2026-12-18): 소리 나는 대로. 학술 음역(ʾ b g d h w z ḥ ṭ y k l m n s ʿ p ṣ q r š t)을 보고 직접 짬
-var TL_HE_IL = { t: 'א', c: 'ב', d: 'ג', s: 'ד', v: 'ה', u: 'ו', z: 'ז', j: 'ח', y: 'ט', h: 'י', f: 'כ', l: 'ך', k: 'ל', n: 'מ', o: 'ם', b: 'נ', i: 'ן', x: 'ס', g: 'ע', p: 'פ', ';': 'ף', m: 'צ', '.': 'ץ', e: 'ק', r: 'ר', a: 'ש', ',': 'ת' };   // 이스라엘 표준 자판(고를 때만). 끝 글자꼴은 자판 그대로
 var TL_HEM = { '_': '\u05B7', A: '\u05B8', '3': '\u05B6', '2': '\u05B5', i: '\u05B4', o: '\u05B9', u: '\u05BB', ':': '\u05B0', '.': '\u05BC', '>': '\u05C1', '<': '\u05C2' };   // 니쿠드(운영자 2026-12-18): 자음 뒤에 친다. _ 파타흐(가로줄), A 카메츠, 3 세골(점 셋), 2 체레(점 둘), i 히렉, o 홀람, u 쿠부츠, : 셰바(점 둘 세로), . 다게쉬(w. = 슈렉), > 쉰 점, < 신 점
 var TL_HE_HATAF = { '\u05B7': '\u05B2', '\u05B8': '\u05B3', '\u05B6': '\u05B1' };   // 셰바 뒤에 _ A 3 → 하테프 모음
 function heCcc(c) { return c === '\u05BC' ? 0 : (c === '\u05C1' || c === '\u05C2') ? 1 : 2; }   // 글자 뒤 부호 순서: 다게쉬 → 쉰·신 점 → 모음
-function heLay() { try { return localStorage.getItem('sjHeLayout') === 'il' ? 'il' : 'ph'; } catch (e) { return 'ph'; } }
+try { localStorage.removeItem('sjHeLayout'); } catch (e) {}   // 이스라엘 자판은 뺐다(2026-12-18 운영자: 필요한 사람은 이미 기기에 있음)
 var TL_HE_FIN = { 'כ': 'ך', 'מ': 'ם', 'נ': 'ן', 'פ': 'ף', 'צ': 'ץ' }, TL_HE_MID = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
 var TL_LA = { a: 'ā', e: 'ē', i: 'ī', o: 'ō', u: 'ū', y: 'ȳ', A: 'Ā', E: 'Ē', I: 'Ī', O: 'Ō', U: 'Ū', Y: 'Ȳ' };
 var TL_HINT = { grc: 'a→α  h→η  w→ω  q→θ  c→ξ  y→ψ  x→χ  f→φ   ) ( / \\ = | +', la: 'a_ → ā', hbo: 'a \'→א  b v→ב  g→ג  d→ד  h→ה  w→ו  z→ז  x H→ח  T→ט  y→י  k→כ  l→ל  m→מ  n→נ  s→ס  e `→ע  p f→פ  c C→צ  q→ק  r→ר  S $→ש  t→ת   ·   _ ◌ַ  A ◌ָ  3 ◌ֶ  2 ◌ֵ  i ◌ִ  o ◌ֹ  u ◌ֻ  : ◌ְ  :_ ◌ֲ  :A ◌ֳ  :3 ◌ֱ  . ◌ּ  > שׁ  < שׂ' };
@@ -16274,7 +16273,6 @@ function SJ_translit(lang, t) {
     return out.replace(/σ(?![\u0370-\u03ff\u1f00-\u1fff\u0300-\u036f])/g, 'ς').replace(/ς(?=[\u0370-\u03ff\u1f00-\u1fff])/g, 'σ');
   }
   if (lang === 'hbo') {
-    if (heLay() === 'il') { for (i = 0; i < t.length; i++) { ch = t[i]; out += TL_HE_IL[ch] || ch; } return out; }
     for (i = 0; i < t.length; i++) {
       ch = t[i]; var lastH = out.slice(-1), mk = TL_HEM[ch];
       if (mk && (mk === '\u05C1' || mk === '\u05C2') && (out.match(/([\u05d0-\u05ea])[\u05b0-\u05c2]*$/) || [])[1] !== 'ש') mk = null;   // 쉰·신 점은 ש 위에만
@@ -16319,6 +16317,44 @@ function SJ_translitField(el, lang) {
 }
 /* 자판 안내: 이름 칸 옆 작은 아이콘 하나. 올리거나(마우스) 누르면(휴대폰) 열쇠 표와 켜기·끄기가 잠깐 떴다가 들어간다(운영자 2026-12-17).
    변환 규칙은 공개된 베타 코드식 열쇠 배열을 보고 직접 짰다(다른 프로그램 코드 안 씀) */
+/* 자판 그림(2026-12-18 운영자: "나열만 하면 알기 어렵다, 시각화"): 영문 자판 위에 그 열쇠가 만드는 글자를 크게, 열쇠 이름은 작게.
+   위 오른쪽 작은 글자는 Shift(대문자)로 치는 것. 마지막 줄은 글자 뒤에 치는 부호(숨표·악센트·니쿠드) */
+function kbChart(lang) {
+  var kb = document.createElement('span'); kb.className = 'sj-kb sj-kb-' + lang; kb.dir = 'ltr';
+  var MK = { grc: function (m) { return ((m === '\u0308' ? 'ι' : 'α') + m).normalize('NFC'); }, hbo: function (m) { return m === '\u05C1' || m === '\u05C2' ? 'ש' + m : m === '\u05BC' ? 'ב' + m : '◌' + m; } };
+  var g1 = function (k) {
+    if (lang === 'grc') return TL_GR[k] || (TL_GRM[k] ? MK.grc(TL_GRM[k]) : '');
+    if (lang === 'hbo') return TL_HE[k] || (TL_HEM[k] ? MK.hbo(TL_HEM[k]) : '');
+    return '';
+  };
+  var key = function (cap, g, up, cls) {
+    var k = document.createElement('span'); k.className = 'sj-kb-k' + (cls ? ' ' + cls : '') + (g ? '' : ' x');
+    var c = document.createElement('i'); c.textContent = cap; k.appendChild(c);
+    if (up) { var u = document.createElement('u'); u.textContent = up; k.appendChild(u); }
+    var b = document.createElement('b'); b.textContent = g || ''; if (lang === 'hbo') b.dir = 'rtl'; k.appendChild(b);
+    return k;
+  };
+  var row = function (n) { var r = document.createElement('span'); r.className = 'sj-kb-r'; if (n) r.style.paddingLeft = n + 'px'; kb.appendChild(r); return r; };
+  if (lang === 'la') {
+    var r0 = row(0); 'aeiouy'.split('').forEach(function (v) { r0.appendChild(key(v + '_', TL_LA[v], '', 'w')); });
+    return kb;
+  }
+  ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'].forEach(function (ks, ri) {
+    var r = row(ri * 9);
+    ks.split('').forEach(function (k) {
+      var g = g1(k), U = k.toUpperCase(), gu = lang === 'hbo' ? g1(U) : '';
+      var isV = lang === 'hbo' && !TL_HE[k] && TL_HEM[k];
+      r.appendChild(key(k, g, gu && gu !== g ? gu : '', isV ? 'v' : ''));
+    });
+  });
+  var r4 = row(0);
+  if (lang === 'grc') [')', '(', '/', '\\', '=', '|', '+'].forEach(function (k) { r4.appendChild(key(k, MK.grc(TL_GRM[k]), '', 'v')); });
+  if (lang === 'hbo') {
+    ['_', '3', '2', ':', '.', '>', '<'].forEach(function (k) { r4.appendChild(key(k, MK.hbo(TL_HEM[k]), '', 'v')); });
+    [[':_', '\u05B2'], [':A', '\u05B3'], [':3', '\u05B1']].forEach(function (x) { r4.appendChild(key(x[0], '◌' + x[1], '', 'v w')); });
+  }
+  return kb;
+}
 function SJ_translitToggle(box, lang, fields) {
   if (!TL_HINT[lang] || !fields.length) return;
   var wrap = document.createElement('span'); wrap.className = 'sj-tl'; wrap.setAttribute('data-noi18n', '');
@@ -16326,15 +16362,10 @@ function SJ_translitToggle(box, lang, fields) {
   var ic = document.createElement('button'); ic.type = 'button'; ic.className = 'sj-tl-ic'; ic.title = lab; ic.setAttribute('aria-label', lab); ic.setAttribute('aria-expanded', 'false');
   ic.innerHTML = '<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><rect x="1.5" y="4" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M4 6.6h1M7 6.6h1M10 6.6h1M4 9.6h8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>';
   var tip = document.createElement('span'); tip.className = 'sj-tl-tip'; tip.setAttribute('role', 'tooltip'); tip.hidden = true;
-  var map = document.createElement('span'); map.className = 'sj-tl-map'; map.dir = 'ltr'; map.textContent = TL_HINT[lang];
+  var map = kbChart(lang);
   var sw = document.createElement('button'); sw.type = 'button'; sw.className = 'sj-tl-sw';
   tip.appendChild(map); tip.appendChild(sw); wrap.appendChild(ic); wrap.appendChild(tip);
-  var lay = null, HE_IL_HINT = 't→א c→ב d→ג s→ד v→ה u→ו z→ז j→ח y→ט h→י f→כ k→ל n→מ b→נ x→ס g→ע p→פ m→צ e→ק r→ר a→ש ,→ת  (l o i ; . → ך ם ן ף ץ)';
-  if (lang === 'hbo') {   // 히브리어: 발음식(기본) ↔ 이스라엘 표준 자판
-    lay = document.createElement('button'); lay.type = 'button'; lay.className = 'sj-tl-sw'; tip.appendChild(lay);
-    lay.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); try { localStorage.setItem('sjHeLayout', heLay() === 'il' ? 'ph' : 'il'); } catch (x) {} paint(); show(3500); });
-  }
-  function paint() { if (lay) { var il = heLay() === 'il'; map.textContent = il ? HE_IL_HINT : TL_HINT.hbo; lay.textContent = window.SJ_t ? SJ_t(il ? '이스라엘 자판' : '발음식 자판') : (il ? '이스라엘 자판' : '발음식 자판'); } var on = tlOn(lang); ic.classList.toggle('off', !on); sw.setAttribute('aria-pressed', on ? 'true' : 'false'); sw.textContent = (lang === 'grc' ? 'αβ' : lang === 'la' ? 'ā' : 'א') + ' ' + (on ? 'ON' : 'OFF'); }
+  function paint() { var on = tlOn(lang); ic.classList.toggle('off', !on); sw.setAttribute('aria-pressed', on ? 'true' : 'false'); sw.textContent = (lang === 'grc' ? 'αβ' : lang === 'la' ? 'ā' : 'א') + ' ' + (on ? 'ON' : 'OFF'); }
   var timer = 0, byClick = false;
   function show(ms) { clearTimeout(timer); tip.hidden = false; ic.setAttribute('aria-expanded', 'true'); timer = setTimeout(hide, ms || 3500); }
   function hide() { clearTimeout(timer); byClick = false; tip.hidden = true; ic.setAttribute('aria-expanded', 'false'); }
@@ -16407,6 +16438,7 @@ function SJ_gramPick(box, lang) {
   if (parseTa && GR_SETS[lang]) { parBox = document.createElement('div'); parBox.className = 'sj-chips sj-chips-par'; parseTa.insertAdjacentElement('afterend', parBox); }
   function draw() {
     var cur = grFind(posTa.value, posList);
+    posTa.hidden = !!cur || !posTa.value.trim();
     if (box.__onPos) box.__onPos(cur);
     posBox.textContent = '';
     posList.forEach(function (t) { posBox.appendChild(chip(t, t === cur, function () { put(posTa, t === cur ? '' : grLab(t)); draw(); })); });
@@ -16457,7 +16489,18 @@ function fmemoBox(mk, f, rows) {
   });
   return ta;
 }
+function fixPP(panel, w) {
+  [].forEach.call(panel.querySelectorAll('.field-label'), function (l) {
+    if (!/^주요형/.test(l.textContent.trim())) return;
+    var v = l.nextElementSibling; if (!v || !v.classList.contains('field-val')) return;
+    var real = v.textContent.split(/\s+[–-]\s+/).map(function (x) { return x.trim(); }).filter(function (x) { return x && !/^[(（]?미상[)）]?$/.test(x) && x !== '-' && x !== '–'; });
+    if (real.length) return;
+    var hasLem = [].some.call(panel.querySelectorAll('.field-label'), function (x) { return x !== l && x.textContent.trim() === '원형'; });
+    if (w && w.lemma && !hasLem) { l.textContent = '원형'; v.textContent = w.lemma; } else { l.remove(); v.remove(); }
+  });
+}
 window.SJ_decoratePanel = function (panel, w, memoKey, el) {
+  try { fixPP(panel, w); } catch (e) {}
   try { topSave(panel); } catch (e) {}
   try { plainPanel(panel, w, memoKey, el); } catch (e) {}
   try { foreignPanel(panel, w, memoKey); } catch (e) {}
@@ -18689,6 +18732,46 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 .sj-ans b{font-weight:700;min-width:1em}
 .sj-ans.ok b{color:#2e7d4f}.sj-ans.no b{color:#b3261e}.sj-ans.part b{color:#b26a00}
 :root[data-theme="dark"] .sj-ans.ok b{color:#7fd19b}:root[data-theme="dark"] .sj-ans.no b{color:#f2a49c}:root[data-theme="dark"] .sj-ans.part b{color:#f0c06a}
+/* 2026-12-18 운영자: 위 여백을 줄이고, 전환은 아이콘 하나, 가로줄 없이. 직접 채우기도 AI 화면만큼 촘촘하게(밑줄은 글 길이만큼) */
+.word-sheet .sheet-handle{margin-top:6px}
+.info-panel-inner .pad.sj-panel{padding-top:8px}
+.sj-whead{margin:0 0 4px;gap:8px}
+.sj-whead .word-greek{line-height:1.25}
+.sj-panel .pos-tag{margin:0 0 6px}
+.sj-panel .field-label{margin-top:11px}
+.sj-swap{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:30px;height:28px;padding:0;margin-left:auto;border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-sub);cursor:pointer}
+.sj-swap:hover{color:var(--text-main);border-color:var(--text-sub)}
+.sj-swap[aria-pressed="true"]{color:var(--uv-lapis,var(--accent-dark));border-color:color-mix(in srgb,var(--uv-lapis,var(--accent)) 45%,transparent);background:var(--accent-light)}
+.sj-swap:focus-visible{outline:2px solid var(--uv-lapis,var(--accent));outline-offset:2px}
+@media (pointer:coarse){.sj-swap{width:36px;height:32px}}
+.sj-whead.sj-rtl{flex-direction:row-reverse}
+.sj-whead.sj-rtl .word-greek{text-align:right}
+.sj-whead.sj-rtl>.sj-swap{margin-left:0;margin-right:auto}
+.sj-whead.sj-rtl>.vocab-actions{margin-right:auto}
+.sj-whead.sj-rtl>.sj-swap~.vocab-actions{margin-right:0}
+.sj-panel .sj-plain{gap:9px;margin:2px 0 8px}
+.sj-panel .sj-plain .sj-pf-l{margin:0 0 1px}
+.sj-panel .sj-plain textarea.sj-fmemo,.sj-panel .sj-plain textarea.memo-box{width:min(100%,15em);padding:1px 0 3px;font-size:14.5px;line-height:1.45;border-bottom-color:color-mix(in srgb,var(--uv-lapis,var(--accent)) 24%,transparent)}
+@supports (field-sizing:content){.sj-panel .sj-plain textarea.sj-fmemo,.sj-panel .sj-plain textarea.memo-box{field-sizing:content;width:auto;min-width:8em;max-width:100%}}
+.sj-panel .sj-plain textarea[hidden]{display:none!important}
+.sj-panel .sj-plain .sj-fmemo::placeholder{opacity:.4}
+.sj-panel .sj-pf>.sj-chips{margin:2px 0 0;gap:3px}
+.sj-panel .sj-chip{font-size:11.5px;padding:2px 6px}
+.sj-panel .sj-chips-par{gap:4px 0}
+.sj-panel .sj-pp{gap:4px 12px}
+.sj-panel .sj-pp-i{flex:0 1 7.5em;min-width:5em;padding:1px 0 3px;border-bottom-color:color-mix(in srgb,var(--uv-lapis,var(--accent)) 24%,transparent)}
+@media (pointer:coarse){.sj-panel .sj-chip{padding:4px 8px;font-size:12px}}
+/* 자판 그림 */
+.sj-tl-tip{max-width:min(330px,92vw)}
+.sj-kb{display:flex;flex-direction:column;gap:3px}
+.sj-kb-r{display:flex;gap:3px}
+.sj-kb-k{position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-end;width:24px;height:30px;padding:0 0 2px;box-sizing:border-box;border:1px solid var(--border);border-radius:4px;background:var(--bg-alt,transparent)}
+.sj-kb-k.w{width:30px}
+.sj-kb-k i{position:absolute;left:3px;top:1px;font:500 8.5px/1 var(--sans);font-style:normal;color:var(--text-faint)}
+.sj-kb-k u{position:absolute;right:2px;top:1px;font:10px/1 "Frank Ruhl Libre","Noto Serif Hebrew",var(--serif);text-decoration:none;color:var(--text-sub)}
+.sj-kb-k b{font:500 15px/1.1 "Gentium Plus","Frank Ruhl Libre","Noto Serif Hebrew",var(--serif);color:var(--text-main)}
+.sj-kb-k.v b{color:var(--uv-lapis,var(--accent-dark))}
+.sj-kb-k.x{opacity:.35}
 </style>
 <style id="sj-vocab2-css">
 /* 단어장 2026-12-18: 책 요약 → 연습하기·시험보기. 글자는 줄이고 숫자와 목록을 한눈에 */
