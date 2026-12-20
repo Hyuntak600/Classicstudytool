@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   {
     "ref": "창세기 14:1",
-    "trans": "",
+    "trans": "당시에 시날 왕 아므라벨과 엘라살 왕 아리옥과 엘람 왕 그돌라오멜과 고임 왕 디달이",
     "words": [
       {
         "g": "וַיְהִי"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:2",
-    "trans": "",
+    "trans": "소돔 왕 베라와 고모라 왕 비르사와 아드마 왕 시납과 스보임 왕 세메벨과 벨라 곧 소알 왕과 싸우니라",
     "words": [
       {
         "g": "עָשׂוּ"
@@ -107,7 +107,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:3",
-    "trans": "",
+    "trans": "이들이 다 싯딤 골짜기 곧 지금의 염해에 모였더라",
     "words": [
       {
         "g": "כָּל־אֵלֶּה"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:4",
-    "trans": "",
+    "trans": "이들이 십이 년 동안 그돌라오멜을 섬기다가 제십삼 년에 배반한지라",
     "words": [
       {
         "g": "שְׁתֵּים"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:5",
-    "trans": "",
+    "trans": "제십사 년에 그돌라오멜과 그와 함께 한 왕들이 나와서 아스드롯 가르나임에서 르바 족속을, 함에서 수스 족속을, 사웨 기랴다임에서 엠 족속을 치고",
     "words": [
       {
         "g": "וּבְאַרְבַּע"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:6",
-    "trans": "",
+    "trans": "호리 족속을 그들의 산 세일에서 쳐서 광야 근방 엘바란까지 이르렀으며",
     "words": [
       {
         "g": "וְאֶת־הַחֹרִי"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:7",
-    "trans": "",
+    "trans": "그들이 돌이켜 엔미스밧 곧 가데스에 이르러 아말렉 족속의 온 땅과 하사손다말에 사는 아모리 족속을 친지라",
     "words": [
       {
         "g": "וַיָּשֻׁבוּ"
@@ -307,7 +307,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:8",
-    "trans": "",
+    "trans": "소돔 왕과 고모라 왕과 아드마 왕과 스보임 왕과 벨라 곧 소알 왕이 나와서 싯딤 골짜기에서 그들과 전쟁을 하기 위하여 진을 쳤더니",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:9",
-    "trans": "",
+    "trans": "엘람 왕 그돌라오멜과 고임 왕 디달과 시날 왕 아므라벨과 엘라살 왕 아리옥 네 왕이 곧 그 다섯 왕과 맞서니라",
     "words": [
       {
         "g": "אֵת"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:10",
-    "trans": "",
+    "trans": "싯딤 골짜기에는 역청 구덩이가 많은지라 소돔 왕과 고모라 왕이 달아날 때에 군사가 거기 빠지고 그 나머지는 산으로 도망하매",
     "words": [
       {
         "g": "וְעֵמֶק"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:11",
-    "trans": "",
+    "trans": "네 왕이 소돔과 고모라의 모든 재물과 양식을 빼앗아 가고",
     "words": [
       {
         "g": "וַיִּקְחוּ"
@@ -485,7 +485,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:12",
-    "trans": "",
+    "trans": "소돔에 거주하는 아브람의 조카 롯도 사로잡고 그 재물까지 노략하여 갔더라",
     "words": [
       {
         "g": "וַיִּקְחוּ"
@@ -519,7 +519,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:13",
-    "trans": "",
+    "trans": "도망한 자가 와서 히브리 사람 아브람에게 알리니 그 때에 아브람이 아모리 족속 마므레의 상수리 수풀 근처에 거주하였더라 마므레는 에스골의 형제요 또 아넬의 형제라 이들은 아브람과 동맹한 사람들이더라",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -577,7 +577,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:14",
-    "trans": "",
+    "trans": "아브람이 그의 조카가 사로잡혔음을 듣고 집에서 길리고 훈련된 자 삼백십팔 명을 거느리고 단까지 쫓아가서",
     "words": [
       {
         "g": "וַיִּשְׁמַע"
@@ -629,7 +629,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:15",
-    "trans": "",
+    "trans": "그와 그의 가신들이 나뉘어 밤에 그들을 쳐부수고 다메섹 왼편 호바까지 쫓아가",
     "words": [
       {
         "g": "וַיֵּחָלֵק"
@@ -669,7 +669,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:16",
-    "trans": "",
+    "trans": "모든 빼앗겼던 재물과 자기의 조카 롯과 그의 재물과 또 부녀와 친척을 다 찾아왔더라",
     "words": [
       {
         "g": "וַיָּשֶׁב"
@@ -709,7 +709,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:17",
-    "trans": "",
+    "trans": "아브람이 그돌라오멜과 그와 함께 한 왕들을 쳐부수고 돌아올 때에 소돔 왕이 사웨 골짜기 곧 왕의 골짜기로 나와 그를 영접하였고",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -761,7 +761,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:18",
-    "trans": "",
+    "trans": "살렘 왕 멜기세덱이 떡과 포도주를 가지고 나왔으니 그는 지극히 높으신 하나님의 제사장이었더라",
     "words": [
       {
         "g": "וּמַלְכִּי־צֶדֶק"
@@ -798,7 +798,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:19",
-    "trans": "",
+    "trans": "그가 아브람에게 축복하여 이르되 천지의 주재이시요 지극히 높으신 하나님이여 아브람에게 복을 주옵소서",
     "words": [
       {
         "g": "וַיְבָרְכֵהוּ"
@@ -832,7 +832,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:20",
-    "trans": "",
+    "trans": "너희 대적을 네 손에 붙이신 지극히 높으신 하나님을 찬송할지로다 하매 아브람이 그 얻은 것에서 십분의 일을 멜기세덱에게 주었더라",
     "words": [
       {
         "g": "וּבָרוּךְ"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:21",
-    "trans": "",
+    "trans": "소돔 왕이 아브람에게 이르되 사람은 내게 보내고 물품은 네가 가지라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -894,7 +894,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:22",
-    "trans": "",
+    "trans": "아브람이 소돔 왕에게 이르되 천지의 주재이시며 지극히 높으신 하나님 여호와께 내가 손을 들어 맹세하노니",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -937,7 +937,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:23",
-    "trans": "",
+    "trans": "네게 속한 것은 실 한 오라기나 신발 끈 한 가닥도 내가 가지지 아니하리라 네가 아브람으로 치부하게 하였다 할까 하여 두려워함이라",
     "words": [
       {
         "g": "אִם־מִחוּט"
@@ -974,7 +974,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis14'] = [
   },
   {
     "ref": "창세기 14:24",
-    "trans": "",
+    "trans": "오직 젊은이들이 먹은 것과 나와 동행한 아넬과 에스골과 마므레의 분깃을 제할지니 그들이 그 분깃을 가질 것이니라",
     "words": [
       {
         "g": "בִּלְעָדַי"

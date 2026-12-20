@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   {
     "ref": "창세기 18:1",
-    "trans": "",
+    "trans": "여호와께서 마므레의 상수리나무들이 있는 곳에서 아브라함에게 나타나시니라 날이 뜨거울 때에 그가 장막 문에 앉아 있다가",
     "words": [
       {
         "g": "וַיֵּרָא"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:2",
-    "trans": "",
+    "trans": "눈을 들어 본즉 사람 셋이 맞은편에 서 있는지라 그가 그들을 보자 곧 장막 문에서 달려나가 영접하며 몸을 땅에 굽혀",
     "words": [
       {
         "g": "וַיִּשָּׂא"
@@ -92,7 +92,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:3",
-    "trans": "",
+    "trans": "이르되 내 주여 내가 주께 은혜를 입었사오면 원하건대 종을 떠나 지나가지 마시옵고",
     "words": [
       {
         "g": "וַיֹּאמַר"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:4",
-    "trans": "",
+    "trans": "물을 조금 가져오게 하사 당신들의 발을 씻으시고 나무 아래에서 쉬소서",
     "words": [
       {
         "g": "יֻקַּח־נָא"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:5",
-    "trans": "",
+    "trans": "내가 떡을 조금 가져오리니 당신들의 마음을 상쾌하게 하신 후에 지나가소서 당신들이 종에게 오셨음이니이다 그들이 이르되 네 말대로 그리하라",
     "words": [
       {
         "g": "וְאֶקְחָה"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:6",
-    "trans": "",
+    "trans": "아브라함이 급히 장막으로 가서 사라에게 이르되 속히 고운 가루 세 스아를 가져다가 반죽하여 떡을 만들라 하고",
     "words": [
       {
         "g": "וַיְמַהֵר"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:7",
-    "trans": "",
+    "trans": "아브라함이 또 가축 떼에게로 달려가서 기름지고 좋은 송아지를 잡아 하인에게 주니 그가 급히 요리한지라",
     "words": [
       {
         "g": "וְאֶל־הַבָּקָר"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:8",
-    "trans": "",
+    "trans": "아브라함이 엉긴 젖과 우유와 하인이 요리한 송아지를 가져다가 그들 앞에 차려 놓고 나무 아래에 모셔 서매 그들이 먹으니라",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:9",
-    "trans": "",
+    "trans": "그들이 아브라함에게 이르되 네 아내 사라가 어디 있느냐 대답하되 장막에 있나이다",
     "words": [
       {
         "g": "וַיֹּאמְרוּ"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:10",
-    "trans": "",
+    "trans": "그가 이르시되 내년 이맘때 내가 반드시 네게로 돌아오리니 네 아내 사라에게 아들이 있으리라 하시니 사라가 그 뒤 장막 문에서 들었더라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:11",
-    "trans": "",
+    "trans": "아브라함과 사라는 나이가 많아 늙었고 사라에게는 여성의 생리가 끊어졌는지라",
     "words": [
       {
         "g": "וְאַבְרָהָם"
@@ -461,7 +461,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:12",
-    "trans": "",
+    "trans": "사라가 속으로 웃고 이르되 내가 노쇠하였고 내 주인도 늙었으니 내게 어찌 즐거움이 있으리요",
     "words": [
       {
         "g": "וַתִּצְחַק"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:13",
-    "trans": "",
+    "trans": "여호와께서 아브라함에게 이르시되 사라가 왜 웃으며 이르기를 내가 늙었거늘 어떻게 아들을 낳으리요 하느냐",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:14",
-    "trans": "",
+    "trans": "여호와께 능하지 못한 일이 있겠느냐 기한이 이를 때에 내가 네게로 돌아오리니 사라에게 아들이 있으리라",
     "words": [
       {
         "g": "הֲיִפָּלֵא"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:15",
-    "trans": "",
+    "trans": "사라가 두려워서 부인하여 이르되 내가 웃지 아니하였나이다 이르시되 아니라 네가 웃었느니라",
     "words": [
       {
         "g": "וַתְּכַחֵשׁ"
@@ -621,7 +621,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:16",
-    "trans": "",
+    "trans": "그 사람들이 거기서 일어나서 소돔으로 향하고 아브라함은 그들을 전송하러 함께 나가니라",
     "words": [
       {
         "g": "וַיָּקֻמוּ"
@@ -658,7 +658,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:17",
-    "trans": "",
+    "trans": "여호와께서 이르시되 내가 하려는 것을 아브라함에게 숨기겠느냐",
     "words": [
       {
         "g": "וַיהֹוָה"
@@ -689,7 +689,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:18",
-    "trans": "",
+    "trans": "아브라함은 강대한 나라가 되고 천하 만민은 그로 말미암아 복을 받게 될 것이 아니냐",
     "words": [
       {
         "g": "וְאַבְרָהָם"
@@ -729,7 +729,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:19",
-    "trans": "",
+    "trans": "내가 그로 그 자식과 권속에게 명하여 여호와의 도를 지켜 의와 공도를 행하게 하려고 그를 택하였나니 이는 나 여호와가 아브라함에게 대하여 말한 일을 이루려 함이니라",
     "words": [
       {
         "g": "כִּי"
@@ -799,7 +799,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:20",
-    "trans": "",
+    "trans": "여호와께서 또 이르시되 소돔과 고모라에 대한 부르짖음이 크고 그 죄악이 심히 무거우니",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:21",
-    "trans": "",
+    "trans": "내가 이제 내려가서 그 모든 행한 것이 과연 내게 들린 부르짖음과 같은지 그렇지 않은지 내가 보고 알려 하노라",
     "words": [
       {
         "g": "אֵרֲדָה־נָּא"
@@ -870,7 +870,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:22",
-    "trans": "",
+    "trans": "그 사람들이 거기서 떠나 소돔으로 향하여 가고 아브라함은 여호와 앞에 그대로 섰더니",
     "words": [
       {
         "g": "וַיִּפְנוּ"
@@ -907,7 +907,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:23",
-    "trans": "",
+    "trans": "아브라함이 가까이 나아가 이르되 주께서 의인을 악인과 함께 멸하려 하시나이까",
     "words": [
       {
         "g": "וַיִּגַּשׁ"
@@ -935,7 +935,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:24",
-    "trans": "",
+    "trans": "그 성 중에 의인 오십 명이 있을지라도 주께서 그 곳을 멸하시고 그 오십 의인을 위하여 용서하지 아니하시리이까",
     "words": [
       {
         "g": "אוּלַי"
@@ -987,7 +987,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:25",
-    "trans": "",
+    "trans": "주께서 이같이 하사 의인을 악인과 함께 죽이심은 부당하오며 의인과 악인을 같이 하심도 부당하니이다 세상을 심판하시는 이가 정의를 행하실 것이 아니니이까",
     "words": [
       {
         "g": "חָלִלָה"
@@ -1048,7 +1048,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:26",
-    "trans": "",
+    "trans": "여호와께서 이르시되 내가 만일 소돔 성읍 가운데에서 의인 오십 명을 찾으면 그들을 위하여 온 지역을 용서하리라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1088,7 +1088,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:27",
-    "trans": "",
+    "trans": "아브라함이 대답하여 이르되 나는 티끌이나 재와 같사오나 감히 주께 아뢰나이다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -1125,7 +1125,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:28",
-    "trans": "",
+    "trans": "오십 의인 중에 오 명이 부족하다면 그 오 명이 부족함으로 말미암아 온 성읍을 멸하시리이까 이르시되 내가 거기서 사십오 명을 찾으면 멸하지 아니하리라",
     "words": [
       {
         "g": "אוּלַי"
@@ -1177,7 +1177,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:29",
-    "trans": "",
+    "trans": "아브라함이 또 아뢰어 이르되 거기서 사십 명을 찾으시면 어찌 하려 하시나이까 이르시되 사십 명으로 말미암아 멸하지 아니하리라",
     "words": [
       {
         "g": "וַיֹּסֶף"
@@ -1226,7 +1226,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:30",
-    "trans": "",
+    "trans": "아브라함이 이르되 내 주여 노하지 마시옵고 말씀하게 하옵소서 거기서 삼십 명을 찾으시면 어찌 하려 하시나이까 이르시되 내가 거기서 삼십 명을 찾으면 그리하지 아니하리라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1278,7 +1278,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:31",
-    "trans": "",
+    "trans": "아브라함이 또 이르되 내가 감히 내 주께 아뢰나이다 거기서 이십 명을 찾으시면 어찌 하려 하시나이까 이르시되 내가 이십 명으로 말미암아 그리하지 아니하리라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1327,7 +1327,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:32",
-    "trans": "",
+    "trans": "아브라함이 또 이르되 주는 노하지 마옵소서 내가 이번만 더 아뢰리이다 거기서 십 명을 찾으시면 어찌 하려 하시나이까 이르시되 내가 십 명으로 말미암아 멸하지 아니하리라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1379,7 +1379,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis18'] = [
   },
   {
     "ref": "창세기 18:33",
-    "trans": "",
+    "trans": "여호와께서 아브라함과 말씀을 마치시고 가시니 아브라함도 자기 곳으로 돌아갔더라",
     "words": [
       {
         "g": "וַיֵּלֶךְ"

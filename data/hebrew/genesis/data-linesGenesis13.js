@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   {
     "ref": "창세기 13:1",
-    "trans": "",
+    "trans": "아브람이 애굽에서 나올새 그와 그의 아내와 모든 소유며 롯도 함께 네게브로 올라가니",
     "words": [
       {
         "g": "וַיַּעַל"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:2",
-    "trans": "",
+    "trans": "아브람에게 가축과 은과 금이 풍부하였더라",
     "words": [
       {
         "g": "וְאַבְרָם"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:3",
-    "trans": "",
+    "trans": "그가 네게브에서부터 길을 떠나 벧엘에 이르며 벧엘과 아이 사이 전에 장막 쳤던 곳에 이르니",
     "words": [
       {
         "g": "וַיֵּלֶךְ"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:4",
-    "trans": "",
+    "trans": "그가 처음으로 제단을 쌓은 곳이라 그가 거기서 여호와의 이름을 불렀더라",
     "words": [
       {
         "g": "אֶל־מְקוֹם"
@@ -145,7 +145,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:5",
-    "trans": "",
+    "trans": "아브람과 동행하는 롯도 양과 소와 장막이 있으므로",
     "words": [
       {
         "g": "וְגַם־לְלוֹט"
@@ -170,7 +170,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:6",
-    "trans": "",
+    "trans": "그 땅이 그들이 동거하기에 넉넉하지 못하였으니 곧 그들의 소유가 많아서 동거할 수 없었음이니라",
     "words": [
       {
         "g": "וְלֹא־נָשָׂא"
@@ -213,7 +213,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:7",
-    "trans": "",
+    "trans": "그러므로 아브람의 가축의 목자와 롯의 가축의 목자가 서로 다투고 또 가나안 사람과 브리스 사람도 그 땅에 거주하였는지라",
     "words": [
       {
         "g": "וַיְהִי־רִיב"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:8",
-    "trans": "",
+    "trans": "아브람이 롯에게 이르되 우리는 한 친족이라 나나 너나 내 목자나 네 목자나 서로 다투게 하지 말자",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -308,7 +308,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:9",
-    "trans": "",
+    "trans": "네 앞에 온 땅이 있지 아니하냐 나를 떠나가라 네가 좌하면 나는 우하고 네가 우하면 나는 좌하리라",
     "words": [
       {
         "g": "הֲלֹא"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:10",
-    "trans": "",
+    "trans": "이에 롯이 눈을 들어 요단 지역을 바라본즉 소알까지 온 땅에 물이 넉넉하니 여호와께서 소돔과 고모라를 멸하시기 전이었으므로 여호와의 동산 같고 애굽 땅과 같았더라",
     "words": [
       {
         "g": "וַיִּשָּׂא־לוֹט"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:11",
-    "trans": "",
+    "trans": "그러므로 롯이 요단 온 지역을 택하고 동으로 옮기니 그들이 서로 떠난지라",
     "words": [
       {
         "g": "וַיִּבְחַר־לוֹ"
@@ -449,7 +449,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:12",
-    "trans": "",
+    "trans": "아브람은 가나안 땅에 거주하였고 롯은 그 지역의 도시들에 머무르며 그 장막을 옮겨 소돔까지 이르렀더라",
     "words": [
       {
         "g": "אַבְרָם"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:13",
-    "trans": "",
+    "trans": "소돔 사람은 악하여 여호와 앞에 큰 죄인이었더라",
     "words": [
       {
         "g": "וְאַנְשֵׁי"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:14",
-    "trans": "",
+    "trans": "롯이 아브람을 떠난 후에 여호와께서 아브람에게 이르시되 너는 눈을 들어 너 있는 곳에서 북쪽과 남쪽 그리고 동쪽과 서쪽을 바라보라",
     "words": [
       {
         "g": "וַיהוָה"
@@ -566,7 +566,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:15",
-    "trans": "",
+    "trans": "보이는 땅을 내가 너와 네 자손에게 주리니 영원히 이르리라",
     "words": [
       {
         "g": "כִּי"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:16",
-    "trans": "",
+    "trans": "내가 네 자손이 땅의 티끌 같게 하리니 사람이 땅의 티끌을 능히 셀 수 있을진대 네 자손도 세리라",
     "words": [
       {
         "g": "וְשַׂמְתִּי"
@@ -640,7 +640,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:17",
-    "trans": "",
+    "trans": "너는 일어나 그 땅을 종과 횡으로 두루 다녀 보라 내가 그것을 네게 주리라",
     "words": [
       {
         "g": "קוּם"
@@ -671,7 +671,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis13'] = [
   },
   {
     "ref": "창세기 13:18",
-    "trans": "",
+    "trans": "이에 아브람이 장막을 옮겨 헤브론에 있는 마므레 상수리 수풀에 이르러 거주하며 거기서 여호와를 위하여 제단을 쌓았더라",
     "words": [
       {
         "g": "וַיֶּאֱהַל"
