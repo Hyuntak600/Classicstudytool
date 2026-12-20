@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   {
     "ref": "민수기 33:1",
-    "trans": "",
+    "trans": "이것들이 모세와 아론의 손으로 그들의 군대들대로 이집트 땅에서 나온 이스라엘의 아들들의 떠남들(맛사에)이다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:2",
-    "trans": "",
+    "trans": "그리고 모세가 여호와의 입에 따라 그들의 떠남들대로 그들이 나간 곳들을 기록하였다. 그리고 이것들이 그들이 나간 곳들대로 그들의 떠남들이다",
     "words": [
       {
         "g": "וַיִּכְתֹּב"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:3",
-    "trans": "",
+    "trans": "그리고 그들이 첫째 달, 첫째 달의 열다섯째 날에 라암셋에서 떠났다. 유월절 이튿날에 이스라엘의 아들들이 온 이집트의 눈앞에서 높이 든 손으로 나갔다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:4",
-    "trans": "",
+    "trans": "그리고 이집트는 여호와께서 그들 가운데서 치신 모든 맏아들을 묻고 있었다. 그리고 그들의 신들에게 여호와께서 심판들을 행하셨다",
     "words": [
       {
         "g": "וּמִצְרַיִם"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:5",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 라암셋에서 떠나 숙곳에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:6",
-    "trans": "",
+    "trans": "그리고 그들이 숙곳에서 떠나 광야의 끝에 있는 에담에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:7",
-    "trans": "",
+    "trans": "그리고 그들이 에담에서 떠나 바알스본 앞에 있는 비하히롯으로 돌아갔다. 그리고 그들이 믹돌 앞에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:8",
-    "trans": "",
+    "trans": "그리고 그들이 하히롯 앞에서 떠나 바다 가운데로 광야로 건너갔다. 그리고 그들이 에담 광야에서 사흘 길을 가서 마라에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:9",
-    "trans": "",
+    "trans": "그리고 그들이 마라에서 떠나 엘림에 이르렀다. 그리고 엘림에는 물의 샘 열둘과 종려나무 일흔이 있었다. 그리고 그들이 거기에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:10",
-    "trans": "",
+    "trans": "그리고 그들이 엘림에서 떠나 갈대 바다(얌 수프) 곁에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:11",
-    "trans": "",
+    "trans": "그리고 그들이 갈대 바다에서 떠나 신 광야에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:12",
-    "trans": "",
+    "trans": "그리고 그들이 신 광야에서 떠나 돕가에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:13",
-    "trans": "",
+    "trans": "그리고 그들이 돕가에서 떠나 알루스에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -436,7 +436,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:14",
-    "trans": "",
+    "trans": "그리고 그들이 알루스에서 떠나 르비딤에 진을 쳤다. 그리고 거기에 백성이 마실 물이 없었다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:15",
-    "trans": "",
+    "trans": "그리고 그들이 르비딤에서 떠나 시내 광야에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:16",
-    "trans": "",
+    "trans": "그리고 그들이 시내 광야에서 떠나 기브롯 핫다아와에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -517,7 +517,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:17",
-    "trans": "",
+    "trans": "그리고 그들이 기브롯 핫다아와에서 떠나 하세롯에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:18",
-    "trans": "",
+    "trans": "그리고 그들이 하세롯에서 떠나 릿마에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -558,7 +558,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:19",
-    "trans": "",
+    "trans": "그리고 그들이 릿마에서 떠나 림몬 베레스에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:20",
-    "trans": "",
+    "trans": "그리고 그들이 림몬 베레스에서 떠나 립나에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:21",
-    "trans": "",
+    "trans": "그리고 그들이 립나에서 떠나 릿사에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -621,7 +621,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:22",
-    "trans": "",
+    "trans": "그리고 그들이 릿사에서 떠나 그헬라다에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -640,7 +640,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:23",
-    "trans": "",
+    "trans": "그리고 그들이 그헬라다에서 떠나 세벨 산에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -659,7 +659,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:24",
-    "trans": "",
+    "trans": "그리고 그들이 세벨 산에서 떠나 하라다에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -678,7 +678,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:25",
-    "trans": "",
+    "trans": "그리고 그들이 하라다에서 떠나 막헬롯에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:26",
-    "trans": "",
+    "trans": "그리고 그들이 막헬롯에서 떠나 다핫에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -716,7 +716,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:27",
-    "trans": "",
+    "trans": "그리고 그들이 다핫에서 떠나 데라에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -735,7 +735,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:28",
-    "trans": "",
+    "trans": "그리고 그들이 데라에서 떠나 밋가에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -754,7 +754,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:29",
-    "trans": "",
+    "trans": "그리고 그들이 밋가에서 떠나 하스모나에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -773,7 +773,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:30",
-    "trans": "",
+    "trans": "그리고 그들이 하스모나에서 떠나 모세롯에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -792,7 +792,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:31",
-    "trans": "",
+    "trans": "그리고 그들이 모세롯에서 떠나 브네야아간에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:32",
-    "trans": "",
+    "trans": "그리고 그들이 브네야아간에서 떠나 홀하깃갓에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -839,7 +839,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:33",
-    "trans": "",
+    "trans": "그리고 그들이 홀하깃갓에서 떠나 욧바다에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -861,7 +861,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:34",
-    "trans": "",
+    "trans": "그리고 그들이 욧바다에서 떠나 아브로나에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -880,7 +880,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:35",
-    "trans": "",
+    "trans": "그리고 그들이 아브로나에서 떠나 에시온 게벨에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -902,7 +902,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:36",
-    "trans": "",
+    "trans": "그리고 그들이 에시온 게벨에서 떠나 신 광야, 곧 가데스에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -930,7 +930,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:37",
-    "trans": "",
+    "trans": "그리고 그들이 가데스에서 떠나 에돔 땅의 끝에 있는 호르 산에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -961,7 +961,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:38",
-    "trans": "",
+    "trans": "그리고 제사장 아론이 여호와의 입에 따라 호르 산으로 올라가서 거기서 죽었다, 이스라엘의 아들들이 이집트 땅에서 나온 지 사십째 해, 다섯째 달, 그 달의 첫째 날에",
     "words": [
       {
         "g": "וַיַּעַל"
@@ -1025,7 +1025,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:39",
-    "trans": "",
+    "trans": "그리고 아론은 호르 산에서 죽을 때에 백이십삼 세(해의 아들)였다",
     "words": [
       {
         "g": "וְאַהֲרֹן"
@@ -1056,7 +1056,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:40",
-    "trans": "",
+    "trans": "그리고 가나안 땅의 네게브에 거주하던 가나안 사람 아랏 왕이 이스라엘의 아들들이 온다는 것을 들었다",
     "words": [
       {
         "g": "וַיִּשְׁמַע"
@@ -1096,7 +1096,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:41",
-    "trans": "",
+    "trans": "그리고 그들이 호르 산에서 떠나 살모나에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -1118,7 +1118,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:42",
-    "trans": "",
+    "trans": "그리고 그들이 살모나에서 떠나 부논에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -1137,7 +1137,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:43",
-    "trans": "",
+    "trans": "그리고 그들이 부논에서 떠나 오봇에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -1156,7 +1156,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:44",
-    "trans": "",
+    "trans": "그리고 그들이 오봇에서 떠나 모압의 경계에 있는 이예아바림에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -1184,7 +1184,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:45",
-    "trans": "",
+    "trans": "그리고 그들이 이임에서 떠나 디본 갓에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -1206,7 +1206,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:46",
-    "trans": "",
+    "trans": "그리고 그들이 디본 갓에서 떠나 알몬 디블라다임에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -1231,7 +1231,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:47",
-    "trans": "",
+    "trans": "그리고 그들이 알몬 디블라다임에서 떠나 느보 앞 아바림 산들에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -1262,7 +1262,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:48",
-    "trans": "",
+    "trans": "그리고 그들이 아바림 산들에서 떠나 여리고 (맞은편) 요단 곁 모압의 평지들에 진을 쳤다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -1296,7 +1296,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:49",
-    "trans": "",
+    "trans": "그리고 그들이 요단 곁에, 벧여시못에서부터 아벨싯딤까지 모압의 평지들에 진을 쳤다",
     "words": [
       {
         "g": "וַיַּחֲנוּ"
@@ -1330,7 +1330,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:50",
-    "trans": "",
+    "trans": "그리고 여호와가 여리고 (맞은편) 요단 곁 모압의 평지들에서 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -1361,7 +1361,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:51",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하고 그들에게 말하라. '너희가 요단을 건너 가나안 땅으로 들어갈 때에,",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -1401,7 +1401,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:52",
-    "trans": "",
+    "trans": "너희는 그 땅의 모든 거주자들을 너희 앞에서 쫓아내고, 그들의 모든 새긴 형상들(마스키요트)을 멸하고, 그들의 부어 만든 모든 형상들을 멸하고, 그들의 모든 산당들을 없애라.",
     "words": [
       {
         "g": "וְהוֹרַשְׁתֶּם"
@@ -1450,7 +1450,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:53",
-    "trans": "",
+    "trans": "그리고 너희는 그 땅을 차지하고 그 안에 거주하라. 내가 그 땅을 너희에게 차지하라고 주었기 때문이다.",
     "words": [
       {
         "g": "וְהוֹרַשְׁתֶּם"
@@ -1484,7 +1484,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:54",
-    "trans": "",
+    "trans": "그리고 너희는 그 땅을 너희의 가족들대로 제비로 유업으로 받으라. 많은 자에게는 너희가 그의 유업을 많게 하고, 적은 자에게는 너는 그의 유업을 적게 하라. 그를 위한 제비가 거기로 나오는 곳, 그것이 그의 것이 되리라. 너희 조상들의 지파들대로 너희는 유업으로 받으라.",
     "words": [
       {
         "g": "וְהִתְנַחַלְתֶּם"
@@ -1551,7 +1551,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:55",
-    "trans": "",
+    "trans": "그러나 만일 너희가 그 땅의 거주자들을 너희 앞에서 쫓아내지 않으면, 너희가 그들 중에서 남겨 두는 자들이 너희의 눈들에 가시들이 되고 너희의 옆구리들에 찌르는 것들이 되리라. 그리고 그들이 너희가 거주하는 그 땅에서 너희를 괴롭히리라.",
     "words": [
       {
         "g": "וְאִם־לֹא"
@@ -1618,7 +1618,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers33'] = [
   },
   {
     "ref": "민수기 33:56",
-    "trans": "",
+    "trans": "그리고 내가 그들에게 행하려고 생각한 대로 내가 너희에게 행하리라.'\"",
     "words": [
       {
         "g": "וְהָיָה"
