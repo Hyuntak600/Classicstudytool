@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   {
     "ref": "민수기 31:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들의 원수를 미디안 사람들에게서 갚으라(복수를 복수하라). 그 후에 너는 너의 백성들에게로 모아들여지리라.\"",
     "words": [
       {
         "g": "נְקֹם"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:3",
-    "trans": "",
+    "trans": "그리고 모세가 백성에게 말하여 말하였다. \"너희 중에서 사람들을 군대를 위하여 무장시키라(헤할레추). 그리고 그들이 미디안을 치러 가서 여호와의 원수를 미디안에게 갚게 하라.",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:4",
-    "trans": "",
+    "trans": "지파마다 천 명, 지파마다 천 명을, 이스라엘의 모든 지파들에서 너희는 군대로 보내라.\"",
     "words": [
       {
         "g": "אֶלֶף"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:5",
-    "trans": "",
+    "trans": "그리고 이스라엘의 천천 중에서 지파마다 천 명, 군대로 무장한 만 이천이 넘겨졌다(뽑혔다)",
     "words": [
       {
         "g": "וַיִּמָּסְרוּ"
@@ -170,7 +170,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:6",
-    "trans": "",
+    "trans": "그리고 모세가 그들을, 지파마다 천 명을 군대로, 그들과 제사장 엘르아살의 아들 비느하스를 군대로 보냈다. 그리고 거룩한 기구들과 나팔 소리의 나팔들이 그의 손에 있었다",
     "words": [
       {
         "g": "וַיִּשְׁלַח"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:7",
-    "trans": "",
+    "trans": "그리고 그들이 여호와께서 모세에게 명령하신 대로 미디안을 쳐서 싸웠다. 그리고 그들이 모든 남자를 죽였다",
     "words": [
       {
         "g": "וַיִּצְבְּאוּ"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:8",
-    "trans": "",
+    "trans": "그리고 미디안의 왕들을 그들이 그들의 찔린 자들과 함께 죽였다. 에위와 레겜과 수르와 후르와 레바, 미디안의 다섯 왕이다. 그리고 브올의 아들 발람을 그들이 칼로 죽였다",
     "words": [
       {
         "g": "וְאֶת־מַלְכֵי"
@@ -314,7 +314,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:9",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 미디안의 여자들과 그들의 어린아이들을 사로잡고, 그들의 모든 짐승과 그들의 모든 가축과 그들의 모든 재산을 약탈하였다",
     "words": [
       {
         "g": "וַיִּשְׁבּוּ"
@@ -351,7 +351,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:10",
-    "trans": "",
+    "trans": "그리고 그들의 거주지들에 있는 그들의 모든 성읍들과 그들의 모든 진(티로트)을 그들이 불로 살랐다",
     "words": [
       {
         "g": "וְאֵת"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:11",
-    "trans": "",
+    "trans": "그리고 그들이 모든 노략물과 모든 탈취물을 사람(아담)과 짐승 중에서 취하였다",
     "words": [
       {
         "g": "וַיִּקְחוּ"
@@ -404,7 +404,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:12",
-    "trans": "",
+    "trans": "그리고 그들이 포로와 탈취물과 노략물을 여리고 (맞은편) 요단 곁 모압의 평지들에 있는 진영으로, 모세와 제사장 엘르아살과 이스라엘의 아들들의 회중에게 가져왔다",
     "words": [
       {
         "g": "וַיָּבִאוּ"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:13",
-    "trans": "",
+    "trans": "그리고 모세와 제사장 엘르아살과 회중의 모든 족장들이 그들을 맞으러 진영 밖으로 나갔다",
     "words": [
       {
         "g": "וַיֵּצְאוּ"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:14",
-    "trans": "",
+    "trans": "그리고 모세가 군대의 감독들, 싸움에서 돌아온 천부장들과 백부장들에게 진노하였다",
     "words": [
       {
         "g": "וַיִּקְצֹף"
@@ -533,7 +533,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:15",
-    "trans": "",
+    "trans": "그리고 모세가 그들에게 말하였다. \"너희가 모든 여자를 살려 두었느냐?",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:16",
-    "trans": "",
+    "trans": "보라, 이들이 발람의 말로 이스라엘의 아들들에게 브올의 일로 여호와께 범죄를 범하게 하였다. 그리고 재앙이 여호와의 회중에게 있었다.",
     "words": [
       {
         "g": "הֵן"
@@ -604,7 +604,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:17",
-    "trans": "",
+    "trans": "그리고 이제 어린아이들 중 모든 남자를 죽이고, 남자의 누움으로 남자를 안 모든 여자를 죽이라.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -641,7 +641,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:18",
-    "trans": "",
+    "trans": "그러나 남자의 누움을 알지 못한 여자들 중 모든 어린아이는 너희를 위하여 살려 두라.",
     "words": [
       {
         "g": "וְכֹל"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:19",
-    "trans": "",
+    "trans": "그리고 너희는 이레 동안 진영 밖에 진을 치라. 생명(사람)을 죽인 모든 자와 찔린 자에 닿은 모든 자는 셋째 날과 일곱째 날에, 너희와 너희의 포로는 스스로 죄를 씻으라.",
     "words": [
       {
         "g": "וְאַתֶּם"
@@ -739,7 +739,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:20",
-    "trans": "",
+    "trans": "그리고 모든 옷과 모든 가죽 기구와 염소(털)로 만든 모든 것과 모든 나무 기구를 너희는 죄를 씻어 깨끗하게 하라.\"",
     "words": [
       {
         "g": "וְכָל־בֶּגֶד"
@@ -764,7 +764,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:21",
-    "trans": "",
+    "trans": "그리고 제사장 엘르아살이 싸움에 나갔던 군대의 사람들에게 말하였다. \"이것이 여호와께서 모세에게 명령하신 가르침(토라)의 규례이다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -810,7 +810,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:22",
-    "trans": "",
+    "trans": "오직 금과 은과 놋과 철과 주석과 납,",
     "words": [
       {
         "g": "אַךְ"
@@ -838,7 +838,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:23",
-    "trans": "",
+    "trans": "불을 견딜 모든 것은 너희가 불로 지나가게 하라. 그러면 그것이 정결하게 되리라. 오직 부정을 씻는 물로도 그것이 죄를 씻으리라. 그리고 불을 견디지 못할 모든 것은 너희가 물로 지나가게 하라.",
     "words": [
       {
         "g": "כָּל־דָּבָר"
@@ -893,7 +893,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:24",
-    "trans": "",
+    "trans": "그리고 너희는 일곱째 날에 너희의 옷들을 빨라. 그리고 너희가 정결하게 되리라. 그리고 그 후에 너희는 진영으로 들어오라.\"",
     "words": [
       {
         "g": "וְכִבַּסְתֶּם"
@@ -924,7 +924,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:25",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -943,7 +943,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:26",
-    "trans": "",
+    "trans": "\"너와 제사장 엘르아살과 회중의 조상들의 머리들은 사람(아담)과 짐승 중에서 사로잡힌 탈취물의 머리(수)를 들라(세라).",
     "words": [
       {
         "g": "שָׂא"
@@ -989,7 +989,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:27",
-    "trans": "",
+    "trans": "그리고 너는 탈취물을 군대로 나간, 싸움을 잡은 자들과 온 회중 사이에 반으로 나누라.",
     "words": [
       {
         "g": "וְחָצִיתָ"
@@ -1023,7 +1023,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:28",
-    "trans": "",
+    "trans": "그리고 너는 군대로 나간 싸움의 사람들에게서 여호와께 세금(메케스)을 들어 올리라. 오백에서 하나의 생명을, 사람과 소와 나귀와 양 떼에서 (취하라).",
     "words": [
       {
         "g": "וַהֲרֵמֹתָ"
@@ -1078,7 +1078,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:29",
-    "trans": "",
+    "trans": "그들의 절반에서 너희는 취하여 제사장 엘르아살에게 여호와의 들어 올리는 제물로 주라.",
     "words": [
       {
         "g": "מִמַּחֲצִיתָם"
@@ -1106,7 +1106,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:30",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들의 절반에서 너는 오십에서 하나 잡힌 것을, 사람과 소와 나귀와 양 떼, 모든 짐승에서 취하여 그것들을 여호와의 성막의 지킬 것을 지키는 레위인들에게 주라.\"",
     "words": [
       {
         "g": "וּמִמַּחֲצִת"
@@ -1167,7 +1167,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:31",
-    "trans": "",
+    "trans": "그리고 모세와 제사장 엘르아살이 여호와께서 모세에게 명령하신 대로 행하였다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -1198,7 +1198,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:32",
-    "trans": "",
+    "trans": "그리고 탈취물, 군대의 백성이 노략한 노략물의 나머지는 양 떼 육십칠만 오천이었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -1247,7 +1247,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:33",
-    "trans": "",
+    "trans": "그리고 소는 칠만 이천,",
     "words": [
       {
         "g": "וּבָקָר"
@@ -1266,7 +1266,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:34",
-    "trans": "",
+    "trans": "그리고 나귀는 육만 일천이었다",
     "words": [
       {
         "g": "וַחֲמֹרִים"
@@ -1285,7 +1285,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:35",
-    "trans": "",
+    "trans": "그리고 사람(아담)의 생명은 남자의 누움을 알지 못한 여자들 중에서 모든 생명이 삼만 이천이었다",
     "words": [
       {
         "g": "וְנֶפֶשׁ"
@@ -1325,7 +1325,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:36",
-    "trans": "",
+    "trans": "그리고 군대로 나간 자들의 몫인 절반은 양 떼의 수가 삼십삼만 칠천오백이었다",
     "words": [
       {
         "g": "וַתְּהִי"
@@ -1377,7 +1377,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:37",
-    "trans": "",
+    "trans": "그리고 양 떼에서 여호와께 (드린) 세금은 육백칠십오였다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -1408,7 +1408,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:38",
-    "trans": "",
+    "trans": "그리고 소는 삼만 육천이요, 그것들의 여호와께 (드린) 세금은 칠십이였다",
     "words": [
       {
         "g": "וְהַבָּקָר"
@@ -1439,7 +1439,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:39",
-    "trans": "",
+    "trans": "그리고 나귀는 삼만 오백이요, 그것들의 여호와께 (드린) 세금은 육십일이었다",
     "words": [
       {
         "g": "וַחֲמֹרִים"
@@ -1473,7 +1473,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:40",
-    "trans": "",
+    "trans": "그리고 사람의 생명은 만 육천이요, 그것들의 여호와께 (드린) 세금은 서른두 생명이었다",
     "words": [
       {
         "g": "וְנֶפֶשׁ"
@@ -1510,7 +1510,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:41",
-    "trans": "",
+    "trans": "그리고 모세가 여호와의 들어 올리는 제물인 세금을 제사장 엘르아살에게 주었다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -1550,7 +1550,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:42",
-    "trans": "",
+    "trans": "그리고 모세가 싸운 사람들에게서 나눈 이스라엘의 아들들의 절반에서,",
     "words": [
       {
         "g": "וּמִמַּחֲצִית"
@@ -1581,7 +1581,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:43",
-    "trans": "",
+    "trans": "그리고 회중의 절반은 양 떼에서 삼십삼만 칠천오백,",
     "words": [
       {
         "g": "וַתְּהִי"
@@ -1624,7 +1624,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:44",
-    "trans": "",
+    "trans": "그리고 소는 삼만 육천,",
     "words": [
       {
         "g": "וּבָקָר"
@@ -1643,7 +1643,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:45",
-    "trans": "",
+    "trans": "그리고 나귀는 삼만 오백,",
     "words": [
       {
         "g": "וַחֲמֹרִים"
@@ -1665,7 +1665,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:46",
-    "trans": "",
+    "trans": "그리고 사람의 생명은 만 육천이었다",
     "words": [
       {
         "g": "וְנֶפֶשׁ"
@@ -1687,7 +1687,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:47",
-    "trans": "",
+    "trans": "그리고 모세가 이스라엘의 아들들의 절반에서 오십에서 하나 잡힌 것을 사람과 짐승에서 취하여, 그것들을 여호와의 성막의 지킬 것을 지키는 레위인들에게 주었다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -1754,7 +1754,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:48",
-    "trans": "",
+    "trans": "그리고 군대의 천천의 감독들, 천부장들과 백부장들이 모세에게 가까이 왔다",
     "words": [
       {
         "g": "וַיִּקְרְבוּ"
@@ -1791,7 +1791,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:49",
-    "trans": "",
+    "trans": "그리고 그들이 모세에게 말하였다. \"당신의 종들이 우리 손 아래 있는 싸움의 사람들의 머리(수)를 들었습니다(세었습니다). 그리고 우리 중에서 한 사람도 빠지지(감해지지) 않았습니다.",
     "words": [
       {
         "g": "וַיֹּאמְרוּ"
@@ -1834,7 +1834,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:50",
-    "trans": "",
+    "trans": "그리고 우리가 여호와의 예물을, 각 사람이 찾은 금 기구, 발목 사슬과 팔찌와 인장 반지와 귀고리와 목걸이를, 여호와 앞에서 우리의 생명들을 위하여 속죄하려고 가까이 드립니다.\"",
     "words": [
       {
         "g": "וַנַּקְרֵב"
@@ -1889,7 +1889,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:51",
-    "trans": "",
+    "trans": "그리고 모세와 제사장 엘르아살이 그들에게서 금, 모든 만든 기구를 취하였다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -1923,7 +1923,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:52",
-    "trans": "",
+    "trans": "그리고 그들이 여호와께 들어 올린 들어 올리는 제물의 모든 금은 천부장들과 백부장들에게서 만 육천칠백오십 세겔이었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -1984,7 +1984,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:53",
-    "trans": "",
+    "trans": "군대의 사람들은 각 사람이 자신을 위하여 노략하였다",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -2006,7 +2006,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers31'] = [
   },
   {
     "ref": "민수기 31:54",
-    "trans": "",
+    "trans": "그리고 모세와 제사장 엘르아살이 천부장들과 백부장들에게서 금을 취하여, 그것을 회막으로 가져와서 여호와 앞에서 이스라엘의 아들들을 위한 기념(지카론)으로 삼았다",
     "words": [
       {
         "g": "וַיִּקַּח"
