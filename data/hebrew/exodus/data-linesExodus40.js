@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   {
     "ref": "출애굽기 40:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:2",
-    "trans": "",
+    "trans": "\"첫째 달의 날, 그 달 초하루에 너는 만남의 장막의 성막을 세우라.",
     "words": [
       {
         "g": "בְּיוֹם־הַחֹדֶשׁ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:3",
-    "trans": "",
+    "trans": "그리고 너는 거기에 증거의 궤를 두고, 궤를 휘장으로 가리라.",
     "words": [
       {
         "g": "וְשַׂמְתָּ"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:4",
-    "trans": "",
+    "trans": "그리고 너는 상을 들여와서 그것의 정돈할 것을 정돈하고, 등잔대를 들여와서 그것의 등잔들을 올리라(켜라).",
     "words": [
       {
         "g": "וְהֵבֵאתָ"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:5",
-    "trans": "",
+    "trans": "그리고 너는 향을 위한 금 제단을 증거의 궤 앞에 두고, 성막을 위한 입구의 막을 두라.",
     "words": [
       {
         "g": "וְנָתַתָּה"
@@ -155,7 +155,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:6",
-    "trans": "",
+    "trans": "그리고 너는 번제의 제단을 만남의 장막의 성막 입구 앞에 두라.",
     "words": [
       {
         "g": "וְנָתַתָּה"
@@ -186,7 +186,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:7",
-    "trans": "",
+    "trans": "그리고 너는 물두멍을 만남의 장막과 제단 사이에 두고 거기에 물을 넣으라.",
     "words": [
       {
         "g": "וְנָתַתָּ"
@@ -220,7 +220,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:8",
-    "trans": "",
+    "trans": "그리고 너는 뜰을 둘레에 두고, 뜰의 문의 막을 두라.",
     "words": [
       {
         "g": "וְשַׂמְתָּ"
@@ -248,7 +248,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:9",
-    "trans": "",
+    "trans": "그리고 너는 기름 부음의 기름을 취하여 성막과 그 안에 있는 모든 것에 기름을 붓고, 그것과 그것의 모든 기구들을 거룩하게 하라. 그리고 그것이 거룩하게 되리라.",
     "words": [
       {
         "g": "וְלָקַחְתָּ"
@@ -288,7 +288,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:10",
-    "trans": "",
+    "trans": "그리고 너는 번제의 제단과 그것의 모든 기구들에 기름을 붓고 제단을 거룩하게 하라. 그리고 제단이 거룩함들의 거룩함이 되리라.",
     "words": [
       {
         "g": "וּמָשַׁחְתָּ"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:11",
-    "trans": "",
+    "trans": "그리고 너는 물두멍과 그것의 받침에 기름을 붓고 그것을 거룩하게 하라.",
     "words": [
       {
         "g": "וּמָשַׁחְתָּ"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:12",
-    "trans": "",
+    "trans": "그리고 너는 아론과 그의 아들들을 만남의 장막 입구로 가까이 데려와 그들을 물로 씻기라.",
     "words": [
       {
         "g": "וְהִקְרַבְתָּ"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:13",
-    "trans": "",
+    "trans": "그리고 너는 아론에게 거룩한 옷들을 입히고, 그에게 기름을 붓고, 그를 거룩하게 하여 그가 나에게 제사장 직분을 행하게 하라.",
     "words": [
       {
         "g": "וְהִלְבַּשְׁתָּ"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:14",
-    "trans": "",
+    "trans": "그리고 그의 아들들을 너는 가까이 데려와 그들에게 속옷들을 입히라.",
     "words": [
       {
         "g": "וְאֶת־בָּנָיו"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:15",
-    "trans": "",
+    "trans": "그리고 너는 네가 그들의 아버지에게 기름을 부은 대로 그들에게 기름을 부어 그들이 나에게 제사장 직분을 행하게 하라. 그리고 그들의 기름 부음이 그들에게 그들의 세대들 동안 영원한 제사장 직분이 되리라.\"",
     "words": [
       {
         "g": "וּמָשַׁחְתָּ"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:16",
-    "trans": "",
+    "trans": "그리고 모세가 행하였다. 여호와께서 그에게 명령하신 모든 것대로 그렇게 그가 행하였다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -526,7 +526,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:17",
-    "trans": "",
+    "trans": "그리고 둘째 해 첫째 달 그 달 초하루에 성막이 세워졌다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:18",
-    "trans": "",
+    "trans": "그리고 모세가 성막을 세웠다. 그리고 그가 그것의 받침들을 놓고, 그것의 널판들을 두고, 그것의 띠들을 끼우고, 그것의 기둥들을 세웠다",
     "words": [
       {
         "g": "וַיָּקֶם"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:19",
-    "trans": "",
+    "trans": "그리고 그가 장막을 성막 위에 펴고, 장막의 덮개를 그 위에 위로부터 두었다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיִּפְרֹשׂ"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:20",
-    "trans": "",
+    "trans": "그리고 그가 증거를 취하여 궤 안에 두고, 채들을 궤에 두고, 속죄소를 궤 위에 위로부터 두었다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -683,7 +683,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:21",
-    "trans": "",
+    "trans": "그리고 그가 궤를 성막으로 들여오고, 가리는 휘장을 두어 증거의 궤를 가렸다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיָּבֵא"
@@ -735,7 +735,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:22",
-    "trans": "",
+    "trans": "그리고 그가 상을 만남의 장막 안에, 성막의 북쪽 옆구리(넓적다리)에, 휘장 밖에 두었다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -772,7 +772,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:23",
-    "trans": "",
+    "trans": "그리고 그가 그 위에 빵의 정돈한 것을 여호와 앞에 정돈하였다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיַּעֲרֹךְ"
@@ -809,7 +809,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:24",
-    "trans": "",
+    "trans": "그리고 그가 등잔대를 만남의 장막 안에, 상 맞은편, 성막의 남쪽 옆구리에 두었다",
     "words": [
       {
         "g": "וַיָּשֶׂם"
@@ -846,7 +846,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:25",
-    "trans": "",
+    "trans": "그리고 그가 등잔들을 여호와 앞에 올렸다(켰다), 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיַּעַל"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:26",
-    "trans": "",
+    "trans": "그리고 그가 금 제단을 만남의 장막 안에 휘장 앞에 두었다",
     "words": [
       {
         "g": "וַיָּשֶׂם"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:27",
-    "trans": "",
+    "trans": "그리고 그가 그 위에 향료들의 향을 연기로 올렸다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיַּקְטֵר"
@@ -936,7 +936,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:28",
-    "trans": "",
+    "trans": "그리고 그가 성막을 위한 입구의 막을 두었다",
     "words": [
       {
         "g": "וַיָּשֶׂם"
@@ -955,7 +955,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:29",
-    "trans": "",
+    "trans": "그리고 번제의 제단을 그가 만남의 장막의 성막 입구에 두고, 그 위에 번제와 소제를 올렸다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וְאֵת"
@@ -1007,7 +1007,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:30",
-    "trans": "",
+    "trans": "그리고 그가 물두멍을 만남의 장막과 제단 사이에 두고 거기에 씻기 위한 물을 넣었다",
     "words": [
       {
         "g": "וַיָּשֶׂם"
@@ -1044,7 +1044,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:31",
-    "trans": "",
+    "trans": "그리고 모세와 아론과 그의 아들들이 그것에서 그들의 손들과 그들의 발들을 씻곤 하였다",
     "words": [
       {
         "g": "וְרָחֲצוּ"
@@ -1072,7 +1072,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:32",
-    "trans": "",
+    "trans": "그들이 만남의 장막에 들어갈 때와 그들이 제단에 가까이 갈 때에 그들이 씻곤 하였다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "בְּבֹאָם"
@@ -1109,7 +1109,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:33",
-    "trans": "",
+    "trans": "그리고 그가 성막과 제단 둘레에 뜰을 세우고, 뜰의 문의 막을 두었다. 그리고 모세가 그 일을 마쳤다",
     "words": [
       {
         "g": "וַיָּקֶם"
@@ -1152,7 +1152,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:34",
-    "trans": "",
+    "trans": "그리고 구름이 만남의 장막을 덮었다. 그리고 여호와의 영광이 성막을 채웠다",
     "words": [
       {
         "g": "וַיְכַס"
@@ -1183,7 +1183,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:35",
-    "trans": "",
+    "trans": "그리고 모세가 만남의 장막에 들어갈 수 없었다. 구름이 그 위에 거하였고(샤칸), 여호와의 영광이 성막을 채웠기 때문이다",
     "words": [
       {
         "g": "וְלֹא־יָכֹל"
@@ -1226,7 +1226,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:36",
-    "trans": "",
+    "trans": "그리고 구름이 성막 위에서 올라갈 때에 이스라엘의 아들들이 그들의 모든 행로에서 떠나곤 하였다",
     "words": [
       {
         "g": "וּבְהֵעָלוֹת"
@@ -1260,7 +1260,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:37",
-    "trans": "",
+    "trans": "그리고 만일 구름이 올라가지 않으면, 그것이 올라가는 날까지 그들이 떠나지 않곤 하였다",
     "words": [
       {
         "g": "וְאִם־לֹא"
@@ -1288,7 +1288,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus40'] = [
   },
   {
     "ref": "출애굽기 40:38",
-    "trans": "",
+    "trans": "여호와의 구름이 낮에는 성막 위에 있었고, 밤에는 그 안에 불이 있었기 때문이다, 이스라엘의 온 집의 눈앞에, 그들의 모든 행로에서",
     "words": [
       {
         "g": "כִּי"
