@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   {
     "ref": "출애굽기 31:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:2",
-    "trans": "",
+    "trans": "\"보라, 내가 유다 지파의 훌의 아들 우리의 아들 브살렐을 이름으로 불렀다.",
     "words": [
       {
         "g": "רְאֵה"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:3",
-    "trans": "",
+    "trans": "그리고 내가 그를 하나님의 영으로, 지혜와 명철과 지식과 모든 일(솜씨)로 채웠다,",
     "words": [
       {
         "g": "וָאֲמַלֵּא"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:4",
-    "trans": "",
+    "trans": "생각들을 생각하여(고안하여) 금과 은과 놋으로 만들게 하고,",
     "words": [
       {
         "g": "לַחְשֹׁב"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:5",
-    "trans": "",
+    "trans": "그리고 물릴 돌을 깎는 일과 나무를 깎는 일로 모든 일에서 만들게 하려고.",
     "words": [
       {
         "g": "וּבַחֲרֹשֶׁת"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:6",
-    "trans": "",
+    "trans": "그리고 나는, 보라, 그와 함께 단 지파의 아히사막의 아들 오홀리압을 주었다. 그리고 마음이 지혜로운 모든 자의 마음에 내가 지혜를 주었다. 그리고 그들이 내가 너에게 명령한 모든 것을 만들리라.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -192,7 +192,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:7",
-    "trans": "",
+    "trans": "만남의 장막과 증거를 위한 궤와 그 위에 있는 속죄소와 장막의 모든 기구들,",
     "words": [
       {
         "g": "אֵת"
@@ -232,7 +232,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:8",
-    "trans": "",
+    "trans": "그리고 상과 그것의 기구들과 순결한 등잔대와 그것의 모든 기구들과 향의 제단,",
     "words": [
       {
         "g": "וְאֶת־הַשֻּׁלְחָן"
@@ -263,7 +263,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:9",
-    "trans": "",
+    "trans": "그리고 번제의 제단과 그것의 모든 기구들과 물두멍과 그것의 받침,",
     "words": [
       {
         "g": "וְאֶת־מִזְבַּח"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:10",
-    "trans": "",
+    "trans": "그리고 짠 옷들과, 제사장 아론을 위한 거룩한 옷들과, 제사장 직분을 행할 그의 아들들의 옷들,",
     "words": [
       {
         "g": "וְאֵת"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:11",
-    "trans": "",
+    "trans": "그리고 기름 부음의 기름과 거룩한 곳을 위한 향료들의 향을. 내가 너에게 명령한 모든 것대로 그들이 만들리라.\"",
     "words": [
       {
         "g": "וְאֵת"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:12",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:13",
-    "trans": "",
+    "trans": "\"그리고 너는 이스라엘의 아들들에게 말하여 말하라. '오직 나의 안식일들을 너희는 지키라. 그것은 너희 세대들 동안 나와 너희 사이의 표징이니, 내가 너희를 거룩하게 하는 여호와인 것을 알게 하려 함이다.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:14",
-    "trans": "",
+    "trans": "그리고 너희는 안식일을 지키라. 그것은 너희에게 거룩하기 때문이다. 그것을 더럽히는 자는 죽고 죽으리라(반드시 죽임을 당하리라). 그것에 일을 하는 모든 자, 그 생명(네페쉬)은 그의 백성들 가운데서 끊어지리라.",
     "words": [
       {
         "g": "וּשְׁמַרְתֶּם"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:15",
-    "trans": "",
+    "trans": "엿새 동안 일이 행해지리라. 그리고 일곱째 날은 안식들의 안식(완전한 쉼), 여호와께 거룩함이다. 안식일에 일을 하는 모든 자는 죽고 죽으리라.",
     "words": [
       {
         "g": "שֵׁשֶׁת"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:16",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 안식일을 지켜, 그들의 세대들 동안 안식일을 행하라, 영원한 언약으로.",
     "words": [
       {
         "g": "וְשָׁמְרוּ"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:17",
-    "trans": "",
+    "trans": "나와 이스라엘의 아들들 사이에 그것은 영원히 표징이다. 엿새 동안 여호와가 하늘들과 땅을 만들고, 일곱째 날에 쉬고 숨을 돌렸기(이나파쉬) 때문이다.'\"",
     "words": [
       {
         "g": "בֵּינִי"
@@ -644,7 +644,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus31'] = [
   },
   {
     "ref": "출애굽기 31:18",
-    "trans": "",
+    "trans": "그리고 그가 시내 산에서 모세와 말씀하기를 마치셨을 때에 그에게 증거의 두 판, 하나님의 손가락으로 쓰인 돌판들을 주셨다",
     "words": [
       {
         "g": "וַיִּתֵּן"
