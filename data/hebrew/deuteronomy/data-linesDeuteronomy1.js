@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   {
     "ref": "신명기 1:1",
-    "trans": "",
+    "trans": "이것들이 모세가 요단 건너편 광야에서, 숩 맞은편 아라바에서, 바란과 도벨과 라반과 하세롯과 디사합 사이에서 온 이스라엘에게 말한 말들(데바림)이다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -64,7 +64,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:2",
-    "trans": "",
+    "trans": "호렙에서 세일 산 길로 가데스 바네아까지 열하루 (길)이다",
     "words": [
       {
         "g": "אַחַד"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:3",
-    "trans": "",
+    "trans": "그리고 사십째 해, 열한째 달, 그 달의 첫째 날에 일어났다. 모세가 여호와께서 그를 그들에게 명령하신 모든 것대로 이스라엘의 아들들에게 말하였다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:4",
-    "trans": "",
+    "trans": "그가 헤스본에 거주하던 아모리 사람의 왕 시혼과, 에드레이에서 아스다롯에 거주하던 바산 왕 옥을 친 후에였다",
     "words": [
       {
         "g": "אַחֲרֵי"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:5",
-    "trans": "",
+    "trans": "요단 건너편 모압 땅에서 모세가 이 가르침(토라)을 풀어 밝히기(베에르) 시작하여 말하였다",
     "words": [
       {
         "g": "בְּעֵבֶר"
@@ -248,7 +248,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:6",
-    "trans": "",
+    "trans": "\"여호와 우리 하나님께서 호렙에서 우리에게 말씀하여 말씀하셨다. '너희가 이 산에 거주한 것이 너희에게 많다(충분하다).",
     "words": [
       {
         "g": "יְהוָה"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:7",
-    "trans": "",
+    "trans": "돌이켜 떠나라. 그리고 아모리 사람의 산지와 그것의 모든 이웃들에게로, 아라바와 산지와 저지대(셰펠라)와 네게브와 바닷가로, 가나안 사람의 땅과 레바논으로, 큰 강 유프라테스 강까지 들어가라.",
     "words": [
       {
         "g": "פְּנוּ"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:8",
-    "trans": "",
+    "trans": "보라, 내가 그 땅을 너희 앞에 주었다. 들어가서 여호와께서 너희 조상들, 아브라함과 이삭과 야곱에게 그들과 그들 뒤의 그들의 씨에게 주리라 맹세하신 땅을 차지하라.'",
     "words": [
       {
         "g": "רְאֵה"
@@ -410,7 +410,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:9",
-    "trans": "",
+    "trans": "그리고 내가 그때에 너희에게 말하여 말하였다. '나 혼자서는 너희를 질 수 없다.",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -444,7 +444,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:10",
-    "trans": "",
+    "trans": "여호와 너희 하나님께서 너희를 많게 하셨다. 그리고 보라, 너희는 오늘 하늘의 별들처럼 많다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:11",
-    "trans": "",
+    "trans": "여호와 너희 조상들의 하나님께서 너희 위에 너희처럼 천 번을 더하시고, 그가 너희에게 말씀하신 대로 너희를 축복하시기를.",
     "words": [
       {
         "g": "יְהוָה"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:12",
-    "trans": "",
+    "trans": "어찌 나 혼자서 너희의 무거운 짐(토라흐)과 너희의 짐과 너희의 다툼을 지랴?",
     "words": [
       {
         "g": "אֵיכָה"
@@ -549,7 +549,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:13",
-    "trans": "",
+    "trans": "너희를 위하여 너희 지파들대로 지혜롭고 분별 있고 알려진(인정받은) 사람들을 내놓으라(하부). 그리고 내가 그들을 너희의 머리들로 세우리라.'",
     "words": [
       {
         "g": "הָבוּ"
@@ -583,7 +583,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:14",
-    "trans": "",
+    "trans": "그리고 너희가 나에게 대답하여 말하였다. '당신이 행하라고 말한 그 말이 좋습니다.'",
     "words": [
       {
         "g": "וַתַּעֲנוּ"
@@ -608,7 +608,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:15",
-    "trans": "",
+    "trans": "그리고 내가 너희 지파들의 머리들, 지혜롭고 알려진 사람들을 취하여 그들을 너희 위에 머리들로, 천부장들과 백부장들과 오십부장들과 십부장들과 너희 지파들의 관리들로 주었다.",
     "words": [
       {
         "g": "וָאֶקַּח"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:16",
-    "trans": "",
+    "trans": "그리고 내가 그때에 너희의 재판관들에게 명령하여 말하였다. '너희의 형제들 사이에서 들으라. 그리고 사람과 그의 형제 사이와 그의 나그네 사이에서 의(체데크)로 재판하라.",
     "words": [
       {
         "g": "וָאֲצַוֶּה"
@@ -721,7 +721,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:17",
-    "trans": "",
+    "trans": "너희는 재판에서 얼굴들을 알아보지(편들지) 말라. 작은 자도 큰 자처럼 너희는 들으라. 너희는 사람의 얼굴 앞에서 두려워하지 말라. 재판은 하나님께 속하였기 때문이다. 그리고 너희에게 너무 어려운 일은 너희가 나에게 가까이 가져오라. 그리고 내가 그것을 듣겠다.'",
     "words": [
       {
         "g": "לֹא־תַכִּירוּ"
@@ -788,7 +788,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:18",
-    "trans": "",
+    "trans": "그리고 내가 그때에 너희에게 너희가 행할 모든 일들을 명령하였다.",
     "words": [
       {
         "g": "וָאֲצַוֶּה"
@@ -819,7 +819,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:19",
-    "trans": "",
+    "trans": "그리고 우리가 호렙에서 떠나, 너희가 본 그 크고 두려운 모든 광야를 아모리 사람의 산지 길로 갔다, 여호와 우리 하나님께서 우리에게 명령하신 대로. 그리고 우리가 가데스 바네아에 이르렀다.",
     "words": [
       {
         "g": "וַנִּסַּע"
@@ -892,7 +892,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:20",
-    "trans": "",
+    "trans": "그리고 내가 너희에게 말하였다. '너희가 여호와 우리 하나님께서 우리에게 주시는 아모리 사람의 산지에 이르렀다.",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -926,7 +926,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:21",
-    "trans": "",
+    "trans": "보라, 여호와 너의 하나님께서 그 땅을 너의 앞에 주셨다. 올라가서 차지하라, 여호와 너의 조상들의 하나님께서 너에게 말씀하신 대로. 두려워하지 말고 떨지 말라.'",
     "words": [
       {
         "g": "רְאֵה"
@@ -981,7 +981,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:22",
-    "trans": "",
+    "trans": "그리고 너희가 모두 나에게 가까이 와서 말하였다. '우리 앞에 사람들을 보내어 그들이 우리를 위하여 그 땅을 살피고(야흐프루), 우리가 어느 길로 올라갈지와 우리가 들어갈 성읍들에 대하여 우리에게 말을 돌려주게 합시다.'",
     "words": [
       {
         "g": "וַתִּקְרְבוּן"
@@ -1048,7 +1048,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:23",
-    "trans": "",
+    "trans": "그리고 그 말이 나의 눈에 좋았다. 그리고 내가 너희 중에서 열두 사람, 지파마다 한 사람을 취하였다.",
     "words": [
       {
         "g": "וַיִּיטַב"
@@ -1088,7 +1088,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:24",
-    "trans": "",
+    "trans": "그리고 그들이 돌이켜 산지로 올라가 에스골 골짜기까지 이르러 그것을 정탐하였다.",
     "words": [
       {
         "g": "וַיִּפְנוּ"
@@ -1119,7 +1119,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:25",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 손에 그 땅의 열매에서 취하여 우리에게로 가지고 내려왔다. 그리고 그들이 우리에게 말을 돌려주어 말하였다. '여호와 우리 하나님께서 우리에게 주시는 땅은 좋습니다.'",
     "words": [
       {
         "g": "וַיִּקְחוּ"
@@ -1174,7 +1174,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:26",
-    "trans": "",
+    "trans": "그러나 너희는 올라가기를 원하지 않았다. 그리고 너희가 여호와 너희 하나님의 입(명령)을 거역하였다.",
     "words": [
       {
         "g": "וְלֹא"
@@ -1202,7 +1202,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:27",
-    "trans": "",
+    "trans": "그리고 너희가 너희의 장막들에서 투덜거리며 말하였다. '여호와께서 우리를 미워하셔서 우리를 이집트 땅에서 이끌어 내어, 우리를 아모리 사람의 손에 주어 우리를 멸하려 하신다.",
     "words": [
       {
         "g": "וַתֵּרָגְנוּ"
@@ -1251,7 +1251,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:28",
-    "trans": "",
+    "trans": "우리가 어디로 올라가겠는가? 우리의 형제들이 우리의 마음을 녹였다(헤마쑤), 말하기를 \"그 백성은 우리보다 크고 키가 크며, 성읍들은 크고 하늘까지 요새화되어 있다. 그리고 또한 아낙 자손들을 우리가 거기서 보았다\" 하였다.'",
     "words": [
       {
         "g": "אָנָה"
@@ -1315,7 +1315,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:29",
-    "trans": "",
+    "trans": "그리고 내가 너희에게 말하였다. '너희는 놀라지(타아르추) 말고 그들을 두려워하지 말라.",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -1337,7 +1337,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:30",
-    "trans": "",
+    "trans": "너희 앞에 가시는 여호와 너희 하나님, 그가 너희를 위하여 싸우시리라, 그가 이집트에서 너희의 눈앞에서 너희와 함께 행하신 모든 것대로,",
     "words": [
       {
         "g": "יְהוָה"
@@ -1383,7 +1383,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:31",
-    "trans": "",
+    "trans": "그리고 광야에서, 거기서 너는 보았다, 사람이 그의 아들을 안듯이 여호와 너의 하나님께서 너를 안으신 것을, 너희가 걸어온 모든 길에서 너희가 이곳에 이르기까지.'",
     "words": [
       {
         "g": "וּבַמִּדְבָּר"
@@ -1438,7 +1438,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:32",
-    "trans": "",
+    "trans": "그러나 이 일에도 너희는 여호와 너희 하나님을 믿지 않았다,",
     "words": [
       {
         "g": "וּבַדָּבָר"
@@ -1463,7 +1463,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:33",
-    "trans": "",
+    "trans": "길에서 너희 앞에 가시며 너희가 진 칠 곳을 너희를 위하여 찾으시고, 밤에는 불로, 낮에는 구름으로 너희가 걸어갈 길에서 너희에게 보이시는 그분을.",
     "words": [
       {
         "g": "הַהֹלֵךְ"
@@ -1515,7 +1515,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:34",
-    "trans": "",
+    "trans": "그리고 여호와께서 너희 말들의 소리를 들으시고 진노하셨다. 그리고 그가 맹세하여 말씀하셨다.",
     "words": [
       {
         "g": "וַיִּשְׁמַע"
@@ -1543,7 +1543,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:35",
-    "trans": "",
+    "trans": "'만일 이 사람들, 이 악한 세대 중의 한 사람이라도 내가 너희 조상들에게 주리라 맹세한 그 좋은 땅을 보면 (내가 나의 이름이 아니다),",
     "words": [
       {
         "g": "אִם־יִרְאֶה"
@@ -1592,7 +1592,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:36",
-    "trans": "",
+    "trans": "여분네의 아들 갈렙 외에는. 그는 그것을 보리라. 그리고 그에게와 그의 아들들에게 그가 밟은 땅을 내가 주리라, 그가 여호와를 온전히 따랐기 때문에.'",
     "words": [
       {
         "g": "זוּלָתִי"
@@ -1644,7 +1644,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:37",
-    "trans": "",
+    "trans": "또한 나에게도 여호와께서 너희 때문에 노하여(히트안나프) 말씀하셨다. '너도 그곳에 들어가지 못하리라.",
     "words": [
       {
         "g": "גַּם־בִּי"
@@ -1675,7 +1675,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:38",
-    "trans": "",
+    "trans": "너의 앞에 서 있는 눈의 아들 여호수아, 그가 그곳에 들어가리라. 그를 너는 강하게 하라. 그가 그것을 이스라엘에게 유업으로 나눠 주리라.",
     "words": [
       {
         "g": "יְהוֹשֻׁעַ"
@@ -1721,7 +1721,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:39",
-    "trans": "",
+    "trans": "그리고 너희가 약탈물이 되리라 말한 너희의 어린아이들과, 오늘 좋은 것과 나쁜 것을 알지 못하는 너희의 아들들, 그들이 그곳에 들어가리라. 그리고 그들에게 내가 그것을 주리라. 그리고 그들이 그것을 차지하리라.",
     "words": [
       {
         "g": "וְטַפְּכֶם"
@@ -1782,7 +1782,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:40",
-    "trans": "",
+    "trans": "그러나 너희는 돌이켜 갈대 바다 길로 광야로 떠나라.'",
     "words": [
       {
         "g": "וְאַתֶּם"
@@ -1810,7 +1810,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:41",
-    "trans": "",
+    "trans": "그리고 너희가 대답하여 나에게 말하였다. '우리가 여호와께 죄지었습니다. 우리가 올라가서 싸우겠습니다, 여호와 우리 하나님께서 우리에게 명령하신 모든 것대로.' 그리고 너희가 각 사람이 그의 전쟁 무기를 띠고, 산지로 올라가기를 가볍게 여겼다(타히누).",
     "words": [
       {
         "g": "וַתַּעֲנוּ"
@@ -1874,7 +1874,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:42",
-    "trans": "",
+    "trans": "그리고 여호와께서 나에게 말씀하셨다. '그들에게 말하라. \"너희는 올라가지 말고 싸우지 말라. 내가 너희 가운데 있지 않기 때문이다. 그러면 너희가 너희의 원수들 앞에서 치임을 당하지 않으리라.\"'",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1926,7 +1926,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:43",
-    "trans": "",
+    "trans": "그리고 내가 너희에게 말하였으나 너희는 듣지 않았다. 그리고 너희가 여호와의 입을 거역하고, 오만하게 행하여(타지두) 산지로 올라갔다.",
     "words": [
       {
         "g": "וָאֲדַבֵּר"
@@ -1963,7 +1963,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:44",
-    "trans": "",
+    "trans": "그리고 그 산지에 거주하는 아모리 사람이 너희를 맞으러 나와서, 벌들이 하듯이 너희를 쫓았다. 그리고 그들이 너희를 세일에서 호르마까지 쳤다.",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -2015,7 +2015,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:45",
-    "trans": "",
+    "trans": "그리고 너희가 돌아와서 여호와 앞에서 울었다. 그러나 여호와께서는 너희의 소리를 듣지 않으셨고, 너희에게 귀를 기울이지 않으셨다.",
     "words": [
       {
         "g": "וַתָּשֻׁבוּ"
@@ -2052,7 +2052,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy1'] = [
   },
   {
     "ref": "신명기 1:46",
-    "trans": "",
+    "trans": "그리고 너희가 가데스에 여러 날, 너희가 거주한 날들만큼 거주하였다.",
     "words": [
       {
         "g": "וַתֵּשְׁבוּ"
