@@ -5176,7 +5176,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 <div id="view-sanguo1" class="view study-view">
   <button class="back-link" onclick="showView('view-hub')">← 서재로</button>
   <h1>삼국지연의 <span class="book-badge">제1회</span></h1>
-  <p class="subtitle">원문 읽기 + 글자·구절별 문법 분석 (한자문어)</p>
+  <p class="subtitle">원문 읽기 + 글자·구절별 문법 분석 (한문)</p>
 
   <div class="controls-row sticky">
     <button id="transToggleSanguo1" aria-pressed="false">번역</button>
@@ -12857,9 +12857,9 @@ function goToLine(viewId, idx) {
     SPEC = s; specFrom = '직접 고른 파일'; try { localStorage.setItem('aiSpec', s); } catch (err) {}
     qMsg('규칙 파일을 불러왔어요 (' + f.name + ', ' + s.length.toLocaleString() + '자). 다음부터는 저장된 사본을 써요.');
   });
-  const LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '히브리어', cid: '고대 카스티야어', lusiadas: '포르투갈어', sanguo: '한자문어(문언문)', sanguozhi: '한자문어(문언문)' };
+  const LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '히브리어', cid: '고대 카스티야어', lusiadas: '포르투갈어', sanguo: '한문(문언문)', sanguozhi: '한문(문언문)' };
   HEB_BOOKS.forEach(b => { LANG[b.key] = '히브리어'; });
-  HAN_WORKS.forEach(w => { LANG[w.key] = { wy: '한자문어(문언문)', bh: '한자문어(백화문)', kr: '한국 한문' }[w.grp]; });
+  HAN_WORKS.forEach(w => { LANG[w.key] = { wy: '한문(문언문)', bh: '한문(백화문)', kr: '한국 한문' }[w.grp]; });
   ROM_WORKS.forEach(w => { LANG[w.key] = w.R.label; });
   GNT_BOOKS.forEach(b => { LANG[b.key] = b.lang || '코이네 그리스어'; });
   const refOf = n => { const f = lineByNo(n); return f ? f.ref : refFor(n); };
@@ -14518,7 +14518,7 @@ function qsCurWork() { const v = document.querySelector('.view.active.study-view
 // 입력 자판을 고르면(α·א·ā) 감지 없이 그 언어 작품만 찾는다
 let qsKbLang = '', qsPlanKey = '', qsLbl = '', qsWide = false, qsHan = false, qsDone = 0, qsTotal = 0, qsN = 0, qsZh = null, qsZhP = null;
 const QS_GRP = d => { const p = d.split('/')[0]; return p === 'greek' ? 'greek' : p === 'hebrew' ? 'hebrew' : p === 'hanmun' ? 'han' : (p === 'latin' || p === 'spanish' || p === 'portuguese') ? 'latin' : 'other'; };
-const QS_LBL = { greek: '그리스어', hebrew: '히브리어', han: '한자문어' };
+const QS_LBL = { greek: '그리스어', hebrew: '히브리어', han: '한문' };
 function qsScript(q) {
   if (/[\u0370-\u03ff\u1f00-\u1fff]/.test(q)) return 'greek';
   if (/[\u0590-\u05ff\ufb1d-\ufb4f]/.test(q)) return 'hebrew';
@@ -17110,10 +17110,10 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   'use strict';
   var SITE = 'https://YOUR-DOMAIN.example';   /* build.mjs가 SITE_URL로 덮어쓴다 */
   var NAME = { iliad: '일리아스', meta: '변신 이야기', genesis: '창세기', cid: '엘 시드의 노래', lusiadas: '우스 루지아다스', sanguo: '삼국지연의', sanguozhi: '정사 삼국지' };
-  var LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '고전 히브리어', cid: '고대 카스티야어', lusiadas: '고전 포르투갈어', sanguo: '한자문어', sanguozhi: '한자문어' };
+  var LANG = { iliad: '고대 그리스어', meta: '라틴어', genesis: '고전 히브리어', cid: '고대 카스티야어', lusiadas: '고전 포르투갈어', sanguo: '한문', sanguozhi: '한문' };
   var UNIT = { iliad: '권', meta: '권', genesis: '장', cid: '칸타르', lusiadas: '권', sanguo: '회', sanguozhi: '권' };
   HEB_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = '고전 히브리어'; UNIT[b.key] = b.unit; });
-  HAN_WORKS.forEach(function (w) { NAME[w.key] = w.label; LANG[w.key] = '한자문어'; UNIT[w.key] = w.unit; });
+  HAN_WORKS.forEach(function (w) { NAME[w.key] = w.label; LANG[w.key] = '한문'; UNIT[w.key] = w.unit; });
   GNT_BOOKS.forEach(function (b) { NAME[b.key] = b.label; LANG[b.key] = b.lang || '코이네 그리스어'; UNIT[b.key] = b.unit; });
   if (typeof ROM_WORKS !== 'undefined') ROM_WORKS.forEach(function (w) { NAME[w.key] = w.label; LANG[w.key] = w.lang === 'pt' ? '포르투갈어' : '스페인어'; UNIT[w.key] = w.unit; });
   var BASE_T = document.title, BASE_D = (document.querySelector('meta[name="description"]') || {}).content || '';
@@ -17909,7 +17909,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
    데이터·저장값은 건드리지 않음 */
 (function () {
   var shelf = document.querySelector('#view-hub .bookshelf'); if (!shelf) return;
-  var KO = { langHe: '성경 히브리어', langGrc: '고대 그리스어', langLa: '라틴어', langEs: '고전 스페인어', langPt: '고전 포르투갈어', langZh: '한자문어' };
+  var KO = { langHe: '성경 히브리어', langGrc: '고대 그리스어', langLa: '라틴어', langEs: '고전 스페인어', langPt: '고전 포르투갈어', langZh: '한문' };
   // 1618 × 1000 황금 직사각형: 첫 분할선(늘 보임) + 다섯 번 더 나누는 선(열 때 하나씩) + 사분원 여섯 개를 이은 황금 나선(앞 40.45%가 첫 사분원)
   var PHI = '<svg class="uv-phi" viewBox="0 0 1618 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">'
     + '<path class="uv-g0" d="M1000 0V1000"/>'

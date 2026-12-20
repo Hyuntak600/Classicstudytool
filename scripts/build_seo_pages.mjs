@@ -14,7 +14,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&am
 const CJK = /[\u3400-\u9fff\uf900-\ufaff]/, HANGUL = /[가-힣]/;
 const joinWords = ws => ws.map(w => w.g || '').join(ws[0] && CJK.test(ws[0].g || '') ? '' : ' ').normalize('NFC');
 const RTL = new Set(['he']);
-const LANG_ORDER = [['he', '히브리어'], ['grc', '그리스어'], ['la', '라틴어'], ['zh-Hant', '한자문어'], ['ko-Hani', '한국 한문'], ['es', '스페인어'], ['pt', '포르투갈어']];
+const LANG_ORDER = [['he', '히브리어'], ['grc', '그리스어'], ['la', '라틴어'], ['zh-Hant', '한문'], ['ko-Hani', '한국 한문'], ['es', '스페인어'], ['pt', '포르투갈어']];
 
 // 페이지 언어: ui = 앱 사전 코드(?lang=), dir = 주소 앞부분, hl = hreflang
 const LANGS = [
@@ -27,7 +27,7 @@ const NATIVE = { ko: '한국어', en: 'English', 'zh-Hans': '简体中文', 'zh-
 
 // 정적 페이지 전용 문구. {0}… 자리표시
 const S = {
-  ko: { lib: '작품 목록', libTitle: '작품 목록 — 고전·성경 원문 읽기 | Unstolen', libDesc: '히브리어·그리스어·라틴어·한자문어·스페인어·포르투갈어 고전과 성경 원문을 번역·단어 분석과 함께 읽는 Unstolen의 전체 작품 목록.',
+  ko: { lib: '작품 목록', libTitle: '작품 목록 — 고전·성경 원문 읽기 | Unstolen', libDesc: '히브리어·그리스어·라틴어·한문·스페인어·포르투갈어 고전과 성경 원문을 번역·단어 분석과 함께 읽는 Unstolen의 전체 작품 목록.',
     count: '원문 {0}종', workTitle: '{0} 원문 읽기 | Unstolen', workDesc: '{0} — {1} 원문을 {2}별로 읽는 학습 페이지. {3}{2} 수록.', open: '앱에서 읽기', openA: '앱에서 단어별 분석으로 읽기', tapApp: '',
     foot: '단어별 분석·해설은 AI의 도움으로 만든 참고 자료입니다. 학술 인용 전에는 사전과 비판 교감본으로 확인하세요. 원문 출처와 라이선스는 {0}에 있습니다.', langs: '다른 언어', hanKr: '한국 한문' },
   en: { lib: 'All works', libTitle: 'All works — read classical and biblical texts in the original | Unstolen', libDesc: 'Every text on Unstolen: Hebrew, Greek, Latin, Literary Chinese, Spanish and Portuguese classics and the Bible in the original language, with a free word-by-word study app.',
