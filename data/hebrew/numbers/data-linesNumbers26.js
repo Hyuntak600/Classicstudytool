@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   {
     "ref": "민수기 26:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세와 제사장 아론의 아들 엘르아살에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들의 온 회중의 머리(수)를 스무 살과 그 이상, 그들 조상의 집대로, 이스라엘에서 군대에 나가는 모든 자를 들라(세라).\"",
     "words": [
       {
         "g": "שְׂאוּ"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:3",
-    "trans": "",
+    "trans": "그리고 모세와 제사장 엘르아살이 여리고 (맞은편) 요단 곁 모압의 평지들에서 그들에게 말하여 말하였다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -117,7 +117,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:4",
-    "trans": "",
+    "trans": "\"스무 살과 그 이상을 (세라)\", 여호와께서 모세와 이집트 땅에서 나온 이스라엘의 아들들에게 명령하신 대로",
     "words": [
       {
         "g": "מִבֶּן"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:5",
-    "trans": "",
+    "trans": "이스라엘의 맏아들 르우벤. 르우벤의 아들들, 하녹에게서 하녹 가족, 발루에게서 발루 가족,",
     "words": [
       {
         "g": "רְאוּבֵן"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:6",
-    "trans": "",
+    "trans": "헤스론에게서 헤스론 가족, 갈미에게서 갈미 가족이다",
     "words": [
       {
         "g": "לְחֶצְרֹן"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:7",
-    "trans": "",
+    "trans": "이것들이 르우벤 가족들이다. 그리고 그들 중 계수된 자들은 사만 삼천칠백삼십이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:8",
-    "trans": "",
+    "trans": "그리고 발루의 아들들은 엘리압이다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:9",
-    "trans": "",
+    "trans": "그리고 엘리압의 아들들은 느무엘과 다단과 아비람이다. 그는 고라의 무리 가운데서 그들이 여호와를 거슬러 다툴 때에 모세와 아론을 거슬러 다툰, 회중에서 부름받은 자들 다단과 아비람이다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -339,7 +339,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:10",
-    "trans": "",
+    "trans": "그리고 땅이 그것의 입을 열어 그들과 고라를 삼켰다, 그 무리가 죽을 때에, 불이 이백오십 사람을 먹을 때에. 그리고 그들이 표징(네스)이 되었다",
     "words": [
       {
         "g": "וַתִּפְתַּח"
@@ -394,7 +394,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:11",
-    "trans": "",
+    "trans": "그러나 고라의 아들들은 죽지 않았다",
     "words": [
       {
         "g": "וּבְנֵי־קֹרַח"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:12",
-    "trans": "",
+    "trans": "그들의 가족들대로 시므온의 아들들, 느무엘에게서 느무엘 가족, 야민에게서 야민 가족, 야긴에게서 야긴 가족,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:13",
-    "trans": "",
+    "trans": "세라에게서 세라 가족, 사울에게서 사울 가족이다",
     "words": [
       {
         "g": "לְזֶרַח"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:14",
-    "trans": "",
+    "trans": "이것들이 시므온 가족들이니, 이만 이천이백이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:15",
-    "trans": "",
+    "trans": "그들의 가족들대로 갓의 아들들, 스본에게서 스본 가족, 학기에게서 학기 가족, 수니에게서 수니 가족,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -546,7 +546,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:16",
-    "trans": "",
+    "trans": "오스니에게서 오스니 가족, 에리에게서 에리 가족,",
     "words": [
       {
         "g": "לְאָזְנִי"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:17",
-    "trans": "",
+    "trans": "아롯에게서 아롯 가족, 아렐리에게서 아렐리 가족이다",
     "words": [
       {
         "g": "לַאֲרוֹד"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:18",
-    "trans": "",
+    "trans": "이것들이 갓의 아들들의 가족들이니, 그들 중 계수된 자들대로 사만 오백이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:19",
-    "trans": "",
+    "trans": "유다의 아들들은 엘과 오난이다. 그리고 엘과 오난은 가나안 땅에서 죽었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -661,7 +661,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:20",
-    "trans": "",
+    "trans": "그리고 그들의 가족들대로 유다의 아들들은, 셀라에게서 셀라 가족, 베레스에게서 베레스 가족, 세라에게서 세라 가족이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -704,7 +704,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:21",
-    "trans": "",
+    "trans": "그리고 베레스의 아들들은, 헤스론에게서 헤스론 가족, 하물에게서 하물 가족이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -735,7 +735,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:22",
-    "trans": "",
+    "trans": "이것들이 유다 가족들이니, 그들 중 계수된 자들대로 칠만 육천오백이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:23",
-    "trans": "",
+    "trans": "그들의 가족들대로 잇사갈의 아들들, 돌라에게서 돌라 가족, 부와에게서 부니 가족,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -803,7 +803,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:24",
-    "trans": "",
+    "trans": "야숩에게서 야숩 가족, 시므론에게서 시므론 가족이다",
     "words": [
       {
         "g": "לְיָשׁוּב"
@@ -828,7 +828,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:25",
-    "trans": "",
+    "trans": "이것들이 잇사갈 가족들이니, 그들 중 계수된 자들대로 육만 사천삼백이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -862,7 +862,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:26",
-    "trans": "",
+    "trans": "그들의 가족들대로 스불론의 아들들, 세렛에게서 세렛 가족, 엘론에게서 엘론 가족, 얄르엘에게서 얄르엘 가족이다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:27",
-    "trans": "",
+    "trans": "이것들이 스불론 가족들이니, 그들 중 계수된 자들대로 육만 오백이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -936,7 +936,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:28",
-    "trans": "",
+    "trans": "그들의 가족들대로 요셉의 아들들은 므낫세와 에브라임이다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -958,7 +958,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:29",
-    "trans": "",
+    "trans": "므낫세의 아들들, 마길에게서 마길 가족. 그리고 마길이 길르앗을 낳았다. 길르앗에게서 길르앗 가족이다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -998,7 +998,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:30",
-    "trans": "",
+    "trans": "이들이 길르앗의 아들들이다. 이에셀에게서 이에셀 가족, 헬렉에게서 헬렉 가족,",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1032,7 +1032,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:31",
-    "trans": "",
+    "trans": "그리고 아스리엘에게서 아스리엘 가족, 그리고 세겜에게서 세겜 가족,",
     "words": [
       {
         "g": "וְאַשְׂרִיאֵל"
@@ -1057,7 +1057,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:32",
-    "trans": "",
+    "trans": "그리고 스미다에게서 스미다 가족, 그리고 헤벨에게서 헤벨 가족이다",
     "words": [
       {
         "g": "וּשְׁמִידָע"
@@ -1082,7 +1082,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:33",
-    "trans": "",
+    "trans": "그리고 헤벨의 아들 슬로브핫은 그에게 아들들이 없고 오직 딸들만 있었다. 그리고 슬로브핫의 딸들의 이름은 말라와 노아와 호글라와 밀가와 디르사였다",
     "words": [
       {
         "g": "וּצְלָפְחָד"
@@ -1134,7 +1134,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:34",
-    "trans": "",
+    "trans": "이것들이 므낫세 가족들이니, 그들 중 계수된 자들은 오만 이천칠백이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1168,7 +1168,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:35",
-    "trans": "",
+    "trans": "이들이 그들의 가족들대로 에브라임의 아들들이다. 수델라에게서 수델라 가족, 베겔에게서 베겔 가족, 다한에게서 다한 가족이다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1211,7 +1211,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:36",
-    "trans": "",
+    "trans": "그리고 이들이 수델라의 아들들이다. 에란에게서 에란 가족이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1236,7 +1236,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:37",
-    "trans": "",
+    "trans": "이것들이 에브라임의 아들들의 가족들이니, 그들 중 계수된 자들대로 삼만 이천오백이었다. 이들이 그들의 가족들대로 요셉의 아들들이다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1279,7 +1279,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:38",
-    "trans": "",
+    "trans": "그들의 가족들대로 베냐민의 아들들, 벨라에게서 벨라 가족, 아스벨에게서 아스벨 가족, 아히람에게서 아히람 가족,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1322,7 +1322,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:39",
-    "trans": "",
+    "trans": "스부밤에게서 수밤 가족, 후밤에게서 후밤 가족이다",
     "words": [
       {
         "g": "לִשְׁפוּפָם"
@@ -1347,7 +1347,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:40",
-    "trans": "",
+    "trans": "그리고 벨라의 아들들은 아릇과 나아만이었다. 아릇 가족, 나아만에게서 나아만 가족이다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -1381,7 +1381,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:41",
-    "trans": "",
+    "trans": "이들이 그들의 가족들대로 베냐민의 아들들이니, 그들 중 계수된 자들은 사만 오천육백이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1415,7 +1415,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:42",
-    "trans": "",
+    "trans": "이들이 그들의 가족들대로 단의 아들들이다. 수함에게서 수함 가족이다. 이것들이 그들의 가족들대로 단의 가족들이다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1452,7 +1452,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:43",
-    "trans": "",
+    "trans": "모든 수함 가족들은 그들 중 계수된 자들대로 육만 사천사백이었다",
     "words": [
       {
         "g": "כָּל־מִשְׁפְּחֹת"
@@ -1483,7 +1483,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:44",
-    "trans": "",
+    "trans": "그들의 가족들대로 아셀의 아들들, 임나에게서 임나 가족, 이스위에게서 이스위 가족, 브리아에게서 브리아 가족이다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1526,7 +1526,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:45",
-    "trans": "",
+    "trans": "브리아의 아들들에게, 헤벨에게서 헤벨 가족, 말기엘에게서 말기엘 가족이다",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1557,7 +1557,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:46",
-    "trans": "",
+    "trans": "그리고 아셀의 딸의 이름은 세라였다",
     "words": [
       {
         "g": "וְשֵׁם"
@@ -1573,7 +1573,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:47",
-    "trans": "",
+    "trans": "이것들이 아셀의 아들들의 가족들이니, 그들 중 계수된 자들대로 오만 삼천사백이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1607,7 +1607,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:48",
-    "trans": "",
+    "trans": "그들의 가족들대로 납달리의 아들들, 야스엘에게서 야스엘 가족, 구니에게서 구니 가족,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1641,7 +1641,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:49",
-    "trans": "",
+    "trans": "예셀에게서 예셀 가족, 실렘에게서 실렘 가족이다",
     "words": [
       {
         "g": "לְיֵצֶר"
@@ -1666,7 +1666,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:50",
-    "trans": "",
+    "trans": "이것들이 그들의 가족들대로 납달리 가족들이니, 그들 중 계수된 자들은 사만 오천사백이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1703,7 +1703,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:51",
-    "trans": "",
+    "trans": "이들이 이스라엘의 아들들 중 계수된 자들이니, 육십만 일천칠백삼십이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1740,7 +1740,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:52",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -1759,7 +1759,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:53",
-    "trans": "",
+    "trans": "\"이들에게 그 땅이 이름들의 수대로 유업으로 나뉘리라.\"",
     "words": [
       {
         "g": "לָאֵלֶּה"
@@ -1784,7 +1784,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:54",
-    "trans": "",
+    "trans": "많은 자에게는 너는 그의 유업을 많게 하고, 적은 자에게는 너는 그의 유업을 적게 하라. 각 사람에게 그의 계수된 자들의 입(수)에 따라 그의 유업이 주어지리라.",
     "words": [
       {
         "g": "לָרַב"
@@ -1824,7 +1824,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:55",
-    "trans": "",
+    "trans": "오직 제비(고랄)로 그 땅이 나뉘리라. 그들 조상들의 지파들의 이름들대로 그들이 유업을 받으리라.",
     "words": [
       {
         "g": "אַךְ־בְּגוֹרָל"
@@ -1849,7 +1849,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:56",
-    "trans": "",
+    "trans": "제비의 입(결정)에 따라 그의 유업이 많은 자와 적은 자 사이에 나뉘리라.\"",
     "words": [
       {
         "g": "עַל־פִּי"
@@ -1877,7 +1877,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:57",
-    "trans": "",
+    "trans": "그리고 이들이 그들의 가족들대로 레위인 중 계수된 자들이다. 게르손에게서 게르손 가족, 고핫에게서 고핫 가족, 므라리에게서 므라리 가족이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1923,7 +1923,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:58",
-    "trans": "",
+    "trans": "이것들이 레위 가족들이다. 립니 가족, 헤브론 가족, 마흘리 가족, 무시 가족, 고라 가족이다. 그리고 고핫이 아므람을 낳았다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1978,7 +1978,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:59",
-    "trans": "",
+    "trans": "그리고 아므람의 아내의 이름은 레위의 딸 요게벳이니, 그녀(그 어머니)가 이집트에서 레위에게 그녀를 낳았다. 그리고 그녀가 아므람에게 아론과 모세와 그들의 누이 미리암을 낳았다",
     "words": [
       {
         "g": "וְשֵׁם"
@@ -2036,7 +2036,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:60",
-    "trans": "",
+    "trans": "그리고 아론에게 나답과 아비후, 엘르아살과 이다말이 태어났다",
     "words": [
       {
         "g": "וַיִּוָּלֵד"
@@ -2061,7 +2061,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:61",
-    "trans": "",
+    "trans": "그리고 나답과 아비후는 여호와 앞에 낯선 불을 가까이 드릴 때에 죽었다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -2089,7 +2089,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:62",
-    "trans": "",
+    "trans": "그리고 그들 중 계수된 자들은 이만 삼천이니, 한 달과 그 이상의 모든 남자였다. 그들은 이스라엘의 아들들 가운데서 계수되지 않았기 때문이다. 이스라엘의 아들들 가운데서 그들에게 유업이 주어지지 않았기 때문이다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -2159,7 +2159,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:63",
-    "trans": "",
+    "trans": "이들이 모세와 제사장 엘르아살이 여리고 (맞은편) 요단 곁 모압의 평지들에서 이스라엘의 아들들을 계수한 계수된 자들이다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -2208,7 +2208,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:64",
-    "trans": "",
+    "trans": "그리고 이들 가운데에는 모세와 제사장 아론이 시내 광야에서 이스라엘의 아들들을 계수한 계수된 자들 중 한 사람도 없었다",
     "words": [
       {
         "g": "וּבְאֵלֶּה"
@@ -2254,7 +2254,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers26'] = [
   },
   {
     "ref": "민수기 26:65",
-    "trans": "",
+    "trans": "여호와께서 그들에게 \"그들이 광야에서 죽고 죽으리라\" 말씀하셨기 때문이다. 그리고 그들 중에서 여분네의 아들 갈렙과 눈의 아들 여호수아 외에는 한 사람도 남지 않았다",
     "words": [
       {
         "g": "כִּי־אָמַר"
