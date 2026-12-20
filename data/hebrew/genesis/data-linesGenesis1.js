@@ -1009,7 +1009,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:9",
-  "trans": "",
+  "trans": "하나님이 이르시되 하늘 아래의 물은 한 곳으로 모이고 뭍이 드러나라 하시니 그대로 되니라",
   "words": [
    {
     "g": "וַיֹּאמֶר"
@@ -1049,7 +1049,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:10",
-  "trans": "",
+  "trans": "하나님이 뭍을 땅이라 부르시고 모인 물을 바다라 부르시니 하나님이 보시기에 좋았더라",
   "words": [
    {
     "g": "וַיִּקְרָא"
@@ -1089,7 +1089,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:11",
-  "trans": "",
+  "trans": "하나님이 이르시되 땅은 풀과 씨 맺는 채소와 각기 종류대로 씨 가진 열매 맺는 과목을 땅 위에 내라 하시니 그대로 되어",
   "words": [
    {
     "g": "וַיֹּאמֶר"
@@ -1147,7 +1147,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:12",
-  "trans": "",
+  "trans": "땅이 풀과 각기 종류대로 씨 맺는 채소와 각기 종류대로 씨 가진 열매 맺는 나무를 내니 하나님이 보시기에 좋았더라",
   "words": [
    {
     "g": "וַתּוֹצֵא"
@@ -1199,7 +1199,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:13",
-  "trans": "",
+  "trans": "저녁이 되고 아침이 되니 셋째 날이니라",
   "words": [
    {
     "g": "וַיְהִי־עֶרֶב"
@@ -1218,7 +1218,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:14",
-  "trans": "",
+  "trans": "하나님이 이르시되 하늘의 궁창에 광명들이 있어 낮과 밤을 나뉘게 하고 그것들로 징조와 절기와 날과 해를 이루게 하라",
   "words": [
    {
     "g": "וַיֹּאמֶר"
@@ -1273,7 +1273,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:15",
-  "trans": "",
+  "trans": "또 그 광명들이 하늘의 궁창에 있어 땅을 비추라 하시니 그대로 되니라",
   "words": [
    {
     "g": "וְהָיוּ"
@@ -1301,7 +1301,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:16",
-  "trans": "",
+  "trans": "하나님이 두 큰 광명을 만드사 큰 광명으로 낮을 주관하게 하시고 작은 광명으로 밤을 주관하게 하시며 또 별들을 만드시고",
   "words": [
    {
     "g": "וַיַּעַשׂ"
@@ -1353,7 +1353,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:17",
-  "trans": "",
+  "trans": "하나님이 그것들을 하늘의 궁창에 두어 땅을 비추게 하시며",
   "words": [
    {
     "g": "וַיִּתֵּן"
@@ -1381,7 +1381,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:18",
-  "trans": "",
+  "trans": "낮과 밤을 주관하게 하시고 빛과 어둠을 나뉘게 하시니 하나님이 보시기에 좋았더라",
   "words": [
    {
     "g": "וְלִמְשֹׁל"
@@ -1421,7 +1421,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:19",
-  "trans": "",
+  "trans": "저녁이 되고 아침이 되니 넷째 날이니라",
   "words": [
    {
     "g": "וַיְהִי־עֶרֶב"
@@ -1440,7 +1440,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:20",
-  "trans": "",
+  "trans": "하나님이 이르시되 물들은 생물을 번성하게 하라 땅 위 하늘의 궁창에는 새가 날으라 하시고",
   "words": [
    {
     "g": "וַיֹּאמֶר"
@@ -1486,7 +1486,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:21",
-  "trans": "",
+  "trans": "하나님이 큰 바다 짐승들과 물에서 번성하여 움직이는 모든 생물을 그 종류대로, 날개 있는 모든 새를 그 종류대로 창조하시니 하나님이 보시기에 좋았더라",
   "words": [
    {
     "g": "וַיִּבְרָא"
@@ -1550,7 +1550,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:22",
-  "trans": "",
+  "trans": "하나님이 그들에게 복을 주어 이르시되 생육하고 번성하여 여러 바다의 물에 충만하라 새들도 땅에 번성하라 하시니라",
   "words": [
    {
     "g": "וַיְבָרֶךְ"
@@ -1593,7 +1593,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:23",
-  "trans": "",
+  "trans": "저녁이 되고 아침이 되니 다섯째 날이니라",
   "words": [
    {
     "g": "וַיְהִי־עֶרֶב"
@@ -1612,7 +1612,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:24",
-  "trans": "",
+  "trans": "하나님이 이르시되 땅은 생물을 그 종류대로 내되 가축과 기는 것과 땅의 짐승을 종류대로 내라 하시니 그대로 되니라",
   "words": [
    {
     "g": "וַיֹּאמֶר"
@@ -1655,7 +1655,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:25",
-  "trans": "",
+  "trans": "하나님이 땅의 짐승을 그 종류대로, 가축을 그 종류대로, 땅에 기는 모든 것을 그 종류대로 만드시니 하나님이 보시기에 좋았더라",
   "words": [
    {
     "g": "וַיַּעַשׂ"
@@ -1704,7 +1704,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:26",
-  "trans": "",
+  "trans": "하나님이 이르시되 우리의 형상을 따라 우리의 모양대로 우리가 사람을 만들고 그들로 바다의 물고기와 하늘의 새와 가축과 온 땅과 땅에 기는 모든 것을 다스리게 하자 하시고",
   "words": [
    {
     "g": "וַיֹּאמֶר"
@@ -1759,7 +1759,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:27",
-  "trans": "",
+  "trans": "하나님이 자기 형상 곧 하나님의 형상대로 사람을 창조하시되 남자와 여자로 그들을 창조하시니라",
   "words": [
    {
     "g": "וַיִּבְרָא"
@@ -1802,7 +1802,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:28",
-  "trans": "",
+  "trans": "하나님이 그들에게 복을 주시며 그들에게 이르시되 생육하고 번성하여 땅에 충만하라, 땅을 정복하라, 바다의 물고기와 하늘의 새와 땅에 움직이는 모든 생물을 다스리라 하시니라",
   "words": [
    {
     "g": "וַיְבָרֶךְ"
@@ -1866,7 +1866,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:29",
-  "trans": "",
+  "trans": "하나님이 이르시되 보라 내가 온 지면의 씨 맺는 모든 채소와 씨 가진 열매 맺는 모든 나무를 너희에게 주노니 너희의 먹을거리가 되리라",
   "words": [
    {
     "g": "וַיֹּאמֶר"
@@ -1930,7 +1930,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:30",
-  "trans": "",
+  "trans": "또 땅의 모든 짐승과 하늘의 모든 새와 생명이 있어 땅에 기는 모든 것에게는 내가 모든 푸른 풀을 먹을거리로 주노라 하시니 그대로 되니라",
   "words": [
    {
     "g": "וּלְכָל־חַיַּת"
@@ -1979,7 +1979,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis1'] = [
  },
  {
   "ref": "창세기 1:31",
-  "trans": "",
+  "trans": "하나님이 지으신 그 모든 것을 보시니 보라 심히 좋았더라 저녁이 되고 아침이 되니 여섯째 날이니라",
   "words": [
    {
     "g": "וַיַּרְא"

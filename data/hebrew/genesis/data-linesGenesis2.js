@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   {
     "ref": "창세기 2:1",
-    "trans": "",
+    "trans": "천지와 그 가운데 모든 무리가 다 이루어지니라",
     "words": [
       {
         "g": "וַיְכֻלּוּ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:2",
-    "trans": "",
+    "trans": "하나님이 지으시던 일을 일곱째 날에 마치시니 그 지으시던 모든 일을 그치고 일곱째 날에 안식하시니라",
     "words": [
       {
         "g": "וַיְכַל"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:3",
-    "trans": "",
+    "trans": "하나님이 일곱째 날을 복되게 하사 거룩하게 하셨으니 이는 하나님이 창조하시며 만드시던 모든 일을 그치고 그 날에 안식하셨음이니라",
     "words": [
       {
         "g": "וַיְבָרֶךְ"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:4",
-    "trans": "",
+    "trans": "이것이 천지가 창조될 때의 내력이니 여호와 하나님이 땅과 하늘을 만드시던 날에",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:5",
-    "trans": "",
+    "trans": "들에는 아직 초목이 없었고 밭에는 아직 채소가 나지 아니하였으니 이는 여호와 하나님이 땅에 비를 내리지 아니하셨고 땅을 갈 사람도 없었음이라",
     "words": [
       {
         "g": "וְכֹל"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:6",
-    "trans": "",
+    "trans": "안개만 땅에서 올라와 온 지면을 적셨더라",
     "words": [
       {
         "g": "וְאֵד"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:7",
-    "trans": "",
+    "trans": "여호와 하나님이 땅의 흙으로 사람을 지으시고 생기를 그 코에 불어넣으시니 사람이 생령이 되니라",
     "words": [
       {
         "g": "וַיִּיצֶר"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:8",
-    "trans": "",
+    "trans": "여호와 하나님이 동방의 에덴에 동산을 창설하시고 그 지으신 사람을 거기 두시니라",
     "words": [
       {
         "g": "וַיִּטַּע"
@@ -329,7 +329,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:9",
-    "trans": "",
+    "trans": "여호와 하나님이 그 땅에서 보기에 아름답고 먹기에 좋은 나무가 나게 하시니 동산 가운데에는 생명나무와 선악을 알게 하는 나무도 있더라",
     "words": [
       {
         "g": "וַיַּצְמַח"
@@ -387,7 +387,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:10",
-    "trans": "",
+    "trans": "강이 에덴에서 흘러 나와 동산을 적시고 거기서부터 갈라져 네 근원이 되었으니",
     "words": [
       {
         "g": "וְנָהָרּ"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:11",
-    "trans": "",
+    "trans": "첫째의 이름은 비손이라 금이 있는 하윌라 온 땅을 둘렀으며",
     "words": [
       {
         "g": "שֵׁם"
@@ -461,7 +461,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:12",
-    "trans": "",
+    "trans": "그 땅의 금은 순금이요 그 곳에는 베델리엄과 호마노도 있으며",
     "words": [
       {
         "g": "וּזֲהַב"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:13",
-    "trans": "",
+    "trans": "둘째 강의 이름은 기혼이라 구스 온 땅을 둘렀고",
     "words": [
       {
         "g": "וְשֵׁם־הַנָּהָר"
@@ -523,7 +523,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:14",
-    "trans": "",
+    "trans": "셋째 강의 이름은 힛데겔이라 앗수르 동쪽으로 흘렀으며 넷째 강은 유브라데더라",
     "words": [
       {
         "g": "וְשֵׁם"
@@ -566,7 +566,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:15",
-    "trans": "",
+    "trans": "여호와 하나님이 그 사람을 이끌어 에덴 동산에 두어 그것을 경작하며 지키게 하시고",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:16",
-    "trans": "",
+    "trans": "여호와 하나님이 그 사람에게 명하여 이르시되 동산 각종 나무의 열매는 네가 임의로 먹되",
     "words": [
       {
         "g": "וַיְצַו"
@@ -631,7 +631,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:17",
-    "trans": "",
+    "trans": "선악을 알게 하는 나무의 열매는 먹지 말라 네가 먹는 날에는 반드시 죽으리라 하시니라",
     "words": [
       {
         "g": "וּמֵעֵץ"
@@ -677,7 +677,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:18",
-    "trans": "",
+    "trans": "여호와 하나님이 이르시되 사람이 혼자 사는 것이 좋지 아니하니 내가 그를 위하여 그에게 알맞은 돕는 배필을 지으리라 하시니라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -714,7 +714,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:19",
-    "trans": "",
+    "trans": "여호와 하나님이 흙으로 각종 들짐승과 공중의 각종 새를 지으시고 아담이 무엇이라고 부르나 보시려고 그것들을 그에게로 이끌어 가시니 아담이 각 생물을 부르는 것이 곧 그 이름이 되었더라",
     "words": [
       {
         "g": "וַיִּצֶר"
@@ -784,7 +784,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:20",
-    "trans": "",
+    "trans": "아담이 모든 가축과 공중의 새와 들의 모든 짐승에게 이름을 주니라 아담에게는 그에게 알맞은 돕는 배필이 없었으므로",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -830,7 +830,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:21",
-    "trans": "",
+    "trans": "여호와 하나님이 아담을 깊이 잠들게 하시니 그가 잠들매 그의 갈빗대 하나를 취하고 살로 대신 채우시고",
     "words": [
       {
         "g": "וַיַּפֵּל"
@@ -873,7 +873,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:22",
-    "trans": "",
+    "trans": "여호와 하나님이 아담에게서 취하신 그 갈빗대로 여자를 만드시고 그를 아담에게로 이끌어 오시니",
     "words": [
       {
         "g": "וַיִּבֶן"
@@ -907,7 +907,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:23",
-    "trans": "",
+    "trans": "아담이 이르되 이는 이제야 내 뼈 중의 뼈요 살 중의 살이라 남자에게서 취하였은즉 여자라 부르리라 하니라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -956,7 +956,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:24",
-    "trans": "",
+    "trans": "그러므로 남자가 부모를 떠나 그의 아내와 합하여 둘이 한 몸을 이룰지로다",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -990,7 +990,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis2'] = [
   },
   {
     "ref": "창세기 2:25",
-    "trans": "",
+    "trans": "아담과 그의 아내 두 사람이 벌거벗었으나 부끄러워하지 아니하니라",
     "words": [
       {
         "g": "וַיִּהְיוּ"
