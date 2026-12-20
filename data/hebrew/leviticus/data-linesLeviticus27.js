@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   {
     "ref": "레위기 27:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하고 그들에게 말하라. '사람이 너의 값매김(에레크)으로 생명들을 여호와께 드리는 특별한 서원을 하면,",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:3",
-    "trans": "",
+    "trans": "너의 값매김은 스무 살(스물의 해의 아들)부터 예순 살까지의 남자에게는, 너의 값매김은 거룩함의 세겔로 은 오십 세겔이 되리라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:4",
-    "trans": "",
+    "trans": "그리고 만일 그녀가 여자이면, 너의 값매김은 삼십 세겔이 되리라.",
     "words": [
       {
         "g": "וְאִם־נְקֵבָה"
@@ -145,7 +145,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:5",
-    "trans": "",
+    "trans": "그리고 만일 다섯 살부터 스무 살까지이면, 너의 값매김은 남자에게는 이십 세겔이요, 여자에게는 십 세겔이 되리라.",
     "words": [
       {
         "g": "וְאִם"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:6",
-    "trans": "",
+    "trans": "그리고 만일 한 달부터 다섯 살까지이면, 너의 값매김은 남자에게는 은 오 세겔이요, 여자에게는 너의 값매김이 은 삼 세겔이 되리라.",
     "words": [
       {
         "g": "וְאִם"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:7",
-    "trans": "",
+    "trans": "그리고 만일 예순 살과 그 이상이면, 남자이면 너의 값매김은 십오 세겔이요, 여자에게는 십 세겔이 되리라.",
     "words": [
       {
         "g": "וְאִם"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:8",
-    "trans": "",
+    "trans": "그리고 만일 그가 너의 값매김보다 가난하면, 그는 그를 제사장 앞에 세우라. 그리고 제사장이 그를 값매기라. 서원한 자의 손이 미치는 것에 따라 제사장이 그를 값매기라.",
     "words": [
       {
         "g": "וְאִם־מָךְ"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:9",
-    "trans": "",
+    "trans": "그리고 만일 그것이 그들이 그것에서 예물을 여호와께 가까이 드리는 짐승이면, 그가 그것에서 여호와께 주는 모든 것은 거룩함이 되리라.",
     "words": [
       {
         "g": "וְאִם־בְּהֵמָה"
@@ -393,7 +393,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:10",
-    "trans": "",
+    "trans": "그는 그것을 바꾸지 말고, 그것을 좋은 것을 나쁜 것으로나 나쁜 것을 좋은 것으로 대체하지 말라. 그리고 만일 그가 짐승을 짐승으로 대체하고 대체하면, 그것과 그것의 대체물이 거룩함이 되리라.",
     "words": [
       {
         "g": "לֹא"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:11",
-    "trans": "",
+    "trans": "그리고 만일 그것이 그들이 그것에서 예물을 여호와께 가까이 드리지 않는 어떤 부정한 짐승이면, 그는 그 짐승을 제사장 앞에 세우라.",
     "words": [
       {
         "g": "וְאִם"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:12",
-    "trans": "",
+    "trans": "그리고 제사장은 그것을 좋든 나쁘든 값매기라. 제사장인 너의 값매김대로 그렇게 되리라.",
     "words": [
       {
         "g": "וְהֶעֱרִיךְ"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:13",
-    "trans": "",
+    "trans": "그리고 만일 그가 그것을 무르고 무르려면, 그는 그것의 오분의 일을 너의 값매김 위에 더하라.",
     "words": [
       {
         "g": "וְאִם־גָּאֹל"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:14",
-    "trans": "",
+    "trans": "그리고 사람이 그의 집을 여호와께 거룩함으로 거룩하게 구별하면, 제사장은 그것을 좋든 나쁘든 값매기라. 제사장이 그것을 값매기는 대로 그렇게 그것이 서리라(확정되리라).",
     "words": [
       {
         "g": "וְאִישׁ"
@@ -608,7 +608,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:15",
-    "trans": "",
+    "trans": "그리고 만일 거룩하게 구별한 자가 그의 집을 무르려면, 그는 너의 값매김의 은의 오분의 일을 그것 위에 더하라. 그리고 그것이 그의 것이 되리라.",
     "words": [
       {
         "g": "וְאִם־הַמַּקְדִּישׁ"
@@ -642,7 +642,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:16",
-    "trans": "",
+    "trans": "그리고 만일 사람이 그의 소유지의 밭에서 (얼마를) 여호와께 거룩하게 구별하면, 너의 값매김은 그것의 씨에 따르리라. 보리 한 호메르의 씨는 은 오십 세겔이다.",
     "words": [
       {
         "g": "וְאִם"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:17",
-    "trans": "",
+    "trans": "만일 희년의 해부터 그가 그의 밭을 거룩하게 구별하면, 너의 값매김대로 그것이 서리라.",
     "words": [
       {
         "g": "אִם־מִשְּׁנַת"
@@ -722,7 +722,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:18",
-    "trans": "",
+    "trans": "그리고 만일 희년 후에 그가 그의 밭을 거룩하게 구별하면, 제사장은 희년의 해까지 남은 해들에 따라 그에게 은을 계산하라. 그리고 그것이 너의 값매김에서 감해지리라.",
     "words": [
       {
         "g": "וְאִם־אַחַר"
@@ -774,7 +774,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:19",
-    "trans": "",
+    "trans": "그리고 만일 그것을 거룩하게 구별한 자가 그 밭을 무르고 무르려면, 그는 너의 값매김의 은의 오분의 일을 그것 위에 더하라. 그리고 그것이 그에게 서리라.",
     "words": [
       {
         "g": "וְאִם־גָּאֹל"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:20",
-    "trans": "",
+    "trans": "그리고 만일 그가 그 밭을 무르지 않거나, 만일 그가 그 밭을 다른 사람에게 팔았으면, 그것은 다시는 무를 수 없으리라.",
     "words": [
       {
         "g": "וְאִם־לֹא"
@@ -851,7 +851,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:21",
-    "trans": "",
+    "trans": "그리고 그 밭은 그것이 희년에 나갈 때에 여호와께 거룩함이 되리라, 바친 것(헤렘)의 밭처럼. 그것의 소유지는 제사장에게 속하리라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -891,7 +891,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:22",
-    "trans": "",
+    "trans": "그리고 만일 그가 그의 소유지의 밭이 아닌, 그가 산 밭을 여호와께 거룩하게 구별하면,",
     "words": [
       {
         "g": "וְאִם"
@@ -925,7 +925,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:23",
-    "trans": "",
+    "trans": "제사장은 희년의 해까지 너의 값매김의 액수를 그에게 계산하라. 그리고 그는 그날에 너의 값매김을 여호와께 거룩함으로 주라.",
     "words": [
       {
         "g": "וְחִשַּׁב־לוֹ"
@@ -974,7 +974,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:24",
-    "trans": "",
+    "trans": "희년의 해에 그 밭은 그에게서 그것을 산 자에게, 그 땅의 소유지가 그에게 속한 자에게로 돌아가리라.",
     "words": [
       {
         "g": "בִּשְׁנַת"
@@ -1011,7 +1011,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:25",
-    "trans": "",
+    "trans": "그리고 너의 모든 값매김은 거룩함의 세겔로 되리라. 이십 게라가 한 세겔이 되리라.",
     "words": [
       {
         "g": "וְכָל־עֶרְכְּךָ"
@@ -1042,7 +1042,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:26",
-    "trans": "",
+    "trans": "오직 짐승 중에서 여호와께 처음 난 것으로 (이미) 처음 난 것이 된 첫 새끼는 사람이 그것을 거룩하게 구별하지 말라. 소든 양이든 그것은 여호와의 것이다.",
     "words": [
       {
         "g": "אַךְ־בְּכוֹר"
@@ -1082,7 +1082,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:27",
-    "trans": "",
+    "trans": "그리고 만일 부정한 짐승 중의 것이면, 그는 너의 값매김대로 속량하고 그것의 오분의 일을 그것 위에 더하라. 그리고 만일 그것이 무름을 받지 않으면 너의 값매김대로 팔리리라.",
     "words": [
       {
         "g": "וְאִם"
@@ -1125,7 +1125,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:28",
-    "trans": "",
+    "trans": "오직 사람이 그에게 속한 모든 것 중에서, 사람(아담)이나 짐승이나 그의 소유지의 밭에서 여호와께 바치는(헤렘으로 드리는) 모든 바친 것은 팔리지도 무름을 받지도 말라. 모든 바친 것은 여호와께 거룩함들의 거룩함이다.",
     "words": [
       {
         "g": "אַךְ־כָּל־חֵרֶם"
@@ -1186,7 +1186,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:29",
-    "trans": "",
+    "trans": "사람(아담) 중에서 바쳐진 모든 바친 것은 속량되지 말라. 죽고 죽임을 당하리라(반드시 죽임을 당하리라).",
     "words": [
       {
         "g": "כָּל־חֵרֶם"
@@ -1217,7 +1217,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:30",
-    "trans": "",
+    "trans": "그리고 땅의 모든 십일조, 땅의 씨에서나 나무의 열매에서 (나는 것은) 여호와의 것이다. 여호와께 거룩함이다.",
     "words": [
       {
         "g": "וְכָל־מַעְשַׂר"
@@ -1254,7 +1254,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:31",
-    "trans": "",
+    "trans": "그리고 만일 사람이 그의 십일조에서 (얼마를) 무르고 무르려면, 그는 그것의 오분의 일을 그것 위에 더하라.",
     "words": [
       {
         "g": "וְאִם־גָּאֹל"
@@ -1282,7 +1282,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:32",
-    "trans": "",
+    "trans": "그리고 소 떼와 양 떼의 모든 십일조, 막대기 아래로 지나가는 모든 것, 그 열째 것은 여호와께 거룩함이 되리라.",
     "words": [
       {
         "g": "וְכָל־מַעְשַׂר"
@@ -1319,7 +1319,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:33",
-    "trans": "",
+    "trans": "그는 좋은 것과 나쁜 것 사이를 살피지 말고, 그것을 대체하지 말라. 그리고 만일 그가 그것을 대체하고 대체하면, 그것과 그것의 대체물이 거룩함이 되리라. 그것은 무름을 받지 못하리라.'\"",
     "words": [
       {
         "g": "לֹא"
@@ -1365,7 +1365,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus27'] = [
   },
   {
     "ref": "레위기 27:34",
-    "trans": "",
+    "trans": "이것들이 여호와께서 시내 산에서 이스라엘의 아들들에게 (전하라고) 모세에게 명령하신 계명들이다",
     "words": [
       {
         "g": "אֵלֶּה"
