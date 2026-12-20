@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   {
     "ref": "레위기 21:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하셨다. \"아론의 아들들, 제사장들에게 말하고 그들에게 말하라. '(죽은) 생명(네페쉬) 때문에 그는 그의 백성들 가운데서 부정하게 되지 말라,",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:2",
-    "trans": "",
+    "trans": "오직 그에게 가까운 그의 혈육, 그의 어머니와 그의 아버지와 그의 아들과 그의 딸과 그의 형제를 위하여는 (예외이다),",
     "words": [
       {
         "g": "כִּי"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:3",
-    "trans": "",
+    "trans": "그리고 그에게 가까운, 남자에게 속하지 않은(시집가지 않은) 처녀인 그의 누이를 위하여는 그가 부정하게 될 수 있다.",
     "words": [
       {
         "g": "וְלַאֲחֹתוֹ"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:4",
-    "trans": "",
+    "trans": "남편(주인)인 그는 그의 백성들 가운데서 부정하게 되어 자신을 더럽히지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:5",
-    "trans": "",
+    "trans": "그들은 그들의 머리에 대머리를 만들지 말고, 그들의 수염의 둘레를 밀지 말고, 그들의 살에 상처를 내지 말라.",
     "words": [
       {
         "g": "לֹא־יקרחה"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:6",
-    "trans": "",
+    "trans": "그들은 그들의 하나님께 거룩한 자들이 되고, 그들의 하나님의 이름을 더럽히지 말라. 그들이 여호와의 화제들, 그들의 하나님의 빵을 가까이 드리는 자들이기 때문이다. 그리고 그들은 거룩함이 되리라.",
     "words": [
       {
         "g": "קְדֹשִׁים"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:7",
-    "trans": "",
+    "trans": "음행한 여자나 더럽혀진 여자를 그들은 취하지 말고, 그녀의 남편에게서 쫓겨난(이혼한) 여자를 그들은 취하지 말라. 그는 그의 하나님께 거룩하기 때문이다.",
     "words": [
       {
         "g": "אִשָּׁה"
@@ -277,7 +277,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:8",
-    "trans": "",
+    "trans": "그리고 너는 그를 거룩하게 여기라. 그가 너의 하나님의 빵을 가까이 드리기 때문이다. 그는 너에게 거룩하리라. 나 너희를 거룩하게 하는 여호와가 거룩하기 때문이다.",
     "words": [
       {
         "g": "וְקִדַּשְׁתּוֹ"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:9",
-    "trans": "",
+    "trans": "그리고 제사장인 사람의 딸이 음행하여 자신을 더럽히면, 그녀는 그녀의 아버지를 더럽히는 것이니, 불로 그녀는 태워지리라.",
     "words": [
       {
         "g": "וּבַת"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:10",
-    "trans": "",
+    "trans": "그리고 그의 형제들 중에서 큰 제사장(대제사장), 그의 머리 위에 기름 부음의 기름이 부어지고 옷들을 입도록 그의 손이 채워진 자는, 그의 머리를 풀지 말고 그의 옷들을 찢지 말라.",
     "words": [
       {
         "g": "וְהַכֹּהֵן"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:11",
-    "trans": "",
+    "trans": "그리고 어떤 죽은 자의 생명들(시체들)에게도 그는 가지 말라. 그의 아버지와 그의 어머니를 위하여도 그는 부정하게 되지 말라.",
     "words": [
       {
         "g": "וְעַל"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:12",
-    "trans": "",
+    "trans": "그리고 성소에서 그는 나가지 말고, 그의 하나님의 성소를 더럽히지 말라. 그의 하나님의 기름 부음의 기름의 관(네제르, 구별)이 그 위에 있기 때문이다. 나는 여호와이다.",
     "words": [
       {
         "g": "וּמִן־הַמִּקְדָּשׁ"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:13",
-    "trans": "",
+    "trans": "그리고 그는 그녀의 처녀성 가운데 있는 여자를 아내로 취하라.",
     "words": [
       {
         "g": "וְהוּא"
@@ -526,7 +526,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:14",
-    "trans": "",
+    "trans": "과부와 쫓겨난 여자와 더럽혀진 여자, 음행한 여자, 이들을 그는 취하지 말라. 오직 그의 백성들 중에서 처녀를 그는 아내로 취하라.",
     "words": [
       {
         "g": "אַלְמָנָה"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:15",
-    "trans": "",
+    "trans": "그리고 그는 그의 백성들 가운데서 그의 씨를 더럽히지 말라. 나는 그를 거룩하게 하는 여호와이기 때문이다.'\"",
     "words": [
       {
         "g": "וְלֹא־יְחַלֵּל"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:16",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -616,7 +616,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:17",
-    "trans": "",
+    "trans": "\"아론에게 말하여 말하라. '너의 씨 중에서 그들의 세대들 동안 그에게 흠(뭄)이 있는 사람은 그의 하나님의 빵을 가까이 드리려고 가까이 오지 말라.",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -668,7 +668,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:18",
-    "trans": "",
+    "trans": "그에게 흠이 있는 모든 사람은 가까이 오지 말기 때문이다. 눈먼 사람이나 저는 자나 코가 납작한 자나 (지체가) 너무 긴 자나,",
     "words": [
       {
         "g": "כִּי"
@@ -717,7 +717,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:19",
-    "trans": "",
+    "trans": "또는 그에게 발의 부러짐이나 손의 부러짐이 있는 사람이나,",
     "words": [
       {
         "g": "אוֹ"
@@ -751,7 +751,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:20",
-    "trans": "",
+    "trans": "또는 등 굽은 자나 왜소한 자나 그의 눈에 흰 점이 있는 자나 습진이 있는 자나 버짐이 있는 자나 고환이 상한 자는 (가까이 오지 말라).",
     "words": [
       {
         "g": "אוֹ־גִבֵּן"
@@ -794,7 +794,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:21",
-    "trans": "",
+    "trans": "제사장 아론의 씨 중에서 그에게 흠이 있는 모든 사람은 여호와의 화제들을 가까이 드리려고 나아오지 말라. 그에게 흠이 있으니, 그의 하나님의 빵을 가까이 드리려고 그는 나아오지 말라.",
     "words": [
       {
         "g": "כָּל־אִישׁ"
@@ -858,7 +858,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:22",
-    "trans": "",
+    "trans": "그의 하나님의 빵, 거룩함들의 거룩함에서와 거룩한 것들에서 그는 먹을 수 있다.",
     "words": [
       {
         "g": "לֶחֶם"
@@ -883,7 +883,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:23",
-    "trans": "",
+    "trans": "오직 휘장에게로 그는 들어가지 말고 제단에게로 그는 나아오지 말라. 그에게 흠이 있기 때문이다. 그리고 그는 나의 성소들을 더럽히지 말라. 나는 그들을 거룩하게 하는 여호와이기 때문이다.'\"",
     "words": [
       {
         "g": "אַךְ"
@@ -938,7 +938,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus21'] = [
   },
   {
     "ref": "레위기 21:24",
-    "trans": "",
+    "trans": "그리고 모세가 아론과 그의 아들들과 이스라엘의 모든 아들들에게 말하였다",
     "words": [
       {
         "g": "וַיְדַבֵּר"

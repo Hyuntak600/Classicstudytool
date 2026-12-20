@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   {
     "ref": "레위기 24:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 명령하여 그들이 등불을 위하여 찧어 낸 깨끗한 올리브기름을 너에게 가져오게 하여, 등잔을 늘 올리게(켜게) 하라.",
     "words": [
       {
         "g": "צַו"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:3",
-    "trans": "",
+    "trans": "회막에서 증거의 휘장 밖에서 아론이 그것을 저녁부터 아침까지 여호와 앞에 늘 정돈하라. 너희의 세대들 동안 영원한 규례이다.",
     "words": [
       {
         "g": "מִחוּץ"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:4",
-    "trans": "",
+    "trans": "정결한 등잔대 위에 그가 등잔들을 여호와 앞에 늘 정돈하라.",
     "words": [
       {
         "g": "עַל"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:5",
-    "trans": "",
+    "trans": "그리고 너는 고운 가루를 취하여 그것을 열두 과자(할라)로 구우라. 십분의 이 (에바)가 한 과자가 되리라.",
     "words": [
       {
         "g": "וְלָקַחְתָּ"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:6",
-    "trans": "",
+    "trans": "그리고 너는 그것들을 두 줄로, 한 줄에 여섯씩, 여호와 앞 정결한 상 위에 두라.",
     "words": [
       {
         "g": "וְשַׂמְתָּ"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:7",
-    "trans": "",
+    "trans": "그리고 너는 각 줄 위에 깨끗한 유향을 놓으라. 그리고 그것이 빵에게 기념물(아즈카라), 여호와께 화제가 되리라.",
     "words": [
       {
         "g": "וְנָתַתָּ"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:8",
-    "trans": "",
+    "trans": "안식일 날에, 안식일 날에 그가 그것을 여호와 앞에 늘 정돈하라. 이스라엘의 아들들에게서 (받는) 영원한 언약이다.",
     "words": [
       {
         "g": "בְּיוֹם"
@@ -314,7 +314,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:9",
-    "trans": "",
+    "trans": "그리고 그것은 아론과 그의 아들들에게 (돌아가리라). 그리고 그들은 그것을 거룩한 곳에서 먹으라. 그것은 그에게 여호와의 화제들 중에서 거룩함들의 거룩함이기 때문이다. 영원한 규례이다.\"",
     "words": [
       {
         "g": "וְהָיְתָה"
@@ -363,7 +363,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:10",
-    "trans": "",
+    "trans": "그리고 이스라엘 여자의 아들, 그는 이집트 남자의 아들인데, 이스라엘의 아들들 가운데 나왔다. 그리고 그 이스라엘 여자의 아들과 이스라엘 남자가 진영에서 서로 싸웠다.",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:11",
-    "trans": "",
+    "trans": "그리고 그 이스라엘 여자의 아들이 그 이름(하쉠)을 모독하고(찔러 말하고) 저주하였다. 그리고 그들이 그를 모세에게 데려왔다. 그리고 그의 어머니의 이름은 단 지파의 디브리의 딸 슬로밋이었다.",
     "words": [
       {
         "g": "וַיִּקֹּב"
@@ -461,7 +461,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:12",
-    "trans": "",
+    "trans": "그리고 그들이 그를 감금소에 두었다, 여호와의 입에 따라 그들에게 분명하게 하려고.",
     "words": [
       {
         "g": "וַיַּנִּיחֻהוּ"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:13",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:14",
-    "trans": "",
+    "trans": "\"저주한 자를 진영 밖으로 끌어내라. 그리고 들은 모든 자들은 그들의 손들을 그의 머리 위에 얹으라. 그리고 온 회중이 그를 돌로 치라.",
     "words": [
       {
         "g": "הוֹצֵא"
@@ -545,7 +545,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:15",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들에게 너는 말하여 말하라. '누구든지(사람, 사람) 그의 하나님을 저주하면 그는 그의 죄를 지리라.",
     "words": [
       {
         "g": "וְאֶל־בְּנֵי"
@@ -582,7 +582,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:16",
-    "trans": "",
+    "trans": "그리고 여호와의 이름을 모독하는 자는 죽고 죽임을 당하리라(반드시 죽임을 당하리라). 온 회중이 돌로 치고 그를 돌로 치리라. 나그네나 본토인이나 그가 그 이름을 모독하면 그는 죽임을 당하리라.",
     "words": [
       {
         "g": "וְנֹקֵב"
@@ -622,7 +622,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:17",
-    "trans": "",
+    "trans": "그리고 사람이 사람(아담)의 어떤 생명을 치면, 그는 죽고 죽임을 당하리라.",
     "words": [
       {
         "g": "וְאִישׁ"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:18",
-    "trans": "",
+    "trans": "그리고 짐승의 생명을 치는 자는 그것을 갚으라, 생명 대신 생명으로.",
     "words": [
       {
         "g": "וּמַכֵּה"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:19",
-    "trans": "",
+    "trans": "그리고 사람이 그의 이웃에게 흠을 내면, 그가 행한 대로 그렇게 그에게 행해지리라,",
     "words": [
       {
         "g": "וְאִישׁ"
@@ -709,7 +709,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:20",
-    "trans": "",
+    "trans": "부러짐 대신 부러짐, 눈 대신 눈, 이 대신 이. 그가 사람(아담)에게 흠을 낸 대로 그렇게 그에게 주어지리라.",
     "words": [
       {
         "g": "שֶׁבֶר"
@@ -764,7 +764,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:21",
-    "trans": "",
+    "trans": "그리고 짐승을 치는 자는 그것을 갚고, 사람(아담)을 치는 자는 죽임을 당하리라.",
     "words": [
       {
         "g": "וּמַכֵּה"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:22",
-    "trans": "",
+    "trans": "하나의 법(미쉬파트)이 너희에게 있으리라. 나그네나 본토인이나 같으리라. 나는 여호와 너희 하나님이기 때문이다.'\"",
     "words": [
       {
         "g": "מִשְׁפַּט"
@@ -829,7 +829,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus24'] = [
   },
   {
     "ref": "레위기 24:23",
-    "trans": "",
+    "trans": "그리고 모세가 이스라엘의 아들들에게 말하였다. 그리고 그들이 저주한 자를 진영 밖으로 끌어냈다. 그리고 그를 돌로 쳤다. 그리고 이스라엘의 아들들은 여호와께서 모세에게 명령하신 대로 행하였다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
