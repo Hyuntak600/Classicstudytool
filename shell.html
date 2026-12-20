@@ -236,13 +236,13 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 /* 첫 화면: 새 디자인(파일 끝의 패치)이 다 적용될 때까지 옛 모습을 보이지 않게 가린다 */
 html.sj-boot body>*{opacity:0!important;pointer-events:none!important;transition:none!important;animation:none!important}
 /* 2026-12-17: 기다리는 동안 종이 바탕에 로고(비문의 V)와 가는 청금석 줄. 글자가 없어서 언어가 섞여 보이지 않는다. 걷힐 때는 0.18초 동안 옅어진다 */
-html.sj-boot,html.sj-boot-out{background:#faf8f3}
-html[data-theme="dark"].sj-boot,html[data-theme="dark"].sj-boot-out{background:#14120f}
-html.sj-boot body::after,html.sj-boot-out body::after{content:""!important;position:fixed!important;inset:0!important;z-index:2147483646!important;display:flex!important;align-items:center;justify-content:center;padding-bottom:14px;box-sizing:border-box;opacity:1!important;mix-blend-mode:normal!important;pointer-events:none;background:#faf8f3;color:#2B2119;font:500 30px/1 "EB Garamond",Georgia,"Times New Roman",serif;letter-spacing:.01em;transition:opacity .18s ease-out}
-html[data-theme="dark"].sj-boot body::after,html[data-theme="dark"].sj-boot-out body::after{background:#14120f;color:#EDE2CB}
+html.sj-boot,html.sj-boot-out{background:#efede8}
+html[data-theme="dark"].sj-boot,html[data-theme="dark"].sj-boot-out{background:#14110e}
+html.sj-boot body::after,html.sj-boot-out body::after{content:""!important;position:fixed!important;inset:0!important;z-index:2147483646!important;display:flex!important;align-items:center;justify-content:center;padding-bottom:14px;box-sizing:border-box;opacity:1!important;mix-blend-mode:normal!important;pointer-events:none;background:#efede8;color:#2B2119;font:500 30px/1 "EB Garamond",Georgia,"Times New Roman",serif;letter-spacing:.01em;transition:opacity .18s ease-out}
+html[data-theme="dark"].sj-boot body::after,html[data-theme="dark"].sj-boot-out body::after{background:#14110e;color:#EDE2CB}
 /* 로고(2026-12-17 2번안): 새긴 V + NSTOLEN. 바꿀 때는 img/logo-wordmark*.svg 와 이 두 줄, 머리말·서재의 svg.uv-wm 을 같이 */
-html.sj-boot body::after,html.sj-boot-out body::after{background:#faf8f3 url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 6287 813%22 role=%22img%22 aria-label=%22Unstolen%22%3E%3Cg transform=%22translate%280,53.4%29%22%3E%3Cg transform=%22translate%28-156.1,-194.2%29 scale%2816.434%29%22%3E%3Cpath fill=%22%231E1B17%22 stroke=%22%231E1B17%22 stroke-width=%221.0%22 stroke-linejoin=%22round%22 d=%22M9.5,11 H27.5 V12.4 C25.6,12.6 24.4,13.2 24.6,14.6 L35.2,46.4 L44.2,16.2 C44.7,14 43.6,12.8 41.4,12.4 V11 H54 V12.4 C52.3,12.8 51.3,13.9 50.6,16 L33.6,56.5 H31.4 L16.9,15.6 C16.2,13.6 14.8,12.6 9.5,12.4 Z%22%3E%3C/path%3E%3Cpath fill=%22%232A60AE%22 d=%22M9.5,11 H27.5 V12.4 C25.6,12.6 24.4,13.2 24.6,14.6 L20.8,14.6 L32.6,51.8 L31.4,56.5 L16.9,15.6 C16.2,13.6 14.8,12.6 9.5,12.4 Z%22%3E%3C/path%3E%3Cpath fill=%22%232A60AE%22 d=%22M41.4,11 H54 V12.4 C52.3,12.8 51.3,13.9 50.6,16 L47.4,15.2 L33.9,50.6 L35.2,46.4 L44.2,16.2 C44.7,14 43.6,12.8 41.4,12.4 Z%22%3E%3C/path%3E%3C/g%3E%3Cpath fill=%22%231E1B17%22 d=%22M902 5L1407 486L1406 79L1397 57L1380 40L1358 31L1326 30L1326 20L1629 20L1629 30L1599 31L1573 43L1557 62L1550 85L1550 624L1561 734L1552 734L1046 253L1048 661L1057 683L1075 700L1096 709L1127 710L1127 720L824 720L824 710L855 709L882 696L897 678L904 655L904 116L901 58L892 5Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M2006 6L2138 16L2205 16L2192 163L2182 163L2180 138L2173 116L2161 97L2144 80L2099 56L2041 48L1989 55L1948 76L1932 91L1917 116L1911 134L1911 158L1925 190L1952 217L2182 368L2220 400L2241 429L2255 462L2260 487L2261 527L2255 573L2240 614L2217 650L2186 680L2148 703L2104 720L2053 731L1974 734L1921 728L1863 715L1815 695L1786 673L1779 635L1782 589L1793 542L1810 504L1819 504L1820 541L1828 576L1844 609L1858 629L1874 646L1904 668L1927 679L1965 689L2007 692L2038 690L2066 683L2100 666L2125 641L2140 613L2145 580L2141 550L2127 524L2102 500L1879 352L1846 326L1828 305L1809 271L1798 234L1795 195L1799 156L1810 121L1833 80L1857 54L1887 34L1922 18L1962 9Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M3031 1L3031 176L3021 175L3017 131L3006 104L2994 90L2970 73L2931 62L2786 61L2787 653L2794 677L2811 696L2832 707L2863 710L2863 720L2559 720L2559 710L2591 707L2612 696L2628 677L2636 653L2636 61L2491 62L2452 73L2429 90L2417 104L2405 131L2401 175L2391 176L2391 1L2449 14L2513 19L2920 19L2985 12Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M3576 7L3658 17L3732 40L3797 75L3833 104L3865 138L3903 197L3928 265L3940 342L3940 398L3934 450L3913 521L3879 583L3833 636L3776 678L3709 709L3632 728L3546 734L3461 728L3384 709L3316 678L3259 636L3214 584L3180 522L3160 450L3153 370L3160 290L3172 242L3201 176L3243 121L3296 75L3360 40L3434 17L3488 9Z M3564 691L3612 682L3655 662L3692 631L3723 590L3747 541L3764 483L3774 418L3775 346L3768 278L3754 217L3732 165L3703 122L3668 88L3627 63L3581 50L3529 49L3481 58L3438 78L3401 109L3370 150L3345 199L3328 257L3319 322L3318 394L3324 462L3339 523L3361 575L3390 618L3425 652L3466 677L3512 690Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M4639 515L4593 720L4075 720L4075 710L4107 707L4133 692L4147 671L4152 647L4152 87L4144 63L4128 44L4107 33L4075 30L4075 20L4379 20L4379 30L4348 33L4327 44L4310 63L4303 87L4302 677L4458 676L4491 669L4521 658L4548 640L4579 610L4605 572L4629 515Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M5320 515L5274 720L4756 720L4756 710L4788 707L4814 692L4828 671L4833 647L4833 87L4825 63L4809 44L4788 33L4756 30L4756 20L5148 20L5213 13L5259 2L5259 177L5249 177L5246 133L5234 106L5216 85L5195 72L5161 63L4983 63L4983 354L5115 354L5149 347L5170 334L5187 315L5197 293L5200 260L5210 260L5210 490L5200 490L5197 456L5187 434L5170 415L5149 403L5115 396L4983 396L4983 677L5139 676L5172 669L5202 658L5229 640L5260 610L5286 572L5310 515Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M5520 5L6025 486L6024 79L6015 57L5998 40L5976 31L5944 30L5944 20L6247 20L6247 30L6217 31L6191 43L6175 62L6168 85L6168 624L6179 734L6170 734L5664 253L5666 661L5675 683L5693 700L5714 709L5745 710L5745 720L5442 720L5442 710L5473 709L5500 696L5515 678L5522 655L5522 116L5519 58L5510 5Z%22%3E%3C/path%3E%3C/g%3E%3C/svg%3E%0A') no-repeat 50% calc(50% - 7px)/min(52vw,216px) auto!important}
-html[data-theme="dark"].sj-boot body::after,html[data-theme="dark"].sj-boot-out body::after{background:#14120f url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 6287 813%22 role=%22img%22 aria-label=%22Unstolen%22%3E%3Cg transform=%22translate%280,53.4%29%22%3E%3Cg transform=%22translate%28-156.1,-194.2%29 scale%2816.434%29%22%3E%3Cpath fill=%22%23F6F1E7%22 stroke=%22%23F6F1E7%22 stroke-width=%221.0%22 stroke-linejoin=%22round%22 d=%22M9.5,11 H27.5 V12.4 C25.6,12.6 24.4,13.2 24.6,14.6 L35.2,46.4 L44.2,16.2 C44.7,14 43.6,12.8 41.4,12.4 V11 H54 V12.4 C52.3,12.8 51.3,13.9 50.6,16 L33.6,56.5 H31.4 L16.9,15.6 C16.2,13.6 14.8,12.6 9.5,12.4 Z%22%3E%3C/path%3E%3Cpath fill=%22%23A3BEE6%22 d=%22M9.5,11 H27.5 V12.4 C25.6,12.6 24.4,13.2 24.6,14.6 L20.8,14.6 L32.6,51.8 L31.4,56.5 L16.9,15.6 C16.2,13.6 14.8,12.6 9.5,12.4 Z%22%3E%3C/path%3E%3Cpath fill=%22%23A3BEE6%22 d=%22M41.4,11 H54 V12.4 C52.3,12.8 51.3,13.9 50.6,16 L47.4,15.2 L33.9,50.6 L35.2,46.4 L44.2,16.2 C44.7,14 43.6,12.8 41.4,12.4 Z%22%3E%3C/path%3E%3C/g%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M902 5L1407 486L1406 79L1397 57L1380 40L1358 31L1326 30L1326 20L1629 20L1629 30L1599 31L1573 43L1557 62L1550 85L1550 624L1561 734L1552 734L1046 253L1048 661L1057 683L1075 700L1096 709L1127 710L1127 720L824 720L824 710L855 709L882 696L897 678L904 655L904 116L901 58L892 5Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M2006 6L2138 16L2205 16L2192 163L2182 163L2180 138L2173 116L2161 97L2144 80L2099 56L2041 48L1989 55L1948 76L1932 91L1917 116L1911 134L1911 158L1925 190L1952 217L2182 368L2220 400L2241 429L2255 462L2260 487L2261 527L2255 573L2240 614L2217 650L2186 680L2148 703L2104 720L2053 731L1974 734L1921 728L1863 715L1815 695L1786 673L1779 635L1782 589L1793 542L1810 504L1819 504L1820 541L1828 576L1844 609L1858 629L1874 646L1904 668L1927 679L1965 689L2007 692L2038 690L2066 683L2100 666L2125 641L2140 613L2145 580L2141 550L2127 524L2102 500L1879 352L1846 326L1828 305L1809 271L1798 234L1795 195L1799 156L1810 121L1833 80L1857 54L1887 34L1922 18L1962 9Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M3031 1L3031 176L3021 175L3017 131L3006 104L2994 90L2970 73L2931 62L2786 61L2787 653L2794 677L2811 696L2832 707L2863 710L2863 720L2559 720L2559 710L2591 707L2612 696L2628 677L2636 653L2636 61L2491 62L2452 73L2429 90L2417 104L2405 131L2401 175L2391 176L2391 1L2449 14L2513 19L2920 19L2985 12Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M3576 7L3658 17L3732 40L3797 75L3833 104L3865 138L3903 197L3928 265L3940 342L3940 398L3934 450L3913 521L3879 583L3833 636L3776 678L3709 709L3632 728L3546 734L3461 728L3384 709L3316 678L3259 636L3214 584L3180 522L3160 450L3153 370L3160 290L3172 242L3201 176L3243 121L3296 75L3360 40L3434 17L3488 9Z M3564 691L3612 682L3655 662L3692 631L3723 590L3747 541L3764 483L3774 418L3775 346L3768 278L3754 217L3732 165L3703 122L3668 88L3627 63L3581 50L3529 49L3481 58L3438 78L3401 109L3370 150L3345 199L3328 257L3319 322L3318 394L3324 462L3339 523L3361 575L3390 618L3425 652L3466 677L3512 690Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M4639 515L4593 720L4075 720L4075 710L4107 707L4133 692L4147 671L4152 647L4152 87L4144 63L4128 44L4107 33L4075 30L4075 20L4379 20L4379 30L4348 33L4327 44L4310 63L4303 87L4302 677L4458 676L4491 669L4521 658L4548 640L4579 610L4605 572L4629 515Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M5320 515L5274 720L4756 720L4756 710L4788 707L4814 692L4828 671L4833 647L4833 87L4825 63L4809 44L4788 33L4756 30L4756 20L5148 20L5213 13L5259 2L5259 177L5249 177L5246 133L5234 106L5216 85L5195 72L5161 63L4983 63L4983 354L5115 354L5149 347L5170 334L5187 315L5197 293L5200 260L5210 260L5210 490L5200 490L5197 456L5187 434L5170 415L5149 403L5115 396L4983 396L4983 677L5139 676L5172 669L5202 658L5229 640L5260 610L5286 572L5310 515Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M5520 5L6025 486L6024 79L6015 57L5998 40L5976 31L5944 30L5944 20L6247 20L6247 30L6217 31L6191 43L6175 62L6168 85L6168 624L6179 734L6170 734L5664 253L5666 661L5675 683L5693 700L5714 709L5745 710L5745 720L5442 720L5442 710L5473 709L5500 696L5515 678L5522 655L5522 116L5519 58L5510 5Z%22%3E%3C/path%3E%3C/g%3E%3C/svg%3E%0A') no-repeat 50% calc(50% - 7px)/min(52vw,216px) auto!important}
+html.sj-boot body::after,html.sj-boot-out body::after{background:#efede8 url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 6287 813%22 role=%22img%22 aria-label=%22Unstolen%22%3E%3Cg transform=%22translate%280,53.4%29%22%3E%3Cg transform=%22translate%28-156.1,-194.2%29 scale%2816.434%29%22%3E%3Cpath fill=%22%231E1B17%22 stroke=%22%231E1B17%22 stroke-width=%221.0%22 stroke-linejoin=%22round%22 d=%22M9.5,11 H27.5 V12.4 C25.6,12.6 24.4,13.2 24.6,14.6 L35.2,46.4 L44.2,16.2 C44.7,14 43.6,12.8 41.4,12.4 V11 H54 V12.4 C52.3,12.8 51.3,13.9 50.6,16 L33.6,56.5 H31.4 L16.9,15.6 C16.2,13.6 14.8,12.6 9.5,12.4 Z%22%3E%3C/path%3E%3Cpath fill=%22%232A60AE%22 d=%22M9.5,11 H27.5 V12.4 C25.6,12.6 24.4,13.2 24.6,14.6 L20.8,14.6 L32.6,51.8 L31.4,56.5 L16.9,15.6 C16.2,13.6 14.8,12.6 9.5,12.4 Z%22%3E%3C/path%3E%3Cpath fill=%22%232A60AE%22 d=%22M41.4,11 H54 V12.4 C52.3,12.8 51.3,13.9 50.6,16 L47.4,15.2 L33.9,50.6 L35.2,46.4 L44.2,16.2 C44.7,14 43.6,12.8 41.4,12.4 Z%22%3E%3C/path%3E%3C/g%3E%3Cpath fill=%22%231E1B17%22 d=%22M902 5L1407 486L1406 79L1397 57L1380 40L1358 31L1326 30L1326 20L1629 20L1629 30L1599 31L1573 43L1557 62L1550 85L1550 624L1561 734L1552 734L1046 253L1048 661L1057 683L1075 700L1096 709L1127 710L1127 720L824 720L824 710L855 709L882 696L897 678L904 655L904 116L901 58L892 5Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M2006 6L2138 16L2205 16L2192 163L2182 163L2180 138L2173 116L2161 97L2144 80L2099 56L2041 48L1989 55L1948 76L1932 91L1917 116L1911 134L1911 158L1925 190L1952 217L2182 368L2220 400L2241 429L2255 462L2260 487L2261 527L2255 573L2240 614L2217 650L2186 680L2148 703L2104 720L2053 731L1974 734L1921 728L1863 715L1815 695L1786 673L1779 635L1782 589L1793 542L1810 504L1819 504L1820 541L1828 576L1844 609L1858 629L1874 646L1904 668L1927 679L1965 689L2007 692L2038 690L2066 683L2100 666L2125 641L2140 613L2145 580L2141 550L2127 524L2102 500L1879 352L1846 326L1828 305L1809 271L1798 234L1795 195L1799 156L1810 121L1833 80L1857 54L1887 34L1922 18L1962 9Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M3031 1L3031 176L3021 175L3017 131L3006 104L2994 90L2970 73L2931 62L2786 61L2787 653L2794 677L2811 696L2832 707L2863 710L2863 720L2559 720L2559 710L2591 707L2612 696L2628 677L2636 653L2636 61L2491 62L2452 73L2429 90L2417 104L2405 131L2401 175L2391 176L2391 1L2449 14L2513 19L2920 19L2985 12Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M3576 7L3658 17L3732 40L3797 75L3833 104L3865 138L3903 197L3928 265L3940 342L3940 398L3934 450L3913 521L3879 583L3833 636L3776 678L3709 709L3632 728L3546 734L3461 728L3384 709L3316 678L3259 636L3214 584L3180 522L3160 450L3153 370L3160 290L3172 242L3201 176L3243 121L3296 75L3360 40L3434 17L3488 9Z M3564 691L3612 682L3655 662L3692 631L3723 590L3747 541L3764 483L3774 418L3775 346L3768 278L3754 217L3732 165L3703 122L3668 88L3627 63L3581 50L3529 49L3481 58L3438 78L3401 109L3370 150L3345 199L3328 257L3319 322L3318 394L3324 462L3339 523L3361 575L3390 618L3425 652L3466 677L3512 690Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M4639 515L4593 720L4075 720L4075 710L4107 707L4133 692L4147 671L4152 647L4152 87L4144 63L4128 44L4107 33L4075 30L4075 20L4379 20L4379 30L4348 33L4327 44L4310 63L4303 87L4302 677L4458 676L4491 669L4521 658L4548 640L4579 610L4605 572L4629 515Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M5320 515L5274 720L4756 720L4756 710L4788 707L4814 692L4828 671L4833 647L4833 87L4825 63L4809 44L4788 33L4756 30L4756 20L5148 20L5213 13L5259 2L5259 177L5249 177L5246 133L5234 106L5216 85L5195 72L5161 63L4983 63L4983 354L5115 354L5149 347L5170 334L5187 315L5197 293L5200 260L5210 260L5210 490L5200 490L5197 456L5187 434L5170 415L5149 403L5115 396L4983 396L4983 677L5139 676L5172 669L5202 658L5229 640L5260 610L5286 572L5310 515Z%22%3E%3C/path%3E%3Cpath fill=%22%231E1B17%22 d=%22M5520 5L6025 486L6024 79L6015 57L5998 40L5976 31L5944 30L5944 20L6247 20L6247 30L6217 31L6191 43L6175 62L6168 85L6168 624L6179 734L6170 734L5664 253L5666 661L5675 683L5693 700L5714 709L5745 710L5745 720L5442 720L5442 710L5473 709L5500 696L5515 678L5522 655L5522 116L5519 58L5510 5Z%22%3E%3C/path%3E%3C/g%3E%3C/svg%3E%0A') no-repeat 50% calc(50% - 7px)/min(52vw,216px) auto!important}
+html[data-theme="dark"].sj-boot body::after,html[data-theme="dark"].sj-boot-out body::after{background:#14110e url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 6287 813%22 role=%22img%22 aria-label=%22Unstolen%22%3E%3Cg transform=%22translate%280,53.4%29%22%3E%3Cg transform=%22translate%28-156.1,-194.2%29 scale%2816.434%29%22%3E%3Cpath fill=%22%23F6F1E7%22 stroke=%22%23F6F1E7%22 stroke-width=%221.0%22 stroke-linejoin=%22round%22 d=%22M9.5,11 H27.5 V12.4 C25.6,12.6 24.4,13.2 24.6,14.6 L35.2,46.4 L44.2,16.2 C44.7,14 43.6,12.8 41.4,12.4 V11 H54 V12.4 C52.3,12.8 51.3,13.9 50.6,16 L33.6,56.5 H31.4 L16.9,15.6 C16.2,13.6 14.8,12.6 9.5,12.4 Z%22%3E%3C/path%3E%3Cpath fill=%22%23A3BEE6%22 d=%22M9.5,11 H27.5 V12.4 C25.6,12.6 24.4,13.2 24.6,14.6 L20.8,14.6 L32.6,51.8 L31.4,56.5 L16.9,15.6 C16.2,13.6 14.8,12.6 9.5,12.4 Z%22%3E%3C/path%3E%3Cpath fill=%22%23A3BEE6%22 d=%22M41.4,11 H54 V12.4 C52.3,12.8 51.3,13.9 50.6,16 L47.4,15.2 L33.9,50.6 L35.2,46.4 L44.2,16.2 C44.7,14 43.6,12.8 41.4,12.4 Z%22%3E%3C/path%3E%3C/g%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M902 5L1407 486L1406 79L1397 57L1380 40L1358 31L1326 30L1326 20L1629 20L1629 30L1599 31L1573 43L1557 62L1550 85L1550 624L1561 734L1552 734L1046 253L1048 661L1057 683L1075 700L1096 709L1127 710L1127 720L824 720L824 710L855 709L882 696L897 678L904 655L904 116L901 58L892 5Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M2006 6L2138 16L2205 16L2192 163L2182 163L2180 138L2173 116L2161 97L2144 80L2099 56L2041 48L1989 55L1948 76L1932 91L1917 116L1911 134L1911 158L1925 190L1952 217L2182 368L2220 400L2241 429L2255 462L2260 487L2261 527L2255 573L2240 614L2217 650L2186 680L2148 703L2104 720L2053 731L1974 734L1921 728L1863 715L1815 695L1786 673L1779 635L1782 589L1793 542L1810 504L1819 504L1820 541L1828 576L1844 609L1858 629L1874 646L1904 668L1927 679L1965 689L2007 692L2038 690L2066 683L2100 666L2125 641L2140 613L2145 580L2141 550L2127 524L2102 500L1879 352L1846 326L1828 305L1809 271L1798 234L1795 195L1799 156L1810 121L1833 80L1857 54L1887 34L1922 18L1962 9Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M3031 1L3031 176L3021 175L3017 131L3006 104L2994 90L2970 73L2931 62L2786 61L2787 653L2794 677L2811 696L2832 707L2863 710L2863 720L2559 720L2559 710L2591 707L2612 696L2628 677L2636 653L2636 61L2491 62L2452 73L2429 90L2417 104L2405 131L2401 175L2391 176L2391 1L2449 14L2513 19L2920 19L2985 12Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M3576 7L3658 17L3732 40L3797 75L3833 104L3865 138L3903 197L3928 265L3940 342L3940 398L3934 450L3913 521L3879 583L3833 636L3776 678L3709 709L3632 728L3546 734L3461 728L3384 709L3316 678L3259 636L3214 584L3180 522L3160 450L3153 370L3160 290L3172 242L3201 176L3243 121L3296 75L3360 40L3434 17L3488 9Z M3564 691L3612 682L3655 662L3692 631L3723 590L3747 541L3764 483L3774 418L3775 346L3768 278L3754 217L3732 165L3703 122L3668 88L3627 63L3581 50L3529 49L3481 58L3438 78L3401 109L3370 150L3345 199L3328 257L3319 322L3318 394L3324 462L3339 523L3361 575L3390 618L3425 652L3466 677L3512 690Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M4639 515L4593 720L4075 720L4075 710L4107 707L4133 692L4147 671L4152 647L4152 87L4144 63L4128 44L4107 33L4075 30L4075 20L4379 20L4379 30L4348 33L4327 44L4310 63L4303 87L4302 677L4458 676L4491 669L4521 658L4548 640L4579 610L4605 572L4629 515Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M5320 515L5274 720L4756 720L4756 710L4788 707L4814 692L4828 671L4833 647L4833 87L4825 63L4809 44L4788 33L4756 30L4756 20L5148 20L5213 13L5259 2L5259 177L5249 177L5246 133L5234 106L5216 85L5195 72L5161 63L4983 63L4983 354L5115 354L5149 347L5170 334L5187 315L5197 293L5200 260L5210 260L5210 490L5200 490L5197 456L5187 434L5170 415L5149 403L5115 396L4983 396L4983 677L5139 676L5172 669L5202 658L5229 640L5260 610L5286 572L5310 515Z%22%3E%3C/path%3E%3Cpath fill=%22%23F6F1E7%22 d=%22M5520 5L6025 486L6024 79L6015 57L5998 40L5976 31L5944 30L5944 20L6247 20L6247 30L6217 31L6191 43L6175 62L6168 85L6168 624L6179 734L6170 734L5664 253L5666 661L5675 683L5693 700L5714 709L5745 710L5745 720L5442 720L5442 710L5473 709L5500 696L5515 678L5522 655L5522 116L5519 58L5510 5Z%22%3E%3C/path%3E%3C/g%3E%3C/svg%3E%0A') no-repeat 50% calc(50% - 7px)/min(52vw,216px) auto!important}
 html.sj-boot body::before,html.sj-boot-out body::before{content:"";position:fixed;z-index:2147483647;left:50%;top:calc(50% + 28px);width:min(60vw,240px);height:1px;transform:translateX(-50%);pointer-events:none;
  background:linear-gradient(#2F4699,#2F4699) no-repeat 0 0/32% 100%,#ddd5c6;animation:sjBootRule 1.1s cubic-bezier(.618,0,.382,1) infinite alternate;transition:opacity .18s ease-out}
 html[data-theme="dark"].sj-boot body::before,html[data-theme="dark"].sj-boot-out body::before{background:linear-gradient(#93A6E6,#93A6E6) no-repeat 0 0/32% 100%,#3a342a}
@@ -270,7 +270,7 @@ html.sj-booted body::before,html.sj-booted body::after{content:none!important;di
   setTimeout(window.SJ_bootDone, 10000);   // 중간에 오류가 나도 화면은 열리게
 })();
 </script>
-<meta name="theme-color" content="#FAF8F3" id="themeColorMeta">
+<meta name="theme-color" content="#2A1F18" id="themeColorMeta">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Unstolen">
@@ -4432,7 +4432,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
       var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       document.documentElement.setAttribute('data-theme', theme);
       var m = document.getElementById('themeColorMeta');
-      if (m) m.setAttribute('content', theme === 'dark' ? '#14120F' : '#FAF8F3');
+      if (m) m.setAttribute('content', theme === 'dark' ? '#0C0A08' : '#2A1F18');
     } catch (e) { /* localStorage 접근 불가 시 기본(라이트)으로 둠 */ }
   })();
 </script>
@@ -9248,7 +9248,7 @@ function toggleTheme() {
   const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   root.setAttribute('data-theme', next);
   const m = document.getElementById('themeColorMeta');
-  if (m) m.setAttribute('content', next === 'dark' ? '#14120F' : '#FAF8F3');
+  if (m) m.setAttribute('content', next === 'dark' ? '#0C0A08' : '#2A1F18');
   try { localStorage.setItem('theme', next); } catch (e) { /* 저장 실패 시 이번 방문에서만 적용 */ }
 }
 
@@ -20256,6 +20256,197 @@ body.sj-fold-zone #view-hub{cursor:pointer}
     closeAll(p ? [p] : list);
     if (p) { var w = p.closest('.line-block'); w = w && w.querySelector('.greek-word'); if (w && w.focus) try { w.focus({ preventScroll: true }); } catch (x) {} }
   });
+})();
+</script>
+<style id="sj-nave-css">
+/* ===== 본당(nave) 디자인 층 (2026-12-21, 브랜치 design-nave) =====
+   레딧에서 "AI가 만든 것 같다"는 말 → 양피지색·둥근 상자·아무 데나 같은 비율을 걷는다.
+   참고: 운영자가 보낸 성당 사진의 재료만. 사암 벽돌, 짙은 목재 트러스, 뾰족 아치 창·벽감, 청금석·루비 스테인드글라스, 전례 보라, 놋쇠.
+   색의 역할(한 색에 한 가지 뜻):
+     청금석 --nv-lapis  누를 수 있는 것·선택된 것·링크·포커스
+     루비   --nv-ruby   행 번호·권 표시 같은 '붉은 글씨(rubric)'
+     보라   --nv-violet 내가 남긴 것(북마크·메모)
+     놋쇠   --nv-brass  진행·머리띠 아래 선
+   이 블록과 바로 밑 sj-nave-js 를 통째로 지우면 이전 모양으로 돌아간다. */
+@font-face{font-family:"Cinzel";font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/cinzel/8vIJ7ww63mVu7gt79mT7.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* ---------- 1. 색: 석회암 바탕 · 목재 먹 · 유리 포인트 ---------- */
+:root:root{
+  --nv-ease:cubic-bezier(.2,.7,.2,1);--nv-ease-out:cubic-bezier(.4,0,.2,1);
+  --radius-sm:2px;--radius-md:2px;--radius-lg:3px;
+  --nv-display:"Cinzel","Noto Serif KR",var(--serif);
+}
+:root:root:not([data-theme="dark"]){
+  --nv-stone:#EFEDE8;--nv-stone-2:#E4DFD5;--nv-page:#F8F7F4;--nv-joint:#CFC5B3;--nv-joint-2:#DFD8CB;
+  --nv-timber:#2A1F18;--nv-timber-2:#3A2C22;--nv-on-timber:#EEE8DE;--nv-on-timber-2:#C9BCA8;
+  --nv-ink:#211913;--nv-ink-2:#564A3E;--nv-ink-3:#6B5D4D;
+  --nv-lapis:#1E4597;--nv-lapis-2:#163A75;--nv-lapis-wash:#E1E6F0;
+  --nv-ruby:#9E1C2B;--nv-violet:#5A2F78;--nv-brass:#A67C32;
+  /* 앱이 쓰는 이름들을 새 색으로 */
+  --paper:var(--nv-stone);--panel:var(--nv-stone-2);--ink:var(--nv-ink);--ink-2:var(--nv-ink-2);--rule:var(--nv-joint);--rule-soft:var(--nv-joint-2);--lapis:var(--nv-lapis);
+  --bg:var(--nv-stone);--bg-alt:var(--nv-stone-2);--card-bg:var(--nv-page);--border:var(--nv-joint);--border-soft:var(--nv-joint-2);
+  --text-main:var(--nv-ink);--text-sub:var(--nv-ink-2);--text-faint:var(--nv-ink-3);
+  --accent:var(--nv-lapis);--accent-dark:var(--nv-lapis-2);--accent-2:var(--nv-lapis);--accent-light:var(--nv-lapis-wash);--on-accent:#fff;
+  --ink-light:var(--nv-lapis-wash);--ink-dark:var(--nv-lapis-2);--gilt:var(--nv-brass);
+  --uv-ink:var(--nv-ink);--uv-ink-2:var(--nv-ink-2);--uv-lapis:var(--nv-lapis);--uv-lapis-2:var(--nv-lapis-2);--uv-wm-v:#2A5CB0;
+  --focus-ring:0 0 0 3px color-mix(in srgb,var(--nv-lapis) 32%,transparent);
+  --shadow-md:0 1px 0 rgba(42,31,24,.08);--shadow-lg:0 18px 40px -18px rgba(42,31,24,.45);
+}
+:root:root[data-theme="dark"]{
+  --nv-stone:#14110E;--nv-stone-2:#1C1713;--nv-page:#1F1A15;--nv-joint:#3C3229;--nv-joint-2:#2B241E;
+  --nv-timber:#0C0A08;--nv-timber-2:#18130F;--nv-on-timber:#ECE6DC;--nv-on-timber-2:#B3A794;
+  --nv-ink:#ECE6DC;--nv-ink-2:#B8AC9A;--nv-ink-3:#9D917F;
+  --nv-lapis:#8DA7E6;--nv-lapis-2:#B4C6F1;--nv-lapis-wash:#1E2740;
+  --nv-ruby:#E3838C;--nv-violet:#BC9CD6;--nv-brass:#C9A45E;
+  --paper:var(--nv-stone);--panel:var(--nv-stone-2);--ink:var(--nv-ink);--ink-2:var(--nv-ink-2);--rule:var(--nv-joint);--rule-soft:var(--nv-joint-2);--lapis:var(--nv-lapis);
+  --bg:var(--nv-stone);--bg-alt:var(--nv-stone-2);--card-bg:var(--nv-page);--border:var(--nv-joint);--border-soft:var(--nv-joint-2);
+  --text-main:var(--nv-ink);--text-sub:var(--nv-ink-2);--text-faint:var(--nv-ink-3);
+  --accent:var(--nv-lapis);--accent-dark:var(--nv-lapis-2);--accent-2:var(--nv-lapis);--accent-light:var(--nv-lapis-wash);--on-accent:#0E1530;
+  --ink-light:var(--nv-lapis-wash);--ink-dark:var(--nv-lapis-2);--gilt:var(--nv-brass);
+  --uv-ink:var(--nv-ink);--uv-ink-2:var(--nv-ink-2);--uv-lapis:var(--nv-lapis);--uv-lapis-2:var(--nv-lapis-2);--uv-wm-v:#A3BEE6;
+  --focus-ring:0 0 0 3px color-mix(in srgb,var(--nv-lapis) 45%,transparent);
+  --shadow-md:0 1px 0 rgba(0,0,0,.4);--shadow-lg:0 18px 40px -18px rgba(0,0,0,.75);
+}
+html.sj-boot,html.sj-boot-out{background:var(--nv-stone)}
+::selection{background:color-mix(in srgb,var(--nv-lapis) 22%,transparent)}
+
+/* ---------- 2. 머리띠 = 목재 들보 ---------- */
+.site-header{background:var(--nv-timber)!important;border-bottom:0!important;box-shadow:inset 0 -1px 0 color-mix(in srgb,var(--nv-brass) 55%,transparent),0 1px 0 rgba(0,0,0,.18);transition:box-shadow .3s var(--nv-ease-out)}
+html.nv-scrolled .site-header{box-shadow:inset 0 -2px 0 var(--nv-brass),0 10px 18px -14px rgba(20,14,8,.7)}
+.site-header-inner>.brand{--uv-ink:var(--nv-on-timber);--uv-wm-v:#8FAEE6}
+.site-header-inner>.brand .brand-text,.site-header-inner>.brand .cur-line{color:var(--nv-on-timber)}
+.site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn{color:var(--nv-on-timber-2)!important;border-radius:0!important;
+  background-image:linear-gradient(var(--nv-brass),var(--nv-brass))!important;background-repeat:no-repeat!important;background-position:50% calc(100% - 6px)!important;background-size:0 1.5px!important;
+  transition:color .2s,background-size .28s var(--nv-ease)}
+.site-header-inner>.site-nav-link:hover,.site-header-inner .nav-more-btn:hover,.site-header-inner .nav-more-btn[aria-expanded="true"]{color:var(--nv-on-timber)!important;text-decoration:none!important;background-size:calc(100% - 16px) 1.5px!important}
+.site-header-inner>.site-nav-link:focus-visible,.site-header-inner .nav-more-btn:focus-visible,.site-header-inner>.brand:focus-visible{outline-color:var(--nv-on-timber)!important}
+.site-header-inner .kbd{border-color:color-mix(in srgb,var(--nv-on-timber) 30%,transparent)!important;color:var(--nv-on-timber-2)!important;background:transparent!important;border-radius:0!important}
+/* ⋯ 메뉴는 들보 밑에 매달린 석판: 모서리 없이, 위에 놋쇠 선 */
+.nav-more-menu{border-radius:0!important;border:1px solid var(--nv-joint)!important;border-top:2px solid var(--nv-brass)!important;background:var(--nv-page)!important;box-shadow:var(--shadow-lg)!important}
+.nav-more-menu .site-nav-link{border:0!important;border-radius:0!important;color:var(--nv-ink)!important}
+.nav-more-menu .site-nav-link:hover{background:var(--nv-stone-2)!important}
+
+/* ---------- 3. 서재 표제와 '세 개의 뾰족 창' ---------- */
+#view-hub .hub-header{position:relative;padding-bottom:30px}
+#view-hub .hub-header::after{content:"";position:absolute;left:0;bottom:0;width:132px;height:20px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 132 20'%3E%3Cg fill='none' stroke='%23A67C32' stroke-width='1.2'%3E%3Cpath d='M2 19.5V9.5A9 9 0 0 1 11 1a9 9 0 0 1 9 8.5v10'/%3E%3Cpath d='M28 19.5V8.5A10 10 0 0 1 38 .6a10 10 0 0 1 10 7.9v11'/%3E%3Cpath d='M56 19.5V9.5A9 9 0 0 1 65 1a9 9 0 0 1 9 8.5v10'/%3E%3Cpath d='M82 19.5h50'/%3E%3C/g%3E%3Cpath d='M7 19V10.5A4 4 0 0 1 11 5a4 4 0 0 1 4 5.5V19z' fill='%231E4597' opacity='.85'/%3E%3Cpath d='M33.5 19V9.5A4.5 4.5 0 0 1 38 4a4.5 4.5 0 0 1 4.5 5.5V19z' fill='%239E1C2B' opacity='.85'/%3E%3Cpath d='M61 19V10.5A4 4 0 0 1 65 5a4 4 0 0 1 4 5.5V19z' fill='%235A2F78' opacity='.85'/%3E%3C/svg%3E") no-repeat 0 0/132px 20px;
+  animation:nvGlass 1.1s var(--nv-ease) .25s backwards}
+:root[data-theme="dark"] #view-hub .hub-header::after{filter:brightness(1.35) saturate(.9)}
+@keyframes nvGlass{from{opacity:0;clip-path:inset(100% 0 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+#view-hub .hub-header .uv-hub-sub{color:var(--nv-ink-2);animation:nvInk .7s var(--nv-ease) .1s backwards}
+@keyframes nvInk{from{clip-path:inset(-6px 100% -6px 0)}to{clip-path:inset(-6px 0 -6px 0)}}
+
+/* 언어 칸: 둥근 귀 없이 다듬은 돌 */
+#view-hub .bookshelf>.lang>.lang-head{border-radius:0!important}
+
+/* 책 표지 = 벽감(뾰족 아치). 위 끝이 아치로 깎이고, 마우스를 올리면 살짝 떠오르며 빛이 유리를 지나간다 */
+#view-hub .bookshelf .book-row .shelf-head{border-radius:0!important;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 162' preserveAspectRatio='none'%3E%3Cpath d='M0 162V50A54 54 0 0 1 50 0a54 54 0 0 1 50 50v112z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 162' preserveAspectRatio='none'%3E%3Cpath d='M0 162V50A54 54 0 0 1 50 0a54 54 0 0 1 50 50v112z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.35)!important;transition:transform .35s var(--nv-ease),box-shadow .25s}
+#view-hub .bookshelf .book-row .shelf-head::after{top:30%!important}
+#view-hub .bookshelf .book-row .shelf-head::before{display:block!important;content:""!important;position:absolute;inset:0;z-index:2!important;opacity:1!important;mix-blend-mode:normal!important;border-radius:0!important;pointer-events:none;
+  background:linear-gradient(115deg,transparent 35%,rgba(255,250,235,.28) 48%,rgba(160,190,255,.12) 54%,transparent 64%) no-repeat!important;background-size:250% 100%!important;background-position:120% 0!important;transition:background-position 0s .5s}
+#view-hub .bookshelf .book-row .shelf-head:hover::before,#view-hub .bookshelf .book-row .shelf-head:focus-visible::before{background-position:-30% 0!important;transition:background-position .9s var(--nv-ease)}
+#view-hub .bookshelf .book-row .shelf-head:hover{transform:translateY(-3px)}
+#view-hub .bookshelf .book-row .shelf-head:active{transform:translateY(-1px);transition-duration:.1s}
+#view-hub .bookshelf .book-row .shelf.open>.shelf-head{outline:0!important;box-shadow:inset 0 -5px 0 var(--nv-lapis)!important}
+
+/* ---------- 4. 읽기 화면: 상자 대신 한 장의 면 ---------- */
+.study-view>h1{font-weight:600;letter-spacing:.005em}
+.book-badge{background:none!important;border:0!important;border-radius:0!important;padding:0 0 0 .2em!important;color:var(--nv-ruby)!important;font-family:var(--nv-display)!important;font-weight:600;letter-spacing:.04em;box-shadow:none!important}
+.study-view>.subtitle{color:var(--nv-ink-2)}
+/* 컨트롤 줄: 테두리 캡슐 → 글자 버튼. 켜진 것은 밑줄이 가운데서 벌어진다 */
+.controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt){border:0!important;border-radius:0!important;background-color:transparent!important;box-shadow:none!important;color:var(--nv-ink-2)!important;
+  background-image:linear-gradient(var(--nv-lapis),var(--nv-lapis))!important;background-repeat:no-repeat!important;background-position:50% 100%!important;background-size:0 2px!important;
+  transition:color .18s,background-size .3s var(--nv-ease),transform .12s!important}
+.controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt):hover{color:var(--nv-ink)!important;background-size:40% 2px!important;transform:none!important}
+.controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt):is(.active,[aria-pressed="true"]){color:var(--nv-lapis-2)!important;background-color:transparent!important;background-size:100% 2px!important;font-weight:600}
+.controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt):active{transform:translateY(1px)!important}
+.controls-row .font-pop-btn{border-radius:0!important;border:1px solid var(--nv-joint)!important;background:transparent!important;font-family:var(--nv-display)!important}
+.font-pop-panel{border-radius:0!important;border-top:2px solid var(--nv-brass)!important}
+.controls-row.sticky{box-shadow:0 1px 0 var(--nv-joint)}
+/* 원문: 행마다 상자 → 한 장의 면 위에 행. 행 사이는 가는 줄 한 겹(필사본의 괘선) */
+.study-view [id^="linesContainer"]{background:color-mix(in srgb,var(--nv-page) 95%,transparent);border-top:1px solid var(--nv-joint);border-bottom:1px solid var(--nv-joint);padding:4px clamp(14px,3.4vw,44px) 8px}
+.study-view .line-block{margin-top:0!important;padding:14px 0 8px!important;border-top:1px solid var(--nv-joint-2)!important}
+.study-view [id^="linesContainer"]>.line-block:first-child,.study-view .line-block:first-of-type{border-top:0!important}
+.study-view .greek-line{background:transparent!important;border:0!important;border-radius:0!important;padding:2px 0 4px 14px!important;margin-bottom:2px!important;transition:box-shadow .3s var(--nv-ease-out)}
+:is(#view-genesis1,.heb-view) .greek-line{padding:2px 14px 4px 0!important}
+.line-block.bookmarked .greek-line{box-shadow:inset 3px 0 0 var(--nv-violet)!important}
+:is(#view-genesis1,.heb-view) .line-block.bookmarked .greek-line{box-shadow:inset -3px 0 0 var(--nv-violet)!important}
+.line-block.flash .greek-line{background:transparent!important;animation:nvFlash 1.4s var(--nv-ease-out)!important}
+@keyframes nvFlash{0%,30%{box-shadow:inset 3px 0 0 var(--nv-lapis),inset 0 0 0 999px color-mix(in srgb,var(--nv-lapis) 10%,transparent)}100%{box-shadow:inset 3px 0 0 transparent,inset 0 0 0 999px transparent}}
+@media (max-width:640px){.study-view [id^="linesContainer"]{padding:2px 12px 6px;margin-left:-4px;margin-right:-4px}.study-view .greek-line{padding:2px 0 4px 10px!important}}
+/* 행 번호 = 붉은 글씨 */
+.line-ref{color:var(--nv-ruby)!important;font-family:var(--sans);font-weight:600;letter-spacing:.06em;padding-left:14px}
+:is(#view-genesis1,.heb-view) .line-ref{padding-left:0;padding-right:14px}
+.line-ref .line-sp{color:var(--nv-ink-2)}
+/* 단어: 누를 수 있는 것은 청금석 밑줄이 왼쪽에서 그어진다. 고른 단어는 밑줄이 굵어지고 바탕이 번진다 */
+:root .study-view .greek-word{border-radius:0!important;background-image:linear-gradient(var(--nv-lapis),var(--nv-lapis));background-repeat:no-repeat;background-position:0 100%;background-size:0 1.5px;
+  transition:background-size .22s var(--nv-ease),background-color .25s var(--nv-ease-out),color .15s!important}
+:is(#view-genesis1,.heb-view) .greek-word{background-position:100% 100%!important}
+:root .study-view .greek-word:hover{background-size:100% 1.5px}
+:root .study-view .greek-word.active{background-color:color-mix(in srgb,var(--nv-lapis) 11%,transparent)!important;background-image:linear-gradient(var(--nv-lapis),var(--nv-lapis))!important;background-size:100% 2px!important;color:var(--nv-ink)}
+:root .greek-word.has-memo::after{border-radius:0!important;width:5px;height:5px;background:var(--nv-violet)!important;transform:rotate(45deg)}
+/* 번역: 파란 상자 → 왼쪽 놋쇠 선 */
+.trans-box-inner{background:transparent!important;border-radius:0!important;border-left:2px solid color-mix(in srgb,var(--nv-brass) 70%,transparent);color:var(--nv-ink-2)!important;margin-left:14px}
+.trans-box-inner .pad{padding:2px 0 2px 12px!important}
+:is(#view-genesis1,.heb-view) .trans-box-inner{margin-left:0;margin-right:14px}
+/* 단어 창: 둥근 카드 → 위에 청금석 띠 한 줄 */
+.info-panel-inner{border:0!important;border-top:2px solid var(--nv-lapis)!important;border-radius:0!important;background:var(--nv-stone-2)!important;box-shadow:none!important}
+.word-sheet .info-panel-inner{border-radius:0!important;border-top:3px solid var(--nv-lapis)!important;background:var(--nv-page)!important;box-shadow:0 -14px 34px -16px rgba(20,14,8,.45)!important}
+.word-sheet .sheet-handle{border-radius:0!important;width:28px!important;height:3px!important;background:var(--nv-joint)!important}
+.info-panel .field-label{letter-spacing:.04em}
+/* 맨 위로 */
+.sj-top-btn{border-radius:0!important}
+
+/* ---------- 5. 버튼 공통: 모서리 2px, 눌리면 1px 내려앉음 ---------- */
+:is(.vocab-quiz-btn,.quiz-start-btn,.cs-cta,.vocab-rate-btn,.vocab-flash-start-btn,.quiz-result-actions button,.ai-btn,.mac-ng-foot button,.vocab-save-btn,.vocab-backup-btn,.sj-toast button,.qs-scope button,.quiz-dir-btn){border-radius:2px!important}
+:is(.vocab-quiz-btn,.quiz-start-btn,.cs-cta,.vocab-rate-btn.yes,.quiz-result-actions button:first-child,.ai-primary){box-shadow:inset 0 -2px 0 rgba(0,0,0,.22)!important}
+:is(button,[role="button"]):not(:disabled):active{transition-duration:.08s}
+:is(.vocab-quiz-btn,.quiz-start-btn,.cs-cta,.vocab-rate-btn,.vocab-flash-start-btn,.quiz-result-actions button,.ai-btn,.vocab-save-btn,.vocab-backup-btn,.site-nav-link):not(:disabled):active{transform:translateY(1px)!important}
+:is(input,select,textarea){border-radius:0!important}
+.sj-toast{border-radius:0!important;border-left:3px solid var(--nv-brass)!important}
+#aiOverlay .ai-card,.sc-modal,.modal-overlay>div{border-radius:0!important}
+/* 포커스 고리: 바깥에서 조여 들어온다 */
+:is(button,a,input,select,textarea,summary,[tabindex]):focus-visible{animation:nvFocus .22s var(--nv-ease)}
+@keyframes nvFocus{from{outline-offset:6px;outline-color:transparent}}
+
+/* ---------- 6. 화면 바뀔 때: 빛이 드는 것처럼 아래에서 6px 올라오며 ---------- */
+:root body[data-nav] .view.active:not(#view-hub){animation:nvViewIn .38s var(--nv-ease) both!important}
+@keyframes nvViewIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* ---------- 7. 꼬리말: 사암 벽돌 쌓기 ---------- */
+.site-footer{position:relative;border-top:0!important;padding-top:44px!important;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='36'%3E%3Cg stroke='%23A3927A' stroke-opacity='.32' stroke-width='1' fill='none'%3E%3Cpath d='M0 .5h120M0 18.5h120M.5 0v18M60.5 0v18M30.5 18v18M90.5 18v18'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0/120px 36px!important}
+:root[data-theme="dark"] .site-footer{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='36'%3E%3Cg stroke='%23ECE6DC' stroke-opacity='.08' stroke-width='1' fill='none'%3E%3Cpath d='M0 .5h120M0 18.5h120M.5 0v18M60.5 0v18M30.5 18v18M90.5 18v18'/%3E%3C/g%3E%3C/svg%3E")!important}
+
+/* ---------- 8. 동작 줄이기 ----------
+   운영자 PC처럼 '애니메이션 효과'가 꺼진 환경: 화면이 움직이는 것(떠오름·내려앉음·올라옴)은 빼고,
+   제자리에서 색·밑줄·빛이 바뀌는 것만 남긴다(맨 위 전역 0.001ms 규칙을 이 칸들만 되돌림) */
+@media (prefers-reduced-motion:reduce){
+  .site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn{transition-duration:.2s,.28s!important}
+  .controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt){transition-duration:.18s,.3s,0s!important}
+  :root .study-view .greek-word{transition-duration:.22s,.25s,.15s!important}
+  #view-hub .bookshelf .book-row .shelf-head:hover::before,#view-hub .bookshelf .book-row .shelf-head:focus-visible::before{transition-duration:.9s!important}
+  #view-hub .bookshelf .book-row .shelf-head:hover,#view-hub .bookshelf .book-row .shelf-head:active{transform:none}
+  #view-hub .hub-header::after{animation:nvFade .6s ease .2s backwards!important}
+  #view-hub .hub-header .uv-hub-sub{animation-duration:.7s!important}
+  :root body[data-nav] .view.active:not(#view-hub){animation:nvFade .25s ease both!important}
+  .line-block.flash .greek-line{animation-duration:1.4s!important}
+  :is(button,[role="button"],.site-nav-link):active{transform:none!important}
+  .site-header{transition-duration:.3s!important}
+}
+@keyframes nvFade{from{opacity:0}to{opacity:1}}
+</style>
+<script id="sj-nave-js">
+/* 본당 디자인 층의 작은 동작: 스크롤하면 머리띠 밑 놋쇠 선이 굵어진다. iOS 에서 :active(눌림)가 보이게 touchstart 를 듣는다 */
+(function () {
+  var root = document.documentElement, on = false, raf = 0;
+  function tick() { raf = 0; var s = (window.scrollY || 0) > 8; if (s !== on) { on = s; root.classList.toggle('nv-scrolled', s); } }
+  window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+  document.addEventListener('touchstart', function () {}, { passive: true });
+  tick();
 })();
 </script>
 </body>
