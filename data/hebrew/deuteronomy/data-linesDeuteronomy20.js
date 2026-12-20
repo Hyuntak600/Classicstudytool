@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   {
     "ref": "신명기 20:1",
-    "trans": "",
+    "trans": "네가 너의 원수들에게 맞서 싸우러 나가서 말과 병거, 너보다 많은 백성을 볼 때에, 너는 그들을 두려워하지 말라. 너를 이집트 땅에서 올려 내신 여호와 너의 하나님께서 너와 함께 계시기 때문이다",
     "words": [
       {
         "g": "כִּי־תֵצֵא"
@@ -64,7 +64,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:2",
-    "trans": "",
+    "trans": "그리고 너희가 싸움에 가까이 갈 때에, 제사장이 나아가서 백성에게 말하라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -92,7 +92,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:3",
-    "trans": "",
+    "trans": "그리고 그는 그들에게 말하라. '들으라, 이스라엘아. 너희가 오늘 너희의 원수들에게 맞서 싸움에 가까이 간다. 너희의 마음이 약해지지 말라. 두려워하지 말고 당황하지(타흐페주) 말고 그들 앞에서 떨지 말라.",
     "words": [
       {
         "g": "וְאָמַר"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:4",
-    "trans": "",
+    "trans": "여호와 너희 하나님께서 너희와 함께 가셔서 너희를 위하여 너희의 원수들과 싸워 너희를 구원하시는 분이시기 때문이다.'",
     "words": [
       {
         "g": "כִּי"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:5",
-    "trans": "",
+    "trans": "그리고 관리들이 백성에게 말하여 말하라. '새 집을 짓고 그것을 봉헌하지(하나크) 않은 사람이 누구냐? 그는 가서 그의 집으로 돌아가라, 그가 싸움에서 죽고 다른 사람이 그것을 봉헌하지 않도록.",
     "words": [
       {
         "g": "וְדִבְּרוּ"
@@ -242,7 +242,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:6",
-    "trans": "",
+    "trans": "그리고 포도원을 심고 그것을 (처음으로) 쓰지(힐렐로) 않은 사람이 누구냐? 그는 가서 그의 집으로 돌아가라, 그가 싸움에서 죽고 다른 사람이 그것을 쓰지 않도록.",
     "words": [
       {
         "g": "וּמִי־הָאִישׁ"
@@ -288,7 +288,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:7",
-    "trans": "",
+    "trans": "그리고 여자와 약혼하고(에라스) 그녀를 취하지 않은 사람이 누구냐? 그는 가서 그의 집으로 돌아가라, 그가 싸움에서 죽고 다른 사람이 그녀를 취하지 않도록.'",
     "words": [
       {
         "g": "וּמִי־הָאִישׁ"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:8",
-    "trans": "",
+    "trans": "그리고 관리들이 다시 백성에게 말하여 말하라. '두려워하고 마음이 약한 사람이 누구냐? 그는 가서 그의 집으로 돌아가라, 그의 형제들의 마음이 그의 마음처럼 녹지 않도록.'",
     "words": [
       {
         "g": "וְיָסְפוּ"
@@ -392,7 +392,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:9",
-    "trans": "",
+    "trans": "그리고 관리들이 백성에게 말하기를 마쳤을 때에, 그들이 백성의 머리에 군대의 지휘관들을 세우리라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:10",
-    "trans": "",
+    "trans": "네가 성읍에 맞서 싸우려고 그것에 가까이 갈 때에, 너는 그것에게 평화(샬롬)로 부르라(제의하라)",
     "words": [
       {
         "g": "כִּי־תִקְרַב"
@@ -457,7 +457,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:11",
-    "trans": "",
+    "trans": "그리고 만일 그것이 너에게 평화로 대답하고 너에게 (문을) 열면, 그 안에서 발견되는 모든 백성이 너에게 강제 노역(마스)이 되어 너를 섬기리라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:12",
-    "trans": "",
+    "trans": "그리고 만일 그것이 너와 평화를 맺지 않고 너와 싸움을 하면, 너는 그것을 에워싸라",
     "words": [
       {
         "g": "וְאִם־לֹא"
@@ -531,7 +531,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:13",
-    "trans": "",
+    "trans": "그리고 여호와 너의 하나님께서 그것을 너의 손에 주시면, 너는 그것의 모든 남자를 칼날로 치라",
     "words": [
       {
         "g": "וּנְתָנָהּ"
@@ -559,7 +559,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:14",
-    "trans": "",
+    "trans": "오직 여자들과 어린아이들과 짐승과 그 성읍에 있는 모든 것, 그것의 모든 노략물은 너는 너를 위하여 약탈하라. 그리고 너는 여호와 너의 하나님께서 너에게 주신 너의 원수들의 노략물을 먹으라",
     "words": [
       {
         "g": "רַק"
@@ -623,7 +623,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:15",
-    "trans": "",
+    "trans": "이렇게 너는 이 민족들의 성읍들이 아닌, 너에게서 매우 먼 모든 성읍들에 행하라",
     "words": [
       {
         "g": "כֵּן"
@@ -660,7 +660,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:16",
-    "trans": "",
+    "trans": "오직 여호와 너의 하나님께서 너에게 유업으로 주시는 이 백성들의 성읍들에서는 너는 숨 쉬는 모든 것을 살려 두지 말라",
     "words": [
       {
         "g": "רַק"
@@ -706,7 +706,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:17",
-    "trans": "",
+    "trans": "너는 그들을 바치고 바치라, 헷 사람과 아모리 사람과 가나안 사람과 브리스 사람과 히위 사람과 여부스 사람을, 여호와 너의 하나님께서 너에게 명령하신 대로",
     "words": [
       {
         "g": "כִּי־הַחֲרֵם"
@@ -749,7 +749,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:18",
-    "trans": "",
+    "trans": "그들이 그들의 신들에게 행한 그들의 모든 가증한 것들대로 너희에게 행하기를 가르쳐서, 너희가 여호와 너희 하나님께 죄짓지 않도록",
     "words": [
       {
         "g": "לְמַעַן"
@@ -795,7 +795,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:19",
-    "trans": "",
+    "trans": "네가 성읍에 맞서 싸워 그것을 점령하려고 여러 날 그것을 에워쌀 때에, 너는 그것의 나무를 도끼로 내리쳐 멸하지 말라. 그것에서 너는 먹을 것이요, 그것을 너는 베지 말라. 들의 나무가 사람(아담)이어서 너의 앞에서 에워쌈을 당하겠느냐?",
     "words": [
       {
         "g": "כִּי־תָצוּר"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy20'] = [
   },
   {
     "ref": "신명기 20:20",
-    "trans": "",
+    "trans": "오직 네가 먹을거리의 나무가 아닌 줄 아는 나무, 그것을 너는 멸하고 벨 수 있다. 그리고 너는 너와 싸움을 하는 성읍에 맞서 그것이 함락되기까지 포위 시설(마초르)을 지으라",
     "words": [
       {
         "g": "רַק"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   {
     "ref": "신명기 19:1",
-    "trans": "",
+    "trans": "여호와 너의 하나님께서 여호와 너의 하나님께서 너에게 그들의 땅을 주시는 민족들을 끊으시고, 네가 그들을 쫓아내고 그들의 성읍들과 그들의 집들에 거주할 때에,",
     "words": [
       {
         "g": "כִּי־יַכְרִית"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:2",
-    "trans": "",
+    "trans": "너는 여호와 너의 하나님께서 너에게 차지하라고 주시는 너의 땅 가운데서 너를 위하여 세 성읍을 구별하라",
     "words": [
       {
         "g": "שָׁלוֹשׁ"
@@ -95,7 +95,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:3",
-    "trans": "",
+    "trans": "너는 너를 위하여 길을 닦고, 여호와 너의 하나님께서 너에게 유업으로 주시는 너의 땅의 경계를 셋으로 나누라. 그리고 그것이 모든 살인자가 거기로 도망하도록 있으리라",
     "words": [
       {
         "g": "תָּכִין"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:4",
-    "trans": "",
+    "trans": "그리고 이것이 거기로 도망하여 살 살인자의 일이다. 그가 알지 못하고 그의 이웃을 쳤고, 그가 어제와 그저께 그를 미워하지 않았던 자,",
     "words": [
       {
         "g": "וְזֶה"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:5",
-    "trans": "",
+    "trans": "그리고 그가 그의 이웃과 함께 나무를 베러 숲으로 가서, 그의 손이 나무를 베려고 도끼로 내리칠 때에 쇠가 나무에서 빠져 그의 이웃을 맞혀(마차) 그가 죽으면, 그는 이 성읍들 중 하나로 도망하여 살리라",
     "words": [
       {
         "g": "וַאֲשֶׁר"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:6",
-    "trans": "",
+    "trans": "피의 무를 자가 그의 마음이 뜨거울 때에 살인자를 뒤쫓아, 길이 멀어서 그를 따라잡아 그의 생명을 치지 않도록. 그러나 그에게는 죽음의 판결이 없다. 그가 어제와 그저께 그를 미워하지 않았기 때문이다",
     "words": [
       {
         "g": "פֶּן־יִרְדֹּף"
@@ -342,7 +342,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:7",
-    "trans": "",
+    "trans": "그러므로 내가 너에게 명령하여 말한다. '세 성읍을 너는 너를 위하여 구별하라.'",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -373,7 +373,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:8",
-    "trans": "",
+    "trans": "그리고 만일 여호와 너의 하나님께서 그가 너의 조상들에게 맹세하신 대로 너의 경계를 넓히시고, 그가 너의 조상들에게 주리라 말씀하신 온 땅을 너에게 주시면,",
     "words": [
       {
         "g": "וְאִם־יַרְחִיב"
@@ -422,7 +422,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:9",
-    "trans": "",
+    "trans": "네가 내가 오늘 너에게 명령하는 이 모든 계명을 지켜 행하여, 여호와 너의 하나님을 사랑하고 모든 날들 동안 그의 길들로 걸으면, 너는 이 셋 위에 너를 위하여 다시 세 성읍을 더하라",
     "words": [
       {
         "g": "כִּי־תִשְׁמֹר"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:10",
-    "trans": "",
+    "trans": "무죄한 피가 여호와 너의 하나님께서 너에게 유업으로 주시는 너의 땅 가운데서 흘려지지 않도록, 그리고 피(의 죄)가 너에게 있지 않도록",
     "words": [
       {
         "g": "וְלֹא"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:11",
-    "trans": "",
+    "trans": "그러나 만일 사람이 그의 이웃을 미워하여 그를 기다려 숨었다가(아라브) 그에게 일어나서 그의 생명을 쳐서 그가 죽고, 그가 이 성읍들 중 하나로 도망하면,",
     "words": [
       {
         "g": "וְכִי־יִהְיֶה"
@@ -599,7 +599,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:12",
-    "trans": "",
+    "trans": "그의 성읍의 장로들이 보내어 그를 거기서 데려와서, 그를 피의 무를 자의 손에 넘겨 그가 죽게 하라",
     "words": [
       {
         "g": "וְשָׁלְחוּ"
@@ -642,7 +642,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:13",
-    "trans": "",
+    "trans": "너의 눈은 그를 불쌍히 여기지 말라. 그리고 너는 무죄한 피를 이스라엘에서 태워 없애라. 그러면 너에게 좋으리라",
     "words": [
       {
         "g": "לֹא־תָחוֹס"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:14",
-    "trans": "",
+    "trans": "너는 여호와 너의 하나님께서 너에게 차지하라고 주시는 땅에서 네가 유업으로 받을 너의 유업에서, 처음 사람들(조상들)이 경계를 정한 너의 이웃의 경계를 옮기지 말라",
     "words": [
       {
         "g": "לֹא"
@@ -731,7 +731,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:15",
-    "trans": "",
+    "trans": "한 증인이 어떤 죄악이나 어떤 죄에 대하여, 그가 범할 어떤 죄에서도 사람에게 맞서 일어서지 못하리라. 두 증인의 입에 따라, 또는 세 증인의 입에 따라 일이 서리라(확정되리라)",
     "words": [
       {
         "g": "לֹא־יָקוּם"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:16",
-    "trans": "",
+    "trans": "만일 폭력의 증인(에드 하마스)이 사람에게 맞서 일어서서 그에게 대하여 반역(사라)을 증언하면,",
     "words": [
       {
         "g": "כִּי־יָקוּם"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:17",
-    "trans": "",
+    "trans": "그 다툼이 있는 두 사람이 여호와 앞에, 그날들에 있을 제사장들과 재판관들 앞에 서라",
     "words": [
       {
         "g": "וְעָמְדוּ"
@@ -860,7 +860,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:18",
-    "trans": "",
+    "trans": "그리고 재판관들이 잘 찾으라. 그리고 보라, 그 증인이 거짓 증인이요, 그가 그의 형제에 대하여 거짓을 증언하였으면,",
     "words": [
       {
         "g": "וְדָרְשׁוּ"
@@ -894,7 +894,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:19",
-    "trans": "",
+    "trans": "너희는 그에게 그가 그의 형제에게 행하려고 꾀한(자맘) 대로 행하라. 그리고 너는 악을 너의 가운데서 태워 없애라",
     "words": [
       {
         "g": "וַעֲשִׂיתֶם"
@@ -928,7 +928,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:20",
-    "trans": "",
+    "trans": "그리고 남은 자들이 듣고 두려워하여, 다시는 이 악한 일 같은 것을 너의 가운데서 행하지 않으리라",
     "words": [
       {
         "g": "וְהַנִּשְׁאָרִים"
@@ -965,7 +965,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy19'] = [
   },
   {
     "ref": "신명기 19:21",
-    "trans": "",
+    "trans": "그리고 너의 눈은 불쌍히 여기지 말라. 생명 대신 생명, 눈 대신 눈, 이 대신 이, 손 대신 손, 발 대신 발이다",
     "words": [
       {
         "g": "וְלֹא"
