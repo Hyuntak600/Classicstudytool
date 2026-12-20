@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   {
     "ref": "창세기 12:1",
-    "trans": "",
+    "trans": "여호와께서 아브람에게 이르시되 너는 너의 고향과 친척과 아버지의 집을 떠나 내가 네게 보여 줄 땅으로 가라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:2",
-    "trans": "",
+    "trans": "내가 너로 큰 민족을 이루고 네게 복을 주어 네 이름을 창대하게 하리니 너는 복이 될지라",
     "words": [
       {
         "g": "וְאֶעֶשְׂךָ"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:3",
-    "trans": "",
+    "trans": "너를 축복하는 자에게는 내가 복을 내리고 너를 저주하는 자에게는 내가 저주하리니 땅의 모든 족속이 너로 말미암아 복을 얻을 것이라 하신지라",
     "words": [
       {
         "g": "וַאֲבָרֲכָה"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:4",
-    "trans": "",
+    "trans": "이에 아브람이 여호와의 말씀을 따라갔고 롯도 그와 함께 갔으며 아브람이 하란을 떠날 때에 칠십오 세였더라",
     "words": [
       {
         "g": "וַיֵּלֶךְ"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:5",
-    "trans": "",
+    "trans": "아브람이 그의 아내 사래와 조카 롯과 하란에서 모은 모든 소유와 얻은 사람들을 이끌고 가나안 땅으로 가려고 떠나서 마침내 가나안 땅에 들어갔더라",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:6",
-    "trans": "",
+    "trans": "아브람이 그 땅을 지나 세겜 땅 모레 상수리나무에 이르니 그 때에 가나안 사람이 그 땅에 거주하였더라",
     "words": [
       {
         "g": "וַיַּעֲבֹר"
@@ -270,7 +270,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:7",
-    "trans": "",
+    "trans": "여호와께서 아브람에게 나타나 이르시되 내가 이 땅을 네 자손에게 주리라 하신지라 자기에게 나타나신 여호와께 그가 그 곳에서 제단을 쌓고",
     "words": [
       {
         "g": "וַיֵּרָא"
@@ -319,7 +319,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:8",
-    "trans": "",
+    "trans": "거기서 벧엘 동쪽 산으로 옮겨 장막을 치니 서쪽은 벧엘이요 동쪽은 아이라 그가 그 곳에서 여호와를 위하여 제단을 쌓고 여호와의 이름을 부르더니",
     "words": [
       {
         "g": "וַיַּעְתֵּק"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:9",
-    "trans": "",
+    "trans": "점점 남방으로 옮겨 갔더라",
     "words": [
       {
         "g": "וַיִּסַּע"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:10",
-    "trans": "",
+    "trans": "그 땅에 기근이 들었으므로 아브람이 애굽에 거류하려고 그리로 내려갔으니 이는 그 땅에 기근이 심하였음이라",
     "words": [
       {
         "g": "וַיְהִי"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:11",
-    "trans": "",
+    "trans": "그가 애굽에 가까이 이르렀을 때에 그의 아내 사래에게 말하되 내가 알기에 그대는 아리따운 여인이라",
     "words": [
       {
         "g": "וַיְהִי"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:12",
-    "trans": "",
+    "trans": "애굽 사람이 그대를 볼 때에 이르기를 이는 그의 아내라 하여 나는 죽이고 그대는 살리리니",
     "words": [
       {
         "g": "וְהָיָה"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:13",
-    "trans": "",
+    "trans": "원하건대 그대는 나의 누이라 하라 그러면 내가 그대로 말미암아 안전하고 내 목숨이 그대로 말미암아 보존되리라 하니라",
     "words": [
       {
         "g": "אִמְרִי־נָא"
@@ -562,7 +562,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:14",
-    "trans": "",
+    "trans": "아브람이 애굽에 이르렀을 때에 애굽 사람들이 그 여인을 본즉 심히 아리따운지라",
     "words": [
       {
         "g": "וַיְהִי"
@@ -599,7 +599,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:15",
-    "trans": "",
+    "trans": "바로의 고관들도 그를 보고 바로 앞에 칭찬하므로 그 여인을 바로의 궁으로 이끌어들인지라",
     "words": [
       {
         "g": "וַיִּרְאוּ"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:16",
-    "trans": "",
+    "trans": "이에 바로가 그로 말미암아 아브람을 후대하므로 아브람이 양과 소와 노비와 암수 나귀와 낙타를 얻었더라",
     "words": [
       {
         "g": "וּלְאַבְרָם"
@@ -676,7 +676,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:17",
-    "trans": "",
+    "trans": "여호와께서 아브람의 아내 사래의 일로 바로와 그 집에 큰 재앙을 내리신지라",
     "words": [
       {
         "g": "וַיְנַגַּע"
@@ -713,7 +713,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:18",
-    "trans": "",
+    "trans": "바로가 아브람을 불러서 이르되 네가 어찌하여 나에게 이렇게 행하였느냐 네가 어찌하여 그를 네 아내라고 내게 말하지 아니하였느냐",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -759,7 +759,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:19",
-    "trans": "",
+    "trans": "네가 어찌 그를 누이라 하여 내가 그를 데려다가 아내를 삼게 하였느냐 네 아내가 여기 있으니 이제 데려가라 하고",
     "words": [
       {
         "g": "לָמָה"
@@ -805,7 +805,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis12'] = [
   },
   {
     "ref": "창세기 12:20",
-    "trans": "",
+    "trans": "바로가 사람들에게 그의 일을 명하매 그들이 그와 함께 그의 아내와 그의 모든 소유를 보내었더라",
     "words": [
       {
         "g": "וַיְצַו"
