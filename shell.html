@@ -270,7 +270,7 @@ html.sj-booted body::before,html.sj-booted body::after{content:none!important;di
   setTimeout(window.SJ_bootDone, 10000);   // 중간에 오류가 나도 화면은 열리게
 })();
 </script>
-<meta name="theme-color" content="#2A1F18" id="themeColorMeta">
+<meta name="theme-color" content="#EFEDE8" id="themeColorMeta">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Unstolen">
@@ -4432,7 +4432,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
       var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       document.documentElement.setAttribute('data-theme', theme);
       var m = document.getElementById('themeColorMeta');
-      if (m) m.setAttribute('content', theme === 'dark' ? '#0C0A08' : '#2A1F18');
+      if (m) m.setAttribute('content', theme === 'dark' ? '#14110E' : '#EFEDE8');
     } catch (e) { /* localStorage 접근 불가 시 기본(라이트)으로 둠 */ }
   })();
 </script>
@@ -9248,7 +9248,7 @@ function toggleTheme() {
   const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   root.setAttribute('data-theme', next);
   const m = document.getElementById('themeColorMeta');
-  if (m) m.setAttribute('content', next === 'dark' ? '#0C0A08' : '#2A1F18');
+  if (m) m.setAttribute('content', next === 'dark' ? '#14110E' : '#EFEDE8');
   try { localStorage.setItem('theme', next); } catch (e) { /* 저장 실패 시 이번 방문에서만 적용 */ }
 }
 
@@ -20266,7 +20266,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
      청금석 --nv-lapis  누를 수 있는 것·선택된 것·링크·포커스
      루비   --nv-ruby   행 번호·권 표시 같은 '붉은 글씨(rubric)'
      보라   --nv-violet 내가 남긴 것(북마크·메모)
-     놋쇠   --nv-brass  진행·머리띠 아래 선
+     놋쇠   --nv-brass  번역 칸 선·메뉴 위 선
    이 블록과 바로 밑 sj-nave-js 를 통째로 지우면 이전 모양으로 돌아간다. */
 @font-face{font-family:"Cinzel";font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/cinzel/8vIJ7ww63mVu7gt79mT7.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 
@@ -20310,18 +20310,10 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 html.sj-boot,html.sj-boot-out{background:var(--nv-stone)}
 ::selection{background:color-mix(in srgb,var(--nv-lapis) 22%,transparent)}
 
-/* ---------- 2. 머리띠 = 목재 들보 ---------- */
-.site-header{background:var(--nv-timber)!important;border-bottom:0!important;box-shadow:inset 0 -1px 0 color-mix(in srgb,var(--nv-brass) 55%,transparent),0 1px 0 rgba(0,0,0,.18);transition:box-shadow .3s var(--nv-ease-out)}
-html.nv-scrolled .site-header{box-shadow:inset 0 -2px 0 var(--nv-brass),0 10px 18px -14px rgba(20,14,8,.7)}
-.site-header-inner>.brand{--uv-ink:var(--nv-on-timber);--uv-wm-v:#8FAEE6}
-.site-header-inner>.brand .brand-text,.site-header-inner>.brand .cur-line{color:var(--nv-on-timber)}
-.site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn{color:var(--nv-on-timber-2)!important;border-radius:0!important;
-  background-image:linear-gradient(var(--nv-brass),var(--nv-brass))!important;background-repeat:no-repeat!important;background-position:50% calc(100% - 6px)!important;background-size:0 1.5px!important;
+/* ---------- 2. 머리띠: 색은 원래대로. 링크에 마우스를 올리면 밑줄이 가운데서 벌어진다 ---------- */
+.site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn{background-image:linear-gradient(var(--nv-lapis),var(--nv-lapis))!important;background-repeat:no-repeat!important;background-position:50% calc(100% - 6px)!important;background-size:0 1.5px!important;
   transition:color .2s,background-size .28s var(--nv-ease)}
-.site-header-inner>.site-nav-link:hover,.site-header-inner .nav-more-btn:hover,.site-header-inner .nav-more-btn[aria-expanded="true"]{color:var(--nv-on-timber)!important;text-decoration:none!important;background-size:calc(100% - 16px) 1.5px!important}
-.site-header-inner>.site-nav-link:focus-visible,.site-header-inner .nav-more-btn:focus-visible,.site-header-inner>.brand:focus-visible{outline-color:var(--nv-on-timber)!important}
-.site-header-inner .kbd{border-color:color-mix(in srgb,var(--nv-on-timber) 30%,transparent)!important;color:var(--nv-on-timber-2)!important;background:transparent!important;border-radius:0!important}
-/* ⋯ 메뉴는 들보 밑에 매달린 석판: 모서리 없이, 위에 놋쇠 선 */
+.site-header-inner>.site-nav-link:hover,.site-header-inner .nav-more-btn:hover,.site-header-inner .nav-more-btn[aria-expanded="true"]{text-decoration:none!important;background-size:calc(100% - 16px) 1.5px!important}
 .nav-more-menu{border-radius:0!important;border:1px solid var(--nv-joint)!important;border-top:2px solid var(--nv-brass)!important;background:var(--nv-page)!important;box-shadow:var(--shadow-lg)!important}
 .nav-more-menu .site-nav-link{border:0!important;border-radius:0!important;color:var(--nv-ink)!important}
 .nav-more-menu .site-nav-link:hover{background:var(--nv-stone-2)!important}
@@ -20339,18 +20331,13 @@ html.nv-scrolled .site-header{box-shadow:inset 0 -2px 0 var(--nv-brass),0 10px 1
 /* 언어 칸: 둥근 귀 없이 다듬은 돌 */
 #view-hub .bookshelf>.lang>.lang-head{border-radius:0!important}
 
-/* 책 표지 = 벽감(뾰족 아치). 위 끝이 아치로 깎이고, 마우스를 올리면 살짝 떠오르며 빛이 유리를 지나간다 */
-#view-hub .bookshelf .book-row .shelf-head{border-radius:0!important;
-  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 162' preserveAspectRatio='none'%3E%3Cpath d='M0 162V50A54 54 0 0 1 50 0a54 54 0 0 1 50 50v112z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
-          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 162' preserveAspectRatio='none'%3E%3Cpath d='M0 162V50A54 54 0 0 1 50 0a54 54 0 0 1 50 50v112z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
-  box-shadow:inset 0 -3px 0 rgba(0,0,0,.35)!important;transition:transform .35s var(--nv-ease),box-shadow .25s}
-#view-hub .bookshelf .book-row .shelf-head::after{top:30%!important}
-#view-hub .bookshelf .book-row .shelf-head::before{display:block!important;content:""!important;position:absolute;inset:0;z-index:2!important;opacity:1!important;mix-blend-mode:normal!important;border-radius:0!important;pointer-events:none;
+/* 책 표지: 모양은 원래 책 그대로. 마우스를 올리면 살짝 떠오르며 빛이 표지 위를 지나간다 */
+#view-hub .bookshelf .book-row .shelf-head{transition:transform .35s var(--nv-ease),box-shadow .25s}
+#view-hub .bookshelf .book-row .shelf-head::before{display:block!important;content:""!important;position:absolute;inset:0;z-index:2!important;opacity:1!important;mix-blend-mode:normal!important;border-radius:inherit!important;pointer-events:none;
   background:linear-gradient(115deg,transparent 35%,rgba(255,250,235,.28) 48%,rgba(160,190,255,.12) 54%,transparent 64%) no-repeat!important;background-size:250% 100%!important;background-position:120% 0!important;transition:background-position 0s .5s}
 #view-hub .bookshelf .book-row .shelf-head:hover::before,#view-hub .bookshelf .book-row .shelf-head:focus-visible::before{background-position:-30% 0!important;transition:background-position .9s var(--nv-ease)}
 #view-hub .bookshelf .book-row .shelf-head:hover{transform:translateY(-3px)}
 #view-hub .bookshelf .book-row .shelf-head:active{transform:translateY(-1px);transition-duration:.1s}
-#view-hub .bookshelf .book-row .shelf.open>.shelf-head{outline:0!important;box-shadow:inset 0 -5px 0 var(--nv-lapis)!important}
 
 /* ---------- 4. 읽기 화면: 상자 대신 한 장의 면 ---------- */
 .study-view>h1{font-weight:600;letter-spacing:.005em}
@@ -20366,20 +20353,8 @@ html.nv-scrolled .site-header{box-shadow:inset 0 -2px 0 var(--nv-brass),0 10px 1
 .controls-row .font-pop-btn{border-radius:0!important;border:1px solid var(--nv-joint)!important;background:transparent!important;font-family:var(--nv-display)!important}
 .font-pop-panel{border-radius:0!important;border-top:2px solid var(--nv-brass)!important}
 .controls-row.sticky{box-shadow:0 1px 0 var(--nv-joint)}
-/* 원문: 행마다 상자 → 한 장의 면 위에 행. 행 사이는 가는 줄 한 겹(필사본의 괘선) */
-.study-view [id^="linesContainer"]{background:color-mix(in srgb,var(--nv-page) 95%,transparent);border-top:1px solid var(--nv-joint);border-bottom:1px solid var(--nv-joint);padding:4px clamp(14px,3.4vw,44px) 8px}
-.study-view .line-block{margin-top:0!important;padding:14px 0 8px!important;border-top:1px solid var(--nv-joint-2)!important}
-.study-view [id^="linesContainer"]>.line-block:first-child,.study-view .line-block:first-of-type{border-top:0!important}
-.study-view .greek-line{background:transparent!important;border:0!important;border-radius:0!important;padding:2px 0 4px 14px!important;margin-bottom:2px!important;transition:box-shadow .3s var(--nv-ease-out)}
-:is(#view-genesis1,.heb-view) .greek-line{padding:2px 14px 4px 0!important}
-.line-block.bookmarked .greek-line{box-shadow:inset 3px 0 0 var(--nv-violet)!important}
-:is(#view-genesis1,.heb-view) .line-block.bookmarked .greek-line{box-shadow:inset -3px 0 0 var(--nv-violet)!important}
-.line-block.flash .greek-line{background:transparent!important;animation:nvFlash 1.4s var(--nv-ease-out)!important}
-@keyframes nvFlash{0%,30%{box-shadow:inset 3px 0 0 var(--nv-lapis),inset 0 0 0 999px color-mix(in srgb,var(--nv-lapis) 10%,transparent)}100%{box-shadow:inset 3px 0 0 transparent,inset 0 0 0 999px transparent}}
-@media (max-width:640px){.study-view [id^="linesContainer"]{padding:2px 12px 6px;margin-left:-4px;margin-right:-4px}.study-view .greek-line{padding:2px 0 4px 10px!important}}
-/* 행 번호 = 붉은 글씨 */
-.line-ref{color:var(--nv-ruby)!important;font-family:var(--sans);font-weight:600;letter-spacing:.06em;padding-left:14px}
-:is(#view-genesis1,.heb-view) .line-ref{padding-left:0;padding-right:14px}
+/* 행 번호 = 붉은 글씨(행 상자는 원래대로) */
+.line-ref{color:var(--nv-ruby)!important}
 .line-ref .line-sp{color:var(--nv-ink-2)}
 /* 단어: 누를 수 있는 것은 청금석 밑줄이 왼쪽에서 그어진다. 고른 단어는 밑줄이 굵어지고 바탕이 번진다 */
 :root .study-view .greek-word{border-radius:0!important;background-image:linear-gradient(var(--nv-lapis),var(--nv-lapis));background-repeat:no-repeat;background-position:0 100%;background-size:0 1.5px;
@@ -20389,9 +20364,9 @@ html.nv-scrolled .site-header{box-shadow:inset 0 -2px 0 var(--nv-brass),0 10px 1
 :root .study-view .greek-word.active{background-color:color-mix(in srgb,var(--nv-lapis) 11%,transparent)!important;background-image:linear-gradient(var(--nv-lapis),var(--nv-lapis))!important;background-size:100% 2px!important;color:var(--nv-ink)}
 :root .greek-word.has-memo::after{border-radius:0!important;width:5px;height:5px;background:var(--nv-violet)!important;transform:rotate(45deg)}
 /* 번역: 파란 상자 → 왼쪽 놋쇠 선 */
-.trans-box-inner{background:transparent!important;border-radius:0!important;border-left:2px solid color-mix(in srgb,var(--nv-brass) 70%,transparent);color:var(--nv-ink-2)!important;margin-left:14px}
+.trans-box-inner{background:transparent!important;border-radius:0!important;border-left:2px solid color-mix(in srgb,var(--nv-brass) 70%,transparent);color:var(--nv-ink-2)!important}
 .trans-box-inner .pad{padding:2px 0 2px 12px!important}
-:is(#view-genesis1,.heb-view) .trans-box-inner{margin-left:0;margin-right:14px}
+:is(#view-genesis1,.heb-view) .trans-box-inner{border-left:0;border-right:2px solid color-mix(in srgb,var(--nv-brass) 70%,transparent)}
 /* 단어 창: 둥근 카드 → 위에 청금석 띠 한 줄 */
 .info-panel-inner{border:0!important;border-top:2px solid var(--nv-lapis)!important;border-radius:0!important;background:var(--nv-stone-2)!important;box-shadow:none!important}
 .word-sheet .info-panel-inner{border-radius:0!important;border-top:3px solid var(--nv-lapis)!important;background:var(--nv-page)!important;box-shadow:0 -14px 34px -16px rgba(20,14,8,.45)!important}
@@ -20416,11 +20391,6 @@ html.nv-scrolled .site-header{box-shadow:inset 0 -2px 0 var(--nv-brass),0 10px 1
 :root body[data-nav] .view.active:not(#view-hub){animation:nvViewIn .38s var(--nv-ease) both!important}
 @keyframes nvViewIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
-/* ---------- 7. 꼬리말: 사암 벽돌 쌓기 ---------- */
-.site-footer{position:relative;border-top:0!important;padding-top:44px!important;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='36'%3E%3Cg stroke='%23A3927A' stroke-opacity='.32' stroke-width='1' fill='none'%3E%3Cpath d='M0 .5h120M0 18.5h120M.5 0v18M60.5 0v18M30.5 18v18M90.5 18v18'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0/120px 36px!important}
-:root[data-theme="dark"] .site-footer{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='36'%3E%3Cg stroke='%23ECE6DC' stroke-opacity='.08' stroke-width='1' fill='none'%3E%3Cpath d='M0 .5h120M0 18.5h120M.5 0v18M60.5 0v18M30.5 18v18M90.5 18v18'/%3E%3C/g%3E%3C/svg%3E")!important}
-
 /* ---------- 8. 동작 줄이기 ----------
    운영자 PC처럼 '애니메이션 효과'가 꺼진 환경: 화면이 움직이는 것(떠오름·내려앉음·올라옴)은 빼고,
    제자리에서 색·밑줄·빛이 바뀌는 것만 남긴다(맨 위 전역 0.001ms 규칙을 이 칸들만 되돌림) */
@@ -20433,21 +20403,13 @@ html.nv-scrolled .site-header{box-shadow:inset 0 -2px 0 var(--nv-brass),0 10px 1
   #view-hub .hub-header::after{animation:nvFade .6s ease .2s backwards!important}
   #view-hub .hub-header .uv-hub-sub{animation-duration:.7s!important}
   :root body[data-nav] .view.active:not(#view-hub){animation:nvFade .25s ease both!important}
-  .line-block.flash .greek-line{animation-duration:1.4s!important}
   :is(button,[role="button"],.site-nav-link):active{transform:none!important}
-  .site-header{transition-duration:.3s!important}
 }
 @keyframes nvFade{from{opacity:0}to{opacity:1}}
 </style>
 <script id="sj-nave-js">
-/* 본당 디자인 층의 작은 동작: 스크롤하면 머리띠 밑 놋쇠 선이 굵어진다. iOS 에서 :active(눌림)가 보이게 touchstart 를 듣는다 */
-(function () {
-  var root = document.documentElement, on = false, raf = 0;
-  function tick() { raf = 0; var s = (window.scrollY || 0) > 8; if (s !== on) { on = s; root.classList.toggle('nv-scrolled', s); } }
-  window.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
-  document.addEventListener('touchstart', function () {}, { passive: true });
-  tick();
-})();
+/* 본당 디자인 층의 작은 동작: iOS 에서 :active(눌림)가 보이게 touchstart 를 듣는다 */
+document.addEventListener('touchstart', function () {}, { passive: true });
 </script>
 </body>
 </html>
