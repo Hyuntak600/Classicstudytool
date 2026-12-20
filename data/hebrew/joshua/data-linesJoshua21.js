@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   {
     "ref": "여호수아 21:1",
-    "trans": "",
+    "trans": "그리고 레위인들의 조상들의 머리들이 제사장 엘르아살과 눈의 아들 여호수아와 이스라엘 아들들의 지파들의 조상들의 머리들에게 가까이 나아왔다",
     "words": [
       {
         "g": "וַיִּגְּשׁוּ"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:2",
-    "trans": "",
+    "trans": "그리고 그들이 가나안 땅 실로에서 그들에게 말하여 말하였다. \"여호와께서 모세의 손으로 우리에게 거주할 성읍들과 우리의 가축을 위한 그것들의 목초지들(미그레셰헨)을 주라고 명령하셨습니다.\"",
     "words": [
       {
         "g": "וַיְדַבְּרוּ"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:3",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 그들의 유업에서 여호와의 입(명령)대로 레위인들에게 이 성읍들과 그것들의 목초지들을 주었다",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:4",
-    "trans": "",
+    "trans": "그리고 고핫 사람의 가족들을 위하여 제비가 나왔다. 그리고 레위인들 중 제사장 아론의 아들들에게 유다 지파와 시므온 지파와 베냐민 지파에서 제비로 열세 성읍이 있었다",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:5",
-    "trans": "",
+    "trans": "그리고 고핫의 남은 아들들에게 에브라임 지파의 가족들과 단 지파와 므낫세 지파의 절반에서 제비로 열 성읍이 있었다",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -239,7 +239,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:6",
-    "trans": "",
+    "trans": "그리고 게르손의 아들들에게 잇사갈 지파의 가족들과 아셀 지파와 납달리 지파와 바산에 있는 므낫세 지파의 절반에서 제비로 열세 성읍이 있었다",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:7",
-    "trans": "",
+    "trans": "므라리의 아들들에게 그들의 가족들대로 르우벤 지파와 갓 지파와 스불론 지파에서 열두 성읍이 있었다",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:8",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 레위인들에게 이 성읍들과 그것들의 목초지들을 주었다, 여호와께서 모세의 손으로 명령하신 대로, 제비로",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:9",
-    "trans": "",
+    "trans": "그리고 그들이 유다 아들들의 지파와 시므온 아들들의 지파에서 이름으로 불리는 이 성읍들을 주었다",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:10",
-    "trans": "",
+    "trans": "그리고 그것이 레위의 아들들 중 고핫 사람의 가족들에 속한 아론의 아들들에게 있었다, 첫째 제비가 그들에게 있었기 때문이다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:11",
-    "trans": "",
+    "trans": "그리고 그들이 그들에게 유다 산지에 있는 아낙의 아버지 아르바의 성읍(기럇 아르바), 그것이 헤브론이다, 와 그것 둘레의 목초지를 주었다",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:12",
-    "trans": "",
+    "trans": "그리고 그 성읍의 밭과 그것의 마을들은 그들이 여분네의 아들 갈렙에게 그의 소유로 주었다",
     "words": [
       {
         "g": "וְאֶת־שְׂדֵה"
@@ -531,7 +531,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:13",
-    "trans": "",
+    "trans": "그리고 제사장 아론의 아들들에게 그들이 살인자의 도피성 헤브론과 그것의 목초지, 그리고 립나와 그것의 목초지",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:14",
-    "trans": "",
+    "trans": "얏딜와 그것의 목초지, 에스드모아와 그것의 목초지",
     "words": [
       {
         "g": "וְאֶת־יַתִּר"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:15",
-    "trans": "",
+    "trans": "홀론와 그것의 목초지, 드빌와 그것의 목초지",
     "words": [
       {
         "g": "וְאֶת־חֹלֹן"
@@ -609,7 +609,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:16",
-    "trans": "",
+    "trans": "아인와 그것의 목초지, 윳다와 그것의 목초지, 벧세메스와 그것의 목초지, 이 두 지파에서 아홉 성읍을",
     "words": [
       {
         "g": "וְאֶת־עַיִן"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:17",
-    "trans": "",
+    "trans": "그리고 베냐민 지파에서 기브온와 그것의 목초지, 게바와 그것의 목초지",
     "words": [
       {
         "g": "וּמִמַּטֵּה"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:18",
-    "trans": "",
+    "trans": "아나돗와 그것의 목초지, 알몬와 그것의 목초지, 성읍 넷을",
     "words": [
       {
         "g": "אֶת־עֲנָתוֹת"
@@ -705,7 +705,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:19",
-    "trans": "",
+    "trans": "아론의 아들들, 제사장들의 모든 성읍은 열세 성읍과 그것들의 목초지들이었다",
     "words": [
       {
         "g": "כָּל־עָרֵי"
@@ -730,7 +730,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:20",
-    "trans": "",
+    "trans": "그리고 고핫 아들들의 가족들, 고핫의 아들들 중 남은 레위인들에게, 그들의 제비의 성읍들이 에브라임 지파에서 있었다",
     "words": [
       {
         "g": "וּלְמִשְׁפְּחוֹת"
@@ -770,7 +770,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:21",
-    "trans": "",
+    "trans": "그리고 그들이 그들에게 에브라임 산지에 있는 살인자의 도피성 세겜과 그것의 목초지, 그리고 게셀와 그것의 목초지",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -810,7 +810,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:22",
-    "trans": "",
+    "trans": "깁사임와 그것의 목초지, 벧호론와 그것의 목초지, 성읍 넷을",
     "words": [
       {
         "g": "וְאֶת־קִבְצַיִם"
@@ -838,7 +838,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:23",
-    "trans": "",
+    "trans": "그리고 단 지파에서 엘드게와 그것의 목초지, 깁브돈와 그것의 목초지",
     "words": [
       {
         "g": "וּמִמַּטֵּה־דָן"
@@ -860,7 +860,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:24",
-    "trans": "",
+    "trans": "아얄론와 그것의 목초지, 가드림몬와 그것의 목초지, 성읍 넷을",
     "words": [
       {
         "g": "אֶת־אַיָּלוֹן"
@@ -885,7 +885,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:25",
-    "trans": "",
+    "trans": "그리고 므낫세 지파의 절반에서 다아낙와 그것의 목초지, 가드림몬와 그것의 목초지, 성읍 둘을",
     "words": [
       {
         "g": "וּמִמַּחֲצִית"
@@ -919,7 +919,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:26",
-    "trans": "",
+    "trans": "고핫의 남은 아들들의 가족들에게 모든 성읍은 열과 그것들의 목초지들이었다",
     "words": [
       {
         "g": "כָּל־עָרִים"
@@ -944,7 +944,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:27",
-    "trans": "",
+    "trans": "그리고 레위인들의 가족들 중 게르손의 아들들에게 므낫세 지파의 절반에서 살인자의 도피성 바산의 골란과 그것의 목초지, 그리고 브에스드라와 그것의 목초지, 성읍 둘을",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -1002,7 +1002,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:28",
-    "trans": "",
+    "trans": "그리고 잇사갈 지파에서 기시온와 그것의 목초지, 다브랏와 그것의 목초지",
     "words": [
       {
         "g": "וּמִמַּטֵּה"
@@ -1027,7 +1027,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:29",
-    "trans": "",
+    "trans": "야르뭇와 그것의 목초지, 엔간님와 그것의 목초지, 성읍 넷을",
     "words": [
       {
         "g": "אֶת־יַרְמוּת"
@@ -1055,7 +1055,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:30",
-    "trans": "",
+    "trans": "그리고 아셀 지파에서 미살와 그것의 목초지, 압돈와 그것의 목초지",
     "words": [
       {
         "g": "וּמִמַּטֵּה"
@@ -1080,7 +1080,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:31",
-    "trans": "",
+    "trans": "헬갓와 그것의 목초지, 르홉와 그것의 목초지, 성읍 넷을",
     "words": [
       {
         "g": "אֶת־חֶלְקָת"
@@ -1105,7 +1105,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:32",
-    "trans": "",
+    "trans": "그리고 납달리 지파에서 살인자의 도피성 갈릴리의 게데스와 그것의 목초지, 그리고 함못 돌와 그것의 목초지, 가르단와 그것의 목초지, 성읍 셋을",
     "words": [
       {
         "g": "וּמִמַּטֵּה"
@@ -1157,7 +1157,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:33",
-    "trans": "",
+    "trans": "게르손 사람의 모든 성읍은 그들의 가족들대로 열세 성읍과 그것들의 목초지들이었다",
     "words": [
       {
         "g": "כָּל־עָרֵי"
@@ -1182,7 +1182,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:34",
-    "trans": "",
+    "trans": "그리고 므라리 아들들의 가족들, 남은 레위인들에게 스불론 지파에서 욕느암와 그것의 목초지, 가르다와 그것의 목초지",
     "words": [
       {
         "g": "וּלְמִשְׁפְּחוֹת"
@@ -1222,7 +1222,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:35",
-    "trans": "",
+    "trans": "딤나와 그것의 목초지, 나할랄와 그것의 목초지, 성읍 넷을",
     "words": [
       {
         "g": "אֶת־דִּמְנָה"
@@ -1247,7 +1247,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:36",
-    "trans": "",
+    "trans": "그리고 르우벤 지파에서 베셀와 그것의 목초지, 야하스와 그것의 목초지",
     "words": [
       {
         "g": "וּמִמַּטֵּה"
@@ -1272,7 +1272,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:37",
-    "trans": "",
+    "trans": "그데못와 그것의 목초지, 므바앗와 그것의 목초지, 성읍 넷을",
     "words": [
       {
         "g": "אֶת־קְדֵמוֹת"
@@ -1297,7 +1297,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:38",
-    "trans": "",
+    "trans": "그리고 갓 지파에서 살인자의 도피성 길르앗의 라못과 그것의 목초지, 그리고 마하나임와 그것의 목초지",
     "words": [
       {
         "g": "וּמִמַּטֵּה־גָד"
@@ -1331,7 +1331,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:39",
-    "trans": "",
+    "trans": "헤스본와 그것의 목초지, 야셀와 그것의 목초지, 모든 성읍 넷을",
     "words": [
       {
         "g": "אֶת־חֶשְׁבּוֹן"
@@ -1356,7 +1356,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:40",
-    "trans": "",
+    "trans": "므라리의 아들들, 레위인들의 가족들 중 남은 자들에게 그들의 가족들대로 모든 성읍이 있었다. 그리고 그들의 제비는 열두 성읍이었다",
     "words": [
       {
         "g": "כָּל־הֶעָרִים"
@@ -1399,7 +1399,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:41",
-    "trans": "",
+    "trans": "이스라엘의 아들들의 소유 가운데 레위인들의 모든 성읍은 마흔여덟 성읍과 그것들의 목초지들이었다",
     "words": [
       {
         "g": "כֹּל"
@@ -1436,7 +1436,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:42",
-    "trans": "",
+    "trans": "이 성읍들은 각 성읍, 성읍마다 그것 둘레의 목초지들과 함께 있었다. 이 모든 성읍들이 그러하였다",
     "words": [
       {
         "g": "תִּהְיֶינָה"
@@ -1473,7 +1473,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:43",
-    "trans": "",
+    "trans": "그리고 여호와께서 그들의 조상들에게 주시겠다고 맹세하신 온 땅을 이스라엘에게 주셨다. 그리고 그들이 그것을 차지하고 그 안에 거주하였다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -1513,7 +1513,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:44",
-    "trans": "",
+    "trans": "그리고 여호와께서 그들의 조상들에게 맹세하신 모든 것대로 그들에게 사방에서 쉼을 주셨다. 그리고 그들의 모든 원수들 중 한 사람도 그들 앞에 서지 못하였다. 그들의 모든 원수들을 여호와께서 그들의 손에 주셨다",
     "words": [
       {
         "g": "וַיָּנַח"
@@ -1568,7 +1568,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua21'] = [
   },
   {
     "ref": "여호수아 21:45",
-    "trans": "",
+    "trans": "여호와께서 이스라엘의 집에 말씀하신 모든 좋은 말씀 중에서 말씀 하나도 떨어지지 않았다. 모든 것이 이루어졌다(바)",
     "words": [
       {
         "g": "לֹא־נָפַל"
