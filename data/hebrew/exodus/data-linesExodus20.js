@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   {
     "ref": "출애굽기 20:1",
-    "trans": "",
+    "trans": "그리고 하나님이 이 모든 말씀들을 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:2",
-    "trans": "",
+    "trans": "\"나는 너를 이집트 땅에서, 종들의 집에서 이끌어 낸 너의 하나님 여호와이다.",
     "words": [
       {
         "g": "אָנֹכִי"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:3",
-    "trans": "",
+    "trans": "너에게 나의 얼굴 앞에(나 외에) 다른 신들이 있지 않으리라.",
     "words": [
       {
         "g": "לֹא"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:4",
-    "trans": "",
+    "trans": "너는 너를 위하여 새긴 상과, 위로 하늘에 있는 것이나 아래로 땅에 있는 것이나 땅 아래 물에 있는 것의 어떤 형상도 만들지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:5",
-    "trans": "",
+    "trans": "너는 그것들에게 엎드려 절하지 말고 그것들을 섬기지 말라. 나 너의 하나님 여호와는 질투하는 하나님(엘 칸나)이기 때문이다. 나를 미워하는 자들에게는 아버지들의 죄악을 아들들에게, 셋째 세대와 넷째 세대에게까지 찾아가고(벌하고),",
     "words": [
       {
         "g": "לֹא־תִשְׁתַּחֲוֶה"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:6",
-    "trans": "",
+    "trans": "나를 사랑하고 나의 계명들을 지키는 자들에게는 수천(천 대)에게 인애(헤세드)를 행한다.",
     "words": [
       {
         "g": "וְעֹשֶׂה"
@@ -216,7 +216,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:7",
-    "trans": "",
+    "trans": "너는 너의 하나님 여호와의 이름을 헛되이(라샤우) 들지(부르지) 말라. 여호와는 그의 이름을 헛되이 드는 자를 죄 없다 하지 않으리라.",
     "words": [
       {
         "g": "לֹא"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:8",
-    "trans": "",
+    "trans": "안식일을 기억하여 그것을 거룩하게 하라.",
     "words": [
       {
         "g": "זָכוֹר"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:9",
-    "trans": "",
+    "trans": "엿새 동안 너는 일하고 너의 모든 일을 행하라.",
     "words": [
       {
         "g": "שֵׁשֶׁת"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:10",
-    "trans": "",
+    "trans": "그러나 일곱째 날은 너의 하나님 여호와께 안식이다. 너는 어떤 일도 하지 말라, 너와 너의 아들과 너의 딸, 너의 남종과 너의 여종과 너의 짐승과 너의 성문들 안에 있는 너의 나그네도.",
     "words": [
       {
         "g": "וְיוֹם"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:11",
-    "trans": "",
+    "trans": "엿새 동안 여호와가 하늘들과 땅과 바다와 그것들 안에 있는 모든 것을 만들고 일곱째 날에 쉬었기 때문이다. 그러므로 여호와가 안식일을 복 주고 그것을 거룩하게 하였다.",
     "words": [
       {
         "g": "כִּי"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:12",
-    "trans": "",
+    "trans": "너의 아버지와 너의 어머니를 무겁게 여기라(공경하라), 너의 하나님 여호와가 너에게 주는 땅(아다마) 위에서 너의 날들이 길어지게 하려 함이다.",
     "words": [
       {
         "g": "כַּבֵּד"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:13",
-    "trans": "",
+    "trans": "너는 살인하지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:14",
-    "trans": "",
+    "trans": "너는 간음하지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -482,7 +482,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:15",
-    "trans": "",
+    "trans": "너는 도둑질하지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:16",
-    "trans": "",
+    "trans": "너는 너의 이웃에 대하여 거짓의 증인으로 대답하지(증언하지) 말라.",
     "words": [
       {
         "g": "לֹא־תַעֲנֶה"
@@ -514,7 +514,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:17",
-    "trans": "",
+    "trans": "너는 너의 이웃의 집을 탐내지 말라. 너는 너의 이웃의 아내와 그의 남종과 그의 여종과 그의 소와 그의 나귀와 너의 이웃에게 속한 모든 것을 탐내지 말라.\"",
     "words": [
       {
         "g": "לֹא"
@@ -563,7 +563,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:18",
-    "trans": "",
+    "trans": "그리고 온 백성이 소리들과 횃불들(번개들)과 숫양 뿔 소리와 연기 나는 산을 보고 있었다. 그리고 백성이 보고 흔들렸다. 그리고 그들이 멀리 섰다",
     "words": [
       {
         "g": "וְכָל־הָעָם"
@@ -612,7 +612,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:19",
-    "trans": "",
+    "trans": "그리고 그들이 모세에게 말하였다. \"당신이 우리와 말하소서. 그러면 우리가 듣겠습니다. 그러나 하나님이 우리와 말씀하지 않게 하소서, 우리가 죽을까 합니다.\"",
     "words": [
       {
         "g": "וַיֹּאמְרוּ"
@@ -646,7 +646,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:20",
-    "trans": "",
+    "trans": "그리고 모세가 백성에게 말하였다. \"두려워하지 말라. 하나님이 너희를 시험하시려고, 그리고 그를 두려워함이 너희 얼굴 앞에 있어서 너희가 죄짓지 않게 하시려고 오셨기 때문이다.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -701,7 +701,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:21",
-    "trans": "",
+    "trans": "그리고 백성은 멀리 섰고, 모세는 하나님이 거기 계신 짙은 어둠(아라펠)으로 가까이 나아갔다",
     "words": [
       {
         "g": "וַיַּעֲמֹד"
@@ -732,7 +732,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:22",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하셨다. \"이렇게 너는 이스라엘의 아들들에게 말하라. '너희는 내가 하늘에서 너희와 말한 것을 보았다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -778,7 +778,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:23",
-    "trans": "",
+    "trans": "너희는 나와 함께(나와 나란히) 은의 신들을 만들지 말고, 금의 신들을 너희를 위하여 만들지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -815,7 +815,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:24",
-    "trans": "",
+    "trans": "흙(아다마)의 제단을 너는 나를 위하여 만들고, 그 위에 너의 번제들과 너의 화목제들, 너의 양 떼와 너의 소 떼를 제사하라. 내가 나의 이름을 기억하게 하는 모든 곳에서 내가 너에게 와서 너에게 복을 주리라.",
     "words": [
       {
         "g": "מִזְבַּח"
@@ -870,7 +870,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:25",
-    "trans": "",
+    "trans": "그리고 만일 네가 나를 위하여 돌들의 제단을 만들면, 너는 그것들을 다듬은 돌로 쌓지 말라. 네가 너의 칼(연장)을 그 위에 휘두르면 네가 그것을 더럽힌 것이기 때문이다.",
     "words": [
       {
         "g": "וְאִם־מִזְבַּח"
@@ -910,7 +910,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus20'] = [
   },
   {
     "ref": "출애굽기 20:26",
-    "trans": "",
+    "trans": "그리고 너는 계단들로 나의 제단 위에 올라가지 말라, 너의 벌거벗음이 그 위에서 드러나지 않게 하려 함이다.'\"",
     "words": [
       {
         "g": "וְלֹא־תַעֲלֶה"
