@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   {
     "ref": "신명기 23:1",
-    "trans": "",
+    "trans": "사람은 그의 아버지의 아내를 취하지 말고, 그의 아버지의 옷자락(카나프)을 들추지 말라",
     "words": [
       {
         "g": "לֹא־יִקַּח"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:2",
-    "trans": "",
+    "trans": "고환이 상한 자나 생식기(쇼프하)가 잘린 자는 여호와의 총회에 들어오지 말라",
     "words": [
       {
         "g": "לֹא־יָבֹא"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:3",
-    "trans": "",
+    "trans": "사생아(맘제르)는 여호와의 총회에 들어오지 말라. 그의 열 번째 세대까지도 그는 여호와의 총회에 들어오지 말라",
     "words": [
       {
         "g": "לֹא־יָבֹא"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:4",
-    "trans": "",
+    "trans": "암몬 사람과 모압 사람은 여호와의 총회에 들어오지 말라. 그들의 열 번째 세대까지도 그는 영원히 여호와의 총회에 들어오지 말라,",
     "words": [
       {
         "g": "לֹא־יָבֹא"
@@ -145,7 +145,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:5",
-    "trans": "",
+    "trans": "너희가 이집트에서 나올 때에 길에서 그들이 빵과 물로 너희를 맞이하지(킷데무) 않았기 때문이요, 그가 너를 저주하려고 아람 나하라임의 브돌에서 브올의 아들 발람을 너를 거슬러 고용하였기 때문이다",
     "words": [
       {
         "g": "עַל־דְּבַר"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:6",
-    "trans": "",
+    "trans": "그러나 여호와 너의 하나님께서는 발람에게 듣기를 원하지 않으셨다. 그리고 여호와 너의 하나님께서 너를 위하여 저주를 축복으로 바꾸셨다. 여호와 너의 하나님께서 너를 사랑하셨기 때문이다",
     "words": [
       {
         "g": "וְלֹא־אָבָה"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:7",
-    "trans": "",
+    "trans": "너는 너의 모든 날들 동안 영원히 그들의 평화와 그들의 좋은 것을 구하지 말라",
     "words": [
       {
         "g": "לֹא־תִדְרֹשׁ"
@@ -280,7 +280,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:8",
-    "trans": "",
+    "trans": "너는 에돔 사람을 가증히 여기지 말라. 그는 너의 형제이기 때문이다. 너는 이집트 사람을 가증히 여기지 말라. 네가 그의 땅에서 나그네였기 때문이다",
     "words": [
       {
         "g": "לֹא־תְתַעֵב"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:9",
-    "trans": "",
+    "trans": "그들에게 태어나는 아들들, 셋째 세대는 여호와의 총회에 들어올 수 있다",
     "words": [
       {
         "g": "בָּנִים"
@@ -351,7 +351,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:10",
-    "trans": "",
+    "trans": "네가 진영으로 너의 원수들에게 맞서 나갈 때에, 너는 모든 악한 일에서 너를 지키라",
     "words": [
       {
         "g": "כִּי־תֵצֵא"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:11",
-    "trans": "",
+    "trans": "만일 너의 가운데 밤의 일(몽설)로 정결하지 않은 사람이 있으면, 그는 진영 밖으로 나가고 진영 가운데로 들어오지 말라",
     "words": [
       {
         "g": "כִּי־יִהְיֶה"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:12",
-    "trans": "",
+    "trans": "그리고 저녁이 될 때에 그는 물로 씻으라. 그리고 해가 질 때에 그는 진영 가운데로 들어올 수 있다",
     "words": [
       {
         "g": "וְהָיָה"
@@ -462,7 +462,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:13",
-    "trans": "",
+    "trans": "그리고 너에게 진영 밖에 손(곳)이 있으라. 그리고 너는 거기로 밖으로 나가라",
     "words": [
       {
         "g": "וְיָד"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:14",
-    "trans": "",
+    "trans": "그리고 너에게 너의 연장들과 함께 삽(야테드)이 있으라. 그리고 네가 밖에 앉을 때에 너는 그것으로 파고, 돌이켜 너의 배설물을 덮으라",
     "words": [
       {
         "g": "וְיָתֵד"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:15",
-    "trans": "",
+    "trans": "여호와 너의 하나님께서 너를 건지시고 너의 원수들을 너의 앞에 주시려고 너의 진영 가운데 거니시기(미트할레크) 때문이다. 그리고 너의 진영은 거룩하리라. 그리고 그가 너에게서 수치스러운 일(에르바트 다바르)을 보시고 너를 따르는 데서 돌아서지 않으시도록",
     "words": [
       {
         "g": "כִּי"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:16",
-    "trans": "",
+    "trans": "너는 그의 주인에게서 너에게로 피하여 온 종을 그의 주인에게 넘겨주지 말라",
     "words": [
       {
         "g": "לֹא־תַסְגִּיר"
@@ -628,7 +628,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:17",
-    "trans": "",
+    "trans": "너와 함께 그가 너의 가운데, 그가 너의 성문들 중 하나에서 택할 곳, 그에게 좋은 곳에 거주하리라. 너는 그를 학대하지 말라",
     "words": [
       {
         "g": "עִמְּךָ"
@@ -668,7 +668,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:18",
-    "trans": "",
+    "trans": "이스라엘의 딸들 중에 성전 창기(크데샤)가 있지 말고, 이스라엘의 아들들 중에 남자 성전 창기(카데쉬)가 있지 말라",
     "words": [
       {
         "g": "לֹא־תִהְיֶה"
@@ -699,7 +699,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:19",
-    "trans": "",
+    "trans": "너는 창기의 삯이나 개의 값을 어떤 서원으로든 여호와 너의 하나님의 집에 가져오지 말라. 그것들 둘 다 여호와 너의 하나님께 가증한 것이기 때문이다",
     "words": [
       {
         "g": "לֹא־תָבִיא"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:20",
-    "trans": "",
+    "trans": "너는 너의 형제에게 이자를 물리지(타쉬크) 말라, 은의 이자, 먹을 것의 이자, 이자가 붙는 어떤 것의 이자도",
     "words": [
       {
         "g": "לֹא־תַשִּׁיךְ"
@@ -785,7 +785,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:21",
-    "trans": "",
+    "trans": "이방인에게는 너는 이자를 물릴 수 있으나, 너의 형제에게는 너는 이자를 물리지 말라, 여호와 너의 하나님께서 네가 차지하러 들어가는 땅에서 너의 손을 내미는 모든 것에 너를 축복하시도록",
     "words": [
       {
         "g": "לַנָּכְרִי"
@@ -840,7 +840,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:22",
-    "trans": "",
+    "trans": "네가 여호와 너의 하나님께 서원을 서원할 때에, 너는 그것을 갚기를 지체하지 말라. 여호와 너의 하나님께서 그것을 너에게서 구하고 구하실 것이요, 그것이 너에게 죄가 되리라",
     "words": [
       {
         "g": "כִּי־תִדֹּר"
@@ -892,7 +892,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:23",
-    "trans": "",
+    "trans": "그러나 만일 네가 서원하기를 그치면, 그것이 너에게 죄가 되지 않으리라",
     "words": [
       {
         "g": "וְכִי"
@@ -917,7 +917,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:24",
-    "trans": "",
+    "trans": "너의 입술에서 나온 것을 너는 지켜 행하라, 네가 여호와 너의 하나님께 서원한 대로, 네가 너의 입으로 말한 자원하는 예물을",
     "words": [
       {
         "g": "מוֹצָא"
@@ -960,7 +960,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:25",
-    "trans": "",
+    "trans": "네가 너의 이웃의 포도원에 들어갈 때에, 너는 너의 생명(욕구)대로 배부르게 포도를 먹을 수 있다. 그러나 너의 그릇에는 너는 담지 말라",
     "words": [
       {
         "g": "כִּי"
@@ -1000,7 +1000,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy23'] = [
   },
   {
     "ref": "신명기 23:26",
-    "trans": "",
+    "trans": "네가 너의 이웃의 서 있는 곡식에 들어갈 때에, 너는 너의 손으로 이삭을 딸 수 있다. 그러나 낫을 너는 너의 이웃의 서 있는 곡식에 휘두르지 말라",
     "words": [
       {
         "g": "כִּי"

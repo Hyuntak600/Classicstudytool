@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   {
     "ref": "신명기 24:1",
-    "trans": "",
+    "trans": "만일 사람이 아내를 취하여 그녀의 남편이 되었는데, 그가 그녀에게서 수치스러운 일(에르바트 다바르)을 발견하였기 때문에 그녀가 그의 눈에 은혜를 얻지 못하면, 그는 그녀를 위하여 끊음의 문서(세페르 크리투트)를 써서 그녀의 손에 주고 그녀를 그의 집에서 보내라",
     "words": [
       {
         "g": "כִּי־יִקַּח"
@@ -70,7 +70,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:2",
-    "trans": "",
+    "trans": "그리고 그녀가 그의 집에서 나가서 가서 다른 남자에게 속하게(아내가) 되었는데,",
     "words": [
       {
         "g": "וְיָצְאָה"
@@ -92,7 +92,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:3",
-    "trans": "",
+    "trans": "그리고 나중의 남자가 그녀를 미워하여 그녀를 위하여 끊음의 문서를 써서 그녀의 손에 주고 그녀를 그의 집에서 보내거나, 또는 그녀를 그에게 아내로 취한 나중의 남자가 죽으면,",
     "words": [
       {
         "g": "וּשְׂנֵאָהּ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:4",
-    "trans": "",
+    "trans": "그녀를 보낸 그녀의 첫 남편은 그녀가 부정하게 된 후에 그녀를 다시 그에게 아내로 취할 수 없다. 그것은 여호와 앞에서 가증한 것이기 때문이다. 그리고 너는 여호와 너의 하나님께서 너에게 유업으로 주시는 땅을 죄짓게 하지 말라",
     "words": [
       {
         "g": "לֹא־יוּכַל"
@@ -238,7 +238,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:5",
-    "trans": "",
+    "trans": "사람이 새 아내를 취하면, 그는 군대에 나가지 말고, 어떤 일도 그에게 지워지지 말라. 그는 한 해 동안 그의 집을 위하여 자유롭게(나키) 있어서 그가 취한 그의 아내를 기쁘게 하라",
     "words": [
       {
         "g": "כִּי־יִקַּח"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:6",
-    "trans": "",
+    "trans": "사람은 맷돌이나 위짝 맷돌을 저당 잡지 말라. 그가 생명을 저당 잡는 것이기 때문이다",
     "words": [
       {
         "g": "לֹא־יַחֲבֹל"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:7",
-    "trans": "",
+    "trans": "만일 사람이 그의 형제들 중에서, 이스라엘의 아들들 중에서 생명을 훔쳐 그를 학대하고(히트아메르) 그를 파는 것이 발견되면, 그 도둑은 죽으리라. 그리고 너는 악을 너의 가운데서 태워 없애라",
     "words": [
       {
         "g": "כִּי־יִמָּצֵא"
@@ -376,7 +376,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:8",
-    "trans": "",
+    "trans": "악성 피부병의 재앙에 대하여 조심하라, 레위인 제사장들이 너희에게 가르칠 모든 것대로 매우 지켜 행하도록. 내가 그들에게 명령한 대로 너희는 지켜 행하라",
     "words": [
       {
         "g": "הִשָּׁמֶר"
@@ -425,7 +425,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:9",
-    "trans": "",
+    "trans": "너희가 이집트에서 나올 때에 길에서 여호와 너의 하나님께서 미리암에게 행하신 것을 기억하라",
     "words": [
       {
         "g": "זָכוֹר"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:10",
-    "trans": "",
+    "trans": "네가 너의 이웃에게 무엇이든 꾸어 줄(마샤트) 때에, 너는 그의 저당물(아보트)을 잡으려고 그의 집에 들어가지 말라",
     "words": [
       {
         "g": "כִּי־תַשֶּׁה"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:11",
-    "trans": "",
+    "trans": "밖에 너는 서 있으라. 그리고 네가 그에게 꾸어 준 사람이 그 저당물을 밖으로 너에게 내어 오리라",
     "words": [
       {
         "g": "בַּחוּץ"
@@ -530,7 +530,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:12",
-    "trans": "",
+    "trans": "그리고 만일 그가 가난한 사람이면, 너는 그의 저당물을 가지고 눕지(자지) 말라",
     "words": [
       {
         "g": "וְאִם־אִישׁ"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:13",
-    "trans": "",
+    "trans": "너는 해가 질 때에 그 저당물을 그에게 돌려주고 돌려주라. 그러면 그가 그의 옷(살마)을 덮고 누워서 너를 축복하리라. 그리고 너에게 그것이 여호와 너의 하나님 앞에서 의(체다카)가 되리라",
     "words": [
       {
         "g": "הָשֵׁב"
@@ -607,7 +607,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:14",
-    "trans": "",
+    "trans": "너는 너의 형제들 중에서나 너의 땅에, 너의 성문들 안에 있는 너의 나그네들 중에서 가난하고 궁핍한 품꾼을 억압하지(타아쇼크) 말라",
     "words": [
       {
         "g": "לֹא־תַעֲשֹׁק"
@@ -644,7 +644,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:15",
-    "trans": "",
+    "trans": "그의 날에 너는 그의 삯을 주고, 해가 그것 위에 지지 않게 하라. 그가 가난하고 그가 그의 생명을 그것에 들어 올리기(걸기) 때문이다. 그리고 그가 너를 거슬러 여호와께 부르짖지 않게 하라. 그러면 너에게 죄가 되리라",
     "words": [
       {
         "g": "בְּיוֹמוֹ"
@@ -708,7 +708,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:16",
-    "trans": "",
+    "trans": "조상들이 아들들 때문에 죽임을 당하지 말고, 아들들이 조상들 때문에 죽임을 당하지 말라. 각 사람이 그의 (자신의) 죄로 죽임을 당하리라",
     "words": [
       {
         "g": "לֹא־יוּמְתוּ"
@@ -742,7 +742,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:17",
-    "trans": "",
+    "trans": "너는 나그네와 고아의 재판을 굽게 하지 말고, 과부의 옷을 저당 잡지 말라",
     "words": [
       {
         "g": "לֹא"
@@ -776,7 +776,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:18",
-    "trans": "",
+    "trans": "그리고 너는 네가 이집트에서 종이었고, 여호와 너의 하나님께서 너를 거기서 속량하셨음을 기억하라. 그러므로 내가 너에게 이 일을 행하라고 명령한다",
     "words": [
       {
         "g": "וְזָכַרְתָּ"
@@ -828,7 +828,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:19",
-    "trans": "",
+    "trans": "네가 너의 밭에서 너의 수확을 거두다가 밭에서 곡식단을 잊으면, 너는 그것을 취하러 돌아가지 말라. 그것은 나그네와 고아와 과부를 위하여 있으리라, 여호와 너의 하나님께서 너의 손의 모든 일에 너를 축복하시도록",
     "words": [
       {
         "g": "כִּי"
@@ -898,7 +898,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:20",
-    "trans": "",
+    "trans": "네가 너의 올리브를 떨 때에, 너는 너의 뒤에서 가지를 다시 훑지(테파에르) 말라. 그것은 나그네와 고아와 과부를 위하여 있으리라",
     "words": [
       {
         "g": "כִּי"
@@ -935,7 +935,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:21",
-    "trans": "",
+    "trans": "네가 너의 포도원의 포도를 딸 때에, 너는 너의 뒤에서 다시 줍지(테올렐) 말라. 그것은 나그네와 고아와 과부를 위하여 있으리라",
     "words": [
       {
         "g": "כִּי"
@@ -972,7 +972,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy24'] = [
   },
   {
     "ref": "신명기 24:22",
-    "trans": "",
+    "trans": "그리고 너는 네가 이집트 땅에서 종이었음을 기억하라. 그러므로 내가 너에게 이 일을 행하라고 명령한다",
     "words": [
       {
         "g": "וְזָכַרְתָּ"
