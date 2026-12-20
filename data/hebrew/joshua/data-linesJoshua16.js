@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   {
     "ref": "여호수아 16:1",
-    "trans": "",
+    "trans": "그리고 요셉의 아들들에게 제비가 여리고 곁의 요단에서부터, 해 돋는 쪽 여리고의 물에서부터 나왔다, 여리고에서 산지로 올라가는 광야에서 벧엘로",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   },
   {
     "ref": "여호수아 16:2",
-    "trans": "",
+    "trans": "그리고 그것이 벧엘에서 루스로 나가서 아렉 사람의 경계 아다롯으로 지나갔다",
     "words": [
       {
         "g": "וְיָצָא"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   },
   {
     "ref": "여호수아 16:3",
-    "trans": "",
+    "trans": "그리고 그것이 서쪽으로 야블렛 사람의 경계로, 아래 벧호론의 경계까지, 그리고 게셀까지 내려갔다. 그리고 그것의 끝이 바다였다",
     "words": [
       {
         "g": "וְיָרַד־יָמָּה"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   },
   {
     "ref": "여호수아 16:4",
-    "trans": "",
+    "trans": "그리고 요셉의 아들들, 므낫세와 에브라임이 유업을 받았다",
     "words": [
       {
         "g": "וַיִּנְחֲלוּ"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   },
   {
     "ref": "여호수아 16:5",
-    "trans": "",
+    "trans": "그리고 에브라임 아들들의 경계가 그들의 가족들대로 있었다. 그리고 그들의 유업의 경계는 동쪽으로 아다롯 앗달에서 위 벧호론까지였다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   },
   {
     "ref": "여호수아 16:6",
-    "trans": "",
+    "trans": "그리고 그 경계가 바다로 나가서 북쪽의 믹므닷이었다. 그리고 그 경계가 동쪽으로 다아낫 실로로 돌아가서 그것을 동쪽으로 야노아까지 지나갔다",
     "words": [
       {
         "g": "וְיָצָא"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   },
   {
     "ref": "여호수아 16:7",
-    "trans": "",
+    "trans": "그리고 그것이 야노아에서 아다롯과 나아라로 내려가고 여리고에 닿아 요단으로 나갔다",
     "words": [
       {
         "g": "וְיָרַד"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   },
   {
     "ref": "여호수아 16:8",
-    "trans": "",
+    "trans": "답부아에서 그 경계가 서쪽으로 가나 시내로 갔다. 그리고 그것의 끝이 바다였다. 이것이 에브라임 아들들의 지파의 유업이다, 그들의 가족들대로",
     "words": [
       {
         "g": "מִתַּפּוּחַ"
@@ -314,7 +314,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   },
   {
     "ref": "여호수아 16:9",
-    "trans": "",
+    "trans": "그리고 에브라임 아들들을 위하여 구별된 성읍들이 므낫세 아들들의 유업 가운데 있었다, 모든 성읍들과 그것들의 마을들이",
     "words": [
       {
         "g": "וְהֶעָרִים"
@@ -348,7 +348,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua16'] = [
   },
   {
     "ref": "여호수아 16:10",
-    "trans": "",
+    "trans": "그리고 그들이 게셀에 거주하는 가나안 사람을 쫓아내지 않았다. 그리고 가나안 사람이 에브라임 가운데 이날까지 거주하며 부역하는 종(마스 오베드)이 되었다",
     "words": [
       {
         "g": "וְלֹא"
