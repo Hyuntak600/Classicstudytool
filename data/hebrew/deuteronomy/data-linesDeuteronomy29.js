@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   {
     "ref": "신명기 29:1",
-    "trans": "",
+    "trans": "그리고 모세가 온 이스라엘을 불러 그들에게 말하였다. \"너희는 여호와께서 이집트 땅에서 너희의 눈앞에서 파라오와 그의 모든 종들과 그의 온 땅에 행하신 모든 것을 보았다,",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -61,7 +61,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:2",
-    "trans": "",
+    "trans": "너의 눈들이 본 큰 시험들, 그 표적들과 크신 이적들을.",
     "words": [
       {
         "g": "הַמַּסּוֹת"
@@ -95,7 +95,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:3",
-    "trans": "",
+    "trans": "그러나 여호와께서 이날까지 너희에게 알 마음과 볼 눈들과 들을 귀들을 주지 않으셨다.",
     "words": [
       {
         "g": "וְלֹא־נָתַן"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:4",
-    "trans": "",
+    "trans": "그리고 내가 너희를 광야에서 사십 년 동안 걷게 하였다. 너희의 옷들(살마)이 너희 위에서 낡지 않았고, 너의 신이 너의 발 위에서 낡지 않았다.",
     "words": [
       {
         "g": "וָאוֹלֵךְ"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:5",
-    "trans": "",
+    "trans": "빵을 너희는 먹지 않았고, 포도주와 독주를 너희는 마시지 않았다, 내가 여호와 너희 하나님임을 너희가 알도록.",
     "words": [
       {
         "g": "לֶחֶם"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:6",
-    "trans": "",
+    "trans": "그리고 너희가 이곳에 이르렀을 때에, 헤스본 왕 시혼과 바산 왕 옥이 싸우러 우리를 맞으러 나왔다. 그리고 우리가 그들을 쳤다.",
     "words": [
       {
         "g": "וַתָּבֹאוּ"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:7",
-    "trans": "",
+    "trans": "그리고 우리가 그들의 땅을 취하여 그것을 르우벤 사람과 갓 사람과 므낫세 사람의 지파의 절반에게 유업으로 주었다.",
     "words": [
       {
         "g": "וַנִּקַּח"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:8",
-    "trans": "",
+    "trans": "그리고 너희는 이 언약의 말들을 지켜 그것들을 행하라, 너희가 행하는 모든 것을 형통하게 하도록(타스킬루).",
     "words": [
       {
         "g": "וּשְׁמַרְתֶּם"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:9",
-    "trans": "",
+    "trans": "너희는 오늘 너희 모두가 여호와 너희 하나님 앞에 서 있다, 너희의 머리들, 너희의 지파들, 너희의 장로들과 너희의 관리들, 이스라엘의 모든 사람,",
     "words": [
       {
         "g": "אַתֶּם"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:10",
-    "trans": "",
+    "trans": "너희의 어린아이들, 너희의 아내들, 그리고 너의 진영 가운데 있는 너의 나그네, 너의 나무를 패는 자부터 너의 물을 긷는 자까지,",
     "words": [
       {
         "g": "טַפְּכֶם"
@@ -430,7 +430,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:11",
-    "trans": "",
+    "trans": "네가 여호와 너의 하나님의 언약과, 여호와 너의 하나님께서 오늘 너와 자르시는 그의 맹세(알라)에 들어가도록(지나가도록),",
     "words": [
       {
         "g": "לְעָבְרְךָ"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:12",
-    "trans": "",
+    "trans": "그가 너를 오늘 그에게 백성으로 세우시고, 그가 너에게 하나님이 되시려고, 그가 너에게 말씀하신 대로, 그리고 그가 너의 조상들, 아브라함과 이삭과 야곱에게 맹세하신 대로.",
     "words": [
       {
         "g": "לְמַעַן"
@@ -525,7 +525,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:13",
-    "trans": "",
+    "trans": "그리고 너희와만 내가 이 언약과 이 맹세를 자르는 것이 아니라,",
     "words": [
       {
         "g": "וְלֹא"
@@ -559,7 +559,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:14",
-    "trans": "",
+    "trans": "오늘 여기 여호와 우리 하나님 앞에 우리와 함께 서 있는 자와, 오늘 여기 우리와 함께 있지 않은 자와도 (자른다).",
     "words": [
       {
         "g": "כִּי"
@@ -614,7 +614,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:15",
-    "trans": "",
+    "trans": "너희가 우리가 이집트 땅에 어떻게 거주하였는지와 우리가 너희가 지나간 민족들 가운데로 어떻게 지나왔는지를 알기 때문이다.",
     "words": [
       {
         "g": "כִּי־אַתֶּם"
@@ -657,7 +657,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:16",
-    "trans": "",
+    "trans": "그리고 너희는 그들의 가증한 것들(쉬쿠침)과 그들과 함께 있는 그들의 우상들(길룰림), 나무와 돌, 은과 금을 보았다.",
     "words": [
       {
         "g": "וַתִּרְאוּ"
@@ -694,7 +694,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:17",
-    "trans": "",
+    "trans": "너희 가운데 오늘 그의 마음이 여호와 우리 하나님에게서 돌아서서 그 민족들의 신들을 섬기러 가는 남자나 여자나 가족이나 지파가 있지 않도록, 너희 가운데 독초와 쑥(로쉬 벨라아나)을 열매 맺는 뿌리가 있지 않도록,",
     "words": [
       {
         "g": "פֶּן־יֵשׁ"
@@ -776,7 +776,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:18",
-    "trans": "",
+    "trans": "그리고 그가 이 맹세의 말들을 들을 때에 그의 마음에 스스로 축복하여 '나는 나의 마음의 완고함(시르루트) 가운데 걸어도 평화가 나에게 있으리라' 말하여, 젖은 것을 마른 것과 함께 쓸어버리지(멸하지) 않도록.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:19",
-    "trans": "",
+    "trans": "여호와께서 그를 용서하기를 원하지 않으시리라. 오히려 그때에 여호와의 코와 그의 질투가 그 사람에게 연기를 내리라(예으샨). 그리고 이 책에 쓰인 모든 맹세(저주)가 그 위에 웅크리리라(라브차). 그리고 여호와께서 그의 이름을 하늘 아래에서 지우시리라.",
     "words": [
       {
         "g": "לֹא־יֹאבֶה"
@@ -910,7 +910,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:20",
-    "trans": "",
+    "trans": "그리고 여호와께서 이 가르침의 책에 쓰인 언약의 모든 맹세대로 그를 이스라엘의 모든 지파들에서 악으로 구별하시리라.",
     "words": [
       {
         "g": "וְהִבְדִּילוֹ"
@@ -956,7 +956,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:21",
-    "trans": "",
+    "trans": "그리고 나중 세대, 너희 뒤에 일어날 너희의 아들들과 먼 땅에서 올 이방인이 그 땅의 재앙들과 여호와께서 그것을 앓게 하신 그것의 병들을 보고 말하리라,",
     "words": [
       {
         "g": "וְאָמַר"
@@ -1023,7 +1023,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:22",
-    "trans": "",
+    "trans": "유황과 소금, 그것의 온 땅이 불탄 것, 그것이 씨를 뿌리지 못하고 싹을 내지 못하며 그 안에 어떤 풀도 나지 않는 것, 여호와께서 그의 코와 그의 분노로 뒤엎으신 소돔과 고모라, 아드마와 스보임의 뒤엎음 같은 것을.",
     "words": [
       {
         "g": "גָּפְרִית"
@@ -1093,7 +1093,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:23",
-    "trans": "",
+    "trans": "그리고 모든 민족들이 말하리라. '무엇 때문에 여호와께서 이 땅에 이렇게 행하셨는가? 이 큰 코의 타오름은 무엇인가?'",
     "words": [
       {
         "g": "וְאָמְרוּ"
@@ -1139,7 +1139,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:24",
-    "trans": "",
+    "trans": "그리고 그들이 말하리라. '그들이 여호와 그들 조상들의 하나님께서 그들을 이집트 땅에서 이끌어 내실 때에 그들과 자르신 언약을 버렸기 때문이다.",
     "words": [
       {
         "g": "וְאָמְרוּ"
@@ -1191,7 +1191,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:25",
-    "trans": "",
+    "trans": "그리고 그들이 가서 다른 신들을 섬기고 그것들에게 엎드려 절하였다, 그들이 알지 못한 신들, 그가 그들에게 나눠 주지(배정하지) 않은 신들을.",
     "words": [
       {
         "g": "וַיֵּלְכוּ"
@@ -1234,7 +1234,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:26",
-    "trans": "",
+    "trans": "그리고 여호와의 코가 그 땅에 타올라, 그가 그것 위에 이 책에 쓰인 모든 저주를 가져오셨다.",
     "words": [
       {
         "g": "וַיִּחַר־אַף"
@@ -1271,7 +1271,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:27",
-    "trans": "",
+    "trans": "그리고 여호와께서 코와 분노와 큰 진노로 그들을 그들의 땅(아다마)에서 뽑으시고, 오늘처럼 그들을 다른 땅으로 던지셨다.'",
     "words": [
       {
         "g": "וַיִּתְּשֵׁם"
@@ -1317,7 +1317,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy29'] = [
   },
   {
     "ref": "신명기 29:28",
-    "trans": "",
+    "trans": "숨겨진 것들은 여호와 우리 하나님께 (속하였고), 나타난 것들은 우리와 우리의 아들들에게 영원히 (속하였다), 이 가르침의 모든 말들을 행하도록.\"",
     "words": [
       {
         "g": "הַנִּסְתָּרֹת"
