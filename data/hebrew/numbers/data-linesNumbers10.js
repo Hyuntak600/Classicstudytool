@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   {
     "ref": "민수기 10:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:2",
-    "trans": "",
+    "trans": "\"너를 위하여 은 나팔(하초츠라) 둘을 만들라. 두드려 만든 것으로 너는 그것들을 만들라. 그리고 그것들이 너에게 회중의 소집과 진영들의 떠남을 위하여 있으리라.",
     "words": [
       {
         "g": "עֲשֵׂה"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:3",
-    "trans": "",
+    "trans": "그리고 그들이 그것들을 불면, 온 회중이 너에게로, 회막 입구로 모이리라.",
     "words": [
       {
         "g": "וְתָקְעוּ"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:4",
-    "trans": "",
+    "trans": "그리고 만일 하나로 그들이 불면, 족장들, 이스라엘의 천천의 머리들이 너에게로 모이리라.",
     "words": [
       {
         "g": "וְאִם־בְּאַחַת"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:5",
-    "trans": "",
+    "trans": "그리고 너희가 나팔 소리(테루아)를 불면, 동쪽에 진을 친 진영들이 떠나리라.",
     "words": [
       {
         "g": "וּתְקַעְתֶּם"
@@ -158,7 +158,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:6",
-    "trans": "",
+    "trans": "그리고 너희가 둘째로 나팔 소리를 불면, 남쪽에 진을 친 진영들이 떠나리라. 나팔 소리를 그들이 그들의 떠남을 위하여 불리라.",
     "words": [
       {
         "g": "וּתְקַעְתֶּם"
@@ -195,7 +195,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:7",
-    "trans": "",
+    "trans": "그리고 회중(카할)을 모을 때에는 너희는 불되 나팔 소리를 내지(테루아하지) 말라.",
     "words": [
       {
         "g": "וּבְהַקְהִיל"
@@ -217,7 +217,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:8",
-    "trans": "",
+    "trans": "그리고 아론의 아들들, 제사장들이 나팔들을 불라. 그리고 그것들이 너희에게 너희의 세대들 동안 영원한 규례가 되리라.",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:9",
-    "trans": "",
+    "trans": "그리고 너희가 너희 땅에서 너희를 괴롭히는 대적에 맞서 전쟁에 나갈 때에는 너희는 나팔들로 나팔 소리를 내라. 그리고 너희는 여호와 너희 하나님 앞에서 기억되고, 너희의 원수들에게서 구원받으리라.",
     "words": [
       {
         "g": "וְכִי־תָבֹאוּ"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:10",
-    "trans": "",
+    "trans": "그리고 너희의 기쁨의 날에, 너희의 정한 때들에, 너희 달들의 머리들(초하루들)에 너희는 너희의 번제들 위에, 너희의 화목제의 제물들 위에 나팔들을 불라. 그리고 그것들이 너희에게 너희 하나님 앞에서 기념(지카론)이 되리라. 나는 여호와 너희 하나님이다.\"",
     "words": [
       {
         "g": "וּבְיוֹם"
@@ -370,7 +370,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:11",
-    "trans": "",
+    "trans": "그리고 둘째 해 둘째 달, 그 달의 스무째 날에 일어났다. 구름이 증거의 성막 위에서 올라갔다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:12",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 시내 광야에서 그들의 떠남들대로 떠났다. 그리고 구름이 바란 광야에 거하였다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:13",
-    "trans": "",
+    "trans": "그리고 그들이 처음으로 모세의 손을 통한 여호와의 입에 따라 떠났다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:14",
-    "trans": "",
+    "trans": "그리고 유다의 아들들의 진영의 기가 처음으로 그들의 군대들대로 떠났다. 그리고 그의 군대 위에는 암미나답의 아들 나손이 있었다",
     "words": [
       {
         "g": "וַיִּסַּע"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:15",
-    "trans": "",
+    "trans": "그리고 잇사갈의 아들들의 지파의 군대 위에는 수알의 아들 느다넬이 있었다",
     "words": [
       {
         "g": "וְעַל־צְבָא"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:16",
-    "trans": "",
+    "trans": "그리고 스불론의 아들들의 지파의 군대 위에는 헬론의 아들 엘리압이 있었다",
     "words": [
       {
         "g": "וְעַל־צְבָא"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:17",
-    "trans": "",
+    "trans": "그리고 성막이 내려졌다. 그리고 게르손의 아들들과 므라리의 아들들, 성막을 메는 자들이 떠났다",
     "words": [
       {
         "g": "וְהוּרַד"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:18",
-    "trans": "",
+    "trans": "그리고 르우벤의 진영의 기가 그들의 군대들대로 떠났다. 그리고 그의 군대 위에는 스데울의 아들 엘리술이 있었다",
     "words": [
       {
         "g": "וְנָסַע"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:19",
-    "trans": "",
+    "trans": "그리고 시므온의 아들들의 지파의 군대 위에는 수리삿대의 아들 슬루미엘이 있었다",
     "words": [
       {
         "g": "וְעַל־צְבָא"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:20",
-    "trans": "",
+    "trans": "그리고 갓의 아들들의 지파의 군대 위에는 드우엘의 아들 엘리아삽이 있었다",
     "words": [
       {
         "g": "וְעַל־צְבָא"
@@ -665,7 +665,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:21",
-    "trans": "",
+    "trans": "그리고 고핫인들, 성소(미크다쉬)를 메는 자들이 떠났다. 그리고 그들이 들어오기까지 그들이(앞선 자들이) 성막을 세웠다",
     "words": [
       {
         "g": "וְנָסְעוּ"
@@ -693,7 +693,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:22",
-    "trans": "",
+    "trans": "그리고 에브라임의 아들들의 진영의 기가 그들의 군대들대로 떠났다. 그리고 그의 군대 위에는 암미훗의 아들 엘리사마가 있었다",
     "words": [
       {
         "g": "וְנָסַע"
@@ -724,7 +724,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:23",
-    "trans": "",
+    "trans": "그리고 므낫세의 아들들의 지파의 군대 위에는 브다술의 아들 가말리엘이 있었다",
     "words": [
       {
         "g": "וְעַל־צְבָא"
@@ -749,7 +749,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:24",
-    "trans": "",
+    "trans": "그리고 베냐민의 아들들의 지파의 군대 위에는 기드오니의 아들 아비단이 있었다",
     "words": [
       {
         "g": "וְעַל־צְבָא"
@@ -774,7 +774,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:25",
-    "trans": "",
+    "trans": "그리고 단의 아들들의 진영의 기가 모든 진영들의 후미(므아세프)로 그들의 군대들대로 떠났다. 그리고 그의 군대 위에는 암미삿대의 아들 아히에셀이 있었다",
     "words": [
       {
         "g": "וְנָסַע"
@@ -811,7 +811,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:26",
-    "trans": "",
+    "trans": "그리고 아셀의 아들들의 지파의 군대 위에는 오그란의 아들 바기엘이 있었다",
     "words": [
       {
         "g": "וְעַל־צְבָא"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:27",
-    "trans": "",
+    "trans": "그리고 납달리의 아들들의 지파의 군대 위에는 에난의 아들 아히라가 있었다",
     "words": [
       {
         "g": "וְעַל־צְבָא"
@@ -861,7 +861,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:28",
-    "trans": "",
+    "trans": "이것들이 그들의 군대들대로 이스라엘의 아들들의 떠남들이었다. 그리고 그들이 떠났다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -883,7 +883,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:29",
-    "trans": "",
+    "trans": "그리고 모세가 모세의 장인 미디안 사람 르우엘의 아들 호밥에게 말하였다. \"우리는 여호와께서 '내가 그것을 너희에게 주리라' 말씀하신 곳으로 떠나고 있다. 우리와 함께 가자. 그리고 우리가 너에게 좋게 하리라. 여호와께서 이스라엘에 대하여 좋은 것을 말씀하셨기 때문이다.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -959,7 +959,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:30",
-    "trans": "",
+    "trans": "그리고 그가 그에게 말하였다. \"나는 가지 않겠다. 오직 나의 땅과 나의 친족(몰레데트)에게로 나는 가겠다.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -990,7 +990,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:31",
-    "trans": "",
+    "trans": "그리고 그가 말하였다. \"제발 우리를 버리지 말라. 네가 광야에서 우리가 진 칠 곳을 알기 때문이다. 그리고 너는 우리에게 눈들이 되리라.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1033,7 +1033,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:32",
-    "trans": "",
+    "trans": "그리고 네가 우리와 함께 가면, 여호와께서 우리와 함께 좋게 하시는 그 좋은 것으로 우리가 너에게 좋게 하리라.\"",
     "words": [
       {
         "g": "וְהָיָה"
@@ -1076,7 +1076,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:33",
-    "trans": "",
+    "trans": "그리고 그들이 여호와의 산에서 사흘 길을 떠났다. 그리고 여호와의 언약의 궤가 그들 앞에서 사흘 길을 떠나, 그들에게 쉴 곳(므누하)을 찾았다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -1131,7 +1131,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:34",
-    "trans": "",
+    "trans": "그리고 여호와의 구름이 그들이 진영에서 떠날 때에 낮에 그들 위에 있었다",
     "words": [
       {
         "g": "וַעֲנַן"
@@ -1156,7 +1156,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:35",
-    "trans": "",
+    "trans": "그리고 궤가 떠날 때에 일어났다. 그리고 모세가 말하였다. \"일어나소서, 여호와여. 그리고 당신의 원수들이 흩어지고, 당신을 미워하는 자들이 당신의 얼굴 앞에서 도망하게 하소서.\"",
     "words": [
       {
         "g": "וַיְהִי"
@@ -1199,7 +1199,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers10'] = [
   },
   {
     "ref": "민수기 10:36",
-    "trans": "",
+    "trans": "그리고 그것이 쉴 때에 그가 말하였다. \"돌아오소서, 여호와여, 이스라엘의 천천의 만만에게로.\"",
     "words": [
       {
         "g": "וּבְנֻחֹה"
