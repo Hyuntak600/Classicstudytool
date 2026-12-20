@@ -3,7 +3,7 @@
 설계: Claude Doc "Cloudflare 백엔드·로그인·결제 설계 리뷰". 이 브랜치는 1단계(D1·동기화 API)까지.
 
 ## 구조
-- `wrangler.jsonc` — Worker 이름 classicstudytool, 정적 파일 `public/`(build_public.mjs 결과), `/api/*` 만 Worker 로. 빈 칸이라도 `previews` 가 있어야 브랜치 미리보기(`npx wrangler preview`)가 돈다.
+- `wrangler.jsonc` — Worker 이름 classicstudytool, 정적 파일은 저장소 뿌리(운영과 같게, 내부 파일은 .assetsignore 로 뺌), `/api/*` 만 Worker 로. 빈 칸이라도 `previews` 가 있어야 브랜치 미리보기(`npx wrangler preview`)가 돈다.
 - `worker/index.js` — `/api/health`, `/api/me`, `/api/sync`(GET 받기·POST 올리기), `/api/auth/logout`, 시험용 `/api/dev/login`(미리보기·localhost 전용).
 - `worker/sync-keys.js` — localStorage·IndexedDB 키 ↔ D1 행. 키 이름과 JSON 필드명은 그대로.
 - `migrations/0001_init.sql` — users, sessions, user_kv. 이메일·이름 칸 없음.

@@ -21,3 +21,11 @@ graphify-out
 __pycache__
 covers.html
 node_modules
+# 백엔드(Worker) 코드·D1 마이그레이션·설정은 정적 파일로 올리지 않는다
+worker
+migrations
+tests
+wrangler.jsonc
+public
+.wrangler
+.dev.vars*
