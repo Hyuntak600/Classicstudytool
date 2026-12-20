@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   {
     "ref": "신명기 8:1",
-    "trans": "",
+    "trans": "내가 오늘 너에게 명령하는 모든 계명을 너희는 지켜 행하라, 너희가 살고 많아지며 들어가서 여호와께서 너희 조상들에게 맹세하신 땅을 차지하도록",
     "words": [
       {
         "g": "כָּל־הַמִּצְוָה"
@@ -58,7 +58,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:2",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님께서 이 사십 년 동안 광야에서 너를 걷게 하신 모든 길을 기억하라, 너를 낮추시고(아노트) 너를 시험하셔서 너의 마음에 있는 것을, 네가 그의 계명들을 지킬지 아닐지 알려고",
     "words": [
       {
         "g": "וְזָכַרְתָּ"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:3",
-    "trans": "",
+    "trans": "그리고 그가 너를 낮추시고 너를 굶주리게 하시고, 너도 알지 못하고 너의 조상들도 알지 못한 만나를 너에게 먹이셨다, 사람(아담)이 빵으로만 사는 것이 아니라 여호와의 입에서 나오는 모든 것으로 사람이 산다는 것을 너에게 알게 하시려고",
     "words": [
       {
         "g": "וַיְעַנְּךָ"
@@ -198,7 +198,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:4",
-    "trans": "",
+    "trans": "너의 옷(심라)이 너에게서 낡지 않았고, 너의 발이 이 사십 년 동안 부르트지 않았다",
     "words": [
       {
         "g": "שִׂמְלָתְךָ"
@@ -235,7 +235,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:5",
-    "trans": "",
+    "trans": "그리고 너는 너의 마음과 함께 알라, 사람이 그의 아들을 징계하듯이 여호와 너의 하나님께서 너를 징계하신다는 것을",
     "words": [
       {
         "g": "וְיָדַעְתָּ"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:6",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님의 계명들을 지켜 그의 길들로 걷고 그를 경외하라",
     "words": [
       {
         "g": "וְשָׁמַרְתָּ"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:7",
-    "trans": "",
+    "trans": "여호와 너의 하나님께서 너를 좋은 땅으로 데려가시기 때문이다, 물의 시내들과 샘들과 골짜기와 산에서 솟아나는 깊음들(트호모트)의 땅,",
     "words": [
       {
         "g": "כִּי"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:8",
-    "trans": "",
+    "trans": "밀과 보리와 포도나무와 무화과나무와 석류의 땅, 기름의 올리브와 꿀의 땅,",
     "words": [
       {
         "g": "אֶרֶץ"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:9",
-    "trans": "",
+    "trans": "네가 가난함(미스케누트) 없이 그 안에서 빵을 먹을 땅, 네가 그 안에서 아무것도 부족하지 않을 땅, 그것의 돌들이 철이요 그것의 산들에서 네가 구리를 캘 땅으로",
     "words": [
       {
         "g": "אֶרֶץ"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:10",
-    "trans": "",
+    "trans": "그리고 너는 먹고 배부르고, 여호와 너의 하나님께서 너에게 주신 그 좋은 땅 때문에 그를 송축하라(베라크타)",
     "words": [
       {
         "g": "וְאָכַלְתָּ"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:11",
-    "trans": "",
+    "trans": "너를 위하여 조심하라, 네가 여호와 너의 하나님을 잊어 내가 오늘 너에게 명령하는 그의 계명들과 그의 법도들과 그의 규례들을 지키지 않도록",
     "words": [
       {
         "g": "הִשָּׁמֶר"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:12",
-    "trans": "",
+    "trans": "네가 먹고 배부르며 좋은 집들을 짓고 거주하고,",
     "words": [
       {
         "g": "פֶּן־תֹּאכַל"
@@ -549,7 +549,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:13",
-    "trans": "",
+    "trans": "그리고 너의 소 떼와 너의 양 떼가 많아지고, 은과 금이 너에게 많아지고, 너에게 있는 모든 것이 많아질 때에,",
     "words": [
       {
         "g": "וּבְקָרְךָ"
@@ -583,7 +583,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:14",
-    "trans": "",
+    "trans": "너의 마음이 높아져서 네가 너를 이집트 땅, 종들의 집에서 이끌어 내신 여호와 너의 하나님을 잊지 않도록,",
     "words": [
       {
         "g": "וְרָם"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:15",
-    "trans": "",
+    "trans": "너를 크고 두려운 광야, 불뱀과 전갈과 물 없는 메마른 땅에서 걷게 하시고, 너를 위하여 차돌 바위에서 물을 내신 분,",
     "words": [
       {
         "g": "הַמּוֹלִיכֲךָ"
@@ -672,7 +672,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:16",
-    "trans": "",
+    "trans": "너를 광야에서 너의 조상들이 알지 못한 만나로 먹이신 분을, 너를 낮추시고 너를 시험하셔서 너의 마지막에 너에게 좋게 하시려고",
     "words": [
       {
         "g": "הַמַּאֲכִלְךָ"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:17",
-    "trans": "",
+    "trans": "그리고 네가 너의 마음에 '나의 힘과 나의 손의 능력이 나에게 이 재물(하일)을 만들었다' 말하지 않도록",
     "words": [
       {
         "g": "וְאָמַרְתָּ"
@@ -749,7 +749,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:18",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님을 기억하라. 그가 너에게 재물을 만들 힘을 주시는 분이시기 때문이다, 그가 너의 조상들에게 맹세하신 그의 언약을 오늘처럼 세우시려고",
     "words": [
       {
         "g": "וְזָכַרְתָּ"
@@ -807,7 +807,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:19",
-    "trans": "",
+    "trans": "그리고 만일 네가 여호와 너의 하나님을 잊고 잊어 다른 신들 뒤를 따라가 그것들을 섬기고 그것들에게 엎드려 절하면, 내가 오늘 너희에게 증언한다, 너희가 망하고 망하리라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -868,7 +868,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy8'] = [
   },
   {
     "ref": "신명기 8:20",
-    "trans": "",
+    "trans": "여호와께서 너희 앞에서 멸하시는 민족들처럼, 그렇게 너희도 망하리라, 너희가 여호와 너희 하나님의 음성을 듣지 않았기 때문에",
     "words": [
       {
         "g": "כַּגּוֹיִם"
