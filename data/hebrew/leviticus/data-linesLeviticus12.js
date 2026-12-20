@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus12'] = [
   {
     "ref": "레위기 12:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus12'] = [
   },
   {
     "ref": "레위기 12:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하여 말하라. '여자가 씨를 맺어(임신하여) 남자를 낳으면, 그녀는 칠 일 동안 부정하리니, 그녀의 월경의 앓음(불결)의 날들처럼 그녀가 부정하리라.",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus12'] = [
   },
   {
     "ref": "레위기 12:3",
-    "trans": "",
+    "trans": "그리고 여덟째 날에 그의 포피의 살이 할례를 받으리라.",
     "words": [
       {
         "g": "וּבַיּוֹם"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus12'] = [
   },
   {
     "ref": "레위기 12:4",
-    "trans": "",
+    "trans": "그리고 삼십삼 일 동안 그녀는 정결의 피 가운데 머물라. 그녀는 어떤 거룩한 것에도 닿지 말고, 성소에 들어가지 말라, 그녀의 정결의 날들이 차기까지.",
     "words": [
       {
         "g": "וּשְׁלֹשִׁים"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus12'] = [
   },
   {
     "ref": "레위기 12:5",
-    "trans": "",
+    "trans": "그리고 만일 그녀가 여자를 낳으면, 그녀는 그녀의 월경 때처럼 두 주 동안 부정하리라. 그리고 육십육 일 동안 그녀는 정결의 피 위에(가운데) 머물라.",
     "words": [
       {
         "g": "וְאִם־נְקֵבָה"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus12'] = [
   },
   {
     "ref": "레위기 12:6",
-    "trans": "",
+    "trans": "그리고 아들이나 딸을 위한 그녀의 정결의 날들이 찰 때에, 그녀는 일 년의 아들(일 년 된) 어린 양을 번제로, 그리고 집비둘기의 아들(새끼)이나 산비둘기를 속죄제로 만남의 장막 입구로 제사장에게 가져오라.",
     "words": [
       {
         "g": "וּבִמְלֹאת"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus12'] = [
   },
   {
     "ref": "레위기 12:7",
-    "trans": "",
+    "trans": "그리고 그가 그것을 여호와 앞에 가까이 드려 그녀를 위하여 속죄하리니, 그녀가 그녀의 피의 근원에서 정결하게 되리라. 이것이 남자나 여자를 낳는 여자에 대한 가르침이다.",
     "words": [
       {
         "g": "וְהִקְרִיבוֹ"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus12'] = [
   },
   {
     "ref": "레위기 12:8",
-    "trans": "",
+    "trans": "그리고 만일 그녀의 손이 양 하나에 충분히 미치지 못하면, 그녀는 산비둘기 둘이나 집비둘기의 아들들 둘을 취하라, 하나는 번제로, 하나는 속죄제로. 그리고 제사장이 그녀를 위하여 속죄하리니, 그녀가 정결하게 되리라.'\"",
     "words": [
       {
         "g": "וְאִם־לֹא"

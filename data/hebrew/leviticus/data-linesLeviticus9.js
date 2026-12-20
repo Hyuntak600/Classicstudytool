@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   {
     "ref": "레위기 9:1",
-    "trans": "",
+    "trans": "그리고 여덟째 날에 모세가 아론과 그의 아들들과 이스라엘의 장로들을 불렀다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:2",
-    "trans": "",
+    "trans": "그리고 그가 아론에게 말하였다. \"너를 위하여 소 떼의 아들 송아지를 속죄제로, 숫양을 번제로, 흠 없는 것들을 취하여 여호와 앞에 가까이 드리라.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:3",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들에게 너는 말하여 말하라. '숫염소를 속죄제로, 그리고 일 년의 아들들(일 년 된) 흠 없는 송아지와 어린 양을 번제로 취하라.",
     "words": [
       {
         "g": "וְאֶל־בְּנֵי"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:4",
-    "trans": "",
+    "trans": "그리고 소와 숫양을 화목제로 여호와 앞에 제사하고, 기름 섞은 소제를 (취하라). 오늘 여호와께서 너희에게 나타나시기 때문이다.'\"",
     "words": [
       {
         "g": "וְשׁוֹר"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:5",
-    "trans": "",
+    "trans": "그리고 그들이 모세가 명령한 것을 만남의 장막 앞으로 취하여 왔다. 그리고 온 회중이 가까이 와서 여호와 앞에 섰다",
     "words": [
       {
         "g": "וַיִּקְחוּ"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:6",
-    "trans": "",
+    "trans": "그리고 모세가 말하였다. \"이것이 여호와께서 너희가 행하라고 명령하신 일이다. 그리고 여호와의 영광이 너희에게 나타나리라.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:7",
-    "trans": "",
+    "trans": "그리고 모세가 아론에게 말하였다. \"제단에 가까이 가서 너의 속죄제와 너의 번제를 행하여 너를 위하여와 백성을 위하여 속죄하라. 그리고 백성의 예물을 행하여 그들을 위하여 속죄하라, 여호와께서 명령하신 대로.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:8",
-    "trans": "",
+    "trans": "그리고 아론이 제단에 가까이 가서 그를 위한 속죄제의 송아지를 잡았다",
     "words": [
       {
         "g": "וַיִּקְרַב"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:9",
-    "trans": "",
+    "trans": "그리고 아론의 아들들이 피를 그에게 가까이 가져왔다. 그리고 그가 그의 손가락을 피에 담가 제단의 뿔들 위에 두었다. 그리고 피를 그가 제단의 밑동에 부었다",
     "words": [
       {
         "g": "וַיַּקְרִבוּ"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:10",
-    "trans": "",
+    "trans": "그리고 속죄제에서 기름과 콩팥들과 간에서 꺼풀을 그가 제단 위에서 연기로 올렸다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וְאֶת־הַחֵלֶב"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:11",
-    "trans": "",
+    "trans": "그리고 고기와 가죽은 그가 진영 밖에서 불로 태웠다",
     "words": [
       {
         "g": "וְאֶת־הַבָּשָׂר"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:12",
-    "trans": "",
+    "trans": "그리고 그가 번제를 잡았다. 그리고 아론의 아들들이 피를 그에게 건넸다. 그리고 그가 그것을 제단 위에 둘레에 뿌렸다",
     "words": [
       {
         "g": "וַיִּשְׁחַט"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:13",
-    "trans": "",
+    "trans": "그리고 번제를 그들이 그것의 조각들대로, 그리고 머리를 그에게 건넸다. 그리고 그가 제단 위에서 연기로 올렸다",
     "words": [
       {
         "g": "וְאֶת־הָעֹלָה"
@@ -535,7 +535,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:14",
-    "trans": "",
+    "trans": "그리고 그가 내장과 다리들을 씻어 번제 위에 제단 위에서 연기로 올렸다",
     "words": [
       {
         "g": "וַיִּרְחַץ"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:15",
-    "trans": "",
+    "trans": "그리고 그가 백성의 예물을 가까이 드렸다. 그리고 그가 백성을 위한 속죄제의 숫염소를 취하여 그것을 잡아, 첫 것처럼 그것을 속죄제로 드렸다",
     "words": [
       {
         "g": "וַיַּקְרֵב"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:16",
-    "trans": "",
+    "trans": "그리고 그가 번제를 가까이 드려 그것을 법도대로 행하였다",
     "words": [
       {
         "g": "וַיַּקְרֵב"
@@ -622,7 +622,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:17",
-    "trans": "",
+    "trans": "그리고 그가 소제를 가까이 드려 그것에서 그의 손바닥을 채워, 아침의 번제 외에 제단 위에서 연기로 올렸다",
     "words": [
       {
         "g": "וַיַּקְרֵב"
@@ -659,7 +659,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:18",
-    "trans": "",
+    "trans": "그리고 그가 백성을 위한 화목제의 제물인 소와 숫양을 잡았다. 그리고 아론의 아들들이 피를 그에게 건넸다. 그리고 그가 그것을 제단 위에 둘레에 뿌렸다",
     "words": [
       {
         "g": "וַיִּשְׁחַט"
@@ -711,7 +711,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:19",
-    "trans": "",
+    "trans": "그리고 소와 숫양에서 기름들, 기름진 꼬리와 덮는 것과 콩팥들과 간의 꺼풀을 (건넸다)",
     "words": [
       {
         "g": "וְאֶת־הַחֲלָבִים"
@@ -742,7 +742,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:20",
-    "trans": "",
+    "trans": "그리고 그들이 기름들을 가슴들 위에 두었다. 그리고 그가 기름들을 제단 위에서 연기로 올렸다",
     "words": [
       {
         "g": "וַיָּשִׂימוּ"
@@ -767,7 +767,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:21",
-    "trans": "",
+    "trans": "그리고 가슴들과 오른쪽 넓적다리는 아론이 여호와 앞에서 흔드는 제물로 흔들었다, 모세가 명령한 대로",
     "words": [
       {
         "g": "וְאֵת"
@@ -813,7 +813,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:22",
-    "trans": "",
+    "trans": "그리고 아론이 그의 손들을 백성을 향하여 들고 그들에게 복을 빌었다. 그리고 그가 속죄제와 번제와 화목제를 행하기를 마치고 내려왔다",
     "words": [
       {
         "g": "וַיִּשָּׂא"
@@ -850,7 +850,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:23",
-    "trans": "",
+    "trans": "그리고 모세와 아론이 만남의 장막에 들어갔다가 나와서 백성에게 복을 빌었다. 그리고 여호와의 영광이 온 백성에게 나타났다",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -890,7 +890,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus9'] = [
   },
   {
     "ref": "레위기 9:24",
-    "trans": "",
+    "trans": "그리고 불이 여호와 앞에서 나와서 제단 위의 번제와 기름들을 삼켰다. 그리고 온 백성이 보고 환호하며 그들의 얼굴 위에 엎드렸다",
     "words": [
       {
         "g": "וַתֵּצֵא"
