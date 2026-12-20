@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   {
     "ref": "신명기 32:1",
-    "trans": "",
+    "trans": "\"귀를 기울이라, 하늘아, 그리고 내가 말하리라. 그리고 들으라, 땅아, 나의 입의 말씀들을.",
     "words": [
       {
         "g": "הַאֲזִינוּ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:2",
-    "trans": "",
+    "trans": "나의 가르침(레카흐)은 비처럼 떨어지고, 나의 말씀(이므라)은 이슬처럼 흐르리라, 새싹 위의 가는 비처럼, 풀 위의 소나기처럼.",
     "words": [
       {
         "g": "יַעֲרֹף"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:3",
-    "trans": "",
+    "trans": "내가 여호와의 이름을 부르리니, 우리 하나님께 크심을 돌리라(하부).",
     "words": [
       {
         "g": "כִּי"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:4",
-    "trans": "",
+    "trans": "반석(하추르), 그의 행하심은 온전하다. 그의 모든 길들은 법도(미쉬파트)이기 때문이다. 신실하신 하나님(엘 에무나)이시요 불의(아벨)가 없으시니, 의로우시고 올곧으시다(야샤르).",
     "words": [
       {
         "g": "הַצּוּר"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:5",
-    "trans": "",
+    "trans": "그가(백성이) 그에게 부패하게 행하였으니, 그의 아들들이 아니다, 그들의 흠 때문에. 비뚤어지고 뒤틀린 세대이다.",
     "words": [
       {
         "g": "שִׁחֵת"
@@ -170,7 +170,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:6",
-    "trans": "",
+    "trans": "너희가 여호와께 이렇게 갚느냐, 어리석고 지혜 없는 백성아? 그는 너를 지으신(카나) 너의 아버지가 아니시냐? 그가 너를 만드시고 너를 세우셨다.",
     "words": [
       {
         "g": "הֲ־לַיְהוָה"
@@ -213,7 +213,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:7",
-    "trans": "",
+    "trans": "옛날들을 기억하라. 세대와 세대의 해들을 깨달으라. 너의 아버지에게 물으라, 그러면 그가 너에게 알리리라. 너의 장로들에게 (물으라), 그러면 그들이 너에게 말하리라.",
     "words": [
       {
         "g": "זְכֹר"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:8",
-    "trans": "",
+    "trans": "지극히 높으신 이(엘욘)가 민족들에게 유업을 나눠 주실 때에, 그가 사람(아담)의 아들들을 나누실 때에, 그가 이스라엘의 아들들의 수대로 백성들의 경계들을 정하셨다(얏체브).",
     "words": [
       {
         "g": "בְּהַנְחֵל"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:9",
-    "trans": "",
+    "trans": "여호와의 몫은 그의 백성이요, 야곱은 그의 유업의 줄(헤벨)이기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:10",
-    "trans": "",
+    "trans": "그가 그를 광야의 땅에서, 짐승의 울부짖는 혼돈(토후) 속에서 찾으셨다. 그가 그를 둘러싸시고 그를 돌보시고 그를 그의 눈동자(이숀 에이노)처럼 지키셨다.",
     "words": [
       {
         "g": "יִמְצָאֵהוּ"
@@ -367,7 +367,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:11",
-    "trans": "",
+    "trans": "독수리가 그의 둥지를 흔들어 깨우고 그의 새끼들 위에서 너풀거리듯이(예라헤프), 그가 그의 날개를 펴서 그를 취하시고 그를 그의 깃 위에 실으셨다.",
     "words": [
       {
         "g": "כְּנֶשֶׁר"
@@ -404,7 +404,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:12",
-    "trans": "",
+    "trans": "여호와께서 홀로 그를 인도하셨고, 그와 함께 이방 신(엘 네카르)이 없었다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -432,7 +432,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:13",
-    "trans": "",
+    "trans": "그가 그를 땅의 높은 곳들 위에 타게 하셨다. 그리고 그가 밭의 소산을 먹었다. 그리고 그가 그를 반석에서 꿀을, 차돌 바위에서 기름을 빨게 하셨다,",
     "words": [
       {
         "g": "יַרְכִּבֵהוּ"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:14",
-    "trans": "",
+    "trans": "소의 엉긴 젖과 양 떼의 젖을 어린 양들의 기름과 함께, 그리고 바산의 아들들(소산)인 숫양들과 숫염소들을 밀의 콩팥의 기름(가장 좋은 밀)과 함께. 그리고 포도의 피를 너는 거품 나는 (술로) 마셨다.",
     "words": [
       {
         "g": "חֶמְאַת"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:15",
-    "trans": "",
+    "trans": "그리고 여수룬(올곧은 자, 이스라엘)이 기름지게 되어 발로 찼다. 너는 기름지고 두껍고 비대해졌다. 그리고 그가 그를 만드신 하나님(엘로아)을 버리고, 그의 구원의 반석을 업신여겼다(니벨).",
     "words": [
       {
         "g": "וַיִּשְׁמַן"
@@ -567,7 +567,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:16",
-    "trans": "",
+    "trans": "그들이 낯선 것들로 그를 질투하게 하고, 가증한 것들로 그를 노엽게 하였다.",
     "words": [
       {
         "g": "יַקְנִאֻהוּ"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:17",
-    "trans": "",
+    "trans": "그들이 하나님이 아닌 귀신들(셰딤)에게, 그들이 알지 못한 신들에게, 가까이에서 새로 온 것들, 너희의 조상들이 두려워하지 않은 것들에게 제사하였다.",
     "words": [
       {
         "g": "יִזְבְּחוּ"
@@ -632,7 +632,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:18",
-    "trans": "",
+    "trans": "너를 낳은 반석을 너는 무시하였고(테쉬), 너를 출산한(메홀렐레카) 하나님(엘)을 너는 잊었다.",
     "words": [
       {
         "g": "צוּר"
@@ -657,7 +657,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:19",
-    "trans": "",
+    "trans": "그리고 여호와께서 보시고 멸시하셨다, 그의 아들들과 그의 딸들의 노엽게 함 때문에.",
     "words": [
       {
         "g": "וַיַּרְא"
@@ -682,7 +682,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:20",
-    "trans": "",
+    "trans": "그리고 그가 말씀하셨다. '내가 나의 얼굴을 그들에게서 숨기리라. 그들의 마지막이 무엇인지 내가 보리라. 그들은 뒤집힌 것들(타후포코트)의 세대, 그들 안에 신실함이 없는 아들들이기 때문이다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -731,7 +731,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:21",
-    "trans": "",
+    "trans": "그들이 하나님 아닌 것(로 엘)으로 나를 질투하게 하고, 그들의 헛된 것들(하벨)로 나를 노엽게 하였다. 그러므로 나도 백성 아닌 것(로 암)으로 그들을 질투하게 하고, 어리석은 민족으로 그들을 노엽게 하리라.",
     "words": [
       {
         "g": "הֵם"
@@ -771,7 +771,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:22",
-    "trans": "",
+    "trans": "불이 나의 코에서 타올라 가장 낮은 스올까지 타오르고, 땅과 그것의 소산을 먹고, 산들의 기초들을 불사르기 때문이다.",
     "words": [
       {
         "g": "כִּי־אֵשׁ"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:23",
-    "trans": "",
+    "trans": "내가 그들 위에 악들을 쌓고(아스페), 나의 화살들을 그들에게 다 쏘리라(아칼레).",
     "words": [
       {
         "g": "אַסְפֶּה"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:24",
-    "trans": "",
+    "trans": "굶주림으로 쇠약해지고, 불꽃(레셰프)과 쓰라린 멸망(케테브)에 먹힌 자들. 그리고 짐승들의 이빨을 내가 그들에게 보내리라, 티끌에 기는 것들의 독과 함께.",
     "words": [
       {
         "g": "מְזֵי"
@@ -876,7 +876,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:25",
-    "trans": "",
+    "trans": "밖에서는 칼이 자식을 잃게 하고, 방들에서는 공포가 (그리하리라), 젊은 남자와 처녀, 젖먹이와 백발의 사람과 함께.",
     "words": [
       {
         "g": "מִחוּץ"
@@ -910,7 +910,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:26",
-    "trans": "",
+    "trans": "내가 말하였다. \"내가 그들을 흩어 버리고(아프에헴), 사람(에노쉬)에게서 그들의 기억을 그치게 하리라.\"",
     "words": [
       {
         "g": "אָמַרְתִּי"
@@ -932,7 +932,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:27",
-    "trans": "",
+    "trans": "원수의 노엽게 함을 내가 두려워하지 않았더라면, 그들의 대적들이 잘못 알아(예낙케루) \"우리의 손이 높았고, 여호와께서 이 모든 것을 행하지 않으셨다\" 말하지 않도록.'",
     "words": [
       {
         "g": "לוּלֵי"
@@ -978,7 +978,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:28",
-    "trans": "",
+    "trans": "그들은 계략들이 없어진(오바드 에초트) 민족이니, 그들 안에 분별이 없기 때문이다.",
     "words": [
       {
         "g": "כִּי־גוֹי"
@@ -1006,7 +1006,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:29",
-    "trans": "",
+    "trans": "그들이 지혜로웠더라면 이것을 깨달았으리라. 그들이 그들의 마지막을 분별하였으리라.",
     "words": [
       {
         "g": "לוּ"
@@ -1031,7 +1031,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:30",
-    "trans": "",
+    "trans": "어찌 하나가 천을 쫓고, 둘이 만을 도망하게 하랴, 그들의 반석이 그들을 팔지 않으셨고 여호와께서 그들을 넘기지 않으셨다면?",
     "words": [
       {
         "g": "אֵיכָה"
@@ -1074,7 +1074,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:31",
-    "trans": "",
+    "trans": "그들의 반석은 우리의 반석 같지 않기 때문이다. 그리고 우리의 원수들이 재판관들이다(스스로 판단한다).",
     "words": [
       {
         "g": "כִּי"
@@ -1099,7 +1099,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:32",
-    "trans": "",
+    "trans": "그들의 포도나무는 소돔의 포도나무에서, 고모라의 밭들에서 (나왔기) 때문이다. 그들의 포도들은 독(로쉬)의 포도들이요, 쓴 송이들이 그들에게 있다.",
     "words": [
       {
         "g": "כִּי־מִגֶּפֶן"
@@ -1136,7 +1136,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:33",
-    "trans": "",
+    "trans": "그들의 포도주는 뱀들(탄니님)의 독이요, 독사들의 잔인한 독이다.",
     "words": [
       {
         "g": "חֲמַת"
@@ -1161,7 +1161,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:34",
-    "trans": "",
+    "trans": "이것이 나와 함께 쌓여 있지 않으냐, 나의 보고들 안에 봉인되어?",
     "words": [
       {
         "g": "הֲלֹא־הוּא"
@@ -1183,7 +1183,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:35",
-    "trans": "",
+    "trans": "원수 갚음(나캄)과 보응(쉴렘)은 나의 것이다, 그들의 발이 흔들릴 때에. 그들의 재앙의 날이 가깝고, 그들에게 예비된 것들이 서두르기 때문이다.",
     "words": [
       {
         "g": "לִי"
@@ -1229,7 +1229,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:36",
-    "trans": "",
+    "trans": "여호와께서 그의 백성을 재판하시고(변호하시고), 그의 종들에 대하여 뜻을 돌이키시리라(이트네함), 그가 (그들의) 손이 사라지고 갇힌 자나 놓인 자가 없음을 보실 때에.",
     "words": [
       {
         "g": "כִּי־יָדִין"
@@ -1272,7 +1272,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:37",
-    "trans": "",
+    "trans": "그리고 그가 말씀하시리라. '그들의 신들이 어디 있느냐, 그들이 피하였던 반석이,",
     "words": [
       {
         "g": "וְאָמַר"
@@ -1297,7 +1297,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:38",
-    "trans": "",
+    "trans": "그들의 제물들의 기름을 먹고 그들의 전제의 포도주를 마시던 자들이? 그들이 일어나서 너희를 돕고, 너희를 위한 피난처가 되게 하라.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -1340,7 +1340,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:39",
-    "trans": "",
+    "trans": "이제 보라, 나, 나가 그이다. 그리고 나와 함께 신들(엘로힘)이 없다. 나는 죽이고 살린다. 나는 쳤고, 나는 고친다. 그리고 나의 손에서 건질 자가 없다.",
     "words": [
       {
         "g": "רְאוּ"
@@ -1401,7 +1401,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:40",
-    "trans": "",
+    "trans": "내가 하늘로 나의 손을 들고 말하기 때문이다. \"나는 영원히 살아 있다.\"",
     "words": [
       {
         "g": "כִּי־אֶשָּׂא"
@@ -1429,7 +1429,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:41",
-    "trans": "",
+    "trans": "만일 내가 나의 칼의 번개를 갈고, 나의 손이 재판을 붙잡으면, 내가 나의 대적들에게 원수를 돌려주고, 나를 미워하는 자들에게 갚으리라.",
     "words": [
       {
         "g": "אִם־שַׁנּוֹתִי"
@@ -1469,7 +1469,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:42",
-    "trans": "",
+    "trans": "내가 나의 화살들을 피로 취하게 하고, 나의 칼이 고기를 먹으리라, 찔린 자와 포로의 피로, 원수의 머리털 있는 머리(지도자들의 머리)에서.'",
     "words": [
       {
         "g": "אַשְׁכִּיר"
@@ -1512,7 +1512,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:43",
-    "trans": "",
+    "trans": "민족들아, 그의 백성을 기뻐 노래하라(하르니누). 그가 그의 종들의 피를 원수 갚으시고, 그의 대적들에게 원수를 돌려주시고, 그의 땅(아다마), 그의 백성을 위하여 속죄하실 것이기 때문이다.\"",
     "words": [
       {
         "g": "הַרְנִינוּ"
@@ -1555,7 +1555,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:44",
-    "trans": "",
+    "trans": "그리고 모세가 와서 이 노래의 모든 말들을 백성의 귀에 말하였다, 그와 눈의 아들 호세아가",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -1592,7 +1592,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:45",
-    "trans": "",
+    "trans": "그리고 모세가 이 모든 말들을 온 이스라엘에게 말하기를 마쳤다",
     "words": [
       {
         "g": "וַיְכַל"
@@ -1617,7 +1617,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:46",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말하였다. \"내가 오늘 너희에게 증언하는 모든 말들에 너희의 마음을 두라. 너희가 그것들을 너희의 아들들에게 명령하여 이 가르침의 모든 말들을 지켜 행하게 하라.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1678,7 +1678,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:47",
-    "trans": "",
+    "trans": "그것은 너희에게 헛된 말이 아니기 때문이다. 그것은 너희의 생명이요, 이 말로 너희가 요단을 건너 차지하러 가는 땅(아다마) 위에서 날들을 길게 하리라.\"",
     "words": [
       {
         "g": "כִּי"
@@ -1739,7 +1739,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:48",
-    "trans": "",
+    "trans": "그리고 여호와께서 바로 그날에 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -1767,7 +1767,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:49",
-    "trans": "",
+    "trans": "\"여리고 맞은편, 모압 땅에 있는 이 아바림 산, 느보 산으로 올라가서, 내가 이스라엘의 아들들에게 소유로 주는 가나안 땅을 보라.",
     "words": [
       {
         "g": "עֲלֵה"
@@ -1834,7 +1834,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:50",
-    "trans": "",
+    "trans": "그리고 네가 올라가는 산에서 죽어서 너의 백성들에게로 모아들여지라, 너의 형제 아론이 호르 산에서 죽어서 그의 백성들에게로 모아들여진 대로.",
     "words": [
       {
         "g": "וּמֻת"
@@ -1886,7 +1886,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:51",
-    "trans": "",
+    "trans": "너희가 신 광야 가데스의 므리바 물에서 이스라엘의 아들들 가운데서 나에게 범죄하였고(마알), 너희가 이스라엘의 아들들 가운데서 나를 거룩하게 하지 않았기 때문이다.",
     "words": [
       {
         "g": "עַל"
@@ -1944,7 +1944,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy32'] = [
   },
   {
     "ref": "신명기 32:52",
-    "trans": "",
+    "trans": "맞은편에서 너는 그 땅을 보리라. 그러나 거기로, 내가 이스라엘의 아들들에게 주는 땅으로 너는 들어가지 못하리라.\"",
     "words": [
       {
         "g": "כִּי"
