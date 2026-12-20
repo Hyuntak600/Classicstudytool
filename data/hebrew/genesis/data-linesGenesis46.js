@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   {
     "ref": "창세기 46:1",
-    "trans": "",
+    "trans": "그리고 이스라엘과 그에게 있는 모든 것이 떠나 브엘세바로 왔다. 그리고 그가 그의 아버지 이삭의 하나님께 희생 제물들을 잡아 드렸다",
     "words": [
       {
         "g": "וַיִּסַּע"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:2",
-    "trans": "",
+    "trans": "그리고 하나님이 밤의 환상들 가운데 이스라엘에게 말씀하셨다. 그리고 그가 말씀하셨다. \"야곱아, 야곱아.\" 그리고 그가 말하였다. \"보소서, 나입니다.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:3",
-    "trans": "",
+    "trans": "그리고 그가 말씀하셨다. \"나는 하나님(엘), 너의 아버지의 하나님이다. 이집트로 내려가기를 두려워하지 말라. 내가 거기서 너를 큰 민족으로 두리라.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:4",
-    "trans": "",
+    "trans": "내가 너와 함께 이집트로 내려가리라. 그리고 내가 너를 올라오게 하고 또 올라오게 하리라. 그리고 요셉이 그의 손을 너의 눈 위에 두리라.\"",
     "words": [
       {
         "g": "אָנֹכִי"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:5",
-    "trans": "",
+    "trans": "그리고 야곱이 브엘세바에서 일어났다. 그리고 이스라엘의 아들들이 그들의 아버지 야곱과 그들의 어린아이들과 그들의 아내들을 바로가 그를 태우려고 보낸 수레들에 태웠다",
     "words": [
       {
         "g": "וַיָּקָם"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:6",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 가축과 그들이 가나안 땅에서 모은 그들의 재산을 취하여 이집트로 왔다, 야곱과 그와 함께 그의 모든 씨가",
     "words": [
       {
         "g": "וַיִּקְחוּ"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:7",
-    "trans": "",
+    "trans": "그의 아들들과 그와 함께 그의 아들들의 아들들, 그의 딸들과 그의 아들들의 딸들, 그리고 그의 모든 씨를 그가 그와 함께 이집트로 데려왔다",
     "words": [
       {
         "g": "בָּנָיו"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:8",
-    "trans": "",
+    "trans": "그리고 이것들이 이집트로 온 이스라엘의 아들들의 이름들이다, 야곱과 그의 아들들. 야곱의 맏아들 르우벤",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:9",
-    "trans": "",
+    "trans": "그리고 르우벤의 아들들: 하녹과 발루와 헤스론과 갈미",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:10",
-    "trans": "",
+    "trans": "그리고 시므온의 아들들: 여무엘과 야민과 오핫과 야긴과 소할과, 가나안 여자의 아들 사울",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -394,7 +394,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:11",
-    "trans": "",
+    "trans": "그리고 레위의 아들들: 게르손, 고핫과 므라리",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:12",
-    "trans": "",
+    "trans": "그리고 유다의 아들들: 엘과 오난과 셀라와 베레스와 세라. 그리고 엘과 오난은 가나안 땅에서 죽었다. 그리고 베레스의 아들들은 헤스론과 하물이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:13",
-    "trans": "",
+    "trans": "그리고 잇사갈의 아들들: 돌라와 부와와 욥과 시므론",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:14",
-    "trans": "",
+    "trans": "그리고 스불론의 아들들: 세렛과 엘론과 얄르엘",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:15",
-    "trans": "",
+    "trans": "이들이 레아가 밧단아람에서 야곱에게 낳은 아들들이다, 그리고 그의 딸 디나. 그의 아들들과 그의 딸들의 모든 목숨이 삼십삼이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -573,7 +573,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:16",
-    "trans": "",
+    "trans": "그리고 갓의 아들들: 시뵨과 학기, 수니와 에스본, 에리와 아로디와 아렐리",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -607,7 +607,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:17",
-    "trans": "",
+    "trans": "그리고 아셀의 아들들: 임나와 이스와와 이스위와 브리아와 그들의 누이 세라. 그리고 브리아의 아들들: 헤벨과 말기엘",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:18",
-    "trans": "",
+    "trans": "이들이 라반이 그의 딸 레아에게 준 실바의 아들들이다. 그리고 그녀가 이들을 야곱에게 낳았으니, 열여섯 목숨이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -696,7 +696,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:19",
-    "trans": "",
+    "trans": "야곱의 아내 라헬의 아들들: 요셉과 베냐민",
     "words": [
       {
         "g": "בְּנֵי"
@@ -721,7 +721,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:20",
-    "trans": "",
+    "trans": "그리고 이집트 땅에서 요셉에게, 온의 제사장 보디베라의 딸 아스낫이 그에게 낳은 므낫세와 에브라임이 태어났다",
     "words": [
       {
         "g": "וַיִּוָּלֵד"
@@ -767,7 +767,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:21",
-    "trans": "",
+    "trans": "그리고 베냐민의 아들들: 벨라와 베겔과 아스벨, 게라와 나아만, 에히와 로스, 뭅빔과 훕빔과 아릇",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -810,7 +810,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:22",
-    "trans": "",
+    "trans": "이들이 야곱에게 태어난 라헬의 아들들이다. 모든 목숨이 열넷이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -844,7 +844,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:23",
-    "trans": "",
+    "trans": "그리고 단의 아들들: 후심",
     "words": [
       {
         "g": "וּבְנֵי־דָן"
@@ -857,7 +857,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:24",
-    "trans": "",
+    "trans": "그리고 납달리의 아들들: 야스엘과 구니와 예셀과 실렘",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -882,7 +882,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:25",
-    "trans": "",
+    "trans": "이들이 라반이 그의 딸 라헬에게 준 빌하의 아들들이다. 그리고 그녀가 이들을 야곱에게 낳았으니, 모든 목숨이 일곱이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -925,7 +925,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:26",
-    "trans": "",
+    "trans": "야곱에게 속하여 이집트로 온 모든 목숨, 그의 넓적다리(허리)에서 나온 자들은, 야곱의 아들들의 아내들 외에, 모든 목숨이 육십육이었다",
     "words": [
       {
         "g": "כָּל־הַנֶּפֶשׁ"
@@ -968,7 +968,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:27",
-    "trans": "",
+    "trans": "그리고 이집트에서 그에게 태어난 요셉의 아들들은 두 목숨이었다. 이집트로 온 야곱의 집의 모든 목숨은 칠십이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1008,7 +1008,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:28",
-    "trans": "",
+    "trans": "그리고 그가 유다를 그의 앞에 요셉에게로 보내어 그 앞에서 고센으로 가는 길을 가리키게 하였다. 그리고 그들이 고센 땅으로 왔다",
     "words": [
       {
         "g": "וְאֶת־יְהוּדָה"
@@ -1045,7 +1045,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:29",
-    "trans": "",
+    "trans": "그리고 요셉이 그의 수레를 매고 그의 아버지 이스라엘을 맞으러 고센으로 올라갔다. 그리고 그가 그에게 나타났다. 그리고 그가 그의 목 위에 떨어져 그의 목 위에서 오래(계속) 울었다",
     "words": [
       {
         "g": "וַיֶּאְסֹר"
@@ -1094,7 +1094,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:30",
-    "trans": "",
+    "trans": "그리고 이스라엘이 요셉에게 말하였다. \"이제는 내가 죽으리라, 내가 너의 얼굴을 본 후이니, 네가 아직 살아 있기 때문이다.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1134,7 +1134,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:31",
-    "trans": "",
+    "trans": "그리고 요셉이 그의 형제들과 그의 아버지의 집에게 말하였다. \"내가 올라가서 바로에게 알리고 그에게 말하리이다. '가나안 땅에 있던 나의 형제들과 나의 아버지의 집이 나에게 왔습니다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1189,7 +1189,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:32",
-    "trans": "",
+    "trans": "그리고 그 사람들은 양 떼의 목자들입니다. 그들은 가축의 사람들이었기 때문입니다. 그리고 그들의 양 떼와 그들의 소 떼와 그들에게 있는 모든 것을 그들이 가져왔습니다.'",
     "words": [
       {
         "g": "וְהָאֲנָשִׁים"
@@ -1229,7 +1229,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:33",
-    "trans": "",
+    "trans": "그리고 바로가 당신들을 불러 '너희 생업이 무엇이냐?' 하고 말할 때에",
     "words": [
       {
         "g": "וְהָיָה"
@@ -1254,7 +1254,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis46'] = [
   },
   {
     "ref": "창세기 46:34",
-    "trans": "",
+    "trans": "당신들은 말하소서. '당신의 종들은 우리 어릴 때부터 지금까지 가축의 사람들이었습니다, 우리도 우리 조상들도.' 당신들이 고센 땅에 거주하도록. 양 떼의 모든 목자는 이집트에 가증한 것이기 때문입니다.\"",
     "words": [
       {
         "g": "וַאֲמַרְתֶּם"
