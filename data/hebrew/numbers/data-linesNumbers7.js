@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   {
     "ref": "민수기 7:1",
-    "trans": "",
+    "trans": "그리고 모세가 성막 세우기를 마친 날에 일어났다. 그리고 그가 그것에 기름을 붓고 그것과 그것의 모든 기구들과 제단과 그것의 모든 기구들을 거룩하게 하였다. 그리고 그가 그것들에 기름을 붓고 그것들을 거룩하게 하였다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -58,7 +58,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:2",
-    "trans": "",
+    "trans": "그리고 이스라엘의 족장들, 그들 조상의 집의 머리들이 가까이 드렸다. 그들은 지파들의 족장들이요, 그들은 계수된 자들 위에 서 있는 자들이었다",
     "words": [
       {
         "g": "וַיַּקְרִיבוּ"
@@ -101,7 +101,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:3",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 예물을 여호와 앞에 가져왔다. 덮개 있는 수레 여섯과 소 열둘이니, 족장 둘에 수레 하나, 하나에 소 한 마리였다. 그리고 그들이 그것들을 성막 앞에 가까이 드렸다",
     "words": [
       {
         "g": "וַיָּבִיאוּ"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:4",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:5",
-    "trans": "",
+    "trans": "\"그들에게서 취하라. 그리고 그것들이 회막의 섬김을 섬기는 데 쓰이리라. 그리고 너는 그것들을 레위인들에게, 각 사람에게 그의 섬김에 따라 주라.\"",
     "words": [
       {
         "g": "קַח"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:6",
-    "trans": "",
+    "trans": "그리고 모세가 수레들과 소들을 취하여 그것들을 레위인들에게 주었다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:7",
-    "trans": "",
+    "trans": "수레 둘과 소 넷을 그가 게르손의 아들들에게 그들의 섬김에 따라 주었다",
     "words": [
       {
         "g": "אֵת"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:8",
-    "trans": "",
+    "trans": "그리고 수레 넷과 소 여덟을 그가 므라리의 아들들에게 그들의 섬김에 따라, 제사장 아론의 아들 이다말의 손 아래 주었다",
     "words": [
       {
         "g": "וְאֵת"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:9",
-    "trans": "",
+    "trans": "그러나 고핫의 아들들에게는 그가 주지 않았다. 거룩한 것의 섬김이 그들 위에 있으니, 어깨로 그들이 메었기 때문이다",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:10",
-    "trans": "",
+    "trans": "그리고 족장들이 제단에 기름 부어진 날에 제단의 봉헌(하누카)을 가까이 드렸다. 그리고 족장들이 그들의 예물을 제단 앞에 가까이 드렸다",
     "words": [
       {
         "g": "וַיַּקְרִיבוּ"
@@ -427,7 +427,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:11",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하셨다. \"족장 하나가 하루에, 족장 하나가 하루에 그들의 예물을 제단의 봉헌을 위하여 가까이 드리라.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -473,7 +473,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:12",
-    "trans": "",
+    "trans": "그리고 첫째 날에 그의 예물을 가까이 드린 자는 유다 지파의 암미나답의 아들 나손이었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:13",
-    "trans": "",
+    "trans": "그리고 그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "וְקָרְבָּנוֹ"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:14",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:15",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:16",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:17",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 암미나답의 아들 나손의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -695,7 +695,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:18",
-    "trans": "",
+    "trans": "둘째 날에 잇사갈의 족장 수알의 아들 느다넬이 가까이 드렸다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -723,7 +723,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:19",
-    "trans": "",
+    "trans": "그가 그의 예물을 가까이 드렸다. 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "הִקְרִב"
@@ -790,7 +790,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:20",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -815,7 +815,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:21",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -846,7 +846,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:22",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -862,7 +862,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:23",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 수알의 아들 느다넬의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:24",
-    "trans": "",
+    "trans": "셋째 날에는 스불론의 아들들의 족장 헬론의 아들 엘리압이었다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -942,7 +942,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:25",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -1006,7 +1006,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:26",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -1031,7 +1031,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:27",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -1062,7 +1062,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:28",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -1078,7 +1078,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:29",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 헬론의 아들 엘리압의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -1130,7 +1130,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:30",
-    "trans": "",
+    "trans": "넷째 날에는 르우벤의 아들들의 족장 스데울의 아들 엘리술이었다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -1158,7 +1158,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:31",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -1222,7 +1222,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:32",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -1247,7 +1247,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:33",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -1278,7 +1278,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:34",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -1294,7 +1294,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:35",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 스데울의 아들 엘리술의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -1346,7 +1346,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:36",
-    "trans": "",
+    "trans": "다섯째 날에는 시므온의 아들들의 족장 수리삿대의 아들 슬루미엘이었다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -1374,7 +1374,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:37",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -1438,7 +1438,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:38",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -1463,7 +1463,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:39",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -1494,7 +1494,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:40",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -1510,7 +1510,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:41",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 수리삿대의 아들 슬루미엘의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -1562,7 +1562,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:42",
-    "trans": "",
+    "trans": "여섯째 날에는 갓의 아들들의 족장 드우엘의 아들 엘리아삽이었다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -1590,7 +1590,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:43",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -1654,7 +1654,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:44",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -1679,7 +1679,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:45",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -1710,7 +1710,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:46",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -1726,7 +1726,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:47",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 드우엘의 아들 엘리아삽의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -1778,7 +1778,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:48",
-    "trans": "",
+    "trans": "일곱째 날에는 에브라임의 아들들의 족장 암미훗의 아들 엘리사마이었다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -1806,7 +1806,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:49",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -1870,7 +1870,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:50",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -1895,7 +1895,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:51",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -1926,7 +1926,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:52",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -1942,7 +1942,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:53",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 암미훗의 아들 엘리사마의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -1994,7 +1994,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:54",
-    "trans": "",
+    "trans": "여덟째 날에는 므낫세의 아들들의 족장 브다술의 아들 가말리엘이었다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -2022,7 +2022,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:55",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -2086,7 +2086,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:56",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -2111,7 +2111,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:57",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -2142,7 +2142,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:58",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -2158,7 +2158,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:59",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 브다술의 아들 가말리엘의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -2213,7 +2213,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:60",
-    "trans": "",
+    "trans": "아홉째 날에는 베냐민의 아들들의 족장 기드오니의 아들 아비단이었다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -2241,7 +2241,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:61",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -2305,7 +2305,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:62",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -2330,7 +2330,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:63",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -2361,7 +2361,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:64",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -2377,7 +2377,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:65",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 기드오니의 아들 아비단의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -2429,7 +2429,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:66",
-    "trans": "",
+    "trans": "열째 날에는 단의 아들들의 족장 암미삿대의 아들 아히에셀이었다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -2457,7 +2457,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:67",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -2521,7 +2521,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:68",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -2546,7 +2546,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:69",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -2577,7 +2577,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:70",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -2593,7 +2593,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:71",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 암미삿대의 아들 아히에셀의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -2645,7 +2645,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:72",
-    "trans": "",
+    "trans": "열한째 날에는 아셀의 아들들의 족장 오그란의 아들 바기엘이었다",
     "words": [
       {
         "g": "בְּיוֹם"
@@ -2679,7 +2679,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:73",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -2743,7 +2743,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:74",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -2768,7 +2768,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:75",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -2799,7 +2799,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:76",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -2815,7 +2815,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:77",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 오그란의 아들 바기엘의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -2867,7 +2867,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:78",
-    "trans": "",
+    "trans": "열두째 날에는 납달리의 아들들의 족장 에난의 아들 아히라이었다",
     "words": [
       {
         "g": "בְּיוֹם"
@@ -2901,7 +2901,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:79",
-    "trans": "",
+    "trans": "그의 예물은 은 접시 하나, 그것의 무게는 백삼십 (세겔), 은 대접 하나는 거룩함의 세겔로 칠십 세겔, 그 둘 다 기름 섞인 고운 가루로 소제를 위하여 가득하였다",
     "words": [
       {
         "g": "קָרְבָּנוֹ"
@@ -2965,7 +2965,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:80",
-    "trans": "",
+    "trans": "금 숟가락 하나는 십 (세겔)이니, 향으로 가득하였다",
     "words": [
       {
         "g": "כַּף"
@@ -2990,7 +2990,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:81",
-    "trans": "",
+    "trans": "소 떼의 아들인 수송아지 하나, 숫양 하나, 일 년 된(그의 해의 아들인) 어린 숫양 하나는 번제로,",
     "words": [
       {
         "g": "פַּר"
@@ -3021,7 +3021,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:82",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나는 속죄제로,",
     "words": [
       {
         "g": "שְׂעִיר־עִזִּים"
@@ -3037,7 +3037,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:83",
-    "trans": "",
+    "trans": "그리고 화목제의 제물로는 소 둘, 숫양 다섯, 숫염소 다섯, 일 년 된 어린 숫양 다섯이었다. 이것이 에난의 아들 아히라의 예물이었다",
     "words": [
       {
         "g": "וּלְזֶבַח"
@@ -3089,7 +3089,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:84",
-    "trans": "",
+    "trans": "이것이 제단에 기름 부어진 날에 이스라엘의 족장들에게서 (드려진) 제단의 봉헌이다. 은 접시 열둘, 은 대접 열둘, 금 숟가락 열둘이다",
     "words": [
       {
         "g": "זֹאת"
@@ -3156,7 +3156,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:85",
-    "trans": "",
+    "trans": "은 접시 하나는 백삼십 (세겔), 대접 하나는 칠십 (세겔), 기구들의 모든 은은 거룩함의 세겔로 이천사백 (세겔)이다",
     "words": [
       {
         "g": "שְׁלֹשִׁים"
@@ -3208,7 +3208,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:86",
-    "trans": "",
+    "trans": "향으로 가득한 금 숟가락 열둘, 숟가락 하나는 거룩함의 세겔로 십 (세겔), 십 (세겔)이니, 숟가락들의 모든 금은 백이십 (세겔)이다",
     "words": [
       {
         "g": "כַּפּוֹת"
@@ -3257,7 +3257,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:87",
-    "trans": "",
+    "trans": "번제를 위한 모든 소는 수송아지 열둘, 숫양 열둘, 일 년 된 어린 숫양 열둘과 그것들의 소제요, 속죄제로 염소들의 숫염소 열둘이다",
     "words": [
       {
         "g": "כָּל־הַבָּקָר"
@@ -3315,7 +3315,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:88",
-    "trans": "",
+    "trans": "그리고 화목제의 제물의 모든 소는 수송아지 스물넷, 숫양 예순, 숫염소 예순, 일 년 된 어린 숫양 예순이다. 이것이 그것에 기름 부어진 후에 제단의 봉헌이다",
     "words": [
       {
         "g": "וְכֹל"
@@ -3382,7 +3382,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers7'] = [
   },
   {
     "ref": "민수기 7:89",
-    "trans": "",
+    "trans": "그리고 모세가 그와 말하려고 회막에 들어갈 때에, 그가 증거의 궤 위에 있는 속죄소(카포레트) 위에서, 두 그룹 사이에서 그에게 말씀하시는 음성을 들었다. 그리고 그가 그에게 말씀하셨다",
     "words": [
       {
         "g": "וּבְבֹא"

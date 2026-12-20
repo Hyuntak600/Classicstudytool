@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   {
     "ref": "민수기 6:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하고 그들에게 말하라. '남자나 여자가 여호와께 자신을 구별하려고(레하지르) 나실인(나지르)의 서원을 특별히 서원하면,",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:3",
-    "trans": "",
+    "trans": "포도주와 독주에서 그는 자신을 구별하라. 포도주의 식초와 독주의 식초를 그는 마시지 말고, 포도의 어떤 즙도 그는 마시지 말고, 생포도와 마른 포도를 그는 먹지 말라.",
     "words": [
       {
         "g": "מִיַּיִן"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:4",
-    "trans": "",
+    "trans": "그의 구별(네제르)의 모든 날들 동안 포도나무에서 만들어지는 모든 것, 씨에서부터 껍질까지 그는 먹지 말라.",
     "words": [
       {
         "g": "כֹּל"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:5",
-    "trans": "",
+    "trans": "그의 구별의 서원의 모든 날들 동안 삭도(타아르)가 그의 머리 위로 지나가지 말라. 그가 여호와께 자신을 구별하는 날들이 차기까지 그는 거룩하리라. 그는 그의 머리털을 풀어 자라게 하라.",
     "words": [
       {
         "g": "כָּל־יְמֵי"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:6",
-    "trans": "",
+    "trans": "그가 여호와께 자신을 구별하는 모든 날들 동안 그는 죽은 생명(시체)에게 가지 말라.",
     "words": [
       {
         "g": "כָּל־יְמֵי"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:7",
-    "trans": "",
+    "trans": "그의 아버지와 그의 어머니와 그의 형제와 그의 누이를 위하여, 그들이 죽을 때에 그는 그들 때문에 부정하게 되지 말라. 그의 하나님의 구별(관, 네제르)이 그의 머리 위에 있기 때문이다.",
     "words": [
       {
         "g": "לְאָבִיו"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:8",
-    "trans": "",
+    "trans": "그의 구별의 모든 날들 동안 그는 여호와께 거룩하다.",
     "words": [
       {
         "g": "כֹּל"
@@ -323,7 +323,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:9",
-    "trans": "",
+    "trans": "그리고 만일 어떤 죽는 자가 그의 곁에서 갑자기, 순식간에 죽어서 그가 그의 구별의 머리를 부정하게 하면, 그는 그의 정결의 날에 그의 머리를 밀라. 일곱째 날에 그는 그것을 밀라.",
     "words": [
       {
         "g": "וְכִי־יָמוּת"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:10",
-    "trans": "",
+    "trans": "그리고 여덟째 날에 그는 산비둘기 둘이나 비둘기의 새끼 둘을 제사장에게, 회막 입구로 가져오라.",
     "words": [
       {
         "g": "וּבַיּוֹם"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:11",
-    "trans": "",
+    "trans": "그리고 제사장은 하나를 속죄제로, 하나를 번제로 드리고(행하고), 그가 (죽은) 생명 때문에 죄지은 것에 대하여 그를 위하여 속죄하라. 그리고 그는 그날에 그의 머리를 거룩하게 하라.",
     "words": [
       {
         "g": "וְעָשָׂה"
@@ -473,7 +473,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:12",
-    "trans": "",
+    "trans": "그리고 그는 그의 구별의 날들을 여호와께 (다시) 구별하고, 일 년 된 어린 숫양을 죄책제(아샴)로 가져오라. 그리고 처음 날들은 떨어지리라(무효가 되리라). 그의 구별이 부정하게 되었기 때문이다.",
     "words": [
       {
         "g": "וְהִזִּיר"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:13",
-    "trans": "",
+    "trans": "그리고 이것이 나실인의 가르침이다. 그의 구별의 날들이 차는 날에 그는 그를 회막 입구로 데려오라(나아오라).",
     "words": [
       {
         "g": "וְזֹאת"
@@ -565,7 +565,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:14",
-    "trans": "",
+    "trans": "그리고 그는 그의 예물을 여호와께 가까이 드리라. 일 년 된 흠 없는 어린 숫양 하나를 번제로, 일 년 된 흠 없는 어린 암양 하나를 속죄제로, 흠 없는 숫양 하나를 화목제로,",
     "words": [
       {
         "g": "וְהִקְרִיב"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:15",
-    "trans": "",
+    "trans": "그리고 무교병 한 광주리, 기름 섞인 고운 가루 과자들과 기름 바른 무교 전병들과 그것들의 소제와 그것들의 전제들을 (드리라).",
     "words": [
       {
         "g": "וְסַל"
@@ -663,7 +663,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:16",
-    "trans": "",
+    "trans": "그리고 제사장은 여호와 앞에 가까이 드리고, 그의 속죄제와 그의 번제를 드리라(행하라).",
     "words": [
       {
         "g": "וְהִקְרִיב"
@@ -691,7 +691,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:17",
-    "trans": "",
+    "trans": "그리고 그 숫양을 그는 무교병 광주리와 함께 여호와께 화목제의 제물로 드리고, 제사장은 그것의 소제와 그것의 전제를 드리라.",
     "words": [
       {
         "g": "וְאֶת־הָאַיִל"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:18",
-    "trans": "",
+    "trans": "그리고 나실인은 회막 입구에서 그의 구별의 머리를 밀고, 그의 구별의 머리털을 취하여 화목제의 제물 아래에 있는 불 위에 두라.",
     "words": [
       {
         "g": "וְגִלַּח"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:19",
-    "trans": "",
+    "trans": "그리고 제사장은 그 숫양에서 삶은 앞다리와 광주리에서 무교 과자 하나와 무교 전병 하나를 취하여, 나실인이 그의 구별(의 머리)을 민 후에 나실인의 손바닥들 위에 두라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -850,7 +850,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:20",
-    "trans": "",
+    "trans": "그리고 제사장은 그것들을 여호와 앞에서 흔드는 제물로 흔들라. 그것은 흔드는 가슴과 들어 올리는 넓적다리와 함께 제사장에게 거룩한 것이다. 그리고 그 후에 나실인은 포도주를 마실 수 있다.",
     "words": [
       {
         "g": "וְהֵנִיף"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:21",
-    "trans": "",
+    "trans": "이것이 서원하는 나실인의 가르침, 그의 구별에 대한 여호와께 그의 예물의 (가르침)이다, 그의 손이 미치는 것 외에. 그가 서원하는 그의 서원대로 그렇게 그는 그의 구별의 가르침에 따라 행하라.'\"",
     "words": [
       {
         "g": "זֹאת"
@@ -981,7 +981,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:22",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -1000,7 +1000,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:23",
-    "trans": "",
+    "trans": "\"아론과 그의 아들들에게 말하여 말하라. '이렇게 너희는 이스라엘의 아들들을 축복하라, 그들에게 말하면서(아모르).",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -1037,7 +1037,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:24",
-    "trans": "",
+    "trans": "여호와께서 너에게 복 주시고 너를 지키시기를.",
     "words": [
       {
         "g": "יְבָרֶכְךָ"
@@ -1053,7 +1053,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:25",
-    "trans": "",
+    "trans": "여호와께서 그의 얼굴을 너에게 비추시고 너에게 은혜 베푸시기를(비훈네카).",
     "words": [
       {
         "g": "יָאֵר"
@@ -1075,7 +1075,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:26",
-    "trans": "",
+    "trans": "여호와께서 그의 얼굴을 너에게 드시고 너에게 평화(샬롬)를 두시기를.'",
     "words": [
       {
         "g": "יִשָּׂא"
@@ -1103,7 +1103,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers6'] = [
   },
   {
     "ref": "민수기 6:27",
-    "trans": "",
+    "trans": "그리고 그들이 나의 이름을 이스라엘의 아들들 위에 두면, 나, 내가 그들에게 복 주리라.\"",
     "words": [
       {
         "g": "וְשָׂמוּ"

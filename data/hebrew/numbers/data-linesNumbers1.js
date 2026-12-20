@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   {
     "ref": "민수기 1:1",
-    "trans": "",
+    "trans": "그리고 여호와가 시내 광야에서, 회막에서, 그들이 이집트 땅에서 나온 둘째 해 둘째 달 첫째 날에 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -58,7 +58,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들의 온 회중의 머리(수)를 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 모든 남자를 그들의 머리 수(굴골레트)대로 들라(세라).",
     "words": [
       {
         "g": "שְׂאוּ"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:3",
-    "trans": "",
+    "trans": "스무 살과 그 이상, 이스라엘에서 군대(차바)에 나가는 모든 자를 너와 아론은 그들의 군대들대로 계수하라(파카드).",
     "words": [
       {
         "g": "מִבֶּן"
@@ -141,7 +141,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:4",
-    "trans": "",
+    "trans": "그리고 너희와 함께 지파마다 사람이, 사람이 있으리라. 그는 각각 그의 조상들의 집의 머리인 사람이다.",
     "words": [
       {
         "g": "וְאִתְּכֶם"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:5",
-    "trans": "",
+    "trans": "그리고 이것들이 너희와 함께 설 사람들의 이름들이다. 르우벤에게는 스데울의 아들 엘리술,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:6",
-    "trans": "",
+    "trans": "시므온에게는 수리삿대의 아들 슬루미엘,",
     "words": [
       {
         "g": "לְשִׁמְעוֹן"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:7",
-    "trans": "",
+    "trans": "유다에게는 암미나답의 아들 나손,",
     "words": [
       {
         "g": "לִיהוּדָה"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:8",
-    "trans": "",
+    "trans": "잇사갈에게는 수알의 아들 느다넬,",
     "words": [
       {
         "g": "לְיִשָּׂשכָר"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:9",
-    "trans": "",
+    "trans": "스불론에게는 헬론의 아들 엘리압,",
     "words": [
       {
         "g": "לִזְבוּלֻן"
@@ -273,7 +273,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:10",
-    "trans": "",
+    "trans": "요셉의 아들들에게는, 에브라임에게는 암미훗의 아들 엘리사마, 므낫세에게는 브다술의 아들 가말리엘,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -304,7 +304,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:11",
-    "trans": "",
+    "trans": "베냐민에게는 기드오니의 아들 아비단,",
     "words": [
       {
         "g": "לְבִנְיָמִן"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:12",
-    "trans": "",
+    "trans": "단에게는 암미삿대의 아들 아히에셀,",
     "words": [
       {
         "g": "לְדָן"
@@ -336,7 +336,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:13",
-    "trans": "",
+    "trans": "아셀에게는 오그란의 아들 바기엘,",
     "words": [
       {
         "g": "לְאָשֵׁר"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:14",
-    "trans": "",
+    "trans": "갓에게는 드우엘의 아들 엘리아삽,",
     "words": [
       {
         "g": "לְגָד"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:15",
-    "trans": "",
+    "trans": "납달리에게는 에난의 아들 아히라.\"",
     "words": [
       {
         "g": "לְנַפְתָּלִי"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:16",
-    "trans": "",
+    "trans": "이들이 회중의 부름받은 자들, 그들 조상들의 지파들의 족장들(느시임)이다. 그들은 이스라엘의 천천의 머리들이다.",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:17",
-    "trans": "",
+    "trans": "그리고 모세와 아론이 이름들로 지명된 이 사람들을 취하였다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:18",
-    "trans": "",
+    "trans": "그리고 온 회중을 그들이 둘째 달 첫째 날에 모았다. 그리고 그들이 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상을 그들의 머리 수대로 혈통을 신고하였다(히트얄레두),",
     "words": [
       {
         "g": "וְאֵת"
@@ -513,7 +513,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:19",
-    "trans": "",
+    "trans": "여호와께서 모세에게 명령하신 대로. 그리고 그가 시내 광야에서 그들을 계수하였다",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -541,7 +541,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:20",
-    "trans": "",
+    "trans": "그리고 이스라엘의 맏아들 르우벤의 아들들, 그들의 낳은 계보(톨레도트)는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 그들의 머리 수대로, 모든 남자, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -605,7 +605,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:21",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 르우벤 지파에 사만 육천오백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -636,7 +636,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:22",
-    "trans": "",
+    "trans": "시므온의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 그의 계수된 자들은 이름들의 수대로, 그들의 머리 수대로, 모든 남자, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:23",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 시므온 지파에 오만 구천삼백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -728,7 +728,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:24",
-    "trans": "",
+    "trans": "갓의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -780,7 +780,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:25",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 갓 지파에 사만 오천육백오십이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:26",
-    "trans": "",
+    "trans": "유다의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:27",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 유다 지파에 칠만 사천육백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -897,7 +897,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:28",
-    "trans": "",
+    "trans": "잇사갈의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -949,7 +949,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:29",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 잇사갈 지파에 오만 사천사백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -980,7 +980,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:30",
-    "trans": "",
+    "trans": "스불론의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1032,7 +1032,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:31",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 스불론 지파에 오만 칠천사백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -1063,7 +1063,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:32",
-    "trans": "",
+    "trans": "요셉의 아들들에게, 에브라임의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1121,7 +1121,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:33",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 에브라임 지파에 사만 오백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -1149,7 +1149,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:34",
-    "trans": "",
+    "trans": "므낫세의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1201,7 +1201,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:35",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 므낫세 지파에 삼만 이천이백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -1229,7 +1229,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:36",
-    "trans": "",
+    "trans": "베냐민의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1281,7 +1281,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:37",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 베냐민 지파에 삼만 오천사백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -1312,7 +1312,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:38",
-    "trans": "",
+    "trans": "단의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1364,7 +1364,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:39",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 단 지파에 육만 이천칠백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -1395,7 +1395,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:40",
-    "trans": "",
+    "trans": "아셀의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1447,7 +1447,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:41",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 아셀 지파에 사만 일천오백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -1478,7 +1478,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:42",
-    "trans": "",
+    "trans": "납달리의 아들들에게, 그들의 낳은 계보는 그들의 가족들대로, 그들 조상의 집대로, 이름들의 수대로, 스무 살과 그 이상, 군대에 나가는 모든 자였다,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1530,7 +1530,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:43",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 납달리 지파에 오만 삼천사백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -1561,7 +1561,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:44",
-    "trans": "",
+    "trans": "이들이 모세와 아론과 이스라엘의 족장들 열두 사람이 계수한 계수된 자들이다. 그들은 각각 그의 조상들의 집에 하나씩이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1610,7 +1610,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:45",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들의 모든 계수된 자들은 그들 조상의 집대로, 스무 살과 그 이상, 이스라엘에서 군대에 나가는 모든 자였다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -1653,7 +1653,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:46",
-    "trans": "",
+    "trans": "그리고 모든 계수된 자들은 육십만 삼천오백오십이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -1687,7 +1687,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:47",
-    "trans": "",
+    "trans": "그러나 레위인들은 그들 조상들의 지파대로 그들 가운데서 계수되지 않았다",
     "words": [
       {
         "g": "וְהַלְוִיִּם"
@@ -1712,7 +1712,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:48",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -1731,7 +1731,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:49",
-    "trans": "",
+    "trans": "\"오직 레위 지파는 너는 계수하지 말고, 그들의 머리(수)를 이스라엘의 아들들 가운데서 들지 말라.",
     "words": [
       {
         "g": "אַךְ"
@@ -1771,7 +1771,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:50",
-    "trans": "",
+    "trans": "그리고 너는 레위인들을 증거의 성막과 그것의 모든 기구들과 그것에 속한 모든 것 위에 세우라(맡기라). 그들이 성막과 그것의 모든 기구들을 메고, 그들이 그것을 섬기고, 성막 둘레에 그들이 진을 치라.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -1832,7 +1832,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:51",
-    "trans": "",
+    "trans": "그리고 성막이 떠날 때에는 레위인들이 그것을 내리고, 성막이 진을 칠 때에는 레위인들이 그것을 세우라. 그리고 가까이 오는 외인(자르)은 죽임을 당하리라.",
     "words": [
       {
         "g": "וּבִנְסֹעַ"
@@ -1878,7 +1878,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:52",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들은 각 사람이 그의 진 곁에, 각 사람이 그의 기(데겔) 곁에, 그들의 군대들대로 진을 치라.",
     "words": [
       {
         "g": "וְחָנוּ"
@@ -1909,7 +1909,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:53",
-    "trans": "",
+    "trans": "그리고 레위인들은 증거의 성막 둘레에 진을 쳐서, 이스라엘의 아들들의 회중 위에 진노(케체프)가 있지 않게 하라. 그리고 레위인들은 증거의 성막의 지킬 것을 지키라.\"",
     "words": [
       {
         "g": "וְהַלְוִיִּם"
@@ -1961,7 +1961,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers1'] = [
   },
   {
     "ref": "민수기 1:54",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 여호와께서 모세에게 명령하신 모든 것대로 행하였다. 그렇게 그들이 행하였다",
     "words": [
       {
         "g": "וַיַּעֲשׂוּ"
