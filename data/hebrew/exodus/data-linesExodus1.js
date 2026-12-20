@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   {
     "ref": "출애굽기 1:1",
-    "trans": "",
+    "trans": "그리고 이것들이 이집트로 들어온 이스라엘의 아들들의 이름들이다. 야곱과 함께 각 사람과 그의 집이 들어왔다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:2",
-    "trans": "",
+    "trans": "르우벤, 시므온, 레위, 그리고 유다",
     "words": [
       {
         "g": "רְאוּבֵן"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:3",
-    "trans": "",
+    "trans": "잇사갈, 스불론, 그리고 베냐민",
     "words": [
       {
         "g": "יִשָּׂשכָר"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:4",
-    "trans": "",
+    "trans": "단과 납달리, 갓과 아셀",
     "words": [
       {
         "g": "דָּן"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:5",
-    "trans": "",
+    "trans": "그리고 야곱의 허벅지에서 나온 모든 생명(네페쉬)이 칠십 생명이었다. 그리고 요셉은 이집트에 있었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:6",
-    "trans": "",
+    "trans": "그리고 요셉과 그의 모든 형제들과 그 세대 전부가 죽었다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:7",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들은 열매 맺고 우글거리고 많아지고 매우 매우 강해졌다. 그리고 땅이 그들로 채워졌다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:8",
-    "trans": "",
+    "trans": "그리고 요셉을 알지 못하는 새 왕이 이집트 위에 일어났다",
     "words": [
       {
         "g": "וַיָּקָם"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:9",
-    "trans": "",
+    "trans": "그리고 그가 그의 백성에게 말하였다. \"보라, 이스라엘의 아들들의 백성이 우리보다 많고 강하다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:10",
-    "trans": "",
+    "trans": "자, 우리가 그에 대하여 지혜롭게 하자, 그가 많아지지 않도록. 그리고 전쟁이 일어날(만날) 때에 그도 우리를 미워하는 자들에게 더해져서 우리와 싸우고 그 땅에서 올라갈까 한다.\"",
     "words": [
       {
         "g": "הָבָה"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:11",
-    "trans": "",
+    "trans": "그리고 그들이 그 위에 부역의 감독들을 두었으니, 그들의 짐들로 그를 괴롭게 하려 함이었다. 그리고 그가 바로를 위하여 창고 성읍들, 비돔과 라암셋을 건축하였다",
     "words": [
       {
         "g": "וַיָּשִׂימוּ"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:12",
-    "trans": "",
+    "trans": "그리고 그들이 그를 괴롭게 할수록 그만큼 그가 많아지고 그만큼 그가 퍼져 나갔다. 그리고 그들이 이스라엘의 아들들 앞에서 혐오를 느꼈다(두려워하였다)",
     "words": [
       {
         "g": "וְכַאֲשֶׁר"
@@ -387,7 +387,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:13",
-    "trans": "",
+    "trans": "그리고 이집트가 이스라엘의 아들들을 혹독하게 부렸다",
     "words": [
       {
         "g": "וַיַּעֲבִדוּ"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:14",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 생명들을 쓰게 하였다, 진흙과 벽돌들에서의 힘든 일로, 그리고 들에서의 모든 일로. 그들이 그들에게 시킨 그들의 모든 일은 혹독하였다",
     "words": [
       {
         "g": "וַיְמָרְרוּ"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:15",
-    "trans": "",
+    "trans": "그리고 이집트 왕이 히브리 산파들에게 말하였으니, 그 하나의 이름은 십브라이고 둘째의 이름은 부아였다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:16",
-    "trans": "",
+    "trans": "그리고 그가 말하였다. \"너희가 히브리 여인들을 해산하게 할 때에 두 돌(해산대) 위를 보라. 만일 그것이 아들이면 너희는 그를 죽이라. 그리고 만일 그것이 딸이면 그녀는 살아도 된다.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -541,7 +541,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:17",
-    "trans": "",
+    "trans": "그리고 산파들이 하나님을 두려워하였다. 그리고 이집트 왕이 그녀들에게 말한 대로 행하지 않았다. 그리고 그녀들이 아이들을 살렸다",
     "words": [
       {
         "g": "וַתִּירֶאןָ"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:18",
-    "trans": "",
+    "trans": "그리고 이집트 왕이 산파들을 불러 그녀들에게 말하였다. \"어찌하여 너희가 이 일을 행하여 아이들을 살렸느냐?\"",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -624,7 +624,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:19",
-    "trans": "",
+    "trans": "그리고 산파들이 바로에게 말하였다. \"히브리 여인들은 이집트 여인들 같지 않기 때문입니다. 그녀들은 생기가 있어서, 산파가 그녀들에게 들어가기 전에 낳았습니다.\"",
     "words": [
       {
         "g": "וַתֹּאמַרְןָ"
@@ -676,7 +676,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:20",
-    "trans": "",
+    "trans": "그리고 하나님이 산파들에게 잘해 주셨다. 그리고 백성이 많아지고 매우 강해졌다",
     "words": [
       {
         "g": "וַיֵּיטֶב"
@@ -704,7 +704,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:21",
-    "trans": "",
+    "trans": "그리고 산파들이 하나님을 두려워하였기 때문에, 그가 그녀들에게 집들을 만들어 주셨다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -732,7 +732,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus1'] = [
   },
   {
     "ref": "출애굽기 1:22",
-    "trans": "",
+    "trans": "그리고 바로가 그의 모든 백성에게 명령하여 말하였다. \"태어나는 모든 아들은 너희가 나일 강으로 던지라. 그리고 모든 딸은 너희가 살리라.\"",
     "words": [
       {
         "g": "וַיְצַו"
