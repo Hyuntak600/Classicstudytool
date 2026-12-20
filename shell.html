@@ -16159,7 +16159,7 @@ function multiChips(ta, list) {
 }
 function lzhExtra(box, w) {
   var rd = fillTa(box, 'reading'), sh = fillTa(box, 'shift'), role = fillTa(box, 'role'), fn = box.querySelector('.sj-pf[data-f="func"]');
-  if (rd) { rd.placeholder = w && w.pinyin ? '' : 'huà · 말씀 화'; }
+  if (rd) { rd.placeholder = w && w.pinyin ? '' : ((window.UI_LANG || 'ko') === 'ko' ? 'huà · 말씀 화' : 'huà'); }   // 훈음(한국어 읽기) 예시는 한국어 화면에서만
   if (sh) sh.placeholder = SJ_tt('예: 명사 → 동사');
   if (role) multiChips(role, LZH_ROLES);
   if (fn) {
