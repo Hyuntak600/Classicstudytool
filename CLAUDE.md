@@ -94,7 +94,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
   - **라이선스:** SBLGNT(SBL & Faithlife)와 OSHB의 현재 이용 조건을 **직접 확인**하고 `about.html`에 출처·조건을 정확히 적는다. 확인 전에 추측으로 적지 않는다.
 - **화면 문구 번역 ✓(2026-12-15)**: ko·en·zh-Hans·zh-Hant·es·pt·ru·de·fr·it. shell.html 문구는 한국어 그대로 두고, `sj-i18n-boot`(머리)가 `?lang=` → `localStorage.uiLang` → 브라우저 언어 순으로 고른 뒤 `i18n/<언어>.js` 를 읽고, `sj-i18n-js`(끝)가 그려진 글자를 사전으로 바꾼다(원문·번역·해설 칸은 안 건드림). 메뉴 ⋯ 맨 위에 언어 선택. **UI 문구를 새로 넣거나 바꾸면** `node scripts/i18n_harvest.mjs`(→ `i18n/keys.json`) → 빠진 키를 `i18n/<언어>.json` 9개에 채움 → `node scripts/i18n_build.mjs`(→ `.js`, 자리표시 `{n}` 검사) → 셋 다 커밋. 숫자 뒤에 붙는 조각(" words")은 서양어에서 앞 공백, 순수 단위("개")는 빈 문자열.
 - **정책 페이지·표지 설명 번역**: about·privacy·contact·terms·refund·security 는 배포 때 `build_public.mjs` 가 `/<언어폴더>/about.html` 등으로 번역판을 만든다(문단 단위 사전 `i18n/pages/<언어>.json`, 없으면 앱 사전). **정책 페이지 문구를 바꾸면** `node scripts/i18n_harvest_pages.mjs`(→ `i18n/keys-pages.json`·`keys-covers.json`) → 바뀐 문단을 `i18n/pages/<언어>.json` 9개에 채움. 빌드가 한국어가 남은 페이지를 경고한다. 표지 설명(`img/covers/covers.js` 의 작품명·그림 제목·화가·연대·소장처)은 앱 사전 `i18n/<언어>.json` 에 넣는다 — **표지를 새로 넣으면** 같은 스크립트로 `keys-covers.json` 을 다시 만들고 빠진 것을 채운다. 언어 폴더: zh-Hans→`zh`, zh-Hant→`zh-hant`, 나머지는 코드 그대로(`build_seo_pages.mjs`·`build_public.mjs`·shell.html `PDIR` 이 같아야 함).
-- 한국어 용어: "성경 히브리어"(성서 아님). 중국어 고전 문어는 "한자문어", 언어 칸 큰 이름은 한자 "漢字文語". 단 한국 갈래만 "한국 한문"(韓國漢文) — '한국 한자문어'는 과하다(운영자, 2026-12-16).
+- 한국어 용어: "성경 히브리어"(성서 아님). 중국어 고전 문어는 한국어로 "한문"(운영자, 2026-12-21: 한자문어 → 한문), 언어 칸 큰 이름은 번체 "漢文"(운영자, 2026-12-21: 漢字文語 → 漢文). 하위 갈래는 "한문(문언문)"·"한문(백화문)", 한국 갈래는 "한국 한문"(韓國漢文).
 - 다국어 URL 분리: `/ko/`(기본), `/en/`, `/es/`, `/pt/`, `/ja/`, `/de/`. UI 문구와 해설 언어를 분리하고 `hreflang`을 단다. 해설 데이터는 언어별로 따로 생성(번역본은 정확성 검수 표시).
 
 ### 3단계 — 시각화 & 바이럴

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   {
     "ref": "창세기 35:1",
-    "trans": "",
+    "trans": "그리고 하나님이 야곱에게 말씀하셨다. \"일어나 벧엘로 올라가 거기에 거주하라. 그리고 거기서 네가 너의 형 에서의 얼굴 앞에서 도망할 때에 너에게 나타난 하나님(엘)께 제단을 만들라.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -58,7 +58,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:2",
-    "trans": "",
+    "trans": "그리고 야곱이 그의 집과 그와 함께 있는 모든 자에게 말하였다. \"너희 가운데 있는 이방의 신들을 치우라. 그리고 스스로 정결하게 하고 너희 겉옷을 바꾸라.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -107,7 +107,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:3",
-    "trans": "",
+    "trans": "그리고 일어나 벧엘로 올라가자. 그리고 내가 거기서 나의 괴로움의 날에 나에게 대답하시고 내가 간 길에서 나와 함께 계셨던 하나님(엘)께 제단을 만들리라.\"",
     "words": [
       {
         "g": "וְנָקוּמָה"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:4",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 손에 있는 모든 이방의 신들과 그들의 귀에 있는 고리들을 야곱에게 주었다. 그리고 야곱이 그것들을 세겜 곁에 있는 상수리나무 아래에 묻었다",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -217,7 +217,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:5",
-    "trans": "",
+    "trans": "그리고 그들이 떠났다. 그리고 하나님의 두려움(공포)이 그들의 둘레에 있는 성읍들 위에 있었다. 그리고 그들이 야곱의 아들들의 뒤를 쫓지 않았다",
     "words": [
       {
         "g": "וַיִּסָּעוּ"
@@ -260,7 +260,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:6",
-    "trans": "",
+    "trans": "그리고 야곱이 가나안 땅에 있는 루스, 곧 벧엘에 왔다, 그와 그와 함께 있는 모든 백성이",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:7",
-    "trans": "",
+    "trans": "그리고 그가 거기서 제단을 쌓고 그 곳을 엘벧엘(벧엘의 하나님)이라 불렀다. 거기서 그가 그의 형의 얼굴 앞에서 도망할 때에 하나님이 그에게 드러나셨기 때문이다",
     "words": [
       {
         "g": "וַיִּבֶן"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:8",
-    "trans": "",
+    "trans": "그리고 리브가의 유모 드보라가 죽었다. 그리고 그녀가 벧엘 아래, 상수리나무 아래에 장사되었다. 그리고 그가 그것의 이름을 알론바굿(울음의 상수리나무)이라 불렀다",
     "words": [
       {
         "g": "וַתָּמָת"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:9",
-    "trans": "",
+    "trans": "그리고 하나님이 야곱이 밧단아람에서 올 때에 다시 그에게 나타나 그에게 복을 주셨다",
     "words": [
       {
         "g": "וַיֵּרָא"
@@ -432,7 +432,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:10",
-    "trans": "",
+    "trans": "그리고 하나님이 그에게 말씀하셨다. \"너의 이름은 야곱이다. 다시는 너의 이름이 야곱이라 불리지 않으리라, 오직 이스라엘이 너의 이름이 되리라.\" 그리고 그가 그의 이름을 이스라엘이라 부르셨다",
     "words": [
       {
         "g": "וַיֹּאמֶר־לוֹ"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:11",
-    "trans": "",
+    "trans": "그리고 하나님이 그에게 말씀하셨다. \"나는 전능한 하나님(엘 샤다이)이다. 열매 맺고 많아지라. 민족과 민족들의 모임이 너에게서 있으리라. 그리고 왕들이 너의 허리에서 나오리라.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:12",
-    "trans": "",
+    "trans": "그리고 내가 아브라함과 이삭에게 준 땅을 너에게 주리라. 그리고 너의 뒤의 너의 씨에게 그 땅을 주리라.\"",
     "words": [
       {
         "g": "וְאֶת־הָאָרֶץ"
@@ -579,7 +579,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:13",
-    "trans": "",
+    "trans": "그리고 하나님이 그와 말씀하신 곳에서 그 위로부터 올라가셨다",
     "words": [
       {
         "g": "וַיַּעַל"
@@ -604,7 +604,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:14",
-    "trans": "",
+    "trans": "그리고 야곱이 그가 그와 말씀하신 곳에 기둥, 돌기둥을 세웠다. 그리고 그 위에 전제(부어 드리는 제물)를 붓고 그 위에 기름을 부었다",
     "words": [
       {
         "g": "וַיַּצֵּב"
@@ -653,7 +653,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:15",
-    "trans": "",
+    "trans": "그리고 야곱이 하나님이 거기서 그와 말씀하신 그 곳의 이름을 벧엘이라 불렀다",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -690,7 +690,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:16",
-    "trans": "",
+    "trans": "그리고 그들이 벧엘에서 떠났다. 그리고 에브랏에 가기까지 아직 땅의 얼마 거리가 있을 때에, 라헬이 낳았다. 그리고 그녀의 낳음이 어려웠다",
     "words": [
       {
         "g": "וַיִּסְעוּ"
@@ -730,7 +730,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:17",
-    "trans": "",
+    "trans": "그리고 그녀의 낳음이 어려울 때에, 산파가 그녀에게 말하였다. \"두려워하지 말라, 이것도 너에게 아들이기 때문이다.\"",
     "words": [
       {
         "g": "וַיְהִי"
@@ -767,7 +767,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:18",
-    "trans": "",
+    "trans": "그리고 그녀의 목숨이 나갈 때에, 그녀가 죽었기 때문에, 그녀가 그의 이름을 베노니(나의 슬픔의 아들)라 불렀다. 그리고 그의 아버지는 그를 베냐민(오른손의 아들)이라 불렀다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -807,7 +807,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:19",
-    "trans": "",
+    "trans": "그리고 라헬이 죽어 에브랏, 곧 베들레헴의 길에 장사되었다",
     "words": [
       {
         "g": "וַתָּמָת"
@@ -838,7 +838,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:20",
-    "trans": "",
+    "trans": "그리고 야곱이 그녀의 무덤 위에 기둥을 세웠다. 그것이 오늘까지 라헬의 무덤의 기둥이다",
     "words": [
       {
         "g": "וַיַּצֵּב"
@@ -869,7 +869,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:21",
-    "trans": "",
+    "trans": "그리고 이스라엘이 떠나 그의 장막을 믹달에델(양 떼의 망대) 너머에 쳤다",
     "words": [
       {
         "g": "וַיִּסַּע"
@@ -894,7 +894,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:22",
-    "trans": "",
+    "trans": "그리고 이스라엘이 그 땅에 거할 때에 르우벤이 가서 그의 아버지의 첩 빌하와 함께 누웠다. 그리고 이스라엘이 들었다. 그리고 야곱의 아들들은 열둘이었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -952,7 +952,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:23",
-    "trans": "",
+    "trans": "레아의 아들들: 야곱의 맏아들 르우벤과 시므온과 레위와 유다와 잇사갈과 스불론",
     "words": [
       {
         "g": "בְּנֵי"
@@ -989,7 +989,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:24",
-    "trans": "",
+    "trans": "라헬의 아들들: 요셉과 베냐민",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1008,7 +1008,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:25",
-    "trans": "",
+    "trans": "그리고 라헬의 여종 빌하의 아들들: 단과 납달리",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1033,7 +1033,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:26",
-    "trans": "",
+    "trans": "그리고 레아의 여종 실바의 아들들: 갓과 아셀. 이들이 밧단아람에서 그에게 태어난 야곱의 아들들이다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:27",
-    "trans": "",
+    "trans": "그리고 야곱이 그의 아버지 이삭에게로, 마므레, 기럇아르바, 곧 아브라함과 이삭이 거기서 나그네로 머문 헤브론으로 왔다",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -1122,7 +1122,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:28",
-    "trans": "",
+    "trans": "그리고 이삭의 날들은 백 년과 팔십 년이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -1150,7 +1150,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis35'] = [
   },
   {
     "ref": "창세기 35:29",
-    "trans": "",
+    "trans": "그리고 이삭이 숨이 다하여 죽었다. 그리고 그가 그의 백성들에게로 모여졌다, 늙고 날들로 만족하여. 그리고 그의 아들들 에서와 야곱이 그를 장사하였다",
     "words": [
       {
         "g": "וַיִּגְוַע"

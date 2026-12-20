@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   {
     "ref": "창세기 25:1",
-    "trans": "",
+    "trans": "그리고 아브라함이 다시 아내를 취하였다. 그리고 그녀의 이름은 그두라였다",
     "words": [
       {
         "g": "וַיֹּסֶף"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:2",
-    "trans": "",
+    "trans": "그리고 그녀가 그에게 시므란과 욕산과 므단과 미디안과 이스박과 수아를 낳았다",
     "words": [
       {
         "g": "וַתֵּלֶד"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:3",
-    "trans": "",
+    "trans": "그리고 욕산은 스바와 드단을 낳았다. 그리고 드단의 아들들은 앗수르 족속과 르두시 족속과 르움미 족속이었다",
     "words": [
       {
         "g": "וְיָקְשָׁן"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:4",
-    "trans": "",
+    "trans": "그리고 미디안의 아들들은 에바와 에벨과 하녹과 아비다와 엘다아였다. 이들 모두가 그두라의 아들들이다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:5",
-    "trans": "",
+    "trans": "그리고 아브라함이 그에게 있는 모든 것을 이삭에게 주었다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -152,7 +152,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:6",
-    "trans": "",
+    "trans": "그리고 아브라함에게 있는 첩들의 아들들에게는 아브라함이 선물들을 주었다. 그리고 그가 아직 살아 있을 때에 그들을 그의 아들 이삭에게서 떠나 동쪽으로, 동방 땅으로 보내었다",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -207,7 +207,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:7",
-    "trans": "",
+    "trans": "그리고 이것들이 아브라함이 산 생애의 해들의 날들이다, 백 년과 칠십 년과 오 년",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -247,7 +247,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:8",
-    "trans": "",
+    "trans": "그리고 아브라함이 숨이 다하여 좋은 백발에, 늙고 만족하여 죽었다. 그리고 그의 백성들에게로 모여졌다",
     "words": [
       {
         "g": "וַיִּגְוַע"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:9",
-    "trans": "",
+    "trans": "그리고 그의 아들들 이삭과 이스마엘이 그를 마므레 앞, 헷 사람 소할의 아들 에브론의 밭에 있는 막벨라 굴에 장사하였다",
     "words": [
       {
         "g": "וַיִּקְבְּרוּ"
@@ -330,7 +330,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:10",
-    "trans": "",
+    "trans": "아브라함이 헷의 아들들에게서 산 그 밭에, 거기에 아브라함과 그의 아내 사라가 장사되었다",
     "words": [
       {
         "g": "הַשָּׂדֶה"
@@ -367,7 +367,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:11",
-    "trans": "",
+    "trans": "그리고 아브라함의 죽음 후에 하나님이 그의 아들 이삭에게 복을 주셨다. 그리고 이삭이 브엘라해로이 곁에 거주하였다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:12",
-    "trans": "",
+    "trans": "그리고 이것들이 사라의 여종 이집트 여자 하갈이 아브라함에게 낳은 아브라함의 아들 이스마엘의 내력이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -453,7 +453,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:13",
-    "trans": "",
+    "trans": "그리고 이것들이 이스마엘의 아들들의 이름들이다, 그들의 이름들대로, 그들의 내력대로. 이스마엘의 맏아들 느바욧과 게달과 앗브엘과 밉삼과",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:14",
-    "trans": "",
+    "trans": "미스마와 두마와 맛사와",
     "words": [
       {
         "g": "וּמִשְׁמָע"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:15",
-    "trans": "",
+    "trans": "하닷과 데마와 여둘과 나비스와 게드마",
     "words": [
       {
         "g": "חֲדַד"
@@ -534,7 +534,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:16",
-    "trans": "",
+    "trans": "이들이 이스마엘의 아들들이요, 이것들이 그들의 이름들이다, 그들의 마을들과 그들의 진영들대로. 그들의 족속들대로 열두 족장이다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -574,7 +574,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:17",
-    "trans": "",
+    "trans": "그리고 이것들이 이스마엘의 생애의 해들이다, 백 년과 삼십 년과 칠 년. 그리고 그가 숨이 다하여 죽었다. 그리고 그의 백성들에게로 모여졌다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -623,7 +623,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:18",
-    "trans": "",
+    "trans": "그리고 그들이 하윌라에서부터 이집트 앞에 있는 술까지, 앗수르로 가는 쪽으로 거주하였다. 그의 모든 형제들의 얼굴 앞에(맞은편에) 그가 떨어졌다(자리 잡았다)",
     "words": [
       {
         "g": "וַיִּשְׁכְּנוּ"
@@ -663,7 +663,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:19",
-    "trans": "",
+    "trans": "그리고 이것들이 아브라함의 아들 이삭의 내력이다. 아브라함이 이삭을 낳았다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -691,7 +691,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:20",
-    "trans": "",
+    "trans": "그리고 이삭이 밧단아람의 아람 사람 브두엘의 딸, 아람 사람 라반의 누이 리브가를 자기에게 아내로 취할 때에 사십 년의 아들이었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -743,7 +743,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:21",
-    "trans": "",
+    "trans": "그리고 이삭이 그의 아내를 위하여(앞에서) 여호와께 간구하였다, 그녀가 아이를 낳지 못하는 자였기 때문이다. 그리고 여호와께서 그에게 간구를 들으셨다. 그리고 그의 아내 리브가가 임신하였다",
     "words": [
       {
         "g": "וַיֶּעְתַּר"
@@ -792,7 +792,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:22",
-    "trans": "",
+    "trans": "그리고 아들들이 그녀 속에서 서로 부딪혔다. 그리고 그녀가 말하였다. \"만일 그렇다면, 어찌하여 이것이 나인가?\" 그리고 그녀가 여호와께 물으러 갔다",
     "words": [
       {
         "g": "וַיִּתְרֹצֲצוּ"
@@ -832,7 +832,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:23",
-    "trans": "",
+    "trans": "그리고 여호와께서 그녀에게 말씀하셨다. \"두 민족이 너의 배 속에 있고, 두 백성이 너의 내장에서 나뉘리라. 그리고 한 백성이 다른 백성보다 강하리라. 그리고 큰 자가 작은 자를 섬기리라.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -887,7 +887,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:24",
-    "trans": "",
+    "trans": "그리고 그녀의 날들이 낳기 위해 찼다. 그리고 보라, 쌍둥이가 그녀의 배 속에 있었다",
     "words": [
       {
         "g": "וַיִּמְלְאוּ"
@@ -912,7 +912,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:25",
-    "trans": "",
+    "trans": "그리고 첫째가 붉게 나왔다, 그의 온몸이 털 외투 같았다. 그리고 그들이 그의 이름을 에서라 불렀다",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -946,7 +946,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:26",
-    "trans": "",
+    "trans": "그리고 그 후에 그의 형제가 나왔다, 그의 손이 에서의 발꿈치(아케브)를 붙잡고. 그리고 그가 그의 이름을 야곱(야아코브)이라 불렀다. 그리고 이삭은 그녀가 그들을 낳을 때에 육십 년의 아들이었다",
     "words": [
       {
         "g": "וְאַחֲרֵי־כֵן"
@@ -998,7 +998,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:27",
-    "trans": "",
+    "trans": "그리고 그 소년들이 자랐다. 그리고 에서는 사냥을 아는 사람, 들의 사람이 되었고, 야곱은 온전한(조용한) 사람으로 장막들에 거하였다",
     "words": [
       {
         "g": "וַיִּגְדְּלוּ"
@@ -1047,7 +1047,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:28",
-    "trans": "",
+    "trans": "그리고 이삭이 에서를 사랑하였다, 사냥한 것이 그의 입에 있었기 때문이다. 그리고 리브가는 야곱을 사랑하고 있었다",
     "words": [
       {
         "g": "וַיֶּאֱהַב"
@@ -1078,7 +1078,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:29",
-    "trans": "",
+    "trans": "그리고 야곱이 죽을 끓였다. 그리고 에서가 들에서 왔다, 그리고 그는 지쳐 있었다",
     "words": [
       {
         "g": "וַיָּזֶד"
@@ -1109,7 +1109,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:30",
-    "trans": "",
+    "trans": "그리고 에서가 야곱에게 말하였다. \"제발 나에게 그 붉은 것, 이 붉은 것을 삼키게 하라. 내가 지쳤기 때문이다.\" 그러므로 그의 이름을 에돔(붉음)이라 불렀다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1158,7 +1158,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:31",
-    "trans": "",
+    "trans": "그리고 야곱이 말하였다. \"오늘 너의 장자권을 나에게 팔라.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1183,7 +1183,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:32",
-    "trans": "",
+    "trans": "그리고 에서가 말하였다. \"보라, 나는 죽으러 가고 있다. 그리고 이 장자권이 나에게 무슨 소용이냐?\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1217,7 +1217,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:33",
-    "trans": "",
+    "trans": "그리고 야곱이 말하였다. \"오늘 나에게 맹세하라.\" 그리고 그가 그에게 맹세하였다. 그리고 그의 장자권을 야곱에게 팔았다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1254,7 +1254,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis25'] = [
   },
   {
     "ref": "창세기 25:34",
-    "trans": "",
+    "trans": "그리고 야곱이 에서에게 빵과 팥죽을 주었다. 그리고 그가 먹고 마시고 일어나 갔다. 그리고 에서가 장자권을 업신여겼다",
     "words": [
       {
         "g": "וְיַעֲקֹב"

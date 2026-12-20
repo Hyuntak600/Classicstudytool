@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   {
     "ref": "창세기 49:1",
-    "trans": "",
+    "trans": "그리고 야곱이 그의 아들들을 불러 말하였다. \"모이라. 그리고 내가 너희에게 날들의 마지막에 너희를 만날 것을 알리리라.",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:2",
-    "trans": "",
+    "trans": "모여서 들으라, 야곱의 아들들아. 그리고 너희 아버지 이스라엘에게 들으라.",
     "words": [
       {
         "g": "הִקָּבְצוּ"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:3",
-    "trans": "",
+    "trans": "르우벤아, 너는 나의 맏아들, 나의 힘, 나의 기력의 처음이다. 높음의 넘침이요 강함의 넘침이다.",
     "words": [
       {
         "g": "רְאוּבֵן"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:4",
-    "trans": "",
+    "trans": "물처럼 끓어 넘치니(경솔하니) 너는 넘치지(뛰어나지) 못하리라. 네가 너의 아버지의 침상에 올라갔기 때문이다. 그 때에 네가 더럽혔다. 나의 잠자리에 그가 올라갔다.",
     "words": [
       {
         "g": "פַּחַז"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:5",
-    "trans": "",
+    "trans": "시므온과 레위는 형제이다. 폭력의 기구들이 그들의 칼(무기)이다.",
     "words": [
       {
         "g": "שִׁמְעוֹן"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:6",
-    "trans": "",
+    "trans": "그들의 모의에 나의 목숨이 들어가지 말기를. 그들의 모임에 나의 영광이 연합하지 말기를. 그들의 노로 그들이 사람을 죽였고, 그들의 뜻대로 그들이 소의 힘줄을 끊었기 때문이다.",
     "words": [
       {
         "g": "בְּסֹדָם"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:7",
-    "trans": "",
+    "trans": "그들의 노는 저주를 받을지어다, 그것이 강하기 때문이다. 그리고 그들의 분노도, 그것이 잔혹하기 때문이다. 내가 그들을 야곱 안에서 나누고 이스라엘 안에서 흩으리라.",
     "words": [
       {
         "g": "אָרוּר"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:8",
-    "trans": "",
+    "trans": "유다야, 너를 너의 형제들이 찬양하리라(요두카). 너의 손이 너의 원수들의 목덜미에 있으리라. 너의 아버지의 아들들이 너에게 엎드려 절하리라.",
     "words": [
       {
         "g": "יְהוּדָה"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:9",
-    "trans": "",
+    "trans": "어린 사자, 유다여. 찢은 것에서 내 아들아 네가 올라왔다. 그가 웅크리고 엎드렸으니 사자 같고 암사자 같다. 누가 그를 일으키겠느냐?",
     "words": [
       {
         "g": "גּוּר"
@@ -342,7 +342,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:10",
-    "trans": "",
+    "trans": "홀이 유다에게서 떠나지 않고, 다스리는 지팡이가 그의 발 사이에서 떠나지 않으리라, 실로가 올 때까지(또는: 그것이 속한 자가 올 때까지). 그리고 그에게 백성들의 순종이 있으리라.",
     "words": [
       {
         "g": "לֹא־יָסוּר"
@@ -385,7 +385,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:11",
-    "trans": "",
+    "trans": "그의 나귀를 포도나무에, 그의 암나귀의 새끼를 좋은 포도나무에 매며, 그가 그의 옷을 포도주에, 그의 겉옷을 포도의 피에 빨리라.",
     "words": [
       {
         "g": "אֹסְרִי"
@@ -425,7 +425,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:12",
-    "trans": "",
+    "trans": "눈은 포도주로 검붉고, 이는 젖으로 희리라.",
     "words": [
       {
         "g": "חַכְלִילִי"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:13",
-    "trans": "",
+    "trans": "스불론은 바다들의 해변에 거하리라. 그리고 그는 배들의 해변이 되리라. 그리고 그의 옆구리(경계)는 시돈까지 이르리라.",
     "words": [
       {
         "g": "זְבוּלֻן"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:14",
-    "trans": "",
+    "trans": "잇사갈은 뼈 튼튼한 나귀로, 두 우리(짐) 사이에 엎드려 있다.",
     "words": [
       {
         "g": "יִשָּׂשכָר"
@@ -506,7 +506,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:15",
-    "trans": "",
+    "trans": "그리고 그가 쉼이 좋고 땅이 즐거운 것을 보고, 그의 어깨를 기울여 짐을 지고 부역하는 종이 되었다.",
     "words": [
       {
         "g": "וַיַּרְא"
@@ -549,7 +549,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:16",
-    "trans": "",
+    "trans": "단은 그의 백성을 판단하리라(야딘), 이스라엘 지파들 가운데 하나처럼.",
     "words": [
       {
         "g": "דָּן"
@@ -574,7 +574,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:17",
-    "trans": "",
+    "trans": "단은 길 위의 뱀, 길가의 독사가 되리니, 말의 발꿈치를 물어 그 탄 자가 뒤로 떨어지리라.",
     "words": [
       {
         "g": "יְהִי־דָן"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:18",
-    "trans": "",
+    "trans": "당신의 구원을 내가 기다렸습니다, 여호와여.",
     "words": [
       {
         "g": "לִישׁוּעָתְךָ"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:19",
-    "trans": "",
+    "trans": "갓은, 군대(게두드)가 그를 치나(예구덴누), 그는 그들의 발꿈치를 치리라(야구드).",
     "words": [
       {
         "g": "גָּד"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:20",
-    "trans": "",
+    "trans": "아셀에게서는 그의 빵이 기름지리라. 그리고 그가 왕의 진미들을 내리라.",
     "words": [
       {
         "g": "מֵאָשֵׁר"
@@ -677,7 +677,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:21",
-    "trans": "",
+    "trans": "납달리는 놓인 암사슴이니, 아름다운 말들을 내리라.",
     "words": [
       {
         "g": "נַפְתָּלִי"
@@ -699,7 +699,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:22",
-    "trans": "",
+    "trans": "요셉은 열매 맺는 아들(가지), 샘 곁의 열매 맺는 아들이다. 딸들(가지들)이 담 위로 뻗었다.",
     "words": [
       {
         "g": "בֵּן"
@@ -733,7 +733,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:23",
-    "trans": "",
+    "trans": "그리고 활 쏘는 주인들(궁수들)이 그를 괴롭게 하고 쏘고 그를 미워하였다.",
     "words": [
       {
         "g": "וַיְמָרֲרֻהוּ"
@@ -755,7 +755,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:24",
-    "trans": "",
+    "trans": "그러나 그의 활이 굳건함 속에 머물렀고, 그의 손의 팔이 민첩하였으니, 야곱의 전능한 자의 손으로 말미암음이요, 거기서 목자, 이스라엘의 돌이 나왔다.",
     "words": [
       {
         "g": "וַתֵּשֶׁב"
@@ -801,7 +801,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:25",
-    "trans": "",
+    "trans": "너의 아버지의 하나님(엘)께로부터, 그가 너를 도우시리라. 그리고 전능자(샤다이)와 함께, 그가 너에게 복을 주시리라, 위로부터 하늘의 복들, 아래에 엎드린 깊음의 복들, 젖가슴(샤다임)과 태의 복들로.",
     "words": [
       {
         "g": "מֵאֵל"
@@ -856,7 +856,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:26",
-    "trans": "",
+    "trans": "너의 아버지의 복들이 나의 조상들(또는: 영원한 산들)의 복들보다 강하여 영원한 언덕들의 탐스러운 것까지 이르니, 그것들이 요셉의 머리 위에, 그의 형제들 가운데 구별된 자(나지르)의 정수리 위에 있으리라.",
     "words": [
       {
         "g": "בִּרְכֹת"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:27",
-    "trans": "",
+    "trans": "베냐민은 찢는 이리라, 아침에는 빼앗은 것을 먹고 저녁에는 노략물을 나누리라.\"",
     "words": [
       {
         "g": "בִּנְיָמִין"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:28",
-    "trans": "",
+    "trans": "이들 모두가 이스라엘의 열두 지파이다. 그리고 이것이 그들의 아버지가 그들에게 말하고 그들에게 복을 빈 것이니, 각 사람에게 그의 복대로 그가 그들에게 복을 빌었다",
     "words": [
       {
         "g": "כָּל־אֵלֶּה"
@@ -994,7 +994,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:29",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 명령하고 그들에게 말하였다. \"나는 나의 백성에게로 모여진다. 나를 나의 조상들에게로, 헷 사람 에브론의 밭에 있는 굴에 장사하라.",
     "words": [
       {
         "g": "וַיְצַו"
@@ -1046,7 +1046,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:30",
-    "trans": "",
+    "trans": "가나안 땅에 있는 마므레 앞, 막벨라 밭에 있는 굴, 아브라함이 헷 사람 에브론에게서 그 밭을 무덤의 소유지로 산 곳에.",
     "words": [
       {
         "g": "בַּמְּעָרָה"
@@ -1101,7 +1101,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:31",
-    "trans": "",
+    "trans": "거기에 그들이 아브라함과 그의 아내 사라를 장사하였고, 거기에 그들이 이삭과 그의 아내 리브가를 장사하였으며, 거기에 내가 레아를 장사하였다.",
     "words": [
       {
         "g": "שָׁמָּה"
@@ -1153,7 +1153,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:32",
-    "trans": "",
+    "trans": "그 밭과 그 안에 있는 굴의 구입은 헷의 아들들에게서였다.\"",
     "words": [
       {
         "g": "מִקְנֵה"
@@ -1178,7 +1178,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis49'] = [
   },
   {
     "ref": "창세기 49:33",
-    "trans": "",
+    "trans": "그리고 야곱이 그의 아들들에게 명령하기를 마쳤다. 그리고 그가 그의 발을 침상으로 모았다. 그리고 숨이 다하여 그의 백성들에게로 모여졌다",
     "words": [
       {
         "g": "וַיְכַל"
