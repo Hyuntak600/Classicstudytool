@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   {
     "ref": "창세기 6:1",
-    "trans": "",
+    "trans": "사람이 땅 위에 번성하기 시작할 때에 그들에게서 딸들이 나니",
     "words": [
       {
         "g": "וַיְהִי"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:2",
-    "trans": "",
+    "trans": "하나님의 아들들이 사람의 딸들의 아름다움을 보고 자기들이 좋아하는 모든 여자를 아내로 삼는지라",
     "words": [
       {
         "g": "וַיִּרְאוּ"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:3",
-    "trans": "",
+    "trans": "여호와께서 이르시되 나의 영이 영원히 사람과 함께 하지 아니하리니 이는 그들이 육신이 됨이라 그들의 날은 백이십 년이 되리라 하시니라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:4",
-    "trans": "",
+    "trans": "당시에 땅에는 네피림이 있었고 그 후에도 하나님의 아들들이 사람의 딸들에게로 들어와 자식을 낳았으니 그들은 고대에 명성이 있는 용사들이었더라",
     "words": [
       {
         "g": "הַנְּפִלִים"
@@ -202,7 +202,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:5",
-    "trans": "",
+    "trans": "여호와께서 사람의 죄악이 세상에 가득함과 그의 마음으로 생각하는 모든 계획이 항상 악할 뿐임을 보시고",
     "words": [
       {
         "g": "וַיַּרְא"
@@ -248,7 +248,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:6",
-    "trans": "",
+    "trans": "땅 위에 사람 지으셨음을 한탄하사 마음에 근심하시고",
     "words": [
       {
         "g": "וַיִּנָּחֶם"
@@ -276,7 +276,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:7",
-    "trans": "",
+    "trans": "이르시되 내가 창조한 사람을 내가 지면에서 쓸어버리되 사람으로부터 가축과 기는 것과 공중의 새까지 그리하리니 이는 내가 그것들을 지었음을 한탄함이니라 하시니라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:8",
-    "trans": "",
+    "trans": "그러나 노아는 여호와께 은혜를 입었더라",
     "words": [
       {
         "g": "וְנֹחַ"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:9",
-    "trans": "",
+    "trans": "이것이 노아의 족보니라 노아는 의인이요 당대에 완전한 자라 그는 하나님과 동행하였으며",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:10",
-    "trans": "",
+    "trans": "세 아들을 낳았으니 셈과 함과 야벳이라",
     "words": [
       {
         "g": "וַיּוֹלֶד"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:11",
-    "trans": "",
+    "trans": "그 때에 온 땅이 하나님 앞에 부패하여 포악함이 땅에 가득한지라",
     "words": [
       {
         "g": "וַתִּשָּׁחֵת"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:12",
-    "trans": "",
+    "trans": "하나님이 보신즉 땅이 부패하였으니 이는 땅에서 모든 혈육 있는 자가 그 행위가 부패함이었더라",
     "words": [
       {
         "g": "וַיַּרְא"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:13",
-    "trans": "",
+    "trans": "하나님이 노아에게 이르시되 모든 혈육 있는 자의 끝날이 내 앞에 이르렀으니 이는 그들로 말미암아 포악함이 땅에 가득하므로 내가 그들을 땅과 함께 멸하리라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -535,7 +535,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:14",
-    "trans": "",
+    "trans": "너는 고페르 나무로 너를 위하여 방주를 만들되 그 안에 칸들을 막고 역청을 그 안팎에 칠하라",
     "words": [
       {
         "g": "עֲשֵׂה"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:15",
-    "trans": "",
+    "trans": "그 방주는 이렇게 만들지니 길이는 삼백 규빗, 너비는 오십 규빗, 높이는 삼십 규빗이며",
     "words": [
       {
         "g": "וְזֶה"
@@ -630,7 +630,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:16",
-    "trans": "",
+    "trans": "거기에 창을 내되 위에서부터 한 규빗에 끝내고 그 문은 옆으로 내고 위 칸과 가운데 칸과 아래 칸으로 할지니라",
     "words": [
       {
         "g": "צֹהַר"
@@ -679,7 +679,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:17",
-    "trans": "",
+    "trans": "내가 홍수를 땅에 일으켜 무릇 생명의 기운이 있는 모든 육체를 천하에서 멸하리니 땅에 있는 것이 다 죽으리라",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:18",
-    "trans": "",
+    "trans": "그러나 너와는 내가 내 언약을 세우리니 너는 네 아들들과 네 아내와 네 며느리들과 함께 그 방주로 들어가고",
     "words": [
       {
         "g": "וַהֲקִמֹתִי"
@@ -771,7 +771,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:19",
-    "trans": "",
+    "trans": "혈육 있는 모든 생물을 너는 각기 암수 한 쌍씩 방주로 이끌어 들여 너와 함께 생명을 보존하게 하되",
     "words": [
       {
         "g": "וּמִכָּל־הָחַי"
@@ -811,7 +811,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:20",
-    "trans": "",
+    "trans": "새가 그 종류대로, 가축이 그 종류대로, 땅에 기는 모든 것이 그 종류대로 각기 둘씩 네게로 나아오리니 그 생명을 보존하게 하라",
     "words": [
       {
         "g": "מֵהָעוֹף"
@@ -857,7 +857,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:21",
-    "trans": "",
+    "trans": "너는 먹을 모든 양식을 네게로 가져다가 저축하라 이것이 너와 그들의 먹을 것이 되리라",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -897,7 +897,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis6'] = [
   },
   {
     "ref": "창세기 6:22",
-    "trans": "",
+    "trans": "노아가 그와 같이 하되 하나님이 자기에게 명하신 대로 다 준행하였더라",
     "words": [
       {
         "g": "וַיַּעַשׂ"

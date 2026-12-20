@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   {
     "ref": "창세기 8:1",
-    "trans": "",
+    "trans": "하나님이 노아와 그와 함께 방주에 있는 모든 들짐승과 가축을 기억하사 하나님이 바람을 땅 위에 불게 하시매 물이 줄어들었고",
     "words": [
       {
         "g": "וַיִּזְכֹּר"
@@ -55,7 +55,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:2",
-    "trans": "",
+    "trans": "깊음의 샘과 하늘의 창문이 닫히고 하늘에서 비가 그치매",
     "words": [
       {
         "g": "וַיִּסָּכְרוּ"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:3",
-    "trans": "",
+    "trans": "물이 땅에서 물러가고 점점 물러가서 백오십 일 후에 줄어들고",
     "words": [
       {
         "g": "וַיָּשֻׁבוּ"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:4",
-    "trans": "",
+    "trans": "일곱째 달 곧 그 달 열이렛날에 방주가 아라랏 산에 머물렀으며",
     "words": [
       {
         "g": "וַתָּנַח"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:5",
-    "trans": "",
+    "trans": "물이 점점 줄어들어 열째 달 곧 그 달 초하룻날에 산들의 봉우리가 보였더라",
     "words": [
       {
         "g": "וְהַמַּיִם"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:6",
-    "trans": "",
+    "trans": "사십 일을 지나서 노아가 그 방주에 낸 창문을 열고",
     "words": [
       {
         "g": "וַיְהִי"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:7",
-    "trans": "",
+    "trans": "까마귀를 내놓으매 까마귀가 물이 땅에서 마르기까지 날아 왕래하였더라",
     "words": [
       {
         "g": "וַיְשַׁלַּח"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:8",
-    "trans": "",
+    "trans": "그가 또 비둘기를 내놓아 지면에서 물이 줄어들었는지를 알고자 하매",
     "words": [
       {
         "g": "וַיְשַׁלַּח"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:9",
-    "trans": "",
+    "trans": "온 지면에 물이 있으므로 비둘기가 발 붙일 곳을 찾지 못하고 방주로 돌아와 그에게로 오는지라 그가 손을 내밀어 방주 안 자기에게로 받아들이고",
     "words": [
       {
         "g": "וְלֹא־מָצְאָה"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:10",
-    "trans": "",
+    "trans": "또 칠 일을 기다려 다시 비둘기를 방주에서 내놓으매",
     "words": [
       {
         "g": "וַיָּחֶל"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:11",
-    "trans": "",
+    "trans": "저녁때에 비둘기가 그에게로 돌아왔는데 그 입에 감람나무 새 잎사귀가 있는지라 이에 노아가 땅에 물이 줄어든 줄을 알았으며",
     "words": [
       {
         "g": "וַתָּבֹא"
@@ -461,7 +461,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:12",
-    "trans": "",
+    "trans": "또 칠 일을 기다려 비둘기를 내놓으매 다시는 그에게로 돌아오지 아니하였더라",
     "words": [
       {
         "g": "וַיִּיָּחֶל"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:13",
-    "trans": "",
+    "trans": "육백일 년 첫째 달 곧 그 달 초하룻날에 땅 위에서 물이 걷힌지라 노아가 방주 뚜껑을 제치고 본즉 지면에서 물이 걷혔더니",
     "words": [
       {
         "g": "וַיְהִי"
@@ -565,7 +565,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:14",
-    "trans": "",
+    "trans": "둘째 달 스무이렛날에 땅이 말랐더라",
     "words": [
       {
         "g": "וּבַחֹדֶשׁ"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:15",
-    "trans": "",
+    "trans": "하나님이 노아에게 말씀하여 이르시되",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:16",
-    "trans": "",
+    "trans": "너는 네 아내와 네 아들들과 네 며느리들과 함께 방주에서 나오고",
     "words": [
       {
         "g": "צֵא"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:17",
-    "trans": "",
+    "trans": "너와 함께 한 모든 혈육 있는 생물 곧 새와 가축과 땅에 기는 모든 것을 다 이끌어내라 이것들이 땅에서 생육하고 땅에서 번성하리라 하시매",
     "words": [
       {
         "g": "כָּל־הַחַיָּה"
@@ -695,7 +695,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:18",
-    "trans": "",
+    "trans": "노아가 그 아들들과 그의 아내와 그 며느리들과 함께 나왔고",
     "words": [
       {
         "g": "וַיֵּצֵא־נֹחַ"
@@ -717,7 +717,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:19",
-    "trans": "",
+    "trans": "땅 위의 동물 곧 모든 짐승과 모든 기는 것과 모든 새도 그 종류대로 방주에서 나왔더라",
     "words": [
       {
         "g": "כָּל־הַחַיָּה"
@@ -751,7 +751,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:20",
-    "trans": "",
+    "trans": "노아가 여호와를 위하여 제단을 쌓고 모든 정결한 짐승과 모든 정결한 새 중에서 제물을 취하여 번제로 제단에 드렸더니",
     "words": [
       {
         "g": "וַיִּבֶן"
@@ -800,7 +800,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:21",
-    "trans": "",
+    "trans": "여호와께서 그 향기를 받으시고 그 중심에 이르시되 내가 다시는 사람으로 말미암아 땅을 저주하지 아니하리니 이는 사람의 마음이 계획하는 바가 어려서부터 악함이라 내가 전에 행한 것 같이 모든 생물을 다시 멸하지 아니하리니",
     "words": [
       {
         "g": "וַיָּרַח"
@@ -882,7 +882,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis8'] = [
   },
   {
     "ref": "창세기 8:22",
-    "trans": "",
+    "trans": "땅이 있을 동안에는 심음과 거둠과 추위와 더위와 여름과 겨울과 낮과 밤이 쉬지 아니하리라",
     "words": [
       {
         "g": "עֹד"

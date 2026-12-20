@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   {
     "ref": "창세기 10:1",
-    "trans": "",
+    "trans": "노아의 아들 셈과 함과 야벳의 족보는 이러하니라 홍수 후에 그들이 아들들을 낳았으니",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:2",
-    "trans": "",
+    "trans": "야벳의 아들은 고멜과 마곡과 마대와 야완과 두발과 메섹과 디라스요",
     "words": [
       {
         "g": "בְּנֵי"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:3",
-    "trans": "",
+    "trans": "고멜의 아들은 아스그나스와 리밧과 도갈마요",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:4",
-    "trans": "",
+    "trans": "야완의 아들은 엘리사와 달시스와 깃딤과 도다님이라",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -124,7 +124,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:5",
-    "trans": "",
+    "trans": "이들로부터 여러 나라 백성으로 나뉘어서 각기 언어와 종족과 나라대로 바닷가의 땅에 머물렀더라",
     "words": [
       {
         "g": "מֵאֵלֶּה"
@@ -158,7 +158,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:6",
-    "trans": "",
+    "trans": "함의 아들은 구스와 미스라임과 붓과 가나안이요",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:7",
-    "trans": "",
+    "trans": "구스의 아들은 스바와 하윌라와 삽다와 라아마와 삽드가요 라아마의 아들은 스바와 드단이며",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -223,7 +223,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:8",
-    "trans": "",
+    "trans": "구스가 또 니므롯을 낳았으니 그는 세상에 첫 용사라",
     "words": [
       {
         "g": "וְכוּשׁ"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:9",
-    "trans": "",
+    "trans": "그가 여호와 앞에서 용감한 사냥꾼이 되었으므로 속담에 이르기를 아무는 여호와 앞에 니므롯 같이 용감한 사냥꾼이로다 하더라",
     "words": [
       {
         "g": "הוּא־הָיָה"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:10",
-    "trans": "",
+    "trans": "그의 나라는 시날 땅의 바벨과 에렉과 악갓과 갈레에서 시작되었으며",
     "words": [
       {
         "g": "וַתְּהִי"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:11",
-    "trans": "",
+    "trans": "그가 그 땅에서 앗수르로 나아가 니느웨와 르호보딜과 갈라와",
     "words": [
       {
         "g": "מִן־הָאָרֶץ"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:12",
-    "trans": "",
+    "trans": "및 니느웨와 갈라 사이의 레센을 건설하였으니 이는 큰 성읍이라",
     "words": [
       {
         "g": "וְאֶת־רֶסֶן"
@@ -393,7 +393,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:13",
-    "trans": "",
+    "trans": "미스라임은 루딤과 아나밈과 르하빔과 납두힘과",
     "words": [
       {
         "g": "וּמִצְרַיִם"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:14",
-    "trans": "",
+    "trans": "바드루심과 가슬루힘과 갑도림을 낳았더라 가슬루힘에게서 블레셋이 나왔더라",
     "words": [
       {
         "g": "וְאֶת־פַּתְרֻסִים"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:15",
-    "trans": "",
+    "trans": "가나안은 장자 시돈과 헷을 낳고",
     "words": [
       {
         "g": "וּכְנַעַן"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:16",
-    "trans": "",
+    "trans": "또 여부스 족속과 아모리 족속과 기르가스 족속과",
     "words": [
       {
         "g": "וְאֶת־הַיְבוּסִי"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:17",
-    "trans": "",
+    "trans": "히위 족속과 알가 족속과 신 족속과",
     "words": [
       {
         "g": "וְאֶת־הַחִוִּי"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:18",
-    "trans": "",
+    "trans": "아르왓 족속과 스말 족속과 하맛 족속을 낳았더니 이 후로 가나안 자손의 족속이 흩어져 나아갔더라",
     "words": [
       {
         "g": "וְאֶת־הָאַרְוָדִי"
@@ -531,7 +531,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:19",
-    "trans": "",
+    "trans": "가나안의 경계는 시돈에서부터 그랄을 지나 가사까지와 소돔과 고모라와 아드마와 스보임을 지나 라사까지였더라",
     "words": [
       {
         "g": "וַיְהִי"
@@ -577,7 +577,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:20",
-    "trans": "",
+    "trans": "이들은 함의 자손이라 각기 족속과 언어와 지방과 나라대로였더라",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:21",
-    "trans": "",
+    "trans": "셈은 에벨 온 자손의 조상이요 야벳의 형이라 그에게도 자녀가 출생하였으니",
     "words": [
       {
         "g": "וּלְשֵׁם"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:22",
-    "trans": "",
+    "trans": "셈의 아들은 엘람과 앗수르와 아르박삿과 룻과 아람이요",
     "words": [
       {
         "g": "בְּנֵי"
@@ -661,7 +661,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:23",
-    "trans": "",
+    "trans": "아람의 아들은 우스와 훌과 게델과 마스며",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:24",
-    "trans": "",
+    "trans": "아르박삿은 셀라를 낳고 셀라는 에벨을 낳았으며",
     "words": [
       {
         "g": "וְאַרְפַּכְשַׁד"
@@ -711,7 +711,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:25",
-    "trans": "",
+    "trans": "에벨은 두 아들을 낳고 하나의 이름을 벨렉이라 하였으니 그 때에 세상이 나뉘었음이요 벨렉의 아우의 이름은 욕단이며",
     "words": [
       {
         "g": "וּלְעֵבֶר"
@@ -760,7 +760,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:26",
-    "trans": "",
+    "trans": "욕단은 알모닷과 셀렙과 하살마웻과 예라와",
     "words": [
       {
         "g": "וְיָקְטָן"
@@ -785,7 +785,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:27",
-    "trans": "",
+    "trans": "하도람과 우살과 디글라와",
     "words": [
       {
         "g": "וְאֶת־הֲדוֹרָם"
@@ -801,7 +801,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:28",
-    "trans": "",
+    "trans": "오발과 아비마엘과 스바와",
     "words": [
       {
         "g": "וְאֶת־עוֹבָל"
@@ -817,7 +817,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:29",
-    "trans": "",
+    "trans": "오빌과 하윌라와 요밥을 낳았으니 이들은 다 욕단의 아들이며",
     "words": [
       {
         "g": "וְאֶת־אוֹפִר"
@@ -842,7 +842,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:30",
-    "trans": "",
+    "trans": "그들이 거주하는 곳은 메사에서부터 스발로 가는 길의 동쪽 산이었더라",
     "words": [
       {
         "g": "וַיְהִי"
@@ -870,7 +870,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:31",
-    "trans": "",
+    "trans": "이들은 셈의 자손이니 그 족속과 언어와 지방과 나라대로였더라",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -895,7 +895,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis10'] = [
   },
   {
     "ref": "창세기 10:32",
-    "trans": "",
+    "trans": "이들은 그 백성들의 족보에 따르면 노아 자손의 족속들이요 홍수 후에 이들에게서 그 땅의 백성들이 나뉘었더라",
     "words": [
       {
         "g": "אֵלֶּה"
