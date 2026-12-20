@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   {
     "ref": "신명기 22:1",
-    "trans": "",
+    "trans": "너는 너의 형제의 소나 그의 양이 쫓겨나 (헤매는) 것을 보고 그것들에게서 너를 숨기지 말라. 너는 그것들을 너의 형제에게 돌려주고 돌려주라",
     "words": [
       {
         "g": "לֹא־תִרְאֶה"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:2",
-    "trans": "",
+    "trans": "그리고 만일 너의 형제가 너에게 가깝지 않거나 네가 그를 알지 못하면, 너는 그것을 너의 집 가운데로 모아들이라. 그리고 그것이 너의 형제가 그것을 찾기까지 너와 함께 있으리라. 그리고 너는 그것을 그에게 돌려주라",
     "words": [
       {
         "g": "וְאִם־לֹא"
@@ -101,7 +101,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:3",
-    "trans": "",
+    "trans": "그리고 그렇게 너는 그의 나귀에게 행하고, 그렇게 너는 그의 옷에게 행하고, 그렇게 너는 그에게서 잃어버린, 네가 찾은 너의 형제의 모든 잃어버린 것에 행하라. 너는 (너를) 숨길 수 없다",
     "words": [
       {
         "g": "וְכֵן"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:4",
-    "trans": "",
+    "trans": "너는 너의 형제의 나귀나 그의 소가 길에 쓰러져 있는 것을 보고 그것들에게서 너를 숨기지 말라. 너는 그와 함께 일으키고 일으키라",
     "words": [
       {
         "g": "לֹא־תִרְאֶה"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:5",
-    "trans": "",
+    "trans": "남자의 기구(옷)가 여자 위에 있지 말고, 남자는 여자의 옷(심라)을 입지 말라. 이것들을 행하는 모든 자는 여호와 너의 하나님께 가증한 것이기 때문이다",
     "words": [
       {
         "g": "לֹא־יִהְיֶה"
@@ -245,7 +245,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:6",
-    "trans": "",
+    "trans": "만일 새의 둥지가 길에서, 어떤 나무에서나 땅 위에서 너의 앞에 마주쳐서(이카레), 새끼들이나 알들이 있고 어미가 새끼들 위에나 알들 위에 앉아 있으면, 너는 어미를 새끼들과 함께 취하지 말라",
     "words": [
       {
         "g": "כִּי"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:7",
-    "trans": "",
+    "trans": "너는 어미를 보내고 보내라. 그리고 새끼들은 너는 너를 위하여 취할 수 있다, 너에게 좋고 네가 날들을 길게 하도록",
     "words": [
       {
         "g": "שַׁלֵּחַ"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:8",
-    "trans": "",
+    "trans": "네가 새 집을 지을 때에, 너는 너의 지붕에 난간(마아케)을 만들라, 떨어지는 자가 그것에서 떨어져 네가 너의 집에 피(의 죄)를 두지 않도록",
     "words": [
       {
         "g": "כִּי"
@@ -392,7 +392,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:9",
-    "trans": "",
+    "trans": "너는 너의 포도원에 두 종류(킬아임)를 뿌리지 말라, 네가 뿌릴 씨의 가득함과 포도원의 소산이 거룩하게(몰수되게) 되지 않도록",
     "words": [
       {
         "g": "לֹא־תִזְרַע"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:10",
-    "trans": "",
+    "trans": "너는 소와 나귀를 함께 (멍에 메워) 갈지 말라",
     "words": [
       {
         "g": "לֹא־תַחֲרֹשׁ"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:11",
-    "trans": "",
+    "trans": "너는 양털과 아마가 함께 섞인 것(샤아트네즈)을 입지 말라",
     "words": [
       {
         "g": "לֹא"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:12",
-    "trans": "",
+    "trans": "술들(그딜림)을 너는 너를 위하여, 네가 그것으로 너를 덮는 너의 덮개(크수트)의 네 귀퉁이 위에 만들라",
     "words": [
       {
         "g": "גְּדִלִים"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:13",
-    "trans": "",
+    "trans": "만일 사람이 아내를 취하여 그녀에게 들어간 후에 그녀를 미워하여,",
     "words": [
       {
         "g": "כִּי־יִקַּח"
@@ -523,7 +523,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:14",
-    "trans": "",
+    "trans": "그리고 그녀에게 말들의 구실들(알릴로트)을 두고 그녀에 대하여 나쁜 이름을 내어 '내가 이 여자를 취하여 그녀에게 가까이 갔으나 그녀에게서 처녀의 표(베툴림)를 찾지 못하였다' 말하면,",
     "words": [
       {
         "g": "וְשָׂם"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:15",
-    "trans": "",
+    "trans": "그 소녀의 아버지와 그녀의 어머니는 그 소녀의 처녀의 표를 취하여 성문에서 그 성읍의 장로들에게로 내어 오라",
     "words": [
       {
         "g": "וְלָקַח"
@@ -618,7 +618,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:16",
-    "trans": "",
+    "trans": "그리고 그 소녀의 아버지는 장로들에게 말하라. '나의 딸을 내가 이 사람에게 아내로 주었는데, 그가 그녀를 미워합니다.",
     "words": [
       {
         "g": "וְאָמַר"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:17",
-    "trans": "",
+    "trans": "그리고 보라, 그가 말들의 구실들을 두어 \"내가 너의 딸에게서 처녀의 표를 찾지 못하였다\" 말합니다. 그러나 이것들이 나의 딸의 처녀의 표입니다.' 그리고 그들은 그 성읍의 장로들 앞에 그 옷(심라)을 펴라",
     "words": [
       {
         "g": "וְהִנֵּה־הוּא"
@@ -710,7 +710,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:18",
-    "trans": "",
+    "trans": "그리고 그 성읍의 장로들은 그 사람을 취하여 그를 징계하라",
     "words": [
       {
         "g": "וְלָקְחוּ"
@@ -735,7 +735,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:19",
-    "trans": "",
+    "trans": "그리고 그들은 그에게 은 백 (세겔)을 벌금으로 물리고, 그것을 그 소녀의 아버지에게 주라. 그가 이스라엘의 처녀에 대하여 나쁜 이름을 내었기 때문이다. 그리고 그녀는 그에게 아내가 되리라. 그는 그의 모든 날들 동안 그녀를 보낼 수 없다",
     "words": [
       {
         "g": "וְעָנְשׁוּ"
@@ -799,7 +799,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:20",
-    "trans": "",
+    "trans": "그러나 만일 이 일이 참이어서 그 소녀에게서 처녀의 표가 발견되지 않았으면,",
     "words": [
       {
         "g": "וְאִם־אֱמֶת"
@@ -827,7 +827,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:21",
-    "trans": "",
+    "trans": "그들은 그 소녀를 그녀의 아버지의 집 입구로 끌어내라. 그리고 그녀의 성읍의 사람들이 그녀를 돌들로 쳐서 그녀가 죽게 하라. 그녀가 그녀의 아버지의 집에서 음행하여 이스라엘에서 어리석은 일(느발라)을 행하였기 때문이다. 그리고 너는 악을 너의 가운데서 태워 없애라",
     "words": [
       {
         "g": "וְהוֹצִיאוּ"
@@ -888,7 +888,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:22",
-    "trans": "",
+    "trans": "만일 남편 있는(바알에게 속한) 여자와 누운 남자가 발견되면, 그들 둘 다, 여자와 누운 남자와 여자가 죽으리라. 그리고 너는 악을 이스라엘에서 태워 없애라",
     "words": [
       {
         "g": "כִּי־יִמָּצֵא"
@@ -937,7 +937,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:23",
-    "trans": "",
+    "trans": "만일 남자에게 약혼한 처녀인 소녀가 있는데, 어떤 남자가 성읍에서 그녀를 발견하여 그녀와 누우면,",
     "words": [
       {
         "g": "כִּי"
@@ -977,7 +977,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:24",
-    "trans": "",
+    "trans": "너희는 그들 둘을 그 성읍의 성문으로 끌어내어 그들을 돌들로 쳐서 그들이 죽게 하라. 그 소녀는 그녀가 성읍에 있으면서 부르짖지 않았기 때문이요, 그 남자는 그가 그의 이웃의 아내를 낮추었기 때문이다. 그리고 너는 악을 너의 가운데서 태워 없애라",
     "words": [
       {
         "g": "וְהוֹצֵאתֶם"
@@ -1050,7 +1050,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:25",
-    "trans": "",
+    "trans": "그러나 만일 들에서 그 남자가 약혼한 소녀를 발견하고, 그 남자가 그녀를 강하게 붙잡아(헤헤직) 그녀와 누우면, 그녀와 누운 남자만 죽으리라",
     "words": [
       {
         "g": "וְאִם־בַּשָּׂדֶה"
@@ -1099,7 +1099,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:26",
-    "trans": "",
+    "trans": "그리고 그 소녀에게는 너는 아무 일도 행하지 말라. 그 소녀에게는 죽음의 죄가 없다. 사람이 그의 이웃에게 맞서 일어나 그의 생명을 죽이는 것처럼, 이 일도 그러하기 때문이다",
     "words": [
       {
         "g": "ולנער"
@@ -1157,7 +1157,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:27",
-    "trans": "",
+    "trans": "그가 들에서 그녀를 발견하였기 때문이다. 약혼한 소녀가 부르짖었으나 그녀를 구원할 자가 없었다",
     "words": [
       {
         "g": "כִּי"
@@ -1191,7 +1191,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:28",
-    "trans": "",
+    "trans": "만일 남자가 약혼하지 않은 처녀인 소녀를 발견하여 그녀를 붙잡아 그녀와 눕고, 그들이 발견되면,",
     "words": [
       {
         "g": "כִּי־יִמְצָא"
@@ -1228,7 +1228,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy22'] = [
   },
   {
     "ref": "신명기 22:29",
-    "trans": "",
+    "trans": "그녀와 누운 남자는 그 소녀의 아버지에게 은 오십 (세겔)을 주라. 그리고 그녀는 그에게 아내가 되리라, 그가 그녀를 낮추었기 때문이다. 그는 그의 모든 날들 동안 그녀를 보낼 수 없다",
     "words": [
       {
         "g": "וְנָתַן"
