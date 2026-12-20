@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   {
     "ref": "신명기 10:1",
-    "trans": "",
+    "trans": "그때에 여호와께서 나에게 말씀하셨다. '너를 위하여 처음 것들 같은 돌판 둘을 다듬어 깎고 나에게로 산으로 올라오라. 그리고 너를 위하여 나무 궤를 만들라.",
     "words": [
       {
         "g": "בָּעֵת"
@@ -58,7 +58,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:2",
-    "trans": "",
+    "trans": "그리고 내가 그 판들 위에 네가 부순 처음 판들 위에 있던 말씀들을 쓰리라. 그리고 너는 그것들을 궤 안에 두라.'",
     "words": [
       {
         "g": "וְאֶכְתֹּב"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:3",
-    "trans": "",
+    "trans": "그리고 내가 싯딤 나무로 궤를 만들고, 처음 것들 같은 돌판 둘을 다듬어 깎고, 두 판을 나의 손에 들고 산으로 올라갔다",
     "words": [
       {
         "g": "וָאַעַשׂ"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:4",
-    "trans": "",
+    "trans": "그리고 그가 그 판들 위에 처음 기록대로, 총회의 날에 여호와께서 산에서 불 가운데서 너희에게 말씀하신 열 말씀을 쓰셨다. 그리고 여호와께서 그것들을 나에게 주셨다",
     "words": [
       {
         "g": "וַיִּכְתֹּב"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:5",
-    "trans": "",
+    "trans": "그리고 내가 돌이켜 산에서 내려와서 그 판들을 내가 만든 궤 안에 두었다. 그리고 그것들이 거기 있다, 여호와께서 나에게 명령하신 대로",
     "words": [
       {
         "g": "וָאֵפֶן"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:6",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 브에롯 브네야아간에서 모세라로 떠났다. 거기서 아론이 죽었고, 거기서 그가 묻혔다. 그리고 그의 아들 엘르아살이 그를 대신하여 제사장 일을 하였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:7",
-    "trans": "",
+    "trans": "거기서 그들이 굿고다로 떠났고, 굿고다에서 물의 시내들의 땅 욧바다로 (떠났다)",
     "words": [
       {
         "g": "מִשָּׁם"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:8",
-    "trans": "",
+    "trans": "그때에 여호와께서 레위 지파를 구별하셔서, 여호와의 언약의 궤를 메고, 여호와 앞에 서서 그를 섬기고, 그의 이름으로 축복하게 하셨다, 오늘까지",
     "words": [
       {
         "g": "בָּעֵת"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:9",
-    "trans": "",
+    "trans": "그러므로 레위에게는 그의 형제들과 함께 몫과 유업이 없었다. 여호와, 그가 그의 유업이시다, 여호와 너의 하나님께서 그에게 말씀하신 대로",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:10",
-    "trans": "",
+    "trans": "그리고 나는 처음 날들처럼 사십 낮과 사십 밤을 산에 서 있었다. 그리고 여호와께서 그때에도 나에게 들으셨다. 여호와께서 너를 멸하기를 원하지 않으셨다",
     "words": [
       {
         "g": "וְאָנֹכִי"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:11",
-    "trans": "",
+    "trans": "그리고 여호와께서 나에게 말씀하셨다. '일어나 백성 앞에서 떠나는 길로 가라. 그리고 그들이 들어가서 내가 그들의 조상들에게 그들에게 주리라 맹세한 땅을 차지하게 하라.'",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:12",
-    "trans": "",
+    "trans": "그리고 이제, 이스라엘아, 여호와 너의 하나님께서 너에게 무엇을 구하시느냐? 오직 여호와 너의 하나님을 경외하고, 그의 모든 길들로 걷고, 그를 사랑하고, 여호와 너의 하나님을 너의 온 마음과 너의 온 생명으로 섬기는 것,",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:13",
-    "trans": "",
+    "trans": "내가 오늘 너에게 명령하는 여호와의 계명들과 그의 규례들을 지키는 것이니, 너에게 좋도록이다",
     "words": [
       {
         "g": "לִשְׁמֹר"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:14",
-    "trans": "",
+    "trans": "보라, 여호와 너의 하나님께 하늘과 하늘들의 하늘과 땅과 그 안에 있는 모든 것이 (속하였다)",
     "words": [
       {
         "g": "הֵן"
@@ -695,7 +695,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:15",
-    "trans": "",
+    "trans": "오직 너의 조상들을 여호와께서 좋아하셔서 그들을 사랑하셨다. 그리고 그가 그들 뒤에 그들의 씨, 너희를 모든 백성들 중에서 택하셨다, 오늘처럼",
     "words": [
       {
         "g": "רַק"
@@ -741,7 +741,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:16",
-    "trans": "",
+    "trans": "그리고 너희는 너희 마음의 포피(오를라)를 베라(할례하라). 그리고 너희의 목을 다시는 곧게 하지 말라",
     "words": [
       {
         "g": "וּמַלְתֶּם"
@@ -772,7 +772,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:17",
-    "trans": "",
+    "trans": "여호와 너희 하나님, 그는 신들의 하나님이시요 주들의 주(아도네 하아도님)이시요, 크고 강하고 두려운 하나님(하엘)이시기 때문이다. 그는 얼굴을 들지(편들지) 않으시고 뇌물을 취하지 않으신다",
     "words": [
       {
         "g": "כִּי"
@@ -833,7 +833,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:18",
-    "trans": "",
+    "trans": "그는 고아와 과부의 법도를 행하시고, 나그네를 사랑하셔서 그에게 빵과 옷(심라)을 주신다",
     "words": [
       {
         "g": "עֹשֶׂה"
@@ -870,7 +870,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:19",
-    "trans": "",
+    "trans": "그리고 너희는 나그네를 사랑하라. 너희가 이집트 땅에서 나그네들이었기 때문이다",
     "words": [
       {
         "g": "וַאֲהַבְתֶּם"
@@ -895,7 +895,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:20",
-    "trans": "",
+    "trans": "여호와 너의 하나님을 너는 경외하라. 그를 너는 섬기고, 그에게 너는 붙어 있고(티드바크), 그의 이름으로 너는 맹세하라",
     "words": [
       {
         "g": "אֶת־יְהוָה"
@@ -929,7 +929,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:21",
-    "trans": "",
+    "trans": "그는 너의 찬양이시요, 그는 너의 하나님이시니, 너의 눈들이 본 이 크고 두려운 일들을 너와 함께 행하셨다",
     "words": [
       {
         "g": "הוּא"
@@ -972,7 +972,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy10'] = [
   },
   {
     "ref": "신명기 10:22",
-    "trans": "",
+    "trans": "일흔 생명으로 너의 조상들이 이집트로 내려갔다. 그리고 이제 여호와 너의 하나님께서 너를 많음으로 하늘의 별들처럼 두셨다",
     "words": [
       {
         "g": "בְּשִׁבְעִים"

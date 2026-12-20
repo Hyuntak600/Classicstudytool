@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   {
     "ref": "신명기 11:1",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님을 사랑하고, 그의 지킬 것과 그의 규례들과 그의 법도들과 그의 계명들을 모든 날들 동안 지키라",
     "words": [
       {
         "g": "וְאָהַבְתָּ"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:2",
-    "trans": "",
+    "trans": "그리고 너희는 오늘 알라. (내가 말하는 것은) 알지 못하고 보지 못한 너희의 아들들에게가 아니다, 여호와 너희 하나님의 징계, 그의 크심, 그의 강한 손과 그의 뻗은 팔을,",
     "words": [
       {
         "g": "וִידַעְתֶּם"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:3",
-    "trans": "",
+    "trans": "그리고 그가 이집트 가운데서 이집트 왕 파라오와 그의 온 땅에 행하신 그의 표적들과 그의 일들을,",
     "words": [
       {
         "g": "וְאֶת־אֹתֹתָיו"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:4",
-    "trans": "",
+    "trans": "그리고 그가 이집트의 군대와 그의 말들과 그의 병거에 행하신 것, 그들이 너희를 뒤쫓을 때에 그가 갈대 바다의 물을 그들의 얼굴 위로 넘치게 하셔서 여호와께서 그들을 오늘까지 멸하신 것을,",
     "words": [
       {
         "g": "וַאֲשֶׁר"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:5",
-    "trans": "",
+    "trans": "그리고 너희가 이곳에 이르기까지 그가 광야에서 너희에게 행하신 것을,",
     "words": [
       {
         "g": "וַאֲשֶׁר"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:6",
-    "trans": "",
+    "trans": "그리고 그가 르우벤의 아들 엘리압의 아들들 다단과 아비람에게 행하신 것, 땅이 그것의 입을 열어 그들과 그들의 집들과 그들의 장막들과 그들의 발 아래 있는 모든 생물을 온 이스라엘 가운데서 삼킨 것을",
     "words": [
       {
         "g": "וַאֲשֶׁר"
@@ -288,7 +288,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:7",
-    "trans": "",
+    "trans": "너희의 눈들이 여호와께서 행하신 모든 큰 일을 보았기 때문이다",
     "words": [
       {
         "g": "כִּי"
@@ -319,7 +319,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:8",
-    "trans": "",
+    "trans": "그리고 너희는 내가 오늘 너에게 명령하는 모든 계명을 지키라, 너희가 강해지고 들어가서 너희가 건너가 차지하려는 땅을 차지하도록,",
     "words": [
       {
         "g": "וּשְׁמַרְתֶּם"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:9",
-    "trans": "",
+    "trans": "그리고 너희가 여호와께서 너희의 조상들에게 그들과 그들의 씨에게 주리라 맹세하신 땅, 젖과 꿀이 흐르는 땅(아다마) 위에서 날들을 길게 하도록",
     "words": [
       {
         "g": "וּלְמַעַן"
@@ -426,7 +426,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:10",
-    "trans": "",
+    "trans": "네가 차지하러 들어가는 땅은 너희가 나온 이집트 땅 같지 않기 때문이다. 거기서는 네가 너의 씨를 뿌리고 채소밭처럼 너의 발로 물을 대었다",
     "words": [
       {
         "g": "כִּי"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:11",
-    "trans": "",
+    "trans": "그리고 너희가 차지하러 건너가는 땅은 산들과 골짜기들의 땅이니, 하늘의 비로 물을 마신다",
     "words": [
       {
         "g": "וְהָאָרֶץ"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:12",
-    "trans": "",
+    "trans": "여호와 너의 하나님께서 돌보시는(도레쉬) 땅이니, 해의 처음부터 해의 마지막까지 여호와 너의 하나님의 눈들이 늘 그 위에 있다",
     "words": [
       {
         "g": "אֶרֶץ"
@@ -588,7 +588,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:13",
-    "trans": "",
+    "trans": "그리고 만일 너희가 내가 오늘 너희에게 명령하는 나의 계명들을 듣고 들어, 여호와 너희 하나님을 사랑하고 너희의 온 마음과 너희의 온 생명으로 그를 섬기면,",
     "words": [
       {
         "g": "וְהָיָה"
@@ -640,7 +640,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:14",
-    "trans": "",
+    "trans": "내가 너희 땅의 비를 그것의 때에, 이른 비(요레)와 늦은 비(말코쉬)를 주리라. 그리고 너는 너의 곡식과 너의 새 포도주와 너의 기름을 거두어들이리라",
     "words": [
       {
         "g": "וְנָתַתִּי"
@@ -674,7 +674,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:15",
-    "trans": "",
+    "trans": "그리고 내가 너의 밭에 너의 짐승을 위하여 풀을 주리라. 그리고 너는 먹고 배부르리라",
     "words": [
       {
         "g": "וְנָתַתִּי"
@@ -699,7 +699,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:16",
-    "trans": "",
+    "trans": "너희를 위하여 조심하라, 너희의 마음이 꾀임을 받아 너희가 돌아서서 다른 신들을 섬기고 그것들에게 엎드려 절하지 않도록",
     "words": [
       {
         "g": "הִשָּׁמְרוּ"
@@ -739,7 +739,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:17",
-    "trans": "",
+    "trans": "그러면 여호와의 코가 너희에게 타올라, 그가 하늘을 닫으셔서 비가 없고 땅(아다마)이 그것의 소출을 내지 않으리라. 그리고 너희가 여호와께서 너희에게 주시는 그 좋은 땅에서 속히 망하리라",
     "words": [
       {
         "g": "וְחָרָה"
@@ -806,7 +806,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:18",
-    "trans": "",
+    "trans": "그리고 너희는 나의 이 말들을 너희의 마음 위와 너희의 생명 위에 두라. 그리고 너희는 그것들을 너희의 손 위에 표적으로 매고, 그것들이 너희의 눈들 사이에 표가 되게 하라",
     "words": [
       {
         "g": "וְשַׂמְתֶּם"
@@ -852,7 +852,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:19",
-    "trans": "",
+    "trans": "그리고 너희는 그것들을 너희의 아들들에게 가르쳐, 네가 너의 집에 앉아 있을 때나 길을 걸을 때나 누울 때나 일어날 때나 그것들에 대하여 말하게 하라",
     "words": [
       {
         "g": "וְלִמַּדְתֶּם"
@@ -892,7 +892,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:20",
-    "trans": "",
+    "trans": "그리고 너는 그것들을 너의 집의 문설주들 위와 너의 성문들 위에 쓰라",
     "words": [
       {
         "g": "וּכְתַבְתָּם"
@@ -911,7 +911,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:21",
-    "trans": "",
+    "trans": "너희의 날들과 너희의 아들들의 날들이 여호와께서 너희의 조상들에게 그들에게 주리라 맹세하신 땅(아다마) 위에서, 땅 위의 하늘의 날들처럼 많아지도록",
     "words": [
       {
         "g": "לְמַעַן"
@@ -966,7 +966,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:22",
-    "trans": "",
+    "trans": "만일 너희가 내가 너희에게 행하라고 명령하는 이 모든 계명을 지키고 지켜, 여호와 너희 하나님을 사랑하고, 그의 모든 길들로 걷고, 그에게 붙어 있으면,",
     "words": [
       {
         "g": "כִּי"
@@ -1021,7 +1021,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:23",
-    "trans": "",
+    "trans": "여호와께서 이 모든 민족들을 너희 앞에서 쫓아내시리라. 그리고 너희는 너희보다 크고 강한 민족들을 쫓아내리라",
     "words": [
       {
         "g": "וְהוֹרִישׁ"
@@ -1058,7 +1058,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:24",
-    "trans": "",
+    "trans": "너희의 발바닥이 밟을 모든 곳은 너희의 것이 되리라. 광야와 레바논에서부터, 강, 유프라테스 강에서부터 서쪽 바다(뒤쪽 바다)까지 너희의 경계가 되리라",
     "words": [
       {
         "g": "כָּל־הַמָּקוֹם"
@@ -1113,7 +1113,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:25",
-    "trans": "",
+    "trans": "어떤 사람도 너희 앞에 서지 못하리라. 너희에 대한 공포와 너희에 대한 두려움을 여호와 너희 하나님께서 너희가 밟을 온 땅의 얼굴 위에 두시리라, 그가 너희에게 말씀하신 대로",
     "words": [
       {
         "g": "לֹא־יִתְיַצֵּב"
@@ -1165,7 +1165,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:26",
-    "trans": "",
+    "trans": "보라, 내가 오늘 너희 앞에 축복과 저주를 둔다",
     "words": [
       {
         "g": "רְאֵה"
@@ -1193,7 +1193,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:27",
-    "trans": "",
+    "trans": "축복은, 너희가 내가 오늘 너희에게 명령하는 여호와 너희 하나님의 계명들을 들으면 (있으리라)",
     "words": [
       {
         "g": "אֶת־הַבְּרָכָה"
@@ -1233,7 +1233,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:28",
-    "trans": "",
+    "trans": "그리고 저주는, 만일 너희가 여호와 너희 하나님의 계명들을 듣지 않고, 내가 오늘 너희에게 명령하는 길에서 돌아서서 너희가 알지 못한 다른 신들 뒤를 따라가면 (있으리라)",
     "words": [
       {
         "g": "וְהַקְּלָלָה"
@@ -1297,7 +1297,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:29",
-    "trans": "",
+    "trans": "그리고 여호와 너의 하나님께서 너를 네가 차지하러 들어가는 땅으로 데려가실 때에, 너는 축복을 그리심 산 위에, 저주를 에발 산 위에 두라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -1352,7 +1352,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:30",
-    "trans": "",
+    "trans": "그것들은 요단 건너편, 해 지는 길 뒤, 아라바에 거주하는 가나안 사람의 땅, 길갈 맞은편, 모레의 상수리나무들 곁에 있지 않으냐?",
     "words": [
       {
         "g": "הֲלֹא־הֵמָּה"
@@ -1407,7 +1407,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:31",
-    "trans": "",
+    "trans": "너희는 여호와 너희 하나님께서 너희에게 주시는 땅을 차지하러 들어가려고 요단을 건너가기 때문이다. 그리고 너희는 그것을 차지하고 그 안에 거주하리라",
     "words": [
       {
         "g": "כִּי"
@@ -1456,7 +1456,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy11'] = [
   },
   {
     "ref": "신명기 11:32",
-    "trans": "",
+    "trans": "그리고 너희는 내가 오늘 너희 앞에 두는 모든 규례들과 법도들을 지켜 행하라",
     "words": [
       {
         "g": "וּשְׁמַרְתֶּם"
