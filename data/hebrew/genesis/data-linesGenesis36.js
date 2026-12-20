@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   {
     "ref": "창세기 36:1",
-    "trans": "",
+    "trans": "그리고 이것들이 에서, 곧 에돔의 내력이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:2",
-    "trans": "",
+    "trans": "에서가 가나안의 딸들에게서 그의 아내들을 취하였다. 헷 사람 엘론의 딸 아다와, 히위 사람 시브온의 딸 아나의 딸 오홀리바마와",
     "words": [
       {
         "g": "עֵשָׂו"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:3",
-    "trans": "",
+    "trans": "그리고 이스마엘의 딸, 느바욧의 누이 바스맛을",
     "words": [
       {
         "g": "וְאֶת־בָּשְׂמַת"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:4",
-    "trans": "",
+    "trans": "그리고 아다가 에서에게 엘리바스를 낳았고, 바스맛은 르우엘을 낳았다",
     "words": [
       {
         "g": "וַתֵּלֶד"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:5",
-    "trans": "",
+    "trans": "그리고 오홀리바마는 여우스와 얄람과 고라를 낳았다. 이들이 가나안 땅에서 그에게 태어난 에서의 아들들이다",
     "words": [
       {
         "g": "וְאָהֳלִיבָמָה"
@@ -158,7 +158,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:6",
-    "trans": "",
+    "trans": "그리고 에서가 그의 아내들과 그의 아들들과 그의 딸들과 그의 집의 모든 목숨들과 그의 가축과 그의 모든 짐승과 그가 가나안 땅에서 모은 그의 모든 소유를 취하였다. 그리고 그의 동생 야곱의 얼굴 앞에서 떠나 (다른) 땅으로 갔다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:7",
-    "trans": "",
+    "trans": "그들의 재산이 많아 함께 거주할 수 없었고, 그들이 나그네로 머무는 땅이 그들의 가축 때문에 그들을 감당할 수 없었기 때문이다",
     "words": [
       {
         "g": "כִּי־הָיָה"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:8",
-    "trans": "",
+    "trans": "그리고 에서가 세일 산에 거주하였다. 에서, 그는 에돔이다",
     "words": [
       {
         "g": "וַיֵּשֶׁב"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:9",
-    "trans": "",
+    "trans": "그리고 이것들이 세일 산에 있는 에돔의 아버지 에서의 내력이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:10",
-    "trans": "",
+    "trans": "이것들이 에서의 아들들의 이름들이다. 에서의 아내 아다의 아들 엘리바스, 에서의 아내 바스맛의 아들 르우엘",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -367,7 +367,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:11",
-    "trans": "",
+    "trans": "그리고 엘리바스의 아들들은 데만, 오말, 스보, 가담과 그나스였다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:12",
-    "trans": "",
+    "trans": "그리고 딤나는 에서의 아들 엘리바스의 첩이었다. 그리고 그녀가 엘리바스에게 아말렉을 낳았다. 이들이 에서의 아내 아다의 아들들이다",
     "words": [
       {
         "g": "וְתִמְנַע"
@@ -444,7 +444,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:13",
-    "trans": "",
+    "trans": "그리고 이들이 르우엘의 아들들이다. 나핫과 세라, 삼마와 밋사. 이들이 에서의 아내 바스맛의 아들들이었다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:14",
-    "trans": "",
+    "trans": "그리고 이들이 시브온의 딸 아나의 딸, 에서의 아내 오홀리바마의 아들들이었다. 그리고 그녀가 에서에게 여우스와 얄람과 고라를 낳았다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:15",
-    "trans": "",
+    "trans": "이들이 에서의 아들들의 족장들이다. 에서의 맏아들 엘리바스의 아들들: 데만 족장, 오말 족장, 스보 족장, 그나스 족장",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -588,7 +588,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:16",
-    "trans": "",
+    "trans": "고라 족장, 가담 족장, 아말렉 족장. 이들이 에돔 땅에 있는 엘리바스의 족장들이요, 이들이 아다의 아들들이다",
     "words": [
       {
         "g": "אַלּוּף־קֹרַח"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:17",
-    "trans": "",
+    "trans": "그리고 이들이 에서의 아들 르우엘의 아들들이다. 나핫 족장, 세라 족장, 삼마 족장, 밋사 족장. 이들이 에돔 땅에 있는 르우엘의 족장들이요, 이들이 에서의 아내 바스맛의 아들들이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -707,7 +707,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:18",
-    "trans": "",
+    "trans": "그리고 이들이 에서의 아내 오홀리바마의 아들들이다. 여우스 족장, 얄람 족장, 고라 족장. 이들이 아나의 딸, 에서의 아내 오홀리바마의 족장들이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -765,7 +765,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:19",
-    "trans": "",
+    "trans": "이들이 에서의 아들들이요, 이들이 그들의 족장들이다. 그는 에돔이다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -790,7 +790,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:20",
-    "trans": "",
+    "trans": "이들이 그 땅에 거주하는 호리 사람 세일의 아들들이다. 로단과 소발과 시브온과 아나와",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -824,7 +824,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:21",
-    "trans": "",
+    "trans": "디손과 에셀과 디산. 이들이 에돔 땅에 있는 세일의 아들들, 호리 사람의 족장들이다",
     "words": [
       {
         "g": "וְדִשׁוֹן"
@@ -861,7 +861,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:22",
-    "trans": "",
+    "trans": "그리고 로단의 아들들은 호리와 헤맘이었다. 그리고 로단의 누이는 딤나였다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -889,7 +889,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:23",
-    "trans": "",
+    "trans": "그리고 이들이 소발의 아들들이다. 알완과 마나핫과 에발, 스보와 오남",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -920,7 +920,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:24",
-    "trans": "",
+    "trans": "그리고 이들이 시브온의 아들들이다. 아야와 아나. 그는 그의 아버지 시브온의 나귀들을 칠 때에 광야에서 온천(예밈)을 찾은 그 아나이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -969,7 +969,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:25",
-    "trans": "",
+    "trans": "그리고 이들이 아나의 자녀들이다. 디손과 아나의 딸 오홀리바마",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -991,7 +991,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:26",
-    "trans": "",
+    "trans": "그리고 이들이 디산의 아들들이다. 헴단과 에스반과 이드란과 그란",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1019,7 +1019,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:27",
-    "trans": "",
+    "trans": "이들이 에셀의 아들들이다. 빌한과 사아완과 아간",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1041,7 +1041,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:28",
-    "trans": "",
+    "trans": "이들이 디산의 아들들이다. 우스와 아란",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1060,7 +1060,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:29",
-    "trans": "",
+    "trans": "이들이 호리 사람의 족장들이다. 로단 족장, 소발 족장, 시브온 족장, 아나 족장",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1100,7 +1100,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:30",
-    "trans": "",
+    "trans": "디손 족장, 에셀 족장, 디산 족장. 이들이 세일 땅에서 그들의 족장들대로 호리 사람의 족장들이다",
     "words": [
       {
         "g": "אַלּוּף"
@@ -1143,7 +1143,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:31",
-    "trans": "",
+    "trans": "그리고 이들이 이스라엘 자손에게 왕이 다스리기 전에 에돔 땅에서 다스린 왕들이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1180,7 +1180,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:32",
-    "trans": "",
+    "trans": "그리고 브올의 아들 벨라가 에돔에서 다스렸다. 그리고 그의 성읍의 이름은 딘하바였다",
     "words": [
       {
         "g": "וַיִּמְלֹךְ"
@@ -1208,7 +1208,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:33",
-    "trans": "",
+    "trans": "그리고 벨라가 죽었다. 그리고 그 대신 보스라 출신 세라의 아들 요밥이 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1236,7 +1236,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:34",
-    "trans": "",
+    "trans": "그리고 요밥이 죽었다. 그리고 그 대신 데만 사람의 땅 출신 후삼이 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1264,7 +1264,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:35",
-    "trans": "",
+    "trans": "그리고 후삼이 죽었다. 그리고 그 대신 모압 들에서 미디안을 친 브닷의 아들 하닷이 다스렸다. 그리고 그의 성읍의 이름은 아윗이었다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1310,7 +1310,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:36",
-    "trans": "",
+    "trans": "그리고 하닷이 죽었다. 그리고 그 대신 마스레가 출신 삼라가 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1335,7 +1335,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:37",
-    "trans": "",
+    "trans": "그리고 삼라가 죽었다. 그리고 그 대신 강의 르호봇 출신 사울이 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1363,7 +1363,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:38",
-    "trans": "",
+    "trans": "그리고 사울이 죽었다. 그리고 그 대신 악볼의 아들 바알하난이 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1391,7 +1391,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:39",
-    "trans": "",
+    "trans": "그리고 악볼의 아들 바알하난이 죽었다. 그리고 그 대신 하달이 다스렸다. 그리고 그의 성읍의 이름은 바우이고, 그의 아내의 이름은 므헤다벨이니, 메사합의 딸 마드렛의 딸이었다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1449,7 +1449,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:40",
-    "trans": "",
+    "trans": "그리고 이것들이 에서의 족장들의 이름들이다, 그들의 가족들대로, 그들의 곳들대로, 그들의 이름들로. 딤나 족장, 알와 족장, 여뎃 족장",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1495,7 +1495,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:41",
-    "trans": "",
+    "trans": "오홀리바마 족장, 엘라 족장, 비논 족장",
     "words": [
       {
         "g": "אַלּוּף"
@@ -1520,7 +1520,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:42",
-    "trans": "",
+    "trans": "그나스 족장, 데만 족장, 밉살 족장",
     "words": [
       {
         "g": "אַלּוּף"
@@ -1545,7 +1545,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis36'] = [
   },
   {
     "ref": "창세기 36:43",
-    "trans": "",
+    "trans": "막디엘 족장, 이람 족장. 이들이 그들의 소유의 땅에서 그들의 거처들대로 에돔의 족장들이다. 그는 에돔의 아버지 에서이다",
     "words": [
       {
         "g": "אַלּוּף"
