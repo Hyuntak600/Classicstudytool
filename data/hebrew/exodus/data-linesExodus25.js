@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   {
     "ref": "출애굽기 25:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하여 그들이 나를 위하여 예물(테루마, 들어 올려 바치는 것)을 취하게 하라. 그의 마음이 그를 자원하게 하는 모든 사람에게서 너희는 나의 예물을 취하라.",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:3",
-    "trans": "",
+    "trans": "그리고 이것이 너희가 그들에게서 취할 예물이니, 금과 은과 놋(청동),",
     "words": [
       {
         "g": "וְזֹאת"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:4",
-    "trans": "",
+    "trans": "그리고 청색 실과 자색 실과 주홍(벌레의 붉은) 실과 가는 베와 염소 털,",
     "words": [
       {
         "g": "וּתְכֵלֶת"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:5",
-    "trans": "",
+    "trans": "그리고 붉게 물들인 숫양의 가죽들과 돌고래(타하쉬) 가죽들과 싯딤 나무(아카시아 나무),",
     "words": [
       {
         "g": "וְעֹרֹת"
@@ -149,7 +149,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:6",
-    "trans": "",
+    "trans": "등불을 위한 기름, 기름 부음의 기름과 향기로운 향을 위한 향료들,",
     "words": [
       {
         "g": "שֶׁמֶן"
@@ -177,7 +177,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:7",
-    "trans": "",
+    "trans": "호마노(쇼함) 돌들과 에봇과 흉패에 물릴 돌들이다.",
     "words": [
       {
         "g": "אַבְנֵי־שֹׁהַם"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:8",
-    "trans": "",
+    "trans": "그리고 그들이 나를 위하여 성소(미크다쉬)를 만들게 하라. 그리고 내가 그들 가운데 거하리라(샤칸티).",
     "words": [
       {
         "g": "וְעָשׂוּ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:9",
-    "trans": "",
+    "trans": "내가 너에게 보여 주는 모든 것대로, 성막(미쉬칸)의 모형과 그것의 모든 기구들의 모형대로, 그렇게 너희는 만들라.",
     "words": [
       {
         "g": "כְּכֹל"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:10",
-    "trans": "",
+    "trans": "그리고 그들이 싯딤 나무의 궤(아론)를 만들게 하라. 두 규빗 반이 그것의 길이, 한 규빗 반이 그것의 너비, 한 규빗 반이 그것의 높이이다.",
     "words": [
       {
         "g": "וְעָשׂוּ"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:11",
-    "trans": "",
+    "trans": "그리고 너는 그것을 순금으로 입히라. 안과 밖에서 너는 그것을 입히라. 그리고 그것 위에 둘레에 금 테두리를 만들라.",
     "words": [
       {
         "g": "וְצִפִּיתָ"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:12",
-    "trans": "",
+    "trans": "그리고 너는 그것을 위하여 금 고리 넷을 부어 만들어 그것의 네 발 위에 두라. 고리 둘은 그것의 한 옆구리에, 고리 둘은 그것의 둘째 옆구리에.",
     "words": [
       {
         "g": "וְיָצַקְתָּ"
@@ -414,7 +414,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:13",
-    "trans": "",
+    "trans": "그리고 너는 싯딤 나무의 채들을 만들어 그것들을 금으로 입히라.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:14",
-    "trans": "",
+    "trans": "그리고 너는 그 채들을 궤의 옆구리들에 있는 고리들에 꿰어 그것들로 궤를 메게 하라.",
     "words": [
       {
         "g": "וְהֵבֵאתָ"
@@ -476,7 +476,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:15",
-    "trans": "",
+    "trans": "궤의 고리들 안에 채들이 있게 하라. 그것들이 그것에서 빠지지 말게 하라.",
     "words": [
       {
         "g": "בְּטַבְּעֹת"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:16",
-    "trans": "",
+    "trans": "그리고 너는 궤 안에 내가 너에게 줄 증거(에두트)를 두라.",
     "words": [
       {
         "g": "וְנָתַתָּ"
@@ -532,7 +532,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:17",
-    "trans": "",
+    "trans": "그리고 너는 순금의 속죄소(카포레트, 덮개)를 만들라. 두 규빗 반이 그것의 길이, 한 규빗 반이 그것의 너비이다.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:18",
-    "trans": "",
+    "trans": "그리고 너는 금의 그룹 둘을 만들라. 너는 그것들을 두들겨 만든 것으로 속죄소의 두 끝에서 만들라.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -606,7 +606,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:19",
-    "trans": "",
+    "trans": "그리고 한 그룹은 이쪽 끝에서, 한 그룹은 저쪽 끝에서 만들라. 속죄소에서(한 덩이로) 너희는 그룹들을 그것의 두 끝 위에 만들라.",
     "words": [
       {
         "g": "וַעֲשֵׂה"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:20",
-    "trans": "",
+    "trans": "그리고 그룹들이 날개들을 위로 펴서 그들의 날개들로 속죄소 위를 덮게 하라. 그리고 그들의 얼굴들은 각자 그의 형제(서로)를 향하게 하라. 속죄소를 향하여 그룹들의 얼굴들이 있게 하라.",
     "words": [
       {
         "g": "וְהָיוּ"
@@ -704,7 +704,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:21",
-    "trans": "",
+    "trans": "그리고 너는 속죄소를 궤 위에 위로부터 두라. 그리고 궤 안에 내가 너에게 줄 증거를 두라.",
     "words": [
       {
         "g": "וְנָתַתָּ"
@@ -741,7 +741,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:22",
-    "trans": "",
+    "trans": "그리고 내가 거기서 너를 만나리라. 그리고 내가 속죄소 위에서부터, 증거의 궤 위에 있는 두 그룹 사이에서부터, 내가 너에게 이스라엘의 아들들에 대하여 명령할 모든 것을 너와 말하리라.",
     "words": [
       {
         "g": "וְנוֹעַדְתִּי"
@@ -805,7 +805,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:23",
-    "trans": "",
+    "trans": "그리고 너는 싯딤 나무의 상을 만들라. 두 규빗이 그것의 길이, 한 규빗이 그것의 너비, 한 규빗 반이 그것의 높이이다.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -845,7 +845,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:24",
-    "trans": "",
+    "trans": "그리고 너는 그것을 순금으로 입히고 그것을 위하여 둘레에 금 테두리를 만들라.",
     "words": [
       {
         "g": "וְצִפִּיתָ"
@@ -879,7 +879,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:25",
-    "trans": "",
+    "trans": "그리고 너는 그것을 위하여 둘레에 손바닥 너비의 턱을 만들고, 그것의 턱 둘레에 금 테두리를 만들라.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -913,7 +913,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:26",
-    "trans": "",
+    "trans": "그리고 너는 그것을 위하여 금 고리 넷을 만들어 그 고리들을 그것의 네 발에 있는 네 모퉁이에 두라.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -959,7 +959,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:27",
-    "trans": "",
+    "trans": "턱 맞은편에 고리들이 있어 상을 메는 채들을 위한 집들(꿰는 곳)이 되게 하라.",
     "words": [
       {
         "g": "לְעֻמַּת"
@@ -990,7 +990,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:28",
-    "trans": "",
+    "trans": "그리고 너는 싯딤 나무로 채들을 만들어 그것들을 금으로 입히라. 그리고 그것들로 상이 메어지리라.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -1024,7 +1024,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:29",
-    "trans": "",
+    "trans": "그리고 너는 그것의 대접들과 그것의 숟가락들과 그것의 병들과 그것으로 부어 드릴 그것의 잔들을 만들라. 순금으로 너는 그것들을 만들라.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -1067,7 +1067,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:30",
-    "trans": "",
+    "trans": "그리고 너는 상 위에 얼굴의 빵(진설병)을 내 앞에 항상 두라.",
     "words": [
       {
         "g": "וְנָתַתָּ"
@@ -1092,7 +1092,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:31",
-    "trans": "",
+    "trans": "그리고 너는 순금의 등잔대(메노라)를 만들라. 두들겨 만든 것으로 등잔대가 만들어지리라. 그것의 밑동과 그것의 줄기, 그것의 잔들, 그것의 꽃받침들과 그것의 꽃들이 그것에서(한 덩이로) 나오게 하라.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -1141,7 +1141,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:32",
-    "trans": "",
+    "trans": "그리고 여섯 가지가 그것의 옆들에서 나오리니, 등잔대의 가지 셋이 그것의 한 옆에서, 등잔대의 가지 셋이 그것의 둘째 옆에서 나오리라.",
     "words": [
       {
         "g": "וְשִׁשָּׁה"
@@ -1190,7 +1190,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:33",
-    "trans": "",
+    "trans": "아몬드 꽃 모양의 잔 셋이 한 가지에, 꽃받침과 꽃이 있고, 아몬드 꽃 모양의 잔 셋이 다른 한 가지에, 꽃받침과 꽃이 있으리라. 등잔대에서 나오는 여섯 가지에 그렇게 하라.",
     "words": [
       {
         "g": "שְׁלֹשָׁה"
@@ -1254,7 +1254,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:34",
-    "trans": "",
+    "trans": "그리고 등잔대(줄기)에는 아몬드 꽃 모양의 잔 넷이, 그것의 꽃받침들과 그것의 꽃들이 있으리라.",
     "words": [
       {
         "g": "וּבַמְּנֹרָה"
@@ -1279,7 +1279,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:35",
-    "trans": "",
+    "trans": "그리고 꽃받침 하나가 그것에서 나온 두 가지 아래에, 꽃받침 하나가 그것에서 나온 두 가지 아래에, 꽃받침 하나가 그것에서 나온 두 가지 아래에 있으리라, 등잔대에서 나오는 여섯 가지를 위하여.",
     "words": [
       {
         "g": "וְכַפְתֹּר"
@@ -1340,7 +1340,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:36",
-    "trans": "",
+    "trans": "그것들의 꽃받침들과 그것들의 가지들이 그것에서 나오리니, 그 전체가 순금의 두들겨 만든 한 덩이이다.",
     "words": [
       {
         "g": "כַּפְתֹּרֵיהֶם"
@@ -1374,7 +1374,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:37",
-    "trans": "",
+    "trans": "그리고 너는 그것의 등잔들 일곱을 만들라. 그리고 그가 그것의 등잔들을 올려(켜서) 그것의 얼굴 맞은편을 비추게 하라.",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -1405,7 +1405,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:38",
-    "trans": "",
+    "trans": "그리고 그것의 불집게들과 그것의 불똥 그릇들은 순금이다.",
     "words": [
       {
         "g": "וּמַלְקָחֶיהָ"
@@ -1424,7 +1424,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:39",
-    "trans": "",
+    "trans": "순금 한 달란트로 그가 그것을, 이 모든 기구들을 만들게 하라.",
     "words": [
       {
         "g": "כִּכָּר"
@@ -1455,7 +1455,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus25'] = [
   },
   {
     "ref": "출애굽기 25:40",
-    "trans": "",
+    "trans": "그리고 보라, 그리고 네가 산에서 보이는 그것들의 모형대로 만들라.\"",
     "words": [
       {
         "g": "וּרְאֵה"
