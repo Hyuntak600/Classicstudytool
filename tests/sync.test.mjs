@@ -1,0 +1,171 @@
+// 1단계 동기화: 키 나누기·합치기 왕복, Worker API (node:sqlite 로 D1 흉내)
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { splitStorage, joinStorage, isValidRowKey, isSyncedStorageKey, SEP } from '../worker/sync-keys.js';
+import worker from '../worker/index.js';
+import { makeD1 } from './d1-shim.mjs';
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+// 실제 백업 파일과 같은 모양의 표본 (값은 문자열)
+const SAMPLE = {
+  'memoc::linesContainerIliad6::Iliad 6.120::3': '이 단어 용례',
+  'memo::Iliad 1.1::0': '권 구분 없는 옛 메모',
+  'mytrans::linesContainerIliad::Iliad 1.1': '분노를 노래하라',
+  'scan::linesContainerIliad::Iliad 1.1': '— ∪ ∪ | — —',
+  vocabData: JSON.stringify({ iliad: { 1: [{ ref: 'Iliad 1.1', wIdx: 0, g: 'μῆνιν', lemma: 'μῆνις', gloss_kr: '분노' }, { ref: 'Iliad 1.2', wIdx: 3, g: 'οὐλομένην' }] }, meta: { 14: [{ ref: 'Metamorphoses 14.1', wIdx: 1, g: 'iamque' }] } }),
+  vocabSrs: JSON.stringify({ iliad: { 1: { 'Iliad 1.1::0': { g2k: { b: 2, m: 0, due: 1800000000000, t: 1790000000000 } } } } }),
+  vocabMemorized: JSON.stringify({ iliad: { 1: { 'Iliad 1.1::0': { g2k: true, k2g: false }, 'Iliad 1.2::3': true } } }),
+  vocabLog: JSON.stringify({ '2026-12-20': [12, 10] }),
+  vocabQuizSessions: JSON.stringify({ iliad: { 1: [{ id: 'q1', date: '2026-12-20', total: 2, correct: 1, direction: 'g2k', results: [] }] } }),
+  bookmarks: JSON.stringify({ 'linesContainerIliad::Iliad 1.1': { t: 1790000000000 } }),
+  userLines: JSON.stringify({ linesIliad: { 'Iliad 1.1': { ref: 'Iliad 1.1', trans: '내 수정' } } }),
+  // 동기화하지 않는 것
+  aiGem: JSON.stringify({ key: 'secret', model: 'x' }),
+  theme: 'dark',
+  sjMig_m14ref1: '1'
+};
+
+test('나누고 합치면 원래 값과 같다 (동기화 대상만)', () => {
+  const { rows, skipped } = splitStorage(SAMPLE);
+  assert.deepEqual(skipped, []);
+  assert.ok(rows.every(r => isValidRowKey(r.k)), '모든 행 키가 유효');
+  assert.ok(!rows.some(r => r.k.startsWith('aiGem') || r.k === 'theme' || r.k.startsWith('sjMig')), '설정·API 키·이동 표시는 빠짐');
+  const back = joinStorage(rows);
+  for (const k of Object.keys(SAMPLE)) {
+    if (!isSyncedStorageKey(k)) { assert.ok(!(k in back), k); continue; }
+    assert.deepEqual(JSON.parse(JSON.stringify(tryParse(back[k]))), tryParse(SAMPLE[k]), k);
+  }
+});
+
+test('단어장 배열 순서와 필드명이 그대로다', () => {
+  const back = JSON.parse(joinStorage(splitStorage(SAMPLE).rows).vocabData);
+  assert.deepEqual(back.iliad['1'].map(x => x.g), ['μῆνιν', 'οὐλομένην']);
+  assert.deepEqual(Object.keys(back.iliad['1'][0]), ['ref', 'wIdx', 'g', 'lemma', 'gloss_kr']);
+});
+
+test('구분 문자가 든 키는 버리지 않고 skipped 로 알린다', () => {
+  const { skipped } = splitStorage({ ['memo::a' + SEP + 'b']: 'x', vocabLog: '{"bad' + SEP + '":[1,1]}' });
+  assert.deepEqual(skipped.sort(), ['memo::a' + SEP + 'b', 'vocabLog'].sort());
+});
+
+test('삭제 행은 합칠 때 빠진다', () => {
+  const back = joinStorage([{ k: 'memo::x::0', v: 'a' }, { k: 'memo::y::0', v: null, deleted: true }]);
+  assert.deepEqual(back, { 'memo::x::0': 'a' });
+});
+
+// ---------- Worker API ----------
+function env(appEnv = 'preview') {
+  return { APP_ENV: appEnv, DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('asset') } };
+}
+const ORIGIN = 'https://feat-backend-payment-classicstudytool.hyuntaks.workers.dev';
+function req(method, p, { body, cookie, origin = ORIGIN } = {}) {
+  const headers = {};
+  if (cookie) headers.cookie = cookie;
+  if (method !== 'GET') { headers.origin = origin; headers['content-type'] = 'application/json'; }
+  return new Request(ORIGIN + p, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) });
+}
+async function login(e) {
+  const r = await worker.fetch(req('POST', '/api/dev/login', { body: {} }), e);
+  assert.equal(r.status, 200);
+  return r.headers.get('set-cookie').split(';')[0];
+}
+
+test('정적 주소는 ASSETS 로 넘긴다', async () => {
+  const r = await worker.fetch(new Request(ORIGIN + '/iliad/1/'), env());
+  assert.equal(await r.text(), 'asset');
+});
+
+test('운영에서는 시험용 로그인이 없다', async () => {
+  const r = await worker.fetch(req('POST', '/api/dev/login', { body: {} }), env('production'));
+  assert.equal(r.status, 404);
+});
+
+test('다른 사이트에서 온 쓰기는 막는다', async () => {
+  const e = env(), cookie = await login(e);
+  const r = await worker.fetch(req('POST', '/api/sync', { body: { items: [] }, cookie, origin: 'https://evil.example' }), e);
+  assert.equal(r.status, 403);
+});
+
+test('올리고 받으면 같은 값, 바뀐 것만 받는다', async () => {
+  const e = env(), cookie = await login(e);
+  const { rows } = splitStorage(SAMPLE);
+  const r1 = await worker.fetch(req('POST', '/api/sync', { body: { mig: ['sjMig_m14ref1'], items: rows }, cookie }), e);
+  assert.equal(r1.status, 200);
+  const { rev } = await r1.json();
+  assert.equal(rev, 1);
+
+  const p1 = await (await worker.fetch(req('GET', '/api/sync?since=0', { cookie }), e)).json();
+  assert.equal(p1.items.length, rows.length);
+  assert.deepEqual(joinStorage(p1.items), joinStorage(rows));
+
+  // 바뀐 것 없음: users 1행만 읽는다
+  const before = e.DB.stats.read;
+  const p2 = await (await worker.fetch(req('GET', '/api/sync?since=1', { cookie }), e)).json();
+  assert.deepEqual(p2.items, []);
+  assert.equal(e.DB.stats.read - before, 1, '세션+사용자 조회 1행');
+
+  // 하나 고치고 하나 지우면 그 둘만 온다
+  await worker.fetch(req('POST', '/api/sync', { body: { mig: ['sjMig_m14ref1'], items: [{ k: 'memo::Iliad 1.1::0', v: '고침' }, { k: 'scan::linesContainerIliad::Iliad 1.1', deleted: true }] }, cookie }), e);
+  const p3 = await (await worker.fetch(req('GET', '/api/sync?since=1', { cookie }), e)).json();
+  assert.equal(p3.items.length, 2);
+  assert.equal(p3.rev, 2);
+  assert.ok(p3.items.find(i => i.k.startsWith('scan::')).deleted);
+});
+
+test('서버가 거친 ref 이동을 안 거친 기기는 409', async () => {
+  const e = env(), cookie = await login(e);
+  await worker.fetch(req('POST', '/api/sync', { body: { mig: ['sjMig_m14ref1', 'sjMig_ilref1'], items: [{ k: 'memo::a::0', v: 'x' }] }, cookie }), e);
+  const r = await worker.fetch(req('POST', '/api/sync', { body: { mig: ['sjMig_m14ref1'], items: [{ k: 'memo::b::0', v: 'y' }] }, cookie }), e);
+  assert.equal(r.status, 409);
+  assert.deepEqual((await r.json()).missing, ['sjMig_ilref1']);
+});
+
+test('동기화 대상이 아닌 키와 너무 많은 행은 거절', async () => {
+  const e = env(), cookie = await login(e);
+  const r1 = await worker.fetch(req('POST', '/api/sync', { body: { items: [{ k: 'aiGem', v: '{}' }] }, cookie }), e);
+  assert.equal(r1.status, 400);
+  const many = Array.from({ length: 201 }, (_, i) => ({ k: `memo::r${i}::0`, v: 'x' }));
+  const r2 = await worker.fetch(req('POST', '/api/sync', { body: { items: many }, cookie }), e);
+  assert.equal(r2.status, 400);
+});
+
+test('체험이 끝나면 올리기는 402, 받기는 된다 (Archive Freeze)', async () => {
+  const e = env(), cookie = await login(e);
+  await worker.fetch(req('POST', '/api/sync', { body: { items: [{ k: 'memo::a::0', v: 'x' }] }, cookie }), e);
+  e.DB.raw.exec('UPDATE users SET trial_ends_at = 1');
+  const r = await worker.fetch(req('POST', '/api/sync', { body: { items: [{ k: 'memo::b::0', v: 'y' }] }, cookie }), e);
+  assert.equal(r.status, 402);
+  const p = await (await worker.fetch(req('GET', '/api/sync?since=0', { cookie }), e)).json();
+  assert.equal(p.items.length, 1);
+});
+
+test('많이 받을 때 한 번의 올리기 묶음이 잘리지 않는다', async () => {
+  const e = env(), cookie = await login(e);
+  for (let b = 0; b < 3; b++) {
+    const items = Array.from({ length: 200 }, (_, i) => ({ k: `memo::b${b}r${i}::0`, v: 'x' }));
+    assert.equal((await worker.fetch(req('POST', '/api/sync', { body: { items }, cookie }), e)).status, 200);
+  }
+  let since = 0, got = 0, rounds = 0;
+  for (;;) {
+    const p = await (await worker.fetch(req('GET', `/api/sync?since=${since}`, { cookie }), e)).json();
+    got += p.items.length; since = p.next; rounds++;
+    assert.ok(p.items.length % 200 === 0, '묶음 단위');
+    if (!p.more) break;
+  }
+  assert.equal(got, 600);
+  assert.equal(rounds, 2);
+});
+
+test('로그인 안 하면 401, 로그아웃하면 세션이 없어진다', async () => {
+  const e = env();
+  assert.equal((await worker.fetch(req('GET', '/api/me'), e)).status, 401);
+  const cookie = await login(e);
+  assert.equal((await worker.fetch(req('GET', '/api/me', { cookie }), e)).status, 200);
+  await worker.fetch(req('POST', '/api/auth/logout', { body: {}, cookie }), e);
+  assert.equal((await worker.fetch(req('GET', '/api/me', { cookie }), e)).status, 401);
+});
+
+function tryParse(s) { try { return JSON.parse(s); } catch (e) { return s; } }
