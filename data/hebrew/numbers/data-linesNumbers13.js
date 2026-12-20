@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   {
     "ref": "민수기 13:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:2",
-    "trans": "",
+    "trans": "\"너를 위하여 사람들을 보내어 내가 이스라엘의 아들들에게 주는 가나안 땅을 정탐하게(투르) 하라. 그들 조상들의 지파마다 한 사람, 한 사람씩 너희는 보내라. 그들 가운데서 모두 족장인 자를.\"",
     "words": [
       {
         "g": "שְׁלַח־לְךָ"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:3",
-    "trans": "",
+    "trans": "그리고 모세가 여호와의 입에 따라 바란 광야에서 그들을 보냈다. 그들은 모두 사람들이니, 그들은 이스라엘의 아들들의 머리들이었다",
     "words": [
       {
         "g": "וַיִּשְׁלַח"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:4",
-    "trans": "",
+    "trans": "그리고 이것들이 그들의 이름들이다. 르우벤 지파에서는 삭굴의 아들 삼무아,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:5",
-    "trans": "",
+    "trans": "시므온 지파에서는 호리의 아들 사밧,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -173,7 +173,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:6",
-    "trans": "",
+    "trans": "유다 지파에서는 여분네의 아들 갈렙,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -192,7 +192,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:7",
-    "trans": "",
+    "trans": "잇사갈 지파에서는 요셉의 아들 이갈,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:8",
-    "trans": "",
+    "trans": "에브라임 지파에서는 눈의 아들 호세아,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:9",
-    "trans": "",
+    "trans": "베냐민 지파에서는 라부의 아들 발디,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:10",
-    "trans": "",
+    "trans": "스불론 지파에서는 소디의 아들 갓디엘,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:11",
-    "trans": "",
+    "trans": "요셉 지파에서, 므낫세 지파에서는 수시의 아들 갓디,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:12",
-    "trans": "",
+    "trans": "단 지파에서는 그말리의 아들 암미엘,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:13",
-    "trans": "",
+    "trans": "아셀 지파에서는 미가엘의 아들 스둘,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:14",
-    "trans": "",
+    "trans": "납달리 지파에서는 웝시의 아들 나비,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:15",
-    "trans": "",
+    "trans": "갓 지파에서는 마기의 아들 그우엘이다",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:16",
-    "trans": "",
+    "trans": "이것들이 모세가 땅을 정탐하라고 보낸 사람들의 이름들이다. 그리고 모세가 눈의 아들 호세아를 여호수아라 불렀다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -412,7 +412,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:17",
-    "trans": "",
+    "trans": "그리고 모세가 그들을 보내어 가나안 땅을 정탐하게 하며 그들에게 말하였다. \"이리로, 네게브로 올라가라. 그리고 너희는 산지로 올라가라.",
     "words": [
       {
         "g": "וַיִּשְׁלַח"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:18",
-    "trans": "",
+    "trans": "그리고 너희는 그 땅이 무엇인지 보라. 그리고 그 위에 거주하는 백성이 강한지 약한지, 적은지 많은지,",
     "words": [
       {
         "g": "וּרְאִיתֶם"
@@ -501,7 +501,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:19",
-    "trans": "",
+    "trans": "그리고 그가 그 안에 거주하는 땅이 무엇인지, 좋은지 나쁜지, 그리고 그가 그것들 안에 거주하는 성읍들이 무엇인지, 진영들인지 요새들인지,",
     "words": [
       {
         "g": "וּמָה"
@@ -556,7 +556,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:20",
-    "trans": "",
+    "trans": "그리고 그 땅이 무엇인지, 기름진지 메마른지, 그 안에 나무가 있는지 없는지 (보라). 그리고 너희는 굳세어서 그 땅의 열매에서 취하라.\" 그리고 그날들은 포도의 첫 익을 날들이었다",
     "words": [
       {
         "g": "וּמָה"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:21",
-    "trans": "",
+    "trans": "그리고 그들이 올라가서 신 광야에서부터 하맛 어귀(레보 하맛)의 르홉까지 그 땅을 정탐하였다",
     "words": [
       {
         "g": "וַיַּעֲלוּ"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:22",
-    "trans": "",
+    "trans": "그리고 그들이 네게브로 올라가서 헤브론까지 이르렀다. 그리고 거기에 아낙의 자손들(엘리데 하아나크) 아히만, 세새, 달매가 있었다. 그리고 헤브론은 이집트의 소안보다 일곱 해 먼저 지어졌다",
     "words": [
       {
         "g": "וַיַּעֲלוּ"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:23",
-    "trans": "",
+    "trans": "그리고 그들이 에스골 골짜기(나할)까지 이르러, 거기서 가지 하나와 포도 한 송이(에쉬콜)를 베어서 그것을 둘이서 막대기에 메었다. 그리고 석류들과 무화과들에서도 (취하였다)",
     "words": [
       {
         "g": "וַיָּבֹאוּ"
@@ -746,7 +746,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:24",
-    "trans": "",
+    "trans": "그곳을 그가 에스골 골짜기라 불렀다, 이스라엘의 아들들이 거기서 벤 송이 때문에",
     "words": [
       {
         "g": "לַמָּקוֹם"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:25",
-    "trans": "",
+    "trans": "그리고 그들이 사십 일 끝에 그 땅을 정탐하는 데서 돌아왔다",
     "words": [
       {
         "g": "וַיָּשֻׁבוּ"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:26",
-    "trans": "",
+    "trans": "그리고 그들이 가서 바란 광야로, 가데스로 모세와 아론과 이스라엘의 아들들의 온 회중에게 이르렀다. 그리고 그들이 그들과 온 회중에게 말(보고)을 돌려주고, 그들에게 그 땅의 열매를 보여 주었다",
     "words": [
       {
         "g": "וַיֵּלְכוּ"
@@ -869,7 +869,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:27",
-    "trans": "",
+    "trans": "그리고 그들이 그에게 이야기하여 말하였다. \"우리가 당신께서 우리를 보낸 땅에 이르렀습니다. 그리고 참으로 그것은 젖과 꿀이 흐르는 (땅)입니다. 그리고 이것이 그것의 열매입니다.",
     "words": [
       {
         "g": "וַיְסַפְּרוּ־לוֹ"
@@ -912,7 +912,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:28",
-    "trans": "",
+    "trans": "그러나 그 땅에 거주하는 백성은 강하고, 성읍들은 요새화되어 매우 큽니다. 그리고 또한 아낙의 자손들을 우리가 거기서 보았습니다.",
     "words": [
       {
         "g": "אֶפֶס"
@@ -958,7 +958,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:29",
-    "trans": "",
+    "trans": "아말렉은 네게브 땅에 거주하고, 헷 사람과 여부스 사람과 아모리 사람은 산지에 거주하고, 가나안 사람은 바다 곁과 요단 곁에 거주합니다.\"",
     "words": [
       {
         "g": "עֲמָלֵק"
@@ -1010,7 +1010,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:30",
-    "trans": "",
+    "trans": "그리고 갈렙이 모세 앞에서 백성을 잠잠하게 하고 말하였다. \"올라가고 올라가자(반드시 올라가자). 그리고 우리가 그것을 차지하자. 우리가 그것을 할 수 있고 할 수 있기(능히 이길 수 있기) 때문이다.\"",
     "words": [
       {
         "g": "וַיַּהַס"
@@ -1053,7 +1053,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:31",
-    "trans": "",
+    "trans": "그러나 그와 함께 올라갔던 사람들은 말하였다. \"우리는 그 백성에게 올라갈 수 없다. 그가 우리보다 강하기 때문이다.\"",
     "words": [
       {
         "g": "וְהָאֲנָשִׁים"
@@ -1093,7 +1093,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:32",
-    "trans": "",
+    "trans": "그리고 그들이 그들이 정탐한 땅에 대한 나쁜 소문(딥바)을 이스라엘의 아들들에게 내어 말하였다. \"우리가 그것을 정탐하려고 그 안으로 지나간 땅은 그것의 거주자들을 먹는(삼키는) 땅이다. 그리고 우리가 그 가운데서 본 모든 백성은 키(치수)의 사람들이다.",
     "words": [
       {
         "g": "וַיּוֹצִיאוּ"
@@ -1172,7 +1172,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers13'] = [
   },
   {
     "ref": "민수기 13:33",
-    "trans": "",
+    "trans": "그리고 거기서 우리가 네피림을 보았다, 네피림에게서 (난) 아낙의 아들들을. 그리고 우리는 우리의 눈에 메뚜기들 같았고, 그렇게 우리는 그들의 눈에도 그러하였다.\"",
     "words": [
       {
         "g": "וְשָׁם"
