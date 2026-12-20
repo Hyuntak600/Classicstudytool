@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   {
     "ref": "레위기 6:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:2",
-    "trans": "",
+    "trans": "\"아론과 그의 아들들에게 명령하여 말하라. '이것이 번제의 가르침(토라)이다. 그것, 번제는 온 밤 동안 아침까지 제단 위의 타는 곳 위에 있으라. 그리고 제단의 불이 그것으로 타오르게 하라.",
     "words": [
       {
         "g": "צַו"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:3",
-    "trans": "",
+    "trans": "그리고 제사장은 그의 베 옷을 입고, 베 속바지를 그의 살 위에 입으라. 그리고 그는 불이 제단 위에서 번제를 삼킨 재를 들어 내어 그것을 제단 곁에 두라.",
     "words": [
       {
         "g": "וְלָבַשׁ"
@@ -141,7 +141,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:4",
-    "trans": "",
+    "trans": "그리고 그는 그의 옷들을 벗고 다른 옷들을 입고, 재를 진영 밖으로, 정결한 곳으로 내가라.",
     "words": [
       {
         "g": "וּפָשַׁט"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:5",
-    "trans": "",
+    "trans": "그리고 제단 위의 불은 그것으로 타오르게 하여 꺼지지 않게 하라. 그리고 제사장은 아침마다, 아침마다 그 위에 나무를 태우고, 그 위에 번제를 정돈하고, 그 위에 화목제들의 기름들을 연기로 올리라.",
     "words": [
       {
         "g": "וְהָאֵשׁ"
@@ -242,7 +242,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:6",
-    "trans": "",
+    "trans": "불은 항상 제단 위에서 타오르게 하라. 그것이 꺼지지 않게 하라.",
     "words": [
       {
         "g": "אֵשׁ"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:7",
-    "trans": "",
+    "trans": "그리고 이것이 소제의 가르침이다. 아론의 아들들은 그것을 여호와 앞, 제단 앞에 가까이 드리라.",
     "words": [
       {
         "g": "וְזֹאת"
@@ -304,7 +304,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:8",
-    "trans": "",
+    "trans": "그리고 그는 그것에서 그의 한 움큼으로 소제의 고운 가루에서와 그것의 기름에서, 그리고 소제 위에 있는 모든 유향을 들어 내어, 그것의 기념물을 제단 위에서 여호와께 진정시키는 향기로 연기로 올리라.",
     "words": [
       {
         "g": "וְהֵרִים"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:9",
-    "trans": "",
+    "trans": "그리고 그것에서 남은 것은 아론과 그의 아들들이 먹으라. 무교병으로 거룩한 곳에서 먹혀야 한다. 만남의 장막의 뜰에서 그들이 그것을 먹으라.",
     "words": [
       {
         "g": "וְהַנּוֹתֶרֶת"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:10",
-    "trans": "",
+    "trans": "그것은 누룩 든 것으로 구워지지 말라. 그들의 몫으로 내가 그것을 나의 화제들 중에서 주었다. 그것은 속죄제와 속건제처럼 거룩함들의 거룩함이다.",
     "words": [
       {
         "g": "לֹא"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:11",
-    "trans": "",
+    "trans": "아론의 아들들 중 모든 남자가 그것을 먹으라. 여호와의 화제들 중에서 너희 세대들 동안의 영원한 규례이다. 그것들에 닿는 모든 것은 거룩하게 되리라.'\"",
     "words": [
       {
         "g": "כָּל־זָכָר"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:12",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:13",
-    "trans": "",
+    "trans": "\"이것이 아론과 그의 아들들이 그가 기름 부음 받는 날에 여호와께 가까이 드릴 예물이니, 고운 가루 에바의 십분의 일을 항상 드리는 소제로, 그것의 절반은 아침에, 그것의 절반은 저녁에 (드리라).",
     "words": [
       {
         "g": "זֶה"
@@ -568,7 +568,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:14",
-    "trans": "",
+    "trans": "철판 위에서 기름으로 그것이 만들어지리라. 잘 섞어(적셔) 너는 그것을 가져오라. 구운 소제 조각들로 너는 그것을 여호와께 진정시키는 향기로 가까이 드리라.",
     "words": [
       {
         "g": "עַל־מַחֲבַת"
@@ -608,7 +608,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:15",
-    "trans": "",
+    "trans": "그리고 그의 아들들 중에서 그를 대신하여 기름 부음 받은 제사장이 그것을 행하라. 여호와께 영원한 규례이니, 온전히(통째로) 그것이 연기로 올려지리라.",
     "words": [
       {
         "g": "וְהַכֹּהֵן"
@@ -645,7 +645,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:16",
-    "trans": "",
+    "trans": "그리고 제사장의 모든 소제는 온전한 것(통째로 태우는 것)이 되리니, 그것은 먹혀지지 않으리라.\"",
     "words": [
       {
         "g": "וְכָל־מִנְחַת"
@@ -670,7 +670,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:17",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -689,7 +689,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:18",
-    "trans": "",
+    "trans": "\"아론과 그의 아들들에게 말하여 말하라. '이것이 속죄제의 가르침이다. 번제가 잡히는 곳에서 속죄제가 여호와 앞에서 잡히리라. 그것은 거룩함들의 거룩함이다.",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -750,7 +750,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:19",
-    "trans": "",
+    "trans": "그것을 속죄하는(정결하게 하는) 제사장이 그것을 먹으라. 거룩한 곳에서, 만남의 장막의 뜰에서 그것이 먹혀야 한다.",
     "words": [
       {
         "g": "הַכֹּהֵן"
@@ -787,7 +787,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:20",
-    "trans": "",
+    "trans": "그것의 고기에 닿는 모든 것은 거룩하게 되리라. 그리고 그것의 피에서 옷 위에 튀면, 그것이 튄 것을 너는 거룩한 곳에서 빨라.",
     "words": [
       {
         "g": "כֹּל"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:21",
-    "trans": "",
+    "trans": "그리고 그것이 삶아진 질그릇은 깨뜨려라. 그리고 만일 놋그릇에서 그것이 삶아졌으면, 그것을 문질러 닦고 물로 헹구라.",
     "words": [
       {
         "g": "וּכְלִי־חֶרֶשׂ"
@@ -873,7 +873,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:22",
-    "trans": "",
+    "trans": "제사장들 중 모든 남자가 그것을 먹으라. 그것은 거룩함들의 거룩함이다.",
     "words": [
       {
         "g": "כָּל־זָכָר"
@@ -901,7 +901,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus6'] = [
   },
   {
     "ref": "레위기 6:23",
-    "trans": "",
+    "trans": "그리고 거룩한 곳에서 속죄하려고 그것의 피에서 만남의 장막으로 들여온 모든 속죄제는 먹혀지지 말라. 불로 그것이 태워지리라.'\"",
     "words": [
       {
         "g": "וְכָל־חַטָּאת"

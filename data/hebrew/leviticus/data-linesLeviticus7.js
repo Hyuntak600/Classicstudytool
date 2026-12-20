@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   {
     "ref": "레위기 7:1",
-    "trans": "",
+    "trans": "\"'그리고 이것이 속건제(아샴)의 가르침이다. 그것은 거룩함들의 거룩함이다.",
     "words": [
       {
         "g": "וְזֹאת"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:2",
-    "trans": "",
+    "trans": "그들이 번제를 잡는 곳에서 그들이 속건제를 잡으라. 그리고 그것의 피를 그가 제단 위에 둘레에 뿌리라.",
     "words": [
       {
         "g": "בִּמְקוֹם"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:3",
-    "trans": "",
+    "trans": "그리고 그것의 모든 기름을 그가 그것에서 가까이 드리라, 기름진 꼬리와 내장을 덮는 기름과,",
     "words": [
       {
         "g": "וְאֵת"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:4",
-    "trans": "",
+    "trans": "그리고 두 콩팥과 그것들 위에, 허리 위에 있는 기름과, 간 위의 꺼풀을, 콩팥들과 함께 그가 그것을 떼어 내라.",
     "words": [
       {
         "g": "וְאֵת"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:5",
-    "trans": "",
+    "trans": "그리고 제사장이 그것들을 제단 위에서 여호와께 화제로 연기로 올리라. 그것은 속건제이다.",
     "words": [
       {
         "g": "וְהִקְטִיר"
@@ -173,7 +173,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:6",
-    "trans": "",
+    "trans": "제사장들 중 모든 남자가 그것을 먹으라. 거룩한 곳에서 그것이 먹혀야 한다. 그것은 거룩함들의 거룩함이다.",
     "words": [
       {
         "g": "כָּל־זָכָר"
@@ -207,7 +207,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:7",
-    "trans": "",
+    "trans": "속죄제처럼 속건제도 그러하니, 한 가르침이 그것들에게 있다. 그것으로 속죄하는 제사장, 그의 것이 되리라.",
     "words": [
       {
         "g": "כַּחַטָּאת"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:8",
-    "trans": "",
+    "trans": "그리고 사람의 번제를 가까이 드리는 제사장, 그가 가까이 드린 번제의 가죽은 그 제사장의 것이 되리라.",
     "words": [
       {
         "g": "וְהַכֹּהֵן"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:9",
-    "trans": "",
+    "trans": "그리고 화덕에서 구운 모든 소제와, 냄비와 철판 위에서 만든 모든 것은 그것을 가까이 드리는 제사장의 것이 되리라.",
     "words": [
       {
         "g": "וְכָל־מִנְחָה"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:10",
-    "trans": "",
+    "trans": "그리고 기름 섞은 것이나 마른 모든 소제는 아론의 모든 아들들의 것이 되리니, 각 사람이 그의 형제처럼 (똑같이 나누라).",
     "words": [
       {
         "g": "וְכָל־מִנְחָה"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:11",
-    "trans": "",
+    "trans": "그리고 이것이 그가 여호와께 가까이 드릴 화목제의 제물의 가르침이다.",
     "words": [
       {
         "g": "וְזֹאת"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:12",
-    "trans": "",
+    "trans": "만일 그가 감사(토다)로 그것을 가까이 드리면, 그는 감사의 제물과 함께 기름 섞은 무교 과자들과 기름 바른 무교 전병들과 잘 섞은 고운 가루, 기름 섞은 과자들을 가까이 드리라.",
     "words": [
       {
         "g": "אִם"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:13",
-    "trans": "",
+    "trans": "누룩 든 빵의 과자들과 함께 그는 그의 예물을 그의 화목제의 감사의 제물과 함께 가까이 드리라.",
     "words": [
       {
         "g": "עַל־חַלֹּת"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:14",
-    "trans": "",
+    "trans": "그리고 그는 그것에서, 모든 예물에서 하나씩을 여호와께 들어 올리는 제물(테루마)로 가까이 드리라. 화목제의 피를 뿌리는 제사장, 그의 것이 되리라.",
     "words": [
       {
         "g": "וְהִקְרִיב"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:15",
-    "trans": "",
+    "trans": "그리고 그의 화목제의 감사의 제물의 고기는 그의 예물의 날에 먹혀야 한다. 그는 그것에서 아침까지 남겨 두지 말라.",
     "words": [
       {
         "g": "וּבְשַׂר"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:16",
-    "trans": "",
+    "trans": "그리고 만일 그의 예물의 제물이 서원(네데르)이나 자원(네다바)이면, 그가 그의 제물을 가까이 드리는 날에 그것이 먹혀야 하고, 그리고 다음 날에도 그것에서 남은 것은 먹혀도 된다.",
     "words": [
       {
         "g": "וְאִם־נֶדֶר"
@@ -607,7 +607,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:17",
-    "trans": "",
+    "trans": "그리고 제물의 고기에서 셋째 날에 남은 것은 불로 태워지리라.",
     "words": [
       {
         "g": "וְהַנּוֹתָר"
@@ -635,7 +635,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:18",
-    "trans": "",
+    "trans": "그리고 만일 그의 화목제의 제물의 고기에서 셋째 날에 먹히고 먹히면, 그것을 가까이 드린 자는 기쁘게 받아들여지지 않으리라. 그것은 그에게 계산되지 않으리라. 그것은 혐오스러운 것(피굴)이 되리라. 그리고 그것에서 먹는 생명은 그녀의 죄악을 지리라.",
     "words": [
       {
         "g": "וְאִם"
@@ -705,7 +705,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:19",
-    "trans": "",
+    "trans": "그리고 어떤 부정한 것에 닿은 고기는 먹혀지지 말라. 불로 그것이 태워지리라. 그리고 (그 밖의) 고기는, 정결한 모든 자가 고기를 먹을 수 있다.",
     "words": [
       {
         "g": "וְהַבָּשָׂר"
@@ -745,7 +745,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:20",
-    "trans": "",
+    "trans": "그리고 여호와께 속한 화목제의 제물에서 고기를 먹는 생명이 그의 부정이 그 위에 있으면, 그 생명은 그녀의 백성들에게서 끊어지리라.",
     "words": [
       {
         "g": "וְהַנֶּפֶשׁ"
@@ -791,7 +791,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:21",
-    "trans": "",
+    "trans": "그리고 생명이 어떤 부정한 것, 사람(아담)의 부정이나 부정한 짐승이나 어떤 부정한 가증한 것에 닿고, 여호와께 속한 화목제의 제물의 고기에서 먹으면, 그 생명은 그녀의 백성들에게서 끊어지리라.'\"",
     "words": [
       {
         "g": "וְנֶפֶשׁ"
@@ -858,7 +858,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:22",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:23",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하여 말하라. '소와 양과 염소의 모든 기름을 너희는 먹지 말라.",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:24",
-    "trans": "",
+    "trans": "그리고 저절로 죽은 것의 기름과 찢긴 것의 기름은 모든 일에 쓰일 수 있으나, 먹는 것은 너희가 그것을 먹지 말라.",
     "words": [
       {
         "g": "וְחֵלֶב"
@@ -948,7 +948,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:25",
-    "trans": "",
+    "trans": "누구든지 사람이 여호와께 화제로 가까이 드리는 짐승의 기름을 먹는 모든 자, 먹는 그 생명은 그녀의 백성들에게서 끊어지리라.",
     "words": [
       {
         "g": "כִּי"
@@ -994,7 +994,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:26",
-    "trans": "",
+    "trans": "그리고 너희의 모든 거주지들에서 새의 것이든 짐승의 것이든 모든 피를 너희는 먹지 말라.",
     "words": [
       {
         "g": "וְכָל־דָּם"
@@ -1022,7 +1022,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:27",
-    "trans": "",
+    "trans": "어떤 피든지 먹는 모든 생명, 그 생명은 그녀의 백성들에게서 끊어지리라.'\"",
     "words": [
       {
         "g": "כָּל־נֶפֶשׁ"
@@ -1050,7 +1050,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:28",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -1069,7 +1069,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:29",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하여 말하라. '그의 화목제의 제물을 여호와께 가까이 드리는 자는 그의 화목제의 제물에서 그의 예물을 여호와께 가져오라.",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -1115,7 +1115,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:30",
-    "trans": "",
+    "trans": "그의 손들이 여호와의 화제들을 가져오라. 기름을 가슴과 함께 그가 가져오라, 가슴을 여호와 앞에서 흔드는 제물로 흔들려고.",
     "words": [
       {
         "g": "יָדָיו"
@@ -1167,7 +1167,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:31",
-    "trans": "",
+    "trans": "그리고 제사장이 기름을 제단 위에서 연기로 올리라. 그리고 가슴은 아론과 그의 아들들의 것이 되리라.",
     "words": [
       {
         "g": "וְהִקְטִיר"
@@ -1198,7 +1198,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:32",
-    "trans": "",
+    "trans": "그리고 오른쪽 넓적다리는 너희가 너희 화목제의 제물들에서 들어 올리는 제물로 제사장에게 주라.",
     "words": [
       {
         "g": "וְאֵת"
@@ -1229,7 +1229,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:33",
-    "trans": "",
+    "trans": "아론의 아들들 중 화목제의 피와 기름을 가까이 드리는 자, 그의 것이 오른쪽 넓적다리의 몫이 되리라.",
     "words": [
       {
         "g": "הַמַּקְרִיב"
@@ -1269,7 +1269,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:34",
-    "trans": "",
+    "trans": "흔드는 제물의 가슴과 들어 올리는 제물의 넓적다리를 내가 이스라엘의 아들들에게서, 그들의 화목제의 제물들에서 취하여, 그것들을 제사장 아론과 그의 아들들에게 이스라엘의 아들들에게서 (받을) 영원한 규례(몫)로 주었기 때문이다.'",
     "words": [
       {
         "g": "כִּי"
@@ -1336,7 +1336,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:35",
-    "trans": "",
+    "trans": "이것이 아론의 기름 부음(몫)과 그의 아들들의 기름 부음(몫)이니, 여호와의 화제들 중에서, 그가 그들을 여호와께 제사장 직분을 행하도록 가까이 데려온 날에 (정해진 것이다),",
     "words": [
       {
         "g": "זֹאת"
@@ -1379,7 +1379,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:36",
-    "trans": "",
+    "trans": "여호와께서 그가 그들에게 기름 부은 날에 이스라엘의 아들들에게서 그들에게 주라고 명령하신 것이니, 그들의 세대들 동안 영원한 규례이다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -1428,7 +1428,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:37",
-    "trans": "",
+    "trans": "이것이 번제와 소제와 속죄제와 속건제와 위임(밀루임)과 화목제의 제물에 대한 가르침이니,",
     "words": [
       {
         "g": "זֹאת"
@@ -1462,7 +1462,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus7'] = [
   },
   {
     "ref": "레위기 7:38",
-    "trans": "",
+    "trans": "여호와께서 시내 산에서 모세에게 명령하신 것이다, 그가 시내 광야에서 이스라엘의 아들들에게 그들의 예물들을 여호와께 가까이 드리라고 명령하신 날에.\"",
     "words": [
       {
         "g": "אֲשֶׁר"
