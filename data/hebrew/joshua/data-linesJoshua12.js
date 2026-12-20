@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   {
     "ref": "여호수아 12:1",
-    "trans": "",
+    "trans": "그리고 이들은 그 땅의 왕들, 이스라엘의 아들들이 쳐서 그들의 땅을 요단 건너편 해 돋는 쪽, 아르논 골짜기에서 헤르몬 산까지, 그리고 동쪽의 온 아라바를 차지한 자들이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -64,7 +64,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:2",
-    "trans": "",
+    "trans": "헤스본에 거주하던 아모리 사람의 왕 시혼, 그는 아르논 골짜기 가장자리에 있는 아로엘에서부터, 그리고 골짜기 가운데와 길르앗의 절반, 그리고 암몬 아들들의 경계인 얍복 골짜기까지 다스렸다",
     "words": [
       {
         "g": "סִיחוֹן"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:3",
-    "trans": "",
+    "trans": "그리고 아라바를 동쪽으로 긴네롯 바다까지, 그리고 동쪽으로 아라바의 바다, 소금 바다까지 벧여시못의 길로, 그리고 남쪽(테만)으로 비스가 비탈들 아래까지",
     "words": [
       {
         "g": "וְהָעֲרָבָה"
@@ -186,7 +186,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:4",
-    "trans": "",
+    "trans": "그리고 르바 사람들(레파임)의 남은 자 중 하나로 아스다롯과 에드레이에 거주하던 바산 왕 옥의 경계",
     "words": [
       {
         "g": "וּגְבוּל"
@@ -220,7 +220,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:5",
-    "trans": "",
+    "trans": "그리고 그가 헤르몬 산과 살르가와 온 바산을 그술 사람과 마아가 사람의 경계까지, 그리고 길르앗의 절반을 헤스본 왕 시혼의 경계까지 다스렸다",
     "words": [
       {
         "g": "וּמֹשֵׁל"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:6",
-    "trans": "",
+    "trans": "여호와의 종 모세와 이스라엘의 아들들이 그들을 쳤다. 그리고 여호와의 종 모세가 그것을 르우벤 사람과 갓 사람과 므낫세 지파의 절반에게 소유로 주었다",
     "words": [
       {
         "g": "מֹשֶׁה"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:7",
-    "trans": "",
+    "trans": "그리고 이들은 그 땅의 왕들, 여호수아와 이스라엘의 아들들이 요단 건너편 서쪽, 레바논 골짜기의 바알갓에서부터 세일로 올라가는 민둥산까지 친 자들이다. 그리고 여호수아가 그것을 이스라엘의 지파들에게 그들의 나뉨대로 소유로 주었다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:8",
-    "trans": "",
+    "trans": "산지와 저지대와 아라바와 비탈들과 광야와 네게브에서, 헷 사람, 아모리 사람, 가나안 사람, 브리스 사람, 히위 사람, 여부스 사람을",
     "words": [
       {
         "g": "בָּהָר"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:9",
-    "trans": "",
+    "trans": "여리고 왕 하나, 벧엘 곁에 있는 아이 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:10",
-    "trans": "",
+    "trans": "예루살렘 왕 하나, 헤브론 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:11",
-    "trans": "",
+    "trans": "야르뭇 왕 하나, 라기스 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -521,7 +521,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:12",
-    "trans": "",
+    "trans": "에글론 왕 하나, 게셀 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -546,7 +546,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:13",
-    "trans": "",
+    "trans": "드빌 왕 하나, 게델 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:14",
-    "trans": "",
+    "trans": "호르마 왕 하나, 아랏 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:15",
-    "trans": "",
+    "trans": "립나 왕 하나, 아둘람 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -621,7 +621,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:16",
-    "trans": "",
+    "trans": "막게다 왕 하나, 벧엘 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -646,7 +646,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:17",
-    "trans": "",
+    "trans": "답부아 왕 하나, 헤벨 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -671,7 +671,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:18",
-    "trans": "",
+    "trans": "아벡 왕 하나, 랏사론 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -696,7 +696,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:19",
-    "trans": "",
+    "trans": "마돈 왕 하나, 하솔 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -721,7 +721,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:20",
-    "trans": "",
+    "trans": "시므론 므론 왕 하나, 악삽 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -749,7 +749,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:21",
-    "trans": "",
+    "trans": "다아낙 왕 하나, 므깃도 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -774,7 +774,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:22",
-    "trans": "",
+    "trans": "게데스 왕 하나, 갈멜의 욕느암 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -799,7 +799,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:23",
-    "trans": "",
+    "trans": "돌의 높은 곳의 돌 왕 하나, 길갈의 고임 왕 하나",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -830,7 +830,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua12'] = [
   },
   {
     "ref": "여호수아 12:24",
-    "trans": "",
+    "trans": "디르사 왕 하나. 모든 왕이 서른하나였다",
     "words": [
       {
         "g": "מֶלֶךְ"
