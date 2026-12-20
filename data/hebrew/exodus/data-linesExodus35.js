@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   {
     "ref": "출애굽기 35:1",
-    "trans": "",
+    "trans": "그리고 모세가 이스라엘의 아들들의 온 회중을 모으고 그들에게 말하였다. \"이것들이 여호와께서 행하라고 명령하신 말씀들이다.",
     "words": [
       {
         "g": "וַיַּקְהֵל"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:2",
-    "trans": "",
+    "trans": "엿새 동안 일이 행해지고, 일곱째 날은 너희에게 거룩함, 여호와께 안식들의 안식이 되리라. 그것에 일을 하는 모든 자는 죽임을 당하리라.",
     "words": [
       {
         "g": "שֵׁשֶׁת"
@@ -104,7 +104,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:3",
-    "trans": "",
+    "trans": "너희는 안식일에 너희의 모든 거주지들에서 불을 피우지 말라.\"",
     "words": [
       {
         "g": "לֹא־תְבַעֲרוּ"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:4",
-    "trans": "",
+    "trans": "그리고 모세가 이스라엘의 아들들의 온 회중에게 말하여 말하였다. \"이것이 여호와께서 명령하여 말씀하신 일이다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:5",
-    "trans": "",
+    "trans": "'너희 중에서 여호와께 예물(테루마)을 취하라. 그의 마음이 자원하는 모든 자가 그것, 여호와의 예물을 가져오게 하라. 금과 은과 놋,",
     "words": [
       {
         "g": "קְחוּ"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:6",
-    "trans": "",
+    "trans": "그리고 청색 실과 자색 실과 주홍 실과 가는 베와 염소 털,",
     "words": [
       {
         "g": "וּתְכֵלֶת"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:7",
-    "trans": "",
+    "trans": "그리고 붉게 물들인 숫양의 가죽들과 돌고래 가죽들과 싯딤 나무,",
     "words": [
       {
         "g": "וְעֹרֹת"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:8",
-    "trans": "",
+    "trans": "그리고 등불을 위한 기름과, 기름 부음의 기름과 향료들의 향을 위한 향료들,",
     "words": [
       {
         "g": "וְשֶׁמֶן"
@@ -296,7 +296,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:9",
-    "trans": "",
+    "trans": "그리고 호마노 돌들과 에봇과 흉패에 물릴 돌들이다.",
     "words": [
       {
         "g": "וְאַבְנֵי־שֹׁהַם"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:10",
-    "trans": "",
+    "trans": "그리고 너희 중에 마음이 지혜로운 모든 자가 와서 여호와께서 명령하신 모든 것을 만들게 하라.",
     "words": [
       {
         "g": "וְכָל־חֲכַם־לֵב"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:11",
-    "trans": "",
+    "trans": "성막과 그것의 장막과 그것의 덮개, 그것의 갈고리들과 그것의 널판들, 그것의 띠들, 그것의 기둥들과 그것의 받침들,",
     "words": [
       {
         "g": "אֶת־הַמִּשְׁכָּן"
@@ -380,7 +380,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:12",
-    "trans": "",
+    "trans": "궤와 그것의 채들, 속죄소와 가리는 휘장,",
     "words": [
       {
         "g": "אֶת־הָאָרֹן"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:13",
-    "trans": "",
+    "trans": "상과 그것의 채들과 그것의 모든 기구들과 얼굴의 빵,",
     "words": [
       {
         "g": "אֶת־הַשֻּׁלְחָן"
@@ -430,7 +430,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:14",
-    "trans": "",
+    "trans": "그리고 빛을 위한 등잔대와 그것의 기구들과 그것의 등잔들과 빛을 위한 기름,",
     "words": [
       {
         "g": "וְאֶת־מְנֹרַת"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:15",
-    "trans": "",
+    "trans": "그리고 향의 제단과 그것의 채들, 그리고 기름 부음의 기름과 향료들의 향, 그리고 성막의 입구를 위한 입구의 막,",
     "words": [
       {
         "g": "וְאֶת־מִזְבַּח"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:16",
-    "trans": "",
+    "trans": "번제의 제단과 그것에 딸린 놋 석쇠, 그것의 채들과 그것의 모든 기구들, 물두멍과 그것의 받침,",
     "words": [
       {
         "g": "אֵת"
@@ -541,7 +541,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:17",
-    "trans": "",
+    "trans": "뜰의 휘장들, 그것의 기둥들과 그것의 받침들, 그리고 뜰의 문의 막,",
     "words": [
       {
         "g": "אֵת"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:18",
-    "trans": "",
+    "trans": "성막의 말뚝들과 뜰의 말뚝들과 그것들의 줄들,",
     "words": [
       {
         "g": "אֶת־יִתְדֹת"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:19",
-    "trans": "",
+    "trans": "거룩한 곳에서 섬기기 위한 짠 옷들, 제사장 아론을 위한 거룩한 옷들과 제사장 직분을 행할 그의 아들들의 옷들을.'\"",
     "words": [
       {
         "g": "אֶת־בִּגְדֵי"
@@ -637,7 +637,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:20",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들의 온 회중이 모세 앞에서 나갔다",
     "words": [
       {
         "g": "וַיֵּצְאוּ"
@@ -659,7 +659,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:21",
-    "trans": "",
+    "trans": "그리고 그의 마음이 그를 들어 올린(감동시킨) 모든 사람이 왔고, 그의 영이 그를 자원하게 한 모든 자가 만남의 장막의 일과 그것의 모든 섬김과 거룩한 옷들을 위하여 여호와의 예물을 가져왔다",
     "words": [
       {
         "g": "וַיָּבֹאוּ"
@@ -720,7 +720,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:22",
-    "trans": "",
+    "trans": "그리고 남자들이 여자들과 함께(더불어) 왔다. 마음이 자원하는 모든 자가 갈고리(브로치)와 코걸이와 반지와 목걸이, 모든 금 기구를 가져왔다. 그리고 여호와께 금의 흔드는 제물을 흔든 모든 사람이 (가져왔다)",
     "words": [
       {
         "g": "וַיָּבֹאוּ"
@@ -784,7 +784,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:23",
-    "trans": "",
+    "trans": "그리고 그에게 청색 실과 자색 실과 주홍 실과 가는 베와 염소 털과 붉게 물들인 숫양의 가죽들과 돌고래 가죽들이 있는 모든 사람이 가져왔다",
     "words": [
       {
         "g": "וְכָל־אִישׁ"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:24",
-    "trans": "",
+    "trans": "은과 놋의 예물을 들어 올리는 모든 자가 여호와의 예물을 가져왔다. 그리고 그에게 섬김의 모든 일을 위한 싯딤 나무가 있는 모든 자가 가져왔다",
     "words": [
       {
         "g": "כָּל־מֵרִים"
@@ -894,7 +894,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:25",
-    "trans": "",
+    "trans": "그리고 마음이 지혜로운 모든 여자가 그녀의 손으로 실을 자았다. 그리고 그들이 자은 것, 청색 실과 자색 실과 주홍 실과 가는 베를 가져왔다",
     "words": [
       {
         "g": "וְכָל־אִשָּׁה"
@@ -934,7 +934,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:26",
-    "trans": "",
+    "trans": "그리고 그녀들의 마음이 그녀들을 지혜로 들어 올린 모든 여자들이 염소 털을 자았다",
     "words": [
       {
         "g": "וְכָל־הַנָּשִׁים"
@@ -965,7 +965,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:27",
-    "trans": "",
+    "trans": "그리고 족장들이 호마노 돌들과 에봇과 흉패에 물릴 돌들을 가져왔다",
     "words": [
       {
         "g": "וְהַנְּשִׂאִם"
@@ -1002,7 +1002,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:28",
-    "trans": "",
+    "trans": "그리고 향료와, 빛을 위한 그리고 기름 부음의 기름을 위한 그리고 향료들의 향을 위한 기름을 (가져왔다)",
     "words": [
       {
         "g": "וְאֶת־הַבֹּשֶׂם"
@@ -1030,7 +1030,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:29",
-    "trans": "",
+    "trans": "여호와께서 모세의 손으로 만들라고 명령하신 모든 일을 위하여 가져오려고 그들의 마음이 그들을 자원하게 한 모든 남자와 여자, 이스라엘의 아들들이 여호와께 자원하는 예물(네다바)을 가져왔다",
     "words": [
       {
         "g": "כָּל־אִישׁ"
@@ -1088,7 +1088,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:30",
-    "trans": "",
+    "trans": "그리고 모세가 이스라엘의 아들들에게 말하였다. \"보라, 여호와께서 유다 지파의 훌의 아들 우리의 아들 브살렐을 이름으로 부르셨다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1134,7 +1134,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:31",
-    "trans": "",
+    "trans": "그리고 그가 그를 하나님의 영으로, 지혜와 명철과 지식과 모든 일(솜씨)로 채우셨다,",
     "words": [
       {
         "g": "וַיְמַלֵּא"
@@ -1165,7 +1165,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:32",
-    "trans": "",
+    "trans": "그리고 생각들을 생각하여 금과 은과 놋으로 만들게 하고,",
     "words": [
       {
         "g": "וְלַחְשֹׁב"
@@ -1190,7 +1190,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:33",
-    "trans": "",
+    "trans": "그리고 물릴 돌을 깎는 일과 나무를 깎는 일로 생각해 낸 모든 일에서 만들게 하셨다.",
     "words": [
       {
         "g": "וּבַחֲרֹשֶׁת"
@@ -1221,7 +1221,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:34",
-    "trans": "",
+    "trans": "그리고 가르치는 것을 그가 그의 마음에 주셨으니, 그와 단 지파의 아히사막의 아들 오홀리압에게이다.",
     "words": [
       {
         "g": "וּלְהוֹרֹת"
@@ -1249,7 +1249,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus35'] = [
   },
   {
     "ref": "출애굽기 35:35",
-    "trans": "",
+    "trans": "그가 그들을 마음의 지혜로 채우셔서, 깎는 자와 생각해 내는 자(도안하는 자)와 청색 실과 자색 실과 주홍 실과 가는 베로 수놓는 자와 짜는 자의 모든 일을 하게 하셨으니, 모든 일을 하는 자들이요 생각들을 생각해 내는 자들이다.",
     "words": [
       {
         "g": "מִלֵּא"
