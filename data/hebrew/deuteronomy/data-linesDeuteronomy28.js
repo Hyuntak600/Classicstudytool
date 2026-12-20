@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   {
     "ref": "신명기 28:1",
-    "trans": "",
+    "trans": "그리고 만일 네가 여호와 너의 하나님의 음성을 듣고 들어, 내가 오늘 너에게 명령하는 그의 모든 계명들을 지켜 행하면, 여호와 너의 하나님께서 너를 땅의 모든 민족들 위에 높게(엘욘) 하시리라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -70,7 +70,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:2",
-    "trans": "",
+    "trans": "그리고 이 모든 축복들이 너에게 와서 너를 따라잡으리라(힛시구카), 네가 여호와 너의 하나님의 음성을 들으면",
     "words": [
       {
         "g": "וּבָאוּ"
@@ -107,7 +107,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:3",
-    "trans": "",
+    "trans": "너는 성읍에서 축복받고, 너는 밭에서 축복받으리라",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:4",
-    "trans": "",
+    "trans": "너의 태의 열매와 너의 땅(아다마)의 열매와 너의 짐승의 열매, 너의 소의 새끼와 너의 양 떼의 새끼가 축복받으리라",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:5",
-    "trans": "",
+    "trans": "너의 바구니와 너의 반죽 그릇(미슈에레트)이 축복받으리라",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:6",
-    "trans": "",
+    "trans": "너는 네가 들어올 때에 축복받고, 너는 네가 나갈 때에 축복받으리라",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -210,7 +210,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:7",
-    "trans": "",
+    "trans": "여호와께서 너를 거슬러 일어나는 너의 원수들을 너의 앞에서 치임을 당하게 하시리라. 한 길로 그들이 너에게로 나오나, 일곱 길로 그들이 너의 앞에서 도망하리라",
     "words": [
       {
         "g": "יִתֵּן"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:8",
-    "trans": "",
+    "trans": "여호와께서 너와 함께 너의 곳간들에, 그리고 너의 손을 내미는 모든 것에 축복을 명령하시리라. 그리고 그가 여호와 너의 하나님께서 너에게 주시는 땅에서 너를 축복하시리라",
     "words": [
       {
         "g": "יְצַו"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:9",
-    "trans": "",
+    "trans": "여호와께서 너를 그가 너에게 맹세하신 대로 그에게 거룩한 백성으로 세우시리라, 네가 여호와 너의 하나님의 계명들을 지키고 그의 길들로 걸으면",
     "words": [
       {
         "g": "יְקִימְךָ"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:10",
-    "trans": "",
+    "trans": "그리고 땅의 모든 백성들이 여호와의 이름이 너 위에 불리는 것을 보고 너를 두려워하리라",
     "words": [
       {
         "g": "וְרָאוּ"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:11",
-    "trans": "",
+    "trans": "그리고 여호와께서 여호와께서 너의 조상들에게 너에게 주리라 맹세하신 땅(아다마) 위에서 너의 태의 열매와 너의 짐승의 열매와 너의 땅의 열매에 좋은 것으로 너를 넘치게 하시리라",
     "words": [
       {
         "g": "וְהוֹתִרְךָ"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:12",
-    "trans": "",
+    "trans": "여호와께서 너에게 그의 좋은 보고, 하늘을 여셔서 너의 땅의 비를 그것의 때에 주시고, 너의 손의 모든 일을 축복하시리라. 그리고 너는 많은 민족들에게 꾸어 주고, 너는 꾸지 않으리라",
     "words": [
       {
         "g": "יִפְתַּח"
@@ -519,7 +519,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:13",
-    "trans": "",
+    "trans": "그리고 여호와께서 너를 머리가 되게 하시고 꼬리가 되게 하지 않으시리라. 그리고 너는 오직 위에 있고 아래에 있지 않으리라, 네가 내가 오늘 너에게 지켜 행하라고 명령하는 여호와 너의 하나님의 계명들에게 들으면,",
     "words": [
       {
         "g": "וּנְתָנְךָ"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:14",
-    "trans": "",
+    "trans": "그리고 네가 내가 오늘 너희에게 명령하는 모든 말들에서 오른쪽으로나 왼쪽으로 치우쳐 다른 신들 뒤를 따라가 그것들을 섬기지 않으면",
     "words": [
       {
         "g": "וְלֹא"
@@ -641,7 +641,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:15",
-    "trans": "",
+    "trans": "그러나 만일 네가 여호와 너의 하나님의 음성을 듣지 않아 내가 오늘 너에게 명령하는 그의 모든 계명들과 그의 규례들을 지켜 행하지 않으면, 이 모든 저주들이 너에게 와서 너를 따라잡으리라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -705,7 +705,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:16",
-    "trans": "",
+    "trans": "너는 성읍에서 저주받고, 너는 밭에서 저주받으리라",
     "words": [
       {
         "g": "אָרוּר"
@@ -730,7 +730,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:17",
-    "trans": "",
+    "trans": "너의 바구니와 너의 반죽 그릇이 저주받으리라",
     "words": [
       {
         "g": "אָרוּר"
@@ -746,7 +746,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:18",
-    "trans": "",
+    "trans": "너의 태의 열매와 너의 땅의 열매, 너의 소의 새끼와 너의 양 떼의 새끼가 저주받으리라",
     "words": [
       {
         "g": "אָרוּר"
@@ -777,7 +777,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:19",
-    "trans": "",
+    "trans": "너는 네가 들어올 때에 저주받고, 너는 네가 나갈 때에 저주받으리라",
     "words": [
       {
         "g": "אָרוּר"
@@ -802,7 +802,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:20",
-    "trans": "",
+    "trans": "여호와께서 너에게 저주(므에라)와 혼란(므후마)과 책망(믹에레트)을 네가 행하려고 너의 손을 내미는 모든 것에 보내시리라, 네가 멸하고 속히 망하기까지, 네가 나를 버린 너의 행위들의 악 때문에",
     "words": [
       {
         "g": "יְשַׁלַּח"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:21",
-    "trans": "",
+    "trans": "여호와께서 너에게 역병을 붙게 하시리라, 그가 너를 네가 차지하러 들어가는 땅(아다마) 위에서 끝장내시기까지",
     "words": [
       {
         "g": "יַדְבֵּק"
@@ -909,7 +909,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:22",
-    "trans": "",
+    "trans": "여호와께서 너를 폐병과 열병과 염증과 뜨거운 열과 칼과 마름병(쉬다폰)과 깜부기병(예라콘)으로 치시리라. 그리고 그것들이 네가 망하기까지 너를 뒤쫓으리라",
     "words": [
       {
         "g": "יַכְּכָה"
@@ -952,7 +952,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:23",
-    "trans": "",
+    "trans": "그리고 너의 머리 위에 있는 너의 하늘은 놋이 되고, 너의 아래에 있는 땅은 철이 되리라",
     "words": [
       {
         "g": "וְהָיוּ"
@@ -983,7 +983,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:24",
-    "trans": "",
+    "trans": "여호와께서 너의 땅의 비를 가루와 먼지로 주시리라. 하늘에서 그것이 너에게 내려오리라, 네가 멸하기까지",
     "words": [
       {
         "g": "יִתֵּן"
@@ -1023,7 +1023,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:25",
-    "trans": "",
+    "trans": "여호와께서 너를 너의 원수들 앞에서 치임을 당하게 하시리라. 한 길로 너는 그에게로 나가나, 일곱 길로 너는 그의 앞에서 도망하리라. 그리고 너는 땅의 모든 왕국들에게 공포(자아바)가 되리라",
     "words": [
       {
         "g": "יִתֶּנְךָ"
@@ -1084,7 +1084,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:26",
-    "trans": "",
+    "trans": "그리고 너의 시체는 하늘의 모든 새와 땅의 짐승에게 먹을 것이 되리라. 그리고 쫓아낼 자가 없으리라",
     "words": [
       {
         "g": "וְהָיְתָה"
@@ -1118,7 +1118,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:27",
-    "trans": "",
+    "trans": "여호와께서 너를 이집트의 종기와 혹들과 옴과 가려움으로 치시리라, 네가 그것에서 고침을 받을 수 없게",
     "words": [
       {
         "g": "יַכְּכָה"
@@ -1155,7 +1155,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:28",
-    "trans": "",
+    "trans": "여호와께서 너를 미침과 눈멂과 마음의 경악(팀혼 레바브)으로 치시리라",
     "words": [
       {
         "g": "יַכְּכָה"
@@ -1180,7 +1180,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:29",
-    "trans": "",
+    "trans": "그리고 너는 대낮에 더듬으리라, 눈먼 자가 어둠 속에서 더듬듯이. 그리고 너는 너의 길들을 형통하게 하지 못하리라. 그리고 너는 모든 날들 동안 오직 억압받고 강탈당하는 자가 되리라. 그리고 구원할 자가 없으리라",
     "words": [
       {
         "g": "וְהָיִיתָ"
@@ -1238,7 +1238,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:30",
-    "trans": "",
+    "trans": "네가 아내와 약혼하나 다른 남자가 그녀와 동침하리라. 네가 집을 지으나 그 안에 거주하지 못하리라. 네가 포도원을 심으나 그것을 쓰지 못하리라",
     "words": [
       {
         "g": "אִשָּׁה"
@@ -1284,7 +1284,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:31",
-    "trans": "",
+    "trans": "너의 소가 너의 눈앞에서 잡히나 너는 그것에서 먹지 못하리라. 너의 나귀가 너의 앞에서 강탈되어 너에게 돌아오지 않으리라. 너의 양 떼가 너의 원수들에게 주어지나 너에게 구원할 자가 없으리라",
     "words": [
       {
         "g": "שׁוֹרְךָ"
@@ -1345,7 +1345,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:32",
-    "trans": "",
+    "trans": "너의 아들들과 너의 딸들이 다른 백성에게 주어지고, 너의 눈들이 보며 온종일 그들을 그리워하여 쇠하리라. 그리고 너의 손에 힘(엘)이 없으리라",
     "words": [
       {
         "g": "בָּנֶיךָ"
@@ -1391,7 +1391,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:33",
-    "trans": "",
+    "trans": "너의 땅의 열매와 너의 모든 수고를 네가 알지 못한 백성이 먹으리라. 그리고 너는 모든 날들 동안 오직 억압받고 짓눌리는 자가 되리라",
     "words": [
       {
         "g": "פְּרִי"
@@ -1434,7 +1434,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:34",
-    "trans": "",
+    "trans": "그리고 너는 너의 눈들이 볼 광경 때문에 미치리라",
     "words": [
       {
         "g": "וְהָיִיתָ"
@@ -1459,7 +1459,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:35",
-    "trans": "",
+    "trans": "여호와께서 너를 무릎들 위와 넓적다리들 위에 악한 종기로 치시리라, 네가 고침을 받을 수 없게, 너의 발바닥에서부터 너의 정수리까지",
     "words": [
       {
         "g": "יַכְּכָה"
@@ -1505,7 +1505,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:36",
-    "trans": "",
+    "trans": "여호와께서 너와 네가 너의 위에 세울 너의 왕을 너도 너의 조상들도 알지 못한 민족에게로 끌고 가시리라. 그리고 너는 거기서 다른 신들, 나무와 돌을 섬기리라",
     "words": [
       {
         "g": "יוֹלֵךְ"
@@ -1566,7 +1566,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:37",
-    "trans": "",
+    "trans": "그리고 너는 여호와께서 너를 몰아내실 모든 백성들 가운데서 놀람(샴마)과 속담(마샬)과 조롱(슈니나)이 되리라",
     "words": [
       {
         "g": "וְהָיִיתָ"
@@ -1600,7 +1600,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:38",
-    "trans": "",
+    "trans": "많은 씨를 너는 밭에 내어 가나 적게 너는 거두어들이리라. 메뚜기가 그것을 먹어 치울 것이기 때문이다",
     "words": [
       {
         "g": "זֶרַע"
@@ -1634,7 +1634,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:39",
-    "trans": "",
+    "trans": "포도원들을 너는 심고 가꾸나 포도주를 너는 마시지 못하고 저장하지 못하리라. 벌레가 그것을 먹을 것이기 때문이다",
     "words": [
       {
         "g": "כְּרָמִים"
@@ -1671,7 +1671,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:40",
-    "trans": "",
+    "trans": "올리브나무들이 너에게 너의 모든 경계에 있으나 기름을 너는 바르지 못하리라. 너의 올리브가 떨어질 것이기 때문이다",
     "words": [
       {
         "g": "זֵיתִים"
@@ -1708,7 +1708,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:41",
-    "trans": "",
+    "trans": "아들들과 딸들을 너는 낳으나 그들이 너의 것이 되지 못하리라. 그들이 포로로 갈 것이기 때문이다",
     "words": [
       {
         "g": "בָּנִים"
@@ -1739,7 +1739,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:42",
-    "trans": "",
+    "trans": "너의 모든 나무와 너의 땅의 열매를 매미(츨라찰)가 차지하리라",
     "words": [
       {
         "g": "כָּל־עֵצְךָ"
@@ -1761,7 +1761,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:43",
-    "trans": "",
+    "trans": "너의 가운데 있는 나그네는 너보다 위로, 위로 올라가고, 너는 아래로, 아래로 내려가리라",
     "words": [
       {
         "g": "הַגֵּר"
@@ -1801,7 +1801,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:44",
-    "trans": "",
+    "trans": "그는 너에게 꾸어 주고 너는 그에게 꾸어 주지 못하리라. 그는 머리가 되고 너는 꼬리가 되리라",
     "words": [
       {
         "g": "הוּא"
@@ -1841,7 +1841,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:45",
-    "trans": "",
+    "trans": "그리고 이 모든 저주들이 너에게 와서 너를 뒤쫓아 너를 따라잡으리라, 네가 멸하기까지, 네가 여호와 너의 하나님의 음성을 들어 그가 너에게 명령하신 그의 계명들과 그의 규례들을 지키지 않았기 때문에",
     "words": [
       {
         "g": "וּבָאוּ"
@@ -1902,7 +1902,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:46",
-    "trans": "",
+    "trans": "그리고 그것들이 너와 너의 씨에게 영원히 표적과 이적이 되리라",
     "words": [
       {
         "g": "וְהָיוּ"
@@ -1927,7 +1927,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:47",
-    "trans": "",
+    "trans": "네가 모든 것이 많을 때에 기쁨과 마음의 즐거움으로 여호와 너의 하나님을 섬기지 않았기 때문에,",
     "words": [
       {
         "g": "תַּחַת"
@@ -1964,7 +1964,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:48",
-    "trans": "",
+    "trans": "너는 여호와께서 너에게 보내실 너의 원수들을 굶주림과 목마름과 헐벗음과 모든 것의 부족 가운데 섬기리라. 그리고 그가 너의 목 위에 철 멍에를 두시리라, 그가 너를 멸하시기까지",
     "words": [
       {
         "g": "וְעָבַדְתָּ"
@@ -2025,7 +2025,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:49",
-    "trans": "",
+    "trans": "여호와께서 너를 거슬러 멀리서, 땅의 끝에서 한 민족을 들어 올리시리라, 독수리가 날아오듯이, 네가 그의 말(언어)을 알아듣지 못하는 민족을,",
     "words": [
       {
         "g": "יִשָּׂא"
@@ -2074,7 +2074,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:50",
-    "trans": "",
+    "trans": "얼굴이 강한(사나운) 민족, 늙은이의 얼굴을 들지(존중하지) 않고 젊은이를 불쌍히 여기지 않는 민족을",
     "words": [
       {
         "g": "גּוֹי"
@@ -2111,7 +2111,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:51",
-    "trans": "",
+    "trans": "그리고 그가 너의 짐승의 열매와 너의 땅의 열매를 먹으리라, 네가 멸하기까지. 그는 너에게 곡식과 새 포도주와 기름, 너의 소의 새끼와 너의 양 떼의 새끼를 남기지 않으리라, 그가 너를 망하게 하기까지",
     "words": [
       {
         "g": "וְאָכַל"
@@ -2175,7 +2175,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:52",
-    "trans": "",
+    "trans": "그리고 그가 너의 모든 성문들에서 너를 에워싸리라, 네가 의지하던 높고 요새화된 너의 성벽들이 너의 온 땅에서 무너지기까지. 그리고 그가 여호와 너의 하나님께서 너에게 주신 너의 온 땅에서 너의 모든 성문들에서 너를 에워싸리라",
     "words": [
       {
         "g": "וְהֵצַר"
@@ -2248,7 +2248,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:53",
-    "trans": "",
+    "trans": "그리고 너는 너의 원수가 너를 괴롭힐 에워쌈과 곤경 가운데서 너의 태의 열매, 여호와 너의 하나님께서 너에게 주신 너의 아들들과 너의 딸들의 살을 먹으리라",
     "words": [
       {
         "g": "וְאָכַלְתָּ"
@@ -2297,7 +2297,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:54",
-    "trans": "",
+    "trans": "너희 가운데 부드럽고 매우 섬세한 사람, 그의 눈이 그의 형제와 그의 품의 아내와 그가 남겨 둔 그의 남은 아들들에게 악하리라(인색하리라),",
     "words": [
       {
         "g": "הָאִישׁ"
@@ -2346,7 +2346,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:55",
-    "trans": "",
+    "trans": "그가 먹는 그의 아들들의 살에서 그들 중 하나에게도 주지 않으려고. 너의 원수가 너의 모든 성문들에서 너를 괴롭힐 에워쌈과 곤경 가운데서 그에게 아무것도 남지 않았기 때문이다",
     "words": [
       {
         "g": "מִתֵּת"
@@ -2404,7 +2404,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:56",
-    "trans": "",
+    "trans": "너희 가운데 부드럽고 섬세하여 섬세함과 부드러움 때문에 그녀의 발바닥을 땅 위에 놓으려고 시도하지도 않던 여자, 그녀의 눈이 그녀의 품의 남편과 그녀의 아들과 그녀의 딸에게 악하리라,",
     "words": [
       {
         "g": "הָרַכָּה"
@@ -2459,7 +2459,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:57",
-    "trans": "",
+    "trans": "그리고 그녀의 다리 사이에서 나오는 그녀의 태반과 그녀가 낳을 그녀의 아들들에게. 그녀가 모든 것의 부족 가운데서 은밀히 그것들을 먹을 것이기 때문이다, 너의 원수가 너의 성문들에서 너를 괴롭힐 에워쌈과 곤경 가운데서",
     "words": [
       {
         "g": "וּבְשִׁלְיָתָהּ"
@@ -2517,7 +2517,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:58",
-    "trans": "",
+    "trans": "만일 네가 이 책에 쓰인 이 가르침의 모든 말들을 지켜 행하지 않아, 이 영광스럽고 두려운 이름, 여호와 너의 하나님을 경외하지 않으면,",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -2575,7 +2575,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:59",
-    "trans": "",
+    "trans": "여호와께서 너의 재앙들과 너의 씨의 재앙들을 기이하게 하시리라(히플라), 크고 오래가는 재앙들과 악하고 오래가는 병들을",
     "words": [
       {
         "g": "וְהִפְלָא"
@@ -2618,7 +2618,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:60",
-    "trans": "",
+    "trans": "그리고 그가 네가 두려워하던 이집트의 모든 질병을 너에게 돌아오게 하시리라. 그리고 그것들이 너에게 붙으리라",
     "words": [
       {
         "g": "וְהֵשִׁיב"
@@ -2655,7 +2655,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:61",
-    "trans": "",
+    "trans": "또한 이 가르침의 책에 쓰이지 않은 모든 병과 모든 재앙을 여호와께서 너에게 올리시리라(일으키시리라), 네가 멸하기까지",
     "words": [
       {
         "g": "גַּם"
@@ -2704,7 +2704,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:62",
-    "trans": "",
+    "trans": "그리고 너희는 하늘의 별들처럼 많았던 대신에 적은 수의 사람들로 남으리라, 네가 여호와 너의 하나님의 음성을 듣지 않았기 때문에",
     "words": [
       {
         "g": "וְנִשְׁאַרְתֶּם"
@@ -2753,7 +2753,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:63",
-    "trans": "",
+    "trans": "그리고 여호와께서 너희를 좋게 하시고 너희를 많게 하시려고 너희 위에 기뻐하셨던 대로, 그렇게 여호와께서 너희를 망하게 하시고 너희를 멸하시려고 너희 위에 기뻐하시리라. 그리고 너희는 네가 차지하러 들어가는 땅(아다마)에서 뽑히리라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -2826,7 +2826,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:64",
-    "trans": "",
+    "trans": "그리고 여호와께서 너를 땅의 끝에서부터 땅의 끝까지 모든 백성들 가운데 흩으시리라. 그리고 너는 거기서 너도 너의 조상들도 알지 못한 다른 신들, 나무와 돌을 섬기리라",
     "words": [
       {
         "g": "וֶהֱפִיצְךָ"
@@ -2884,7 +2884,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:65",
-    "trans": "",
+    "trans": "그리고 그 민족들 가운데서 너는 쉬지 못하고, 너의 발바닥에 쉴 곳(마노아흐)이 없으리라. 그리고 여호와께서 거기서 너에게 떠는 마음과 눈들의 쇠함과 생명의 시들음(데아본)을 주시리라",
     "words": [
       {
         "g": "וּבַגּוֹיִם"
@@ -2942,7 +2942,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:66",
-    "trans": "",
+    "trans": "그리고 너의 생명이 너의 앞에 매달려 있으리라. 그리고 너는 밤과 낮에 두려워하고, 너의 생명을 믿지(확신하지) 못하리라",
     "words": [
       {
         "g": "וְהָיוּ"
@@ -2982,7 +2982,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:67",
-    "trans": "",
+    "trans": "아침에 너는 말하리라. '누가 주어 저녁이 되기를!' 그리고 저녁에 너는 말하리라. '누가 주어 아침이 되기를!' 네가 두려워할 너의 마음의 두려움 때문에, 그리고 네가 볼 너의 눈들의 광경 때문에",
     "words": [
       {
         "g": "בַּבֹּקֶר"
@@ -3037,7 +3037,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:68",
-    "trans": "",
+    "trans": "그리고 여호와께서 너를 배들로 이집트로 돌아가게 하시리라, 내가 너에게 '너는 다시는 그것을 보지 않으리라' 말한 길로. 그리고 너희는 거기서 너희의 원수들에게 남종들과 여종들로 팔리려 하나, 사는 자가 없으리라",
     "words": [
       {
         "g": "וֶהֱשִׁיבְךָ"
@@ -3098,7 +3098,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy28'] = [
   },
   {
     "ref": "신명기 28:69",
-    "trans": "",
+    "trans": "이것들이 여호와께서 모세에게 모압 땅에서 이스라엘의 아들들과 자르라고 명령하신 언약의 말들이다, 그가 호렙에서 그들과 자르신 언약 외에",
     "words": [
       {
         "g": "אֵלֶּה"
