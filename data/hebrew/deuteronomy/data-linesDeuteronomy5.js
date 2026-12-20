@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   {
     "ref": "신명기 5:1",
-    "trans": "",
+    "trans": "그리고 모세가 온 이스라엘을 불러 그들에게 말하였다. \"들으라, 이스라엘아, 내가 오늘 너희의 귀에 말하는 규례들과 법도들을. 그리고 너희는 그것들을 배우고 그것들을 지켜 행하라.",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -64,7 +64,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:2",
-    "trans": "",
+    "trans": "여호와 우리 하나님께서 호렙에서 우리와 언약을 자르셨다(맺으셨다).",
     "words": [
       {
         "g": "יְהוָה"
@@ -89,7 +89,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:3",
-    "trans": "",
+    "trans": "우리의 조상들과 여호와께서 이 언약을 자르신 것이 아니라, 우리, 오늘 여기 있는 우리 모두, 살아 있는 우리와 (자르셨다).",
     "words": [
       {
         "g": "לֹא"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:4",
-    "trans": "",
+    "trans": "얼굴과 얼굴로 여호와께서 산에서 불 가운데서 너희와 말씀하셨다.",
     "words": [
       {
         "g": "פָּנִים"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:5",
-    "trans": "",
+    "trans": "나는 그때에 여호와와 너희 사이에 서서 여호와의 말씀을 너희에게 알렸다. 너희가 불 때문에 두려워하여 산으로 올라가지 않았기 때문이다. (그가) 말씀하셨다.",
     "words": [
       {
         "g": "אָנֹכִי"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:6",
-    "trans": "",
+    "trans": "'나는 여호와 너의 하나님이니, 너를 이집트 땅, 종들의 집에서 이끌어 냈다.",
     "words": [
       {
         "g": "אָנֹכִי"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:7",
-    "trans": "",
+    "trans": "너에게 나의 얼굴 위에(앞에) 다른 신들이 있지 않으리라.",
     "words": [
       {
         "g": "לֹא־יִהְיֶה"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:8",
-    "trans": "",
+    "trans": "너는 너를 위하여 새긴 우상, 위로 하늘에 있거나 아래로 땅에 있거나 땅 아래 물에 있는 어떤 형상도 만들지 말라.",
     "words": [
       {
         "g": "לֹא־תַעֲשֶׂה"
@@ -332,7 +332,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:9",
-    "trans": "",
+    "trans": "너는 그것들에게 엎드려 절하지 말고 그것들을 섬기지 말라. 나 여호와 너의 하나님은 질투하는 하나님(엘 칸나)이기 때문이다. 나를 미워하는 자들에게는 조상들의 죄악을 아들들 위에, 셋째 (세대) 위에, 넷째 (세대) 위에 정하여 두나(파카드),",
     "words": [
       {
         "g": "לֹא־תִשְׁתַּחֲוֶה"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:10",
-    "trans": "",
+    "trans": "나를 사랑하고 나의 계명들을 지키는 자들에게는 천천에게 헤세드를 행한다.",
     "words": [
       {
         "g": "וְעֹשֶׂה"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:11",
-    "trans": "",
+    "trans": "너는 여호와 너의 하나님의 이름을 헛되이(라샤브) 들지(올리지) 말라. 여호와께서 그의 이름을 헛되이 드는 자를 무죄하다 하지 않으시기 때문이다.",
     "words": [
       {
         "g": "לֹא"
@@ -461,7 +461,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:12",
-    "trans": "",
+    "trans": "안식일 날을 지켜 그것을 거룩하게 하라, 여호와 너의 하나님께서 너에게 명령하신 대로.",
     "words": [
       {
         "g": "שָׁמוֹר"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:13",
-    "trans": "",
+    "trans": "엿새 동안 너는 일하고 너의 모든 일을 하라.",
     "words": [
       {
         "g": "שֵׁשֶׁת"
@@ -514,7 +514,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:14",
-    "trans": "",
+    "trans": "그러나 일곱째 날은 여호와 너의 하나님께 안식이다. 너는 어떤 일도 하지 말라, 너와 너의 아들과 너의 딸과 너의 남종과 너의 여종과 너의 소와 너의 나귀와 너의 모든 짐승과 너의 성문들 안에 있는 너의 나그네도, 너의 남종과 너의 여종이 너처럼 쉬도록.",
     "words": [
       {
         "g": "וְיוֹם"
@@ -587,7 +587,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:15",
-    "trans": "",
+    "trans": "그리고 너는 네가 이집트 땅에서 종이었음과, 여호와 너의 하나님께서 강한 손과 뻗은 팔로 너를 거기서 이끌어 내셨음을 기억하라. 그러므로 여호와 너의 하나님께서 너에게 안식일 날을 행하라(지키라) 명령하셨다.",
     "words": [
       {
         "g": "וְזָכַרְתָּ"
@@ -654,7 +654,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:16",
-    "trans": "",
+    "trans": "너의 아버지와 너의 어머니를 공경하라(카베드, 무겁게 여기라), 여호와 너의 하나님께서 너에게 명령하신 대로, 너의 날들이 길어지고 여호와 너의 하나님께서 너에게 주시는 땅(아다마) 위에서 너에게 좋도록.",
     "words": [
       {
         "g": "כַּבֵּד"
@@ -718,7 +718,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:17",
-    "trans": "",
+    "trans": "너는 살인하지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -731,7 +731,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:18",
-    "trans": "",
+    "trans": "그리고 너는 간음하지 말라.",
     "words": [
       {
         "g": "וְלֹא"
@@ -744,7 +744,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:19",
-    "trans": "",
+    "trans": "그리고 너는 도둑질하지 말라.",
     "words": [
       {
         "g": "וְלֹא"
@@ -757,7 +757,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:20",
-    "trans": "",
+    "trans": "그리고 너는 너의 이웃에게 헛된(샤브) 증인으로 대답하지 말라.",
     "words": [
       {
         "g": "וְלֹא־תַעֲנֶה"
@@ -776,7 +776,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:21",
-    "trans": "",
+    "trans": "그리고 너는 너의 이웃의 아내를 탐내지(타흐모드) 말라. 그리고 너는 너의 이웃의 집, 그의 밭과 그의 남종과 그의 여종, 그의 소와 그의 나귀, 너의 이웃에게 속한 어떤 것도 욕심내지(티트아베) 말라.'",
     "words": [
       {
         "g": "וְלֹא"
@@ -831,7 +831,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:22",
-    "trans": "",
+    "trans": "이 말씀들을 여호와께서 산에서 불과 구름과 짙은 흑암 가운데서 큰 소리로 너희의 온 총회에게 말씀하시고 더하지 않으셨다. 그리고 그가 그것들을 두 돌판 위에 쓰셔서 그것들을 나에게 주셨다.",
     "words": [
       {
         "g": "אֶת־הַדְּבָרִים"
@@ -898,7 +898,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:23",
-    "trans": "",
+    "trans": "그리고 너희가 어둠 가운데서 소리를 듣고 산이 불로 타고 있을 때에 일어났다. 그리고 너희가 나에게 가까이 왔다, 너희 지파들의 모든 머리들과 너희의 장로들이.",
     "words": [
       {
         "g": "וַיְהִי"
@@ -944,7 +944,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:24",
-    "trans": "",
+    "trans": "그리고 너희가 말하였다. '보라, 여호와 우리 하나님께서 우리에게 그의 영광과 그의 크심을 보이셨다. 그리고 그의 음성을 우리가 불 가운데서 들었다. 이날 우리가 하나님께서 사람(아담)과 말씀하셔도 그가 사는 것을 보았다.",
     "words": [
       {
         "g": "וַתֹּאמְרוּ"
@@ -1005,7 +1005,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:25",
-    "trans": "",
+    "trans": "그리고 이제 어찌하여 우리가 죽어야 하는가? 이 큰 불이 우리를 먹을(삼킬) 것이기 때문이다. 만일 우리가 여호와 우리 하나님의 음성을 다시 더 들으면 우리는 죽으리라.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -1060,7 +1060,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:26",
-    "trans": "",
+    "trans": "모든 육체 중에 누가 우리처럼 불 가운데서 말씀하시는 살아 계신 하나님의 음성을 듣고 살았는가?",
     "words": [
       {
         "g": "כִּי"
@@ -1103,7 +1103,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:27",
-    "trans": "",
+    "trans": "너는 가까이 가서 여호와 우리 하나님께서 말씀하실 모든 것을 들으라. 그리고 너는 여호와 우리 하나님께서 너에게 말씀하실 모든 것을 우리에게 말하라. 그러면 우리가 듣고 행하겠다.'",
     "words": [
       {
         "g": "קְרַב"
@@ -1167,7 +1167,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:28",
-    "trans": "",
+    "trans": "그리고 여호와께서 너희가 나에게 말할 때에 너희 말들의 소리를 들으셨다. 그리고 여호와께서 나에게 말씀하셨다. '내가 이 백성이 너에게 말한 말들의 소리를 들었다. 그들이 말한 모든 것이 좋다.",
     "words": [
       {
         "g": "וַיִּשְׁמַע"
@@ -1234,7 +1234,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:29",
-    "trans": "",
+    "trans": "누가 주어 그들의 이 마음이 그들에게 있어 나를 경외하고 나의 모든 계명들을 모든 날들 동안 지키기를! 그들과 그들의 아들들에게 영원히 좋도록.",
     "words": [
       {
         "g": "מִי־יִתֵּן"
@@ -1286,7 +1286,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:30",
-    "trans": "",
+    "trans": "가서 그들에게 말하라. \"너희의 장막들로 돌아가라.\"",
     "words": [
       {
         "g": "לֵךְ"
@@ -1311,7 +1311,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:31",
-    "trans": "",
+    "trans": "그러나 너는 여기 나와 함께 서 있으라. 그리고 내가 너에게 네가 그들에게 가르칠 모든 계명과 규례들과 법도들을 말하리라, 그들이 내가 그들에게 차지하라고 주는 땅에서 행하도록.'",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -1375,7 +1375,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:32",
-    "trans": "",
+    "trans": "그리고 너희는 여호와 너희 하나님께서 너희에게 명령하신 대로 지켜 행하라. 너희는 오른쪽으로나 왼쪽으로 치우치지 말라.",
     "words": [
       {
         "g": "וּשְׁמַרְתֶּם"
@@ -1415,7 +1415,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy5'] = [
   },
   {
     "ref": "신명기 5:33",
-    "trans": "",
+    "trans": "여호와 너희 하나님께서 너희에게 명령하신 모든 길로 너희는 걸으라, 너희가 살고 너희에게 좋으며, 너희가 차지할 땅에서 너희가 날들을 길게 하도록.\"",
     "words": [
       {
         "g": "בְּכָל־הַדֶּרֶךְ"
