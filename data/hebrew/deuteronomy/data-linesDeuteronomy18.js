@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   {
     "ref": "신명기 18:1",
-    "trans": "",
+    "trans": "레위인 제사장들, 레위의 온 지파에게는 이스라엘과 함께 몫과 유업이 없으리라. 여호와의 화제들과 그의 유업(의 몫)을 그들이 먹으리라",
     "words": [
       {
         "g": "לֹא־יִהְיֶה"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:2",
-    "trans": "",
+    "trans": "그리고 유업은 그에게 그의 형제들 가운데 없으리라. 여호와, 그가 그의 유업이시다, 그가 그에게 말씀하신 대로",
     "words": [
       {
         "g": "וְנַחֲלָה"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:3",
-    "trans": "",
+    "trans": "그리고 이것이 백성에게서, 제물을 제사하는 자들에게서 제사장들의 법도(몫)가 되리라. 소든 양이든, 그는 제사장에게 앞다리와 두 턱과 위(케바)를 주라",
     "words": [
       {
         "g": "וְזֶה"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:4",
-    "trans": "",
+    "trans": "너의 곡식과 너의 새 포도주와 너의 기름의 첫 것과 너의 양 떼의 털의 첫 것을 너는 그에게 주라",
     "words": [
       {
         "g": "רֵאשִׁית"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:5",
-    "trans": "",
+    "trans": "그를 여호와 너의 하나님께서 너의 모든 지파들 중에서 택하셔서 여호와의 이름으로 서서 섬기게 하셨기 때문이다, 그와 그의 아들들이 모든 날들 동안",
     "words": [
       {
         "g": "כִּי"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:6",
-    "trans": "",
+    "trans": "그리고 만일 레위인이 그가 거기 거류하는 온 이스라엘 중 너의 성문들 중 하나에서 와서, 그의 생명의 모든 욕구로 여호와께서 택하실 곳으로 오면,",
     "words": [
       {
         "g": "וְכִי־יָבֹא"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:7",
-    "trans": "",
+    "trans": "그는 거기서 여호와 앞에 서 있는 그의 모든 형제들 레위인들처럼 여호와 그의 하나님의 이름으로 섬기리라",
     "words": [
       {
         "g": "וְשֵׁרֵת"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:8",
-    "trans": "",
+    "trans": "몫과 같은 몫을 그들이 먹으리라, 조상들에 따른 그의 판 것들(유산 판매 대금) 외에",
     "words": [
       {
         "g": "חֵלֶק"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:9",
-    "trans": "",
+    "trans": "네가 여호와 너의 하나님께서 너에게 주시는 땅으로 들어갈 때에, 너는 그 민족들의 가증한 것들처럼 행하기를 배우지 말라",
     "words": [
       {
         "g": "כִּי"
@@ -366,7 +366,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:10",
-    "trans": "",
+    "trans": "너의 가운데 그의 아들이나 그의 딸을 불 가운데로 지나가게 하는 자, 점(케셈)을 치는 자, 구름을 보는 자(므오넨), 징조를 보는 자(므나헤쉬), 마술하는 자(므카셰프)가 발견되지 말라,",
     "words": [
       {
         "g": "לֹא־יִמָּצֵא"
@@ -403,7 +403,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:11",
-    "trans": "",
+    "trans": "그리고 주문을 거는 자(호베르 하베르)와, 신접한 자(오브)와 박수(이드오니)에게 묻는 자와, 죽은 자들에게 구하는 자(도레쉬 엘 하메팀)가",
     "words": [
       {
         "g": "וְחֹבֵר"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:12",
-    "trans": "",
+    "trans": "이것들을 행하는 모든 자는 여호와께 가증한 것이기 때문이다. 그리고 이 가증한 것들 때문에 여호와 너의 하나님께서 그들을 너의 앞에서 쫓아내신다",
     "words": [
       {
         "g": "כִּי־תוֹעֲבַת"
@@ -474,7 +474,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:13",
-    "trans": "",
+    "trans": "너는 여호와 너의 하나님과 함께 온전하라(타밈)",
     "words": [
       {
         "g": "תָּמִים"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:14",
-    "trans": "",
+    "trans": "네가 쫓아내는 이 민족들은 구름을 보는 자들과 점치는 자들에게 듣기 때문이다. 그러나 너는, 여호와 너의 하나님께서 너에게 그렇게 허락하지 않으셨다",
     "words": [
       {
         "g": "כִּי"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:15",
-    "trans": "",
+    "trans": "너의 가운데서, 너의 형제들 중에서 나와 같은 예언자를 여호와 너의 하나님께서 너에게 일으키시리라. 그에게 너희는 들으라",
     "words": [
       {
         "g": "נָבִיא"
@@ -591,7 +591,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:16",
-    "trans": "",
+    "trans": "네가 호렙에서 총회의 날에 여호와 너의 하나님께 구한 모든 것대로, '내가 다시는 여호와 나의 하나님의 음성을 듣지 않고, 이 큰 불을 다시는 보지 않게 하소서, 내가 죽지 않도록' 말하였던 대로",
     "words": [
       {
         "g": "כְּכֹל"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:17",
-    "trans": "",
+    "trans": "그리고 여호와께서 나에게 말씀하셨다. '그들이 말한 것이 잘하였다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -689,7 +689,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:18",
-    "trans": "",
+    "trans": "그들의 형제들 가운데서 너와 같은 예언자를 내가 그들에게 일으키리라. 그리고 내가 나의 말들을 그의 입에 두리라. 그리고 그가 내가 그에게 명령하는 모든 것을 그들에게 말하리라.",
     "words": [
       {
         "g": "נָבִיא"
@@ -738,7 +738,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:19",
-    "trans": "",
+    "trans": "그리고 그가 나의 이름으로 말할 나의 말들을 듣지 않는 사람, 나, 내가 그에게서 (그것을) 구하리라(찾으리라).",
     "words": [
       {
         "g": "וְהָיָה"
@@ -778,7 +778,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:20",
-    "trans": "",
+    "trans": "그러나 내가 그에게 말하라고 명령하지 않은 말을 나의 이름으로 오만하게 말하거나, 다른 신들의 이름으로 말하는 예언자, 그 예언자는 죽으리라.'",
     "words": [
       {
         "g": "אַךְ"
@@ -842,7 +842,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:21",
-    "trans": "",
+    "trans": "그리고 만일 네가 너의 마음에 '여호와께서 말씀하지 않으신 말을 우리가 어떻게 알겠는가?' 말하면,",
     "words": [
       {
         "g": "וְכִי"
@@ -876,7 +876,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy18'] = [
   },
   {
     "ref": "신명기 18:22",
-    "trans": "",
+    "trans": "예언자가 여호와의 이름으로 말하였는데 그 말이 있지 않고 이르지 않으면, 그것은 여호와께서 말씀하지 않으신 말이다. 오만함으로 그 예언자가 그것을 말하였다. 너는 그를 두려워하지 말라",
     "words": [
       {
         "g": "אֲשֶׁר"
