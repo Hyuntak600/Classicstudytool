@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   {
     "ref": "창세기 21:1",
-    "trans": "",
+    "trans": "여호와께서 말씀하신 대로 사라를 돌보셨고 여호와께서 말씀하신 대로 사라에게 행하셨으므로",
     "words": [
       {
         "g": "וַיהוָה"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:2",
-    "trans": "",
+    "trans": "사라가 임신하고 하나님이 말씀하신 시기가 되어 노년의 아브라함에게 아들을 낳으니",
     "words": [
       {
         "g": "וַתַּהַר"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:3",
-    "trans": "",
+    "trans": "아브라함이 그에게 태어난 아들 곧 사라가 자기에게 낳은 아들을 이름하여 이삭이라 하였고",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -105,7 +105,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:4",
-    "trans": "",
+    "trans": "그 아들 이삭이 난 지 팔 일 만에 그가 하나님이 명령하신 대로 할례를 행하였더라",
     "words": [
       {
         "g": "וַיָּמָל"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:5",
-    "trans": "",
+    "trans": "아브라함은 그의 아들 이삭이 그에게 태어날 때에 백 세라",
     "words": [
       {
         "g": "וְאַבְרָהָם"
@@ -173,7 +173,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:6",
-    "trans": "",
+    "trans": "사라가 이르되 하나님이 나를 웃게 하시니 듣는 자가 다 나와 함께 웃으리로다",
     "words": [
       {
         "g": "וַתֹּאמֶר"
@@ -204,7 +204,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:7",
-    "trans": "",
+    "trans": "또 이르되 사라가 자식들을 젖먹이겠다고 누가 아브라함에게 말하였으리요 마는 아브라함의 노경에 내가 아들을 낳았도다 하니라",
     "words": [
       {
         "g": "וַתֹּאמֶר"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:8",
-    "trans": "",
+    "trans": "아이가 자라매 젖을 떼고 이삭이 젖을 떼는 날에 아브라함이 큰 잔치를 베풀었더라",
     "words": [
       {
         "g": "וַיִּגְדַּל"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:9",
-    "trans": "",
+    "trans": "사라가 본즉 아브라함의 아들 애굽 여인 하갈의 아들이 놀리는지라",
     "words": [
       {
         "g": "וַתֵּרֶא"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:10",
-    "trans": "",
+    "trans": "그가 아브라함에게 이르되 이 여종과 그 아들을 내쫓으라 이 종의 아들은 내 아들 이삭과 함께 기업을 얻지 못하리라 하므로",
     "words": [
       {
         "g": "וַתֹּאמֶר"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:11",
-    "trans": "",
+    "trans": "아브라함이 그의 아들로 말미암아 그 일이 매우 근심이 되었더니",
     "words": [
       {
         "g": "וַיֵּרַע"
@@ -383,7 +383,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:12",
-    "trans": "",
+    "trans": "하나님이 아브라함에게 이르시되 네 아이나 네 여종으로 말미암아 근심하지 말고 사라가 네게 이른 말을 다 들으라 이삭에게서 나는 자라야 네 씨라 부를 것임이니라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:13",
-    "trans": "",
+    "trans": "그러나 여종의 아들도 네 씨니 내가 그로 한 민족을 이루게 하리라 하신지라",
     "words": [
       {
         "g": "וְגַם"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:14",
-    "trans": "",
+    "trans": "아브라함이 아침에 일찍이 일어나 떡과 물 한 가죽부대를 가져다가 하갈의 어깨에 메워 주고 그 아이를 데리고 가게 하니 하갈이 나가서 브엘세바 광야에서 방황하더니",
     "words": [
       {
         "g": "וַיַּשְׁכֵּם"
@@ -533,7 +533,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:15",
-    "trans": "",
+    "trans": "가죽부대의 물이 떨어진지라 그 자식을 관목덤불 아래에 두고",
     "words": [
       {
         "g": "וַיִּכְלוּ"
@@ -564,7 +564,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:16",
-    "trans": "",
+    "trans": "이르되 아이가 죽는 것을 차마 보지 못하겠다 하고 화살 한 바탕 거리 떨어져 마주 앉아 바라보며 소리 내어 우니",
     "words": [
       {
         "g": "וַתֵּלֶךְ"
@@ -622,7 +622,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:17",
-    "trans": "",
+    "trans": "하나님이 그 어린 아이의 소리를 들으셨으므로 하나님의 사자가 하늘에서부터 하갈을 불러 이르시되 하갈아 무슨 일이냐 두려워하지 말라 하나님이 저기 있는 아이의 소리를 들으셨나니",
     "words": [
       {
         "g": "וַיִּשְׁמַע"
@@ -689,7 +689,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:18",
-    "trans": "",
+    "trans": "일어나 아이를 일으켜 네 손으로 붙들라 그가 큰 민족을 이루게 하리라 하시니라",
     "words": [
       {
         "g": "קוּמִי"
@@ -723,7 +723,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:19",
-    "trans": "",
+    "trans": "하나님이 하갈의 눈을 밝히셨으므로 샘물을 보고 가서 가죽부대에 물을 채워다가 그 아이에게 마시게 하였더라",
     "words": [
       {
         "g": "וַיִּפְקַח"
@@ -766,7 +766,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:20",
-    "trans": "",
+    "trans": "하나님이 그 아이와 함께 계시매 그가 장성하여 광야에서 거주하며 활 쏘는 자가 되었더니",
     "words": [
       {
         "g": "וַיְהִי"
@@ -800,7 +800,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:21",
-    "trans": "",
+    "trans": "그가 바란 광야에 거주할 때에 그의 어머니가 그를 위하여 애굽 땅에서 아내를 얻어 주었더라",
     "words": [
       {
         "g": "וַיֵּשֶׁב"
@@ -831,7 +831,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:22",
-    "trans": "",
+    "trans": "그 때에 아비멜렉과 그 군대 장관 비골이 아브라함에게 말하여 이르되 네가 무슨 일을 하든지 하나님이 너와 함께 계시도다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -880,7 +880,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:23",
-    "trans": "",
+    "trans": "그런즉 너는 나와 내 아들과 내 손자에게 거짓되이 행하지 아니하기를 이제 여기서 하나님을 가리켜 내게 맹세하라 내가 네게 후대한 대로 너도 나와 네가 머무는 이 땅에 행할 것이니라",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -938,7 +938,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:24",
-    "trans": "",
+    "trans": "아브라함이 이르되 내가 맹세하리라 하고",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -957,7 +957,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:25",
-    "trans": "",
+    "trans": "아비멜렉의 종들이 아브라함의 우물을 빼앗은 일에 관하여 아브라함이 아비멜렉을 책망하매",
     "words": [
       {
         "g": "וְהוֹכִחַ"
@@ -994,7 +994,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:26",
-    "trans": "",
+    "trans": "아비멜렉이 이르되 누가 그리하였는지 내가 알지 못하노라 너도 내게 알리지 아니하였고 나도 듣지 못하였더니 오늘에야 들었노라",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1052,7 +1052,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:27",
-    "trans": "",
+    "trans": "아브라함이 양과 소를 가져다가 아비멜렉에게 주고 두 사람이 서로 언약을 세우니라",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -1086,7 +1086,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:28",
-    "trans": "",
+    "trans": "아브라함이 일곱 암양 새끼를 따로 놓으니",
     "words": [
       {
         "g": "וַיַּצֵּב"
@@ -1111,7 +1111,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:29",
-    "trans": "",
+    "trans": "아비멜렉이 아브라함에게 이르되 이 일곱 암양 새끼를 따로 놓음은 어찌 됨이냐",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1151,7 +1151,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:30",
-    "trans": "",
+    "trans": "아브라함이 이르되 너는 내 손에서 이 암양 새끼 일곱을 받아 내가 이 우물 판 증거를 삼으라 하고",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1197,7 +1197,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:31",
-    "trans": "",
+    "trans": "두 사람이 거기서 서로 맹세하였으므로 그 곳을 브엘세바라 이름하였더라",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -1234,7 +1234,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:32",
-    "trans": "",
+    "trans": "그들이 브엘세바에서 언약을 세우매 아비멜렉과 그 군대 장관 비골은 떠나 블레셋 족속의 땅으로 돌아갔고",
     "words": [
       {
         "g": "וַיִּכְרְתוּ"
@@ -1274,7 +1274,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:33",
-    "trans": "",
+    "trans": "아브라함은 브엘세바에 에셀 나무를 심고 거기서 영원하신 하나님 여호와의 이름을 불렀으며",
     "words": [
       {
         "g": "וַיִּטַּע"
@@ -1308,7 +1308,7 @@ window.__RAW_CHAPTER_DATA['data-linesGenesis21'] = [
   },
   {
     "ref": "창세기 21:34",
-    "trans": "",
+    "trans": "그가 블레셋 족속의 땅에서 여러 날을 지냈더라",
     "words": [
       {
         "g": "וַיָּגָר"
