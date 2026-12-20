@@ -20323,12 +20323,22 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 /* 권 고르기 창 */
 .vw-pick .vw-pick-card{animation:moCard .26s var(--mo-ease) both}
 
+/* 6-2. 읽기 화면 컨트롤 줄(운영자 2026-12-21 "이 베젤 스타일은 괜찮다"): 테두리 캡슐 → 글자 버튼. 켜진 것은 밑줄이 가운데서 벌어진다 */
+.controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt){border:0!important;border-radius:0!important;background-color:transparent!important;box-shadow:none!important;color:var(--text-sub)!important;
+  background-image:linear-gradient(var(--accent),var(--accent))!important;background-repeat:no-repeat!important;background-position:50% 100%!important;background-size:0 2px!important;
+  transition:color .18s,background-size .3s var(--mo-ease),transform .12s!important}
+.controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt):hover{color:var(--text-main)!important;background-size:40% 2px!important;transform:none!important}
+.controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt):is(.active,[aria-pressed="true"]){color:var(--accent-dark)!important;background-color:transparent!important;background-size:100% 2px!important;font-weight:600}
+.controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt):active{transform:translateY(1px)!important}
+.controls-row .font-pop-btn{border-radius:0!important;border:1px solid var(--border)!important;background:transparent!important}
+
 /* 7. 동작 줄이기(운영자 PC처럼 '애니메이션 효과'가 꺼진 환경)
    화면이 움직이는 것(떠오름·흔들림·올라옴·내려앉음)은 빼고, 제자리에서 바뀌는 것(밑줄·빛·색·나타남)만 남긴다.
    맨 위 전역 0.001ms 규칙을 이 칸들만 되돌린다 */
 @media (prefers-reduced-motion:reduce){
   .site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn{transition-duration:.2s,.28s!important}
   .study-view .greek-word{transition-duration:.22s,.25s,.15s!important}
+  .controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt){transition-duration:.18s,.3s,0s!important}
   #view-hub .bookshelf .book-row .shelf-head:hover::before,#view-hub .bookshelf .book-row .shelf-head:focus-visible::before{transition-duration:.9s!important}
   #view-hub .bookshelf .book-row .shelf-head:hover,#view-hub .bookshelf .book-row .shelf-head:active{transform:none}
   :is(button,[role="button"],.site-nav-link):active{transform:none!important}
