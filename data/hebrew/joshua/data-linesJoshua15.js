@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   {
     "ref": "여호수아 15:1",
-    "trans": "",
+    "trans": "그리고 유다 아들들의 지파에게 그들의 가족들대로 제비가 에돔의 경계로, 남쪽으로 신 광야, 남쪽 끝까지 있었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:2",
-    "trans": "",
+    "trans": "그리고 그들에게 남쪽 경계가 소금 바다의 끝, 남쪽으로 향한 혀(만)에서부터 있었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:3",
-    "trans": "",
+    "trans": "그리고 그것이 아그랍빔 오르막 남쪽으로 나가서 신으로 지나가고, 가데스 바네아 남쪽으로 올라가서 헤스론으로 지나가고, 아달로 올라가서 갈가로 돌아가고",
     "words": [
       {
         "g": "וְיָצָא"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:4",
-    "trans": "",
+    "trans": "그리고 아스몬으로 지나가서 이집트 시내로 나갔다. 그리고 그 경계의 끝(토체오트)이 바다였다. 이것이 너희에게 남쪽 경계가 되리라",
     "words": [
       {
         "g": "וְעָבַר"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:5",
-    "trans": "",
+    "trans": "그리고 동쪽 경계는 소금 바다, 요단의 끝까지였다. 그리고 북쪽 편의 경계는 바다의 혀, 요단의 끝에서부터였다",
     "words": [
       {
         "g": "וּגְבוּל"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:6",
-    "trans": "",
+    "trans": "그리고 그 경계가 벧호글라로 올라가서 벧아라바 북쪽으로 지나갔다. 그리고 그 경계가 르우벤의 아들 보한의 돌로 올라갔다",
     "words": [
       {
         "g": "וְעָלָה"
@@ -276,7 +276,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:7",
-    "trans": "",
+    "trans": "그리고 그 경계가 아골 골짜기에서 드빌로 올라가고, 북쪽으로 골짜기 남쪽에 있는 아둠밈 오르막 맞은편 길갈로 향하였다. 그리고 그 경계가 엔세메스 물로 지나갔다. 그리고 그것의 끝이 엔로겔이었다",
     "words": [
       {
         "g": "וְעָלָה"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:8",
-    "trans": "",
+    "trans": "그리고 그 경계가 힌놈의 아들의 골짜기(게 벤 힌놈)로 여부스 사람의 어깨(비탈) 남쪽으로 올라갔다, 그것이 예루살렘이다. 그리고 그 경계가 힌놈 골짜기 앞 서쪽, 르바임 골짜기 끝 북쪽에 있는 산꼭대기로 올라갔다",
     "words": [
       {
         "g": "וְעָלָה"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:9",
-    "trans": "",
+    "trans": "그리고 그 경계가 산꼭대기에서 넵도아 물의 샘으로 그어지고(테아르), 에브론 산의 성읍들로 나갔다. 그리고 그 경계가 바알라로 그어졌다, 그것이 기럇여아림이다",
     "words": [
       {
         "g": "וְתָאַר"
@@ -474,7 +474,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:10",
-    "trans": "",
+    "trans": "그리고 그 경계가 바알라에서 서쪽으로 세일 산으로 돌아가서 여아림 산의 어깨 북쪽으로 지나갔다, 그것이 그살론이다. 그리고 벧세메스로 내려가서 딤나로 지나갔다",
     "words": [
       {
         "g": "וְנָסַב"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:11",
-    "trans": "",
+    "trans": "그리고 그 경계가 에그론의 어깨 북쪽으로 나갔다. 그리고 그 경계가 식그론으로 그어지고 바알라 산으로 지나가서 얍느엘로 나갔다. 그리고 그 경계의 끝이 바다였다",
     "words": [
       {
         "g": "וְיָצָא"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:12",
-    "trans": "",
+    "trans": "그리고 서쪽 경계는 큰 바다와 그 경계였다. 이것이 유다 아들들의 그들의 가족들대로 사방의 경계이다",
     "words": [
       {
         "g": "וּגְבוּל"
@@ -621,7 +621,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:13",
-    "trans": "",
+    "trans": "그리고 여분네의 아들 갈렙에게 그가 유다 아들들 가운데 몫을 주었다, 여호와께서 여호수아에게 명령하신 입(말씀)대로, 아낙의 아버지 아르바의 성읍(기럇 아르바), 그것이 헤브론이다",
     "words": [
       {
         "g": "וּלְכָלֵב"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:14",
-    "trans": "",
+    "trans": "그리고 갈렙이 거기서 아낙의 세 아들, 세새와 아히만과 달매, 아낙의 자손들을 쫓아냈다",
     "words": [
       {
         "g": "וַיֹּרֶשׁ"
@@ -713,7 +713,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:15",
-    "trans": "",
+    "trans": "그리고 그가 거기서 드빌의 거주자들에게로 올라갔다. 그리고 드빌의 이름은 전에 기럇 세벨이었다",
     "words": [
       {
         "g": "וַיַּעַל"
@@ -741,7 +741,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:16",
-    "trans": "",
+    "trans": "그리고 갈렙이 말하였다. \"기럇 세벨을 쳐서 그것을 점령하는 자에게 내가 나의 딸 악사를 아내로 주리라.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -778,7 +778,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:17",
-    "trans": "",
+    "trans": "그리고 갈렙의 형제 그나스의 아들 옷니엘이 그것을 점령하였다. 그리고 그가 그에게 그의 딸 악사를 아내로 주었다",
     "words": [
       {
         "g": "וַיִּלְכְּדָהּ"
@@ -812,7 +812,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:18",
-    "trans": "",
+    "trans": "그리고 그녀가 (그에게) 올 때에 일어났다. 그리고 그녀가 그를 부추겨 그녀의 아버지에게 밭을 구하게 하였다. 그리고 그녀가 나귀에서 내렸다(티츠나흐). 그리고 갈렙이 그녀에게 말하였다. \"너에게 무엇이냐?\"",
     "words": [
       {
         "g": "וַיְהִי"
@@ -855,7 +855,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:19",
-    "trans": "",
+    "trans": "그리고 그녀가 말하였다. \"나에게 복(베라카)을 주십시오. 당신께서 나에게 네게브 땅을 주셨으니 나에게 물의 샘들(굴로트)을 주십시오.\" 그리고 그가 그녀에게 윗샘들과 아랫샘들을 주었다",
     "words": [
       {
         "g": "וַתֹּאמֶר"
@@ -916,7 +916,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:20",
-    "trans": "",
+    "trans": "이것이 유다 아들들의 지파의 유업이다, 그들의 가족들대로",
     "words": [
       {
         "g": "זֹאת"
@@ -938,7 +938,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:21",
-    "trans": "",
+    "trans": "그리고 유다 아들들의 지파의 끝에 있는 성읍들, 남쪽(네게브)으로 에돔의 경계 쪽에 있는 것들은 갑스엘과 에델과 야굴,",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -978,7 +978,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:22",
-    "trans": "",
+    "trans": "그리고 기나와 디모나와 아다다,",
     "words": [
       {
         "g": "וְקִינָה"
@@ -994,7 +994,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:23",
-    "trans": "",
+    "trans": "그리고 게데스와 하솔과 잇난,",
     "words": [
       {
         "g": "וְקֶדֶשׁ"
@@ -1010,7 +1010,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:24",
-    "trans": "",
+    "trans": "십과 델렘과 브알롯,",
     "words": [
       {
         "g": "זִיף"
@@ -1026,7 +1026,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:25",
-    "trans": "",
+    "trans": "그리고 하솔 하닷다와 그리욧 헤스론, 그것이 하솔이다,",
     "words": [
       {
         "g": "וְחָצוֹר"
@@ -1051,7 +1051,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:26",
-    "trans": "",
+    "trans": "아맘과 세마와 몰라다,",
     "words": [
       {
         "g": "אֲמָם"
@@ -1067,7 +1067,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:27",
-    "trans": "",
+    "trans": "그리고 하살갓다와 헤스몬과 벧벨렛,",
     "words": [
       {
         "g": "וַחֲצַר"
@@ -1089,7 +1089,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:28",
-    "trans": "",
+    "trans": "그리고 하살수알과 브엘세바와 비스요댜,",
     "words": [
       {
         "g": "וַחֲצַר"
@@ -1111,7 +1111,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:29",
-    "trans": "",
+    "trans": "바알라와 이임과 에셈,",
     "words": [
       {
         "g": "בַּעֲלָה"
@@ -1127,7 +1127,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:30",
-    "trans": "",
+    "trans": "그리고 엘돌랏과 그실과 호르마,",
     "words": [
       {
         "g": "וְאֶלְתּוֹלַד"
@@ -1143,7 +1143,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:31",
-    "trans": "",
+    "trans": "그리고 시글락과 맛만나와 산산나,",
     "words": [
       {
         "g": "וְצִקְלַג"
@@ -1159,7 +1159,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:32",
-    "trans": "",
+    "trans": "그리고 르바옷과 실힘과 아인과 림몬이었다. 모든 성읍이 스물아홉이고 그것들의 마을들이었다",
     "words": [
       {
         "g": "וּלְבָאוֹת"
@@ -1190,7 +1190,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:33",
-    "trans": "",
+    "trans": "저지대(셰펠라)에는 에스다올과 소라와 아스나,",
     "words": [
       {
         "g": "בַּשְּׁפֵלָה"
@@ -1209,7 +1209,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:34",
-    "trans": "",
+    "trans": "그리고 사노아와 엔간님, 답부아와 에남,",
     "words": [
       {
         "g": "וְזָנוֹחַ"
@@ -1231,7 +1231,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:35",
-    "trans": "",
+    "trans": "야르뭇과 아둘람, 소고와 아세가,",
     "words": [
       {
         "g": "יַרְמוּת"
@@ -1250,7 +1250,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:36",
-    "trans": "",
+    "trans": "그리고 사아라임과 아디다임과 그데라와 그데로다임이었다. 성읍 열넷과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וְשַׁעֲרַיִם"
@@ -1278,7 +1278,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:37",
-    "trans": "",
+    "trans": "스난과 하다사와 믹달갓,",
     "words": [
       {
         "g": "צְנָן"
@@ -1294,7 +1294,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:38",
-    "trans": "",
+    "trans": "그리고 딜르안과 미스베와 욕드엘,",
     "words": [
       {
         "g": "וְדִלְעָן"
@@ -1310,7 +1310,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:39",
-    "trans": "",
+    "trans": "라기스와 보스갓과 에글론,",
     "words": [
       {
         "g": "לָכִישׁ"
@@ -1326,7 +1326,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:40",
-    "trans": "",
+    "trans": "그리고 갑본과 라맘과 기들리스,",
     "words": [
       {
         "g": "וְכַבּוֹן"
@@ -1342,7 +1342,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:41",
-    "trans": "",
+    "trans": "그리고 그데롯과 벧다곤과 나아마와 막게다였다. 성읍 열여섯과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וּגְדֵרוֹת"
@@ -1370,7 +1370,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:42",
-    "trans": "",
+    "trans": "립나와 에델과 아산,",
     "words": [
       {
         "g": "לִבְנָה"
@@ -1386,7 +1386,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:43",
-    "trans": "",
+    "trans": "그리고 입다와 아스나와 느십,",
     "words": [
       {
         "g": "וְיִפְתָּח"
@@ -1402,7 +1402,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:44",
-    "trans": "",
+    "trans": "그리고 그일라와 악십과 마레사였다. 성읍 아홉과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וּקְעִילָה"
@@ -1427,7 +1427,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:45",
-    "trans": "",
+    "trans": "에그론과 그것의 딸들(딸린 성읍들)과 그것의 마을들,",
     "words": [
       {
         "g": "עֶקְרוֹן"
@@ -1443,7 +1443,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:46",
-    "trans": "",
+    "trans": "에그론에서부터 바다까지, 아스돗 곁에 있는 모든 것과 그것들의 마을들,",
     "words": [
       {
         "g": "מֵעֶקְרוֹן"
@@ -1468,7 +1468,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:47",
-    "trans": "",
+    "trans": "아스돗과 그것의 딸들과 그것의 마을들, 가사와 그것의 딸들과 그것의 마을들, 이집트 시내와 큰 바다와 그 경계까지였다",
     "words": [
       {
         "g": "אַשְׁדּוֹד"
@@ -1508,7 +1508,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:48",
-    "trans": "",
+    "trans": "그리고 산지에는 사밀과 얏딜과 소고,",
     "words": [
       {
         "g": "וּבָהָר"
@@ -1527,7 +1527,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:49",
-    "trans": "",
+    "trans": "그리고 단나와 기럇 산나, 그것이 드빌이다,",
     "words": [
       {
         "g": "וְדַנָּה"
@@ -1546,7 +1546,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:50",
-    "trans": "",
+    "trans": "그리고 아납과 에스드모와 아님,",
     "words": [
       {
         "g": "וַעֲנָב"
@@ -1562,7 +1562,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:51",
-    "trans": "",
+    "trans": "그리고 고센과 홀론과 길로였다. 성읍 열하나와 그것들의 마을들이었다",
     "words": [
       {
         "g": "וְגֹשֶׁן"
@@ -1587,7 +1587,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:52",
-    "trans": "",
+    "trans": "아랍과 두마와 에산,",
     "words": [
       {
         "g": "אֲרַב"
@@ -1603,7 +1603,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:53",
-    "trans": "",
+    "trans": "그리고 야님과 벧답부아와 아베가,",
     "words": [
       {
         "g": "וינים"
@@ -1619,7 +1619,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:54",
-    "trans": "",
+    "trans": "그리고 훔다와 기럇 아르바, 그것이 헤브론이다, 그리고 시올이었다. 성읍 아홉과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וְחֻמְטָה"
@@ -1653,7 +1653,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:55",
-    "trans": "",
+    "trans": "마온, 갈멜과 십과 윳다,",
     "words": [
       {
         "g": "מָעוֹן"
@@ -1672,7 +1672,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:56",
-    "trans": "",
+    "trans": "그리고 이스르엘과 욕드암과 사노아,",
     "words": [
       {
         "g": "וְיִזְרְעֶאל"
@@ -1688,7 +1688,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:57",
-    "trans": "",
+    "trans": "가인, 기브아와 딤나였다. 성읍 열과 그것들의 마을들이었다",
     "words": [
       {
         "g": "הַקַּיִן"
@@ -1713,7 +1713,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:58",
-    "trans": "",
+    "trans": "할훌, 벧술과 그돌,",
     "words": [
       {
         "g": "חַלְחוּל"
@@ -1729,7 +1729,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:59",
-    "trans": "",
+    "trans": "그리고 마아랏과 벧아놋과 엘드곤이었다. 성읍 여섯과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וּמַעֲרָת"
@@ -1754,7 +1754,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:60",
-    "trans": "",
+    "trans": "기럇 바알, 그것이 기럇여아림이다, 그리고 랍바였다. 성읍 둘과 그것들의 마을들이었다",
     "words": [
       {
         "g": "קִרְיַת־בַּעַל"
@@ -1785,7 +1785,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:61",
-    "trans": "",
+    "trans": "광야에는 벧아라바, 밋딘과 스가가,",
     "words": [
       {
         "g": "בַּמִּדְבָּר"
@@ -1807,7 +1807,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:62",
-    "trans": "",
+    "trans": "그리고 닙산과 소금 성읍(이르 하멜라흐)과 엔게디였다. 성읍 여섯과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וְהַנִּבְשָׁן"
@@ -1835,7 +1835,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua15'] = [
   },
   {
     "ref": "여호수아 15:63",
-    "trans": "",
+    "trans": "그리고 예루살렘의 거주자들인 여부스 사람을 유다 아들들이 쫓아낼 수 없었다. 그리고 여부스 사람이 유다 아들들과 함께 예루살렘에 이날까지 거주한다",
     "words": [
       {
         "g": "וְאֶת־הַיְבוּסִי"
