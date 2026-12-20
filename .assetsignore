@@ -21,3 +21,4 @@ graphify-out
 __pycache__
 covers.html
 node_modules
+wrangler.jsonc
