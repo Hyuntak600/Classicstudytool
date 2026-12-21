@@ -20812,5 +20812,60 @@ dialog#sjAcct a:hover{color:var(--text-main)}
 :root[data-theme="dark"] dialog#sjAcct .sj-acct-btn.primary{background:var(--ax-on);color:#1b1a18}
 @media (prefers-reduced-motion:reduce){dialog#sjAcct[open]{animation:none}}
 </style>
+<style id="sj-acct2-css">
+/* ===== 내 계정 창 v2(운영자 2026-12-21, 단어장·검색창과 같은 방향): 창 전체가 먹색 판 하나, 금색·파란 강조 없음, 글자 작고 차분하게, 칸 대신 괘선, 줄 끝 화살표 없음.
+   단추가 하는 일·결제 흐름은 그대로. 이 블록만 지우면 sj-acct-css 모양으로 돌아감 */
+dialog#sjAcct{--ax-ink:#1b1a18;--ax-on:#EDE9E2;--ax-on2:#A8A299;--ax-on3:#8F897F;--ax-rule:rgba(255,255,255,.13);--ax-rule2:rgba(255,255,255,.08);
+  max-width:380px;border-radius:6px;background:var(--ax-ink);color:var(--ax-on);box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+:root[data-theme="dark"] dialog#sjAcct{--ax-ink:#1b1a18;border:1px solid rgba(255,255,255,.1)}
+dialog#sjAcct[open]{animation:axIn2 .22s cubic-bezier(.22,.61,.36,1)}
+@keyframes axIn2{from{opacity:0;transform:translateY(4px)}}
+dialog#sjAcct ::selection{background:rgba(237,233,226,.25)}
+dialog#sjAcct h2{padding:22px 26px 16px;border-bottom:1px solid var(--ax-rule);background:none;font:500 20px/1.2 var(--serif);user-select:none}
+dialog#sjAcct h2::after{opacity:.45}
+dialog#sjAcct>.sj-acct-row{padding:14px 26px 18px}
+dialog#sjAcct p{margin:0 0 10px;font:13.5px/1.6 var(--sans);color:var(--ax-on2)}
+dialog#sjAcct .sj-acct-st{margin:0 0 2px;font:500 13.5px/1.5 var(--sans);color:var(--ax-on)}
+dialog#sjAcct .sj-acct-st:first-child{margin-bottom:4px;font:500 16px/1.4 var(--serif);font-variant-numeric:lining-nums}
+/* 줄 단추: 괘선만, 화살표 없음 */
+dialog#sjAcct .sj-acct-btn{padding:12px 0;border-top:1px solid var(--ax-rule2);color:var(--ax-on);font:500 14px var(--sans);transform:none!important}
+dialog#sjAcct .sj-acct-btn::after{content:none}
+dialog#sjAcct .sj-acct-btn:hover{color:#fff}
+dialog#sjAcct .sj-acct-btn:focus-visible{outline:1px solid var(--ax-on);outline-offset:2px}
+/* 주 단추: 종이색 하나만 채움. 둘째 주 단추(다른 로그인)는 테두리만 */
+dialog#sjAcct .sj-acct-btn.primary{margin:10px 0 12px;padding:11px 16px;border:0;border-radius:3px;background:var(--ax-on);color:var(--ax-ink);font-weight:600}
+dialog#sjAcct .sj-acct-btn.primary:hover{background:#fff;color:var(--ax-ink)}
+dialog#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary{margin-top:-4px;background:none;color:var(--ax-on);box-shadow:inset 0 0 0 1px var(--ax-rule)}
+dialog#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary:hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+:root[data-theme="dark"] dialog#sjAcct .sj-acct-btn.primary{background:var(--ax-on);color:var(--ax-ink)}
+/* 월·연 구독: 칸 두 개 대신 위아래 괘선 사이 두 단, 가운데 세로 괘선 */
+dialog#sjAcct .sj-acct-row .sj-acct-row{gap:0;margin:4px 0 0;border-top:1px solid var(--ax-rule2);border-bottom:0}
+dialog#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn{min-height:0;padding:14px 0;border:0;border-radius:0;font:500 14px/1.45 var(--sans);font-variant-numeric:tabular-nums;transform:none}
+dialog#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn+.sj-acct-btn{padding-left:16px;border-left:1px solid var(--ax-rule2)}
+dialog#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn:hover{border-color:var(--ax-rule2);color:#fff}
+/* 계정 삭제: 작은 옅은 붉은 글자 */
+dialog#sjAcct .sj-acct-btn.danger{padding:12px 0 4px;color:#E3938A;font-size:13px}
+dialog#sjAcct .sj-acct-btn.danger:hover{color:#F2B3AB}
+dialog#sjAcct .sj-acct-btn.danger+.sj-acct-btn{border-top-color:var(--ax-rule2)}
+dialog#sjAcct .sj-acct-links{margin:14px 0 0;color:var(--ax-on3)}
+dialog#sjAcct a{color:var(--ax-on2)}
+dialog#sjAcct a:hover{color:var(--ax-on)}
+@media (prefers-reduced-motion:reduce){dialog#sjAcct[open]{animation:none}}
+</style>
+<script id="sj-acct2-js">
+/* 내 계정 창도 다른 떠 있는 창처럼 머리를 잡고 옮기고 크기를 바꾼다(vocab-rich 의 sj-float 가 있을 때만. 없으면 아무 일도 안 함).
+   창은 처음 열 때 만들어지므로 SJ_openAccount 를 감싸 그때 한 번 붙인다. 단추 동작·결제 흐름은 건드리지 않음 */
+(function () {
+  var o = window.SJ_openAccount; if (typeof o !== 'function') return;
+  var b = document.getElementById('sjAcctBtn');
+  window.SJ_openAccount = function () {
+    var x = o.apply(this, arguments), d = document.getElementById('sjAcct');
+    if (d && !d.__sjReg && typeof window.SJ_float === 'function') { d.__sjReg = 1; SJ_float('acct', d, null, 'h2', 'open'); }
+    return x;
+  };
+  if (b) b.onclick = function () { window.SJ_openAccount(); };
+  else document.addEventListener('DOMContentLoaded', function () { var c = document.getElementById('sjAcctBtn'); if (c) c.onclick = function () { window.SJ_openAccount(); }; });
+})();
+</script>
 </body>
 </html>
