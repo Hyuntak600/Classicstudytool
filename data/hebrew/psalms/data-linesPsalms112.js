@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   {
     "ref": "시편 112:1",
-    "trans": "할렐루야. 복되도다 여호와를 경외하는 사람(이쉬), 그의 명령들을 크게 기뻐하는 자는.",
+    "trans": "할렐루야. 복되다 여호와를 경외하는 사람(이쉬), 그의 명령들을 크게 기뻐하는 자는.",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:5",
-    "trans": "좋도다 은혜를 베풀고 빌려주는 사람은. 그가 공의로 그의 일들을 지탱하리라(예칼켈).",
+    "trans": "좋다 은혜를 베풀고 빌려주는 사람은. 그가 공의로 그의 일들을 지탱하리라(예칼켈).",
     "words": [
       {
         "g": "טוֹב־אִישׁ"

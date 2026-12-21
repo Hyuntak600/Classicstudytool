@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMicah2'] = [
   {
     "ref": "미가 2:1",
-    "trans": "화로다(호이), 그들의 침상 위에서 악(아웬)을 꾀하고 악을 행하는 자들이여! 그들은 아침 빛에 그것을 행하니, 그들의 손에 힘(엘)이 있기 때문이다",
+    "trans": "화가 있다(호이), 그들의 침상 위에서 악(아웬)을 꾀하고 악을 행하는 자들이여! 그들은 아침 빛에 그것을 행하니, 그들의 손에 힘(엘)이 있기 때문이다",
     "words": [
       {
         "g": "הוֹי"

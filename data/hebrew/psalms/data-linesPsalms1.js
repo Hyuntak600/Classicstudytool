@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms1'] = [
   {
     "ref": "시편 1:1",
-    "trans": "복되도다(아쉬레) 그 사람이여, 악인들의 모략 안에서 걷지 않고, 죄인들의 길에 서지 않으며, 비웃는 자들의 자리에 앉지 않는 자는.",
+    "trans": "복되다(아쉬레) 그 사람이여, 악인들의 모략 안에서 걷지 않고, 죄인들의 길에 서지 않으며, 비웃는 자들의 자리에 앉지 않는 자는.",
     "words": [
       {
         "g": "אַשְׁרֵי־הָאִישׁ"
