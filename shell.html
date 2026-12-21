@@ -19322,6 +19322,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     $('vwPracticeBtn').onclick = function () { openPractice(wk); };
     $('vwTestBtn').onclick = function () { pickBook(wk, w); };
     showView('view-vocab-work');
+    if (typeof window.SJ_workInline === 'function') { try { SJ_workInline(wk); } catch (e) { console.warn('[vocab] 연습 목록', e); } }
   }
   function pickBook(wk, w) {
     var go = function (b) { openVocabQuizHome(wk, b, w.name, bookLabel(wk, b)); };
@@ -19345,13 +19346,13 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     vocabBooksOf(wk, data).forEach(function (b) { itemsOf(wk, b).forEach(function (x) { sel[b + '|' + chunkOf(x.n)] = 1; }); });
     return sel;
   }
-  function openPractice(wk) {
+  function openPractice(wk, inline) {   // inline: 작품 화면 안에 연습 목록을 그릴 때(화면은 바꾸지 않음)
     if (P.wk !== wk) { P.wk = wk; P.sel = allSel(wk); P.status = 'all'; P.hide = 'none'; P.type = false; }
     P.lim = 200;
     $('vpTitle').textContent = vocabWorkName(wk);
     $('vpBack').onclick = function () { openWork(wk); };
     paintSeg(); buildRange(); renderList();
-    showView('view-vocab-practice');
+    if (!inline) showView('view-vocab-practice');
   }
   function paintSeg() {
     $('vpStatus').querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === P.status); });
@@ -22413,14 +22414,15 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 #view-vocab-work #v3Head .vw-bar{margin-top:10px!important}
 /* 단어 목록: 글자 조금 크게, 줄 간격 넉넉히 */
 #vwList .v8-r{padding:13px 2px;gap:18px;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) auto}
-#vwList .v8-g{font-size:19px!important}
-#vwList .v8-g small{font-size:15px!important;margin-top:2px}
-#vwList .v8-m{font-size:16px!important;line-height:1.5}
+#view-vocab-work #vwList .v8-g{font-size:23px!important;line-height:1.3!important}
+#view-vocab-work #vwList .v8-g small{font-size:16px!important;margin-top:4px}
+#view-vocab-work #vwList .v8-m{font-size:18px!important;line-height:1.55!important}
+#view-vocab-work #vwList .v8-r{padding:16px 2px!important}
 /* 오른쪽 동그라미(외운 단어 표시) → 외운 단어에만 작은 체크 */
 #vwList .v8-d{width:auto;height:auto;border:0!important;border-radius:0;background:none!important;align-self:center;font:600 15px/1 var(--sans);color:#7E9A79}
 #vwList .v8-d::before{content:""}
 #vwList .v8-r.on .v8-d::before{content:"\2713"}
-@media (max-width:560px){#vwList .v8-g{font-size:17px!important}#vwList .v8-m{font-size:15px!important}}
+@media (max-width:560px){#view-vocab-work #vwList .v8-g{font-size:20px!important}#view-vocab-work #vwList .v8-m{font-size:16px!important}}
 /* 책 고르기 창: 먹색, 넉넉한 안쪽 여백, 줄마다 외운 비율 막대 */
 .vw-pick-card{max-width:440px;padding:26px 28px 22px!important;background:var(--lb-ink,#1b1a18)!important;color:#EDE9E2;border:1px solid rgba(255,255,255,.08)}
 .vw-pick-card h2{margin:0 0 14px!important;font:500 21px var(--serif)!important;color:#EDE9E2}
@@ -22532,6 +22534,29 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
 })();
+</script>
+<style id="sj-vp4-css">
+/* ===== 작품 화면 = 연습 화면(운영자 2026-12-21: "연습하기를 따로 눌러 들어가지 말고 여기가 기본으로 연습"),
+   외움은 스스로 누르지 않고 연습·시험 결과로 시스템이 정한다(알아요·아직 단추 없앰) ===== */
+#view-vocab-work #vwList,#view-vocab-work #vwPracticeBtn{display:none!important}
+.vp-acts{display:none!important}
+#view-vocab-work .vp3-bar{margin:6px 0 4px}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 130px!important;padding:16px 2px!important}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-g{font-size:23px!important}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-g small{font-size:16px!important;margin-top:4px}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-m{font-size:18px!important;line-height:1.55!important}
+@media (max-width:720px){:is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:minmax(0,1fr) 110px!important}:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-g{font-size:20px!important}:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-m{font-size:16px!important}}
+</style>
+<script id="sj-vp4-js">
+/* 작품 화면을 열면(openWork 끝에서 부름) 연습 거르기 줄과 연습 목록을 '담은 단어' 아래로 옮겨 그 작품으로 그린다 */
+window.SJ_workInline = function (wk) {
+  setTimeout(function () {   // '담은 단어' 줄(vwListBar·vwList)은 제목이 바뀐 뒤 만들어지므로 한 박자 늦게
+    var v = document.getElementById('view-vocab-work'), bar = document.getElementById('vp3Bar'), list = document.getElementById('vpList');
+    var anchor = document.getElementById('vwList') || document.getElementById('vwListBar');
+    if (v && bar && list && anchor && v.contains(anchor) && anchor.nextSibling !== bar) { anchor.parentNode.insertBefore(bar, anchor.nextSibling); bar.parentNode.insertBefore(list, bar.nextSibling); }
+    if (typeof window.openVocabPractice === 'function') openVocabPractice(wk, true);
+  }, 0);
+};
 </script>
 </body>
 </html>
