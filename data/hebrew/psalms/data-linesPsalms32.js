@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   {
     "ref": "시편 32:1",
-    "trans": "",
+    "trans": "다윗의 것, 마스길(마스킬). 복되도다(아쉬레) 허물(페샤)이 들어 올려진(용서된) 자, 죄가 덮인 자는.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:2",
-    "trans": "",
+    "trans": "복되도다 사람(아담), 여호와께서 그에게 죄악(아우온)을 여기지 않으시고, 그의 영(루호)에 속임이 없는 자는.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:3",
-    "trans": "",
+    "trans": "내가 잠잠하였을 때에 온종일 나의 신음(샤아가티)으로 나의 뼈들이 쇠하였습니다.",
     "words": [
       {
         "g": "כִּי־הֶחֱרַשְׁתִּי"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:4",
-    "trans": "",
+    "trans": "낮과 밤에 당신의 손이 내 위에 무거웠으니, 나의 진액(레샤디)이 여름의 가뭄들로 변하였습니다. 셀라",
     "words": [
       {
         "g": "כִּי"
@@ -127,7 +127,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:5",
-    "trans": "",
+    "trans": "나의 죄를 내가 당신께 알렸고, 나의 죄악을 내가 덮지 않았습니다. 내가 말하였습니다. \"내가 나의 허물들을 여호와께 고백하리라(오데).\" 그리고 당신께서 나의 죄의 죄악을 들어 올리셨습니다(용서하셨습니다). 셀라",
     "words": [
       {
         "g": "חַטָּאתִי"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:6",
-    "trans": "",
+    "trans": "그러므로 모든 경건한 자(하시드)가 (당신을) 찾을 수 있는 때에 당신께 기도하게 하소서. 많은 물의 넘침에도 그것들이 그에게 닿지 못하리이다.",
     "words": [
       {
         "g": "עַל־זֹאת"
@@ -222,7 +222,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:7",
-    "trans": "",
+    "trans": "당신은 나의 숨는 곳(세테르)이시니, 고난에서 나를 지키시고, 구원의 환호들(란네 팔레트)로 나를 두르십니다. 셀라",
     "words": [
       {
         "g": "אַתָּה"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:8",
-    "trans": "",
+    "trans": "\"내가 너를 지혜롭게 하고(아스킬레카), 네가 걸어갈 이 길을 너에게 가르치리라. 나의 눈을 너에게 두고 조언하리라.",
     "words": [
       {
         "g": "אַשְׂכִּילְךָ"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:9",
-    "trans": "",
+    "trans": "너희는 깨달음이 없는 말과 노새처럼 되지 말라. 그것의 장식(굴레)은 재갈과 고삐로 매어야 하니, 그렇지 않으면 너에게 가까이 오지 않는다.\"",
     "words": [
       {
         "g": "אַל־תִּהְיוּ"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:10",
-    "trans": "",
+    "trans": "악인에게는 고통들이 많으나, 여호와를 의지하는 자는 인애(헤세드)가 그를 두르리라.",
     "words": [
       {
         "g": "רַבִּים"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms32'] = [
   },
   {
     "ref": "시편 32:11",
-    "trans": "",
+    "trans": "여호와 안에서 기뻐하고 즐거워하라, 의인들아. 그리고 환호하라, 마음이 곧은 모든 자들아.",
     "words": [
       {
         "g": "שִׂמְחוּ"

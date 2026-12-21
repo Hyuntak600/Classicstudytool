@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   {
     "ref": "시편 31:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:2",
-    "trans": "",
+    "trans": "당신에게, 여호와여, 내가 피하였으니, 내가 영원히 부끄러워하지 않게 하소서. 당신의 의로 나를 건지소서.",
     "words": [
       {
         "g": "בְּךָ"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:3",
-    "trans": "",
+    "trans": "당신의 귀를 나에게 기울이시고, 서둘러 나를 구하소서. 나에게 요새의 반석(추르 마오즈)이, 나를 구원할 요새의 집(베트 메추도트)이 되소서.",
     "words": [
       {
         "g": "הַטֵּה"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:4",
-    "trans": "",
+    "trans": "당신은 나의 바위(살르이)요 나의 요새(메추다티)이시니, 당신의 이름 때문에 나를 인도하시고 나를 이끄소서.",
     "words": [
       {
         "g": "כִּי־סַלְעִי"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:5",
-    "trans": "",
+    "trans": "그들이 나를 위하여 숨긴 그물에서 나를 끌어내소서, 당신은 나의 요새(마우지)이시기 때문입니다.",
     "words": [
       {
         "g": "תּוֹצִיאֵנִי"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:6",
-    "trans": "",
+    "trans": "당신의 손에 나의 영(루히)을 내가 맡기오니(아프키드), 당신께서 나를 구속하셨습니다(파디타), 여호와 진실의 하나님(엘 에메트)이여.",
     "words": [
       {
         "g": "בְּיָדְךָ"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:7",
-    "trans": "",
+    "trans": "내가 헛된 헛것들(하블레 샤웨)을 지키는 자들을 미워하오니, 나는 여호와를 의지합니다.",
     "words": [
       {
         "g": "שָׂנֵאתִי"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:8",
-    "trans": "",
+    "trans": "내가 당신의 인애(헤세드) 안에서 기뻐하고 즐거워하리이다. 당신께서 나의 고난을 보셨고, 나의 영혼의 괴로움들을 아셨으니,",
     "words": [
       {
         "g": "אָגִילָה"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:9",
-    "trans": "",
+    "trans": "그리고 나를 원수의 손에 가두지 않으셨고, 나의 발을 넓은 곳에 세우셨습니다.",
     "words": [
       {
         "g": "וְלֹא"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:10",
-    "trans": "",
+    "trans": "나를 불쌍히 여기소서, 여호와여, 나에게 고난이 있기 때문입니다. 분노로 나의 눈이 쇠하였으니, 나의 영혼(나프쉬)과 나의 배가 (쇠하였습니다).",
     "words": [
       {
         "g": "חָנֵּנִי"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:11",
-    "trans": "",
+    "trans": "나의 생명이 슬픔으로, 나의 해들이 탄식으로 다하였기 때문입니다. 나의 죄악(아우오니)으로 나의 힘이 비틀거렸고(카샬), 나의 뼈들이 쇠하였습니다.",
     "words": [
       {
         "g": "כִּי"
@@ -332,7 +332,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:12",
-    "trans": "",
+    "trans": "나의 모든 대적들 때문에 내가 수치가 되었고, 나의 이웃들에게는 매우 (수치가 되었으며), 나를 아는 자들에게는 두려움이 되었으니, 거리에서 나를 보는 자들이 나에게서 달아났습니다.",
     "words": [
       {
         "g": "מִכָּל־צֹרְרַי"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:13",
-    "trans": "",
+    "trans": "내가 죽은 자처럼 마음에서 잊혔고, 망한 그릇처럼 되었습니다.",
     "words": [
       {
         "g": "נִשְׁכַּחְתִּי"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:14",
-    "trans": "",
+    "trans": "내가 많은 자들의 헐뜯음(딥바트 랍빔)을 들었으니, 사방에 두려움(마고르 밉사비브)이 있습니다. 그들이 함께 나를 거슬러 모의할 때에, 나의 생명을 취하려고 그들이 꾀하였습니다.",
     "words": [
       {
         "g": "כִּי"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:15",
-    "trans": "",
+    "trans": "그러나 나는 당신을 의지합니다, 여호와여. 내가 말하였습니다. \"당신은 나의 하나님이십니다.\"",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:16",
-    "trans": "",
+    "trans": "당신의 손에 나의 때들이 있으니, 나의 원수들의 손과 나를 쫓는 자들에게서 나를 건지소서.",
     "words": [
       {
         "g": "בְּיָדְךָ"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:17",
-    "trans": "",
+    "trans": "당신의 얼굴을 당신의 종 위에 비추소서. 당신의 인애로 나를 구원하소서.",
     "words": [
       {
         "g": "הָאִירָה"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:18",
-    "trans": "",
+    "trans": "여호와여, 내가 당신을 불렀으니 내가 부끄러워하지 않게 하소서. 악인들이 부끄러워하고 스올에서 잠잠하게 하소서.",
     "words": [
       {
         "g": "יְהוָה"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:19",
-    "trans": "",
+    "trans": "거짓의 입술들이 말 못하게 되기를(테알라마나), 교만과 멸시로 의인을 향하여 오만하게(아타크) 말하는 것들이.",
     "words": [
       {
         "g": "תֵּאָלַמְנָה"
@@ -574,7 +574,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:20",
-    "trans": "",
+    "trans": "당신께서 당신을 경외하는 자들을 위하여 숨겨 두신 당신의 좋으심(투브카)이 얼마나 큰지요! 사람의 아들들 앞에서 당신에게 피하는 자들을 위하여 행하신 것이.",
     "words": [
       {
         "g": "מָה"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:21",
-    "trans": "",
+    "trans": "당신께서 당신의 얼굴의 숨은 곳에 그들을 사람의 음모들(루케세 이쉬)에게서 숨기시고, 초막(숙카) 안에 혀들의 다툼에서 그들을 감추십니다.",
     "words": [
       {
         "g": "תַּסְתִּירֵם"
@@ -645,7 +645,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:22",
-    "trans": "",
+    "trans": "여호와는 송축받으시기를! 그가 에워싸인 성읍에서 그의 인애를 나에게 놀랍게 나타내셨기 때문이다.",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -676,7 +676,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:23",
-    "trans": "",
+    "trans": "그리고 나, 내가 나의 서두름 속에서 말하였습니다. \"내가 당신의 눈 앞에서 끊어졌다.\" 그러나 내가 당신께 부르짖을 때에 당신께서 나의 간구의 소리를 들으셨습니다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -719,7 +719,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:24",
-    "trans": "",
+    "trans": "여호와를 사랑하라, 그의 모든 경건한 자들(하시다우)아. 신실한 자들을 여호와께서 지키시고, 교만을 행하는 자에게 넘치도록(알 예테르) 갚으신다.",
     "words": [
       {
         "g": "אֶהֱבוּ"
@@ -756,7 +756,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms31'] = [
   },
   {
     "ref": "시편 31:25",
-    "trans": "",
+    "trans": "강하라, 그리고 너희의 마음이 굳세게 하라, 여호와를 기다리는 모든 자들아.",
     "words": [
       {
         "g": "חִזְקוּ"
