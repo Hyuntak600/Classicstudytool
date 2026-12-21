@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   {
     "ref": "시편 84:1",
-    "trans": "",
+    "trans": "지휘자에게, 깃딧에 맞추어, 고라의 아들들의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:2",
-    "trans": "",
+    "trans": "당신의 거처들이 얼마나 사랑스러운지요(예디도트), 만군의 여호와여!",
     "words": [
       {
         "g": "מַה־יְּדִידוֹת"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:3",
-    "trans": "",
+    "trans": "나의 영혼(나프쉬)이 여호와의 뜰들을 그리워하고 또한 쇠하였으니(칼레타), 나의 마음과 나의 육체가 살아 계신 하나님(엘 하이)께 환호합니다.",
     "words": [
       {
         "g": "נִכְסְפָה"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:4",
-    "trans": "",
+    "trans": "참새도 집을 찾았고, 제비도 자기를 위하여 둥지를 (찾아), 거기에 그것의 새끼들을 두었으니, 당신의 제단들입니다, 만군의 여호와, 나의 왕, 나의 하나님이여.",
     "words": [
       {
         "g": "גַּם־צִפּוֹר"
@@ -124,7 +124,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:5",
-    "trans": "",
+    "trans": "복되도다 당신의 집에 거하는 자들은. 그들이 항상 당신을 찬양하리이다. 셀라",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -149,7 +149,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:6",
-    "trans": "",
+    "trans": "복되도다 그의 힘이 당신 안에 있는 사람(아담), 그들의 마음에 큰길들(메실로트)이 있는 자들은.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:7",
-    "trans": "",
+    "trans": "바카 골짜기(에멕 하바카)를 지나가는 자들이 그것을 샘으로 삼으니, 이른 비(모레)가 또한 복들로 그것을 덮는다.",
     "words": [
       {
         "g": "עֹבְרֵי"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:8",
-    "trans": "",
+    "trans": "그들이 힘에서 힘으로 가서, 시온에서 하나님께 보이리라.",
     "words": [
       {
         "g": "יֵלְכוּ"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:9",
-    "trans": "",
+    "trans": "여호와 만군의 하나님이여, 나의 기도를 들으소서. 귀 기울이소서, 야곱의 하나님이여. 셀라",
     "words": [
       {
         "g": "יְהוָה"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:10",
-    "trans": "",
+    "trans": "우리의 방패여, 보소서, 하나님이여. 그리고 당신의 기름 부음 받은 자(메시헤카)의 얼굴을 살피소서.",
     "words": [
       {
         "g": "מָגִנֵּנוּ"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:11",
-    "trans": "",
+    "trans": "당신의 뜰에서의 하루가 (다른 곳의) 천보다 낫기 때문입니다. 내가 악의 장막들에 거하는 것보다 나의 하나님의 집의 문지방에 서는 것(히스토페프)을 택하였습니다.",
     "words": [
       {
         "g": "כִּי"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:12",
-    "trans": "",
+    "trans": "여호와 하나님은 해와 방패시니, 여호와께서 은혜와 영광을 주시고, 온전하게 걷는 자들에게 좋은 것을 막지 않으시기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms84'] = [
   },
   {
     "ref": "시편 84:13",
-    "trans": "",
+    "trans": "만군의 여호와여, 복되도다 당신을 의지하는 사람(아담)은.",
     "words": [
       {
         "g": "יְהוָה"
