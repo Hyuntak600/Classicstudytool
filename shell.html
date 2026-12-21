@@ -14633,7 +14633,7 @@ function runQS(q) {
   list.innerHTML = '';
   if (!qsHits.length) {
     const d = document.createElement('div'); d.className = 'qs-empty';
-    if (!n) d.textContent = SJ_t('검색어를 입력하세요');
+    if (!n) d.textContent = SJ_t('원문 단어, 번역, 행 번호로 찾을 수 있어요');
     else if (qsDone < qsTotal) d.textContent = SJ_t('찾는 중…');
     else {
       const b = document.createElement('b'); b.textContent = SJ_t('결과 없음'); d.appendChild(b);
@@ -21167,6 +21167,7 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 #vocabFlashModalOverlay .vocab-flash-modal-card{border-top:0!important;border-radius:6px!important}
 #vocabFlashModalOverlay .vocab-flash-modal-close{color:var(--text-sub)!important;border-color:var(--border)!important}
 #vocabFlashModalOverlay .vocab-flash-modal-close:hover{color:var(--text-main)!important}
+#vocabFlashModalOverlay #fcCheck{border-bottom-color:var(--text-main)!important}
 
 /* --- 시험 첫 화면: 짧은 밑줄·큰 제목 대신 차분한 제목, 시작 단추는 먹색 --- */
 #view-vocab-quiz-home h1::after{display:none!important}
@@ -21188,5 +21189,202 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   #view-vocab-practice>.v3-run{padding:14px 18px!important}
 }
 </style>
+<style id="sj-qs2-css">
+/* ===== 검색창(Ctrl K) v2(운영자 2026-12-21): 먹색 판, 금색·파란 강조 없음, 괘선으로 나눔 ===== */
+#qsOverlay{background:rgba(20,18,16,.42);-webkit-backdrop-filter:none;backdrop-filter:none}
+#qsOverlay .qs-card{--q-ink:#1b1a18;--q-ink2:#252320;--q-on:#EDE9E2;--q-on2:#A8A299;--q-on3:#8F897F;--q-rule:rgba(255,255,255,.13);--q-rule2:rgba(255,255,255,.07);
+  max-width:600px;background:var(--q-ink);color:var(--q-on);border:0;border-radius:6px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+:root[data-theme="dark"] #qsOverlay .qs-card{border:1px solid rgba(255,255,255,.1)}
+#qsOverlay .qs-hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 18px 0;font:500 12.5px var(--sans);color:var(--q-on2);user-select:none}
+#qsOverlay .qs-hd kbd{padding:1px 6px;border:1px solid var(--q-rule);border-radius:3px;font:11px var(--sans);color:var(--q-on3)}
+#qsOverlay .qs-in{border-bottom:1px solid var(--q-rule);padding:0 12px 0 0}
+#qsOverlay .qs-input{padding:12px 18px 14px;font:19px var(--serif);color:var(--q-on);caret-color:var(--q-on)}
+#qsOverlay .qs-input::placeholder{color:var(--q-on3);font-family:var(--sans);font-size:15px}
+#qsOverlay .qs-input::selection,#qsOverlay .qs-item ::selection{background:rgba(237,233,226,.25)}
+/* 범위: 알약 대신 밑줄 글자. 고를 게 하나뿐이면 감춘다 */
+#qsOverlay .qs-scope{gap:20px;padding:0 18px;border-bottom:1px solid var(--q-rule2)}
+#qsOverlay .qs-scope button{min-height:36px;padding:0;border:0;border-bottom:1px solid transparent;border-radius:0;background:none;color:var(--q-on2);font:500 13px var(--sans)}
+#qsOverlay .qs-scope button:hover{color:var(--q-on)}
+#qsOverlay .qs-scope button[aria-pressed="true"]{background:none;color:var(--q-on);border-bottom-color:var(--q-on)}
+#qsOverlay .qs-scope.qs-one>button{display:none}
+#qsOverlay .qs-scope.qs-one{min-height:0;padding-top:8px;padding-bottom:8px}
+#qsOverlay .qs-scope.qs-one:has(.qs-prog:empty){display:none}
+#qsOverlay .qs-prog{color:var(--q-on3);font-variant-numeric:tabular-nums}
+/* 결과: 둥근 칸 대신 괘선 줄 */
+#qsOverlay .qs-list{padding:0;max-height:52vh;border-radius:0 0 6px 6px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.2) transparent}
+#qsOverlay .qs-item{padding:11px 18px;border-radius:0;border-bottom:1px solid var(--q-rule2);color:var(--q-on)}
+#qsOverlay .qs-item:last-child{border-bottom:0}
+#qsOverlay .qs-item:hover,#qsOverlay .qs-item.sel{background:rgba(255,255,255,.055)}
+#qsOverlay .qs-item.sel{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+#qsOverlay .qs-item .r{font:600 12px var(--sans);color:var(--q-on2)}
+#qsOverlay .qs-item .t{margin-top:3px;font:15px/1.45 var(--serif);color:#D9D4CB}
+#qsOverlay .qs-item:focus-visible{outline:1px solid var(--q-on);outline-offset:-1px}
+/* 빈 상태: 가운데 회색 대신 왼쪽 정렬, 같은 글꼴 */
+#qsOverlay .qs-empty{padding:16px 18px 18px;text-align:left;font:14px/1.55 var(--sans);color:var(--q-on2)}
+#qsOverlay .qs-empty b{margin-bottom:2px;font:500 16px var(--serif);color:var(--q-on)}
+/* 입력 방식: 단추 하나 → 작은 메뉴 */
+#qsOverlay .qs-kb{position:relative;gap:4px}
+#qsOverlay .qs-kbt{display:inline-flex;align-items:center;gap:6px;min-width:0;height:28px;padding:0 8px 0 10px;border:1px solid var(--q-rule);border-radius:3px;background:none;color:var(--q-on);font:500 12.5px var(--sans);cursor:pointer}
+#qsOverlay .qs-kbt b{font:16px/1 "Gentium Plus","Frank Ruhl Libre","Noto Serif Hebrew",var(--serif);font-weight:400}
+#qsOverlay .qs-kbt svg{width:9px;height:9px;opacity:.7}
+#qsOverlay .qs-kbt:hover,#qsOverlay .qs-kbt[aria-expanded="true"]{border-color:rgba(255,255,255,.4)}
+#qsOverlay .qs-kbm{position:absolute;right:0;top:calc(100% + 6px);z-index:6;min-width:180px;padding:4px 0;background:var(--q-ink2);border:1px solid var(--q-rule);border-radius:4px;box-shadow:0 18px 34px -16px rgba(0,0,0,.7)}
+#qsOverlay .qs-kbm[hidden]{display:none}
+#qsOverlay .qs-kbm button{display:grid!important;grid-template-columns:22px minmax(0,1fr) 10px;align-items:center;gap:10px;width:100%;height:auto!important;min-height:36px;padding:0 14px!important;border:0;border-radius:0!important;background:none!important;color:var(--q-on2)!important;font:13px var(--sans)!important;text-align:left;cursor:pointer}
+#qsOverlay .qs-kbm button .g{font:16px/1 "Gentium Plus","Frank Ruhl Libre","Noto Serif Hebrew",var(--serif);text-align:center;color:var(--q-on)}
+#qsOverlay .qs-kbm button::after{content:"";width:6px;height:6px;border-radius:50%}
+#qsOverlay .qs-kbm button[aria-pressed="true"]{color:var(--q-on)!important}
+#qsOverlay .qs-kbm button[aria-pressed="true"]::after{background:var(--q-on)}
+#qsOverlay .qs-kbm button:hover,#qsOverlay .qs-kbm button:focus-visible{background:rgba(255,255,255,.06)!important;outline:0;color:var(--q-on)!important}
+#qsOverlay .qs-kb .qs-kbi{color:var(--q-on2);opacity:1}
+#qsOverlay .qs-kb .qs-kbi:hover{color:var(--q-on)}
+@media (max-width:560px){#qsOverlay .qs-hd kbd{display:none}#qsOverlay .qs-input{font-size:17px}}
+</style>
+<script id="sj-qs2-js">
+/* 검색창 머리(옮기는 손잡이)·입력 방식 메뉴·범위 하나일 때 감추기. 자판 고르기는 원래 qsSetKb 그대로 */
+(function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  var card = document.querySelector('#qsOverlay .qs-card'), kb = document.getElementById('qsKb'); if (!card || !kb) return;
+  var hd = document.createElement('div'); hd.className = 'qs-hd'; hd.innerHTML = '<span></span><kbd>Esc</kbd>';
+  hd.firstChild.textContent = T('빠른 검색'); card.insertBefore(hd, card.firstChild);
+  var NAME = { '': '자동', grc: '그리스어', hbo: '히브리어', la: '라틴어' }, GL = { '': '', grc: 'α', hbo: 'א', la: 'ā' };
+  var opts = [].slice.call(kb.querySelectorAll('[data-l]'));
+  var menu = document.createElement('div'); menu.className = 'qs-kbm'; menu.id = 'qsKbMenu'; menu.hidden = true; menu.setAttribute('role', 'group');
+  var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'qs-kbt'; btn.setAttribute('aria-haspopup', 'true'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'qsKbMenu');
+  opts.forEach(function (o) {
+    var l = o.dataset.l; o.removeAttribute('title');
+    o.innerHTML = '<span class="g"' + (o.getAttribute('lang') ? ' lang="' + o.getAttribute('lang') + '"' : '') + '>' + GL[l] + '</span><span></span>';
+    o.lastChild.textContent = T(NAME[l]); o.setAttribute('aria-label', T(NAME[l]));
+    o.addEventListener('click', function () { close(true); });
+    menu.appendChild(o);
+  });
+  kb.insertBefore(btn, kb.firstChild); kb.appendChild(menu);
+  function label() {
+    var on = opts.filter(function (o) { return o.getAttribute('aria-pressed') === 'true'; })[0], l = on ? on.dataset.l : '';
+    btn.innerHTML = (GL[l] ? '<b>' + GL[l] + '</b>' : '<span></span>') + '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5L5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
+    if (!GL[l]) btn.firstChild.textContent = T('자동');
+    btn.setAttribute('aria-label', T('입력 방식') + ': ' + T(NAME[l]));
+  }
+  function open() { menu.hidden = false; btn.setAttribute('aria-expanded', 'true'); var on = menu.querySelector('[aria-pressed="true"]') || opts[0]; on.focus(); }
+  function close(back) { if (menu.hidden) return; menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); label(); if (back) btn.focus(); }
+  btn.addEventListener('click', function () { menu.hidden ? open() : close(false); });
+  document.addEventListener('pointerdown', function (e) { if (!menu.hidden && !kb.contains(e.target)) close(false); }, true);
+  /* 메뉴가 열려 있으면 Esc·화살표·Enter 는 메뉴가 먼저 받는다(검색창이 닫히거나 결과가 골라지지 않게) */
+  window.addEventListener('keydown', function (e) {
+    if (menu.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(true); }
+    else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault(); e.stopPropagation();
+      var i = opts.indexOf(document.activeElement), n = e.key === 'ArrowDown' ? (i + 1) % opts.length : (i - 1 + opts.length) % opts.length; opts[n].focus();
+    } else if (e.key === 'Enter' || e.key === ' ') { if (menu.contains(document.activeElement)) e.stopPropagation(); }
+    else if (e.key === 'Tab') close(false);
+  }, true);
+  var sk = window.qsSetKb; if (typeof sk === 'function') window.qsSetKb = qsSetKb = function () { var x = sk.apply(this, arguments); label(); return x; };
+  var oq = window.openQuickSearch;
+  if (typeof oq === 'function') window.openQuickSearch = openQuickSearch = function () {
+    var x = oq.apply(this, arguments); close(false); label();
+    var sc = document.getElementById('qsScope'); if (sc) sc.classList.toggle('qs-one', [].filter.call(sc.querySelectorAll('[data-s]'), function (b) { return !b.hidden; }).length < 2);
+    return x;
+  };
+  label();
+})();
+</script>
+<style id="sj-float-css">
+/* ===== 떠 있는 창: 머리를 잡고 옮기기, 오른쪽 아래 모서리로 크기 바꾸기(넓은 화면·마우스에서만) ===== */
+.sj-grip{display:none}
+@media (min-width:761px) and (hover:hover) and (pointer:fine){
+  .sj-fl-h{cursor:grab}
+  .sj-fl-h:active{cursor:grabbing}
+  .sj-grip{display:block;position:absolute;right:0;bottom:0;z-index:7;width:16px;height:16px;cursor:nwse-resize;touch-action:none;
+    background:linear-gradient(135deg,transparent 55%,currentColor 55%,currentColor 61%,transparent 61%,transparent 72%,currentColor 72%,currentColor 78%,transparent 78%);opacity:.35}
+  .sj-grip:hover{opacity:.7}
+  .sj-fl-moved{position:fixed!important;margin:0!important;right:auto!important;bottom:auto!important}
+  .sj-fl-sized{overflow:auto;max-width:none!important;max-height:none!important}
+  #qsOverlay .qs-card.sj-fl-sized{display:flex;flex-direction:column;overflow:visible}
+  #qsOverlay .qs-card.sj-fl-sized .qs-list{flex:1 1 auto;min-height:0;max-height:none}
+  dialog#sjStoreDlg.sj-fl-sized{display:flex;flex-direction:column}
+  dialog#sjStoreDlg.sj-fl-sized .sd-body{flex:1 1 auto;max-height:none}
+  .sj-fl-drag{user-select:none;transition:none!important;animation:none!important}
+}
+</style>
+<script id="sj-float-js">
+/* 옮긴 자리·크기는 localStorage.sjFloat 에 창마다 기억한다. 휴대폰(좁은 화면·터치)에서는 손대지 않는다.
+   머리를 두 번 누르면 원래 자리로. Esc·포커스는 각 창의 원래 처리 그대로 */
+(function () {
+  var KEY = 'sjFloat', mq = window.matchMedia ? matchMedia('(min-width:761px) and (hover:hover) and (pointer:fine)') : null;
+  var MINW = 300, MINH = 180, PAD = 8;
+  function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+  function save(k, v) { var s = load(); if (v) s[k] = v; else delete s[k]; try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+  function wide() { return !mq || mq.matches; }
+  function clear(el) { el.classList.remove('sj-fl-moved', 'sj-fl-sized'); ['left', 'top', 'width', 'height', 'transform'].forEach(function (p) { el.style.removeProperty(p); }); }
+  function place(el, s) {
+    var vw = innerWidth, vh = innerHeight, r0 = el.getBoundingClientRect();
+    el.style.width = (s.w ? Math.min(Math.max(s.w, MINW), vw - PAD * 2) : r0.width) + 'px';
+    if (s.w) el.classList.add('sj-fl-sized');
+    if (s.h) { var h = Math.min(Math.max(s.h, MINH), vh - PAD * 2); el.style.height = h + 'px'; el.classList.add('sj-fl-sized'); }
+    var r = el.getBoundingClientRect(), x = s.x == null ? r.left : s.x, y = s.y == null ? r.top : s.y;
+    x = Math.min(Math.max(x, PAD), Math.max(PAD, vw - r.width - PAD)); y = Math.min(Math.max(y, PAD), Math.max(PAD, vh - Math.min(r.height, 120)));
+    el.classList.add('sj-fl-moved'); el.style.left = x + 'px'; el.style.top = y + 'px';
+  }
+  function restore(k, el) { clear(el); if (!wide()) return; var s = load()[k]; if (s) place(el, s); }
+  var INTERACTIVE = 'button,input,select,textarea,a,label,summary,[contenteditable],[role="button"],.qs-kbm';
+  function bind(k, el, head) {
+    if (!el || el.__sjFloat) return; el.__sjFloat = 1;
+    var grip = document.createElement('span'); grip.className = 'sj-grip'; grip.setAttribute('aria-hidden', 'true'); el.appendChild(grip);
+    if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+    function drag(e, mode) {
+      if (!wide() || e.button !== 0) return;
+      if (mode === 'move' && e.target.closest(INTERACTIVE)) return;
+      e.preventDefault();
+      var r = el.getBoundingClientRect(), sx = e.clientX, sy = e.clientY, tgt = e.currentTarget, dx = 0, dy = 0;
+      if (!el.classList.contains('sj-fl-moved')) place(el, { x: r.left, y: r.top });
+      if (mode === 'size') { el.style.width = r.width + 'px'; el.style.height = r.height + 'px'; el.classList.add('sj-fl-sized'); }
+      el.classList.add('sj-fl-drag'); el.style.willChange = mode === 'move' ? 'transform' : 'auto';
+      try { tgt.setPointerCapture(e.pointerId); } catch (x) {}
+      function mv(ev) {
+        dx = ev.clientX - sx; dy = ev.clientY - sy;
+        if (mode === 'move') {
+          dx = Math.min(Math.max(dx, PAD - r.left), innerWidth - PAD - r.right); dy = Math.min(Math.max(dy, PAD - r.top), innerHeight - 40 - r.top);
+          el.style.transform = 'translate(' + dx + 'px,' + dy + 'px)';
+        } else {
+          el.style.width = Math.min(Math.max(r.width + dx, MINW), innerWidth - r.left - PAD) + 'px';
+          el.style.height = Math.min(Math.max(r.height + dy, MINH), innerHeight - r.top - PAD) + 'px';
+        }
+      }
+      function up() {
+        tgt.removeEventListener('pointermove', mv); tgt.removeEventListener('pointerup', up); tgt.removeEventListener('pointercancel', up);
+        el.classList.remove('sj-fl-drag'); el.style.willChange = '';
+        if (mode === 'move') { el.style.transform = ''; el.style.left = (r.left + dx) + 'px'; el.style.top = (r.top + dy) + 'px'; }
+        var q = el.getBoundingClientRect(), prev = load()[k] || {};
+        save(k, { x: Math.round(q.left), y: Math.round(q.top), w: mode === 'size' ? Math.round(q.width) : prev.w, h: mode === 'size' ? Math.round(q.height) : prev.h });
+      }
+      tgt.addEventListener('pointermove', mv); tgt.addEventListener('pointerup', up); tgt.addEventListener('pointercancel', up);
+    }
+    if (head) { head.classList.add('sj-fl-h'); head.addEventListener('pointerdown', function (e) { drag(e, 'move'); }); head.addEventListener('dblclick', function (e) { if (e.target.closest(INTERACTIVE)) return; save(k, null); clear(el); }); }
+    grip.addEventListener('pointerdown', function (e) { drag(e, 'size'); });
+  }
+  /* 창 목록: 열리는 표시(class show / dialog open)를 그 요소 하나만 지켜보다가 열릴 때 기억한 자리로 */
+  function reg(k, host, cardSel, headSel, attr) {
+    if (!host) return;
+    var card = cardSel ? host.querySelector(cardSel) : host; if (!card) return;
+    bind(k, card, headSel ? card.querySelector(headSel) : null);
+    var isOpen = function () { return attr === 'open' ? host.hasAttribute('open') : host.classList.contains('show'); }, was = isOpen();
+    if (was) restore(k, card);
+    new MutationObserver(function () { var o = isOpen(); if (o && !was) restore(k, card); was = o; }).observe(host, { attributes: true, attributeFilter: [attr === 'open' ? 'open' : 'class'] });
+  }
+  window.SJ_float = reg;   // 다른 블록(내 계정 창 등)에서 SJ_float('acct', 겉, '창', '머리') 로 붙인다
+  function init() {
+    reg('qs', document.getElementById('qsOverlay'), '.qs-card', '.qs-hd');
+    reg('add', document.getElementById('aiOverlay'), '.ai-card', '.ai-head');
+    reg('flash', document.getElementById('vocabFlashModalOverlay'), '.vocab-flash-modal-card', '.vocab-flash-modal-progress');
+    reg('range', document.getElementById('vocabRangeModalOverlay'), '.vocab-range-modal-card', '.vocab-range-modal-title');
+    var so = window.SJ_openStorage;   // 백업·저장 공간 창은 처음 열 때 만들어진다
+    var sb = document.getElementById('sjStoreBtn');
+    if (typeof so === 'function') window.SJ_openStorage = function () { var x = so.apply(this, arguments), d = document.getElementById('sjStoreDlg'); if (d && !d.__sjReg) { d.__sjReg = 1; reg('store', d, null, 'h2', 'open'); } return x; };
+    if (sb && typeof so === 'function') sb.onclick = window.SJ_openStorage;
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
 </body>
 </html>
