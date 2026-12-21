@@ -21311,7 +21311,7 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   }
   function restore(k, el) { clear(el); if (!wide()) return; var s = load()[k]; if (s) place(el, s); }
   var INTERACTIVE = 'button,input,select,textarea,a,label,summary,[contenteditable],[role="button"],.qs-kbm';
-  function bind(k, el, head) {
+  function bind(k, el, headSel) {   // 머리는 선택자로 찾는다: 창이 안을 다시 그려도(내 계정 창 등) 새 머리에 그대로 붙는다
     if (!el || el.__sjFloat) return; el.__sjFloat = 1;
     var grip = document.createElement('span'); grip.className = 'sj-grip'; grip.setAttribute('aria-hidden', 'true'); el.appendChild(grip);
     if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
@@ -21343,14 +21343,21 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
       }
       tgt.addEventListener('pointermove', mv); tgt.addEventListener('pointerup', up); tgt.addEventListener('pointercancel', up);
     }
-    if (head) { head.classList.add('sj-fl-h'); head.addEventListener('pointerdown', function (e) { drag(e, 'move'); }); head.addEventListener('dblclick', function (e) { if (e.target.closest(INTERACTIVE)) return; save(k, null); clear(el); }); }
+    function headOf(t) { var h = headSel && t.closest && t.closest(headSel); return h && el.contains(h) ? h : null; }
+    if (headSel) {
+      el.addEventListener('pointerdown', function (e) { if (headOf(e.target)) drag(e, 'move'); });
+      el.addEventListener('dblclick', function (e) { if (!headOf(e.target) || e.target.closest(INTERACTIVE)) return; save(k, null); clear(el); });
+      el.addEventListener('pointerover', function (e) { var h = headOf(e.target); if (h) h.classList.add('sj-fl-h'); });
+    }
+    /* 안을 통째로 다시 그리면 모서리 손잡이가 지워지므로 다시 붙인다(그 창의 바로 밑 자식만 지켜봄) */
+    new MutationObserver(function () { if (!el.contains(grip)) el.appendChild(grip); }).observe(el, { childList: true });
     grip.addEventListener('pointerdown', function (e) { drag(e, 'size'); });
   }
   /* 창 목록: 열리는 표시(class show / dialog open)를 그 요소 하나만 지켜보다가 열릴 때 기억한 자리로 */
   function reg(k, host, cardSel, headSel, attr) {
     if (!host) return;
     var card = cardSel ? host.querySelector(cardSel) : host; if (!card) return;
-    bind(k, card, headSel ? card.querySelector(headSel) : null);
+    bind(k, card, headSel);
     var isOpen = function () { return attr === 'open' ? host.hasAttribute('open') : host.classList.contains('show'); }, was = isOpen();
     if (was) restore(k, card);
     new MutationObserver(function () { var o = isOpen(); if (o && !was) restore(k, card); was = o; }).observe(host, { attributes: true, attributeFilter: [attr === 'open' ? 'open' : 'class'] });
