@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJoel3'] = [
   {
     "ref": "요엘 3:1",
-    "trans": "",
+    "trans": "그리고 그 후에 내가 나의 영(루히)을 모든 육체(콜 바사르) 위에 부으리니, 너희의 아들들과 너희의 딸들이 예언할 것이요, 너희의 늙은이들은 꿈들을 꾸고, 너희의 젊은이들은 환상들(헤즈요노트)을 보리라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoel3'] = [
   },
   {
     "ref": "요엘 3:2",
-    "trans": "",
+    "trans": "그리고 그 날들에 내가 남종들과 여종들 위에도 나의 영을 부으리라",
     "words": [
       {
         "g": "וְגַם"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoel3'] = [
   },
   {
     "ref": "요엘 3:3",
-    "trans": "",
+    "trans": "그리고 내가 하늘과 땅에 이적들(모프팀)을 주리니, 피와 불과 연기의 기둥들(티므로트 아샨)이다",
     "words": [
       {
         "g": "וְנָתַתִּי"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoel3'] = [
   },
   {
     "ref": "요엘 3:4",
-    "trans": "",
+    "trans": "여호와의 크고 두려운 날이 오기 전에 해가 어둠으로, 달이 피로 변하리라",
     "words": [
       {
         "g": "הַשֶּׁמֶשׁ"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoel3'] = [
   },
   {
     "ref": "요엘 3:5",
-    "trans": "",
+    "trans": "그리고 여호와의 이름을 부르는 자는 누구든지 건짐을 받으리니(임말레트), 이는 여호와께서 말씀하신 대로 시온 산과 예루살렘에 피할 자들(펠레타)이 있을 것이기 때문이요, 남은 자들(세리딤) 가운데 여호와께서 부르시는 자가 (있으리라)",
     "words": [
       {
         "g": "וְהָיָה"
