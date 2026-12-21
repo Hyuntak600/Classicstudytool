@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   {
     "ref": "호세아 6:1",
-    "trans": "",
+    "trans": "\"오라, 우리가 여호와께로 돌아가자. 그가 찢으셨으나(타라프) 우리를 고치실 것이요, 그가 치셨으나 우리를 싸매실 것이기 때문이다.",
     "words": [
       {
         "g": "לְכוּ"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:2",
-    "trans": "",
+    "trans": "그가 이틀 후에 우리를 살리시고, 셋째 날에 우리를 일으키시리니, 우리가 그 앞에서 살리라.",
     "words": [
       {
         "g": "יְחַיֵּנוּ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:3",
-    "trans": "",
+    "trans": "그리고 우리가 알자, 여호와를 알기를 힘써 추구하자(니르데파). 그의 나오심은 새벽같이 확실하니(나콘), 그가 비같이, 땅을 적시는 늦은 비(말코쉬)같이 우리에게 오시리라.\"",
     "words": [
       {
         "g": "וְנֵדְעָה"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:4",
-    "trans": "",
+    "trans": "에브라임아, 내가 너에게 무엇을 하랴? 유다야, 내가 너에게 무엇을 하랴? 너희의 인애(하스데켐)는 아침 구름 같고, 일찍 사라지는 이슬 같도다",
     "words": [
       {
         "g": "מָה"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:5",
-    "trans": "",
+    "trans": "그러므로 내가 선지자들로 그들을 베었고(하차브티), 나의 입의 말들로 그들을 죽였으니, 너의 심판들(미쉬파테카)은 나가는 빛과 같도다",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:6",
-    "trans": "",
+    "trans": "이는 내가 인애(헤세드)를 원하고 희생(자바흐)을 (원하지) 않으며, 번제들보다 하나님을 아는 지식(다아트 엘로힘)을 (원하기) 때문이다",
     "words": [
       {
         "g": "כִּי"
@@ -210,7 +210,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:7",
-    "trans": "",
+    "trans": "그러나 그들은 아담처럼(케아담) 언약을 어겼으니, 거기서 그들이 나에게 배신하였다",
     "words": [
       {
         "g": "וְהֵמָּה"
@@ -238,7 +238,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:8",
-    "trans": "",
+    "trans": "길르앗은 악을 행하는 자들(포알레 아웬)의 성읍이니, 피로 발자국이 찍혔다(아쿠바)",
     "words": [
       {
         "g": "גִּלְעָד"
@@ -263,7 +263,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:9",
-    "trans": "",
+    "trans": "그리고 강도 떼(게두딤)가 사람을 기다리듯이, 제사장들의 무리(헤베르 코하님)가 세겜으로 가는 길에서 살인하니, 그들이 음란한 일(짐마)을 행하였기 때문이다",
     "words": [
       {
         "g": "וּכְחַכֵּי"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:10",
-    "trans": "",
+    "trans": "이스라엘 집에서 내가 끔찍한 일(샤아루리야)을 보았으니, 거기에 에브라임의 음행이 있고, 이스라엘이 더럽혀졌다",
     "words": [
       {
         "g": "בְּבֵית"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesHosea6'] = [
   },
   {
     "ref": "호세아 6:11",
-    "trans": "",
+    "trans": "유다야, 너에게도 추수(카치르)가 정하여졌으니, 내가 나의 백성의 포로 된 것(셰부트)을 돌이킬 때에라",
     "words": [
       {
         "g": "גַּם־יְהוּדָה"
