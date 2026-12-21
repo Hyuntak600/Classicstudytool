@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   {
     "ref": "요한계시록 5:1",
-    "trans": "",
+    "trans": "그리고 내가 왕좌에 앉으신 이의 오른손에 두루마리 책(비블리온)이 있는 것을 보니, 안과 뒤에 글이 쓰였고 일곱 인(스프라기데스)으로 봉해져(카테스프라기스메논) 있었다",
     "words": [
       {
         "g": "Καὶ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:2",
-    "trans": "",
+    "trans": "그리고 내가 보니, 힘센 천사가 큰 음성으로 선포한다(케뤼손타). \"누가 그 책을 펴고 그 인들을 떼기에(뤼사이) 합당하냐?\"",
     "words": [
       {
         "g": "καὶ"
@@ -126,7 +126,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:3",
-    "trans": "",
+    "trans": "그러나 하늘에도 땅 위에도 땅 아래에도 그 책을 펴거나 들여다볼 수 있는 자가 아무도 없었다",
     "words": [
       {
         "g": "Καὶ"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:4",
-    "trans": "",
+    "trans": "그리고 그 책을 펴거나 들여다보기에 합당한 자가 아무도 발견되지 않았으므로 내가 크게 울었다",
     "words": [
       {
         "g": "καὶ"
@@ -239,7 +239,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:5",
-    "trans": "",
+    "trans": "그러자 장로들 가운데 하나가 나에게 말한다. \"울지 말라. 보라, 유다 지파의 사자, 다윗의 뿌리(리자)가 이겨서(에니케센) 그 책과 그 일곱 인을 펴게 되었다\"",
     "words": [
       {
         "g": "Καὶ"
@@ -333,7 +333,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:6",
-    "trans": "",
+    "trans": "그리고 내가 보니, 왕좌와 네 생물 사이와 장로들 사이에 죽임을 당한(에스파그메논) 것 같은 어린양(아르니온)이 서 있는데, 일곱 뿔과 일곱 눈을 가졌으니, 그것들은 온 땅에 보내심을 받은 하나님의 일곱 영이시다",
     "words": [
       {
         "g": "Καὶ"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:7",
-    "trans": "",
+    "trans": "그리고 그가 와서 왕좌에 앉으신 이의 오른손에서 (책을) 취하셨다",
     "words": [
       {
         "g": "καὶ"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:8",
-    "trans": "",
+    "trans": "그리고 그가 그 책을 취하셨을 때에, 네 생물과 스물네 장로가 어린양 앞에 엎드렸으니, 각각 수금(키따라)과 향(뛰미아마타)이 가득한 금 대접들(피알라이)을 가졌으니, 이 향은 성도들의 기도들이다",
     "words": [
       {
         "g": "Καὶ"
@@ -594,7 +594,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:9",
-    "trans": "",
+    "trans": "그리고 그들이 새 노래(오데 카이네)를 부르며 말한다. \"당신은 그 책을 취하시고 그 인들을 떼기에 합당하십니다. 이는 당신이 죽임을 당하셨고(에스파게스), 당신의 피로 모든 족속과 언어(글롯사)와 백성과 민족 가운데서 (사람들을) 하나님께 드리려고 사셨기(에고라사스) 때문입니다",
     "words": [
       {
         "g": "καὶ"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:10",
-    "trans": "",
+    "trans": "그리고 그들을 우리 하나님께 나라와 제사장들이 되게 하셨으니, 그들이 땅 위에서 왕 노릇 할 것입니다(바실류수신)\"",
     "words": [
       {
         "g": "καὶ"
@@ -752,7 +752,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:11",
-    "trans": "",
+    "trans": "그리고 내가 보고 들으니, 왕좌와 생물들과 장로들 둘레에 많은 천사의 음성이 있었고, 그들의 수는 만만(뮈리아데스 뮈리아돈)이요 천천(킬리아데스 킬리아돈)이었다",
     "words": [
       {
         "g": "Καὶ"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:12",
-    "trans": "",
+    "trans": "그들이 큰 음성으로 말한다. \"죽임을 당하신 어린양은 능력과 부와 지혜와 힘과 존귀와 영광과 찬송(율로기아)을 받으시기에 합당하다\"",
     "words": [
       {
         "g": "λέγοντες"
@@ -916,7 +916,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:13",
-    "trans": "",
+    "trans": "그리고 하늘에와 땅 위에와 땅 아래에와 바다 위에 있는 모든 피조물(크티스마)과 그 가운데 있는 모든 것이 말하는 것을 내가 들었다. \"왕좌에 앉으신 이와 어린양에게 찬송과 존귀와 영광과 권능이 영원무궁토록 있기를\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1073,7 +1073,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation5'] = [
   },
   {
     "ref": "요한계시록 5:14",
-    "trans": "",
+    "trans": "그러자 네 생물은 \"아멘\" 하고 말하고, 장로들은 엎드려 경배하였다",
     "words": [
       {
         "g": "Καὶ"
