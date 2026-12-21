@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   {
     "ref": "골로새서 1:1",
-    "trans": "",
+    "trans": "하나님의 뜻을 통하여 그리스도 예수의 사도 된 바울과 형제 디모데는",
     "words": [
       {
         "g": "Παῦλος"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:2",
-    "trans": "",
+    "trans": "골로새(콜롯사이)에 있는 성도들, 곧 그리스도 안에서 신실한 형제들에게 (편지한다). 우리 아버지 하나님으로부터 은혜와 평화가 너희에게 있기를",
     "words": [
       {
         "g": "Τοῖς"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:3",
-    "trans": "",
+    "trans": "우리가 너희를 위하여 기도할 때에 항상 우리 주 예수 그리스도의 아버지 하나님께 감사한다",
     "words": [
       {
         "g": "Εὐχαριστοῦμεν"
@@ -148,7 +148,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:4",
-    "trans": "",
+    "trans": "이는 그리스도 예수 안에 있는 너희의 믿음과 모든 성도를 향하여 너희가 가진 사랑을 들었기 때문이니",
     "words": [
       {
         "g": "ἀκούσαντες"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:5",
-    "trans": "",
+    "trans": "이는 하늘에 너희를 위하여 쌓아 둔(아포케이메넨) 소망 때문이다. 너희가 이 소망을 전에 복음의 진리의 말씀 안에서 들었으니",
     "words": [
       {
         "g": "διὰ"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:6",
-    "trans": "",
+    "trans": "그 복음이 너희에게 이르렀고(파론토스), 온 세상에서도 열매를 맺으며(카르포포루메논) 자라는 것같이, 너희가 하나님의 은혜를 듣고 진리 안에서 알게 된 날부터 너희 가운데서도 그러하다",
     "words": [
       {
         "g": "τοῦ"
@@ -361,7 +361,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:7",
-    "trans": "",
+    "trans": "이것은 너희가 우리와 함께 종 된 사랑하는 에바브라(에파프라스)에게서 배운 것과 같으니, 그는 우리를 위한 그리스도의 신실한 일꾼이다",
     "words": [
       {
         "g": "καθὼς"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:8",
-    "trans": "",
+    "trans": "그가 성령 안에서 너희의 사랑을 우리에게 알렸다(델로사스)",
     "words": [
       {
         "g": "ὁ"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:9",
-    "trans": "",
+    "trans": "이 때문에 우리도 들은 날부터 너희를 위하여 기도하고 구하기를 그치지 않으니, 이는 너희가 모든 영적인 지혜와 깨달음(쉬네시스)으로 그의 뜻을 아는 지식(에피그노시스)으로 채워지고",
     "words": [
       {
         "g": "Διὰ"
@@ -541,7 +541,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:10",
-    "trans": "",
+    "trans": "주께 합당하게 걸어 모든 일에 그를 기쁘시게 하며(아레스케이아), 모든 선한 일에 열매를 맺고 하나님을 아는 지식으로 자라며",
     "words": [
       {
         "g": "περιπατῆσαι"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:11",
-    "trans": "",
+    "trans": "그의 영광의 힘(크라토스)을 따라 모든 능력으로 강하여져서(뒤나무메노이) 모든 인내와 오래 참음에 이르게 하려는 것이다. 기쁨으로",
     "words": [
       {
         "g": "ἐν"
@@ -660,7 +660,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:12",
-    "trans": "",
+    "trans": "빛 가운데 있는 성도들의 기업(클레로스)의 몫(메리스)을 얻기에 너희를 합당하게 하신(히카노산티) 아버지께 감사하라",
     "words": [
       {
         "g": "εὐχαριστοῦντες"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:13",
-    "trans": "",
+    "trans": "그가 우리를 어둠의 권세(엑수시아)에서 건져 내셔서(에르뤼사토) 그의 사랑의 아들의 나라로 옮기셨으니(메테스테센)",
     "words": [
       {
         "g": "ὃς"
@@ -776,7 +776,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:14",
-    "trans": "",
+    "trans": "그 안에서 우리가 속량, 곧 죄들의 용서(아페시스)를 가지고 있다",
     "words": [
       {
         "g": "ἐν"
@@ -810,7 +810,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:15",
-    "trans": "",
+    "trans": "그는 보이지 않는 하나님의 형상(에이콘)이시요, 모든 피조물보다 먼저 나신 이(프로토토코스)이시다",
     "words": [
       {
         "g": "Ὅς"
@@ -847,7 +847,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:16",
-    "trans": "",
+    "trans": "이는 하늘에 있는 것들과 땅에 있는 것들, 보이는 것들과 보이지 않는 것들, 왕좌들(트로노이)이든지 주권들이든지 통치들이든지 권세들이든지, 모든 것이 그 안에서 지음을 받았기 때문이다. 모든 것이 그를 통하여 그를 위하여 지음을 받았다(엑티스타이)",
     "words": [
       {
         "g": "ὅτι"
@@ -956,7 +956,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:17",
-    "trans": "",
+    "trans": "그리고 그는 모든 것보다 먼저 계시고, 모든 것이 그 안에서 함께 서 있다(쉬네스테켄)",
     "words": [
       {
         "g": "Καὶ"
@@ -996,7 +996,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:18",
-    "trans": "",
+    "trans": "그리고 그는 몸인 교회의 머리시다. 그는 시작(아르케)이시요 죽은 자들 가운데서 먼저 나신 이시니, 이는 그가 모든 일에 으뜸이 되시려는(프로튜온) 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -1069,7 +1069,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:19",
-    "trans": "",
+    "trans": "이는 (하나님께서) 모든 충만함(플레로마)을 그 안에 거하게 하시기를 기뻐하시고(유도케센)",
     "words": [
       {
         "g": "ὅτι"
@@ -1100,7 +1100,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:20",
-    "trans": "",
+    "trans": "그를 통하여 모든 것을 자기와 화목하게 하시기를(아포카탈락사이) 기뻐하셨기 때문이니, 그의 십자가의 피를 통하여 화평을 이루셔서(에이레노포이에사스), 그를 통하여 땅에 있는 것들이든지 하늘에 있는 것들이든지 (화목하게 하셨다)",
     "words": [
       {
         "g": "καὶ"
@@ -1188,7 +1188,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:21",
-    "trans": "",
+    "trans": "그리고 전에 악한 행위들 가운데서 생각(디아노이아)으로 멀어지고(아펠로트리오메누스) 원수 되었던 너희를",
     "words": [
       {
         "g": "Καὶ"
@@ -1237,7 +1237,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:22",
-    "trans": "",
+    "trans": "이제는 그의 육체의 몸 안에서 죽음을 통하여 화목하게 하셨으니(아포카텔락센), 이는 너희를 거룩하고 흠이 없고 책망할 것이 없는 자들(아넹클레토이)로 그 앞에 세우시려는 것이다",
     "words": [
       {
         "g": "νυνὶ"
@@ -1307,7 +1307,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:23",
-    "trans": "",
+    "trans": "정말로 너희가 믿음에 터를 굳게 잡고(테테멜리오메노이) 견고하게(헤드라이오이) 머물러 있고, 너희가 들은 복음의 소망에서 옮겨지지(메타키누메노이) 않는다면 그러하다. 이 복음은 하늘 아래 모든 피조물에게 전파되었고, 나 바울은 이 복음의 일꾼이 되었다",
     "words": [
       {
         "g": "εἴ"
@@ -1410,7 +1410,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:24",
-    "trans": "",
+    "trans": "나는 이제 너희를 위한 고난들 가운데서 기뻐하고, 그리스도의 환난들의 남은 것(휘스테레마타)을 그의 몸, 곧 교회를 위하여 내 육체에 채운다(안타나플레로)",
     "words": [
       {
         "g": "Νῦν"
@@ -1498,7 +1498,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:25",
-    "trans": "",
+    "trans": "내가 교회의 일꾼이 되었으니, 너희를 위하여 나에게 주신 하나님의 경륜(오이코노미아)을 따라 하나님의 말씀을 온전히 전하려는(플레로사이) 것이다",
     "words": [
       {
         "g": "ἧς"
@@ -1562,7 +1562,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:26",
-    "trans": "",
+    "trans": "그 말씀은 세대들과 세대들로부터 감추어져 있던 비밀이나, 이제는 그의 성도들에게 드러났다",
     "words": [
       {
         "g": "τὸ"
@@ -1620,7 +1620,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:27",
-    "trans": "",
+    "trans": "하나님께서 이방인들 가운데 이 비밀의 영광의 부요함이 무엇인지 그들에게 알리기를 원하셨으니, 그것은 너희 안에 계신 그리스도시요 영광의 소망이시다",
     "words": [
       {
         "g": "οἷς"
@@ -1702,7 +1702,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:28",
-    "trans": "",
+    "trans": "우리가 그를 전하여, 모든 사람을 훈계하고(누테툰테스) 모든 지혜로 모든 사람을 가르치니, 이는 모든 사람을 그리스도 안에서 온전한 자(텔레이오스)로 세우려는 것이다",
     "words": [
       {
         "g": "ὃν"
@@ -1769,7 +1769,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians1'] = [
   },
   {
     "ref": "골로새서 1:29",
-    "trans": "",
+    "trans": "이것을 위하여 나도 내 안에서 능력으로 역사하시는 그의 역사(에네르게이아)를 따라 힘써 싸우며(아고니조메노스) 수고한다",
     "words": [
       {
         "g": "Εἰς"
