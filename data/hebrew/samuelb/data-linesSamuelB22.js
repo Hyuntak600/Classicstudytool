@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   {
     "ref": "사무엘하 22:1",
-    "trans": "",
+    "trans": "그리고 다윗이 여호와께서 그를 그의 모든 원수들의 손에서와 사울의 손에서 건지신 날에 이 노래의 말들을 여호와께 말하였다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:2",
-    "trans": "",
+    "trans": "그리고 그가 말하였다. \"여호와는 나의 바위(셀라)와 나의 요새(메추다)와 나를 위한 나의 구원자(메팔레트)이시다",
     "words": [
       {
         "g": "וַיֹּאמַר"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:3",
-    "trans": "",
+    "trans": "나의 하나님, 나의 반석(추르), 내가 그 안에 피하리라. 나의 방패와 나의 구원의 뿔(케렌 이슈이), 나의 높은 망대(미스가브)와 나의 피난처, 나의 구원자시여, 당신께서 나를 폭력(하마스)에서 구원하십니다",
     "words": [
       {
         "g": "אֱלֹהֵי"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:4",
-    "trans": "",
+    "trans": "찬양받으실 이를 내가 여호와께 부르리니, 그리고 나의 원수들에게서 내가 구원을 얻으리라",
     "words": [
       {
         "g": "מְהֻלָּל"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:5",
-    "trans": "",
+    "trans": "죽음의 물결들이 나를 에워쌌고, 벨리알의 시내들이 나를 두렵게 하였기 때문이다",
     "words": [
       {
         "g": "כִּי"
@@ -161,7 +161,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:6",
-    "trans": "",
+    "trans": "스올의 줄들이 나를 둘렀고, 죽음의 올무들이 나를 앞섰다",
     "words": [
       {
         "g": "חֶבְלֵי"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:7",
-    "trans": "",
+    "trans": "나의 고난 중에 내가 여호와께 부르고 나의 하나님께 부르짖었다. 그리고 그가 그의 성전(헤칼)에서 나의 소리를 들으셨고, 나의 부르짖음이 그의 귀에 (닿았다)",
     "words": [
       {
         "g": "בַּצַּר־לִי"
@@ -220,7 +220,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:8",
-    "trans": "",
+    "trans": "그리고 땅이 흔들리고 떨었으며, 하늘의 기초들이 떨었다. 그리고 그들이 흔들렸다, 그가 노하셨기(하라 로) 때문이다",
     "words": [
       {
         "g": "ותגעש"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:9",
-    "trans": "",
+    "trans": "그의 코에서 연기가 올라갔고, 그의 입에서 불이 삼켰으며, 숯불들이 그에게서 타올랐다",
     "words": [
       {
         "g": "עָלָה"
@@ -288,7 +288,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:10",
-    "trans": "",
+    "trans": "그리고 그가 하늘을 기울이시고 내려오셨다. 그리고 짙은 어둠(아라펠)이 그의 발 아래 있었다",
     "words": [
       {
         "g": "וַיֵּט"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:11",
-    "trans": "",
+    "trans": "그리고 그가 그룹을 타고 나셨고, 그리고 그가 바람의 날개 위에 보이셨다",
     "words": [
       {
         "g": "וַיִּרְכַּב"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:12",
-    "trans": "",
+    "trans": "그리고 그가 어둠을 그의 둘레에 초막들로 두셨다, 물들의 모임, 구름들의 짙음을",
     "words": [
       {
         "g": "וַיָּשֶׁת"
@@ -363,7 +363,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:13",
-    "trans": "",
+    "trans": "그의 앞의 광채에서 불의 숯불들이 타올랐다",
     "words": [
       {
         "g": "מִנֹּגַהּ"
@@ -382,7 +382,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:14",
-    "trans": "",
+    "trans": "여호와께서 하늘에서 우레를 발하셨고, 지극히 높으신 이(엘욘)가 그의 소리를 내셨다",
     "words": [
       {
         "g": "יַרְעֵם"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:15",
-    "trans": "",
+    "trans": "그리고 그가 화살들을 보내어 그들을 흩으셨고, 번개를 (보내어) 그들을 혼란하게 하셨다(바야홈)",
     "words": [
       {
         "g": "וַיִּשְׁלַח"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:16",
-    "trans": "",
+    "trans": "그리고 바다의 바닥들이 보였고, 세상의 기초들이 드러났다, 여호와의 꾸짖음으로, 그의 코의 숨결(루아흐 아포)의 바람으로",
     "words": [
       {
         "g": "וַיֵּרָאוּ"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:17",
-    "trans": "",
+    "trans": "그가 높은 곳에서 보내어 나를 붙잡으셨고, 많은 물들에서 나를 건져 내셨다(얌셰니)",
     "words": [
       {
         "g": "יִשְׁלַח"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:18",
-    "trans": "",
+    "trans": "그가 나를 나의 강한 원수에게서, 나를 미워하는 자들에게서 건지셨다, 그들이 나보다 강하였기 때문이다",
     "words": [
       {
         "g": "יַצִּילֵנִי"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:19",
-    "trans": "",
+    "trans": "그들이 나의 재난의 날에 나를 앞섰으나, 여호와께서 나에게 의지(미쉬안)가 되셨다",
     "words": [
       {
         "g": "יְקַדְּמֻנִי"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:20",
-    "trans": "",
+    "trans": "그리고 그가 나를 넓은 곳으로 데리고 나오셨다. 그가 나를 기뻐하셨기 때문에 나를 건지셨다",
     "words": [
       {
         "g": "וַיֹּצֵא"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:21",
-    "trans": "",
+    "trans": "여호와께서 나의 의(체다카)를 따라 나에게 갚으셨고, 나의 손의 깨끗함을 따라 나에게 돌려주셨다",
     "words": [
       {
         "g": "יִגְמְלֵנִי"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:22",
-    "trans": "",
+    "trans": "내가 여호와의 길들을 지켰고, 나의 하나님에게서 악하게 떠나지 않았기 때문이다",
     "words": [
       {
         "g": "כִּי"
@@ -631,7 +631,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:23",
-    "trans": "",
+    "trans": "그의 모든 규례들(미슈파팀)이 내 앞에 있었고, 그의 법령들(훅코타우)에서 내가 떠나지 않았기 때문이다",
     "words": [
       {
         "g": "כִּי"
@@ -656,7 +656,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:24",
-    "trans": "",
+    "trans": "그리고 내가 그 앞에서 온전하였고(타밈), 나의 죄악에서 내가 나를 지켰다",
     "words": [
       {
         "g": "וָאֶהְיֶה"
@@ -678,7 +678,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:25",
-    "trans": "",
+    "trans": "그리고 여호와께서 나의 의를 따라, 그의 눈앞에서 나의 깨끗함을 따라 나에게 돌려주셨다",
     "words": [
       {
         "g": "וַיָּשֶׁב"
@@ -706,7 +706,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:26",
-    "trans": "",
+    "trans": "인자한 자(하시드)와 함께 당신께서 인자하게 행하시고, 온전한 용사와 함께 당신께서 온전하게 행하십니다",
     "words": [
       {
         "g": "עִם־חָסִיד"
@@ -728,7 +728,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:27",
-    "trans": "",
+    "trans": "깨끗한 자와 함께 당신께서 깨끗하게 행하시고, 굽은 자(익케쉬)와 함께 당신께서 비틀게 행하십니다(티타팔)",
     "words": [
       {
         "g": "עִם־נָבָר"
@@ -747,7 +747,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:28",
-    "trans": "",
+    "trans": "그리고 곤고한 백성을 당신께서 구원하시고, 당신의 눈은 높은 자들 위에 있어 (그들을) 낮추십니다",
     "words": [
       {
         "g": "וְאֶת־עַם"
@@ -772,7 +772,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:29",
-    "trans": "",
+    "trans": "당신은 나의 등불(니리)이시기 때문입니다, 여호와여. 그리고 여호와께서 나의 어둠을 밝히십니다",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -797,7 +797,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:30",
-    "trans": "",
+    "trans": "당신으로 내가 군대를 향하여 달리고, 나의 하나님으로 내가 성벽을 뛰어넘기 때문입니다",
     "words": [
       {
         "g": "כִּי"
@@ -822,7 +822,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:31",
-    "trans": "",
+    "trans": "하나님(하엘), 그의 길은 온전하다. 여호와의 말씀은 정련되었다(체루파). 그는 그 안에 피하는 모든 자에게 방패이시다",
     "words": [
       {
         "g": "הָאֵל"
@@ -862,7 +862,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:32",
-    "trans": "",
+    "trans": "여호와 외에 누가 하나님(엘)이냐? 그리고 우리 하나님 외에 누가 반석이냐?",
     "words": [
       {
         "g": "כִּי"
@@ -893,7 +893,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:33",
-    "trans": "",
+    "trans": "하나님(하엘)은 나의 강한 요새이시고, 그는 나의 길을 온전하게 하신다(바야테르)",
     "words": [
       {
         "g": "הָאֵל"
@@ -918,7 +918,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:34",
-    "trans": "",
+    "trans": "나의 발들을 암사슴들 같게 하시고, 나의 높은 곳들 위에 나를 세우신다",
     "words": [
       {
         "g": "מְשַׁוֶּה"
@@ -943,7 +943,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:35",
-    "trans": "",
+    "trans": "나의 손들을 전쟁을 위하여 가르치시니, 나의 팔들이 놋 활을 당긴다(니하타)",
     "words": [
       {
         "g": "מְלַמֵּד"
@@ -968,7 +968,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:36",
-    "trans": "",
+    "trans": "그리고 당신께서 나에게 당신의 구원의 방패를 주셨고, 당신의 응답하심(아노테카)이 나를 크게 하셨습니다",
     "words": [
       {
         "g": "וַתִּתֶּן־לִי"
@@ -990,7 +990,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:37",
-    "trans": "",
+    "trans": "당신께서 내 아래 나의 걸음을 넓히셨고, 나의 발목들이 미끄러지지 않았습니다",
     "words": [
       {
         "g": "תַּרְחִיב"
@@ -1015,7 +1015,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:38",
-    "trans": "",
+    "trans": "내가 나의 원수들을 쫓아서 그들을 멸하였고, 그들을 끝내기까지 돌아오지 않았습니다",
     "words": [
       {
         "g": "אֶרְדְּפָה"
@@ -1040,7 +1040,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:39",
-    "trans": "",
+    "trans": "그리고 내가 그들을 끝내고 그들을 부수었더니 그들이 일어나지 못하였고, 그들이 나의 발들 아래 쓰러졌습니다",
     "words": [
       {
         "g": "וָאֲכַלֵּם"
@@ -1068,7 +1068,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:40",
-    "trans": "",
+    "trans": "그리고 당신께서 전쟁을 위하여 힘으로 나를 띠우셨고, 나를 대적하여 일어나는 자들을 내 아래 굴복하게 하셨습니다",
     "words": [
       {
         "g": "וַתַּזְרֵנִי"
@@ -1093,7 +1093,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:41",
-    "trans": "",
+    "trans": "그리고 나의 원수들, 당신께서 나에게 그들의 목덜미(오레프)를 주셨습니다. 나를 미워하는 자들을 내가 끊었습니다",
     "words": [
       {
         "g": "וְאֹיְבַי"
@@ -1118,7 +1118,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:42",
-    "trans": "",
+    "trans": "그들이 보았으나(이슈우) 구원자가 없었고, 여호와께 (보았으나) 그가 그들에게 응답하지 않으셨습니다",
     "words": [
       {
         "g": "יִשְׁעוּ"
@@ -1143,7 +1143,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:43",
-    "trans": "",
+    "trans": "그리고 내가 그들을 땅의 먼지 같이 부수었고, 거리의 진흙 같이 그들을 빻고 그들을 짓밟았습니다",
     "words": [
       {
         "g": "וְאֶשְׁחָקֵם"
@@ -1165,7 +1165,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:44",
-    "trans": "",
+    "trans": "그리고 당신께서 나를 나의 백성의 다툼들에서 건지셨고, 나를 민족들의 머리로 지키셨습니다. 내가 알지 못하는 백성이 나를 섬깁니다",
     "words": [
       {
         "g": "וַתְּפַלְּטֵנִי"
@@ -1199,7 +1199,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:45",
-    "trans": "",
+    "trans": "이방의 아들들(베네 네카르)이 나에게 굽실거리고(예카하슈), 귀로 들음에 나에게 순종합니다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1227,7 +1227,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:46",
-    "trans": "",
+    "trans": "이방의 아들들이 시들고, 그들의 요새들에서 떨며 나옵니다(바야흐게루)",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1249,7 +1249,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:47",
-    "trans": "",
+    "trans": "여호와께서 살아 계신다(하이-예흐와)! 그리고 나의 반석이 찬양받으시기를! 그리고 나의 구원의 반석이신 하나님이 높임을 받으시기를!",
     "words": [
       {
         "g": "חַי־יְהוָה"
@@ -1277,7 +1277,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:48",
-    "trans": "",
+    "trans": "나를 위하여 복수(네카모트)를 주시고 민족들을 내 아래 내리시는 하나님(하엘)이시여,",
     "words": [
       {
         "g": "הָאֵל"
@@ -1305,7 +1305,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:49",
-    "trans": "",
+    "trans": "그리고 나를 나의 원수들에게서 데리고 나오시는 이여. 그리고 나를 대적하여 일어나는 자들보다 당신께서 나를 높이시고, 폭력의 사람에게서 당신께서 나를 건지십니다",
     "words": [
       {
         "g": "וּמוֹצִיאִי"
@@ -1333,7 +1333,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:50",
-    "trans": "",
+    "trans": "이 때문에 내가 민족들 가운데서 당신께 감사하리이다(오데카), 여호와여. 그리고 당신의 이름에 내가 노래하리이다(아잠메르)",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -1358,7 +1358,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB22'] = [
   },
   {
     "ref": "사무엘하 22:51",
-    "trans": "",
+    "trans": "그의 왕에게 구원들을 크게 하시는 망대(미그돌)시요, 그의 기름 부음 받은 자에게, 다윗과 그의 씨에게 영원까지 인자(헤세드)를 행하시는 이시다.\"",
     "words": [
       {
         "g": "מגדיל"
