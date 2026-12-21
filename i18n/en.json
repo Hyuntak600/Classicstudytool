@@ -2575,4 +2575,5 @@
 "마지막 동기화: {0}":"Last synced: {0}",
 "동기화했어요. 올림 {0} · 받음 {1}":"Synced. Sent {0} · Received {1}",
 "동기화했어요. 바뀐 것이 없어요.":"Synced. Nothing changed.",
-"동기화하지 못했어요. 잠시 뒤 다시 해 주세요.":"Couldn’t sync. Please try again shortly."}
+"동기화하지 못했어요. 잠시 뒤 다시 해 주세요.":"Couldn’t sync. Please try again shortly.",
+"{0}차시":"Session {0}"}

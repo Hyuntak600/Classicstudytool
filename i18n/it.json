@@ -2575,4 +2575,5 @@
 "마지막 동기화: {0}":"Ultima sincronizzazione: {0}",
 "동기화했어요. 올림 {0} · 받음 {1}":"Sincronizzato. Inviati {0} · Ricevuti {1}",
 "동기화했어요. 바뀐 것이 없어요.":"Sincronizzato. Nessuna modifica.",
-"동기화하지 못했어요. 잠시 뒤 다시 해 주세요.":"Sincronizzazione non riuscita. Riprova tra poco."}
+"동기화하지 못했어요. 잠시 뒤 다시 해 주세요.":"Sincronizzazione non riuscita. Riprova tra poco.",
+"{0}차시":"Sessione {0}"}

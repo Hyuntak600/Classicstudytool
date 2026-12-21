@@ -8383,16 +8383,18 @@ function renderQuizSessionList(workKey, book, workLabel, chapterLabel) {
   sessions.forEach((s, i) => {
     const row = document.createElement('div');
     row.className = 'quiz-session-item';
-    const dateStr = new Date(s.date).toLocaleDateString('ko-KR', { month: 'short', day: 'numeric' }) +
-      ' ' + new Date(s.date).toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' });
+    const loc = window.UI_LANG || 'ko';   // 날짜는 화면 언어로
+    const dateStr = new Date(s.date).toLocaleDateString(loc, { month: 'short', day: 'numeric' }) +
+      ' ' + new Date(s.date).toLocaleTimeString(loc, { hour: 'numeric', minute: '2-digit' });
+    const dirStr = directionLabel(s.direction, workKey);
     // 이 차시에서 틀린 문항 수. 있을 때만 이 차시 전용 오답노트 버튼을 보여준다.
     const wrongInSession = (s.results || []).filter(r => !r.correct).length;
     const wrongBtnHtml = wrongInSession > 0
       ? '<button type="button" class="quiz-session-wrongnote-btn">' + SJ_f('오답노트 ({0})', wrongInSession) + '</button>'
       : '';
     row.innerHTML =
-      '<div class="quiz-session-main"><div class="quiz-session-name">' + (i + 1) + '차시</div>' +
-      '<div class="quiz-session-meta">' + dateStr + ' · ' + directionLabel(s.direction, workKey) + '</div></div>' +
+      '<div class="quiz-session-main"><div class="quiz-session-name">' + SJ_f('{0}차시', i + 1) + '</div>' +
+      '<div class="quiz-session-meta">' + dateStr + (dirStr ? ' · ' + dirStr : '') + '</div></div>' +
       '<div class="quiz-session-right">' +
         '<span class="quiz-session-score">' + s.correct + ' / ' + s.total + '</span>' +
         wrongBtnHtml +
@@ -22376,6 +22378,42 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 .vw-pick-card button.vw-pick-row::before{content:"";position:absolute;left:2px;right:2px;bottom:9px;height:2px;border-radius:1px;background:rgba(255,255,255,.08)}
 .vw-pick-card button.vw-pick-row::after{width:var(--p,0%);max-width:calc(100% - 4px)}
 .vw-pick-card button.vw-pick-row:hover{background:rgba(255,255,255,.03)!important}
+</style>
+<style id="sj-quiz5-css">
+/* ===== 시험 설정 화면(운영자 2026-12-21 "여백·글자 조밀, 통일감"): 단어장과 같은 먹색 판, 칩 단추, 넉넉한 기록 줄 ===== */
+#view-vocab-quiz-home{max-width:calc(760px * var(--pwk,1))!important}
+#view-vocab-quiz-home h1{font:500 30px var(--serif)!important;margin:10px 0 18px!important}
+#view-vocab-quiz-home .quiz-setup-card{margin:0!important;padding:30px 34px 32px!important;border-radius:6px!important;background:var(--lb-ink,#1b1a18)!important;color:#EDE9E2;box-shadow:0 22px 34px -26px rgba(0,0,0,.6)!important}
+#view-vocab-quiz-home .quiz-setup-row{display:grid!important;grid-template-columns:150px minmax(0,1fr);align-items:center;gap:10px 20px!important;margin:0 0 22px!important}
+#view-vocab-quiz-home .quiz-setup-label{flex:none!important;font:500 13px/1.35 var(--sans)!important;color:#A8A299!important}
+#view-vocab-quiz-home .vocab-range-btn,#view-vocab-quiz-home .quiz-count-input,#view-vocab-quiz-home .quiz-dir-btn{height:38px;border:1px solid rgba(255,255,255,.22)!important;border-radius:4px!important;background:transparent!important;color:#EDE9E2!important;font:500 14px var(--sans)!important}
+#view-vocab-quiz-home .vocab-range-btn{justify-self:start;padding:0 16px!important}
+#view-vocab-quiz-home .quiz-count-input{justify-self:start;width:84px!important;padding:0 10px!important;text-align:center}
+#view-vocab-quiz-home .quiz-count-input:focus,#view-vocab-quiz-home .vocab-range-btn:hover,#view-vocab-quiz-home .quiz-dir-btn:hover{border-color:#EDE9E2!important;outline:0}
+#view-vocab-quiz-home .quiz-direction-options{display:flex;flex-wrap:wrap;gap:8px!important}
+#view-vocab-quiz-home .quiz-dir-btn{min-height:38px!important;padding:0 14px!important;color:#C9C3B9!important}
+#view-vocab-quiz-home .quiz-dir-btn.active{background:#EDE9E2!important;border-color:#EDE9E2!important;color:#1b1a18!important;font-weight:600!important}
+#view-vocab-quiz-home #quizPriorityRow{display:block!important;margin:4px 0 26px!important}
+#view-vocab-quiz-home .quiz-priority-toggle{display:inline-flex;align-items:center;gap:10px;font:14px var(--sans)!important;color:#C9C3B9!important;cursor:pointer}
+#view-vocab-quiz-home .quiz-priority-toggle input{width:18px;height:18px;margin:0;accent-color:#EDE9E2}
+#view-vocab-quiz-home #quizStartBtn{min-height:46px!important;padding:0 30px!important;border:1px solid #EDE9E2!important;border-radius:4px!important;background:#EDE9E2!important;color:#1b1a18!important;font:600 15px var(--sans)!important}
+#view-vocab-quiz-home #quizStartBtn:hover{background:#fff!important}
+#view-vocab-quiz-home .quiz-setup-error{color:#E0A39A}
+#view-vocab-quiz-home .quiz-history-title{margin:44px 0 14px!important;font:500 20px var(--serif)!important;color:var(--text-main)!important}
+#view-vocab-quiz-home .quiz-session-item{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 10px!important;padding:18px 22px!important;border:1px solid var(--border-soft)!important;border-radius:6px!important;background:var(--card-bg)!important;box-shadow:none!important}
+#view-vocab-quiz-home .quiz-session-name{font:500 18px var(--serif)!important;color:var(--text-main)}
+#view-vocab-quiz-home .quiz-session-meta{margin-top:4px;font:13px var(--sans)!important;color:var(--text-sub)!important}
+#view-vocab-quiz-home .quiz-session-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+#view-vocab-quiz-home .quiz-session-score{padding:6px 12px!important;border-radius:4px!important;background:var(--bg-alt,rgba(0,0,0,.05))!important;color:var(--text-main)!important;font:600 15px var(--serif)!important;font-variant-numeric:tabular-nums}
+#view-vocab-quiz-home .quiz-session-wrongnote-btn{height:34px;padding:0 14px!important;border:1px solid var(--border)!important;border-radius:4px!important;background:transparent!important;color:var(--text-main)!important;font:500 13px var(--sans)!important}
+#view-vocab-quiz-home .quiz-session-wrongnote-btn:hover{border-color:var(--text-main)!important}
+#view-vocab-quiz-home .quiz-session-delete{width:34px;height:34px;border:0!important;border-radius:4px!important;background:transparent!important;color:var(--text-faint,var(--text-sub))!important}
+#view-vocab-quiz-home .quiz-session-delete:hover{background:var(--bg-alt,rgba(0,0,0,.05))!important;color:var(--text-main)!important}
+@media (max-width:560px){
+  #view-vocab-quiz-home .quiz-setup-card{padding:22px 20px 24px!important}
+  #view-vocab-quiz-home .quiz-setup-row{grid-template-columns:minmax(0,1fr)}
+  #view-vocab-quiz-home .quiz-session-item{flex-wrap:wrap;padding:16px 16px!important}
+}
 </style>
 </body>
 </html>
