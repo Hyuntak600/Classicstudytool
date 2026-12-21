@@ -1,0 +1,69 @@
+// 3단계 결제: Paddle(판매자 Merchant of Record). 구독 상태는 Paddle 웹훅으로만 바뀐다.
+//   POST /api/paddle/webhook  — Paddle 서버가 보냄. Paddle-Signature(ts;h1=HMAC-SHA256(비밀값, ts:본문)) 확인, 5초 안쪽만
+//   GET  /api/billing/config  — 결제 창을 여는 데 필요한 공개 값(client-side token, 가격 ID)
+//   POST /api/billing/portal  — 로그인한 구독자에게 Paddle 고객 포털(해지·결제 수단 변경) 주소를 만들어 준다
+import { secret, hmacRaw } from './auth.js';
+
+export const ACTIVE = ['active', 'trialing', 'past_due'];
+const TOLERANCE_SEC = 5;
+const MAX_WEBHOOK = 512 * 1024;
+const enc = new TextEncoder();
+const hex = b => [...b].map(x => x.toString(16).padStart(2, '0')).join('');
+const apiBase = env => env.PADDLE_ENV === 'live' ? 'https://api.paddle.com' : 'https://sandbox-api.paddle.com';
+const j = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+
+export async function verifySignature(raw, header, key, now = Date.now()) {
+  if (!header || !key) return false;
+  const parts = {}; const h1 = [];
+  for (const kv of header.split(';')) { const [k, v] = kv.split('='); if (k === 'h1') h1.push(v); else parts[k] = v; }
+  const ts = Number(parts.ts);
+  if (!ts || Math.abs(now / 1000 - ts) > TOLERANCE_SEC || !h1.length) return false;
+  const want = hex(await hmacRaw(key, parts.ts + ':' + raw));
+  return h1.some(v => v && v.length === want.length && [...v].reduce((d, c, i) => d | (c.charCodeAt(0) ^ want.charCodeAt(i)), 0) === 0);
+}
+
+export async function webhook(request, env, now = Date.now()) {
+  const raw = await request.text();
+  if (raw.length > MAX_WEBHOOK) return j({ error: 'too-large' }, 413);
+  const key = await secret(env, 'PADDLE_WEBHOOK_SECRET');
+  if (!key) return j({ error: 'not-configured' }, 503);
+  if (!await verifySignature(raw, request.headers.get('paddle-signature'), key, now)) return j({ error: 'signature' }, 401);
+  let ev; try { ev = JSON.parse(raw); } catch (e) { return j({ error: 'bad-json' }, 400); }
+  if (!ev || typeof ev.event_type !== 'string' || !ev.event_type.startsWith('subscription.') || !ev.data) return j({ ok: true });   // 다른 이벤트는 받기만 한다
+  const d = ev.data;
+  let userId = d.custom_data && typeof d.custom_data.user_id === 'string' ? d.custom_data.user_id : null;
+  if (!userId && d.id) { const r = await env.DB.prepare('SELECT user_id FROM subscriptions WHERE paddle_sub_id = ?').bind(d.id).first(); userId = r && r.user_id; }
+  if (!userId || !d.id || !d.customer_id || !d.status) return j({ ok: true, ignored: 'no-user' });
+  const at = Date.parse(ev.occurred_at) || now;
+  const end = d.current_billing_period && Date.parse(d.current_billing_period.ends_at) || null;
+  const cancelAt = d.scheduled_change && d.scheduled_change.action === 'cancel' ? (Date.parse(d.scheduled_change.effective_at) || null) : null;
+  const priceId = d.items && d.items[0] && d.items[0].price && d.items[0].price.id || null;
+  try {
+    // 늦게 도착한 옛 이벤트가 새 상태를 덮지 않게 event_at 을 비교한다
+    await env.DB.prepare(`INSERT INTO subscriptions (user_id, paddle_sub_id, paddle_customer_id, status, price_id, period_end, cancel_at, event_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+      ON CONFLICT(user_id) DO UPDATE SET paddle_sub_id = excluded.paddle_sub_id, paddle_customer_id = excluded.paddle_customer_id, status = excluded.status,
+        price_id = excluded.price_id, period_end = excluded.period_end, cancel_at = excluded.cancel_at, event_at = excluded.event_at
+      WHERE excluded.event_at >= subscriptions.event_at`).bind(userId, d.id, d.customer_id, d.status, priceId, end, cancelAt, at).run();
+  } catch (e) {
+    console.error('paddle webhook', e && e.message);   // 지운 계정 등: Paddle 이 계속 다시 보내지 않게 200
+    return j({ ok: true, ignored: 'db' });
+  }
+  return j({ ok: true });
+}
+
+export function config(env) {
+  if (!env.PADDLE_CLIENT_TOKEN || !env.PADDLE_PRICE_MONTH || !env.PADDLE_PRICE_YEAR) return j({ error: 'not-configured' }, 503);
+  return j({ env: env.PADDLE_ENV === 'live' ? 'production' : 'sandbox', token: env.PADDLE_CLIENT_TOKEN, prices: { month: env.PADDLE_PRICE_MONTH, year: env.PADDLE_PRICE_YEAR } });
+}
+
+export async function portal(user, env, fetcher = fetch) {
+  if (!user.sub) return j({ error: 'no-subscription' }, 404);
+  const key = await secret(env, 'PADDLE_API_KEY');
+  if (!key) return j({ error: 'not-configured' }, 503);
+  const r = await fetcher(`${apiBase(env)}/customers/${encodeURIComponent(user.sub.customerId)}/portal-sessions`, {
+    method: 'POST', headers: { authorization: 'Bearer ' + key, 'content-type': 'application/json' }, body: JSON.stringify({ subscription_ids: [user.sub.id] }) });
+  const body = await r.json().catch(() => ({}));
+  const url = body && body.data && body.data.urls && body.data.urls.general && body.data.urls.general.overview;
+  if (!r.ok || !url) { console.error('paddle portal', r.status); return j({ error: 'portal' }, 502); }
+  return j({ url });
+}

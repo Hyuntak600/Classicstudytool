@@ -20553,7 +20553,7 @@ function joinStorage(rows) {
     // tv = 동의한 약관 버전. 서버는 tv 없는 로그인을 받지 않는다(동의 창을 거쳐야 함)
     login: function (provider) { location.href = '/api/auth/' + encodeURIComponent(provider) + '/start?tv=' + TERMS_VER + '&return=' + encodeURIComponent(location.pathname + location.search); },
     off: function () { rawRemove.call(LS, ON_KEY); clearTimeout(timer); return api('POST', '/api/auth/logout', {}); },
-    deleteAccount: function () { rawRemove.call(LS, ON_KEY); clearTimeout(timer); return api('DELETE', '/api/account', {}); }
+    deleteAccount: function () { return api('DELETE', '/api/account', {}).then(function (j) { if (j.__status === 200) { rawRemove.call(LS, ON_KEY); clearTimeout(timer); } return j; }); }
   };
   // 로그인에서 돌아옴(?sjLogin=ok|fail): 주소에서 표시를 지우고, 성공이면 이 계정으로 동기화를 켠다.
   // 처음이면 이 기기 자료를 모두 올려 보고 서버 자료를 받는다(1단계 규칙). 다른 계정이었으면 기록을 새로 시작한다.
@@ -20606,6 +20606,71 @@ function joinStorage(rows) {
     parts.forEach(function (x) { var m = /^\{(\d)\}$/.exec(x); p.appendChild(m ? links[+m[1]] : document.createTextNode(x)); });
     return p;
   }
+  // ---------- 3단계 결제 (Paddle) ----------
+  // 가격·구독 버튼은 내 계정 안에서만 조용히 보인다(배너·팝업 없음, 운영자 방침). Paddle.js 는 이 창을 열 때만 불러온다.
+  var billing = null, paddleReady = null;
+  function loadPaddle(cfg) {
+    if (paddleReady) return paddleReady;
+    paddleReady = new Promise(function (ok, fail) {
+      var sc = document.createElement('script'); sc.src = 'https://cdn.paddle.com/paddle/v2/paddle.js'; sc.async = true;
+      sc.onload = function () {
+        try {
+          if (cfg.env === 'sandbox') window.Paddle.Environment.set('sandbox');
+          window.Paddle.Initialize({ token: cfg.token, eventCallback: function (ev) { if (ev && ev.name === 'checkout.completed') afterCheckout(); } });
+          ok(window.Paddle);
+        } catch (e) { fail(e); }
+      };
+      sc.onerror = fail; document.head.appendChild(sc);
+    });
+    paddleReady.catch(function () { paddleReady = null; });
+    return paddleReady;
+  }
+  // 결제가 끝나면 웹훅이 구독을 기록할 때까지 몇 번 다시 묻는다
+  function afterCheckout() {
+    notify('결제가 확인되면 Pro로 바뀌어요.');
+    var n = 0; (function again() {
+      api('GET', '/api/me').then(function (m) {
+        if (m.plan === 'pro') { meCache = null; if (!on()) turnOn(false); notify('Pro로 바뀌었어요.'); if (dlg && dlg.open) render(true); }
+        else if (++n < 10) setTimeout(again, 3000);
+      });
+    })();
+  }
+  function prices(box, cfg) {
+    var row = el('div', 'sj-acct-row'); box.appendChild(row);
+    var bm = btn('월 구독', function () { buy('month'); }), by = btn('연 구독', function () { buy('year'); });
+    row.appendChild(bm); row.appendChild(by);
+    // 나라별 가격(세금 포함 여부 포함)은 Paddle 이 알려 준 값을 그대로 쓴다
+    loadPaddle(cfg).then(function (P) {
+      return P.PricePreview({ items: [{ priceId: cfg.prices.month, quantity: 1 }, { priceId: cfg.prices.year, quantity: 1 }] });
+    }).then(function (r) {
+      var li = r && r.data && r.data.details && r.data.details.lineItems || [];
+      if (li[0]) bm.textContent = F('월 구독 · {0}', li[0].formattedTotals.total);
+      if (li[1]) by.textContent = F('연 구독 · {0}', li[1].formattedTotals.total);
+    }).catch(function () {});
+  }
+  // 결제 직전 동의: 자동 갱신, 판매 대행사 Paddle, 이용약관·환불 정책
+  function buy(which) {
+    var box = dlg.querySelector('.sj-acct-row'); box.innerHTML = '';
+    dlg.querySelector('h2').textContent = T('구독 전 확인');
+    box.appendChild(el('p', '', '구독은 자동으로 갱신되고 언제든 해지할 수 있어요. 결제 후 14일 안에는 전액 환불을 요청할 수 있어요.'));
+    box.appendChild(el('p', '', '주문과 결제는 판매 대행사 Paddle이 처리해요.'));
+    box.appendChild(linked('계속하면 {0}과 {1}에 동의하게 돼요.', [link(0), link(2)]));
+    box.appendChild(btn('동의하고 결제', function () {
+      var cfg = billing;
+      loadPaddle(cfg).then(function (P) {
+        dlg.close();
+        P.Checkout.open({ items: [{ priceId: cfg.prices[which], quantity: 1 }], customData: { user_id: meCache.me.userId }, settings: { displayMode: 'overlay' } });
+      }, function () { notify('결제 창을 열지 못했어요. 잠시 뒤 다시 시도해 주세요.'); });
+    }, true));
+    box.appendChild(btn('취소', function () { render(false); }));
+  }
+  function manage() {
+    var w = window.open('', '_blank');   // 팝업 차단을 피하려고 누른 순간에 창을 먼저 연다
+    api('POST', '/api/billing/portal', {}).then(function (j) {
+      if (j.url && /^https:\/\/[a-z0-9.-]*paddle\.com\//.test(j.url)) { if (w) w.location = j.url; else location.href = j.url; }
+      else { if (w) w.close(); notify('구독 관리 화면을 열지 못했어요. 잠시 뒤 다시 시도해 주세요.'); }
+    });
+  }
   // 로그인 전 동의 창: 약관·개인정보처리방침 링크, 체험 시작 안내, 서버에 남는 것
   function consent(provider) {
     var box = dlg.querySelector('.sj-acct-row'); box.innerHTML = '';
@@ -20645,17 +20710,25 @@ function joinStorage(rows) {
       } else {
         var left = me.trialEndsAt ? Math.ceil((me.trialEndsAt - Date.now()) / 86400000) : 0;
         // 로그인 = 체험 시작(운영자 결정 2026-12-21). 체험이 끝나면 동기화만 멈추고 자료는 기기·서버에 그대로(서버는 읽기 전용)
-        var plan = el('p', 'sj-acct-st'); plan.textContent = T('요금제') + ': ' + (left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')); box.appendChild(plan);
+        var pro = me.plan === 'pro';
+        var plan = el('p', 'sj-acct-st'); plan.textContent = T('요금제') + ': ' + (pro ? 'Pro' : left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')); box.appendChild(plan);
+        if (pro && me.sub && me.sub.cancelAt) box.appendChild(el('p', 'sj-acct-st', F('{0}에 구독이 끝나요.', new Date(me.sub.cancelAt).toLocaleDateString())));
         if (!me.canPush) box.appendChild(el('p', '', '서버 자료는 지금 읽기만 할 수 있어요.'));
         else {
           box.appendChild(el('p', 'sj-acct-st', on() ? '동기화 켜짐' : '동기화 꺼짐'));
           if (on()) box.appendChild(btn('지금 동기화', function () { sync().then(function (r) { report(r); render(true); }); }, true));
           else box.appendChild(btn('동기화 켜기', function () { turnOn(false); }, true));
         }
+        if (pro) box.appendChild(btn('구독 관리', manage));
+        else if (billing) prices(box, billing);
         box.appendChild(btn('로그아웃', function () { SJ_sync.off().then(function () { meCache = null; notify('로그아웃했어요.'); render(true); }); }));
         var del = btn('계정 삭제', function () {
           if (!confirm(T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'))) return;
-          SJ_sync.deleteAccount().then(function (j) { if (j.__status === 200) { meCache = null; saveState({}); notify('계정을 지웠어요.'); } render(true); });
+          SJ_sync.deleteAccount().then(function (j) {
+            if (j.__status === 200) { meCache = null; saveState({}); notify('계정을 지웠어요.'); }
+            else if (j.__status === 409) notify('구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.');
+            render(true);
+          });
         }); del.className += ' danger'; box.appendChild(del);
       }
       box.appendChild(btn('닫기', function () { dlg.close(); }));
@@ -20666,7 +20739,8 @@ function joinStorage(rows) {
     if (!fetchMe && meCache !== null) { draw(meCache.me, meCache.health); return; }
     box.appendChild(el('p', '', '확인 중…'));
     // 메뉴를 열었을 때만 서버에 묻는다(비로그인 방문자는 이 화면을 열기 전까지 요청 0)
-    Promise.all([api('GET', '/api/me'), api('GET', '/api/health')]).then(function (r) {
+    Promise.all([api('GET', '/api/me'), api('GET', '/api/health'), api('GET', '/api/billing/config')]).then(function (r) {
+      billing = r[2].__status === 200 && r[2].token ? r[2] : null;
       meCache = { me: r[0].__status === 200 ? r[0] : null, health: r[1] };
       draw(meCache.me, meCache.health);
     }, function () { draw(null, null); });
