@@ -23286,5 +23286,16 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
 .sj-acct-oacts{display:flex;gap:8px;flex-wrap:wrap}
 .sj-acct-oacts .sj-acct-btn{padding:6px 12px;font-size:13px;width:auto}
 </style>
+<style id="sj-ctlbar-css">
+/* 읽기 화면 컨트롤 줄: 명화 배경이 켜진 권(일리아스 등)에만 보이던 둥근 유리 바를 모든 작품에 (운영자 2026-12-22).
+   그림이 없는 화면은 뒤가 비어 있으니 조금 더 불투명하게 */
+body:not([data-art="on"]) .study-view .controls-row.sticky{
+  top:64px;padding:9px 14px;margin:0 0 14px;border:0.5px solid var(--border);border-radius:14px;
+  background:color-mix(in srgb,var(--card-bg) 86%,transparent);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px -12px rgba(0,0,0,.25)}
+@media (max-width:480px){body:not([data-art="on"]) .study-view .controls-row.sticky{padding:8px 6px}}
+.split-pane .study-view .controls-row.sticky,html.is-embed .study-view .controls-row.sticky{top:0}
+</style>
 </body>
 </html>
