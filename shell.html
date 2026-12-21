@@ -20422,7 +20422,7 @@ function joinStorage(rows) {
   var LS = window.localStorage, rawSet = Storage.prototype.setItem, rawRemove = Storage.prototype.removeItem;
   var ST_KEY = 'sjSyncState', ON_KEY = 'sjSyncOn', DIRTY_KEY = 'sjSyncDirty';
   var CHUNK_ITEMS = 200, CHUNK_BYTES = 200 * 1024, PUSH_DELAY = 8000;
-  var dirty = {}, timer = 0, busy = null, shadow = null, lastUlVer = -1, stopped = '';
+  var dirty = {}, timer = 0, busy = null, shadow = null, lastUlVer = -1, stopped = '', gotN = 0;
   function on() { try { return LS.getItem(ON_KEY) === '1'; } catch (e) { return false; } }
   function state() { try { return JSON.parse(LS.getItem(ST_KEY) || '{}') || {}; } catch (e) { return {}; } }
   function saveState(o) { try { rawSet.call(LS, ST_KEY, JSON.stringify(o)); } catch (e) {} }
@@ -20468,6 +20468,7 @@ function joinStorage(rows) {
           (groups[head] = groups[head] || []).push(it);
         });
         Object.keys(groups).forEach(function (head) { applied += applyRows(head, groups[head]); });
+        gotN += applied;
         if (shadow) saveShadow();
         st.cursor = j.more ? j.next : j.rev; saveState(st);
         if (applied) console.info('[sync] 서버에서 ' + applied + '행을 받았어요. 화면에 바로 안 보이면 새로 고침하세요.');
@@ -20556,8 +20557,13 @@ function joinStorage(rows) {
     if (!on()) return Promise.resolve({ off: true });
     if (busy) return busy;
     if (!ulReady() && waits++ < 20) return new Promise(function (res) { setTimeout(function () { res(sync()); }, 1000); });   // 수정본(IndexedDB)을 다 읽은 뒤에 시작
-    busy = pull().then(function () { return push(); }).catch(function (e) { console.warn('[sync] 실패(다음에 다시 시도)', e); return { error: String(e) }; })
-      .then(function (r) { busy = null; return r; });
+    gotN = 0;
+    busy = pull().then(function (j) { if (j && j.__status && j.__status !== 200) return { error: j.__status }; return push(); }).catch(function (e) { console.warn('[sync] 실패(다음에 다시 시도)', e); return { error: String(e) }; })
+      .then(function (r) {
+        busy = null; r = r || {}; r.got = gotN;
+        if (!r.error && !r.stopped) { try { rawSet.call(LS, 'sjLastSync', String(Date.now())); } catch (e) {} }   // 동기화 대상 키가 아니라 서버로 가지 않음
+        return r;
+      });
     return busy;
   }
 
@@ -20619,7 +20625,12 @@ function joinStorage(rows) {
     else if (stopped === 'upgrade') notify('앱을 새로 고친 뒤 다시 동기화해 주세요.');
     else if (r && !r.error) notify('동기화했어요.');
   }
-  var dlg = null, meCache = null;
+  var dlg = null, meCache = null, syncMsg = null;
+  function day(ms) { try { return new Date(ms).toLocaleDateString(window.UI_LANG || 'ko', { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { return new Date(ms).toDateString(); } }
+  function when(ms) {
+    if (Date.now() - ms < 60000) return T('방금');
+    try { return new Date(ms).toLocaleString(window.UI_LANG || 'ko', { month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }); } catch (e) { return new Date(ms).toLocaleString(); }
+  }
   var POLICY = [['terms.html', '이용약관'], ['privacy.html', '개인정보 처리방침'], ['refund.html', '환불 정책'], ['pricing.html', '가격']];
   function link(i) { var a = document.createElement('a'); a.href = POLICY[i][0]; a.target = '_blank'; a.rel = 'noopener'; a.textContent = T(POLICY[i][1]); return a; }
   // '{0}', '{1}' 자리에 링크를 넣은 문단
@@ -20738,13 +20749,41 @@ function joinStorage(rows) {
         var left = me.trialEndsAt ? Math.ceil((me.trialEndsAt - Date.now()) / 86400000) : 0;
         // 로그인 = 체험 시작(운영자 결정 2026-12-21). 체험이 끝나면 동기화만 멈추고 자료는 기기·서버에 그대로(서버는 읽기 전용)
         var pro = me.plan === 'pro';
+        // 닉네임(선택): 사용자가 정하는 표시 이름. 서버에는 이것만 따로 남는다(20자까지)
+        var nk = document.createElement('form'); nk.className = 'sj-nick';
+        var ni = document.createElement('input'); ni.type = 'text'; ni.maxLength = 20; ni.value = me.nickname || ''; ni.placeholder = T('닉네임 (선택)'); ni.setAttribute('aria-label', T('닉네임')); ni.autocomplete = 'nickname';
+        var ns = el('button', 'sj-acct-btn', '저장'); ns.type = 'submit';
+        nk.appendChild(ni); nk.appendChild(ns);
+        nk.onsubmit = function (e) {
+          e.preventDefault(); ns.disabled = true;
+          api('POST', '/api/me/nickname', { nickname: ni.value }).then(function (j) {
+            ns.disabled = false;
+            if (j.__status === 200) { ni.value = j.nickname || ''; if (meCache && meCache.me) meCache.me.nickname = j.nickname; notify(j.nickname ? '닉네임을 저장했어요.' : '닉네임을 지웠어요.'); }
+            else notify('저장하지 못했어요. 잠시 뒤 다시 해 주세요.');
+          });
+        };
+        box.appendChild(nk);
         var plan = el('p', 'sj-acct-st'); plan.textContent = T('요금제') + ': ' + (pro ? 'Pro' : left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')); box.appendChild(plan);
-        if (pro && me.sub && me.sub.status === 'trialing' && me.sub.periodEnd && !me.sub.cancelAt) box.appendChild(el('p', 'sj-acct-st', F('{0}에 첫 결제가 돼요.', new Date(me.sub.periodEnd).toLocaleDateString())));
-        if (pro && me.sub && me.sub.cancelAt) box.appendChild(el('p', 'sj-acct-st', F('{0}에 구독이 끝나요.', new Date(me.sub.cancelAt).toLocaleDateString())));
+        if (pro && me.sub && me.sub.status === 'trialing' && me.sub.periodEnd && !me.sub.cancelAt) box.appendChild(el('p', 'sj-acct-st', F('{0}에 첫 결제가 돼요.', day(me.sub.periodEnd))));
+        if (pro && me.sub && me.sub.cancelAt) box.appendChild(el('p', 'sj-acct-st', F('{0}에 구독이 끝나요.', day(me.sub.cancelAt))));
         if (!me.canPush) box.appendChild(el('p', '', '서버 자료는 지금 읽기만 할 수 있어요.'));
         else {
-          box.appendChild(el('p', 'sj-acct-st', on() ? '동기화 켜짐' : '동기화 꺼짐'));
-          if (on()) box.appendChild(btn('지금 동기화', function () { sync().then(function (r) { report(r); render(true); }); }, true));
+          var last = 0; try { last = +LS.getItem('sjLastSync') || 0; } catch (e) {}
+          var st = el('p', 'sj-acct-st'); st.textContent = !on() ? T('동기화 꺼짐') : last ? F('마지막 동기화: {0}', when(last)) : T('동기화 켜짐'); box.appendChild(st);
+          if (on()) {
+            var sb = btn('지금 동기화', function () {
+              sb.disabled = true; sb.textContent = T('동기화 중…'); st.textContent = T('동기화 중…');
+              sync().then(function (r) {
+                syncMsg = r.error ? { err: 1, t: T('동기화하지 못했어요. 잠시 뒤 다시 해 주세요.') }
+                  : r.stopped ? null
+                  : { t: (r.pushed || r.got) ? F('동기화했어요. 올림 {0} · 받음 {1}', r.pushed || 0, r.got || 0) : T('동기화했어요. 바뀐 것이 없어요.') };
+                if (r.stopped) report(r);
+                render(true);
+              });
+            }, true);
+            box.appendChild(sb);
+            if (syncMsg) { var sm = el('p', 'sj-acct-sync' + (syncMsg.err ? ' err' : '')); sm.textContent = syncMsg.t; sm.setAttribute('role', 'status'); box.appendChild(sm); syncMsg = null; }
+          }
           else box.appendChild(btn('동기화 켜기', function () { turnOn(false); }, true));
         }
         if (pro) box.appendChild(btn('구독 관리', manage));
@@ -20753,7 +20792,7 @@ function joinStorage(rows) {
         var del = btn('계정 삭제', function () {
           // 해지 예약된 구독은 결제가 더 일어나지 않아 지울 수 있지만, 남은 기간도 함께 사라진다는 걸 먼저 알린다
           var paidLeft = me.sub && me.sub.cancelAt && me.sub.cancelAt > Date.now();
-          if (!confirm((paidLeft ? F('구독은 {0}까지 남아 있지만, 계정을 지우면 그 기간도 쓸 수 없어요.', new Date(me.sub.cancelAt).toLocaleDateString()) + '\n' : '') + T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'))) return;
+          if (!confirm((paidLeft ? F('구독은 {0}까지 남아 있지만, 계정을 지우면 그 기간도 쓸 수 없어요.', day(me.sub.cancelAt)) + '\n' : '') + T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'))) return;
           SJ_sync.deleteAccount().then(function (j) {
             if (j.__status === 200) { meCache = null; saveState({}); notify('계정을 지웠어요.'); }
             else if (j.__status === 409) notify('구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.');
@@ -22229,6 +22268,16 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   .site-header-inner .site-nav>.site-nav-link{flex:0 0 auto!important;padding-left:5px!important;padding-right:5px!important;font-size:12px!important}
   .site-header-inner .site-nav>.site-nav-link kbd{display:none!important}
 }
+</style>
+<style id="sj-acct3-css">
+/* 내 계정: 닉네임 칸, 동기화 결과 줄 (2026-12-21) */
+#sjAcct .sj-nick{display:flex;gap:8px;margin:0 0 14px}
+#sjAcct .sj-nick input{flex:1;min-width:0;height:38px;padding:0 12px;border:1px solid var(--border,rgba(255,255,255,.2));border-radius:4px;background:transparent;color:inherit;font:15px var(--sans)}
+#sjAcct .sj-nick input:focus{outline:none;border-color:currentColor}
+#sjAcct .sj-nick .sj-acct-btn{width:auto;margin:0;padding:0 16px;height:38px}
+#sjAcct .sj-acct-sync{margin:8px 0 0;font:13px/1.5 var(--sans);color:var(--text-sub,#A8A299)}
+#sjAcct .sj-acct-sync.err{color:#E0A39A}
+#sjAcct .sj-acct-btn:disabled{opacity:.6;cursor:progress}
 </style>
 <style id="sj-vocab12-css">
 /* ===== 단어가 있는 단어장도 빈 단어장과 같은 모양(운영자 2026-12-21: "통일감 있게") — 왼쪽 표지 카드, 오른쪽 오늘 복습 ===== */

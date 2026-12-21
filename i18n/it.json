@@ -2564,4 +2564,15 @@
 "입력 방식":"Inserimento",
 "원문 단어, 번역, 행 번호로 찾을 수 있어요":"Cerca per parola originale, traduzione o numero di riga",
 "내 책":"I miei libri",
-"저장한 단어":"Parole salvate"}
+"저장한 단어":"Parole salvate",
+"방금":"proprio ora",
+"닉네임":"Nickname",
+"닉네임 (선택)":"Nickname (facoltativo)",
+"닉네임을 저장했어요.":"Nickname salvato.",
+"닉네임을 지웠어요.":"Nickname rimosso.",
+"저장하지 못했어요. 잠시 뒤 다시 해 주세요.":"Salvataggio non riuscito. Riprova tra poco.",
+"동기화 중…":"Sincronizzazione…",
+"마지막 동기화: {0}":"Ultima sincronizzazione: {0}",
+"동기화했어요. 올림 {0} · 받음 {1}":"Sincronizzato. Inviati {0} · Ricevuti {1}",
+"동기화했어요. 바뀐 것이 없어요.":"Sincronizzato. Nessuna modifica.",
+"동기화하지 못했어요. 잠시 뒤 다시 해 주세요.":"Sincronizzazione non riuscita. Riprova tra poco."}

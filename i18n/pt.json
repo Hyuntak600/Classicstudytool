@@ -2564,4 +2564,15 @@
 "입력 방식":"Entrada",
 "원문 단어, 번역, 행 번호로 찾을 수 있어요":"Pesquise por palavra original, tradução ou número de verso",
 "내 책":"Meus livros",
-"저장한 단어":"Palavras salvas"}
+"저장한 단어":"Palavras salvas",
+"방금":"agora mesmo",
+"닉네임":"Apelido",
+"닉네임 (선택)":"Apelido (opcional)",
+"닉네임을 저장했어요.":"Apelido salvo.",
+"닉네임을 지웠어요.":"Apelido removido.",
+"저장하지 못했어요. 잠시 뒤 다시 해 주세요.":"Não foi possível salvar. Tente novamente em instantes.",
+"동기화 중…":"Sincronizando…",
+"마지막 동기화: {0}":"Última sincronização: {0}",
+"동기화했어요. 올림 {0} · 받음 {1}":"Sincronizado. Enviados {0} · Recebidos {1}",
+"동기화했어요. 바뀐 것이 없어요.":"Sincronizado. Nada mudou.",
+"동기화하지 못했어요. 잠시 뒤 다시 해 주세요.":"Não foi possível sincronizar. Tente novamente em instantes."}

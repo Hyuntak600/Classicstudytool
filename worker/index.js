@@ -44,6 +44,7 @@ async function route(request, env, url) {
   if (p === '/api/dev/login' && m === 'POST') return devLogin(request, env, url);
   if (!env.DB) return json({ error: 'no-db' }, 503);
   if (p === '/api/me' && m === 'GET') return me(request, env);
+  if (p === '/api/me/nickname' && m === 'POST') return setNickname(request, env);
   if (p === '/api/auth/logout' && m === 'POST') return logout(request, env);
   if (p === '/api/account' && m === 'DELETE') return deleteAccount(request, env);
   if (p === '/api/billing/portal' && m === 'POST') { const u = await getUser(request, env); return u ? billingPortal(u, env) : json({ error: 'auth' }, 401); }
@@ -92,7 +93,7 @@ export async function getUser(request, env, now = Date.now()) {
   const token = readCookie(request, COOKIE);
   if (!token || token.length > 100) return null;
   const h = await sha256(token);
-  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, u.terms_ver, s.expires_at, b.paddle_sub_id, b.paddle_customer_id, b.status AS sub_status, b.period_end, b.cancel_at FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN subscriptions b ON b.user_id = u.id WHERE s.id_hash = ? AND s.expires_at > ?')
+  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, u.terms_ver, u.nickname, s.expires_at, b.paddle_sub_id, b.paddle_customer_id, b.status AS sub_status, b.period_end, b.cancel_at FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN subscriptions b ON b.user_id = u.id WHERE s.id_hash = ? AND s.expires_at > ?')
     .bind(h, now).first();
   if (!row) return null;
   // 재방문율: 마지막 활동 일시를 하루(UTC)에 한 번만 고친다 — 계정당 하루 쓰기 1행, 추가 읽기 0
@@ -103,7 +104,7 @@ export async function getUser(request, env, now = Date.now()) {
   if (row.expires_at - now < SESSION_DAYS * DAY / 2) {
     await env.DB.prepare('UPDATE sessions SET expires_at = ? WHERE id_hash = ?').bind(now + SESSION_DAYS * DAY, h).run();
   }
-  return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, termsVer: row.terms_ver, tokenHash: h,
+  return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, termsVer: row.terms_ver, nickname: row.nickname || null, tokenHash: h,
     sub: row.paddle_sub_id ? { id: row.paddle_sub_id, customerId: row.paddle_customer_id, status: row.sub_status, periodEnd: row.period_end, cancelAt: row.cancel_at } : null };
 }
 function parseMig(s) { try { const a = JSON.parse(s || '[]'); return Array.isArray(a) ? a.filter(x => typeof x === 'string') : []; } catch (e) { return []; } }
@@ -180,8 +181,24 @@ async function me(request, env) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
   const pro = isPro(u);
-  return json({ userId: u.id, rev: u.rev, mig: u.mig, canPush: canPush(u), trialEndsAt: u.trialEndsAt, termsVer: u.termsVer || null,
+  return json({ userId: u.id, rev: u.rev, mig: u.mig, canPush: canPush(u), trialEndsAt: u.trialEndsAt, termsVer: u.termsVer || null, nickname: u.nickname,
     plan: pro ? 'pro' : (u.trialEndsAt > Date.now() ? 'trial' : 'free'), sub: pro ? { status: u.sub.status, periodEnd: u.sub.periodEnd, cancelAt: u.sub.cancelAt } : null });
+}
+
+// 닉네임: 사용자가 직접 정하는 표시 이름. 앞뒤 공백·제어 문자 없애고 20자(코드 포인트)까지, 비우면 지움
+export function cleanNickname(v) {
+  if (typeof v !== 'string') return null;
+  const t = v.replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2066-\u2069]/g, '').replace(/\s+/g, ' ').trim();
+  return t ? Array.from(t).slice(0, 20).join('') : '';
+}
+async function setNickname(request, env) {
+  const u = await getUser(request, env);
+  if (!u) return json({ error: 'auth' }, 401);
+  let body; try { body = await request.json(); } catch (e) { return json({ error: 'bad-json' }, 400); }
+  const n = cleanNickname(body && body.nickname);
+  if (n === null) return json({ error: 'nickname' }, 400);
+  await env.DB.prepare('UPDATE users SET nickname = ? WHERE id = ?').bind(n || null, u.id).run();
+  return json({ nickname: n || null });
 }
 
 async function logout(request, env) {
