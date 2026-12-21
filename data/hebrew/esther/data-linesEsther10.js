@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEsther10'] = [
   {
     "ref": "에스더 10:1",
-    "trans": "",
+    "trans": "그리고 아하수에로 왕이 땅과 바다의 섬들 위에 노역(마스)을 두었다",
     "words": [
       {
         "g": "וַיָּשֶׂם"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesEsther10'] = [
   },
   {
     "ref": "에스더 10:2",
-    "trans": "",
+    "trans": "그리고 그의 권세와 그의 용맹의 모든 일과 왕이 그를 크게 한 모르드개의 큰 일(게둘라)의 설명이 메대와 바사의 왕들의 날들의 일들의 책에 기록되어 있지 않느냐?",
     "words": [
       {
         "g": "וְכָל־מַעֲשֵׂה"
@@ -89,7 +89,7 @@ window.__RAW_CHAPTER_DATA['data-linesEsther10'] = [
   },
   {
     "ref": "에스더 10:3",
-    "trans": "",
+    "trans": "유대인 모르드개는 아하수에로 왕의 둘째(미쉬네)였고, 유대인들에게 크고 그의 형제들의 무리에게 기뻐함을 받았으며, 그의 백성의 좋은 것을 구하고 그의 모든 씨에게 평화를 말하였기 때문이다",
     "words": [
       {
         "g": "כִּי"
