@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms100'] = [
   {
     "ref": "시편 100:1",
-    "trans": "",
+    "trans": "감사(토다)를 위한 노래. 여호와께 외치라(하리우), 온 땅아.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms100'] = [
   },
   {
     "ref": "시편 100:2",
-    "trans": "",
+    "trans": "기쁨으로 여호와를 섬기라. 환호(르난나)로 그의 앞에 나아오라.",
     "words": [
       {
         "g": "עִבְדוּ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms100'] = [
   },
   {
     "ref": "시편 100:3",
-    "trans": "",
+    "trans": "알라, 여호와 그가 하나님이시다. 그가 우리를 만드셨고, 우리가 그의 것이니(케레 웨로, 곧 \"그의 것\"; 케티브 웨로, 곧 \"우리 스스로가 아니라\"), 그의 백성이요 그의 목장의 양이다.",
     "words": [
       {
         "g": "דְּעוּ"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms100'] = [
   },
   {
     "ref": "시편 100:4",
-    "trans": "",
+    "trans": "그의 문들로 감사하며, 그의 뜰들로 찬양하며 들어가라. 그에게 감사하고 그의 이름을 송축하라.",
     "words": [
       {
         "g": "בֹּאוּ"
@@ -118,7 +118,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms100'] = [
   },
   {
     "ref": "시편 100:5",
-    "trans": "",
+    "trans": "여호와는 좋으시니, 그의 인애(헤세드)가 영원하고, 그의 신실함이 대대로 (있기) 때문이다.",
     "words": [
       {
         "g": "כִּי־טוֹב"
