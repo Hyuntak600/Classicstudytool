@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   {
     "ref": "갈라디아서 1:1",
-    "trans": "",
+    "trans": "사람들에게서 난 것도 아니요 사람을 통하여 된 것도 아니요, 오직 예수 그리스도와 그를 죽은 자들 가운데서 일으키신 하나님 아버지를 통하여 사도 된 바울과",
     "words": [
       {
         "g": "Παῦλος"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:2",
-    "trans": "",
+    "trans": "나와 함께 있는 모든 형제는 갈라디아(갈라티아)의 교회들에게 (편지한다)",
     "words": [
       {
         "g": "καὶ"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:3",
-    "trans": "",
+    "trans": "우리 아버지 하나님과 주 예수 그리스도로부터 은혜와 평화가 너희에게 있기를",
     "words": [
       {
         "g": "Χάρις"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:4",
-    "trans": "",
+    "trans": "그는 우리 하나님 아버지의 뜻을 따라 이 악한 현재의 세대(아이온)에서 우리를 건져 내시려고(엑셀레타이) 우리 죄들을 위하여 자기 자신을 주셨다",
     "words": [
       {
         "g": "τοῦ"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:5",
-    "trans": "",
+    "trans": "그에게 영광이 영원무궁히(에이스 투스 아이오나스 톤 아이오논) 있기를. 아멘",
     "words": [
       {
         "g": "ᾧ"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:6",
-    "trans": "",
+    "trans": "나는 너희가 그리스도의 은혜 안에서 너희를 부르신 이에게서 이처럼 속히 떠나 다른 복음으로 옮겨 가는(메타티테스테) 것에 놀란다(타우마조)",
     "words": [
       {
         "g": "Θαυμάζω"
@@ -316,7 +316,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:7",
-    "trans": "",
+    "trans": "그것은 또 다른 (복음이) 아니다. 다만 어떤 자들이 너희를 어지럽히고(타랏손테스) 그리스도의 복음을 뒤바꾸려(메타스트렙사이) 하는 것이다",
     "words": [
       {
         "g": "ὃ"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:8",
-    "trans": "",
+    "trans": "그러나 우리나 하늘로부터 온 천사라도 우리가 너희에게 전한 것과 다른(파르 호) 복음을 너희에게 전하면 저주받은 자(아나테마)가 되어라",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -432,7 +432,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:9",
-    "trans": "",
+    "trans": "우리가 전에 말한 것같이 지금 내가 다시 말한다. 만일 누가 너희가 받은 것과 다른 복음을 너희에게 전하면 저주받은 자가 되어라",
     "words": [
       {
         "g": "ὡς"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:10",
-    "trans": "",
+    "trans": "이는 내가 지금 사람들을 설득하려는(페이토) 것이냐, 하나님을 (설득하려는 것이냐)? 혹은 사람들을 기쁘게 하려고 구하는 것이냐? 만일 내가 아직 사람들을 기쁘게 하고 있다면 그리스도의 종이 아닐 것이다",
     "words": [
       {
         "g": "Ἄρτι"
@@ -551,7 +551,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:11",
-    "trans": "",
+    "trans": "이는 형제들아, 내가 전한 복음이 사람을 따른 것이 아님을 너희에게 알게 하기 때문이다",
     "words": [
       {
         "g": "γνωρίζω"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:12",
-    "trans": "",
+    "trans": "이는 내가 그것을 사람에게서 받지도 않았고 배우지도(에디다크테) 않았으며, 오직 예수 그리스도의 계시(아포칼륍시스)를 통하여 (받았기) 때문이다",
     "words": [
       {
         "g": "οὐδὲ"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:13",
-    "trans": "",
+    "trans": "이는 너희가 전에 유대교(이우다이스모스) 안에서 나의 행실(아나스트로페)을 들었기 때문이니, 내가 하나님의 교회를 지나치게 박해하여 그것을 멸하려 하였고(에포르툰)",
     "words": [
       {
         "g": "Ἠκούσατε"
@@ -719,7 +719,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:14",
-    "trans": "",
+    "trans": "내 민족 가운데 나와 같은 나이의 많은 사람들(쉬넬리키오타이)보다 유대교에서 앞서 나갔으니(프로에콥톤), 나의 조상들의 전통들(파라도세이스)에 대하여 훨씬 더 열심을 내는 자(젤로테스)였다",
     "words": [
       {
         "g": "καὶ"
@@ -783,7 +783,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:15",
-    "trans": "",
+    "trans": "그러나 내 어머니의 태(코일리아)로부터 나를 구별하시고(아포리사스) 그의 은혜를 통하여 부르신 하나님께서 기뻐하셔서",
     "words": [
       {
         "g": "Ὅτε"
@@ -844,7 +844,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:16",
-    "trans": "",
+    "trans": "그의 아들을 내 안에 계시하셔서(아포칼륍사이) 내가 그를 이방인들 가운데 전하게 하셨을 때에, 내가 곧 살과 피와 의논하지(프로사네테멘) 않았고",
     "words": [
       {
         "g": "ἀποκαλύψαι"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:17",
-    "trans": "",
+    "trans": "나보다 먼저 사도 된 자들에게로 예루살렘에 올라가지도 않았으며, 오히려 아라비아로 떠나갔다가 다시 다메섹으로 돌아왔다",
     "words": [
       {
         "g": "οὐδὲ"
@@ -966,7 +966,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:18",
-    "trans": "",
+    "trans": "그 후 삼 년 뒤에 내가 게바를 방문하려고(히스토레사이) 예루살렘에 올라가서 그와 함께 십오 일을 머물렀으나",
     "words": [
       {
         "g": "Ἔπειτα"
@@ -1018,7 +1018,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:19",
-    "trans": "",
+    "trans": "주의 형제 야고보 외에는 사도들 가운데 다른 사람을 보지 못하였다",
     "words": [
       {
         "g": "ἕτερον"
@@ -1064,7 +1064,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:20",
-    "trans": "",
+    "trans": "그런데 내가 너희에게 쓰는 것들은, 보라, 하나님 앞에서 (말한다). 내가 거짓말하지 않는다",
     "words": [
       {
         "g": "ἃ"
@@ -1104,7 +1104,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:21",
-    "trans": "",
+    "trans": "그 후에 내가 수리아(쉬리아)와 길리기아(킬리키아) 지방들(클리마타)로 갔으나",
     "words": [
       {
         "g": "Ἔπειτα"
@@ -1141,7 +1141,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:22",
-    "trans": "",
+    "trans": "그리스도 안에 있는 유대의 교회들에게는 얼굴로 알려지지 않은 자였다",
     "words": [
       {
         "g": "ἤμην"
@@ -1184,7 +1184,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:23",
-    "trans": "",
+    "trans": "다만 그들은 \"전에 우리를 박해하던 자가 전에 멸하려던 그 믿음을 지금 전한다\" 하는 말을 듣고 있었을 뿐이요",
     "words": [
       {
         "g": "μόνον"
@@ -1239,7 +1239,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians1'] = [
   },
   {
     "ref": "갈라디아서 1:24",
-    "trans": "",
+    "trans": "나로 인하여 하나님께 영광을 돌렸다",
     "words": [
       {
         "g": "καὶ"

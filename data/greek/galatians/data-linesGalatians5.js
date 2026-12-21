@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   {
     "ref": "갈라디아서 5:1",
-    "trans": "",
+    "trans": "그리스도께서 자유(엘류테리아)를 위하여 우리를 해방하셨다(엘류테로센). 그러므로 굳게 서서 다시 종의 멍에(쥐고스 둘레이아스)에 매이지(에네케스테) 말라",
     "words": [
       {
         "g": "Τῇ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:2",
-    "trans": "",
+    "trans": "보라, 나 바울이 너희에게 말한다. 만일 너희가 할례를 받으면 그리스도께서 너희에게 아무 유익도 되지 않으시리라",
     "words": [
       {
         "g": "Ἴδε"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:3",
-    "trans": "",
+    "trans": "그런데 내가 할례를 받는 모든 사람에게 다시 증언한다(마르튀로마이). 그는 율법 전체를 행해야 할 빚진 자(오페일레테스)이다",
     "words": [
       {
         "g": "μαρτύρομαι"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:4",
-    "trans": "",
+    "trans": "율법 안에서 의롭다 하심을 받으려는 너희는 그리스도에게서 끊어졌고(카테르게테테) 은혜에서 떨어졌다(엑세페사테)",
     "words": [
       {
         "g": "κατηργήθητε"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:5",
-    "trans": "",
+    "trans": "이는 우리가 성령으로 믿음으로부터 의의 소망을 기다리기(아펙데코메타) 때문이다",
     "words": [
       {
         "g": "Ἡμεῖς"
@@ -207,7 +207,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:6",
-    "trans": "",
+    "trans": "이는 그리스도 예수 안에서는 할례도 무할례도 아무 효력이 없고(이스퀴에이), 오직 사랑을 통하여 역사하는(에네르구메네) 믿음뿐이기 때문이다",
     "words": [
       {
         "g": "ἐν"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:7",
-    "trans": "",
+    "trans": "너희가 잘 달리고 있었는데, 누가 너희를 막아서(에네콥센) 진리에 순종하지 못하게 하였느냐?",
     "words": [
       {
         "g": "Ἐτρέχετε"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:8",
-    "trans": "",
+    "trans": "그 설득(페이스모네)은 너희를 부르신 이에게서 난 것이 아니다",
     "words": [
       {
         "g": "ἡ"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:9",
-    "trans": "",
+    "trans": "적은 누룩이 온 반죽을 부풀게 한다",
     "words": [
       {
         "g": "μικρὰ"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:10",
-    "trans": "",
+    "trans": "나는 너희가 아무 다른 생각도 하지 않으리라고 주 안에서 너희에 대하여 확신한다(페포이타). 그러나 너희를 어지럽히는 자는 누구든지 심판(크리마)을 지리라(바스타세이)",
     "words": [
       {
         "g": "ἐγὼ"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:11",
-    "trans": "",
+    "trans": "그런데 형제들아, 만일 내가 아직 할례를 전파한다면 어찌하여 아직 박해를 받겠느냐? 그렇다면 십자가의 걸림돌(스칸달론)이 없어졌을(카테르게타이) 것이다",
     "words": [
       {
         "g": "Ἐγὼ"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:12",
-    "trans": "",
+    "trans": "너희를 선동하는(아나스타툰테스) 자들은 스스로 잘라 버리기(아포콥손타이)라도 하였으면 좋겠다",
     "words": [
       {
         "g": "Ὄφελον"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:13",
-    "trans": "",
+    "trans": "이는 형제들아, 너희가 자유를 위하여 부르심을 받았기 때문이다. 다만 그 자유를 육체의 기회(아포르메)로 삼지 말고, 오히려 사랑을 통하여 서로 종 노릇 하라(둘류에테)",
     "words": [
       {
         "g": "Ὑμεῖς"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:14",
-    "trans": "",
+    "trans": "이는 온 율법이 한 말씀, 곧 \"너의 이웃을 너 자신처럼 사랑하라\" 하는 데서 이루어졌기(페플레로타이) 때문이다",
     "words": [
       {
         "g": "ὁ"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:15",
-    "trans": "",
+    "trans": "그런데 만일 너희가 서로 물고(닥네테) 삼키면(카테스티에테), 서로에게 멸망하지(아날로테테) 않도록 조심하라",
     "words": [
       {
         "g": "εἰ"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:16",
-    "trans": "",
+    "trans": "그런데 내가 말한다. 성령으로 걸으라. 그리하면 너희가 육체의 욕망(에피튀미아)을 결코 이루지(텔레세테) 않으리라",
     "words": [
       {
         "g": "Λέγω"
@@ -692,7 +692,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:17",
-    "trans": "",
+    "trans": "이는 육체는 성령을 거슬러 욕망하고 성령은 육체를 거슬러 (욕망하니), 이 둘이 서로 대적하여(안티케이타이) 너희가 원하는 것들을 하지 못하게 하기 때문이다",
     "words": [
       {
         "g": "ἡ"
@@ -771,7 +771,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:18",
-    "trans": "",
+    "trans": "그런데 만일 너희가 성령으로 인도를 받으면(아게스테) 율법 아래 있지 않다",
     "words": [
       {
         "g": "εἰ"
@@ -802,7 +802,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:19",
-    "trans": "",
+    "trans": "그런데 육체의 일들은 분명하니(파네라), 곧 음행과 부정과 방탕(아셀게이아)과",
     "words": [
       {
         "g": "Φανερὰ"
@@ -845,7 +845,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:20",
-    "trans": "",
+    "trans": "우상 숭배와 주술(파르마케이아)과 원수 맺음들(에크트라이)과 다툼과 시기와 분노들과 이기적 야망들과 분열들(디코스타시아이)과 파당들(하이레세이스)과",
     "words": [
       {
         "g": "εἰδωλολατρία,"
@@ -879,7 +879,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:21",
-    "trans": "",
+    "trans": "질투들(프토노이)과 술 취함들과 흥청대는 잔치들과 또 이와 같은 것들이다. 내가 전에 말한 것같이 너희에게 미리 말한다. 이런 일들을 행하는 자들은 하나님의 나라를 상속받지 못하리라",
     "words": [
       {
         "g": "φθόνοι,"
@@ -949,7 +949,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:22",
-    "trans": "",
+    "trans": "그러나 성령의 열매(카르포스)는 사랑과 기쁨과 평화와 오래 참음과 친절함과 선함(아가토쉬네)과 신실함(피스티스)과",
     "words": [
       {
         "g": "Ὁ"
@@ -995,7 +995,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:23",
-    "trans": "",
+    "trans": "온유(프라위테스)와 절제(엥크라테이아)이니, 이런 것들을 거스르는 율법이 없다",
     "words": [
       {
         "g": "πραΰτης"
@@ -1026,7 +1026,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:24",
-    "trans": "",
+    "trans": "그런데 그리스도 예수께 속한 자들은 육체를 그 정욕들(파테마타)과 욕망들과 함께 십자가에 못 박았다",
     "words": [
       {
         "g": "Οἱ"
@@ -1075,7 +1075,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:25",
-    "trans": "",
+    "trans": "만일 우리가 성령으로 살면 성령으로 또한 줄 맞추어 걷자(스토이코멘)",
     "words": [
       {
         "g": "Εἰ"
@@ -1100,7 +1100,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians5'] = [
   },
   {
     "ref": "갈라디아서 5:26",
-    "trans": "",
+    "trans": "헛된 영광을 구하는 자들(케노독소이)이 되어 서로 도발하고(프로칼루메노이) 서로 질투하지(프토눈테스) 말자",
     "words": [
       {
         "g": "μὴ"

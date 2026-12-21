@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   {
     "ref": "갈라디아서 6:1",
-    "trans": "",
+    "trans": "형제들아, 만일 어떤 사람이 무슨 범죄(파랍토마)에 붙잡혔거든(프롤렘프테), 영적인 너희는 온유의 영으로 그런 사람을 바로잡고(카타르티제테), 너 자신을 살펴(스코폰) 너도 시험을 받지 않도록 하라",
     "words": [
       {
         "g": "Ἀδελφοί,"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:2",
-    "trans": "",
+    "trans": "서로의 짐들(바레)을 지라(바스타제테). 그리하여 그리스도의 법을 성취하라(아나플레로세테)",
     "words": [
       {
         "g": "Ἀλλήλων"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:3",
-    "trans": "",
+    "trans": "이는 만일 누가 아무것도 아니면서 무엇이나 되는 줄로 생각하면 자기를 속이는(프레나파타) 것이기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:4",
-    "trans": "",
+    "trans": "그런데 각 사람은 자기 일을 살피라(도키마제토). 그리하면 그때에 자랑할 것이 자기에게만 있고 다른 사람에게는 있지 않으리라",
     "words": [
       {
         "g": "Τὸ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:5",
-    "trans": "",
+    "trans": "이는 각 사람이 자기의 짐(포르티온)을 질 것이기 때문이다",
     "words": [
       {
         "g": "ἕκαστος"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:6",
-    "trans": "",
+    "trans": "그런데 말씀을 배우는 자(카테쿠메노스)는 가르치는 자(카테쿤)와 모든 좋은 것을 함께 나누라(코이노네이토)",
     "words": [
       {
         "g": "Κοινωνείτω"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:7",
-    "trans": "",
+    "trans": "미혹되지 말라. 하나님은 조롱을 받지(뮈크테리제타이) 않으신다. 이는 사람이 무엇을 심든지 그것을 또한 거둘 것이기 때문이다",
     "words": [
       {
         "g": "Μὴ"
@@ -332,7 +332,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:8",
-    "trans": "",
+    "trans": "이는 자기 육체에 심는 자는 육체로부터 썩음(프토라)을 거두고, 성령에 심는 자는 성령으로부터 영원한 생명을 거둘 것이기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -411,7 +411,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:9",
-    "trans": "",
+    "trans": "그런데 우리가 선한 일을 하다가 낙심하지(엥카코멘) 말자. 이는 우리가 지치지(엑뤼오메노이) 않으면 정한 때에(카이로 이디오) 거두게 될 것이기 때문이다",
     "words": [
       {
         "g": "Τὸ"
@@ -454,7 +454,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:10",
-    "trans": "",
+    "trans": "그러므로 우리가 기회(카이로스)를 가진 대로 모든 사람에게 선한 일을 하되, 특히 믿음의 가족들(오이케이오이)에게 하자",
     "words": [
       {
         "g": "Ἄρα"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:11",
-    "trans": "",
+    "trans": "내가 내 손으로 너희에게 얼마나 큰 글자들로 썼는지 보라",
     "words": [
       {
         "g": "Ἴδετε"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:12",
-    "trans": "",
+    "trans": "육체로 좋은 모양을 내려는(유프로소페사이) 자들, 그들이 너희에게 억지로 할례를 받게 하는 것은 오직 그들이 그리스도의 십자가로 인하여 박해를 받지 않으려는 것이다",
     "words": [
       {
         "g": "Ὅσοι"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:13",
-    "trans": "",
+    "trans": "이는 할례를 받는 그들 자신도 율법을 지키지 않으면서, 너희의 육체로 자랑하려고 너희가 할례 받기를 원하기 때문이다",
     "words": [
       {
         "g": "οὐδὲ"
@@ -659,7 +659,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:14",
-    "trans": "",
+    "trans": "그러나 나에게는 우리 주 예수 그리스도의 십자가 외에 자랑할 것이 결코 없으니, 그를 통하여 세상이 나에게 대하여 십자가에 못 박혔고 나도 세상에 대하여 그러하다",
     "words": [
       {
         "g": "Ἐμοὶ"
@@ -732,7 +732,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:15",
-    "trans": "",
+    "trans": "이는 할례도 무할례도 아무것도 아니요, 오직 새로운 피조물(카이네 크티시스)이기 때문이다",
     "words": [
       {
         "g": "οὔτε"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:16",
-    "trans": "",
+    "trans": "그리고 이 규칙(카논)을 따라 줄 맞추어 걷는 자들에게, 곧 하나님의 이스라엘에게 평화와 긍휼이 있기를",
     "words": [
       {
         "g": "Καὶ"
@@ -827,7 +827,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:17",
-    "trans": "",
+    "trans": "이제부터는 아무도 나를 괴롭게 하지 말라. 이는 내가 내 몸에 예수의 흔적들(스티그마타)을 지니고 있기 때문이다",
     "words": [
       {
         "g": "Τοῦ"
@@ -885,7 +885,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians6'] = [
   },
   {
     "ref": "갈라디아서 6:18",
-    "trans": "",
+    "trans": "형제들아, 우리 주 예수 그리스도의 은혜가 너희 영과 함께 있기를. 아멘",
     "words": [
       {
         "g": "Ἡ"
