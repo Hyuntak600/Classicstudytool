@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   {
     "ref": "이사야 3:1",
-    "trans": "",
+    "trans": "보라, 주 만군의 여호와께서 예루살렘과 유다에서 의지할 것과 지팡이(마쉬엔 우마쉬에나), 빵의 모든 의지할 것과 물의 모든 의지할 것을 치우시리니,",
     "words": [
       {
         "g": "כִּי"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:2",
-    "trans": "",
+    "trans": "용사와 전쟁의 사람, 재판관과 선지자, 점쟁이(코셈)와 장로,",
     "words": [
       {
         "g": "גִּבּוֹר"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:3",
-    "trans": "",
+    "trans": "오십부장과 얼굴이 들린 자(네수 파님)와 모사와 기술이 지혜로운 자(하캄 하라쉼)와 주문에 능한 자(네본 라하쉬)이다.",
     "words": [
       {
         "g": "שַׂר־חֲמִשִּׁים"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:4",
-    "trans": "",
+    "trans": "\"그리고 내가 아이들을 그들의 지휘관들로 두리니, 변덕스러운 자들(타알룰림)이 그들을 다스리리라.",
     "words": [
       {
         "g": "וְנָתַתִּי"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:5",
-    "trans": "",
+    "trans": "그리고 백성이 서로 압제하리니, 사람이 사람을, 사람이 그의 이웃을 (압제하며), 아이가 늙은이에게, 천한 자가 존귀한 자에게 거만하게 굴리라(이르하부).\"",
     "words": [
       {
         "g": "וְנִגַּשׂ"
@@ -173,7 +173,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:6",
-    "trans": "",
+    "trans": "사람이 그의 아버지의 집에서 그의 형제를 붙잡고 (말하리니), \"너에게 겉옷이 있으니 우리에게 다스리는 자(카친)가 되라. 그리고 이 무너진 것(마크셸라)이 너의 손 아래 있게 하라.\"",
     "words": [
       {
         "g": "כִּי־יִתְפֹּשׂ"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:7",
-    "trans": "",
+    "trans": "그가 그날에 (목소리를) 들어 말하리라. \"나는 싸매는 자(호베쉬)가 되지 않으리니, 나의 집에는 빵도 없고 겉옷도 없다. 나를 백성의 다스리는 자로 두지 말라.\"",
     "words": [
       {
         "g": "יִשָּׂא"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:8",
-    "trans": "",
+    "trans": "예루살렘이 비틀거렸고 유다가 넘어졌으니, 그들의 혀와 그들의 행위들이 여호와를 향하여 (있어), 그의 영광의 눈들을 거역하였기(라므로트) 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:9",
-    "trans": "",
+    "trans": "그들의 얼굴의 알아봄(학카라트 페네헴)이 그들을 향하여 대답하고, 그들이 소돔처럼 그들의 죄를 알리고 숨기지 않으니, 그들의 영혼에게 화가 있도다, 그들이 자기들에게 악을 갚았기 때문이다.",
     "words": [
       {
         "g": "הַכָּרַת"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:10",
-    "trans": "",
+    "trans": "의인에게 \"좋다\" 말하라, 그들이 그들의 행위들의 열매를 먹으리라.",
     "words": [
       {
         "g": "אִמְרוּ"
@@ -385,7 +385,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:11",
-    "trans": "",
+    "trans": "악인에게 화가 있도다, 악하다! 그의 손들의 행한 것(게물)이 그에게 행하여지리라.",
     "words": [
       {
         "g": "אוֹי"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:12",
-    "trans": "",
+    "trans": "나의 백성, 그의 압제하는 자들은 아이(메올렐)요, 여자들이 그를 다스린다. 나의 백성아, 너를 인도하는 자들이 너를 헤매게 하고, 너의 길들의 길을 삼켰다(빌레우).",
     "words": [
       {
         "g": "עַמִּי"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:13",
-    "trans": "",
+    "trans": "여호와께서 다투시려고 서시니, 백성들을 재판하시려고 서 계신다.",
     "words": [
       {
         "g": "נִצָּב"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:14",
-    "trans": "",
+    "trans": "여호와께서 그의 백성의 장로들과 그의 지휘관들과 함께 재판에 들어가시리라. \"너희가 포도원을 태웠고(비에르템), 가난한 자의 약탈한 것이 너희 집들에 있다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:15",
-    "trans": "",
+    "trans": "어찌하여 너희가 나의 백성을 짓부수고, 가난한 자들의 얼굴을 맷돌질하느냐(티트하누)?\" 주 만군의 여호와의 선언이다.",
     "words": [
       {
         "g": "מלכם"
@@ -558,7 +558,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:16",
-    "trans": "",
+    "trans": "그리고 여호와께서 말씀하셨다. \"시온의 딸들이 교만하여, 목을 늘이고 눈으로 추파를 던지며(메쉭케로트) 걸어가고, 종종걸음으로(타포프) 걸으며, 그들의 발로 딸랑거리니(테악카스나),",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -616,7 +616,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:17",
-    "trans": "",
+    "trans": "주께서 시온의 딸들의 정수리에 딱지가 앉게 하시고(쉽파흐), 여호와께서 그들의 이마(포텐)를 드러내시리라.\"",
     "words": [
       {
         "g": "וְשִׂפַּח"
@@ -647,7 +647,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:18",
-    "trans": "",
+    "trans": "그날에 주께서 발목 장식들(아카심)과 머리망들(쉐비심)과 초승달 장식들(사하로님)의 아름다움을 치우시리니,",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:19",
-    "trans": "",
+    "trans": "귀걸이들(네티포트)과 팔찌들과 너울들(레알로트),",
     "words": [
       {
         "g": "הַנְּטִיפוֹת"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:20",
-    "trans": "",
+    "trans": "머리 장식들(페에림)과 발목 사슬들과 띠들과 향 병들(바테 한네페쉬)과 부적들(레하쉼),",
     "words": [
       {
         "g": "הַפְּאֵרִים"
@@ -722,7 +722,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:21",
-    "trans": "",
+    "trans": "반지들과 코고리들,",
     "words": [
       {
         "g": "הַטַּבָּעוֹת"
@@ -738,7 +738,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:22",
-    "trans": "",
+    "trans": "예복들과 겉옷들과 목도리들과 주머니들(하리팀),",
     "words": [
       {
         "g": "הַמַּחֲלָצוֹת"
@@ -757,7 +757,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:23",
-    "trans": "",
+    "trans": "거울들과 베옷들과 두건들과 너울들(레디딤)이다.",
     "words": [
       {
         "g": "וְהַגִּלְיֹנִים"
@@ -776,7 +776,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:24",
-    "trans": "",
+    "trans": "그리고 향기 대신 썩은 냄새(마크)가, 띠 대신 노끈(니크파)이, 땋은 머리 대신 대머리가, 화려한 옷(페티길) 대신 굵은 베를 두름이, 아름다움 대신 낙인(키)이 있으리라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:25",
-    "trans": "",
+    "trans": "너의 사람들은 칼에, 너의 용맹(게부라테크)은 전쟁에 넘어지리라.",
     "words": [
       {
         "g": "מְתַיִךְ"
@@ -859,7 +859,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah3'] = [
   },
   {
     "ref": "이사야 3:26",
-    "trans": "",
+    "trans": "그리고 그녀의 문들이 탄식하고 애도하리니, 그녀가 비워져 땅에 앉으리라.",
     "words": [
       {
         "g": "וְאָנוּ"

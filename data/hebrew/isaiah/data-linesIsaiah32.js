@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   {
     "ref": "이사야 32:1",
-    "trans": "",
+    "trans": "보라, 왕이 의로 다스리고, 지휘관들이 공의로 다스리리라.",
     "words": [
       {
         "g": "הֵן"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:2",
-    "trans": "",
+    "trans": "그리고 사람마다 바람을 피하는 숨는 곳, 폭풍을 피하는 가리개, 메마른 땅의 물의 시내들, 지친 땅의 큰 바위의 그늘 같으리라.",
     "words": [
       {
         "g": "וְהָיָה־אִישׁ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:3",
-    "trans": "",
+    "trans": "그리고 보는 자들의 눈이 흐려지지(티쉬에나) 않고, 듣는 자들의 귀가 주의하리라.",
     "words": [
       {
         "g": "וְלֹא"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:4",
-    "trans": "",
+    "trans": "그리고 서두르는 자들의 마음이 지식을 깨닫고, 더듬는 자들의 혀가 서둘러 분명히 말하리라.",
     "words": [
       {
         "g": "וּלְבַב"
@@ -127,7 +127,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:5",
-    "trans": "",
+    "trans": "어리석은 자(나발)가 다시는 귀족이라 불리지 않고, 교활한 자(킬라이)가 넉넉한 자(쇼아)라 일컬어지지 않으리라.",
     "words": [
       {
         "g": "לֹא־יִקָּרֵא"
@@ -158,7 +158,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:6",
-    "trans": "",
+    "trans": "어리석은 자는 어리석음을 말하고, 그의 마음은 악(아웬)을 행하니, 불경건(호네프)을 행하고 여호와에 대하여 헤매게 하는 것을 말하며, 굶주린 자의 영혼을 비게 하고, 목마른 자의 마실 것을 모자라게 하려는 것이다.",
     "words": [
       {
         "g": "כִּי"
@@ -216,7 +216,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:7",
-    "trans": "",
+    "trans": "그리고 교활한 자의 무기들은 악하니, 그가 계략들을 꾀하여 거짓의 말들로 고난받는 자들을 멸하려 하니, 궁핍한 자가 공의를 말할 때에도 (그러하다).",
     "words": [
       {
         "g": "וְכֵלַי"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:8",
-    "trans": "",
+    "trans": "그러나 귀족은 귀한 것들을 계획하니, 그는 귀한 것들 위에 선다.",
     "words": [
       {
         "g": "וְנָדִיב"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:9",
-    "trans": "",
+    "trans": "평안한 여자들아, 일어나 나의 소리를 들으라. 안심하는 딸들아, 나의 말에 귀 기울이라.",
     "words": [
       {
         "g": "נָשִׁים"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:10",
-    "trans": "",
+    "trans": "일 년 남짓한 날들에 너희 안심하는 자들이 떨리니, 포도 수확이 다하고, 거둠이 오지 않을 것이기 때문이다.",
     "words": [
       {
         "g": "יָמִים"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:11",
-    "trans": "",
+    "trans": "떨라, 평안한 자들아. 떨라, 안심하는 자들아. 벗고 벌거벗으며, 허리에 (굵은 베를) 띠라.",
     "words": [
       {
         "g": "חִרְדוּ"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:12",
-    "trans": "",
+    "trans": "가슴들 위에서 애도하라, 즐거운 밭들 위에서, 열매 맺는 포도나무 위에서.",
     "words": [
       {
         "g": "עַל־שָׁדַיִם"
@@ -408,7 +408,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:13",
-    "trans": "",
+    "trans": "나의 백성의 땅 위에 가시와 찔레가 올라오리니, 참으로 즐거운 성읍의 기뻐하는 모든 집들 위에 (올라오리라).",
     "words": [
       {
         "g": "עַל"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:14",
-    "trans": "",
+    "trans": "궁전이 버려지고, 성읍의 소란이 떠났으니, 언덕(오펠)과 망대(바한)가 영원히 굴들이 되어, 들나귀들의 즐거움과 양 떼들의 목장이 되리라,",
     "words": [
       {
         "g": "כִּי־אַרְמוֹן"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:15",
-    "trans": "",
+    "trans": "높은 곳에서 영(루아흐)이 우리 위에 쏟아질 때까지이니, 그러면 광야가 열매 맺는 밭이 되고, 열매 맺는 밭이 숲으로 여겨지리라.",
     "words": [
       {
         "g": "עַד־יֵעָרֶה"
@@ -537,7 +537,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:16",
-    "trans": "",
+    "trans": "그리고 공의가 광야에 거하고, 의가 열매 맺는 밭에 머물리라.",
     "words": [
       {
         "g": "וְשָׁכַן"
@@ -562,7 +562,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:17",
-    "trans": "",
+    "trans": "그리고 의의 일은 평화가 되고, 의의 섬김(아보다트)은 영원히 잠잠함과 안전함이 되리라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:18",
-    "trans": "",
+    "trans": "그리고 나의 백성이 평화의 거처, 안전한 처소들, 평안한 쉼의 곳들에 거하리라.",
     "words": [
       {
         "g": "וְיָשַׁב"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:19",
-    "trans": "",
+    "trans": "그러나 숲이 내려갈 때에 우박이 내리고, 성읍이 낮음으로 낮아지리라.",
     "words": [
       {
         "g": "וּבָרַד"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah32'] = [
   },
   {
     "ref": "이사야 32:20",
-    "trans": "",
+    "trans": "복되도다 모든 물가에 씨 뿌리고, 소와 나귀의 발을 놓아 보내는 너희여.",
     "words": [
       {
         "g": "אַשְׁרֵיכֶם"

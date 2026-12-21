@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   {
     "ref": "이사야 2:1",
-    "trans": "",
+    "trans": "아모스의 아들 이사야가 유다와 예루살렘에 대하여 본 말씀.",
     "words": [
       {
         "g": "הַדָּבָר"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:2",
-    "trans": "",
+    "trans": "그리고 날들의 끝(아하리트 하야밈)에 이루어지리니, 여호와의 집의 산이 산들의 머리에 굳게 세워지고, 언덕들보다 높이 들리며, 모든 민족들이 그것으로 흘러오리라(나하루).",
     "words": [
       {
         "g": "וְהָיָה"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:3",
-    "trans": "",
+    "trans": "그리고 많은 백성들이 가서 말하리라. \"오라, 우리가 여호와의 산으로, 야곱의 하나님의 집으로 올라가자. 그가 그의 길들에서 우리를 가르치시리니, 우리가 그의 길들(오르호타우)로 걸으리라.\" 시온에서 가르침(토라)이 나오고, 예루살렘에서 여호와의 말씀이 (나오기) 때문이다.",
     "words": [
       {
         "g": "וְהָלְכוּ"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:4",
-    "trans": "",
+    "trans": "그리고 그가 민족들 사이에서 재판하시고, 많은 백성들을 판결하시리니(호키아흐), 그들이 그들의 칼들을 쳐서 보습들(이팀)로, 그들의 창들을 낫들(마즈메로트)로 만들리라. 민족이 민족을 향하여 칼을 들지 않고, 그들이 다시는 전쟁을 배우지 않으리라.",
     "words": [
       {
         "g": "וְשָׁפַט"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:5",
-    "trans": "",
+    "trans": "야곱의 집아, 오라, 그리고 우리가 여호와의 빛 안에서 걷자.",
     "words": [
       {
         "g": "בֵּית"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:6",
-    "trans": "",
+    "trans": "참으로 당신께서 당신의 백성, 야곱의 집을 버리셨으니, 그들이 동쪽에서 온 것들(점술)로 가득하고, 블레셋 사람들처럼 점쟁이들(오느님)이며, 이방인들의 아이들과 손을 치기(얏스피쿠) 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -279,7 +279,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:7",
-    "trans": "",
+    "trans": "그리고 그의 땅이 은과 금으로 가득하여 그의 보물들에 끝이 없고, 그의 땅이 말들로 가득하여 그의 병거들에 끝이 없습니다.",
     "words": [
       {
         "g": "וַתִּמָּלֵא"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:8",
-    "trans": "",
+    "trans": "그리고 그의 땅이 헛것들(엘릴림)로 가득하니, 그들이 그들의 손들의 일에, 그들의 손가락들이 만든 것에 엎드립니다.",
     "words": [
       {
         "g": "וַתִּמָּלֵא"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:9",
-    "trans": "",
+    "trans": "그리고 사람(아담)이 굽고 사람(이쉬)이 낮아지니, 그들을 들어 올리지(용서하지) 마소서.",
     "words": [
       {
         "g": "וַיִּשַּׁח"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:10",
-    "trans": "",
+    "trans": "바위 속으로 들어가고 티끌 속에 숨으라, 여호와의 두려움 앞에서, 그의 위엄(게오노)의 영광 앞에서.",
     "words": [
       {
         "g": "בּוֹא"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:11",
-    "trans": "",
+    "trans": "사람의 높은 눈은 낮아지고, 사람들의 교만(룸)은 굽혀지리니, 그날에 여호와 홀로 높이 들리시리라.",
     "words": [
       {
         "g": "עֵינֵי"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:12",
-    "trans": "",
+    "trans": "만군의 여호와께 날(욤)이 있기 때문이니, 모든 교만하고 높은 자 위에, 그리고 모든 들린 자 위에 (있어) 그가 낮아지리라,",
     "words": [
       {
         "g": "כִּי"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:13",
-    "trans": "",
+    "trans": "그리고 높이 들린 레바논의 모든 백향목들 위에, 그리고 바산의 모든 상수리나무들 위에,",
     "words": [
       {
         "g": "וְעַל"
@@ -526,7 +526,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:14",
-    "trans": "",
+    "trans": "그리고 모든 높은 산들 위에, 그리고 모든 들린 언덕들 위에,",
     "words": [
       {
         "g": "וְעַל"
@@ -551,7 +551,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:15",
-    "trans": "",
+    "trans": "그리고 모든 높은 망대 위에, 그리고 모든 견고한 성벽 위에,",
     "words": [
       {
         "g": "וְעַל"
@@ -576,7 +576,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:16",
-    "trans": "",
+    "trans": "그리고 다시스의 모든 배들 위에, 그리고 모든 탐스러운 그림들(세키요트) 위에.",
     "words": [
       {
         "g": "וְעַל"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:17",
-    "trans": "",
+    "trans": "그리고 사람의 교만이 굽혀지고 사람들의 높음이 낮아지리니, 그날에 여호와 홀로 높이 들리시리라.",
     "words": [
       {
         "g": "וְשַׁח"
@@ -641,7 +641,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:18",
-    "trans": "",
+    "trans": "그리고 헛것들은 온전히 지나가리라(야할로프).",
     "words": [
       {
         "g": "וְהָאֱלִילִים"
@@ -657,7 +657,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:19",
-    "trans": "",
+    "trans": "그리고 그들이 바위들의 굴들과 흙의 구멍들로 들어가리니, 여호와의 두려움 앞에서, 그의 위엄의 영광 앞에서, 그가 땅을 떨게 하려고(라아로츠) 일어나실 때에이다.",
     "words": [
       {
         "g": "וּבָאוּ"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:20",
-    "trans": "",
+    "trans": "그날에 사람이 그가 엎드리려고 자기를 위하여 만든 그의 은 헛것들과 그의 금 헛것들을 두더지들(하포르 페로트)과 박쥐들에게 던지리니,",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -758,7 +758,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:21",
-    "trans": "",
+    "trans": "바위들의 틈들과 바위의 갈라진 곳들로 들어가려는 것이다, 여호와의 두려움 앞에서, 그의 위엄의 영광 앞에서, 그가 땅을 떨게 하려고 일어나실 때에.",
     "words": [
       {
         "g": "לָבוֹא"
@@ -804,7 +804,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah2'] = [
   },
   {
     "ref": "이사야 2:22",
-    "trans": "",
+    "trans": "너희는 사람(아담)을 그치라(히드루), 그의 숨이 그의 코에 있으니, 그가 무엇으로 여겨지겠느냐?",
     "words": [
       {
         "g": "חִדְלוּ"
