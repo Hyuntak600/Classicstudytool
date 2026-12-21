@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms1'] = [
   {
     "ref": "시편 1:1",
-    "trans": "",
+    "trans": "복되도다(아쉬레) 그 사람이여, 악인들의 모략 안에서 걷지 않고, 죄인들의 길에 서지 않으며, 비웃는 자들의 자리에 앉지 않는 자는.",
     "words": [
       {
         "g": "אַשְׁרֵי־הָאִישׁ"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms1'] = [
   },
   {
     "ref": "시편 1:2",
-    "trans": "",
+    "trans": "오직 여호와의 가르침(토라) 안에 그의 기쁨이 있고, 그의 가르침 안에서 그가 낮과 밤에 읊조린다(예흐게).",
     "words": [
       {
         "g": "כִּי"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms1'] = [
   },
   {
     "ref": "시편 1:3",
-    "trans": "",
+    "trans": "그리고 그는 물의 시내들 곁에 심긴 나무 같으리니, 그것이 그것의 때에 그것의 열매를 내고 그것의 잎이 시들지 않는다. 그리고 그가 행하는 모든 것이 형통하리라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms1'] = [
   },
   {
     "ref": "시편 1:4",
-    "trans": "",
+    "trans": "악인들은 그렇지 않으니, 오직 바람이 날려 버리는 겨와 같다.",
     "words": [
       {
         "g": "לֹא־כֵן"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms1'] = [
   },
   {
     "ref": "시편 1:5",
-    "trans": "",
+    "trans": "그러므로 악인들은 심판 때에 일어서지 못하고, 죄인들은 의인들의 회중(아다트) 안에 (서지 못하리라).",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -188,7 +188,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms1'] = [
   },
   {
     "ref": "시편 1:6",
-    "trans": "",
+    "trans": "여호와께서 의인들의 길을 아시나, 악인들의 길은 망하리라.",
     "words": [
       {
         "g": "כִּי־יוֹדֵעַ"
