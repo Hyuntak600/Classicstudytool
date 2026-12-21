@@ -17773,6 +17773,8 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 /* 열린 칸 밑에서 선이 내려온다(칸 → ㄱ자 연결선 → 줄기). 가로 길이 --uv-f 는 칸의 위치(스크립트가 잼) */
 #view-hub .bookshelf>.lang>.lang-head::after{content:"";position:absolute;left:20px;top:100%;width:1.5px;height:13px;background:var(--uv-lapis);transform:scaleY(0);transform-origin:top;pointer-events:none}
 #view-hub .bookshelf>.lang.open>.lang-head::after{transform:scaleY(1);transition:transform .12s linear .08s}
+/* 닫힌 칸에서는 연결선을 아예 숨긴다(운영자 2026-12-21: 모든 언어 칸 아래 파란 선이 삐져나와 보임) */
+#view-hub .bookshelf>.lang:not(.open):not(.uv-closing)>.lang-head::after{visibility:hidden}
 #view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.sub-list::before,#view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.book-row::before{content:"";position:absolute;top:0;left:20px;box-sizing:content-box;width:calc(var(--uv-f,0) * 100%);height:12px;border-right:1.5px solid var(--uv-lapis);border-bottom:1.5px solid var(--uv-lapis);pointer-events:none}
 
 /* ② 갈래 = 계통도. 상자 없이 종이 위에 줄기와 가지 */
