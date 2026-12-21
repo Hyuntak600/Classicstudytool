@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   {
     "ref": "역대상 11:1",
-    "trans": "",
+    "trans": "그리고 온 이스라엘이 헤브론으로 다윗에게 모여 말하였다. \"보소서, 우리는 당신의 뼈와 당신의 살입니다.",
     "words": [
       {
         "g": "וַיִּקָּבְצוּ"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:2",
-    "trans": "",
+    "trans": "어제도 그제도, 사울이 왕이었을 때에도 이스라엘을 데리고 나가고 데리고 들어온 자는 당신이었습니다. 그리고 여호와 당신의 하나님께서 당신에게 말씀하셨습니다. '네가 나의 백성 이스라엘을 목자로 돌보고(티레에), 네가 나의 백성 이스라엘 위에 통치자(나기드)가 되리라.'\"",
     "words": [
       {
         "g": "גַּם־תְּמוֹל"
@@ -116,7 +116,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:3",
-    "trans": "",
+    "trans": "그리고 이스라엘의 모든 장로들이 헤브론으로 왕에게 왔다. 그리고 다윗이 헤브론에서 여호와 앞에서 그들과 언약을 맺었다. 그리고 그들이 사무엘의 손으로 하신 여호와의 말씀대로 다윗에게 기름을 부어 이스라엘 위에 왕으로 삼았다",
     "words": [
       {
         "g": "וַיָּבֹאוּ"
@@ -180,7 +180,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:4",
-    "trans": "",
+    "trans": "그리고 다윗과 온 이스라엘이 예루살렘, 곧 여부스로 갔다. 그리고 거기에 그 땅의 거주자들, 여부스 사람이 있었다",
     "words": [
       {
         "g": "וַיֵּלֶךְ"
@@ -217,7 +217,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:5",
-    "trans": "",
+    "trans": "그리고 여부스의 거주자들이 다윗에게 말하였다. \"너는 이리로 들어오지 못하리라.\" 그러나 다윗이 시온의 요새를 점령하였다. 그것이 다윗의 성이다",
     "words": [
       {
         "g": "וַיֹּאמְרוּ"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:6",
-    "trans": "",
+    "trans": "그리고 다윗이 말하였다. \"여부스 사람을 처음으로 치는 모든 자가 우두머리와 지휘관이 되리라.\" 그리고 스루야의 아들 요압이 처음으로 올라갔다. 그리고 그가 우두머리가 되었다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:7",
-    "trans": "",
+    "trans": "그리고 다윗이 요새에 거주하였다. 그러므로 그들이 그것을 다윗의 성이라 불렀다",
     "words": [
       {
         "g": "וַיֵּשֶׁב"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:8",
-    "trans": "",
+    "trans": "그리고 그가 사방 둘레로, 밀로에서부터 둘레까지 그 성읍을 지었다. 그리고 요압이 그 성읍의 나머지를 되살렸다(예하예)",
     "words": [
       {
         "g": "וַיִּבֶן"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:9",
-    "trans": "",
+    "trans": "그리고 다윗이 점점 커지며 갔다(바옐레크 다비드 할로크 베가돌). 그리고 만군의 여호와께서 그와 함께 계셨다",
     "words": [
       {
         "g": "וַיֵּלֶךְ"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:10",
-    "trans": "",
+    "trans": "그리고 이들은 다윗에게 속한 용사들의 우두머리들이다. 그들이 그와 함께 그의 왕국에서 온 이스라엘과 함께 힘을 내어(미트하제킴) 그를 왕으로 삼았으니, 이스라엘에 대한 여호와의 말씀대로였다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:11",
-    "trans": "",
+    "trans": "그리고 이것은 다윗에게 속한 용사들의 수이다. 학모니의 아들 야소브암, 삼십 명의 우두머리, 그가 그의 창을 삼백 명 위에 휘둘러 한 번에 죽였다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:12",
-    "trans": "",
+    "trans": "그리고 그 다음은 아호아 사람 도도의 아들 엘르아살, 그는 세 용사 가운데 있었다",
     "words": [
       {
         "g": "וְאַחֲרָיו"
@@ -531,7 +531,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:13",
-    "trans": "",
+    "trans": "그는 블레셋 사람들이 거기에서 전쟁을 위하여 모였을 때에 다윗과 함께 바스담밈에 있었다. 그리고 보리가 가득한 밭의 몫이 있었다. 그리고 백성은 블레셋 사람들 앞에서 도망하였다",
     "words": [
       {
         "g": "הוּא־הָיָה"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:14",
-    "trans": "",
+    "trans": "그리고 그들이 그 몫의 한가운데 서서 그것을 건지고 블레셋 사람들을 쳤다. 그리고 여호와께서 큰 구원으로 구원하셨다",
     "words": [
       {
         "g": "וַיִּתְיַצְּבוּ"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:15",
-    "trans": "",
+    "trans": "그리고 삼십 우두머리 중의 세 사람이 바위로 내려가 아둘람 굴로 다윗에게 갔다. 그리고 블레셋 사람들의 진이 르바임 골짜기에 진치고 있었다",
     "words": [
       {
         "g": "וַיֵּרְדוּ"
@@ -666,7 +666,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:16",
-    "trans": "",
+    "trans": "그리고 다윗은 그때에 요새에 있었고, 블레셋 사람들의 수비대는 그때에 베들레헴에 있었다",
     "words": [
       {
         "g": "וְדָוִיד"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:17",
-    "trans": "",
+    "trans": "그리고 다윗이 사모하여 말하였다. \"누가 나에게 성문 곁에 있는 베들레헴의 우물에서 물을 마시게 하랴?\"",
     "words": [
       {
         "g": "ויתאו"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:18",
-    "trans": "",
+    "trans": "그리고 그 세 사람이 블레셋 사람들의 진을 뚫고 들어가 성문 곁에 있는 베들레헴의 우물에서 물을 길어 들고 다윗에게 왔다. 그러나 다윗은 그것을 마시기를 원하지 않았고 그것을 여호와께 부어 드렸다",
     "words": [
       {
         "g": "וַיִּבְקְעוּ"
@@ -795,7 +795,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:19",
-    "trans": "",
+    "trans": "그리고 그가 말하였다. \"나의 하나님께서 나에게 멀게 하시기를, 내가 이것을 행하는 것을! 그들의 목숨을 걸고 간 이 사람들의 피를 내가 마시겠느냐? 그들이 그들의 목숨을 걸고 그것을 가져왔기 때문이다.\" 그리고 그가 그것을 마시기를 원하지 않았다. 이것들을 세 용사가 행하였다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -865,7 +865,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:20",
-    "trans": "",
+    "trans": "그리고 요압의 형제 아비새, 그가 세 사람의 우두머리였다. 그리고 그가 그의 창을 삼백 명 위에 휘둘러 죽였다. 그리고 그에게 세 사람 가운데 이름이 있었다",
     "words": [
       {
         "g": "וְאַבְשַׁי"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:21",
-    "trans": "",
+    "trans": "세 사람 가운데서 그가 둘째보다 존귀하였고 그들에게 지휘관이 되었으나, 그 세 사람에게는 미치지 못하였다",
     "words": [
       {
         "g": "מִן־הַשְּׁלוֹשָׁה"
@@ -945,7 +945,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:22",
-    "trans": "",
+    "trans": "갑스엘 출신의 많은 일을 한 용사의 아들 여호야다의 아들 브나야, 그가 모압의 아리엘 두 사람을 쳤다. 그리고 그가 눈 오는 날에 내려가 구덩이 한가운데서 사자를 쳤다",
     "words": [
       {
         "g": "בְּנָיָה"
@@ -1009,7 +1009,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:23",
-    "trans": "",
+    "trans": "그리고 그가 이집트 사람, 키가 다섯 규빗인 사람을 쳤다. 그리고 이집트 사람의 손에는 베 짜는 자들의 채 같은 창이 있었다. 그리고 그가 막대기를 가지고 그에게 내려가서 이집트 사람의 손에서 창을 빼앗아 그의 창으로 그를 죽였다",
     "words": [
       {
         "g": "וְהוּא־הִכָּה"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:24",
-    "trans": "",
+    "trans": "이것들을 여호야다의 아들 브나야가 행하였다. 그리고 그에게 세 용사 가운데 이름이 있었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1107,7 +1107,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:25",
-    "trans": "",
+    "trans": "보라, 그가 삼십 명보다 존귀하였으나 그 세 사람에게는 미치지 못하였다. 그리고 다윗이 그를 그의 경호대 위에 두었다",
     "words": [
       {
         "g": "מִן־הַשְּׁלוֹשִׁים"
@@ -1141,7 +1141,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:26",
-    "trans": "",
+    "trans": "그리고 군대의 용사들은 요압의 형제 아사헬, 베들레헴 출신 도도의 아들 엘하난,",
     "words": [
       {
         "g": "וְגִבּוֹרֵי"
@@ -1175,7 +1175,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:27",
-    "trans": "",
+    "trans": "하롤 사람 삼훗, 블론 사람 헬레스,",
     "words": [
       {
         "g": "שַׁמּוֹת"
@@ -1194,7 +1194,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:28",
-    "trans": "",
+    "trans": "드고아 사람 익게스의 아들 이라, 아나돗 사람 아비에셀,",
     "words": [
       {
         "g": "עִירָא"
@@ -1216,7 +1216,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:29",
-    "trans": "",
+    "trans": "후사 사람 십브개, 아호아 사람 일래,",
     "words": [
       {
         "g": "סִבְּכַי"
@@ -1235,7 +1235,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:30",
-    "trans": "",
+    "trans": "느도바 사람 마하래, 느도바 사람 바아나의 아들 헬렛,",
     "words": [
       {
         "g": "מַהְרַי"
@@ -1257,7 +1257,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:31",
-    "trans": "",
+    "trans": "베냐민 자손의 기브아 출신 리배의 아들 이대, 비라돈 사람 브나야,",
     "words": [
       {
         "g": "אִיתַי"
@@ -1285,7 +1285,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:32",
-    "trans": "",
+    "trans": "가아스 시내들 출신 후래, 아르바 사람 아비엘,",
     "words": [
       {
         "g": "חוּרַי"
@@ -1307,7 +1307,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:33",
-    "trans": "",
+    "trans": "바하룸 사람 아스마웻, 사알본 사람 엘리아바,",
     "words": [
       {
         "g": "עַזְמָוֶת"
@@ -1326,7 +1326,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:34",
-    "trans": "",
+    "trans": "기손 사람 하셈의 아들들, 하랄 사람 사게의 아들 요나단,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1351,7 +1351,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:35",
-    "trans": "",
+    "trans": "하랄 사람 사갈의 아들 아히암, 울의 아들 엘리발,",
     "words": [
       {
         "g": "אֲחִיאָם"
@@ -1373,7 +1373,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:36",
-    "trans": "",
+    "trans": "므게랏 사람 헤벨, 블론 사람 아히야,",
     "words": [
       {
         "g": "חֵפֶר"
@@ -1392,7 +1392,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:37",
-    "trans": "",
+    "trans": "갈멜 사람 헤스로, 에스배의 아들 나아래,",
     "words": [
       {
         "g": "חֶצְרוֹ"
@@ -1411,7 +1411,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:38",
-    "trans": "",
+    "trans": "나단의 형제 요엘, 하그리의 아들 밉할,",
     "words": [
       {
         "g": "יוֹאֵל"
@@ -1433,7 +1433,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:39",
-    "trans": "",
+    "trans": "암몬 사람 셀렉, 스루야의 아들 요압의 무기를 든 자 브에롯 사람 나하래,",
     "words": [
       {
         "g": "צֶלֶק"
@@ -1464,7 +1464,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:40",
-    "trans": "",
+    "trans": "이델 사람 이라, 이델 사람 가렙,",
     "words": [
       {
         "g": "עִירָא"
@@ -1483,7 +1483,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:41",
-    "trans": "",
+    "trans": "헷 사람 우리아, 알래의 아들 사밧,",
     "words": [
       {
         "g": "אוּרִיָּה"
@@ -1502,7 +1502,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:42",
-    "trans": "",
+    "trans": "르우벤 사람 시사의 아들 아디나, 르우벤 사람의 우두머리, 그리고 그와 함께 삼십 명,",
     "words": [
       {
         "g": "עֲדִינָא"
@@ -1530,7 +1530,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:43",
-    "trans": "",
+    "trans": "마아가의 아들 하난, 그리고 미덴 사람 요사밧,",
     "words": [
       {
         "g": "חָנָן"
@@ -1549,7 +1549,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:44",
-    "trans": "",
+    "trans": "아스드랏 사람 웃시야, 아로엘 사람 호담의 아들들 사마와 여이엘,",
     "words": [
       {
         "g": "עֻזִיָּא"
@@ -1577,7 +1577,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:45",
-    "trans": "",
+    "trans": "시므리의 아들 여디아엘과 그의 형제 디스 사람 요하,",
     "words": [
       {
         "g": "יְדִיעֲאֵל"
@@ -1599,7 +1599,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:46",
-    "trans": "",
+    "trans": "마하위 사람 엘리엘, 그리고 엘라암의 아들들 여리배와 요사위야, 그리고 모압 사람 이드마,",
     "words": [
       {
         "g": "אֱלִיאֵל"
@@ -1630,7 +1630,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA11'] = [
   },
   {
     "ref": "역대상 11:47",
-    "trans": "",
+    "trans": "엘리엘과 오벳과 므소바 사람 야아시엘이었다",
     "words": [
       {
         "g": "אֱלִיאֵל"
