@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   {
     "ref": "시편 33:1",
-    "trans": "",
+    "trans": "환호하라, 의인들아, 여호와 안에서. 곧은 자들에게 찬양(테힐라)이 어울린다(나와).",
     "words": [
       {
         "g": "רַנְּנוּ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:2",
-    "trans": "",
+    "trans": "수금으로 여호와를 찬양하고(호두), 열 줄의 비파(네벨 아소르)로 그를 노래하라.",
     "words": [
       {
         "g": "הוֹדוּ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:3",
-    "trans": "",
+    "trans": "그에게 새 노래를 부르고, 환호(테루아)와 함께 잘 연주하라.",
     "words": [
       {
         "g": "שִׁירוּ־לוֹ"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:4",
-    "trans": "",
+    "trans": "여호와의 말씀은 곧고, 그의 모든 일은 신실함(에무나) 안에 있기 때문이다.",
     "words": [
       {
         "g": "כִּי־יָשָׁר"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:5",
-    "trans": "",
+    "trans": "그는 의와 공의(체다카 우미쉬파트)를 사랑하시니, 여호와의 인애(헤세드)가 땅에 가득하다.",
     "words": [
       {
         "g": "אֹהֵב"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:6",
-    "trans": "",
+    "trans": "여호와의 말씀으로 하늘이 만들어졌고, 그의 입의 숨(루아흐)으로 그것들의 모든 군대가 (만들어졌다).",
     "words": [
       {
         "g": "בִּדְבַר"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:7",
-    "trans": "",
+    "trans": "그가 바다의 물을 무더기(네드)처럼 모으시고, 깊음들(테호모트)을 곳간들에 두신다.",
     "words": [
       {
         "g": "כֹּנֵס"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:8",
-    "trans": "",
+    "trans": "온 땅이 여호와를 경외하고, 세상(테벨)에 거하는 모든 자들이 그를 두려워하게 하라.",
     "words": [
       {
         "g": "יִירְאוּ"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:9",
-    "trans": "",
+    "trans": "그가 말씀하시니 그것이 되었고, 그가 명령하시니 그것이 섰기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:10",
-    "trans": "",
+    "trans": "여호와께서 민족들의 모략을 깨뜨리시고, 백성들의 계획들을 무너뜨리신다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:11",
-    "trans": "",
+    "trans": "여호와의 모략은 영원히 서고, 그의 마음의 계획들은 대대로 (선다).",
     "words": [
       {
         "g": "עֲצַת"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:12",
-    "trans": "",
+    "trans": "복되도다(아쉬레) 여호와를 그의 하나님으로 삼은 민족, 그가 자기를 위한 상속으로 택하신 백성은.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:13",
-    "trans": "",
+    "trans": "하늘에서 여호와께서 내려다보시니, 사람의 아들들(베네 하아담) 모두를 보신다.",
     "words": [
       {
         "g": "מִשָּׁמַיִם"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:14",
-    "trans": "",
+    "trans": "그가 거하시는 곳(메콘 쉬브토)에서 땅에 거하는 모든 자들을 살피신다,",
     "words": [
       {
         "g": "מִמְּכוֹן־שִׁבְתּוֹ"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:15",
-    "trans": "",
+    "trans": "그들의 마음을 함께 지으신 이, 그들의 모든 행위를 깨달으시는 이.",
     "words": [
       {
         "g": "הַיֹּצֵר"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:16",
-    "trans": "",
+    "trans": "군대의 많음으로 구원받는 왕이 없고, 용사가 힘의 많음으로 건짐을 받지 못한다.",
     "words": [
       {
         "g": "אֵין־הַמֶּלֶךְ"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:17",
-    "trans": "",
+    "trans": "말은 구원에 헛것(셰케르)이니, 그것의 힘의 많음으로 건지지 못한다.",
     "words": [
       {
         "g": "שֶׁקֶר"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:18",
-    "trans": "",
+    "trans": "보라, 여호와의 눈은 그를 경외하는 자들에게, 그의 인애를 기다리는 자들에게 있으니,",
     "words": [
       {
         "g": "הִנֵּה"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:19",
-    "trans": "",
+    "trans": "그들의 영혼(나프샴)을 죽음에서 건지시고, 기근 때에 그들을 살리시려는 것이다.",
     "words": [
       {
         "g": "לְהַצִּיל"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:20",
-    "trans": "",
+    "trans": "우리의 영혼(나프쉐누)이 여호와를 기다렸으니(힉카타), 그는 우리의 도움이요 우리의 방패시다.",
     "words": [
       {
         "g": "נַפְשֵׁנוּ"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:21",
-    "trans": "",
+    "trans": "그 안에서 우리의 마음이 기뻐하니, 우리가 그의 거룩한 이름을 의지하였기 때문이다.",
     "words": [
       {
         "g": "כִּי־בוֹ"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms33'] = [
   },
   {
     "ref": "시편 33:22",
-    "trans": "",
+    "trans": "당신의 인애가 우리 위에 있게 하소서, 여호와여, 우리가 당신을 바란(이할누) 대로.",
     "words": [
       {
         "g": "יְהִי־חַסְדְּךָ"
