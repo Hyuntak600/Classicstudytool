@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   {
     "ref": "욥기 33:1",
-    "trans": "",
+    "trans": "\"그러나 이제 들으라, 욥이여, 나의 말들을. 그리고 나의 모든 말들에 귀 기울이라.",
     "words": [
       {
         "g": "וְאוּלָם"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:2",
-    "trans": "",
+    "trans": "보라, 이제 내가 나의 입을 열었으니, 나의 혀가 내 입천장에서 말한다.",
     "words": [
       {
         "g": "הִנֵּה־נָא"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:3",
-    "trans": "",
+    "trans": "나의 마음의 곧음(요셰르)이 나의 말들이요, 내 입술이 아는 것을 깨끗하게 말한다.",
     "words": [
       {
         "g": "יֹשֶׁר־לִבִּי"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:4",
-    "trans": "",
+    "trans": "하나님(엘)의 영(루아흐)이 나를 만드셨고, 전능자(샤다이)의 숨이 나를 살리신다.",
     "words": [
       {
         "g": "רוּחַ־אֵל"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:5",
-    "trans": "",
+    "trans": "만일 네가 할 수 있거든 나에게 대답하라. 내 앞에 늘어놓고 서라.",
     "words": [
       {
         "g": "אִם־תּוּכַל"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:6",
-    "trans": "",
+    "trans": "보라, 나도 너처럼 하나님(엘)께 속하였으니, 나도 진흙에서 떼어 내졌다(코라츠티).",
     "words": [
       {
         "g": "הֵן־אֲנִי"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:7",
-    "trans": "",
+    "trans": "보라, 나에 대한 두려움이 너를 놀라게 하지 않고, 나의 누름(아크피)이 네 위에 무겁지 않으리라.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:8",
-    "trans": "",
+    "trans": "그러나 네가 내 귀에 말하였고, 내가 말들의 소리를 들었다.",
     "words": [
       {
         "g": "אַךְ"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:9",
-    "trans": "",
+    "trans": "'나는 깨끗하고(자크) 허물이 없으며, 나는 정결하고(호프) 나에게 죄악(아우온)이 없다.",
     "words": [
       {
         "g": "זַךְ"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:10",
-    "trans": "",
+    "trans": "보라, 그가 나를 향하여 트집(테누오트)을 찾으시고, 나를 그의 원수로 여기신다.",
     "words": [
       {
         "g": "הֵן"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:11",
-    "trans": "",
+    "trans": "그가 내 발을 차꼬에 두시고, 나의 모든 길들을 지키신다.'",
     "words": [
       {
         "g": "יָשֵׂם"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:12",
-    "trans": "",
+    "trans": "보라, 이것에서 네가 의롭지 않다, 내가 너에게 대답하리니, 하나님(엘로아흐)은 사람(에노쉬)보다 크시기 때문이다.",
     "words": [
       {
         "g": "הֶן־זֹאת"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:13",
-    "trans": "",
+    "trans": "어찌하여 네가 그를 향하여 다투느냐? 그가 그의 모든 말들에 대답하지 않으신다고.",
     "words": [
       {
         "g": "מַדּוּעַ"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:14",
-    "trans": "",
+    "trans": "하나님(엘)은 한 번 말씀하시고, 두 번 (말씀하시나) 그것을 살피지 않는다.",
     "words": [
       {
         "g": "כִּי־בְאַחַת"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:15",
-    "trans": "",
+    "trans": "꿈속에서, 밤의 환상 속에서, 깊은 잠(타르데마)이 사람들 위에 떨어질 때에, 침상 위에서 잠잘 때에,",
     "words": [
       {
         "g": "בַּחֲלוֹם"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:16",
-    "trans": "",
+    "trans": "그때에 그가 사람들의 귀를 여시고, 그들의 징계에 봉인하신다,",
     "words": [
       {
         "g": "אָז"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:17",
-    "trans": "",
+    "trans": "사람(아담)을 행위에서 돌이키시고, 사내(게베르)에게서 교만(게와)을 덮으시려고.",
     "words": [
       {
         "g": "לְהָסִיר"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:18",
-    "trans": "",
+    "trans": "그가 그의 영혼(나프쇼)을 구덩이(샤하트)에서 아끼시고, 그의 생명이 창(쉘라흐)으로 지나가지 않게 하신다.",
     "words": [
       {
         "g": "יַחְשֹׂךְ"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:19",
-    "trans": "",
+    "trans": "그리고 그는 그의 침상 위에서 고통으로 책망을 받으니, 그의 뼈들의 다툼이 끊이지 않는다.",
     "words": [
       {
         "g": "וְהוּכַח"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:20",
-    "trans": "",
+    "trans": "그리고 그의 생명이 빵을, 그의 영혼이 탐스러운 음식을 싫어하게 한다.",
     "words": [
       {
         "g": "וְזִהֲמַתּוּ"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:21",
-    "trans": "",
+    "trans": "그의 살이 보이지 않게 쇠하고, 보이지 않던 그의 뼈들이 드러난다(슈푸).",
     "words": [
       {
         "g": "יִכֶל"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:22",
-    "trans": "",
+    "trans": "그리고 그의 영혼이 구덩이에, 그의 생명이 죽이는 자들(라메미팀)에게 가까워진다.",
     "words": [
       {
         "g": "וַתִּקְרַב"
@@ -565,7 +565,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:23",
-    "trans": "",
+    "trans": "만일 그를 위하여 천 중의 하나인 사자(말아크), 해석자(멜리츠)가 있어, 사람(아담)에게 그의 곧음을 알리면,",
     "words": [
       {
         "g": "אִם־יֵשׁ"
@@ -599,7 +599,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:24",
-    "trans": "",
+    "trans": "그가 그를 불쌍히 여기시고 말씀하시기를 '그를 구덩이로 내려가는 데서 건져내라(페다에후). 내가 몸값(코페르)을 찾았다' 하시면,",
     "words": [
       {
         "g": "וַיְחֻנֶּנּוּ"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:25",
-    "trans": "",
+    "trans": "그의 살이 젊을 때보다 새로워지고(루타파쉬), 그가 그의 젊은 날들로 돌아가리라.",
     "words": [
       {
         "g": "רֻטֲפַשׁ"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:26",
-    "trans": "",
+    "trans": "그가 하나님(엘로아흐)께 기도하면 그가 그를 기뻐하시니, 그가 환호(테루아)로 그의 얼굴을 보리라. 그리고 그가 사람(에노쉬)에게 그의 의(치드카토)를 돌려주시리라.",
     "words": [
       {
         "g": "יֶעְתַּר"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:27",
-    "trans": "",
+    "trans": "그가 사람들 앞에서 노래하며 말하리라. '내가 죄를 지었고 곧은 것을 굽게 하였으나, 그것이 나에게 맞갚아지지(샤와) 않았다.",
     "words": [
       {
         "g": "יָשֹׁר"
@@ -717,7 +717,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:28",
-    "trans": "",
+    "trans": "그가 나의 영혼을 구덩이로 지나가는 데서 구속하셨으니(파다), 나의 생명이 빛을 보리라.'",
     "words": [
       {
         "g": "פָּדָה"
@@ -745,7 +745,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:29",
-    "trans": "",
+    "trans": "보라, 하나님(엘)이 이 모든 것을 사내와 함께 두 번, 세 번 행하신다,",
     "words": [
       {
         "g": "הֶן־כָּל־אֵלֶּה"
@@ -767,7 +767,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:30",
-    "trans": "",
+    "trans": "그의 영혼을 구덩이에서 돌이키시어, 생명의 빛으로 빛나게 하시려고.",
     "words": [
       {
         "g": "לְהָשִׁיב"
@@ -792,7 +792,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:31",
-    "trans": "",
+    "trans": "귀 기울이라, 욥이여, 나에게 들으라. 잠잠하라, 그러면 내가 말하리라.",
     "words": [
       {
         "g": "הַקְשֵׁב"
@@ -817,7 +817,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:32",
-    "trans": "",
+    "trans": "만일 말이 있거든 나에게 대답하라. 말하라, 내가 너를 의롭다 하기를 원하기 때문이다.",
     "words": [
       {
         "g": "אִם־יֵשׁ־מִלִּין"
@@ -839,7 +839,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob33'] = [
   },
   {
     "ref": "욥기 33:33",
-    "trans": "",
+    "trans": "만일 없거든, 너는 나에게 들으라. 잠잠하라, 그러면 내가 너에게 지혜를 가르치리라(아알레프카).\"",
     "words": [
       {
         "g": "אִם־אַיִן"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   {
     "ref": "욥기 32:1",
-    "trans": "",
+    "trans": "그리고 이 세 사람이 욥에게 대답하기를 그쳤으니, 그가 그의 눈에 의로웠기 때문이다",
     "words": [
       {
         "g": "וַיִּשְׁבְּתוּ"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:2",
-    "trans": "",
+    "trans": "그리고 람 가족에 속한 부스 사람 바라겔의 아들 엘리후의 코(진노)가 불타올랐다. 욥에게 그의 코(진노)가 불타올랐으니, 그가 하나님(엘로힘)보다 그 자신을 의롭다 하였기 때문이다",
     "words": [
       {
         "g": "וַיִּחַר"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:3",
-    "trans": "",
+    "trans": "그리고 그의 세 친구에게 그의 코(진노)가 불타올랐으니, 그들이 대답을 찾지 못하였는데도 욥을 악하다 하였기 때문이다",
     "words": [
       {
         "g": "וּבִשְׁלֹשֶׁת"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:4",
-    "trans": "",
+    "trans": "그리고 엘리후는 욥이 말하는 동안 기다렸으니, 그들이 그보다 날이 많은 자들이었기 때문이다",
     "words": [
       {
         "g": "וֶאֱלִיהוּ"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:5",
-    "trans": "",
+    "trans": "그리고 엘리후가 그 세 사람의 입에 대답이 없는 것을 보았다. 그리고 그의 코(진노)가 불타올랐다",
     "words": [
       {
         "g": "וַיַּרְא"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:6",
-    "trans": "",
+    "trans": "그리고 부스 사람 바라겔의 아들 엘리후가 대답하여 말하였다. \"나는 날들이 적고 너희는 늙었으니, 그러므로 내가 두려워하고(자할티) 나의 지식을 너희에게 알리기를 무서워하였다.",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:7",
-    "trans": "",
+    "trans": "내가 말하기를 '날들이 말하고, 해들의 많음이 지혜를 알리리라' 하였다.",
     "words": [
       {
         "g": "אָמַרְתִּי"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:8",
-    "trans": "",
+    "trans": "그러나 참으로 그것은 사람(에노쉬) 안에 있는 영(루아흐)이요, 전능자(샤다이)의 숨(니쉬마트)이 그들을 깨닫게 한다.",
     "words": [
       {
         "g": "אָכֵן"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:9",
-    "trans": "",
+    "trans": "많은 자들(라빔)이 지혜로운 것이 아니요, 늙은 자들이 공의(미쉬파트)를 깨닫는 것이 아니다.",
     "words": [
       {
         "g": "לֹא־רַבִּים"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:10",
-    "trans": "",
+    "trans": "그러므로 내가 말한다. '나에게 들으라, 나도 나의 지식을 알리리라.'",
     "words": [
       {
         "g": "לָכֵן"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:11",
-    "trans": "",
+    "trans": "보라, 내가 너희의 말들을 기다렸고, 너희가 말들을 찾을 때까지 너희의 깨달음들(테부노테켐)에 귀 기울였다.",
     "words": [
       {
         "g": "הֵן"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:12",
-    "trans": "",
+    "trans": "그리고 너희에게 내가 주의하였으나, 보라, 욥을 판결하는 자(모키아흐), 그의 말들에 대답하는 자가 너희 중에 없었다.",
     "words": [
       {
         "g": "וְעָדֵיכֶם"
@@ -408,7 +408,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:13",
-    "trans": "",
+    "trans": "너희가 말하지 못하게 하라. '우리가 지혜를 찾았으니, 하나님(엘)이 그를 내치시고 사람(이쉬)이 아니다.'",
     "words": [
       {
         "g": "פֶּן־תֹּאמְרוּ"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:14",
-    "trans": "",
+    "trans": "그가 나를 향하여 말들을 늘어놓지 않았으니, 너희의 말들로 내가 그에게 대답하지 않으리라.",
     "words": [
       {
         "g": "וְלֹא־עָרַךְ"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:15",
-    "trans": "",
+    "trans": "그들이 놀라서 다시 대답하지 않으니, 말들이 그들에게서 떠났다.",
     "words": [
       {
         "g": "חַתּוּ"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:16",
-    "trans": "",
+    "trans": "그리고 내가 기다렸으니, 그들이 말하지 않고, 그들이 서서 다시 대답하지 않기 때문이다.",
     "words": [
       {
         "g": "וְהוֹחַלְתִּי"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:17",
-    "trans": "",
+    "trans": "나도 나의 몫을 대답하리니, 나도 나의 지식을 알리리라.",
     "words": [
       {
         "g": "אַעֲנֶה"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:18",
-    "trans": "",
+    "trans": "내가 말들로 가득하고, 내 배 속의 영(루아흐)이 나를 재촉하기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:19",
-    "trans": "",
+    "trans": "보라, 나의 배는 열리지 않은 포도주 같으니, 새 가죽부대들처럼 터지려 한다.",
     "words": [
       {
         "g": "הִנֵּה־בִטְנִי"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:20",
-    "trans": "",
+    "trans": "내가 말하리니 숨이 트이리라(웨이레와흐 리). 내가 내 입술을 열고 대답하리라.",
     "words": [
       {
         "g": "אֲדַבְּרָה"
@@ -608,7 +608,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:21",
-    "trans": "",
+    "trans": "이제 내가 어떤 사람(이쉬)의 얼굴도 들어 주지 않고, 사람(아담)에게 아첨하지(아카네) 않으리라.",
     "words": [
       {
         "g": "אַל־נָא"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob32'] = [
   },
   {
     "ref": "욥기 32:22",
-    "trans": "",
+    "trans": "나는 아첨할 줄 알지 못하니, 그렇지 않으면 나를 만드신 이가 잠깐 사이에 나를 들어 올리시리라(데려가시리라).\"",
     "words": [
       {
         "g": "כִּי"
