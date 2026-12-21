@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   {
     "ref": "고린도전서 15:1",
-    "trans": "",
+    "trans": "그런데 형제들아, 내가 너희에게 전한(유엥겔리사멘) 복음을 너희에게 알게 한다(그노리조). 너희가 그것을 받았고(파렐라베테), 그 안에 서 있으며(헤스테카테)",
     "words": [
       {
         "g": "Γνωρίζω"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:2",
-    "trans": "",
+    "trans": "그것을 통하여 너희가 구원을 받는다. 곧 내가 어떤 말로 너희에게 복음을 전하였는지 너희가 굳게 붙들고 있다면 그러하니, 너희가 헛되이(에이케) 믿은 것이 아니라면 그러하다",
     "words": [
       {
         "g": "δι᾽"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:3",
-    "trans": "",
+    "trans": "이는 내가 받은 것을 가장 중요한 것으로(엔 프로토이스) 너희에게 넘겨주었기(파레도카) 때문이니, 곧 그리스도께서 성경들을 따라 우리 죄들을 위하여 죽으셨고",
     "words": [
       {
         "g": "Παρέδωκα"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:4",
-    "trans": "",
+    "trans": "장사되셨고(에타페), 성경들을 따라 사흘째 날에 일으켜지셨으며(에게게르타이)",
     "words": [
       {
         "g": "καὶ"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:5",
-    "trans": "",
+    "trans": "게바에게 보이셨고(오프테), 그다음에 열두 제자에게 (보이셨다는 것이다)",
     "words": [
       {
         "g": "καὶ"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:6",
-    "trans": "",
+    "trans": "그 후에 오백 명이 넘는 형제들에게 한꺼번에(에파팍스) 보이셨으니, 그들 가운데 대부분은 지금까지 남아 있고 어떤 이들은 잠들었다(에코이메테산)",
     "words": [
       {
         "g": "ἔπειτα"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:7",
-    "trans": "",
+    "trans": "그 후에 야고보에게 보이셨고, 그다음에 모든 사도에게 (보이셨다)",
     "words": [
       {
         "g": "ἔπειτα"
@@ -329,7 +329,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:8",
-    "trans": "",
+    "trans": "그리고 모든 사람 가운데 맨 나중에, 달이 차지 못하여 난 자(엑트로마) 같은 나에게도 보이셨다",
     "words": [
       {
         "g": "ἔσχατον"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:9",
-    "trans": "",
+    "trans": "이는 나는 사도들 가운데 가장 작은 자요, 하나님의 교회를 박해하였으므로 사도라 불리기에 합당하지(히카노스) 않은 자이기 때문이다",
     "words": [
       {
         "g": "Ἐγὼ"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:10",
-    "trans": "",
+    "trans": "그러나 하나님의 은혜로 내가 지금의 나(호 에이미)가 되었으니, 나에게 주신 그의 은혜가 헛되지(케네) 않았다. 오히려 내가 그들 모두보다 더 많이 수고하였으나(에코피아사), 내가 아니요 나와 함께 있는 하나님의 은혜이다",
     "words": [
       {
         "g": "χάριτι"
@@ -527,7 +527,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:11",
-    "trans": "",
+    "trans": "그러므로 나든지 그들이든지 우리가 이같이 전파하고, 너희도 이같이 믿었다",
     "words": [
       {
         "g": "εἴτε"
@@ -564,7 +564,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:12",
-    "trans": "",
+    "trans": "그런데 그리스도께서 죽은 자들 가운데서 일으켜지셨다고 전파되는데, 너희 가운데 어떤 자들은 어찌하여 죽은 자들의 부활(아나스타시스)이 없다고 말하느냐?",
     "words": [
       {
         "g": "Εἰ"
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:13",
-    "trans": "",
+    "trans": "그런데 만일 죽은 자들의 부활이 없으면 그리스도께서도 일으켜지지 않으셨을 것이다",
     "words": [
       {
         "g": "εἰ"
@@ -659,7 +659,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:14",
-    "trans": "",
+    "trans": "그런데 만일 그리스도께서 일으켜지지 않으셨으면, 우리의 전파함(케뤼그마)도 헛되고(케논) 너희의 믿음도 헛되다",
     "words": [
       {
         "g": "εἰ"
@@ -714,7 +714,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:15",
-    "trans": "",
+    "trans": "그리고 우리가 하나님의 거짓 증인들(프슈도마르튀레스)로 드러나기도 하리니, 이는 우리가 하나님께서 그리스도를 일으키셨다고 하나님을 거슬러 증언하였기 때문이다. 만일 정말로 죽은 자들이 일으켜지지 않는다면, 그는 그를 일으키지 않으셨을 것이다",
     "words": [
       {
         "g": "εὑρισκόμεθα"
@@ -790,7 +790,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:16",
-    "trans": "",
+    "trans": "이는 만일 죽은 자들이 일으켜지지 않는다면 그리스도께서도 일으켜지지 않으셨을 것이기 때문이다",
     "words": [
       {
         "g": "Εἰ"
@@ -821,7 +821,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:17",
-    "trans": "",
+    "trans": "그런데 만일 그리스도께서 일으켜지지 않으셨으면 너희의 믿음은 헛되고(마타이아) 너희가 아직 너희 죄들 가운데 있을 것이요",
     "words": [
       {
         "g": "εἰ"
@@ -873,7 +873,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:18",
-    "trans": "",
+    "trans": "그러면 그리스도 안에서 잠든 자들도 멸망하였을 것이다",
     "words": [
       {
         "g": "ἄρα"
@@ -901,7 +901,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:19",
-    "trans": "",
+    "trans": "만일 우리가 이 생명 안에서만 그리스도 안에서 소망을 두어 온 자들이라면, 우리는 모든 사람 가운데 가장 불쌍한 자들(엘레에이노테로이)이다",
     "words": [
       {
         "g": "εἰ"
@@ -950,7 +950,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:20",
-    "trans": "",
+    "trans": "그러나 이제 그리스도께서 죽은 자들 가운데서 일으켜지셔서 잠든 자들의 첫 열매(아파르케)가 되셨다",
     "words": [
       {
         "g": "Νυνὶ"
@@ -984,7 +984,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:21",
-    "trans": "",
+    "trans": "이는 죽음이 사람을 통하여 왔으므로 죽은 자들의 부활도 사람을 통하여 오기 때문이다",
     "words": [
       {
         "g": "ἐπειδὴ"
@@ -1021,7 +1021,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:22",
-    "trans": "",
+    "trans": "이는 아담 안에서 모든 사람이 죽는 것같이, 그와 같이 그리스도 안에서 모든 사람이 살게 되리라(조오포이에테손타이)는 것이다",
     "words": [
       {
         "g": "ὥσπερ"
@@ -1070,7 +1070,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:23",
-    "trans": "",
+    "trans": "그러나 각각 자기 차례(타그마)대로이니, 첫 열매는 그리스도시요, 그다음은 그의 오심(파루시아) 때에 그리스도에게 속한 자들이요",
     "words": [
       {
         "g": "Ἕκαστος"
@@ -1125,7 +1125,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:24",
-    "trans": "",
+    "trans": "그다음은 끝(텔로스)이니, 그가 모든 통치(아르케)와 모든 권세와 능력을 폐하시고(카타르게세) 나라를 하나님 아버지께 넘겨드릴(파라디도) 때이다",
     "words": [
       {
         "g": "εἶτα"
@@ -1192,7 +1192,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:25",
-    "trans": "",
+    "trans": "이는 그가 모든 원수를 그의 발아래에 두실 때까지 반드시 왕 노릇 하셔야 하기 때문이다",
     "words": [
       {
         "g": "δεῖ"
@@ -1241,7 +1241,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:26",
-    "trans": "",
+    "trans": "맨 나중에 폐하여지는 원수는 죽음이다",
     "words": [
       {
         "g": "ἔσχατος"
@@ -1263,7 +1263,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:27",
-    "trans": "",
+    "trans": "이는 \"그가 모든 것을 그의 발아래에 복종시키셨다(휘페탁센)\" 하였기 때문이다. 그런데 모든 것이 복종되었다고 말씀하실 때에, 모든 것을 그에게 복종시키신 이는 그 가운데서 제외된(엑토스) 것이 분명하다(델론)",
     "words": [
       {
         "g": "Πάντα"
@@ -1333,7 +1333,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:28",
-    "trans": "",
+    "trans": "그런데 모든 것이 그에게 복종하게 될 때에는 아들 자신도 모든 것을 자기에게 복종시키신 이에게 복종하시리니, 이는 하나님께서 모든 것 안에서 모든 것이 되시게 하려는 것이다",
     "words": [
       {
         "g": "ὅταν"
@@ -1415,7 +1415,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:29",
-    "trans": "",
+    "trans": "그렇지 않으면 죽은 자들을 위하여 세례를 받는 자들은 무엇을 하겠느냐? 만일 죽은 자들이 전혀 일으켜지지 않는다면, 어찌하여 그들을 위하여 세례를 받느냐?",
     "words": [
       {
         "g": "Ἐπεὶ"
@@ -1476,7 +1476,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:30",
-    "trans": "",
+    "trans": "그리고 어찌하여 우리도 매 시각 위험을 무릅쓰느냐(킨뒤뉴오멘)?",
     "words": [
       {
         "g": "τί"
@@ -1501,7 +1501,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:31",
-    "trans": "",
+    "trans": "형제들아, 내가 우리 주 그리스도 예수 안에서 가지고 있는 너희에 대한 자랑을 두고 맹세한다(네). 나는 날마다 죽는다",
     "words": [
       {
         "g": "καθ᾽"
@@ -1556,7 +1556,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:32",
-    "trans": "",
+    "trans": "만일 내가 사람을 따라 에베소에서 맹수와 싸웠다면(에테리오마케사), 나에게 무슨 유익(오펠로스)이 있느냐? 만일 죽은 자들이 일으켜지지 않는다면 \"우리가 먹고 마시자. 이는 내일 우리가 죽을 것이기 때문이다\"",
     "words": [
       {
         "g": "εἰ"
@@ -1623,7 +1623,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:33",
-    "trans": "",
+    "trans": "미혹되지 말라. \"나쁜 사귐(호밀리아이 카카이)은 좋은 습관(에테 크레스타)을 더럽힌다(프테이루신)\"",
     "words": [
       {
         "g": "Μὴ"
@@ -1651,7 +1651,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:34",
-    "trans": "",
+    "trans": "정신을 바로 차리고(엑넵사테 디카이오스) 죄를 짓지 말라. 이는 어떤 자들은 하나님을 알지 못함(아그노시아)을 가지고 있기 때문이다. 내가 너희를 부끄럽게 하려고 말한다",
     "words": [
       {
         "g": "ἐκνήψατε"
@@ -1700,7 +1700,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:35",
-    "trans": "",
+    "trans": "그러나 누가 말하리라. \"죽은 자들이 어떻게 일으켜지며, 어떤 몸으로 오느냐?\"",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -1740,7 +1740,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:36",
-    "trans": "",
+    "trans": "어리석은 자(아프론)여, 네가 뿌리는 것은 죽지 않으면 살아나지 못한다",
     "words": [
       {
         "g": "ἄφρων,"
@@ -1774,7 +1774,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:37",
-    "trans": "",
+    "trans": "그리고 네가 뿌리는 것은 장차 생겨날 몸을 뿌리는 것이 아니요, 오히려 아마도 밀이나 다른 어떤 것의 맨 알갱이(귐노스 콕코스)를 뿌리는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -1838,7 +1838,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:38",
-    "trans": "",
+    "trans": "그러나 하나님께서 그가 원하신 대로 그것에게 몸을 주시되, 씨들 각각에게 자기 몸을 주신다",
     "words": [
       {
         "g": "ὁ"
@@ -1887,7 +1887,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:39",
-    "trans": "",
+    "trans": "모든 육체가 같은 육체가 아니니, 사람들의 것이 다르고, 짐승들(크테네)의 육체가 다르고, 새들(프테나)의 육체가 다르고, 물고기들의 것이 다르다",
     "words": [
       {
         "g": "Οὐ"
@@ -1957,7 +1957,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:40",
-    "trans": "",
+    "trans": "하늘에 속한 몸들(에푸라니아)도 있고 땅에 속한 몸들(에피게이아)도 있으나, 하늘에 속한 것들의 영광이 다르고 땅에 속한 것들의 영광이 다르다",
     "words": [
       {
         "g": "καὶ"
@@ -2018,7 +2018,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:41",
-    "trans": "",
+    "trans": "해의 영광이 다르고 달의 영광이 다르고 별들의 영광이 다르니, 이는 별이 별과 영광에서 다르기(디아페레이) 때문이다",
     "words": [
       {
         "g": "ἄλλη"
@@ -2076,7 +2076,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:42",
-    "trans": "",
+    "trans": "죽은 자들의 부활도 이와 같다. 썩음(프토라) 가운데 뿌려지고 썩지 않음(아프타르시아) 가운데 일으켜지며",
     "words": [
       {
         "g": "Οὕτως"
@@ -2119,7 +2119,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:43",
-    "trans": "",
+    "trans": "부끄러움(아티미아) 가운데 뿌려지고 영광 가운데 일으켜지며, 약함 가운데 뿌려지고 능력 가운데 일으켜지며",
     "words": [
       {
         "g": "σπείρεται"
@@ -2162,7 +2162,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:44",
-    "trans": "",
+    "trans": "혼에 속한 몸(소마 프쉬키콘)으로 뿌려지고 영에 속한 몸(소마 프뉴마티콘)으로 일으켜진다. 혼에 속한 몸이 있으면 영에 속한 몸도 있다",
     "words": [
       {
         "g": "σπείρεται"
@@ -2208,7 +2208,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:45",
-    "trans": "",
+    "trans": "이와 같이 또한 기록되었으니 \"첫 사람 아담은 살아 있는 혼(프쉬케 조사)이 되었다\" 하였고, 마지막 아담은 살려 주는 영(프뉴마 조오포이운)이 되셨다",
     "words": [
       {
         "g": "οὕτως"
@@ -2266,7 +2266,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:46",
-    "trans": "",
+    "trans": "그러나 영에 속한 것이 먼저가 아니요 혼에 속한 것이 먼저요, 그다음에 영에 속한 것이다",
     "words": [
       {
         "g": "Ἀλλ᾽"
@@ -2306,7 +2306,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:47",
-    "trans": "",
+    "trans": "첫 사람은 땅에서 나서 흙에 속한 자(코이코스)요, 둘째 사람은 하늘에서 나셨다",
     "words": [
       {
         "g": "ὁ"
@@ -2346,7 +2346,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:48",
-    "trans": "",
+    "trans": "흙에 속한 자가 그러하니 흙에 속한 자들도 그러하고, 하늘에 속한 이가 그러하시니 하늘에 속한 자들도 그러하다",
     "words": [
       {
         "g": "οἷος"
@@ -2398,7 +2398,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:49",
-    "trans": "",
+    "trans": "그리고 우리가 흙에 속한 자의 형상을 입은(에포레사멘) 것같이 하늘에 속한 이의 형상도 입으리라",
     "words": [
       {
         "g": "καὶ"
@@ -2444,7 +2444,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:50",
-    "trans": "",
+    "trans": "그런데 형제들아, 내가 이것을 말한다. 살과 피는 하나님의 나라를 상속받을 수 없고, 썩음도 썩지 않음을 상속받지 못한다",
     "words": [
       {
         "g": "Τοῦτο"
@@ -2508,7 +2508,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:51",
-    "trans": "",
+    "trans": "보라, 내가 너희에게 비밀을 말한다. 우리가 다 잠들지 않을 것이나 다 변화되리라(알라게소메타)",
     "words": [
       {
         "g": "Ἰδοὺ"
@@ -2545,7 +2545,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:52",
-    "trans": "",
+    "trans": "순식간에(엔 아토모), 눈 깜빡할 사이에(엔 리페 옵탈무), 마지막 나팔(에스카테 살핑크스) 때에 (그러하리라). 이는 나팔이 울리면 죽은 자들이 썩지 않을 자들로 일으켜지고, 우리도 변화될 것이기 때문이다",
     "words": [
       {
         "g": "ἐν"
@@ -2609,7 +2609,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:53",
-    "trans": "",
+    "trans": "이는 이 썩을 것이 반드시 썩지 않음을 입고, 이 죽을 것(트네톤)이 죽지 않음(아타나시아)을 입어야 하기 때문이다",
     "words": [
       {
         "g": "δεῖ"
@@ -2655,7 +2655,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:54",
-    "trans": "",
+    "trans": "그런데 이 썩을 것이 썩지 않음을 입고 이 죽을 것이 죽지 않음을 입을 때에는, 기록된 말씀이 이루어지리라. \"죽음이 삼켜져(카테포테) 승리(니코스)에 이르렀다\"",
     "words": [
       {
         "g": "Ὅταν"
@@ -2734,7 +2734,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:55",
-    "trans": "",
+    "trans": "\"죽음아, 너의 승리가 어디 있느냐? 죽음아, 너의 쏘는 침(켄트론)이 어디 있느냐?\"",
     "words": [
       {
         "g": "Ποῦ"
@@ -2771,7 +2771,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:56",
-    "trans": "",
+    "trans": "그런데 죽음의 쏘는 침은 죄요, 죄의 능력은 율법이다",
     "words": [
       {
         "g": "Τὸ"
@@ -2820,7 +2820,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:57",
-    "trans": "",
+    "trans": "그러나 우리 주 예수 그리스도를 통하여 우리에게 승리를 주시는 하나님께 감사한다",
     "words": [
       {
         "g": "τῷ"
@@ -2872,7 +2872,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA15'] = [
   },
   {
     "ref": "고린도전서 15:58",
-    "trans": "",
+    "trans": "그러므로 나의 사랑하는 형제들아, 굳건하며(헤드라이오이) 흔들리지 말고(아메타키네토이), 항상 주의 일에 넘치는 자들이 되라. 이는 너희의 수고가 주 안에서 헛되지 않은 줄을 너희가 알기 때문이다",
     "words": [
       {
         "g": "Ὥστε,"

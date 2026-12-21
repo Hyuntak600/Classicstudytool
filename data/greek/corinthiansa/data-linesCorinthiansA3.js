@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   {
     "ref": "고린도전서 3:1",
-    "trans": "",
+    "trans": "그리고 형제들아, 내가 너희에게 영적인 자들(프뉴마티코이)에게 하듯이 말할 수 없었고, 육적인 자들(사르키노이)에게, 그리스도 안에서 어린아이들(네피오이)에게 하듯이 (말하였다)",
     "words": [
       {
         "g": "Κἀγώ,"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:2",
-    "trans": "",
+    "trans": "내가 너희에게 젖(갈라)을 마시게 하였고 단단한 음식(브로마)을 주지 않았으니, 이는 너희가 아직 감당할 수 없었기 때문이다. 아니, 지금도 아직 감당할 수 없다",
     "words": [
       {
         "g": "γάλα"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:3",
-    "trans": "",
+    "trans": "이는 너희가 아직 육적이기(사르키코이) 때문이다. 이는 너희 가운데 시기(젤로스)와 다툼(에리스)이 있으니, 너희가 육적이요 사람을 따라 걷는 것이 아니냐?",
     "words": [
       {
         "g": "ἔτι"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:4",
-    "trans": "",
+    "trans": "이는 어떤 사람은 \"나는 바울에게 속하였다\" 하고, 다른 사람은 \"나는 아볼로에게\" 하고 말할 때에, 너희가 (보통) 사람들이 아니냐?",
     "words": [
       {
         "g": "ὅταν"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:5",
-    "trans": "",
+    "trans": "그러면 아볼로는 무엇이냐? 바울은 무엇이냐? 너희가 그들을 통하여 믿게 된 일꾼들(디아코노이)이요, 각 사람에게 주께서 주신 대로 (일한 자들)이다",
     "words": [
       {
         "g": "Τί"
@@ -276,7 +276,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:6",
-    "trans": "",
+    "trans": "나는 심었고(에퓌튜사), 아볼로는 물을 주었으나(에포티센), 하나님께서 자라게 하셨다(에욱사넨)",
     "words": [
       {
         "g": "ἐγὼ"
@@ -307,7 +307,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:7",
-    "trans": "",
+    "trans": "그러므로 심는 자도 아무것도 아니요 물 주는 자도 아니요, 오직 자라게 하시는 하나님이시다",
     "words": [
       {
         "g": "ὥστε"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:8",
-    "trans": "",
+    "trans": "그런데 심는 자와 물 주는 자는 하나이나, 각각 자기의 수고(코포스)를 따라 자기의 삯(미스토스)을 받으리라",
     "words": [
       {
         "g": "ὁ"
@@ -414,7 +414,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:9",
-    "trans": "",
+    "trans": "이는 우리는 하나님의 동역자들(쉬네르고이)이요, 너희는 하나님의 밭(게오르기온)이요 하나님의 건물(오이코도메)이기 때문이다",
     "words": [
       {
         "g": "Θεοῦ"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:10",
-    "trans": "",
+    "trans": "나에게 주어진 하나님의 은혜를 따라 내가 지혜로운 건축자(아르키텍톤)처럼 터(테멜리오스)를 놓았고, 다른 사람이 그 위에 세운다(에포이코도메이). 그러나 각 사람은 어떻게 그 위에 세우는지 조심하라(블레페토)",
     "words": [
       {
         "g": "Κατὰ"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:11",
-    "trans": "",
+    "trans": "이는 아무도 이미 놓인 것, 곧 예수 그리스도 외에 다른 터를 놓을 수 없기 때문이다",
     "words": [
       {
         "g": "θεμέλιον"
@@ -564,7 +564,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:12",
-    "trans": "",
+    "trans": "그런데 만일 누가 이 터 위에 금, 은, 귀한 돌들, 나무들, 풀(코르토스), 짚(칼라메)으로 세우면",
     "words": [
       {
         "g": "Εἰ"
@@ -613,7 +613,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:13",
-    "trans": "",
+    "trans": "각 사람의 일(에르곤)이 드러나리니(파네론), 그 날(헤메라)이 그것을 밝히리라(델로세이). 이는 그것이 불로 나타나기(아포칼륍테타이) 때문이다. 그리고 각 사람의 일이 어떠한지 불 자체가 시험하리라(도키마세이)",
     "words": [
       {
         "g": "ἑκάστου"
@@ -689,7 +689,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:14",
-    "trans": "",
+    "trans": "만일 누가 세운 일이 남아 있으면(메네이) 그는 삯을 받을 것이요",
     "words": [
       {
         "g": "εἴ"
@@ -723,7 +723,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:15",
-    "trans": "",
+    "trans": "만일 누구의 일이 불타 버리면(카타카에세타이) 그는 손해를 받으리라(제미오테세타이). 그러나 그 자신은 구원을 받되, 불을 통과한 것처럼 그리하리라",
     "words": [
       {
         "g": "εἴ"
@@ -772,7 +772,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:16",
-    "trans": "",
+    "trans": "너희는 너희가 하나님의 성전(나오스)이요 하나님의 영이 너희 안에 거하시는 줄을 알지 못하느냐?",
     "words": [
       {
         "g": "Οὐκ"
@@ -821,7 +821,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:17",
-    "trans": "",
+    "trans": "만일 누가 하나님의 성전을 더럽히면(프테이레이), 하나님께서 그를 멸하시리라(프테레이). 이는 하나님의 성전은 거룩하기 때문이니, 너희가 곧 그 성전이다",
     "words": [
       {
         "g": "εἴ"
@@ -891,7 +891,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:18",
-    "trans": "",
+    "trans": "아무도 자기를 속이지(엑사파타토) 말라. 만일 너희 가운데 누가 이 세대에서 자기가 지혜롭다고 생각하거든(도케이), 지혜롭게 되기 위하여 어리석은 자가 되라",
     "words": [
       {
         "g": "Μηδεὶς"
@@ -955,7 +955,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:19",
-    "trans": "",
+    "trans": "이는 이 세상의 지혜가 하나님께는 어리석음이기 때문이다. 이는 \"그는 지혜로운 자들을 그들의 간교함(파누르기아) 안에서 붙잡으시는(드랏소메노스) 이시다\" 하고 기록되었고",
     "words": [
       {
         "g": "ἡ"
@@ -1025,7 +1025,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:20",
-    "trans": "",
+    "trans": "또 \"주께서 지혜로운 자들의 생각들(디알로기스모이)이 헛된(마타이오이) 줄을 아신다\" 하였기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -1065,7 +1065,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:21",
-    "trans": "",
+    "trans": "그러므로 아무도 사람들을 두고 자랑하지 말라. 이는 모든 것이 너희의 것이기 때문이니",
     "words": [
       {
         "g": "Ὥστε"
@@ -1099,7 +1099,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:22",
-    "trans": "",
+    "trans": "바울이든 아볼로든 게바든, 세상이든 생명이든 죽음이든, 현재 있는 것들이든 장차 올 것들이든, 모든 것이 너희의 것이요",
     "words": [
       {
         "g": "εἴτε"
@@ -1160,7 +1160,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA3'] = [
   },
   {
     "ref": "고린도전서 3:23",
-    "trans": "",
+    "trans": "너희는 그리스도의 것이요, 그리스도는 하나님의 것이다",
     "words": [
       {
         "g": "ὑμεῖς"

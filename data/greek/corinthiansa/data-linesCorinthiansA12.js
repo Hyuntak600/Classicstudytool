@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   {
     "ref": "고린도전서 12:1",
-    "trans": "",
+    "trans": "그런데 형제들아, 영적인 것들(프뉴마티카)에 관하여 나는 너희가 알지 못하기를 원하지 않는다",
     "words": [
       {
         "g": "Περὶ"
@@ -38,7 +38,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:2",
-    "trans": "",
+    "trans": "너희가 이방인들이었을 때에 말 못하는(아포나) 우상들에게로, 끌려가는 대로 끌려갔던(아파고메노이) 줄을 너희가 안다",
     "words": [
       {
         "g": "Οἴδατε"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:3",
-    "trans": "",
+    "trans": "그러므로 내가 너희에게 알게 한다. 하나님의 영 안에서 말하는 자는 아무도 \"예수는 저주받은 자(아나테마)다\" 하고 말하지 않으며, 성령 안에서가 아니면 아무도 \"예수는 주(퀴리오스)시다\" 하고 말할 수 없다",
     "words": [
       {
         "g": "διὸ"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:4",
-    "trans": "",
+    "trans": "그런데 은사들(카리스마타)은 여러 가지(디아이레세이스)이나 성령은 같으시고",
     "words": [
       {
         "g": "Διαιρέσεις"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:5",
-    "trans": "",
+    "trans": "섬김들(디아코니아이)도 여러 가지이나 주는 같으시고",
     "words": [
       {
         "g": "καὶ"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:6",
-    "trans": "",
+    "trans": "역사들(에네르게마타)도 여러 가지이나, 모든 사람 안에서 모든 것을 이루시는(에네르곤) 하나님은 같으시다",
     "words": [
       {
         "g": "καὶ"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:7",
-    "trans": "",
+    "trans": "그런데 각 사람에게 성령의 나타나심(파네로시스)이 주어지는 것은 유익(쉼페론)을 위함이다",
     "words": [
       {
         "g": "Ἑκάστῳ"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:8",
-    "trans": "",
+    "trans": "이는 어떤 사람에게는 성령을 통하여 지혜의 말씀이 주어지고, 다른 사람에게는 같은 성령을 따라 지식의 말씀이 (주어지고)",
     "words": [
       {
         "g": "ᾧ"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:9",
-    "trans": "",
+    "trans": "다른 사람에게는 같은 성령 안에서 믿음이, 다른 사람에게는 한 성령 안에서 병 고치는(이아마타) 은사들이",
     "words": [
       {
         "g": "ἑτέρῳ"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:10",
-    "trans": "",
+    "trans": "다른 사람에게는 능력들을 행함(에네르게마타 뒤나메온)이, 다른 사람에게는 예언이, 다른 사람에게는 영들을 분별함(디아크리세이스)이, 다른 사람에게는 여러 종류의 방언들(게네 글로쏜)이, 다른 사람에게는 방언들의 통역(헤르메네이아)이 (주어지기) 때문이다",
     "words": [
       {
         "g": "ἄλλῳ"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:11",
-    "trans": "",
+    "trans": "그런데 이 모든 것은 하나요 같은 성령이 이루시는 것이니, 그가 원하시는 대로 각 사람에게 따로 나누어 주신다(디아이룬)",
     "words": [
       {
         "g": "πάντα"
@@ -531,7 +531,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:12",
-    "trans": "",
+    "trans": "이는 몸이 하나이나 많은 지체를 가지고 있고, 몸의 모든 지체가 많으나 한 몸인 것같이, 그리스도도 그러하시기 때문이다",
     "words": [
       {
         "g": "Καθάπερ"
@@ -613,7 +613,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:13",
-    "trans": "",
+    "trans": "이는 우리가 유대인이든 헬라인이든 종이든 자유인이든 다 한 성령 안에서 한 몸 안으로 세례를 받았고, 다 한 성령을 마시게 되었기(에포티스테멘) 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -692,7 +692,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:14",
-    "trans": "",
+    "trans": "이는 몸은 한 지체가 아니요 많은 지체이기 때문이다",
     "words": [
       {
         "g": "Καὶ"
@@ -729,7 +729,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:15",
-    "trans": "",
+    "trans": "만일 발이 \"나는 손이 아니므로 몸에 속하지 않았다\" 하고 말할지라도, 그렇다고 해서 몸에 속하지 않은 것이 아니요",
     "words": [
       {
         "g": "ἐὰν"
@@ -799,7 +799,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:16",
-    "trans": "",
+    "trans": "만일 귀가 \"나는 눈이 아니므로 몸에 속하지 않았다\" 하고 말할지라도, 그렇다고 해서 몸에 속하지 않은 것이 아니다",
     "words": [
       {
         "g": "καὶ"
@@ -872,7 +872,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:17",
-    "trans": "",
+    "trans": "만일 온몸이 눈이면 듣는 것(아코에)은 어디냐? 만일 온몸이 듣는 것이면 냄새 맡는 것(오스프레시스)은 어디냐?",
     "words": [
       {
         "g": "εἰ"
@@ -921,7 +921,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:18",
-    "trans": "",
+    "trans": "그러나 이제 하나님께서 지체들을, 그 각각을 그가 원하신 대로 몸에 두셨다(에테토)",
     "words": [
       {
         "g": "Νυνὶ"
@@ -973,7 +973,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:19",
-    "trans": "",
+    "trans": "그런데 만일 모두가 한 지체라면 몸은 어디냐?",
     "words": [
       {
         "g": "εἰ"
@@ -1010,7 +1010,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:20",
-    "trans": "",
+    "trans": "그러나 이제 지체는 많으나 몸은 하나이다",
     "words": [
       {
         "g": "νῦν"
@@ -1041,7 +1041,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:21",
-    "trans": "",
+    "trans": "눈이 손에게 \"내가 너를 쓸 데가(크레이아) 없다\" 하거나, 또 머리가 발들에게 \"내가 너희를 쓸 데가 없다\" 하고 말할 수 없다",
     "words": [
       {
         "g": "Οὐ"
@@ -1114,7 +1114,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:22",
-    "trans": "",
+    "trans": "오히려 몸의 지체들 가운데 더 약하게 보이는(도쿤타) 것들이 훨씬 더 꼭 필요하고(아낭카이아)",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -1157,7 +1157,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:23",
-    "trans": "",
+    "trans": "우리가 몸의 덜 귀하다고 생각하는 것들에 더 많은 존귀(티메)를 입혀 주며(페리티테멘), 우리의 보기 흉한 것들(아스케모나)은 더 많은 단정함(유스케모쉬네)을 가지게 된다",
     "words": [
       {
         "g": "καὶ"
@@ -1218,7 +1218,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:24",
-    "trans": "",
+    "trans": "그러나 우리의 보기 좋은 것들(유스케모나)은 그럴 필요가 없다. 오히려 하나님께서 부족한 지체에 더 많은 존귀를 주셔서 몸을 고르게 섞으셨으니(쉬네케라센)",
     "words": [
       {
         "g": "τὰ"
@@ -1279,7 +1279,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:25",
-    "trans": "",
+    "trans": "이는 몸 안에 분열(스키스마)이 없고, 오히려 지체들이 서로를 위하여 같이 염려하게(메림노신) 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -1331,7 +1331,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:26",
-    "trans": "",
+    "trans": "그리고 한 지체가 고통을 받으면 모든 지체가 함께 고통을 받고(쉼파스케이), 한 지체가 영광을 받으면 모든 지체가 함께 기뻐한다(쉉카이레이)",
     "words": [
       {
         "g": "καὶ"
@@ -1389,7 +1389,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:27",
-    "trans": "",
+    "trans": "그런데 너희는 그리스도의 몸이요 부분적으로(엑 메루스) 지체들이다",
     "words": [
       {
         "g": "Ὑμεῖς"
@@ -1423,7 +1423,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:28",
-    "trans": "",
+    "trans": "그리고 하나님께서 교회 안에 어떤 사람들을 두셨으니, 첫째는 사도들이요, 둘째는 선지자들이요, 셋째는 교사들(디다스칼로이)이요, 그다음은 능력들이요, 그다음은 병 고치는 은사들과 돕는 것들(안틸렘프세이스)과 다스리는 것들(퀴베르네세이스)과 여러 종류의 방언들이다",
     "words": [
       {
         "g": "Καὶ"
@@ -1502,7 +1502,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:29",
-    "trans": "",
+    "trans": "다 사도이겠느냐? 다 선지자이겠느냐? 다 교사이겠느냐? 다 능력을 행하는 자이겠느냐?",
     "words": [
       {
         "g": "μὴ"
@@ -1545,7 +1545,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:30",
-    "trans": "",
+    "trans": "다 병 고치는 은사들을 가졌겠느냐? 다 방언들로 말하겠느냐? 다 통역하겠느냐(디에르메뉴우신)?",
     "words": [
       {
         "g": "μὴ"
@@ -1588,7 +1588,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA12'] = [
   },
   {
     "ref": "고린도전서 12:31",
-    "trans": "",
+    "trans": "그러나 너희는 더 큰 은사들을 열심히 구하라(젤루테). 그리고 내가 또한 가장 뛰어난(카트 휘페르볼렌) 길을 너희에게 보인다",
     "words": [
       {
         "g": "ζηλοῦτε"
