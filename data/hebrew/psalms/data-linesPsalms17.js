@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   {
     "ref": "시편 17:1",
-    "trans": "",
+    "trans": "다윗의 기도. 들으소서, 여호와여, 의(체데크)를. 나의 부르짖음(린나티)에 주의하소서. 속임의 입술에서 나오지 않은 나의 기도에 귀 기울이소서.",
     "words": [
       {
         "g": "תְּפִלָּה"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:2",
-    "trans": "",
+    "trans": "당신의 얼굴 앞에서 나의 판결(미쉬파티)이 나오게 하소서. 당신의 눈이 곧은 것들(메샤림)을 보시리이다.",
     "words": [
       {
         "g": "מִלְּפָנֶיךָ"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:3",
-    "trans": "",
+    "trans": "당신께서 나의 마음을 시험하시고 밤에 찾아오셨으며(파카드타), 나를 정련하셨으나 찾지 못하셨습니다. 내가 계획하였으니, 나의 입이 넘어가지 않으리이다.",
     "words": [
       {
         "g": "בָּחַנְתָּ"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:4",
-    "trans": "",
+    "trans": "사람(아담)의 행위들에 대하여, 당신의 입술의 말씀으로 내가 난폭한 자(파리츠)의 길들을 지켰습니다.",
     "words": [
       {
         "g": "לִפְעֻלּוֹת"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:5",
-    "trans": "",
+    "trans": "나의 걸음들이 당신의 길들을 굳게 잡았으니, 나의 발걸음들이 흔들리지 않았습니다.",
     "words": [
       {
         "g": "תָּמֹךְ"
@@ -155,7 +155,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:6",
-    "trans": "",
+    "trans": "나, 내가 당신을 불렀으니 당신께서 나에게 대답하시리이다, 하나님(엘)이여. 당신의 귀를 나에게 기울이시고, 나의 말을 들으소서.",
     "words": [
       {
         "g": "אֲנִי־קְרָאתִיךָ"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:7",
-    "trans": "",
+    "trans": "당신의 인애들(하사데카)을 놀랍게 나타내소서, 당신의 오른손으로 일어나는 자들에게서 피하는 자들을 구원하시는 이여.",
     "words": [
       {
         "g": "הַפְלֵה"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:8",
-    "trans": "",
+    "trans": "나를 눈의 딸(이숀 바트 아인, 눈동자)처럼 지키시고, 당신의 날개들의 그늘에 나를 숨기소서,",
     "words": [
       {
         "g": "שָׁמְרֵנִי"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:9",
-    "trans": "",
+    "trans": "나를 약탈하는 악인들 앞에서, 나의 영혼(네페쉬)을 둘러싼 나의 원수들 앞에서.",
     "words": [
       {
         "g": "מִפְּנֵי"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:10",
-    "trans": "",
+    "trans": "그들의 기름(헬레브)을 그들이 닫았고(마음을 닫았고), 그들의 입으로 교만하게 말합니다.",
     "words": [
       {
         "g": "חֶלְבָּמוֹ"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:11",
-    "trans": "",
+    "trans": "우리의 걸음에서 이제 그들이 우리를 둘러싸고, 그들의 눈을 땅에 기울이려고 둡니다.",
     "words": [
       {
         "g": "אַשֻּׁרֵינוּ"
@@ -314,7 +314,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:12",
-    "trans": "",
+    "trans": "그의 모습은 찢기를 갈망하는 사자 같고, 숨은 곳들에 앉아 있는 젊은 사자 같습니다.",
     "words": [
       {
         "g": "דִּמְיֹנוֹ"
@@ -342,7 +342,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:13",
-    "trans": "",
+    "trans": "일어나소서, 여호와여, 그의 얼굴 앞에 맞서 그를 엎드러지게 하소서(하크리에후). 당신의 칼로 악인에게서 나의 영혼을 건지소서,",
     "words": [
       {
         "g": "קוּמָה"
@@ -376,7 +376,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:14",
-    "trans": "",
+    "trans": "사람들(메팀)에게서 당신의 손으로, 여호와여, 세상(헬레드)의 사람들에게서, 그들의 몫이 생명 안에 있는 자들에게서. 당신의 보물로 그들의 배를 채우시니, 그들의 아들들이 배부르고, 그들의 남은 것을 그들의 아이들에게 남깁니다.",
     "words": [
       {
         "g": "מִמְתִים"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms17'] = [
   },
   {
     "ref": "시편 17:15",
-    "trans": "",
+    "trans": "나, 내가 의 안에서 당신의 얼굴을 보리이다. 내가 깰 때에 당신의 모습(테무나)으로 배부르리이다.",
     "words": [
       {
         "g": "אֲנִי"
