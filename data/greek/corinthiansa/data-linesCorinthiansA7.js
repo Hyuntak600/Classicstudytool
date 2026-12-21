@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   {
     "ref": "고린도전서 7:1",
-    "trans": "",
+    "trans": "그런데 너희가 쓴 것들에 관하여는, 남자가 여자를 만지지(합테스타이) 않는 것이 좋다",
     "words": [
       {
         "g": "Περὶ"
@@ -38,7 +38,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:2",
-    "trans": "",
+    "trans": "그러나 음행들 때문에 남자마다 자기 아내를 두고 여자마다 자기 남편을 두라",
     "words": [
       {
         "g": "διὰ"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:3",
-    "trans": "",
+    "trans": "남편은 아내에게 의무(오페일레)를 다하고, 아내도 그와 같이 남편에게 (의무를 다하라)",
     "words": [
       {
         "g": "Τῇ"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:4",
-    "trans": "",
+    "trans": "아내는 자기 몸을 주관하지(엑수시아제이) 못하고 남편이 (주관하며), 남편도 그와 같이 자기 몸을 주관하지 못하고 아내가 (주관한다)",
     "words": [
       {
         "g": "ἡ"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:5",
-    "trans": "",
+    "trans": "서로 빼앗지(아포스테레이테) 말라. 다만 기도에 전념하려고(스콜라세테) 얼마 동안 합의하여(엑스 쉼포누) 할 경우는 예외이나, 다시 함께하라. 이는 너희의 절제하지 못함(아크라시아) 때문에 사탄이 너희를 시험하지(페이라제) 못하게 하려는 것이다",
     "words": [
       {
         "g": "Μὴ"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:6",
-    "trans": "",
+    "trans": "그런데 내가 이것을 말하는 것은 허락(쉉그노메)으로 하는 것이요 명령(에피타게)으로 하는 것이 아니다",
     "words": [
       {
         "g": "τοῦτο"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:7",
-    "trans": "",
+    "trans": "나는 모든 사람이 나와 같기를 원한다. 그러나 각 사람이 하나님으로부터 자기 은사를 가지고 있으니, 이 사람은 이렇고 저 사람은 저렇다",
     "words": [
       {
         "g": "θέλω"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:8",
-    "trans": "",
+    "trans": "그런데 결혼하지 않은 자들(아가모이)과 과부들(케라이)에게 내가 말한다. 그들이 나처럼 그대로 있으면 그들에게 좋다",
     "words": [
       {
         "g": "Λέγω"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:9",
-    "trans": "",
+    "trans": "그러나 만일 그들이 절제할(엥크라튜온타이) 수 없거든 결혼하라. 이는 결혼하는 것이 불타는(퓌루스타이) 것보다 낫기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -499,7 +499,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:10",
-    "trans": "",
+    "trans": "그런데 결혼한 자들에게 내가 명령한다. 내가 아니요 주께서 (명령하신다). 아내는 남편에게서 갈라서지(코리스테나이) 말라",
     "words": [
       {
         "g": "Τοῖς"
@@ -548,7 +548,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:11",
-    "trans": "",
+    "trans": "그런데 만일 갈라섰으면 결혼하지 않은 채로 지내든지 남편과 화해하든지(카탈라게토) 하라. 그리고 남편은 아내를 버리지(아피에나이) 말라",
     "words": [
       {
         "g": "ἐὰν"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:12",
-    "trans": "",
+    "trans": "그런데 나머지 사람들에게는 주가 아니라 내가 말한다. 만일 어떤 형제에게 믿지 않는 아내가 있는데 그녀가 그와 함께 살기를 좋아하면(쉬뉴도케이), 그는 그녀를 버리지 말라",
     "words": [
       {
         "g": "Τοῖς"
@@ -676,7 +676,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:13",
-    "trans": "",
+    "trans": "그리고 어떤 여자에게 믿지 않는 남편이 있는데 그가 그녀와 함께 살기를 좋아하면, 그녀는 남편을 버리지 말라",
     "words": [
       {
         "g": "καὶ"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:14",
-    "trans": "",
+    "trans": "이는 믿지 않는 남편이 아내 안에서 거룩하게 되었고(헤기아스타이), 믿지 않는 아내가 형제 안에서 거룩하게 되었기 때문이다. 그렇지 않으면 너희 자녀들도 부정하겠으나(아카타르타), 이제는 거룩하다",
     "words": [
       {
         "g": "ἡγίασται"
@@ -828,7 +828,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:15",
-    "trans": "",
+    "trans": "그러나 만일 믿지 않는 자가 갈라서려 하거든 갈라서게 하라. 이런 경우에 형제나 자매는 종 노릇 하지(데둘로타이) 않는다. 하나님께서 평화 안에서 너희를 부르셨다",
     "words": [
       {
         "g": "Εἰ"
@@ -904,7 +904,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:16",
-    "trans": "",
+    "trans": "이는 아내여, 네가 남편을 구원할지 네가 어찌 알며, 남편이여, 네가 아내를 구원할지 네가 어찌 알겠느냐?",
     "words": [
       {
         "g": "τί"
@@ -959,7 +959,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:17",
-    "trans": "",
+    "trans": "오직 주께서 각 사람에게 나누어 주신 대로, 하나님께서 각 사람을 부르신 대로, 그와 같이 걸으라. 그리고 내가 모든 교회에서 이같이 지시한다(디아탁소마이)",
     "words": [
       {
         "g": "Εἰ"
@@ -1029,7 +1029,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:18",
-    "trans": "",
+    "trans": "누가 할례받은 상태로 부르심을 받았느냐? 그 표를 없애지(에피스파스토) 말라. 누가 무할례 상태로 부르심을 받았느냐? 할례를 받지 말라",
     "words": [
       {
         "g": "περιτετμημένος"
@@ -1069,7 +1069,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:19",
-    "trans": "",
+    "trans": "할례도 아무것도 아니요 무할례도 아무것도 아니요, 오직 하나님의 계명들을 지키는 것(테레시스)이다",
     "words": [
       {
         "g": "ἡ"
@@ -1115,7 +1115,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:20",
-    "trans": "",
+    "trans": "각 사람은 부르심을 받은 그 부르심(클레시스) 안에, 그 안에 머물러 있으라",
     "words": [
       {
         "g": "Ἕκαστος"
@@ -1149,7 +1149,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:21",
-    "trans": "",
+    "trans": "네가 종으로 부르심을 받았느냐? 그것을 염려하지 말라. 그러나 네가 자유롭게 될 수 있다면 오히려 (그 기회를) 이용하라(크레사이)",
     "words": [
       {
         "g": "δοῦλος"
@@ -1195,7 +1195,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:22",
-    "trans": "",
+    "trans": "이는 주 안에서 부르심을 받은 종은 주께 속한 자유인(아펠류테로스)이요, 그와 같이 자유인으로 부르심을 받은 자는 그리스도의 종이기 때문이다",
     "words": [
       {
         "g": "ὁ"
@@ -1250,7 +1250,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:23",
-    "trans": "",
+    "trans": "너희는 값으로 사졌으니 사람들의 종이 되지 말라",
     "words": [
       {
         "g": "Τιμῆς"
@@ -1275,7 +1275,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:24",
-    "trans": "",
+    "trans": "형제들아, 각 사람은 부르심을 받은 그 안에서 하나님 곁에(파라 테오) 머물러 있으라",
     "words": [
       {
         "g": "ἕκαστος"
@@ -1312,7 +1312,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:25",
-    "trans": "",
+    "trans": "그런데 처녀들(파르테노이)에 관하여는 내가 주의 명령을 가지고 있지 않으나, 주께 긍휼히 여김을 받아 신실한 자가 된 자로서 의견(그노메)을 준다",
     "words": [
       {
         "g": "Περὶ"
@@ -1370,7 +1370,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:26",
-    "trans": "",
+    "trans": "그러므로 내가 이것이 현재의 어려움(에네스토사 아낭케) 때문에 좋다고 생각하니(노미조), 곧 사람이 그대로 있는 것이 좋다는 것이다",
     "words": [
       {
         "g": "Νομίζω"
@@ -1422,7 +1422,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:27",
-    "trans": "",
+    "trans": "네가 아내에게 매였느냐? 풀려나기(뤼시스)를 구하지 말라. 네가 아내에게서 풀렸느냐? 아내를 구하지 말라",
     "words": [
       {
         "g": "δέδεσαι"
@@ -1462,7 +1462,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:28",
-    "trans": "",
+    "trans": "그러나 네가 결혼하여도 죄를 지은 것이 아니요, 처녀가 결혼하여도 죄를 지은 것이 아니다. 그러나 이런 자들은 육신에 환난을 가지리니, 나는 너희를 아끼려(페이도마이) 한다",
     "words": [
       {
         "g": "ἐὰν"
@@ -1541,7 +1541,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:29",
-    "trans": "",
+    "trans": "그런데 형제들아, 내가 이것을 말한다. 때(카이로스)가 단축되었다(쉬네스탈메노스). 이제부터는 아내 있는 자들은 없는 자들같이 하고",
     "words": [
       {
         "g": "Τοῦτο"
@@ -1605,7 +1605,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:30",
-    "trans": "",
+    "trans": "우는 자들은 울지 않는 자들같이, 기뻐하는 자들은 기뻐하지 않는 자들같이, 사는 자들은 소유하지 않는 자들같이 하고",
     "words": [
       {
         "g": "καὶ"
@@ -1666,7 +1666,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:31",
-    "trans": "",
+    "trans": "세상을 쓰는 자들은 다 쓰지 않는 자들(카타크로메노이)같이 하라. 이는 이 세상의 모양(스케마)이 지나가기(파라게이) 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -1718,7 +1718,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:32",
-    "trans": "",
+    "trans": "그런데 나는 너희가 염려가 없기(아메림누스)를 원한다. 결혼하지 않은 자는 어떻게 하면 주를 기쁘시게 할까 하여 주의 일을 염려한다(메림나)",
     "words": [
       {
         "g": "Θέλω"
@@ -1770,7 +1770,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:33",
-    "trans": "",
+    "trans": "그러나 결혼한 자는 어떻게 하면 아내를 기쁘게 할까 하여 세상의 일을 염려하니",
     "words": [
       {
         "g": "ὁ"
@@ -1810,7 +1810,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:34",
-    "trans": "",
+    "trans": "마음이 나뉜다(메메리스타이). 그리고 결혼하지 않은 여자와 처녀는 몸과 영으로 다 거룩하려고 주의 일을 염려하나, 결혼한 여자는 어떻게 하면 남편을 기쁘게 할까 하여 세상의 일을 염려한다",
     "words": [
       {
         "g": "καὶ"
@@ -1919,7 +1919,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:35",
-    "trans": "",
+    "trans": "그런데 내가 이것을 말하는 것은 너희 자신의 유익(쉼포론)을 위함이요, 너희에게 올무(브로코스)를 씌우려는 것이 아니요, 오히려 단정함(유스케몬)을 위하여, 그리고 흐트러짐 없이(아페리스파스토스) 주를 섬기는 데 붙어 있게(유파레드론) 하려는 것이다",
     "words": [
       {
         "g": "Τοῦτο"
@@ -1992,7 +1992,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:36",
-    "trans": "",
+    "trans": "그런데 만일 누가 자기 처녀에게 합당하지 않게 행한다고(아스케모네인) 생각하고, 그녀가 혼기가 지났고(휘페라크모스) 그렇게 되어야 한다면, 그는 원하는 대로 하라. 죄를 짓는 것이 아니니, 그들은 결혼하라",
     "words": [
       {
         "g": "Εἰ"
@@ -2065,7 +2065,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:37",
-    "trans": "",
+    "trans": "그러나 마음에 굳게(헤드라이오스) 서서 부득이한 일(아낭케)이 없고 자기 뜻대로 할 권한이 있어서, 자기 처녀를 지키기로(테레인) 자기 마음에 작정하였으면 잘하는 것이다",
     "words": [
       {
         "g": "ὃς"
@@ -2165,7 +2165,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:38",
-    "trans": "",
+    "trans": "그러므로 자기 처녀를 결혼시키는(가미존) 자도 잘하는 것이요, 결혼시키지 않는 자는 더 잘하는 것이다",
     "words": [
       {
         "g": "Ὥστε"
@@ -2217,7 +2217,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:39",
-    "trans": "",
+    "trans": "아내는 그의 남편이 살아 있는 동안 매여 있다. 그러나 남편이 잠들면(코이메테) 그녀는 자유로워서 원하는 자와 결혼할 수 있으나, 오직 주 안에서만 하라",
     "words": [
       {
         "g": "Γυνὴ"
@@ -2290,7 +2290,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA7'] = [
   },
   {
     "ref": "고린도전서 7:40",
-    "trans": "",
+    "trans": "그러나 나의 의견을 따르면 그녀가 그대로 있는 것이 더 복되다(마카리오테라). 그리고 나도 하나님의 영을 가지고 있다고 생각한다",
     "words": [
       {
         "g": "μακαριωτέρα"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   {
     "ref": "고린도전서 5:1",
-    "trans": "",
+    "trans": "너희 가운데 음행(포르네이아)이 있다는 말이 실제로(홀로스) 들리는데, 그런 음행은 이방인들 가운데서도 없는 것이니, 곧 어떤 사람이 그의 아버지의 아내를 취하였다는 것이다",
     "words": [
       {
         "g": "Ὅλως"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:2",
-    "trans": "",
+    "trans": "그런데 너희는 교만하여져 있고, 오히려 슬퍼하여(에펜테사테) 이 일을 행한 자가 너희 가운데서 쫓겨나게(아르테) 하지 않았느냐?",
     "words": [
       {
         "g": "καὶ"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:3",
-    "trans": "",
+    "trans": "이는 나는 몸으로는 떠나 있으나 영으로는 함께 있어서, 함께 있는 것처럼 이같이 이 일을 행한 자를 이미 판단하였기(케크리카) 때문이다",
     "words": [
       {
         "g": "Ἐγὼ"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:4",
-    "trans": "",
+    "trans": "우리 주 예수의 이름으로 너희와 나의 영이 우리 주 예수의 능력과 함께 모여서",
     "words": [
       {
         "g": "ἐν"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:5",
-    "trans": "",
+    "trans": "이런 자를 사탄에게 넘겨주어(파라두나이) 육을 멸하게(올레트로스) 하라. 이는 영이 주의 날에 구원을 받게 하려는 것이다",
     "words": [
       {
         "g": "παραδοῦναι"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:6",
-    "trans": "",
+    "trans": "너희의 자랑(카우케마)은 좋지 않다. 적은 누룩(쥐메)이 온 반죽(퓌라마)을 부풀게 하는(쥐모이) 줄을 너희는 알지 못하느냐?",
     "words": [
       {
         "g": "Οὐ"
@@ -367,7 +367,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:7",
-    "trans": "",
+    "trans": "묵은 누룩을 깨끗이 치워 버리라(엑카타라테). 이는 너희가 새 반죽이 되게 하려는 것이니, 너희는 누룩 없는 자들(아쥐모이)이다. 이는 우리의 유월절 양(파스카)이신 그리스도께서 희생되셨기(에튀테) 때문이다",
     "words": [
       {
         "g": "ἐκκαθάρατε"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:8",
-    "trans": "",
+    "trans": "그러므로 우리가 묵은 누룩으로도 말고 악의(카키아)와 악독(포네리아)의 누룩으로도 말고, 오히려 순전함(에일리크리네이아)과 진실의 누룩 없는 떡으로 명절을 지키자(헤오르타조멘)",
     "words": [
       {
         "g": "ὥστε"
@@ -489,7 +489,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:9",
-    "trans": "",
+    "trans": "내가 너희에게 편지(에피스톨레)에 음행하는 자들(포르노이)과 사귀지(쉬나나밍뉘스타이) 말라고 썼으나",
     "words": [
       {
         "g": "Ἔγραψα"
@@ -520,7 +520,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:10",
-    "trans": "",
+    "trans": "이 세상의 음행하는 자들이나 탐욕스러운 자들(플레오넥타이)이나 강도질하는 자들(하르파게스)이나 우상 숭배자들(에이돌롤라트라이)과 전혀 사귀지 말라는 것이 아니었다. 그렇다면 너희가 세상 밖으로 나가야 할 것이기 때문이다",
     "words": [
       {
         "g": "οὐ"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:11",
-    "trans": "",
+    "trans": "그러나 이제 내가 너희에게 쓰는 것은, 형제라 불리는 어떤 자가 음행하는 자나 탐욕스러운 자나 우상 숭배자나 욕하는 자(로이도로스)나 술 취하는 자(메튀소스)나 강도질하는 자이면 그와 사귀지 말고, 그런 자와는 함께 먹지도(쉬네스티에인) 말라는 것이다",
     "words": [
       {
         "g": "νῦν"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:12",
-    "trans": "",
+    "trans": "이는 밖에 있는 자들을 판단하는 것이 나에게 무슨 상관이 있느냐? 안에 있는 자들은 너희가 판단하지 않느냐?",
     "words": [
       {
         "g": "Τί"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA5'] = [
   },
   {
     "ref": "고린도전서 5:13",
-    "trans": "",
+    "trans": "그러나 밖에 있는 자들은 하나님께서 판단하신다. \"그 악한 자를 너희 가운데서 쫓아내라(엑사라테)\"",
     "words": [
       {
         "g": "τοὺς"
