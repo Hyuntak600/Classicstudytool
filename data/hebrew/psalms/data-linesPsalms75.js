@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   {
     "ref": "시편 75:1",
-    "trans": "",
+    "trans": "지휘자에게, 멸하지 말라(알 타쉬헤트), 아삽의 노래, 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:2",
-    "trans": "",
+    "trans": "우리가 당신을 찬양합니다, 하나님이여, 우리가 찬양하니, 당신의 이름이 가깝습니다. 그들이 당신의 놀라운 일들을 이야기하였습니다.",
     "words": [
       {
         "g": "הוֹדִינוּ"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:3",
-    "trans": "",
+    "trans": "\"내가 정한 때(모에드)를 잡을 때에, 내가 곧음(메샤림)으로 재판하리라.",
     "words": [
       {
         "g": "כִּי"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:4",
-    "trans": "",
+    "trans": "땅과 그것에 거하는 모든 자들이 녹아도, 내가 그것의 기둥들을 굳게 세웠다.\" 셀라",
     "words": [
       {
         "g": "נְמֹגִים"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:5",
-    "trans": "",
+    "trans": "내가 자랑하는 자들에게 말하였다. \"자랑하지 말라.\" 그리고 악인들에게 (말하였다). \"뿔(케렌)을 들지 말라.",
     "words": [
       {
         "g": "אָמַרְתִּי"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:6",
-    "trans": "",
+    "trans": "너희의 뿔을 높이 들지 말라. 목을 곧게 하여(베차와르 아타크) 말하지 말라.\"",
     "words": [
       {
         "g": "אַל־תָּרִימוּ"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:7",
-    "trans": "",
+    "trans": "동쪽에서도 서쪽에서도, 그리고 광야(미드바르)의 산들에서도 아니기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:8",
-    "trans": "",
+    "trans": "하나님께서 재판하시는 이시니, 이를 낮추시고 저를 높이신다.",
     "words": [
       {
         "g": "כִּי־אֱלֹהִים"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:9",
-    "trans": "",
+    "trans": "여호와의 손에 잔이 있으니, 포도주가 거품을 내고(하마르) 섞은 것이 가득하다. 그가 그것에서 따르시니, 그것의 찌끼까지 땅의 모든 악인들이 짜서 마시리라.",
     "words": [
       {
         "g": "כִּי"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:10",
-    "trans": "",
+    "trans": "그러나 나는 영원히 알리고, 야곱의 하나님을 노래하리라.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms75'] = [
   },
   {
     "ref": "시편 75:11",
-    "trans": "",
+    "trans": "그리고 악인들의 모든 뿔을 내가 자르리니, 의인의 뿔들은 높이 들리리라.",
     "words": [
       {
         "g": "וְכָל־קַרְנֵי"
