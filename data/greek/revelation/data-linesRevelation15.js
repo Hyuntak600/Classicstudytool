@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation15'] = [
   {
     "ref": "요한계시록 15:1",
-    "trans": "",
+    "trans": "그리고 내가 하늘에서 크고 놀라운 다른 표적을 보니, 일곱 천사가 일곱 재앙(플레가이), 곧 마지막 재앙들을 가졌으니, 이는 그것들로 하나님의 분노가 다 이루어졌기(에텔레스떼) 때문이다",
     "words": [
       {
         "g": "Καὶ"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation15'] = [
   },
   {
     "ref": "요한계시록 15:2",
-    "trans": "",
+    "trans": "그리고 내가 보니, 불이 섞인 유리 바다 같은 것이 있고, 짐승과 그의 형상과 그의 이름의 수를 이긴 자들이 유리 바다 위에 서서 하나님의 수금들을 가졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -198,7 +198,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation15'] = [
   },
   {
     "ref": "요한계시록 15:3",
-    "trans": "",
+    "trans": "그리고 그들이 하나님의 종 모세의 노래와 어린양의 노래를 부르며 말한다. \"전능하신 주 하나님이여, 당신의 행위들이 크고 놀랍습니다. 민족들의 왕이시여, 당신의 길들이 의롭고 참되십니다",
     "words": [
       {
         "g": "καὶ"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation15'] = [
   },
   {
     "ref": "요한계시록 15:4",
-    "trans": "",
+    "trans": "주여, 누가 당신을 두려워하지 않으며 당신의 이름에 영광을 돌리지 않겠습니까? 이는 당신만 거룩하시기(호시오스) 때문입니다. 이는 모든 민족이 와서 당신 앞에 경배할 것이기 때문이니, 이는 당신의 의로운 일들(디카이오마타)이 나타났기 때문입니다\"",
     "words": [
       {
         "g": "τίς"
@@ -401,7 +401,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation15'] = [
   },
   {
     "ref": "요한계시록 15:5",
-    "trans": "",
+    "trans": "그리고 이 일들 후에 내가 보니, 하늘에 증거 장막(스케네 투 마르튀리우)의 성전이 열리고",
     "words": [
       {
         "g": "Καὶ"
@@ -453,7 +453,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation15'] = [
   },
   {
     "ref": "요한계시록 15:6",
-    "trans": "",
+    "trans": "일곱 재앙을 가진 일곱 천사가 성전에서 나오는데, 깨끗하고 빛나는 세마포(리논)를 입고 가슴에 금띠를 둘렀다",
     "words": [
       {
         "g": "καὶ"
@@ -532,7 +532,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation15'] = [
   },
   {
     "ref": "요한계시록 15:7",
-    "trans": "",
+    "trans": "그리고 네 생물 가운데 하나가 영원무궁토록 살아 계신 하나님의 분노가 가득한 금 대접(피알라이) 일곱을 일곱 천사에게 주었다",
     "words": [
       {
         "g": "Καὶ"
@@ -614,7 +614,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation15'] = [
   },
   {
     "ref": "요한계시록 15:8",
-    "trans": "",
+    "trans": "그러자 성전이 하나님의 영광과 그의 능력으로 말미암아 연기로 가득 차서, 일곱 천사의 일곱 재앙이 다 이루어지기까지 아무도 성전에 들어갈 수 없었다",
     "words": [
       {
         "g": "καὶ"

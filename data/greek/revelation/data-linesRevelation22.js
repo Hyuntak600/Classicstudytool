@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   {
     "ref": "요한계시록 22:1",
-    "trans": "",
+    "trans": "그리고 그가 수정같이 빛나는 생명수의 강을 나에게 보였으니, 하나님과 어린양의 왕좌에서 나와",
     "words": [
       {
         "g": "Καὶ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:2",
-    "trans": "",
+    "trans": "그 도시의 큰길 가운데로 흐른다. 그리고 강 이쪽과 저쪽에 생명나무가 있어 열두 가지 열매를 맺되 달마다 그 열매를 내고, 그 나무의 잎사귀들(퓔라)은 민족들을 치료하기(떼라페이아) 위한 것이다",
     "words": [
       {
         "g": "ἐν"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:3",
-    "trans": "",
+    "trans": "그리고 다시는 저주(카타떼마)가 없으리라. 그리고 하나님과 어린양의 왕좌가 그 안에 있으리니, 그의 종들이 그를 섬기고(라트류수신)",
     "words": [
       {
         "g": "Καὶ"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:4",
-    "trans": "",
+    "trans": "그의 얼굴을 볼 것이요, 그의 이름이 그들의 이마에 있으리라",
     "words": [
       {
         "g": "καὶ"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:5",
-    "trans": "",
+    "trans": "그리고 다시는 밤이 없으니, 그들에게 등불 빛이나 햇빛이 필요 없다. 이는 주 하나님께서 그들에게 비추실(포티세이) 것이기 때문이다. 그리고 그들이 영원무궁토록 왕 노릇 하리라",
     "words": [
       {
         "g": "καὶ"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:6",
-    "trans": "",
+    "trans": "그리고 그가 나에게 말하였다. \"이 말들은 신실하고 참되다. 그리고 선지자들의 영들의 주 하나님께서 반드시 속히 일어날 일들을 그의 종들에게 보이시려고 그의 천사를 보내셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:7",
-    "trans": "",
+    "trans": "그리고 보라, 내가 속히 온다(에르코마이 타퀴). 이 책의 예언의 말씀들을 지키는 자는 복이 있다\"",
     "words": [
       {
         "g": "Καὶ"
@@ -530,7 +530,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:8",
-    "trans": "",
+    "trans": "그리고 이것들을 듣고 본 자는 나 요한이다. 그리고 내가 듣고 보았을 때에, 이것들을 나에게 보여 준 천사의 발 앞에 경배하려고 엎드렸다",
     "words": [
       {
         "g": "Κἀγὼ"
@@ -606,7 +606,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:9",
-    "trans": "",
+    "trans": "그러자 그가 나에게 말한다. \"삼가 그리하지 말라. 나는 너와 너의 형제 선지자들과 이 책의 말씀들을 지키는 자들과 함께 된 종이다. 하나님께 경배하라\"",
     "words": [
       {
         "g": "καὶ"
@@ -688,7 +688,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:10",
-    "trans": "",
+    "trans": "그리고 그가 나에게 말한다. \"이 책의 예언의 말씀들을 인봉하지 말라. 이는 때가 가깝기 때문이다",
     "words": [
       {
         "g": "Καὶ"
@@ -746,7 +746,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:11",
-    "trans": "",
+    "trans": "불의를 행하는 자는 그대로 불의를 행하고, 더러운 자(뤼파로스)는 그대로 더럽고, 의로운 자는 그대로 의를 행하고, 거룩한 자는 그대로 거룩하게 하라",
     "words": [
       {
         "g": "ὁ"
@@ -813,7 +813,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:12",
-    "trans": "",
+    "trans": "보라, 내가 속히 온다. 그리고 내가 줄 상(미스또스)이 나와 함께 있어 각 사람에게 그의 행위대로 갚아 주리라",
     "words": [
       {
         "g": "Ἰδοὺ"
@@ -868,7 +868,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:13",
-    "trans": "",
+    "trans": "나는 알파와 오메가요 처음과 마지막이요 시작과 끝이다",
     "words": [
       {
         "g": "ἐγὼ"
@@ -923,7 +923,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:14",
-    "trans": "",
+    "trans": "자기 두루마기를 씻는(플뤼논테스) 자들은 복이 있다. 이는 그들이 생명나무에 대한 권세(엑수시아)를 얻고 문들을 통하여 그 도시에 들어가게 하려는 것이다",
     "words": [
       {
         "g": "Μακάριοι"
@@ -999,7 +999,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:15",
-    "trans": "",
+    "trans": "개들(퀴네스)과 마술사들과 음행하는 자들과 살인자들과 우상 숭배자들과 거짓을 좋아하며 행하는 모든 자는 밖에 있다",
     "words": [
       {
         "g": "ἔξω"
@@ -1069,7 +1069,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:16",
-    "trans": "",
+    "trans": "나 예수는 나의 천사를 보내어 교회들을 위하여 이것들을 너희에게 증언하게 하였다. 나는 다윗의 뿌리요 자손(게노스)이요 빛나는 새벽 별(호 아스테르 호 람프로스 호 프로이노스)이다\"",
     "words": [
       {
         "g": "Ἐγὼ"
@@ -1154,7 +1154,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:17",
-    "trans": "",
+    "trans": "그리고 성령과 신부가 \"오라\" 하고 말씀하신다. 그리고 듣는 자도 \"오라\" 하고 말하라. 그리고 목마른 자는 오라. 원하는 자는 생명수를 값없이 받으라",
     "words": [
       {
         "g": "Καὶ"
@@ -1230,7 +1230,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:18",
-    "trans": "",
+    "trans": "나는 이 책의 예언의 말씀들을 듣는 모든 자에게 증언한다. 만일 누구든지 이것들에 더하면(에피떼) 하나님께서 이 책에 기록된 재앙들을 그에게 더하실 것이요",
     "words": [
       {
         "g": "Μαρτυρῶ"
@@ -1327,7 +1327,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:19",
-    "trans": "",
+    "trans": "만일 누구든지 이 예언의 책의 말씀들에서 빼면(아펠레) 하나님께서 이 책에 기록된 생명나무와 거룩한 도시에서 그의 몫을 빼어 버리시리라",
     "words": [
       {
         "g": "καὶ"
@@ -1439,7 +1439,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:20",
-    "trans": "",
+    "trans": "이것들을 증언하시는 이가 말씀하신다. \"그러하다(나이), 내가 속히 온다.\" 아멘, 오소서(에르쿠), 주 예수여",
     "words": [
       {
         "g": "Λέγει"
@@ -1479,7 +1479,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation22'] = [
   },
   {
     "ref": "요한계시록 22:21",
-    "trans": "",
+    "trans": "주 예수의 은혜가 모든 이와 함께 있기를",
     "words": [
       {
         "g": "Ἡ"

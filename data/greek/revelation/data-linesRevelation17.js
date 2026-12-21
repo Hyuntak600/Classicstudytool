@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   {
     "ref": "요한계시록 17:1",
-    "trans": "",
+    "trans": "그리고 일곱 대접을 가진 일곱 천사 가운데 하나가 와서 나와 말하며 이르기를 \"이리 오라. 많은 물 위에 앉은 큰 음녀(포르네)가 받을 심판(크리마)을 내가 너에게 보이리라",
     "words": [
       {
         "g": "Καὶ"
@@ -104,7 +104,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:2",
-    "trans": "",
+    "trans": "땅의 왕들이 그녀와 음행하였고(에포르뉴산), 땅에 사는 자들이 그녀의 음행의 포도주에 취하였다(에메뛰스떼산)\" 하였다",
     "words": [
       {
         "g": "μεθ᾽"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:3",
-    "trans": "",
+    "trans": "그리고 그가 성령 안에서 나를 광야로 데리고 갔다(아페넹켄). 그리고 내가 보니, 한 여자가 붉은빛(콕키논) 짐승을 타고 있는데, 그 짐승은 신성모독의 이름들로 가득하고 일곱 머리와 열 뿔을 가졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:4",
-    "trans": "",
+    "trans": "그리고 그 여자는 자줏빛(포르퓌룬)과 붉은빛 옷을 입고 금과 보석과 진주들(마르가리타이)로 꾸미고(케크뤼소메네), 그녀의 손에는 가증한 것들(브델뤼그마타)과 그녀의 음행의 더러운 것들이 가득한 금잔을 가졌다",
     "words": [
       {
         "g": "καὶ"
@@ -344,7 +344,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:5",
-    "trans": "",
+    "trans": "그리고 그녀의 이마에는 이름이 기록되었으니 \"비밀(뮈스테리온), 큰 바벨론, 땅의 음녀들과 가증한 것들의 어미\"라 하였다",
     "words": [
       {
         "g": "καὶ"
@@ -411,7 +411,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:6",
-    "trans": "",
+    "trans": "그리고 내가 보니, 그 여자가 성도들의 피와 예수의 증인들의 피에 취하였다. 그리고 내가 그녀를 보고 크게 놀랐다(에따우마사)",
     "words": [
       {
         "g": "Καὶ"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:7",
-    "trans": "",
+    "trans": "그러자 천사가 나에게 말하였다. \"왜 놀라느냐? 내가 그 여자와 그녀를 태우고 있는(바스타존토스), 일곱 머리와 열 뿔을 가진 짐승의 비밀을 너에게 말하리라",
     "words": [
       {
         "g": "Καὶ"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:8",
-    "trans": "",
+    "trans": "네가 본 짐승은 전에 있었다가 지금은 없으나 장차 무저갱에서 올라와 멸망(아폴레이아)으로 들어갈 자이다. 그리고 땅에 사는 자들, 곧 세상의 기초를 놓을 때부터 생명책에 그 이름이 기록되지 않은 자들이 전에 있었다가 지금은 없으나 장차 나타날(파레스타이) 짐승을 보고 놀라리라",
     "words": [
       {
         "g": "Τὸ"
@@ -735,7 +735,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:9",
-    "trans": "",
+    "trans": "지혜 있는 지각이 여기 있다. 일곱 머리는 그 여자가 앉은 일곱 산이요, 또 일곱 왕이다",
     "words": [
       {
         "g": "Ὧδε"
@@ -808,7 +808,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:10",
-    "trans": "",
+    "trans": "다섯은 무너졌고 하나는 있고 다른 하나는 아직 오지 않았으니, 그가 오면 반드시 잠시 동안 머물러야 한다",
     "words": [
       {
         "g": "οἱ"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:11",
-    "trans": "",
+    "trans": "그리고 전에 있었다가 지금은 없는 짐승은 그 자신이 여덟째 왕이니, 일곱 가운데 속한 자로서 멸망으로 들어간다",
     "words": [
       {
         "g": "Καὶ"
@@ -936,7 +936,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:12",
-    "trans": "",
+    "trans": "그리고 네가 본 열 뿔은 열 왕이니, 아직 나라를 얻지 못하였으나 짐승과 함께 한 시간 동안 왕처럼 권세를 받는다",
     "words": [
       {
         "g": "καὶ"
@@ -1012,7 +1012,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:13",
-    "trans": "",
+    "trans": "이들이 한 뜻(그노메)을 가지고 자기들의 능력과 권세를 짐승에게 준다",
     "words": [
       {
         "g": "οὗτοι"
@@ -1058,7 +1058,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:14",
-    "trans": "",
+    "trans": "이들이 어린양과 싸우리니, 어린양이 그들을 이기실 것이다. 이는 그가 만주의 주(퀴리오스 퀴리온)시요 만왕의 왕(바실류스 바실레온)이시기 때문이다. 그리고 그와 함께 있는 자들은 부르심을 받고 택하심을 받은 신실한 자들이다\"",
     "words": [
       {
         "g": "Οὗτοι"
@@ -1143,7 +1143,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:15",
-    "trans": "",
+    "trans": "그리고 그가 나에게 말한다. \"네가 본 물, 곧 음녀가 앉은 곳은 백성들과 무리들(오클로이)과 민족들과 언어들이다",
     "words": [
       {
         "g": "Καὶ"
@@ -1207,7 +1207,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:16",
-    "trans": "",
+    "trans": "그리고 네가 본 열 뿔과 짐승, 이들이 그 음녀를 미워하여 그녀를 황폐하게(에레모메넨) 하고 벌거벗게 하고 그녀의 살을 먹고 그녀를 불로 태워 버리리라",
     "words": [
       {
         "g": "καὶ"
@@ -1301,7 +1301,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:17",
-    "trans": "",
+    "trans": "이는 하나님께서 그의 뜻을 행하게 하시려고, 곧 한 뜻을 이루어 하나님의 말씀들이 이루어지기까지 그들의 나라를 짐승에게 주게 하시려고, 그들의 마음에 (그것을) 넣으셨기 때문이다",
     "words": [
       {
         "g": "ὁ"
@@ -1395,7 +1395,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation17'] = [
   },
   {
     "ref": "요한계시록 17:18",
-    "trans": "",
+    "trans": "그리고 네가 본 여자는 땅의 왕들을 다스리는 나라를 가진 큰 도시이다\"",
     "words": [
       {
         "g": "καὶ"

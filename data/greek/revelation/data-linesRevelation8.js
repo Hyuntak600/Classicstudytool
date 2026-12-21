@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   {
     "ref": "요한계시록 8:1",
-    "trans": "",
+    "trans": "그리고 그가 일곱째 인을 떼실 때에 하늘이 반 시간쯤(헤미오리온) 고요하였다(시게)",
     "words": [
       {
         "g": "Καὶ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:2",
-    "trans": "",
+    "trans": "그리고 내가 하나님 앞에 서 있는 일곱 천사를 보니, 그들에게 일곱 나팔(살핑게스)이 주어졌다",
     "words": [
       {
         "g": "καὶ"
@@ -105,7 +105,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:3",
-    "trans": "",
+    "trans": "그리고 다른 천사가 와서 금 향로(리바노토스)를 가지고 제단 곁에 섰는데, 그에게 많은 향이 주어졌으니, 이는 그것을 모든 성도의 기도들과 함께 왕좌 앞 금 제단 위에 드리게 하려는 것이었다",
     "words": [
       {
         "g": "Καὶ"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:4",
-    "trans": "",
+    "trans": "그리고 향의 연기가 성도들의 기도들과 함께 천사의 손에서 하나님 앞으로 올라갔다",
     "words": [
       {
         "g": "καὶ"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:5",
-    "trans": "",
+    "trans": "그리고 천사가 향로를 가져다가 제단의 불을 그것에 채워 땅에 던지니, 우렛소리들과 음성들과 번개들과 지진이 일어났다",
     "words": [
       {
         "g": "Καὶ"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:6",
-    "trans": "",
+    "trans": "그리고 일곱 나팔을 가진 일곱 천사가 나팔을 불려고(살피소신) 준비하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:7",
-    "trans": "",
+    "trans": "그리고 첫째 (천사)가 나팔을 부니, 피 섞인 우박(칼라자)과 불이 생겨나 땅에 던져졌다. 그러자 땅의 삼분의 일이 타 버리고, 나무들의 삼분의 일도 타 버리고, 모든 푸른 풀도 타 버렸다(카테카에)",
     "words": [
       {
         "g": "Καὶ"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:8",
-    "trans": "",
+    "trans": "그리고 둘째 천사가 나팔을 부니, 불붙은 큰 산 같은 것이 바다에 던져졌다. 그러자 바다의 삼분의 일이 피가 되고",
     "words": [
       {
         "g": "Καὶ"
@@ -588,7 +588,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:9",
-    "trans": "",
+    "trans": "바다 가운데 생명(프쉬카스)을 가진 피조물들의 삼분의 일이 죽고, 배들의 삼분의 일이 부서졌다(디에프따레산)",
     "words": [
       {
         "g": "καὶ"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:10",
-    "trans": "",
+    "trans": "그리고 셋째 천사가 나팔을 부니, 횃불(람파스)같이 타는 큰 별이 하늘에서 떨어져 강들의 삼분의 일과 물샘들 위에 떨어졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -743,7 +743,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:11",
-    "trans": "",
+    "trans": "그 별의 이름은 쓴 쑥(압신또스)이라 한다. 그러자 물들의 삼분의 일이 쓴 쑥이 되고, 물들이 쓰게 되었으므로(에피크란떼산) 많은 사람이 그 물들 때문에 죽었다",
     "words": [
       {
         "g": "καὶ"
@@ -828,7 +828,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:12",
-    "trans": "",
+    "trans": "그리고 넷째 천사가 나팔을 부니, 해의 삼분의 일과 달의 삼분의 일과 별들의 삼분의 일이 타격을 받아(에플레게) 그것들의 삼분의 일이 어두워졌으니, 낮의 삼분의 일이 비치지 못하고 밤도 그러하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -949,7 +949,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation8'] = [
   },
   {
     "ref": "요한계시록 8:13",
-    "trans": "",
+    "trans": "그리고 내가 보고 들으니, 공중(메수라네마)에 날아가는 독수리 한 마리가 큰 음성으로 말하였다. \"화(우아이), 화, 화가 땅에 사는 자들에게 있으리라. 이는 아직 나팔을 불려 하는 세 천사의 나머지 나팔 소리들 때문이다\"",
     "words": [
       {
         "g": "Καὶ"

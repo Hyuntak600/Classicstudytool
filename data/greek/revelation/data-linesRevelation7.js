@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   {
     "ref": "요한계시록 7:1",
-    "trans": "",
+    "trans": "이 일 후에 내가 보니, 네 천사가 땅의 네 모퉁이에 서서 땅의 네 바람을 붙잡아(크라툰타스), 바람이 땅에나 바다에나 아무 나무에도 불지 못하게 하였다",
     "words": [
       {
         "g": "Μετὰ"
@@ -110,7 +110,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:2",
-    "trans": "",
+    "trans": "그리고 내가 보니, 다른 천사가 살아 계신 하나님의 인(스프라기스)을 가지고 해 돋는 곳에서 올라와서, 땅과 바다를 해치는 권세를 받은 네 천사에게 큰 음성으로 외쳐",
     "words": [
       {
         "g": "καὶ"
@@ -201,7 +201,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:3",
-    "trans": "",
+    "trans": "말하였다. \"우리가 우리 하나님의 종들의 이마(메토파)에 인을 치기까지 땅이나 바다나 나무들을 해치지 말라\"",
     "words": [
       {
         "g": "λέγων·"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:4",
-    "trans": "",
+    "trans": "그리고 내가 인침을 받은 자들의 수를 들으니, 이스라엘 자손들의 모든 지파 가운데서 인침을 받은 자가 십사만 사천이었다",
     "words": [
       {
         "g": "Καὶ"
@@ -329,7 +329,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:5",
-    "trans": "",
+    "trans": "유다 지파에서 인침을 받은 자가 만 이천이요, 르우벤 지파에서 만 이천이요, 갓 지파에서 만 이천이요",
     "words": [
       {
         "g": "Ἐκ"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:6",
-    "trans": "",
+    "trans": "아셀 지파에서 만 이천이요, 납달리 지파에서 만 이천이요, 므낫세 지파에서 만 이천이요",
     "words": [
       {
         "g": "Ἐκ"
@@ -436,7 +436,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:7",
-    "trans": "",
+    "trans": "시므온 지파에서 만 이천이요, 레위 지파에서 만 이천이요, 잇사갈 지파에서 만 이천이요",
     "words": [
       {
         "g": "Ἐκ"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:8",
-    "trans": "",
+    "trans": "스불론 지파에서 만 이천이요, 요셉 지파에서 만 이천이요, 베냐민 지파에서 인침을 받은 자가 만 이천이었다",
     "words": [
       {
         "g": "Ἐκ"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:9",
-    "trans": "",
+    "trans": "이 일들 후에 내가 보니, 보라, 아무도 셀 수 없는 큰 무리(오클로스 폴뤼스)가 모든 민족과 족속들과 백성들과 언어들 가운데서 나와 흰 두루마기를 입고 그들의 손에 종려나무 가지들(포이니케스)을 들고 왕좌 앞과 어린양 앞에 서 있었다",
     "words": [
       {
         "g": "Μετὰ"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:10",
-    "trans": "",
+    "trans": "그리고 그들이 큰 음성으로 부르짖어 말한다. \"구원(소테리아)은 왕좌에 앉으신 우리 하나님과 어린양께 있다\"",
     "words": [
       {
         "g": "καὶ"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:11",
-    "trans": "",
+    "trans": "그리고 모든 천사가 왕좌와 장로들과 네 생물 둘레에 서 있다가 왕좌 앞에 얼굴을 대고 엎드려 하나님께 경배하며",
     "words": [
       {
         "g": "Καὶ"
@@ -816,7 +816,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:12",
-    "trans": "",
+    "trans": "말하였다. \"아멘. 찬송과 영광과 지혜와 감사와 존귀와 능력과 힘이 우리 하나님께 영원무궁토록 있기를. 아멘\"",
     "words": [
       {
         "g": "λέγοντες·"
@@ -916,7 +916,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:13",
-    "trans": "",
+    "trans": "그리고 장로들 가운데 하나가 응답하여 나에게 말하였다. \"흰 두루마기를 입은 이 사람들은 누구며 어디서 왔느냐?\"",
     "words": [
       {
         "g": "Καὶ"
@@ -983,7 +983,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:14",
-    "trans": "",
+    "trans": "그래서 내가 그에게 \"내 주여, 당신이 아십니다\" 하고 말하였다. 그러자 그가 나에게 말하였다. \"이들은 큰 환난(뜰립시스 메갈레)에서 나오는 자들이니, 그들의 두루마기를 어린양의 피에 씻어(에플뤼난) 희게 하였다(엘류카난)",
     "words": [
       {
         "g": "Καὶ"
@@ -1086,7 +1086,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:15",
-    "trans": "",
+    "trans": "그러므로 그들이 하나님의 왕좌 앞에 있고 그의 성전에서 밤낮 그를 섬기니(라트류우신), 왕좌에 앉으신 이가 그들 위에 장막을 치시리라(스케노세이)",
     "words": [
       {
         "g": "διὰ"
@@ -1174,7 +1174,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:16",
-    "trans": "",
+    "trans": "그들이 다시는 주리지 않고 다시는 목마르지 않으며, 해나 어떤 뜨거운 열기(카우마)도 그들 위에 내리쬐지 않으리라",
     "words": [
       {
         "g": "οὐ"
@@ -1229,7 +1229,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation7'] = [
   },
   {
     "ref": "요한계시록 7:17",
-    "trans": "",
+    "trans": "이는 왕좌 가운데 계신 어린양이 그들의 목자가 되셔서(포이마네이) 그들을 생명의 물 샘들로 인도하시고(호데게세이), 하나님께서 그들의 눈에서 모든 눈물을 씻어 주실(엑살레잎세이) 것이기 때문이다\"",
     "words": [
       {
         "g": "ὅτι"
