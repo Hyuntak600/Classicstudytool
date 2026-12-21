@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   {
     "ref": "시편 30:1",
-    "trans": "",
+    "trans": "노래, 집의 봉헌(하누카트 합바이트)의 노래, 다윗의 것.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:2",
-    "trans": "",
+    "trans": "내가 당신을 높이리이다, 여호와여, 당신께서 나를 끌어올리셨고(딜리타니), 나의 원수들이 나를 이겨 기뻐하게 하지 않으셨기 때문입니다.",
     "words": [
       {
         "g": "אֲרוֹמִמְךָ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:3",
-    "trans": "",
+    "trans": "여호와 나의 하나님이여, 내가 당신께 부르짖었더니 당신께서 나를 고치셨습니다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:4",
-    "trans": "",
+    "trans": "여호와여, 당신께서 나의 영혼(나프쉬)을 스올에서 끌어올리셨고, 구덩이로 내려가는 자들에게서 나를 살리셨습니다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:5",
-    "trans": "",
+    "trans": "여호와께 노래하라, 그의 경건한 자들(하시다우)아, 그리고 그의 거룩함의 기억(제케르)을 찬양하라.",
     "words": [
       {
         "g": "זַמְּרוּ"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:6",
-    "trans": "",
+    "trans": "그의 코(진노)는 순간이요, 그의 기뻐하심(라촌) 안에 생명이 있기 때문이다. 저녁에는 울음이 머물러도, 아침에는 환호(린나)가 (있다).",
     "words": [
       {
         "g": "כִּי"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:7",
-    "trans": "",
+    "trans": "그리고 나, 내가 나의 평안함 속에서 말하였다. \"내가 영원히 흔들리지 않으리라.\"",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:8",
-    "trans": "",
+    "trans": "여호와여, 당신의 기뻐하심으로 당신께서 나의 산에 힘을 세우셨으나, 당신께서 당신의 얼굴을 숨기시니 내가 놀랐습니다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:9",
-    "trans": "",
+    "trans": "당신에게, 여호와여, 내가 부르고, 주(아도나이)께 내가 은혜를 구하였습니다.",
     "words": [
       {
         "g": "אֵלֶיךָ"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:10",
-    "trans": "",
+    "trans": "\"나의 피에, 내가 구덩이(샤하트)로 내려가는 것에 무슨 이익(베차)이 있습니까? 티끌이 당신을 찬양하겠습니까? 그것이 당신의 진실을 알리겠습니까?",
     "words": [
       {
         "g": "מַה־בֶּצַע"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:11",
-    "trans": "",
+    "trans": "들으소서, 여호와여, 그리고 나를 불쌍히 여기소서. 여호와여, 나를 돕는 이가 되소서.\"",
     "words": [
       {
         "g": "שְׁמַע־יְהוָה"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:12",
-    "trans": "",
+    "trans": "당신께서 나의 애도(미스페디)를 춤(마홀)으로 바꾸셨고, 나의 굵은 베를 푸시고 기쁨으로 나에게 띠 띠우셨습니다,",
     "words": [
       {
         "g": "הָפַכְתָּ"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms30'] = [
   },
   {
     "ref": "시편 30:13",
-    "trans": "",
+    "trans": "영광(카보드)이 당신을 노래하고 잠잠하지 않게 하시려고. 여호와 나의 하나님이여, 영원히 내가 당신을 찬양하리이다.",
     "words": [
       {
         "g": "לְמַעַן"

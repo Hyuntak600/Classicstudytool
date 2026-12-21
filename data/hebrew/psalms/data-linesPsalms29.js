@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   {
     "ref": "시편 29:1",
-    "trans": "",
+    "trans": "다윗의 노래. 여호와께 돌리라(하부), 신들의 아들들(베네 엘림)아, 여호와께 영광과 힘을 돌리라.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:2",
-    "trans": "",
+    "trans": "여호와께 그의 이름의 영광을 돌리라. 거룩함의 단장(하드라트 코데쉬)으로 여호와께 엎드리라.",
     "words": [
       {
         "g": "הָבוּ"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:3",
-    "trans": "",
+    "trans": "여호와의 소리가 물들 위에 있으니, 영광의 하나님(엘)이 우레를 치시니, 여호와께서 많은 물들 위에 (계신다).",
     "words": [
       {
         "g": "קוֹל"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:4",
-    "trans": "",
+    "trans": "여호와의 소리는 힘 있고, 여호와의 소리는 위엄(하다르)이 있다.",
     "words": [
       {
         "g": "קוֹל־יְהוָה"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:5",
-    "trans": "",
+    "trans": "여호와의 소리가 백향목들을 꺾으니, 여호와께서 레바논의 백향목들을 꺾으신다.",
     "words": [
       {
         "g": "קוֹל"
@@ -152,7 +152,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:6",
-    "trans": "",
+    "trans": "그리고 그가 그것들을 송아지처럼 뛰게 하시니, 레바논과 시룐(시르욘)을 들소(레엠)의 새끼처럼 (뛰게 하신다).",
     "words": [
       {
         "g": "וַיַּרְקִידֵם"
@@ -177,7 +177,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:7",
-    "trans": "",
+    "trans": "여호와의 소리가 불꽃들을 쪼갠다(호체브).",
     "words": [
       {
         "g": "קוֹל־יְהוָה"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:8",
-    "trans": "",
+    "trans": "여호와의 소리가 광야를 진동시키니, 여호와께서 가데스 광야를 진동시키신다.",
     "words": [
       {
         "g": "קוֹל"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:9",
-    "trans": "",
+    "trans": "여호와의 소리가 암사슴들을 산고하게 하고(예홀렐), 숲들을 벗기니, 그의 성전에서 모두가 말하기를 \"영광!\" 한다.",
     "words": [
       {
         "g": "קוֹל"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:10",
-    "trans": "",
+    "trans": "여호와께서 홍수(맙불) 위에 앉으셨으니, 여호와께서 영원히 왕으로 앉으신다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms29'] = [
   },
   {
     "ref": "시편 29:11",
-    "trans": "",
+    "trans": "여호와께서 그의 백성에게 힘(오즈)을 주시리니, 여호와께서 그의 백성을 평화(샬롬)로 축복하시리라.",
     "words": [
       {
         "g": "יְהוָה"
