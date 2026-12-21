@@ -20868,5 +20868,82 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', soon); else soon();
 })();
 </script>
+<style id="sj-vocab8-css">
+/* ===== 작품 화면(운영자: "밑이 너무 빈다. 검은 베젤은 두고 그 밑에 단어 목록, 그 옆이나 밑에 연습하기·시험보기") ===== */
+#view-vocab-work{--lb-ink:#1b1a18;--lb-card:#252320;--lb-line:rgba(255,255,255,.09);--lb-on:#EDE9E2;--lb-on2:#A8A299;--lb-hair:rgba(255,255,255,.34);--lb-lapis:#8BA4E0;--lb-chalk:#E4DED3;max-width:1180px}
+#view-vocab-work>.v3-run{position:relative;overflow:hidden;margin:4px 0 0!important;padding:28px 34px 6px!important;border:0!important;border-radius:6px 6px 0 0;background:var(--lb-ink);color:var(--lb-on)!important;font:500 26px var(--serif)!important;letter-spacing:.03em}
+#view-vocab-work>.v3-run *{color:inherit!important}
+#view-vocab-work>.v3-run::before{content:'';position:absolute;right:0;top:0;width:30%;height:100%;pointer-events:none;background:rgba(255,255,255,.035);clip-path:polygon(100% 0,100% 100%,0 0)}
+#view-vocab-work #v3Head{margin:0!important;padding:18px 34px 30px!important;border:0!important;border-radius:0 0 6px 6px;background:var(--lb-ink);color:var(--lb-on)}
+#view-vocab-work #v3Head .vh-stat b{color:var(--lb-on)!important}
+#view-vocab-work #v3Head .vh-stat span{color:var(--lb-on2)!important}
+#view-vocab-work #v3Head .vh-stat{border-color:var(--lb-line)!important}
+#view-vocab-work #v3Head .vw-bar{background:rgba(255,255,255,.1)!important}
+#view-vocab-work #v3Head .vw-bar span{background:var(--lb-chalk)!important}
+#view-vocab-work #v3Head .v3-hc{box-shadow:0 10px 18px -8px rgba(0,0,0,.85)!important}
+/* 목록 머리: 개수 + 단추 둘 */
+#view-vocab-work .v8-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 6px;padding:0 0 12px;border-bottom:1px solid var(--border)}
+#view-vocab-work .v8-bar h2{margin:0;font:500 20px var(--serif);color:var(--text-main)}
+#view-vocab-work .v8-bar h2 small{margin-left:8px;font:13px var(--sans);color:var(--text-sub)}
+#view-vocab-work .v8-bar .vw-actions{margin:0!important}
+/* 단어 목록: 원어 | 뜻 | 외움 점 */
+#vwList{columns:2 380px;column-gap:44px}
+#vwList .v8-bk{break-after:avoid;margin:18px 0 4px;font:600 12px var(--sans);letter-spacing:.04em;color:var(--text-sub)}
+#vwList .v8-bk:first-child{margin-top:8px}
+#vwList .v8-r{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) 10px;gap:14px;align-items:baseline;padding:9px 2px;border-bottom:1px solid var(--border-soft);break-inside:avoid;animation:v8In .3s ease both}
+#vwList .v8-r:nth-child(n+16){animation:none}
+#vwList .v8-g{font:500 18px/1.3 var(--serif);color:var(--text-main);overflow-wrap:anywhere}
+#vwList .v8-g small{display:block;font:13px var(--sans);color:var(--text-sub)}
+#vwList .v8-m{font:14px/1.45 var(--sans);color:var(--text-main);overflow-wrap:anywhere}
+#vwList .v8-d{width:8px;height:8px;border-radius:50%;border:1px solid var(--text-faint,var(--border));align-self:center}
+#vwList .v8-r.on .v8-d{background:var(--text-main);border-color:var(--text-main)}
+#vwList .v8-r.on .v8-g,#vwList .v8-r.on .v8-m{opacity:.6}
+#vwList .v8-more{display:block;margin:14px auto 0;padding:8px 16px;background:none;border:1px solid var(--border);border-radius:3px;font:500 13px var(--sans);color:var(--text-main);cursor:pointer;column-span:all}
+#vwList .v8-empty{color:var(--text-sub);font-size:14px}
+@keyframes v8In{from{opacity:0}to{opacity:1}}
+@media (max-width:560px){#view-vocab-work>.v3-run{padding:20px 20px 4px!important;font-size:22px!important}#view-vocab-work #v3Head{padding:14px 20px 22px!important}#view-vocab-work .v8-bar{flex-wrap:wrap}}
+@media (prefers-reduced-motion:reduce){#vwList .v8-r{animation:none}}
+</style>
+<script id="sj-vocab8-js">
+/* 작품 화면 밑에 담은 단어 목록을 그리고, 연습하기·시험보기 단추를 목록 머리로 옮긴다 */
+(function () {
+  var LIM = 60;
+  function wkOfTitle() { var t = document.getElementById('vwTitle'); if (!t) return null; var n = t.textContent, w = (vocabOverview().works || []).filter(function (x) { return x.name === n; })[0]; return w ? w.wk : null; }
+  function draw(all) {
+    var v = document.getElementById('view-vocab-work'), wk = wkOfTitle(); if (!v || !wk) return;
+    var head = document.getElementById('v3Head'), acts = v.querySelector('.vw-actions');
+    var bar = document.getElementById('vwListBar');
+    if (!bar) { bar = document.createElement('div'); bar.id = 'vwListBar'; bar.className = 'v8-bar'; bar.innerHTML = '<h2></h2>'; }
+    var list = document.getElementById('vwList');
+    if (!list) { list = document.createElement('div'); list.id = 'vwList'; }
+    var anchor = head || v.querySelector('.vw-bar') || v.querySelector('h1');
+    if (anchor && anchor.nextSibling !== bar) anchor.parentNode.insertBefore(bar, anchor.nextSibling);
+    if (bar.nextSibling !== list) bar.parentNode.insertBefore(list, bar.nextSibling);
+    if (acts && acts.parentNode !== bar) bar.appendChild(acts);
+    var data = loadVocabData(), mem = loadVocabMemorized(), rtl = SJ_workLang(wk) === 'hbo', books = vocabBooksOf(wk, data), total = 0, html = '', shown = 0;
+    books.forEach(function (b) {
+      var xs = ((data[wk] && data[wk][b]) || []).map(function (it, i) { return { it: it, n: refLineNo(it.ref), i: i }; });
+      xs.sort(function (x, y) { return (x.n || 0) - (y.n || 0) || (x.it.wIdx || 0) - (y.it.wIdx || 0) || x.i - y.i; });
+      total += xs.length;
+      if (!xs.length || (!all && shown >= LIM)) return;
+      if (books.length > 1) html += '<div class="v8-bk">' + escHtml(vocabChapLabel(wk, b)) + '</div>';
+      xs.forEach(function (x) {
+        if (!all && shown >= LIM) return; shown++;
+        var it = x.it, lem = it.lemma && normalizeForCompare(it.lemma) !== normalizeForCompare(it.g) ? it.lemma : '', on = vocabMemG2k(mem, wk, b, it);
+        html += '<div class="v8-r' + (on ? ' on' : '') + '"><div class="v8-g"' + (rtl ? ' dir="rtl"' : '') + '>' + escHtml(it.g || it.lemma || '') + (lem ? '<small>' + escHtml(lem) + '</small>' : '') + '</div><div class="v8-m">' + escHtml(glossFullText(it)) + '</div><span class="v8-d" role="img" aria-label="' + escHtml(T(on ? '외움' : '외울 단어')) + '"></span></div>';
+      });
+    });
+    bar.querySelector('h2').innerHTML = escHtml(T('담은 단어')) + '<small>' + escHtml(F('{0}개', total)) + '</small>';
+    if (!total) html = '<p class="v8-empty">' + escHtml(T('고른 범위에 단어가 없어요')) + '</p>';
+    else if (!all && total > shown) html += '<button type="button" class="v8-more">' + escHtml(F('{0}개 더 보기', total - shown)) + '</button>';
+    list.innerHTML = html;
+    var m = list.querySelector('.v8-more'); if (m) m.onclick = function () { draw(true); };
+  }
+  var o = window.openVocabWork;
+  if (typeof o === 'function') window.openVocabWork = function () { var x = o.apply(this, arguments); try { draw(false); } catch (e) {} return x; };
+  var t = document.getElementById('vwTitle');
+  if (t) new MutationObserver(function () { try { draw(false); } catch (e) {} }).observe(t, { childList: true, characterData: true, subtree: true });
+})();
+</script>
 </body>
 </html>
