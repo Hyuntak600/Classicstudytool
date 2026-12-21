@@ -181,3 +181,25 @@ test('재방문율: last_active_at 은 하루에 한 번만 고친다', async ()
   await worker.fetch(req('GET', '/api/me', { cookie }), e);
   assert.ok(e.DB.raw.prepare('SELECT last_active_at FROM users').get().last_active_at > 1000, '다음 날에는 다시 고침');
 });
+
+test('단어장: 권 배열을 단어 하나씩 나눠 올리고 다시 합친다(64KB 넘는 권도)', async () => {
+  const { splitStorage, joinStorage, MAX_VALUE, isValidRowKey } = await import('../worker/sync-keys.js');
+  const words = Array.from({ length: 900 }, (_, w) => ({ ref: 'Il.6.' + w, wIdx: w % 7, lemma: 'λόγος'.repeat(8), gloss: 'word meaning '.repeat(6) }));
+  const data = { Iliad: { '6': words } };
+  assert.ok(JSON.stringify(words).length > MAX_VALUE, '시험용 권이 64KB 를 넘어야 함');
+  const { rows, skipped } = splitStorage({ vocabData: JSON.stringify(data) });
+  assert.equal(skipped.length, 0);
+  assert.equal(rows.length, 900);
+  assert.ok(rows.every(r => r.v.length < MAX_VALUE && isValidRowKey(r.k)));
+  const back = joinStorage(rows.slice().reverse());
+  assert.deepEqual(JSON.parse(back.vocabData), data, '순서까지 그대로');
+});
+
+test('단어장: 예전 권 통째 행도 읽고, 새 행과 겹치면 새 행을 쓴다', async () => {
+  const { joinStorage } = await import('../worker/sync-keys.js');
+  const SEP = '\u001f';
+  const old = { k: ['vocabData', 'Gen', '1'].join(SEP), v: JSON.stringify([{ ref: 'a', wIdx: 0, g: 'old' }, { ref: 'b', wIdx: 1, g: 'only-old' }]) };
+  const nw = { k: ['vocabData', 'Gen', '1', 'a::0'].join(SEP), v: JSON.stringify({ i: 0, d: { ref: 'a', wIdx: 0, g: 'new' } }) };
+  const out = JSON.parse(joinStorage([old, nw]).vocabData);
+  assert.deepEqual(out.Gen['1'].map(x => x.g), ['new', 'only-old']);
+});
