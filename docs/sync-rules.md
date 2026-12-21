@@ -55,9 +55,9 @@
 ## 5. 배포 순서
 
 1. Cloudflare Secrets Store 에 `DEV_CODE` 를 넣는다(`wrangler.jsonc` 가 운영·미리보기 모두 이 이름을 묶는다. 없으면 배포가 실패할 수 있다).
-2. D1 마이그레이션 `0007_nick_id.sql` 을 미리보기 → 운영 순으로 적용한다.
-   ```
-   npx wrangler d1 migrations apply unstolen-preview --remote
-   npx wrangler d1 migrations apply unstolen-prod --remote
-   ```
+2. D1 마이그레이션 0007 — **2026-12-22 미리보기·운영 둘 다 적용함**(칸 nick_key·dev, 운영 자료 4,646행 그대로).
+   - 예전 0001~0006 은 콘솔로 넣어서 기록표 d1_migrations 가 비어 있었다. 그날 0001~0007 을 기록표에 적어 두었으므로 다음 마이그레이션부터는 아래로 한다.
+   - 운영: npx wrangler d1 migrations apply unstolen-prod --remote
+   - 미리보기 DB 는 wrangler.jsonc 의 previews 안에 있어 이름으로 못 찾는다. DB 하나만 적은 임시 설정(-c)으로 돌린다: d1_databases 에 database_name unstolen-preview, database_id 8793e7cf-23bc-4be1-bee6-961730d3156e, migrations_dir 은 저장소 migrations 의 절대 경로.
+   - 콘솔에 SQL 을 직접 넣지 않는다(기록표가 어긋남). 넣었으면 d1_migrations 에 파일 이름을 같이 적는다.
 3. Worker 와 앱(shell.html)을 함께 배포한다. 앱만 먼저 나가면 아이디 정하기가 실패한다(서버가 아직 예전 닉네임 규칙).
