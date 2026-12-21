@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms67'] = [
   {
     "ref": "시편 67:1",
-    "trans": "",
+    "trans": "지휘자에게, 현악기들에 맞추어, 노래, 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּח"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms67'] = [
   },
   {
     "ref": "시편 67:2",
-    "trans": "",
+    "trans": "하나님께서 우리를 불쌍히 여기시고 우리를 축복하시며, 그의 얼굴을 우리와 함께 비추시기를. 셀라",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms67'] = [
   },
   {
     "ref": "시편 67:3",
-    "trans": "",
+    "trans": "땅에서 당신의 길이, 모든 민족들 가운데서 당신의 구원이 알려지도록.",
     "words": [
       {
         "g": "לָדַעַת"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms67'] = [
   },
   {
     "ref": "시편 67:4",
-    "trans": "",
+    "trans": "백성들이 당신을 찬양하게 하소서, 하나님이여. 백성들이 모두 당신을 찬양하게 하소서.",
     "words": [
       {
         "g": "יוֹדוּךָ"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms67'] = [
   },
   {
     "ref": "시편 67:5",
-    "trans": "",
+    "trans": "민족들(레움밈)이 기뻐하고 환호하게 하소서. 당신께서 곧음(미쇼르)으로 백성들을 재판하시고, 땅의 민족들을 인도하시기(탄헴) 때문입니다. 셀라",
     "words": [
       {
         "g": "יִשְׂמְחוּ"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms67'] = [
   },
   {
     "ref": "시편 67:6",
-    "trans": "",
+    "trans": "백성들이 당신을 찬양하게 하소서, 하나님이여. 백성들이 모두 당신을 찬양하게 하소서.",
     "words": [
       {
         "g": "יוֹדוּךָ"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms67'] = [
   },
   {
     "ref": "시편 67:7",
-    "trans": "",
+    "trans": "땅이 그것의 소출(예불라)을 내었으니, 하나님, 우리의 하나님께서 우리를 축복하시리라.",
     "words": [
       {
         "g": "אֶרֶץ"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms67'] = [
   },
   {
     "ref": "시편 67:8",
-    "trans": "",
+    "trans": "하나님께서 우리를 축복하시리니, 땅의 모든 끝들이 그를 경외하리라.",
     "words": [
       {
         "g": "יְבָרְכֵנוּ"

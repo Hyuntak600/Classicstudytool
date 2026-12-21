@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   {
     "ref": "시편 68:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 것, 노래, 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:2",
-    "trans": "",
+    "trans": "하나님께서 일어나시니 그의 원수들이 흩어지고, 그를 미워하는 자들이 그의 얼굴 앞에서 달아난다.",
     "words": [
       {
         "g": "יָקוּם"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:3",
-    "trans": "",
+    "trans": "연기가 몰려가듯이 당신께서 그들을 몰아내소서. 밀랍이 불 앞에서 녹듯이 악인들이 하나님 앞에서 망하게 하소서.",
     "words": [
       {
         "g": "כְּהִנְדֹּף"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:4",
-    "trans": "",
+    "trans": "그러나 의인들은 기뻐하고 하나님 앞에서 즐거워하며, 기쁨으로 크게 뛰게(야시수) 하소서.",
     "words": [
       {
         "g": "וְצַדִּיקִים"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:5",
-    "trans": "",
+    "trans": "하나님을 노래하라, 그의 이름을 찬송하라. 광야들(아라보트)을 타고 오시는 이를 위하여 길을 쌓으라. 야(야흐)가 그의 이름이니, 그의 앞에서 크게 기뻐하라.",
     "words": [
       {
         "g": "שִׁירוּ"
@@ -155,7 +155,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:6",
-    "trans": "",
+    "trans": "고아들의 아버지시요 과부들의 재판관(다얀)이신 하나님께서 그의 거룩한 처소에 계신다.",
     "words": [
       {
         "g": "אֲבִי"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:7",
-    "trans": "",
+    "trans": "하나님은 외로운 자들(예히딤)을 집에 거하게 하시고, 갇힌 자들을 형통함(코샤로트)으로 이끌어 내시나, 거역하는 자들은 메마른 땅에 거한다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -223,7 +223,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:8",
-    "trans": "",
+    "trans": "하나님이여, 당신께서 당신의 백성 앞에서 나가실 때에, 당신께서 광야(예쉬몬)를 행진하실 때에, 셀라",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -251,7 +251,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:9",
-    "trans": "",
+    "trans": "땅이 흔들리고 하늘도 하나님 앞에서 떨어졌으니(나테푸), 이 시내도 하나님 앞에서, 이스라엘의 하나님 앞에서 (흔들렸습니다).",
     "words": [
       {
         "g": "אֶרֶץ"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:10",
-    "trans": "",
+    "trans": "넉넉한 비(게쉠 네다보트)를 당신께서 뿌리셨으니, 하나님이여, 당신의 상속이 지쳤을 때에 당신께서 그것을 굳게 하셨습니다.",
     "words": [
       {
         "g": "גֶּשֶׁם"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:11",
-    "trans": "",
+    "trans": "당신의 무리(하야테카)가 그 안에 거하였으니, 당신의 좋으심으로 당신께서 가난한 자를 위하여 준비하셨습니다, 하나님이여.",
     "words": [
       {
         "g": "חַיָּתְךָ"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:12",
-    "trans": "",
+    "trans": "주(아도나이)께서 말씀을 주시니, 소식을 전하는 여자들(함바세로트)이 큰 군대이다.",
     "words": [
       {
         "g": "אֲדֹנָי"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:13",
-    "trans": "",
+    "trans": "군대들의 왕들이 달아나고 달아나니(이드돈 이드돈), 집에 머무는 여자(네와트 바이트)가 노략물을 나눈다.",
     "words": [
       {
         "g": "מַלְכֵי"
@@ -403,7 +403,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:14",
-    "trans": "",
+    "trans": "너희가 양 우리들(쉐파타임) 사이에 누워도, 은으로 입힌 비둘기의 날개들, 푸른 금빛(예라크라크 하루츠)의 그것의 깃들이 (있다).",
     "words": [
       {
         "g": "אִם־תִּשְׁכְּבוּן"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:15",
-    "trans": "",
+    "trans": "전능자(샤다이)가 거기서 왕들을 흩으실 때에, 살몬에 눈이 내렸다.",
     "words": [
       {
         "g": "בְּפָרֵשׂ"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:16",
-    "trans": "",
+    "trans": "하나님의 산은 바산의 산이요, 봉우리들(가브눈님)의 산은 바산의 산이다.",
     "words": [
       {
         "g": "הַר־אֱלֹהִים"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:17",
-    "trans": "",
+    "trans": "어찌하여 너희가 시기하느냐(테랏체둔), 봉우리들의 산들아, 하나님께서 그의 거처로 원하신 그 산을? 참으로 여호와께서 영원히 거하시리라.",
     "words": [
       {
         "g": "לָמָּה"
@@ -527,7 +527,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:18",
-    "trans": "",
+    "trans": "하나님의 병거는 만만, 천천(알페 쉰안)이니, 주께서 그들 가운데, 시내, 거룩한 곳에 (계신다).",
     "words": [
       {
         "g": "רֶכֶב"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:19",
-    "trans": "",
+    "trans": "당신께서 높은 곳으로 오르셨고, 포로를 사로잡으셨으며(샤비타 셰비), 사람(아담)에게서 선물들을 받으셨습니다. 또한 거역하는 자들도, 야 하나님(야흐 엘로힘)께서 거하시도록.",
     "words": [
       {
         "g": "עָלִיתָ"
@@ -604,7 +604,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:20",
-    "trans": "",
+    "trans": "주께서 송축받으시기를, 날마다 그가 우리를 위하여 짐을 지시니(야아마스), 그 하나님(하엘)은 우리의 구원이시다. 셀라",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -635,7 +635,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:21",
-    "trans": "",
+    "trans": "그 하나님은 우리에게 구원들의 하나님이시니, 여호와 주께 죽음에서 나가는 길들(토차오트)이 있다.",
     "words": [
       {
         "g": "הָאֵל"
@@ -666,7 +666,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:22",
-    "trans": "",
+    "trans": "참으로 하나님께서 그의 원수들의 머리를, 그의 죄들(아샤마우) 가운데 다니는 자의 털 많은 정수리를 깨뜨리시리라.",
     "words": [
       {
         "g": "אַךְ־אֱלֹהִים"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:23",
-    "trans": "",
+    "trans": "주께서 말씀하셨다. \"바산에서 내가 돌이키리니, 바다의 깊은 곳들에서 내가 돌이키리라,",
     "words": [
       {
         "g": "אָמַר"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:24",
-    "trans": "",
+    "trans": "너의 발이 피 속에서 씻기고(팀하츠), 너의 개들의 혀가 원수들에게서 그것의 몫을 얻게 하려고.\"",
     "words": [
       {
         "g": "לְמַעַן"
@@ -756,7 +756,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:25",
-    "trans": "",
+    "trans": "그들이 당신의 행진들(할리호테카)을 보았으니, 하나님이여, 나의 하나님, 나의 왕께서 성소로 가시는 행진들입니다.",
     "words": [
       {
         "g": "רָאוּ"
@@ -784,7 +784,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:26",
-    "trans": "",
+    "trans": "노래하는 자들이 앞서고, 현악기 연주자들이 뒤따르며, 소고 치는 처녀들(알라모트) 가운데에서.",
     "words": [
       {
         "g": "קִדְּמוּ"
@@ -812,7 +812,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:27",
-    "trans": "",
+    "trans": "회중들 안에서 하나님을 송축하라, 이스라엘의 샘에서 (난 자들아), 주를.",
     "words": [
       {
         "g": "בְּמַקְהֵלוֹת"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:28",
-    "trans": "",
+    "trans": "거기에 그들을 다스리는 어린(차이르) 베냐민, 유다의 지휘관들과 그들의 무리(리그마탐), 스불론의 지휘관들, 납달리의 지휘관들이 있다.",
     "words": [
       {
         "g": "שָׁם"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:29",
-    "trans": "",
+    "trans": "너의 하나님께서 너의 힘을 명령하셨으니, 하나님이여, 당신께서 우리를 위하여 행하신 것을 강하게 하소서.",
     "words": [
       {
         "g": "צִוָּה"
@@ -908,7 +908,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:30",
-    "trans": "",
+    "trans": "예루살렘 위의 당신의 성전 때문에 왕들이 당신께 예물(샤이)을 가져오리이다.",
     "words": [
       {
         "g": "מֵהֵיכָלֶךָ"
@@ -933,7 +933,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:31",
-    "trans": "",
+    "trans": "갈대의 짐승(하야트 카네)과 수소들의 무리를 백성들의 송아지들과 함께 꾸짖으소서, 은 조각들을 가지고 엎드리는 자들을. 전쟁을 기뻐하는 백성들을 흩으셨습니다.",
     "words": [
       {
         "g": "גְּעַר"
@@ -979,7 +979,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:32",
-    "trans": "",
+    "trans": "귀족들(하슈마님)이 이집트에서 오고, 구스가 그의 손을 하나님께로 서둘러 내밀리라.",
     "words": [
       {
         "g": "יֶאֱתָיוּ"
@@ -1010,7 +1010,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:33",
-    "trans": "",
+    "trans": "땅의 왕국들아, 하나님께 노래하라, 주를 찬송하라. 셀라",
     "words": [
       {
         "g": "מַמְלְכוֹת"
@@ -1038,7 +1038,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:34",
-    "trans": "",
+    "trans": "옛적부터 하늘의 하늘을 타신 이에게. 보라, 그가 그의 소리, 힘의 소리를 내신다.",
     "words": [
       {
         "g": "לָרֹכֵב"
@@ -1069,7 +1069,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:35",
-    "trans": "",
+    "trans": "하나님께 힘을 돌리라. 그의 위엄(가아와토)은 이스라엘 위에, 그의 힘은 구름(쉐하킴) 속에 있다.",
     "words": [
       {
         "g": "תְּנוּ"
@@ -1097,7 +1097,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms68'] = [
   },
   {
     "ref": "시편 68:36",
-    "trans": "",
+    "trans": "하나님이여, 당신의 성소들에서 당신은 두려우십니다. 이스라엘의 하나님(엘), 그가 백성에게 힘과 능력들(타아추모트)을 주신다. 하나님께서 송축받으시기를!",
     "words": [
       {
         "g": "נוֹרָא"

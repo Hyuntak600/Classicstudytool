@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   {
     "ref": "시편 66:1",
-    "trans": "",
+    "trans": "지휘자에게, 노래, 노래(미즈모르). 하나님께 외치라(하리우), 온 땅아.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:2",
-    "trans": "",
+    "trans": "그의 이름의 영광을 노래하라. 그의 찬양에 영광을 두라.",
     "words": [
       {
         "g": "זַמְּרוּ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:3",
-    "trans": "",
+    "trans": "하나님께 말하라. \"당신의 일들이 얼마나 두려운지요! 당신의 힘의 많음으로 당신의 원수들이 당신께 굽실거립니다(예카하슈).",
     "words": [
       {
         "g": "אִמְרוּ"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:4",
-    "trans": "",
+    "trans": "온 땅이 당신께 엎드리고 당신을 노래하며, 당신의 이름을 노래합니다.\" 셀라",
     "words": [
       {
         "g": "כָּל־הָאָרֶץ"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:5",
-    "trans": "",
+    "trans": "오라, 그리고 하나님의 행하신 일들을 보라. 사람의 아들들에게 하시는 일(알릴라)이 두렵도다.",
     "words": [
       {
         "g": "לְכוּ"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:6",
-    "trans": "",
+    "trans": "그가 바다를 마른 땅으로 바꾸셨으니, 강을 그들이 발로 건넜다. 거기서 우리가 그 안에서 기뻐하자.",
     "words": [
       {
         "g": "הָפַךְ"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:7",
-    "trans": "",
+    "trans": "그의 용맹으로 영원히 다스리시니, 그의 눈이 민족들을 살피신다. 거역하는 자들(하소레림)이 스스로 높이지 못하리라. 셀라",
     "words": [
       {
         "g": "מֹשֵׁל"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:8",
-    "trans": "",
+    "trans": "백성들아, 우리 하나님을 송축하고, 그의 찬양의 소리를 들리게 하라,",
     "words": [
       {
         "g": "בָּרְכוּ"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:9",
-    "trans": "",
+    "trans": "우리의 영혼(나프쉐누)을 생명 안에 두시고, 우리의 발이 흔들림(모트)에 주어지지 않게 하신 이시다.",
     "words": [
       {
         "g": "הַשָּׂם"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:10",
-    "trans": "",
+    "trans": "당신께서 우리를 시험하셨으니, 하나님이여, 은을 정련하듯이 우리를 정련하셨습니다.",
     "words": [
       {
         "g": "כִּי־בְחַנְתָּנוּ"
@@ -280,7 +280,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:11",
-    "trans": "",
+    "trans": "당신께서 우리를 그물(메추다)로 데려가시고, 우리의 허리에 짓누르는 것(무아카)을 두셨습니다.",
     "words": [
       {
         "g": "הֲבֵאתָנוּ"
@@ -302,7 +302,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:12",
-    "trans": "",
+    "trans": "당신께서 사람(에노쉬)을 우리의 머리 위로 타게 하셨으니, 우리가 불과 물을 지나갔으나, 당신께서 우리를 넘치는 곳(르와야)으로 이끌어 내셨습니다.",
     "words": [
       {
         "g": "הִרְכַּבְתָּ"
@@ -330,7 +330,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:13",
-    "trans": "",
+    "trans": "내가 번제들을 가지고 당신의 집에 들어가, 나의 서원들을 당신께 갚으리이다,",
     "words": [
       {
         "g": "אָבוֹא"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:14",
-    "trans": "",
+    "trans": "나의 입술이 열어 말하고 나의 입이 나의 고난 중에 말한 것들을.",
     "words": [
       {
         "g": "אֲשֶׁר־פָּצוּ"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:15",
-    "trans": "",
+    "trans": "살진 것들의 번제들을 숫양들의 향기와 함께 당신께 올리고, 수소들과 숫염소들을 드리리이다. 셀라",
     "words": [
       {
         "g": "עֹלוֹת"
@@ -408,7 +408,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:16",
-    "trans": "",
+    "trans": "오라, 들으라, 하나님을 경외하는 모든 자들아. 그가 나의 영혼에게 행하신 것을 내가 이야기하리라.",
     "words": [
       {
         "g": "לְכוּ־שִׁמְעוּ"
@@ -436,7 +436,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:17",
-    "trans": "",
+    "trans": "그에게 나의 입으로 내가 불렀고, 높임(로맘)이 나의 혀 아래에 있었다.",
     "words": [
       {
         "g": "אֵלָיו"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:18",
-    "trans": "",
+    "trans": "만일 내가 나의 마음에 악(아웬)을 보았다면(품었다면), 주(아도나이)께서 듣지 않으셨으리라.",
     "words": [
       {
         "g": "אָוֶן"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:19",
-    "trans": "",
+    "trans": "그러나 하나님께서 들으셨으니, 그가 나의 기도의 소리에 주의하셨다.",
     "words": [
       {
         "g": "אָכֵן"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms66'] = [
   },
   {
     "ref": "시편 66:20",
-    "trans": "",
+    "trans": "하나님께서 송축받으시기를! 그가 나의 기도와 그의 인애(헤세드)를 나에게서 치우지 않으셨다.",
     "words": [
       {
         "g": "בָּרוּךְ"
