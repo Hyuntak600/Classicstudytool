@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms126'] = [
   {
     "ref": "시편 126:1",
-    "trans": "",
+    "trans": "올라감의 노래. 여호와께서 시온의 돌아옴(쉬바트)을 돌이키실 때에, 우리는 꿈꾸는 자들 같았다.",
     "words": [
       {
         "g": "שִׁיר"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms126'] = [
   },
   {
     "ref": "시편 126:2",
-    "trans": "",
+    "trans": "그때에 우리의 입이 웃음으로, 우리의 혀가 환호로 가득하였다. 그때에 그들이 민족들 가운데서 말하였다. \"여호와께서 이들과 함께 크게 행하셨다.\"",
     "words": [
       {
         "g": "אָז"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms126'] = [
   },
   {
     "ref": "시편 126:3",
-    "trans": "",
+    "trans": "여호와께서 우리와 함께 크게 행하셨으니, 우리가 기뻐하였다.",
     "words": [
       {
         "g": "הִגְדִּיל"
@@ -105,7 +105,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms126'] = [
   },
   {
     "ref": "시편 126:4",
-    "trans": "",
+    "trans": "돌이키소서, 여호와여, 우리의 사로잡힘(쉐비테누)을, 남방(네게브)의 시내들처럼.",
     "words": [
       {
         "g": "שׁוּבָה"
@@ -127,7 +127,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms126'] = [
   },
   {
     "ref": "시편 126:5",
-    "trans": "",
+    "trans": "눈물로 씨 뿌리는 자들은 환호로 거두리라.",
     "words": [
       {
         "g": "הַזֹּרְעִים"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms126'] = [
   },
   {
     "ref": "시편 126:6",
-    "trans": "",
+    "trans": "씨 자루(메셰크 하자라)를 들고 울며 가고 가는 자는, 그의 곡식 단들을 들고 환호하며 오고 오리라.",
     "words": [
       {
         "g": "הָלוֹךְ"
