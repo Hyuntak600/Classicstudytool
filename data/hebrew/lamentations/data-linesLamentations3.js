@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   {
     "ref": "예레미야애가 3:1",
-    "trans": "",
+    "trans": "나는 그의 분노(에브라토)의 막대기로 고난을 본 사내(하게베르)이다",
     "words": [
       {
         "g": "אֲנִי"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:2",
-    "trans": "",
+    "trans": "그가 나를 이끌어 어둠 속으로 가게 하셨고 빛이 아니다",
     "words": [
       {
         "g": "אוֹתִי"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:3",
-    "trans": "",
+    "trans": "참으로 나에게 그가 돌이켜 종일토록 그의 손을 뒤집으신다",
     "words": [
       {
         "g": "אַךְ"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:4",
-    "trans": "",
+    "trans": "그가 나의 살과 나의 가죽을 쇠하게 하셨고, 나의 뼈들을 부수셨다",
     "words": [
       {
         "g": "בִּלָּה"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:5",
-    "trans": "",
+    "trans": "그가 나를 향하여 쌓으시고, 독(로쉬)과 고생(텔라아)으로 둘러싸셨다",
     "words": [
       {
         "g": "בָּנָה"
@@ -119,7 +119,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:6",
-    "trans": "",
+    "trans": "어두운 곳들에 나를 앉히셨으니, 영원히 죽은 자들 같다",
     "words": [
       {
         "g": "בְּמַחֲשַׁכִּים"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:7",
-    "trans": "",
+    "trans": "그가 나를 둘러막으셔서 내가 나가지 못하니, 나의 놋 사슬(네후쉬티)을 무겁게 하셨다",
     "words": [
       {
         "g": "גָּדַר"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:8",
-    "trans": "",
+    "trans": "또한 내가 부르짖고 도움을 외칠지라도, 그가 나의 기도를 막으셨다(사탐)",
     "words": [
       {
         "g": "גַּם"
@@ -188,7 +188,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:9",
-    "trans": "",
+    "trans": "그가 다듬은 돌(가지트)로 나의 길들을 막으시고, 나의 길들(네티보타이)을 굽게 하셨다",
     "words": [
       {
         "g": "גָּדַר"
@@ -210,7 +210,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:10",
-    "trans": "",
+    "trans": "그는 나에게 매복한 곰이요, 숨은 곳들에 있는 사자이다",
     "words": [
       {
         "g": "דֹּב"
@@ -235,7 +235,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:11",
-    "trans": "",
+    "trans": "그가 나의 길들을 비키게 하시고 나를 찢으셨으며(예팟셰헤니), 나를 황폐하게 하셨다",
     "words": [
       {
         "g": "דְּרָכַי"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:12",
-    "trans": "",
+    "trans": "그가 그의 활을 당기시고 나를 화살의 과녁(맛타라)으로 세우셨다",
     "words": [
       {
         "g": "דָּרַךְ"
@@ -279,7 +279,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:13",
-    "trans": "",
+    "trans": "그가 그의 화살통의 아들들(화살들)을 나의 콩팥(킬요타이)에 들어오게 하셨다",
     "words": [
       {
         "g": "הֵבִיא"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:14",
-    "trans": "",
+    "trans": "내가 나의 모든 백성에게 웃음거리가 되었고, 종일토록 그들의 노래(네기나탐)가 되었다",
     "words": [
       {
         "g": "הָיִיתִי"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:15",
-    "trans": "",
+    "trans": "그가 나를 쓴 것들(메로림)로 배불리시고, 쑥(라아나)으로 흠뻑 취하게 하셨다",
     "words": [
       {
         "g": "הִשְׂבִּיעַנִי"
@@ -339,7 +339,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:16",
-    "trans": "",
+    "trans": "그리고 그가 자갈로 나의 이를 부러뜨리시고, 나를 재 속에 웅크리게 하셨다(히크피샤니)",
     "words": [
       {
         "g": "וַיַּגְרֵס"
@@ -361,7 +361,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:17",
-    "trans": "",
+    "trans": "그리고 주께서 나의 영혼을 평화(샬롬)에서 버리셨으니, 내가 좋은 것을 잊었다",
     "words": [
       {
         "g": "וַתִּזְנַח"
@@ -383,7 +383,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:18",
-    "trans": "",
+    "trans": "그리고 내가 말하였다. \"나의 영속(니츠히)과 여호와께로부터 오는 나의 소망(토할티)이 멸망하였다.\"",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:19",
-    "trans": "",
+    "trans": "나의 고난과 나의 떠돎, 쑥과 독을 기억하소서",
     "words": [
       {
         "g": "זְכָר־עָנְיִי"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:20",
-    "trans": "",
+    "trans": "나의 영혼이 기억하고 기억하여(자코르 티즈코르) 내 안에서 가라앉습니다(케티브 와타시아흐; 케레 와타쇼아흐)",
     "words": [
       {
         "g": "זָכוֹר"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:21",
-    "trans": "",
+    "trans": "이것을 내가 나의 마음에 돌이키니, 그러므로 내가 기다린다(오힐)",
     "words": [
       {
         "g": "זֹאת"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:22",
-    "trans": "",
+    "trans": "여호와의 인애들(하스데)이니, 참으로 우리가 끝나지 않았다. 참으로 그의 긍휼들(라하마우)이 다하지 않았다",
     "words": [
       {
         "g": "חַסְדֵי"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:23",
-    "trans": "",
+    "trans": "아침마다 새로우니, 주의 신실하심(에무나테카)이 크도다",
     "words": [
       {
         "g": "חֲדָשִׁים"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:24",
-    "trans": "",
+    "trans": "\"여호와는 나의 몫(헬키)이다.\" 나의 영혼이 말하였다. \"그러므로 내가 그를 기다리리라.\"",
     "words": [
       {
         "g": "חֶלְקִי"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:25",
-    "trans": "",
+    "trans": "여호와는 그를 바라는 자(코와우)에게, 그를 찾는 영혼에게 선하시다",
     "words": [
       {
         "g": "טוֹב"
@@ -565,7 +565,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:26",
-    "trans": "",
+    "trans": "여호와의 구원(테슈아)을 잠잠히 기다리는 것이 선하다",
     "words": [
       {
         "g": "טוֹב"
@@ -587,7 +587,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:27",
-    "trans": "",
+    "trans": "사내가 그의 젊을 때에 멍에를 메는 것이 선하다",
     "words": [
       {
         "g": "טוֹב"
@@ -609,7 +609,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:28",
-    "trans": "",
+    "trans": "그가 홀로 앉아 잠잠할 것이니, 그가 그것을 그에게 지우셨기 때문이다",
     "words": [
       {
         "g": "יֵשֵׁב"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:29",
-    "trans": "",
+    "trans": "그가 그의 입을 티끌에 댈 것이니, 혹시 소망(티크와)이 있을지 모른다",
     "words": [
       {
         "g": "יִתֵּן"
@@ -659,7 +659,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:30",
-    "trans": "",
+    "trans": "그가 그를 치는 자에게 뺨을 대어 주고, 수치로 배부를 것이다",
     "words": [
       {
         "g": "יִתֵּן"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:31",
-    "trans": "",
+    "trans": "참으로 주(아도나이)께서 영원히 버리지 않으시리라",
     "words": [
       {
         "g": "כִּי"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:32",
-    "trans": "",
+    "trans": "참으로 그가 괴롭게 하셨을지라도 그의 많은 인애(케티브 하스도; 케레 하사다우)대로 긍휼히 여기시리라",
     "words": [
       {
         "g": "כִּי"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:33",
-    "trans": "",
+    "trans": "참으로 그가 그의 마음으로부터(밀리보) 사람의 아들들을 괴롭게 하시거나 근심하게 하시지 않는다",
     "words": [
       {
         "g": "כִּי"
@@ -750,7 +750,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:34",
-    "trans": "",
+    "trans": "땅의 모든 갇힌 자들을 그의 발아래 짓밟는 것,",
     "words": [
       {
         "g": "לְדַכֵּא"
@@ -775,7 +775,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:35",
-    "trans": "",
+    "trans": "지극히 높으신 이(엘욘)의 얼굴 앞에서 사내의 판결을 굽게 하는 것,",
     "words": [
       {
         "g": "לְהַטּוֹת"
@@ -797,7 +797,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:36",
-    "trans": "",
+    "trans": "사람을 그의 소송에서 굽게 하는 것을 주께서 보지 않으셨느냐(기뻐하지 않으신다)?",
     "words": [
       {
         "g": "לְעַוֵּת"
@@ -822,7 +822,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:37",
-    "trans": "",
+    "trans": "주께서 명령하지 않으셨는데 누가 말하여 그것이 이루어졌느냐?",
     "words": [
       {
         "g": "מִי"
@@ -850,7 +850,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:38",
-    "trans": "",
+    "trans": "지극히 높으신 이의 입에서 재앙들과 선이 나오지 않느냐?",
     "words": [
       {
         "g": "מִפִּי"
@@ -875,7 +875,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:39",
-    "trans": "",
+    "trans": "살아 있는 사람이 어찌 원망하겠느냐(이트오넨)? 사내가 그의 죄들 때문에 (원망하겠느냐)?",
     "words": [
       {
         "g": "מַה־יִּתְאוֹנֵן"
@@ -897,7 +897,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:40",
-    "trans": "",
+    "trans": "우리가 우리의 길들을 살피고 조사하여 여호와께로 돌아가자(나슈바)",
     "words": [
       {
         "g": "נַחְפְּשָׂה"
@@ -919,7 +919,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:41",
-    "trans": "",
+    "trans": "우리의 마음을 손바닥들과 함께 하늘에 계신 하나님(엘)께로 들자",
     "words": [
       {
         "g": "נִשָּׂא"
@@ -941,7 +941,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:42",
-    "trans": "",
+    "trans": "\"우리가 반역하고 거역하였으니, 주께서 용서하지 않으셨습니다(로 살라흐타).",
     "words": [
       {
         "g": "נַחְנוּ"
@@ -966,7 +966,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:43",
-    "trans": "",
+    "trans": "주께서 코(진노)로 (자신을) 덮으시고 우리를 뒤쫓으시며, 죽이시고 아끼지 않으셨습니다.",
     "words": [
       {
         "g": "סַכֹּתָה"
@@ -991,7 +991,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:44",
-    "trans": "",
+    "trans": "주께서 구름으로 자신을 덮으셔서 기도가 지나가지 못하게 하셨습니다.",
     "words": [
       {
         "g": "סַכּוֹתָה"
@@ -1013,7 +1013,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:45",
-    "trans": "",
+    "trans": "주께서 우리를 백성들 가운데 쓰레기(세히)와 버려진 것으로 만드셨습니다.",
     "words": [
       {
         "g": "סְחִי"
@@ -1035,7 +1035,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:46",
-    "trans": "",
+    "trans": "우리의 모든 원수들이 우리를 향하여 그들의 입을 벌렸습니다.",
     "words": [
       {
         "g": "פָּצוּ"
@@ -1054,7 +1054,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:47",
-    "trans": "",
+    "trans": "공포와 함정(파하드 와파하트), 황폐함과 파멸이 우리에게 있었습니다.\"",
     "words": [
       {
         "g": "פַּחַד"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:48",
-    "trans": "",
+    "trans": "나의 백성의 딸의 파멸 때문에 나의 눈에서 물의 시내들(팔게 마임)이 흘러내린다",
     "words": [
       {
         "g": "פַּלְגֵי־מַיִם"
@@ -1101,7 +1101,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:49",
-    "trans": "",
+    "trans": "나의 눈이 쏟아져 그치지 않으니, 쉼(하푸고트)이 없다",
     "words": [
       {
         "g": "עֵינִי"
@@ -1126,7 +1126,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:50",
-    "trans": "",
+    "trans": "여호와께서 하늘에서 내려다보시고 보실 때까지",
     "words": [
       {
         "g": "עַד־יַשְׁקִיף"
@@ -1145,7 +1145,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:51",
-    "trans": "",
+    "trans": "나의 성읍의 모든 딸들 때문에 나의 눈이 나의 영혼을 괴롭게 한다(올렐라)",
     "words": [
       {
         "g": "עֵינִי"
@@ -1170,7 +1170,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:52",
-    "trans": "",
+    "trans": "까닭 없이(힌남) 나의 원수들이 새처럼 나를 사냥하고 사냥하였다(초드 차두니)",
     "words": [
       {
         "g": "צוֹד"
@@ -1192,7 +1192,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:53",
-    "trans": "",
+    "trans": "그들이 구덩이(보르)에서 나의 생명을 끊고(차메투) 나에게 돌을 던졌다",
     "words": [
       {
         "g": "צָמְתוּ"
@@ -1214,7 +1214,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:54",
-    "trans": "",
+    "trans": "물들이 나의 머리 위에 넘쳤으니, 내가 말하였다. \"내가 끊어졌다(니그자르티).\"",
     "words": [
       {
         "g": "צָפוּ־מַיִם"
@@ -1233,7 +1233,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:55",
-    "trans": "",
+    "trans": "\"내가 가장 낮은 구덩이(보르 타흐티요트)에서 주의 이름을 불렀습니다, 여호와여.",
     "words": [
       {
         "g": "קָרָאתִי"
@@ -1255,7 +1255,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:56",
-    "trans": "",
+    "trans": "주께서 나의 소리를 들으셨으니, 나의 숨(레와하티), 나의 부르짖음에 주의 귀를 숨기지 마소서.",
     "words": [
       {
         "g": "קוֹלִי"
@@ -1280,7 +1280,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:57",
-    "trans": "",
+    "trans": "내가 주를 부르던 날에 주께서 가까이 오셔서 말씀하셨습니다. '두려워하지 말라.'",
     "words": [
       {
         "g": "קָרַבְתָּ"
@@ -1302,7 +1302,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:58",
-    "trans": "",
+    "trans": "주(아도나이)여, 주께서 나의 영혼의 소송들을 변론하셨고(라브타), 나의 생명을 속량하셨습니다(가알타).",
     "words": [
       {
         "g": "רַבְתָּ"
@@ -1327,7 +1327,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:59",
-    "trans": "",
+    "trans": "여호와여, 주께서 나에게 행한 굽은 것(아와타티)을 보셨으니, 나의 판결을 판결하소서.",
     "words": [
       {
         "g": "רָאִיתָה"
@@ -1349,7 +1349,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:60",
-    "trans": "",
+    "trans": "주께서 그들의 모든 보복, 나를 향한 그들의 모든 생각들을 보셨습니다.",
     "words": [
       {
         "g": "רָאִיתָה"
@@ -1368,7 +1368,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:61",
-    "trans": "",
+    "trans": "여호와여, 주께서 그들의 조롱, 나를 향한 그들의 모든 생각들을 들으셨습니다.",
     "words": [
       {
         "g": "שָׁמַעְתָּ"
@@ -1390,7 +1390,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:62",
-    "trans": "",
+    "trans": "나를 대적하여 일어나는 자들의 입술과 종일토록 나를 향한 그들의 중얼거림(헤그요남)을 (들으셨습니다).",
     "words": [
       {
         "g": "שִׂפְתֵי"
@@ -1412,7 +1412,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:63",
-    "trans": "",
+    "trans": "그들의 앉음과 그들의 일어섬을 살펴보소서. 나는 그들의 노래(만기나탐)입니다.",
     "words": [
       {
         "g": "שִׁבְתָּם"
@@ -1434,7 +1434,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:64",
-    "trans": "",
+    "trans": "여호와여, 그들의 손의 행위대로 그들에게 갚음(게물)을 돌려주소서.",
     "words": [
       {
         "g": "תָּשִׁיב"
@@ -1459,7 +1459,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:65",
-    "trans": "",
+    "trans": "그들에게 마음의 덮개(메긴나트 레브, 완고함)를 주시고, 주의 저주(타알라테카)를 그들에게 (주소서).",
     "words": [
       {
         "g": "תִּתֵּן"
@@ -1481,7 +1481,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:66",
-    "trans": "",
+    "trans": "코(진노)로 뒤쫓으시고 여호와의 하늘 아래에서 그들을 멸하소서.\"",
     "words": [
       {
         "g": "תִּרְדֹּף"
