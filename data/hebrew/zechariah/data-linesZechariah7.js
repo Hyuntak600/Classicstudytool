@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   {
     "ref": "스가랴 7:1",
-    "trans": "",
+    "trans": "그리고 다리오 왕 제사년 아홉째 달, 곧 기슬래 월 사일에 여호와의 말씀이 스가랴에게 임하였다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:2",
-    "trans": "",
+    "trans": "그리고 벧엘이 사레셀과 레겜멜렉과 그의 사람들을 보내어 여호와의 얼굴을 누그러뜨리게(레할로트) 하였으니,",
     "words": [
       {
         "g": "וַיִּשְׁלַח"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:3",
-    "trans": "",
+    "trans": "만군의 여호와의 집에 있는 제사장들과 선지자들에게 말하여 이르기를 \"내가 여러 해 동안 행한 것처럼, 다섯째 달에 울며 자신을 구별하여야(힌나제르) 하겠습니까?\" 하게 하였다",
     "words": [
       {
         "g": "לֵאמֹר"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:4",
-    "trans": "",
+    "trans": "그리고 만군의 여호와의 말씀이 나에게 임하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:5",
-    "trans": "",
+    "trans": "\"그 땅의 모든 백성과 제사장들에게 말하여 이르라. '너희가 이 칠십 년 동안 다섯째 달과 일곱째 달에 금식하고 애곡하였을 때, 너희가 나를 위하여, 나를 위하여 금식하였느냐(하촘 차무트니 아니)?",
     "words": [
       {
         "g": "אֱמֹר"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:6",
-    "trans": "",
+    "trans": "그리고 너희가 먹을 때와 너희가 마실 때, 너희가 먹는 자들이요 너희가 마시는 자들이 아니냐?",
     "words": [
       {
         "g": "וְכִי"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:7",
-    "trans": "",
+    "trans": "예루살렘과 그 주위의 성읍들이 거주하며 평안하고, 남방과 평지(핫셰펠라)가 거주하였을 때에, 여호와께서 이전 선지자들의 손으로 외치신 말씀들이 이것이 아니냐?'\"",
     "words": [
       {
         "g": "הֲלוֹא"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:8",
-    "trans": "",
+    "trans": "그리고 여호와의 말씀이 스가랴에게 임하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:9",
-    "trans": "",
+    "trans": "\"만군의 여호와께서 이같이 말씀하셨다. '진실한 공의(미쉬파트 에메트)로 재판하고, 각자 그의 형제에게 인애(헤세드)와 긍휼(라하밈)을 행하라.",
     "words": [
       {
         "g": "כֹּה"
@@ -366,7 +366,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:10",
-    "trans": "",
+    "trans": "그리고 과부와 고아와 나그네(게르)와 가난한 자를 학대하지 말고, 너희 마음에 각자 그의 형제의 해를 꾀하지 말라.'",
     "words": [
       {
         "g": "וְאַלְמָנָה"
@@ -403,7 +403,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:11",
-    "trans": "",
+    "trans": "그러나 그들이 귀 기울이기를 거절하고, 반역하는 어깨(카테프 소라레트)를 내밀며, 듣지 않으려고 그들의 귀를 무겁게 하였다.",
     "words": [
       {
         "g": "וַיְמָאֲנוּ"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:12",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 마음을 금강석(샤미르)같이 하여, 만군의 여호와께서 그의 영으로 이전 선지자들의 손으로 보내신 토라와 말씀들을 듣지 않았다. 그래서 만군의 여호와께로부터 큰 진노(케체프 가돌)가 있었다.",
     "words": [
       {
         "g": "וְלִבָּם"
@@ -501,7 +501,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:13",
-    "trans": "",
+    "trans": "그리고 그가 불렀으나 그들이 듣지 않은 것같이, 그들이 부르나 내가 듣지 않으리라.' 만군의 여호와께서 말씀하셨다.",
     "words": [
       {
         "g": "וַיְהִי"
@@ -541,7 +541,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah7'] = [
   },
   {
     "ref": "스가랴 7:14",
-    "trans": "",
+    "trans": "'그리고 내가 그들을 그들이 알지 못하던 모든 민족들 가운데로 회오리바람처럼 흩었으니(에사아렘), 그 땅이 그들 뒤에 황폐하여 지나가는 자도 돌아오는 자도 없게 되었다. 그리고 그들이 사모할 만한 땅(에레츠 헴다)을 황폐함이 되게 하였다.'\"",
     "words": [
       {
         "g": "וְאֵסָעֲרֵם"

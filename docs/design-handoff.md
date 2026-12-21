@@ -44,3 +44,16 @@
 - 운영자 의견: "좀 더 손봐줘"(구체적인 곳은 아직 안 받음).
 - `feat/backend-payment` 는 결제 작업이 계속 바뀌는 브랜치. 합칠 때는 `sj-acct-css` 블록만 옮기면 충돌이 거의 없어요.
 - 내 계정 메뉴는 `*.workers.dev` 브랜치 미리보기(운영 주소 제외)나 `localStorage.sjLoginBeta = '1'` 일 때만 보여요.
+
+## PC 에서 이어 한 것 (2026-12-21, Claude Code)
+
+| 브랜치 | 블록 | 내용 |
+|---|---|---|
+| `vocab-rich` | `sj-vocab11-css` | 단어장: 금색 → 먹색, 책 상자 → 괘선 줄, 숫자·글자 작게, 연습 화면 먹색 띠, 원형 글꼴, 카드 창·시험 첫 화면 정리 |
+| `vocab-rich` | `sj-qs2-css/js` | 검색창: 먹색 판·괘선, 입력 방식 단추 하나 + 작은 메뉴, 범위가 하나면 감춤, 빈 상태 문구 |
+| `vocab-rich` | `sj-float-css/js` | 떠 있는 창 옮기기·크기 바꾸기(`localStorage.sjFloat`, 머리 두 번 누르면 원래 자리, 휴대폰 제외). `window.SJ_float(키, 겉, 창선택자, 머리선택자, 'open')` |
+| `vocab-rich` | `sj-quiet-css/js` | 조용한 동작(0.2~0.3초, transform/opacity 만). 동작 줄이기면 전부 끔. 예전 `sj-motion` 의 튀김·흔들림·들어 올림은 여기서 덮음 |
+| `acct-design` | `sj-acct2-css/js` | 내 계정 창: 창 전체 먹색 판, 화살표·파란 강조 없음, 월·연은 괘선 두 단. `SJ_float` 가 있으면(=vocab-rich 와 합친 뒤) 옮기기·크기 바꾸기 |
+
+- 운영자 PC 는 '동작 줄이기' 환경이라 `sj-quiet` 동작이 하나도 안 보인다(요청대로). 확인은 휴대폰이나 다른 PC 에서.
+- 백업·저장 공간 창(`<dialog>`)은 열릴 때만 떠오르고 닫힐 땐 바로 사라진다.

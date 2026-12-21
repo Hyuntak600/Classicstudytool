@@ -2554,4 +2554,12 @@
 "주요형 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.":"Kein Wort hat Stammformen – kein Stammformen-Test möglich.",
 "번역·해설":"Übersetzung & Anmerkungen",
 "번역 있음":"Mit Übersetzung",
-"해설":"Anmerkungen"}
+"해설":"Anmerkungen",
+"원어":"Original",
+"{0}에서 {1} 단어를 {2}":"{1} Wörter aus {0}, {2}",
+"단어 연습":"Wortübung",
+"이어 읽기":"Weiterlesen",
+"처음 읽기 좋은 본문":"Gute Einstiegstexte",
+"단어 하나 저장하는 법":"So speicherst du ein Wort",
+"입력 방식":"Eingabe",
+"원문 단어, 번역, 행 번호로 찾을 수 있어요":"Suche nach Originalwort, Übersetzung oder Zeilennummer"}

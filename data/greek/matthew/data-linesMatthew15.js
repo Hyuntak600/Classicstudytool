@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   {
     "ref": "마태복음 15:1",
-    "trans": "",
+    "trans": "그때에 예루살렘에서 바리새인들과 서기관들이 예수께 나아와 말하였다",
     "words": [
       {
         "g": "Τότε"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:2",
-    "trans": "",
+    "trans": "\"어찌하여 당신의 제자들이 장로들의 전통(파라도시스)을 범합니까(파라바이누신)? 이는 그들이 떡을 먹을 때에 그들의 손을 씻지 않기 때문입니다.\"",
     "words": [
       {
         "g": "Διὰ"
@@ -105,7 +105,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:3",
-    "trans": "",
+    "trans": "그러나 그가 대답하여 그들에게 말씀하셨다. \"어찌하여 너희도 너희의 전통 때문에 하나님의 계명(엔톨레)을 범하느냐?",
     "words": [
       {
         "g": "Ὁ"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:4",
-    "trans": "",
+    "trans": "이는 하나님께서 '아버지와 어머니를 공경하라' 하시고, '아버지나 어머니를 욕하는(카콜로곤) 자는 죽음으로 죽게 하라' 하셨기 때문이다.",
     "words": [
       {
         "g": "ὁ"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:5",
-    "trans": "",
+    "trans": "그러나 너희는 말하기를 '누구든지 아버지나 어머니에게, 당신이 나에게서 유익을 얻을 것이 예물(도론)이 되었다 하는 자는",
     "words": [
       {
         "g": "ὑμεῖς"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:6",
-    "trans": "",
+    "trans": "그의 아버지를 공경하지 않아도 된다' 하여, 너희의 전통 때문에 하나님의 말씀을 폐하였다(에퀴로사테).",
     "words": [
       {
         "g": "οὐ"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:7",
-    "trans": "",
+    "trans": "위선자들아, 이사야가 너희에 대하여 잘 예언하여 말하기를,",
     "words": [
       {
         "g": "ὑποκριταί,"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:8",
-    "trans": "",
+    "trans": "'이 백성이 입술로는 나를 공경하나, 그들의 마음은 나에게서 멀리 떨어져 있도다.",
     "words": [
       {
         "g": "Ὁ"
@@ -420,7 +420,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:9",
-    "trans": "",
+    "trans": "그리고 그들이 사람들의 계명들(엔탈마타)을 교훈(디다스칼리아이)으로 가르치니, 헛되이(마텐) 나를 경배하는도다(세본타이)' 하였다.\"",
     "words": [
       {
         "g": "Μάτην"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:10",
-    "trans": "",
+    "trans": "그리고 그가 무리를 불러 그들에게 말씀하셨다. \"듣고 깨달으라.",
     "words": [
       {
         "g": "Καὶ"
@@ -485,7 +485,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:11",
-    "trans": "",
+    "trans": "입으로 들어가는 것이 사람을 더럽히는(코이노이) 것이 아니라, 입에서 나오는 것, 이것이 사람을 더럽힌다.\"",
     "words": [
       {
         "g": "οὐ"
@@ -549,7 +549,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:12",
-    "trans": "",
+    "trans": "그때에 제자들이 나아와 그에게 말하였다. \"바리새인들이 이 말씀을 듣고 걸려 넘어진 줄을 아십니까?\"",
     "words": [
       {
         "g": "Τότε"
@@ -598,7 +598,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:13",
-    "trans": "",
+    "trans": "그러나 그가 대답하여 말씀하셨다. \"나의 하늘 아버지께서 심지 않으신 심은 것(퓌테이아)마다 뽑히리라(에크리조테세타이).",
     "words": [
       {
         "g": "Ὁ"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:14",
-    "trans": "",
+    "trans": "그들을 버려두라. 그들은 맹인들의 맹인 길잡이들(호데고이)이다. 그리고 맹인이 맹인을 인도하면 둘 다 구덩이에 빠지리라.\"",
     "words": [
       {
         "g": "ἄφετε"
@@ -702,7 +702,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:15",
-    "trans": "",
+    "trans": "그리고 베드로가 대답하여 그에게 말하였다. \"이 비유를 우리에게 설명하여 주소서(프라손).\"",
     "words": [
       {
         "g": "Ἀποκριθεὶς"
@@ -742,7 +742,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:16",
-    "trans": "",
+    "trans": "그리고 그가 말씀하셨다. \"너희도 아직(아크멘) 깨닫지 못하느냐(아쉬네토이)?",
     "words": [
       {
         "g": "Ὁ"
@@ -773,7 +773,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:17",
-    "trans": "",
+    "trans": "입으로 들어가는 모든 것은 배로 들어가서 뒤(아페드론)로 내버려지는 줄을 깨닫지 못하느냐?",
     "words": [
       {
         "g": "οὐ"
@@ -831,7 +831,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:18",
-    "trans": "",
+    "trans": "그러나 입에서 나오는 것들은 마음에서 나오니, 그것들이 사람을 더럽힌다.",
     "words": [
       {
         "g": "τὰ"
@@ -880,7 +880,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:19",
-    "trans": "",
+    "trans": "이는 마음에서 악한 생각들(디알로기스모이 포네로이), 살인들, 간음들, 음행들, 도둑질들, 거짓 증언들, 모독들이 나오기 때문이다.",
     "words": [
       {
         "g": "ἐκ"
@@ -926,7 +926,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:20",
-    "trans": "",
+    "trans": "이것들이 사람을 더럽히는 것이요, 씻지 않은 손으로 먹는 것은 사람을 더럽히지 않는다.\"",
     "words": [
       {
         "g": "ταῦτά"
@@ -978,7 +978,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:21",
-    "trans": "",
+    "trans": "그리고 예수께서 거기서 나와 두로와 시돈 지방으로 물러가셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -1021,7 +1021,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:22",
-    "trans": "",
+    "trans": "그리고 보라, 그 지경에서 나온 가나안 여자가 소리 질러 말하였다. \"주여, 다윗의 아들이여, 나를 불쌍히 여기소서. 나의 딸이 귀신에게 몹시 시달립니다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -1091,7 +1091,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:23",
-    "trans": "",
+    "trans": "그러나 그가 그녀에게 한 마디도 대답하지 않으셨다. 그리고 그의 제자들이 나아와 그에게 청하여 말하였다. \"그녀를 보내소서. 그녀가 우리 뒤에서 소리 지르고 있습니다.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -1158,7 +1158,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:24",
-    "trans": "",
+    "trans": "그러나 그가 대답하여 말씀하셨다. \"나는 이스라엘 집의 잃어버린 양들 외에는 보내심을 받지 않았다.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -1210,7 +1210,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:25",
-    "trans": "",
+    "trans": "그러나 그녀가 와서 그에게 절하며 말하였다. \"주여, 나를 도우소서.\"",
     "words": [
       {
         "g": "Ἡ"
@@ -1244,7 +1244,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:26",
-    "trans": "",
+    "trans": "그러나 그가 대답하여 말씀하셨다. \"자녀들의 떡을 취하여 강아지들(퀴나리아)에게 던지는 것은 좋지 않다.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -1299,7 +1299,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:27",
-    "trans": "",
+    "trans": "그러나 그녀가 말하였다. \"주여, 옳습니다. 그러나 강아지들도 그들의 주인들의 상에서 떨어지는 부스러기들(프시키아)은 먹습니다.\"",
     "words": [
       {
         "g": "Ἡ"
@@ -1369,7 +1369,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:28",
-    "trans": "",
+    "trans": "그때에 예수께서 대답하여 그녀에게 말씀하셨다. \"오 여자여, 너의 믿음이 크도다. 네가 원하는 대로 너에게 이루어지라.\" 그리고 그 시각부터 그녀의 딸이 나았다",
     "words": [
       {
         "g": "Τότε"
@@ -1451,7 +1451,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:29",
-    "trans": "",
+    "trans": "그리고 예수께서 거기서 떠나 갈릴리 바닷가에 이르러 산에 올라가 거기 앉으셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -1512,7 +1512,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:30",
-    "trans": "",
+    "trans": "그리고 많은 무리들이 저는 자들과 맹인들과 장애인들(퀼로이)과 말 못하는 자들과 그 밖의 많은 사람들을 데리고 그에게 나아와 그의 발 앞에 두니, 그가 그들을 고치셨다",
     "words": [
       {
         "g": "καὶ"
@@ -1594,7 +1594,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:31",
-    "trans": "",
+    "trans": "그래서 무리가 말 못하는 자들이 말하고 장애인들이 성하게 되고 저는 자들이 걸으며 맹인들이 보는 것을 보고 놀랐다. 그리고 그들이 이스라엘의 하나님을 영화롭게 하였다",
     "words": [
       {
         "g": "ὥστε"
@@ -1661,7 +1661,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:32",
-    "trans": "",
+    "trans": "그리고 예수께서 그의 제자들을 불러 말씀하셨다. \"내가 무리를 불쌍히 여기노니, 그들이 이미 사흘 동안 나와 함께 머물러 있으나 먹을 것이 없다. 그리고 내가 그들을 굶겨 보내기를 원하지 않으니, 길에서 기진할까(에클뤼토신) 하노라.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -1770,7 +1770,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:33",
-    "trans": "",
+    "trans": "그리고 제자들이 그에게 말하였다. \"광야(에레미아)에서 우리가 어디서 이렇게 많은 무리를 배불리 먹일 만큼 많은 떡을 얻겠습니까?\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1822,7 +1822,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:34",
-    "trans": "",
+    "trans": "그리고 예수께서 그들에게 말씀하셨다. \"너희에게 떡이 몇 개 있느냐?\" 그들이 말하였다. \"일곱 개와 작은 물고기 몇 마리가 있습니다.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1874,7 +1874,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:35",
-    "trans": "",
+    "trans": "그리고 그가 무리에게 땅에 앉으라고 명하시고",
     "words": [
       {
         "g": "Καὶ"
@@ -1905,7 +1905,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:36",
-    "trans": "",
+    "trans": "떡 일곱 개와 물고기들을 가지사 감사하시고(유카리스테사스) 떼어 제자들에게 주시니, 제자들이 무리들에게 (주었다)",
     "words": [
       {
         "g": "ἔλαβεν"
@@ -1969,7 +1969,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:37",
-    "trans": "",
+    "trans": "그리고 모두가 먹고 배불렀다. 그리고 그들이 남은 조각들을 일곱 광주리(스퓌리데스)에 가득 거두었다",
     "words": [
       {
         "g": "Καὶ"
@@ -2018,7 +2018,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:38",
-    "trans": "",
+    "trans": "그리고 먹은 자들은 여자들과 아이들 외에 남자가 사천 명이었다",
     "words": [
       {
         "g": "οἱ"
@@ -2055,7 +2055,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew15'] = [
   },
   {
     "ref": "마태복음 15:39",
-    "trans": "",
+    "trans": "그리고 그가 무리들을 보내시고 배에 오르셔서 마가단 지경으로 가셨다",
     "words": [
       {
         "g": "Καὶ"

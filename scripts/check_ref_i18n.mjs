@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 export function checkRefI18n() {
-  const html = fs.readFileSync(path.join(root, 'shell.html'), 'utf8');
+  const html = fs.readFileSync(path.join(root, 'shell.html'), 'utf8').replace(/\r\n/g, '\n');   // core.autocrlf=true 로 풀린 작업 사본(CRLF)도 읽게
   const grab = name => {
     const m = new RegExp('const ' + name + ' = \\[').exec(html);
     if (!m) throw new Error('shell.html 에서 ' + name + ' 를 못 찾음');

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   {
     "ref": "마태복음 13:1",
-    "trans": "",
+    "trans": "그 날에 예수께서 집에서 나와 바닷가에 앉으셨다",
     "words": [
       {
         "g": "Ἐν"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:2",
-    "trans": "",
+    "trans": "그리고 많은 무리들이 그에게로 모여들어서, 그가 배에 올라 앉으시고 온 무리는 해변(아이기알로스)에 서 있었다",
     "words": [
       {
         "g": "καὶ"
@@ -117,7 +117,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:3",
-    "trans": "",
+    "trans": "그리고 그가 비유들(파라볼라이)로 그들에게 많은 것을 말씀하여 이르셨다. \"보라, 씨 뿌리는 자가 씨를 뿌리러 나갔다.",
     "words": [
       {
         "g": "Καὶ"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:4",
-    "trans": "",
+    "trans": "그리고 그가 뿌릴 때에 어떤 것들은 길가에 떨어졌다. 그리고 새들이 와서 그것들을 먹어 버렸다.",
     "words": [
       {
         "g": "καὶ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:5",
-    "trans": "",
+    "trans": "그리고 다른 것들은 흙이 많지 않은 돌밭(페트로데)에 떨어졌다. 그리고 흙의 깊이가 없으므로 곧 싹이 나왔으나,",
     "words": [
       {
         "g": "Ἄλλα"
@@ -288,7 +288,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:6",
-    "trans": "",
+    "trans": "해가 떠오르매 타 버렸고(에카우마티스테), 뿌리가 없으므로 말라 버렸다.",
     "words": [
       {
         "g": "ἡλίου"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:7",
-    "trans": "",
+    "trans": "그리고 다른 것들은 가시덤불(아칸타이) 위에 떨어졌다. 그리고 가시덤불이 올라와서 그것들을 숨막히게 하였다(에프닉산).",
     "words": [
       {
         "g": "Ἄλλα"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:8",
-    "trans": "",
+    "trans": "그리고 다른 것들은 좋은 땅에 떨어져 열매를 맺었으니, 어떤 것은 백 배, 어떤 것은 육십 배, 어떤 것은 삼십 배였다.",
     "words": [
       {
         "g": "Ἄλλα"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:9",
-    "trans": "",
+    "trans": "귀 있는 자는 들으라.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:10",
-    "trans": "",
+    "trans": "그리고 제자들이 나아와 그에게 말하였다. \"어찌하여 그들에게 비유들로 말씀하십니까?\"",
     "words": [
       {
         "g": "Καὶ"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:11",
-    "trans": "",
+    "trans": "그리고 그가 대답하여 그들에게 말씀하셨다. \"하늘들의 나라의 비밀들(뮈스테리아)을 아는 것이 너희에게는 주어졌으나, 저들에게는 주어지지 않았다.",
     "words": [
       {
         "g": "Ὁ"
@@ -567,7 +567,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:12",
-    "trans": "",
+    "trans": "이는 누구든지 가진 자는 더 받아 넉넉하게 될 것이요, 누구든지 가지지 못한 자는 그 가진 것까지도 빼앗길 것이기 때문이다.",
     "words": [
       {
         "g": "ὅστις"
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:13",
-    "trans": "",
+    "trans": "이 때문에 내가 그들에게 비유들로 말하노니, 이는 그들이 보아도 보지 못하고 들어도 듣지 못하며 깨닫지도(쉬니우신) 못하기 때문이다.",
     "words": [
       {
         "g": "διὰ"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:14",
-    "trans": "",
+    "trans": "그리고 이사야의 예언(프로페테이아)이 그들에게 이루어지니, 이르시기를 '너희가 듣기는 들어도 결코 깨닫지 못하고, 보기는 보아도 결코 알지 못하리라.",
     "words": [
       {
         "g": "Καὶ"
@@ -750,7 +750,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:15",
-    "trans": "",
+    "trans": "이는 이 백성의 마음이 둔하여지고(에파퀸테), 귀로는 둔하게 들으며, 그들의 눈은 감았으니(에캄뮈산), 이는 그들이 눈으로 보고 귀로 듣고 마음으로 깨닫고 돌이켜, 내가 그들을 고치지 않게 하려 함이다' 하셨다.",
     "words": [
       {
         "g": "Ἐπαχύνθη"
@@ -859,7 +859,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:16",
-    "trans": "",
+    "trans": "그러나 너희의 눈은 보기 때문에, 너희의 귀는 듣기 때문에 복되다.",
     "words": [
       {
         "g": "Ὑμῶν"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:17",
-    "trans": "",
+    "trans": "이는 진실로 내가 너희에게 말하노니, 많은 선지자들과 의인들이 너희가 보는 것을 보기를 원하였으나(에페튀메산) 보지 못하였고, 너희가 듣는 것을 듣기를 (원하였으나) 듣지 못하였기 때문이다.",
     "words": [
       {
         "g": "ἀμὴν"
@@ -981,7 +981,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:18",
-    "trans": "",
+    "trans": "그러므로 너희는 씨 뿌린 자의 비유를 들으라.",
     "words": [
       {
         "g": "Ὑμεῖς"
@@ -1009,7 +1009,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:19",
-    "trans": "",
+    "trans": "누구든지 나라의 말씀을 듣고 깨닫지 못하면, 악한 자가 와서 그의 마음에 뿌려진 것을 빼앗아 가니, 이것이 길가에 뿌려진 자이다.",
     "words": [
       {
         "g": "Παντὸς"
@@ -1097,7 +1097,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:20",
-    "trans": "",
+    "trans": "그리고 돌밭에 뿌려진 자, 이는 말씀을 듣고 곧 기쁨으로 받으나,",
     "words": [
       {
         "g": "Ὁ"
@@ -1158,7 +1158,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:21",
-    "trans": "",
+    "trans": "그 속에 뿌리가 없어 잠시뿐이요(프로스카이로스), 말씀 때문에 환난(틀립시스)이나 박해(디오그모스)가 일어나면 곧 걸려 넘어지는 자이다.",
     "words": [
       {
         "g": "οὐκ"
@@ -1222,7 +1222,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:22",
-    "trans": "",
+    "trans": "그리고 가시덤불에 뿌려진 자, 이는 말씀을 들으나 세상(아이온)의 염려와 재물의 속임(아파테)이 말씀을 숨막히게 하여 열매를 맺지 못하게(아카르포스) 되는 자이다.",
     "words": [
       {
         "g": "Ὁ"
@@ -1313,7 +1313,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:23",
-    "trans": "",
+    "trans": "그리고 좋은 땅에 뿌려진 자, 이는 말씀을 듣고 깨닫는 자이니, 그가 열매를 맺어 어떤 것은 백 배, 어떤 것은 육십 배, 어떤 것은 삼십 배를 낸다.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -1407,7 +1407,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:24",
-    "trans": "",
+    "trans": "그가 또 다른 비유를 그들 앞에 내놓으며(파레테켄) 말씀하셨다. \"하늘들의 나라는 그의 밭에 좋은 씨를 뿌린 사람과 같다(호모이오테).",
     "words": [
       {
         "g": "Ἄλλην"
@@ -1468,7 +1468,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:25",
-    "trans": "",
+    "trans": "그러나 사람들이 잘 때에 그의 원수가 와서 밀 가운데 가라지(지자니아)를 덧뿌리고 갔다.",
     "words": [
       {
         "g": "ἐν"
@@ -1532,7 +1532,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:26",
-    "trans": "",
+    "trans": "그리고 싹이 나서 열매를 맺을 때에 그때에 가라지도 나타났다.",
     "words": [
       {
         "g": "ὅτε"
@@ -1578,7 +1578,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:27",
-    "trans": "",
+    "trans": "그리고 집주인의 종들이 나아와 그에게 말하였다. '주인님, 당신의 밭에 좋은 씨를 뿌리지 않으셨습니까? 그런데 어디서 가라지가 생겼습니까?'",
     "words": [
       {
         "g": "Προσελθόντες"
@@ -1648,7 +1648,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:28",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말하였다. '원수 된 사람이 이렇게 하였다.' 그리고 종들이 그에게 말하였다. '그러면 우리가 가서 그것들을 거두기를 원하십니까?'",
     "words": [
       {
         "g": "Ὁ"
@@ -1709,7 +1709,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:29",
-    "trans": "",
+    "trans": "그러나 그가 말하였다. '아니다. 가라지를 거두다가 그것들과 함께 밀까지 뽑을까 하노라.",
     "words": [
       {
         "g": "Ὁ"
@@ -1755,7 +1755,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:30",
-    "trans": "",
+    "trans": "둘 다 추수 때까지 함께 자라게 두라. 그리고 추수 때에 내가 추수꾼들에게 말하리라. 먼저 가라지를 거두어 그것들을 불사르려고 단으로 묶고, 밀은 나의 곳간에 모으라.'\"",
     "words": [
       {
         "g": "ἄφετε"
@@ -1867,7 +1867,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:31",
-    "trans": "",
+    "trans": "그가 또 다른 비유를 그들 앞에 내놓으며 말씀하셨다. \"하늘들의 나라는 사람이 가져다가 그의 밭에 뿌린 겨자씨 한 알(콕코스 시나페오스)과 같다.",
     "words": [
       {
         "g": "Ἄλλην"
@@ -1937,7 +1937,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:32",
-    "trans": "",
+    "trans": "그것은 모든 씨보다 작으나, 자라면 채소들보다 커서 나무가 되니, 하늘의 새들이 와서 그것의 가지들에 깃들인다.\"",
     "words": [
       {
         "g": "ὃ"
@@ -2031,7 +2031,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:33",
-    "trans": "",
+    "trans": "그가 또 다른 비유를 그들에게 말씀하셨다. \"하늘들의 나라는 여자가 가져다가 가루 세 사톤(사타)에 감추어 전부 부풀게 한 누룩(쥐메)과 같다.\"",
     "words": [
       {
         "g": "Ἄλλην"
@@ -2107,7 +2107,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:34",
-    "trans": "",
+    "trans": "예수께서 이 모든 것을 비유들로 무리들에게 말씀하셨고, 비유 없이는 아무것도 그들에게 말씀하지 않으셨다",
     "words": [
       {
         "g": "Ταῦτα"
@@ -2159,7 +2159,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:35",
-    "trans": "",
+    "trans": "이는 선지자를 통하여 말씀하신 것이 이루어지게 하려 함이니, 이르시기를 \"내가 비유들로 나의 입을 열고, 세상의 창조(카타볼레 코스무)부터 감추어진 것들을 쏟아 내리라(에류크소마이)\" 하셨다",
     "words": [
       {
         "g": "ὅπως"
@@ -2223,7 +2223,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:36",
-    "trans": "",
+    "trans": "그때에 그가 무리들을 떠나보내시고 집에 들어가셨다. 그리고 그의 제자들이 그에게 나아와 말하였다. \"밭의 가라지 비유를 우리에게 설명하여 주소서(디아사페손).\"",
     "words": [
       {
         "g": "Τότε"
@@ -2299,7 +2299,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:37",
-    "trans": "",
+    "trans": "그리고 그가 대답하여 말씀하셨다. \"좋은 씨를 뿌리는 이는 사람의 아들이요,",
     "words": [
       {
         "g": "Ὁ"
@@ -2348,7 +2348,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:38",
-    "trans": "",
+    "trans": "밭은 세상이요, 좋은 씨는 나라의 아들들이요, 가라지는 악한 자의 아들들이요,",
     "words": [
       {
         "g": "ὁ"
@@ -2427,7 +2427,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:39",
-    "trans": "",
+    "trans": "그것들을 뿌린 원수는 마귀요, 추수는 세상(아이온)의 끝(쉰텔레이아)이요, 추수꾼들은 천사들이다.",
     "words": [
       {
         "g": "ὁ"
@@ -2494,7 +2494,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:40",
-    "trans": "",
+    "trans": "그러므로 가라지를 거두어 불에 사르는 것같이, 세상의 끝에도 그러하리라.",
     "words": [
       {
         "g": "Ὥσπερ"
@@ -2546,7 +2546,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:41",
-    "trans": "",
+    "trans": "사람의 아들이 그의 천사들을 보내리니, 그들이 그의 나라에서 모든 걸려 넘어지게 하는 것들(스칸달라)과 불법을 행하는 자들을 거두어",
     "words": [
       {
         "g": "ἀποστελεῖ"
@@ -2619,7 +2619,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:42",
-    "trans": "",
+    "trans": "그들을 불의 풀무(카미노스 투 퓌로스)에 던져 넣으리니, 거기서 울며 이를 갈리라.",
     "words": [
       {
         "g": "καὶ"
@@ -2677,7 +2677,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:43",
-    "trans": "",
+    "trans": "그때에 의인들은 그들 아버지의 나라에서 해같이 빛나리라(에클람프수신). 귀 있는 자는 들으라.",
     "words": [
       {
         "g": "τότε"
@@ -2735,7 +2735,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:44",
-    "trans": "",
+    "trans": "하늘들의 나라는 밭에 감추어진 보물과 같으니, 사람이 그것을 발견하고 감추어 두고, 그의 기쁨으로 가서 그가 가진 모든 것을 팔아 그 밭을 산다.",
     "words": [
       {
         "g": "Ὁμοία"
@@ -2835,7 +2835,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:45",
-    "trans": "",
+    "trans": "다시 하늘들의 나라는 좋은 진주들을 구하는 장사하는 사람(엠포로스)과 같으니,",
     "words": [
       {
         "g": "Πάλιν"
@@ -2878,7 +2878,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:46",
-    "trans": "",
+    "trans": "그가 매우 값진(폴뤼티모스) 진주 하나를 발견하고 가서 그가 가졌던 모든 것을 팔아 그것을 샀다.",
     "words": [
       {
         "g": "εὑρὼν"
@@ -2924,7 +2924,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:47",
-    "trans": "",
+    "trans": "다시 하늘들의 나라는 바다에 던져 각종 (물고기를) 모으는 그물(사게네)과 같으니,",
     "words": [
       {
         "g": "Πάλιν"
@@ -2982,7 +2982,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:48",
-    "trans": "",
+    "trans": "그것이 가득 차매 사람들이 해변으로 끌어내고 앉아서 좋은 것들은 그릇들에 모으고 썩은 것들(사프라)은 밖에 버렸다.",
     "words": [
       {
         "g": "ἣν"
@@ -3046,7 +3046,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:49",
-    "trans": "",
+    "trans": "세상의 끝에도 이같이 되리니, 천사들이 나와서 의인들 가운데서 악한 자들을 갈라내어(아포리우신)",
     "words": [
       {
         "g": "Οὕτως"
@@ -3107,7 +3107,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:50",
-    "trans": "",
+    "trans": "그들을 불의 풀무에 던져 넣으리니, 거기서 울며 이를 갈리라.",
     "words": [
       {
         "g": "καὶ"
@@ -3165,7 +3165,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:51",
-    "trans": "",
+    "trans": "너희가 이 모든 것을 깨달았느냐?\" 그들이 그에게 말하였다. \"예.\"",
     "words": [
       {
         "g": "Συνήκατε"
@@ -3190,7 +3190,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:52",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말씀하셨다. \"이 때문에 하늘들의 나라를 위하여 제자가 된(마테튜테이스) 모든 서기관은 그의 곳간에서 새것과 옛것을 내오는 집주인과 같다.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -3275,7 +3275,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:53",
-    "trans": "",
+    "trans": "그리고 예수께서 이 비유들을 마치셨을 때에 거기서 떠나셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -3315,7 +3315,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:54",
-    "trans": "",
+    "trans": "그리고 그의 고향(파트리스)에 가셔서 그들의 회당에서 그들을 가르치시니, 그들이 놀라서 말하였다. \"이 사람이 어디서 이 지혜와 권능들을 얻었느냐?",
     "words": [
       {
         "g": "καὶ"
@@ -3397,7 +3397,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:55",
-    "trans": "",
+    "trans": "이 사람은 목수(텍톤)의 아들이 아니냐? 그의 어머니는 마리아라 하고, 그의 형제들은 야고보와 요셉과 시몬과 유다가 아니냐?",
     "words": [
       {
         "g": "οὐχ"
@@ -3476,7 +3476,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:56",
-    "trans": "",
+    "trans": "그리고 그의 누이들은 다 우리와 함께 있지 않으냐? 그러면 이 사람이 어디서 이 모든 것을 얻었느냐?\"",
     "words": [
       {
         "g": "καὶ"
@@ -3525,7 +3525,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:57",
-    "trans": "",
+    "trans": "그리고 그들이 그로 말미암아 걸려 넘어졌다. 그러나 예수께서 그들에게 말씀하셨다. \"선지자가 그의 고향과 그의 집 외에서는 존경을 받지 않는(아티모스) 일이 없다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -3601,7 +3601,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew13'] = [
   },
   {
     "ref": "마태복음 13:58",
-    "trans": "",
+    "trans": "그리고 그가 그들의 믿지 않음(아피스티아) 때문에 거기서 많은 권능을 행하지 않으셨다",
     "words": [
       {
         "g": "καὶ"

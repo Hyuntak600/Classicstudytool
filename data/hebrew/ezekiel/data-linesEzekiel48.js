@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   {
     "ref": "에스겔 48:1",
-    "trans": "",
+    "trans": "\"그리고 이것들이 지파들의 이름들이다. 북쪽 끝에서부터 헤들론 길을 따라 하맛 어귀까지, 다메섹 경계의 하살에난까지 북쪽으로 하맛을 따라, 그것이 동쪽 편에서 서쪽까지 그에게 (있으리니), 단이 한 (몫)이다.",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -70,7 +70,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:2",
-    "trans": "",
+    "trans": "그리고 단의 경계 곁에 동쪽 편에서 서쪽 편까지 아셀이 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -101,7 +101,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:3",
-    "trans": "",
+    "trans": "그리고 아셀의 경계 곁에 동쪽 편에서 서쪽 편까지 납달리가 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:4",
-    "trans": "",
+    "trans": "그리고 납달리의 경계 곁에 동쪽 편에서 서쪽 편까지 므낫세가 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:5",
-    "trans": "",
+    "trans": "그리고 므낫세의 경계 곁에 동쪽 편에서 서쪽 편까지 에브라임이 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:6",
-    "trans": "",
+    "trans": "그리고 에브라임의 경계 곁에 동쪽 편에서 서쪽 편까지 르우벤이 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:7",
-    "trans": "",
+    "trans": "그리고 르우벤의 경계 곁에 동쪽 편에서 서쪽 편까지 유다가 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:8",
-    "trans": "",
+    "trans": "그리고 유다의 경계 곁에 동쪽 편에서 서쪽 편까지 너희가 드릴 예물 구역(테루마)이 있으리니, 너비가 이만 오천이요 길이는 몫들 중 하나처럼 동쪽 편에서 서쪽 편까지이니, 성소가 그것 가운데 있으리라.",
     "words": [
       {
         "g": "וְעַל"
@@ -329,7 +329,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:9",
-    "trans": "",
+    "trans": "너희가 여호와께 드릴 예물 구역은 길이가 이만 오천, 너비가 만이다.",
     "words": [
       {
         "g": "הַתְּרוּמָה"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:10",
-    "trans": "",
+    "trans": "그리고 이들을 위하여, 곧 제사장들을 위하여 거룩한 예물 구역이 있으리니, 북쪽으로 이만 오천, 서쪽으로 너비 만, 동쪽으로 너비 만, 남쪽으로 길이 이만 오천이요, 여호와의 성소가 그것 가운데 있으리라.",
     "words": [
       {
         "g": "וּלְאֵלֶּה"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:11",
-    "trans": "",
+    "trans": "거룩하게 구별된 제사장들, 곧 사독의 자손 중에서 나의 직무를 지켜, 이스라엘 자손이 길을 잃을 때에 레위인들이 길을 잃은 것처럼 길을 잃지 않은 자들을 위한 것이다.",
     "words": [
       {
         "g": "לַכֹּהֲנִים"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:12",
-    "trans": "",
+    "trans": "그리고 그것이 그 땅의 예물 구역에서 그들에게 특별한 예물(테루미야)이 되리니, 레위인들의 경계 곁의 지극히 거룩한 곳이다.",
     "words": [
       {
         "g": "וְהָיְתָה"
@@ -534,7 +534,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:13",
-    "trans": "",
+    "trans": "그리고 레위인들은 제사장들의 경계와 나란히 길이 이만 오천, 너비 만을 (가지리니), 온 길이가 이만 오천이요 너비가 만이다.",
     "words": [
       {
         "g": "וְהַלְוִיִּם"
@@ -595,7 +595,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:14",
-    "trans": "",
+    "trans": "그리고 그들이 그것에서 팔지 말고, 바꾸지 말며, 그 땅의 첫 것(레쉬트)을 넘겨주지(케티브 야아보르) 말 것이니, 그것이 여호와께 거룩하기 때문이다.",
     "words": [
       {
         "g": "וְלֹא־יִמְכְּרוּ"
@@ -632,7 +632,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:15",
-    "trans": "",
+    "trans": "그리고 이만 오천 앞에 너비로 남은 오천은 속된 것(홀)이니, 성읍을 위하여 거주지와 빈 들이 되리라. 그리고 성읍이 그것 가운데 있으리라.",
     "words": [
       {
         "g": "וַחֲמֵשֶׁת"
@@ -684,7 +684,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:16",
-    "trans": "",
+    "trans": "그리고 이것들이 그것의 치수들이니, 북쪽 편이 사천오백, 남쪽 편이 사천오백(케티브는 '오백'을 두 번 씀), 동쪽 편에서 사천오백, 서쪽 편이 사천오백이다.",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -766,7 +766,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:17",
-    "trans": "",
+    "trans": "그리고 성읍의 빈 들은 북쪽으로 이백오십, 남쪽으로 이백오십, 동쪽으로 이백오십, 서쪽으로 이백오십이다.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -818,7 +818,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:18",
-    "trans": "",
+    "trans": "그리고 거룩한 예물 구역과 나란히 길이로 남은 것은 동쪽으로 만, 서쪽으로 만이니, 거룩한 예물 구역과 나란히 있으리라. 그리고 그것의 소산이 성읍에서 일하는 자들을 위한 양식이 되리라.",
     "words": [
       {
         "g": "וְהַנּוֹתָר"
@@ -885,7 +885,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:19",
-    "trans": "",
+    "trans": "그리고 성읍에서 일하는 자, 이스라엘의 모든 지파에서 (온 자들이) 그것을 경작하리라.",
     "words": [
       {
         "g": "וְהָעֹבֵד"
@@ -910,7 +910,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:20",
-    "trans": "",
+    "trans": "모든 예물 구역은 이만 오천에 이만 오천이니, 너희가 거룩한 예물 구역을 성읍의 소유와 함께 정사각형(레비이트)으로 드리리라.",
     "words": [
       {
         "g": "כָּל־הַתְּרוּמָה"
@@ -956,7 +956,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:21",
-    "trans": "",
+    "trans": "그리고 남은 것은 지도자의 것이니, 거룩한 예물 구역과 성읍의 소유 이쪽과 저쪽, 예물 구역의 이만 오천 앞에서 동쪽 경계까지, 그리고 서쪽으로 이만 오천 앞에서 서쪽 경계까지, 몫들과 나란히 지도자의 것이다. 그리고 거룩한 예물 구역과 집의 성소가 그것 가운데 있으리라.",
     "words": [
       {
         "g": "וְהַנּוֹתָר"
@@ -1053,7 +1053,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:22",
-    "trans": "",
+    "trans": "그리고 레위인들의 소유와 성읍의 소유는 지도자의 것 가운데 있으리니, 유다의 경계와 베냐민의 경계 사이가 지도자의 것이 되리라.",
     "words": [
       {
         "g": "וּמֵאֲחֻזַּת"
@@ -1108,7 +1108,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:23",
-    "trans": "",
+    "trans": "그리고 나머지 지파들은, 동쪽 편에서 서쪽 편까지 베냐민이 한 (몫)이다.",
     "words": [
       {
         "g": "וְיֶתֶר"
@@ -1136,7 +1136,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:24",
-    "trans": "",
+    "trans": "그리고 베냐민의 경계 곁에 동쪽 편에서 서쪽 편까지 시므온이 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -1167,7 +1167,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:25",
-    "trans": "",
+    "trans": "그리고 시므온의 경계 곁에 동쪽 편에서 서쪽 편까지 잇사갈이 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -1198,7 +1198,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:26",
-    "trans": "",
+    "trans": "그리고 잇사갈의 경계 곁에 동쪽 편에서 서쪽 편까지 스불론이 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -1229,7 +1229,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:27",
-    "trans": "",
+    "trans": "그리고 스불론의 경계 곁에 동쪽 편에서 서쪽 편까지 갓이 한 (몫)이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -1260,7 +1260,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:28",
-    "trans": "",
+    "trans": "그리고 갓의 경계 곁에 남쪽 편, 남방으로 경계가 다말에서부터 므리바가데스 물까지, 강을 따라 큰 바다까지이다.",
     "words": [
       {
         "g": "וְעַל"
@@ -1312,7 +1312,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:29",
-    "trans": "",
+    "trans": "이것이 너희가 이스라엘 지파들에게 기업으로 제비 뽑아 나눌 땅이요, 이것들이 그들의 몫들이다.\" 주 여호와의 말씀이다",
     "words": [
       {
         "g": "זֹאת"
@@ -1352,7 +1352,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:30",
-    "trans": "",
+    "trans": "\"그리고 이것들이 성읍의 출구들이니, 북쪽 편이 사천오백 치수이다.",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1389,7 +1389,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:31",
-    "trans": "",
+    "trans": "그리고 성읍의 문들은 이스라엘 지파들의 이름대로이니, 북쪽으로 문이 셋이라, 르우벤 문이 하나, 유다 문이 하나, 레위 문이 하나이다.",
     "words": [
       {
         "g": "וְשַׁעֲרֵי"
@@ -1447,7 +1447,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:32",
-    "trans": "",
+    "trans": "그리고 동쪽 편이 사천오백이요 문이 셋이니, 요셉 문이 하나, 베냐민 문이 하나, 단 문이 하나이다.",
     "words": [
       {
         "g": "וְאֶל־פְּאַת"
@@ -1505,7 +1505,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:33",
-    "trans": "",
+    "trans": "그리고 남쪽 편이 사천오백 치수요 문이 셋이니, 시므온 문이 하나, 잇사갈 문이 하나, 스불론 문이 하나이다.",
     "words": [
       {
         "g": "וּפְאַת־נֶגְבָּה"
@@ -1563,7 +1563,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:34",
-    "trans": "",
+    "trans": "서쪽 편이 사천오백이요 그것들의 문이 셋이니, 갓 문이 하나, 아셀 문이 하나, 납달리 문이 하나이다.",
     "words": [
       {
         "g": "פְּאַת־יָמָּה"
@@ -1618,7 +1618,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel48'] = [
   },
   {
     "ref": "에스겔 48:35",
-    "trans": "",
+    "trans": "사방이 만 팔천이요, 그날부터 성읍의 이름은 '여호와께서 거기 계신다(아도나이 샴마)'이리라.\"",
     "words": [
       {
         "g": "סָבִיב"

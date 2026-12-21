@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEzekiel15'] = [
   {
     "ref": "에스겔 15:1",
-    "trans": "",
+    "trans": "그리고 여호와의 말씀이 나에게 임하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel15'] = [
   },
   {
     "ref": "에스겔 15:2",
-    "trans": "",
+    "trans": "\"사람의 아들아, 포도나무가 모든 나무보다, 숲의 나무들 가운데 있는 가지(제모라)보다 무엇이 나으냐?",
     "words": [
       {
         "g": "בֶּן־אָדָם"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel15'] = [
   },
   {
     "ref": "에스겔 15:3",
-    "trans": "",
+    "trans": "그것에서 무슨 일을 하려고 나무를 취하겠느냐? 혹은 그것에서 무슨 그릇이든 걸 못(야테드)을 취하겠느냐?",
     "words": [
       {
         "g": "הֲיֻקַּח"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel15'] = [
   },
   {
     "ref": "에스겔 15:4",
-    "trans": "",
+    "trans": "보라, 그것이 불에 땔감으로 던져지니, 불이 그것의 두 끝을 삼켰고 그것의 가운데는 그을렸다(나하르). 그것이 무슨 일에 쓸모가 있겠느냐?",
     "words": [
       {
         "g": "הִנֵּה"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel15'] = [
   },
   {
     "ref": "에스겔 15:5",
-    "trans": "",
+    "trans": "보라, 그것이 온전할 때에도 일에 쓰이지 않았거든, 하물며 불이 그것을 삼켜 그을렸으니 다시 일에 쓰이겠느냐?",
     "words": [
       {
         "g": "הִנֵּה"
@@ -188,7 +188,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel15'] = [
   },
   {
     "ref": "에스겔 15:6",
-    "trans": "",
+    "trans": "그러므로 주(아도나이) 여호와께서 이렇게 말씀하신다. 내가 숲의 나무 가운데 있는 포도나무를 불에 땔감으로 준 것처럼, 그렇게 내가 예루살렘의 거민들을 주었다.",
     "words": [
       {
         "g": "לָכֵן"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel15'] = [
   },
   {
     "ref": "에스겔 15:7",
-    "trans": "",
+    "trans": "그리고 내가 나의 얼굴을 그들에게 두리니, 그들이 불에서 나왔으나 불이 그들을 삼키리라. 그리고 내가 나의 얼굴을 그들에게 둘 때에 너희가 내가 여호와인 줄 알리라.",
     "words": [
       {
         "g": "וְנָתַתִּי"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesEzekiel15'] = [
   },
   {
     "ref": "에스겔 15:8",
-    "trans": "",
+    "trans": "그리고 내가 그 땅을 황폐함이 되게 하리니, 그들이 신실하지 않음을 행하였기(마알루 마알) 때문이다.\" 주 여호와의 말씀이다",
     "words": [
       {
         "g": "וְנָתַתִּי"

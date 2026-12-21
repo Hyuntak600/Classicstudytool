@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   {
     "ref": "마가복음 3:1",
-    "trans": "",
+    "trans": "그리고 그가 다시 회당에 들어가시니, 거기에 손이 마른(엑세람메넨) 사람이 있었다",
     "words": [
       {
         "g": "Καὶ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:2",
-    "trans": "",
+    "trans": "그리고 사람들이 그를 고발하려고 그가 안식일들에 그를 고치시는지 엿보고 있었다(파레테룬)",
     "words": [
       {
         "g": "καὶ"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:3",
-    "trans": "",
+    "trans": "그러자 그가 손 마른 사람에게 말씀하셨다. \"가운데로 일어서라.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:4",
-    "trans": "",
+    "trans": "그리고 그들에게 말씀하셨다. \"안식일들에 선을 행하는 것과 악을 행하는 것, 목숨(프쉬케)을 구하는 것과 죽이는 것 중에 어느 것이 합당하냐?\" 그러나 그들이 잠잠하였다",
     "words": [
       {
         "g": "καὶ"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:5",
-    "trans": "",
+    "trans": "그리고 그가 노하심(오르게)으로 그들을 둘러보시고, 그들의 마음의 완고함(포로시스)을 근심하시며 그 사람에게 말씀하셨다. \"손을 내밀라.\" 그러자 그가 내밀었고 그의 손이 회복되었다(아페카테스타테)",
     "words": [
       {
         "g": "Καὶ"
@@ -279,7 +279,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:6",
-    "trans": "",
+    "trans": "그리고 바리새인들이 나가서 곧 헤롯 당원들과 함께 어떻게 그를 멸할까 하고 그를 대적하여 의논하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:7",
-    "trans": "",
+    "trans": "그리고 예수께서 그의 제자들과 함께 바다 쪽으로 물러가시니, 갈릴리에서 큰 무리(플레토스)가 따랐고, 유대에서도",
     "words": [
       {
         "g": "Καὶ"
@@ -404,7 +404,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:8",
-    "trans": "",
+    "trans": "예루살렘에서도 이두매에서도 요단 건너편에서도 두로와 시돈 주변에서도 큰 무리가 그가 행하신 일들을 듣고 그에게로 왔다",
     "words": [
       {
         "g": "καὶ"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:9",
-    "trans": "",
+    "trans": "그리고 그가 무리 때문에 그들이 그를 밀지(틀리보신) 않도록 작은 배(플로이아리온)를 그를 위하여 대기시키라고 그의 제자들에게 말씀하셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:10",
-    "trans": "",
+    "trans": "이는 그가 많은 사람을 고치셨으므로 병(마스티게스)을 가진 자들이 다 그를 만지려고 그에게로 몰려들었기(에피피프테인) 때문이다",
     "words": [
       {
         "g": "πολλοὺς"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:11",
-    "trans": "",
+    "trans": "그리고 더러운 영들이 그를 볼 때마다 그 앞에 엎드려 소리 질러 말하였다. \"당신은 하나님의 아들입니다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -648,7 +648,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:12",
-    "trans": "",
+    "trans": "그러자 그가 그들에게 자기를 드러내지 말라고 많이 꾸짖으셨다",
     "words": [
       {
         "g": "καὶ"
@@ -682,7 +682,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:13",
-    "trans": "",
+    "trans": "그리고 그가 산에 올라가셔서 그 자신이 원하시는 자들을 부르시니, 그들이 그에게로 나아갔다",
     "words": [
       {
         "g": "Καὶ"
@@ -731,7 +731,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:14",
-    "trans": "",
+    "trans": "그리고 그가 열둘을 세우시고(에포이에센) 그들을 사도들(아포스톨로이)이라 이름하셨으니, 이는 그들이 그와 함께 있게 하시고 그들을 보내사 전파하게 하시며",
     "words": [
       {
         "g": "καὶ"
@@ -786,7 +786,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:15",
-    "trans": "",
+    "trans": "귀신들을 쫓아내는 권세를 가지게 하려 하심이었다",
     "words": [
       {
         "g": "καὶ"
@@ -811,7 +811,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:16",
-    "trans": "",
+    "trans": "그리고 그가 열둘을 세우셨으니, 시몬에게는 베드로라는 이름을 붙이셨고",
     "words": [
       {
         "g": "Καὶ"
@@ -848,7 +848,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:17",
-    "trans": "",
+    "trans": "그리고 세베대의 (아들) 야고보와 야고보의 형제 요한에게는 보아너게, 곧 우레(브론테)의 아들들이라는 이름을 붙이셨고",
     "words": [
       {
         "g": "καὶ"
@@ -915,7 +915,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:18",
-    "trans": "",
+    "trans": "그리고 안드레와 빌립과 바돌로매와 마태와 도마와 알패오의 (아들) 야고보와 다대오와 가나나인(카나나이오스) 시몬과",
     "words": [
       {
         "g": "καὶ"
@@ -985,7 +985,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:19",
-    "trans": "",
+    "trans": "그리고 가룟 유다니, 이는 그를 넘겨준 자이다",
     "words": [
       {
         "g": "καὶ"
@@ -1013,7 +1013,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:20",
-    "trans": "",
+    "trans": "그리고 그가 집에 들어가시니, 무리가 다시 모여들어 그들이 빵도 먹을 수 없었다",
     "words": [
       {
         "g": "Καὶ"
@@ -1068,7 +1068,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:21",
-    "trans": "",
+    "trans": "그리고 그의 가족들(호이 파르 아우투)이 듣고 그를 붙잡으러 나갔으니, 이는 그들이 \"그가 미쳤다(엑세스테)\" 하였기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -1111,7 +1111,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:22",
-    "trans": "",
+    "trans": "그리고 예루살렘에서 내려온 서기관들은 \"그가 바알세불에 들렸다\" 하고 \"귀신들의 통치자(아르콘)를 힘입어 귀신들을 쫓아낸다\" 하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -1181,7 +1181,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:23",
-    "trans": "",
+    "trans": "그러자 그가 그들을 불러 비유들로 그들에게 말씀하셨다. \"사탄이 어떻게 사탄을 쫓아낼 수 있느냐?",
     "words": [
       {
         "g": "Καὶ"
@@ -1224,7 +1224,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:24",
-    "trans": "",
+    "trans": "그리고 만일 나라가 스스로 갈라지면(메리스테) 그 나라가 설 수 없고,",
     "words": [
       {
         "g": "καὶ"
@@ -1267,7 +1267,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:25",
-    "trans": "",
+    "trans": "그리고 만일 집이 스스로 갈라지면 그 집이 설 수 없을 것이다.",
     "words": [
       {
         "g": "καὶ"
@@ -1310,7 +1310,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:26",
-    "trans": "",
+    "trans": "그리고 만일 사탄이 스스로를 대적하여 일어나 갈라지면 설 수 없고 끝장이 난다(텔로스 에케이).",
     "words": [
       {
         "g": "καὶ"
@@ -1362,7 +1362,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:27",
-    "trans": "",
+    "trans": "그러나 아무도 강한 자의 집에 들어가 그의 세간(스큐에)을 약탈할(디아르파사이) 수 없나니, 먼저 강한 자를 결박하지 않으면 (할 수 없고), 그런 후에야 그의 집을 약탈하리라.",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -1447,7 +1447,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:28",
-    "trans": "",
+    "trans": "진실로 내가 너희에게 말하노니, 사람들의 아들들의 모든 죄들(하마르테마타)과 그들이 무엇이든지 모독하는 모독들(블라스페미아이)은 용서받으리라.",
     "words": [
       {
         "g": "Ἀμὴν"
@@ -1508,7 +1508,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:29",
-    "trans": "",
+    "trans": "그러나 누구든지 성령을 거슬러 모독하는 자는 영원히 용서(아페시스)를 얻지 못하고 영원한 죄에 해당한다(에노코스).\"",
     "words": [
       {
         "g": "ὃς"
@@ -1575,7 +1575,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:30",
-    "trans": "",
+    "trans": "이는 그들이 \"그가 더러운 영에 들렸다\" 하였기 때문이다",
     "words": [
       {
         "g": "Ὅτι"
@@ -1597,7 +1597,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:31",
-    "trans": "",
+    "trans": "그리고 그의 어머니와 그의 형제들이 와서 밖에 서서 사람을 그에게 보내어 그를 불렀다",
     "words": [
       {
         "g": "Καὶ"
@@ -1655,7 +1655,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:32",
-    "trans": "",
+    "trans": "그리고 무리가 그의 둘레에 앉아 있었는데, 그들이 그에게 말하였다. \"보소서, 당신의 어머니와 당신의 형제들과 당신의 자매들이 밖에서 당신을 찾습니다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -1731,7 +1731,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:33",
-    "trans": "",
+    "trans": "그러자 그가 그들에게 대답하여 말씀하셨다. \"누가 나의 어머니이며 나의 형제들이냐?\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1777,7 +1777,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:34",
-    "trans": "",
+    "trans": "그리고 그의 둘레에 둘러앉은 자들을 둘러보시며 말씀하셨다. \"보라, 나의 어머니와 나의 형제들이다.",
     "words": [
       {
         "g": "καὶ"
@@ -1832,7 +1832,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark3'] = [
   },
   {
     "ref": "마가복음 3:35",
-    "trans": "",
+    "trans": "이는 누구든지 하나님의 뜻(텔레마)을 행하는 자, 그가 나의 형제요 자매요 어머니이기 때문이다.\"",
     "words": [
       {
         "g": "ὃς"

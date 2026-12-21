@@ -2554,4 +2554,12 @@
 "주요형 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.":"Ninguna palabra tiene tiempos principales; no se puede crear esa prueba.",
 "번역·해설":"Traducción y notas",
 "번역 있음":"Con traducción",
-"해설":"Notas"}
+"해설":"Notas",
+"원어":"Original",
+"{0}에서 {1} 단어를 {2}":"{1} palabras de {0}, {2}",
+"단어 연습":"Práctica de vocabulario",
+"이어 읽기":"Seguir leyendo",
+"처음 읽기 좋은 본문":"Buenos textos para empezar",
+"단어 하나 저장하는 법":"Cómo guardar una palabra",
+"입력 방식":"Entrada",
+"원문 단어, 번역, 행 번호로 찾을 수 있어요":"Busca por palabra original, traducción o número de verso"}

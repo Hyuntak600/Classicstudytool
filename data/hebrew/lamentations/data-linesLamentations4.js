@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   {
     "ref": "예레미야애가 4:1",
-    "trans": "",
+    "trans": "어찌하여(에카) 금이 빛을 잃고(유암), 좋은 순금(케템)이 변하였는가! 거룩한 돌들이 모든 거리의 어귀에 쏟아졌다",
     "words": [
       {
         "g": "אֵיכָה"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:2",
-    "trans": "",
+    "trans": "순금(파즈)과 견줄 만한 보배로운 시온의 아들들이 어찌하여 토기장이의 손으로 만든 질항아리들(니블레 헤레스)로 여겨졌는가!",
     "words": [
       {
         "g": "בְּנֵי"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:3",
-    "trans": "",
+    "trans": "승냥이들(탄님)도 젖을 내어 그들의 새끼들을 젖 먹이는데, 나의 백성의 딸은 잔인하게 되었으니, 광야의 타조들 같다(케티브 키 에님; 케레 카예에님)",
     "words": [
       {
         "g": "גַּם־תנין"
@@ -117,7 +117,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:4",
-    "trans": "",
+    "trans": "젖먹이의 혀가 목마름으로 그의 입천장에 붙었고, 어린 자녀들(올랄림)이 빵을 구하나 그들에게 떼어 줄 자가 없다",
     "words": [
       {
         "g": "דָּבַק"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:5",
-    "trans": "",
+    "trans": "맛있는 것들을 먹던 자들이 거리들에서 황폐하게 되었고, 주홍색(톨라) 옷 위에서 길러진 자들이 거름 더미들(아쉬팟토트)을 껴안았다",
     "words": [
       {
         "g": "הָאֹכְלִים"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:6",
-    "trans": "",
+    "trans": "그리고 나의 백성의 딸의 죄악(아온)이 소돔의 죄(핫타트)보다 크니, 그것은 손을 대는 자 없이 순식간에(케모 라가) 뒤엎어졌다",
     "words": [
       {
         "g": "וַיִּגְדַּל"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:7",
-    "trans": "",
+    "trans": "그녀의 나실인들(네지레하)은 눈보다 깨끗하고 젖보다 희었으며, 몸(에쳄)이 산호(페니님)보다 붉고 그들의 모습(기즈라탐)이 청옥(삽피르) 같았다",
     "words": [
       {
         "g": "זַכּוּ"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:8",
-    "trans": "",
+    "trans": "그들의 모양이 검은 것보다 어두워져서 거리들에서 알아볼 수 없으니, 그들의 가죽이 그들의 뼈에 오그라붙어(차파드) 나무처럼 말랐다",
     "words": [
       {
         "g": "חָשַׁךְ"
@@ -308,7 +308,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:9",
-    "trans": "",
+    "trans": "칼에 죽임당한 자들이 굶주림에 죽임당한 자들보다 나았으니, 그들은 밭의 소산들이 없어 찔린 자들처럼 쇠약해져 간다(야주부)",
     "words": [
       {
         "g": "טוֹבִים"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:10",
-    "trans": "",
+    "trans": "자비로운(라하마니요트) 여자들의 손이 그들의 아이들을 삶았으니, 나의 백성의 딸의 파멸 때에 그들에게 먹을 것(레바로트)이 되었다",
     "words": [
       {
         "g": "יְדֵי"
@@ -382,7 +382,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:11",
-    "trans": "",
+    "trans": "여호와께서 그의 분노(하마토)를 다하시고 그의 코(진노)의 맹렬함을 쏟으셨으며, 시온에 불을 놓으시니 그것이 그녀의 기초들을 삼켰다",
     "words": [
       {
         "g": "כִּלָּה"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:12",
-    "trans": "",
+    "trans": "땅의 왕들과 세상(테벨)의 모든 거민들이 대적과 원수가 예루살렘의 성문들로 들어오리라고 믿지 않았다",
     "words": [
       {
         "g": "לֹא"
@@ -462,7 +462,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:13",
-    "trans": "",
+    "trans": "그녀의 선지자들의 죄들과 그녀의 제사장들의 죄악들 때문이니, 그들이 그녀 가운데서 의인들의 피를 쏟았다",
     "words": [
       {
         "g": "מֵחַטֹּאת"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:14",
-    "trans": "",
+    "trans": "그들이 거리들에서 눈먼 자들처럼 헤매니, 피로 더럽혀져서(네고알루) 사람들이 그들의 옷을 만질 수 없다",
     "words": [
       {
         "g": "נָעוּ"
@@ -527,7 +527,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:15",
-    "trans": "",
+    "trans": "\"비켜라! 부정하다(타메)!\" 사람들이 그들에게 외쳤다. \"비켜라, 비켜라, 만지지 말라!\" 참으로 그들이 달아나고(나추) 또한 헤매니, 민족들 가운데서 사람들이 말하였다. \"그들이 더 이상 머물지 못하리라.\"",
     "words": [
       {
         "g": "סוּרוּ"
@@ -579,7 +579,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:16",
-    "trans": "",
+    "trans": "여호와의 얼굴(진노)이 그들을 흩으셨으니, 그가 더 이상 그들을 돌아보지 않으시리라. 그들이 제사장들의 얼굴을 들어 주지 않았고, 장로들을 불쌍히 여기지 않았다",
     "words": [
       {
         "g": "פְּנֵי"
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:17",
-    "trans": "",
+    "trans": "우리가 아직도 헛되이 우리의 도움을 바라보느라 우리의 눈이 쇠하였으니, 우리의 망대(치피야테누)에서 구원하지 못할 민족을 우리가 지켜보았다",
     "words": [
       {
         "g": "עודינה"
@@ -662,7 +662,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:18",
-    "trans": "",
+    "trans": "그들이 우리의 걸음을 사냥하여(차두) 우리가 우리의 광장들로 다닐 수 없으니, 우리의 끝(케츠)이 가까웠고 우리의 날들이 찼다. 참으로 우리의 끝이 왔다",
     "words": [
       {
         "g": "צָדוּ"
@@ -699,7 +699,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:19",
-    "trans": "",
+    "trans": "우리를 뒤쫓는 자들이 하늘의 독수리들보다 빨랐으니, 산들 위에서 그들이 우리를 바싹 쫓았고(델라쿠누), 광야에서 우리를 노려 매복하였다",
     "words": [
       {
         "g": "קַלִּים"
@@ -736,7 +736,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:20",
-    "trans": "",
+    "trans": "우리 코의 숨(루아흐 압페누), 여호와의 기름 부음 받은 자(메시아흐 아도나이)가 그들의 구덩이들(쉐히토탐)에 붙잡혔으니, 그는 우리가 \"그의 그늘 아래서 우리가 민족들 가운데 살리라\" 말하던 자였다",
     "words": [
       {
         "g": "רוּחַ"
@@ -776,7 +776,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:21",
-    "trans": "",
+    "trans": "기뻐하고 즐거워하라, 우스 땅에 거주하는 딸 에돔아. 너에게도 잔이 넘어가리니, 너는 취하여 벌거벗으리라(티트아리)",
     "words": [
       {
         "g": "שִׂישִׂי"
@@ -813,7 +813,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations4'] = [
   },
   {
     "ref": "예레미야애가 4:22",
-    "trans": "",
+    "trans": "너의 죄악(의 벌)이 끝났다(탐), 딸 시온아. 그가 다시는 너를 포로로 잡혀가게 하지 않으시리라. 딸 에돔아, 그가 너의 죄악을 벌하시고 너의 죄들을 드러내시리라",
     "words": [
       {
         "g": "תַּם־עֲוֺנֵךְ"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   {
     "ref": "마가복음 15:1",
-    "trans": "",
+    "trans": "그리고 곧 새벽에 대제사장들이 장로들과 서기관들과 온 공회와 함께 의논하고(쉼불리온 포이에산테스) 예수를 결박하여 끌고 가서 빌라도에게 넘겨주었다",
     "words": [
       {
         "g": "Καὶ"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:2",
-    "trans": "",
+    "trans": "그리고 빌라도가 그에게 물었다. \"네가 유대인들의 왕이냐?\" 그러자 그가 대답하여 그에게 말씀하셨다. \"네가 말한다.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -141,7 +141,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:3",
-    "trans": "",
+    "trans": "그리고 대제사장들이 많은 것으로 그를 고발하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:4",
-    "trans": "",
+    "trans": "그러자 빌라도가 다시 그에게 물어 말하였다. \"너는 아무 대답도 하지 않느냐? 그들이 얼마나 많은 것으로 너를 고발하는지 보라.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:5",
-    "trans": "",
+    "trans": "그러나 예수께서 더 이상 아무 대답도 하지 않으시니, 빌라도가 놀랍게 여겼다",
     "words": [
       {
         "g": "Ὁ"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:6",
-    "trans": "",
+    "trans": "그런데 명절마다 그가 그들이 청원하는(파레툰토) 죄수 하나를 그들에게 놓아주곤 하였다",
     "words": [
       {
         "g": "Κατὰ"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:7",
-    "trans": "",
+    "trans": "그런데 폭동(스타시스) 중에 살인을 저지른 폭도들(스타시아스타이)과 함께 결박되어 있는 바라바라 하는 자가 있었다",
     "words": [
       {
         "g": "ἦν"
@@ -338,7 +338,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:8",
-    "trans": "",
+    "trans": "그러자 무리가 올라와서 그가 그들에게 해 주던 대로 (해 달라고) 구하기 시작하였다",
     "words": [
       {
         "g": "καὶ"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:9",
-    "trans": "",
+    "trans": "그러자 빌라도가 그들에게 대답하여 말하였다. \"너희는 내가 유대인들의 왕을 너희에게 놓아주기를 원하느냐?\"",
     "words": [
       {
         "g": "Ὁ"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:10",
-    "trans": "",
+    "trans": "이는 그가 대제사장들이 시기 때문에 그를 넘겨준 줄을 알았기 때문이다",
     "words": [
       {
         "g": "ἐγίνωσκεν"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:11",
-    "trans": "",
+    "trans": "그러나 대제사장들이 무리를 선동하여(아네세이산) 차라리 바라바를 그들에게 놓아 달라고 하게 하였다",
     "words": [
       {
         "g": "Οἱ"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:12",
-    "trans": "",
+    "trans": "그러자 빌라도가 다시 대답하여 그들에게 말하였다. \"그러면 너희가 유대인들의 왕이라 하는 자를 내가 어떻게 하기를 원하느냐?\"",
     "words": [
       {
         "g": "Ὁ"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:13",
-    "trans": "",
+    "trans": "그러자 그들이 다시 소리 질렀다. \"그를 십자가에 못 박으라(스타우로손).\"",
     "words": [
       {
         "g": "Οἱ"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:14",
-    "trans": "",
+    "trans": "그러자 빌라도가 그들에게 말하였다. \"도대체 그가 무슨 악을 행하였느냐?\" 그러나 그들이 더욱 소리 질렀다. \"그를 십자가에 못 박으라.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -630,7 +630,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:15",
-    "trans": "",
+    "trans": "그러자 빌라도가 무리를 만족시키려고(토 히카논 포이에사이) 바라바를 그들에게 놓아주고, 예수는 채찍질하여 십자가에 못 박히도록 넘겨주었다",
     "words": [
       {
         "g": "Ὁ"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:16",
-    "trans": "",
+    "trans": "그러자 군인들이 그를 뜰, 곧 총독 관저(프라이토리온) 안으로 끌고 가서 온 부대를 불러 모았다",
     "words": [
       {
         "g": "Οἱ"
@@ -752,7 +752,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:17",
-    "trans": "",
+    "trans": "그리고 그에게 자색 옷(포르퓌라)을 입히고 가시관(아칸티노스 스테파노스)을 엮어 그에게 씌웠다",
     "words": [
       {
         "g": "καὶ"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:18",
-    "trans": "",
+    "trans": "그리고 그에게 문안하기 시작하였다. \"평안하라, 유대인들의 왕이여.\"",
     "words": [
       {
         "g": "καὶ"
@@ -820,7 +820,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:19",
-    "trans": "",
+    "trans": "그리고 갈대로 그의 머리를 치고 그에게 침을 뱉고 무릎을 꿇어 그에게 절하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -872,7 +872,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:20",
-    "trans": "",
+    "trans": "그리고 그를 조롱한 후에 자색 옷을 벗기고 그의 옷들을 입혔다. 그리고 그를 십자가에 못 박으려고 끌고 나갔다",
     "words": [
       {
         "g": "καὶ"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:21",
-    "trans": "",
+    "trans": "그리고 그들이 시골(아그로스)에서 오다가 지나가는 알렉산더와 루포의 아버지인 구레네 사람 시몬이라는 자에게 억지로 시켜 그의 십자가를 지게 하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -1003,7 +1003,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:22",
-    "trans": "",
+    "trans": "그리고 그들이 그를 골고다라는 곳, 곧 번역하면 해골의 곳으로 데려갔다",
     "words": [
       {
         "g": "Καὶ"
@@ -1046,7 +1046,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:23",
-    "trans": "",
+    "trans": "그리고 몰약 탄(에스뮈르니스메논) 포도주를 그에게 주었으나 그가 받지 않으셨다",
     "words": [
       {
         "g": "καὶ"
@@ -1080,7 +1080,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:24",
-    "trans": "",
+    "trans": "그리고 그들이 그를 십자가에 못 박고, 누가 무엇을 가질지 그것들을 두고 제비를 던져 그의 옷들을 나누었다",
     "words": [
       {
         "g": "Καὶ"
@@ -1132,7 +1132,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:25",
-    "trans": "",
+    "trans": "그런데 그때가 제삼시였는데 그들이 그를 십자가에 못 박았다",
     "words": [
       {
         "g": "Ἦν"
@@ -1160,7 +1160,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:26",
-    "trans": "",
+    "trans": "그리고 그의 죄패의 기록(에피그라페 테스 아이티아스)이 \"유대인들의 왕\"이라고 쓰여 있었다",
     "words": [
       {
         "g": "καὶ"
@@ -1203,7 +1203,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:27",
-    "trans": "",
+    "trans": "그리고 그들이 그와 함께 두 강도를 십자가에 못 박으니, 하나는 그의 오른편에, 하나는 왼편에 있었다",
     "words": [
       {
         "g": "Καὶ"
@@ -1252,7 +1252,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:29",
-    "trans": "",
+    "trans": "그리고 지나가는 자들이 그들의 머리를 흔들며 그를 모독하여 말하였다. \"아하(우아), 성소를 헐고 사흘 만에 짓는 자여,",
     "words": [
       {
         "g": "Καὶ"
@@ -1322,7 +1322,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:30",
-    "trans": "",
+    "trans": "십자가에서 내려와 너 자신을 구원하라.\"",
     "words": [
       {
         "g": "σῶσον"
@@ -1347,7 +1347,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:31",
-    "trans": "",
+    "trans": "그와 같이 대제사장들도 서기관들과 함께 서로 조롱하며 말하였다. \"그가 남들은 구원하였으나 자기는 구원할 수 없도다.",
     "words": [
       {
         "g": "Ὁμοίως"
@@ -1405,7 +1405,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:32",
-    "trans": "",
+    "trans": "이스라엘의 왕 그리스도는 지금 십자가에서 내려올지어다. 그러면 우리가 보고 믿으리라.\" 그리고 그와 함께 십자가에 못 박힌 자들도 그를 욕하였다",
     "words": [
       {
         "g": "ὁ"
@@ -1475,7 +1475,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:33",
-    "trans": "",
+    "trans": "그리고 제육시가 되었을 때에 온 땅에 어두움이 제구시까지 있었다",
     "words": [
       {
         "g": "Καὶ"
@@ -1521,7 +1521,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:34",
-    "trans": "",
+    "trans": "그리고 제구시에 예수께서 큰 소리로 부르짖으셨다. \"엘로이 엘로이 레마 사박타니?\" 이는 번역하면 \"나의 하나님, 나의 하나님, 어찌하여 나를 버리셨나이까?\"이다.",
     "words": [
       {
         "g": "καὶ"
@@ -1606,7 +1606,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:35",
-    "trans": "",
+    "trans": "그러자 곁에 섰던 자들 중 어떤 이들이 듣고 말하였다. \"보라, 그가 엘리야를 부른다.\"",
     "words": [
       {
         "g": "Καί"
@@ -1640,7 +1640,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:36",
-    "trans": "",
+    "trans": "그러자 어떤 사람이 달려가서 해면에 신 포도주를 가득 적셔 갈대에 꿰어 그에게 마시게 하며 말하였다. \"두라, 엘리야가 와서 그를 내리는지(카텔레인) 보자.\"",
     "words": [
       {
         "g": "Δραμὼν"
@@ -1704,7 +1704,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:37",
-    "trans": "",
+    "trans": "그러자 예수께서 큰 소리를 내시고 숨을 거두셨다(엑세프뉴센)",
     "words": [
       {
         "g": "Ὁ"
@@ -1732,7 +1732,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:38",
-    "trans": "",
+    "trans": "그리고 성소의 휘장이 위에서부터 아래까지 둘로 찢어졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -1775,7 +1775,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:39",
-    "trans": "",
+    "trans": "그런데 그 맞은편에 섰던 백부장(켄튀리온)이 그가 이렇게 숨을 거두시는 것을 보고 말하였다. \"참으로 이 사람은 하나님의 아들이었다.\"",
     "words": [
       {
         "g": "Ἰδὼν"
@@ -1842,7 +1842,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:40",
-    "trans": "",
+    "trans": "그런데 여자들도 멀리서 바라보고 있었으니, 그들 중에는 막달라 마리아와 작은 야고보와 요세의 어머니 마리아와 살로메가 있었다",
     "words": [
       {
         "g": "Ἦσαν"
@@ -1921,7 +1921,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:41",
-    "trans": "",
+    "trans": "그들은 그가 갈릴리에 계실 때에 그를 따르며 그를 섬기던 자들이요, 그와 함께 예루살렘에 올라온 다른 많은 여자들도 있었다",
     "words": [
       {
         "g": "αἳ"
@@ -1985,7 +1985,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:42",
-    "trans": "",
+    "trans": "그리고 이미 저녁이 되었을 때에, 이는 그날이 준비일(파라스큐에), 곧 안식일 전날(프로삽바톤)이었으므로,",
     "words": [
       {
         "g": "Καὶ"
@@ -2022,7 +2022,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:43",
-    "trans": "",
+    "trans": "존귀한(유스케몬) 의원(불류테스)인 아리마대 사람 요셉이 와서, 그도 하나님의 나라를 기다리던(프로스데코메노스) 자였는데, 용기를 내어(톨메사스) 빌라도에게 들어가 예수의 몸을 달라고 구하였다",
     "words": [
       {
         "g": "ἐλθὼν"
@@ -2110,7 +2110,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:44",
-    "trans": "",
+    "trans": "그러자 빌라도가 그가 벌써 죽었는가 하고 놀랍게 여겨, 백부장을 불러 그가 죽은 지 오래되었는지 그에게 물었다",
     "words": [
       {
         "g": "Ὁ"
@@ -2165,7 +2165,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:45",
-    "trans": "",
+    "trans": "그리고 백부장에게서 알아본 후에 그 시체(프토마)를 요셉에게 내주었다(에도레사토)",
     "words": [
       {
         "g": "καὶ"
@@ -2202,7 +2202,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:46",
-    "trans": "",
+    "trans": "그러자 그가 세마포를 사서 그를 내려다가 세마포로 싸서 바위를 파서 만든(렐라토메메논) 무덤에 그를 두고, 돌을 무덤 문에 굴려 놓았다",
     "words": [
       {
         "g": "Καὶ"
@@ -2287,7 +2287,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark15'] = [
   },
   {
     "ref": "마가복음 15:47",
-    "trans": "",
+    "trans": "그런데 막달라 마리아와 요세의 (어머니) 마리아가 그를 둔 곳을 보고 있었다",
     "words": [
       {
         "g": "ἡ"

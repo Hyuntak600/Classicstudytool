@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   {
     "ref": "스가랴 6:1",
-    "trans": "",
+    "trans": "그리고 내가 다시 나의 눈을 들어 보았다. 그리고 보라, 병거 넷이 두 산 사이에서 나오는데, 그 산들은 놋 산들(하레 네호셰트)이었다",
     "words": [
       {
         "g": "וָאָשֻׁב"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:2",
-    "trans": "",
+    "trans": "첫째 병거에는 붉은 말들이, 둘째 병거에는 검은 말들이 있었고,",
     "words": [
       {
         "g": "בַּמֶּרְכָּבָה"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:3",
-    "trans": "",
+    "trans": "셋째 병거에는 흰 말들이, 넷째 병거에는 얼룩진 강한 말들(베루딤 아무침)이 있었다",
     "words": [
       {
         "g": "וּבַמֶּרְכָּבָה"
@@ -117,7 +117,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:4",
-    "trans": "",
+    "trans": "그리고 내가 대답하여 나와 말하는 천사에게 말하였다. \"나의 주여, 이것들이 무엇입니까?\"",
     "words": [
       {
         "g": "וָאַעַן"
@@ -145,7 +145,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:5",
-    "trans": "",
+    "trans": "그리고 천사가 대답하여 나에게 말하였다. \"이것들은 온 땅의 주 앞에 서 있다가(메히트얏체브) 나가는 하늘의 네 바람(아르바 루호트 하샤마임)이다.",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -188,7 +188,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:6",
-    "trans": "",
+    "trans": "검은 말들이 있는 것은 북쪽 땅으로 나가고, 흰 것들은 그것들의 뒤를 따라 나가며, 얼룩진 것들은 남쪽(하테만) 땅으로 나간다.\"",
     "words": [
       {
         "g": "אֲשֶׁר־בָּהּ"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:7",
-    "trans": "",
+    "trans": "그리고 강한 것들이 나가서 땅에 두루 다니려고 구하였다. 그리고 그가 말하였다. \"가서 땅에 두루 다니라.\" 그리고 그것들이 땅에 두루 다녔다",
     "words": [
       {
         "g": "וְהָאֲמֻצִּים"
@@ -277,7 +277,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:8",
-    "trans": "",
+    "trans": "그리고 그가 나를 불러 나에게 말하여 이르기를, \"보라, 북쪽 땅으로 나간 것들이 북쪽 땅에서 나의 영(루히)을 쉬게 하였다(헤니후).\"",
     "words": [
       {
         "g": "וַיַּזְעֵק"
@@ -323,7 +323,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:9",
-    "trans": "",
+    "trans": "그리고 여호와의 말씀이 나에게 임하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -342,7 +342,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:10",
-    "trans": "",
+    "trans": "\"포로 된 자들(학골라) 중에서, 곧 헬대와 도비야와 여다야에게서 (예물을) 받으라. 그리고 너는 그 날에 가서 바벨론에서 온 스바냐의 아들 요시야의 집으로 가라.",
     "words": [
       {
         "g": "לָקוֹחַ"
@@ -403,7 +403,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:11",
-    "trans": "",
+    "trans": "그리고 은과 금을 가져다가 면류관들(아타로트)을 만들어, 여호사닥의 아들 대제사장 여호수아의 머리에 씌우라.",
     "words": [
       {
         "g": "וְלָקַחְתָּ"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:12",
-    "trans": "",
+    "trans": "그리고 그에게 말하여 이르라. '만군의 여호와께서 이같이 말씀하셨다. 보라, 그 이름이 싹(체마흐)인 사람이 있으니, 그가 그의 자리에서 돋아나(이츠마흐) 여호와의 성전을 지으리라.",
     "words": [
       {
         "g": "וְאָמַרְתָּ"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:13",
-    "trans": "",
+    "trans": "그리고 그가 여호와의 성전을 짓고, 그가 위엄(호드)을 지니며, 그의 보좌에 앉아 다스릴 것이요, 그의 보좌에 제사장이 있으리니, 화평의 계획(아차트 샬롬)이 그 둘 사이에 있으리라.'",
     "words": [
       {
         "g": "וְהוּא"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:14",
-    "trans": "",
+    "trans": "그리고 그 면류관들은 헬렘과 도비야와 여다야와 스바냐의 아들 헨에게 여호와의 성전 안에서 기념(직카론)이 되리라.",
     "words": [
       {
         "g": "וְהָעֲטָרֹת"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah6'] = [
   },
   {
     "ref": "스가랴 6:15",
-    "trans": "",
+    "trans": "그리고 먼 데 있는 자들이 와서 여호와의 성전을 지으리니, 너희는 만군의 여호와께서 나를 너희에게 보내신 줄 알리라. 그리고 너희가 여호와 너희 하나님의 목소리를 듣고 들으면(샤모아 티쉬메운) (이 일이) 있으리라.\"",
     "words": [
       {
         "g": "וּרְחוֹקִים"
