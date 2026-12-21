@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   {
     "ref": "잠언 11:1",
-    "trans": "",
+    "trans": "속임의 저울(모즈네 미르마)은 여호와께서 싫어하시는 것(토아바)이나, 온전한 저울추(에벤 쉴레마)는 그의 기뻐하심(르초노)이다.",
     "words": [
       {
         "g": "מֹאזְנֵי"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:2",
-    "trans": "",
+    "trans": "교만(자돈)이 오면 수치가 오나, 겸손한 자들(체누임)과 함께 지혜가 있다.",
     "words": [
       {
         "g": "בָּא־זָדוֹן"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:3",
-    "trans": "",
+    "trans": "곧은 자들의 온전함(툼마트)이 그들을 인도하나, 배신하는 자들의 비뚤어짐(셀레프)은 그들을 멸한다.",
     "words": [
       {
         "g": "תֻּמַּת"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:4",
-    "trans": "",
+    "trans": "재산은 진노의 날에 유익하지 않으나, 의는 죽음에서 건진다.",
     "words": [
       {
         "g": "לֹא־יוֹעִיל"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:5",
-    "trans": "",
+    "trans": "온전한 자의 의가 그의 길을 곧게 하나, 악인은 그의 악으로 넘어진다.",
     "words": [
       {
         "g": "צִדְקַת"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:6",
-    "trans": "",
+    "trans": "곧은 자들의 의가 그들을 건지나, 배신하는 자들은 (그들의) 욕망(하왓)으로 잡힌다.",
     "words": [
       {
         "g": "צִדְקַת"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:7",
-    "trans": "",
+    "trans": "악한 사람(아담 라샤)이 죽으면 소망이 망하고, 힘의 기다림(토헬레트 오님)도 망한다.",
     "words": [
       {
         "g": "בְּמוֹת"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:8",
-    "trans": "",
+    "trans": "의인은 고난에서 건짐을 받고, 악인이 그의 대신으로 온다.",
     "words": [
       {
         "g": "צַדִּיק"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:9",
-    "trans": "",
+    "trans": "불경건한 자(하네프)는 입으로 그의 이웃을 멸하나, 의인들은 지식으로 건짐을 받는다.",
     "words": [
       {
         "g": "בְּפֶה"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:10",
-    "trans": "",
+    "trans": "의인들의 좋은 것으로 성읍이 기뻐하고, 악인들이 망하면 환호가 있다.",
     "words": [
       {
         "g": "בְּטוּב"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:11",
-    "trans": "",
+    "trans": "곧은 자들의 복으로 성읍이 높아지나, 악인들의 입으로 그것이 헐린다.",
     "words": [
       {
         "g": "בְּבִרְכַּת"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:12",
-    "trans": "",
+    "trans": "그의 이웃을 멸시하는 자는 마음이 없으나, 명철한 사람(이쉬 테부노트)은 잠잠하다.",
     "words": [
       {
         "g": "בָּז־לְרֵעֵהוּ"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:13",
-    "trans": "",
+    "trans": "헐뜯으며 다니는 자(홀레크 라킬)는 은밀한 것(소드)을 드러내나, 영이 신실한 자(네에만 루아흐)는 일을 덮는다.",
     "words": [
       {
         "g": "הוֹלֵךְ"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:14",
-    "trans": "",
+    "trans": "지도(타흐불로트)가 없으면 백성이 넘어지나, 모사가 많으면 구원(테슈아)이 있다.",
     "words": [
       {
         "g": "בְּאֵין"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:15",
-    "trans": "",
+    "trans": "낯선 자를 위하여 보증한 자는 악하게 해를 입으나(로아 예로아), 손을 치는 것(보증)을 미워하는 자는 안전하다.",
     "words": [
       {
         "g": "רַע־יֵרוֹעַ"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:16",
-    "trans": "",
+    "trans": "은혜로운 여자(에셰트 헨)는 영광을 붙잡고, 잔혹한 자들(아리침)은 재산을 붙잡는다.",
     "words": [
       {
         "g": "אֵשֶׁת־חֵן"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:17",
-    "trans": "",
+    "trans": "인애의 사람(이쉬 헤세드)은 그의 영혼에 좋은 것을 행하나, 잔혹한 자(아크자리)는 그의 살을 괴롭게 한다(오케르).",
     "words": [
       {
         "g": "גֹּמֵל"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:18",
-    "trans": "",
+    "trans": "악인은 속이는 삯을 얻으나, 의를 씨 뿌리는 자는 진실한 갚음(세케르 에메트)을 (얻는다).",
     "words": [
       {
         "g": "רָשָׁע"
@@ -474,7 +474,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:19",
-    "trans": "",
+    "trans": "그렇게 의는 생명으로 (가고), 악을 쫓는 자는 그의 죽음으로 (간다).",
     "words": [
       {
         "g": "כֵּן־צְדָקָה"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:20",
-    "trans": "",
+    "trans": "마음이 굽은 자들(익케셰 레브)은 여호와께서 싫어하시는 것이나, 길이 온전한 자들은 그의 기뻐하심이다.",
     "words": [
       {
         "g": "תּוֹעֲבַת"
@@ -521,7 +521,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:21",
-    "trans": "",
+    "trans": "손에서 손으로(야드 레야드) 악인은 죄 없다 함을 받지 못하나, 의인들의 씨는 건짐을 받는다.",
     "words": [
       {
         "g": "יָד"
@@ -549,7 +549,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:22",
-    "trans": "",
+    "trans": "돼지의 코에 금 고리, (그것이) 분별(타암)을 떠난 아름다운 여자이다.",
     "words": [
       {
         "g": "נֶזֶם"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:23",
-    "trans": "",
+    "trans": "의인들의 소원은 좋은 것뿐이나, 악인들의 소망은 진노(에브라)이다.",
     "words": [
       {
         "g": "תַּאֲוַת"
@@ -605,7 +605,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:24",
-    "trans": "",
+    "trans": "흩어 주는 자가 있으나 더 늘어나고, 마땅한 것을 아끼는 자가 있으나 궁핍해질 뿐이다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:25",
-    "trans": "",
+    "trans": "복을 주는 영혼(네페쉬 베라카)은 기름지게 되고, 흠뻑 적시는 자(마르웨)는 그 자신도 적셔지리라(요레).",
     "words": [
       {
         "g": "נֶפֶשׁ־בְּרָכָה"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:26",
-    "trans": "",
+    "trans": "곡식을 막는 자를 백성(레옴)이 저주하나, 파는 자의 머리 위에는 복이 있다.",
     "words": [
       {
         "g": "מֹנֵעַ"
@@ -683,7 +683,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:27",
-    "trans": "",
+    "trans": "좋은 것을 간절히 찾는 자(쇼헤르)는 은총(라촌)을 구하나, 악을 찾는 자에게는 그것이 그에게 오리라.",
     "words": [
       {
         "g": "שֹׁחֵר"
@@ -711,7 +711,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:28",
-    "trans": "",
+    "trans": "그의 재산을 의지하는 자, 그는 넘어지리라. 그러나 의인들은 잎처럼 꽃피리라.",
     "words": [
       {
         "g": "בּוֹטֵחַ"
@@ -739,7 +739,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:29",
-    "trans": "",
+    "trans": "그의 집을 괴롭히는 자는 바람을 상속하고, 미련한 자는 마음이 지혜로운 자의 종이 되리라.",
     "words": [
       {
         "g": "עוֹכֵר"
@@ -764,7 +764,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:30",
-    "trans": "",
+    "trans": "의인의 열매는 생명나무요, 영혼들을 취하는 자(로케아흐 네파쇼트)는 지혜롭다.",
     "words": [
       {
         "g": "פְּרִי־צַדִּיק"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs11'] = [
   },
   {
     "ref": "잠언 11:31",
-    "trans": "",
+    "trans": "보라, 의인이 땅에서 갚음을 받거든(예슐람), 하물며 악인과 죄인이랴.",
     "words": [
       {
         "g": "הֵן"
