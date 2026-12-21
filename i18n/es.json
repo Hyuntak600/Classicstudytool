@@ -2499,4 +2499,8 @@
 "끄기":"Desactivar",
 "악센트 모두 보기":"Mostrar todos los acentos",
 "큰 끊김과 강세":"Pausas principales y acento tónico",
-"끊김 맞히기":"Adivina la pausa"}
+"끊김 맞히기":"Adivina la pausa",
+"단어장에 저장됨":"Guardada en vocabulario",
+"단어장에 저장하기":"Guardar en vocabulario",
+"이 단어의 주요형은 무엇일까요?":"¿Cuáles son los tiempos principales de esta palabra?",
+"주요형 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.":"Ninguna palabra tiene tiempos principales; no se puede crear esa prueba."}
