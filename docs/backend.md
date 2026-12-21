@@ -7,7 +7,8 @@
 - `worker/index.js` — `/api/health`, `/api/me`, `/api/sync`(GET 받기·POST 올리기), `/api/auth/logout`, 시험용 `/api/dev/login`(미리보기·localhost 전용).
 - `worker/sync-keys.js` — localStorage·IndexedDB 키 ↔ D1 행. 키 이름과 JSON 필드명은 그대로.
 - `migrations/0001_init.sql` — users, sessions, user_kv. 이메일·이름 칸 없음.
-- `tests/sync.test.mjs` — `npm test`. node:sqlite 로 D1 을 흉내 내 API 를 검사한다.
+- `tests/sync.test.mjs`, `tests/sync-client.test.mjs` — `npm test`. node:sqlite 로 D1 을 흉내 내 API 와 shell.html 동기화 모듈(기기 두 대)을 검사한다.
+- shell.html `<script id="sj-sync-js">` — 앱 쪽 동기화. `localStorage.sjSyncOn` 이 1 인 기기만 동작. 키 규칙은 `node scripts/sync_inline.mjs` 로 worker/sync-keys.js 에서 복사.
 
 ## 정한 것
 - Free 는 서버 저장 없음(로컬만). 올리기는 체험 14일(이후 구독) 동안만, 끝나면 읽기·내려받기만(Archive Freeze).
