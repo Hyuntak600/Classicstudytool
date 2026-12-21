@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   {
     "ref": "욥기 3:1",
-    "trans": "",
+    "trans": "이 일 후에 욥이 그의 입을 열고 그의 날을 저주하였다(와예칼렐)",
     "words": [
       {
         "g": "אַחֲרֵי־כֵן"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:2",
-    "trans": "",
+    "trans": "그리고 욥이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:3",
-    "trans": "",
+    "trans": "\"내가 그 안에서 태어난 날이 멸망하라, 그리고 '사내아이(게베르)가 잉태되었다' 말한 그 밤도.",
     "words": [
       {
         "g": "יֹאבַד"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:4",
-    "trans": "",
+    "trans": "그날, 그것이 어둠이 되라. 하나님(엘로아흐)이 위에서 그것을 찾지 마시고, 빛이 그 위에 비치지 말라.",
     "words": [
       {
         "g": "הַיּוֹם"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:5",
-    "trans": "",
+    "trans": "어둠과 죽음의 그늘(찰마웨트)이 그것을 되찾고, 구름이 그 위에 머물며, 낮의 어두움들이 그것을 두렵게 하라.",
     "words": [
       {
         "g": "יִגְאָלֻהוּ"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:6",
-    "trans": "",
+    "trans": "그 밤, 짙은 어둠이 그것을 잡으라. 그것이 해의 날들 가운데 기뻐하지 말고, 달들의 수에 들어오지 말라.",
     "words": [
       {
         "g": "הַלַּיְלָה"
@@ -180,7 +180,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:7",
-    "trans": "",
+    "trans": "보라, 그 밤, 그것이 메마르고(갈무드) 즐거운 외침이 그 안에 오지 말라.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:8",
-    "trans": "",
+    "trans": "날을 저주하는 자들, 리워야단을 깨우기에 능숙한 자들이 그것을 저주하라.",
     "words": [
       {
         "g": "יִקְּבֻהוּ"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:9",
-    "trans": "",
+    "trans": "그것의 새벽의 별들이 어두워지고, 그것이 빛을 바라도 없으며, 그것이 새벽의 눈꺼풀들을 보지 못하라.",
     "words": [
       {
         "g": "יֶחְשְׁכוּ"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:10",
-    "trans": "",
+    "trans": "그것이 내 태의 문들을 닫지 않고, 내 눈에서 고난(아말)을 숨기지 않았기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:11",
-    "trans": "",
+    "trans": "어찌하여 내가 태에서 죽지 않았던가? 배에서 나왔을 때에 숨을 거두지 않았던가?",
     "words": [
       {
         "g": "לָמָּה"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:12",
-    "trans": "",
+    "trans": "어찌하여 무릎들이 나를 맞았으며, 어찌하여 내가 빨 젖가슴들이 (있었던가)?",
     "words": [
       {
         "g": "מַדּוּעַ"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:13",
-    "trans": "",
+    "trans": "이제 내가 누워 고요하였을 것이고, 내가 잠들었을 것이니, 그때에 나에게 쉼이 있었으리라,",
     "words": [
       {
         "g": "כִּי־עַתָּה"
@@ -373,7 +373,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:14",
-    "trans": "",
+    "trans": "자기들을 위하여 폐허들을 세운 땅의 왕들과 모사들과 함께,",
     "words": [
       {
         "g": "עִם־מְלָכִים"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:15",
-    "trans": "",
+    "trans": "또는 금을 가진 지휘관들, 그들의 집을 은으로 채운 자들과 함께.",
     "words": [
       {
         "g": "אוֹ"
@@ -426,7 +426,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:16",
-    "trans": "",
+    "trans": "또는 숨겨진 낙태아(네펠)처럼 내가 있지 않았을 것이니, 빛을 보지 못한 젖먹이들처럼.",
     "words": [
       {
         "g": "אוֹ"
@@ -457,7 +457,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:17",
-    "trans": "",
+    "trans": "거기에서는 악인들이 소동을 그치고, 거기에서는 힘이 다한 자들이 쉰다.",
     "words": [
       {
         "g": "שָׁם"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:18",
-    "trans": "",
+    "trans": "함께 갇힌 자들이 평안하고, 그들이 감독하는 자의 소리를 듣지 않는다.",
     "words": [
       {
         "g": "יַחַד"
@@ -516,7 +516,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:19",
-    "trans": "",
+    "trans": "작은 자와 큰 자가 거기에 있고, 종이 그의 주인들에게서 자유롭다(호프쉬).",
     "words": [
       {
         "g": "קָטֹן"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:20",
-    "trans": "",
+    "trans": "어찌하여 그가 고난받는 자에게 빛을 주시며, 영혼(네페쉬)이 쓰라린 자들에게 생명을 (주시는가)?",
     "words": [
       {
         "g": "לָמָּה"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:21",
-    "trans": "",
+    "trans": "죽음을 기다려도 그것이 없는 자들, 숨겨진 보물들보다 그것을 더 파는 자들,",
     "words": [
       {
         "g": "הַמְחַכִּים"
@@ -594,7 +594,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:22",
-    "trans": "",
+    "trans": "무덤을 찾으면 크게 기뻐하며 즐거워하는 자들에게,",
     "words": [
       {
         "g": "הַשְּׂמֵחִים"
@@ -616,7 +616,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:23",
-    "trans": "",
+    "trans": "그의 길이 숨겨진 사내에게, 하나님(엘로아흐)이 그를 둘러 막으신 자에게?",
     "words": [
       {
         "g": "לְגֶבֶר"
@@ -641,7 +641,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:24",
-    "trans": "",
+    "trans": "내 빵 앞에 나의 탄식이 오고, 나의 신음들이 물처럼 쏟아지기 때문이다.",
     "words": [
       {
         "g": "כִּי־לִפְנֵי"
@@ -669,7 +669,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:25",
-    "trans": "",
+    "trans": "내가 두려워하고 두려워한 것(파하드 파하드티)이 나에게 이르렀고, 내가 무서워한 것이 나에게 왔기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -700,7 +700,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob3'] = [
   },
   {
     "ref": "욥기 3:26",
-    "trans": "",
+    "trans": "내가 평안하지 않고, 내가 고요하지 않으며, 내가 쉬지 못하니, 소동(로게즈)이 왔다.\"",
     "words": [
       {
         "g": "לֹא"
