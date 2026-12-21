@@ -20806,5 +20806,55 @@ html #view-vocab,html #view-vocab-work,html #view-vocab-practice{max-width:min(1
 html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 :root:not([data-theme="dark"]) :is(#view-vocab,#view-vocab-work,#view-vocab-practice,#vocabFlashModalOverlay){--cv-stone:#F6F5F2;--cv-joint:#E4E2DD}
 </style>
+<style id="sj-vocab6-css">
+/* ===== 단어장 v6(운영자 2026-12-21: 검은 낭낭한 상자 살리고, 서재 첫 화면의 기하학 무늬·고전 도서관 느낌) ===== */
+#view-vocab{--lb-ink:#1d1a16;--lb-ink2:#2a241d;--lb-gold:#c9a35c;--lb-gold-hi:#e8cf8f;--lb-gold-lo:#6b4f1d;--lb-on:#eadfc6;--lb-on2:#bfb291;--lb-lapis:#7d9be0}
+/* 1. 오늘 상자: 짙은 가죽 + 금박 이중선 + 모서리 삼각 무늬 */
+#view-vocab>.v3-run{position:relative;overflow:hidden;align-items:center;margin:4px 0 34px;padding:30px 34px!important;border:1px solid var(--lb-ink)!important;border-radius:3px;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),linear-gradient(180deg,var(--lb-ink2),var(--lb-ink));
+  box-shadow:inset 0 0 0 6px var(--lb-ink),inset 0 0 0 7px rgba(201,163,92,.6),0 18px 30px -22px rgba(20,12,4,.7);color:var(--lb-on);font-size:22px;letter-spacing:.05em}
+#view-vocab>.v3-run::before{content:'';position:absolute;right:0;bottom:0;width:38%;height:100%;pointer-events:none;
+  background:linear-gradient(to top left,rgba(201,163,92,.16) 0,rgba(201,163,92,.05) 50%,transparent 50%);clip-path:polygon(100% 0,100% 100%,0 100%)}
+#view-vocab>.v3-run::after{content:'';position:absolute;right:0;bottom:0;width:38%;height:100%;pointer-events:none;
+  background:linear-gradient(to top left,transparent calc(50% - .5px),rgba(232,207,143,.55) 50%,transparent calc(50% + .5px))}
+#view-vocab>.v3-run>*{position:relative;z-index:1}
+#view-vocab>.v3-run,#view-vocab>.v3-run>span:first-child{color:var(--lb-gold-hi)!important;font-family:var(--serif)}
+#view-vocab .v4-today{gap:14px!important}
+#view-vocab .v4-today .v4-n{font-size:40px!important;color:var(--lb-gold-hi)!important;line-height:1}
+#view-vocab .v4-today .v4-n small{color:var(--lb-on2)!important;font-size:13px!important;letter-spacing:0;margin-right:10px!important}
+#view-vocab .v4-today button{min-height:40px!important;padding:0 18px!important;border-radius:2px!important;letter-spacing:.02em;transition:transform .15s var(--mo-ease,ease),filter .2s,border-color .2s}
+#view-vocab .v4-today .v4-go{background:linear-gradient(#e2c880,#b08b3c)!important;border:1px solid var(--lb-gold-lo)!important;color:#2a2112!important;box-shadow:0 1px 2px rgba(0,0,0,.45)}
+#view-vocab .v4-today .v4-go:hover{filter:brightness(1.08)}
+#view-vocab .v4-today .v4-wr{background:transparent!important;border:1px solid rgba(232,207,143,.45)!important;color:var(--lb-on)!important}
+#view-vocab .v4-today .v4-wr:hover{border-color:var(--lb-gold-hi)!important}
+#view-vocab .v4-today button:active{transform:translateY(1px)}
+/* 2. 작품 묶음 이름: 서재의 묶음 이름과 같은 꼴 */
+#v3Works>.v3-sh{display:flex!important;align-items:center;gap:14px;margin:0 0 14px;padding:0;border:0!important;font:italic 17px var(--serif);color:var(--accent-dark,var(--text-sub));letter-spacing:.02em;text-transform:none}
+#v3Works>.v3-sh::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--accent-2,var(--border)),transparent)}
+/* 3. 책 카드: 짙은 가죽 표지판 + 금박 테 + 세로 책등 선 + 모서리 삼각 */
+#v3Works .vocab-work-item.vh2-w.v4{position:relative;overflow:hidden;border:1px solid var(--lb-gold-lo)!important;border-radius:2px!important;color:var(--lb-on);
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px),linear-gradient(135deg,var(--lb-ink2),var(--lb-ink))!important;
+  box-shadow:inset 0 0 0 5px var(--lb-ink),inset 0 0 0 6px rgba(201,163,92,.5),0 16px 28px -20px rgba(20,12,4,.7)!important}
+#v3Works .vocab-work-item.vh2-w.v4::before{content:'';position:absolute;top:0;bottom:0;left:148px;width:1px;background:linear-gradient(180deg,transparent,rgba(201,163,92,.45) 20%,rgba(201,163,92,.45) 80%,transparent);pointer-events:none}
+#v3Works .vocab-work-item.vh2-w.v4::after{content:'';position:absolute;right:0;bottom:0;width:120px;height:120px;pointer-events:none;
+  background:linear-gradient(to top left,rgba(201,163,92,.14) 0,rgba(201,163,92,.04) 50%,transparent 50%),linear-gradient(to top left,transparent calc(50% - .5px),rgba(232,207,143,.5) 50%,transparent calc(50% + .5px));
+  transform:translate(30%,30%);transition:transform .45s var(--mo-ease,ease)}
+#v3Works .vocab-work-item.vh2-w.v4:hover::after{transform:translate(0,0)}
+#v3Works .vocab-work-item.vh2-w.v4>*{position:relative;z-index:1}
+#v3Works .vh2-w.v4:hover{border-color:var(--lb-gold)!important;box-shadow:inset 0 0 0 5px var(--lb-ink),inset 0 0 0 6px rgba(232,207,143,.85),0 20px 32px -20px rgba(20,12,4,.8)!important}
+.vh2-w.v4 .v4-cov{box-shadow:0 0 0 1px var(--lb-gold-lo),0 0 0 3px var(--lb-ink),0 0 0 4px rgba(201,163,92,.55),0 10px 16px -8px rgba(0,0,0,.7)!important;background:var(--lb-ink2)!important}
+.vh2-w.v4 .v4-cov.none{color:var(--lb-gold)!important}
+.vh2-w.v4 .v4-name{color:var(--lb-gold-hi)!important;letter-spacing:.04em;font-weight:500!important;padding-left:14px}
+#v3Works .vh2-w.v4:hover .v4-name{color:#f3dfa8!important}
+/* 원그래프: 어두운 바탕용 색 */
+.vh2-w.v4 .v5-ring .bg{stroke:rgba(234,223,198,.12)!important}
+.vh2-w.v4 .v5-ring .m{stroke:var(--lb-gold)!important}
+.vh2-w.v4 .v5-ring .d{stroke:var(--lb-lapis)!important}
+.vh2-w.v4 .v5-ring .v5-c{color:var(--lb-on)!important}
+.vh2-w.v4 .v5-ring .v5-c small{color:var(--lb-gold)!important}
+.vh2-w.v4 .v5-ring::before{content:'';position:absolute;inset:22px;border-radius:50%;border:1px dashed rgba(201,163,92,.28);pointer-events:none}
+@media (max-width:560px){#view-vocab>.v3-run{padding:22px 22px!important}#view-vocab>.v3-run::before,#view-vocab>.v3-run::after{width:55%}#v3Works .vocab-work-item.vh2-w.v4::before{left:100px}#view-vocab .v4-today .v4-n{font-size:30px!important}}
+@media (prefers-reduced-motion:reduce){#v3Works .vocab-work-item.vh2-w.v4::after{transition:none}}
+</style>
 </body>
 </html>
