@@ -2576,4 +2576,8 @@
 "동기화했어요. 올림 {0} · 받음 {1}":"Synced. Sent {0} · Received {1}",
 "동기화했어요. 바뀐 것이 없어요.":"Synced. Nothing changed.",
 "동기화하지 못했어요. 잠시 뒤 다시 해 주세요.":"Couldn’t sync. Please try again shortly.",
-"{0}차시":"Session {0}"}
+"{0}차시":"Session {0}",
+"닉네임 정하기":"Choose a nickname",
+"내 계정에 보일 이름이에요. 나중에 언제든 바꿀 수 있어요.":"This name appears in My account. You can change it any time.",
+"독자":"Reader",
+"건너뛰기":"Skip"}

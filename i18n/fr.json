@@ -2576,4 +2576,8 @@
 "동기화했어요. 올림 {0} · 받음 {1}":"Synchronisé. Envoyés {0} · Reçus {1}",
 "동기화했어요. 바뀐 것이 없어요.":"Synchronisé. Aucun changement.",
 "동기화하지 못했어요. 잠시 뒤 다시 해 주세요.":"Échec de la synchronisation. Réessayez dans un instant.",
-"{0}차시":"Séance {0}"}
+"{0}차시":"Séance {0}",
+"닉네임 정하기":"Choisir un pseudo",
+"내 계정에 보일 이름이에요. 나중에 언제든 바꿀 수 있어요.":"Ce nom apparaît dans Mon compte. Vous pouvez le modifier à tout moment.",
+"독자":"Lecteur",
+"건너뛰기":"Passer"}

@@ -2576,4 +2576,8 @@
 "동기화했어요. 올림 {0} · 받음 {1}":"Sincronizzato. Inviati {0} · Ricevuti {1}",
 "동기화했어요. 바뀐 것이 없어요.":"Sincronizzato. Nessuna modifica.",
 "동기화하지 못했어요. 잠시 뒤 다시 해 주세요.":"Sincronizzazione non riuscita. Riprova tra poco.",
-"{0}차시":"Sessione {0}"}
+"{0}차시":"Sessione {0}",
+"닉네임 정하기":"Scegli un nickname",
+"내 계정에 보일 이름이에요. 나중에 언제든 바꿀 수 있어요.":"Questo nome compare in Il mio account. Puoi cambiarlo quando vuoi.",
+"독자":"Lettore",
+"건너뛰기":"Salta"}
