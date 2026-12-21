@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   {
     "ref": "전도서 6:1",
-    "trans": "",
+    "trans": "내가 해 아래서 본 악이 있으니, 그것이 사람 위에 크다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:2",
-    "trans": "",
+    "trans": "하나님께서 부와 재산과 영광을 주신 사람(이쉬)이 있어, 그가 바라는 모든 것에서 그의 영혼에 모자란 것이 없으나, 하나님께서 그것에서 먹도록 그를 다스리게 하지 않으시고, 이방 사람(이쉬 노크리)이 그것을 먹으니, 이것은 헛되고 악한 병이다.",
     "words": [
       {
         "g": "אִישׁ"
@@ -119,7 +119,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:3",
-    "trans": "",
+    "trans": "만일 사람이 백(아이)을 낳고 많은 해를 살아, 그의 해들의 날들이 많을지라도, 그의 영혼이 좋은 것으로 배부르지 못하고 또한 그에게 무덤도 없으면, 내가 말하노니, 낙태아(네펠)가 그보다 낫다.",
     "words": [
       {
         "g": "אִם־יוֹלִיד"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:4",
-    "trans": "",
+    "trans": "그것이 헛되이 왔다가 어둠 속으로 가니, 어둠으로 그것의 이름이 덮인다.",
     "words": [
       {
         "g": "כִּי־בַהֶבֶל"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:5",
-    "trans": "",
+    "trans": "또한 해를 보지 못하고 알지 못하였으나, 이것에게 저것보다 쉼(나하트)이 더 있다.",
     "words": [
       {
         "g": "גַּם־שֶׁמֶשׁ"
@@ -239,7 +239,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:6",
-    "trans": "",
+    "trans": "그리고 만일 그가 천 년을 두 번 살아도 좋은 것을 보지 못하였다면, 모든 것이 한 곳으로 가지 않느냐?",
     "words": [
       {
         "g": "וְאִלּוּ"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:7",
-    "trans": "",
+    "trans": "사람의 모든 수고는 그의 입을 위한 것이나, 또한 영혼(네페쉬, 곧 식욕)은 채워지지 않는다.",
     "words": [
       {
         "g": "כָּל־עֲמַל"
@@ -310,7 +310,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:8",
-    "trans": "",
+    "trans": "지혜로운 자에게 미련한 자보다 무슨 이익이 있느냐? 산 자들 앞에서 걸어갈 줄 아는 가난한 자에게 무엇이 있느냐?",
     "words": [
       {
         "g": "כִּי"
@@ -344,7 +344,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:9",
-    "trans": "",
+    "trans": "눈으로 보는 것이 영혼이 떠도는 것(하로크 네페쉬)보다 나으니, 이것도 헛되고 바람을 쫓는 것이다.",
     "words": [
       {
         "g": "טוֹב"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:10",
-    "trans": "",
+    "trans": "있는 것은 이미 그것의 이름이 불렸고, 그가 사람(아담)인 것이 알려졌으니, 그는 그보다 강한 이(쉐탁키프)와 다툴 수 없다.",
     "words": [
       {
         "g": "מַה־שֶּׁהָיָה"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:11",
-    "trans": "",
+    "trans": "헛된 것을 많게 하는 많은 말들이 있으니, 사람에게 무슨 이익이 있느냐?",
     "words": [
       {
         "g": "כִּי"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes6'] = [
   },
   {
     "ref": "전도서 6:12",
-    "trans": "",
+    "trans": "그림자처럼 그가 보내는 그의 헛된 생명의 날들의 수 동안 생명 안에서 사람에게 무엇이 좋은지 누가 알겠느냐? 해 아래서 그의 뒤에 무엇이 있을지 누가 사람에게 알리겠느냐?",
     "words": [
       {
         "g": "כִּי"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   {
     "ref": "전도서 1:1",
-    "trans": "",
+    "trans": "예루살렘의 왕, 다윗의 아들, 전도자(코헬레트)의 말씀들.",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:2",
-    "trans": "",
+    "trans": "헛되고 헛되다(하벨 하발림), 전도자가 말하였다, 헛되고 헛되니, 모든 것이 헛되다(헤벨).",
     "words": [
       {
         "g": "הֲבֵל"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:3",
-    "trans": "",
+    "trans": "해 아래서 그가 수고하는 그의 모든 수고에 사람(아담)에게 무슨 이익(이트론)이 있느냐?",
     "words": [
       {
         "g": "מַה־יִּתְרוֹן"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:4",
-    "trans": "",
+    "trans": "세대는 가고 세대는 오나, 땅은 영원히 서 있다.",
     "words": [
       {
         "g": "דּוֹר"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:5",
-    "trans": "",
+    "trans": "그리고 해는 뜨고 해는 지며, 그것의 곳으로 헐떡이며(쇼에프) (가니), 거기서 그것이 뜬다.",
     "words": [
       {
         "g": "וְזָרַח"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:6",
-    "trans": "",
+    "trans": "남쪽으로 가다가 북쪽으로 돌며, 돌고 돌며 바람이 가니, 그것의 돎(세비보타우) 위로 바람이 돌아온다.",
     "words": [
       {
         "g": "הוֹלֵךְ"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:7",
-    "trans": "",
+    "trans": "모든 시내들이 바다로 가나 바다는 가득 차지 않으니, 시내들이 가는 곳, 거기로 그것들이 다시 간다.",
     "words": [
       {
         "g": "כָּל־הַנְּחָלִים"
@@ -229,7 +229,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:8",
-    "trans": "",
+    "trans": "모든 말들(데바림)이 지치게 하니(예게임), 사람이 말할 수 없다. 눈은 보아도 배부르지 않고, 귀는 들어도 채워지지 않는다.",
     "words": [
       {
         "g": "כָּל־הַדְּבָרִים"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:9",
-    "trans": "",
+    "trans": "있었던 것, 그것이 있을 것이요, 행하여진 것, 그것이 행하여질 것이니, 해 아래 새것이 아무것도 없다.",
     "words": [
       {
         "g": "מַה־שֶּׁהָיָה"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:10",
-    "trans": "",
+    "trans": "\"보라, 이것이 새것이다\" 말할 만한 것(다바르)이 있느냐? 그것은 우리 이전에 있던 영원들(레올라밈)에 이미 있었다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:11",
-    "trans": "",
+    "trans": "처음 것들에 대한 기억(지크론)이 없으니, 또한 있을 나중 것들에 대하여도, 그것들에게 나중에 있을 자들과 함께 기억이 없으리라.",
     "words": [
       {
         "g": "אֵין"
@@ -392,7 +392,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:12",
-    "trans": "",
+    "trans": "나, 전도자는 예루살렘에서 이스라엘 위에 왕이었다.",
     "words": [
       {
         "g": "אֲנִי"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:13",
-    "trans": "",
+    "trans": "그리고 내가 하늘 아래서 행하여지는 모든 것을 지혜로 찾고 살피려고 나의 마음을 주었으니, 그것은 하나님께서 사람의 아들들에게 그것으로 괴로움 받도록(라아노트) 주신 악한 일(인얀 라)이다.",
     "words": [
       {
         "g": "וְנָתַתִּי"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:14",
-    "trans": "",
+    "trans": "내가 해 아래서 행하여진 모든 일들을 보았으니, 보라, 모든 것이 헛되고 바람을 쫓는 것(레우트 루아흐)이다.",
     "words": [
       {
         "g": "רָאִיתִי"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:15",
-    "trans": "",
+    "trans": "굽은 것은 곧게 될 수 없고, 모자란 것(헤스론)은 셀 수 없다.",
     "words": [
       {
         "g": "מְעֻוָּת"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:16",
-    "trans": "",
+    "trans": "내가 나의 마음과 함께 말하였다. \"나, 보라, 내가 크게 하였고 나 이전에 예루살렘 위에 있던 모든 자들보다 지혜를 더하였으니, 나의 마음이 지혜와 지식을 많이 보았다.\"",
     "words": [
       {
         "g": "דִּבַּרְתִּי"
@@ -604,7 +604,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:17",
-    "trans": "",
+    "trans": "그리고 내가 지혜를 알고 미친 것들(홀렐로트)과 어리석음(시클루트)을 알려고 나의 마음을 주었으나, 이것도 바람을 쫓는 것(라으욘 루아흐)임을 알았다.",
     "words": [
       {
         "g": "וָאֶתְּנָה"
@@ -647,7 +647,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes1'] = [
   },
   {
     "ref": "전도서 1:18",
-    "trans": "",
+    "trans": "지혜가 많으면 분노(카아스)가 많고, 지식을 더하는 자는 고통(마크오브)을 더하기 때문이다.",
     "words": [
       {
         "g": "כִּי"

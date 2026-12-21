@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   {
     "ref": "전도서 8:1",
-    "trans": "",
+    "trans": "누가 지혜로운 자와 같으며, 누가 일의 해석(페셰르)을 알겠느냐? 사람의 지혜는 그의 얼굴을 빛나게 하고, 그의 얼굴의 굳음(오즈)이 바뀐다.",
     "words": [
       {
         "g": "מִי"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:2",
-    "trans": "",
+    "trans": "나는 (말하노니) 왕의 입을 지키라, 그리고 하나님의 맹세 때문에 (그리하라).",
     "words": [
       {
         "g": "אֲנִי"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:3",
-    "trans": "",
+    "trans": "그의 앞에서 서둘러 떠나지 말고, 악한 일에 서지 말라, 그가 원하는 모든 것을 그가 행하기 때문이다.",
     "words": [
       {
         "g": "אַל־תִּבָּהֵל"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:4",
-    "trans": "",
+    "trans": "왕의 말은 권세(쉴톤)가 있으니, 누가 그에게 \"무엇을 하십니까?\" 말하겠느냐?",
     "words": [
       {
         "g": "בַּאֲשֶׁר"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:5",
-    "trans": "",
+    "trans": "명령을 지키는 자는 악한 일을 알지 못하리니, 지혜로운 자의 마음은 때와 판결(미쉬파트)을 안다.",
     "words": [
       {
         "g": "שׁוֹמֵר"
@@ -179,7 +179,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:6",
-    "trans": "",
+    "trans": "모든 일에 때와 판결이 있으니, 사람의 악이 그 위에 크기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -213,7 +213,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:7",
-    "trans": "",
+    "trans": "그가 있을 것을 알지 못하니, 어떻게 그것이 있을지 누가 그에게 알리겠느냐?",
     "words": [
       {
         "g": "כִּי־אֵינֶנּוּ"
@@ -247,7 +247,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:8",
-    "trans": "",
+    "trans": "바람(루아흐)을 다스려 그 바람을 막을 사람이 없고, 죽음의 날을 다스릴 권세도 없으며, 전쟁에는 놓아 줌(미쉴라흐트)이 없고, 악이 그것의 주인을 건지지 못한다.",
     "words": [
       {
         "g": "אֵין"
@@ -302,7 +302,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:9",
-    "trans": "",
+    "trans": "이 모든 것을 내가 보았고, 해 아래서 행하여지는 모든 일에 나의 마음을 주었으니, 사람이 사람을 다스려 그에게 해가 되는 때이다.",
     "words": [
       {
         "g": "אֶת־כָּל־זֶה"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:10",
-    "trans": "",
+    "trans": "그리고 그렇게 내가 보니, 악인들이 묻히고 (무덤으로) 들어갔으며, 그들이 거룩한 곳에서 떠나가 그렇게 행하였던 성읍에서 잊혔다. 이것도 헛되다.",
     "words": [
       {
         "g": "וּבְכֵן"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:11",
-    "trans": "",
+    "trans": "악한 일에 대한 판결(피트감)이 빨리 행하여지지 않으므로, 그러므로 사람의 아들들의 마음이 그들 속에서 악을 행하기로 가득하다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:12",
-    "trans": "",
+    "trans": "죄인이 백 번 악을 행하고도 그에게 (날을) 길게 하나, 또한 내가 아노니, 하나님을 경외하는 자들, 그의 앞에서 경외하는 자들에게 좋으리라.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -510,7 +510,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:13",
-    "trans": "",
+    "trans": "그러나 악인에게는 좋지 않으리니, 그림자 같은 날들을 길게 하지 못하리라, 그가 하나님 앞에서 경외하지 않기 때문이다.",
     "words": [
       {
         "g": "וְטוֹב"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:14",
-    "trans": "",
+    "trans": "땅 위에서 행하여지는 헛된 것이 있으니, 악인들의 행위대로 그들에게 닥치는 의인들이 있고, 의인들의 행위대로 그들에게 닥치는 악인들이 있다. 내가 말하였다. \"이것도 헛되다.\"",
     "words": [
       {
         "g": "יֶשׁ־הֶבֶל"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:15",
-    "trans": "",
+    "trans": "그리고 내가 기쁨을 칭찬하였으니, 해 아래서 사람에게 먹고 마시고 기뻐하는 것보다 좋은 것이 없기 때문이다. 그리고 그것이 그의 수고 안에서, 하나님께서 해 아래서 그에게 주신 그의 생명의 날들 동안 그와 함께 하리라(일르웬누).",
     "words": [
       {
         "g": "וְשִׁבַּחְתִּי"
@@ -690,7 +690,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:16",
-    "trans": "",
+    "trans": "내가 지혜를 알고, 땅 위에서 행하여지는 일을 보려고 나의 마음을 주었을 때에, 참으로 낮에도 밤에도 그의 눈으로 잠을 보지 못하는 자가 있으니,",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -751,7 +751,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes8'] = [
   },
   {
     "ref": "전도서 8:17",
-    "trans": "",
+    "trans": "그리고 내가 하나님의 모든 일을 보았으니, 사람이 해 아래서 행하여지는 일을 찾아낼 수 없다. 사람이 찾으려고 수고하여도 찾아내지 못하고, 또한 만일 지혜로운 자가 안다고 말하여도 그가 찾아낼 수 없다.",
     "words": [
       {
         "g": "וְרָאִיתִי"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   {
     "ref": "전도서 9:1",
-    "trans": "",
+    "trans": "이 모든 것을 내가 나의 마음에 두었고, 이 모든 것을 밝히려 하였으니(라부르), 의인들과 지혜로운 자들과 그들의 일들(아바데헴)이 하나님의 손에 있다. 또한 사랑도 미움도 사람이 알지 못하니, 모든 것이 그들 앞에 있다.",
     "words": [
       {
         "g": "כִּי"
@@ -67,7 +67,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:2",
-    "trans": "",
+    "trans": "모든 것이 모든 자에게 같으니, 한 운명이 의인과 악인에게, 좋은 자와 깨끗한 자와 부정한 자에게, 제사 드리는 자와 제사 드리지 않는 자에게 (있다). 좋은 자처럼 죄인도, 맹세하는 자처럼 맹세를 두려워하는 자도 그러하다.",
     "words": [
       {
         "g": "הַכֹּל"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:3",
-    "trans": "",
+    "trans": "이것이 해 아래서 행하여지는 모든 것 가운데 악이니, 한 운명이 모든 자에게 있다. 그리고 또한 사람의 아들들의 마음이 악으로 가득하고, 그들의 생명 동안 그들의 마음에 미친 것들이 있으며, 그 후에는 죽은 자들에게로 (간다).",
     "words": [
       {
         "g": "זֶה"
@@ -195,7 +195,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:4",
-    "trans": "",
+    "trans": "모든 산 자들에게 연결된(예후바르, 케레) 자에게는 의지함(빗타혼)이 있으니, 산 개가 죽은 사자보다 낫기 때문이다.",
     "words": [
       {
         "g": "כִּי־מִי"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:5",
-    "trans": "",
+    "trans": "산 자들은 그들이 죽을 것을 알지만, 죽은 자들은 아무것도 알지 못하고, 그들에게 더 이상 삯(사카르)이 없으니, 그들의 기억(지크람)이 잊혔기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:6",
-    "trans": "",
+    "trans": "또한 그들의 사랑도 그들의 미움도 그들의 질투도 이미 망하였으니, 해 아래서 행하여지는 모든 것에 그들에게 영원히 더 이상 몫이 없다.",
     "words": [
       {
         "g": "גַּם"
@@ -339,7 +339,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:7",
-    "trans": "",
+    "trans": "가라, 기쁨으로 너의 빵을 먹고, 좋은 마음으로 너의 포도주를 마시라, 하나님께서 이미 너의 일들을 기뻐하셨기(라차) 때문이다.",
     "words": [
       {
         "g": "לֵךְ"
@@ -382,7 +382,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:8",
-    "trans": "",
+    "trans": "모든 때에 너의 옷들이 희게 하고, 기름이 너의 머리에 모자라지 않게 하라.",
     "words": [
       {
         "g": "בְּכָל־עֵת"
@@ -410,7 +410,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:9",
-    "trans": "",
+    "trans": "해 아래서 그가 너에게 주신 너의 헛된 생명의 모든 날들 동안, 네가 사랑하는 아내와 함께 생명을 보라, 너의 헛된 모든 날들을. 그것이 생명 안에서, 그리고 해 아래서 네가 수고하는 너의 수고 안에서 너의 몫이기 때문이다.",
     "words": [
       {
         "g": "רְאֵה"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:10",
-    "trans": "",
+    "trans": "너의 손이 행할 수 있는 모든 것을 너의 힘으로 행하라, 네가 가는 스올에는 일도 계산도 지식도 지혜도 없기 때문이다.",
     "words": [
       {
         "g": "כֹּל"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:11",
-    "trans": "",
+    "trans": "내가 돌아서서 해 아래서 보았으니, 빠른 자들에게 달리기(경주)가, 용사들에게 전쟁이, 또한 지혜로운 자들에게 빵이, 또한 명철한 자들에게 부가, 또한 아는 자들에게 은혜가 (있는 것이) 아니니, 때와 우연(파가)이 그들 모두에게 닥치기 때문이다.",
     "words": [
       {
         "g": "שַׁבְתִּי"
@@ -632,7 +632,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:12",
-    "trans": "",
+    "trans": "또한 사람이 그의 때를 알지 못하니, 악한 그물에 잡히는 물고기들처럼, 올무에 잡히는 새들처럼, 그들처럼 사람의 아들들이 악한 때에 덫에 걸리니(유카심), 그것이 갑자기 그들 위에 떨어질 때에이다.",
     "words": [
       {
         "g": "כִּי"
@@ -702,7 +702,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:13",
-    "trans": "",
+    "trans": "또한 이것을 내가 해 아래서 지혜로 보았으니, 그것이 나에게 컸다.",
     "words": [
       {
         "g": "גַּם־זֹה"
@@ -733,7 +733,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:14",
-    "trans": "",
+    "trans": "작은 성읍이 있고 그 안에 사람들이 적었는데, 큰 왕이 그것에게 와서 그것을 에워싸고 그것을 향하여 큰 포위 시설(메초딤)을 쌓았다.",
     "words": [
       {
         "g": "עִיר"
@@ -782,7 +782,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:15",
-    "trans": "",
+    "trans": "그리고 그 안에서 가난하고 지혜로운 사람이 발견되었으니, 그가 그의 지혜로 그 성읍을 건졌다. 그러나 아무도 그 가난한 사람을 기억하지 않았다.",
     "words": [
       {
         "g": "וּמָצָא"
@@ -831,7 +831,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:16",
-    "trans": "",
+    "trans": "그래서 내가 말하였다. \"지혜가 용맹보다 낫다. 그러나 가난한 자의 지혜는 멸시를 받고, 그의 말들은 들리지 않는다.\"",
     "words": [
       {
         "g": "וְאָמַרְתִּי"
@@ -871,7 +871,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:17",
-    "trans": "",
+    "trans": "지혜로운 자들의 말들은 조용히(베나하트) 들리니, 미련한 자들 가운데 다스리는 자의 외침보다 (낫다).",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -899,7 +899,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes9'] = [
   },
   {
     "ref": "전도서 9:18",
-    "trans": "",
+    "trans": "지혜가 전쟁의 무기들보다 나으나, 한 죄인이 많은 좋은 것을 멸한다.",
     "words": [
       {
         "g": "טוֹבָה"

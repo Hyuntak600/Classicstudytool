@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   {
     "ref": "전도서 4:1",
-    "trans": "",
+    "trans": "그리고 내가 돌아서서 해 아래서 행하여지는 모든 압제들(아슈킴)을 보았으니, 보라, 압제당하는 자들의 눈물이 있으나 그들에게 위로하는 자가 없고, 그들을 압제하는 자들의 손에는 힘이 있으나 그들에게 위로하는 자가 없다.",
     "words": [
       {
         "g": "וְשַׁבְתִּי"
@@ -70,7 +70,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:2",
-    "trans": "",
+    "trans": "그래서 내가 이미 죽은 죽은 자들을, 아직 살아 있는 산 자들보다 칭찬하였다(솝베아흐).",
     "words": [
       {
         "g": "וְשַׁבֵּחַ"
@@ -107,7 +107,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:3",
-    "trans": "",
+    "trans": "그러나 그 둘보다 좋은 자는 아직 있지 않은 자이니, 해 아래서 행하여지는 악한 일을 보지 않은 자이다.",
     "words": [
       {
         "g": "וְטוֹב"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:4",
-    "trans": "",
+    "trans": "그리고 내가 모든 수고와 일의 모든 솜씨(키쉬론)를 보았으니, 그것은 사람의 그의 이웃에 대한 질투(킨아)이다. 이것도 헛되고 바람을 쫓는 것이다.",
     "words": [
       {
         "g": "וְרָאִיתִי"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:5",
-    "trans": "",
+    "trans": "미련한 자는 그의 손들을 접고 그의 살을 먹는다.",
     "words": [
       {
         "g": "הַכְּסִיל"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:6",
-    "trans": "",
+    "trans": "한 손바닥에 가득한 쉼(나하트)이, 두 손에 가득한 수고와 바람을 쫓는 것보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:7",
-    "trans": "",
+    "trans": "그리고 내가 돌아서서 해 아래서 헛된 것을 보았다.",
     "words": [
       {
         "g": "וְשַׁבְתִּי"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:8",
-    "trans": "",
+    "trans": "하나가 있고 둘째가 없으니, 또한 아들도 형제도 그에게 없으나, 그의 모든 수고에 끝이 없고, 또한 그의 눈은 부(오셰르)에 배부르지 않는다. \"그리고 누구를 위하여 내가 수고하며 나의 영혼에게서 좋은 것을 빼앗는가(메핫세르)?\" 이것도 헛되고 악한 일이다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:9",
-    "trans": "",
+    "trans": "둘이 하나보다 나으니, 그들에게 그들의 수고에 좋은 삯(사카르 토브)이 있기 때문이다.",
     "words": [
       {
         "g": "טוֹבִים"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:10",
-    "trans": "",
+    "trans": "만일 그들이 넘어지면 하나가 그의 동무를 일으키리라. 그러나 넘어질 때에 홀로인 자에게 화가 있으니(이로), 그를 일으킬 둘째가 없다.",
     "words": [
       {
         "g": "כִּי"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:11",
-    "trans": "",
+    "trans": "또한 만일 둘이 누우면 그들에게 따뜻함이 있으나, 하나는 어떻게 따뜻하겠느냐?",
     "words": [
       {
         "g": "גַּם"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:12",
-    "trans": "",
+    "trans": "그리고 만일 그가 하나를 이기면(이트케포), 둘이 그에게 맞서리니, 세 겹 줄(하후트 하메슐라쉬)은 빨리 끊어지지 않는다.",
     "words": [
       {
         "g": "וְאִם־יִתְקְפוֹ"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:13",
-    "trans": "",
+    "trans": "가난하고 지혜로운 아이(옐레드)가, 더 이상 경계함을 받을 줄 알지 못하는 늙고 미련한 왕보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:14",
-    "trans": "",
+    "trans": "그가 감옥의 집(베트 하수림)에서 나와 다스렸으니, 그의 나라에서도 그가 가난하게 태어났기 때문이다.",
     "words": [
       {
         "g": "כִּי־מִבֵּית"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:15",
-    "trans": "",
+    "trans": "내가 해 아래서 걸어 다니는 모든 산 자들을 보았으니, 그를 대신하여 설 둘째 아이와 함께 (있었다).",
     "words": [
       {
         "g": "רָאִיתִי"
@@ -621,7 +621,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:16",
-    "trans": "",
+    "trans": "그들의 앞에 있었던 모든 자들, 모든 백성에게 끝이 없으나, 또한 나중 자들은 그를 기뻐하지 않으리라. 이것도 헛되고 바람의 애씀(라으욘 루아흐)이다.",
     "words": [
       {
         "g": "אֵין־קֵץ"
@@ -667,7 +667,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes4'] = [
   },
   {
     "ref": "전도서 4:17",
-    "trans": "",
+    "trans": "네가 하나님의 집으로 갈 때에 너의 발을 지키라. 그리고 듣기 위하여 가까이 가는 것이, 미련한 자들이 제사를 드리는 것보다 나으니, 그들은 악을 행하는 줄 알지 못하기 때문이다.",
     "words": [
       {
         "g": "שְׁמֹר"
