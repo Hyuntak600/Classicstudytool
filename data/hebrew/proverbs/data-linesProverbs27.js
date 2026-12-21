@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   {
     "ref": "잠언 27:1",
-    "trans": "",
+    "trans": "내일을 자랑하지 말라, 하루가 무엇을 낳을지 네가 알지 못하기 때문이다.",
     "words": [
       {
         "g": "אַל־תִּתְהַלֵּל"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:2",
-    "trans": "",
+    "trans": "다른 자(자르)가 너를 칭찬하게 하고 너의 입이 하지 말며, 이방인이 (하게 하고) 너의 입술이 하지 말라.",
     "words": [
       {
         "g": "יְהַלֶּלְךָ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:3",
-    "trans": "",
+    "trans": "돌은 무겁고 모래는 무거우나, 미련한 자(에윌)의 분노는 그 둘보다 무겁다.",
     "words": [
       {
         "g": "כֹּבֶד־אֶבֶן"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:4",
-    "trans": "",
+    "trans": "분노의 잔혹함과 코(진노)의 넘침이 있으나, 질투(킨아) 앞에 누가 서겠느냐?",
     "words": [
       {
         "g": "אַכְזְרִיּוּת"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:5",
-    "trans": "",
+    "trans": "드러난 책망이 숨겨진 사랑보다 낫다.",
     "words": [
       {
         "g": "טוֹבָה"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:6",
-    "trans": "",
+    "trans": "사랑하는 자의 상처들은 신실하나(네에마님), 미워하는 자의 입맞춤들은 넘친다(네타로트).",
     "words": [
       {
         "g": "נֶאֱמָנִים"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:7",
-    "trans": "",
+    "trans": "배부른 영혼은 꿀송이도 짓밟으나(타부스), 굶주린 영혼에게는 모든 쓴 것이 달다.",
     "words": [
       {
         "g": "נֶפֶשׁ"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:8",
-    "trans": "",
+    "trans": "그의 둥지에서 떠도는 새처럼, 그렇게 그의 곳에서 떠도는 사람이다.",
     "words": [
       {
         "g": "כְּצִפּוֹר"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:9",
-    "trans": "",
+    "trans": "기름과 향은 마음을 기쁘게 하고, 그의 친구의 단 것(메테크)은 영혼의 모략에서 (나온다).",
     "words": [
       {
         "g": "שֶׁמֶן"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:10",
-    "trans": "",
+    "trans": "너의 친구와 너의 아버지의 친구를 버리지 말고, 너의 재앙의 날에 너의 형제의 집에 들어가지 말라. 가까운 이웃이 먼 형제보다 낫다.",
     "words": [
       {
         "g": "רֵעֲךָ"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:11",
-    "trans": "",
+    "trans": "지혜롭게 되라, 나의 아들아, 그리고 나의 마음을 기쁘게 하라, 나를 모욕하는 자에게 내가 말로 대답하리라.",
     "words": [
       {
         "g": "חֲכַם"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:12",
-    "trans": "",
+    "trans": "슬기로운 자는 악을 보고 숨으나, 어리석은 자들은 지나가다가 벌을 받는다.",
     "words": [
       {
         "g": "עָרוּם"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:13",
-    "trans": "",
+    "trans": "낯선 자를 위하여 보증하였거든 그의 옷을 취하라. 그리고 이방 여자를 위하여 (보증하였거든) 그를 저당 잡으라.",
     "words": [
       {
         "g": "קַח־בִּגְדוֹ"
@@ -370,7 +370,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:14",
-    "trans": "",
+    "trans": "아침에 일찍 일어나 큰 소리로 그의 친구를 축복하는 자, 그것이 그에게 저주로 여겨지리라.",
     "words": [
       {
         "g": "מְבָרֵךְ"
@@ -404,7 +404,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:15",
-    "trans": "",
+    "trans": "비 오는 날(욤 사그리르)의 계속 떨어지는 물방울과 다투는 여자는 서로 같으니,",
     "words": [
       {
         "g": "דֶּלֶף"
@@ -432,7 +432,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:16",
-    "trans": "",
+    "trans": "그녀를 숨기는 자는 바람을 숨기는 것이요, 그의 오른손의 기름이 (자기를) 부른다.",
     "words": [
       {
         "g": "צֹפְנֶיהָ"
@@ -454,7 +454,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:17",
-    "trans": "",
+    "trans": "쇠가 쇠를 날카롭게 하니(야하드), 사람이 그의 친구의 얼굴을 날카롭게 한다.",
     "words": [
       {
         "g": "בַּרְזֶל"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:18",
-    "trans": "",
+    "trans": "무화과나무를 지키는 자는 그것의 열매를 먹고, 그의 주인을 지키는 자는 영광을 받으리라.",
     "words": [
       {
         "g": "נֹצֵר"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:19",
-    "trans": "",
+    "trans": "물에서 얼굴이 얼굴에 (비치듯이), 그렇게 사람의 마음이 사람에게 (비친다).",
     "words": [
       {
         "g": "כַּמַּיִם"
@@ -532,7 +532,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:20",
-    "trans": "",
+    "trans": "스올과 멸망(아밧도)은 배부르지 않고, 사람의 눈도 배부르지 않는다.",
     "words": [
       {
         "g": "שְׁאוֹל"
@@ -563,7 +563,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:21",
-    "trans": "",
+    "trans": "도가니는 은을, 풀무는 금을, 그리고 사람은 그의 칭찬의 입이 (시험한다).",
     "words": [
       {
         "g": "מַצְרֵף"
@@ -591,7 +591,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:22",
-    "trans": "",
+    "trans": "만일 네가 미련한 자를 절구에서 곡식들 가운데 공이로 찧어도, 그의 어리석음이 그에게서 떠나지 않으리라.",
     "words": [
       {
         "g": "אִם"
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:23",
-    "trans": "",
+    "trans": "너의 양 떼의 얼굴을 알고 알라(야도아 테다), 너의 마음을 떼들에게 두라.",
     "words": [
       {
         "g": "יָדֹעַ"
@@ -653,7 +653,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:24",
-    "trans": "",
+    "trans": "재산(호센)은 영원하지 않고, 관도 대대로 (있지) 않기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:25",
-    "trans": "",
+    "trans": "풀이 나타나고 새싹이 보이며, 산들의 채소들이 모아진다.",
     "words": [
       {
         "g": "גָּלָה"
@@ -706,7 +706,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:26",
-    "trans": "",
+    "trans": "어린 양들은 너의 옷을 위하여, 숫염소들은 밭의 값을 위하여 (있다).",
     "words": [
       {
         "g": "כְּבָשִׂים"
@@ -728,7 +728,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs27'] = [
   },
   {
     "ref": "잠언 27:27",
-    "trans": "",
+    "trans": "그리고 염소의 젖이 너의 빵을 위하여, 너의 집의 빵을 위하여, 너의 젊은 여자들의 생명을 위하여 넉넉하다.",
     "words": [
       {
         "g": "וְדֵי"

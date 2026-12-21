@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   {
     "ref": "잠언 26:1",
-    "trans": "",
+    "trans": "여름에 눈처럼, 추수에 비처럼, 그렇게 미련한 자에게 영광은 어울리지 않는다.",
     "words": [
       {
         "g": "כַּשֶּׁלֶג"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:2",
-    "trans": "",
+    "trans": "떠도는 참새처럼, 날아가는 제비처럼, 그렇게 까닭 없는 저주는 오지 않는다(로 타보, 케레: 로).",
     "words": [
       {
         "g": "כַּצִּפּוֹר"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:3",
-    "trans": "",
+    "trans": "말에게 채찍, 나귀에게 재갈, 미련한 자들의 등에 막대기이다.",
     "words": [
       {
         "g": "שׁוֹט"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:4",
-    "trans": "",
+    "trans": "미련한 자에게 그의 어리석음대로 대답하지 말라, 너도 그와 같아지지 않도록.",
     "words": [
       {
         "g": "אַל־תַּעַן"
@@ -118,7 +118,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:5",
-    "trans": "",
+    "trans": "미련한 자에게 그의 어리석음대로 대답하라, 그가 그의 눈에 지혜롭게 되지 않도록.",
     "words": [
       {
         "g": "עֲנֵה"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:6",
-    "trans": "",
+    "trans": "발들을 자르고 폭력을 마시는 자, 미련한 자의 손으로 말을 보내는 자이다.",
     "words": [
       {
         "g": "מְקַצֶּה"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:7",
-    "trans": "",
+    "trans": "저는 자의 다리들이 늘어지니(달레유), 미련한 자들의 입의 잠언도 그러하다.",
     "words": [
       {
         "g": "דַּלְיוּ"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:8",
-    "trans": "",
+    "trans": "돌무더기(마르게마) 속에 돌을 묶는 것처럼, 그렇게 미련한 자에게 영광을 주는 자이다.",
     "words": [
       {
         "g": "כִּצְרוֹר"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:9",
-    "trans": "",
+    "trans": "가시가 취한 자의 손에 올라가는 것처럼, 미련한 자들의 입의 잠언이 (그러하다).",
     "words": [
       {
         "g": "חוֹחַ"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:10",
-    "trans": "",
+    "trans": "모든 것을 찌르는 궁수(라브)처럼, 미련한 자를 고용하는 자와 지나가는 자들을 고용하는 자가 (그러하다).",
     "words": [
       {
         "g": "רַב"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:11",
-    "trans": "",
+    "trans": "개가 그의 토한 것(케오)으로 돌아가듯이, 미련한 자는 그의 어리석음을 되풀이한다.",
     "words": [
       {
         "g": "כְּכֶלֶב"
@@ -296,7 +296,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:12",
-    "trans": "",
+    "trans": "그의 눈에 지혜로운 사람을 네가 보았느냐? 그보다 미련한 자에게 소망이 더 있다.",
     "words": [
       {
         "g": "רָאִיתָ"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:13",
-    "trans": "",
+    "trans": "게으른 자가 말하기를 \"길에 사자(샤할)가 있다, 광장들 사이에 사자(아리)가 있다\" 한다.",
     "words": [
       {
         "g": "אָמַר"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:14",
-    "trans": "",
+    "trans": "문이 그것의 돌쩌귀(치라) 위에서 돌듯이, 게으른 자는 그의 침상 위에서 (돈다).",
     "words": [
       {
         "g": "הַדֶּלֶת"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:15",
-    "trans": "",
+    "trans": "게으른 자는 그의 손을 접시에 묻고, 그것을 그의 입으로 되돌리기에 지친다.",
     "words": [
       {
         "g": "טָמַן"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:16",
-    "trans": "",
+    "trans": "게으른 자는 그의 눈에, 분별 있게 대답하는 일곱보다 지혜롭다.",
     "words": [
       {
         "g": "חָכָם"
@@ -427,7 +427,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:17",
-    "trans": "",
+    "trans": "지나가다가 그의 것이 아닌 다툼에 격노하는 자(미트압베르)는, 개의 귀를 붙잡는 자 같다.",
     "words": [
       {
         "g": "מַחֲזִיק"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:18",
-    "trans": "",
+    "trans": "불화살들과 화살들과 죽음을 쏘는 미친 자(미트랄레아)처럼,",
     "words": [
       {
         "g": "כְּמִתְלַהְלֵהַּ"
@@ -474,7 +474,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:19",
-    "trans": "",
+    "trans": "그렇게 그의 이웃을 속이고 \"내가 장난하지(메사헤크) 않았느냐?\" 말하는 사람이다.",
     "words": [
       {
         "g": "כֵּן־אִישׁ"
@@ -499,7 +499,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:20",
-    "trans": "",
+    "trans": "나무가 없으면 불이 꺼지고, 속삭이는 자가 없으면 다툼이 잠잠하다.",
     "words": [
       {
         "g": "בְּאֶפֶס"
@@ -527,7 +527,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:21",
-    "trans": "",
+    "trans": "숯불에 숯, 불에 나무, 다툼을 태우는 다투는 사람(이쉬 미드야님)이 (그러하다).",
     "words": [
       {
         "g": "פֶּחָם"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:22",
-    "trans": "",
+    "trans": "속삭이는 자의 말들은 맛있는 음식들 같으니, 그것들이 배의 방들로 내려간다.",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:23",
-    "trans": "",
+    "trans": "찌끼의 은(케세프 시김)을 질그릇에 입힌 것, 불타는 입술과 악한 마음이 (그러하다).",
     "words": [
       {
         "g": "כֶּסֶף"
@@ -608,7 +608,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:24",
-    "trans": "",
+    "trans": "그의 입술로 미워하는 자는 (자기를) 숨기나, 그의 속에 속임을 둔다.",
     "words": [
       {
         "g": "בשפתו"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:25",
-    "trans": "",
+    "trans": "그가 그의 소리를 은혜롭게 하여도 그를 믿지 말라, 일곱 가지 가증한 것들이 그의 마음에 있기 때문이다.",
     "words": [
       {
         "g": "כִּי־יְחַנֵּן"
@@ -661,7 +661,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:26",
-    "trans": "",
+    "trans": "미움이 속임(맛샤온)으로 덮이나, 그의 악은 회중 가운데서 드러나리라.",
     "words": [
       {
         "g": "תִּכַּסֶּה"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:27",
-    "trans": "",
+    "trans": "구덩이를 파는 자는 그 속에 빠지고, 돌을 굴리는 자에게는 그것이 그에게로 돌아오리라.",
     "words": [
       {
         "g": "כֹּרֶה־שַּׁחַת"
@@ -714,7 +714,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs26'] = [
   },
   {
     "ref": "잠언 26:28",
-    "trans": "",
+    "trans": "거짓의 혀는 그것이 짓누른 자들(닥카우)을 미워하고, 매끄러운 입은 넘어짐(미드헤)을 만든다.",
     "words": [
       {
         "g": "לְשׁוֹן־שֶׁקֶר"

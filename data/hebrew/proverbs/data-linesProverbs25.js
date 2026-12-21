@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   {
     "ref": "잠언 25:1",
-    "trans": "",
+    "trans": "이것들도 솔로몬의 잠언들이니, 유다 왕 히스기야의 사람들이 옮겨 쓴(헤에티쿠) 것이다.",
     "words": [
       {
         "g": "גַּם־אֵלֶּה"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:2",
-    "trans": "",
+    "trans": "일을 숨기는 것은 하나님의 영광이요, 일을 살피는 것은 왕들의 영광이다.",
     "words": [
       {
         "g": "כְּבֹד"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:3",
-    "trans": "",
+    "trans": "하늘은 높고 땅은 깊으며, 왕들의 마음은 살필 수 없다(엔 헤케르).",
     "words": [
       {
         "g": "שָׁמַיִם"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:4",
-    "trans": "",
+    "trans": "은에서 찌끼(시김)를 없애라, 그러면 금속장이에게 그릇이 나오리라.",
     "words": [
       {
         "g": "הָגוֹ"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:5",
-    "trans": "",
+    "trans": "왕 앞에서 악인을 없애라, 그러면 그의 보좌가 의로 굳게 서리라.",
     "words": [
       {
         "g": "הָגוֹ"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:6",
-    "trans": "",
+    "trans": "왕 앞에서 자기를 높이지(티트핫다르) 말고, 큰 자들의 자리에 서지 말라.",
     "words": [
       {
         "g": "אַל־תִּתְהַדַּר"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:7",
-    "trans": "",
+    "trans": "\"이리로 올라오라\" 너에게 말하는 것이, 너의 눈이 본 귀족 앞에서 너를 낮추는 것보다 낫기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:8",
-    "trans": "",
+    "trans": "서둘러 다투러 나가지 말라, 너의 이웃이 너를 부끄럽게 할 때에 그것의 나중에 네가 무엇을 하겠느냐?",
     "words": [
       {
         "g": "אַל־תֵּצֵא"
@@ -242,7 +242,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:9",
-    "trans": "",
+    "trans": "너의 소송을 너의 이웃과 다투고, 다른 사람의 은밀한 것(소드)을 드러내지 말라,",
     "words": [
       {
         "g": "רִיבְךָ"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:10",
-    "trans": "",
+    "trans": "듣는 자가 너를 욕되게 하고(예핫세드카), 너의 나쁜 소문(딥바테카)이 돌이키지 않도록.",
     "words": [
       {
         "g": "פֶּן־יְחַסֶּדְךָ"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:11",
-    "trans": "",
+    "trans": "금 사과들이 은 조각물(마스키요트) 안에 (있는 것), 그것의 때(옵나우)에 맞게 말해진 말이 (그러하다).",
     "words": [
       {
         "g": "תַּפּוּחֵי"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:12",
-    "trans": "",
+    "trans": "금 귀고리와 순금 장식(할리 카템), 듣는 귀에 지혜로운 책망하는 자가 (그러하다).",
     "words": [
       {
         "g": "נֶזֶם"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:13",
-    "trans": "",
+    "trans": "추수 날의 눈의 차가움처럼, 신실한 사신은 그를 보내는 자들에게 (그러하니), 그가 그의 주인들의 영혼을 돌이킨다(새롭게 한다).",
     "words": [
       {
         "g": "כְּצִנַּת־שֶׁלֶג"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:14",
-    "trans": "",
+    "trans": "비 없는 구름(네시임)과 바람, 거짓 선물로 자랑하는 사람이 (그러하다).",
     "words": [
       {
         "g": "נְשִׂיאִים"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:15",
-    "trans": "",
+    "trans": "코(분노)가 길면 다스리는 자(카친)가 설득되고, 부드러운 혀는 뼈를 꺾는다.",
     "words": [
       {
         "g": "בְּאֹרֶךְ"
@@ -435,7 +435,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:16",
-    "trans": "",
+    "trans": "꿀을 찾았거든 너에게 넉넉한 만큼 먹으라, 네가 배불러 그것을 토하지 않도록.",
     "words": [
       {
         "g": "דְּבַשׁ"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:17",
-    "trans": "",
+    "trans": "너의 발을 너의 이웃의 집에서 귀하게 하라(호카르), 그가 너에게 배불러 너를 미워하지 않도록.",
     "words": [
       {
         "g": "הֹקַר"
@@ -485,7 +485,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:18",
-    "trans": "",
+    "trans": "방망이(메피츠)와 칼과 날카로운 화살, 그의 이웃을 향하여 거짓 증인으로 대답하는 사람이 (그러하다).",
     "words": [
       {
         "g": "מֵפִיץ"
@@ -519,7 +519,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:19",
-    "trans": "",
+    "trans": "부러진 이와 흔들리는 발, 고난의 날에 배신하는 자를 의지하는 것이 (그러하다).",
     "words": [
       {
         "g": "שֵׁן"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:20",
-    "trans": "",
+    "trans": "추운 날에 옷을 벗는 자, 잿물 위의 식초(호메츠 알 나테르), 악한 마음에 노래로 노래하는 자가 (그러하다).",
     "words": [
       {
         "g": "מַעֲדֶה"
@@ -587,7 +587,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:21",
-    "trans": "",
+    "trans": "만일 너를 미워하는 자가 굶주리거든 그에게 빵을 먹이고, 만일 그가 목마르거든 그에게 물을 마시게 하라.",
     "words": [
       {
         "g": "אִם־רָעֵב"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:22",
-    "trans": "",
+    "trans": "숯불들을 네가 그의 머리 위에 쌓는 것이니(호테), 여호와께서 너에게 갚으시리라(예샬렘).",
     "words": [
       {
         "g": "כִּי"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:23",
-    "trans": "",
+    "trans": "북풍은 비를 낳고(테홀렐), 숨은 혀는 노여워하는 얼굴을 (낳는다).",
     "words": [
       {
         "g": "רוּחַ"
@@ -674,7 +674,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:24",
-    "trans": "",
+    "trans": "지붕의 모퉁이에 거하는 것이, 다투는 여자와 함께 넓은 집에 (거하는 것)보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -702,7 +702,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:25",
-    "trans": "",
+    "trans": "지친 영혼에 시원한 물, 먼 땅에서 온 좋은 소식이 (그러하다).",
     "words": [
       {
         "g": "מַיִם"
@@ -733,7 +733,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:26",
-    "trans": "",
+    "trans": "더럽혀진 샘(마아얀 니르파스)과 망가진 우물, 악인 앞에서 흔들리는 의인이 (그러하다).",
     "words": [
       {
         "g": "מַעְיָן"
@@ -761,7 +761,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:27",
-    "trans": "",
+    "trans": "꿀을 많이 먹는 것은 좋지 않고, 그들의 영광을 살피는 것은 영광이다(또는 '영광을 구하는 것은 영광이 아니다').",
     "words": [
       {
         "g": "אָכֹל"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs25'] = [
   },
   {
     "ref": "잠언 25:28",
-    "trans": "",
+    "trans": "성벽 없이 터진 성읍, 그의 영을 막지(마초르) 못하는 사람이 (그러하다).",
     "words": [
       {
         "g": "עִיר"
