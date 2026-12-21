@@ -6374,20 +6374,27 @@ async function loadChapterData(varName) {
 // 화면 언어별 행 번역(AI 번역). 파일: data/trans/<언어>/<fileId>.js → window.__SJ_TR['<언어>:<fileId>'] = { 행번호: '번역', … }
 // 번역 파일을 새로 넣으면 아래 목록에 fileId 를 더한다. 한국어 화면은 data 의 trans 를 그대로 쓴다.
 const SJ_TR_AVAIL = { en: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16', 'data-linesIliad17', 'data-linesIliad18', 'data-linesIliad19', 'data-linesIliad20', 'data-linesIliad21', 'data-linesIliad22', 'data-linesIliad23', 'data-linesOdyssey1', 'data-linesOdyssey2', 'data-linesOdyssey3', 'data-linesOdyssey4', 'data-linesOdyssey5', 'data-linesOdyssey6', 'data-linesOdyssey7', 'data-linesOdyssey8', 'data-linesOdyssey9', 'data-linesOdyssey10', 'data-linesOdyssey11', 'data-linesOdyssey12', 'data-linesOdyssey13', 'data-linesOdyssey14', 'data-linesOdyssey15', 'data-linesOdyssey16', 'data-linesOdyssey17', 'data-linesOdyssey18', 'data-linesOdyssey19', 'data-linesOdyssey20', 'data-linesOdyssey21', 'data-linesOdyssey22', 'data-linesOdyssey23', 'data-linesOdyssey24', 'data-linesAeneid1', 'data-linesAeneid2', 'data-linesAeneid3', 'data-linesAeneid4', 'data-linesAeneid5', 'data-linesAeneid6', 'data-linesAeneid7', 'data-linesAeneid8', 'data-linesAeneid9', 'data-linesAeneid10', 'data-linesAeneid11', 'data-linesAeneid12'], es: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16'], pt: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], de: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], fr: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], it: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], ru: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hans': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hant': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'] };
+// 성경처럼 장이 많은 책은 책 하나에 번역 파일 하나: data/trans/<언어>/data-book<책>.js 가 장마다 __SJ_TR['<언어>:data-lines<책><장>'] 을 채운다.
+const SJ_TR_BOOKS = { es: ['Genesis'] }, __sjTrBookDone = {};
 function SJ_attachLineTrans(fileId, lines) {
   const L = window.UI_LANG || 'ko';
-  if (L === 'ko' || !Array.isArray(lines) || !(SJ_TR_AVAIL[L] || []).includes(fileId)) return Promise.resolve();
+  const bk = (SJ_TR_BOOKS[L] || []).find(b => new RegExp('^data-lines' + b + '\\d+$').test(fileId));
+  if (L === 'ko' || !Array.isArray(lines) || (!bk && !(SJ_TR_AVAIL[L] || []).includes(fileId))) return Promise.resolve();
   const k = L + ':' + fileId, put = () => {
     const m = window.__SJ_TR && window.__SJ_TR[k]; if (!m) return;
     lines.forEach(l => { const n = l && l.ref && String(l.ref).match(/(\d+(?:[-–]\d+)?)\s*$/); if (n && m[n[1]] != null) Object.defineProperty(l, '_tr', { value: m[n[1]], configurable: true, writable: true }); });
   };
   if (window.__SJ_TR && window.__SJ_TR[k]) { put(); return Promise.resolve(); }
-  return new Promise(res => {
+  const bkey = bk && (L + ':' + bk);
+  if (bkey && __sjTrBookDone[bkey]) return __sjTrBookDone[bkey].then(put);
+  const pr = new Promise(res => {
     const sc = document.createElement('script');
-    sc.src = 'data/trans/' + L + '/' + fileId + '.js';
-    sc.onload = () => { put(); res(); }; sc.onerror = () => res();
+    sc.src = 'data/trans/' + L + '/' + (bk ? 'data-book' + bk : fileId) + '.js';
+    sc.onload = () => res(); sc.onerror = () => res();
     document.head.appendChild(sc);
   });
+  if (bkey) __sjTrBookDone[bkey] = pr;
+  return pr.then(put);
 }
 
 // 작품별 글꼴 묶음(사이트에 직접 올린 fonts/<묶음>.css — scripts/fetch_fonts.mjs, 2026-12-18 Google Fonts 요청 없앰) (기본 UI 폰트는 <head>에서 항상 로드, 나머지는 여기서 지연 로드)
