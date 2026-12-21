@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   {
     "ref": "시편 147:1",
-    "trans": "",
+    "trans": "할렐루야. 우리 하나님을 노래하는 것이 좋으니, 그것이 아름답고(나임) 찬양이 어울린다(나와).",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:2",
-    "trans": "",
+    "trans": "예루살렘을 세우시는 이, 여호와께서 이스라엘의 쫓겨난 자들(닏헤)을 모으신다.",
     "words": [
       {
         "g": "בּוֹנֵה"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:3",
-    "trans": "",
+    "trans": "마음이 깨진 자들을 고치시고, 그들의 상처들(아츠보탐)을 싸매시는 이,",
     "words": [
       {
         "g": "הָרֹפֵא"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:4",
-    "trans": "",
+    "trans": "별들의 수를 세시고, 그것들 모두에게 이름들로 부르시는 이시다.",
     "words": [
       {
         "g": "מוֹנֶה"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:5",
-    "trans": "",
+    "trans": "우리 주(아도네누)는 크시고 힘이 많으시니, 그의 명철은 셀 수 없다(엔 미스파르).",
     "words": [
       {
         "g": "גָּדוֹל"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:6",
-    "trans": "",
+    "trans": "여호와께서 겸손한 자들(아나윔)을 붙드시고, 악인들을 땅에까지 낮추신다.",
     "words": [
       {
         "g": "מְעוֹדֵד"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:7",
-    "trans": "",
+    "trans": "감사로 여호와께 응답하여 노래하고(에누), 수금으로 우리 하나님을 노래하라,",
     "words": [
       {
         "g": "עֱנוּ"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:8",
-    "trans": "",
+    "trans": "하늘을 구름으로 덮으시는 이, 땅을 위하여 비를 준비하시는 이, 산들에 풀이 돋게 하시는 이,",
     "words": [
       {
         "g": "הַמְכַסֶּה"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:9",
-    "trans": "",
+    "trans": "짐승에게 그것의 먹이를, 부르짖는 까마귀의 새끼들에게 (먹이를) 주시는 이시다.",
     "words": [
       {
         "g": "נוֹתֵן"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:10",
-    "trans": "",
+    "trans": "말의 힘을 그가 기뻐하지 않으시고, 사람의 다리(쇼케 하이쉬)를 그가 좋아하지 않으신다.",
     "words": [
       {
         "g": "לֹא"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:11",
-    "trans": "",
+    "trans": "여호와께서 그를 경외하는 자들, 그의 인애를 기다리는 자들을 좋아하신다(로체).",
     "words": [
       {
         "g": "רוֹצֶה"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:12",
-    "trans": "",
+    "trans": "예루살렘아, 여호와를 칭송하라(샵베히). 시온아, 너의 하나님을 찬양하라.",
     "words": [
       {
         "g": "שַׁבְּחִי"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:13",
-    "trans": "",
+    "trans": "그가 너의 문들의 빗장들을 강하게 하셨고, 너의 가운데 있는 너의 아들들을 축복하셨기 때문이다.",
     "words": [
       {
         "g": "כִּי־חִזַּק"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:14",
-    "trans": "",
+    "trans": "너의 경계에 평화(샬롬)를 두시고, 밀의 기름진 것으로 너를 배불리시는 이,",
     "words": [
       {
         "g": "הַשָּׂם־גְּבוּלֵךְ"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:15",
-    "trans": "",
+    "trans": "그의 말씀(이므라토)을 땅에 보내시는 이, 그의 말씀이 빨리 달려간다.",
     "words": [
       {
         "g": "הַשֹּׁלֵחַ"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:16",
-    "trans": "",
+    "trans": "눈을 양털처럼 주시는 이, 서리를 재처럼 흩으신다.",
     "words": [
       {
         "g": "הַנֹּתֵן"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:17",
-    "trans": "",
+    "trans": "그의 얼음(카르호)을 부스러기처럼 던지시니, 그의 추위 앞에 누가 서겠느냐?",
     "words": [
       {
         "g": "מַשְׁלִיךְ"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:18",
-    "trans": "",
+    "trans": "그가 그의 말씀을 보내시어 그것들을 녹이시고, 그의 바람을 불게 하시니 물이 흐른다.",
     "words": [
       {
         "g": "יִשְׁלַח"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:19",
-    "trans": "",
+    "trans": "그가 그의 말씀들을 야곱에게, 그의 정한 법들과 그의 판결들을 이스라엘에게 알리신다.",
     "words": [
       {
         "g": "מַגִּיד"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms147'] = [
   },
   {
     "ref": "시편 147:20",
-    "trans": "",
+    "trans": "그가 어떤 민족에게도 이렇게 행하지 않으셨으니, 판결들, 그들이 그것들을 알지 못하였다. 할렐루야.",
     "words": [
       {
         "g": "לֹא"

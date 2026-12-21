@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   {
     "ref": "시편 148:1",
-    "trans": "",
+    "trans": "할렐루야. 하늘에서 여호와를 찬양하라. 높은 곳들(메로밈)에서 그를 찬양하라.",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:2",
-    "trans": "",
+    "trans": "그를 찬양하라, 그의 모든 사자들아. 그를 찬양하라, 그의 모든 군대들아.",
     "words": [
       {
         "g": "הַלְלוּהוּ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:3",
-    "trans": "",
+    "trans": "그를 찬양하라, 해와 달아. 그를 찬양하라, 빛의 모든 별들아.",
     "words": [
       {
         "g": "הַלְלוּהוּ"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:4",
-    "trans": "",
+    "trans": "그를 찬양하라, 하늘의 하늘(셰메 하샤마임)과 하늘 위에 있는 물들아.",
     "words": [
       {
         "g": "הַלְלוּהוּ"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:5",
-    "trans": "",
+    "trans": "그들이 여호와의 이름을 찬양하게 하라, 그가 명령하시매 그들이 창조되었기 때문이다.",
     "words": [
       {
         "g": "יְהַלְלוּ"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:6",
-    "trans": "",
+    "trans": "그리고 그가 그들을 영원히 영원히 세우셨으니, 정한 법(호크)을 주셨고, 그것이 지나가지 않으리라.",
     "words": [
       {
         "g": "וַיַּעֲמִידֵם"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:7",
-    "trans": "",
+    "trans": "땅에서 여호와를 찬양하라, 바다 괴물들(탄니님)과 모든 깊음들(테호모트)아,",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:8",
-    "trans": "",
+    "trans": "불과 우박, 눈과 연기(키토르), 그의 말씀을 행하는 폭풍의 바람아,",
     "words": [
       {
         "g": "אֵשׁ"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:9",
-    "trans": "",
+    "trans": "산들과 모든 언덕들, 열매 맺는 나무와 모든 백향목들아,",
     "words": [
       {
         "g": "הֶהָרִים"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:10",
-    "trans": "",
+    "trans": "짐승과 모든 가축, 기어 다니는 것(레메스)과 날개 있는 새야,",
     "words": [
       {
         "g": "הַחַיָּה"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:11",
-    "trans": "",
+    "trans": "땅의 왕들과 모든 민족들, 지휘관들과 땅의 모든 재판관들아,",
     "words": [
       {
         "g": "מַלְכֵי־אֶרֶץ"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:12",
-    "trans": "",
+    "trans": "젊은이들과 또한 처녀들, 늙은이들과 아이들(네아림)과 함께,",
     "words": [
       {
         "g": "בַּחוּרִים"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:13",
-    "trans": "",
+    "trans": "그들이 여호와의 이름을 찬양하게 하라, 그의 이름 홀로 높으시기 때문이다. 그의 존귀(호도)가 땅과 하늘 위에 있다.",
     "words": [
       {
         "g": "יְהַלְלוּ"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms148'] = [
   },
   {
     "ref": "시편 148:14",
-    "trans": "",
+    "trans": "그리고 그가 그의 백성에게 뿔을 높이셨으니, 그의 모든 경건한 자들, 그에게 가까운 백성, 이스라엘의 아들들에게 찬양이다. 할렐루야.",
     "words": [
       {
         "g": "וַיָּרֶם"
