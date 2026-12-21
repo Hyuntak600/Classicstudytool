@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   {
     "ref": "누가복음 2:1",
-    "trans": "",
+    "trans": "그런데 그날들에 일이 일어났으니, 가이사 아구스도에게서 온 세상(오이쿠메네)이 호적에 등록하라는(아포그라페스타이) 칙령(도그마)이 나왔다",
     "words": [
       {
         "g": "Ἐγένετο"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:2",
-    "trans": "",
+    "trans": "이 첫 번째 호적 등록(아포그라페)은 구레뇨가 수리아를 다스릴(헤게모뉴온토스) 때에 있었다",
     "words": [
       {
         "g": "αὕτη"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:3",
-    "trans": "",
+    "trans": "그리고 모두가 등록하러 각각 자기 도시로 갔다",
     "words": [
       {
         "g": "καὶ"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:4",
-    "trans": "",
+    "trans": "그리고 요셉도 다윗의 집과 족속(파트리아)에 속하였으므로 갈릴리 나사렛 도시에서 유대로, 베들레헴이라 불리는 다윗의 도시로 올라가서",
     "words": [
       {
         "g": "Ἀνέβη"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:5",
-    "trans": "",
+    "trans": "그와 약혼한 마리아와 함께 등록하려 하였으니, 그녀는 아이를 배고 있었다(엥퀴오)",
     "words": [
       {
         "g": "ἀπογράψασθαι"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:6",
-    "trans": "",
+    "trans": "그런데 그들이 거기 있을 때에 그녀가 해산할 날들이 찼다",
     "words": [
       {
         "g": "Ἐγένετο"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:7",
-    "trans": "",
+    "trans": "그리고 그녀가 그녀의 첫아들(프로토토코스)을 낳아 그를 강보로 싸서(에스파르가노센) 구유(파트네)에 누였으니, 이는 객사(카탈뤼마)에 그들을 위한 자리가 없었기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:8",
-    "trans": "",
+    "trans": "그리고 그 지방에 목자들이 들에서 지내며(아그라울룬테스) 밤에 그들의 양 떼를 지키고(퓔락사스 퓔라카스) 있었다",
     "words": [
       {
         "g": "Καὶ"
@@ -426,7 +426,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:9",
-    "trans": "",
+    "trans": "그러자 주의 천사가 그들 곁에 섰고 주의 영광이 그들을 두루 비추니(페리엘람프센), 그들이 크게 두려워하였다",
     "words": [
       {
         "g": "καὶ"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:10",
-    "trans": "",
+    "trans": "그러자 천사가 그들에게 말하였다. \"두려워하지 말라. 이는 보라, 내가 온 백성에게 미칠 큰 기쁨을 너희에게 좋은 소식으로 전하기(유앙겔리조마이) 때문이다.",
     "words": [
       {
         "g": "καὶ"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:11",
-    "trans": "",
+    "trans": "이는 오늘 다윗의 도시에서 너희를 위하여 구원자가 나셨으니(에테크테), 그는 그리스도 주이시기 때문이다.",
     "words": [
       {
         "g": "ὅτι"
@@ -579,7 +579,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:12",
-    "trans": "",
+    "trans": "그리고 이것이 너희에게 표적이니, 너희가 강보에 싸여 구유에 누워 있는 아기를 발견하리라.\"",
     "words": [
       {
         "g": "καὶ"
@@ -622,7 +622,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:13",
-    "trans": "",
+    "trans": "그러자 갑자기 그 천사와 함께 하늘 군대(스트라티아 우라니오스)의 무리가 있어 하나님을 찬양하며(아이눈톤) 말하였다.",
     "words": [
       {
         "g": "Καὶ"
@@ -671,7 +671,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:14",
-    "trans": "",
+    "trans": "\"가장 높은 곳들에서는 하나님께 영광이요, 땅에서는 기뻐하심(유도키아)의 사람들 가운데 평화로다.\"",
     "words": [
       {
         "g": "Δόξα"
@@ -711,7 +711,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:15",
-    "trans": "",
+    "trans": "그리고 천사들이 그들을 떠나 하늘로 올라갔을 때에 목자들이 서로 말하였다. \"이제 베들레헴까지 가서 주께서 우리에게 알려 주신 이 일어난 일(레마)을 보자.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:16",
-    "trans": "",
+    "trans": "그리고 그들이 서둘러 가서 마리아와 요셉과 구유에 누워 있는 아기를 찾아냈다(아뉴란)",
     "words": [
       {
         "g": "Καὶ"
@@ -875,7 +875,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:17",
-    "trans": "",
+    "trans": "그리고 보고서 이 아이에 대하여 그들에게 말씀된 것을 알렸다",
     "words": [
       {
         "g": "ἰδόντες"
@@ -921,7 +921,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:18",
-    "trans": "",
+    "trans": "그리고 들은 자들이 모두 목자들이 그들에게 말한 것들을 놀랍게 여겼다",
     "words": [
       {
         "g": "καὶ"
@@ -967,7 +967,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:19",
-    "trans": "",
+    "trans": "그러나 마리아는 이 모든 말들을 간직하며(쉬네테레이) 그녀의 마음에 곰곰이 생각하였다(쉼발루사)",
     "words": [
       {
         "g": "ἡ"
@@ -1013,7 +1013,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:20",
-    "trans": "",
+    "trans": "그리고 목자들이 그들이 듣고 본 모든 것이 그들에게 말씀된 대로이므로, 하나님께 영광을 돌리고 찬양하며 돌아갔다",
     "words": [
       {
         "g": "Καὶ"
@@ -1077,7 +1077,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:21",
-    "trans": "",
+    "trans": "그리고 그에게 할례를 행할 팔 일이 찼을 때에 그의 이름을 예수라 하였으니, 이는 그가 태에 잉태되기(쉴렘프테나이) 전에 천사가 부른 이름이다",
     "words": [
       {
         "g": "Καὶ"
@@ -1162,7 +1162,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:22",
-    "trans": "",
+    "trans": "그리고 모세의 율법대로 그들의 정결하게 됨(카타리스모스)의 날들이 찼을 때에 그들이 그를 주께 드리려고(파라스테사이) 예루살렘으로 데리고 올라갔으니,",
     "words": [
       {
         "g": "Καὶ"
@@ -1226,7 +1226,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:23",
-    "trans": "",
+    "trans": "이는 주의 율법에 기록된 대로 \"태(메트라)를 여는 모든 남자는 주께 거룩하다 불리리라\" 함이요,",
     "words": [
       {
         "g": "καθὼς"
@@ -1275,7 +1275,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:24",
-    "trans": "",
+    "trans": "또 주의 율법에 말씀된 대로 \"산비둘기 한 쌍(쥬고스)이나 집비둘기 새끼 둘\"로 희생 제물을 드리려 함이었다",
     "words": [
       {
         "g": "καὶ"
@@ -1333,7 +1333,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:25",
-    "trans": "",
+    "trans": "그리고 보라, 예루살렘에 시므온이라는 이름의 사람이 있었는데, 이 사람은 의롭고 경건하여(율라베스) 이스라엘의 위로(파라클레시스)를 기다리는 자였고, 성령이 그 위에 계셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -1418,7 +1418,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:26",
-    "trans": "",
+    "trans": "그리고 그가 주의 그리스도를 보기 전에는 죽음을 보지 않으리라는 것을 성령에게서 지시받았다(케크레마티스메논)",
     "words": [
       {
         "g": "καὶ"
@@ -1482,7 +1482,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:27",
-    "trans": "",
+    "trans": "그리고 그가 성령 안에서 성전에 들어갔다. 그리고 부모가 율법의 관례(에이티스메논)대로 그에 대하여 행하려고 아이 예수를 데리고 들어올 때에",
     "words": [
       {
         "g": "καὶ"
@@ -1570,7 +1570,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:28",
-    "trans": "",
+    "trans": "그가 그를 그의 팔(앙칼라이)에 안고 하나님을 찬송하며 말하였다.",
     "words": [
       {
         "g": "καὶ"
@@ -1616,7 +1616,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:29",
-    "trans": "",
+    "trans": "\"주재(데스포테스)여, 이제 당신의 말씀대로 당신의 종을 평화 가운데 놓아주시는도다(아폴뤼에이스).",
     "words": [
       {
         "g": "Νῦν"
@@ -1659,7 +1659,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:30",
-    "trans": "",
+    "trans": "이는 나의 눈이 당신의 구원(소테리온)을 보았기 때문이니,",
     "words": [
       {
         "g": "ὅτι"
@@ -1690,7 +1690,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:31",
-    "trans": "",
+    "trans": "이는 당신이 모든 백성들 앞에 준비하신 것이요,",
     "words": [
       {
         "g": "ὃ"
@@ -1718,7 +1718,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:32",
-    "trans": "",
+    "trans": "이방인들에게 계시(아포칼륍시스)를 위한 빛이요 당신의 백성 이스라엘의 영광이로다.\"",
     "words": [
       {
         "g": "φῶς"
@@ -1752,7 +1752,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:33",
-    "trans": "",
+    "trans": "그리고 그의 아버지와 어머니가 그에 대하여 말하는 것들을 놀랍게 여겼다",
     "words": [
       {
         "g": "Καὶ"
@@ -1801,7 +1801,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:34",
-    "trans": "",
+    "trans": "그리고 시므온이 그들을 축복하고 그의 어머니 마리아에게 말하였다. \"보라, 이 아이는 이스라엘에서 많은 사람의 넘어짐(프토시스)과 일어섬(아나스타시스)을 위하여, 그리고 반대받는 표적(세메이온 안틸레고메논)을 위하여 세워졌으니,",
     "words": [
       {
         "g": "καὶ"
@@ -1886,7 +1886,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:35",
-    "trans": "",
+    "trans": "(그리고 칼(롬파이아)이 네 자신의 목숨도 꿰뚫으리라) 이는 많은 마음의 생각들이 드러나게 하려 함이다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -1938,7 +1938,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:36",
-    "trans": "",
+    "trans": "그리고 아셀 지파 바누엘의 딸 안나라는 여선지자(프로페티스)가 있었으니, 그녀는 나이가 매우 많았다. 그녀가 처녀 때로부터 남편과 함께 일곱 해를 살았고",
     "words": [
       {
         "g": "Καὶ"
@@ -2014,7 +2014,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:37",
-    "trans": "",
+    "trans": "그리고 팔십사 세가 되기까지 과부로 지냈다. 그녀는 성전을 떠나지 않고 금식들과 간구들로 밤낮 섬겼다(라트류우사)",
     "words": [
       {
         "g": "καὶ"
@@ -2078,7 +2078,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:38",
-    "trans": "",
+    "trans": "그리고 바로 그 시에 그녀가 다가와서 하나님께 감사하며(안토몰로게이토) 예루살렘의 속량을 기다리는 모든 사람에게 그에 대하여 말하였다",
     "words": [
       {
         "g": "καὶ"
@@ -2136,7 +2136,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:39",
-    "trans": "",
+    "trans": "그리고 그들이 주의 율법대로 모든 것을 마친 후에 갈릴리로, 그들의 도시 나사렛으로 돌아갔다",
     "words": [
       {
         "g": "Καὶ"
@@ -2194,7 +2194,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:40",
-    "trans": "",
+    "trans": "그리고 아이가 자라며 강하여지고 지혜로 충만하여졌고, 하나님의 은혜가 그 위에 있었다",
     "words": [
       {
         "g": "Τὸ"
@@ -2243,7 +2243,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:41",
-    "trans": "",
+    "trans": "그리고 그의 부모가 해마다 유월절 명절에 예루살렘으로 갔다",
     "words": [
       {
         "g": "Καὶ"
@@ -2289,7 +2289,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:42",
-    "trans": "",
+    "trans": "그리고 그가 열두 살이 되었을 때에, 그들이 명절의 관례대로 올라갔다가",
     "words": [
       {
         "g": "Καὶ"
@@ -2332,7 +2332,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:43",
-    "trans": "",
+    "trans": "그 날들을 마치고 돌아갈 때에 소년(파이스) 예수가 예루살렘에 머물렀으나 그의 부모는 알지 못하였다",
     "words": [
       {
         "g": "καὶ"
@@ -2399,7 +2399,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:44",
-    "trans": "",
+    "trans": "그리고 그들이 그가 일행(쉬노디아) 중에 있는 줄로 생각하고 하룻길을 간 후에 친족들과 아는 자들 가운데서 그를 찾았으나",
     "words": [
       {
         "g": "νομίσαντες"
@@ -2463,7 +2463,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:45",
-    "trans": "",
+    "trans": "찾지 못하자 그를 찾으며 예루살렘으로 돌아갔다",
     "words": [
       {
         "g": "καὶ"
@@ -2494,7 +2494,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:46",
-    "trans": "",
+    "trans": "그리고 사흘 후에 그들이 그가 성전에서 선생들 가운데 앉아 그들의 말을 듣기도 하고 그들에게 묻기도 하는 것을 발견하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -2564,7 +2564,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:47",
-    "trans": "",
+    "trans": "그리고 그의 말을 듣는 모든 자가 그의 깨달음(쉬네시스)과 그의 대답들에 놀랐다",
     "words": [
       {
         "g": "ἐξίσταντο"
@@ -2610,7 +2610,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:48",
-    "trans": "",
+    "trans": "그리고 그들이 그를 보고 놀랐다(엑세플라게산). 그러자 그의 어머니가 그에게 말하였다. \"아이야, 어찌하여 우리에게 이렇게 하였느냐? 보라, 너의 아버지와 내가 애태우며(오뒤노메노이) 너를 찾았다.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -2689,7 +2689,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:49",
-    "trans": "",
+    "trans": "그러자 그가 그들에게 말씀하셨다. \"어찌하여 나를 찾으셨습니까? 내가 나의 아버지의 것들 안에 있어야 할 줄을 알지 못하셨습니까?\"",
     "words": [
       {
         "g": "Καὶ"
@@ -2753,7 +2753,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:50",
-    "trans": "",
+    "trans": "그러나 그들은 그가 그들에게 하신 말씀을 깨닫지 못하였다",
     "words": [
       {
         "g": "καὶ"
@@ -2787,7 +2787,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:51",
-    "trans": "",
+    "trans": "그리고 그가 그들과 함께 내려가 나사렛에 이르러 그들에게 순종하며(휘포탓소메노스) 지내셨다. 그리고 그의 어머니는 이 모든 말들을 그녀의 마음에 간직하였다(디에테레이)",
     "words": [
       {
         "g": "Καὶ"
@@ -2866,7 +2866,7 @@ window.__RAW_CHAPTER_DATA['data-linesLuke2'] = [
   },
   {
     "ref": "누가복음 2:52",
-    "trans": "",
+    "trans": "그리고 예수께서는 지혜와 키(헬리키아)와 하나님과 사람들 앞에서의 은혜가 나아갔다(프로에콥텐)",
     "words": [
       {
         "g": "Καὶ"
