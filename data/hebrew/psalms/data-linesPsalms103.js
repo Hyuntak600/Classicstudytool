@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   {
     "ref": "시편 103:1",
-    "trans": "",
+    "trans": "다윗의 것. 나의 영혼(나프쉬)아, 여호와를 송축하라. 나의 모든 속에 있는 것들(케라바이)아, 그의 거룩한 이름을 (송축하라).",
     "words": [
       {
         "g": "לְדָוִד"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:2",
-    "trans": "",
+    "trans": "나의 영혼아, 여호와를 송축하라. 그리고 그의 모든 베푸심(게물라우)을 잊지 말라,",
     "words": [
       {
         "g": "בָּרֲכִי"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:3",
-    "trans": "",
+    "trans": "너의 모든 죄악을 용서하시는 이(핫솔레아흐), 너의 모든 병을 고치시는 이,",
     "words": [
       {
         "g": "הַסֹּלֵחַ"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:4",
-    "trans": "",
+    "trans": "너의 생명을 구덩이(샤하트)에서 구속하시는 이(학고엘), 인애와 긍휼로 너에게 관을 씌우시는 이,",
     "words": [
       {
         "g": "הַגּוֹאֵל"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:5",
-    "trans": "",
+    "trans": "좋은 것으로 너의 장식(에드예크)을 배불리시는 이, 너의 젊음이 독수리(네셰르)처럼 새로워지리라.",
     "words": [
       {
         "g": "הַמַּשְׂבִּיַע"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:6",
-    "trans": "",
+    "trans": "여호와께서 의로운 일들(체다코트)과 공의들을 행하시니, 압제당하는 모든 자들에게 (행하신다).",
     "words": [
       {
         "g": "עֹשֵׂה"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:7",
-    "trans": "",
+    "trans": "그가 모세에게 그의 길들을, 이스라엘의 아들들에게 그의 행하신 일들을 알게 하셨다.",
     "words": [
       {
         "g": "יוֹדִיעַ"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:8",
-    "trans": "",
+    "trans": "여호와는 긍휼이 많으시고 은혜로우시니(라훔 웨한눈), 코(진노)가 길고 인애가 많으시다.",
     "words": [
       {
         "g": "רַחוּם"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:9",
-    "trans": "",
+    "trans": "그가 영원히 다투지 않으시고, 영원히 (노를) 품지(잇토르) 않으신다.",
     "words": [
       {
         "g": "לֹא־לָנֶצַח"
@@ -216,7 +216,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:10",
-    "trans": "",
+    "trans": "그가 우리의 죄들대로 우리에게 행하지 않으셨고, 우리의 죄악들대로 우리에게 갚지 않으셨다.",
     "words": [
       {
         "g": "לֹא"
@@ -247,7 +247,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:11",
-    "trans": "",
+    "trans": "하늘이 땅 위에 높은 것처럼, 그의 인애가 그를 경외하는 자들 위에 크기(가바르) 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:12",
-    "trans": "",
+    "trans": "동쪽이 서쪽에서 먼 것처럼, 그가 우리의 허물들을 우리에게서 멀리하셨다.",
     "words": [
       {
         "g": "כִּרְחֹק"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:13",
-    "trans": "",
+    "trans": "아버지가 아들들을 불쌍히 여기는 것처럼, 여호와께서 그를 경외하는 자들을 불쌍히 여기신다.",
     "words": [
       {
         "g": "כְּרַחֵם"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:14",
-    "trans": "",
+    "trans": "그가 우리의 지어짐(이츠레누)을 아시고, 우리가 티끌임을 기억하시기 때문이다.",
     "words": [
       {
         "g": "כִּי־הוּא"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:15",
-    "trans": "",
+    "trans": "사람(에노쉬)은 그의 날들이 풀 같으니, 들의 꽃처럼 그렇게 꽃핀다.",
     "words": [
       {
         "g": "אֱנוֹשׁ"
@@ -378,7 +378,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:16",
-    "trans": "",
+    "trans": "바람이 그 위를 지나가면 그것이 없어지고, 그것의 곳이 다시는 그것을 알아보지 못한다.",
     "words": [
       {
         "g": "כִּי"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:17",
-    "trans": "",
+    "trans": "그러나 여호와의 인애는 그를 경외하는 자들 위에 영원부터 영원까지, 그의 의는 아들들의 아들들에게 (있으니),",
     "words": [
       {
         "g": "וְחֶסֶד"
@@ -437,7 +437,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:18",
-    "trans": "",
+    "trans": "그의 언약을 지키는 자들, 그의 교훈들(픽쿠다우)을 기억하여 행하는 자들에게이다.",
     "words": [
       {
         "g": "לְשֹׁמְרֵי"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:19",
-    "trans": "",
+    "trans": "여호와께서 하늘에 그의 보좌를 굳게 세우셨으니, 그의 왕권(말쿠토)이 모든 것을 다스린다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:20",
-    "trans": "",
+    "trans": "여호와를 송축하라, 그의 사자들아, 그의 말씀을 행하는 힘센 용사들(기보레 코아흐)아, 그의 말씀의 소리를 듣는 자들아.",
     "words": [
       {
         "g": "בָּרֲכוּ"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:21",
-    "trans": "",
+    "trans": "여호와를 송축하라, 그의 모든 군대들아, 그의 뜻(레초노)을 행하는 그의 섬기는 자들(메샤레타우)아.",
     "words": [
       {
         "g": "בָּרֲכוּ"
@@ -549,7 +549,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms103'] = [
   },
   {
     "ref": "시편 103:22",
-    "trans": "",
+    "trans": "여호와를 송축하라, 그의 모든 일들아, 그의 다스림(멤샬토)의 모든 곳들에서. 나의 영혼아, 여호와를 송축하라.",
     "words": [
       {
         "g": "בָּרֲכוּ"

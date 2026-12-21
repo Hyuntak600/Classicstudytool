@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   {
     "ref": "레위기 3:1",
-    "trans": "",
+    "trans": "\"그리고 만일 그의 예물이 화목제(셸라밈)의 제물이면, 만일 그가 소 떼 중에서 가까이 드리면, 수컷이든 암컷이든 흠 없는 것을 그가 여호와 앞에 가까이 드리라.",
     "words": [
       {
         "g": "וְאִם־זֶבַח"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:2",
-    "trans": "",
+    "trans": "그리고 그가 그의 손을 그의 예물의 머리 위에 얹고 그것을 만남의 장막 입구에서 잡으라. 그리고 아론의 아들들, 제사장들이 피를 제단 위에 둘레에 뿌리라.",
     "words": [
       {
         "g": "וְסָמַךְ"
@@ -101,7 +101,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:3",
-    "trans": "",
+    "trans": "그리고 그가 화목제의 제물에서 여호와께 화제로 가까이 드리라, 내장을 덮는 기름과 내장 위에 있는 모든 기름과,",
     "words": [
       {
         "g": "וְהִקְרִיב"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:4",
-    "trans": "",
+    "trans": "그리고 두 콩팥과 그것들 위에, 허리(옆구리 근육) 위에 있는 기름과, 간 위의 꺼풀을, 콩팥들과 함께 그가 그것을 떼어 내라.",
     "words": [
       {
         "g": "וְאֵת"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:5",
-    "trans": "",
+    "trans": "그리고 아론의 아들들이 그것을 제단 위에서, 불 위에 있는 나무 위에 있는 번제 위에서 연기로 올리라, 화제, 여호와께 진정시키는 향기로.",
     "words": [
       {
         "g": "וְהִקְטִירוּ"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:6",
-    "trans": "",
+    "trans": "그리고 만일 그의 예물이 양 떼 중에서 여호와께 화목제의 제물이면, 수컷이든 암컷이든 흠 없는 것을 그가 가까이 드리라.",
     "words": [
       {
         "g": "וְאִם־מִן־הַצֹּאן"
@@ -270,7 +270,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:7",
-    "trans": "",
+    "trans": "만일 그가 그의 예물로 어린 양을 가까이 드리면, 그가 그것을 여호와 앞에 가까이 드리라.",
     "words": [
       {
         "g": "אִם־כֶּשֶׂב"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:8",
-    "trans": "",
+    "trans": "그리고 그가 그의 손을 그의 예물의 머리 위에 얹고 그것을 만남의 장막 앞에서 잡으라. 그리고 아론의 아들들이 그것의 피를 제단 위에 둘레에 뿌리라.",
     "words": [
       {
         "g": "וְסָמַךְ"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:9",
-    "trans": "",
+    "trans": "그리고 그가 화목제의 제물에서 여호와께 화제로 가까이 드리라, 그것의 기름, 온전한 기름진 꼬리를 등뼈 가까이에서 그가 떼어 내고, 그리고 내장을 덮는 기름과 내장 위에 있는 모든 기름과,",
     "words": [
       {
         "g": "וְהִקְרִיב"
@@ -411,7 +411,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:10",
-    "trans": "",
+    "trans": "그리고 두 콩팥과 그것들 위에, 허리 위에 있는 기름과, 간 위의 꺼풀을, 콩팥들과 함께 그가 그것을 떼어 내라.",
     "words": [
       {
         "g": "וְאֵת"
@@ -454,7 +454,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:11",
-    "trans": "",
+    "trans": "그리고 제사장이 그것을 제단 위에서 연기로 올리라, 빵(음식), 여호와께 화제로.",
     "words": [
       {
         "g": "וְהִקְטִירוֹ"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:12",
-    "trans": "",
+    "trans": "그리고 만일 그의 예물이 염소이면, 그가 그것을 여호와 앞에 가까이 드리라.",
     "words": [
       {
         "g": "וְאִם"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:13",
-    "trans": "",
+    "trans": "그리고 그가 그의 손을 그것의 머리 위에 얹고 그것을 만남의 장막 앞에서 잡으라. 그리고 아론의 아들들이 그것의 피를 제단 위에 둘레에 뿌리라.",
     "words": [
       {
         "g": "וְסָמַךְ"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:14",
-    "trans": "",
+    "trans": "그리고 그가 그것에서 그의 예물을 여호와께 화제로 가까이 드리라, 내장을 덮는 기름과 내장 위에 있는 모든 기름과,",
     "words": [
       {
         "g": "וְהִקְרִיב"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:15",
-    "trans": "",
+    "trans": "그리고 두 콩팥과 그것들 위에, 허리 위에 있는 기름과, 간 위의 꺼풀을, 콩팥들과 함께 그가 그것을 떼어 내라.",
     "words": [
       {
         "g": "וְאֵת"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:16",
-    "trans": "",
+    "trans": "그리고 제사장이 그것들을 제단 위에서 연기로 올리라, 빵(음식), 진정시키는 향기를 위한 화제로. 모든 기름은 여호와의 것이다.",
     "words": [
       {
         "g": "וְהִקְטִירָם"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus3'] = [
   },
   {
     "ref": "레위기 3:17",
-    "trans": "",
+    "trans": "너희의 세대들 동안 너희의 모든 거주지들에서 영원한 규례이니, 모든 기름과 모든 피를 너희는 먹지 말라.'\"",
     "words": [
       {
         "g": "חֻקַּת"

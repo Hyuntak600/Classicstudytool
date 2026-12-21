@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   {
     "ref": "신명기 14:1",
-    "trans": "",
+    "trans": "너희는 여호와 너희 하나님의 아들들이다. 너희는 죽은 자를 위하여 너희 몸을 베지(티트고데두) 말고, 너희의 눈들 사이에 대머리를 만들지 말라",
     "words": [
       {
         "g": "בָּנִים"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:2",
-    "trans": "",
+    "trans": "너는 여호와 너의 하나님께 거룩한 백성이기 때문이다. 그리고 너를 여호와께서 땅(아다마)의 얼굴 위에 있는 모든 백성들 중에서 그에게 특별한 소유의 백성이 되도록 택하셨다",
     "words": [
       {
         "g": "כִּי"
@@ -104,7 +104,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:3",
-    "trans": "",
+    "trans": "너는 어떤 가증한 것도 먹지 말라",
     "words": [
       {
         "g": "לֹא"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:4",
-    "trans": "",
+    "trans": "이것이 너희가 먹을 짐승이다. 소와 어린 양들의 양과 염소들의 양,",
     "words": [
       {
         "g": "זֹאת"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:5",
-    "trans": "",
+    "trans": "사슴과 노루와 야흐무르와 들염소와 디숀과 영양과 산양이다",
     "words": [
       {
         "g": "אַיָּל"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:6",
-    "trans": "",
+    "trans": "그리고 짐승 중에서 굽이 갈라지고 두 굽으로 갈라진 틈을 가르며 되새김질하는 모든 것, 그것을 너희는 먹으라",
     "words": [
       {
         "g": "וְכָל־בְּהֵמָה"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:7",
-    "trans": "",
+    "trans": "오직 이것들은 되새김질하는 것들과 굽이 갈라진 것들 중에서 너희가 먹지 말라. 낙타와 토끼와 바위너구리, 그것들은 되새김질하나 굽이 갈라지지 않았으니, 그것들은 너희에게 부정하다",
     "words": [
       {
         "g": "אַךְ"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:8",
-    "trans": "",
+    "trans": "그리고 돼지는 굽이 갈라졌으나 되새김질하지 않으니, 그것은 너희에게 부정하다. 그것들의 고기에서 너희는 먹지 말고 그것들의 시체에 너희는 닿지 말라",
     "words": [
       {
         "g": "וְאֶת־הַחֲזִיר"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:9",
-    "trans": "",
+    "trans": "물에 있는 모든 것 중에서 이것을 너희는 먹으라. 지느러미와 비늘이 있는 모든 것을 너희는 먹으라",
     "words": [
       {
         "g": "אֶת־זֶה"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:10",
-    "trans": "",
+    "trans": "그리고 지느러미와 비늘이 없는 모든 것은 너희가 먹지 말라. 그것은 너희에게 부정하다",
     "words": [
       {
         "g": "וְכֹל"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:11",
-    "trans": "",
+    "trans": "모든 정결한 새를 너희는 먹으라",
     "words": [
       {
         "g": "כָּל־צִפּוֹר"
@@ -437,7 +437,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:12",
-    "trans": "",
+    "trans": "그리고 이것은 그것들 중에서 너희가 먹지 말라. 독수리와 수염수리와 물수리와,",
     "words": [
       {
         "g": "וְזֶה"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:13",
-    "trans": "",
+    "trans": "그리고 라아와 매와 솔개를 그것의 종류대로,",
     "words": [
       {
         "g": "וְהָרָאָה"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:14",
-    "trans": "",
+    "trans": "그리고 모든 까마귀를 그것의 종류대로,",
     "words": [
       {
         "g": "וְאֵת"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:15",
-    "trans": "",
+    "trans": "그리고 타조의 딸과 타흐마스와 갈매기와 새매를 그것의 종류대로,",
     "words": [
       {
         "g": "וְאֵת"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:16",
-    "trans": "",
+    "trans": "작은 올빼미와 부엉이와 흰 올빼미와,",
     "words": [
       {
         "g": "אֶת־הַכּוֹס"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:17",
-    "trans": "",
+    "trans": "그리고 사다새와 라하마와 가마우지와,",
     "words": [
       {
         "g": "וְהַקָּאָת"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:18",
-    "trans": "",
+    "trans": "그리고 황새와 왜가리를 그것의 종류대로, 그리고 오디새와 박쥐이다",
     "words": [
       {
         "g": "וְהַחֲסִידָה"
@@ -582,7 +582,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:19",
-    "trans": "",
+    "trans": "그리고 모든 날개 있는 우글거리는 것은 너희에게 부정하다. 그것들은 먹혀지지 말라",
     "words": [
       {
         "g": "וְכֹל"
@@ -613,7 +613,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:20",
-    "trans": "",
+    "trans": "모든 정결한 날개 있는 것을 너희는 먹으라",
     "words": [
       {
         "g": "כָּל־עוֹף"
@@ -629,7 +629,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:21",
-    "trans": "",
+    "trans": "너희는 어떤 저절로 죽은 것(느벨라)도 먹지 말라. 너의 성문들 안에 있는 나그네에게 너는 그것을 주어 그가 그것을 먹게 하거나 이방인(노크리)에게 팔라. 너는 여호와 너의 하나님께 거룩한 백성이기 때문이다. 너는 새끼 염소를 그것의 어미의 젖에 삶지 말라",
     "words": [
       {
         "g": "לֹא"
@@ -696,7 +696,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:22",
-    "trans": "",
+    "trans": "너는 해마다 밭에서 나는 너의 씨의 모든 소산의 십일조를 바치고 바치라",
     "words": [
       {
         "g": "עַשֵּׂר"
@@ -730,7 +730,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:23",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님 앞에서, 그가 그의 이름을 거기에 거하게 하시려고 택하실 곳에서, 너의 곡식과 너의 새 포도주와 너의 기름의 십일조와 너의 소 떼와 너의 양 떼의 첫 새끼들을 먹으라, 네가 모든 날들 동안 여호와 너의 하나님을 경외하기를 배우도록",
     "words": [
       {
         "g": "וְאָכַלְתָּ"
@@ -803,7 +803,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:24",
-    "trans": "",
+    "trans": "그리고 만일 길이 너에게 너무 멀어서 네가 그것을 들고 갈 수 없으면, 여호와 너의 하나님께서 그의 이름을 거기에 두시려고 택하실 곳이 너에게서 멀어서, 여호와 너의 하나님께서 너를 축복하실 때에,",
     "words": [
       {
         "g": "וְכִי־יִרְבֶּה"
@@ -873,7 +873,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:25",
-    "trans": "",
+    "trans": "너는 (그것을) 은으로 바꾸고 그 은을 너의 손에 묶어(차르타) 여호와 너의 하나님께서 택하실 곳으로 가라",
     "words": [
       {
         "g": "וְנָתַתָּה"
@@ -916,7 +916,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:26",
-    "trans": "",
+    "trans": "그리고 너는 그 은을 너의 생명이 욕망하는 모든 것, 소와 양과 포도주와 독주와 너의 생명이 너에게 구하는 모든 것에 주라. 그리고 너는 거기서 여호와 너의 하나님 앞에서 먹고, 너와 너의 집이 기뻐하라",
     "words": [
       {
         "g": "וְנָתַתָּה"
@@ -986,7 +986,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:27",
-    "trans": "",
+    "trans": "그리고 너의 성문들 안에 있는 레위인을 너는 버리지 말라. 그에게는 너와 함께 몫과 유업이 없기 때문이다",
     "words": [
       {
         "g": "וְהַלֵּוִי"
@@ -1023,7 +1023,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:28",
-    "trans": "",
+    "trans": "세 해의 끝에 너는 그 해의 너의 소산의 모든 십일조를 내어 너의 성문들 안에 두라",
     "words": [
       {
         "g": "מִקְצֵה"
@@ -1060,7 +1060,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy14'] = [
   },
   {
     "ref": "신명기 14:29",
-    "trans": "",
+    "trans": "그리고 너와 함께 몫과 유업이 없는 레위인과 너의 성문들 안에 있는 나그네와 고아와 과부가 와서 먹고 배부르게 하라, 여호와 너의 하나님께서 네가 행하는 너의 손의 모든 일에 너를 축복하시도록",
     "words": [
       {
         "g": "וּבָא"

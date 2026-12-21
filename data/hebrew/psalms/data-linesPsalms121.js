@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms121'] = [
   {
     "ref": "시편 121:1",
-    "trans": "",
+    "trans": "올라감을 위한 노래(쉬르 람마알로트). 내가 나의 눈을 산들을 향하여 드니, 나의 도움이 어디서 오겠느냐?",
     "words": [
       {
         "g": "שִׁיר"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms121'] = [
   },
   {
     "ref": "시편 121:2",
-    "trans": "",
+    "trans": "나의 도움은 여호와에게서 (오니), 하늘과 땅을 만드신 이시다.",
     "words": [
       {
         "g": "עֶזְרִי"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms121'] = [
   },
   {
     "ref": "시편 121:3",
-    "trans": "",
+    "trans": "그가 너의 발이 흔들림(모트)에 주어지지 않게 하시리니, 너를 지키시는 이가 졸지 않으시리라.",
     "words": [
       {
         "g": "אַל־יִתֵּן"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms121'] = [
   },
   {
     "ref": "시편 121:4",
-    "trans": "",
+    "trans": "보라, 그가 졸지도 않고 잠들지도 않으시니, 이스라엘을 지키시는 이시다.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms121'] = [
   },
   {
     "ref": "시편 121:5",
-    "trans": "",
+    "trans": "여호와는 너를 지키시는 이시요, 여호와는 너의 오른손 위의 너의 그늘이시다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms121'] = [
   },
   {
     "ref": "시편 121:6",
-    "trans": "",
+    "trans": "낮에 해가 너를 치지 못하고, 밤에 달도 (너를 치지 못하리라).",
     "words": [
       {
         "g": "יוֹמָם"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms121'] = [
   },
   {
     "ref": "시편 121:7",
-    "trans": "",
+    "trans": "여호와께서 모든 악에서 너를 지키시리니, 그가 너의 영혼(나프쉐카)을 지키시리라.",
     "words": [
       {
         "g": "יְהוָה"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms121'] = [
   },
   {
     "ref": "시편 121:8",
-    "trans": "",
+    "trans": "여호와께서 너의 나감과 너의 들어옴을 지키시리니, 지금부터 영원까지이다.",
     "words": [
       {
         "g": "יְהוָה"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   {
     "ref": "시편 73:1",
-    "trans": "",
+    "trans": "아삽의 노래. 참으로(아크) 하나님은 이스라엘에게, 마음이 깨끗한 자들에게 좋으시다.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:2",
-    "trans": "",
+    "trans": "그러나 나는, 나의 발이 거의 기울었고, 나의 걸음이 거의 미끄러졌으니(슙페쿠),",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:3",
-    "trans": "",
+    "trans": "내가 자랑하는 자들(홀렐림)을 부러워하였기 때문이다, 악인들의 평안(셸롬)을 볼 때에.",
     "words": [
       {
         "g": "כִּי־קִנֵּאתִי"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:4",
-    "trans": "",
+    "trans": "그들의 죽음에는 매임들(하르춥보트)이 없고, 그들의 몸은 살졌기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:5",
-    "trans": "",
+    "trans": "사람(에노쉬)의 고난 속에 그들은 없고, 사람(아담)과 함께 그들은 맞지 않는다.",
     "words": [
       {
         "g": "בַּעֲמַל"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:6",
-    "trans": "",
+    "trans": "그러므로 교만이 그들의 목걸이가 되고, 폭력(하마스)의 옷이 그들을 덮는다.",
     "words": [
       {
         "g": "לָכֵן"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:7",
-    "trans": "",
+    "trans": "그들의 눈이 기름짐으로 튀어나오고, 마음의 상상들(마스키요트)이 넘친다.",
     "words": [
       {
         "g": "יָצָא"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:8",
-    "trans": "",
+    "trans": "그들이 비웃고 악하게 압제를 말하니, 높은 곳에서 말한다.",
     "words": [
       {
         "g": "יָמִיקוּ"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:9",
-    "trans": "",
+    "trans": "그들이 그들의 입을 하늘에 두고, 그들의 혀는 땅에서 다닌다.",
     "words": [
       {
         "g": "שַׁתּוּ"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:10",
-    "trans": "",
+    "trans": "그러므로 그의 백성이 이리로 돌아오고, 가득한 물이 그들에게 짜내어진다(임마추).",
     "words": [
       {
         "g": "לָכֵן"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:11",
-    "trans": "",
+    "trans": "그리고 그들이 말한다. \"하나님(엘)이 어떻게 아시겠느냐? 그리고 지극히 높으신 이(엘욘)에게 지식이 있겠느냐?\"",
     "words": [
       {
         "g": "וְאָמְרוּ"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:12",
-    "trans": "",
+    "trans": "보라, 이들은 악인들이니, 영원히 평안하여 재산이 늘어났다.",
     "words": [
       {
         "g": "הִנֵּה־אֵלֶּה"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:13",
-    "trans": "",
+    "trans": "참으로 헛되이(아크 리크) 내가 나의 마음을 깨끗하게 하였고, 깨끗함 안에서 나의 손바닥을 씻었구나.",
     "words": [
       {
         "g": "אַךְ־רִיק"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:14",
-    "trans": "",
+    "trans": "그리고 내가 온종일 맞았고, 나의 징계(토하흐티)가 아침마다 있었다.",
     "words": [
       {
         "g": "וָאֱהִי"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:15",
-    "trans": "",
+    "trans": "만일 내가 \"이렇게 이야기하리라\" 말하였다면, 보라, 내가 당신의 아들들의 세대를 배신하였으리이다(바가드티).",
     "words": [
       {
         "g": "אִם־אָמַרְתִּי"
@@ -387,7 +387,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:16",
-    "trans": "",
+    "trans": "그리고 내가 이것을 알려고 생각하였으나, 그것이 나의 눈에 고난(아말)이었습니다,",
     "words": [
       {
         "g": "וָאֲחַשְּׁבָה"
@@ -412,7 +412,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:17",
-    "trans": "",
+    "trans": "내가 하나님(엘)의 성소들에 들어가 그들의 나중(아하리탐)을 깨달을 때까지.",
     "words": [
       {
         "g": "עַד־אָבוֹא"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:18",
-    "trans": "",
+    "trans": "참으로 미끄러운 곳들(할라코트)에 당신께서 그들을 두시고, 황폐함들(마슈오트)로 그들을 떨어뜨리십니다.",
     "words": [
       {
         "g": "אַךְ"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:19",
-    "trans": "",
+    "trans": "어찌 그들이 순간에 황폐하게 되었는지요! 그들이 끝났고, 두려움들(발라호트)로 다하였습니다.",
     "words": [
       {
         "g": "אֵיךְ"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:20",
-    "trans": "",
+    "trans": "깨어난 자의 꿈처럼, 주(아도나이)여, 당신께서 깨실 때에 그들의 모습(찰맘)을 멸시하십니다.",
     "words": [
       {
         "g": "כַּחֲלוֹם"
@@ -509,7 +509,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:21",
-    "trans": "",
+    "trans": "나의 마음이 시큼해지고(이트함메츠), 나의 콩팥들이 찔릴 때에,",
     "words": [
       {
         "g": "כִּי"
@@ -531,7 +531,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:22",
-    "trans": "",
+    "trans": "나는 짐승 같고(바아르) 알지 못하였으니, 내가 당신과 함께 짐승들(베헤모트)이었습니다.",
     "words": [
       {
         "g": "וַאֲנִי־בַעַר"
@@ -556,7 +556,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:23",
-    "trans": "",
+    "trans": "그러나 나는 항상 당신과 함께 있으니, 당신께서 나의 오른손을 붙잡으셨습니다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:24",
-    "trans": "",
+    "trans": "당신의 모략(아차테카)으로 당신께서 나를 인도하시고, 그 후에 영광으로 나를 취하시리이다.",
     "words": [
       {
         "g": "בַּעֲצָתְךָ"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:25",
-    "trans": "",
+    "trans": "하늘에서 나에게 누가 (있습니까)? 그리고 당신과 함께 (있으니) 땅에서 내가 원하는 것이 없습니다.",
     "words": [
       {
         "g": "מִי־לִי"
@@ -622,7 +622,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:26",
-    "trans": "",
+    "trans": "나의 육체와 나의 마음이 다하여도, 하나님은 나의 마음의 반석(추르 레바비)이시요 영원히 나의 몫(헬키)이십니다.",
     "words": [
       {
         "g": "כָּלָה"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:27",
-    "trans": "",
+    "trans": "보소서, 당신에게서 멀어진 자들은 망하리니, 당신을 떠나 음행하는(조네) 모든 자를 당신께서 끊으십니다.",
     "words": [
       {
         "g": "כִּי־הִנֵּה"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms73'] = [
   },
   {
     "ref": "시편 73:28",
-    "trans": "",
+    "trans": "그러나 나에게는 하나님께 가까이 가는 것(키르바트 엘로힘)이 좋으니, 내가 주 여호와를 나의 피난처로 두어, 당신의 모든 일들을 이야기하리이다.",
     "words": [
       {
         "g": "וַאֲנִי"

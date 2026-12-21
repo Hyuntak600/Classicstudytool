@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   {
     "ref": "시편 76:1",
-    "trans": "",
+    "trans": "지휘자에게, 현악기들에 맞추어, 아삽의 노래, 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:2",
-    "trans": "",
+    "trans": "유다에서 하나님은 알려지셨으니, 이스라엘에서 그의 이름이 크시다.",
     "words": [
       {
         "g": "נוֹדָע"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:3",
-    "trans": "",
+    "trans": "그리고 살렘에 그의 초막(숙코)이 있고, 시온에 그의 거처(메오나토)가 있다.",
     "words": [
       {
         "g": "וַיְהִי"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:4",
-    "trans": "",
+    "trans": "거기서 그가 활의 불꽃들(리쉬페 케셰트)과 방패와 칼과 전쟁을 꺾으셨다. 셀라",
     "words": [
       {
         "g": "שָׁמָּה"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:5",
-    "trans": "",
+    "trans": "당신은 빛나시니(나오르), 사냥의 산들보다 위엄이 있으십니다(아디르).",
     "words": [
       {
         "g": "נָאוֹר"
@@ -119,7 +119,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:6",
-    "trans": "",
+    "trans": "마음이 용맹한 자들이 약탈당하여 그들의 잠을 잤으니(나무), 힘의 모든 사람들이 그들의 손을 찾지 못하였습니다.",
     "words": [
       {
         "g": "אֶשְׁתּוֹלְלוּ"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:7",
-    "trans": "",
+    "trans": "당신의 꾸짖음으로, 야곱의 하나님이여, 병거와 말이 깊은 잠(니르담)에 빠졌습니다.",
     "words": [
       {
         "g": "מִגַּעֲרָתְךָ"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:8",
-    "trans": "",
+    "trans": "당신, 당신은 두려우시니, 당신의 코(진노)가 (나올) 때부터 누가 당신 앞에 서겠습니까?",
     "words": [
       {
         "g": "אַתָּה"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:9",
-    "trans": "",
+    "trans": "하늘에서 당신께서 판결을 들리게 하시니, 땅이 두려워하고 잠잠하였습니다,",
     "words": [
       {
         "g": "מִשָּׁמַיִם"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:10",
-    "trans": "",
+    "trans": "하나님께서 재판하러 일어나실 때에, 땅의 모든 겸손한 자들(아나웨 에레츠)을 구원하시려고. 셀라",
     "words": [
       {
         "g": "בְּקוּם־לַמִּשְׁפָּט"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:11",
-    "trans": "",
+    "trans": "사람(아담)의 분노가 당신을 찬양하게 하리니, 분노들의 남은 것을 당신께서 띠로 띠시리이다.",
     "words": [
       {
         "g": "כִּי־חֲמַת"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:12",
-    "trans": "",
+    "trans": "서원하고 여호와 너희의 하나님께 갚으라. 그의 둘레에 있는 모든 자들이 두려우신 이에게 예물(샤이)을 가져오라.",
     "words": [
       {
         "g": "נִדֲרוּ"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms76'] = [
   },
   {
     "ref": "시편 76:13",
-    "trans": "",
+    "trans": "그가 지휘관들의 영(루아흐)을 꺾으시니(이브초르), 땅의 왕들에게 두려우시다.",
     "words": [
       {
         "g": "יִבְצֹר"

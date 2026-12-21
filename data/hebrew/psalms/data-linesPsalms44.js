@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   {
     "ref": "시편 44:1",
-    "trans": "",
+    "trans": "지휘자에게, 고라의 아들들의 마스길.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:2",
-    "trans": "",
+    "trans": "하나님이여, 우리의 귀로 우리가 들었고, 우리의 조상들이 우리에게 이야기하였으니, 그들의 날들에, 옛날(케뎀)의 날들에 당신께서 행하신 일(포알)입니다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:3",
-    "trans": "",
+    "trans": "당신께서 당신의 손으로 민족들을 쫓아내시고 그들을 심으셨으며, 백성들을 해치시고 그들을 내보내셨습니다(퍼지게 하셨습니다).",
     "words": [
       {
         "g": "אַתָּה"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:4",
-    "trans": "",
+    "trans": "그들이 그들의 칼로 땅을 소유한 것이 아니요, 그들의 팔이 그들을 구원한 것이 아니니, 오직 당신의 오른손과 당신의 팔과 당신의 얼굴의 빛이 (구원하였습니다). 당신께서 그들을 기뻐하셨기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:5",
-    "trans": "",
+    "trans": "당신, 그가 나의 왕이시니, 하나님이여, 야곱의 구원들(예슈오트)을 명령하소서.",
     "words": [
       {
         "g": "אַתָּה־הוּא"
@@ -161,7 +161,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:6",
-    "trans": "",
+    "trans": "당신으로 우리가 우리의 대적들을 들이받고(넨낙게아흐), 당신의 이름으로 우리를 거슬러 일어나는 자들을 짓밟으리이다.",
     "words": [
       {
         "g": "בְּךָ"
@@ -186,7 +186,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:7",
-    "trans": "",
+    "trans": "내가 나의 활을 의지하지 않으니, 나의 칼이 나를 구원하지 못하기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -214,7 +214,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:8",
-    "trans": "",
+    "trans": "당신께서 우리를 우리의 대적들에게서 구원하셨고, 우리를 미워하는 자들을 부끄럽게 하셨기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:9",
-    "trans": "",
+    "trans": "하나님 안에서 우리가 온종일 자랑하였고, 당신의 이름을 영원히 찬양하리이다. 셀라",
     "words": [
       {
         "g": "בֵּאלֹהִים"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:10",
-    "trans": "",
+    "trans": "그러나 당신께서 물리치시고 우리를 욕되게 하셨으며, 우리의 군대들과 함께 나가지 않으십니다.",
     "words": [
       {
         "g": "אַף־זָנַחְתָּ"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:11",
-    "trans": "",
+    "trans": "당신께서 우리를 대적 앞에서 뒤로 돌아서게 하시니, 우리를 미워하는 자들이 자기들을 위하여 약탈하였습니다.",
     "words": [
       {
         "g": "תְּשִׁיבֵנוּ"
@@ -308,7 +308,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:12",
-    "trans": "",
+    "trans": "당신께서 우리를 먹을 양처럼 주시고, 민족들 가운데 우리를 흩으셨습니다.",
     "words": [
       {
         "g": "תִּתְּנֵנוּ"
@@ -330,7 +330,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:13",
-    "trans": "",
+    "trans": "당신께서 당신의 백성을 값없이(벨로 혼) 파시고, 그들의 값으로 (아무것도) 늘리지 않으셨습니다.",
     "words": [
       {
         "g": "תִּמְכֹּר־עַמְּךָ"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:14",
-    "trans": "",
+    "trans": "당신께서 우리를 우리의 이웃들에게 모욕거리로, 우리 둘레에 있는 자들에게 비웃음과 조롱거리로 두십니다.",
     "words": [
       {
         "g": "תְּשִׂימֵנוּ"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:15",
-    "trans": "",
+    "trans": "당신께서 우리를 민족들 가운데 속담(마샬)으로, 백성들 가운데 머리를 흔드는 것으로 두십니다.",
     "words": [
       {
         "g": "תְּשִׂימֵנוּ"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:16",
-    "trans": "",
+    "trans": "온종일 나의 욕됨이 내 앞에 있고, 나의 얼굴의 수치가 나를 덮었습니다,",
     "words": [
       {
         "g": "כָּל־הַיּוֹם"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:17",
-    "trans": "",
+    "trans": "모욕하고 헐뜯는 자의 소리 때문에, 원수와 원수 갚는 자의 얼굴 때문에.",
     "words": [
       {
         "g": "מִקּוֹל"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:18",
-    "trans": "",
+    "trans": "이 모든 것이 우리에게 왔으나, 우리가 당신을 잊지 않았고, 당신의 언약을 속이지(쉭카르누) 않았습니다.",
     "words": [
       {
         "g": "כָּל־זֹאת"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:19",
-    "trans": "",
+    "trans": "우리의 마음이 뒤로 물러가지 않았고, 우리의 걸음이 당신의 길에서 기울지 않았습니다.",
     "words": [
       {
         "g": "לֹא־נָסוֹג"
@@ -499,7 +499,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:20",
-    "trans": "",
+    "trans": "당신께서 승냥이들(탄님)의 곳에서 우리를 부수시고, 죽음의 그늘(찰마웨트)로 우리를 덮으셨어도.",
     "words": [
       {
         "g": "כִּי"
@@ -527,7 +527,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:21",
-    "trans": "",
+    "trans": "만일 우리가 우리의 하나님의 이름을 잊었고, 낯선 신(엘 자르)에게 우리의 손바닥을 폈다면,",
     "words": [
       {
         "g": "אִם־שָׁכַחְנוּ"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:22",
-    "trans": "",
+    "trans": "하나님께서 이것을 살피지(야하콕) 않으셨겠습니까? 그는 마음의 숨겨진 것들을 아시기 때문입니다.",
     "words": [
       {
         "g": "הֲלֹא"
@@ -583,7 +583,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:23",
-    "trans": "",
+    "trans": "참으로 당신 때문에 우리가 온종일 죽임을 당하고, 도살할 양처럼 여겨졌습니다.",
     "words": [
       {
         "g": "כִּי־עָלֶיךָ"
@@ -608,7 +608,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:24",
-    "trans": "",
+    "trans": "깨소서! 어찌하여 주무십니까, 주(아도나이)여? 일어나소서! 영원히 물리치지 마소서.",
     "words": [
       {
         "g": "עוּרָה"
@@ -636,7 +636,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:25",
-    "trans": "",
+    "trans": "어찌하여 당신의 얼굴을 숨기시고, 우리의 고난과 우리의 압제를 잊으십니까?",
     "words": [
       {
         "g": "לָמָּה־פָנֶיךָ"
@@ -658,7 +658,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:26",
-    "trans": "",
+    "trans": "우리의 영혼(나프쉐누)이 티끌로 굽혀졌고, 우리의 배가 땅에 붙었기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms44'] = [
   },
   {
     "ref": "시편 44:27",
-    "trans": "",
+    "trans": "일어나소서, 우리의 도움이 되소서. 그리고 당신의 인애(헤세드) 때문에 우리를 구속하소서(페데누).",
     "words": [
       {
         "g": "קוּמָה"

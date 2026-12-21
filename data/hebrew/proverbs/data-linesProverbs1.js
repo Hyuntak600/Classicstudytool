@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   {
     "ref": "잠언 1:1",
-    "trans": "",
+    "trans": "이스라엘의 왕 다윗의 아들 솔로몬의 잠언들(미쉴레).",
     "words": [
       {
         "g": "מִשְׁלֵי"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:2",
-    "trans": "",
+    "trans": "지혜와 징계(무사르)를 알고, 명철의 말씀들(이므레 비나)을 깨닫게 하려는 것이요,",
     "words": [
       {
         "g": "לָדַעַת"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:3",
-    "trans": "",
+    "trans": "통찰의 징계(무사르 하스켈), 의와 공의와 곧음들(메샤림)을 받게 하려는 것이요,",
     "words": [
       {
         "g": "לָקַחַת"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:4",
-    "trans": "",
+    "trans": "어리석은 자들(페타임)에게 슬기(오르마)를, 젊은이에게 지식과 분별(메짐마)을 주려는 것이다.",
     "words": [
       {
         "g": "לָתֵת"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:5",
-    "trans": "",
+    "trans": "지혜로운 자는 듣고 배움(레카흐)을 더할 것이요, 명철한 자는 지도(타흐불로트)를 얻을 것이니,",
     "words": [
       {
         "g": "יִשְׁמַע"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:6",
-    "trans": "",
+    "trans": "잠언과 비유(멜리차), 지혜로운 자들의 말들과 그들의 수수께끼들을 깨닫게 하려는 것이다.",
     "words": [
       {
         "g": "לְהָבִין"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:7",
-    "trans": "",
+    "trans": "여호와를 경외하는 것이 지식의 시작(레쉬트)이나, 미련한 자들(에윌림)은 지혜와 징계를 멸시한다.",
     "words": [
       {
         "g": "יִרְאַת"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:8",
-    "trans": "",
+    "trans": "들으라, 나의 아들아, 너의 아버지의 징계를. 그리고 너의 어머니의 가르침(토라트 임메카)을 버리지 말라.",
     "words": [
       {
         "g": "שְׁמַע"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:9",
-    "trans": "",
+    "trans": "그것들은 너의 머리를 위한 은혜의 화관(리웨야트 헨)이요, 너의 목을 위한 목걸이들이기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:10",
-    "trans": "",
+    "trans": "나의 아들아, 만일 죄인들이 너를 꾀거든(예팟투카) 따르지(토베) 말라.",
     "words": [
       {
         "g": "בְּנִי"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:11",
-    "trans": "",
+    "trans": "만일 그들이 말하기를 \"우리와 함께 가자, 우리가 피를 위하여 숨어 기다리고, 까닭 없이 죄 없는 자를 엿보자(니츠페나).",
     "words": [
       {
         "g": "אִם־יֹאמְרוּ"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:12",
-    "trans": "",
+    "trans": "스올처럼 우리가 그들을 산 채로, 구덩이로 내려가는 자들처럼 온전히 삼키자.",
     "words": [
       {
         "g": "נִבְלָעֵם"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:13",
-    "trans": "",
+    "trans": "모든 귀한 재산을 우리가 찾아, 우리의 집들을 노략물로 채우자.",
     "words": [
       {
         "g": "כָּל־הוֹן"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:14",
-    "trans": "",
+    "trans": "너의 제비(고랄)를 우리 가운데 던지라. 우리 모두에게 지갑(키스) 하나가 있으리라\" 하거든,",
     "words": [
       {
         "g": "גּוֹרָלְךָ"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:15",
-    "trans": "",
+    "trans": "나의 아들아, 그들과 함께 길에서 걷지 말라. 너의 발을 그들의 길(네티바탐)에서 막으라.",
     "words": [
       {
         "g": "בְּנִי"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:16",
-    "trans": "",
+    "trans": "그들의 발이 악으로 달려가고, 피를 흘리려고 서두르기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:17",
-    "trans": "",
+    "trans": "참으로 날개 가진 모든 것의 눈 앞에서 그물을 펴는 것은 헛되다(힌남).",
     "words": [
       {
         "g": "כִּי־חִנָּם"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:18",
-    "trans": "",
+    "trans": "그러나 이들은 그들 자신의 피를 위하여 숨어 기다리고, 그들 자신의 영혼(나프쇼탐)을 엿본다.",
     "words": [
       {
         "g": "וְהֵם"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:19",
-    "trans": "",
+    "trans": "이익을 탐하는 모든 자(보체아 바차)의 길들이 이러하니, 그것이 그것의 주인들의 영혼을 취한다.",
     "words": [
       {
         "g": "כֵּן"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:20",
-    "trans": "",
+    "trans": "지혜(호크모트)가 바깥에서 환호하며, 광장들에서 그녀의 소리를 낸다.",
     "words": [
       {
         "g": "חָכְמוֹת"
@@ -521,7 +521,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:21",
-    "trans": "",
+    "trans": "소란한 곳들의 머리에서 그녀가 부르며, 성문들의 입구들에서, 성읍에서 그녀의 말들을 말한다.",
     "words": [
       {
         "g": "בְּרֹאשׁ"
@@ -552,7 +552,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:22",
-    "trans": "",
+    "trans": "\"언제까지 어리석은 자들이 어리석음(페티)을 사랑하며, 비웃는 자들이 그들을 위하여 비웃음을 기뻐하며, 미련한 자들(케실림)이 지식을 미워하겠느냐?",
     "words": [
       {
         "g": "עַד־מָתַי"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:23",
-    "trans": "",
+    "trans": "나의 꾸짖음(토카흐티)으로 돌이키라. 보라, 내가 너희에게 나의 영(루히)을 쏟아 내고, 나의 말들을 너희에게 알리리라.",
     "words": [
       {
         "g": "תָּשׁוּבוּ"
@@ -623,7 +623,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:24",
-    "trans": "",
+    "trans": "내가 불렀으나 너희가 거절하였고, 내가 나의 손을 내밀었으나 주의하는 자가 없었기 때문에,",
     "words": [
       {
         "g": "יַעַן"
@@ -651,7 +651,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:25",
-    "trans": "",
+    "trans": "그리고 너희가 나의 모든 모략을 물리치고(티프레우), 나의 꾸짖음을 원하지 않았기 때문에,",
     "words": [
       {
         "g": "וַתִּפְרְעוּ"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:26",
-    "trans": "",
+    "trans": "나도 너희의 재앙(에드) 때에 웃고, 너희의 두려움이 올 때에 비웃으리라,",
     "words": [
       {
         "g": "גַּם־אֲנִי"
@@ -698,7 +698,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:27",
-    "trans": "",
+    "trans": "너희의 두려움이 폭풍(쇼아)처럼 오고, 너희의 재앙이 회오리바람처럼 이르며, 고난과 괴로움이 너희 위에 올 때에.",
     "words": [
       {
         "g": "בְּבֹא"
@@ -735,7 +735,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:28",
-    "trans": "",
+    "trans": "그때에 그들이 나를 부르나 내가 대답하지 않을 것이요, 그들이 나를 간절히 찾으나(예샤하루네니) 나를 찾지 못하리라,",
     "words": [
       {
         "g": "אָז"
@@ -763,7 +763,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:29",
-    "trans": "",
+    "trans": "그들이 지식을 미워하였고, 여호와를 경외하는 것을 택하지 않았기 때문이다.",
     "words": [
       {
         "g": "תַּחַת"
@@ -791,7 +791,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:30",
-    "trans": "",
+    "trans": "그들이 나의 모략을 원하지 않았고, 나의 모든 꾸짖음을 멸시하였다.",
     "words": [
       {
         "g": "לֹא־אָבוּ"
@@ -810,7 +810,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:31",
-    "trans": "",
+    "trans": "그러므로 그들이 그들의 길의 열매를 먹고, 그들 자신의 꾀들(모아초테헴)로 배부르리라.",
     "words": [
       {
         "g": "וְיֹאכְלוּ"
@@ -832,7 +832,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:32",
-    "trans": "",
+    "trans": "어리석은 자들의 돌아섬(메슈바트)이 그들을 죽이고, 미련한 자들의 평안함(샬와트)이 그들을 멸하리라.",
     "words": [
       {
         "g": "כִּי"
@@ -860,7 +860,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs1'] = [
   },
   {
     "ref": "잠언 1:33",
-    "trans": "",
+    "trans": "그러나 나에게 듣는 자는 안전히 거하고, 악의 두려움 없이 평안하리라(샤아난).\"",
     "words": [
       {
         "g": "וְשֹׁמֵעַ"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   {
     "ref": "느헤미야 12:1",
-    "trans": "",
+    "trans": "그리고 이들은 스알디엘의 아들 스룹바벨과 예수아와 함께 올라온 제사장들과 레위인들이다. 스라야, 예레미야, 에스라,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:2",
-    "trans": "",
+    "trans": "아마랴, 말룩, 핫두스,",
     "words": [
       {
         "g": "אֲמַרְיָה"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:3",
-    "trans": "",
+    "trans": "스가냐, 르훔, 므레못,",
     "words": [
       {
         "g": "שְׁכַנְיָה"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:4",
-    "trans": "",
+    "trans": "잇도, 긴느도이, 아비야,",
     "words": [
       {
         "g": "עִדּוֹא"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:5",
-    "trans": "",
+    "trans": "미야민, 마아댜, 빌가,",
     "words": [
       {
         "g": "מִיָּמִין"
@@ -107,7 +107,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:6",
-    "trans": "",
+    "trans": "스마야와 요야립, 여다야,",
     "words": [
       {
         "g": "שְׁמַעְיָה"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:7",
-    "trans": "",
+    "trans": "살루, 아목, 힐기야, 여다야였다. 이들이 예수아의 날들에 제사장들과 그들의 형제들의 우두머리들이었다",
     "words": [
       {
         "g": "סַלּוּ"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:8",
-    "trans": "",
+    "trans": "그리고 레위인들은 예수아, 빈누이, 갓미엘, 세레뱌, 유다, 맛다냐였으니, 그와 그의 형제들이 감사(후요도트) 위에 있었다",
     "words": [
       {
         "g": "וְהַלְוִיִּם"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:9",
-    "trans": "",
+    "trans": "그리고 박부갸와 운노, 그들의 형제들은 그들 맞은편에서 지킴들을 위하여 (섰다)",
     "words": [
       {
         "g": "וּבַקְבֻּקְיָה"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:10",
-    "trans": "",
+    "trans": "그리고 예수아가 요야김을 낳았고, 요야김이 엘리아십을 낳았고, 엘리아십이 요야다를 낳았고,",
     "words": [
       {
         "g": "וְיֵשׁוּעַ"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:11",
-    "trans": "",
+    "trans": "요야다가 요나단을 낳았고, 요나단이 얏두아를 낳았다",
     "words": [
       {
         "g": "וְיוֹיָדָע"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:12",
-    "trans": "",
+    "trans": "그리고 요야김의 날들에 제사장들, 조상들의 우두머리들이 있었으니, 스라야에게는 므라야, 예레미야에게는 하나냐,",
     "words": [
       {
         "g": "וּבִימֵי"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:13",
-    "trans": "",
+    "trans": "에스라에게는 므술람, 아마랴에게는 여호하난,",
     "words": [
       {
         "g": "לְעֶזְרָא"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:14",
-    "trans": "",
+    "trans": "말루기에게는 요나단, 스바냐에게는 요셉,",
     "words": [
       {
         "g": "למלוכי"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:15",
-    "trans": "",
+    "trans": "하림에게는 아드나, 므라욧에게는 헬개,",
     "words": [
       {
         "g": "לְחָרִם"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:16",
-    "trans": "",
+    "trans": "잇도에게는 스가랴, 긴느돈에게는 므술람,",
     "words": [
       {
         "g": "לעדיא"
@@ -388,7 +388,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:17",
-    "trans": "",
+    "trans": "아비야에게는 시그리, 미냐민과 모아댜에게는 빌대,",
     "words": [
       {
         "g": "לַאֲבִיָּה"
@@ -410,7 +410,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:18",
-    "trans": "",
+    "trans": "빌가에게는 삼무아, 스마야에게는 여호나단,",
     "words": [
       {
         "g": "לְבִלְגָּה"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:19",
-    "trans": "",
+    "trans": "그리고 요야립에게는 맛드내, 여다야에게는 웃시,",
     "words": [
       {
         "g": "וּלְיוֹיָרִיב"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:20",
-    "trans": "",
+    "trans": "살래에게는 갈래, 아목에게는 에벨,",
     "words": [
       {
         "g": "לְסַלַּי"
@@ -467,7 +467,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:21",
-    "trans": "",
+    "trans": "힐기야에게는 하사뱌, 여다야에게는 느다넬이었다",
     "words": [
       {
         "g": "לְחִלְקִיָּה"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:22",
-    "trans": "",
+    "trans": "레위인들은 엘리아십과 요야다와 요하난과 얏두아의 날들에 조상들의 우두머리들로 기록되었고, 제사장들도 바사 사람 다리오의 다스림까지 (기록되었다)",
     "words": [
       {
         "g": "הַלְוִיִּם"
@@ -532,7 +532,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:23",
-    "trans": "",
+    "trans": "레위의 자손들, 조상들의 우두머리들은 엘리아십의 아들 요하난의 날들까지 날들의 일들의 책에 기록되어 있다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:24",
-    "trans": "",
+    "trans": "그리고 레위인들의 우두머리들은 하사뱌와 세레뱌와 갓미엘의 아들 예수아였고, 그들의 형제들이 그들 맞은편에서 하나님의 사람 다윗의 명령대로 찬양하고 감사하였으니, 지킴이 지킴과 맞대어(미쉬마르 레움마트 미쉬마르) 있었다",
     "words": [
       {
         "g": "וְרָאשֵׁי"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:25",
-    "trans": "",
+    "trans": "맛다냐와 박부갸, 오바댜, 므술람, 달몬, 악굽은 문지기들로, 문들의 창고들(아숩페)에서 지킴을 지켰다",
     "words": [
       {
         "g": "מַתַּנְיָה"
@@ -667,7 +667,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:26",
-    "trans": "",
+    "trans": "이들은 요사닥의 아들 예수아의 아들 요야김의 날들에, 그리고 총독 느헤미야와 제사장 서기관 에스라의 날들에 (있었다)",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -707,7 +707,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:27",
-    "trans": "",
+    "trans": "그리고 예루살렘의 성벽을 봉헌할 때에, 그들이 그들의 모든 곳에서 레위인들을 찾아 예루살렘으로 데려와서, 감사들과 노래와 제금들과 비파들과 수금들로 기쁨으로 봉헌을 행하게 하였다",
     "words": [
       {
         "g": "וּבַחֲנֻכַּת"
@@ -762,7 +762,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:28",
-    "trans": "",
+    "trans": "그리고 노래하는 자들의 자손들이 예루살렘 둘레의 평지에서와 느도바 사람의 마을들에서 모였다",
     "words": [
       {
         "g": "וַיֵּאָסְפוּ"
@@ -793,7 +793,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:29",
-    "trans": "",
+    "trans": "그리고 벧길갈에서와 게바와 아스마웻의 밭들에서 (모였다), 노래하는 자들이 예루살렘 둘레에 그들을 위하여 마을들을 지었기 때문이다",
     "words": [
       {
         "g": "וּמִבֵּית"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:30",
-    "trans": "",
+    "trans": "그리고 제사장들과 레위인들이 자신을 정결하게 하고, 백성과 문들과 성벽을 정결하게 하였다",
     "words": [
       {
         "g": "וַיִּטַּהֲרוּ"
@@ -864,7 +864,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:31",
-    "trans": "",
+    "trans": "그리고 내가 유다의 지휘관들을 성벽 위로 올라오게 하였다. 그리고 내가 큰 감사의 무리(토도트 게돌로트) 둘을 세웠으니, 행렬들(타할루코트)이었다. (하나는) 오른쪽으로 성벽 위로 거름 문으로 (갔다)",
     "words": [
       {
         "g": "וָאַעֲלֶה"
@@ -916,7 +916,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:32",
-    "trans": "",
+    "trans": "그리고 그들의 뒤에 호세야와 유다의 지휘관들의 절반이 갔고,",
     "words": [
       {
         "g": "וַיֵּלֶךְ"
@@ -941,7 +941,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:33",
-    "trans": "",
+    "trans": "그리고 아사랴, 에스라와 므술람,",
     "words": [
       {
         "g": "וַעֲזַרְיָה"
@@ -957,7 +957,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:34",
-    "trans": "",
+    "trans": "유다와 베냐민과 스마야와 예레미야,",
     "words": [
       {
         "g": "יְהוּדָה"
@@ -976,7 +976,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:35",
-    "trans": "",
+    "trans": "그리고 나팔들을 가진 제사장들의 자손들 중에서 요나단의 아들 스가랴, 스마야의 아들, 맛다냐의 아들, 미가야의 아들, 삭굴의 아들, 아삽의 아들,",
     "words": [
       {
         "g": "וּמִבְּנֵי"
@@ -1013,7 +1013,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:36",
-    "trans": "",
+    "trans": "그리고 그의 형제들 스마야와 아사렐, 밀랄래, 길랄래, 마애, 느다넬과 유다, 하나니가 하나님의 사람 다윗의 노래의 악기들을 가지고 (갔다). 그리고 서기관 에스라가 그들 앞에 (있었다)",
     "words": [
       {
         "g": "וְאֶחָיו"
@@ -1068,7 +1068,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:37",
-    "trans": "",
+    "trans": "그리고 샘 문 위로 그들 맞은편으로 다윗의 성의 계단들 위로, 성벽의 오르막으로, 다윗의 집 위로, 동쪽 물 문까지 올라갔다",
     "words": [
       {
         "g": "וְעַל"
@@ -1126,7 +1126,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:38",
-    "trans": "",
+    "trans": "그리고 둘째 감사의 무리는 맞은편으로(레모울) 갔고, 나와 백성의 절반은 그것의 뒤에서 성벽 위로, 화덕 망대 위로, 넓은 성벽까지 (갔다)",
     "words": [
       {
         "g": "וְהַתּוֹדָה"
@@ -1181,7 +1181,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:39",
-    "trans": "",
+    "trans": "그리고 에브라임 문 위로, 그리고 옛 문 위로, 그리고 물고기 문 위로, 그리고 하나넬 망대와 함메아 망대, 그리고 양 문까지 (갔다). 그리고 그들이 감옥 문(샤아르 함맛타라)에 섰다",
     "words": [
       {
         "g": "וּמֵעַל"
@@ -1236,7 +1236,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:40",
-    "trans": "",
+    "trans": "그리고 두 감사의 무리가 하나님의 집에 섰고, 나와 나와 함께한 관리들의 절반도 (섰다)",
     "words": [
       {
         "g": "וַתַּעֲמֹדְנָה"
@@ -1270,7 +1270,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:41",
-    "trans": "",
+    "trans": "그리고 제사장들 엘리아김, 마아세야, 미냐민, 미가야, 엘료에내, 스가랴, 하나냐가 나팔들을 가지고 (섰고)",
     "words": [
       {
         "g": "וְהַכֹּהֲנִים"
@@ -1304,7 +1304,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:42",
-    "trans": "",
+    "trans": "그리고 마아세야와 스마야와 엘르아살과 웃시와 여호하난과 말기야와 엘람과 에셀이 (섰다). 그리고 노래하는 자들이 소리를 들려주었고, 예스라히야가 감독이었다",
     "words": [
       {
         "g": "וּמַעֲשֵׂיָה"
@@ -1347,7 +1347,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:43",
-    "trans": "",
+    "trans": "그리고 그들이 그날에 큰 제사들을 드리고 기뻐하였다, 하나님께서 그들을 큰 기쁨으로 기쁘게 하셨기 때문이다. 그리고 또한 여자들과 아이들도 기뻐하였다. 그리고 예루살렘의 기쁨이 멀리까지 들렸다",
     "words": [
       {
         "g": "וַיִּזְבְּחוּ"
@@ -1408,7 +1408,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:44",
-    "trans": "",
+    "trans": "그리고 그날에 보물들과 예물들과 첫 열매와 십일조를 위한 방들 위에 사람들이 세워져, 성읍들의 밭들에서 제사장들과 레위인들을 위한 토라의 몫들(메나오트 하토라)을 그것들로 모으게 하였다, 유다가 서 있는 제사장들과 레위인들에 대하여 기뻐하였기 때문이다",
     "words": [
       {
         "g": "וַיִּפָּקְדוּ"
@@ -1484,7 +1484,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:45",
-    "trans": "",
+    "trans": "그리고 그들이 그들 하나님의 지킴과 정결의 지킴을 지켰고, 노래하는 자들과 문지기들도 다윗과 그의 아들 솔로몬의 명령대로 (지켰다)",
     "words": [
       {
         "g": "וַיִּשְׁמְרוּ"
@@ -1524,7 +1524,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:46",
-    "trans": "",
+    "trans": "다윗과 아삽의 날들에 옛적부터 노래하는 자들의 우두머리가 있었고, 하나님께 찬양과 감사의 노래가 있었기 때문이다",
     "words": [
       {
         "g": "כִּי־בִימֵי"
@@ -1558,7 +1558,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah12'] = [
   },
   {
     "ref": "느헤미야 12:47",
-    "trans": "",
+    "trans": "그리고 스룹바벨의 날들과 느헤미야의 날들에 온 이스라엘이 노래하는 자들과 문지기들의 몫들을 날마다의 일대로 그날에 주었다. 그리고 그들이 레위인들에게 거룩하게 하였고, 레위인들은 아론의 자손들에게 거룩하게 하였다",
     "words": [
       {
         "g": "וְכָל־יִשְׂרָאֵל"

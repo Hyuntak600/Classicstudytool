@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   {
     "ref": "시편 144:1",
-    "trans": "",
+    "trans": "다윗의 것. 나의 반석(추리)이신 여호와께서 송축받으시기를, 나의 손을 싸움에, 나의 손가락들을 전쟁에 가르치시는 이.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:2",
-    "trans": "",
+    "trans": "나의 인애(하스디)시요 나의 요새시요, 나의 높은 피난처시요 나를 건지시는 이, 나의 방패시요 내가 그 안에 피하는 이, 나의 백성을 내 아래 굴복시키시는 이시다.",
     "words": [
       {
         "g": "חַסְדִּי"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:3",
-    "trans": "",
+    "trans": "여호와여, 사람(아담)이 무엇이기에 당신께서 그를 아시며, 사람의 아들(벤 에노쉬)이 무엇이기에 당신께서 그를 생각하십니까?",
     "words": [
       {
         "g": "יְהוָה"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:4",
-    "trans": "",
+    "trans": "사람(아담)은 입김(헤벨) 같고, 그의 날들은 지나가는 그림자 같습니다.",
     "words": [
       {
         "g": "אָדָם"
@@ -124,7 +124,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:5",
-    "trans": "",
+    "trans": "여호와여, 당신의 하늘을 기울이시고 내려오소서. 산들에 닿으소서, 그러면 그것들이 연기를 내리이다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -149,7 +149,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:6",
-    "trans": "",
+    "trans": "번개를 번쩍이시어(베로크 바라크) 그들을 흩으시고, 당신의 화살들을 보내시어 그들을 어지럽히소서.",
     "words": [
       {
         "g": "בְּרוֹק"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:7",
-    "trans": "",
+    "trans": "높은 곳에서 당신의 손들을 보내시고, 나를 많은 물에서, 이방의 아들들(베네 네카르)의 손에서 구하시고(페체니) 건지소서,",
     "words": [
       {
         "g": "שְׁלַח"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:8",
-    "trans": "",
+    "trans": "그들의 입은 헛된 것(샤웨)을 말하고, 그들의 오른손은 거짓의 오른손입니다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:9",
-    "trans": "",
+    "trans": "하나님이여, 새 노래를 내가 당신께 부르리니, 열 줄의 비파로 내가 당신을 노래하리이다,",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:10",
-    "trans": "",
+    "trans": "왕들에게 구원을 주시는 이, 그의 종 다윗을 악한 칼에서 구하시는 이여.",
     "words": [
       {
         "g": "הַנּוֹתֵן"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:11",
-    "trans": "",
+    "trans": "나를 구하시고 이방의 아들들의 손에서 나를 건지소서, 그들의 입은 헛된 것을 말하고, 그들의 오른손은 거짓의 오른손입니다.",
     "words": [
       {
         "g": "פְּצֵנִי"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:12",
-    "trans": "",
+    "trans": "우리의 아들들은 그들의 젊을 때에 잘 자란 나무들 같고, 우리의 딸들은 궁전의 모양으로 깎은 모퉁이 기둥들(자위요트) 같으며,",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:13",
-    "trans": "",
+    "trans": "우리의 곳간들은 가득하여 이 종류에서 저 종류로 내놓으며, 우리의 양 떼는 우리의 거리들에서 천 배, 만 배가 되며,",
     "words": [
       {
         "g": "מְזָוֵינוּ"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:14",
-    "trans": "",
+    "trans": "우리의 소들은 짐을 지고(메숩발림), 깨뜨림도 없고 나감도 없으며, 우리의 광장에서 부르짖음(체바하)이 없도다.",
     "words": [
       {
         "g": "אַלּוּפֵינוּ"
@@ -437,7 +437,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms144'] = [
   },
   {
     "ref": "시편 144:15",
-    "trans": "",
+    "trans": "복되도다 이와 같은 백성이여, 복되도다 여호와를 그의 하나님으로 삼은 백성이여.",
     "words": [
       {
         "g": "אַשְׁרֵי"

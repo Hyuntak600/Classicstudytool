@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   {
     "ref": "시편 46:1",
-    "trans": "",
+    "trans": "지휘자에게, 고라의 아들들의 것, 알라못(알 알라모트)에 맞추어, 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:2",
-    "trans": "",
+    "trans": "하나님은 우리의 피난처와 힘이시니, 고난들 속에서 크게 발견되는 도움이시다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:3",
-    "trans": "",
+    "trans": "그러므로 우리가 두려워하지 않으리니, 땅이 바뀌고 산들이 바다들의 한가운데로 흔들려 들어갈지라도,",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:4",
-    "trans": "",
+    "trans": "그것의 물들이 울부짖고 거품을 내며, 산들이 그것의 위엄(가아와토)으로 떨지라도. 셀라",
     "words": [
       {
         "g": "יֶהֱמוּ"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:5",
-    "trans": "",
+    "trans": "강, 그것의 시내들이 하나님의 성읍을 기쁘게 하니, 지극히 높으신 이(엘욘)의 거처들의 거룩한 곳이다.",
     "words": [
       {
         "g": "נָהָר"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:6",
-    "trans": "",
+    "trans": "하나님께서 그것의 가운데 계시니 그것이 흔들리지 않으리라. 하나님께서 아침이 돌아올 때에(리프노트 보케르) 그것을 도우시리라.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:7",
-    "trans": "",
+    "trans": "민족들이 소동하고 왕국들이 흔들리니, 그가 그의 소리를 내시매 땅이 녹는다.",
     "words": [
       {
         "g": "הָמוּ"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:8",
-    "trans": "",
+    "trans": "만군의 여호와께서 우리와 함께 계시니, 야곱의 하나님은 우리의 높은 피난처(미스갑)시다. 셀라",
     "words": [
       {
         "g": "יְהוָה"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:9",
-    "trans": "",
+    "trans": "가서 여호와의 행하신 일들을 보라, 그가 땅에 황폐함들(샴모트)을 두셨으니,",
     "words": [
       {
         "g": "לְכוּ־חֲזוּ"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:10",
-    "trans": "",
+    "trans": "땅의 끝까지 전쟁들을 그치게 하시고, 활을 꺾으시고 창을 자르시며, 수레들(아갈로트)을 불로 태우신다.",
     "words": [
       {
         "g": "מַשְׁבִּית"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:11",
-    "trans": "",
+    "trans": "\"그치라(하르푸), 그리고 내가 하나님인 줄 알라. 내가 민족들 가운데서 높아지고, 땅에서 높아지리라.\"",
     "words": [
       {
         "g": "הַרְפּוּ"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms46'] = [
   },
   {
     "ref": "시편 46:12",
-    "trans": "",
+    "trans": "만군의 여호와께서 우리와 함께 계시니, 야곱의 하나님은 우리의 높은 피난처시다. 셀라",
     "words": [
       {
         "g": "יְהוָה"

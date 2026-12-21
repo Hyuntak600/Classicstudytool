@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   {
     "ref": "시편 71:1",
-    "trans": "",
+    "trans": "당신에게, 여호와여, 내가 피하였으니, 내가 영원히 부끄러워하지 않게 하소서.",
     "words": [
       {
         "g": "בְּךָ־יְהוָה"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:2",
-    "trans": "",
+    "trans": "당신의 의로 나를 건지시고 나를 구하소서. 당신의 귀를 나에게 기울이시고 나를 구원하소서.",
     "words": [
       {
         "g": "בְּצִדְקָתְךָ"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:3",
-    "trans": "",
+    "trans": "나에게 거처의 반석(추르 마온)이 되시어 항상 내가 들어가게 하소서. 당신께서 나를 구원하라 명령하셨으니, 당신은 나의 바위와 나의 요새이시기 때문입니다.",
     "words": [
       {
         "g": "הֱיֵה"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:4",
-    "trans": "",
+    "trans": "나의 하나님이여, 악인의 손에서, 불의하고 잔혹한 자(메아웰 웨호메츠)의 손바닥에서 나를 구하소서.",
     "words": [
       {
         "g": "אֱלֹהַי"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:5",
-    "trans": "",
+    "trans": "당신은 나의 소망(티크와티)이시기 때문입니다, 주 여호와여, 나의 젊을 때부터 나의 의지할 것(미브타히)이십니다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:6",
-    "trans": "",
+    "trans": "당신 위에 내가 배에서부터 기대었으니(니스마크티), 내 어머니의 창자에서 나를 끊어 내신 이(고지), 당신이십니다. 당신 안에 나의 찬양이 항상 있습니다.",
     "words": [
       {
         "g": "עָלֶיךָ"
@@ -177,7 +177,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:7",
-    "trans": "",
+    "trans": "내가 많은 자들에게 놀라운 징조(모페트)처럼 되었으나, 당신은 나의 힘의 피난처이십니다.",
     "words": [
       {
         "g": "כְּמוֹפֵת"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:8",
-    "trans": "",
+    "trans": "나의 입이 당신의 찬양으로, 온종일 당신의 영광(티프아르테카)으로 가득하리이다.",
     "words": [
       {
         "g": "יִמָּלֵא"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:9",
-    "trans": "",
+    "trans": "늙을 때에 나를 던져 버리지 마시고, 나의 힘이 다할 때에 나를 버리지 마소서.",
     "words": [
       {
         "g": "אַל־תַּשְׁלִיכֵנִי"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:10",
-    "trans": "",
+    "trans": "나의 원수들이 나에게 말하고, 나의 영혼을 지키는 자들이 함께 모의하기 때문입니다,",
     "words": [
       {
         "g": "כִּי־אָמְרוּ"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:11",
-    "trans": "",
+    "trans": "말하기를 \"하나님께서 그를 버리셨으니, 쫓아가 그를 잡으라, 건질 자가 없다\" 합니다.",
     "words": [
       {
         "g": "לֵאמֹר"
@@ -302,7 +302,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:12",
-    "trans": "",
+    "trans": "하나님이여, 나에게서 멀리하지 마소서. 나의 하나님이여, 나를 도우러 서두르소서.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:13",
-    "trans": "",
+    "trans": "나의 영혼을 대적하는 자들(소테네 나프쉬)이 부끄러워하고 다하게 하소서. 나의 악을 구하는 자들이 모욕과 욕을 입게 하소서.",
     "words": [
       {
         "g": "יֵבֹשׁוּ"
@@ -361,7 +361,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:14",
-    "trans": "",
+    "trans": "그러나 나는 항상 기다리고(아야헬), 당신의 모든 찬양 위에 더하리이다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -383,7 +383,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:15",
-    "trans": "",
+    "trans": "나의 입이 당신의 의를, 온종일 당신의 구원을 이야기하리니, 내가 그 수들(세포로트)을 알지 못하기 때문입니다.",
     "words": [
       {
         "g": "פִּי"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:16",
-    "trans": "",
+    "trans": "내가 주 여호와의 용맹들(게부로트)과 함께 들어가, 당신의 의, 당신의 것만을 기억하게 하리이다.",
     "words": [
       {
         "g": "אָבוֹא"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:17",
-    "trans": "",
+    "trans": "하나님이여, 당신께서 나의 젊을 때부터 나를 가르치셨고, 지금까지 내가 당신의 놀라운 일들을 알립니다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:18",
-    "trans": "",
+    "trans": "그리고 또한 늙고 머리가 셀 때까지, 하나님이여, 나를 버리지 마소서, 내가 당신의 팔을 세대에게, 오는 모든 자에게 당신의 용맹을 알릴 때까지.",
     "words": [
       {
         "g": "וְגַם"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:19",
-    "trans": "",
+    "trans": "그리고 당신의 의, 하나님이여, 높은 곳까지 (이르니), 큰 일들을 행하신 이여, 하나님이여, 누가 당신과 같습니까?",
     "words": [
       {
         "g": "וְצִדְקָתְךָ"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:20",
-    "trans": "",
+    "trans": "많은 고난과 악을 나에게 보이신(케티브: 우리에게) 당신께서 다시 나를 살리시고, 땅의 깊음들에서 다시 나를 끌어올리시리이다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:21",
-    "trans": "",
+    "trans": "당신께서 나의 크기(게둘라티)를 많게 하시고, 돌이키시어 나를 위로하시리이다.",
     "words": [
       {
         "g": "תֶּרֶב"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:22",
-    "trans": "",
+    "trans": "나도 비파(네벨)로 당신을, 당신의 진실을 찬양하리이다, 나의 하나님이여. 수금으로 당신을 노래하리이다, 이스라엘의 거룩한 이여.",
     "words": [
       {
         "g": "גַּם־אֲנִי"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:23",
-    "trans": "",
+    "trans": "내가 당신을 노래할 때에 나의 입술이 환호하리니, 당신께서 구속하신(파디타) 나의 영혼도 (환호하리이다).",
     "words": [
       {
         "g": "תְּרַנֵּנָּה"
@@ -662,7 +662,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms71'] = [
   },
   {
     "ref": "시편 71:24",
-    "trans": "",
+    "trans": "또한 나의 혀가 온종일 당신의 의를 읊조리리니(테흐게), 나의 악을 구하는 자들이 부끄러워하고 낯이 붉어졌기 때문입니다.",
     "words": [
       {
         "g": "גַּם־לְשׁוֹנִי"

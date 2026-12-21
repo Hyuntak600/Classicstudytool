@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   {
     "ref": "민수기 2:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세와 아론에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들은 각 사람이 그의 기 곁에, 그들 조상의 집의 표지들(오토트)과 함께 진을 치라. 회막 둘레에 마주하여 그들이 진을 치라.",
     "words": [
       {
         "g": "אִישׁ"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:3",
-    "trans": "",
+    "trans": "그리고 앞쪽, 해 돋는 쪽에 진을 치는 자들은 그들의 군대들대로 유다 진영의 기이다. 그리고 유다의 아들들의 족장은 암미나답의 아들 나손이다.",
     "words": [
       {
         "g": "וְהַחֹנִים"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:4",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그들 중 계수된 자들은 칠만 사천육백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:5",
-    "trans": "",
+    "trans": "그리고 그의 곁에 진을 치는 자들은 잇사갈 지파이다. 그리고 잇사갈의 아들들의 족장은 수알의 아들 느다넬이다.",
     "words": [
       {
         "g": "וְהַחֹנִים"
@@ -173,7 +173,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:6",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그의 계수된 자들은 오만 사천사백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -201,7 +201,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:7",
-    "trans": "",
+    "trans": "스불론 지파, 그리고 스불론의 아들들의 족장은 헬론의 아들 엘리압이다.",
     "words": [
       {
         "g": "מַטֵּה"
@@ -229,7 +229,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:8",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그의 계수된 자들은 오만 칠천사백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:9",
-    "trans": "",
+    "trans": "유다 진영에 계수된 모든 자들은 그들의 군대들대로 십만 팔만 육천사백이다. 첫째로 그들이 떠나리라.",
     "words": [
       {
         "g": "כָּל־הַפְּקֻדִים"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:10",
-    "trans": "",
+    "trans": "르우벤 진영의 기는 그들의 군대들대로 남쪽(테마나)에 있다. 그리고 르우벤의 아들들의 족장은 스데울의 아들 엘리술이다.",
     "words": [
       {
         "g": "דֶּגֶל"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:11",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그의 계수된 자들은 사만 육천오백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:12",
-    "trans": "",
+    "trans": "그리고 그의 곁에 진을 치는 자들은 시므온 지파이다. 그리고 시므온의 아들들의 족장은 수리삿대의 아들 슬루미엘이다.",
     "words": [
       {
         "g": "וְהַחוֹנִם"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:13",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그들 중 계수된 자들은 오만 구천삼백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -427,7 +427,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:14",
-    "trans": "",
+    "trans": "그리고 갓 지파, 그리고 갓의 아들들의 족장은 르우엘의 아들 엘리아삽이다.",
     "words": [
       {
         "g": "וְמַטֵּה"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:15",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그들 중 계수된 자들은 사만 오천육백오십이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:16",
-    "trans": "",
+    "trans": "르우벤 진영에 계수된 모든 자들은 그들의 군대들대로 십만 오만 일천사백오십이다. 그리고 둘째로 그들이 떠나리라.",
     "words": [
       {
         "g": "כָּל־הַפְּקֻדִים"
@@ -532,7 +532,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:17",
-    "trans": "",
+    "trans": "그리고 회막, 레위인들의 진영이 진영들 가운데서 떠나리라. 그들이 진을 친 대로 그렇게 그들이 떠나리라, 각 사람이 그의 자리(손) 곁에서 그들의 기들대로.",
     "words": [
       {
         "g": "וְנָסַע"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:18",
-    "trans": "",
+    "trans": "에브라임 진영의 기는 그들의 군대들대로 바다 쪽(서쪽)에 있다. 그리고 에브라임의 아들들의 족장은 암미훗의 아들 엘리사마이다.",
     "words": [
       {
         "g": "דֶּגֶל"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:19",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그들 중 계수된 자들은 사만 오백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -640,7 +640,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:20",
-    "trans": "",
+    "trans": "그리고 그의 곁에는 므낫세 지파이다. 그리고 므낫세의 아들들의 족장은 브다술의 아들 가말리엘이다.",
     "words": [
       {
         "g": "וְעָלָיו"
@@ -671,7 +671,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:21",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그들 중 계수된 자들은 삼만 이천이백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -696,7 +696,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:22",
-    "trans": "",
+    "trans": "그리고 베냐민 지파, 그리고 베냐민의 아들들의 족장은 기드오니의 아들 아비단이다.",
     "words": [
       {
         "g": "וּמַטֵּה"
@@ -724,7 +724,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:23",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그들 중 계수된 자들은 삼만 오천사백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -752,7 +752,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:24",
-    "trans": "",
+    "trans": "에브라임 진영에 계수된 모든 자들은 그들의 군대들대로 십만 팔천일백이다. 그리고 셋째로 그들이 떠나리라.",
     "words": [
       {
         "g": "כָּל־הַפְּקֻדִים"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:25",
-    "trans": "",
+    "trans": "단 진영의 기는 그들의 군대들대로 북쪽에 있다. 그리고 단의 아들들의 족장은 암미삿대의 아들 아히에셀이다.",
     "words": [
       {
         "g": "דֶּגֶל"
@@ -826,7 +826,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:26",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그들 중 계수된 자들은 육만 이천칠백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -854,7 +854,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:27",
-    "trans": "",
+    "trans": "그리고 그의 곁에 진을 치는 자들은 아셀 지파이다. 그리고 아셀의 아들들의 족장은 오그란의 아들 바기엘이다.",
     "words": [
       {
         "g": "וְהַחֹנִים"
@@ -888,7 +888,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:28",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그들 중 계수된 자들은 사만 일천오백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -916,7 +916,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:29",
-    "trans": "",
+    "trans": "그리고 납달리 지파, 그리고 납달리의 아들들의 족장은 에난의 아들 아히라이다.",
     "words": [
       {
         "g": "וּמַטֵּה"
@@ -944,7 +944,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:30",
-    "trans": "",
+    "trans": "그리고 그의 군대, 그들 중 계수된 자들은 오만 삼천사백이다.",
     "words": [
       {
         "g": "וּצְבָאוֹ"
@@ -972,7 +972,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:31",
-    "trans": "",
+    "trans": "단 진영에 계수된 모든 자들은 십만 오만 칠천육백이다. 마지막으로 그들이 그들의 기들대로 떠나리라.\"",
     "words": [
       {
         "g": "כָּל־הַפְּקֻדִים"
@@ -1018,7 +1018,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:32",
-    "trans": "",
+    "trans": "이들이 이스라엘의 아들들 중 그들 조상의 집대로 계수된 자들이다. 진영들의 모든 계수된 자들은 그들의 군대들대로 육십만 삼천오백오십이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1070,7 +1070,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:33",
-    "trans": "",
+    "trans": "그러나 레위인들은 여호와께서 모세에게 명령하신 대로 이스라엘의 아들들 가운데서 계수되지 않았다",
     "words": [
       {
         "g": "וְהַלְוִיִּם"
@@ -1107,7 +1107,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers2'] = [
   },
   {
     "ref": "민수기 2:34",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 여호와께서 모세에게 명령하신 모든 것대로 행하였다. 그렇게 그들이 그들의 기들대로 진을 쳤고, 그렇게 그들이 떠났다, 각 사람이 그의 가족들대로, 그의 조상들의 집 곁에서",
     "words": [
       {
         "g": "וַיַּעֲשׂוּ"

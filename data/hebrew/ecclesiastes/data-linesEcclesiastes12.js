@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   {
     "ref": "전도서 12:1",
-    "trans": "",
+    "trans": "그리고 너의 젊은 날들에 너의 창조자(보레에카)를 기억하라, 악한 날들이 오기 전에, 그리고 \"나에게 그것들에 기쁨(헤페츠)이 없다\" 네가 말할 해들이 이르기 전에,",
     "words": [
       {
         "g": "וּזְכֹר"
@@ -58,7 +58,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:2",
-    "trans": "",
+    "trans": "해와 빛과 달과 별들이 어두워지기 전에, 그리고 비 후에 구름이 돌아오기 전에,",
     "words": [
       {
         "g": "עַד"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:3",
-    "trans": "",
+    "trans": "집을 지키는 자들이 떨고, 힘센 사람들이 굽으며, 맷돌 가는 여자들이 적어서 그치고, 창문들로 보는 여자들이 어두워지는 날에,",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:4",
-    "trans": "",
+    "trans": "그리고 거리로 (난) 문들이 닫히고, 맷돌 소리가 낮아지며, 새의 소리에 일어나고, 노래의 딸들(베노트 하쉬르)이 모두 낮아질 때에,",
     "words": [
       {
         "g": "וְסֻגְּרוּ"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:5",
-    "trans": "",
+    "trans": "또한 그들이 높은 곳을 두려워하고, 길에서 두려움들(하트하티림)이 있으며, 아몬드 나무가 꽃피고, 메뚜기가 짐이 되며(위스탑발), 욕망(아비요나)이 깨질 때에, 사람이 그의 영원한 집(베트 올라모)으로 가고, 애도하는 자들이 거리에서 두를 때에,",
     "words": [
       {
         "g": "גַּם"
@@ -251,7 +251,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:6",
-    "trans": "",
+    "trans": "은 줄이 끊어지고(케레: 예라헤크), 금 그릇(굴라트 하자하브)이 부서지며, 항아리가 샘 곁에서 깨어지고, 바퀴가 우물에서 부서지기 전에,",
     "words": [
       {
         "g": "עַד"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:7",
-    "trans": "",
+    "trans": "그리고 티끌은 그것이 있던 대로 땅으로 돌아가고, 숨(루아흐)은 그것을 주신 하나님께로 돌아가기 전에.",
     "words": [
       {
         "g": "וְיָשֹׁב"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:8",
-    "trans": "",
+    "trans": "헛되고 헛되다(하벨 하발림), 전도자(학코헬레트)가 말하였다, 모든 것이 헛되다.",
     "words": [
       {
         "g": "הֲבֵל"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:9",
-    "trans": "",
+    "trans": "그리고 전도자가 지혜로웠을 뿐 아니라, 또한 백성에게 지식을 가르쳤고, 숙고하고(이젠) 살피며 많은 잠언들을 바르게 정리하였다(틱켄).",
     "words": [
       {
         "g": "וְיֹתֵר"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:10",
-    "trans": "",
+    "trans": "전도자가 기쁨의 말들(디브레 헤페츠)을 찾으려 하였고, 곧게 기록된 것, 진실의 말들을 (찾으려 하였다).",
     "words": [
       {
         "g": "בִּקֵּשׁ"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:11",
-    "trans": "",
+    "trans": "지혜로운 자들의 말들은 소 모는 막대기들(다르보노트) 같고, 모음들의 주인들(바알레 아숩포트)은 박힌 못들 같으니, 한 목자에게서 주어졌다.",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:12",
-    "trans": "",
+    "trans": "그리고 이것들보다 더하여, 나의 아들아, 경계함을 받으라. 많은 책들을 만드는 것은 끝이 없고, 많이 공부하는 것(라하그)은 육체의 지침이다.",
     "words": [
       {
         "g": "וְיֹתֵר"
@@ -516,7 +516,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:13",
-    "trans": "",
+    "trans": "일의 끝, 모든 것이 들렸으니, 하나님을 경외하고 그의 명령들을 지키라, 이것이 모든 사람(콜 하아담)이기 때문이다.",
     "words": [
       {
         "g": "סוֹף"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes12'] = [
   },
   {
     "ref": "전도서 12:14",
-    "trans": "",
+    "trans": "하나님께서 모든 행위를, 모든 숨겨진 것에 대하여, 좋은 것이든 악한 것이든 재판으로 데려가시기 때문이다.",
     "words": [
       {
         "g": "כִּי"

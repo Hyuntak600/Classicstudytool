@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms61'] = [
   {
     "ref": "시편 61:1",
-    "trans": "",
+    "trans": "지휘자에게, 현악기에 맞추어(알 네기나트), 다윗의 것.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms61'] = [
   },
   {
     "ref": "시편 61:2",
-    "trans": "",
+    "trans": "들으소서, 하나님이여, 나의 부르짖음(린나티)을. 나의 기도에 주의하소서.",
     "words": [
       {
         "g": "שִׁמְעָה"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms61'] = [
   },
   {
     "ref": "시편 61:3",
-    "trans": "",
+    "trans": "땅의 끝에서 내가 당신께 부르나니, 나의 마음이 약해질(바아토프) 때에, 나보다 높은 바위 위로 나를 인도하소서.",
     "words": [
       {
         "g": "מִקְצֵה"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms61'] = [
   },
   {
     "ref": "시편 61:4",
-    "trans": "",
+    "trans": "당신은 나에게 피난처, 원수 앞에서 힘의 망대(믹달 오즈)가 되셨기 때문입니다.",
     "words": [
       {
         "g": "כִּי־הָיִיתָ"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms61'] = [
   },
   {
     "ref": "시편 61:5",
-    "trans": "",
+    "trans": "내가 당신의 장막에 영원히 머물며, 당신의 날개들의 숨는 곳(세테르)에 피하리이다. 셀라",
     "words": [
       {
         "g": "אָגוּרָה"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms61'] = [
   },
   {
     "ref": "시편 61:6",
-    "trans": "",
+    "trans": "당신, 하나님이여, 나의 서원들을 들으셨고, 당신의 이름을 경외하는 자들의 상속을 주셨기 때문입니다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms61'] = [
   },
   {
     "ref": "시편 61:7",
-    "trans": "",
+    "trans": "왕의 날들 위에 날들을 더하소서. 그의 해들이 대대로 (이르게) 하소서.",
     "words": [
       {
         "g": "יָמִים"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms61'] = [
   },
   {
     "ref": "시편 61:8",
-    "trans": "",
+    "trans": "그가 하나님 앞에서 영원히 앉으리니, 인애와 진실을 정하여(만) 그를 지키게 하소서.",
     "words": [
       {
         "g": "יֵשֵׁב"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms61'] = [
   },
   {
     "ref": "시편 61:9",
-    "trans": "",
+    "trans": "그리하여 내가 당신의 이름을 영원히 노래하며, 날마다 나의 서원들을 갚으리이다.",
     "words": [
       {
         "g": "כֵּן"

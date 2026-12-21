@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   {
     "ref": "시편 59:1",
-    "trans": "",
+    "trans": "지휘자에게, 멸하지 말라, 다윗의 믹담, 사울이 보내어 그들이 그를 죽이려고 집을 지켰을 때에.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:2",
-    "trans": "",
+    "trans": "나를 나의 원수들에게서 건지소서, 나의 하나님이여. 나를 거슬러 일어나는 자들에게서 나를 높이 두소서(테삭게베니).",
     "words": [
       {
         "g": "הַצִּילֵנִי"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:3",
-    "trans": "",
+    "trans": "악(아웬)을 행하는 자들에게서 나를 건지시고, 피의 사람들에게서 나를 구원하소서.",
     "words": [
       {
         "g": "הַצִּילֵנִי"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:4",
-    "trans": "",
+    "trans": "보소서, 그들이 나의 영혼(나프쉬)을 엿보았고, 강한 자들이 나를 향하여 모였습니다. 나의 허물 때문도 아니고, 나의 죄 때문도 아닙니다, 여호와여.",
     "words": [
       {
         "g": "כִּי"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:5",
-    "trans": "",
+    "trans": "죄악(아온)도 없는데 그들이 달려와 준비합니다. 깨어 나를 맞으러 오소서, 그리고 보소서.",
     "words": [
       {
         "g": "בְּלִי־עָוֺן"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:6",
-    "trans": "",
+    "trans": "그리고 당신, 여호와 만군의 하나님, 이스라엘의 하나님이여, 깨어 모든 민족들을 찾아오소서(벌하소서). 악(아웬)을 행하는 모든 배신자들(보그데)을 불쌍히 여기지 마소서. 셀라",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -189,7 +189,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:7",
-    "trans": "",
+    "trans": "그들이 저녁에 돌아와 개처럼 울부짖으며(예헤무) 성읍을 둡니다.",
     "words": [
       {
         "g": "יָשׁוּבוּ"
@@ -214,7 +214,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:8",
-    "trans": "",
+    "trans": "보소서, 그들이 그들의 입으로 쏟아 내니, 칼들이 그들의 입술에 있습니다. \"누가 듣겠느냐?\"",
     "words": [
       {
         "g": "הִנֵּה"
@@ -242,7 +242,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:9",
-    "trans": "",
+    "trans": "그러나 당신, 여호와여, 그들을 비웃으시고, 모든 민족들을 조롱하십니다.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:10",
-    "trans": "",
+    "trans": "그의 힘(우조)이여, 당신을 내가 지키리이다(에쉬모라). 하나님은 나의 높은 피난처(미스갑)이시기 때문입니다.",
     "words": [
       {
         "g": "עֻזּוֹ"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:11",
-    "trans": "",
+    "trans": "나의 하나님, 그의 인애(헤세드)가 나를 맞으시리니(예캇데메니), 하나님께서 나를 지켜보는 자들 위에서 내가 보게 하시리라.",
     "words": [
       {
         "g": "אֱלֹהֵי"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:12",
-    "trans": "",
+    "trans": "그들을 죽이지 마소서, 나의 백성이 잊지 않도록. 당신의 힘(헤일)으로 그들을 떠돌게 하시고 그들을 낮추소서, 우리의 방패이신 주(아도나이)여.",
     "words": [
       {
         "g": "אַל־תַּהַרְגֵם"
@@ -342,7 +342,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:13",
-    "trans": "",
+    "trans": "그들의 입의 죄, 그들의 입술의 말, 그들이 그들의 교만(게온)에 잡히게 하소서. 그들이 이야기하는 저주와 거짓 때문에.",
     "words": [
       {
         "g": "חַטַּאת־פִּימוֹ"
@@ -370,7 +370,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:14",
-    "trans": "",
+    "trans": "분노로 끝내소서, 끝내소서, 그들이 없도록. 하나님께서 야곱 안에서, 땅의 끝들까지 다스리시는 줄 그들이 알게 하소서. 셀라",
     "words": [
       {
         "g": "כַּלֵּה"
@@ -410,7 +410,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:15",
-    "trans": "",
+    "trans": "그리고 그들이 저녁에 돌아와 개처럼 울부짖으며 성읍을 둡니다.",
     "words": [
       {
         "g": "וְיָשׁוּבוּ"
@@ -435,7 +435,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:16",
-    "trans": "",
+    "trans": "그들, 그들이 먹을 것을 찾아 헤매고(예니운), 배부르지 못하면 밤을 지냅니다.",
     "words": [
       {
         "g": "הֵמָּה"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:17",
-    "trans": "",
+    "trans": "그러나 나는 당신의 힘을 노래하고, 아침에 당신의 인애를 환호하리이다. 당신께서 나에게 높은 피난처가 되셨고, 나의 고난의 날에 피할 곳(마노스)이 되셨기 때문입니다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms59'] = [
   },
   {
     "ref": "시편 59:18",
-    "trans": "",
+    "trans": "나의 힘이여, 당신께 내가 노래하리이다. 하나님은 나의 높은 피난처, 나의 인애의 하나님이시기 때문입니다.",
     "words": [
       {
         "g": "עֻזִּי"

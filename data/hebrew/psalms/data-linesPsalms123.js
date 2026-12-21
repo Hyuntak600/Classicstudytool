@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms123'] = [
   {
     "ref": "시편 123:1",
-    "trans": "",
+    "trans": "올라감의 노래. 당신을 향하여 내가 나의 눈을 드니, 하늘에 앉으신 이여.",
     "words": [
       {
         "g": "שִׁיר"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms123'] = [
   },
   {
     "ref": "시편 123:2",
-    "trans": "",
+    "trans": "보라, 종들의 눈이 그들의 주인들의 손을 향하듯이, 여종의 눈이 그녀의 여주인의 손을 향하듯이, 그렇게 우리의 눈이 여호와 우리 하나님을 향하니, 그가 우리를 불쌍히 여기실 때까지이다.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms123'] = [
   },
   {
     "ref": "시편 123:3",
-    "trans": "",
+    "trans": "우리를 불쌍히 여기소서, 여호와여, 우리를 불쌍히 여기소서, 우리가 멸시로 크게 배불렀기 때문입니다.",
     "words": [
       {
         "g": "חָנֵּנוּ"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms123'] = [
   },
   {
     "ref": "시편 123:4",
-    "trans": "",
+    "trans": "우리의 영혼이 평안한 자들(하샤아난님)의 조롱으로, 교만한 자들(게에욘님)의 멸시로 크게 배불렀습니다.",
     "words": [
       {
         "g": "רַבַּת"

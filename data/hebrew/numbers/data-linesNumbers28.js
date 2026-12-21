@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   {
     "ref": "민수기 28:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 명령하고 그들에게 말하라. '나의 예물, 나의 빵을 나의 화제들로, 나의 쉬게 하는 향기를 너희는 그것의 정한 때에 나에게 가까이 드리도록 지키라.'",
     "words": [
       {
         "g": "צַו"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:3",
-    "trans": "",
+    "trans": "그리고 너는 그들에게 말하라. '이것이 너희가 여호와께 가까이 드릴 화제이다. 일 년 된 흠 없는 어린 숫양 둘을 날마다 늘 드리는 번제(올라트 타미드)로 (드리라).'",
     "words": [
       {
         "g": "וְאָמַרְתָּ"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:4",
-    "trans": "",
+    "trans": "어린 숫양 하나는 너는 아침에 드리고(행하고), 둘째 어린 숫양은 너는 두 저녁 사이에 드리라.",
     "words": [
       {
         "g": "אֶת־הַכֶּבֶשׂ"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:5",
-    "trans": "",
+    "trans": "그리고 에바 십분의 일의 고운 가루를 소제로, 찧어 낸 기름 힌의 사분의 일에 섞어 (드리라).",
     "words": [
       {
         "g": "וַעֲשִׂירִית"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:6",
-    "trans": "",
+    "trans": "이것은 시내 산에서 드려진(행해진) 늘 드리는 번제이니, 여호와께 쉬게 하는 향기, 화제이다.",
     "words": [
       {
         "g": "עֹלַת"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:7",
-    "trans": "",
+    "trans": "그리고 그것의 전제는 어린 숫양 하나에 힌의 사분의 일이니, 거룩한 곳에서 여호와께 독주(셰카르)의 전제를 부으라.",
     "words": [
       {
         "g": "וְנִסְכּוֹ"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:8",
-    "trans": "",
+    "trans": "그리고 둘째 어린 숫양은 너는 두 저녁 사이에 드리라. 아침의 소제처럼, 그리고 그것의 전제처럼 너는 드리라, 여호와께 쉬게 하는 향기의 화제로.",
     "words": [
       {
         "g": "וְאֵת"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:9",
-    "trans": "",
+    "trans": "그리고 안식일 날에는 일 년 된 흠 없는 어린 숫양 둘과 기름 섞인 고운 가루 십분의 이 (에바)의 소제와 그것의 전제를 (드리라).",
     "words": [
       {
         "g": "וּבְיוֹם"
@@ -354,7 +354,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:10",
-    "trans": "",
+    "trans": "이것은 그 안식일마다의 안식일의 번제이니, 늘 드리는 번제와 그것의 전제 외에 (드리라).",
     "words": [
       {
         "g": "עֹלַת"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:11",
-    "trans": "",
+    "trans": "그리고 너희 달들의 머리들(초하루들)에는 너희는 여호와께 번제를 가까이 드리라. 소 떼의 아들들인 수송아지 둘과 숫양 하나와 일 년 된 흠 없는 어린 숫양 일곱이다.",
     "words": [
       {
         "g": "וּבְרָאשֵׁי"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:12",
-    "trans": "",
+    "trans": "그리고 수송아지 하나에는 기름 섞인 고운 가루 십분의 삼 (에바)의 소제를, 숫양 하나에는 기름 섞인 고운 가루 십분의 이의 소제를,",
     "words": [
       {
         "g": "וּשְׁלֹשָׁה"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:13",
-    "trans": "",
+    "trans": "그리고 어린 숫양 하나에는 기름 섞인 고운 가루 십분의 일, 십분의 일의 소제를 (드리라). 번제, 쉬게 하는 향기, 여호와께 화제이다.",
     "words": [
       {
         "g": "וְעִשָּׂרֹן"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:14",
-    "trans": "",
+    "trans": "그리고 그것들의 전제는 수송아지에는 포도주 힌의 절반, 숫양에는 힌의 삼분의 일, 어린 숫양에는 힌의 사분의 일이 되리라. 이것은 해의 달들대로 달마다(그의 달에) 드리는 달의 번제이다.",
     "words": [
       {
         "g": "וְנִסְכֵּיהֶם"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:15",
-    "trans": "",
+    "trans": "그리고 염소들의 숫염소 하나를 여호와께 속죄제로 (드리라). 늘 드리는 번제 외에 그것과 그것의 전제를 드려지리라.",
     "words": [
       {
         "g": "וּשְׂעִיר"
@@ -624,7 +624,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:16",
-    "trans": "",
+    "trans": "그리고 첫째 달, 그 달의 열넷째 날에 여호와께 유월절이다.",
     "words": [
       {
         "g": "וּבַחֹדֶשׁ"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:17",
-    "trans": "",
+    "trans": "그리고 이 달의 열다섯째 날에 절기이다. 칠 일 동안 무교병들이 먹혀지리라.",
     "words": [
       {
         "g": "וּבַחֲמִשָּׁה"
@@ -692,7 +692,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:18",
-    "trans": "",
+    "trans": "첫째 날에 거룩한 소집이니, 어떤 섬김의 일도 너희는 하지 말라.",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -720,7 +720,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:19",
-    "trans": "",
+    "trans": "그리고 너희는 화제, 여호와께 번제를 가까이 드리라. 소 떼의 아들들인 수송아지 둘과 숫양 하나와 일 년 된 어린 숫양 일곱이니, 그것들은 너희에게 흠 없는 것들이 되리라.",
     "words": [
       {
         "g": "וְהִקְרַבְתֶּם"
@@ -775,7 +775,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:20",
-    "trans": "",
+    "trans": "그리고 그것들의 소제는 기름 섞인 고운 가루이니, 수송아지에는 십분의 삼, 숫양에는 십분의 이를 너희는 드리라.",
     "words": [
       {
         "g": "וּמִנְחָתָם"
@@ -815,7 +815,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:21",
-    "trans": "",
+    "trans": "십분의 일, 십분의 일을 너는 어린 숫양 하나에, 일곱 어린 숫양에 (각각) 드리라.",
     "words": [
       {
         "g": "עִשָּׂרוֹן"
@@ -843,7 +843,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:22",
-    "trans": "",
+    "trans": "그리고 속죄제의 숫염소 하나를 너희를 위하여 속죄하려고 (드리라).",
     "words": [
       {
         "g": "וּשְׂעִיר"
@@ -865,7 +865,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:23",
-    "trans": "",
+    "trans": "늘 드리는 번제를 위한 아침의 번제 외에 너희는 이것들을 드리라.",
     "words": [
       {
         "g": "מִלְּבַד"
@@ -896,7 +896,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:24",
-    "trans": "",
+    "trans": "이것들처럼 너희는 칠 일 동안 날마다 화제의 빵, 여호와께 쉬게 하는 향기를 드리라. 늘 드리는 번제 외에 그것이 드려지리라, 그리고 그것의 전제도.",
     "words": [
       {
         "g": "כָּאֵלֶּה"
@@ -942,7 +942,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:25",
-    "trans": "",
+    "trans": "그리고 일곱째 날에 너희에게 거룩한 소집이 있으리라. 어떤 섬김의 일도 너희는 하지 말라.",
     "words": [
       {
         "g": "וּבַיּוֹם"
@@ -976,7 +976,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:26",
-    "trans": "",
+    "trans": "그리고 첫 열매들의 날, 너희가 너희의 칠칠절(샤부오트)에 새 소제를 여호와께 가까이 드릴 때에, 너희에게 거룩한 소집이 있으리라. 어떤 섬김의 일도 너희는 하지 말라.",
     "words": [
       {
         "g": "וּבְיוֹם"
@@ -1025,7 +1025,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:27",
-    "trans": "",
+    "trans": "그리고 너희는 여호와께 쉬게 하는 향기로 번제를 가까이 드리라. 소 떼의 아들들인 수송아지 둘, 숫양 하나, 일 년 된 어린 숫양 일곱이다.",
     "words": [
       {
         "g": "וְהִקְרַבְתֶּם"
@@ -1074,7 +1074,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:28",
-    "trans": "",
+    "trans": "그리고 그것들의 소제는 기름 섞인 고운 가루이니, 수송아지 하나에 십분의 삼, 숫양 하나에 십분의 이,",
     "words": [
       {
         "g": "וּמִנְחָתָם"
@@ -1117,7 +1117,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:29",
-    "trans": "",
+    "trans": "어린 숫양 하나에 십분의 일, 십분의 일을, 일곱 어린 숫양에 (각각 드리라).",
     "words": [
       {
         "g": "עִשָּׂרוֹן"
@@ -1142,7 +1142,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:30",
-    "trans": "",
+    "trans": "염소들의 숫염소 하나를 너희를 위하여 속죄하려고 (드리라).",
     "words": [
       {
         "g": "שְׂעִיר"
@@ -1164,7 +1164,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers28'] = [
   },
   {
     "ref": "민수기 28:31",
-    "trans": "",
+    "trans": "늘 드리는 번제와 그것의 소제 외에 너희는 (이것들을) 드리라. 그것들은 너희에게 흠 없는 것들이 되리라, 그리고 그것들의 전제들도.\"",
     "words": [
       {
         "g": "מִלְּבַד"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms114'] = [
   {
     "ref": "시편 114:1",
-    "trans": "",
+    "trans": "이스라엘이 이집트에서, 야곱의 집이 낯선 말을 하는 백성(암 로에즈)에게서 나갈 때에,",
     "words": [
       {
         "g": "בְּצֵאת"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms114'] = [
   },
   {
     "ref": "시편 114:2",
-    "trans": "",
+    "trans": "유다가 그의 성소가 되었고, 이스라엘이 그의 다스림(맘슐로타우)이 되었다.",
     "words": [
       {
         "g": "הָיְתָה"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms114'] = [
   },
   {
     "ref": "시편 114:3",
-    "trans": "",
+    "trans": "바다가 보고 달아났고, 요단이 뒤로 돌아갔다.",
     "words": [
       {
         "g": "הַיָּם"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms114'] = [
   },
   {
     "ref": "시편 114:4",
-    "trans": "",
+    "trans": "산들이 숫양들처럼 뛰고, 언덕들이 양 떼의 새끼들처럼 (뛰었다).",
     "words": [
       {
         "g": "הֶהָרִים"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms114'] = [
   },
   {
     "ref": "시편 114:5",
-    "trans": "",
+    "trans": "무엇이 너에게 (있느냐), 바다야, 네가 달아나다니? 요단아, 네가 뒤로 돌아가다니?",
     "words": [
       {
         "g": "מַה־לְּךָ"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms114'] = [
   },
   {
     "ref": "시편 114:6",
-    "trans": "",
+    "trans": "산들아, 너희가 숫양들처럼 뛰다니? 언덕들아, 양 떼의 새끼들처럼 (뛰다니)?",
     "words": [
       {
         "g": "הֶהָרִים"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms114'] = [
   },
   {
     "ref": "시편 114:7",
-    "trans": "",
+    "trans": "주(아돈) 앞에서 떨라(훌리), 땅아, 야곱의 하나님(엘로아흐) 앞에서,",
     "words": [
       {
         "g": "מִלִּפְנֵי"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms114'] = [
   },
   {
     "ref": "시편 114:8",
-    "trans": "",
+    "trans": "바위를 물웅덩이로, 굳은 돌(할라미쉬)을 물의 샘으로 바꾸시는 이 앞에서.",
     "words": [
       {
         "g": "הַהֹפְכִי"

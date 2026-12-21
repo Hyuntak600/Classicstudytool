@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   {
     "ref": "민수기 4:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세와 아론에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:2",
-    "trans": "",
+    "trans": "\"레위의 아들들 가운데서 고핫의 아들들의 머리(수)를 그들의 가족들대로, 그들 조상의 집대로 들라(세라).",
     "words": [
       {
         "g": "נָשֹׂא"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:3",
-    "trans": "",
+    "trans": "서른 살과 그 이상부터 쉰 살까지, 회막에서 일을 하려고 군대(차바, 복무)에 들어오는 모든 자이다.",
     "words": [
       {
         "g": "מִבֶּן"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:4",
-    "trans": "",
+    "trans": "이것이 회막에서 고핫의 아들들의 섬김이니, 거룩함들의 거룩함(지성물)이다.",
     "words": [
       {
         "g": "זֹאת"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:5",
-    "trans": "",
+    "trans": "그리고 진영이 떠날 때에 아론과 그의 아들들이 들어가서 가리는 휘장(파로케트 하마사크)을 내리고, 그것으로 증거의 궤를 덮으라.",
     "words": [
       {
         "g": "וּבָא"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:6",
-    "trans": "",
+    "trans": "그리고 그들은 그 위에 해달 가죽의 덮개를 두고, 그 위에 온통 청색인 천을 펴고, 그것의 채들을 꿰라(두라).",
     "words": [
       {
         "g": "וְנָתְנוּ"
@@ -222,7 +222,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:7",
-    "trans": "",
+    "trans": "그리고 얼굴(진설)의 상 위에 그들은 청색 천을 펴고, 그 위에 접시들과 숟가락들과 대접들과 전제의 잔들을 두라. 그리고 늘 있는 빵이 그 위에 있으리라.",
     "words": [
       {
         "g": "וְעַל"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:8",
-    "trans": "",
+    "trans": "그리고 그들은 그것들 위에 주홍 벌레(색)의 천을 펴고, 그것을 해달 가죽의 덮개로 덮고, 그것의 채들을 꿰라.",
     "words": [
       {
         "g": "וּפָרְשׂוּ"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:9",
-    "trans": "",
+    "trans": "그리고 그들은 청색 천을 취하여 빛의 등잔대와 그것의 등잔들과 그것의 집게들과 그것의 불똥 그릇들과 그들이 그것으로 섬기는 그것의 모든 기름 기구들을 덮으라.",
     "words": [
       {
         "g": "וְלָקְחוּ"
@@ -378,7 +378,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:10",
-    "trans": "",
+    "trans": "그리고 그들은 그것과 그것의 모든 기구들을 해달 가죽의 덮개 안에 넣고, 메는 틀 위에 두라.",
     "words": [
       {
         "g": "וְנָתְנוּ"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:11",
-    "trans": "",
+    "trans": "그리고 금 제단 위에 그들은 청색 천을 펴고, 그것을 해달 가죽의 덮개로 덮고, 그것의 채들을 꿰라.",
     "words": [
       {
         "g": "וְעַל"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:12",
-    "trans": "",
+    "trans": "그리고 그들은 거룩한 곳에서 그들이 그것들로 섬기는 섬김의 모든 기구들을 취하여 청색 천 안에 넣고, 그것들을 해달 가죽의 덮개로 덮고, 메는 틀 위에 두라.",
     "words": [
       {
         "g": "וְלָקְחוּ"
@@ -510,7 +510,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:13",
-    "trans": "",
+    "trans": "그리고 그들은 제단의 재를 치우고, 그 위에 자색 천을 펴라.",
     "words": [
       {
         "g": "וְדִשְּׁנוּ"
@@ -535,7 +535,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:14",
-    "trans": "",
+    "trans": "그리고 그들은 그 위에 그들이 그 위에서 그것들로 섬기는 그것의 모든 기구들, 불 그릇들과 갈고리들과 부삽들과 대야들, 제단의 모든 기구들을 두라. 그리고 그들은 그 위에 해달 가죽의 덮개를 펴고, 그것의 채들을 꿰라.",
     "words": [
       {
         "g": "וְנָתְנוּ"
@@ -605,7 +605,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:15",
-    "trans": "",
+    "trans": "그리고 진영이 떠날 때에 아론과 그의 아들들이 거룩한 곳과 거룩한 곳의 모든 기구들을 덮기를 마치면, 그 후에 고핫의 아들들이 메려고 들어오리라. 그러나 그들은 거룩한 곳에 닿지 말라, 그들이 죽지 않도록. 이것들이 회막에서 고핫의 아들들의 짐(마사)이다.",
     "words": [
       {
         "g": "וְכִלָּה"
@@ -672,7 +672,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:16",
-    "trans": "",
+    "trans": "그리고 제사장 아론의 아들 엘르아살의 감독은 빛의 기름과 향품들의 향과 늘 드리는 소제와 기름 부음의 기름이니, 온 성막과 그 안에 있는 모든 것, 거룩한 곳과 그것의 기구들의 감독이다.\"",
     "words": [
       {
         "g": "וּפְקֻדַּת"
@@ -730,7 +730,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:17",
-    "trans": "",
+    "trans": "그리고 여호와가 모세와 아론에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -752,7 +752,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:18",
-    "trans": "",
+    "trans": "\"너희는 고핫인의 가족들의 지파를 레위인들 가운데서 끊지 말라.",
     "words": [
       {
         "g": "אַל־תַּכְרִיתוּ"
@@ -777,7 +777,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:19",
-    "trans": "",
+    "trans": "그리고 그들에게 이것을 행하라, 그들이 거룩함들의 거룩함에 가까이 갈 때에 그들이 살고 죽지 않도록. 아론과 그의 아들들이 들어가서 그들을 사람마다, 사람마다 그의 섬김과 그의 짐에 세우라.",
     "words": [
       {
         "g": "וְזֹאת"
@@ -838,7 +838,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:20",
-    "trans": "",
+    "trans": "그리고 그들은 거룩한 곳을 한순간이라도(삼키는 것처럼) 보려고 들어가지 말라, 그들이 죽지 않도록.\"",
     "words": [
       {
         "g": "וְלֹא־יָבֹאוּ"
@@ -860,7 +860,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:21",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -879,7 +879,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:22",
-    "trans": "",
+    "trans": "\"게르손의 아들들의 머리(수)를 그들도 그들 조상의 집대로, 그들의 가족들대로 들라.",
     "words": [
       {
         "g": "נָשֹׂא"
@@ -910,7 +910,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:23",
-    "trans": "",
+    "trans": "서른 살과 그 이상부터 쉰 살까지 너는 그들을 계수하라, 회막에서 섬김을 섬기려고 군대에 복무하러 들어오는 모든 자이다.",
     "words": [
       {
         "g": "מִבֶּן"
@@ -965,7 +965,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:24",
-    "trans": "",
+    "trans": "이것이 게르손인의 가족들의 섬김이니, 섬기는 것과 짐을 지는 것이다.",
     "words": [
       {
         "g": "זֹאת"
@@ -990,7 +990,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:25",
-    "trans": "",
+    "trans": "그리고 그들은 성막의 휘장들과 회막, 그것의 덮개와 그 위에 위쪽으로 있는 해달 가죽의 덮개와 회막 입구의 막과,",
     "words": [
       {
         "g": "וְנָשְׂאוּ"
@@ -1039,7 +1039,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:26",
-    "trans": "",
+    "trans": "그리고 뜰의 휘장들과 성막과 제단 둘레에 있는 뜰 문 입구의 막과 그것들의 줄들과 그것들의 섬김의 모든 기구들과 그것들에게 행해지는 모든 것을 메라. 그리고 그들은 섬기라.",
     "words": [
       {
         "g": "וְאֵת"
@@ -1106,7 +1106,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:27",
-    "trans": "",
+    "trans": "아론과 그의 아들들의 입(명령)에 따라 게르손인의 아들들의 모든 섬김이, 그들의 모든 짐과 그들의 모든 섬김이 있으리라. 그리고 너희는 그들의 모든 짐을 지킬 것으로 그들 위에 맡기라.",
     "words": [
       {
         "g": "עַל־פִּי"
@@ -1158,7 +1158,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:28",
-    "trans": "",
+    "trans": "이것이 회막에서 게르손인의 아들들의 가족들의 섬김이다. 그리고 그들의 지킬 것은 제사장 아론의 아들 이다말의 손 아래 있다.",
     "words": [
       {
         "g": "זֹאת"
@@ -1201,7 +1201,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:29",
-    "trans": "",
+    "trans": "므라리의 아들들을 그들의 가족들대로, 그들 조상의 집대로 너는 그들을 계수하라.",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1226,7 +1226,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:30",
-    "trans": "",
+    "trans": "서른 살과 그 이상부터 쉰 살까지 너는 그들을 계수하라, 회막의 섬김을 섬기려고 군대에 들어오는 모든 자이다.",
     "words": [
       {
         "g": "מִבֶּן"
@@ -1275,7 +1275,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:31",
-    "trans": "",
+    "trans": "그리고 이것이 회막에서 그들의 모든 섬김을 위한 그들의 짐의 지킬 것이다. 성막의 널판들과 그것의 빗장들과 그것의 기둥들과 그것의 받침들과,",
     "words": [
       {
         "g": "וְזֹאת"
@@ -1315,7 +1315,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:32",
-    "trans": "",
+    "trans": "그리고 뜰 둘레의 기둥들과 그것들의 받침들과 그것들의 말뚝들과 그것들의 줄들과, 그것들의 모든 기구들과 그것들의 모든 섬김을 위한 것이다. 그리고 이름들대로 너희는 그들의 짐의 지킬 기구들을 맡기라.",
     "words": [
       {
         "g": "וְעַמּוּדֵי"
@@ -1364,7 +1364,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:33",
-    "trans": "",
+    "trans": "이것이 회막에서 그들의 모든 섬김을 위한 므라리의 아들들의 가족들의 섬김이니, 제사장 아론의 아들 이다말의 손 아래 있다.\"",
     "words": [
       {
         "g": "זֹאת"
@@ -1407,7 +1407,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:34",
-    "trans": "",
+    "trans": "그리고 모세와 아론과 회중의 족장들이 고핫인의 아들들을 그들의 가족들대로, 그들 조상의 집대로 계수하였다",
     "words": [
       {
         "g": "וַיִּפְקֹד"
@@ -1444,7 +1444,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:35",
-    "trans": "",
+    "trans": "서른 살과 그 이상부터 쉰 살까지, 회막에서 섬김을 위하여 군대에 들어오는 모든 자였다",
     "words": [
       {
         "g": "מִבֶּן"
@@ -1487,7 +1487,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:36",
-    "trans": "",
+    "trans": "그리고 그들 중 계수된 자들은 그들의 가족들대로 이천칠백오십이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -1515,7 +1515,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:37",
-    "trans": "",
+    "trans": "이들이 고핫인의 가족들 중 계수된 자들, 회막에서 섬기는 모든 자이니, 모세와 아론이 여호와의 입에 따라 모세의 손으로 계수하였다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1564,7 +1564,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:38",
-    "trans": "",
+    "trans": "그리고 게르손의 아들들 중 계수된 자들은 그들의 가족들대로, 그들 조상의 집대로,",
     "words": [
       {
         "g": "וּפְקוּדֵי"
@@ -1589,7 +1589,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:39",
-    "trans": "",
+    "trans": "서른 살과 그 이상부터 쉰 살까지, 회막에서 섬김을 위하여 군대에 들어오는 모든 자였다",
     "words": [
       {
         "g": "מִבֶּן"
@@ -1632,7 +1632,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:40",
-    "trans": "",
+    "trans": "그리고 그들 중 계수된 자들은 그들의 가족들대로, 그들 조상의 집대로 이천육백삼십이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -1666,7 +1666,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:41",
-    "trans": "",
+    "trans": "이들이 게르손의 아들들의 가족들 중 계수된 자들, 회막에서 섬기는 모든 자이니, 모세와 아론이 여호와의 입에 따라 계수하였다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1715,7 +1715,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:42",
-    "trans": "",
+    "trans": "그리고 므라리의 아들들의 가족들 중 계수된 자들은 그들의 가족들대로, 그들 조상의 집대로,",
     "words": [
       {
         "g": "וּפְקוּדֵי"
@@ -1743,7 +1743,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:43",
-    "trans": "",
+    "trans": "서른 살과 그 이상부터 쉰 살까지, 회막에서 섬김을 위하여 군대에 들어오는 모든 자였다",
     "words": [
       {
         "g": "מִבֶּן"
@@ -1786,7 +1786,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:44",
-    "trans": "",
+    "trans": "그리고 그들 중 계수된 자들은 그들의 가족들대로 삼천이백이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -1811,7 +1811,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:45",
-    "trans": "",
+    "trans": "이들이 므라리의 아들들의 가족들 중 계수된 자들이니, 모세와 아론이 여호와의 입에 따라 모세의 손으로 계수하였다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1854,7 +1854,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:46",
-    "trans": "",
+    "trans": "모세와 아론과 이스라엘의 족장들이 레위인들을 그들의 가족들대로, 그들 조상의 집대로 계수한 모든 계수된 자들,",
     "words": [
       {
         "g": "כָּל־הַפְּקֻדִים"
@@ -1894,7 +1894,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:47",
-    "trans": "",
+    "trans": "서른 살과 그 이상부터 쉰 살까지, 회막에서 섬김의 섬김과 짐의 섬김을 섬기려고 들어오는 모든 자,",
     "words": [
       {
         "g": "מִבֶּן"
@@ -1946,7 +1946,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:48",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 팔천오백팔십이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -1974,7 +1974,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers4'] = [
   },
   {
     "ref": "민수기 4:49",
-    "trans": "",
+    "trans": "여호와의 입에 따라 그가 모세의 손으로 그들을, 사람마다, 사람마다 그의 섬김과 그의 짐대로 계수하였다. 그리고 그의 계수된 자들은 여호와께서 모세에게 명령하신 대로였다",
     "words": [
       {
         "g": "עַל־פִּי"

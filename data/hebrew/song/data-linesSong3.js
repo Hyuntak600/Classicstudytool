@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   {
     "ref": "아가 3:1",
-    "trans": "",
+    "trans": "나의 잠자리 위에서 밤마다 나의 영혼이 사랑하는 이를 내가 찾았으나, 그를 찾았으나 찾지 못하였다.",
     "words": [
       {
         "g": "עַל־מִשְׁכָּבִי"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:2",
-    "trans": "",
+    "trans": "\"이제 내가 일어나 성읍을 두루 다니리라, 거리들과 광장들에서 나의 영혼이 사랑하는 이를 찾으리라.\" 내가 그를 찾았으나 찾지 못하였다.",
     "words": [
       {
         "g": "אָקוּמָה"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:3",
-    "trans": "",
+    "trans": "성읍을 두루 다니는 파수꾼들이 나를 만났으니, \"나의 영혼이 사랑하는 이를 너희가 보았느냐?\"",
     "words": [
       {
         "g": "מְצָאוּנִי"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:4",
-    "trans": "",
+    "trans": "내가 그들에게서 조금 지나갔을 때에, 나의 영혼이 사랑하는 이를 찾았다. 내가 그를 붙잡고 놓지 않았으니, 내가 그를 나의 어머니의 집으로, 나를 잉태한 이의 방으로 데려갈 때까지였다.",
     "words": [
       {
         "g": "כִּמְעַט"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:5",
-    "trans": "",
+    "trans": "내가 너희에게 맹세하게 하노니, 예루살렘의 딸들아, 노루들과 들의 암사슴들로, 사랑이 원할 때까지 너희는 깨우지 말고 일으키지 말라.",
     "words": [
       {
         "g": "הִשְׁבַּעְתִּי"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:6",
-    "trans": "",
+    "trans": "광야에서 연기 기둥들처럼 올라오는 이것이 누구냐, 몰약과 유향으로, 상인의 모든 가루(아브캇 로켈)로 향기로운 이가?",
     "words": [
       {
         "g": "מִי"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:7",
-    "trans": "",
+    "trans": "보라, 솔로몬의 가마(밋타토)로다, 그 둘레에 이스라엘의 용사들 중에서 육십 명의 용사들이 있다.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:8",
-    "trans": "",
+    "trans": "그들 모두가 칼을 잡았고 전쟁에 익숙하니, 각 사람의 칼이 밤의 두려움들 때문에 그의 허리에 있다.",
     "words": [
       {
         "g": "כֻּלָּם"
@@ -329,7 +329,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:9",
-    "trans": "",
+    "trans": "솔로몬 왕이 레바논의 나무들로 자기를 위하여 가마(압피르욘)를 만들었다.",
     "words": [
       {
         "g": "אַפִּרְיוֹן"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:10",
-    "trans": "",
+    "trans": "그것의 기둥들은 은으로 만들었고, 그것의 등받이(레피다토)는 금이요, 그것의 자리는 자색이며, 그것의 안은 예루살렘의 딸들의 사랑으로 덮였다(라추프).",
     "words": [
       {
         "g": "עַמּוּדָיו"
@@ -400,7 +400,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong3'] = [
   },
   {
     "ref": "아가 3:11",
-    "trans": "",
+    "trans": "나가라, 그리고 보라, 시온의 딸들아, 솔로몬 왕을, 그의 혼인의 날에, 그의 마음의 기쁨의 날에, 그의 어머니가 그에게 씌운 관을.",
     "words": [
       {
         "g": "צְאֶינָה"

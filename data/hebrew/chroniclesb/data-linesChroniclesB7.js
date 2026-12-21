@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   {
     "ref": "역대하 7:1",
-    "trans": "",
+    "trans": "그리고 솔로몬이 기도하기를 마쳤을 때에, 불이 하늘에서 내려와 번제와 제사들을 삼켰다. 그리고 여호와의 영광이 그 집을 채웠다",
     "words": [
       {
         "g": "וּכְכַלּוֹת"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:2",
-    "trans": "",
+    "trans": "그리고 제사장들이 여호와의 집에 들어갈 수 없었다, 여호와의 영광이 여호와의 집을 채웠기 때문이다",
     "words": [
       {
         "g": "וְלֹא"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:3",
-    "trans": "",
+    "trans": "그리고 이스라엘의 모든 자손들이 불이 내려오고 여호와의 영광이 그 집 위에 있는 것을 보고, 얼굴을 땅으로 하여 돌 바닥에 몸을 굽혀 엎드리고 여호와께 감사하였다. \"그는 좋으시니, 그의 인자가 영원하기 때문이다.\"",
     "words": [
       {
         "g": "וְכֹל"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:4",
-    "trans": "",
+    "trans": "그리고 왕과 온 백성이 여호와 앞에 제사를 드렸다",
     "words": [
       {
         "g": "וְהַמֶּלֶךְ"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:5",
-    "trans": "",
+    "trans": "그리고 솔로몬 왕이 소 이만 이천과 양 십이만의 제사를 드렸다. 그리고 왕과 온 백성이 하나님의 집을 봉헌하였다",
     "words": [
       {
         "g": "וַיִּזְבַּח"
@@ -239,7 +239,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:6",
-    "trans": "",
+    "trans": "그리고 제사장들이 그들의 직분에 서 있었고, 레위인들은 다윗 왕이 여호와께 감사하려고 만든 여호와의 노래의 악기들을 들고, 다윗이 그들의 손으로 찬양할 때에 \"그의 인자가 영원하다\" (하였다). 그리고 제사장들이 그들 맞은편에서 나팔을 불었고 온 이스라엘이 서 있었다",
     "words": [
       {
         "g": "וְהַכֹּהֲנִים"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:7",
-    "trans": "",
+    "trans": "그리고 솔로몬이 여호와의 집 앞에 있는 뜰 가운데를 거룩하게 하였다, 그가 거기에서 번제들과 화목제들의 기름을 드렸기 때문이다. 솔로몬이 만든 놋 제단이 번제와 소제와 기름을 담을 수 없었기 때문이다",
     "words": [
       {
         "g": "וַיְקַדֵּשׁ"
@@ -391,7 +391,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:8",
-    "trans": "",
+    "trans": "그리고 솔로몬이 그때에 칠 일 동안 절기를 지켰고, 그와 함께 온 이스라엘, 하맛 어귀에서부터 이집트 시내까지의 매우 큰 회중이 (지켰다)",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:9",
-    "trans": "",
+    "trans": "그리고 그들이 여덟째 날에 성회를 지켰다, 그들이 제단의 봉헌을 칠 일 동안, 그리고 절기를 칠 일 동안 지켰기 때문이다",
     "words": [
       {
         "g": "וַיַּעֲשׂוּ"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:10",
-    "trans": "",
+    "trans": "그리고 일곱째 달 이십삼일에 그가 백성을 그들의 장막으로 보냈다, 여호와께서 다윗과 솔로몬과 그의 백성 이스라엘에게 행하신 좋은 것 때문에 기뻐하며 마음이 좋아서",
     "words": [
       {
         "g": "וּבְיוֹם"
@@ -556,7 +556,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:11",
-    "trans": "",
+    "trans": "그리고 솔로몬이 여호와의 집과 왕의 집을 마쳤다. 그리고 솔로몬의 마음에 들어온 모든 것, 여호와의 집과 그의 집에서 행하기를 형통하게 하였다",
     "words": [
       {
         "g": "וַיְכַל"
@@ -605,7 +605,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:12",
-    "trans": "",
+    "trans": "그리고 여호와께서 밤에 솔로몬에게 나타나 그에게 말씀하셨다. \"내가 너의 기도를 들었고, 이곳을 나를 위하여 제사의 집으로 택하였다.",
     "words": [
       {
         "g": "וַיֵּרָא"
@@ -654,7 +654,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:13",
-    "trans": "",
+    "trans": "만일 내가 하늘을 닫아 비가 없게 하거나, 만일 내가 메뚜기에게 명령하여 땅을 삼키게 하거나, 만일 내가 나의 백성 가운데 전염병을 보내면,",
     "words": [
       {
         "g": "הֵן"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:14",
-    "trans": "",
+    "trans": "그리고 나의 이름이 그들 위에 불리는 나의 백성이 자신을 낮추고 기도하며 나의 얼굴을 구하고 그들의 악한 길들에서 돌이키면, 내가 하늘에서 듣고 그들의 죄를 용서하고 그들의 땅을 고치리라.",
     "words": [
       {
         "g": "וְיִכָּנְעוּ"
@@ -758,7 +758,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:15",
-    "trans": "",
+    "trans": "이제 나의 눈이 열리고 나의 귀가 이곳의 기도에 귀 기울이리라.",
     "words": [
       {
         "g": "עַתָּה"
@@ -792,7 +792,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:16",
-    "trans": "",
+    "trans": "그리고 이제 내가 이 집을 택하고 거룩하게 하여 나의 이름이 거기에 영원까지 있게 하였다. 그리고 나의 눈과 나의 마음이 모든 날들에 거기에 있으리라.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -838,7 +838,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:17",
-    "trans": "",
+    "trans": "그리고 너는, 만일 네가 너의 아버지 다윗이 걸은 것같이 내 앞에서 걸어 내가 너에게 명령한 모든 대로 행하고 나의 법령들과 나의 규례들을 지키면,",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -887,7 +887,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:18",
-    "trans": "",
+    "trans": "내가 너의 왕국의 보좌를 굳게 세우리라, 내가 너의 아버지 다윗과 언약을 맺어(카라티) '이스라엘을 다스리는 자가 너에게서 끊어지지 않으리라' 한 대로.",
     "words": [
       {
         "g": "וַהֲקִימוֹתִי"
@@ -936,7 +936,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:19",
-    "trans": "",
+    "trans": "그러나 만일 너희가 돌이켜 내가 너희 앞에 둔 나의 법령들과 나의 계명들을 버리고, 가서 다른 신들을 섬기고 그들에게 엎드리면,",
     "words": [
       {
         "g": "וְאִם־תְּשׁוּבוּן"
@@ -985,7 +985,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:20",
-    "trans": "",
+    "trans": "내가 그들을 내가 그들에게 준 나의 땅에서 뽑아내리라. 그리고 내가 나의 이름을 위하여 거룩하게 한 이 집을 나의 얼굴에서 내던지고, 그것을 모든 백성들 가운데 속담과 조롱거리가 되게 하리라.",
     "words": [
       {
         "g": "וּנְתַשְׁתִּים"
@@ -1046,7 +1046,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:21",
-    "trans": "",
+    "trans": "그리고 높았던 이 집, 그 곁을 지나가는 모든 자가 놀라서 말하리라. '어찌하여 여호와께서 이 땅과 이 집에 이렇게 행하셨는가?'",
     "words": [
       {
         "g": "וְהַבַּיִת"
@@ -1104,7 +1104,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB7'] = [
   },
   {
     "ref": "역대하 7:22",
-    "trans": "",
+    "trans": "그리고 그들이 말하리라. '그들이 그들을 이집트 땅에서 데리고 나온 그들의 조상들의 하나님 여호와를 버리고 다른 신들을 붙잡아 그들에게 엎드리고 그들을 섬겼기 때문이다. 이 때문에 그가 그들 위에 이 모든 재앙을 가져오셨다.'\"",
     "words": [
       {
         "g": "וְאָמְרוּ"

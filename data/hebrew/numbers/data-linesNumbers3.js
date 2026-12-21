@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   {
     "ref": "민수기 3:1",
-    "trans": "",
+    "trans": "그리고 이것들이 여호와가 시내 산에서 모세와 말씀하신 날에 아론과 모세의 낳은 계보(톨레도트)이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:2",
-    "trans": "",
+    "trans": "그리고 이것들이 아론의 아들들의 이름들이다. 맏아들 나답과 아비후와 엘르아살과 이다말이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:3",
-    "trans": "",
+    "trans": "이것들이 아론의 아들들, 기름 부음받은 제사장들의 이름들이니, 그가 제사장 일을 하도록 그들의 손을 채웠다(위임하였다)",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -105,7 +105,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:4",
-    "trans": "",
+    "trans": "그리고 나답과 아비후가 시내 광야에서 여호와 앞에 낯선 불을 가까이 드릴 때에 여호와 앞에서 죽었다. 그리고 그들에게 아들들이 없었다. 그리고 엘르아살과 이다말이 그들의 아버지 아론의 얼굴 앞에서 제사장 일을 하였다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:5",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:6",
-    "trans": "",
+    "trans": "\"레위 지파를 가까이 오게 하여 그를 제사장 아론 앞에 세우라. 그리고 그들이 그를 섬기라.",
     "words": [
       {
         "g": "הַקְרֵב"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:7",
-    "trans": "",
+    "trans": "그리고 그들은 회막 앞에서 그의 지킬 것과 온 회중의 지킬 것을 지켜, 성막의 섬김을 섬기라.",
     "words": [
       {
         "g": "וְשָׁמְרוּ"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:8",
-    "trans": "",
+    "trans": "그리고 그들은 회막의 모든 기구들과 이스라엘의 아들들의 지킬 것을 지켜, 성막의 섬김을 섬기라.",
     "words": [
       {
         "g": "וְשָׁמְרוּ"
@@ -305,7 +305,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:9",
-    "trans": "",
+    "trans": "그리고 너는 레위인들을 아론과 그의 아들들에게 주라. 이스라엘의 아들들에게서 그들은 그에게 주어진 자들, 주어진 자들(네투님)이다.",
     "words": [
       {
         "g": "וְנָתַתָּה"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:10",
-    "trans": "",
+    "trans": "그리고 아론과 그의 아들들을 너는 세우라. 그리고 그들은 그들의 제사장직을 지키라. 그리고 가까이 오는 외인은 죽임을 당하리라.\"",
     "words": [
       {
         "g": "וְאֶת־אַהֲרֹן"
@@ -376,7 +376,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:11",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -395,7 +395,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:12",
-    "trans": "",
+    "trans": "\"그리고 나, 보라, 내가 이스라엘의 아들들 가운데서 레위인들을 취하였다, 이스라엘의 아들들 중 모태를 연(페테르 레헴) 모든 맏아들 대신에. 그리고 레위인들은 나의 것이 되리라.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:13",
-    "trans": "",
+    "trans": "모든 맏아들은 나의 것이기 때문이다. 내가 이집트 땅에서 모든 맏아들을 친 날에 나는 이스라엘에서 사람(아담)부터 짐승까지 모든 맏아들을 나를 위하여 거룩하게 하였다. 그들은 나의 것이 되리라. 나는 여호와이다.\"",
     "words": [
       {
         "g": "כִּי"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:14",
-    "trans": "",
+    "trans": "그리고 여호와가 시내 광야에서 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:15",
-    "trans": "",
+    "trans": "\"레위의 아들들을 그들 조상의 집대로, 그들의 가족들대로 계수하라. 한 달(달의 아들)과 그 이상의 모든 남자를 너는 그들을 계수하라.\"",
     "words": [
       {
         "g": "פְּקֹד"
@@ -573,7 +573,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:16",
-    "trans": "",
+    "trans": "그리고 모세가 여호와의 입에 따라, 그가 명령받은 대로 그들을 계수하였다",
     "words": [
       {
         "g": "וַיִּפְקֹד"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:17",
-    "trans": "",
+    "trans": "그리고 이들이 그들의 이름들대로 레위의 아들들이었다. 게르손과 고핫과 므라리이다",
     "words": [
       {
         "g": "וַיִּהְיוּ־אֵלֶּה"
@@ -626,7 +626,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:18",
-    "trans": "",
+    "trans": "그리고 이것들이 그들의 가족들대로 게르손의 아들들의 이름들이다. 립니와 시므이이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -651,7 +651,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:19",
-    "trans": "",
+    "trans": "그리고 그들의 가족들대로 고핫의 아들들은 아므람과 이스할, 헤브론과 웃시엘이다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -679,7 +679,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:20",
-    "trans": "",
+    "trans": "그리고 그들의 가족들대로 므라리의 아들들은 마흘리와 무시이다. 이것들이 그들 조상의 집대로 레위인의 가족들이다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -719,7 +719,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:21",
-    "trans": "",
+    "trans": "게르손에게는 립니인의 가족과 시므이인의 가족이 있다. 이것들이 게르손인의 가족들이다",
     "words": [
       {
         "g": "לְגֵרְשׁוֹן"
@@ -753,7 +753,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:22",
-    "trans": "",
+    "trans": "그들 중 계수된 자들은 한 달과 그 이상의 모든 남자의 수대로, 그들 중 계수된 자들은 칠천오백이었다",
     "words": [
       {
         "g": "פְּקֻדֵיהֶם"
@@ -790,7 +790,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:23",
-    "trans": "",
+    "trans": "게르손인의 가족들은 성막 뒤 바다 쪽(서쪽)에 진을 치라",
     "words": [
       {
         "g": "מִשְׁפְּחֹת"
@@ -815,7 +815,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:24",
-    "trans": "",
+    "trans": "그리고 게르손인에게 조상의 집의 족장은 라엘의 아들 엘리아삽이다",
     "words": [
       {
         "g": "וּנְשִׂיא"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:25",
-    "trans": "",
+    "trans": "그리고 회막에서 게르손의 아들들의 지킬 것은 성막과 장막, 그것의 덮개와 회막 입구의 막(마사크)과",
     "words": [
       {
         "g": "וּמִשְׁמֶרֶת"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:26",
-    "trans": "",
+    "trans": "그리고 뜰의 휘장들과 성막과 제단 둘레에 있는 뜰 입구의 막과 그것의 줄들, 그것의 모든 섬김을 위한 것이다",
     "words": [
       {
         "g": "וְקַלְעֵי"
@@ -923,7 +923,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:27",
-    "trans": "",
+    "trans": "그리고 고핫에게는 아므람인의 가족과 이스할인의 가족과 헤브론인의 가족과 웃시엘인의 가족이 있다. 이것들이 고핫인의 가족들이다",
     "words": [
       {
         "g": "וְלִקְהָת"
@@ -969,7 +969,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:28",
-    "trans": "",
+    "trans": "한 달과 그 이상의 모든 남자의 수대로 팔천육백이니, 거룩한 곳의 지킬 것을 지키는 자들이다",
     "words": [
       {
         "g": "בְּמִסְפַּר"
@@ -1009,7 +1009,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:29",
-    "trans": "",
+    "trans": "고핫의 아들들의 가족들은 성막의 옆구리 남쪽에 진을 치라",
     "words": [
       {
         "g": "מִשְׁפְּחֹת"
@@ -1037,7 +1037,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:30",
-    "trans": "",
+    "trans": "그리고 고핫인의 가족들에게 조상의 집의 족장은 웃시엘의 아들 엘리사반이다",
     "words": [
       {
         "g": "וּנְשִׂיא"
@@ -1062,7 +1062,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:31",
-    "trans": "",
+    "trans": "그리고 그들의 지킬 것은 궤와 상과 등잔대와 제단들과 그들이 그것들로 섬기는 거룩한 곳의 기구들과 막과 그것의 모든 섬김이다",
     "words": [
       {
         "g": "וּמִשְׁמַרְתָּם"
@@ -1108,7 +1108,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:32",
-    "trans": "",
+    "trans": "그리고 레위인의 족장들의 족장은 제사장 아론의 아들 엘르아살이니, 거룩한 곳의 지킬 것을 지키는 자들의 감독(프쿠다)이다",
     "words": [
       {
         "g": "וּנְשִׂיא"
@@ -1145,7 +1145,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:33",
-    "trans": "",
+    "trans": "므라리에게는 마흘리인의 가족과 무시인의 가족이 있다. 이것들이 므라리의 가족들이다",
     "words": [
       {
         "g": "לִמְרָרִי"
@@ -1179,7 +1179,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:34",
-    "trans": "",
+    "trans": "그리고 그들 중 계수된 자들은 한 달과 그 이상의 모든 남자의 수대로 육천이백이다",
     "words": [
       {
         "g": "וּפְקֻדֵיהֶם"
@@ -1210,7 +1210,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:35",
-    "trans": "",
+    "trans": "그리고 므라리의 가족들에게 조상의 집의 족장은 아비하일의 아들 수리엘이다. 성막의 옆구리 북쪽에 그들이 진을 치라",
     "words": [
       {
         "g": "וּנְשִׂיא"
@@ -1250,7 +1250,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:36",
-    "trans": "",
+    "trans": "그리고 므라리의 아들들의 지킬 것의 감독은 성막의 널판들과 그것의 빗장들과 그것의 기둥들과 그것의 받침들과 그것의 모든 기구들과 그것의 모든 섬김과",
     "words": [
       {
         "g": "וּפְקֻדַּת"
@@ -1293,7 +1293,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:37",
-    "trans": "",
+    "trans": "그리고 뜰 둘레의 기둥들과 그것들의 받침들과 그것들의 말뚝들과 그것들의 줄들이다",
     "words": [
       {
         "g": "וְעַמֻּדֵי"
@@ -1318,7 +1318,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:38",
-    "trans": "",
+    "trans": "그리고 성막 앞 동쪽에, 회막 앞 해 돋는 쪽에 진을 치는 자들은 모세와 아론과 그의 아들들이니, 이스라엘의 아들들의 지킬 것을 위하여 성소의 지킬 것을 지키는 자들이다. 그리고 가까이 오는 외인은 죽임을 당하리라",
     "words": [
       {
         "g": "וְהַחֹנִים"
@@ -1382,7 +1382,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:39",
-    "trans": "",
+    "trans": "모세와 아론이 여호와의 입에 따라 그들의 가족들대로 계수한 레위인들의 모든 계수된 자들, 한 달과 그 이상의 모든 남자는 이만 이천이었다",
     "words": [
       {
         "g": "כָּל־פְּקוּדֵי"
@@ -1434,7 +1434,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:40",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하셨다. \"이스라엘의 아들들의 한 달과 그 이상의 모든 맏아들 남자를 계수하고, 그들의 이름들의 수를 들라(세라).",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1483,7 +1483,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:41",
-    "trans": "",
+    "trans": "그리고 너는 나를 위하여, 나는 여호와이다, 이스라엘의 아들들 중 모든 맏아들 대신에 레위인들을, 그리고 이스라엘의 아들들의 짐승 중 모든 맏배 대신에 레위인들의 짐승을 취하라.\"",
     "words": [
       {
         "g": "וְלָקַחְתָּ"
@@ -1541,7 +1541,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:42",
-    "trans": "",
+    "trans": "그리고 모세가 여호와께서 그에게 명령하신 대로 이스라엘의 아들들 중 모든 맏아들을 계수하였다",
     "words": [
       {
         "g": "וַיִּפְקֹד"
@@ -1575,7 +1575,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:43",
-    "trans": "",
+    "trans": "그리고 모든 맏아들 남자는 이름들의 수대로, 한 달과 그 이상, 그들 중 계수된 자들대로 이만 이천이백칠십삼이었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -1624,7 +1624,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:44",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -1643,7 +1643,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:45",
-    "trans": "",
+    "trans": "\"레위인들을 이스라엘의 아들들 중 모든 맏아들 대신에, 그리고 레위인들의 짐승을 그들의 짐승 대신에 취하라. 그리고 레위인들은 나의 것이 되리라. 나는 여호와이다.",
     "words": [
       {
         "g": "קַח"
@@ -1692,7 +1692,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:46",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들의 맏아들 중에서 레위인들보다 남는 이백칠십삼 명의 속량될 자들(프두임)을 (위하여),",
     "words": [
       {
         "g": "וְאֵת"
@@ -1729,7 +1729,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:47",
-    "trans": "",
+    "trans": "너는 머리마다 오 세겔, 오 세겔씩 취하라. 거룩함의 세겔로 너는 취하라. 이십 게라가 한 세겔이다.",
     "words": [
       {
         "g": "וְלָקַחְתָּ"
@@ -1769,7 +1769,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:48",
-    "trans": "",
+    "trans": "그리고 너는 그 은을 아론과 그의 아들들에게 주라, 그들 중 남는 자들의 속량값으로.\"",
     "words": [
       {
         "g": "וְנָתַתָּה"
@@ -1797,7 +1797,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:49",
-    "trans": "",
+    "trans": "그리고 모세가 레위인들로 속량된 자들보다 남는 자들에게서 속량(피드욤)의 은을 취하였다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -1834,7 +1834,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:50",
-    "trans": "",
+    "trans": "이스라엘의 아들들의 맏아들에게서 그가 그 은을 취하였다, 거룩함의 세겔로 천삼백육십오 (세겔)이었다",
     "words": [
       {
         "g": "מֵאֵת"
@@ -1880,7 +1880,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers3'] = [
   },
   {
     "ref": "민수기 3:51",
-    "trans": "",
+    "trans": "그리고 모세가 여호와의 입에 따라, 여호와께서 모세에게 명령하신 대로 속량된 자들의 은을 아론과 그의 아들들에게 주었다",
     "words": [
       {
         "g": "וַיִּתֵּן"

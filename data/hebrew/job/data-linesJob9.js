@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   {
     "ref": "욥기 9:1",
-    "trans": "",
+    "trans": "그리고 욥이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:2",
-    "trans": "",
+    "trans": "\"참으로 내가 그것이 그러한 줄 안다. 그러나 사람(에노쉬)이 어떻게 하나님(엘)과 함께 의로울 수 있겠느냐?",
     "words": [
       {
         "g": "אָמְנָם"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:3",
-    "trans": "",
+    "trans": "만일 그가 그와 다투기를 원하여도, 그는 천에서 하나도 그에게 대답하지 못하리라.",
     "words": [
       {
         "g": "אִם־יַחְפֹּץ"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:4",
-    "trans": "",
+    "trans": "마음이 지혜롭고 힘이 강한 이, 누가 그를 향하여 굳어지고도 온전하였느냐?",
     "words": [
       {
         "g": "חֲכַם"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:5",
-    "trans": "",
+    "trans": "산들을 옮기시되 그들이 알지 못하고, 그의 코(진노)로 그것들을 뒤엎으시는 이,",
     "words": [
       {
         "g": "הַמַּעְתִּיק"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:6",
-    "trans": "",
+    "trans": "땅을 그것의 자리에서 흔드시니 그것의 기둥들이 떠는구나.",
     "words": [
       {
         "g": "הַמַּרְגִּיז"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:7",
-    "trans": "",
+    "trans": "해에게 말씀하시니 그것이 뜨지 않고, 별들 위를 봉인하시는 이,",
     "words": [
       {
         "g": "הָאֹמֵר"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:8",
-    "trans": "",
+    "trans": "홀로 하늘을 펴시고 바다의 높은 곳들(바모테 얌)을 밟으시는 이,",
     "words": [
       {
         "g": "נֹטֶה"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:9",
-    "trans": "",
+    "trans": "곰자리(아쉬)와 오리온(케실)과 묘성(키마)과 남쪽의 방들을 만드시는 이,",
     "words": [
       {
         "g": "עֹשֶׂה־עָשׁ"
@@ -222,7 +222,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:10",
-    "trans": "",
+    "trans": "헤아릴 수 없는 큰 일들을, 셀 수 없는 놀라운 일들을 행하시는 이.",
     "words": [
       {
         "g": "עֹשֶׂה"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:11",
-    "trans": "",
+    "trans": "보라, 그가 내 곁을 지나가셔도 내가 보지 못하고, 그가 지나가셔도 내가 그를 깨닫지 못한다.",
     "words": [
       {
         "g": "הֵן"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:12",
-    "trans": "",
+    "trans": "보라, 그가 빼앗으시면 누가 그를 막겠느냐? 누가 그에게 '무엇을 하십니까?' 말하겠느냐?",
     "words": [
       {
         "g": "הֵן"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:13",
-    "trans": "",
+    "trans": "하나님(엘로아흐)이 그의 코(진노)를 돌이키지 않으시니, 라합을 돕는 자들이 그 아래 굽혔다.",
     "words": [
       {
         "g": "אֱלוֹהַּ"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:14",
-    "trans": "",
+    "trans": "하물며 내가 그에게 대답하겠으며, 그와 함께 나의 말들을 고르겠느냐?",
     "words": [
       {
         "g": "אַף"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:15",
-    "trans": "",
+    "trans": "내가 의로울지라도 대답하지 못하고, 나를 재판하시는 이(림숍티)에게 은혜를 구하리라.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -387,7 +387,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:16",
-    "trans": "",
+    "trans": "내가 부르고 그가 나에게 대답하셔도, 그가 나의 소리에 귀 기울이신다고 내가 믿지 못하리라.",
     "words": [
       {
         "g": "אִם־קָרָאתִי"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:17",
-    "trans": "",
+    "trans": "그가 폭풍(세아라)으로 나를 짓누르시고, 까닭 없이(힌남) 나의 상처들을 많게 하신다.",
     "words": [
       {
         "g": "אֲשֶׁר־בִּשְׂעָרָה"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:18",
-    "trans": "",
+    "trans": "그가 나에게 숨을 돌리게 하지 않으시고, 쓰라림들로 나를 배불리신다.",
     "words": [
       {
         "g": "לֹא־יִתְּנֵנִי"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:19",
-    "trans": "",
+    "trans": "힘으로 말하면, 보라, 그는 강하시다. 공의(미쉬파트)로 말하면, 누가 나를 위하여 (때를) 정하겠느냐?",
     "words": [
       {
         "g": "אִם־לְכֹחַ"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:20",
-    "trans": "",
+    "trans": "내가 의로울지라도 내 입이 나를 악하다 하리라. 내가 온전할지라도 그것이 나를 굽었다 하리라.",
     "words": [
       {
         "g": "אִם־אֶצְדָּק"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:21",
-    "trans": "",
+    "trans": "나는 온전하다(탐). 내가 내 영혼(네페쉬)을 알지 못하겠다. 내가 내 생명을 싫어한다.",
     "words": [
       {
         "g": "תָּם־אָנִי"
@@ -525,7 +525,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:22",
-    "trans": "",
+    "trans": "그것이 하나이다, 그러므로 내가 말하였다. '그는 온전한 자와 악한 자를 (함께) 끝내신다.'",
     "words": [
       {
         "g": "אַחַת"
@@ -556,7 +556,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:23",
-    "trans": "",
+    "trans": "채찍이 갑자기 죽이면, 그는 죄 없는 자들의 시험(맛사트)을 비웃으신다.",
     "words": [
       {
         "g": "אִם־שׁוֹט"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:24",
-    "trans": "",
+    "trans": "땅이 악인의 손에 주어졌고, 그가 그것의 재판관들의 얼굴을 덮으신다. 만일 그가 아니라면, 그러면 누구냐?",
     "words": [
       {
         "g": "אֶרֶץ"
@@ -612,7 +612,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:25",
-    "trans": "",
+    "trans": "그리고 나의 날들이 달리는 자보다 빠르니, 그것들이 달아나서 좋은 것을 보지 못하였다.",
     "words": [
       {
         "g": "וְיָמַי"
@@ -637,7 +637,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:26",
-    "trans": "",
+    "trans": "그것들이 갈대의 배들처럼 지나가니, 먹이 위에 덮치는 독수리(네셰르)처럼.",
     "words": [
       {
         "g": "חָלְפוּ"
@@ -662,7 +662,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:27",
-    "trans": "",
+    "trans": "만일 내가 '내가 나의 탄식을 잊고, 나의 얼굴을 버리고(풀고) 밝아지리라' 말하면,",
     "words": [
       {
         "g": "אִם־אָמְרִי"
@@ -687,7 +687,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:28",
-    "trans": "",
+    "trans": "내가 나의 모든 고통들을 두려워하니, 당신께서 나를 죄 없다 하지(테낙케니) 않으실 줄 내가 압니다.",
     "words": [
       {
         "g": "יָגֹרְתִּי"
@@ -709,7 +709,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:29",
-    "trans": "",
+    "trans": "내가 악하다 함을 받을 것이니, 어찌하여 내가 헛되이(헤벨) 수고하겠습니까?",
     "words": [
       {
         "g": "אָנֹכִי"
@@ -731,7 +731,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:30",
-    "trans": "",
+    "trans": "만일 내가 눈 녹은 물로 나를 씻고 잿물(보르)로 내 손을 깨끗하게 하여도,",
     "words": [
       {
         "g": "אִם־הִתְרָחַצְתִּי"
@@ -753,7 +753,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:31",
-    "trans": "",
+    "trans": "그때에 당신께서 나를 구덩이에 빠뜨리시리니, 나의 옷들도 나를 싫어하리이다.",
     "words": [
       {
         "g": "אָז"
@@ -775,7 +775,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:32",
-    "trans": "",
+    "trans": "그는 나와 같은 사람(이쉬)이 아니시니, 내가 그에게 대답하고 우리가 함께 재판에 나아가겠느냐?",
     "words": [
       {
         "g": "כִּי־לֹא־אִישׁ"
@@ -800,7 +800,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:33",
-    "trans": "",
+    "trans": "우리 사이에 판결하는 자(모키아흐)가 없어서, 우리 둘 위에 그의 손을 둘 자가 없다.",
     "words": [
       {
         "g": "לֹא"
@@ -825,7 +825,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:34",
-    "trans": "",
+    "trans": "그가 그의 막대기를 내게서 치우시고, 그의 두려움이 나를 놀라게 하지 않게 하시라.",
     "words": [
       {
         "g": "יָסֵר"
@@ -847,7 +847,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob9'] = [
   },
   {
     "ref": "욥기 9:35",
-    "trans": "",
+    "trans": "그러면 내가 말하고 그를 두려워하지 않으리라. 나는 나 자신과 함께 그렇지 않기 때문이다.\"",
     "words": [
       {
         "g": "אַדַבְּרָה"

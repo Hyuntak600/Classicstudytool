@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   {
     "ref": "시편 35:1",
-    "trans": "",
+    "trans": "다윗의 것. 다투소서(리바), 여호와여, 나와 다투는 자들과. 싸우소서, 나와 싸우는 자들과.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:2",
-    "trans": "",
+    "trans": "방패와 큰 방패(친나)를 붙잡으시고, 나의 도움으로 일어나소서.",
     "words": [
       {
         "g": "הַחֲזֵק"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:3",
-    "trans": "",
+    "trans": "그리고 창을 빼시고, 나를 쫓는 자들을 맞서 막으소서. 나의 영혼(나프쉬)에게 말하소서. \"나는 너의 구원이다.\"",
     "words": [
       {
         "g": "וְהָרֵק"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:4",
-    "trans": "",
+    "trans": "나의 영혼을 찾는 자들이 부끄러워하고 욕을 당하게 하소서. 나의 재앙을 꾀하는 자들이 뒤로 물러가 낯이 붉어지게 하소서.",
     "words": [
       {
         "g": "יֵבֹשׁוּ"
@@ -118,7 +118,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:5",
-    "trans": "",
+    "trans": "그들이 바람 앞의 겨처럼 되고, 여호와의 사자가 (그들을) 밀어내게 하소서.",
     "words": [
       {
         "g": "יִהְיוּ"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:6",
-    "trans": "",
+    "trans": "그들의 길이 어둡고 미끄럽게(하락라콧) 되고, 여호와의 사자가 그들을 쫓게 하소서.",
     "words": [
       {
         "g": "יְהִי־דַרְכָּם"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:7",
-    "trans": "",
+    "trans": "까닭 없이(힌남) 그들이 나를 위하여 그들의 그물의 구덩이를 숨겼고, 까닭 없이 나의 영혼을 위하여 팠기 때문입니다.",
     "words": [
       {
         "g": "כִּי־חִנָּם"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:8",
-    "trans": "",
+    "trans": "그가 알지 못하는 사이에 멸망(쇼아)이 그에게 오고, 그가 숨긴 그의 그물이 그를 잡아, 멸망 속으로 그가 거기에 빠지게 하소서.",
     "words": [
       {
         "g": "תְּבוֹאֵהוּ"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:9",
-    "trans": "",
+    "trans": "그러면 나의 영혼이 여호와 안에서 기뻐하고, 그의 구원 안에서 즐거워하리이다.",
     "words": [
       {
         "g": "וְנַפְשִׁי"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:10",
-    "trans": "",
+    "trans": "나의 모든 뼈들이 말하리이다. \"여호와여, 누가 당신과 같습니까? 고난받는 자를 그보다 강한 자에게서, 고난받는 자와 궁핍한 자를 그를 약탈하는 자에게서 건지시는 이여.\"",
     "words": [
       {
         "g": "כָּל"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:11",
-    "trans": "",
+    "trans": "폭력의 증인들(에데 하마스)이 일어나, 내가 알지 못하는 것을 나에게 묻습니다.",
     "words": [
       {
         "g": "יְקוּמוּן"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:12",
-    "trans": "",
+    "trans": "그들이 좋은 것 대신 악을 나에게 갚으니, 나의 영혼에 외로움(쉐콜)입니다.",
     "words": [
       {
         "g": "יְשַׁלְּמוּנִי"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:13",
-    "trans": "",
+    "trans": "그러나 나는, 그들이 병들었을 때에 나의 옷은 굵은 베였고, 금식으로 나의 영혼을 괴롭혔으며(인니티), 나의 기도가 나의 품으로 돌아왔습니다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -382,7 +382,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:14",
-    "trans": "",
+    "trans": "친구나 형제에게 하듯이 내가 다녔고, 어머니를 애도하는 자처럼 검은 (옷을 입고) 몸을 숙였습니다.",
     "words": [
       {
         "g": "כְּרֵעַ־כְּאָח"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:15",
-    "trans": "",
+    "trans": "그러나 나의 넘어짐에 그들이 기뻐하며 모였으니, 내가 알지 못하는 때리는 자들(네킴)이 내 위에 모여 찢고 잠잠하지 않았습니다.",
     "words": [
       {
         "g": "וּבְצַלְעִי"
@@ -444,7 +444,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:16",
-    "trans": "",
+    "trans": "빵 조각을 위하여 비웃는 불경건한 자들(하네페 라아게 마오그)처럼, 나를 향하여 그들의 이를 갈았습니다.",
     "words": [
       {
         "g": "בְּחַנְפֵי"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:17",
-    "trans": "",
+    "trans": "주(아도나이)여, 언제까지 보시겠습니까? 나의 영혼을 그들의 멸망들에서, 나의 하나뿐인 것(예히다티)을 젊은 사자들에게서 돌이키소서.",
     "words": [
       {
         "g": "אֲדֹנָי"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:18",
-    "trans": "",
+    "trans": "내가 큰 회중(카할 라브) 가운데서 당신을 찬양하고(오데카), 강한 백성 가운데서 당신을 찬송하리이다.",
     "words": [
       {
         "g": "אוֹדְךָ"
@@ -525,7 +525,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:19",
-    "trans": "",
+    "trans": "거짓으로 나의 원수 된 자들이 나를 이겨 기뻐하지 못하게 하시고, 까닭 없이 나를 미워하는 자들이 눈짓하지(이크레추 아인) 못하게 하소서.",
     "words": [
       {
         "g": "אַל־יִשְׂמְחוּ־לִי"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:20",
-    "trans": "",
+    "trans": "그들은 평화(샬롬)를 말하지 않고, 땅의 고요한 자들(리그에 에레츠)을 향하여 속임의 말들을 꾀하기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:21",
-    "trans": "",
+    "trans": "그리고 그들이 나를 향하여 그들의 입을 크게 벌리고 말하였습니다. \"아하, 아하(헤아흐), 우리 눈이 보았다.\"",
     "words": [
       {
         "g": "וַיַּרְחִיבוּ"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:22",
-    "trans": "",
+    "trans": "당신께서 보셨습니다, 여호와여. 잠잠하지 마소서. 주여, 나에게서 멀리하지 마소서.",
     "words": [
       {
         "g": "רָאִיתָה"
@@ -640,7 +640,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:23",
-    "trans": "",
+    "trans": "깨소서, 그리고 나의 공의(미쉬파티)를 위하여 일어나소서, 나의 하나님, 나의 주여, 나의 소송(리비)을 위하여.",
     "words": [
       {
         "g": "הָעִירָה"
@@ -665,7 +665,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:24",
-    "trans": "",
+    "trans": "당신의 의대로 나를 재판하소서, 여호와 나의 하나님이여. 그들이 나를 이겨 기뻐하지 못하게 하소서.",
     "words": [
       {
         "g": "שָׁפְטֵנִי"
@@ -687,7 +687,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:25",
-    "trans": "",
+    "trans": "그들이 그들의 마음에 말하지 못하게 하소서. \"아하, 우리의 소원(나프쉐누)이다.\" 그들이 말하지 못하게 하소서. \"우리가 그를 삼켰다.\"",
     "words": [
       {
         "g": "אַל־יֹאמְרוּ"
@@ -712,7 +712,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:26",
-    "trans": "",
+    "trans": "나의 재앙에 기뻐하는 자들이 함께 부끄러워하고 낯이 붉어지게 하소서. 나를 향하여 크게 하는 자들이 수치와 욕을 입게 하소서.",
     "words": [
       {
         "g": "יֵבֹשׁוּ"
@@ -746,7 +746,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:27",
-    "trans": "",
+    "trans": "나의 의를 기뻐하는 자들이 환호하고 즐거워하며, 항상 말하게 하소서. \"그의 종의 평안(셸롬)을 기뻐하시는 여호와께서 크시다.\"",
     "words": [
       {
         "g": "יָרֹנּוּ"
@@ -786,7 +786,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms35'] = [
   },
   {
     "ref": "시편 35:28",
-    "trans": "",
+    "trans": "그리고 나의 혀가 당신의 의를, 온종일 당신의 찬양을 읊조리리이다(테흐게).",
     "words": [
       {
         "g": "וּלְשׁוֹנִי"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   {
     "ref": "시편 72:1",
-    "trans": "",
+    "trans": "솔로몬의 것. 하나님이여, 당신의 판결들(미쉬파테카)을 왕에게, 당신의 의를 왕의 아들에게 주소서.",
     "words": [
       {
         "g": "לִשְׁלֹמֹה"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:2",
-    "trans": "",
+    "trans": "그가 당신의 백성을 의로, 당신의 고난받는 자들을 공의로 재판하게 하소서.",
     "words": [
       {
         "g": "יָדִין"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:3",
-    "trans": "",
+    "trans": "산들이 백성에게 평화(샬롬)를, 언덕들이 의로 (그것을) 싣게 하소서.",
     "words": [
       {
         "g": "יִשְׂאוּ"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:4",
-    "trans": "",
+    "trans": "그가 백성의 고난받는 자들을 재판하고, 궁핍한 자의 아들들을 구원하며, 압제하는 자를 부수게 하소서.",
     "words": [
       {
         "g": "יִשְׁפֹּט"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:5",
-    "trans": "",
+    "trans": "해와 함께, 그리고 달 앞에서 대대로 그들이 당신을 경외하게 하소서.",
     "words": [
       {
         "g": "יִירָאוּךָ"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:6",
-    "trans": "",
+    "trans": "그가 벤 풀 위에 내리는 비처럼, 땅을 적시는 소나기들(제르지프)처럼 내려오게 하소서.",
     "words": [
       {
         "g": "יֵרֵד"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:7",
-    "trans": "",
+    "trans": "그의 날들에 의인(차디크)이 꽃피고, 달이 없어질 때까지 평화가 많게 하소서.",
     "words": [
       {
         "g": "יִפְרַח־בְּיָמָיו"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:8",
-    "trans": "",
+    "trans": "그리고 그가 바다에서 바다까지, 강에서부터 땅의 끝들까지 다스리게 하소서.",
     "words": [
       {
         "g": "וְיֵרְדְּ"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:9",
-    "trans": "",
+    "trans": "그의 앞에 광야의 사람들(치임)이 꿇어 엎드리고, 그의 원수들이 티끌을 핥게 하소서.",
     "words": [
       {
         "g": "לְפָנָיו"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:10",
-    "trans": "",
+    "trans": "다시스와 섬들의 왕들이 예물(민하)을 돌려 드리고, 스바와 시바의 왕들이 선물(에쉬카르)을 바치게 하소서.",
     "words": [
       {
         "g": "מַלְכֵי"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:11",
-    "trans": "",
+    "trans": "그리고 모든 왕들이 그에게 엎드리고, 모든 민족들이 그를 섬기게 하소서.",
     "words": [
       {
         "g": "וְיִשְׁתַּחֲווּ־לוֹ"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:12",
-    "trans": "",
+    "trans": "그가 부르짖는 궁핍한 자와, 돕는 자가 없는 고난받는 자를 건지기 때문입니다.",
     "words": [
       {
         "g": "כִּי־יַצִּיל"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:13",
-    "trans": "",
+    "trans": "그가 약한 자(달)와 궁핍한 자를 불쌍히 여기고, 궁핍한 자들의 영혼(나프쇼트)을 구원하리이다.",
     "words": [
       {
         "g": "יָחֹס"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:14",
-    "trans": "",
+    "trans": "압제와 폭력에서 그가 그들의 영혼을 구속하리니(이그알), 그들의 피가 그의 눈에 귀하리이다.",
     "words": [
       {
         "g": "מִתּוֹךְ"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:15",
-    "trans": "",
+    "trans": "그리고 그가 살아서 그에게 스바의 금이 주어지고, 그를 위하여 그가 항상 기도하며, 온종일 그를 축복하게 하소서.",
     "words": [
       {
         "g": "וִיחִי"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:16",
-    "trans": "",
+    "trans": "땅에, 산들의 꼭대기에 곡식이 풍성하여(피스사트 바르), 그것의 열매가 레바논처럼 흔들리고, 성읍에서 그들이 땅의 풀처럼 꽃피게 하소서.",
     "words": [
       {
         "g": "יְהִי"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:17",
-    "trans": "",
+    "trans": "그의 이름이 영원히 있고, 해 앞에서 그의 이름이 자라게(케티브 야닌, 케레 인논) 하소서. 그리고 그 안에서 그들이 스스로 복을 빌고, 모든 민족들이 그를 복되다 하게 하소서.",
     "words": [
       {
         "g": "יְהִי"
@@ -476,7 +476,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:18",
-    "trans": "",
+    "trans": "여호와 하나님, 이스라엘의 하나님께서 송축받으시기를, 홀로 놀라운 일들을 행하시는 이시다.",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:19",
-    "trans": "",
+    "trans": "그리고 그의 영광의 이름이 영원히 송축받으시고, 그의 영광이 온 땅을 채우기를. 아멘, 그리고 아멘.",
     "words": [
       {
         "g": "וּבָרוּךְ"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms72'] = [
   },
   {
     "ref": "시편 72:20",
-    "trans": "",
+    "trans": "이새의 아들 다윗의 기도들이 끝났다(칼루).",
     "words": [
       {
         "g": "כָּלּוּ"

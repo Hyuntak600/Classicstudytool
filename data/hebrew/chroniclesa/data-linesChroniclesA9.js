@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   {
     "ref": "역대상 9:1",
-    "trans": "",
+    "trans": "그리고 온 이스라엘이 족보에 기록되었다(히트야흐수). 그리고 보라, 그들이 이스라엘 왕들의 책에 기록되어 있다. 그리고 유다는 그들의 범죄(마알람) 때문에 바벨론으로 포로로 잡혀갔다",
     "words": [
       {
         "g": "וְכָל־יִשְׂרָאֵל"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:2",
-    "trans": "",
+    "trans": "그리고 그들의 소유, 그들의 성읍들에 처음 거주한 자들은 이스라엘과 제사장들과 레위인들과 느디님 사람들(한네티님)이었다",
     "words": [
       {
         "g": "וְהַיּוֹשְׁבִים"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:3",
-    "trans": "",
+    "trans": "그리고 예루살렘에는 유다의 자손들 중에서와 베냐민의 자손들 중에서와 에브라임과 므낫세의 자손들 중에서 거주하였다",
     "words": [
       {
         "g": "וּבִירוּשָׁלִַם"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:4",
-    "trans": "",
+    "trans": "유다의 아들 베레스의 자손들 중에서 바니의 아들 이므리의 아들 오므리의 아들 암미훗의 아들 우대였다",
     "words": [
       {
         "g": "עוּתַי"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:5",
-    "trans": "",
+    "trans": "그리고 실로 사람 중에서 맏아들 아사야와 그의 아들들이었다",
     "words": [
       {
         "g": "וּמִן־הַשִּׁילוֹנִי"
@@ -155,7 +155,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:6",
-    "trans": "",
+    "trans": "그리고 세라의 자손들 중에서 여우엘과 그들의 형제들, 육백구십이었다",
     "words": [
       {
         "g": "וּמִן־בְּנֵי־זֶרַח"
@@ -177,7 +177,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:7",
-    "trans": "",
+    "trans": "그리고 베냐민의 자손들 중에서 핫스누아의 아들 호다위아의 아들 므술람의 아들 살루와",
     "words": [
       {
         "g": "וּמִן־בְּנֵי"
@@ -202,7 +202,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:8",
-    "trans": "",
+    "trans": "그리고 여로함의 아들 이브느야와 미그리의 아들 웃시의 아들 엘라와 이브니야의 아들 르우엘의 아들 스바댜의 아들 므술람이었다",
     "words": [
       {
         "g": "וְיִבְנְיָה"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:9",
-    "trans": "",
+    "trans": "그리고 그들의 세대대로 그들의 형제들이 구백오십육이었다. 이 모든 사람들이 그들의 조상들의 집에 따라 조상들의 우두머리들이었다",
     "words": [
       {
         "g": "וַאֲחֵיהֶם"
@@ -279,7 +279,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:10",
-    "trans": "",
+    "trans": "그리고 제사장들 중에서 여다야와 여호야립과 야긴과",
     "words": [
       {
         "g": "וּמִן־הַכֹּהֲנִים"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:11",
-    "trans": "",
+    "trans": "그리고 하나님의 집의 관리자(네기드) 아히둡의 아들 므라욧의 아들 사독의 아들 므술람의 아들 힐기야의 아들 아사랴와",
     "words": [
       {
         "g": "וַעֲזַרְיָה"
@@ -332,7 +332,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:12",
-    "trans": "",
+    "trans": "그리고 말기야의 아들 바스훌의 아들 여로함의 아들 아다야와, 임멜의 아들 므실레밋의 아들 므술람의 아들 야세라의 아들 아디엘의 아들 마아새였다",
     "words": [
       {
         "g": "וַעֲדָיָה"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:13",
-    "trans": "",
+    "trans": "그리고 그들의 형제들, 그들의 조상들의 집의 우두머리들이 천칠백육십이었으니, 하나님의 집의 섬기는 일의 용사들이었다",
     "words": [
       {
         "g": "וַאֲחֵיהֶם"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:14",
-    "trans": "",
+    "trans": "그리고 레위인들 중에서 므라리의 자손들 중 하사뱌의 아들 아스리감의 아들 핫숩의 아들 스마야와",
     "words": [
       {
         "g": "וּמִן־הַלְוִיִּם"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:15",
-    "trans": "",
+    "trans": "그리고 박박갈과 헤레스와 갈랄과 아삽의 아들 시그리의 아들 미가의 아들 맛다냐와",
     "words": [
       {
         "g": "וּבַקְבַּקַּר"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:16",
-    "trans": "",
+    "trans": "그리고 여두둔의 아들 갈랄의 아들 스마야의 아들 오바댜와, 느도바 사람의 마을들에 거주한 엘가나의 아들 아사의 아들 베레갸였다",
     "words": [
       {
         "g": "וְעֹבַדְיָה"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:17",
-    "trans": "",
+    "trans": "그리고 문지기들(하쇼아림)은 살룸과 악굽과 달몬과 아히만과 그들의 형제들이었다. 살룸이 우두머리였다",
     "words": [
       {
         "g": "וְהַשֹּׁעֲרִים"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:18",
-    "trans": "",
+    "trans": "그리고 지금까지 그가 동쪽 왕의 문에 있었다. 그들이 레위 자손들의 진영들의 문지기들이었다",
     "words": [
       {
         "g": "וְעַד־הֵנָּה"
@@ -573,7 +573,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:19",
-    "trans": "",
+    "trans": "그리고 고라의 아들 에비아삽의 아들 고레의 아들 살룸과 그의 조상들의 집의 그의 형제들, 고라 사람들은 섬기는 일 위에 있어 장막의 문지방들을 지키는 자들이었다. 그리고 그들의 조상들은 여호와의 진영 위에 있어 입구를 지키는 자들이었다",
     "words": [
       {
         "g": "וְשַׁלּוּם"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:20",
-    "trans": "",
+    "trans": "그리고 엘르아살의 아들 비느하스가 전에 그들 위에 관리자였다. 여호와께서 그와 함께 계셨다",
     "words": [
       {
         "g": "וּפִינְחָס"
@@ -665,7 +665,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:21",
-    "trans": "",
+    "trans": "므셀레먀의 아들 스가랴는 회막의 입구의 문지기였다",
     "words": [
       {
         "g": "זְכַרְיָה"
@@ -693,7 +693,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:22",
-    "trans": "",
+    "trans": "문지방들의 문지기로 택하여진 그들 모두가 이백십이였다. 그들이 그들의 마을들에서 족보에 기록되었다. 다윗과 선견자(하로에) 사무엘이 그들을 그들의 신실함(베에무나탐)으로 세웠다",
     "words": [
       {
         "g": "כֻּלָּם"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:23",
-    "trans": "",
+    "trans": "그리고 그들과 그들의 아들들은 여호와의 집, 장막의 집의 문들 위에서 지키는 일(미쉬마로트)을 하였다",
     "words": [
       {
         "g": "וְהֵם"
@@ -773,7 +773,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:24",
-    "trans": "",
+    "trans": "사방에 문지기들이 있었으니, 동쪽과 서쪽과 북쪽과 남쪽이었다",
     "words": [
       {
         "g": "לְאַרְבַּע"
@@ -804,7 +804,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:25",
-    "trans": "",
+    "trans": "그리고 그들의 마을들에 있는 그들의 형제들이 칠 일마다 때때로 이들과 함께 오곤 하였다",
     "words": [
       {
         "g": "וַאֲחֵיהֶם"
@@ -835,7 +835,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:26",
-    "trans": "",
+    "trans": "그 네 우두머리 문지기들이 신실하게 있었기 때문이다. 그들은 레위인들이었다. 그리고 그들은 하나님의 집의 방들(레샤코트)과 보물 창고들 위에 있었다",
     "words": [
       {
         "g": "כִּי"
@@ -884,7 +884,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:27",
-    "trans": "",
+    "trans": "그리고 그들이 하나님의 집 둘레에서 밤을 지냈다, 그들에게 지키는 일이 있었고 그들이 아침마다 열쇠(마프테아흐)를 맡았기 때문이다",
     "words": [
       {
         "g": "וּסְבִיבוֹת"
@@ -918,7 +918,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:28",
-    "trans": "",
+    "trans": "그리고 그들 중에서 섬기는 일의 기구들 위에 있는 자들이 있었으니, 그들이 수를 세어 그것들을 들여오고 수를 세어 내갔다",
     "words": [
       {
         "g": "וּמֵהֶם"
@@ -946,7 +946,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:29",
-    "trans": "",
+    "trans": "그리고 그들 중에서 기구들 위에, 그리고 성소의 모든 기구들 위에, 그리고 고운 가루와 포도주와 기름과 유향과 향품들 위에 맡겨진 자들이 있었다",
     "words": [
       {
         "g": "וּמֵהֶם"
@@ -986,7 +986,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:30",
-    "trans": "",
+    "trans": "그리고 제사장들의 아들들 중에서 향품들의 향유(미르카하트 라베사밈)를 섞는 자들이 있었다",
     "words": [
       {
         "g": "וּמִן־בְּנֵי"
@@ -1008,7 +1008,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:31",
-    "trans": "",
+    "trans": "그리고 레위인들 중의 맛디댜, 그는 고라 사람 살룸의 맏아들이었는데, 굽는 것(하하비팀)의 일을 신실하게 맡았다",
     "words": [
       {
         "g": "וּמַתִּתְיָה"
@@ -1045,7 +1045,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:32",
-    "trans": "",
+    "trans": "그리고 그핫 사람의 자손들 중에서 그들의 형제들 중 일부는 진설병(레헴 함마아라케트) 위에 있어 안식일마다 준비하였다",
     "words": [
       {
         "g": "וּמִן־בְּנֵי"
@@ -1076,7 +1076,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:33",
-    "trans": "",
+    "trans": "그리고 이들은 노래하는 자들, 레위인들의 조상들의 우두머리들로 방들에서 (다른 일에서) 놓인 자들(페투림)이었다, 낮과 밤에 그들이 그 일에 있었기 때문이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1116,7 +1116,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:34",
-    "trans": "",
+    "trans": "이들은 그들의 세대대로 레위인들의 조상들의 우두머리들, 우두머리들이었다. 이들이 예루살렘에 거주하였다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1150,7 +1150,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:35",
-    "trans": "",
+    "trans": "그리고 기브온에는 기브온의 아버지 여이엘이 거주하였고, 그의 아내의 이름은 마아가였다",
     "words": [
       {
         "g": "וּבְגִבְעוֹן"
@@ -1178,7 +1178,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:36",
-    "trans": "",
+    "trans": "그리고 그의 맏아들 압돈과 술과 기스와 바알과 넬과 나답과",
     "words": [
       {
         "g": "וּבְנוֹ"
@@ -1209,7 +1209,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:37",
-    "trans": "",
+    "trans": "그리고 그돌과 아히오와 스가랴와 미글롯이었다",
     "words": [
       {
         "g": "וּגְדוֹר"
@@ -1228,7 +1228,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:38",
-    "trans": "",
+    "trans": "그리고 미글롯이 시므암을 낳았다. 그리고 그들도 그들의 형제들 맞은편에서 예루살렘에 그들의 형제들과 함께 거주하였다",
     "words": [
       {
         "g": "וּמִקְלוֹת"
@@ -1262,7 +1262,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:39",
-    "trans": "",
+    "trans": "그리고 넬이 기스를 낳았고, 기스가 사울을 낳았고, 사울이 요나단과 말기수아와 아비나답과 에스바알을 낳았다",
     "words": [
       {
         "g": "וְנֵר"
@@ -1305,7 +1305,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:40",
-    "trans": "",
+    "trans": "그리고 요나단의 아들은 므립바알이었다. 그리고 므립바알이 미가를 낳았다",
     "words": [
       {
         "g": "וּבֶן־יְהוֹנָתָן"
@@ -1330,7 +1330,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:41",
-    "trans": "",
+    "trans": "그리고 미가의 아들들은 비돈과 멜렉과 다레아였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1352,7 +1352,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:42",
-    "trans": "",
+    "trans": "그리고 아하스가 야라를 낳았고, 야라가 알레멧과 아스마웻과 시므리를 낳았다. 그리고 시므리가 모사를 낳았다",
     "words": [
       {
         "g": "וְאָחָז"
@@ -1392,7 +1392,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:43",
-    "trans": "",
+    "trans": "그리고 모사가 비느아를 낳았다. 그리고 그의 아들 르바야, 그의 아들 엘르아사, 그의 아들 아셀이었다",
     "words": [
       {
         "g": "וּמוֹצָא"
@@ -1426,7 +1426,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA9'] = [
   },
   {
     "ref": "역대상 9:44",
-    "trans": "",
+    "trans": "그리고 아셀에게 아들 여섯이 있었고, 이것들은 그들의 이름들이다. 아스리감, 보그루, 이스마엘, 스아랴, 오바댜, 하난. 이들이 아셀의 아들들이었다",
     "words": [
       {
         "g": "וּלְאָצֵל"

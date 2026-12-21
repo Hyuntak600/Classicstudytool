@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   {
     "ref": "역대상 27:1",
-    "trans": "",
+    "trans": "그리고 이스라엘의 자손들은 그들의 수대로 조상들의 우두머리들과 천부장들과 백부장들과 그들의 관리들이었으니, 반열들의 모든 일에 왕을 섬기는 자들이었다. 해의 모든 달들에 달마다 들어오고 나가는 자들, 한 반열이 이만 사천이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -88,7 +88,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:2",
-    "trans": "",
+    "trans": "첫째 달의 첫째 반열 위에는 삽디엘의 아들 야소브암이 있었다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "עַל"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:3",
-    "trans": "",
+    "trans": "그는 베레스의 자손들 중에서 첫째 달의 군대의 모든 지휘관들의 우두머리였다",
     "words": [
       {
         "g": "מִן־בְּנֵי־פֶרֶץ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:4",
-    "trans": "",
+    "trans": "그리고 둘째 달의 반열 위에는 아호아 사람 도대가, 그리고 그의 반열, 관리자 미글롯이 있었다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "וְעַל"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:5",
-    "trans": "",
+    "trans": "셋째 달의 군대의 셋째 지휘관은 수석 제사장 여호야다의 아들 브나야였다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "שַׂר"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:6",
-    "trans": "",
+    "trans": "그 브나야는 삼십 명의 용사요 삼십 명 위에 있었다. 그리고 그의 반열에는 그의 아들 암미사밧이 (있었다)",
     "words": [
       {
         "g": "הוּא"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:7",
-    "trans": "",
+    "trans": "넷째 달의 넷째는 요압의 형제 아사헬이었고, 그의 뒤에 그의 아들 스바댜가 (있었다). 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "הָרְבִיעִי"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:8",
-    "trans": "",
+    "trans": "다섯째 달의 다섯째 지휘관은 이스라 사람 삼훗이었다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "הַחַמִישִׁי"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:9",
-    "trans": "",
+    "trans": "여섯째 달의 여섯째는 드고아 사람 익게스의 아들 이라였다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "הַשִּׁשִּׁי"
@@ -414,7 +414,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:10",
-    "trans": "",
+    "trans": "일곱째 달의 일곱째는 에브라임의 자손들 중의 블론 사람 헬레스였다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "הַשְּׁבִיעִי"
@@ -457,7 +457,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:11",
-    "trans": "",
+    "trans": "여덟째 달의 여덟째는 세라 사람 중의 후사 사람 십브개였다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "הַשְּׁמִינִי"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:12",
-    "trans": "",
+    "trans": "아홉째 달의 아홉째는 베냐민 사람 중의 아나돗 사람 아비에셀이었다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "הַתְּשִׁיעִי"
@@ -537,7 +537,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:13",
-    "trans": "",
+    "trans": "열째 달의 열째는 세라 사람 중의 느도바 사람 마하래였다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "הָעֲשִׂירִי"
@@ -577,7 +577,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:14",
-    "trans": "",
+    "trans": "열한째 달의 열한째는 에브라임의 자손들 중의 비라돈 사람 브나야였다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "עַשְׁתֵּי־עָשָׂר"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:15",
-    "trans": "",
+    "trans": "열두째 달의 열두째는 옷니엘에게서 난 느도바 사람 헬대였다. 그리고 그의 반열에 이만 사천이 있었다",
     "words": [
       {
         "g": "הַשְּׁנֵים"
@@ -666,7 +666,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:16",
-    "trans": "",
+    "trans": "그리고 이스라엘의 지파들 위에는, 르우벤 사람의 관리자 시그리의 아들 엘리에셀, 시므온 사람의 마아가의 아들 스바댜,",
     "words": [
       {
         "g": "וְעַל"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:17",
-    "trans": "",
+    "trans": "레위의 그무엘의 아들 하사뱌, 아론의 사독,",
     "words": [
       {
         "g": "לְלֵוִי"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:18",
-    "trans": "",
+    "trans": "유다의 다윗의 형제들 중의 엘리후, 잇사갈의 미가엘의 아들 오므리,",
     "words": [
       {
         "g": "לִיהוּדָה"
@@ -753,7 +753,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:19",
-    "trans": "",
+    "trans": "스불론의 오바댜의 아들 이스마야, 납달리의 아스리엘의 아들 여레못,",
     "words": [
       {
         "g": "לִזְבוּלֻן"
@@ -778,7 +778,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:20",
-    "trans": "",
+    "trans": "에브라임의 자손들의 아사시야의 아들 호세아, 므낫세 지파의 절반의 브다야의 아들 요엘,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -812,7 +812,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:21",
-    "trans": "",
+    "trans": "길르앗에 있는 므낫세 절반의 스가랴의 아들 잇도, 베냐민의 아브넬의 아들 야아시엘,",
     "words": [
       {
         "g": "לַחֲצִי"
@@ -843,7 +843,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:22",
-    "trans": "",
+    "trans": "단의 여로함의 아들 아사렐이었다. 이들이 이스라엘의 지파들의 지휘관들이었다",
     "words": [
       {
         "g": "לְדָן"
@@ -871,7 +871,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:23",
-    "trans": "",
+    "trans": "그리고 다윗이 이십 세 이하는 그들의 수를 세지 않았으니, 여호와께서 이스라엘을 하늘의 별들같이 많게 하시겠다고 말씀하셨기 때문이다",
     "words": [
       {
         "g": "וְלֹא־נָשָׂא"
@@ -920,7 +920,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:24",
-    "trans": "",
+    "trans": "스루야의 아들 요압이 세기 시작하였으나 끝내지 않았다. 그리고 이 일 때문에 이스라엘 위에 진노(케체프)가 있었다. 그리고 그 수가 다윗 왕의 날들의 일들의 기록(미스파르 디브레 하야밈)에 올라가지 않았다",
     "words": [
       {
         "g": "יוֹאָב"
@@ -978,7 +978,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:25",
-    "trans": "",
+    "trans": "그리고 왕의 보물들 위에는 아디엘의 아들 아스마웻이 있었다. 그리고 들과 성읍들과 마을들과 망대들에 있는 창고들 위에는 웃시야의 아들 요나단이 있었다",
     "words": [
       {
         "g": "וְעַל"
@@ -1024,7 +1024,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:26",
-    "trans": "",
+    "trans": "그리고 땅을 경작하는(라아보다트 하아다마) 들의 일을 하는 자들 위에는 글룹의 아들 에스리가 있었다",
     "words": [
       {
         "g": "וְעַל"
@@ -1055,7 +1055,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:27",
-    "trans": "",
+    "trans": "그리고 포도원들 위에는 라마 사람 시므이가 있었다. 그리고 포도원들에 있는 포도주의 창고들 위에는 스밤 사람 삽디가 있었다",
     "words": [
       {
         "g": "וְעַל־הַכְּרָמִים"
@@ -1089,7 +1089,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:28",
-    "trans": "",
+    "trans": "그리고 평지에 있는 올리브나무들과 돌무화과나무들 위에는 게델 사람 바알하난이 있었다. 그리고 기름의 창고들 위에는 요아스가 있었다",
     "words": [
       {
         "g": "וְעַל־הַזֵּיתִים"
@@ -1126,7 +1126,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:29",
-    "trans": "",
+    "trans": "그리고 사론에서 먹이는 소 떼 위에는 사론 사람 시드래가 있었다. 그리고 골짜기들에 있는 소 떼 위에는 아들래의 아들 사밧이 있었다",
     "words": [
       {
         "g": "וְעַל־הַבָּקָר"
@@ -1160,7 +1160,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:30",
-    "trans": "",
+    "trans": "그리고 낙타들 위에는 이스마엘 사람 오빌이 있었다. 그리고 나귀들 위에는 메로놋 사람 예드야가 있었다",
     "words": [
       {
         "g": "וְעַל־הַגְּמַלִּים"
@@ -1185,7 +1185,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:31",
-    "trans": "",
+    "trans": "그리고 양 떼 위에는 하갈 사람 야시스가 있었다. 이 모두가 다윗 왕에게 속한 재산(라르쿠시)의 지휘관들이었다",
     "words": [
       {
         "g": "וְעַל־הַצֹּאן"
@@ -1219,7 +1219,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:32",
-    "trans": "",
+    "trans": "그리고 다윗의 숙부 요나단은 조언자, 분별 있는 사람(이쉬 메빈), 서기관이었다. 그리고 학모니의 아들 여히엘은 왕의 아들들과 함께 있었다",
     "words": [
       {
         "g": "וִיהוֹנָתָן"
@@ -1256,7 +1256,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:33",
-    "trans": "",
+    "trans": "그리고 아히도벨은 왕의 조언자였다. 그리고 아렉 사람 후새는 왕의 벗(레아 함멜레크)이었다",
     "words": [
       {
         "g": "וַאֲחִיתֹפֶל"
@@ -1284,7 +1284,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA27'] = [
   },
   {
     "ref": "역대상 27:34",
-    "trans": "",
+    "trans": "그리고 아히도벨 뒤에는 브나야의 아들 여호야다와 아비아달이 있었다. 그리고 왕의 군대 장관은 요압이었다",
     "words": [
       {
         "g": "וְאַחֲרֵי"

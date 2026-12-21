@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   {
     "ref": "시편 69:1",
-    "trans": "",
+    "trans": "지휘자에게, 백합화(쇼샨님)에 맞추어, 다윗의 것.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:2",
-    "trans": "",
+    "trans": "나를 구원하소서, 하나님이여, 물이 나의 영혼(네페쉬)까지 들어왔기 때문입니다.",
     "words": [
       {
         "g": "הוֹשִׁיעֵנִי"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:3",
-    "trans": "",
+    "trans": "내가 깊은 수렁(예웬 메출라)에 빠져 설 곳이 없고, 내가 물의 깊은 곳들에 들어가니 물살(쉽볼레트)이 나를 덮었습니다.",
     "words": [
       {
         "g": "טָבַעְתִּי"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:4",
-    "trans": "",
+    "trans": "내가 나의 부르짖음으로 지쳤고, 나의 목구멍이 말랐으며, 나의 하나님을 기다리다가 나의 눈이 쇠하였습니다.",
     "words": [
       {
         "g": "יָגַעְתִּי"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:5",
-    "trans": "",
+    "trans": "까닭 없이(힌남) 나를 미워하는 자들이 나의 머리털보다 많고, 거짓으로 나의 원수 된 자들, 나를 끊으려는 자들이 강하니, 내가 빼앗지 않은 것을 그때에 내가 돌려주어야 합니다.",
     "words": [
       {
         "g": "רַבּוּ"
@@ -155,7 +155,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:6",
-    "trans": "",
+    "trans": "하나님이여, 당신께서 나의 어리석음을 아시고, 나의 죄들(아쉬모타이)이 당신에게서 숨겨지지 않았습니다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:7",
-    "trans": "",
+    "trans": "당신을 기다리는 자들이 나 때문에 부끄러워하지 않게 하소서, 주 만군의 여호와여. 당신을 찾는 자들이 나 때문에 욕을 당하지 않게 하소서, 이스라엘의 하나님이여.",
     "words": [
       {
         "g": "אַל־יֵבֹשׁוּ"
@@ -223,7 +223,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:8",
-    "trans": "",
+    "trans": "당신 때문에 내가 모욕을 졌고, 수치가 나의 얼굴을 덮었기 때문입니다.",
     "words": [
       {
         "g": "כִּי־עָלֶיךָ"
@@ -248,7 +248,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:9",
-    "trans": "",
+    "trans": "내가 나의 형제들에게 낯선 자(무자르)가 되었고, 내 어머니의 아들들에게 이방인이 되었습니다.",
     "words": [
       {
         "g": "מוּזָר"
@@ -273,7 +273,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:10",
-    "trans": "",
+    "trans": "당신의 집을 위한 열심(킨아트)이 나를 삼켰고, 당신을 모욕하는 자들의 모욕이 내 위에 떨어졌기 때문입니다.",
     "words": [
       {
         "g": "כִּי־קִנְאַת"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:11",
-    "trans": "",
+    "trans": "그리고 내가 금식으로 나의 영혼을 울었더니, 그것이 나에게 모욕이 되었습니다.",
     "words": [
       {
         "g": "וָאֶבְכֶּה"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:12",
-    "trans": "",
+    "trans": "그리고 내가 굵은 베를 나의 옷으로 삼았더니, 내가 그들에게 속담(마샬)이 되었습니다.",
     "words": [
       {
         "g": "וָאֶתְּנָה"
@@ -351,7 +351,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:13",
-    "trans": "",
+    "trans": "성문에 앉은 자들이 나를 두고 읊조리고(야시후), 독주를 마시는 자들의 노래들이 (나를 두고 합니다).",
     "words": [
       {
         "g": "יָשִׂיחוּ"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:14",
-    "trans": "",
+    "trans": "그러나 나는, 나의 기도가 당신께 (있으니), 여호와여, 기뻐하심의 때(에트 라촌)입니다. 하나님이여, 당신의 인애(헤세드)의 많음으로, 당신의 구원의 진실로 나에게 대답하소서.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:15",
-    "trans": "",
+    "trans": "나를 진흙에서 건지시고, 내가 빠지지 않게 하소서. 나를 미워하는 자들에게서, 물의 깊은 곳들에서 내가 건짐을 받게 하소서.",
     "words": [
       {
         "g": "הַצִּילֵנִי"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:16",
-    "trans": "",
+    "trans": "물살이 나를 덮지 못하게 하시고, 깊음(메출라)이 나를 삼키지 못하게 하시며, 구덩이가 그것의 입을 내 위에 닫지 못하게 하소서.",
     "words": [
       {
         "g": "אַל־תִּשְׁטְפֵנִי"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:17",
-    "trans": "",
+    "trans": "나에게 대답하소서, 여호와여, 당신의 인애가 좋기 때문입니다. 당신의 긍휼의 많음대로 나에게로 돌이키소서.",
     "words": [
       {
         "g": "עֲנֵנִי"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:18",
-    "trans": "",
+    "trans": "그리고 당신의 얼굴을 당신의 종에게서 숨기지 마소서, 내가 고난 가운데 있기 때문입니다. 서둘러 나에게 대답하소서.",
     "words": [
       {
         "g": "וְאַל־תַּסְתֵּר"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:19",
-    "trans": "",
+    "trans": "나의 영혼에게 가까이 오시어 그것을 구속하소서(게알라). 나의 원수들 때문에 나를 구속하소서(페데니).",
     "words": [
       {
         "g": "קָרְבָה"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:20",
-    "trans": "",
+    "trans": "당신께서 나의 모욕과 나의 수치와 나의 욕됨을 아시니, 나의 모든 대적들이 당신 앞에 있습니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:21",
-    "trans": "",
+    "trans": "모욕이 나의 마음을 깨뜨려 내가 병들었으니(와아누샤), 내가 동정할 자를 기다렸으나 없었고, 위로하는 자들을 (기다렸으나) 찾지 못하였습니다.",
     "words": [
       {
         "g": "חֶרְפָּה"
@@ -618,7 +618,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:22",
-    "trans": "",
+    "trans": "그리고 그들이 나의 음식(바루티)에 쓸개(로쉬)를 넣고, 나의 목마름에 식초(호메츠)를 마시게 하였습니다.",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:23",
-    "trans": "",
+    "trans": "그들의 상이 그들 앞에서 올무가 되고, 평안한 자들에게 덫이 되게 하소서.",
     "words": [
       {
         "g": "יְהִי־שֻׁלְחָנָם"
@@ -665,7 +665,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:24",
-    "trans": "",
+    "trans": "그들의 눈이 어두워져 보지 못하게 하시고, 그들의 허리가 항상 떨게 하소서.",
     "words": [
       {
         "g": "תֶּחְשַׁכְנָה"
@@ -690,7 +690,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:25",
-    "trans": "",
+    "trans": "그들 위에 당신의 노여움(자암)을 쏟으시고, 당신의 코(진노)의 불타는 것이 그들을 따라잡게 하소서.",
     "words": [
       {
         "g": "שְׁפָךְ־עֲלֵיהֶם"
@@ -712,7 +712,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:26",
-    "trans": "",
+    "trans": "그들의 진영(티라탐)이 황폐하게 되고, 그들의 장막들에 거하는 자가 없게 하소서.",
     "words": [
       {
         "g": "תְּהִי־טִירָתָם"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:27",
-    "trans": "",
+    "trans": "당신께서 치신 자를 그들이 쫓았고, 당신께서 상하게 하신 자들의 고통을 그들이 이야기하기 때문입니다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -759,7 +759,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:28",
-    "trans": "",
+    "trans": "그들의 죄악 위에 죄악을 더하시고, 그들이 당신의 의에 들어가지 못하게 하소서.",
     "words": [
       {
         "g": "תְּנָה־עָוֺן"
@@ -778,7 +778,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:29",
-    "trans": "",
+    "trans": "그들이 생명의 책에서 지워지고, 의인들과 함께 기록되지 못하게 하소서.",
     "words": [
       {
         "g": "יִמָּחוּ"
@@ -803,7 +803,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:30",
-    "trans": "",
+    "trans": "그러나 나는 고난받고 아프니(코에브), 하나님이여, 당신의 구원이 나를 높이 두게 하소서.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -828,7 +828,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:31",
-    "trans": "",
+    "trans": "내가 노래로 하나님의 이름을 찬양하고, 감사(토다)로 그를 크게 하리이다.",
     "words": [
       {
         "g": "אֲהַלְלָה"
@@ -850,7 +850,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:32",
-    "trans": "",
+    "trans": "그리고 그것이 여호와께 소보다, 뿔이 나고 굽이 갈라진 수소보다 더 좋으리라.",
     "words": [
       {
         "g": "וְתִיטַב"
@@ -875,7 +875,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:33",
-    "trans": "",
+    "trans": "겸손한 자들(아나윔)이 보고 기뻐하리니, 하나님을 찾는 자들아, 너희의 마음이 살게 하라.",
     "words": [
       {
         "g": "רָאוּ"
@@ -903,7 +903,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:34",
-    "trans": "",
+    "trans": "여호와께서 궁핍한 자들을 들으시고, 그의 갇힌 자들(아시라우)을 멸시하지 않으시기 때문이다.",
     "words": [
       {
         "g": "כִּי־שֹׁמֵעַ"
@@ -928,7 +928,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:35",
-    "trans": "",
+    "trans": "하늘과 땅이 그를 찬양하고, 바다들과 그 안에서 움직이는 모든 것이 (찬양하게) 하라.",
     "words": [
       {
         "g": "יְהַלְלוּהוּ"
@@ -953,7 +953,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:36",
-    "trans": "",
+    "trans": "하나님께서 시온을 구원하시고 유다의 성읍들을 세우시리니, 그들이 거기에 거하고 그것을 소유하리라.",
     "words": [
       {
         "g": "כִּי"
@@ -990,7 +990,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms69'] = [
   },
   {
     "ref": "시편 69:37",
-    "trans": "",
+    "trans": "그리고 그의 종들의 씨가 그것을 상속하고, 그의 이름을 사랑하는 자들이 그 안에 거하리라.",
     "words": [
       {
         "g": "וְזֶרַע"

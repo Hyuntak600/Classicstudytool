@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms128'] = [
   {
     "ref": "시편 128:1",
-    "trans": "",
+    "trans": "올라감의 노래. 복되도다 여호와를 경외하는 모든 자, 그의 길들 안에서 걷는 자는.",
     "words": [
       {
         "g": "שִׁיר"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms128'] = [
   },
   {
     "ref": "시편 128:2",
-    "trans": "",
+    "trans": "너의 손바닥들의 수고를 참으로 네가 먹으리니, 너는 복되고 너에게 좋으리라.",
     "words": [
       {
         "g": "יְגִיעַ"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms128'] = [
   },
   {
     "ref": "시편 128:3",
-    "trans": "",
+    "trans": "너의 아내는 너의 집의 안쪽들(야르케테)에 있는 열매 맺는 포도나무 같고, 너의 아들들은 너의 상 둘레에 있는 올리브 나무의 어린 가지들(쉐틸레) 같으리라.",
     "words": [
       {
         "g": "אֶשְׁתְּךָ"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms128'] = [
   },
   {
     "ref": "시편 128:4",
-    "trans": "",
+    "trans": "보라, 참으로 이렇게 여호와를 경외하는 사내가 복을 받으리라.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms128'] = [
   },
   {
     "ref": "시편 128:5",
-    "trans": "",
+    "trans": "여호와께서 시온에서 너를 축복하시기를. 그리고 너의 생명의 모든 날들에 예루살렘의 좋은 것을 보기를.",
     "words": [
       {
         "g": "יְבָרֶכְךָ"
@@ -155,7 +155,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms128'] = [
   },
   {
     "ref": "시편 128:6",
-    "trans": "",
+    "trans": "그리고 너의 아들들의 아들들을 보기를. 이스라엘 위에 평화가 있기를.",
     "words": [
       {
         "g": "וּרְאֵה־בָנִים"

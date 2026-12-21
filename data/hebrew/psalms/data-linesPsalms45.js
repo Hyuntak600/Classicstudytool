@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   {
     "ref": "시편 45:1",
-    "trans": "",
+    "trans": "지휘자에게, 백합화(쇼샨님)에 맞추어, 고라의 아들들의 마스길, 사랑의 노래(쉬르 예디도트).",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:2",
-    "trans": "",
+    "trans": "나의 마음이 좋은 말로 넘쳐흐르니(라하쉬), 내가 나의 지은 것들을 왕에게 말합니다. 나의 혀는 능숙한 서기관의 붓이다.",
     "words": [
       {
         "g": "רָחַשׁ"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:3",
-    "trans": "",
+    "trans": "당신은 사람의 아들들보다 아름다우시니(요파이파), 은혜(헨)가 당신의 입술에 부어졌습니다. 그러므로 하나님께서 당신을 영원히 축복하셨습니다.",
     "words": [
       {
         "g": "יָפְיָפִיתָ"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:4",
-    "trans": "",
+    "trans": "당신의 칼을 허리에 띠소서, 용사여, 당신의 존귀(호드)와 당신의 위엄(하다르)을.",
     "words": [
       {
         "g": "חֲגוֹר־חַרְבְּךָ"
@@ -130,7 +130,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:5",
-    "trans": "",
+    "trans": "그리고 당신의 위엄으로 형통하소서. 진실과 겸손과 의를 위하여 타소서. 그리고 당신의 오른손이 당신에게 두려운 일들(노라오트)을 가르치게 하소서.",
     "words": [
       {
         "g": "וַהֲדָרְךָ"
@@ -161,7 +161,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:6",
-    "trans": "",
+    "trans": "당신의 화살들은 날카로우니, 백성들이 당신 아래 넘어지고, (화살들이) 왕의 원수들의 마음에 (박힙니다).",
     "words": [
       {
         "g": "חִצֶּיךָ"
@@ -192,7 +192,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:7",
-    "trans": "",
+    "trans": "당신의 보좌, 하나님이여, 영원히 영원하시니, 곧음(미쇼르)의 홀이 당신의 왕국의 홀입니다.",
     "words": [
       {
         "g": "כִּסְאֲךָ"
@@ -223,7 +223,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:8",
-    "trans": "",
+    "trans": "당신께서 의를 사랑하시고 악을 미워하시니, 그러므로 하나님, 당신의 하나님께서 당신의 동료들보다 기쁨의 기름으로 당신에게 기름 부으셨습니다.",
     "words": [
       {
         "g": "אָהַבְתָּ"
@@ -263,7 +263,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:9",
-    "trans": "",
+    "trans": "몰약과 침향(아할로트)과 계피(케치오트)가 당신의 모든 옷이니, 상아 궁전들에서 현악기들(민니)이 당신을 기쁘게 합니다.",
     "words": [
       {
         "g": "מֹר־וַאֲהָלוֹת"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:10",
-    "trans": "",
+    "trans": "왕들의 딸들이 당신의 귀한 여인들 가운데 있고, 왕후(셰갈)가 오빌의 금으로 당신의 오른쪽에 섰습니다.",
     "words": [
       {
         "g": "בְּנוֹת"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:11",
-    "trans": "",
+    "trans": "들으라, 딸아, 그리고 보라, 그리고 너의 귀를 기울이라. 그리고 너의 백성과 너의 아버지의 집을 잊으라.",
     "words": [
       {
         "g": "שִׁמְעִי־בַת"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:12",
-    "trans": "",
+    "trans": "그러면 왕이 너의 아름다움을 탐하시리니(이트아우), 그가 너의 주(아도나이크)이시니 그에게 엎드리라.",
     "words": [
       {
         "g": "וְיִתְאָו"
@@ -378,7 +378,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:13",
-    "trans": "",
+    "trans": "그리고 두로의 딸이 예물로, 백성의 부자들이 너의 얼굴을 달래리라(예할루).",
     "words": [
       {
         "g": "וּבַת־צֹר"
@@ -403,7 +403,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:14",
-    "trans": "",
+    "trans": "왕의 딸은 안에서 온통 영화롭고(케부다), 금으로 짠 것(미쉬베초트 자하브)이 그녀의 옷이다.",
     "words": [
       {
         "g": "כָּל־כְּבוּדָּה"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:15",
-    "trans": "",
+    "trans": "수놓은 옷을 입고 그녀가 왕께 인도되니, 그녀의 뒤를 따르는 처녀들, 그녀의 동무들이 당신께로 이끌려 옵니다.",
     "words": [
       {
         "g": "לִרְקָמוֹת"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:16",
-    "trans": "",
+    "trans": "기쁨과 즐거움으로 그들이 인도되어 왕의 궁전에 들어갑니다.",
     "words": [
       {
         "g": "תּוּבַלְנָה"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:17",
-    "trans": "",
+    "trans": "당신의 조상들 대신 당신의 아들들이 있으리니, 당신께서 그들을 온 땅에 지휘관들(사림)로 세우시리이다.",
     "words": [
       {
         "g": "תַּחַת"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms45'] = [
   },
   {
     "ref": "시편 45:18",
-    "trans": "",
+    "trans": "내가 당신의 이름을 대대로 기억하게 하리니, 그러므로 백성들이 당신을 영원히 영원히 찬양하리이다.",
     "words": [
       {
         "g": "אַזְכִּירָה"

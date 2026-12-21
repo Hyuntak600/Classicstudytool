@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   {
     "ref": "시편 62:1",
-    "trans": "",
+    "trans": "지휘자에게, 여두둔에 맞추어, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:2",
-    "trans": "",
+    "trans": "오직 하나님을 향하여 나의 영혼(나프쉬)이 잠잠하니(두미야), 그에게서 나의 구원이 (나온다).",
     "words": [
       {
         "g": "אַךְ"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:3",
-    "trans": "",
+    "trans": "오직 그가 나의 반석(추리)과 나의 구원, 나의 높은 피난처(미스갑비)시니, 내가 크게 흔들리지 않으리라.",
     "words": [
       {
         "g": "אַךְ־הוּא"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:4",
-    "trans": "",
+    "trans": "언제까지 너희가 사람(이쉬)을 향하여 몰아치려(테호테투) 하느냐? 너희 모두가 죽이리니, 기운 담처럼, 밀린 울타리처럼.",
     "words": [
       {
         "g": "עַד־אָנָה"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:5",
-    "trans": "",
+    "trans": "오직 그의 높은 자리에서 그를 밀어내려고 그들이 꾀하니, 그들이 거짓을 기뻐한다. 그의 입으로 그들이 축복하나, 그들의 속으로는 저주한다. 셀라",
     "words": [
       {
         "g": "אַךְ"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:6",
-    "trans": "",
+    "trans": "오직 하나님을 향하여 잠잠하라, 나의 영혼아. 그에게서 나의 소망(티크와티)이 (나오기) 때문이다.",
     "words": [
       {
         "g": "אַךְ"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:7",
-    "trans": "",
+    "trans": "오직 그가 나의 반석과 나의 구원, 나의 높은 피난처시니, 내가 흔들리지 않으리라.",
     "words": [
       {
         "g": "אַךְ־הוּא"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:8",
-    "trans": "",
+    "trans": "하나님 위에 나의 구원과 나의 영광이 있으니, 나의 힘의 반석, 나의 피난처가 하나님 안에 있다.",
     "words": [
       {
         "g": "עַל־אֱלֹהִים"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:9",
-    "trans": "",
+    "trans": "그를 모든 때에 의지하라, 백성아. 그의 앞에 너희의 마음을 쏟으라. 하나님은 우리의 피난처시다. 셀라",
     "words": [
       {
         "g": "בִּטְחוּ"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:10",
-    "trans": "",
+    "trans": "오직 입김(헤벨)이 사람의 아들들(베네 아담)이요, 거짓이 사내의 아들들(베네 이쉬)이니, 저울에 올리면 그들은 함께 입김보다 가볍다.",
     "words": [
       {
         "g": "אַךְ"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:11",
-    "trans": "",
+    "trans": "압제(오셰크)를 의지하지 말고, 강탈한 것(가젤)으로 헛되게 되지(테흐발루) 말라. 재산이 늘어도 마음을 두지 말라.",
     "words": [
       {
         "g": "אַל־תִּבְטְחוּ"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:12",
-    "trans": "",
+    "trans": "하나님께서 한 번 말씀하셨고, 두 번 내가 이것을 들었으니, 힘(오즈)은 하나님께 (속하였다는 것이다).",
     "words": [
       {
         "g": "אַחַת"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms62'] = [
   },
   {
     "ref": "시편 62:13",
-    "trans": "",
+    "trans": "그리고 당신께, 주(아도나이)여, 인애(헤세드)가 (속하였으니), 당신께서 사람(이쉬)에게 그의 행위대로 갚으시기 때문입니다.",
     "words": [
       {
         "g": "וּלְךָ־אֲדֹנָי"

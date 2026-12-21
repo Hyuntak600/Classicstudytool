@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   {
     "ref": "사무엘하 23:1",
-    "trans": "",
+    "trans": "그리고 이것들은 다윗의 마지막 말들이다. 이새의 아들 다윗의 말(네움), 높이 세워진 사람의 말, 야곱의 하나님의 기름 부음 받은 자, 이스라엘의 노래들의 아름다운 자(네임 제미로트)의 말이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -61,7 +61,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:2",
-    "trans": "",
+    "trans": "여호와의 영이 나를 통하여 말씀하셨고, 그의 말씀이 나의 혀 위에 있다",
     "words": [
       {
         "g": "רוּחַ"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:3",
-    "trans": "",
+    "trans": "이스라엘의 하나님께서 말씀하셨고, 이스라엘의 반석께서 나에게 말씀하셨다. 사람들을 의롭게 다스리는 자(모쉘), 하나님의 경외함으로 다스리는 자는",
     "words": [
       {
         "g": "אָמַר"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:4",
-    "trans": "",
+    "trans": "아침의 빛 같으니, 해가 돋을 때, 구름 없는 아침에, 광채로부터, 비로부터 땅에서 새싹이 (돋듯이)",
     "words": [
       {
         "g": "וּכְאוֹר"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:5",
-    "trans": "",
+    "trans": "나의 집이 하나님(엘)과 함께 이렇지 않으냐? 그가 나에게 영원한 언약(베리트 올람)을 두셨으니, 모든 것에 정돈되고 지켜진 것이다. 나의 모든 구원과 모든 기쁨을 그가 자라게 하지 않으시겠느냐?",
     "words": [
       {
         "g": "כִּי־לֹא־כֵן"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:6",
-    "trans": "",
+    "trans": "그러나 벨리알은 가시같이 모두 내던져진다, 그들은 손으로 취하지 못하기 때문이다",
     "words": [
       {
         "g": "וּבְלִיַּעַל"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:7",
-    "trans": "",
+    "trans": "그리고 그들을 만지는 사람은 쇠와 창 자루로 채워지고, 그리고 그들은 그 자리에서 불로 타고 탄다",
     "words": [
       {
         "g": "וְאִישׁ"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:8",
-    "trans": "",
+    "trans": "이것들은 다윗에게 속한 용사들의 이름들이다. 다그몬 사람 요셉밧세벳, 세 사람의 우두머리, 그는 에센 사람 아디노였다. 한 번에 팔백 명을 죽인 자였다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:9",
-    "trans": "",
+    "trans": "그리고 그 다음은 아호아 사람 도도의 아들 엘르아살, 다윗과 함께한 세 용사 가운데 하나였다. 그들이 거기에서 전쟁을 위하여 모인 블레셋 사람들을 모욕할 때에 이스라엘 사람이 올라갔다",
     "words": [
       {
         "g": "ואחרו"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:10",
-    "trans": "",
+    "trans": "그는 일어나 블레셋 사람들을 쳐서 그의 손이 지치고 그의 손이 칼에 붙기까지 하였다. 그리고 여호와께서 그날에 큰 구원(테슈아 게돌라)을 행하셨다. 그리고 백성은 그의 뒤로 다만 벗기기 위하여(레파쉐트) 돌아왔다",
     "words": [
       {
         "g": "הוּא"
@@ -463,7 +463,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:11",
-    "trans": "",
+    "trans": "그리고 그 다음은 하랄 사람 아게의 아들 삼마였다. 그리고 블레셋 사람들이 무리(라하야)로 모였는데, 거기에 녹두가 가득한 밭의 몫이 있었다. 그리고 백성은 블레셋 사람들 앞에서 도망하였다",
     "words": [
       {
         "g": "וְאַחֲרָיו"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:12",
-    "trans": "",
+    "trans": "그리고 그가 그 몫의 한가운데에 서서 그것을 건지고 블레셋 사람들을 쳤다. 그리고 여호와께서 큰 구원을 행하셨다",
     "words": [
       {
         "g": "וַיִּתְיַצֵּב"
@@ -552,7 +552,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:13",
-    "trans": "",
+    "trans": "그리고 서른 우두머리 가운데 세 사람이 내려가서 추수 때에 아둘람 굴로 다윗에게 왔다. 그리고 블레셋 사람들의 무리는 르바임 골짜기에 진치고 있었다",
     "words": [
       {
         "g": "וַיֵּרְדוּ"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:14",
-    "trans": "",
+    "trans": "그리고 다윗은 그때에 요새에 있었고, 블레셋 사람들의 수비대는 그때에 베들레헴에 있었다",
     "words": [
       {
         "g": "וְדָוִד"
@@ -632,7 +632,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:15",
-    "trans": "",
+    "trans": "그리고 다윗이 사모하여(바이트아우에) 말하였다. \"누가 나에게 성문 곁에 있는 베들레헴의 우물에서 물을 마시게 하랴?\"",
     "words": [
       {
         "g": "וַיִּתְאַוֶּה"
@@ -669,7 +669,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:16",
-    "trans": "",
+    "trans": "그리고 세 용사가 블레셋 사람들의 진을 뚫고 들어가 성문 곁에 있는 베들레헴의 우물에서 물을 길어 들고 다윗에게 왔다. 그러나 그는 그것을 마시기를 원하지 않았고, 그것을 여호와께 부어 드렸다(바야세크)",
     "words": [
       {
         "g": "וַיִּבְקְעוּ"
@@ -733,7 +733,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:17",
-    "trans": "",
+    "trans": "그리고 그가 말하였다. \"멀도다(할릴라) 나에게, 여호와여, 내가 이것을 행하는 것은! 이것이 그들의 목숨을 걸고(베나프쇼탐) 간 사람들의 피가 아니냐?\" 그리고 그는 그것을 마시기를 원하지 않았다. 이것들을 세 용사가 행하였다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -791,7 +791,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:18",
-    "trans": "",
+    "trans": "그리고 스루야의 아들 요압의 형제 아비새, 그는 세 사람의 우두머리였다. 그리고 그가 그의 창을 삼백 명 위에 휘둘러 죽였다. 그리고 그에게 세 사람 가운데 이름이 있었다",
     "words": [
       {
         "g": "וַאֲבִישַׁי"
@@ -843,7 +843,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:19",
-    "trans": "",
+    "trans": "그는 세 사람보다 존귀하지 않으냐? 그리고 그가 그들에게 지휘관이 되었으나, 그 세 사람에게는 미치지 못하였다",
     "words": [
       {
         "g": "מִן־הַשְּׁלֹשָׁה"
@@ -874,7 +874,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:20",
-    "trans": "",
+    "trans": "그리고 갑스엘 출신의 많은 일을 한 용사(이쉬 하일)의 아들 여호야다의 아들 브나야, 그가 모압의 아리엘 두 사람을 쳤다. 그리고 그가 눈 오는 날에 내려가 구덩이 한가운데서 사자를 쳤다",
     "words": [
       {
         "g": "וּבְנָיָהוּ"
@@ -938,7 +938,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:21",
-    "trans": "",
+    "trans": "그리고 그가 이집트 사람, 보기에 (훌륭한) 사람을 쳤다. 그리고 이집트 사람의 손에는 창이 있었다. 그리고 그가 막대기를 가지고 그에게 내려가서 이집트 사람의 손에서 창을 빼앗아 그의 창으로 그를 죽였다",
     "words": [
       {
         "g": "וְהוּא־הִכָּה"
@@ -996,7 +996,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:22",
-    "trans": "",
+    "trans": "이것들을 여호야다의 아들 브나야가 행하였다. 그리고 그에게 세 용사 가운데 이름이 있었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1024,7 +1024,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:23",
-    "trans": "",
+    "trans": "그는 서른 명보다 존귀하였으나 그 세 사람에게는 미치지 못하였다. 그리고 다윗이 그를 그의 경호대(미쉬마아토) 위에 두었다",
     "words": [
       {
         "g": "מִן־הַשְּׁלֹשִׁים"
@@ -1052,7 +1052,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:24",
-    "trans": "",
+    "trans": "요압의 형제 아사헬이 서른 명 가운데 있었다. 베들레헴 출신 도도의 아들 엘하난,",
     "words": [
       {
         "g": "עֲשָׂה־אֵל"
@@ -1080,7 +1080,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:25",
-    "trans": "",
+    "trans": "하롯 사람 삼마, 하롯 사람 엘리가,",
     "words": [
       {
         "g": "שַׁמָּה"
@@ -1099,7 +1099,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:26",
-    "trans": "",
+    "trans": "발디 사람 헬레스, 드고아 사람 익게스의 아들 이라,",
     "words": [
       {
         "g": "חֶלֶץ"
@@ -1121,7 +1121,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:27",
-    "trans": "",
+    "trans": "아나돗 사람 아비에셀, 후사 사람 므분내,",
     "words": [
       {
         "g": "אֲבִיעֶזֶר"
@@ -1140,7 +1140,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:28",
-    "trans": "",
+    "trans": "아호아 사람 살몬, 느도바 사람 마하래,",
     "words": [
       {
         "g": "צַלְמוֹן"
@@ -1159,7 +1159,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:29",
-    "trans": "",
+    "trans": "느도바 사람 바아나의 아들 헬렙, 베냐민 자손의 기브아 출신 리배의 아들 잇대,",
     "words": [
       {
         "g": "חֵלֶב"
@@ -1190,7 +1190,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:30",
-    "trans": "",
+    "trans": "비라돈 사람 브나야, 가아스 시내들 출신 힛대,",
     "words": [
       {
         "g": "בְּנָיָהוּ"
@@ -1212,7 +1212,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:31",
-    "trans": "",
+    "trans": "아르바 사람 아비알본, 바르훔 사람 아스마웻,",
     "words": [
       {
         "g": "אֲבִי־עַלְבוֹן"
@@ -1231,7 +1231,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:32",
-    "trans": "",
+    "trans": "사알본 사람 엘리아바, 야센의 아들들, 요나단,",
     "words": [
       {
         "g": "אֶלְיַחְבָּא"
@@ -1253,7 +1253,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:33",
-    "trans": "",
+    "trans": "하랄 사람 삼마, 아랄 사람 사랄의 아들 아히암,",
     "words": [
       {
         "g": "שַׁמָּה"
@@ -1275,7 +1275,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:34",
-    "trans": "",
+    "trans": "마아가 사람의 아들 아하스배의 아들 엘리벨렛, 길로 사람 아히도벨의 아들 엘리암,",
     "words": [
       {
         "g": "אֱלִיפֶלֶט"
@@ -1300,7 +1300,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:35",
-    "trans": "",
+    "trans": "갈멜 사람 헤스래, 아랍 사람 바아래,",
     "words": [
       {
         "g": "חצרו"
@@ -1319,7 +1319,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:36",
-    "trans": "",
+    "trans": "소바 출신 나단의 아들 이갈, 갓 사람 바니,",
     "words": [
       {
         "g": "יִגְאָל"
@@ -1341,7 +1341,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:37",
-    "trans": "",
+    "trans": "암몬 사람 셀렉, 스루야의 아들 요압의 무기를 든 자 브에롯 사람 나하래,",
     "words": [
       {
         "g": "צֶלֶק"
@@ -1372,7 +1372,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:38",
-    "trans": "",
+    "trans": "이델 사람 이라, 이델 사람 가렙,",
     "words": [
       {
         "g": "עִירָא"
@@ -1391,7 +1391,7 @@ window.__RAW_CHAPTER_DATA['data-linesSamuelB23'] = [
   },
   {
     "ref": "사무엘하 23:39",
-    "trans": "",
+    "trans": "헷 사람 우리아. 모두 서른일곱 명이었다",
     "words": [
       {
         "g": "אוּרִיָּה"

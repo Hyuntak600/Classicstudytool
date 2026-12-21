@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   {
     "ref": "전도서 3:1",
-    "trans": "",
+    "trans": "모든 것에 정한 때(제만)가 있고, 하늘 아래 모든 일(헤페츠)에 때(에트)가 있다.",
     "words": [
       {
         "g": "לַכֹּל"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:2",
-    "trans": "",
+    "trans": "태어날 때와 죽을 때, 심을 때와 심은 것을 뽑을 때,",
     "words": [
       {
         "g": "עֵת"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:3",
-    "trans": "",
+    "trans": "죽일 때와 고칠 때, 헐 때와 세울 때,",
     "words": [
       {
         "g": "עֵת"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:4",
-    "trans": "",
+    "trans": "울 때와 웃을 때, 애도할 때(세포드)와 춤출 때(레코드),",
     "words": [
       {
         "g": "עֵת"
@@ -124,7 +124,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:5",
-    "trans": "",
+    "trans": "돌들을 던질 때와 돌들을 모을 때, 껴안을 때와 껴안는 것을 멀리할 때,",
     "words": [
       {
         "g": "עֵת"
@@ -164,7 +164,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:6",
-    "trans": "",
+    "trans": "찾을 때와 잃을 때, 지킬 때와 던져 버릴 때,",
     "words": [
       {
         "g": "עֵת"
@@ -195,7 +195,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:7",
-    "trans": "",
+    "trans": "찢을 때와 꿰맬 때, 잠잠할 때와 말할 때,",
     "words": [
       {
         "g": "עֵת"
@@ -226,7 +226,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:8",
-    "trans": "",
+    "trans": "사랑할 때와 미워할 때, 전쟁의 때와 평화의 때이다.",
     "words": [
       {
         "g": "עֵת"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:9",
-    "trans": "",
+    "trans": "일하는 자에게 그가 수고하는 것에 무슨 이익이 있느냐?",
     "words": [
       {
         "g": "מַה־יִּתְרוֹן"
@@ -279,7 +279,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:10",
-    "trans": "",
+    "trans": "내가 하나님께서 사람의 아들들에게 그것으로 괴로움 받도록 주신 일(인얀)을 보았다.",
     "words": [
       {
         "g": "רָאִיתִי"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:11",
-    "trans": "",
+    "trans": "그가 모든 것을 그것의 때에 아름답게(야페) 만드셨고, 또한 영원(하올람)을 그들의 마음에 두셨으나, 그러므로 사람이 하나님께서 행하신 일을 처음부터 끝까지 찾아내지 못한다.",
     "words": [
       {
         "g": "אֶת־הַכֹּל"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:12",
-    "trans": "",
+    "trans": "내가 알았으니, 그들에게 좋은 것이 없으니, 기뻐하고 그의 생명 동안 좋은 것을 행하는 것 (외에는).",
     "words": [
       {
         "g": "יָדַעְתִּי"
@@ -408,7 +408,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:13",
-    "trans": "",
+    "trans": "그리고 또한 모든 사람이 먹고 마시며 그의 모든 수고 안에서 좋은 것을 보는 것, 그것이 하나님의 선물(맛탓)이다.",
     "words": [
       {
         "g": "וְגַם"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:14",
-    "trans": "",
+    "trans": "내가 알았으니, 하나님께서 행하시는 모든 것, 그것은 영원히 있으리니, 그것에 더할 것이 없고 그것에서 뺄 것이 없다. 그리고 하나님께서 (그렇게) 행하셨으니, 그들이 그의 앞에서 경외하게 하려는 것이다.",
     "words": [
       {
         "g": "יָדַעְתִּי"
@@ -506,7 +506,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:15",
-    "trans": "",
+    "trans": "있는 것은 이미 있었고, 있을 것은 이미 있었으니, 하나님께서 쫓기는 것(니르답)을 찾으신다.",
     "words": [
       {
         "g": "מַה־שֶּׁהָיָה"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:16",
-    "trans": "",
+    "trans": "그리고 또한 내가 해 아래서 보았으니, 공의의 곳, 거기에 악이 있고, 의의 곳, 거기에 악이 있다.",
     "words": [
       {
         "g": "וְעוֹד"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:17",
-    "trans": "",
+    "trans": "내가 나의 마음에 말하였다. \"의인과 악인을 하나님께서 재판하시리니, 모든 일과 모든 행위에 거기에 때가 있기 때문이다.\"",
     "words": [
       {
         "g": "אָמַרְתִּי"
@@ -629,7 +629,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:18",
-    "trans": "",
+    "trans": "내가 나의 마음에 말하였다. \"사람의 아들들의 일에 대하여, 하나님께서 그들을 시험하시려는 것(레바람)이요, 그들이 그들 자신에게 짐승일 뿐임을 보게 하려는 것이다.\"",
     "words": [
       {
         "g": "אָמַרְתִּי"
@@ -672,7 +672,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:19",
-    "trans": "",
+    "trans": "사람의 아들들의 운명과 짐승의 운명, 한 운명이 그들에게 있으니, 이것이 죽는 것처럼 저것이 죽고, 한 숨(루아흐)이 그들 모두에게 있으니, 사람이 짐승보다 나은 것(모타르)이 없다. 모든 것이 헛되기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:20",
-    "trans": "",
+    "trans": "모든 것이 한 곳으로 가니, 모든 것이 티끌에서 났고, 모든 것이 티끌로 돌아간다.",
     "words": [
       {
         "g": "הַכֹּל"
@@ -785,7 +785,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:21",
-    "trans": "",
+    "trans": "사람의 아들들의 숨(루아흐)이 위로 올라가는지, 그리고 짐승의 숨이 아래로 땅으로 내려가는지 누가 알겠느냐?",
     "words": [
       {
         "g": "מִי"
@@ -834,7 +834,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes3'] = [
   },
   {
     "ref": "전도서 3:22",
-    "trans": "",
+    "trans": "그리고 내가 보니, 사람이 그의 일들로 기뻐하는 것보다 좋은 것이 없으니, 그것이 그의 몫이기 때문이다. 누가 그를 데려가서 그의 뒤에 있을 것을 보게 하겠느냐?",
     "words": [
       {
         "g": "וְרָאִיתִי"

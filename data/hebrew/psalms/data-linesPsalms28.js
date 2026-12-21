@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms28'] = [
   {
     "ref": "시편 28:1",
-    "trans": "",
+    "trans": "다윗의 것. 당신에게, 여호와여, 내가 부르나니, 나의 반석(추리)이여, 나에게서 귀를 막지(테헤라쉬) 마소서. 당신께서 나에게서 잠잠하시면 내가 구덩이로 내려가는 자들과 같아질까 (두렵습니다).",
     "words": [
       {
         "g": "לְדָוִד"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms28'] = [
   },
   {
     "ref": "시편 28:2",
-    "trans": "",
+    "trans": "나의 간구의 소리를 들으소서, 내가 당신께 부르짖을 때에, 내가 당신의 거룩한 지성소(데비르)를 향하여 나의 손들을 들 때에.",
     "words": [
       {
         "g": "שְׁמַע"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms28'] = [
   },
   {
     "ref": "시편 28:3",
-    "trans": "",
+    "trans": "악인들과 함께, 악(아웬)을 행하는 자들과 함께 나를 끌어가지 마소서. 그들은 그들의 이웃과 평화(샬롬)를 말하나, 그들의 마음에는 악이 있습니다.",
     "words": [
       {
         "g": "אַל־תִּמְשְׁכֵנִי"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms28'] = [
   },
   {
     "ref": "시편 28:4",
-    "trans": "",
+    "trans": "그들의 행위대로, 그들의 행실의 악대로 그들에게 주소서. 그들의 손들의 일대로 그들에게 주시고, 그들의 행한 것(게물람)을 그들에게 돌려주소서.",
     "words": [
       {
         "g": "תֶּן־לָהֶם"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms28'] = [
   },
   {
     "ref": "시편 28:5",
-    "trans": "",
+    "trans": "그들이 여호와의 행하신 일들과 그의 손들의 일을 깨닫지 못하기 때문에, 그가 그들을 허시고 세우지 않으시리라.",
     "words": [
       {
         "g": "כִּי"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms28'] = [
   },
   {
     "ref": "시편 28:6",
-    "trans": "",
+    "trans": "여호와는 송축받으시기를! 그가 나의 간구의 소리를 들으셨기 때문이다.",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -213,7 +213,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms28'] = [
   },
   {
     "ref": "시편 28:7",
-    "trans": "",
+    "trans": "여호와는 나의 힘이요 나의 방패시니, 그를 나의 마음이 의지하였고 내가 도움을 받았다. 그리고 나의 마음이 크게 기뻐하니, 나의 노래로 내가 그를 찬양하리라.",
     "words": [
       {
         "g": "יְהוָה"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms28'] = [
   },
   {
     "ref": "시편 28:8",
-    "trans": "",
+    "trans": "여호와는 그들의 힘이시요, 그는 그의 기름 부음 받은 자(메시호)의 구원들의 요새(마오즈)시다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms28'] = [
   },
   {
     "ref": "시편 28:9",
-    "trans": "",
+    "trans": "당신의 백성을 구원하시고 당신의 상속을 축복하소서. 그들을 목자처럼 치시고(레엠), 영원히 그들을 들어 나르소서(낫세엠).",
     "words": [
       {
         "g": "הוֹשִׁיעָה"

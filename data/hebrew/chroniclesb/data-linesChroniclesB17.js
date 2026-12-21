@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   {
     "ref": "역대하 17:1",
-    "trans": "",
+    "trans": "그리고 그의 아들 여호사밧이 그의 대신에 다스렸다. 그리고 그가 이스라엘을 향하여 자신을 강하게 하였다",
     "words": [
       {
         "g": "וַיִּמְלֹךְ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:2",
-    "trans": "",
+    "trans": "그리고 그가 유다의 모든 견고한 성읍들에 군대를 두고, 유다 땅과 그의 아버지 아사가 점령한 에브라임의 성읍들에 수비대들을 두었다",
     "words": [
       {
         "g": "וַיִּתֶּן־חַיִל"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:3",
-    "trans": "",
+    "trans": "그리고 여호와께서 여호사밧과 함께 계셨다, 그가 그의 조상 다윗의 처음 길들로 걷고 바알들을 구하지 않았기 때문이다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:4",
-    "trans": "",
+    "trans": "그가 그의 아버지의 하나님을 구하고 그의 계명들로 걸었고, 이스라엘의 행위(마아세)대로 하지 않았기 때문이다",
     "words": [
       {
         "g": "כִּי"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:5",
-    "trans": "",
+    "trans": "그리고 여호와께서 왕국을 그의 손에 굳게 세우셨다. 그리고 온 유다가 여호사밧에게 예물을 주었다. 그리고 그에게 부와 영광이 많았다",
     "words": [
       {
         "g": "וַיָּכֶן"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:6",
-    "trans": "",
+    "trans": "그리고 그의 마음이 여호와의 길들에서 높아졌다(바이그바). 그리고 그가 다시 유다에서 산당들과 아세라 목상들을 제거하였다",
     "words": [
       {
         "g": "וַיִּגְבַּהּ"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:7",
-    "trans": "",
+    "trans": "그리고 그의 다스린 지 셋째 해에 그가 그의 지휘관들, 벤하일과 오바댜와 스가랴와 느다넬과 미가야를 보내어 유다의 성읍들에서 가르치게 하였다",
     "words": [
       {
         "g": "וּבִשְׁנַת"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:8",
-    "trans": "",
+    "trans": "그리고 그들과 함께 레위인들, 스마야와 느다냐와 스바댜와 아사헬과 스미라못과 여호나단과 아도니야와 도비야와 도바도니야, 레위인들과, 그들과 함께 제사장들 엘리사마와 여호람을 (보냈다)",
     "words": [
       {
         "g": "וְעִמָּהֶם"
@@ -332,7 +332,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:9",
-    "trans": "",
+    "trans": "그리고 그들이 유다에서 가르쳤고, 그들과 함께 여호와의 토라의 책이 있었다. 그리고 그들이 유다의 모든 성읍들을 두루 다니며 백성 가운데서 가르쳤다",
     "words": [
       {
         "g": "וַיְלַמְּדוּ"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:10",
-    "trans": "",
+    "trans": "그리고 여호와의 두려움이 유다 둘레에 있는 땅들의 모든 왕국들 위에 있었다. 그리고 그들이 여호사밧과 싸우지 않았다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:11",
-    "trans": "",
+    "trans": "그리고 블레셋 사람들 중에서 여호사밧에게 예물과 은을 짐(맛사)으로 가져왔다. 또한 아라비아 사람들도 그에게 양 떼, 숫양 칠천칠백과 숫염소 칠천칠백을 가져왔다",
     "words": [
       {
         "g": "וּמִן־פְּלִשְׁתִּים"
@@ -485,7 +485,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:12",
-    "trans": "",
+    "trans": "그리고 여호사밧이 위로 크게 되어 가며 갔다. 그리고 그가 유다에 요새들(비라니요트)과 저장 성읍들을 지었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:13",
-    "trans": "",
+    "trans": "그리고 그에게 유다의 성읍들에 많은 일(멜라카 라바)이 있었고, 예루살렘에 전쟁의 사람들, 용사들이 있었다",
     "words": [
       {
         "g": "וּמְלָאכָה"
@@ -562,7 +562,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:14",
-    "trans": "",
+    "trans": "그리고 이것들은 그들의 조상들의 집에 따른 그들의 계수이다. 유다에서 천부장들은 우두머리 아드나와 그와 함께 용사 삼십만이었다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -614,7 +614,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:15",
-    "trans": "",
+    "trans": "그리고 그의 곁에는 지휘관 여호하난과 그와 함께 이십팔만이었다",
     "words": [
       {
         "g": "וְעַל־יָדוֹ"
@@ -642,7 +642,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:16",
-    "trans": "",
+    "trans": "그리고 그의 곁에는 여호와께 자신을 기꺼이 드린 시그리의 아들 아마시야와 그와 함께 용사 이십만이었다",
     "words": [
       {
         "g": "וְעַל־יָדוֹ"
@@ -679,7 +679,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:17",
-    "trans": "",
+    "trans": "그리고 베냐민에서 용사 엘리아다와 그와 함께 활과 방패를 갖춘 자 이십만이었다",
     "words": [
       {
         "g": "וּמִן־בִּנְיָמִן"
@@ -713,7 +713,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:18",
-    "trans": "",
+    "trans": "그리고 그의 곁에는 여호사밧과 그와 함께 군대를 위하여 무장한 자 십팔만이었다",
     "words": [
       {
         "g": "וְעַל־יָדוֹ"
@@ -741,7 +741,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB17'] = [
   },
   {
     "ref": "역대하 17:19",
-    "trans": "",
+    "trans": "이들이 왕을 섬기는 자들이었으니, 왕이 온 유다의 견고한 성읍들에 둔 자들 외에도 (그러하였다)",
     "words": [
       {
         "g": "אֵלֶּה"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   {
     "ref": "신명기 25:1",
-    "trans": "",
+    "trans": "만일 사람들 사이에 다툼이 있어서 그들이 재판에 가까이 가고 그들이 그들을 재판하면, 그들은 의로운 자를 의롭다 하고 악한 자를 악하다 하라",
     "words": [
       {
         "g": "כִּי־יִהְיֶה"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:2",
-    "trans": "",
+    "trans": "그리고 만일 악한 자가 맞을 자(빈 하코트)이면, 재판관은 그를 엎드리게 하고, 그의 앞에서 그의 악에 맞게 수대로 그를 치게 하라",
     "words": [
       {
         "g": "וְהָיָה"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:3",
-    "trans": "",
+    "trans": "사십 (대)까지 그는 그를 칠 수 있다. 그는 더하지 말라, 만일 그가 이것들 위에 많은 매로 그를 더 치면 너의 형제가 너의 눈앞에서 업신여겨지지(니클라) 않도록",
     "words": [
       {
         "g": "אַרְבָּעִים"
@@ -126,7 +126,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:4",
-    "trans": "",
+    "trans": "너는 소가 타작할 때에 그것의 입에 망을 씌우지 말라",
     "words": [
       {
         "g": "לֹא־תַחְסֹם"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:5",
-    "trans": "",
+    "trans": "만일 형제들이 함께 거주하는데 그들 중 하나가 죽고 그에게 아들이 없으면, 죽은 자의 아내는 밖으로 낯선 남자에게 (시집가지) 말라. 그녀의 남편의 형제(야밤)가 그녀에게 들어가서 그녀를 그에게 아내로 취하고 그녀에게 남편의 형제의 의무를 행하라(이브마)",
     "words": [
       {
         "g": "כִּי־יֵשְׁבוּ"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:6",
-    "trans": "",
+    "trans": "그리고 그녀가 낳을 맏아들이 그의 죽은 형제의 이름 위에 서리라, 그의 이름이 이스라엘에서 지워지지 않도록",
     "words": [
       {
         "g": "וְהָיָה"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:7",
-    "trans": "",
+    "trans": "그리고 만일 그 사람이 그의 형제의 아내를 취하기를 기뻐하지 않으면, 그의 형제의 아내는 성문으로 장로들에게 올라가서 말하라. '나의 남편의 형제가 그의 형제를 위하여 이스라엘에서 이름을 세우기를 거절합니다. 그가 나에게 남편의 형제의 의무를 행하기를 원하지 않습니다.'",
     "words": [
       {
         "g": "וְאִם־לֹא"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:8",
-    "trans": "",
+    "trans": "그리고 그의 성읍의 장로들은 그를 불러 그에게 말하라. 그리고 그가 서서 '나는 그녀를 취하기를 기뻐하지 않는다' 말하면,",
     "words": [
       {
         "g": "וְקָרְאוּ־לוֹ"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:9",
-    "trans": "",
+    "trans": "그의 형제의 아내는 장로들의 눈앞에서 그에게 가까이 가서 그의 신을 그의 발에서 벗기고 그의 얼굴에 침을 뱉고 대답하여 말하라. '그의 형제의 집을 세우지 않는 사람에게 이렇게 행해지리라.'",
     "words": [
       {
         "g": "וְנִגְּשָׁה"
@@ -414,7 +414,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:10",
-    "trans": "",
+    "trans": "그리고 그의 이름이 이스라엘에서 '신 벗긴 자의 집(베트 할루츠 한나알)'이라 불리리라",
     "words": [
       {
         "g": "וְנִקְרָא"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:11",
-    "trans": "",
+    "trans": "만일 사람들이 함께 서로 싸우는데, 사람과 그의 형제가, 그리고 한 사람의 아내가 그녀의 남편을 그를 치는 자의 손에서 건지려고 가까이 가서, 그녀의 손을 내밀어 그의 은밀한 곳(므부샤브)을 붙잡으면,",
     "words": [
       {
         "g": "כִּי־יִנָּצוּ"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:12",
-    "trans": "",
+    "trans": "너는 그녀의 손바닥을 자르라. 너의 눈은 불쌍히 여기지 말라",
     "words": [
       {
         "g": "וְקַצֹּתָה"
@@ -516,7 +516,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:13",
-    "trans": "",
+    "trans": "너에게 너의 주머니에 돌과 돌(두 가지 저울추), 큰 것과 작은 것이 있지 말라",
     "words": [
       {
         "g": "לֹא־יִהְיֶה"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:14",
-    "trans": "",
+    "trans": "너에게 너의 집에 에바와 에바, 큰 것과 작은 것이 있지 말라",
     "words": [
       {
         "g": "לֹא־יִהְיֶה"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:15",
-    "trans": "",
+    "trans": "온전하고 의로운 돌이 너에게 있으라. 온전하고 의로운 에바가 너에게 있으라, 네가 여호와 너의 하나님께서 너에게 주시는 땅(아다마) 위에서 날들을 길게 하도록",
     "words": [
       {
         "g": "אֶבֶן"
@@ -630,7 +630,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:16",
-    "trans": "",
+    "trans": "이것들을 행하는 모든 자, 불의(아벨)를 행하는 모든 자는 여호와 너의 하나님께 가증한 것이기 때문이다",
     "words": [
       {
         "g": "כִּי"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:17",
-    "trans": "",
+    "trans": "너희가 이집트에서 나올 때에 길에서 아말렉이 너에게 행한 것을 기억하라",
     "words": [
       {
         "g": "זָכוֹר"
@@ -695,7 +695,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:18",
-    "trans": "",
+    "trans": "그가 길에서 너를 만나, 네가 지치고 피곤할 때에 너의 뒤에서 처진 모든 약한 자들을 쳤다(이자네브, 꼬리를 쳤다). 그리고 그는 하나님을 경외하지 않았다",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -741,7 +741,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy25'] = [
   },
   {
     "ref": "신명기 25:19",
-    "trans": "",
+    "trans": "그리고 여호와 너의 하나님께서 여호와 너의 하나님께서 너에게 유업으로 차지하라고 주시는 땅에서 너를 둘레의 모든 원수들에게서 쉬게 하실 때에, 너는 아말렉의 기억을 하늘 아래에서 지우라. 너는 잊지 말라",
     "words": [
       {
         "g": "וְהָיָה"

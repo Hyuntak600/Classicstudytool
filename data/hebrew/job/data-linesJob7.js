@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   {
     "ref": "욥기 7:1",
-    "trans": "",
+    "trans": "\"사람(에노쉬)에게 땅 위에서 복무(차바)가 있지 않으냐? 그리고 그의 날들이 품꾼의 날들과 같지 않으냐?",
     "words": [
       {
         "g": "הֲלֹא־צָבָא"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:2",
-    "trans": "",
+    "trans": "그늘을 헐떡이며 바라는 종처럼, 그의 삯을 기다리는 품꾼처럼,",
     "words": [
       {
         "g": "כְּעֶבֶד"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:3",
-    "trans": "",
+    "trans": "그렇게 내가 헛된 달들을 상속받았고, 고난의 밤들이 나에게 배정되었다.",
     "words": [
       {
         "g": "כֵּן"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:4",
-    "trans": "",
+    "trans": "내가 누우면 말하기를 '언제 내가 일어날까?' 하나, 저녁이 길어지고 내가 새벽까지 뒤척임으로 가득하다.",
     "words": [
       {
         "g": "אִם־שָׁכַבְתִּי"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:5",
-    "trans": "",
+    "trans": "내 살은 구더기와 흙덩이를 입었고, 내 가죽은 굳었다가 터진다.",
     "words": [
       {
         "g": "לָבַשׁ"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:6",
-    "trans": "",
+    "trans": "내 날들이 베 짜는 북보다 빠르고, 소망(티크와) 없이 다한다.",
     "words": [
       {
         "g": "יָמַי"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:7",
-    "trans": "",
+    "trans": "기억하소서, 나의 생명이 바람(루아흐)인 것을. 내 눈이 다시 좋은 것을 보지 못하리이다.",
     "words": [
       {
         "g": "זְכֹר"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:8",
-    "trans": "",
+    "trans": "나를 보는 자의 눈이 나를 보지 못하리니, 당신의 눈이 나에게 있어도 나는 없으리이다.",
     "words": [
       {
         "g": "לֹא־תְשׁוּרֵנִי"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:9",
-    "trans": "",
+    "trans": "구름이 다하여 사라지듯이, 스올로 내려가는 자는 올라오지 못합니다.",
     "words": [
       {
         "g": "כָּלָה"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:10",
-    "trans": "",
+    "trans": "그는 다시 그의 집으로 돌아가지 못하고, 그의 곳이 그를 다시 알아보지 못합니다.",
     "words": [
       {
         "g": "לֹא־יָשׁוּב"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:11",
-    "trans": "",
+    "trans": "또한 나도 내 입을 막지 않겠습니다. 내 영의 고통 속에서 내가 말하고, 내 영혼(네페쉬)의 쓰라림 속에서 내가 탄식하겠습니다.",
     "words": [
       {
         "g": "גַּם־אֲנִי"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:12",
-    "trans": "",
+    "trans": "내가 바다(얌)입니까, 아니면 바다 괴물(탄닌)입니까? 당신께서 내 위에 파수꾼을 두시니.",
     "words": [
       {
         "g": "הֲיָם־אָנִי"
@@ -333,7 +333,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:13",
-    "trans": "",
+    "trans": "내가 '내 침상이 나를 위로하고, 내 잠자리가 나의 탄식을 덜어 주리라' 말할 때에,",
     "words": [
       {
         "g": "כִּי־אָמַרְתִּי"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:14",
-    "trans": "",
+    "trans": "당신께서 꿈들로 나를 놀라게 하시고, 환상들로 나를 두렵게 하십니다.",
     "words": [
       {
         "g": "וְחִתַּתַּנִי"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:15",
-    "trans": "",
+    "trans": "그래서 내 영혼은 숨막힘(마하나크)을, 내 뼈들보다 죽음을 택합니다.",
     "words": [
       {
         "g": "וַתִּבְחַר"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:16",
-    "trans": "",
+    "trans": "내가 싫어합니다(마아스티), 내가 영원히 살지 않으리이다. 나를 버려두소서, 내 날들은 입김(헤벨)이기 때문입니다.",
     "words": [
       {
         "g": "מָאַסְתִּי"
@@ -427,7 +427,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:17",
-    "trans": "",
+    "trans": "사람(에노쉬)이 무엇이기에 당신께서 그를 크게 하시고, 그에게 당신의 마음을 두시며,",
     "words": [
       {
         "g": "מָה־אֱנוֹשׁ"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:18",
-    "trans": "",
+    "trans": "아침마다 그를 찾아오시고(티프크데누), 순간마다 그를 시험하십니까?",
     "words": [
       {
         "g": "וַתִּפְקְדֶנּוּ"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:19",
-    "trans": "",
+    "trans": "언제까지 당신께서 나에게서 눈을 돌리지 않으시고, 내가 침을 삼킬 때까지도 나를 놓지 않으시렵니까?",
     "words": [
       {
         "g": "כַּמָּה"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:20",
-    "trans": "",
+    "trans": "내가 죄를 지었다면 내가 당신께 무엇을 하였습니까, 사람(아담)을 지켜보시는 이여? 어찌하여 당신께서 나를 당신의 과녁(미프가)으로 삼으셨으며, 내가 나 자신에게 짐이 되게 하셨습니까?",
     "words": [
       {
         "g": "חָטָאתִי"
@@ -542,7 +542,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob7'] = [
   },
   {
     "ref": "욥기 7:21",
-    "trans": "",
+    "trans": "그리고 어찌하여 나의 허물(피쉬이)을 들어 올리지(용서하지) 않으시고, 나의 죄악(아우온)을 지나가게 하지 않으십니까? 이제 내가 티끌에 누우리니, 당신께서 나를 찾으셔도(쉬하르타니) 나는 없으리이다.\"",
     "words": [
       {
         "g": "וּמֶה"

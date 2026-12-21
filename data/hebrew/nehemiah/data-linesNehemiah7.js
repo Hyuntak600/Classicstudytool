@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   {
     "ref": "느헤미야 7:1",
-    "trans": "",
+    "trans": "그리고 성벽이 지어지고 내가 문짝들을 세웠을 때에, 문지기들과 노래하는 자들과 레위인들이 세워졌다(바잇파케두)",
     "words": [
       {
         "g": "וַיְהִי"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:2",
-    "trans": "",
+    "trans": "그리고 내가 나의 형제 하나니와 성채의 지휘관 하나냐에게 예루살렘을 맡겼으니, 그는 신실한 사람이었고 많은 자보다 하나님을 경외하는 자였기 때문이다",
     "words": [
       {
         "g": "וָאֲצַוֶּה"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:3",
-    "trans": "",
+    "trans": "그리고 내가 그들에게 말하였다. \"해가 뜨거워질 때까지 예루살렘의 문들을 열지 말라. 그리고 그들이 서 있는 동안 문짝들을 닫고 빗장을 지르라(예오훗주). 그리고 예루살렘의 거주자들의 파수꾼을 세우되, 각 사람은 그의 파수에, 각 사람은 그의 집 맞은편에 (세우라).\"",
     "words": [
       {
         "g": "ויאמר"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:4",
-    "trans": "",
+    "trans": "그리고 성읍은 양쪽 손이 넓고(레하바트 야다임) 컸으나, 그 안의 백성은 적었고 집들은 지어지지 않았다",
     "words": [
       {
         "g": "וְהָעִיר"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:5",
-    "trans": "",
+    "trans": "그리고 나의 하나님께서 나의 마음에 두시어, 내가 귀족들과 관리들과 백성을 모아 족보에 기록하게(레히트야헤스) 하셨다. 그리고 내가 처음에 올라온 자들의 족보의 책을 찾았는데, 그 안에 이렇게 쓰여 있었다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:6",
-    "trans": "",
+    "trans": "\"이들은 바벨론 왕 느부갓네살이 사로잡아 간 포로 중에서 사로잡힘에서 올라와 예루살렘과 유다로, 각 사람이 그의 성읍으로 돌아간 그 지방의 자손들이다.",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:7",
-    "trans": "",
+    "trans": "그들은 스룹바벨, 예수아, 느헤미야, 아사랴, 라아먀, 나하마니, 모르드개, 빌산, 미스베렛, 비그왜, 느훔, 바아나와 함께 왔다. 이스라엘 백성의 사람들의 수는 이러하였다.",
     "words": [
       {
         "g": "הַבָּאִים"
@@ -367,7 +367,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:8",
-    "trans": "",
+    "trans": "바로스의 자손이 이천백칠십이",
     "words": [
       {
         "g": "בְּנֵי"
@@ -392,7 +392,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:9",
-    "trans": "",
+    "trans": "스바댜의 자손이 삼백칠십이",
     "words": [
       {
         "g": "בְּנֵי"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:10",
-    "trans": "",
+    "trans": "아라의 자손이 육백오십이",
     "words": [
       {
         "g": "בְּנֵי"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:11",
-    "trans": "",
+    "trans": "예수아와 요압의 자손 중 바핫모압의 자손이 이천팔백십팔",
     "words": [
       {
         "g": "בְּנֵי־פַחַת"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:12",
-    "trans": "",
+    "trans": "엘람의 자손이 천이백오십사",
     "words": [
       {
         "g": "בְּנֵי"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:13",
-    "trans": "",
+    "trans": "삿두의 자손이 팔백사십오",
     "words": [
       {
         "g": "בְּנֵי"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:14",
-    "trans": "",
+    "trans": "삭개의 자손이 칠백육십",
     "words": [
       {
         "g": "בְּנֵי"
@@ -551,7 +551,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:15",
-    "trans": "",
+    "trans": "빈누이의 자손이 육백사십팔",
     "words": [
       {
         "g": "בְּנֵי"
@@ -576,7 +576,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:16",
-    "trans": "",
+    "trans": "브배의 자손이 육백이십팔",
     "words": [
       {
         "g": "בְּנֵי"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:17",
-    "trans": "",
+    "trans": "아스갓의 자손이 이천삼백이십이",
     "words": [
       {
         "g": "בְּנֵי"
@@ -629,7 +629,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:18",
-    "trans": "",
+    "trans": "아도니감의 자손이 육백육십칠",
     "words": [
       {
         "g": "בְּנֵי"
@@ -654,7 +654,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:19",
-    "trans": "",
+    "trans": "비그왜의 자손이 이천육십칠",
     "words": [
       {
         "g": "בְּנֵי"
@@ -676,7 +676,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:20",
-    "trans": "",
+    "trans": "아딘의 자손이 육백오십오",
     "words": [
       {
         "g": "בְּנֵי"
@@ -701,7 +701,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:21",
-    "trans": "",
+    "trans": "히스기야의 (자손 중) 아델의 자손이 구십팔",
     "words": [
       {
         "g": "בְּנֵי־אָטֵר"
@@ -720,7 +720,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:22",
-    "trans": "",
+    "trans": "하숨의 자손이 삼백이십팔",
     "words": [
       {
         "g": "בְּנֵי"
@@ -745,7 +745,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:23",
-    "trans": "",
+    "trans": "베새의 자손이 삼백이십사",
     "words": [
       {
         "g": "בְּנֵי"
@@ -770,7 +770,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:24",
-    "trans": "",
+    "trans": "하립의 자손이 백십이",
     "words": [
       {
         "g": "בְּנֵי"
@@ -792,7 +792,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:25",
-    "trans": "",
+    "trans": "기브온의 자손이 구십오",
     "words": [
       {
         "g": "בְּנֵי"
@@ -811,7 +811,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:26",
-    "trans": "",
+    "trans": "베들레헴과 느도바의 사람들이 백팔십팔",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:27",
-    "trans": "",
+    "trans": "아나돗의 사람들이 백이십팔",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -858,7 +858,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:28",
-    "trans": "",
+    "trans": "벧아스마웻의 사람들이 사십이",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:29",
-    "trans": "",
+    "trans": "기럇여아림과 그비라와 브에롯의 사람들이 칠백사십삼",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -911,7 +911,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:30",
-    "trans": "",
+    "trans": "라마와 게바의 사람들이 육백이십일",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:31",
-    "trans": "",
+    "trans": "믹마스의 사람들이 백이십이",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -961,7 +961,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:32",
-    "trans": "",
+    "trans": "벧엘과 아이의 사람들이 백이십삼",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -986,7 +986,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:33",
-    "trans": "",
+    "trans": "다른 느보의 사람들이 오십이",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -1008,7 +1008,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:34",
-    "trans": "",
+    "trans": "다른 엘람의 자손이 천이백오십사",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1036,7 +1036,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:35",
-    "trans": "",
+    "trans": "하림의 자손이 삼백이십",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1058,7 +1058,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:36",
-    "trans": "",
+    "trans": "여리고의 자손이 삼백사십오",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1083,7 +1083,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:37",
-    "trans": "",
+    "trans": "로드와 하딧과 오노의 자손이 칠백이십일",
     "words": [
       {
         "g": "בְּנֵי־לֹד"
@@ -1111,7 +1111,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:38",
-    "trans": "",
+    "trans": "스나아의 자손이 삼천구백삼십이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1139,7 +1139,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:39",
-    "trans": "",
+    "trans": "제사장들은 예수아의 집의 여다야 자손이 구백칠십삼",
     "words": [
       {
         "g": "הַכֹּהֲנִים"
@@ -1173,7 +1173,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:40",
-    "trans": "",
+    "trans": "임멜의 자손이 천오십이",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1195,7 +1195,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:41",
-    "trans": "",
+    "trans": "바스훌의 자손이 천이백사십칠",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1220,7 +1220,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:42",
-    "trans": "",
+    "trans": "하림의 자손이 천십칠이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1242,7 +1242,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:43",
-    "trans": "",
+    "trans": "레위인들은 호드야 자손 중 갓미엘과 예수아의 자손이 칠십사였다",
     "words": [
       {
         "g": "הַלְוִיִּם"
@@ -1270,7 +1270,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:44",
-    "trans": "",
+    "trans": "노래하는 자들은 아삽의 자손이 백사십팔이었다",
     "words": [
       {
         "g": "הַמְשֹׁרְרִים"
@@ -1295,7 +1295,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:45",
-    "trans": "",
+    "trans": "문지기들은 살룸의 자손, 아델의 자손, 달문의 자손, 악굽의 자손, 하디다의 자손, 소배의 자손이 백삼십팔이었다",
     "words": [
       {
         "g": "הַשֹּׁעֲרִים"
@@ -1338,7 +1338,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:46",
-    "trans": "",
+    "trans": "느디님 사람들은 시하의 자손, 하수바의 자손, 답바옷의 자손,",
     "words": [
       {
         "g": "הַנְּתִינִים"
@@ -1360,7 +1360,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:47",
-    "trans": "",
+    "trans": "게로스의 자손, 시아의 자손, 바돈의 자손,",
     "words": [
       {
         "g": "בְּנֵי־קֵירֹס"
@@ -1379,7 +1379,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:48",
-    "trans": "",
+    "trans": "르바나의 자손, 하가바의 자손, 살매의 자손,",
     "words": [
       {
         "g": "בְּנֵי־לְבָנָה"
@@ -1398,7 +1398,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:49",
-    "trans": "",
+    "trans": "하난의 자손, 깃델의 자손, 가할의 자손,",
     "words": [
       {
         "g": "בְּנֵי־חָנָן"
@@ -1414,7 +1414,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:50",
-    "trans": "",
+    "trans": "르아야의 자손, 르신의 자손, 느고다의 자손,",
     "words": [
       {
         "g": "בְּנֵי־רְאָיָה"
@@ -1433,7 +1433,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:51",
-    "trans": "",
+    "trans": "갓삼의 자손, 웃사의 자손, 바세아의 자손,",
     "words": [
       {
         "g": "בְּנֵי־גַזָּם"
@@ -1452,7 +1452,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:52",
-    "trans": "",
+    "trans": "베새의 자손, 므우님의 자손, 느비스심의 자손,",
     "words": [
       {
         "g": "בְּנֵי־בֵסַי"
@@ -1471,7 +1471,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:53",
-    "trans": "",
+    "trans": "박북의 자손, 하그바의 자손, 할훌의 자손,",
     "words": [
       {
         "g": "בְּנֵי־בַקְבּוּק"
@@ -1490,7 +1490,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:54",
-    "trans": "",
+    "trans": "바슬릿의 자손, 므히다의 자손, 하르사의 자손,",
     "words": [
       {
         "g": "בְּנֵי־בַצְלִית"
@@ -1509,7 +1509,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:55",
-    "trans": "",
+    "trans": "바르고스의 자손, 시스라의 자손, 데마의 자손,",
     "words": [
       {
         "g": "בְּנֵי־בַרְקוֹס"
@@ -1525,7 +1525,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:56",
-    "trans": "",
+    "trans": "느시야의 자손, 하디바의 자손이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1544,7 +1544,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:57",
-    "trans": "",
+    "trans": "솔로몬의 종들의 자손은 소대의 자손, 소베렛의 자손, 브리다의 자손,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1572,7 +1572,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:58",
-    "trans": "",
+    "trans": "야알라의 자손, 다르곤의 자손, 깃델의 자손,",
     "words": [
       {
         "g": "בְּנֵי־יַעְלָא"
@@ -1591,7 +1591,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:59",
-    "trans": "",
+    "trans": "스바댜의 자손, 핫딜의 자손, 보게렛하스바임의 자손, 아몬의 자손이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1622,7 +1622,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:60",
-    "trans": "",
+    "trans": "모든 느디님 사람들과 솔로몬의 종들의 자손이 삼백구십이였다",
     "words": [
       {
         "g": "כָּל־הַנְּתִינִים"
@@ -1653,7 +1653,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:61",
-    "trans": "",
+    "trans": "그리고 이들은 델멜라와 델하르사와 그룹과 앗돈과 임멜에서 올라온 자들이나, 그들의 조상들의 집과 그들의 씨를, 그들이 이스라엘에서 (나온) 자들인지 알릴 수 없었다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1711,7 +1711,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:62",
-    "trans": "",
+    "trans": "들라야의 자손, 도비야의 자손, 느고다의 자손이 육백사십이였다",
     "words": [
       {
         "g": "בְּנֵי־דְלָיָה"
@@ -1742,7 +1742,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:63",
-    "trans": "",
+    "trans": "그리고 제사장들 중에서 하바야의 자손, 학고스의 자손, 바르실래의 자손이었으니, 그는 길르앗 사람 바르실래의 딸들 중에서 아내를 취하여 그들의 이름으로 불렸다",
     "words": [
       {
         "g": "וּמִן־הַכֹּהֲנִים"
@@ -1794,7 +1794,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:64",
-    "trans": "",
+    "trans": "이들이 족보에 기록된 자들 가운데서 그들의 기록을 찾았으나 발견되지 않았다. 그리고 그들이 제사장 직분에서 더러운 자로 여겨졌다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1825,7 +1825,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:65",
-    "trans": "",
+    "trans": "그리고 총독이 그들에게 말하여, 우림과 둠밈을 가진 제사장이 설 때까지 지극히 거룩한 것에서 먹지 말라 하였다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1868,7 +1868,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:66",
-    "trans": "",
+    "trans": "온 회중이 하나같이 사만 이천삼백육십이었다",
     "words": [
       {
         "g": "כָּל־הַקָּהָל"
@@ -1896,7 +1896,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:67",
-    "trans": "",
+    "trans": "그들의 남종들과 그들의 여종들 외에도 (그러하였으니), 이들이 칠천삼백삼십칠이었다. 그리고 그들에게 노래하는 남자들과 노래하는 여자들이 이백사십오가 있었다",
     "words": [
       {
         "g": "מִלְּבַד"
@@ -1951,7 +1951,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:68",
-    "trans": "",
+    "trans": "낙타가 사백삼십오, 나귀가 육천칠백이십이었다",
     "words": [
       {
         "g": "גְּמַלִּים"
@@ -1991,7 +1991,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:69",
-    "trans": "",
+    "trans": "그리고 조상들의 우두머리들 중 일부가 그 일을 위하여 주었다. 총독은 보물 창고에 금 천 다릭과 대접 오십과 제사장의 옷 오백삼십 벌을 주었다",
     "words": [
       {
         "g": "וּמִקְצָת"
@@ -2052,7 +2052,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:70",
-    "trans": "",
+    "trans": "그리고 조상들의 우두머리들 중에서 그 일의 보물 창고에 금 이만 다릭과 은 이천이백 마네를 주었다",
     "words": [
       {
         "g": "וּמֵרָאשֵׁי"
@@ -2098,7 +2098,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:71",
-    "trans": "",
+    "trans": "그리고 백성의 나머지가 준 것은 금 이만 다릭과 은 이천 마네와 제사장의 옷 육십칠 벌이었다",
     "words": [
       {
         "g": "וַאֲשֶׁר"
@@ -2150,7 +2150,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah7'] = [
   },
   {
     "ref": "느헤미야 7:72",
-    "trans": "",
+    "trans": "그리고 제사장들과 레위인들과 문지기들과 노래하는 자들과 백성 중 일부와 느디님 사람들과 온 이스라엘이 그들의 성읍들에 거주하였다.\" 그리고 일곱째 달이 이르렀을 때에 이스라엘의 자손들은 그들의 성읍들에 있었다",
     "words": [
       {
         "g": "וַיֵּשְׁבוּ"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   {
     "ref": "시편 105:1",
-    "trans": "",
+    "trans": "여호와께 감사하라(호두), 그의 이름을 부르라. 백성들 가운데 그의 행하신 일들(알릴로타우)을 알리라.",
     "words": [
       {
         "g": "הוֹדוּ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:2",
-    "trans": "",
+    "trans": "그에게 노래하라, 그를 노래하라. 그의 모든 놀라운 일들을 읊조리라(시후).",
     "words": [
       {
         "g": "שִׁירוּ־לוֹ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:3",
-    "trans": "",
+    "trans": "그의 거룩한 이름을 자랑하라. 여호와를 찾는 자들의 마음이 기뻐하라.",
     "words": [
       {
         "g": "הִתְהַלְלוּ"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:4",
-    "trans": "",
+    "trans": "여호와와 그의 힘을 찾으라(디르슈). 그의 얼굴을 항상 구하라(박크슈).",
     "words": [
       {
         "g": "דִּרְשׁוּ"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:5",
-    "trans": "",
+    "trans": "그가 행하신 그의 놀라운 일들, 그의 기이한 일들(모페타우)과 그의 입의 판결들을 기억하라,",
     "words": [
       {
         "g": "זִכְרוּ"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:6",
-    "trans": "",
+    "trans": "그의 종 아브라함의 씨야, 그의 택한 자들, 야곱의 아들들아.",
     "words": [
       {
         "g": "זֶרַע"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:7",
-    "trans": "",
+    "trans": "그 여호와는 우리의 하나님이시니, 온 땅에 그의 판결들이 있다.",
     "words": [
       {
         "g": "הוּא"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:8",
-    "trans": "",
+    "trans": "그가 영원히 그의 언약을 기억하셨으니, 천 대에 명령하신 말씀이요,",
     "words": [
       {
         "g": "זָכַר"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:9",
-    "trans": "",
+    "trans": "그가 아브라함과 맺으신 것, 그리고 이삭에게 하신 그의 맹세이다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -222,7 +222,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:10",
-    "trans": "",
+    "trans": "그리고 그가 그것을 야곱에게 정한 법(호크)으로, 이스라엘에게 영원한 언약으로 세우셨으니,",
     "words": [
       {
         "g": "וַיַּעֲמִידֶהָ"
@@ -247,7 +247,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:11",
-    "trans": "",
+    "trans": "말씀하시기를 \"너에게 내가 가나안 땅을 주리니, 너희의 상속의 몫(헤벨 나할라트켐)이다\" 하셨다,",
     "words": [
       {
         "g": "לֵאמֹר"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:12",
-    "trans": "",
+    "trans": "그들이 수가 적었을 때에, 적고(키므아트) 그 안에 나그네들(가림)이었을 때에.",
     "words": [
       {
         "g": "בִּהְיוֹתָם"
@@ -297,7 +297,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:13",
-    "trans": "",
+    "trans": "그리고 그들이 민족에서 민족으로, 왕국에서 다른 백성으로 떠돌았다.",
     "words": [
       {
         "g": "וַיִּתְהַלְּכוּ"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:14",
-    "trans": "",
+    "trans": "그가 아무도 그들을 압제하게 허락하지 않으셨고, 그들 때문에 왕들을 꾸짖으셨다.",
     "words": [
       {
         "g": "לֹא־הִנִּיחַ"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:15",
-    "trans": "",
+    "trans": "\"나의 기름 부음 받은 자들(메시하이)에게 손대지 말고, 나의 선지자들에게 악을 행하지 말라.\"",
     "words": [
       {
         "g": "אַל־תִּגְּעוּ"
@@ -366,7 +366,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:16",
-    "trans": "",
+    "trans": "그리고 그가 땅 위에 기근을 부르시고, 빵의 모든 막대기(맛테 레헴)를 꺾으셨다.",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -388,7 +388,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:17",
-    "trans": "",
+    "trans": "그가 그들 앞에 사람(이쉬)을 보내셨으니, 요셉이 종으로 팔렸다.",
     "words": [
       {
         "g": "שָׁלַח"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:18",
-    "trans": "",
+    "trans": "그들이 차꼬로 그의 발을 괴롭혔고, 쇠가 그의 영혼(나프쇼)에 들어갔다,",
     "words": [
       {
         "g": "עִנּוּ"
@@ -438,7 +438,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:19",
-    "trans": "",
+    "trans": "그의 말이 이를 때까지, 여호와의 말씀이 그를 정련하였다(체라파트후).",
     "words": [
       {
         "g": "עַד־עֵת"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:20",
-    "trans": "",
+    "trans": "왕이 보내어 그를 풀어 주었으니, 백성들의 다스리는 자가 그를 자유롭게 하였다.",
     "words": [
       {
         "g": "שָׁלַח"
@@ -485,7 +485,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:21",
-    "trans": "",
+    "trans": "그가 그를 그의 집의 주(아돈)로, 그의 모든 소유를 다스리는 자로 두었으니,",
     "words": [
       {
         "g": "שָׂמוֹ"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:22",
-    "trans": "",
+    "trans": "그의 영혼대로 그의 지휘관들을 묶고, 그의 장로들을 지혜롭게 하려는 것이었다.",
     "words": [
       {
         "g": "לֶאְסֹר"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:23",
-    "trans": "",
+    "trans": "그리고 이스라엘이 이집트에 들어갔고, 야곱이 함의 땅에서 머물렀다(가르).",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:24",
-    "trans": "",
+    "trans": "그리고 그가 그의 백성을 크게 번성하게 하시고, 그들의 대적들보다 강하게 하셨다.",
     "words": [
       {
         "g": "וַיֶּפֶר"
@@ -576,7 +576,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:25",
-    "trans": "",
+    "trans": "그가 그들의 마음을 바꾸어 그의 백성을 미워하게 하시고, 그의 종들에게 간교하게 행하게(레히트낙켈) 하셨다.",
     "words": [
       {
         "g": "הָפַךְ"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:26",
-    "trans": "",
+    "trans": "그가 그의 종 모세와 그가 택하신 아론을 보내셨다.",
     "words": [
       {
         "g": "שָׁלַח"
@@ -626,7 +626,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:27",
-    "trans": "",
+    "trans": "그들이 그들 가운데 그의 표징들의 일들(디브레 오토타우)을, 함의 땅에서 기이한 일들을 두었다.",
     "words": [
       {
         "g": "שָׂמוּ־בָם"
@@ -651,7 +651,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:28",
-    "trans": "",
+    "trans": "그가 어둠을 보내시니 그것이 어두워졌고, 그들이 그의 말씀들을 거역하지 않았다.",
     "words": [
       {
         "g": "שָׁלַח"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:29",
-    "trans": "",
+    "trans": "그가 그들의 물을 피로 바꾸시고, 그들의 물고기를 죽이셨다.",
     "words": [
       {
         "g": "הָפַךְ"
@@ -695,7 +695,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:30",
-    "trans": "",
+    "trans": "그들의 땅이 개구리로 우글거렸으니(샤라츠), 그들의 왕들의 방들에까지 (그러하였다).",
     "words": [
       {
         "g": "שָׁרַץ"
@@ -717,7 +717,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:31",
-    "trans": "",
+    "trans": "그가 말씀하시니 파리 떼(아로브)가 왔고, 그들의 모든 경계에 이(킨님)가 (왔다).",
     "words": [
       {
         "g": "אָמַר"
@@ -739,7 +739,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:32",
-    "trans": "",
+    "trans": "그가 그들의 비를 우박으로, 그들의 땅에 불꽃의 불로 주셨다.",
     "words": [
       {
         "g": "נָתַן"
@@ -764,7 +764,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:33",
-    "trans": "",
+    "trans": "그리고 그가 그들의 포도나무와 그들의 무화과나무를 치시고, 그들의 경계의 나무를 꺾으셨다.",
     "words": [
       {
         "g": "וַיַּךְ"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:34",
-    "trans": "",
+    "trans": "그가 말씀하시니 메뚜기(아르베)와 셀 수 없는 황충(옐레크)이 왔다.",
     "words": [
       {
         "g": "אָמַר"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:35",
-    "trans": "",
+    "trans": "그리고 그것이 그들의 땅의 모든 채소를 먹고, 그들의 땅의 열매를 먹었다.",
     "words": [
       {
         "g": "וַיֹּאכַל"
@@ -839,7 +839,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:36",
-    "trans": "",
+    "trans": "그리고 그가 그들의 땅의 모든 맏아들을, 그들의 모든 힘의 첫 열매(레쉬트 레콜 오남)를 치셨다.",
     "words": [
       {
         "g": "וַיַּךְ"
@@ -861,7 +861,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:37",
-    "trans": "",
+    "trans": "그리고 그가 그들을 은과 금과 함께 이끌어 내셨으니, 그의 지파들 가운데 비틀거리는 자가 없었다.",
     "words": [
       {
         "g": "וַיּוֹצִיאֵם"
@@ -886,7 +886,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:38",
-    "trans": "",
+    "trans": "이집트가 그들이 나갈 때에 기뻐하였으니, 그들에 대한 두려움이 그들 위에 떨어졌기 때문이다.",
     "words": [
       {
         "g": "שָׂמַח"
@@ -911,7 +911,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:39",
-    "trans": "",
+    "trans": "그가 덮개(마삭)로 구름을 펴시고, 밤을 밝히는 불을 (펴셨다).",
     "words": [
       {
         "g": "פָּרַשׂ"
@@ -936,7 +936,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:40",
-    "trans": "",
+    "trans": "그들이 구하매 그가 메추라기(셀라우)를 오게 하시고, 하늘의 빵으로 그들을 배불리셨다.",
     "words": [
       {
         "g": "שָׁאַל"
@@ -961,7 +961,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:41",
-    "trans": "",
+    "trans": "그가 바위를 여시니 물이 흘러나왔고, 메마른 땅들(치요트)에 강처럼 흘렀다.",
     "words": [
       {
         "g": "פָּתַח"
@@ -989,7 +989,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:42",
-    "trans": "",
+    "trans": "그가 그의 거룩한 말씀과 그의 종 아브라함을 기억하셨기 때문이다.",
     "words": [
       {
         "g": "כִּי־זָכַר"
@@ -1011,7 +1011,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:43",
-    "trans": "",
+    "trans": "그리고 그가 그의 백성을 기쁨으로, 그의 택한 자들을 환호로 이끌어 내셨다.",
     "words": [
       {
         "g": "וַיּוֹצִא"
@@ -1033,7 +1033,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:44",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 민족들의 땅들을 주시니, 그들이 백성들의 수고를 상속하였으니,",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -1061,7 +1061,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms105'] = [
   },
   {
     "ref": "시편 105:45",
-    "trans": "",
+    "trans": "그들이 그의 정한 법들(훅카우)을 지키고, 그의 가르침들(토로타우)을 간직하게 하시려는 것이다. 할렐루야.",
     "words": [
       {
         "g": "בַּעֲבוּר"

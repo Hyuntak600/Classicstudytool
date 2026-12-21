@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   {
     "ref": "시편 39:1",
-    "trans": "",
+    "trans": "지휘자에게, 여두둔에게, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:2",
-    "trans": "",
+    "trans": "내가 말하였다. \"내가 나의 길들을 지켜 나의 혀로 죄짓지 않으리라. 악인이 내 앞에 있는 동안 내가 나의 입에 재갈(마흐솜)을 지키리라.\"",
     "words": [
       {
         "g": "אָמַרְתִּי"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:3",
-    "trans": "",
+    "trans": "내가 침묵으로 말 못하게 되어(네엘람티), 좋은 것에서도 잠잠하였으나, 나의 고통이 휘저어졌다(네에카르).",
     "words": [
       {
         "g": "נֶאֱלַמְתִּי"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:4",
-    "trans": "",
+    "trans": "나의 마음이 내 속에서 뜨거워지고, 나의 읊조림(하기기) 속에서 불이 타올랐다. 내가 나의 혀로 말하였다.",
     "words": [
       {
         "g": "חַם־לִבִּי"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:5",
-    "trans": "",
+    "trans": "\"여호와여, 나의 끝과 나의 날들의 분량, 그것이 무엇인지 나에게 알게 하소서. 내가 얼마나 덧없는지(하델) 알게 하소서.",
     "words": [
       {
         "g": "הוֹדִיעֵנִי"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:6",
-    "trans": "",
+    "trans": "보소서, 손바닥 너비(테파호트)로 당신께서 나의 날들을 정하셨으니, 나의 수명(헬디)은 당신 앞에서 없는 것 같습니다. 참으로 모든 사람(아담)은 선 채로도 온통 입김(헤벨)입니다. 셀라",
     "words": [
       {
         "g": "הִנֵּה"
@@ -189,7 +189,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:7",
-    "trans": "",
+    "trans": "참으로 사람(이쉬)은 형상(첼렘)으로 걸어 다니고, 참으로 그들은 헛되이(헤벨) 소란스러우니, 그가 쌓으나 누가 그것들을 거둘지 알지 못합니다.",
     "words": [
       {
         "g": "אַךְ־בְּצֶלֶם"
@@ -217,7 +217,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:8",
-    "trans": "",
+    "trans": "그리고 이제 내가 무엇을 기다리겠습니까, 주(아도나이)여? 나의 소망(토할티)은 당신께 있습니다.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -242,7 +242,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:9",
-    "trans": "",
+    "trans": "나의 모든 허물들에서 나를 건지소서. 어리석은 자(나발)의 비웃음거리로 나를 두지 마소서.",
     "words": [
       {
         "g": "מִכָּל־פְּשָׁעַי"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:10",
-    "trans": "",
+    "trans": "내가 말 못하게 되어 나의 입을 열지 않았으니, 당신께서 하셨기 때문입니다.",
     "words": [
       {
         "g": "נֶאֱלַמְתִּי"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:11",
-    "trans": "",
+    "trans": "당신의 재앙(니그에카)을 내게서 치우소서. 당신의 손의 치심으로 내가 다하였습니다.",
     "words": [
       {
         "g": "הָסֵר"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:12",
-    "trans": "",
+    "trans": "죄악에 대한 책망들로 당신께서 사람(이쉬)을 징계하시고, 좀처럼 그의 탐스러운 것을 녹이시니, 참으로 모든 사람(아담)은 입김입니다. 셀라",
     "words": [
       {
         "g": "בְּתוֹכָחוֹת"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:13",
-    "trans": "",
+    "trans": "나의 기도를 들으소서, 여호와여, 그리고 나의 부르짖음에 귀 기울이소서. 나의 눈물에 잠잠하지 마소서. 나는 당신과 함께 있는 나그네(게르)요, 나의 모든 조상들처럼 머무는 자(토샤브)이기 때문입니다.",
     "words": [
       {
         "g": "שִׁמְעָה־תְפִלָּתִי"
@@ -400,7 +400,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms39'] = [
   },
   {
     "ref": "시편 39:14",
-    "trans": "",
+    "trans": "나에게서 눈을 돌리소서, 그러면 내가 밝아지리이다(아블리가), 내가 가서 없어지기 전에.\"",
     "words": [
       {
         "g": "הָשַׁע"

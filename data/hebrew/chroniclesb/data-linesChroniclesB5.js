@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   {
     "ref": "역대하 5:1",
-    "trans": "",
+    "trans": "그리고 솔로몬이 여호와의 집을 위하여 한 모든 일이 끝났다. 그리고 솔로몬이 그의 아버지 다윗의 거룩하게 한 것들을 들여왔다. 그리고 은과 금과 모든 기구들을 그가 하나님의 집의 보물 창고들에 두었다",
     "words": [
       {
         "g": "וַתִּשְׁלַם"
@@ -64,7 +64,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:2",
-    "trans": "",
+    "trans": "그때에 솔로몬이 이스라엘의 장로들과 지파들의 모든 우두머리들, 이스라엘의 자손들의 조상들의 통치자들을 예루살렘으로 모았다, 여호와의 언약궤를 다윗의 성, 곧 시온에서 올라오게 하려고",
     "words": [
       {
         "g": "אָז"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:3",
-    "trans": "",
+    "trans": "그리고 이스라엘의 모든 사람이 일곱째 달의 절기에 왕에게 모였다",
     "words": [
       {
         "g": "וַיִּקָּהֲלוּ"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:4",
-    "trans": "",
+    "trans": "그리고 이스라엘의 모든 장로들이 왔다. 그리고 레위인들이 궤를 메었다",
     "words": [
       {
         "g": "וַיָּבֹאוּ"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:5",
-    "trans": "",
+    "trans": "그리고 그들이 궤와 회막과 장막 안에 있는 모든 거룩한 기구들을 올라오게 하였다. 레위인 제사장들(하코하님 할레위임)이 그것들을 올라오게 하였다",
     "words": [
       {
         "g": "וַיַּעֲלוּ"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:6",
-    "trans": "",
+    "trans": "그리고 솔로몬 왕과 그에게 모인 이스라엘의 온 회중이 궤 앞에서 양과 소를 잡아 드렸는데, 많아서 세어지지도 않고 헤아려지지도 않았다",
     "words": [
       {
         "g": "וְהַמֶּלֶךְ"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:7",
-    "trans": "",
+    "trans": "그리고 제사장들이 여호와의 언약궤를 그것의 곳으로, 집의 내소로, 지성소로, 그룹들의 날개 아래로 들여왔다",
     "words": [
       {
         "g": "וַיָּבִיאוּ"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:8",
-    "trans": "",
+    "trans": "그리고 그룹들이 궤의 곳 위로 날개들을 펴고 있었다. 그리고 그룹들이 궤와 그것의 채들 위를 위에서 덮었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:9",
-    "trans": "",
+    "trans": "그리고 채들이 길어서 채들의 끝이 내소 앞의 궤에서 보였으나 밖에서는 보이지 않았다. 그리고 그것이 이날까지 거기에 있다",
     "words": [
       {
         "g": "וַיַּאֲרִיכוּ"
@@ -420,7 +420,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:10",
-    "trans": "",
+    "trans": "궤 안에는 아무것도 없었고 다만 두 돌판이 있었으니, 이스라엘의 자손들이 이집트에서 나올 때에 여호와께서 그들과 언약을 맺으신 때에 모세가 호렙에서 둔 것이었다",
     "words": [
       {
         "g": "אֵין"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:11",
-    "trans": "",
+    "trans": "그리고 제사장들이 성소에서 나올 때에, 거기 있던 모든 제사장들이 반열을 지키지 않고(엔 리쉬모르 라마흘레코트) 자신을 거룩하게 하였기 때문이다,",
     "words": [
       {
         "g": "וַיְהִי"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:12",
-    "trans": "",
+    "trans": "그리고 노래하는 레위인들 모두, 아삽과 헤만과 여두둔과 그들의 아들들과 그들의 형제들이 고운 베를 입고 제금들과 비파들과 수금들을 들고 제단 동쪽에 서 있었고, 그들과 함께 나팔을 부는 제사장 백이십이 있었다,",
     "words": [
       {
         "g": "וְהַלְוִיִּם"
@@ -585,7 +585,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:13",
-    "trans": "",
+    "trans": "그리고 나팔 부는 자들과 노래하는 자들이 한 사람같이 하나 되어 한 소리로 여호와를 찬양하고 감사하게 하였을 때에, 그리고 그들이 나팔들과 제금들과 노래의 악기들로 소리를 높여 여호와를 찬양하여 \"그는 좋으시니 그의 인자가 영원하다\" 할 때에, 집, 곧 여호와의 집이 구름으로 가득 찼다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB5'] = [
   },
   {
     "ref": "역대하 5:14",
-    "trans": "",
+    "trans": "그리고 제사장들이 구름 때문에 서서 섬길 수 없었다, 여호와의 영광이 하나님의 집을 채웠기 때문이다",
     "words": [
       {
         "g": "וְלֹא־יָכְלוּ"

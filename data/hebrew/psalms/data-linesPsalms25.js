@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   {
     "ref": "시편 25:1",
-    "trans": "",
+    "trans": "다윗의 것. 당신에게, 여호와여, 나의 영혼(나프쉬)을 내가 들어 올립니다.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:2",
-    "trans": "",
+    "trans": "나의 하나님이여, 당신을 내가 의지하였으니, 내가 부끄러워하지 않게 하소서. 나의 원수들이 나를 이겨 기뻐하지 않게 하소서.",
     "words": [
       {
         "g": "אֱלֹהַי"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:3",
-    "trans": "",
+    "trans": "또한 당신을 기다리는 모든 자들(코웨카)이 부끄러워하지 않게 하시고, 까닭 없이 속이는 자들이 부끄러워하게 하소서.",
     "words": [
       {
         "g": "גַּם"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:4",
-    "trans": "",
+    "trans": "당신의 길들을, 여호와여, 나에게 알게 하시고, 당신의 길들(오르호테카)을 나에게 가르치소서.",
     "words": [
       {
         "g": "דְּרָכֶיךָ"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:5",
-    "trans": "",
+    "trans": "당신의 진실(아미테카) 안에서 나를 걷게 하시고 나를 가르치소서. 당신은 나의 구원의 하나님이시니, 당신을 내가 온종일 기다립니다.",
     "words": [
       {
         "g": "הַדְרִיכֵנִי"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:6",
-    "trans": "",
+    "trans": "기억하소서, 당신의 긍휼들(라하메카)을, 여호와여, 그리고 당신의 인애들(하사데카)을. 그것들은 영원부터 있기 때문입니다.",
     "words": [
       {
         "g": "זְכֹר־רַחֲמֶיךָ"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:7",
-    "trans": "",
+    "trans": "나의 젊을 때의 죄들과 나의 허물들을 기억하지 마소서. 당신의 인애대로 당신께서 나를 기억하소서, 당신의 좋으심(투브카) 때문에, 여호와여.",
     "words": [
       {
         "g": "חַטֹּאות"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:8",
-    "trans": "",
+    "trans": "여호와는 좋으시고 곧으시니, 그러므로 그가 죄인들에게 길을 가르치신다.",
     "words": [
       {
         "g": "טוֹב־וְיָשָׁר"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:9",
-    "trans": "",
+    "trans": "그가 겸손한 자들(아나윔)을 공의(미쉬파트) 안에서 걷게 하시고, 겸손한 자들에게 그의 길을 가르치신다.",
     "words": [
       {
         "g": "יַדְרֵךְ"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:10",
-    "trans": "",
+    "trans": "여호와의 모든 길들(오르호트)은 인애와 진실(헤세드 웨에메트)이니, 그의 언약과 그의 증거들을 지키는 자들에게 (그러하다).",
     "words": [
       {
         "g": "כָּל־אָרְחוֹת"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:11",
-    "trans": "",
+    "trans": "당신의 이름 때문에, 여호와여, 나의 죄악(아우오니)을 용서하소서(웨살라흐타), 그것이 크기 때문입니다.",
     "words": [
       {
         "g": "לְמַעַן־שִׁמְךָ"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:12",
-    "trans": "",
+    "trans": "누가 그 사람, 여호와를 경외하는 자이냐? 그가 택할 길을 그가 그에게 가르치시리라.",
     "words": [
       {
         "g": "מִי־זֶה"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:13",
-    "trans": "",
+    "trans": "그의 영혼은 좋은 것 안에서 밤을 지내고, 그의 씨는 땅을 상속하리라.",
     "words": [
       {
         "g": "נַפְשׁוֹ"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:14",
-    "trans": "",
+    "trans": "여호와의 은밀한 사귐(소드)은 그를 경외하는 자들에게 있으니, 그의 언약을 그들에게 알게 하시리라.",
     "words": [
       {
         "g": "סוֹד"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:15",
-    "trans": "",
+    "trans": "나의 눈이 항상 여호와를 향하니, 그가 나의 발을 그물에서 끌어내시리라.",
     "words": [
       {
         "g": "עֵינַי"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:16",
-    "trans": "",
+    "trans": "나에게로 돌이키시고 나를 불쌍히 여기소서, 나는 홀로이고(야히드) 고난받기 때문입니다.",
     "words": [
       {
         "g": "פְּנֵה־אֵלַי"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:17",
-    "trans": "",
+    "trans": "내 마음의 고통들이 넓어졌으니(히르히부), 나의 괴로움들에서 나를 이끌어 내소서.",
     "words": [
       {
         "g": "צָרוֹת"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:18",
-    "trans": "",
+    "trans": "나의 고난과 나의 수고를 보시고, 나의 모든 죄들을 들어 올리소서(용서하소서).",
     "words": [
       {
         "g": "רְאֵה"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:19",
-    "trans": "",
+    "trans": "나의 원수들을 보소서, 그들이 많아졌고 폭력(하마스)의 미움으로 나를 미워합니다.",
     "words": [
       {
         "g": "רְאֵה־אוֹיְבַי"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:20",
-    "trans": "",
+    "trans": "나의 영혼을 지키시고 나를 건지소서. 내가 당신에게 피하였으니 부끄러워하지 않게 하소서.",
     "words": [
       {
         "g": "שָׁמְרָה"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:21",
-    "trans": "",
+    "trans": "온전함(톰)과 곧음(요셰르)이 나를 지키게 하소서, 내가 당신을 기다리기 때문입니다.",
     "words": [
       {
         "g": "תֹּם־וָיֹשֶׁר"
@@ -534,7 +534,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms25'] = [
   },
   {
     "ref": "시편 25:22",
-    "trans": "",
+    "trans": "하나님이여, 이스라엘을 그의 모든 괴로움들에서 구속하소서(페데).",
     "words": [
       {
         "g": "פְּדֵה"

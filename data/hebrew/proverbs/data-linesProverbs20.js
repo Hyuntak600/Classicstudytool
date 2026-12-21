@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   {
     "ref": "잠언 20:1",
-    "trans": "",
+    "trans": "포도주는 비웃는 자요 독주(셰카르)는 소란한 자이니, 그것으로 길을 잃는(쇼게) 모든 자는 지혜롭지 못하다.",
     "words": [
       {
         "g": "לֵץ"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:2",
-    "trans": "",
+    "trans": "왕의 두려움(에마트)은 젊은 사자의 울부짖음 같으니, 그를 노하게 하는 자는 그의 영혼에 죄를 짓는 것이다.",
     "words": [
       {
         "g": "נַהַם"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:3",
-    "trans": "",
+    "trans": "다툼에서 그치는 것이 사람에게 영광이나, 모든 미련한 자는 터져 나온다(이트갈라).",
     "words": [
       {
         "g": "כָּבוֹד"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:4",
-    "trans": "",
+    "trans": "게으른 자는 겨울(호레프) 때문에 밭을 갈지 않으니, 추수 때에 그가 구하나 아무것도 없다.",
     "words": [
       {
         "g": "מֵחֹרֶף"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:5",
-    "trans": "",
+    "trans": "사람의 마음 속의 모략은 깊은 물이니, 명철한 사람이 그것을 길어 올린다(이들렌나).",
     "words": [
       {
         "g": "מַיִם"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:6",
-    "trans": "",
+    "trans": "많은 사람(아담)이 각 사람 그의 인애(하스도)를 외치나, 신실한 사람(이쉬 에무님)을 누가 찾겠느냐?",
     "words": [
       {
         "g": "רָב־אָדָם"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:7",
-    "trans": "",
+    "trans": "그의 온전함으로 걸어 다니는 의인, 그의 뒤에 그의 아들들은 복되도다.",
     "words": [
       {
         "g": "מִתְהַלֵּךְ"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:8",
-    "trans": "",
+    "trans": "재판의 보좌 위에 앉은 왕은 그의 눈으로 모든 악을 흩는다(메자레).",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:9",
-    "trans": "",
+    "trans": "누가 \"내가 나의 마음을 깨끗하게 하였고, 내가 나의 죄에서 정결하다\" 말할 수 있겠느냐?",
     "words": [
       {
         "g": "מִי־יֹאמַר"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:10",
-    "trans": "",
+    "trans": "추와 추(에벤 와에벤), 에바와 에바(두 가지 되), 그 둘 다 여호와께서 싫어하시는 것이다.",
     "words": [
       {
         "g": "אֶבֶן"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:11",
-    "trans": "",
+    "trans": "아이(나아르)도 그의 행위들로 자기를 알게 하니, 그의 행위가 깨끗하고 곧은지 (알게 한다).",
     "words": [
       {
         "g": "גַּם"
@@ -296,7 +296,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:12",
-    "trans": "",
+    "trans": "듣는 귀와 보는 눈, 여호와께서 그 둘을 다 만드셨다.",
     "words": [
       {
         "g": "אֹזֶן"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:13",
-    "trans": "",
+    "trans": "잠을 사랑하지 말라, 네가 가난해지지(티와레쉬) 않도록. 너의 눈을 뜨라, 빵으로 배부르리라.",
     "words": [
       {
         "g": "אַל־תֶּאֱהַב"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:14",
-    "trans": "",
+    "trans": "\"나쁘다, 나쁘다\" 사는 자가 말하나, 그가 떠나가면 그때에 자랑한다.",
     "words": [
       {
         "g": "רַע"
@@ -380,7 +380,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:15",
-    "trans": "",
+    "trans": "금이 있고 진주들이 많으나, 지식의 입술이 귀한 그릇이다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:16",
-    "trans": "",
+    "trans": "낯선 자를 위하여 보증하였거든 그의 옷을 취하라. 그리고 이방 여자들을 위하여 (보증하였거든) 그를 저당 잡으라(하블레후).",
     "words": [
       {
         "g": "לְקַח־בִּגְדוֹ"
@@ -430,7 +430,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:17",
-    "trans": "",
+    "trans": "거짓의 빵이 사람에게 달다가, 그 후에 그의 입이 자갈(하찻츠)로 가득하리라.",
     "words": [
       {
         "g": "עָרֵב"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:18",
-    "trans": "",
+    "trans": "계획들은 모략으로 세워지니, 지도(타흐불로트)로 전쟁을 하라.",
     "words": [
       {
         "g": "מַחֲשָׁבוֹת"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:19",
-    "trans": "",
+    "trans": "은밀한 것을 드러내는 자는 헐뜯으며 다니는 자이니, 입술을 벌리는 자(포테 세파타우)와 섞이지 말라.",
     "words": [
       {
         "g": "גּוֹלֶה־סּוֹד"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:20",
-    "trans": "",
+    "trans": "그의 아버지와 그의 어머니를 저주하는 자, 그의 등불이 어둠의 눈동자(에숀 호셰크) 속에서 꺼지리라.",
     "words": [
       {
         "g": "מְקַלֵּל"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:21",
-    "trans": "",
+    "trans": "처음에 서둘러 얻은 상속은, 그것의 나중이 복을 받지 못하리라.",
     "words": [
       {
         "g": "נַחֲלָה"
@@ -564,7 +564,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:22",
-    "trans": "",
+    "trans": "\"내가 악을 갚으리라\" 말하지 말라. 여호와를 기다리라, 그러면 그가 너를 구원하시리라.",
     "words": [
       {
         "g": "אַל־תֹּאמַר"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:23",
-    "trans": "",
+    "trans": "추와 추는 여호와께서 싫어하시는 것이요, 속임의 저울은 좋지 않다.",
     "words": [
       {
         "g": "תּוֹעֲבַת"
@@ -617,7 +617,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:24",
-    "trans": "",
+    "trans": "사내의 걸음들은 여호와에게서 (오니), 사람이 그의 길을 어찌 깨닫겠느냐?",
     "words": [
       {
         "g": "מֵיהוָה"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:25",
-    "trans": "",
+    "trans": "\"거룩하다(코데쉬)\" 경솔하게 말하는 것(얄라)은 사람에게 덫이니, 서원들 후에 살피는 것이다.",
     "words": [
       {
         "g": "מוֹקֵשׁ"
@@ -667,7 +667,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:26",
-    "trans": "",
+    "trans": "지혜로운 왕은 악인들을 흩고, 그들 위에 바퀴(오판)를 굴린다.",
     "words": [
       {
         "g": "מְזָרֶה"
@@ -695,7 +695,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:27",
-    "trans": "",
+    "trans": "사람의 숨(니쉬마트 아담)은 여호와의 등불이니, 배의 모든 방들을 살핀다.",
     "words": [
       {
         "g": "נֵר"
@@ -720,7 +720,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:28",
-    "trans": "",
+    "trans": "인애와 진실이 왕을 지키니, 그가 인애로 그의 보좌를 붙든다.",
     "words": [
       {
         "g": "חֶסֶד"
@@ -745,7 +745,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:29",
-    "trans": "",
+    "trans": "젊은이들의 영광(티프에레트)은 그들의 힘이요, 늙은이들의 존귀(하다르)는 흰머리이다.",
     "words": [
       {
         "g": "תִּפְאֶרֶת"
@@ -770,7 +770,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs20'] = [
   },
   {
     "ref": "잠언 20:30",
-    "trans": "",
+    "trans": "상처의 멍들(합부로트 페차)은 악을 문질러 씻으니(타므리크), 매질들은 배의 방들을 (씻는다).",
     "words": [
       {
         "g": "חַבֻּרוֹת"

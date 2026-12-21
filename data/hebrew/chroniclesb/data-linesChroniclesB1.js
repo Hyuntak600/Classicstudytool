@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   {
     "ref": "역대하 1:1",
-    "trans": "",
+    "trans": "그리고 다윗의 아들 솔로몬이 그의 왕국 위에 자신을 굳게 하였다(바이트하제크). 그리고 여호와 그의 하나님께서 그와 함께 계셨고 그를 위로 크게 하셨다",
     "words": [
       {
         "g": "וַיִּתְחַזֵּק"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:2",
-    "trans": "",
+    "trans": "그리고 솔로몬이 온 이스라엘, 천부장들과 백부장들과 재판관들과 온 이스라엘의 모든 통치자들, 조상들의 우두머리들에게 말하였다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:3",
-    "trans": "",
+    "trans": "그리고 솔로몬과 그와 함께한 온 회중이 기브온에 있는 산당으로 갔다, 거기에 여호와의 종 모세가 광야에서 만든 하나님의 회막이 있었기 때문이다",
     "words": [
       {
         "g": "וַיֵּלְכוּ"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:4",
-    "trans": "",
+    "trans": "그러나 하나님의 궤는 다윗이 기럇여아림에서, 다윗이 그것을 위하여 준비한 곳으로 올라오게 하였으니, 그가 예루살렘에 그것을 위하여 장막을 쳤기 때문이다",
     "words": [
       {
         "g": "אֲבָל"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:5",
-    "trans": "",
+    "trans": "그리고 훌의 아들 우리의 아들 브살렐이 만든 놋 제단은 거기 여호와의 장막 앞에 두었다. 그리고 솔로몬과 회중이 그것을 찾았다(바이드레셰후)",
     "words": [
       {
         "g": "וּמִזְבַּח"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:6",
-    "trans": "",
+    "trans": "그리고 솔로몬이 거기에서 회막에 있는 여호와 앞의 놋 제단 위로 올라가서 그 위에 번제 천을 올렸다",
     "words": [
       {
         "g": "וַיַּעַל"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:7",
-    "trans": "",
+    "trans": "그 밤에 하나님께서 솔로몬에게 나타나 그에게 말씀하셨다. \"내가 너에게 무엇을 줄지 구하라.\"",
     "words": [
       {
         "g": "בַּלַּיְלָה"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:8",
-    "trans": "",
+    "trans": "그리고 솔로몬이 하나님께 말하였다. \"당신께서 나의 아버지 다윗에게 큰 인자를 행하셨고, 나를 그의 대신에 왕으로 삼으셨습니다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:9",
-    "trans": "",
+    "trans": "이제 여호와 하나님이여, 나의 아버지 다윗에게 하신 당신의 말씀이 확실하게 되게 하소서, 당신께서 나를 땅의 먼지같이 많은 백성 위에 왕으로 삼으셨기 때문입니다.",
     "words": [
       {
         "g": "עַתָּה"
@@ -414,7 +414,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:10",
-    "trans": "",
+    "trans": "이제 나에게 지혜와 지식(호크마 우마다)을 주시어 내가 이 백성 앞에서 나가고 들어오게 하소서. 누가 이 큰 당신의 백성을 재판하겠습니까?\"",
     "words": [
       {
         "g": "עַתָּה"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:11",
-    "trans": "",
+    "trans": "그리고 하나님께서 솔로몬에게 말씀하셨다. \"이것이 너의 마음과 함께 있었고, 네가 부와 재물(네카심)과 영광과 너를 미워하는 자들의 생명을 구하지 않았고, 또한 많은 날들을 구하지 않고, 너를 위하여 지혜와 지식을 구하여 내가 너를 그 위에 왕으로 삼은 나의 백성을 재판하려 하였으니,",
     "words": [
       {
         "g": "וַיֹּאמֶר־אֱלֹהִים"
@@ -548,7 +548,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:12",
-    "trans": "",
+    "trans": "지혜와 지식이 너에게 주어졌다. 그리고 부와 재물과 영광을 내가 너에게 주리니, 너의 앞에 있던 왕들에게 그와 같이 없었고 너의 뒤에도 그와 같이 없으리라.\"",
     "words": [
       {
         "g": "הַחָכְמָה"
@@ -606,7 +606,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:13",
-    "trans": "",
+    "trans": "그리고 솔로몬이 기브온에 있는 산당에서, 회막 앞에서 예루살렘으로 왔다. 그리고 그가 이스라엘 위에 다스렸다",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:14",
-    "trans": "",
+    "trans": "그리고 솔로몬이 병거와 기병들을 모았다. 그리고 그에게 병거 천사백과 기병 만 이천이 있었다. 그리고 그가 그들을 병거의 성읍들과 예루살렘에 왕과 함께 두었다",
     "words": [
       {
         "g": "וַיֶּאֱסֹף"
@@ -698,7 +698,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:15",
-    "trans": "",
+    "trans": "그리고 왕이 예루살렘에서 은과 금을 돌들같이 두었고, 백향목을 평지에 있는 돌무화과나무들같이 많게 두었다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -741,7 +741,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:16",
-    "trans": "",
+    "trans": "그리고 솔로몬의 말들의 수입은 이집트와 구에에서였다. 왕의 상인들이 구에에서 값을 주고 취하였다",
     "words": [
       {
         "g": "וּמוֹצָא"
@@ -781,7 +781,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:17",
-    "trans": "",
+    "trans": "그리고 그들이 올라와서 이집트에서 병거 하나를 은 육백 (세겔)에, 말 하나를 백오십에 내보냈다. 그리고 그렇게 헷 사람들의 모든 왕들과 아람의 왕들에게 그들의 손으로 내보냈다",
     "words": [
       {
         "g": "וַיַּעֲלוּ"
@@ -839,7 +839,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB1'] = [
   },
   {
     "ref": "역대하 1:18",
-    "trans": "",
+    "trans": "그리고 솔로몬이 여호와의 이름을 위하여 집을, 그리고 그의 왕국을 위하여 집을 짓기로 말하였다",
     "words": [
       {
         "g": "וַיֹּאמֶר"

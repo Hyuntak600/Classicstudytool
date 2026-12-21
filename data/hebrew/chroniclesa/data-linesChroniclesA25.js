@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   {
     "ref": "역대상 25:1",
-    "trans": "",
+    "trans": "그리고 다윗과 군대의 지휘관들이 아삽과 헤만과 여두둔의 아들들을 섬기는 일을 위하여 구별하였으니(바야브델), 수금들과 비파들과 제금들로 예언하는(한니브임) 자들이었다. 그리고 그들의 섬기는 일에 따른 일하는 사람들의 수는 이러하였다",
     "words": [
       {
         "g": "וַיַּבְדֵּל"
@@ -64,7 +64,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:2",
-    "trans": "",
+    "trans": "아삽의 아들들 중에서 삭굴과 요셉과 느다냐와 아사렐라, 아삽의 아들들이 왕의 손 곁에서 예언하는 아삽의 손 위에 있었다",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -110,7 +110,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:3",
-    "trans": "",
+    "trans": "여두둔에게서는 여두둔의 아들들 그달리야와 스리와 여사야, 시므이, 하사뱌와 맛디디야, 여섯이 그들의 아버지 여두둔의 손 위에 있어 수금으로 여호와께 감사하고 찬양하며 예언하였다",
     "words": [
       {
         "g": "לִידוּתוּן"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:4",
-    "trans": "",
+    "trans": "헤만에게서는 헤만의 아들들 북기야, 맛다냐, 웃시엘, 스브엘과 여리못, 하나냐, 하나니, 엘리아다, 깃달디와 로암디에셀, 요스브가사, 말로디, 호딜, 마하시옷이었다",
     "words": [
       {
         "g": "לְהֵימָן"
@@ -232,7 +232,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:5",
-    "trans": "",
+    "trans": "이 모두가 하나님의 말씀으로 뿔을 높이는(레하림 케렌) 왕의 선견자 헤만의 아들들이었다. 그리고 하나님께서 헤만에게 아들 열넷과 딸 셋을 주셨다",
     "words": [
       {
         "g": "כָּל־אֵלֶּה"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:6",
-    "trans": "",
+    "trans": "이 모두가 그들의 아버지의 손 위에 있어 여호와의 집에서 제금들과 비파들과 수금들로 노래하며 하나님의 집의 섬기는 일을 하였으니, 왕과 아삽과 여두둔과 헤만의 손 위에 있었다",
     "words": [
       {
         "g": "כָּל־אֵלֶּה"
@@ -351,7 +351,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:7",
-    "trans": "",
+    "trans": "그리고 그들의 수는 그들의 형제들과 함께 여호와께 노래하도록 배운 자들(멜룸메데), 모두 능숙한 자들(하메빈)이 이백팔십팔이었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -385,7 +385,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:8",
-    "trans": "",
+    "trans": "그리고 그들이 작은 자도 큰 자와 같이, 능숙한 자도 배우는 자(탈미드)와 함께 지킴의 제비를 던졌다",
     "words": [
       {
         "g": "וַיַּפִּילוּ"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:9",
-    "trans": "",
+    "trans": "그리고 첫째 제비가 아삽에게서 요셉에게, 둘째가 그달리야에게 나왔으니, 그와 그의 형제들과 그의 아들들이 열둘이었다",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:10",
-    "trans": "",
+    "trans": "셋째는 삭굴, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "הַשְּׁלִשִׁי"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:11",
-    "trans": "",
+    "trans": "넷째는 이스리, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "הָרְבִיעִי"
@@ -506,7 +506,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:12",
-    "trans": "",
+    "trans": "다섯째는 느다냐, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "הַחֲמִישִׁי"
@@ -531,7 +531,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:13",
-    "trans": "",
+    "trans": "여섯째는 북기야, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "הַשִּׁשִּׁי"
@@ -556,7 +556,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:14",
-    "trans": "",
+    "trans": "일곱째는 여사렐라, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "הַשְּׁבִעִי"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:15",
-    "trans": "",
+    "trans": "여덟째는 여사야, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "הַשְּׁמִינִי"
@@ -606,7 +606,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:16",
-    "trans": "",
+    "trans": "아홉째는 맛다냐, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "הַתְּשִׁיעִי"
@@ -631,7 +631,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:17",
-    "trans": "",
+    "trans": "열째는 시므이, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "הָעֲשִׂירִי"
@@ -656,7 +656,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:18",
-    "trans": "",
+    "trans": "열한째는 아사렐, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "עַשְׁתֵּי־עָשָׂר"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:19",
-    "trans": "",
+    "trans": "열두째는 하사뱌, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "הַשְּׁנֵים"
@@ -709,7 +709,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:20",
-    "trans": "",
+    "trans": "열셋째는 수바엘, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לִשְׁלֹשָׁה"
@@ -737,7 +737,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:21",
-    "trans": "",
+    "trans": "열넷째는 맛디디야, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לְאַרְבָּעָה"
@@ -765,7 +765,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:22",
-    "trans": "",
+    "trans": "열다섯째는 여레못, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לַחֲמִשָּׁה"
@@ -793,7 +793,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:23",
-    "trans": "",
+    "trans": "열여섯째는 하나냐, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לְשִׁשָּׁה"
@@ -821,7 +821,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:24",
-    "trans": "",
+    "trans": "열일곱째는 요스브가사, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לְשִׁבְעָה"
@@ -849,7 +849,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:25",
-    "trans": "",
+    "trans": "열여덟째는 하나니, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לִשְׁמוֹנָה"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:26",
-    "trans": "",
+    "trans": "열아홉째는 말로디, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לְתִשְׁעָה"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:27",
-    "trans": "",
+    "trans": "스무째는 엘리아다, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לְעֶשְׂרִים"
@@ -930,7 +930,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:28",
-    "trans": "",
+    "trans": "스물한째는 호딜, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לְאֶחָד"
@@ -958,7 +958,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:29",
-    "trans": "",
+    "trans": "스물두째는 깃달디, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לִשְׁנַיִם"
@@ -986,7 +986,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:30",
-    "trans": "",
+    "trans": "스물셋째는 마하시옷, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לִשְׁלֹשָׁה"
@@ -1014,7 +1014,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA25'] = [
   },
   {
     "ref": "역대상 25:31",
-    "trans": "",
+    "trans": "스물넷째는 로암디에셀, 그의 아들들과 그의 형제들이 열둘이었다",
     "words": [
       {
         "g": "לְאַרְבָּעָה"

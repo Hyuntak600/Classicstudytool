@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms125'] = [
   {
     "ref": "시편 125:1",
-    "trans": "",
+    "trans": "올라감의 노래. 여호와를 의지하는 자들은 시온 산 같으니, 흔들리지 않고 영원히 거한다.",
     "words": [
       {
         "g": "שִׁיר"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms125'] = [
   },
   {
     "ref": "시편 125:2",
-    "trans": "",
+    "trans": "예루살렘, 산들이 그것의 둘레에 있으니, 여호와께서 그의 백성의 둘레에 계시니, 지금부터 영원까지이다.",
     "words": [
       {
         "g": "יְרוּשָׁלִַם"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms125'] = [
   },
   {
     "ref": "시편 125:3",
-    "trans": "",
+    "trans": "악의 막대기(셰베트 하레샤)가 의인들의 몫 위에 머물지 못하리니, 의인들이 불의(아울라타)에 그들의 손을 내밀지 않게 하려는 것이다.",
     "words": [
       {
         "g": "כִּי"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms125'] = [
   },
   {
     "ref": "시편 125:4",
-    "trans": "",
+    "trans": "좋은 것을 행하소서, 여호와여, 좋은 자들에게, 그리고 그들의 마음이 곧은 자들에게.",
     "words": [
       {
         "g": "הֵיטִיבָה"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms125'] = [
   },
   {
     "ref": "시편 125:5",
-    "trans": "",
+    "trans": "그러나 그들의 굽은 길들(아칼칼로탐)로 기우는 자들은 여호와께서 악(아웬)을 행하는 자들과 함께 데려가시리라. 이스라엘 위에 평화가 있기를.",
     "words": [
       {
         "g": "וְהַמַּטִּים"

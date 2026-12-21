@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   {
     "ref": "시편 91:1",
-    "trans": "",
+    "trans": "지극히 높으신 이(엘욘)의 숨는 곳(세테르)에 거하는 자는 전능자(샤다이)의 그늘에 머문다(이틀로난).",
     "words": [
       {
         "g": "יֹשֵׁב"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:2",
-    "trans": "",
+    "trans": "내가 여호와께 말하리라. \"나의 피난처요 나의 요새, 내가 의지하는 나의 하나님이시라.\"",
     "words": [
       {
         "g": "אֹמַר"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:3",
-    "trans": "",
+    "trans": "그가 너를 사냥꾼의 올무에서, 재앙들의 역병(데베르 하우오트)에서 건지시기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:4",
-    "trans": "",
+    "trans": "그의 깃(에브라토)으로 그가 너를 덮으시니, 그의 날개들 아래에 네가 피하리라. 그의 진실은 큰 방패(친나)와 두르는 방패(소헤라)이다.",
     "words": [
       {
         "g": "בְּאֶבְרָתוֹ"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:5",
-    "trans": "",
+    "trans": "너는 밤의 두려움(파하드 라옐라)도, 낮에 날아오는 화살도 두려워하지 않으리라,",
     "words": [
       {
         "g": "לֹא־תִירָא"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:6",
-    "trans": "",
+    "trans": "어둠 속에 다니는 역병도, 한낮에 황폐하게 하는 멸망(케테브)도.",
     "words": [
       {
         "g": "מִדֶּבֶר"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:7",
-    "trans": "",
+    "trans": "천이 너의 곁에서, 만이 너의 오른쪽에서 넘어져도, 그것이 너에게 가까이 오지 못하리라.",
     "words": [
       {
         "g": "יִפֹּל"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:8",
-    "trans": "",
+    "trans": "오직 너의 눈으로 네가 바라보고, 악인들의 갚음(쉴루마트)을 보리라.",
     "words": [
       {
         "g": "רַק"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:9",
-    "trans": "",
+    "trans": "당신, 여호와여, 나의 피난처이시니. 지극히 높으신 이를 네가 너의 거처(메오네카)로 두었기 때문에,",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:10",
-    "trans": "",
+    "trans": "악이 너에게 닥치지 못하고, 재앙(네가)이 너의 장막에 가까이 오지 못하리라.",
     "words": [
       {
         "g": "לֹא־תְאֻנֶּה"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:11",
-    "trans": "",
+    "trans": "그가 너를 위하여 그의 사자들(말아카우)에게 명령하사, 너의 모든 길들에서 너를 지키게 하시리라.",
     "words": [
       {
         "g": "כִּי"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:12",
-    "trans": "",
+    "trans": "손바닥 위에서 그들이 너를 받들어, 너의 발이 돌에 부딪히지 않게 하리라.",
     "words": [
       {
         "g": "עַל־כַּפַּיִם"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:13",
-    "trans": "",
+    "trans": "사자(샤할)와 독사(페텐) 위를 네가 밟고, 젊은 사자와 바다 괴물(탄닌)을 네가 짓밟으리라.",
     "words": [
       {
         "g": "עַל־שַׁחַל"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:14",
-    "trans": "",
+    "trans": "\"그가 나에게 붙어 사랑하였으니(하샤크) 내가 그를 건지리라. 그가 나의 이름을 알았으니 내가 그를 높이 두리라.",
     "words": [
       {
         "g": "כִּי"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:15",
-    "trans": "",
+    "trans": "그가 나를 부르리니 내가 그에게 대답하리라. 고난 가운데 내가 그와 함께 있어, 그를 구하고 그를 영화롭게 하리라.",
     "words": [
       {
         "g": "יִקְרָאֵנִי"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms91'] = [
   },
   {
     "ref": "시편 91:16",
-    "trans": "",
+    "trans": "날들의 길이로 내가 그를 배불리고, 나의 구원을 그에게 보이리라.\"",
     "words": [
       {
         "g": "אֹרֶךְ"

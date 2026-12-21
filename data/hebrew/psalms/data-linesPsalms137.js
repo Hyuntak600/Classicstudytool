@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms137'] = [
   {
     "ref": "시편 137:1",
-    "trans": "",
+    "trans": "바벨론의 강들 곁, 거기서 우리가 앉았고, 또한 우리가 울었으니, 우리가 시온을 기억할 때에.",
     "words": [
       {
         "g": "עַל"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms137'] = [
   },
   {
     "ref": "시편 137:2",
-    "trans": "",
+    "trans": "그것의 가운데 있는 버드나무들(아라빔) 위에 우리가 우리의 수금들을 걸었다.",
     "words": [
       {
         "g": "עַל־עֲרָבִים"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms137'] = [
   },
   {
     "ref": "시편 137:3",
-    "trans": "",
+    "trans": "거기서 우리를 사로잡은 자들이 우리에게 노래의 말들을, 우리를 괴롭히는 자들(톨랄레누)이 기쁨을 구하며 \"우리에게 시온의 노래 중에서 노래하라\" (하였기) 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms137'] = [
   },
   {
     "ref": "시편 137:4",
-    "trans": "",
+    "trans": "우리가 어찌 여호와의 노래를 낯선 땅(아드마트 네카르)에서 노래하겠느냐?",
     "words": [
       {
         "g": "אֵיךְ"
@@ -118,7 +118,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms137'] = [
   },
   {
     "ref": "시편 137:5",
-    "trans": "",
+    "trans": "만일 내가 너를 잊으면, 예루살렘아, 나의 오른손이 (그것의 재주를) 잊게 하라.",
     "words": [
       {
         "g": "אִם־אֶשְׁכָּחֵךְ"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms137'] = [
   },
   {
     "ref": "시편 137:6",
-    "trans": "",
+    "trans": "만일 내가 너를 기억하지 않으면, 만일 내가 예루살렘을 나의 기쁨의 머리 위에 두지 않으면, 나의 혀가 나의 입천장에 붙게 하라.",
     "words": [
       {
         "g": "תִּדְבַּק־לְשׁוֹנִי"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms137'] = [
   },
   {
     "ref": "시편 137:7",
-    "trans": "",
+    "trans": "기억하소서, 여호와여, 에돔의 아들들에게, 예루살렘의 날을, 말하기를 \"헐어라, 헐어라(아루 아루), 그것의 기초까지\" 한 자들을.",
     "words": [
       {
         "g": "זְכֹר"
@@ -220,7 +220,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms137'] = [
   },
   {
     "ref": "시편 137:8",
-    "trans": "",
+    "trans": "멸망할(핫셰두다) 바벨론의 딸아, 복되도다 네가 우리에게 행한 너의 행위(게물레크)를 너에게 갚는 자는.",
     "words": [
       {
         "g": "בַּת־בָּבֶל"
@@ -248,7 +248,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms137'] = [
   },
   {
     "ref": "시편 137:9",
-    "trans": "",
+    "trans": "복되도다 너의 어린아이들을 붙잡아 바위에 메어치는 자는.",
     "words": [
       {
         "g": "אַשְׁרֵי"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   {
     "ref": "레위기 11:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세와 아론에게 말씀하여 그들에게 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하여 말하라. '이것이 땅 위에 있는 모든 짐승 중에서 너희가 먹을 수 있는 생물이다.",
     "words": [
       {
         "g": "דַּבְּרוּ"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:3",
-    "trans": "",
+    "trans": "짐승 중에서 굽이 갈라지고 굽이 쪼개져 틈이 있고 되새김질하는(새김질한 것을 올리는) 모든 것, 그것을 너희는 먹으라.",
     "words": [
       {
         "g": "כֹּל"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:4",
-    "trans": "",
+    "trans": "오직 되새김질하는 것들과 굽이 갈라진 것들 중에서 이것은 너희가 먹지 말라. 낙타, 그것은 되새김질하나 굽이 갈라지지 않았으니, 그것은 너희에게 부정하다.",
     "words": [
       {
         "g": "אַךְ"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:5",
-    "trans": "",
+    "trans": "그리고 바위너구리(샤판), 그것은 되새김질하나 굽이 갈라지지 않았으니, 그것은 너희에게 부정하다.",
     "words": [
       {
         "g": "וְאֶת־הַשָּׁפָן"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:6",
-    "trans": "",
+    "trans": "그리고 토끼, 그것은 되새김질하나 굽이 갈라지지 않았으니, 그것은 너희에게 부정하다.",
     "words": [
       {
         "g": "וְאֶת־הָאַרְנֶבֶת"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:7",
-    "trans": "",
+    "trans": "그리고 돼지, 그것은 굽이 갈라지고 굽이 쪼개져 틈이 있으나 그것은 되새김질을 하지 않으니, 그것은 너희에게 부정하다.",
     "words": [
       {
         "g": "וְאֶת־הַחֲזִיר"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:8",
-    "trans": "",
+    "trans": "그것들의 고기에서 너희는 먹지 말고, 그것들의 주검에 너희는 닿지 말라. 그것들은 너희에게 부정하다.",
     "words": [
       {
         "g": "מִבְּשָׂרָם"
@@ -323,7 +323,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:9",
-    "trans": "",
+    "trans": "물에 있는 모든 것 중에서 이것을 너희는 먹으라. 물에, 바다들에와 시내들에 있는 것 중 지느러미와 비늘이 있는 모든 것, 그것들을 너희는 먹으라.",
     "words": [
       {
         "g": "אֶת־זֶה"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:10",
-    "trans": "",
+    "trans": "그리고 바다들과 시내들에 있는 것 중 지느러미와 비늘이 없는 모든 것, 물에 우글거리는 모든 것과 물에 있는 모든 살아 있는 생명 중에서, 그것들은 너희에게 가증한 것(셰케츠)이다.",
     "words": [
       {
         "g": "וְכֹל"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:11",
-    "trans": "",
+    "trans": "그리고 그것들은 너희에게 가증한 것이 되리라. 그것들의 고기에서 너희는 먹지 말고, 그것들의 주검을 너희는 가증히 여기라.",
     "words": [
       {
         "g": "וְשֶׁקֶץ"
@@ -464,7 +464,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:12",
-    "trans": "",
+    "trans": "물에 있는 것 중 지느러미와 비늘이 없는 모든 것, 그것은 너희에게 가증한 것이다.",
     "words": [
       {
         "g": "כֹּל"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:13",
-    "trans": "",
+    "trans": "그리고 새 중에서 이것들을 너희는 가증히 여기라. 그것들은 먹혀지지 말라. 그것들은 가증한 것이다. 독수리와 수염수리와 물수리와,",
     "words": [
       {
         "g": "וְאֶת־אֵלֶּה"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:14",
-    "trans": "",
+    "trans": "그리고 솔개와 매를 그것의 종류대로,",
     "words": [
       {
         "g": "וְאֶת־הַדָּאָה"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:15",
-    "trans": "",
+    "trans": "모든 까마귀를 그것의 종류대로,",
     "words": [
       {
         "g": "אֵת"
@@ -570,7 +570,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:16",
-    "trans": "",
+    "trans": "그리고 타조의 딸(타조)과 쏙독새와 갈매기와 새매를 그것의 종류대로,",
     "words": [
       {
         "g": "וְאֵת"
@@ -598,7 +598,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:17",
-    "trans": "",
+    "trans": "그리고 올빼미와 가마우지와 부엉이와,",
     "words": [
       {
         "g": "וְאֶת־הַכּוֹס"
@@ -614,7 +614,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:18",
-    "trans": "",
+    "trans": "그리고 흰올빼미와 사다새와 독수리(라함)와,",
     "words": [
       {
         "g": "וְאֶת־הַתִּנְשֶׁמֶת"
@@ -630,7 +630,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:19",
-    "trans": "",
+    "trans": "그리고 황새와 왜가리를 그것의 종류대로, 그리고 오디새와 박쥐이다.",
     "words": [
       {
         "g": "וְאֵת"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:20",
-    "trans": "",
+    "trans": "네 발로 다니는 새의 모든 우글거리는 것(날벌레)은 너희에게 가증한 것이다.",
     "words": [
       {
         "g": "כֹּל"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:21",
-    "trans": "",
+    "trans": "오직 네 발로 다니는 새의 모든 우글거리는 것 중에서, 그것의 발 위에 땅 위에서 뛰는 다리가 있는 것, 이것을 너희는 먹으라.",
     "words": [
       {
         "g": "אַךְ"
@@ -738,7 +738,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:22",
-    "trans": "",
+    "trans": "그것들 중에서 이것들을 너희는 먹으라. 메뚜기를 그것의 종류대로, 베짱이를 그것의 종류대로, 귀뚜라미를 그것의 종류대로, 팥중이를 그것의 종류대로.",
     "words": [
       {
         "g": "אֶת־אֵלֶּה"
@@ -778,7 +778,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:23",
-    "trans": "",
+    "trans": "그리고 네 발이 있는 새의 모든 우글거리는 것은 너희에게 가증한 것이다.",
     "words": [
       {
         "g": "וְכֹל"
@@ -812,7 +812,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:24",
-    "trans": "",
+    "trans": "그리고 이것들로 너희는 부정하게 되리라. 그것들의 주검에 닿는 모든 자는 저녁까지 부정하리라.",
     "words": [
       {
         "g": "וּלְאֵלֶּה"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:25",
-    "trans": "",
+    "trans": "그리고 그것들의 주검에서 (무엇이든) 나르는 모든 자는 그의 옷들을 빨라. 그리고 그는 저녁까지 부정하리라.",
     "words": [
       {
         "g": "וְכָל־הַנֹּשֵׂא"
@@ -862,7 +862,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:26",
-    "trans": "",
+    "trans": "굽이 갈라졌으나 쪼개져 틈이 있지 않고 되새김질하지 않는 모든 짐승, 그것들은 너희에게 부정하다. 그것들에 닿는 모든 자는 부정하게 되리라.",
     "words": [
       {
         "g": "לְכָל־הַבְּהֵמָה"
@@ -920,7 +920,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:27",
-    "trans": "",
+    "trans": "그리고 네 발로 다니는 모든 생물 중에서 그것의 손바닥(발바닥)으로 다니는 모든 것, 그것들은 너희에게 부정하다. 그것들의 주검에 닿는 모든 자는 저녁까지 부정하리라.",
     "words": [
       {
         "g": "וְכֹל"
@@ -966,7 +966,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:28",
-    "trans": "",
+    "trans": "그리고 그것들의 주검을 나르는 자는 그의 옷들을 빨라. 그리고 그는 저녁까지 부정하리라. 그것들은 너희에게 부정하다.",
     "words": [
       {
         "g": "וְהַנֹּשֵׂא"
@@ -1000,7 +1000,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:29",
-    "trans": "",
+    "trans": "그리고 이것이 땅 위에 우글거리는 우글거리는 것 중에서 너희에게 부정한 것이니, 족제비와 쥐와 큰 도마뱀을 그것의 종류대로,",
     "words": [
       {
         "g": "וְזֶה"
@@ -1037,7 +1037,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:30",
-    "trans": "",
+    "trans": "그리고 도마뱀붙이와 왕도마뱀과 도마뱀과 모래도마뱀과 카멜레온이다.",
     "words": [
       {
         "g": "וְהָאֲנָקָה"
@@ -1059,7 +1059,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:31",
-    "trans": "",
+    "trans": "이것들이 모든 우글거리는 것 중에서 너희에게 부정한 것이다. 그것들이 죽었을 때 그것들에 닿는 모든 자는 저녁까지 부정하리라.",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1093,7 +1093,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:32",
-    "trans": "",
+    "trans": "그리고 그것들 중에서 그것들이 죽었을 때 그 위에 떨어지는 모든 것은 부정하게 되리라, 어떤 나무 그릇이나 옷이나 가죽이나 자루나, 그것들로 일을 하는 모든 그릇이. 그것은 물에 들여져야 하고, 저녁까지 부정하다가 정결하게 되리라.",
     "words": [
       {
         "g": "וְכֹל"
@@ -1160,7 +1160,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:33",
-    "trans": "",
+    "trans": "그리고 그것들 중에서 무엇이 그 안으로 떨어지는 모든 질그릇, 그 안에 있는 모든 것은 부정하게 되리라. 그리고 그것을 너희는 깨뜨리라.",
     "words": [
       {
         "g": "וְכָל־כְּלִי־חֶרֶשׂ"
@@ -1197,7 +1197,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:34",
-    "trans": "",
+    "trans": "먹혀지는 모든 음식 중에서 그 위에 물이 온 것은 부정하게 되리라. 그리고 어떤 그릇에서든 마셔지는 모든 마실 것은 부정하게 되리라.",
     "words": [
       {
         "g": "מִכָּל־הָאֹכֶל"
@@ -1243,7 +1243,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:35",
-    "trans": "",
+    "trans": "그리고 그것들의 주검에서 무엇이 그 위에 떨어지는 모든 것은 부정하게 되리라. 화덕과 화로는 부수어져야 한다. 그것들은 부정하다. 그리고 그것들은 너희에게 부정하게 되리라.",
     "words": [
       {
         "g": "וְכֹל"
@@ -1289,7 +1289,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:36",
-    "trans": "",
+    "trans": "오직 샘과 구덩이, 물이 모인 곳은 정결하리라. 그러나 그것들의 주검에 닿는 자는 부정하게 되리라.",
     "words": [
       {
         "g": "אַךְ"
@@ -1323,7 +1323,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:37",
-    "trans": "",
+    "trans": "그리고 그것들의 주검에서 무엇이 뿌려질 어떤 뿌리는 씨 위에 떨어지면, 그것은 정결하다.",
     "words": [
       {
         "g": "וְכִי"
@@ -1357,7 +1357,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:38",
-    "trans": "",
+    "trans": "그러나 씨 위에 물이 부어졌는데 그것들의 주검에서 무엇이 그 위에 떨어지면, 그것은 너희에게 부정하다.",
     "words": [
       {
         "g": "וְכִי"
@@ -1391,7 +1391,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:39",
-    "trans": "",
+    "trans": "그리고 너희에게 먹을 것인 짐승 중에서 (무엇이) 죽으면, 그것의 주검에 닿는 자는 저녁까지 부정하리라.",
     "words": [
       {
         "g": "וְכִי"
@@ -1428,7 +1428,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:40",
-    "trans": "",
+    "trans": "그리고 그것의 주검에서 먹는 자는 그의 옷들을 빨라. 그리고 그는 저녁까지 부정하리라. 그리고 그것의 주검을 나르는 자는 그의 옷들을 빨라. 그리고 그는 저녁까지 부정하리라.",
     "words": [
       {
         "g": "וְהָאֹכֵל"
@@ -1471,7 +1471,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:41",
-    "trans": "",
+    "trans": "그리고 땅 위에 우글거리는 모든 우글거리는 것은 가증한 것이다. 그것은 먹혀지지 말라.",
     "words": [
       {
         "g": "וְכָל־הַשֶּׁרֶץ"
@@ -1499,7 +1499,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:42",
-    "trans": "",
+    "trans": "배(가혼)로 다니는 모든 것과 네 발로 다니는 모든 것과, 많은 발을 가진 모든 것까지, 땅 위에 우글거리는 모든 우글거리는 것을 너희는 먹지 말라. 그것들은 가증한 것이기 때문이다.",
     "words": [
       {
         "g": "כֹּל"
@@ -1554,7 +1554,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:43",
-    "trans": "",
+    "trans": "너희는 우글거리는 모든 우글거리는 것으로 너희 생명들을 가증하게 하지 말고, 그것들로 너희를 부정하게 하여 그것들로 너희가 부정해지지 말라.",
     "words": [
       {
         "g": "אַל־תְּשַׁקְּצוּ"
@@ -1588,7 +1588,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:44",
-    "trans": "",
+    "trans": "나는 너희 하나님 여호와이기 때문이다. 그리고 너희는 스스로 거룩하게 하여 거룩한 자들이 되라. 나는 거룩하기 때문이다. 그리고 너희는 땅 위에 기는 모든 우글거리는 것으로 너희 생명들을 부정하게 하지 말라.",
     "words": [
       {
         "g": "כִּי"
@@ -1643,7 +1643,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:45",
-    "trans": "",
+    "trans": "나는 너희를 이집트 땅에서 올라오게 하여 너희에게 하나님이 되려는 여호와이기 때문이다. 그리고 너희는 거룩한 자들이 되라. 나는 거룩하기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -1695,7 +1695,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:46",
-    "trans": "",
+    "trans": "이것이 짐승과 새와 물에서 기는 모든 살아 있는 생명과 땅 위에 우글거리는 모든 생명에 대한 가르침이니,",
     "words": [
       {
         "g": "זֹאת"
@@ -1738,7 +1738,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus11'] = [
   },
   {
     "ref": "레위기 11:47",
-    "trans": "",
+    "trans": "부정한 것과 정결한 것 사이와, 먹을 수 있는 생물과 먹을 수 없는 생물 사이를 구별하려 함이다.'\"",
     "words": [
       {
         "g": "לְהַבְדִּיל"

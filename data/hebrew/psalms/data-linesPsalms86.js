@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   {
     "ref": "시편 86:1",
-    "trans": "",
+    "trans": "다윗의 기도. 여호와여, 당신의 귀를 기울이시고 나에게 대답하소서, 나는 고난받고 궁핍하기 때문입니다.",
     "words": [
       {
         "g": "תְּפִלָּה"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:2",
-    "trans": "",
+    "trans": "나의 영혼(나프쉬)을 지키소서, 나는 경건하기(하시드) 때문입니다. 당신을 의지하는 당신의 종을 구원하소서, 당신은 나의 하나님이십니다.",
     "words": [
       {
         "g": "שָׁמְרָה"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:3",
-    "trans": "",
+    "trans": "나를 불쌍히 여기소서, 주(아도나이)여, 내가 온종일 당신께 부르기 때문입니다.",
     "words": [
       {
         "g": "חָנֵּנִי"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:4",
-    "trans": "",
+    "trans": "당신의 종의 영혼을 기쁘게 하소서, 당신에게, 주여, 나의 영혼을 내가 들어 올리기 때문입니다.",
     "words": [
       {
         "g": "שַׂמֵּחַ"
@@ -127,7 +127,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:5",
-    "trans": "",
+    "trans": "당신, 주여, 좋으시고 용서하시며(살라흐), 당신을 부르는 모든 자들에게 인애가 많으시기 때문입니다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -152,7 +152,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:6",
-    "trans": "",
+    "trans": "귀 기울이소서, 여호와여, 나의 기도에. 그리고 나의 간구들의 소리에 주의하소서.",
     "words": [
       {
         "g": "הַאֲזִינָה"
@@ -177,7 +177,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:7",
-    "trans": "",
+    "trans": "나의 고난의 날에 내가 당신을 부르리니, 당신께서 나에게 대답하시기 때문입니다.",
     "words": [
       {
         "g": "בְּיוֹם"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:8",
-    "trans": "",
+    "trans": "신들 가운데 당신과 같은 이가 없고, 당신의 일들과 같은 것이 없습니다, 주여.",
     "words": [
       {
         "g": "אֵין־כָּמוֹךָ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:9",
-    "trans": "",
+    "trans": "당신께서 지으신 모든 민족들이 와서 당신 앞에 엎드리고, 당신의 이름에 영광을 돌리리이다, 주여.",
     "words": [
       {
         "g": "כָּל־גּוֹיִם"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:10",
-    "trans": "",
+    "trans": "당신은 크시고 놀라운 일들을 행하시니, 당신은 하나님, 당신 홀로이십니다.",
     "words": [
       {
         "g": "כִּי־גָדוֹל"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:11",
-    "trans": "",
+    "trans": "여호와여, 당신의 길을 나에게 가르치소서, 내가 당신의 진실 안에서 걸으리이다. 나의 마음을 하나로 묶으소서(야헤드), 당신의 이름을 경외하도록.",
     "words": [
       {
         "g": "הוֹרֵנִי"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:12",
-    "trans": "",
+    "trans": "내가 나의 온 마음으로 당신을 찬양하리이다, 주 나의 하나님이여. 그리고 당신의 이름을 영원히 영화롭게 하리이다.",
     "words": [
       {
         "g": "אוֹדְךָ"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:13",
-    "trans": "",
+    "trans": "당신의 인애가 내 위에 크고, 당신께서 나의 영혼을 깊은 스올(셰올 타흐티야)에서 건지셨기 때문입니다.",
     "words": [
       {
         "g": "כִּי־חַסְדְּךָ"
@@ -373,7 +373,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:14",
-    "trans": "",
+    "trans": "하나님이여, 교만한 자들(제딤)이 나를 거슬러 일어났고, 포악한 자들의 무리가 나의 영혼을 찾으며, 당신을 그들 앞에 두지 않았습니다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -410,7 +410,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:15",
-    "trans": "",
+    "trans": "그러나 당신, 주여, 긍휼이 많으시고 은혜로우신 하나님(엘 라훔 웨한눈)이시요, 코(진노)가 길고(오레크 앞파임) 인애와 진실이 많으십니다.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:16",
-    "trans": "",
+    "trans": "나에게로 돌이키시고 나를 불쌍히 여기소서. 당신의 힘을 당신의 종에게 주시고, 당신의 여종의 아들을 구원하소서.",
     "words": [
       {
         "g": "פְּנֵה"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms86'] = [
   },
   {
     "ref": "시편 86:17",
-    "trans": "",
+    "trans": "좋은 것을 위한 표징(오트)을 나에게 행하소서, 나를 미워하는 자들이 보고 부끄러워하도록. 당신, 여호와여, 나를 도우시고 나를 위로하셨기 때문입니다.",
     "words": [
       {
         "g": "עֲשֵׂה־עִמִּי"

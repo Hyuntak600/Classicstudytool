@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   {
     "ref": "시편 77:1",
-    "trans": "",
+    "trans": "지휘자에게, 여두둔에 맞추어, 아삽의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:2",
-    "trans": "",
+    "trans": "나의 소리가 하나님께 (향하니) 내가 부르짖으리라. 나의 소리가 하나님께 (향하니) 그가 나에게 귀 기울이시리라.",
     "words": [
       {
         "g": "קוֹלִי"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:3",
-    "trans": "",
+    "trans": "나의 고난의 날에 내가 주(아도나이)를 찾았으니, 나의 손이 밤에 펼쳐져 쉬지(타푸그) 않았고, 나의 영혼(나프쉬)이 위로받기를 거절하였다.",
     "words": [
       {
         "g": "בְּיוֹם"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:4",
-    "trans": "",
+    "trans": "내가 하나님을 기억하고 신음하며, 내가 읊조리니(아시하) 나의 영이 약해진다. 셀라",
     "words": [
       {
         "g": "אֶזְכְּרָה"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:5",
-    "trans": "",
+    "trans": "당신께서 나의 눈의 파수들(쉐무로트)을 붙드시니, 내가 떨려 말하지 못합니다.",
     "words": [
       {
         "g": "אָחַזְתָּ"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:6",
-    "trans": "",
+    "trans": "내가 옛날의 날들, 영원한(옛) 해들을 생각하였습니다.",
     "words": [
       {
         "g": "חִשַּׁבְתִּי"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:7",
-    "trans": "",
+    "trans": "내가 밤에 나의 노래(네기나티)를 기억하고, 나의 마음과 함께 읊조리며, 나의 영이 찾았습니다.",
     "words": [
       {
         "g": "אֶזְכְּרָה"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:8",
-    "trans": "",
+    "trans": "\"주께서 영원히 물리치시겠느냐, 그리고 다시는 기뻐하지(리르초트) 않으시겠느냐?",
     "words": [
       {
         "g": "הַלְעוֹלָמִים"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:9",
-    "trans": "",
+    "trans": "그의 인애(헤세드)가 영원히 그쳤느냐? 말씀이 대대로 끝났느냐?",
     "words": [
       {
         "g": "הֶאָפֵס"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:10",
-    "trans": "",
+    "trans": "하나님(엘)이 은혜 베푸시기(한노트)를 잊으셨느냐? 그가 코(진노)로 그의 긍휼들을 닫으셨느냐?\" 셀라",
     "words": [
       {
         "g": "הֲשָׁכַח"
@@ -277,7 +277,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:11",
-    "trans": "",
+    "trans": "그리고 내가 말하였다. \"이것이 나의 앓음(할로티)이니, 지극히 높으신 이(엘욘)의 오른손이 바뀌었다(쉐노트).\"",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -302,7 +302,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:12",
-    "trans": "",
+    "trans": "내가 야(야흐)의 행하신 일들을 기억하리니, 참으로 내가 옛날의 당신의 놀라운 일을 기억하리이다.",
     "words": [
       {
         "g": "אזכיר"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:13",
-    "trans": "",
+    "trans": "그리고 내가 당신의 모든 일(포알레카)을 읊조리고, 당신의 행하신 일들에 대하여 생각하리이다(아시하).",
     "words": [
       {
         "g": "וְהָגִיתִי"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:14",
-    "trans": "",
+    "trans": "하나님이여, 거룩함 안에 당신의 길이 있으니, 하나님처럼 큰 신(엘)이 누구입니까?",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:15",
-    "trans": "",
+    "trans": "당신은 놀라운 일을 행하시는 하나님(하엘)이시니, 백성들 가운데 당신의 힘을 알리셨습니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:16",
-    "trans": "",
+    "trans": "당신께서 팔로 당신의 백성, 야곱과 요셉의 아들들을 구속하셨습니다(가알타). 셀라",
     "words": [
       {
         "g": "גָּאַלְתָּ"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:17",
-    "trans": "",
+    "trans": "물들이 당신을 보았습니다, 하나님이여. 물들이 당신을 보고 산고를 겪었으니(야힐루), 또한 깊음들(테호모트)도 떨었습니다.",
     "words": [
       {
         "g": "רָאוּךָ"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:18",
-    "trans": "",
+    "trans": "구름이 물을 쏟아 내고, 구름(쉐하킴)이 소리를 냈으며, 또한 당신의 화살들이 이리저리 다녔습니다.",
     "words": [
       {
         "g": "זֹרְמוּ"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:19",
-    "trans": "",
+    "trans": "당신의 우레의 소리가 회오리바람(갈갈) 속에 있었고, 번개들이 세상(테벨)을 비추었으며, 땅이 떨고 흔들렸습니다.",
     "words": [
       {
         "g": "קוֹל"
@@ -520,7 +520,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:20",
-    "trans": "",
+    "trans": "바다 속에 당신의 길이 있고, 많은 물 속에 당신의 길들이 있으나, 당신의 발자국들은 알려지지 않았습니다.",
     "words": [
       {
         "g": "בַּיָּם"
@@ -551,7 +551,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms77'] = [
   },
   {
     "ref": "시편 77:21",
-    "trans": "",
+    "trans": "당신께서 모세와 아론의 손으로 양 떼처럼 당신의 백성을 인도하셨습니다.",
     "words": [
       {
         "g": "נָחִיתָ"

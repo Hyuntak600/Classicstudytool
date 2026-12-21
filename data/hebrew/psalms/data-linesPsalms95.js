@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   {
     "ref": "시편 95:1",
-    "trans": "",
+    "trans": "오라, 여호와께 환호하자. 우리의 구원의 반석께 외치자(나리아).",
     "words": [
       {
         "g": "לְכוּ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:2",
-    "trans": "",
+    "trans": "감사(토다)로 그의 얼굴 앞에 나아가고, 노래들(즈미로트)로 그에게 외치자.",
     "words": [
       {
         "g": "נְקַדְּמָה"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:3",
-    "trans": "",
+    "trans": "여호와는 큰 하나님(엘 가돌)이시요, 모든 신들 위에 큰 왕이시기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:4",
-    "trans": "",
+    "trans": "그의 손에 땅의 깊은 곳들(메흐케레)이 있고, 산들의 높은 곳들(토아포트)이 그의 것이다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:5",
-    "trans": "",
+    "trans": "바다가 그의 것이니 그가 그것을 만드셨고, 마른 땅을 그의 손이 빚으셨다.",
     "words": [
       {
         "g": "אֲשֶׁר־לוֹ"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:6",
-    "trans": "",
+    "trans": "오라, 엎드려 굽히자. 우리를 만드신 여호와 앞에 무릎 꿇자.",
     "words": [
       {
         "g": "בֹּאוּ"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:7",
-    "trans": "",
+    "trans": "그는 우리의 하나님이시요, 우리는 그의 목장의 백성이요 그의 손의 양이기 때문이다. 오늘, 만일 너희가 그의 소리를 듣는다면,",
     "words": [
       {
         "g": "כִּי"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:8",
-    "trans": "",
+    "trans": "\"너희의 마음을 므리바에서처럼, 광야의 맛사의 날처럼 굳게 하지 말라,",
     "words": [
       {
         "g": "אַל־תַּקְשׁוּ"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:9",
-    "trans": "",
+    "trans": "거기서 너희의 조상들이 나를 시험하고 나를 시험하였으니(베하누니), 나의 일을 보았는데도 그러하였다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:10",
-    "trans": "",
+    "trans": "사십 년 동안 내가 그 세대를 싫어하여(아쿠트) 말하였다. '그들은 마음이 헤매는 백성이니, 그들이 나의 길들을 알지 못하였다.'",
     "words": [
       {
         "g": "אַרְבָּעִים"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms95'] = [
   },
   {
     "ref": "시편 95:11",
-    "trans": "",
+    "trans": "그래서 내가 나의 코(진노)로 맹세하였다. '그들이 나의 쉼(메누하티)에 들어오지 못하리라.'\"",
     "words": [
       {
         "g": "אֲשֶׁר־נִשְׁבַּעְתִּי"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   {
     "ref": "역대상 16:1",
-    "trans": "",
+    "trans": "그리고 그들이 하나님의 궤를 들여와서 다윗이 그것을 위하여 친 장막 가운데 그것을 세웠다. 그리고 그들이 하나님 앞에 번제들과 화목제들을 드렸다",
     "words": [
       {
         "g": "וַיָּבִיאוּ"
@@ -55,7 +55,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:2",
-    "trans": "",
+    "trans": "그리고 다윗이 번제와 화목제를 드리기를 마쳤을 때에, 그가 여호와의 이름으로 백성을 축복하였다",
     "words": [
       {
         "g": "וַיְכַל"
@@ -89,7 +89,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:3",
-    "trans": "",
+    "trans": "그리고 그가 이스라엘의 모든 사람에게, 남자부터 여자까지 각 사람에게 빵 한 덩이(킥카르 레헴)와 고기 한 조각(에슈파르)과 건포도 떡(아쉬샤) 하나씩을 나누어 주었다",
     "words": [
       {
         "g": "וַיְחַלֵּק"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:4",
-    "trans": "",
+    "trans": "그리고 그가 레위인들 중에서 여호와의 궤 앞에서 섬기는 자들을 세워 이스라엘의 하나님 여호와를 기억하게 하고(레하즈키르) 감사하고 찬양하게 하였다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:5",
-    "trans": "",
+    "trans": "우두머리 아삽, 그의 둘째 스가랴, 여이엘과 스미라못과 여히엘과 맛디디야와 엘리압과 브나야와 오벧에돔과 여이엘은 비파들과 수금들의 악기로, 그리고 아삽은 제금들로 크게 울렸다",
     "words": [
       {
         "g": "אָסָף"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:6",
-    "trans": "",
+    "trans": "그리고 제사장들 브나야와 야하시엘은 하나님의 언약궤 앞에서 항상 나팔들로 (불었다)",
     "words": [
       {
         "g": "וּבְנָיָהוּ"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:7",
-    "trans": "",
+    "trans": "그날에 그때에 다윗이 처음으로 아삽과 그의 형제들의 손으로 여호와께 감사하게(레호돗) 하였다",
     "words": [
       {
         "g": "בַּיּוֹם"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:8",
-    "trans": "",
+    "trans": "여호와께 감사하라, 그의 이름을 부르라, 백성들 가운데 그의 행하신 일들(알릴로타우)을 알게 하라",
     "words": [
       {
         "g": "הוֹדוּ"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:9",
-    "trans": "",
+    "trans": "그에게 노래하라, 그에게 찬양하라(잠메루), 그의 모든 놀라운 일들(니플레오타우)을 읊조리라(시후)",
     "words": [
       {
         "g": "שִׁירוּ"
@@ -348,7 +348,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:10",
-    "trans": "",
+    "trans": "그의 거룩한 이름을 자랑하라(히트할렐루), 여호와를 구하는 자들의 마음이 기뻐하기를",
     "words": [
       {
         "g": "הִתְהַלְלוּ"
@@ -376,7 +376,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:11",
-    "trans": "",
+    "trans": "여호와와 그의 힘을 찾으라, 그의 얼굴을 항상 구하라",
     "words": [
       {
         "g": "דִּרְשׁוּ"
@@ -401,7 +401,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:12",
-    "trans": "",
+    "trans": "그가 행하신 그의 놀라운 일들을 기억하라, 그의 기적들(모프타우)과 그의 입의 판단들을,",
     "words": [
       {
         "g": "זִכְרוּ"
@@ -426,7 +426,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:13",
-    "trans": "",
+    "trans": "그의 종 이스라엘의 씨여, 야곱의 자손들, 그의 택하신 자들이여",
     "words": [
       {
         "g": "זֶרַע"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:14",
-    "trans": "",
+    "trans": "그는 여호와 우리의 하나님이시니, 온 땅에 그의 판단들이 있다",
     "words": [
       {
         "g": "הוּא"
@@ -473,7 +473,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:15",
-    "trans": "",
+    "trans": "그의 언약을 영원히 기억하라, 천 대에 명령하신 말씀을",
     "words": [
       {
         "g": "זִכְרוּ"
@@ -501,7 +501,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:16",
-    "trans": "",
+    "trans": "그가 아브라함과 맺으신 것과 이삭에게 하신 그의 맹세를",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -523,7 +523,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:17",
-    "trans": "",
+    "trans": "그리고 그가 그것을 야곱에게 법령(호크)으로, 이스라엘에게 영원한 언약으로 세우셨다",
     "words": [
       {
         "g": "וַיַּעֲמִידֶהָ"
@@ -548,7 +548,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:18",
-    "trans": "",
+    "trans": "말씀하시기를 \"너에게 내가 가나안 땅을 너희 기업의 몫(헤벨 나할라트켐)으로 주리라\" 하셨다",
     "words": [
       {
         "g": "לֵאמֹר"
@@ -573,7 +573,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:19",
-    "trans": "",
+    "trans": "너희가 수가 적은 사람들(메테 미스파르)이었을 때에, 조금이고 그 안에서 나그네였을 때에",
     "words": [
       {
         "g": "בִּהְיוֹתְכֶם"
@@ -598,7 +598,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:20",
-    "trans": "",
+    "trans": "그리고 그들이 민족에서 민족으로, 왕국에서 다른 백성에게로 돌아다녔을 때에",
     "words": [
       {
         "g": "וַיִּתְהַלְּכוּ"
@@ -623,7 +623,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:21",
-    "trans": "",
+    "trans": "그가 누구도 그들을 억압하지 못하게 하셨고, 그들 때문에 왕들을 꾸짖으셨다",
     "words": [
       {
         "g": "לֹא־הִנִּיחַ"
@@ -648,7 +648,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:22",
-    "trans": "",
+    "trans": "\"나의 기름 부음 받은 자들을 만지지 말고, 나의 선지자들에게 악을 행하지 말라.\"",
     "words": [
       {
         "g": "אַל־תִּגְּעוּ"
@@ -667,7 +667,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:23",
-    "trans": "",
+    "trans": "온 땅이여, 여호와께 노래하라, 날마다 그의 구원을 좋은 소식으로 전하라(밧세루)",
     "words": [
       {
         "g": "שִׁירוּ"
@@ -692,7 +692,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:24",
-    "trans": "",
+    "trans": "민족들 가운데 그의 영광을, 모든 백성들 가운데 그의 놀라운 일들을 이야기하라",
     "words": [
       {
         "g": "סַפְּרוּ"
@@ -714,7 +714,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:25",
-    "trans": "",
+    "trans": "여호와는 크시고 매우 찬양받으실 이시며, 그는 모든 신들 위에 두려우신 이시다",
     "words": [
       {
         "g": "כִּי"
@@ -745,7 +745,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:26",
-    "trans": "",
+    "trans": "백성들의 모든 신들은 헛것들(엘릴림)이나, 여호와께서는 하늘을 지으셨다",
     "words": [
       {
         "g": "כִּי"
@@ -773,7 +773,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:27",
-    "trans": "",
+    "trans": "존귀와 위엄(호드 베하다르)이 그 앞에 있고, 힘과 기쁨이 그의 곳에 있다",
     "words": [
       {
         "g": "הוֹד"
@@ -798,7 +798,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:28",
-    "trans": "",
+    "trans": "백성들의 족속들이여, 여호와께 돌리라(하부), 영광과 힘을 여호와께 돌리라",
     "words": [
       {
         "g": "הָבוּ"
@@ -829,7 +829,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:29",
-    "trans": "",
+    "trans": "여호와께 그의 이름의 영광을 돌리라. 예물을 들고 그 앞에 오라. 거룩함의 아름다움(하드라트 코데쉬)으로 여호와께 엎드리라",
     "words": [
       {
         "g": "הָבוּ"
@@ -869,7 +869,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:30",
-    "trans": "",
+    "trans": "온 땅이여, 그 앞에서 떨라. 또한 세상이 굳게 서서 흔들리지 않으리라",
     "words": [
       {
         "g": "חִילוּ"
@@ -894,7 +894,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:31",
-    "trans": "",
+    "trans": "하늘이 기뻐하고 땅이 즐거워하며, 민족들 가운데서 그들이 말하기를 \"여호와께서 다스리신다(예흐와 말라크)\" 하기를",
     "words": [
       {
         "g": "יִשְׂמְחוּ"
@@ -925,7 +925,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:32",
-    "trans": "",
+    "trans": "바다와 그것에 가득한 것이 우렁차게 울리고, 들과 그 안의 모든 것이 크게 기뻐하기를",
     "words": [
       {
         "g": "יִרְעַם"
@@ -950,7 +950,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:33",
-    "trans": "",
+    "trans": "그때에 숲의 나무들이 여호와 앞에서 기뻐 노래하리니, 그가 땅을 재판하러 오시기 때문이다",
     "words": [
       {
         "g": "אָז"
@@ -984,7 +984,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:34",
-    "trans": "",
+    "trans": "여호와께 감사하라, 그는 좋으시니, 그의 인자(헤세드)가 영원하기 때문이다",
     "words": [
       {
         "g": "הוֹדוּ"
@@ -1012,7 +1012,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:35",
-    "trans": "",
+    "trans": "그리고 말하라. \"우리 구원의 하나님이여, 우리를 구원하소서. 그리고 우리를 모으시고 민족들에게서 우리를 건지소서, 당신의 거룩한 이름에 감사하고 당신을 찬양하는 것을 자랑하도록(레히슈탭베아흐).\"",
     "words": [
       {
         "g": "וְאִמְרוּ"
@@ -1055,7 +1055,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:36",
-    "trans": "",
+    "trans": "이스라엘의 하나님 여호와께서 영원부터 영원까지 찬양받으시기를. 그리고 온 백성이 \"아멘\" 하고 여호와를 찬양하였다",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -1098,7 +1098,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:37",
-    "trans": "",
+    "trans": "그리고 그가 거기 여호와의 언약궤 앞에 아삽과 그의 형제들을 남겨 두어, 궤 앞에서 날마다의 일대로 항상 섬기게 하였다",
     "words": [
       {
         "g": "וַיַּעֲזָב־שָׁם"
@@ -1141,7 +1141,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:38",
-    "trans": "",
+    "trans": "그리고 오벧에돔과 그들의 형제들 육십팔, 그리고 여두둔의 아들 오벧에돔과 호사는 문지기들로 (두었다)",
     "words": [
       {
         "g": "וְעֹבֵד"
@@ -1178,7 +1178,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:39",
-    "trans": "",
+    "trans": "그리고 제사장 사독과 그의 형제들, 제사장들은 기브온에 있는 산당에서 여호와의 장막 앞에 (두었다)",
     "words": [
       {
         "g": "וְאֵת"
@@ -1218,7 +1218,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:40",
-    "trans": "",
+    "trans": "여호와께서 이스라엘에게 명령하신 여호와의 토라에 기록된 모든 대로 번제의 제단 위에 항상 아침과 저녁으로 여호와께 번제들을 올리게 하려고",
     "words": [
       {
         "g": "לְהַעֲלוֹת"
@@ -1267,7 +1267,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:41",
-    "trans": "",
+    "trans": "그리고 그들과 함께 헤만과 여두둔과, 이름으로 지명되어 택하여진 나머지가 여호와께 감사하게 하였으니, 그의 인자가 영원하기 때문이다",
     "words": [
       {
         "g": "וְעִמָּהֶם"
@@ -1313,7 +1313,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:42",
-    "trans": "",
+    "trans": "그리고 그들과 함께 헤만과 여두둔은 크게 울리는 자들을 위한 나팔들과 제금들과 하나님의 노래의 악기들을 (가졌다). 그리고 여두둔의 아들들은 문에 (있었다)",
     "words": [
       {
         "g": "וְעִמָּהֶם"
@@ -1356,7 +1356,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA16'] = [
   },
   {
     "ref": "역대상 16:43",
-    "trans": "",
+    "trans": "그리고 온 백성이 각 사람이 그의 집으로 갔다. 그리고 다윗이 그의 집을 축복하려고 돌아갔다",
     "words": [
       {
         "g": "וַיֵּלְכוּ"

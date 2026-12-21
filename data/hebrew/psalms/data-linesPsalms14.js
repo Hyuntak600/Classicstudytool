@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms14'] = [
   {
     "ref": "시편 14:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 것. 어리석은 자(나발)가 그의 마음에 말하기를 \"하나님이 없다\" 한다. 그들이 썩었고 가증한 행위를 하니, 좋은 것을 행하는 자가 없다.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms14'] = [
   },
   {
     "ref": "시편 14:2",
-    "trans": "",
+    "trans": "여호와께서 하늘에서 사람의 아들들 위를 내려다보시니, 깨닫는 자, 하나님을 찾는 자가 있는지 보시려는 것이다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms14'] = [
   },
   {
     "ref": "시편 14:3",
-    "trans": "",
+    "trans": "모두가 돌아섰고 함께 더러워졌으니(넬라흐), 좋은 것을 행하는 자가 없으니, 하나도 없다.",
     "words": [
       {
         "g": "הַכֹּל"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms14'] = [
   },
   {
     "ref": "시편 14:4",
-    "trans": "",
+    "trans": "악(아웬)을 행하는 모든 자들이 알지 못하느냐? 그들이 빵을 먹듯이 나의 백성을 먹고, 여호와를 부르지 않는다.",
     "words": [
       {
         "g": "הֲלֹא"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms14'] = [
   },
   {
     "ref": "시편 14:5",
-    "trans": "",
+    "trans": "거기서 그들이 두려워하고 두려워하였으니(파하두 파하드), 하나님께서 의인의 세대 가운데 계시기 때문이다.",
     "words": [
       {
         "g": "שָׁם"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms14'] = [
   },
   {
     "ref": "시편 14:6",
-    "trans": "",
+    "trans": "가난한 자의 모략을 너희가 부끄럽게 하나, 여호와는 그의 피난처시다.",
     "words": [
       {
         "g": "עֲצַת־עָנִי"
@@ -198,7 +198,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms14'] = [
   },
   {
     "ref": "시편 14:7",
-    "trans": "",
+    "trans": "오, 시온에서 이스라엘의 구원이 (나오기를)! 여호와께서 그의 백성의 사로잡힘(쉐부트)을 돌이키실 때에 야곱이 즐거워하고 이스라엘이 기뻐하리라.",
     "words": [
       {
         "g": "מִי"

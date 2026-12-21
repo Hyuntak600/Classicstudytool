@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   {
     "ref": "전도서 2:1",
-    "trans": "",
+    "trans": "내가 나의 마음에 말하였다. \"이제 가라, 내가 너를 기쁨으로 시험하리니, 좋은 것을 보라.\" 그러나 보라, 그것도 헛되다.",
     "words": [
       {
         "g": "אָמַרְתִּי"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:2",
-    "trans": "",
+    "trans": "웃음에 대하여 내가 말하였다. \"미친 것이다(메홀랄).\" 그리고 기쁨에 대하여 \"이것이 무엇을 하느냐?\" (말하였다).",
     "words": [
       {
         "g": "לִשְׂחוֹק"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:3",
-    "trans": "",
+    "trans": "내가 나의 마음으로 살폈으니, 포도주로 나의 육체를 끌려고(리므쇼크), 나의 마음은 지혜로 인도하면서(노헤그), 그리고 어리석음을 붙잡으려고였다, 사람의 아들들이 하늘 아래서 그들의 생명의 날들의 수 동안 무엇을 행하는 것이 좋은지 내가 볼 때까지.",
     "words": [
       {
         "g": "תַּרְתִּי"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:4",
-    "trans": "",
+    "trans": "내가 나의 일들을 크게 하였으니, 나를 위하여 집들을 세우고, 나를 위하여 포도원들을 심었다.",
     "words": [
       {
         "g": "הִגְדַּלְתִּי"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:5",
-    "trans": "",
+    "trans": "내가 나를 위하여 동산들과 정원들(파르데심)을 만들고, 그 안에 모든 열매의 나무를 심었다.",
     "words": [
       {
         "g": "עָשִׂיתִי"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:6",
-    "trans": "",
+    "trans": "내가 나를 위하여 물의 못들을 만들어, 그것들에서 나무들이 돋아나는 숲에 물을 대려 하였다.",
     "words": [
       {
         "g": "עָשִׂיתִי"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:7",
-    "trans": "",
+    "trans": "내가 남종들과 여종들을 얻었고, 집의 아들들(집에서 난 종들)이 나에게 있었으며, 또한 나 이전에 예루살렘에 있던 모든 자들보다 소와 양의 가축이 많이 나에게 있었다.",
     "words": [
       {
         "g": "קָנִיתִי"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:8",
-    "trans": "",
+    "trans": "내가 나를 위하여 또한 은과 금과 왕들과 지방들의 보배(세굴라트)를 모았다. 내가 나를 위하여 노래하는 남자들과 노래하는 여자들과 사람의 아들들의 즐거움들(타아누고트), 첩과 첩들(쉿다 웨쉿도트)을 두었다.",
     "words": [
       {
         "g": "כָּנַסְתִּי"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:9",
-    "trans": "",
+    "trans": "그리고 내가 크게 되고 나 이전에 예루살렘에 있던 모든 자들보다 더하였으며, 또한 나의 지혜가 나와 함께 서 있었다.",
     "words": [
       {
         "g": "וְגָדַלְתִּי"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:10",
-    "trans": "",
+    "trans": "그리고 나의 눈이 구한 모든 것을 내가 그것들에게서 막지 않았고, 나의 마음을 어떤 기쁨에서도 막지 않았으니, 나의 마음이 나의 모든 수고로 기뻐하였고, 이것이 나의 모든 수고에서 나의 몫(헬키)이었다.",
     "words": [
       {
         "g": "וְכֹל"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:11",
-    "trans": "",
+    "trans": "그리고 내가 나의 손들이 행한 나의 모든 일들과 내가 행하려고 수고한 수고를 돌아보니, 보라, 모든 것이 헛되고 바람을 쫓는 것이며, 해 아래 이익이 없다.",
     "words": [
       {
         "g": "וּפָנִיתִי"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:12",
-    "trans": "",
+    "trans": "그리고 내가 지혜와 미친 것들과 어리석음을 보려고 돌아섰으니, 왕 뒤에 오는 사람이 무엇을 (하겠느냐)? 이미 그들이 행한 것이다.",
     "words": [
       {
         "g": "וּפָנִיתִי"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:13",
-    "trans": "",
+    "trans": "그리고 내가 보니, 빛이 어둠보다 이익이 있는 것처럼 지혜가 어리석음보다 이익(이트론)이 있다.",
     "words": [
       {
         "g": "וְרָאִיתִי"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:14",
-    "trans": "",
+    "trans": "지혜로운 자는 그의 눈이 그의 머리에 있으나, 미련한 자는 어둠 속에서 걸어간다. 그러나 나도 알았으니, 한 일(미크레, 곧 운명)이 그들 모두에게 일어난다.",
     "words": [
       {
         "g": "הֶחָכָם"
@@ -632,7 +632,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:15",
-    "trans": "",
+    "trans": "그리고 내가 나의 마음에 말하였다. \"미련한 자의 운명처럼, 또한 나에게도 그것이 일어나리니, 어찌하여 내가 그때에 더 지혜로웠던가?\" 그리고 내가 나의 마음에 말하였다. \"이것도 헛되다.\"",
     "words": [
       {
         "g": "וְאָמַרְתִּי"
@@ -687,7 +687,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:16",
-    "trans": "",
+    "trans": "지혜로운 자에 대한 기억이 미련한 자와 함께 영원히 없으니, 이미 오는 날들에 모든 것이 잊혔기 때문이다. 그리고 어찌하여 지혜로운 자가 미련한 자와 함께 죽느냐?",
     "words": [
       {
         "g": "כִּי"
@@ -739,7 +739,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:17",
-    "trans": "",
+    "trans": "그리고 내가 생명을 미워하였으니, 해 아래서 행하여진 일이 나에게 악하였기 때문이다. 모든 것이 헛되고 바람을 쫓는 것이기 때문이다.",
     "words": [
       {
         "g": "וְשָׂנֵאתִי"
@@ -785,7 +785,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:18",
-    "trans": "",
+    "trans": "그리고 내가 해 아래서 수고한 나의 모든 수고를 미워하였으니, 나의 뒤에 있을 사람에게 내가 그것을 남겨 두기(아니헨누) 때문이다.",
     "words": [
       {
         "g": "וְשָׂנֵאתִי"
@@ -825,7 +825,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:19",
-    "trans": "",
+    "trans": "그리고 그가 지혜로운 자일지 미련한 자일지 누가 알겠느냐? 그러나 그가 해 아래서 내가 수고하고 지혜롭게 행한 나의 모든 수고를 다스리리니, 이것도 헛되다.",
     "words": [
       {
         "g": "וּמִי"
@@ -874,7 +874,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:20",
-    "trans": "",
+    "trans": "그리고 내가 해 아래서 수고한 모든 수고에 대하여 나의 마음을 절망하게 하려고(레야엣쉬) 돌아섰다.",
     "words": [
       {
         "g": "וְסַבּוֹתִי"
@@ -908,7 +908,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:21",
-    "trans": "",
+    "trans": "그의 수고가 지혜와 지식과 솜씨(키쉬론)로 된 사람이 있으나, 그것에 수고하지 않은 사람에게 그것을 그의 몫으로 주리니, 이것도 헛되고 큰 악이다.",
     "words": [
       {
         "g": "כִּי־יֵשׁ"
@@ -960,7 +960,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:22",
-    "trans": "",
+    "trans": "사람에게 그의 모든 수고와 그의 마음의 애씀(라으욘 립보)에, 그가 해 아래서 수고하는 것에 무엇이 있느냐?",
     "words": [
       {
         "g": "כִּי"
@@ -997,7 +997,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:23",
-    "trans": "",
+    "trans": "그의 모든 날들은 고통들이요 그의 일은 분노이니, 밤에도 그의 마음이 눕지 못한다. 이것도 헛되다.",
     "words": [
       {
         "g": "כִּי"
@@ -1037,7 +1037,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:24",
-    "trans": "",
+    "trans": "사람에게 좋은 것이 없으니, 그가 먹고 마시며 그의 영혼에게 그의 수고 안에서 좋은 것을 보게 하는 것 (외에는). 이것도 내가 보았으니, 그것이 하나님의 손에서 (온다).",
     "words": [
       {
         "g": "אֵין־טוֹב"
@@ -1089,7 +1089,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:25",
-    "trans": "",
+    "trans": "누가 먹으며, 누가 나 외에 서두르겠느냐(야후쉬)?",
     "words": [
       {
         "g": "כִּי"
@@ -1117,7 +1117,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes2'] = [
   },
   {
     "ref": "전도서 2:26",
-    "trans": "",
+    "trans": "그가 그의 앞에서 좋은 사람에게 지혜와 지식과 기쁨을 주시고, 죄인에게는 모으고 쌓는 일(인얀)을 주시니, 하나님 앞에서 좋은 자에게 주게 하려는 것이다. 이것도 헛되고 바람을 쫓는 것이다.",
     "words": [
       {
         "g": "כִּי"

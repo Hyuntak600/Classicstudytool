@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   {
     "ref": "역대상 18:1",
-    "trans": "",
+    "trans": "그리고 그 후에 다윗이 블레셋 사람들을 쳐서 그들을 굴복시키고, 블레셋 사람들의 손에서 가드와 그것의 딸들을 취하였다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:2",
-    "trans": "",
+    "trans": "그리고 그가 모압을 쳤다. 그리고 모압이 다윗에게 종들이 되어 예물을 바쳤다",
     "words": [
       {
         "g": "וַיַּךְ"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:3",
-    "trans": "",
+    "trans": "그리고 다윗이 소바 왕 하닷에셀이 유프라테스 강에 그의 손(야도)을 세우러 갈 때에 하맛에서 그를 쳤다",
     "words": [
       {
         "g": "וַיַּךְ"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:4",
-    "trans": "",
+    "trans": "그리고 다윗이 그에게서 병거 천과 기병 칠천과 보병 이만을 취하였다. 그리고 다윗이 모든 병거 (말들의) 힘줄을 끊고(바예앗케르), 그것들 중에서 병거 백 (대분)만 남겼다",
     "words": [
       {
         "g": "וַיִּלְכֹּד"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:5",
-    "trans": "",
+    "trans": "그리고 다메섹의 아람이 소바 왕 하닷에셀을 도우러 왔다. 그리고 다윗이 아람 중에서 이만 이천 명을 쳤다",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:6",
-    "trans": "",
+    "trans": "그리고 다윗이 다메섹의 아람에 (수비대를) 두었다. 그리고 아람이 다윗에게 종들이 되어 예물을 바쳤다. 그리고 여호와께서 그가 가는 모든 곳에서 다윗을 구원하셨다",
     "words": [
       {
         "g": "וַיָּשֶׂם"
@@ -273,7 +273,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:7",
-    "trans": "",
+    "trans": "그리고 다윗이 하닷에셀의 종들 위에 있던 금 방패들(쉴테 핫자하브)을 취하여 그것들을 예루살렘으로 가져왔다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -316,7 +316,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:8",
-    "trans": "",
+    "trans": "그리고 하닷에셀의 성읍들 디브핫과 군에서 다윗이 매우 많은 놋을 취하였다. 그것으로 솔로몬이 놋 바다와 기둥들과 놋 기구들을 만들었다",
     "words": [
       {
         "g": "וּמִטִּבְחַת"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:9",
-    "trans": "",
+    "trans": "그리고 하맛 왕 도우가 다윗이 소바 왕 하닷에셀의 온 군대를 쳤다는 것을 들었다",
     "words": [
       {
         "g": "וַיִּשְׁמַע"
@@ -414,7 +414,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:10",
-    "trans": "",
+    "trans": "그리고 그가 그의 아들 하도람을 다윗 왕에게 보내어 그에게 평안을 묻고 그를 축복하게 하였으니, 그가 하닷에셀과 싸워 그를 쳤기 때문이다, 하닷에셀은 도우와 전쟁하는 사람(이쉬 밀하모트)이었기 때문이다. 그리고 (그가) 모든 금과 은과 놋 기구들을 (가져왔다)",
     "words": [
       {
         "g": "וַיִּשְׁלַח"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:11",
-    "trans": "",
+    "trans": "그것들도 다윗 왕이 모든 민족들, 에돔과 모압과 암몬의 자손들과 블레셋 사람들과 아말렉에게서 가져온 은과 금과 함께 여호와께 거룩하게 하였다",
     "words": [
       {
         "g": "גַּם־אֹתָם"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:12",
-    "trans": "",
+    "trans": "그리고 스루야의 아들 아비새가 소금 골짜기에서 에돔 만 팔천을 쳤다",
     "words": [
       {
         "g": "וְאַבְשַׁי"
@@ -573,7 +573,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:13",
-    "trans": "",
+    "trans": "그리고 그가 에돔에 수비대들을 두었다. 그리고 온 에돔이 다윗에게 종들이 되었다. 그리고 여호와께서 그가 가는 모든 곳에서 다윗을 구원하셨다",
     "words": [
       {
         "g": "וַיָּשֶׂם"
@@ -619,7 +619,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:14",
-    "trans": "",
+    "trans": "그리고 다윗이 온 이스라엘 위에 다스렸다. 그리고 그가 그의 온 백성에게 판단과 의(미슈파트 우체다카)를 행하였다",
     "words": [
       {
         "g": "וַיִּמְלֹךְ"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:15",
-    "trans": "",
+    "trans": "그리고 스루야의 아들 요압은 군대 위에 있었고, 아힐룻의 아들 여호사밧은 기록관이었고,",
     "words": [
       {
         "g": "וְיוֹאָב"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:16",
-    "trans": "",
+    "trans": "그리고 아히둡의 아들 사독과 아비아달의 아들 아비멜렉은 제사장들이었고, 사워사는 서기관이었고,",
     "words": [
       {
         "g": "וְצָדוֹק"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA18'] = [
   },
   {
     "ref": "역대상 18:17",
-    "trans": "",
+    "trans": "그리고 여호야다의 아들 브나야는 그렛 사람과 블렛 사람 위에 있었고, 다윗의 아들들은 왕의 손 곁에서 첫째들(하리쇼님)이었다",
     "words": [
       {
         "g": "וּבְנָיָהוּ"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   {
     "ref": "시편 9:1",
-    "trans": "",
+    "trans": "지휘자에게, 뭇랍벤(알 무트 랍벤)에 맞추어, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:2",
-    "trans": "",
+    "trans": "내가 나의 온 마음으로 여호와를 찬양하고(오데), 당신의 모든 놀라운 일들(니플레오테카)을 이야기하리이다.",
     "words": [
       {
         "g": "אוֹדֶה"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:3",
-    "trans": "",
+    "trans": "내가 당신 안에서 기뻐하고 즐거워하며, 지극히 높으신 이(엘욘)여, 당신의 이름을 노래하리이다.",
     "words": [
       {
         "g": "אֶשְׂמְחָה"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:4",
-    "trans": "",
+    "trans": "나의 원수들이 뒤로 돌아갈 때에, 그들이 당신의 얼굴 앞에서 넘어지고 망합니다.",
     "words": [
       {
         "g": "בְּשׁוּב־אוֹיְבַי"
@@ -94,7 +94,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:5",
-    "trans": "",
+    "trans": "당신께서 나의 공의(미쉬파티)와 나의 소송(디니)을 행하셨으니, 의로 재판하시는 이여, 당신께서 보좌에 앉으셨습니다.",
     "words": [
       {
         "g": "כִּי־עָשִׂיתָ"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:6",
-    "trans": "",
+    "trans": "당신께서 민족들을 꾸짖으시고 악인을 멸하셨으며, 그들의 이름을 영원히 영원히 지우셨습니다.",
     "words": [
       {
         "g": "גָּעַרְתָּ"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:7",
-    "trans": "",
+    "trans": "원수, 그들이 끝났으니 영원한 폐허들이요, 성읍들을 당신께서 뽑으셨으니, 그들의 기억이 그들과 함께 망하였습니다.",
     "words": [
       {
         "g": "הָאוֹיֵב"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:8",
-    "trans": "",
+    "trans": "그러나 여호와께서는 영원히 앉아 계시니, 재판을 위하여 그의 보좌를 준비하셨다.",
     "words": [
       {
         "g": "וַיהוָה"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:9",
-    "trans": "",
+    "trans": "그리고 그가 의로 세상(테벨)을 재판하시고, 곧음(메샤림)으로 백성들을 판결하시리라.",
     "words": [
       {
         "g": "וְהוּא"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:10",
-    "trans": "",
+    "trans": "그리고 여호와께서 억눌린 자에게 높은 피난처(미스가브)가 되시리니, 고난의 때들에 피난처이시다.",
     "words": [
       {
         "g": "וִיהִי"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:11",
-    "trans": "",
+    "trans": "그리고 당신의 이름을 아는 자들이 당신을 의지하리니, 당신께서 당신을 찾는 자들을 버리지 않으셨기 때문입니다, 여호와여.",
     "words": [
       {
         "g": "וְיִבְטְחוּ"
@@ -296,7 +296,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:12",
-    "trans": "",
+    "trans": "시온에 거하시는 여호와를 노래하라. 백성들 가운데 그의 행하신 일들을 알리라.",
     "words": [
       {
         "g": "זַמְּרוּ"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:13",
-    "trans": "",
+    "trans": "피를 찾으시는 이(도레쉬 다밈)가 그들을 기억하셨으니, 그가 고난받는 자들의 부르짖음을 잊지 않으셨다.",
     "words": [
       {
         "g": "כִּי־דֹרֵשׁ"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:14",
-    "trans": "",
+    "trans": "나를 불쌍히 여기소서, 여호와여. 나를 미워하는 자들에게서 받는 나의 고난을 보소서, 죽음의 문들에서 나를 들어 올리시는 이여,",
     "words": [
       {
         "g": "חָנְנֵנִי"
@@ -383,7 +383,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:15",
-    "trans": "",
+    "trans": "내가 시온의 딸의 문들에서 당신의 모든 찬양을 이야기하고, 당신의 구원 안에서 기뻐하게 하시려고.",
     "words": [
       {
         "g": "לְמַעַן"
@@ -411,7 +411,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:16",
-    "trans": "",
+    "trans": "민족들이 그들이 만든 구덩이에 빠졌고, 그들이 숨긴 그물에 그들의 발이 잡혔다.",
     "words": [
       {
         "g": "טָבְעוּ"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:17",
-    "trans": "",
+    "trans": "여호와께서 알려지셨으니 그가 재판(미쉬파트)을 행하셨다. 그의 손바닥들의 일에 악인이 걸렸다(노케쉬). 힉가욘(묵상), 셀라",
     "words": [
       {
         "g": "נוֹדַע"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:18",
-    "trans": "",
+    "trans": "악인들이 스올로 돌아가리니, 하나님을 잊는 모든 민족들이다.",
     "words": [
       {
         "g": "יָשׁוּבוּ"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:19",
-    "trans": "",
+    "trans": "궁핍한 자가 영원히 잊히지 않고, 가난한 자들의 소망이 영원히 망하지 않으리라.",
     "words": [
       {
         "g": "כִּי"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:20",
-    "trans": "",
+    "trans": "일어나소서, 여호와여, 사람(에노쉬)이 이기지 못하게 하소서. 민족들이 당신의 얼굴 앞에서 재판을 받게 하소서.",
     "words": [
       {
         "g": "קוּמָה"
@@ -566,7 +566,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms9'] = [
   },
   {
     "ref": "시편 9:21",
-    "trans": "",
+    "trans": "여호와여, 그들 위에 두려움(모라)을 두소서. 민족들이 자기들이 사람(에노쉬)일 뿐임을 알게 하소서. 셀라",
     "words": [
       {
         "g": "שִׁיתָה"

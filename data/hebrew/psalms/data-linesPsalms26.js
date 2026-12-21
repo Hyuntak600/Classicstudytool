@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   {
     "ref": "시편 26:1",
-    "trans": "",
+    "trans": "다윗의 것. 나를 재판하소서(샤프테니), 여호와여, 내가 나의 온전함(툼미) 안에서 걸었고, 여호와를 내가 의지하여 흔들리지 않았기 때문입니다.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:2",
-    "trans": "",
+    "trans": "나를 시험하소서, 여호와여, 그리고 나를 시험하소서(낫세니). 나의 콩팥과 나의 마음을 정련하소서.",
     "words": [
       {
         "g": "בְּחָנֵנִי"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:3",
-    "trans": "",
+    "trans": "당신의 인애(헤세드)가 내 눈 앞에 있고, 내가 당신의 진실 안에서 걸어 다녔기 때문입니다.",
     "words": [
       {
         "g": "כִּי־חַסְדְּךָ"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:4",
-    "trans": "",
+    "trans": "내가 헛된 사람들(메테 샤웨)과 함께 앉지 않았고, 숨기는 자들(나알라밈)과 함께 들어가지 않았습니다.",
     "words": [
       {
         "g": "לֹא־יָשַׁבְתִּי"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:5",
-    "trans": "",
+    "trans": "내가 악을 행하는 자들의 모임(케할)을 미워하였고, 악인들과 함께 앉지 않으리이다.",
     "words": [
       {
         "g": "שָׂנֵאתִי"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:6",
-    "trans": "",
+    "trans": "내가 깨끗함(닉카욘) 안에서 나의 손바닥을 씻고, 당신의 제단을 두르리이다, 여호와여,",
     "words": [
       {
         "g": "אֶרְחַץ"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:7",
-    "trans": "",
+    "trans": "감사의 소리를 들리게 하고, 당신의 모든 놀라운 일들을 이야기하려고.",
     "words": [
       {
         "g": "לַשְׁמִעַ"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:8",
-    "trans": "",
+    "trans": "여호와여, 내가 당신의 집의 거처와 당신의 영광이 거하는 곳(미쉬칸)을 사랑합니다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:9",
-    "trans": "",
+    "trans": "나의 영혼(나프쉬)을 죄인들과 함께, 나의 생명을 피의 사람들과 함께 거두지 마소서.",
     "words": [
       {
         "g": "אַל־תֶּאֱסֹף"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:10",
-    "trans": "",
+    "trans": "그들의 손에는 계략(짐마)이 있고, 그들의 오른손은 뇌물로 가득합니다.",
     "words": [
       {
         "g": "אֲשֶׁר־בִּידֵיהֶם"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:11",
-    "trans": "",
+    "trans": "그러나 나는 나의 온전함 안에서 걸으리니, 나를 구속하시고(페데니) 나를 불쌍히 여기소서.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms26'] = [
   },
   {
     "ref": "시편 26:12",
-    "trans": "",
+    "trans": "나의 발이 평지(미쇼르)에 섰으니, 회중들(마크헬림) 안에서 내가 여호와를 송축하리이다.",
     "words": [
       {
         "g": "רַגְלִי"

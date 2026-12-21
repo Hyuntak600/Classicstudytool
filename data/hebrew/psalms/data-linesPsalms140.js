@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   {
     "ref": "시편 140:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:2",
-    "trans": "",
+    "trans": "나를 건지소서, 여호와여, 악한 사람(아담 라)에게서. 폭력의 사람(이쉬 하마심)에게서 나를 지키소서,",
     "words": [
       {
         "g": "חַלְּצֵנִי"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:3",
-    "trans": "",
+    "trans": "그들은 마음에 악들을 꾀하고, 날마다 전쟁들을 일으킵니다(야구루).",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:4",
-    "trans": "",
+    "trans": "그들이 뱀처럼 그들의 혀를 날카롭게 하니, 독사(아크슈브)의 독이 그들의 입술 아래 있습니다. 셀라",
     "words": [
       {
         "g": "שָׁנֲנוּ"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:5",
-    "trans": "",
+    "trans": "나를 지키소서, 여호와여, 악인의 손에서. 폭력의 사람에게서 나를 보호하소서, 그들은 나의 걸음들을 밀어 넘어뜨리려고 꾀합니다.",
     "words": [
       {
         "g": "שָׁמְרֵנִי"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:6",
-    "trans": "",
+    "trans": "교만한 자들(게임)이 나를 위하여 덫과 줄들을 숨기고, 길 곁에 그물을 펼쳤으며, 나를 위하여 올무들을 두었습니다. 셀라",
     "words": [
       {
         "g": "טָמְנוּ־גֵאִים"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:7",
-    "trans": "",
+    "trans": "내가 여호와께 말하였습니다. \"당신은 나의 하나님(엘리)이십니다.\" 귀 기울이소서, 여호와여, 나의 간구의 소리에.",
     "words": [
       {
         "g": "אָמַרְתִּי"
@@ -214,7 +214,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:8",
-    "trans": "",
+    "trans": "여호와 주(아도나이), 나의 구원의 힘이여, 당신께서 무기의 날에 나의 머리를 덮으셨습니다.",
     "words": [
       {
         "g": "יְהֹוִה"
@@ -245,7 +245,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:9",
-    "trans": "",
+    "trans": "여호와여, 악인의 소원들을 주지 마시고, 그의 꾀(제마모)를 이루지 마소서, 그들이 높아지지 않도록. 셀라",
     "words": [
       {
         "g": "אַל־תִּתֵּן"
@@ -276,7 +276,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:10",
-    "trans": "",
+    "trans": "나를 두르는 자들의 머리, 그들의 입술의 고난이 그들을 덮게 하소서.",
     "words": [
       {
         "g": "רֹאשׁ"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:11",
-    "trans": "",
+    "trans": "숯불들이 그들 위에 떨어지게 하시고, 그가 불 속에, 깊은 구덩이들(마하모롯) 속에 그들을 떨어뜨리시어 일어나지 못하게 하소서.",
     "words": [
       {
         "g": "ימיטו"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:12",
-    "trans": "",
+    "trans": "혀의 사람(이쉬 라숀)이 땅에서 굳게 서지 못하게 하시고, 폭력의 사람을 악이 쫓아 넘어뜨리게(레마드헤포트) 하소서.",
     "words": [
       {
         "g": "אִישׁ"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:13",
-    "trans": "",
+    "trans": "내가 아니, 여호와께서 고난받는 자의 소송과 궁핍한 자들의 공의를 행하시리라.",
     "words": [
       {
         "g": "ידעת"
@@ -385,7 +385,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms140'] = [
   },
   {
     "ref": "시편 140:14",
-    "trans": "",
+    "trans": "참으로 의인들이 당신의 이름을 찬양하고, 곧은 자들이 당신의 얼굴 앞에 거하리이다.",
     "words": [
       {
         "g": "אַךְ"

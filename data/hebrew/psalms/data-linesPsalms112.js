@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   {
     "ref": "시편 112:1",
-    "trans": "",
+    "trans": "할렐루야. 복되도다 여호와를 경외하는 사람(이쉬), 그의 명령들을 크게 기뻐하는 자는.",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:2",
-    "trans": "",
+    "trans": "그의 씨가 땅에서 용사(깁보르)가 되리니, 곧은 자들의 세대가 복을 받으리라.",
     "words": [
       {
         "g": "גִּבּוֹר"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:3",
-    "trans": "",
+    "trans": "재산과 부(혼 와오셰르)가 그의 집에 있고, 그의 의는 영원히 서 있다.",
     "words": [
       {
         "g": "הוֹן־וָעֹשֶׁר"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:4",
-    "trans": "",
+    "trans": "어둠 속에 곧은 자들을 위하여 빛이 떠오르니, 은혜롭고 긍휼이 많고 의로운 이이다.",
     "words": [
       {
         "g": "זָרַח"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:5",
-    "trans": "",
+    "trans": "좋도다 은혜를 베풀고 빌려주는 사람은. 그가 공의로 그의 일들을 지탱하리라(예칼켈).",
     "words": [
       {
         "g": "טוֹב־אִישׁ"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:6",
-    "trans": "",
+    "trans": "참으로 영원히 그가 흔들리지 않으리니, 의인은 영원한 기억(제케르 올람)이 되리라.",
     "words": [
       {
         "g": "כִּי־לְעוֹלָם"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:7",
-    "trans": "",
+    "trans": "그는 나쁜 소식(셰무아 라아)을 두려워하지 않으니, 그의 마음이 굳게 정하여져(나콘) 여호와를 의지한다.",
     "words": [
       {
         "g": "מִשְּׁמוּעָה"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:8",
-    "trans": "",
+    "trans": "그의 마음이 붙들려(사무크) 두려워하지 않으니, 그가 그의 대적들 위에서 볼 때까지이다.",
     "words": [
       {
         "g": "סָמוּךְ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:9",
-    "trans": "",
+    "trans": "그가 흩어 주어 궁핍한 자들에게 주었으니, 그의 의는 영원히 서 있고, 그의 뿔은 영광 가운데 높아지리라.",
     "words": [
       {
         "g": "פִּזַּר"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms112'] = [
   },
   {
     "ref": "시편 112:10",
-    "trans": "",
+    "trans": "악인이 보고 노하며, 그의 이를 갈고 녹아 버리니(나마스), 악인들의 욕망은 망하리라.",
     "words": [
       {
         "g": "רָשָׁע"

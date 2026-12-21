@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   {
     "ref": "전도서 11:1",
-    "trans": "",
+    "trans": "너의 빵을 물의 얼굴 위에 보내라, 많은 날들 후에 네가 그것을 찾으리라.",
     "words": [
       {
         "g": "שַׁלַּח"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   },
   {
     "ref": "전도서 11:2",
-    "trans": "",
+    "trans": "일곱에게, 또한 여덟에게 몫을 주라, 땅 위에 무슨 악이 있을지 네가 알지 못하기 때문이다.",
     "words": [
       {
         "g": "תֶּן־חֵלֶק"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   },
   {
     "ref": "전도서 11:3",
-    "trans": "",
+    "trans": "만일 구름이 비로 가득하면 그것들이 땅 위에 쏟아 내고, 만일 나무가 남쪽에나 북쪽에 넘어지면, 나무가 넘어지는 곳, 거기에 그것이 있으리라.",
     "words": [
       {
         "g": "אִם־יִמָּלְאוּ"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   },
   {
     "ref": "전도서 11:4",
-    "trans": "",
+    "trans": "바람을 지켜보는 자는 씨 뿌리지 못하고, 구름을 바라보는 자는 거두지 못하리라.",
     "words": [
       {
         "g": "שֹׁמֵר"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   },
   {
     "ref": "전도서 11:5",
-    "trans": "",
+    "trans": "바람(루아흐)의 길이 무엇인지, 아이 밴 여자의 배 속에서 뼈들이 어떻게 (자라는지) 네가 알지 못하듯이, 그렇게 너는 모든 것을 행하시는 하나님의 일을 알지 못한다.",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   },
   {
     "ref": "전도서 11:6",
-    "trans": "",
+    "trans": "아침에 너의 씨를 뿌리고, 저녁에 너의 손을 쉬지 말라. 이것이나 저것이나 어느 것이 형통할지(이크샤르), 또는 그 둘이 하나처럼 좋을지 네가 알지 못하기 때문이다.",
     "words": [
       {
         "g": "בַּבֹּקֶר"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   },
   {
     "ref": "전도서 11:7",
-    "trans": "",
+    "trans": "그리고 빛은 달고, 눈이 해를 보는 것은 좋다.",
     "words": [
       {
         "g": "וּמָתוֹק"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   },
   {
     "ref": "전도서 11:8",
-    "trans": "",
+    "trans": "참으로 만일 사람이 많은 해를 살면 그것들 모두에서 기뻐하게 하라. 그러나 어둠의 날들을 기억하게 하라, 그것들이 많으리니, 오는 모든 것이 헛되다.",
     "words": [
       {
         "g": "כִּי"
@@ -338,7 +338,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   },
   {
     "ref": "전도서 11:9",
-    "trans": "",
+    "trans": "기뻐하라, 젊은이(바후르)여, 너의 어릴 때에. 그리고 너의 마음이 너의 젊은 날들에 너를 좋게 하라. 그리고 너의 마음의 길들과 너의 눈의 보는 것 안에서 걸어가라. 그러나 알라, 이 모든 것 때문에 하나님께서 너를 재판으로 데려가시리라.",
     "words": [
       {
         "g": "שְׂמַח"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes11'] = [
   },
   {
     "ref": "전도서 11:10",
-    "trans": "",
+    "trans": "그리고 너의 마음에서 분노(카아스)를 치우고, 너의 육체에서 악을 지나가게 하라, 어린 때와 젊음(샤하루트)은 헛되기 때문이다.",
     "words": [
       {
         "g": "וְהָסֵר"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   {
     "ref": "욥기 39:1",
-    "trans": "",
+    "trans": "\"네가 바위의 산양들이 새끼 낳는 때를 아느냐? 암사슴들이 산고를 겪는 것(홀렐)을 네가 지켜보겠느냐?",
     "words": [
       {
         "g": "הֲיָדַעְתָּ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:2",
-    "trans": "",
+    "trans": "그것들이 채우는 달들을 네가 세겠느냐? 그리고 그것들이 낳는 때를 네가 알겠느냐?",
     "words": [
       {
         "g": "תִּסְפֹּר"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:3",
-    "trans": "",
+    "trans": "그것들이 구부리고 그것들의 새끼들을 쪼개어 내며(테팔라흐나), 그것들의 산고(헤벨)를 내보낸다.",
     "words": [
       {
         "g": "תִּכְרַעְנָה"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:4",
-    "trans": "",
+    "trans": "그것들의 새끼들이 튼튼해지고 들(바르)에서 자라며, 나가서 그것들에게 돌아오지 않는다.",
     "words": [
       {
         "g": "יַחְלְמוּ"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:5",
-    "trans": "",
+    "trans": "누가 들나귀(페레)를 자유롭게 보냈느냐? 그리고 야생 나귀(아로드)의 매임을 누가 풀었느냐?",
     "words": [
       {
         "g": "מִי־שִׁלַּח"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:6",
-    "trans": "",
+    "trans": "내가 사막(아라바)을 그것의 집으로, 소금 땅을 그것의 거처로 삼았다.",
     "words": [
       {
         "g": "אֲשֶׁר־שַׂמְתִּי"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:7",
-    "trans": "",
+    "trans": "그것이 성읍의 소란을 비웃고, 모는 자의 외침을 듣지 않는다.",
     "words": [
       {
         "g": "יִשְׂחַק"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:8",
-    "trans": "",
+    "trans": "산들을 두루 찾아 그것의 목초지로 삼고, 모든 푸른 것을 찾는다.",
     "words": [
       {
         "g": "יְתוּר"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:9",
-    "trans": "",
+    "trans": "들소(레엠)가 너를 섬기기를 원하겠느냐? 네 구유 곁에서 밤을 지내겠느냐?",
     "words": [
       {
         "g": "הֲיֹאבֶה"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:10",
-    "trans": "",
+    "trans": "네가 들소를 그것의 줄로 이랑에 매겠느냐? 그것이 너를 따라 골짜기들을 고르겠느냐?",
     "words": [
       {
         "g": "הֲתִקְשָׁר־רֵים"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:11",
-    "trans": "",
+    "trans": "그것의 힘이 많으니 네가 그것을 믿겠느냐? 그리고 너의 수고를 그것에게 맡기겠느냐?",
     "words": [
       {
         "g": "הֲתִבְטַח־בּוֹ"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:12",
-    "trans": "",
+    "trans": "네가 그것이 너의 씨를 돌려주고 너의 타작마당에 모을 것을 믿겠느냐?",
     "words": [
       {
         "g": "הֲתַאֲמִין"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:13",
-    "trans": "",
+    "trans": "타조(레나님)의 날개가 즐거이 퍼덕이나, 그것이 황새(하시다)의 깃과 깃털이냐?",
     "words": [
       {
         "g": "כְּנַף־רְנָנִים"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:14",
-    "trans": "",
+    "trans": "그것은 그것의 알들을 땅에 버려두고 티끌 위에서 따뜻하게 하니,",
     "words": [
       {
         "g": "כִּי־תַעֲזֹב"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:15",
-    "trans": "",
+    "trans": "발이 그것을 밟아 깨뜨릴 수 있고 들의 짐승이 그것을 짓밟을 수 있음을 잊는다.",
     "words": [
       {
         "g": "וַתִּשְׁכַּח"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:16",
-    "trans": "",
+    "trans": "그것은 그것의 새끼들을 자기 것이 아닌 것처럼 거칠게 대하니(히크쉬아흐), 그것의 수고가 헛되어도 두려움이 없다.",
     "words": [
       {
         "g": "הִקְשִׁיחַ"
@@ -400,7 +400,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:17",
-    "trans": "",
+    "trans": "하나님(엘로아흐)이 그것에게 지혜를 잊게 하셨고, 그것에게 깨달음을 나누어 주지 않으셨기 때문이다.",
     "words": [
       {
         "g": "כִּי־הִשָּׁהּ"
@@ -425,7 +425,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:18",
-    "trans": "",
+    "trans": "그것이 높이 날개를 칠(타므리) 때에는 말과 그것의 타는 자를 비웃는다.",
     "words": [
       {
         "g": "כָּעֵת"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:19",
-    "trans": "",
+    "trans": "네가 말에게 힘(게부라)을 주었느냐? 그것의 목을 갈기(라마)로 입혔느냐?",
     "words": [
       {
         "g": "הֲתִתֵּן"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:20",
-    "trans": "",
+    "trans": "네가 그것을 메뚜기처럼 뛰게 하느냐? 그것의 콧김의 위엄(호드)은 두려움이다.",
     "words": [
       {
         "g": "הְתַרְעִישֶׁנּוּ"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:21",
-    "trans": "",
+    "trans": "그것이 골짜기에서 땅을 파고 힘으로 기뻐하며, 무기를 맞으러 나간다.",
     "words": [
       {
         "g": "יַחְפְּרוּ"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:22",
-    "trans": "",
+    "trans": "그것은 두려움을 비웃고 놀라지 않으며, 칼 앞에서 돌아서지 않는다.",
     "words": [
       {
         "g": "יִשְׂחַק"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:23",
-    "trans": "",
+    "trans": "그 위에서 화살통(아쉬파)이 덜컥거리고, 창과 단창의 날이 번쩍인다.",
     "words": [
       {
         "g": "עָלָיו"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:24",
-    "trans": "",
+    "trans": "떨림과 격동(로게즈)으로 그것이 땅을 삼키고, 뿔나팔(쇼파르) 소리에도 서 있지 못한다(믿지 못한다).",
     "words": [
       {
         "g": "בְּרַעַשׁ"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:25",
-    "trans": "",
+    "trans": "뿔나팔이 울릴 때마다 그것이 '아하(헤아흐)!' 말하고, 멀리서 전쟁의 냄새를, 지휘관들의 우렛소리와 함성(테루아)을 맡는다.",
     "words": [
       {
         "g": "בְּדֵי"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:26",
-    "trans": "",
+    "trans": "너의 깨달음으로 매(네츠)가 날아오르며, 그것의 날개를 남쪽을 향하여 펴느냐?",
     "words": [
       {
         "g": "הֲמִבִּינָתְךָ"
@@ -656,7 +656,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:27",
-    "trans": "",
+    "trans": "너의 입(명령)으로 독수리(네셰르)가 높이 오르며, 그것의 둥지를 높이 두느냐?",
     "words": [
       {
         "g": "אִם־עַל־פִּיךָ"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:28",
-    "trans": "",
+    "trans": "바위에 그것이 거하고 밤을 지내니, 바위의 이(쉔 셀라)와 요새 위에 (거한다).",
     "words": [
       {
         "g": "סֶלַע"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:29",
-    "trans": "",
+    "trans": "거기서 그것이 먹이를 찾으니, 그것의 눈이 멀리 본다.",
     "words": [
       {
         "g": "מִשָּׁם"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob39'] = [
   },
   {
     "ref": "욥기 39:30",
-    "trans": "",
+    "trans": "그리고 그것의 새끼들은 피를 빨아들이니(예알레우 담), 죽임 당한 자들이 있는 곳에 그것이 있다.\"",
     "words": [
       {
         "g": "ואפרחו"

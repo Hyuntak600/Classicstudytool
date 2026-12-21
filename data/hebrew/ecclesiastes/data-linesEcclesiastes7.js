@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   {
     "ref": "전도서 7:1",
-    "trans": "",
+    "trans": "이름(쉠)이 좋은 기름(쉐멘)보다 낫고, 죽는 날이 그가 태어나는 날보다 (낫다).",
     "words": [
       {
         "g": "טוֹב"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:2",
-    "trans": "",
+    "trans": "애도의 집에 가는 것이 잔치의 집에 가는 것보다 나으니, 그것이 모든 사람의 끝이기 때문이요, 산 자가 그것을 그의 마음에 두리라.",
     "words": [
       {
         "g": "טוֹב"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:3",
-    "trans": "",
+    "trans": "분노(카아스)가 웃음보다 나으니, 얼굴이 근심스러울(로아 파님) 때에 마음이 좋아지기 때문이다.",
     "words": [
       {
         "g": "טוֹב"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:4",
-    "trans": "",
+    "trans": "지혜로운 자들의 마음은 애도의 집에 있으나, 미련한 자들의 마음은 기쁨의 집에 있다.",
     "words": [
       {
         "g": "לֵב"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:5",
-    "trans": "",
+    "trans": "지혜로운 자의 꾸짖음을 듣는 것이, 사람이 미련한 자들의 노래를 듣는 것보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -170,7 +170,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:6",
-    "trans": "",
+    "trans": "솥 아래의 가시나무들(시림)의 소리처럼(핫시르), 그렇게 미련한 자의 웃음이니, 이것도 헛되다.",
     "words": [
       {
         "g": "כִּי"
@@ -207,7 +207,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:7",
-    "trans": "",
+    "trans": "압제가 지혜로운 자를 미치게 하고(예홀렐), 뇌물(맛타나)이 마음을 멸하기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -235,7 +235,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:8",
-    "trans": "",
+    "trans": "일의 끝이 그것의 시작보다 낫고, 영이 긴 자(에레크 루아흐)가 영이 높은 자보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -263,7 +263,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:9",
-    "trans": "",
+    "trans": "너의 영으로 서둘러 노하지 말라, 분노는 미련한 자들의 품에 머물기 때문이다.",
     "words": [
       {
         "g": "אַל־תְּבַהֵל"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:10",
-    "trans": "",
+    "trans": "\"어찌하여 이전 날들이 이것들보다 좋았느냐?\" 말하지 말라, 네가 이것에 대하여 물은 것은 지혜에서가 아니기 때문이다.",
     "words": [
       {
         "g": "אַל־תֹּאמַר"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:11",
-    "trans": "",
+    "trans": "지혜는 상속과 함께 좋으니, 해를 보는 자들에게 이익이 있다.",
     "words": [
       {
         "g": "טוֹבָה"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:12",
-    "trans": "",
+    "trans": "지혜의 그늘 속에 있는 것은 은의 그늘 속에 있는 것이나, 지식의 이익은 지혜가 그것의 주인들을 살린다는 것이다.",
     "words": [
       {
         "g": "כִּי"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:13",
-    "trans": "",
+    "trans": "하나님의 일을 보라, 그가 굽게 하신 것을 누가 곧게 할 수 있겠느냐?",
     "words": [
       {
         "g": "רְאֵה"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:14",
-    "trans": "",
+    "trans": "좋은 날에는 좋은 것 안에 있고, 악한 날에는 보라. 또한 하나님께서 이것을 저것에 맞추어(레움마트) 만드셨으니, 사람이 그의 뒤에 아무것도 찾지 못하게 하려는 것이다.",
     "words": [
       {
         "g": "בְּיוֹם"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:15",
-    "trans": "",
+    "trans": "내가 나의 헛된 날들에 모든 것을 보았으니, 그의 의 안에서 망하는 의인이 있고, 그의 악 안에서 (날들을) 길게 하는 악인이 있다.",
     "words": [
       {
         "g": "אֶת־הַכֹּל"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:16",
-    "trans": "",
+    "trans": "지나치게 의롭게 되지 말고, 지나치게 지혜롭게 되지 말라. 어찌하여 네가 너를 황폐하게 하겠느냐(티쇼멤)?",
     "words": [
       {
         "g": "אַל־תְּהִי"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:17",
-    "trans": "",
+    "trans": "지나치게 악하게 되지 말고, 미련한 자가 되지 말라. 어찌하여 너의 때가 아닌데 죽겠느냐?",
     "words": [
       {
         "g": "אַל־תִּרְשַׁע"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:18",
-    "trans": "",
+    "trans": "네가 이것을 붙잡고 또한 저것에서 너의 손을 거두지 않는 것이 좋으니, 하나님을 경외하는 자는 그것들 모두에서 나오리라.",
     "words": [
       {
         "g": "טוֹב"
@@ -642,7 +642,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:19",
-    "trans": "",
+    "trans": "지혜는 지혜로운 자를, 성읍에 있는 열 명의 다스리는 자들(샬리팀)보다 강하게 한다.",
     "words": [
       {
         "g": "הַחָכְמָה"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:20",
-    "trans": "",
+    "trans": "좋은 것을 행하고 죄를 짓지 않는 의로운 사람은 땅에 없기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -707,7 +707,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:21",
-    "trans": "",
+    "trans": "또한 사람들이 말하는 모든 말들에 너의 마음을 두지 말라, 네가 너의 종이 너를 저주하는 것을 듣지 않도록.",
     "words": [
       {
         "g": "גַּם"
@@ -744,7 +744,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:22",
-    "trans": "",
+    "trans": "너도 많은 때에 남들을 저주한 것을 너의 마음이 알기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -778,7 +778,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:23",
-    "trans": "",
+    "trans": "이 모든 것을 내가 지혜로 시험하였다. 내가 말하였다. \"내가 지혜롭게 되리라.\" 그러나 그것은 나에게서 멀었다.",
     "words": [
       {
         "g": "כָּל־זֹה"
@@ -809,7 +809,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:24",
-    "trans": "",
+    "trans": "있는 것은 멀고 깊고 깊으니(아목 아목), 누가 그것을 찾아내겠느냐?",
     "words": [
       {
         "g": "רָחוֹק"
@@ -834,7 +834,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:25",
-    "trans": "",
+    "trans": "내가, 나와 나의 마음이 돌아서서 지혜와 계산(헤쉬본)을 알고 살피고 찾으며, 악의 미련함(레샤 케셀)과 어리석음의 미친 것들을 알려 하였다.",
     "words": [
       {
         "g": "סַבּוֹתִי"
@@ -880,7 +880,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:26",
-    "trans": "",
+    "trans": "그리고 내가 죽음보다 쓴 것을 찾았으니, 그 여자, 그녀는 올무들이요 그녀의 마음은 그물들이며 그녀의 손들은 족쇄들이다. 하나님 앞에서 좋은 자는 그녀에게서 벗어나나, 죄인은 그녀에게 잡히리라.",
     "words": [
       {
         "g": "וּמוֹצֶא"
@@ -944,7 +944,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:27",
-    "trans": "",
+    "trans": "보라, 이것을 내가 찾았다, 전도자가 말하였다, 하나에 하나를 (더하여) 계산을 찾으려고 하였으니,",
     "words": [
       {
         "g": "רְאֵה"
@@ -978,7 +978,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:28",
-    "trans": "",
+    "trans": "나의 영혼이 아직 찾고 있으나 내가 찾지 못하였다. 천 명 가운데 한 사람(아담)을 내가 찾았으나, 이 모든 자들 가운데 여자는 내가 찾지 못하였다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -1024,7 +1024,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes7'] = [
   },
   {
     "ref": "전도서 7:29",
-    "trans": "",
+    "trans": "다만 보라, 이것을 내가 찾았으니, 하나님께서 사람(아담)을 곧게 만드셨으나, 그들이 많은 꾀들(힛쉬보노트)을 찾았다.",
     "words": [
       {
         "g": "לְבַד"

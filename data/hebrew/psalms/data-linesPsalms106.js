@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   {
     "ref": "시편 106:1",
-    "trans": "",
+    "trans": "할렐루야. 여호와께 감사하라, 그가 좋으시니, 그의 인애(헤세드)가 영원하기 때문이다.",
     "words": [
       {
         "g": "הַלְלוּיָהּ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:2",
-    "trans": "",
+    "trans": "누가 여호와의 용맹들(게부로트)을 말하며, 그의 모든 찬양을 들리게 하겠느냐?",
     "words": [
       {
         "g": "מִי"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:3",
-    "trans": "",
+    "trans": "복되도다 공의를 지키는 자들, 모든 때에 의를 행하는 자는.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:4",
-    "trans": "",
+    "trans": "나를 기억하소서, 여호와여, 당신의 백성을 기뻐하심(르촌)으로. 당신의 구원으로 나를 찾아오소서,",
     "words": [
       {
         "g": "זָכְרֵנִי"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:5",
-    "trans": "",
+    "trans": "당신의 택한 자들의 좋은 것을 보고, 당신의 민족의 기쁨으로 기뻐하며, 당신의 상속과 함께 자랑하게 하시려고.",
     "words": [
       {
         "g": "לִרְאוֹת"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:6",
-    "trans": "",
+    "trans": "우리가 우리의 조상들과 함께 죄를 지었고, 굽게 행하였으며(헤에위누), 악하게 행하였습니다.",
     "words": [
       {
         "g": "חָטָאנוּ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:7",
-    "trans": "",
+    "trans": "우리의 조상들이 이집트에서 당신의 놀라운 일들을 깨닫지 못하였고, 당신의 인애들의 많음을 기억하지 않았으며, 바다에서, 홍해(얌 수프)에서 거역하였습니다.",
     "words": [
       {
         "g": "אֲבוֹתֵינוּ"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:8",
-    "trans": "",
+    "trans": "그러나 그가 그의 이름 때문에 그들을 구원하셨으니, 그의 용맹을 알리려는 것이었다.",
     "words": [
       {
         "g": "וַיּוֹשִׁיעֵם"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:9",
-    "trans": "",
+    "trans": "그리고 그가 홍해를 꾸짖으시니 그것이 말랐고, 그가 깊음들(테호모트)로, 광야처럼 그들을 인도하셨다.",
     "words": [
       {
         "g": "וַיִּגְעַר"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:10",
-    "trans": "",
+    "trans": "그리고 그가 미워하는 자의 손에서 그들을 구원하시고, 원수의 손에서 그들을 구속하셨다(와이그알렘).",
     "words": [
       {
         "g": "וַיּוֹשִׁיעֵם"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:11",
-    "trans": "",
+    "trans": "그리고 물이 그들의 대적들을 덮었으니, 그들 중의 하나도 남지 않았다.",
     "words": [
       {
         "g": "וַיְכַסּוּ־מַיִם"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:12",
-    "trans": "",
+    "trans": "그리고 그들이 그의 말씀들을 믿었고, 그의 찬양을 노래하였다.",
     "words": [
       {
         "g": "וַיַּאֲמִינוּ"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:13",
-    "trans": "",
+    "trans": "그들이 서둘러 그의 일들을 잊었고, 그의 모략(아차토)을 기다리지 않았다.",
     "words": [
       {
         "g": "מִהֲרוּ"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:14",
-    "trans": "",
+    "trans": "그리고 그들이 광야에서 욕망을 품고 욕망하였으며(잇트아우 타아와), 사막(예쉬몬)에서 하나님(엘)을 시험하였다.",
     "words": [
       {
         "g": "וַיִּתְאַוּוּ"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:15",
-    "trans": "",
+    "trans": "그래서 그가 그들에게 그들의 구한 것을 주셨으나, 그들의 영혼(나프샴) 속에 쇠약함(라존)을 보내셨다.",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:16",
-    "trans": "",
+    "trans": "그리고 그들이 진영에서 모세를, 여호와의 거룩한 자 아론을 시기하였다.",
     "words": [
       {
         "g": "וַיְקַנְאוּ"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:17",
-    "trans": "",
+    "trans": "땅이 열려 다단을 삼키고, 아비람의 무리를 덮었다.",
     "words": [
       {
         "g": "תִּפְתַּח־אֶרֶץ"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:18",
-    "trans": "",
+    "trans": "그리고 불이 그들의 무리 가운데 타올랐으니, 불꽃이 악인들을 태웠다.",
     "words": [
       {
         "g": "וַתִּבְעַר־אֵשׁ"
@@ -453,7 +453,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:19",
-    "trans": "",
+    "trans": "그들이 호렙에서 송아지를 만들고, 부어 만든 것(맛세카)에게 엎드렸다.",
     "words": [
       {
         "g": "יַעֲשׂוּ־עֵגֶל"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:20",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 영광을 풀을 먹는 소의 형상(타브니트)으로 바꾸었다.",
     "words": [
       {
         "g": "וַיָּמִירוּ"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:21",
-    "trans": "",
+    "trans": "그들이 그들의 구원자 하나님(엘)을 잊었으니, 이집트에서 큰 일들을 행하신 이,",
     "words": [
       {
         "g": "שָׁכְחוּ"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:22",
-    "trans": "",
+    "trans": "함의 땅에서 놀라운 일들을, 홍해 위에서 두려운 일들을 (행하신 이)이다.",
     "words": [
       {
         "g": "נִפְלָאוֹת"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:23",
-    "trans": "",
+    "trans": "그래서 그가 그들을 멸하겠다고 말씀하셨으나, 만일 그가 택하신 모세가 깨진 틈(페레츠)에 그의 앞에 서서, 그의 분노를 멸망에서 돌이키지 않았다면 (그리하셨으리라).",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:24",
-    "trans": "",
+    "trans": "그리고 그들이 탐스러운 땅을 멸시하였고, 그의 말씀을 믿지 않았다.",
     "words": [
       {
         "g": "וַיִּמְאֲסוּ"
@@ -606,7 +606,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:25",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 장막들에서 투덜거렸고(와예라게누), 여호와의 소리를 듣지 않았다.",
     "words": [
       {
         "g": "וַיֵּרָגְנוּ"
@@ -631,7 +631,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:26",
-    "trans": "",
+    "trans": "그래서 그가 그들에게 그의 손을 드셨으니, 광야에서 그들을 넘어뜨리시고,",
     "words": [
       {
         "g": "וַיִּשָּׂא"
@@ -656,7 +656,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:27",
-    "trans": "",
+    "trans": "민족들 가운데 그들의 씨를 넘어뜨리시며, 땅들 가운데 그들을 흩으시려는 것이었다.",
     "words": [
       {
         "g": "וּלְהַפִּיל"
@@ -678,7 +678,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:28",
-    "trans": "",
+    "trans": "그리고 그들이 바알브올에게 붙었고, 죽은 자들의 제사들(지브헤 메팀)을 먹었다.",
     "words": [
       {
         "g": "וַיִּצָּמְדוּ"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:29",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 행위들로 (그를) 노엽게 하니, 그들 가운데 재앙(막게파)이 터져 나왔다.",
     "words": [
       {
         "g": "וַיַּכְעִיסוּ"
@@ -722,7 +722,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:30",
-    "trans": "",
+    "trans": "그리고 비느하스가 서서 재판하니(와예팔렐), 그 재앙이 그쳤다.",
     "words": [
       {
         "g": "וַיַּעֲמֹד"
@@ -744,7 +744,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:31",
-    "trans": "",
+    "trans": "그리고 그것이 그에게 의로 여겨졌으니, 대대로 영원까지이다.",
     "words": [
       {
         "g": "וַתֵּחָשֶׁב"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:32",
-    "trans": "",
+    "trans": "그리고 그들이 므리바 물 가에서 (그를) 노하게 하니, 그들 때문에 모세에게 악하게 되었다,",
     "words": [
       {
         "g": "וַיַּקְצִיפוּ"
@@ -794,7 +794,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:33",
-    "trans": "",
+    "trans": "그들이 그의 영(루호)을 거역하였고, 그가 그의 입술로 경솔하게 말하였기(와예밧테) 때문이다.",
     "words": [
       {
         "g": "כִּי־הִמְרוּ"
@@ -813,7 +813,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:34",
-    "trans": "",
+    "trans": "그들이 여호와께서 그들에게 말씀하신 백성들을 멸하지 않았고,",
     "words": [
       {
         "g": "לֹא־הִשְׁמִידוּ"
@@ -838,7 +838,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:35",
-    "trans": "",
+    "trans": "그리고 그들이 민족들과 섞여 그들의 행위들을 배웠다.",
     "words": [
       {
         "g": "וַיִּתְעָרְבוּ"
@@ -857,7 +857,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:36",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 우상들(아차베헴)을 섬기니, 그것들이 그들에게 올무가 되었다.",
     "words": [
       {
         "g": "וַיַּעַבְדוּ"
@@ -879,7 +879,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:37",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 아들들과 그들의 딸들을 악령들(쉐딤)에게 제사로 드렸다.",
     "words": [
       {
         "g": "וַיִּזְבְּחוּ"
@@ -898,7 +898,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:38",
-    "trans": "",
+    "trans": "그리고 그들이 죄 없는 피, 그들의 아들들과 그들의 딸들의 피를 쏟았으니, 그들이 가나안의 우상들에게 제사로 드린 것이라, 땅이 피로 더럽혀졌다(와테헤나프).",
     "words": [
       {
         "g": "וַיִּשְׁפְּכוּ"
@@ -941,7 +941,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:39",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 행위들로 더러워졌고, 그들의 행실들로 음행하였다.",
     "words": [
       {
         "g": "וַיִּטְמְאוּ"
@@ -960,7 +960,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:40",
-    "trans": "",
+    "trans": "그래서 여호와의 코(진노)가 그의 백성을 향하여 불타올랐고, 그가 그의 상속을 싫어하셨다(와예타에브).",
     "words": [
       {
         "g": "וַיִּחַר־אַף"
@@ -982,7 +982,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:41",
-    "trans": "",
+    "trans": "그리고 그가 그들을 민족들의 손에 주시니, 그들을 미워하는 자들이 그들을 다스렸다.",
     "words": [
       {
         "g": "וַיִּתְּנֵם"
@@ -1004,7 +1004,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:42",
-    "trans": "",
+    "trans": "그리고 그들의 원수들이 그들을 압제하니, 그들이 그들의 손 아래 굴복하였다.",
     "words": [
       {
         "g": "וַיִּלְחָצוּם"
@@ -1026,7 +1026,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:43",
-    "trans": "",
+    "trans": "많은 때에 그가 그들을 건지셨으나, 그들은 그들의 모략으로 거역하였고, 그들의 죄악으로 낮아졌다(와얌몹쿠).",
     "words": [
       {
         "g": "פְּעָמִים"
@@ -1057,7 +1057,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:44",
-    "trans": "",
+    "trans": "그러나 그가 그들의 부르짖음(린나탐)을 들으실 때에 그들의 고난을 보셨다.",
     "words": [
       {
         "g": "וַיַּרְא"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:45",
-    "trans": "",
+    "trans": "그리고 그가 그들을 위하여 그의 언약을 기억하시고, 그의 인애들의 많음대로 뉘우치셨다(와인나헴).",
     "words": [
       {
         "g": "וַיִּזְכֹּר"
@@ -1104,7 +1104,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:46",
-    "trans": "",
+    "trans": "그리고 그가 그들을 사로잡은 모든 자들 앞에서 그들을 불쌍히 여김을 받게(레라하밈) 하셨다.",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -1126,7 +1126,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:47",
-    "trans": "",
+    "trans": "우리를 구원하소서, 여호와 우리 하나님이여. 그리고 민족들 가운데서 우리를 모으소서, 당신의 거룩한 이름을 찬양하고 당신의 찬양 안에서 자랑하도록(레히쉬타베아흐).",
     "words": [
       {
         "g": "הוֹשִׁיעֵנוּ"
@@ -1163,7 +1163,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms106'] = [
   },
   {
     "ref": "시편 106:48",
-    "trans": "",
+    "trans": "여호와 이스라엘의 하나님께서 영원부터 영원까지 송축받으시기를. 그리고 모든 백성은 \"아멘\"이라 말하라. 할렐루야.",
     "words": [
       {
         "g": "בָּרוּךְ־יְהוָה"

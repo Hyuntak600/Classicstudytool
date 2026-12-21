@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   {
     "ref": "시편 56:1",
-    "trans": "",
+    "trans": "지휘자에게, 먼 곳의 말 없는 비둘기(요나트 엘렘 레호킴)에 맞추어, 다윗의 믹담, 블레셋 사람들이 가드에서 그를 잡았을 때에.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:2",
-    "trans": "",
+    "trans": "나를 불쌍히 여기소서, 하나님이여, 사람(에노쉬)이 나를 헐떡이며 삼키려 하고(쉐아파니), 온종일 싸우는 자가 나를 짓누릅니다.",
     "words": [
       {
         "g": "חָנֵּנִי"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:3",
-    "trans": "",
+    "trans": "나를 지켜보는 자들이 온종일 헐떡이며 삼키려 하니, 높은 곳에서(마롬) 나와 싸우는 자들이 많습니다.",
     "words": [
       {
         "g": "שָׁאֲפוּ"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:4",
-    "trans": "",
+    "trans": "내가 두려워하는 날에, 나는 당신을 의지하리이다.",
     "words": [
       {
         "g": "יוֹם"
@@ -118,7 +118,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:5",
-    "trans": "",
+    "trans": "하나님 안에서 내가 그의 말씀을 찬양하리니, 하나님 안에서 내가 의지하고 두려워하지 않으리라. 육체(바사르)가 나에게 무엇을 하겠느냐?",
     "words": [
       {
         "g": "בֵּאלֹהִים"
@@ -155,7 +155,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:6",
-    "trans": "",
+    "trans": "온종일 그들이 나의 말들을 비틀고(예앗체부), 나를 향한 그들의 모든 생각은 악을 위한 것입니다.",
     "words": [
       {
         "g": "כָּל־הַיּוֹם"
@@ -180,7 +180,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:7",
-    "trans": "",
+    "trans": "그들이 모여(야구루) 숨고, 그들이 나의 발꿈치들을 지켜보니, 그들이 나의 영혼(나프쉬)을 기다린 대로입니다.",
     "words": [
       {
         "g": "יָגוּרוּ"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:8",
-    "trans": "",
+    "trans": "악(아웬) 때문에 그들에게 피할 곳이 (있겠습니까)? 분노로 민족들을 내리소서, 하나님이여.",
     "words": [
       {
         "g": "עַל־אָוֶן"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:9",
-    "trans": "",
+    "trans": "나의 떠돎(노디)을 당신께서 세셨으니, 나의 눈물을 당신의 가죽부대(노데카)에 두소서. 그것들이 당신의 책에 있지 않습니까?",
     "words": [
       {
         "g": "נֹדִי"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:10",
-    "trans": "",
+    "trans": "그때에 내가 부르는 날에 나의 원수들이 뒤로 물러가리니, 하나님께서 나를 위하시는 줄 내가 이것으로 압니다.",
     "words": [
       {
         "g": "אָז"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:11",
-    "trans": "",
+    "trans": "하나님 안에서 내가 말씀을 찬양하리니, 여호와 안에서 내가 말씀을 찬양하리라.",
     "words": [
       {
         "g": "בֵּאלֹהִים"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:12",
-    "trans": "",
+    "trans": "하나님 안에서 내가 의지하고 두려워하지 않으리라. 사람(아담)이 나에게 무엇을 하겠느냐?",
     "words": [
       {
         "g": "בֵּאלֹהִים"
@@ -354,7 +354,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:13",
-    "trans": "",
+    "trans": "하나님이여, 당신의 서원들이 내 위에 있으니, 내가 당신께 감사의 제물들(토도트)을 갚으리이다.",
     "words": [
       {
         "g": "עָלַי"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms56'] = [
   },
   {
     "ref": "시편 56:14",
-    "trans": "",
+    "trans": "당신께서 나의 영혼을 죽음에서, 나의 발을 넘어짐에서 건지셨으니, 하나님 앞에서, 생명의 빛 안에서 걷게 하시려는 것입니다.",
     "words": [
       {
         "g": "כִּי"

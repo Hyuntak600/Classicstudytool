@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   {
     "ref": "욥기 22:1",
-    "trans": "",
+    "trans": "그리고 데만 사람 엘리바스가 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:2",
-    "trans": "",
+    "trans": "\"사내(게베르)가 하나님(엘)께 유익하겠느냐? 지혜로운 자는 자기에게 유익할 뿐이다.",
     "words": [
       {
         "g": "הַלְאֵל"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:3",
-    "trans": "",
+    "trans": "네가 의로운 것이 전능자(샤다이)께 기쁨이냐? 네가 너의 길들을 온전하게 하는 것이 이익(베차)이냐?",
     "words": [
       {
         "g": "הַחֵפֶץ"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:4",
-    "trans": "",
+    "trans": "너의 경외 때문에 그가 너를 책망하시며, 너와 함께 재판에 들어가시겠느냐?",
     "words": [
       {
         "g": "הֲמִיִּרְאָתְךָ"
@@ -94,7 +94,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:5",
-    "trans": "",
+    "trans": "너의 악이 크지 않으냐? 그리고 너의 죄악들(아우오노테카)에 끝이 없지 않으냐?",
     "words": [
       {
         "g": "הֲלֹא"
@@ -116,7 +116,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:6",
-    "trans": "",
+    "trans": "네가 까닭 없이 너의 형제들에게서 담보를 잡고, 벌거벗은 자들의 옷을 벗겼기 때문이다.",
     "words": [
       {
         "g": "כִּי־תַחְבֹּל"
@@ -141,7 +141,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:7",
-    "trans": "",
+    "trans": "지친 자에게 네가 물을 마시게 하지 않았고, 굶주린 자에게서 빵을 거두었다.",
     "words": [
       {
         "g": "לֹא־מַיִם"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:8",
-    "trans": "",
+    "trans": "그리고 팔(제로아)의 사람에게 땅이 (속하였고), 얼굴이 들린 자(네수 파님)가 그 안에 거하였다.",
     "words": [
       {
         "g": "וְאִישׁ"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:9",
-    "trans": "",
+    "trans": "과부들을 네가 빈손으로 보냈고, 고아들의 팔이 꺾였다.",
     "words": [
       {
         "g": "אַלְמָנוֹת"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:10",
-    "trans": "",
+    "trans": "그러므로 올무들이 너를 둘러싸고, 갑작스런 두려움이 너를 놀라게 하며,",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:11",
-    "trans": "",
+    "trans": "또는 어둠이 (있어) 네가 보지 못하고, 물의 넘침이 너를 덮는다.",
     "words": [
       {
         "g": "אוֹ־חֹשֶׁךְ"
@@ -263,7 +263,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:12",
-    "trans": "",
+    "trans": "하나님(엘로아흐)은 하늘 높은 곳에 계시지 않으냐? 그리고 별들의 머리를 보라, 얼마나 높은가.",
     "words": [
       {
         "g": "הֲלֹא־אֱלוֹהַּ"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:13",
-    "trans": "",
+    "trans": "그런데 네가 말하기를 '하나님(엘)이 무엇을 아시겠느냐? 짙은 어둠(아라펠)을 통하여 그가 재판하시겠느냐?",
     "words": [
       {
         "g": "וְאָמַרְתָּ"
@@ -316,7 +316,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:14",
-    "trans": "",
+    "trans": "구름이 그에게 가리개가 되어 그가 보지 못하시고, 하늘의 둘레(후그)를 그가 거니신다' 하는구나.",
     "words": [
       {
         "g": "עָבִים"
@@ -344,7 +344,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:15",
-    "trans": "",
+    "trans": "악(아웬)의 사람들이 밟은 옛 길(오라흐 올람)을 네가 지키겠느냐?",
     "words": [
       {
         "g": "הַאֹרַח"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:16",
-    "trans": "",
+    "trans": "그들은 때가 되기 전에 움켜잡혔고(쿰메투), 그들의 기초에는 강물이 쏟아졌다.",
     "words": [
       {
         "g": "אֲשֶׁר־קֻמְּטוּ"
@@ -391,7 +391,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:17",
-    "trans": "",
+    "trans": "그들이 하나님(엘)께 말하기를 '우리에게서 떠나소서' 하며, 전능자(샤다이)가 그들에게 무엇을 하실 수 있겠느냐 하였다.",
     "words": [
       {
         "g": "הָאֹמְרִים"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:18",
-    "trans": "",
+    "trans": "그러나 그가 그들의 집들을 좋은 것으로 채우셨다. 그러나 악인들의 모략은 나에게서 멀다.",
     "words": [
       {
         "g": "וְהוּא"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:19",
-    "trans": "",
+    "trans": "의인들이 보고 기뻐하며, 죄 없는 자가 그들을 비웃는다.",
     "words": [
       {
         "g": "יִרְאוּ"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:20",
-    "trans": "",
+    "trans": "'참으로 우리를 대적하던 자(키마누)는 끊어졌고, 그들의 남은 것을 불이 삼켰다.'",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:21",
-    "trans": "",
+    "trans": "이제 그와 사귀라(하스켄), 그리고 평안하라. 그것들로 좋은 것이 너에게 오리라.",
     "words": [
       {
         "g": "הַסְכֶּן־נָא"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:22",
-    "trans": "",
+    "trans": "이제 그의 입에서 가르침(토라)을 받고, 그의 말씀들을 너의 마음에 두라.",
     "words": [
       {
         "g": "קַח־נָא"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:23",
-    "trans": "",
+    "trans": "만일 네가 전능자(샤다이)께 돌아오면 네가 세워지리니, 너의 장막들에서 불의(아울라)를 멀리하라.",
     "words": [
       {
         "g": "אִם־תָּשׁוּב"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:24",
-    "trans": "",
+    "trans": "그리고 금(베체르)을 티끌 위에, 오빌의 (금을) 시내들의 바위 가운데 두라.",
     "words": [
       {
         "g": "וְשִׁית־עַל־עָפָר"
@@ -594,7 +594,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:25",
-    "trans": "",
+    "trans": "그러면 전능자(샤다이)가 너의 금이 되시고, 너에게 높이 쌓인 은(케세프 토아폿)이 되시리라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -619,7 +619,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:26",
-    "trans": "",
+    "trans": "그때에 네가 전능자(샤다이) 위에서 기뻐하고(티트안낙), 하나님(엘로아흐)을 향하여 너의 얼굴을 들리라.",
     "words": [
       {
         "g": "כִּי־אָז"
@@ -644,7 +644,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:27",
-    "trans": "",
+    "trans": "네가 그에게 기도하면 그가 너에게 들으시고, 너는 너의 서원들을 갚으리라.",
     "words": [
       {
         "g": "תַּעְתִּיר"
@@ -666,7 +666,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:28",
-    "trans": "",
+    "trans": "그리고 네가 말을 정하면 그것이 너에게 세워지고, 너의 길들 위에 빛이 비치리라.",
     "words": [
       {
         "g": "וְתִגְזַר־אוֹמֶר"
@@ -691,7 +691,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:29",
-    "trans": "",
+    "trans": "그들이 낮추었을 때에 네가 '높아짐(게와)!' 말하면, 그가 눈이 낮은 자(쉬아흐 에나임)를 구원하시리라.",
     "words": [
       {
         "g": "כִּי־הִשְׁפִּילוּ"
@@ -716,7 +716,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob22'] = [
   },
   {
     "ref": "욥기 22:30",
-    "trans": "",
+    "trans": "그가 죄 없지 않은 자(이 나키)도 건지시리니, 너의 손바닥의 깨끗함으로 그가 건져지리라.\"",
     "words": [
       {
         "g": "יְמַלֵּט"

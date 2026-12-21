@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   {
     "ref": "시편 65:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래, 노래(쉬르).",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:2",
-    "trans": "",
+    "trans": "당신께는 잠잠함(두미야)이 찬양이니, 하나님이여, 시온에서. 그리고 당신께 서원이 갚아지리이다.",
     "words": [
       {
         "g": "לְךָ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:3",
-    "trans": "",
+    "trans": "기도를 들으시는 이여, 모든 육체가 당신께로 나아옵니다.",
     "words": [
       {
         "g": "שֹׁמֵעַ"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:4",
-    "trans": "",
+    "trans": "죄악들의 일들(디브레 아우오노트)이 나를 이겼으나, 우리의 허물들, 당신께서 그것들을 덮으십니다(테캅페렘).",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:5",
-    "trans": "",
+    "trans": "복되도다 당신께서 택하시고 가까이 오게 하시어 당신의 뜰에 거하게 하신 자는. 우리가 당신의 집의 좋은 것, 당신의 성전의 거룩함으로 배부르리이다.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:6",
-    "trans": "",
+    "trans": "두려운 일들로 의 안에서 당신께서 우리에게 대답하시니, 우리의 구원의 하나님, 땅의 모든 끝들과 먼 바다의 의지할 것(미브타흐)이시여,",
     "words": [
       {
         "g": "נוֹרָאוֹת"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:7",
-    "trans": "",
+    "trans": "그의 힘으로 산들을 굳게 세우시는 이, 힘(게부라)으로 띠 띠우신 이,",
     "words": [
       {
         "g": "מֵכִין"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:8",
-    "trans": "",
+    "trans": "바다들의 소동(쉐온), 그것들의 물결들의 소동과 민족들의 소란(하몬)을 잠잠하게 하시는 이.",
     "words": [
       {
         "g": "מַשְׁבִּיחַ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:9",
-    "trans": "",
+    "trans": "그리고 끝들에 거하는 자들이 당신의 표징들(오토테카)로 두려워하니, 아침과 저녁이 나가는 곳들을 당신께서 환호하게 하십니다.",
     "words": [
       {
         "g": "וַיִּירְאוּ"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:10",
-    "trans": "",
+    "trans": "당신께서 땅을 찾아오시어(파카드타) 그것을 넘치게 하시고, 그것을 크게 부유하게 하십니다. 하나님의 시내(펠레그 엘로힘)는 물로 가득하니, 당신께서 그들의 곡식을 준비하시니, 그렇게 당신께서 그것을 준비하십니다.",
     "words": [
       {
         "g": "פָּקַדְתָּ"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:11",
-    "trans": "",
+    "trans": "그것의 이랑들을 흠뻑 적시시고 그것의 흙덩이들을 고르게 하시며, 소나기로 그것을 부드럽게 하시고 그것의 움을 축복하십니다.",
     "words": [
       {
         "g": "תְּלָמֶיהָ"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:12",
-    "trans": "",
+    "trans": "당신께서 당신의 좋으심으로 해에 관을 씌우시니, 당신의 길들(마갈레카)은 기름이 떨어집니다.",
     "words": [
       {
         "g": "עִטַּרְתָּ"
@@ -351,7 +351,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:13",
-    "trans": "",
+    "trans": "광야의 목초지들이 떨어지고(이르아푸), 언덕들이 즐거움(길)으로 띠를 띱니다.",
     "words": [
       {
         "g": "יִרְעֲפוּ"
@@ -376,7 +376,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms65'] = [
   },
   {
     "ref": "시편 65:14",
-    "trans": "",
+    "trans": "목초지들이 양 떼를 입었고, 골짜기들이 곡식으로 덮였으니, 그들이 환호하고 또한 노래합니다.",
     "words": [
       {
         "g": "לָבְשׁוּ"

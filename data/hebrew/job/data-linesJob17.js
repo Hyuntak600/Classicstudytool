@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   {
     "ref": "욥기 17:1",
-    "trans": "",
+    "trans": "\"나의 영(루아흐)이 상하였고, 나의 날들이 꺼졌으며, 무덤들이 나를 위하여 (있다).",
     "words": [
       {
         "g": "רוּחִי"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:2",
-    "trans": "",
+    "trans": "비웃는 자들이 나와 함께 있지 않으냐? 그들의 거스름(하므로탐) 가운데 내 눈이 머문다.",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:3",
-    "trans": "",
+    "trans": "이제 두소서, 나를 위하여 당신과 함께 보증하소서(아르베니). 누가 내 손을 칠 자(보증할 자)이겠습니까?",
     "words": [
       {
         "g": "שִׂימָה־נָּא"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:4",
-    "trans": "",
+    "trans": "당신께서 그들의 마음을 통찰에서 숨기셨으니, 그러므로 당신께서 그들을 높이지 않으시리이다.",
     "words": [
       {
         "g": "כִּי־לִבָּם"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:5",
-    "trans": "",
+    "trans": "몫을 위하여 친구들을 고발하는 자(야기드), 그의 아들들의 눈이 꺼지리라.",
     "words": [
       {
         "g": "לְחֵלֶק"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:6",
-    "trans": "",
+    "trans": "그가 나를 백성들의 속담(림샬)으로 세우셨으니, 나는 얼굴에 침 뱉음을 받는 자(토페트)가 되었다.",
     "words": [
       {
         "g": "וְהִצִּגַנִי"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:7",
-    "trans": "",
+    "trans": "내 눈이 근심으로 어두워지고, 나의 지체들(예추라이)이 모두 그림자 같다.",
     "words": [
       {
         "g": "וַתֵּכַהּ"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:8",
-    "trans": "",
+    "trans": "곧은 자들이 이것에 놀라고, 죄 없는 자가 불경건한 자를 향하여 일어나리라.",
     "words": [
       {
         "g": "יָשֹׁמּוּ"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:9",
-    "trans": "",
+    "trans": "그러나 의인은 그의 길을 굳게 잡고, 손이 깨끗한 자는 힘을 더하리라.",
     "words": [
       {
         "g": "וְיֹאחֵז"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:10",
-    "trans": "",
+    "trans": "그러나 너희 모두는 돌아오라, 이제 오라. 내가 너희 가운데 지혜로운 자를 찾지 못하리라.",
     "words": [
       {
         "g": "וְאוּלָם"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:11",
-    "trans": "",
+    "trans": "나의 날들이 지나갔고, 나의 계획들, 내 마음의 소유들(모라셰 레바비)이 끊어졌다.",
     "words": [
       {
         "g": "יָמַי"
@@ -287,7 +287,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:12",
-    "trans": "",
+    "trans": "그들이 밤을 낮으로 바꾸니, 빛이 어둠 앞에서 가깝다 (하는구나).",
     "words": [
       {
         "g": "לַיְלָה"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:13",
-    "trans": "",
+    "trans": "만일 내가 바란다면, 스올이 나의 집이니, 어둠 속에 내가 나의 침상을 폈다.",
     "words": [
       {
         "g": "אִם־אֲקַוֶּה"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:14",
-    "trans": "",
+    "trans": "구덩이(샤하트)에게 내가 '너는 나의 아버지'라 불렀고, 구더기에게 '나의 어머니, 나의 누이'라 (불렀다).",
     "words": [
       {
         "g": "לַשַּׁחַת"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:15",
-    "trans": "",
+    "trans": "그러면 이제 나의 소망이 어디 있느냐? 그리고 나의 소망, 누가 그것을 보겠느냐?",
     "words": [
       {
         "g": "וְאַיֵּה"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob17'] = [
   },
   {
     "ref": "욥기 17:16",
-    "trans": "",
+    "trans": "그것들이 스올의 빗장들로 내려가리니, 티끌 위에서 함께 쉬리라.\"",
     "words": [
       {
         "g": "בַּדֵּי"

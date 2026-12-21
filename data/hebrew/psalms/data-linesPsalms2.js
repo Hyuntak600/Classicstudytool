@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   {
     "ref": "시편 2:1",
-    "trans": "",
+    "trans": "어찌하여 민족들(고임)이 소동하며(라게슈), 백성들이 헛된 것을 읊조리는가(예흐구)?",
     "words": [
       {
         "g": "לָמָּה"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:2",
-    "trans": "",
+    "trans": "땅의 왕들이 나서고, 고관들이 함께 모여 여호와를 거슬러, 그리고 그의 기름 부음 받은 자(메시호)를 거슬러 (말하기를),",
     "words": [
       {
         "g": "יִתְיַצְּבוּ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:3",
-    "trans": "",
+    "trans": "\"우리가 그들의 묶은 것들을 끊고, 우리에게서 그들의 줄들을 던져 버리자\" 한다.",
     "words": [
       {
         "g": "נְנַתְּקָה"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:4",
-    "trans": "",
+    "trans": "하늘에 앉으신 이가 웃으시며, 주(아도나이)께서 그들을 비웃으신다.",
     "words": [
       {
         "g": "יוֹשֵׁב"
@@ -94,7 +94,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:5",
-    "trans": "",
+    "trans": "그때에 그가 그의 코(진노)로 그들에게 말씀하시고, 그의 분노로 그들을 놀라게 하시리라.",
     "words": [
       {
         "g": "אָז"
@@ -119,7 +119,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:6",
-    "trans": "",
+    "trans": "\"그리고 나, 내가 나의 왕을 시온, 나의 거룩한 산 위에 세웠다(나사크티).\"",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -141,7 +141,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:7",
-    "trans": "",
+    "trans": "내가 정한 법(호크)을 이야기하리라. 여호와께서 나에게 말씀하셨다. \"너는 나의 아들이다. 내가 오늘 너를 낳았다.",
     "words": [
       {
         "g": "אֲסַפְּרָה"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:8",
-    "trans": "",
+    "trans": "나에게 구하라, 그러면 내가 민족들을 너의 상속으로, 땅의 끝들을 너의 소유로 주리라.",
     "words": [
       {
         "g": "שְׁאַל"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:9",
-    "trans": "",
+    "trans": "네가 그들을 쇠막대기로 부수고, 옹기장이의 그릇처럼 그들을 깨뜨리리라.\"",
     "words": [
       {
         "g": "תְּרֹעֵם"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:10",
-    "trans": "",
+    "trans": "그리고 이제 왕들아, 지혜롭게 행하라(하스킬루). 땅의 재판관들아, 교훈을 받으라.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:11",
-    "trans": "",
+    "trans": "두려움으로 여호와를 섬기고, 떨림으로 즐거워하라.",
     "words": [
       {
         "g": "עִבְדוּ"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms2'] = [
   },
   {
     "ref": "시편 2:12",
-    "trans": "",
+    "trans": "아들에게 입맞추라(나쉐쿠 바르), 그가 노하시어 너희가 길에서 망하지 않도록. 그의 코(진노)가 잠깐 사이에 불타오르리니, 그에게 피하는 모든 자들은 복되도다.",
     "words": [
       {
         "g": "נַשְּׁקוּ־בַר"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms11'] = [
   {
     "ref": "시편 11:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 것. 여호와께 내가 피하였거늘, 어찌 너희가 나의 영혼(나프쉬)에게 \"새처럼 너희의 산으로 날아가라\" 말하느냐?",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms11'] = [
   },
   {
     "ref": "시편 11:2",
-    "trans": "",
+    "trans": "보라, 악인들이 활을 당기고 그들의 화살을 줄 위에 준비하여, 어둠 속에서 마음이 곧은 자들을 쏘려 한다.",
     "words": [
       {
         "g": "כִּי"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms11'] = [
   },
   {
     "ref": "시편 11:3",
-    "trans": "",
+    "trans": "기초들(하샤토트)이 무너지면 의인이 무엇을 하였겠느냐?",
     "words": [
       {
         "g": "כִּי"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms11'] = [
   },
   {
     "ref": "시편 11:4",
-    "trans": "",
+    "trans": "여호와께서 그의 거룩한 성전에 계시니, 여호와의 보좌는 하늘에 있다. 그의 눈들이 보시고, 그의 눈꺼풀들이 사람의 아들들(베네 아담)을 시험하신다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -145,7 +145,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms11'] = [
   },
   {
     "ref": "시편 11:5",
-    "trans": "",
+    "trans": "여호와께서 의인을 시험하시나, 악인과 폭력(하마스)을 사랑하는 자를 그의 영혼(나프쇼)이 미워하신다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms11'] = [
   },
   {
     "ref": "시편 11:6",
-    "trans": "",
+    "trans": "그가 악인들 위에 올무들(파힘)을 비처럼 내리시리니, 불과 유황과 태우는 바람이 그들의 잔의 몫이리라.",
     "words": [
       {
         "g": "יַמְטֵר"
@@ -210,7 +210,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms11'] = [
   },
   {
     "ref": "시편 11:7",
-    "trans": "",
+    "trans": "여호와는 의로우시니 의로운 일들(체다코트)을 사랑하시고, 곧은 자가 그의 얼굴을 보리라.",
     "words": [
       {
         "g": "כִּי־צַדִּיק"

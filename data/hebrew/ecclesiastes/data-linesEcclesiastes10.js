@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   {
     "ref": "전도서 10:1",
-    "trans": "",
+    "trans": "죽은 파리들(제부베 마웨트)이 향 만드는 자의 기름을 악취 나게 하고 끓어오르게 하니, 조금의 어리석음이 지혜와 영광보다 무겁다(야카르).",
     "words": [
       {
         "g": "זְבוּבֵי"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:2",
-    "trans": "",
+    "trans": "지혜로운 자의 마음은 그의 오른쪽에 있으나, 미련한 자의 마음은 그의 왼쪽에 있다.",
     "words": [
       {
         "g": "לֵב"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:3",
-    "trans": "",
+    "trans": "그리고 또한 미련한 자는 길에서 걸어갈 때에 그의 마음이 모자라니(하세르), 그가 모든 자에게 \"그는 미련한 자다\" 말한다.",
     "words": [
       {
         "g": "וְגַם־בַּדֶּרֶךְ"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:4",
-    "trans": "",
+    "trans": "만일 다스리는 자의 영(분노)이 너를 향하여 일어나거든 너의 곳을 떠나지 말라, 평온함(마르페)이 큰 죄들을 쉬게 하기 때문이다.",
     "words": [
       {
         "g": "אִם־רוּחַ"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:5",
-    "trans": "",
+    "trans": "내가 해 아래서 본 악이 있으니, 권세 있는 자의 앞에서 나오는 실수(쉐가가) 같은 것이다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:6",
-    "trans": "",
+    "trans": "어리석음이 많은 높은 곳들에 두어지고, 부자들은 낮은 곳에 앉는다.",
     "words": [
       {
         "g": "נִתַּן"
@@ -204,7 +204,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:7",
-    "trans": "",
+    "trans": "내가 종들은 말 위에 있고, 지휘관들은 종들처럼 땅 위에서 걸어가는 것을 보았다.",
     "words": [
       {
         "g": "רָאִיתִי"
@@ -232,7 +232,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:8",
-    "trans": "",
+    "trans": "구덩이를 파는 자는 그 속에 빠지고, 돌담(가데르)을 허무는 자는 뱀이 그를 물리라.",
     "words": [
       {
         "g": "חֹפֵר"
@@ -263,7 +263,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:9",
-    "trans": "",
+    "trans": "돌들을 옮기는 자는 그것들로 상하고, 나무들을 쪼개는 자는 그것들로 위험을 당한다(잇사켄).",
     "words": [
       {
         "g": "מַסִּיעַ"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:10",
-    "trans": "",
+    "trans": "만일 쇠(연장)가 무디어졌는데 그가 그것의 날을 갈지 않으면, 그는 힘을 더 써야 하나, 지혜는 성공시키는 이익(헤크쉐르)이 있다.",
     "words": [
       {
         "g": "אִם־קֵהָה"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:11",
-    "trans": "",
+    "trans": "만일 뱀이 주문 없이 물면, 혀의 주인(주문 외는 자)에게 이익이 없다.",
     "words": [
       {
         "g": "אִם־יִשֹּׁךְ"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:12",
-    "trans": "",
+    "trans": "지혜로운 자의 입의 말들은 은혜이나, 미련한 자의 입술은 그를 삼킨다.",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:13",
-    "trans": "",
+    "trans": "그의 입의 말들의 시작은 어리석음이요, 그의 입의 끝은 악한 미친 것(홀렐루트 라아)이다.",
     "words": [
       {
         "g": "תְּחִלַּת"
@@ -412,7 +412,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:14",
-    "trans": "",
+    "trans": "그리고 미련한 자는 말들을 많게 하나, 사람은 있을 것을 알지 못하니, 그의 뒤에 있을 것을 누가 그에게 알리겠느냐?",
     "words": [
       {
         "g": "וְהַסָּכָל"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:15",
-    "trans": "",
+    "trans": "미련한 자들의 수고가 그를 지치게 하니, 그는 성읍으로 갈 줄도 알지 못한다.",
     "words": [
       {
         "g": "עֲמַל"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:16",
-    "trans": "",
+    "trans": "너에게 화가 있도다(이 라크), 땅이여, 너의 왕은 아이(나아르)요, 너의 지휘관들은 아침에 먹는구나.",
     "words": [
       {
         "g": "אִי־לָךְ"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:17",
-    "trans": "",
+    "trans": "복되도다 너, 땅이여, 너의 왕은 귀족들의 아들(벤 호림)이요, 너의 지휘관들은 마시려고가 아니라 힘을 위하여 그때에 먹는구나.",
     "words": [
       {
         "g": "אַשְׁרֵיךְ"
@@ -548,7 +548,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:18",
-    "trans": "",
+    "trans": "게으름으로 들보가 내려앉고(임마크), 손들의 늘어짐으로 집이 샌다.",
     "words": [
       {
         "g": "בַּעֲצַלְתַּיִם"
@@ -576,7 +576,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:19",
-    "trans": "",
+    "trans": "웃음을 위하여 그들이 빵을 만들고, 포도주는 생명을 기쁘게 하며, 은은 모든 것에 응답한다(야아네).",
     "words": [
       {
         "g": "לִשְׂחוֹק"
@@ -610,7 +610,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes10'] = [
   },
   {
     "ref": "전도서 10:20",
-    "trans": "",
+    "trans": "또한 너의 생각(맛다아카)에서도 왕을 저주하지 말고, 너의 침실들에서도 부자를 저주하지 말라. 하늘의 새가 그 소리를 옮기고, 날개들의 주인이 말을 알리리라.",
     "words": [
       {
         "g": "גַּם"

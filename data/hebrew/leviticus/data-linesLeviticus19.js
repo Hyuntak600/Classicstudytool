@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   {
     "ref": "레위기 19:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들의 온 회중에게 말하고 그들에게 말하라. '너희는 거룩한 자들이 되라. 나 너희 하나님 여호와가 거룩하기 때문이다.",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:3",
-    "trans": "",
+    "trans": "각 사람은 그의 어머니와 그의 아버지를 두려워하라(경외하라). 그리고 나의 안식일들을 너희는 지키라. 나는 너희 하나님 여호와이다.",
     "words": [
       {
         "g": "אִישׁ"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:4",
-    "trans": "",
+    "trans": "너희는 헛것들(엘릴림)에게로 돌아서지 말고, 부어 만든 신들을 너희를 위하여 만들지 말라. 나는 너희 하나님 여호와이다.",
     "words": [
       {
         "g": "אַל־תִּפְנוּ"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:5",
-    "trans": "",
+    "trans": "그리고 너희가 여호와께 화목제의 제물을 제사할 때에는, 너희가 기쁘게 받아들여지도록 그것을 제사하라.",
     "words": [
       {
         "g": "וְכִי"
@@ -164,7 +164,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:6",
-    "trans": "",
+    "trans": "너희가 제사하는 날과 다음 날에 그것이 먹혀야 한다. 그리고 셋째 날까지 남은 것은 불로 태워지리라.",
     "words": [
       {
         "g": "בְּיוֹם"
@@ -198,7 +198,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:7",
-    "trans": "",
+    "trans": "그리고 만일 셋째 날에 그것이 먹히고 먹히면, 그것은 혐오스러운 것(피굴)이다. 그것은 기쁘게 받아들여지지 않으리라.",
     "words": [
       {
         "g": "וְאִם"
@@ -232,7 +232,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:8",
-    "trans": "",
+    "trans": "그리고 그것을 먹는 자는 그의 죄악을 지리라. 그가 여호와의 거룩한 것을 더럽혔기 때문이다. 그리고 그 생명은 그녀의 백성들에게서 끊어지리라.",
     "words": [
       {
         "g": "וְאֹכְלָיו"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:9",
-    "trans": "",
+    "trans": "그리고 너희가 너희 땅의 추수를 거둘 때에, 너는 너의 밭의 모퉁이(페아)까지 다 거두지 말고, 너의 추수의 이삭(떨어진 것)을 줍지 말라.",
     "words": [
       {
         "g": "וּבְקֻצְרְכֶם"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:10",
-    "trans": "",
+    "trans": "그리고 너의 포도원을 너는 샅샅이 따지 말고, 너의 포도원의 떨어진 열매를 줍지 말라. 가난한 자와 나그네를 위하여 너는 그것들을 남겨 두라. 나는 너희 하나님 여호와이다.",
     "words": [
       {
         "g": "וְכַרְמְךָ"
@@ -361,7 +361,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:11",
-    "trans": "",
+    "trans": "너희는 도둑질하지 말고, 속이지 말고, 각 사람이 그의 동료에게 거짓을 행하지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:12",
-    "trans": "",
+    "trans": "그리고 너희는 나의 이름으로 거짓되게 맹세하여 너의 하나님의 이름을 더럽히지 말라. 나는 여호와이다.",
     "words": [
       {
         "g": "וְלֹא־תִשָּׁבְעוּ"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:13",
-    "trans": "",
+    "trans": "너는 너의 이웃을 억누르지(착취하지) 말고 빼앗지 말라. 품꾼의 삯을 아침까지 네게 밤을 지내게 하지 말라.",
     "words": [
       {
         "g": "לֹא־תַעֲשֹׁק"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:14",
-    "trans": "",
+    "trans": "너는 듣지 못하는 자를 저주하지 말고, 눈먼 자 앞에 걸림돌을 두지 말라. 그리고 너는 너의 하나님을 두려워하라. 나는 여호와이다.",
     "words": [
       {
         "g": "לֹא־תְקַלֵּל"
@@ -491,7 +491,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:15",
-    "trans": "",
+    "trans": "너희는 재판에서 불의를 행하지 말라. 너는 가난한 자의 얼굴을 들지(편들지) 말고, 큰 자의 얼굴을 높이지 말라. 의(체데크)로 너는 너의 동료를 재판하라.",
     "words": [
       {
         "g": "לֹא־תַעֲשׂוּ"
@@ -534,7 +534,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:16",
-    "trans": "",
+    "trans": "너는 너의 백성들 가운데 비방하며(험담꾼으로) 다니지 말라. 너는 너의 이웃의 피 위에(피를 흘리게 두고) 서 있지 말라. 나는 여호와이다.",
     "words": [
       {
         "g": "לֹא־תֵלֵךְ"
@@ -568,7 +568,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:17",
-    "trans": "",
+    "trans": "너는 너의 형제를 너의 마음에 미워하지 말라. 너는 너의 동료를 꾸짖고 꾸짖으라(반드시 바로잡으라). 그래서 그로 인하여 죄를 지지 말라.",
     "words": [
       {
         "g": "לֹא־תִשְׂנָא"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:18",
-    "trans": "",
+    "trans": "너는 너의 백성의 아들들에게 복수하지 말고 원한을 품지 말라. 그리고 너는 너의 이웃을 너 자신처럼 사랑하라. 나는 여호와이다.",
     "words": [
       {
         "g": "לֹא־תִקֹּם"
@@ -636,7 +636,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:19",
-    "trans": "",
+    "trans": "나의 규례들을 너희는 지키라. 너의 가축을 너는 두 종류로 교배시키지 말라. 너의 밭에 너는 두 종류(씨)를 뿌리지 말라. 그리고 두 종류로 섞어 짠 옷이 너 위에 올라오지(입혀지지) 말게 하라.",
     "words": [
       {
         "g": "אֶת־חֻקֹּתַי"
@@ -685,7 +685,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:20",
-    "trans": "",
+    "trans": "그리고 남자가 여자와 씨의 누움으로 누웠는데, 그녀가 남자에게 정혼한 여종이고 대속되고 대속되지 않았거나 그녀에게 자유가 주어지지 않았으면, 조사(처벌)가 있으리라. 그들은 죽임을 당하지 않으리니, 그녀가 자유롭지 않았기 때문이다.",
     "words": [
       {
         "g": "וְאִישׁ"
@@ -755,7 +755,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:21",
-    "trans": "",
+    "trans": "그리고 그는 그의 속건을 여호와께, 만남의 장막 입구로 가져오라, 속건제의 숫양을.",
     "words": [
       {
         "g": "וְהֵבִיא"
@@ -786,7 +786,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:22",
-    "trans": "",
+    "trans": "그리고 제사장이 속건제의 숫양으로 여호와 앞에서 그가 지은 그의 죄에 대하여 그를 위하여 속죄하리니, 그가 지은 그의 죄에서 그가 용서받으리라.",
     "words": [
       {
         "g": "וְכִפֶּר"
@@ -838,7 +838,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:23",
-    "trans": "",
+    "trans": "그리고 너희가 그 땅에 들어가서 모든 먹을 나무를 심을 때에, 너희는 그것의 열매를 그것의 포피로 여기라(할례받지 않은 것으로 여기라). 세 해 동안 그것이 너희에게 할례받지 않은 것이 되리니, 그것은 먹혀지지 말라.",
     "words": [
       {
         "g": "וְכִי־תָבֹאוּ"
@@ -890,7 +890,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:24",
-    "trans": "",
+    "trans": "그리고 넷째 해에는 그것의 모든 열매가 여호와께 찬송(힐룰림)의 거룩함이 되리라.",
     "words": [
       {
         "g": "וּבַשָּׁנָה"
@@ -918,7 +918,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:25",
-    "trans": "",
+    "trans": "그리고 다섯째 해에는 너희가 그것의 열매를 먹어서, 너희에게 그것의 소출을 더하게 하라. 나는 너희 하나님 여호와이다.",
     "words": [
       {
         "g": "וּבַשָּׁנָה"
@@ -955,7 +955,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:26",
-    "trans": "",
+    "trans": "너희는 피째(피 위에서) 먹지 말라. 너희는 점을 치지 말고 길흉을 보지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -983,7 +983,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:27",
-    "trans": "",
+    "trans": "너희는 너희 머리의 둘레(옆머리)를 둥글게 깎지 말고, 너는 너의 수염의 둘레를 망가뜨리지 말라.",
     "words": [
       {
         "g": "לֹא"
@@ -1017,7 +1017,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:28",
-    "trans": "",
+    "trans": "그리고 죽은 생명(네페쉬)을 위하여 너희 살에 상처를 내지 말고, 너희에게 문신의 글자를 새기지 말라. 나는 여호와이다.",
     "words": [
       {
         "g": "וְשֶׂרֶט"
@@ -1060,7 +1060,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:29",
-    "trans": "",
+    "trans": "너의 딸을 더럽혀 그녀를 음행하게 하지 말라, 그 땅이 음행하여 그 땅이 음란함으로 가득하지 않도록.",
     "words": [
       {
         "g": "אַל־תְּחַלֵּל"
@@ -1091,7 +1091,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:30",
-    "trans": "",
+    "trans": "나의 안식일들을 너희는 지키고, 나의 성소를 너희는 두려워하라. 나는 여호와이다.",
     "words": [
       {
         "g": "אֶת־שַׁבְּתֹתַי"
@@ -1116,7 +1116,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:31",
-    "trans": "",
+    "trans": "너희는 영매들(오보트)과 점쟁이들(이데오님)에게로 돌아서지 말라. 그들로 부정하게 되려고 찾지 말라. 나는 너희 하나님 여호와이다.",
     "words": [
       {
         "g": "אַל־תִּפְנוּ"
@@ -1150,7 +1150,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:32",
-    "trans": "",
+    "trans": "흰머리 앞에서 너는 일어서고, 늙은이의 얼굴을 높이라. 그리고 너는 너의 하나님을 두려워하라. 나는 여호와이다.",
     "words": [
       {
         "g": "מִפְּנֵי"
@@ -1187,7 +1187,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:33",
-    "trans": "",
+    "trans": "그리고 나그네가 너희 땅에서 너와 함께 머물면, 너희는 그를 학대하지 말라.",
     "words": [
       {
         "g": "וְכִי־יָגוּר"
@@ -1215,7 +1215,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:34",
-    "trans": "",
+    "trans": "너희와 함께 머무는 나그네는 너희에게 너희 중의 본토인처럼 되리라. 그리고 너는 그를 너 자신처럼 사랑하라. 너희가 이집트 땅에서 나그네들이었기 때문이다. 나는 너희 하나님 여호와이다.",
     "words": [
       {
         "g": "כְּאֶזְרָח"
@@ -1273,7 +1273,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:35",
-    "trans": "",
+    "trans": "너희는 재판에서, 자(길이)와 무게와 되(부피)에서 불의를 행하지 말라.",
     "words": [
       {
         "g": "לֹא־תַעֲשׂוּ"
@@ -1298,7 +1298,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:36",
-    "trans": "",
+    "trans": "의로운 저울, 의로운 돌(추), 의로운 에바, 의로운 힌이 너희에게 있으라. 나는 너희를 이집트 땅에서 이끌어 낸 너희 하나님 여호와이다.",
     "words": [
       {
         "g": "מֹאזְנֵי"
@@ -1353,7 +1353,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus19'] = [
   },
   {
     "ref": "레위기 19:37",
-    "trans": "",
+    "trans": "그리고 너희는 나의 모든 규례들과 나의 모든 법도들을 지켜 그것들을 행하라. 나는 여호와이다.'\"",
     "words": [
       {
         "g": "וּשְׁמַרְתֶּם"

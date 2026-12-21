@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesIsaiah12'] = [
   {
     "ref": "이사야 12:1",
-    "trans": "",
+    "trans": "그리고 그날에 네가 말하리라. \"내가 당신을 찬양하리이다, 여호와여. 당신께서 나에게 노하셨으나, 당신의 코(진노)가 돌이켰고 당신께서 나를 위로하십니다.",
     "words": [
       {
         "g": "וְאָמַרְתָּ"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah12'] = [
   },
   {
     "ref": "이사야 12:2",
-    "trans": "",
+    "trans": "보라, 하나님(엘)은 나의 구원이시니, 내가 의지하고 두려워하지 않으리라. 나의 힘과 노래(오지 웨짐라트)는 야 여호와(야흐 야훼)이시니, 그가 나에게 구원이 되셨다.\"",
     "words": [
       {
         "g": "הִנֵּה"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah12'] = [
   },
   {
     "ref": "이사야 12:3",
-    "trans": "",
+    "trans": "그리고 너희가 기쁨으로 구원의 샘들(마아이네 하예슈아)에서 물을 길으리라.",
     "words": [
       {
         "g": "וּשְׁאַבְתֶּם־מַיִם"
@@ -105,7 +105,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah12'] = [
   },
   {
     "ref": "이사야 12:4",
-    "trans": "",
+    "trans": "그리고 너희가 그날에 말하리라. \"여호와께 감사하라, 그의 이름을 부르라. 백성들 가운데 그의 행하신 일들을 알리고, 그의 이름이 높이 들렸음을 기억하게 하라.",
     "words": [
       {
         "g": "וַאֲמַרְתֶּם"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah12'] = [
   },
   {
     "ref": "이사야 12:5",
-    "trans": "",
+    "trans": "여호와를 노래하라, 그가 높은 일(게우트)을 행하셨으니, 이것이 온 땅에 알려지게 하라.",
     "words": [
       {
         "g": "זַמְּרוּ"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesIsaiah12'] = [
   },
   {
     "ref": "이사야 12:6",
-    "trans": "",
+    "trans": "소리치고 환호하라, 시온에 거하는 여자야. 너의 가운데 계신 이스라엘의 거룩한 이가 크시기 때문이다.\"",
     "words": [
       {
         "g": "צַהֲלִי"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   {
     "ref": "시편 116:1",
-    "trans": "",
+    "trans": "내가 사랑하니(아하브티), 여호와께서 나의 소리, 나의 간구들을 들으시기 때문이다.",
     "words": [
       {
         "g": "אָהַבְתִּי"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:2",
-    "trans": "",
+    "trans": "그가 그의 귀를 나에게 기울이셨으니, 나의 날들 동안 내가 부르리라.",
     "words": [
       {
         "g": "כִּי־הִטָּה"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:3",
-    "trans": "",
+    "trans": "죽음의 줄들(헤블레 마웨트)이 나를 둘렀고, 스올의 괴로움들(메차레)이 나를 찾아냈으니, 고난과 슬픔을 내가 찾아냈다.",
     "words": [
       {
         "g": "אֲפָפוּנִי"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:4",
-    "trans": "",
+    "trans": "그리고 여호와의 이름을 내가 불렀다. \"아, 여호와여(안나 야훼), 나의 영혼(나프쉬)을 구하소서.\"",
     "words": [
       {
         "g": "וּבְשֵׁם־יְהוָה"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:5",
-    "trans": "",
+    "trans": "여호와는 은혜로우시고 의로우시니, 우리 하나님은 긍휼히 여기시는 이(메라헴)시다.",
     "words": [
       {
         "g": "חַנּוּן"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:6",
-    "trans": "",
+    "trans": "여호와께서 어리석은 자들(페타임)을 지키시니, 내가 낮아졌으나(달로티) 그가 나를 구원하셨다.",
     "words": [
       {
         "g": "שֹׁמֵר"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:7",
-    "trans": "",
+    "trans": "돌아오라, 나의 영혼아, 너의 쉼들(메누하이키)로. 여호와께서 너에게 갚아 주셨기(가말) 때문이다.",
     "words": [
       {
         "g": "שׁוּבִי"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:8",
-    "trans": "",
+    "trans": "당신께서 나의 영혼을 죽음에서, 나의 눈을 눈물에서, 나의 발을 넘어짐에서 건지셨기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:9",
-    "trans": "",
+    "trans": "내가 여호와 앞에서, 산 자들의 땅들에서 걸어 다니리라.",
     "words": [
       {
         "g": "אֶתְהַלֵּךְ"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:10",
-    "trans": "",
+    "trans": "내가 믿었으니(헤에만티) 그러므로 내가 말하리라. 나는 몹시 고난을 받았다.",
     "words": [
       {
         "g": "הֶאֱמַנְתִּי"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:11",
-    "trans": "",
+    "trans": "나, 내가 나의 서두름 속에서 말하였다. \"모든 사람(아담)은 거짓말쟁이다.\"",
     "words": [
       {
         "g": "אֲנִי"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:12",
-    "trans": "",
+    "trans": "내가 여호와께 무엇으로 돌려 드리겠느냐, 나를 향한 그의 모든 베푸심(타그물로히)을?",
     "words": [
       {
         "g": "מָה־אָשִׁיב"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:13",
-    "trans": "",
+    "trans": "구원들의 잔(코스 예슈오트)을 내가 들고, 여호와의 이름을 부르리라.",
     "words": [
       {
         "g": "כּוֹס־יְשׁוּעוֹת"
@@ -316,7 +316,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:14",
-    "trans": "",
+    "trans": "나의 서원들을 내가 여호와께 갚으리니, 이제 그의 모든 백성 앞에서이다.",
     "words": [
       {
         "g": "נְדָרַי"
@@ -338,7 +338,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:15",
-    "trans": "",
+    "trans": "여호와의 눈에 귀하도다(야카르), 그의 경건한 자들(하시다우)의 죽음이여.",
     "words": [
       {
         "g": "יָקָר"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:16",
-    "trans": "",
+    "trans": "아, 여호와여, 참으로 나는 당신의 종이니, 나는 당신의 종, 당신의 여종의 아들입니다. 당신께서 나의 매임들(모세라이)을 푸셨습니다.",
     "words": [
       {
         "g": "אָנָּה"
@@ -391,7 +391,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:17",
-    "trans": "",
+    "trans": "당신께 내가 감사의 제사를 드리고, 여호와의 이름을 부르리이다.",
     "words": [
       {
         "g": "לְךָ־אֶזְבַּח"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:18",
-    "trans": "",
+    "trans": "나의 서원들을 내가 여호와께 갚으리니, 이제 그의 모든 백성 앞에서,",
     "words": [
       {
         "g": "נְדָרַי"
@@ -438,7 +438,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms116'] = [
   },
   {
     "ref": "시편 116:19",
-    "trans": "",
+    "trans": "여호와의 집의 뜰들에서, 너의 가운데에서, 예루살렘아. 할렐루야.",
     "words": [
       {
         "g": "בְּחַצְרוֹת"

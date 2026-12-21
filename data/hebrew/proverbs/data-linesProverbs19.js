@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   {
     "ref": "잠언 19:1",
-    "trans": "",
+    "trans": "그의 온전함으로 걷는 가난한 자가, 그의 입술이 굽은 미련한 자보다 낫다.",
     "words": [
       {
         "g": "טוֹב־רָשׁ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:2",
-    "trans": "",
+    "trans": "지식 없는 영혼(열심)도 좋지 않으니, 발로 서두르는 자는 죄를 짓는다(빗나간다).",
     "words": [
       {
         "g": "גַּם"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:3",
-    "trans": "",
+    "trans": "사람의 어리석음이 그의 길을 뒤엎으나, 여호와를 향하여 그의 마음이 격노한다(이즈아프).",
     "words": [
       {
         "g": "אִוֶּלֶת"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:4",
-    "trans": "",
+    "trans": "재산은 많은 친구들을 더하나, 가난한 자(달)는 그의 친구에게서 갈라진다.",
     "words": [
       {
         "g": "הוֹן"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:5",
-    "trans": "",
+    "trans": "거짓 증인은 죄 없다 함을 받지 못하고, 거짓들을 쏟아 내는 자는 벗어나지 못하리라.",
     "words": [
       {
         "g": "עֵד"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:6",
-    "trans": "",
+    "trans": "많은 자들이 귀족의 얼굴을 달래고(예할루), 모든 친구가 선물 주는 사람(이쉬 맛탄)의 (친구이다).",
     "words": [
       {
         "g": "רַבִּים"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:7",
-    "trans": "",
+    "trans": "가난한 자의 모든 형제들이 그를 미워하거든, 하물며 그의 친구들이 그에게서 멀어지지 않으랴. 그가 말들을 쫓으나 그것들은 없다.",
     "words": [
       {
         "g": "כָּל"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:8",
-    "trans": "",
+    "trans": "마음을 얻는 자는 그의 영혼을 사랑하는 것이요, 명철을 지키는 자는 좋은 것을 찾으리라.",
     "words": [
       {
         "g": "קֹנֶה־לֵּב"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:9",
-    "trans": "",
+    "trans": "거짓 증인은 죄 없다 함을 받지 못하고, 거짓들을 쏟아 내는 자는 망하리라.",
     "words": [
       {
         "g": "עֵד"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:10",
-    "trans": "",
+    "trans": "미련한 자에게 사치(타아눅)가 어울리지 않거든, 하물며 종이 지휘관들을 다스리는 것이랴.",
     "words": [
       {
         "g": "לֹא־נָאוֶה"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:11",
-    "trans": "",
+    "trans": "사람의 통찰은 그의 코(분노)를 길게 하니, 허물을 지나가는 것이 그의 영광(티프아르토)이다.",
     "words": [
       {
         "g": "שֵׂכֶל"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:12",
-    "trans": "",
+    "trans": "왕의 노여움(자아프)은 젊은 사자의 울부짖음 같으나, 그의 은총은 풀 위의 이슬 같다.",
     "words": [
       {
         "g": "נַהַם"
@@ -348,7 +348,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:13",
-    "trans": "",
+    "trans": "미련한 아들은 그의 아버지에게 재앙(하웃)이요, 아내의 다툼들은 계속 떨어지는 물방울(델레프 토레드)이다.",
     "words": [
       {
         "g": "הַוֺּת"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:14",
-    "trans": "",
+    "trans": "집과 재산은 아버지들의 상속이나, 통찰하는 아내(잇샤 마스킬레트)는 여호와에게서 (온다).",
     "words": [
       {
         "g": "בַּיִת"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:15",
-    "trans": "",
+    "trans": "게으름은 깊은 잠(타르데마)에 빠지게 하고, 게으른 영혼(네페쉬 레미야)은 굶주리리라.",
     "words": [
       {
         "g": "עַצְלָה"
@@ -432,7 +432,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:16",
-    "trans": "",
+    "trans": "명령을 지키는 자는 그의 영혼을 지키나, 그의 길들을 업신여기는 자(보제)는 죽으리라.",
     "words": [
       {
         "g": "שֹׁמֵר"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:17",
-    "trans": "",
+    "trans": "가난한 자를 불쌍히 여기는 자는 여호와께 빌려 드리는 것(말웨)이니, 그의 베푼 것(게물로)을 그가 그에게 갚으시리라.",
     "words": [
       {
         "g": "מַלְוֵה"
@@ -485,7 +485,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:18",
-    "trans": "",
+    "trans": "소망이 있을 때에 너의 아들을 징계하라. 그러나 그를 죽이는 데까지 너의 영혼을 들지(티사) 말라.",
     "words": [
       {
         "g": "יַסֵּר"
@@ -513,7 +513,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:19",
-    "trans": "",
+    "trans": "분노가 큰 자는 벌금(오네쉬)을 지리니, 만일 네가 건져 주면 또 다시 하게 되리라.",
     "words": [
       {
         "g": "גרל־חֵמָה"
@@ -541,7 +541,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:20",
-    "trans": "",
+    "trans": "모략을 듣고 징계를 받으라, 너의 나중에 지혜롭게 되도록.",
     "words": [
       {
         "g": "שְׁמַע"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:21",
-    "trans": "",
+    "trans": "사람의 마음에 많은 계획들이 있으나, 여호와의 모략, 그것이 서리라.",
     "words": [
       {
         "g": "רַבּוֹת"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:22",
-    "trans": "",
+    "trans": "사람의 바람(타아와트)은 그의 인애이니, 가난한 자가 거짓말쟁이보다 낫다.",
     "words": [
       {
         "g": "תַּאֲוַת"
@@ -622,7 +622,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:23",
-    "trans": "",
+    "trans": "여호와를 경외하는 것은 생명으로 (이르니), 배불러 머물고 악이 찾아오지 않으리라.",
     "words": [
       {
         "g": "יִרְאַת"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:24",
-    "trans": "",
+    "trans": "게으른 자는 그의 손을 접시(첼라하트)에 묻고, 그의 입으로 그것을 되돌리지도 않는다.",
     "words": [
       {
         "g": "טָמַן"
@@ -678,7 +678,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:25",
-    "trans": "",
+    "trans": "비웃는 자를 치라, 그러면 어리석은 자가 슬기롭게 되리라. 명철한 자를 책망하라, 그러면 그가 지식을 깨달으리라.",
     "words": [
       {
         "g": "לֵץ"
@@ -709,7 +709,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:26",
-    "trans": "",
+    "trans": "아버지를 학대하고(메샷데드) 어머니를 쫓아내는 자는, 부끄럽게 하고 욕되게 하는 아들이다.",
     "words": [
       {
         "g": "מְשַׁדֶּד־אָב"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:27",
-    "trans": "",
+    "trans": "그치라, 나의 아들아, 징계를 듣는 것을, 지식의 말들에서 헤매려거든.",
     "words": [
       {
         "g": "חַדַל־בְּנִי"
@@ -756,7 +756,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:28",
-    "trans": "",
+    "trans": "쓸모없는 증인(에드 벨리야알)은 공의를 비웃고, 악인들의 입은 악(아웬)을 삼킨다.",
     "words": [
       {
         "g": "עֵד"
@@ -784,7 +784,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs19'] = [
   },
   {
     "ref": "잠언 19:29",
-    "trans": "",
+    "trans": "비웃는 자들을 위하여 심판들(쉐파팀)이, 미련한 자들의 등을 위하여 매질들이 준비되어 있다.",
     "words": [
       {
         "g": "נָכוֹנוּ"

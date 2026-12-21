@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   {
     "ref": "잠언 8:1",
-    "trans": "",
+    "trans": "지혜가 부르지 않느냐? 그리고 명철이 그녀의 소리를 내지 않느냐?",
     "words": [
       {
         "g": "הֲלֹא־חָכְמָה"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:2",
-    "trans": "",
+    "trans": "높은 곳들의 머리에서, 길 곁에서, 길들의 사이(베트 네티보트)에서 그녀가 섰다.",
     "words": [
       {
         "g": "בְּרֹאשׁ־מְרוֹמִים"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:3",
-    "trans": "",
+    "trans": "성문들 곁에서, 성읍의 입구에서, 문들의 들어오는 곳에서 그녀가 환호한다.",
     "words": [
       {
         "g": "לְיַד־שְׁעָרִים"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:4",
-    "trans": "",
+    "trans": "\"너희에게, 사람들(이쉼)아, 내가 부르고, 나의 소리는 사람의 아들들에게 (향한다).",
     "words": [
       {
         "g": "אֲלֵיכֶם"
@@ -94,7 +94,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:5",
-    "trans": "",
+    "trans": "깨달으라, 어리석은 자들아, 슬기(오르마)를. 그리고 미련한 자들아, 마음을 깨달으라.",
     "words": [
       {
         "g": "הָבִינוּ"
@@ -119,7 +119,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:6",
-    "trans": "",
+    "trans": "들으라, 내가 귀한 것들(네기딤)을 말하고, 나의 입술의 열림은 곧은 것들이기 때문이다.",
     "words": [
       {
         "g": "שִׁמְעוּ"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:7",
-    "trans": "",
+    "trans": "나의 입천장이 진실을 읊조리고(예흐게), 악은 나의 입술이 싫어하는 것이기 때문이다.",
     "words": [
       {
         "g": "כִּי־אֱמֶת"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:8",
-    "trans": "",
+    "trans": "나의 입의 모든 말들은 의 안에 있으니, 그것들 가운데 비뚤어진 것(니프탈)과 굽은 것(익케쉬)이 없다.",
     "words": [
       {
         "g": "בְּצֶדֶק"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:9",
-    "trans": "",
+    "trans": "그것들은 모두 깨닫는 자에게 곧고(네코힘), 지식을 찾은 자들에게 바르다(예샤림).",
     "words": [
       {
         "g": "כֻּלָּם"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:10",
-    "trans": "",
+    "trans": "은 대신 나의 징계를, 그리고 고른 순금(하루츠 니브하르)보다 지식을 받으라.",
     "words": [
       {
         "g": "קְחוּ־מוּסָרִי"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:11",
-    "trans": "",
+    "trans": "지혜는 진주들보다 좋으니, 모든 탐스러운 것들이 그것과 견주어지지 못하기 때문이다.",
     "words": [
       {
         "g": "כִּי־טוֹבָה"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:12",
-    "trans": "",
+    "trans": "나, 지혜는 슬기와 함께 거하고(샤칸티), 분별의 지식을 내가 찾는다.",
     "words": [
       {
         "g": "אֲנִי־חָכְמָה"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:13",
-    "trans": "",
+    "trans": "여호와를 경외하는 것은 악을 미워하는 것이니, 교만(게아)과 거만(가온)과 악의 길과 굽은 것들의 입을 내가 미워하였다.",
     "words": [
       {
         "g": "יִרְאַת"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:14",
-    "trans": "",
+    "trans": "모략(에차)과 성공(투시야)이 나의 것이요, 나는 명철이니, 용맹(게부라)이 나의 것이다.",
     "words": [
       {
         "g": "לִי־עֵצָה"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:15",
-    "trans": "",
+    "trans": "나로 말미암아 왕들이 다스리고, 군주들이 의를 정한다(예호케쿠).",
     "words": [
       {
         "g": "בִּי"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:16",
-    "trans": "",
+    "trans": "나로 말미암아 지휘관들이 다스리고, 귀족들, 땅의 모든 재판관들이 (다스린다).",
     "words": [
       {
         "g": "בִּי"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:17",
-    "trans": "",
+    "trans": "나를 사랑하는 자들을 내가 사랑하고, 나를 간절히 찾는 자들(메샤하라이)이 나를 찾으리라.",
     "words": [
       {
         "g": "אֲנִי"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:18",
-    "trans": "",
+    "trans": "부와 영광, 오래가는 재산(혼 아테크)과 의가 나와 함께 있다.",
     "words": [
       {
         "g": "עֹשֶׁר־וְכָבוֹד"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:19",
-    "trans": "",
+    "trans": "나의 열매는 금보다, 순금(파즈)보다 좋고, 나의 소출은 고른 은보다 (좋다).",
     "words": [
       {
         "g": "טוֹב"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:20",
-    "trans": "",
+    "trans": "의의 길에서 내가 걸어 다니니, 공의의 길들(네티보트) 가운데서이다,",
     "words": [
       {
         "g": "בְּאֹרַח־צְדָקָה"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:21",
-    "trans": "",
+    "trans": "나를 사랑하는 자들에게 재산(예쉬)을 상속하게 하고, 그들의 곳간들을 내가 채우려는 것이다.",
     "words": [
       {
         "g": "לְהַנְחִיל"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:22",
-    "trans": "",
+    "trans": "여호와께서 그의 길의 시작(레쉬트 다르코)으로 나를 얻으셨으니(카나니), 옛날부터 그의 일들 이전에이다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:23",
-    "trans": "",
+    "trans": "영원부터 내가 세워졌으니(닛삭코티), 처음부터, 땅의 옛날들부터이다.",
     "words": [
       {
         "g": "מֵעוֹלָם"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:24",
-    "trans": "",
+    "trans": "깊음들(테호모트)이 없을 때에 내가 산고로 태어났으니(홀랄티), 물이 무거운 샘들이 없을 때에이다.",
     "words": [
       {
         "g": "בְּאֵין־תְּהֹמוֹת"
@@ -591,7 +591,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:25",
-    "trans": "",
+    "trans": "산들이 가라앉기(호트바우) 전에, 언덕들 이전에 내가 산고로 태어났다,",
     "words": [
       {
         "g": "בְּטֶרֶם"
@@ -616,7 +616,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:26",
-    "trans": "",
+    "trans": "그가 땅과 들판들(후초트)과 세상(테벨)의 티끌의 머리를 아직 만들지 않으셨을 때에.",
     "words": [
       {
         "g": "עַד־לֹא"
@@ -644,7 +644,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:27",
-    "trans": "",
+    "trans": "그가 하늘을 굳게 세우실 때에 내가 거기 있었으니, 그가 깊음의 얼굴 위에 둘레(후그)를 그으실 때에,",
     "words": [
       {
         "g": "בַּהֲכִינוֹ"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:28",
-    "trans": "",
+    "trans": "그가 위로 구름(쉐하킴)을 굳세게 하실 때에, 깊음의 샘들이 강해질 때에,",
     "words": [
       {
         "g": "בְּאַמְּצוֹ"
@@ -700,7 +700,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:29",
-    "trans": "",
+    "trans": "그가 바다에게 그것의 정한 법(훅코)을 두시어 물이 그의 입(명령)을 넘지 않게 하실 때에, 그가 땅의 기초들을 새기실(베훅코) 때에,",
     "words": [
       {
         "g": "בְּשׂוּמוֹ"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:30",
-    "trans": "",
+    "trans": "그때에 내가 그의 곁에 장인(아몬)으로 있었으니, 내가 날마다 즐거움(샤아슈임)이었고, 모든 때에 그의 앞에서 뛰놀았다(메삭헤케트),",
     "words": [
       {
         "g": "וָאֶהְיֶה"
@@ -771,7 +771,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:31",
-    "trans": "",
+    "trans": "그의 땅의 세상에서 뛰놀았고, 나의 즐거움은 사람의 아들들과 함께 (있었다).",
     "words": [
       {
         "g": "מְשַׂחֶקֶת"
@@ -796,7 +796,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:32",
-    "trans": "",
+    "trans": "그리고 이제 아들들아, 나에게 들으라. 그리고 복되도다 나의 길들을 지키는 자들은.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -821,7 +821,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:33",
-    "trans": "",
+    "trans": "징계를 듣고 지혜롭게 되라, 그리고 물리치지(티프라우) 말라.",
     "words": [
       {
         "g": "שִׁמְעוּ"
@@ -840,7 +840,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:34",
-    "trans": "",
+    "trans": "복되도다 나에게 듣는 사람(아담), 날마다 나의 문들 곁에서 깨어 있으며, 나의 문설주들(메주조트)을 지키는 자는.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -880,7 +880,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:35",
-    "trans": "",
+    "trans": "나를 찾는 자는 생명을 찾고, 여호와에게서 은총(라촌)을 얻기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -908,7 +908,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs8'] = [
   },
   {
     "ref": "잠언 8:36",
-    "trans": "",
+    "trans": "그러나 나에게 죄짓는 자(호트이)는 그의 영혼을 해치니(호메스), 나를 미워하는 모든 자들은 죽음을 사랑한다.\"",
     "words": [
       {
         "g": "וְחֹטְאִי"

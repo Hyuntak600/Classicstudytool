@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   {
     "ref": "욥기 35:1",
-    "trans": "",
+    "trans": "그리고 엘리후가 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:2",
-    "trans": "",
+    "trans": "\"이것을 네가 공의(미쉬파트)로 여기느냐? 네가 말하기를 '나의 의(치드키)가 하나님(엘)보다 낫다' 하는구나.",
     "words": [
       {
         "g": "הֲזֹאת"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:3",
-    "trans": "",
+    "trans": "네가 말하기를 '그것이 당신께 무슨 유익이 있으며, 내가 죄짓지 않는 것보다 무엇이 내게 이익이냐?' 하는구나.",
     "words": [
       {
         "g": "כִּי־תֹאמַר"
@@ -63,7 +63,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:4",
-    "trans": "",
+    "trans": "내가 너에게 말들로 대답하고, 너와 함께 너의 친구들에게도 (대답하리라).",
     "words": [
       {
         "g": "אֲנִי"
@@ -85,7 +85,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:5",
-    "trans": "",
+    "trans": "하늘을 바라보고 보라. 그리고 너보다 높은 구름(쉐하킴)을 살펴보라.",
     "words": [
       {
         "g": "הַבֵּט"
@@ -113,7 +113,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:6",
-    "trans": "",
+    "trans": "만일 네가 죄를 지었다면 네가 그에게 무엇을 행하겠느냐? 그리고 너의 허물들이 많아도 네가 그에게 무엇을 하겠느냐?",
     "words": [
       {
         "g": "אִם־חָטָאתָ"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:7",
-    "trans": "",
+    "trans": "만일 네가 의로우면 네가 그에게 무엇을 주겠느냐? 또는 그가 너의 손에서 무엇을 받으시겠느냐?",
     "words": [
       {
         "g": "אִם־צָדַקְתָּ"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:8",
-    "trans": "",
+    "trans": "너와 같은 사람(이쉬)에게 너의 악이, 사람의 아들(벤 아담)에게 너의 의가 (미친다).",
     "words": [
       {
         "g": "לְאִישׁ־כָּמוֹךָ"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:9",
-    "trans": "",
+    "trans": "학대들(아슈킴)이 많으므로 그들이 부르짖고, 많은 자들의 팔 때문에 그들이 외친다.",
     "words": [
       {
         "g": "מֵרֹב"
@@ -201,7 +201,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:10",
-    "trans": "",
+    "trans": "그러나 아무도 말하지 않는다. '나를 만드신 하나님(엘로아흐)이 어디 계시냐, 밤에 노래들(제미로트)을 주시는 이가?",
     "words": [
       {
         "g": "וְלֹא־אָמַר"
@@ -229,7 +229,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:11",
-    "trans": "",
+    "trans": "땅의 짐승보다 우리를 가르치시고, 하늘의 새보다 우리를 지혜롭게 하시는 이가?'",
     "words": [
       {
         "g": "מַלְּפֵנוּ"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:12",
-    "trans": "",
+    "trans": "거기서 그들이 부르짖으나 그가 대답하지 않으시니, 악인들의 교만(게온) 때문이다.",
     "words": [
       {
         "g": "שָׁם"
@@ -282,7 +282,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:13",
-    "trans": "",
+    "trans": "참으로 하나님(엘)은 헛된 것(샤웨)을 듣지 않으시고, 전능자(샤다이)는 그것을 바라보지 않으신다.",
     "words": [
       {
         "g": "אַךְ־שָׁוְא"
@@ -307,7 +307,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:14",
-    "trans": "",
+    "trans": "하물며 네가 그를 보지 못한다고 말하는 것이랴. 소송(딘)이 그의 앞에 있으니 너는 그를 기다리라.",
     "words": [
       {
         "g": "אַף"
@@ -338,7 +338,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:15",
-    "trans": "",
+    "trans": "그리고 이제, 그의 코(진노)가 찾아오지(파카드) 않으시고, 교만(파쉬)을 크게 알지 않으시니,",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -366,7 +366,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob35'] = [
   },
   {
     "ref": "욥기 35:16",
-    "trans": "",
+    "trans": "욥이 헛되이(헤벨) 그의 입을 열고, 지식 없이 말들을 많게 한다.\"",
     "words": [
       {
         "g": "וְאִיּוֹב"

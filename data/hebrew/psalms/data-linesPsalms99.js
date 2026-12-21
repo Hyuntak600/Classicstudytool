@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms99'] = [
   {
     "ref": "시편 99:1",
-    "trans": "",
+    "trans": "여호와께서 왕이 되셨으니, 백성들이 떨라. 그룹들(케루빔) 위에 앉으셨으니, 땅이 흔들리라(타누트).",
     "words": [
       {
         "g": "יְהוָה"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms99'] = [
   },
   {
     "ref": "시편 99:2",
-    "trans": "",
+    "trans": "여호와는 시온에서 크시고, 모든 백성들 위에 높으시다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms99'] = [
   },
   {
     "ref": "시편 99:3",
-    "trans": "",
+    "trans": "그들이 당신의 크고 두려운 이름을 찬양하리니, 그는 거룩하시다(카도쉬 후).",
     "words": [
       {
         "g": "יוֹדוּ"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms99'] = [
   },
   {
     "ref": "시편 99:4",
-    "trans": "",
+    "trans": "그리고 왕의 힘(오즈)은 공의(미쉬파트)를 사랑하니, 당신께서 곧음(메샤림)을 굳게 세우셨고, 야곱 안에서 공의와 의를 당신께서 행하셨습니다.",
     "words": [
       {
         "g": "וְעֹז"
@@ -127,7 +127,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms99'] = [
   },
   {
     "ref": "시편 99:5",
-    "trans": "",
+    "trans": "여호와 우리 하나님을 높이고, 그의 발판(하돔 라글라우)에 엎드리라. 그는 거룩하시다.",
     "words": [
       {
         "g": "רוֹמְמוּ"
@@ -158,7 +158,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms99'] = [
   },
   {
     "ref": "시편 99:6",
-    "trans": "",
+    "trans": "모세와 아론이 그의 제사장들 가운데, 사무엘이 그의 이름을 부르는 자들 가운데 있었으니, 그들이 여호와께 부르짖으매 그가 그들에게 대답하셨다.",
     "words": [
       {
         "g": "מֹשֶׁה"
@@ -195,7 +195,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms99'] = [
   },
   {
     "ref": "시편 99:7",
-    "trans": "",
+    "trans": "구름 기둥에서 그가 그들에게 말씀하셨으니, 그들이 그의 증거들과 그가 그들에게 주신 정한 법(호크)을 지켰다.",
     "words": [
       {
         "g": "בְּעַמּוּד"
@@ -226,7 +226,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms99'] = [
   },
   {
     "ref": "시편 99:8",
-    "trans": "",
+    "trans": "여호와 우리 하나님이여, 당신께서 그들에게 대답하셨습니다. 당신은 그들에게 용서하시는 하나님(엘 노세)이셨으나, 그들의 행위들에 대하여는 갚으시는 이셨습니다(노켐).",
     "words": [
       {
         "g": "יְהוָה"
@@ -263,7 +263,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms99'] = [
   },
   {
     "ref": "시편 99:9",
-    "trans": "",
+    "trans": "여호와 우리 하나님을 높이고, 그의 거룩한 산에 엎드리라. 여호와 우리 하나님은 거룩하시기 때문이다.",
     "words": [
       {
         "g": "רוֹמְמוּ"

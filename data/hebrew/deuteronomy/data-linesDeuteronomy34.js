@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   {
     "ref": "신명기 34:1",
-    "trans": "",
+    "trans": "그리고 모세가 모압의 평지들에서 느보 산으로, 여리고 맞은편에 있는 비스가의 꼭대기로 올라갔다. 그리고 여호와께서 그에게 온 땅을 보이셨다, 길르앗을 단까지,",
     "words": [
       {
         "g": "וַיַּעַל"
@@ -58,7 +58,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:2",
-    "trans": "",
+    "trans": "그리고 온 납달리와 에브라임과 므낫세의 땅과 서쪽(뒤쪽) 바다까지 온 유다의 땅과,",
     "words": [
       {
         "g": "וְאֵת"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:3",
-    "trans": "",
+    "trans": "그리고 네게브와 평지(키카르), 종려나무들의 성읍 여리고의 골짜기를 소알까지",
     "words": [
       {
         "g": "וְאֶת־הַנֶּגֶב"
@@ -126,7 +126,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:4",
-    "trans": "",
+    "trans": "그리고 여호와께서 그에게 말씀하셨다. \"이것이 내가 아브라함과 이삭과 야곱에게 맹세하여 '너의 씨에게 내가 그것을 주리라' 말한 땅이다. 내가 너에게 너의 눈들로 보게 하였으나, 거기로 너는 건너가지 못하리라.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:5",
-    "trans": "",
+    "trans": "그리고 여호와의 종 모세가 거기 모압 땅에서 여호와의 입(말씀)에 따라 죽었다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:6",
-    "trans": "",
+    "trans": "그리고 그가 그를 벧브올 맞은편 모압 땅의 골짜기에 묻으셨다. 그리고 어떤 사람도 이날까지 그의 무덤을 알지 못한다",
     "words": [
       {
         "g": "וַיִּקְבֹּר"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:7",
-    "trans": "",
+    "trans": "그리고 모세는 그가 죽을 때에 백이십 세(해의 아들)였다. 그의 눈은 흐려지지 않았고, 그의 기력(레아흐)은 사라지지 않았다",
     "words": [
       {
         "g": "וּמֹשֶׁה"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:8",
-    "trans": "",
+    "trans": "그리고 이스라엘의 아들들이 모압의 평지들에서 삼십 일 동안 모세를 위하여 울었다. 그리고 모세의 애곡의 울음의 날들이 끝났다",
     "words": [
       {
         "g": "וַיִּבְכּוּ"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:9",
-    "trans": "",
+    "trans": "그리고 눈의 아들 여호수아가 지혜의 영으로 가득하였다. 모세가 그의 손들을 그 위에 얹었기 때문이다. 그리고 이스라엘의 아들들이 그에게 듣고, 여호와께서 모세에게 명령하신 대로 행하였다",
     "words": [
       {
         "g": "וִיהוֹשֻׁעַ"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:10",
-    "trans": "",
+    "trans": "그리고 이스라엘에 모세 같은 예언자가 다시 일어나지 않았다, 여호와께서 얼굴과 얼굴로 아셨던 자,",
     "words": [
       {
         "g": "וְלֹא־קָם"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:11",
-    "trans": "",
+    "trans": "여호와께서 그를 이집트 땅에서 파라오와 그의 모든 종들과 그의 온 땅에 행하라고 보내신 모든 표적들과 이적들에서,",
     "words": [
       {
         "g": "לְכָל־הָאֹתוֹת"
@@ -482,7 +482,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy34'] = [
   },
   {
     "ref": "신명기 34:12",
-    "trans": "",
+    "trans": "그리고 모세가 온 이스라엘의 눈앞에서 행한 모든 강한 손과 모든 큰 두려운 일에서",
     "words": [
       {
         "g": "וּלְכֹל"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   {
     "ref": "잠언 30:1",
-    "trans": "",
+    "trans": "야게의 아들 아굴의 말씀들, 맛사 사람(함맛사, 또는 '신탁')이다. 그 사내의 선언(네움 학게베르)이니, 이디엘에게, 이디엘과 우갈에게이다(또는 '하나님이여, 내가 지쳤습니다, 하나님이여, 내가 지쳐 다하였습니다').",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:2",
-    "trans": "",
+    "trans": "참으로 나는 사람(이쉬)보다 짐승 같고(바아르), 사람(아담)의 명철이 나에게 없다.",
     "words": [
       {
         "g": "כִּי"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:3",
-    "trans": "",
+    "trans": "그리고 내가 지혜를 배우지 못하였고, 거룩한 이의 지식(다아트 케도쉼)을 알지 못한다.",
     "words": [
       {
         "g": "וְלֹא־לָמַדְתִּי"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:4",
-    "trans": "",
+    "trans": "누가 하늘에 올라갔다가 내려왔느냐? 누가 바람을 그의 두 손바닥에 모았느냐? 누가 물을 옷에 쌌느냐? 누가 땅의 모든 끝들을 세웠느냐? 그의 이름이 무엇이며, 그의 아들의 이름이 무엇이냐, 네가 알거든?",
     "words": [
       {
         "g": "מִי"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:5",
-    "trans": "",
+    "trans": "하나님(엘로아흐)의 모든 말씀은 정련되었으니, 그는 그에게 피하는 자들에게 방패시다.",
     "words": [
       {
         "g": "כָּל־אִמְרַת"
@@ -170,7 +170,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:6",
-    "trans": "",
+    "trans": "그의 말씀들에 더하지 말라, 그가 너를 책망하시어 네가 거짓말쟁이가 되지 않도록.",
     "words": [
       {
         "g": "אַל־תּוֹסְףְּ"
@@ -192,7 +192,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:7",
-    "trans": "",
+    "trans": "두 가지를 내가 당신에게 구하였으니, 내가 죽기 전에 나에게서 막지 마소서.",
     "words": [
       {
         "g": "שְׁתַּיִם"
@@ -220,7 +220,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:8",
-    "trans": "",
+    "trans": "헛된 것(샤웨)과 거짓의 말을 나에게서 멀리하시고, 가난과 부를 나에게 주지 마시며, 나에게 정한 몫의 빵(레헴 훅키)으로 나를 먹이소서,",
     "words": [
       {
         "g": "שָׁוְא"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:9",
-    "trans": "",
+    "trans": "내가 배불러 부인하며 \"여호와가 누구냐?\" 말하지 않도록, 그리고 내가 가난하여 도둑질하고 나의 하나님의 이름을 붙잡지(타파스티, 곧 더럽히지) 않도록.",
     "words": [
       {
         "g": "פֶּן"
@@ -297,7 +297,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:10",
-    "trans": "",
+    "trans": "종을 그의 주인에게 헐뜯지(탈쉔) 말라, 그가 너를 저주하여 네가 죄 있다 함을 받지 않도록.",
     "words": [
       {
         "g": "אַל־תַּלְשֵׁן"
@@ -319,7 +319,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:11",
-    "trans": "",
+    "trans": "그의 아버지를 저주하고 그의 어머니를 축복하지 않는 세대가 있다.",
     "words": [
       {
         "g": "דּוֹר"
@@ -344,7 +344,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:12",
-    "trans": "",
+    "trans": "그의 눈에 깨끗하나 그의 더러움(초오)에서 씻기지 않은 세대가 있다.",
     "words": [
       {
         "g": "דּוֹר"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:13",
-    "trans": "",
+    "trans": "그의 눈이 어찌 그리 높으며, 그의 눈꺼풀이 들린 세대가 있다.",
     "words": [
       {
         "g": "דּוֹר"
@@ -391,7 +391,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:14",
-    "trans": "",
+    "trans": "그의 이가 칼들이요 그의 어금니가 칼들인 세대가 있으니, 땅에서 가난한 자들을, 사람(아담)에게서 궁핍한 자들을 삼키려는 것이다.",
     "words": [
       {
         "g": "דּוֹר"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:15",
-    "trans": "",
+    "trans": "거머리(알루카)에게 두 딸이 있으니 \"주라, 주라\" (한다). 배부르지 않는 것이 셋이요, 넷은 \"넉넉하다(혼)\" 말하지 않는다.",
     "words": [
       {
         "g": "לַעֲלוּקָה"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:16",
-    "trans": "",
+    "trans": "스올과 닫힌 태와, 물로 배부르지 않는 땅과, \"넉넉하다\" 말하지 않는 불이다.",
     "words": [
       {
         "g": "שְׁאוֹל"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:17",
-    "trans": "",
+    "trans": "아버지를 비웃고 어머니의 순종(리크하트)을 멸시하는 눈, 골짜기의 까마귀들이 그것을 쪼아 내고, 독수리의 새끼들이 그것을 먹으리라.",
     "words": [
       {
         "g": "עַיִן"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:18",
-    "trans": "",
+    "trans": "나에게 너무 놀라운 것이 셋이요, 넷을 내가 알지 못하니,",
     "words": [
       {
         "g": "שְׁלֹשָׁה"
@@ -567,7 +567,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:19",
-    "trans": "",
+    "trans": "하늘에서 독수리의 길, 바위 위에서 뱀의 길, 바다 가운데서 배의 길, 그리고 처녀(알마)와 함께 있는 사내의 길이다.",
     "words": [
       {
         "g": "דֶּרֶךְ"
@@ -610,7 +610,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:20",
-    "trans": "",
+    "trans": "이와 같이 간음하는 여자의 길이니, 그녀가 먹고 그녀의 입을 닦고 \"내가 악(아웬)을 행하지 않았다\" 말한다.",
     "words": [
       {
         "g": "כֵּן"
@@ -647,7 +647,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:21",
-    "trans": "",
+    "trans": "셋 아래에서 땅이 떨고, 넷 아래에서 그것이 견디지 못하니,",
     "words": [
       {
         "g": "תַּחַת"
@@ -678,7 +678,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:22",
-    "trans": "",
+    "trans": "종이 왕이 될 때에, 미련한 자(나발)가 빵으로 배부를 때에,",
     "words": [
       {
         "g": "תַּחַת־עֶבֶד"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:23",
-    "trans": "",
+    "trans": "미움받는 여자가 시집갈 때에, 여종이 그녀의 여주인을 상속할(티라쉬) 때에이다.",
     "words": [
       {
         "g": "תַּחַת"
@@ -731,7 +731,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:24",
-    "trans": "",
+    "trans": "땅에서 작은 것이 넷이 있으나, 그것들은 지혜롭고 지혜롭게 된 것들(하카밈 메훗카밈)이니,",
     "words": [
       {
         "g": "אַרְבָּעָה"
@@ -756,7 +756,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:25",
-    "trans": "",
+    "trans": "개미들은 힘이 없는 백성이나, 여름에 그들의 빵을 준비하고,",
     "words": [
       {
         "g": "הַנְּמָלִים"
@@ -781,7 +781,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:26",
-    "trans": "",
+    "trans": "바위너구리들(쉐판님)은 강하지 않은 백성이나, 바위 속에 그들의 집을 두며,",
     "words": [
       {
         "g": "שְׁפַנִּים"
@@ -806,7 +806,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:27",
-    "trans": "",
+    "trans": "메뚜기에게는 왕이 없으나, 그것이 모두 떼를 지어(호체츠) 나가고,",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -831,7 +831,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:28",
-    "trans": "",
+    "trans": "도마뱀(세마미트)은 손으로 붙잡을 수 있으나, 그것은 왕의 궁전들에 있다.",
     "words": [
       {
         "g": "שְׂמָמִית"
@@ -856,7 +856,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:29",
-    "trans": "",
+    "trans": "걸음이 좋은 것이 셋이요, 걸어가는 것이 좋은 것이 넷이니,",
     "words": [
       {
         "g": "שְׁלֹשָׁה"
@@ -884,7 +884,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:30",
-    "trans": "",
+    "trans": "짐승들 가운데 용사인 사자(라이쉬)는 어떤 것 앞에서도 돌아서지 않고,",
     "words": [
       {
         "g": "לַיִשׁ"
@@ -906,7 +906,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:31",
-    "trans": "",
+    "trans": "허리를 동인 것(자르지르 모트나임, 사냥개나 수탉)과 또는 숫염소와, 그와 함께 일어날 수 없는(알쿰) 왕이다.",
     "words": [
       {
         "g": "זַרְזִיר"
@@ -931,7 +931,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:32",
-    "trans": "",
+    "trans": "만일 네가 자기를 높여 미련하게 행하였거나, 만일 네가 꾀하였거든, 손을 입에 (두라).",
     "words": [
       {
         "g": "אִם־נָבַלְתָּ"
@@ -953,7 +953,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs30'] = [
   },
   {
     "ref": "잠언 30:33",
-    "trans": "",
+    "trans": "젖을 짜면 버터가 나오고, 코를 짜면 피가 나오며, 코들(분노)을 짜면 다툼이 나오기 때문이다.",
     "words": [
       {
         "g": "כִּי"

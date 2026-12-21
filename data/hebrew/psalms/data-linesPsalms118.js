@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   {
     "ref": "시편 118:1",
-    "trans": "",
+    "trans": "여호와께 감사하라, 그가 좋으시니, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "הוֹדוּ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:2",
-    "trans": "",
+    "trans": "이스라엘이 말하게 하라, \"그의 인애가 영원하다\"고.",
     "words": [
       {
         "g": "יֹאמַר־נָא"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:3",
-    "trans": "",
+    "trans": "아론의 집이 말하게 하라, \"그의 인애가 영원하다\"고.",
     "words": [
       {
         "g": "יֹאמְרוּ־נָא"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:4",
-    "trans": "",
+    "trans": "여호와를 경외하는 자들이 말하게 하라, \"그의 인애가 영원하다\"고.",
     "words": [
       {
         "g": "יֹאמְרוּ־נָא"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:5",
-    "trans": "",
+    "trans": "좁은 곳(메차르)에서 내가 야(야흐)를 불렀더니, 야께서 넓은 곳에서(밤메르하브) 나에게 대답하셨다.",
     "words": [
       {
         "g": "מִן־הַמֵּצַר"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:6",
-    "trans": "",
+    "trans": "여호와께서 나의 편이시니(리) 내가 두려워하지 않으리라. 사람(아담)이 나에게 무엇을 하겠느냐?",
     "words": [
       {
         "g": "יְהוָה"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:7",
-    "trans": "",
+    "trans": "여호와께서 나를 돕는 자들 가운데 나의 편이시니, 나는 나를 미워하는 자들 위에서 보리라.",
     "words": [
       {
         "g": "יְהוָה"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:8",
-    "trans": "",
+    "trans": "여호와께 피하는 것이 사람(아담)을 의지하는 것보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:9",
-    "trans": "",
+    "trans": "여호와께 피하는 것이 귀족들을 의지하는 것보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:10",
-    "trans": "",
+    "trans": "모든 민족들이 나를 둘렀으나, 여호와의 이름으로 참으로 내가 그들을 끊으리라(아밀람).",
     "words": [
       {
         "g": "כָּל־גּוֹיִם"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:11",
-    "trans": "",
+    "trans": "그들이 나를 둘렀고 또한 나를 둘렀으나, 여호와의 이름으로 참으로 내가 그들을 끊으리라.",
     "words": [
       {
         "g": "סַבּוּנִי"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:12",
-    "trans": "",
+    "trans": "그들이 벌들처럼 나를 둘렀으나 가시나무의 불처럼 꺼졌으니, 여호와의 이름으로 참으로 내가 그들을 끊으리라.",
     "words": [
       {
         "g": "סַבּוּנִי"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:13",
-    "trans": "",
+    "trans": "네가 나를 밀고 밀어(다호 데히타니) 넘어지게 하였으나, 여호와께서 나를 도우셨다.",
     "words": [
       {
         "g": "דַּחֹה"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:14",
-    "trans": "",
+    "trans": "나의 힘과 노래(오지 웨짐라트)는 야이시니, 그가 나에게 구원이 되셨다.",
     "words": [
       {
         "g": "עָזִּי"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:15",
-    "trans": "",
+    "trans": "환호와 구원의 소리가 의인들의 장막들에 있으니, 여호와의 오른손이 용맹을 행한다.",
     "words": [
       {
         "g": "קוֹל"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:16",
-    "trans": "",
+    "trans": "여호와의 오른손이 높이 들렸으니, 여호와의 오른손이 용맹을 행한다.",
     "words": [
       {
         "g": "יְמִין"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:17",
-    "trans": "",
+    "trans": "내가 죽지 않고 살리니, 야의 행하신 일들을 이야기하리라.",
     "words": [
       {
         "g": "לֹא"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:18",
-    "trans": "",
+    "trans": "야께서 나를 징계하고 징계하셨으나(얏소르 잇스라니), 죽음에는 나를 넘기지 않으셨다.",
     "words": [
       {
         "g": "יַסֹּר"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:19",
-    "trans": "",
+    "trans": "나에게 의의 문들(샤아레 체데크)을 열라. 내가 그것들로 들어가 야를 찬양하리라.",
     "words": [
       {
         "g": "פִּתְחוּ־לִי"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:20",
-    "trans": "",
+    "trans": "이것이 여호와의 문이니, 의인들이 그것으로 들어가리라.",
     "words": [
       {
         "g": "זֶה־הַשַּׁעַר"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:21",
-    "trans": "",
+    "trans": "내가 당신을 찬양하리니, 당신께서 나에게 대답하시고 나에게 구원이 되셨기 때문입니다.",
     "words": [
       {
         "g": "אוֹדְךָ"
@@ -525,7 +525,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:22",
-    "trans": "",
+    "trans": "집 짓는 자들이 버린 돌이 모퉁이의 머리(로쉬 핀나)가 되었다.",
     "words": [
       {
         "g": "אֶבֶן"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:23",
-    "trans": "",
+    "trans": "여호와에게서 이것이 되었으니, 그것이 우리의 눈에 놀랍다.",
     "words": [
       {
         "g": "מֵאֵת"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:24",
-    "trans": "",
+    "trans": "이것이 여호와께서 만드신 날이니, 우리가 그 안에서 기뻐하고 즐거워하자.",
     "words": [
       {
         "g": "זֶה־הַיּוֹם"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:25",
-    "trans": "",
+    "trans": "아, 여호와여, 이제 구원하소서(호쉬아 나)! 아, 여호와여, 이제 형통하게 하소서!",
     "words": [
       {
         "g": "אָנָּא"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:26",
-    "trans": "",
+    "trans": "여호와의 이름으로 오는 자는 송축받으리라. 우리가 여호와의 집에서 너희를 축복하였다.",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -662,7 +662,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:27",
-    "trans": "",
+    "trans": "여호와는 하나님(엘)이시니, 그가 우리에게 빛을 비추셨다(와야에르). 절기의 제물(하그)을 줄로 제단의 뿔들까지 묶으라.",
     "words": [
       {
         "g": "אֵל"
@@ -693,7 +693,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:28",
-    "trans": "",
+    "trans": "당신은 나의 하나님(엘리)이시니 내가 당신을 찬양하리이다. 나의 하나님이여, 내가 당신을 높이리이다.",
     "words": [
       {
         "g": "אֵלִי"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms118'] = [
   },
   {
     "ref": "시편 118:29",
-    "trans": "",
+    "trans": "여호와께 감사하라, 그가 좋으시니, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "הוֹדוּ"

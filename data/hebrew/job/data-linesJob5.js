@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   {
     "ref": "욥기 5:1",
-    "trans": "",
+    "trans": "\"이제 불러 보라. 너에게 대답할 자가 있느냐? 그리고 거룩한 자들 중의 누구에게로 네가 돌아서겠느냐?",
     "words": [
       {
         "g": "קְרָא־נָא"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:2",
-    "trans": "",
+    "trans": "분노가 어리석은 자(에윌)를 죽이고, 질투가 미련한 자를 죽이기 때문이다.",
     "words": [
       {
         "g": "כִּי־לֶאֱוִיל"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:3",
-    "trans": "",
+    "trans": "내가 어리석은 자가 뿌리내리는 것을 보았으나, 내가 갑자기 그의 거처를 저주하였다.",
     "words": [
       {
         "g": "אֲנִי־רָאִיתִי"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:4",
-    "trans": "",
+    "trans": "그의 아들들이 구원에서 멀고, 성문에서 짓밟혀도 건지는 자가 없다.",
     "words": [
       {
         "g": "יִרְחֲקוּ"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:5",
-    "trans": "",
+    "trans": "그의 수확을 굶주린 자가 먹고, 가시들 사이에서도 그것을 취하며, 목마른 자들이 그들의 재산을 헐떡이며 삼킨다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:6",
-    "trans": "",
+    "trans": "악(아웬)이 티끌에서 나오지 않고, 고난이 땅에서 돋아나지 않기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:7",
-    "trans": "",
+    "trans": "사람(아담)은 고난을 위하여 태어나니, 불꽃의 아들들(베네 레셰프)이 높이 나는 것과 같다.",
     "words": [
       {
         "g": "כִּי־אָדָם"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:8",
-    "trans": "",
+    "trans": "그러나 나라면 하나님(엘)께 구하고, 하나님(엘로힘)께 나의 일(디브라티)을 맡기리라,",
     "words": [
       {
         "g": "אוּלָם"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:9",
-    "trans": "",
+    "trans": "크고 헤아릴 수 없는 일들을, 셀 수 없는 놀라운 일들을 행하시는 이,",
     "words": [
       {
         "g": "עֹשֶׂה"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:10",
-    "trans": "",
+    "trans": "땅의 얼굴 위에 비를 주시고 들판의 얼굴 위에 물을 보내시는 이,",
     "words": [
       {
         "g": "הַנֹּתֵן"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:11",
-    "trans": "",
+    "trans": "낮은 자들을 높은 곳에 두시고, 애도하는 자들이 구원으로 높이 올리어지게 하시는 이,",
     "words": [
       {
         "g": "לָשׂוּם"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:12",
-    "trans": "",
+    "trans": "간교한 자들의 계획을 깨뜨리시어 그들의 손이 성공(투시야)을 이루지 못하게 하시는 이,",
     "words": [
       {
         "g": "מֵפֵר"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:13",
-    "trans": "",
+    "trans": "지혜로운 자들을 그들의 간교함으로 사로잡으시니, 꾀 많은 자들의 계획이 서두르다 (무너진다).",
     "words": [
       {
         "g": "לֹכֵד"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:14",
-    "trans": "",
+    "trans": "낮에 그들이 어둠을 만나고, 한낮에 밤처럼 더듬는다.",
     "words": [
       {
         "g": "יוֹמָם"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:15",
-    "trans": "",
+    "trans": "그리고 그가 칼에서, 그들의 입에서, 강한 자의 손에서 가난한 자를 구원하신다.",
     "words": [
       {
         "g": "וַיֹּשַׁע"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:16",
-    "trans": "",
+    "trans": "그리고 약한 자에게 소망이 있고, 불의(올라타)는 그의 입을 닫는다.",
     "words": [
       {
         "g": "וַתְּהִי"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:17",
-    "trans": "",
+    "trans": "보라, 하나님(엘로아흐)이 꾸짖으시는 사람(에노쉬)은 복이 있으니(아쉬레), 전능자(샤다이)의 징계를 거절하지 말라.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:18",
-    "trans": "",
+    "trans": "그가 아프게 하시고 싸매시며, 그가 치시고 그의 손들이 고치시기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -480,7 +480,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:19",
-    "trans": "",
+    "trans": "여섯 환난에서 그가 너를 건지시고, 일곱 (환난)에서도 악이 너에게 닿지 않으리라.",
     "words": [
       {
         "g": "בְּשֵׁשׁ"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:20",
-    "trans": "",
+    "trans": "기근에서 그가 너를 죽음에서 구속하시고(파드카), 전쟁에서 칼의 손에서 (구속하시리라).",
     "words": [
       {
         "g": "בְּרָעָב"
@@ -533,7 +533,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:21",
-    "trans": "",
+    "trans": "혀의 채찍에서 네가 숨겨지고, 멸망이 올 때에 네가 그것을 두려워하지 않으리라.",
     "words": [
       {
         "g": "בְּשׁוֹט"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:22",
-    "trans": "",
+    "trans": "멸망과 기근을 네가 비웃고, 땅의 짐승을 네가 두려워하지 않으리라.",
     "words": [
       {
         "g": "לְשֹׁד"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:23",
-    "trans": "",
+    "trans": "들의 돌들과 너의 언약이 있고, 들의 짐승이 너와 화목하게 되었기(호쉴마) 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -614,7 +614,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:24",
-    "trans": "",
+    "trans": "그리고 네가 너의 장막이 평안(샬롬)한 것을 알고, 네가 너의 우리를 살펴도 잃은 것이 없으리라.",
     "words": [
       {
         "g": "וְיָדַעְתָּ"
@@ -642,7 +642,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:25",
-    "trans": "",
+    "trans": "그리고 네가 너의 씨가 많고 너의 후손들이 땅의 풀과 같음을 알리라.",
     "words": [
       {
         "g": "וְיָדַעְתָּ"
@@ -667,7 +667,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:26",
-    "trans": "",
+    "trans": "곡식 단이 그 때에 올라가듯이, 네가 장수하여(베칼라흐) 무덤에 들어가리라.",
     "words": [
       {
         "g": "תָּבוֹא"
@@ -692,7 +692,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob5'] = [
   },
   {
     "ref": "욥기 5:27",
-    "trans": "",
+    "trans": "보라, 이것을 우리가 살펴보았으니 그러하다. 그것을 들으라, 그리고 너는 너를 위하여 알라.\"",
     "words": [
       {
         "g": "הִנֵּה־זֹאת"

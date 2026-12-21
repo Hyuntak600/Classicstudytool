@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   {
     "ref": "욥기 34:1",
-    "trans": "",
+    "trans": "그리고 엘리후가 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:2",
-    "trans": "",
+    "trans": "\"지혜로운 자들아, 나의 말들을 들으라. 그리고 아는 자들아, 나에게 귀 기울이라.",
     "words": [
       {
         "g": "שִׁמְעוּ"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:3",
-    "trans": "",
+    "trans": "귀가 말들을 분별하니(티브한), 입천장이 음식을 맛보듯이.",
     "words": [
       {
         "g": "כִּי־אֹזֶן"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:4",
-    "trans": "",
+    "trans": "공의(미쉬파트)를 우리가 우리를 위하여 택하자. 무엇이 좋은지 우리 사이에 알자.",
     "words": [
       {
         "g": "מִשְׁפָּט"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:5",
-    "trans": "",
+    "trans": "욥이 말하기를 '나는 의로우나 하나님(엘)이 나의 공의를 치우셨다.",
     "words": [
       {
         "g": "כִּי־אָמַר"
@@ -116,7 +116,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:6",
-    "trans": "",
+    "trans": "나의 공의에도 불구하고 내가 거짓말쟁이가 되고, 허물이 없는데도 나의 화살(상처, 힛치)이 낫지 않는다' 하였기 때문이다.",
     "words": [
       {
         "g": "עַל־מִשְׁפָּטִי"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:7",
-    "trans": "",
+    "trans": "어떤 사내(게베르)가 욥과 같아서, 조롱을 물처럼 마시겠느냐?",
     "words": [
       {
         "g": "מִי־גֶבֶר"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:8",
-    "trans": "",
+    "trans": "그리고 악(아웬)을 행하는 자들과 함께 다니고, 악인의 사람들과 함께 걷는구나.",
     "words": [
       {
         "g": "וְאָרַח"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:9",
-    "trans": "",
+    "trans": "그가 말하기를 '사내가 하나님(엘로힘)과 함께 기뻐하여도 유익이 없다' 하였기 때문이다.",
     "words": [
       {
         "g": "כִּי־אָמַר"
@@ -204,7 +204,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:10",
-    "trans": "",
+    "trans": "그러므로 마음(레바브)의 사람들아, 나에게 들으라. 하나님(엘)이 악하시다는 것은 결코 그렇지 않으며(할릴라), 전능자(샤다이)가 불의하시다는 것은 (결코 그렇지 않다).",
     "words": [
       {
         "g": "לָכֵן"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:11",
-    "trans": "",
+    "trans": "사람(아담)의 행위를 그가 그에게 갚으시고, 사람(이쉬)의 길대로 그가 그를 찾아내신다(얌치에누).",
     "words": [
       {
         "g": "כִּי"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:12",
-    "trans": "",
+    "trans": "참으로 하나님(엘)은 악을 행하지 않으시고, 전능자(샤다이)는 공의를 굽게 하지 않으신다.",
     "words": [
       {
         "g": "אַף־אָמְנָם"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:13",
-    "trans": "",
+    "trans": "누가 그에게 땅을 맡겼으며, 누가 온 세상(테벨)을 두었느냐?",
     "words": [
       {
         "g": "מִי־פָקַד"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:14",
-    "trans": "",
+    "trans": "만일 그가 그의 마음을 그에게 두시고, 그의 영(루아흐)과 그의 숨(니쉬마토)을 그에게로 거두시면,",
     "words": [
       {
         "g": "אִם־יָשִׂים"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:15",
-    "trans": "",
+    "trans": "모든 육체가 함께 숨을 거두고, 사람(아담)이 티끌로 돌아가리라.",
     "words": [
       {
         "g": "יִגְוַע"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:16",
-    "trans": "",
+    "trans": "그리고 만일 깨달음이 있거든 이것을 들으라. 나의 말들의 소리에 귀 기울이라.",
     "words": [
       {
         "g": "וְאִם־בִּינָה"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:17",
-    "trans": "",
+    "trans": "공의를 미워하는 자가 다스리겠느냐? 의롭고 강한 이(차디크 카비르)를 네가 악하다 하겠느냐?",
     "words": [
       {
         "g": "הַאַף"
@@ -425,7 +425,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:18",
-    "trans": "",
+    "trans": "왕에게 '쓸모없는 자(벨리야알)'라, 귀족들에게 '악한 자'라 말하겠느냐?",
     "words": [
       {
         "g": "הַאֲמֹר"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:19",
-    "trans": "",
+    "trans": "그는 지휘관들의 얼굴을 들어 주지 않으시고, 가난한 자 앞에서 부자를 더 알아주지 않으시니, 그들 모두가 그의 손들의 일이기 때문이다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:20",
-    "trans": "",
+    "trans": "순간에 그들이 죽고, 한밤중에 백성이 흔들려 지나가며, 강한 자들이 손 없이(사람의 손을 대지 않고) 치워진다.",
     "words": [
       {
         "g": "רֶגַע"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:21",
-    "trans": "",
+    "trans": "그의 눈이 사람(이쉬)의 길들 위에 있고, 그의 모든 걸음을 그가 보시기 때문이다.",
     "words": [
       {
         "g": "כִּי־עֵינָיו"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:22",
-    "trans": "",
+    "trans": "어둠도 없고 죽음의 그늘(찰마웨트)도 없으니, 악을 행하는 자들이 거기에 숨을 곳이 없다.",
     "words": [
       {
         "g": "אֵין־חֹשֶׁךְ"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:23",
-    "trans": "",
+    "trans": "그가 사람 위에 다시 (때를) 두지 않으시니, 하나님(엘)께로 재판에 나아가게 하려고.",
     "words": [
       {
         "g": "כִּי"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:24",
-    "trans": "",
+    "trans": "그가 강한 자들을 헤아릴 수 없이(로 헤케르) 부수시고, 다른 자들을 그들 대신 세우신다.",
     "words": [
       {
         "g": "יָרֹעַ"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:25",
-    "trans": "",
+    "trans": "그러므로 그가 그들의 행위들을 아시고, 밤에 뒤엎으시니 그들이 짓부수어진다.",
     "words": [
       {
         "g": "לָכֵן"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:26",
-    "trans": "",
+    "trans": "악인들의 자리에서 그가 보는 자들의 곳에서 그들을 치신다,",
     "words": [
       {
         "g": "תַּחַת־רְשָׁעִים"
@@ -671,7 +671,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:27",
-    "trans": "",
+    "trans": "그들이 그를 따르는 데서 돌아섰고, 그의 모든 길들을 살피지 않았기 때문에,",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -699,7 +699,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:28",
-    "trans": "",
+    "trans": "가난한 자의 부르짖음이 그에게 이르게 하였으니, 그가 고난받는 자들의 부르짖음을 들으신다.",
     "words": [
       {
         "g": "לְהָבִיא"
@@ -724,7 +724,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:29",
-    "trans": "",
+    "trans": "그리고 그가 잠잠하시면 누가 악하다 하겠으며, 얼굴을 숨기시면 누가 그를 보겠느냐? 민족 위에도 사람(아담) 위에도 함께,",
     "words": [
       {
         "g": "וְהוּא"
@@ -764,7 +764,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:30",
-    "trans": "",
+    "trans": "불경건한 사람(아담 하네프)이 다스리지 못하게 하시고, 백성의 올무들이 (되지 못하게 하신다).",
     "words": [
       {
         "g": "מִמְּלֹךְ"
@@ -786,7 +786,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:31",
-    "trans": "",
+    "trans": "누가 하나님(엘)께 말하기를 '내가 (벌을) 졌으니, 다시 해를 끼치지(에흐볼) 않겠습니다.",
     "words": [
       {
         "g": "כִּי־אֶל־אֵל"
@@ -808,7 +808,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:32",
-    "trans": "",
+    "trans": "내가 보지 못하는 것을 당신께서 나에게 가르치소서. 만일 내가 불의(아웰)를 행하였으면 다시 하지 않겠습니다' 하였느냐?",
     "words": [
       {
         "g": "בִּלְעֲדֵי"
@@ -839,7 +839,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:33",
-    "trans": "",
+    "trans": "너에게서 (그 갚음이) 그가 갚으시겠느냐, 네가 거절하였으니? 네가 택할 것이요 내가 아니니, 네가 아는 것을 말하라.",
     "words": [
       {
         "g": "הַמֵעִמְּךָ"
@@ -870,7 +870,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:34",
-    "trans": "",
+    "trans": "마음의 사람들이 나에게 말하리니, 나에게 듣는 지혜로운 사내(게베르)가 (말하리라).",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -901,7 +901,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:35",
-    "trans": "",
+    "trans": "'욥은 지식 없이 말하고, 그의 말들은 통찰(하스킬) 없이 (말한다).'",
     "words": [
       {
         "g": "אִיּוֹב"
@@ -926,7 +926,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:36",
-    "trans": "",
+    "trans": "나의 아버지여(아비), 욥이 끝까지 시험받기를! 악(아웬)의 사람들처럼 대답하였기 때문이다.",
     "words": [
       {
         "g": "אָבִי"
@@ -951,7 +951,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob34'] = [
   },
   {
     "ref": "욥기 34:37",
-    "trans": "",
+    "trans": "그가 그의 죄 위에 거역(페샤)을 더하고, 우리 가운데서 손뼉을 치며, 하나님(엘)을 향하여 그의 말들을 많게 하기 때문이다.\"",
     "words": [
       {
         "g": "כִּי"

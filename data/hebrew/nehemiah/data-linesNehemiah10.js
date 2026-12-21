@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   {
     "ref": "느헤미야 10:1",
-    "trans": "",
+    "trans": "그리고 이 모든 것 때문에 우리가 확실한 언약(아마나)을 맺어 쓰고, 봉인된 것 위에 우리의 지휘관들과 우리의 레위인들과 우리의 제사장들이 (이름을 둔다)",
     "words": [
       {
         "g": "וּבְכָל־זֹאת"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:2",
-    "trans": "",
+    "trans": "그리고 봉인된 것들 위에 있는 자들은 하가랴의 아들 총독 느헤미야와 시드기야,",
     "words": [
       {
         "g": "וְעַל"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:3",
-    "trans": "",
+    "trans": "스라야, 아사랴, 예레미야,",
     "words": [
       {
         "g": "שְׂרָיָה"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:4",
-    "trans": "",
+    "trans": "바스훌, 아마랴, 말기야,",
     "words": [
       {
         "g": "פַּשְׁחוּר"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:5",
-    "trans": "",
+    "trans": "핫두스, 스바냐, 말룩,",
     "words": [
       {
         "g": "חַטּוּשׁ"
@@ -113,7 +113,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:6",
-    "trans": "",
+    "trans": "하림, 므레못, 오바댜,",
     "words": [
       {
         "g": "חָרִם"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:7",
-    "trans": "",
+    "trans": "다니엘, 긴느돈, 바룩,",
     "words": [
       {
         "g": "דָּנִיֵּאל"
@@ -145,7 +145,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:8",
-    "trans": "",
+    "trans": "므술람, 아비야, 미야민,",
     "words": [
       {
         "g": "מְשֻׁלָּם"
@@ -161,7 +161,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:9",
-    "trans": "",
+    "trans": "마아시야, 빌개, 스마야였다. 이들이 제사장들이었다",
     "words": [
       {
         "g": "מַעַזְיָה"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:10",
-    "trans": "",
+    "trans": "그리고 레위인들은 아사냐의 아들 예수아, 헤나닷의 자손들 중의 빈누이, 갓미엘,",
     "words": [
       {
         "g": "וְהַלְוִיִּם"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:11",
-    "trans": "",
+    "trans": "그리고 그들의 형제들 스바냐, 호디야, 그리다, 블라야, 하난,",
     "words": [
       {
         "g": "וַאֲחֵיהֶם"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:12",
-    "trans": "",
+    "trans": "미가, 르홉, 하사뱌,",
     "words": [
       {
         "g": "מִיכָא"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:13",
-    "trans": "",
+    "trans": "삭굴, 세레뱌, 스바냐,",
     "words": [
       {
         "g": "זַכּוּר"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:14",
-    "trans": "",
+    "trans": "호디야, 바니, 브니누였다",
     "words": [
       {
         "g": "הוֹדִיָּה"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:15",
-    "trans": "",
+    "trans": "백성의 우두머리들은 바로스, 바핫모압, 엘람, 삿두, 바니,",
     "words": [
       {
         "g": "רָאשֵׁי"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:16",
-    "trans": "",
+    "trans": "분니, 아스갓, 베배,",
     "words": [
       {
         "g": "בֻּנִּי"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:17",
-    "trans": "",
+    "trans": "아도니야, 비그왜, 아딘,",
     "words": [
       {
         "g": "אֲדֹנִיָּה"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:18",
-    "trans": "",
+    "trans": "아델, 히스기야, 앗술,",
     "words": [
       {
         "g": "אָטֵר"
@@ -363,7 +363,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:19",
-    "trans": "",
+    "trans": "호디야, 하숨, 베새,",
     "words": [
       {
         "g": "הוֹדִיָּה"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:20",
-    "trans": "",
+    "trans": "하립, 아나돗, 노배,",
     "words": [
       {
         "g": "חָרִיף"
@@ -395,7 +395,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:21",
-    "trans": "",
+    "trans": "막비아스, 므술람, 헤실,",
     "words": [
       {
         "g": "מַגְפִּיעָשׁ"
@@ -411,7 +411,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:22",
-    "trans": "",
+    "trans": "므세사벨, 사독, 얏두아,",
     "words": [
       {
         "g": "מְשֵׁיזַבְאֵל"
@@ -427,7 +427,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:23",
-    "trans": "",
+    "trans": "블라댜, 하난, 아나야,",
     "words": [
       {
         "g": "פְּלַטְיָה"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:24",
-    "trans": "",
+    "trans": "호세아, 하나냐, 핫숩,",
     "words": [
       {
         "g": "הוֹשֵׁעַ"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:25",
-    "trans": "",
+    "trans": "할르헤스, 빌하, 소벡,",
     "words": [
       {
         "g": "הַלּוֹחֵשׁ"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:26",
-    "trans": "",
+    "trans": "르훔, 하삽나, 마아세야,",
     "words": [
       {
         "g": "רְחוּם"
@@ -491,7 +491,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:27",
-    "trans": "",
+    "trans": "그리고 아히야, 하난, 아난,",
     "words": [
       {
         "g": "וַאֲחִיָּה"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:28",
-    "trans": "",
+    "trans": "말룩, 하림, 바아나였다",
     "words": [
       {
         "g": "מַלּוּךְ"
@@ -523,7 +523,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:29",
-    "trans": "",
+    "trans": "그리고 백성의 나머지, 제사장들과 레위인들과 문지기들과 노래하는 자들과 느디님 사람들과 그 땅들의 백성들에게서 하나님의 토라로 구별된 모든 자와, 그들의 아내들과 그들의 아들들과 그들의 딸들, 아는 자와 깨닫는 자 모두가",
     "words": [
       {
         "g": "וּשְׁאָר"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:30",
-    "trans": "",
+    "trans": "그들의 형제들, 그들의 귀족들에게 붙어서(마하지킴), 저주와 맹세에 들어가니(바임 베알라 우비슈부아), 하나님의 종 모세의 손으로 주신 하나님의 토라로 걷고, 여호와 우리 주의 모든 계명들과 그의 규례들과 그의 법령들을 지켜 행하기로 하였다",
     "words": [
       {
         "g": "מַחֲזִיקִים"
@@ -654,7 +654,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:31",
-    "trans": "",
+    "trans": "그리고 우리의 딸들을 그 땅의 백성들에게 주지 않고, 그들의 딸들을 우리의 아들들을 위하여 취하지 않기로 하였다",
     "words": [
       {
         "g": "וַאֲשֶׁר"
@@ -688,7 +688,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:32",
-    "trans": "",
+    "trans": "그리고 그 땅의 백성들이 물건들(막카호트)과 모든 곡식을 안식일에 팔려고 가져오면, 우리가 안식일과 거룩한 날에 그들에게서 사지 않기로 하였다. 그리고 우리가 일곱째 해와 모든 손의 빚(맛샤 콜 야드)을 내버려 두기로 하였다",
     "words": [
       {
         "g": "וְעַמֵּי"
@@ -749,7 +749,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:33",
-    "trans": "",
+    "trans": "그리고 우리가 우리 위에 계명들을 세워, 우리 하나님의 집의 섬기는 일을 위하여 해마다 세겔의 삼분의 일을 우리 위에 지우기로 하였다",
     "words": [
       {
         "g": "וְהֶעֱמַדְנוּ"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:34",
-    "trans": "",
+    "trans": "진설병과 항상 드리는 소제와 항상 드리는 번제, 안식일들과 초하루들과 정한 절기들과 거룩한 것들과, 이스라엘을 위하여 속죄할 속죄제들과, 우리 하나님의 집의 모든 일을 위하여였다",
     "words": [
       {
         "g": "לְלֶחֶם"
@@ -844,7 +844,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:35",
-    "trans": "",
+    "trans": "그리고 우리가 제사장들과 레위인들과 백성 중에서 나무의 예물(쿠르반 하에침)에 대하여 제비를 던져, 해마다 정한 때에 우리 조상들의 집에 따라 우리 하나님의 집으로 가져와서, 토라에 기록된 대로 여호와 우리 하나님의 제단 위에 태우게 하였다",
     "words": [
       {
         "g": "וְהַגּוֹרָלוֹת"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:36",
-    "trans": "",
+    "trans": "그리고 우리 땅의 첫 열매(비쿠레)와 모든 나무의 모든 열매의 첫 열매를 해마다 여호와의 집으로 가져오기로 하였다",
     "words": [
       {
         "g": "וּלְהָבִיא"
@@ -951,7 +951,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:37",
-    "trans": "",
+    "trans": "그리고 토라에 기록된 대로 우리 아들들의 처음 난 것과 우리 짐승의 (처음 난 것), 우리 소와 우리 양의 처음 난 것들을 우리 하나님의 집으로, 우리 하나님의 집에서 섬기는 제사장들에게 가져오기로 하였다",
     "words": [
       {
         "g": "וְאֶת־בְּכֹרוֹת"
@@ -1003,7 +1003,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:38",
-    "trans": "",
+    "trans": "그리고 우리 반죽의 처음 것(레쉬트 아리소테누)과 우리의 예물들과 모든 나무의 열매와 새 포도주와 기름을 제사장들에게, 우리 하나님의 집의 방들로 가져오고, 우리 땅의 십일조를 레위인들에게 (가져오기로 하였다). 그리고 그들, 레위인들이 우리의 모든 농사하는 성읍들(아레 아보다테누)에서 십일조를 받는 자들이다",
     "words": [
       {
         "g": "וְאֶת־רֵאשִׁית"
@@ -1070,7 +1070,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:39",
-    "trans": "",
+    "trans": "그리고 레위인들이 십일조를 받을 때에 아론의 아들 제사장이 레위인들과 함께 있을 것이다. 그리고 레위인들이 십일조의 십일조를 우리 하나님의 집으로, 방들로, 보물 창고의 집으로 올려 가져갈 것이다",
     "words": [
       {
         "g": "וְהָיָה"
@@ -1122,7 +1122,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah10'] = [
   },
   {
     "ref": "느헤미야 10:40",
-    "trans": "",
+    "trans": "이스라엘의 자손들과 레위의 자손들이 곡식과 새 포도주와 기름의 예물을 방들로 가져올 것이니, 거기에 성소의 기구들과 섬기는 제사장들과 문지기들과 노래하는 자들이 있기 때문이다. 그리고 우리가 우리 하나님의 집을 버리지 않으리라",
     "words": [
       {
         "g": "כִּי"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   {
     "ref": "잠언 21:1",
-    "trans": "",
+    "trans": "왕의 마음은 여호와의 손에 있는 물의 시내들 같으니, 그가 원하시는 모든 곳으로 그것을 기울이신다.",
     "words": [
       {
         "g": "פַּלְגֵי־מַיִם"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:2",
-    "trans": "",
+    "trans": "사람의 모든 길은 그의 눈에 곧으나, 마음들을 저울질하시는 이는 여호와이시다.",
     "words": [
       {
         "g": "כָּל־דֶּרֶךְ־אִישׁ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:3",
-    "trans": "",
+    "trans": "의와 공의를 행하는 것이 여호와께는 제사보다 택할 만하다.",
     "words": [
       {
         "g": "עֲשֹׂה"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:4",
-    "trans": "",
+    "trans": "높은 눈들과 넓은 마음, 악인들의 등불(니르)은 죄이다.",
     "words": [
       {
         "g": "רוּם־עֵינַיִם"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:5",
-    "trans": "",
+    "trans": "부지런한 자의 계획들은 넉넉함(모타르)으로만 (가나), 서두르는 모든 자는 궁핍으로만 (간다).",
     "words": [
       {
         "g": "מַחְשְׁבוֹת"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:6",
-    "trans": "",
+    "trans": "거짓의 혀로 보물들을 얻는 것은, 죽음을 구하는 자들의 쫓겨나는 입김(헤벨 닛다프)이다.",
     "words": [
       {
         "g": "פֹּעַל"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:7",
-    "trans": "",
+    "trans": "악인들의 폭력(쇼드)이 그들을 끌어가니(예고렘), 그들이 공의를 행하기를 거절하였기 때문이다.",
     "words": [
       {
         "g": "שֹׁד־רְשָׁעִים"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:8",
-    "trans": "",
+    "trans": "짐 진 사람(바자르)의 길은 굽으나(하프카프크), 깨끗한 자의 행위는 곧다.",
     "words": [
       {
         "g": "הֲפַכְפַּךְ"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:9",
-    "trans": "",
+    "trans": "지붕의 모퉁이에 거하는 것이, 다투는 여자와 함께 넓은 집(베트 하베르)에 (거하는 것)보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:10",
-    "trans": "",
+    "trans": "악인의 영혼은 악을 바라니, 그의 이웃이 그의 눈에 은혜를 얻지 못한다.",
     "words": [
       {
         "g": "נֶפֶשׁ"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:11",
-    "trans": "",
+    "trans": "비웃는 자가 벌을 받을 때에 어리석은 자가 지혜롭게 되고, 지혜로운 자를 가르칠 때에 그가 지식을 받는다.",
     "words": [
       {
         "g": "בַּעְנָשׁ־לֵץ"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:12",
-    "trans": "",
+    "trans": "의로우신 이(차디크)는 악인의 집을 통찰하시니, 악인들을 악으로 뒤엎으신다.",
     "words": [
       {
         "g": "מַשְׂכִּיל"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:13",
-    "trans": "",
+    "trans": "가난한 자의 부르짖음에 그의 귀를 막는 자, 그도 부르짖으나 대답을 받지 못하리라.",
     "words": [
       {
         "g": "אֹטֵם"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:14",
-    "trans": "",
+    "trans": "은밀한 선물(맛탄 밧세테르)은 코(분노)를 누그러뜨리고(이크페), 품 속의 뇌물은 강한 분노를 (누그러뜨린다).",
     "words": [
       {
         "g": "מַתָּן"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:15",
-    "trans": "",
+    "trans": "공의를 행하는 것은 의인에게 기쁨이나, 악(아웬)을 행하는 자들에게는 멸망이다.",
     "words": [
       {
         "g": "שִׂמְחָה"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:16",
-    "trans": "",
+    "trans": "통찰의 길에서 헤매는 사람은 그늘들(레파임)의 회중 가운데서 쉬리라(야누아흐).",
     "words": [
       {
         "g": "אָדָם"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:17",
-    "trans": "",
+    "trans": "기쁨을 사랑하는 사람은 궁핍한 사람이 되고, 포도주와 기름을 사랑하는 자는 부유하게 되지 못하리라.",
     "words": [
       {
         "g": "אִישׁ"
@@ -449,7 +449,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:18",
-    "trans": "",
+    "trans": "악인은 의인을 위한 몸값(코페르)이요, 배신하는 자는 곧은 자들 대신이다.",
     "words": [
       {
         "g": "כֹּפֶר"
@@ -474,7 +474,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:19",
-    "trans": "",
+    "trans": "광야의 땅에 거하는 것이, 다투고 분노하는 여자와 함께 (거하는 것)보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -499,7 +499,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:20",
-    "trans": "",
+    "trans": "탐스러운 보물과 기름이 지혜로운 자의 거처에 있으나, 미련한 사람(케실 아담)은 그것을 삼킨다.",
     "words": [
       {
         "g": "אוֹצָר"
@@ -530,7 +530,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:21",
-    "trans": "",
+    "trans": "의와 인애를 쫓는 자는 생명과 의와 영광을 찾으리라.",
     "words": [
       {
         "g": "רֹדֵף"
@@ -558,7 +558,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:22",
-    "trans": "",
+    "trans": "지혜로운 자는 용사들의 성읍에 올라가, 그것의 의지하는 요새(오즈 미브테하)를 무너뜨린다.",
     "words": [
       {
         "g": "עִיר"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:23",
-    "trans": "",
+    "trans": "그의 입과 그의 혀를 지키는 자는 고난에서 그의 영혼을 지킨다.",
     "words": [
       {
         "g": "שֹׁמֵר"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:24",
-    "trans": "",
+    "trans": "교만하고 거만한 자(제드 야히르), 그의 이름은 비웃는 자이니, 교만의 넘침(에브라트 자돈)으로 행한다.",
     "words": [
       {
         "g": "זֵד"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:25",
-    "trans": "",
+    "trans": "게으른 자의 욕망(타아와트)이 그를 죽이니, 그의 손이 일하기를 거절하였기 때문이다.",
     "words": [
       {
         "g": "תַּאֲוַת"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:26",
-    "trans": "",
+    "trans": "온종일 그는 욕망을 품고 욕망하나(히트아와 타아와), 의인은 주고 아끼지 않는다.",
     "words": [
       {
         "g": "כָּל־הַיּוֹם"
@@ -692,7 +692,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:27",
-    "trans": "",
+    "trans": "악인들의 제사는 싫어하시는 것이거든, 하물며 계략(짐마)으로 그것을 가져오는 것이랴.",
     "words": [
       {
         "g": "זֶבַח"
@@ -717,7 +717,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:28",
-    "trans": "",
+    "trans": "거짓 증인은 망하나, 듣는 사람은 영원히(라네차흐) 말하리라.",
     "words": [
       {
         "g": "עֵד־כְּזָבִים"
@@ -742,7 +742,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:29",
-    "trans": "",
+    "trans": "악한 사람은 그의 얼굴을 굳게 하나(헤에즈), 곧은 자, 그는 그의 길을 굳게 세운다(케레: 살핀다).",
     "words": [
       {
         "g": "הֵעֵז"
@@ -773,7 +773,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:30",
-    "trans": "",
+    "trans": "여호와와 맞설 지혜도 없고, 명철도 없고, 모략도 없다.",
     "words": [
       {
         "g": "אֵין"
@@ -804,7 +804,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs21'] = [
   },
   {
     "ref": "잠언 21:31",
-    "trans": "",
+    "trans": "말은 전쟁의 날을 위하여 준비되나, 구원(테슈아)은 여호와께 있다.",
     "words": [
       {
         "g": "סוּס"

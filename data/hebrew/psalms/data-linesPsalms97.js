@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   {
     "ref": "시편 97:1",
-    "trans": "",
+    "trans": "여호와께서 왕이 되셨으니, 땅이 즐거워하고 많은 섬들이 기뻐하라.",
     "words": [
       {
         "g": "יְהוָה"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:2",
-    "trans": "",
+    "trans": "구름과 짙은 어둠(아라펠)이 그의 둘레에 있고, 의와 공의가 그의 보좌의 기초(메콘)이다.",
     "words": [
       {
         "g": "עָנָן"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:3",
-    "trans": "",
+    "trans": "불이 그의 앞에서 가며, 그의 둘레에 있는 그의 대적들을 태운다.",
     "words": [
       {
         "g": "אֵשׁ"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:4",
-    "trans": "",
+    "trans": "그의 번개들이 세상(테벨)을 비추니, 땅이 보고 떨었다(타헬).",
     "words": [
       {
         "g": "הֵאִירוּ"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:5",
-    "trans": "",
+    "trans": "산들이 여호와 앞에서, 온 땅의 주(아돈) 앞에서 밀랍처럼 녹았다.",
     "words": [
       {
         "g": "הָרִים"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:6",
-    "trans": "",
+    "trans": "하늘이 그의 의를 알리고, 모든 백성들이 그의 영광을 보았다.",
     "words": [
       {
         "g": "הִגִּידוּ"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:7",
-    "trans": "",
+    "trans": "새긴 우상(페셀)을 섬기는 모든 자들, 헛것들(엘릴림)을 자랑하는 자들이 부끄러워하리라. 모든 신들아, 그에게 엎드리라.",
     "words": [
       {
         "g": "יֵבֹשׁוּ"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:8",
-    "trans": "",
+    "trans": "시온이 듣고 기뻐하였고, 유다의 딸들이 즐거워하였으니, 당신의 판결들 때문입니다, 여호와여.",
     "words": [
       {
         "g": "שָׁמְעָה"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:9",
-    "trans": "",
+    "trans": "당신, 여호와여, 온 땅 위에 지극히 높으신 이(엘욘)시니, 모든 신들 위에 크게 높아지셨기 때문입니다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:10",
-    "trans": "",
+    "trans": "여호와를 사랑하는 자들아, 악을 미워하라. 그가 그의 경건한 자들(하시다우)의 영혼들을 지키시니, 악인들의 손에서 그들을 건지신다.",
     "words": [
       {
         "g": "אֹהֲבֵי"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:11",
-    "trans": "",
+    "trans": "빛이 의인을 위하여 뿌려졌고(자루아), 마음이 곧은 자들을 위하여 기쁨이 (뿌려졌다).",
     "words": [
       {
         "g": "אוֹר"
@@ -314,7 +314,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms97'] = [
   },
   {
     "ref": "시편 97:12",
-    "trans": "",
+    "trans": "의인들아, 여호와 안에서 기뻐하고, 그의 거룩함의 기억(제케르)을 찬양하라.",
     "words": [
       {
         "g": "שִׂמְחוּ"

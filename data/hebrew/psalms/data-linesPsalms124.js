@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms124'] = [
   {
     "ref": "시편 124:1",
-    "trans": "",
+    "trans": "올라감의 노래, 다윗의 것. 만일 여호와께서 우리의 편이 아니셨다면(룰레), 이제 이스라엘이 말하라,",
     "words": [
       {
         "g": "שִׁיר"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms124'] = [
   },
   {
     "ref": "시편 124:2",
-    "trans": "",
+    "trans": "만일 여호와께서 우리의 편이 아니셨다면, 사람(아담)이 우리를 거슬러 일어났을 때에,",
     "words": [
       {
         "g": "לוּלֵי"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms124'] = [
   },
   {
     "ref": "시편 124:3",
-    "trans": "",
+    "trans": "그때에 그들이 우리를 산 채로 삼켰으리라, 그들의 코(진노)가 우리를 향하여 불타올랐을 때에.",
     "words": [
       {
         "g": "אֲזַי"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms124'] = [
   },
   {
     "ref": "시편 124:4",
-    "trans": "",
+    "trans": "그때에 물이 우리를 휩쓸었으리라. 시내가 우리의 영혼 위로 지나갔으리라.",
     "words": [
       {
         "g": "אֲזַי"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms124'] = [
   },
   {
     "ref": "시편 124:5",
-    "trans": "",
+    "trans": "그때에 넘치는 물(함마임 하제도님)이 우리의 영혼 위로 지나갔으리라.",
     "words": [
       {
         "g": "אֲזַי"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms124'] = [
   },
   {
     "ref": "시편 124:6",
-    "trans": "",
+    "trans": "여호와께서 송축받으시기를, 그가 우리를 그들의 이에 먹이(테레프)로 주지 않으셨다.",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms124'] = [
   },
   {
     "ref": "시편 124:7",
-    "trans": "",
+    "trans": "우리의 영혼은 사냥꾼들의 올무에서 새처럼 벗어났으니, 올무는 깨어졌고 우리는 벗어났다.",
     "words": [
       {
         "g": "נַפְשֵׁנוּ"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms124'] = [
   },
   {
     "ref": "시편 124:8",
-    "trans": "",
+    "trans": "우리의 도움은 하늘과 땅을 만드신 여호와의 이름에 있다.",
     "words": [
       {
         "g": "עֶזְרֵנוּ"

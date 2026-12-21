@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   {
     "ref": "역대상 6:1",
-    "trans": "",
+    "trans": "레위의 아들들은 게르솜, 그핫과 므라리였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:2",
-    "trans": "",
+    "trans": "그리고 이것들은 게르솜의 아들들의 이름들이다. 립니와 시므이였다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:3",
-    "trans": "",
+    "trans": "그리고 그핫의 아들들은 아므람과 이스할과 헤브론과 웃시엘이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:4",
-    "trans": "",
+    "trans": "므라리의 아들들은 말리와 무시였다. 그리고 이들은 그들의 조상들에 따른 레위의 족속들이다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:5",
-    "trans": "",
+    "trans": "게르솜에게서는 그의 아들 립니, 그의 아들 야핫, 그의 아들 심마,",
     "words": [
       {
         "g": "לְגֵרְשׁוֹם"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:6",
-    "trans": "",
+    "trans": "그의 아들 요아, 그의 아들 잇도, 그의 아들 세라, 그의 아들 여아드래였다",
     "words": [
       {
         "g": "יוֹאָח"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:7",
-    "trans": "",
+    "trans": "그핫의 아들들은 그의 아들 암미나답, 그의 아들 고라, 그의 아들 앗실,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:8",
-    "trans": "",
+    "trans": "그의 아들 엘가나, 그의 아들 에비아삽, 그의 아들 앗실,",
     "words": [
       {
         "g": "אֶלְקָנָה"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:9",
-    "trans": "",
+    "trans": "그의 아들 다핫, 그의 아들 우리엘, 그의 아들 웃시야, 그의 아들 사울이었다",
     "words": [
       {
         "g": "תַּחַת"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:10",
-    "trans": "",
+    "trans": "그리고 엘가나의 아들들은 아마새와 아히못이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:11",
-    "trans": "",
+    "trans": "엘가나, 엘가나의 아들들은 그의 아들 소배, 그의 아들 나핫,",
     "words": [
       {
         "g": "אֶלְקָנָה"
@@ -296,7 +296,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:12",
-    "trans": "",
+    "trans": "그의 아들 엘리압, 그의 아들 여로함, 그의 아들 엘가나였다",
     "words": [
       {
         "g": "אֱלִיאָב"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:13",
-    "trans": "",
+    "trans": "그리고 사무엘의 아들들은 맏아들 (요엘)과 둘째 아비야였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:14",
-    "trans": "",
+    "trans": "므라리의 아들들은 말리, 그의 아들 립니, 그의 아들 시므이, 그의 아들 웃사,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:15",
-    "trans": "",
+    "trans": "그의 아들 시므아, 그의 아들 학기야, 그의 아들 아사야였다",
     "words": [
       {
         "g": "שִׁמְעָא"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:16",
-    "trans": "",
+    "trans": "그리고 이들은 궤가 안식한 후에(미므노아흐 하아론) 다윗이 여호와의 집에서 노래하는 일 위에 세운 자들이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -436,7 +436,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:17",
-    "trans": "",
+    "trans": "그리고 그들이 솔로몬이 예루살렘에 여호와의 집을 지을 때까지 회막의 장막 앞에서 노래로 섬기고 있었다. 그리고 그들이 그들의 규례대로 그들의 직무(아보다탐)에 섰다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -485,7 +485,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:18",
-    "trans": "",
+    "trans": "그리고 이들이 선 자들과 그들의 아들들이다. 그핫 사람의 아들들 중에서 노래하는 자 헤만, 요엘의 아들, 사무엘의 아들,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -519,7 +519,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:19",
-    "trans": "",
+    "trans": "엘가나의 아들, 여로함의 아들, 엘리엘의 아들, 도아의 아들,",
     "words": [
       {
         "g": "בֶּן־אֶלְקָנָה"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:20",
-    "trans": "",
+    "trans": "숩의 아들, 엘가나의 아들, 마핫의 아들, 아마새의 아들,",
     "words": [
       {
         "g": "בֶּן־ציף"
@@ -557,7 +557,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:21",
-    "trans": "",
+    "trans": "엘가나의 아들, 요엘의 아들, 아사랴의 아들, 스바냐의 아들,",
     "words": [
       {
         "g": "בֶּן־אֶלְקָנָה"
@@ -576,7 +576,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:22",
-    "trans": "",
+    "trans": "다핫의 아들, 앗실의 아들, 에비아삽의 아들, 고라의 아들,",
     "words": [
       {
         "g": "בֶּן־תַּחַת"
@@ -595,7 +595,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:23",
-    "trans": "",
+    "trans": "이스할의 아들, 그핫의 아들, 레위의 아들, 이스라엘의 아들이었다",
     "words": [
       {
         "g": "בֶּן־יִצְהָר"
@@ -614,7 +614,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:24",
-    "trans": "",
+    "trans": "그리고 그의 형제 아삽은 그의 오른쪽에 섰으니, 아삽은 베레갸의 아들, 시므아의 아들,",
     "words": [
       {
         "g": "וְאָחִיו"
@@ -642,7 +642,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:25",
-    "trans": "",
+    "trans": "미가엘의 아들, 바아세야의 아들, 말기야의 아들,",
     "words": [
       {
         "g": "בֶּן־מִיכָאֵל"
@@ -658,7 +658,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:26",
-    "trans": "",
+    "trans": "에드니의 아들, 세라의 아들, 아다야의 아들,",
     "words": [
       {
         "g": "בֶּן־אֶתְנִי"
@@ -674,7 +674,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:27",
-    "trans": "",
+    "trans": "에단의 아들, 심마의 아들, 시므이의 아들,",
     "words": [
       {
         "g": "בֶּן־אֵיתָן"
@@ -690,7 +690,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:28",
-    "trans": "",
+    "trans": "야핫의 아들, 게르솜의 아들, 레위의 아들이었다",
     "words": [
       {
         "g": "בֶּן־יַחַת"
@@ -706,7 +706,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:29",
-    "trans": "",
+    "trans": "그리고 그들의 형제들, 므라리의 아들들은 왼쪽에 (섰으니), 에단은 기시의 아들, 압디의 아들, 말룩의 아들,",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -737,7 +737,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:30",
-    "trans": "",
+    "trans": "하사뱌의 아들, 아마시야의 아들, 힐기야의 아들,",
     "words": [
       {
         "g": "בֶּן־חֲשַׁבְיָה"
@@ -753,7 +753,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:31",
-    "trans": "",
+    "trans": "암시의 아들, 바니의 아들, 세멜의 아들,",
     "words": [
       {
         "g": "בֶּן־אַמְצִי"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:32",
-    "trans": "",
+    "trans": "말리의 아들, 무시의 아들, 므라리의 아들, 레위의 아들이었다",
     "words": [
       {
         "g": "בֶּן־מַחְלִי"
@@ -788,7 +788,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:33",
-    "trans": "",
+    "trans": "그리고 그들의 형제들, 레위인들은 하나님의 집의 장막의 모든 직무에 주어졌다(네투님)",
     "words": [
       {
         "g": "וַאֲחֵיהֶם"
@@ -816,7 +816,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:34",
-    "trans": "",
+    "trans": "그리고 아론과 그의 아들들은 번제의 제단 위와 분향의 제단 위에 태워 드리고(마크티림), 지성소의 모든 일과 이스라엘을 위하여 속죄하는 일(레카페르)에 (섰으니), 하나님의 종 모세가 명령한 모든 대로였다",
     "words": [
       {
         "g": "וְאַהֲרֹן"
@@ -880,7 +880,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:35",
-    "trans": "",
+    "trans": "그리고 이들이 아론의 아들들이다. 그의 아들 엘르아살, 그의 아들 비느하스, 그의 아들 아비수아,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:36",
-    "trans": "",
+    "trans": "그의 아들 북기, 그의 아들 웃시, 그의 아들 스라히야,",
     "words": [
       {
         "g": "בֻּקִּי"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:37",
-    "trans": "",
+    "trans": "그의 아들 므라욧, 그의 아들 아마랴, 그의 아들 아히둡,",
     "words": [
       {
         "g": "מְרָיוֹת"
@@ -964,7 +964,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:38",
-    "trans": "",
+    "trans": "그의 아들 사독, 그의 아들 아히마아스였다",
     "words": [
       {
         "g": "צָדוֹק"
@@ -983,7 +983,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:39",
-    "trans": "",
+    "trans": "그리고 이것들은 그들의 경계 안에 있는 그들의 진영들(티로탐)에 따른 그들의 거주지들이다. 그핫 사람의 족속의 아론의 아들들에게, 그들에게 그 제비가 (나왔기) 때문이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1026,7 +1026,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:40",
-    "trans": "",
+    "trans": "그리고 그들이 그들에게 유다 땅에 있는 헤브론과 그것 둘레의 그것의 목초지들(미그레셰하)을 주었다",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -1054,7 +1054,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:41",
-    "trans": "",
+    "trans": "그리고 성읍의 밭과 그것의 마을들은 그들이 여분네의 아들 갈렙에게 주었다",
     "words": [
       {
         "g": "וְאֶת־שְׂדֵה"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:42",
-    "trans": "",
+    "trans": "그리고 아론의 아들들에게 그들이 도피성들(아레 함미클라트), 헤브론과 립나와 그것의 목초지들과 얏딜과 에스드모아와 그것의 목초지들과",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -1119,7 +1119,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:43",
-    "trans": "",
+    "trans": "그리고 힐렌과 그것의 목초지들과 드빌과 그것의 목초지들과",
     "words": [
       {
         "g": "וְאֶת־חִילֵז"
@@ -1138,7 +1138,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:44",
-    "trans": "",
+    "trans": "그리고 아산과 그것의 목초지들과 벧세메스와 그것의 목초지들을 주었다",
     "words": [
       {
         "g": "וְאֶת־עָשָׁן"
@@ -1160,7 +1160,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:45",
-    "trans": "",
+    "trans": "그리고 베냐민 지파에서 게바와 그것의 목초지들과 알레멧과 그것의 목초지들과 아나돗과 그것의 목초지들을 (주었다). 그들의 족속들 가운데 그들의 모든 성읍이 열세 성읍이었다",
     "words": [
       {
         "g": "וּמִמַּטֵּה"
@@ -1203,7 +1203,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:46",
-    "trans": "",
+    "trans": "그리고 그핫의 자손들 중에서 남은 자들에게는 지파의 족속에서, 므낫세 지파의 절반에서 제비로 열 성읍을 (주었다)",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -1246,7 +1246,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:47",
-    "trans": "",
+    "trans": "그리고 게르솜의 자손들에게는 그들의 족속들대로 잇사갈 지파와 아셀 지파와 납달리 지파와 바산에 있는 므낫세 지파에서 열세 성읍을 (주었다)",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -1298,7 +1298,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:48",
-    "trans": "",
+    "trans": "므라리의 자손들에게는 그들의 족속들대로 르우벤 지파와 갓 지파와 스불론 지파에서 제비로 열두 성읍을 (주었다)",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1341,7 +1341,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:49",
-    "trans": "",
+    "trans": "그리고 이스라엘의 자손들이 레위인들에게 그 성읍들과 그것들의 목초지들을 주었다",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -1363,7 +1363,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:50",
-    "trans": "",
+    "trans": "그리고 그들이 유다 자손들의 지파와 시므온 자손들의 지파와 베냐민 자손들의 지파에서 이 성읍들을 제비로 주었으니, 그들이 그것들을 이름으로 불렀다",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -1415,7 +1415,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:51",
-    "trans": "",
+    "trans": "그리고 그핫 자손들의 족속들 중 일부에게는 에브라임 지파에서 그들의 경계의 성읍들이 있었다",
     "words": [
       {
         "g": "וּמִמִּשְׁפְּחוֹת"
@@ -1446,7 +1446,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:52",
-    "trans": "",
+    "trans": "그리고 그들이 그들에게 도피성들, 에브라임 산지에 있는 세겜과 그것의 목초지들과 게셀과 그것의 목초지들과",
     "words": [
       {
         "g": "וַיִּתְּנוּ"
@@ -1483,7 +1483,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:53",
-    "trans": "",
+    "trans": "그리고 욕므암과 그것의 목초지들과 벧호론과 그것의 목초지들과",
     "words": [
       {
         "g": "וְאֶת־יָקְמְעָם"
@@ -1505,7 +1505,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:54",
-    "trans": "",
+    "trans": "그리고 아얄론과 그것의 목초지들과 가드림몬과 그것의 목초지들을 주었다",
     "words": [
       {
         "g": "וְאֶת־אַיָּלוֹן"
@@ -1524,7 +1524,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:55",
-    "trans": "",
+    "trans": "그리고 므낫세 지파의 절반에서 아넬과 그것의 목초지들과 빌르암과 그것의 목초지들을 그핫 자손들의 남은 족속에게 (주었다)",
     "words": [
       {
         "g": "וּמִמַּחֲצִית"
@@ -1561,7 +1561,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:56",
-    "trans": "",
+    "trans": "게르솜의 자손들에게는 므낫세 지파의 절반의 족속에서 바산에 있는 골란과 그것의 목초지들과 아스다롯과 그것의 목초지들을 (주었다)",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1601,7 +1601,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:57",
-    "trans": "",
+    "trans": "그리고 잇사갈 지파에서 게데스와 그것의 목초지들과 다브랏과 그것의 목초지들과",
     "words": [
       {
         "g": "וּמִמַּטֵּה"
@@ -1626,7 +1626,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:58",
-    "trans": "",
+    "trans": "그리고 라못과 그것의 목초지들과 아넴과 그것의 목초지들을 (주었다)",
     "words": [
       {
         "g": "וְאֶת־רָאמוֹת"
@@ -1645,7 +1645,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:59",
-    "trans": "",
+    "trans": "그리고 아셀 지파에서 마살과 그것의 목초지들과 압돈과 그것의 목초지들과",
     "words": [
       {
         "g": "וּמִמַּטֵּה"
@@ -1670,7 +1670,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:60",
-    "trans": "",
+    "trans": "그리고 후곡과 그것의 목초지들과 르홉과 그것의 목초지들을 (주었다)",
     "words": [
       {
         "g": "וְאֶת־חוּקֹק"
@@ -1689,7 +1689,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:61",
-    "trans": "",
+    "trans": "그리고 납달리 지파에서 갈릴리에 있는 게데스와 그것의 목초지들과 함몬과 그것의 목초지들과 기랴다임과 그것의 목초지들을 (주었다)",
     "words": [
       {
         "g": "וּמִמַּטֵּה"
@@ -1723,7 +1723,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:62",
-    "trans": "",
+    "trans": "므라리의 남은 자손들에게는 스불론 지파에서 림모노와 그것의 목초지들과 다볼과 그것의 목초지들을 (주었다)",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1757,7 +1757,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:63",
-    "trans": "",
+    "trans": "그리고 여리고 요단 건너편, 요단 동쪽에 르우벤 지파에서 광야에 있는 베셀과 그것의 목초지들과 야사와 그것의 목초지들과",
     "words": [
       {
         "g": "וּמֵעֵבֶר"
@@ -1800,7 +1800,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:64",
-    "trans": "",
+    "trans": "그리고 그데못과 그것의 목초지들과 메바앗과 그것의 목초지들을 (주었다)",
     "words": [
       {
         "g": "וְאֶת־קְדֵמוֹת"
@@ -1819,7 +1819,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:65",
-    "trans": "",
+    "trans": "그리고 갓 지파에서 길르앗에 있는 라못과 그것의 목초지들과 마하나임과 그것의 목초지들과",
     "words": [
       {
         "g": "וּמִמַּטֵּה־גָד"
@@ -1844,7 +1844,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA6'] = [
   },
   {
     "ref": "역대상 6:66",
-    "trans": "",
+    "trans": "그리고 헤스본과 그것의 목초지들과 야셀과 그것의 목초지들을 (주었다)",
     "words": [
       {
         "g": "וְאֶת־חֶשְׁבּוֹן"

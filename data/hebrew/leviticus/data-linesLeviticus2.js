@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   {
     "ref": "레위기 2:1",
-    "trans": "",
+    "trans": "\"그리고 생명(네페쉬, 사람)이 여호와께 소제(민하)의 예물을 가까이 드릴 때에는, 고운 가루가 그의 예물이 되게 하라. 그리고 그가 그 위에 기름을 붓고 그 위에 유향을 두라.",
     "words": [
       {
         "g": "וְנֶפֶשׁ"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:2",
-    "trans": "",
+    "trans": "그리고 그가 그것을 아론의 아들들, 제사장들에게 가져오라. 그리고 그가 거기서 그것의 고운 가루와 그것의 기름에서 그의 한 움큼 가득히, 그것의 모든 유향과 함께 움켜 내라. 그리고 제사장이 그것의 기념물(아즈카라)을 제단 위에서 연기로 올리라, 화제, 여호와께 진정시키는 향기로.",
     "words": [
       {
         "g": "וֶהֱבִיאָהּ"
@@ -119,7 +119,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:3",
-    "trans": "",
+    "trans": "그리고 소제에서 남은 것은 아론과 그의 아들들의 것이니, 여호와의 화제들 중에서 거룩함들의 거룩함(지극히 거룩한 것)이다.",
     "words": [
       {
         "g": "וְהַנּוֹתֶרֶת"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:4",
-    "trans": "",
+    "trans": "그리고 네가 화덕에 구운 소제의 예물을 가까이 드릴 때에는, 기름 섞은 고운 가루의 무교 과자들이나 기름 바른 무교 전병들이 (되게 하라).",
     "words": [
       {
         "g": "וְכִי"
@@ -202,7 +202,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:5",
-    "trans": "",
+    "trans": "그리고 만일 너의 예물이 철판 위의 소제이면, 기름 섞은 고운 가루로 무교병이 되게 하라.",
     "words": [
       {
         "g": "וְאִם־מִנְחָה"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:6",
-    "trans": "",
+    "trans": "그것을 조각조각 부수고 그 위에 기름을 부으라. 그것은 소제이다.",
     "words": [
       {
         "g": "פָּתוֹת"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:7",
-    "trans": "",
+    "trans": "그리고 만일 너의 예물이 냄비의 소제이면, 고운 가루로 기름과 함께 만들어지게 하라.",
     "words": [
       {
         "g": "וְאִם־מִנְחַת"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:8",
-    "trans": "",
+    "trans": "그리고 너는 이것들로 만든 소제를 여호와께 가져오라. 그리고 그가(사람이) 그것을 제사장에게 가까이 드리면, 그가(제사장이) 그것을 제단으로 가져가라.",
     "words": [
       {
         "g": "וְהֵבֵאתָ"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:9",
-    "trans": "",
+    "trans": "그리고 제사장이 소제에서 그것의 기념물을 들어 올려 제단 위에서 연기로 올리라, 화제, 여호와께 진정시키는 향기로.",
     "words": [
       {
         "g": "וְהֵרִים"
@@ -363,7 +363,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:10",
-    "trans": "",
+    "trans": "그리고 소제에서 남은 것은 아론과 그의 아들들의 것이니, 여호와의 화제들 중에서 거룩함들의 거룩함이다.",
     "words": [
       {
         "g": "וְהַנּוֹתֶרֶת"
@@ -394,7 +394,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:11",
-    "trans": "",
+    "trans": "너희가 여호와께 가까이 드리는 모든 소제는 누룩 든 것으로 만들지 말라. 모든 누룩과 모든 꿀을 너희는 그것에서 여호와께 화제로 연기로 올리지 말기 때문이다.",
     "words": [
       {
         "g": "כָּל־הַמִּנְחָה"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:12",
-    "trans": "",
+    "trans": "첫 열매(레쉬트)의 예물로는 너희가 그것들을 여호와께 가까이 드릴 수 있으나, 제단 위에는 진정시키는 향기를 위하여 그것들이 올라가지 말게 하라.",
     "words": [
       {
         "g": "קָרְבַּן"
@@ -477,7 +477,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:13",
-    "trans": "",
+    "trans": "그리고 너의 소제의 모든 예물을 너는 소금으로 치라. 그리고 너의 하나님의 언약의 소금이 너의 소제 위에서 그치지 않게 하라. 너의 모든 예물 위에 너는 소금을 가까이 드리라.",
     "words": [
       {
         "g": "וְכָל־קָרְבַּן"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:14",
-    "trans": "",
+    "trans": "그리고 만일 네가 첫 열매들(비쿠림)의 소제를 여호와께 가까이 드리면, 불에 볶은 이삭, 찧은 새 곡식(카르멜)을 너는 너의 첫 열매들의 소제로 가까이 드리라.",
     "words": [
       {
         "g": "וְאִם־תַּקְרִיב"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:15",
-    "trans": "",
+    "trans": "그리고 너는 그 위에 기름을 두고 그 위에 유향을 두라. 그것은 소제이다.",
     "words": [
       {
         "g": "וְנָתַתָּ"
@@ -606,7 +606,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus2'] = [
   },
   {
     "ref": "레위기 2:16",
-    "trans": "",
+    "trans": "그리고 제사장이 그것의 기념물을 그것의 찧은 곡식에서와 그것의 기름에서, 그것의 모든 유향과 함께 연기로 올리라. 그것은 여호와께 화제이다.\"",
     "words": [
       {
         "g": "וְהִקְטִיר"

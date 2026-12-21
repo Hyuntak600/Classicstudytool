@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   {
     "ref": "욥기 29:1",
-    "trans": "",
+    "trans": "그리고 욥이 그의 비유(메샬로)를 다시 들어 말하였다",
     "words": [
       {
         "g": "וַיֹּסֶף"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:2",
-    "trans": "",
+    "trans": "\"오, 내가 옛날의 달들 같았다면, 하나님(엘로아흐)이 나를 지키시던 날들 같았다면!",
     "words": [
       {
         "g": "מִי־יִתְּנֵנִי"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:3",
-    "trans": "",
+    "trans": "그의 등불이 내 머리 위에 비추고, 그의 빛으로 내가 어둠을 걸어가던 때,",
     "words": [
       {
         "g": "בְּהִלּוֹ"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:4",
-    "trans": "",
+    "trans": "내가 나의 가을의 날들(예메 호르피)에 있었을 때와 같이, 하나님(엘로아흐)의 은밀한 사귐(소드)이 내 장막 위에 있었을 때,",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:5",
-    "trans": "",
+    "trans": "전능자(샤다이)가 아직 나와 함께 계시고, 나의 젊은이들(네아라이)이 내 둘레에 있었을 때,",
     "words": [
       {
         "g": "בְּעוֹד"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:6",
-    "trans": "",
+    "trans": "내 걸음들이 엉긴 젖으로 씻기고, 바위가 나와 함께 기름의 시내들을 쏟아내던 때,",
     "words": [
       {
         "g": "בִּרְחֹץ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:7",
-    "trans": "",
+    "trans": "내가 성읍 위의 성문으로 나가, 광장에 나의 자리를 마련하던 때,",
     "words": [
       {
         "g": "בְּצֵאתִי"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:8",
-    "trans": "",
+    "trans": "젊은이들이 나를 보고 숨고, 늙은 자들이 일어나 섰다.",
     "words": [
       {
         "g": "רָאוּנִי"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:9",
-    "trans": "",
+    "trans": "지휘관들이 말을 그치고, 손바닥을 그들의 입에 두었다.",
     "words": [
       {
         "g": "שָׂרִים"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:10",
-    "trans": "",
+    "trans": "귀족들의 소리가 숨어들고, 그들의 혀가 그들의 입천장에 붙었다.",
     "words": [
       {
         "g": "קוֹל־נְגִידִים"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:11",
-    "trans": "",
+    "trans": "귀가 들으면 나를 복되다 하였고(테아쉬레니), 눈이 보면 나를 증언하였다,",
     "words": [
       {
         "g": "כִּי"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:12",
-    "trans": "",
+    "trans": "내가 부르짖는 가난한 자와 고아와 그를 도울 자 없는 자를 건졌기 때문이다.",
     "words": [
       {
         "g": "כִּי־אֲמַלֵּט"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:13",
-    "trans": "",
+    "trans": "망해 가는 자의 축복이 내 위에 왔고, 과부의 마음을 내가 노래하게 하였다(아르닌).",
     "words": [
       {
         "g": "בִּרְכַּת"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:14",
-    "trans": "",
+    "trans": "내가 의(체데크)를 입었고 그것이 나를 입었으니, 나의 공의(미쉬파티)는 겉옷과 두건 같았다.",
     "words": [
       {
         "g": "צֶדֶק"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:15",
-    "trans": "",
+    "trans": "내가 맹인에게 눈이 되었고, 저는 자에게 발이 되었다.",
     "words": [
       {
         "g": "עֵינַיִם"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:16",
-    "trans": "",
+    "trans": "내가 궁핍한 자들에게 아버지였고, 내가 알지 못하는 자의 소송(리브)을 내가 살펴보았다.",
     "words": [
       {
         "g": "אָב"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:17",
-    "trans": "",
+    "trans": "그리고 내가 불의한 자의 어금니를 깨뜨리고, 그의 이 사이에서 먹이를 빼내었다.",
     "words": [
       {
         "g": "וָאֲשַׁבְּרָה"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:18",
-    "trans": "",
+    "trans": "그리고 내가 말하기를 '내가 나의 둥지(킨니)와 함께 죽으리니, 모래(호울)처럼 날들을 많게 하리라' 하였다.",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:19",
-    "trans": "",
+    "trans": "나의 뿌리는 물로 열려 있고, 이슬이 나의 가지 위에서 밤을 지내리라.",
     "words": [
       {
         "g": "שָׁרְשִׁי"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:20",
-    "trans": "",
+    "trans": "나의 영광은 나와 함께 새롭고, 나의 활은 내 손에서 새로워지리라(타할리프).",
     "words": [
       {
         "g": "כְּבוֹדִי"
@@ -509,7 +509,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:21",
-    "trans": "",
+    "trans": "그들이 나에게 듣고 기다리며, 나의 조언에 잠잠하였다.",
     "words": [
       {
         "g": "לִי־שָׁמְעוּ"
@@ -531,7 +531,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:22",
-    "trans": "",
+    "trans": "나의 말 뒤에 그들이 다시 말하지 않았고, 나의 말이 그들 위에 떨어졌다(티토프).",
     "words": [
       {
         "g": "אַחֲרֵי"
@@ -559,7 +559,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:23",
-    "trans": "",
+    "trans": "그들이 비를 기다리듯 나를 기다리고, 늦은 비(말코쉬)를 위하듯 그들의 입을 크게 벌렸다.",
     "words": [
       {
         "g": "וְיִחֲלוּ"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:24",
-    "trans": "",
+    "trans": "내가 그들에게 웃으면 그들이 믿지 못하였고, 나의 얼굴의 빛을 그들이 떨어뜨리지 않았다.",
     "words": [
       {
         "g": "אֶשְׂחַק"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob29'] = [
   },
   {
     "ref": "욥기 29:25",
-    "trans": "",
+    "trans": "내가 그들의 길을 택하고 머리로 앉았으며, 군대 가운데 왕처럼 거하였으니, 애도하는 자들을 위로하는 자와 같았다.\"",
     "words": [
       {
         "g": "אֶבֲחַר"

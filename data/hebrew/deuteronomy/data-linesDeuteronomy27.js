@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   {
     "ref": "신명기 27:1",
-    "trans": "",
+    "trans": "그리고 모세와 이스라엘의 장로들이 백성에게 명령하여 말하였다. \"내가 오늘 너희에게 명령하는 모든 계명을 지키라.",
     "words": [
       {
         "g": "וַיְצַו"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:2",
-    "trans": "",
+    "trans": "그리고 너희가 요단을 건너 여호와 너의 하나님께서 너에게 주시는 땅으로 가는 날에, 너는 너를 위하여 큰 돌들을 세우고 그것들을 석회(시드)로 바르라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -107,7 +107,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:3",
-    "trans": "",
+    "trans": "그리고 너는 네가 건너갈 때에 그것들 위에 이 가르침의 모든 말들을 쓰라, 네가 여호와 너의 하나님께서 너에게 주시는 땅, 여호와 너의 조상들의 하나님께서 너에게 말씀하신 대로 젖과 꿀이 흐르는 땅으로 들어가도록.",
     "words": [
       {
         "g": "וְכָתַבְתָּ"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:4",
-    "trans": "",
+    "trans": "그리고 너희가 요단을 건너갈 때에, 너희는 내가 오늘 너희에게 명령하는 이 돌들을 에발 산에 세우고, 너는 그것들을 석회로 바르라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -238,7 +238,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:5",
-    "trans": "",
+    "trans": "그리고 너는 거기서 여호와 너의 하나님께 제단, 돌들의 제단을 지으라. 너는 그것들 위에 쇠(연장)를 휘두르지 말라.",
     "words": [
       {
         "g": "וּבָנִיתָ"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:6",
-    "trans": "",
+    "trans": "온전한(다듬지 않은) 돌들로 너는 여호와 너의 하나님의 제단을 지으라. 그리고 너는 그것 위에 여호와 너의 하나님께 번제들을 드리라.",
     "words": [
       {
         "g": "אֲבָנִים"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:7",
-    "trans": "",
+    "trans": "그리고 너는 화목제들을 제사하고 거기서 먹고, 여호와 너의 하나님 앞에서 기뻐하라.",
     "words": [
       {
         "g": "וְזָבַחְתָּ"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:8",
-    "trans": "",
+    "trans": "그리고 너는 그 돌들 위에 이 가르침의 모든 말들을 아주 분명하게(바에르 헤테브) 쓰라.\"",
     "words": [
       {
         "g": "וְכָתַבְתָּ"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:9",
-    "trans": "",
+    "trans": "그리고 모세와 레위인 제사장들이 온 이스라엘에게 말하여 말하였다. \"잠잠하고 들으라, 이스라엘아. 이날 네가 여호와 너의 하나님께 백성이 되었다.",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:10",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님의 음성을 듣고, 내가 오늘 너에게 명령하는 그의 계명들과 그의 규례들을 행하라.\"",
     "words": [
       {
         "g": "וְשָׁמַעְתָּ"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:11",
-    "trans": "",
+    "trans": "그리고 모세가 그날에 백성에게 명령하여 말하였다",
     "words": [
       {
         "g": "וַיְצַו"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:12",
-    "trans": "",
+    "trans": "\"이들이 너희가 요단을 건너갈 때에 백성을 축복하려고 그리심 산 위에 설 자들이다. 시므온과 레위와 유다와 잇사갈과 요셉과 베냐민이다.",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:13",
-    "trans": "",
+    "trans": "그리고 이들이 저주를 위하여 에발 산 위에 설 자들이다. 르우벤, 갓과 아셀과 스불론, 단과 납달리이다.",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -583,7 +583,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:14",
-    "trans": "",
+    "trans": "그리고 레위인들이 대답하여 이스라엘의 모든 사람에게 높은 소리로 말하라.",
     "words": [
       {
         "g": "וְעָנוּ"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:15",
-    "trans": "",
+    "trans": "'새긴 우상이나 부어 만든 것, 장인의 손의 일로 여호와께 가증한 것을 만들어 은밀한 곳에 두는 사람은 저주받으리라(아루르).' 그리고 온 백성은 대답하여 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -669,7 +669,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:16",
-    "trans": "",
+    "trans": "'그의 아버지나 그의 어머니를 가볍게 여기는(마클레) 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:17",
-    "trans": "",
+    "trans": "'그의 이웃의 경계를 옮기는 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:18",
-    "trans": "",
+    "trans": "'눈먼 자를 길에서 잘못 이끄는(마슈게) 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -753,7 +753,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:19",
-    "trans": "",
+    "trans": "'나그네와 고아와 과부의 재판을 굽게 하는 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -784,7 +784,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:20",
-    "trans": "",
+    "trans": "'그의 아버지의 아내와 눕는 자는 저주받으리라. 그가 그의 아버지의 옷자락을 들추었기 때문이다.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -824,7 +824,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:21",
-    "trans": "",
+    "trans": "'어떤 짐승과든 눕는 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -849,7 +849,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:22",
-    "trans": "",
+    "trans": "'그의 누이, 그의 아버지의 딸이나 그의 어머니의 딸과 눕는 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -883,7 +883,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:23",
-    "trans": "",
+    "trans": "'그의 장모와 눕는 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -908,7 +908,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:24",
-    "trans": "",
+    "trans": "'그의 이웃을 은밀히 치는 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -936,7 +936,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:25",
-    "trans": "",
+    "trans": "'무죄한 피의 생명을 치려고 뇌물을 취하는 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'",
     "words": [
       {
         "g": "אָרוּר"
@@ -973,7 +973,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy27'] = [
   },
   {
     "ref": "신명기 27:26",
-    "trans": "",
+    "trans": "'이 가르침의 말들을 세워 그것들을 행하지 않는 자는 저주받으리라.' 그리고 온 백성은 말하라. '아멘.'\"",
     "words": [
       {
         "g": "אָרוּר"

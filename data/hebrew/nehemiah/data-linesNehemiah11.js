@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   {
     "ref": "느헤미야 11:1",
-    "trans": "",
+    "trans": "그리고 백성의 지휘관들은 예루살렘에 거주하였다. 그리고 백성의 나머지는 제비를 던져 열 중에서 하나를 거룩한 성 예루살렘에 거주하게 하고, 아홉 몫(하테쉬아 하야도트)은 (다른) 성읍들에 (거주하게) 하였다",
     "words": [
       {
         "g": "וַיֵּשְׁבוּ"
@@ -61,7 +61,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:2",
-    "trans": "",
+    "trans": "그리고 백성이 예루살렘에 거주하기를 자원한 모든 사람들을 축복하였다",
     "words": [
       {
         "g": "וַיְבָרֲכוּ"
@@ -89,7 +89,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:3",
-    "trans": "",
+    "trans": "그리고 이들은 예루살렘에 거주한 그 지방의 우두머리들이다. 그러나 유다의 성읍들에는 각 사람이 그의 소유, 그들의 성읍들에 이스라엘과 제사장들과 레위인들과 느디님 사람들과 솔로몬의 종들의 자손들이 거주하였다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:4",
-    "trans": "",
+    "trans": "그리고 예루살렘에는 유다의 자손들 중에서와 베냐민의 자손들 중에서 거주하였다. 유다의 자손들 중에서는 베레스의 자손들 중의 마할랄렐의 아들, 스바댜의 아들, 아마랴의 아들, 스가랴의 아들, 웃시야의 아들 아다야와",
     "words": [
       {
         "g": "וּבִירוּשָׁלִַם"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:5",
-    "trans": "",
+    "trans": "그리고 실로니의 아들, 스가랴의 아들, 요야립의 아들, 아다야의 아들, 하사야의 아들, 골호세의 아들, 바룩의 아들 마아세야였다",
     "words": [
       {
         "g": "וּמַעֲשֵׂיָה"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:6",
-    "trans": "",
+    "trans": "예루살렘에 거주한 베레스의 모든 자손들이 사백육십팔, 용맹한 사람들(안셰 하일)이었다",
     "words": [
       {
         "g": "כָּל־בְּנֵי־פֶרֶץ"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:7",
-    "trans": "",
+    "trans": "그리고 이들은 베냐민의 자손들이다. 여사야의 아들, 이디엘의 아들, 마아세야의 아들, 골라야의 아들, 브다야의 아들, 요엣의 아들, 므술람의 아들 살루였다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -307,7 +307,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:8",
-    "trans": "",
+    "trans": "그리고 그의 뒤에 갑배와 살래, 구백이십팔이었다",
     "words": [
       {
         "g": "וְאַחֲרָיו"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:9",
-    "trans": "",
+    "trans": "그리고 시그리의 아들 요엘이 그들 위에 감독이었고, 핫스누아의 아들 유다가 성읍 위에 둘째였다",
     "words": [
       {
         "g": "וְיוֹאֵל"
@@ -366,7 +366,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:10",
-    "trans": "",
+    "trans": "제사장들 중에서는 요야립의 아들 여다야와 야긴,",
     "words": [
       {
         "g": "מִן־הַכֹּהֲנִים"
@@ -385,7 +385,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:11",
-    "trans": "",
+    "trans": "하나님의 집의 관리자, 아히둡의 아들, 므라욧의 아들, 사독의 아들, 므술람의 아들, 힐기야의 아들 스라야와",
     "words": [
       {
         "g": "שְׂרָיָה"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:12",
-    "trans": "",
+    "trans": "그리고 그 집의 일을 하는 그들의 형제들이 팔백이십이였다. 그리고 말기야의 아들, 바스훌의 아들, 스가랴의 아들, 암시의 아들, 블라야의 아들, 여로함의 아들 아다야와",
     "words": [
       {
         "g": "וַאֲחֵיהֶם"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:13",
-    "trans": "",
+    "trans": "그리고 그의 형제들, 조상들의 우두머리들이 이백사십이였다. 그리고 임멜의 아들, 므실레못의 아들, 아흐새의 아들, 아사렐의 아들 아맛새와",
     "words": [
       {
         "g": "וְאֶחָיו"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:14",
-    "trans": "",
+    "trans": "그리고 그들의 형제들, 용맹한 용사들이 백이십팔이었다. 그리고 하그돌림의 아들 삽디엘이 그들 위에 감독이었다",
     "words": [
       {
         "g": "וַאֲחֵיהֶם"
@@ -548,7 +548,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:15",
-    "trans": "",
+    "trans": "그리고 레위인들 중에서는 분니의 아들, 하사뱌의 아들, 아스리감의 아들, 핫숩의 아들 스마야와",
     "words": [
       {
         "g": "וּמִן־הַלְוִיִּם"
@@ -573,7 +573,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:16",
-    "trans": "",
+    "trans": "그리고 레위인들의 우두머리들 중에서 삽브대와 요사밧은 하나님의 집의 바깥 일 위에 있었다",
     "words": [
       {
         "g": "וְשַׁבְּתַי"
@@ -604,7 +604,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:17",
-    "trans": "",
+    "trans": "그리고 아삽의 아들, 삽디의 아들, 미가의 아들 맛다냐는 기도할 때에 감사를 인도하는(여호데 랏테필라) 우두머리였고, 박부갸는 그의 형제들 중에서 둘째였다. 그리고 여두둔의 아들, 갈랄의 아들, 삼무아의 아들 압다였다",
     "words": [
       {
         "g": "וּמַתַּנְיָה"
@@ -656,7 +656,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:18",
-    "trans": "",
+    "trans": "거룩한 성에 있는 모든 레위인들이 이백팔십사였다",
     "words": [
       {
         "g": "כָּל־הַלְוִיִּם"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:19",
-    "trans": "",
+    "trans": "그리고 문지기들, 악굽과 달몬과 그들의 형제들, 문들을 지키는 자들이 백칠십이였다",
     "words": [
       {
         "g": "וְהַשּׁוֹעֲרִים"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:20",
-    "trans": "",
+    "trans": "그리고 이스라엘의 나머지, 제사장들과 레위인들은 유다의 모든 성읍들에서 각 사람이 그의 기업에 (거주하였다)",
     "words": [
       {
         "g": "וּשְׁאָר"
@@ -746,7 +746,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:21",
-    "trans": "",
+    "trans": "그리고 느디님 사람들은 오벨에 거주하였다. 그리고 시하와 기스바가 느디님 사람들 위에 있었다",
     "words": [
       {
         "g": "וְהַנְּתִינִים"
@@ -771,7 +771,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:22",
-    "trans": "",
+    "trans": "그리고 예루살렘에 있는 레위인들의 감독은 미가의 아들, 맛다냐의 아들, 하사뱌의 아들, 바니의 아들 웃시였으니, 아삽의 자손들 중에서 하나님의 집의 일 맞은편에 노래하는 자들이었다",
     "words": [
       {
         "g": "וּפְקִיד"
@@ -820,7 +820,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:23",
-    "trans": "",
+    "trans": "노래하는 자들에 대하여 왕의 명령이 그들 위에 있었고, 날마다의 일이 그날에 노래하는 자들 위에 확실한 규정(아마나)이 있었기 때문이다",
     "words": [
       {
         "g": "כִּי־מִצְוַת"
@@ -848,7 +848,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:24",
-    "trans": "",
+    "trans": "그리고 유다의 아들 세라의 자손들 중의 므세사벨의 아들 브다히야는 백성에 대한 모든 일에 왕의 손에 있었다",
     "words": [
       {
         "g": "וּפְתַחְיָה"
@@ -879,7 +879,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:25",
-    "trans": "",
+    "trans": "그리고 마을들과 그것들의 밭들에, 유다의 자손들 중 일부는 기럇아르바와 그것의 딸들과 디본과 그것의 딸들과 여갑스엘과 그것의 마을들에 거주하였다",
     "words": [
       {
         "g": "וְאֶל־הַחֲצֵרִים"
@@ -922,7 +922,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:26",
-    "trans": "",
+    "trans": "그리고 예수아와 몰라다와 벧벨렛에",
     "words": [
       {
         "g": "וּבְיֵשׁוּעַ"
@@ -941,7 +941,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:27",
-    "trans": "",
+    "trans": "그리고 하살수알과 브엘세바와 그것의 딸들에",
     "words": [
       {
         "g": "וּבַחֲצַר"
@@ -963,7 +963,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:28",
-    "trans": "",
+    "trans": "그리고 시글락과 므고나와 그것의 딸들에",
     "words": [
       {
         "g": "וּבְצִקְלַג"
@@ -979,7 +979,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:29",
-    "trans": "",
+    "trans": "그리고 에느림몬과 소라와 야르뭇에",
     "words": [
       {
         "g": "וּבְעֵין"
@@ -998,7 +998,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:30",
-    "trans": "",
+    "trans": "사노아, 아둘람과 그것들의 마을들, 라기스와 그것의 밭들, 아세가와 그것의 딸들에 (거주하였다). 그리고 그들이 브엘세바에서부터 힌놈의 골짜기까지 진쳤다",
     "words": [
       {
         "g": "זָנֹחַ"
@@ -1035,7 +1035,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:31",
-    "trans": "",
+    "trans": "그리고 베냐민의 자손들은 게바에서부터 믹마스와 아야와 벧엘과 그것의 딸들에",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1063,7 +1063,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:32",
-    "trans": "",
+    "trans": "아나돗, 놉, 아나냐에",
     "words": [
       {
         "g": "עֲנָתוֹת"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:33",
-    "trans": "",
+    "trans": "하솔, 라마, 깃다임에",
     "words": [
       {
         "g": "חָצוֹר"
@@ -1095,7 +1095,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:34",
-    "trans": "",
+    "trans": "하딧, 스보임, 느발랏에",
     "words": [
       {
         "g": "חָדִיד"
@@ -1111,7 +1111,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:35",
-    "trans": "",
+    "trans": "로드와 오노, 장인들의 골짜기(게 하하라심)에 (거주하였다)",
     "words": [
       {
         "g": "לֹד"
@@ -1130,7 +1130,7 @@ window.__RAW_CHAPTER_DATA['data-linesNehemiah11'] = [
   },
   {
     "ref": "느헤미야 11:36",
-    "trans": "",
+    "trans": "그리고 레위인들 중에서 유다의 몫들(마흐레코트)이 베냐민에 속하였다",
     "words": [
       {
         "g": "וּמִן־הַלְוִיִּם"

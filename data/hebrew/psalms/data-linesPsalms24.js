@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   {
     "ref": "시편 24:1",
-    "trans": "",
+    "trans": "다윗의 노래. 땅과 그것을 채운 것, 세상(테벨)과 그 안에 거하는 자들이 여호와께 속하였다.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   },
   {
     "ref": "시편 24:2",
-    "trans": "",
+    "trans": "그가 바다들 위에 그것의 기초를 놓으시고, 강물들 위에 그것을 세우셨기 때문이다.",
     "words": [
       {
         "g": "כִּי־הוּא"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   },
   {
     "ref": "시편 24:3",
-    "trans": "",
+    "trans": "누가 여호와의 산에 오르며, 누가 그의 거룩한 곳에 서겠느냐?",
     "words": [
       {
         "g": "מִי־יַעֲלֶה"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   },
   {
     "ref": "시편 24:4",
-    "trans": "",
+    "trans": "손바닥이 깨끗하고 마음이 순결한 자, 그의 영혼(나프쇼)을 헛된 것(샤웨)에 들어 올리지 않고, 속임으로 맹세하지 않은 자이다.",
     "words": [
       {
         "g": "נְקִי"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   },
   {
     "ref": "시편 24:5",
-    "trans": "",
+    "trans": "그가 여호와에게서 복을, 그의 구원의 하나님에게서 의(체다카)를 받으리라.",
     "words": [
       {
         "g": "יִשָּׂא"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   },
   {
     "ref": "시편 24:6",
-    "trans": "",
+    "trans": "이것이 그를 찾는 자들의 세대, 당신의 얼굴을 구하는 자들, 야곱이다. 셀라",
     "words": [
       {
         "g": "זֶה"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   },
   {
     "ref": "시편 24:7",
-    "trans": "",
+    "trans": "문들아, 너희의 머리를 들라. 영원한 문(피트헤 올람)들아, 들리라. 영광의 왕이 들어가시리라.",
     "words": [
       {
         "g": "שְׂאוּ"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   },
   {
     "ref": "시편 24:8",
-    "trans": "",
+    "trans": "이 영광의 왕이 누구냐? 강하고 용맹하신 여호와, 전쟁에 용맹하신 여호와이시다.",
     "words": [
       {
         "g": "מִי"
@@ -242,7 +242,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   },
   {
     "ref": "시편 24:9",
-    "trans": "",
+    "trans": "문들아, 너희의 머리를 들라. 영원한 문들아, 들라. 영광의 왕이 들어가시리라.",
     "words": [
       {
         "g": "שְׂאוּ"
@@ -276,7 +276,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms24'] = [
   },
   {
     "ref": "시편 24:10",
-    "trans": "",
+    "trans": "그가 누구냐, 이 영광의 왕이? 만군의 여호와, 그가 영광의 왕이시다. 셀라",
     "words": [
       {
         "g": "מִי"

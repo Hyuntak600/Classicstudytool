@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   {
     "ref": "시편 64:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:2",
-    "trans": "",
+    "trans": "들으소서, 하나님이여, 나의 탄식(시히) 속에서 나의 소리를. 원수의 두려움에서 나의 생명을 지키소서.",
     "words": [
       {
         "g": "שְׁמַע־אֱלֹהִים"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:3",
-    "trans": "",
+    "trans": "악을 행하는 자들의 은밀한 모의(소드)에서, 악(아웬)을 행하는 자들의 소동(리그샤트)에서 나를 숨기소서,",
     "words": [
       {
         "g": "תַּסְתִּירֵנִי"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:4",
-    "trans": "",
+    "trans": "그들이 칼처럼 그들의 혀를 갈았고, 그들의 화살, 쓴 말(다바르 마르)을 당겼으니,",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:5",
-    "trans": "",
+    "trans": "숨은 곳들에서 온전한 자(탐)를 쏘려는 것이라, 갑자기 그를 쏘고 두려워하지 않습니다.",
     "words": [
       {
         "g": "לִירוֹת"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:6",
-    "trans": "",
+    "trans": "그들이 악한 일(다바르 라)을 위하여 자기들을 굳게 하고, 올무들을 숨기려고 이야기하며 말하기를 \"누가 그것들을 보겠느냐?\" 합니다.",
     "words": [
       {
         "g": "יְחַזְּקוּ־לָמוֹ"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:7",
-    "trans": "",
+    "trans": "그들이 불의들(올로트)을 찾아 \"우리가 철저한 계획(헤페스 메후파스)을 다 이루었다\" (하니), 사람(이쉬)의 속과 마음은 깊습니다.",
     "words": [
       {
         "g": "יַחְפְּשׂוּ־עוֹלֹת"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:8",
-    "trans": "",
+    "trans": "그러나 하나님께서 그들을 쏘시니, 화살로 갑자기 그들의 상처들이 생겼습니다.",
     "words": [
       {
         "g": "וַיֹּרֵם"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:9",
-    "trans": "",
+    "trans": "그리고 그들의 혀가 그들 위에 (돌아와) 그들을 넘어지게 하니(와야크실루후), 그들을 보는 모든 자들이 고개를 흔들리라.",
     "words": [
       {
         "g": "וַיַּכְשִׁילוּהוּ"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:10",
-    "trans": "",
+    "trans": "그리고 모든 사람(아담)이 두려워하여 하나님의 일(포알)을 알리고, 그의 행위를 깨달으리라.",
     "words": [
       {
         "g": "וַיִּירְאוּ"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms64'] = [
   },
   {
     "ref": "시편 64:11",
-    "trans": "",
+    "trans": "의인이 여호와 안에서 기뻐하고 그에게 피하리니, 마음이 곧은 모든 자들이 자랑하리라.",
     "words": [
       {
         "g": "יִשְׂמַח"

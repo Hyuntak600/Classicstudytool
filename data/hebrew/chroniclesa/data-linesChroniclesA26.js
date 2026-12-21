@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   {
     "ref": "역대상 26:1",
-    "trans": "",
+    "trans": "문지기들의 반열들은, 고라 사람 중에서 아삽의 아들들 중의 고레의 아들 므셀레먀였다",
     "words": [
       {
         "g": "לְמַחְלְקוֹת"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:2",
-    "trans": "",
+    "trans": "그리고 므셀레먀에게 아들들이 있었으니, 맏아들 스가랴, 둘째 여디아엘, 셋째 스바댜, 넷째 야드니엘,",
     "words": [
       {
         "g": "וְלִמְשֶׁלֶמְיָהוּ"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:3",
-    "trans": "",
+    "trans": "다섯째 엘람, 여섯째 여호하난, 일곱째 엘여호에내였다",
     "words": [
       {
         "g": "עֵילָם"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:4",
-    "trans": "",
+    "trans": "그리고 오벧에돔에게 아들들이 있었으니, 맏아들 스마야, 둘째 여호사밧, 셋째 요아, 넷째 사갈, 다섯째 느다넬,",
     "words": [
       {
         "g": "וּלְעֹבֵד"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:5",
-    "trans": "",
+    "trans": "여섯째 암미엘, 일곱째 잇사갈, 여덟째 브울래대였다, 하나님께서 그를 축복하셨기 때문이다",
     "words": [
       {
         "g": "עַמִּיאֵל"
@@ -173,7 +173,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:6",
-    "trans": "",
+    "trans": "그리고 그의 아들 스마야에게 아들들이 태어났으니, 그들이 그들의 조상의 집에서 다스리는 자들(함맘샬림)이었다, 그들이 용사들이었기 때문이다",
     "words": [
       {
         "g": "וְלִשְׁמַעְיָה"
@@ -210,7 +210,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:7",
-    "trans": "",
+    "trans": "스마야의 아들들은 오드니와 르바엘과 오벳과 엘사밧, 그의 형제들은 용사들이었으니, 엘리후와 스마갸였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -247,7 +247,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:8",
-    "trans": "",
+    "trans": "이 모두가 오벧에돔의 아들들 중에서였으니, 그들과 그들의 아들들과 그들의 형제들은 섬기는 일에 힘이 있는 용사들(이쉬 하일 바코아흐)이었다, 오벧에돔에게서 육십이었다",
     "words": [
       {
         "g": "כָּל־אֵלֶּה"
@@ -296,7 +296,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:9",
-    "trans": "",
+    "trans": "그리고 므셀레먀에게 아들들과 형제들, 용사들이 열여덟이었다",
     "words": [
       {
         "g": "וְלִמְשֶׁלֶמְיָהוּ"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:10",
-    "trans": "",
+    "trans": "그리고 므라리의 자손들 중의 호사에게 아들들이 있었으니, 우두머리 시므리였다, 그가 맏아들이 아니었으나 그의 아버지가 그를 우두머리로 삼았기 때문이다",
     "words": [
       {
         "g": "וּלְחֹסָה"
@@ -361,7 +361,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:11",
-    "trans": "",
+    "trans": "둘째 힐기야, 셋째 드발리야, 넷째 스가랴, 호사의 모든 아들들과 형제들이 열셋이었다",
     "words": [
       {
         "g": "חִלְקִיָּהוּ"
@@ -401,7 +401,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:12",
-    "trans": "",
+    "trans": "이 문지기들의 반열들에게, 사람들의 우두머리들에게, 그들의 형제들과 맞추어 여호와의 집에서 섬길 지킴들이 있었다",
     "words": [
       {
         "g": "לְאֵלֶּה"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:13",
-    "trans": "",
+    "trans": "그리고 그들이 작은 자도 큰 자와 같이 그들의 조상들의 집에 따라 각 문을 위하여 제비를 던졌다",
     "words": [
       {
         "g": "וַיַּפִּילוּ"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:14",
-    "trans": "",
+    "trans": "그리고 동쪽의 제비가 셀레먀에게 떨어졌다. 그리고 그의 아들 스가랴, 지혜로운 조언자(요에츠 베세켈)를 위하여 그들이 제비를 던졌다. 그리고 그의 제비가 북쪽으로 나왔다",
     "words": [
       {
         "g": "וַיִּפֹּל"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:15",
-    "trans": "",
+    "trans": "오벧에돔에게는 남쪽이었고, 그의 아들들에게는 창고들의 집(베트 하아숩핌)이었다",
     "words": [
       {
         "g": "לְעֹבֵד"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:16",
-    "trans": "",
+    "trans": "숩빔과 호사에게는 서쪽이었으니, 올라가는 큰길에 있는 살레겟 문 곁이었다. 지킴이 지킴과 맞대어 있었다",
     "words": [
       {
         "g": "לְשֻׁפִּים"
@@ -583,7 +583,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:17",
-    "trans": "",
+    "trans": "동쪽에는 레위인 여섯, 북쪽에는 날마다 넷, 남쪽에는 날마다 넷, 창고들에는 둘씩 둘이었다",
     "words": [
       {
         "g": "לַמִּזְרָח"
@@ -626,7 +626,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:18",
-    "trans": "",
+    "trans": "바깥뜰(파르바르)에는, 서쪽으로, 큰길에 넷, 바깥뜰에 둘이었다",
     "words": [
       {
         "g": "לַפַּרְבָּר"
@@ -651,7 +651,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:19",
-    "trans": "",
+    "trans": "이것들이 고라의 자손들과 므라리의 자손들에 속한 문지기들의 반열들이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -679,7 +679,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:20",
-    "trans": "",
+    "trans": "그리고 레위인들, 그들의 형제들 중에서 아히야는 하나님의 집의 보물들과 거룩하게 한 것들의 보물들 위에 있었다",
     "words": [
       {
         "g": "וְהַלְוִיִּם"
@@ -707,7 +707,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:21",
-    "trans": "",
+    "trans": "라단의 아들들, 라단에게 속한 게르손 사람의 아들들, 게르손 사람 라단에게 속한 조상들의 우두머리들은 여히엘리였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -744,7 +744,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:22",
-    "trans": "",
+    "trans": "여히엘리의 아들들 세담과 그의 형제 요엘은 여호와의 집의 보물들 위에 있었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -775,7 +775,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:23",
-    "trans": "",
+    "trans": "아므람 사람과 이스할 사람과 헤브론 사람과 웃시엘 사람 중에서,",
     "words": [
       {
         "g": "לַעַמְרָמִי"
@@ -794,7 +794,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:24",
-    "trans": "",
+    "trans": "모세의 아들 게르솜의 아들 스브엘은 보물들 위의 관리자(나기드)였다",
     "words": [
       {
         "g": "וּשְׁבֻאֵל"
@@ -816,7 +816,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:25",
-    "trans": "",
+    "trans": "그리고 엘리에셀에게서 난 그의 형제들은 그의 아들 르하뱌, 그의 아들 여사야, 그의 아들 요람, 그의 아들 시그리, 그의 아들 슬로밋이었다",
     "words": [
       {
         "g": "וְאֶחָיו"
@@ -859,7 +859,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:26",
-    "trans": "",
+    "trans": "그 슬로밋과 그의 형제들은 다윗 왕과 조상들의 우두머리들, 천부장들과 백부장들과 군대의 지휘관들이 거룩하게 한 거룩하게 한 것들의 모든 보물들 위에 있었다",
     "words": [
       {
         "g": "הוּא"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:27",
-    "trans": "",
+    "trans": "전쟁들과 노략물에서 그들이 여호와의 집을 강하게 하려고(레하제크) 거룩하게 하였다",
     "words": [
       {
         "g": "מִן־הַמִּלְחָמוֹת"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:28",
-    "trans": "",
+    "trans": "그리고 선견자 사무엘과 기스의 아들 사울과 넬의 아들 아브넬과 스루야의 아들 요압이 거룩하게 한 모든 것, 거룩하게 하는 모든 자의 것이 슬로밋과 그의 형제들의 손 위에 있었다",
     "words": [
       {
         "g": "וְכֹל"
@@ -991,7 +991,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:29",
-    "trans": "",
+    "trans": "이스할 사람 중에서 그나냐와 그의 아들들은 이스라엘 위의 바깥 일(라멜라카 하히초나)에 관리들과 재판관들로 있었다",
     "words": [
       {
         "g": "לַיִּצְהָרִי"
@@ -1022,7 +1022,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:30",
-    "trans": "",
+    "trans": "헤브론 사람 중에서 하사뱌와 그의 형제들, 용사들 천칠백은 요단 건너편 서쪽에서 여호와의 모든 일과 왕의 섬기는 일을 위하여 이스라엘의 감독(프쿳다) 위에 있었다",
     "words": [
       {
         "g": "לַחֶבְרוֹנִי"
@@ -1080,7 +1080,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:31",
-    "trans": "",
+    "trans": "헤브론 사람 중에서 여리야는 그의 세대대로 조상들에 따른 헤브론 사람의 우두머리였다. 다윗이 다스린 사십째 해에 그들이 찾았고(니드라슈), 그들 가운데 길르앗 야셀에서 용사들이 발견되었다",
     "words": [
       {
         "g": "לַחֶבְרוֹנִי"
@@ -1138,7 +1138,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA26'] = [
   },
   {
     "ref": "역대상 26:32",
-    "trans": "",
+    "trans": "그리고 그의 형제들, 용사들 이천칠백, 조상들의 우두머리들이었다. 그리고 다윗 왕이 그들을 르우벤 사람과 갓 사람과 므낫세 지파의 절반 위에 두어 하나님의 모든 일과 왕의 일을 맡겼다",
     "words": [
       {
         "g": "וְאֶחָיו"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms149'] = [
   {
     "ref": "시편 149:1",
-    "trans": "",
+    "trans": "할렐루야. 여호와께 새 노래를 노래하라, 경건한 자들(하시딤)의 회중 가운데서 그의 찬양을.",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms149'] = [
   },
   {
     "ref": "시편 149:2",
-    "trans": "",
+    "trans": "이스라엘이 그를 만드신 이 안에서 기뻐하고, 시온의 아들들이 그들의 왕 안에서 즐거워하라.",
     "words": [
       {
         "g": "יִשְׂמַח"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms149'] = [
   },
   {
     "ref": "시편 149:3",
-    "trans": "",
+    "trans": "그들이 춤(마홀)으로 그의 이름을 찬양하고, 소고와 수금으로 그를 노래하라.",
     "words": [
       {
         "g": "יְהַלְלוּ"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms149'] = [
   },
   {
     "ref": "시편 149:4",
-    "trans": "",
+    "trans": "여호와께서 그의 백성을 기뻐하시고(로체), 겸손한 자들을 구원으로 단장하시기(예파에르) 때문이다.",
     "words": [
       {
         "g": "כִּי־רוֹצֶה"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms149'] = [
   },
   {
     "ref": "시편 149:5",
-    "trans": "",
+    "trans": "경건한 자들이 영광 가운데 기뻐 뛰고(야알레주), 그들의 잠자리 위에서 환호하라.",
     "words": [
       {
         "g": "יַעְלְזוּ"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms149'] = [
   },
   {
     "ref": "시편 149:6",
-    "trans": "",
+    "trans": "하나님(엘)의 높임들(로메모트)이 그들의 목구멍에, 양날 칼(헤레브 피피요트)이 그들의 손에 있으니,",
     "words": [
       {
         "g": "רוֹמְמוֹת"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms149'] = [
   },
   {
     "ref": "시편 149:7",
-    "trans": "",
+    "trans": "민족들에게 원수 갚음을, 백성들(레움밈)에게 꾸짖음들을 행하려는 것이요,",
     "words": [
       {
         "g": "לַעֲשׂוֹת"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms149'] = [
   },
   {
     "ref": "시편 149:8",
-    "trans": "",
+    "trans": "그들의 왕들을 사슬들로, 그들의 귀족들을 쇠 족쇄들로 묶으려는 것이요,",
     "words": [
       {
         "g": "לֶאְסֹר"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms149'] = [
   },
   {
     "ref": "시편 149:9",
-    "trans": "",
+    "trans": "그들 위에 기록된 판결을 행하려는 것이다. 이것이 그의 모든 경건한 자들에게 영광(하다르)이다. 할렐루야.",
     "words": [
       {
         "g": "לַעֲשׂוֹת"

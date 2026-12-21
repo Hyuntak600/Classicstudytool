@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   {
     "ref": "아가 1:1",
-    "trans": "",
+    "trans": "노래들의 노래(쉬르 핫쉬림), 솔로몬의 것.",
     "words": [
       {
         "g": "שִׁיר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:2",
-    "trans": "",
+    "trans": "그가 그의 입의 입맞춤들로 나에게 입맞추기를. 당신의 사랑(도데카)이 포도주보다 좋기 때문입니다.",
     "words": [
       {
         "g": "יִשָּׁקֵנִי"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:3",
-    "trans": "",
+    "trans": "당신의 기름들의 향기가 좋으니, 쏟은 기름(쉐멘 투라크)이 당신의 이름이니, 그러므로 처녀들(알라모트)이 당신을 사랑합니다.",
     "words": [
       {
         "g": "לְרֵיחַ"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:4",
-    "trans": "",
+    "trans": "나를 이끄소서, 우리가 당신을 따라 달려가리이다. 왕이 나를 그의 방들로 데려왔으니, 우리가 당신 안에서 기뻐하고 즐거워하며, 포도주보다 당신의 사랑을 기억하리이다. 곧은 자들(메샤림, 또는 '마땅히')이 당신을 사랑합니다.",
     "words": [
       {
         "g": "מָשְׁכֵנִי"
@@ -130,7 +130,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:5",
-    "trans": "",
+    "trans": "나는 검으나 아름다우니(나와), 예루살렘의 딸들아, 게달의 장막들 같고 솔로몬의 휘장들 같다.",
     "words": [
       {
         "g": "שְׁחוֹרָה"
@@ -164,7 +164,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:6",
-    "trans": "",
+    "trans": "내가 검다고 나를 보지 말라, 해가 나를 바라보았기(셰자파트니) 때문이다. 나의 어머니의 아들들이 나에게 노하여, 나를 포도원들을 지키는 자로 두었으나, 나의 포도원, 나의 것은 내가 지키지 못하였다.",
     "words": [
       {
         "g": "אַל־תִּרְאוּנִי"
@@ -216,7 +216,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:7",
-    "trans": "",
+    "trans": "나에게 알리소서, 나의 영혼이 사랑하는 이여, 당신은 어디서 (양을) 치시며, 한낮에 어디서 (양을) 눕히십니까? 어찌하여 내가 당신의 동무들의 양 떼 곁에서 가린 자(오트야) 같이 되겠습니까?",
     "words": [
       {
         "g": "הַגִּידָה"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:8",
-    "trans": "",
+    "trans": "만일 네가 알지 못하거든, 여자들 가운데 아름다운 자야, 양 떼의 발자국들을 따라 나가서, 목자들의 거처들 곁에서 너의 어린 염소들을 치라.",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -314,7 +314,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:9",
-    "trans": "",
+    "trans": "파라오의 병거들의 암말(수사티)에게, 내가 너를 비하였다, 나의 짝(라으야티)아.",
     "words": [
       {
         "g": "לְסֻסָתִי"
@@ -336,7 +336,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:10",
-    "trans": "",
+    "trans": "너의 뺨들은 장식 줄들(토림) 속에서, 너의 목은 구슬 꿰미들(하루짐) 속에서 아름답다.",
     "words": [
       {
         "g": "נָאווּ"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:11",
-    "trans": "",
+    "trans": "금 장식 줄들을 우리가 너를 위하여 만들리니, 은 점들(네쿠도트)과 함께이다.",
     "words": [
       {
         "g": "תּוֹרֵי"
@@ -383,7 +383,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:12",
-    "trans": "",
+    "trans": "왕이 그의 잔칫상(메시보)에 있을 동안, 나의 나드(향유)가 그것의 향기를 내었다.",
     "words": [
       {
         "g": "עַד־שֶׁהַמֶּלֶךְ"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:13",
-    "trans": "",
+    "trans": "몰약 주머니(체로르 함모르)가 나의 사랑하는 이(도디)이니, 나의 젖가슴 사이에서 밤을 지낸다.",
     "words": [
       {
         "g": "צְרוֹר"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:14",
-    "trans": "",
+    "trans": "헤나(코페르) 꽃송이가 나의 사랑하는 이이니, 엔게디의 포도원들에 있다.",
     "words": [
       {
         "g": "אֶשְׁכֹּל"
@@ -461,7 +461,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:15",
-    "trans": "",
+    "trans": "보라, 너는 아름답다, 나의 짝아. 보라, 너는 아름답다, 너의 눈은 비둘기들이다.",
     "words": [
       {
         "g": "הִנָּךְ"
@@ -489,7 +489,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:16",
-    "trans": "",
+    "trans": "보소서, 당신은 아름답습니다, 나의 사랑하는 이여, 또한 사랑스럽습니다(나임). 또한 우리의 잠자리는 푸릅니다.",
     "words": [
       {
         "g": "הִנְּךָ"
@@ -517,7 +517,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong1'] = [
   },
   {
     "ref": "아가 1:17",
-    "trans": "",
+    "trans": "우리 집들의 들보들은 백향목이요, 우리의 서까래들(라히테누, 케레)은 잣나무들입니다.",
     "words": [
       {
         "g": "קֹרוֹת"

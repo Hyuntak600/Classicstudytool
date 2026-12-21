@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   {
     "ref": "역대상 8:1",
-    "trans": "",
+    "trans": "그리고 베냐민이 그의 맏아들 벨라와 둘째 아스벨과 셋째 아하라와",
     "words": [
       {
         "g": "וּבִנְיָמִן"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:2",
-    "trans": "",
+    "trans": "넷째 노하와 다섯째 라바를 낳았다",
     "words": [
       {
         "g": "נוֹחָה"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:3",
-    "trans": "",
+    "trans": "그리고 벨라에게 아들들이 있었으니, 앗달과 게라와 아비훗과",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:4",
-    "trans": "",
+    "trans": "그리고 아비수아와 나아만과 아호아와",
     "words": [
       {
         "g": "וַאֲבִישׁוּעַ"
@@ -94,7 +94,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:5",
-    "trans": "",
+    "trans": "그리고 게라와 스부반과 후람이었다",
     "words": [
       {
         "g": "וְגֵרָא"
@@ -110,7 +110,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:6",
-    "trans": "",
+    "trans": "그리고 이들은 에훗의 아들들이다. 이들은 게바의 거주자들의 조상들의 우두머리들이었다. 그리고 그들이 그들을 마나핫으로 포로로 데려갔다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:7",
-    "trans": "",
+    "trans": "그리고 나아만과 아히야와 게라, 그가 그들을 포로로 데려갔다. 그리고 그가 웃사와 아히훗을 낳았다",
     "words": [
       {
         "g": "וְנַעֲמָן"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:8",
-    "trans": "",
+    "trans": "그리고 사하라임이 모압 들에서 그가 그들을 보낸 후에 (아들들을) 낳았으니, 후심과 바아라는 그의 아내들이었다",
     "words": [
       {
         "g": "וְשַׁחֲרַיִם"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:9",
-    "trans": "",
+    "trans": "그리고 그가 그의 아내 호데스에게서 요밥과 시비야와 메사와 말감과",
     "words": [
       {
         "g": "וַיּוֹלֶד"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:10",
-    "trans": "",
+    "trans": "그리고 여우스와 사갸와 미르마를 낳았다. 이들이 그의 아들들, 조상들의 우두머리들이었다",
     "words": [
       {
         "g": "וְאֶת־יְעוּץ"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:11",
-    "trans": "",
+    "trans": "그리고 후심에게서 그가 아비둡과 엘바알을 낳았다",
     "words": [
       {
         "g": "וּמֵחֻשִׁים"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:12",
-    "trans": "",
+    "trans": "그리고 엘바알의 아들들은 에벨과 미삼과 세멧이었으니, 그는 오노와 롯과 그것의 딸들을 지었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:13",
-    "trans": "",
+    "trans": "그리고 브리아와 세마, 그들은 아얄론의 거주자들의 조상들의 우두머리들이었다. 그들이 가드의 거주자들을 쫓아냈다(히브리후)",
     "words": [
       {
         "g": "וּבְרִעָה"
@@ -367,7 +367,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:14",
-    "trans": "",
+    "trans": "그리고 아히오와 사삭과 여레못과",
     "words": [
       {
         "g": "וְאַחְיוֹ"
@@ -383,7 +383,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:15",
-    "trans": "",
+    "trans": "그리고 스바댜와 아랏과 에델과",
     "words": [
       {
         "g": "וּזְבַדְיָה"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:16",
-    "trans": "",
+    "trans": "그리고 미가엘과 이스바와 요하는 브리아의 아들들이었다",
     "words": [
       {
         "g": "וּמִיכָאֵל"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:17",
-    "trans": "",
+    "trans": "그리고 스바댜와 므술람과 히스기와 헤벨과",
     "words": [
       {
         "g": "וּזְבַדְיָה"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:18",
-    "trans": "",
+    "trans": "그리고 이스므래와 이슬리아와 요밥은 엘바알의 아들들이었다",
     "words": [
       {
         "g": "וְיִשְׁמְרַי"
@@ -462,7 +462,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:19",
-    "trans": "",
+    "trans": "그리고 야김과 시그리와 삽디와",
     "words": [
       {
         "g": "וְיָקִים"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:20",
-    "trans": "",
+    "trans": "그리고 엘리에내와 실르대와 엘리엘과",
     "words": [
       {
         "g": "וֶאֱלִיעֵנַי"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:21",
-    "trans": "",
+    "trans": "그리고 아다야와 브라야와 시므랏은 시므이의 아들들이었다",
     "words": [
       {
         "g": "וַעֲדָיָה"
@@ -516,7 +516,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:22",
-    "trans": "",
+    "trans": "그리고 이스반과 에벨과 엘리엘과",
     "words": [
       {
         "g": "וְיִשְׁפָּן"
@@ -532,7 +532,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:23",
-    "trans": "",
+    "trans": "그리고 압돈과 시그리와 하난과",
     "words": [
       {
         "g": "וְעַבְדּוֹן"
@@ -548,7 +548,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:24",
-    "trans": "",
+    "trans": "그리고 하나냐와 엘람과 안도디야와",
     "words": [
       {
         "g": "וַחֲנַנְיָה"
@@ -564,7 +564,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:25",
-    "trans": "",
+    "trans": "그리고 이브드야와 브누엘은 사삭의 아들들이었다",
     "words": [
       {
         "g": "וְיִפְדְיָה"
@@ -583,7 +583,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:26",
-    "trans": "",
+    "trans": "그리고 삼스래와 스하랴와 아달랴와",
     "words": [
       {
         "g": "וְשַׁמְשְׁרַי"
@@ -599,7 +599,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:27",
-    "trans": "",
+    "trans": "그리고 야아레시야와 엘리야와 시그리는 여로함의 아들들이었다",
     "words": [
       {
         "g": "וְיַעֲרֶשְׁיָה"
@@ -621,7 +621,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:28",
-    "trans": "",
+    "trans": "이들은 그들의 세대대로 조상들의 우두머리들, 우두머리들이었다. 이들이 예루살렘에 거주하였다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:29",
-    "trans": "",
+    "trans": "그리고 기브온에는 기브온의 아버지가 거주하였고, 그의 아내의 이름은 마아가였다",
     "words": [
       {
         "g": "וּבְגִבְעוֹן"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:30",
-    "trans": "",
+    "trans": "그리고 그의 맏아들 압돈과 술과 기스와 바알과 나답과",
     "words": [
       {
         "g": "וּבְנוֹ"
@@ -708,7 +708,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:31",
-    "trans": "",
+    "trans": "그리고 그돌과 아히오와 세겔이었다",
     "words": [
       {
         "g": "וּגְדוֹר"
@@ -724,7 +724,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:32",
-    "trans": "",
+    "trans": "그리고 미글롯이 시므아를 낳았다. 그리고 그들도 그들의 형제들 맞은편에서 예루살렘에 그들의 형제들과 함께 거주하였다",
     "words": [
       {
         "g": "וּמִקְלוֹת"
@@ -758,7 +758,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:33",
-    "trans": "",
+    "trans": "그리고 넬이 기스를 낳았고, 기스가 사울을 낳았고, 사울이 요나단과 말기수아와 아비나답과 에스바알을 낳았다",
     "words": [
       {
         "g": "וְנֵר"
@@ -801,7 +801,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:34",
-    "trans": "",
+    "trans": "그리고 요나단의 아들은 므립바알이었다. 그리고 므립바알이 미가를 낳았다",
     "words": [
       {
         "g": "וּבֶן־יְהוֹנָתָן"
@@ -829,7 +829,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:35",
-    "trans": "",
+    "trans": "그리고 미가의 아들들은 비돈과 멜렉과 다레아와 아하스였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -854,7 +854,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:36",
-    "trans": "",
+    "trans": "그리고 아하스가 여호앗다를 낳았고, 여호앗다가 알레멧과 아스마웻과 시므리를 낳았다. 그리고 시므리가 모사를 낳았다",
     "words": [
       {
         "g": "וְאָחָז"
@@ -894,7 +894,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:37",
-    "trans": "",
+    "trans": "그리고 모사가 비느아를 낳았다. 그의 아들 라바, 그의 아들 엘르아사, 그의 아들 아셀이었다",
     "words": [
       {
         "g": "וּמוֹצָא"
@@ -928,7 +928,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:38",
-    "trans": "",
+    "trans": "그리고 아셀에게 아들 여섯이 있었고, 이것들은 그들의 이름들이다. 아스리감, 보그루, 이스마엘, 스아랴, 오바댜, 하난. 이 모두가 아셀의 아들들이었다",
     "words": [
       {
         "g": "וּלְאָצֵל"
@@ -977,7 +977,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:39",
-    "trans": "",
+    "trans": "그리고 그의 형제 에섹의 아들들은 그의 맏아들 울람, 둘째 여우스, 셋째 엘리벨렛이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1011,7 +1011,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA8'] = [
   },
   {
     "ref": "역대상 8:40",
-    "trans": "",
+    "trans": "그리고 울람의 아들들은 용사들, 활을 당기는 자들이었고 아들들과 아들들의 아들들이 많아 백오십이었다. 이 모두가 베냐민의 아들들 중에서였다",
     "words": [
       {
         "g": "וַיִּהְיוּ"

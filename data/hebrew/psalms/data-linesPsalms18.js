@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   {
     "ref": "시편 18:1",
-    "trans": "",
+    "trans": "지휘자에게, 여호와의 종 다윗의 것, 그가 이 노래의 말들을 여호와께 말한 것이니, 여호와께서 그를 그의 모든 원수들의 손바닥에서와 사울의 손에서 건지신 날에.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -61,7 +61,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:2",
-    "trans": "",
+    "trans": "그리고 그가 말하였다. \"내가 당신을 사랑합니다(에르하므카), 여호와 나의 힘이여.",
     "words": [
       {
         "g": "וַיֹּאמַר"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:3",
-    "trans": "",
+    "trans": "여호와는 나의 바위(살르이)요 나의 요새(메추다티)요 나를 건지시는 이요, 나의 하나님(엘리), 내가 그 안에 피하는 나의 반석(추리)이시요, 나의 방패요 나의 구원의 뿔이요 나의 높은 피난처(미스가비)이시다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -117,7 +117,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:4",
-    "trans": "",
+    "trans": "찬양받으실 이를 내가 부르리니, 여호와께 (부르면) 나의 원수들에게서 내가 구원받으리라.",
     "words": [
       {
         "g": "מְהֻלָּל"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:5",
-    "trans": "",
+    "trans": "죽음의 줄들(헤블레 마웨트)이 나를 둘러쌌고, 쓸모없는 것(벨리야알)의 시내들이 나를 놀라게 하였다.",
     "words": [
       {
         "g": "אֲפָפוּנִי"
@@ -161,7 +161,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:6",
-    "trans": "",
+    "trans": "스올의 줄들이 나를 둘렀고, 죽음의 올무들이 나를 맞았다.",
     "words": [
       {
         "g": "חֶבְלֵי"
@@ -186,7 +186,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:7",
-    "trans": "",
+    "trans": "나의 좁은 곳에서 내가 여호와를 불렀고, 나의 하나님께 내가 부르짖었다. 그가 그의 성전에서 나의 소리를 들으셨고, 그의 앞에서 나의 부르짖음이 그의 귀에 들어갔다.",
     "words": [
       {
         "g": "בַּצַּר־לִי"
@@ -229,7 +229,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:8",
-    "trans": "",
+    "trans": "그리고 땅이 흔들리고 떨었으며, 산들의 기초들이 떨렸으니, 그가 노하셨기 때문에 그것들이 흔들렸다.",
     "words": [
       {
         "g": "וַתִּגְעַשׁ"
@@ -263,7 +263,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:9",
-    "trans": "",
+    "trans": "그의 코에서 연기가 올라가고, 그의 입에서 불이 삼키며, 숯불들이 그에게서 불타올랐다.",
     "words": [
       {
         "g": "עָלָה"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:10",
-    "trans": "",
+    "trans": "그리고 그가 하늘을 기울이시고 내려오셨으니, 짙은 어둠(아라펠)이 그의 발 아래 있었다.",
     "words": [
       {
         "g": "וַיֵּט"
@@ -319,7 +319,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:11",
-    "trans": "",
+    "trans": "그리고 그가 그룹(케루브)을 타고 날으셨으며, 바람의 날개들 위로 날아오르셨다.",
     "words": [
       {
         "g": "וַיִּרְכַּב"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:12",
-    "trans": "",
+    "trans": "그가 어둠을 그의 숨는 곳으로, 그의 둘레에 그의 초막(수카토)으로 삼으셨으니, 물들의 어둠, 하늘(쉐하킴)의 짙은 구름이었다.",
     "words": [
       {
         "g": "יָשֶׁת"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:13",
-    "trans": "",
+    "trans": "그의 앞의 광채(노가흐)에서 그의 짙은 구름들이 지나갔으니, 우박과 불 숯불이었다.",
     "words": [
       {
         "g": "מִנֹּגַהּ"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:14",
-    "trans": "",
+    "trans": "그리고 여호와께서 하늘에서 우레를 치시고, 지극히 높으신 이(엘욘)가 그의 소리를 내셨으니, 우박과 불 숯불이었다.",
     "words": [
       {
         "g": "וַיַּרְעֵם"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:15",
-    "trans": "",
+    "trans": "그리고 그가 그의 화살들을 보내어 그들을 흩으시고, 번개들을 많이 하여 그들을 어지럽히셨다.",
     "words": [
       {
         "g": "וַיִּשְׁלַח"
@@ -453,7 +453,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:16",
-    "trans": "",
+    "trans": "그리고 물의 바닥들이 보이고 세상(테벨)의 기초들이 드러났으니, 당신의 꾸짖음에서, 여호와여, 당신의 코의 숨의 바람(니쉬마트 루아흐 아페카)에서 (그리되었습니다).",
     "words": [
       {
         "g": "וַיֵּרָאוּ"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:17",
-    "trans": "",
+    "trans": "그가 높은 곳에서 보내어 나를 취하시고, 많은 물에서 나를 끌어내셨다(야므셰니).",
     "words": [
       {
         "g": "יִשְׁלַח"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:18",
-    "trans": "",
+    "trans": "그가 나를 나의 강한 원수에게서, 그리고 나를 미워하는 자들에게서 건지셨으니, 그들이 나보다 강하였기 때문이다.",
     "words": [
       {
         "g": "יַצִּילֵנִי"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:19",
-    "trans": "",
+    "trans": "그들이 나의 재앙(에드)의 날에 나를 맞았으나, 여호와께서 나의 의지할 것(미쉬안)이 되셨다.",
     "words": [
       {
         "g": "יְקַדְּמוּנִי"
@@ -565,7 +565,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:20",
-    "trans": "",
+    "trans": "그리고 그가 나를 넓은 곳으로 이끌어 내셨고, 나를 건지셨으니, 그가 나를 기뻐하셨기 때문이다.",
     "words": [
       {
         "g": "וַיּוֹצִיאֵנִי"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:21",
-    "trans": "",
+    "trans": "여호와께서 나의 의대로 나에게 갚으시고, 나의 손들의 깨끗함대로 나에게 돌려주셨다.",
     "words": [
       {
         "g": "יִגְמְלֵנִי"
@@ -618,7 +618,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:22",
-    "trans": "",
+    "trans": "내가 여호와의 길들을 지켰고, 나의 하나님에게서 악하게 떠나지 않았기 때문이다.",
     "words": [
       {
         "g": "כִּי־שָׁמַרְתִּי"
@@ -640,7 +640,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:23",
-    "trans": "",
+    "trans": "그의 모든 판결들이 내 앞에 있었고, 그의 정한 법들(후코타우)을 내가 나에게서 치우지 않았기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -665,7 +665,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:24",
-    "trans": "",
+    "trans": "그리고 내가 그와 함께 온전하였고(타밈), 나의 죄악(아우오니)에서 나를 지켰다.",
     "words": [
       {
         "g": "וָאֱהִי"
@@ -687,7 +687,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:25",
-    "trans": "",
+    "trans": "그리고 여호와께서 나의 의대로, 그의 눈 앞에서 나의 손들의 깨끗함대로 나에게 돌려주셨다.",
     "words": [
       {
         "g": "וַיָּשֶׁב־יְהוָה"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:26",
-    "trans": "",
+    "trans": "경건한 자(하시드)와 함께 당신께서 경건하게 행하시고, 온전한 사내와 함께 온전하게 행하시며,",
     "words": [
       {
         "g": "עִם־חָסִיד"
@@ -737,7 +737,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:27",
-    "trans": "",
+    "trans": "깨끗한 자와 함께 깨끗하게 행하시고, 굽은 자와 함께 비틀어 행하십니다(티트팟탈).",
     "words": [
       {
         "g": "עִם־נָבָר"
@@ -756,7 +756,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:28",
-    "trans": "",
+    "trans": "당신께서 고난받는 백성은 구원하시고, 높은 눈들은 낮추시기 때문입니다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -781,7 +781,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:29",
-    "trans": "",
+    "trans": "당신께서 나의 등불을 비추시기 때문이니, 여호와 나의 하나님께서 나의 어둠을 밝히신다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -809,7 +809,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:30",
-    "trans": "",
+    "trans": "당신으로 내가 군대(게두드)를 향하여 달려가고, 나의 하나님으로 내가 담을 뛰어넘기 때문이다.",
     "words": [
       {
         "g": "כִּי־בְךָ"
@@ -831,7 +831,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:31",
-    "trans": "",
+    "trans": "그 하나님(하엘), 그의 길은 온전하고, 여호와의 말씀은 정련되었으니, 그는 그에게 피하는 모든 자들에게 방패이시다.",
     "words": [
       {
         "g": "הָאֵל"
@@ -868,7 +868,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:32",
-    "trans": "",
+    "trans": "여호와 외에 누가 하나님(엘로아흐)이며, 우리의 하나님 외에 누가 반석(추르)이냐?",
     "words": [
       {
         "g": "כִּי"
@@ -902,7 +902,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:33",
-    "trans": "",
+    "trans": "그 하나님(하엘)이 힘으로 나에게 띠 띠우시고, 나의 길을 온전하게 하신다.",
     "words": [
       {
         "g": "הָאֵל"
@@ -927,7 +927,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:34",
-    "trans": "",
+    "trans": "나의 발들을 암사슴들처럼 만드시고, 나의 높은 곳들 위에 나를 세우신다.",
     "words": [
       {
         "g": "מְשַׁוֶּה"
@@ -952,7 +952,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:35",
-    "trans": "",
+    "trans": "나의 손들을 전쟁에 가르치시니, 나의 팔들이 놋 활을 당긴다(니하타).",
     "words": [
       {
         "g": "מְלַמֵּד"
@@ -977,7 +977,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:36",
-    "trans": "",
+    "trans": "그리고 당신께서 나에게 당신의 구원의 방패를 주셨고, 당신의 오른손이 나를 붙드셨으며, 당신의 낮추심(아나와테카)이 나를 크게 하셨습니다.",
     "words": [
       {
         "g": "וַתִּתֶּן־לִי"
@@ -1005,7 +1005,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:37",
-    "trans": "",
+    "trans": "당신께서 내 아래 나의 걸음을 넓히셨으니, 나의 발목들이 미끄러지지 않았습니다.",
     "words": [
       {
         "g": "תַּרְחִיב"
@@ -1030,7 +1030,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:38",
-    "trans": "",
+    "trans": "내가 나의 원수들을 쫓아 그들을 따라잡았고, 그들을 끝낼 때까지 돌아서지 않았다.",
     "words": [
       {
         "g": "אֶרְדּוֹף"
@@ -1052,7 +1052,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:39",
-    "trans": "",
+    "trans": "내가 그들을 쳐부수니 그들이 일어나지 못하고, 그들이 나의 발 아래 넘어졌다.",
     "words": [
       {
         "g": "אֶמְחָצֵם"
@@ -1077,7 +1077,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:40",
-    "trans": "",
+    "trans": "그리고 당신께서 전쟁을 위하여 힘으로 나에게 띠 띠우셨고, 나를 거슬러 일어나는 자들을 내 아래 굽히셨습니다.",
     "words": [
       {
         "g": "וַתְּאַזְּרֵנִי"
@@ -1102,7 +1102,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:41",
-    "trans": "",
+    "trans": "그리고 나의 원수들, 당신께서 나에게 그들의 목덜미(오레프)를 주셨으니, 나를 미워하는 자들, 내가 그들을 끊었습니다.",
     "words": [
       {
         "g": "וְאֹיְבַי"
@@ -1127,7 +1127,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:42",
-    "trans": "",
+    "trans": "그들이 부르짖었으나 구원할 자가 없었고, 여호와께 (부르짖었으나) 그가 그들에게 대답하지 않으셨다.",
     "words": [
       {
         "g": "יְשַׁוְּעוּ"
@@ -1149,7 +1149,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:43",
-    "trans": "",
+    "trans": "그리고 내가 그들을 바람 앞의 티끌처럼 부수고, 거리의 진흙처럼 그들을 쏟아 버렸다.",
     "words": [
       {
         "g": "וְאֶשְׁחָקֵם"
@@ -1174,7 +1174,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:44",
-    "trans": "",
+    "trans": "당신께서 나를 백성의 다툼에서 건지시고, 나를 민족들의 머리로 세우시니, 내가 알지 못한 백성이 나를 섬깁니다.",
     "words": [
       {
         "g": "תְּפַלְּטֵנִי"
@@ -1208,7 +1208,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:45",
-    "trans": "",
+    "trans": "귀의 들음으로 그들이 나에게 순종하고, 이방의 아들들(베네 네카르)이 나에게 굽실거립니다(예카하슈).",
     "words": [
       {
         "g": "לְשֵׁמַע"
@@ -1233,7 +1233,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:46",
-    "trans": "",
+    "trans": "이방의 아들들이 시들고, 그들의 요새들에서 떨며 나옵니다.",
     "words": [
       {
         "g": "בְּנֵי־נֵכָר"
@@ -1252,7 +1252,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:47",
-    "trans": "",
+    "trans": "여호와는 살아 계신다! 그리고 나의 반석이 송축받으시기를! 그리고 나의 구원의 하나님이 높임받으시기를!",
     "words": [
       {
         "g": "חַי־יְהוָה"
@@ -1277,7 +1277,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:48",
-    "trans": "",
+    "trans": "나를 위하여 원수 갚음을 주시고 백성들을 내 아래 굴복시키시는 그 하나님(하엘),",
     "words": [
       {
         "g": "הָאֵל"
@@ -1305,7 +1305,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:49",
-    "trans": "",
+    "trans": "나를 나의 원수들에게서 건지시는 이시여, 또한 나를 거슬러 일어나는 자들 위로 당신께서 나를 높이시고, 폭력(하마스)의 사람에게서 나를 건지십니다.",
     "words": [
       {
         "g": "מְפַלְּטִי"
@@ -1336,7 +1336,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:50",
-    "trans": "",
+    "trans": "그러므로 내가 민족들 가운데서 당신을 찬양하고(오데카), 여호와여, 당신의 이름을 노래하리이다(아잠메라).",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -1361,7 +1361,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms18'] = [
   },
   {
     "ref": "시편 18:51",
-    "trans": "",
+    "trans": "그의 왕에게 구원들을 크게 하시고, 그의 기름 부음 받은 자(메시호)에게, 다윗과 그의 씨에게 영원히 인애(헤세드)를 행하시는 이시다.\"",
     "words": [
       {
         "g": "מגדל"

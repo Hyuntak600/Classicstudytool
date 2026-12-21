@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   {
     "ref": "시편 108:1",
-    "trans": "",
+    "trans": "노래, 다윗의 노래.",
     "words": [
       {
         "g": "שִׁיר"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:2",
-    "trans": "",
+    "trans": "나의 마음이 굳게 정하여졌습니다(나콘), 하나님이여. 내가 노래하고 찬송하리니, 또한 나의 영광(케보디)도 (그리하리이다).",
     "words": [
       {
         "g": "נָכוֹן"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:3",
-    "trans": "",
+    "trans": "깨어라, 비파와 수금아. 내가 새벽을 깨우리라.",
     "words": [
       {
         "g": "עוּרָה"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:4",
-    "trans": "",
+    "trans": "내가 백성들 가운데서 당신을 찬양하리이다, 여호와여. 민족들(레움밈) 가운데서 당신을 찬송하리이다.",
     "words": [
       {
         "g": "אוֹדְךָ"
@@ -88,7 +88,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:5",
-    "trans": "",
+    "trans": "당신의 인애가 하늘 위로 크고, 당신의 진실이 구름(쉐하킴)까지 (크기) 때문입니다.",
     "words": [
       {
         "g": "כִּי־גָדוֹל"
@@ -110,7 +110,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:6",
-    "trans": "",
+    "trans": "하늘 위로 높이 들리소서, 하나님이여, 온 땅 위에 당신의 영광이 (있게 하소서).",
     "words": [
       {
         "g": "רוּמָה"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:7",
-    "trans": "",
+    "trans": "당신께서 사랑하시는 자들이 건짐을 받도록, 당신의 오른손으로 구원하시고 나에게 대답하소서.",
     "words": [
       {
         "g": "לְמַעַן"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:8",
-    "trans": "",
+    "trans": "하나님께서 그의 거룩함으로 말씀하셨다. \"내가 크게 기뻐하리니, 내가 세겜을 나누고 숙곳 골짜기를 재리라.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:9",
-    "trans": "",
+    "trans": "길르앗이 나의 것이요 므낫세가 나의 것이며, 에브라임은 나의 머리의 요새요, 유다는 나의 홀(메호케키)이다.",
     "words": [
       {
         "g": "לִי"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:10",
-    "trans": "",
+    "trans": "모압은 나의 씻는 대야요, 에돔 위에 내가 나의 신을 던지리라. 블레셋 위에 내가 외치리라(에트로아).\"",
     "words": [
       {
         "g": "מוֹאָב"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:11",
-    "trans": "",
+    "trans": "누가 나를 요새의 성읍으로 데려가겠으며, 누가 나를 에돔까지 인도하겠습니까?",
     "words": [
       {
         "g": "מִי"
@@ -287,7 +287,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:12",
-    "trans": "",
+    "trans": "하나님이여, 당신께서 우리를 물리치지 않으셨습니까? 그리고 하나님이여, 우리의 군대들과 함께 나가지 않으십니까?",
     "words": [
       {
         "g": "הֲלֹא־אֱלֹהִים"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:13",
-    "trans": "",
+    "trans": "대적에게서 우리에게 도움을 주소서. 사람(아담)의 구원은 헛것(샤웨)입니다.",
     "words": [
       {
         "g": "הָבָה־לָּנוּ"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms108'] = [
   },
   {
     "ref": "시편 108:14",
-    "trans": "",
+    "trans": "하나님 안에서 우리가 용맹을 행하리니, 그가 우리의 대적들을 짓밟으시리라.",
     "words": [
       {
         "g": "בֵּאלֹהִים"

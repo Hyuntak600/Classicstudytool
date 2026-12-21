@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   {
     "ref": "시편 34:1",
-    "trans": "",
+    "trans": "다윗의 것, 그가 아비멜렉 앞에서 그의 분별(타으모)을 바꾸었을(미친 체하였을) 때에, 그가 그를 쫓아내어 그가 떠나갔다.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:2",
-    "trans": "",
+    "trans": "내가 여호와를 모든 때에 송축하리니, 그의 찬양이 항상 내 입에 있으리라.",
     "words": [
       {
         "g": "אֲבָרֲכָה"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:3",
-    "trans": "",
+    "trans": "여호와 안에서 나의 영혼(나프쉬)이 자랑하리니, 겸손한 자들(아나윔)이 듣고 기뻐하리라.",
     "words": [
       {
         "g": "בַּיהוָה"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:4",
-    "trans": "",
+    "trans": "나와 함께 여호와를 크게 하라(갇들루). 그리고 우리가 함께 그의 이름을 높이자.",
     "words": [
       {
         "g": "גַּדְּלוּ"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:5",
-    "trans": "",
+    "trans": "내가 여호와를 찾았더니(다라쉬티) 그가 나에게 대답하셨고, 나의 모든 두려움들(메구로타이)에서 나를 건지셨다.",
     "words": [
       {
         "g": "דָּרַשְׁתִּי"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:6",
-    "trans": "",
+    "trans": "그들이 그를 바라보고 빛났으니(나하루), 그들의 얼굴이 부끄러워지지 않으리라.",
     "words": [
       {
         "g": "הִבִּיטוּ"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:7",
-    "trans": "",
+    "trans": "이 고난받는 자가 불렀더니 여호와께서 들으시고, 그의 모든 괴로움들에서 그를 구원하셨다.",
     "words": [
       {
         "g": "זֶה"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:8",
-    "trans": "",
+    "trans": "여호와의 사자(말아크 야훼)가 그를 경외하는 자들 둘레에 진을 치고, 그들을 건지신다.",
     "words": [
       {
         "g": "חֹנֶה"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:9",
-    "trans": "",
+    "trans": "맛보고 보라, 여호와께서 좋으심을. 복되도다 그 안에 피하는 사내(게베르)는.",
     "words": [
       {
         "g": "טַעֲמוּ"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:10",
-    "trans": "",
+    "trans": "여호와를 경외하라, 그의 거룩한 자들아. 그를 경외하는 자들에게는 부족함(마흐소르)이 없기 때문이다.",
     "words": [
       {
         "g": "יְראוּ"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:11",
-    "trans": "",
+    "trans": "젊은 사자들(케피림)은 궁핍하고 굶주리나, 여호와를 찾는 자들은 모든 좋은 것이 부족하지 않으리라.",
     "words": [
       {
         "g": "כְּפִירִים"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:12",
-    "trans": "",
+    "trans": "오라, 아들들아, 나에게 들으라. 여호와를 경외하는 것을 내가 너희에게 가르치리라.",
     "words": [
       {
         "g": "לְכוּ־בָנִים"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:13",
-    "trans": "",
+    "trans": "누가 생명을 기뻐하며, 좋은 것을 보려고 날들을 사랑하는 사람(이쉬)이냐?",
     "words": [
       {
         "g": "מִי־הָאִישׁ"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:14",
-    "trans": "",
+    "trans": "너의 혀를 악에서, 너의 입술을 속임을 말하는 데서 지키라.",
     "words": [
       {
         "g": "נְצֹר"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:15",
-    "trans": "",
+    "trans": "악에서 떠나 좋은 것을 행하라. 평화(샬롬)를 찾고 그것을 쫓으라.",
     "words": [
       {
         "g": "סוּר"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:16",
-    "trans": "",
+    "trans": "여호와의 눈은 의인들을 향하고, 그의 귀는 그들의 부르짖음을 향한다.",
     "words": [
       {
         "g": "עֵינֵי"
@@ -403,7 +403,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:17",
-    "trans": "",
+    "trans": "여호와의 얼굴은 악을 행하는 자들을 향하니, 땅에서 그들의 기억을 끊으시려는 것이다.",
     "words": [
       {
         "g": "פְּנֵי"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:18",
-    "trans": "",
+    "trans": "그들이 부르짖으면 여호와께서 들으시고, 그들의 모든 괴로움들에서 그들을 건지셨다.",
     "words": [
       {
         "g": "צָעֲקוּ"
@@ -453,7 +453,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:19",
-    "trans": "",
+    "trans": "여호와는 마음이 깨진 자들(니쉬베레 레브)에게 가까우시고, 영이 짓눌린 자들(다크에 루아흐)을 구원하신다.",
     "words": [
       {
         "g": "קָרוֹב"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:20",
-    "trans": "",
+    "trans": "의인의 악들(고난들)이 많으나, 그 모든 것에서 여호와께서 그를 건지신다.",
     "words": [
       {
         "g": "רַבּוֹת"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:21",
-    "trans": "",
+    "trans": "그가 그의 모든 뼈들을 지키시니, 그것들 중의 하나도 꺾이지 않았다.",
     "words": [
       {
         "g": "שֹׁמֵר"
@@ -525,7 +525,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:22",
-    "trans": "",
+    "trans": "악이 악인을 죽이고, 의인을 미워하는 자들은 죄 있다 함을 받으리라(예에샤무).",
     "words": [
       {
         "g": "תְּמוֹתֵת"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms34'] = [
   },
   {
     "ref": "시편 34:23",
-    "trans": "",
+    "trans": "여호와께서 그의 종들의 영혼(네페쉬)을 구속하시니(포데), 그에게 피하는 모든 자들은 죄 있다 함을 받지 않으리라.",
     "words": [
       {
         "g": "פּוֹדֶה"

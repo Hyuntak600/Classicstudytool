@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   {
     "ref": "시편 102:1",
-    "trans": "",
+    "trans": "고난받는 자가 약해져(야아토프) 여호와 앞에 그의 탄식을 쏟아 낼 때의 기도.",
     "words": [
       {
         "g": "תְּפִלָּה"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:2",
-    "trans": "",
+    "trans": "여호와여, 나의 기도를 들으소서. 나의 부르짖음이 당신께 이르게 하소서.",
     "words": [
       {
         "g": "יְהוָה"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:3",
-    "trans": "",
+    "trans": "나의 고난의 날에 당신의 얼굴을 나에게서 숨기지 마소서. 당신의 귀를 나에게 기울이소서. 내가 부르는 날에 서둘러 나에게 대답하소서.",
     "words": [
       {
         "g": "אַל־תַּסְתֵּר"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:4",
-    "trans": "",
+    "trans": "나의 날들이 연기 속에서 다하였고, 나의 뼈들이 화로처럼(케모케드) 탔기 때문입니다.",
     "words": [
       {
         "g": "כִּי־כָלוּ"
@@ -124,7 +124,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:5",
-    "trans": "",
+    "trans": "나의 마음이 풀처럼 맞아 말랐으니, 내가 나의 빵 먹는 것도 잊었습니다.",
     "words": [
       {
         "g": "הוּכָּה־כָעֵשֶׂב"
@@ -149,7 +149,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:6",
-    "trans": "",
+    "trans": "나의 탄식의 소리 때문에 나의 뼈가 나의 살에 붙었습니다.",
     "words": [
       {
         "g": "מִקּוֹל"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:7",
-    "trans": "",
+    "trans": "내가 광야의 펠리컨(케아트)과 같고, 폐허들의 올빼미(코스) 같이 되었습니다.",
     "words": [
       {
         "g": "דָּמִיתִי"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:8",
-    "trans": "",
+    "trans": "내가 깨어 있으니(샤카드티), 지붕 위의 외로운 새(치포르 보데드) 같이 되었습니다.",
     "words": [
       {
         "g": "שָׁקַדְתִּי"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:9",
-    "trans": "",
+    "trans": "온종일 나의 원수들이 나를 모욕하고, 나를 미친 듯 조롱하는 자들(메홀라라이)이 나를 두고 맹세합니다.",
     "words": [
       {
         "g": "כָּל־הַיּוֹם"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:10",
-    "trans": "",
+    "trans": "내가 재를 빵처럼 먹고, 나의 마시는 것에 울음을 섞었기 때문입니다,",
     "words": [
       {
         "g": "כִּי־אֵפֶר"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:11",
-    "trans": "",
+    "trans": "당신의 노여움과 당신의 분노 때문에, 당신께서 나를 들어 올리셨다가 던지셨기 때문입니다.",
     "words": [
       {
         "g": "מִפְּנֵי־זַעַמְךָ"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:12",
-    "trans": "",
+    "trans": "나의 날들은 기울어 가는 그림자 같고, 나는 풀처럼 마릅니다.",
     "words": [
       {
         "g": "יָמַי"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:13",
-    "trans": "",
+    "trans": "그러나 당신, 여호와여, 영원히 앉아 계시고, 당신의 기억(지크르카)은 대대로 (있습니다).",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:14",
-    "trans": "",
+    "trans": "당신께서 일어나 시온을 불쌍히 여기시리니, 그것에게 은혜 베푸실 때(에트 레헨느나)이니, 정한 때(모에드)가 왔기 때문입니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:15",
-    "trans": "",
+    "trans": "당신의 종들이 그것의 돌들을 기뻐하고(라추), 그것의 티끌을 불쌍히 여기기 때문입니다.",
     "words": [
       {
         "g": "כִּי־רָצוּ"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:16",
-    "trans": "",
+    "trans": "그리고 민족들이 여호와의 이름을, 땅의 모든 왕들이 당신의 영광을 경외하리이다.",
     "words": [
       {
         "g": "וְיִירְאוּ"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:17",
-    "trans": "",
+    "trans": "여호와께서 시온을 세우셨고, 그의 영광 가운데 나타나셨기 때문이다.",
     "words": [
       {
         "g": "כִּי־בָנָה"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:18",
-    "trans": "",
+    "trans": "그가 헐벗은 자들(하아르아르)의 기도에 돌이키시고, 그들의 기도를 멸시하지 않으셨다.",
     "words": [
       {
         "g": "פָּנָה"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:19",
-    "trans": "",
+    "trans": "이것이 다음 세대를 위하여 기록되리니, 창조될 백성(암 니브라)이 야(야흐)를 찬양하리라,",
     "words": [
       {
         "g": "תִּכָּתֶב"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:20",
-    "trans": "",
+    "trans": "그가 그의 거룩한 높은 곳에서 내려다보시고, 여호와께서 하늘에서 땅을 살피셨기 때문이다,",
     "words": [
       {
         "g": "כִּי־הִשְׁקִיף"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:21",
-    "trans": "",
+    "trans": "갇힌 자의 신음을 들으시고, 죽음의 아들들(베네 테무타)을 풀어 주시려고,",
     "words": [
       {
         "g": "לִשְׁמֹעַ"
@@ -549,7 +549,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:22",
-    "trans": "",
+    "trans": "시온에서 여호와의 이름을, 예루살렘에서 그의 찬양을 이야기하게 하시려고,",
     "words": [
       {
         "g": "לְסַפֵּר"
@@ -574,7 +574,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:23",
-    "trans": "",
+    "trans": "백성들과 왕국들이 함께 모여 여호와를 섬길 때에.",
     "words": [
       {
         "g": "בְּהִקָּבֵץ"
@@ -599,7 +599,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:24",
-    "trans": "",
+    "trans": "그가 길에서 나의 힘을 꺾으시고, 나의 날들을 짧게 하셨다.",
     "words": [
       {
         "g": "עִנָּה"
@@ -621,7 +621,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:25",
-    "trans": "",
+    "trans": "내가 말하리라. \"나의 하나님(엘리)이여, 나의 날들의 절반에 나를 데려가지(타알레니) 마소서. 당신의 해들은 대대로 (있습니다).",
     "words": [
       {
         "g": "אֹמַר"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:26",
-    "trans": "",
+    "trans": "옛날에(레파님) 당신께서 땅의 기초를 놓으셨으니, 하늘은 당신의 손들의 일입니다.",
     "words": [
       {
         "g": "לְפָנִים"
@@ -677,7 +677,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:27",
-    "trans": "",
+    "trans": "그것들은 망하나 당신은 서 계시니(타아모드), 그것들은 모두 옷처럼 낡아지리니, 당신께서 그것들을 겉옷처럼 바꾸시면 그것들이 바뀌리이다.",
     "words": [
       {
         "g": "הֵמָּה"
@@ -714,7 +714,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:28",
-    "trans": "",
+    "trans": "그러나 당신은 그이시니(앗타 후), 당신의 해들은 끝나지 않으리이다.",
     "words": [
       {
         "g": "וְאַתָּה־הוּא"
@@ -733,7 +733,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms102'] = [
   },
   {
     "ref": "시편 102:29",
-    "trans": "",
+    "trans": "당신의 종들의 아들들이 거하고, 그들의 씨가 당신 앞에 굳게 서리이다.\"",
     "words": [
       {
         "g": "בְּנֵי־עֲבָדֶיךָ"

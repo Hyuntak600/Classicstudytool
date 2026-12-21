@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   {
     "ref": "역대하 8:1",
-    "trans": "",
+    "trans": "그리고 솔로몬이 여호와의 집과 그의 집을 지은 이십 년의 끝에,",
     "words": [
       {
         "g": "וַיְהִי"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:2",
-    "trans": "",
+    "trans": "후람이 솔로몬에게 준 성읍들을 솔로몬이 지었다. 그리고 그가 거기에 이스라엘의 자손들을 거주하게 하였다",
     "words": [
       {
         "g": "וְהֶעָרִים"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:3",
-    "trans": "",
+    "trans": "그리고 솔로몬이 하맛소바로 가서 그것을 이겼다(바예헤자크 알레하)",
     "words": [
       {
         "g": "וַיֵּלֶךְ"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:4",
-    "trans": "",
+    "trans": "그리고 그가 광야에 있는 다드몰과, 그가 하맛에 지은 모든 저장 성읍들을 지었다",
     "words": [
       {
         "g": "וַיִּבֶן"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:5",
-    "trans": "",
+    "trans": "그리고 그가 위 벧호론과 아래 벧호론, 성벽들과 문짝들과 빗장을 가진 견고한 성읍들을 지었다",
     "words": [
       {
         "g": "וַיִּבֶן"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:6",
-    "trans": "",
+    "trans": "그리고 바알랏과 솔로몬에게 속한 모든 저장 성읍들과 모든 병거의 성읍들과 기병의 성읍들과, 솔로몬이 예루살렘과 레바논과 그의 다스리는 온 땅에서 짓기를 바란 모든 것을 (지었다)",
     "words": [
       {
         "g": "וְאֶת־בַּעֲלָת"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:7",
-    "trans": "",
+    "trans": "이스라엘에 속하지 않은 헷 사람과 아모리 사람과 브리스 사람과 히위 사람과 여부스 사람 중에서 남은 모든 백성,",
     "words": [
       {
         "g": "כָּל־הָעָם"
@@ -304,7 +304,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:8",
-    "trans": "",
+    "trans": "그들의 뒤에 그 땅에 남은 그들의 아들들, 이스라엘의 자손들이 끝내지 못한 자들을 솔로몬이 이날까지 강제 노역으로 올렸다",
     "words": [
       {
         "g": "מִן־בְּנֵיהֶם"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:9",
-    "trans": "",
+    "trans": "그러나 이스라엘의 자손들 중에서는 솔로몬이 그의 일을 위하여 종을 삼지 않았다. 그들은 전쟁의 사람들과 그의 장교들의 지휘관들과 그의 병거와 그의 기병의 지휘관들이었기 때문이다",
     "words": [
       {
         "g": "וּמִן־בְּנֵי"
@@ -408,7 +408,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:10",
-    "trans": "",
+    "trans": "그리고 이들은 솔로몬 왕에게 속한 관리장들의 지휘관들이었으니, 이백오십 명이 백성을 지휘하였다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:11",
-    "trans": "",
+    "trans": "그리고 파라오의 딸을 솔로몬이 다윗의 성에서 그가 그녀를 위하여 지은 집으로 올라오게 하였다, 그가 말하기를 \"나의 아내가 이스라엘 왕 다윗의 집에 거주하지 못하리라, 여호와의 궤가 그것들에 왔으니 그것들은 거룩하기 때문이다\" 하였기 때문이다",
     "words": [
       {
         "g": "וְאֶת־בַּת־פַּרְעֹה"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:12",
-    "trans": "",
+    "trans": "그때에 솔로몬이 그가 현관 앞에 지은 여호와의 제단 위에 여호와께 번제들을 올렸다",
     "words": [
       {
         "g": "אָז"
@@ -558,7 +558,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:13",
-    "trans": "",
+    "trans": "그리고 날마다의 일대로 모세의 명령대로 올리기를, 안식일들과 초하루들과 정한 절기들, 해마다 세 번, 무교절과 칠칠절과 초막절에 (하였다)",
     "words": [
       {
         "g": "וּבִדְבַר־יוֹם"
@@ -616,7 +616,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:14",
-    "trans": "",
+    "trans": "그리고 그가 그의 아버지 다윗의 규례대로 제사장들의 반열들을 그들의 섬기는 일 위에, 레위인들을 그들의 지킴 위에 세워, 날마다의 일대로 제사장들 앞에서 찬양하고 섬기게 하였고, 문지기들을 그들의 반열들대로 각 문에 (세웠다). 하나님의 사람 다윗의 명령이 그러하였기 때문이다",
     "words": [
       {
         "g": "וַיַּעֲמֵד"
@@ -692,7 +692,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:15",
-    "trans": "",
+    "trans": "그리고 그들이 모든 일과 보물들에 대하여 제사장들과 레위인들에 대한 왕의 명령에서 떠나지 않았다",
     "words": [
       {
         "g": "וְלֹא"
@@ -723,7 +723,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:16",
-    "trans": "",
+    "trans": "그리고 솔로몬의 모든 일이 여호와의 집의 기초를 놓는 날까지, 그리고 그것을 마칠 때까지 준비되었다. 여호와의 집이 완성되었다(샬렘)",
     "words": [
       {
         "g": "וַתִּכֹּן"
@@ -760,7 +760,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:17",
-    "trans": "",
+    "trans": "그때에 솔로몬이 에돔 땅 바닷가에 있는 에시온게벨과 엘롯으로 갔다",
     "words": [
       {
         "g": "אָז"
@@ -794,7 +794,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB8'] = [
   },
   {
     "ref": "역대하 8:18",
-    "trans": "",
+    "trans": "그리고 후람이 그의 종들의 손으로 그에게 배들과 바다를 아는 종들을 보냈다. 그리고 그들이 솔로몬의 종들과 함께 오빌로 가서 거기에서 금 사백오십 달란트를 취하여 솔로몬 왕에게 가져왔다",
     "words": [
       {
         "g": "וַיִּשְׁלַח־לוֹ"

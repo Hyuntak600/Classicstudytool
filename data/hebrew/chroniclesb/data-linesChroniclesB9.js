@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   {
     "ref": "역대하 9:1",
-    "trans": "",
+    "trans": "그리고 스바의 여왕이 솔로몬의 소문을 들었다. 그리고 그녀가 어려운 질문들로 솔로몬을 시험하러 매우 무거운 군대와, 향품과 많은 금과 귀한 돌을 실은 낙타들과 함께 예루살렘으로 왔다. 그리고 그녀가 솔로몬에게 와서 그녀의 마음과 함께 있던 모든 것을 그와 함께 말하였다",
     "words": [
       {
         "g": "וּמַלְכַּת־שְׁבָא"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:2",
-    "trans": "",
+    "trans": "그리고 솔로몬이 그녀에게 그녀의 모든 말들을 알려 주었다. 솔로몬에게서 숨겨져 그가 그녀에게 알려 주지 못한 말이 없었다",
     "words": [
       {
         "g": "וַיַּגֶּד־לָהּ"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:3",
-    "trans": "",
+    "trans": "그리고 스바의 여왕이 솔로몬의 지혜와 그가 지은 집을 보았다",
     "words": [
       {
         "g": "וַתֵּרֶא"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:4",
-    "trans": "",
+    "trans": "그리고 그의 상의 음식과 그의 종들의 앉은 자리와 그의 섬기는 자들의 서 있는 것과 그들의 옷들과 그의 술 맡은 자들과 그들의 옷들과 그가 여호와의 집으로 올라가는 그의 오르막(알리야토)을 (보았다). 그리고 그녀에게 더 이상 숨이 없었다",
     "words": [
       {
         "g": "וּמַאֲכַל"
@@ -220,7 +220,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:5",
-    "trans": "",
+    "trans": "그리고 그녀가 왕에게 말하였다. \"내가 나의 땅에서 당신의 일들과 당신의 지혜에 대하여 들은 말이 진실이었습니다.",
     "words": [
       {
         "g": "וַתֹּאמֶר"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:6",
-    "trans": "",
+    "trans": "그러나 내가 와서 나의 눈이 보기까지 그들의 말들을 믿지 않았습니다. 그리고 보소서, 당신의 지혜의 큼의 절반도 나에게 알려지지 않았습니다. 당신께서 내가 들은 소문보다 더하셨습니다.",
     "words": [
       {
         "g": "וְלֹא־הֶאֱמַנְתִּי"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:7",
-    "trans": "",
+    "trans": "당신의 사람들은 복이 있고, 당신 앞에 항상 서서 당신의 지혜를 듣는 이 당신의 종들은 복이 있습니다.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:8",
-    "trans": "",
+    "trans": "여호와 당신의 하나님께서 찬양받으시기를, 그가 당신을 기뻐하시어 당신을 그의 보좌에 여호와 당신의 하나님을 위한 왕으로 두셨습니다. 당신의 하나님께서 이스라엘을 사랑하시어 그를 영원히 서게 하시므로, 그가 당신을 그들 위에 왕으로 두셔서 재판과 의를 행하게 하셨습니다.\"",
     "words": [
       {
         "g": "יְהִי"
@@ -422,7 +422,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:9",
-    "trans": "",
+    "trans": "그리고 그녀가 왕에게 금 백이십 달란트와 매우 많은 향품과 귀한 돌을 주었다. 스바의 여왕이 솔로몬 왕에게 준 그 향품 같은 것이 없었다",
     "words": [
       {
         "g": "וַתִּתֵּן"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:10",
-    "trans": "",
+    "trans": "그리고 또한 오빌에서 금을 가져온 후람의 종들과 솔로몬의 종들이 백단목 나무와 귀한 돌을 가져왔다",
     "words": [
       {
         "g": "וְגַם־עַבְדֵי"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:11",
-    "trans": "",
+    "trans": "그리고 왕이 백단목 나무로 여호와의 집과 왕의 집을 위한 계단들(메실로트)과, 노래하는 자들을 위한 수금들과 비파들을 만들었다. 그리고 그것들 같은 것이 전에 유다 땅에서 보이지 않았다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:12",
-    "trans": "",
+    "trans": "그리고 솔로몬 왕이 스바의 여왕에게 그녀가 청한 그녀의 모든 바라는 것을, 그녀가 왕에게 가져온 것 외에도 주었다. 그리고 그녀가 돌이켜 그녀와 그녀의 종들이 그녀의 땅으로 갔다",
     "words": [
       {
         "g": "וְהַמֶּלֶךְ"
@@ -636,7 +636,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:13",
-    "trans": "",
+    "trans": "그리고 한 해에 솔로몬에게 온 금의 무게는 금 육백육십육 달란트였다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -682,7 +682,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:14",
-    "trans": "",
+    "trans": "상인들과 장사꾼들이 가져온 것 외에도. 그리고 아라비아의 모든 왕들과 그 땅의 총독들이 솔로몬에게 금과 은을 가져왔다",
     "words": [
       {
         "g": "לְבַד"
@@ -728,7 +728,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:15",
-    "trans": "",
+    "trans": "그리고 솔로몬 왕이 쳐서 늘린 금으로 큰 방패 이백을 만들었다. 한 큰 방패에 쳐서 늘린 금 육백 (세겔)을 올렸다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -777,7 +777,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:16",
-    "trans": "",
+    "trans": "그리고 쳐서 늘린 금으로 작은 방패 삼백을 (만들었다). 한 작은 방패에 금 삼백 (세겔)을 올렸다. 그리고 왕이 그것들을 레바논 숲의 집에 두었다",
     "words": [
       {
         "g": "וּשְׁלֹשׁ־מֵאוֹת"
@@ -829,7 +829,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:17",
-    "trans": "",
+    "trans": "그리고 왕이 큰 상아 보좌를 만들어 그것을 순금으로 입혔다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -857,7 +857,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:18",
-    "trans": "",
+    "trans": "그리고 보좌에 여섯 계단과 금 발등상(케베쉬)이 보좌에 붙어 있었다. 그리고 앉는 자리의 이쪽과 저쪽에 팔걸이들이 있었고, 두 사자가 팔걸이들 곁에 서 있었다",
     "words": [
       {
         "g": "וְשֵׁשׁ"
@@ -915,7 +915,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:19",
-    "trans": "",
+    "trans": "그리고 열두 사자가 여섯 계단 위 이쪽과 저쪽에 서 있었다. 모든 왕국에 그렇게 만들어진 것이 없었다",
     "words": [
       {
         "g": "וּשְׁנֵים"
@@ -958,7 +958,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:20",
-    "trans": "",
+    "trans": "그리고 솔로몬 왕의 모든 마시는 그릇들은 금이었고, 레바논 숲의 집의 모든 그릇들은 정금이었다. 은은 솔로몬의 날들에 아무것으로도 여겨지지 않았다",
     "words": [
       {
         "g": "וְכֹל"
@@ -1019,7 +1019,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:21",
-    "trans": "",
+    "trans": "왕의 배들이 후람의 종들과 함께 다시스로 갔기 때문이다. 삼 년에 한 번 다시스의 배들이 금과 은과 상아들과 원숭이들과 공작들을 싣고 왔다",
     "words": [
       {
         "g": "כִּי־אֳנִיּוֹת"
@@ -1083,7 +1083,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:22",
-    "trans": "",
+    "trans": "그리고 솔로몬 왕이 땅의 모든 왕들보다 부와 지혜에 커졌다",
     "words": [
       {
         "g": "וַיִּגְדַּל"
@@ -1114,7 +1114,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:23",
-    "trans": "",
+    "trans": "그리고 땅의 모든 왕들이 솔로몬의 얼굴을 구하여 하나님께서 그의 마음에 두신 그의 지혜를 들으려 하였다",
     "words": [
       {
         "g": "וְכֹל"
@@ -1154,7 +1154,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:24",
-    "trans": "",
+    "trans": "그리고 그들이 각 사람이 그의 예물, 은 그릇들과 금 그릇들과 옷들과 무기와 향품들과 말들과 노새들을 해마다의 일로 가져왔다",
     "words": [
       {
         "g": "וְהֵם"
@@ -1206,7 +1206,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:25",
-    "trans": "",
+    "trans": "그리고 솔로몬에게 말들과 병거들을 위한 외양간 사천과 기병 만 이천이 있었다. 그리고 그가 그들을 병거의 성읍들과 예루살렘에 왕과 함께 두었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -1258,7 +1258,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:26",
-    "trans": "",
+    "trans": "그리고 그가 강에서부터 블레셋 사람들의 땅까지, 그리고 이집트의 경계까지 모든 왕들을 다스렸다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -1292,7 +1292,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:27",
-    "trans": "",
+    "trans": "그리고 왕이 예루살렘에서 은을 돌들같이 두었고, 백향목을 평지에 있는 돌무화과나무들같이 많게 두었다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -1332,7 +1332,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:28",
-    "trans": "",
+    "trans": "그리고 그들이 이집트와 모든 땅들에서 솔로몬에게 말들을 내왔다",
     "words": [
       {
         "g": "וּמוֹצִיאִים"
@@ -1354,7 +1354,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:29",
-    "trans": "",
+    "trans": "그리고 솔로몬의 나머지 일들, 처음 것들과 나중 것들은 선지자 나단의 일들과 실로 사람 아히야의 예언(네부아트)과 느밧의 아들 여로보암에 대한 선견자 잇도의 환상들(하조트)에 기록되지 않았느냐?",
     "words": [
       {
         "g": "וּשְׁאָר"
@@ -1415,7 +1415,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:30",
-    "trans": "",
+    "trans": "그리고 솔로몬이 예루살렘에서 온 이스라엘 위에 사십 년을 다스렸다",
     "words": [
       {
         "g": "וַיִּמְלֹךְ"
@@ -1440,7 +1440,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB9'] = [
   },
   {
     "ref": "역대하 9:31",
-    "trans": "",
+    "trans": "그리고 솔로몬이 그의 조상들과 함께 누웠다. 그리고 그들이 그를 그의 아버지 다윗의 성에 장사하였다. 그리고 그의 아들 르호보암이 그의 대신에 다스렸다",
     "words": [
       {
         "g": "וַיִּשְׁכַּב"

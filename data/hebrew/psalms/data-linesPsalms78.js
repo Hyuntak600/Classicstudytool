@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   {
     "ref": "시편 78:1",
-    "trans": "",
+    "trans": "아삽의 마스길. 귀 기울이라, 나의 백성아, 나의 가르침(토라티)에. 나의 입의 말들에 너희의 귀를 기울이라.",
     "words": [
       {
         "g": "מַשְׂכִּיל"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:2",
-    "trans": "",
+    "trans": "내가 비유(마샬)로 나의 입을 열고, 옛날(케뎀)의 수수께끼들(히도트)을 쏟아 내리라,",
     "words": [
       {
         "g": "אֶפְתְּחָה"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:3",
-    "trans": "",
+    "trans": "우리가 듣고 알았으며 우리의 조상들이 우리에게 이야기한 것들을.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:4",
-    "trans": "",
+    "trans": "우리가 그들의 아들들에게 숨기지 않고, 다음 세대에게 여호와의 찬양들과 그의 힘(에주조)과 그가 행하신 그의 놀라운 일들을 이야기하리라.",
     "words": [
       {
         "g": "לֹא"
@@ -124,7 +124,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:5",
-    "trans": "",
+    "trans": "그가 야곱 안에 증거(에두트)를 세우시고, 이스라엘 안에 가르침(토라)을 두셨으니, 그가 우리의 조상들에게 명령하사 그것들을 그들의 아들들에게 알게 하신 것이다,",
     "words": [
       {
         "g": "וַיָּקֶם"
@@ -164,7 +164,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:6",
-    "trans": "",
+    "trans": "다음 세대, 태어날 아들들이 알고, 그들이 일어나 그들의 아들들에게 이야기하게 하려고,",
     "words": [
       {
         "g": "לְמַעַן"
@@ -198,7 +198,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:7",
-    "trans": "",
+    "trans": "그리고 그들이 하나님께 그들의 의지함(키슬람)을 두고, 하나님(엘)의 행하신 일들을 잊지 않으며, 그의 명령들을 지키게 하려고,",
     "words": [
       {
         "g": "וְיָשִׂימוּ"
@@ -229,7 +229,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:8",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 조상들처럼 고집 세고 거역하는 세대(도르 소레르 우모레), 그들의 마음을 굳게 하지 않고 그 영이 하나님(엘)과 함께 신실하지 않은 세대가 되지 않게 하려고.",
     "words": [
       {
         "g": "וְלֹא"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:9",
-    "trans": "",
+    "trans": "에브라임의 아들들, 무장하고 활을 쏘는 자들이 전쟁의 날에 돌아섰다.",
     "words": [
       {
         "g": "בְּנֵי־אֶפְרַיִם"
@@ -297,7 +297,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:10",
-    "trans": "",
+    "trans": "그들이 하나님의 언약을 지키지 않았고, 그의 가르침 안에서 걷기를 거절하였다.",
     "words": [
       {
         "g": "לֹא"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:11",
-    "trans": "",
+    "trans": "그리고 그들이 그의 행하신 일들과 그가 그들에게 보이신 그의 놀라운 일들을 잊었다.",
     "words": [
       {
         "g": "וַיִּשְׁכְּחוּ"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:12",
-    "trans": "",
+    "trans": "그들의 조상들 앞에서 그가 이집트 땅, 소안 들에서 놀라운 일을 행하셨다.",
     "words": [
       {
         "g": "נֶגֶד"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:13",
-    "trans": "",
+    "trans": "그가 바다를 쪼개어 그들을 지나가게 하시고, 물을 무더기(네드)처럼 세우셨다.",
     "words": [
       {
         "g": "בָּקַע"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:14",
-    "trans": "",
+    "trans": "그리고 그가 낮에는 구름으로, 그리고 온 밤에는 불의 빛으로 그들을 인도하셨다.",
     "words": [
       {
         "g": "וַיַּנְחֵם"
@@ -422,7 +422,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:15",
-    "trans": "",
+    "trans": "그가 광야에서 바위들을 쪼개시고, 큰 깊음들(테호모트)처럼 많이 마시게 하셨다.",
     "words": [
       {
         "g": "יְבַקַּע"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:16",
-    "trans": "",
+    "trans": "그리고 그가 바위에서 시내들을 내시고, 강물처럼 물을 흘러내리게 하셨다.",
     "words": [
       {
         "g": "וַיּוֹצִא"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:17",
-    "trans": "",
+    "trans": "그러나 그들이 다시 그에게 죄를 짓고, 메마른 땅(치야)에서 지극히 높으신 이(엘욘)를 거역하였다.",
     "words": [
       {
         "g": "וַיּוֹסִיפוּ"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:18",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 마음으로 하나님(엘)을 시험하여, 그들의 영혼(나프샴)을 위하여 음식을 구하였다.",
     "words": [
       {
         "g": "וַיְנַסּוּ־אֵל"
@@ -516,7 +516,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:19",
-    "trans": "",
+    "trans": "그리고 그들이 하나님을 거슬러 말하였다. \"하나님(엘)이 광야에서 상을 차릴 수 있겠느냐?",
     "words": [
       {
         "g": "וַיְדַבְּרוּ"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:20",
-    "trans": "",
+    "trans": "보라, 그가 바위를 치시니 물이 흘러나오고 시내들이 넘쳤으나, 또한 그가 빵을 줄 수 있겠느냐? 그가 그의 백성을 위하여 고기를 준비하겠느냐?\"",
     "words": [
       {
         "g": "הֵן"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:21",
-    "trans": "",
+    "trans": "그러므로 여호와께서 들으시고 노하셨으니(이트압바르), 불이 야곱을 향하여 타올랐고, 또한 코(진노)가 이스라엘을 향하여 올라갔다,",
     "words": [
       {
         "g": "לָכֵן"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:22",
-    "trans": "",
+    "trans": "그들이 하나님을 믿지 않았고, 그의 구원을 의지하지 않았기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:23",
-    "trans": "",
+    "trans": "그리고 그가 위의 구름(쉐하킴)에게 명령하시고, 하늘의 문들을 여셨다.",
     "words": [
       {
         "g": "וַיְצַו"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:24",
-    "trans": "",
+    "trans": "그리고 그가 그들 위에 먹을 만나를 비처럼 내리시고, 하늘의 곡식(데간 샤마임)을 그들에게 주셨다.",
     "words": [
       {
         "g": "וַיַּמְטֵר"
@@ -708,7 +708,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:25",
-    "trans": "",
+    "trans": "힘센 자들의 빵(레헴 압비림)을 사람(이쉬)이 먹었으니, 그가 그들에게 배부르게 양식(체다)을 보내셨다.",
     "words": [
       {
         "g": "לֶחֶם"
@@ -739,7 +739,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:26",
-    "trans": "",
+    "trans": "그가 하늘에서 동풍이 불게 하시고, 그의 힘으로 남풍을 이끄셨다.",
     "words": [
       {
         "g": "יַסַּע"
@@ -764,7 +764,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:27",
-    "trans": "",
+    "trans": "그리고 그가 그들 위에 고기를 티끌처럼, 날개 있는 새를 바다의 모래처럼 비처럼 내리셨다.",
     "words": [
       {
         "g": "וַיַּמְטֵר"
@@ -795,7 +795,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:28",
-    "trans": "",
+    "trans": "그리고 그가 그것을 그들의 진영 가운데, 그들의 거처들 둘레에 떨어뜨리셨다.",
     "words": [
       {
         "g": "וַיַּפֵּל"
@@ -817,7 +817,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:29",
-    "trans": "",
+    "trans": "그리고 그들이 먹고 매우 배불렀으니, 그들의 욕망(타아와탐)을 그가 그들에게 가져오셨다.",
     "words": [
       {
         "g": "וַיֹּאכְלוּ"
@@ -842,7 +842,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:30",
-    "trans": "",
+    "trans": "그들이 그들의 욕망에서 떠나지 않았을 때에, 그들의 음식이 아직 그들의 입에 있을 때에,",
     "words": [
       {
         "g": "לֹא־זָרוּ"
@@ -864,7 +864,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:31",
-    "trans": "",
+    "trans": "하나님의 코(진노)가 그들을 향하여 올라가서, 그들의 기름진 자들 가운데서 죽이시고, 이스라엘의 젊은이들을 꺾으셨다.",
     "words": [
       {
         "g": "וְאַף"
@@ -898,7 +898,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:32",
-    "trans": "",
+    "trans": "이 모든 것에도 그들이 다시 죄를 지었고, 그의 놀라운 일들을 믿지 않았다.",
     "words": [
       {
         "g": "בְּכָל־זֹאת"
@@ -917,7 +917,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:33",
-    "trans": "",
+    "trans": "그리고 그가 그들의 날들을 입김(헤벨)으로, 그들의 해들을 놀람(베할라) 속에서 다하게 하셨다.",
     "words": [
       {
         "g": "וַיְכַל־בַּהֶבֶל"
@@ -936,7 +936,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:34",
-    "trans": "",
+    "trans": "그가 그들을 죽이실 때에 그들이 그를 찾았고, 돌아와 하나님(엘)을 간절히 찾았다(쉬하루).",
     "words": [
       {
         "g": "אִם־הֲרָגָם"
@@ -955,7 +955,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:35",
-    "trans": "",
+    "trans": "그리고 그들이 하나님이 그들의 반석(추람)이시고, 지극히 높으신 하나님(엘 엘욘)이 그들의 구속자(고알람)이심을 기억하였다.",
     "words": [
       {
         "g": "וַיִּזְכְּרוּ"
@@ -980,7 +980,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:36",
-    "trans": "",
+    "trans": "그러나 그들이 그들의 입으로 그를 꾀었고(와예팟투후), 그들의 혀로 그에게 거짓말을 하였다.",
     "words": [
       {
         "g": "וַיְפַתּוּהוּ"
@@ -999,7 +999,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:37",
-    "trans": "",
+    "trans": "그들의 마음이 그와 함께 굳게 서지 않았고, 그들이 그의 언약 안에서 신실하지 않았다.",
     "words": [
       {
         "g": "וְלִבָּם"
@@ -1024,7 +1024,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:38",
-    "trans": "",
+    "trans": "그러나 그는 긍휼이 많으시니(라훔), 죄악(아온)을 덮으시고(예캅페르) 멸하지 않으시며, 그의 코(진노)를 많이 돌이키시고 그의 모든 분노를 일으키지 않으셨다.",
     "words": [
       {
         "g": "וְהוּא"
@@ -1061,7 +1061,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:39",
-    "trans": "",
+    "trans": "그리고 그가 그들이 육체(바사르)임을, 지나가고 돌아오지 않는 바람(루아흐)임을 기억하셨다.",
     "words": [
       {
         "g": "וַיִּזְכֹּר"
@@ -1089,7 +1089,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:40",
-    "trans": "",
+    "trans": "얼마나 많이 그들이 광야에서 그를 거역하였고, 사막(예쉬몬)에서 그를 슬프게 하였는가!",
     "words": [
       {
         "g": "כַּמָּה"
@@ -1111,7 +1111,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:41",
-    "trans": "",
+    "trans": "그리고 그들이 돌아와 하나님(엘)을 시험하고, 이스라엘의 거룩한 이를 괴롭혔다(히트우).",
     "words": [
       {
         "g": "וַיָּשׁוּבוּ"
@@ -1136,7 +1136,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:42",
-    "trans": "",
+    "trans": "그들이 그의 손과, 그가 그들을 대적에게서 구속하신(파담) 날을 기억하지 않았다,",
     "words": [
       {
         "g": "לֹא־זָכְרוּ"
@@ -1158,7 +1158,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:43",
-    "trans": "",
+    "trans": "그가 이집트에서 그의 표징들을, 소안 들에서 그의 기이한 일들(모페타우)을 두셨을 때를.",
     "words": [
       {
         "g": "אֲשֶׁר־שָׂם"
@@ -1180,7 +1180,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:44",
-    "trans": "",
+    "trans": "그리고 그가 그들의 강들을 피로 바꾸시니, 그들의 시내들을 그들이 마시지 못하였다.",
     "words": [
       {
         "g": "וַיַּהֲפֹךְ"
@@ -1202,7 +1202,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:45",
-    "trans": "",
+    "trans": "그가 그들에게 파리 떼(아로브)를 보내어 그들을 먹게 하시고, 개구리(체파르데아)를 (보내어) 그들을 멸하게 하셨다.",
     "words": [
       {
         "g": "יְשַׁלַּח"
@@ -1227,7 +1227,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:46",
-    "trans": "",
+    "trans": "그리고 그가 그들의 소출을 황충(하실)에게, 그들의 수고를 메뚜기(아르베)에게 주셨다.",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -1249,7 +1249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:47",
-    "trans": "",
+    "trans": "그가 그들의 포도나무를 우박으로, 그들의 뽕나무들(쉭모탐)을 서리(하나말)로 죽이셨다.",
     "words": [
       {
         "g": "יַהֲרֹג"
@@ -1271,7 +1271,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:48",
-    "trans": "",
+    "trans": "그리고 그가 그들의 가축을 우박에, 그들의 떼를 불꽃들(레샤핌)에 넘기셨다.",
     "words": [
       {
         "g": "וַיַּסְגֵּר"
@@ -1293,7 +1293,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:49",
-    "trans": "",
+    "trans": "그가 그들 위에 그의 코(진노)의 불타는 것, 분노와 노여움과 고난, 악한 사자들의 보냄(미쉴라흐트 말아케 라임)을 보내셨다.",
     "words": [
       {
         "g": "יְשַׁלַּח־בָּם"
@@ -1327,7 +1327,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:50",
-    "trans": "",
+    "trans": "그가 그의 코(진노)를 위하여 길을 고르시고, 그들의 영혼을 죽음에서 아끼지 않으셨으며, 그들의 생명을 역병(데베르)에 넘기셨다.",
     "words": [
       {
         "g": "יְפַלֵּס"
@@ -1361,7 +1361,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:51",
-    "trans": "",
+    "trans": "그리고 그가 이집트의 모든 맏아들을, 함의 장막들에서 힘의 첫 열매(레쉬트 오님)를 치셨다.",
     "words": [
       {
         "g": "וַיַּךְ"
@@ -1386,7 +1386,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:52",
-    "trans": "",
+    "trans": "그리고 그가 그의 백성을 양 떼처럼 이끌어 내시고, 광야에서 가축 떼처럼 그들을 인도하셨다(와예나하겜).",
     "words": [
       {
         "g": "וַיַּסַּע"
@@ -1411,7 +1411,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:53",
-    "trans": "",
+    "trans": "그리고 그가 그들을 안전히 인도하시니 그들이 두려워하지 않았고, 그들의 원수들은 바다가 덮었다.",
     "words": [
       {
         "g": "וַיַּנְחֵם"
@@ -1439,7 +1439,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:54",
-    "trans": "",
+    "trans": "그리고 그가 그들을 그의 거룩한 경계, 그의 오른손이 산(카네타) 이 산으로 데려오셨다.",
     "words": [
       {
         "g": "וַיְבִיאֵם"
@@ -1464,7 +1464,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:55",
-    "trans": "",
+    "trans": "그리고 그가 그들 앞에서 민족들을 쫓아내시고, 줄로 그들에게 상속을 나누어 주셨으며, 이스라엘의 지파들을 그들의 장막들에 거하게 하셨다.",
     "words": [
       {
         "g": "וַיְגָרֶשׁ"
@@ -1501,7 +1501,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:56",
-    "trans": "",
+    "trans": "그러나 그들이 지극히 높으신 하나님을 시험하고 거역하였으며, 그의 증거들(에도타우)을 지키지 않았다.",
     "words": [
       {
         "g": "וַיְנַסּוּ"
@@ -1529,7 +1529,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:57",
-    "trans": "",
+    "trans": "그리고 그들이 물러가 그들의 조상들처럼 배신하였으니, 그들이 속이는 활(케셰트 레미야)처럼 돌아섰다.",
     "words": [
       {
         "g": "וַיִּסֹּגוּ"
@@ -1554,7 +1554,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:58",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 산당들(바모탐)로 그를 노엽게 하고, 그들의 새긴 우상들(페실레헴)로 그를 질투하게 하였다(야크니우후).",
     "words": [
       {
         "g": "וַיַּכְעִיסוּהוּ"
@@ -1573,7 +1573,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:59",
-    "trans": "",
+    "trans": "하나님께서 들으시고 노하셨으니, 이스라엘을 몹시 싫어하셨다(와이므아스).",
     "words": [
       {
         "g": "שָׁמַע"
@@ -1598,7 +1598,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:60",
-    "trans": "",
+    "trans": "그리고 그가 실로의 거처, 사람(아담) 가운데 그가 거하시던 장막을 버리셨다.",
     "words": [
       {
         "g": "וַיִּטֹּשׁ"
@@ -1623,7 +1623,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:61",
-    "trans": "",
+    "trans": "그리고 그가 그의 힘을 사로잡힘(쉐비)에, 그의 영광(티프아르토)을 대적의 손에 주셨다.",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -1645,7 +1645,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:62",
-    "trans": "",
+    "trans": "그리고 그가 그의 백성을 칼에 넘기시고, 그의 상속에게 노하셨다.",
     "words": [
       {
         "g": "וַיַּסְגֵּר"
@@ -1667,7 +1667,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:63",
-    "trans": "",
+    "trans": "그의 젊은이들을 불이 삼켰고, 그의 처녀들은 찬양을 받지(혼인 노래를 듣지) 못하였다.",
     "words": [
       {
         "g": "בַּחוּרָיו"
@@ -1689,7 +1689,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:64",
-    "trans": "",
+    "trans": "그의 제사장들이 칼에 넘어졌고, 그의 과부들이 울지 못하였다.",
     "words": [
       {
         "g": "כֹּהֲנָיו"
@@ -1714,7 +1714,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:65",
-    "trans": "",
+    "trans": "그리고 주(아도나이)께서 잠에서 깬 자처럼, 포도주로 소리치는(미트로넨) 용사처럼 깨셨다.",
     "words": [
       {
         "g": "וַיִּקַץ"
@@ -1739,7 +1739,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:66",
-    "trans": "",
+    "trans": "그리고 그가 그의 대적들을 뒤로 치시고, 그들에게 영원한 모욕을 주셨다.",
     "words": [
       {
         "g": "וַיַּךְ־צָרָיו"
@@ -1764,7 +1764,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:67",
-    "trans": "",
+    "trans": "그리고 그가 요셉의 장막을 거절하셨고(와이므아스), 에브라임 지파를 택하지 않으셨다.",
     "words": [
       {
         "g": "וַיִּמְאַס"
@@ -1792,7 +1792,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:68",
-    "trans": "",
+    "trans": "그리고 그가 유다 지파, 그가 사랑하신 시온 산을 택하셨다.",
     "words": [
       {
         "g": "וַיִּבְחַר"
@@ -1820,7 +1820,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:69",
-    "trans": "",
+    "trans": "그리고 그가 그의 성소를 높은 곳들(라밈)처럼, 그가 영원히 세우신 땅처럼 지으셨다.",
     "words": [
       {
         "g": "וַיִּבֶן"
@@ -1845,7 +1845,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:70",
-    "trans": "",
+    "trans": "그리고 그가 그의 종 다윗을 택하시고, 그를 양의 우리들(미클레오트 촌)에서 취하셨다.",
     "words": [
       {
         "g": "וַיִּבְחַר"
@@ -1870,7 +1870,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:71",
-    "trans": "",
+    "trans": "젖 먹이는 암양들 뒤에서 그를 데려오셨으니, 그의 백성 야곱과 그의 상속 이스라엘을 치게(리르오트) 하시려는 것이다.",
     "words": [
       {
         "g": "מֵאַחַר"
@@ -1901,7 +1901,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms78'] = [
   },
   {
     "ref": "시편 78:72",
-    "trans": "",
+    "trans": "그리고 그가 그의 마음의 온전함(톰 레바보)대로 그들을 치고, 그의 손바닥의 슬기로움(테부노트 캅파우)으로 그들을 인도하였다.",
     "words": [
       {
         "g": "וַיִּרְעֵם"

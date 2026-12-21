@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms101'] = [
   {
     "ref": "시편 101:1",
-    "trans": "",
+    "trans": "다윗의 노래. 인애(헤세드)와 공의(미쉬파트)를 내가 노래하리니, 당신께, 여호와여, 내가 노래하리이다.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms101'] = [
   },
   {
     "ref": "시편 101:2",
-    "trans": "",
+    "trans": "내가 온전한 길에서 지혜롭게 행하리니(아스킬라), 언제 당신께서 나에게 오시겠습니까? 내가 나의 집 가운데서 나의 마음의 온전함(톰)으로 걸어 다니리이다.",
     "words": [
       {
         "g": "אַשְׂכִּילָה"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms101'] = [
   },
   {
     "ref": "시편 101:3",
-    "trans": "",
+    "trans": "내가 쓸모없는 일(드바르 벨리야알)을 내 눈 앞에 두지 않으리니, 빗나가는 자들(세팀)의 행위를 내가 미워하니, 그것이 나에게 붙지 않으리라.",
     "words": [
       {
         "g": "לֹא־אָשִׁית"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms101'] = [
   },
   {
     "ref": "시편 101:4",
-    "trans": "",
+    "trans": "굽은 마음(레바브 익케쉬)이 나에게서 떠나리니, 악을 내가 알지 않으리라.",
     "words": [
       {
         "g": "לֵבָב"
@@ -130,7 +130,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms101'] = [
   },
   {
     "ref": "시편 101:5",
-    "trans": "",
+    "trans": "몰래 그의 이웃을 헐뜯는 자, 그를 내가 끊으리니, 눈이 높고 마음이 넓은 자(교만한 자), 그를 내가 참지 않으리라.",
     "words": [
       {
         "g": "מלושני"
@@ -170,7 +170,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms101'] = [
   },
   {
     "ref": "시편 101:6",
-    "trans": "",
+    "trans": "나의 눈이 땅의 신실한 자들 위에 있으니, 그들이 나와 함께 거하게 하려는 것이다. 온전한 길에서 걷는 자, 그가 나를 섬기리라.",
     "words": [
       {
         "g": "עֵינַי"
@@ -204,7 +204,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms101'] = [
   },
   {
     "ref": "시편 101:7",
-    "trans": "",
+    "trans": "속임을 행하는 자는 나의 집 가운데 거하지 못하리니, 거짓을 말하는 자는 내 눈 앞에 굳게 서지 못하리라.",
     "words": [
       {
         "g": "לֹא־יֵשֵׁב"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms101'] = [
   },
   {
     "ref": "시편 101:8",
-    "trans": "",
+    "trans": "아침마다 내가 땅의 모든 악인들을 끊으리니, 여호와의 성읍에서 악(아웬)을 행하는 모든 자들을 끊어 버리려는 것이다.",
     "words": [
       {
         "g": "לַבְּקָרִים"

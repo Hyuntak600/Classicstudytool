@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   {
     "ref": "시편 38:1",
-    "trans": "",
+    "trans": "다윗의 노래, 기억하게 하기 위하여(레하즈키르).",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:2",
-    "trans": "",
+    "trans": "여호와여, 당신의 분노로 나를 책망하지 마시고, 당신의 진노로 나를 징계하지 마소서.",
     "words": [
       {
         "g": "יְהוָה"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:3",
-    "trans": "",
+    "trans": "당신의 화살들이 내게 박혔고(닉하투), 당신의 손이 내 위에 내려왔기 때문입니다.",
     "words": [
       {
         "g": "כִּי־חִצֶּיךָ"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:4",
-    "trans": "",
+    "trans": "당신의 노여움(자암) 때문에 나의 살에 성한 곳(메톰)이 없고, 나의 죄 때문에 나의 뼈들에 평안(샬롬)이 없습니다.",
     "words": [
       {
         "g": "אֵין־מְתֹם"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:5",
-    "trans": "",
+    "trans": "나의 죄악들(아우오노타이)이 나의 머리를 넘었기 때문이니, 무거운 짐처럼 나에게 너무 무겁습니다.",
     "words": [
       {
         "g": "כִּי"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:6",
-    "trans": "",
+    "trans": "나의 어리석음(이웰티) 때문에 나의 상처들이 악취가 나고 썩었습니다.",
     "words": [
       {
         "g": "הִבְאִישׁוּ"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:7",
-    "trans": "",
+    "trans": "내가 굽어지고(나아웨티) 몹시 숙였으니, 온종일 내가 검은 (옷으로) 다닙니다.",
     "words": [
       {
         "g": "נַעֲוֵיתִי"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:8",
-    "trans": "",
+    "trans": "나의 허리가 열기로 가득하고, 나의 살에 성한 곳이 없기 때문입니다.",
     "words": [
       {
         "g": "כִּי־כְסָלַי"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:9",
-    "trans": "",
+    "trans": "내가 저리고 몹시 짓눌렸으니, 내 마음의 신음으로 내가 울부짖습니다(샤아그티).",
     "words": [
       {
         "g": "נְפוּגוֹתִי"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:10",
-    "trans": "",
+    "trans": "주(아도나이)여, 당신 앞에 나의 모든 소원이 있고, 나의 탄식이 당신에게서 숨겨지지 않았습니다.",
     "words": [
       {
         "g": "אֲדֹנָי"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:11",
-    "trans": "",
+    "trans": "나의 마음이 두근거리고(세하르하르), 나의 힘이 나를 버렸으며, 나의 눈의 빛도, 그것들조차 나와 함께 있지 않습니다.",
     "words": [
       {
         "g": "לִבִּי"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:12",
-    "trans": "",
+    "trans": "나를 사랑하는 자들과 나의 친구들이 나의 재앙(니그이) 앞에서 멀리 서 있고, 나의 가까운 자들이 멀리 섰습니다.",
     "words": [
       {
         "g": "אֹהֲבַי"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:13",
-    "trans": "",
+    "trans": "그리고 나의 영혼(나프쉬)을 찾는 자들이 올무를 놓고, 나의 악을 구하는 자들이 재앙(하웃)을 말하며, 온종일 속임들을 읊조립니다.",
     "words": [
       {
         "g": "וַיְנַקְשׁוּ"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:14",
-    "trans": "",
+    "trans": "그러나 나는 귀머거리처럼 듣지 않고, 그의 입을 열지 않는 말 못하는 자 같습니다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:15",
-    "trans": "",
+    "trans": "그리고 내가 듣지 못하는 사람, 그의 입에 반박들(토카호트)이 없는 자 같이 되었습니다.",
     "words": [
       {
         "g": "וָאֱהִי"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:16",
-    "trans": "",
+    "trans": "당신을, 여호와여, 내가 기다렸으니, 당신께서 대답하시리이다, 주 나의 하나님이여.",
     "words": [
       {
         "g": "כִּי־לְךָ"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:17",
-    "trans": "",
+    "trans": "내가 말하였기 때문입니다. \"그들이 나를 이겨 기뻐하지 않게 하소서. 나의 발이 흔들릴 때에 그들이 나를 향하여 크게 하였습니다.\"",
     "words": [
       {
         "g": "כִּי־אָמַרְתִּי"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:18",
-    "trans": "",
+    "trans": "내가 넘어지려 하고(레첼라 나혼), 나의 고통이 항상 내 앞에 있기 때문입니다.",
     "words": [
       {
         "g": "כִּי־אֲנִי"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:19",
-    "trans": "",
+    "trans": "나의 죄악을 내가 알리고, 나의 죄 때문에 내가 근심합니다.",
     "words": [
       {
         "g": "כִּי־עֲוֺנִי"
@@ -502,7 +502,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:20",
-    "trans": "",
+    "trans": "그러나 나의 원수들은 살아 있고(하임, 또는 '까닭 없이') 강하며, 거짓으로 나를 미워하는 자들이 많습니다.",
     "words": [
       {
         "g": "וְאֹיְבַי"
@@ -527,7 +527,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:21",
-    "trans": "",
+    "trans": "그리고 좋은 것 대신 악을 갚는 자들이, 내가 좋은 것을 쫓으므로 나를 대적합니다(이스트누니).",
     "words": [
       {
         "g": "וּמְשַׁלְּמֵי"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:22",
-    "trans": "",
+    "trans": "나를 버리지 마소서, 여호와여. 나의 하나님이여, 나에게서 멀리하지 마소서.",
     "words": [
       {
         "g": "אַל־תַּעַזְבֵנִי"
@@ -577,7 +577,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms38'] = [
   },
   {
     "ref": "시편 38:23",
-    "trans": "",
+    "trans": "나를 도우러 서두르소서, 주 나의 구원(테슈아티)이시여.",
     "words": [
       {
         "g": "חוּשָׁה"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   {
     "ref": "욥기 4:1",
-    "trans": "",
+    "trans": "그리고 데만 사람 엘리바스가 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:2",
-    "trans": "",
+    "trans": "\"누가 너에게 한 마디 말을 해 보면 네가 지치겠느냐? 그러나 말들을 막을(아초르) 수 있는 자가 누구냐?",
     "words": [
       {
         "g": "הֲנִסָּה"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:3",
-    "trans": "",
+    "trans": "보라, 네가 많은 자들을 가르쳤고 약한 손들을 강하게 하였다.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:4",
-    "trans": "",
+    "trans": "넘어지는 자를 너의 말들이 일으켰고, 꺾이는 무릎들을 네가 굳세게 하였다.",
     "words": [
       {
         "g": "כּוֹשֵׁל"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:5",
-    "trans": "",
+    "trans": "그러나 이제 그것이 너에게 이르니 네가 지치고, 그것이 너에게 닿으니 네가 놀라는구나.",
     "words": [
       {
         "g": "כִּי"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:6",
-    "trans": "",
+    "trans": "너의 경외(이르아트카)가 너의 의지함(키슬라테카)이 아니냐? 너의 소망이 너의 길들의 온전함이 아니냐?",
     "words": [
       {
         "g": "הֲלֹא"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:7",
-    "trans": "",
+    "trans": "기억하라, 누가 죄 없는데(나키) 망하였으며, 어디서 곧은 자들이 끊어졌느냐?",
     "words": [
       {
         "g": "זְכָר־נָא"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:8",
-    "trans": "",
+    "trans": "내가 본 대로는, 악(아웬)을 밭 갈고 고난을 씨 뿌리는 자들이 그것을 거둔다.",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:9",
-    "trans": "",
+    "trans": "하나님(엘로아흐)의 숨으로 그들이 망하고, 그의 코(진노)의 바람으로 그들이 다한다.",
     "words": [
       {
         "g": "מִנִּשְׁמַת"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:10",
-    "trans": "",
+    "trans": "사자의 울부짖음과 젊은 사자의 소리와 어린 사자들의 이빨들이 부러진다.",
     "words": [
       {
         "g": "שַׁאֲגַת"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:11",
-    "trans": "",
+    "trans": "늙은 사자가 먹이가 없어 망하고, 암사자의 새끼들이 흩어진다.",
     "words": [
       {
         "g": "לַיִשׁ"
@@ -296,7 +296,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:12",
-    "trans": "",
+    "trans": "그리고 나에게 한 말이 몰래 왔고, 나의 귀가 그것의 속삭임(셰메츠)을 받았다,",
     "words": [
       {
         "g": "וְאֵלַי"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:13",
-    "trans": "",
+    "trans": "밤의 환상들에서 오는 생각들 가운데, 깊은 잠(타르데마)이 사람들 위에 떨어질 때에.",
     "words": [
       {
         "g": "בִּשְׂעִפִּים"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:14",
-    "trans": "",
+    "trans": "두려움이 나를 만나고 떨림이 (왔으며), 그것이 나의 뼈들의 대부분을 두렵게 하였다.",
     "words": [
       {
         "g": "פַּחַד"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:15",
-    "trans": "",
+    "trans": "그리고 영(루아흐)이 내 얼굴 앞을 지나가니 내 살의 털이 곤두섰다.",
     "words": [
       {
         "g": "וְרוּחַ"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:16",
-    "trans": "",
+    "trans": "그것이 섰으나 내가 그것의 모습을 알아보지 못하였다. 형상이 내 눈 앞에 있었고, 고요함과 소리를 내가 들었다.",
     "words": [
       {
         "g": "יַעֲמֹד"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:17",
-    "trans": "",
+    "trans": "'사람(에노쉬)이 하나님(엘로아흐)보다 의로울 수 있겠느냐? 사내(게베르)가 그를 만드신 이보다 깨끗할 수 있겠느냐?",
     "words": [
       {
         "g": "הַאֱנוֹשׁ"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:18",
-    "trans": "",
+    "trans": "보라, 그가 그의 종들도 믿지 않으시고, 그의 사자들에게도 어리석음(토홀라)을 돌리신다.",
     "words": [
       {
         "g": "הֵן"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:19",
-    "trans": "",
+    "trans": "하물며 진흙의 집들에 거하는 자들, 그들의 기초가 티끌에 있는 자들, 좀 앞에서처럼 그들이 부서진다.",
     "words": [
       {
         "g": "אַף"
@@ -514,7 +514,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:20",
-    "trans": "",
+    "trans": "아침부터 저녁까지 그들이 깨어지고, 아무도 마음에 두지 않는 가운데 영원히 망한다.",
     "words": [
       {
         "g": "מִבֹּקֶר"
@@ -542,7 +542,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob4'] = [
   },
   {
     "ref": "욥기 4:21",
-    "trans": "",
+    "trans": "그들 안의 그들의 장막 줄(이트람)이 뽑히지 않느냐? 그들이 죽으나 지혜 없이 (죽는다).'\"",
     "words": [
       {
         "g": "הֲלֹא־נִסַּע"
