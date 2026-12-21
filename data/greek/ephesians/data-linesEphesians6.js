@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   {
     "ref": "에베소서 6:1",
-    "trans": "",
+    "trans": "자녀들아, 주 안에서 너희 부모에게 순종하라. 이것이 옳다(디카이온)",
     "words": [
       {
         "g": "Τὰ"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:2",
-    "trans": "",
+    "trans": "\"너의 아버지와 어머니를 공경하라(티마).\" 이것은 약속이 있는 첫 계명이니",
     "words": [
       {
         "g": "Τίμα"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:3",
-    "trans": "",
+    "trans": "\"이는 너에게 잘되고 네가 땅에서 오래 살게(마크로크로니오스) 하려는 것이다\" 하였다",
     "words": [
       {
         "g": "Ἵνα"
@@ -130,7 +130,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:4",
-    "trans": "",
+    "trans": "그리고 아버지들아, 너희 자녀들을 노엽게 하지(파로르기제테) 말고, 오히려 주의 교육(파이데이아)과 훈계(누테시아)로 그들을 기르라",
     "words": [
       {
         "g": "Καὶ"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:5",
-    "trans": "",
+    "trans": "종들아, 육체로 주인 된 자들에게 두려움과 떨림으로, 너희 마음의 순전함으로 그리스도께 하듯 순종하라",
     "words": [
       {
         "g": "Οἱ"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:6",
-    "trans": "",
+    "trans": "눈가림으로만 섬기는 것(옵탈모둘리아)처럼 사람들을 기쁘게 하는 자들(안트로파레스코이)같이 하지 말고, 오히려 그리스도의 종들처럼 마음으로부터(엑 프쉬케스) 하나님의 뜻을 행하여",
     "words": [
       {
         "g": "μὴ"
@@ -304,7 +304,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:7",
-    "trans": "",
+    "trans": "선한 마음(유노이아)으로 주께 하듯 섬기고 사람들에게 하듯 하지 말라",
     "words": [
       {
         "g": "μετ᾽"
@@ -338,7 +338,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:8",
-    "trans": "",
+    "trans": "이는 종이든 자유인이든 각 사람이 무슨 선한 일을 하든지 그것을 주께로부터 받을(코미세타이) 줄을 너희가 알기 때문이다",
     "words": [
       {
         "g": "εἰδότες"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:9",
-    "trans": "",
+    "trans": "그리고 주인들아, 너희도 그들에게 같은 것들을 행하고 위협(아페일레)을 그치라. 이는 그들과 너희의 주께서 하늘에 계시고, 그에게는 외모로 취하는 것(프로소폴렘프시아)이 없는 줄을 너희가 알기 때문이다",
     "words": [
       {
         "g": "Καὶ"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:10",
-    "trans": "",
+    "trans": "마지막으로, 주 안에서와 그의 힘의 세력 안에서 강하여지라(엔뒤나무스테)",
     "words": [
       {
         "g": "Τοῦ"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:11",
-    "trans": "",
+    "trans": "마귀의 계략들(메토데이아이)에 맞서 설 수 있도록 하나님의 전신 갑주(파노플리아)를 입으라",
     "words": [
       {
         "g": "ἐνδύσασθε"
@@ -576,7 +576,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:12",
-    "trans": "",
+    "trans": "이는 우리의 씨름(팔레)이 피와 살을 상대하는 것이 아니요, 통치자들과 권세들과 이 어둠의 세상 주관자들(코스모크라토레스)과 하늘에 있는 곳들의 악의 영들(프뉴마티카 테스 포네리아스)을 상대하는 것이기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -676,7 +676,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:13",
-    "trans": "",
+    "trans": "이 때문에 하나님의 전신 갑주를 취하라(아날라베테). 이는 너희가 악한 날에 대적하고(안티스테나이) 모든 것을 이룬 후에 서 있을 수 있게 하려는 것이다",
     "words": [
       {
         "g": "Διὰ"
@@ -740,7 +740,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:14",
-    "trans": "",
+    "trans": "그러므로 서서 진리로 너희 허리(오스퓌스)에 띠를 띠고(페리조사메노이) 의의 가슴막이(토락스)를 입고",
     "words": [
       {
         "g": "στῆτε"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:15",
-    "trans": "",
+    "trans": "평화의 복음의 준비(헤토이마시아)로 발에 신을 신고(휘포데사메노이)",
     "words": [
       {
         "g": "καὶ"
@@ -826,7 +826,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:16",
-    "trans": "",
+    "trans": "모든 것 위에 믿음의 방패(튀레오스)를 가지라. 그것으로 너희가 악한 자의 모든 불화살(벨레 페퓌로메나)을 끌(스베사이) 수 있으리라",
     "words": [
       {
         "g": "ἐν"
@@ -887,7 +887,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:17",
-    "trans": "",
+    "trans": "그리고 구원의 투구(페리케팔라이아)와 성령의 칼, 곧 하나님의 말씀(레마)을 받으라",
     "words": [
       {
         "g": "καὶ"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:18",
-    "trans": "",
+    "trans": "모든 기도와 간구로, 모든 때에 성령 안에서 기도하고, 이것을 위하여 모든 인내(프로스카르테레시스)와 간구로 깨어 있으며(아그뤼프눈테스) 모든 성도를 위하여 (간구하고)",
     "words": [
       {
         "g": "διὰ"
@@ -1018,7 +1018,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:19",
-    "trans": "",
+    "trans": "나를 위하여도 (간구하라). 이는 내가 입을 열 때에 나에게 말씀을 주셔서 복음의 비밀을 담대하게 알리게 하시려는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -1082,7 +1082,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:20",
-    "trans": "",
+    "trans": "이 복음을 위하여 내가 쇠사슬(할뤼시스)에 매인 사신(프레스뷰오)이 되었으니, 이는 내가 마땅히 말해야 할 대로 그 안에서 담대하게 말하게(파르레시아소마이) 하려는 것이다",
     "words": [
       {
         "g": "ὑπὲρ"
@@ -1128,7 +1128,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:21",
-    "trans": "",
+    "trans": "그런데 너희도 나의 사정, 곧 내가 무엇을 하는지 알게 하려고, 사랑받는 형제요 주 안에서 신실한 일꾼인 두기고(튀키코스)가 너희에게 모든 것을 알리리라",
     "words": [
       {
         "g": "Ἵνα"
@@ -1201,7 +1201,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:22",
-    "trans": "",
+    "trans": "내가 바로 이것을 위하여 그를 너희에게 보냈으니, 이는 너희가 우리의 사정을 알고 그가 너희 마음을 위로하게 하려는 것이다",
     "words": [
       {
         "g": "ὃν"
@@ -1259,7 +1259,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:23",
-    "trans": "",
+    "trans": "하나님 아버지와 주 예수 그리스도로부터 형제들에게 평화와 믿음을 겸한 사랑이 있기를",
     "words": [
       {
         "g": "Εἰρήνη"
@@ -1308,7 +1308,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians6'] = [
   },
   {
     "ref": "에베소서 6:24",
-    "trans": "",
+    "trans": "우리 주 예수 그리스도를 썩지 않음(아프타르시아) 가운데서 사랑하는 모든 자에게 은혜가 있기를",
     "words": [
       {
         "g": "Ἡ"

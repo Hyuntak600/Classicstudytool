@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   {
     "ref": "에베소서 4:1",
-    "trans": "",
+    "trans": "그러므로 주 안에서 갇힌 자인 내가 너희에게 권한다. 너희가 부르심을 받은 그 부르심(클레시스)에 합당하게(악시오스) 걸으라",
     "words": [
       {
         "g": "Παρακαλῶ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:2",
-    "trans": "",
+    "trans": "모든 겸손(타페이노프로쉬네)과 온유로, 오래 참음으로, 사랑 안에서 서로 참아 주며(아네코메노이)",
     "words": [
       {
         "g": "μετὰ"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:3",
-    "trans": "",
+    "trans": "평화의 매는 끈(쉰데스모스) 안에서 성령이 하나 되게 하신 것(헤노테스)을 힘써 지키라",
     "words": [
       {
         "g": "σπουδάζοντες"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:4",
-    "trans": "",
+    "trans": "몸이 하나요 성령이 하나이시니, 너희가 너희 부르심의 한 소망 안에서 부르심을 받은 것과 같다",
     "words": [
       {
         "g": "ἓν"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:5",
-    "trans": "",
+    "trans": "주도 한 분이시요, 믿음도 하나요, 세례도 하나요",
     "words": [
       {
         "g": "εἷς"
@@ -207,7 +207,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:6",
-    "trans": "",
+    "trans": "하나님도 한 분이시니, 곧 모든 것의 아버지시요, 모든 것 위에 계시고 모든 것을 통하여 계시고 모든 것 안에 계신다",
     "words": [
       {
         "g": "εἷς"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:7",
-    "trans": "",
+    "trans": "그런데 우리 각 사람에게 그리스도의 선물(도레아)의 분량을 따라 은혜가 주어졌다",
     "words": [
       {
         "g": "Ἑνὶ"
@@ -305,7 +305,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:8",
-    "trans": "",
+    "trans": "그러므로 그가 말씀하시기를 \"그가 높은 곳으로 올라가실 때에 사로잡힌 자들을 사로잡으시고(에크말로튜센 아이크말로시안), 사람들에게 선물들(도마타)을 주셨다\" 하신다",
     "words": [
       {
         "g": "διὸ"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:9",
-    "trans": "",
+    "trans": "그런데 \"올라가셨다\" 한 것은 그가 또한 땅의 더 낮은 곳들(카토테라 메레)로 내려가셨다는 것이 아니면 무엇이냐?",
     "words": [
       {
         "g": "Τὸ"
@@ -400,7 +400,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:10",
-    "trans": "",
+    "trans": "내려가신 그가 바로 모든 하늘 위로 올라가신 이시니, 이는 만물을 채우시려는(플레로세) 것이다",
     "words": [
       {
         "g": "ὁ"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:11",
-    "trans": "",
+    "trans": "그리고 그가 어떤 이들은 사도로, 어떤 이들은 선지자로, 어떤 이들은 복음 전하는 자들(유앙겔리스타이)로, 어떤 이들은 목자들(포이메네스)과 교사들로 주셨으니",
     "words": [
       {
         "g": "Καὶ"
@@ -510,7 +510,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:12",
-    "trans": "",
+    "trans": "이는 성도들을 온전하게 하여(카타르티스모스) 섬기는 일을 하게 하고 그리스도의 몸을 세우게 하려는 것이다",
     "words": [
       {
         "g": "πρὸς"
@@ -559,7 +559,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:13",
-    "trans": "",
+    "trans": "우리가 다 하나님의 아들을 믿는 것과 아는 것(에피그노시스)에 하나가 되어 온전한 사람(아네르 텔레이오스)을 이루고, 그리스도의 충만함의 장성한 분량(메트론 헬리키아스)에 이르기까지(카탄테소멘) 그리하신다",
     "words": [
       {
         "g": "μέχρι"
@@ -644,7 +644,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:14",
-    "trans": "",
+    "trans": "이는 우리가 더 이상 어린아이들이 되어 사람들의 속임수(퀴베이아)와 미혹의 계략(메토데이아)에 빠지게 하는 간교함으로 말미암은 모든 가르침의 바람에 밀려 요동하며(클뤼도니조메노이) 이리저리 휩쓸리지(페리페로메노이) 않게 하려는 것이요",
     "words": [
       {
         "g": "ἵνα"
@@ -720,7 +720,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:15",
-    "trans": "",
+    "trans": "오히려 사랑 안에서 참된 것을 말하며(알레튜온테스) 모든 일에 그에게까지 자라 가게 하려는 것이니, 그는 머리(케팔레)이신 그리스도시다",
     "words": [
       {
         "g": "ἀληθεύοντες"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:16",
-    "trans": "",
+    "trans": "그로부터 온몸이 각 마디(하페)가 공급하는 것(에피코레기아)을 통하여 서로 잘 맞추어지고 함께 결합되어(쉼비바조메논), 각 지체의 분량대로 역사하여 몸을 자라게 하며 사랑 안에서 스스로 세운다",
     "words": [
       {
         "g": "ἐξ"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:17",
-    "trans": "",
+    "trans": "그러므로 내가 이것을 말하며 주 안에서 증언한다(마르튀로마이). 이제부터 너희는 이방인들이 그들의 마음의 허망함(마타이오테스) 가운데서 걷는 것같이 걷지 말라",
     "words": [
       {
         "g": "Τοῦτο"
@@ -933,7 +933,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:18",
-    "trans": "",
+    "trans": "그들은 생각(디아노이아)이 어두워지고(에스코토메노이), 그들 속에 있는 무지(아그노이아)와 그들 마음의 굳어짐(포로시스) 때문에 하나님의 생명에서 떠나 있다(아펠로트리오메노이)",
     "words": [
       {
         "g": "ἐσκοτωμένοι"
@@ -1006,7 +1006,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:19",
-    "trans": "",
+    "trans": "그들은 감각이 없어져서(아펠게코테스) 자신을 방탕(아셀게이아)에 넘겨주어 탐욕(플레오넥시아)으로 모든 더러운 것을 행한다",
     "words": [
       {
         "g": "οἵτινες"
@@ -1049,7 +1049,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:20",
-    "trans": "",
+    "trans": "그러나 너희는 그리스도를 이와 같이 배우지 않았다",
     "words": [
       {
         "g": "Ὑμεῖς"
@@ -1077,7 +1077,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:21",
-    "trans": "",
+    "trans": "정말로 너희가 그에게서 듣고 그 안에서 가르침을 받았다면, 진리가 예수 안에 있는 것같이",
     "words": [
       {
         "g": "εἴ"
@@ -1126,7 +1126,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:22",
-    "trans": "",
+    "trans": "너희는 이전의 행실(아나스트로페)을 따라 속임(아파테)의 욕망들을 따라 썩어 가는 옛 사람을 벗어 버리고(아포테스타이)",
     "words": [
       {
         "g": "ἀποθέσθαι"
@@ -1181,7 +1181,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:23",
-    "trans": "",
+    "trans": "너희 마음(누스)의 영으로 새롭게 되어(아나네우스타이)",
     "words": [
       {
         "g": "ἀνανεοῦσθαι"
@@ -1209,7 +1209,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:24",
-    "trans": "",
+    "trans": "하나님을 따라 진리의 의와 거룩함(호시오테스) 가운데 지음을 받은 새 사람을 입으라(엔뒤사스타이)",
     "words": [
       {
         "g": "καὶ"
@@ -1261,7 +1261,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:25",
-    "trans": "",
+    "trans": "그러므로 거짓(프슈도스)을 벗어 버리고 각 사람이 자기 이웃과 함께 참된 것을 말하라. 이는 우리가 서로 지체이기 때문이다",
     "words": [
       {
         "g": "Διὸ"
@@ -1313,7 +1313,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:26",
-    "trans": "",
+    "trans": "화를 내어도(오르기제스테) 죄를 짓지 말라. 해가 너희의 분노(파로르기스모스) 위에 지지(에피뒤에토) 않게 하라",
     "words": [
       {
         "g": "Ὀργίζεσθε"
@@ -1356,7 +1356,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:27",
-    "trans": "",
+    "trans": "마귀(디아볼로스)에게 자리를 주지도 말라",
     "words": [
       {
         "g": "μηδὲ"
@@ -1378,7 +1378,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:28",
-    "trans": "",
+    "trans": "도둑질하는 자는 더 이상 도둑질하지 말고, 오히려 자기 손으로 선한 일을 하며 수고하라. 이는 필요가 있는 자에게 나누어 줄(메타디도나이) 것이 있게 하려는 것이다",
     "words": [
       {
         "g": "Ὁ"
@@ -1442,7 +1442,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:29",
-    "trans": "",
+    "trans": "썩은(사프로스) 말은 무엇이든지 너희 입에서 나오지 말게 하고, 오히려 필요에 따라 세우는 데 선한 말이 있거든 하라. 이는 듣는 자들에게 은혜를 끼치게 하려는 것이다",
     "words": [
       {
         "g": "Πᾶς"
@@ -1515,7 +1515,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:30",
-    "trans": "",
+    "trans": "그리고 하나님의 성령을 근심하게 하지(뤼페이테) 말라. 너희가 그 안에서 속량의 날까지 인 치심을 받았다",
     "words": [
       {
         "g": "Καὶ"
@@ -1567,7 +1567,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:31",
-    "trans": "",
+    "trans": "모든 악독(피크리아)과 분노(튀모스)와 진노와 고함(크라우게)과 비방(블라스페미아)을 모든 악의(카키아)와 함께 너희에게서 버리라",
     "words": [
       {
         "g": "Πᾶσα"
@@ -1622,7 +1622,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians4'] = [
   },
   {
     "ref": "에베소서 4:32",
-    "trans": "",
+    "trans": "서로 친절하게(크레스토이) 하며 불쌍히 여기며(유스플랑크노이), 하나님께서 그리스도 안에서 너희를 용서하신 것같이 서로 용서하라(카리조메노이)",
     "words": [
       {
         "g": "γίνεσθε"
