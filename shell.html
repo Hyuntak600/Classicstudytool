@@ -20598,7 +20598,7 @@ function joinStorage(rows) {
     else if (r && !r.error) notify('동기화했어요.');
   }
   var dlg = null, meCache = null;
-  var POLICY = [['terms.html', '이용약관'], ['privacy.html', '개인정보 처리방침'], ['refund.html', '환불 정책']];
+  var POLICY = [['terms.html', '이용약관'], ['privacy.html', '개인정보 처리방침'], ['refund.html', '환불 정책'], ['pricing.html', '가격']];
   function link(i) { var a = document.createElement('a'); a.href = POLICY[i][0]; a.target = '_blank'; a.rel = 'noopener'; a.textContent = T(POLICY[i][1]); return a; }
   // '{0}', '{1}' 자리에 링크를 넣은 문단
   function linked(tpl, links) {
@@ -20729,7 +20729,9 @@ function joinStorage(rows) {
         else if (billing) prices(box, billing);
         box.appendChild(btn('로그아웃', function () { SJ_sync.off().then(function () { meCache = null; notify('로그아웃했어요.'); render(true); }); }));
         var del = btn('계정 삭제', function () {
-          if (!confirm(T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'))) return;
+          // 해지 예약된 구독은 결제가 더 일어나지 않아 지울 수 있지만, 남은 기간도 함께 사라진다는 걸 먼저 알린다
+          var paidLeft = me.sub && me.sub.cancelAt && me.sub.cancelAt > Date.now();
+          if (!confirm((paidLeft ? F('구독은 {0}까지 남아 있지만, 계정을 지우면 그 기간도 쓸 수 없어요.', new Date(me.sub.cancelAt).toLocaleDateString()) + '\n' : '') + T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'))) return;
           SJ_sync.deleteAccount().then(function (j) {
             if (j.__status === 200) { meCache = null; saveState({}); notify('계정을 지웠어요.'); }
             else if (j.__status === 409) notify('구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.');
@@ -20759,7 +20761,7 @@ function joinStorage(rows) {
     b.onclick = function () { open(); };
     menu.insertBefore(b, menu.firstChild);
     var foot = document.querySelector('.sj-foot-nav');
-    if (foot && !foot.querySelector('a[href="terms.html"]')) [0, 2].forEach(function (i) { foot.appendChild(link(i)); });
+    if (foot && !foot.querySelector('a[href="terms.html"]')) [3, 0, 2].forEach(function (i) { foot.appendChild(link(i)); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addMenu); else addMenu();
   window.SJ_openAccount = open;
