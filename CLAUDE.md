@@ -103,8 +103,8 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 - 1~2월 신학기 시즌에 맞춰 레딧(r/latin, r/AncientGreek, r/languagelearning)과 15초 화면 녹화 숏폼(틱톡·릴스) 홍보. 각 커뮤니티의 자기홍보 규칙을 먼저 읽을 것.
 
 ### 4단계 — Pro 유료 플랜 (일 방문자 1,000명 돌파 **후** 도입)
-- 월 $4.99 / 연 $39.99
-  1. PC·아이패드·폰 실시간 클라우드 동기화 (Supabase, 현재 localStorage 키들을 서버로)
+- 가격은 BUSINESS.md 3단계 구독 표를 따른다(전체 서재 월 US$5.99 / 연 $55, 통화별 가격, Paddle). 2026-12-21 확정
+  1. PC·아이패드·폰 클라우드 동기화 (Cloudflare Workers + D1, 현재 localStorage 키들을 서버로 — feat/backend-payment 브랜치)
   2. 출판용 대역 PDF/Word 조판 (③의 .docx 내보내기를 확장)
   3. 내 전자책(EPUB/PDF) 업로드 리더기
   4. 100% 광고 제거
