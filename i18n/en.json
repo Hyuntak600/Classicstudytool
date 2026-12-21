@@ -2596,4 +2596,8 @@
 "이미 쓰는 닉네임이에요.":"That nickname is taken.",
 "인터넷에 연결되면 자동으로 동기화해요.":"Will sync automatically when you’re back online.",
 "정하기":"Set",
-"마지막 동기화:":"Last synced:"}
+"마지막 동기화:":"Last synced:",
+"서버 저장 공간이 가득 찼어요.":"Server storage is full.",
+"그림은 JPG·PNG·WebP·GIF·AVIF 파일만 넣을 수 있어요.":"Only JPG, PNG, WebP, GIF or AVIF images can be added.",
+"그림 파일이 너무 커요. 20MB까지 넣을 수 있어요.":"This image is too large. The limit is 20 MB.",
+"백업 파일이 너무 커요. 50MB까지 가져올 수 있어요.":"This backup file is too large. The limit is 50 MB."}
