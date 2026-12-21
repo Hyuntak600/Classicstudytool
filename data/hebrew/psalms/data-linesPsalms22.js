@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   {
     "ref": "시편 22:1",
-    "trans": "",
+    "trans": "지휘자에게, 새벽의 암사슴(아옐레트 핫샤하르)에 맞추어, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:2",
-    "trans": "",
+    "trans": "나의 하나님(엘리), 나의 하나님이여, 어찌하여 나를 버리셨습니까(아잡타니)? 나의 구원에서, 나의 신음(샤아가티)의 말들에서 멀리 (계십니다).",
     "words": [
       {
         "g": "אֵלִי"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:3",
-    "trans": "",
+    "trans": "나의 하나님이여, 내가 낮에 부르나 당신께서 대답하지 않으시고, 밤에도 (부르나) 나에게 잠잠함이 없습니다.",
     "words": [
       {
         "g": "אֱלֹהַי"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:4",
-    "trans": "",
+    "trans": "그러나 당신은 거룩하시니, 이스라엘의 찬양들(테힐로트) 위에 앉아 계십니다.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:5",
-    "trans": "",
+    "trans": "당신을 우리의 조상들이 의지하였으니, 그들이 의지하였고 당신께서 그들을 건지셨습니다.",
     "words": [
       {
         "g": "בְּךָ"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:6",
-    "trans": "",
+    "trans": "당신께 그들이 부르짖어 피하였고, 당신을 의지하여 부끄러워하지 않았습니다.",
     "words": [
       {
         "g": "אֵלֶיךָ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:7",
-    "trans": "",
+    "trans": "그러나 나는 벌레(톨라아트)요 사람(이쉬)이 아니니, 사람(아담)의 비웃음이요 백성의 멸시거리입니다.",
     "words": [
       {
         "g": "וְאָנֹכִי"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:8",
-    "trans": "",
+    "trans": "나를 보는 모든 자들이 나를 비웃으니, 입술을 벌리고(얍티루) 머리를 흔듭니다.",
     "words": [
       {
         "g": "כָּל־רֹאַי"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:9",
-    "trans": "",
+    "trans": "\"여호와께 맡기라(골). 그가 그를 건지시리라. 그가 그를 기뻐하시니 그를 구하시리라.\"",
     "words": [
       {
         "g": "גֹּל"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:10",
-    "trans": "",
+    "trans": "참으로 당신은 나를 배에서 끌어내신 이시요, 내 어머니의 젖가슴 위에서 나를 의지하게 하신 이십니다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:11",
-    "trans": "",
+    "trans": "당신 위에 내가 태에서부터 던져졌고(호쉴락티), 내 어머니의 배에서부터 당신은 나의 하나님(엘리)이십니다.",
     "words": [
       {
         "g": "עָלֶיךָ"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:12",
-    "trans": "",
+    "trans": "나에게서 멀리하지 마소서, 고난이 가깝고 돕는 자가 없기 때문입니다.",
     "words": [
       {
         "g": "אַל־תִּרְחַק"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:13",
-    "trans": "",
+    "trans": "많은 수소들이 나를 둘러쌌고, 바산의 힘센 것들(압비레 바샨)이 나를 에워쌌습니다.",
     "words": [
       {
         "g": "סְבָבוּנִי"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:14",
-    "trans": "",
+    "trans": "그들이 나를 향하여 그들의 입을 벌리니, 찢으며 울부짖는 사자입니다.",
     "words": [
       {
         "g": "פָּצוּ"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:15",
-    "trans": "",
+    "trans": "내가 물처럼 쏟아졌고, 나의 모든 뼈들이 어그러졌으며(히트파레두), 나의 마음은 밀랍처럼 되어 내 창자 가운데서 녹았습니다.",
     "words": [
       {
         "g": "כַּמַּיִם"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:16",
-    "trans": "",
+    "trans": "나의 힘이 질그릇 조각처럼 말랐고, 나의 혀가 나의 턱에 붙었으며, 당신께서 나를 죽음의 티끌에 두십니다.",
     "words": [
       {
         "g": "יָבֵשׁ"
@@ -436,7 +436,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:17",
-    "trans": "",
+    "trans": "개들이 나를 둘러쌌고, 악을 행하는 자들의 회중이 나를 에워쌌으니, 사자처럼(카아리, 또는 '그들이 찔렀다') 나의 손과 나의 발을 (물어뜯습니다).",
     "words": [
       {
         "g": "כִּי"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:18",
-    "trans": "",
+    "trans": "내가 나의 모든 뼈들을 셀 수 있으니, 그들이 바라보고 나를 지켜봅니다.",
     "words": [
       {
         "g": "אֲסַפֵּר"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:19",
-    "trans": "",
+    "trans": "그들이 나의 옷들을 그들끼리 나누고, 나의 겉옷 위에 제비를 던집니다.",
     "words": [
       {
         "g": "יְחַלְּקוּ"
@@ -517,7 +517,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:20",
-    "trans": "",
+    "trans": "그러나 당신, 여호와여, 멀리하지 마소서. 나의 힘(에얄루티)이여, 나를 도우러 서두르소서.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -542,7 +542,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:21",
-    "trans": "",
+    "trans": "칼에서 나의 영혼(나프쉬)을, 개의 손에서 나의 하나뿐인 것(예히다티)을 건지소서.",
     "words": [
       {
         "g": "הַצִּילָה"
@@ -564,7 +564,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:22",
-    "trans": "",
+    "trans": "사자의 입에서 나를 구원하소서. 그리고 들소들(레밈)의 뿔들에서 당신께서 나에게 대답하셨습니다(아니타니).",
     "words": [
       {
         "g": "הוֹשִׁיעֵנִי"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:23",
-    "trans": "",
+    "trans": "내가 당신의 이름을 나의 형제들에게 이야기하고, 회중(카할) 가운데서 당신을 찬양하리이다.",
     "words": [
       {
         "g": "אֲסַפְּרָה"
@@ -614,7 +614,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:24",
-    "trans": "",
+    "trans": "여호와를 경외하는 자들아, 그를 찬양하라. 야곱의 모든 씨야, 그를 영화롭게 하라. 이스라엘의 모든 씨야, 그를 두려워하라.",
     "words": [
       {
         "g": "יִרְאֵי"
@@ -651,7 +651,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:25",
-    "trans": "",
+    "trans": "그가 고난받는 자의 고난(에누트)을 멸시하지도 싫어하지도 않으셨고, 그의 얼굴을 그에게서 숨기지 않으셨으며, 그가 그에게 부르짖을 때에 들으셨기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -694,7 +694,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:26",
-    "trans": "",
+    "trans": "당신에게서 큰 회중 가운데 나의 찬양이 (나오니), 그를 경외하는 자들 앞에서 나의 서원들을 내가 갚으리이다.",
     "words": [
       {
         "g": "מֵאִתְּךָ"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:27",
-    "trans": "",
+    "trans": "가난한 자들(아나윔)이 먹고 배부르며, 여호와를 찾는 자들이 그를 찬양하리라. 너희의 마음이 영원히 살리라.",
     "words": [
       {
         "g": "יֹאכְלוּ"
@@ -759,7 +759,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:28",
-    "trans": "",
+    "trans": "땅의 모든 끝들이 기억하고 여호와께로 돌아오며, 민족들의 모든 가족들이 당신의 얼굴 앞에 엎드리리이다.",
     "words": [
       {
         "g": "יִזְכְּרוּ"
@@ -790,7 +790,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:29",
-    "trans": "",
+    "trans": "나라(멜루카)는 여호와께 속하였고, 그가 민족들 가운데 다스리시기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -812,7 +812,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:30",
-    "trans": "",
+    "trans": "땅의 모든 기름진 자들이 먹고 엎드리며, 티끌로 내려가는 모든 자들이 그의 앞에 굽히리니, 그의 영혼(나프쇼)을 살리지 못하는 자도 (그러하리라).",
     "words": [
       {
         "g": "אָכְלוּ"
@@ -849,7 +849,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:31",
-    "trans": "",
+    "trans": "씨가 그를 섬기리니, 주(아도나이)에 대하여 다음 세대에게 이야기되리라.",
     "words": [
       {
         "g": "זֶרַע"
@@ -871,7 +871,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms22'] = [
   },
   {
     "ref": "시편 22:32",
-    "trans": "",
+    "trans": "그들이 와서 그의 의를 태어날 백성에게 알리리니, 그가 행하셨기(아사) 때문이다.",
     "words": [
       {
         "g": "יָבֹאוּ"

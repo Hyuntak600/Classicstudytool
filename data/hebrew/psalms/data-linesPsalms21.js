@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   {
     "ref": "시편 21:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:2",
-    "trans": "",
+    "trans": "여호와여, 당신의 힘(오즈)으로 왕이 기뻐하고, 당신의 구원으로 그가 얼마나 크게 즐거워하는지요!",
     "words": [
       {
         "g": "יְהוָה"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:3",
-    "trans": "",
+    "trans": "그의 마음의 소원을 당신께서 그에게 주셨고, 그의 입술의 요구(아레쉐트)를 거절하지 않으셨습니다. 셀라",
     "words": [
       {
         "g": "תַּאֲוַת"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:4",
-    "trans": "",
+    "trans": "당신께서 좋은 것의 복들로 그를 맞으시고(테캇데멘누), 그의 머리에 순금(파즈)의 관을 두십니다.",
     "words": [
       {
         "g": "כִּי־תְקַדְּמֶנּוּ"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:5",
-    "trans": "",
+    "trans": "생명을 그가 당신께 구하였더니 당신께서 그에게 주셨으니, 날들의 길이를 영원히 영원히 (주셨습니다).",
     "words": [
       {
         "g": "חַיִּים"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:6",
-    "trans": "",
+    "trans": "당신의 구원 안에서 그의 영광이 크니, 존귀(호드)와 영광(하다르)을 당신께서 그 위에 두십니다.",
     "words": [
       {
         "g": "גָּדוֹל"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:7",
-    "trans": "",
+    "trans": "당신께서 그를 영원히 복들(베라코트)로 두시고, 당신의 얼굴과 함께 기쁨으로 그를 즐겁게 하십니다.",
     "words": [
       {
         "g": "כִּי־תְשִׁיתֵהוּ"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:8",
-    "trans": "",
+    "trans": "왕이 여호와를 의지하니, 지극히 높으신 이(엘욘)의 인애(헤세드)로 그가 흔들리지 않으리라.",
     "words": [
       {
         "g": "כִּי־הַמֶּלֶךְ"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:9",
-    "trans": "",
+    "trans": "당신의 손이 당신의 모든 원수들을 찾아내고, 당신의 오른손이 당신을 미워하는 자들을 찾아내리이다.",
     "words": [
       {
         "g": "תִּמְצָא"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:10",
-    "trans": "",
+    "trans": "당신의 얼굴의 때에 당신께서 그들을 불의 화덕(탄누르 에쉬)처럼 두시리니, 여호와께서 그의 코(진노)로 그들을 삼키시고, 불이 그들을 먹으리라.",
     "words": [
       {
         "g": "תְּשִׁיתֵמוֹ"
@@ -277,7 +277,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:11",
-    "trans": "",
+    "trans": "그들의 열매를 당신께서 땅에서, 그들의 씨를 사람의 아들들에게서 멸하시리이다.",
     "words": [
       {
         "g": "פִּרְיָמוֹ"
@@ -302,7 +302,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:12",
-    "trans": "",
+    "trans": "그들이 당신을 거슬러 악을 펼쳤고, 계략(메짐마)을 꾀하였으나 그들이 할 수 없었기 때문입니다.",
     "words": [
       {
         "g": "כִּי־נָטוּ"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:13",
-    "trans": "",
+    "trans": "당신께서 그들을 어깨(쉐켐, 곧 등)로 두시리니(돌아서게 하시리니), 당신의 활줄들로 그들의 얼굴을 향하여 겨누시리이다.",
     "words": [
       {
         "g": "כִּי"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms21'] = [
   },
   {
     "ref": "시편 21:14",
-    "trans": "",
+    "trans": "높이 들리소서, 여호와여, 당신의 힘으로. 우리가 노래하고 당신의 힘(게부라테카)을 찬송하리이다(네잠메라).",
     "words": [
       {
         "g": "רוּמָה"

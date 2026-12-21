@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   {
     "ref": "시편 19:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:2",
-    "trans": "",
+    "trans": "하늘이 하나님(엘)의 영광을 이야기하고(메삽페림), 궁창(라키아)이 그의 손들의 일을 알린다.",
     "words": [
       {
         "g": "הַשָּׁמַיִם"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:3",
-    "trans": "",
+    "trans": "날이 날에게 말을 쏟아 내고(얍비아), 밤이 밤에게 지식을 알린다.",
     "words": [
       {
         "g": "יוֹם"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:4",
-    "trans": "",
+    "trans": "말도 없고 말씀들도 없으니, 그것들의 소리가 들리지 않는다.",
     "words": [
       {
         "g": "אֵין־אֹמֶר"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:5",
-    "trans": "",
+    "trans": "온 땅에 그것들의 줄(카우)이 나갔고, 세상(테벨)의 끝까지 그것들의 말들이 (나갔다). 해를 위하여 그가 그것들 안에 장막을 두셨으니,",
     "words": [
       {
         "g": "בְּכָל־הָאָרֶץ"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:6",
-    "trans": "",
+    "trans": "그것은 그의 신방(후파)에서 나오는 신랑 같고, 길을 달리기를 기뻐하는 용사 같다.",
     "words": [
       {
         "g": "וְהוּא"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:7",
-    "trans": "",
+    "trans": "하늘의 끝에서 그것의 나옴이 있고, 그것의 돎(테쿠파토)이 그것들의 끝까지 이르니, 그것의 열기에서 숨겨진 것이 없다.",
     "words": [
       {
         "g": "מִקְצֵה"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:8",
-    "trans": "",
+    "trans": "여호와의 가르침(토라)은 온전하여 영혼(나페쉬)을 돌이키고, 여호와의 증거(에두트)는 확실하여 어리석은 자(페티)를 지혜롭게 한다.",
     "words": [
       {
         "g": "תּוֹרַת"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:9",
-    "trans": "",
+    "trans": "여호와의 교훈들(피쿠데)은 곧아서 마음을 기쁘게 하고, 여호와의 명령(미츠와)은 순결하여 눈을 밝힌다.",
     "words": [
       {
         "g": "פִּקּוּדֵי"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:10",
-    "trans": "",
+    "trans": "여호와를 경외함(이르아트)은 깨끗하여 영원히 서고, 여호와의 판결들(미쉬페테)은 진실하니 함께 의롭다.",
     "words": [
       {
         "g": "יִרְאַת"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:11",
-    "trans": "",
+    "trans": "금보다, 많은 순금(파즈)보다 더 탐스럽고, 꿀과 벌집의 흘러내리는 것(노페트 추핌)보다 더 달다.",
     "words": [
       {
         "g": "הַנֶּחֱמָדִים"
@@ -332,7 +332,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:12",
-    "trans": "",
+    "trans": "또한 당신의 종이 그것들로 경계함을 받으니, 그것들을 지키는 데에 큰 갚음(에케브)이 있습니다.",
     "words": [
       {
         "g": "גַּם־עַבְדְּךָ"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:13",
-    "trans": "",
+    "trans": "잘못들(쉐기오트)을 누가 깨닫겠습니까? 숨겨진 것들에서 나를 깨끗하게 하소서(낙케니).",
     "words": [
       {
         "g": "שְׁגִיאוֹת"
@@ -376,7 +376,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:14",
-    "trans": "",
+    "trans": "또한 교만한 것들(제딤)에서 당신의 종을 막으소서. 그것들이 나를 다스리지 못하게 하소서. 그때에 내가 온전하고(에팀), 큰 허물(페샤)에서 깨끗하리이다.",
     "words": [
       {
         "g": "גַּם"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms19'] = [
   },
   {
     "ref": "시편 19:15",
-    "trans": "",
+    "trans": "나의 입의 말들과 나의 마음의 읊조림(헤그욘)이 당신의 얼굴 앞에 기쁘게 받아들여지기를(레라촌), 여호와 나의 반석(추리)이시며 나의 구속자(고알리)이시여.",
     "words": [
       {
         "g": "יִהְיוּ"
