@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   {
     "ref": "역대상 24:1",
-    "trans": "",
+    "trans": "그리고 아론의 아들들의 반열들, 아론의 아들들은 나답과 아비후, 엘르아살과 이다말이었다",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:2",
-    "trans": "",
+    "trans": "그리고 나답과 아비후는 그들의 아버지 앞에서 죽었고 그들에게 아들들이 없었다. 그리고 엘르아살과 이다말이 제사장 직분을 행하였다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:3",
-    "trans": "",
+    "trans": "그리고 다윗과 엘르아살의 아들들 중의 사독과 이다말의 아들들 중의 아히멜렉이 그들의 섬기는 일에서 그들의 직분(프쿠다탐)에 따라 그들을 나누었다",
     "words": [
       {
         "g": "וַיֶּחָלְקֵם"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:4",
-    "trans": "",
+    "trans": "그리고 엘르아살의 아들들이 이다말의 아들들보다 사람들의 우두머리들에 많았다. 그리고 그들이 그들을 나누었으니, 엘르아살의 아들들에게 조상들의 집의 우두머리가 열여섯이었고, 이다말의 아들들에게 그들의 조상들의 집에 따라 여덟이었다",
     "words": [
       {
         "g": "וַיִּמָּצְאוּ"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:5",
-    "trans": "",
+    "trans": "그리고 그들이 그들을 제비로, 이들을 저들과 함께 나누었다, 거룩한 지휘관들(사레 코데쉬)과 하나님의 지휘관들이 엘르아살의 아들들 중에서와 이다말의 아들들 중에서 있었기 때문이다",
     "words": [
       {
         "g": "וַיַּחְלְקוּם"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:6",
-    "trans": "",
+    "trans": "그리고 레위인들 중에서 느다넬의 아들 서기관 스마야가 왕과 지휘관들과 제사장 사독과 아비아달의 아들 아히멜렉과 제사장들과 레위인들의 조상들의 우두머리들 앞에서 그들을 기록하였다. 한 조상의 집은 엘르아살을 위하여 뽑혔고(아후즈), 뽑힌 것은 이다말을 위하여 뽑혔다",
     "words": [
       {
         "g": "וַיִּכְתְּבֵם"
@@ -297,7 +297,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:7",
-    "trans": "",
+    "trans": "그리고 첫째 제비가 여호야립에게, 둘째가 여다야에게,",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:8",
-    "trans": "",
+    "trans": "셋째가 하림에게, 넷째가 스오림에게,",
     "words": [
       {
         "g": "לְחָרִם"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:9",
-    "trans": "",
+    "trans": "다섯째가 말기야에게, 여섯째가 미야민에게,",
     "words": [
       {
         "g": "לְמַלְכִּיָּה"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:10",
-    "trans": "",
+    "trans": "일곱째가 학고스에게, 여덟째가 아비야에게,",
     "words": [
       {
         "g": "לְהַקּוֹץ"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:11",
-    "trans": "",
+    "trans": "아홉째가 예수아에게, 열째가 스가냐에게,",
     "words": [
       {
         "g": "לְיֵשׁוּעַ"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:12",
-    "trans": "",
+    "trans": "열한째가 엘리아십에게, 열두째가 야김에게,",
     "words": [
       {
         "g": "לְאֶלְיָשִׁיב"
@@ -423,7 +423,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:13",
-    "trans": "",
+    "trans": "열셋째가 훕바에게, 열넷째가 예세브압에게,",
     "words": [
       {
         "g": "לְחֻפָּה"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:14",
-    "trans": "",
+    "trans": "열다섯째가 빌가에게, 열여섯째가 임멜에게,",
     "words": [
       {
         "g": "לְבִלְגָּה"
@@ -473,7 +473,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:15",
-    "trans": "",
+    "trans": "열일곱째가 헤실에게, 열여덟째가 합비세스에게,",
     "words": [
       {
         "g": "לְחֵזִיר"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:16",
-    "trans": "",
+    "trans": "열아홉째가 브다히야에게, 스무째가 여헤스겔에게,",
     "words": [
       {
         "g": "לִפְתַחְיָה"
@@ -520,7 +520,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:17",
-    "trans": "",
+    "trans": "스물한째가 야긴에게, 스물두째가 가물에게,",
     "words": [
       {
         "g": "לְיָכִין"
@@ -545,7 +545,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:18",
-    "trans": "",
+    "trans": "스물셋째가 들라야에게, 스물넷째가 마아시야에게 (나왔다)",
     "words": [
       {
         "g": "לִדְלָיָהוּ"
@@ -570,7 +570,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:19",
-    "trans": "",
+    "trans": "이것들이 그들의 섬기는 일에서 그들의 직분이었으니, 이스라엘의 하나님 여호와께서 그에게 명령하신 대로 그들의 조상 아론의 손으로 (정한) 그들의 규례대로 여호와의 집에 들어가는 것이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -619,7 +619,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:20",
-    "trans": "",
+    "trans": "그리고 레위의 나머지 아들들에게는, 아므람의 아들들 중에서 수바엘, 수바엘의 아들들 중에서 예드야였다",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -653,7 +653,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:21",
-    "trans": "",
+    "trans": "르하뱌에게는, 르하뱌의 아들들 중에서 우두머리 잇시야였다",
     "words": [
       {
         "g": "לִרְחַבְיָהוּ"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:22",
-    "trans": "",
+    "trans": "이스할 사람 중에서 슬로못, 슬로못의 아들들 중에서 야핫이었다",
     "words": [
       {
         "g": "לַיִּצְהָרִי"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:23",
-    "trans": "",
+    "trans": "그리고 (헤브론의) 아들들은 여리야, 둘째 아마랴, 셋째 야하시엘, 넷째 여가므암이었다",
     "words": [
       {
         "g": "וּבְנָי"
@@ -728,7 +728,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:24",
-    "trans": "",
+    "trans": "웃시엘의 아들들은 미가, 미가의 아들들 중에서 사밀이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -753,7 +753,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:25",
-    "trans": "",
+    "trans": "미가의 형제는 잇시야, 잇시야의 아들들 중에서 스가랴였다",
     "words": [
       {
         "g": "אֲחִי"
@@ -778,7 +778,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:26",
-    "trans": "",
+    "trans": "므라리의 아들들은 말리와 무시, 야아시야의 아들들은 그의 아들 (브노)였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -806,7 +806,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:27",
-    "trans": "",
+    "trans": "므라리의 아들들, 야아시야에게서는 그의 아들 브노와 소함과 삭굴과 이브리였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -834,7 +834,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:28",
-    "trans": "",
+    "trans": "말리에게서는 엘르아살이었으니, 그에게 아들들이 없었다",
     "words": [
       {
         "g": "לְמַחְלִי"
@@ -856,7 +856,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:29",
-    "trans": "",
+    "trans": "기스에게서는, 기스의 아들들은 여라므엘이었다",
     "words": [
       {
         "g": "לְקִישׁ"
@@ -872,7 +872,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:30",
-    "trans": "",
+    "trans": "그리고 무시의 아들들은 말리와 에델과 여리못이었다. 이들이 그들의 조상들의 집에 따른 레위인들의 아들들이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -909,7 +909,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA24'] = [
   },
   {
     "ref": "역대상 24:31",
-    "trans": "",
+    "trans": "그리고 그들도 그들의 형제들, 아론의 아들들과 맞추어(레움마트) 다윗 왕과 사독과 아히멜렉과 제사장들과 레위인들의 조상들의 우두머리들 앞에서 제비를 던졌다. 조상들의 우두머리가 그의 작은 형제와 맞추어 (그렇게 하였다)",
     "words": [
       {
         "g": "וַיַּפִּילוּ"
