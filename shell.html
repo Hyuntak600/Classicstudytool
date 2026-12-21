@@ -20910,6 +20910,7 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 <script id="sj-vocab8-js">
 /* 작품 화면 밑에 담은 단어 목록을 그리고, 연습하기·시험보기 단추를 목록 머리로 옮긴다 */
 (function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
   var LIM = 60;
   function wkOfTitle() { var t = document.getElementById('vwTitle'); if (!t) return null; var n = t.textContent, w = (vocabOverview().works || []).filter(function (x) { return x.name === n; })[0]; return w ? w.wk : null; }
   function draw(all) {
@@ -20936,9 +20937,9 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
         html += '<div class="v8-r' + (on ? ' on' : '') + '"><div class="v8-g"' + (rtl ? ' dir="rtl"' : '') + '>' + escHtml(it.g || it.lemma || '') + (lem ? '<small>' + escHtml(lem) + '</small>' : '') + '</div><div class="v8-m">' + escHtml(glossFullText(it)) + '</div><span class="v8-d" role="img" aria-label="' + escHtml(T(on ? '외움' : '외울 단어')) + '"></span></div>';
       });
     });
-    bar.querySelector('h2').innerHTML = escHtml(T('담은 단어')) + '<small>' + escHtml(F('{0}개', total)) + '</small>';
+    bar.querySelector('h2').innerHTML = escHtml(T('담은 단어')) + '<small>' + escHtml(SJ_f('{0}개', total)) + '</small>';
     if (!total) html = '<p class="v8-empty">' + escHtml(T('고른 범위에 단어가 없어요')) + '</p>';
-    else if (!all && total > shown) html += '<button type="button" class="v8-more">' + escHtml(F('{0}개 더 보기', total - shown)) + '</button>';
+    else if (!all && total > shown) html += '<button type="button" class="v8-more">' + escHtml(SJ_f('{0}개 더 보기', total - shown)) + '</button>';
     list.innerHTML = html;
     var m = list.querySelector('.v8-more'); if (m) m.onclick = function () { draw(true); };
   }
@@ -20984,6 +20985,7 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 <script id="sj-vocab9-js">
 /* 빈 단어장 채우기 + 마지막에 연 본문을 기억한다(이어 읽기용) */
 (function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
   var STARTERS = [
     { v: 'view-genesis1', lang: 'עִבְרִית', t: 'בְּרֵאשִׁית בָּרָא אֱלֹהִים', rtl: 1 },
     { v: 'view-iliad1', lang: 'Ἑλληνικά', t: 'μῆνιν ἄειδε θεὰ' },
@@ -21056,6 +21058,7 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 <script id="sj-vocab10-js">
 /* ⋯ 메뉴에 '백업 · 저장 공간'을 두고, 단어장 화면에 있던 그 칸(#vhMore, 단추·기능 그대로)을 창 안으로 옮겨 보여 준다 */
 (function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
   var dlg;
   function open() {
     var more = document.getElementById('vhMore'); if (!more) return;
@@ -21083,5 +21086,19 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addMenu); else addMenu();
 })();
 </script>
+<style id="sj-vocab8b-css">
+/* 작품 화면 글자·표지 줄이기(운영자 "글자가 너무 크다") */
+#view-vocab-work>.v3-run{padding:22px 28px 4px!important;font-size:20px!important}
+#view-vocab-work #v3Head{padding:12px 28px 22px!important;grid-template-columns:84px minmax(0,1fr)!important;gap:8px 22px!important}
+#view-vocab-work .v3-head .v3-hc{width:84px!important;height:126px!important}
+#view-vocab-work #v3Head .vh-stat b{font-size:24px!important}
+#view-vocab-work #v3Head .vh-stat span{font-size:12px!important}
+#view-vocab-work #v3Head .vw-sum{align-self:end}
+#view-vocab-work #v3Head .vw-bar{height:6px!important;align-self:start}
+#view-vocab-work .v8-bar h2{font-size:17px}
+#view-vocab-work .vw-act,#view-vocab-work .vw-act:first-child{min-height:34px!important;padding:0 14px!important;font-size:14px!important}
+#vwList .v8-g{font-size:16px}
+#vwList .v8-m{font-size:13px}
+</style>
 </body>
 </html>
