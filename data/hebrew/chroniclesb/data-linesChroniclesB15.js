@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   {
     "ref": "역대하 15:1",
-    "trans": "",
+    "trans": "그리고 오뎃의 아들 아사랴, 그 위에 하나님의 영이 임하였다",
     "words": [
       {
         "g": "וַעֲזַרְיָהוּ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:2",
-    "trans": "",
+    "trans": "그리고 그가 아사 앞에 나가서 그에게 말하였다. \"아사와 온 유다와 베냐민아, 나를 들으라. 너희가 그와 함께 있을 때에 여호와께서 너희와 함께 계신다. 그리고 만일 너희가 그를 구하면 그가 너희에게 찾아지시리라. 그러나 만일 너희가 그를 버리면 그가 너희를 버리시리라.",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -92,7 +92,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:3",
-    "trans": "",
+    "trans": "그리고 많은 날들 동안 이스라엘에게 참 하나님(엘로헤 에메트)이 없었고, 가르치는 제사장(코헨 모레)도 없었고, 토라도 없었다.",
     "words": [
       {
         "g": "וְיָמִים"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:4",
-    "trans": "",
+    "trans": "그러나 그들이 그들의 고난 중에 이스라엘의 하나님 여호와께 돌아와서 그를 구하였을 때에 그가 그들에게 찾아지셨다.",
     "words": [
       {
         "g": "וַיָּשָׁב"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:5",
-    "trans": "",
+    "trans": "그리고 그때들에는 나가는 자와 들어오는 자에게 평화가 없었다, 땅들의 모든 거주자들 위에 큰 소동들(메후모트)이 있었기 때문이다.",
     "words": [
       {
         "g": "וּבָעִתִּים"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:6",
-    "trans": "",
+    "trans": "그리고 민족이 민족에게, 성읍이 성읍에게 부서졌다(쿳테투), 하나님께서 모든 고난으로 그들을 어지럽게 하셨기(하맘) 때문이다.",
     "words": [
       {
         "g": "וְכֻתְּתוּ"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:7",
-    "trans": "",
+    "trans": "그러나 너희는 강하라. 그리고 너희의 손이 약해지지(이르푸) 않게 하라, 너희의 일에 삯(사카르)이 있기 때문이다.\"",
     "words": [
       {
         "g": "וְאַתֶּם"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:8",
-    "trans": "",
+    "trans": "그리고 아사가 이 말들과 선지자 오뎃의 예언을 들었을 때에, 그가 자신을 강하게 하여 유다와 베냐민의 온 땅에서, 그리고 그가 에브라임 산지에서 취한 성읍들에서 가증한 것들(쉬쿠침)을 제거하였다. 그리고 그가 여호와의 현관 앞에 있는 여호와의 제단을 새롭게 하였다(바예핫데쉬)",
     "words": [
       {
         "g": "וְכִשְׁמֹעַ"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:9",
-    "trans": "",
+    "trans": "그리고 그가 온 유다와 베냐민과, 에브라임과 므낫세와 시므온에서 그들과 함께 머무는 자들을 모았다, 그들이 여호와 그의 하나님께서 그와 함께 계심을 보았을 때에 이스라엘에서 그에게 많이 넘어왔기 때문이다",
     "words": [
       {
         "g": "וַיִּקְבֹּץ"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:10",
-    "trans": "",
+    "trans": "그리고 그들이 아사의 다스린 지 십오 년, 셋째 달에 예루살렘으로 모였다",
     "words": [
       {
         "g": "וַיִּקָּבְצוּ"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:11",
-    "trans": "",
+    "trans": "그리고 그들이 그날에 그들이 가져온 노략물에서 소 칠백과 양 칠천을 여호와께 제사로 드렸다",
     "words": [
       {
         "g": "וַיִּזְבְּחוּ"
@@ -476,7 +476,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:12",
-    "trans": "",
+    "trans": "그리고 그들이 언약에 들어갔으니(바야보우 바베리트), 그들의 조상들의 하나님 여호와를 그들의 온 마음과 그들의 온 생명으로 구하기로 하였다",
     "words": [
       {
         "g": "וַיָּבֹאוּ"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:13",
-    "trans": "",
+    "trans": "그리고 이스라엘의 하나님 여호와를 구하지 않는 모든 자는 작은 자부터 큰 자까지, 남자부터 여자까지 죽임을 당하게 하기로 하였다",
     "words": [
       {
         "g": "וְכֹל"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:14",
-    "trans": "",
+    "trans": "그리고 그들이 큰 소리와 환호와 나팔들과 뿔나팔들로 여호와께 맹세하였다",
     "words": [
       {
         "g": "וַיִּשָּׁבְעוּ"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:15",
-    "trans": "",
+    "trans": "그리고 온 유다가 그 맹세에 대하여 기뻐하였다, 그들이 그들의 온 마음으로 맹세하였고 그들의 온 기쁨(레촌)으로 그를 구하였기 때문이다. 그리고 그가 그들에게 찾아지셨다. 그리고 여호와께서 그들에게 사방으로 안식을 주셨다",
     "words": [
       {
         "g": "וַיִּשְׂמְחוּ"
@@ -621,7 +621,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:16",
-    "trans": "",
+    "trans": "그리고 또한 아사 왕의 어머니 마아가를 그가 왕비가 되는 데서 제거하였으니, 그녀가 아세라를 위하여 끔찍한 것을 만들었기 때문이다. 그리고 아사가 그녀의 끔찍한 것을 베고 빻아 기드론 시내에서 불살랐다",
     "words": [
       {
         "g": "וְגַם־מַעֲכָה"
@@ -676,7 +676,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:17",
-    "trans": "",
+    "trans": "그러나 산당들은 이스라엘에서 제거되지 않았다. 다만 아사의 마음은 그의 모든 날들에 온전하였다",
     "words": [
       {
         "g": "וְהַבָּמוֹת"
@@ -707,7 +707,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:18",
-    "trans": "",
+    "trans": "그리고 그가 그의 아버지의 거룩하게 한 것들과 그의 거룩하게 한 것들, 은과 금과 기구들을 하나님의 집으로 들여왔다",
     "words": [
       {
         "g": "וַיָּבֵא"
@@ -741,7 +741,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB15'] = [
   },
   {
     "ref": "역대하 15:19",
-    "trans": "",
+    "trans": "그리고 아사의 다스린 지 삼십오 년까지 전쟁이 없었다",
     "words": [
       {
         "g": "וּמִלְחָמָה"
