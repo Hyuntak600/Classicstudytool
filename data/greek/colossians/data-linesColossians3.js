@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   {
     "ref": "골로새서 3:1",
-    "trans": "",
+    "trans": "그러므로 너희가 그리스도와 함께 일으켜졌으면(쉬네게르테테) 위의 것들을 구하라. 거기는 그리스도께서 하나님의 오른편에 앉아 계신 곳이다",
     "words": [
       {
         "g": "Εἰ"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:2",
-    "trans": "",
+    "trans": "위의 것들을 생각하고 땅에 있는 것들을 (생각하지) 말라",
     "words": [
       {
         "g": "τὰ"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:3",
-    "trans": "",
+    "trans": "이는 너희가 죽었고, 너희의 생명이 그리스도와 함께 하나님 안에 감추어져(케크륍타이) 있기 때문이다",
     "words": [
       {
         "g": "ἀπεθάνετε"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:4",
-    "trans": "",
+    "trans": "너희의 생명이신 그리스도께서 나타나실(파네로테) 때에 그때에 너희도 그와 함께 영광 가운데 나타나리라",
     "words": [
       {
         "g": "ὅταν"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:5",
-    "trans": "",
+    "trans": "그러므로 땅에 있는 지체들, 곧 음행과 부정과 정욕(파토스)과 악한 욕망과 탐욕을 죽이라(네크로사테). 탐욕은 우상 숭배이다",
     "words": [
       {
         "g": "Νεκρώσατε"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:6",
-    "trans": "",
+    "trans": "이것들 때문에 하나님의 진노가 불순종의 아들들에게 임한다",
     "words": [
       {
         "g": "δι᾽"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:7",
-    "trans": "",
+    "trans": "너희도 전에 이것들 가운데 살 때에 그 가운데서 걸었다",
     "words": [
       {
         "g": "ἐν"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:8",
-    "trans": "",
+    "trans": "그러나 이제는 너희도 이 모든 것, 곧 진노와 분노와 악의와 비방과 너희 입에서 나오는 부끄러운 말(아이스크롤로기아)을 벗어 버리라",
     "words": [
       {
         "g": "νυνὶ"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:9",
-    "trans": "",
+    "trans": "서로 거짓말하지 말라. 너희가 옛 사람을 그 행위들(프락세이스)과 함께 벗어 버리고(아펙뒤사메노이)",
     "words": [
       {
         "g": "Μὴ"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:10",
-    "trans": "",
+    "trans": "새 사람을 입었으니(엔뒤사메노이), 그는 자기를 지으신 이의 형상을 따라 지식(에피그노시스)에 이르기까지 새롭게 되어 간다(아나카이누메논)",
     "words": [
       {
         "g": "καὶ"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:11",
-    "trans": "",
+    "trans": "거기에는 헬라인과 유대인이나, 할례와 무할례나, 야만인(바르바로스)이나 스구디아인(스퀴테스)이나, 종이나 자유인이 없고, 오직 그리스도께서 모든 것이시요 모든 것 안에 계신다",
     "words": [
       {
         "g": "ὅπου"
@@ -546,7 +546,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:12",
-    "trans": "",
+    "trans": "그러므로 하나님께서 택하신 자들, 곧 거룩하고 사랑받는 자들같이 긍휼의 심장(스플랑크나 오이크티르무)과 친절함과 겸손과 온유와 오래 참음을 입으라",
     "words": [
       {
         "g": "Ἐνδύσασθε"
@@ -598,7 +598,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:13",
-    "trans": "",
+    "trans": "서로 참아 주고, 누가 누구에게 불평(몸페)할 것이 있으면 서로 용서하라(카리조메노이). 주께서 너희를 용서하신 것같이 너희도 그리하라",
     "words": [
       {
         "g": "ἀνεχόμενοι"
@@ -665,7 +665,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:14",
-    "trans": "",
+    "trans": "그리고 이 모든 것 위에 사랑을 (입으라). 사랑은 온전함(텔레이오테스)의 매는 끈(쉰데스모스)이다",
     "words": [
       {
         "g": "ἐπὶ"
@@ -705,7 +705,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:15",
-    "trans": "",
+    "trans": "그리고 그리스도의 평화가 너희 마음을 주관하게 하라(브라뷰에토). 너희가 한 몸 안에서 평화를 위하여 부르심을 받았다. 그리고 감사하는 자들(유카리스토이)이 되라",
     "words": [
       {
         "g": "καὶ"
@@ -772,7 +772,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:16",
-    "trans": "",
+    "trans": "그리스도의 말씀이 너희 안에 풍성히 거하게 하여(에노이케이토), 모든 지혜로 서로 가르치고 훈계하며, 시편들과 찬송들과 영적인 노래들로 은혜 가운데 너희 마음으로 하나님께 노래하라",
     "words": [
       {
         "g": "Ὁ"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:17",
-    "trans": "",
+    "trans": "그리고 말로나 행위로나 무엇을 하든지, 모든 것을 주 예수의 이름으로 하고, 그를 통하여 하나님 아버지께 감사하라",
     "words": [
       {
         "g": "καὶ"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:18",
-    "trans": "",
+    "trans": "아내들아, 주 안에서 마땅한(아네켄) 대로 남편들에게 복종하라",
     "words": [
       {
         "g": "Αἱ"
@@ -973,7 +973,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:19",
-    "trans": "",
+    "trans": "남편들아, 아내들을 사랑하고 그들에게 모질게 대하지(피크라이네스테) 말라",
     "words": [
       {
         "g": "Οἱ"
@@ -1010,7 +1010,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:20",
-    "trans": "",
+    "trans": "자녀들아, 모든 일에 부모에게 순종하라. 이것이 주 안에서 기뻐하시는 것이다",
     "words": [
       {
         "g": "Τὰ"
@@ -1056,7 +1056,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:21",
-    "trans": "",
+    "trans": "아버지들아, 너희 자녀들을 격동시키지(에레티제테) 말라. 이는 그들이 낙심하지(아튀모신) 않게 하려는 것이다",
     "words": [
       {
         "g": "Οἱ"
@@ -1093,7 +1093,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:22",
-    "trans": "",
+    "trans": "종들아, 모든 일에 육체로 주인 된 자들에게 순종하되, 사람들을 기쁘게 하는 자들같이 눈가림으로 하지 말고, 오히려 마음의 순전함으로 주를 두려워하며 하라",
     "words": [
       {
         "g": "Οἱ"
@@ -1163,7 +1163,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:23",
-    "trans": "",
+    "trans": "무엇을 하든지 마음으로부터(엑 프쉬케스) 주께 하듯 하고 사람들에게 하듯 하지 말라",
     "words": [
       {
         "g": "Ὃ"
@@ -1206,7 +1206,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:24",
-    "trans": "",
+    "trans": "이는 너희가 주께로부터 유업의 상(안타포도시스)을 받을(아폴렘프세스테) 줄을 알기 때문이다. 너희는 주 그리스도를 섬긴다",
     "words": [
       {
         "g": "εἰδότες"
@@ -1252,7 +1252,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians3'] = [
   },
   {
     "ref": "골로새서 3:25",
-    "trans": "",
+    "trans": "이는 불의를 행하는 자는 그가 행한 불의를 받을(코미세타이) 것이기 때문이니, 외모로 취하는 것이 없다",
     "words": [
       {
         "g": "ὁ"
