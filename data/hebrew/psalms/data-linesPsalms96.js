@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   {
     "ref": "시편 96:1",
-    "trans": "",
+    "trans": "여호와께 새 노래를 노래하라. 온 땅아, 여호와께 노래하라.",
     "words": [
       {
         "g": "שִׁירוּ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:2",
-    "trans": "",
+    "trans": "여호와께 노래하라, 그의 이름을 송축하라. 날마다 그의 구원을 전하라(밧세루).",
     "words": [
       {
         "g": "שִׁירוּ"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:3",
-    "trans": "",
+    "trans": "민족들 가운데 그의 영광을, 모든 백성들 가운데 그의 놀라운 일들을 이야기하라.",
     "words": [
       {
         "g": "סַפְּרוּ"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:4",
-    "trans": "",
+    "trans": "여호와는 크시고 크게 찬양받으시니, 모든 신들 위에 경외받으시기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:5",
-    "trans": "",
+    "trans": "백성들의 모든 신들은 헛것들(엘릴림)이나, 여호와께서는 하늘을 만드셨기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:6",
-    "trans": "",
+    "trans": "존귀(호드)와 위엄(하다르)이 그의 앞에, 힘(오즈)과 아름다움(티프에레트)이 그의 성소에 있다.",
     "words": [
       {
         "g": "הוֹד־וְהָדָר"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:7",
-    "trans": "",
+    "trans": "여호와께 돌리라(하부), 백성들의 가족들아, 여호와께 영광과 힘을 돌리라.",
     "words": [
       {
         "g": "הָבוּ"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:8",
-    "trans": "",
+    "trans": "여호와께 그의 이름의 영광을 돌리라. 예물(민하)을 들고 그의 뜰에 들어가라.",
     "words": [
       {
         "g": "הָבוּ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:9",
-    "trans": "",
+    "trans": "거룩함의 단장(하드라트 코데쉬)으로 여호와께 엎드리라. 그의 앞에서 떨라, 온 땅아.",
     "words": [
       {
         "g": "הִשְׁתַּחֲווּ"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:10",
-    "trans": "",
+    "trans": "민족들 가운데 말하라. \"여호와께서 왕이 되셨다(말라크).\" 또한 세상(테벨)이 굳게 서서 흔들리지 않으리니, 그가 곧음(메샤림)으로 백성들을 재판하시리라.",
     "words": [
       {
         "g": "אִמְרוּ"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:11",
-    "trans": "",
+    "trans": "하늘이 기뻐하고 땅이 즐거워하며, 바다와 그것을 채운 것이 울부짖으라(이르암).",
     "words": [
       {
         "g": "יִשְׂמְחוּ"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:12",
-    "trans": "",
+    "trans": "들과 그 안에 있는 모든 것이 크게 기뻐하라. 그때에 숲의 모든 나무들이 환호하리라,",
     "words": [
       {
         "g": "יַעֲלֹז"
@@ -336,7 +336,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms96'] = [
   },
   {
     "ref": "시편 96:13",
-    "trans": "",
+    "trans": "여호와 앞에서, 그가 오시기 때문이니, 그가 땅을 재판하러 오시기 때문이다. 그가 의로 세상을, 그의 진실로 백성들을 재판하시리라.",
     "words": [
       {
         "g": "לִפְנֵי"

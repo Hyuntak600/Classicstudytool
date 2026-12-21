@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms98'] = [
   {
     "ref": "시편 98:1",
-    "trans": "",
+    "trans": "노래. 여호와께 새 노래를 노래하라, 그가 놀라운 일들을 행하셨기 때문이다. 그의 오른손과 그의 거룩한 팔이 그를 위하여 구원하였다.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms98'] = [
   },
   {
     "ref": "시편 98:2",
-    "trans": "",
+    "trans": "여호와께서 그의 구원을 알리셨으니, 민족들의 눈 앞에서 그의 의를 드러내셨다.",
     "words": [
       {
         "g": "הוֹדִיעַ"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms98'] = [
   },
   {
     "ref": "시편 98:3",
-    "trans": "",
+    "trans": "그가 이스라엘의 집에 대한 그의 인애와 그의 신실함을 기억하셨으니, 땅의 모든 끝들이 우리 하나님의 구원을 보았다.",
     "words": [
       {
         "g": "זָכַר"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms98'] = [
   },
   {
     "ref": "시편 98:4",
-    "trans": "",
+    "trans": "여호와께 외치라(하리우), 온 땅아. 터뜨려 환호하고(피츠후 웨란네누) 노래하라.",
     "words": [
       {
         "g": "הָרִיעוּ"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms98'] = [
   },
   {
     "ref": "시편 98:5",
-    "trans": "",
+    "trans": "수금으로 여호와를 노래하라, 수금과 노래(즈미라)의 소리로.",
     "words": [
       {
         "g": "זַמְּרוּ"
@@ -158,7 +158,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms98'] = [
   },
   {
     "ref": "시편 98:6",
-    "trans": "",
+    "trans": "나팔들(하초츠로트)과 뿔나팔(쇼파르)의 소리로, 왕이신 여호와 앞에서 외치라.",
     "words": [
       {
         "g": "בַּחֲצֹצְרוֹת"
@@ -186,7 +186,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms98'] = [
   },
   {
     "ref": "시편 98:7",
-    "trans": "",
+    "trans": "바다와 그것을 채운 것, 세상(테벨)과 그 안에 거하는 자들이 울부짖으라.",
     "words": [
       {
         "g": "יִרְעַם"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms98'] = [
   },
   {
     "ref": "시편 98:8",
-    "trans": "",
+    "trans": "강들이 손뼉을 치고, 산들이 함께 환호하라,",
     "words": [
       {
         "g": "נְהָרוֹת"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms98'] = [
   },
   {
     "ref": "시편 98:9",
-    "trans": "",
+    "trans": "여호와 앞에서, 그가 땅을 재판하러 오시기 때문이다. 그가 의로 세상을, 곧음(메샤림)으로 백성들을 재판하시리라.",
     "words": [
       {
         "g": "לִפְנֵי־יְהוָה"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   {
     "ref": "시편 74:1",
-    "trans": "",
+    "trans": "아삽의 마스길. 어찌하여 하나님이여, 영원히 물리치셨습니까? 어찌하여 당신의 목장의 양 떼를 향하여 당신의 코(진노)가 연기를 냅니까?",
     "words": [
       {
         "g": "מַשְׂכִּיל"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:2",
-    "trans": "",
+    "trans": "옛날에 당신께서 사신(카니타) 당신의 회중(아다테카)을 기억하소서. 당신께서 당신의 상속의 지파로 구속하신(가알타) 것, 당신께서 그 안에 거하신 이 시온 산을.",
     "words": [
       {
         "g": "זְכֹר"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:3",
-    "trans": "",
+    "trans": "영원한 폐허들(마슈오트 네차흐)로 당신의 걸음들을 드소서. 원수가 성소에서 모든 것을 악하게 행하였습니다.",
     "words": [
       {
         "g": "הָרִימָה"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:4",
-    "trans": "",
+    "trans": "당신의 대적들이 당신의 집회 장소(모아데카) 가운데서 울부짖었고, 그들의 표징들을 표징들로 두었습니다.",
     "words": [
       {
         "g": "שָׁאֲגוּ"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:5",
-    "trans": "",
+    "trans": "그가 위로 도끼를 드는 자처럼, 나무 덤불 속에서 (도끼를 드는 자처럼) 알려졌으니,",
     "words": [
       {
         "g": "יִוָּדַע"
@@ -158,7 +158,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:6",
-    "trans": "",
+    "trans": "그리고 이제 그것의 새긴 것들을 함께 도끼(카실)와 망치들로 부수었습니다.",
     "words": [
       {
         "g": "ועת"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:7",
-    "trans": "",
+    "trans": "그들이 당신의 성소를 불 속에 던졌고, 당신의 이름의 거처를 땅에까지 더럽혔습니다.",
     "words": [
       {
         "g": "שִׁלְחוּ"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:8",
-    "trans": "",
+    "trans": "그들이 그들의 마음에 말하였습니다. \"그들을 함께 짓누르자(닌남).\" 그들이 땅에 있는 하나님(엘)의 모든 집회 장소들을 태웠습니다.",
     "words": [
       {
         "g": "אָמְרוּ"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:9",
-    "trans": "",
+    "trans": "우리의 표징들을 우리가 보지 못하고, 선지자가 더 이상 없으며, 우리와 함께 언제까지인지 아는 자가 없습니다.",
     "words": [
       {
         "g": "אוֹתֹתֵינוּ"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:10",
-    "trans": "",
+    "trans": "언제까지, 하나님이여, 대적이 모욕하겠습니까? 원수가 당신의 이름을 영원히 멸시하겠습니까?",
     "words": [
       {
         "g": "עַד־מָתַי"
@@ -298,7 +298,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:11",
-    "trans": "",
+    "trans": "어찌하여 당신의 손, 당신의 오른손을 거두십니까? 당신의 품 가운데서 (빼내어) 끝내소서.",
     "words": [
       {
         "g": "לָמָּה"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:12",
-    "trans": "",
+    "trans": "그러나 하나님은 옛날부터 나의 왕이시니, 땅 가운데서 구원들을 행하시는 이시다.",
     "words": [
       {
         "g": "וֵאלֹהִים"
@@ -354,7 +354,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:13",
-    "trans": "",
+    "trans": "당신께서 당신의 힘으로 바다(얌)를 쪼개셨고(포라르타), 물 위의 바다 괴물들(탄니님)의 머리들을 깨뜨리셨습니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -385,7 +385,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:14",
-    "trans": "",
+    "trans": "당신께서 리워야단의 머리들을 부수시고, 그것을 광야의 사람들(치임)의 백성에게 음식으로 주셨습니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:15",
-    "trans": "",
+    "trans": "당신께서 샘과 시내를 쪼개셨고, 당신께서 늘 흐르는 강들(나하로트 에탄)을 말리셨습니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:16",
-    "trans": "",
+    "trans": "낮도 당신의 것이요 밤도 당신의 것이니, 당신께서 빛(마오르)과 해를 세우셨습니다.",
     "words": [
       {
         "g": "לְךָ"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:17",
-    "trans": "",
+    "trans": "당신께서 땅의 모든 경계들을 세우셨으니, 여름과 겨울, 당신께서 그것들을 지으셨습니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -509,7 +509,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:18",
-    "trans": "",
+    "trans": "이것을 기억하소서, 원수가 모욕하였습니다, 여호와여. 그리고 어리석은 백성(암 나발)이 당신의 이름을 멸시하였습니다.",
     "words": [
       {
         "g": "זְכָר־זֹאת"
@@ -540,7 +540,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:19",
-    "trans": "",
+    "trans": "당신의 산비둘기(토레카)의 영혼을 들짐승(하야트)에게 주지 마소서. 당신의 고난받는 자들의 생명을 영원히 잊지 마소서.",
     "words": [
       {
         "g": "אַל־תִּתֵּן"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:20",
-    "trans": "",
+    "trans": "언약을 살피소서, 땅의 어두운 곳들이 폭력의 처소들로 가득하기 때문입니다.",
     "words": [
       {
         "g": "הַבֵּט"
@@ -599,7 +599,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:21",
-    "trans": "",
+    "trans": "짓눌린 자(다크)가 욕을 당하여 돌아가지 않게 하소서. 고난받는 자와 궁핍한 자가 당신의 이름을 찬양하게 하소서.",
     "words": [
       {
         "g": "אַל־יָשֹׁב"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:22",
-    "trans": "",
+    "trans": "일어나소서, 하나님이여, 당신의 소송(리베카)을 다투소서. 어리석은 자에게서 온종일 당신의 모욕(헤르파테카)을 기억하소서.",
     "words": [
       {
         "g": "קוּמָה"
@@ -658,7 +658,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms74'] = [
   },
   {
     "ref": "시편 74:23",
-    "trans": "",
+    "trans": "당신의 대적들의 소리를 잊지 마소서. 당신을 거슬러 일어나는 자들의 소동(쉐온)이 항상 올라갑니다.",
     "words": [
       {
         "g": "אַל־תִּשְׁכַּח"

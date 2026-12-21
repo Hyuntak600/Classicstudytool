@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   {
     "ref": "시편 81:1",
-    "trans": "",
+    "trans": "지휘자에게, 깃딧에 맞추어, 아삽의 것.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:2",
-    "trans": "",
+    "trans": "우리의 힘이신 하나님께 환호하고, 야곱의 하나님께 외치라(하리우).",
     "words": [
       {
         "g": "הַרְנִינוּ"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:3",
-    "trans": "",
+    "trans": "노래를 들고 소고를 내라, 아름다운 수금을 비파와 함께.",
     "words": [
       {
         "g": "שְׂאוּ־זִמְרָה"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:4",
-    "trans": "",
+    "trans": "초하루(호데쉬)에 뿔나팔(쇼파르)을 불라, 보름(케세)에, 우리의 절기의 날에.",
     "words": [
       {
         "g": "תִּקְעוּ"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:5",
-    "trans": "",
+    "trans": "이것은 이스라엘에게 정한 법(호크)이요, 야곱의 하나님의 판결(미쉬파트)이기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -119,7 +119,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:6",
-    "trans": "",
+    "trans": "그가 이집트 땅을 향하여 나가실 때에, 그가 요셉 안에 증거(에두트)로 그것을 두셨으니, 내가 알지 못하던 말(세파트)을 내가 들었다.",
     "words": [
       {
         "g": "עֵדוּת"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:7",
-    "trans": "",
+    "trans": "\"내가 짐에서 그의 어깨를 벗기니, 그의 손바닥이 광주리(두드)에서 벗어났다.",
     "words": [
       {
         "g": "הֲסִירוֹתִי"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:8",
-    "trans": "",
+    "trans": "고난 중에 네가 불렀더니 내가 너를 건졌고, 우렛소리의 숨는 곳(세테르 라암)에서 내가 너에게 대답하였으며, 므리바 물 가에서 너를 시험하였다. 셀라",
     "words": [
       {
         "g": "בַּצָּרָה"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:9",
-    "trans": "",
+    "trans": "들으라, 나의 백성아, 그러면 내가 너에게 증언하리라. 이스라엘아, 오, 네가 나에게 듣기만 한다면!",
     "words": [
       {
         "g": "שְׁמַע"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:10",
-    "trans": "",
+    "trans": "너에게 낯선 신(엘 자르)이 있지 않게 하고, 이방의 신(엘 네카르)에게 엎드리지 말라.",
     "words": [
       {
         "g": "לֹא־יִהְיֶה"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:11",
-    "trans": "",
+    "trans": "나는 여호와 너의 하나님이니, 너를 이집트 땅에서 올라오게 한 이다. 너의 입을 크게 벌리라, 그러면 내가 그것을 채우리라.",
     "words": [
       {
         "g": "אָנֹכִי"
@@ -302,7 +302,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:12",
-    "trans": "",
+    "trans": "그러나 나의 백성이 나의 소리를 듣지 않았고, 이스라엘이 나를 원하지(아바) 않았다.",
     "words": [
       {
         "g": "וְלֹא־שָׁמַע"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:13",
-    "trans": "",
+    "trans": "그래서 내가 그들을 그들의 마음의 고집(쉐리루트)에 보내니, 그들이 그들의 모략들 안에서 걸었다.",
     "words": [
       {
         "g": "וָאֲשַׁלְּחֵהוּ"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:14",
-    "trans": "",
+    "trans": "오, 나의 백성이 나에게 듣고, 이스라엘이 나의 길들 안에서 걷는다면!",
     "words": [
       {
         "g": "לוּ"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:15",
-    "trans": "",
+    "trans": "순간에 내가 그들의 원수들을 굴복시키고, 그들의 대적들 위로 나의 손을 돌리리라.",
     "words": [
       {
         "g": "כִּמְעַט"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:16",
-    "trans": "",
+    "trans": "여호와를 미워하는 자들이 그에게 굽실거리고(예카하슈), 그들의 때는 영원하리라.",
     "words": [
       {
         "g": "מְשַׂנְאֵי"
@@ -430,7 +430,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms81'] = [
   },
   {
     "ref": "시편 81:17",
-    "trans": "",
+    "trans": "그리고 그가 밀의 기름진 것(헬레브 히타)으로 그를 먹이시리니, 바위에서 꿀로 내가 너를 배불리리라.\"",
     "words": [
       {
         "g": "וַיַּאֲכִילֵהוּ"

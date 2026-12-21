@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   {
     "ref": "시편 94:1",
-    "trans": "",
+    "trans": "원수 갚음의 하나님(엘 네카모트), 여호와여, 원수 갚음의 하나님이여, 빛을 비추소서(호피아).",
     "words": [
       {
         "g": "אֵל־נְקָמוֹת"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:2",
-    "trans": "",
+    "trans": "들리소서, 땅의 재판관이여. 교만한 자들(게임)에게 갚음(게물)을 돌려주소서.",
     "words": [
       {
         "g": "הִנָּשֵׂא"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:3",
-    "trans": "",
+    "trans": "언제까지 악인들이, 여호와여, 언제까지 악인들이 기뻐 뛰겠습니까(야알로주)?",
     "words": [
       {
         "g": "עַד־מָתַי"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:4",
-    "trans": "",
+    "trans": "그들이 쏟아 내며 오만한 것(아타크)을 말하니, 악(아웬)을 행하는 모든 자들이 자랑합니다(이트암메루).",
     "words": [
       {
         "g": "יַבִּיעוּ"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:5",
-    "trans": "",
+    "trans": "당신의 백성을, 여호와여, 그들이 짓부수고, 당신의 상속을 괴롭힙니다.",
     "words": [
       {
         "g": "עַמְּךָ"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:6",
-    "trans": "",
+    "trans": "과부와 나그네(게르)를 그들이 죽이고, 고아들을 살해합니다.",
     "words": [
       {
         "g": "אַלְמָנָה"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:7",
-    "trans": "",
+    "trans": "그리고 그들이 말합니다. \"야(야흐)가 보지 않으며, 야곱의 하나님이 깨닫지 못한다.\"",
     "words": [
       {
         "g": "וַיֹּאמְרוּ"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:8",
-    "trans": "",
+    "trans": "깨달으라, 백성 가운데 짐승 같은 자들(보아림)아. 그리고 어리석은 자들아, 언제 너희가 지혜롭게 되겠느냐?",
     "words": [
       {
         "g": "בִּינוּ"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:9",
-    "trans": "",
+    "trans": "귀를 심으신 이가 듣지 못하시겠느냐? 눈을 지으신 이가 보지 못하시겠느냐?",
     "words": [
       {
         "g": "הֲנֹטַע"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:10",
-    "trans": "",
+    "trans": "민족들을 징계하시는 이가 꾸짖지 않으시겠느냐, 사람(아담)에게 지식을 가르치시는 이가?",
     "words": [
       {
         "g": "הֲיֹסֵר"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:11",
-    "trans": "",
+    "trans": "여호와께서 사람의 생각들을 아시니, 그것들은 입김(헤벨)이다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:12",
-    "trans": "",
+    "trans": "복되도다 사내(게베르), 야여, 당신께서 그를 징계하시고 당신의 가르침(토라)으로 그를 가르치시는 자는,",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:13",
-    "trans": "",
+    "trans": "재앙의 날들에서 그에게 쉼을 주시려고(레하쉬키트), 악인을 위하여 구덩이를 팔 때까지.",
     "words": [
       {
         "g": "לְהַשְׁקִיט"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:14",
-    "trans": "",
+    "trans": "여호와께서 그의 백성을 버리지 않으시고, 그의 상속을 떠나지 않으시기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:15",
-    "trans": "",
+    "trans": "재판(미쉬파트)이 의로 돌아가리니(야슈브), 마음이 곧은 모든 자들이 그것을 따르리라.",
     "words": [
       {
         "g": "כִּי־עַד־צֶדֶק"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:16",
-    "trans": "",
+    "trans": "누가 나를 위하여 악을 행하는 자들을 맞서 일어나며, 누가 나를 위하여 악(아웬)을 행하는 자들을 맞서 서겠느냐?",
     "words": [
       {
         "g": "מִי־יָקוּם"
@@ -412,7 +412,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:17",
-    "trans": "",
+    "trans": "만일 여호와께서 나의 도움이 아니셨다면, 나의 영혼(나프쉬)이 곧 침묵(두마)에 거하였으리라.",
     "words": [
       {
         "g": "לוּלֵי"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:18",
-    "trans": "",
+    "trans": "만일 내가 \"나의 발이 미끄러진다\" 말하면, 당신의 인애(헤세드)가, 여호와여, 나를 붙듭니다.",
     "words": [
       {
         "g": "אִם־אָמַרְתִּי"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:19",
-    "trans": "",
+    "trans": "내 속에 나의 근심들(사르아파이)이 많을 때에, 당신의 위로들이 나의 영혼을 즐겁게 합니다.",
     "words": [
       {
         "g": "בְּרֹב"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:20",
-    "trans": "",
+    "trans": "재앙들의 보좌(킷세 하우오트)가 당신과 짝하겠습니까, 법(호크)으로 고난을 짓는 자가?",
     "words": [
       {
         "g": "הַיְחָבְרְךָ"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:21",
-    "trans": "",
+    "trans": "그들이 의인의 영혼을 향하여 떼 지어 모이고(야고두), 죄 없는 피를 악하다 합니다.",
     "words": [
       {
         "g": "יָגוֹדּוּ"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:22",
-    "trans": "",
+    "trans": "그러나 여호와께서 나에게 높은 피난처(미스갑)가 되셨고, 나의 하나님이 나의 피난처의 반석(추르 마흐시)이 되셨다.",
     "words": [
       {
         "g": "וַיְהִי"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms94'] = [
   },
   {
     "ref": "시편 94:23",
-    "trans": "",
+    "trans": "그리고 그가 그들 위에 그들의 악(오남)을 돌려주시고, 그들의 악함으로 그들을 끊으시리니, 여호와 우리 하나님께서 그들을 끊으시리라.",
     "words": [
       {
         "g": "וַיָּשֶׁב"

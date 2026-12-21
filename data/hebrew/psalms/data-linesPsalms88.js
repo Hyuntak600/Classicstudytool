@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   {
     "ref": "시편 88:1",
-    "trans": "",
+    "trans": "노래, 고라의 아들들의 노래, 지휘자에게, 마할랏 르안놋(알 마할라트 레안노트)에 맞추어, 에스라 사람 헤만의 마스길.",
     "words": [
       {
         "g": "שִׁיר"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:2",
-    "trans": "",
+    "trans": "여호와 나의 구원의 하나님이여, 낮에 내가 부르짖었고, 밤에 당신 앞에 (있습니다).",
     "words": [
       {
         "g": "יְהוָה"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:3",
-    "trans": "",
+    "trans": "나의 기도가 당신 앞에 들어가게 하소서. 나의 부르짖음에 당신의 귀를 기울이소서.",
     "words": [
       {
         "g": "תָּבוֹא"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:4",
-    "trans": "",
+    "trans": "나의 영혼(나프쉬)이 악들로 배불렀고, 나의 생명이 스올에 닿았기 때문입니다.",
     "words": [
       {
         "g": "כִּי־שָׂבְעָה"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:5",
-    "trans": "",
+    "trans": "내가 구덩이(보르)로 내려가는 자들과 함께 여겨졌으니, 힘이 없는 사내(게베르 엔 에얄) 같이 되었습니다.",
     "words": [
       {
         "g": "נֶחְשַׁבְתִּי"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:6",
-    "trans": "",
+    "trans": "죽은 자들 가운데 자유롭게 되어(호프쉬), 무덤에 누운 죽임 당한 자들 같으니, 당신께서 다시는 그들을 기억하지 않으시고, 그들이 당신의 손에서 끊어졌습니다.",
     "words": [
       {
         "g": "בַּמֵּתִים"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:7",
-    "trans": "",
+    "trans": "당신께서 나를 가장 깊은 구덩이(보르 타흐티요트)에, 어두운 곳들에, 깊은 곳들(메촐로트)에 두셨습니다.",
     "words": [
       {
         "g": "שַׁתַּנִי"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:8",
-    "trans": "",
+    "trans": "내 위에 당신의 분노가 짓누르고(사메카), 당신의 모든 파도들로 당신께서 (나를) 괴롭히셨습니다. 셀라",
     "words": [
       {
         "g": "עָלַי"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:9",
-    "trans": "",
+    "trans": "당신께서 나를 아는 자들을 나에게서 멀리하시고, 나를 그들에게 가증한 것으로 두셨으니, 내가 갇혀 나가지 못합니다.",
     "words": [
       {
         "g": "הִרְחַקְתָּ"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:10",
-    "trans": "",
+    "trans": "나의 눈이 고난으로 쇠하였습니다. 내가 당신을 불렀습니다, 여호와여, 온종일. 내가 당신을 향하여 나의 손바닥들을 폈습니다.",
     "words": [
       {
         "g": "עֵינִי"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:11",
-    "trans": "",
+    "trans": "죽은 자들에게 당신께서 놀라운 일을 행하시겠습니까? 그늘들(레파임)이 일어나 당신을 찬양하겠습니까? 셀라",
     "words": [
       {
         "g": "הֲלַמֵּתִים"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:12",
-    "trans": "",
+    "trans": "무덤에서 당신의 인애가, 멸망(아바돈)에서 당신의 신실함이 이야기되겠습니까?",
     "words": [
       {
         "g": "הַיְסֻפַּר"
@@ -348,7 +348,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:13",
-    "trans": "",
+    "trans": "어둠 속에서 당신의 놀라운 일이, 잊음의 땅(에레츠 네쉬야)에서 당신의 의가 알려지겠습니까?",
     "words": [
       {
         "g": "הֲיִוָּדַע"
@@ -373,7 +373,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:14",
-    "trans": "",
+    "trans": "그러나 나는 당신께, 여호와여, 부르짖었으니, 아침에 나의 기도가 당신을 맞으리이다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -401,7 +401,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:15",
-    "trans": "",
+    "trans": "어찌하여, 여호와여, 나의 영혼을 물리치시고, 당신의 얼굴을 나에게서 숨기십니까?",
     "words": [
       {
         "g": "לָמָה"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:16",
-    "trans": "",
+    "trans": "나는 젊을 때부터 고난받고 숨이 넘어가는 자(고웨아)이니, 내가 당신의 두려움들을 지고 어찌할 바를 모릅니다(아푸나).",
     "words": [
       {
         "g": "עָנִי"
@@ -457,7 +457,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:17",
-    "trans": "",
+    "trans": "당신의 불타는 분노들이 내 위를 지나갔고, 당신의 공포들(비우테카)이 나를 끊었습니다.",
     "words": [
       {
         "g": "עָלַי"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:18",
-    "trans": "",
+    "trans": "그것들이 온종일 물처럼 나를 둘렀고, 함께 나를 에워쌌습니다.",
     "words": [
       {
         "g": "סַבּוּנִי"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms88'] = [
   },
   {
     "ref": "시편 88:19",
-    "trans": "",
+    "trans": "당신께서 사랑하는 자와 친구를 나에게서 멀리하셨으니, 나를 아는 자들은 어둠(마흐샤크)입니다.",
     "words": [
       {
         "g": "הִרְחַקְתָּ"

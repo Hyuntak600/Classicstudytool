@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms93'] = [
   {
     "ref": "시편 93:1",
-    "trans": "",
+    "trans": "여호와께서 왕이 되셨으니(말라크), 위엄(게웃)을 입으셨다. 여호와께서 입으셨고, 힘으로 띠 띠셨다. 또한 세상(테벨)이 굳게 서서 흔들리지 않으리라.",
     "words": [
       {
         "g": "יְהוָה"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms93'] = [
   },
   {
     "ref": "시편 93:2",
-    "trans": "",
+    "trans": "당신의 보좌는 그때부터(메아즈) 굳게 섰으니, 당신은 영원부터 (계십니다).",
     "words": [
       {
         "g": "נָכוֹן"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms93'] = [
   },
   {
     "ref": "시편 93:3",
-    "trans": "",
+    "trans": "강들이 높였습니다, 여호와여, 강들이 그들의 소리를 높였으니, 강들이 그들의 물결 부딪침(도크얌)을 높입니다.",
     "words": [
       {
         "g": "נָשְׂאוּ"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms93'] = [
   },
   {
     "ref": "시편 93:4",
-    "trans": "",
+    "trans": "많은 물의 소리들보다, 바다의 위엄 있는 부서지는 물결들(미쉬베레 얌)보다, 높은 곳의 여호와께서 위엄이 있으시다(아디르).",
     "words": [
       {
         "g": "מִקֹּלוֹת"
@@ -130,7 +130,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms93'] = [
   },
   {
     "ref": "시편 93:5",
-    "trans": "",
+    "trans": "당신의 증거들(에도테카)은 매우 확실하니, 거룩함이 당신의 집에 어울립니다(나아와), 여호와여, 날들의 길이만큼.",
     "words": [
       {
         "g": "עֵדֹתֶיךָ"

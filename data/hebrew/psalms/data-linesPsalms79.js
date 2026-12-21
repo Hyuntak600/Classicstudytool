@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   {
     "ref": "시편 79:1",
-    "trans": "",
+    "trans": "아삽의 노래. 하나님이여, 민족들이 당신의 상속에 들어와 당신의 거룩한 성전을 더럽히고, 예루살렘을 폐허 더미들(이임)로 만들었습니다.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:2",
-    "trans": "",
+    "trans": "그들이 당신의 종들의 시체를 하늘의 새에게 음식으로, 당신의 경건한 자들의 살을 땅의 짐승에게 주었습니다.",
     "words": [
       {
         "g": "נָתְנוּ"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:3",
-    "trans": "",
+    "trans": "그들이 예루살렘 둘레에 그들의 피를 물처럼 쏟았으나, 묻을 자가 없습니다.",
     "words": [
       {
         "g": "שָׁפְכוּ"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:4",
-    "trans": "",
+    "trans": "우리가 우리의 이웃들에게 모욕거리가 되었고, 우리 둘레에 있는 자들에게 비웃음과 조롱거리가 되었습니다.",
     "words": [
       {
         "g": "הָיִינוּ"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:5",
-    "trans": "",
+    "trans": "언제까지입니까, 여호와여? 영원히 노하시겠습니까? 당신의 질투(킨아테카)가 불처럼 타오르겠습니까?",
     "words": [
       {
         "g": "עַד־מָה"
@@ -161,7 +161,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:6",
-    "trans": "",
+    "trans": "당신을 알지 못하는 민족들 위에, 당신의 이름을 부르지 않는 왕국들 위에 당신의 분노를 쏟으소서.",
     "words": [
       {
         "g": "שְׁפֹךְ"
@@ -201,7 +201,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:7",
-    "trans": "",
+    "trans": "그들이 야곱을 삼켰고(아칼), 그의 거처(나웨후)를 황폐하게 하였기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -223,7 +223,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:8",
-    "trans": "",
+    "trans": "우리에게 처음 사람들(리쇼님)의 죄악들을 기억하지 마소서. 서둘러 당신의 긍휼들이 우리를 맞게 하소서, 우리가 몹시 낮아졌기 때문입니다.",
     "words": [
       {
         "g": "אַל־תִּזְכָּר־לָנוּ"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:9",
-    "trans": "",
+    "trans": "우리를 도우소서, 우리의 구원의 하나님이여, 당신의 이름의 영광의 일 때문에. 그리고 당신의 이름 때문에 우리를 건지시고, 우리의 죄들을 덮으소서(카페르).",
     "words": [
       {
         "g": "עָזְרֵנוּ"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:10",
-    "trans": "",
+    "trans": "어찌하여 민족들이 \"그들의 하나님이 어디 있느냐?\" 말하겠습니까? 쏟아진 당신의 종들의 피의 원수 갚음(니크마트)이 우리 눈 앞에서 민족들 가운데 알려지게 하소서.",
     "words": [
       {
         "g": "לָמָּה"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:11",
-    "trans": "",
+    "trans": "갇힌 자의 신음(엔카트 아시르)이 당신 앞에 들어가게 하소서. 당신의 팔의 크심대로 죽음의 아들들(베네 테무타)을 남겨 두소서.",
     "words": [
       {
         "g": "תָּבוֹא"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:12",
-    "trans": "",
+    "trans": "그리고 우리의 이웃들에게 그들의 품으로 일곱 배를 돌려주소서, 그들이 당신을 모욕한 모욕을, 주(아도나이)여.",
     "words": [
       {
         "g": "וְהָשֵׁב"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms79'] = [
   },
   {
     "ref": "시편 79:13",
-    "trans": "",
+    "trans": "그리고 우리, 당신의 백성과 당신의 목장의 양은 영원히 당신을 찬양하고, 대대로 당신의 찬양을 이야기하리이다.",
     "words": [
       {
         "g": "וַאֲנַחְנוּ"

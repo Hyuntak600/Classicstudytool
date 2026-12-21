@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   {
     "ref": "시편 85:1",
-    "trans": "",
+    "trans": "지휘자에게, 고라의 아들들의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:2",
-    "trans": "",
+    "trans": "여호와여, 당신께서 당신의 땅을 기뻐하셨으니(라치타), 야곱의 사로잡힘(쉐부트)을 돌이키셨습니다.",
     "words": [
       {
         "g": "רָצִיתָ"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:3",
-    "trans": "",
+    "trans": "당신께서 당신의 백성의 죄악을 들어 올리시고(용서하시고), 그들의 모든 죄를 덮으셨습니다. 셀라",
     "words": [
       {
         "g": "נָשָׂאתָ"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:4",
-    "trans": "",
+    "trans": "당신께서 당신의 모든 노여움을 거두시고, 당신의 코(진노)의 불타는 것에서 돌이키셨습니다.",
     "words": [
       {
         "g": "אָסַפְתָּ"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:5",
-    "trans": "",
+    "trans": "우리를 돌이키소서, 우리의 구원의 하나님이여. 그리고 우리에게 대한 당신의 분노를 깨뜨리소서(하페르).",
     "words": [
       {
         "g": "שׁוּבֵנוּ"
@@ -116,7 +116,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:6",
-    "trans": "",
+    "trans": "영원히 우리에게 노하시겠습니까? 대대로 당신의 코(진노)를 끄시겠습니까(팀쇼크)?",
     "words": [
       {
         "g": "הַלְעוֹלָם"
@@ -141,7 +141,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:7",
-    "trans": "",
+    "trans": "당신께서 돌이키시어 우리를 살리시지 않으시겠습니까? 그러면 당신의 백성이 당신 안에서 기뻐하리이다.",
     "words": [
       {
         "g": "הֲלֹא־אַתָּה"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:8",
-    "trans": "",
+    "trans": "우리에게 당신의 인애(헤세드)를 보이소서, 여호와여. 그리고 당신의 구원을 우리에게 주소서.",
     "words": [
       {
         "g": "הַרְאֵנוּ"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:9",
-    "trans": "",
+    "trans": "내가 들으리라, 하나님 여호와(하엘 야훼)께서 무엇을 말씀하실지. 그가 그의 백성과 그의 경건한 자들에게 평화(샬롬)를 말씀하시리니, 그들이 어리석음(키슬라)으로 돌아가지 않게 하시려는 것이다.",
     "words": [
       {
         "g": "אֶשְׁמְעָה"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:10",
-    "trans": "",
+    "trans": "참으로 그를 경외하는 자들에게 그의 구원이 가까우니, 영광이 우리 땅에 거하게(리쉬콘) 하시려는 것이다.",
     "words": [
       {
         "g": "אַךְ"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:11",
-    "trans": "",
+    "trans": "인애와 진실(헤세드 웨에메트)이 만났고, 의와 평화(체데크 웨샬롬)가 입맞추었다.",
     "words": [
       {
         "g": "חֶסֶד־וֶאֱמֶת"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:12",
-    "trans": "",
+    "trans": "진실이 땅에서 돋아나고, 의가 하늘에서 내려다보았다.",
     "words": [
       {
         "g": "אֱמֶת"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:13",
-    "trans": "",
+    "trans": "또한 여호와께서 좋은 것을 주시리니, 우리의 땅이 그것의 소출을 내리라.",
     "words": [
       {
         "g": "גַּם־יְהוָה"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms85'] = [
   },
   {
     "ref": "시편 85:14",
-    "trans": "",
+    "trans": "의가 그의 앞에서 걸어가며, 그의 발걸음들을 길로 두리라.",
     "words": [
       {
         "g": "צֶדֶק"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms82'] = [
   {
     "ref": "시편 82:1",
-    "trans": "",
+    "trans": "아삽의 노래. 하나님께서 하나님(엘)의 회중(아다트 엘) 가운데 서시니, 신들(엘로힘) 가운데서 재판하신다.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms82'] = [
   },
   {
     "ref": "시편 82:2",
-    "trans": "",
+    "trans": "\"언제까지 너희가 불의(아웰)로 재판하고, 악인들의 얼굴을 들어 주겠느냐(편들겠느냐)? 셀라",
     "words": [
       {
         "g": "עַד־מָתַי"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms82'] = [
   },
   {
     "ref": "시편 82:3",
-    "trans": "",
+    "trans": "약한 자(달)와 고아를 위하여 재판하고, 고난받는 자와 가난한 자(라쉬)를 의롭다 하라.",
     "words": [
       {
         "g": "שִׁפְטוּ־דַל"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms82'] = [
   },
   {
     "ref": "시편 82:4",
-    "trans": "",
+    "trans": "약한 자와 궁핍한 자를 구하고, 악인들의 손에서 건지라.\"",
     "words": [
       {
         "g": "פַּלְּטוּ־דַל"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms82'] = [
   },
   {
     "ref": "시편 82:5",
-    "trans": "",
+    "trans": "그들은 알지 못하고 깨닫지 못하며, 어둠 속에서 걸어 다니니, 땅의 모든 기초들이 흔들린다.",
     "words": [
       {
         "g": "לֹא"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms82'] = [
   },
   {
     "ref": "시편 82:6",
-    "trans": "",
+    "trans": "\"내가 말하였다. '너희는 신들(엘로힘)이요, 지극히 높으신 이(엘욘)의 아들들, 너희 모두이다.'",
     "words": [
       {
         "g": "אֲנִי־אָמַרְתִּי"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms82'] = [
   },
   {
     "ref": "시편 82:7",
-    "trans": "",
+    "trans": "그러나 참으로 너희는 사람(아담)처럼 죽고, 지휘관들 중의 하나처럼 넘어지리라.\"",
     "words": [
       {
         "g": "אָכֵן"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms82'] = [
   },
   {
     "ref": "시편 82:8",
-    "trans": "",
+    "trans": "일어나소서, 하나님이여, 땅을 재판하소서. 당신께서 모든 민족들을 상속하시기 때문입니다.",
     "words": [
       {
         "g": "קוּמָה"

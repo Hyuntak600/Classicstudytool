@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms87'] = [
   {
     "ref": "시편 87:1",
-    "trans": "",
+    "trans": "고라의 아들들의 노래, 노래. 그의 기초가 거룩한 산들에 있다.",
     "words": [
       {
         "g": "לִבְנֵי־קֹרַח"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms87'] = [
   },
   {
     "ref": "시편 87:2",
-    "trans": "",
+    "trans": "여호와께서 야곱의 모든 거처들보다 시온의 문들을 사랑하신다.",
     "words": [
       {
         "g": "אֹהֵב"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms87'] = [
   },
   {
     "ref": "시편 87:3",
-    "trans": "",
+    "trans": "영광스러운 것들이 너에 대하여 말해진다, 하나님의 성읍이여. 셀라",
     "words": [
       {
         "g": "נִכְבָּדוֹת"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms87'] = [
   },
   {
     "ref": "시편 87:4",
-    "trans": "",
+    "trans": "\"내가 라합과 바벨론을 나를 아는 자들 가운데 언급하리니(아즈키르), 보라, 블레셋과 두로가 구스와 함께, '이자가 거기서 태어났다.'\"",
     "words": [
       {
         "g": "אַזְכִּיר"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms87'] = [
   },
   {
     "ref": "시편 87:5",
-    "trans": "",
+    "trans": "그리고 시온에 대하여 말해지리라. \"사람과 사람(이쉬 웨이쉬)이 그 안에서 태어났다.\" 그리고 지극히 높으신 이(엘욘), 그가 그것을 세우시리라.",
     "words": [
       {
         "g": "וּלֲצִיּוֹן"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms87'] = [
   },
   {
     "ref": "시편 87:6",
-    "trans": "",
+    "trans": "여호와께서 백성들을 기록하실 때에 세시리라. \"이자가 거기서 태어났다.\" 셀라",
     "words": [
       {
         "g": "יְהוָה"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms87'] = [
   },
   {
     "ref": "시편 87:7",
-    "trans": "",
+    "trans": "그리고 노래하는 자들과 춤추는 자들(홀림)이 (말하리라). \"나의 모든 샘들이 너에게 있다.\"",
     "words": [
       {
         "g": "וְשָׁרִים"
