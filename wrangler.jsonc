@@ -14,7 +14,8 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
   },
-  "vars": { "APP_ENV": "production" },
+  // 운영 공개 값(2026-12-21). 결제 가격 ID 와 비밀값 묶기는 Paddle 실제 계정 값이 모두 오면 넣는다.
+  "vars": { "APP_ENV": "production", "PADDLE_ENV": "live", "PADDLE_CLIENT_TOKEN": "live_d32f0978055beaa252577559417", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com" },
   // 운영 D1 (2026-12-21 만듦). 이 브랜치가 main 에 합쳐질 때부터 쓰인다. 운영에는 로그인이 아직 없어 실제로 쓰이는 것은 없다.
   "d1_databases": [
     { "binding": "DB", "database_name": "unstolen-prod", "database_id": "11e1938c-f571-4576-8dae-f9c6928518e5", "migrations_dir": "migrations" }
