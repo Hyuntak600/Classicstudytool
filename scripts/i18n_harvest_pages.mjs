@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const HANGUL = /[가-힣]/;
-export const POLICY_PAGES = ['about.html', 'privacy.html', 'contact.html', 'terms.html', 'refund.html', 'security.html'];
+export const POLICY_PAGES = ['about.html', 'privacy.html', 'contact.html', 'terms.html', 'refund.html', 'security.html', 'pricing.html'];
 export const normText = s => s.replace(/\s+/g, ' ').trim();
 const BLOCK = /<(title|h1|h2|h3|p|li|td|th|dt|dd|figcaption|caption)\b([^>]*)>([\s\S]*?)<\/\1>/g;
 const ATTR = /(\s(?:content|title|alt|aria-label)=")([^"]*)(")/g;
