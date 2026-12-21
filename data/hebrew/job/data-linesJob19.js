@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   {
     "ref": "욥기 19:1",
-    "trans": "",
+    "trans": "그리고 욥이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:2",
-    "trans": "",
+    "trans": "\"언제까지 너희가 내 영혼(네페쉬)을 괴롭히고, 말들로 나를 짓부수겠느냐?",
     "words": [
       {
         "g": "עַד־אָנָה"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:3",
-    "trans": "",
+    "trans": "이미 열 번 너희가 나를 모욕하였으니, 너희가 나를 학대하고도(타흐케루) 부끄러워하지 않는구나.",
     "words": [
       {
         "g": "זֶה"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:4",
-    "trans": "",
+    "trans": "참으로 내가 잘못하였다면(샤기티), 나의 잘못은 나와 함께 머문다.",
     "words": [
       {
         "g": "וְאַף־אָמְנָם"
@@ -88,7 +88,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:5",
-    "trans": "",
+    "trans": "참으로 만일 너희가 나를 향하여 크게 하고, 나를 향하여 나의 수치를 증명하려 하거든,",
     "words": [
       {
         "g": "אִם־אָמְנָם"
@@ -113,7 +113,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:6",
-    "trans": "",
+    "trans": "이제 알라, 하나님(엘로아흐)이 나를 굽게 하셨고(이우타니), 그의 그물을 내 위에 두르셨음을.",
     "words": [
       {
         "g": "דְּעוּ־אֵפוֹ"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:7",
-    "trans": "",
+    "trans": "보라, 내가 '폭력(하마스)!' 부르짖어도 대답이 없고, 내가 외쳐도 공의(미쉬파트)가 없다.",
     "words": [
       {
         "g": "הֵן"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:8",
-    "trans": "",
+    "trans": "그가 내 길을 막으셔서 내가 지나가지 못하고, 나의 길들 위에 어둠을 두신다.",
     "words": [
       {
         "g": "אָרְחִי"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:9",
-    "trans": "",
+    "trans": "그가 나의 영광을 내게서 벗기시고, 내 머리의 관을 치우셨다.",
     "words": [
       {
         "g": "כְּבוֹדִי"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:10",
-    "trans": "",
+    "trans": "그가 사방으로 나를 허무시니 내가 가고, 나무처럼 나의 소망을 뽑으셨다.",
     "words": [
       {
         "g": "יִתְּצֵנִי"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:11",
-    "trans": "",
+    "trans": "그리고 그의 코(진노)를 내 위에 불태우시고, 나를 그의 대적들처럼 여기신다.",
     "words": [
       {
         "g": "וַיַּחַר"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:12",
-    "trans": "",
+    "trans": "함께 그의 군대들(게두다우)이 와서 나를 향하여 그들의 길을 쌓아 올리고, 내 장막 둘레에 진을 친다.",
     "words": [
       {
         "g": "יַחַד"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:13",
-    "trans": "",
+    "trans": "나의 형제들을 그가 내게서 멀리하셨고, 나를 아는 자들이 참으로 나에게서 낯설게 되었다.",
     "words": [
       {
         "g": "אַחַי"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:14",
-    "trans": "",
+    "trans": "나의 가까운 자들이 그쳤고, 나를 아는 자들이 나를 잊었다.",
     "words": [
       {
         "g": "חָדְלוּ"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:15",
-    "trans": "",
+    "trans": "내 집에 머무는 자들과 나의 여종들이 나를 낯선 자로 여기니, 나는 그들의 눈에 이방인이 되었다.",
     "words": [
       {
         "g": "גָּרֵי"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:16",
-    "trans": "",
+    "trans": "내가 나의 종을 부르나 그가 대답하지 않으니, 내 입으로 그에게 은혜를 구한다.",
     "words": [
       {
         "g": "לְעַבְדִּי"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:17",
-    "trans": "",
+    "trans": "나의 숨(루히)이 내 아내에게 낯설고, 나의 간구가 내 태의 아들들에게 (역겹다).",
     "words": [
       {
         "g": "רוּחִי"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:18",
-    "trans": "",
+    "trans": "어린아이들까지 나를 멸시하니, 내가 일어나면 그들이 나를 향하여 말한다.",
     "words": [
       {
         "g": "גַּם־עֲוִילִים"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:19",
-    "trans": "",
+    "trans": "나의 은밀한 회의(소디)의 모든 사람들이 나를 싫어하고, 내가 사랑한 자들이 나를 향하여 돌아섰다.",
     "words": [
       {
         "g": "תִּעֲבוּנִי"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:20",
-    "trans": "",
+    "trans": "나의 살과 나의 가죽에 나의 뼈가 붙었고, 내가 내 이의 가죽(베오르 쉰나이)으로 피하였다.",
     "words": [
       {
         "g": "בְּעוֹרִי"
@@ -506,7 +506,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:21",
-    "trans": "",
+    "trans": "나를 불쌍히 여기라, 나를 불쌍히 여기라, 너희 나의 친구들이여, 하나님(엘로아흐)의 손이 나를 쳤기 때문이다.",
     "words": [
       {
         "g": "חָנֻּנִי"
@@ -537,7 +537,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:22",
-    "trans": "",
+    "trans": "어찌하여 너희가 하나님(엘)처럼 나를 쫓으며, 나의 살로도 배부르지 않느냐?",
     "words": [
       {
         "g": "לָמָּה"
@@ -562,7 +562,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:23",
-    "trans": "",
+    "trans": "오, 이제 나의 말들이 기록된다면! 오, 그것들이 책에 새겨진다면!",
     "words": [
       {
         "g": "מִי־יִתֵּן"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:24",
-    "trans": "",
+    "trans": "철 붓과 납으로 영원히 바위에 쪼아 새겨진다면!",
     "words": [
       {
         "g": "בְּעֵט־בַּרְזֶל"
@@ -612,7 +612,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:25",
-    "trans": "",
+    "trans": "그리고 나는 나의 구속자(고알리)가 살아 계심을 안다. 그리고 마지막에(아하론) 그가 티끌 위에 일어서시리라.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -640,7 +640,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:26",
-    "trans": "",
+    "trans": "그리고 나의 가죽이 이렇게 벗겨진 뒤에, 그리고 나의 살에서(미베사리) 내가 하나님(엘로아흐)을 보리라.",
     "words": [
       {
         "g": "וְאַחַר"
@@ -665,7 +665,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:27",
-    "trans": "",
+    "trans": "내가 나를 위하여 그를 보리니, 내 눈이 보리라, 낯선 자가 아니라. 나의 콩팥들(킬요타이)이 내 품 속에서 다하였다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -699,7 +699,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:28",
-    "trans": "",
+    "trans": "만일 너희가 '우리가 어떻게 그를 쫓을까?' 말하며 '일의 뿌리가 그에게서 발견된다' (하면),",
     "words": [
       {
         "g": "כִּי"
@@ -724,7 +724,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob19'] = [
   },
   {
     "ref": "욥기 19:29",
-    "trans": "",
+    "trans": "너희는 칼 앞에서 두려워하라. 분노는 칼의 죄악들(아우오노트)이기 때문이다. 그리하여 너희가 심판(샤딘)이 있음을 알리라.\"",
     "words": [
       {
         "g": "גּוּרוּ"
