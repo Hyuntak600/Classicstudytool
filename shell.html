@@ -20345,24 +20345,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 /* ⑥ 캡슐 단추(완전히 둥근 모서리) → 다른 단추와 같은 작은 모서리 */
 :is(.art-pick-btn,.book-badge,.chinese-font-select-wrap select,.controls-row .font-pop-btn,.cs-badge,.greek-font-select-wrap select,.info-panel .pos-tag,.latin-font-select-wrap select,.qs-scope button,.quiz-detail-badge,.quiz-dir-btn,.quiz-question-badge,.quiz-result-actions button,.quiz-reveal-btn,.quiz-session-wrongnote-btn,.site-nav-link,.sj-cite-btn,.sj-kofi,.sj-mode,.sj-row button,.sj-swap,.vocab-backup-btn,.vocab-flash-modal-reveal-btn,.vocab-flash-select,.vocab-flash-start-btn,.vocab-quiz-btn,.vocab-range-apply-btn,.vocab-range-bulk-btn,.vocab-save-btn,.vocab-words-filter-btn,.wrongnote-btn,.vocab-range-btn){border-radius:4px!important}
 
-/* 7. 동작 줄이기(운영자 PC처럼 '애니메이션 효과'가 꺼진 환경)
-   화면이 움직이는 것(떠오름·흔들림·올라옴·내려앉음)은 빼고, 제자리에서 바뀌는 것(밑줄·빛·색·나타남)만 남긴다.
-   맨 위 전역 0.001ms 규칙을 이 칸들만 되돌린다 */
-@media (prefers-reduced-motion:reduce){
-  .site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn{transition-duration:.2s,.28s!important}
-  .study-view .greek-word{transition-duration:.22s,.25s,.15s!important}
-  .controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt){transition-duration:.18s,.3s,0s!important}
-  #view-hub .bookshelf .book-row .shelf-head:hover::before,#view-hub .bookshelf .book-row .shelf-head:focus-visible::before{transition-duration:.9s!important}
-  #view-hub .bookshelf .book-row .shelf-head:hover,#view-hub .bookshelf .book-row .shelf-head:active{transform:none}
-  :is(button,[role="button"],.site-nav-link):active{transform:none!important}
-  :root body[data-nav] .view.active:not(#view-hub){animation:moFade .25s ease both!important}
-  #view-hub .hub-header .uv-hub-sub{animation-duration:.7s!important}
-  .trans-box.show .trans-box-inner,.my-trans-box.show .my-trans-inner,.fc.mo-new .fc-main,.vw-pick .vw-pick-card,.vp-hc>div:not([hidden]),.fc-res:not([hidden]){animation:moFade .25s ease both!important}
-  .vh2-w .vh2-bar i{animation-duration:.8s!important}
-  .fc-v.ok,.fc-v.part,.fc-v.no{animation:moFade .25s ease both!important}
-  .vp-in.no{animation:none!important}
-  .vp-in.ok,.vp-in.no,.fc-in.mo-ok,.fc-in.mo-no{transition-duration:.25s!important}
-}
+/* 7. 동작 줄이기: 예전에는 이 환경에서도 몇 가지를 되살렸으나, 운영자 2026-12-21 "prefers-reduced-motion 이면 전부 끄기"로 걷어냄(sj-quiet-css 참고) */
 </style>
 <script id="sj-motion-js">
 /* 작은 동작 층의 스크립트: 카드가 바뀔 때·채점될 때 표시 클래스만 붙였다 뗀다(채점·저장 로직은 건드리지 않음).
@@ -21384,6 +21367,122 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
     if (sb && typeof so === 'function') sb.onclick = window.SJ_openStorage;
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
+<style id="sj-quiet-css">
+/* ===== 조용한 동작(운영자 2026-12-21 "있는지 거의 모를 정도, 종이와 잉크처럼") =====
+   규칙: 0.15~0.3초 · ease-out · 한 번만 · 되튀김 없음 · transform/opacity 만 · 동작 줄이기면 전부 끔.
+   예전 sj-motion 의 튀김·흔들림·기울기·들어 올림·빛 지나감·0.8초 막대는 여기서 덮어 정리한다. 이 블록을 지우면 예전 동작으로 돌아감 */
+:root{--q-ease:cubic-bezier(.22,.61,.36,1);--q-ease-in:cubic-bezier(.4,0,1,1)}
+
+/* --- 2. 단어 밑줄: 배경 밑줄(그리기 비용 큼) 대신 가상 요소 하나를 scaleX 로. ::after 는 메모·악센트 표시가 쓰므로 ::before --- */
+.study-view .greek-word{background-image:none!important;position:relative}
+.study-view .greek-word::before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1.5px;background:var(--text-main);transform:scaleX(0);transform-origin:0 50%;opacity:0;pointer-events:none}
+.study-view .greek-word:dir(rtl)::before,:is(#view-genesis1,.heb-view) .greek-word::before{transform-origin:100% 50%}
+.study-view .greek-word:hover::before{transform:none;opacity:.28}
+.study-view .greek-word.active::before{transform:none;opacity:.85}
+
+/* --- 6. 카드 hover: 기울기·확대·들어 올림·빛 지나감 없이, 미리 깔아 둔 그림자 층의 opacity 만 --- */
+#view-hub .bookshelf .book-row .shelf-head,#view-hub .bookshelf .book-row .shelf-head:hover,#view-hub .bookshelf .book-row .shelf-head:active,#view-hub .shelf:hover{transform:none!important}
+/* 표지 안의 ::before(예전엔 빛 지나감)를 그림자 층으로 쓴다. 표지는 overflow:hidden 이라 바깥 그림자가 잘리므로 clip + 여백 */
+#view-hub .bookshelf .book-row .shelf-head{overflow:clip!important;overflow-clip-margin:28px;z-index:1}
+#view-hub .bookshelf .book-row .shelf-head::before{display:block!important;content:""!important;position:absolute!important;inset:0!important;width:auto!important;z-index:-1!important;background:none!important;transform:none!important;mix-blend-mode:normal!important;border-radius:inherit!important;pointer-events:none;
+  box-shadow:0 16px 22px -14px rgba(20,12,4,.8);opacity:0!important}
+#view-hub .bookshelf .book-row .shelf-head:hover::before,#view-hub .bookshelf .book-row .shelf-head:focus-visible::before{opacity:1!important;transform:none!important}
+.vh2-w:hover .v3-cov,.vh2-w.v4:hover .v4-cov,.vh2-w.v4:hover .v5-ring svg,.v3-tile:hover,.mac-tile.ready:hover,.brand:hover .brand-mark{transform:none!important}
+.vh2-w.v4:hover .v5-ring svg{transform:rotate(-90deg)!important}
+/* 단추 hover 의 1px 들어 올림도 걷는다(눌렀을 때 1px 내려앉는 건 남김) */
+:is(.controls-row button,.vocab-flash-start-btn,.vocab-quiz-btn,.quiz-start-btn,.wrongnote-btn,.quiz-session-wrongnote-btn,.quiz-grade-btn,.cs-cta,.theme-toggle):hover{transform:none!important}
+
+/* --- 밑줄 단추(머리띠·컨트롤 줄): background-size 를 움직이던 것 → 바로 바뀜 --- */
+.site-header-inner>.site-nav-link,.site-header-inner .nav-more-btn,.controls-row button:not(.cr-back):not(.font-pop-btn):not(.fp-opt){transition-property:color,transform!important}
+:is(button,a,input,select,textarea,summary,[tabindex]):focus-visible{animation:none!important}
+
+/* --- 단어장: 되튐·흔들림·기울기 → 그냥 나타남, 막대·원그래프는 그리지 않고 나타남, 목록 줄줄이 나타남 없앰 --- */
+.fc-v.ok,.fc-v.part,.fc-v.no,.vp-in.no{animation:none!important}
+.fc-in.mo-ok,.fc-in.mo-no{transition:none!important}
+.vh2-w .vh2-bar i{animation:none!important}
+.v5-ring .seg{animation:none!important;stroke-dasharray:var(--len) 999!important}
+.v5-ring .v5-c{animation:none!important}
+#vwList .v8-r{animation:none!important}
+#view-hub .hub-header .uv-hub-sub{animation:none!important}
+.vocab-save-btn:active,.bm-btn:active{transform:none!important}
+
+/* --- 4. 표지 밑 진행 줄: width 대신 transform(scaleX). 처음 보일 때 한 번만(스크립트가 sjq-in 을 붙임) --- */
+#view-hub .shelf-head .cv-bar::after{transform-origin:0 50%}
+
+@media (prefers-reduced-motion:no-preference){
+  /* 1. 장 넘김: 6~8px 옆에서 밀려오며(앞으로 가면 오른쪽에서, 뒤로 가면 왼쪽에서) */
+  :root body[data-nav="fwd"] .view.active:not(#view-hub){animation:sjqFwd .24s var(--q-ease) backwards!important}
+  :root body[data-nav="back"] .view.active:not(#view-hub){animation:sjqBack .24s var(--q-ease) backwards!important}
+  @keyframes sjqFwd{from{opacity:0;transform:translateX(7px)}}
+  @keyframes sjqBack{from{opacity:0;transform:translateX(-7px)}}
+  /* 2. 단어 밑줄이 왼쪽에서 오른쪽으로(히브리어는 오른쪽에서) */
+  .study-view .greek-word::before{transition:transform .22s var(--q-ease),opacity .22s var(--q-ease)}
+  /* 3. ☆ 저장: 한 번 살짝 눌렸다 돌아옴 */
+  .sjq-press{animation:sjqPress .2s var(--q-ease)}
+  @keyframes sjqPress{from{transform:scale(.92)}to{transform:none}}
+  /* 4. 진행 줄 */
+  #view-hub .shelf-head .cv-bar.sjq-arm::after{transform:scaleX(0)}
+  #view-hub .shelf-head .cv-bar.sjq-arm.sjq-in::after{transform:none;transition:transform .3s var(--q-ease)}
+  /* 5. 떠 있는 창: 4px 아래에서 떠오르며, 닫힐 땐 더 빨리 */
+  #qsOverlay.show,#aiOverlay.show,#vocabFlashModalOverlay.show,#vocabRangeModalOverlay.show{animation:sjqFade .2s var(--q-ease) backwards!important}
+  #qsOverlay.show .qs-card,#aiOverlay.show .ai-card,#vocabFlashModalOverlay.show .vocab-flash-modal-card,#vocabRangeModalOverlay.show .vocab-range-modal-card,dialog#sjStoreDlg[open],.vw-pick .vw-pick-card{animation:sjqRise .22s var(--q-ease) backwards!important}
+  .sjq-closing{display:flex!important;pointer-events:none;animation:sjqOut .14s var(--q-ease-in) forwards!important}
+  .sjq-closing>*{animation:sjqSink .14s var(--q-ease-in) forwards!important}
+  @keyframes sjqFade{from{opacity:0}}
+  @keyframes sjqRise{from{opacity:0;transform:translateY(4px)}}
+  @keyframes sjqOut{to{opacity:0}}
+  @keyframes sjqSink{to{opacity:0;transform:translateY(2px)}}
+  /* 6. 카드 그림자 층 */
+  #view-hub .bookshelf .book-row .shelf-head::before{transition:opacity .25s var(--q-ease)!important}
+  /* 나머지 작은 나타남은 0.2초 페이드로 통일 */
+  .trans-box.show .trans-box-inner,.my-trans-box.show .my-trans-inner,.fc.mo-new .fc-main,.fc-res:not([hidden]),.vp-hc>div:not([hidden]){animation:sjqFade .2s var(--q-ease) backwards!important}
+  /* 빈 단어장 '저장하는 법' 그림은 되풀이하지 않고 한 번만 */
+  #vEmpty .v9-w,#vEmpty .v9-tap,#vEmpty .v9-pop,#vEmpty .v9-pop .st{animation-iteration-count:1!important;animation-duration:2.4s!important;animation-fill-mode:forwards!important}
+  #vEmpty .v9-pop{animation-name:sjqV9P!important}
+  @keyframes sjqV9P{0%,22%{opacity:0;transform:translateY(4px)}34%,100%{opacity:1;transform:none}}
+}
+/* 동작 줄이기: 전부 끈다. 예전에 이 환경에서도 되살리던 서재 계통도·서랍 등의 규칙(아이디 선택자)보다 세게 */
+@media (prefers-reduced-motion:reduce){
+  :is(html,#sjq#sjq#sjq#sjq) *,:is(html,#sjq#sjq#sjq#sjq) *::before,:is(html,#sjq#sjq#sjq#sjq) *::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important}
+}
+</style>
+<script id="sj-quiet-js">
+/* 조용한 동작의 스크립트: ☆ 누름 표시, 진행 줄 처음 보일 때 한 번, 떠 있는 창 닫힘. 화면 전체 스크롤·크기 감시·setInterval 없음 */
+(function () {
+  var mq = window.matchMedia ? matchMedia('(prefers-reduced-motion: no-preference)') : { matches: true };
+  /* 3. ☆: 누를 때 한 번. 애니메이션이 끝나면 표시를 뗀다 */
+  var STAR = '.vocab-save-btn,.bm-btn';
+  document.addEventListener('click', function (e) {
+    if (!mq.matches) return;
+    var b = e.target.closest && e.target.closest(STAR); if (!b) return;
+    b.classList.remove('sjq-press'); void b.offsetWidth; b.classList.add('sjq-press');
+    b.addEventListener('animationend', function f() { b.classList.remove('sjq-press'); b.removeEventListener('animationend', f); });
+  }, true);
+  /* 4. 진행 줄: IntersectionObserver 로 처음 보일 때 sjq-in, 그 뒤 unobserve */
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (en) { if (!en.isIntersecting) return; en.target.classList.add('sjq-in'); io.unobserve(en.target); });
+  }, { threshold: 0.6 }) : null;
+  function arm() {
+    if (!io || !mq.matches) return;
+    document.querySelectorAll('#view-hub .shelf-head .cv-bar:not(.sjq-arm)').forEach(function (b) { b.classList.add('sjq-arm'); io.observe(b); });
+  }
+  arm();
+  var cs = document.querySelector('script[src="data/coverage.js"]'); if (cs) cs.addEventListener('load', function () { setTimeout(arm, 0); });
+  window.addEventListener('load', arm, { once: true });
+  /* 5. 떠 있는 창 닫힘: 'show' 가 빠지는 순간(그리기 전) sjq-closing 을 붙여 잠깐 보이며 사라지게. 그 사이엔 inert */
+  ['qsOverlay', 'aiOverlay', 'vocabFlashModalOverlay', 'vocabRangeModalOverlay'].forEach(function (id) {
+    var ov = document.getElementById(id); if (!ov) return;
+    var was = ov.classList.contains('show'), t = 0;
+    function done() { clearTimeout(t); t = 0; ov.classList.remove('sjq-closing'); ov.inert = false; }
+    new MutationObserver(function () {
+      var on = ov.classList.contains('show');
+      if (on) { if (t) done(); }
+      else if (was && mq.matches) { ov.classList.add('sjq-closing'); ov.inert = true; t = setTimeout(done, 170); }
+      was = on;
+    }).observe(ov, { attributes: true, attributeFilter: ['class'] });
+  });
 })();
 </script>
 </body>
