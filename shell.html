@@ -20624,10 +20624,14 @@ function joinStorage(rows) {
         if (prov.indexOf('facebook') >= 0) box.appendChild(btn('Facebook으로 로그인', function () { SJ_sync.login('facebook'); }, true));
       } else {
         var left = me.trialEndsAt ? Math.ceil((me.trialEndsAt - Date.now()) / 86400000) : 0;
-        box.appendChild(el('p', 'sj-acct-st', on() ? '동기화 켜짐' : '동기화 꺼짐'));
+        // 로그인 = 체험 시작(운영자 결정 2026-12-21). 체험이 끝나면 동기화만 멈추고 자료는 기기·서버에 그대로(서버는 읽기 전용)
         var plan = el('p', 'sj-acct-st'); plan.textContent = T('요금제') + ': ' + (left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')); box.appendChild(plan);
-        if (on()) box.appendChild(btn('지금 동기화', function () { sync().then(function (r) { report(r); render(); }); }, true));
-        else box.appendChild(btn('동기화 켜기', function () { turnOn(false); }, true));
+        if (!me.canPush) box.appendChild(el('p', '', '서버 자료는 지금 읽기만 할 수 있어요.'));
+        else {
+          box.appendChild(el('p', 'sj-acct-st', on() ? '동기화 켜짐' : '동기화 꺼짐'));
+          if (on()) box.appendChild(btn('지금 동기화', function () { sync().then(function (r) { report(r); render(true); }); }, true));
+          else box.appendChild(btn('동기화 켜기', function () { turnOn(false); }, true));
+        }
         box.appendChild(btn('로그아웃', function () { SJ_sync.off().then(function () { meCache = null; notify('로그아웃했어요.'); render(true); }); }));
         var del = btn('계정 삭제', function () {
           if (!confirm(T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'))) return;
