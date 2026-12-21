@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms131'] = [
   {
     "ref": "시편 131:1",
-    "trans": "",
+    "trans": "올라감의 노래, 다윗의 것. 여호와여, 나의 마음이 높지 않고, 나의 눈이 높지 않으며, 내가 나에게 너무 크고 너무 놀라운 일들 가운데 걷지 않았습니다.",
     "words": [
       {
         "g": "שִׁיר"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms131'] = [
   },
   {
     "ref": "시편 131:2",
-    "trans": "",
+    "trans": "참으로 내가 나의 영혼(나프쉬)을 평온하게 하고 잠잠하게 하였으니(쉬위티 웨도맘티), 그의 어머니 곁의 젖 뗀 아이(가물)처럼, 젖 뗀 아이처럼 나의 영혼이 내 위에 있습니다.",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms131'] = [
   },
   {
     "ref": "시편 131:3",
-    "trans": "",
+    "trans": "이스라엘아, 여호와를 기다리라, 지금부터 영원까지.",
     "words": [
       {
         "g": "יַחֵל"

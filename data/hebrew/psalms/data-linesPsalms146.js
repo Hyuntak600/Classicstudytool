@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   {
     "ref": "시편 146:1",
-    "trans": "",
+    "trans": "할렐루야. 나의 영혼아, 여호와를 찬양하라.",
     "words": [
       {
         "g": "הַלְלוּ־יָהּ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   },
   {
     "ref": "시편 146:2",
-    "trans": "",
+    "trans": "내가 나의 생명 동안 여호와를 찬양하고, 내가 아직 있는 동안 나의 하나님을 노래하리라.",
     "words": [
       {
         "g": "אֲהַלְלָה"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   },
   {
     "ref": "시편 146:3",
-    "trans": "",
+    "trans": "귀족들을 의지하지 말라, 구원이 그에게 없는 사람의 아들(벤 아담)을.",
     "words": [
       {
         "g": "אַל־תִּבְטְחוּ"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   },
   {
     "ref": "시편 146:4",
-    "trans": "",
+    "trans": "그의 숨(루호)이 나가면 그가 그의 흙(아드마토)으로 돌아가니, 그날에 그의 생각들(에쉬토노타우)이 망한다.",
     "words": [
       {
         "g": "תֵּצֵא"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   },
   {
     "ref": "시편 146:5",
-    "trans": "",
+    "trans": "복되도다 야곱의 하나님(엘)을 그의 도움으로 삼고, 그의 바람(시브로)이 여호와 그의 하나님께 있는 자는,",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   },
   {
     "ref": "시편 146:6",
-    "trans": "",
+    "trans": "하늘과 땅과 바다와 그 안에 있는 모든 것을 만드신 이, 영원히 진실을 지키시는 이,",
     "words": [
       {
         "g": "עֹשֶׂה"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   },
   {
     "ref": "시편 146:7",
-    "trans": "",
+    "trans": "압제당하는 자들을 위하여 공의를 행하시는 이, 굶주린 자들에게 빵을 주시는 이시다. 여호와께서 갇힌 자들을 풀어 주신다(마티르).",
     "words": [
       {
         "g": "עֹשֶׂה"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   },
   {
     "ref": "시편 146:8",
-    "trans": "",
+    "trans": "여호와께서 맹인들의 눈을 여시고, 여호와께서 굽은 자들을 일으키시며, 여호와께서 의인들을 사랑하신다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   },
   {
     "ref": "시편 146:9",
-    "trans": "",
+    "trans": "여호와께서 나그네들(게림)을 지키시고, 고아와 과부를 붙드시나(예오데드), 악인들의 길은 굽게 하신다(예앗웨트).",
     "words": [
       {
         "g": "יְהוָה"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms146'] = [
   },
   {
     "ref": "시편 146:10",
-    "trans": "",
+    "trans": "여호와께서 영원히 다스리시리니, 시온아, 너의 하나님께서 대대로 (다스리시리라). 할렐루야.",
     "words": [
       {
         "g": "יִמְלֹךְ"

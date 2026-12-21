@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms113'] = [
   {
     "ref": "시편 113:1",
-    "trans": "",
+    "trans": "할렐루야. 찬양하라, 여호와의 종들아. 여호와의 이름을 찬양하라.",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms113'] = [
   },
   {
     "ref": "시편 113:2",
-    "trans": "",
+    "trans": "여호와의 이름이 지금부터 영원까지 송축받으시기를.",
     "words": [
       {
         "g": "יְהִי"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms113'] = [
   },
   {
     "ref": "시편 113:3",
-    "trans": "",
+    "trans": "해 뜨는 곳에서부터 그것이 지는 곳까지 여호와의 이름이 찬양받으신다.",
     "words": [
       {
         "g": "מִמִּזְרַח־שֶׁמֶשׁ"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms113'] = [
   },
   {
     "ref": "시편 113:4",
-    "trans": "",
+    "trans": "여호와는 모든 민족들 위에 높으시고, 그의 영광은 하늘 위에 (있다).",
     "words": [
       {
         "g": "רָם"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms113'] = [
   },
   {
     "ref": "시편 113:5",
-    "trans": "",
+    "trans": "누가 여호와 우리 하나님과 같으냐, 높이 앉으신 이(함마그비히 라샤베트),",
     "words": [
       {
         "g": "מִי"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms113'] = [
   },
   {
     "ref": "시편 113:6",
-    "trans": "",
+    "trans": "낮게 내려다보시는 이(함마쉬필리 리르오트), 하늘과 땅에서?",
     "words": [
       {
         "g": "הַמַּשְׁפִּילִי"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms113'] = [
   },
   {
     "ref": "시편 113:7",
-    "trans": "",
+    "trans": "티끌에서 약한 자(달)를 일으키시고, 거름 더미(아쉬포트)에서 궁핍한 자를 높이시어,",
     "words": [
       {
         "g": "מְקִימִי"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms113'] = [
   },
   {
     "ref": "시편 113:8",
-    "trans": "",
+    "trans": "귀족들과 함께, 그의 백성의 귀족들과 함께 앉히시는 이,",
     "words": [
       {
         "g": "לְהוֹשִׁיבִי"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms113'] = [
   },
   {
     "ref": "시편 113:9",
-    "trans": "",
+    "trans": "집의 아이 낳지 못하는 여자(아케레트)를 기뻐하는 아들들의 어머니로 거하게 하시는 이. 할렐루야.",
     "words": [
       {
         "g": "מוֹשִׁיבִי"

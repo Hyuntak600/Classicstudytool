@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms129'] = [
   {
     "ref": "시편 129:1",
-    "trans": "",
+    "trans": "올라감의 노래. 그들이 나의 젊을 때부터 나를 많이 괴롭혔다, 이제 이스라엘이 말하라,",
     "words": [
       {
         "g": "שִׁיר"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms129'] = [
   },
   {
     "ref": "시편 129:2",
-    "trans": "",
+    "trans": "그들이 나의 젊을 때부터 나를 많이 괴롭혔으나, 또한 나를 이기지 못하였다.",
     "words": [
       {
         "g": "רַבַּת"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms129'] = [
   },
   {
     "ref": "시편 129:3",
-    "trans": "",
+    "trans": "나의 등 위에 밭 가는 자들이 밭을 갈았으니, 그들의 이랑들(마아노탐)을 길게 하였다.",
     "words": [
       {
         "g": "עַל־גַּבִּי"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms129'] = [
   },
   {
     "ref": "시편 129:4",
-    "trans": "",
+    "trans": "여호와는 의로우시니, 악인들의 줄들(아보트)을 끊으셨다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms129'] = [
   },
   {
     "ref": "시편 129:5",
-    "trans": "",
+    "trans": "시온을 미워하는 모든 자들이 부끄러워하고 뒤로 물러가게 하라.",
     "words": [
       {
         "g": "יֵבֹשׁוּ"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms129'] = [
   },
   {
     "ref": "시편 129:6",
-    "trans": "",
+    "trans": "그들이 지붕들의 풀 같게 하라, 뽑기 전에 마르는 것,",
     "words": [
       {
         "g": "יִהְיוּ"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms129'] = [
   },
   {
     "ref": "시편 129:7",
-    "trans": "",
+    "trans": "그것으로 베는 자가 그의 손바닥을, 단 묶는 자가 그의 품을 채우지 못하는 것,",
     "words": [
       {
         "g": "שֶׁלֹּא"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms129'] = [
   },
   {
     "ref": "시편 129:8",
-    "trans": "",
+    "trans": "그리고 지나가는 자들이 \"여호와의 복이 너희 위에 있기를, 우리가 여호와의 이름으로 너희를 축복한다\" 말하지 않는 것이다.",
     "words": [
       {
         "g": "וְלֹא"

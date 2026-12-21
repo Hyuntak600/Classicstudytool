@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms130'] = [
   {
     "ref": "시편 130:1",
-    "trans": "",
+    "trans": "올라감의 노래. 깊은 곳들(마아맛킴)에서 내가 당신을 불렀습니다, 여호와여.",
     "words": [
       {
         "g": "שִׁיר"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms130'] = [
   },
   {
     "ref": "시편 130:2",
-    "trans": "",
+    "trans": "주(아도나이)여, 나의 소리를 들으소서. 당신의 귀가 나의 간구의 소리에 주의하게 하소서.",
     "words": [
       {
         "g": "אֲדֹנָי"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms130'] = [
   },
   {
     "ref": "시편 130:3",
-    "trans": "",
+    "trans": "만일 당신께서 죄악들(아우오노트)을 지켜보시면(티쉬모르), 야(야흐)여, 주여, 누가 서겠습니까?",
     "words": [
       {
         "g": "אִם־עֲוֺנוֹת"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms130'] = [
   },
   {
     "ref": "시편 130:4",
-    "trans": "",
+    "trans": "그러나 당신과 함께 용서(셀리하)가 있으니, 당신이 경외받으시려는 것입니다.",
     "words": [
       {
         "g": "כִּי־עִמְּךָ"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms130'] = [
   },
   {
     "ref": "시편 130:5",
-    "trans": "",
+    "trans": "내가 여호와를 기다렸으니, 나의 영혼(나프쉬)이 기다렸고, 그의 말씀을 내가 바랐습니다.",
     "words": [
       {
         "g": "קִוִּיתִי"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms130'] = [
   },
   {
     "ref": "시편 130:6",
-    "trans": "",
+    "trans": "나의 영혼이 주를 (기다림이) 아침을 지키는 자들보다, 아침을 지키는 자들보다 (더합니다).",
     "words": [
       {
         "g": "נַפְשִׁי"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms130'] = [
   },
   {
     "ref": "시편 130:7",
-    "trans": "",
+    "trans": "이스라엘아, 여호와를 기다리라, 여호와와 함께 인애(헤세드)가 있고, 그와 함께 구속(페두트)이 많기 때문이다.",
     "words": [
       {
         "g": "יַחֵל"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms130'] = [
   },
   {
     "ref": "시편 130:8",
-    "trans": "",
+    "trans": "그리고 그가 이스라엘을 그의 모든 죄악들에서 구속하시리라(이프데).",
     "words": [
       {
         "g": "וְהוּא"

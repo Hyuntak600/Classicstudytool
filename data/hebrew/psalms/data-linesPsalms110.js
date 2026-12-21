@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms110'] = [
   {
     "ref": "시편 110:1",
-    "trans": "",
+    "trans": "다윗의 노래. 여호와께서 나의 주(아도니)에게 말씀하셨다(네움 야훼). \"나의 오른쪽에 앉으라, 내가 너의 원수들을 너의 발판(하돔 레라그레카)으로 둘 때까지.\"",
     "words": [
       {
         "g": "לְדָוִד"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms110'] = [
   },
   {
     "ref": "시편 110:2",
-    "trans": "",
+    "trans": "너의 힘의 막대기(맛테 웃즈카)를 여호와께서 시온에서 내미시리니, 너의 원수들 가운데서 다스리라.",
     "words": [
       {
         "g": "מַטֵּה־עֻזְּךָ"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms110'] = [
   },
   {
     "ref": "시편 110:3",
-    "trans": "",
+    "trans": "너의 백성은 너의 군대의 날에 자원하는 자들(네다보트)이니, 거룩함의 단장(하드레 코데쉬)으로, 새벽의 태(레헴 미쉬하르)에서 너에게 너의 젊음의 이슬이 있다.",
     "words": [
       {
         "g": "עַמְּךָ"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms110'] = [
   },
   {
     "ref": "시편 110:4",
-    "trans": "",
+    "trans": "여호와께서 맹세하셨고 뉘우치지(인나헴) 않으시리라. \"너는 멜기세덱의 반차(디브라티)를 따라 영원한 제사장이다.\"",
     "words": [
       {
         "g": "נִשְׁבַּע"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms110'] = [
   },
   {
     "ref": "시편 110:5",
-    "trans": "",
+    "trans": "주(아도나이)께서 너의 오른쪽에 계시니, 그의 코(진노)의 날에 왕들을 쳐부수셨다(마하츠).",
     "words": [
       {
         "g": "אֲדֹנָי"
@@ -161,7 +161,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms110'] = [
   },
   {
     "ref": "시편 110:6",
-    "trans": "",
+    "trans": "그가 민족들 가운데서 재판하시고 시체들로 채우시며, 넓은 땅 위의 머리를 쳐부수셨다.",
     "words": [
       {
         "g": "יָדִין"
@@ -192,7 +192,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms110'] = [
   },
   {
     "ref": "시편 110:7",
-    "trans": "",
+    "trans": "길에서 시내로부터 그가 마시리니, 그러므로 그가 머리를 들리라.",
     "words": [
       {
         "g": "מִנַּחַל"

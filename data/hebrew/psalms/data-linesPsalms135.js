@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   {
     "ref": "시편 135:1",
-    "trans": "",
+    "trans": "할렐루야. 여호와의 이름을 찬양하라. 찬양하라, 여호와의 종들아,",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:2",
-    "trans": "",
+    "trans": "여호와의 집에, 우리 하나님의 집의 뜰들에 서 있는 자들아.",
     "words": [
       {
         "g": "שֶׁעֹמְדִים"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:3",
-    "trans": "",
+    "trans": "야(야흐)를 찬양하라, 여호와는 좋으시기 때문이다. 그의 이름을 노래하라, 그것이 아름답기(나임) 때문이다.",
     "words": [
       {
         "g": "הַלְלוּ־יָהּ"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:4",
-    "trans": "",
+    "trans": "야께서 야곱을 자기를 위하여, 이스라엘을 그의 보배(세굴라)로 택하셨기 때문이다.",
     "words": [
       {
         "g": "כִּי־יַעֲקֹב"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:5",
-    "trans": "",
+    "trans": "내가 아니, 여호와는 크시고, 우리 주(아도네누)는 모든 신들보다 (크시다).",
     "words": [
       {
         "g": "כִּי"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:6",
-    "trans": "",
+    "trans": "여호와께서 기뻐하시는 모든 것을 그가 하늘과 땅에서, 바다들과 모든 깊음들(테호모트)에서 행하셨다.",
     "words": [
       {
         "g": "כֹּל"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:7",
-    "trans": "",
+    "trans": "땅의 끝에서 안개들(네시임)을 올라오게 하시고, 비를 위하여 번개들을 만드시며, 그의 곳간들에서 바람을 내시는 이,",
     "words": [
       {
         "g": "מַעֲלֶה"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:8",
-    "trans": "",
+    "trans": "이집트의 맏아들들을 사람(아담)에서 짐승까지 치신 이,",
     "words": [
       {
         "g": "שֶׁהִכָּה"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:9",
-    "trans": "",
+    "trans": "이집트야, 너의 가운데로, 파라오와 그의 모든 종들 위에 표징들과 기이한 일들을 보내신 이,",
     "words": [
       {
         "g": "שָׁלַח"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:10",
-    "trans": "",
+    "trans": "많은 민족들을 치시고, 강한 왕들을 죽이신 이,",
     "words": [
       {
         "g": "שֶׁהִכָּה"
@@ -280,7 +280,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:11",
-    "trans": "",
+    "trans": "아모리 사람의 왕 시혼과 바산의 왕 옥과 가나안의 모든 왕국들을 (죽이신 이),",
     "words": [
       {
         "g": "לְסִיחוֹן"
@@ -314,7 +314,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:12",
-    "trans": "",
+    "trans": "그리고 그가 그들의 땅을 상속으로, 그의 백성 이스라엘에게 상속으로 주셨다.",
     "words": [
       {
         "g": "וְנָתַן"
@@ -339,7 +339,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:13",
-    "trans": "",
+    "trans": "여호와여, 당신의 이름은 영원하고, 여호와여, 당신의 기억(지크르카)은 대대로 (있습니다).",
     "words": [
       {
         "g": "יְהוָה"
@@ -364,7 +364,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:14",
-    "trans": "",
+    "trans": "여호와께서 그의 백성을 재판하시고(변호하시고), 그의 종들에 대하여 뉘우치시기(이트넷함) 때문이다.",
     "words": [
       {
         "g": "כִּי־יָדִין"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:15",
-    "trans": "",
+    "trans": "민족들의 우상들(아차베)은 은과 금이요, 사람의 손들의 일이다.",
     "words": [
       {
         "g": "עֲצַבֵּי"
@@ -414,7 +414,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:16",
-    "trans": "",
+    "trans": "그것들에게 입이 있으나 말하지 못하고, 눈이 있으나 보지 못하며,",
     "words": [
       {
         "g": "פֶּה־לָהֶם"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:17",
-    "trans": "",
+    "trans": "그것들에게 귀가 있으나 듣지 못하고, 또한 그것들의 입에 숨이 없다.",
     "words": [
       {
         "g": "אָזְנַיִם"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:18",
-    "trans": "",
+    "trans": "그것들을 만드는 자들, 그것들을 의지하는 모든 자가 그것들과 같으리라.",
     "words": [
       {
         "g": "כְּמוֹהֶם"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:19",
-    "trans": "",
+    "trans": "이스라엘의 집아, 여호와를 송축하라. 아론의 집아, 여호와를 송축하라.",
     "words": [
       {
         "g": "בֵּית"
@@ -526,7 +526,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:20",
-    "trans": "",
+    "trans": "레위의 집아, 여호와를 송축하라. 여호와를 경외하는 자들아, 여호와를 송축하라.",
     "words": [
       {
         "g": "בֵּית"
@@ -557,7 +557,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms135'] = [
   },
   {
     "ref": "시편 135:21",
-    "trans": "",
+    "trans": "시온에서 여호와께서 송축받으시기를, 예루살렘에 거하시는 이가. 할렐루야.",
     "words": [
       {
         "g": "בָּרוּךְ"

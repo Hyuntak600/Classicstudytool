@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   {
     "ref": "시편 145:1",
-    "trans": "",
+    "trans": "다윗의 찬양(테힐라). 내가 당신을 높이리이다, 나의 하나님, 왕이시여. 그리고 내가 당신의 이름을 영원히 영원히 송축하리이다.",
     "words": [
       {
         "g": "תְּהִלָּה"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:2",
-    "trans": "",
+    "trans": "날마다 내가 당신을 송축하고, 당신의 이름을 영원히 영원히 찬양하리이다.",
     "words": [
       {
         "g": "בְּכָל־יוֹם"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:3",
-    "trans": "",
+    "trans": "여호와는 크시고 크게 찬양받으시니, 그의 크심은 헤아릴 수 없다(엔 헤케르).",
     "words": [
       {
         "g": "גָּדוֹל"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:4",
-    "trans": "",
+    "trans": "세대가 세대에게 당신의 일들을 칭송하고, 당신의 용맹들(게부로테카)을 알리리이다.",
     "words": [
       {
         "g": "דּוֹר"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:5",
-    "trans": "",
+    "trans": "당신의 위엄의 영광스러운 존귀(하다르 케보드 호데카)와 당신의 놀라운 일들의 말씀들을 내가 읊조리리이다(아시하).",
     "words": [
       {
         "g": "הֲדַר"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:6",
-    "trans": "",
+    "trans": "그리고 그들이 당신의 두려운 일들의 힘을 말하리니, 당신의 크심을 내가 이야기하리이다.",
     "words": [
       {
         "g": "וֶעֱזוּז"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:7",
-    "trans": "",
+    "trans": "그들이 당신의 많은 좋으심의 기억을 쏟아 내고(얍비우), 당신의 의를 환호하리이다.",
     "words": [
       {
         "g": "זֵכֶר"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:8",
-    "trans": "",
+    "trans": "여호와는 은혜로우시고 긍휼이 많으시니(한눈 웨라훔), 코(진노)가 길고 인애가 크시다.",
     "words": [
       {
         "g": "חַנּוּן"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:9",
-    "trans": "",
+    "trans": "여호와는 모든 것에 좋으시니, 그의 긍휼들이 그의 모든 일들 위에 있다.",
     "words": [
       {
         "g": "טוֹב־יְהוָה"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:10",
-    "trans": "",
+    "trans": "여호와여, 당신의 모든 일들이 당신을 찬양하고, 당신의 경건한 자들이 당신을 송축하리이다.",
     "words": [
       {
         "g": "יוֹדוּךָ"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:11",
-    "trans": "",
+    "trans": "그들이 당신의 왕국(말쿠트카)의 영광을 말하고, 당신의 용맹을 이야기하리니,",
     "words": [
       {
         "g": "כְּבוֹד"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:12",
-    "trans": "",
+    "trans": "사람의 아들들에게 그의 용맹들과 그의 왕국의 위엄의 영광을 알리려는 것입니다.",
     "words": [
       {
         "g": "לְהוֹדִיעַ"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:13",
-    "trans": "",
+    "trans": "당신의 왕국은 모든 영원의 왕국이요, 당신의 다스림(멤샬테카)은 모든 대대로 (있습니다).",
     "words": [
       {
         "g": "מַלְכוּתְךָ"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:14",
-    "trans": "",
+    "trans": "여호와께서 넘어지는 모든 자들을 붙드시고, 굽은 모든 자들을 일으키신다(조케프).",
     "words": [
       {
         "g": "סוֹמֵךְ"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:15",
-    "trans": "",
+    "trans": "모든 이의 눈이 당신을 바라니, 당신께서 그들에게 그들의 음식을 그것의 때에 주십니다.",
     "words": [
       {
         "g": "עֵינֵי־כֹל"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:16",
-    "trans": "",
+    "trans": "당신의 손을 여시어 모든 산 것의 소원(라촌)을 배불리십니다.",
     "words": [
       {
         "g": "פּוֹתֵחַ"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:17",
-    "trans": "",
+    "trans": "여호와는 그의 모든 길들에서 의로우시고, 그의 모든 일들에서 경건하시다(하시드).",
     "words": [
       {
         "g": "צַדִּיק"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:18",
-    "trans": "",
+    "trans": "여호와는 그를 부르는 모든 자들, 진실로 그를 부르는 모든 자들에게 가까우시다.",
     "words": [
       {
         "g": "קָרוֹב"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:19",
-    "trans": "",
+    "trans": "그가 그를 경외하는 자들의 소원을 행하시고, 그들의 부르짖음을 들으시어 그들을 구원하신다.",
     "words": [
       {
         "g": "רְצוֹן־יְרֵאָיו"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:20",
-    "trans": "",
+    "trans": "여호와께서 그를 사랑하는 모든 자들을 지키시나, 모든 악인들은 멸하신다.",
     "words": [
       {
         "g": "שׁוֹמֵר"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms145'] = [
   },
   {
     "ref": "시편 145:21",
-    "trans": "",
+    "trans": "나의 입이 여호와의 찬양을 말하리니, 모든 육체가 그의 거룩한 이름을 영원히 영원히 송축하리라.",
     "words": [
       {
         "g": "תְּהִלַּת"

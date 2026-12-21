@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms138'] = [
   {
     "ref": "시편 138:1",
-    "trans": "",
+    "trans": "다윗의 것. 내가 나의 온 마음으로 당신을 찬양하리니, 신들 앞에서 당신을 노래하리이다.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms138'] = [
   },
   {
     "ref": "시편 138:2",
-    "trans": "",
+    "trans": "내가 당신의 거룩한 성전을 향하여 엎드리고, 당신의 인애와 당신의 진실 때문에 당신의 이름을 찬양하리이다. 당신께서 당신의 모든 이름 위에 당신의 말씀을 크게 하셨기 때문입니다.",
     "words": [
       {
         "g": "אֶשְׁתַּחֲוֶה"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms138'] = [
   },
   {
     "ref": "시편 138:3",
-    "trans": "",
+    "trans": "내가 부르던 날에 당신께서 나에게 대답하셨고, 나의 영혼에 힘으로 나를 담대하게 하셨습니다(타르히베니).",
     "words": [
       {
         "g": "בְּיוֹם"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms138'] = [
   },
   {
     "ref": "시편 138:4",
-    "trans": "",
+    "trans": "땅의 모든 왕들이 당신을 찬양하리이다, 여호와여, 그들이 당신의 입의 말씀들을 들었기 때문입니다.",
     "words": [
       {
         "g": "יוֹדוּךָ"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms138'] = [
   },
   {
     "ref": "시편 138:5",
-    "trans": "",
+    "trans": "그리고 그들이 여호와의 길들 안에서 노래하리니, 여호와의 영광이 크기 때문입니다.",
     "words": [
       {
         "g": "וְיָשִׁירוּ"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms138'] = [
   },
   {
     "ref": "시편 138:6",
-    "trans": "",
+    "trans": "여호와는 높으시나 낮은 자를 보시고, 높은 자는 멀리서 아시기 때문입니다.",
     "words": [
       {
         "g": "כִּי־רָם"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms138'] = [
   },
   {
     "ref": "시편 138:7",
-    "trans": "",
+    "trans": "만일 내가 고난 가운데 걸어도 당신께서 나를 살리시고, 나의 원수들의 코(진노) 위에 당신의 손을 내미시며, 당신의 오른손이 나를 구원하십니다.",
     "words": [
       {
         "g": "אִם־אֵלֵךְ"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms138'] = [
   },
   {
     "ref": "시편 138:8",
-    "trans": "",
+    "trans": "여호와께서 나를 위하여 이루시리니(이그모르), 여호와여, 당신의 인애가 영원하니, 당신의 손들의 일들을 버리지(테레프) 마소서.",
     "words": [
       {
         "g": "יְהוָה"

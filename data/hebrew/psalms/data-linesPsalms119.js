@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   {
     "ref": "시편 119:1",
-    "trans": "",
+    "trans": "(알레프) 복되도다 길이 온전한 자들(테미메 다레크), 여호와의 가르침(토라) 안에서 걷는 자들은.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:2",
-    "trans": "",
+    "trans": "복되도다 그의 증거들(에도타우)을 지키는 자들, 온 마음으로 그를 찾는 자들은.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:3",
-    "trans": "",
+    "trans": "또한 그들은 불의(아울라)를 행하지 않고, 그의 길들 안에서 걸었다.",
     "words": [
       {
         "g": "אַף"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:4",
-    "trans": "",
+    "trans": "당신께서 당신의 교훈들(픽쿠데카)을 명령하시어 몹시 지키게 하셨습니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:5",
-    "trans": "",
+    "trans": "오, 나의 길들이 굳게 세워져 당신의 정한 법들(훅케카)을 지키기를!",
     "words": [
       {
         "g": "אַחֲלַי"
@@ -113,7 +113,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:6",
-    "trans": "",
+    "trans": "그때에 내가 부끄러워하지 않으리니, 내가 당신의 모든 명령들(미츠오테카)을 바라볼 때에.",
     "words": [
       {
         "g": "אָז"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:7",
-    "trans": "",
+    "trans": "내가 마음의 곧음으로 당신을 찬양하리니, 내가 당신의 의의 판결들(미쉬페테 치드케카)을 배울 때에.",
     "words": [
       {
         "g": "אוֹדְךָ"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:8",
-    "trans": "",
+    "trans": "당신의 정한 법들을 내가 지키리니, 나를 몹시 버리지 마소서.",
     "words": [
       {
         "g": "אֶת־חֻקֶּיךָ"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:9",
-    "trans": "",
+    "trans": "(베트) 무엇으로 젊은이가 그의 길(오르호)을 깨끗하게 하겠습니까? 당신의 말씀대로 지키는 것으로입니다.",
     "words": [
       {
         "g": "בַּמֶּה"
@@ -198,7 +198,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:10",
-    "trans": "",
+    "trans": "나의 온 마음으로 내가 당신을 찾았으니, 당신의 명령들에서 내가 헤매지 않게 하소서.",
     "words": [
       {
         "g": "בְּכָל־לִבִּי"
@@ -217,7 +217,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:11",
-    "trans": "",
+    "trans": "나의 마음에 내가 당신의 말씀(이므라테카)을 숨겼으니, 내가 당신께 죄를 짓지 않으려는 것입니다.",
     "words": [
       {
         "g": "בְּלִבִּי"
@@ -242,7 +242,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:12",
-    "trans": "",
+    "trans": "송축받으소서, 여호와여, 당신의 정한 법들을 나에게 가르치소서.",
     "words": [
       {
         "g": "בָּרוּךְ"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:13",
-    "trans": "",
+    "trans": "나의 입술로 내가 당신의 입의 모든 판결들을 이야기하였습니다.",
     "words": [
       {
         "g": "בִּשְׂפָתַי"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:14",
-    "trans": "",
+    "trans": "당신의 증거들의 길에서 내가 모든 재산 위에서처럼 기뻐하였습니다.",
     "words": [
       {
         "g": "בְּדֶרֶךְ"
@@ -305,7 +305,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:15",
-    "trans": "",
+    "trans": "당신의 교훈들을 내가 읊조리고(아시하), 당신의 길들(오르호테카)을 바라보리이다.",
     "words": [
       {
         "g": "בְּפִקֻּדֶיךָ"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:16",
-    "trans": "",
+    "trans": "당신의 정한 법들로 내가 즐거워하리니(에쉬타아샤), 당신의 말씀을 잊지 않으리이다.",
     "words": [
       {
         "g": "בְּחֻקֹּתֶיךָ"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:17",
-    "trans": "",
+    "trans": "(기멜) 당신의 종에게 갚아 주소서(겜몰), 내가 살아서 당신의 말씀을 지키리이다.",
     "words": [
       {
         "g": "גְּמֹל"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:18",
-    "trans": "",
+    "trans": "나의 눈을 여소서(갈), 내가 당신의 가르침에서 놀라운 것들을 바라보리이다.",
     "words": [
       {
         "g": "גַּל־עֵינַי"
@@ -387,7 +387,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:19",
-    "trans": "",
+    "trans": "나는 땅에서 나그네(게르)이니, 당신의 명령들을 나에게서 숨기지 마소서.",
     "words": [
       {
         "g": "גֵּר"
@@ -412,7 +412,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:20",
-    "trans": "",
+    "trans": "나의 영혼(나프쉬)이 모든 때에 당신의 판결들을 향한 그리움으로 부서집니다(가르사).",
     "words": [
       {
         "g": "גָּרְסָה"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:21",
-    "trans": "",
+    "trans": "당신께서 교만한 자들(제딤), 저주받은 자들, 당신의 명령들에서 헤매는 자들을 꾸짖으셨습니다.",
     "words": [
       {
         "g": "גָּעַרְתָּ"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:22",
-    "trans": "",
+    "trans": "모욕과 멸시를 내 위에서 굴려 치우소서(갈), 내가 당신의 증거들을 지켰기 때문입니다.",
     "words": [
       {
         "g": "גַּל"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:23",
-    "trans": "",
+    "trans": "또한 지휘관들이 앉아서 나를 두고 말하였으나, 당신의 종은 당신의 정한 법들을 읊조립니다.",
     "words": [
       {
         "g": "גַּם"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:24",
-    "trans": "",
+    "trans": "또한 당신의 증거들은 나의 즐거움이요, 나의 모사들(안셰 아차티)입니다.",
     "words": [
       {
         "g": "גַּם־עֵדֹתֶיךָ"
@@ -534,7 +534,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:25",
-    "trans": "",
+    "trans": "(달레트) 나의 영혼이 티끌에 붙었으니, 당신의 말씀대로 나를 살리소서.",
     "words": [
       {
         "g": "דָּבְקָה"
@@ -556,7 +556,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:26",
-    "trans": "",
+    "trans": "나의 길들을 내가 이야기하였더니 당신께서 나에게 대답하셨으니, 당신의 정한 법들을 나에게 가르치소서.",
     "words": [
       {
         "g": "דְּרָכַי"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:27",
-    "trans": "",
+    "trans": "당신의 교훈들의 길을 나에게 깨닫게 하소서, 내가 당신의 놀라운 일들을 읊조리리이다.",
     "words": [
       {
         "g": "דֶּרֶךְ־פִּקּוּדֶיךָ"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:28",
-    "trans": "",
+    "trans": "나의 영혼이 슬픔으로 녹아 흐르니(달레파), 당신의 말씀대로 나를 일으키소서.",
     "words": [
       {
         "g": "דָּלְפָה"
@@ -619,7 +619,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:29",
-    "trans": "",
+    "trans": "거짓의 길을 나에게서 치우시고, 당신의 가르침으로 나에게 은혜를 베푸소서.",
     "words": [
       {
         "g": "דֶּרֶךְ־שֶׁקֶר"
@@ -641,7 +641,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:30",
-    "trans": "",
+    "trans": "신실함의 길(데레크 에무나)을 내가 택하였고, 당신의 판결들을 내 앞에 두었습니다.",
     "words": [
       {
         "g": "דֶּרֶךְ־אֱמוּנָה"
@@ -660,7 +660,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:31",
-    "trans": "",
+    "trans": "내가 당신의 증거들에 붙었으니, 여호와여, 나를 부끄럽게 하지 마소서.",
     "words": [
       {
         "g": "דָּבַקְתִּי"
@@ -679,7 +679,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:32",
-    "trans": "",
+    "trans": "당신의 명령들의 길을 내가 달리리니, 당신께서 나의 마음을 넓히실 것이기 때문입니다.",
     "words": [
       {
         "g": "דֶּרֶךְ־מִצְוֺתֶיךָ"
@@ -701,7 +701,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:33",
-    "trans": "",
+    "trans": "(헤) 여호와여, 당신의 정한 법들의 길을 나에게 가르치소서(호레니), 내가 그것을 끝까지(에케브) 지키리이다.",
     "words": [
       {
         "g": "הוֹרֵנִי"
@@ -726,7 +726,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:34",
-    "trans": "",
+    "trans": "나를 깨닫게 하소서, 내가 당신의 가르침을 지키고, 온 마음으로 그것을 간직하리이다.",
     "words": [
       {
         "g": "הֲבִינֵנִי"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:35",
-    "trans": "",
+    "trans": "당신의 명령들의 길(네티브)로 나를 걷게 하소서, 내가 그것을 기뻐하기 때문입니다.",
     "words": [
       {
         "g": "הַדְרִיכֵנִי"
@@ -770,7 +770,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:36",
-    "trans": "",
+    "trans": "나의 마음을 당신의 증거들로 기울이시고, 이익(베차)으로 (기울이지) 마소서.",
     "words": [
       {
         "g": "הַט־לִבִּי"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:37",
-    "trans": "",
+    "trans": "나의 눈을 헛된 것(샤웨)을 보는 데서 돌이키시고, 당신의 길들에서 나를 살리소서.",
     "words": [
       {
         "g": "הַעֲבֵר"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:38",
-    "trans": "",
+    "trans": "당신의 종에게 당신의 말씀을 세우소서, 그것은 당신을 경외하게 하는 것입니다.",
     "words": [
       {
         "g": "הָקֵם"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:39",
-    "trans": "",
+    "trans": "내가 두려워하는 나의 모욕을 돌이키소서, 당신의 판결들은 좋기 때문입니다.",
     "words": [
       {
         "g": "הַעֲבֵר"
@@ -864,7 +864,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:40",
-    "trans": "",
+    "trans": "보소서, 내가 당신의 교훈들을 사모하였으니(타아브티), 당신의 의로 나를 살리소서.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -886,7 +886,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:41",
-    "trans": "",
+    "trans": "(와우) 그리고 당신의 인애들(하사데카)이 나에게 오게 하소서, 여호와여, 당신의 말씀대로 당신의 구원이.",
     "words": [
       {
         "g": "וִיבֹאֻנִי"
@@ -908,7 +908,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:42",
-    "trans": "",
+    "trans": "그리고 나를 모욕하는 자에게 내가 말로 대답하리니, 내가 당신의 말씀을 의지하였기 때문입니다.",
     "words": [
       {
         "g": "וְאֶעֱנֶה"
@@ -930,7 +930,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:43",
-    "trans": "",
+    "trans": "그리고 진실의 말씀을 나의 입에서 몹시 빼앗지 마소서, 내가 당신의 판결들을 기다렸기(이할티) 때문입니다.",
     "words": [
       {
         "g": "וְאַל־תַּצֵּל"
@@ -958,7 +958,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:44",
-    "trans": "",
+    "trans": "그리고 내가 당신의 가르침을 항상, 영원히 영원히 지키리이다.",
     "words": [
       {
         "g": "וְאֶשְׁמְרָה"
@@ -980,7 +980,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:45",
-    "trans": "",
+    "trans": "그리고 내가 넓은 곳에서(바르하바) 걸어 다니리니, 당신의 교훈들을 내가 찾았기 때문입니다.",
     "words": [
       {
         "g": "וְאֶתְהַלְּכָה"
@@ -1002,7 +1002,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:46",
-    "trans": "",
+    "trans": "그리고 내가 왕들 앞에서 당신의 증거들을 말하고 부끄러워하지 않으리이다.",
     "words": [
       {
         "g": "וַאֲדַבְּרָה"
@@ -1027,7 +1027,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:47",
-    "trans": "",
+    "trans": "그리고 내가 내가 사랑하는 당신의 명령들로 즐거워하리이다.",
     "words": [
       {
         "g": "וְאֶשְׁתַּעֲשַׁע"
@@ -1046,7 +1046,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:48",
-    "trans": "",
+    "trans": "그리고 내가 내가 사랑하는 당신의 명령들을 향하여 나의 손바닥들을 들고, 당신의 정한 법들을 읊조리리이다.",
     "words": [
       {
         "g": "וְאֶשָּׂא־כַפַּי"
@@ -1071,7 +1071,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:49",
-    "trans": "",
+    "trans": "(자인) 당신의 종에게 하신 말씀을 기억하소서, 당신께서 그것으로 나를 기다리게(이할타니) 하셨습니다.",
     "words": [
       {
         "g": "זְכֹר־דָּבָר"
@@ -1093,7 +1093,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:50",
-    "trans": "",
+    "trans": "이것이 나의 고난 중의 나의 위로이니, 당신의 말씀이 나를 살리셨기 때문입니다.",
     "words": [
       {
         "g": "זֹאת"
@@ -1118,7 +1118,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:51",
-    "trans": "",
+    "trans": "교만한 자들이 나를 몹시 비웃었으나, 당신의 가르침에서 내가 기울지 않았습니다.",
     "words": [
       {
         "g": "זֵדִים"
@@ -1143,7 +1143,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:52",
-    "trans": "",
+    "trans": "내가 영원부터(메올람) 당신의 판결들을 기억하였으니, 여호와여, 내가 위로를 받았습니다.",
     "words": [
       {
         "g": "זָכַרְתִּי"
@@ -1165,7 +1165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:53",
-    "trans": "",
+    "trans": "분노의 열기(잘아파)가 나를 잡았으니, 당신의 가르침을 버리는 악인들 때문입니다.",
     "words": [
       {
         "g": "זַלְעָפָה"
@@ -1187,7 +1187,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:54",
-    "trans": "",
+    "trans": "당신의 정한 법들이 나에게 노래들(즈미로트)이 되었으니, 나의 머무는 집(베트 메구라이)에서입니다.",
     "words": [
       {
         "g": "זְמִרוֹת"
@@ -1209,7 +1209,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:55",
-    "trans": "",
+    "trans": "내가 밤에 당신의 이름을 기억하였습니다, 여호와여, 그리고 당신의 가르침을 지켰습니다.",
     "words": [
       {
         "g": "זָכַרְתִּי"
@@ -1234,7 +1234,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:56",
-    "trans": "",
+    "trans": "이것이 나에게 있었으니, 내가 당신의 교훈들을 지켰기 때문입니다.",
     "words": [
       {
         "g": "זֹאת"
@@ -1256,7 +1256,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:57",
-    "trans": "",
+    "trans": "(헤트) 나의 몫(헬키)은 여호와이시니, 내가 당신의 말씀들을 지키겠다고 말하였습니다.",
     "words": [
       {
         "g": "חֶלְקִי"
@@ -1278,7 +1278,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:58",
-    "trans": "",
+    "trans": "내가 온 마음으로 당신의 얼굴을 달래었으니(힐리티), 당신의 말씀대로 나를 불쌍히 여기소서.",
     "words": [
       {
         "g": "חִלִּיתִי"
@@ -1300,7 +1300,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:59",
-    "trans": "",
+    "trans": "내가 나의 길들을 생각하고, 나의 발을 당신의 증거들로 돌이켰습니다.",
     "words": [
       {
         "g": "חִשַּׁבְתִּי"
@@ -1322,7 +1322,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:60",
-    "trans": "",
+    "trans": "내가 서둘렀고 지체하지 않았으니(로 히트마흐마흐티), 당신의 명령들을 지키려는 것이었습니다.",
     "words": [
       {
         "g": "חַשְׁתִּי"
@@ -1344,7 +1344,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:61",
-    "trans": "",
+    "trans": "악인들의 줄들(헤블레)이 나를 둘렀으나, 당신의 가르침을 내가 잊지 않았습니다.",
     "words": [
       {
         "g": "חֶבְלֵי"
@@ -1369,7 +1369,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:62",
-    "trans": "",
+    "trans": "한밤중에 내가 일어나 당신을 찬양하니, 당신의 의의 판결들 때문입니다.",
     "words": [
       {
         "g": "חֲצוֹת־לַיְלָה"
@@ -1397,7 +1397,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:63",
-    "trans": "",
+    "trans": "나는 당신을 경외하는 모든 자들, 당신의 교훈들을 지키는 자들의 동무(하베르)입니다.",
     "words": [
       {
         "g": "חָבֵר"
@@ -1422,7 +1422,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:64",
-    "trans": "",
+    "trans": "당신의 인애가, 여호와여, 땅에 가득하니, 당신의 정한 법들을 나에게 가르치소서.",
     "words": [
       {
         "g": "חַסְדְּךָ"
@@ -1447,7 +1447,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:65",
-    "trans": "",
+    "trans": "(테트) 좋은 것을 당신께서 당신의 종과 함께 행하셨습니다, 여호와여, 당신의 말씀대로.",
     "words": [
       {
         "g": "טוֹב"
@@ -1469,7 +1469,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:66",
-    "trans": "",
+    "trans": "좋은 분별(투브 타암)과 지식을 나에게 가르치소서, 내가 당신의 명령들을 믿었기 때문입니다.",
     "words": [
       {
         "g": "טוּב"
@@ -1497,7 +1497,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:67",
-    "trans": "",
+    "trans": "내가 고난받기 전에는 내가 잘못 갔으나(쇼게그), 이제는 당신의 말씀을 지킵니다.",
     "words": [
       {
         "g": "טֶרֶם"
@@ -1525,7 +1525,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:68",
-    "trans": "",
+    "trans": "당신은 좋으시고 좋은 것을 행하시니, 당신의 정한 법들을 나에게 가르치소서.",
     "words": [
       {
         "g": "טוֹב־אַתָּה"
@@ -1544,7 +1544,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:69",
-    "trans": "",
+    "trans": "교만한 자들이 나를 향하여 거짓을 덧칠하였으나(타펠루), 나는 온 마음으로 당신의 교훈들을 지키리이다.",
     "words": [
       {
         "g": "טָפְלוּ"
@@ -1575,7 +1575,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:70",
-    "trans": "",
+    "trans": "그들의 마음은 기름처럼 둔하나(타파쉬), 나는 당신의 가르침으로 즐거워합니다.",
     "words": [
       {
         "g": "טָפַשׁ"
@@ -1600,7 +1600,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:71",
-    "trans": "",
+    "trans": "내가 고난받은 것이 나에게 좋으니, 내가 당신의 정한 법들을 배우려는 것이었습니다.",
     "words": [
       {
         "g": "טוֹב־לִי"
@@ -1622,7 +1622,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:72",
-    "trans": "",
+    "trans": "당신의 입의 가르침이 나에게 천천의 금과 은보다 좋습니다.",
     "words": [
       {
         "g": "טוֹב־לִי"
@@ -1644,7 +1644,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:73",
-    "trans": "",
+    "trans": "(요드) 당신의 손이 나를 만들고 나를 굳게 세웠으니, 나를 깨닫게 하소서, 내가 당신의 명령들을 배우리이다.",
     "words": [
       {
         "g": "יָדֶיךָ"
@@ -1669,7 +1669,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:74",
-    "trans": "",
+    "trans": "당신을 경외하는 자들이 나를 보고 기뻐하리니, 내가 당신의 말씀을 기다렸기 때문입니다.",
     "words": [
       {
         "g": "יְרֵאֶיךָ"
@@ -1694,7 +1694,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:75",
-    "trans": "",
+    "trans": "내가 압니다, 여호와여, 당신의 판결들은 의로우며, 신실함으로 당신께서 나를 괴롭게 하셨음을.",
     "words": [
       {
         "g": "יָדַעְתִּי"
@@ -1719,7 +1719,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:76",
-    "trans": "",
+    "trans": "이제 당신의 인애가 나를 위로하게 하소서, 당신의 종에게 하신 당신의 말씀대로.",
     "words": [
       {
         "g": "יְהִי־נָא"
@@ -1741,7 +1741,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:77",
-    "trans": "",
+    "trans": "당신의 긍휼들이 나에게 오게 하소서, 내가 살리이다, 당신의 가르침이 나의 즐거움이기 때문입니다.",
     "words": [
       {
         "g": "יְבֹאוּנִי"
@@ -1763,7 +1763,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:78",
-    "trans": "",
+    "trans": "교만한 자들이 부끄러워하게 하소서, 그들이 거짓으로 나를 굽게 하였기(잇웨투니) 때문입니다. 나는 당신의 교훈들을 읊조리리이다.",
     "words": [
       {
         "g": "יֵבֹשׁוּ"
@@ -1791,7 +1791,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:79",
-    "trans": "",
+    "trans": "당신을 경외하는 자들이 나에게 돌아오게 하소서, 그리고 당신의 증거들을 아는 자들이.",
     "words": [
       {
         "g": "יָשׁוּבוּ"
@@ -1813,7 +1813,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:80",
-    "trans": "",
+    "trans": "나의 마음이 당신의 정한 법들 안에서 온전하게(타밈) 하소서, 내가 부끄러워하지 않도록.",
     "words": [
       {
         "g": "יְהִי־לִבִּי"
@@ -1838,7 +1838,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:81",
-    "trans": "",
+    "trans": "(카프) 나의 영혼이 당신의 구원을 향하여 쇠하였으니(칼레타), 당신의 말씀을 내가 기다렸습니다.",
     "words": [
       {
         "g": "כָּלְתָה"
@@ -1860,7 +1860,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:82",
-    "trans": "",
+    "trans": "나의 눈이 당신의 말씀을 향하여 쇠하였으니, \"언제 당신께서 나를 위로하시겠습니까?\" 말합니다.",
     "words": [
       {
         "g": "כָּלוּ"
@@ -1885,7 +1885,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:83",
-    "trans": "",
+    "trans": "내가 연기 속의 가죽부대(노드 베키토르) 같이 되었으나, 당신의 정한 법들을 내가 잊지 않았습니다.",
     "words": [
       {
         "g": "כִּי־הָיִיתִי"
@@ -1910,7 +1910,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:84",
-    "trans": "",
+    "trans": "당신의 종의 날들이 얼마나 됩니까? 언제 당신께서 나를 쫓는 자들에게 판결을 행하시겠습니까?",
     "words": [
       {
         "g": "כַּמָּה"
@@ -1935,7 +1935,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:85",
-    "trans": "",
+    "trans": "교만한 자들이 나를 위하여 구덩이들(쉬호트)을 팠으니, 그들은 당신의 가르침을 따르지 않는 자들입니다.",
     "words": [
       {
         "g": "כָּרוּ־לִי"
@@ -1960,7 +1960,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:86",
-    "trans": "",
+    "trans": "당신의 모든 명령들은 신실함(에무나)이니, 그들이 거짓으로 나를 쫓습니다. 나를 도우소서.",
     "words": [
       {
         "g": "כָּל־מִצְוֺתֶיךָ"
@@ -1982,7 +1982,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:87",
-    "trans": "",
+    "trans": "그들이 거의 나를 땅에서 끝냈으나, 나는 당신의 교훈들을 버리지 않았습니다.",
     "words": [
       {
         "g": "כִּמְעַט"
@@ -2007,7 +2007,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:88",
-    "trans": "",
+    "trans": "당신의 인애대로 나를 살리소서, 그러면 내가 당신의 입의 증거(에두트 피카)를 지키리이다.",
     "words": [
       {
         "g": "כְּחַסְדְּךָ"
@@ -2029,7 +2029,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:89",
-    "trans": "",
+    "trans": "(라메드) 영원히, 여호와여, 당신의 말씀이 하늘에 서 있습니다(닛차브).",
     "words": [
       {
         "g": "לְעוֹלָם"
@@ -2051,7 +2051,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:90",
-    "trans": "",
+    "trans": "대대로 당신의 신실함이 (있으니), 당신께서 땅을 굳게 세우시매 그것이 서 있습니다.",
     "words": [
       {
         "g": "לְדֹר"
@@ -2076,7 +2076,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:91",
-    "trans": "",
+    "trans": "당신의 판결들대로 그것들이 오늘까지 서 있으니, 모든 것이 당신의 종들이기 때문입니다.",
     "words": [
       {
         "g": "לְמִשְׁפָּטֶיךָ"
@@ -2101,7 +2101,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:92",
-    "trans": "",
+    "trans": "만일 당신의 가르침이 나의 즐거움이 아니었다면, 그때에 내가 나의 고난 중에 망하였으리이다.",
     "words": [
       {
         "g": "לוּלֵי"
@@ -2126,7 +2126,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:93",
-    "trans": "",
+    "trans": "영원히 내가 당신의 교훈들을 잊지 않으리니, 그것들로 당신께서 나를 살리셨기 때문입니다.",
     "words": [
       {
         "g": "לְעוֹלָם"
@@ -2151,7 +2151,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:94",
-    "trans": "",
+    "trans": "나는 당신의 것이니 나를 구원하소서, 내가 당신의 교훈들을 찾았기 때문입니다.",
     "words": [
       {
         "g": "לְךָ־אֲנִי"
@@ -2173,7 +2173,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:95",
-    "trans": "",
+    "trans": "악인들이 나를 멸하려고 나를 기다렸으나, 나는 당신의 증거들을 깨닫겠습니다.",
     "words": [
       {
         "g": "לִי"
@@ -2198,7 +2198,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:96",
-    "trans": "",
+    "trans": "모든 완전함(티클라)에 끝이 있음을 내가 보았으나, 당신의 명령은 몹시 넓습니다.",
     "words": [
       {
         "g": "לְכָל"
@@ -2226,7 +2226,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:97",
-    "trans": "",
+    "trans": "(멤) 내가 당신의 가르침을 얼마나 사랑하는지요! 온종일 그것이 나의 읊조림(시하티)입니다.",
     "words": [
       {
         "g": "מָה־אָהַבְתִּי"
@@ -2248,7 +2248,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:98",
-    "trans": "",
+    "trans": "당신의 명령들이 나를 나의 원수들보다 지혜롭게 하니, 그것이 영원히 나와 함께 있기 때문입니다.",
     "words": [
       {
         "g": "מֵאֹיְבַי"
@@ -2273,7 +2273,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:99",
-    "trans": "",
+    "trans": "나의 모든 가르치는 자들보다 내가 통찰하니(히스칼티), 당신의 증거들이 나의 읊조림이기 때문입니다.",
     "words": [
       {
         "g": "מִכָּל־מְלַמְּדַי"
@@ -2298,7 +2298,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:100",
-    "trans": "",
+    "trans": "늙은 자들보다 내가 깨달으니, 당신의 교훈들을 내가 지켰기 때문입니다.",
     "words": [
       {
         "g": "מִזְּקֵנִים"
@@ -2320,7 +2320,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:101",
-    "trans": "",
+    "trans": "모든 악한 길(오라흐 라)에서 내가 나의 발을 막았으니, 당신의 말씀을 지키려는 것이었습니다.",
     "words": [
       {
         "g": "מִכָּל־אֹרַח"
@@ -2348,7 +2348,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:102",
-    "trans": "",
+    "trans": "당신의 판결들에서 내가 떠나지 않았으니, 당신께서 나를 가르치셨기(호레타니) 때문입니다.",
     "words": [
       {
         "g": "מִמִּשְׁפָּטֶיךָ"
@@ -2367,7 +2367,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:103",
-    "trans": "",
+    "trans": "당신의 말씀들이 나의 입천장에 얼마나 단지요! 나의 입에 꿀보다 (답니다).",
     "words": [
       {
         "g": "מַה־נִּמְלְצוּ"
@@ -2389,7 +2389,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:104",
-    "trans": "",
+    "trans": "당신의 교훈들로 내가 깨달으니, 그러므로 내가 모든 거짓의 길을 미워합니다.",
     "words": [
       {
         "g": "מִפִּקּוּדֶיךָ"
@@ -2414,7 +2414,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:105",
-    "trans": "",
+    "trans": "(눈) 당신의 말씀은 나의 발에 등불이요, 나의 길(네티바티)에 빛입니다.",
     "words": [
       {
         "g": "נֵר־לְרַגְלִי"
@@ -2433,7 +2433,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:106",
-    "trans": "",
+    "trans": "내가 맹세하였고 그것을 세웠으니(와아캼메마), 당신의 의의 판결들을 지키겠다는 것입니다.",
     "words": [
       {
         "g": "נִשְׁבַּעְתִּי"
@@ -2455,7 +2455,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:107",
-    "trans": "",
+    "trans": "내가 몹시 고난을 받았으니, 여호와여, 당신의 말씀대로 나를 살리소서.",
     "words": [
       {
         "g": "נַעֲנֵיתִי"
@@ -2477,7 +2477,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:108",
-    "trans": "",
+    "trans": "나의 입의 자원하는 제물들(니드보트 피)을 기쁘게 받으소서, 여호와여, 그리고 당신의 판결들을 나에게 가르치소서.",
     "words": [
       {
         "g": "נִדְבוֹת"
@@ -2502,7 +2502,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:109",
-    "trans": "",
+    "trans": "나의 영혼이 항상 나의 손바닥에 있으나, 당신의 가르침을 내가 잊지 않았습니다.",
     "words": [
       {
         "g": "נַפְשִׁי"
@@ -2527,7 +2527,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:110",
-    "trans": "",
+    "trans": "악인들이 나를 위하여 덫을 놓았으나, 당신의 교훈들에서 내가 헤매지 않았습니다.",
     "words": [
       {
         "g": "נָתְנוּ"
@@ -2555,7 +2555,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:111",
-    "trans": "",
+    "trans": "당신의 증거들을 내가 영원히 상속으로 받았으니, 그것들은 나의 마음의 기쁨이기 때문입니다.",
     "words": [
       {
         "g": "נָחַלְתִּי"
@@ -2580,7 +2580,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:112",
-    "trans": "",
+    "trans": "내가 나의 마음을 당신의 정한 법들을 행하도록 기울였으니, 영원히 끝까지입니다.",
     "words": [
       {
         "g": "נָטִיתִי"
@@ -2605,7 +2605,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:113",
-    "trans": "",
+    "trans": "(사메크) 두 마음 품은 자들(세아핌)을 내가 미워하고, 당신의 가르침을 내가 사랑합니다.",
     "words": [
       {
         "g": "סֵעֲפִים"
@@ -2624,7 +2624,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:114",
-    "trans": "",
+    "trans": "당신은 나의 숨는 곳(시트리)과 나의 방패이시니, 당신의 말씀을 내가 기다렸습니다.",
     "words": [
       {
         "g": "סִתְרִי"
@@ -2646,7 +2646,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:115",
-    "trans": "",
+    "trans": "악을 행하는 자들아, 나에게서 떠나라, 내가 나의 하나님의 명령들을 간직하리라.",
     "words": [
       {
         "g": "סוּרוּ־מִמֶּנִּי"
@@ -2668,7 +2668,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:116",
-    "trans": "",
+    "trans": "당신의 말씀대로 나를 붙드소서(삼메케니), 내가 살리이다. 그리고 나의 바람(시브리)에서 나를 부끄럽게 하지 마소서.",
     "words": [
       {
         "g": "סָמְכֵנִי"
@@ -2690,7 +2690,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:117",
-    "trans": "",
+    "trans": "나를 받드소서, 그러면 내가 구원받고, 당신의 정한 법들을 항상 바라보리이다(에쉬아).",
     "words": [
       {
         "g": "סְעָדֵנִי"
@@ -2712,7 +2712,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:118",
-    "trans": "",
+    "trans": "당신께서 당신의 정한 법들에서 헤매는 모든 자들을 내던지셨으니(살리타), 그들의 속임은 거짓이기 때문입니다.",
     "words": [
       {
         "g": "סָלִיתָ"
@@ -2734,7 +2734,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:119",
-    "trans": "",
+    "trans": "찌끼(시김)처럼 당신께서 땅의 모든 악인들을 치우셨으니, 그러므로 내가 당신의 증거들을 사랑합니다.",
     "words": [
       {
         "g": "סִגִים"
@@ -2759,7 +2759,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:120",
-    "trans": "",
+    "trans": "당신에 대한 두려움(파흐데카)으로 나의 살이 소름 끼쳤고(사마르), 당신의 판결들 때문에 내가 두려워하였습니다.",
     "words": [
       {
         "g": "סָמַר"
@@ -2781,7 +2781,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:121",
-    "trans": "",
+    "trans": "(아인) 내가 공의와 의를 행하였으니, 나를 압제하는 자들에게 나를 버려두지 마소서.",
     "words": [
       {
         "g": "עָשִׂיתִי"
@@ -2803,7 +2803,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:122",
-    "trans": "",
+    "trans": "당신의 종을 좋은 것을 위하여 보증하소서(아로브), 교만한 자들이 나를 압제하지 못하게 하소서.",
     "words": [
       {
         "g": "עֲרֹב"
@@ -2825,7 +2825,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:123",
-    "trans": "",
+    "trans": "나의 눈이 당신의 구원과 당신의 의의 말씀을 향하여 쇠하였습니다.",
     "words": [
       {
         "g": "עֵינַי"
@@ -2847,7 +2847,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:124",
-    "trans": "",
+    "trans": "당신의 인애대로 당신의 종과 함께 행하시고, 당신의 정한 법들을 나에게 가르치소서.",
     "words": [
       {
         "g": "עֲשֵׂה"
@@ -2869,7 +2869,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:125",
-    "trans": "",
+    "trans": "나는 당신의 종이니 나를 깨닫게 하소서, 내가 당신의 증거들을 알리이다.",
     "words": [
       {
         "g": "עַבְדְּךָ־אָנִי"
@@ -2888,7 +2888,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:126",
-    "trans": "",
+    "trans": "여호와께서 행하실 때입니다, 그들이 당신의 가르침을 깨뜨렸습니다(헤페루).",
     "words": [
       {
         "g": "עֵת"
@@ -2910,7 +2910,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:127",
-    "trans": "",
+    "trans": "그러므로 내가 당신의 명령들을 금보다, 순금(파즈)보다 사랑합니다.",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -2932,7 +2932,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:128",
-    "trans": "",
+    "trans": "그러므로 모든 교훈들을, 모든 것을 내가 곧다 하였고, 모든 거짓의 길을 내가 미워하였습니다.",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -2960,7 +2960,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:129",
-    "trans": "",
+    "trans": "(페) 당신의 증거들은 놀라우니(펠라오트), 그러므로 나의 영혼이 그것들을 간직합니다.",
     "words": [
       {
         "g": "פְּלָאוֹת"
@@ -2982,7 +2982,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:130",
-    "trans": "",
+    "trans": "당신의 말씀들의 열림(페타흐)이 빛을 비추니, 어리석은 자들(페타임)을 깨닫게 합니다.",
     "words": [
       {
         "g": "פֵּתַח"
@@ -3004,7 +3004,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:131",
-    "trans": "",
+    "trans": "나의 입을 내가 벌리고 헐떡였으니(와에쉬아파), 내가 당신의 명령들을 사모하였기 때문입니다.",
     "words": [
       {
         "g": "פִּי־פָעַרְתִּי"
@@ -3026,7 +3026,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:132",
-    "trans": "",
+    "trans": "나에게로 돌이키시고 나를 불쌍히 여기소서, 당신의 이름을 사랑하는 자들에게 하시는 판결대로.",
     "words": [
       {
         "g": "פְּנֵה־אֵלַי"
@@ -3048,7 +3048,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:133",
-    "trans": "",
+    "trans": "나의 걸음들을 당신의 말씀 안에 굳게 세우시고, 어떤 악(아웬)도 나를 다스리지 못하게 하소서.",
     "words": [
       {
         "g": "פְּעָמַי"
@@ -3070,7 +3070,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:134",
-    "trans": "",
+    "trans": "사람(아담)의 압제에서 나를 구속하소서(페데니), 그러면 내가 당신의 교훈들을 지키리이다.",
     "words": [
       {
         "g": "פְּדֵנִי"
@@ -3092,7 +3092,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:135",
-    "trans": "",
+    "trans": "당신의 얼굴을 당신의 종과 함께 비추시고, 당신의 정한 법들을 나에게 가르치소서.",
     "words": [
       {
         "g": "פָּנֶיךָ"
@@ -3114,7 +3114,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:136",
-    "trans": "",
+    "trans": "물의 시내들이 나의 눈에서 흘러내리니, 그들이 당신의 가르침을 지키지 않았기 때문입니다.",
     "words": [
       {
         "g": "פַּלְגֵי־מַיִם"
@@ -3139,7 +3139,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:137",
-    "trans": "",
+    "trans": "(차데) 당신은 의로우시니, 여호와여, 당신의 판결들은 곧습니다.",
     "words": [
       {
         "g": "צַדִּיק"
@@ -3161,7 +3161,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:138",
-    "trans": "",
+    "trans": "당신께서 의로 당신의 증거들을 명령하셨으니, 몹시 신실함(에무나)으로입니다.",
     "words": [
       {
         "g": "צִוִּיתָ"
@@ -3183,7 +3183,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:139",
-    "trans": "",
+    "trans": "나의 열심(킨아티)이 나를 끝냈으니(침메타트니), 나의 대적들이 당신의 말씀들을 잊었기 때문입니다.",
     "words": [
       {
         "g": "צִמְּתַתְנִי"
@@ -3205,7 +3205,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:140",
-    "trans": "",
+    "trans": "당신의 말씀은 몹시 정련되었으니(체루파), 당신의 종이 그것을 사랑합니다.",
     "words": [
       {
         "g": "צְרוּפָה"
@@ -3227,7 +3227,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:141",
-    "trans": "",
+    "trans": "나는 작고 멸시를 받으나, 당신의 교훈들을 내가 잊지 않았습니다.",
     "words": [
       {
         "g": "צָעִיר"
@@ -3252,7 +3252,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:142",
-    "trans": "",
+    "trans": "당신의 의는 영원한 의요, 당신의 가르침은 진실입니다.",
     "words": [
       {
         "g": "צִדְקָתְךָ"
@@ -3274,7 +3274,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:143",
-    "trans": "",
+    "trans": "고난과 괴로움(마초크)이 나를 찾아냈으나, 당신의 명령들은 나의 즐거움입니다.",
     "words": [
       {
         "g": "צַר־וּמָצוֹק"
@@ -3293,7 +3293,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:144",
-    "trans": "",
+    "trans": "당신의 증거들의 의는 영원하니, 나를 깨닫게 하소서, 내가 살리이다.",
     "words": [
       {
         "g": "צֶדֶק"
@@ -3315,7 +3315,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:145",
-    "trans": "",
+    "trans": "(코프) 내가 온 마음으로 불렀으니, 나에게 대답하소서, 여호와여, 당신의 정한 법들을 내가 간직하리이다.",
     "words": [
       {
         "g": "קָרָאתִי"
@@ -3340,7 +3340,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:146",
-    "trans": "",
+    "trans": "내가 당신을 불렀으니 나를 구원하소서, 그러면 내가 당신의 증거들을 지키리이다.",
     "words": [
       {
         "g": "קְרָאתִיךָ"
@@ -3359,7 +3359,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:147",
-    "trans": "",
+    "trans": "내가 새벽(네셰프)보다 먼저 와서 부르짖었고, 당신의 말씀을 내가 기다렸습니다.",
     "words": [
       {
         "g": "קִדַּמְתִּי"
@@ -3381,7 +3381,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:148",
-    "trans": "",
+    "trans": "나의 눈이 밤의 파수들(아쉬무로트)보다 먼저 (깨었으니), 당신의 말씀을 읊조리려는 것입니다.",
     "words": [
       {
         "g": "קִדְּמוּ"
@@ -3403,7 +3403,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:149",
-    "trans": "",
+    "trans": "당신의 인애대로 나의 소리를 들으소서, 여호와여, 당신의 판결대로 나를 살리소서.",
     "words": [
       {
         "g": "קוֹלִי"
@@ -3428,7 +3428,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:150",
-    "trans": "",
+    "trans": "계략(짐마)을 쫓는 자들이 가까이 왔으니, 그들은 당신의 가르침에서 멀어졌습니다.",
     "words": [
       {
         "g": "קָרְבוּ"
@@ -3450,7 +3450,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:151",
-    "trans": "",
+    "trans": "당신은 가까우시니, 여호와여, 당신의 모든 명령들은 진실입니다.",
     "words": [
       {
         "g": "קָרוֹב"
@@ -3472,7 +3472,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:152",
-    "trans": "",
+    "trans": "옛날부터(케뎀) 내가 당신의 증거들로 알았으니, 당신께서 그것들을 영원히 세우셨습니다.",
     "words": [
       {
         "g": "קֶדֶם"
@@ -3497,7 +3497,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:153",
-    "trans": "",
+    "trans": "(레쉬) 나의 고난을 보시고 나를 구하소서, 내가 당신의 가르침을 잊지 않았기 때문입니다.",
     "words": [
       {
         "g": "רְאֵה־עָנְיִי"
@@ -3519,7 +3519,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:154",
-    "trans": "",
+    "trans": "나의 소송을 다투시고 나를 구속하소서(우게알레니), 당신의 말씀대로 나를 살리소서.",
     "words": [
       {
         "g": "רִיבָה"
@@ -3541,7 +3541,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:155",
-    "trans": "",
+    "trans": "구원이 악인들에게서 머니, 그들이 당신의 정한 법들을 찾지 않았기 때문입니다.",
     "words": [
       {
         "g": "רָחוֹק"
@@ -3566,7 +3566,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:156",
-    "trans": "",
+    "trans": "당신의 긍휼들이 많으니, 여호와여, 당신의 판결들대로 나를 살리소서.",
     "words": [
       {
         "g": "רַחֲמֶיךָ"
@@ -3588,7 +3588,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:157",
-    "trans": "",
+    "trans": "나를 쫓는 자들과 나의 대적들이 많으나, 당신의 증거들에서 내가 기울지 않았습니다.",
     "words": [
       {
         "g": "רַבִּים"
@@ -3613,7 +3613,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:158",
-    "trans": "",
+    "trans": "내가 배신하는 자들(보그딤)을 보고 몹시 싫어하였으니(와에트코타타), 그들이 당신의 말씀을 지키지 않았기 때문입니다.",
     "words": [
       {
         "g": "רָאִיתִי"
@@ -3641,7 +3641,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:159",
-    "trans": "",
+    "trans": "보소서, 내가 당신의 교훈들을 사랑하였으니, 여호와여, 당신의 인애대로 나를 살리소서.",
     "words": [
       {
         "g": "רְאֵה"
@@ -3666,7 +3666,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:160",
-    "trans": "",
+    "trans": "당신의 말씀의 머리(로쉬, 곧 총합)는 진실이요, 당신의 모든 의의 판결은 영원합니다.",
     "words": [
       {
         "g": "רֹאשׁ־דְּבָרְךָ"
@@ -3688,7 +3688,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:161",
-    "trans": "",
+    "trans": "(쉰) 지휘관들이 까닭 없이 나를 쫓았으나, 당신의 말씀들 때문에 나의 마음이 떨었습니다.",
     "words": [
       {
         "g": "שָׂרִים"
@@ -3713,7 +3713,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:162",
-    "trans": "",
+    "trans": "내가 당신의 말씀 위에서 기뻐하니, 많은 노략물을 찾는 자와 같습니다.",
     "words": [
       {
         "g": "שָׂשׂ"
@@ -3738,7 +3738,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:163",
-    "trans": "",
+    "trans": "거짓을 내가 미워하고 싫어하나(아타에바), 당신의 가르침을 내가 사랑합니다.",
     "words": [
       {
         "g": "שֶׁקֶר"
@@ -3760,7 +3760,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:164",
-    "trans": "",
+    "trans": "하루에 일곱 번 내가 당신을 찬양하니, 당신의 의의 판결들 때문입니다.",
     "words": [
       {
         "g": "שֶׁבַע"
@@ -3785,7 +3785,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:165",
-    "trans": "",
+    "trans": "당신의 가르침을 사랑하는 자들에게 큰 평화(샬롬 라브)가 있으니, 그들에게 걸려 넘어질 것(미크숄)이 없습니다.",
     "words": [
       {
         "g": "שָׁלוֹם"
@@ -3810,7 +3810,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:166",
-    "trans": "",
+    "trans": "내가 당신의 구원을 바랐으니(시바르티), 여호와여, 당신의 명령들을 내가 행하였습니다.",
     "words": [
       {
         "g": "שִׂבַּרְתִּי"
@@ -3832,7 +3832,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:167",
-    "trans": "",
+    "trans": "나의 영혼이 당신의 증거들을 지켰으니, 내가 그것들을 몹시 사랑합니다.",
     "words": [
       {
         "g": "שָׁמְרָה"
@@ -3854,7 +3854,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:168",
-    "trans": "",
+    "trans": "내가 당신의 교훈들과 당신의 증거들을 지켰으니, 나의 모든 길들이 당신 앞에 있기 때문입니다.",
     "words": [
       {
         "g": "שָׁמַרְתִּי"
@@ -3879,7 +3879,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:169",
-    "trans": "",
+    "trans": "(타우) 나의 부르짖음(린나티)이 당신 앞에 가까이 오게 하소서, 여호와여, 당신의 말씀대로 나를 깨닫게 하소서.",
     "words": [
       {
         "g": "תִּקְרַב"
@@ -3904,7 +3904,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:170",
-    "trans": "",
+    "trans": "나의 간구가 당신 앞에 들어가게 하소서, 당신의 말씀대로 나를 건지소서.",
     "words": [
       {
         "g": "תָּבוֹא"
@@ -3926,7 +3926,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:171",
-    "trans": "",
+    "trans": "나의 입술이 찬양을 쏟아 내리니(타바나), 당신께서 당신의 정한 법들을 나에게 가르치실 것이기 때문입니다.",
     "words": [
       {
         "g": "תַּבַּעְנָה"
@@ -3951,7 +3951,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:172",
-    "trans": "",
+    "trans": "나의 혀가 당신의 말씀을 노래하리니(타안), 당신의 모든 명령들은 의이기 때문입니다.",
     "words": [
       {
         "g": "תַּעַן"
@@ -3976,7 +3976,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:173",
-    "trans": "",
+    "trans": "당신의 손이 나를 돕게 하소서, 내가 당신의 교훈들을 택하였기 때문입니다.",
     "words": [
       {
         "g": "תְּהִי־יָדְךָ"
@@ -3998,7 +3998,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:174",
-    "trans": "",
+    "trans": "내가 당신의 구원을 사모하였으니, 여호와여, 당신의 가르침이 나의 즐거움입니다.",
     "words": [
       {
         "g": "תָּאַבְתִּי"
@@ -4020,7 +4020,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:175",
-    "trans": "",
+    "trans": "나의 영혼이 살아서 당신을 찬양하게 하시고, 당신의 판결들이 나를 돕게 하소서.",
     "words": [
       {
         "g": "תְּחִי־נַפְשִׁי"
@@ -4039,7 +4039,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms119'] = [
   },
   {
     "ref": "시편 119:176",
-    "trans": "",
+    "trans": "내가 잃어버린 양처럼 헤매었으니, 당신의 종을 찾으소서, 내가 당신의 명령들을 잊지 않았기 때문입니다.",
     "words": [
       {
         "g": "תָּעִיתִי"

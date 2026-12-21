@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   {
     "ref": "시편 109:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래. 나의 찬양의 하나님이여, 잠잠하지 마소서(알 테헤라쉬).",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:2",
-    "trans": "",
+    "trans": "악인의 입과 속임의 입이 나를 향하여 열렸으니, 그들이 거짓의 혀로 나와 함께 말하였기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:3",
-    "trans": "",
+    "trans": "그리고 미움의 말들이 나를 둘렀으니, 그들이 까닭 없이 나와 싸웠습니다.",
     "words": [
       {
         "g": "וְדִבְרֵי"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:4",
-    "trans": "",
+    "trans": "나의 사랑 대신 그들이 나를 대적하나(이스트누니), 나는 기도입니다(와아니 테필라).",
     "words": [
       {
         "g": "תַּחַת־אַהֲבָתִי"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:5",
-    "trans": "",
+    "trans": "그리고 그들이 좋은 것 대신 악을, 나의 사랑 대신 미움을 내 위에 두었습니다.",
     "words": [
       {
         "g": "וַיָּשִׂימוּ"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:6",
-    "trans": "",
+    "trans": "그 위에 악인을 세우시고, 고발자(사탄)가 그의 오른쪽에 서게 하소서.",
     "words": [
       {
         "g": "הַפְקֵד"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:7",
-    "trans": "",
+    "trans": "그가 재판을 받을 때에 그가 악한 자로 나오게 하시고, 그의 기도가 죄가 되게 하소서.",
     "words": [
       {
         "g": "בְּהִשָּׁפְטוֹ"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:8",
-    "trans": "",
+    "trans": "그의 날들이 적게 되고, 그의 직분(페쿳다토)을 다른 자가 취하게 하소서.",
     "words": [
       {
         "g": "יִהְיוּ־יָמָיו"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:9",
-    "trans": "",
+    "trans": "그의 아들들이 고아가 되고, 그의 아내가 과부가 되게 하소서.",
     "words": [
       {
         "g": "יִהְיוּ־בָנָיו"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:10",
-    "trans": "",
+    "trans": "그리고 그의 아들들이 떠돌고 떠돌며 구걸하고(웨쉬엘루), 그들의 폐허들에서 (빵을) 찾게 하소서.",
     "words": [
       {
         "g": "וְנוֹעַ"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:11",
-    "trans": "",
+    "trans": "빚 주는 자(노쉐)가 그에게 있는 모든 것을 덫으로 잡고(예낙케쉬), 낯선 자들이 그의 수고를 약탈하게 하소서.",
     "words": [
       {
         "g": "יְנַקֵּשׁ"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:12",
-    "trans": "",
+    "trans": "그에게 인애를 이어 줄 자가 없게 하시고, 그의 고아들을 불쌍히 여길 자가 없게 하소서.",
     "words": [
       {
         "g": "אַל־יְהִי־לוֹ"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:13",
-    "trans": "",
+    "trans": "그의 나중(아하리토)이 끊어지게 되고, 다음 세대에 그들의 이름이 지워지게 하소서.",
     "words": [
       {
         "g": "יְהִי־אַחֲרִיתוֹ"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:14",
-    "trans": "",
+    "trans": "그의 조상들의 죄악이 여호와께 기억되고, 그의 어머니의 죄가 지워지지 않게 하소서.",
     "words": [
       {
         "g": "יִזָּכֵר"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:15",
-    "trans": "",
+    "trans": "그것들이 항상 여호와 앞에 있어, 그가 땅에서 그들의 기억을 끊으시게 하소서,",
     "words": [
       {
         "g": "יִהְיוּ"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:16",
-    "trans": "",
+    "trans": "그가 인애를 행하기를 기억하지 않고, 고난받고 궁핍한 사람과 마음이 상한 자(니크에 레바브)를 쫓아 죽이려 하였기 때문입니다.",
     "words": [
       {
         "g": "יַעַן"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:17",
-    "trans": "",
+    "trans": "그리고 그가 저주를 사랑하였으니 그것이 그에게 오게 하시고, 축복을 기뻐하지 않았으니 그것이 그에게서 멀어지게 하소서.",
     "words": [
       {
         "g": "וַיֶּאֱהַב"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:18",
-    "trans": "",
+    "trans": "그리고 그가 저주를 그의 옷처럼 입었으니, 그것이 물처럼 그의 속에, 기름처럼 그의 뼈들 속에 들어가게 하소서.",
     "words": [
       {
         "g": "וַיִּלְבַּשׁ"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:19",
-    "trans": "",
+    "trans": "그것이 그에게 그가 두르는 옷 같고, 그가 항상 띠는 띠 같게 하소서.",
     "words": [
       {
         "g": "תְּהִי־לוֹ"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:20",
-    "trans": "",
+    "trans": "이것이 여호와에게서 나를 대적하는 자들의 삯(페울라트), 나의 영혼에 대하여 악을 말하는 자들의 (삯이게) 하소서.",
     "words": [
       {
         "g": "זֹאת"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:21",
-    "trans": "",
+    "trans": "그러나 당신, 여호와 주(아도나이)여, 당신의 이름 때문에 나와 함께 행하소서. 당신의 인애가 좋으니 나를 건지소서.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -573,7 +573,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:22",
-    "trans": "",
+    "trans": "나는 고난받고 궁핍하며, 나의 마음이 내 속에서 찔렸기(할랄) 때문입니다.",
     "words": [
       {
         "g": "כִּי־עָנִי"
@@ -598,7 +598,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:23",
-    "trans": "",
+    "trans": "기울어 가는 그림자처럼 내가 가고, 메뚜기처럼 내가 털려 나갔습니다(닌아르티).",
     "words": [
       {
         "g": "כְּצֵל־כִּנְטוֹתוֹ"
@@ -617,7 +617,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:24",
-    "trans": "",
+    "trans": "나의 무릎들이 금식으로 비틀거리고, 나의 살이 기름이 빠져 여위었습니다(카하쉬).",
     "words": [
       {
         "g": "בִּרְכַּי"
@@ -642,7 +642,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:25",
-    "trans": "",
+    "trans": "그리고 나는 그들에게 모욕거리가 되었으니, 그들이 나를 보고 그들의 머리를 흔듭니다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -670,7 +670,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:26",
-    "trans": "",
+    "trans": "나를 도우소서, 여호와 나의 하나님이여. 당신의 인애대로 나를 구원하소서.",
     "words": [
       {
         "g": "עָזְרֵנִי"
@@ -692,7 +692,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:27",
-    "trans": "",
+    "trans": "그리하여 이것이 당신의 손이요, 당신, 여호와여, 당신께서 그것을 행하셨음을 그들이 알게 하소서.",
     "words": [
       {
         "g": "וְיֵדְעוּ"
@@ -717,7 +717,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:28",
-    "trans": "",
+    "trans": "그들은 저주하여도 당신은 축복하소서. 그들이 일어났으나 부끄러워하고, 당신의 종은 기뻐하게 하소서.",
     "words": [
       {
         "g": "יְקַלְלוּ־הֵמָּה"
@@ -745,7 +745,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:29",
-    "trans": "",
+    "trans": "나를 대적하는 자들이 욕을 입고, 그들의 수치를 겉옷처럼 두르게 하소서.",
     "words": [
       {
         "g": "יִלְבְּשׁוּ"
@@ -770,7 +770,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:30",
-    "trans": "",
+    "trans": "내가 나의 입으로 여호와를 크게 찬양하고, 많은 자들 가운데서 그를 찬양하리라,",
     "words": [
       {
         "g": "אוֹדֶה"
@@ -798,7 +798,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms109'] = [
   },
   {
     "ref": "시편 109:31",
-    "trans": "",
+    "trans": "그가 궁핍한 자의 오른쪽에 서시니, 그의 영혼을 재판하는 자들(쇼프테 나프쇼)에게서 구원하시려는 것이다.",
     "words": [
       {
         "g": "כִּי־יַעֲמֹד"

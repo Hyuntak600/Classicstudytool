@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   {
     "ref": "시편 141:1",
-    "trans": "",
+    "trans": "다윗의 노래. 여호와여, 내가 당신을 불렀으니 나에게로 서두르소서. 내가 당신께 부를 때에 나의 소리에 귀 기울이소서.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   },
   {
     "ref": "시편 141:2",
-    "trans": "",
+    "trans": "나의 기도가 당신 앞에 향(케토레트)으로, 나의 손바닥들을 드는 것이 저녁의 예물(민하트 아레브)로 세워지게 하소서.",
     "words": [
       {
         "g": "תִּכּוֹן"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   },
   {
     "ref": "시편 141:3",
-    "trans": "",
+    "trans": "여호와여, 나의 입에 파수(쇼므라)를 두시고, 나의 입술의 문을 지키소서(니츠라).",
     "words": [
       {
         "g": "שִׁיתָה"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   },
   {
     "ref": "시편 141:4",
-    "trans": "",
+    "trans": "나의 마음이 악한 일(다바르 라)로 기울지 않게 하소서, 악(아웬)을 행하는 사람들과 함께 악하게 행위들을 행하도록. 그리고 내가 그들의 맛있는 것들(만암메헴)을 먹지 않게 하소서.",
     "words": [
       {
         "g": "אַל־תַּט־לִבִּי"
@@ -130,7 +130,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   },
   {
     "ref": "시편 141:5",
-    "trans": "",
+    "trans": "의인이 나를 치게 하소서, 그것은 인애(헤세드)입니다. 그리고 그가 나를 책망하게 하소서, 그것은 머리의 기름이니, 나의 머리가 그것을 거절하지 않으리이다. 아직도 나의 기도는 그들의 악들에 맞서 있기 때문입니다.",
     "words": [
       {
         "g": "יֶהֶלְמֵנִי־צַדִּיק"
@@ -167,7 +167,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   },
   {
     "ref": "시편 141:6",
-    "trans": "",
+    "trans": "그들의 재판관들이 바위의 손들(옆)에 내던져졌으니, 그들이 나의 말들을 들으리니, 그것들이 달기(나에무) 때문입니다.",
     "words": [
       {
         "g": "נִשְׁמְטוּ"
@@ -195,7 +195,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   },
   {
     "ref": "시편 141:7",
-    "trans": "",
+    "trans": "땅에서 갈고 쪼개는 것처럼, 우리의 뼈들이 스올의 입에 흩어졌습니다.",
     "words": [
       {
         "g": "כְּמוֹ"
@@ -226,7 +226,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   },
   {
     "ref": "시편 141:8",
-    "trans": "",
+    "trans": "그러나 당신을 향하여, 여호와 주여, 나의 눈이 있으니, 당신에게 내가 피하였습니다. 나의 영혼을 쏟아 버리지(테아르) 마소서.",
     "words": [
       {
         "g": "כִּי"
@@ -260,7 +260,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   },
   {
     "ref": "시편 141:9",
-    "trans": "",
+    "trans": "그들이 나를 위하여 놓은 덫의 손(파흐 야케슈)과 악을 행하는 자들의 올무들에서 나를 지키소서.",
     "words": [
       {
         "g": "שָׁמְרֵנִי"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms141'] = [
   },
   {
     "ref": "시편 141:10",
-    "trans": "",
+    "trans": "악인들이 그들의 그물들에 함께 빠지게 하시고, 나는 지나가게 하소서.",
     "words": [
       {
         "g": "יִפְּלוּ"

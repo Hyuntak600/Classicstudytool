@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms127'] = [
   {
     "ref": "시편 127:1",
-    "trans": "",
+    "trans": "올라감의 노래, 솔로몬의 것. 만일 여호와께서 집을 세우지 않으시면, 그것을 세우는 자들이 그 안에서 헛되이(샤웨) 수고한다. 만일 여호와께서 성읍을 지키지 않으시면, 지키는 자가 헛되이 깨어 있다.",
     "words": [
       {
         "g": "שִׁיר"
@@ -55,7 +55,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms127'] = [
   },
   {
     "ref": "시편 127:2",
-    "trans": "",
+    "trans": "너희가 일찍 일어나고 늦게 앉으며, 수고의 빵을 먹는 것이 너희에게 헛되다. 그렇게 그가 그의 사랑하시는 자(예디도)에게 잠을 주신다.",
     "words": [
       {
         "g": "שָׁוְא"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms127'] = [
   },
   {
     "ref": "시편 127:3",
-    "trans": "",
+    "trans": "보라, 아들들은 여호와의 상속이요, 배의 열매는 삯(사카르)이다.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -126,7 +126,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms127'] = [
   },
   {
     "ref": "시편 127:4",
-    "trans": "",
+    "trans": "용사의 손에 있는 화살들처럼, 그렇게 젊을 때의 아들들이 (있다).",
     "words": [
       {
         "g": "כְּחִצִּים"
@@ -148,7 +148,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms127'] = [
   },
   {
     "ref": "시편 127:5",
-    "trans": "",
+    "trans": "복되도다 그것들로 그의 화살통을 채운 사내(게베르)는. 그들이 성문에서 원수들과 말할 때에 부끄러워하지 않으리라.",
     "words": [
       {
         "g": "אַשְׁרֵי"

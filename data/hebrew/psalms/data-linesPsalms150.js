@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms150'] = [
   {
     "ref": "시편 150:1",
-    "trans": "",
+    "trans": "할렐루야. 그의 성소에서 하나님(엘)을 찬양하라. 그의 힘의 궁창(레키아 웃조)에서 그를 찬양하라.",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms150'] = [
   },
   {
     "ref": "시편 150:2",
-    "trans": "",
+    "trans": "그의 용맹들(게부로타우)로 그를 찬양하라. 그의 크심의 많음대로 그를 찬양하라.",
     "words": [
       {
         "g": "הַלְלוּהוּ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms150'] = [
   },
   {
     "ref": "시편 150:3",
-    "trans": "",
+    "trans": "뿔나팔(쇼파르)의 소리로 그를 찬양하라. 비파와 수금으로 그를 찬양하라.",
     "words": [
       {
         "g": "הַלְלוּהוּ"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms150'] = [
   },
   {
     "ref": "시편 150:4",
-    "trans": "",
+    "trans": "소고와 춤으로 그를 찬양하라. 현악기들(민님)과 피리(우가브)로 그를 찬양하라.",
     "words": [
       {
         "g": "הַלְלוּהוּ"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms150'] = [
   },
   {
     "ref": "시편 150:5",
-    "trans": "",
+    "trans": "들리는 소리의 제금들(칠츨레 샤마)로 그를 찬양하라. 환호의 제금들(칠츨레 테루아)로 그를 찬양하라.",
     "words": [
       {
         "g": "הַלְלוּהוּ"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms150'] = [
   },
   {
     "ref": "시편 150:6",
-    "trans": "",
+    "trans": "숨 쉬는 모든 것(콜 한네샤마)이 야(야흐)를 찬양하라. 할렐루야.",
     "words": [
       {
         "g": "כֹּל"

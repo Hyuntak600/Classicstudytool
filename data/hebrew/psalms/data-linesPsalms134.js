@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms134'] = [
   {
     "ref": "시편 134:1",
-    "trans": "",
+    "trans": "올라감의 노래. 보라, 여호와를 송축하라, 여호와의 모든 종들아, 밤에 여호와의 집에 서 있는 자들아.",
     "words": [
       {
         "g": "שִׁיר"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms134'] = [
   },
   {
     "ref": "시편 134:2",
-    "trans": "",
+    "trans": "성소를 향하여 너희의 손을 들고, 여호와를 송축하라.",
     "words": [
       {
         "g": "שְׂאוּ־יְדֵכֶם"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms134'] = [
   },
   {
     "ref": "시편 134:3",
-    "trans": "",
+    "trans": "여호와께서 시온에서 너를 축복하시기를, 하늘과 땅을 만드신 이가.",
     "words": [
       {
         "g": "יְבָרֶכְךָ"

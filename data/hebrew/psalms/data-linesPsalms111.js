@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   {
     "ref": "시편 111:1",
-    "trans": "",
+    "trans": "할렐루야. 내가 온 마음으로 여호와를 찬양하리니, 곧은 자들의 은밀한 모임(소드)과 회중(에다) 가운데서이다.",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   },
   {
     "ref": "시편 111:2",
-    "trans": "",
+    "trans": "여호와의 일들은 크니, 그것들을 기뻐하는 모든 자들에게 탐구될 만하다(데루쉼).",
     "words": [
       {
         "g": "גְּדֹלִים"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   },
   {
     "ref": "시편 111:3",
-    "trans": "",
+    "trans": "존귀와 위엄(호드 웨하다르)이 그의 일(포올로)이요, 그의 의는 영원히 서 있다.",
     "words": [
       {
         "g": "הוֹד־וְהָדָר"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   },
   {
     "ref": "시편 111:4",
-    "trans": "",
+    "trans": "그가 그의 놀라운 일들에 대한 기억(제케르)을 만드셨으니, 여호와는 은혜로우시고 긍휼이 많으시다.",
     "words": [
       {
         "g": "זֵכֶר"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   },
   {
     "ref": "시편 111:5",
-    "trans": "",
+    "trans": "그가 그를 경외하는 자들에게 먹이(테레프)를 주셨으니, 영원히 그의 언약을 기억하시리라.",
     "words": [
       {
         "g": "טֶרֶף"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   },
   {
     "ref": "시편 111:6",
-    "trans": "",
+    "trans": "그의 일들의 힘을 그가 그의 백성에게 알리셨으니, 그들에게 민족들의 상속을 주시려는 것이었다.",
     "words": [
       {
         "g": "כֹּחַ"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   },
   {
     "ref": "시편 111:7",
-    "trans": "",
+    "trans": "그의 손들의 일들은 진실과 공의이며, 그의 모든 교훈들(픽쿠다우)은 확실하다(네에마님).",
     "words": [
       {
         "g": "מַעֲשֵׂי"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   },
   {
     "ref": "시편 111:8",
-    "trans": "",
+    "trans": "영원히 영원히 굳게 세워졌으니(세무킴), 진실과 곧음으로 만들어졌다.",
     "words": [
       {
         "g": "סְמוּכִים"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   },
   {
     "ref": "시편 111:9",
-    "trans": "",
+    "trans": "그가 그의 백성에게 구속(페두트)을 보내셨고, 영원히 그의 언약을 명령하셨으니, 그의 이름은 거룩하고 두렵다.",
     "words": [
       {
         "g": "פְּדוּת"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms111'] = [
   },
   {
     "ref": "시편 111:10",
-    "trans": "",
+    "trans": "지혜의 시작(레쉬트 호크마)은 여호와를 경외하는 것이니, 그것들을 행하는 모든 자들에게 좋은 통찰(세켈 토브)이 있다. 그의 찬양은 영원히 서 있다.",
     "words": [
       {
         "g": "רֵאשִׁית"
