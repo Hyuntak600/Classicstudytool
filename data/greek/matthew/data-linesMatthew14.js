@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   {
     "ref": "마태복음 14:1",
-    "trans": "",
+    "trans": "그 때에 분봉왕(테트라아르케스) 헤롯이 예수의 소문을 듣고",
     "words": [
       {
         "g": "Ἐν"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:2",
-    "trans": "",
+    "trans": "그의 신하들(파이데스)에게 말하였다. \"이는 세례 요한이다. 그가 죽은 자들 가운데서 일으켜졌으니, 이 때문에 권능들이 그 안에서 역사한다(에네르구신).\"",
     "words": [
       {
         "g": "καὶ"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:3",
-    "trans": "",
+    "trans": "이는 헤롯이 그의 형제 빌립의 아내 헤로디아 때문에 요한을 잡아 결박하여 옥에 가두었기 때문이다",
     "words": [
       {
         "g": "Ὁ"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:4",
-    "trans": "",
+    "trans": "이는 요한이 그에게 \"당신이 그녀를 차지하는 것은 합당하지 않다\" 하고 말하였기 때문이다",
     "words": [
       {
         "g": "ἔλεγεν"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:5",
-    "trans": "",
+    "trans": "그리고 그가 그를 죽이고자 하였으나 무리를 두려워하였으니, 이는 그들이 그를 선지자로 여겼기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:6",
-    "trans": "",
+    "trans": "그러나 헤롯의 생일(게네시아)이 되었을 때에 헤로디아의 딸이 (사람들) 가운데서 춤을 추어 헤롯을 기쁘게 하였다",
     "words": [
       {
         "g": "Γενεσίοις"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:7",
-    "trans": "",
+    "trans": "그러므로 그가 맹세로 그녀가 무엇을 구하든지 주겠다고 약속하였다",
     "words": [
       {
         "g": "ὅθεν"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:8",
-    "trans": "",
+    "trans": "그리고 그녀가 그녀의 어머니에게 떠밀려(프로비바스테이사) 말하였다. \"세례 요한의 머리를 쟁반(피낙스)에 담아 여기서 나에게 주소서.\"",
     "words": [
       {
         "g": "Ἡ"
@@ -420,7 +420,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:9",
-    "trans": "",
+    "trans": "그리고 왕이 근심하였으나(뤼페테이스) 맹세들과 함께 (식탁에) 앉은 자들 때문에 주라고 명하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -463,7 +463,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:10",
-    "trans": "",
+    "trans": "그리고 사람을 보내어 옥에서 요한의 목을 베었다(아페케팔리센)",
     "words": [
       {
         "g": "καὶ"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:11",
-    "trans": "",
+    "trans": "그리고 그의 머리가 쟁반에 담겨 와서 소녀에게 주어지니, 그녀가 그것을 그녀의 어머니에게 가져갔다",
     "words": [
       {
         "g": "Καὶ"
@@ -549,7 +549,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:12",
-    "trans": "",
+    "trans": "그리고 그의 제자들이 나아와 시체(프토마)를 가져다가 그를 장사하고, 가서 예수께 알렸다",
     "words": [
       {
         "g": "καὶ"
@@ -604,7 +604,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:13",
-    "trans": "",
+    "trans": "그리고 예수께서 들으시고 거기서 배를 타고 따로 빈들(에레모스 토포스)로 물러가셨다. 그리고 무리들이 듣고 성읍들에서 걸어서(페제) 그를 따라갔다",
     "words": [
       {
         "g": "Ἀκούσας"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:14",
-    "trans": "",
+    "trans": "그리고 그가 나와서 큰 무리를 보시고 그들을 불쌍히 여기셔서 그들 가운데 아픈 자들(아르로스토이)을 고치셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -729,7 +729,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:15",
-    "trans": "",
+    "trans": "그리고 저녁이 되었을 때에 제자들이 그에게 나아와 말하였다. \"이곳은 빈들이요 시간도 이미 지났으니, 무리들을 보내어 마을들에 가서 그들이 스스로 먹을 것을 사게 하소서.\"",
     "words": [
       {
         "g": "Ὀψίας"
@@ -820,7 +820,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:16",
-    "trans": "",
+    "trans": "그러나 예수께서 그들에게 말씀하셨다. \"그들이 갈 필요가 없다. 너희가 그들에게 먹을 것을 주라.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:17",
-    "trans": "",
+    "trans": "그리고 그들이 그에게 말하였다. \"우리가 여기 떡 다섯 개와 물고기 두 마리밖에 가진 것이 없습니다.\"",
     "words": [
       {
         "g": "Οἱ"
@@ -915,7 +915,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:18",
-    "trans": "",
+    "trans": "그리고 그가 말씀하셨다. \"그것들을 여기 나에게 가져오라.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -943,7 +943,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:19",
-    "trans": "",
+    "trans": "그리고 그가 무리들에게 풀 위에 앉으라고 명하시고, 떡 다섯 개와 물고기 두 마리를 가지사 하늘을 우러러보시고 축복하시고(율로게센) 떡을 떼어 제자들에게 주시니, 제자들이 무리들에게 (주었다)",
     "words": [
       {
         "g": "καὶ"
@@ -1049,7 +1049,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:20",
-    "trans": "",
+    "trans": "그리고 모두가 먹고 배불렀다. 그리고 그들이 남은 조각들(클라스마타)을 열두 바구니(코피노이)에 가득 거두었다",
     "words": [
       {
         "g": "Καὶ"
@@ -1098,7 +1098,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:21",
-    "trans": "",
+    "trans": "그리고 먹은 자들은 여자들과 아이들 외에 남자가 약 오천 명이었다",
     "words": [
       {
         "g": "οἱ"
@@ -1138,7 +1138,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:22",
-    "trans": "",
+    "trans": "그리고 곧 그가 제자들을 재촉하여(에낭카센) 배에 오르게 하시고, 그가 무리들을 보내시는 동안에 그보다 앞서 건너편으로 가게 하셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -1205,7 +1205,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:23",
-    "trans": "",
+    "trans": "그리고 그가 무리들을 보내신 후에 기도하시려고 따로 산에 올라가셨다. 그리고 저녁이 되었을 때에 그가 거기 홀로 계셨다",
     "words": [
       {
         "g": "καὶ"
@@ -1263,7 +1263,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:24",
-    "trans": "",
+    "trans": "그리고 배는 이미 땅에서 여러 스타디온(스타디오이) 떨어져 물결들에 시달리고(바사니조메논) 있었으니, 이는 바람이 거슬러 불었기 때문이다",
     "words": [
       {
         "g": "τὸ"
@@ -1327,7 +1327,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:25",
-    "trans": "",
+    "trans": "그리고 밤 사경(테타르테 퓔라케)에 그가 바다 위로 걸어서 그들에게 오셨다",
     "words": [
       {
         "g": "Τετάρτῃ"
@@ -1370,7 +1370,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:26",
-    "trans": "",
+    "trans": "그러나 제자들이 그가 바다 위로 걸으시는 것을 보고 소동하여 \"유령(판타스마)이다\" 하며 무서워서 소리 질렀다",
     "words": [
       {
         "g": "οἱ"
@@ -1434,7 +1434,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:27",
-    "trans": "",
+    "trans": "그러나 예수께서 곧 그들에게 말씀하여 이르셨다. \"안심하라. 나다(에고 에이미). 두려워하지 말라.\"",
     "words": [
       {
         "g": "Εὐθὺς"
@@ -1477,7 +1477,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:28",
-    "trans": "",
+    "trans": "그리고 베드로가 그에게 대답하여 말하였다. \"주여, 만일 당신이시거든 나를 명하여 물 위로 당신께 오라 하소서.\"",
     "words": [
       {
         "g": "Ἀποκριθεὶς"
@@ -1538,7 +1538,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:29",
-    "trans": "",
+    "trans": "그리고 그가 말씀하셨다. \"오라.\" 그리고 베드로가 배에서 내려 물 위로 걸어서 예수께로 갔다",
     "words": [
       {
         "g": "Ὁ"
@@ -1605,7 +1605,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:30",
-    "trans": "",
+    "trans": "그러나 바람(이 강한 것)을 보고 무서워하여, 빠져 가기(카타폰티제스타이) 시작하매 소리 질러 말하였다. \"주여, 나를 구원하소서.\"",
     "words": [
       {
         "g": "βλέπων"
@@ -1654,7 +1654,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:31",
-    "trans": "",
+    "trans": "그리고 곧 예수께서 손을 내밀어 그를 붙잡으시며 그에게 말씀하셨다. \"믿음이 작은 자야, 어찌하여 의심하였느냐(에디스타사스)?\"",
     "words": [
       {
         "g": "Εὐθέως"
@@ -1709,7 +1709,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:32",
-    "trans": "",
+    "trans": "그리고 그들이 배에 오르매 바람이 그쳤다(에코파센)",
     "words": [
       {
         "g": "Καὶ"
@@ -1743,7 +1743,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:33",
-    "trans": "",
+    "trans": "그리고 배 안에 있는 자들이 그에게 절하며 말하였다. \"참으로 당신은 하나님의 아들이십니다.\"",
     "words": [
       {
         "g": "οἱ"
@@ -1786,7 +1786,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:34",
-    "trans": "",
+    "trans": "그리고 그들이 건너가서 게네사렛 땅에 이르렀다",
     "words": [
       {
         "g": "Καὶ"
@@ -1817,7 +1817,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:35",
-    "trans": "",
+    "trans": "그리고 그곳 사람들이 그를 알아보고 그 주변 온 지역에 사람을 보내어 모든 앓는 자들을 그에게 데려와서",
     "words": [
       {
         "g": "καὶ"
@@ -1887,7 +1887,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew14'] = [
   },
   {
     "ref": "마태복음 14:36",
-    "trans": "",
+    "trans": "오직 그의 겉옷의 술만이라도 만지게 해 달라고 그에게 간청하니, 만진 자들은 다 온전히 구원을 받았다(디에소테산)",
     "words": [
       {
         "g": "καὶ"
