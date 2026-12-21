@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   {
     "ref": "열왕기상 4:1",
-    "trans": "",
+    "trans": "그리고 솔로몬 왕이 온 이스라엘 위에 왕이었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:2",
-    "trans": "",
+    "trans": "그리고 이들은 그에게 속한 지휘관들(사림)이다. 사독의 아들 아사랴는 제사장이었고,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:3",
-    "trans": "",
+    "trans": "시사의 아들들 엘리호렙과 아히야는 서기관들이었고, 아힐룻의 아들 여호사밧은 기록관이었고,",
     "words": [
       {
         "g": "אֱלִיחֹרֶף"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:4",
-    "trans": "",
+    "trans": "여호야다의 아들 브나야는 군대 위에 있었고, 사독과 아비아달은 제사장들이었고,",
     "words": [
       {
         "g": "וּבְנָיָהוּ"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:5",
-    "trans": "",
+    "trans": "나단의 아들 아사랴는 관리장들(니차빔) 위에 있었고, 나단의 아들 사붓은 제사장, 왕의 벗(레에 함멜레크)이었고,",
     "words": [
       {
         "g": "וַעֲזַרְיָהוּ"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:6",
-    "trans": "",
+    "trans": "아히살은 집 위에 있었고, 압다의 아들 아도니람은 강제 노역 위에 있었다",
     "words": [
       {
         "g": "וַאֲחִישָׁר"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:7",
-    "trans": "",
+    "trans": "그리고 솔로몬에게 온 이스라엘 위에 열두 관리장이 있었는데, 그들이 왕과 그의 집을 부양하였다. 한 사람에게 일 년에 한 달씩 부양하는 일이 있었다",
     "words": [
       {
         "g": "וְלִשְׁלֹמֹה"
@@ -202,7 +202,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:8",
-    "trans": "",
+    "trans": "그리고 이것들은 그들의 이름들이다. 에브라임 산지에 벤훌,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:9",
-    "trans": "",
+    "trans": "마가스와 사알빔과 벳세메스와 엘론벳하난에 벤데겔,",
     "words": [
       {
         "g": "בֶּן־דֶּקֶר"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:10",
-    "trans": "",
+    "trans": "아룹봇에 벤헤셋, 그에게 소고와 헤벨의 온 땅이 (속하였다),",
     "words": [
       {
         "g": "בֶּן־חֶסֶד"
@@ -280,7 +280,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:11",
-    "trans": "",
+    "trans": "나밧 돌의 온 고지(나파트 도르)에 벤아비나답, 솔로몬의 딸 다발이 그에게 아내였다,",
     "words": [
       {
         "g": "בֶּן־אֲבִינָדָב"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:12",
-    "trans": "",
+    "trans": "다아낙과 므깃도와 이스르엘 아래 사르단 곁에 있는 온 벳스안, 벳스안에서부터 아벨므홀라까지, 욕느암 너머까지에 아힐룻의 아들 바아나,",
     "words": [
       {
         "g": "בַּעֲנָא"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:13",
-    "trans": "",
+    "trans": "길르앗 라못에 벤게벨, 그에게 길르앗에 있는 므낫세의 아들 야일의 마을들(하보트)이, 그에게 바산에 있는 아르곱 지역, 성벽과 놋 빗장을 가진 큰 성읍 육십이 (속하였다),",
     "words": [
       {
         "g": "בֶּן־גֶּבֶר"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:14",
-    "trans": "",
+    "trans": "마하나임에 잇도의 아들 아히나답,",
     "words": [
       {
         "g": "אֲחִינָדָב"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:15",
-    "trans": "",
+    "trans": "납달리에 아히마아스, 그도 솔로몬의 딸 바스맛을 아내로 취하였다,",
     "words": [
       {
         "g": "אֲחִימַעַץ"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:16",
-    "trans": "",
+    "trans": "아셀과 알롯에 후새의 아들 바아나,",
     "words": [
       {
         "g": "בַּעֲנָא"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:17",
-    "trans": "",
+    "trans": "잇사갈에 바루아의 아들 여호사밧,",
     "words": [
       {
         "g": "יְהוֹשָׁפָט"
@@ -521,7 +521,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:18",
-    "trans": "",
+    "trans": "베냐민에 엘라의 아들 시므이,",
     "words": [
       {
         "g": "שִׁמְעִי"
@@ -537,7 +537,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:19",
-    "trans": "",
+    "trans": "길르앗 땅, 아모리 사람의 왕 시혼과 바산 왕 옥의 땅에 우리의 아들 게벨. 그리고 그 땅에 한 관리장이 있었다",
     "words": [
       {
         "g": "גֶּבֶר"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesKingsA4'] = [
   },
   {
     "ref": "열왕기상 4:20",
-    "trans": "",
+    "trans": "유다와 이스라엘은 바닷가의 모래같이 많았고, 먹고 마시며 기뻐하였다",
     "words": [
       {
         "g": "יְהוּדָה"
