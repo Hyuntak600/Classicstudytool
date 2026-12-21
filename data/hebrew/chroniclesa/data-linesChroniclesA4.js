@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   {
     "ref": "역대상 4:1",
-    "trans": "",
+    "trans": "유다의 아들들은 베레스, 헤스론과 갈미와 훌과 소발이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:2",
-    "trans": "",
+    "trans": "그리고 소발의 아들 르아야가 야핫을 낳았고, 야핫이 아후매와 라핫을 낳았다. 이들이 소라 사람의 족속들이었다",
     "words": [
       {
         "g": "וּרְאָיָה"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:3",
-    "trans": "",
+    "trans": "그리고 이들은 에담의 아버지의 (자손들)이다. 이스르엘과 이스마와 잇바스, 그리고 그들의 누이의 이름은 하술렐보니였다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -105,7 +105,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:4",
-    "trans": "",
+    "trans": "그리고 그돌의 아버지 브누엘과 후사의 아버지 에셀, 이들이 베들레헴의 아버지 에브라다의 맏아들 훌의 아들들이었다",
     "words": [
       {
         "g": "וּפְנוּאֵל"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:5",
-    "trans": "",
+    "trans": "그리고 드고아의 아버지 아스훌에게 두 아내 헬라와 나아라가 있었다",
     "words": [
       {
         "g": "וּלְאַשְׁחוּר"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:6",
-    "trans": "",
+    "trans": "그리고 나아라가 그에게 아훗삼과 헤벨과 데므니와 하아하스다리를 낳았다. 이들이 나아라의 아들들이었다",
     "words": [
       {
         "g": "וַתֵּלֶד"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:7",
-    "trans": "",
+    "trans": "그리고 헬라의 아들들은 세렛과 이소할과 에드난이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:8",
-    "trans": "",
+    "trans": "그리고 고스가 아눕과 소베바와 하룸의 아들 아하헬의 족속들을 낳았다",
     "words": [
       {
         "g": "וְקוֹץ"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:9",
-    "trans": "",
+    "trans": "그리고 야베스가 그의 형제들보다 존귀하였다(니크바드). 그리고 그의 어머니가 그의 이름을 야베스라 불러 말하였다. \"내가 고통(오체브) 중에 낳았기 때문이다.\"",
     "words": [
       {
         "g": "וַיְהִי"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:10",
-    "trans": "",
+    "trans": "그리고 야베스가 이스라엘의 하나님께 부르짖어 말하였다. \"당신께서 나를 축복하고 축복하시어(바레크 테바르케니) 나의 경계를 넓히시고, 당신의 손이 나와 함께 있고, 당신께서 악에서 (지키시어) 나를 고통스럽게 하지(아츠비) 않게 하신다면!\" 그리고 하나님께서 그가 구한 것을 오게 하셨다",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:11",
-    "trans": "",
+    "trans": "그리고 수하의 형제 글룹이 므힐을 낳았다. 그는 에스돈의 아버지였다",
     "words": [
       {
         "g": "וּכְלוּב"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:12",
-    "trans": "",
+    "trans": "그리고 에스돈이 베드라바와 바세아와 이르나하스의 아버지 드힌나를 낳았다. 이들이 레가의 사람들이었다",
     "words": [
       {
         "g": "וְאֶשְׁתּוֹן"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:13",
-    "trans": "",
+    "trans": "그리고 그나스의 아들들은 옷니엘과 스라야였다. 그리고 옷니엘의 아들들은 하닷이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:14",
-    "trans": "",
+    "trans": "그리고 므오노대가 오브라를 낳았다. 그리고 스라야가 게하라심(장인들의 골짜기)의 아버지 요압을 낳았으니, 그들이 장인들(하라심)이었기 때문이다",
     "words": [
       {
         "g": "וּמְעוֹנֹתַי"
@@ -521,7 +521,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:15",
-    "trans": "",
+    "trans": "그리고 여분네의 아들 갈렙의 아들들은 이루와 엘라와 나암이었다. 그리고 엘라의 아들들은 그나스였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:16",
-    "trans": "",
+    "trans": "그리고 여할렐렐의 아들들은 십과 시바와 디리아와 아사렐이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:17",
-    "trans": "",
+    "trans": "그리고 에스라의 아들들은 예델과 메렛과 에벨과 얄론이었다. 그리고 그녀가 미리암과 삼매와 에스드모아의 아버지 이스바를 임신하였다",
     "words": [
       {
         "g": "וּבֶן־עֶזְרָה"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:18",
-    "trans": "",
+    "trans": "그리고 그의 아내 유다 여자(하예후디야)가 그돌의 아버지 예렛과 소고의 아버지 헤벨과 사노아의 아버지 여구디엘을 낳았다. 그리고 이들은 메렛이 취한 파라오의 딸 비디아의 아들들이었다",
     "words": [
       {
         "g": "וְאִשְׁתּוֹ"
@@ -684,7 +684,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:19",
-    "trans": "",
+    "trans": "그리고 나함의 누이 호디야의 아내의 아들들은 가미 사람 그일라의 아버지와 마아가 사람 에스드모아였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -721,7 +721,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:20",
-    "trans": "",
+    "trans": "그리고 시몬의 아들들은 암논과 린나와 벤하난과 딜론이었다. 그리고 이시의 아들들은 소헷과 벤소헷이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -758,7 +758,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:21",
-    "trans": "",
+    "trans": "유다의 아들 셀라의 아들들은 레가의 아버지 에르와 마레사의 아버지 라아다와 아스베아의 집, 고운 베를 짜는 일(아보다트 하부츠)의 집의 족속들과",
     "words": [
       {
         "g": "בְּנֵי"
@@ -807,7 +807,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:22",
-    "trans": "",
+    "trans": "그리고 요김과 고세바의 사람들과 요아스와 사랍, 그들은 모압을 다스렸다, 그리고 야수비레헴이었다. 그리고 그 일들은 오래된 것들(아티킴)이었다",
     "words": [
       {
         "g": "וְיוֹקִים"
@@ -847,7 +847,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:23",
-    "trans": "",
+    "trans": "그들은 토기장이들(요츠림)이었고 느다임과 그데라에 거주하였다. 거기에서 그들이 왕과 함께 그의 일을 위하여 거주하였다",
     "words": [
       {
         "g": "הֵמָּה"
@@ -881,7 +881,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:24",
-    "trans": "",
+    "trans": "시므온의 아들들은 느무엘과 야민, 야립, 세라, 사울이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -909,7 +909,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:25",
-    "trans": "",
+    "trans": "그의 아들 살룸, 그의 아들 밉삼, 그의 아들 미스마였다",
     "words": [
       {
         "g": "שַׁלֻּם"
@@ -934,7 +934,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:26",
-    "trans": "",
+    "trans": "그리고 미스마의 아들들은 그의 아들 함무엘, 그의 아들 삭굴, 그의 아들 시므이였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -965,7 +965,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:27",
-    "trans": "",
+    "trans": "그리고 시므이에게 아들 열여섯과 딸 여섯이 있었다. 그러나 그의 형제들에게는 아들들이 많지 않았다. 그리고 그들의 모든 족속이 유다의 자손들같이 많아지지 않았다",
     "words": [
       {
         "g": "וּלְשִׁמְעִי"
@@ -1020,7 +1020,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:28",
-    "trans": "",
+    "trans": "그리고 그들이 브엘세바와 몰라다와 하살수알에 거주하였다",
     "words": [
       {
         "g": "וַיֵּשְׁבוּ"
@@ -1042,7 +1042,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:29",
-    "trans": "",
+    "trans": "그리고 빌하와 에셈과 돌랏에",
     "words": [
       {
         "g": "וּבְבִלְהָה"
@@ -1058,7 +1058,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:30",
-    "trans": "",
+    "trans": "그리고 브두엘과 호르마와 시글락에",
     "words": [
       {
         "g": "וּבִבְתוּאֵל"
@@ -1074,7 +1074,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:31",
-    "trans": "",
+    "trans": "그리고 벧말가봇과 하살수심과 벧비리와 사아라임에. 이것들이 다윗이 다스릴 때까지 그들의 성읍들이었다",
     "words": [
       {
         "g": "וּבְבֵית"
@@ -1114,7 +1114,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:32",
-    "trans": "",
+    "trans": "그리고 그들의 마을들(하체레헴)은 에담과 아인과 림몬과 도겐과 아산, 다섯 성읍이었다",
     "words": [
       {
         "g": "וְחַצְרֵיהֶם"
@@ -1145,7 +1145,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:33",
-    "trans": "",
+    "trans": "그리고 바알까지 이 성읍들 둘레에 있는 그들의 모든 마을들이었다. 이것들이 그들의 거주지들과 그들의 족보(히트야흐삼)였다",
     "words": [
       {
         "g": "וְכָל־חַצְרֵיהֶם"
@@ -1182,7 +1182,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:34",
-    "trans": "",
+    "trans": "그리고 메소밥과 야믈렉과 아마시야의 아들 요사와",
     "words": [
       {
         "g": "וּמְשׁוֹבָב"
@@ -1201,7 +1201,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:35",
-    "trans": "",
+    "trans": "그리고 요엘과 아시엘의 아들 스라야의 아들 요시비야의 아들 예후와",
     "words": [
       {
         "g": "וְיוֹאֵל"
@@ -1223,7 +1223,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:36",
-    "trans": "",
+    "trans": "그리고 엘료에내와 야아고바와 여소하야와 아사야와 아디엘과 여시미엘과 브나야와",
     "words": [
       {
         "g": "וְאֶלְיוֹעֵינַי"
@@ -1251,7 +1251,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:37",
-    "trans": "",
+    "trans": "그리고 스마야의 아들 시므리의 아들 여다야의 아들 알론의 아들 시비의 아들 시사였다",
     "words": [
       {
         "g": "וְזִיזָא"
@@ -1276,7 +1276,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:38",
-    "trans": "",
+    "trans": "이들, 이름으로 나온 자들은 그들의 족속들 가운데 통치자들(네시임)이었다. 그리고 그들의 조상들의 집이 크게 퍼졌다(파레추 라로브)",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1310,7 +1310,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:39",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 양 떼를 위하여 목초지를 찾으려고 그돌 입구까지, 골짜기의 동쪽까지 갔다",
     "words": [
       {
         "g": "וַיֵּלְכוּ"
@@ -1344,7 +1344,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:40",
-    "trans": "",
+    "trans": "그리고 그들이 기름지고 좋은 목초지를 찾았다. 그리고 그 땅은 두 손이 넓고(라하바트 야다임) 조용하고 평온하였다. 거기에는 전에 함에게서 나온 자들이 거주하였기 때문이다",
     "words": [
       {
         "g": "וַיִּמְצְאוּ"
@@ -1393,7 +1393,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:41",
-    "trans": "",
+    "trans": "그리고 이름으로 기록된 이들이 유다 왕 히스기야의 날들에 와서 그들의 장막들과 거기에서 발견된 므우님 사람들을 쳐서 이날까지 그들을 진멸하고(바야하리뭄) 그들의 대신에 거주하였다. 거기에 그들의 양 떼를 위한 목초지가 있었기 때문이다",
     "words": [
       {
         "g": "וַיָּבֹאוּ"
@@ -1460,7 +1460,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:42",
-    "trans": "",
+    "trans": "그리고 그들 중에서, 시므온의 자손들 중에서 오백 명이 세일 산으로 갔다. 그리고 이시의 아들들 블라댜와 느아랴와 르바야와 웃시엘이 그들의 머리에 있었다",
     "words": [
       {
         "g": "וּמֵהֶם"
@@ -1515,7 +1515,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA4'] = [
   },
   {
     "ref": "역대상 4:43",
-    "trans": "",
+    "trans": "그리고 그들이 아말렉의 남은 피한 자들을 쳤다. 그리고 그들이 이날까지 거기에 거주하였다",
     "words": [
       {
         "g": "וַיַּכּוּ"

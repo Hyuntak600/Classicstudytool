@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   {
     "ref": "역대상 3:1",
-    "trans": "",
+    "trans": "그리고 이들은 헤브론에서 다윗에게 태어난 다윗의 아들들이다. 맏아들 암논은 이스르엘 여자 아히노암에게서, 둘째 다니엘은 갈멜 여자 아비가일에게서,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -55,7 +55,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:2",
-    "trans": "",
+    "trans": "셋째 압살롬은 그술 왕 달매의 딸 마아가의 아들, 넷째 아도니야는 학깃의 아들,",
     "words": [
       {
         "g": "הַשְּׁלִשִׁי"
@@ -89,7 +89,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:3",
-    "trans": "",
+    "trans": "다섯째 스바댜는 아비달에게서, 여섯째 이드르암은 그의 아내 에글라에게서 (태어났다)",
     "words": [
       {
         "g": "הַחֲמִישִׁי"
@@ -117,7 +117,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:4",
-    "trans": "",
+    "trans": "여섯이 헤브론에서 그에게 태어났다. 그리고 그가 거기에서 칠 년 여섯 달을 다스렸다. 그리고 예루살렘에서 그가 삼십삼 년을 다스렸다",
     "words": [
       {
         "g": "שִׁשָּׁה"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:5",
-    "trans": "",
+    "trans": "그리고 이들은 예루살렘에서 그에게 태어났다. 시므아와 소밥과 나단과 솔로몬, 넷은 암미엘의 딸 밧수아에게서,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:6",
-    "trans": "",
+    "trans": "그리고 입할과 엘리사마와 엘리벨렛과",
     "words": [
       {
         "g": "וְיִבְחָר"
@@ -216,7 +216,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:7",
-    "trans": "",
+    "trans": "그리고 노가와 네벡과 야비아와",
     "words": [
       {
         "g": "וְנֹגַהּ"
@@ -232,7 +232,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:8",
-    "trans": "",
+    "trans": "그리고 엘리사마와 엘랴다와 엘리벨렛, 아홉이었다",
     "words": [
       {
         "g": "וֶאֱלִישָׁמָע"
@@ -251,7 +251,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:9",
-    "trans": "",
+    "trans": "모두 다윗의 아들들이었으니, 첩들의 아들들 외에도. 그리고 다말은 그들의 누이였다",
     "words": [
       {
         "g": "כֹּל"
@@ -279,7 +279,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:10",
-    "trans": "",
+    "trans": "그리고 솔로몬의 아들은 르호보암, 그의 아들 아비야, 그의 아들 아사, 그의 아들 여호사밧,",
     "words": [
       {
         "g": "וּבֶן־שְׁלֹמֹה"
@@ -310,7 +310,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:11",
-    "trans": "",
+    "trans": "그의 아들 요람, 그의 아들 아하시야, 그의 아들 요아스,",
     "words": [
       {
         "g": "יוֹרָם"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:12",
-    "trans": "",
+    "trans": "그의 아들 아마샤, 그의 아들 아사랴, 그의 아들 요담,",
     "words": [
       {
         "g": "אֲמַצְיָהוּ"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:13",
-    "trans": "",
+    "trans": "그의 아들 아하스, 그의 아들 히스기야, 그의 아들 므낫세,",
     "words": [
       {
         "g": "אָחָז"
@@ -385,7 +385,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:14",
-    "trans": "",
+    "trans": "그의 아들 아몬, 그의 아들 요시야였다",
     "words": [
       {
         "g": "אָמוֹן"
@@ -404,7 +404,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:15",
-    "trans": "",
+    "trans": "그리고 요시야의 아들들은 맏아들 요하난, 둘째 여호야김, 셋째 시드기야, 넷째 살룸이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:16",
-    "trans": "",
+    "trans": "그리고 여호야김의 아들들은 그의 아들 여고냐, 그의 아들 시드기야였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -466,7 +466,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:17",
-    "trans": "",
+    "trans": "그리고 사로잡힌 자(앗시르) 여고냐의 아들들은 그의 아들 스알디엘과",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:18",
-    "trans": "",
+    "trans": "그리고 말기람과 브다야와 세낫살과 여가먀와 호사마와 느다뱌였다",
     "words": [
       {
         "g": "וּמַלְכִּירָם"
@@ -513,7 +513,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:19",
-    "trans": "",
+    "trans": "그리고 브다야의 아들들은 스룹바벨과 시므이였다. 그리고 스룹바벨의 아들은 므술람과 하나냐였고, 슬로밋은 그들의 누이였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:20",
-    "trans": "",
+    "trans": "그리고 하수바와 오헬과 베레갸와 하사댜와 유삽헤셋, 다섯이었다",
     "words": [
       {
         "g": "וַחֲשֻׁבָה"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:21",
-    "trans": "",
+    "trans": "그리고 하나냐의 아들은 블라댜와 여사야, 르바야의 아들들, 아르난의 아들들, 오바댜의 아들들, 스가냐의 아들들이었다",
     "words": [
       {
         "g": "וּבֶן־חֲנַנְיָה"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:22",
-    "trans": "",
+    "trans": "그리고 스가냐의 아들들은 스마야였다. 그리고 스마야의 아들들은 핫두스와 이갈과 바리야와 느아랴와 사밧, 여섯이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:23",
-    "trans": "",
+    "trans": "그리고 느아랴의 아들은 엘료에내와 히스기야와 아스리감, 셋이었다",
     "words": [
       {
         "g": "וּבֶן־נְעַרְיָה"
@@ -677,7 +677,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA3'] = [
   },
   {
     "ref": "역대상 3:24",
-    "trans": "",
+    "trans": "그리고 엘료에내의 아들들은 호다위야와 엘리아십과 블라야와 악굽과 요하난과 들라야와 아나니, 일곱이었다",
     "words": [
       {
         "g": "וּבְנֵי"
