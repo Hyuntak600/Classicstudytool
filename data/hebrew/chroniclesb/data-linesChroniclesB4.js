@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   {
     "ref": "역대하 4:1",
-    "trans": "",
+    "trans": "그리고 그가 놋 제단을 만들었으니, 그 길이가 이십 규빗, 그 너비가 이십 규빗, 그 높이가 열 규빗이었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:2",
-    "trans": "",
+    "trans": "그리고 그가 부은 바다를 만들었으니, 그 가장자리에서 그 가장자리까지 열 규빗, 사방 둘레가 둥글고 그 높이가 다섯 규빗이었다. 그리고 삼십 규빗 줄이 그것을 사방 둘레로 둘렀다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -107,7 +107,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:3",
-    "trans": "",
+    "trans": "그리고 그 아래에 소들의 모양(데무트 베카림)이 사방 둘레로 그것을 둘렀는데, 한 규빗에 열씩 바다를 사방 둘레로 에워쌌다. 소들은 두 줄로, 그것을 부을 때에 부어졌다",
     "words": [
       {
         "g": "וּדְמוּת"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:4",
-    "trans": "",
+    "trans": "그것은 열두 소 위에 서 있었는데, 셋은 북쪽을 향하고 셋은 서쪽을 향하고 셋은 남쪽을 향하고 셋은 동쪽을 향하였다. 그리고 바다는 그것들 위에 위로 있었고, 그것들의 모든 뒤쪽은 안쪽으로 (향하였다)",
     "words": [
       {
         "g": "עוֹמֵד"
@@ -238,7 +238,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:5",
-    "trans": "",
+    "trans": "그리고 그 두께는 한 손 너비였고, 그 가장자리는 잔의 가장자리 모양, 백합꽃 같았다. 그것이 담는 것이 삼천 밧이었다",
     "words": [
       {
         "g": "וְעָבְיוֹ"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:6",
-    "trans": "",
+    "trans": "그리고 그가 물두멍 열을 만들어 다섯은 오른쪽에, 다섯은 왼쪽에 두어 그것들로 씻게 하였다. 번제의 일을 그것들에서 헹구었다(야디후). 그러나 바다는 제사장들이 그 안에서 씻기 위한 것이었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -342,7 +342,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:7",
-    "trans": "",
+    "trans": "그리고 그가 금 등잔대 열을 그것들의 규례대로 만들어 성전에 다섯은 오른쪽에, 다섯은 왼쪽에 두었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -382,7 +382,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:8",
-    "trans": "",
+    "trans": "그리고 그가 상 열을 만들어 성전에 다섯은 오른쪽에, 다섯은 왼쪽에 두었다. 그리고 그가 금 대접 백을 만들었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:9",
-    "trans": "",
+    "trans": "그리고 그가 제사장들의 뜰과 큰 뜰(하아자라 하게돌라)과 뜰의 문들을 만들었다. 그리고 그것들의 문짝들을 그가 놋으로 입혔다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:10",
-    "trans": "",
+    "trans": "그리고 바다를 그가 오른쪽 어깨에, 동쪽으로, 남쪽 맞은편에 두었다",
     "words": [
       {
         "g": "וְאֶת־הַיָּם"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:11",
-    "trans": "",
+    "trans": "그리고 후람이 솥들과 부삽들과 대접들을 만들었다. 그리고 후람이 그가 솔로몬 왕을 위하여 하나님의 집에서 한 일을 마쳤다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -545,7 +545,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:12",
-    "trans": "",
+    "trans": "기둥 둘과, 기둥들의 머리 위에 있는 공 모양(굴로트)과 기둥머리들, 둘과, 기둥들의 머리 위에 있는 기둥머리들의 공 모양 둘을 덮는 그물 둘과,",
     "words": [
       {
         "g": "עַמּוּדִים"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:13",
-    "trans": "",
+    "trans": "그리고 두 그물을 위한 석류 사백, 한 그물에 석류 두 줄씩 기둥들 위에 있는 기둥머리들의 공 모양 둘을 덮는 것과,",
     "words": [
       {
         "g": "וְאֶת־הָרִמּוֹנִים"
@@ -658,7 +658,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:14",
-    "trans": "",
+    "trans": "그리고 받침대들을 그가 만들었고, 받침대들 위의 물두멍들을 그가 만들었으며,",
     "words": [
       {
         "g": "וְאֶת־הַמְּכֹנוֹת"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:15",
-    "trans": "",
+    "trans": "한 바다와 그 아래의 소 열둘과,",
     "words": [
       {
         "g": "אֶת־הַיָּם"
@@ -702,7 +702,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:16",
-    "trans": "",
+    "trans": "그리고 솥들과 부삽들과 고기 갈고리들과 그것들의 모든 기구들을, 그의 아버지 후람(후람 아비우)이 솔로몬 왕을 위하여 여호와의 집에 윤낸 놋으로 만들었다",
     "words": [
       {
         "g": "וְאֶת־הַסִּירוֹת"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:17",
-    "trans": "",
+    "trans": "요단 평지에서 왕이 숙곳과 스레다 사이의 진흙 땅에 그것들을 부었다",
     "words": [
       {
         "g": "בְּכִכַּר"
@@ -785,7 +785,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:18",
-    "trans": "",
+    "trans": "그리고 솔로몬이 이 모든 기구들을 매우 많이 만들었으니, 놋의 무게를 헤아릴 수 없었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -825,7 +825,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:19",
-    "trans": "",
+    "trans": "그리고 솔로몬이 하나님의 집에 있는 모든 기구들을 만들었다. 금 제단과, 그 위에 진설병을 두는 상들과,",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -874,7 +874,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:20",
-    "trans": "",
+    "trans": "그리고 내소 앞에서 규례대로 그것들을 태우게 하는(레바아람) 등잔대들과 그것들의 등잔들, 정금이었다",
     "words": [
       {
         "g": "וְאֶת־הַמְּנֹרוֹת"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:21",
-    "trans": "",
+    "trans": "그리고 꽃과 등잔들과 불집게, 금이었으니 그것은 순전한 금(미클로트 자하브)이었다",
     "words": [
       {
         "g": "וְהַפֶּרַח"
@@ -933,7 +933,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB4'] = [
   },
   {
     "ref": "역대하 4:22",
-    "trans": "",
+    "trans": "그리고 불 끄는 가위들과 대접들과 숟가락들과 불 옮기는 그릇들은 정금이었다. 그리고 집의 입구, 그것의 안쪽 문들, 지성소와 집, 곧 성전의 문들은 금이었다",
     "words": [
       {
         "g": "וְהַמְזַמְּרוֹת"

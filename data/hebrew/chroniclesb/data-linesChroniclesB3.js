@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   {
     "ref": "역대하 3:1",
-    "trans": "",
+    "trans": "그리고 솔로몬이 예루살렘에 있는 모리아 산에 여호와의 집을 짓기 시작하였으니, 거기에서 그가 그의 아버지 다윗에게 나타나셨다. 그가 다윗이 정한 곳, 여부스 사람 오르난의 타작마당에 (지었다)",
     "words": [
       {
         "g": "וַיָּחֶל"
@@ -64,7 +64,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:2",
-    "trans": "",
+    "trans": "그리고 그가 그의 다스린 지 넷째 해, 둘째 달 이일에 짓기 시작하였다",
     "words": [
       {
         "g": "וַיָּחֶל"
@@ -95,7 +95,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:3",
-    "trans": "",
+    "trans": "그리고 이것들은 솔로몬이 하나님의 집을 짓기 위하여 놓은 기초(후사드)이다. 길이는 옛 치수(밤미다 하리쇼나)로 육십 규빗이고 너비는 이십 규빗이었다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:4",
-    "trans": "",
+    "trans": "그리고 앞에 있는 현관은 길이가 집의 너비를 따라 이십 규빗이었고 높이가 백이십이었다. 그리고 그가 그것을 안쪽을 정금으로 입혔다",
     "words": [
       {
         "g": "וְהָאוּלָם"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:5",
-    "trans": "",
+    "trans": "그리고 큰 집은 그가 잣나무 나무로 덮고 그것을 좋은 금으로 입혔다. 그리고 그가 그 위에 종려나무들과 사슬들을 올렸다",
     "words": [
       {
         "g": "וְאֵת"
@@ -245,7 +245,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:6",
-    "trans": "",
+    "trans": "그리고 그가 그 집을 아름답게 하려고 귀한 돌로 꾸몄다. 그리고 그 금은 바르와임의 금이었다",
     "words": [
       {
         "g": "וַיְצַף"
@@ -276,7 +276,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:7",
-    "trans": "",
+    "trans": "그리고 그가 그 집, 들보들과 문지방들과 그것의 벽들과 그것의 문들을 금으로 입혔다. 그리고 그가 벽들 위에 그룹들을 새겼다",
     "words": [
       {
         "g": "וַיְחַף"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:8",
-    "trans": "",
+    "trans": "그리고 그가 지성소의 집을 만들었으니, 그 길이가 집의 너비를 따라 이십 규빗이고 그 너비가 이십 규빗이었다. 그리고 그가 그것을 좋은 금 육백 달란트로 입혔다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:9",
-    "trans": "",
+    "trans": "그리고 못들의 무게는 금 오십 세겔이었다. 그리고 다락방들을 그가 금으로 입혔다",
     "words": [
       {
         "g": "וּמִשְׁקָל"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:10",
-    "trans": "",
+    "trans": "그리고 그가 지성소의 집에 새긴 일(마아세 차추임)로 그룹 둘을 만들고 그것들을 금으로 입혔다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:11",
-    "trans": "",
+    "trans": "그리고 그룹들의 날개들은 그 길이가 이십 규빗이었다. 한 날개가 다섯 규빗으로 집의 벽에 닿고, 다른 날개가 다섯 규빗으로 다른 그룹의 날개에 닿았다",
     "words": [
       {
         "g": "וְכַנְפֵי"
@@ -506,7 +506,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:12",
-    "trans": "",
+    "trans": "그리고 다른 그룹의 날개가 다섯 규빗으로 집의 벽에 닿고, 다른 날개가 다섯 규빗으로 다른 그룹의 날개에 붙어 있었다",
     "words": [
       {
         "g": "וּכְנַף"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:13",
-    "trans": "",
+    "trans": "이 그룹들의 날개들이 이십 규빗을 펴고 있었다. 그리고 그것들이 그들의 발로 서 있었고, 그들의 얼굴은 집을 향하였다",
     "words": [
       {
         "g": "כַּנְפֵי"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:14",
-    "trans": "",
+    "trans": "그리고 그가 청색과 자색과 홍색과 고운 베로 휘장(파로케트)을 만들고 그 위에 그룹들을 올렸다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -635,7 +635,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:15",
-    "trans": "",
+    "trans": "그리고 그가 집 앞에 기둥 둘을 만들었으니, 길이가 삼십오 규빗이었다. 그리고 그것의 머리 위에 있는 기둥머리가 다섯 규빗이었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:16",
-    "trans": "",
+    "trans": "그리고 그가 내소에(밧데비르) 사슬들을 만들어 기둥들의 머리 위에 두었다. 그리고 그가 석류 백을 만들어 사슬들에 두었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -721,7 +721,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB3'] = [
   },
   {
     "ref": "역대하 3:17",
-    "trans": "",
+    "trans": "그리고 그가 기둥들을 성전 앞에 하나는 오른쪽에, 하나는 왼쪽에 세웠다. 그리고 그가 오른쪽 것의 이름을 야긴이라, 왼쪽 것의 이름을 보아스라 불렀다",
     "words": [
       {
         "g": "וַיָּקֶם"
