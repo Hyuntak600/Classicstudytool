@@ -21,5 +21,5 @@ npx wrangler dev                        # http://localhost:8787/api/health
 ```
 
 ## 미리보기 D1
-대시보드 Storage & databases → D1 → Create 로 `unstolen-preview` 를 만들고, 그 ID 를 `wrangler.jsonc` 의 `previews.d1_databases` 에 넣는다.
-표 만들기는 D1 화면의 Console 에 `migrations/0001_init.sql` 을 붙여 넣어 실행한다.
+미리보기 `unstolen-preview`, 운영 `unstolen-prod` (대시보드 Storage & databases → D1). ID 는 `wrangler.jsonc` 에 있다.
+표 만들기는 D1 화면의 Console 에서 한다. Console 은 줄바꿈을 없애므로 `--` 주석을 뺀 SQL 을 붙여 넣는다(2026-12-21 두 DB 모두 0001 적용).
