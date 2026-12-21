@@ -87,9 +87,14 @@ export async function getUser(request, env, now = Date.now()) {
   const token = readCookie(request, COOKIE);
   if (!token || token.length > 100) return null;
   const h = await sha256(token);
-  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, s.expires_at FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.id_hash = ? AND s.expires_at > ?')
+  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, s.expires_at FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.id_hash = ? AND s.expires_at > ?')
     .bind(h, now).first();
   if (!row) return null;
+  // 재방문율: 마지막 활동 일시를 하루(UTC)에 한 번만 고친다 — 계정당 하루 쓰기 1행, 추가 읽기 0
+  const dayStart = now - (now % DAY);
+  if (row.last_active_at == null || row.last_active_at < dayStart) {
+    await env.DB.prepare('UPDATE users SET last_active_at = ? WHERE id = ? AND (last_active_at IS NULL OR last_active_at < ?)').bind(now, row.id, dayStart).run();
+  }
   if (row.expires_at - now < SESSION_DAYS * DAY / 2) {
     await env.DB.prepare('UPDATE sessions SET expires_at = ? WHERE id_hash = ?').bind(now + SESSION_DAYS * DAY, h).run();
   }

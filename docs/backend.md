@@ -27,7 +27,7 @@ npx wrangler dev                        # http://localhost:8787/api/health
 
 ## 2단계 로그인 (Google · Facebook)
 - `worker/auth.js` — 라이브러리 없이 fetch·Web Crypto 로 OAuth. Google 은 scope `openid` 만(PKCE), Facebook 은 `public_profile` 만 요청하고 `/me?fields=id` 로 고유 ID 만 받는다. 이메일·이름은 받지도 저장하지도 않는다.
-- `migrations/0002_auth.sql` — identities(provider, subject → user_id).
+- `migrations/0002_auth.sql` — identities(provider, subject → user_id). `0003_activity.sql` — users.last_active_at(재방문율, 하루 한 번 갱신).
 - 주소: `/api/auth/{google|facebook}/start?return=/경로`, 돌아오는 주소 `/api/auth/{google|facebook}/callback`, 앱으로 돌아갈 때 `?sjLogin=ok|fail`.
 - 계정 삭제 `DELETE /api/account`, Facebook 데이터 삭제 요청 `POST /api/auth/facebook/deletion`.
 - 설정: vars `GOOGLE_CLIENT_ID`, `FACEBOOK_APP_ID` / 비밀값 `GOOGLE_CLIENT_SECRET`, `FACEBOOK_APP_SECRET`. 넷 다 있어야 그 공급자가 켜진다(`/api/health` 의 login 칸).

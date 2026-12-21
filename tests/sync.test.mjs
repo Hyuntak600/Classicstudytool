@@ -169,3 +169,15 @@ test('로그인 안 하면 401, 로그아웃하면 세션이 없어진다', asyn
 });
 
 function tryParse(s) { try { return JSON.parse(s); } catch (e) { return s; } }
+
+test('재방문율: last_active_at 은 하루에 한 번만 고친다', async () => {
+  const e = env(), cookie = await login(e);
+  const before = e.DB.stats.written;
+  for (let i = 0; i < 3; i++) await worker.fetch(req('GET', '/api/me', { cookie }), e);
+  assert.equal(e.DB.stats.written - before, 1, '같은 날 세 번 와도 쓰기 1번');
+  const t1 = e.DB.raw.prepare('SELECT last_active_at FROM users').get().last_active_at;
+  assert.ok(t1 > Date.now() - 60000);
+  e.DB.raw.exec('UPDATE users SET last_active_at = 1000');   // 예전 날짜
+  await worker.fetch(req('GET', '/api/me', { cookie }), e);
+  assert.ok(e.DB.raw.prepare('SELECT last_active_at FROM users').get().last_active_at > 1000, '다음 날에는 다시 고침');
+});
