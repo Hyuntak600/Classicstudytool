@@ -194,19 +194,12 @@
 "모든 원문, 단어별 분석과 번역 보기, 내 번역·메모·단어장(개수 제한 없음), 복습과 시험, 백업 파일 내보내기, 워크시트 인쇄. 자료는 이 기기의 브라우저에만 저장됩니다.":"Every original text, word-by-word analysis and translations, your own translations, notes and word lists (no limits), review and tests, backup export and worksheet printing. Your data is stored only in this device’s browser.",
 "Pro (전체 서재)":"Pro (All-Archive)",
 "로그인해서 여러 기기 사이에 메모·내 번역·단어장·진도를 동기화합니다. 구독이 끝나도 서버에 저장된 자료는 지워지지 않고, 읽기와 내려받기를 할 수 있습니다.":"Sign in to sync your notes, translations, word lists and progress across devices. When a subscription ends, the data stored on the server is not deleted and you can still read and download it.",
-"통화":"Currency",
 "월":"Monthly",
 "연":"Yearly",
-"미국 달러 (USD)":"US dollar (USD)",
-"호주 달러 (AUD)":"Australian dollar (AUD)",
-"유로 (EUR)":"Euro (EUR)",
-"영국 파운드 (GBP)":"British pound (GBP)",
-"한국 원 (KRW)":"Korean won (KRW)",
-"중국 위안 (CNY)":"Chinese yuan (CNY)",
-"나라에 따라 위 통화로 결제되며, 그 밖의 나라는 미국 달러로 결제됩니다. 세금 포함 여부를 포함한 최종 금액은 결제 화면에 표시됩니다.":"You pay in one of the currencies above depending on your country; other countries pay in US dollars. The final amount, including whether tax is included, is shown at checkout.",
 "체험과 결제":"Trial and payment",
 "처음 로그인하면 14일 동안 Pro를 무료로 쓸 수 있습니다. 카드 등록이 필요하지 않습니다.":"Your first sign-in gives you 14 days of Pro for free. No card is needed.",
 "체험 중에 구독하면 남은 체험이 끝나는 날 첫 결제가 됩니다.":"If you subscribe during the trial, the first payment is taken on the day the trial ends.",
 "구독은 자동으로 갱신되며 언제든 해지할 수 있습니다. 결제 후 14일 안에는 전액 환불을 요청할 수 있습니다(<a href=\"refund.html\">환불 정책</a>).":"Subscriptions renew automatically and you can cancel at any time. You can request a full refund within 14 days of payment (<a href=\"refund.html\">Refund policy</a>).",
-"주문과 결제는 판매 대행사 Paddle(Paddle.com)이 판매자(Merchant of Record)로서 처리합니다. 자세한 내용은 <a href=\"terms.html\">이용약관</a>을 확인하세요.":"Orders and payments are handled by our reseller Paddle (Paddle.com) as Merchant of Record. See the <a href=\"terms.html\">Terms of use</a> for details."
+"주문과 결제는 판매 대행사 Paddle(Paddle.com)이 판매자(Merchant of Record)로서 처리합니다. 자세한 내용은 <a href=\"terms.html\">이용약관</a>을 확인하세요.":"Orders and payments are handled by our reseller Paddle (Paddle.com) as Merchant of Record. See the <a href=\"terms.html\">Terms of use</a> for details.",
+"가격은 결제 화면에서 나라에 맞게 표시됩니다.":"The price for your country is shown at checkout."
 }
