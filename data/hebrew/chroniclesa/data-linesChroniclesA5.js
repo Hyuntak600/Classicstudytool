@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   {
     "ref": "역대상 5:1",
-    "trans": "",
+    "trans": "그리고 이스라엘의 맏아들 르우벤의 아들들, 그는 맏아들이었으나 그가 그의 아버지의 침상을 더럽혔기(헬렐로) 때문에 그의 맏아들의 권리(베코라토)가 이스라엘의 아들 요셉의 아들들에게 주어졌다. 그리고 그가 맏아들의 권리대로 족보에 기록되지(레히트야헤스) 않았다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -61,7 +61,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:2",
-    "trans": "",
+    "trans": "유다가 그의 형제들 가운데 강하였고 통치자(나기드)가 그에게서 나왔기 때문이다. 그러나 맏아들의 권리는 요셉에게 있었다",
     "words": [
       {
         "g": "כִּי"
@@ -92,7 +92,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:3",
-    "trans": "",
+    "trans": "이스라엘의 맏아들 르우벤의 아들들은 하녹과 발루, 헤스론과 갈미였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:4",
-    "trans": "",
+    "trans": "요엘의 아들들은 그의 아들 스마야, 그의 아들 곡, 그의 아들 시므이,",
     "words": [
       {
         "g": "בְּנֵי"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:5",
-    "trans": "",
+    "trans": "그의 아들 미가, 그의 아들 르아야, 그의 아들 바알,",
     "words": [
       {
         "g": "מִיכָה"
@@ -179,7 +179,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:6",
-    "trans": "",
+    "trans": "그의 아들 브에라였다. 앗수르 왕 디글랏빌레셀이 그를 사로잡아 갔다. 그는 르우벤 사람의 통치자였다",
     "words": [
       {
         "g": "בְּאֵרָה"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:7",
-    "trans": "",
+    "trans": "그리고 그의 형제들은 그들의 세대(톨도탐)의 족보에 따라 그들의 족속들대로 우두머리 여이엘과 스가랴와",
     "words": [
       {
         "g": "וְאֶחָיו"
@@ -247,7 +247,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:8",
-    "trans": "",
+    "trans": "그리고 요엘의 아들 셰마의 아들 아사스의 아들 벨라였다. 그는 아로엘에서부터 느보와 바알므온까지 거주하였다",
     "words": [
       {
         "g": "וּבֶלַע"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:9",
-    "trans": "",
+    "trans": "그리고 동쪽으로 그가 유프라테스 강에서부터 광야 입구까지 거주하였다, 그들의 가축이 길르앗 땅에서 많아졌기 때문이다",
     "words": [
       {
         "g": "וְלַמִּזְרָח"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:10",
-    "trans": "",
+    "trans": "그리고 사울의 날들에 그들이 하갈 사람들과 전쟁을 하였다. 그리고 그들이 그들의 손에 쓰러졌다. 그리고 그들이 길르앗 동쪽의 온 지면에서 그들의 장막들에 거주하였다",
     "words": [
       {
         "g": "וּבִימֵי"
@@ -367,7 +367,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:11",
-    "trans": "",
+    "trans": "그리고 갓의 자손들은 그들 맞은편에서 바산 땅에서 살르가까지 거주하였다",
     "words": [
       {
         "g": "וּבְנֵי־גָד"
@@ -392,7 +392,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:12",
-    "trans": "",
+    "trans": "우두머리 요엘과 둘째 사밤과 야내와 바산의 사밧이었다",
     "words": [
       {
         "g": "יוֹאֵל"
@@ -420,7 +420,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:13",
-    "trans": "",
+    "trans": "그리고 그들의 조상들의 집의 형제들은 미가엘과 므술람과 세바와 요래와 야간과 시아와 에벨, 일곱이었다",
     "words": [
       {
         "g": "וַאֲחֵיהֶם"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:14",
-    "trans": "",
+    "trans": "이들은 부스의 아들 야도의 아들 여시새의 아들 미가엘의 아들 길르앗의 아들 야로아의 아들 후리의 아들 아비하일의 아들들이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:15",
-    "trans": "",
+    "trans": "구니의 아들 압디엘의 아들 아히가 그들의 조상들의 집의 우두머리였다",
     "words": [
       {
         "g": "אֲחִי"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:16",
-    "trans": "",
+    "trans": "그리고 그들이 길르앗과 바산과 그것의 딸들(베노테하)과 사론의 모든 목초지들에, 그것들의 끝까지 거주하였다",
     "words": [
       {
         "g": "וַיֵּשְׁבוּ"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:17",
-    "trans": "",
+    "trans": "그들 모두가 유다 왕 요담의 날들과 이스라엘 왕 여로보암의 날들에 족보에 기록되었다",
     "words": [
       {
         "g": "כֻּלָּם"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:18",
-    "trans": "",
+    "trans": "르우벤의 자손들과 갓 사람과 므낫세 지파의 절반 중에서 용사(베네 하일), 방패와 칼을 들고 활을 당기며 전쟁에 익숙한 사람들이 사만 사천칠백육십 명이었고 군대에 나가는 자들이었다",
     "words": [
       {
         "g": "בְּנֵי־רְאוּבֵן"
@@ -648,7 +648,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:19",
-    "trans": "",
+    "trans": "그리고 그들이 하갈 사람들과 여두르와 나비스와 노답과 전쟁을 하였다",
     "words": [
       {
         "g": "וַיַּעֲשׂוּ"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:20",
-    "trans": "",
+    "trans": "그리고 그들이 그들을 거슬러 도움을 받았다. 그리고 하갈 사람들과 그들과 함께한 모든 자가 그들의 손에 주어졌다, 그들이 전쟁 중에 하나님께 부르짖었기 때문이다. 그리고 그가 그들에게 응답하셨으니(나아토르), 그들이 그를 의지하였기 때문이다",
     "words": [
       {
         "g": "וַיֵּעָזְרוּ"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:21",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 가축, 그들의 낙타 오만과 양 이십오만과 나귀 이천과 사람의 생명 십만을 사로잡았다",
     "words": [
       {
         "g": "וַיִּשְׁבּוּ"
@@ -777,7 +777,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:22",
-    "trans": "",
+    "trans": "많은 자가 죽임을 당하여 쓰러졌으니, 전쟁이 하나님에게서 나왔기 때문이다. 그리고 그들이 포로로 잡혀갈 때까지 그들의 대신에 거주하였다",
     "words": [
       {
         "g": "כִּי־חֲלָלִים"
@@ -811,7 +811,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:23",
-    "trans": "",
+    "trans": "그리고 므낫세 지파의 절반의 자손들이 그 땅에 거주하였다. 그들이 바산에서부터 바알헤르몬과 스닐과 헤르몬 산까지 많아졌다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -857,7 +857,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:24",
-    "trans": "",
+    "trans": "그리고 이들은 그들의 조상들의 집의 우두머리들이다. 에벨과 이시와 엘리엘과 아스리엘과 예레미야와 호다위야와 야디엘, 용사들(깁보레 하일), 이름 있는 사람들(안셰 셰모트), 그들의 조상들의 집의 우두머리들이었다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -918,7 +918,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:25",
-    "trans": "",
+    "trans": "그러나 그들이 그들의 조상들의 하나님께 범죄하고(바이밈알루), 하나님께서 그들 앞에서 멸하신 그 땅의 백성들의 신들의 뒤를 따라 음행하였다(바이즈누)",
     "words": [
       {
         "g": "וַיִּמְעֲלוּ"
@@ -955,7 +955,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:26",
-    "trans": "",
+    "trans": "그리고 이스라엘의 하나님께서 앗수르 왕 불의 영과 앗수르 왕 디글랏빌레셀의 영을 일으키셨다(바야아르). 그리고 그가 그들, 르우벤 사람과 갓 사람과 므낫세 지파의 절반을 포로로 데려가서 그들을 이날까지 할라와 하볼과 하라와 고산 강으로 데려갔다",
     "words": [
       {
         "g": "וַיָּעַר"
@@ -1040,7 +1040,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:27",
-    "trans": "",
+    "trans": "레위의 아들들은 게르손, 그핫과 므라리였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1062,7 +1062,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:28",
-    "trans": "",
+    "trans": "그리고 그핫의 아들들은 아므람, 이스할과 헤브론과 웃시엘이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1087,7 +1087,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:29",
-    "trans": "",
+    "trans": "그리고 아므람의 자녀들은 아론과 모세와 미리암이었다. 그리고 아론의 아들들은 나답과 아비후, 엘르아살과 이다말이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1127,7 +1127,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:30",
-    "trans": "",
+    "trans": "엘르아살이 비느하스를 낳았고, 비느하스가 아비수아를 낳았다",
     "words": [
       {
         "g": "אֶלְעָזָר"
@@ -1152,7 +1152,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:31",
-    "trans": "",
+    "trans": "그리고 아비수아가 북기를 낳았고, 북기가 웃시를 낳았다",
     "words": [
       {
         "g": "וַאֲבִישׁוּעַ"
@@ -1177,7 +1177,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:32",
-    "trans": "",
+    "trans": "그리고 웃시가 스라히야를 낳았고, 스라히야가 므라욧을 낳았다",
     "words": [
       {
         "g": "וְעֻזִּי"
@@ -1202,7 +1202,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:33",
-    "trans": "",
+    "trans": "므라욧이 아마랴를 낳았고, 아마랴가 아히둡을 낳았다",
     "words": [
       {
         "g": "מְרָיוֹת"
@@ -1227,7 +1227,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:34",
-    "trans": "",
+    "trans": "그리고 아히둡이 사독을 낳았고, 사독이 아히마아스를 낳았다",
     "words": [
       {
         "g": "וַאֲחִיטוּב"
@@ -1252,7 +1252,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:35",
-    "trans": "",
+    "trans": "그리고 아히마아스가 아사랴를 낳았고, 아사랴가 요하난을 낳았다",
     "words": [
       {
         "g": "וַאֲחִימַעַץ"
@@ -1277,7 +1277,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:36",
-    "trans": "",
+    "trans": "그리고 요하난이 아사랴를 낳았으니, 그는 솔로몬이 예루살렘에 지은 집에서 제사장 직분을 행한(키헨) 자였다",
     "words": [
       {
         "g": "וְיוֹחָנָן"
@@ -1314,7 +1314,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:37",
-    "trans": "",
+    "trans": "그리고 아사랴가 아마랴를 낳았고, 아마랴가 아히둡을 낳았다",
     "words": [
       {
         "g": "וַיּוֹלֶד"
@@ -1339,7 +1339,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:38",
-    "trans": "",
+    "trans": "그리고 아히둡이 사독을 낳았고, 사독이 살룸을 낳았다",
     "words": [
       {
         "g": "וַאֲחִיטוּב"
@@ -1364,7 +1364,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:39",
-    "trans": "",
+    "trans": "그리고 살룸이 힐기야를 낳았고, 힐기야가 아사랴를 낳았다",
     "words": [
       {
         "g": "וְשַׁלּוּם"
@@ -1389,7 +1389,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:40",
-    "trans": "",
+    "trans": "그리고 아사랴가 스라야를 낳았고, 스라야가 여호사닥을 낳았다",
     "words": [
       {
         "g": "וַעֲזַרְיָה"
@@ -1414,7 +1414,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA5'] = [
   },
   {
     "ref": "역대상 5:41",
-    "trans": "",
+    "trans": "그리고 여호사닥은 여호와께서 느부갓네살의 손으로 유다와 예루살렘을 포로로 데려가실 때에 갔다",
     "words": [
       {
         "g": "וִיהוֹצָדָק"
