@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesIsaiah10'] = [
   {
     "ref": "이사야 10:1",
-    "trans": "화 있도다 악(아웬)의 법령들을 정하는 자들, 고난을 기록하는 기록하는 자들이여,",
+    "trans": "화가 있다 악(아웬)의 법령들을 정하는 자들, 고난을 기록하는 기록하는 자들이여,",
     "words": [
       {
         "g": "הוֹי"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   {
     "ref": "고린도후서 11:1",
-    "trans": "",
+    "trans": "너희가 나의 조금 어리석은 것(아프로쉬네)을 참아 주었으면(아네이케스테) 좋겠다. 아니, 너희가 나를 참아 주고 있다",
     "words": [
       {
         "g": "Ὄφελον"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:2",
-    "trans": "",
+    "trans": "이는 내가 하나님의 열심(젤로스)으로 너희를 위하여 열심을 내기 때문이니, 이는 내가 너희를 정결한 처녀(파르테노스 하그네)로 한 남편, 곧 그리스도께 드리려고(파라스테사이) 약혼시켰기(헤르모사멘) 때문이다",
     "words": [
       {
         "g": "ζηλῶ"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:3",
-    "trans": "",
+    "trans": "그러나 나는 두려워한다. 뱀이 그의 간교함으로 하와(유아)를 속인 것같이, 혹시 너희의 생각들이 그리스도를 향한 순전함(하플로테스)과 정결함(하그노테스)에서 떠나 더럽혀질까(프타레) 함이다",
     "words": [
       {
         "g": "Φοβοῦμαι"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:4",
-    "trans": "",
+    "trans": "이는 만일 누가 가서 우리가 전파하지 않은 다른 예수를 전파하거나, 너희가 받지 않은 다른 영을 받게 하거나, 너희가 받아들이지 않은 다른 복음을 (받게 하거나) 할 때에, 너희가 잘도 참기(칼로스 아네케스테) 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:5",
-    "trans": "",
+    "trans": "이는 내가 그 지극히 큰 사도들(휘페를리안 아포스톨로이)보다 조금도 부족하지(휘스테레케나이) 않다고 생각하기 때문이다",
     "words": [
       {
         "g": "Λογίζομαι"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:6",
-    "trans": "",
+    "trans": "그리고 내가 말에는 서투를지라도(이디오테스) 지식에는 그렇지 않으니, 오히려 우리가 모든 일에 모든 사람 가운데서 너희에게 이것을 드러내었다",
     "words": [
       {
         "g": "εἰ"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:7",
-    "trans": "",
+    "trans": "아니면 내가 너희를 높이려고 나 자신을 낮추어 하나님의 복음을 값없이(도레안) 너희에게 전하였으니 죄를 지은 것이냐?",
     "words": [
       {
         "g": "Ἢ"
@@ -410,7 +410,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:8",
-    "trans": "",
+    "trans": "내가 다른 교회들에게서 삯(옵소니온)을 받아 그들을 빼앗아(에쉴레사) 너희를 섬겼다",
     "words": [
       {
         "g": "ἄλλας"
@@ -444,7 +444,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:9",
-    "trans": "",
+    "trans": "그리고 내가 너희와 함께 있을 때에 부족하였으나 아무에게도 짐이 되지(카테나르케사) 않았으니, 이는 마케도니아에서 온 형제들이 나의 부족한 것을 채워 주었기 때문이다. 그리고 내가 모든 일에 너희에게 짐이 되지 않도록(아바레) 나 자신을 지켰고 또 지키리라",
     "words": [
       {
         "g": "καὶ"
@@ -535,7 +535,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:10",
-    "trans": "",
+    "trans": "그리스도의 진리가 내 안에 있으니, 아가야 지방들(클리마타)에서 나의 이 자랑이 막히지(프라게세타이) 않으리라",
     "words": [
       {
         "g": "ἔστιν"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:11",
-    "trans": "",
+    "trans": "어째서냐? 내가 너희를 사랑하지 않기 때문이냐? 하나님께서 아신다",
     "words": [
       {
         "g": "διὰ"
@@ -630,7 +630,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:12",
-    "trans": "",
+    "trans": "그러나 내가 하는 것을 또 하리니, 이는 기회(아포르메)를 찾는 자들의 기회를 끊어 버려(엑코프소), 그들이 자랑하는 일에서 우리와 같이 드러나게 하려는 것이다",
     "words": [
       {
         "g": "Ὃ"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:13",
-    "trans": "",
+    "trans": "이는 이런 자들은 거짓 사도들(프슈다포스톨로이)이요 속이는 일꾼들(에르가타이 돌리오이)이니, 자기를 그리스도의 사도들로 가장하기(메타스케마티조메노이) 때문이다",
     "words": [
       {
         "g": "οἱ"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:14",
-    "trans": "",
+    "trans": "그리고 놀랄 일(타우마)이 아니다. 이는 사탄 자신도 자기를 빛의 천사로 가장하기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -774,7 +774,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:15",
-    "trans": "",
+    "trans": "그러므로 그의 일꾼들도 자기를 의의 일꾼들로 가장하는 것이 큰일이 아니다. 그들의 끝은 그들의 행위들을 따라 되리라",
     "words": [
       {
         "g": "οὐ"
@@ -841,7 +841,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:16",
-    "trans": "",
+    "trans": "내가 다시 말한다. 아무도 나를 어리석은 자(아프론)로 여기지 말라. 그렇지 않더라도 어리석은 자로라도 나를 받아 주어, 나도 조금 자랑하게 하라",
     "words": [
       {
         "g": "Πάλιν"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:17",
-    "trans": "",
+    "trans": "내가 말하는 것은 주를 따라 말하는 것이 아니요, 이 자랑의 확신(휘포스타시스) 가운데 어리석은 자로서 말하는 것이다",
     "words": [
       {
         "g": "ὃ"
@@ -969,7 +969,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:18",
-    "trans": "",
+    "trans": "많은 사람이 육을 따라 자랑하니 나도 자랑하리라",
     "words": [
       {
         "g": "ἐπεὶ"
@@ -997,7 +997,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:19",
-    "trans": "",
+    "trans": "이는 너희가 슬기로운 자들(프로니모이)이면서 어리석은 자들을 기꺼이(헤데오스) 참기 때문이다",
     "words": [
       {
         "g": "ἡδέως"
@@ -1025,7 +1025,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:20",
-    "trans": "",
+    "trans": "이는 누가 너희를 종으로 삼거나(카타둘로이), 잡아먹거나(카테스티에이), 빼앗거나, 높이거나(에파이레타이), 너희 얼굴을 쳐도(데레이) 너희가 참기 때문이다",
     "words": [
       {
         "g": "ἀνέχεσθε"
@@ -1095,7 +1095,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:21",
-    "trans": "",
+    "trans": "부끄럽게도(카타 아티미안) 말한다. 우리는 약하였다. 그러나 누가 무슨 일에 담대하면, 내가 어리석은 말을 한다. 나도 담대하다",
     "words": [
       {
         "g": "κατὰ"
@@ -1156,7 +1156,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:22",
-    "trans": "",
+    "trans": "그들이 히브리인들이냐? 나도 그렇다. 그들이 이스라엘 사람들이냐? 나도 그렇다. 그들이 아브라함의 씨냐? 나도 그렇다",
     "words": [
       {
         "g": "Ἑβραῖοί"
@@ -1193,7 +1193,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:23",
-    "trans": "",
+    "trans": "그들이 그리스도의 일꾼들이냐? 정신 나간 사람처럼(파라프로논) 말한다. 나는 더욱 그렇다. 수고를 넘치게 하였고, 갇히기를 넘치게 하였고, 매 맞기를 지나치게 하였고, 여러 번 죽을 뻔하였다",
     "words": [
       {
         "g": "διάκονοι"
@@ -1257,7 +1257,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:24",
-    "trans": "",
+    "trans": "유대인들에게 사십에서 하나 감한 매를 다섯 번 맞았고",
     "words": [
       {
         "g": "Ὑπὸ"
@@ -1285,7 +1285,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:25",
-    "trans": "",
+    "trans": "세 번 막대기로 맞았고(에랍디스텐), 한 번 돌로 맞았고(엘리타스텐), 세 번 파선하였고(에나우아게사), 일 주야를 깊은 바다(뷔토스)에서 지냈으며",
     "words": [
       {
         "g": "τρὶς"
@@ -1325,7 +1325,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:26",
-    "trans": "",
+    "trans": "여러 번 여행하면서(호도이포리아이) 강의 위험과 강도(레스타이)의 위험과 동족의 위험과 이방인의 위험과 도시의 위험과 광야의 위험과 바다의 위험과 거짓 형제들(프슈다델포이) 가운데의 위험을 당하였고",
     "words": [
       {
         "g": "ὁδοιπορίαις"
@@ -1404,7 +1404,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:27",
-    "trans": "",
+    "trans": "수고하며 애쓰고(모크토스), 여러 번 잠 못 자고, 주리고 목마르고, 여러 번 굶고, 춥고 헐벗었다",
     "words": [
       {
         "g": "κόπῳ"
@@ -1462,7 +1462,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:28",
-    "trans": "",
+    "trans": "그 밖의 일들(파렉토스) 외에도 날마다 내게 밀려드는(에피스타시스) 것, 곧 모든 교회를 위한 염려(메림나)가 있다",
     "words": [
       {
         "g": "Χωρὶς"
@@ -1511,7 +1511,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:29",
-    "trans": "",
+    "trans": "누가 약하면 내가 약하지 않겠느냐? 누가 걸려 넘어지면 내가 애타지(퓌루마이) 않겠느냐?",
     "words": [
       {
         "g": "τίς"
@@ -1551,7 +1551,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:30",
-    "trans": "",
+    "trans": "내가 자랑해야 한다면 나의 약함에 속한 것들을 자랑하리라",
     "words": [
       {
         "g": "Εἰ"
@@ -1582,7 +1582,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:31",
-    "trans": "",
+    "trans": "영원히 찬송받으실 주 예수의 하나님이시요 아버지께서 내가 거짓말하지 않는 줄을 아신다",
     "words": [
       {
         "g": "ὁ"
@@ -1640,7 +1640,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:32",
-    "trans": "",
+    "trans": "다메섹(다마스코스)에서 아레다(아레타스) 왕의 고관(에트나르케스)이 나를 잡으려고(피아사이) 다메섹 사람들의 성을 지켰으나(에프루레이)",
     "words": [
       {
         "g": "ἐν"
@@ -1686,7 +1686,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB11'] = [
   },
   {
     "ref": "고린도후서 11:33",
-    "trans": "",
+    "trans": "나는 창문(튀리스)으로 광주리(사르가네)를 타고 성벽을 따라 내려져서(에칼라스텐) 그의 손에서 벗어났다(엑세퓨곤)",
     "words": [
       {
         "g": "καὶ"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   {
     "ref": "고린도후서 10:1",
-    "trans": "",
+    "trans": "그런데 나 바울 자신이 그리스도의 온유(프라위테스)와 관용(에피에이케이아)을 통하여 너희에게 권한다. 나는 너희 가운데서 대면하여서는 낮으나(타페이노스), 떠나 있을 때에는 너희를 향하여 담대하다(타르로)",
     "words": [
       {
         "g": "Αὐτὸς"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:2",
-    "trans": "",
+    "trans": "그런데 내가 간청한다. 내가 함께 있을 때에 우리를 육을 따라 걷는 자들로 여기는 어떤 자들에게 내가 감히 하려고 생각하는 그 확신으로 담대하게 대하지 않게 하라",
     "words": [
       {
         "g": "δέομαι"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:3",
-    "trans": "",
+    "trans": "이는 우리가 육 안에서 걸으나 육을 따라 싸우지(스트라튜오메타) 않기 때문이다",
     "words": [
       {
         "g": "Ἐν"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:4",
-    "trans": "",
+    "trans": "이는 우리의 싸움(스트라테이아)의 무기들은 육적인 것이 아니요, 하나님 앞에서 견고한 진들(오퀴로마타)을 무너뜨리는(카타이레시스) 능력이 있는 것이기 때문이다. 우리가 생각들(로기스모이)을 무너뜨리며",
     "words": [
       {
         "g": "τὰ"
@@ -242,7 +242,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:5",
-    "trans": "",
+    "trans": "하나님을 아는 지식을 거슬러 높아진 모든 높은 것(휩소마)을 (무너뜨리고), 모든 생각(노에마)을 사로잡아(아이크말로티존테스) 그리스도께 순종하게 하며",
     "words": [
       {
         "g": "καὶ"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:6",
-    "trans": "",
+    "trans": "너희의 순종이 온전하게 될 때에 모든 불순종(파라코에)을 벌할(에크디케사이) 준비가 되어 있다",
     "words": [
       {
         "g": "καὶ"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:7",
-    "trans": "",
+    "trans": "너희는 눈앞에 있는 것들만 보는구나. 만일 누가 자기가 그리스도의 사람이라고 확신하거든, 그가 그리스도의 사람인 것같이 우리도 그러한 줄을 다시 스스로 생각하라",
     "words": [
       {
         "g": "Τὰ"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:8",
-    "trans": "",
+    "trans": "이는 주께서 너희를 무너뜨리라고 하지 않으시고 세우라고 주신 우리의 권세(엑수시아)에 관하여 내가 좀 지나치게 자랑할지라도 부끄럽지 않을 것이기 때문이다",
     "words": [
       {
         "g": "ἐάν"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:9",
-    "trans": "",
+    "trans": "이는 내가 편지들로 너희를 겁주려는(엑포베인) 것처럼 보이지 않으려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -532,7 +532,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:10",
-    "trans": "",
+    "trans": "이는 그들이 말하기를 \"그의 편지들은 무겁고(바레이아이) 강하나, 몸으로 대할 때(파루시아 투 소마토스)는 약하고 말도 시원찮다(엑수테네메노스)\" 하기 때문이다",
     "words": [
       {
         "g": "Ὅτι"
@@ -593,7 +593,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:11",
-    "trans": "",
+    "trans": "이런 사람은 이것을 생각하라. 우리가 떠나 있을 때에 편지들로 말하는 것과 같이, 함께 있을 때에도 행동으로 그러하리라",
     "words": [
       {
         "g": "τοῦτο"
@@ -651,7 +651,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:12",
-    "trans": "",
+    "trans": "이는 우리가 자기를 추천하는 어떤 자들과 감히 우리 자신을 같은 부류로 치거나(엥크리나이) 견주지(쉉크리나이) 않기 때문이다. 오히려 그들은 자기들끼리 자기를 재고 자기를 자기와 견주니 깨닫지(쉬니아신) 못한다",
     "words": [
       {
         "g": "Οὐ"
@@ -727,7 +727,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:13",
-    "trans": "",
+    "trans": "그러나 우리는 분량 밖의 것들(아메트라)을 자랑하지 않고, 하나님께서 우리에게 나누어 주신 한계(카논)의 분량을 따라, 너희에게까지 이르는(에피케스타이) 분량을 따라 (자랑하리라)",
     "words": [
       {
         "g": "ἡμεῖς"
@@ -803,7 +803,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:14",
-    "trans": "",
+    "trans": "이는 우리가 너희에게 이르지 못한 자들처럼 우리 자신을 지나치게 뻗치는(휘페렉테이노멘) 것이 아니기 때문이니, 이는 우리가 그리스도의 복음 안에서 너희에게까지 먼저 이르렀기(에프타사멘) 때문이다",
     "words": [
       {
         "g": "οὐ"
@@ -867,7 +867,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:15",
-    "trans": "",
+    "trans": "우리는 분량 밖의 것들, 곧 다른 사람들의 수고들을 자랑하지 않고, 오히려 너희 믿음이 자라감에 따라 우리의 한계를 따라 너희 가운데서 크게 되어(메갈륀테나이) 넘치기를 소망하니",
     "words": [
       {
         "g": "οὐκ"
@@ -946,7 +946,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:16",
-    "trans": "",
+    "trans": "이는 너희 너머의 지역들(휘페레케이나)에 복음을 전하려는 것이요, 다른 사람의 한계 안에서 이미 준비된 것들을 자랑하지 않으려는 것이다",
     "words": [
       {
         "g": "εἰς"
@@ -992,7 +992,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:17",
-    "trans": "",
+    "trans": "그러나 자랑하는 자는 주 안에서 자랑하라",
     "words": [
       {
         "g": "Ὁ"
@@ -1017,7 +1017,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB10'] = [
   },
   {
     "ref": "고린도후서 10:18",
-    "trans": "",
+    "trans": "이는 자기를 추천하는 자가 인정받는 자(도키모스)가 아니요, 주께서 추천하시는 자가 (인정받는 자이기) 때문이다",
     "words": [
       {
         "g": "οὐ"

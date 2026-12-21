@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   {
     "ref": "요한계시록 20:1",
-    "trans": "",
+    "trans": "그리고 내가 보니, 한 천사가 무저갱의 열쇠와 큰 사슬(할뤼시스)을 그의 손에 가지고 하늘에서 내려왔다",
     "words": [
       {
         "g": "Καὶ"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:2",
-    "trans": "",
+    "trans": "그리고 그가 용, 곧 옛 뱀이요 마귀이며 사탄인 자를 붙잡아 천 년 동안 결박하여(에데센)",
     "words": [
       {
         "g": "καὶ"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:3",
-    "trans": "",
+    "trans": "무저갱에 던져 잠그고 그 위에 인봉하여(에스프라기센), 천 년이 차기까지 다시는 민족들을 미혹하지 못하게 하였다. 그 후에는 반드시 그가 잠시 동안 풀려나야 한다",
     "words": [
       {
         "g": "καὶ"
@@ -229,7 +229,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:4",
-    "trans": "",
+    "trans": "그리고 내가 왕좌들을 보니, 그 위에 앉은 자들이 있고 그들에게 심판하는 권한(크리마)이 주어졌다. 그리고 예수의 증언과 하나님의 말씀 때문에 목 베임을 당한(페펠레키스메논) 자들의 혼들과, 짐승과 그의 형상에게 경배하지 않고 이마와 손에 그의 표를 받지 않은 자들을 (내가 보았다). 그리고 그들이 살아나서 그리스도와 함께 천 년 동안 왕 노릇 하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -410,7 +410,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:5",
-    "trans": "",
+    "trans": "죽은 자들 가운데 나머지는 천 년이 차기까지 살아나지 못하였다. 이것이 첫째 부활(아나스타시스 헤 프로테)이다",
     "words": [
       {
         "g": "Οἱ"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:6",
-    "trans": "",
+    "trans": "첫째 부활에 참여하는(에콘 메로스) 자는 복이 있고 거룩하다. 둘째 죽음이 이들 위에 권세를 가지지 못하고, 오히려 그들이 하나님과 그리스도의 제사장들이 되어 천 년 동안 그와 함께 왕 노릇 하리라",
     "words": [
       {
         "g": "μακάριος"
@@ -574,7 +574,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:7",
-    "trans": "",
+    "trans": "그리고 천 년이 차면 사탄이 그의 옥에서 풀려나서",
     "words": [
       {
         "g": "Καὶ"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:8",
-    "trans": "",
+    "trans": "나와서 땅의 네 모퉁이에 있는 민족들, 곧 곡과 마곡을 미혹하여 전쟁을 위하여 그들을 모으리니, 그들의 수가 바다의 모래 같다",
     "words": [
       {
         "g": "καὶ"
@@ -717,7 +717,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:9",
-    "trans": "",
+    "trans": "그리고 그들이 땅의 넓은 곳(플라토스)으로 올라가서 성도들의 진영(파렘볼레)과 사랑하시는 도시를 둘러쌌다. 그러자 하늘에서 불이 내려와 그들을 삼켜 버렸다(카테파겐)",
     "words": [
       {
         "g": "Καὶ"
@@ -805,7 +805,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:10",
-    "trans": "",
+    "trans": "그리고 그들을 미혹하던 마귀는 불과 유황 못에 던져졌으니, 거기에는 짐승과 거짓 선지자도 있다. 그리고 그들은 밤낮 영원무궁토록 고난을 받으리라",
     "words": [
       {
         "g": "καὶ"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:11",
-    "trans": "",
+    "trans": "그리고 내가 크고 흰 왕좌와 그 위에 앉으신 이를 보니, 땅과 하늘이 그의 얼굴 앞에서 도망하여(에퓌겐) 그들의 자리를 찾지 못하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -987,7 +987,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:12",
-    "trans": "",
+    "trans": "그리고 내가 보니, 죽은 자들이 큰 자나 작은 자나 왕좌 앞에 서 있고, 책들이 펴졌다. 그리고 다른 책이 펴졌으니 생명책이다. 그리고 죽은 자들이 책들에 기록된 것들에 따라 그들의 행위들대로 심판을 받았다",
     "words": [
       {
         "g": "καὶ"
@@ -1108,7 +1108,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:13",
-    "trans": "",
+    "trans": "그리고 바다가 그 가운데 있는 죽은 자들을 내주고, 죽음과 하데스(음부)도 그 가운데 있는 죽은 자들을 내주니, 그들이 각각 자기 행위들대로 심판을 받았다",
     "words": [
       {
         "g": "καὶ"
@@ -1199,7 +1199,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:14",
-    "trans": "",
+    "trans": "그리고 죽음과 하데스가 불못에 던져졌다. 이것, 곧 불못이 둘째 죽음이다",
     "words": [
       {
         "g": "Καὶ"
@@ -1272,7 +1272,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation20'] = [
   },
   {
     "ref": "요한계시록 20:15",
-    "trans": "",
+    "trans": "그리고 누구든지 생명책에 기록되어 있지 않은 자는 불못에 던져졌다",
     "words": [
       {
         "g": "καὶ"

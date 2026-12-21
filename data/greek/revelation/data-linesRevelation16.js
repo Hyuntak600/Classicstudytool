@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   {
     "ref": "요한계시록 16:1",
-    "trans": "",
+    "trans": "그리고 내가 성전에서 나는 큰 음성이 일곱 천사에게 말하는 것을 들었다. \"가서 하나님의 분노의 일곱 대접을 땅에 쏟으라(에크케에테)\"",
     "words": [
       {
         "g": "Καὶ"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:2",
-    "trans": "",
+    "trans": "그러자 첫째 (천사)가 가서 그의 대접을 땅에 쏟으니, 짐승의 표를 가진 사람들과 그의 형상에게 경배하는 자들에게 악하고 독한 종기(헬코스)가 생겼다",
     "words": [
       {
         "g": "Καὶ"
@@ -189,7 +189,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:3",
-    "trans": "",
+    "trans": "그리고 둘째 (천사)가 그의 대접을 바다에 쏟으니, 바다가 죽은 자의 피같이 되어 바다 가운데 있는 모든 생명의 혼(프쉬케 조에스)이 죽었다",
     "words": [
       {
         "g": "Καὶ"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:4",
-    "trans": "",
+    "trans": "그리고 셋째 (천사)가 그의 대접을 강들과 물샘들에 쏟으니, 피가 되었다",
     "words": [
       {
         "g": "Καὶ"
@@ -329,7 +329,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:5",
-    "trans": "",
+    "trans": "그리고 내가 물들을 맡은 천사가 말하는 것을 들었다. \"지금도 계시고 전에도 계셨던 거룩하신 이(호시오스)여, 당신이 이렇게 심판하셨으니 의로우십니다",
     "words": [
       {
         "g": "Καὶ"
@@ -393,7 +393,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:6",
-    "trans": "",
+    "trans": "이는 그들이 성도들과 선지자들의 피를 흘렸으므로 당신이 그들에게 피를 마시게 하셨기 때문입니다. 그들은 (그것을 받기에) 합당합니다\"",
     "words": [
       {
         "g": "ὅτι"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:7",
-    "trans": "",
+    "trans": "그리고 내가 제단이 말하는 것을 들었다. \"그러합니다(나이), 전능하신 주 하나님이여, 당신의 심판들은 참되고 의롭습니다\"",
     "words": [
       {
         "g": "Καὶ"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:8",
-    "trans": "",
+    "trans": "그리고 넷째 (천사)가 그의 대접을 해에 쏟으니, 해가 불로 사람들을 태우는(카우마티사이) 것이 허락되었다",
     "words": [
       {
         "g": "Καὶ"
@@ -558,7 +558,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:9",
-    "trans": "",
+    "trans": "그러자 사람들이 크게 타는 열에 타서 이 재앙들을 다스리는 권세를 가지신 하나님의 이름을 모독하고, 회개하여 그에게 영광을 돌리지 않았다",
     "words": [
       {
         "g": "καὶ"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:10",
-    "trans": "",
+    "trans": "그리고 다섯째 (천사)가 그의 대접을 짐승의 왕좌에 쏟으니, 그의 나라가 어두워지고, 사람들이 고통(포노스) 때문에 자기 혀를 깨물었다(에마손토)",
     "words": [
       {
         "g": "Καὶ"
@@ -728,7 +728,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:11",
-    "trans": "",
+    "trans": "그리고 그들의 고통들과 그들의 종기들 때문에 하늘의 하나님을 모독하고 자기들의 행위들을 회개하지 않았다",
     "words": [
       {
         "g": "καὶ"
@@ -801,7 +801,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:12",
-    "trans": "",
+    "trans": "그리고 여섯째 (천사)가 그의 대접을 큰 강 유브라데에 쏟으니, 그 물이 말라서 해 돋는 곳에서 오는 왕들의 길이 예비되었다",
     "words": [
       {
         "g": "Καὶ"
@@ -895,7 +895,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:13",
-    "trans": "",
+    "trans": "그리고 내가 보니, 용의 입과 짐승의 입과 거짓 선지자(프슈도프로페테스)의 입에서 개구리들(바트라코이) 같은 더러운 영 셋이 나왔다",
     "words": [
       {
         "g": "Καὶ"
@@ -974,7 +974,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:14",
-    "trans": "",
+    "trans": "이는 그들이 표적들을 행하는 귀신들의 영들이기 때문이니, 그들이 온 세상의 왕들에게 가서 전능하신 하나님의 큰 날의 전쟁을 위하여 그들을 모으려는 것이다",
     "words": [
       {
         "g": "εἰσὶν"
@@ -1062,7 +1062,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:15",
-    "trans": "",
+    "trans": "\"보라, 내가 도둑같이 온다. 깨어 있어 자기 옷을 지켜 벌거벗고 다니지 않고 그의 부끄러움(아스케모쉬네)을 보이지 않는 자는 복이 있다\"",
     "words": [
       {
         "g": "Ἰδοὺ"
@@ -1132,7 +1132,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:16",
-    "trans": "",
+    "trans": "그리고 그들이 히브리어로 아마겟돈이라 일컫는 곳으로 그들을 모았다",
     "words": [
       {
         "g": "Καὶ"
@@ -1169,7 +1169,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:17",
-    "trans": "",
+    "trans": "그리고 일곱째 (천사)가 그의 대접을 공중(아에르)에 쏟으니, 성전에서 왕좌로부터 큰 음성이 나와 말하였다. \"이루어졌다(게고넨)\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1242,7 +1242,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:18",
-    "trans": "",
+    "trans": "그리고 번개들과 음성들과 우렛소리들이 있고 큰 지진이 일어났으니, 사람이 땅에 생긴 이래로 이같이 크고 이같이 강한 지진은 일어난 적이 없었다",
     "words": [
       {
         "g": "Καὶ"
@@ -1324,7 +1324,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:19",
-    "trans": "",
+    "trans": "그리고 그 큰 도시가 세 갈래로 갈라지고 민족들의 도시들도 무너졌다. 그리고 하나님께서 큰 바벨론을 기억하셔서 그녀에게 그의 맹렬한 진노(뛰모스 테스 오르게스)의 포도주 잔을 주셨다",
     "words": [
       {
         "g": "καὶ"
@@ -1433,7 +1433,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:20",
-    "trans": "",
+    "trans": "그리고 모든 섬이 도망하고 산들이 보이지 않았다",
     "words": [
       {
         "g": "Καὶ"
@@ -1464,7 +1464,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation16'] = [
   },
   {
     "ref": "요한계시록 16:21",
-    "trans": "",
+    "trans": "그리고 무게가 한 달란트쯤(탈란티아이아) 되는 큰 우박이 하늘에서 사람들 위에 내리니, 사람들이 그 우박의 재앙 때문에 하나님을 모독하였으니, 이는 그 재앙이 심히 컸기 때문이다",
     "words": [
       {
         "g": "καὶ"

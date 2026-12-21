@@ -35,3 +35,10 @@ data/**/_search.js
 
 # 데이터 검사 보고서(node scripts/check_data.mjs 가 만듦, 커밋하지 않음)
 docs/data-check.md
+
+# Cloudflare Worker 로컬 개발(wrangler dev) — 비밀값·로컬 D1
+.dev.vars
+.dev.vars.*
+.wrangler/
+.env.*
+!.env.example

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms128'] = [
   {
     "ref": "시편 128:1",
-    "trans": "올라감의 노래. 복되도다 여호와를 경외하는 모든 자, 그의 길들 안에서 걷는 자는.",
+    "trans": "올라감의 노래. 복되다 여호와를 경외하는 모든 자, 그의 길들 안에서 걷는 자는.",
     "words": [
       {
         "g": "שִׁיר"

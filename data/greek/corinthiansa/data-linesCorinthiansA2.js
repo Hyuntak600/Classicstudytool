@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   {
     "ref": "고린도전서 2:1",
-    "trans": "",
+    "trans": "그리고 형제들아, 내가 너희에게 갔을 때에 말이나 지혜의 뛰어남(휘페로케)을 따라 하나님의 비밀(뮈스테리온)을 너희에게 전하러(카탕겔론) 간 것이 아니었다",
     "words": [
       {
         "g": "Κἀγὼ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:2",
-    "trans": "",
+    "trans": "이는 내가 너희 가운데서 예수 그리스도, 곧 십자가에 못 박히신 그분 외에는 아무것도 알지 않기로 작정하였기(에크리나) 때문이다",
     "words": [
       {
         "g": "οὐ"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:3",
-    "trans": "",
+    "trans": "그리고 나는 약함(아스테네이아)과 두려움과 많은 떨림(트로모스) 가운데 너희에게 있었고",
     "words": [
       {
         "g": "κἀγὼ"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:4",
-    "trans": "",
+    "trans": "나의 말과 나의 전파함은 지혜의 설득하는(페이토스) 말들로 하지 않고, 영과 능력의 나타남(아포데익시스)으로 하였으니",
     "words": [
       {
         "g": "καὶ"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:5",
-    "trans": "",
+    "trans": "이는 너희의 믿음이 사람들의 지혜 안에 있지 않고 하나님의 능력 안에 있게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -270,7 +270,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:6",
-    "trans": "",
+    "trans": "그런데 우리가 온전한 자들(텔레이오이) 가운데서 지혜를 말하나, 이 세대의 지혜도 아니요 없어질(카타르구메논) 이 세대의 통치자들(아르콘테스)의 지혜도 아니다",
     "words": [
       {
         "g": "Σοφίαν"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:7",
-    "trans": "",
+    "trans": "오히려 우리는 비밀 안에 있는 하나님의 지혜, 곧 감추어져 있던(아포케크륌메네) 지혜를 말하니, 그것은 하나님께서 세대들 전에 우리의 영광을 위하여 미리 정하신(프로오리센) 것이다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:8",
-    "trans": "",
+    "trans": "이 세대의 통치자들 가운데 아무도 그것을 알지 못하였으니, 이는 만일 그들이 알았더라면 영광의 주를 십자가에 못 박지 않았을 것이기 때문이다",
     "words": [
       {
         "g": "ἣν"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:9",
-    "trans": "",
+    "trans": "오히려 기록된 바 \"눈이 보지 못하였고 귀가 듣지 못하였고 사람의 마음에 떠오르지 못한 것들, 곧 하나님께서 자기를 사랑하는 자들을 위하여 준비하신(헤토이마센) 것들이다\" 함과 같다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:10",
-    "trans": "",
+    "trans": "이는 하나님께서 성령을 통하여 그것들을 우리에게 계시하셨기(아페칼륍센) 때문이다. 이는 성령은 모든 것, 곧 하나님의 깊은 것들(바테)까지도 살피시기(에라우나) 때문이다",
     "words": [
       {
         "g": "Ἡμῖν"
@@ -599,7 +599,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:11",
-    "trans": "",
+    "trans": "이는 사람의 일들을 그 사람 속에 있는 그 사람의 영 외에 사람들 가운데 누가 알겠느냐? 이와 같이 하나님의 일들도 하나님의 영 외에는 아무도 알지 못하였다",
     "words": [
       {
         "g": "τίς"
@@ -693,7 +693,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:12",
-    "trans": "",
+    "trans": "그런데 우리는 세상의 영을 받지 않고 하나님으로부터 오신 영을 받았으니, 이는 우리가 하나님께서 은혜로 우리에게 주신(카리스텐타) 것들을 알게 하려는 것이다",
     "words": [
       {
         "g": "ἡμεῖς"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:13",
-    "trans": "",
+    "trans": "우리가 그것들을 말하되 사람의 지혜가 가르친 말들로 하지 않고 성령이 가르치신 것들로 하니, 영적인 것들을 영적인 것들로 견주어 풀이한다(쉉크리논테스)",
     "words": [
       {
         "g": "ἃ"
@@ -824,7 +824,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:14",
-    "trans": "",
+    "trans": "그런데 혼에 속한 사람(프쉬키코스 안트로포스)은 하나님의 영의 일들을 받지 않으니, 이는 그것들이 그에게는 어리석음이기 때문이요, 그것들은 영적으로 분별되기(아나크리네타이) 때문에 그가 알 수도 없다",
     "words": [
       {
         "g": "Ψυχικὸς"
@@ -894,7 +894,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:15",
-    "trans": "",
+    "trans": "그러나 영적인 자(프뉴마티코스)는 모든 것을 분별하나, 그 자신은 아무에게도 분별을 받지 않는다",
     "words": [
       {
         "g": "ὁ"
@@ -934,7 +934,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA2'] = [
   },
   {
     "ref": "고린도전서 2:16",
-    "trans": "",
+    "trans": "이는 \"누가 주의 마음(누스)을 알아서 그를 가르치겠느냐(쉼비바세이)?\" 하였기 때문이다. 그러나 우리는 그리스도의 마음을 가지고 있다",
     "words": [
       {
         "g": "Τίς"

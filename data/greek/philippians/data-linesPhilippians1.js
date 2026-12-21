@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   {
     "ref": "빌립보서 1:1",
-    "trans": "",
+    "trans": "그리스도 예수의 종들(둘로이)인 바울과 디모데는 빌립보(필립포이)에 있는 그리스도 예수 안의 모든 성도와 감독들(에피스코포이)과 집사들(디아코노이)에게 (편지한다)",
     "words": [
       {
         "g": "Παῦλος"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:2",
-    "trans": "",
+    "trans": "우리 아버지 하나님과 주 예수 그리스도로부터 은혜와 평화가 너희에게 있기를",
     "words": [
       {
         "g": "Χάρις"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:3",
-    "trans": "",
+    "trans": "내가 너희를 생각할(므네이아) 때마다 나의 하나님께 감사하며",
     "words": [
       {
         "g": "Εὐχαριστῶ"
@@ -148,7 +148,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:4",
-    "trans": "",
+    "trans": "나의 모든 간구에서 너희 모두를 위하여 항상 기쁨으로 간구하니(데에신 포이우메노스)",
     "words": [
       {
         "g": "πάντοτε"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:5",
-    "trans": "",
+    "trans": "이는 너희가 첫날부터 지금까지 복음에 참여하였기(코이노니아) 때문이다",
     "words": [
       {
         "g": "ἐπὶ"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:6",
-    "trans": "",
+    "trans": "나는 바로 이것을 확신한다(페포이토스). 너희 안에서 선한 일을 시작하신 이가 그리스도 예수의 날까지 그것을 이루시리라(에피텔레세이)는 것이다",
     "words": [
       {
         "g": "πεποιθὼς"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:7",
-    "trans": "",
+    "trans": "내가 너희 모두에 대하여 이렇게 생각하는 것이 마땅하니, 이는 너희가 내 마음에 있기 때문이며, 나의 매임(데스모이)과 복음을 변호하고(아폴로기아) 확증하는(베바이오시스) 일에 너희가 다 나와 함께 은혜에 참여한 자들(쉉코이노노이)이기 때문이다",
     "words": [
       {
         "g": "Καθώς"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:8",
-    "trans": "",
+    "trans": "이는 내가 그리스도 예수의 심장(스플랑크나)으로 너희 모두를 얼마나 사모하는지(에피포토) 하나님께서 나의 증인이시기 때문이다",
     "words": [
       {
         "g": "μάρτυς"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:9",
-    "trans": "",
+    "trans": "그리고 내가 이것을 기도한다. 너희의 사랑이 지식(에피그노시스)과 모든 분별력(아이스테시스) 안에서 더욱더 넘치게 하여",
     "words": [
       {
         "g": "Καὶ"
@@ -517,7 +517,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:10",
-    "trans": "",
+    "trans": "너희가 더 나은 것들(디아페론타)을 분별하게 하고, 그리스도의 날까지 순전하고(에일리크리네이스) 걸림이 없는 자들(아프로스코포이)이 되어",
     "words": [
       {
         "g": "εἰς"
@@ -566,7 +566,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:11",
-    "trans": "",
+    "trans": "예수 그리스도를 통하여 나는 의의 열매로 가득 채워져서(페플레로메노이) 하나님의 영광과 찬양에 이르게 하려는 것이다",
     "words": [
       {
         "g": "πεπληρωμένοι"
@@ -609,7 +609,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:12",
-    "trans": "",
+    "trans": "그런데 형제들아, 나에게 일어난 일들이 오히려 복음의 진전(프로코페)에 이르게 된 것을 너희가 알기를 원한다",
     "words": [
       {
         "g": "Γινώσκειν"
@@ -661,7 +661,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:13",
-    "trans": "",
+    "trans": "그리하여 나의 매임이 그리스도 안에서 된 것임이 온 근위대(프라이토리온)와 그 밖의 모든 사람에게 드러나게 되었고",
     "words": [
       {
         "g": "ὥστε"
@@ -716,7 +716,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:14",
-    "trans": "",
+    "trans": "형제들 가운데 대부분이 나의 매임으로 인하여 주 안에서 확신을 얻어 두려움 없이 말씀을 더욱 담대하게 말하게 되었다",
     "words": [
       {
         "g": "καὶ"
@@ -774,7 +774,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:15",
-    "trans": "",
+    "trans": "어떤 이들은 질투(프토노스)와 다툼으로, 어떤 이들은 좋은 뜻(유도키아)으로 그리스도를 전파한다",
     "words": [
       {
         "g": "Τινὲς"
@@ -826,7 +826,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:16",
-    "trans": "",
+    "trans": "이 사람들은 내가 복음을 변호하기 위하여 세움을 받은(케이마이) 줄을 알고 사랑으로부터 (전파하나)",
     "words": [
       {
         "g": "οἱ"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:17",
-    "trans": "",
+    "trans": "저 사람들은 이기적 야망(에리테이아)으로부터 그리스도를 전하니, 순수하지(하그노스) 않게 나의 매임에 환난을 더하려고 생각한다",
     "words": [
       {
         "g": "οἱ"
@@ -918,7 +918,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:18",
-    "trans": "",
+    "trans": "그러면 무엇이냐? 겉치레(프로파시스)로 하든지 참으로 하든지 어떤 방식으로든 그리스도가 전파되는 것뿐이니, 이 일에 내가 기뻐한다. 그리고 또 기뻐하리라",
     "words": [
       {
         "g": "Τί"
@@ -982,7 +982,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:19",
-    "trans": "",
+    "trans": "이는 이것이 너희의 간구와 예수 그리스도의 영의 도우심(에피코레기아)을 통하여 나의 구원에 이르게 될(아포베세타이) 줄을 내가 알기 때문이니",
     "words": [
       {
         "g": "οἶδα"
@@ -1043,7 +1043,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:20",
-    "trans": "",
+    "trans": "나의 간절한 기대(아포카라도키아)와 소망을 따라, 내가 아무 일에도 부끄러움을 당하지 않고, 오히려 모든 담대함 가운데 항상 그러하였듯이 지금도 살든지 죽든지 내 몸에서 그리스도가 존귀하게 되시리라(메갈륀테세타이)는 것이다",
     "words": [
       {
         "g": "κατὰ"
@@ -1140,7 +1140,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:21",
-    "trans": "",
+    "trans": "이는 나에게 사는 것은 그리스도요 죽는 것도 유익(케르도스)이기 때문이다",
     "words": [
       {
         "g": "Ἐμοὶ"
@@ -1174,7 +1174,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:22",
-    "trans": "",
+    "trans": "그런데 만일 육체로 사는 것, 이것이 나에게 일의 열매라면, 무엇을 택해야 할지(하이레소마이) 나는 알지 못한다",
     "words": [
       {
         "g": "εἰ"
@@ -1226,7 +1226,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:23",
-    "trans": "",
+    "trans": "내가 그 둘 사이에 끼어 있으니(쉬네코마이), 떠나서(아날뤼사이) 그리스도와 함께 있기를 원하니(에피튀미아) 그것이 훨씬 더 좋으나",
     "words": [
       {
         "g": "συνέχομαι"
@@ -1290,7 +1290,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:24",
-    "trans": "",
+    "trans": "육체 안에 머물러 있는 것이 너희를 위하여 더 필요하다(아낭카이오테론)",
     "words": [
       {
         "g": "τὸ"
@@ -1324,7 +1324,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:25",
-    "trans": "",
+    "trans": "그리고 내가 이것을 확신하므로, 너희 믿음의 진전과 기쁨을 위하여 내가 머물러 있고 너희 모두와 함께 계속 있으리라(파라메노)는 것을 안다",
     "words": [
       {
         "g": "Καὶ"
@@ -1385,7 +1385,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:26",
-    "trans": "",
+    "trans": "이는 내가 다시 너희에게 감으로써 나로 인하여 너희의 자랑이 그리스도 예수 안에서 넘치게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -1443,7 +1443,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:27",
-    "trans": "",
+    "trans": "오직 너희는 그리스도의 복음에 합당하게 시민으로 살라(폴리튜에스테). 이는 내가 가서 너희를 보든지 떠나 있든지 너희에 관하여 듣기를, 너희가 한 영 안에 굳게 서서 한마음(미아 프쉬케)으로 복음의 믿음을 위하여 함께 싸우며(쉬나틀룬테스)",
     "words": [
       {
         "g": "Μόνον"
@@ -1543,7 +1543,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:28",
-    "trans": "",
+    "trans": "대적하는 자들에게 아무 일에도 놀라지(프튀로메노이) 않는다는 것을 (들으려는) 것이다. 이것이 그들에게는 멸망의 증거(엔데익시스)요 너희에게는 구원의 (증거니), 이것은 하나님으로부터 난 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -1610,7 +1610,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:29",
-    "trans": "",
+    "trans": "이는 그리스도를 위하여 너희에게 은혜로 주어진(에카리스테) 것이 그를 믿는 것뿐 아니라 그를 위하여 고난을 받는 것이기도 하기 때문이니",
     "words": [
       {
         "g": "ὅτι"
@@ -1671,7 +1671,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians1'] = [
   },
   {
     "ref": "빌립보서 1:30",
-    "trans": "",
+    "trans": "너희가 내 안에서 본 것, 그리고 지금 내 안에 있다고 듣는 것과 같은 싸움(아곤)을 너희도 하고 있다",
     "words": [
       {
         "g": "τὸν"

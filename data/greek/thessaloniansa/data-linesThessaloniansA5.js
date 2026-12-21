@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   {
     "ref": "데살로니가전서 5:1",
-    "trans": "",
+    "trans": "그런데 형제들아, 때들(크로노이)과 시기들(카이로이)에 관하여는 너희에게 쓸 필요가 없으니",
     "words": [
       {
         "g": "Περὶ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:2",
-    "trans": "",
+    "trans": "이는 주의 날이 밤에 도둑(클렙테스)같이 그렇게 오는 줄을 너희 자신이 정확히(아크리보스) 알기 때문이다",
     "words": [
       {
         "g": "αὐτοὶ"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:3",
-    "trans": "",
+    "trans": "그들이 \"평화롭고 안전하다(아스팔레이아)\" 하고 말할 그때에 갑작스러운(아이프니디오스) 멸망(올레트로스)이 그들에게 닥치리니(에피스타타이), 임신한 여자에게 해산의 고통(오딘)이 닥치는 것과 같아서 그들이 결코 피하지(엑퓌고신) 못하리라",
     "words": [
       {
         "g": "ὅταν"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:4",
-    "trans": "",
+    "trans": "그러나 형제들아, 너희는 어둠 가운데 있지 않으니, 이는 그 날이 도둑같이 너희에게 닥치지(카탈라베) 않게 하려는 것이다",
     "words": [
       {
         "g": "Ὑμεῖς"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:5",
-    "trans": "",
+    "trans": "이는 너희는 다 빛의 아들들이요 낮의 아들들이기 때문이다. 우리는 밤이나 어둠에 속하지 않았다",
     "words": [
       {
         "g": "πάντες"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:6",
-    "trans": "",
+    "trans": "그러므로 우리는 다른 사람들과 같이 자지(카튜도멘) 말고 오히려 깨어 있고(그레고로멘) 정신을 차리자(네포멘)",
     "words": [
       {
         "g": "ἄρα"
@@ -304,7 +304,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:7",
-    "trans": "",
+    "trans": "이는 자는 자들은 밤에 자고 술 취하는 자들은 밤에 취하기 때문이다",
     "words": [
       {
         "g": "οἱ"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:8",
-    "trans": "",
+    "trans": "그러나 우리는 낮에 속하였으니, 믿음과 사랑의 가슴막이(토락스)를 입고 구원의 소망의 투구(페리케팔라이아)를 쓰고 정신을 차리자",
     "words": [
       {
         "g": "ἡμεῖς"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:9",
-    "trans": "",
+    "trans": "이는 하나님께서 우리를 진노에 이르도록 세우지 않으시고, 우리 주 예수 그리스도를 통하여 구원을 얻도록(에이스 페리포이에신) 세우셨기 때문이니",
     "words": [
       {
         "g": "ὅτι"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:10",
-    "trans": "",
+    "trans": "그는 우리를 위하여 죽으셨으니, 이는 우리가 깨어 있든지 자든지 그와 함께 살게 하려는 것이다",
     "words": [
       {
         "g": "τοῦ"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:11",
-    "trans": "",
+    "trans": "그러므로 너희가 지금 하는 것같이 서로 위로하고 서로를 세우라(오이코도메이테)",
     "words": [
       {
         "g": "Διὸ"
@@ -537,7 +537,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:12",
-    "trans": "",
+    "trans": "그런데 형제들아, 우리가 너희에게 구한다. 너희 가운데서 수고하고 주 안에서 너희를 다스리며(프로이스타메누스) 너희를 훈계하는 자들을 알아주고",
     "words": [
       {
         "g": "Ἐρωτῶμεν"
@@ -595,7 +595,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:13",
-    "trans": "",
+    "trans": "그들의 일 때문에 사랑 안에서 그들을 지극히(휘페레크페릿수) 존경하라(헤게이스타이). 너희끼리 평화롭게 지내라",
     "words": [
       {
         "g": "καὶ"
@@ -641,7 +641,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:14",
-    "trans": "",
+    "trans": "그런데 형제들아, 우리가 너희에게 권한다. 무질서한 자들(아탁토이)을 훈계하고, 마음이 약한 자들(올리고프쉬코이)을 위로하고, 약한 자들을 붙들어 주고(안테케스테), 모든 사람에게 오래 참으라",
     "words": [
       {
         "g": "Παρακαλοῦμεν"
@@ -696,7 +696,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:15",
-    "trans": "",
+    "trans": "아무도 누구에게 악을 악으로 갚지 않도록 살피고, 오히려 서로에게와 모든 사람에게 항상 선한 것을 좇으라",
     "words": [
       {
         "g": "Ὁρᾶτε"
@@ -760,7 +760,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:16",
-    "trans": "",
+    "trans": "항상 기뻐하라",
     "words": [
       {
         "g": "Πάντοτε"
@@ -773,7 +773,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:17",
-    "trans": "",
+    "trans": "끊임없이(아디알레잎토스) 기도하라",
     "words": [
       {
         "g": "ἀδιαλείπτως"
@@ -786,7 +786,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:18",
-    "trans": "",
+    "trans": "모든 일에 감사하라. 이는 이것이 그리스도 예수 안에서 너희를 향한 하나님의 뜻이기 때문이다",
     "words": [
       {
         "g": "ἐν"
@@ -829,7 +829,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:19",
-    "trans": "",
+    "trans": "성령을 끄지(스벤뉘테) 말라",
     "words": [
       {
         "g": "Τὸ"
@@ -848,7 +848,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:20",
-    "trans": "",
+    "trans": "예언들을 업신여기지 말라",
     "words": [
       {
         "g": "προφητείας"
@@ -864,7 +864,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:21",
-    "trans": "",
+    "trans": "모든 것을 시험하여(도키마제테) 좋은 것을 붙들라(카테케테)",
     "words": [
       {
         "g": "πάντα"
@@ -889,7 +889,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:22",
-    "trans": "",
+    "trans": "악한 것은 모든 모양(에이도스)이라도 멀리하라",
     "words": [
       {
         "g": "ἀπὸ"
@@ -911,7 +911,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:23",
-    "trans": "",
+    "trans": "평화의 하나님께서 친히 너희를 온전히(홀로텔레이스) 거룩하게 하시고, 너희의 온전한(홀로클레론) 영과 혼과 몸이 우리 주 예수 그리스도께서 오실 때에 흠 없이 지켜지기를(테레테에이) 바란다",
     "words": [
       {
         "g": "Αὐτὸς"
@@ -1008,7 +1008,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:24",
-    "trans": "",
+    "trans": "너희를 부르시는 이는 신실하시니, 그가 또한 이루시리라",
     "words": [
       {
         "g": "πιστὸς"
@@ -1036,7 +1036,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:25",
-    "trans": "",
+    "trans": "형제들아, 우리를 위하여서도 기도하라",
     "words": [
       {
         "g": "Ἀδελφοί,"
@@ -1058,7 +1058,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:26",
-    "trans": "",
+    "trans": "거룩한 입맞춤으로 모든 형제에게 문안하라",
     "words": [
       {
         "g": "Ἀσπάσασθε"
@@ -1086,7 +1086,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:27",
-    "trans": "",
+    "trans": "내가 주를 두고 너희에게 엄히 명한다(에노르키조). 이 편지를 모든 형제에게 읽어 주라",
     "words": [
       {
         "g": "Ἐνορκίζω"
@@ -1123,7 +1123,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA5'] = [
   },
   {
     "ref": "데살로니가전서 5:28",
-    "trans": "",
+    "trans": "우리 주 예수 그리스도의 은혜가 너희와 함께 있기를",
     "words": [
       {
         "g": "Ἡ"

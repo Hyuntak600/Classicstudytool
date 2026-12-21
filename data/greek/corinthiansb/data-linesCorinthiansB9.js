@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   {
     "ref": "고린도후서 9:1",
-    "trans": "",
+    "trans": "이는 성도들을 위한 섬김(디아코니아)에 관하여는 내가 너희에게 쓰는 것이 나에게 쓸데없기(페릿손) 때문이다",
     "words": [
       {
         "g": "Περὶ"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:2",
-    "trans": "",
+    "trans": "이는 내가 너희의 열의(프로튀미아)를 알기 때문이니, 내가 그것으로 마케도니아 사람들에게 너희를 위하여 자랑하여, 아가야가 작년부터 준비되었다(파레스큐아스타이) 하였다. 그리고 너희의 열심이 많은 사람을 분발하게 하였다(에레티센)",
     "words": [
       {
         "g": "οἶδα"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:3",
-    "trans": "",
+    "trans": "그런데 내가 형제들을 보냈으니, 이는 이 일에 너희를 위한 우리의 자랑이 헛되지(케노테) 않게 하고, 내가 말한 대로 너희가 준비되어 있게 하려는 것이다",
     "words": [
       {
         "g": "Ἔπεμψα"
@@ -202,7 +202,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:4",
-    "trans": "",
+    "trans": "혹시 마케도니아 사람들이 나와 함께 가서 너희가 준비되지 않은(아파라스큐아스투스) 것을 보면, 너희는 말할 것도 없고 우리가 이 확신(휘포스타시스) 안에서 부끄러움을 당할까 함이다",
     "words": [
       {
         "g": "μή"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:5",
-    "trans": "",
+    "trans": "그러므로 내가 형제들에게 권하여 그들이 먼저 너희에게 가서 너희가 전에 약속한(프로에펭겔메네) 축복의 선물(율로기아)을 미리 준비하게(프로카타르티소신) 하는 것이 필요하다고 생각하였으니, 이는 그것이 축복의 선물로 준비되고 억지로 빼앗는 것(플레오넥시아)으로 준비되지 않게 하려는 것이다",
     "words": [
       {
         "g": "ἀναγκαῖον"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:6",
-    "trans": "",
+    "trans": "그런데 이것은 (곧 이러하다). 아껴서(페이도메노스) 뿌리는 자는 아껴서 거두고, 축복으로(에프 율로기아이스) 뿌리는 자는 축복으로 거두리라",
     "words": [
       {
         "g": "Τοῦτο"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:7",
-    "trans": "",
+    "trans": "각 사람은 마음에 정한(프로에레타이) 대로 하고, 근심으로나 억지로(엑스 아낭케스) 하지 말라. 이는 하나님께서 즐거이 내는 자(힐라로스 도테스)를 사랑하시기 때문이다",
     "words": [
       {
         "g": "ἕκαστος"
@@ -473,7 +473,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:8",
-    "trans": "",
+    "trans": "그런데 하나님께서는 모든 은혜를 너희에게 넘치게 하실 능력이 있으시니(뒤나테이), 이는 너희가 모든 일에 항상 모든 것이 넉넉하여(아우타르케이아) 모든 선한 일에 넘치게 하려는 것이다",
     "words": [
       {
         "g": "δυνατεῖ"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:9",
-    "trans": "",
+    "trans": "기록된 바 \"그가 흩어 가난한 자들(페네테스)에게 주었으니, 그의 의가 영원히 남아 있다\" 함과 같다",
     "words": [
       {
         "g": "καθὼς"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:10",
-    "trans": "",
+    "trans": "그런데 뿌리는 자에게 씨(스포로스)와 먹을 양식을 공급하시는(에피코레곤) 이가 너희의 씨를 공급하시고 많게 하시며(플레튀네이), 너희 의의 열매들(게네마타)을 자라게 하시리라",
     "words": [
       {
         "g": "Ὁ"
@@ -665,7 +665,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:11",
-    "trans": "",
+    "trans": "너희가 모든 일에 부요하게 되어 모든 너그러움(하플로테스)에 이르리니, 그것이 우리를 통하여 하나님께 감사를 이룬다",
     "words": [
       {
         "g": "ἐν"
@@ -711,7 +711,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:12",
-    "trans": "",
+    "trans": "이는 이 봉사(레이투르기아)의 섬김이 성도들의 부족한 것들을 채울(프로사나플레루사) 뿐 아니라, 많은 감사를 통하여 하나님께 넘치기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -784,7 +784,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:13",
-    "trans": "",
+    "trans": "이 섬김의 증거(도키메)를 통하여 그들이 그리스도의 복음에 대한 너희의 고백(호몰로기아)의 순종과, 그들과 모든 사람을 향한 너희 사귐의 너그러움으로 인하여 하나님께 영광을 돌리며",
     "words": [
       {
         "g": "διὰ"
@@ -878,7 +878,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:14",
-    "trans": "",
+    "trans": "너희에게 주신 하나님의 지극히 큰(휘페르발루산) 은혜 때문에 너희를 사모하여(에피포툰톤) 너희를 위한 간구로 (하나님께 영광을 돌린다)",
     "words": [
       {
         "g": "καὶ"
@@ -930,7 +930,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB9'] = [
   },
   {
     "ref": "고린도후서 9:15",
-    "trans": "",
+    "trans": "말로 다 할 수 없는(아넥디에게토스) 그의 선물(도레아)로 인하여 하나님께 감사한다",
     "words": [
       {
         "g": "Χάρις"

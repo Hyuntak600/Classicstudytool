@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   {
     "ref": "요한일서 1:1",
-    "trans": "",
+    "trans": "처음부터 있었던 것, 우리가 들은 것, 우리 눈으로 본 것, 우리가 주목하여 보고(에떼아사메따) 우리 손으로 만진(에프셀라페산) 것, 곧 생명의 말씀(로고스)에 관하여",
     "words": [
       {
         "g": "Ὃ"
@@ -80,7 +80,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   },
   {
     "ref": "요한일서 1:2",
-    "trans": "",
+    "trans": "그리고 그 생명이 나타나셨고(에파네로떼), 우리가 보았고 증언하며 아버지와 함께 계시다가 우리에게 나타나신 영원한 생명을 너희에게 전한다(아팡겔로멘)",
     "words": [
       {
         "g": "καὶ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   },
   {
     "ref": "요한일서 1:3",
-    "trans": "",
+    "trans": "우리가 보고 들은 것을 너희에게도 전하니, 이는 너희도 우리와 사귐(코이노니아)을 가지게 하려는 것이다. 그런데 우리의 사귐은 아버지와 그의 아들 예수 그리스도와 함께하는 것이다",
     "words": [
       {
         "g": "ὃ"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   },
   {
     "ref": "요한일서 1:4",
-    "trans": "",
+    "trans": "그리고 우리가 이것들을 쓰는 것은 우리 기쁨이 충만하게 되게(페플레로메네) 하려는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   },
   {
     "ref": "요한일서 1:5",
-    "trans": "",
+    "trans": "그리고 우리가 그에게서 듣고 너희에게 전하는 소식(앙겔리아)은 이것이니, 하나님은 빛이시고 그에게는 어두움(스코티아)이 조금도 없다는 것이다",
     "words": [
       {
         "g": "Καὶ"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   },
   {
     "ref": "요한일서 1:6",
-    "trans": "",
+    "trans": "만일 우리가 그와 사귐이 있다고 말하면서 어두움 가운데 행하면(페리파토멘), 우리는 거짓말을 하는 것이요 진리를 행하지 않는 것이다",
     "words": [
       {
         "g": "Ἐὰν"
@@ -430,7 +430,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   },
   {
     "ref": "요한일서 1:7",
-    "trans": "",
+    "trans": "그러나 그가 빛 가운데 계신 것같이 우리도 빛 가운데 행하면 우리가 서로 사귐이 있고, 그의 아들 예수의 피가 우리를 모든 죄에서 깨끗하게 한다(카따리제이)",
     "words": [
       {
         "g": "ἐὰν"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   },
   {
     "ref": "요한일서 1:8",
-    "trans": "",
+    "trans": "만일 우리가 죄가 없다고 말하면 우리는 자신을 속이는(플라노멘) 것이요 진리가 우리 안에 있지 않다",
     "words": [
       {
         "g": "Ἐὰν"
@@ -570,7 +570,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   },
   {
     "ref": "요한일서 1:9",
-    "trans": "",
+    "trans": "만일 우리가 우리 죄들을 고백하면(호몰로고멘), 그는 신실하시고 의로우셔서 우리 죄들을 용서하시고 우리를 모든 불의에서 깨끗하게 하신다",
     "words": [
       {
         "g": "ἐὰν"
@@ -637,7 +637,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA1'] = [
   },
   {
     "ref": "요한일서 1:10",
-    "trans": "",
+    "trans": "만일 우리가 죄를 짓지 않았다고 말하면 우리는 그를 거짓말쟁이(프슈스테스)로 만드는 것이요 그의 말씀이 우리 안에 있지 않다",
     "words": [
       {
         "g": "ἐὰν"

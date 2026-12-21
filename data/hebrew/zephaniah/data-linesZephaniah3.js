@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesZephaniah3'] = [
   {
     "ref": "스바냐 3:1",
-    "trans": "화로다(호이), 반역하고(모르아) 더럽혀진 성읍, 압제하는 성읍(하이르 하요나)이여!",
+    "trans": "화가 있다(호이), 반역하고(모르아) 더럽혀진 성읍, 압제하는 성읍(하이르 하요나)이여!",
     "words": [
       {
         "g": "הוֹי"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesZephaniah3'] = [
   },
   {
     "ref": "스바냐 3:2",
-    "trans": "그녀가 목소리를 듣지 않고, 징계(무사르)를 받지 않으며, 여호와를 의지하지 않고, 그녀의 하나님께 가까이 가지 않았도다",
+    "trans": "그녀가 목소리를 듣지 않고, 징계(무사르)를 받지 않으며, 여호와를 의지하지 않고, 그녀의 하나님께 가까이 가지 않았다",
     "words": [
       {
         "g": "לֹא"

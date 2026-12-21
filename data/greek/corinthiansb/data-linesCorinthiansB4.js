@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   {
     "ref": "고린도후서 4:1",
-    "trans": "",
+    "trans": "이 때문에 우리가 긍휼히 여김을 받은 대로 이 직분(디아코니아)을 가지고 있으니 낙심하지(엥카쿠멘) 않는다",
     "words": [
       {
         "g": "Διὰ"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:2",
-    "trans": "",
+    "trans": "오히려 부끄러움의 숨은 것들을 버렸으니(아페이파메타), 간교함(파누르기아) 가운데 걷지 않고 하나님의 말씀을 혼잡하게 하지도(돌룬테스) 않으며, 오히려 진리를 드러냄(파네로시스)으로 하나님 앞에서 모든 사람의 양심을 향하여 우리 자신을 추천한다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:3",
-    "trans": "",
+    "trans": "그런데 만일 우리의 복음이 가려져(케칼륌메논) 있다면, 멸망하는 자들 가운데서 가려져 있는 것이다",
     "words": [
       {
         "g": "Εἰ"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:4",
-    "trans": "",
+    "trans": "그들 가운데서 이 세대의 신(호 테오스 투 아이오노스 투투)이 믿지 않는 자들의 생각들(노에마타)을 눈멀게 하여(에튀플로센), 하나님의 형상(에이콘)이신 그리스도의 영광의 복음의 빛(포티스모스)이 비치지(아우가사이) 못하게 하였다",
     "words": [
       {
         "g": "ἐν"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:5",
-    "trans": "",
+    "trans": "이는 우리가 우리 자신을 전파하지 않고 주(퀴리오스)이신 예수 그리스도를 전파하며, 우리 자신은 예수 때문에 너희의 종들로 (전파하기) 때문이다",
     "words": [
       {
         "g": "Οὐ"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:6",
-    "trans": "",
+    "trans": "이는 \"어둠에서 빛이 비치리라\" 하고 말씀하신 하나님께서 우리 마음에 비추셔서(엘람프센), 예수 그리스도의 얼굴에 있는 하나님의 영광을 아는 지식의 빛을 주셨기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:7",
-    "trans": "",
+    "trans": "그런데 우리가 이 보배(테사우로스)를 질그릇들(오스트라키나 스큐에) 안에 가지고 있으니, 이는 능력의 지극히 큼(휘페르볼레)이 하나님께 속한 것이요 우리에게서 난 것이 아님을 (나타내려는) 것이다",
     "words": [
       {
         "g": "Ἔχομεν"
@@ -482,7 +482,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:8",
-    "trans": "",
+    "trans": "우리가 모든 일에 짓눌려도(틀리보메노이) 꼼짝 못하게 되지(스테노코루메노이) 않고, 길이 막혀도(아포루메노이) 아주 막히지(엑사포루메노이) 않으며",
     "words": [
       {
         "g": "ἐν"
@@ -519,7 +519,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:9",
-    "trans": "",
+    "trans": "박해를 받아도 버림받지(엥카탈레이포메노이) 않고, 거꾸러뜨려져도(카타발로메노이) 망하지 않는다",
     "words": [
       {
         "g": "διωκόμενοι"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:10",
-    "trans": "",
+    "trans": "우리가 항상 예수의 죽어 감(네크로시스)을 몸에 지니고 다니니(페리페론테스), 이는 예수의 생명도 우리 몸에 드러나게 하려는 것이다",
     "words": [
       {
         "g": "πάντοτε"
@@ -617,7 +617,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:11",
-    "trans": "",
+    "trans": "이는 살아 있는 우리가 항상 예수 때문에 죽음에 넘겨지니, 이는 예수의 생명도 우리의 죽을 육체에 드러나게 하려는 것이기 때문이다",
     "words": [
       {
         "g": "ἀεὶ"
@@ -690,7 +690,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:12",
-    "trans": "",
+    "trans": "그러므로 죽음은 우리 안에서 역사하고(에네르게이타이), 생명은 너희 안에서 (역사한다)",
     "words": [
       {
         "g": "ὥστε"
@@ -730,7 +730,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:13",
-    "trans": "",
+    "trans": "그런데 우리가 \"내가 믿었으므로 말하였다\" 하고 기록된 것을 따라 같은 믿음의 영을 가지고 있으니, 우리도 믿으므로 또한 말한다",
     "words": [
       {
         "g": "Ἔχοντες"
@@ -794,7 +794,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:14",
-    "trans": "",
+    "trans": "이는 주 예수를 일으키신 이가 우리도 예수와 함께 일으키시고 너희와 함께 (자기 앞에) 세우실(파라스테세이) 줄을 우리가 알기 때문이다",
     "words": [
       {
         "g": "εἰδότες"
@@ -849,7 +849,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:15",
-    "trans": "",
+    "trans": "이는 모든 것이 너희를 위함이니, 이는 은혜가 더 많은 사람을 통하여 더하여져(플레오나사사) 감사가 넘쳐서(페릿슈세) 하나님의 영광에 이르게 하려는 것이다",
     "words": [
       {
         "g": "τὰ"
@@ -916,7 +916,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:16",
-    "trans": "",
+    "trans": "그러므로 우리가 낙심하지 않는다. 오히려 우리의 겉사람(호 엑소 안트로포스)은 낡아져 가나(디아프테이레타이) 우리의 속사람은 날마다 새로워진다(아나카이누타이)",
     "words": [
       {
         "g": "Διὸ"
@@ -980,7 +980,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:17",
-    "trans": "",
+    "trans": "이는 우리가 잠시 받는(파라우티카) 가벼운(엘라프론) 환난이 지극히 크고 넘치도록 영원한 영광의 무게(바로스)를 우리에게 이루어 주기(카테르가제타이) 때문이니",
     "words": [
       {
         "g": "τὸ"
@@ -1035,7 +1035,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB4'] = [
   },
   {
     "ref": "고린도후서 4:18",
-    "trans": "",
+    "trans": "우리가 보이는 것들을 바라보지(스코푼톤) 않고 보이지 않는 것들을 (바라보기) 때문이다. 이는 보이는 것들은 잠깐이요(프로스카이라) 보이지 않는 것들은 영원하기 때문이다",
     "words": [
       {
         "g": "μὴ"

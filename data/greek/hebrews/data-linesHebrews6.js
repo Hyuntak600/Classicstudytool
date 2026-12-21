@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   {
     "ref": "히브리서 6:1",
-    "trans": "",
+    "trans": "그러므로 우리가 그리스도에 관한 초보의 말씀을 떠나 온전함(텔레이오테스)으로 나아가자(페로메타). 죽은 행위들로부터의 회개와 하나님을 향한 믿음의 터를 다시 닦지(카타발로메노이) 말고",
     "words": [
       {
         "g": "Διὸ"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:2",
-    "trans": "",
+    "trans": "씻음들(밥티스모이)에 관한 가르침과 안수와 죽은 자들의 부활과 영원한 심판의 (터를 다시 닦지 말자)",
     "words": [
       {
         "g": "βαπτισμῶν"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:3",
-    "trans": "",
+    "trans": "하나님께서 허락하시면(에피트레페) 우리가 이것을 하리라",
     "words": [
       {
         "g": "καὶ"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:4",
-    "trans": "",
+    "trans": "이는 한 번(하팍스) 빛을 받고(포티스텐타스) 하늘의 선물을 맛보고 성령에 참여한 자(메토코이)가 되고",
     "words": [
       {
         "g": "Ἀδύνατον"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:5",
-    "trans": "",
+    "trans": "하나님의 선한 말씀과 장차 올 세상의 능력들을 맛본 자들이",
     "words": [
       {
         "g": "καὶ"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:6",
-    "trans": "",
+    "trans": "타락하면(파라페손타스) 다시 새롭게 하여(아나카이니제인) 회개하게 할 수 없기(아뒤나톤) 때문이니, 이는 그들이 하나님의 아들을 자기를 위하여 다시 십자가에 못 박고(아나스타우룬타스) 드러내 놓고 욕보이기(파라데이그마티존타스) 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:7",
-    "trans": "",
+    "trans": "이는 그 위에 자주 내리는 비를 마시고 그것을 경작하는 자들에게 쓸모 있는(유테톤) 채소를 내는 땅은 하나님께로부터 복을 받으나",
     "words": [
       {
         "g": "Γῆ"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:8",
-    "trans": "",
+    "trans": "가시들(아칸타이)과 엉겅퀴들(트리볼로이)을 내면 버림을 받고(아도키모스) 저주에 가까워 그 끝은 불사름(카우시스)이 되기 때문이다",
     "words": [
       {
         "g": "ἐκφέρουσα"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:9",
-    "trans": "",
+    "trans": "그러나 사랑하는 자들아, 우리가 이같이 말하더라도 너희에 관하여는 더 나은 것들과 구원에 속한 것들을 확신한다(페페이스메타)",
     "words": [
       {
         "g": "Πεπείσμεθα"
@@ -466,7 +466,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:10",
-    "trans": "",
+    "trans": "이는 하나님은 불의하지 않으셔서, 너희가 성도들을 섬겼고 또 섬기면서 그의 이름을 향하여 보인 너희의 행위와 사랑을 잊지(에필라테스타이) 않으시기 때문이다",
     "words": [
       {
         "g": "οὐ"
@@ -542,7 +542,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:11",
-    "trans": "",
+    "trans": "그러나 우리는 너희 각 사람이 끝까지 같은 간절함을 보여 소망의 온전한 확신(플레로포리아)에 이르기를 원하니",
     "words": [
       {
         "g": "Ἐπιθυμοῦμεν"
@@ -594,7 +594,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:12",
-    "trans": "",
+    "trans": "이는 너희가 게으른 자들(노트로이)이 되지 않고, 믿음과 오래 참음으로 약속들을 상속받는 자들을 본받는 자들이 되게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:13",
-    "trans": "",
+    "trans": "이는 하나님께서 아브라함에게 약속하실 때에 맹세할 대상으로 자기보다 더 큰 이가 없으므로 자기를 두고 맹세하시고",
     "words": [
       {
         "g": "Τῷ"
@@ -695,7 +695,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:14",
-    "trans": "",
+    "trans": "말씀하시기를 \"내가 반드시 너에게 복을 주고 복을 주며(율로곤 율로게소), 너를 번성하게 하고 번성하게 하리라(플레튀논 플레튀노)\" 하셨기 때문이다",
     "words": [
       {
         "g": "λέγων·"
@@ -732,7 +732,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:15",
-    "trans": "",
+    "trans": "그리하여 그가 오래 참은(마크로튀메사스) 후에 그 약속을 얻었다(에페튀켄)",
     "words": [
       {
         "g": "καὶ"
@@ -757,7 +757,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:16",
-    "trans": "",
+    "trans": "이는 사람들은 자기보다 더 큰 이를 두고 맹세하니, 맹세(호르코스)는 그들에게 모든 반론(안틸로기아)을 끝내는 확증(베바이오시스)이 되기 때문이다",
     "words": [
       {
         "g": "Ἄνθρωποι"
@@ -809,7 +809,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:17",
-    "trans": "",
+    "trans": "이 일에 하나님께서 약속의 상속자들에게 그의 뜻(불레)이 변하지 않는 것(아메타테톤)을 더욱 분명히 보이시려고 맹세로 보증하셨으니(에메시튜센)",
     "words": [
       {
         "g": "ἐν"
@@ -870,7 +870,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:18",
-    "trans": "",
+    "trans": "이는 하나님께서 거짓말하실 수 없는 두 가지 변하지 않는 일들을 통하여, 앞에 놓인 소망을 붙잡으려고 피하여 온(카타퓌곤테스) 우리가 강한 위로를 얻게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -937,7 +937,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:19",
-    "trans": "",
+    "trans": "우리가 이 소망을 혼의 닻(앙퀴라)처럼 가지고 있으니, 그것은 안전하고(아스팔레스) 견고하여 휘장(카타페타스마) 안으로 들어간다",
     "words": [
       {
         "g": "ἣν"
@@ -995,7 +995,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews6'] = [
   },
   {
     "ref": "히브리서 6:20",
-    "trans": "",
+    "trans": "그리로 앞서 달려가신 이(프로드로모스)이신 예수께서 우리를 위하여 들어가셔서 멜기세덱의 반차를 따라 영원한 대제사장이 되셨다",
     "words": [
       {
         "g": "ὅπου"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   {
     "ref": "고린도전서 9:1",
-    "trans": "",
+    "trans": "내가 자유롭지 않으냐? 내가 사도가 아니냐? 내가 우리 주 예수를 보지 않았느냐? 너희는 주 안에서 나의 일(에르곤)이 아니냐?",
     "words": [
       {
         "g": "Οὐκ"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:2",
-    "trans": "",
+    "trans": "내가 다른 사람들에게는 사도가 아닐지라도 너희에게는 사도이니, 이는 너희가 주 안에서 나의 사도직(아포스톨레)의 인(스프라기스)이기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:3",
-    "trans": "",
+    "trans": "나를 판단하는 자들에게 하는 나의 변명(아폴로기아)은 이것이다",
     "words": [
       {
         "g": "Ἡ"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:4",
-    "trans": "",
+    "trans": "우리가 먹고 마실 권리(엑수시아)가 없느냐?",
     "words": [
       {
         "g": "μὴ"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:5",
-    "trans": "",
+    "trans": "우리가 다른 사도들과 주의 형제들과 게바처럼 믿는 자매인 아내를 데리고 다닐(페리아게인) 권리가 없느냐?",
     "words": [
       {
         "g": "μὴ"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:6",
-    "trans": "",
+    "trans": "아니면 나와 바나바만 일하지 않을 권리가 없느냐?",
     "words": [
       {
         "g": "ἢ"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:7",
-    "trans": "",
+    "trans": "누가 언제 자기 비용(옵소니아)으로 군 복무를 하겠느냐(스트라튜에타이)? 누가 포도원을 심고 그 열매를 먹지 않겠느냐? 혹은 누가 양 떼를 치고 그 양 떼의 젖을 먹지 않겠느냐?",
     "words": [
       {
         "g": "Τίς"
@@ -380,7 +380,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:8",
-    "trans": "",
+    "trans": "내가 사람을 따라 이것들을 말하느냐? 혹은 율법도 이것들을 말하지 않느냐?",
     "words": [
       {
         "g": "Μὴ"
@@ -423,7 +423,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:9",
-    "trans": "",
+    "trans": "이는 모세의 율법에 \"타작하는(알로온타) 소에게 망을 씌우지(케모세이스) 말라\" 하고 기록되었기 때문이다. 하나님께서 소들을 염려하시는 것이냐?",
     "words": [
       {
         "g": "ἐν"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:10",
-    "trans": "",
+    "trans": "혹은 전적으로 우리를 위하여 말씀하시는 것이냐? 이는 우리를 위하여 기록되었으니, 밭 가는 자(아로트리온)는 소망 위에서 밭을 갈고, 타작하는 자는 함께 얻을(메테케인) 소망 위에서 (타작해야) 하기 때문이다",
     "words": [
       {
         "g": "ἢ"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:11",
-    "trans": "",
+    "trans": "우리가 너희에게 영적인 것들을 뿌렸다면, 우리가 너희의 육적인 것들을 거두는(테리소멘) 것이 큰일이겠느냐?",
     "words": [
       {
         "g": "Εἰ"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:12",
-    "trans": "",
+    "trans": "만일 다른 사람들이 너희에 대한 이 권리에 참여한다면(메테쿠신), 우리는 더욱 그렇지 않겠느냐? 그러나 우리는 이 권리를 쓰지 않았고, 오히려 모든 것을 참으니(스테고멘), 이는 우리가 그리스도의 복음에 어떤 장애(엥코페)도 주지 않으려는 것이다",
     "words": [
       {
         "g": "εἰ"
@@ -688,7 +688,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:13",
-    "trans": "",
+    "trans": "성전의 일을 하는 자들은 성전에서 나는 것을 먹고, 제단을 섬기는(파레드류온테스) 자들은 제단과 함께 나누는(쉼메리존타이) 줄을 너희는 알지 못하느냐?",
     "words": [
       {
         "g": "Οὐκ"
@@ -752,7 +752,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:14",
-    "trans": "",
+    "trans": "이와 같이 주께서도 복음을 전하는(카탕겔루신) 자들에게 복음으로부터 살라고 지시하셨다(디에탁센)",
     "words": [
       {
         "g": "οὕτως"
@@ -798,7 +798,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:15",
-    "trans": "",
+    "trans": "그러나 나는 이것들 가운데 아무것도 쓰지 않았다. 그리고 내가 이것들을 쓰는 것은 나에게 그렇게 해 달라는 것이 아니다. 이는 내가 차라리 죽는 것이 나에게 좋기 때문이니, 아무도 나의 자랑(카우케마)을 헛되게 하지(케노세이) 못하리라",
     "words": [
       {
         "g": "ἐγὼ"
@@ -883,7 +883,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:16",
-    "trans": "",
+    "trans": "이는 내가 복음을 전할지라도 나에게 자랑할 것이 없기 때문이니, 이는 부득이한 일(아낭케)이 내게 놓여 있기(에피케이타이) 때문이다. 이는 만일 내가 복음을 전하지 않으면 나에게 화(우아이)가 있기 때문이다",
     "words": [
       {
         "g": "Ἐὰν"
@@ -944,7 +944,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:17",
-    "trans": "",
+    "trans": "이는 만일 내가 자원하여(헤콘) 이것을 행하면 삯을 받지만, 만일 자원하지 않아도(아콘) 나는 관리하는 일(오이코노미아)을 맡았기(페피스튜마이) 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -987,7 +987,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:18",
-    "trans": "",
+    "trans": "그러면 나의 삯이 무엇이냐? 내가 복음을 전할 때에 값없이(아다파논) 복음을 내놓아(테소), 복음 안에서 나의 권리를 다 쓰지(카타크레사스타이) 않는 것이다",
     "words": [
       {
         "g": "τίς"
@@ -1060,7 +1060,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:19",
-    "trans": "",
+    "trans": "이는 내가 모든 사람에게서 자유로우나 스스로 모든 사람에게 종이 되었으니(에둘로사), 이는 더 많은 사람을 얻으려는(케르데소) 것이기 때문이다",
     "words": [
       {
         "g": "Ἐλεύθερος"
@@ -1103,7 +1103,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:20",
-    "trans": "",
+    "trans": "유대인들에게는 유대인처럼 되었으니, 이는 유대인들을 얻으려는 것이요, 율법 아래 있는 자들에게는 율법 아래 있는 자처럼 되었으니, 내가 율법 아래 있지 않으나 율법 아래 있는 자들을 얻으려는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -1185,7 +1185,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:21",
-    "trans": "",
+    "trans": "율법 없는 자들(아노모이)에게는 율법 없는 자처럼 되었으니, 내가 하나님께 율법 없는 자가 아니요 그리스도의 율법 안에 있는 자(엔노모스)이나, 율법 없는 자들을 얻으려는 것이다",
     "words": [
       {
         "g": "τοῖς"
@@ -1237,7 +1237,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:22",
-    "trans": "",
+    "trans": "약한 자들에게는 약한 자가 되었으니, 이는 약한 자들을 얻으려는 것이다. 내가 모든 사람에게 모든 것이 되었으니, 이는 어떻게 해서든지(판토스) 몇 사람이라도 구원하려는 것이다",
     "words": [
       {
         "g": "ἐγενόμην"
@@ -1292,7 +1292,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:23",
-    "trans": "",
+    "trans": "그런데 내가 복음 때문에 모든 것을 행하니, 이는 내가 복음에 함께 참여하는 자(쉉코이노노스)가 되려는 것이다",
     "words": [
       {
         "g": "Πάντα"
@@ -1329,7 +1329,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:24",
-    "trans": "",
+    "trans": "경기장(스타디온)에서 달리는 자들이 다 달리지만 상(브라베이온)은 한 사람이 받는 줄을 너희는 알지 못하느냐? 너희도 얻도록(카탈라베테) 이와 같이 달리라",
     "words": [
       {
         "g": "Οὐκ"
@@ -1393,7 +1393,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:25",
-    "trans": "",
+    "trans": "그런데 겨루는(아고니조메노스) 자는 다 모든 일에 절제한다(엥크라튜에타이). 그러므로 그들은 썩을 관(프타르토스 스테파노스)을 얻으려고 하지만, 우리는 썩지 않을 것(아프타르토스)을 (얻으려고 한다)",
     "words": [
       {
         "g": "πᾶς"
@@ -1448,7 +1448,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:26",
-    "trans": "",
+    "trans": "그러므로 나는 이와 같이 목표 없이(아델로스) 달리지 않고, 이와 같이 허공을 치는 자처럼 권투하지(퓌크튜오) 않는다",
     "words": [
       {
         "g": "ἐγὼ"
@@ -1494,7 +1494,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA9'] = [
   },
   {
     "ref": "고린도전서 9:27",
-    "trans": "",
+    "trans": "오히려 내가 내 몸을 쳐서(휘포피아조) 종으로 끌고 다니니(둘라고고), 이는 내가 다른 사람들에게 전파한 후에 나 자신이 버림받는 자(아도키모스)가 되지 않으려는 것이다",
     "words": [
       {
         "g": "ἀλλὰ"

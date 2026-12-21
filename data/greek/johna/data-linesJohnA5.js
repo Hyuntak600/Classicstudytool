@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   {
     "ref": "요한일서 5:1",
-    "trans": "",
+    "trans": "예수께서 그리스도이심을 믿는 자마다 하나님에게서 났으니(게겐네타이), 낳으신 이를 사랑하는 자마다 그에게서 난 자도 사랑한다",
     "words": [
       {
         "g": "Πᾶς"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:2",
-    "trans": "",
+    "trans": "우리가 하나님을 사랑하고 그의 계명들을 행할 때에, 이것으로 우리가 하나님의 자녀들을 사랑하는 줄을 안다",
     "words": [
       {
         "g": "ἐν"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:3",
-    "trans": "",
+    "trans": "이는 하나님을 사랑하는 것은 이것이니, 곧 우리가 그의 계명들을 지키는 것이기 때문이다. 그리고 그의 계명들은 무거운 것(바레이아이)이 아니다",
     "words": [
       {
         "g": "αὕτη"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:4",
-    "trans": "",
+    "trans": "이는 하나님에게서 난 것마다 세상을 이기기(니카) 때문이다. 그리고 세상을 이긴 승리(니케)는 이것이니, 곧 우리의 믿음이다",
     "words": [
       {
         "g": "ὅτι"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:5",
-    "trans": "",
+    "trans": "예수께서 하나님의 아들이심을 믿는 자가 아니면 세상을 이기는 자가 누구냐?",
     "words": [
       {
         "g": "Τίς"
@@ -342,7 +342,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:6",
-    "trans": "",
+    "trans": "이분은 물과 피로 오신 이, 곧 예수 그리스도이시다. 물로만 아니요 물과 피로 (오셨다). 그리고 증언하시는 이는 성령이시니, 이는 성령은 진리이시기 때문이다",
     "words": [
       {
         "g": "οὗτός"
@@ -454,7 +454,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:7",
-    "trans": "",
+    "trans": "이는 증언하는 이가 셋이니",
     "words": [
       {
         "g": "ὅτι"
@@ -476,7 +476,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:8",
-    "trans": "",
+    "trans": "곧 성령과 물과 피이다. 그리고 이 셋은 하나로(에이스 토 헨) 일치한다",
     "words": [
       {
         "g": "τὸ"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:9",
-    "trans": "",
+    "trans": "만일 우리가 사람들의 증언(마르튀리아)을 받는다면 하나님의 증언은 더 크다. 이는 하나님의 증언은 이것이니, 곧 그가 그의 아들에 관하여 증언하셨다는 것이기 때문이다",
     "words": [
       {
         "g": "Εἰ"
@@ -610,7 +610,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:10",
-    "trans": "",
+    "trans": "하나님의 아들을 믿는 자는 자기 안에 증언을 가지고 있고, 하나님을 믿지 않는 자는 그를 거짓말쟁이로 만든 것이니, 이는 하나님께서 그의 아들에 관하여 증언하신 증언을 믿지 않았기 때문이다",
     "words": [
       {
         "g": "ὁ"
@@ -719,7 +719,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:11",
-    "trans": "",
+    "trans": "그리고 그 증언은 이것이니, 하나님께서 우리에게 영원한 생명을 주셨다는 것과 이 생명이 그의 아들 안에 있다는 것이다",
     "words": [
       {
         "g": "Καὶ"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:12",
-    "trans": "",
+    "trans": "아들이 있는 자에게는 생명이 있고, 하나님의 아들이 없는 자에게는 생명이 없다",
     "words": [
       {
         "g": "ὁ"
@@ -850,7 +850,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:13",
-    "trans": "",
+    "trans": "하나님의 아들의 이름을 믿는 너희에게 내가 이것들을 쓴 것은 너희에게 영원한 생명이 있음을 알게 하려는 것이다",
     "words": [
       {
         "g": "Ταῦτα"
@@ -911,7 +911,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:14",
-    "trans": "",
+    "trans": "그리고 그를 향하여 우리가 가진 담대함(파르레시아)은 이것이니, 곧 무엇이든지 그의 뜻대로 구하면 그가 우리의 말을 들으신다는 것이다",
     "words": [
       {
         "g": "Καὶ"
@@ -975,7 +975,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:15",
-    "trans": "",
+    "trans": "그리고 무엇이든지 우리가 구하는 것을 그가 들으시는 줄을 안다면, 우리가 그에게 구한 그 구한 것들(아이테마타)을 얻은 줄을 안다",
     "words": [
       {
         "g": "καὶ"
@@ -1036,7 +1036,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:16",
-    "trans": "",
+    "trans": "누구든지 자기 형제가 죽음에 이르지 않는 죄 짓는 것을 보면 구하라. 그러면 그가 그에게 생명을 주시리니, 죽음에 이르지 않는 죄를 짓는 자들에게 (주시리라). 죽음에 이르는(프로스 따나톤) 죄가 있다. 나는 그것에 관하여 구하라(에로테세) 하지 않는다",
     "words": [
       {
         "g": "Ἐάν"
@@ -1136,7 +1136,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:17",
-    "trans": "",
+    "trans": "모든 불의(아디키아)가 죄이나 죽음에 이르지 않는 죄도 있다",
     "words": [
       {
         "g": "πᾶσα"
@@ -1173,7 +1173,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:18",
-    "trans": "",
+    "trans": "하나님에게서 난 자마다 죄를 짓지 않는(계속 짓지 않는) 줄을 우리가 안다. 오직 하나님에게서 나신 이가 그를 지키시니, 악한 자가 그를 만지지(합테타이) 못한다",
     "words": [
       {
         "g": "Οἴδαμεν"
@@ -1252,7 +1252,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:19",
-    "trans": "",
+    "trans": "우리는 하나님에게서 났고 온 세상은 악한 자 안에 놓여(케이타이) 있는 줄을 안다",
     "words": [
       {
         "g": "οἴδαμεν"
@@ -1301,7 +1301,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:20",
-    "trans": "",
+    "trans": "그리고 하나님의 아들이 오셔서(헤케이) 우리에게 깨닫는 마음(디아노이아)을 주셔서 우리로 참되신 이(알레띠노스)를 알게 하신 줄을 안다. 그리고 우리는 참되신 이 안에, 곧 그의 아들 예수 그리스도 안에 있다. 이분은 참하나님이시요 영원한 생명이시다",
     "words": [
       {
         "g": "οἴδαμεν"
@@ -1413,7 +1413,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnA5'] = [
   },
   {
     "ref": "요한일서 5:21",
-    "trans": "",
+    "trans": "자녀들아, 너희 자신을 지켜 우상들(에이돌라)에게서 멀리하라",
     "words": [
       {
         "g": "Τεκνία,"

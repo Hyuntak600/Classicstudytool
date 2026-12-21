@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   {
     "ref": "에베소서 1:1",
-    "trans": "",
+    "trans": "하나님의 뜻을 통하여 그리스도 예수의 사도 된 바울은 에베소(에페소스)에 있는 성도들, 곧 그리스도 예수 안에서 신실한 자들에게 (편지한다)",
     "words": [
       {
         "g": "Παῦλος"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:2",
-    "trans": "",
+    "trans": "우리 아버지 하나님과 주 예수 그리스도로부터 은혜와 평화가 너희에게 있기를",
     "words": [
       {
         "g": "Χάρις"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:3",
-    "trans": "",
+    "trans": "우리 주 예수 그리스도의 하나님이시요 아버지를 찬송한다(율로게토스). 그가 그리스도 안에서 하늘에 있는 것들(에푸라니오이) 가운데서 모든 영적인 복(율로기아)으로 우리에게 복을 주셨으니",
     "words": [
       {
         "g": "Εὐλογητὸς"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:4",
-    "trans": "",
+    "trans": "곧 그가 세상의 기초를 놓기(카타볼레) 전에 그 안에서 우리를 택하셔서(엑셀렉사토), 우리가 사랑 안에서 그 앞에 거룩하고 흠이 없는 자들(아모모이)이 되게 하신 것과 같다",
     "words": [
       {
         "g": "καθὼς"
@@ -239,7 +239,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:5",
-    "trans": "",
+    "trans": "그는 그의 뜻의 기뻐하심(유도키아)을 따라 예수 그리스도를 통하여 우리를 미리 정하셔서(프로오리사스) 자기에게 이르는 아들의 신분(휘오테시아)을 얻게 하셨으니",
     "words": [
       {
         "g": "προορίσας"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:6",
-    "trans": "",
+    "trans": "이는 그가 사랑하시는 이(에가페메노스) 안에서 우리에게 은혜로 거저 주신(에카리토센) 그의 은혜의 영광을 찬양하게(에파이논) 하려는 것이다",
     "words": [
       {
         "g": "εἰς"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:7",
-    "trans": "",
+    "trans": "그 안에서 우리가 그의 피를 통하여 속량(아폴뤼트로시스), 곧 범죄들의 용서(아페시스)를 그의 은혜의 부요함을 따라 가지고 있으니",
     "words": [
       {
         "g": "ἐν"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:8",
-    "trans": "",
+    "trans": "그가 모든 지혜와 총명(프로네시스)으로 그 은혜를 우리에게 넘치게 하셨다",
     "words": [
       {
         "g": "ἧς"
@@ -432,7 +432,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:9",
-    "trans": "",
+    "trans": "그가 그 안에서 미리 세우신(프로에테토) 자기 기뻐하심을 따라 그의 뜻의 비밀을 우리에게 알리셨으니(그노리사스)",
     "words": [
       {
         "g": "γνωρίσας"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:10",
-    "trans": "",
+    "trans": "이는 때가 찬 경륜(오이코노미아 투 플레로마토스 톤 카이론)을 위하여, 하늘에 있는 것들과 땅에 있는 것들, 곧 모든 것을 그리스도 안에서 하나로 모으시려는(아나케팔라이오사스타이) 것이다",
     "words": [
       {
         "g": "εἰς"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:11",
-    "trans": "",
+    "trans": "그 안에서 우리도 유업으로 정하여졌으니(에클레로테멘), 모든 것을 자기 뜻의 계획(불레)대로 이루시는 이의 목적(프로테시스)을 따라 미리 정하여진 것이다",
     "words": [
       {
         "g": "ἐν"
@@ -618,7 +618,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:12",
-    "trans": "",
+    "trans": "이는 그리스도 안에서 먼저 소망을 둔(프로엘피코타스) 우리가 그의 영광을 찬양하게 하려는 것이다",
     "words": [
       {
         "g": "εἰς"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:13",
-    "trans": "",
+    "trans": "그 안에서 너희도 진리의 말씀, 곧 너희 구원의 복음을 듣고 그 안에서 믿어서, 약속의 성령으로 인 치심을 받았으니(에스프라기스테테)",
     "words": [
       {
         "g": "ἐν"
@@ -746,7 +746,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:14",
-    "trans": "",
+    "trans": "그는 우리 유업(클레로노미아)의 보증(아르라본)이시니, 이는 얻으신 소유(페리포이에시스)를 속량하시고 그의 영광을 찬양하게 하려는 것이다",
     "words": [
       {
         "g": "ὅ"
@@ -798,7 +798,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:15",
-    "trans": "",
+    "trans": "이 때문에 나도 주 예수 안에 있는 너희의 믿음과 모든 성도를 향한 사랑을 듣고",
     "words": [
       {
         "g": "Διὰ"
@@ -865,7 +865,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:16",
-    "trans": "",
+    "trans": "너희를 위하여 감사하기를 그치지 않고 나의 기도들 가운데서 너희를 기억하니(므네이안 포이우메노스)",
     "words": [
       {
         "g": "οὐ"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:17",
-    "trans": "",
+    "trans": "이는 우리 주 예수 그리스도의 하나님, 곧 영광의 아버지께서 너희에게 그를 아는 지식(에피그노시스) 안에서 지혜와 계시의 영을 주시고",
     "words": [
       {
         "g": "ἵνα"
@@ -975,7 +975,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:18",
-    "trans": "",
+    "trans": "너희 마음의 눈을 밝히셔서(페포티스메누스), 그의 부르심의 소망이 무엇이며, 성도들 가운데 있는 그의 유업의 영광의 부요함이 무엇이며",
     "words": [
       {
         "g": "πεφωτισμένους"
@@ -1066,7 +1066,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:19",
-    "trans": "",
+    "trans": "믿는 우리를 향한 그의 능력의 지극히 큰(휘페르발론) 위대함이 무엇인지를 너희가 알게 하시려는 것이니, 그것은 그의 힘(이스퀴스)의 세력(크라토스)의 역사(에네르게이아)를 따른 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -1133,7 +1133,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:20",
-    "trans": "",
+    "trans": "그가 그것을 그리스도 안에서 역사하셔서(에네르게켄) 그를 죽은 자들 가운데서 일으키시고, 하늘에 있는 곳들에서 자기 오른편에 앉히셔서",
     "words": [
       {
         "g": "ἣν"
@@ -1191,7 +1191,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:21",
-    "trans": "",
+    "trans": "모든 통치(아르케)와 권세와 능력과 주권(퀴리오테스)과, 이 세대뿐 아니라 오는 세대에도 일컬어지는 모든 이름 위에 (두셨고)",
     "words": [
       {
         "g": "ὑπεράνω"
@@ -1270,7 +1270,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:22",
-    "trans": "",
+    "trans": "모든 것을 그의 발아래에 복종시키시고(휘페탁센), 그를 만물 위에 머리(케팔레)로 삼아 교회에 주셨다",
     "words": [
       {
         "g": "καὶ"
@@ -1322,7 +1322,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians1'] = [
   },
   {
     "ref": "에베소서 1:23",
-    "trans": "",
+    "trans": "교회는 그의 몸이니, 모든 것 안에서 모든 것을 채우시는 이의 충만함(플레로마)이다",
     "words": [
       {
         "g": "ἥτις"

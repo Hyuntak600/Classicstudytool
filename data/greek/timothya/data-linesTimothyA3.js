@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   {
     "ref": "디모데전서 3:1",
-    "trans": "",
+    "trans": "이 말은 신실하다. 누구든지 감독의 직분(에피스코페)을 사모하면(오레게타이) 선한 일을 원하는 것이다",
     "words": [
       {
         "g": "Πιστὸς"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:2",
-    "trans": "",
+    "trans": "그러므로 감독(에피스코포스)은 책망할 것이 없으며(아네필렘프토스), 한 아내의 남편이며, 절제하며(네팔리오스) 신중하며(소프론) 단정하며(코스미오스) 나그네를 대접하며(필록세노스) 가르치기를 잘하며(디닥티코스)",
     "words": [
       {
         "g": "δεῖ"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:3",
-    "trans": "",
+    "trans": "술을 즐기지(파로이노스) 않으며, 구타하지(플렉테스) 않으며, 오히려 관용하며(에피에이케스) 다투지 않으며(아마코스) 돈을 사랑하지 않으며(아필라르귀로스)",
     "words": [
       {
         "g": "μὴ"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:4",
-    "trans": "",
+    "trans": "자기 집을 잘 다스려 모든 단정함으로 자녀들을 복종하게 하는 자여야 한다",
     "words": [
       {
         "g": "τοῦ"
@@ -164,7 +164,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:5",
-    "trans": "",
+    "trans": "(누가 자기 집을 다스릴 줄 알지 못하면 어떻게 하나님의 교회를 돌보겠느냐(에피멜레세타이)?)",
     "words": [
       {
         "g": "εἰ"
@@ -210,7 +210,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:6",
-    "trans": "",
+    "trans": "새로 입교한 자(네오퓌토스)도 안 되니, 이는 그가 교만하여져서(튀포테이스) 마귀의 정죄(크리마)에 빠지지 않게 하려는 것이다",
     "words": [
       {
         "g": "μὴ"
@@ -247,7 +247,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:7",
-    "trans": "",
+    "trans": "또한 외인들에게서도 좋은 평판(마르튀리아)을 얻어야 하니, 이는 그가 비방(오네이디스모스)과 마귀의 올무(파기스)에 빠지지 않게 하려는 것이다",
     "words": [
       {
         "g": "δεῖ"
@@ -308,7 +308,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:8",
-    "trans": "",
+    "trans": "이와 같이 집사들(디아코노이)도 단정하며, 두 말 하지 않으며(디로고이), 많은 술에 빠지지 않으며, 더러운 이득을 탐하지(아이스크로케르데이스) 않고",
     "words": [
       {
         "g": "Διακόνους"
@@ -348,7 +348,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:9",
-    "trans": "",
+    "trans": "깨끗한 양심에 믿음의 비밀을 가진 자여야 한다",
     "words": [
       {
         "g": "ἔχοντας"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:10",
-    "trans": "",
+    "trans": "그리고 이들도 먼저 시험해 보고(도키마제스토산), 그다음에 책망할 것이 없으면 섬기게 하라",
     "words": [
       {
         "g": "καὶ"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:11",
-    "trans": "",
+    "trans": "이와 같이 여자들도 단정하며, 비방하지(디아볼로이) 않으며, 절제하며, 모든 일에 신실해야 한다",
     "words": [
       {
         "g": "Γυναῖκας"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:12",
-    "trans": "",
+    "trans": "집사들은 한 아내의 남편이 되어 자녀들과 자기 집을 잘 다스리는 자여야 한다",
     "words": [
       {
         "g": "Διάκονοι"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:13",
-    "trans": "",
+    "trans": "이는 잘 섬긴 자들은 자기에게 좋은 지위(바트모스)와 그리스도 예수 안에 있는 믿음에 큰 담대함을 얻기(페리포이운타이) 때문이다",
     "words": [
       {
         "g": "οἱ"
@@ -548,7 +548,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:14",
-    "trans": "",
+    "trans": "내가 속히 너에게 가기를 바라면서 이것들을 너에게 쓰니",
     "words": [
       {
         "g": "Ταῦτά"
@@ -582,7 +582,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:15",
-    "trans": "",
+    "trans": "만일 내가 지체하면(브라뒤노), 네가 하나님의 집에서 어떻게 행해야(아나스트레페스타이) 하는지 알게 하려는 것이다. 그 집은 살아 계신 하나님의 교회요 진리의 기둥(스튈로스)과 터(헤드라이오마)이다",
     "words": [
       {
         "g": "ἐὰν"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA3'] = [
   },
   {
     "ref": "디모데전서 3:16",
-    "trans": "",
+    "trans": "그리고 누구나 인정하듯이(호몰로구메노스) 경건(유세베이아)의 비밀이 크다. 그는 육체로 나타나시고(에파네로테), 영으로 의롭다 하심을 받으시고, 천사들에게 보이시고, 이방인들 가운데서 전파되시고, 세상에서 믿어지시고, 영광 가운데 올려지셨다(아넬렘프테)",
     "words": [
       {
         "g": "Καὶ"

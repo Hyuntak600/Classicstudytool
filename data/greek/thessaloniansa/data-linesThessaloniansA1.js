@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   {
     "ref": "데살로니가전서 1:1",
-    "trans": "",
+    "trans": "바울과 실루아노와 디모데는 하나님 아버지와 주 예수 그리스도 안에 있는 데살로니가 사람들(테살로니케이스)의 교회에 (편지한다). 은혜와 평화가 너희에게 있기를",
     "words": [
       {
         "g": "Παῦλος"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   },
   {
     "ref": "데살로니가전서 1:2",
-    "trans": "",
+    "trans": "우리가 너희 모두에 관하여 항상 하나님께 감사하며, 우리의 기도들 가운데서 너희를 기억하여 끊임없이(아디알레잎토스)",
     "words": [
       {
         "g": "Εὐχαριστοῦμεν"
@@ -117,7 +117,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   },
   {
     "ref": "데살로니가전서 1:3",
-    "trans": "",
+    "trans": "우리 하나님 아버지 앞에서 너희의 믿음의 행위(에르곤)와 사랑의 수고(코포스)와 우리 주 예수 그리스도에 대한 소망의 인내(휘포모네)를 기억하니(므네모뉴온테스)",
     "words": [
       {
         "g": "μνημονεύοντες"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   },
   {
     "ref": "데살로니가전서 1:4",
-    "trans": "",
+    "trans": "하나님께 사랑받는 형제들아, 너희의 택하심(에클로게)을 우리가 알기 때문이다",
     "words": [
       {
         "g": "εἰδότες,"
@@ -239,7 +239,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   },
   {
     "ref": "데살로니가전서 1:5",
-    "trans": "",
+    "trans": "이는 우리의 복음이 말로만 너희에게 이른 것이 아니요, 능력과 성령과 큰 확신(플레로포리아)으로 이르렀기 때문이니, 우리가 너희를 위하여 너희 가운데서 어떤 사람들이 되었는지 너희가 아는 것과 같다",
     "words": [
       {
         "g": "ὅτι"
@@ -339,7 +339,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   },
   {
     "ref": "데살로니가전서 1:6",
-    "trans": "",
+    "trans": "그리고 너희는 많은 환난 가운데서 성령의 기쁨으로 말씀을 받아 우리와 주를 본받는 자들(미메타이)이 되었으니",
     "words": [
       {
         "g": "Καὶ"
@@ -400,7 +400,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   },
   {
     "ref": "데살로니가전서 1:7",
-    "trans": "",
+    "trans": "그리하여 너희가 마케도니아와 아가야에 있는 모든 믿는 자의 본(튀포스)이 되었다",
     "words": [
       {
         "g": "ὥστε"
@@ -449,7 +449,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   },
   {
     "ref": "데살로니가전서 1:8",
-    "trans": "",
+    "trans": "이는 주의 말씀이 너희로부터 울려 퍼졌을(엑세케타이) 뿐 아니라, 하나님을 향한 너희의 믿음이 마케도니아와 아가야에서만 아니라 각처에 퍼져 나갔으므로, 우리가 아무것도 말할 필요가 없기 때문이다",
     "words": [
       {
         "g": "ἀφ᾽"
@@ -564,7 +564,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   },
   {
     "ref": "데살로니가전서 1:9",
-    "trans": "",
+    "trans": "이는 그들 자신이 우리에 관하여, 우리가 어떻게 너희에게 들어갔는지(에이소도스), 그리고 너희가 어떻게 우상들에게서 하나님께로 돌아와서(에페스트렙사테) 살아 계시고 참되신 하나님을 섬기며",
     "words": [
       {
         "g": "αὐτοὶ"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA1'] = [
   },
   {
     "ref": "데살로니가전서 1:10",
-    "trans": "",
+    "trans": "그가 죽은 자들 가운데서 일으키신 그의 아들, 곧 장차 올 진노에서 우리를 건지시는(뤼오메논) 예수께서 하늘로부터 오시기를 기다리는지(아나메네인) 전하기 때문이다",
     "words": [
       {
         "g": "καὶ"

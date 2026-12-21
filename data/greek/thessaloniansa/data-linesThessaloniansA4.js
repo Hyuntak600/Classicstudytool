@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   {
     "ref": "데살로니가전서 4:1",
-    "trans": "",
+    "trans": "그러므로 끝으로 형제들아, 우리가 주 예수 안에서 너희에게 구하고 권한다. 너희가 어떻게 걸으며 하나님을 기쁘시게 해야 하는지를 우리에게서 받은 대로, 곧 너희가 지금 걷고 있는 대로 더욱 넘치게 하라",
     "words": [
       {
         "g": "Λοιπὸν"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:2",
-    "trans": "",
+    "trans": "이는 우리가 주 예수를 통하여 너희에게 어떤 지시들(파랑겔리아이)을 주었는지 너희가 알기 때문이다",
     "words": [
       {
         "g": "οἴδατε"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:3",
-    "trans": "",
+    "trans": "이는 하나님의 뜻이 이것, 곧 너희의 거룩함(하기아스모스)이기 때문이니, 너희가 음행을 멀리하고(아페케스타이)",
     "words": [
       {
         "g": "Τοῦτο"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:4",
-    "trans": "",
+    "trans": "너희 각 사람이 거룩함과 존귀함으로 자기 그릇(스큐오스)을 얻을(크타스타이) 줄을 알고",
     "words": [
       {
         "g": "εἰδέναι"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:5",
-    "trans": "",
+    "trans": "하나님을 알지 못하는 이방인들과 같이 욕망의 정욕(파토스 에피튀미아스)으로 하지 말고",
     "words": [
       {
         "g": "μὴ"
@@ -270,7 +270,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:6",
-    "trans": "",
+    "trans": "이 일에 자기 형제를 넘어서거나(휘페르바이네인) 그에게서 이익을 취하지 말라는 것이다. 이는 우리가 전에 너희에게 말하고 엄히 증언한(디에마르튀라메타) 것과 같이 주께서 이 모든 일에 대하여 갚으시는 이(에크디코스)이시기 때문이다",
     "words": [
       {
         "g": "τὸ"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:7",
-    "trans": "",
+    "trans": "이는 하나님께서 우리를 부정함을 위하여 부르지 않으시고 거룩함 안에서 (부르셨기) 때문이다",
     "words": [
       {
         "g": "οὐ"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:8",
-    "trans": "",
+    "trans": "그러므로(토이가룬) 이것을 저버리는(아테톤) 자는 사람을 저버리는 것이 아니요, 너희에게 그의 성령을 주시는 하나님을 저버리는 것이다",
     "words": [
       {
         "g": "τοιγαροῦν"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:9",
-    "trans": "",
+    "trans": "그런데 형제 사랑(필라델피아)에 관하여는 너희에게 쓸 필요가 없으니, 이는 너희 자신이 서로 사랑하도록 하나님께 가르침을 받은 자들(테오디닥토이)이기 때문이다",
     "words": [
       {
         "g": "Περὶ"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:10",
-    "trans": "",
+    "trans": "이는 너희가 온 마케도니아에 있는 모든 형제에게 이것을 행하기 때문이다. 그런데 형제들아, 우리가 너희에게 권한다. 더욱 넘치게 하고",
     "words": [
       {
         "g": "καὶ"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:11",
-    "trans": "",
+    "trans": "조용히 지내기(헤쉬카제인)와 자기 일을 하기와 너희 손으로 일하기를 힘쓰라(필로티메이스타이). 우리가 너희에게 지시한 것과 같이 하라",
     "words": [
       {
         "g": "καὶ"
@@ -630,7 +630,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:12",
-    "trans": "",
+    "trans": "이는 너희가 외인들을 향하여 단정하게(유스케모노스) 걷고 아무것도 필요한 것이 없게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -667,7 +667,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:13",
-    "trans": "",
+    "trans": "그런데 형제들아, 잠자는 자들(코이모메노이)에 관하여 너희가 알지 못하기를 우리가 원하지 않으니, 이는 소망 없는 다른 사람들과 같이 너희가 슬퍼하지 않게 하려는 것이다",
     "words": [
       {
         "g": "Οὐ"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:14",
-    "trans": "",
+    "trans": "이는 만일 우리가 예수께서 죽으셨다가 다시 일어나신 것을 믿는다면, 이와 같이 하나님께서 예수를 통하여 잠든 자들도 그와 함께 데리고 오시리라(악세이)는 것이다",
     "words": [
       {
         "g": "εἰ"
@@ -801,7 +801,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:15",
-    "trans": "",
+    "trans": "이는 우리가 주의 말씀으로 너희에게 이것을 말하기 때문이니, 주께서 오실(파루시아) 때까지 살아 남아 있는(페릴레이포메노이) 우리가 잠든 자들보다 결코 앞서지(프타소멘) 못하리라는 것이다",
     "words": [
       {
         "g": "Τοῦτο"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:16",
-    "trans": "",
+    "trans": "이는 주께서 친히 호령(켈류스마)과 천사장(아르캉겔로스)의 소리와 하나님의 나팔(살핑크스)과 함께 하늘로부터 내려오시리니, 그리스도 안에서 죽은 자들이 먼저 일어나고",
     "words": [
       {
         "g": "ὅτι"
@@ -953,7 +953,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:17",
-    "trans": "",
+    "trans": "그다음에 살아 남아 있는 우리가 그들과 함께 구름 속으로 끌어올려져서(하르파게소메타) 공중에서 주를 맞이하리라(에이스 아판테신). 그리하여 우리가 항상 주와 함께 있으리라",
     "words": [
       {
         "g": "ἔπειτα"
@@ -1032,7 +1032,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA4'] = [
   },
   {
     "ref": "데살로니가전서 4:18",
-    "trans": "",
+    "trans": "그러므로 이 말들로 서로 위로하라",
     "words": [
       {
         "g": "Ὥστε"

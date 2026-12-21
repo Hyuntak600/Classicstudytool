@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   {
     "ref": "로마서 4:1",
-    "trans": "",
+    "trans": "그러면 육을 따라 우리 조상(프로파토르)인 아브라함이 무엇을 얻었다고 우리가 말하랴?",
     "words": [
       {
         "g": "Τί"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:2",
-    "trans": "",
+    "trans": "이는 만일 아브라함이 행위들로부터 의롭다 하심을 받았다면 자랑할 것(카우케마)이 있겠으나, 하나님을 향하여는 아니기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:3",
-    "trans": "",
+    "trans": "이는 성경이 무엇이라 말하느냐? \"그런데 아브라함이 하나님을 믿었고, 그것이 그에게 의로 여겨졌다(엘로기스테)\" 하였다",
     "words": [
       {
         "g": "τί"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:4",
-    "trans": "",
+    "trans": "그런데 일하는 자에게는 삯(미스토스)이 은혜를 따라 여겨지지 않고 빚(오페일레마)을 따라 여겨진다",
     "words": [
       {
         "g": "Τῷ"
@@ -179,7 +179,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:5",
-    "trans": "",
+    "trans": "그러나 일하지 않고 경건하지 않은 자(아세베스)를 의롭다 하시는 이를 믿는 자에게는 그의 믿음이 의로 여겨진다",
     "words": [
       {
         "g": "τῷ"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:6",
-    "trans": "",
+    "trans": "이는 다윗도 하나님께서 행위들과 따로 의를 여겨 주시는 사람의 복(마카리스모스)을 말한 것과 같으니",
     "words": [
       {
         "g": "καθάπερ"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:7",
-    "trans": "",
+    "trans": "\"불법들(아노미아이)이 용서받고 죄들이 덮어진(에페칼뤼프테산) 자들은 복되다(마카리오이).",
     "words": [
       {
         "g": "Μακάριοι"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:8",
-    "trans": "",
+    "trans": "주께서 결코 죄를 여기지 않으실 사람은 복되다\" 하였다",
     "words": [
       {
         "g": "μακάριος"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:9",
-    "trans": "",
+    "trans": "그러면 이 복이 할례자 위에냐, 아니면 무할례자 위에도냐? 이는 우리가 \"아브라함에게 믿음이 의로 여겨졌다\" 하고 말하기 때문이다",
     "words": [
       {
         "g": "Ὁ"
@@ -427,7 +427,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:10",
-    "trans": "",
+    "trans": "그러면 어떻게 여겨졌느냐? 그가 할례 가운데 있을 때냐, 무할례 가운데 있을 때냐? 할례 가운데가 아니라 무할례 가운데서이다",
     "words": [
       {
         "g": "πῶς"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:11",
-    "trans": "",
+    "trans": "그리고 그가 할례의 표(세메이온)를 받았으니, 무할례 가운데서 가진 믿음의 의의 인(스프라기스)으로 받은 것이다. 이는 그가 무할례 상태로 믿는 모든 자의 아버지가 되어 그들에게도 의가 여겨지게 하려는 것이요,",
     "words": [
       {
         "g": "Καὶ"
@@ -576,7 +576,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:12",
-    "trans": "",
+    "trans": "또 할례자들의 아버지가 되게 하려는 것이니, 할례에서 난 자들뿐 아니라 우리 아버지 아브라함이 무할례 가운데서 가졌던 믿음의 발자취(이크네)를 따라 걷는(스토이쿠신) 자들에게도 (아버지가 되게 하려는 것이다)",
     "words": [
       {
         "g": "καὶ"
@@ -649,7 +649,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:13",
-    "trans": "",
+    "trans": "이는 아브라함이나 그의 씨에게 그가 세상의 상속자(클레로노모스)가 되리라는 약속(에팡겔리아)이 율법을 통한 것이 아니요 믿음의 의를 통한 것이기 때문이다",
     "words": [
       {
         "g": "Οὐ"
@@ -719,7 +719,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:14",
-    "trans": "",
+    "trans": "이는 만일 율법에서 난 자들이 상속자라면 믿음은 헛것이 되었고(케케노타이) 약속은 무효가 되었기(카테르게타이) 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -765,7 +765,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:15",
-    "trans": "",
+    "trans": "이는 율법은 진노를 이루기(카테르가제타이) 때문이니, 율법이 없는 곳에는 범함(파라바시스)도 없다",
     "words": [
       {
         "g": "ὁ"
@@ -808,7 +808,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:16",
-    "trans": "",
+    "trans": "이 때문에 믿음으로부터 (된 것이니), 은혜를 따라 되게 하여 그 약속이 모든 씨에게 확실하게(베바이아) 하려는 것이니, 율법에서 난 자들에게만 아니라 아브라함의 믿음에서 난 자들에게도 그러하다. 그는 우리 모두의 아버지이니",
     "words": [
       {
         "g": "Διὰ"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:17",
-    "trans": "",
+    "trans": "기록된 바 \"내가 너를 많은 민족의 아버지로 세웠다\" 함과 같다. 그는 그가 믿은 하나님, 곧 죽은 자들을 살리시고(조오포이운토스) 없는 것들을 있는 것들처럼 부르시는 이 앞에서 (그러하다)",
     "words": [
       {
         "g": "καθὼς"
@@ -990,7 +990,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:18",
-    "trans": "",
+    "trans": "그는 바랄 수 없는 중에(파르 엘피다) 바람 위에서(에프 엘피디) 믿었으니, \"너의 씨가 이와 같으리라\" 하고 말씀하신 대로 그가 많은 민족의 아버지가 되게 하려는 것이었다",
     "words": [
       {
         "g": "ὃς"
@@ -1060,7 +1060,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:19",
-    "trans": "",
+    "trans": "그리고 그가 믿음에 약해지지 않고, 백 세쯤 되어 자기 몸이 이미 죽은 것(네네크로메논)과 사라의 태(메트라)가 죽은 상태(네크로시스)인 것을 깊이 생각하였으나(카테노에센)",
     "words": [
       {
         "g": "καὶ"
@@ -1127,7 +1127,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:20",
-    "trans": "",
+    "trans": "하나님의 약속에 대하여 믿지 않음으로 의심하지(디에크리테) 않고, 오히려 믿음으로 강하여져서(에네뒤나모테) 하나님께 영광을 돌리고",
     "words": [
       {
         "g": "εἰς"
@@ -1188,7 +1188,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:21",
-    "trans": "",
+    "trans": "그가 약속하신 것을 또한 능히 행하실 수 있음을 온전히 확신하였다(플레로포레테이스)",
     "words": [
       {
         "g": "καὶ"
@@ -1222,7 +1222,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:22",
-    "trans": "",
+    "trans": "그러므로 또한 \"그것이 그에게 의로 여겨졌다\"",
     "words": [
       {
         "g": "διὸ"
@@ -1247,7 +1247,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:23",
-    "trans": "",
+    "trans": "그런데 \"그것이 그에게 여겨졌다\" 하고 기록된 것은 그만을 위한 것이 아니요",
     "words": [
       {
         "g": "Οὐκ"
@@ -1281,7 +1281,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:24",
-    "trans": "",
+    "trans": "우리도 위한 것이니, 곧 우리 주 예수를 죽은 자들 가운데서 일으키신 이를 믿는 우리에게도 여겨질 것이다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -1342,7 +1342,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans4'] = [
   },
   {
     "ref": "로마서 4:25",
-    "trans": "",
+    "trans": "그는 우리의 범죄들(파랍토마타) 때문에 넘겨지셨고 우리의 의롭게 하심(디카이오시스) 때문에 일으켜지셨다",
     "words": [
       {
         "g": "ὃς"
