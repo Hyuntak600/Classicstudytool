@@ -1,0 +1,250 @@
+// Unstolen Worker — /api/* 만 처리하고 나머지는 정적 파일(env.ASSETS)로 넘긴다.
+// 1단계: D1 과 동기화 API. 2단계: Google·Facebook 로그인(worker/auth.js). 3단계: Paddle 구독(worker/paddle.js).
+// 미리보기·로컬에서만 시험용 로그인 POST /api/dev/login 을 연다(운영에서는 404).
+import { isValidRowKey, MAX_VALUE } from './sync-keys.js';
+import { start as authStart, callback as authCallback, parseSignedRequest, PROVIDERS, secret, hmacRaw } from './auth.js';
+import { webhook as paddleWebhook, config as billingConfig, portal as billingPortal, ACTIVE } from './paddle.js';
+
+const DAY = 86400000;
+const SESSION_DAYS = 30;
+const TRIAL_DAYS = 14;
+const COOKIE = '__Host-sid';
+const MAX_BODY = 256 * 1024;   // 한 번에 받는 크기(무료 CPU 10ms 안에서 JSON 을 풀 수 있게)
+const MAX_ITEMS = 200;          // 한 번에 받는 행 수
+const PULL_LIMIT = 500;         // 한 번에 내려주는 행 수 (MAX_ITEMS 보다 커야 한다)
+
+export default {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
+    try {
+      return await route(request, env, url);
+    } catch (e) {
+      console.error('api error', e && e.stack || e);
+      return json({ error: 'server' }, 500);
+    }
+  }
+};
+
+async function route(request, env, url) {
+  const p = url.pathname, m = request.method;
+  if (p === '/api/health' && m === 'GET') return json({ ok: true, env: env.APP_ENV || 'local', db: !!env.DB, login: env.SUBJECT_KEY ? Object.keys(PROVIDERS).filter(k => PROVIDERS[k].configured(env)) : [] });
+  const a = p.match(/^\/api\/auth\/(google|facebook)\/(start|callback)$/);
+  if (a && m === 'GET') {
+    if (!env.DB) return json({ error: 'no-db' }, 503);
+    return a[2] === 'start' ? authStart(request, env, url, a[1]) : authCallback(request, env, url, a[1], loginDone);
+  }
+  // Facebook 이 서버에서 직접 보내는 요청이라 같은 사이트 확인을 하지 않는다(대신 앱 비밀값 서명을 확인)
+  if (p === '/api/auth/facebook/deletion' && m === 'POST') return facebookDeletion(request, env, url);
+  // Paddle 서버가 직접 보내는 요청(서명으로 확인)
+  if (p === '/api/paddle/webhook' && m === 'POST') return env.DB ? paddleWebhook(request, env) : json({ error: 'no-db' }, 503);
+  if (p === '/api/billing/config' && m === 'GET') return billingConfig(env);
+  if (p === '/api/auth/facebook/deletion-status' && m === 'GET') return json({ status: 'deleted', code: url.searchParams.get('code') || '' });
+  if (m !== 'GET' && m !== 'HEAD' && !sameOrigin(request, url)) return json({ error: 'origin' }, 403);
+  if (p === '/api/dev/login' && m === 'POST') return devLogin(request, env, url);
+  if (!env.DB) return json({ error: 'no-db' }, 503);
+  if (p === '/api/me' && m === 'GET') return me(request, env);
+  if (p === '/api/auth/logout' && m === 'POST') return logout(request, env);
+  if (p === '/api/account' && m === 'DELETE') return deleteAccount(request, env);
+  if (p === '/api/billing/portal' && m === 'POST') { const u = await getUser(request, env); return u ? billingPortal(u, env) : json({ error: 'auth' }, 401); }
+  if (p === '/api/sync' && m === 'GET') return pull(request, env, url);
+  if (p === '/api/sync' && m === 'POST') return push(request, env);
+  return json({ error: 'not-found' }, 404);
+}
+
+// ---------- 응답·보호 ----------
+export function json(obj, status = 200, headers = {}) {
+  return new Response(JSON.stringify(obj), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers } });
+}
+// 쓰기 요청은 같은 사이트에서 온 것만 받는다 (SameSite=Lax 쿠키와 함께 CSRF 막기)
+function sameOrigin(request, url) {
+  const o = request.headers.get('origin');
+  if (!o || o !== url.origin) return false;
+  return (request.headers.get('content-type') || '').toLowerCase().startsWith('application/json');
+}
+
+// ---------- 세션 ----------
+const enc = new TextEncoder();
+function b64url(bytes) {
+  let s = ''; for (const b of bytes) s += String.fromCharCode(b);
+  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+export async function sha256(text) {
+  const d = new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(text)));
+  return [...d].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+function readCookie(request, name) {
+  const c = request.headers.get('cookie') || '';
+  for (const part of c.split(';')) { const i = part.indexOf('='); if (i > 0 && part.slice(0, i).trim() === name) return part.slice(i + 1).trim(); }
+  return null;
+}
+function sessionCookie(token, maxAgeSec) {
+  return `${COOKIE}=${token}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${maxAgeSec}`;
+}
+export async function createSession(env, userId, now = Date.now()) {
+  const token = b64url(crypto.getRandomValues(new Uint8Array(32)));
+  await env.DB.prepare('INSERT INTO sessions (id_hash, user_id, expires_at, created_at) VALUES (?, ?, ?, ?)')
+    .bind(await sha256(token), userId, now + SESSION_DAYS * DAY, now).run();
+  return token;
+}
+// 세션과 사용자를 한 번에 읽는다(요청당 D1 읽기 최소). 남은 기간이 절반 이하일 때만 늘린다(매 요청 쓰기 금지).
+export async function getUser(request, env, now = Date.now()) {
+  const token = readCookie(request, COOKIE);
+  if (!token || token.length > 100) return null;
+  const h = await sha256(token);
+  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, u.terms_ver, s.expires_at, b.paddle_sub_id, b.paddle_customer_id, b.status AS sub_status, b.period_end, b.cancel_at FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN subscriptions b ON b.user_id = u.id WHERE s.id_hash = ? AND s.expires_at > ?')
+    .bind(h, now).first();
+  if (!row) return null;
+  // 재방문율: 마지막 활동 일시를 하루(UTC)에 한 번만 고친다 — 계정당 하루 쓰기 1행, 추가 읽기 0
+  const dayStart = now - (now % DAY);
+  if (row.last_active_at == null || row.last_active_at < dayStart) {
+    await env.DB.prepare('UPDATE users SET last_active_at = ? WHERE id = ? AND (last_active_at IS NULL OR last_active_at < ?)').bind(now, row.id, dayStart).run();
+  }
+  if (row.expires_at - now < SESSION_DAYS * DAY / 2) {
+    await env.DB.prepare('UPDATE sessions SET expires_at = ? WHERE id_hash = ?').bind(now + SESSION_DAYS * DAY, h).run();
+  }
+  return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, termsVer: row.terms_ver, tokenHash: h,
+    sub: row.paddle_sub_id ? { id: row.paddle_sub_id, customerId: row.paddle_customer_id, status: row.sub_status, periodEnd: row.period_end, cancelAt: row.cancel_at } : null };
+}
+function parseMig(s) { try { const a = JSON.parse(s || '[]'); return Array.isArray(a) ? a.filter(x => typeof x === 'string') : []; } catch (e) { return []; } }
+
+// 서버에 올릴 수 있는가. 1단계: 체험 기간만. 3단계에서 구독(subscriptions)을 더한다.
+// Free 는 서버 저장 없음(2026-12-20 운영자 결정) — 체험·구독이 끝나면 읽기·내려받기만(Archive Freeze).
+// 구독은 다음 결제일이 지나도 3일은 봐준다(갱신 결제·웹훅이 늦게 오는 경우)
+const GRACE = 3 * DAY;
+export function isPro(user, now = Date.now()) {
+  const s = user.sub;
+  return !!(s && ACTIVE.includes(s.status) && (!s.periodEnd || s.periodEnd + GRACE > now));
+}
+export function canPush(user, now = Date.now()) {
+  return isPro(user, now) || !!(user.trialEndsAt && user.trialEndsAt > now);
+}
+
+// ---------- 시험용 로그인 (미리보기·로컬 전용) ----------
+async function devLogin(request, env, url) {
+  const local = /^(localhost|127\.0\.0\.1)$/.test(url.hostname);   // wrangler dev 는 운영 vars 를 쓰므로 주소로 판단
+  if (env.APP_ENV !== 'preview' && !local) return json({ error: 'not-found' }, 404);
+  if (!env.DB) return json({ error: 'no-db' }, 503);
+  const now = Date.now(), id = crypto.randomUUID();
+  await env.DB.prepare('INSERT INTO users (id, created_at, trial_ends_at) VALUES (?, ?, ?)').bind(id, now, now + TRIAL_DAYS * DAY).run();
+  const token = await createSession(env, id, now);
+  return json({ userId: id }, 200, { 'set-cookie': sessionCookie(token, SESSION_DAYS * 86400) });
+}
+
+// ---------- 로그인 완료 · 계정 삭제 ----------
+// 공급자 ID 로 계정을 찾고, 없으면 새로 만든다(첫 계정: 체험 14일). 세션 쿠키를 돌려준다.
+// 공급자 고유 ID 는 원래 값 대신 HMAC-SHA256(SUBJECT_KEY, "공급자:ID") 로 저장한다(운영자 결정 2026-12-21).
+// DB 만으로는 어느 Google 계정인지 알 수 없다. SUBJECT_KEY 를 잃거나 바꾸면 모두 새 계정이 되므로 따로 보관한다.
+export async function subjectId(env, provider, raw) {
+  const key = await secret(env, 'SUBJECT_KEY');
+  if (!key || key.length < 32) throw new Error('subject-key');   // 키 없이 원래 ID 를 저장하지 않는다
+  return [...await hmacRaw(key, provider + ':' + raw)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+export async function loginDone(env, provider, rawSubject, termsVer = null, now = Date.now()) {
+  const subject = await subjectId(env, provider, rawSubject);
+  let row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind(provider, subject).first();
+  let userId = row && row.user_id;
+  if (!userId) {
+    userId = crypto.randomUUID();
+    await env.DB.batch([
+      env.DB.prepare('INSERT INTO users (id, created_at, trial_ends_at, terms_ver) VALUES (?, ?, ?, ?)').bind(userId, now, now + TRIAL_DAYS * DAY, termsVer),
+      env.DB.prepare('INSERT INTO identities (provider, subject, user_id, created_at) VALUES (?, ?, ?, ?)').bind(provider, subject, userId, now)
+    ]);
+  } else if (termsVer) {   // 새 약관에 동의하고 다시 로그인하면 버전만 올린다
+    await env.DB.prepare('UPDATE users SET terms_ver = ? WHERE id = ? AND (terms_ver IS NULL OR terms_ver < ?)').bind(termsVer, userId, termsVer).run();
+  }
+  return sessionCookie(await createSession(env, userId, now), SESSION_DAYS * 86400);
+}
+// 계정과 서버의 학습 자료·세션을 모두 지운다(ON DELETE CASCADE). 이 기기의 로컬 자료는 그대로.
+// 3단계: 구독이 있으면 결제사에서 먼저 해지한 뒤 지운다.
+async function deleteAccount(request, env) {
+  const u = await getUser(request, env);
+  if (!u) return json({ error: 'auth' }, 401);
+  // 결제가 이어지는 구독이 있으면 먼저 해지(고객 포털)하게 한다 — 계정만 지우고 결제가 남는 일을 막는다
+  if (isPro(u) && u.sub && !u.sub.cancelAt && u.sub.status !== 'canceled') return json({ error: 'subscription' }, 409);
+  await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(u.id).run();   // D1 은 외래 키를 기본으로 지킨다 → 연결된 행도 지워짐
+  return json({ ok: true }, 200, { 'set-cookie': sessionCookie('', 0) });
+}
+async function facebookDeletion(request, env, url) {
+  if (!env.FACEBOOK_APP_SECRET || !env.DB) return json({ error: 'not-configured' }, 503);
+  const form = await request.formData().catch(() => null);
+  const data = form && await parseSignedRequest(form.get('signed_request'), await secret(env, 'FACEBOOK_APP_SECRET'));
+  if (!data || !data.user_id) return json({ error: 'bad-request' }, 400);
+  const row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind('facebook', await subjectId(env, 'facebook', String(data.user_id))).first();
+  if (row) await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(row.user_id).run();
+  const code = crypto.randomUUID();
+  return json({ url: `${url.origin}/api/auth/facebook/deletion-status?code=${code}`, confirmation_code: code });
+}
+
+async function me(request, env) {
+  const u = await getUser(request, env);
+  if (!u) return json({ error: 'auth' }, 401);
+  const pro = isPro(u);
+  return json({ userId: u.id, rev: u.rev, mig: u.mig, canPush: canPush(u), trialEndsAt: u.trialEndsAt, termsVer: u.termsVer || null,
+    plan: pro ? 'pro' : (u.trialEndsAt > Date.now() ? 'trial' : 'free'), sub: pro ? { status: u.sub.status, periodEnd: u.sub.periodEnd, cancelAt: u.sub.cancelAt } : null });
+}
+
+async function logout(request, env) {
+  const token = readCookie(request, COOKIE);
+  if (token) await env.DB.prepare('DELETE FROM sessions WHERE id_hash = ?').bind(await sha256(token)).run();
+  return json({ ok: true }, 200, { 'set-cookie': sessionCookie('', 0) });
+}
+
+// ---------- 동기화 ----------
+// GET /api/sync?since=N  → { rev, mig, items:[{k,v,rev,deleted}], next, more }
+// GET /api/sync?head=1   → { rev, mig, count }  (처음 합칠 때 서버에 자료가 있는지만)
+export async function pull(request, env, url) {
+  const u = await getUser(request, env);
+  if (!u) return json({ error: 'auth' }, 401);
+  if (url.searchParams.get('head') === '1') {
+    const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM user_kv WHERE user_id = ? AND deleted = 0').bind(u.id).first();
+    return json({ rev: u.rev, mig: u.mig, count: c ? c.n : 0 });
+  }
+  const since = Math.max(0, parseInt(url.searchParams.get('since') || '0', 10) || 0);
+  if (since >= u.rev) return json({ rev: u.rev, mig: u.mig, items: [], next: u.rev, more: false });   // 바뀐 것 없음: users 1행만 읽고 끝
+  const res = await env.DB.prepare('SELECT k, v, rev, deleted FROM user_kv WHERE user_id = ? AND rev > ? ORDER BY rev LIMIT ?')
+    .bind(u.id, since, PULL_LIMIT + 1).all();
+  let items = res.results || [], more = false, next = u.rev;
+  if (items.length > PULL_LIMIT) {
+    // 같은 rev(한 번의 올리기)가 두 쪽으로 잘리지 않게 마지막 rev 묶음은 다음 번에 통째로 준다
+    more = true;
+    const lastRev = items[PULL_LIMIT].rev;
+    items = items.slice(0, PULL_LIMIT).filter(r => r.rev < lastRev);
+    next = lastRev - 1;
+  }
+  return json({ rev: u.rev, mig: u.mig, items: items.map(r => ({ k: r.k, v: r.v, rev: r.rev, deleted: !!r.deleted })), next, more });
+}
+
+// POST /api/sync  { mig:[...], items:[{k, v} | {k, deleted:true}] }  → { rev }
+export async function push(request, env) {
+  const u = await getUser(request, env);
+  if (!u) return json({ error: 'auth' }, 401);
+  if (!canPush(u)) return json({ error: 'plan' }, 402);
+  const len = parseInt(request.headers.get('content-length') || '0', 10);
+  if (len > MAX_BODY) return json({ error: 'too-large', max: MAX_BODY }, 413);
+  const text = await request.text();
+  if (text.length > MAX_BODY) return json({ error: 'too-large', max: MAX_BODY }, 413);
+  let body; try { body = JSON.parse(text); } catch (e) { return json({ error: 'bad-json' }, 400); }
+  const items = body && Array.isArray(body.items) ? body.items : null;
+  if (!items || items.length > MAX_ITEMS) return json({ error: 'bad-items', max: MAX_ITEMS }, 400);
+  const clientMig = Array.isArray(body.mig) ? body.mig.filter(x => typeof x === 'string' && x.length < 64) : [];
+  // 서버 사본이 이미 거친 ref 이동을 이 기기가 아직 안 거쳤으면 옛 키가 다시 퍼진다 → 앱을 새로 고치게 한다
+  const missing = u.mig.filter(f => !clientMig.includes(f));
+  if (missing.length) return json({ error: 'upgrade', missing }, 409);
+  for (const it of items) {
+    if (!it || !isValidRowKey(it.k)) return json({ error: 'bad-key', k: it && it.k }, 400);
+    if (!it.deleted && (typeof it.v !== 'string' || it.v.length > MAX_VALUE)) return json({ error: 'bad-value', k: it.k }, 400);
+  }
+  if (!items.length) return json({ rev: u.rev });
+  const now = Date.now();
+  const mig = JSON.stringify([...new Set([...u.mig, ...clientMig])].sort());
+  const stmts = [env.DB.prepare('UPDATE users SET rev = rev + 1, mig = ? WHERE id = ?').bind(mig, u.id)];
+  const up = env.DB.prepare(
+    'INSERT INTO user_kv (user_id, k, v, rev, updated_at, deleted) VALUES (?, ?, ?, (SELECT rev FROM users WHERE id = ?), ?, ?) ' +
+    'ON CONFLICT (user_id, k) DO UPDATE SET v = excluded.v, rev = excluded.rev, updated_at = excluded.updated_at, deleted = excluded.deleted');
+  for (const it of items) stmts.push(up.bind(u.id, it.k, it.deleted ? null : it.v, u.id, now, it.deleted ? 1 : 0));
+  stmts.push(env.DB.prepare('SELECT rev FROM users WHERE id = ?').bind(u.id));
+  const out = await env.DB.batch(stmts);   // 한 번의 batch = 한 트랜잭션 = 쿼리 1회로 셈
+  const last = out[out.length - 1], rev = last && last.results && last.results[0] ? last.results[0].rev : u.rev + 1;
+  return json({ rev });
+}

@@ -1,0 +1,46 @@
+// Cloudflare Workers 설정 (2026-12-21, feat/backend-payment)
+// - 사이트 파일은 지금 운영과 같게 저장소 뿌리를 올리고, 내부 파일은 .assetsignore 로 뺀다
+//   (public/ 으로 두었더니 브랜치 빌드가 실패했다 — 빌드 단계에서 public/ 이 만들어지지 않는 것으로 보임. design-nave 와 같은 값).
+// - /api/* 요청만 worker/index.js 가 받는다. 나머지는 정적 파일이라 요청 수에 들어가지 않는다.
+//   (정적 파일에 없는 주소는 Worker 로 와서 env.ASSETS 로 다시 넘긴다 — 404 등 동작은 같다.)
+// - main 이 아닌 브랜치는 Cloudflare 가 `npx wrangler preview` 로 올리는데, 이 명령은 "previews" 칸이 있어야 돈다.
+//   Previews 는 운영 설정을 물려받지 않으므로 미리보기용 값은 previews 안에 따로 적는다.
+{
+  "name": "classicstudytool",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  // 운영 공개 값(2026-12-21, Paddle 실제 계정).
+  "vars": { "APP_ENV": "production", "PADDLE_ENV": "live", "PADDLE_CLIENT_TOKEN": "live_d32f0978055beaa252577559417", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com", "PADDLE_PRICE_MONTH": "pri_01mabnk76sj1w70gekkks9d1n2", "PADDLE_PRICE_YEAR": "pri_01mabnk7g3yea2rjqfxdnh3hbm", "PADDLE_PRICE_MONTH_TRIAL": "pri_01mabnk8ekkn4phmeh1p05ymsr", "PADDLE_PRICE_YEAR_TRIAL": "pri_01mabnk9ebq85bs0rpn5cr6ba4" },
+  // 운영 비밀값: 미리보기와 같은 Secrets Store. Paddle 은 실제 계정 값(PADDLE_LIVE_*)을 코드가 쓰는 이름으로 묶는다.
+  "secrets_store_secrets": [
+    { "binding": "GOOGLE_CLIENT_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "GOOGLE_CLIENT_SECRET" },
+    { "binding": "SUBJECT_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "SUBJECT_KEY" },
+    { "binding": "PADDLE_API_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "PADDLE_LIVE_API_KEY" },
+    { "binding": "PADDLE_WEBHOOK_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "PADDLE_LIVE_WEBHOOK_SECRET" }
+  ],
+  // 운영 D1 (2026-12-21 만듦). 이 브랜치가 main 에 합쳐질 때부터 쓰인다. 운영에는 로그인이 아직 없어 실제로 쓰이는 것은 없다.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "unstolen-prod", "database_id": "11e1938c-f571-4576-8dae-f9c6928518e5", "migrations_dir": "migrations" }
+  ],
+  "previews": {
+    "vars": { "APP_ENV": "preview", "PADDLE_ENV": "sandbox", "PADDLE_CLIENT_TOKEN": "test_78a73b67255741aa3b49bfcb437", "PADDLE_PRICE_MONTH": "pri_01mab5fa2d9h73wa4nx9frw8ww", "PADDLE_PRICE_YEAR": "pri_01mab5faakks9twt3vafzgr2be", "PADDLE_PRICE_MONTH_TRIAL": "pri_01mab6zbpp205zv754m0j4qt8y", "PADDLE_PRICE_YEAR_TRIAL": "pri_01mab6zc05h7ypg9zwh8vv2cs1", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com" },
+    // 비밀값은 파일에 넣지 않는다. 운영 Worker 가 정적 파일만 있어 대시보드가 Worker 비밀값을 받지 않으므로
+    // 계정의 Secrets Store 에 넣고 여기서 이름으로만 묶는다(값은 Cloudflare 안에만 있음).
+    "secrets_store_secrets": [
+      { "binding": "GOOGLE_CLIENT_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "GOOGLE_CLIENT_SECRET" },
+      // 공급자 ID 를 HMAC 으로 저장할 때 쓰는 키(40자 이상). 잃으면 모든 계정이 새로 만들어지므로 따로 보관.
+      { "binding": "SUBJECT_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "SUBJECT_KEY" },
+      { "binding": "PADDLE_API_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "PADDLE_API_KEY" },
+      { "binding": "PADDLE_WEBHOOK_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "PADDLE_WEBHOOK_SECRET" }
+    ],
+    // 미리보기는 운영 설정을 물려받지 않으므로 D1 을 따로 묶는다. 모든 브랜치 미리보기가 이 DB 하나를 같이 쓴다.
+    "d1_databases": [
+      { "binding": "DB", "database_name": "unstolen-preview", "database_id": "8793e7cf-23bc-4be1-bee6-961730d3156e", "migrations_dir": "migrations" }
+    ]
+  }
+}

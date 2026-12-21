@@ -1,0 +1,41 @@
+# 백엔드 (Cloudflare Worker + D1) — feat/backend-payment
+
+설계: Claude Doc "Cloudflare 백엔드·로그인·결제 설계 리뷰". 이 브랜치는 1단계(D1·동기화 API)까지.
+
+## 구조
+- `wrangler.jsonc` — Worker 이름 classicstudytool, 정적 파일은 저장소 뿌리(운영과 같게, 내부 파일은 .assetsignore 로 뺌), `/api/*` 만 Worker 로. 빈 칸이라도 `previews` 가 있어야 브랜치 미리보기(`npx wrangler preview`)가 돈다.
+- `worker/index.js` — `/api/health`, `/api/me`, `/api/sync`(GET 받기·POST 올리기), `/api/auth/logout`, 시험용 `/api/dev/login`(미리보기·localhost 전용).
+- `worker/sync-keys.js` — localStorage·IndexedDB 키 ↔ D1 행. 키 이름과 JSON 필드명은 그대로.
+- `migrations/0001_init.sql` — users, sessions, user_kv. 이메일·이름 칸 없음.
+- `tests/sync.test.mjs`, `tests/sync-client.test.mjs` — `npm test`. node:sqlite 로 D1 을 흉내 내 API 와 shell.html 동기화 모듈(기기 두 대)을 검사한다.
+- shell.html `<script id="sj-sync-js">` — 앱 쪽 동기화. `localStorage.sjSyncOn` 이 1 인 기기만 동작. 키 규칙은 `node scripts/sync_inline.mjs` 로 worker/sync-keys.js 에서 복사.
+
+## 정한 것
+- Free 는 서버 저장 없음(로컬만). 올리기는 체험 14일(이후 구독) 동안만, 끝나면 읽기·내려받기만(Archive Freeze).
+- 서버가 이미 거친 ref 이동(`sjMig_*`)을 안 거친 기기의 올리기는 409.
+
+## 로컬에서
+```
+node scripts/build_public.mjs          # public/ 만들기
+npx wrangler d1 migrations apply DB --local   # D1 바인딩을 넣은 뒤
+cp .env.example .env                    # SUBJECT_KEY 등 비밀값을 채운다(git 에 안 올라감)
+npx wrangler dev                        # http://localhost:8787/api/health
+```
+
+## 미리보기 D1
+미리보기 `unstolen-preview`, 운영 `unstolen-prod` (대시보드 Storage & databases → D1). ID 는 `wrangler.jsonc` 에 있다.
+표 만들기는 D1 화면의 Console 에서 한다. Console 은 줄바꿈을 없애므로 `--` 주석을 뺀 SQL 을 붙여 넣는다(2026-12-21 두 DB 모두 0001 적용).
+
+## 2단계 로그인 (Google · Facebook)
+- `worker/auth.js` — 라이브러리 없이 fetch·Web Crypto 로 OAuth. Google 은 scope `openid` 만(PKCE), Facebook 은 `public_profile` 만 요청하고 `/me?fields=id` 로 고유 ID 만 받는다. 이메일·이름은 받지도 저장하지도 않는다.
+- `migrations/0002_auth.sql` — identities(provider, subject → user_id). `0003_activity.sql` — users.last_active_at(재방문율, 하루 한 번 갱신).
+- 주소: `/api/auth/{google|facebook}/start?return=/경로`, 돌아오는 주소 `/api/auth/{google|facebook}/callback`, 앱으로 돌아갈 때 `?sjLogin=ok|fail`.
+- 계정 삭제 `DELETE /api/account`, Facebook 데이터 삭제 요청 `POST /api/auth/facebook/deletion`.
+- 설정: vars `GOOGLE_CLIENT_ID`, `FACEBOOK_APP_ID` / 비밀값 `GOOGLE_CLIENT_SECRET`, `FACEBOOK_APP_SECRET`. 넷 다 있어야 그 공급자가 켜진다(`/api/health` 의 login 칸).
+- 앱: 콘솔에서 `SJ_sync.login('google')`. 화면 버튼은 다음 단계(10개 언어 문구와 같이).
+
+## 3단계 결제 (Paddle, 2026-12-21)
+- 판매자(Merchant of Record)는 Paddle. 출시 상품은 전체 서재 하나(월·연), 통화별 가격은 BUSINESS.md 표 — `node scripts/paddle_setup.mjs`(샌드박스) / `--live`(출시 때)로 만든다.
+- 비밀값은 Secrets Store(같은 store): `PADDLE_API_KEY`, `PADDLE_WEBHOOK_SECRET`. 공개 값은 wrangler.jsonc vars: `PADDLE_ENV`, `PADDLE_CLIENT_TOKEN`, `PADDLE_PRICE_MONTH`, `PADDLE_PRICE_YEAR`.
+- Secrets Store 에 없는 이름을 묶으면 배포가 code 10182 로 실패한다 — 비밀값을 먼저 만들고 바인딩을 넣는다.
+- 웹훅 `/api/paddle/webhook` 은 Paddle-Signature 를 확인(5초)하고 subscription.* 만 기록. 구독 중인 계정은 해지 전 삭제 불가(409).
