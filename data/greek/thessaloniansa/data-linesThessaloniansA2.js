@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   {
     "ref": "데살로니가전서 2:1",
-    "trans": "",
+    "trans": "이는 형제들아, 우리가 너희에게 들어간 것(에이소도스)이 헛되지(케네) 않았음을 너희 자신이 알기 때문이다",
     "words": [
       {
         "g": "Αὐτοὶ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:2",
-    "trans": "",
+    "trans": "오히려 너희가 아는 바와 같이 우리가 전에 빌립보에서 고난을 받고 모욕을 당하였으나(휘브리스텐테스), 우리 하나님 안에서 담대하여(에파르레시아사메타) 많은 싸움 가운데서 하나님의 복음을 너희에게 말하였다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:3",
-    "trans": "",
+    "trans": "이는 우리의 권면(파라클레시스)이 미혹(플라네)에서 나지 않았고 부정(아카타르시아)에서 나지도 않았고 속임수(돌로스)로 하지도 않았기 때문이다",
     "words": [
       {
         "g": "Ἡ"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:4",
-    "trans": "",
+    "trans": "오히려 우리가 하나님께 인정을 받아(데도키마스메타) 복음을 맡은 대로 이와 같이 말하니, 사람들을 기쁘게 하려는 것같이 하지 않고 우리 마음을 살피시는(도키마존티) 하나님을 (기쁘시게 하려는 것같이 한다)",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -248,7 +248,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:5",
-    "trans": "",
+    "trans": "이는 너희가 아는 바와 같이 우리가 언제든지 아첨하는 말(로고스 콜라케이아스)을 하지 않았고 탐욕의 구실(프로파시스)을 꾸미지도 않았기 때문이니, 하나님께서 증인이시다",
     "words": [
       {
         "g": "οὔτε"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:6",
-    "trans": "",
+    "trans": "또 우리는 사람들에게서, 너희에게서도 다른 사람들에게서도 영광을 구하지 않았다",
     "words": [
       {
         "g": "οὔτε"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:7",
-    "trans": "",
+    "trans": "우리가 그리스도의 사도들로서 무게(바로스)를 가질 수도 있었으나, 오히려 너희 가운데서 어린아이들(네피오이)이 되었으니, 마치 유모(트로포스)가 자기 자녀를 보살피는(탈페) 것과 같았다",
     "words": [
       {
         "g": "δυνάμενοι"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:8",
-    "trans": "",
+    "trans": "이와 같이 우리가 너희를 사모하여(호메이로메노이) 하나님의 복음뿐 아니라 우리 목숨(프쉬카이)까지도 너희에게 나누어 주기를 기뻐하였으니, 이는 너희가 우리에게 사랑받는 자들이 되었기 때문이다",
     "words": [
       {
         "g": "οὕτως"
@@ -477,7 +477,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:9",
-    "trans": "",
+    "trans": "형제들아, 너희는 우리의 수고와 애씀(모크토스)을 기억하리니, 우리가 너희 가운데 아무에게도 짐이 되지(에피바레사이) 않으려고 밤낮으로 일하면서 하나님의 복음을 너희에게 전파하였다",
     "words": [
       {
         "g": "Μνημονεύετε"
@@ -562,7 +562,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:10",
-    "trans": "",
+    "trans": "우리가 믿는 너희에게 얼마나 경건하고(호시오스) 의롭고 흠 없이(아멤프토스) 행하였는지 너희가 증인이요 하나님도 (증인이시다)",
     "words": [
       {
         "g": "ὑμεῖς"
@@ -614,7 +614,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:11",
-    "trans": "",
+    "trans": "너희가 아는 바와 같이, 우리가 너희 각 사람에게 아버지가 자기 자녀에게 하듯",
     "words": [
       {
         "g": "καθάπερ"
@@ -651,7 +651,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:12",
-    "trans": "",
+    "trans": "너희를 권면하고 위로하며(파라뮈투메노이) 증언하여(마르튀로메노이), 너희를 자기 나라와 영광으로 부르시는 하나님께 합당하게 걷게 하려 하였다",
     "words": [
       {
         "g": "παρακαλοῦντες"
@@ -724,7 +724,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:13",
-    "trans": "",
+    "trans": "그리고 이 때문에 우리도 끊임없이 하나님께 감사하니, 이는 너희가 우리에게서 들은 하나님의 말씀(로고스 아코에스)을 받을 때에 사람들의 말로 받지 않고, 참으로 그러하듯이 하나님의 말씀으로 받았기 때문이다. 그 말씀이 또한 믿는 너희 가운데서 역사한다",
     "words": [
       {
         "g": "Καὶ"
@@ -833,7 +833,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:14",
-    "trans": "",
+    "trans": "이는 형제들아, 너희가 그리스도 예수 안에서 유대에 있는 하나님의 교회들을 본받는 자들이 되었기 때문이니, 그들이 유대인들에게 받은 것과 같은 고난을 너희도 너희 동족들(쉼퓔레타이)에게 받았다",
     "words": [
       {
         "g": "Ὑμεῖς"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:15",
-    "trans": "",
+    "trans": "그 유대인들은 주 예수와 선지자들을 죽이고 우리를 쫓아냈으며(엑디옥산톤), 하나님을 기쁘시게 하지 않고 모든 사람에게 대적하여(에난티온)",
     "words": [
       {
         "g": "τῶν"
@@ -1006,7 +1006,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:16",
-    "trans": "",
+    "trans": "우리가 이방인들에게 말하여 그들이 구원받게 하는 것을 막으니(콜뤼온톤), 이는 항상 자기 죄들을 채우려는(아나플레로사이) 것이다. 그러나 진노가 끝까지(에이스 텔로스) 그들에게 임하였다(에프타센)",
     "words": [
       {
         "g": "κωλυόντων"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:17",
-    "trans": "",
+    "trans": "그러나 형제들아, 우리가 잠시 동안(프로스 카이론 호라스) 얼굴로는 너희를 떠나 있었고 마음으로는 그렇지 않았으니, 너희를 고아처럼 떠나 있게 되어(아포르파니스텐테스) 많은 갈망으로 너희 얼굴 보기를 더욱 힘썼다",
     "words": [
       {
         "g": "Ἡμεῖς"
@@ -1149,7 +1149,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:18",
-    "trans": "",
+    "trans": "이는 우리가 너희에게 가고자 하였기 때문이니, 나 바울은 한 번 두 번 그리하였으나 사탄이 우리를 막았다(에네콥센)",
     "words": [
       {
         "g": "διότι"
@@ -1207,7 +1207,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:19",
-    "trans": "",
+    "trans": "이는 우리 주 예수께서 오실(파루시아) 때에 그 앞에서 우리의 소망이나 기쁨이나 자랑의 면류관이 무엇이냐? 너희도 그렇지 않으냐?",
     "words": [
       {
         "g": "τίς"
@@ -1280,7 +1280,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA2'] = [
   },
   {
     "ref": "데살로니가전서 2:20",
-    "trans": "",
+    "trans": "이는 너희가 우리의 영광이요 기쁨이기 때문이다",
     "words": [
       {
         "g": "ὑμεῖς"

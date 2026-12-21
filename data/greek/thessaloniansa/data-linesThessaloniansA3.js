@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   {
     "ref": "데살로니가전서 3:1",
-    "trans": "",
+    "trans": "그러므로 우리가 더 이상 참을(스테곤테스) 수 없어서, 우리만 아테네(아테나이)에 남아 있기를 좋게 여기고",
     "words": [
       {
         "g": "Διὸ"
@@ -35,7 +35,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:2",
-    "trans": "",
+    "trans": "그리스도의 복음 안에서 우리 형제요 하나님의 동역자인 디모데를 보냈으니, 이는 너희를 굳게 하고(스테릭사이) 너희 믿음에 관하여 권면하여",
     "words": [
       {
         "g": "καὶ"
@@ -117,7 +117,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:3",
-    "trans": "",
+    "trans": "아무도 이 환난들 가운데서 흔들리지(사이네스타이) 않게 하려는 것이었다. 이는 우리가 이것을 위하여 세움을 받은(케이메타) 줄을 너희 자신이 알기 때문이다",
     "words": [
       {
         "g": "τὸ"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:4",
-    "trans": "",
+    "trans": "이는 우리가 너희와 함께 있을 때에 우리가 장차 환난을 받으리라고 너희에게 미리 말하였는데, 과연 그렇게 되었고 너희도 알기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:5",
-    "trans": "",
+    "trans": "이 때문에 나도 더 이상 참을 수 없어서 너희 믿음을 알려고 (그를) 보냈으니, 이는 혹시 시험하는 자(호 페이라존)가 너희를 시험하여 우리의 수고가 헛되게 될까 함이었다",
     "words": [
       {
         "g": "διὰ"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:6",
-    "trans": "",
+    "trans": "그런데 지금 디모데가 너희에게서 우리에게 와서 너희의 믿음과 사랑에 관하여 기쁜 소식을 전하고, 또 너희가 항상 우리를 좋게 기억하여 우리가 너희를 보고 싶어 하는 것같이 너희도 우리를 보고 싶어 한다고 하니",
     "words": [
       {
         "g": "Ἄρτι"
@@ -403,7 +403,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:7",
-    "trans": "",
+    "trans": "이 때문에 형제들아, 우리가 우리의 모든 궁핍(아낭케)과 환난 가운데서 너희의 믿음으로 말미암아 너희로 인하여 위로를 받았다",
     "words": [
       {
         "g": "διὰ"
@@ -461,7 +461,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:8",
-    "trans": "",
+    "trans": "이는 너희가 주 안에 굳게 서 있으면 이제 우리가 살기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:9",
-    "trans": "",
+    "trans": "이는 우리가 우리 하나님 앞에서 너희로 인하여 기뻐하는 모든 기쁨에 대하여, 너희를 위하여 무슨 감사로 하나님께 보답할(안타포두나이) 수 있겠느냐?",
     "words": [
       {
         "g": "Τίνα"
@@ -562,7 +562,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:10",
-    "trans": "",
+    "trans": "우리가 밤낮으로 넘치도록(휘페레크페릿수) 간구하니, 이는 너희 얼굴을 보고 너희 믿음의 부족한 것들을 온전하게 하려는(카타르티사이) 것이다",
     "words": [
       {
         "g": "νυκτὸς"
@@ -623,7 +623,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:11",
-    "trans": "",
+    "trans": "그런데 우리 하나님 아버지 자신과 우리 주 예수께서 우리 길을 너희에게로 곧게 하시기를(카튜튀나이)",
     "words": [
       {
         "g": "Αὐτὸς"
@@ -684,7 +684,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:12",
-    "trans": "",
+    "trans": "그리고 주께서 우리가 너희를 사랑하는 것같이 너희도 서로와 모든 사람을 향한 사랑에 더하고(플레오나사이) 넘치게 하셔서",
     "words": [
       {
         "g": "ὑμᾶς"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansA3'] = [
   },
   {
     "ref": "데살로니가전서 3:13",
-    "trans": "",
+    "trans": "너희 마음을 굳게 하시고, 우리 주 예수께서 그의 모든 성도와 함께 오실 때에 우리 하나님 아버지 앞에서 거룩함(하기오쉬네) 가운데 흠이 없게 하시기를 바란다. 아멘",
     "words": [
       {
         "g": "εἰς"
