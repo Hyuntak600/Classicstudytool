@@ -93,7 +93,34 @@ if (SITE) {
   fix('shell.html', 'content="https://YOUR-DOMAIN.example/img/og-image.png"', `content="${SITE}/img/og-image.png"`);
   // 사이트맵 3단: sitemap.xml(색인 파일) → sitemap-core.xml(앱·정책·작품 목록·작품 페이지·각 작품 첫 장) + sitemap-chapters.xml(나머지 장).
   // 실제로 만든 정적 페이지만 넣는다. '/'(index.html)는 shell 로 넘기는 페이지라 넣지 않고 /shell 을 넣는다(넘기는 주소는 Search Console 에서 오류로 잡힘)
-  const today = new Date().toISOString().slice(0, 10);
+  // lastmod = 그 주소를 만든 원본 파일의 마지막 커밋 날짜(배포 날짜가 아님). 구글은 매번 바뀌는 날짜를 믿지 않는다(2026-12-21).
+  // 장 = 장 데이터 파일(+ 그 언어 행 번역), 작품 = 그 작품 장들 중 가장 늦은 날, 목록·학습 = 전체 중 가장 늦은 날, 앱·정책 = 그 html(+ 문단 사전).
+  // 이력이 얕으면(fetch-depth 1) 날짜를 알 수 없으니 lastmod 를 아예 뺀다
+  const GITDATE = new Map();
+  try {
+    if (execSync('git rev-parse --is-shallow-repository', { cwd: ROOT }).toString().trim() === 'false') {
+      let d; for (const l of execSync('git log --format=@%cs --name-only --no-renames', { cwd: ROOT, maxBuffer: 1 << 30 }).toString().split('\n')) {
+        if (l.startsWith('@')) d = l.slice(1); else if (l && !GITDATE.has(l)) GITDATE.set(l, d);
+      }
+    } else console.warn('git 이력이 얕아 사이트맵 lastmod 를 뺍니다(pages.yml 의 fetch-depth: 0 확인)');
+  } catch (e) { console.warn('git 날짜 읽기 실패, lastmod 생략:', e.message); }
+  const maxD = (...xs) => xs.filter(Boolean).sort().pop() || '';
+  const CAT = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'catalog.json'), 'utf8'));
+  const UI_OF = Object.fromEntries(PLANGS.map(p => [p[1], p[0]]));
+  const chDate = (c, ui) => maxD(GITDATE.get(fs.existsSync(path.join(ROOT, c.file)) ? c.file : c.bundle), ui ? GITDATE.get(`data/trans/${ui}/${path.basename(c.file)}`) : '');   // 장 파일이 없으면 책 묶음
+  const workDate = {}, chapDate = {};
+  for (const c of CAT.chapters) for (const ui of ['', ...PLANGS.map(p => p[0])]) {
+    const d = chDate(c, ui); chapDate[`${ui}|${c.key}/${c.book}`] = d; workDate[`${ui}|${c.key}`] = maxD(workDate[`${ui}|${c.key}`], d);
+  }
+  const allDate = maxD(...Object.values(workDate));
+  const lastmodOf = u => {
+    const seg = u.replace(/\/$/, '').split('/'); const ui = UI_OF[seg[0]] ? UI_OF[seg.shift()] : '', r = seg.join('/');
+    if (seg.length === 2 && /^\d+$/.test(seg[1])) return chapDate[`${ui}|${r}`] || '';
+    if (seg.length === 1 && workDate[`${ui}|${r}`] !== undefined) return workDate[`${ui}|${r}`];
+    if (r === 'library' || seg[0] === 'learn') return allDate;
+    if (fs.existsSync(path.join(ROOT, r + '.html'))) return maxD(GITDATE.get(r + '.html'), ui ? GITDATE.get(`i18n/pages/${ui}.json`) : '');
+    return '';
+  };
   const DIRSET = new Set(PLANGS.map(p => p[1]));
   const chap = u => { const seg = u.replace(/\/$/, '').split('/'); if (DIRSET.has(seg[0])) seg.shift(); return seg.length === 2 && /^\d+$/.test(seg[1]) ? { k: u.slice(0, u.length - seg.join('/').length - 1) + seg[0], n: +seg[1] } : null; };
   const first = {};
@@ -101,11 +128,11 @@ if (SITE) {
   const core = [...INDEXED, ...policyUrls], rest = [];
   for (const u of seo.urls) { const c = chap(u); (!c || c.n === first[c.k] ? core : rest).push(u); }
   const urlset = list => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + list.map(u => `  <url><loc>${SITE}/${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n';
+    + list.map(u => { const d = lastmodOf(u); return `  <url><loc>${SITE}/${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`; }).join('\n') + '\n</urlset>\n';
   fs.writeFileSync(path.join(OUT, 'sitemap-core.xml'), urlset(core));
   fs.writeFileSync(path.join(OUT, 'sitemap-chapters.xml'), urlset(rest));
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + ['sitemap-core.xml', 'sitemap-chapters.xml'].map(f => `  <sitemap><loc>${SITE}/${f}</loc><lastmod>${today}</lastmod></sitemap>`).join('\n') + '\n</sitemapindex>\n');
+    + [['sitemap-core.xml', core], ['sitemap-chapters.xml', rest]].map(([f, l]) => { const d = maxD(...l.map(lastmodOf)); return `  <sitemap><loc>${SITE}/${f}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</sitemap>`; }).join('\n') + '\n</sitemapindex>\n');
   console.log(`사이트맵: core ${core.length}개 · chapters ${rest.length}개 (sitemap.xml 은 둘을 가리키는 색인)`);
 } else {
   console.warn('SITE_URL 이 없어 canonical·sitemap.xml 을 만들지 않았습니다.');
