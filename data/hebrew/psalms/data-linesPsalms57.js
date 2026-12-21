@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   {
     "ref": "시편 57:1",
-    "trans": "",
+    "trans": "지휘자에게, 멸하지 말라(알 타쉬헤트), 다윗의 믹담, 그가 사울 앞에서 굴 속으로 달아났을 때에.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:2",
-    "trans": "",
+    "trans": "나를 불쌍히 여기소서, 하나님이여, 나를 불쌍히 여기소서. 당신에게 나의 영혼(나프쉬)이 피하였으니, 재앙들(하우오트)이 지나갈 때까지 당신의 날개들의 그늘에 내가 피하리이다.",
     "words": [
       {
         "g": "חָנֵּנִי"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:3",
-    "trans": "",
+    "trans": "내가 지극히 높으신 하나님(엘로힘 엘욘)께, 나를 위하여 이루시는(고메르) 하나님(엘)께 부르짖으리이다.",
     "words": [
       {
         "g": "אֶקְרָא"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:4",
-    "trans": "",
+    "trans": "그가 하늘에서 보내시어 나를 구원하시리니, 나를 헐떡이며 삼키려는 자를 그가 꾸짖으셨다. 셀라 하나님께서 그의 인애와 그의 진실을 보내시리라.",
     "words": [
       {
         "g": "יִשְׁלַח"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:5",
-    "trans": "",
+    "trans": "나의 영혼은 사자들 가운데 있으니, 내가 불타는 자들(로하팀) 가운데 눕습니다, 사람의 아들들, 그들의 이는 창과 화살들이요 그들의 혀는 날카로운 칼입니다.",
     "words": [
       {
         "g": "נַפְשִׁי"
@@ -179,7 +179,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:6",
-    "trans": "",
+    "trans": "하늘 위로 높이 들리소서, 하나님이여, 온 땅 위에 당신의 영광이 (있게 하소서).",
     "words": [
       {
         "g": "רוּמָה"
@@ -204,7 +204,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:7",
-    "trans": "",
+    "trans": "그들이 나의 걸음들을 위하여 그물을 준비하였으니, 나의 영혼이 굽혀졌습니다(카파프). 그들이 내 앞에 구덩이를 팠으나, 그들이 그 가운데 빠졌습니다. 셀라",
     "words": [
       {
         "g": "רֶשֶׁת"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:8",
-    "trans": "",
+    "trans": "나의 마음이 굳게 정하여졌습니다(나콘), 하나님이여, 나의 마음이 굳게 정하여졌습니다. 내가 노래하고 찬송하리이다.",
     "words": [
       {
         "g": "נָכוֹן"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:9",
-    "trans": "",
+    "trans": "깨어라, 나의 영광(케보디)아. 깨어라, 비파와 수금아. 내가 새벽을 깨우리라.",
     "words": [
       {
         "g": "עוּרָה"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:10",
-    "trans": "",
+    "trans": "내가 백성들 가운데서 당신을 찬양하리이다, 주(아도나이)여. 민족들(레움밈) 가운데서 당신을 찬송하리이다.",
     "words": [
       {
         "g": "אוֹדְךָ"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:11",
-    "trans": "",
+    "trans": "당신의 인애가 하늘까지 크고, 당신의 진실이 구름(쉐하킴)까지 (크기) 때문입니다.",
     "words": [
       {
         "g": "כִּי־גָדֹל"
@@ -344,7 +344,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms57'] = [
   },
   {
     "ref": "시편 57:12",
-    "trans": "",
+    "trans": "하늘 위로 높이 들리소서, 하나님이여, 온 땅 위에 당신의 영광이 (있게 하소서).",
     "words": [
       {
         "g": "רוּמָה"
