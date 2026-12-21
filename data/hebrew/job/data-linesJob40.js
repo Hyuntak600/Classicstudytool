@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   {
     "ref": "욥기 40:1",
-    "trans": "",
+    "trans": "그리고 여호와께서 욥에게 대답하여 말씀하셨다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:2",
-    "trans": "",
+    "trans": "\"다투는 자(로브)가 전능자(샤다이)와 함께 꾸짖겠느냐(이소르)? 하나님(엘로아흐)을 책망하는 자(모키아흐)는 그것에 대답하라.\"",
     "words": [
       {
         "g": "הֲרֹב"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:3",
-    "trans": "",
+    "trans": "그리고 욥이 여호와께 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:4",
-    "trans": "",
+    "trans": "\"보소서, 나는 가볍습니다(칼로티). 내가 당신께 무엇을 대답하겠습니까? 내가 나의 손을 내 입에 두었습니다.",
     "words": [
       {
         "g": "הֵן"
@@ -94,7 +94,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:5",
-    "trans": "",
+    "trans": "한 번 내가 말하였으나 대답하지 않겠고, 두 번 (말하였으나) 더하지 않겠습니다.\"",
     "words": [
       {
         "g": "אַחַת"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:6",
-    "trans": "",
+    "trans": "그리고 여호와께서 폭풍(세아라) 가운데서 욥에게 대답하여 말씀하셨다",
     "words": [
       {
         "g": "וַיַּעַן־יְהוָה"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:7",
-    "trans": "",
+    "trans": "\"이제 사내(게베르)처럼 너의 허리를 묶으라. 내가 너에게 물으리니, 너는 나에게 알게 하라.",
     "words": [
       {
         "g": "אֱזָר־נָא"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:8",
-    "trans": "",
+    "trans": "또한 네가 나의 공의(미쉬파티)를 깨뜨리겠느냐? 네가 의롭다 하려고 나를 악하다 하겠느냐?",
     "words": [
       {
         "g": "הַאַף"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:9",
-    "trans": "",
+    "trans": "그리고 만일 너에게 하나님(엘)과 같은 팔이 있느냐? 그리고 그와 같은 소리로 네가 우레를 치겠느냐?",
     "words": [
       {
         "g": "וְאִם־זְרוֹעַ"
@@ -216,7 +216,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:10",
-    "trans": "",
+    "trans": "이제 위엄(게온)과 높음(고바)으로 단장하고, 존귀(호드)와 영광(하다르)을 입으라.",
     "words": [
       {
         "g": "עֲדֵה"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:11",
-    "trans": "",
+    "trans": "너의 코(진노)의 넘침들을 흩고, 모든 교만한 자를 보고 그를 낮추라.",
     "words": [
       {
         "g": "הָפֵץ"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:12",
-    "trans": "",
+    "trans": "모든 교만한 자를 보고 그를 굴복시키고, 악인들을 그들의 자리에서 짓밟으라(하도크).",
     "words": [
       {
         "g": "רְאֵה"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:13",
-    "trans": "",
+    "trans": "그들을 함께 티끌 속에 숨기고, 그들의 얼굴을 숨겨진 곳에 묶으라.",
     "words": [
       {
         "g": "טָמְנֵם"
@@ -319,7 +319,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:14",
-    "trans": "",
+    "trans": "그러면 나도 너를 찬양하리니(오데카), 너의 오른손이 너를 구원할 수 있다고.",
     "words": [
       {
         "g": "וְגַם־אֲנִי"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:15",
-    "trans": "",
+    "trans": "이제 보라, 베헤못(베헤모트)을, 내가 너와 함께 만든 것이니, 그것이 소처럼 풀을 먹는다.",
     "words": [
       {
         "g": "הִנֵּה־נָא"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:16",
-    "trans": "",
+    "trans": "이제 보라, 그것의 힘이 그것의 허리에 있고, 그것의 세기가 그것의 배의 힘줄들에 있다.",
     "words": [
       {
         "g": "הִנֵּה־נָא"
@@ -394,7 +394,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:17",
-    "trans": "",
+    "trans": "그것이 그것의 꼬리를 백향목처럼 굽히니, 그것의 넓적다리의 힘줄들이 엮여 있다.",
     "words": [
       {
         "g": "יַחְפֹּץ"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:18",
-    "trans": "",
+    "trans": "그것의 뼈들은 놋의 관들이요, 그것의 뼈대(게라마우)는 쇠막대기 같다.",
     "words": [
       {
         "g": "עֲצָמָיו"
@@ -444,7 +444,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:19",
-    "trans": "",
+    "trans": "그것은 하나님(엘)의 길들의 첫째(레쉬트)이니, 그것을 만드신 이가 그의 칼을 가까이 가져오신다.",
     "words": [
       {
         "g": "הוּא"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:20",
-    "trans": "",
+    "trans": "산들이 그것에게 소출을 내니, 들의 모든 짐승이 거기서 뛰논다.",
     "words": [
       {
         "g": "כִּי־בוּל"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:21",
-    "trans": "",
+    "trans": "연꽃(체엘림) 아래 그것이 누우니, 갈대와 늪의 숨겨진 곳에 (눕는다).",
     "words": [
       {
         "g": "תַּחַת־צֶאֱלִים"
@@ -516,7 +516,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:22",
-    "trans": "",
+    "trans": "연꽃들이 그것을 그것의 그늘로 덮고, 시내의 버드나무들이 그것을 둘러싼다.",
     "words": [
       {
         "g": "יְסֻכֻּהוּ"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:23",
-    "trans": "",
+    "trans": "보라, 강이 넘쳐흘러도(야아쇼크) 그것이 서두르지 않으니, 요단이 그것의 입으로 밀려들어도 그것이 믿는다(태연하다).",
     "words": [
       {
         "g": "הֵן"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:24",
-    "trans": "",
+    "trans": "그것의 눈 앞에서 누가 그것을 잡겠느냐? 올가미들로 코를 꿰겠느냐?",
     "words": [
       {
         "g": "בְּעֵינָיו"
@@ -591,7 +591,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:25",
-    "trans": "",
+    "trans": "네가 리워야단(리웨야탄)을 낚시로 끌어내겠느냐? 그리고 줄로 그것의 혀를 누르겠느냐?",
     "words": [
       {
         "g": "תִּמְשֹׁךְ"
@@ -616,7 +616,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:26",
-    "trans": "",
+    "trans": "네가 갈대(아그몬)를 그것의 코에 꿰겠느냐? 그리고 갈고리로 그것의 턱을 뚫겠느냐?",
     "words": [
       {
         "g": "הֲתָשִׂים"
@@ -641,7 +641,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:27",
-    "trans": "",
+    "trans": "그것이 너에게 간구를 많이 하겠느냐? 또는 너에게 부드러운 말들을 하겠느냐?",
     "words": [
       {
         "g": "הֲיַרְבֶּה"
@@ -666,7 +666,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:28",
-    "trans": "",
+    "trans": "그것이 너와 언약을 맺겠느냐? 네가 그것을 영원한 종(에베드 올람)으로 삼겠느냐?",
     "words": [
       {
         "g": "הֲיִכְרֹת"
@@ -691,7 +691,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:29",
-    "trans": "",
+    "trans": "네가 새와 함께하듯 그것과 놀겠느냐? 그리고 네가 너의 소녀들을 위하여 그것을 묶겠느냐?",
     "words": [
       {
         "g": "הַתְשַׂחֶק־בּוֹ"
@@ -710,7 +710,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:30",
-    "trans": "",
+    "trans": "동업자들(합바림)이 그것을 두고 흥정하겠느냐? 그것을 가나안 사람들(상인들) 사이에 나누겠느냐?",
     "words": [
       {
         "g": "יִכְרוּ"
@@ -735,7 +735,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:31",
-    "trans": "",
+    "trans": "네가 창살들로 그것의 가죽을, 물고기 작살(칠찰 다김)로 그것의 머리를 채우겠느냐?",
     "words": [
       {
         "g": "הַתְמַלֵּא"
@@ -760,7 +760,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob40'] = [
   },
   {
     "ref": "욥기 40:32",
-    "trans": "",
+    "trans": "너의 손바닥을 그 위에 두어 보라. 싸움을 기억하라, 다시 (그리)하지 못하리라.\"",
     "words": [
       {
         "g": "שִׂים־עָלָיו"

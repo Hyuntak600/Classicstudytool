@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   {
     "ref": "욥기 38:1",
-    "trans": "",
+    "trans": "그리고 여호와께서 폭풍(세아라) 가운데서 욥에게 대답하여 말씀하셨다",
     "words": [
       {
         "g": "וַיַּעַן־יְהוָה"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:2",
-    "trans": "",
+    "trans": "\"지식 없는 말들로 모략(에차)을 어둡게 하는 이자가 누구냐?",
     "words": [
       {
         "g": "מִי"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:3",
-    "trans": "",
+    "trans": "이제 사내(게베르)처럼 너의 허리를 묶으라. 내가 너에게 물으리니, 너는 나에게 알게 하라.",
     "words": [
       {
         "g": "אֱזָר־נָא"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:4",
-    "trans": "",
+    "trans": "내가 땅의 기초를 놓을 때에 네가 어디 있었느냐? 만일 네가 깨달음을 알거든 말하라.",
     "words": [
       {
         "g": "אֵיפֹה"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:5",
-    "trans": "",
+    "trans": "누가 그것의 치수들을 정하였느냐, 네가 알거든? 또는 누가 그 위에 줄(카우)을 쳤느냐?",
     "words": [
       {
         "g": "מִי־שָׂם"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:6",
-    "trans": "",
+    "trans": "무엇 위에 그것의 받침들이 박혔으며, 또는 누가 그것의 모퉁잇돌을 놓았느냐,",
     "words": [
       {
         "g": "עַל־מָה"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:7",
-    "trans": "",
+    "trans": "새벽 별들이 함께 노래하고 하나님의 모든 아들들(베네 엘로힘)이 환호할 때에?",
     "words": [
       {
         "g": "בְּרָן־יַחַד"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:8",
-    "trans": "",
+    "trans": "그리고 누가 바다를 문들로 막았느냐, 그것이 태에서 터져 나올 때에,",
     "words": [
       {
         "g": "וַיָּסֶךְ"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:9",
-    "trans": "",
+    "trans": "내가 구름을 그것의 옷으로, 짙은 어둠(아라펠)을 그것의 강보로 삼을 때에,",
     "words": [
       {
         "g": "בְּשׂוּמִי"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:10",
-    "trans": "",
+    "trans": "그리고 내가 그 위에 나의 정한 법(후키)을 깨뜨려 (경계를) 정하고, 빗장과 문들을 둘 때에,",
     "words": [
       {
         "g": "וָאֶשְׁבֹּר"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:11",
-    "trans": "",
+    "trans": "그리고 내가 말하기를 '여기까지 너는 오고 더 넘지 말라. 여기에 너의 높은 물결들의 교만(게온)이 멈추리라' 하였을 때에?",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:12",
-    "trans": "",
+    "trans": "너의 날들에 네가 아침에게 명령하였느냐? 새벽에게 그것의 곳을 알게 하였느냐,",
     "words": [
       {
         "g": "הְמִיָּמֶיךָ"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:13",
-    "trans": "",
+    "trans": "땅의 날개들(가장자리들)을 붙잡아 악인들이 그것에서 털려 나가게 하려고?",
     "words": [
       {
         "g": "לֶאֱחֹז"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:14",
-    "trans": "",
+    "trans": "그것이 인장 아래의 진흙처럼 변하고, 그것들이 옷처럼 서 있다.",
     "words": [
       {
         "g": "תִּתְהַפֵּךְ"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:15",
-    "trans": "",
+    "trans": "그리고 악인들에게서 그들의 빛이 거두어지고, 높이 든 팔이 꺾인다.",
     "words": [
       {
         "g": "וְיִמָּנַע"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:16",
-    "trans": "",
+    "trans": "네가 바다의 샘들(니브케 얌)까지 들어갔느냐? 깊음(테홈)의 밑바닥을 네가 거닐었느냐?",
     "words": [
       {
         "g": "הֲבָאתָ"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:17",
-    "trans": "",
+    "trans": "죽음(마웨트)의 문들이 너에게 드러났느냐? 죽음의 그늘(찰마웨트)의 문들을 네가 보았느냐?",
     "words": [
       {
         "g": "הֲנִגְלוּ"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:18",
-    "trans": "",
+    "trans": "네가 땅의 넓이를 깨달았느냐? 만일 네가 그것을 모두 알거든 알게 하라.",
     "words": [
       {
         "g": "הִתְבֹּנַנְתָּ"
@@ -453,7 +453,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:19",
-    "trans": "",
+    "trans": "빛이 거하는 길이 어디냐? 그리고 어둠, 그것의 곳이 어디냐?",
     "words": [
       {
         "g": "אֵי־זֶה"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:20",
-    "trans": "",
+    "trans": "네가 그것을 그것의 경계로 데려가고, 그것의 집의 길들을 분별하겠느냐?",
     "words": [
       {
         "g": "כִּי"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:21",
-    "trans": "",
+    "trans": "네가 알리라, 그때에 네가 태어났으니, 너의 날들의 수가 많기 때문이다(조롱).",
     "words": [
       {
         "g": "יָדַעְתָּ"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:22",
-    "trans": "",
+    "trans": "네가 눈의 곳간들에 들어갔느냐? 우박의 곳간들을 네가 보았느냐?",
     "words": [
       {
         "g": "הֲבָאתָ"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:23",
-    "trans": "",
+    "trans": "그것을 내가 고난의 때를 위하여, 싸움과 전쟁의 날을 위하여 아껴 두었다.",
     "words": [
       {
         "g": "אֲשֶׁר־חָשַׂכְתִּי"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:24",
-    "trans": "",
+    "trans": "빛이 나뉘는 길이 어디냐? 동풍(카딤)이 땅 위에 흩어지는 (길이)?",
     "words": [
       {
         "g": "אֵי־זֶה"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:25",
-    "trans": "",
+    "trans": "누가 넘치는 물을 위하여 물길을, 우렛소리의 번개를 위하여 길을 쪼갰느냐,",
     "words": [
       {
         "g": "מִי־פִלַּג"
@@ -628,7 +628,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:26",
-    "trans": "",
+    "trans": "사람(이쉬)이 없는 땅 위에, 그 안에 사람(아담)이 없는 광야 위에 비를 내리게 하려고,",
     "words": [
       {
         "g": "לְהַמְטִיר"
@@ -653,7 +653,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:27",
-    "trans": "",
+    "trans": "황폐하고 황폐한 곳(쇼아 우메쇼아)을 배불리고, 풀의 돋아남을 싹트게 하려고?",
     "words": [
       {
         "g": "לְהַשְׂבִּיעַ"
@@ -678,7 +678,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:28",
-    "trans": "",
+    "trans": "비에게 아버지가 있느냐? 또는 누가 이슬의 방울들을 낳았느냐?",
     "words": [
       {
         "g": "הֲיֵשׁ־לַמָּטָר"
@@ -700,7 +700,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:29",
-    "trans": "",
+    "trans": "누구의 배에서 얼음이 나왔으며, 하늘의 서리는 누가 그것을 낳았느냐?",
     "words": [
       {
         "g": "מִבֶּטֶן"
@@ -731,7 +731,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:30",
-    "trans": "",
+    "trans": "물이 돌처럼 숨고, 깊음의 얼굴이 엉겨 붙는다.",
     "words": [
       {
         "g": "כָּאֶבֶן"
@@ -756,7 +756,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:31",
-    "trans": "",
+    "trans": "네가 묘성(키마)의 띠를 묶겠느냐, 또는 오리온(케실)의 끈들을 풀겠느냐?",
     "words": [
       {
         "g": "הַתְקַשֵּׁר"
@@ -781,7 +781,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:32",
-    "trans": "",
+    "trans": "네가 별자리들(마자로트)을 그것의 때에 내보내겠느냐? 그리고 곰자리(아이쉬)를 그것의 아들들과 함께 인도하겠느냐?",
     "words": [
       {
         "g": "הֲתֹצִיא"
@@ -806,7 +806,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:33",
-    "trans": "",
+    "trans": "네가 하늘의 법들(후코트)을 아느냐? 네가 땅 위에 그것의 다스림(미쉬타로)을 두겠느냐?",
     "words": [
       {
         "g": "הֲיָדַעְתָּ"
@@ -831,7 +831,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:34",
-    "trans": "",
+    "trans": "네가 구름에게 너의 소리를 높여 많은 물이 너를 덮게 하겠느냐?",
     "words": [
       {
         "g": "הֲתָרִים"
@@ -853,7 +853,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:35",
-    "trans": "",
+    "trans": "네가 번개들을 보내어 그것들이 가서 너에게 '우리가 여기 있다(힌네누)' 말하겠느냐?",
     "words": [
       {
         "g": "הַתְשַׁלַּח"
@@ -878,7 +878,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:36",
-    "trans": "",
+    "trans": "누가 속(투호트)에 지혜를 두었느냐? 또는 누가 마음(세크위)에 깨달음을 주었느냐?",
     "words": [
       {
         "g": "מִי־שָׁת"
@@ -906,7 +906,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:37",
-    "trans": "",
+    "trans": "누가 지혜로 구름(쉐하킴)을 세겠느냐? 그리고 하늘의 가죽부대들을 누가 기울이겠느냐,",
     "words": [
       {
         "g": "מִי־יְסַפֵּר"
@@ -934,7 +934,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:38",
-    "trans": "",
+    "trans": "티끌이 녹아 덩이가 되고 흙덩이들이 붙어 버릴 때에?",
     "words": [
       {
         "g": "בְּצֶקֶת"
@@ -956,7 +956,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:39",
-    "trans": "",
+    "trans": "네가 암사자를 위하여 먹이를 사냥하겠느냐? 그리고 젊은 사자들의 생명(하야)을 채우겠느냐,",
     "words": [
       {
         "g": "הֲתָצוּד"
@@ -981,7 +981,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:40",
-    "trans": "",
+    "trans": "그들이 굴들에서 웅크리고 덤불 속에서 숨어 기다릴 때에?",
     "words": [
       {
         "g": "כִּי־יָשֹׁחוּ"
@@ -1003,7 +1003,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob38'] = [
   },
   {
     "ref": "욥기 38:41",
-    "trans": "",
+    "trans": "누가 까마귀(오레브)에게 그것의 먹이를 준비하느냐, 그것의 새끼들이 하나님(엘)께 부르짖고 먹을 것 없이 헤맬 때에?\"",
     "words": [
       {
         "g": "מִי"
