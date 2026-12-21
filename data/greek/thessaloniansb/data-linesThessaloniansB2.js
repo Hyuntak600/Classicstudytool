@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   {
     "ref": "데살로니가후서 2:1",
-    "trans": "",
+    "trans": "그런데 형제들아, 우리 주 예수 그리스도께서 오시는 것(파루시아)과 우리가 그에게로 모이는 것(에피쉬나고게)에 관하여 우리가 너희에게 구한다",
     "words": [
       {
         "g": "Ἐρωτῶμεν"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:2",
-    "trans": "",
+    "trans": "영으로나 말로나 우리에게서 받았다는 편지로나, 주의 날이 이미 이르렀다(에네스테켄) 하는 말에 너희가 쉽게 마음(누스)이 흔들리거나(살류테나이) 두려워하지(트로에이스타이) 말라",
     "words": [
       {
         "g": "εἰς"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:3",
-    "trans": "",
+    "trans": "아무도 어떤 방식으로든 너희를 속이지 못하게 하라. 이는 먼저 배교(아포스타시아)가 있고 불법의 사람(안트로포스 테스 아노미아스), 곧 멸망의 아들이 나타나지 않으면 (그 날이 오지 않을) 것이기 때문이다",
     "words": [
       {
         "g": "μή"
@@ -238,7 +238,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:4",
-    "trans": "",
+    "trans": "그는 대적하는 자(안티케이메노스)요, 신이라 불리는 모든 것이나 숭배받는 것(세바스마) 위에 자기를 높이는 자이니, 그리하여 그가 하나님의 성전에 앉아 자기를 하나님이라고 내세운다(아포데이크뉜타)",
     "words": [
       {
         "g": "ὁ"
@@ -314,7 +314,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:5",
-    "trans": "",
+    "trans": "내가 아직 너희와 함께 있을 때에 이것들을 너희에게 말하던 것을 너희가 기억하지 못하느냐?",
     "words": [
       {
         "g": "Οὐ"
@@ -351,7 +351,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:6",
-    "trans": "",
+    "trans": "그리고 지금 너희는 그를 그의 때에 나타나게 하려고 막고 있는 것(토 카테콘)을 안다",
     "words": [
       {
         "g": "καὶ"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:7",
-    "trans": "",
+    "trans": "이는 불법의 비밀이 이미 역사하고 있기 때문이다. 다만 지금 막고 있는 자(호 카테콘)가 중간에서 옮겨질 때까지이다",
     "words": [
       {
         "g": "τὸ"
@@ -449,7 +449,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:8",
-    "trans": "",
+    "trans": "그때에 불법한 자(호 아노모스)가 나타나리니, 주 예수께서 그의 입의 숨(프뉴마)으로 그를 죽이시고(아넬레이) 그가 오심의 나타나심(에피파네이아)으로 그를 폐하시리라(카타르게세이)",
     "words": [
       {
         "g": "καὶ"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:9",
-    "trans": "",
+    "trans": "그 불법한 자가 오는 것은 사탄의 역사를 따라 모든 능력과 거짓의 표적들과 기사들과",
     "words": [
       {
         "g": "οὗ"
@@ -577,7 +577,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:10",
-    "trans": "",
+    "trans": "멸망하는 자들에게 불의의 모든 속임(아파테)으로 하는 것이니, 이는 그들이 진리의 사랑을 받아들이지 않아 구원을 받지 못하였기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -641,7 +641,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:11",
-    "trans": "",
+    "trans": "그리고 이 때문에 하나님께서 그들에게 미혹의 역사(에네르게이아 플라네스)를 보내셔서 그들이 거짓(프슈도스)을 믿게 하시니",
     "words": [
       {
         "g": "καὶ"
@@ -693,7 +693,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:12",
-    "trans": "",
+    "trans": "이는 진리를 믿지 않고 불의를 기뻐한 모든 자가 심판을 받게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -736,7 +736,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:13",
-    "trans": "",
+    "trans": "그러나 주께 사랑받는 형제들아, 우리가 너희에 관하여 항상 하나님께 감사해야 마땅하니, 이는 하나님께서 성령의 거룩하게 하심과 진리를 믿음 안에서 너희를 구원에 이르는 첫 열매(아파르케)로 택하셨기(헤일라토) 때문이다",
     "words": [
       {
         "g": "Ἡμεῖς"
@@ -824,7 +824,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:14",
-    "trans": "",
+    "trans": "이것을 위하여 그가 우리의 복음을 통하여 너희를 부르셨으니, 이는 우리 주 예수 그리스도의 영광을 얻게 하려는 것이다",
     "words": [
       {
         "g": "εἰς"
@@ -882,7 +882,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:15",
-    "trans": "",
+    "trans": "그러므로 형제들아, 굳게 서서 말로나 우리의 편지로나 너희가 가르침을 받은 전통들(파라도세이스)을 붙들라(크라테이테)",
     "words": [
       {
         "g": "Ἄρα"
@@ -940,7 +940,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:16",
-    "trans": "",
+    "trans": "그런데 우리 주 예수 그리스도 자신과 우리를 사랑하시고 은혜 가운데 영원한 위로와 좋은 소망을 주신 우리 아버지 하나님께서",
     "words": [
       {
         "g": "Αὐτὸς"
@@ -1022,7 +1022,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB2'] = [
   },
   {
     "ref": "데살로니가후서 2:17",
-    "trans": "",
+    "trans": "너희 마음을 위로하시고 모든 선한 일과 말에 굳게 하시기를(스테릭사이) 바란다",
     "words": [
       {
         "g": "παρακαλέσαι"

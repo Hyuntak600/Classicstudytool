@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   {
     "ref": "데살로니가후서 3:1",
-    "trans": "",
+    "trans": "끝으로 형제들아, 우리를 위하여 기도하라. 이는 주의 말씀이 너희에게서와 같이 달려 퍼지고(트레케) 영광을 받게 하려는 것이요",
     "words": [
       {
         "g": "Τὸ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:2",
-    "trans": "",
+    "trans": "우리가 비뚤어지고(아토포이) 악한 사람들에게서 건짐을 받게 하려는 것이다. 이는 모든 사람이 믿음을 가진 것은 아니기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:3",
-    "trans": "",
+    "trans": "그러나 주는 신실하시니, 그가 너희를 굳게 하시고 악한 자에게서 지키시리라(퓔락세이)",
     "words": [
       {
         "g": "Πιστὸς"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:4",
-    "trans": "",
+    "trans": "그리고 우리가 명하는 것들을 너희가 행하고 있고 또 행하리라는 것을 우리가 주 안에서 너희에 대하여 확신한다",
     "words": [
       {
         "g": "πεποίθαμεν"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:5",
-    "trans": "",
+    "trans": "그리고 주께서 너희 마음을 하나님의 사랑과 그리스도의 인내로 곧게 인도하시기를(카튜튀나이) 바란다",
     "words": [
       {
         "g": "Ὁ"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:6",
-    "trans": "",
+    "trans": "그런데 형제들아, 우리가 우리 주 예수 그리스도의 이름으로 너희에게 명한다(파랑겔로멘). 무질서하게(아탁토스) 걷고 우리에게서 받은 전통을 따르지 않는 모든 형제에게서 떠나라(스텔레스타이)",
     "words": [
       {
         "g": "Παραγγέλλομεν"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:7",
-    "trans": "",
+    "trans": "이는 너희가 우리를 어떻게 본받아야 하는지 너희 자신이 알기 때문이니, 이는 우리가 너희 가운데서 무질서하게 행하지(에타크테사멘) 않았고",
     "words": [
       {
         "g": "αὐτοὶ"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:8",
-    "trans": "",
+    "trans": "아무에게서도 양식을 값없이(도레안) 먹지 않았으며, 오히려 너희 가운데 아무에게도 짐이 되지 않으려고 수고와 애씀으로 밤낮으로 일하였기 때문이다",
     "words": [
       {
         "g": "οὐδὲ"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:9",
-    "trans": "",
+    "trans": "우리에게 권리(엑수시아)가 없어서가 아니요, 오히려 우리 자신을 너희에게 본(튀포스)으로 주어 너희가 우리를 본받게 하려는 것이었다",
     "words": [
       {
         "g": "οὐχ"
@@ -520,7 +520,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:10",
-    "trans": "",
+    "trans": "이는 우리가 너희와 함께 있을 때에도 너희에게 이것을 명하였기 때문이니, 곧 누구든지 일하기를 원하지 않거든 먹지도 말라는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:11",
-    "trans": "",
+    "trans": "이는 우리가 들으니, 너희 가운데 어떤 자들이 무질서하게 걸으며 아무 일도 하지 않고 쓸데없는 일만 만든다(페리에르가조메누스) 하기 때문이다",
     "words": [
       {
         "g": "Ἀκούομεν"
@@ -618,7 +618,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:12",
-    "trans": "",
+    "trans": "그런데 이런 자들에게 우리가 주 예수 그리스도 안에서 명하고 권한다. 조용히(메타 헤쉬키아스) 일하여 자기 양식을 먹으라",
     "words": [
       {
         "g": "τοῖς"
@@ -679,7 +679,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:13",
-    "trans": "",
+    "trans": "그러나 형제들아, 너희는 선을 행하다가(칼로포이운테스) 낙심하지 말라",
     "words": [
       {
         "g": "Ὑμεῖς"
@@ -704,7 +704,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:14",
-    "trans": "",
+    "trans": "그런데 만일 누가 이 편지로 전하는 우리의 말에 순종하지 않거든, 그 사람을 표시하여(세메이우스테) 그와 사귀지 말라. 이는 그가 부끄러움을 느끼게(엔트라페) 하려는 것이다",
     "words": [
       {
         "g": "Εἰ"
@@ -765,7 +765,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:15",
-    "trans": "",
+    "trans": "그러나 그를 원수처럼 여기지 말고 형제처럼 훈계하라",
     "words": [
       {
         "g": "καὶ"
@@ -799,7 +799,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:16",
-    "trans": "",
+    "trans": "그런데 평화의 주께서 친히 언제나 모든 방식으로 너희에게 평화를 주시기를 바란다. 주께서 너희 모두와 함께 계시기를",
     "words": [
       {
         "g": "Αὐτὸς"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:17",
-    "trans": "",
+    "trans": "나 바울은 내 손으로 문안한다. 이것이 모든 편지에 있는 표(세메이온)이니, 내가 이렇게 쓴다",
     "words": [
       {
         "g": "Ὁ"
@@ -915,7 +915,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB3'] = [
   },
   {
     "ref": "데살로니가후서 3:18",
-    "trans": "",
+    "trans": "우리 주 예수 그리스도의 은혜가 너희 모두와 함께 있기를",
     "words": [
       {
         "g": "Ἡ"

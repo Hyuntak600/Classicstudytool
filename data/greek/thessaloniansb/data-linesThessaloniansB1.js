@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   {
     "ref": "데살로니가후서 1:1",
-    "trans": "",
+    "trans": "바울과 실루아노와 디모데는 우리 아버지 하나님과 주 예수 그리스도 안에 있는 데살로니가 사람들의 교회에 (편지한다)",
     "words": [
       {
         "g": "Παῦλος"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:2",
-    "trans": "",
+    "trans": "우리 아버지 하나님과 주 예수 그리스도로부터 은혜와 평화가 너희에게 있기를",
     "words": [
       {
         "g": "Χάρις"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:3",
-    "trans": "",
+    "trans": "형제들아, 우리가 너희에 관하여 항상 하나님께 감사해야 마땅하니(오페일로멘), 이것이 합당하다(악시온). 이는 너희의 믿음이 크게 자라고(휘페라욱사네이) 너희 모두 각 사람이 서로를 향한 사랑이 더하기(플레오나제이) 때문이다",
     "words": [
       {
         "g": "Εὐχαριστεῖν"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:4",
-    "trans": "",
+    "trans": "그러므로 우리 자신이 하나님의 교회들 가운데서 너희가 견디는(아네케스테) 모든 박해와 환난 가운데서 너희의 인내와 믿음을 두고 너희를 자랑한다(엥카우카스타이)",
     "words": [
       {
         "g": "ὥστε"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:5",
-    "trans": "",
+    "trans": "이것은 하나님의 의로운 심판의 증거(엔데이그마)이니, 너희를 하나님의 나라에 합당한 자로 여기시려는(카탁시오테나이) 것이다. 너희가 그 나라를 위하여 고난을 받는다",
     "words": [
       {
         "g": "Ἔνδειγμα"
@@ -336,7 +336,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:6",
-    "trans": "",
+    "trans": "정말로 하나님께는 너희를 환난 받게 하는 자들에게 환난으로 갚으시고(안타포두나이)",
     "words": [
       {
         "g": "εἴπερ"
@@ -370,7 +370,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:7",
-    "trans": "",
+    "trans": "환난 받는 너희에게는 우리와 함께 안식(아네시스)으로 갚으시는 것이 의로우니, 주 예수께서 그의 능력의 천사들과 함께 하늘로부터 나타나실(아포칼륍시스) 때에",
     "words": [
       {
         "g": "καὶ"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:8",
-    "trans": "",
+    "trans": "불꽃(퓌르 플록소스) 가운데서 하나님을 알지 못하는 자들과 우리 주 예수의 복음에 순종하지 않는 자들에게 갚으심(에크디케시스)을 주실 것이다",
     "words": [
       {
         "g": "ἐν"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:9",
-    "trans": "",
+    "trans": "그들은 주의 얼굴과 그의 힘의 영광에서 떠나 영원한 멸망(올레트로스 아이오니오스)의 형벌(디케)을 받으리니(티수신)",
     "words": [
       {
         "g": "οἵτινες"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:10",
-    "trans": "",
+    "trans": "그 날에 그가 오셔서 그의 성도들 가운데서 영광을 받으시고(엔독사스테나이) 믿은 모든 자 가운데서 놀라움이 되실(타우마스테나이) 때이다. 이는 너희에게 한 우리의 증언이 믿어졌기 때문이다",
     "words": [
       {
         "g": "ὅταν"
@@ -632,7 +632,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:11",
-    "trans": "",
+    "trans": "이것을 위하여 우리가 또한 항상 너희를 위하여 기도하니, 이는 우리 하나님께서 너희를 부르심에 합당한 자로 여기시고(악시오세), 선함(아가토쉬네)을 기뻐하는 모든 것과 믿음의 행위를 능력으로 이루시려는(플레로세) 것이요",
     "words": [
       {
         "g": "Εἰς"
@@ -714,7 +714,7 @@ window.__RAW_CHAPTER_DATA['data-linesThessaloniansB1'] = [
   },
   {
     "ref": "데살로니가후서 1:12",
-    "trans": "",
+    "trans": "우리 하나님과 주 예수 그리스도의 은혜를 따라 우리 주 예수의 이름이 너희 안에서 영광을 받고 너희도 그 안에서 (영광을 받게) 하려는 것이다",
     "words": [
       {
         "g": "ὅπως"
