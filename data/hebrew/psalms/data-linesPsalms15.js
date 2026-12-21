@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms15'] = [
   {
     "ref": "시편 15:1",
-    "trans": "",
+    "trans": "다윗의 노래. 여호와여, 누가 당신의 장막에 머물며(야구르), 누가 당신의 거룩한 산에 거하겠습니까?",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms15'] = [
   },
   {
     "ref": "시편 15:2",
-    "trans": "",
+    "trans": "온전하게 걷고 의를 행하며, 그의 마음으로 진실(에메트)을 말하는 자,",
     "words": [
       {
         "g": "הוֹלֵךְ"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms15'] = [
   },
   {
     "ref": "시편 15:3",
-    "trans": "",
+    "trans": "그의 혀로 헐뜯지 않고, 그의 이웃에게 악을 행하지 않으며, 그의 가까운 자에 대하여 모욕을 들어 올리지 않는 자,",
     "words": [
       {
         "g": "לֹא־רָגַל"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms15'] = [
   },
   {
     "ref": "시편 15:4",
-    "trans": "",
+    "trans": "그의 눈에 버림받은 자는 멸시당하나, 여호와를 경외하는 자들을 그가 존귀하게 여기고, 해롭게 맹세하여도 바꾸지 않는 자,",
     "words": [
       {
         "g": "נִבְזֶה"
@@ -130,7 +130,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms15'] = [
   },
   {
     "ref": "시편 15:5",
-    "trans": "",
+    "trans": "그의 은을 이자(네셰크)로 주지 않고, 죄 없는 자를 해치는 뇌물을 받지 않는 자, 이런 것들을 행하는 자는 영원히 흔들리지 않으리라.",
     "words": [
       {
         "g": "כַּסְפּוֹ"
