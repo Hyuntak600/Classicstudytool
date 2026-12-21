@@ -20489,14 +20489,6 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 /* 작품 요약: 연습하기는 청금석, 시험보기는 테두리 */
 #view-vocab-work .vw-act:first-child{background:var(--cv-lapis)!important;border-color:var(--cv-lapis)!important}
 #view-vocab-work .vw-act:not(:first-child){border-color:var(--cv-joint)!important;background:var(--card-bg)!important}
-/* 연습하기: 도구판 = 목재 들보, 표 머리 = 사암, 켜진 단추 밑줄 = 놋쇠 */
-#view-vocab-practice .v3-sec.v3-tools{background:linear-gradient(180deg,var(--cv-timber-2),var(--cv-timber));border-color:var(--cv-timber)}
-#view-vocab-practice .v3-tools .vp-tools+.vp-tools{border-top-color:rgba(239,232,220,.14)}
-#view-vocab-practice .v3-tools :is(.vp-seg button,.vp-tog,.vp-count){color:var(--cv-on-timber-2)!important}
-#view-vocab-practice .v3-tools :is(.vp-seg button.on,.vp-tog[aria-pressed="true"]){color:var(--cv-on-timber)!important;border-bottom-color:var(--cv-brass)!important}
-#view-vocab-practice .v3-tools .vp-range-btn{color:var(--cv-on-timber)!important;border-bottom-color:var(--cv-on-timber)!important}
-#view-vocab-practice .v3-tools .vp-range-btn.narrow{color:#E9C98A!important;border-bottom-color:var(--cv-brass)!important}
-#view-vocab-practice .v3-tools .sj-pf-l{color:var(--cv-on-timber-2)}
 #view-vocab-practice .v3-table{background:var(--card-bg)}
 #view-vocab-practice .v3-th{margin:0 -18px;padding-left:18px;padding-right:18px;background:var(--cv-stone);border-bottom-color:var(--cv-joint);color:var(--text-main);font:600 13px var(--serif)}
 #view-vocab-practice .vp-row{border-bottom-color:var(--cv-joint)}
@@ -20534,15 +20526,18 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 #view-vocab-work .v3-head{margin-bottom:24px!important}
 /* 연습하기: 고르기 문장 + 입력·카드로 */
 #view-vocab-practice .v3-tools{margin-bottom:18px!important}
-#view-vocab-practice .v3-tools>.vp-tools:first-child{display:none}
-#view-vocab-practice .v3-tools #vpHide{display:none}
+#view-vocab-practice #v3Tools .vp-tools:has(#vpStatus),#view-vocab-practice #v3Tools #vpHide{display:none!important}
 #view-vocab-practice .v3-tools .vp-tools{padding:0!important;border:0!important;gap:4px 14px}
 .v3-sent{margin:0 0 8px;font:19px/1.7 var(--serif);color:var(--text-sub)}
 .v3-sent .vp-range-wrap{display:inline-block;position:relative}
 .v3-sent button,.v3-sent .vp-range-btn{display:inline;min-height:0!important;padding:0 1px!important;border:0!important;border-bottom:1.5px solid var(--cv-brass,var(--accent))!important;border-radius:0!important;background:none!important;font:600 19px/1.4 var(--serif)!important;color:var(--text-main)!important;cursor:pointer}
 .v3-sent button:hover,.v3-sent .vp-range-btn:hover{color:var(--accent-dark)!important}
-#view-vocab-practice .v3-tools :is(.vp-tog,.vp-count){color:var(--text-sub)!important}
-#view-vocab-practice .v3-tools .vp-tog[aria-pressed="true"]{color:var(--text-main)!important;border-bottom-color:var(--cv-brass)!important}
+#view-vocab-practice #v3Sent .vp-range-btn,#view-vocab-practice #v3Sent .vp-range-btn.narrow{color:var(--text-main)!important;border-bottom-color:var(--cv-brass,var(--accent))!important}
+#view-vocab-practice #v3Tools .vp-tools{display:flex;align-items:center;gap:18px;margin:0}
+#view-vocab-practice #v3Tools .vp-tog{min-height:32px;padding:0!important;border:0!important;border-bottom:1.5px solid transparent!important;background:none!important;font:500 14px var(--sans)!important;color:var(--text-main)!important}
+#view-vocab-practice #v3Tools .vp-tog::before{content:"→ ";color:var(--cv-brass,var(--accent))}
+#view-vocab-practice #v3Tools .vp-tog:hover,#view-vocab-practice #v3Tools .vp-tog[aria-pressed="true"]{border-bottom-color:var(--cv-brass,var(--accent))!important}
+#view-vocab-practice .v3-table{padding:16px 0 0!important;border-top:1px solid var(--cv-joint,var(--border))!important}
 /* 단어 목록: 표 상자 → 두 단 사전 지면. 줄마다 [동그라미] 원어(굵게)·원형 / 뜻 */
 #view-vocab-practice .v3-th{display:none}
 #view-vocab-practice .v3-table{background:none!important}
