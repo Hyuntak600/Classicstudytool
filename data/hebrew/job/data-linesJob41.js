@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   {
     "ref": "욥기 41:1",
-    "trans": "",
+    "trans": "\"보라, 그것에 대한 소망은 거짓이 되니(니크자바), 그것의 모습에도 (사람이) 내던져지지 않겠느냐?",
     "words": [
       {
         "g": "הֵן־תֹּחַלְתּוֹ"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:2",
-    "trans": "",
+    "trans": "그것을 깨울 만큼 잔인한(아크자르) 자가 없으니, 그러면 누가 내 앞에 서겠느냐?",
     "words": [
       {
         "g": "לֹא־אַכְזָר"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:3",
-    "trans": "",
+    "trans": "누가 나에게 먼저 주었기에 내가 갚겠느냐? 온 하늘 아래에 있는 것이 나의 것이다.",
     "words": [
       {
         "g": "מִי"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:4",
-    "trans": "",
+    "trans": "내가 그것의 지체들과 힘의 일(드바르 게부로트)과 그것의 짜임의 아름다움(헨)에 대하여 잠잠하지 않으리라.",
     "words": [
       {
         "g": "לא־אַחֲרִישׁ"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:5",
-    "trans": "",
+    "trans": "누가 그것의 옷의 겉면을 벗기겠느냐? 그것의 두 겹 굴레(케펠 리스노) 안으로 누가 들어가겠느냐?",
     "words": [
       {
         "g": "מִי־גִלָּה"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:6",
-    "trans": "",
+    "trans": "그것의 얼굴의 문들을 누가 열겠느냐? 그것의 이 둘레는 두려움이다.",
     "words": [
       {
         "g": "דַּלְתֵי"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:7",
-    "trans": "",
+    "trans": "그것의 자랑은 방패들의 줄(아피케 마기님)이니, 꼭 봉한 인장처럼 닫혀 있다.",
     "words": [
       {
         "g": "גַּאֲוָה"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:8",
-    "trans": "",
+    "trans": "하나가 하나에 붙어 바람(루아흐)이 그 사이로 들어오지 못한다.",
     "words": [
       {
         "g": "אֶחָד"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:9",
-    "trans": "",
+    "trans": "사람(이쉬)이 그의 형제에게 붙듯이 그것들이 붙어 있고, 서로 엉겨 붙어 떨어지지 않는다.",
     "words": [
       {
         "g": "אִישׁ־בְּאָחִיהוּ"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:10",
-    "trans": "",
+    "trans": "그것의 재채기는 빛을 번쩍이고, 그것의 눈은 새벽의 눈꺼풀 같다.",
     "words": [
       {
         "g": "עֲטִישֹׁתָיו"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:11",
-    "trans": "",
+    "trans": "그것의 입에서 횃불들이 나오고, 불꽃(키도데 에쉬)이 빠져나온다.",
     "words": [
       {
         "g": "מִפִּיו"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:12",
-    "trans": "",
+    "trans": "그것의 콧구멍에서 연기가 나오니, 끓는 솥과 갈대 (불) 같다.",
     "words": [
       {
         "g": "מִנְּחִירָיו"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:13",
-    "trans": "",
+    "trans": "그것의 숨(나프쇼)이 숯불을 피우고, 그것의 입에서 불꽃이 나온다.",
     "words": [
       {
         "g": "נַפְשׁוֹ"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:14",
-    "trans": "",
+    "trans": "그것의 목에 힘이 머물고, 그것의 앞에서 두려움(데아바)이 춤춘다.",
     "words": [
       {
         "g": "בְּצַוָּארוֹ"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:15",
-    "trans": "",
+    "trans": "그것의 살의 겹들이 붙어 있으니, 그것 위에 굳게 부어져 흔들리지 않는다.",
     "words": [
       {
         "g": "מַפְּלֵי"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:16",
-    "trans": "",
+    "trans": "그것의 마음은 돌처럼 굳게 부어졌으니, 아래 맷돌처럼 굳게 부어졌다.",
     "words": [
       {
         "g": "לִבּוֹ"
@@ -400,7 +400,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:17",
-    "trans": "",
+    "trans": "그것이 일어나면 신들(엘림)도 두려워하고, 부서짐들(쉬바림) 때문에 그들이 길을 잃는다.",
     "words": [
       {
         "g": "מִשֵּׂתוֹ"
@@ -422,7 +422,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:18",
-    "trans": "",
+    "trans": "칼이 그것에 닿아도 서지 못하고, 창과 투창과 갑옷(쉬르야)도 (서지 못한다).",
     "words": [
       {
         "g": "מַשִּׂיגֵהוּ"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:19",
-    "trans": "",
+    "trans": "그것은 쇠를 짚처럼, 놋을 썩은 나무처럼 여긴다.",
     "words": [
       {
         "g": "יַחְשֹׁב"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:20",
-    "trans": "",
+    "trans": "활의 아들(화살)이 그것을 달아나게 하지 못하고, 물매의 돌들이 그것에게 검불로 변한다.",
     "words": [
       {
         "g": "לֹא־יַבְרִיחֶנּוּ"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:21",
-    "trans": "",
+    "trans": "몽둥이(토타흐)도 검불처럼 여겨지고, 그것은 단창의 떨림을 비웃는다.",
     "words": [
       {
         "g": "כְּקַשׁ"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:22",
-    "trans": "",
+    "trans": "그것의 아래에는 날카로운 질그릇 조각들이 있으니, 진흙 위에 타작 썰매(하루츠)를 펴는 것 같다.",
     "words": [
       {
         "g": "תַּחְתָּיו"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:23",
-    "trans": "",
+    "trans": "그것이 깊음(메출라)을 솥처럼 끓게 하고, 바다를 향유 냄비처럼 만든다.",
     "words": [
       {
         "g": "יַרְתִּיחַ"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:24",
-    "trans": "",
+    "trans": "그것의 뒤에 그것이 길을 빛나게 하니, 사람이 깊음(테홈)을 흰머리처럼 여기리라.",
     "words": [
       {
         "g": "אַחֲרָיו"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:25",
-    "trans": "",
+    "trans": "흙 위에 그것과 같은 것(모숄로)이 없으니, 두려움 없이 지어졌다.",
     "words": [
       {
         "g": "אֵין־עַל־עָפָר"
@@ -616,7 +616,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob41'] = [
   },
   {
     "ref": "욥기 41:26",
-    "trans": "",
+    "trans": "그것은 모든 높은 것을 내려다보니, 그것은 모든 교만한 짐승들(베네 샤하츠) 위에 왕이다.\"",
     "words": [
       {
         "g": "אֵת־כָּל־גָּבֹהַּ"
