@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   {
     "ref": "고린도전서 16:1",
-    "trans": "",
+    "trans": "그런데 성도들을 위한 모금(로게이아)에 관하여는, 내가 갈라디아 교회들에게 지시한 것같이 너희도 그렇게 하라",
     "words": [
       {
         "g": "Περὶ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:2",
-    "trans": "",
+    "trans": "매주 첫날(카타 미안 삽바투)에 너희 각 사람이 수입이 생기는(유오도타이) 대로 자기 곁에 모아 두어(테사우리존) 따로 놓으라. 이는 내가 갈 때에 그제야 모금하지 않게 하려는 것이다",
     "words": [
       {
         "g": "κατὰ"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:3",
-    "trans": "",
+    "trans": "그리고 내가 도착하면 너희가 인정하는(도키마세테) 자들, 그들을 내가 편지들과 함께 보내어 너희의 은혜의 선물(카리스)을 예루살렘으로 가져가게 하리라",
     "words": [
       {
         "g": "ὅταν"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:4",
-    "trans": "",
+    "trans": "그런데 만일 나도 가는 것이 합당하면 그들이 나와 함께 가리라",
     "words": [
       {
         "g": "ἐὰν"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:5",
-    "trans": "",
+    "trans": "그런데 내가 마케도니아를 지나간 후에 너희에게 가리니, 이는 내가 마케도니아를 지나가려 하기 때문이다",
     "words": [
       {
         "g": "Ἐλεύσομαι"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:6",
-    "trans": "",
+    "trans": "그리고 아마도(튀콘) 너희 곁에 머물거나 겨울을 지내기도(파라케이마소) 하리니, 이는 내가 어디로 가든지 너희가 나를 보내 주게(프로펨프세테) 하려는 것이다",
     "words": [
       {
         "g": "πρὸς"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:7",
-    "trans": "",
+    "trans": "이는 내가 지금은 지나가는 길에(엔 파로도) 너희를 보기를 원하지 않기 때문이다. 이는 주께서 허락하시면(에피트렙세) 얼마 동안 너희 곁에 머물기를 바라기 때문이다",
     "words": [
       {
         "g": "οὐ"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:8",
-    "trans": "",
+    "trans": "그런데 내가 오순절(펜테코스테)까지 에베소에 머물리라",
     "words": [
       {
         "g": "ἐπιμενῶ"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:9",
-    "trans": "",
+    "trans": "이는 크고 효과 있는(에네르게스) 문이 나에게 열렸고, 대적하는 자들(안티케이메노이)도 많기 때문이다",
     "words": [
       {
         "g": "θύρα"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:10",
-    "trans": "",
+    "trans": "그런데 만일 디모데가 가거든, 그가 두려움 없이(아포보스) 너희와 함께 있도록 살피라. 이는 그도 나와 같이 주의 일을 하기 때문이다",
     "words": [
       {
         "g": "Ἐὰν"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:11",
-    "trans": "",
+    "trans": "그러므로 아무도 그를 업신여기지 말라. 오히려 그를 평화 가운데 보내어 내게로 오게 하라. 이는 내가 형제들과 함께 그를 기다리기 때문이다",
     "words": [
       {
         "g": "μή"
@@ -567,7 +567,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:12",
-    "trans": "",
+    "trans": "그런데 형제 아볼로에 관하여는, 내가 그에게 형제들과 함께 너희에게 가라고 많이 권하였으나, 지금 가는 것은 전혀 그의 뜻이 아니었다. 그러나 그는 좋은 기회가 생기면(유카이레세) 가리라",
     "words": [
       {
         "g": "Περὶ"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:13",
-    "trans": "",
+    "trans": "깨어 있고(그레고레이테), 믿음 안에 굳게 서고, 남자답게 행하고(안드리제스테), 강건하라(크라타이우스테)",
     "words": [
       {
         "g": "Γρηγορεῖτε,"
@@ -683,7 +683,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:14",
-    "trans": "",
+    "trans": "너희의 모든 일을 사랑 안에서 하라",
     "words": [
       {
         "g": "πάντα"
@@ -705,7 +705,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:15",
-    "trans": "",
+    "trans": "그런데 형제들아, 내가 너희에게 권한다. 너희는 스데바나의 집이 아가야의 첫 열매요, 그들이 성도들을 섬기기로 자신을 바친(에탁산) 줄을 안다",
     "words": [
       {
         "g": "Παρακαλῶ"
@@ -772,7 +772,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:16",
-    "trans": "",
+    "trans": "너희도 이런 자들과 함께 일하며 수고하는 모든 자에게 복종하라",
     "words": [
       {
         "g": "ἵνα"
@@ -815,7 +815,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:17",
-    "trans": "",
+    "trans": "그런데 내가 스데바나와 브드나도(포르투나토스)와 아가이고(아카이코스)가 온 것(파루시아)을 기뻐하니, 이는 그들이 너희의 부족한 것(휘스테레마)을 채웠기(아네플레로산) 때문이다",
     "words": [
       {
         "g": "Χαίρω"
@@ -870,7 +870,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:18",
-    "trans": "",
+    "trans": "이는 그들이 나의 영과 너희의 영을 쉬게 하였기(아네파우산) 때문이다. 그러므로 너희는 이런 자들을 알아주라(에피기노스케테)",
     "words": [
       {
         "g": "ἀνέπαυσαν"
@@ -913,7 +913,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:19",
-    "trans": "",
+    "trans": "아시아의 교회들이 너희에게 문안한다. 아굴라와 브리스가가 그들의 집에 있는 교회와 함께 주 안에서 너희에게 많이 문안한다",
     "words": [
       {
         "g": "Ἀσπάζονται"
@@ -980,7 +980,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:20",
-    "trans": "",
+    "trans": "모든 형제가 너희에게 문안한다. 거룩한 입맞춤으로 서로 문안하라",
     "words": [
       {
         "g": "Ἀσπάζονται"
@@ -1017,7 +1017,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:21",
-    "trans": "",
+    "trans": "나 바울은 내 손으로 문안한다(아스파스모스)",
     "words": [
       {
         "g": "Ὁ"
@@ -1042,7 +1042,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:22",
-    "trans": "",
+    "trans": "만일 누가 주를 사랑하지(필레이) 않으면 저주받은 자(아나테마)가 되어라. 마라나 타(우리 주여, 오소서)",
     "words": [
       {
         "g": "Εἴ"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:23",
-    "trans": "",
+    "trans": "주 예수의 은혜가 너희와 함께 있기를",
     "words": [
       {
         "g": "Ἡ"
@@ -1107,7 +1107,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA16'] = [
   },
   {
     "ref": "고린도전서 16:24",
-    "trans": "",
+    "trans": "그리스도 예수 안에서 나의 사랑이 너희 모두와 함께 있기를",
     "words": [
       {
         "g": "Ἡ"
