@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   {
     "ref": "욥기 6:1",
-    "trans": "",
+    "trans": "그리고 욥이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:2",
-    "trans": "",
+    "trans": "\"오, 나의 분노(카아시)가 달아 보아지고, 나의 재앙(하와티)이 그와 함께 저울에 올려진다면!",
     "words": [
       {
         "g": "לוּ"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:3",
-    "trans": "",
+    "trans": "이제 그것이 바다의 모래보다 무거우리니, 그러므로 나의 말들이 거칠었다(라우).",
     "words": [
       {
         "g": "כִּי־עַתָּה"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:4",
-    "trans": "",
+    "trans": "전능자(샤다이)의 화살들이 내 안에 있고, 그것들의 독을 나의 영이 마시며, 하나님(엘로아흐)의 두려움들이 나를 향해 진을 친다.",
     "words": [
       {
         "g": "כִּי"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:5",
-    "trans": "",
+    "trans": "들나귀가 풀 위에서 울겠느냐? 소가 그의 꼴 위에서 울겠느냐?",
     "words": [
       {
         "g": "הֲיִנְהַק־פֶּרֶא"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:6",
-    "trans": "",
+    "trans": "싱거운 것이 소금 없이 먹히겠느냐? 달걀 흰자(리르 할라무트)에 맛이 있겠느냐?",
     "words": [
       {
         "g": "הֲיֵאָכֵל"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:7",
-    "trans": "",
+    "trans": "내 영혼(네페쉬)이 닿기를 거절하니, 그것들이 내 빵의 병(키드웨)과 같다.",
     "words": [
       {
         "g": "מֵאֲנָה"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:8",
-    "trans": "",
+    "trans": "오, 나의 구함이 이루어지고 하나님(엘로아흐)이 나의 소망을 주신다면!",
     "words": [
       {
         "g": "מִי־יִתֵּן"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:9",
-    "trans": "",
+    "trans": "하나님(엘로아흐)이 기뻐하시어 나를 부수시고, 그의 손을 풀어 나를 끊으신다면!",
     "words": [
       {
         "g": "וְיֹאֵל"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:10",
-    "trans": "",
+    "trans": "그러면 아직 그것이 나의 위로가 되리니, 아끼지 않는 고통 속에서도 내가 뛰리라(아살레다). 내가 거룩한 자의 말씀들을 숨기지(부인하지) 않았기 때문이다.",
     "words": [
       {
         "g": "וּתְהִי"
@@ -277,7 +277,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:11",
-    "trans": "",
+    "trans": "나의 힘이 무엇이기에 내가 기다리겠느냐? 나의 끝이 무엇이기에 내가 내 영혼을 길게 하겠느냐?",
     "words": [
       {
         "g": "מַה־כֹּחִי"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:12",
-    "trans": "",
+    "trans": "나의 힘이 돌들의 힘이냐? 나의 살이 놋이냐?",
     "words": [
       {
         "g": "אִם־כֹּחַ"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:13",
-    "trans": "",
+    "trans": "내 안에 나의 도움이 없지 않으냐? 그리고 성공(투시야)이 나에게서 쫓겨나지 않았느냐?",
     "words": [
       {
         "g": "הַאִם"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:14",
-    "trans": "",
+    "trans": "녹아내리는 자에게는 그의 친구에게서 인애(헤세드)가 (있어야 하니), 그가 전능자(샤다이)의 경외를 버린다 해도.",
     "words": [
       {
         "g": "לַמָּס"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:15",
-    "trans": "",
+    "trans": "나의 형제들이 시내처럼 속였으니, 지나가는 시내들의 골짜기처럼,",
     "words": [
       {
         "g": "אַחַי"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:16",
-    "trans": "",
+    "trans": "얼음으로 검어지고 그 위에 눈이 숨는 것들이다.",
     "words": [
       {
         "g": "הַקֹּדְרִים"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:17",
-    "trans": "",
+    "trans": "그것들이 더워지는 때에 그치고, 뜨거워질 때에 그것들의 자리에서 사라진다.",
     "words": [
       {
         "g": "בְּעֵת"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:18",
-    "trans": "",
+    "trans": "그것들의 길의 행렬들이 굽어지고, 그것들이 황무지(토후)로 올라가서 망한다.",
     "words": [
       {
         "g": "יִלָּפְתוּ"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:19",
-    "trans": "",
+    "trans": "데마의 행렬들이 바라보고, 스바의 무리들이 그것들을 기다렸으나,",
     "words": [
       {
         "g": "הִבִּיטוּ"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:20",
-    "trans": "",
+    "trans": "그들이 의지하였기 때문에 부끄러워졌고, 그곳까지 와서 낯이 붉어졌다.",
     "words": [
       {
         "g": "בֹּשׁוּ"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:21",
-    "trans": "",
+    "trans": "이제 너희도 그와 같이 아무것도 아니게 되었으니(로), 너희가 두려운 것을 보고 무서워한다.",
     "words": [
       {
         "g": "כִּי־עַתָּה"
@@ -540,7 +540,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:22",
-    "trans": "",
+    "trans": "내가 '나에게 주라' 말하였느냐? 또는 '너희의 재물에서 나를 위하여 뇌물을 주라' (말하였느냐)?",
     "words": [
       {
         "g": "הֲכִי־אָמַרְתִּי"
@@ -565,7 +565,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:23",
-    "trans": "",
+    "trans": "또는 '대적의 손에서 나를 건지라', 또는 '압제자들의 손에서 나를 구속하라' (말하였느냐)?",
     "words": [
       {
         "g": "וּמַלְּטוּנִי"
@@ -587,7 +587,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:24",
-    "trans": "",
+    "trans": "나를 가르치라, 그러면 내가 잠잠하리라. 그리고 내가 무엇을 잘못하였는지 나를 깨닫게 하라.",
     "words": [
       {
         "g": "הוֹרוּנִי"
@@ -612,7 +612,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:25",
-    "trans": "",
+    "trans": "곧은 말들이 얼마나 힘이 있느냐! 그러나 너희 중에서 책망하는 것이 무엇을 책망하느냐?",
     "words": [
       {
         "g": "מַה־נִּמְרְצוּ"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:26",
-    "trans": "",
+    "trans": "말들을 책망하려고 너희가 생각하느냐? 절망한 자의 말들은 바람(루아흐)에 (속한 것인데)?",
     "words": [
       {
         "g": "הַלְהוֹכַח"
@@ -659,7 +659,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:27",
-    "trans": "",
+    "trans": "또한 고아 위에 너희가 제비를 던지고, 너희의 친구를 두고 흥정하는구나.",
     "words": [
       {
         "g": "אַף־עַל־יָתוֹם"
@@ -678,7 +678,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:28",
-    "trans": "",
+    "trans": "그리고 이제 나를 향하여 얼굴을 돌려 보라. 내가 너희 얼굴에 대고 거짓말을 하겠느냐?",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -700,7 +700,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:29",
-    "trans": "",
+    "trans": "돌이키라, 불의(아울라)가 없게 하라. 돌이키라, 나의 의(체데크)가 아직 그 안에 있다.",
     "words": [
       {
         "g": "שֻׁבוּ־נָא"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob6'] = [
   },
   {
     "ref": "욥기 6:30",
-    "trans": "",
+    "trans": "내 혀에 불의가 있느냐? 내 입천장이 재앙(하웃)을 분별하지 못하겠느냐?\"",
     "words": [
       {
         "g": "הֲיֵשׁ־בִּלְשׁוֹנִי"
