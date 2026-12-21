@@ -20457,6 +20457,54 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 .v3-th{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1.15fr);gap:10px;padding:10px 0 8px;border-bottom:1px solid var(--border);font:600 12px var(--sans);color:var(--text-sub)}
 #view-vocab-practice .vp-row:last-child{border-bottom:0}
 @media (max-width:560px){.v3-sec{padding:14px 14px;margin-left:-4px;margin-right:-4px}#view-vocab-practice .v3-tools{padding:4px 10px}#view-vocab-practice .v3-table{padding:0 12px 4px}.v3-head .v3-hc{width:52px;height:78px}}
+/* ===== 단어장 테마: 성당 재료(운영자 2026-12-21 "단어장에 그 사진 테마") — 단어장 세 화면과 카드 창에만 =====
+   사암(칸 바탕·이음줄) · 짙은 목재(오늘 칸·도구판) · 스테인드글라스(청금석·루비·보라·놋쇠 포인트) */
+:is(#view-vocab,#view-vocab-work,#view-vocab-practice,#vocabFlashModalOverlay){
+  --cv-stone:#F1ECE2;--cv-joint:#DCD1BE;--cv-timber:#2B2019;--cv-timber-2:#3B2C22;--cv-on-timber:#EFE8DC;--cv-on-timber-2:#C7B9A3;
+  --cv-lapis:#1E4597;--cv-ruby:#9E1C2B;--cv-violet:#5A2F78;--cv-brass:#A67C32}
+:root[data-theme="dark"] :is(#view-vocab,#view-vocab-work,#view-vocab-practice,#vocabFlashModalOverlay){
+  --cv-stone:#1E1914;--cv-joint:#3A3027;--cv-timber:#0F0C09;--cv-timber-2:#1B1510;--cv-on-timber:#ECE6DC;--cv-on-timber-2:#B3A794;
+  --cv-lapis:#8DA7E6;--cv-ruby:#E3838C;--cv-violet:#BC9CD6;--cv-brass:#C9A45E}
+/* 칸 = 다듬은 사암 판. 머리말 밑에는 놋쇠 선이 짧게 */
+:is(#view-vocab,#view-vocab-work,#view-vocab-practice) .v3-sec{background:var(--cv-stone);border-color:var(--cv-joint);border-radius:3px}
+:is(#view-vocab,#view-vocab-work,#view-vocab-practice) .v3-sec>.v3-sh,:is(#view-vocab) .v3-sec.v3-wrong>h2{position:relative;border-bottom-color:var(--cv-joint);color:var(--text-main);font:600 14px var(--serif);letter-spacing:.02em}
+:is(#view-vocab,#view-vocab-work,#view-vocab-practice) .v3-sec>.v3-sh::after,#view-vocab .v3-sec.v3-wrong>h2::after{content:"";position:absolute;left:0;bottom:-1px;width:28px;height:2px;background:var(--cv-brass)}
+/* 오늘 칸 = 짙은 목재 들보. 시작 단추는 청금석 유리 */
+#view-vocab .v3-sec.v3-today{background:linear-gradient(180deg,var(--cv-timber-2),var(--cv-timber));border-color:var(--cv-timber);color:var(--cv-on-timber)}
+#view-vocab .v3-today>.v3-sh{color:var(--cv-on-timber);border-bottom-color:rgba(239,232,220,.16)}
+#view-vocab .v3-today .vh2-today p,#view-vocab .v3-today .v3-meta{color:var(--cv-on-timber-2)}
+#view-vocab .v3-today .vh2-today p b,#view-vocab .v3-today .v3-meta b{color:var(--cv-on-timber)}
+#view-vocab .v3-today .vh2-btn{background:var(--cv-lapis)!important;border-color:var(--cv-lapis)!important;color:#fff!important;border-radius:3px!important;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 0 18px -4px color-mix(in srgb,var(--cv-lapis) 80%,transparent)}
+#view-vocab .v3-today .vh2-btn.q{background:transparent!important;border-color:rgba(239,232,220,.35)!important;color:var(--cv-on-timber)!important;box-shadow:none}
+:root[data-theme="dark"] #view-vocab .v3-today .vh2-btn:not(.q){color:#0E1530!important}
+/* 자주 틀린 단어 = 유리 조각. 타일마다 위 띠 색이 청금석·루비·보라·놋쇠로 돌아간다 */
+#view-vocab .v3-tile{background:var(--card-bg);border-color:var(--cv-joint);border-top:3px solid var(--cv-lapis);border-radius:2px}
+#view-vocab .v3-tile:nth-child(4n+2){border-top-color:var(--cv-ruby)}
+#view-vocab .v3-tile:nth-child(4n+3){border-top-color:var(--cv-violet)}
+#view-vocab .v3-tile:nth-child(4n+4){border-top-color:var(--cv-brass)}
+#view-vocab .v3-tile .v3-dots i{background:var(--cv-ruby)}
+/* 진행 막대 = 놋쇠 */
+:is(#view-vocab,#view-vocab-work) :is(.vh2-bar i,#vwBarFill){background:var(--cv-brass)!important}
+:is(#view-vocab,#view-vocab-work) :is(.vh2-bar,.vw-bar){background:var(--cv-joint)!important}
+/* 작품 요약: 연습하기는 청금석, 시험보기는 테두리 */
+#view-vocab-work .vw-act:first-child{background:var(--cv-lapis)!important;border-color:var(--cv-lapis)!important}
+#view-vocab-work .vw-act:not(:first-child){border-color:var(--cv-joint)!important;background:var(--card-bg)!important}
+/* 연습하기: 도구판 = 목재 들보, 표 머리 = 사암, 켜진 단추 밑줄 = 놋쇠 */
+#view-vocab-practice .v3-sec.v3-tools{background:linear-gradient(180deg,var(--cv-timber-2),var(--cv-timber));border-color:var(--cv-timber)}
+#view-vocab-practice .v3-tools .vp-tools+.vp-tools{border-top-color:rgba(239,232,220,.14)}
+#view-vocab-practice .v3-tools :is(.vp-seg button,.vp-tog,.vp-count){color:var(--cv-on-timber-2)!important}
+#view-vocab-practice .v3-tools :is(.vp-seg button.on,.vp-tog[aria-pressed="true"]){color:var(--cv-on-timber)!important;border-bottom-color:var(--cv-brass)!important}
+#view-vocab-practice .v3-tools .vp-range-btn{color:var(--cv-on-timber)!important;border-bottom-color:var(--cv-on-timber)!important}
+#view-vocab-practice .v3-tools .vp-range-btn.narrow{color:#E9C98A!important;border-bottom-color:var(--cv-brass)!important}
+#view-vocab-practice .v3-tools .sj-pf-l{color:var(--cv-on-timber-2)}
+#view-vocab-practice .v3-table{background:var(--card-bg)}
+#view-vocab-practice .v3-th{margin:0 -18px;padding-left:18px;padding-right:18px;background:var(--cv-stone);border-bottom-color:var(--cv-joint);color:var(--text-main);font:600 13px var(--serif)}
+#view-vocab-practice .vp-row{border-bottom-color:var(--cv-joint)}
+/* 카드 창: 위에 놋쇠 선, 결과 색은 유리 색 */
+#vocabFlashModalOverlay .vocab-flash-modal-card{border-top:3px solid var(--cv-brass)!important;border-radius:3px!important}
+#vocabFlashModalOverlay .fc-v.ok{color:var(--cv-lapis)}#vocabFlashModalOverlay .fc-v.no{color:var(--cv-ruby)}
+#vocabFlashModalOverlay .fc-src b{background-image:linear-gradient(var(--cv-brass),var(--cv-brass))}
+@media (max-width:560px){#view-vocab-practice .v3-th{margin:0 -12px;padding-left:12px;padding-right:12px}}
 </style>
 <script id="sj-vocab3-js">
 (function () {
