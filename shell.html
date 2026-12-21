@@ -21568,33 +21568,39 @@ dialog#sjAcct a:hover{color:var(--ax-on)}
 /* ===== 빈 단어장(운영자: "아무것도 없을 때 비어 보인다") — 먹색 판 안에 이어 읽기 · 처음 읽기 좋은 본문 · 저장하는 법 한 장면 ===== */
 #view-vocab.v9-empty>.subtitle,#view-vocab.v9-empty .vh-none{display:none!important}
 #view-vocab.v9-empty>.v3-run{border-radius:6px 6px 0 0}
-#vEmpty{margin:0 0 34px;padding:6px 34px 34px;border-radius:0 0 6px 6px;background:var(--lb-ink,#1b1a18);color:var(--lb-on,#EDE9E2);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;box-shadow:0 22px 34px -26px rgba(0,0,0,.6)}
+#vEmpty{margin:0 0 34px;padding:6px 34px 34px;border-radius:0 0 6px 6px;background:var(--lb-ink,#1b1a18);color:var(--lb-on,#EDE9E2);display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:34px;align-items:start;box-shadow:0 22px 34px -26px rgba(0,0,0,.6)}
 #vEmpty h3{margin:0 0 12px;font:600 12px var(--sans);letter-spacing:.06em;color:var(--lb-on2,#A8A299)}
 #vEmpty .v9-go{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;margin:0 0 22px;padding:16px 18px;border:1px solid rgba(255,255,255,.28);border-radius:4px;background:transparent;color:var(--lb-on,#EDE9E2);font:500 19px var(--serif);text-align:left;cursor:pointer;transition:border-color .2s,background-color .2s}
 #vEmpty .v9-go:hover{border-color:#EDE9E2;background:rgba(255,255,255,.04)}
 #vEmpty .v9-go small{display:block;margin-bottom:4px;font:600 12px var(--sans);letter-spacing:.04em;color:var(--lb-on2,#A8A299)}
 #vEmpty .v9-go i{font-style:normal;font-size:20px;transition:transform .2s ease}
 #vEmpty .v9-go:hover i{transform:translateX(3px)}
-#vEmpty .v9-list{display:grid;gap:8px}
-#vEmpty .v9-p{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 14px;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;color:var(--lb-on,#EDE9E2);text-align:left;cursor:pointer;transition:transform .2s ease,border-color .2s}
-#vEmpty .v9-p:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.24)}
-#vEmpty .v9-p b{font:500 16px var(--serif)}
-#vEmpty .v9-p span{font:500 15px var(--serif);color:var(--lb-on2,#A8A299);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#vEmpty .v9-p em{font:italic 13px var(--serif);color:var(--lb-on2,#A8A299)}
+/* 처음 읽기 좋은 본문: 서재와 같은 표지를 단 책 카드 세 권(운영자 2026-12-21: "커버도 없고 너무 작다") */
+#vEmpty .v9-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#vEmpty .v9-p{display:flex;flex-direction:column;padding:0;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;color:var(--lb-on,#EDE9E2);text-align:left;cursor:pointer;overflow:hidden;transition:transform .25s ease,border-color .25s,box-shadow .25s}
+#vEmpty .v9-p:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.26);box-shadow:0 18px 26px -18px rgba(0,0,0,.8)}
+#vEmpty .v9-cov{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#2e2b27;transition:transform .5s ease}
+#vEmpty .v9-p:hover .v9-cov{transform:scale(1.03)}
+#vEmpty .v9-cov.none{display:flex;align-items:center;justify-content:center;font:600 42px var(--serif);color:var(--lb-on2,#A8A299)}
+#vEmpty .v9-meta{display:grid;gap:5px;padding:14px 16px 16px;position:relative;background:#252320}
+#vEmpty .v9-meta em{font:italic 13px var(--serif);color:var(--lb-on2,#A8A299)}
+#vEmpty .v9-meta b{font:500 19px/1.3 var(--serif)}
+#vEmpty .v9-meta .v9-t{font:500 14px var(--serif);color:var(--lb-on2,#A8A299);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* 저장하는 법: 원문 한 줄 → 단어를 누르면 작은 창 → 별이 찬다(되풀이) */
-#vEmpty .v9-demo{position:relative;min-height:210px;padding:26px 22px;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;overflow:hidden}
-#vEmpty .v9-line{font:500 22px/1.6 var(--serif);color:#EDE9E2;letter-spacing:.01em}
+#vEmpty .v9-demo{position:relative;min-height:168px;padding:20px 18px;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;overflow:hidden}
+#vEmpty .v9-line{font:500 18px/1.6 var(--serif);color:#EDE9E2;letter-spacing:.01em}
 #vEmpty .v9-w{position:relative;background-image:linear-gradient(#EDE9E2,#EDE9E2);background-repeat:no-repeat;background-position:0 100%;background-size:0 1.5px;animation:v9U 5s ease infinite}
-#vEmpty .v9-tap{position:absolute;width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.75);left:62px;top:44px;opacity:0;animation:v9T 5s ease infinite}
-#vEmpty .v9-pop{position:absolute;left:22px;top:92px;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:4px;background:#EDE9E2;color:#1b1a18;font:600 13px var(--sans);opacity:0;transform:translateY(6px);animation:v9P 5s ease infinite}
+#vEmpty .v9-tap{position:absolute;width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.75);left:50px;top:34px;opacity:0;animation:v9T 5s ease infinite}
+#vEmpty .v9-pop{position:absolute;left:18px;top:70px;display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:12px!important;border-radius:4px;background:#EDE9E2;color:#1b1a18;font:600 13px var(--sans);opacity:0;transform:translateY(6px);animation:v9P 5s ease infinite}
 #vEmpty .v9-pop svg{width:16px;height:16px}
 #vEmpty .v9-pop .st{fill:none;stroke:#1b1a18;stroke-width:1.6;animation:v9S 5s ease infinite}
-#vEmpty .v9-cap{position:absolute;left:22px;right:22px;bottom:18px;font:13px/1.5 var(--sans);color:var(--lb-on2,#A8A299)}
+#vEmpty .v9-cap{position:absolute;left:18px;right:18px;bottom:14px;font:12px/1.5 var(--sans);color:var(--lb-on2,#A8A299)}
 @keyframes v9U{0%,14%{background-size:0 1.5px}22%,100%{background-size:100% 1.5px}}
 @keyframes v9T{0%,8%{opacity:0;transform:scale(1.6)}14%{opacity:1;transform:scale(1)}24%,100%{opacity:0;transform:scale(1)}}
 @keyframes v9P{0%,22%{opacity:0;transform:translateY(6px)}30%,88%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}
 @keyframes v9S{0%,46%{fill:none}54%,100%{fill:#1b1a18}}
 @media (max-width:760px){#vEmpty{grid-template-columns:1fr;padding:6px 20px 24px}}
+@media (max-width:480px){#vEmpty .v9-list{grid-template-columns:1fr;gap:10px}#vEmpty .v9-p{flex-direction:row;align-items:stretch}#vEmpty .v9-cov{width:72px;flex:none;aspect-ratio:2/3}#vEmpty .v9-cov.none{font-size:26px}#vEmpty .v9-meta{align-content:center;min-width:0;padding:10px 14px}#vEmpty .v9-meta b{font-size:17px}}
 @media (prefers-reduced-motion:reduce){#vEmpty .v9-w{animation:none;background-size:100% 1.5px}#vEmpty .v9-tap{display:none}#vEmpty .v9-pop{animation:none;opacity:1;transform:none}#vEmpty .v9-pop .st{animation:none;fill:#1b1a18}}
 </style>
 <script id="sj-vocab9-js">
@@ -21613,6 +21619,9 @@ dialog#sjAcct a:hover{color:var(--ax-on)}
     if (!id) { var k = Object.keys((readState().ch) || {}).filter(function (x) { var m = readState().ch[x]; return m && m.idx > 0; }); id = k[k.length - 1] || null; }
     return id && chByView(id) ? id : null;
   }
+  function cov(view) {   // 서재와 같은 표지. 세로로 크게 보여서 작은 그림(가로 360) 대신 원본, 서재에서 정한 위치(x·y) 그대로
+    try { var id = SJ_shelfOfView(view), c = id && (window.__COVERS || {})[id]; return c && c.img ? { src: c.img, pos: (c.x == null ? 50 : c.x) + '% ' + (c.y == null ? 50 : c.y) + '%' } : null; } catch (e) { return null; }
+  }
   function draw() {
     var v = document.getElementById('view-vocab'); if (!v) return;
     var empty = !vocabOverview().total, box = document.getElementById('vEmpty');
@@ -21623,7 +21632,9 @@ dialog#sjAcct a:hover{color:var(--ax-on)}
     var lv = lastView(), h = '<div>';
     if (lv) h += '<button type="button" class="v9-go" data-v="' + escHtml(lv) + '"><span><small>' + escHtml(T('이어 읽기')) + '</small>' + escHtml(chLabel(lv)) + '</span><i aria-hidden="true">→</i></button>';
     h += '<h3>' + escHtml(T('처음 읽기 좋은 본문')) + '</h3><div class="v9-list">' + STARTERS.filter(function (x) { return chByView(x.v); }).map(function (x) {
-      return '<button type="button" class="v9-p" data-v="' + x.v + '"><em>' + x.lang + '</em><b>' + escHtml(chLabel(x.v)) + '</b><span' + (x.rtl ? ' dir="rtl"' : '') + '>' + x.t + '</span></button>';
+      var src = cov(x.v), nm = chLabel(x.v);
+      return '<button type="button" class="v9-p" data-v="' + x.v + '">' + (src ? '<img class="v9-cov" alt="" loading="lazy" src="' + escHtml(src.src) + '" style="object-position:' + src.pos + '">' : '<span class="v9-cov none" aria-hidden="true">' + escHtml(String(nm).charAt(0)) + '</span>')
+        + '<span class="v9-meta"><em>' + x.lang + '</em><b>' + escHtml(nm) + '</b><span class="v9-t"' + (x.rtl ? ' dir="rtl"' : '') + '>' + x.t + '</span></span></button>';
     }).join('') + '</div></div>';
     h += '<div><h3>' + escHtml(T('단어 하나 저장하는 법')) + '</h3><div class="v9-demo" aria-hidden="true"><div class="v9-line"><span class="v9-w">μῆνιν</span> ἄειδε θεὰ</div><span class="v9-tap"></span>'
       + '<div class="v9-pop"><svg viewBox="0 0 16 16"><path class="st" d="M8 1.6l1.9 4 4.4.5-3.3 3 .9 4.3L8 11.2l-3.9 2.2.9-4.3-3.3-3 4.4-.5z"/></svg>' + escHtml(T('단어장에 저장하기')) + '</div>'
