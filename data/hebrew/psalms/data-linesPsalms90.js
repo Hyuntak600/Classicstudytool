@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   {
     "ref": "시편 90:1",
-    "trans": "",
+    "trans": "하나님의 사람 모세의 기도. 주(아도나이)여, 당신은 대대로 우리에게 거처(마온)가 되셨습니다.",
     "words": [
       {
         "g": "תְּפִלָּה"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:2",
-    "trans": "",
+    "trans": "산들이 태어나기 전에, 당신께서 땅과 세상(테벨)을 산고로 낳으시기(테홀렐) 전에, 영원부터 영원까지 당신은 하나님(엘)이십니다.",
     "words": [
       {
         "g": "בְּטֶרֶם"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:3",
-    "trans": "",
+    "trans": "당신께서 사람(에노쉬)을 티끌(닥카)로 돌아가게 하시고, 말씀하시기를 \"돌아가라, 사람의 아들들아\" 하십니다.",
     "words": [
       {
         "g": "תָּשֵׁב"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:4",
-    "trans": "",
+    "trans": "천 년이 당신의 눈에는 지나간 어제 같고, 밤의 한 파수(아쉬무라) 같기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:5",
-    "trans": "",
+    "trans": "당신께서 그들을 휩쓸어 가시니(제람탐) 그들은 잠이 되고, 아침에는 지나가는 풀 같습니다.",
     "words": [
       {
         "g": "זְרַמְתָּם"
@@ -164,7 +164,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:6",
-    "trans": "",
+    "trans": "아침에 그것이 꽃피고 지나가나(할라프), 저녁에는 그것이 시들어 마릅니다.",
     "words": [
       {
         "g": "בַּבֹּקֶר"
@@ -189,7 +189,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:7",
-    "trans": "",
+    "trans": "우리가 당신의 코(진노)로 다하였고, 당신의 분노로 놀랐기 때문입니다.",
     "words": [
       {
         "g": "כִּי־כָלִינוּ"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:8",
-    "trans": "",
+    "trans": "당신께서 우리의 죄악들을 당신 앞에, 우리의 숨은 것들(알루메누)을 당신의 얼굴의 빛 앞에 두셨습니다.",
     "words": [
       {
         "g": "שת"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:9",
-    "trans": "",
+    "trans": "우리의 모든 날들이 당신의 노여움 가운데 지나갔으니, 우리가 우리의 해들을 한숨(헤게)처럼 다하였습니다.",
     "words": [
       {
         "g": "כִּי"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:10",
-    "trans": "",
+    "trans": "우리의 해들의 날들은 그 안에 칠십 년이요, 만일 힘이 있으면(비그부로트) 팔십 년이나, 그것들의 자랑(로흐밤)은 고난과 악(아웬)이니, 그것이 빨리 지나가고 우리는 날아갑니다.",
     "words": [
       {
         "g": "יְמֵי־שְׁנוֹתֵינוּ"
@@ -310,7 +310,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:11",
-    "trans": "",
+    "trans": "누가 당신의 코(진노)의 힘을 알며, 당신을 경외하는 것만큼 당신의 분노를 (알겠습니까)?",
     "words": [
       {
         "g": "מִי־יוֹדֵעַ"
@@ -332,7 +332,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:12",
-    "trans": "",
+    "trans": "우리의 날들을 세는 것을 이렇게 알게 하소서, 우리가 지혜의 마음을 얻도록(나비).",
     "words": [
       {
         "g": "לִמְנוֹת"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:13",
-    "trans": "",
+    "trans": "돌아오소서, 여호와여, 언제까지입니까? 당신의 종들을 불쌍히 여기소서(힌나헴).",
     "words": [
       {
         "g": "שׁוּבָה"
@@ -382,7 +382,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:14",
-    "trans": "",
+    "trans": "아침에 당신의 인애(헤세드)로 우리를 배불리소서, 우리가 우리의 모든 날들에 환호하고 기뻐하도록.",
     "words": [
       {
         "g": "שַׂבְּעֵנוּ"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:15",
-    "trans": "",
+    "trans": "당신께서 우리를 괴롭히신 날들만큼, 우리가 악을 본 해들만큼 우리를 기쁘게 하소서.",
     "words": [
       {
         "g": "שַׂמְּחֵנוּ"
@@ -432,7 +432,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:16",
-    "trans": "",
+    "trans": "당신의 일(포올레카)이 당신의 종들에게, 당신의 영광(하다르카)이 그들의 아들들 위에 보이게 하소서.",
     "words": [
       {
         "g": "יֵרָאֶה"
@@ -454,7 +454,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms90'] = [
   },
   {
     "ref": "시편 90:17",
-    "trans": "",
+    "trans": "그리고 주 우리 하나님의 아름다움(노암)이 우리 위에 있게 하소서. 그리고 우리 손들의 일을 우리 위에 굳게 세우소서. 우리 손들의 일, 그것을 굳게 세우소서.",
     "words": [
       {
         "g": "וִיהִי"

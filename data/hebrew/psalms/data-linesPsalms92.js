@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   {
     "ref": "시편 92:1",
-    "trans": "",
+    "trans": "노래, 안식일의 날을 위한 노래.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:2",
-    "trans": "",
+    "trans": "여호와께 감사하는 것(레호도트)이 좋으며, 지극히 높으신 이여, 당신의 이름을 노래하는 것이 (좋으니),",
     "words": [
       {
         "g": "טוֹב"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:3",
-    "trans": "",
+    "trans": "아침에 당신의 인애를, 밤마다 당신의 신실함을 알리는 것이,",
     "words": [
       {
         "g": "לְהַגִּיד"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:4",
-    "trans": "",
+    "trans": "열 줄의 악기(아소르)와 비파 위에, 수금의 읊조림(힉가욘)으로.",
     "words": [
       {
         "g": "עֲלֵי־עָשׂוֹר"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:5",
-    "trans": "",
+    "trans": "여호와여, 당신께서 당신의 일(포올레카)로 나를 기쁘게 하셨으니, 당신의 손들의 일들에 내가 환호하리이다.",
     "words": [
       {
         "g": "כִּי"
@@ -119,7 +119,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:6",
-    "trans": "",
+    "trans": "여호와여, 당신의 일들이 어찌 그리 크며, 당신의 생각들이 몹시 깊은지요!",
     "words": [
       {
         "g": "מַה־גָּדְלוּ"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:7",
-    "trans": "",
+    "trans": "짐승 같은 사람(이쉬 바아르)은 알지 못하고, 미련한 자는 이것을 깨닫지 못합니다,",
     "words": [
       {
         "g": "אִישׁ־בַּעַר"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:8",
-    "trans": "",
+    "trans": "악인들이 풀처럼 돋고, 악(아웬)을 행하는 모든 자들이 꽃필 때에, 그들이 영원히 멸망하려는 것입니다.",
     "words": [
       {
         "g": "בִּפְרֹחַ"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:9",
-    "trans": "",
+    "trans": "그러나 당신, 여호와여, 영원히 높으십니다(마롬).",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -222,7 +222,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:10",
-    "trans": "",
+    "trans": "보소서, 당신의 원수들이, 여호와여, 보소서, 당신의 원수들이 망하리니, 악을 행하는 모든 자들이 흩어지리이다.",
     "words": [
       {
         "g": "כִּי"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:11",
-    "trans": "",
+    "trans": "그러나 당신께서 나의 뿔을 들소(레엠)처럼 높이시니, 내가 신선한 기름으로 적셔졌습니다(발로티).",
     "words": [
       {
         "g": "וַתָּרֶם"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:12",
-    "trans": "",
+    "trans": "그리고 나의 눈이 나를 지켜보는 자들(슈라이)에게서 보았고, 나를 거슬러 일어나는 악을 행하는 자들에게서 나의 귀가 들었습니다.",
     "words": [
       {
         "g": "וַתַּבֵּט"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:13",
-    "trans": "",
+    "trans": "의인은 종려나무처럼 꽃피고, 레바논의 백향목처럼 자라리라.",
     "words": [
       {
         "g": "צַדִּיק"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:14",
-    "trans": "",
+    "trans": "여호와의 집에 심긴 자들이 우리 하나님의 뜰들에서 꽃피리라.",
     "words": [
       {
         "g": "שְׁתוּלִים"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:15",
-    "trans": "",
+    "trans": "그들이 늙어서도 아직 열매를 맺으며(예누분), 기름지고 푸르리니,",
     "words": [
       {
         "g": "עוֹד"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms92'] = [
   },
   {
     "ref": "시편 92:16",
-    "trans": "",
+    "trans": "여호와께서 곧으심을 알리려는 것이다. 나의 반석이시니, 그 안에 불의(올라타)가 없다.",
     "words": [
       {
         "g": "לְהַגִּיד"
