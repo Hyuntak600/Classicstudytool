@@ -2592,4 +2592,7 @@
 "두 기기에서 같은 메모를 고쳐서, 덮인 쪽을 여기 남겨 뒀어요.":"The same note was edited on two devices, so the overwritten version is kept here.",
 "이걸로 바꾸기":"Use this one",
 "메모를 바꿨어요. 지금 쓰던 글은 대신 남겨 뒀어요.":"Note replaced. The text you had is kept instead.",
-"지우기":"Delete"}
+"지우기":"Delete",
+"닉네임 없음":"No nickname",
+"바꾸기":"Change",
+"동기화":"Sync"}
