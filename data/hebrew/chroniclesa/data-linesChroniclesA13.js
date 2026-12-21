@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   {
     "ref": "역대상 13:1",
-    "trans": "",
+    "trans": "그리고 다윗이 천부장들과 백부장들, 모든 통치자(나기드)와 의논하였다",
     "words": [
       {
         "g": "וַיִּוָּעַץ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:2",
-    "trans": "",
+    "trans": "그리고 다윗이 이스라엘의 온 회중에게 말하였다. \"만일 너희에게 좋고 여호와 우리의 하나님에게서 (나온 것이면), 우리가 이스라엘의 모든 땅에 남은 우리의 형제들과, 그들과 함께 그들의 목초지가 있는 성읍들에 있는 제사장들과 레위인들에게 사방으로 보내어(니프레차) 그들이 우리에게 모이게 하자.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -104,7 +104,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:3",
-    "trans": "",
+    "trans": "그리고 우리가 우리 하나님의 궤를 우리에게로 옮겨 오자, 우리가 사울의 날들에 그것을 구하지 않았기 때문이다.\"",
     "words": [
       {
         "g": "וְנָסֵבָּה"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:4",
-    "trans": "",
+    "trans": "그리고 온 회중이 그렇게 하자고 말하였다, 그 일이 온 백성의 눈에 옳았기 때문이다",
     "words": [
       {
         "g": "וַיֹּאמְרוּ"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:5",
-    "trans": "",
+    "trans": "그리고 다윗이 이집트의 시홀에서부터 하맛 어귀까지 온 이스라엘을 모아, 기럇여아림에서 하나님의 궤를 옮겨 오려 하였다",
     "words": [
       {
         "g": "וַיַּקְהֵל"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:6",
-    "trans": "",
+    "trans": "그리고 다윗과 온 이스라엘이 바알라로, 유다에 속한 기럇여아림으로 올라가서 그룹들 위에 앉으신 여호와 하나님의 궤, 그 이름이 불리는(니크라 셈) 것을 거기에서 올라오게 하려 하였다",
     "words": [
       {
         "g": "וַיַּעַל"
@@ -270,7 +270,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:7",
-    "trans": "",
+    "trans": "그리고 그들이 하나님의 궤를 새 수레에 싣고 아비나답의 집에서 나왔다. 그리고 웃사와 아히오가 수레를 몰았다",
     "words": [
       {
         "g": "וַיַּרְכִּיבוּ"
@@ -310,7 +310,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:8",
-    "trans": "",
+    "trans": "그리고 다윗과 온 이스라엘이 노래들과 수금들과 비파들과 소고들과 제금들과 나팔들로 온 힘을 다하여 하나님 앞에서 놀았다(메사하킴)",
     "words": [
       {
         "g": "וְדָוִיד"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:9",
-    "trans": "",
+    "trans": "그리고 그들이 기돈의 타작마당에 왔을 때에, 웃사가 궤를 붙잡으려고 그의 손을 내밀었다, 소들이 미끄러졌기(샤메투) 때문이다",
     "words": [
       {
         "g": "וַיָּבֹאוּ"
@@ -393,7 +393,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:10",
-    "trans": "",
+    "trans": "그리고 여호와의 코가 웃사에게 타올랐다. 그리고 그가 그를 치셨으니, 그가 궤에 그의 손을 내밀었기 때문이다. 그리고 그가 거기에서 하나님 앞에서 죽었다",
     "words": [
       {
         "g": "וַיִּחַר־אַף"
@@ -436,7 +436,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:11",
-    "trans": "",
+    "trans": "그리고 다윗이 화가 났다(바이하르), 여호와께서 웃사를 깨뜨리심(파라츠 페레츠)으로 깨뜨리셨기 때문이다. 그리고 그가 그곳을 이날까지 베레스웃사라 불렀다",
     "words": [
       {
         "g": "וַיִּחַר"
@@ -485,7 +485,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:12",
-    "trans": "",
+    "trans": "그리고 다윗이 그날에 하나님을 두려워하여 말하였다. \"내가 어떻게 하나님의 궤를 나에게로 가져오겠는가?\"",
     "words": [
       {
         "g": "וַיִּירָא"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:13",
-    "trans": "",
+    "trans": "그리고 다윗이 궤를 그에게로, 다윗의 성으로 옮기지 않고 가드 사람 오벧에돔의 집으로 돌렸다",
     "words": [
       {
         "g": "וְלֹא־הֵסִיר"
@@ -565,7 +565,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA13'] = [
   },
   {
     "ref": "역대상 13:14",
-    "trans": "",
+    "trans": "그리고 하나님의 궤가 오벧에돔의 집 곁, 그의 집에 석 달을 머물렀다. 그리고 여호와께서 오벧에돔의 집과 그에게 속한 모든 것을 축복하셨다",
     "words": [
       {
         "g": "וַיֵּשֶׁב"
