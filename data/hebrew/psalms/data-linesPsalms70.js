@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms70'] = [
   {
     "ref": "시편 70:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 것, 기억하게 하기 위하여.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms70'] = [
   },
   {
     "ref": "시편 70:2",
-    "trans": "",
+    "trans": "하나님이여, 나를 건지시기를, 여호와여, 나를 도우러 서두르소서.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms70'] = [
   },
   {
     "ref": "시편 70:3",
-    "trans": "",
+    "trans": "나의 영혼(나프쉬)을 찾는 자들이 부끄러워하고 낯이 붉어지게 하소서. 나의 악을 기뻐하는 자들이 뒤로 물러가 욕을 당하게 하소서.",
     "words": [
       {
         "g": "יֵבֹשׁוּ"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms70'] = [
   },
   {
     "ref": "시편 70:4",
-    "trans": "",
+    "trans": "\"아하, 아하\" 말하는 자들이 그들의 수치의 결과로(알 에케브) 돌아가게 하소서.",
     "words": [
       {
         "g": "יָשׁוּבוּ"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms70'] = [
   },
   {
     "ref": "시편 70:5",
-    "trans": "",
+    "trans": "당신을 찾는 모든 자들이 당신 안에서 기뻐하고 즐거워하게 하소서. 당신의 구원을 사랑하는 자들이 항상 \"하나님께서 크시다\" 말하게 하소서.",
     "words": [
       {
         "g": "יָשִׂישׂוּ"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms70'] = [
   },
   {
     "ref": "시편 70:6",
-    "trans": "",
+    "trans": "그러나 나는 고난받고 궁핍하니, 하나님이여, 나에게로 서두르소서. 당신은 나의 도움이요 나를 건지시는 이시니, 여호와여, 지체하지 마소서.",
     "words": [
       {
         "g": "וַאֲנִי"
