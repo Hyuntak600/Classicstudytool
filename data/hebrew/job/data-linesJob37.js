@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   {
     "ref": "욥기 37:1",
-    "trans": "",
+    "trans": "\"또한 이것 때문에 나의 마음이 떨고, 그것의 자리에서 뛰어오른다.",
     "words": [
       {
         "g": "אַף־לְזֹאת"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:2",
-    "trans": "",
+    "trans": "듣고 들으라(쉼우 샤모아), 그의 소리의 떨림(로게즈)과 그의 입에서 나오는 소리(헤게)를.",
     "words": [
       {
         "g": "שִׁמְעוּ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:3",
-    "trans": "",
+    "trans": "온 하늘 아래 그가 그것을 보내시고, 그의 빛을 땅의 끝들 위에 (보내신다).",
     "words": [
       {
         "g": "תַּחַת־כָּל־הַשָּׁמַיִם"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:4",
-    "trans": "",
+    "trans": "그것의 뒤에 소리가 울부짖으니, 그가 그의 높으심의 소리로 우레를 치시고, 그의 소리가 들릴 때에 그것들을 막지 않으신다.",
     "words": [
       {
         "g": "אַחֲרָיו"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:5",
-    "trans": "",
+    "trans": "하나님(엘)이 그의 소리로 놀랍게 우레를 치시니, 우리가 알지 못하는 큰 일들을 행하신다.",
     "words": [
       {
         "g": "יַרְעֵם"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:6",
-    "trans": "",
+    "trans": "눈에게 그가 말씀하시기를 '땅에 떨어지라(헤웨 아레츠)' 하시고, 비의 소나기, 그의 힘의 비들의 소나기에게도 (그리하신다).",
     "words": [
       {
         "g": "כִּי"
@@ -177,7 +177,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:7",
-    "trans": "",
+    "trans": "모든 사람(아담)의 손을 그가 봉인하시니, 그가 지으신 모든 사람들(안쉐)이 알게 하시려는 것이다.",
     "words": [
       {
         "g": "בְּיַד־כָּל־אָדָם"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:8",
-    "trans": "",
+    "trans": "그리고 짐승이 굴로 들어가고, 그것의 거처들에 머문다.",
     "words": [
       {
         "g": "וַתָּבֹא"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:9",
-    "trans": "",
+    "trans": "방(헤데르)에서 폭풍(수파)이 오고, 흩는 바람들(메자림)에서 추위가 (온다).",
     "words": [
       {
         "g": "מִן־הַחֶדֶר"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:10",
-    "trans": "",
+    "trans": "하나님(엘)의 숨(니쉬마트)으로 얼음이 주어지고, 넓은 물이 굳어진다(무차크).",
     "words": [
       {
         "g": "מִנִּשְׁמַת־אֵל"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:11",
-    "trans": "",
+    "trans": "또한 습기로 그가 짙은 구름을 짐 지우시고, 그의 빛의 구름을 흩으신다.",
     "words": [
       {
         "g": "אַף־בְּרִי"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:12",
-    "trans": "",
+    "trans": "그리고 그것이 그의 지도(타흐불로트)로 돌고 돌아, 그가 그것들에게 명령하시는 모든 것을 땅(에레츠)의 세상(테벨)의 얼굴 위에서 행한다.",
     "words": [
       {
         "g": "וְהוּא"
@@ -330,7 +330,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:13",
-    "trans": "",
+    "trans": "징계(셰베트)를 위해서든, 그의 땅을 위해서든, 인애(헤세드)를 위해서든, 그가 그것을 오게 하신다.",
     "words": [
       {
         "g": "אִם־לְשֵׁבֶט"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:14",
-    "trans": "",
+    "trans": "이것에 귀 기울이라, 욥이여. 서라, 그리고 하나님(엘)의 놀라운 일들을 살펴보라.",
     "words": [
       {
         "g": "הַאֲזִינָה"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:15",
-    "trans": "",
+    "trans": "하나님(엘로아흐)이 그것들 위에 (명령을) 두실 때와, 그의 구름의 빛을 비치게 하실 때를 네가 아느냐?",
     "words": [
       {
         "g": "הֲתֵדַע"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:16",
-    "trans": "",
+    "trans": "짙은 구름의 떠 있음(미플레세)을, 지식이 온전한 이(테밈 데임)의 놀라운 일들을 네가 아느냐?",
     "words": [
       {
         "g": "הֲתֵדַע"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:17",
-    "trans": "",
+    "trans": "남풍으로 땅이 고요할 때에 너의 옷이 따뜻한 너여,",
     "words": [
       {
         "g": "אֲשֶׁר־בְּגָדֶיךָ"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:18",
-    "trans": "",
+    "trans": "네가 그와 함께 부어 만든 거울 같은 단단한 하늘(쉐하킴)을 펴겠느냐?",
     "words": [
       {
         "g": "תַּרְקִיעַ"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:19",
-    "trans": "",
+    "trans": "우리가 그에게 무엇을 말할지 우리에게 알게 하라. 우리는 어둠 때문에 늘어놓지 못한다.",
     "words": [
       {
         "g": "הוֹדִיעֵנוּ"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:20",
-    "trans": "",
+    "trans": "내가 말하리라고 그에게 이야기되겠느냐? 만일 사람(이쉬)이 말하면 그가 삼켜지리라.",
     "words": [
       {
         "g": "הַיְסֻפַּר־לוֹ"
@@ -521,7 +521,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:21",
-    "trans": "",
+    "trans": "그리고 이제 그들이 빛을 보지 못하니, 그것은 구름(쉐하킴) 속에서 밝으나, 바람(루아흐)이 지나가서 그것들을 맑게 한다.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -558,7 +558,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:22",
-    "trans": "",
+    "trans": "북쪽에서 금빛(자하브)이 오니, 하나님(엘로아흐) 위에 두려운 위엄(노라 호드)이 있다.",
     "words": [
       {
         "g": "מִצָּפוֹן"
@@ -583,7 +583,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:23",
-    "trans": "",
+    "trans": "전능자(샤다이), 우리가 그를 찾아내지 못하니, 힘이 크시고, 공의(미쉬파트)와 많은 의(체데크)를 굽게 하지 않으신다.",
     "words": [
       {
         "g": "שַׁדַּי"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob37'] = [
   },
   {
     "ref": "욥기 37:24",
-    "trans": "",
+    "trans": "그러므로 사람들이 그를 경외하니, 그는 마음이 지혜로운 모든 자들을 보지 않으신다(돌아보지 않으신다).\"",
     "words": [
       {
         "g": "לָכֵן"
