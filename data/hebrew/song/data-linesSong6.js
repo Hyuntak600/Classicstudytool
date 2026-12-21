@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   {
     "ref": "아가 6:1",
-    "trans": "",
+    "trans": "너의 사랑하는 이가 어디로 갔느냐, 여자들 가운데 아름다운 자야? 너의 사랑하는 이가 어디로 돌아섰느냐? 우리가 너와 함께 그를 찾으리라.",
     "words": [
       {
         "g": "אָנָה"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:2",
-    "trans": "",
+    "trans": "나의 사랑하는 이는 그의 동산으로, 향료의 꽃밭들로 내려갔으니, 동산들에서 (양을) 치고 백합화들을 모으려는 것이다.",
     "words": [
       {
         "g": "דּוֹדִי"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:3",
-    "trans": "",
+    "trans": "나는 나의 사랑하는 이의 것이요, 나의 사랑하는 이는 나의 것이니, 그가 백합화들 가운데서 (양을) 친다.",
     "words": [
       {
         "g": "אֲנִי"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:4",
-    "trans": "",
+    "trans": "너는 디르사처럼 아름답다, 나의 짝아, 예루살렘처럼 아름다우며(나와), 깃발들을 든 (군대)처럼 두렵다(아웃마).",
     "words": [
       {
         "g": "יָפָה"
@@ -130,7 +130,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:5",
-    "trans": "",
+    "trans": "너의 눈을 나에게서 돌이키라, 그것들이 나를 압도하였기(히르히부니) 때문이다. 너의 머리털은 길르앗에서 내려오는 염소들의 떼 같다.",
     "words": [
       {
         "g": "הָסֵבִּי"
@@ -167,7 +167,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:6",
-    "trans": "",
+    "trans": "너의 이는 씻는 곳에서 올라오는 암양들의 떼 같으니, 그것들 모두가 쌍둥이를 낳았고, 그것들 가운데 새끼 잃은 것이 없다.",
     "words": [
       {
         "g": "שִׁנַּיִךְ"
@@ -204,7 +204,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:7",
-    "trans": "",
+    "trans": "너의 너울 뒤의 너의 뺨은 석류 조각 같다.",
     "words": [
       {
         "g": "כְּפֶלַח"
@@ -226,7 +226,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:8",
-    "trans": "",
+    "trans": "왕비들이 육십이요 첩들이 팔십이며, 처녀들(알라모트)은 셀 수 없다.",
     "words": [
       {
         "g": "שִׁשִּׁים"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:9",
-    "trans": "",
+    "trans": "그녀는 하나이니(아하트 히), 나의 비둘기, 나의 온전한 이요, 그녀는 그녀의 어머니에게 하나이며, 그녀를 낳은 이에게 깨끗하다(바라). 딸들이 그녀를 보고 복되다 하였고, 왕비들과 첩들이 (그녀를) 칭찬하였다.",
     "words": [
       {
         "g": "אַחַת"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:10",
-    "trans": "",
+    "trans": "새벽처럼 내려다보며, 달처럼 아름답고, 해처럼 맑으며(바라), 깃발들을 든 (군대)처럼 두려운 이 여자가 누구냐?",
     "words": [
       {
         "g": "מִי־זֹאת"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:11",
-    "trans": "",
+    "trans": "내가 골짜기의 푸른 것들을 보려고, 포도나무가 싹이 났는지, 석류들이 꽃피었는지 보려고 호두나무 동산(긴낫 에고즈)으로 내려갔다.",
     "words": [
       {
         "g": "אֶל־גִּנַּת"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesSong6'] = [
   },
   {
     "ref": "아가 6:12",
-    "trans": "",
+    "trans": "내가 알지 못하였는데, 나의 영혼이 나를 귀한 백성의 병거들(마르케보트 암미 나디브) 위에 두었다.",
     "words": [
       {
         "g": "לֹא"
