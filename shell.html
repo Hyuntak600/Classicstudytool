@@ -10329,11 +10329,11 @@ GNT_BOOKS.forEach(b => {
     tpl: () => b.lat ? LAT_BASE_HTML.replace('id="view-meta14"', 'id="' + id + '"').replace('class="view study-view"', 'class="view study-view lat-view"')
       .replace(/Meta14/g, N).replace(/latinFontSelect14/g, 'latinFontSelect' + N).replace('UnifrakturMaguntia (고딕체, 기본)', 'EB Garamond (기본)')
       .replace('<h1>변신 이야기 ', '<h1>' + b.label + ' ').replace('>14권</span>', '>1' + b.unit + '</span>')
-      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기 · 본문 ' + b.note + '</p>')
+      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기 · ' + b.note + '</p>')
     : GNT_BASE_HTML.replace('id="view-iliad6"', 'id="' + id + '"').replace('class="view study-view"', 'class="view study-view gnt-view"')
       .replace(/Iliad6/g, N).replace(/greekFontSelect6/g, 'greekFontSelect' + N)
       .replace('<h1>일리아드 ', '<h1>' + b.label + ' ').replace('>6권</span>', '>1' + b.unit + '</span>')
-      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기 · 본문 ' + (b.note || (b.lxx ? 'Brenton 70인역 (퍼블릭 도메인)' : 'OpenGNT (CC BY-SA 4.0)')) + '</p>') });
+      .replace(/<p class="subtitle">[^<]*<\/p>/, '<p class="subtitle">원문 읽기 · ' + (b.note || (b.lxx ? 'Brenton 70인역 (퍼블릭 도메인)' : 'OpenGNT (CC BY-SA 4.0)')) + '</p>') });
   EXTRA_WORKS[b.key] = { name: b.name, tmpl: 'lines' + N, unit: n => n + b.unit, grid: [b.key + 'Grid', b.counts.length, b.label] };
 });
 function ensureStudyView(viewId) {
