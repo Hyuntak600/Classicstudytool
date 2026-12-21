@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   {
     "ref": "시편 41:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:2",
-    "trans": "",
+    "trans": "복되도다 약한 자(달)를 살피는 자(마스킬)는. 재앙의 날에 여호와께서 그를 건지시리라.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:3",
-    "trans": "",
+    "trans": "여호와께서 그를 지키시고 그를 살리시리니, 그가 땅에서 복되다 함을 받으리라. 당신께서 그를 그의 원수들의 영혼(네페쉬)에 넘기지 마소서.",
     "words": [
       {
         "g": "יְהוָה"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:4",
-    "trans": "",
+    "trans": "여호와께서 병상 위에서 그를 붙드시리니, 그의 앓는 중에 그의 모든 잠자리를 당신께서 뒤집으십니다(고치십니다).",
     "words": [
       {
         "g": "יְהוָה"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:5",
-    "trans": "",
+    "trans": "나, 내가 말하였습니다. \"여호와여, 나를 불쌍히 여기소서. 나의 영혼(나프쉬)을 고치소서, 내가 당신께 죄를 지었기 때문입니다.\"",
     "words": [
       {
         "g": "אֲנִי־אָמַרְתִּי"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:6",
-    "trans": "",
+    "trans": "나의 원수들이 나에 대하여 악을 말합니다. \"언제 그가 죽고 그의 이름이 망하겠느냐?\"",
     "words": [
       {
         "g": "אוֹיְבַי"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:7",
-    "trans": "",
+    "trans": "그리고 만일 그가 보러 오면 헛된 것(샤웨)을 말하고, 그의 마음이 악(아웬)을 자기에게 모으며, 그가 밖으로 나가서 말합니다.",
     "words": [
       {
         "g": "וְאִם־בָּא"
@@ -202,7 +202,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:8",
-    "trans": "",
+    "trans": "나를 미워하는 모든 자들이 함께 나를 향하여 속삭이고, 나를 향하여 나의 악을 꾀합니다.",
     "words": [
       {
         "g": "יַחַד"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:9",
-    "trans": "",
+    "trans": "\"쓸모없는 것의 일(드바르 벨리야알)이 그에게 부어졌으니, 그가 누웠으므로 다시 일어나지 못하리라.\"",
     "words": [
       {
         "g": "דְּבַר־בְּלִיַּעַל"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:10",
-    "trans": "",
+    "trans": "또한 나의 평화의 사람(이쉬 셸로미), 내가 의지한 자, 나의 빵을 먹는 자가 나를 향하여 발꿈치를 크게 들었습니다.",
     "words": [
       {
         "g": "גַּם־אִישׁ"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:11",
-    "trans": "",
+    "trans": "그러나 당신, 여호와여, 나를 불쌍히 여기시고 나를 일으키소서, 내가 그들에게 갚도록.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:12",
-    "trans": "",
+    "trans": "이것으로 내가 아니, 당신께서 나를 기뻐하심은 나의 원수가 나를 이겨 환호하지 못함입니다.",
     "words": [
       {
         "g": "בְּזֹאת"
@@ -351,7 +351,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:13",
-    "trans": "",
+    "trans": "그리고 나는, 나의 온전함(툼미) 안에서 당신께서 나를 붙드시고, 당신의 얼굴 앞에 영원히 나를 세우십니다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms41'] = [
   },
   {
     "ref": "시편 41:14",
-    "trans": "",
+    "trans": "여호와 이스라엘의 하나님께서 영원부터 영원까지 송축받으시기를. 아멘, 그리고 아멘.",
     "words": [
       {
         "g": "בָּרוּךְ"
