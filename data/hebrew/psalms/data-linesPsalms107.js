@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   {
     "ref": "시편 107:1",
-    "trans": "",
+    "trans": "여호와께 감사하라, 그가 좋으시니, 그의 인애(헤세드)가 영원하기 때문이다.",
     "words": [
       {
         "g": "הֹדוּ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:2",
-    "trans": "",
+    "trans": "여호와께 구속받은 자들(게울레)이 이렇게 말하라, 그가 대적의 손에서 그들을 구속하셨으니,",
     "words": [
       {
         "g": "יֹאמְרוּ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:3",
-    "trans": "",
+    "trans": "그리고 땅들에서, 동쪽과 서쪽에서, 북쪽과 바다(남쪽)에서 그들을 모으셨다.",
     "words": [
       {
         "g": "וּמֵאֲרָצוֹת"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:4",
-    "trans": "",
+    "trans": "그들이 광야에서, 사막의 길(예쉬몬 데레크)에서 헤매었으니, 거할 성읍을 찾지 못하였다.",
     "words": [
       {
         "g": "תָּעוּ"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:5",
-    "trans": "",
+    "trans": "굶주리고 또한 목말라, 그들의 영혼(나프샴)이 그들 속에서 약해졌다(티트앗타프).",
     "words": [
       {
         "g": "רְעֵבִים"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:6",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 고난 중에 여호와께 부르짖으매, 그가 그들의 괴로움들에서 그들을 건지셨다.",
     "words": [
       {
         "g": "וַיִּצְעֲקוּ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:7",
-    "trans": "",
+    "trans": "그리고 그가 곧은 길로 그들을 이끄시어, 거할 성읍으로 가게 하셨다.",
     "words": [
       {
         "g": "וַיַּדְרִיכֵם"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:8",
-    "trans": "",
+    "trans": "그들이 여호와께 그의 인애와 사람의 아들들에게 하신 그의 놀라운 일들을 찬양하게 하라,",
     "words": [
       {
         "g": "יוֹדוּ"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:9",
-    "trans": "",
+    "trans": "그가 목마른 영혼을 배불리시고, 굶주린 영혼을 좋은 것으로 채우셨기 때문이다.",
     "words": [
       {
         "g": "כִּי־הִשְׂבִּיעַ"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:10",
-    "trans": "",
+    "trans": "어둠과 죽음의 그늘(찰마웨트)에 앉은 자들, 고난과 쇠사슬(바르젤)에 매인 자들,",
     "words": [
       {
         "g": "יֹשְׁבֵי"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:11",
-    "trans": "",
+    "trans": "그들이 하나님(엘)의 말씀들을 거역하였고, 지극히 높으신 이(엘욘)의 모략을 멸시하였기 때문이다.",
     "words": [
       {
         "g": "כִּי־הִמְרוּ"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:12",
-    "trans": "",
+    "trans": "그래서 그가 고난으로 그들의 마음을 낮추시니, 그들이 넘어졌으나 돕는 자가 없었다.",
     "words": [
       {
         "g": "וַיַּכְנַע"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:13",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 고난 중에 여호와께 부르짖으매, 그가 그들의 괴로움들에서 그들을 구원하셨다.",
     "words": [
       {
         "g": "וַיִּזְעֲקוּ"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:14",
-    "trans": "",
+    "trans": "그가 어둠과 죽음의 그늘에서 그들을 이끌어 내시고, 그들의 매임들을 끊으셨다.",
     "words": [
       {
         "g": "יוֹצִיאֵם"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:15",
-    "trans": "",
+    "trans": "그들이 여호와께 그의 인애와 사람의 아들들에게 하신 그의 놀라운 일들을 찬양하게 하라,",
     "words": [
       {
         "g": "יוֹדוּ"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:16",
-    "trans": "",
+    "trans": "그가 놋 문들을 깨뜨리시고, 쇠 빗장들을 꺾으셨기 때문이다.",
     "words": [
       {
         "g": "כִּי־שִׁבַּר"
@@ -400,7 +400,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:17",
-    "trans": "",
+    "trans": "어리석은 자들(에윌림)은 그들의 허물의 길 때문에, 그리고 그들의 죄악들 때문에 고난을 받는다.",
     "words": [
       {
         "g": "אֱוִלִים"
@@ -422,7 +422,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:18",
-    "trans": "",
+    "trans": "모든 음식을 그들의 영혼이 싫어하니, 그들이 죽음의 문들까지 닿는다.",
     "words": [
       {
         "g": "כָּל־אֹכֶל"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:19",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 고난 중에 여호와께 부르짖으매, 그가 그들의 괴로움들에서 그들을 구원하셨다.",
     "words": [
       {
         "g": "וַיִּזְעֲקוּ"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:20",
-    "trans": "",
+    "trans": "그가 그의 말씀을 보내어 그들을 고치시고, 그들의 구덩이들(쉐히토탐)에서 건지셨다.",
     "words": [
       {
         "g": "יִשְׁלַח"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:21",
-    "trans": "",
+    "trans": "그들이 여호와께 그의 인애와 사람의 아들들에게 하신 그의 놀라운 일들을 찬양하게 하라,",
     "words": [
       {
         "g": "יוֹדוּ"
@@ -519,7 +519,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:22",
-    "trans": "",
+    "trans": "그리고 감사의 제사들을 드리고, 환호로 그의 일들을 이야기하게 하라.",
     "words": [
       {
         "g": "וְיִזְבְּחוּ"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:23",
-    "trans": "",
+    "trans": "배들을 타고 바다로 내려가는 자들, 많은 물에서 일(멜라카)을 하는 자들,",
     "words": [
       {
         "g": "יוֹרְדֵי"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:24",
-    "trans": "",
+    "trans": "그들이 여호와의 일들과 깊은 곳(메출라)에서 그의 놀라운 일들을 보았다.",
     "words": [
       {
         "g": "הֵמָּה"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:25",
-    "trans": "",
+    "trans": "그가 말씀하시니 폭풍의 바람(루아흐 세아라)이 일어나, 그것의 물결들을 높였다.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -622,7 +622,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:26",
-    "trans": "",
+    "trans": "그들이 하늘로 올라갔다가 깊음들(테호모트)로 내려가니, 재앙(라아) 속에서 그들의 영혼이 녹는다.",
     "words": [
       {
         "g": "יַעֲלוּ"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:27",
-    "trans": "",
+    "trans": "그들이 취한 자처럼 비틀거리고 흔들리니, 그들의 모든 지혜가 삼켜졌다(티트발라).",
     "words": [
       {
         "g": "יָחוֹגּוּ"
@@ -672,7 +672,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:28",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 고난 중에 여호와께 부르짖으매, 그가 그들의 괴로움들에서 그들을 이끌어 내셨다.",
     "words": [
       {
         "g": "וַיִּצְעֲקוּ"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:29",
-    "trans": "",
+    "trans": "그가 폭풍을 고요함(데마마)으로 세우시니, 그것들의 물결들이 잠잠하였다.",
     "words": [
       {
         "g": "יָקֵם"
@@ -719,7 +719,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:30",
-    "trans": "",
+    "trans": "그리고 그것들이 조용해지므로 그들이 기뻐하였으니, 그가 그들을 그들이 원하는 항구(메호즈)로 인도하셨다.",
     "words": [
       {
         "g": "וַיִּשְׂמְחוּ"
@@ -741,7 +741,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:31",
-    "trans": "",
+    "trans": "그들이 여호와께 그의 인애와 사람의 아들들에게 하신 그의 놀라운 일들을 찬양하게 하라,",
     "words": [
       {
         "g": "יוֹדוּ"
@@ -766,7 +766,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:32",
-    "trans": "",
+    "trans": "그리고 백성의 회중 가운데서 그를 높이고, 장로들의 자리에서 그를 찬양하게 하라.",
     "words": [
       {
         "g": "וִירֹמְמוּהוּ"
@@ -788,7 +788,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:33",
-    "trans": "",
+    "trans": "그가 강들을 광야로, 물의 샘들을 메마른 땅(치마온)으로 두신다,",
     "words": [
       {
         "g": "יָשֵׂם"
@@ -813,7 +813,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:34",
-    "trans": "",
+    "trans": "열매 맺는 땅을 소금 땅으로, 그 안에 거하는 자들의 악 때문에.",
     "words": [
       {
         "g": "אֶרֶץ"
@@ -838,7 +838,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:35",
-    "trans": "",
+    "trans": "그가 광야를 물웅덩이로, 메마른 땅을 물의 샘들로 두신다.",
     "words": [
       {
         "g": "יָשֵׂם"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:36",
-    "trans": "",
+    "trans": "그리고 그가 거기에 굶주린 자들을 거하게 하시니, 그들이 거할 성읍을 세운다.",
     "words": [
       {
         "g": "וַיּוֹשֶׁב"
@@ -891,7 +891,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:37",
-    "trans": "",
+    "trans": "그리고 그들이 밭들에 씨를 뿌리고 포도원들을 심어, 소출의 열매를 낸다.",
     "words": [
       {
         "g": "וַיִּזְרְעוּ"
@@ -919,7 +919,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:38",
-    "trans": "",
+    "trans": "그리고 그가 그들을 축복하시니 그들이 크게 번성하고, 그가 그들의 가축을 적게 하지 않으신다.",
     "words": [
       {
         "g": "וַיְבָרֲכֵם"
@@ -944,7 +944,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:39",
-    "trans": "",
+    "trans": "그러나 그들이 압제와 재앙과 슬픔으로 적어지고 낮아질 때에,",
     "words": [
       {
         "g": "וַיִּמְעֲטוּ"
@@ -966,7 +966,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:40",
-    "trans": "",
+    "trans": "그가 귀족들 위에 멸시를 쏟으시고, 길 없는 황무지(토후)에서 그들을 헤매게 하신다.",
     "words": [
       {
         "g": "שֹׁפֵךְ"
@@ -991,7 +991,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:41",
-    "trans": "",
+    "trans": "그러나 그가 궁핍한 자를 고난에서 높이 두시고, 양 떼처럼 가족들을 두신다.",
     "words": [
       {
         "g": "וַיְשַׂגֵּב"
@@ -1016,7 +1016,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:42",
-    "trans": "",
+    "trans": "곧은 자들이 보고 기뻐하고, 모든 불의(올라)는 그것의 입을 막는다.",
     "words": [
       {
         "g": "יִרְאוּ"
@@ -1041,7 +1041,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms107'] = [
   },
   {
     "ref": "시편 107:43",
-    "trans": "",
+    "trans": "누가 지혜로우냐? 그가 이것들을 지키고, 여호와의 인애들을 깨닫게 하라.",
     "words": [
       {
         "g": "מִי־חָכָם"
