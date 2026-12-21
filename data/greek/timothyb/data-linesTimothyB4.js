@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   {
     "ref": "디모데후서 4:1",
-    "trans": "",
+    "trans": "내가 하나님 앞과 산 자들과 죽은 자들을 심판하실 그리스도 예수 앞에서, 그가 나타나실 것과 그의 나라를 두고 엄히 명한다(디아마르튀로마이)",
     "words": [
       {
         "g": "Διαμαρτύρομαι"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:2",
-    "trans": "",
+    "trans": "말씀을 전파하라. 때를 얻든지(유카이로스) 못 얻든지(아카이로스) 항상 힘쓰라(에피스테티). 모든 오래 참음과 가르침으로 책망하며 꾸짖으며(에피티메손) 권하라",
     "words": [
       {
         "g": "κήρυξον"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:3",
-    "trans": "",
+    "trans": "이는 사람들이 바른 교훈을 받지(아넥손타이) 않고, 귀가 가려워서(크네토메노이 텐 아코엔) 자기 욕망을 따라 자기를 위하여 교사들을 많이 쌓아 둘(에피소류수신) 때가 이를 것이기 때문이니",
     "words": [
       {
         "g": "Ἔσται"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:4",
-    "trans": "",
+    "trans": "그들이 진리에서 귀를 돌이키고 신화들로 빗나갈(엑트라페손타이) 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:5",
-    "trans": "",
+    "trans": "그러나 너는 모든 일에 정신을 차려(네페) 고난을 받으며, 복음 전하는 자(유앙겔리스테스)의 일을 하며, 너의 직분을 온전히 이루라(플레로포레손)",
     "words": [
       {
         "g": "Σὺ"
@@ -282,7 +282,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:6",
-    "trans": "",
+    "trans": "이는 내가 이미 전제로 부어지고(스펜도마이), 나의 떠날(아날뤼시스) 때가 가까이 왔기(에페스테켄) 때문이다",
     "words": [
       {
         "g": "Ἐγὼ"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:7",
-    "trans": "",
+    "trans": "내가 선한 싸움을 싸웠고(에고니스마이), 달려갈 길(드로모스)을 마쳤고(테텔레카), 믿음을 지켰다(테테레카)",
     "words": [
       {
         "g": "τὸν"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:8",
-    "trans": "",
+    "trans": "이제는 나를 위하여 의의 면류관(스테파노스)이 쌓여 있으니(아포케이타이), 의로운 재판장(크리테스)이신 주께서 그 날에 나에게 그것을 주실 것이요, 나에게만 아니라 그의 나타나심을 사랑한 모든 자에게도 (주시리라)",
     "words": [
       {
         "g": "λοιπὸν"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:9",
-    "trans": "",
+    "trans": "너는 속히 나에게 오기를 힘쓰라",
     "words": [
       {
         "g": "Σπούδασον"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:10",
-    "trans": "",
+    "trans": "이는 데마가 이 세대를 사랑하여 나를 버리고(엥카텔리펜) 데살로니가로 갔고, 그레스게(크레스케스)는 갈라디아로, 디도는 달마디아(달마티아)로 갔기 때문이다",
     "words": [
       {
         "g": "Δημᾶς"
@@ -542,7 +542,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:11",
-    "trans": "",
+    "trans": "누가만 나와 함께 있다. 너는 마가를 데리고(아날라본) 함께 오라. 이는 그가 섬기는 일에 나에게 유익하기(유크레스토스) 때문이다",
     "words": [
       {
         "g": "Λουκᾶς"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:12",
-    "trans": "",
+    "trans": "두기고는 내가 에베소로 보냈다",
     "words": [
       {
         "g": "Τυχικὸν"
@@ -619,7 +619,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:13",
-    "trans": "",
+    "trans": "너는 올 때에 내가 드로아에 있는 가보(카르포스)의 집에 두고 온(아펠리폰) 겉옷(파일로네스)을 가져오고, 또 책들(비블리아), 특히 양피지들(멤브라나이)을 가져오라",
     "words": [
       {
         "g": "τὸν"
@@ -674,7 +674,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:14",
-    "trans": "",
+    "trans": "구리 세공인(칼큐스) 알렉산더가 나에게 많은 해를 끼쳤으니(에네데익사토), 주께서 그의 행위들을 따라 그에게 갚으시리라",
     "words": [
       {
         "g": "Ἀλέξανδρος"
@@ -726,7 +726,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:15",
-    "trans": "",
+    "trans": "너도 그를 조심하라(퓔라쑤). 이는 그가 우리 말을 몹시 대적하였기 때문이다",
     "words": [
       {
         "g": "ὃν"
@@ -763,7 +763,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:16",
-    "trans": "",
+    "trans": "내가 처음 변호할(아폴로기아) 때에 아무도 나와 함께 있지(파레게네토) 않고 모두가 나를 버렸으니, 그들에게 이것이 허물로 여겨지지(로기스테에이) 않기를 바란다",
     "words": [
       {
         "g": "Ἐν"
@@ -815,7 +815,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:17",
-    "trans": "",
+    "trans": "그러나 주께서 내 곁에 서서(파레스테) 나에게 힘을 주셨으니, 이는 나를 통하여 전파되는 말씀이 온전히 이루어지고(플레로포레테) 모든 이방인이 듣게 하려는 것이었다. 그리고 내가 사자(레온)의 입에서 건짐을 받았다",
     "words": [
       {
         "g": "ὁ"
@@ -894,7 +894,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:18",
-    "trans": "",
+    "trans": "주께서 나를 모든 악한 일에서 건지시고 그의 하늘에 있는 나라에 이르도록 구원하시리라(소세이). 그에게 영광이 영원무궁히 있기를. 아멘",
     "words": [
       {
         "g": "ῥύσεταί"
@@ -976,7 +976,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:19",
-    "trans": "",
+    "trans": "브리스가와 아굴라와 오네시보로의 집에 문안하라",
     "words": [
       {
         "g": "Ἄσπασαι"
@@ -1007,7 +1007,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:20",
-    "trans": "",
+    "trans": "에라스도는 고린도에 머물러 있고, 드로비모(트로피모스)는 병들어서 내가 밀레도(밀레토스)에 두고 왔다",
     "words": [
       {
         "g": "Ἔραστος"
@@ -1044,7 +1044,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:21",
-    "trans": "",
+    "trans": "너는 겨울(케이몬) 전에 오기를 힘쓰라. 으불로(유불로스)와 부데(푸데스)와 리노(리노스)와 글라우디아(클라우디아)와 모든 형제가 너에게 문안한다",
     "words": [
       {
         "g": "Σπούδασον"
@@ -1102,7 +1102,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB4'] = [
   },
   {
     "ref": "디모데후서 4:22",
-    "trans": "",
+    "trans": "주께서 너의 영과 함께 계시기를. 은혜가 너희와 함께 있기를",
     "words": [
       {
         "g": "Ὁ"
