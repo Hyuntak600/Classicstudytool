@@ -20,7 +20,7 @@
     { "binding": "DB", "database_name": "unstolen-prod", "database_id": "11e1938c-f571-4576-8dae-f9c6928518e5", "migrations_dir": "migrations" }
   ],
   "previews": {
-    "vars": { "APP_ENV": "preview", "PADDLE_ENV": "sandbox", "PADDLE_CLIENT_TOKEN": "test_78a73b67255741aa3b49bfcb437", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com" },
+    "vars": { "APP_ENV": "preview", "PADDLE_ENV": "sandbox", "PADDLE_CLIENT_TOKEN": "test_78a73b67255741aa3b49bfcb437", "PADDLE_PRICE_MONTH": "pri_01mab5fa2d9h73wa4nx9frw8ww", "PADDLE_PRICE_YEAR": "pri_01mab5faakks9twt3vafzgr2be", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com" },
     // 비밀값은 파일에 넣지 않는다. 운영 Worker 가 정적 파일만 있어 대시보드가 Worker 비밀값을 받지 않으므로
     // 계정의 Secrets Store 에 넣고 여기서 이름으로만 묶는다(값은 Cloudflare 안에만 있음).
     "secrets_store_secrets": [
