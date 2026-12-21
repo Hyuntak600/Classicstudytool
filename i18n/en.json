@@ -2586,4 +2586,14 @@
 "점수":"Score",
 "이 브라우저의 기본 저장 공간이 {0}% 찼어요. 서버에 사본이 있지만, 다 차면 새 메모와 단어가 이 기기에 저장되지 않아요. 필요 없는 메모나 수정분 백업을 정리해 주세요.":"This browser’s main storage is {0}% full. Your server copy is safe, but once it’s full new notes and words won’t save on this device. Please clear notes or edit backups you don’t need.",
 "이 브라우저의 기본 저장 공간이 {0}% 찼어요. 다 차면 새 메모와 단어가 저장되지 않아요. 백업 파일로 내보내 두고 필요 없는 메모를 정리하면 좋아요.":"This browser’s main storage is {0}% full. Once it’s full, new notes and words won’t save. It’s a good idea to export a backup file and clear notes you don’t need.",
-"큰 저장소 (IndexedDB 등, % 제외)":"Large storage (IndexedDB etc., not in %)"}
+"큰 저장소 (IndexedDB 등, % 제외)":"Large storage (IndexedDB etc., not in %)",
+"개발자 계정":"Developer account",
+"개발자 계정이 되었어요.":"This is now a developer account.",
+"닉네임을 정해 주세요. 다른 사람과 겹칠 수 없고, 나중에 바꿀 수 없어요.":"Choose a nickname. It must be unique and can’t be changed later.",
+"닉네임을 정했어요.":"Nickname set.",
+"두 글자 이상 써 주세요.":"Use at least 2 characters.",
+"쓸 수 없는 닉네임이에요.":"This nickname isn’t allowed.",
+"이미 쓰는 닉네임이에요.":"That nickname is taken.",
+"인터넷에 연결되면 자동으로 동기화해요.":"Will sync automatically when you’re back online.",
+"정하기":"Set",
+"마지막 동기화:":"Last synced:"}

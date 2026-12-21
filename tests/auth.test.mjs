@@ -166,23 +166,73 @@ test('약관 동의: tv 없이는 로그인을 시작하지 않고, 동의한 �
   assert.equal((await e.DB.prepare('SELECT terms_ver FROM users').first()).terms_ver, '2027-01-01', '낮은 버전으로 되돌리지 않는다');
 });
 
-test('닉네임: 다듬어 저장하고 /api/me 에 나온다, 비우면 지운다', async () => {
-  const { cleanNickname } = await import('../worker/index.js');
+test('닉네임 = 아이디: 다듬어 저장, 처음 한 번만, 다른 사람과 겹칠 수 없음, 예약어 금지', async () => {
+  const { cleanNickname, nickKey } = await import('../worker/index.js');
   assert.equal(cleanNickname('  하늘\u0000 빛\n\n  '), '하늘 빛');
   assert.equal(Array.from(cleanNickname('가'.repeat(30))).length, 20);
   assert.equal(cleanNickname(5), null);
+  assert.equal(nickKey('Ｈomer  Kim'), 'homerkim');
   const e = env();
-  const { flow, state } = await begin(e, 'google');
-  const req = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=${state}`, { headers: { cookie: flow } });
-  const sid = cookieOf(await callback(req, e, new URL(req.url), 'google', loginDone, googleFetch('g-nick')), '__Host-sid');
-  const post = body => worker.fetch(new Request(`${ORIGIN}/api/me/nickname`, { method: 'POST', headers: { cookie: sid, origin: ORIGIN, 'content-type': 'application/json' }, body: JSON.stringify(body) }), e);
-  assert.equal((await (await post({ nickname: ' <b>호메로스</b> ' })).json()).nickname, '<b>호메로스</b>');
-  const me = await (await worker.fetch(new Request(`${ORIGIN}/api/me`, { headers: { cookie: sid } }), e)).json();
-  assert.equal(me.nickname, '<b>호메로스</b>');
-  assert.equal((await (await post({ nickname: '   ' })).json()).nickname, null);
-  assert.equal((await post({ nickname: 3 })).status, 400);
+  const login = async sub => {
+    const { flow, state } = await begin(e, 'google');
+    const req = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=${state}`, { headers: { cookie: flow } });
+    const sid = cookieOf(await callback(req, e, new URL(req.url), 'google', loginDone, googleFetch(sub)), '__Host-sid');
+    return {
+      post: body => worker.fetch(new Request(`${ORIGIN}/api/me/nickname`, { method: 'POST', headers: { cookie: sid, origin: ORIGIN, 'content-type': 'application/json' }, body: JSON.stringify(body) }), e),
+      me: async () => (await worker.fetch(new Request(`${ORIGIN}/api/me`, { headers: { cookie: sid } }), e)).json()
+    };
+  };
+  const a = await login('g-nick');
+  assert.equal((await a.me()).idSet, false, '새 계정은 아이디를 아직 안 정함');
+  assert.equal((await (await a.post({ nickname: ' <b>호메로스</b> ' })).json()).nickname, '<b>호메로스</b>');
+  const me = await a.me();
+  assert.equal(me.nickname, '<b>호메로스</b>'); assert.equal(me.idSet, true); assert.equal(me.dev, false);
+  assert.equal((await a.post({ nickname: '다른 이름' })).status, 409, '한 번 정하면 못 바꿈');
+  const b = await login('g-nick2');
+  const taken = await b.post({ nickname: '<B>호메로스</B>' });
+  assert.equal(taken.status, 409); assert.equal((await taken.json()).error, 'taken');
+  assert.equal((await (await b.post({ nickname: ' Admin ' })).json()).error, 'reserved');
+  assert.equal((await (await b.post({ nickname: '개발자 계정' })).json()).error, 'reserved');
+  assert.equal((await (await b.post({ nickname: 'a' })).json()).error, 'short');
+  assert.equal((await (await b.post({ nickname: '   ' })).json()).error, 'short');
+  assert.equal((await b.post({ nickname: 3 })).status, 400);
+  assert.equal((await (await b.post({ nickname: '헤로도토스' })).json()).nickname, '헤로도토스');
   const anon = await worker.fetch(new Request(`${ORIGIN}/api/me/nickname`, { method: 'POST', headers: { origin: ORIGIN, 'content-type': 'application/json' }, body: '{}' }), e);
   assert.equal(anon.status, 401);
+});
+
+test('개발자 계정: 아이디 칸에 DEV_CODE 를 넣으면 늘 Pro, 코드는 저장하지 않음, 코드가 없거나 짧으면 꺼짐', async () => {
+  const code = 'Zk3pQ8vT1xLm9RwA2nYc7HsE';
+  const e = { ...env(), DEV_CODE: code };
+  const login = async (sub, en) => {
+    const { flow, state } = await begin(en, 'google');
+    const req = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=${state}`, { headers: { cookie: flow } });
+    const sid = cookieOf(await callback(req, en, new URL(req.url), 'google', loginDone, googleFetch(sub)), '__Host-sid');
+    return {
+      post: body => worker.fetch(new Request(`${ORIGIN}/api/me/nickname`, { method: 'POST', headers: { cookie: sid, origin: ORIGIN, 'content-type': 'application/json' }, body: JSON.stringify(body) }), en),
+      me: async () => (await worker.fetch(new Request(`${ORIGIN}/api/me`, { headers: { cookie: sid } }), en)).json()
+    };
+  };
+  const d = await login('g-dev', e);
+  const near = await (await d.post({ nickname: code.slice(0, -1) + 'x' })).json();
+  assert.equal(near.dev, undefined, '한 글자 다르면 개발자 계정 아님(그냥 닉네임, 20글자까지)'); assert.equal(near.nickname, code.slice(0, 20));
+  const d2 = await login('g-dev2', e);
+  assert.deepEqual(await (await d2.post({ nickname: ' ' + code + ' ' })).json(), { nickname: null, dev: true });
+  const me = await d2.me();
+  assert.equal(me.dev, true); assert.equal(me.plan, 'pro'); assert.equal(me.canPush, true); assert.equal(me.idSet, true); assert.equal(me.sub, null);
+  const rows = await e.DB.prepare('SELECT nickname, nick_key FROM users').all();
+  assert.ok(!JSON.stringify(rows.results).includes(code), 'DB 어디에도 코드가 없음');
+  // 체험이 끝나도 Pro
+  await e.DB.prepare('UPDATE users SET trial_ends_at = 1').run();
+  assert.equal((await d2.me()).canPush, true);
+  assert.equal((await d.me()).canPush, false);
+  // 두 번째 개발자 계정(다른 로그인)도 됨
+  const d3 = await login('g-dev3', e);
+  assert.equal((await (await d3.post({ nickname: code })).json()).dev, true);
+  // DEV_CODE 가 없거나 24자 미만이면 개발자 계정이 생기지 않음
+  const e2 = { ...env(), DEV_CODE: 'short-code' };
+  const x = await login('g-x', e2);
+  assert.equal((await (await x.post({ nickname: 'short-code' })).json()).dev, undefined);
 });
 
 test('닉네임: 이모지·여러 문자 체계는 그대로, 20글자(보이는 글자 단위)까지', async () => {

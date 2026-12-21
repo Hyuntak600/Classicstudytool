@@ -93,7 +93,7 @@ export async function getUser(request, env, now = Date.now()) {
   const token = readCookie(request, COOKIE);
   if (!token || token.length > 100) return null;
   const h = await sha256(token);
-  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, u.terms_ver, u.nickname, s.expires_at, b.paddle_sub_id, b.paddle_customer_id, b.status AS sub_status, b.period_end, b.cancel_at FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN subscriptions b ON b.user_id = u.id WHERE s.id_hash = ? AND s.expires_at > ?')
+  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, u.terms_ver, u.nickname, u.nick_key, u.dev, s.expires_at, b.paddle_sub_id, b.paddle_customer_id, b.status AS sub_status, b.period_end, b.cancel_at FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN subscriptions b ON b.user_id = u.id WHERE s.id_hash = ? AND s.expires_at > ?')
     .bind(h, now).first();
   if (!row) return null;
   // 재방문율: 마지막 활동 일시를 하루(UTC)에 한 번만 고친다 — 계정당 하루 쓰기 1행, 추가 읽기 0
@@ -104,7 +104,7 @@ export async function getUser(request, env, now = Date.now()) {
   if (row.expires_at - now < SESSION_DAYS * DAY / 2) {
     await env.DB.prepare('UPDATE sessions SET expires_at = ? WHERE id_hash = ?').bind(now + SESSION_DAYS * DAY, h).run();
   }
-  return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, termsVer: row.terms_ver, nickname: row.nickname || null, tokenHash: h,
+  return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, termsVer: row.terms_ver, nickname: row.nickname || null, idSet: !!row.nick_key, dev: !!row.dev, tokenHash: h,
     sub: row.paddle_sub_id ? { id: row.paddle_sub_id, customerId: row.paddle_customer_id, status: row.sub_status, periodEnd: row.period_end, cancelAt: row.cancel_at } : null };
 }
 function parseMig(s) { try { const a = JSON.parse(s || '[]'); return Array.isArray(a) ? a.filter(x => typeof x === 'string') : []; } catch (e) { return []; } }
@@ -114,6 +114,7 @@ function parseMig(s) { try { const a = JSON.parse(s || '[]'); return Array.isArr
 // 구독은 다음 결제일이 지나도 3일은 봐준다(갱신 결제·웹훅이 늦게 오는 경우)
 const GRACE = 3 * DAY;
 export function isPro(user, now = Date.now()) {
+  if (user.dev) return true;   // 개발자 계정: 늘 Pro(결제 없음)
   const s = user.sub;
   return !!(s && ACTIVE.includes(s.status) && (!s.periodEnd || s.periodEnd + GRACE > now));
 }
@@ -181,8 +182,8 @@ async function me(request, env) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
   const pro = isPro(u);
-  return json({ userId: u.id, rev: u.rev, mig: u.mig, canPush: canPush(u), trialEndsAt: u.trialEndsAt, termsVer: u.termsVer || null, nickname: u.nickname,
-    plan: pro ? 'pro' : (u.trialEndsAt > Date.now() ? 'trial' : 'free'), sub: pro ? { status: u.sub.status, periodEnd: u.sub.periodEnd, cancelAt: u.sub.cancelAt } : null });
+  return json({ userId: u.id, rev: u.rev, mig: u.mig, canPush: canPush(u), trialEndsAt: u.trialEndsAt, termsVer: u.termsVer || null, nickname: u.nickname, idSet: u.idSet || u.dev, dev: u.dev,
+    plan: pro ? 'pro' : (u.trialEndsAt > Date.now() ? 'trial' : 'free'), sub: pro && u.sub ? { status: u.sub.status, periodEnd: u.sub.periodEnd, cancelAt: u.sub.cancelAt } : null });
 }
 
 // 닉네임: 사용자가 직접 정하는 표시 이름. 앞뒤 공백·제어 문자 없애고 20자(코드 포인트)까지, 비우면 지움
@@ -194,14 +195,30 @@ export function cleanNickname(v) {
   const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(t), x => x.segment) : Array.from(t);
   return seg.slice(0, 20).join('').trim();
 }
+// 닉네임 = 아이디(2026-12-22): 처음 한 번만 정하고, 다른 사람과 겹칠 수 없다(대소문자·공백·전각/반각 차이도 같은 것으로 봄).
+// 아이디 칸에 비밀값 DEV_CODE(24자 이상)를 넣으면 개발자 계정이 된다(늘 Pro). 그 글자는 어디에도 저장하지 않는다.
+export function nickKey(n) { return n.normalize('NFKC').toLowerCase().replace(/\s+/g, ''); }
+const RESERVED = new Set(['개발자계정', '개발자', '운영자', '관리자', 'admin', 'administrator', 'unstolen', 'developer', 'dev', 'support', 'root', 'system', 'moderator'].map(nickKey));
 async function setNickname(request, env) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
+  if (u.idSet || u.dev) return json({ error: 'already' }, 409);
   let body; try { body = await request.json(); } catch (e) { return json({ error: 'bad-json' }, 400); }
-  const n = cleanNickname(body && body.nickname);
-  if (n === null) return json({ error: 'nickname' }, 400);
-  await env.DB.prepare('UPDATE users SET nickname = ? WHERE id = ?').bind(n || null, u.id).run();
-  return json({ nickname: n || null });
+  const raw = body && body.nickname;
+  if (typeof raw !== 'string') return json({ error: 'nickname' }, 400);
+  const code = await secret(env, 'DEV_CODE');
+  if (code.length >= 24 && raw.trim().length === code.length && await sha256(raw.trim()) === await sha256(code)) {
+    await env.DB.prepare('UPDATE users SET dev = 1, nickname = NULL, nick_key = ? WHERE id = ?').bind('dev:' + u.id, u.id).run();
+    return json({ nickname: null, dev: true });
+  }
+  const n = cleanNickname(raw), key = n ? nickKey(n) : '';
+  if (Array.from(key).length < 2) return json({ error: 'short' }, 400);
+  if (RESERVED.has(key) || key.startsWith('dev:')) return json({ error: 'reserved' }, 409);
+  if (await env.DB.prepare('SELECT 1 AS x FROM users WHERE nick_key = ?').bind(key).first()) return json({ error: 'taken' }, 409);
+  try {
+    await env.DB.prepare('UPDATE users SET nickname = ?, nick_key = ? WHERE id = ? AND nick_key IS NULL').bind(n, key, u.id).run();
+  } catch (e) { return json({ error: 'taken' }, 409); }   // 같은 순간 다른 사람이 먼저 정함(유일 색인)
+  return json({ nickname: n });
 }
 
 async function logout(request, env) {

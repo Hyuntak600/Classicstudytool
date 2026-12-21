@@ -24,7 +24,7 @@ test('shell.html 의 키 규칙 복사본이 worker/sync-keys.js 와 같다', ()
   assert.equal(inner, inlineKeysCode(), 'node scripts/sync_inline.mjs 를 돌리세요');
 });
 
-function makeDevice(env, jar) {
+function makeDevice(env, jar, extra = {}) {
   class Storage {
     constructor() { Object.defineProperty(this, '_m', { value: new Map() }); }
     getItem(k) { return this._m.has(String(k)) ? this._m.get(String(k)) : null; }
@@ -71,6 +71,7 @@ function makeDevice(env, jar) {
     Math, JSON, Object, Promise, String, Array,
     __ulStr: '{}', __ulVer: 0, __ulReady: true, __ulLS: false, USER_LINES_KEY: 'userLines'
   };
+  Object.assign(ctx, extra);
   ctx.window = ctx;
   ctx.saveUserLines = o => { ctx.__ulStr = JSON.stringify(o); ctx.__ulVer++; return true; };
   vm.createContext(ctx);
@@ -125,4 +126,39 @@ test('꺼져 있으면 서버 요청이 없다', async () => {
   const r = await D.SJ_sync.now();
   assert.deepEqual(JSON.parse(JSON.stringify(r)), { off: true });
   assert.equal(calls, 0);
+});
+
+test('자동 동기화: 인터넷이 없으면 요청하지 않고 올릴 것을 이 기기에 남겼다가, 돌아오면 올린다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const nav = { onLine: true }, on = {};
+  const A = makeDevice(env, {}, { navigator: nav, addEventListener: (t, f) => { (on[t] = on[t] || []).push(f); } });
+  await A.SJ_sync.devLogin();
+  nav.onLine = false;
+  let calls = 0; const f = A.fetch; A.fetch = (...a) => { calls++; return f(...a); };
+  A.localStorage.setItem('memo::x::0', '비행기에서 쓴 메모');
+  assert.deepEqual(JSON.parse(JSON.stringify(await A.SJ_sync.now())), { offline: true });
+  await new Promise(r => setTimeout(r, 30));   // 저장 뒤 예약된 자동 동기화도 요청하지 않음
+  assert.equal(calls, 0);
+  assert.ok(JSON.parse(A.localStorage.getItem('sjSyncDirty')).includes('memo::x::0'), '올릴 것 목록이 남아 있음');
+  assert.equal(A.localStorage.getItem('memo::x::0'), '비행기에서 쓴 메모', '자료는 이 기기에 그대로');
+  nav.onLine = true; on.online.forEach(h => h());
+  await A.SJ_sync.now();
+  const row = await env.DB.prepare('SELECT v FROM user_kv WHERE k = ?').bind('memo::x::0').first();
+  assert.equal(row && row.v, '비행기에서 쓴 메모');
+  assert.ok(!JSON.parse(A.localStorage.getItem('sjSyncDirty')).includes('memo::x::0'), '올리고 나면 목록에서 지움');
+  assert.equal(A.localStorage.getItem('memo::x::0'), '비행기에서 쓴 메모', '올린 뒤에도 이 기기 자료는 남음');
+});
+
+test('자동 동기화: 연결이 끊겨 실패하면 잠시 뒤 스스로 다시 시도한다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const A = makeDevice(env, {});
+  await A.SJ_sync.devLogin();
+  const f = A.fetch; let fail = 1;
+  A.fetch = (...a) => fail-- > 0 ? Promise.reject(new TypeError('Failed to fetch')) : f(...a);
+  A.localStorage.setItem('memo::y::0', '끊겼다 이어짐');
+  const r = await A.SJ_sync.now();
+  assert.ok(r.error, '처음은 실패');
+  for (let i = 0; i < 100; i++) { const row = await env.DB.prepare('SELECT v FROM user_kv WHERE k = ?').bind('memo::y::0').first(); if (row) break; await new Promise(r => setTimeout(r, 10)); }
+  const row = await env.DB.prepare('SELECT v FROM user_kv WHERE k = ?').bind('memo::y::0').first();
+  assert.equal(row && row.v, '끊겼다 이어짐', '다시 시도해서 올라감');
 });
