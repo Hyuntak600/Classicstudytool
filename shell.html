@@ -2744,17 +2744,19 @@ html.sj-booted body::before,html.sj-booted body::after{content:none!important;di
     box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.5), inset 0 -0.5px 0 rgba(0, 0, 0, 0.16), 1px 2px 4px -1px rgba(0, 0, 0, 0.28);
   }
   .mac-tile.ready:hover { filter: brightness(1.07); }
+  /* 명화 조각은 오른쪽 위 모서리에 늘 보인다(운영자 2026-12-21: 아래 금색 띠와 겹치지 않게) */
+  .mac-tile.has-art { position: relative; overflow: hidden; }
   .mac-tile.has-art::before, .mac-tile.has-art::after {
-    content: ''; position: absolute; right: 0; bottom: 0; width: 56%; height: 48%; pointer-events: none;
+    content: ''; position: absolute; right: 0; top: 0; width: 56%; height: 48%; pointer-events: none;
   }
   .mac-tile.has-art::after {
     background: var(--art) center 30% / cover no-repeat;
-    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
     opacity: 0.92; transition: opacity var(--dur-state) var(--ease-mac);
   }
   .mac-tile.has-art::before {
     z-index: 1;
-    background: linear-gradient(to top left, transparent calc(50% - 0.5px), rgba(255, 255, 255, 0.7) 50%, transparent calc(50% + 0.5px));
+    background: linear-gradient(to bottom left, transparent calc(50% - 0.5px), rgba(255, 255, 255, 0.7) 50%, transparent calc(50% + 0.5px));
   }
   .mac-tile.has-art:hover::after { opacity: 1; }
   .mac-tile.has-art { text-shadow: 0 0 6px rgba(0, 0, 0, 0.25); }
