@@ -9097,7 +9097,7 @@ function glossFullText(item) {
 /* ---------- 데이터 백업/복원 ---------- */
 // 단어장/시험 기록/메모/내 번역/글꼴 선택 등 이 앱이 localStorage에 저장하는 모든 값을 JSON 파일로 내보낸다
 // (그림 전시관의 사용자 그림 파일은 IndexedDB에 있어 백업 파일에 들어가지 않는다)
-const BACKUP_NEVER = ['__quota_probe__'];
+const BACKUP_NEVER = ['__quota_probe__', 'sjDev'];   // sjDev: 기기 ID(암기 점수 시도 수를 기기별로 센다) — 다른 기기로 옮기면 안 됨
 function collectBackupData() {
   const data = {};
   for (let i = 0; i < localStorage.length; i++) {
@@ -9107,6 +9107,7 @@ function collectBackupData() {
     data[key] = val;
   }
   if (__ulStr) data[USER_LINES_KEY] = __ulStr;   // 수정본은 IndexedDB에 있어서 따로 넣는다
+  if (window.SJ_score && SJ_score.str()) data.vocabScore = SJ_score.str();   // 암기 점수도 IndexedDB(sj-srs-js)
   return data;
 }
 // 백업 내용을 사람이 읽을 수 있게 요약한다 (가져오기 전 확인창·내보낸 뒤 안내에 쓴다)
@@ -9214,12 +9215,12 @@ function importAllData(file) {
     if (!merge && !confirm('안전 백업 파일(classics-study-before-import-…json)이 내려받기 폴더에 저장됐는지 확인해 주세요.\n저장된 것을 확인했으면 [확인]을 눌러 대체를 진행합니다.')) return;
     try {
       if (merge) {
-        Object.keys(data).forEach(key => { if (SKIP.indexOf(key) < 0 && key !== USER_LINES_KEY) localStorage.setItem(key, mergeStored(localStorage.getItem(key), data[key])); });
+        Object.keys(data).forEach(key => { if (SKIP.indexOf(key) < 0 && key !== USER_LINES_KEY && key !== 'vocabScore' && BACKUP_NEVER.indexOf(key) < 0) localStorage.setItem(key, mergeStored(localStorage.getItem(key), data[key])); });
       } else {
         // API 키는 백업 파일에 없으므로, 전체 대체로 지워지지 않게 현재 값을 다시 넣어 준다
         let myKey = null; try { myKey = JSON.parse(snap.aiGem || '{}').key || null; } catch (e) {}
         localStorage.clear();
-        Object.keys(data).forEach(key => { if (key !== USER_LINES_KEY) localStorage.setItem(key, data[key]); });
+        Object.keys(data).forEach(key => { if (key !== USER_LINES_KEY && key !== 'vocabScore' && BACKUP_NEVER.indexOf(key) < 0) localStorage.setItem(key, data[key]); });
         SKIP.forEach(k => { if (!(k in data) && snap[k] != null) localStorage.setItem(k, snap[k]); });
         if (myKey) { let o = {}; try { o = JSON.parse(localStorage.getItem('aiGem') || '{}') || {}; } catch (e) {} o.key = myKey; localStorage.setItem('aiGem', JSON.stringify(o)); }
         else if (!('aiGem' in data) && snap.aiGem != null) localStorage.setItem('aiGem', snap.aiGem);
@@ -9230,8 +9231,12 @@ function importAllData(file) {
       return;
     }
     const finish = () => { SJ_notify(SJ_f('가져오기가 완료되었습니다 ({0}). 페이지를 새로고침합니다.', sum.text)); setTimeout(() => location.reload(), 1600); };
-    if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => SJ_notify('수정본(IndexedDB)을 가져오지 못했어요: ' + (e && e.message ? e.message : e) + '\n나머지 내용은 가져왔어요.'));
-    else finish();
+    // 암기 점수: 백업에 있으면 합치거나 바꾸고, 점수 없는 예전 백업으로 전체를 바꿨으면 비워서 다시 열 때 예전 자료에서 새로 옮긴다
+    const scP = !window.SJ_score ? Promise.resolve() : typeof data.vocabScore === 'string' ? SJ_score.importStr(data.vocabScore, merge) : merge ? Promise.resolve() : SJ_score.reset();
+    scP.catch(e => console.warn('[srs] 백업 점수 가져오기 실패', e)).then(() => {
+      if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => SJ_notify('수정본(IndexedDB)을 가져오지 못했어요: ' + (e && e.message ? e.message : e) + '\n나머지 내용은 가져왔어요.'));
+      else finish();
+    });
   };
   reader.onerror = () => SJ_notify('파일을 읽지 못했어요.');
   reader.readAsText(file);
@@ -10144,7 +10149,7 @@ const LS_LIMIT_GUESS = 5 * 1024 * 1024;
 const LS_CAT_LABEL = { vocab: '단어장', quiz: '시험·암기 기록', memo: '메모', bookmark: '북마크', mytrans: '내 번역', edits: '내 수정분 (정보 추가)', backup: '수정분 백업', other: '그 밖 (설정·읽던 위치 등)' };
 function lsCategory(k) {
   if (k === 'vocabData') return 'vocab';
-  if (k === 'vocabQuizSessions' || k === 'vocabSrs' || k === 'vocabMemorized' || k === 'vocabLog') return 'quiz';
+  if (k === 'vocabQuizSessions' || k === 'vocabSrs' || k === 'vocabMemorized' || k === 'vocabLog' || k === 'vocabScore') return 'quiz';
   if (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0 || k.indexOf('memof::') === 0 || k.indexOf('scan::') === 0) return 'memo';
   if (k.indexOf('mytrans::') === 0) return 'mytrans';
   if (k === BM_KEY) return 'bookmark';
@@ -19729,6 +19734,8 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     r.skip = skip; r.v = v; r.dir = s.direction;
     var c = window.rateSrsQ(s.workKey, s.book, item, s.direction, skip ? 0 : r.s === 1 ? 5 : r.s ? 3 : 1);
     r.iv = r.s ? c.iv : 0;
+    var sc = window.SJ_score && SJ_score.record(s.workKey, s.book, item, skip ? 0 : r.s, s.direction);   // 암기 점수(sj-srs-js). 다음 복습 날도 점수로
+    if (sc && r.s) r.iv = Math.max(1, sc.days || 1);
     if (r.s === 1) s.known++; else if (r.s) s.part = (s.part || 0) + 1; else {
       s.missed++; var k = vocabMemKey(item); if (!s.retry[k]) { s.retry[k] = 1; s.list.push(item); }
       if (typeof window.SJ_noteWrong === 'function') window.SJ_noteWrong(s, item, r);
@@ -19999,6 +20006,8 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     var w = q.word, sd = srsDir(q.direction);
     if (sd) { var c = window.rateSrsQ(Q.workKey, Q.book, w, sd, r.skip ? 0 : r.s === 1 ? 5 : r.s ? 3 : 1); r.iv = r.s ? c.iv : 0; }
     else logStudy(r.s === 1);
+    var sc = window.SJ_score && SJ_score.record(Q.workKey, Q.book, w, r.skip ? 0 : r.s, q.direction);   // 암기 점수: 문법 분석·주요형까지 모든 유형(유형별 가중치)
+    if (sc && r.s && sd) r.iv = Math.max(1, sc.days || 1);
     return {
       ref: w.ref, wIdx: w.wIdx, g: w.g, gloss_kr: w.gloss_kr, gloss_en: w.gloss_en, parse: w.parse, principalParts: w.principalParts,
       direction: q.direction, correct: r.s === 1, score: r.s, why: r.why || '', userAnswer: r.v
@@ -20024,6 +20033,8 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     if (r.s) Q.partCount--; Q.correctCount++;
     r.s = 1; r.why = ''; r.mine = 1;
     var sd = srsDir(q.direction); if (sd) { var c = window.rateSrsQ(Q.workKey, Q.book, q.word, sd, 4); r.iv = c.iv; }
+    var sc = window.SJ_score && SJ_score.amend(Q.workKey, Q.book, q.word, 1, q.direction);   // 방금 기록을 맞음으로 바꿈(두 번 세지 않음)
+    if (sc && sd) r.iv = Math.max(1, sc.days || 1);
     res.correct = true; res.score = 1; res.why = ''; res.byUser = true;
     show(r, q, Q);
   }
@@ -20342,6 +20353,8 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 //   (예전 형식 vocabData␟작품␟권 = 권 배열 통째도 읽는다. 새로 올릴 때 예전 행은 지워진다)
 //   vocabMemorized␟작품␟권␟ref::wIdx → {g2k, k2g} (또는 예전 true)
 //   vocabSrs␟작품␟권␟ref::wIdx       → {g2k:{b,m,due,t}, k2g:…}
+//   vocabScore␟작품␟권␟ref::wIdx     → 암기 점수 [p, s, 분, k, m, 기기, 시도, 맞힘, …] (IndexedDB classicsUserData/kv 'vocabScore', srs/model.js).
+//                                       받을 때 덮어쓰지 않고 합친다(SJ_score.mergeRows). 지우는 행은 보내지 않는다
 //   vocabLog␟YYYY-MM-DD              → [학습 수, 정답 수]
 //   bookmarks␟칸::ref                 → {t}
 //   userLines␟데이터변수␟ref           → 행 객체 (IndexedDB classicsUserData/kv 'userLines')
@@ -20349,7 +20362,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 const SEP = '\u001f';
 const PREFIX_KEYS = ['memo::', 'memoc::', 'memof::', 'scan::', 'mytrans::'];
 const BOOK_ARRAY_KEYS = ['vocabData', 'vocabQuizSessions'];
-const BOOK_MAP_KEYS = ['vocabMemorized', 'vocabSrs'];
+const BOOK_MAP_KEYS = ['vocabMemorized', 'vocabSrs', 'vocabScore'];
 const FLAT_MAP_KEYS = ['vocabLog', 'bookmarks'];
 const USER_LINES_KEY = 'userLines';
 const MAX_KEY = 512;
@@ -20510,7 +20523,13 @@ function joinStorage(rows) {
   function ulString() { try { return typeof __ulStr === 'string' ? __ulStr : null; } catch (e) { return null; } }
   function ulReady() { try { return __ulReady === true || __ulLS === true; } catch (e) { return true; } }
   function ulVer() { try { return typeof __ulVer === 'number' ? __ulVer : 0; } catch (e) { return 0; } }
-  function currentValue(key) { return key === USER_LINES_KEY ? ulString() : LS.getItem(key); }
+  // 암기 점수(sj-srs-js, IndexedDB): 수정본처럼 메모리의 글을 쓴다. 받을 때는 덮어쓰지 않고 합친다
+  var SCORE_KEY = 'vocabScore', lastScVer = -1;
+  function scApi() { return window.SJ_score || null; }
+  function scString() { var a = scApi(); return a && a.ready() ? a.str() : null; }
+  function scReady() { var a = scApi(); return !!(a && a.ready()); }   // 점수 블록(sj-srs-js)은 이 블록 뒤에 있다 — 생기고 다 읽을 때까지 기다림
+  function scVer() { var a = scApi(); return a ? a.ver() : 0; }
+  function currentValue(key) { return key === USER_LINES_KEY ? ulString() : key === SCORE_KEY ? scString() : LS.getItem(key); }
   function underKey(k, key) { return k === key || k.indexOf(key + SEP) === 0; }
 
   function api(method, path, body) {
@@ -20527,7 +20546,7 @@ function joinStorage(rows) {
         var groups = {}, applied = 0;
         (j.items || []).forEach(function (it) {
           var head = it.k.indexOf(SEP) < 0 ? it.k : it.k.split(SEP)[0];
-          if (dirty[head] && localRowHash(head, it.k) !== shadow[it.k]) return;   // 이 기기 값이 이긴다(나중에 올림)
+          if (head !== SCORE_KEY && dirty[head] && localRowHash(head, it.k) !== shadow[it.k]) return;   // 이 기기 값이 이긴다(나중에 올림). 점수는 늘 합침
           (groups[head] = groups[head] || []).push(it);
         });
         Object.keys(groups).forEach(function (head) { applied += applyRows(head, groups[head]); });
@@ -20547,6 +20566,13 @@ function joinStorage(rows) {
     return undefined;
   }
   function applyRows(head, items) {
+    if (head === SCORE_KEY) {   // 시도·맞힌 수는 기기별로 합치고 나머지는 최근 복습 쪽. 합친 값이 받은 값과 다르면 다음 올리기에 올라간다
+      var sa = scApi();
+      if (!sa || !sa.ready()) { var box = window.__sjScoreInbox = window.__sjScoreInbox || []; box.push.apply(box, items); return items.length; }   // 준비되면 sj-srs-js 가 합친다. shadow 는 안 바꿔 다음에 다시 맞춘다
+      sa.mergeRows(items);
+      items.forEach(function (it) { if (it.deleted) delete shadow[it.k]; else shadow[it.k] = hash(it.v); });
+      return items.length;
+    }
     if (head === items[0].k && items.length === 1 && head.indexOf(SEP) < 0 && PREFIX_KEYS.some(function (p) { return head.indexOf(p) === 0; })) {
       var it = items[0];
       if (it.deleted) { rawRemove.call(LS, head); delete shadow[head]; } else { rawSet.call(LS, head, it.v); shadow[head] = hash(it.v); }
@@ -20568,7 +20594,8 @@ function joinStorage(rows) {
   // 올리기: 바뀐 저장 키를 행으로 나눠, 서버와 맞춘 값(shadow)과 다른 행·없어진 행만 보낸다.
   function changedRows() {
     if (ulVer() !== lastUlVer && ulString() != null) dirty[USER_LINES_KEY] = 1;
-    var keys = Object.keys(dirty).filter(function (k) { return !(k === USER_LINES_KEY && (!ulReady() || ulString() == null)); }), out = [];
+    if (scVer() !== lastScVer && scString() != null) dirty[SCORE_KEY] = 1;
+    var keys = Object.keys(dirty).filter(function (k) { return !(k === USER_LINES_KEY && (!ulReady() || ulString() == null)) && !(k === SCORE_KEY && scString() == null); }), out = [];
     keys.forEach(function (key) {
       if (key === USER_LINES_KEY && (!ulReady() || ulString() == null)) return;   // 수정본을 아직 못 읽었으면 지운 것으로 착각하지 않게 건너뜀
       var cur = currentValue(key), seen = {};
@@ -20579,7 +20606,7 @@ function joinStorage(rows) {
       }
       var d = {}; d[key] = cur; var res = splitStorage(d);
       res.rows.forEach(function (r) { seen[r.k] = 1; if (shadow[r.k] !== hash(r.v)) out.push(r); });
-      if (!res.skipped.length) Object.keys(shadow).forEach(function (k) { if (underKey(k, key) && k !== key && !seen[k]) out.push({ k: k, deleted: true }); });
+      if (!res.skipped.length && key !== SCORE_KEY) Object.keys(shadow).forEach(function (k) { if (underKey(k, key) && k !== key && !seen[k]) out.push({ k: k, deleted: true }); });
     });
     return { keys: keys, rows: out };
   }
@@ -20590,7 +20617,7 @@ function joinStorage(rows) {
       var rows = c.rows.filter(function (r) { if (!r.deleted && r.v && r.v.length > MAX_VALUE) { tooBig++; console.warn('[sync] 너무 커서 건너뜀', r.k); return false; } return true; });
       function next() {
         if (i >= rows.length) {
-          c.keys.forEach(function (k) { delete dirty[k]; }); saveDirty(); lastUlVer = ulVer(); saveShadow();
+          c.keys.forEach(function (k) { delete dirty[k]; }); saveDirty(); lastUlVer = ulVer(); lastScVer = scVer(); saveShadow();
           return { pushed: rows.length, skipped: tooBig };
         }
         var start = i, chunk = [], bytes = 0;
@@ -20624,7 +20651,9 @@ function joinStorage(rows) {
   function sync() {
     if (!on()) return Promise.resolve({ off: true });
     if (busy) return busy;
-    if (!ulReady() && waits++ < 20) return new Promise(function (res) { setTimeout(function () { res(sync()); }, 1000); });   // 수정본(IndexedDB)을 다 읽은 뒤에 시작
+    if ((!ulReady() || !scReady()) && waits++ < 20) return new Promise(function (res) { setTimeout(function () { res(sync()); }, 1000); });   // 수정본·암기 점수(IndexedDB)를 다 읽은 뒤에 시작
+    // 암기 점수가 생긴 뒤 처음 한 번: 처음부터 다시 받는다(옛 버전 앱이 점수 행을 받기만 하고 버렸을 수 있어서). 받은 행은 합치므로 여러 번 받아도 같다
+    if (LS.getItem('sjScoreResync') !== '1') { var st0 = state(); if (st0.cursor) { st0.cursor = 0; saveState(st0); } rawSet.call(LS, 'sjScoreResync', '1'); }
     gotN = 0;
     busy = pull().then(function (j) { if (j && j.__status && j.__status !== 200) return { error: j.__status }; return push(); }).catch(function (e) { console.warn('[sync] 실패(다음에 다시 시도)', e); return { error: String(e) }; })
       .then(function (r) {
@@ -20638,7 +20667,7 @@ function joinStorage(rows) {
   // 처음 켤 때: 모든 동기화 대상 키를 바뀐 것으로 표시(서버와 맞춘 기록이 없으므로 전부 보내 보고, 같은 값은 건너뜀)
   function markAll() {
     for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && isSyncedStorageKey(k)) dirty[k] = 1; }
-    dirty[USER_LINES_KEY] = 1; saveDirty();
+    dirty[USER_LINES_KEY] = 1; dirty[SCORE_KEY] = 1; saveDirty();
   }
   window.SJ_sync = {
     status: function () { return { on: on(), state: state(), dirty: Object.keys(dirty), stopped: stopped }; },
@@ -22593,6 +22622,556 @@ window.SJ_workInline = function (wk) {
     if (typeof window.openVocabPractice === 'function') openVocabPractice(wk, true);
   }, 0);
 };
+</script>
+<script id="sj-srs-js">
+/* ===== 단어장 암기 점수(운영자 2026-12-21) — 설명·조정법·합칠 때 볼 점: docs/srs.md =====
+   계산은 srs/config.js·srs/model.js 를 아래 표시 사이에 그대로 복사한 것(scripts/srs_inline.mjs). 여기서 고치지 말 것.
+   저장: IndexedDB classicsUserData/kv — 'vocabScore'(점수, 짧은 배열), 'vocabScoreLog'(복습 결과, 이 기기만), 'vocabScoreMeta'(옮기기 표시).
+   수정 행(userLines)처럼 전체를 메모리에 들고 있다가 잠깐 모아 쓴다. IndexedDB 를 못 쓰면 localStorage 'sjScoreLS'.
+   동기화(Pro): sj-sync-js 가 'vocabScore' 를 행(vocabScore␟작품␟권␟ref::wIdx)으로 올리고, 받을 때는 덮어쓰지 않고 SJ_score.mergeRows 로 합친다.
+   예전 자료(vocabSrs·vocabMemorized·시험 기록)는 처음 한 번 옮기고, 예전 기록도 그대로 계속 쓴다(옛 버전 앱과 섞여도 깨지지 않게). */
+(function () {
+/* SRS-MODEL-START (scripts/srs_inline.mjs 가 srs/config.js·srs/model.js 에서 복사) */
+// 단어장 암기 점수 설정 — 값을 조정할 때는 이 파일만 고친다.
+// 고친 뒤: node scripts/srs_inline.mjs (shell.html 에 복사)  →  npm test
+// 실제 사용 기록으로 조정하는 법은 docs/srs.md '조정하기' 참고.
+const SRS_CONFIG = {
+  // 점수(0~100)
+  startScore: 10,          // 새 단어의 시작 점수
+  masteredAt: 90,          // 맞힌 직후 점수가 이 값 이상이면 '외움'
+  bands: [30, 60, 90],     // 0~30 새로 익히기 · 30~60 다시 보기 · 60~90 굳히기 · 90 이상 외움
+
+  // 복습
+  reviewLine: 70,          // 지금 점수가 이 아래로 내려가면 '오늘 복습'
+  masteredReviewLine: 70,  // 외운 단어는 이 아래로 내려갈 때만 복습에 나온다
+  minGapHours: 8,          // 마지막 복습 뒤 이만큼은 다시 내지 않는다(같은 자리 되풀이 방지)
+
+  // 감소: 지금 점수 = 최고점 × decayBase^(지난 날 / 안정도). 안정도(일) = 점수가 최고점의 90% 로 떨어지는 날 수
+  decayBase: 0.9,
+  startStability: 1,       // 새 단어의 안정도(일)
+  minStability: 0.25,
+  maxStability: 365,
+
+  // 맞힘: 최고점이 100 쪽으로 gain×가중치×간격만큼 다가가고, 안정도는 ×(1 + growth×가중치×간격)
+  gain: 0.35,
+  growth: 1.2,
+  partialGain: 0.12,       // 거의 맞음
+  partialGrowth: 0.3,
+  // 간격 = 지난 날 / 안정도 를 이 범위로 자른 값. 같은 자리에서 몰아서 맞히면 덜 오른다
+  spacingMin: 0.15,
+  spacingMax: 1.5,
+  gainSpacingFloor: 0.7,   // 복습할 차례에 맞히면 점수 상승을 이 아래로 깎지 않는다
+  crammingGain: 0.3,       // 마지막 복습에서 minGapHours 안에 다시 맞히면(몰아서 연습) 점수 상승 배율
+
+  // 외운 단어를 연속으로 맞히면 안정도 배율에 streakBonus × min(연속 정답 수, streakCap) 을 더한다
+  streakBonus: 0.3,
+  streakCap: 5,
+
+  // 틀림
+  wrongScoreMul: 0.5,           // 최고점 ×
+  wrongStabilityMul: 0.5,       // 안정도 ×
+  wrongMaxStability: 4,         // 틀리면 안정도를 이 날 수 이하로(다시 자주 복습)
+  masteredLapseScore: 55,       // 외운 단어를 틀리면 최고점을 이 값 이하로
+  masteredLapseStabilityMul: 0.3,
+  masteredLapseMaxStability: 3, // 외운 단어를 틀리면 안정도를 이 날 수 이하로
+
+  // 시험 유형별 가중치: 뜻 고르기 < 원어 쓰기·빈칸 < 문법 분석·주요형
+  typeWeight: { choose: 0.6, self: 0.8, meaning: 1.0, write: 1.2, cloze: 1.2, parse: 1.5, pparts: 1.5 },
+
+  // 자주 틀린 단어: 시도 minAttempts 번 이상이고 정답률이 maxAccuracy 미만
+  oftenMissed: { minAttempts: 3, maxAccuracy: 0.6 },
+
+  // 복습 결과 기록(조정용). 이 기기에만 둔다
+  log: { maxEntries: 5000, maxDays: 180 },
+
+  // 예전 칸(0~5칸, 1·3·7·14·30일) → 최고점
+  legacyBoxScore: [10, 40, 55, 70, 80, 88],
+  legacyMasteredScore: 92,
+  legacyMasteredStability: 30,
+};
+
+// 단어장 암기 점수 모델 — 화면·저장소와 상관없는 순수 계산만 둔다(브라우저·node 양쪽에서 같은 코드).
+// shell.html 에는 scripts/srs_inline.mjs 가 이 파일과 config.js 를 그대로 복사한다(빌드 단계가 없어서).
+//
+// 단어 하나의 상태 st = { p, s, t, k, m, a }
+//   p  최고점(0~100): 마지막 복습 직후의 점수
+//   s  안정도(일): 점수가 p 의 90% 로 떨어지는 데 걸리는 날 수. 복습을 거듭할수록 커진다
+//   t  마지막 복습 시각(ms). 아직 복습 안 했으면 단어를 담은 시각
+//   k  연속 정답 수
+//   m  외움(1) 여부. 맞혀서 p 가 masteredAt 이상이 되면 1, 틀리면 0
+//   a  기기별 { 기기ID: [시도 수, 맞힌 수] } — 두 기기 기록을 중복 없이 합치려고 기기마다 따로 센다
+//
+// 지금 점수 = p × decayBase^(지난 날 / s)   (지수형 망각 곡선)
+
+
+const SRS_EPOCH = Date.UTC(2020, 0, 1);
+const SRS_DAY = 86400000;
+const SRS_BANDS = ['learn', 'again', 'firm', 'mastered'];   // 새로 익히기 · 다시 보기 · 굳히기 · 외움
+const SRS_TYPES = ['choose', 'self', 'meaning', 'write', 'cloze', 'parse', 'pparts'];
+const SRS_MIG_DEV = 'm0';   // 예전 자료에서 옮긴 시도 수. 모든 기기에서 같은 이름이라 합쳐도 두 번 세지 않는다
+
+function srsClamp(x, lo, hi) { return x < lo ? lo : x > hi ? hi : x; }
+function srsR1(x) { return Math.round(x * 10) / 10; }
+function srsR2(x) { return Math.round(x * 100) / 100; }
+
+function srsNew(t, cfg = SRS_CONFIG) {
+  return { p: cfg.startScore, s: cfg.startStability, t: t || 0, k: 0, m: 0, a: {} };
+}
+
+function srsTotals(st) {
+  let n = 0, c = 0;
+  if (st && st.a) for (const d of Object.keys(st.a)) { const v = st.a[d]; n += v[0] || 0; c += v[1] || 0; }
+  return { n, c };
+}
+
+// 지금 점수(0~100, 소수). 상태가 없으면 새 단어 점수
+function srsScore(st, now, cfg = SRS_CONFIG) {
+  if (!st) return cfg.startScore;
+  const days = Math.max(0, (now - (st.t || now)) / SRS_DAY);
+  return st.p * Math.pow(cfg.decayBase, days / Math.max(cfg.minStability, st.s));
+}
+
+function srsBand(score, mastered, cfg = SRS_CONFIG) {
+  if (mastered || score >= cfg.masteredAt) return 3;
+  const b = cfg.bands;
+  return score < b[0] ? 0 : score < b[1] ? 1 : 2;
+}
+
+// 복습할 차례인가: 한 번이라도 복습했고, 마지막 복습에서 minGapHours 가 지났고, 점수가 선 아래
+function srsIsDue(st, now, cfg = SRS_CONFIG) {
+  if (!st || (!srsTotals(st).n && !st.m)) return false;   // 한 번도 복습 안 한 새 단어는 '새 단어'로 따로 낸다
+  if (now - st.t < cfg.minGapHours * 3600000) return false;
+  return srsScore(st, now, cfg) < (st.m ? cfg.masteredReviewLine : cfg.reviewLine);
+}
+
+// 복습 한 번. grade: 1 맞음 · 0.5 거의 맞음 · 0 틀림. type: SRS_TYPES 중 하나. dev: 이 기기 ID
+// 돌려주는 값 { st: 새 상태, prev: 복습 직전 점수 }
+function srsReview(st0, grade, type, now, dev, cfg = SRS_CONFIG) {
+  const st = st0 ? { ...st0, a: { ...st0.a } } : srsNew(now, cfg);
+  const prev = srsScore(st0 || null, now, cfg);
+  const w = cfg.typeWeight[type] != null ? cfg.typeWeight[type] : 1;
+  const days = Math.max(0, (now - (st.t || now)) / SRS_DAY);
+  const sp = srsClamp(days / Math.max(cfg.minStability, st.s), cfg.spacingMin, cfg.spacingMax);
+  const cram = st0 && st0.t && now - st0.t < cfg.minGapHours * 3600000 && srsTotals(st0).n > 0;
+  const gsp = cram ? cfg.crammingGain : Math.max(cfg.gainSpacingFloor, Math.min(1, sp));
+  const cnt = st.a[dev] || [0, 0];
+  st.a[dev] = [cnt[0] + 1, cnt[1] + (grade >= 1 ? 1 : 0)];
+  if (grade >= 1) {
+    const wasM = !!st.m;
+    st.k = (st.k || 0) + 1;
+    st.p = Math.min(100, st.p + (100 - st.p) * Math.min(1, cfg.gain * w * gsp));
+    const bonus = wasM ? cfg.streakBonus * Math.min(st.k, cfg.streakCap) : 0;
+    st.s = st.s * (1 + cfg.growth * w * sp + bonus);
+  } else if (grade > 0) {
+    st.p = Math.min(100, st.p + (100 - st.p) * Math.min(1, cfg.partialGain * w * gsp));
+    st.s = st.s * (1 + cfg.partialGrowth * w * sp);
+  } else {
+    st.k = 0;
+    if (st.m) { st.p = Math.min(st.p * cfg.wrongScoreMul, cfg.masteredLapseScore); st.s = Math.min(st.s * cfg.masteredLapseStabilityMul, cfg.masteredLapseMaxStability); st.m = 0; }
+    else { st.p = st.p * cfg.wrongScoreMul; st.s = Math.min(st.s * cfg.wrongStabilityMul, cfg.wrongMaxStability); }
+  }
+  if (grade > 0 && st.p >= cfg.masteredAt) st.m = 1;
+  st.p = srsR1(st.p);
+  st.s = srsR2(srsClamp(st.s, cfg.minStability, cfg.maxStability));
+  st.t = now;
+  return { st, prev };
+}
+
+// 복습할 차례까지 남은 날(올림). 새 단어는 null
+function srsDaysUntilDue(st, now, cfg = SRS_CONFIG) {
+  if (!st || (!srsTotals(st).n && !st.m)) return null;
+  const line = st.m ? cfg.masteredReviewLine : cfg.reviewLine, el = (now - st.t) / SRS_DAY, gap = cfg.minGapHours / 24 - el;
+  const d = st.p > line ? Math.max(cfg.minStability, st.s) * Math.log(line / st.p) / Math.log(cfg.decayBase) - el : 0;
+  return Math.max(0, Math.ceil(Math.max(d, gap)));
+}
+
+// 단어 하나의 화면용 숫자
+function srsStats(st, now, cfg = SRS_CONFIG) {
+  const score = srsScore(st, now, cfg), { n, c } = srsTotals(st), m = !!(st && st.m);
+  return {
+    score: Math.round(score), band: SRS_BANDS[srsBand(score, m, cfg)], mastered: m || score >= cfg.masteredAt,
+    due: srsIsDue(st, now, cfg), fresh: !n && !m, attempts: n, correct: c, accuracy: n ? c / n : null,
+    streak: (st && st.k) || 0, stability: st ? st.s : cfg.startStability, last: st ? st.t : 0
+  };
+}
+
+// 여러 단어 요약: 평균 점수, 점수대별 개수(learn·again·firm·mastered), 복습할 수. states 의 null 은 새 단어
+function srsSummarize(states, now, cfg = SRS_CONFIG) {
+  const bands = [0, 0, 0, 0];
+  let sum = 0, due = 0;
+  for (const st of states) {
+    const sc = srsScore(st, now, cfg);
+    sum += sc; bands[srsBand(sc, !!(st && st.m), cfg)]++;
+    if (srsIsDue(st, now, cfg)) due++;
+  }
+  const n = states.length;
+  return { n, avg: n ? Math.round(sum / n) : 0, bands: { learn: bands[0], again: bands[1], firm: bands[2], mastered: bands[3] }, due };
+}
+
+// 오늘 복습 순서: 복습할 차례인 것만, 점수 낮은 것 → 정답률 낮은 것 먼저. entries = [{ st, … }]
+function srsReviewOrder(entries, now, cfg = SRS_CONFIG) {
+  return entries.filter(e => srsIsDue(e.st, now, cfg)).map(e => {
+    const { n, c } = srsTotals(e.st);
+    return { e, sc: srsScore(e.st, now, cfg), acc: n ? c / n : 1 };
+  }).sort((x, y) => x.sc - y.sc || x.acc - y.acc).map(x => x.e);
+}
+
+// 자주 틀린 단어: 시도 minAttempts 번 이상, 정답률 maxAccuracy 미만. 정답률 낮은 것 → 시도 많은 것 먼저
+function srsOftenMissed(entries, cfg = SRS_CONFIG) {
+  const o = cfg.oftenMissed;
+  return entries.map(e => ({ e, t: srsTotals(e.st) })).filter(x => x.t.n >= o.minAttempts && x.t.c / x.t.n < o.maxAccuracy)
+    .sort((x, y) => x.t.c / x.t.n - y.t.c / y.t.n || y.t.n - x.t.n).map(x => Object.assign(x.e, { miss: x.t.n - x.t.c, attempts: x.t.n }));
+}
+
+// 두 기기 기록 합치기: 시도·맞힌 수는 기기별 큰 값(같은 기기 기록은 늘기만 하므로 중복 없음),
+// 점수·안정도·마지막 복습·연속 정답·외움은 마지막 복습이 더 최근인 쪽
+function srsMerge(a, b) {
+  if (!a) return b ? { ...b, a: { ...b.a } } : null;
+  if (!b) return { ...a, a: { ...a.a } };
+  const ta = srsTotals(a).n, tb = srsTotals(b).n;
+  const win = b.t !== a.t ? (b.t > a.t ? b : a) : tb !== ta ? (tb > ta ? b : a) : b.p !== a.p ? (b.p > a.p ? b : a) : (b.s > a.s ? b : a);
+  const out = { ...win, a: {} };
+  for (const d of new Set([...Object.keys(a.a || {}), ...Object.keys(b.a || {})])) {
+    const x = (a.a && a.a[d]) || [0, 0], y = (b.a && b.a[d]) || [0, 0];
+    out.a[d] = [Math.max(x[0], y[0]), Math.max(x[1], y[1])];
+  }
+  return out;
+}
+
+// 저장 형식(짧게, 숫자만): [p, s, 분, k, m, 기기1, 시도1, 맞힘1, 기기2, …]  — 분 = 2020-01-01 UTC 부터 지난 분
+function srsEncode(st) {
+  const r = [srsR1(st.p), srsR2(st.s), Math.round((st.t - SRS_EPOCH) / 60000), st.k | 0, st.m ? 1 : 0];
+  for (const d of Object.keys(st.a || {}).sort()) r.push(d, st.a[d][0] | 0, st.a[d][1] | 0);
+  return r;
+}
+function srsDecode(r) {
+  if (!Array.isArray(r) || r.length < 5 || (r.length - 5) % 3) return null;
+  for (let i = 0; i < 5; i++) if (typeof r[i] !== 'number' || !isFinite(r[i])) return null;
+  const st = { p: srsClamp(r[0], 0, 100), s: Math.max(0, r[1]), t: SRS_EPOCH + r[2] * 60000, k: r[3] | 0, m: r[4] ? 1 : 0, a: {} };
+  for (let i = 5; i < r.length; i += 3) {
+    if (typeof r[i] !== 'string' || typeof r[i + 1] !== 'number' || typeof r[i + 2] !== 'number') return null;
+    st.a[r[i]] = [Math.max(0, r[i + 1] | 0), Math.max(0, r[i + 2] | 0)];
+  }
+  return st;
+}
+
+// 예전 자료 → 새 상태. srs = vocabSrs 의 {g2k, k2g}, mem = '외움' 표시, quiz = 시험 기록의 {n, c}, savedAt = 담은 시각
+// 옮길 것이 없으면 null (새 단어 그대로)
+function srsFromLegacy(o, cfg = SRS_CONFIG) {
+  const dirs = [o.srs && o.srs.g2k, o.srs && o.srs.k2g].filter(e => e && typeof e === 'object');
+  const quiz = o.quiz && o.quiz.n ? o.quiz : null;
+  if (!dirs.length && !o.mem && !quiz) return null;
+  let box = 0, iv = 0, t = 0, n = 0, c = 0;
+  for (const e of dirs) {
+    const ok = Math.max(0, +(e.n != null ? e.n : e.b) || 0), miss = Math.max(0, +e.m || 0);
+    box = Math.max(box, +e.b || 0); iv = Math.max(iv, +e.iv || 0); t = Math.max(t, +e.t || 0);
+    n += ok + miss; c += ok;
+  }
+  if (quiz) { n = Math.max(n, quiz.n | 0); c = Math.max(c, quiz.c | 0); }
+  c = Math.min(c, n);
+  const L = cfg.legacyBoxScore;
+  const st = { p: L[srsClamp(Math.round(box), 0, L.length - 1)], s: Math.max(cfg.startStability, iv), t: t || o.savedAt || o.now, k: 0, m: 0, a: n ? { [SRS_MIG_DEV]: [n, c] } : {} };
+  const g = o.srs && o.srs.g2k;
+  if (g && g.n) st.k = g.n | 0;
+  if (o.mem) { st.p = Math.max(st.p, cfg.legacyMasteredScore); st.s = Math.max(st.s, cfg.legacyMasteredStability); st.m = 1; }
+  st.s = srsR2(srsClamp(st.s, cfg.minStability, cfg.maxStability));
+  return st;
+}
+
+// 복습 결과 기록(조정용): [분, 단어 키, 결과(0 틀림·1 거의·2 맞음), 직전 점수, 유형 번호]
+// 오래된 것(maxDays)과 넘치는 것(maxEntries)을 앞에서부터 지운다
+function srsLogAdd(log, key, grade, prev, type, now, cfg = SRS_CONFIG) {
+  const out = Array.isArray(log) ? log.slice() : [];
+  out.push([Math.round((now - SRS_EPOCH) / 60000), key, grade >= 1 ? 2 : grade > 0 ? 1 : 0, Math.round(prev), Math.max(0, SRS_TYPES.indexOf(type))]);
+  return srsLogPrune(out, now, cfg);
+}
+function srsLogPrune(log, now, cfg = SRS_CONFIG) {
+  const min = Math.round((now - cfg.log.maxDays * SRS_DAY - SRS_EPOCH) / 60000);
+  let i = 0;
+  while (i < log.length && !(Array.isArray(log[i]) && log[i][0] >= min)) i++;
+  const keep = log.slice(i);
+  return keep.length > cfg.log.maxEntries ? keep.slice(keep.length - cfg.log.maxEntries) : keep;
+}
+/* SRS-MODEL-END */
+
+  var SKEY = 'vocabScore', LKEY = 'vocabScoreLog', MKEY = 'vocabScoreMeta', LSK = 'sjScoreLS', DEVK = 'sjDev', SEP = '\u001f';
+  var CFG = SRS_CONFIG, D = {}, ver = 0, ready = false, lsMode = false, waiters = [], logA = [];
+  var T = 0, busy = Promise.resolve(), dirtyS = false, dirtyL = false, strC = null, strV = -1, last = {}, devId = null;
+  function now() { return Date.now(); }
+  // 이 기기 ID(시도·맞힌 수를 기기마다 따로 세려고). 동기화·백업에 넣지 않는다
+  function dev() {
+    if (devId) return devId;
+    try { devId = localStorage.getItem(DEVK); } catch (e) {}
+    if (!devId || !/^d[a-z0-9]{4,12}$/.test(devId)) { devId = 'd' + Math.random().toString(36).slice(2, 9); try { localStorage.setItem(DEVK, devId); } catch (e) {} }
+    return devId;
+  }
+  function db() { return new Promise(function (res, rej) { if (!window.indexedDB) { rej(new Error('no idb')); return; } var q = indexedDB.open('classicsUserData', 1); q.onupgradeneeded = function () { q.result.createObjectStore('kv'); }; q.onsuccess = function () { res(q.result); }; q.onerror = function () { rej(q.error); }; }); }
+  function idbGet(keys) { return db().then(function (d) { return new Promise(function (res, rej) { var t = d.transaction('kv'), os = t.objectStore('kv'), out = {}; keys.forEach(function (k) { var q = os.get(k); q.onsuccess = function () { out[k] = q.result; }; }); t.oncomplete = function () { d.close(); res(out); }; t.onerror = t.onabort = function () { d.close(); rej(t.error); }; }); }); }
+  function idbPut(o) { return db().then(function (d) { return new Promise(function (res, rej) { var t = d.transaction('kv', 'readwrite'), os = t.objectStore('kv'); Object.keys(o).forEach(function (k) { if (o[k] === undefined) os.delete(k); else os.put(o[k], k); }); t.oncomplete = function () { d.close(); res(); }; t.onerror = t.onabort = function () { d.close(); rej(t.error); }; }); }); }
+
+  function okKey(x) { return typeof x === 'string' && x !== '' && x.indexOf(SEP) < 0; }
+  function canon(st) { return srsDecode(srsEncode(st)); }   // 저장 형식과 똑같은 값으로(분 단위 시각) — 기기끼리 비교할 때 어긋나지 않게
+  function getSt(wk, b, ik) { var w = D[wk], x = w && w[b]; return (x && x[ik]) || null; }
+  function setSt(wk, b, ik, st) { var w = D[wk] || (D[wk] = {}), x = w[b] || (w[b] = {}); x[ik] = st; }
+  function ikOf(it) { return typeof it === 'string' ? it : vocabMemKey(it); }
+  function str() {
+    if (strV === ver && strC != null) return strC;
+    var o = {};
+    Object.keys(D).forEach(function (wk) {
+      var ob = {};
+      Object.keys(D[wk]).forEach(function (b) { var oi = {}, io = D[wk][b]; Object.keys(io).forEach(function (ik) { oi[ik] = srsEncode(io[ik]); }); if (Object.keys(oi).length) ob[b] = oi; });
+      if (Object.keys(ob).length) o[wk] = ob;
+    });
+    strC = JSON.stringify(o); strV = ver; return strC;
+  }
+  function parse(s) {
+    var o, out = {}; try { o = typeof s === 'string' ? JSON.parse(s || '{}') : s; } catch (e) { return out; }
+    if (!o || typeof o !== 'object' || Array.isArray(o)) return out;
+    Object.keys(o).forEach(function (wk) {
+      var bo = o[wk]; if (!okKey(wk) || !bo || typeof bo !== 'object' || Array.isArray(bo)) return;
+      Object.keys(bo).forEach(function (b) {
+        var io = bo[b]; if (!okKey(b) || !io || typeof io !== 'object' || Array.isArray(io)) return;
+        Object.keys(io).forEach(function (ik) { var st = okKey(ik) && srsDecode(io[ik]); if (st) { var w = out[wk] || (out[wk] = {}); (w[b] || (w[b] = {}))[ik] = st; } });
+      });
+    });
+    return out;
+  }
+
+  function changed() { ver++; dirtyS = true; schedule(); }
+  function schedule() { clearTimeout(T); T = setTimeout(flush, 400); }
+  function flush() {
+    clearTimeout(T); T = 0;
+    if (!dirtyS && !dirtyL) return busy;
+    var o = {}; if (dirtyS) o[SKEY] = str(); if (dirtyL) o[LKEY] = logA.slice(); dirtyS = dirtyL = false;
+    if (lsMode) { try { if (o[SKEY] != null) localStorage.setItem(LSK, o[SKEY]); } catch (e) { console.warn('[srs] 저장 실패', e); } return busy; }   // 기록(log)은 IndexedDB 가 없으면 메모리에만
+    busy = busy.then(function () { return idbPut(o); }).catch(function (e) { dirtyS = true; console.warn('[srs] 저장 실패(다음에 다시)', e); });
+    return busy;
+  }
+  addEventListener('pagehide', function () { if (T) flush(); });
+  document.addEventListener('visibilitychange', function () { if (document.hidden && T) flush(); });
+
+  // '외움' 표시(vocabMemorized)를 점수의 외움과 맞춘다 — 예전 화면·옛 버전 앱이 이 표시를 읽는다
+  function syncMem(wk, b, it, m) {
+    if (typeof it === 'string') return;
+    try { var d = getVocabMemDirs(wk, b, it); if (d.g2k !== !!m) setVocabMemDir(wk, b, it, 'g2k', !!m, true); if (d.k2g !== !!m) setVocabMemDir(wk, b, it, 'k2g', !!m, true); } catch (e) {}
+  }
+
+  // 복습 한 번 기록. grade 1 맞음 · 0.5 거의 맞음 · 0 틀림, type = config.typeWeight 의 이름
+  function record(wk, b, it, grade, type) {
+    if (!it || it.ref == null || !okKey(String(wk))) return null;
+    b = String(b); var ik = ikOf(it), t = now(), cur = getSt(wk, b, ik);
+    var base = cur || srsNew(it.savedAt && it.savedAt < t ? it.savedAt : t);
+    var r = srsReview(base, +grade || 0, type, t, dev());
+    last[wk + SEP + b + SEP + ik] = { before: cur, logLen: logA.length };
+    var st = canon(r.st); setSt(wk, b, ik, st);
+    logA = srsLogAdd(logA, wk + '|' + b + '|' + ik, +grade || 0, r.prev, type, t); dirtyL = true;
+    changed(); syncMem(wk, b, it, st.m);
+    return { prev: Math.round(r.prev), stats: srsStats(st, t), days: srsDaysUntilDue(st, t) };
+  }
+  // 방금 채점을 바꿈(시험에서 '맞은 걸로'): 직전 기록을 되돌리고 다시 기록
+  function amend(wk, b, it, grade, type) {
+    b = String(b); var ik = ikOf(it), l = last[wk + SEP + b + SEP + ik];
+    if (l) {
+      if (l.before) setSt(wk, b, ik, l.before); else if (D[wk] && D[wk][b]) delete D[wk][b][ik];
+      if (logA.length > l.logLen) logA.splice(l.logLen, 1);
+    }
+    return record(wk, b, it, grade, type);
+  }
+  // 직접 '외움' 체크·해제
+  function setMastered(wk, b, it, on) {
+    b = String(b); var ik = ikOf(it), t = now(), cur = getSt(wk, b, ik);
+    if (!on && !(cur && cur.m)) return;
+    var st = cur ? Object.assign({}, cur, { a: Object.assign({}, cur.a) }) : srsNew(t);
+    if (on) { st.m = 1; st.p = Math.max(st.p, CFG.masteredAt); st.s = Math.max(st.s, CFG.legacyMasteredStability); }
+    else { st.m = 0; st.p = Math.min(st.p, CFG.reviewLine - 1); st.s = Math.min(st.s, CFG.wrongMaxStability); }
+    st.t = t; setSt(wk, b, ik, canon(st)); changed();
+  }
+  // 동기화로 받은 행 합치기: [{k:'vocabScore␟작품␟권␟항목', v:'[…]'}] → 바뀐 단어 수
+  function mergeRows(items) {
+    var n = 0;
+    (items || []).forEach(function (it) {
+      if (!it || it.deleted || typeof it.v !== 'string') return;
+      var p = String(it.k).split(SEP); if (p.length !== 4 || p[0] !== SKEY || !okKey(p[1]) || !okKey(p[2]) || !okKey(p[3])) return;
+      var inc; try { inc = srsDecode(JSON.parse(it.v)); } catch (e) { return; } if (!inc) return;
+      var cur = getSt(p[1], p[2], p[3]), m = canon(srsMerge(cur, inc));
+      if (!cur || JSON.stringify(srsEncode(cur)) !== JSON.stringify(srsEncode(m))) { setSt(p[1], p[2], p[3], m); n++; }
+    });
+    if (n) changed();
+    return n;
+  }
+  // 백업 가져오기: merge 면 합치고, 아니면 바꾼다. 끝나면 resolve
+  function importStr(s, merge) {
+    var inc = parse(s); if (!merge) D = {};
+    Object.keys(inc).forEach(function (wk) { Object.keys(inc[wk]).forEach(function (b) { Object.keys(inc[wk][b]).forEach(function (ik) { setSt(wk, b, ik, canon(srsMerge(getSt(wk, b, ik), inc[wk][b][ik]))); }); }); });
+    changed(); return flush();
+  }
+  // 점수를 비우고 다음 실행 때 예전 자료에서 다시 옮기게(백업으로 전체를 바꿨는데 그 백업에 점수가 없을 때)
+  function reset() {
+    D = {}; logA = []; dirtyL = true; changed();
+    var p = flush();
+    return lsMode ? p.then(function () { try { localStorage.removeItem(LSK); } catch (e) {} }) : p.then(function () { return idbPut({ vocabScoreMeta: undefined }); });
+  }
+
+  // 예전 자료 → 점수(처음 한 번). 시험 기록은 단어별 [시도, 맞힘]으로 센다
+  function quizCounts(wk, b) {
+    var out = {};
+    try { getQuizSessions(wk, b).forEach(function (s) { (s.results || []).forEach(function (r) { var k = r.ref + '::' + r.wIdx, o = out[k] || (out[k] = { n: 0, c: 0 }); o.n++; if (r.correct) o.c++; }); }); } catch (e) {}
+    return out;
+  }
+  function migrate() {
+    var data = {}, srs = {}, mem = {}, n = 0, t0 = now();
+    try { data = loadVocabData() || {}; srs = loadSrs() || {}; mem = loadVocabMemorized() || {}; } catch (e) { return 0; }
+    Object.keys(data).forEach(function (wk) {
+      var books = data[wk]; if (!okKey(wk) || !books || typeof books !== 'object' || Array.isArray(books)) return;
+      Object.keys(books).forEach(function (b) {
+        var arr = books[b]; if (!okKey(b) || !Array.isArray(arr)) return;
+        var qz = quizCounts(wk, b);
+        arr.forEach(function (it) {
+          if (!it || it.ref == null) return;
+          var ik = vocabMemKey(it); if (!okKey(ik) || getSt(wk, b, ik)) return;
+          var e = srs[wk] && srs[wk][b] && srs[wk][b][ik], m = mem[wk] && mem[wk][b] && mem[wk][b][ik];
+          var st = srsFromLegacy({ srs: e, mem: m === true || !!(m && m.g2k), quiz: qz[ik], savedAt: it.savedAt, now: t0 });
+          if (st) { setSt(wk, b, ik, canon(st)); n++; }
+        });
+      });
+    });
+    return n;
+  }
+  function done() {
+    ready = true; ver++;
+    var inbox = window.__sjScoreInbox; if (inbox && inbox.length) { window.__sjScoreInbox = []; mergeRows(inbox); }   // 다 읽기 전에 동기화로 받은 행
+    var w = waiters; waiters = []; w.forEach(function (f) { try { f(); } catch (e) { console.warn('[srs]', e); } });
+    try { var v = document.querySelector('.view.active'); if (v && v.id === 'view-vocab' && typeof renderVocabHome === 'function') renderVocabHome(); } catch (e) {}
+  }
+  (function boot() {
+    try { if (localStorage.getItem(SKEY) != null) localStorage.removeItem(SKEY); } catch (e) {}   // 옛 버전 앱이 동기화로 받아 남긴 빈 값
+    idbGet([SKEY, LKEY, MKEY]).then(function (v) {
+      D = parse(v[SKEY]); logA = Array.isArray(v[LKEY]) ? v[LKEY] : []; return v[MKEY];
+    }, function () {
+      lsMode = true; var s = null; try { s = localStorage.getItem(LSK); } catch (e) {}
+      D = parse(s); return s != null ? { mig: 1 } : null;
+    }).then(function (meta) {
+      if (!(meta && meta.mig)) {
+        var n = migrate();
+        if (!lsMode) idbPut({ vocabScoreMeta: { mig: 1, at: now(), n: n } }).catch(function () {});
+        changed();
+      }
+      done();
+    }).catch(function (e) { console.warn('[srs] 읽기 실패', e); done(); });
+  })();
+
+  function entries(wk, b) {
+    var data = {}, out = []; try { data = loadVocabData() || {}; } catch (e) {}
+    Object.keys(data).forEach(function (w) {
+      if (wk != null && w !== wk) return;
+      var bo = data[w]; if (!bo || typeof bo !== 'object' || Array.isArray(bo)) return;
+      Object.keys(bo).forEach(function (bk) {
+        if (b != null && String(b) !== bk) return;
+        var arr = bo[bk]; if (!Array.isArray(arr)) return;
+        arr.forEach(function (it) { if (it && it.ref != null) out.push({ it: it, wk: w, b: isNaN(+bk) ? bk : +bk, st: getSt(w, bk, vocabMemKey(it)) }); });
+      });
+    });
+    return out;
+  }
+  var TYPE_OF = { g2k: 'meaning', k2g: 'write', cloze: 'cloze', parse: 'parse', pparts: 'pparts' };
+  function later(f) { if (ready) return f(); waiters.push(f); return null; }
+
+  window.SJ_score = {
+    config: CFG,
+    ready: function () { return ready; },
+    whenReady: function (f) { later(f); },
+    ver: function () { return ver; },
+    str: function () { return ready ? str() : null; },
+    // 단어별: { score, band, mastered, due, fresh, attempts, correct, accuracy, streak, stability, last }
+    get: function (wk, b, it) { return getSt(wk, String(b), ikOf(it)); },
+    stats: function (wk, b, it) { return srsStats(getSt(wk, String(b), ikOf(it)), now()); },
+    daysUntilDue: function (wk, b, it) { return srsDaysUntilDue(getSt(wk, String(b), ikOf(it)), now()); },
+    record: function (wk, b, it, grade, type) { return later(function () { return record(wk, b, it, grade, TYPE_OF[type] || type); }); },
+    amend: function (wk, b, it, grade, type) { return later(function () { return amend(wk, b, it, grade, TYPE_OF[type] || type); }); },
+    setMastered: function (wk, b, it, on) { return later(function () { return setMastered(wk, b, it, on); }); },
+    // 담은 단어 목록 [{ it, wk, b, st }] (wk·b 를 주면 그 작품·권만)
+    entries: entries,
+    // 점수대별 단어 목록 { learn, again, firm, mastered }
+    byBand: function (wk, b) { var out = { learn: [], again: [], firm: [], mastered: [] }, t = now(); entries(wk, b).forEach(function (e) { out[srsStats(e.st, t).band].push(e); }); return out; },
+    // 책·작품별 { n, avg, bands:{learn,again,firm,mastered}, due } — 점수 막대·진도 원용
+    summary: function (wk, b) { return srsSummarize(entries(wk, b).map(function (e) { return e.st; }), now()); },
+    reviewList: function (wk, b) { return srsReviewOrder(entries(wk, b), now()); },
+    oftenMissed: function (wk, b) { return srsOftenMissed(entries(wk, b)); },
+    mergeRows: mergeRows, importStr: importStr, reset: reset, flush: flush,
+    // 조정용 복습 기록 내보내기
+    exportLog: function () { return { epoch: SRS_EPOCH, fields: ['분(2020-01-01 UTC 부터)', '작품|권|ref::wIdx', '결과(0 틀림·1 거의 맞음·2 맞음)', '직전 점수', '유형 번호'], types: SRS_TYPES, config: CFG, log: logA.slice() }; }
+  };
+  window.SJ_scoreRecord = function (wk, b, it, grade, type) { return window.SJ_score.record(wk, b, it, grade, type); };
+
+  /* ---------- 기존 흐름에 잇기(화면은 그대로) ---------- */
+  // 연습의 알았어요·몰랐어요(스스로 채점)
+  if (typeof rateSrs === 'function') {
+    var oRate = rateSrs;
+    window.rateSrs = rateSrs = function (wk, b, it, dir, know) { var r = oRate.apply(this, arguments); window.SJ_score.record(wk, b, it, know ? 1 : 0, 'self'); return r; };
+  }
+  // 직접 '외움' 체크·해제(뜻 방향이 외움 기준)
+  if (typeof srsFromMem === 'function') {
+    var oFM = srsFromMem;
+    window.srsFromMem = srsFromMem = function (wk, b, it, dir, value) { var r = oFM.apply(this, arguments); if (dir === 'g2k') window.SJ_score.setMastered(wk, b, it, value); return r; };
+  }
+  // 단어장 첫 화면·작품 화면 요약: 오늘 복습·외운 단어·자주 틀린 단어를 점수로
+  if (typeof vocabOverview === 'function') {
+    var oOv = vocabOverview;
+    window.vocabOverview = vocabOverview = function () {
+      var ov = oOv.apply(this, arguments); if (!ready) return ov;
+      try {
+        var t = now(), all = [], fresh = [], data = loadVocabData(); ov.memN = 0;
+        ov.works.forEach(function (w) {
+          w.mem = 0; w.due = 0;
+          w.books.forEach(function (bk) {
+            bk.mem = 0; bk.due = 0;
+            ((data[w.wk] && data[w.wk][bk.b]) || []).forEach(function (it) {
+              var st = getSt(w.wk, String(bk.b), vocabMemKey(it)), s = srsStats(st, t), x = { it: it, wk: w.wk, b: bk.b, st: st, score: s.score };
+              all.push(x); if (s.mastered) bk.mem++; if (s.due) bk.due++; if (s.fresh) fresh.push(x);
+            });
+            w.mem += bk.mem; w.due += bk.due;
+          });
+          ov.memN += w.mem;
+        });
+        fresh.sort(function (x, y) { return (x.it.savedAt || 0) - (y.it.savedAt || 0); });
+        ov.due = srsReviewOrder(all, t); ov.fresh = fresh; ov.wrong = srsOftenMissed(all);
+      } catch (e) { console.warn('[srs] 요약 실패', e); }
+      return ov;
+    };
+  }
+  function stOfItem(it, wk, b) { return getSt(it._wk != null ? it._wk : wk, String(it._bk != null ? it._bk : b), vocabMemKey(it)); }
+  // 연습 '복습 순': 복습할 차례(점수·정답률 낮은 것 먼저) → 새 단어 → 나머지(점수 낮은 것 먼저)
+  if (typeof orderBySrs === 'function') {
+    var oOrder = orderBySrs;
+    window.orderBySrs = orderBySrs = function (list, wk, b) {
+      if (!ready) return oOrder.apply(this, arguments);
+      var t = now(), xs = list.map(function (it) { return { it: it, st: stOfItem(it, wk, b) }; });
+      var due = srsReviewOrder(xs, t), inDue = new Set(due), fresh = [], rest = [];
+      xs.forEach(function (x) { if (inDue.has(x)) return; if (srsStats(x.st, t).fresh) fresh.push(x); else rest.push(x); });
+      rest.sort(function (x, y) { return srsScore(x.st, t) - srsScore(y.st, t); });
+      return due.concat(fresh, rest).map(function (x) { return x.it; });
+    };
+  }
+  if (typeof reviewCounts === 'function') {
+    var oCounts = reviewCounts;
+    window.reviewCounts = reviewCounts = function (list, wk, b) {
+      if (!ready) return oCounts.apply(this, arguments);
+      var t = now(), due = 0, fresh = 0;
+      list.forEach(function (it) { var s = srsStats(stOfItem(it, wk, b), t); if (s.fresh) fresh++; else if (s.due) due++; });
+      return { due: due, fresh: fresh };
+    };
+  }
+  if (typeof srsStatusText === 'function') {
+    var oStat = srsStatusText;
+    window.srsStatusText = srsStatusText = function (wk, b, it) {
+      if (!ready) return oStat.apply(this, arguments);
+      var st = getSt(wk, String(b), vocabMemKey(it)), t = now(), s = srsStats(st, t);
+      if (s.fresh) return '새 단어';
+      if (s.due) return '복습할 차례';
+      return SJ_f('{0}일 뒤 복습', Math.max(1, srsDaysUntilDue(st, t) || 1));
+    };
+  }
+})();
 </script>
 </body>
 </html>
