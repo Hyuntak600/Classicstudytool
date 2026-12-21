@@ -87,7 +87,7 @@ export async function getUser(request, env, now = Date.now()) {
   const token = readCookie(request, COOKIE);
   if (!token || token.length > 100) return null;
   const h = await sha256(token);
-  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, s.expires_at FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.id_hash = ? AND s.expires_at > ?')
+  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, u.terms_ver, s.expires_at FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.id_hash = ? AND s.expires_at > ?')
     .bind(h, now).first();
   if (!row) return null;
   // 재방문율: 마지막 활동 일시를 하루(UTC)에 한 번만 고친다 — 계정당 하루 쓰기 1행, 추가 읽기 0
@@ -98,7 +98,7 @@ export async function getUser(request, env, now = Date.now()) {
   if (row.expires_at - now < SESSION_DAYS * DAY / 2) {
     await env.DB.prepare('UPDATE sessions SET expires_at = ? WHERE id_hash = ?').bind(now + SESSION_DAYS * DAY, h).run();
   }
-  return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, tokenHash: h };
+  return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, termsVer: row.terms_ver, tokenHash: h };
 }
 function parseMig(s) { try { const a = JSON.parse(s || '[]'); return Array.isArray(a) ? a.filter(x => typeof x === 'string') : []; } catch (e) { return []; } }
 
@@ -128,16 +128,18 @@ export async function subjectId(env, provider, raw) {
   if (!key || key.length < 32) throw new Error('subject-key');   // 키 없이 원래 ID 를 저장하지 않는다
   return [...await hmacRaw(key, provider + ':' + raw)].map(b => b.toString(16).padStart(2, '0')).join('');
 }
-export async function loginDone(env, provider, rawSubject, now = Date.now()) {
+export async function loginDone(env, provider, rawSubject, termsVer = null, now = Date.now()) {
   const subject = await subjectId(env, provider, rawSubject);
   let row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind(provider, subject).first();
   let userId = row && row.user_id;
   if (!userId) {
     userId = crypto.randomUUID();
     await env.DB.batch([
-      env.DB.prepare('INSERT INTO users (id, created_at, trial_ends_at) VALUES (?, ?, ?)').bind(userId, now, now + TRIAL_DAYS * DAY),
+      env.DB.prepare('INSERT INTO users (id, created_at, trial_ends_at, terms_ver) VALUES (?, ?, ?, ?)').bind(userId, now, now + TRIAL_DAYS * DAY, termsVer),
       env.DB.prepare('INSERT INTO identities (provider, subject, user_id, created_at) VALUES (?, ?, ?, ?)').bind(provider, subject, userId, now)
     ]);
+  } else if (termsVer) {   // 새 약관에 동의하고 다시 로그인하면 버전만 올린다
+    await env.DB.prepare('UPDATE users SET terms_ver = ? WHERE id = ? AND (terms_ver IS NULL OR terms_ver < ?)').bind(termsVer, userId, termsVer).run();
   }
   return sessionCookie(await createSession(env, userId, now), SESSION_DAYS * 86400);
 }
@@ -163,7 +165,7 @@ async function facebookDeletion(request, env, url) {
 async function me(request, env) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
-  return json({ userId: u.id, rev: u.rev, mig: u.mig, canPush: canPush(u), trialEndsAt: u.trialEndsAt });
+  return json({ userId: u.id, rev: u.rev, mig: u.mig, canPush: canPush(u), trialEndsAt: u.trialEndsAt, termsVer: u.termsVer || null });
 }
 
 async function logout(request, env) {

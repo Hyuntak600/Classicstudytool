@@ -2520,4 +2520,11 @@
 "로그아웃했어요.":"Você saiu.",
 "체험 기간: {0}일 남음":"Teste: faltam {0} dias",
 "무료":"Grátis",
-"요금제":"Plano"}
+"요금제":"Plano",
+"약관 동의":"Condições",
+"로그인하면 {0}과 {1}에 동의하게 돼요.":"Ao entrar, aceita estes documentos: {0} e {1}.",
+"로그인과 함께 14일 무료 체험이 시작돼요. 체험이 끝나도 자료는 그대로 남고 동기화만 멈춰요.":"Ao entrar, começa um teste gratuito de 14 dias. Quando terminar, os dados continuam guardados e só a sincronização para.",
+"서버에는 이메일이나 이름을 저장하지 않아요.":"Não guardamos o e-mail nem o nome no servidor.",
+"동의하고 계속":"Aceitar e continuar",
+"이용약관":"Condições de utilização",
+"환불 정책":"Política de reembolso"}

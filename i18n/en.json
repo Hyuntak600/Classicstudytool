@@ -2520,4 +2520,11 @@
 "로그아웃했어요.":"Signed out.",
 "체험 기간: {0}일 남음":"Trial: {0} days left",
 "무료":"Free",
-"요금제":"Plan"}
+"요금제":"Plan",
+"약관 동의":"Terms",
+"로그인하면 {0}과 {1}에 동의하게 돼요.":"By signing in, you agree to the {0} and the {1}.",
+"로그인과 함께 14일 무료 체험이 시작돼요. 체험이 끝나도 자료는 그대로 남고 동기화만 멈춰요.":"Signing in starts a 14-day free trial. When it ends, your data stays and only syncing stops.",
+"서버에는 이메일이나 이름을 저장하지 않아요.":"We don’t store your email or name on our server.",
+"동의하고 계속":"Agree and continue",
+"이용약관":"Terms of use",
+"환불 정책":"Refund policy"}

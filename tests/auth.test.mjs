@@ -15,7 +15,7 @@ const jwt = payload => 'h.' + b64url(new TextEncoder().encode(JSON.stringify(pay
 const cookieOf = (r, name) => r.headers.getSetCookie().map(c => c.split(';')[0]).find(c => c.startsWith(name + '='));
 
 async function begin(e, provider, ret = '/shell.html?x=1') {
-  const r = await worker.fetch(new Request(`${ORIGIN}/api/auth/${provider}/start?return=${encodeURIComponent(ret)}`), e);
+  const r = await worker.fetch(new Request(`${ORIGIN}/api/auth/${provider}/start?tv=2026-12-21&return=${encodeURIComponent(ret)}`), e);
   assert.equal(r.status, 302);
   const loc = new URL(r.headers.get('location'));
   return { loc, flow: cookieOf(r, '__Host-oauth'), state: loc.searchParams.get('state') };
@@ -149,4 +149,19 @@ test('SUBJECT_KEY 가 없으면 로그인하지 않는다(원래 ID 를 저장�
   await assert.rejects(loginDone(e, 'google', 'x'), /subject-key/);
   const h = await (await worker.fetch(new Request(`${ORIGIN}/api/health`), e)).json();
   assert.deepEqual(h.login, []);
+});
+
+test('약관 동의: tv 없이는 로그인을 시작하지 않고, 동의한 버전을 계정에 남긴다', async () => {
+  const e = env();
+  const bare = await worker.fetch(new Request(`${ORIGIN}/api/auth/google/start`), e);
+  assert.equal(bare.status, 400);
+  const { flow, state } = await begin(e, 'google');
+  const req = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=${state}`, { headers: { cookie: flow } });
+  await callback(req, e, new URL(req.url), 'google', loginDone, googleFetch('tv-1'));
+  const rows = await e.DB.prepare('SELECT terms_ver FROM users').all();
+  assert.deepEqual(rows.results.map(r => r.terms_ver), ['2026-12-21']);
+  await loginDone(e, 'google', 'tv-1', '2027-01-01');
+  assert.equal((await e.DB.prepare('SELECT terms_ver FROM users').first()).terms_ver, '2027-01-01');
+  await loginDone(e, 'google', 'tv-1', '2026-12-21');
+  assert.equal((await e.DB.prepare('SELECT terms_ver FROM users').first()).terms_ver, '2027-01-01', '낮은 버전으로 되돌리지 않는다');
 });

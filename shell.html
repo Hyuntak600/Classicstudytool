@@ -20268,6 +20268,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
    - 1단계 충돌 규칙: 아직 못 올린 이 기기 수정이 있는 행은 이 기기 값을 지키고(나중에 올림), 나머지는 서버 값을 받는다.
      글 충돌 사본·단어장 합집합 등 처음 합치기 규칙은 2단계에서 더한다. */
 (function () {
+  var TERMS_VER = '2026-12-21';   // 약관·개인정보처리방침 버전. 문서를 크게 바꾸면 날짜를 올린다
   /* SYNC-KEYS-START (scripts/sync_inline.mjs 가 worker/sync-keys.js 에서 복사) */
 // localStorage·IndexedDB 자료 ↔ 서버 행(k, v) 나누기·합치기.
 // 원칙: 키 이름과 JSON 필드명은 바꾸지 않는다. v 에는 원래 값을 문자열 그대로 넣는다.
@@ -20549,7 +20550,8 @@ function joinStorage(rows) {
       });
     },
     // 2단계: Google·Facebook 로그인. 돌아오면 아래 sjLogin=ok 처리에서 동기화를 켠다
-    login: function (provider) { location.href = '/api/auth/' + encodeURIComponent(provider) + '/start?return=' + encodeURIComponent(location.pathname + location.search); },
+    // tv = 동의한 약관 버전. 서버는 tv 없는 로그인을 받지 않는다(동의 창을 거쳐야 함)
+    login: function (provider) { location.href = '/api/auth/' + encodeURIComponent(provider) + '/start?tv=' + TERMS_VER + '&return=' + encodeURIComponent(location.pathname + location.search); },
     off: function () { rawRemove.call(LS, ON_KEY); clearTimeout(timer); return api('POST', '/api/auth/logout', {}); },
     deleteAccount: function () { rawRemove.call(LS, ON_KEY); clearTimeout(timer); return api('DELETE', '/api/account', {}); }
   };
@@ -20596,12 +20598,30 @@ function joinStorage(rows) {
     else if (r && !r.error) notify('동기화했어요.');
   }
   var dlg = null, meCache = null;
+  var POLICY = [['terms.html', '이용약관'], ['privacy.html', '개인정보 처리방침'], ['refund.html', '환불 정책']];
+  function link(i) { var a = document.createElement('a'); a.href = POLICY[i][0]; a.target = '_blank'; a.rel = 'noopener'; a.textContent = T(POLICY[i][1]); return a; }
+  // '{0}', '{1}' 자리에 링크를 넣은 문단
+  function linked(tpl, links) {
+    var p = document.createElement('p'), parts = T(tpl).split(/(\{\d\})/);
+    parts.forEach(function (x) { var m = /^\{(\d)\}$/.exec(x); p.appendChild(m ? links[+m[1]] : document.createTextNode(x)); });
+    return p;
+  }
+  // 로그인 전 동의 창: 약관·개인정보처리방침 링크, 체험 시작 안내, 서버에 남는 것
+  function consent(provider) {
+    var box = dlg.querySelector('.sj-acct-row'); box.innerHTML = '';
+    dlg.querySelector('h2').textContent = T('약관 동의');
+    box.appendChild(linked('로그인하면 {0}과 {1}에 동의하게 돼요.', [link(0), link(1)]));
+    box.appendChild(el('p', '', '로그인과 함께 14일 무료 체험이 시작돼요. 체험이 끝나도 자료는 그대로 남고 동기화만 멈춰요.'));
+    box.appendChild(el('p', '', '서버에는 이메일이나 이름을 저장하지 않아요.'));
+    box.appendChild(btn('동의하고 계속', function () { SJ_sync.login(provider); }, true));
+    box.appendChild(btn('취소', function () { render(false); }));
+  }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = T(text); return e; }
   function btn(text, fn, primary) { var b = el('button', 'sj-acct-btn' + (primary ? ' primary' : ''), text); b.type = 'button'; b.onclick = fn; return b; }
   function open() {
     if (!dlg) {
       var css = document.createElement('style');
-      css.textContent = '#sjAcct{border:1px solid var(--border);border-radius:14px;padding:20px;max-width:360px;width:calc(100% - 32px);background:var(--card-bg);color:var(--text-main);box-shadow:var(--shadow-lg)}#sjAcct::backdrop{background:rgba(0,0,0,.35)}#sjAcct h2{margin:0 0 10px;font-size:1.1rem}#sjAcct p{margin:0 0 12px;color:var(--text-sub);font-size:.92rem;line-height:1.5}#sjAcct .sj-acct-row{display:flex;flex-direction:column;gap:8px;margin-top:8px}.sj-acct-btn{padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:transparent;color:inherit;font:inherit;cursor:pointer}.sj-acct-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}.sj-acct-btn.danger{color:var(--bad)}#sjAcct .sj-acct-st{font-size:.85rem;color:var(--text-faint);margin:0 0 6px}';
+      css.textContent = '#sjAcct{border:1px solid var(--border);border-radius:14px;padding:20px;max-width:360px;width:calc(100% - 32px);background:var(--card-bg);color:var(--text-main);box-shadow:var(--shadow-lg)}#sjAcct::backdrop{background:rgba(0,0,0,.35)}#sjAcct h2{margin:0 0 10px;font-size:1.1rem}#sjAcct p{margin:0 0 12px;color:var(--text-sub);font-size:.92rem;line-height:1.5}#sjAcct .sj-acct-row{display:flex;flex-direction:column;gap:8px;margin-top:8px}.sj-acct-btn{padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:transparent;color:inherit;font:inherit;cursor:pointer}.sj-acct-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}.sj-acct-btn.danger{color:var(--bad)}#sjAcct .sj-acct-st{font-size:.85rem;color:var(--text-faint);margin:0 0 6px}#sjAcct .sj-acct-links{margin:10px 0 0;font-size:.8rem;text-align:center}#sjAcct a{color:var(--accent-dark)}';
       document.head.appendChild(css);
       dlg = document.createElement('dialog'); dlg.id = 'sjAcct'; dlg.setAttribute('aria-labelledby', 'sjAcctH');
       dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
@@ -20620,8 +20640,8 @@ function joinStorage(rows) {
       if (!me) {
         box.appendChild(el('p', '', '로그인하면 메모와 단어장을 다른 기기에서도 이어서 볼 수 있어요.'));
         var prov = (health && health.login) || [];
-        if (prov.indexOf('google') >= 0) box.appendChild(btn('Google로 로그인', function () { SJ_sync.login('google'); }, true));
-        if (prov.indexOf('facebook') >= 0) box.appendChild(btn('Facebook으로 로그인', function () { SJ_sync.login('facebook'); }, true));
+        if (prov.indexOf('google') >= 0) box.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
+        if (prov.indexOf('facebook') >= 0) box.appendChild(btn('Facebook으로 로그인', function () { consent('facebook'); }, true));
       } else {
         var left = me.trialEndsAt ? Math.ceil((me.trialEndsAt - Date.now()) / 86400000) : 0;
         // 로그인 = 체험 시작(운영자 결정 2026-12-21). 체험이 끝나면 동기화만 멈추고 자료는 기기·서버에 그대로(서버는 읽기 전용)
@@ -20639,6 +20659,9 @@ function joinStorage(rows) {
         }); del.className += ' danger'; box.appendChild(del);
       }
       box.appendChild(btn('닫기', function () { dlg.close(); }));
+      var pl = document.createElement('p'); pl.className = 'sj-acct-links';
+      POLICY.forEach(function (x, i) { if (i) pl.appendChild(document.createTextNode(' · ')); pl.appendChild(link(i)); });
+      box.appendChild(pl);
     }
     if (!fetchMe && meCache !== null) { draw(meCache.me, meCache.health); return; }
     box.appendChild(el('p', '', '확인 중…'));
@@ -20655,6 +20678,8 @@ function joinStorage(rows) {
     var b = document.createElement('button'); b.className = 'site-nav-link'; b.id = 'sjAcctBtn'; b.type = 'button'; b.textContent = T('내 계정');
     b.onclick = function () { open(); };
     menu.insertBefore(b, menu.firstChild);
+    var foot = document.querySelector('.sj-foot-nav');
+    if (foot && !foot.querySelector('a[href="terms.html"]')) [0, 2].forEach(function (i) { foot.appendChild(link(i)); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addMenu); else addMenu();
   window.SJ_openAccount = open;

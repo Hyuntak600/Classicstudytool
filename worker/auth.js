@@ -101,14 +101,16 @@ export async function start(request, env, url, name) {
   const p = PROVIDERS[name];
   if (!p) return new Response('not found', { status: 404 });
   if (!p.configured(env)) return new Response('login not configured', { status: 503 });
+  const tv = url.searchParams.get('tv') || '';
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(tv)) return new Response('terms', { status: 400 });   // 약관 동의 창을 거친 로그인만 받는다
   const state = rand(24), verifier = rand(48), ret = safeReturn(url.searchParams.get('return'));
   const redirect = `${url.origin}/api/auth/${name}/callback`;
-  const flow = b64url(enc.encode(JSON.stringify({ p: name, s: state, v: verifier, r: ret })));
+  const flow = b64url(enc.encode(JSON.stringify({ p: name, s: state, v: verifier, r: ret, t: tv })));
   return new Response(null, { status: 302, headers: { location: p.authUrl(env, redirect, state, await pkceChallenge(verifier)), 'set-cookie': flowCookie(flow, FLOW_SEC), 'cache-control': 'no-store' } });
 }
 
 // ---------- 돌아옴 ----------
-// done(env, provider, subject) → 세션 쿠키 문자열. 실패하면 앱으로 돌려보내며 ?sjLogin=fail 을 붙인다.
+// done(env, provider, subject, termsVer) → 세션 쿠키 문자열. 실패하면 앱으로 돌려보내며 ?sjLogin=fail 을 붙인다.
 export async function callback(request, env, url, name, done, fetcher = fetch) {
   const p = PROVIDERS[name];
   if (!p) return new Response('not found', { status: 404 });
@@ -125,7 +127,7 @@ export async function callback(request, env, url, name, done, fetcher = fetch) {
   if (!flow || flow.p !== name || !state || state !== flow.s || !code) return back(ret, 'fail');   // 사용자가 취소했거나, 위조된 요청
   try {
     const sub = await p.subject(env, code, `${url.origin}/api/auth/${name}/callback`, flow.v, fetcher);
-    const cookie = await done(env, name, sub);
+    const cookie = await done(env, name, sub, flow.t || null);
     return back(ret, 'ok', [cookie]);
   } catch (e) {
     console.error('login', name, e && e.message);
