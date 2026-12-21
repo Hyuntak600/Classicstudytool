@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   {
     "ref": "욥기 20:1",
-    "trans": "",
+    "trans": "그리고 나아마 사람 소발이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:2",
-    "trans": "",
+    "trans": "\"그러므로 나의 생각들(세이파이)이 나를 돌아오게(대답하게) 하니, 내 안의 나의 서두름 때문이다.",
     "words": [
       {
         "g": "לָכֵן"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:3",
-    "trans": "",
+    "trans": "나를 모욕하는 징계를 내가 들으니, 나의 깨달음의 영(루아흐)이 나에게 대답한다.",
     "words": [
       {
         "g": "מוּסַר"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:4",
-    "trans": "",
+    "trans": "이것을 네가 영원부터 알지 못하느냐, 사람(아담)이 땅 위에 놓인 때부터,",
     "words": [
       {
         "g": "הֲזֹאת"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:5",
-    "trans": "",
+    "trans": "악인들의 환호(레낫)는 가깝고(짧고), 불경건한 자(하네프)의 기쁨은 순간까지임을?",
     "words": [
       {
         "g": "כִּי"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:6",
-    "trans": "",
+    "trans": "그의 높음이 하늘까지 오르고 그의 머리가 구름에 닿아도,",
     "words": [
       {
         "g": "אִם־יַעֲלֶה"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:7",
-    "trans": "",
+    "trans": "그의 똥처럼 영원히 그가 망하리니, 그를 본 자들이 '그가 어디 있느냐?' 하리라.",
     "words": [
       {
         "g": "כְּגֶלֲלוֹ"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:8",
-    "trans": "",
+    "trans": "꿈처럼 그가 날아가 그들이 그를 찾지 못하고, 밤의 환상처럼 그가 쫓겨나리라.",
     "words": [
       {
         "g": "כַּחֲלוֹם"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:9",
-    "trans": "",
+    "trans": "그를 보던 눈이 다시 (그를 보지) 못하고, 그의 곳이 다시 그를 바라보지 못하리라.",
     "words": [
       {
         "g": "עַיִן"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:10",
-    "trans": "",
+    "trans": "그의 아들들이 가난한 자들의 은혜를 구하고(예랏추), 그의 손들이 그의 재산을 돌려주리라.",
     "words": [
       {
         "g": "בָּנָיו"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:11",
-    "trans": "",
+    "trans": "그의 뼈들이 그의 젊음(알루마우)으로 가득하나, 그것이 그와 함께 티끌 위에 누우리라.",
     "words": [
       {
         "g": "עַצְמוֹתָיו"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:12",
-    "trans": "",
+    "trans": "악이 그의 입에서 달아서 그가 그것을 그의 혀 밑에 숨기고,",
     "words": [
       {
         "g": "אִם־תַּמְתִּיק"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:13",
-    "trans": "",
+    "trans": "그가 그것을 아껴 놓지 않고 입천장 가운데 그것을 붙들고 있어도,",
     "words": [
       {
         "g": "יַחְמֹל"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:14",
-    "trans": "",
+    "trans": "그의 빵이 그의 창자들 속에서 변하여 그 안에서 독사들(페타님)의 쓸개가 되리라.",
     "words": [
       {
         "g": "לַחְמוֹ"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:15",
-    "trans": "",
+    "trans": "그가 재물을 삼켰으나 그것을 토하리니, 그의 배에서 하나님(엘)이 그것을 쫓아내시리라.",
     "words": [
       {
         "g": "חַיִל"
@@ -387,7 +387,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:16",
-    "trans": "",
+    "trans": "독사들의 독을 그가 빨고, 살무사(에프에)의 혀가 그를 죽이리라.",
     "words": [
       {
         "g": "רֹאשׁ־פְּתָנִים"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:17",
-    "trans": "",
+    "trans": "그가 시내들, 꿀과 엉긴 젖의 강물들의 흐름을 보지 못하리라.",
     "words": [
       {
         "g": "אַל־יֵרֶא"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:18",
-    "trans": "",
+    "trans": "수고한 것을 그가 돌려주고 삼키지 못하리니, 그의 장사의 재물대로 그가 기뻐하지 못하리라.",
     "words": [
       {
         "g": "מֵשִׁיב"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:19",
-    "trans": "",
+    "trans": "그가 가난한 자들을 짓누르고 버렸으며, 집을 빼앗고 그것을 짓지 않았기 때문이다.",
     "words": [
       {
         "g": "כִּי־רִצַּץ"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:20",
-    "trans": "",
+    "trans": "그가 그의 배에서 평안(샬레우)을 알지 못하였기 때문에, 그의 탐내는 것으로도 그가 피하지 못하리라.",
     "words": [
       {
         "g": "כִּי"
@@ -521,7 +521,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:21",
-    "trans": "",
+    "trans": "그가 먹고 남은 것이 없으니, 그러므로 그의 좋은 것이 견디지 못하리라.",
     "words": [
       {
         "g": "אֵין־שָׂרִיד"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:22",
-    "trans": "",
+    "trans": "그의 넉넉함이 가득할 때에 그가 궁핍하게 되고, 고난받는 자의 모든 손이 그에게 오리라.",
     "words": [
       {
         "g": "בִּמְלֹאות"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:23",
-    "trans": "",
+    "trans": "그가 그의 배를 채우려 할 때에, 그가 그의 코(진노)의 불타는 것을 그에게 보내시고, 그의 먹는 것 위에 그것을 비처럼 내리시리라.",
     "words": [
       {
         "g": "יְהִי"
@@ -605,7 +605,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:24",
-    "trans": "",
+    "trans": "그가 철 무기에서 달아나면 놋 활이 그를 꿰뚫으리라.",
     "words": [
       {
         "g": "יִבְרַח"
@@ -630,7 +630,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:25",
-    "trans": "",
+    "trans": "그가 (화살을) 뽑으니 그것이 몸에서 나오고, 번쩍이는 것(바라크)이 그의 쓸개에서 나오니, 두려움들이 그 위에 (있다).",
     "words": [
       {
         "g": "שָׁלַף"
@@ -661,7 +661,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:26",
-    "trans": "",
+    "trans": "모든 어둠이 그의 보물들을 위하여 숨겨져 있고, 불어 일으키지 않은 불이 그를 삼키며, 그의 장막에 남은 자를 상하게 하리라.",
     "words": [
       {
         "g": "כָּל־חֹשֶׁךְ"
@@ -695,7 +695,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:27",
-    "trans": "",
+    "trans": "하늘이 그의 죄악(아우온)을 드러내고, 땅이 그를 향하여 일어서리라.",
     "words": [
       {
         "g": "יְגַלּוּ"
@@ -720,7 +720,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:28",
-    "trans": "",
+    "trans": "그의 집의 소출이 떠나가리니, 그의 코(진노)의 날에 흘러가리라.",
     "words": [
       {
         "g": "יִגֶל"
@@ -745,7 +745,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob20'] = [
   },
   {
     "ref": "욥기 20:29",
-    "trans": "",
+    "trans": "이것이 하나님(엘로힘)에게서 온 악한 사람(아담)의 몫이요, 하나님(엘)에게서 온 그의 말(이므로)의 상속이다.\"",
     "words": [
       {
         "g": "זֶה"

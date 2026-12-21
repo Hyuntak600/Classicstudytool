@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   {
     "ref": "욥기 23:1",
-    "trans": "",
+    "trans": "그리고 욥이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:2",
-    "trans": "",
+    "trans": "\"오늘도 나의 탄식은 거역(메리)이니, 나의 손이 나의 신음 위에 무겁다.",
     "words": [
       {
         "g": "גַּם־הַיּוֹם"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:3",
-    "trans": "",
+    "trans": "오, 내가 그를 어디서 찾을지 알아 그의 자리(테쿠나)까지 이른다면!",
     "words": [
       {
         "g": "מִי־יִתֵּן"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:4",
-    "trans": "",
+    "trans": "내가 그의 앞에 재판(미쉬파트)을 늘어놓고, 나의 입을 변론들로 채우리라.",
     "words": [
       {
         "g": "אֶעֶרְכָה"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:5",
-    "trans": "",
+    "trans": "그가 나에게 대답하실 말들을 내가 알고, 그가 나에게 무엇을 말씀하실지 깨달으리라.",
     "words": [
       {
         "g": "אֵדְעָה"
@@ -116,7 +116,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:6",
-    "trans": "",
+    "trans": "큰 힘으로 그가 나와 다투시겠느냐? 아니다, 다만 그가 나에게 (마음을) 두시리라.",
     "words": [
       {
         "g": "הַבְּרָב־כֹּחַ"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:7",
-    "trans": "",
+    "trans": "거기서는 곧은 자가 그와 변론하리니, 내가 나의 재판관에게서 영원히 벗어나리라.",
     "words": [
       {
         "g": "שָׁם"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:8",
-    "trans": "",
+    "trans": "보라, 내가 앞으로(동쪽으로) 가도 그가 없고, 뒤로(서쪽으로) (가도) 내가 그를 깨닫지 못한다.",
     "words": [
       {
         "g": "הֵן"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:9",
-    "trans": "",
+    "trans": "왼쪽으로, 그가 일하실 때에 내가 그를 보지 못하고, 그가 오른쪽으로 숨으시니 내가 보지 못한다.",
     "words": [
       {
         "g": "שְׂמֹאול"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:10",
-    "trans": "",
+    "trans": "그러나 그는 나와 함께 있는 길을 아시니, 그가 나를 시험하시면 내가 금처럼 나오리라.",
     "words": [
       {
         "g": "כִּי־יָדַע"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:11",
-    "trans": "",
+    "trans": "그의 걸음을 나의 발이 굳게 잡았고, 그의 길을 내가 지켜 기울지 않았다.",
     "words": [
       {
         "g": "בַּאֲשֻׁרוֹ"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:12",
-    "trans": "",
+    "trans": "그의 입술의 명령에서 내가 떠나지 않았고, 나의 정한 몫(후키)보다 그의 입의 말씀들을 간직하였다.",
     "words": [
       {
         "g": "מִצְוַת"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:13",
-    "trans": "",
+    "trans": "그러나 그는 하나이시니(베에하드), 누가 그를 돌이키겠느냐? 그리고 그의 영혼(나프쇼)이 원하시면 그가 행하신다.",
     "words": [
       {
         "g": "וְהוּא"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:14",
-    "trans": "",
+    "trans": "그가 나를 위하여 정하신 것(후키)을 이루실 것이니, 이와 같은 것들이 그에게 많다.",
     "words": [
       {
         "g": "כִּי"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:15",
-    "trans": "",
+    "trans": "그러므로 내가 그의 얼굴 앞에서 놀라니, 내가 깨달으면 그에게서 두려워한다.",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:16",
-    "trans": "",
+    "trans": "하나님(엘)이 내 마음을 약하게 하셨고(헤라크), 전능자(샤다이)가 나를 놀라게 하셨다.",
     "words": [
       {
         "g": "וְאֵל"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob23'] = [
   },
   {
     "ref": "욥기 23:17",
-    "trans": "",
+    "trans": "내가 어둠 앞에서 끊어지지 않았고, 그가 내 얼굴에서 짙은 어둠(오펠)을 가리지 않으셨기 때문이다.\"",
     "words": [
       {
         "g": "כִּי־לֹא"

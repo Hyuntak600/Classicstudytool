@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   {
     "ref": "욥기 21:1",
-    "trans": "",
+    "trans": "그리고 욥이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:2",
-    "trans": "",
+    "trans": "\"나의 말을 듣고 들으라, 그리고 이것이 너희의 위로(탄후모테켐)가 되게 하라.",
     "words": [
       {
         "g": "שִׁמְעוּ"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:3",
-    "trans": "",
+    "trans": "나를 참으라, 그러면 내가 말하리라. 그리고 내가 말한 뒤에 네가 비웃으라.",
     "words": [
       {
         "g": "שָׂאוּנִי"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:4",
-    "trans": "",
+    "trans": "나로 말하면, 나의 탄식이 사람(아담)에게 (하는 것)이냐? 그리고 어찌 나의 영(루아흐)이 짧지(조급하지) 않겠느냐?",
     "words": [
       {
         "g": "הֶאָנֹכִי"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:5",
-    "trans": "",
+    "trans": "나를 향하여 얼굴을 돌리고 놀라라, 그리고 손을 입 위에 두라.",
     "words": [
       {
         "g": "פְּנוּ־אֵלַי"
@@ -113,7 +113,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:6",
-    "trans": "",
+    "trans": "그리고 내가 기억하면 내가 놀라고, 떨림(팔라추트)이 내 살을 잡는다.",
     "words": [
       {
         "g": "וְאִם־זָכַרְתִּי"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:7",
-    "trans": "",
+    "trans": "어찌하여 악인들이 살고, 늙고, 또한 재산이 강하여지느냐?",
     "words": [
       {
         "g": "מַדּוּעַ"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:8",
-    "trans": "",
+    "trans": "그들의 씨가 그들 앞에서 그들과 함께 굳게 서고, 그들의 후손들이 그들의 눈 앞에 (있다).",
     "words": [
       {
         "g": "זַרְעָם"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:9",
-    "trans": "",
+    "trans": "그들의 집들은 두려움 없이 평안(샬롬)하고, 하나님(엘로아흐)의 막대기가 그들 위에 있지 않다.",
     "words": [
       {
         "g": "בָּתֵּיהֶם"
@@ -213,7 +213,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:10",
-    "trans": "",
+    "trans": "그의 수소가 새끼를 배게 하고 실패하지 않으며, 그의 암소가 새끼를 낳고 잃지 않는다.",
     "words": [
       {
         "g": "שׁוֹרוֹ"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:11",
-    "trans": "",
+    "trans": "그들이 그들의 아이들을 양 떼처럼 내보내고, 그들의 아이들이 춤춘다.",
     "words": [
       {
         "g": "יְשַׁלְּחוּ"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:12",
-    "trans": "",
+    "trans": "그들이 소고와 수금으로 (노래를) 높이고, 피리 소리에 기뻐한다.",
     "words": [
       {
         "g": "יִשְׂאוּ"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:13",
-    "trans": "",
+    "trans": "그들이 그들의 날들을 좋은 것 가운데 다 보내고, 순간에 스올로 내려간다.",
     "words": [
       {
         "g": "יבלו"
@@ -316,7 +316,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:14",
-    "trans": "",
+    "trans": "그리고 그들이 하나님(엘)께 말한다. '우리에게서 떠나소서. 당신의 길들의 지식을 우리가 원하지 않습니다.",
     "words": [
       {
         "g": "וַיֹּאמְרוּ"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:15",
-    "trans": "",
+    "trans": "전능자(샤다이)가 무엇이기에 우리가 그를 섬기며, 우리가 그에게 간구하면 무엇이 유익하겠습니까?'",
     "words": [
       {
         "g": "מַה־שַׁדַּי"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:16",
-    "trans": "",
+    "trans": "보라, 그들의 좋은 것이 그들의 손에 있지 않으니, 악인들의 모략(아차트)은 나에게서 멀다.",
     "words": [
       {
         "g": "הֵן"
@@ -400,7 +400,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:17",
-    "trans": "",
+    "trans": "악인들의 등불이 얼마나 자주 꺼지며, 그들의 재앙(에드)이 그들 위에 오며, 그가 그의 코(진노)로 고통들(하발림)을 나누어 주시느냐?",
     "words": [
       {
         "g": "כַּמָּה"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:18",
-    "trans": "",
+    "trans": "그들이 바람 앞의 짚 같으며, 폭풍이 훔쳐 가는 겨 같으냐?",
     "words": [
       {
         "g": "יִהְיוּ"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:19",
-    "trans": "",
+    "trans": "하나님(엘로아흐)이 그의 악(오노)을 그의 아들들을 위하여 쌓아 두신다 (너희가 말하나), 그가 그에게 갚으셔서 그가 알게 하시라.",
     "words": [
       {
         "g": "אֱלוֹהַּ"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:20",
-    "trans": "",
+    "trans": "그의 눈이 그의 멸망(키도)을 보고, 전능자(샤다이)의 분노를 그가 마시게 하라.",
     "words": [
       {
         "g": "יִרְאוּ"
@@ -509,7 +509,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:21",
-    "trans": "",
+    "trans": "그의 뒤에 그의 집에 그의 즐거움이 무엇이냐, 그의 달들의 수가 끊어졌을 때에?",
     "words": [
       {
         "g": "כִּי"
@@ -537,7 +537,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:22",
-    "trans": "",
+    "trans": "하나님(엘)께 누가 지식을 가르치겠느냐? 그는 높은 자들을 재판하시는데.",
     "words": [
       {
         "g": "הַלְאֵל"
@@ -559,7 +559,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:23",
-    "trans": "",
+    "trans": "이 사람은 그의 온전함(툼)의 바로 그 가운데서 죽으니, 온전히 평안하고 안정되었다.",
     "words": [
       {
         "g": "זֶה"
@@ -587,7 +587,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:24",
-    "trans": "",
+    "trans": "그의 젖통들(아티나우)이 젖으로 가득하고, 그의 뼈들의 골수가 촉촉하다.",
     "words": [
       {
         "g": "עֲטִינָיו"
@@ -612,7 +612,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:25",
-    "trans": "",
+    "trans": "그리고 저 사람은 쓰라린 영혼(네페쉬 마라)으로 죽으니, 좋은 것을 먹지 못하였다.",
     "words": [
       {
         "g": "וְזֶה"
@@ -637,7 +637,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:26",
-    "trans": "",
+    "trans": "함께 그들이 티끌 위에 눕고, 구더기가 그들 위를 덮는다.",
     "words": [
       {
         "g": "יַחַד"
@@ -662,7 +662,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:27",
-    "trans": "",
+    "trans": "보라, 내가 너희의 생각들과, 너희가 나를 향하여 폭력으로 꾀하는(타흐모수) 계략들을 안다.",
     "words": [
       {
         "g": "הֵן"
@@ -687,7 +687,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:28",
-    "trans": "",
+    "trans": "너희가 말하기를 '귀족(나디브)의 집이 어디 있으며, 악인들의 거하는 장막이 어디 있느냐?' 하는구나.",
     "words": [
       {
         "g": "כִּי"
@@ -718,7 +718,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:29",
-    "trans": "",
+    "trans": "너희가 길을 지나가는 자들에게 묻지 않았느냐? 그들의 표징들(오토탐)을 너희가 알아보지 못하느냐?",
     "words": [
       {
         "g": "הֲלֹא"
@@ -746,7 +746,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:30",
-    "trans": "",
+    "trans": "재앙(에드)의 날에 악인이 아껴지고, 분노의 날에 그들이 이끌려 나간다는 것을.",
     "words": [
       {
         "g": "כִּי"
@@ -777,7 +777,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:31",
-    "trans": "",
+    "trans": "누가 그의 얼굴에 대고 그의 길을 알리며, 그가 행한 것을 누가 그에게 갚겠느냐?",
     "words": [
       {
         "g": "מִי־יַגִּיד"
@@ -802,7 +802,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:32",
-    "trans": "",
+    "trans": "그리고 그는 무덤으로 운반되고, 무덤 더미 위에서 (사람들이) 지킨다.",
     "words": [
       {
         "g": "וְהוּא"
@@ -824,7 +824,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:33",
-    "trans": "",
+    "trans": "골짜기의 흙덩이들이 그에게 달고, 그의 뒤로 모든 사람(아담)이 끌려가며, 그의 앞으로도 셀 수 없다.",
     "words": [
       {
         "g": "מָתְקוּ־לוֹ"
@@ -858,7 +858,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob21'] = [
   },
   {
     "ref": "욥기 21:34",
-    "trans": "",
+    "trans": "그런데 어찌 너희가 헛되이(헤벨) 나를 위로하느냐? 너희의 대답들에는 배신(마알)만 남았다.\"",
     "words": [
       {
         "g": "וְאֵיךְ"
