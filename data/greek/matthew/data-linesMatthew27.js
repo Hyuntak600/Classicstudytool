@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   {
     "ref": "마태복음 27:1",
-    "trans": "",
+    "trans": "그리고 새벽이 되었을 때에 모든 대제사장들과 백성의 장로들이 예수를 죽이려고 그를 대적하여 의논하였다",
     "words": [
       {
         "g": "Πρωΐας"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:2",
-    "trans": "",
+    "trans": "그리고 그를 묶어 끌고 가서 총독(헤게몬) 빌라도에게 넘겨주었다",
     "words": [
       {
         "g": "καὶ"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:3",
-    "trans": "",
+    "trans": "그때에 그를 넘겨준 유다가 그가 정죄된 것을 보고 뉘우쳐(메타멜레테이스) 은 삼십을 대제사장들과 장로들에게 돌려주며",
     "words": [
       {
         "g": "Τότε"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:4",
-    "trans": "",
+    "trans": "말하였다. \"내가 무죄한(아토온) 피를 넘겨주어 죄를 지었다(헤마르톤).\" 그러나 그들이 말하였다. \"그것이 우리와 무슨 상관이냐? 네가 보라(알아서 하라).\"",
     "words": [
       {
         "g": "λέγων·"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:5",
-    "trans": "",
+    "trans": "그러자 그가 은을 성소에 던지고 물러가서 가서 스스로 목을 매었다(아펭크사토)",
     "words": [
       {
         "g": "Καὶ"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:6",
-    "trans": "",
+    "trans": "그런데 대제사장들이 은을 가지고 말하였다. \"이것을 성전 금고(코르바나스)에 넣는 것은 합당하지 않다. 이는 이것이 피값(티메 하이마토스)이기 때문이다.\"",
     "words": [
       {
         "g": "Οἱ"
@@ -307,7 +307,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:7",
-    "trans": "",
+    "trans": "그리고 그들이 의논하고 그것으로 토기장이(케라메우스)의 밭을 사서 나그네들의 묘지로 삼았다",
     "words": [
       {
         "g": "συμβούλιον"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:8",
-    "trans": "",
+    "trans": "그러므로 저 밭이 오늘까지 피의 밭이라 불린다",
     "words": [
       {
         "g": "διὸ"
@@ -393,7 +393,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:9",
-    "trans": "",
+    "trans": "그때에 선지자 예레미야를 통하여 말씀하신 것이 이루어졌으니 이르시기를 \"그리고 그들이 은 삼십, 곧 값 매겨진 자의 값, 이스라엘의 아들들 중에서 그들이 값 매긴(에티메산토) 그 값을 가지고",
     "words": [
       {
         "g": "τότε"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:10",
-    "trans": "",
+    "trans": "그것들을 토기장이의 밭 값으로 주었으니, 주께서 나에게 지시하신 대로이다\" 하였다",
     "words": [
       {
         "g": "καὶ"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:11",
-    "trans": "",
+    "trans": "그런데 예수께서 총독 앞에 서셨다. 그러자 총독이 그에게 물어 말하였다. \"네가 유대인들의 왕이냐?\" 예수께서 말씀하셨다. \"네가 말한다.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -594,7 +594,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:12",
-    "trans": "",
+    "trans": "그리고 대제사장들과 장로들에게 고발당할(카테고레이스타이) 때에 그가 아무 대답도 하지 않으셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -637,7 +637,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:13",
-    "trans": "",
+    "trans": "그때에 빌라도가 그에게 말하였다. \"그들이 너를 대적하여 얼마나 많이 증언하는지 듣지 못하느냐?\"",
     "words": [
       {
         "g": "Τότε"
@@ -674,7 +674,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:14",
-    "trans": "",
+    "trans": "그러나 그가 한 마디(레마)에도 그에게 대답하지 않으시니, 총독이 심히 놀랍게 여겼다",
     "words": [
       {
         "g": "Καὶ"
@@ -720,7 +720,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:15",
-    "trans": "",
+    "trans": "그런데 명절마다 총독이 무리가 원하는 죄수(데스미오스) 하나를 그들에게 놓아주는 관례가 있었다",
     "words": [
       {
         "g": "Κατὰ"
@@ -766,7 +766,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:16",
-    "trans": "",
+    "trans": "그런데 그때에 그들에게 바라바라 하는 예수라는 유명한(에피세몬) 죄수가 있었다",
     "words": [
       {
         "g": "εἶχον"
@@ -797,7 +797,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:17",
-    "trans": "",
+    "trans": "그러므로 그들이 모였을 때에 빌라도가 그들에게 말하였다. \"너희는 내가 누구를 너희에게 놓아주기를 원하느냐? 바라바 예수냐, 그리스도라 하는 예수냐?\"",
     "words": [
       {
         "g": "συνηγμένων"
@@ -861,7 +861,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:18",
-    "trans": "",
+    "trans": "이는 그가 그들이 시기(프토노스) 때문에 그를 넘겨준 줄을 알았기 때문이다",
     "words": [
       {
         "g": "ᾔδει"
@@ -889,7 +889,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:19",
-    "trans": "",
+    "trans": "그런데 그가 재판석(베마)에 앉아 있을 때에 그의 아내가 그에게 사람을 보내어 말하였다. \"당신은 저 의인과 상관하지 마소서. 이는 오늘 꿈(오나르)에 내가 그 사람 때문에 많이 고통을 받았기 때문입니다.\"",
     "words": [
       {
         "g": "Καθημένου"
@@ -977,7 +977,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:20",
-    "trans": "",
+    "trans": "그러나 대제사장들과 장로들이 무리들을 설득하여(에페이산) 바라바를 달라 하고 예수를 죽이게 하였다",
     "words": [
       {
         "g": "Οἱ"
@@ -1035,7 +1035,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:21",
-    "trans": "",
+    "trans": "그러자 총독이 대답하여 그들에게 말하였다. \"너희는 둘 중에 내가 누구를 너희에게 놓아주기를 원하느냐?\" 그러자 그들이 말하였다. \"바라바입니다.\"",
     "words": [
       {
         "g": "Ἀποκριθεὶς"
@@ -1096,7 +1096,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:22",
-    "trans": "",
+    "trans": "빌라도가 그들에게 말하였다. \"그러면 그리스도라 하는 예수를 내가 어떻게 하랴?\" 모두가 말하였다. \"그가 십자가에 못 박히게 하소서(스타우로테토).\"",
     "words": [
       {
         "g": "Λέγει"
@@ -1145,7 +1145,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:23",
-    "trans": "",
+    "trans": "그러자 그가 말하였다. \"도대체 그가 무슨 악을 행하였느냐?\" 그러나 그들이 더욱 소리 질러 말하였다. \"그가 십자가에 못 박히게 하소서.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -1191,7 +1191,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:24",
-    "trans": "",
+    "trans": "그런데 빌라도가 아무 소용이 없고 오히려 소란이 일어나는 것을 보고, 물을 가져다가 무리 앞에서 손을 씻으며 말하였다. \"나는 이 피에 대하여 무죄하다. 너희가 보라.\"",
     "words": [
       {
         "g": "Ἰδὼν"
@@ -1282,7 +1282,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:25",
-    "trans": "",
+    "trans": "그러자 온 백성이 대답하여 말하였다. \"그의 피가 우리와 우리 자녀들에게 (돌아올지어다).\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1337,7 +1337,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:26",
-    "trans": "",
+    "trans": "그때에 그가 바라바를 그들에게 놓아주고, 예수는 채찍질하여(프라겔로사스) 십자가에 못 박히도록 넘겨주었다",
     "words": [
       {
         "g": "Τότε"
@@ -1380,7 +1380,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:27",
-    "trans": "",
+    "trans": "그때에 총독의 군인들이 예수를 총독 관저(프라이토리온)로 데리고 가서 온 부대(스페이라)를 그에게로 모았다",
     "words": [
       {
         "g": "Τότε"
@@ -1438,7 +1438,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:28",
-    "trans": "",
+    "trans": "그리고 그의 옷을 벗기고 주홍색 망토(클라뮈스 콕키네)를 그에게 입혔다",
     "words": [
       {
         "g": "καὶ"
@@ -1466,7 +1466,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:29",
-    "trans": "",
+    "trans": "그리고 가시들(아칸타이)로 관(스테파노스)을 엮어 그의 머리에 씌우고 그의 오른손에 갈대(칼라모스)를 쥐게 하고, 그 앞에 무릎을 꿇고 그를 조롱하며 말하였다. \"평안하라(카이레), 유대인들의 왕이여.\"",
     "words": [
       {
         "g": "καὶ"
@@ -1554,7 +1554,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:30",
-    "trans": "",
+    "trans": "그리고 그에게 침을 뱉고 갈대를 가져다가 그의 머리를 쳤다",
     "words": [
       {
         "g": "καὶ"
@@ -1600,7 +1600,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:31",
-    "trans": "",
+    "trans": "그리고 그를 조롱한 후에 망토를 벗기고 그의 옷들을 입혀 십자가에 못 박으려고 끌고 나갔다",
     "words": [
       {
         "g": "Καὶ"
@@ -1667,7 +1667,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:32",
-    "trans": "",
+    "trans": "그리고 그들이 나가다가 시몬이라는 이름의 구레네 사람을 만나, 이 사람에게 억지로 시켜(엥가류산) 그의 십자가(스타우로스)를 지게 하였다",
     "words": [
       {
         "g": "Ἐξερχόμενοι"
@@ -1716,7 +1716,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:33",
-    "trans": "",
+    "trans": "그리고 그들이 골고다라 하는 곳, 곧 해골(크라니온)의 곳이라 하는 곳에 이르러",
     "words": [
       {
         "g": "Καὶ"
@@ -1756,7 +1756,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:34",
-    "trans": "",
+    "trans": "쓸개(콜레) 탄 포도주를 그에게 주어 마시게 하였으나, 그가 맛보시고는 마시려 하지 않으셨다",
     "words": [
       {
         "g": "ἔδωκαν"
@@ -1799,7 +1799,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:35",
-    "trans": "",
+    "trans": "그리고 그들이 그를 십자가에 못 박고 제비(클레로스)를 던져 그의 옷들을 나누었다",
     "words": [
       {
         "g": "Σταυρώσαντες"
@@ -1833,7 +1833,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:36",
-    "trans": "",
+    "trans": "그리고 거기 앉아 그를 지켰다",
     "words": [
       {
         "g": "καὶ"
@@ -1855,7 +1855,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:37",
-    "trans": "",
+    "trans": "그리고 그의 머리 위에 그의 죄패(아이티아)를 기록하여 붙였으니 \"이는 유대인들의 왕 예수이다\"라 하였다",
     "words": [
       {
         "g": "καὶ"
@@ -1913,7 +1913,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:38",
-    "trans": "",
+    "trans": "그때에 두 강도가 그와 함께 십자가에 못 박히니, 하나는 오른편에, 하나는 왼편에 있었다",
     "words": [
       {
         "g": "Τότε"
@@ -1959,7 +1959,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:39",
-    "trans": "",
+    "trans": "그리고 지나가는 자들이 그들의 머리를 흔들며 그를 모독하여(에블라스페문)",
     "words": [
       {
         "g": "Οἱ"
@@ -1993,7 +1993,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:40",
-    "trans": "",
+    "trans": "말하였다. \"성소를 헐고 사흘 만에 짓는 자여, 너 자신을 구원하라. 만일 네가 하나님의 아들이거든 십자가에서 내려오라.\"",
     "words": [
       {
         "g": "καὶ"
@@ -2069,7 +2069,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:41",
-    "trans": "",
+    "trans": "그와 같이 대제사장들도 서기관들과 장로들과 함께 조롱하며 말하였다.",
     "words": [
       {
         "g": "Ὁμοίως"
@@ -2109,7 +2109,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:42",
-    "trans": "",
+    "trans": "\"그가 남들은 구원하였으나 자기는 구원할 수 없도다. 그가 이스라엘의 왕이니 지금 십자가에서 내려올지어다. 그러면 우리가 그를 믿으리라.",
     "words": [
       {
         "g": "Ἄλλους"
@@ -2170,7 +2170,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:43",
-    "trans": "",
+    "trans": "그가 하나님을 신뢰하였으니(페포이텐), 하나님이 그를 원하시면 지금 그를 건지실지어다(뤼사스토). 이는 그가 '나는 하나님의 아들이다' 하였기 때문이다.\"",
     "words": [
       {
         "g": "πέποιθεν"
@@ -2222,7 +2222,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:44",
-    "trans": "",
+    "trans": "그와 함께 십자가에 못 박힌 강도들도 그와 같이 그를 욕하였다(오네이디존)",
     "words": [
       {
         "g": "Τὸ"
@@ -2265,7 +2265,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:45",
-    "trans": "",
+    "trans": "그런데 제육시부터 제구시까지 온 땅에 어두움(스코토스)이 있었다",
     "words": [
       {
         "g": "Ἀπὸ"
@@ -2311,7 +2311,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:46",
-    "trans": "",
+    "trans": "그런데 제구시쯤에 예수께서 큰 소리로 부르짖어(아네보에센) 말씀하셨다. \"엘리 엘리 레마 사박타니?\" 이는 \"나의 하나님, 나의 하나님, 어찌하여 나를 버리셨나이까(엥카텔리페스)?\"이다.",
     "words": [
       {
         "g": "περὶ"
@@ -2390,7 +2390,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:47",
-    "trans": "",
+    "trans": "그런데 거기 섰던 자들 중 어떤 이들이 듣고 말하였다. \"이 사람이 엘리야를 부른다.\"",
     "words": [
       {
         "g": "Τινὲς"
@@ -2430,7 +2430,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:48",
-    "trans": "",
+    "trans": "그리고 곧 그들 중 하나가 달려가서 해면(스풍고스)을 가져다가 신 포도주(옥소스)에 적시어 갈대에 꿰어 그에게 마시게 하였다",
     "words": [
       {
         "g": "καὶ"
@@ -2488,7 +2488,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:49",
-    "trans": "",
+    "trans": "그러나 나머지는 말하였다. \"두라, 엘리야가 와서 그를 구원하는지 보자.\"",
     "words": [
       {
         "g": "Οἱ"
@@ -2528,7 +2528,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:50",
-    "trans": "",
+    "trans": "그런데 예수께서 다시 큰 소리로 부르짖으시고 영(프뉴마)을 보내셨다(아페켄)",
     "words": [
       {
         "g": "Ὁ"
@@ -2565,7 +2565,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:51",
-    "trans": "",
+    "trans": "그리고 보라, 성소의 휘장(카타페타스마)이 위에서부터 아래까지 둘로 찢어졌고(에스키스테), 땅이 흔들렸고 바위들이 갈라졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -2635,7 +2635,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:52",
-    "trans": "",
+    "trans": "그리고 무덤들이 열리고 잠든(케코이메메논) 성도들의 많은 몸들이 일으켜졌다",
     "words": [
       {
         "g": "καὶ"
@@ -2675,7 +2675,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:53",
-    "trans": "",
+    "trans": "그리고 그의 일으켜지심(에게르시스) 후에 무덤들에서 나와서 거룩한 도시에 들어가 많은 사람에게 나타났다(에네파니스테산)",
     "words": [
       {
         "g": "καὶ"
@@ -2733,7 +2733,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:54",
-    "trans": "",
+    "trans": "그런데 백부장(헤카톤타르코스)과 그와 함께 예수를 지키던 자들이 지진과 일어난 일들을 보고 심히 두려워하여 말하였다. \"참으로 이는 하나님의 아들이었다.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -2812,7 +2812,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:55",
-    "trans": "",
+    "trans": "그런데 거기에 많은 여자들이 멀리서 바라보고 있었으니, 그들은 갈릴리에서부터 예수를 따르며 그를 섬기던(디아코누사이) 자들이었다",
     "words": [
       {
         "g": "Ἦσαν"
@@ -2870,7 +2870,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:56",
-    "trans": "",
+    "trans": "그들 중에는 막달라 마리아와 야고보와 요셉의 어머니 마리아와 세베대의 아들들의 어머니가 있었다",
     "words": [
       {
         "g": "ἐν"
@@ -2937,7 +2937,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:57",
-    "trans": "",
+    "trans": "그런데 저녁이 되었을 때에 아리마대 출신의 부자 한 사람이 왔으니 이름은 요셉이요, 그도 예수의 제자가 된(에마테튜테) 자였다",
     "words": [
       {
         "g": "Ὀψίας"
@@ -2992,7 +2992,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:58",
-    "trans": "",
+    "trans": "이 사람이 빌라도에게 나아가 예수의 몸을 달라고 구하니, 그때에 빌라도가 내주라고 명하였다",
     "words": [
       {
         "g": "οὗτος"
@@ -3041,7 +3041,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:59",
-    "trans": "",
+    "trans": "그리고 요셉이 그 몸을 가져다가 깨끗한 세마포(신돈)로 싸서",
     "words": [
       {
         "g": "καὶ"
@@ -3081,7 +3081,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:60",
-    "trans": "",
+    "trans": "바위에 판(엘라토메센) 그의 새 무덤에 그것을 두고, 큰 돌을 무덤 문에 굴려 놓고 떠나갔다",
     "words": [
       {
         "g": "καὶ"
@@ -3154,7 +3154,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:61",
-    "trans": "",
+    "trans": "그런데 거기에 막달라 마리아와 다른 마리아가 무덤 맞은편에 앉아 있었다",
     "words": [
       {
         "g": "Ἦν"
@@ -3203,7 +3203,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:62",
-    "trans": "",
+    "trans": "그런데 그다음 날, 곧 준비일(파라스큐에) 다음 날에 대제사장들과 바리새인들이 빌라도에게 모여",
     "words": [
       {
         "g": "Τῇ"
@@ -3258,7 +3258,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:63",
-    "trans": "",
+    "trans": "말하였다. \"주여, 저 속이는 자(플라노스)가 살아 있을 때에 '내가 사흘 후에 일어나리라' 한 것을 우리가 기억하였습니다.",
     "words": [
       {
         "g": "λέγοντες·"
@@ -3307,7 +3307,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:64",
-    "trans": "",
+    "trans": "그러므로 무덤을 사흘째 되는 날까지 굳게 지키라고(아스팔리스테나이) 명하소서. 그의 제자들이 와서 그를 도둑질하여 가고 백성에게 '그가 죽은 자들 가운데서 일으켜졌다' 하면, 마지막 속임(플라네)이 처음 것보다 더 나쁠까 하나이다.\"",
     "words": [
       {
         "g": "κέλευσον"
@@ -3410,7 +3410,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:65",
-    "trans": "",
+    "trans": "빌라도가 그들에게 말하였다. \"너희에게 경비병(쿠스토디아)이 있으니 가서 너희가 아는 대로 굳게 지키라.\"",
     "words": [
       {
         "g": "Ἔφη"
@@ -3447,7 +3447,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew27'] = [
   },
   {
     "ref": "마태복음 27:66",
-    "trans": "",
+    "trans": "그러자 그들이 가서 돌을 봉인하고(스프라기산테스) 경비병과 함께 무덤을 굳게 지켰다",
     "words": [
       {
         "g": "οἱ"
