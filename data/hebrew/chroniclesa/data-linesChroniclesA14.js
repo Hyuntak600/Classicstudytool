@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   {
     "ref": "역대상 14:1",
-    "trans": "",
+    "trans": "그리고 두로 왕 후람이 다윗에게 사자들과 백향목 나무와 석수들과 목수들을 보내어 그를 위하여 집을 짓게 하였다",
     "words": [
       {
         "g": "וַיִּשְׁלַח"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:2",
-    "trans": "",
+    "trans": "그리고 다윗이 여호와께서 그를 이스라엘 위에 왕으로 굳게 세우셨음을 알았으니, 그의 백성 이스라엘 때문에 그의 왕국이 위로 높여졌다",
     "words": [
       {
         "g": "וַיֵּדַע"
@@ -95,7 +95,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:3",
-    "trans": "",
+    "trans": "그리고 다윗이 예루살렘에서 아내들을 더 취하였다. 그리고 다윗이 아들들과 딸들을 더 낳았다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:4",
-    "trans": "",
+    "trans": "그리고 이것들은 그가 예루살렘에서 얻은 자녀들(하옐루딤)의 이름들이다. 삼무아와 소밥, 나단과 솔로몬과",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:5",
-    "trans": "",
+    "trans": "그리고 입할과 엘리수아와 엘벨렛과",
     "words": [
       {
         "g": "וְיִבְחָר"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:6",
-    "trans": "",
+    "trans": "그리고 노가와 네벡과 야비아와",
     "words": [
       {
         "g": "וְנֹגַהּ"
@@ -201,7 +201,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:7",
-    "trans": "",
+    "trans": "그리고 엘리사마와 브엘랴다와 엘리벨렛이었다",
     "words": [
       {
         "g": "וֶאֱלִישָׁמָע"
@@ -217,7 +217,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:8",
-    "trans": "",
+    "trans": "그리고 블레셋 사람들이 다윗이 온 이스라엘 위에 왕으로 기름 부음을 받았다는 것을 들었다. 그리고 모든 블레셋 사람들이 다윗을 찾으러 올라왔다. 그리고 다윗이 듣고 그들 앞으로 나갔다",
     "words": [
       {
         "g": "וַיִּשְׁמְעוּ"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:9",
-    "trans": "",
+    "trans": "그리고 블레셋 사람들이 와서 르바임 골짜기를 휩쓸었다(바이프셰투)",
     "words": [
       {
         "g": "וּפְלִשְׁתִּים"
@@ -288,7 +288,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:10",
-    "trans": "",
+    "trans": "그리고 다윗이 하나님께 물어 말하였다. \"내가 블레셋 사람들을 향하여 올라가리이까? 그리고 당신께서 그들을 나의 손에 주시겠습니까?\" 그리고 여호와께서 그에게 말씀하셨다. \"올라가라. 그러면 내가 그들을 너의 손에 주리라.\"",
     "words": [
       {
         "g": "וַיִּשְׁאַל"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:11",
-    "trans": "",
+    "trans": "그리고 그들이 바알브라심으로 올라갔다. 그리고 다윗이 거기에서 그들을 쳤다. 그리고 다윗이 말하였다. \"하나님께서 나의 손으로 나의 원수들을 물이 터지듯(케페레츠 마임) 터뜨리셨다.\" 그러므로 그들이 그곳의 이름을 바알브라심이라 불렀다",
     "words": [
       {
         "g": "וַיַּעֲלוּ"
@@ -401,7 +401,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:12",
-    "trans": "",
+    "trans": "그리고 그들이 거기에 그들의 신들을 버렸다. 그리고 다윗이 말하였다. 그리고 그것들이 불로 태워졌다",
     "words": [
       {
         "g": "וַיַּעַזְבוּ־שָׁם"
@@ -426,7 +426,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:13",
-    "trans": "",
+    "trans": "그리고 블레셋 사람들이 다시 골짜기를 휩쓸었다",
     "words": [
       {
         "g": "וַיֹּסִיפוּ"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:14",
-    "trans": "",
+    "trans": "그리고 다윗이 다시 하나님께 물었다. 그리고 하나님께서 그에게 말씀하셨다. \"그들의 뒤를 따라 올라가지 말고 그들에게서 돌이켜 뽕나무들(베카임) 맞은편에서 그들에게 오라.",
     "words": [
       {
         "g": "וַיִּשְׁאַל"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:15",
-    "trans": "",
+    "trans": "그리고 네가 뽕나무들 꼭대기에서 걸음 소리를 들을 때에 너는 전쟁에 나가라, 하나님께서 블레셋 사람들의 진을 치려고 너의 앞에 나가셨기 때문이다.\"",
     "words": [
       {
         "g": "וִיהִי"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:16",
-    "trans": "",
+    "trans": "그리고 다윗이 하나님께서 그에게 명령하신 대로 행하였다. 그리고 그들이 기브온에서부터 게셀까지 블레셋 사람들의 진을 쳤다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -592,7 +592,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA14'] = [
   },
   {
     "ref": "역대상 14:17",
-    "trans": "",
+    "trans": "그리고 다윗의 이름이 모든 땅에 나갔다. 그리고 여호와께서 그에 대한 두려움(파흐도)을 모든 민족들 위에 두셨다",
     "words": [
       {
         "g": "וַיֵּצֵא"

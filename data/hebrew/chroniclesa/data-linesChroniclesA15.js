@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   {
     "ref": "역대상 15:1",
-    "trans": "",
+    "trans": "그리고 그가 다윗의 성에서 그를 위하여 집들을 지었다. 그리고 그가 하나님의 궤를 위하여 곳을 준비하고 그것을 위하여 장막을 쳤다",
     "words": [
       {
         "g": "וַיַּעַשׂ־לוֹ"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:2",
-    "trans": "",
+    "trans": "그때에 다윗이 말하였다. \"레위인들 외에는 하나님의 궤를 메지 말라, 여호와께서 그들을 택하시어 여호와의 궤를 메고 영원까지 그를 섬기게 하셨기 때문이다.\"",
     "words": [
       {
         "g": "אָז"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:3",
-    "trans": "",
+    "trans": "그리고 다윗이 여호와의 궤를 그가 그것을 위하여 준비한 그것의 곳으로 올라오게 하려고 온 이스라엘을 예루살렘으로 모았다",
     "words": [
       {
         "g": "וַיַּקְהֵל"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:4",
-    "trans": "",
+    "trans": "그리고 다윗이 아론의 아들들과 레위인들을 모았다",
     "words": [
       {
         "g": "וַיֶּאֱסֹף"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:5",
-    "trans": "",
+    "trans": "그핫의 자손들 중에서 지휘관 우리엘과 그의 형제들 백이십,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:6",
-    "trans": "",
+    "trans": "므라리의 자손들 중에서 지휘관 아사야와 그의 형제들 이백이십,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -213,7 +213,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:7",
-    "trans": "",
+    "trans": "게르솜의 자손들 중에서 지휘관 요엘과 그의 형제들 백삼십,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:8",
-    "trans": "",
+    "trans": "엘리사반의 자손들 중에서 지휘관 스마야와 그의 형제들 이백,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:9",
-    "trans": "",
+    "trans": "헤브론의 자손들 중에서 지휘관 엘리엘과 그의 형제들 팔십,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:10",
-    "trans": "",
+    "trans": "웃시엘의 자손들 중에서 지휘관 암미나답과 그의 형제들 백십이였다",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:11",
-    "trans": "",
+    "trans": "그리고 다윗이 제사장 사독과 아비아달과 레위인들 우리엘, 아사야와 요엘, 스마야와 엘리엘과 암미나답을 불렀다",
     "words": [
       {
         "g": "וַיִּקְרָא"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:12",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말하였다. \"너희는 레위인들의 조상들의 우두머리들이다. 너희와 너희의 형제들은 자신을 거룩하게 하라(히트카데슈). 그리고 이스라엘의 하나님 여호와의 궤를 내가 그것을 위하여 준비한 곳으로 올라오게 하라.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -423,7 +423,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:13",
-    "trans": "",
+    "trans": "처음에 너희가 (메지) 않았기 때문에 여호와 우리의 하나님께서 우리를 깨뜨리셨으니(파라츠), 우리가 그를 규례대로(캄미쉬파트) 구하지 않았기 때문이다.\"",
     "words": [
       {
         "g": "כִּי"
@@ -463,7 +463,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:14",
-    "trans": "",
+    "trans": "그리고 제사장들과 레위인들이 이스라엘의 하나님 여호와의 궤를 올라오게 하려고 자신을 거룩하게 하였다",
     "words": [
       {
         "g": "וַיִּתְקַדְּשׁוּ"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:15",
-    "trans": "",
+    "trans": "그리고 레위인들의 자손들이 하나님의 궤를 모세가 여호와의 말씀대로 명령한 대로 그들의 어깨 위에 채(모토트)로 메었다",
     "words": [
       {
         "g": "וַיִּשְׂאוּ"
@@ -540,7 +540,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:16",
-    "trans": "",
+    "trans": "그리고 다윗이 레위인들의 지휘관들에게 말하여, 그들의 형제들, 노래하는 자들을 노래의 악기들, 비파들과 수금들과 제금들로 세워 소리를 높여 기쁨으로 크게 울리게(마슈미임) 하라 하였다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:17",
-    "trans": "",
+    "trans": "그리고 레위인들이 요엘의 아들 헤만과, 그의 형제들 중에서 베레갸의 아들 아삽과, 그들의 형제들 므라리의 자손들 중에서 구사야의 아들 에단을 세웠다",
     "words": [
       {
         "g": "וַיַּעֲמִידוּ"
@@ -635,7 +635,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:18",
-    "trans": "",
+    "trans": "그리고 그들과 함께 둘째 (서열의) 그들의 형제들, 스가랴, 벤과 야아시엘과 스미라못과 여히엘과 운니, 엘리압과 브나야와 마아세야와 맛디디야와 엘리블레후와 믹네야와 오벧에돔과 여이엘, 문지기들이었다",
     "words": [
       {
         "g": "וְעִמָּהֶם"
@@ -699,7 +699,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:19",
-    "trans": "",
+    "trans": "그리고 노래하는 자들 헤만, 아삽과 에단은 놋 제금들로 크게 울렸다",
     "words": [
       {
         "g": "וְהַמְשֹׁרְרִים"
@@ -727,7 +727,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:20",
-    "trans": "",
+    "trans": "그리고 스가랴와 아시엘과 스미라못과 여히엘과 운니와 엘리압과 마아세야와 브나야는 비파들로 알라못(알라모트)에 맞추었다",
     "words": [
       {
         "g": "וּזְכַרְיָה"
@@ -764,7 +764,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:21",
-    "trans": "",
+    "trans": "그리고 맛디디야와 엘리블레후와 믹네야와 오벧에돔과 여이엘과 아사시야는 수금들로 스미닛(핫셰미니트)에 맞추어 지휘하였다(레낫체아흐)",
     "words": [
       {
         "g": "וּמַתִּתְיָהוּ"
@@ -801,7 +801,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:22",
-    "trans": "",
+    "trans": "그리고 레위인들의 지휘관 그나냐는 메는 일(맛사)에 있었다. 그가 메는 일을 지도하였으니(야소르), 그가 능숙하였기(메빈) 때문이다",
     "words": [
       {
         "g": "וּכְנַנְיָהוּ"
@@ -832,7 +832,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:23",
-    "trans": "",
+    "trans": "그리고 베레갸와 엘가나는 궤의 문지기들이었다",
     "words": [
       {
         "g": "וּבֶרֶכְיָה"
@@ -851,7 +851,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:24",
-    "trans": "",
+    "trans": "그리고 제사장들 스바냐와 요사밧과 느다넬과 아마새와 스가랴와 브나야와 엘리에셀은 하나님의 궤 앞에서 나팔들을 불고 있었다. 그리고 오벧에돔과 여히야는 궤의 문지기들이었다",
     "words": [
       {
         "g": "וּשְׁבַנְיָהוּ"
@@ -912,7 +912,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:25",
-    "trans": "",
+    "trans": "그리고 다윗과 이스라엘의 장로들과 천부장들이 여호와의 언약궤를 오벧에돔의 집에서 기쁨으로 올라오게 하려고 갔다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -958,7 +958,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:26",
-    "trans": "",
+    "trans": "그리고 하나님께서 여호와의 언약궤를 메는 레위인들을 도우셨을 때에, 그들이 수소 일곱과 숫양 일곱을 제사하였다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -998,7 +998,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:27",
-    "trans": "",
+    "trans": "그리고 다윗은 고운 베 겉옷(메일 부츠)을 입고 있었고, 궤를 메는 모든 레위인들과 노래하는 자들과 메는 일, 노래하는 자들의 지도자 그나냐도 (그러하였다). 그리고 다윗 위에 베 에봇이 있었다",
     "words": [
       {
         "g": "וְדָוִיד"
@@ -1050,7 +1050,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:28",
-    "trans": "",
+    "trans": "그리고 온 이스라엘이 환호와 뿔나팔 소리와 나팔들과 제금들로 여호와의 언약궤를 올라오게 하며 비파들과 수금들로 크게 울렸다",
     "words": [
       {
         "g": "וְכָל־יִשְׂרָאֵל"
@@ -1093,7 +1093,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA15'] = [
   },
   {
     "ref": "역대상 15:29",
-    "trans": "",
+    "trans": "그리고 여호와의 언약궤가 다윗의 성으로 들어올 때에 사울의 딸 미갈이 창으로 내려다보았다. 그리고 그녀가 다윗 왕이 춤추며(메락케드) 놀고 있는 것을 보았다. 그리고 그녀가 그녀의 마음에 그를 업신여겼다",
     "words": [
       {
         "g": "וַיְהִי"
