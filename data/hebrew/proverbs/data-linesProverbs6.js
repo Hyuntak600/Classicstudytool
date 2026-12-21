@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   {
     "ref": "잠언 6:1",
-    "trans": "",
+    "trans": "나의 아들아, 만일 네가 너의 이웃을 위하여 보증하였고(아랍타), 낯선 자를 위하여 너의 손바닥을 쳤다면,",
     "words": [
       {
         "g": "בְּנִי"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:2",
-    "trans": "",
+    "trans": "네가 너의 입의 말들로 덫에 걸렸고, 너의 입의 말들로 잡혔다.",
     "words": [
       {
         "g": "נוֹקַשְׁתָּ"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:3",
-    "trans": "",
+    "trans": "그러면 이것을 행하라, 나의 아들아, 그리고 너를 건지라. 네가 너의 이웃의 손바닥에 들어갔으니, 가서 엎드려(히트랍페스) 너의 이웃들을 조르라(라하브).",
     "words": [
       {
         "g": "עֲשֵׂה"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:4",
-    "trans": "",
+    "trans": "너의 눈에 잠을, 너의 눈꺼풀에 졸음을 주지 말라.",
     "words": [
       {
         "g": "אַל־תִּתֵּן"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:5",
-    "trans": "",
+    "trans": "사냥꾼의 손에서 노루(체비)처럼, 새 잡는 자의 손에서 새처럼 너를 건지라.",
     "words": [
       {
         "g": "הִנָּצֵל"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:6",
-    "trans": "",
+    "trans": "게으른 자(아첼)야, 개미에게 가라. 그것의 길들을 보고 지혜롭게 되라.",
     "words": [
       {
         "g": "לֵךְ־אֶל־נְמָלָה"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:7",
-    "trans": "",
+    "trans": "그것에게는 지휘관(카친)도, 감독도, 다스리는 자도 없으나,",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:8",
-    "trans": "",
+    "trans": "여름에 그것의 빵을 준비하고, 추수 때에 그것의 먹을 것을 모은다.",
     "words": [
       {
         "g": "תָּכִין"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:9",
-    "trans": "",
+    "trans": "언제까지, 게으른 자야, 네가 눕겠느냐? 언제 너의 잠에서 일어나겠느냐?",
     "words": [
       {
         "g": "עַד־מָתַי"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:10",
-    "trans": "",
+    "trans": "조금 자고, 조금 졸고, 조금 손을 모으고 눕자 (하면),",
     "words": [
       {
         "g": "מְעַט"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:11",
-    "trans": "",
+    "trans": "너의 가난(레쉐카)이 떠도는 자(메할레크)처럼, 너의 궁핍이 방패의 사람(이쉬 마겐)처럼 오리라.",
     "words": [
       {
         "g": "וּבָא־כִמְהַלֵּךְ"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:12",
-    "trans": "",
+    "trans": "쓸모없는 사람(아담 벨리야알), 악(아웬)의 사람은 입의 굽음(익크슈트 페)으로 걸어 다니니,",
     "words": [
       {
         "g": "אָדָם"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:13",
-    "trans": "",
+    "trans": "그의 눈으로 눈짓하고(코레츠), 그의 발로 말하며(몰렐), 그의 손가락들로 가리킨다(모레).",
     "words": [
       {
         "g": "קֹרֵץ"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:14",
-    "trans": "",
+    "trans": "굽은 것들(타흐푸코트)이 그의 마음에 있으니, 그가 모든 때에 악을 꾀하고 다툼들(메다님)을 내보낸다.",
     "words": [
       {
         "g": "תַּהְפֻּכוֹת"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:15",
-    "trans": "",
+    "trans": "그러므로 갑자기 그의 재앙(에도)이 오리니, 순간에 그가 부서지고 치료가 없으리라.",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:16",
-    "trans": "",
+    "trans": "이 여섯 가지를 여호와께서 미워하시니, 일곱 가지는 그의 영혼(나프쇼)이 싫어하시는 것(토아바)이다.",
     "words": [
       {
         "g": "שֶׁשׁ־הֵנָּה"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:17",
-    "trans": "",
+    "trans": "높은 눈, 거짓의 혀, 그리고 죄 없는 피를 흘리는 손들,",
     "words": [
       {
         "g": "עֵינַיִם"
@@ -449,7 +449,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:18",
-    "trans": "",
+    "trans": "악(아웬)의 계획들을 꾀하는 마음, 악으로 달려가기를 서두르는 발,",
     "words": [
       {
         "g": "לֵב"
@@ -480,7 +480,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:19",
-    "trans": "",
+    "trans": "거짓들을 쏟아 내는(야피아흐) 거짓 증인, 그리고 형제들 사이에 다툼들을 내보내는 자이다.",
     "words": [
       {
         "g": "יָפִיחַ"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:20",
-    "trans": "",
+    "trans": "지키라, 나의 아들아, 너의 아버지의 명령을. 그리고 너의 어머니의 가르침을 버리지 말라.",
     "words": [
       {
         "g": "נְצֹר"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:21",
-    "trans": "",
+    "trans": "그것들을 너의 마음에 항상 매고, 너의 목에 그것들을 두르라.",
     "words": [
       {
         "g": "קָשְׁרֵם"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:22",
-    "trans": "",
+    "trans": "네가 걸어갈 때에 그것이 너를 인도하고, 네가 누울 때에 너를 지키며, 네가 깨어날 때에 그것이 너와 함께 읊조리리라(테시헤카).",
     "words": [
       {
         "g": "בְּהִתְהַלֶּכְךָ"
@@ -595,7 +595,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:23",
-    "trans": "",
+    "trans": "명령은 등불이요 가르침(토라)은 빛이며, 징계의 꾸짖음들은 생명의 길이기 때문이다,",
     "words": [
       {
         "g": "כִּי"
@@ -629,7 +629,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:24",
-    "trans": "",
+    "trans": "너를 악한 여자에게서, 이방 여자의 혀의 매끄러움에서 지키려는 것이다.",
     "words": [
       {
         "g": "לִשְׁמָרְךָ"
@@ -654,7 +654,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:25",
-    "trans": "",
+    "trans": "너의 마음으로 그녀의 아름다움을 탐하지 말고, 그녀가 그녀의 눈꺼풀들로 너를 취하지 못하게 하라.",
     "words": [
       {
         "g": "אַל־תַּחְמֹד"
@@ -676,7 +676,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:26",
-    "trans": "",
+    "trans": "음행하는 여자(잇샤 조나) 때문에 (사람이) 빵 한 덩이(킥카르 레헴)까지 (이르나), 남의 아내(에셰트 이쉬)는 귀한 영혼을 사냥하기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -713,7 +713,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:27",
-    "trans": "",
+    "trans": "사람(이쉬)이 그의 품에 불을 품고(야흐테), 그의 옷이 타지 않겠느냐?",
     "words": [
       {
         "g": "הֲיַחְתֶּה"
@@ -741,7 +741,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:28",
-    "trans": "",
+    "trans": "사람이 숯불 위를 걸으며, 그의 발이 데지 않겠느냐?",
     "words": [
       {
         "g": "אִם־יְהַלֵּךְ"
@@ -766,7 +766,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:29",
-    "trans": "",
+    "trans": "그렇게 그의 이웃의 아내에게 들어가는 자는, 그녀에게 닿는 모든 자는 죄 없다 함을 받지(인나케) 못하리라.",
     "words": [
       {
         "g": "כֵּן"
@@ -797,7 +797,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:30",
-    "trans": "",
+    "trans": "도둑이 굶주릴 때에 그의 영혼을 채우려고 훔치면 사람들이 그를 멸시하지 않으나,",
     "words": [
       {
         "g": "לֹא־יָבוּזוּ"
@@ -828,7 +828,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:31",
-    "trans": "",
+    "trans": "그가 발견되면 일곱 배로 갚을 것이요, 그의 집의 모든 재산을 줄 것이다.",
     "words": [
       {
         "g": "וְנִמְצָא"
@@ -853,7 +853,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:32",
-    "trans": "",
+    "trans": "여자와 간음하는 자는 마음이 없으니(하사르 레브), 그의 영혼을 멸하는 자, 그가 그것을 행한다.",
     "words": [
       {
         "g": "נֹאֵף"
@@ -881,7 +881,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:33",
-    "trans": "",
+    "trans": "재앙(네가)과 수치를 그가 만나리니, 그의 모욕은 지워지지 않으리라.",
     "words": [
       {
         "g": "נֶגַע־וְקָלוֹן"
@@ -903,7 +903,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:34",
-    "trans": "",
+    "trans": "질투는 사내(게베르)의 분노이니, 원수 갚는 날에 그가 아끼지 않으리라.",
     "words": [
       {
         "g": "כִּי־קִנְאָה"
@@ -925,7 +925,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs6'] = [
   },
   {
     "ref": "잠언 6:35",
-    "trans": "",
+    "trans": "그가 어떤 몸값(코페르)도 들어 주지 않고, 네가 뇌물을 많게 하여도 기뻐하지(요베) 않으리라.",
     "words": [
       {
         "g": "לֹא־יִשָּׂא"
