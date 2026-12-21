@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   {
     "ref": "잠언 24:1",
-    "trans": "",
+    "trans": "악한 사람들을 부러워하지 말고, 그들과 함께 있기를 탐하지 말라.",
     "words": [
       {
         "g": "אַל־תְּקַנֵּא"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:2",
-    "trans": "",
+    "trans": "그들의 마음은 멸망(쇼드)을 읊조리고, 그들의 입술은 고난을 말하기 때문이다.",
     "words": [
       {
         "g": "כִּי־שֹׁד"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:3",
-    "trans": "",
+    "trans": "지혜로 집이 세워지고, 명철로 그것이 굳게 세워진다.",
     "words": [
       {
         "g": "בְּחָכְמָה"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:4",
-    "trans": "",
+    "trans": "그리고 지식으로 방들이 모든 귀하고 아름다운 재산으로 채워진다.",
     "words": [
       {
         "g": "וּבְדַעַת"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:5",
-    "trans": "",
+    "trans": "지혜로운 사내(게베르 하캄)는 힘 안에 있고, 지식의 사람은 힘을 굳세게 한다.",
     "words": [
       {
         "g": "גֶּבֶר־חָכָם"
@@ -119,7 +119,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:6",
-    "trans": "",
+    "trans": "지도(타흐불로트)로 네가 전쟁을 하겠고, 모사가 많으면 구원이 있기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:7",
-    "trans": "",
+    "trans": "지혜(라모트)는 미련한 자에게 높으니, 성문에서 그가 그의 입을 열지 못한다.",
     "words": [
       {
         "g": "רָאמוֹת"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:8",
-    "trans": "",
+    "trans": "악을 꾀하는 자, 그를 사람들이 계략들의 주인(바알 메짐모트)이라 부르리라.",
     "words": [
       {
         "g": "מְחַשֵּׁב"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:9",
-    "trans": "",
+    "trans": "어리석음의 꾀(짐마트 이웰레트)는 죄요, 비웃는 자는 사람이 싫어하는 것이다.",
     "words": [
       {
         "g": "זִמַּת"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:10",
-    "trans": "",
+    "trans": "네가 고난의 날에 약해지면(히트랍피타), 너의 힘이 좁다(차르).",
     "words": [
       {
         "g": "הִתְרַפִּיתָ"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:11",
-    "trans": "",
+    "trans": "죽음으로 끌려가는 자들을 건지고, 살육으로 비틀거리며 가는 자들을, 만일 네가 막을 수 있거든 (막으라).",
     "words": [
       {
         "g": "הַצֵּל"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:12",
-    "trans": "",
+    "trans": "만일 네가 \"보라, 우리가 이것을 알지 못하였다\" 말하면, 마음들을 저울질하시는 이가 깨닫지 않으시겠느냐? 그리고 너의 영혼을 지키시는 이가 아시지 않겠느냐? 그리고 그가 사람에게 그의 행위대로 갚지 않으시겠느냐?",
     "words": [
       {
         "g": "כִּי־תֹאמַר"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:13",
-    "trans": "",
+    "trans": "나의 아들아, 꿀을 먹으라, 그것이 좋기 때문이다. 그리고 꿀송이(노페트)는 너의 입천장에 달다.",
     "words": [
       {
         "g": "אֱכָל־בְּנִי"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:14",
-    "trans": "",
+    "trans": "그렇게 지혜를 너의 영혼에게 알라. 만일 네가 찾으면 나중이 있으리니, 너의 소망이 끊어지지 않으리라.",
     "words": [
       {
         "g": "כֵּן"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:15",
-    "trans": "",
+    "trans": "악인아, 의인의 거처를 향하여 숨어 기다리지 말고, 그의 쉬는 곳(리브초)을 헐지 말라.",
     "words": [
       {
         "g": "אַל־תֶּאֱרֹב"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:16",
-    "trans": "",
+    "trans": "의인은 일곱 번 넘어져도 일어나나, 악인들은 악 속에서 비틀거리기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:17",
-    "trans": "",
+    "trans": "너의 원수가 넘어질 때에 기뻐하지 말고, 그가 비틀거릴 때에 너의 마음이 즐거워하지 말라,",
     "words": [
       {
         "g": "בִּנְפֹל"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:18",
-    "trans": "",
+    "trans": "여호와께서 보시고 그의 눈에 악하여, 그가 그에게서 그의 코(진노)를 돌이키시지 않도록.",
     "words": [
       {
         "g": "פֶּן־יִרְאֶה"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:19",
-    "trans": "",
+    "trans": "악을 행하는 자들 때문에 불타오르지 말고, 악인들을 부러워하지 말라.",
     "words": [
       {
         "g": "אַל־תִּתְחַר"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:20",
-    "trans": "",
+    "trans": "악한 자에게는 나중이 없고, 악인들의 등불은 꺼지리라.",
     "words": [
       {
         "g": "כִּי"
@@ -533,7 +533,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:21",
-    "trans": "",
+    "trans": "나의 아들아, 여호와와 왕을 경외하고, 바꾸는 자들(쇼님)과 섞이지 말라.",
     "words": [
       {
         "g": "יְרָא־אֶת־יְהוָה"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:22",
-    "trans": "",
+    "trans": "그들의 재앙이 갑자기 일어나리니, 그 둘의 멸망(피드)을 누가 알겠느냐?",
     "words": [
       {
         "g": "כִּי־פִתְאֹם"
@@ -583,7 +583,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:23",
-    "trans": "",
+    "trans": "이것들도 지혜로운 자들의 것이다. 재판에서 얼굴을 알아보는 것(학케르 파님)은 좋지 않다.",
     "words": [
       {
         "g": "גַּם־אֵלֶּה"
@@ -605,7 +605,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:24",
-    "trans": "",
+    "trans": "악인에게 \"너는 의롭다\" 말하는 자, 그를 백성들이 저주하고 민족들이 그를 꾸짖으리라(이즈아무후).",
     "words": [
       {
         "g": "אֹמֵר"
@@ -636,7 +636,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:25",
-    "trans": "",
+    "trans": "그러나 책망하는 자들에게는 아름다움(인암)이 있고, 그들 위에 좋은 복이 오리라.",
     "words": [
       {
         "g": "וְלַמּוֹכִיחִים"
@@ -658,7 +658,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:26",
-    "trans": "",
+    "trans": "곧은 말들로 대답하는 자는 입술에 입맞춘다.",
     "words": [
       {
         "g": "שְׂפָתַיִם"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:27",
-    "trans": "",
+    "trans": "바깥에서 너의 일을 준비하고, 밭에서 너를 위하여 그것을 마련하라. 그 후에 너의 집을 세우라.",
     "words": [
       {
         "g": "הָכֵן"
@@ -714,7 +714,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:28",
-    "trans": "",
+    "trans": "까닭 없이 너의 이웃을 향하여 증인이 되지 말라. 네가 너의 입술로 꾀겠느냐(하핏티타)?",
     "words": [
       {
         "g": "אַל־תְּהִי"
@@ -736,7 +736,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:29",
-    "trans": "",
+    "trans": "\"그가 나에게 행한 것처럼 내가 그에게 행하리라. 내가 사람에게 그의 행위대로 갚으리라\" 말하지 말라.",
     "words": [
       {
         "g": "אַל־תֹּאמַר"
@@ -767,7 +767,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:30",
-    "trans": "",
+    "trans": "내가 게으른 사람(이쉬 아첼)의 밭 곁으로, 마음이 없는 사람(아담 하사르 레브)의 포도원 곁으로 지나갔다.",
     "words": [
       {
         "g": "עַל־שְׂדֵה"
@@ -792,7 +792,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:31",
-    "trans": "",
+    "trans": "그리고 보라, 그것이 온통 가시나무(키쉬오님)로 올라왔고, 그것의 얼굴은 찔레(하룰림)로 덮였으며, 그것의 돌담은 헐렸다.",
     "words": [
       {
         "g": "וְהִנֵּה"
@@ -829,7 +829,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:32",
-    "trans": "",
+    "trans": "그리고 내가 바라보고 나의 마음을 두었으니, 내가 보고 징계를 받았다.",
     "words": [
       {
         "g": "וָאֶחֱזֶה"
@@ -857,7 +857,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:33",
-    "trans": "",
+    "trans": "조금 자고, 조금 졸고, 조금 손을 모으고 눕자 (하면),",
     "words": [
       {
         "g": "מְעַט"
@@ -888,7 +888,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs24'] = [
   },
   {
     "ref": "잠언 24:34",
-    "trans": "",
+    "trans": "너의 가난이 걸어 다니는 자(미트할레크)처럼, 너의 궁핍이 방패의 사람처럼 오리라.",
     "words": [
       {
         "g": "וּבָא־מִתְהַלֵּךְ"
