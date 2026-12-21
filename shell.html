@@ -20721,7 +20721,7 @@ function joinStorage(rows) {
     dlg.querySelector('h2').textContent = T('닉네임 정하기');
     box.appendChild(el('p', '', '내 계정에 보일 이름이에요. 나중에 언제든 바꿀 수 있어요.'));
     var f = document.createElement('form'); f.className = 'sj-nick';
-    var i = document.createElement('input'); i.type = 'text'; i.maxLength = 20; i.value = T('독자') + ' ' + (1000 + Math.floor(Math.random() * 9000)); i.setAttribute('aria-label', T('닉네임')); i.autocomplete = 'nickname';
+    var i = document.createElement('input'); i.type = 'text'; i.maxLength = 80; i.value = T('독자') + ' ' + (1000 + Math.floor(Math.random() * 9000)); i.setAttribute('aria-label', T('닉네임')); i.autocomplete = 'nickname';
     var b = el('button', 'sj-acct-btn primary', '저장'); b.type = 'submit';
     f.appendChild(i); f.appendChild(b); box.appendChild(f);
     f.onsubmit = function (e) {
@@ -20777,7 +20777,7 @@ function joinStorage(rows) {
         var pro = me.plan === 'pro';
         // 닉네임(선택): 사용자가 정하는 표시 이름. 서버에는 이것만 따로 남는다(20자까지)
         var nk = document.createElement('form'); nk.className = 'sj-nick';
-        var ni = document.createElement('input'); ni.type = 'text'; ni.maxLength = 20; ni.value = me.nickname || ''; ni.placeholder = T('닉네임 (선택)'); ni.setAttribute('aria-label', T('닉네임')); ni.autocomplete = 'nickname';
+        var ni = document.createElement('input'); ni.type = 'text'; ni.maxLength = 80; ni.value = me.nickname || ''; ni.placeholder = T('닉네임 (선택)'); ni.setAttribute('aria-label', T('닉네임')); ni.autocomplete = 'nickname';
         var ns = el('button', 'sj-acct-btn', '저장'); ns.type = 'submit';
         nk.appendChild(ni); nk.appendChild(ns);
         nk.onsubmit = function (e) {

@@ -188,8 +188,11 @@ async function me(request, env) {
 // 닉네임: 사용자가 직접 정하는 표시 이름. 앞뒤 공백·제어 문자 없애고 20자(코드 포인트)까지, 비우면 지움
 export function cleanNickname(v) {
   if (typeof v !== 'string') return null;
-  const t = v.replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2066-\u2069]/g, '').replace(/\s+/g, ' ').trim();
-  return t ? Array.from(t).slice(0, 20).join('') : '';
+  const t = v.replace(/[\u0000-\u001f\u007f-\u009f\u200b\u200e\u200f\ufeff\u2028-\u202e\u2066-\u2069]/g, '').replace(/\s+/g, ' ').trim();
+  if (!t) return '';
+  // 글자 수는 화면에 보이는 글자 단위로(이모지·결합 문자도 한 글자). 그 밖의 유니코드는 무엇이든 받는다
+  const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(t), x => x.segment) : Array.from(t);
+  return seg.slice(0, 20).join('').trim();
 }
 async function setNickname(request, env) {
   const u = await getUser(request, env);

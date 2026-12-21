@@ -184,3 +184,10 @@ test('닉네임: 다듬어 저장하고 /api/me 에 나온다, 비우면 지운�
   const anon = await worker.fetch(new Request(`${ORIGIN}/api/me/nickname`, { method: 'POST', headers: { origin: ORIGIN, 'content-type': 'application/json' }, body: '{}' }), e);
   assert.equal(anon.status, 401);
 });
+
+test('닉네임: 이모지·여러 문자 체계는 그대로, 20글자(보이는 글자 단위)까지', async () => {
+  const { cleanNickname } = await import('../worker/index.js');
+  assert.equal(cleanNickname('Ὅμηρος 👨‍👩‍👧 김'), 'Ὅμηρος 👨‍👩‍👧 김');
+  assert.equal(cleanNickname('👨‍👩‍👧'.repeat(25)), '👨‍👩‍👧'.repeat(20));
+  assert.equal(cleanNickname('ابن رشد'), 'ابن رشد');
+});
