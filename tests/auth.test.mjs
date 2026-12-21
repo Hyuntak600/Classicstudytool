@@ -165,3 +165,29 @@ test('약관 동의: tv 없이는 로그인을 시작하지 않고, 동의한 �
   await loginDone(e, 'google', 'tv-1', '2026-12-21');
   assert.equal((await e.DB.prepare('SELECT terms_ver FROM users').first()).terms_ver, '2027-01-01', '낮은 버전으로 되돌리지 않는다');
 });
+
+test('닉네임: 다듬어 저장하고 /api/me 에 나온다, 비우면 지운다', async () => {
+  const { cleanNickname } = await import('../worker/index.js');
+  assert.equal(cleanNickname('  하늘\u0000 빛\n\n  '), '하늘 빛');
+  assert.equal(Array.from(cleanNickname('가'.repeat(30))).length, 20);
+  assert.equal(cleanNickname(5), null);
+  const e = env();
+  const { flow, state } = await begin(e, 'google');
+  const req = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=${state}`, { headers: { cookie: flow } });
+  const sid = cookieOf(await callback(req, e, new URL(req.url), 'google', loginDone, googleFetch('g-nick')), '__Host-sid');
+  const post = body => worker.fetch(new Request(`${ORIGIN}/api/me/nickname`, { method: 'POST', headers: { cookie: sid, origin: ORIGIN, 'content-type': 'application/json' }, body: JSON.stringify(body) }), e);
+  assert.equal((await (await post({ nickname: ' <b>호메로스</b> ' })).json()).nickname, '<b>호메로스</b>');
+  const me = await (await worker.fetch(new Request(`${ORIGIN}/api/me`, { headers: { cookie: sid } }), e)).json();
+  assert.equal(me.nickname, '<b>호메로스</b>');
+  assert.equal((await (await post({ nickname: '   ' })).json()).nickname, null);
+  assert.equal((await post({ nickname: 3 })).status, 400);
+  const anon = await worker.fetch(new Request(`${ORIGIN}/api/me/nickname`, { method: 'POST', headers: { origin: ORIGIN, 'content-type': 'application/json' }, body: '{}' }), e);
+  assert.equal(anon.status, 401);
+});
+
+test('닉네임: 이모지·여러 문자 체계는 그대로, 20글자(보이는 글자 단위)까지', async () => {
+  const { cleanNickname } = await import('../worker/index.js');
+  assert.equal(cleanNickname('Ὅμηρος 👨‍👩‍👧 김'), 'Ὅμηρος 👨‍👩‍👧 김');
+  assert.equal(cleanNickname('👨‍👩‍👧'.repeat(25)), '👨‍👩‍👧'.repeat(20));
+  assert.equal(cleanNickname('ابن رشد'), 'ابن رشد');
+});

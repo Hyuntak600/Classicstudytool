@@ -209,5 +209,6 @@
 "3. 계정과 동기화":"3. Conta e sincronização",
 "이메일·이름·IP 주소 원문은 저장하지 않으며, 로그인 공급자의 고유 식별자는 비밀 키로 바꾼 값만 저장합니다. 로그인 상태는 HttpOnly·Secure 쿠키로 유지하고 서버에는 세션 토큰의 해시만 둡니다. 비밀 키와 결제 키는 Cloudflare Secrets Store에 보관하고, 결제 알림은 Paddle의 서명을 확인한 것만 받습니다. 카드 정보는 Paddle만 다루며 Unstolen 서버에는 저장하지 않습니다.":"Não guardamos e-mails, nomes nem endereços IP originais, e do identificador do fornecedor de início de sessão guardamos apenas um valor transformado com uma chave secreta. A sessão mantém-se com um cookie HttpOnly e Secure, e o servidor guarda apenas um hash do token de sessão. As chaves secretas e de pagamento ficam no Cloudflare Secrets Store, e só são aceites avisos de pagamento com assinatura válida da Paddle. Os dados de cartão são tratados apenas pela Paddle e nunca ficam no servidor do Unstolen.",
 "개인정보 침해가 확인되면 영향 범위를 파악해 영향을 받은 이용자에게 알리고, 법이 요구하는 경우 호주 정보위원회(OAIC)에도 신고합니다.":"Se for confirmada uma violação de dados, avaliamos o seu alcance, avisamos os utilizadores afetados e, quando a lei o exige, também o Gabinete do Comissário de Informação da Austrália (OAIC).",
-"월 US$5.99 · 연 US$55":"Mensal US$5.99 · Anual US$55"
+"월 US$5.99 · 연 US$55":"Mensal US$5.99 · Anual US$55",
+"닉네임은 선택입니다. 내 계정에서 직접 입력하면 계정과 함께 저장되고 내 계정 화면에만 보이며, 비우면 바로 지워집니다.":"O apelido é opcional. Se você o digitar em Minha conta, ele é salvo com a sua conta e aparece só na tela Minha conta; ao apagá-lo, ele é excluído na hora."
 }
