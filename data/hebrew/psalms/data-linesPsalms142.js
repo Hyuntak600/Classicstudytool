@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms142'] = [
   {
     "ref": "시편 142:1",
-    "trans": "",
+    "trans": "다윗의 마스길, 그가 굴 속에 있을 때에, 기도.",
     "words": [
       {
         "g": "מַשְׂכִּיל"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms142'] = [
   },
   {
     "ref": "시편 142:2",
-    "trans": "",
+    "trans": "나의 소리로 내가 여호와께 부르짖으니, 나의 소리로 내가 여호와께 은혜를 구합니다.",
     "words": [
       {
         "g": "קוֹלִי"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms142'] = [
   },
   {
     "ref": "시편 142:3",
-    "trans": "",
+    "trans": "내가 그의 앞에 나의 탄식을 쏟아 내니, 나의 고난을 그의 앞에 알립니다.",
     "words": [
       {
         "g": "אֶשְׁפֹּךְ"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms142'] = [
   },
   {
     "ref": "시편 142:4",
-    "trans": "",
+    "trans": "나의 영(루히)이 내 위에서 약해질 때에, 당신께서 나의 길(네티바티)을 아셨습니다. 내가 걸어가는 이 길에 그들이 나를 위하여 덫을 숨겼습니다.",
     "words": [
       {
         "g": "בְּהִתְעַטֵּף"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms142'] = [
   },
   {
     "ref": "시편 142:5",
-    "trans": "",
+    "trans": "오른쪽을 바라보고 보소서, 나를 알아보는 자(막키르)가 없습니다. 피할 곳이 나에게서 사라졌고(아바드), 나의 영혼을 찾는 자가 없습니다.",
     "words": [
       {
         "g": "הַבֵּיט"
@@ -155,7 +155,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms142'] = [
   },
   {
     "ref": "시편 142:6",
-    "trans": "",
+    "trans": "내가 당신께 부르짖었습니다, 여호와여. 내가 말하였습니다. \"당신은 나의 피난처, 산 자들의 땅에서 나의 몫(헬키)이십니다.\"",
     "words": [
       {
         "g": "זָעַקְתִּי"
@@ -189,7 +189,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms142'] = [
   },
   {
     "ref": "시편 142:7",
-    "trans": "",
+    "trans": "나의 부르짖음(린나티)에 주의하소서, 내가 몹시 낮아졌기(달로티) 때문입니다. 나를 쫓는 자들에게서 나를 건지소서, 그들이 나보다 강하기 때문입니다.",
     "words": [
       {
         "g": "הַקְשִׁיבָה"
@@ -223,7 +223,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms142'] = [
   },
   {
     "ref": "시편 142:8",
-    "trans": "",
+    "trans": "나의 영혼을 감옥(마스게르)에서 이끌어 내시어 당신의 이름을 찬양하게 하소서. 의인들이 나를 두르리니(야크티루), 당신께서 나에게 갚아 주실(티그몰) 것이기 때문입니다.",
     "words": [
       {
         "g": "הוֹצִיאָה"
