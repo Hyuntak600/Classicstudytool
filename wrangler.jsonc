@@ -20,6 +20,8 @@
   "secrets_store_secrets": [
     { "binding": "GOOGLE_CLIENT_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "GOOGLE_CLIENT_SECRET" },
     { "binding": "SUBJECT_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "SUBJECT_KEY" },
+    // 개발자 계정 코드(24자 이상). 가입 때 닉네임 칸에 넣으면 늘 Pro. Secrets Store 에 DEV_CODE 를 먼저 넣고 배포할 것
+    { "binding": "DEV_CODE", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "DEV_CODE" },
     { "binding": "PADDLE_API_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "PADDLE_LIVE_API_KEY" },
     { "binding": "PADDLE_WEBHOOK_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "PADDLE_LIVE_WEBHOOK_SECRET" }
   ],
@@ -35,6 +37,7 @@
       { "binding": "GOOGLE_CLIENT_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "GOOGLE_CLIENT_SECRET" },
       // 공급자 ID 를 HMAC 으로 저장할 때 쓰는 키(40자 이상). 잃으면 모든 계정이 새로 만들어지므로 따로 보관.
       { "binding": "SUBJECT_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "SUBJECT_KEY" },
+      { "binding": "DEV_CODE", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "DEV_CODE" },
       { "binding": "PADDLE_API_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "PADDLE_API_KEY" },
       { "binding": "PADDLE_WEBHOOK_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "PADDLE_WEBHOOK_SECRET" }
     ],

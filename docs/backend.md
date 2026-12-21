@@ -39,3 +39,5 @@ npx wrangler dev                        # http://localhost:8787/api/health
 - 비밀값은 Secrets Store(같은 store): `PADDLE_API_KEY`, `PADDLE_WEBHOOK_SECRET`. 공개 값은 wrangler.jsonc vars: `PADDLE_ENV`, `PADDLE_CLIENT_TOKEN`, `PADDLE_PRICE_MONTH`, `PADDLE_PRICE_YEAR`.
 - Secrets Store 에 없는 이름을 묶으면 배포가 code 10182 로 실패한다 — 비밀값을 먼저 만들고 바인딩을 넣는다.
 - 웹훅 `/api/paddle/webhook` 은 Paddle-Signature 를 확인(5초)하고 subscription.* 만 기록. 구독 중인 계정은 해지 전 삭제 불가(409).
+
+동기화가 언제 돌고 오프라인에서 어떻게 하는지, 닉네임(아이디)·개발자 계정 규칙은 .
