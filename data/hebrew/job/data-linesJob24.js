@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   {
     "ref": "욥기 24:1",
-    "trans": "",
+    "trans": "\"어찌하여 전능자(샤다이)에게서 때들이 숨겨지지 않았는데, 그를 아는 자들이 그의 날들을 보지 못하느냐?",
     "words": [
       {
         "g": "מַדּוּעַ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:2",
-    "trans": "",
+    "trans": "경계표들을 그들이 옮기고, 양 떼를 빼앗아 먹인다.",
     "words": [
       {
         "g": "גְּבֻלוֹת"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:3",
-    "trans": "",
+    "trans": "고아들의 나귀를 그들이 몰아가고, 과부의 소를 담보로 잡는다.",
     "words": [
       {
         "g": "חֲמוֹר"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:4",
-    "trans": "",
+    "trans": "그들이 궁핍한 자들을 길에서 밀어내니, 땅의 가난한 자들(아니예 아레츠)이 함께 숨는다.",
     "words": [
       {
         "g": "יַטּוּ"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:5",
-    "trans": "",
+    "trans": "보라, 광야의 들나귀들처럼 그들이 그들의 일하러 나가 먹이를 찾으니, 사막(아라바)이 그에게 젊은이들을 위한 빵이 된다.",
     "words": [
       {
         "g": "הֵן"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:6",
-    "trans": "",
+    "trans": "들에서 그의 꼴(벨릴로)을 그들이 거두고, 악인의 포도원에서 늦은 열매를 딴다.",
     "words": [
       {
         "g": "בַּשָּׂדֶה"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:7",
-    "trans": "",
+    "trans": "벌거벗은 채로 그들이 옷 없이 밤을 지내니, 추위에 덮을 것이 없다.",
     "words": [
       {
         "g": "עָרוֹם"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:8",
-    "trans": "",
+    "trans": "산들의 폭우에 그들이 젖고, 피할 곳이 없어 바위를 껴안는다.",
     "words": [
       {
         "g": "מִזֶּרֶם"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:9",
-    "trans": "",
+    "trans": "그들이 젖가슴에서 고아를 빼앗고, 가난한 자 위에 담보를 잡는다.",
     "words": [
       {
         "g": "יִגְזְלוּ"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:10",
-    "trans": "",
+    "trans": "벌거벗은 채로 그들이 옷 없이 다니고, 굶주린 채로 곡식 단을 나른다.",
     "words": [
       {
         "g": "עָרוֹם"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:11",
-    "trans": "",
+    "trans": "그들의 담들 사이에서 기름을 짜고(야치후), 포도주 틀을 밟으나 목마르다.",
     "words": [
       {
         "g": "בֵּין־שׁוּרֹתָם"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:12",
-    "trans": "",
+    "trans": "성읍에서 죽어가는 자들(메팀)이 신음하고, 찔린 자들의 영혼이 부르짖으나, 하나님(엘로아흐)은 어리석음(티플라)을 마음에 두지 않으신다.",
     "words": [
       {
         "g": "מֵעִיר"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:13",
-    "trans": "",
+    "trans": "그들은 빛을 거역하는 자들 가운데 있으니, 그것의 길들을 알지 못하고 그것의 길들에 머물지 않는다.",
     "words": [
       {
         "g": "הֵמָּה"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:14",
-    "trans": "",
+    "trans": "빛에(날이 밝을 무렵) 살인자가 일어나 가난한 자와 궁핍한 자를 죽이고, 밤에는 도둑처럼 된다.",
     "words": [
       {
         "g": "לָאוֹר"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:15",
-    "trans": "",
+    "trans": "그리고 간음하는 자의 눈은 어스름(네셰프)을 지켜보며 말하기를 '어떤 눈도 나를 보지 못하리라' 하고, 얼굴에 가리개를 둔다.",
     "words": [
       {
         "g": "וְעֵין"
@@ -423,7 +423,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:16",
-    "trans": "",
+    "trans": "그들이 어둠 속에서 집들을 뚫고, 낮에는 그들 자신을 가두니, 빛을 알지 못한다.",
     "words": [
       {
         "g": "חָתַר"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:17",
-    "trans": "",
+    "trans": "그들 모두에게는 아침이 죽음의 그늘(찰마웨트)이니, 그가 죽음의 그늘의 두려움들을 알아보기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -482,7 +482,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:18",
-    "trans": "",
+    "trans": "그는 물의 얼굴 위에서 가볍고(빠르게 사라지고), 그들의 몫이 땅에서 저주를 받으니, 그가 포도원들의 길로 돌아서지 못한다.",
     "words": [
       {
         "g": "קַל־הוּא"
@@ -513,7 +513,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:19",
-    "trans": "",
+    "trans": "가뭄과 더위가 눈 녹은 물을 앗아가듯이, 스올이 죄지은 자들을 (앗아간다).",
     "words": [
       {
         "g": "צִיָּה"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:20",
-    "trans": "",
+    "trans": "태가 그를 잊고, 구더기가 그를 달게 먹으며, 다시 기억되지 않으니, 불의(아울라)가 나무처럼 꺾인다.",
     "words": [
       {
         "g": "יִשְׁכָּחֵהוּ"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:21",
-    "trans": "",
+    "trans": "그가 아이를 낳지 못하는 여자를 학대하고(로에), 과부에게 좋은 것을 행하지 않는다.",
     "words": [
       {
         "g": "רֹעֶה"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:22",
-    "trans": "",
+    "trans": "그러나 그가 그의 힘으로 강한 자들을 끌어가니, 그가 일어나도 생명을 믿지 못한다.",
     "words": [
       {
         "g": "וּמָשַׁךְ"
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:23",
-    "trans": "",
+    "trans": "그가 그에게 안전을 주시니 그가 의지하나, 그의 눈들은 그들의 길들 위에 있다.",
     "words": [
       {
         "g": "יִתֶּן־לוֹ"
@@ -647,7 +647,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:24",
-    "trans": "",
+    "trans": "그들이 잠깐 높아졌다가 없어지고, 낮아져서 모든 자처럼 거두어지며, 이삭의 머리처럼 잘린다.",
     "words": [
       {
         "g": "רוֹמּוּ"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob24'] = [
   },
   {
     "ref": "욥기 24:25",
-    "trans": "",
+    "trans": "그리고 만일 그렇지 않다면, 누가 나를 거짓말쟁이로 만들며, 나의 말을 아무것도 아닌 것(알)으로 두겠느냐?\"",
     "words": [
       {
         "g": "וְאִם־לֹא"
