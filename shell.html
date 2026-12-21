@@ -21567,41 +21567,41 @@ dialog#sjAcct a:hover{color:var(--ax-on)}
 <style id="sj-vocab9-css">
 /* ===== 빈 단어장(운영자: "아무것도 없을 때 비어 보인다") — 먹색 판 안에 이어 읽기 · 처음 읽기 좋은 본문 · 저장하는 법 한 장면 ===== */
 #view-vocab.v9-empty>.subtitle,#view-vocab.v9-empty .vh-none{display:none!important}
-#view-vocab.v9-empty>.v3-run{border-radius:6px 6px 0 0}
-#vEmpty{margin:0 0 34px;padding:6px 34px 34px;border-radius:0 0 6px 6px;background:var(--lb-ink,#1b1a18);color:var(--lb-on,#EDE9E2);display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:34px;align-items:start;box-shadow:0 22px 34px -26px rgba(0,0,0,.6)}
-#vEmpty h3{margin:0 0 12px;font:600 12px var(--sans);letter-spacing:.06em;color:var(--lb-on2,#A8A299)}
-#vEmpty .v9-go{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;margin:0 0 22px;padding:16px 18px;border:1px solid rgba(255,255,255,.28);border-radius:4px;background:transparent;color:var(--lb-on,#EDE9E2);font:500 19px var(--serif);text-align:left;cursor:pointer;transition:border-color .2s,background-color .2s}
-#vEmpty .v9-go:hover{border-color:#EDE9E2;background:rgba(255,255,255,.04)}
-#vEmpty .v9-go small{display:block;margin-bottom:4px;font:600 12px var(--sans);letter-spacing:.04em;color:var(--lb-on2,#A8A299)}
-#vEmpty .v9-go i{font-style:normal;font-size:20px;transition:transform .2s ease}
-#vEmpty .v9-go:hover i{transform:translateX(3px)}
+#view-vocab:is(.v9-empty,.v12)>.v3-run{border-radius:6px 6px 0 0}
+:is(#vEmpty,#vFull){margin:0 0 34px;padding:6px 34px 34px;border-radius:0 0 6px 6px;background:var(--lb-ink,#1b1a18);color:var(--lb-on,#EDE9E2);display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:34px;align-items:start;box-shadow:0 22px 34px -26px rgba(0,0,0,.6)}
+:is(#vEmpty,#vFull) h3{margin:0 0 12px;font:600 12px var(--sans);letter-spacing:.06em;color:var(--lb-on2,#A8A299)}
+:is(#vEmpty,#vFull) .v9-go{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;margin:0 0 22px;padding:16px 18px;border:1px solid rgba(255,255,255,.28);border-radius:4px;background:transparent;color:var(--lb-on,#EDE9E2);font:500 19px var(--serif);text-align:left;cursor:pointer;transition:border-color .2s,background-color .2s}
+:is(#vEmpty,#vFull) .v9-go:hover{border-color:#EDE9E2;background:rgba(255,255,255,.04)}
+:is(#vEmpty,#vFull) .v9-go small{display:block;margin-bottom:4px;font:600 12px var(--sans);letter-spacing:.04em;color:var(--lb-on2,#A8A299)}
+:is(#vEmpty,#vFull) .v9-go i{font-style:normal;font-size:20px;transition:transform .2s ease}
+:is(#vEmpty,#vFull) .v9-go:hover i{transform:translateX(3px)}
 /* 처음 읽기 좋은 본문: 서재와 같은 표지를 단 책 카드 세 권(운영자 2026-12-21: "커버도 없고 너무 작다") */
-#vEmpty .v9-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-#vEmpty .v9-p{display:flex;flex-direction:column;padding:0;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;color:var(--lb-on,#EDE9E2);text-align:left;cursor:pointer;overflow:hidden;transition:transform .25s ease,border-color .25s,box-shadow .25s}
-#vEmpty .v9-p:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.26);box-shadow:0 18px 26px -18px rgba(0,0,0,.8)}
-#vEmpty .v9-cov{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#2e2b27;transition:transform .5s ease}
-#vEmpty .v9-p:hover .v9-cov{transform:scale(1.03)}
-#vEmpty .v9-cov.none{display:flex;align-items:center;justify-content:center;font:600 42px var(--serif);color:var(--lb-on2,#A8A299)}
-#vEmpty .v9-meta{display:grid;gap:5px;padding:14px 16px 16px;position:relative;background:#252320}
-#vEmpty .v9-meta em{font:italic 13px var(--serif);color:var(--lb-on2,#A8A299)}
-#vEmpty .v9-meta b{font:500 19px/1.3 var(--serif)}
-#vEmpty .v9-meta .v9-t{font:500 14px var(--serif);color:var(--lb-on2,#A8A299);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:is(#vEmpty,#vFull) .v9-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+:is(#vEmpty,#vFull) .v9-p{display:flex;flex-direction:column;padding:0;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;color:var(--lb-on,#EDE9E2);text-align:left;cursor:pointer;overflow:hidden;transition:transform .25s ease,border-color .25s,box-shadow .25s}
+:is(#vEmpty,#vFull) .v9-p:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.26);box-shadow:0 18px 26px -18px rgba(0,0,0,.8)}
+:is(#vEmpty,#vFull) .v9-cov{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#2e2b27;transition:transform .5s ease}
+:is(#vEmpty,#vFull) .v9-p:hover .v9-cov{transform:scale(1.03)}
+:is(#vEmpty,#vFull) .v9-cov.none{display:flex;align-items:center;justify-content:center;font:600 42px var(--serif);color:var(--lb-on2,#A8A299)}
+:is(#vEmpty,#vFull) .v9-meta{display:grid;gap:5px;padding:14px 16px 16px;position:relative;background:#252320}
+:is(#vEmpty,#vFull) .v9-meta em{font:italic 13px var(--serif);color:var(--lb-on2,#A8A299)}
+:is(#vEmpty,#vFull) .v9-meta b{font:500 19px/1.3 var(--serif)}
+:is(#vEmpty,#vFull) .v9-meta .v9-t{font:500 14px var(--serif);color:var(--lb-on2,#A8A299);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* 저장하는 법: 원문 한 줄 → 단어를 누르면 작은 창 → 별이 찬다(되풀이) */
-#vEmpty .v9-demo{position:relative;min-height:168px;padding:20px 18px;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;overflow:hidden}
-#vEmpty .v9-line{font:500 18px/1.6 var(--serif);color:#EDE9E2;letter-spacing:.01em}
-#vEmpty .v9-w{position:relative;background-image:linear-gradient(#EDE9E2,#EDE9E2);background-repeat:no-repeat;background-position:0 100%;background-size:0 1.5px;animation:v9U 5s ease infinite}
-#vEmpty .v9-tap{position:absolute;width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.75);left:50px;top:34px;opacity:0;animation:v9T 5s ease infinite}
-#vEmpty .v9-pop{position:absolute;left:18px;top:70px;display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:12px!important;border-radius:4px;background:#EDE9E2;color:#1b1a18;font:600 13px var(--sans);opacity:0;transform:translateY(6px);animation:v9P 5s ease infinite}
-#vEmpty .v9-pop svg{width:16px;height:16px}
-#vEmpty .v9-pop .st{fill:none;stroke:#1b1a18;stroke-width:1.6;animation:v9S 5s ease infinite}
-#vEmpty .v9-cap{position:absolute;left:18px;right:18px;bottom:14px;font:12px/1.5 var(--sans);color:var(--lb-on2,#A8A299)}
+:is(#vEmpty,#vFull) .v9-demo{position:relative;min-height:168px;padding:20px 18px;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;overflow:hidden}
+:is(#vEmpty,#vFull) .v9-line{font:500 18px/1.6 var(--serif);color:#EDE9E2;letter-spacing:.01em}
+:is(#vEmpty,#vFull) .v9-w{position:relative;background-image:linear-gradient(#EDE9E2,#EDE9E2);background-repeat:no-repeat;background-position:0 100%;background-size:0 1.5px;animation:v9U 5s ease infinite}
+:is(#vEmpty,#vFull) .v9-tap{position:absolute;width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.75);left:50px;top:34px;opacity:0;animation:v9T 5s ease infinite}
+:is(#vEmpty,#vFull) .v9-pop{position:absolute;left:18px;top:70px;display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:12px!important;border-radius:4px;background:#EDE9E2;color:#1b1a18;font:600 13px var(--sans);opacity:0;transform:translateY(6px);animation:v9P 5s ease infinite}
+:is(#vEmpty,#vFull) .v9-pop svg{width:16px;height:16px}
+:is(#vEmpty,#vFull) .v9-pop .st{fill:none;stroke:#1b1a18;stroke-width:1.6;animation:v9S 5s ease infinite}
+:is(#vEmpty,#vFull) .v9-cap{position:absolute;left:18px;right:18px;bottom:14px;font:12px/1.5 var(--sans);color:var(--lb-on2,#A8A299)}
 @keyframes v9U{0%,14%{background-size:0 1.5px}22%,100%{background-size:100% 1.5px}}
 @keyframes v9T{0%,8%{opacity:0;transform:scale(1.6)}14%{opacity:1;transform:scale(1)}24%,100%{opacity:0;transform:scale(1)}}
 @keyframes v9P{0%,22%{opacity:0;transform:translateY(6px)}30%,88%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}
 @keyframes v9S{0%,46%{fill:none}54%,100%{fill:#1b1a18}}
-@media (max-width:760px){#vEmpty{grid-template-columns:1fr;padding:6px 20px 24px}}
-@media (max-width:480px){#vEmpty .v9-list{grid-template-columns:1fr;gap:10px}#vEmpty .v9-p{flex-direction:row;align-items:stretch}#vEmpty .v9-cov{width:72px;flex:none;aspect-ratio:2/3}#vEmpty .v9-cov.none{font-size:26px}#vEmpty .v9-meta{align-content:center;min-width:0;padding:10px 14px}#vEmpty .v9-meta b{font-size:17px}}
-@media (prefers-reduced-motion:reduce){#vEmpty .v9-w{animation:none;background-size:100% 1.5px}#vEmpty .v9-tap{display:none}#vEmpty .v9-pop{animation:none;opacity:1;transform:none}#vEmpty .v9-pop .st{animation:none;fill:#1b1a18}}
+@media (max-width:760px){:is(#vEmpty,#vFull){grid-template-columns:1fr;padding:6px 20px 24px}}
+@media (max-width:480px){:is(#vEmpty,#vFull) .v9-list{grid-template-columns:1fr;gap:10px}:is(#vEmpty,#vFull) .v9-p{flex-direction:row;align-items:stretch}:is(#vEmpty,#vFull) .v9-cov{width:72px;flex:none;aspect-ratio:2/3}:is(#vEmpty,#vFull) .v9-cov.none{font-size:26px}:is(#vEmpty,#vFull) .v9-meta{align-content:center;min-width:0;padding:10px 14px}:is(#vEmpty,#vFull) .v9-meta b{font-size:17px}}
+@media (prefers-reduced-motion:reduce){:is(#vEmpty,#vFull) .v9-w{animation:none;background-size:100% 1.5px}:is(#vEmpty,#vFull) .v9-tap{display:none}:is(#vEmpty,#vFull) .v9-pop{animation:none;opacity:1;transform:none}:is(#vEmpty,#vFull) .v9-pop .st{animation:none;fill:#1b1a18}}
 </style>
 <script id="sj-vocab9-js">
 /* 빈 단어장 채우기 + 마지막에 연 본문을 기억한다(이어 읽기용) */
@@ -21644,6 +21644,7 @@ dialog#sjAcct a:hover{color:var(--ax-on)}
   }
   var r = window.renderVocabHome;
   if (typeof r === 'function') renderVocabHome = window.renderVocabHome = function () { var x = r.apply(this, arguments); try { draw(); } catch (e) {} return x; };
+  window.SJ_lastView = lastView; window.SJ_bigCover = cov;
 })();
 </script>
 <style id="sj-vocab10-css">
@@ -22228,6 +22229,76 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   .site-header-inner .site-nav>.site-nav-link{flex:0 0 auto!important;padding-left:5px!important;padding-right:5px!important;font-size:12px!important}
   .site-header-inner .site-nav>.site-nav-link kbd{display:none!important}
 }
+</style>
+<style id="sj-vocab12-css">
+/* ===== 단어가 있는 단어장도 빈 단어장과 같은 모양(운영자 2026-12-21: "통일감 있게") — 왼쪽 표지 카드, 오른쪽 오늘 복습 ===== */
+#view-vocab.v12 #v3Works,#view-vocab.v12>.v3-run .v4-today,#view-vocab.v12 #vocabHomeTop{display:none!important}
+#vFull .v12-side{display:grid;gap:18px}
+#vFull .v12-side .v9-go{margin:0}
+#vFull .v12-bar{display:flex;height:4px;margin-top:6px;border-radius:2px;background:rgba(255,255,255,.1);overflow:hidden}
+#vFull .v12-bar i{display:block;height:100%}#vFull .v12-bar .m{background:#9FB89A}#vFull .v12-bar .d{background:#8FA3C7}
+#vFull .v12-num{font:500 13px var(--sans);color:var(--lb-on2,#A8A299)}
+#vFull .v12-today{padding:20px 20px 18px;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320}
+#vFull .v12-today .v12-big{display:flex;align-items:baseline;gap:10px;font:500 44px/1 var(--serif);color:#EDE9E2}
+#vFull .v12-today .v12-big small{font:500 13px var(--sans);color:var(--lb-on2,#A8A299)}
+#vFull .v12-today p{margin:10px 0 16px;font:13px/1.5 var(--sans);color:var(--lb-on2,#A8A299)}
+#vFull .v12-btns{display:flex;flex-wrap:wrap;gap:8px}
+#vFull .v12-btns button{padding:9px 16px;border-radius:4px;font:600 13px var(--sans);cursor:pointer;transition:background-color .2s,border-color .2s}
+#vFull .v12-btns .go{border:1px solid #EDE9E2;background:#EDE9E2;color:#1b1a18}
+#vFull .v12-btns .go:hover{background:#fff}
+#vFull .v12-btns .wr{border:1px solid rgba(255,255,255,.28);background:transparent;color:#EDE9E2}
+#vFull .v12-btns .wr:hover{border-color:#EDE9E2}
+#vFull .v12-tot{display:flex;gap:22px;padding:0 2px;font:13px var(--sans);color:var(--lb-on2,#A8A299)}
+#vFull .v12-tot b{display:block;font:500 22px var(--serif);color:#EDE9E2}
+</style>
+<script id="sj-vocab12-js">
+(function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; }, F = function () { return SJ_f.apply(null, arguments); };
+  var LANG = { hbo: 'עִבְרִית', grc: 'Ἑλληνικά', la: 'Latina', es: 'Español', pt: 'Português', lzh: '漢文' };
+  function viewOf(wk) { var ch = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (c) { return c.workKey === wk; })[0]; return ch && ch.viewId; }
+  function draw() {
+    var v = document.getElementById('view-vocab'); if (!v) return;
+    var ov = vocabOverview(), box = document.getElementById('vFull');
+    v.classList.toggle('v12', !!ov.total);
+    if (!ov.total) { if (box) box.remove(); return; }
+    if (!box) { box = document.createElement('div'); box.id = 'vFull'; }
+    var run = v.querySelector(':scope > .v3-run'); if (run && run.nextSibling !== box) v.insertBefore(box, run.nextSibling);
+    var h = '<div><h3>' + escHtml(T('내 책')) + '</h3><div class="v9-list">' + ov.works.map(function (w, i) {
+      var c = window.SJ_bigCover ? SJ_bigCover(viewOf(w.wk)) : null, n = w.n || 0, m = w.mem || 0, d = Math.min(w.due || 0, n - m), pc = function (x) { return n ? (x / n * 100).toFixed(1) + '%' : '0'; }, lg = LANG[SJ_workLang(w.wk)] || '';
+      return '<button type="button" class="v9-p" data-i="' + i + '">' + (c ? '<img class="v9-cov" alt="" loading="lazy" src="' + escHtml(c.src) + '" style="object-position:' + c.pos + '">' : '<span class="v9-cov none" aria-hidden="true">' + escHtml(String(w.name).charAt(0)) + '</span>')
+        + '<span class="v9-meta">' + (lg ? '<em>' + lg + '</em>' : '') + '<b>' + escHtml(w.name) + '</b>'
+        + '<span class="v12-num">' + escHtml(T(F('단어 {0}개', n) + ' · ' + T('외움') + ' ' + m + (d ? ' · ' + T('복습할 차례') + ' ' + d : ''))) + '</span>'
+        + '<span class="v12-bar" role="img" aria-label="' + escHtml(T('외움') + ' ' + m + ' / ' + n) + '"><i class="m" style="width:' + pc(m) + '"></i><i class="d" style="width:' + pc(d) + '"></i></span></span></button>';
+    }).join('') + '</div></div>';
+    var lv = window.SJ_lastView ? SJ_lastView() : null, nNew = Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY), todayN = ov.due.length + nNew;
+    h += '<div class="v12-side">';
+    if (lv) h += '<button type="button" class="v9-go" data-v="' + escHtml(lv) + '"><span><small>' + escHtml(T('이어 읽기')) + '</small>' + escHtml(chLabel(lv)) + '</span><i aria-hidden="true">→</i></button>';
+    h += '<div><h3>' + escHtml(T('오늘 복습')) + '</h3><div class="v12-today"><div class="v12-big">' + todayN + '</div>'
+      + '<p>' + escHtml(T('복습할 차례') + ' ' + ov.due.length + ' · ' + T('새 단어') + ' ' + nNew) + '</p><div class="v12-btns">'
+      + (todayN ? '<button type="button" class="go">' + escHtml(T('시작')) + '</button>' : '')
+      + (ov.wrong.length ? '<button type="button" class="wr">' + escHtml(T('자주 틀린 단어')) + ' ' + Math.min(ov.wrong.length, 30) + '</button>' : '') + '</div></div></div>'
+      + '<div class="v12-tot"><span><b>' + ov.total + '</b>' + escHtml(T('저장한 단어')) + '</span><span><b>' + (ov.memN || 0) + '</b>' + escHtml(T('외움')) + '</span></div></div>';
+    box.innerHTML = h;
+    var btns = document.querySelectorAll('#vocabWorkList .vh2-w');
+    box.querySelectorAll('[data-i]').forEach(function (b) { b.onclick = function () { var o = btns[+b.dataset.i]; if (o) o.click(); }; });
+    box.querySelectorAll('[data-v]').forEach(function (b) { b.onclick = function () { showStudyView(b.dataset.v); }; });
+    var g = box.querySelector('.go'), wr = box.querySelector('.wr'), og = document.getElementById('vhGo'), ow = document.getElementById('vhWrongGo');
+    if (g && og) g.onclick = function () { og.click(); };
+    if (wr && ow) wr.onclick = function () { ow.click(); };
+  }
+  var r = window.renderVocabHome;
+  if (typeof r === 'function') renderVocabHome = window.renderVocabHome = function () { var x = r.apply(this, arguments); try { draw(); } catch (e) {} return x; };
+})();
+</script>
+<style id="sj-qs3-css">
+/* 빠른 검색 다듬기(운영자 2026-12-21): 머리 위 여백 줄이고, 입력칸은 보통 높이, 파란 초점 테두리가 칸 가장자리와 겹치지 않게 밑줄 하나로 */
+#qsOverlay .qs-hd{padding:8px 16px 0}
+#qsOverlay .qs-in{padding:0 10px 0 0;border-bottom:1px solid var(--q-rule);transition:border-color .2s}
+#qsOverlay .qs-in:focus-within{border-bottom-color:rgba(237,233,226,.55)}
+#qsOverlay .qs-input{height:auto;padding:6px 16px 9px;font:17px/1.4 var(--serif)}
+#qsOverlay .qs-input::placeholder{font-size:14px}
+#qsOverlay .qs-input:focus,#qsOverlay .qs-input:focus-visible{outline:none!important;box-shadow:none!important}
+@media (max-width:560px){#qsOverlay .qs-input{font-size:16px}}
 </style>
 </body>
 </html>
