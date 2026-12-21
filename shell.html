@@ -22413,14 +22413,15 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 #view-vocab-work #v3Head .vw-bar{margin-top:10px!important}
 /* 단어 목록: 글자 조금 크게, 줄 간격 넉넉히 */
 #vwList .v8-r{padding:13px 2px;gap:18px;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) auto}
-#vwList .v8-g{font-size:19px!important}
-#vwList .v8-g small{font-size:15px!important;margin-top:2px}
-#vwList .v8-m{font-size:16px!important;line-height:1.5}
+#view-vocab-work #vwList .v8-g{font-size:23px!important;line-height:1.3!important}
+#view-vocab-work #vwList .v8-g small{font-size:16px!important;margin-top:4px}
+#view-vocab-work #vwList .v8-m{font-size:18px!important;line-height:1.55!important}
+#view-vocab-work #vwList .v8-r{padding:16px 2px!important}
 /* 오른쪽 동그라미(외운 단어 표시) → 외운 단어에만 작은 체크 */
 #vwList .v8-d{width:auto;height:auto;border:0!important;border-radius:0;background:none!important;align-self:center;font:600 15px/1 var(--sans);color:#7E9A79}
 #vwList .v8-d::before{content:""}
 #vwList .v8-r.on .v8-d::before{content:"\2713"}
-@media (max-width:560px){#vwList .v8-g{font-size:17px!important}#vwList .v8-m{font-size:15px!important}}
+@media (max-width:560px){#view-vocab-work #vwList .v8-g{font-size:20px!important}#view-vocab-work #vwList .v8-m{font-size:16px!important}}
 /* 책 고르기 창: 먹색, 넉넉한 안쪽 여백, 줄마다 외운 비율 막대 */
 .vw-pick-card{max-width:440px;padding:26px 28px 22px!important;background:var(--lb-ink,#1b1a18)!important;color:#EDE9E2;border:1px solid rgba(255,255,255,.08)}
 .vw-pick-card h2{margin:0 0 14px!important;font:500 21px var(--serif)!important;color:#EDE9E2}
