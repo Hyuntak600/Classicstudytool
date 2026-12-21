@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   {
     "ref": "예레미야애가 5:1",
-    "trans": "",
+    "trans": "기억하소서, 여호와여, 우리에게 무슨 일이 있었는지. 살펴보시고 우리의 수치(헤르파테누)를 보소서",
     "words": [
       {
         "g": "זְכֹר"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:2",
-    "trans": "",
+    "trans": "우리의 기업(나할라테누)이 이방인들(자림)에게, 우리의 집들이 외국인들(노크림)에게 넘어갔습니다",
     "words": [
       {
         "g": "נַחֲלָתֵנוּ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:3",
-    "trans": "",
+    "trans": "우리가 아버지 없는 고아들이 되었고, 우리의 어머니들은 과부들 같습니다",
     "words": [
       {
         "g": "יְתוֹמִים"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:4",
-    "trans": "",
+    "trans": "우리의 물을 은을 주고 마셨고, 우리의 나무가 값을 치르고야 옵니다",
     "words": [
       {
         "g": "מֵימֵינוּ"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:5",
-    "trans": "",
+    "trans": "우리의 목 위로(뒤를 바싹) 우리가 쫓기니, 우리가 지쳐도 우리에게 쉼이 주어지지 않습니다",
     "words": [
       {
         "g": "עַל"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:6",
-    "trans": "",
+    "trans": "이집트에, 앗수르에 우리가 손을 내밀었으니, 빵으로 배부르려 함이었습니다",
     "words": [
       {
         "g": "מִצְרַיִם"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:7",
-    "trans": "",
+    "trans": "우리의 조상들은 죄를 짓고 없어졌고, 우리가 그들의 죄악들을 짊어졌습니다(사발누)",
     "words": [
       {
         "g": "אֲבֹתֵינוּ"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:8",
-    "trans": "",
+    "trans": "종들이 우리를 다스리니, 그들의 손에서 건질 자(포레크)가 없습니다",
     "words": [
       {
         "g": "עֲבָדִים"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:9",
-    "trans": "",
+    "trans": "광야의 칼 때문에 우리의 목숨(베나프셰누)을 걸고야 우리의 빵을 가져옵니다",
     "words": [
       {
         "g": "בְּנַפְשֵׁנוּ"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:10",
-    "trans": "",
+    "trans": "우리의 가죽이 굶주림의 열기(잘아포트) 때문에 화덕처럼 뜨거워졌습니다(니크마루)",
     "words": [
       {
         "g": "עוֹרֵנוּ"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:11",
-    "trans": "",
+    "trans": "그들이 시온에서 여자들을, 유다의 성읍들에서 처녀들을 욕보였습니다(인누)",
     "words": [
       {
         "g": "נָשִׁים"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:12",
-    "trans": "",
+    "trans": "지도자들이 그들의 손에 매달렸고, 장로들의 얼굴이 존중받지 못하였습니다",
     "words": [
       {
         "g": "שָׂרִים"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:13",
-    "trans": "",
+    "trans": "청년들이 맷돌(테혼)을 졌고, 아이들이 나무 (짐) 아래에서 비틀거렸습니다",
     "words": [
       {
         "g": "בַּחוּרִים"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:14",
-    "trans": "",
+    "trans": "장로들이 성문에서 그쳤고, 청년들이 그들의 노래(네기나탐)에서 (그쳤습니다)",
     "words": [
       {
         "g": "זְקֵנִים"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:15",
-    "trans": "",
+    "trans": "우리 마음의 기쁨이 그쳤고, 우리의 춤(메홀레누)이 애곡으로 변하였습니다",
     "words": [
       {
         "g": "שָׁבַת"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:16",
-    "trans": "",
+    "trans": "우리 머리의 면류관(아테레트)이 떨어졌으니, 화 있도다(오이 나), 우리에게! 우리가 죄를 지었기 때문입니다",
     "words": [
       {
         "g": "נָפְלָה"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:17",
-    "trans": "",
+    "trans": "이것 때문에 우리의 마음이 병들었고(다웨), 이것들 때문에 우리의 눈이 어두워졌습니다",
     "words": [
       {
         "g": "עַל־זֶה"
@@ -437,7 +437,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:18",
-    "trans": "",
+    "trans": "황폐한 시온 산 때문이니, 여우들(슈알림)이 그 위를 다닙니다",
     "words": [
       {
         "g": "עַל"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:19",
-    "trans": "",
+    "trans": "주, 여호와여, 주께서는 영원히 앉아 계시니(테셰브), 주의 보좌가 대대로 있습니다",
     "words": [
       {
         "g": "אַתָּה"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:20",
-    "trans": "",
+    "trans": "어찌하여 주께서 영원히(라네차흐) 우리를 잊으시며, 날들이 길도록 우리를 버리십니까?",
     "words": [
       {
         "g": "לָמָּה"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:21",
-    "trans": "",
+    "trans": "우리를 주께로 돌이키소서(하쉬베누), 여호와여. 그러면 우리가 돌아가리이다. 우리의 날들을 옛날처럼 새롭게 하소서",
     "words": [
       {
         "g": "הֲשִׁיבֵנוּ"
@@ -540,7 +540,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations5'] = [
   },
   {
     "ref": "예레미야애가 5:22",
-    "trans": "",
+    "trans": "참으로 주께서 우리를 거절하고 거절하셨거나(마오스 메아스타누), 우리에게 몹시 진노하셨기(카차프타) 때문이 아니라면",
     "words": [
       {
         "g": "כִּי"
