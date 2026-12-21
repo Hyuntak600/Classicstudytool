@@ -19311,7 +19311,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     if (w.books.length === 1) { go(w.books[0].b); return; }
     var ov = document.createElement('div'); ov.className = 'vw-pick';
     ov.innerHTML = '<div class="vw-pick-card" role="dialog" aria-modal="true"><h2>' + T('어느 권으로 볼까요?') + '</h2>'
-      + w.books.map(function (bk) { return '<button type="button" class="vw-pick-row" data-b="' + escHtml(bk.b) + '">' + escHtml(bookLabel(wk, bk.b)) + '<span>' + F('{0}개 · 외움 {1}', bk.n, bk.mem) + '</span></button>'; }).join('') + '</div>';
+      + w.books.map(function (bk) { return '<button type="button" class="vw-pick-row" data-b="' + escHtml(bk.b) + '" style="--p:' + (bk.n ? Math.round(bk.mem / bk.n * 100) : 0) + '%">' + escHtml(bookLabel(wk, bk.b)) + '<span>' + F('{0}개 · 외움 {1}', bk.n, bk.mem) + '</span></button>'; }).join('') + '</div>';
     var close = function () { ov.remove(); document.removeEventListener('keydown', esc); };
     var esc = function (e) { if (e.key === 'Escape') close(); };
     ov.addEventListener('click', function (e) { if (e.target === ov) close(); var r = e.target.closest('.vw-pick-row'); if (r) { close(); var b = r.dataset.b; go(isNaN(+b) ? b : +b); } });
@@ -21260,7 +21260,7 @@ html #view-vocab,html #view-vocab-work,html #view-vocab-practice{max-width:min(1
     var head = sec('v3-head'); head.id = 'v3Head'; sum.parentNode.insertBefore(head, sum); head.appendChild(sum); head.appendChild(v.querySelector('.vw-bar'));
     var acts = v.querySelector('.vw-actions'), st = sec('v3-study'); acts.parentNode.insertBefore(st, acts); st.appendChild(acts); st.appendChild($('vwMore'));
     new MutationObserver(function () {   // 제목이 바뀌면(다른 작품) 표지도 바꾼다
-      var name = $('vwTitle').textContent, w = vocabOverview().works.filter(function (x) { return x.name === name; })[0], src = w && coverOf(w.wk), im = head.querySelector('.v3-hc');
+      var name = $('vwTitle').textContent, w = vocabOverview().works.filter(function (x) { return x.name === name || T(x.name) === name; })[0], src = w && coverOf(w.wk), im = head.querySelector('.v3-hc');
       if (!src) { if (im) im.remove(); return; }
       if (!im) { im = document.createElement('img'); im.className = 'v3-hc'; im.alt = ''; head.insertBefore(im, head.firstChild); }
       im.src = src;
@@ -22348,6 +22348,34 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 #qsOverlay .qs-input::placeholder{font-size:14px}
 #qsOverlay .qs-input:focus,#qsOverlay .qs-input:focus-visible{outline:none!important;box-shadow:none!important}
 @media (max-width:560px){#qsOverlay .qs-input{font-size:16px}}
+</style>
+<style id="sj-vocab13-css">
+/* ===== 작품 단어장 다듬기(운영자 2026-12-21) ===== */
+/* 머리: 표지가 없을 때 숫자 칸이 좁은 첫 칸에 끼고 막대가 숫자 위로 올라오던 것 */
+#view-vocab-work #v3Head .vw-sum,#view-vocab-work #v3Head .vw-bar{grid-column:-2/-1}
+#view-vocab-work #v3Head .v3-hc{grid-row:1/span 2}
+#view-vocab-work #v3Head:not(:has(.v3-hc)){grid-template-columns:minmax(0,1fr)!important}
+#view-vocab-work #v3Head .vw-bar{margin-top:10px!important}
+/* 단어 목록: 글자 조금 크게, 줄 간격 넉넉히 */
+#vwList .v8-r{padding:13px 2px;gap:18px;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) auto}
+#vwList .v8-g{font-size:19px!important}
+#vwList .v8-g small{font-size:15px!important;margin-top:2px}
+#vwList .v8-m{font-size:16px!important;line-height:1.5}
+/* 오른쪽 동그라미(외운 단어 표시) → 외운 단어에만 작은 체크 */
+#vwList .v8-d{width:auto;height:auto;border:0!important;border-radius:0;background:none!important;align-self:center;font:600 15px/1 var(--sans);color:#7E9A79}
+#vwList .v8-d::before{content:""}
+#vwList .v8-r.on .v8-d::before{content:"\2713"}
+@media (max-width:560px){#vwList .v8-g{font-size:17px!important}#vwList .v8-m{font-size:15px!important}}
+/* 책 고르기 창: 먹색, 넉넉한 안쪽 여백, 줄마다 외운 비율 막대 */
+.vw-pick-card{max-width:440px;padding:26px 28px 22px!important;background:var(--lb-ink,#1b1a18)!important;color:#EDE9E2;border:1px solid rgba(255,255,255,.08)}
+.vw-pick-card h2{margin:0 0 14px!important;font:500 21px var(--serif)!important;color:#EDE9E2}
+.vw-pick-card button.vw-pick-row{position:relative;align-items:center;min-height:58px!important;padding:0 2px 6px!important;border-bottom:1px solid rgba(255,255,255,.1)!important;color:#EDE9E2!important;font:500 18px var(--serif)!important}
+.vw-pick-card button.vw-pick-row:last-child{border-bottom:0!important}
+.vw-pick-card button.vw-pick-row span{font:13px var(--sans)!important;color:#A8A299!important}
+.vw-pick-card button.vw-pick-row::after{content:"";position:absolute;left:2px;bottom:9px;width:calc((100% - 4px) * 0);height:2px;border-radius:1px;background:#7E9A79}
+.vw-pick-card button.vw-pick-row::before{content:"";position:absolute;left:2px;right:2px;bottom:9px;height:2px;border-radius:1px;background:rgba(255,255,255,.08)}
+.vw-pick-card button.vw-pick-row::after{width:var(--p,0%);max-width:calc(100% - 4px)}
+.vw-pick-card button.vw-pick-row:hover{background:rgba(255,255,255,.03)!important}
 </style>
 </body>
 </html>
