@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   {
     "ref": "시편 52:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 마스길,",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:2",
-    "trans": "",
+    "trans": "에돔 사람 도엑이 와서 사울에게 알려 그에게 \"다윗이 아히멜렉의 집에 왔습니다\" 말하였을 때에.",
     "words": [
       {
         "g": "בְּבוֹא"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:3",
-    "trans": "",
+    "trans": "어찌하여 네가 악으로 자랑하느냐, 용사여? 하나님(엘)의 인애(헤세드)는 온종일 (있다).",
     "words": [
       {
         "g": "מַה־תִּתְהַלֵּל"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:4",
-    "trans": "",
+    "trans": "재앙(하웃)을 너의 혀가 꾀하니, 날카로운 면도칼 같아 속임을 행하는 자로구나.",
     "words": [
       {
         "g": "הַוּוֹת"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:5",
-    "trans": "",
+    "trans": "네가 좋은 것보다 악을, 의를 말하는 것보다 거짓을 사랑한다. 셀라",
     "words": [
       {
         "g": "אָהַבְתָּ"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:6",
-    "trans": "",
+    "trans": "네가 삼키는 모든 말들, 속임의 혀를 사랑한다.",
     "words": [
       {
         "g": "אָהַבְתָּ"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:7",
-    "trans": "",
+    "trans": "또한 하나님(엘)이 너를 영원히 허시리니, 그가 너를 붙잡아 장막에서 뽑아내시고, 산 자들의 땅에서 너를 뿌리째 뽑으시리라. 셀라",
     "words": [
       {
         "g": "גַּם־אֵל"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:8",
-    "trans": "",
+    "trans": "그리고 의인들이 보고 두려워하며, 그에 대하여 웃으리라.",
     "words": [
       {
         "g": "וְיִרְאוּ"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:9",
-    "trans": "",
+    "trans": "\"보라, 하나님을 그의 요새(마우조)로 두지 않고, 그의 재산의 많음을 의지하며, 그의 재앙(하우와토)으로 강하여진 사내(게베르)로다.\"",
     "words": [
       {
         "g": "הִנֵּה"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:10",
-    "trans": "",
+    "trans": "그러나 나는 하나님의 집의 푸른 올리브 나무 같으니, 내가 하나님의 인애를 영원히 영원히 의지합니다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms52'] = [
   },
   {
     "ref": "시편 52:11",
-    "trans": "",
+    "trans": "내가 당신을 영원히 찬양하리니, 당신께서 행하셨기 때문입니다. 그리고 내가 당신의 경건한 자들 앞에서 당신의 이름을 기다리리니, 그것이 좋기 때문입니다.",
     "words": [
       {
         "g": "אוֹדְךָ"
