@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   {
     "ref": "스가랴 2:1",
-    "trans": "",
+    "trans": "그리고 내가 나의 눈을 들어 보았다. 그리고 보라, 뿔 넷(아르바 케라노트)이었다",
     "words": [
       {
         "g": "וָאֶשָּׂא"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:2",
-    "trans": "",
+    "trans": "그리고 내가 나와 말하는 천사에게 말하였다. \"이것들이 무엇입니까?\" 그리고 그가 나에게 말하였다. \"이것들은 유다와 이스라엘과 예루살렘을 흩어 버린(제루) 뿔들이다.\"",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:3",
-    "trans": "",
+    "trans": "그리고 여호와께서 나에게 대장장이(하라쉼) 넷을 보이셨다",
     "words": [
       {
         "g": "וַיַּרְאֵנִי"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:4",
-    "trans": "",
+    "trans": "그리고 내가 말하였다. \"이들이 무엇을 하러 옵니까?\" 그리고 그가 말하여 말씀하셨다. \"이것들은 유다를 흩어서 아무도 그의 머리를 들지 못하게 한 뿔들이다. 그리고 이들은 그것들을 두렵게 하고, 유다 땅을 향하여 뿔을 들어 그것을 흩으려 한 민족들의 뿔들을 떨어뜨리러(레얏도트) 왔다.\"",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:5",
-    "trans": "",
+    "trans": "그리고 내가 나의 눈을 들어 보았다. 그리고 보라, 한 사람의 손에 측량줄(헤벨 밋다)이 있었다",
     "words": [
       {
         "g": "וָאֶשָּׂא"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:6",
-    "trans": "",
+    "trans": "그리고 내가 말하였다. \"당신은 어디로 갑니까?\" 그리고 그가 나에게 말하였다. \"예루살렘을 측량하여 그것의 너비가 얼마이며 그것의 길이가 얼마인지 보려 한다.\"",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:7",
-    "trans": "",
+    "trans": "그리고 보라, 나와 말하는 천사가 나가고, 다른 천사가 그를 맞으러 나왔다",
     "words": [
       {
         "g": "וְהִנֵּה"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:8",
-    "trans": "",
+    "trans": "그리고 그가 그에게 말하였다. \"달려가 저 젊은이(한나아르 할라즈)에게 말하여 이르라. '예루살렘은 그 가운데 사람과 짐승이 많아서 성벽 없는 마을들(페라조트)처럼 거하리라.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:9",
-    "trans": "",
+    "trans": "그리고 내가 그것에게 사방의 불 성벽(호마트 에쉬)이 되리라.' 여호와의 말씀이다. '그리고 내가 그 가운데 영광(카보드)이 되리라.'\"",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:10",
-    "trans": "",
+    "trans": "\"오, 오(호이 호이)! 북쪽 땅에서 도망하라.\" 여호와의 말씀이다. \"이는 내가 너희를 하늘의 네 바람같이 흩었기(페라스티) 때문이다.\" 여호와의 말씀이다",
     "words": [
       {
         "g": "הוֹי"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:11",
-    "trans": "",
+    "trans": "\"오(호이), 시온아, 딸 바벨론과 함께 거하는 자야, 피하라(힘말레티).\"",
     "words": [
       {
         "g": "הוֹי"
@@ -437,7 +437,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:12",
-    "trans": "",
+    "trans": "이는 만군의 여호와께서 이같이 말씀하셨기 때문이다. \"영광 후에(아하르 카보드) 그가 나를 너희를 약탈한 민족들에게 보내셨으니, 너희를 만지는 자는 그의 눈동자(바바트 에노)를 만지는 것이기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:13",
-    "trans": "",
+    "trans": "이는 보라, 내가 그들 위에 나의 손을 흔들리니(메니프), 그들이 그들의 종들에게 약탈물이 되리라. 그리고 너희는 만군의 여호와께서 나를 보내신 줄 알리라.",
     "words": [
       {
         "g": "כִּי"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:14",
-    "trans": "",
+    "trans": "딸 시온아, 기뻐 외치고 즐거워하라. 이는 보라, 내가 와서 너의 가운데 거하리라(웨샤칸티).\" 여호와의 말씀이다",
     "words": [
       {
         "g": "רָנִּי"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:15",
-    "trans": "",
+    "trans": "\"그리고 그 날에 많은 민족들이 여호와께 연합하여(닐우) 나에게 백성이 되리니, 내가 너의 가운데 거하리라. 그리고 너는 만군의 여호와께서 나를 너에게 보내신 줄 알리라.",
     "words": [
       {
         "g": "וְנִלְווּ"
@@ -624,7 +624,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:16",
-    "trans": "",
+    "trans": "그리고 여호와께서 거룩한 땅(아드마트 학코데쉬)에서 유다를 그의 몫으로 기업으로 삼으시고(나할), 다시 예루살렘을 택하시리라.\"",
     "words": [
       {
         "g": "וְנָחַל"
@@ -661,7 +661,7 @@ window.__RAW_CHAPTER_DATA['data-linesZechariah2'] = [
   },
   {
     "ref": "스가랴 2:17",
-    "trans": "",
+    "trans": "모든 육체(콜 바사르)는 여호와 앞에서 잠잠하라(하스). 이는 그가 그의 거룩한 처소(메온 코드쇼)에서 일어나셨기(네오르) 때문이다",
     "words": [
       {
         "g": "הַס"
