@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   {
     "ref": "에베소서 5:1",
-    "trans": "",
+    "trans": "그러므로 사랑받는 자녀들같이 하나님을 본받는 자들(미메타이)이 되라",
     "words": [
       {
         "g": "Γίνεσθε"
@@ -35,7 +35,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:2",
-    "trans": "",
+    "trans": "그리고 사랑 안에서 걸으라. 그리스도께서도 우리를 사랑하셔서 우리를 위하여 자기 자신을 하나님께 향기로운 냄새(오스메 유오디아스)의 예물(프로스포라)과 제물(튀시아)로 넘겨주신 것과 같다",
     "words": [
       {
         "g": "καὶ"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:3",
-    "trans": "",
+    "trans": "그런데 음행과 온갖 더러운 것이나 탐욕은 너희 가운데서 그 이름조차 부르지 말라. 이것이 성도들에게 마땅하다(프레페이)",
     "words": [
       {
         "g": "Πορνεία"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:4",
-    "trans": "",
+    "trans": "추한 것(아이스크로테스)과 어리석은 말(모롤로기아)이나 상스러운 농담(유트라펠리아)도 합당하지(아네켄) 않으니, 오히려 감사하는 말을 하라",
     "words": [
       {
         "g": "καὶ"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:5",
-    "trans": "",
+    "trans": "이는 너희가 이것을 잘 알기 때문이니, 음행하는 자나 더러운 자나 탐욕스러운 자, 곧 우상 숭배자는 그리스도와 하나님의 나라에서 유업을 얻지 못한다는 것이다",
     "words": [
       {
         "g": "τοῦτο"
@@ -282,7 +282,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:6",
-    "trans": "",
+    "trans": "아무도 헛된 말로 너희를 속이지 못하게 하라. 이는 이것들 때문에 하나님의 진노가 불순종의 아들들에게 임하기 때문이다",
     "words": [
       {
         "g": "Μηδεὶς"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:7",
-    "trans": "",
+    "trans": "그러므로 그들과 함께 참여하는 자들(쉼메토코이)이 되지 말라",
     "words": [
       {
         "g": "μὴ"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:8",
-    "trans": "",
+    "trans": "이는 너희가 전에는 어둠이었으나 지금은 주 안에서 빛이기 때문이다. 빛의 자녀들같이 걸으라",
     "words": [
       {
         "g": "Ἦτε"
@@ -411,7 +411,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:9",
-    "trans": "",
+    "trans": "— 이는 빛의 열매가 모든 선함과 의로움과 진실함 안에 있기 때문이다 —",
     "words": [
       {
         "g": "ὁ"
@@ -454,7 +454,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:10",
-    "trans": "",
+    "trans": "무엇이 주께서 기뻐하시는 것인지 분별하라(도키마존테스)",
     "words": [
       {
         "g": "δοκιμάζοντες"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:11",
-    "trans": "",
+    "trans": "그리고 열매 없는(아카르포이) 어둠의 일들에 함께 참여하지 말고, 오히려 드러내어 책망하라(엘렝케테)",
     "words": [
       {
         "g": "Καὶ"
@@ -525,7 +525,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:12",
-    "trans": "",
+    "trans": "이는 그들이 은밀히 행하는 것들은 말하기도 부끄러운 것이기 때문이다",
     "words": [
       {
         "g": "τὰ"
@@ -562,7 +562,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:13",
-    "trans": "",
+    "trans": "그러나 모든 것이 빛에 의하여 드러나 책망을 받으면 분명해지니(파네루타이)",
     "words": [
       {
         "g": "τὰ"
@@ -593,7 +593,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:14",
-    "trans": "",
+    "trans": "이는 분명해지는 모든 것이 빛이기 때문이다. 그러므로 그가 말한다. \"잠자는 자여, 깨어나라. 죽은 자들 가운데서 일어나라. 그러면 그리스도께서 너에게 빛을 비추시리라(에피파우세이)\"",
     "words": [
       {
         "g": "πᾶν"
@@ -663,7 +663,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:15",
-    "trans": "",
+    "trans": "그러므로 너희가 어떻게 걷는지 자세히(아크리보스) 살펴서, 지혜 없는 자들(아소포이)같이 하지 말고 지혜로운 자들같이 하라",
     "words": [
       {
         "g": "Βλέπετε"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:16",
-    "trans": "",
+    "trans": "시간(카이로스)을 사들이라(엑사고라조메노이). 이는 날들이 악하기 때문이다",
     "words": [
       {
         "g": "ἐξαγοραζόμενοι"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:17",
-    "trans": "",
+    "trans": "그러므로 어리석은 자들이 되지 말고 주의 뜻이 무엇인지 깨달으라(쉬니에테)",
     "words": [
       {
         "g": "διὰ"
@@ -777,7 +777,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:18",
-    "trans": "",
+    "trans": "그리고 술 취하지 말라. 그 안에 방탕(아소티아)이 있다. 오히려 성령 안에서 채워지라(플레루스테)",
     "words": [
       {
         "g": "καὶ"
@@ -820,7 +820,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:19",
-    "trans": "",
+    "trans": "시편들(프살모이)과 찬송들(휨노이)과 영적인 노래들(오다이)로 서로 말하며, 너희 마음으로 주께 노래하고(아돈테스) 찬송하며(프살론테스)",
     "words": [
       {
         "g": "λαλοῦντες"
@@ -878,7 +878,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:20",
-    "trans": "",
+    "trans": "모든 일에 대하여 항상 우리 주 예수 그리스도의 이름으로 하나님 아버지께 감사하며",
     "words": [
       {
         "g": "εὐχαριστοῦντες"
@@ -930,7 +930,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:21",
-    "trans": "",
+    "trans": "그리스도를 두려워함 안에서 서로 복종하라(휘포타쏘메노이)",
     "words": [
       {
         "g": "Ὑποτασσόμενοι"
@@ -952,7 +952,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:22",
-    "trans": "",
+    "trans": "아내들은 주께 하듯 자기 남편들에게 (복종하라)",
     "words": [
       {
         "g": "Αἱ"
@@ -983,7 +983,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:23",
-    "trans": "",
+    "trans": "이는 그리스도께서 교회의 머리시요 친히 몸의 구원자(소테르)이신 것같이 남편이 아내의 머리이기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -1041,7 +1041,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:24",
-    "trans": "",
+    "trans": "그러나 교회가 그리스도께 복종하는 것같이 아내들도 모든 일에 남편들에게 그리하라",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -1093,7 +1093,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:25",
-    "trans": "",
+    "trans": "남편들아, 아내들을 사랑하라. 그리스도께서도 교회를 사랑하시고 교회를 위하여 자기 자신을 넘겨주신 것과 같이 하라",
     "words": [
       {
         "g": "Οἱ"
@@ -1151,7 +1151,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:26",
-    "trans": "",
+    "trans": "이는 그가 말씀으로 물의 씻음(루트론)으로 교회를 깨끗하게 하여 거룩하게 하시고(하기아세)",
     "words": [
       {
         "g": "ἵνα"
@@ -1188,7 +1188,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:27",
-    "trans": "",
+    "trans": "티(스필로스)나 주름(뤼티스)이나 이런 것들이 없이, 영광스러운 교회를 자기 앞에 세우시려는(파라스테세) 것이니, 이는 교회가 거룩하고 흠이 없게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -1261,7 +1261,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:28",
-    "trans": "",
+    "trans": "이와 같이 남편들도 자기 아내를 자기 몸같이 사랑해야 한다. 자기 아내를 사랑하는 자는 자기를 사랑하는 것이다",
     "words": [
       {
         "g": "Οὕτως"
@@ -1328,7 +1328,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:29",
-    "trans": "",
+    "trans": "이는 아무도 언제든지 자기 육체를 미워하지 않고, 오히려 그것을 먹여 기르고(엑트레페이) 보살피기(탈페이) 때문이니, 그리스도께서도 교회에게 그리하시는 것과 같다",
     "words": [
       {
         "g": "οὐδεὶς"
@@ -1389,7 +1389,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:30",
-    "trans": "",
+    "trans": "이는 우리가 그의 몸의 지체들이기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -1414,7 +1414,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:31",
-    "trans": "",
+    "trans": "\"이 때문에 사람이 아버지와 어머니를 떠나 자기 아내와 합하여(프로스콜레테세타이) 둘이 한 육체가 되리라\"",
     "words": [
       {
         "g": "Ἀντὶ"
@@ -1487,7 +1487,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:32",
-    "trans": "",
+    "trans": "이 비밀(뮈스테리온)이 크다. 그러나 나는 그리스도와 교회에 대하여 말한다",
     "words": [
       {
         "g": "τὸ"
@@ -1536,7 +1536,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians5'] = [
   },
   {
     "ref": "에베소서 5:33",
-    "trans": "",
+    "trans": "그러나 너희도 각각 자기 아내를 자기같이 사랑하고, 아내도 자기 남편을 존경하라(포베타이)",
     "words": [
       {
         "g": "πλὴν"
