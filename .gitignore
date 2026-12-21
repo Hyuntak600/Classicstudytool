@@ -40,3 +40,5 @@ docs/data-check.md
 .dev.vars
 .dev.vars.*
 .wrangler/
+.env.*
+!.env.example

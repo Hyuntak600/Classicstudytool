@@ -18,6 +18,7 @@
 ```
 node scripts/build_public.mjs          # public/ 만들기
 npx wrangler d1 migrations apply DB --local   # D1 바인딩을 넣은 뒤
+cp .env.example .env                    # SUBJECT_KEY 등 비밀값을 채운다(git 에 안 올라감)
 npx wrangler dev                        # http://localhost:8787/api/health
 ```
 
