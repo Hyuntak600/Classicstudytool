@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   {
     "ref": "욥기 8:1",
-    "trans": "",
+    "trans": "그리고 수아 사람 빌닷이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:2",
-    "trans": "",
+    "trans": "\"언제까지 네가 이런 것들을 말하겠으며, 네 입의 말들이 거센 바람(루아흐 카비르)이 되겠느냐?",
     "words": [
       {
         "g": "עַד־אָן"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:3",
-    "trans": "",
+    "trans": "하나님(엘)이 공의(미쉬파트)를 굽게 하시겠느냐? 전능자(샤다이)가 의(체데크)를 굽게 하시겠느냐?",
     "words": [
       {
         "g": "הַאֵל"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:4",
-    "trans": "",
+    "trans": "만일 너의 아들들이 그에게 죄를 지었다면, 그가 그들을 그들의 허물(피쉬암)의 손에 보내셨다.",
     "words": [
       {
         "g": "אִם־בָּנֶיךָ"
@@ -85,7 +85,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:5",
-    "trans": "",
+    "trans": "만일 네가 하나님(엘)을 찾고 전능자(샤다이)께 은혜를 구하면,",
     "words": [
       {
         "g": "אִם־אַתָּה"
@@ -107,7 +107,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:6",
-    "trans": "",
+    "trans": "만일 네가 깨끗하고 곧으면, 이제 그가 너를 위하여 깨어나시고 너의 의의 거처를 온전하게 하시리라.",
     "words": [
       {
         "g": "אִם־זַךְ"
@@ -141,7 +141,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:7",
-    "trans": "",
+    "trans": "그리고 너의 처음이 작았어도, 너의 나중은 매우 크게 되리라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:8",
-    "trans": "",
+    "trans": "이제 이전 세대에게 물어보라. 그리고 그들의 조상들의 탐구에 마음을 두라.",
     "words": [
       {
         "g": "כִּי־שְׁאַל־נָא"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:9",
-    "trans": "",
+    "trans": "우리는 어제부터 (있어서) 알지 못하니, 우리의 날들은 땅 위의 그림자이기 때문이다.",
     "words": [
       {
         "g": "כִּי־תְמוֹל"
@@ -222,7 +222,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:10",
-    "trans": "",
+    "trans": "그들이 너를 가르치고 너에게 말하며, 그들의 마음에서 말들을 내지 않겠느냐?",
     "words": [
       {
         "g": "הֲלֹא־הֵם"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:11",
-    "trans": "",
+    "trans": "파피루스(고메)가 늪 없이 자라겠느냐? 갈대(아후)가 물 없이 크겠느냐?",
     "words": [
       {
         "g": "הֲיִגְאֶה־גֹּמֶא"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:12",
-    "trans": "",
+    "trans": "그것이 아직 푸르러 베어지지 않았는데도 모든 풀보다 먼저 마른다.",
     "words": [
       {
         "g": "עֹדֶנּוּ"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:13",
-    "trans": "",
+    "trans": "하나님(엘)을 잊는 모든 자들의 길들이 이러하고, 불경건한 자(하네프)의 소망이 망하리라.",
     "words": [
       {
         "g": "כֵּן"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:14",
-    "trans": "",
+    "trans": "그의 의지함은 끊어지고, 그의 믿음은 거미의 집이다.",
     "words": [
       {
         "g": "אֲשֶׁר־יָקוֹט"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:15",
-    "trans": "",
+    "trans": "그가 그의 집에 기대나 그것이 서지 못하고, 그가 그것을 붙잡으나 그것이 일어서지 못한다.",
     "words": [
       {
         "g": "יִשָּׁעֵן"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:16",
-    "trans": "",
+    "trans": "그는 해 앞에서 물기가 많고, 그의 가지(요나크토)가 그의 동산 위에 뻗는다.",
     "words": [
       {
         "g": "רָטֹב"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:17",
-    "trans": "",
+    "trans": "돌무더기 위에 그의 뿌리들이 얽히고, 돌들의 집을 그가 본다.",
     "words": [
       {
         "g": "עַל־גַּל"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:18",
-    "trans": "",
+    "trans": "만일 그가 그를 그의 곳에서 삼키면, 그것이 그를 부인하여 '내가 너를 보지 못하였다' 하리라.",
     "words": [
       {
         "g": "אִם־יְבַלְּעֶנּוּ"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:19",
-    "trans": "",
+    "trans": "보라, 이것이 그의 길의 기쁨이니, 흙에서 다른 것들이 돋아나리라.",
     "words": [
       {
         "g": "הֶן־הוּא"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:20",
-    "trans": "",
+    "trans": "보라, 하나님(엘)은 온전한 자를 거절하지 않으시고, 악을 행하는 자들의 손을 붙잡지 않으신다.",
     "words": [
       {
         "g": "הֶן־אֵל"
@@ -506,7 +506,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:21",
-    "trans": "",
+    "trans": "그가 아직 너의 입을 웃음으로, 너의 입술을 환호(테루아)로 채우시리라.",
     "words": [
       {
         "g": "עַד־יְמַלֵּה"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob8'] = [
   },
   {
     "ref": "욥기 8:22",
-    "trans": "",
+    "trans": "너를 미워하는 자들은 부끄러움을 입고, 악인들의 장막은 없으리라.\"",
     "words": [
       {
         "g": "שֹׂנְאֶיךָ"

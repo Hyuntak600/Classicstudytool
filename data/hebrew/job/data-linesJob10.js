@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   {
     "ref": "욥기 10:1",
-    "trans": "",
+    "trans": "\"내 영혼(네페쉬)이 내 생명을 싫어하니, 내가 나의 탄식을 내 위에 풀어놓고, 내 영혼의 쓰라림 속에서 말하리라.",
     "words": [
       {
         "g": "נָקְטָה"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:2",
-    "trans": "",
+    "trans": "내가 하나님(엘로아흐)께 말하리라. '나를 악하다 하지 마소서. 어찌하여 당신께서 나와 다투시는지 나에게 알게 하소서.",
     "words": [
       {
         "g": "אֹמַר"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:3",
-    "trans": "",
+    "trans": "당신께서 학대하시고, 당신의 손들의 수고를 거절하시며, 악인들의 계획 위에 빛을 비추시는 것이 당신께 좋습니까?",
     "words": [
       {
         "g": "הֲטוֹב"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:4",
-    "trans": "",
+    "trans": "당신께 육신의 눈들이 있습니까? 아니면 사람(에노쉬)이 보듯이 당신께서 보십니까?",
     "words": [
       {
         "g": "הַעֵינֵי"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:5",
-    "trans": "",
+    "trans": "당신의 날들이 사람의 날들과 같으며, 당신의 해들이 사내(게베르)의 날들과 같아서,",
     "words": [
       {
         "g": "הֲכִימֵי"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:6",
-    "trans": "",
+    "trans": "당신께서 나의 죄악(아우온)을 찾으시고 나의 죄를 캐십니까?",
     "words": [
       {
         "g": "כִּי־תְבַקֵּשׁ"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:7",
-    "trans": "",
+    "trans": "내가 악하지 않은 것을 당신께서 아시고, 당신의 손에서 건질 자가 없는데도.",
     "words": [
       {
         "g": "עַל־דַּעְתְּךָ"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:8",
-    "trans": "",
+    "trans": "당신의 손들이 나를 빚으시고 만드셨거늘, 함께 둘레를 (만드시고는), 당신께서 나를 삼키십니다.",
     "words": [
       {
         "g": "יָדֶיךָ"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:9",
-    "trans": "",
+    "trans": "기억하소서, 당신께서 진흙처럼 나를 만드셨음을. 그리고 티끌로 나를 돌려보내시렵니까?",
     "words": [
       {
         "g": "זְכָר־נָא"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:10",
-    "trans": "",
+    "trans": "당신께서 나를 젖처럼 쏟지 않으셨으며, 치즈처럼 나를 굳히지 않으셨습니까?",
     "words": [
       {
         "g": "הֲלֹא"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:11",
-    "trans": "",
+    "trans": "가죽과 살을 나에게 입히시고, 뼈들과 힘줄들로 나를 엮으셨습니다.",
     "words": [
       {
         "g": "עוֹר"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:12",
-    "trans": "",
+    "trans": "생명과 인애(헤세드)를 당신께서 나에게 베푸셨고, 당신의 돌보심(페쿳다)이 나의 영을 지켰습니다.",
     "words": [
       {
         "g": "חַיִּים"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:13",
-    "trans": "",
+    "trans": "그러나 이것들을 당신께서 당신의 마음에 숨기셨으니, 이것이 당신과 함께 있음을 내가 압니다.",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:14",
-    "trans": "",
+    "trans": "만일 내가 죄를 지으면 당신께서 나를 지키시고(살피시고), 나의 죄악에서 나를 죄 없다 하지 않으십니다.",
     "words": [
       {
         "g": "אִם־חָטָאתִי"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:15",
-    "trans": "",
+    "trans": "만일 내가 악하면 나에게 화가 있습니다. 그리고 내가 의로워도 내 머리를 들지 못하니, 수치로 배부르고 나의 고난을 보는 자입니다.",
     "words": [
       {
         "g": "אִם־רָשַׁעְתִּי"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:16",
-    "trans": "",
+    "trans": "그리고 그것이 높아지면 당신께서 사자처럼 나를 사냥하시고, 다시 나에게 놀라운 일을 행하십니다.",
     "words": [
       {
         "g": "וְיִגְאֶה"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:17",
-    "trans": "",
+    "trans": "당신께서 나를 향한 당신의 증인들을 새롭게 하시고, 나를 향한 당신의 분노를 많게 하시니, 교대하는 군대(할리포트 웨차바)가 나와 함께 있습니다.",
     "words": [
       {
         "g": "תְּחַדֵּשׁ"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:18",
-    "trans": "",
+    "trans": "그리고 어찌하여 당신께서 나를 태에서 나오게 하셨습니까? 내가 숨을 거두어 눈이 나를 보지 못하였을 것을.",
     "words": [
       {
         "g": "וְלָמָּה"
@@ -477,7 +477,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:19",
-    "trans": "",
+    "trans": "내가 있지 않았던 것처럼 되어, 배에서 무덤으로 옮겨졌을 것을.",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -502,7 +502,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:20",
-    "trans": "",
+    "trans": "나의 날들이 적지 않습니까? 그치소서, 나에게서 떠나소서(손을 떼소서), 내가 조금 밝아지게 하소서,",
     "words": [
       {
         "g": "הֲלֹא־מְעַט"
@@ -530,7 +530,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:21",
-    "trans": "",
+    "trans": "내가 가서 돌아오지 못하기 전에, 어둠과 죽음의 그늘(찰마웨트)의 땅으로,",
     "words": [
       {
         "g": "בְּטֶרֶם"
@@ -558,7 +558,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob10'] = [
   },
   {
     "ref": "욥기 10:22",
-    "trans": "",
+    "trans": "흑암처럼 캄캄한 땅, 죽음의 그늘과 질서가 없는 곳(로 세다림), 빛도 흑암 같은 곳으로.'\"",
     "words": [
       {
         "g": "אֶרֶץ"
