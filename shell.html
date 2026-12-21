@@ -23804,7 +23804,9 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
   function fill(w, b) {
     var p = pane(); borrow();
     p.textContent = '';
-    var books = vocabBooksOf(w.wk, loadVocabData());
+    var bar0 = $('vp3Bar'), old0 = bar0 && bar0.querySelector(':scope > .vwq-books'); if (old0) old0.remove();   // 권 칩은 위 유리 바 안으로(운영자 2026-12-22)
+var vw0 = $('view-vocab-work'); if (vw0) vw0.classList.add('vw-quiz-on');
+var books = vocabBooksOf(w.wk, loadVocabData());
     if (books.length > 1) {
       var row = document.createElement('div'); row.className = 'vwq-books'; row.setAttribute('role', 'group'); row.setAttribute('aria-label', T('권 선택'));
       books.forEach(function (bk) {
@@ -23813,7 +23815,7 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
         x.onclick = function () { fill(w, bk); };
         row.appendChild(x);
       });
-      p.appendChild(row);
+      var bar1 = $('vp3Bar'); if (bar1) bar1.insertBefore(row, bar1.firstChild); else p.appendChild(row);
     }
     setup(w, b);
     parts.forEach(function (q) { p.appendChild(q.el); });
@@ -23836,13 +23838,13 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
     var v = $('view-vocab-work'), list = $('vpList'), p = $('vwQuizPane'); if (!v) return;
     var wasQuiz = v.classList.contains('vw-quiz');
     v.classList.remove('vw-quiz');
-    function back() { if (p) { p.hidden = true; p.classList.remove('vw-out'); } giveBack(); if (list) { list.hidden = false; list.classList.add('vw-out'); void list.offsetWidth; list.classList.remove('vw-out'); } }
+function back() { var bb = $('vp3Bar'), oldRow = bb && bb.querySelector(':scope > .vwq-books'); if (oldRow) oldRow.remove(); v.classList.remove('vw-quiz-on'); if (p) { p.hidden = true; p.classList.remove('vw-out'); } giveBack(); if (list) { list.hidden = false; list.classList.add('vw-out'); void list.offsetWidth; list.classList.remove('vw-out'); } }
     if (!wasQuiz || instant || !p || p.hidden) { back(); return; }
     p.classList.add('vw-out'); setTimeout(back, 280);
   };
   // 시험 홈 화면을 따로 열 때(결과에서 '다시 시험' 등)는 빌려 온 칸을 돌려준다
   var sv = window.showView;
-  if (typeof sv === 'function') window.showView = showView = function (id) { if (id === 'view-vocab-quiz-home' && parts) { var v = $('view-vocab-work'); if (v) v.classList.remove('vw-quiz'); var p = $('vwQuizPane'); if (p) p.hidden = true; var l = $('vpList'); if (l) l.hidden = false; giveBack(); } return sv.apply(this, arguments); };
+  if (typeof sv === 'function') window.showView = showView = function (id) { if (id === 'view-vocab-quiz-home' && parts) { var v = $('view-vocab-work'); if (v) { v.classList.remove('vw-quiz'); v.classList.remove('vw-quiz-on'); } var bq = $('vp3Bar'), rq = bq && bq.querySelector(':scope > .vwq-books'); if (rq) rq.remove(); var p = $('vwQuizPane'); if (p) p.hidden = true; var l = $('vpList'); if (l) l.hidden = false; giveBack(); } return sv.apply(this, arguments); };
 })();
 </script>
 <style id="sj-cite-css">
@@ -23981,22 +23983,30 @@ dialog#sjAcct .sj-acct-btn.danger{padding:0 2px;margin-top:8px}
 #sjRecall .ans{margin-top:24px;padding-top:24px}
 
 /* 시험 설정(어두운 판) */
-#view-vocab-quiz-home .quiz-setup-card{padding:24px!important}
-#view-vocab-quiz-home .quiz-setup-row{display:flex!important;flex-direction:column;align-items:flex-start;gap:8px!important;margin:0 0 24px!important}
-#view-vocab-quiz-home .vocab-range-btn,#view-vocab-quiz-home .quiz-count-input,#view-vocab-quiz-home .quiz-dir-btn{height:auto;min-height:48px!important}
-#view-vocab-quiz-home .vocab-range-btn{padding:0 24px!important}
-#view-vocab-quiz-home .quiz-dir-btn{padding:0 16px!important}
-#view-vocab-quiz-home .quiz-count-input{width:96px!important}
-#view-vocab-quiz-home #quizPriorityRow{margin:0 0 24px!important}
-#view-vocab-quiz-home .quiz-priority-toggle{min-height:48px;gap:8px}
-#view-vocab-quiz-home #quizStartBtn{min-height:48px!important;padding:0 24px!important}
-#view-vocab-quiz-home .quiz-session-item{margin:0 0 8px!important;padding:16px 24px!important;gap:16px}
-#view-vocab-quiz-home .quiz-session-wrongnote-btn{height:auto;min-height:48px}
-#view-vocab-quiz-home .quiz-session-delete{width:48px;height:48px}
-#view-vocab-quiz-home .quiz-session-right{gap:8px}
-#view-vocab-quiz-home .quiz-history-title{margin:24px 0 16px!important}
-@media (max-width:560px){#view-vocab-quiz-home .quiz-setup-card{padding:24px!important}}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-card{padding:24px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-row{display:flex!important;flex-direction:column;align-items:flex-start;gap:8px!important;margin:0 0 24px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .vocab-range-btn,:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-count-input,:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-dir-btn{height:auto;min-height:48px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .vocab-range-btn{padding:0 24px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-dir-btn{padding:0 16px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-count-input{width:96px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) #quizPriorityRow{margin:0 0 24px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-priority-toggle{min-height:48px;gap:8px}
+:is(#view-vocab-quiz-home,#vwQuizPane) #quizStartBtn{min-height:48px!important;padding:0 24px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-session-item{margin:0 0 8px!important;padding:16px 24px!important;gap:16px}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-session-wrongnote-btn{height:auto;min-height:48px}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-session-delete{width:48px;height:48px}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-session-right{gap:8px}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-history-title{margin:24px 0 16px!important}
+@media (max-width:560px){:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-card{padding:24px!important}}
 
+/* 시험보기: 권 칩은 연습하기|시험보기 유리 바 왼쪽 안으로, 칩이 많으면 두 줄로 */
+#view-vocab-work.vw-quiz-on #vp3Bar>*:not(.vw-actions):not(.vwq-books){display:none!important}
+#view-vocab-work #vp3Bar>.vwq-books{display:flex;flex-wrap:wrap;flex:1 1 0;min-width:0;gap:8px;margin:0;opacity:1;pointer-events:auto}
+#view-vocab-work #vp3Bar>.vwq-books button{height:36px;padding:0 16px;border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-sub);font:500 14px var(--sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+#view-vocab-work #vp3Bar>.vwq-books button:hover{border-color:var(--text-main);color:var(--text-main)}
+#view-vocab-work #vp3Bar>.vwq-books button[aria-pressed="true"]{background:var(--text-main);border-color:var(--text-main);color:var(--card-bg)}
+#view-vocab-work #vp3Bar{align-items:flex-start!important;flex-wrap:wrap}
+#vwQuizPane{margin:8px 0 0}
 /* 시험 결과 */
 #view-vocab-quiz-detail h1{margin:16px 0 8px}
 #view-vocab-quiz-detail h1::after{margin-top:16px}
