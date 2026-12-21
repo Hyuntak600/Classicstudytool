@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   {
     "ref": "에베소서 2:1",
-    "trans": "",
+    "trans": "그리고 너희는 너희의 범죄들(파랍토마타)과 죄들로 죽은 자들이었으니",
     "words": [
       {
         "g": "Καὶ"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:2",
-    "trans": "",
+    "trans": "그 가운데서 너희가 전에 이 세상의 세대(아이온)를 따라, 공중의 권세 잡은 자(아르콘 테스 엑수시아스 투 아에로스), 곧 지금 불순종의 아들들(휘오이 테스 아페이테이아스) 가운데서 역사하는 영을 따라 걸었다",
     "words": [
       {
         "g": "ἐν"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:3",
-    "trans": "",
+    "trans": "그들 가운데서 우리도 다 전에 우리 육체의 욕망들 가운데서 행하며(아네스트라페멘) 육체와 생각들(디아노이아이)이 원하는 것들을 하였고, 다른 사람들과 같이 본성상(퓌세이) 진노의 자녀들이었다",
     "words": [
       {
         "g": "ἐν"
@@ -226,7 +226,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:4",
-    "trans": "",
+    "trans": "그러나 긍휼(엘레오스)이 풍성하신(플루시오스) 하나님께서 우리를 사랑하신 그의 큰 사랑 때문에",
     "words": [
       {
         "g": "Ὁ"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:5",
-    "trans": "",
+    "trans": "범죄들로 죽은 우리를 그리스도와 함께 살리셨고(쉬네조오포이에센) — 너희는 은혜로 구원을 받은 자들이다(세소스메노이) —",
     "words": [
       {
         "g": "καὶ"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:6",
-    "trans": "",
+    "trans": "그리스도 예수 안에서 함께 일으키시고(쉬네게이렌) 하늘에 있는 곳들에 함께 앉히셨으니(쉬네카티센)",
     "words": [
       {
         "g": "καὶ"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:7",
-    "trans": "",
+    "trans": "이는 오는 세대들에 그리스도 예수 안에서 우리를 향한 친절하심(크레스토테스) 가운데 그의 은혜의 지극히 큰 부요함을 나타내려(엔데익세타이) 하심이다",
     "words": [
       {
         "g": "ἵνα"
@@ -425,7 +425,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:8",
-    "trans": "",
+    "trans": "이는 너희가 믿음을 통하여 은혜로 구원을 받은 자들이기 때문이다. 그리고 이것은 너희에게서 난 것이 아니요 하나님의 선물(도론)이다",
     "words": [
       {
         "g": "Τῇ"
@@ -477,7 +477,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:9",
-    "trans": "",
+    "trans": "행위들로부터 난 것이 아니니, 이는 아무도 자랑하지 못하게 하려는 것이다",
     "words": [
       {
         "g": "οὐκ"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:10",
-    "trans": "",
+    "trans": "이는 우리는 그가 만드신 것(포이에마)이니, 선한 일들을 위하여 그리스도 예수 안에서 지음을 받은(크티스텐테스) 자들이기 때문이다. 그 일들은 하나님께서 미리 준비하셔서(프로에토이마센) 우리가 그것들 가운데서 걷게 하신 것이다",
     "words": [
       {
         "g": "αὐτοῦ"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:11",
-    "trans": "",
+    "trans": "그러므로 기억하라. 너희는 전에 육체로는 이방인들이었고, 손으로 육체에 행한 할례(케이로포이에토스)를 받은 이른바 할례자들에게 무할례자라 불리는 자들이었다",
     "words": [
       {
         "g": "Διὸ"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:12",
-    "trans": "",
+    "trans": "그때에 너희는 그리스도 밖에 있었고, 이스라엘의 시민권(폴리테이아)에서 떨어져 나간(아펠로트리오메노이) 자들이요 약속의 언약들에 대하여 나그네들(크세노이)이요, 세상에서 소망이 없고 하나님 없는 자들(아테오이)이었다",
     "words": [
       {
         "g": "ὅτι"
@@ -718,7 +718,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:13",
-    "trans": "",
+    "trans": "그러나 이제는 그리스도 예수 안에서 전에 멀리 있던 너희가 그리스도의 피 안에서 가까워졌다",
     "words": [
       {
         "g": "νυνὶ"
@@ -776,7 +776,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:14",
-    "trans": "",
+    "trans": "이는 그가 우리의 평화이시기 때문이니, 그는 둘을 하나로 만드시고 막힌 담(메소토이콘 투 프라그무), 곧 원수 됨(에크트라)을 그의 육체로 허무셨다(뤼사스)",
     "words": [
       {
         "g": "Αὐτὸς"
@@ -852,7 +852,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:15",
-    "trans": "",
+    "trans": "그는 규정들(도그마타)로 된 계명들의 율법을 폐하셨으니(카타르게사스), 이는 둘을 자기 안에서 한 새 사람으로 지으셔서(크티세) 평화를 이루시고",
     "words": [
       {
         "g": "τὸν"
@@ -916,7 +916,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:16",
-    "trans": "",
+    "trans": "십자가를 통하여 둘을 한 몸 안에서 하나님과 화목하게 하시려는(아포카탈락세) 것이니, 그가 그것으로 원수 됨을 죽이셨다",
     "words": [
       {
         "g": "καὶ"
@@ -974,7 +974,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:17",
-    "trans": "",
+    "trans": "그리고 그가 오셔서 멀리 있는 너희에게 평화를, 가까이 있는 자들에게 평화를 전하셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -1014,7 +1014,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:18",
-    "trans": "",
+    "trans": "이는 그를 통하여 우리 둘이 한 성령 안에서 아버지께 나아감(프로사고게)을 얻었기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -1063,7 +1063,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:19",
-    "trans": "",
+    "trans": "그러므로 이제 너희는 더 이상 나그네들(크세노이)도 아니요 거류민들(파로이코이)도 아니요, 오히려 성도들과 함께한 시민들(쉼폴리타이)이요 하나님의 가족들(오이케이오이)이다",
     "words": [
       {
         "g": "Ἄρα"
@@ -1118,7 +1118,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:20",
-    "trans": "",
+    "trans": "너희는 사도들과 선지자들의 터 위에 세워졌으니, 그리스도 예수께서 친히 모퉁잇돌(아크로고니아이오스)이 되셨다",
     "words": [
       {
         "g": "ἐποικοδομηθέντες"
@@ -1164,7 +1164,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:21",
-    "trans": "",
+    "trans": "그 안에서 건물 전체가 서로 잘 맞추어져(쉬나르몰로구메네) 주 안에서 거룩한 성전으로 자라 가고",
     "words": [
       {
         "g": "ἐν"
@@ -1204,7 +1204,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians2'] = [
   },
   {
     "ref": "에베소서 2:22",
-    "trans": "",
+    "trans": "그 안에서 너희도 성령 안에서 하나님의 거처(카토이케테리온)가 되도록 함께 지어져 간다(쉬노이코도메이스테)",
     "words": [
       {
         "g": "ἐν"

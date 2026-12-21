@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   {
     "ref": "요한계시록 2:1",
-    "trans": "",
+    "trans": "에베소에 있는 교회의 천사에게 쓰라. 그의 오른손에 일곱 별을 붙잡고(크라톤) 일곱 금 등잔대 사이를 거니는 이가 이렇게 말씀하신다(타데 레게이)",
     "words": [
       {
         "g": "Τῷ"
@@ -92,7 +92,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:2",
-    "trans": "",
+    "trans": "\"내가 너의 행위들과 수고(코포스)와 인내를 알고, 또 네가 악한 자들을 용납할(바스타사이) 수 없는 것과 자기들을 사도라 하되 그렇지 않은 자들을 시험하여 그들이 거짓된 자들(프슈데이스)인 것을 드러낸 것도 안다",
     "words": [
       {
         "g": "Οἶδα"
@@ -189,7 +189,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:3",
-    "trans": "",
+    "trans": "그리고 너는 인내를 가지고 내 이름 때문에 견디었고(에바스타사스) 지치지(케코피아케스) 않았다",
     "words": [
       {
         "g": "καὶ"
@@ -232,7 +232,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:4",
-    "trans": "",
+    "trans": "그러나 너를 책망할 것이 있으니, 네가 처음 사랑(아가페 프로테)을 버렸다(아페케스)는 것이다",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:5",
-    "trans": "",
+    "trans": "그러므로 네가 어디서 떨어졌는지 기억하고 회개하여(메타노에손) 처음 행위들을 행하라. 그렇지 않고 네가 회개하지 않으면 내가 너에게 가서 너의 등잔대를 그 자리에서 옮기리라(키네소)",
     "words": [
       {
         "g": "μνημόνευε"
@@ -363,7 +363,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:6",
-    "trans": "",
+    "trans": "그러나 너에게 이것이 있으니, 네가 니골라 당(니콜라이타이)의 행위들을 미워한다는 것이다. 나도 그것들을 미워한다",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:7",
-    "trans": "",
+    "trans": "귀 있는 자는 성령께서 교회들에게 하시는 말씀을 들으라. 이기는 자(호 니콘)에게는 내가 하나님의 낙원(파라데이소스)에 있는 생명나무(크쉴론 테스 조에스)에서 먹게 하리라\"",
     "words": [
       {
         "g": "Ὁ"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:8",
-    "trans": "",
+    "trans": "그리고 서머나에 있는 교회의 천사에게 쓰라. 처음이요 마지막이시며 죽었다가 살아나신 이가 이렇게 말씀하신다",
     "words": [
       {
         "g": "Καὶ"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:9",
-    "trans": "",
+    "trans": "\"내가 너의 환난과 가난(프토케이아)을 아니, 그러나 너는 부요한 자이다. 그리고 자기들을 유대인이라 하되 그렇지 않고 사탄의 회당(쉬나고게 투 사타나)인 자들의 비방(블라스페미아)도 안다",
     "words": [
       {
         "g": "Οἶδά"
@@ -646,7 +646,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:10",
-    "trans": "",
+    "trans": "네가 장차 받을 고난을 조금도 두려워하지 말라. 보라, 마귀가 장차 너희 가운데서 몇 사람을 옥에 던져 너희를 시험하리니, 너희가 열흘 동안 환난을 받으리라. 죽기까지 신실하라. 그러면 내가 생명의 면류관(스테파노스)을 너에게 주리라",
     "words": [
       {
         "g": "Μηδὲν"
@@ -749,7 +749,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:11",
-    "trans": "",
+    "trans": "귀 있는 자는 성령께서 교회들에게 하시는 말씀을 들으라. 이기는 자는 둘째 죽음(따나토스 호 듀테로스)에게 결코 해를 받지(아디케떼) 않으리라\"",
     "words": [
       {
         "g": "Ὁ"
@@ -816,7 +816,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:12",
-    "trans": "",
+    "trans": "그리고 버가모에 있는 교회의 천사에게 쓰라. 날카로운 양날 검을 가지신 이가 이렇게 말씀하신다",
     "words": [
       {
         "g": "Καὶ"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:13",
-    "trans": "",
+    "trans": "\"내가 네가 어디에 사는지 아니, 거기는 사탄의 왕좌가 있는 곳이다. 그리고 너는 내 이름을 굳게 붙잡고, 내 신실한 증인(마르튀스) 안디바가 사탄이 사는 곳, 곧 너희 가운데서 죽임을 당하던 날들에도 나에 대한 믿음을 부인하지(에르네소) 않았다",
     "words": [
       {
         "g": "Οἶδα"
@@ -998,7 +998,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:14",
-    "trans": "",
+    "trans": "그러나 너를 책망할 몇 가지가 있으니, 거기에 발람의 가르침을 붙잡는 자들이 너에게 있다는 것이다. 발람은 발락을 가르쳐 이스라엘 자손들 앞에 걸림돌(스칸달론)을 놓아 우상의 제물(에이돌로뛰타)을 먹게 하고 음행하게 하였다",
     "words": [
       {
         "g": "Ἀλλ᾽"
@@ -1083,7 +1083,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:15",
-    "trans": "",
+    "trans": "이와 같이 너에게도 니골라 당의 가르침을 붙잡는 자들이 마찬가지로 있다",
     "words": [
       {
         "g": "οὕτως"
@@ -1120,7 +1120,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:16",
-    "trans": "",
+    "trans": "그러므로 회개하라. 그렇지 않으면 내가 너에게 속히 가서 내 입의 검으로 그들과 싸우리라",
     "words": [
       {
         "g": "μετανόησον"
@@ -1181,7 +1181,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:17",
-    "trans": "",
+    "trans": "귀 있는 자는 성령께서 교회들에게 하시는 말씀을 들으라. 이기는 자에게는 내가 감추어진(케크륌메누) 만나를 주고, 또 흰 돌(프세포스 류케)을 주리니, 그 돌 위에는 받는 자 외에는 아무도 알지 못하는 새 이름이 기록되어 있다\"",
     "words": [
       {
         "g": "Ὁ"
@@ -1299,7 +1299,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:18",
-    "trans": "",
+    "trans": "그리고 두아디라에 있는 교회의 천사에게 쓰라. 그 눈이 불꽃 같고 그 발이 빛난 놋 같은 하나님의 아들이 이렇게 말씀하신다",
     "words": [
       {
         "g": "Καὶ"
@@ -1390,7 +1390,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:19",
-    "trans": "",
+    "trans": "\"내가 너의 행위들과 사랑과 믿음과 섬김(디아코니아)과 인내를 알고, 너의 나중 행위들이 처음 것들보다 많은 것도 안다",
     "words": [
       {
         "g": "Οἶδά"
@@ -1475,7 +1475,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:20",
-    "trans": "",
+    "trans": "그러나 너를 책망할 것이 있으니, 자기를 선지자(프로페티스)라 하는 여자 이세벨을 네가 용납하는(아페이스) 것이다. 그녀가 가르쳐 내 종들을 미혹하여(플라나) 음행하게 하고 우상의 제물을 먹게 한다",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -1554,7 +1554,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:21",
-    "trans": "",
+    "trans": "그리고 내가 그녀에게 회개할 시간을 주었으나 그녀는 자기 음행(포르네이아)에서 회개하기를 원하지 않는다",
     "words": [
       {
         "g": "καὶ"
@@ -1603,7 +1603,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:22",
-    "trans": "",
+    "trans": "보라, 내가 그녀를 침상(클리네)에 던지고, 그녀와 함께 간음하는 자들도 만일 그녀의 행위들에서 회개하지 않으면 큰 환난에 던지리라",
     "words": [
       {
         "g": "Ἰδοὺ"
@@ -1670,7 +1670,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:23",
-    "trans": "",
+    "trans": "그리고 내가 그녀의 자녀들을 죽음으로 죽이리니, 모든 교회가 내가 콩팥들(네프로이)과 마음들을 살피는(에라우논) 자인 줄을 알리라. 그리고 내가 너희 각 사람에게 너희 행위들을 따라 갚아 주리라",
     "words": [
       {
         "g": "καὶ"
@@ -1761,7 +1761,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:24",
-    "trans": "",
+    "trans": "그러나 두아디라에 있는 너희 남은 자들, 곧 이 가르침을 가지지 않고 그들이 말하는 소위 사탄의 깊은 것들(바떼아)을 알지 못하는 모든 자에게 내가 말한다. 내가 다른 짐(바로스)을 너희 위에 지우지 않으리라",
     "words": [
       {
         "g": "Ὑμῖν"
@@ -1855,7 +1855,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:25",
-    "trans": "",
+    "trans": "다만 너희가 가진 것을 내가 올 때까지 굳게 붙잡으라",
     "words": [
       {
         "g": "πλὴν"
@@ -1886,7 +1886,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:26",
-    "trans": "",
+    "trans": "그리고 이기는 자와 끝까지 내 행위들을 지키는 자에게는 내가 민족들(에뜨네)을 다스리는 권세(엑수시아)를 주리니",
     "words": [
       {
         "g": "Καὶ"
@@ -1944,7 +1944,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:27",
-    "trans": "",
+    "trans": "그가 철장(랍도스 시데라)으로 그들을 다스려(포이마네이) 질그릇들(스큐에 케라미카)이 깨어지는 것같이 하리라",
     "words": [
       {
         "g": "καὶ"
@@ -1987,7 +1987,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:28",
-    "trans": "",
+    "trans": "내가 내 아버지께 (권세를) 받은 것같이 하리라. 그리고 내가 그에게 새벽 별(아스테르 프로이노스)을 주리라",
     "words": [
       {
         "g": "ὡς"
@@ -2036,7 +2036,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation2'] = [
   },
   {
     "ref": "요한계시록 2:29",
-    "trans": "",
+    "trans": "귀 있는 자는 성령께서 교회들에게 하시는 말씀을 들으라\"",
     "words": [
       {
         "g": "Ὁ"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   {
     "ref": "고린도후서 3:1",
-    "trans": "",
+    "trans": "우리가 다시 우리 자신을 추천하기(쉬니스타네인) 시작하느냐? 혹은 우리가 어떤 사람들처럼 너희에게 보내는 추천 편지(쉬스타티카이 에피스톨라이)나 너희에게서 받는 추천 편지가 필요하냐?",
     "words": [
       {
         "g": "Ἀρχόμεθα"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:2",
-    "trans": "",
+    "trans": "너희가 우리의 편지이니, 우리 마음에 기록되어(엔게그람메네) 모든 사람에게 알려지고 읽혀진다",
     "words": [
       {
         "g": "ἡ"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:3",
-    "trans": "",
+    "trans": "너희는 우리가 섬겨서 만든(디아코네테이사) 그리스도의 편지인 것이 드러나니, 먹(멜란)으로 쓰지 않고 살아 계신 하나님의 영으로 썼으며, 돌판들(플라케스 리티나이)에 쓰지 않고 육의 마음판들(플라케스 카르디아이 사르키나이)에 쓴 것이다",
     "words": [
       {
         "g": "φανερούμενοι"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:4",
-    "trans": "",
+    "trans": "그런데 우리가 그리스도를 통하여 하나님을 향하여 이러한 확신(페포이테시스)을 가지고 있다",
     "words": [
       {
         "g": "Πεποίθησιν"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:5",
-    "trans": "",
+    "trans": "우리가 우리 자신으로부터 무엇을 생각할 만한(로기사스타이) 자격이 있는(히카노이) 것이 아니요, 오히려 우리의 자격(히카노테스)은 하나님으로부터 난다",
     "words": [
       {
         "g": "οὐχ"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:6",
-    "trans": "",
+    "trans": "그가 또한 우리를 새 언약(카이네 디아테케)의 일꾼들로 자격 있게 하셨으니(히카노센), 문자(그람마)의 일꾼이 아니요 영의 일꾼이다. 이는 문자는 죽이고 영은 살리기 때문이다",
     "words": [
       {
         "g": "ὃς"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:7",
-    "trans": "",
+    "trans": "그런데 만일 돌들에 글자로 새겨진(엔테튀포메네) 죽음의 직분(디아코니아)도 영광 가운데 있었으므로, 이스라엘 아들들이 없어질(카타르구메넨) 모세의 얼굴의 영광 때문에 그의 얼굴을 주목하지(아테니사이) 못하였다면",
     "words": [
       {
         "g": "Εἰ"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:8",
-    "trans": "",
+    "trans": "영의 직분은 어찌 더욱 영광 가운데 있지 않겠느냐?",
     "words": [
       {
         "g": "πῶς"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:9",
-    "trans": "",
+    "trans": "이는 만일 정죄(카타크리시스)의 직분에도 영광이 있었다면, 의의 직분은 훨씬 더 영광으로 넘치기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:10",
-    "trans": "",
+    "trans": "이는 영광스럽게 되었던 것이 이 부분에서는, 더 뛰어난(휘페르발루세스) 영광 때문에 영광스럽게 되지 않았기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:11",
-    "trans": "",
+    "trans": "이는 만일 없어질 것도 영광을 통하여 있었다면, 남아 있는 것은 훨씬 더 영광 가운데 있을 것이기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:12",
-    "trans": "",
+    "trans": "그러므로 우리가 이러한 소망을 가지고 있으니 매우 담대하게(파르레시아) 행한다",
     "words": [
       {
         "g": "Ἔχοντες"
@@ -667,7 +667,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:13",
-    "trans": "",
+    "trans": "그리고 모세가 이스라엘 아들들이 없어질 것의 끝(텔로스)을 주목하지 못하게 하려고 자기 얼굴에 수건(칼륌마)을 썼던 것같이 하지 않는다",
     "words": [
       {
         "g": "καὶ"
@@ -740,7 +740,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:14",
-    "trans": "",
+    "trans": "그러나 그들의 생각들(노에마타)이 굳어졌다(에포로테). 이는 오늘 날까지 옛 언약(팔라이아 디아테케)을 읽을 때에 같은 수건이 벗겨지지(아나칼륍토메논) 않은 채 남아 있기 때문이니, 그것은 그리스도 안에서 없어진다",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -825,7 +825,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:15",
-    "trans": "",
+    "trans": "그러나 오늘까지 모세가 읽힐 때마다 수건이 그들의 마음 위에 덮여 있다(케이타이)",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -871,7 +871,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:16",
-    "trans": "",
+    "trans": "그러나 누구든지 주께로 돌아가면(에피스트렙세) 수건이 벗겨진다(페리아이레이타이)",
     "words": [
       {
         "g": "ἡνίκα"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:17",
-    "trans": "",
+    "trans": "그런데 주는 영이시다. 그리고 주의 영이 계신 곳에는 자유(엘류테리아)가 있다",
     "words": [
       {
         "g": "Ὁ"
@@ -948,7 +948,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB3'] = [
   },
   {
     "ref": "고린도후서 3:18",
-    "trans": "",
+    "trans": "그런데 우리는 다 수건을 벗은(아나케칼륌메노) 얼굴로 거울로 보듯이(카톱트리조메노이) 주의 영광을 보면서, 같은 형상으로 변화되어(메타모르푸메타) 영광에서 영광에 이르니, 곧 영이신 주로부터이다",
     "words": [
       {
         "g": "ἡμεῖς"

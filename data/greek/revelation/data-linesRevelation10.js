@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   {
     "ref": "요한계시록 10:1",
-    "trans": "",
+    "trans": "그리고 내가 보니, 다른 힘센 천사가 구름을 입고 하늘에서 내려오는데, 그의 머리 위에는 무지개가 있고 그의 얼굴은 해 같고 그의 발은 불기둥들(스튈로이 퓌로스) 같았다",
     "words": [
       {
         "g": "Καὶ"
@@ -107,7 +107,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:2",
-    "trans": "",
+    "trans": "그리고 그의 손에는 펴진 작은 책(비블라리디온)을 가졌다. 그리고 그가 그의 오른발은 바다를 밟고 왼발은 땅을 밟고",
     "words": [
       {
         "g": "καὶ"
@@ -186,7 +186,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:3",
-    "trans": "",
+    "trans": "사자가 포효하는(뮈카타이) 것같이 큰 음성으로 외쳤다. 그리고 그가 외칠 때에 일곱 우레(브론타이)가 그 소리들을 내어 말하였다",
     "words": [
       {
         "g": "καὶ"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:4",
-    "trans": "",
+    "trans": "그리고 일곱 우레가 말할 때에 내가 기록하려 하였더니, 하늘에서 음성이 들려 말하기를 \"일곱 우레가 말한 것을 인봉하고(스프라기손) 그것들을 기록하지 말라\" 하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -326,7 +326,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:5",
-    "trans": "",
+    "trans": "그리고 내가 본 바다와 땅을 밟고 서 있는 천사가 그의 오른손을 하늘을 향하여 들고",
     "words": [
       {
         "g": "Καὶ"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:6",
-    "trans": "",
+    "trans": "하늘과 그 안에 있는 것들과 땅과 그 안에 있는 것들과 바다와 그 안에 있는 것들을 창조하신, 영원무궁토록 살아 계신 이를 두고 맹세하기를(오모센) \"다시는 지체함(크로노스)이 없으리라",
     "words": [
       {
         "g": "καὶ"
@@ -514,7 +514,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:7",
-    "trans": "",
+    "trans": "오직 일곱째 천사가 소리를 내는 날들에, 그가 나팔을 불려 할 때에, 하나님께서 그의 종 선지자들에게 복음으로 전하신(유엥겔리센) 것같이 하나님의 비밀(뮈스테리온)이 이루어지리라(에텔레스떼)\" 하였다",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:8",
-    "trans": "",
+    "trans": "그리고 내가 하늘에서 들은 그 음성이 다시 나에게 말하여 이르기를 \"가서 바다와 땅을 밟고 서 있는 천사의 손에 펴진 책을 취하라\" 하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -705,7 +705,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:9",
-    "trans": "",
+    "trans": "그래서 내가 천사에게 가서 그 작은 책을 나에게 달라고 말하였다. 그러자 그가 나에게 말한다. \"그것을 취하여 먹어 버리라(카타파게). 그것이 네 배를 쓰게 할 것이나(피크라네이) 네 입에서는 꿀같이 달리라\"",
     "words": [
       {
         "g": "Καὶ"
@@ -808,7 +808,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:10",
-    "trans": "",
+    "trans": "그래서 내가 천사의 손에서 작은 책을 취하여 먹어 버리니, 내 입에서는 꿀같이 달았으나, 먹은 후에 내 배가 쓰게 되었다",
     "words": [
       {
         "g": "Καὶ"
@@ -902,7 +902,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation10'] = [
   },
   {
     "ref": "요한계시록 10:11",
-    "trans": "",
+    "trans": "그러자 그들이 나에게 말한다. \"네가 많은 백성과 민족과 언어와 왕에 관하여(에피) 다시 예언해야 한다\"",
     "words": [
       {
         "g": "Καὶ"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   {
     "ref": "고린도전서 8:1",
-    "trans": "",
+    "trans": "그런데 우상에게 바쳐진 제물(에이돌로퀴타)에 관하여는, 우리가 다 지식(그노시스)을 가지고 있는 줄을 안다. 지식은 교만하게 하고(퓌시오이), 사랑은 세워 준다(오이코도메이)",
     "words": [
       {
         "g": "Περὶ"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:2",
-    "trans": "",
+    "trans": "만일 누가 무엇을 안다고 생각하면, 그는 마땅히 알아야 할 만큼 아직 알지 못한 것이다",
     "words": [
       {
         "g": "εἴ"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:3",
-    "trans": "",
+    "trans": "그러나 만일 누가 하나님을 사랑하면, 이 사람은 그에게 알려진 바 되었다(에그노스타이)",
     "words": [
       {
         "g": "εἰ"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:4",
-    "trans": "",
+    "trans": "그러므로 우상에게 바쳐진 제물을 먹는 것에 관하여는, 세상에서 우상(에이돌론)은 아무것도 아니며 한 분 외에는 하나님이 없는 줄을 우리가 안다",
     "words": [
       {
         "g": "Περὶ"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:5",
-    "trans": "",
+    "trans": "이는 하늘에나 땅에나 신들이라 불리는 자들이 있어서, 많은 신들과 많은 주들이 있는 것같이 할지라도",
     "words": [
       {
         "g": "καὶ"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:6",
-    "trans": "",
+    "trans": "우리에게는 한 분 하나님 아버지가 계시니, 만물이 그로부터 나왔고 우리도 그를 향하여 있으며, 또 한 분 주 예수 그리스도가 계시니, 만물이 그를 통하여 있고 우리도 그를 통하여 있기 때문이다",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:7",
-    "trans": "",
+    "trans": "그러나 모든 사람에게 이 지식이 있는 것은 아니다. 어떤 사람들은 지금까지 우상에 익숙하여(쉬네테이아) 우상에게 바쳐진 제물로 알고 먹으니, 그들의 양심이 약하여 더럽혀진다(몰뤼네타이)",
     "words": [
       {
         "g": "Ἀλλ᾽"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:8",
-    "trans": "",
+    "trans": "그런데 음식이 우리를 하나님 앞에 세우지(파라스테세이) 못한다. 우리가 먹지 않는다고 해서 부족해지는(휘스테루메타) 것도 아니요, 먹는다고 해서 더 나아지는(페릿슈오멘) 것도 아니다",
     "words": [
       {
         "g": "βρῶμα"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:9",
-    "trans": "",
+    "trans": "그러나 너희의 이 권리(엑수시아)가 약한 자들에게 걸림돌(프로스콤마)이 되지 않도록 조심하라",
     "words": [
       {
         "g": "Βλέπετε"
@@ -526,7 +526,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:10",
-    "trans": "",
+    "trans": "이는 만일 누가 지식이 있는 네가 우상의 신전(에이돌레이온)에 앉아 먹는(카타케이메논) 것을 보면, 약한 자인 그의 양심이 세움을 받아 우상에게 바쳐진 제물을 먹게 되지 않겠느냐?",
     "words": [
       {
         "g": "ἐὰν"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:11",
-    "trans": "",
+    "trans": "이는 그 약한 자가 너의 지식으로 인하여 망하기(아폴뤼타이) 때문이니, 그리스도께서 그를 위하여 죽으신 형제이다",
     "words": [
       {
         "g": "ἀπόλλυται"
@@ -651,7 +651,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:12",
-    "trans": "",
+    "trans": "이같이 너희가 형제들에게 죄를 지어 그들의 약한 양심을 치면(튑톤테스), 그리스도께 죄를 짓는 것이다",
     "words": [
       {
         "g": "οὕτως"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA8'] = [
   },
   {
     "ref": "고린도전서 8:13",
-    "trans": "",
+    "trans": "그러므로 만일 음식이 내 형제를 걸려 넘어지게 하면(스칸달리제이), 내가 내 형제를 걸려 넘어지게 하지 않으려고 영원히 고기를 결코 먹지 않으리라",
     "words": [
       {
         "g": "Διόπερ"

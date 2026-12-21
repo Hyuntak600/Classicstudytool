@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   {
     "ref": "고린도후서 8:1",
-    "trans": "",
+    "trans": "그런데 형제들아, 우리가 마케도니아 교회들에게 주신 하나님의 은혜를 너희에게 알게 한다",
     "words": [
       {
         "g": "Γνωρίζομεν"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:2",
-    "trans": "",
+    "trans": "곧 그들이 환난의 많은 시험(도키메) 가운데서 그들의 기쁨이 넘쳤고(페릿세이아), 그들의 극심한(카타 바투스) 가난(프토케이아)이 넘쳐서 그들의 순전한 너그러움(하플로테스)의 부요함에 이르렀다는 것이다",
     "words": [
       {
         "g": "ὅτι"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:3",
-    "trans": "",
+    "trans": "이는 내가 증언한다. 그들이 힘대로, 그리고 힘에 지나도록 스스로 원하여(아우타이레토이)",
     "words": [
       {
         "g": "ὅτι"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:4",
-    "trans": "",
+    "trans": "많은 권함으로 성도들을 섬기는 일(디아코니아)에 참여하는 은혜(카리스)와 사귐(코이노니아)을 우리에게 간청하였고(데오메노이)",
     "words": [
       {
         "g": "μετὰ"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:5",
-    "trans": "",
+    "trans": "우리가 바란 대로만 아니라, 하나님의 뜻을 통하여 그들 자신을 먼저 주께 드리고 우리에게 드렸기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -270,7 +270,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:6",
-    "trans": "",
+    "trans": "그래서 우리가 디도에게 권하였으니, 그가 전에 시작한(프로에네륵사토) 것같이, 그와 같이 너희에게 이 은혜도 이루게(에피텔레세) 하라는 것이었다",
     "words": [
       {
         "g": "Εἰς"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:7",
-    "trans": "",
+    "trans": "그러나 너희가 모든 일에, 곧 믿음과 말과 지식과 모든 간절함과 우리로부터 너희 안에 있는 사랑에 넘치는 것같이, 이 은혜에도 넘치게 하라",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:8",
-    "trans": "",
+    "trans": "내가 명령(에피타게)으로 말하는 것이 아니요, 다른 사람들의 간절함을 통하여 너희 사랑의 진실함(그네시온)도 시험하려는(도키마존) 것이다",
     "words": [
       {
         "g": "Οὐ"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:9",
-    "trans": "",
+    "trans": "이는 너희가 우리 주 예수 그리스도의 은혜를 알기 때문이니, 그가 부요하신 이로서 너희를 위하여 가난하게 되셨으니(에프토큐센), 이는 너희가 그의 가난함으로 부요하게 되게(플루테세테) 하려는 것이다",
     "words": [
       {
         "g": "Γινώσκετε"
@@ -541,7 +541,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:10",
-    "trans": "",
+    "trans": "그리고 내가 이 일에 의견(그노메)을 주니, 이는 이것이 너희에게 유익하기 때문이다. 너희는 작년부터(아포 페뤼시) 행하는 것뿐 아니라 원하는 것도 먼저 시작한 자들이다",
     "words": [
       {
         "g": "καὶ"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:11",
-    "trans": "",
+    "trans": "그러므로 이제 행하는 것도 이루라. 이는 원하는 마음의 열의(프로튀미아)가 있었던 것같이, 그와 같이 가진 것으로부터 이루게도 하려는 것이다",
     "words": [
       {
         "g": "νυνὶ"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:12",
-    "trans": "",
+    "trans": "이는 만일 열의가 있으면, 가지지 않은 것을 따라서가 아니라 가진 것을 따라 받으실 만한 것(유프로스데크토스)이 되기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -721,7 +721,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:13",
-    "trans": "",
+    "trans": "이는 다른 사람들은 편하게(아네시스) 하고 너희는 힘들게(틀립시스) 하려는 것이 아니요, 균등(이소테스)으로부터 하려는 것이니",
     "words": [
       {
         "g": "Οὐ"
@@ -758,7 +758,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:14",
-    "trans": "",
+    "trans": "지금 이때에 너희의 넉넉한 것(페릿슈마)이 그들의 부족한 것(휘스테레마)을 (채우고), 그들의 넉넉한 것도 너희의 부족한 것을 (채우게) 되어, 균등하게 되려는 것이다",
     "words": [
       {
         "g": "ἐν"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:15",
-    "trans": "",
+    "trans": "기록된 바 \"많이 거둔 자도 남지(에플레오나센) 않았고, 적게 거둔 자도 모자라지(엘랏토네센) 않았다\" 함과 같다",
     "words": [
       {
         "g": "καθὼς"
@@ -883,7 +883,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:16",
-    "trans": "",
+    "trans": "그런데 너희를 위한 같은 간절함을 디도의 마음에 주신 하나님께 감사한다",
     "words": [
       {
         "g": "Χάρις"
@@ -935,7 +935,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:17",
-    "trans": "",
+    "trans": "이는 그가 권함을 받았을 뿐 아니라, 더욱 간절하여 스스로 원하여 너희에게 갔기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -978,7 +978,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:18",
-    "trans": "",
+    "trans": "그런데 우리가 그와 함께 그 형제를 보냈으니, 그는 복음 안에서 모든 교회에 칭찬(에파이노스)을 받는 자이다",
     "words": [
       {
         "g": "Συνεπέμψαμεν"
@@ -1033,7 +1033,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:19",
-    "trans": "",
+    "trans": "그뿐 아니라 그는 우리가 주 자신의 영광과 우리의 열의를 위하여 섬기는 이 은혜의 일에 우리와 함께 다니도록(쉬넥데모스) 교회들에게 손을 들어 뽑힌(케이로토네테이스) 자이다",
     "words": [
       {
         "g": "οὐ"
@@ -1124,7 +1124,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:20",
-    "trans": "",
+    "trans": "우리가 이것을 조심하는(스텔로메노이) 것은, 우리가 섬기는 이 많은 연보(하드로테스)에 대하여 아무도 우리를 비난하지(모메세타이) 못하게 하려는 것이다",
     "words": [
       {
         "g": "στελλόμενοι"
@@ -1173,7 +1173,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:21",
-    "trans": "",
+    "trans": "이는 우리가 주 앞에서만 아니라 사람들 앞에서도 좋은 것들을 미리 생각하기(프로노우멘) 때문이다",
     "words": [
       {
         "g": "προνοοῦμεν"
@@ -1213,7 +1213,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:22",
-    "trans": "",
+    "trans": "그런데 우리가 그들과 함께 우리 형제를 보냈으니, 그가 여러 일에 여러 번 간절한 자인 것을 우리가 시험하여 알았고, 이제는 너희에 대한 큰 확신(페포이테시스)으로 인하여 훨씬 더 간절하다",
     "words": [
       {
         "g": "Συνεπέμψαμεν"
@@ -1286,7 +1286,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:23",
-    "trans": "",
+    "trans": "디도로 말하면 그는 나의 동료(코이노노스)요 너희를 위한 동역자요, 우리 형제들로 말하면 그들은 교회들의 사자들(아포스톨로이)이요 그리스도의 영광이다",
     "words": [
       {
         "g": "εἴτε"
@@ -1341,7 +1341,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB8'] = [
   },
   {
     "ref": "고린도후서 8:24",
-    "trans": "",
+    "trans": "그러므로 교회들 앞에서 너희 사랑과 너희를 위한 우리 자랑의 증거(엔데익시스)를 그들에게 보이라(엔데이크뉘메노이)",
     "words": [
       {
         "g": "τὴν"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   {
     "ref": "요한계시록 12:1",
-    "trans": "",
+    "trans": "그리고 하늘에 큰 표적(세메이온)이 나타났으니, 한 여자가 해를 입고 달은 그녀의 발 아래에 있고 그녀의 머리에는 열두 별의 면류관을 썼다",
     "words": [
       {
         "g": "Καὶ"
@@ -89,7 +89,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:2",
-    "trans": "",
+    "trans": "그리고 그녀가 아이를 배어(엔 가스트리 에쿠사) 해산의 고통으로(오디누사) 아이를 낳으려고 괴로워하며 부르짖는다",
     "words": [
       {
         "g": "καὶ"
@@ -126,7 +126,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:3",
-    "trans": "",
+    "trans": "그리고 하늘에 다른 표적이 나타났으니, 보라, 큰 붉은 용(드라콘)이 있는데 일곱 머리와 열 뿔을 가졌고 그 머리들 위에 일곱 왕관(디아데마타)이 있었다",
     "words": [
       {
         "g": "Καὶ"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:4",
-    "trans": "",
+    "trans": "그리고 그 꼬리가 하늘의 별들의 삼분의 일을 끌어다가(쉬레이) 땅에 던졌다. 그리고 용이 해산하려는 여자 앞에 서서, 그녀가 해산하면 그녀의 아이를 삼켜 버리려고(카타파게) 하였다",
     "words": [
       {
         "g": "καὶ"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:5",
-    "trans": "",
+    "trans": "그리고 그녀가 아들, 곧 남자아이(아르센)를 낳았으니, 그는 장차 철장으로 모든 민족을 다스릴(포이마이네인) 자이다. 그리고 그녀의 아이가 하나님께로, 그의 왕좌로 이끌려 올라갔다(헤르파스떼)",
     "words": [
       {
         "g": "Καὶ"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:6",
-    "trans": "",
+    "trans": "그리고 여자는 광야로 도망하였으니, 거기에 하나님께서 예비하신 곳이 그녀에게 있어서, 거기서 천이백육십 일 동안 그녀를 기르게(트레포신) 하려는 것이었다",
     "words": [
       {
         "g": "καὶ"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:7",
-    "trans": "",
+    "trans": "그리고 하늘에 전쟁이 일어나니, 미가엘과 그의 천사들이 용과 싸웠다. 그러자 용과 그의 천사들도 싸웠으나",
     "words": [
       {
         "g": "Καὶ"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:8",
-    "trans": "",
+    "trans": "이기지 못하였고(우크 이스퀴센), 하늘에서 그들의 자리를 더 이상 찾지 못하였다",
     "words": [
       {
         "g": "καὶ"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:9",
-    "trans": "",
+    "trans": "그리고 큰 용이 내쫓겼으니, 그는 옛 뱀(오피스 호 아르카이오스)이요 마귀(디아볼로스)와 사탄이라 일컫는 자요 온 세상(오이쿠메네)을 미혹하는 자이다. 그가 땅으로 내쫓기고 그의 천사들도 그와 함께 내쫓겼다",
     "words": [
       {
         "g": "καὶ"
@@ -703,7 +703,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:10",
-    "trans": "",
+    "trans": "그리고 내가 하늘에서 큰 음성을 들으니 말하였다. \"이제 우리 하나님의 구원과 능력과 나라와 그의 그리스도의 권세가 이루어졌다. 이는 우리 형제들을 고발하던 자(카테고르), 곧 우리 하나님 앞에서 밤낮 그들을 고발하던 자가 내쫓겼기 때문이다",
     "words": [
       {
         "g": "Καὶ"
@@ -842,7 +842,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:11",
-    "trans": "",
+    "trans": "그리고 그들이 어린양의 피와 자기들의 증언의 말로 말미암아 그를 이겼고, 죽기까지 자기 목숨(프쉬케)을 사랑하지 않았다",
     "words": [
       {
         "g": "καὶ"
@@ -921,7 +921,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:12",
-    "trans": "",
+    "trans": "그러므로 하늘들과 그 가운데 거하는(스케눈테스) 자들아, 즐거워하라. 그러나 땅과 바다에는 화가 있으리라. 이는 마귀가 자기의 때가 얼마 남지 않은 줄을 알고 크게 분노하여(뛰모스) 너희에게 내려갔기 때문이다\"",
     "words": [
       {
         "g": "διὰ"
@@ -1018,7 +1018,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:13",
-    "trans": "",
+    "trans": "그리고 용이 자기가 땅으로 내쫓긴 것을 보고 남자아이를 낳은 여자를 박해하였다(에디옥센)",
     "words": [
       {
         "g": "Καὶ"
@@ -1076,7 +1076,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:14",
-    "trans": "",
+    "trans": "그러자 여자에게 큰 독수리의 두 날개가 주어졌으니, 이는 그녀가 광야, 곧 자기 곳으로 날아가 거기서 한 때와 두 때와 반 때(카이론 카이 카이루스 카이 헤미쉬 카이루) 동안 뱀의 낯을 피하여 길러지게 하려는 것이었다",
     "words": [
       {
         "g": "καὶ"
@@ -1182,7 +1182,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:15",
-    "trans": "",
+    "trans": "그리고 뱀이 그의 입에서 물을 강같이 여자의 뒤에 토하여 그녀를 강물에 떠내려가게(포타모포레톤) 하려 하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -1243,7 +1243,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:16",
-    "trans": "",
+    "trans": "그러나 땅이 여자를 도와(에보에떼센) 땅이 그 입을 벌려 용이 그의 입에서 토한 강을 삼켜 버렸다(카테피엔)",
     "words": [
       {
         "g": "καὶ"
@@ -1325,7 +1325,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:17",
-    "trans": "",
+    "trans": "그러자 용이 여자에게 분노하여, 하나님의 계명들을 지키고 예수의 증언을 가진 그녀의 씨의 남은 자들과 싸우려고 떠나갔다",
     "words": [
       {
         "g": "καὶ"
@@ -1416,7 +1416,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation12'] = [
   },
   {
     "ref": "요한계시록 12:18",
-    "trans": "",
+    "trans": "그리고 그가 바다의 모래 위에 섰다",
     "words": [
       {
         "g": "Καὶ"

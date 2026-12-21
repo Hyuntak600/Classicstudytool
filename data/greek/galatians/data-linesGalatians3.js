@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   {
     "ref": "갈라디아서 3:1",
-    "trans": "",
+    "trans": "오 어리석은(아노에토이) 갈라디아 사람들아, 누가 너희를 홀렸느냐(에바스카넨)? 예수 그리스도께서 십자가에 못 박히신 것이 너희 눈앞에 밝히 그려졌는데(프로에그라페)!",
     "words": [
       {
         "g": "Ὦ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:2",
-    "trans": "",
+    "trans": "내가 너희에게서 이것만 알고자 한다. 너희가 율법의 행위들로부터 성령을 받았느냐, 아니면 믿음의 들음(아코에 피스테오스)으로부터 받았느냐?",
     "words": [
       {
         "g": "τοῦτο"
@@ -105,7 +105,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:3",
-    "trans": "",
+    "trans": "너희가 이같이 어리석으냐? 성령으로 시작하였다가(에나륵사메노이) 이제는 육체로 마치려느냐(에피텔레이스테)?",
     "words": [
       {
         "g": "Οὕτως"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:4",
-    "trans": "",
+    "trans": "너희가 이렇게 많은 것을 헛되이(에이케) 겪었느냐(에파테테)? 정말로 헛되다면 말이다",
     "words": [
       {
         "g": "τοσαῦτα"
@@ -164,7 +164,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:5",
-    "trans": "",
+    "trans": "그러면 너희에게 성령을 공급하시고(에피코레곤) 너희 가운데 능력들을 행하시는 이가 율법의 행위들로부터 그리하시느냐, 아니면 믿음의 들음으로부터 그리하시느냐?",
     "words": [
       {
         "g": "ὁ"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:6",
-    "trans": "",
+    "trans": "아브라함이 하나님을 믿으니 그것이 그에게 의로 여겨진 것과 같다",
     "words": [
       {
         "g": "Καθὼς"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:7",
-    "trans": "",
+    "trans": "그러므로 믿음으로부터 난 자들, 그들이 아브라함의 아들들인 줄을 알라",
     "words": [
       {
         "g": "Γινώσκετε"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:8",
-    "trans": "",
+    "trans": "그리고 성경이 하나님께서 이방인들을 믿음으로부터 의롭다 하실 것을 미리 보고(프로이두사), 아브라함에게 \"모든 이방인이 너 안에서 복을 받으리라(에뉼로게테손타이)\" 하고 복음을 미리 전하였다(프로유엥겔리사토)",
     "words": [
       {
         "g": "προϊδοῦσα"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:9",
-    "trans": "",
+    "trans": "그러므로 믿음으로부터 난 자들은 믿음의 사람 아브라함과 함께 복을 받는다",
     "words": [
       {
         "g": "ὥστε"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:10",
-    "trans": "",
+    "trans": "이는 율법의 행위들로부터 난 자들은 다 저주(카타라) 아래 있기 때문이니, 이는 \"율법책에 기록된 모든 것을 행하도록 계속 머물러 있지(엠메네이) 않는 자는 누구든지 저주받은 자(에피카타라토스)이다\" 하고 기록되었기 때문이다",
     "words": [
       {
         "g": "Ὅσοι"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:11",
-    "trans": "",
+    "trans": "그런데 율법 안에서 아무도 하나님 앞에서 의롭다 하심을 받지 못하는 것이 분명하니, 이는 \"의인은 믿음으로부터 살리라\" 하였기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -552,7 +552,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:12",
-    "trans": "",
+    "trans": "그런데 율법은 믿음으로부터 난 것이 아니요, 오히려 \"그것들을 행한 자는 그것들 안에서 살리라\" 하였다",
     "words": [
       {
         "g": "ὁ"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:13",
-    "trans": "",
+    "trans": "그리스도께서 우리를 위하여 저주가 되셔서 율법의 저주에서 우리를 속량하셨으니(엑세고라센), 이는 \"나무(크쉴론)에 달린 자는 누구든지 저주받은 자이다\" 하고 기록되었기 때문이다",
     "words": [
       {
         "g": "Χριστὸς"
@@ -668,7 +668,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:14",
-    "trans": "",
+    "trans": "이는 아브라함의 복이 그리스도 예수 안에서 이방인들에게 이르게 하고, 우리가 믿음을 통하여 성령의 약속을 받게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -738,7 +738,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:15",
-    "trans": "",
+    "trans": "형제들아, 내가 사람의 방식으로 말한다. 사람의 언약(디아테케)이라도 확정된(케퀴로메넨) 후에는 아무도 그것을 폐하거나(아테테이) 덧붙이지(에피디아탓세타이) 못한다",
     "words": [
       {
         "g": "Ἀδελφοί,"
@@ -781,7 +781,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:16",
-    "trans": "",
+    "trans": "그런데 약속들은 아브라함과 그의 씨에게 말씀하신 것이다. 많은 사람을 가리키듯이 \"씨들에게\" 하지 않으시고, 한 사람을 가리키듯이 \"너의 씨에게\" 하셨으니, 그는 그리스도이시다",
     "words": [
       {
         "g": "τῷ"
@@ -875,7 +875,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:17",
-    "trans": "",
+    "trans": "그런데 내가 이것을 말한다. 하나님께서 미리 확정하신(프로케퀴로메넨) 언약을 사백삼십 년 후에 생긴 율법이 무효로 하여(아퀴로이) 약속을 폐하지(카타르게사이) 못한다",
     "words": [
       {
         "g": "Τοῦτο"
@@ -951,7 +951,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:18",
-    "trans": "",
+    "trans": "이는 만일 유업(클레로노미아)이 율법으로부터 난 것이면 더 이상 약속으로부터 난 것이 아니기 때문이다. 그러나 하나님께서는 약속을 통하여 아브라함에게 은혜로 주셨다(케카리스타이)",
     "words": [
       {
         "g": "εἰ"
@@ -1009,7 +1009,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:19",
-    "trans": "",
+    "trans": "그러면 율법은 무엇이냐? 범법들(파라바세이스) 때문에 더하여진(프로세테테) 것이니, 약속을 받은 그 씨가 오실 때까지이며, 천사들을 통하여 중보자(메시테스)의 손으로 베풀어진(디아타게이스) 것이다",
     "words": [
       {
         "g": "Τί"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:20",
-    "trans": "",
+    "trans": "그런데 중보자는 한 편만의 (중보자가) 아니나, 하나님은 한 분이시다",
     "words": [
       {
         "g": "ὁ"
@@ -1119,7 +1119,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:21",
-    "trans": "",
+    "trans": "그러면 율법은 하나님의 약속들을 거스르느냐? 결코 그럴 수 없다. 이는 만일 살게 할(조오포이에사이) 수 있는 율법이 주어졌다면, 의가 참으로(온토스) 율법으로부터 났을 것이기 때문이다",
     "words": [
       {
         "g": "Ὁ"
@@ -1198,7 +1198,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:22",
-    "trans": "",
+    "trans": "그러나 성경이 모든 것을 죄 아래 가두었으니(쉬네클레이센), 이는 예수 그리스도의 믿음으로부터 난 약속이 믿는 자들에게 주어지게 하려는 것이다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -1259,7 +1259,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:23",
-    "trans": "",
+    "trans": "그런데 믿음이 오기 전에 우리는 율법 아래 지킴을 받으며(에프루루메타) 장차 나타날 믿음에 이르기까지 갇혀 있었다(쉉클레이오메노이)",
     "words": [
       {
         "g": "Πρὸ"
@@ -1311,7 +1311,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:24",
-    "trans": "",
+    "trans": "그러므로 율법이 그리스도에게로 (이끄는) 우리의 보호자(파이다고고스)가 되었으니, 이는 우리가 믿음으로부터 의롭다 하심을 받게 하려는 것이다",
     "words": [
       {
         "g": "ὥστε"
@@ -1354,7 +1354,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:25",
-    "trans": "",
+    "trans": "그런데 믿음이 왔으니 우리가 더 이상 보호자 아래 있지 않다",
     "words": [
       {
         "g": "ἐλθούσης"
@@ -1385,7 +1385,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:26",
-    "trans": "",
+    "trans": "이는 너희가 다 믿음을 통하여 그리스도 예수 안에서 하나님의 아들들이기 때문이다",
     "words": [
       {
         "g": "Πάντες"
@@ -1425,7 +1425,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:27",
-    "trans": "",
+    "trans": "이는 누구든지 그리스도 안으로 세례를 받은 너희는 그리스도로 옷 입었기(에네뒤사스테) 때문이다",
     "words": [
       {
         "g": "ὅσοι"
@@ -1453,7 +1453,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:28",
-    "trans": "",
+    "trans": "유대인도 헬라인도 없고, 종도 자유인도 없고, 남자와 여자(아르센 카이 텔뤼)도 없으니, 이는 너희가 다 그리스도 예수 안에서 하나이기 때문이다",
     "words": [
       {
         "g": "οὐκ"
@@ -1529,7 +1529,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians3'] = [
   },
   {
     "ref": "갈라디아서 3:29",
-    "trans": "",
+    "trans": "그런데 너희가 그리스도의 것이면 아브라함의 씨요 약속을 따른 상속자들이다",
     "words": [
       {
         "g": "εἰ"

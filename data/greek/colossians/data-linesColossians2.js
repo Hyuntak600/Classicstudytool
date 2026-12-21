@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   {
     "ref": "골로새서 2:1",
-    "trans": "",
+    "trans": "이는 내가 너희와 라오디게아(라오디케이아)에 있는 자들과 육체로 내 얼굴을 보지 못한 모든 자를 위하여 얼마나 큰 싸움(아곤)을 하고 있는지 너희가 알기를 원하기 때문이다",
     "words": [
       {
         "g": "Θέλω"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:2",
-    "trans": "",
+    "trans": "이는 그들의 마음이 위로를 받고 사랑 안에서 함께 결합되어(쉼비바스텐테스), 깨달음(쉬네시스)의 온전한 확신(플레로포리아)의 모든 부요함에 이르고, 하나님의 비밀, 곧 그리스도를 아는 지식에 이르게 하려는 것이니",
     "words": [
       {
         "g": "ἵνα"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:3",
-    "trans": "",
+    "trans": "그 안에는 지혜와 지식의 모든 보화(테사우로이)가 감추어져(아포크뤼포이) 있다",
     "words": [
       {
         "g": "ἐν"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:4",
-    "trans": "",
+    "trans": "내가 이것을 말하는 것은 아무도 그럴듯한 말(피타놀로기아)로 너희를 속이지(파랄로기제타이) 못하게 하려는 것이다",
     "words": [
       {
         "g": "Τοῦτο"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:5",
-    "trans": "",
+    "trans": "이는 내가 육체로는 떠나 있으나 영으로는 너희와 함께 있어서, 너희의 질서(탁시스)와 그리스도를 향한 너희 믿음의 굳건함(스테레오마)을 보고 기뻐하기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:6",
-    "trans": "",
+    "trans": "그러므로 너희가 그리스도 예수 주를 받았으니 그 안에서 걸으라",
     "words": [
       {
         "g": "Ὡς"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:7",
-    "trans": "",
+    "trans": "그 안에서 뿌리가 박히고 세워지며, 너희가 배운 대로 믿음으로 굳게 되어(베바이우메노이) 감사함에 넘치라",
     "words": [
       {
         "g": "ἐρριζωμένοι"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:8",
-    "trans": "",
+    "trans": "누가 사람들의 전통(파라도시스)을 따르고 세상의 초보적 원리들(스토이케이아)을 따르고 그리스도를 따르지 않는 철학(필로소피아)과 헛된 속임수(케네 아파테)로 너희를 사로잡아 가지(쉴라고곤) 못하도록 조심하라",
     "words": [
       {
         "g": "Βλέπετε"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:9",
-    "trans": "",
+    "trans": "이는 그 안에 신성(테오테스)의 모든 충만함이 몸으로(소마티코스) 거하시기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -523,7 +523,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:10",
-    "trans": "",
+    "trans": "그리고 너희도 그 안에서 충만하여졌으니(페플레로메노이), 그는 모든 통치와 권세의 머리시다",
     "words": [
       {
         "g": "καὶ"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:11",
-    "trans": "",
+    "trans": "그 안에서 너희도 손으로 하지 않은(아케이로포이에토스) 할례를 받았으니, 곧 육체의 몸을 벗어 버리는 것(아펙뒤시스), 그리스도의 할례이다",
     "words": [
       {
         "g": "ἐν"
@@ -630,7 +630,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:12",
-    "trans": "",
+    "trans": "너희가 세례 안에서 그와 함께 장사되었고(쉰타펜테스), 그 안에서 또한 그를 죽은 자들 가운데서 일으키신 하나님의 역사를 믿음으로 그와 함께 일으켜졌다(쉬네게르테테)",
     "words": [
       {
         "g": "συνταφέντες"
@@ -700,7 +700,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:13",
-    "trans": "",
+    "trans": "그리고 범죄들과 너희 육체의 무할례 가운데서 죽은 자들이었던 너희를 그가 그와 함께 살리셨으니, 우리의 모든 범죄를 용서하시고(카리사메노스)",
     "words": [
       {
         "g": "Καὶ"
@@ -773,7 +773,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:14",
-    "trans": "",
+    "trans": "규정들(도그마타)로 우리를 거스르는, 우리에게 불리한(휘페난티온) 빚 문서(케이로그라폰)를 지워 버리시고(엑살레이프사스), 그것을 십자가에 못 박으셔서(프로세로사스) 중간에서 치워 버리셨다(에르켄)",
     "words": [
       {
         "g": "ἐξαλείψας"
@@ -843,7 +843,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:15",
-    "trans": "",
+    "trans": "그가 통치들과 권세들을 무장 해제하시고(아펙뒤사메노스) 그것들을 공개적으로(엔 파르레시아) 구경거리로 삼으시고(에데이그마티센), 그것으로 그들을 이기신 개선 행렬로 이끄셨다(트리암뷰사스)",
     "words": [
       {
         "g": "ἀπεκδυσάμενος"
@@ -889,7 +889,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:16",
-    "trans": "",
+    "trans": "그러므로 먹는 것과 마시는 것이나 명절이나 초하루(네오메니아)나 안식일들에 관하여 아무도 너희를 판단하지 못하게 하라",
     "words": [
       {
         "g": "Μὴ"
@@ -950,7 +950,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:17",
-    "trans": "",
+    "trans": "이것들은 장차 올 것들의 그림자(스키아)요, 몸은 그리스도의 것이다",
     "words": [
       {
         "g": "ἅ"
@@ -987,7 +987,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:18",
-    "trans": "",
+    "trans": "아무도 겸손(타페이노프로쉬네)과 천사 숭배(트레스케이아 톤 앙겔론)를 원하며 자기가 본 것들에 들어가서(엠바튜온) 자기 육체의 생각으로 헛되이 교만하여져서 너희의 상(브라베이온)을 빼앗지(카타브라뷰에토) 못하게 하라",
     "words": [
       {
         "g": "μηδεὶς"
@@ -1057,7 +1057,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:19",
-    "trans": "",
+    "trans": "그는 머리를 붙들지(크라톤) 않으니, 머리로부터 온몸이 마디들(하파이)과 힘줄들(쉰데스모이)을 통하여 공급을 받고 함께 결합되어 하나님께서 자라게 하시는 대로 자란다",
     "words": [
       {
         "g": "καὶ"
@@ -1133,7 +1133,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:20",
-    "trans": "",
+    "trans": "만일 너희가 그리스도와 함께 세상의 초보적 원리들에 대하여 죽었다면, 어찌하여 세상 안에서 사는 것처럼 규정들에 매이느냐(도그마티제스테)?",
     "words": [
       {
         "g": "Εἰ"
@@ -1185,7 +1185,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:21",
-    "trans": "",
+    "trans": "\"붙잡지(합세) 말라, 맛보지(게우세) 말라, 만지지(티게스) 말라\" 하는 것이니",
     "words": [
       {
         "g": "Μὴ"
@@ -1210,7 +1210,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:22",
-    "trans": "",
+    "trans": "이 모든 것은 쓰는 대로(아포크레세이) 썩어 없어지는 것들이요, 사람들의 명령들과 가르침들을 따른 것이다",
     "words": [
       {
         "g": "ἅ"
@@ -1259,7 +1259,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians2'] = [
   },
   {
     "ref": "골로새서 2:23",
-    "trans": "",
+    "trans": "이런 것들은 자의적 숭배(에텔로트레스키아)와 겸손과 몸을 괴롭게 함(아페이디아 소마토스)에 지혜가 있는 듯한 평판(로고스)은 있으나, 육체의 만족(플레스모네)을 막는 데에는 아무런 가치(티메)가 없다",
     "words": [
       {
         "g": "ἅτινά"

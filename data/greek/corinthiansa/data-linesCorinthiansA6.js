@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   {
     "ref": "고린도전서 6:1",
-    "trans": "",
+    "trans": "너희 가운데 누가 다른 사람과 소송할 일(프라그마)이 있을 때에, 감히 불의한 자들 앞에서 재판을 받고 성도들 앞에서는 받지 않느냐?",
     "words": [
       {
         "g": "Τολμᾷ"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:2",
-    "trans": "",
+    "trans": "아니면 성도들이 세상을 판단할 줄을 너희는 알지 못하느냐? 그리고 세상이 너희에게 판단을 받는다면, 너희가 가장 작은 송사들(크리테리아)을 감당하기에 합당하지 않으냐(아낙시오이)?",
     "words": [
       {
         "g": "ἢ"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:3",
-    "trans": "",
+    "trans": "우리가 천사들을 판단할 줄을 너희는 알지 못하느냐? 하물며 이 생활의 일들(비오티카)이랴?",
     "words": [
       {
         "g": "οὐκ"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:4",
-    "trans": "",
+    "trans": "그러므로 너희에게 이 생활의 송사들이 있으면, 교회에서 멸시받는 자들, 이들을 재판석에 앉히느냐(카티제테)?",
     "words": [
       {
         "g": "Βιωτικὰ"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:5",
-    "trans": "",
+    "trans": "내가 너희를 부끄럽게 하려고(프로스 엔트로펜) 말한다. 이같이 너희 가운데 자기 형제 사이를 판단할(디아크리나이) 수 있는 지혜로운 자가 하나도 없느냐?",
     "words": [
       {
         "g": "πρὸς"
@@ -270,7 +270,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:6",
-    "trans": "",
+    "trans": "오히려 형제가 형제와 함께 재판을 받되, 그것도 믿지 않는 자들(아피스토이) 앞에서 하느냐?",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -304,7 +304,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:7",
-    "trans": "",
+    "trans": "그러므로 너희가 서로 소송들(크리마타)을 가지고 있는 것 자체가 이미 전적으로(홀로스) 너희에게 실패(헷테마)이다. 어찌하여 차라리 불의를 당하지(아디케이스테) 않느냐? 어찌하여 차라리 빼앗기지(아포스테레이스테) 않느냐?",
     "words": [
       {
         "g": "ἤδη"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:8",
-    "trans": "",
+    "trans": "오히려 너희가 불의를 행하고 빼앗으며, 그것도 형제들에게 그리한다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -408,7 +408,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:9",
-    "trans": "",
+    "trans": "아니면 불의한 자들이 하나님의 나라를 상속받지(클레로노메수신) 못할 줄을 너희는 알지 못하느냐? 미혹되지(플라나스테) 말라. 음행하는 자들도, 우상 숭배자들도, 간음하는 자들(모이코이)도, 남색하게 하는 자들(말라코이)도, 남색하는 자들(아르세노코이타이)도,",
     "words": [
       {
         "g": "Ἢ"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:10",
-    "trans": "",
+    "trans": "도둑들도, 탐욕스러운 자들도, 술 취하는 자들도, 욕하는 자들도, 강도질하는 자들도 하나님의 나라를 상속받지 못하리라",
     "words": [
       {
         "g": "οὔτε"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:11",
-    "trans": "",
+    "trans": "그리고 너희 가운데 어떤 자들이 이런 자들이었다. 그러나 너희가 씻겼고(아펠루사스테), 거룩하게 되었고(헤기아스테테), 주 예수 그리스도의 이름 안에서와 우리 하나님의 영 안에서 의롭다 하심을 받았다(에디카이오테테)",
     "words": [
       {
         "g": "καὶ"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:12",
-    "trans": "",
+    "trans": "\"모든 것이 나에게 허락되어 있다(엑세스틴).\" 그러나 모든 것이 유익한(쉼페레이) 것은 아니다. \"모든 것이 나에게 허락되어 있다.\" 그러나 나는 아무것에게도 지배를 받지(엑수시아스테소마이) 않으리라",
     "words": [
       {
         "g": "Πάντα"
@@ -658,7 +658,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:13",
-    "trans": "",
+    "trans": "\"음식은 배(코일리아)를 위하여 있고 배는 음식을 위하여 있다.\" 그러나 하나님께서 이것과 저것을 다 폐하시리라(카타르게세이). 그런데 몸은 음행을 위하여 있지 않고 주를 위하여 있으며, 주는 몸을 위하여 계신다",
     "words": [
       {
         "g": "Τὰ"
@@ -758,7 +758,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:14",
-    "trans": "",
+    "trans": "그런데 하나님께서 주를 일으키셨고 자기 능력을 통하여 우리도 일으키시리라(엑세게레이)",
     "words": [
       {
         "g": "ὁ"
@@ -807,7 +807,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:15",
-    "trans": "",
+    "trans": "너희의 몸이 그리스도의 지체인 줄을 너희는 알지 못하느냐? 그러면 내가 그리스도의 지체를 가져다가 창녀(포르네)의 지체로 만들겠느냐? 결코 그럴 수 없다",
     "words": [
       {
         "g": "Οὐκ"
@@ -874,7 +874,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:16",
-    "trans": "",
+    "trans": "아니면 창녀와 붙어 있는(콜로메노스) 자는 그와 한 몸인 줄을 너희는 알지 못하느냐? 이는 그가 \"두 사람이 한 육체가 되리라\" 하고 말씀하시기 때문이다",
     "words": [
       {
         "g": "ἢ"
@@ -938,7 +938,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:17",
-    "trans": "",
+    "trans": "그러나 주와 붙어 있는 자는 그와 한 영이다",
     "words": [
       {
         "g": "ὁ"
@@ -969,7 +969,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:18",
-    "trans": "",
+    "trans": "음행을 피하라(퓨게테). 사람이 짓는 모든 죄(하마르테마)는 몸 밖에 있으나, 음행하는 자는 자기 몸에 죄를 짓는다",
     "words": [
       {
         "g": "Φεύγετε"
@@ -1039,7 +1039,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:19",
-    "trans": "",
+    "trans": "아니면 너희의 몸은 너희가 하나님으로부터 받은, 너희 안에 계신 성령의 성전(나오스)이요, 너희는 너희 자신의 것이 아닌 줄을 알지 못하느냐?",
     "words": [
       {
         "g": "ἢ"
@@ -1112,7 +1112,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA6'] = [
   },
   {
     "ref": "고린도전서 6:20",
-    "trans": "",
+    "trans": "이는 너희가 값(티메)으로 사졌기(에고라스테테) 때문이다. 그러므로 너희 몸으로 하나님께 영광을 돌리라",
     "words": [
       {
         "g": "ἠγοράσθητε"

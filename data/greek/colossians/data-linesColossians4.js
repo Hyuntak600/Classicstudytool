@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   {
     "ref": "골로새서 4:1",
-    "trans": "",
+    "trans": "주인들아, 종들에게 의로움과 공평함(이소테스)을 베풀라. 너희에게도 하늘에 주께서 계신 줄을 알기 때문이다",
     "words": [
       {
         "g": "Οἱ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:2",
-    "trans": "",
+    "trans": "기도에 꾸준히 힘쓰고(프로스카르테레이테), 감사함으로 그 안에서 깨어 있으라(그레고룬테스)",
     "words": [
       {
         "g": "Τῇ"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:3",
-    "trans": "",
+    "trans": "동시에 우리를 위하여서도 기도하라. 이는 하나님께서 우리에게 말씀의 문을 열어 주셔서 그리스도의 비밀을 말하게 하시려는 것이니, 이 비밀 때문에 내가 매여 있다(데데마이)",
     "words": [
       {
         "g": "προσευχόμενοι"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:4",
-    "trans": "",
+    "trans": "이는 내가 마땅히 말해야 할 대로 그것을 드러내게(파네로소) 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:5",
-    "trans": "",
+    "trans": "외인들(호이 엑소)을 향하여 지혜로 걷고 시간(카이로스)을 사들이라",
     "words": [
       {
         "g": "Ἐν"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:6",
-    "trans": "",
+    "trans": "너희의 말을 항상 은혜 가운데 소금으로 맛을 내어(헤르튀메노스), 각 사람에게 어떻게 대답해야 할지 알게 하라",
     "words": [
       {
         "g": "ὁ"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:7",
-    "trans": "",
+    "trans": "두기고(튀키코스)가 나의 모든 사정을 너희에게 알리리니, 그는 사랑받는 형제요 신실한 일꾼이요 주 안에서 함께 종 된 자(쉰둘로스)이다",
     "words": [
       {
         "g": "Τὰ"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:8",
-    "trans": "",
+    "trans": "내가 바로 이것을 위하여 그를 너희에게 보냈으니, 이는 너희가 우리의 사정을 알고 그가 너희 마음을 위로하게 하려는 것이다",
     "words": [
       {
         "g": "ὃν"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:9",
-    "trans": "",
+    "trans": "신실하고 사랑받는 형제 오네시모(오네시모스)와 함께 (보냈으니), 그는 너희 가운데 한 사람이다. 그들이 여기 일을 다 너희에게 알리리라",
     "words": [
       {
         "g": "σὺν"
@@ -454,7 +454,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:10",
-    "trans": "",
+    "trans": "나와 함께 갇힌 자 아리스다고(아리스타르코스)와 바나바의 사촌(아넵시오스) 마가(마르코스)가 너희에게 문안한다. 마가에 관하여는 너희가 지시를 받았으니, 그가 너희에게 가거든 그를 영접하라",
     "words": [
       {
         "g": "Ἀσπάζεται"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:11",
-    "trans": "",
+    "trans": "그리고 유스도(유스토스)라 하는 예수도 (문안한다). 이들은 할례자들 가운데서 하나님의 나라를 위한 나의 동역자들로는 이들뿐이니, 그들이 나에게 위로(파레고리아)가 되었다",
     "words": [
       {
         "g": "καὶ"
@@ -594,7 +594,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:12",
-    "trans": "",
+    "trans": "너희 가운데 한 사람이요 그리스도 예수의 종인 에바브라가 너희에게 문안한다. 그는 항상 너희를 위하여 기도들 가운데서 힘써 싸우니(아고니조메노스), 이는 너희가 하나님의 모든 뜻 안에서 온전하고 온전히 확신하는 자들(페플레로포레메노이)로 서게 하려는 것이다",
     "words": [
       {
         "g": "Ἀσπάζεται"
@@ -679,7 +679,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:13",
-    "trans": "",
+    "trans": "이는 그가 너희와 라오디게아에 있는 자들과 히에라볼리(히에라폴리스)에 있는 자들을 위하여 많이 수고하는(포노스) 것을 내가 증언하기 때문이다",
     "words": [
       {
         "g": "μαρτυρῶ"
@@ -737,7 +737,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:14",
-    "trans": "",
+    "trans": "사랑받는 의사(이아트로스) 누가(루카스)와 데마(데마스)가 너희에게 문안한다",
     "words": [
       {
         "g": "Ἀσπάζεται"
@@ -771,7 +771,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:15",
-    "trans": "",
+    "trans": "라오디게아에 있는 형제들과 눔바(뉨파)와 그녀의 집에 있는 교회에 문안하라",
     "words": [
       {
         "g": "Ἀσπάσασθε"
@@ -817,7 +817,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:16",
-    "trans": "",
+    "trans": "그리고 이 편지가 너희 가운데서 읽힌 후에는, 라오디게아 사람들의 교회에서도 읽히게 하고, 라오디게아로부터 오는 (편지도) 너희가 읽게 하라",
     "words": [
       {
         "g": "Καὶ"
@@ -893,7 +893,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:17",
-    "trans": "",
+    "trans": "그리고 아킵보(아르킵포스)에게 말하라. \"주 안에서 받은 직분(디아코니아)을 살펴 그것을 이루라(플레로이스)\"",
     "words": [
       {
         "g": "Καὶ"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesColossians4'] = [
   },
   {
     "ref": "골로새서 4:18",
-    "trans": "",
+    "trans": "나 바울은 내 손으로 문안한다. 나의 매임을 기억하라. 은혜가 너희와 함께 있기를",
     "words": [
       {
         "g": "Ὁ"

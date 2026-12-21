@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   {
     "ref": "고린도전서 1:1",
-    "trans": "",
+    "trans": "하나님의 뜻(텔레마)을 통하여 그리스도 예수의 사도로 부르심을 받은(클레토스) 바울과 형제 소스데네(소스테네스)는",
     "words": [
       {
         "g": "Παῦλος"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:2",
-    "trans": "",
+    "trans": "고린도(코린토스)에 있는 하나님의 교회(에클레시아), 곧 그리스도 예수 안에서 거룩하게 된 자들(헤기아스메노이), 부르심을 받은 성도들에게, 그리고 각처에서 우리 주 예수 그리스도의 이름을 부르는 모든 자들과 함께 (편지한다). 그는 그들의 주시요 우리의 주시다",
     "words": [
       {
         "g": "Τῇ"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:3",
-    "trans": "",
+    "trans": "우리 아버지 하나님과 주 예수 그리스도로부터 은혜와 평화가 너희에게 있기를",
     "words": [
       {
         "g": "Χάρις"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:4",
-    "trans": "",
+    "trans": "내가 그리스도 예수 안에서 너희에게 주어진 하나님의 은혜로 인하여 너희에 관하여 항상 나의 하나님께 감사한다(유카리스토)",
     "words": [
       {
         "g": "Εὐχαριστῶ"
@@ -251,7 +251,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:5",
-    "trans": "",
+    "trans": "이는 너희가 모든 일에, 곧 모든 말(로고스)과 모든 지식(그노시스)에 그 안에서 부요하게 되었기(에플루티스테테) 때문이니",
     "words": [
       {
         "g": "ὅτι"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:6",
-    "trans": "",
+    "trans": "그리스도에 대한 증언(마르튀리온)이 너희 안에서 확증된(에베바이오테) 것과 같다",
     "words": [
       {
         "g": "καθὼς"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:7",
-    "trans": "",
+    "trans": "그리하여 너희가 우리 주 예수 그리스도의 나타나심(아포칼륍시스)을 기다리면서 어떤 은사(카리스마)에도 부족함이 없다(휘스테레이스타이)",
     "words": [
       {
         "g": "ὥστε"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:8",
-    "trans": "",
+    "trans": "그가 또한 너희를 끝까지 견고하게 하셔서(베바이오세이) 우리 주 예수 그리스도의 날에 책망할 것이 없는 자들(아넹클레토이)이 되게 하시리라",
     "words": [
       {
         "g": "ὃς"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:9",
-    "trans": "",
+    "trans": "하나님은 신실하시다(피스토스). 그를 통하여 너희가 그의 아들 우리 주 예수 그리스도와의 사귐(코이노니아) 안으로 부르심을 받았다",
     "words": [
       {
         "g": "πιστὸς"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:10",
-    "trans": "",
+    "trans": "그런데 형제들아, 내가 우리 주 예수 그리스도의 이름을 통하여 너희에게 권한다. 너희가 모두 같은 것을 말하고 너희 가운데 분열들(스키스마타)이 없게 하며, 오히려 같은 마음(누스)과 같은 의견(그노메) 안에서 온전히 맞추어지라(카테르티스메노이)",
     "words": [
       {
         "g": "Παρακαλῶ"
@@ -596,7 +596,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:11",
-    "trans": "",
+    "trans": "이는 내 형제들아, 글로에(클로에)의 집 사람들에 의하여 너희 가운데 다툼들(에리데스)이 있다는 것이 너희에 관하여 나에게 알려졌기(에델로테) 때문이다",
     "words": [
       {
         "g": "ἐδηλώθη"
@@ -648,7 +648,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:12",
-    "trans": "",
+    "trans": "그런데 내가 이것을 말하는 것은, 너희가 각각 \"나는 바울에게 속하였다\", \"나는 아볼로에게\", \"나는 게바(케파스)에게\", \"나는 그리스도에게\" 하고 말한다는 것이다",
     "words": [
       {
         "g": "λέγω"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:13",
-    "trans": "",
+    "trans": "그리스도께서 나뉘셨느냐(메메리스타이)? 바울이 너희를 위하여 십자가에 못 박혔느냐? 혹은 너희가 바울의 이름 안으로 세례를 받았느냐?",
     "words": [
       {
         "g": "Μεμέρισται"
@@ -764,7 +764,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:14",
-    "trans": "",
+    "trans": "내가 그리스보(크리스포스)와 가이오(가이오스) 외에는 너희 가운데 아무에게도 세례를 주지 않은 것을 하나님께 감사한다",
     "words": [
       {
         "g": "εὐχαριστῶ"
@@ -807,7 +807,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:15",
-    "trans": "",
+    "trans": "이는 아무도 너희가 내 이름 안으로 세례를 받았다고 말하지 못하게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -844,7 +844,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:16",
-    "trans": "",
+    "trans": "그런데 내가 스데바나(스테파나스)의 집에도 세례를 주었다. 그 밖에는 내가 다른 누구에게 세례를 주었는지 알지 못한다",
     "words": [
       {
         "g": "ἐβάπτισα"
@@ -890,7 +890,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:17",
-    "trans": "",
+    "trans": "이는 그리스도께서 나를 보내신 것이 세례를 주게 하려 하심이 아니요 복음을 전하게(유앙겔리제스타이) 하려 하심이기 때문이니, 말의 지혜(소피아 로구)로 하지 않게 하신 것은 그리스도의 십자가가 헛되게 되지(케노테) 않게 하려는 것이다",
     "words": [
       {
         "g": "οὐ"
@@ -954,7 +954,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:18",
-    "trans": "",
+    "trans": "이는 십자가의 말(로고스)이 멸망하는 자들에게는 어리석음(모리아)이나, 구원을 받는 우리에게는 하나님의 능력이기 때문이다",
     "words": [
       {
         "g": "Ὁ"
@@ -1015,7 +1015,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:19",
-    "trans": "",
+    "trans": "이는 \"내가 지혜로운 자들의 지혜를 멸하고 총명한 자들의 총명(쉬네시스)을 폐하리라(아테테소)\" 하고 기록되었기 때문이다",
     "words": [
       {
         "g": "γέγραπται"
@@ -1061,7 +1061,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:20",
-    "trans": "",
+    "trans": "지혜로운 자가 어디 있느냐? 서기관(그람마테우스)이 어디 있느냐? 이 세대의 변론가(쉬제테테스)가 어디 있느냐? 하나님께서 세상의 지혜를 어리석게 하지(에모라넨) 않으셨느냐?",
     "words": [
       {
         "g": "Ποῦ"
@@ -1119,7 +1119,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:21",
-    "trans": "",
+    "trans": "이는 하나님의 지혜 안에서 세상이 지혜를 통하여 하나님을 알지 못하였으므로, 하나님께서 전파함(케뤼그마)의 어리석음을 통하여 믿는 자들을 구원하기를 기뻐하셨기(유도케센) 때문이다",
     "words": [
       {
         "g": "ἐπειδὴ"
@@ -1207,7 +1207,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:22",
-    "trans": "",
+    "trans": "유대인들은 표적들을 구하고 헬라인들은 지혜를 찾으나",
     "words": [
       {
         "g": "Ἐπειδὴ"
@@ -1241,7 +1241,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:23",
-    "trans": "",
+    "trans": "우리는 십자가에 못 박히신 그리스도를 전파하니(케뤼쏘멘), 유대인들에게는 걸림돌(스칸달론)이요 이방인들에게는 어리석음이나",
     "words": [
       {
         "g": "ἡμεῖς"
@@ -1281,7 +1281,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:24",
-    "trans": "",
+    "trans": "부르심을 받은 자들 자신에게는, 유대인이든 헬라인이든, 하나님의 능력이요 하나님의 지혜이신 그리스도이다",
     "words": [
       {
         "g": "αὐτοῖς"
@@ -1330,7 +1330,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:25",
-    "trans": "",
+    "trans": "이는 하나님의 어리석은 것이 사람들보다 지혜롭고, 하나님의 약한 것이 사람들보다 강하기 때문이다",
     "words": [
       {
         "g": "Ὅτι"
@@ -1388,7 +1388,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:26",
-    "trans": "",
+    "trans": "이는 형제들아, 너희의 부르심(클레시스)을 보라. 육을 따라 지혜로운 자가 많지 않고, 능한 자가 많지 않고, 가문 좋은 자(유게네이스)가 많지 않다",
     "words": [
       {
         "g": "Βλέπετε"
@@ -1449,7 +1449,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:27",
-    "trans": "",
+    "trans": "오히려 하나님께서 세상의 어리석은 것들을 택하셨으니(엑셀렉사토) 이는 지혜로운 자들을 부끄럽게 하려 하심이요, 하나님께서 세상의 약한 것들을 택하셨으니 이는 강한 것들을 부끄럽게 하려 하심이다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -1528,7 +1528,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:28",
-    "trans": "",
+    "trans": "그리고 하나님께서 세상의 천한 것들(아게네)과 멸시받는 것들(엑수테네메나), 곧 없는 것들을 택하셨으니, 이는 있는 것들을 무력하게 하려(카타르게세) 하심이다",
     "words": [
       {
         "g": "καὶ"
@@ -1589,7 +1589,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:29",
-    "trans": "",
+    "trans": "이는 어떤 육체(사륵스)도 하나님 앞에서 자랑하지 못하게 하려는 것이다",
     "words": [
       {
         "g": "ὅπως"
@@ -1620,7 +1620,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:30",
-    "trans": "",
+    "trans": "그런데 너희는 그로부터 그리스도 예수 안에 있으니, 그는 하나님으로부터 우리에게 지혜가 되셨고, 의와 거룩함(하기아스모스)과 속량(아폴뤼트로시스)이 되셨다",
     "words": [
       {
         "g": "Ἐξ"
@@ -1687,7 +1687,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA1'] = [
   },
   {
     "ref": "고린도전서 1:31",
-    "trans": "",
+    "trans": "이는 기록된 바 \"자랑하는 자는 주 안에서 자랑하라\" 함과 같게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   {
     "ref": "에베소서 3:1",
-    "trans": "",
+    "trans": "이 때문에 너희 이방인들을 위하여 그리스도 예수의 갇힌 자(데스미오스)가 된 나 바울이 —",
     "words": [
       {
         "g": "Τούτου"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:2",
-    "trans": "",
+    "trans": "너희를 위하여 나에게 주신 하나님의 은혜의 경륜(오이코노미아)을 너희가 정말로 들었다면",
     "words": [
       {
         "g": "Εἴ"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:3",
-    "trans": "",
+    "trans": "곧 계시를 따라 그 비밀이 나에게 알려진 것이니, 내가 앞에서 간단히(엔 올리고) 쓴 것과 같다",
     "words": [
       {
         "g": "ὅτι"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:4",
-    "trans": "",
+    "trans": "너희가 그것을 읽으면 그리스도의 비밀 안에서 나의 깨달음(쉬네시스)을 알(노에사이) 수 있으리라",
     "words": [
       {
         "g": "πρὸς"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:5",
-    "trans": "",
+    "trans": "이 비밀은 다른 세대들에는 사람의 아들들에게 알려지지 않았으나, 지금은 그의 거룩한 사도들과 선지자들에게 성령 안에서 계시된 것과 같다",
     "words": [
       {
         "g": "ὃ"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:6",
-    "trans": "",
+    "trans": "곧 이방인들이 복음을 통하여 그리스도 예수 안에서 함께 상속자가 되고(쉉클레로노마) 함께 한 몸이 되고(쉿소마) 약속에 함께 참여하는 자(쉼메토카)가 된다는 것이다",
     "words": [
       {
         "g": "εἶναι"
@@ -307,7 +307,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:7",
-    "trans": "",
+    "trans": "내가 그의 능력의 역사를 따라 나에게 주신 하나님의 은혜의 선물을 따라 이 복음의 일꾼이 되었다",
     "words": [
       {
         "g": "οὗ"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:8",
-    "trans": "",
+    "trans": "모든 성도 가운데 가장 작은 자보다 더 작은(엘라키스토테로) 나에게 이 은혜를 주셨으니, 이는 그리스도의 헤아릴 수 없는(아넥시크니아스톤) 부요함을 이방인들에게 전하게 하시고",
     "words": [
       {
         "g": "Ἐμοὶ"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:9",
-    "trans": "",
+    "trans": "만물을 지으신 하나님 안에 세대들로부터 감추어져 있던 비밀의 경륜이 무엇인지 모든 사람에게 밝히게(포티사이) 하시려는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:10",
-    "trans": "",
+    "trans": "이는 이제 교회를 통하여 하늘에 있는 곳들의 통치자들과 권세들에게 하나님의 여러 가지 모양의(폴뤼포이킬로스) 지혜를 알게 하려는 것이니",
     "words": [
       {
         "g": "ἵνα"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:11",
-    "trans": "",
+    "trans": "우리 주 그리스도 예수 안에서 이루신 영원한 목적(프로테시스 톤 아이오논)을 따른 것이다",
     "words": [
       {
         "g": "κατὰ"
@@ -606,7 +606,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:12",
-    "trans": "",
+    "trans": "그 안에서 우리가 그를 믿는 믿음을 통하여 확신(페포이테시스) 가운데 담대함(파르레시아)과 나아감을 가지고 있다",
     "words": [
       {
         "g": "ἐν"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:13",
-    "trans": "",
+    "trans": "그러므로 내가 구한다. 너희를 위한 나의 환난들 때문에 낙심하지(엥카케인) 말라. 그것은 너희의 영광이다",
     "words": [
       {
         "g": "Διὸ"
@@ -701,7 +701,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:14",
-    "trans": "",
+    "trans": "이 때문에 내가 아버지 앞에 내 무릎을 꿇는다(캄프토)",
     "words": [
       {
         "g": "Τούτου"
@@ -735,7 +735,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:15",
-    "trans": "",
+    "trans": "하늘과 땅에 있는 모든 족속(파트리아)이 그로부터 이름을 얻었다(오노마제타이)",
     "words": [
       {
         "g": "ἐξ"
@@ -772,7 +772,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:16",
-    "trans": "",
+    "trans": "이는 그가 그의 영광의 부요함을 따라 너희에게 주셔서, 그의 영을 통하여 능력으로 너희 속사람에게 강건하게 되게(크라타이오테나이) 하시고",
     "words": [
       {
         "g": "ἵνα"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:17",
-    "trans": "",
+    "trans": "믿음을 통하여 그리스도께서 너희 마음에 거하시게(카토이케사이) 하시려는 것이다. 너희가 사랑 안에서 뿌리가 박히고(에르리조메노이) 터가 굳어져서(테테멜리오메노이)",
     "words": [
       {
         "g": "κατοικῆσαι"
@@ -888,7 +888,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:18",
-    "trans": "",
+    "trans": "모든 성도와 함께 그 너비와 길이와 높이와 깊이가 무엇인지 깨달을(카탈라베스타이) 힘을 가지고(엑시스퀴세테)",
     "words": [
       {
         "g": "ἵνα"
@@ -943,7 +943,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:19",
-    "trans": "",
+    "trans": "지식을 뛰어넘는(휘페르발루산) 그리스도의 사랑을 알아, 하나님의 모든 충만함(플레로마)에 이르도록 너희가 채워지게 하려는 것이다",
     "words": [
       {
         "g": "γνῶναί"
@@ -1001,7 +1001,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:20",
-    "trans": "",
+    "trans": "그런데 우리 안에서 역사하는 능력을 따라 우리가 구하거나 생각하는 모든 것보다 넘치도록 더하게(휘페레크페릿수) 행하실 수 있는 이에게",
     "words": [
       {
         "g": "Τῷ"
@@ -1062,7 +1062,7 @@ window.__RAW_CHAPTER_DATA['data-linesEphesians3'] = [
   },
   {
     "ref": "에베소서 3:21",
-    "trans": "",
+    "trans": "교회 안에서와 그리스도 예수 안에서 영광이 대대로 영원무궁히 있기를. 아멘",
     "words": [
       {
         "g": "αὐτῷ"

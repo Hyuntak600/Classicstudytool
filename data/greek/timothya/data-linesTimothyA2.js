@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   {
     "ref": "디모데전서 2:1",
-    "trans": "",
+    "trans": "그러므로 내가 무엇보다 먼저 권한다. 모든 사람을 위하여 간구들(데에세이스)과 기도들과 중보 기도들(엔튜크세이스)과 감사들을 하되",
     "words": [
       {
         "g": "Παρακαλῶ"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:2",
-    "trans": "",
+    "trans": "왕들과 높은 자리(휘페로케)에 있는 모든 사람을 위하여 하라. 이는 우리가 모든 경건(유세베이아)과 단정함(셈노테스) 가운데 고요하고(에레모스) 평안한(헤쉬키오스) 삶을 살게 하려는 것이다",
     "words": [
       {
         "g": "ὑπὲρ"
@@ -111,7 +111,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:3",
-    "trans": "",
+    "trans": "이것이 우리 구원자 하나님 앞에 좋고 받으실 만한(아포덱톤) 것이니",
     "words": [
       {
         "g": "τοῦτο"
@@ -145,7 +145,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:4",
-    "trans": "",
+    "trans": "그는 모든 사람이 구원을 받고 진리를 아는 데(에피그노시스) 이르기를 원하신다",
     "words": [
       {
         "g": "ὃς"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:5",
-    "trans": "",
+    "trans": "이는 하나님은 한 분이시요, 하나님과 사람들 사이의 중보자(메시테스)도 한 분이시니, 곧 사람이신 그리스도 예수시기 때문이다",
     "words": [
       {
         "g": "Εἷς"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:6",
-    "trans": "",
+    "trans": "그는 모든 사람을 위하여 대속물(안틸뤼트론)로 자기 자신을 주셨으니, 정한 때에 (나타난) 증거이다",
     "words": [
       {
         "g": "ὁ"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:7",
-    "trans": "",
+    "trans": "이것을 위하여 내가 전파하는 자(케뤽스)와 사도로 세움을 받았으니 — 내가 참말을 하고 거짓말을 하지 않는다 — 믿음과 진리 안에서 이방인들의 교사이다",
     "words": [
       {
         "g": "εἰς"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:8",
-    "trans": "",
+    "trans": "그러므로 나는 남자들이 각처에서 진노와 다툼(디알로기스모스) 없이 거룩한 손을 들어 기도하기를 원한다",
     "words": [
       {
         "g": "Βούλομαι"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:9",
-    "trans": "",
+    "trans": "이와 같이 여자들도 단정한 옷차림(카타스톨레 코스미오스)으로 염치(아이도스)와 정숙함(소프로쉬네)으로 자신을 꾸미고, 땋은 머리(플레그마타)와 금이나 진주나 값비싼 옷으로 하지 말고",
     "words": [
       {
         "g": "Ὡσαύτως"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:10",
-    "trans": "",
+    "trans": "오히려 하나님을 경외한다(테오세베이아) 고백하는 여자들에게 마땅한 것으로, 곧 선한 행위들로 (꾸미기를 원한다)",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:11",
-    "trans": "",
+    "trans": "여자는 모든 복종(휘포타게) 가운데 조용히(엔 헤쉬키아) 배우라",
     "words": [
       {
         "g": "Γυνὴ"
@@ -507,7 +507,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:12",
-    "trans": "",
+    "trans": "나는 여자가 가르치거나 남자를 주관하는(아우텐테인) 것을 허락하지(에피트레포) 않으니, 오히려 조용히 있으라",
     "words": [
       {
         "g": "διδάσκειν"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:13",
-    "trans": "",
+    "trans": "이는 아담이 먼저 지음을 받고(에플라스테) 그다음에 하와가 (지음을 받았기) 때문이다",
     "words": [
       {
         "g": "Ἀδὰμ"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:14",
-    "trans": "",
+    "trans": "그리고 아담이 속은 것이 아니요, 여자가 속아서(엑사파테테이사) 범법(파라바시스)에 빠졌다",
     "words": [
       {
         "g": "καὶ"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA2'] = [
   },
   {
     "ref": "디모데전서 2:15",
-    "trans": "",
+    "trans": "그러나 그들이 정숙함과 함께 믿음과 사랑과 거룩함에 머물러 있으면, 그녀가 아이를 낳음(테크노고니아)을 통하여 구원을 받으리라",
     "words": [
       {
         "g": "σωθήσεται"

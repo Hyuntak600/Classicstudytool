@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   {
     "ref": "고린도전서 14:1",
-    "trans": "",
+    "trans": "사랑을 좇고(디오케테), 영적인 것들을 열심히 구하되(젤루테), 특히 예언하기를 (구하라)",
     "words": [
       {
         "g": "Διώκετε"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:2",
-    "trans": "",
+    "trans": "이는 방언으로 말하는 자는 사람들에게 말하지 않고 하나님께 말하기 때문이니, 이는 아무도 알아듣지 못하고 그가 영으로 비밀들(뮈스테리아)을 말하기 때문이다",
     "words": [
       {
         "g": "ὁ"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:3",
-    "trans": "",
+    "trans": "그러나 예언하는 자는 사람들에게 세워 줌(오이코도메)과 권면(파라클레시스)과 위로(파라뮈티아)를 말한다",
     "words": [
       {
         "g": "ὁ"
@@ -136,7 +136,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:4",
-    "trans": "",
+    "trans": "방언으로 말하는 자는 자기를 세우나, 예언하는 자는 교회를 세운다",
     "words": [
       {
         "g": "ὁ"
@@ -173,7 +173,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:5",
-    "trans": "",
+    "trans": "나는 너희가 다 방언으로 말하기를 원하나, 특히 예언하기를 (원한다). 방언으로 말하는 자가 통역하여(디에르메뉴에) 교회가 세움을 받게 하지 않으면, 예언하는 자가 그보다 더 크다",
     "words": [
       {
         "g": "Θέλω"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:6",
-    "trans": "",
+    "trans": "그런데 이제 형제들아, 내가 너희에게 가서 방언으로 말하되, 계시(아포칼륍시스)나 지식이나 예언이나 가르침(디다케)으로 너희에게 말하지 않으면, 내가 너희에게 무슨 유익을 주겠느냐?",
     "words": [
       {
         "g": "Νῦν"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:7",
-    "trans": "",
+    "trans": "생명 없는 것들(아프쉬카)도 소리를 내는데, 피리(아울로스)든 수금(키타라)이든 음들(프통고이)에 구별(디아스톨레)을 주지 않으면, 피리 부는 것이나 수금 타는 것이 어떻게 알려지겠느냐?",
     "words": [
       {
         "g": "ὅμως"
@@ -425,7 +425,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:8",
-    "trans": "",
+    "trans": "이는 나팔(살핑크스)이 분명하지 않은(아델론) 소리를 내면 누가 전쟁을 준비하겠느냐?",
     "words": [
       {
         "g": "Καὶ"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:9",
-    "trans": "",
+    "trans": "이와 같이 너희도 혀로 알아듣기 쉬운(유세모스) 말을 내지 않으면, 말하는 것이 어떻게 알려지겠느냐? 이는 너희가 허공에 대고 말하는 자들이 될 것이기 때문이다",
     "words": [
       {
         "g": "οὕτως"
@@ -532,7 +532,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:10",
-    "trans": "",
+    "trans": "세상에 아마도(에이 튀코이) 이렇게 많은 종류의 소리들(포나이)이 있으나, 뜻 없는(아포논) 것은 하나도 없다",
     "words": [
       {
         "g": "Τοσαῦτα"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:11",
-    "trans": "",
+    "trans": "그러므로 만일 내가 그 소리의 뜻(뒤나미스)을 알지 못하면, 나는 말하는 자에게 외국인(바르바로스)이 되고, 말하는 자도 나에게 외국인이 되리라",
     "words": [
       {
         "g": "ἐὰν"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:12",
-    "trans": "",
+    "trans": "이와 같이 너희도 영들을 열심히 구하는 자들(젤로타이)이니, 교회를 세우기 위하여 넘치도록(페릿슈에테) 구하라",
     "words": [
       {
         "g": "Οὕτως"
@@ -685,7 +685,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:13",
-    "trans": "",
+    "trans": "그러므로 방언으로 말하는 자는 통역하기를 기도하라",
     "words": [
       {
         "g": "Διὸ"
@@ -713,7 +713,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:14",
-    "trans": "",
+    "trans": "이는 만일 내가 방언으로 기도하면 나의 영은 기도하나 나의 마음(누스)은 열매를 맺지 못하기(아카르포스) 때문이다",
     "words": [
       {
         "g": "ἐὰν"
@@ -762,7 +762,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:15",
-    "trans": "",
+    "trans": "그러면 어떻게 할까? 내가 영으로 기도하고 마음으로도 기도하리라. 내가 영으로 찬송하고(프살로) 마음으로도 찬송하리라",
     "words": [
       {
         "g": "Τί"
@@ -826,7 +826,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:16",
-    "trans": "",
+    "trans": "그렇지 않으면 네가 영으로 축복할 때에, 알지 못하는 자(이디오테스)의 자리를 채우는 자가 네가 무엇을 말하는지 알지 못하니, 어떻게 너의 감사(유카리스티아)에 \"아멘\" 하겠느냐?",
     "words": [
       {
         "g": "ἐπεὶ"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:17",
-    "trans": "",
+    "trans": "이는 너는 감사를 잘하지만 다른 사람은 세움을 받지 못하기 때문이다",
     "words": [
       {
         "g": "σὺ"
@@ -942,7 +942,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:18",
-    "trans": "",
+    "trans": "내가 너희 모두보다 방언을 더 많이 말하니 하나님께 감사한다",
     "words": [
       {
         "g": "Εὐχαριστῶ"
@@ -973,7 +973,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:19",
-    "trans": "",
+    "trans": "그러나 교회에서 내가 다른 사람들도 가르치기(카테케소) 위하여 내 마음으로 다섯 마디 말을 하기를, 방언으로 만 마디 말을 하는 것보다 더 원한다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -1037,7 +1037,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:20",
-    "trans": "",
+    "trans": "형제들아, 생각(프레네스)으로는 어린아이(파이디아)가 되지 말고, 악(카키아)에는 어린아이가 되라(네피아제테). 그러나 생각으로는 어른(텔레이오이)이 되라",
     "words": [
       {
         "g": "Ἀδελφοί,"
@@ -1089,7 +1089,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:21",
-    "trans": "",
+    "trans": "율법에 기록되기를 \"내가 다른 방언들을 말하는 자들(헤테로글로쏘이)과 다른 사람들의 입술로 이 백성에게 말할지라도, 그들이 이같이 하여도 내 말을 듣지 않으리라, 주께서 말씀하신다\" 하였다",
     "words": [
       {
         "g": "ἐν"
@@ -1162,7 +1162,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:22",
-    "trans": "",
+    "trans": "그러므로 방언들은 믿는 자들을 위한 표적이 아니요 믿지 않는 자들을 위한 것이요, 예언은 믿지 않는 자들을 위한 것이 아니요 믿는 자들을 위한 것이다",
     "words": [
       {
         "g": "Ὥστε"
@@ -1232,7 +1232,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:23",
-    "trans": "",
+    "trans": "그러므로 온 교회가 한곳에 모여 다 방언으로 말하는데, 알지 못하는 자들이나 믿지 않는 자들이 들어오면, 그들이 너희가 미쳤다(마이네스테) 하지 않겠느냐?",
     "words": [
       {
         "g": "Ἐὰν"
@@ -1305,7 +1305,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:24",
-    "trans": "",
+    "trans": "그러나 다 예언하는데 어떤 믿지 않는 자나 알지 못하는 자가 들어오면, 그는 모든 사람에게 책망을 받고(엘렝케타이) 모든 사람에게 판단을 받아",
     "words": [
       {
         "g": "ἐὰν"
@@ -1360,7 +1360,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:25",
-    "trans": "",
+    "trans": "그의 마음의 숨은 것들이 드러나게 되고, 그리하여 그가 얼굴을 대고 엎드려 하나님께 경배하며(프로스퀴네세이) \"참으로(온토스) 하나님께서 너희 가운데 계신다\" 하고 전하리라",
     "words": [
       {
         "g": "τὰ"
@@ -1436,7 +1436,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:26",
-    "trans": "",
+    "trans": "그러면 형제들아, 어떻게 할까? 너희가 모일 때에 각 사람에게 찬송시(프살모스)도 있고, 가르침도 있고, 계시도 있고, 방언도 있고, 통역도 있으니, 모든 것을 세우기 위하여 하라",
     "words": [
       {
         "g": "Τί"
@@ -1506,7 +1506,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:27",
-    "trans": "",
+    "trans": "만일 누가 방언으로 말하거든 두 사람이나 많아야 세 사람이 차례대로(아나 메로스) 하고, 한 사람이 통역하라",
     "words": [
       {
         "g": "Εἴτε"
@@ -1561,7 +1561,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:28",
-    "trans": "",
+    "trans": "그러나 만일 통역하는 자(디에르메뉴테스)가 없으면 교회에서는 잠잠하고(시가토), 자기와 하나님께 말하라",
     "words": [
       {
         "g": "ἐὰν"
@@ -1610,7 +1610,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:29",
-    "trans": "",
+    "trans": "그리고 선지자들은 두 사람이나 세 사람이 말하고, 다른 사람들은 분별하라(디아크리네토산)",
     "words": [
       {
         "g": "Προφῆται"
@@ -1647,7 +1647,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:30",
-    "trans": "",
+    "trans": "그러나 만일 앉아 있는 다른 사람에게 계시가 있으면, 먼저 하던 자는 잠잠하라",
     "words": [
       {
         "g": "ἐὰν"
@@ -1678,7 +1678,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:31",
-    "trans": "",
+    "trans": "이는 너희가 다 하나씩 예언할 수 있으니, 이는 모든 사람이 배우고 모든 사람이 권면을 받게 하려는 것이다",
     "words": [
       {
         "g": "δύνασθε"
@@ -1721,7 +1721,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:32",
-    "trans": "",
+    "trans": "그리고 선지자들의 영들은 선지자들에게 복종한다(휘포타쎄타이)",
     "words": [
       {
         "g": "καὶ"
@@ -1743,7 +1743,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:33",
-    "trans": "",
+    "trans": "이는 하나님은 무질서(아카타스타시아)의 하나님이 아니요 평화의 하나님이시기 때문이다. 성도들의 모든 교회에서와 같이",
     "words": [
       {
         "g": "οὐ"
@@ -1795,7 +1795,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:34",
-    "trans": "",
+    "trans": "여자들은 교회들에서 잠잠하라. 이는 그들에게 말하는 것이 허락되지(에피트레페타이) 않기 때문이니, 오히려 율법도 말하는 것같이 복종하라",
     "words": [
       {
         "g": "αἱ"
@@ -1856,7 +1856,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:35",
-    "trans": "",
+    "trans": "그런데 만일 무엇을 배우기를 원하거든 집에서 자기 남편들에게 물으라. 이는 여자가 교회에서 말하는 것은 부끄러운 일이기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -1917,7 +1917,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:36",
-    "trans": "",
+    "trans": "아니면 하나님의 말씀이 너희로부터 나왔느냐? 혹은 너희에게만 이르렀느냐(카테테센)?",
     "words": [
       {
         "g": "Ἢ"
@@ -1963,7 +1963,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:37",
-    "trans": "",
+    "trans": "만일 누가 자기가 선지자이거나 영적인 자라고 생각하거든, 내가 너희에게 쓰는 것들이 주의 계명인 줄을 알라(에피기노스케토)",
     "words": [
       {
         "g": "Εἴ"
@@ -2015,7 +2015,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:38",
-    "trans": "",
+    "trans": "그러나 만일 누가 알지 못하면, 그도 알려지지 않는다(아그노에이타이)",
     "words": [
       {
         "g": "εἰ"
@@ -2037,7 +2037,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:39",
-    "trans": "",
+    "trans": "그러므로 내 형제들아, 예언하기를 열심히 구하고, 방언으로 말하는 것을 막지(콜뤼에테) 말라",
     "words": [
       {
         "g": "Ὥστε,"
@@ -2080,7 +2080,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA14'] = [
   },
   {
     "ref": "고린도전서 14:40",
-    "trans": "",
+    "trans": "그러나 모든 것을 단정하게(유스케모노스) 질서를 따라(카타 탁신) 하라",
     "words": [
       {
         "g": "πάντα"

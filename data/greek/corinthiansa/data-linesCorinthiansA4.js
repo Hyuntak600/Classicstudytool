@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   {
     "ref": "고린도전서 4:1",
-    "trans": "",
+    "trans": "사람은 우리를 이와 같이 여기라. 곧 그리스도의 일꾼들(휘페레타이)이요 하나님의 비밀들의 관리인들(오이코노모이)로 (여기라)",
     "words": [
       {
         "g": "Οὕτως"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:2",
-    "trans": "",
+    "trans": "그런데 여기서 관리인들에게 요구되는 것은 신실한 자로 발견되는 것이다",
     "words": [
       {
         "g": "ὧδε"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:3",
-    "trans": "",
+    "trans": "그러나 내가 너희에게나 사람의 법정(안트로피네 헤메라)에게 판단을 받는(아나크리토) 것은 나에게 매우 작은 일이다. 아니, 나도 나 자신을 판단하지 않는다",
     "words": [
       {
         "g": "Ἐμοὶ"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:4",
-    "trans": "",
+    "trans": "이는 내가 나 자신에게서 아무것도 알지(쉬노이다) 못하나, 이것으로 내가 의롭다 하심을 받은 것은 아니요, 나를 판단하시는 이는 주시기 때문이다",
     "words": [
       {
         "g": "οὐδὲν"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:5",
-    "trans": "",
+    "trans": "그러므로 때(카이로스) 전에, 곧 주께서 오실 때까지 아무것도 판단하지 말라. 그는 어둠에 감추어진 것들을 비추시고 마음들의 뜻(불라이)을 드러내시리니, 그때에 각 사람에게 하나님으로부터 칭찬(에파이노스)이 있으리라",
     "words": [
       {
         "g": "Ὥστε"
@@ -297,7 +297,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:6",
-    "trans": "",
+    "trans": "그런데 형제들아, 내가 이것들을 너희를 위하여 나와 아볼로에게 적용하여 말하였으니(메테스케마티사), 이는 너희가 우리 안에서 \"기록된 것을 넘어가지 말라\" 하는 것을 배우게 하려는 것이요, 너희가 한 사람을 위하여 다른 사람을 거슬러 교만하지(퓌시우스테) 않게 하려는 것이다",
     "words": [
       {
         "g": "Ταῦτα"
@@ -391,7 +391,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:7",
-    "trans": "",
+    "trans": "이는 누가 너를 구별하느냐(디아크리네이)? 네가 받지 않은 것이 무엇이냐? 그런데 받았으면 어찌하여 받지 않은 것처럼 자랑하느냐?",
     "words": [
       {
         "g": "τίς"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:8",
-    "trans": "",
+    "trans": "너희가 이미 배부르고(케코레스메노이) 이미 부요하게 되었고, 우리 없이 왕 노릇 하였다. 그리고 너희가 정말로 왕 노릇 하였으면 좋겠다. 이는 우리도 너희와 함께 왕 노릇 하게 하려는 것이다",
     "words": [
       {
         "g": "ἤδη"
@@ -513,7 +513,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:9",
-    "trans": "",
+    "trans": "이는 내가 생각하기에 하나님께서 우리 사도들을 죽기로 정해진 자들(에피타나티오이)처럼 맨 끝에 두셨으니(아페덱센), 이는 우리가 세상과 천사들과 사람들에게 구경거리(테아트론)가 되었기 때문이다",
     "words": [
       {
         "g": "δοκῶ"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:10",
-    "trans": "",
+    "trans": "우리는 그리스도 때문에 어리석은 자들이나 너희는 그리스도 안에서 슬기로운 자들(프로니모이)이요, 우리는 약하나 너희는 강하고, 너희는 영광스러우나(엔독소이) 우리는 천하다(아티모이)",
     "words": [
       {
         "g": "Ἡμεῖς"
@@ -644,7 +644,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:11",
-    "trans": "",
+    "trans": "바로 이 시각까지 우리는 주리고 목마르고 헐벗고(귐니튜오멘) 주먹으로 맞고(콜라피조메타) 거처가 없고(아스타투멘)",
     "words": [
       {
         "g": "ἄχρι"
@@ -693,7 +693,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:12",
-    "trans": "",
+    "trans": "우리 손으로 일하며 수고한다. 욕을 먹으면(로이도루메노이) 축복하고, 박해를 받으면 참고(아네코메타)",
     "words": [
       {
         "g": "καὶ"
@@ -730,7 +730,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:13",
-    "trans": "",
+    "trans": "비방을 받으면(뒤스페무메노이) 권한다. 우리가 세상의 찌꺼기(페리카타르마타)같이 되었고, 지금까지 모든 것의 쓰레기(페립세마)가 되었다",
     "words": [
       {
         "g": "δυσφημούμενοι"
@@ -770,7 +770,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:14",
-    "trans": "",
+    "trans": "내가 이것들을 쓰는 것은 너희를 부끄럽게 하려는(엔트레폰) 것이 아니요, 오히려 나의 사랑하는 자녀들로서 훈계하려는(누테톤) 것이다",
     "words": [
       {
         "g": "Οὐκ"
@@ -810,7 +810,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:15",
-    "trans": "",
+    "trans": "이는 너희에게 그리스도 안에서 만 명의 스승(파이다고고이)이 있을지라도 아버지는 많지 않기 때문이다. 이는 그리스도 예수 안에서 복음을 통하여 내가 너희를 낳았기(에겐네사) 때문이다",
     "words": [
       {
         "g": "ἐὰν"
@@ -880,7 +880,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:16",
-    "trans": "",
+    "trans": "그러므로 내가 너희에게 권한다. 나를 본받는 자들(미메타이)이 되라",
     "words": [
       {
         "g": "παρακαλῶ"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:17",
-    "trans": "",
+    "trans": "이 때문에 내가 주 안에서 나의 사랑하고 신실한 자녀인 디모데를 너희에게 보냈으니, 그가 그리스도 예수 안에서의 나의 길들을 너희에게 생각나게 하리라. 내가 각처 모든 교회에서 가르치는 대로이다",
     "words": [
       {
         "g": "Διὰ"
@@ -1002,7 +1002,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:18",
-    "trans": "",
+    "trans": "그런데 내가 너희에게 가지 않을 것처럼 여겨 어떤 자들이 교만하여졌다(에퓌시오테산)",
     "words": [
       {
         "g": "Ὡς"
@@ -1036,7 +1036,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:19",
-    "trans": "",
+    "trans": "그러나 주께서 원하시면 내가 속히 너희에게 가서, 교만하여진 자들의 말이 아니라 능력을 알아보리라",
     "words": [
       {
         "g": "ἐλεύσομαι"
@@ -1100,7 +1100,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:20",
-    "trans": "",
+    "trans": "이는 하나님의 나라는 말에 있지 않고 능력에 있기 때문이다",
     "words": [
       {
         "g": "οὐ"
@@ -1140,7 +1140,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA4'] = [
   },
   {
     "ref": "고린도전서 4:21",
-    "trans": "",
+    "trans": "너희는 무엇을 원하느냐? 내가 매(랍도스)를 가지고 너희에게 가랴, 아니면 사랑과 온유(프라위테스)의 영으로 가랴?",
     "words": [
       {
         "g": "τί"

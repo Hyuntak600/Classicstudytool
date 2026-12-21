@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   {
     "ref": "빌립보서 2:1",
-    "trans": "",
+    "trans": "그러므로 그리스도 안에 무슨 권면(파라클레시스)이나, 사랑의 무슨 위로(파라뮈티온)나, 성령의 무슨 사귐이나, 무슨 긍휼(스플랑크나)과 자비(오이크티르모이)가 있거든",
     "words": [
       {
         "g": "Εἴ"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:2",
-    "trans": "",
+    "trans": "너희가 같은 생각을 품어 같은 사랑을 가지고, 마음을 함께하여(쉼프쉬코이) 한 가지를 생각함으로 나의 기쁨을 채우라",
     "words": [
       {
         "g": "πληρώσατέ"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:3",
-    "trans": "",
+    "trans": "무슨 일이든 이기적 야망(에리테이아)으로나 헛된 영광(케노독시아)으로 하지 말고, 오히려 겸손한 마음(타페이노프로쉬네)으로 서로 자기보다 남을 낫게(휘페레콘타스) 여기라",
     "words": [
       {
         "g": "μηδὲν"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:4",
-    "trans": "",
+    "trans": "각각 자기 일들만 돌보지(스코푼테스) 말고 각각 다른 사람들의 일들도 (돌보라)",
     "words": [
       {
         "g": "μὴ"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:5",
-    "trans": "",
+    "trans": "너희 안에 이 생각을 품으라. 이것은 그리스도 예수 안에도 있는 것이니",
     "words": [
       {
         "g": "Τοῦτο"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:6",
-    "trans": "",
+    "trans": "그는 하나님의 형체(모르페) 안에 계셨으나 하나님과 동등함(이사 테오)을 붙잡을 것(하르파그모스)으로 여기지 않으시고",
     "words": [
       {
         "g": "Ὃς"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:7",
-    "trans": "",
+    "trans": "오히려 자기를 비우셔서(에케노센) 종의 형체를 취하시고 사람들과 같은 모양(호모이오마)으로 나셨다. 그리고 모습(스케마)으로 사람으로 나타나셔서",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:8",
-    "trans": "",
+    "trans": "자기를 낮추시고(에타페이노센) 죽음에 이르기까지, 곧 십자가의 죽음에 이르기까지 순종하는 자(휘페코오스)가 되셨다",
     "words": [
       {
         "g": "ἐταπείνωσεν"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:9",
-    "trans": "",
+    "trans": "그러므로 하나님께서 그를 지극히 높이시고(휘페륍소센) 모든 이름 위에 뛰어난 이름을 그에게 주셨으니(에카리사토)",
     "words": [
       {
         "g": "Διὸ"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:10",
-    "trans": "",
+    "trans": "이는 하늘에 있는 자들과 땅에 있는 자들과 땅 아래에 있는 자들(카타크토니오이)의 모든 무릎을 예수의 이름 안에서 꿇게 하시고",
     "words": [
       {
         "g": "ἵνα"
@@ -467,7 +467,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:11",
-    "trans": "",
+    "trans": "모든 혀가 \"예수 그리스도는 주(퀴리오스)시다\" 하고 고백하여(엑소몰로게세타이) 하나님 아버지께 영광을 돌리게 하려는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -510,7 +510,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:12",
-    "trans": "",
+    "trans": "그러므로 나의 사랑하는 자들아, 너희가 항상 순종한 것같이, 내가 함께 있을 때뿐 아니라 내가 떠나 있는 지금 훨씬 더 두려움과 떨림으로 너희의 구원을 이루라(카테르가제스테)",
     "words": [
       {
         "g": "Ὥστε,"
@@ -604,7 +604,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:13",
-    "trans": "",
+    "trans": "이는 너희 안에서 역사하셔서 기뻐하심을 위하여 원하게도 하시고 행하게도(에네르게인) 하시는 이는 하나님이시기 때문이다",
     "words": [
       {
         "g": "Θεὸς"
@@ -659,7 +659,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:14",
-    "trans": "",
+    "trans": "모든 일을 원망(공귀스모이)과 시비(디알로기스모이) 없이 하라",
     "words": [
       {
         "g": "Πάντα"
@@ -684,7 +684,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:15",
-    "trans": "",
+    "trans": "이는 너희가 흠이 없고(아멤프토이) 순전하여(아케라이오이), 굽고(스콜리아) 비뚤어진(디에스트람메네) 세대 가운데서 흠 없는 하나님의 자녀들이 되게 하려는 것이니, 너희가 그들 가운데서 세상의 빛들(포스테레스)처럼 빛나며",
     "words": [
       {
         "g": "ἵνα"
@@ -751,7 +751,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:16",
-    "trans": "",
+    "trans": "생명의 말씀을 굳게 붙들어(에페콘테스), 그리스도의 날에 내가 헛되이 달리지 않고 헛되이 수고하지 않았음을 자랑하게 하려는 것이다",
     "words": [
       {
         "g": "λόγον"
@@ -812,7 +812,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:17",
-    "trans": "",
+    "trans": "그러나 내가 너희 믿음의 제물(튀시아)과 섬김(레이투르기아) 위에 전제로 부어질지라도(스펜도마이), 나는 기뻐하고 너희 모두와 함께 기뻐한다",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -870,7 +870,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:18",
-    "trans": "",
+    "trans": "이와 같이 너희도 기뻐하고 나와 함께 기뻐하라",
     "words": [
       {
         "g": "τὸ"
@@ -904,7 +904,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:19",
-    "trans": "",
+    "trans": "그런데 내가 주 예수 안에서 디모데를 속히 너희에게 보내기를 바라니, 이는 나도 너희의 사정을 알고 안심하게(유프쉬코) 하려는 것이다",
     "words": [
       {
         "g": "Ἐλπίζω"
@@ -959,7 +959,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:20",
-    "trans": "",
+    "trans": "이는 너희의 사정을 진실하게(그네시오스) 염려할 자로서 나와 같은 마음을 품은 자(이소프쉬코스)가 나에게 아무도 없기 때문이다",
     "words": [
       {
         "g": "οὐδένα"
@@ -996,7 +996,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:21",
-    "trans": "",
+    "trans": "이는 그들이 다 자기의 것을 구하고 예수 그리스도의 것을 구하지 않기 때문이다",
     "words": [
       {
         "g": "οἱ"
@@ -1033,7 +1033,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:22",
-    "trans": "",
+    "trans": "그러나 너희는 그의 연단된 인격(도키메)을 아나니, 자식이 아버지에게 하듯 그가 나와 함께 복음을 위하여 섬겼다",
     "words": [
       {
         "g": "τὴν"
@@ -1085,7 +1085,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:23",
-    "trans": "",
+    "trans": "그러므로 내가 나의 일이 어떻게 될지 알게(아피도) 되는 대로 즉시 그를 보내기를 바란다",
     "words": [
       {
         "g": "Τοῦτον"
@@ -1128,7 +1128,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:24",
-    "trans": "",
+    "trans": "그리고 나도 속히 가게 될 것을 주 안에서 확신한다",
     "words": [
       {
         "g": "πέποιθα"
@@ -1162,7 +1162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:25",
-    "trans": "",
+    "trans": "그런데 나는 에바브로디도(에파프로디토스)를 너희에게 보내는 것이 필요하다고 생각하였으니, 그는 나의 형제요 동역자요 함께 군사 된 자(쉬스트라티오테스)요, 너희의 사자(아포스톨로스)요 나의 쓸 것을 돕는 자(레이투르고스)이다",
     "words": [
       {
         "g": "Ἀναγκαῖον"
@@ -1235,7 +1235,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:26",
-    "trans": "",
+    "trans": "이는 그가 너희 모두를 사모하고, 그가 병들었다는 것을 너희가 들었으므로 몹시 괴로워하였기(아데모논) 때문이다",
     "words": [
       {
         "g": "ἐπειδὴ"
@@ -1275,7 +1275,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:27",
-    "trans": "",
+    "trans": "참으로 그가 병들어 죽게 되었으나(파라플레시온 타나토) 하나님께서 그를 긍휼히 여기셨고, 그만 아니라 나도 (긍휼히 여기셔서) 내가 근심 위에 근심을 얻지 않게 하셨다",
     "words": [
       {
         "g": "καὶ"
@@ -1351,7 +1351,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:28",
-    "trans": "",
+    "trans": "그러므로 내가 더욱 서둘러(스푸다이오테로스) 그를 보냈으니, 이는 너희가 그를 다시 보고 기뻐하게 하고 나도 근심을 덜게(알뤼포테로스) 하려는 것이다",
     "words": [
       {
         "g": "Σπουδαιοτέρως"
@@ -1394,7 +1394,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:29",
-    "trans": "",
+    "trans": "그러므로 주 안에서 모든 기쁨으로 그를 영접하고, 이런 자들을 존귀히 여기라(엔티무스 에케테)",
     "words": [
       {
         "g": "προσδέχεσθε"
@@ -1440,7 +1440,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians2'] = [
   },
   {
     "ref": "빌립보서 2:30",
-    "trans": "",
+    "trans": "이는 그가 그리스도의 일 때문에 죽기까지 이르렀으니(엥기센), 나를 섬기는 일에 너희가 부족한 것을 채우려고 자기 목숨을 아끼지 않았기(파라볼류사메노스) 때문이다",
     "words": [
       {
         "g": "ὅτι"

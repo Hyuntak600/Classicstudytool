@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   {
     "ref": "요한삼서 1:1",
-    "trans": "",
+    "trans": "장로는 사랑하는 가이오에게 (편지한다). 나는 그를 진리 안에서 사랑한다",
     "words": [
       {
         "g": "Ὁ"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:2",
-    "trans": "",
+    "trans": "사랑하는 자여, 네 혼이 잘되는(유오두타이) 것같이 네가 범사에 잘되고(유오두스따이) 건강하기를(휘기아이네인) 내가 기도한다(유코마이)",
     "words": [
       {
         "g": "Ἀγαπητέ,"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:3",
-    "trans": "",
+    "trans": "이는 형제들이 와서 너의 진리에 대하여, 곧 네가 진리 안에서 행하는 것에 대하여 증언하여 내가 크게 기뻐하였기 때문이다",
     "words": [
       {
         "g": "ἐχάρην"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:4",
-    "trans": "",
+    "trans": "나의 자녀들이 진리 안에서 행한다는 것을 듣는 것보다 더 큰 기쁨이 나에게 없다",
     "words": [
       {
         "g": "μειζοτέραν"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:5",
-    "trans": "",
+    "trans": "사랑하는 자여, 네가 형제들에게, 그것도 나그네들(크세노이)에게 행하는 일은 무엇이든지 신실한 일이다",
     "words": [
       {
         "g": "Ἀγαπητέ,"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:6",
-    "trans": "",
+    "trans": "그들이 교회 앞에서 너의 사랑에 대하여 증언하였다. 네가 하나님께 합당하게(악시오스) 그들을 보내 주면(프로펨프사스) 잘하는 것이다",
     "words": [
       {
         "g": "οἳ"
@@ -277,7 +277,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:7",
-    "trans": "",
+    "trans": "이는 그들이 그 이름을 위하여 나가서 이방인들(에뜨니코이)에게서 아무것도 받지 않았기 때문이다",
     "words": [
       {
         "g": "ὑπὲρ"
@@ -314,7 +314,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:8",
-    "trans": "",
+    "trans": "그러므로 우리가 이런 자들을 영접해야(휘폴람바네인) 하니, 이는 우리가 진리를 위하여 함께 일하는 자들(쉬네르고이)이 되게 하려는 것이다",
     "words": [
       {
         "g": "ἡμεῖς"
@@ -354,7 +354,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:9",
-    "trans": "",
+    "trans": "내가 교회에 무엇을 썼으나, 그들 가운데 으뜸 되기를 좋아하는(필로프로튜온) 디오드레베가 우리를 받아들이지(에피데케타이) 않는다",
     "words": [
       {
         "g": "Ἔγραψά"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:10",
-    "trans": "",
+    "trans": "그러므로 내가 가면 그가 행하는 일들을 기억나게 하리니(휘폼네소), 그가 악한 말들로 우리를 헐뜯고(플뤼아론) 이것으로 만족하지 않아 자기도 형제들을 받아들이지 않고, 받아들이려는 자들을 막고(콜뤼에이) 교회에서 내쫓는다",
     "words": [
       {
         "g": "διὰ"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:11",
-    "trans": "",
+    "trans": "사랑하는 자여, 악한 것을 본받지(미무) 말고 선한 것을 (본받으라). 선을 행하는 자는 하나님에게서 났고, 악을 행하는 자는 하나님을 보지 못하였다",
     "words": [
       {
         "g": "Ἀγαπητέ,"
@@ -570,7 +570,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:12",
-    "trans": "",
+    "trans": "데메드리오는 모든 사람에게, 그리고 진리 자체에게도 증언을 받았다. 그리고 우리도 증언하니, 너는 우리의 증언이 참된 줄을 안다",
     "words": [
       {
         "g": "Δημητρίῳ"
@@ -640,7 +640,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:13",
-    "trans": "",
+    "trans": "내가 너에게 쓸 것이 많았으나 먹과 붓(칼라모스)으로 너에게 쓰기를 원하지 않는다",
     "words": [
       {
         "g": "Πολλὰ"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:14",
-    "trans": "",
+    "trans": "그러나 내가 곧 너를 보기를 바라니, 우리가 입과 입을 마주하여 말하리라",
     "words": [
       {
         "g": "ἐλπίζω"
@@ -723,7 +723,7 @@ window.__RAW_CHAPTER_DATA['data-linesJohnC1'] = [
   },
   {
     "ref": "요한삼서 1:15",
-    "trans": "",
+    "trans": "평화가 너에게 있기를. 친구들(필로이)이 너에게 문안한다. 친구들에게 각각 이름을 불러(카트 오노마) 문안하라",
     "words": [
       {
         "g": "Εἰρήνη"
