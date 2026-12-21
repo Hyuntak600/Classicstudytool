@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   {
     "ref": "역대상 7:1",
-    "trans": "",
+    "trans": "그리고 잇사갈의 아들들은 돌라와 부아, 야숩과 시므론, 넷이었다",
     "words": [
       {
         "g": "וְלִבְנֵי"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:2",
-    "trans": "",
+    "trans": "그리고 돌라의 아들들은 웃시와 르바야와 여리엘과 야매와 입삼과 스므엘이었으니, 그들의 조상들의 집, 돌라의 우두머리들이었고 그들의 세대의 용사들이었다. 그들의 수가 다윗의 날들에 이만 이천육백이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -101,7 +101,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:3",
-    "trans": "",
+    "trans": "그리고 웃시의 아들들은 이스라히야였다. 그리고 이스라히야의 아들들은 미가엘과 오바댜와 요엘과 잇시야, 다섯이었으니 그들 모두가 우두머리들이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:4",
-    "trans": "",
+    "trans": "그리고 그들과 함께 그들의 세대대로 그들의 조상들의 집에 따라 전쟁의 군대의 무리들(게두데 체바 밀하마)이 삼만 육천이었으니, 그들이 아내들과 아들들을 많게 하였기 때문이다",
     "words": [
       {
         "g": "וַעֲלֵיהֶם"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:5",
-    "trans": "",
+    "trans": "그리고 잇사갈의 모든 족속들 중에서 그들의 형제들, 용사들이 팔만 칠천이었으니, 모두가 족보에 기록되었다",
     "words": [
       {
         "g": "וַאֲחֵיהֶם"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:6",
-    "trans": "",
+    "trans": "베냐민은 벨라와 베겔과 여디아엘, 셋이었다",
     "words": [
       {
         "g": "בִּנְיָמִן"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:7",
-    "trans": "",
+    "trans": "그리고 벨라의 아들들은 에스본과 우시와 웃시엘과 여리못과 이리, 다섯이었으니, 조상들의 집의 우두머리들, 용사들이었다. 그리고 그들의 족보가 이만 이천삼십사였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -316,7 +316,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:8",
-    "trans": "",
+    "trans": "그리고 베겔의 아들들은 스미라와 요아스와 엘리에셀과 엘료에내와 오므리와 여레못과 아비야와 아나돗과 알레멧이었다. 이 모두가 베겔의 아들들이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:9",
-    "trans": "",
+    "trans": "그리고 그들의 세대대로 그들의 족보, 그들의 조상들의 집의 우두머리들, 용사들이 이만 이백이었다",
     "words": [
       {
         "g": "וְהִתְיַחְשָׂם"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:10",
-    "trans": "",
+    "trans": "그리고 여디아엘의 아들들은 빌한이었다. 그리고 빌한의 아들들은 여우스와 베냐민과 에훗과 그나아나와 세단과 다시스와 아히사할이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:11",
-    "trans": "",
+    "trans": "이 모두가 여디아엘의 아들들, 조상들의 우두머리들에 따라, 용사들이 만 칠천이백이었고, 군대에 나가 전쟁하는 자들이었다",
     "words": [
       {
         "g": "כָּל־אֵלֶּה"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:12",
-    "trans": "",
+    "trans": "그리고 이르의 아들들은 숩빔과 훕빔이었다. 아헬의 아들들은 후심이었다",
     "words": [
       {
         "g": "וְשֻׁפִּם"
@@ -516,7 +516,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:13",
-    "trans": "",
+    "trans": "납달리의 아들들은 야시엘과 구니와 예셀과 살룸이었으니, 빌하의 아들들이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -547,7 +547,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:14",
-    "trans": "",
+    "trans": "므낫세의 아들들은 아스리엘이니 그의 아람 여자 첩이 낳았다. 그녀가 길르앗의 아버지 마길을 낳았다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -587,7 +587,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:15",
-    "trans": "",
+    "trans": "그리고 마길이 훕빔과 숩빔을 위하여 아내를 취하였다. 그리고 그의 누이의 이름은 마아가였다. 그리고 둘째의 이름은 슬로브핫이었다. 그리고 슬로브핫에게는 딸들만 있었다",
     "words": [
       {
         "g": "וּמָכִיר"
@@ -636,7 +636,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:16",
-    "trans": "",
+    "trans": "그리고 마길의 아내 마아가가 아들을 낳아 그의 이름을 베레스라 불렀다. 그리고 그의 형제의 이름은 세레스였다. 그리고 그의 아들들은 울람과 라겜이었다",
     "words": [
       {
         "g": "וַתֵּלֶד"
@@ -682,7 +682,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:17",
-    "trans": "",
+    "trans": "그리고 울람의 아들들은 브단이었다. 이들이 므낫세의 아들 마길의 아들 길르앗의 아들들이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -713,7 +713,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:18",
-    "trans": "",
+    "trans": "그리고 그의 누이 함몰레게드가 이스훗과 아비에셀과 말라를 낳았다",
     "words": [
       {
         "g": "וַאֲחֹתוֹ"
@@ -738,7 +738,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:19",
-    "trans": "",
+    "trans": "그리고 스미다의 아들들은 아히안과 세겜과 릭히와 아니암이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -766,7 +766,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:20",
-    "trans": "",
+    "trans": "그리고 에브라임의 아들들은 수델라, 그의 아들 베렛, 그의 아들 다핫, 그의 아들 엘르아다, 그의 아들 다핫,",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -806,7 +806,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:21",
-    "trans": "",
+    "trans": "그의 아들 사밧, 그의 아들 수델라와 에셀과 엘르앗이었다. 그리고 그 땅에서 태어난 가드의 사람들이 그들을 죽였다, 그들이 그들의 가축을 취하러 내려갔기 때문이다",
     "words": [
       {
         "g": "וְזָבָד"
@@ -855,7 +855,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:22",
-    "trans": "",
+    "trans": "그리고 그들의 아버지 에브라임이 많은 날들 동안 애도하였다. 그리고 그의 형제들이 그를 위로하러 왔다",
     "words": [
       {
         "g": "וַיִּתְאַבֵּל"
@@ -886,7 +886,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:23",
-    "trans": "",
+    "trans": "그리고 그가 그의 아내에게 들어갔다. 그리고 그녀가 임신하여 아들을 낳았다. 그리고 그가 그의 이름을 브리아라 불렀으니, 그의 집에 재앙(라아)이 있었기 때문이다",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -929,7 +929,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:24",
-    "trans": "",
+    "trans": "그리고 그의 딸은 세에라였으니, 그녀가 아래 벧호론과 위 (벧호론)과 우센세에라를 지었다",
     "words": [
       {
         "g": "וּבִתּוֹ"
@@ -963,7 +963,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:25",
-    "trans": "",
+    "trans": "그리고 그의 아들 레바와 레셉과 그의 아들 델라와 그의 아들 다한과",
     "words": [
       {
         "g": "וְרֶפַח"
@@ -991,7 +991,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:26",
-    "trans": "",
+    "trans": "그의 아들 라단, 그의 아들 암미훗, 그의 아들 엘리사마,",
     "words": [
       {
         "g": "לַעְדָּן"
@@ -1016,7 +1016,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:27",
-    "trans": "",
+    "trans": "그의 아들 눈, 그의 아들 여호수아였다",
     "words": [
       {
         "g": "נוֹן"
@@ -1035,7 +1035,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:28",
-    "trans": "",
+    "trans": "그리고 그들의 소유와 그들의 거주지들은 벧엘과 그것의 딸들, 그리고 동쪽으로 나아란, 그리고 서쪽으로 게셀과 그것의 딸들, 그리고 세겜과 그것의 딸들, 가사와 그것의 딸들까지였다",
     "words": [
       {
         "g": "וַאֲחֻזָּתָם"
@@ -1081,7 +1081,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:29",
-    "trans": "",
+    "trans": "그리고 므낫세의 자손들의 손 곁에 벧스안과 그것의 딸들, 다아낙과 그것의 딸들, 므깃도와 그것의 딸들, 돌과 그것의 딸들이 있었다. 이것들에 이스라엘의 아들 요셉의 자손들이 거주하였다",
     "words": [
       {
         "g": "וְעַל־יְדֵי"
@@ -1133,7 +1133,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:30",
-    "trans": "",
+    "trans": "아셀의 아들들은 임나와 이스와와 이스위와 브리아였고, 그들의 누이는 세라였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1164,7 +1164,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:31",
-    "trans": "",
+    "trans": "그리고 브리아의 아들들은 헤벨과 말기엘이었으니, 그는 비르사잇의 아버지였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1192,7 +1192,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:32",
-    "trans": "",
+    "trans": "그리고 헤벨이 야블렛과 소멜과 호담과 그들의 누이 수아를 낳았다",
     "words": [
       {
         "g": "וְחֶבֶר"
@@ -1223,7 +1223,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:33",
-    "trans": "",
+    "trans": "그리고 야블렛의 아들들은 바삭과 빔할과 아스왓이었다. 이들이 야블렛의 아들들이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1254,7 +1254,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:34",
-    "trans": "",
+    "trans": "그리고 세멜의 아들들은 아히와 로가와 호바와 아람이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1279,7 +1279,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:35",
-    "trans": "",
+    "trans": "그리고 그의 형제 헬렘의 아들들은 소바와 임나와 셀레스와 아말이었다",
     "words": [
       {
         "g": "וּבֶן־הֵלֶם"
@@ -1304,7 +1304,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:36",
-    "trans": "",
+    "trans": "소바의 아들들은 수아와 하르네벨과 수알과 베리와 이므라와",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1332,7 +1332,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:37",
-    "trans": "",
+    "trans": "베셀과 홋과 삼마와 실사와 이드란과 브에라였다",
     "words": [
       {
         "g": "בֶּצֶר"
@@ -1357,7 +1357,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:38",
-    "trans": "",
+    "trans": "그리고 예델의 아들들은 여분네와 비스바와 아라였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1379,7 +1379,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:39",
-    "trans": "",
+    "trans": "그리고 울라의 아들들은 아라와 한니엘과 리시아였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1401,7 +1401,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA7'] = [
   },
   {
     "ref": "역대상 7:40",
-    "trans": "",
+    "trans": "이 모두가 아셀의 아들들, 조상들의 집의 우두머리들, 택한 자들(베루림), 용사들, 통치자들의 우두머리들이었다. 그리고 군대에서 전쟁을 위한 그들의 족보, 그들의 수는 사람 이만 육천이었다",
     "words": [
       {
         "g": "כָּל־אֵלֶּה"
