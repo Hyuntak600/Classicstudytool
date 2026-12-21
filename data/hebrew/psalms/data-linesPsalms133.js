@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms133'] = [
   {
     "ref": "시편 133:1",
-    "trans": "",
+    "trans": "올라감의 노래, 다윗의 것. 보라, 형제들이 또한 함께 거하는 것이 얼마나 좋고 얼마나 아름다운지(나임)!",
     "words": [
       {
         "g": "שִׁיר"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms133'] = [
   },
   {
     "ref": "시편 133:2",
-    "trans": "",
+    "trans": "머리 위의 좋은 기름 같으니, 수염 위로, 아론의 수염 위로 흘러내려, 그의 옷깃(피 밋도타우) 위로 흘러내리는 것이다.",
     "words": [
       {
         "g": "כַּשֶּׁמֶן"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms133'] = [
   },
   {
     "ref": "시편 133:3",
-    "trans": "",
+    "trans": "헤르몬의 이슬 같으니, 시온의 산들 위에 흘러내리는 것이다. 거기서 여호와께서 복을, 영원까지 생명을 명령하셨기 때문이다.",
     "words": [
       {
         "g": "כְּטַל־חֶרְמוֹן"

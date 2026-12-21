@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   {
     "ref": "시편 136:1",
-    "trans": "",
+    "trans": "여호와께 감사하라, 그가 좋으시니, 그의 인애(헤세드)가 영원하기 때문이다.",
     "words": [
       {
         "g": "הוֹדוּ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:2",
-    "trans": "",
+    "trans": "신들의 하나님께 감사하라, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "הוֹדוּ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:3",
-    "trans": "",
+    "trans": "주들의 주(아도네 하아도님)께 감사하라, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "הוֹדוּ"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:4",
-    "trans": "",
+    "trans": "홀로 큰 놀라운 일들을 행하시는 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "לְעֹשֵׂה"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:5",
-    "trans": "",
+    "trans": "명철(테부나)로 하늘을 만드신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "לְעֹשֵׂה"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:6",
-    "trans": "",
+    "trans": "물 위에 땅을 펴신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "לְרֹקַע"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:7",
-    "trans": "",
+    "trans": "큰 빛들(오림)을 만드신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "לְעֹשֵׂה"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:8",
-    "trans": "",
+    "trans": "낮의 다스림(멤샬레트)을 위하여 해를, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "אֶת־הַשֶּׁמֶשׁ"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:9",
-    "trans": "",
+    "trans": "밤의 다스림을 위하여 달과 별들을, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "אֶת־הַיָּרֵחַ"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:10",
-    "trans": "",
+    "trans": "이집트를 그들의 맏아들들로 치신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "לְמַכֵּה"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:11",
-    "trans": "",
+    "trans": "그리고 그들 가운데서 이스라엘을 이끌어 내신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "וַיּוֹצֵא"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:12",
-    "trans": "",
+    "trans": "강한 손과 펴신 팔로, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "בְּיָד"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:13",
-    "trans": "",
+    "trans": "홍해(얌 수프)를 쪼개어 나누신 이(고제르)에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "לְגֹזֵר"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:14",
-    "trans": "",
+    "trans": "그리고 그것 가운데로 이스라엘을 지나가게 하신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "וְהֶעֱבִיר"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:15",
-    "trans": "",
+    "trans": "그리고 파라오와 그의 군대를 홍해에 털어 버리신(니에르) 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "וְנִעֵר"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:16",
-    "trans": "",
+    "trans": "광야에서 그의 백성을 인도하신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "לְמוֹלִיךְ"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:17",
-    "trans": "",
+    "trans": "큰 왕들을 치신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "לְמַכֵּה"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:18",
-    "trans": "",
+    "trans": "그리고 위엄 있는 왕들(멜라킴 앗디림)을 죽이신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "וַיַּהֲרֹג"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:19",
-    "trans": "",
+    "trans": "아모리 사람의 왕 시혼을, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "לְסִיחוֹן"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:20",
-    "trans": "",
+    "trans": "그리고 바산의 왕 옥을, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "וּלְעוֹג"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:21",
-    "trans": "",
+    "trans": "그리고 그들의 땅을 상속으로 주신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "וְנָתַן"
@@ -540,7 +540,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:22",
-    "trans": "",
+    "trans": "그의 종 이스라엘에게 상속으로, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "נַחֲלָה"
@@ -565,7 +565,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:23",
-    "trans": "",
+    "trans": "우리의 낮아짐(베쉬플레누) 가운데 우리를 기억하신 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "שֶׁבְּשִׁפְלֵנוּ"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:24",
-    "trans": "",
+    "trans": "그리고 우리를 우리의 대적들에게서 끊어 내신(와이프르케누) 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "וַיִּפְרְקֵנוּ"
@@ -612,7 +612,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:25",
-    "trans": "",
+    "trans": "모든 육체에게 빵을 주시는 이에게, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "נֹתֵן"
@@ -637,7 +637,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms136'] = [
   },
   {
     "ref": "시편 136:26",
-    "trans": "",
+    "trans": "하늘의 하나님(엘 하샤마임)께 감사하라, 그의 인애가 영원하기 때문이다.",
     "words": [
       {
         "g": "הוֹדוּ"

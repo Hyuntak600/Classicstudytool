@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   {
     "ref": "시편 132:1",
-    "trans": "",
+    "trans": "올라감의 노래. 기억하소서, 여호와여, 다윗을, 그의 모든 괴로움(우노토)을,",
     "words": [
       {
         "g": "שִׁיר"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:2",
-    "trans": "",
+    "trans": "그가 여호와께 맹세하고, 야곱의 힘센 이(아비르 야아코브)께 서원한 것을.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:3",
-    "trans": "",
+    "trans": "\"내가 나의 집의 장막에 들어가지 않고, 나의 침상의 잠자리 위에 오르지 않으리라.",
     "words": [
       {
         "g": "אִם־אָבֹא"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:4",
-    "trans": "",
+    "trans": "내가 나의 눈에 잠을, 나의 눈꺼풀에 졸음을 주지 않으리라,",
     "words": [
       {
         "g": "אִם־אֶתֵּן"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:5",
-    "trans": "",
+    "trans": "내가 여호와를 위한 곳, 야곱의 힘센 이를 위한 거처들을 찾을 때까지.\"",
     "words": [
       {
         "g": "עַד־אֶמְצָא"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:6",
-    "trans": "",
+    "trans": "보라, 우리가 에브라다에서 그것에 대하여 들었고, 숲의 들(세데 야아르)에서 그것을 찾았다.",
     "words": [
       {
         "g": "הִנֵּה־שְׁמַעֲנוּהָ"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:7",
-    "trans": "",
+    "trans": "우리가 그의 거처들로 들어가, 그의 발판(하돔 라글라우)에 엎드리자.",
     "words": [
       {
         "g": "נָבוֹאָה"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:8",
-    "trans": "",
+    "trans": "일어나소서, 여호와여, 당신의 쉼(메누하테카)으로, 당신과 당신의 힘의 궤(아론 웃제카)가.",
     "words": [
       {
         "g": "קוּמָה"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:9",
-    "trans": "",
+    "trans": "당신의 제사장들이 의를 입고, 당신의 경건한 자들(하시데카)이 환호하게 하소서.",
     "words": [
       {
         "g": "כֹּהֲנֶיךָ"
@@ -210,7 +210,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:10",
-    "trans": "",
+    "trans": "당신의 종 다윗 때문에 당신의 기름 부음 받은 자의 얼굴을 물리치지 마소서.",
     "words": [
       {
         "g": "בַּעֲבוּר"
@@ -235,7 +235,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:11",
-    "trans": "",
+    "trans": "여호와께서 다윗에게 진실로 맹세하셨으니, 그것에서 돌이키지 않으시리라. \"너의 배의 열매에서 내가 너의 보좌에 두리라.",
     "words": [
       {
         "g": "נִשְׁבַּע־יְהוָה"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:12",
-    "trans": "",
+    "trans": "만일 너의 아들들이 나의 언약과 내가 그들에게 가르칠 이 나의 증거(에도티)를 지키면, 그들의 아들들도 영원히 너의 보좌에 앉으리라.\"",
     "words": [
       {
         "g": "אִם־יִשְׁמְרוּ"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:13",
-    "trans": "",
+    "trans": "여호와께서 시온을 택하셨고, 그것을 그의 거처로 원하셨기(이왐) 때문이다.",
     "words": [
       {
         "g": "כִּי־בָחַר"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:14",
-    "trans": "",
+    "trans": "\"이것이 영원히 나의 쉼이니, 내가 여기에 거하리라, 내가 그것을 원하였기 때문이다.",
     "words": [
       {
         "g": "זֹאת־מְנוּחָתִי"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:15",
-    "trans": "",
+    "trans": "그것의 양식(체다)을 내가 축복하고 축복하며, 그것의 궁핍한 자들을 빵으로 배불리리라.",
     "words": [
       {
         "g": "צֵידָהּ"
@@ -378,7 +378,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:16",
-    "trans": "",
+    "trans": "그리고 그것의 제사장들에게 내가 구원을 입히리니, 그것의 경건한 자들이 환호하고 환호하리라.",
     "words": [
       {
         "g": "וְכֹהֲנֶיהָ"
@@ -403,7 +403,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:17",
-    "trans": "",
+    "trans": "거기서 내가 다윗에게 뿔이 돋게 하리니, 내가 나의 기름 부음 받은 자를 위하여 등불을 준비하였다.",
     "words": [
       {
         "g": "שָׁם"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms132'] = [
   },
   {
     "ref": "시편 132:18",
-    "trans": "",
+    "trans": "그의 원수들에게 내가 수치를 입히리니, 그러나 그 위에 그의 관(니즈로)이 빛나리라.\"",
     "words": [
       {
         "g": "אוֹיְבָיו"
