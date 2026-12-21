@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   {
     "ref": "고린도후서 2:1",
-    "trans": "",
+    "trans": "이는 내가 다시 근심(뤼페) 가운데 너희에게 가지 않기로 나 스스로 결정하였기(에크리나) 때문이다",
     "words": [
       {
         "g": "Ἔκρινα"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:2",
-    "trans": "",
+    "trans": "이는 만일 내가 너희를 근심하게 한다면, 나에게 근심을 받은 자 외에 누가 나를 기쁘게 하겠느냐(유프라이논)?",
     "words": [
       {
         "g": "εἰ"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:3",
-    "trans": "",
+    "trans": "그리고 내가 바로 이것을 썼으니, 이는 내가 갈 때에 나를 기쁘게 해야 할 자들로부터 근심을 얻지 않으려는 것이요, 나의 기쁨이 너희 모두의 기쁨인 줄을 너희 모두에 대하여 확신하기(페포이토스) 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:4",
-    "trans": "",
+    "trans": "이는 내가 많은 환난과 마음의 괴로움(쉬노케)으로 많은 눈물을 흘리며 너희에게 썼기 때문이니, 이는 너희를 근심하게 하려는 것이 아니요, 오히려 내가 너희를 향하여 넘치도록 가지고 있는 사랑을 너희가 알게 하려는 것이다",
     "words": [
       {
         "g": "ἐκ"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:5",
-    "trans": "",
+    "trans": "그런데 만일 누가 근심하게 하였다면, 나를 근심하게 한 것이 아니요 어느 정도(아포 메루스) 너희 모두를 (근심하게 한 것이니), 이는 내가 너무 무겁게 하지(에피바로) 않으려는 것이다",
     "words": [
       {
         "g": "Εἰ"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:6",
-    "trans": "",
+    "trans": "이런 사람에게는 많은 사람에게서 받은 이 벌(에피티미아)이 충분하다(히카논)",
     "words": [
       {
         "g": "ἱκανὸν"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:7",
-    "trans": "",
+    "trans": "그러므로 너희는 오히려 그를 용서하고(카리사스타이) 위로하라. 이는 이런 사람이 지나친 근심에 삼켜지지(카타포테) 않게 하려는 것이다",
     "words": [
       {
         "g": "ὥστε"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:8",
-    "trans": "",
+    "trans": "그러므로 내가 너희에게 권한다. 그를 향한 사랑을 확증하라(퀴로사이)",
     "words": [
       {
         "g": "διὸ"
@@ -435,7 +435,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:9",
-    "trans": "",
+    "trans": "이는 내가 이것을 위하여서도 썼기 때문이니, 이는 너희가 모든 일에 순종하는(휘페코오이) 자들인지 너희의 연단된 인격(도키메)을 알려는 것이다",
     "words": [
       {
         "g": "Εἰς"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:10",
-    "trans": "",
+    "trans": "그런데 너희가 무엇이든지 누구를 용서하면 나도 (용서한다). 이는 내가 용서한 것이 있다면, 그것은 너희를 위하여 그리스도 앞에서(엔 프로소포 크리스투) 용서한 것이기 때문이다",
     "words": [
       {
         "g": "ᾧ"
@@ -548,7 +548,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:11",
-    "trans": "",
+    "trans": "이는 우리가 사탄에게 이용당하지(플레오넥테토멘) 않게 하려는 것이니, 이는 우리가 그의 계략들(노에마타)을 알지 못하는 것이 아니기 때문이다",
     "words": [
       {
         "g": "ἵνα"
@@ -591,7 +591,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:12",
-    "trans": "",
+    "trans": "그런데 내가 그리스도의 복음을 위하여 드로아(트로아스)에 갔을 때에 주 안에서 나에게 문이 열렸으나",
     "words": [
       {
         "g": "Ἐλθὼν"
@@ -646,7 +646,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:13",
-    "trans": "",
+    "trans": "내가 내 형제 디도(티토스)를 만나지 못하여 내 영에 편안함(아네시스)을 얻지 못하였다. 그래서 그들과 작별하고(아포탁사메노스) 마케도니아로 떠나갔다",
     "words": [
       {
         "g": "οὐκ"
@@ -713,7 +713,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:14",
-    "trans": "",
+    "trans": "그러나 항상 그리스도 안에서 우리를 개선 행렬로 이끄시고(트리암뷰온티) 우리를 통하여 각처에서 그를 아는 지식의 냄새(오스메)를 드러내시는 하나님께 감사한다",
     "words": [
       {
         "g": "Τῷ"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:15",
-    "trans": "",
+    "trans": "이는 우리가 구원받는 자들 가운데서와 멸망하는 자들 가운데서 하나님께 드려지는 그리스도의 향기(유오디아)이기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -835,7 +835,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:16",
-    "trans": "",
+    "trans": "이 사람들에게는 죽음으로부터 죽음에 이르는 냄새요, 저 사람들에게는 생명으로부터 생명에 이르는 냄새이다. 그러면 누가 이 일들을 감당하겠느냐(히카노스)?",
     "words": [
       {
         "g": "οἷς"
@@ -899,7 +899,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB2'] = [
   },
   {
     "ref": "고린도후서 2:17",
-    "trans": "",
+    "trans": "이는 우리는 하나님의 말씀을 팔아 이익을 남기는(카펠류온테스) 많은 사람들과 같지 않기 때문이다. 오히려 순전함(에일리크리네이아)으로부터, 오히려 하나님으로부터 하나님 앞에서 그리스도 안에서 말한다",
     "words": [
       {
         "g": "Οὐ"

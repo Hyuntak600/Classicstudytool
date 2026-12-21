@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   {
     "ref": "고린도후서 13:1",
-    "trans": "",
+    "trans": "이번이 세 번째로 내가 너희에게 가는 것이다. \"두 증인이나 세 증인의 입으로 모든 말이 확정되리라(스타테세타이)\"",
     "words": [
       {
         "g": "Τρίτον"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:2",
-    "trans": "",
+    "trans": "내가 두 번째로 함께 있었을 때에 전에 말하였고, 지금 떠나 있으면서 전에 죄를 지은 자들과 나머지 모든 사람에게 미리 말한다. 내가 다시 가면 아끼지 않으리라",
     "words": [
       {
         "g": "Προείρηκα"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:3",
-    "trans": "",
+    "trans": "이는 너희가 내 안에서 말씀하시는 그리스도의 증거(도키메)를 구하기 때문이니, 그는 너희를 향하여 약하지 않으시고 너희 가운데서 강하시다(뒤나테이)",
     "words": [
       {
         "g": "ἐπεὶ"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:4",
-    "trans": "",
+    "trans": "이는 그가 약함으로부터 십자가에 못 박히셨으나 하나님의 능력으로부터 사시기 때문이다. 이는 우리도 그 안에서 약하나, 너희를 향하여 하나님의 능력으로부터 그와 함께 살 것이기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:5",
-    "trans": "",
+    "trans": "너희 자신을 시험하여(페이라제테) 너희가 믿음 안에 있는지 너희 자신을 검증하라(도키마제테). 혹은 예수 그리스도께서 너희 안에 계신 줄을 너희 자신이 알지 못하느냐? 너희가 버림받은 자들(아도키모이)이 아니라면 그러하다",
     "words": [
       {
         "g": "Ἑαυτοὺς"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:6",
-    "trans": "",
+    "trans": "그런데 우리가 버림받은 자들이 아닌 줄을 너희가 알게 되기를 내가 바란다",
     "words": [
       {
         "g": "ἐλπίζω"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:7",
-    "trans": "",
+    "trans": "그런데 우리는 너희가 아무 악도 행하지 않기를 하나님께 기도하니(유코메타), 이는 우리가 인정받은 자들(도키모이)로 나타나려는 것이 아니요, 오히려 우리는 버림받은 자들같이 될지라도 너희는 선한 것을 행하게 하려는 것이다",
     "words": [
       {
         "g": "Εὐχόμεθα"
@@ -464,7 +464,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:8",
-    "trans": "",
+    "trans": "이는 우리가 진리를 거슬러서는 아무것도 할 수 없고 진리를 위하여서만 (할 수 있기) 때문이다",
     "words": [
       {
         "g": "οὐ"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:9",
-    "trans": "",
+    "trans": "이는 우리가 약하고 너희가 강할 때에 우리가 기뻐하기 때문이다. 우리가 이것, 곧 너희가 온전하게 되는 것(카타르티시스)을 위하여서도 기도한다",
     "words": [
       {
         "g": "χαίρομεν"
@@ -556,7 +556,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:10",
-    "trans": "",
+    "trans": "이 때문에 내가 떠나 있으면서 이것들을 쓰니, 이는 내가 함께 있을 때에 주께서 무너뜨리라고 하지 않으시고 세우라고 나에게 주신 권세를 따라 엄하게(아포토모스) 쓰지 않으려는 것이다",
     "words": [
       {
         "g": "Διὰ"
@@ -635,7 +635,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:11",
-    "trans": "",
+    "trans": "마지막으로 형제들아, 기뻐하고, 온전하게 되고(카타르티제스테), 권면을 받고, 같은 생각을 품고, 평화롭게 지내라. 그리하면 사랑과 평화의 하나님께서 너희와 함께 계시리라",
     "words": [
       {
         "g": "Λοιπόν,"
@@ -699,7 +699,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:12",
-    "trans": "",
+    "trans": "거룩한 입맞춤으로 서로 문안하라. 모든 성도가 너희에게 문안한다",
     "words": [
       {
         "g": "Ἀσπάσασθε"
@@ -736,7 +736,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB13'] = [
   },
   {
     "ref": "고린도후서 13:13",
-    "trans": "",
+    "trans": "주 예수 그리스도의 은혜와 하나님의 사랑과 성령의 사귐(코이노니아)이 너희 모두와 함께 있기를",
     "words": [
       {
         "g": "Ἡ"
