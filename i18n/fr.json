@@ -2504,4 +2504,6 @@
 "단어장에 저장하기":"Ajouter au vocabulaire",
 "이 단어의 주요형은 무엇일까요?":"Quels sont les temps primitifs de ce mot ?",
 "주요형 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.":"Aucun mot n’a de temps primitifs ; impossible de créer ce test.",
-"원어":"Original"}
+"원어":"Original",
+"{0}에서 {1} 단어를 {2}":"{1} mots de {0}, {2}",
+"단어 연습":"Exercice de vocabulaire"}

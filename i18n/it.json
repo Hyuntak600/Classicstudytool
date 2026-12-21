@@ -2504,4 +2504,6 @@
 "단어장에 저장하기":"Salva nel vocabolario",
 "이 단어의 주요형은 무엇일까요?":"Quali sono i paradigmi di questa parola?",
 "주요형 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.":"Nessuna parola ha i paradigmi: impossibile creare il test.",
-"원어":"Originale"}
+"원어":"Originale",
+"{0}에서 {1} 단어를 {2}":"{1} parole da {0}, {2}",
+"단어 연습":"Esercizio di vocaboli"}

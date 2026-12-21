@@ -20505,6 +20505,55 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 #vocabFlashModalOverlay .fc-v.ok{color:var(--cv-lapis)}#vocabFlashModalOverlay .fc-v.no{color:var(--cv-ruby)}
 #vocabFlashModalOverlay .fc-src b{background-image:linear-gradient(var(--cv-brass),var(--cv-brass))}
 @media (max-width:560px){#view-vocab-practice .v3-th{margin:0 -12px;padding-left:12px;padding-right:12px}}
+/* ===== 사전 판형(운영자 2026-12-21 "큰 제목·짧은 밑줄·도구 상자·표 상자 쌓은 형식이 AI 같다") =====
+   상자를 모두 걷고, 책 위쪽 줄 같은 머리글 · 가는 두 줄 괘선 · 문장으로 고르기 · 두 단 사전 항목으로. 위 칸(.v3-sec) 바탕면·테두리는 여기서 끈다 */
+:is(#view-vocab,#view-vocab-work,#view-vocab-practice)>h1{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+:is(#view-vocab,#view-vocab-work,#view-vocab-practice)>.subtitle{display:none}
+.v3-run{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:6px 0 26px;padding:0 0 7px;border-bottom:3px double var(--cv-joint,var(--border));font:500 15px var(--serif);color:var(--text-main);letter-spacing:.02em}
+.v3-run span{color:var(--text-sub)}.v3-run .vp-count{margin:0;font:13px var(--sans);color:var(--text-sub)}
+:is(#view-vocab,#view-vocab-work,#view-vocab-practice) .v3-sec,:is(#view-vocab,#view-vocab-work,#view-vocab-practice) .v3-sec.v3-today,#view-vocab-practice .v3-sec.v3-tools{background:none!important;border:0!important;border-radius:0!important;padding:0!important;margin:0 0 30px!important;box-shadow:none!important;color:inherit;position:static}
+/* 칸 머리말 = 사전의 부 표제: 작은 글자 뒤로 가는 선이 이어진다 */
+:is(#view-vocab,#view-vocab-work) .v3-sec>.v3-sh,#view-vocab .v3-sec.v3-wrong>h2{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:0;border:0!important;font:600 12px var(--serif)!important;letter-spacing:.14em;color:var(--cv-brass,var(--text-sub))!important}
+:is(#view-vocab,#view-vocab-work) .v3-sec>.v3-sh::after,#view-vocab .v3-sec.v3-wrong>h2::after{content:""!important;position:static!important;flex:1;width:auto!important;height:1px!important;background:var(--cv-joint,var(--border))!important}
+/* 오늘: 큰 숫자 한 줄 + 단추. 목재 판은 끔 */
+#view-vocab .v3-today>.v3-sh{color:var(--cv-brass)!important}
+#view-vocab .v3-today .vh2-today p,#view-vocab .v3-today .v3-meta{color:var(--text-sub)!important}
+#view-vocab .v3-today .vh2-today p b{font:500 34px var(--serif)!important;color:var(--text-main)!important}
+#view-vocab .v3-today .v3-meta b{color:var(--text-main)!important}
+#view-vocab .v3-today .vh2-btn{box-shadow:none!important}
+#view-vocab .v3-today .vh2-btn.q{border-color:var(--cv-joint)!important;color:var(--text-main)!important}
+/* 자주 틀린 단어: 타일 → 두 단 표제어 */
+#view-vocab .v3-tiles{display:block;columns:2;column-gap:32px;column-rule:1px solid var(--cv-joint,var(--border))}
+#view-vocab .v3-tile{display:block;width:100%;min-height:0;margin:0;padding:5px 0 7px;border:0!important;border-radius:0;background:none!important;break-inside:avoid;box-shadow:none!important;transform:none!important}
+#view-vocab .v3-tile .v3-g{display:inline;font:600 19px var(--serif)}
+#view-vocab .v3-tile .v3-m{display:inline;margin-left:.5em;-webkit-line-clamp:unset}
+#view-vocab .v3-tile .v3-dots{display:inline-flex;margin:0 0 0 .6em;vertical-align:.15em}
+#view-vocab .v3-tile:hover .v3-g{color:var(--accent-dark)}
+#v3Works .vocab-work-item.vh2-w{border-bottom-color:var(--cv-joint,var(--border-soft))}
+/* 작품 요약 */
+#view-vocab-work .v3-head{margin-bottom:24px!important}
+/* 연습하기: 고르기 문장 + 입력·카드로 */
+#view-vocab-practice .v3-tools{margin-bottom:18px!important}
+#view-vocab-practice .v3-tools>.vp-tools:first-child{display:none}
+#view-vocab-practice .v3-tools #vpHide{display:none}
+#view-vocab-practice .v3-tools .vp-tools{padding:0!important;border:0!important;gap:4px 14px}
+.v3-sent{margin:0 0 8px;font:19px/1.7 var(--serif);color:var(--text-sub)}
+.v3-sent .vp-range-wrap{display:inline-block;position:relative}
+.v3-sent button,.v3-sent .vp-range-btn{display:inline;min-height:0!important;padding:0 1px!important;border:0!important;border-bottom:1.5px solid var(--cv-brass,var(--accent))!important;border-radius:0!important;background:none!important;font:600 19px/1.4 var(--serif)!important;color:var(--text-main)!important;cursor:pointer}
+.v3-sent button:hover,.v3-sent .vp-range-btn:hover{color:var(--accent-dark)!important}
+#view-vocab-practice .v3-tools :is(.vp-tog,.vp-count){color:var(--text-sub)!important}
+#view-vocab-practice .v3-tools .vp-tog[aria-pressed="true"]{color:var(--text-main)!important;border-bottom-color:var(--cv-brass)!important}
+/* 단어 목록: 표 상자 → 두 단 사전 지면. 줄마다 [동그라미] 원어(굵게)·원형 / 뜻 */
+#view-vocab-practice .v3-th{display:none}
+#view-vocab-practice .v3-table{background:none!important}
+#view-vocab-practice .vp-list{columns:2;column-gap:36px;column-rule:1px solid var(--cv-joint,var(--border));border:0}
+#view-vocab-practice .vp-row{display:grid;grid-template-columns:24px minmax(0,1fr);gap:2px 10px;align-items:start;padding:8px 0 10px;border:0!important;break-inside:avoid}
+#view-vocab-practice .vp-row>:nth-child(3){grid-column:2}
+#view-vocab-practice .vp-row .vp-ck{width:20px;height:20px;margin-top:5px}
+#view-vocab-practice .vp-row .vp-g{font-weight:600;font-size:20px}
+#view-vocab-practice .vp-row .vp-m{font-size:14px;color:var(--text-sub)}
+#view-vocab-practice .vp-row .vp-cover{min-height:24px}
+@media (max-width:640px){#view-vocab .v3-tiles,#view-vocab-practice .vp-list{columns:1}.v3-sent,.v3-sent button,.v3-sent .vp-range-btn{font-size:17px!important}}
 </style>
 <script id="sj-vocab3-js">
 (function () {
@@ -20621,6 +20670,42 @@ body.sj-fold-zone #view-hub{cursor:pointer}
   }
   function structure() { try { workStructure(); practiceStructure(); } catch (e) {} }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', structure); else structure();
+
+  /* ===== 사전 판형: 머리글·고르기 문장 ===== */
+  function runHead(view, left, right) {
+    var v = $(view); if (!v) return null;
+    var r = v.querySelector(':scope > .v3-run');
+    if (!r) { r = document.createElement('div'); r.className = 'v3-run'; var h = v.querySelector(':scope > h1'); v.insertBefore(r, h ? h.nextSibling : v.firstChild); }
+    r.innerHTML = '<b></b><span></span>'; r.firstChild.textContent = left; if (right != null) r.lastChild.textContent = right;
+    return r;
+  }
+  var orig3 = renderVocabHome;
+  renderVocabHome = window.renderVocabHome = function () { var x = orig3.apply(this, arguments); try { var ov = vocabOverview(); runHead('view-vocab', T('단어장'), ov.total ? F('{0}개', ov.total) : ''); } catch (e) {} return x; };
+  function workHead() { var t = $('vwTitle'); if (t) runHead('view-vocab-work', t.textContent, ''); }
+  function practiceHead() {
+    var t = $('vpTitle'), r = runHead('view-vocab-practice', (t ? t.textContent : '') + ' · ' + T('단어 연습'), null), c = $('vpCount');
+    if (r && c) { r.removeChild(r.lastChild); r.appendChild(c); }
+  }
+  function sentence() {
+    var v = $('view-vocab-practice'), tb = $('v3Tools'); if (!v || !tb || $('v3Sent')) return;
+    var p = document.createElement('p'); p.className = 'v3-sent'; p.id = 'v3Sent';
+    var range = v.querySelector('.vp-range-wrap'), st = $('vpStatus'), hd = $('vpHide');
+    function cyc(seg) {
+      var b = document.createElement('button'); b.type = 'button';
+      function sync() { var on = seg.querySelector('button.on'); b.textContent = on ? on.textContent : ''; }
+      b.onclick = function () { var bs = [].slice.call(seg.querySelectorAll('button')), i = bs.indexOf(seg.querySelector('button.on')); bs[(i + 1) % bs.length].click(); sync(); };
+      new MutationObserver(sync).observe(seg, { subtree: true, attributes: true, attributeFilter: ['class'], childList: true, characterData: true }); sync();
+      return b;
+    }
+    var parts = F('{0}에서 {1} 단어를 {2}', '\u0001', '\u0002', '\u0003').split(/([\u0001-\u0003])/);
+    var map = { '\u0001': range, '\u0002': cyc(st), '\u0003': cyc(hd) };
+    parts.forEach(function (x) { if (map[x]) p.appendChild(map[x]); else if (x) p.appendChild(document.createTextNode(x)); });
+    tb.insertBefore(p, tb.firstChild);
+  }
+  function dict() { try { sentence(); } catch (e) {} }
+  var vw = $('vwTitle'); if (vw) new MutationObserver(workHead).observe(vw, { childList: true, characterData: true, subtree: true });
+  var vp = $('vpTitle'); if (vp) new MutationObserver(practiceHead).observe(vp, { childList: true, characterData: true, subtree: true });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dict); else dict();
   if (!hook()) { var mo = new MutationObserver(function () { if (hook()) mo.disconnect(); }); mo.observe(document.body, { childList: true, subtree: true }); }
 })();
 </script>
