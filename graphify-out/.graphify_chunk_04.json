@@ -1,0 +1,639 @@
+{
+ "nodes": [
+  {
+   "id": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "label": "SIL Open Font License 1.1 (26 Feb 2007)",
+   "file_type": "concept",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Permits free use, study, modification and redistribution; fonts may be bundled/embedded with software but not sold by themselves; Reserved Font Names may not be used by modified versions; derivatives must stay under OFL. Each bundled copy must carry the copyright notice and this license, which is why every self-hosted font folder keeps its OFL.txt."
+  },
+  {
+   "id": "fonts_alef_ofl_reserved_font_name",
+   "label": "Reserved Font Name clause (OFL condition 3)",
+   "file_type": "concept",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_alef_ofl_self_hosted_font_licensing",
+   "label": "Self-hosted font license bundling (fonts/<family>/OFL.txt)",
+   "file_type": "rationale",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "OFL condition 2 requires the copyright notice and license text to accompany each redistributed copy; the project self-hosts woff2 fonts (no Google Fonts requests) so each family directory ships its OFL.txt."
+  },
+  {
+   "id": "fonts_alef_ofl_license",
+   "label": "Alef font license (HaGilda & Mushon Zer-Aviv, 2012; RFN Alef)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_alegreya_ofl_license",
+   "label": "Alegreya font license (Alegreya Project Authors, 2011)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alegreya\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_cardo_ofl_license",
+   "label": "Cardo font license (David J. Perry, 2002-2011)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\cardo\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_cinzel_ofl_license",
+   "label": "Cinzel font license (Cinzel Project Authors, 2020)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\cinzel\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_cormorantgaramond_ofl_license",
+   "label": "Cormorant Garamond font license (Cormorant Project Authors, 2015)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\cormorantgaramond\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_davidlibre_ofl_license",
+   "label": "David Libre font license (David Libre Project Authors, 2016; RFN Hadash, Gentium, SIL)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\davidlibre\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_ebgaramond_ofl_license",
+   "label": "EB Garamond font license (EB Garamond Project Authors, 2017)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\ebgaramond\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_frankruhllibre_ofl_license",
+   "label": "Frank Ruhl Libre font license (Frank Ruhl Libre Project Authors, 2015)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\frankruhllibre\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "File contains stray scraped GitHub page footer lines (© 2022 GitHub, Inc., Terms, Privacy, ...) after the license disclaimer; likely copied from a rendered web page rather than the raw file."
+  },
+  {
+   "id": "fonts_gentiumbookplus_ofl_license",
+   "label": "Gentium Book Plus font license (SIL International, 2003-2022; RFN Gentium, SIL)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gentiumbookplus\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_gfsdidot_ofl_license",
+   "label": "GFS Didot font license (Greek Font Society, 2007; RFN GFS Didot)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsdidot\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_gfsneohellenic_ofl_license",
+   "label": "GFS Neohellenic font license (Greek Font Society, 2007; RFN GFS Neohellenic)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsneohellenic\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_gveretlevin_ofl_license",
+   "label": "Gveret Levin font license (Gveret Levin Project Authors, 2024)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gveretlevin\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_heebo_ofl_license",
+   "label": "Heebo font license (Heebo Project Authors, 2014)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\heebo\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_herrvonmuellerhoff_ofl_license",
+   "label": "Herr Von Muellerhoff font license (Alejandro Paul, 2011; RFN Herr Von Muellerhoff)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\herrvonmuellerhoff\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_imfellenglish_ofl_license",
+   "label": "IM Fell English font license (Igino Marini, 2010)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\imfellenglish\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_liujianmaocao_ofl_license",
+   "label": "Liu Jian Mao Cao font license (Liu Jian Mao Cao Project Authors, 2018)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\liujianmaocao\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_longcang_ofl_license",
+   "label": "Long Cang font license (Long Cang Project Authors, 2018)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\longcang\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_marcellus_ofl_license",
+   "label": "Marcellus font license (Brian J. Bonislawsky / Astigmatic, 2012; RFN Marcellus)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\marcellus\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_mashanzheng_ofl_license",
+   "label": "Ma Shan Zheng font license (Ma Shan Zheng Project Authors, 2018)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\mashanzheng\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_frankruhllibre_ofl_scraped_github_footer",
+   "label": "Stray GitHub page footer appended to Frank Ruhl Libre OFL.txt",
+   "file_type": "concept",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\frankruhllibre\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "target": "fonts_alef_ofl_reserved_font_name",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_alef_ofl_self_hosted_font_licensing",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "rationale_for",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_alef_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_alef_ofl_license",
+   "target": "fonts_alef_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_alegreya_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alegreya\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_cardo_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\cardo\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_cinzel_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\cinzel\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_cormorantgaramond_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\cormorantgaramond\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_davidlibre_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\davidlibre\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_davidlibre_ofl_license",
+   "target": "fonts_alef_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\davidlibre\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_ebgaramond_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\ebgaramond\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_frankruhllibre_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\frankruhllibre\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_gentiumbookplus_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gentiumbookplus\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_gentiumbookplus_ofl_license",
+   "target": "fonts_alef_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gentiumbookplus\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_gfsdidot_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsdidot\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_gfsdidot_ofl_license",
+   "target": "fonts_alef_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsdidot\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_gfsneohellenic_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsneohellenic\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_gfsneohellenic_ofl_license",
+   "target": "fonts_alef_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsneohellenic\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_gveretlevin_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gveretlevin\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_heebo_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\heebo\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_herrvonmuellerhoff_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\herrvonmuellerhoff\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_herrvonmuellerhoff_ofl_license",
+   "target": "fonts_alef_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\herrvonmuellerhoff\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_imfellenglish_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\imfellenglish\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_liujianmaocao_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\liujianmaocao\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_longcang_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\longcang\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_marcellus_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\marcellus\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_marcellus_ofl_license",
+   "target": "fonts_alef_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\marcellus\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_mashanzheng_ofl_license",
+   "target": "fonts_alef_ofl_sil_open_font_license_1_1",
+   "relation": "implements",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\mashanzheng\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_frankruhllibre_ofl_license",
+   "target": "fonts_frankruhllibre_ofl_scraped_github_footer",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\frankruhllibre\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_davidlibre_ofl_license",
+   "target": "fonts_gentiumbookplus_ofl_license",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\davidlibre\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "fonts_gfsdidot_ofl_license",
+   "target": "fonts_gfsneohellenic_ofl_license",
+   "relation": "conceptually_related_to",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsneohellenic\\OFL.txt",
+   "source_location": null,
+   "weight": 1
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "hebrew_script_font_licenses",
+   "label": "Hebrew-script font licenses (Alef, David Libre, Frank Ruhl Libre, Gveret Levin, Heebo)",
+   "nodes": [
+    "fonts_alef_ofl_license",
+    "fonts_davidlibre_ofl_license",
+    "fonts_frankruhllibre_ofl_license",
+    "fonts_gveretlevin_ofl_license",
+    "fonts_heebo_ofl_license"
+   ],
+   "relation": "participate_in",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt"
+  },
+  {
+   "id": "chinese_calligraphic_font_licenses",
+   "label": "Chinese calligraphic font licenses (Liu Jian Mao Cao, Long Cang, Ma Shan Zheng)",
+   "nodes": [
+    "fonts_liujianmaocao_ofl_license",
+    "fonts_longcang_ofl_license",
+    "fonts_mashanzheng_ofl_license"
+   ],
+   "relation": "participate_in",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\mashanzheng\\OFL.txt"
+  },
+  {
+   "id": "greek_font_society_licenses",
+   "label": "Greek-capable font licenses (GFS Didot, GFS Neohellenic, Cardo, Gentium Book Plus)",
+   "nodes": [
+    "fonts_gfsdidot_ofl_license",
+    "fonts_gfsneohellenic_ofl_license",
+    "fonts_cardo_ofl_license",
+    "fonts_gentiumbookplus_ofl_license"
+   ],
+   "relation": "participate_in",
+   "confidence": "INFERRED",
+   "confidence_score": 0.65,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsdidot\\OFL.txt"
+  }
+ ],
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "coverage": {
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alef\\OFL.txt": 94,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\alegreya\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\cardo\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\cinzel\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\cormorantgaramond\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\davidlibre\\OFL.txt": 92,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\ebgaramond\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\frankruhllibre\\OFL.txt": 105,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gentiumbookplus\\OFL.txt": 94,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsdidot\\OFL.txt": 94,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gfsneohellenic\\OFL.txt": 95,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\gveretlevin\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\heebo\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\herrvonmuellerhoff\\OFL.txt": 94,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\imfellenglish\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\liujianmaocao\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\longcang\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\marcellus\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\mashanzheng\\OFL.txt": 93
+ }
+}

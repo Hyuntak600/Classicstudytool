@@ -1,0 +1,10 @@
+C:\Users\Windows10\Desktop\Classicstudytool\AGENTS.md
+C:\Users\Windows10\Desktop\Classicstudytool\BUSINESS.md
+C:\Users\Windows10\Desktop\Classicstudytool\CLAUDE.md
+C:\Users\Windows10\Desktop\Classicstudytool\WORKFLOW.md
+C:\Users\Windows10\Desktop\Classicstudytool\classics_data_generation_prompt.md
+C:\Users\Windows10\Desktop\Classicstudytool\herodotus-progress.txt
+C:\Users\Windows10\Desktop\Classicstudytool\iliad_prompt_v6.md
+C:\Users\Windows10\Desktop\Classicstudytool\licenses\OpenCC-LICENSE.txt
+C:\Users\Windows10\Desktop\Classicstudytool\scripts\README.md
+C:\Users\Windows10\Desktop\Classicstudytool\work-claims.txt

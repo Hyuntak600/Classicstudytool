@@ -1,0 +1,603 @@
+{
+ "nodes": [
+  {
+   "id": "sil_open_font_license_v1_1",
+   "label": "SIL Open Font License 1.1 (26 Feb 2007)",
+   "file_type": "concept",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\miriamlibre\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Permits use, study, modification and redistribution (bundled/embedded with software) as long as fonts are not sold by themselves; each copy must carry the copyright notice and license — why every self-hosted font folder ships an OFL.txt."
+  },
+  {
+   "id": "sil_ofl_reserved_font_name",
+   "label": "OFL Reserved Font Name restriction",
+   "file_type": "concept",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\miriamlibre\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null,
+   "rationale": "Modified Versions may not use the Reserved Font Name without written permission; only the primary font name presented to users is restricted."
+  },
+  {
+   "id": "fonts_notoserifkr_ofl_google_inc",
+   "label": "Google Inc. (copyright holder, 2012)",
+   "file_type": "concept",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifkr\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_notoserif_ofl_noto_project_authors",
+   "label": "The Noto Project Authors (notofonts)",
+   "file_type": "concept",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserif\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_medievalsharp_ofl_license",
+   "label": "MedievalSharp OFL license (wmk69, 2011, RFN MedievalSharp)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\medievalsharp\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_miriamlibre_ofl_license",
+   "label": "Miriam Libre OFL license (Miriam Libre Project Authors, 2023)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\miriamlibre\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_notosanskr_ofl_license",
+   "label": "Noto Sans KR OFL license (Adobe 2014-2021, RFN 'Source')",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notosanskr\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_notoserif_ofl_license",
+   "label": "Noto Serif OFL license (Noto Project Authors, latin-greek-cyrillic, 2022)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserif\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_notoserifhebrew_ofl_license",
+   "label": "Noto Serif Hebrew OFL license (Noto Project Authors, hebrew, 2022)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifhebrew\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_notoserifkr_ofl_license",
+   "label": "Noto Serif KR OFL license (Google Inc. 2012)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifkr\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_notoserifsc_ofl_license",
+   "label": "Noto Serif SC OFL license (Google Inc. 2012)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifsc\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_notoseriftc_ofl_license",
+   "label": "Noto Serif TC OFL license (Google Inc. 2012)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoseriftc\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_oldstandardtt_ofl_license",
+   "label": "Old Standard TT OFL license (Old Standard Project Authors, 2011)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\oldstandardtt\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_playfairdisplay_ofl_license",
+   "label": "Playfair Display OFL license (Playfair Display Project Authors 2017, RFN)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\playfairdisplay\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_rubik_ofl_license",
+   "label": "Rubik OFL license (Rubik Project Authors, 2015)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\rubik\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_suezone_ofl_license",
+   "label": "Suez One OFL license (Michal Sahar, 2016)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\suezone\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_tinos_ofl_license",
+   "label": "Tinos OFL license (Tinos Project Authors, 2026)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\tinos\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_uncialantiqua_ofl_license",
+   "label": "Uncial Antiqua OFL license (Brian J. Bonislawsky / Astigmatic 2011, RFN)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\uncialantiqua\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_unifrakturmaguntia_ofl_license",
+   "label": "UnifrakturMaguntia OFL license (j. 'mach' wust 2010, Peter Wiegel 2009, RFN)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\unifrakturmaguntia\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_zcoolqingkehuangyou_ofl_license",
+   "label": "ZCOOL QingKe HuangYou OFL license (ZCOOL QingKe HuangYou Project Authors, 2018)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zcoolqingkehuangyou\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_zcoolxiaowei_ofl_license",
+   "label": "ZCOOL XiaoWei OFL license (ZCOOL XiaoWei Project Authors, 2018)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zcoolxiaowei\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  },
+  {
+   "id": "fonts_zhimangxing_ofl_license",
+   "label": "Zhi Mang Xing OFL license (Zhi Mang Xing Project Authors, 2018)",
+   "file_type": "document",
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zhimangxing\\OFL.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": null,
+   "author": null,
+   "contributor": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "fonts_medievalsharp_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\medievalsharp\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_medievalsharp_ofl_license",
+   "target": "sil_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\medievalsharp\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_miriamlibre_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\miriamlibre\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notosanskr_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notosanskr\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notosanskr_ofl_license",
+   "target": "sil_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notosanskr\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoserif_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserif\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoserifhebrew_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifhebrew\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoserifkr_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifkr\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoserifsc_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifsc\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoseriftc_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoseriftc\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_oldstandardtt_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\oldstandardtt\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_playfairdisplay_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\playfairdisplay\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_playfairdisplay_ofl_license",
+   "target": "sil_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\playfairdisplay\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_rubik_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\rubik\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_suezone_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\suezone\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_tinos_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\tinos\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_uncialantiqua_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\uncialantiqua\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_uncialantiqua_ofl_license",
+   "target": "sil_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\uncialantiqua\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_unifrakturmaguntia_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\unifrakturmaguntia\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_unifrakturmaguntia_ofl_license",
+   "target": "sil_ofl_reserved_font_name",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\unifrakturmaguntia\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_zcoolqingkehuangyou_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zcoolqingkehuangyou\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_zcoolxiaowei_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zcoolxiaowei\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_zhimangxing_ofl_license",
+   "target": "sil_open_font_license_v1_1",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zhimangxing\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoserifkr_ofl_license",
+   "target": "fonts_notoserifkr_ofl_google_inc",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifkr\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoserifsc_ofl_license",
+   "target": "fonts_notoserifkr_ofl_google_inc",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifsc\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoseriftc_ofl_license",
+   "target": "fonts_notoserifkr_ofl_google_inc",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoseriftc\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoserif_ofl_license",
+   "target": "fonts_notoserif_ofl_noto_project_authors",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserif\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoserifhebrew_ofl_license",
+   "target": "fonts_notoserif_ofl_noto_project_authors",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifhebrew\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  },
+  {
+   "source": "fonts_notoserifkr_ofl_license",
+   "target": "fonts_notosanskr_ofl_license",
+   "relation": "conceptually_related_to",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifkr\\OFL.txt",
+   "source_location": null,
+   "weight": 1.0
+  }
+ ],
+ "hyperedges": [
+  {
+   "id": "noto_serif_cjk_google_2012_licenses",
+   "label": "Noto Serif CJK fonts (KR/SC/TC) under Google 2012 OFL",
+   "nodes": [
+    "fonts_notoserifkr_ofl_license",
+    "fonts_notoserifsc_ofl_license",
+    "fonts_notoseriftc_ofl_license"
+   ],
+   "relation": "form",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1.0,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifkr\\OFL.txt"
+  },
+  {
+   "id": "chinese_display_font_licenses",
+   "label": "Chinese display fonts (ZCOOL QingKe HuangYou, ZCOOL XiaoWei, Zhi Mang Xing) 2018 googlefonts project licenses",
+   "nodes": [
+    "fonts_zcoolqingkehuangyou_ofl_license",
+    "fonts_zcoolxiaowei_ofl_license",
+    "fonts_zhimangxing_ofl_license"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.85,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zcoolxiaowei\\OFL.txt"
+  },
+  {
+   "id": "blackletter_medieval_font_licenses",
+   "label": "Medieval-style display fonts (MedievalSharp, Uncial Antiqua, UnifrakturMaguntia) with Reserved Font Names",
+   "nodes": [
+    "fonts_medievalsharp_ofl_license",
+    "fonts_uncialantiqua_ofl_license",
+    "fonts_unifrakturmaguntia_ofl_license"
+   ],
+   "relation": "form",
+   "confidence": "INFERRED",
+   "confidence_score": 0.75,
+   "source_file": "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\uncialantiqua\\OFL.txt"
+  }
+ ],
+ "input_tokens": 0,
+ "output_tokens": 0,
+ "coverage": {
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\medievalsharp\\OFL.txt": 105,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\miriamlibre\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notosanskr\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserif\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifhebrew\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifkr\\OFL.txt": 94,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoserifsc\\OFL.txt": 94,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\notoseriftc\\OFL.txt": 94,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\oldstandardtt\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\playfairdisplay\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\rubik\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\suezone\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\tinos\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\uncialantiqua\\OFL.txt": 94,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\unifrakturmaguntia\\OFL.txt": 94,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zcoolqingkehuangyou\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zcoolxiaowei\\OFL.txt": 93,
+  "C:\\Users\\Windows10\\Desktop\\Classicstudytool\\fonts\\zhimangxing\\OFL.txt": 93
+ }
+}
