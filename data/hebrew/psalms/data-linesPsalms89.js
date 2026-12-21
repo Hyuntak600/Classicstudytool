@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   {
     "ref": "시편 89:1",
-    "trans": "",
+    "trans": "에스라 사람 에단의 마스길.",
     "words": [
       {
         "g": "מַשְׂכִּיל"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:2",
-    "trans": "",
+    "trans": "여호와의 인애들(하스데)을 영원히 내가 노래하리니, 대대로 나의 입으로 당신의 신실함(에무나테카)을 알리리이다.",
     "words": [
       {
         "g": "חַסְדֵי"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:3",
-    "trans": "",
+    "trans": "내가 말하였기 때문입니다. \"인애가 영원히 세워지리니, 하늘, 그 안에 당신께서 당신의 신실함을 굳게 세우십니다.\"",
     "words": [
       {
         "g": "כִּי־אָמַרְתִּי"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:4",
-    "trans": "",
+    "trans": "\"내가 나의 택한 자와 언약을 맺었고, 나의 종 다윗에게 맹세하였다.",
     "words": [
       {
         "g": "כָּרַתִּי"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:5",
-    "trans": "",
+    "trans": "'영원히 내가 너의 씨를 굳게 세우고, 대대로 너의 보좌를 세우리라.'\" 셀라",
     "words": [
       {
         "g": "עַד־עוֹלָם"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:6",
-    "trans": "",
+    "trans": "그리고 하늘이 당신의 놀라운 일을 찬양하니, 여호와여, 또한 거룩한 자들의 회중 가운데서 당신의 신실함을 (찬양합니다).",
     "words": [
       {
         "g": "וְיוֹדוּ"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:7",
-    "trans": "",
+    "trans": "누가 구름(샤하크) 속에서 여호와와 견주어지며, 신들의 아들들(베네 엘림) 가운데서 여호와와 같겠습니까?",
     "words": [
       {
         "g": "כִּי"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:8",
-    "trans": "",
+    "trans": "거룩한 자들의 은밀한 회의(소드) 가운데서 몹시 두려우신 하나님(엘), 그의 둘레에 있는 모든 자들 위에 경외받으시는 이시다.",
     "words": [
       {
         "g": "אֵל"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:9",
-    "trans": "",
+    "trans": "여호와 만군의 하나님이여, 누가 당신과 같습니까? 야(야흐)여, 당신은 강하시니(하신), 당신의 신실함이 당신의 둘레에 있습니다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:10",
-    "trans": "",
+    "trans": "당신께서 바다의 교만(게우트)을 다스리시니, 그것의 물결이 일어날 때에 당신께서 그것들을 잠잠하게 하십니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:11",
-    "trans": "",
+    "trans": "당신께서 라합을 죽임 당한 자처럼 짓부수셨고, 당신의 힘센 팔로 당신의 원수들을 흩으셨습니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:12",
-    "trans": "",
+    "trans": "하늘도 당신의 것이요 땅도 당신의 것이니, 세상(테벨)과 그것을 채운 것, 당신께서 그것들을 세우셨습니다.",
     "words": [
       {
         "g": "לְךָ"
@@ -348,7 +348,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:13",
-    "trans": "",
+    "trans": "북쪽과 남쪽(야민), 당신께서 그것들을 창조하셨으니, 다볼과 헤르몬이 당신의 이름으로 환호합니다.",
     "words": [
       {
         "g": "צָפוֹן"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:14",
-    "trans": "",
+    "trans": "당신께 용맹이 있는 팔이 있으니, 당신의 손은 강하고 당신의 오른손은 높습니다.",
     "words": [
       {
         "g": "לְךָ"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:15",
-    "trans": "",
+    "trans": "의와 공의(체데크 우미쉬파트)는 당신의 보좌의 기초(메콘)요, 인애와 진실이 당신의 얼굴 앞에 앞서 갑니다.",
     "words": [
       {
         "g": "צֶדֶק"
@@ -438,7 +438,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:16",
-    "trans": "",
+    "trans": "복되도다 환호(테루아)를 아는 백성이여, 여호와여, 그들이 당신의 얼굴의 빛 안에서 걸어갑니다.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -466,7 +466,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:17",
-    "trans": "",
+    "trans": "당신의 이름 안에서 그들이 온종일 기뻐하고, 당신의 의 안에서 그들이 높아집니다.",
     "words": [
       {
         "g": "בְּשִׁמְךָ"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:18",
-    "trans": "",
+    "trans": "당신은 그들의 힘의 영광(티프에레트 웃자모)이시니, 당신의 기뻐하심으로 우리의 뿔이 높아집니다.",
     "words": [
       {
         "g": "כִּי־תִפְאֶרֶת"
@@ -513,7 +513,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:19",
-    "trans": "",
+    "trans": "우리의 방패가 여호와께, 우리의 왕이 이스라엘의 거룩한 이에게 (속하였기) 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:20",
-    "trans": "",
+    "trans": "그때에 당신께서 환상으로 당신의 경건한 자들(하시데카)에게 말씀하셨습니다. \"내가 용사 위에 도움을 두었고, 백성 가운데서 택한 자를 높였다.",
     "words": [
       {
         "g": "אָז"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:21",
-    "trans": "",
+    "trans": "내가 나의 종 다윗을 찾아, 나의 거룩한 기름으로 그에게 기름 부었다.",
     "words": [
       {
         "g": "מָצָאתִי"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:22",
-    "trans": "",
+    "trans": "그와 함께 나의 손이 굳게 서고, 또한 나의 팔이 그를 강하게 하리라.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:23",
-    "trans": "",
+    "trans": "원수가 그를 속이지(얏쉬) 못하고, 불의의 아들(벤 아울라)이 그를 괴롭히지 못하리라.",
     "words": [
       {
         "g": "לֹא־יַשִּׁא"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:24",
-    "trans": "",
+    "trans": "그리고 내가 그의 대적들을 그의 앞에서 부수고, 그를 미워하는 자들을 치리라.",
     "words": [
       {
         "g": "וְכַתּוֹתִי"
@@ -672,7 +672,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:25",
-    "trans": "",
+    "trans": "그리고 나의 신실함과 나의 인애가 그와 함께 있으리니, 나의 이름으로 그의 뿔이 높아지리라.",
     "words": [
       {
         "g": "וֶאֶמוּנָתִי"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:26",
-    "trans": "",
+    "trans": "그리고 내가 바다 위에 그의 손을, 강들 위에 그의 오른손을 두리라.",
     "words": [
       {
         "g": "וְשַׂמְתִּי"
@@ -719,7 +719,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:27",
-    "trans": "",
+    "trans": "그가 나를 부르리라. '당신은 나의 아버지, 나의 하나님(엘리), 나의 구원의 반석이십니다.'",
     "words": [
       {
         "g": "הוּא"
@@ -747,7 +747,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:28",
-    "trans": "",
+    "trans": "또한 나는 그를 맏아들(베코르)로, 땅의 왕들 중에서 지극히 높은 자(엘욘)로 두리라.",
     "words": [
       {
         "g": "אַף־אָנִי"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:29",
-    "trans": "",
+    "trans": "영원히 내가 그를 위하여 나의 인애를 지키리니, 나의 언약이 그에게 신실하리라(네에메네트).",
     "words": [
       {
         "g": "לְעוֹלָם"
@@ -794,7 +794,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:30",
-    "trans": "",
+    "trans": "그리고 내가 그의 씨를 영원히, 그의 보좌를 하늘의 날들처럼 두리라.",
     "words": [
       {
         "g": "וְשַׂמְתִּי"
@@ -819,7 +819,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:31",
-    "trans": "",
+    "trans": "만일 그의 아들들이 나의 가르침(토라티)을 버리고, 나의 판결들 안에서 걷지 않으면,",
     "words": [
       {
         "g": "אִם־יַעַזְבוּ"
@@ -844,7 +844,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:32",
-    "trans": "",
+    "trans": "만일 그들이 나의 정한 법들(훅코타이)을 더럽히고, 나의 명령들을 지키지 않으면,",
     "words": [
       {
         "g": "אִם־חֻקֹּתַי"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:33",
-    "trans": "",
+    "trans": "내가 막대기로 그들의 허물을, 매(네가임)로 그들의 죄악을 찾아가리라(파카드티).",
     "words": [
       {
         "g": "וּפָקַדְתִּי"
@@ -888,7 +888,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:34",
-    "trans": "",
+    "trans": "그러나 나의 인애를 내가 그에게서 거두지(아피르) 않고, 나의 신실함을 거짓되게 하지 않으리라.",
     "words": [
       {
         "g": "וְחַסְדִּי"
@@ -910,7 +910,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:35",
-    "trans": "",
+    "trans": "내가 나의 언약을 더럽히지 않고, 나의 입술에서 나온 것을 바꾸지 않으리라.",
     "words": [
       {
         "g": "לֹא־אֲחַלֵּל"
@@ -935,7 +935,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:36",
-    "trans": "",
+    "trans": "한 번 내가 나의 거룩함으로 맹세하였으니, 다윗에게 거짓말하지 않으리라.",
     "words": [
       {
         "g": "אַחַת"
@@ -957,7 +957,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:37",
-    "trans": "",
+    "trans": "그의 씨가 영원히 있고, 그의 보좌가 해처럼 내 앞에 (있으리라).",
     "words": [
       {
         "g": "זַרְעוֹ"
@@ -982,7 +982,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:38",
-    "trans": "",
+    "trans": "달처럼 영원히 굳게 세워지리니, 구름(샤하크) 속의 증인은 신실하다.\" 셀라",
     "words": [
       {
         "g": "כְּיָרֵחַ"
@@ -1010,7 +1010,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:39",
-    "trans": "",
+    "trans": "그러나 당신께서 물리치시고 거절하셨으며(티므아스), 당신의 기름 부음 받은 자에게 노하셨습니다.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -1032,7 +1032,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:40",
-    "trans": "",
+    "trans": "당신께서 당신의 종의 언약을 싫어하시고(네아르타), 그의 관을 땅에까지 더럽히셨습니다.",
     "words": [
       {
         "g": "נֵאַרְתָּה"
@@ -1057,7 +1057,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:41",
-    "trans": "",
+    "trans": "당신께서 그의 모든 울타리들을 허셨고, 그의 요새들을 폐허(메힛타)로 두셨습니다.",
     "words": [
       {
         "g": "פָּרַצְתָּ"
@@ -1079,7 +1079,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:42",
-    "trans": "",
+    "trans": "길을 지나가는 모든 자들이 그를 약탈하였으니, 그가 그의 이웃들에게 모욕거리가 되었습니다.",
     "words": [
       {
         "g": "שַׁסֻּהוּ"
@@ -1104,7 +1104,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:43",
-    "trans": "",
+    "trans": "당신께서 그의 대적들의 오른손을 높이셨고, 그의 모든 원수들을 기쁘게 하셨습니다.",
     "words": [
       {
         "g": "הֲרִימוֹתָ"
@@ -1126,7 +1126,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:44",
-    "trans": "",
+    "trans": "또한 당신께서 그의 칼의 날(추르)을 돌이키시고, 전쟁에서 그를 서지 못하게 하셨습니다.",
     "words": [
       {
         "g": "אַף־תָּשִׁיב"
@@ -1151,7 +1151,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:45",
-    "trans": "",
+    "trans": "당신께서 그의 광채(미테하로)를 그치게 하시고, 그의 보좌를 땅에 던지셨습니다.",
     "words": [
       {
         "g": "הִשְׁבַּתָּ"
@@ -1173,7 +1173,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:46",
-    "trans": "",
+    "trans": "당신께서 그의 젊은 날들을 짧게 하시고, 수치로 그를 덮으셨습니다. 셀라",
     "words": [
       {
         "g": "הִקְצַרְתָּ"
@@ -1201,7 +1201,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:47",
-    "trans": "",
+    "trans": "언제까지입니까, 여호와여? 영원히 숨으시겠습니까? 당신의 분노가 불처럼 타오르겠습니까?",
     "words": [
       {
         "g": "עַד־מָה"
@@ -1229,7 +1229,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:48",
-    "trans": "",
+    "trans": "기억하소서, 나, 수명(할레드)이 무엇인지. 무엇을 위한 헛됨(샤웨)으로 당신께서 사람의 모든 아들들을 창조하셨습니까?",
     "words": [
       {
         "g": "זְכָר־אֲנִי"
@@ -1251,7 +1251,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:49",
-    "trans": "",
+    "trans": "어떤 사내(게베르)가 살아서 죽음을 보지 않으며, 그의 영혼을 스올의 손에서 건지겠습니까? 셀라",
     "words": [
       {
         "g": "מִי"
@@ -1285,7 +1285,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:50",
-    "trans": "",
+    "trans": "당신의 이전 인애들이 어디 있습니까, 주(아도나이)여, 당신께서 당신의 신실함으로 다윗에게 맹세하신 것들이?",
     "words": [
       {
         "g": "אַיֵּה"
@@ -1313,7 +1313,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:51",
-    "trans": "",
+    "trans": "기억하소서, 주여, 당신의 종들의 모욕을, 내가 나의 품에 모든 많은 백성들의 (모욕을) 지고 있음을,",
     "words": [
       {
         "g": "זְכֹר"
@@ -1344,7 +1344,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:52",
-    "trans": "",
+    "trans": "당신의 원수들이 모욕한 것, 여호와여, 그들이 당신의 기름 부음 받은 자의 발자국들(이크보트)을 모욕한 것을.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -1375,7 +1375,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms89'] = [
   },
   {
     "ref": "시편 89:53",
-    "trans": "",
+    "trans": "여호와께서 영원히 송축받으시기를. 아멘, 그리고 아멘.",
     "words": [
       {
         "g": "בָּרוּךְ"
