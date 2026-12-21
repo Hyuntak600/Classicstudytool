@@ -21190,6 +21190,13 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   .vh2-w.v4 .v5-ring{width:50px!important;height:50px!important}
   #view-vocab-work #v3Head .vw-sum{gap:0!important}
   #view-vocab-work #v3Head .vh-stat{padding:0 10px!important}
+  /* 380px 이하: 수치 세 칸과 진행 막대를 한 줄에 두면 넘친다(스페인어·한국어 320px). 수치는 세 칸 한 줄, 막대는 그 아래 */
+  @media (max-width:380px){
+    #view-vocab-work #v3Head.v3-head{grid-template-columns:minmax(0,1fr)!important;row-gap:14px!important}
+    #view-vocab-work #v3Head .vw-sum{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))}
+    #view-vocab-work #v3Head .vh-stat span{white-space:normal!important;line-height:1.3!important}
+    #view-vocab-work #v3Head .vw-bar{width:100%!important}
+  }
   #view-vocab-practice>.v3-run{padding:14px 18px!important}
 }
 </style>
@@ -21356,6 +21363,7 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
         }
       }
       function up() {
+        if (!el.classList.contains('sj-fl-drag')) return;   // pointerup 뒤 lostpointercapture 로 한 번 더 불릴 때
         tgt.removeEventListener('pointermove', mv); tgt.removeEventListener('pointerup', up); tgt.removeEventListener('pointercancel', up);
         el.classList.remove('sj-fl-drag'); el.style.willChange = '';
         if (mode === 'move') { el.style.transform = ''; el.style.left = (r.left + dx) + 'px'; el.style.top = (r.top + dy) + 'px'; }
@@ -21363,6 +21371,7 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
         save(k, { x: Math.round(q.left), y: Math.round(q.top), w: mode === 'size' ? Math.round(q.width) : prev.w, h: mode === 'size' ? Math.round(q.height) : prev.h });
       }
       tgt.addEventListener('pointermove', mv); tgt.addEventListener('pointerup', up); tgt.addEventListener('pointercancel', up);
+      tgt.addEventListener('lostpointercapture', up, { once: true });   // 커서가 브라우저 밖에서 놓여도 끌기를 끝낸다
     }
     function headOf(t) { var h = headSel && t.closest && t.closest(headSel); return h && el.contains(h) ? h : null; }
     if (headSel) {
@@ -21375,9 +21384,23 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
     grip.addEventListener('pointerdown', function (e) { drag(e, 'size'); });
   }
   /* 창 목록: 열리는 표시(class show / dialog open)를 그 요소 하나만 지켜보다가 열릴 때 기억한 자리로 */
+  /* 창 안에서 누르고 창 밖(배경)에서 놓으면 브라우저는 그걸 '배경 클릭'으로 보낸다 → 배경 클릭으로 닫는 코드가 창을 닫던 버그(운영자 2026-12-21).
+     누른 곳이 창 안이었으면 그 클릭은 배경까지 보내지 않는다. 창 옮기기·크기 바꾸기·글자 고르기 모두 해당 */
+  var REGS = [], downT = null;
+  window.addEventListener('pointerdown', function (e) { downT = e.target; }, true);
+  window.addEventListener('click', function (e) {
+    var d = downT; downT = null; if (!d || d === e.target) return;
+    for (var i = 0; i < REGS.length; i++) {
+      var h = REGS[i][0], c = REGS[i][1];
+      var onBack = e.target === h || (h !== c && h.contains(e.target) && !c.contains(e.target));
+      var fromIn = d !== h && c.contains(d);
+      if (onBack && fromIn) { e.stopImmediatePropagation(); e.preventDefault(); return; }
+    }
+  }, true);
   function reg(k, host, cardSel, headSel, attr) {
     if (!host) return;
     var card = cardSel ? host.querySelector(cardSel) : host; if (!card) return;
+    REGS.push([host, card]);
     bind(k, card, headSel);
     var isOpen = function () { return attr === 'open' ? host.hasAttribute('open') : host.classList.contains('show'); }, was = isOpen();
     if (was) restore(k, card);
@@ -21513,5 +21536,76 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   });
 })();
 </script>
+<style id="sj-fc2-css">
+/* ===== 단어장 카드 창 v2(운영자 2026-12-21 "텍스트만 우글우글"): 가운데로 쌓던 글자를 세 칸으로 나눔
+   ① 머리줄(진행·방향, 아래 괘선) ② 문제(원어 크게, 출전 한 번만, 입력은 밑줄 하나) ③ 답(왼쪽 정렬, 원형·문법·주요형은 이름표 줄)
+   파란·분홍 강조 없음, 단추는 먹색 하나. 카드 창에만 적용(시험 화면은 그대로) ===== */
+#vocabFlashModalOverlay .vocab-flash-modal-card{max-width:440px!important;padding:0!important;overflow:hidden}
+#vocabFlashModalOverlay .vocab-flash-modal-close{top:9px!important;right:10px!important;width:32px!important;height:32px!important;border:0!important;background:none!important;color:var(--text-faint,var(--text-sub))!important;font-size:15px!important;box-shadow:none!important}
+#vocabFlashModalOverlay .vocab-flash-modal-close:hover{color:var(--text-main)!important}
+#vocabFlashModalOverlay .fc{display:flex!important;flex-direction:column;align-items:stretch;gap:0;padding:0!important;text-align:center}
+/* ① 머리줄 */
+#vocabFlashModalOverlay .fc-top{display:flex!important;align-items:center;justify-content:flex-start;gap:14px;margin:0!important;padding:14px 52px 12px 24px;border-bottom:1px solid var(--border-soft,var(--border));font:12px var(--sans);color:var(--text-sub)}
+#vocabFlashModalOverlay .fc-top>span[aria-hidden]{display:none}
+#vocabFlashModalOverlay .fc-prog{font-variant-numeric:tabular-nums;color:var(--text-sub)}
+#vocabFlashModalOverlay .fc-dir{margin-left:auto;padding:2px 0;border:0;background:none;color:var(--text-sub);font:12px var(--sans);text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:3px;cursor:pointer}
+#vocabFlashModalOverlay .fc-dir:hover{color:var(--text-main);text-decoration-color:currentColor}
+/* ② 문제: 원어 → 본문 속 자리 → 출전·상태(한 줄) → 입력 */
+#vocabFlashModalOverlay .fc-main{order:1;margin:26px 24px 0!important;font-size:38px!important;line-height:1.15!important}
+#vocabFlashModalOverlay .fc-main.m{font-size:22px!important;line-height:1.4!important}
+#vocabFlashModalOverlay .fc-src{order:2;max-width:none!important;margin:12px 28px 0!important;font:15px/1.6 var(--serif)!important;color:var(--text-sub);animation:none!important}
+#vocabFlashModalOverlay .fc-src b{font-weight:500;background:none!important;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+#vocabFlashModalOverlay .fc-src small{display:none!important}
+#vocabFlashModalOverlay .fc-ref{order:3;margin:6px 24px 0!important;font:11.5px var(--sans)!important;color:var(--text-faint,var(--text-sub))!important;letter-spacing:0}
+#vocabFlashModalOverlay .fc-kbd{order:4;display:flex;margin:22px 40px 0!important}
+#vocabFlashModalOverlay .fc-in{min-height:38px!important;border-bottom:1px solid var(--text-sub)!important;font-size:17px!important;box-shadow:none!important}
+#vocabFlashModalOverlay .fc-in:focus{border-bottom:1px solid var(--text-main)!important}
+#vocabFlashModalOverlay .fc-in[readonly]{border-bottom-color:var(--border-soft,var(--border))!important;color:var(--text-sub)}
+#vocabFlashModalOverlay .fc-in.mo-ok,#vocabFlashModalOverlay .fc-in.mo-no{box-shadow:none!important}
+#vocabFlashModalOverlay .fc-sub{order:5;display:flex;justify-content:center;align-items:center;gap:18px;margin:18px 24px 22px!important}
+#vocabFlashModalOverlay .fc-sub[hidden]{display:none!important}
+#vocabFlashModalOverlay .fc-go{min-height:36px;padding:0 20px!important;border:0!important;border-radius:3px!important;background:var(--text-main)!important;color:var(--card-bg)!important;font:600 14px var(--sans)!important;box-shadow:none!important;text-decoration:none!important}
+#vocabFlashModalOverlay .fc-go:hover{opacity:.88}
+#vocabFlashModalOverlay #fcCheck{border-bottom:0!important}
+#vocabFlashModalOverlay .fc-lnk{padding:6px 0;border:0;background:none;color:var(--text-sub);font:14px var(--sans);text-decoration:none}
+#vocabFlashModalOverlay .fc-lnk:hover{color:var(--text-main)}
+/* ③ 답: 괘선 아래 왼쪽 정렬 */
+#vocabFlashModalOverlay .fc-res{order:6;display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;margin:20px 0 0!important;padding:16px 24px 18px;border-top:1px solid var(--border-soft,var(--border));text-align:left;animation:none!important}
+#vocabFlashModalOverlay .fc-res[hidden]{display:none!important}
+#vocabFlashModalOverlay .fc-v{grid-column:1/-1;margin:0!important;font:500 12px var(--sans)!important;color:var(--text-sub)!important;animation:none!important;transform:none!important}
+#vocabFlashModalOverlay .fc-v.ok{color:#3f6e52!important}
+#vocabFlashModalOverlay .fc-v.no{color:#9b4335!important}
+#vocabFlashModalOverlay .fc-v small{display:inline;margin-left:8px;font-size:12px;color:var(--text-sub)}
+#vocabFlashModalOverlay .fc-a{grid-column:1/-1;margin:4px 0 10px!important;font:500 21px/1.35 var(--serif)!important;color:var(--text-main)!important;text-align:left!important}
+#vocabFlashModalOverlay #fcX{grid-column:1/-1;margin:0 0 4px}
+#vocabFlashModalOverlay #fcX:empty{display:none}
+#vocabFlashModalOverlay .fc-x{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;margin:0!important;padding:8px 0;border-top:1px solid var(--border-soft,var(--border));font:400 14px/1.5 var(--serif)!important;color:var(--text-main);text-align:left;overflow-wrap:anywhere}
+#vocabFlashModalOverlay .fc-x b{margin:0!important;font:500 12px/1.9 var(--sans);color:var(--text-sub)}
+#vocabFlashModalOverlay .fc-due{grid-column:1;margin:10px 0 0!important;font:12px var(--sans)!important;color:var(--text-sub)!important;text-align:left}
+#vocabFlashModalOverlay .fc-due:empty{visibility:hidden}
+#vocabFlashModalOverlay .fc-res .fc-sub{grid-column:2;order:0;margin:10px 0 0!important;justify-content:flex-end}
+/* 아래 줄: 이전·다음 */
+#vocabFlashModalOverlay .fc-nav{order:7;display:flex;justify-content:space-between;margin:0!important;padding:4px 14px;border-top:1px solid var(--border-soft,var(--border))}
+#vocabFlashModalOverlay .fc-ar{width:40px;height:36px;border:0!important;background:none!important;color:var(--text-sub);font-size:16px}
+#vocabFlashModalOverlay .fc-ar:hover:not(:disabled){color:var(--text-main)}
+#vocabFlashModalOverlay .fc-ar:disabled{opacity:.3}
+:root[data-theme="dark"] #vocabFlashModalOverlay .fc-v.ok{color:#8fc0a0!important}
+:root[data-theme="dark"] #vocabFlashModalOverlay .fc-v.no{color:#e3938a!important}
+@media (max-width:480px){
+  #vocabFlashModalOverlay .fc-top{padding-left:18px}
+  #vocabFlashModalOverlay .fc-main{margin-top:22px!important;font-size:34px!important}
+  #vocabFlashModalOverlay .fc-kbd{margin:20px 24px 0!important}
+  #vocabFlashModalOverlay .fc-res{padding:14px 18px 16px}
+}
+</style>
+<style id="sj-nav-narrow-css">
+/* 360px 이하 머리말: 프랑스어 등에서 "Rechercher"가 ⋯ 와 겹쳤다(넘침은 없고 글자만 겹침). 상표·메뉴 글자를 조금 줄이고 메뉴 글자가 칸 밖으로 나가지 않게 */
+@media (max-width:360px){
+  .site-header-inner>.brand .brand-text{font-size:17px!important}
+  .site-header-inner>.brand{flex:0 0 auto!important;margin-right:auto}
+  .site-header-inner .site-nav>.site-nav-link{flex:0 0 auto!important;padding-left:5px!important;padding-right:5px!important;font-size:12px!important}
+  .site-header-inner .site-nav>.site-nav-link kbd{display:none!important}
+}
+</style>
 </body>
 </html>
