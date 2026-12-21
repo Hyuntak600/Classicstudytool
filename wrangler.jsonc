@@ -1,0 +1,9 @@
+// Cloudflare Workers 설정 (volume-tiers 브랜치 미리보기용 — main 에 넣지 않는다)
+// main 이 아닌 브랜치는 Cloudflare 가 `npx wrangler preview` 로 올리는데, 이 명령은 설정 파일에 "previews" 칸이 있어야 돈다.
+// 설정 파일이 없을 때 Wrangler 가 하던 것과 같게: 저장소 뿌리를 정적 파일로 올리고 .assetsignore 로 내부 파일을 뺀다.
+{
+  "name": "classicstudytool",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." },
+  "previews": {}
+}

@@ -18023,8 +18023,9 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 .mac-tiles.sj-titled .mac-tile span{font-family:"Noto Serif TC","Noto Serif CJK TC",serif;font-size:16px;font-weight:500;line-height:1.45;letter-spacing:.05em;overflow-wrap:anywhere}
 .mac-tiles.sj-titled .mac-tile small{display:inline-block;margin-left:8px;font-family:"Noto Serif KR",var(--serif);font-size:12px;color:var(--text-sub);letter-spacing:0}
 #view-hub .mac-tiles.sj-titled .mac-tile.ready,#view-hub .mac-tiles.sj-titled .mac-tile.src{background:transparent!important;color:var(--text-main)!important;box-shadow:none!important}
-#view-hub .mac-tiles.sj-titled .mac-tile.cv-full,#view-hub .mac-tiles.sj-titled .mac-tile.ready:not(.cv-plain):not(.cv-part):not(.cv-none){background:linear-gradient(90deg,var(--accent) 0 3px,transparent 3px)!important;color:var(--text-main)!important}
-#view-hub .mac-tiles.sj-titled .mac-tile.cv-plain{background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 30%,transparent) 0 3px,transparent 3px)!important;color:var(--text-main)!important;box-shadow:none!important;opacity:1}
+#view-hub .mac-tiles.sj-titled .mac-tile.cv-full,#view-hub .mac-tiles.sj-titled .mac-tile.ready:not(.cv-plain):not(.cv-part):not(.cv-none):not(.cv-tr){background:linear-gradient(90deg,var(--accent) 0 3px,transparent 3px)!important;color:var(--text-main)!important}
+#view-hub .mac-tiles.sj-titled .mac-tile.cv-tr{background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 30%,transparent) 0 3px,transparent 3px)!important;color:var(--text-main)!important;box-shadow:none!important;opacity:1}
+#view-hub .mac-tiles.sj-titled .mac-tile.cv-plain{background:transparent!important;color:var(--text-main)!important;box-shadow:none!important;opacity:1}
 #view-hub .mac-tiles.sj-titled .mac-tile.cv-none{color:var(--text-faint)!important;outline:0}
 #view-hub .mac-tiles.sj-titled .mac-tile.cv-none{background:transparent!important;opacity:.4}
 /* 책 칸을 조금 키운다: 원문·한국어 두 줄 제목이 들어가도록(휴대폰은 두 칸 그대로) */
@@ -18039,16 +18040,22 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 .cv-legend{display:none}
 /* 예전 범례 글자(학습 가능·준비 중·원문 · 해설 추가 중)는 숨기고 설정 버튼만 남긴다 */
 #view-hub .shelf .legend > span:not(:has(a,button)){display:none}
-/* 권 칸은 색으로만 구분: 해설 있음(진한 색) · 원문만(옅은 바탕) · 없음(거의 비어 보이게). 범례 글자 없음 */
+/* 권 칸 세 단계(화면 언어마다, 2026-12-21): 번역·해설(진한 색) · 번역 있음(옅은 바탕) · 원문만(가는 테두리) · 없음(거의 비어 보이게) */
 #view-hub .mac-tiles .mac-tile.cv-full{background:var(--accent)!important;color: var(--on-accent)!important;box-shadow:none!important}
-#view-hub .mac-tiles .mac-tile.cv-plain{background:color-mix(in srgb,var(--accent) 14%,transparent)!important;color:var(--text-main)!important;box-shadow:none!important}
+#view-hub .mac-tiles .mac-tile.cv-tr{background:color-mix(in srgb,var(--accent) 16%,transparent)!important;color:var(--text-main)!important;box-shadow:none!important;text-shadow:none!important}
+#view-hub .mac-tiles .mac-tile.cv-plain{background:transparent!important;color:var(--text-sub)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 30%,transparent)!important;text-shadow:none!important}
+/* 해설이 일부만 붙은 권: 칸 아래 가는 줄로 그 비율 */
+#view-hub .mac-tiles .mac-tile.cv-prog{position:relative;overflow:hidden}
+#view-hub .mac-tiles .mac-tile.cv-prog::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:var(--cv,0%);background:var(--accent);pointer-events:none}
 #view-hub .mac-tiles .mac-tile.cv-none{background:transparent!important;color:var(--text-faint)!important;box-shadow:none!important;outline:0;opacity:.45}
 .cv-legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:10px 4px 0;font-size:12px;color:var(--text-sub)}
-.cv-legend .k{width:12px;height:12px;border-radius:3px;margin-left:8px}
+#view-hub .shelf-body-inner>.cv-legend{margin:2px 16px 18px;font-size:11.5px;color:var(--text-faint)}
+.cv-legend .k{width:10px;height:10px;border-radius:2px;margin-left:10px}
 .cv-legend .k:first-child{margin-left:0}
 .cv-legend .k.full{background:var(--accent)}
+.cv-legend .k.tr{background:color-mix(in srgb,var(--accent) 16%,transparent)}
 .cv-legend .k.part{background:linear-gradient(to top,var(--accent) 50%,transparent 50%);box-shadow:inset 0 0 0 1px var(--accent)}
-.cv-legend .k.plain{box-shadow:inset 0 0 0 1px var(--accent)}
+.cv-legend .k.plain{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 30%,transparent)}
 .cv-legend .k.none{outline:1px dashed var(--text-faint);outline-offset:-1px}
 /* 표지 맨 아래 가는 띠: 분석된 행의 비율 */
 #view-hub .shelf-head .cv-bar{position:absolute;left:0;right:0;bottom:0;height:3px;z-index:3;background:rgba(255,255,255,.12)}
@@ -18173,21 +18180,41 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
   Object.keys(CH).forEach(titleGrid);
   /* 권마다 '분석 완료 / 분석 중 / 원문만 / 아직 없음'을 구별해 그린다. 기준은 data/coverage.js
      (node scripts/build_coverage.mjs 로 만든다: { 작품이름: { 권: [분석된 행, 전체 행] } }) */
-  var CV_LABEL = { full: '해설 있음', plain: '원문만', none: '없음' };
+  var CV_LABEL = { full: '번역·해설', tr: '번역 있음', plain: '원문만', none: '없음' };
+  /* 화면 언어마다 권을 세 단계로(운영자 2026-12-21): 원문만 · 번역 있음 · 번역·해설. 기준은 data/coverage.js 의 __TIERS
+     (build_coverage.mjs 가 그 언어로 읽을 수 있는 것만 센다. 영어는 파싱·영어 뜻도 '번역 있음'으로 셈). __TIERS 가 없으면 예전 분석 비율로 */
+  var TIER_CLS = ['none', 'plain', 'tr', 'full'];
+  function tierOf(name, n) {
+    var t = window.__TIERS, L = window.__TIER_LANGS; if (!t || !L) return null;
+    var s = t[name] && t[name][n]; if (!s) return ['none', 0];
+    var i = L.indexOf(window.UI_LANG || 'ko'), c = window.__COVERAGE && window.__COVERAGE[name] && window.__COVERAGE[name][n];
+    var st = TIER_CLS[+s.charAt(i < 0 ? 0 : i)] || 'none';
+    return [st, c && c[1] && c[0] > 0 && c[0] < c[1] && st !== 'full' ? c[0] / c[1] : 0];   // 해설이 일부만 있으면 그 비율(칸 아래 가는 줄)
+  }
   function cvOf(name, n) { var c = window.__COVERAGE, w = c && c[name], v = w && w[n]; if (!c) return null; if (!v || !v[1]) return ['none', 0]; return v[0] >= v[1] ? ['full', 1] : v[0] > 0 ? ['part', v[0] / v[1]] : ['plain', 0]; }
   function cvGrid(key) {
     var g = document.getElementById(key + 'Grid'), sh = g && g.closest('.shelf'), box = g && g.querySelector('.mac-tiles'); if (!box || !window.__COVERAGE) return;
     var name = sh.id.slice(5);
     box.querySelectorAll('.mac-tile').forEach(function (tile) {
       var n = parseInt(tile.dataset.n || tile.textContent, 10); if (!n) return; tile.dataset.n = n;
-      var st = cvOf(name, n); if (!st) return; if (st[0] === 'part') st = ['full', st[1]];   // 일부라도 해설이 있으면 해설 있음
-      tile.classList.remove('cv-full', 'cv-part', 'cv-plain', 'cv-none'); tile.classList.add('cv-' + st[0]);
+      var st = tierOf(name, n) || cvOf(name, n); if (!st) return; if (st[0] === 'part') st = ['full', st[1]];   // (예전 기준) 일부라도 해설이 있으면 해설 있음
+      tile.classList.remove('cv-full', 'cv-part', 'cv-tr', 'cv-plain', 'cv-none', 'cv-prog'); tile.classList.add('cv-' + st[0]);
+      tile.classList.toggle('cv-prog', st[0] !== 'full' && st[1] > 0);
       tile.style.setProperty('--cv', Math.round(st[1] * 100) + '%');
-      var base = (tile.getAttribute('aria-label') || '').replace(/ \((원문|학습 가능|준비 중)\)/, '').replace(/ · .*$/, '');
-      tile.setAttribute('aria-label', base + ' · ' + CV_LABEL[st[0]]);
+      var base = (tile.getAttribute('aria-label') || '').replace(/ \((원문|학습 가능|준비 중)\)/, '').replace(/ · .*$/, ''), lab = cvT(CV_LABEL[st[0]]);
+      tile.setAttribute('aria-label', base + ' · ' + lab); tile.title = lab + (tile.classList.contains('cv-prog') ? ' · ' + cvT('해설') + ' ' + Math.round(st[1] * 100) + '%' : '');
     });
+    if (window.__TIERS) cvLegend(sh);
     // 예전 범례(학습 가능·준비 중 등)는 새 범례와 겹치므로 글자만 있는 항목은 숨긴다(설정 버튼은 그대로)
     sh.querySelectorAll('.legend > span').forEach(function (x) { if (!x.querySelector('a,button')) x.hidden = true; });
+  }
+  function cvT(k) { return window.SJ_t && (window.UI_LANG || 'ko') !== 'ko' ? SJ_t(k) : k; }
+  /* 범례: 책장마다 권 칸 아래 한 줄(세 단계 색 견본). .legend 는 설정 버튼을 옮기면 숨으므로 그 앞에 따로 둔다 */
+  function cvLegend(sh) {
+    var lg = sh.querySelector('.legend'); if (!lg || sh.querySelector('.cv-legend')) return;
+    var d = document.createElement('div'); d.className = 'cv-legend'; d.setAttribute('aria-hidden', 'true');
+    ['plain', 'tr', 'full'].forEach(function (k) { var i = document.createElement('i'); i.className = 'k ' + k; d.appendChild(i); d.appendChild(document.createTextNode(cvT(CV_LABEL[k]))); });
+    lg.parentNode.insertBefore(d, lg);
   }
   function cvCovers() {
     var c = window.__COVERAGE; if (!c) return;
