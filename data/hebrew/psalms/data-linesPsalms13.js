@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms13'] = [
   {
     "ref": "시편 13:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms13'] = [
   },
   {
     "ref": "시편 13:2",
-    "trans": "",
+    "trans": "언제까지입니까, 여호와여? 당신께서 나를 영원히 잊으시렵니까? 언제까지 당신의 얼굴을 나에게서 숨기시렵니까?",
     "words": [
       {
         "g": "עַד־אָנָה"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms13'] = [
   },
   {
     "ref": "시편 13:3",
-    "trans": "",
+    "trans": "언제까지 내가 나의 영혼(나프쉬)에 계획들(에초트)을 두며, 날마다 내 마음에 근심을 (두겠습니까)? 언제까지 나의 원수가 내 위에 높아지겠습니까?",
     "words": [
       {
         "g": "עַד־אָנָה"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms13'] = [
   },
   {
     "ref": "시편 13:4",
-    "trans": "",
+    "trans": "살피소서, 나에게 대답하소서, 여호와 나의 하나님이여. 나의 눈을 밝히소서, 내가 죽음의 잠을 자지 않도록,",
     "words": [
       {
         "g": "הַבִּיטָה"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms13'] = [
   },
   {
     "ref": "시편 13:5",
-    "trans": "",
+    "trans": "나의 원수가 \"내가 그를 이겼다\" 말하지 않도록, 내가 흔들릴 때에 나의 대적들이 기뻐하지 않도록.",
     "words": [
       {
         "g": "פֶּן־יֹאמַר"
@@ -149,7 +149,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms13'] = [
   },
   {
     "ref": "시편 13:6",
-    "trans": "",
+    "trans": "그러나 나는 당신의 인애(헤세드)를 의지하였으니, 나의 마음이 당신의 구원 안에서 기뻐하리이다. 내가 여호와께 노래하리니, 그가 나에게 갚아 주셨기(가말) 때문이다.",
     "words": [
       {
         "g": "וַאֲנִי"

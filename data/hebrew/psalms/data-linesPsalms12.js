@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms12'] = [
   {
     "ref": "시편 12:1",
-    "trans": "",
+    "trans": "지휘자에게, 여덟째 (줄)에, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms12'] = [
   },
   {
     "ref": "시편 12:2",
-    "trans": "",
+    "trans": "구원하소서, 여호와여, 경건한 자(하시드)가 그쳤고, 신실한 자들이 사람의 아들들 가운데서 사라졌기 때문입니다.",
     "words": [
       {
         "g": "הוֹשִׁיעָה"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms12'] = [
   },
   {
     "ref": "시편 12:3",
-    "trans": "",
+    "trans": "헛된 것(샤웨)을 그들이 각 사람 그의 이웃과 함께 말하니, 매끄러운 입술로, 마음과 마음으로(두 마음으로) 그들이 말합니다.",
     "words": [
       {
         "g": "שָׁוְא"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms12'] = [
   },
   {
     "ref": "시편 12:4",
-    "trans": "",
+    "trans": "여호와께서 모든 매끄러운 입술과 큰 것들을 말하는 혀를 끊으시기를,",
     "words": [
       {
         "g": "יַכְרֵת"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms12'] = [
   },
   {
     "ref": "시편 12:5",
-    "trans": "",
+    "trans": "\"우리의 혀로 우리가 이기리니, 우리의 입술은 우리와 함께 있다. 누가 우리의 주(아돈)이냐?\" 말하는 자들을.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -149,7 +149,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms12'] = [
   },
   {
     "ref": "시편 12:6",
-    "trans": "",
+    "trans": "\"가난한 자들의 학대 때문에, 궁핍한 자들의 신음 때문에, 이제 내가 일어나리라\" 여호와께서 말씀하신다. \"그가 헐떡이며 바라는(야피아흐) 구원 안에 내가 그를 두리라.\"",
     "words": [
       {
         "g": "מִשֹּׁד"
@@ -192,7 +192,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms12'] = [
   },
   {
     "ref": "시편 12:7",
-    "trans": "",
+    "trans": "여호와의 말씀들은 깨끗한 말씀들이니, 흙 도가니(알릴 라아레츠)에서 정련되어 일곱 번 걸러진 은이다.",
     "words": [
       {
         "g": "אִמֲרוֹת"
@@ -229,7 +229,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms12'] = [
   },
   {
     "ref": "시편 12:8",
-    "trans": "",
+    "trans": "당신, 여호와여, 그들을 지키시리니, 이 세대로부터 영원히 그를 보호하시리이다.",
     "words": [
       {
         "g": "אַתָּה־יְהוָה"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms12'] = [
   },
   {
     "ref": "시편 12:9",
-    "trans": "",
+    "trans": "악인들이 사방으로 걸어 다니니, 비천함이 사람의 아들들에게 높여질 때에.",
     "words": [
       {
         "g": "סָבִיב"

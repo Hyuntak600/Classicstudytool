@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   {
     "ref": "시편 16:1",
-    "trans": "",
+    "trans": "다윗의 믹담(미크탐). 나를 지키소서, 하나님(엘)이여, 내가 당신에게 피하였기 때문입니다.",
     "words": [
       {
         "g": "מִכְתָּם"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:2",
-    "trans": "",
+    "trans": "네가 여호와께 말하였다. \"당신은 나의 주(아도나이)시니, 나의 좋은 것이 당신 위에(당신 밖에) 없습니다.\"",
     "words": [
       {
         "g": "אָמַרְתְּ"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:3",
-    "trans": "",
+    "trans": "땅에 있는 거룩한 자들, 그들과 위엄 있는 자들(아디레), 나의 모든 기쁨이 그들 안에 있습니다.",
     "words": [
       {
         "g": "לִקְדוֹשִׁים"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:4",
-    "trans": "",
+    "trans": "다른 (신을) 서둘러 쫓는 자들의 고통들이 많아지리니, 내가 피의 전제들(니스케헴 믿담)을 붓지 않고, 그들의 이름들을 내 입술 위에 올리지 않으리라.",
     "words": [
       {
         "g": "יִרְבּוּ"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:5",
-    "trans": "",
+    "trans": "여호와는 나의 몫(메나트 헬키)과 나의 잔이시니, 당신께서 나의 제비(고랄리)를 붙드십니다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:6",
-    "trans": "",
+    "trans": "줄들이 나에게 아름다운 곳들에 떨어졌으니, 참으로 상속이 나에게 아름답습니다.",
     "words": [
       {
         "g": "חֲבָלִים"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:7",
-    "trans": "",
+    "trans": "나에게 조언하신 여호와를 내가 송축하리니, 밤에도 나의 콩팥들(킬요타이)이 나를 가르친다.",
     "words": [
       {
         "g": "אֲבָרֵךְ"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:8",
-    "trans": "",
+    "trans": "내가 여호와를 항상 내 앞에 두었으니(쉬위티), 그가 나의 오른쪽에 계시므로 내가 흔들리지 않으리라.",
     "words": [
       {
         "g": "שִׁוִּיתִי"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:9",
-    "trans": "",
+    "trans": "그러므로 나의 마음이 기뻐하고 나의 영광(케보디)이 즐거워하며, 또한 나의 육체도 안전히 거하리라.",
     "words": [
       {
         "g": "לָכֵן"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:10",
-    "trans": "",
+    "trans": "당신께서 나의 영혼(나프쉬)을 스올에 버리지 않으시고, 당신의 경건한 자(하시드카)가 구덩이(샤하트)를 보게 하지 않으시기 때문입니다.",
     "words": [
       {
         "g": "כִּי"
@@ -280,7 +280,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms16'] = [
   },
   {
     "ref": "시편 16:11",
-    "trans": "",
+    "trans": "당신께서 나에게 생명의 길을 알게 하시리니, 당신의 얼굴과 함께 기쁨의 배부름이, 당신의 오른손에 영원한 즐거움(네이모트)이 있습니다.",
     "words": [
       {
         "g": "תּוֹדִיעֵנִי"
