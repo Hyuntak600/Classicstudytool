@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   {
     "ref": "시편 139:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래. 여호와여, 당신께서 나를 살피셨고(하카르타니) 아십니다.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:2",
-    "trans": "",
+    "trans": "당신, 당신께서 나의 앉음과 나의 일어남을 아시고, 멀리서 나의 생각(레이)을 깨달으십니다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:3",
-    "trans": "",
+    "trans": "나의 길과 나의 누움을 당신께서 체질하시고(제리타), 나의 모든 길들에 익숙하십니다(히스칸타).",
     "words": [
       {
         "g": "אָרְחִי"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:4",
-    "trans": "",
+    "trans": "말이 나의 혀에 있기도 전에, 보소서, 여호와여, 당신께서 그것을 모두 아십니다.",
     "words": [
       {
         "g": "כִּי"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:5",
-    "trans": "",
+    "trans": "뒤와 앞을 당신께서 나를 에워싸시고(차르타니), 당신의 손바닥을 내 위에 두셨습니다.",
     "words": [
       {
         "g": "אָחוֹר"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:6",
-    "trans": "",
+    "trans": "지식이 나에게 너무 놀라우니(펠리아), 그것이 높아 내가 그것에 이를 수 없습니다.",
     "words": [
       {
         "g": "פלאיה"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:7",
-    "trans": "",
+    "trans": "내가 당신의 영(루헤카)에게서 어디로 가며, 당신의 얼굴에서 어디로 달아나겠습니까?",
     "words": [
       {
         "g": "אָנָה"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:8",
-    "trans": "",
+    "trans": "만일 내가 하늘로 올라가도 거기 당신이 계시고, 만일 내가 스올에 나의 잠자리를 펴도(앗치아), 보소서, 당신이 (계십니다).",
     "words": [
       {
         "g": "אִם־אֶסַּק"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:9",
-    "trans": "",
+    "trans": "내가 새벽의 날개들을 들고 바다의 끝에 거하여도,",
     "words": [
       {
         "g": "אֶשָּׂא"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:10",
-    "trans": "",
+    "trans": "또한 거기서 당신의 손이 나를 인도하시고, 당신의 오른손이 나를 붙잡으시리이다.",
     "words": [
       {
         "g": "גַּם־שָׁם"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:11",
-    "trans": "",
+    "trans": "그리고 내가 \"참으로 어둠이 나를 덮고(예슈페니), 나의 둘레의 빛이 밤이 되리라\" 말하여도,",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:12",
-    "trans": "",
+    "trans": "또한 어둠이 당신에게서 어둡지 않고, 밤이 낮처럼 빛나니, 어둠이 빛과 같습니다.",
     "words": [
       {
         "g": "גַּם־חֹשֶׁךְ"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:13",
-    "trans": "",
+    "trans": "당신께서 나의 콩팥들(킬요타이)을 지으셨고(카니타), 내 어머니의 배에서 나를 엮으셨기(테수케니) 때문입니다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:14",
-    "trans": "",
+    "trans": "내가 당신을 찬양하오니, 내가 두렵고 놀랍게 지어졌기(니플레이티) 때문입니다. 당신의 일들이 놀라우니, 나의 영혼이 그것을 몹시 압니다.",
     "words": [
       {
         "g": "אוֹדְךָ"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:15",
-    "trans": "",
+    "trans": "나의 뼈(오츠미)가 당신에게서 숨겨지지 않았으니, 내가 은밀한 곳에서 만들어지고, 땅의 깊은 곳들에서 수놓아질(루캄티) 때입니다.",
     "words": [
       {
         "g": "לֹא־נִכְחַד"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:16",
-    "trans": "",
+    "trans": "나의 덩어리(골미)를 당신의 눈이 보셨고, 당신의 책에 그것들 모두가 기록되었으니, 날들이 지어졌을 때에, 그것들 중의 하나도 없었을 때에입니다.",
     "words": [
       {
         "g": "גָּלְמִי"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:17",
-    "trans": "",
+    "trans": "그리고 나에게 당신의 생각들이 얼마나 귀한지요, 하나님(엘)이여! 그것들의 머리(총합)가 얼마나 큰지요(아츠무)!",
     "words": [
       {
         "g": "וְלִי"
@@ -473,7 +473,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:18",
-    "trans": "",
+    "trans": "내가 그것들을 세면 그것들이 모래보다 많으니, 내가 깰 때에도 나는 아직 당신과 함께 있습니다.",
     "words": [
       {
         "g": "אֶסְפְּרֵם"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:19",
-    "trans": "",
+    "trans": "오, 당신께서, 하나님(엘로아흐)이여, 악인을 죽이신다면! 피의 사람들아, 나에게서 떠나라,",
     "words": [
       {
         "g": "אִם־תִּקְטֹל"
@@ -526,7 +526,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:20",
-    "trans": "",
+    "trans": "그들은 계략으로 당신을 말하고, 당신의 대적들은 헛되이 (당신의 이름을) 들었습니다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -551,7 +551,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:21",
-    "trans": "",
+    "trans": "당신을 미워하는 자들을, 여호와여, 내가 미워하지 않으며, 당신을 거슬러 일어나는 자들을 내가 싫어하지(에트코타트) 않습니까?",
     "words": [
       {
         "g": "הֲלוֹא־מְשַׂנְאֶיךָ"
@@ -573,7 +573,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:22",
-    "trans": "",
+    "trans": "미움의 끝(타클리트 신아)으로 내가 그들을 미워하니, 그들이 나에게 원수들이 되었습니다.",
     "words": [
       {
         "g": "תַּכְלִית"
@@ -598,7 +598,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:23",
-    "trans": "",
+    "trans": "나를 살피소서, 하나님(엘)이여, 그리고 나의 마음을 아소서. 나를 시험하시고 나의 근심들(사르아파이)을 아소서.",
     "words": [
       {
         "g": "חָקְרֵנִי"
@@ -626,7 +626,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms139'] = [
   },
   {
     "ref": "시편 139:24",
-    "trans": "",
+    "trans": "그리고 내 안에 고통의 길(데레크 오체브)이 있는지 보시고, 영원한 길(데레크 올람)로 나를 인도하소서.",
     "words": [
       {
         "g": "וּרְאֵה"
