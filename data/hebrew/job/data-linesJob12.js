@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   {
     "ref": "욥기 12:1",
-    "trans": "",
+    "trans": "그리고 욥이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:2",
-    "trans": "",
+    "trans": "\"참으로 너희가 그 백성이로구나. 그리고 너희와 함께 지혜가 죽겠구나.",
     "words": [
       {
         "g": "אָמְנָם"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:3",
-    "trans": "",
+    "trans": "나에게도 너희처럼 마음(레바브)이 있으니, 나는 너희보다 못하지 않다. 그리고 누가 이런 것들을 알지 못하겠느냐?",
     "words": [
       {
         "g": "גַּם־לִי"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:4",
-    "trans": "",
+    "trans": "그의 친구에게 웃음거리가 된 자가 내가 되었으니, 하나님(엘로아흐)께 부르짖어 그가 그에게 대답하신 자, 의롭고 온전한 자가 웃음거리가 되었다.",
     "words": [
       {
         "g": "שְׂחֹק"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:5",
-    "trans": "",
+    "trans": "평안한 자의 생각에는 재앙에 대한 멸시가 (있으니), 발이 미끄러지는 자들을 위하여 준비되어 있다.",
     "words": [
       {
         "g": "לַפִּיד"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:6",
-    "trans": "",
+    "trans": "약탈자들의 장막들은 평안하고, 하나님(엘)을 노엽게 하는 자들에게 안전함이 있으니, 하나님(엘로아흐)을 그의 손에 가져오는 자이다.",
     "words": [
       {
         "g": "יִשְׁלָיוּ"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:7",
-    "trans": "",
+    "trans": "그러나 이제 짐승들에게 물어보라, 그것이 너를 가르치리라. 그리고 하늘의 새에게, 그것이 너에게 알리리라.",
     "words": [
       {
         "g": "וְאוּלָם"
@@ -202,7 +202,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:8",
-    "trans": "",
+    "trans": "또는 땅에게 말하라, 그것이 너를 가르치리라. 그리고 바다의 물고기들이 너에게 이야기하리라.",
     "words": [
       {
         "g": "אוֹ"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:9",
-    "trans": "",
+    "trans": "이 모든 것 중에 누가 여호와의 손이 이것을 행하신 줄 알지 못하겠느냐?",
     "words": [
       {
         "g": "מִי"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:10",
-    "trans": "",
+    "trans": "그의 손에 모든 살아 있는 것의 생명(네페쉬)과 모든 사람의 육체의 숨(루아흐)이 있다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:11",
-    "trans": "",
+    "trans": "귀가 말들을 분별하지 않느냐, 입천장이 음식을 맛보듯이?",
     "words": [
       {
         "g": "הֲלֹא־אֹזֶן"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:12",
-    "trans": "",
+    "trans": "늙은 자들에게 지혜가 있고, 날들의 길이에 깨달음이 (있다).",
     "words": [
       {
         "g": "בִּישִׁישִׁים"
@@ -333,7 +333,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:13",
-    "trans": "",
+    "trans": "그와 함께 지혜와 힘이 있고, 그에게 모략과 깨달음이 있다.",
     "words": [
       {
         "g": "עִמּוֹ"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:14",
-    "trans": "",
+    "trans": "보라, 그가 허시면 다시 세워지지 않고, 그가 사람 위에 닫으시면 열리지 않는다.",
     "words": [
       {
         "g": "הֵן"
@@ -389,7 +389,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:15",
-    "trans": "",
+    "trans": "보라, 그가 물을 막으시면 그것들이 마르고, 그가 그것들을 보내시면 그것들이 땅을 뒤엎는다.",
     "words": [
       {
         "g": "הֵן"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:16",
-    "trans": "",
+    "trans": "그와 함께 힘과 성공(투시야)이 있으니, 잘못 가는 자와 잘못 가게 하는 자가 그의 것이다.",
     "words": [
       {
         "g": "עִמּוֹ"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:17",
-    "trans": "",
+    "trans": "모사들을 맨발로(쇼랄) 끌고 가시고, 재판관들을 미치게 하시는 이,",
     "words": [
       {
         "g": "מוֹלִיךְ"
@@ -464,7 +464,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:18",
-    "trans": "",
+    "trans": "왕들의 띠를 푸시고, 그들의 허리에 허리끈을 매시는 이,",
     "words": [
       {
         "g": "מוּסַר"
@@ -489,7 +489,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:19",
-    "trans": "",
+    "trans": "제사장들을 맨발로 끌고 가시고, 굳건한 자들(에타님)을 넘어뜨리시는 이,",
     "words": [
       {
         "g": "מוֹלִיךְ"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:20",
-    "trans": "",
+    "trans": "신실한 자들의 입술을 없애시고, 늙은 자들의 분별(타암)을 취하시는 이,",
     "words": [
       {
         "g": "מֵסִיר"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:21",
-    "trans": "",
+    "trans": "귀족들 위에 멸시를 쏟으시고, 강한 자들의 띠를 느슨하게 하시는 이,",
     "words": [
       {
         "g": "שׁוֹפֵךְ"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:22",
-    "trans": "",
+    "trans": "어둠에서 깊은 것들을 드러내시고, 죽음의 그늘(찰마웨트)을 빛으로 이끌어 내시는 이,",
     "words": [
       {
         "g": "מְגַלֶּה"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:23",
-    "trans": "",
+    "trans": "민족들을 크게 하시고 그들을 멸하시며, 민족들을 퍼지게 하시고 그들을 이끄시는 이,",
     "words": [
       {
         "g": "מַשְׂגִּיא"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:24",
-    "trans": "",
+    "trans": "땅의 백성의 머리들의 마음을 제거하시고, 길 없는 황무지(토후)에서 그들을 헤매게 하시는 이.",
     "words": [
       {
         "g": "מֵסִיר"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob12'] = [
   },
   {
     "ref": "욥기 12:25",
-    "trans": "",
+    "trans": "그들이 빛 없이 어둠 속에서 더듬고, 그가 그들을 술 취한 자처럼 헤매게 하신다.\"",
     "words": [
       {
         "g": "יְמַשְׁשׁוּ־חֹשֶׁךְ"

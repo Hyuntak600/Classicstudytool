@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   {
     "ref": "욥기 13:1",
-    "trans": "",
+    "trans": "\"보라, 내 눈이 모든 것을 보았고, 내 귀가 듣고 그것을 깨달았다.",
     "words": [
       {
         "g": "הֶן־כֹּל"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:2",
-    "trans": "",
+    "trans": "너희가 아는 것처럼 나도 아니, 나는 너희보다 못하지 않다.",
     "words": [
       {
         "g": "כְּדַעְתְּכֶם"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:3",
-    "trans": "",
+    "trans": "그러나 나는 전능자(샤다이)께 말하고, 하나님(엘)과 변론하기(호케아흐)를 원한다.",
     "words": [
       {
         "g": "אוּלָם"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:4",
-    "trans": "",
+    "trans": "그리고 너희는 거짓을 바르는 자들이요, 너희 모두는 헛된 의사들이다.",
     "words": [
       {
         "g": "וְאוּלָם"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:5",
-    "trans": "",
+    "trans": "오, 너희가 잠잠하고 잠잠하였다면(하하레쉬 타하리순)! 그러면 그것이 너희에게 지혜가 되었으리라.",
     "words": [
       {
         "g": "מִי־יִתֵּן"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:6",
-    "trans": "",
+    "trans": "이제 나의 변론(토카흐티)을 들으라, 그리고 내 입술의 다툼에 귀 기울이라.",
     "words": [
       {
         "g": "שִׁמְעוּ־נָא"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:7",
-    "trans": "",
+    "trans": "너희가 하나님(엘)을 위하여 불의를 말하겠으며, 그를 위하여 속임을 말하겠느냐?",
     "words": [
       {
         "g": "הַלְאֵל"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:8",
-    "trans": "",
+    "trans": "너희가 그의 얼굴을 들어 주겠느냐(편들겠느냐)? 하나님(엘)을 위하여 너희가 다투겠느냐?",
     "words": [
       {
         "g": "הֲפָנָיו"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:9",
-    "trans": "",
+    "trans": "그가 너희를 살피시면 좋겠느냐? 사람(에노쉬)을 속이듯이 너희가 그를 속이겠느냐?",
     "words": [
       {
         "g": "הֲטוֹב"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:10",
-    "trans": "",
+    "trans": "그가 너희를 책망하고 책망하시리니(호케아흐 요키아흐), 만일 너희가 몰래 얼굴을 들어 준다면.",
     "words": [
       {
         "g": "הוֹכֵחַ"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:11",
-    "trans": "",
+    "trans": "그의 높으심이 너희를 놀라게 하지 않겠느냐? 그리고 그의 두려움이 너희 위에 떨어지지 않겠느냐?",
     "words": [
       {
         "g": "הֲלֹא"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:12",
-    "trans": "",
+    "trans": "너희의 기억할 말들(지크로네켐)은 재의 속담들이요, 너희의 방패들은 진흙의 방패들이다.",
     "words": [
       {
         "g": "זִכְרֹנֵיכֶם"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:13",
-    "trans": "",
+    "trans": "잠잠하라, 나를 놓아두라, 그러면 내가 말하리라. 무엇이든 내 위에 지나가라.",
     "words": [
       {
         "g": "הַחֲרִישׁוּ"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:14",
-    "trans": "",
+    "trans": "어찌하여 내가 내 살을 내 이에 물고, 내 생명(네페쉬)을 내 손바닥에 두겠느냐?",
     "words": [
       {
         "g": "עַל־מָה"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:15",
-    "trans": "",
+    "trans": "보라, 그가 나를 죽이실지라도 내가 그를 기다리리라(케티브 로, 곧 \"소망이 없으나\"; 케레 로, 곧 \"그를\"). 다만 나의 길들을 그의 얼굴 앞에서 변론하리라.",
     "words": [
       {
         "g": "הֵן"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:16",
-    "trans": "",
+    "trans": "또한 그것이 나에게 구원이 되리니, 불경건한 자(하네프)는 그의 얼굴 앞에 오지 못하기 때문이다.",
     "words": [
       {
         "g": "גַּם־הוּא־לִי"
@@ -406,7 +406,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:17",
-    "trans": "",
+    "trans": "나의 말을 듣고 들으라(쉼우 샤모아), 그리고 나의 선언이 너희의 귀에 (들어가게 하라).",
     "words": [
       {
         "g": "שִׁמְעוּ"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:18",
-    "trans": "",
+    "trans": "보라, 내가 재판(미쉬파트)을 준비하였으니, 내가 의로울 줄을 내가 안다.",
     "words": [
       {
         "g": "הִנֵּה־נָא"
@@ -453,7 +453,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:19",
-    "trans": "",
+    "trans": "누가 나와 다투겠느냐? 이제 내가 잠잠하면 숨을 거두리라.",
     "words": [
       {
         "g": "מִי־הוּא"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:20",
-    "trans": "",
+    "trans": "다만 두 가지를 나에게 행하지 마소서. 그러면 내가 당신의 얼굴에서 숨지 않으리이다.",
     "words": [
       {
         "g": "אַךְ־שְׁתַּיִם"
@@ -506,7 +506,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:21",
-    "trans": "",
+    "trans": "당신의 손을 내게서 멀리하시고, 당신의 두려움이 나를 놀라게 하지 않게 하소서.",
     "words": [
       {
         "g": "כַּפְּךָ"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:22",
-    "trans": "",
+    "trans": "그리고 부르소서, 그러면 내가 대답하리이다. 또는 내가 말하리니, 나에게 답하소서.",
     "words": [
       {
         "g": "וּקְרָא"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:23",
-    "trans": "",
+    "trans": "나의 죄악들(아우오놋)과 죄들이 얼마나 됩니까? 나의 허물(피쉬이)과 나의 죄를 나에게 알게 하소서.",
     "words": [
       {
         "g": "כַּמָּה"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:24",
-    "trans": "",
+    "trans": "어찌하여 당신의 얼굴을 숨기시고, 나를 당신의 원수로 여기십니까?",
     "words": [
       {
         "g": "לָמָּה־פָנֶיךָ"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:25",
-    "trans": "",
+    "trans": "날리는 잎을 당신께서 놀라게 하시며, 마른 검불을 쫓으십니까?",
     "words": [
       {
         "g": "הֶעָלֶה"
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:26",
-    "trans": "",
+    "trans": "당신께서 나를 향하여 쓴 것들을 쓰시고, 내 젊은 시절의 죄악들을 나에게 상속하게 하십니다.",
     "words": [
       {
         "g": "כִּי־תִכְתֹּב"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:27",
-    "trans": "",
+    "trans": "그리고 당신께서 내 발을 차꼬에 두시고, 나의 모든 길들을 지키시며, 내 발바닥의 뿌리들(발자국) 둘레에 금을 그으십니다.",
     "words": [
       {
         "g": "וְתָשֵׂם"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob13'] = [
   },
   {
     "ref": "욥기 13:28",
-    "trans": "",
+    "trans": "그리고 그는 썩은 것처럼 낡아지니, 좀이 먹은 옷과 같습니다.\"",
     "words": [
       {
         "g": "וְהוּא"
