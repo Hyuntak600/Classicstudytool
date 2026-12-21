@@ -23649,5 +23649,12 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
   tidyQuiz();
 })();
 </script>
+<style id="sj-fc-caret-css">
+/* 카드 창 입력칸: 가운데 맞춤이라 깜빡이는 커서가 '뜻 입력' 안내 글자 한가운데에 겹쳤다(운영자 2026-12-22).
+   누르면 안내 글자를 흐리게 지우고, 커서 높이는 글자 크기에 맞춘다 */
+#vocabFlashModalOverlay .fc-in{line-height:1.3!important;padding:8px 4px 6px!important;caret-color:var(--text-main)}
+#vocabFlashModalOverlay .fc-in::placeholder{color:var(--text-faint,var(--text-sub));opacity:1;transition:opacity .18s ease}
+#vocabFlashModalOverlay .fc-in:focus::placeholder{opacity:0}
+</style>
 </body>
 </html>
