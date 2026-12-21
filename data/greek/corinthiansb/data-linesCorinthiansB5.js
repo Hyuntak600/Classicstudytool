@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   {
     "ref": "고린도후서 5:1",
-    "trans": "",
+    "trans": "이는 만일 땅에 있는 우리의 장막(스케노스) 집이 무너지면(카탈뤼테), 하나님으로부터 받는 건물, 곧 손으로 짓지 않은(아케이로포이에토스) 영원한 집이 하늘에 우리에게 있는 줄을 우리가 알기 때문이다",
     "words": [
       {
         "g": "Οἴδαμεν"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:2",
-    "trans": "",
+    "trans": "그리고 우리가 이 (장막) 안에서 탄식하며(스테나조멘) 하늘로부터 오는 우리의 처소(오이케테리온)를 덧입기(에펜뒤사스타이)를 간절히 바란다(에피포툰테스)",
     "words": [
       {
         "g": "καὶ"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:3",
-    "trans": "",
+    "trans": "정말로 우리가 입고 있어서(엔뒤사메노이) 벗은 자들(귐노이)로 발견되지 않는다면 그러하다",
     "words": [
       {
         "g": "εἴ"
@@ -148,7 +148,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:4",
-    "trans": "",
+    "trans": "이는 장막 안에 있는 우리가 짓눌려(바루메노이) 탄식하기 때문이니, 이는 우리가 벗고자(엑뒤사스타이) 하는 것이 아니요 덧입고자 하는 것이니, 죽을 것이 생명에 삼켜지게(카타포테) 하려는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:5",
-    "trans": "",
+    "trans": "그런데 바로 이것을 위하여 우리를 만드신(카테르가사메노스) 이는 하나님이시니, 그가 우리에게 성령을 보증(아르라본)으로 주셨다",
     "words": [
       {
         "g": "ὁ"
@@ -276,7 +276,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:6",
-    "trans": "",
+    "trans": "그러므로 우리가 항상 담대하고(타르룬테스), 몸 안에 거하는(엔데문테스) 동안에는 주로부터 떠나 있는(에크데무멘) 줄을 아나니",
     "words": [
       {
         "g": "Θαρροῦντες"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:7",
-    "trans": "",
+    "trans": "이는 우리가 믿음으로 걷고 보는 것(에이도스)으로 걷지 않기 때문이다",
     "words": [
       {
         "g": "διὰ"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:8",
-    "trans": "",
+    "trans": "그런데 우리가 담대하여 차라리 몸에서 떠나 주와 함께 거하기를 더 원한다(유도쿠멘)",
     "words": [
       {
         "g": "Θαρροῦμεν"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:9",
-    "trans": "",
+    "trans": "그러므로 우리는 몸 안에 거하든지 떠나 있든지 그를 기쁘시게 하는 자들이 되기를 힘쓴다(필로티무메타)",
     "words": [
       {
         "g": "διὸ"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:10",
-    "trans": "",
+    "trans": "이는 우리가 다 그리스도의 심판대(베마) 앞에 드러나야 하기 때문이니, 이는 각 사람이 몸으로 행한 것을 따라, 선이든 악(파울론)이든 받게(코미세타이) 하려는 것이다",
     "words": [
       {
         "g": "τοὺς"
@@ -521,7 +521,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:11",
-    "trans": "",
+    "trans": "그러므로 우리가 주를 두려워함(포보스)을 알므로 사람들을 설득하고(페이토멘), 하나님께는 우리가 드러나 있다(페파네로메타). 그리고 너희의 양심에도 우리가 드러나 있기를 바란다",
     "words": [
       {
         "g": "Εἰδότες"
@@ -585,7 +585,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:12",
-    "trans": "",
+    "trans": "우리가 다시 너희에게 우리 자신을 추천하는 것이 아니요, 오히려 우리를 위하여 자랑할 기회(아포르메)를 너희에게 주는 것이니, 이는 너희가 마음으로 하지 않고 외모(프로소폰)로 자랑하는 자들에게 (대답할 것을) 가지게 하려는 것이다",
     "words": [
       {
         "g": "οὐ"
@@ -661,7 +661,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:13",
-    "trans": "",
+    "trans": "이는 우리가 미쳤다면(엑세스테멘) 하나님을 위한 것이요, 정신이 온전하다면(소프로누멘) 너희를 위한 것이기 때문이다",
     "words": [
       {
         "g": "Εἴτε"
@@ -689,7 +689,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:14",
-    "trans": "",
+    "trans": "이는 그리스도의 사랑이 우리를 붙들고 있기(쉬네케이) 때문이니, 우리가 이것을 판단하였으니(크리난타스), 곧 한 분이 모든 사람을 위하여 죽으셨으므로 모든 사람이 죽었다는 것이다",
     "words": [
       {
         "g": "ἡ"
@@ -750,7 +750,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:15",
-    "trans": "",
+    "trans": "그리고 그가 모든 사람을 위하여 죽으셨으니, 이는 살아 있는 자들이 더 이상 자신을 위하여 살지 않고, 그들을 위하여 죽으셨다가 일으켜지신 이를 위하여 살게 하려는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -808,7 +808,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:16",
-    "trans": "",
+    "trans": "그러므로 우리가 이제부터는 아무도 육을 따라 알지 않는다. 비록 우리가 그리스도도 육을 따라 알았으나, 이제는 더 이상 그렇게 알지 않는다",
     "words": [
       {
         "g": "Ὥστε"
@@ -872,7 +872,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:17",
-    "trans": "",
+    "trans": "그러므로 누구든지 그리스도 안에 있으면 새로운 피조물(카이네 크티시스)이다. 옛것들(아르카이아)은 지나갔다(파렐텐). 보라, 새것들이 되었다",
     "words": [
       {
         "g": "ὥστε"
@@ -918,7 +918,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:18",
-    "trans": "",
+    "trans": "그런데 모든 것이 하나님으로부터 났으니, 그는 그리스도를 통하여 우리를 자기와 화목하게 하시고(카탈락산토스) 우리에게 화목(카탈라게)의 직분을 주셨다",
     "words": [
       {
         "g": "Τὰ"
@@ -982,7 +982,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:19",
-    "trans": "",
+    "trans": "곧 하나님께서 그리스도 안에서 세상을 자기와 화목하게 하시며, 그들에게 그들의 범죄들(파랍토마타)을 따져 두지(로기조메노스) 않으시고, 화목의 말씀을 우리 안에 두셨다는 것이다",
     "words": [
       {
         "g": "ὡς"
@@ -1058,7 +1058,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:20",
-    "trans": "",
+    "trans": "그러므로 우리가 그리스도를 대신하여 사신이 되어(프레스뷰오멘) 하나님께서 우리를 통하여 권하시는 것같이 한다. 우리가 그리스도를 대신하여 간청한다(데오메타). 너희는 하나님과 화목하라",
     "words": [
       {
         "g": "Ὑπὲρ"
@@ -1113,7 +1113,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB5'] = [
   },
   {
     "ref": "고린도후서 5:21",
-    "trans": "",
+    "trans": "그가 죄를 알지 못하신 이를 우리를 위하여 죄로 삼으셨으니, 이는 우리가 그 안에서 하나님의 의가 되게 하려는 것이다",
     "words": [
       {
         "g": "τὸν"

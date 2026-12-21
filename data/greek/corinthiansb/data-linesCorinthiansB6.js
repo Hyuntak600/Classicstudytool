@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   {
     "ref": "고린도후서 6:1",
-    "trans": "",
+    "trans": "그런데 우리가 함께 일하는 자들(쉬네르군테스)로서 또한 권한다. 너희가 하나님의 은혜를 헛되이(에이스 케논) 받지 말라",
     "words": [
       {
         "g": "Συνεργοῦντες"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:2",
-    "trans": "",
+    "trans": "이는 그가 말씀하시기를 \"받아들여질 만한 때(카이로스 데크토스)에 내가 너를 들었고, 구원의 날에 내가 너를 도왔다\" 하시기 때문이다. 보라, 지금은 크게 받아들여질 만한(유프로스데크토스) 때요, 보라, 지금은 구원의 날이다",
     "words": [
       {
         "g": "λέγει"
@@ -117,7 +117,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:3",
-    "trans": "",
+    "trans": "우리가 아무 일에도 아무 걸림(프로스코페)을 주지 않으니, 이는 이 직분이 흠잡히지(모메테) 않게 하려는 것이다",
     "words": [
       {
         "g": "Μηδεμίαν"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:4",
-    "trans": "",
+    "trans": "오히려 모든 일에 하나님의 일꾼들로서 우리 자신을 추천하니, 많은 인내와 환난들과 궁핍들(아낭카이)과 곤고들(스테노코리아이)과",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:5",
-    "trans": "",
+    "trans": "매 맞음들(플레가이)과 갇힘들(퓔라카이)과 소동들(아카타스타시아이)과 수고들과 잠 못 잠들(아그뤼프니아이)과 굶음들(네스테이아이)과",
     "words": [
       {
         "g": "ἐν"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:6",
-    "trans": "",
+    "trans": "깨끗함(하그노테스)과 지식과 오래 참음과 친절함(크레스토테스)과 성령과 거짓 없는 사랑과",
     "words": [
       {
         "g": "ἐν"
@@ -304,7 +304,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:7",
-    "trans": "",
+    "trans": "진리의 말씀과 하나님의 능력으로 하고, 오른손과 왼손에 든 의의 무기들(호플라)로 하며",
     "words": [
       {
         "g": "ἐν"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:8",
-    "trans": "",
+    "trans": "영광과 부끄러움으로, 악평(뒤스페미아)과 호평(유페미아)으로 한다. 속이는 자들(플라노이) 같으나 참되고",
     "words": [
       {
         "g": "διὰ"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:9",
-    "trans": "",
+    "trans": "알려지지 않은 자들 같으나 잘 알려진 자들이요, 죽어 가는 자들 같으나 보라, 우리가 살아 있고, 징계를 받는 자들 같으나 죽임을 당하지 않고",
     "words": [
       {
         "g": "ὡς"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:10",
-    "trans": "",
+    "trans": "근심하는 자들 같으나 항상 기뻐하고, 가난한 자들 같으나 많은 사람을 부요하게 하고(플루티존테스), 아무것도 없는 자들 같으나 모든 것을 가진 자들(카테콘테스)이다",
     "words": [
       {
         "g": "ὡς"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:11",
-    "trans": "",
+    "trans": "고린도 사람들(코린티오이)아, 우리 입이 너희를 향하여 열렸고, 우리 마음이 넓어졌다(페플라튄타이)",
     "words": [
       {
         "g": "Τὸ"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:12",
-    "trans": "",
+    "trans": "너희가 우리 안에서 좁아진(스테노코레이스테) 것이 아니요, 너희의 속마음(스플랑크나)에서 좁아진 것이다",
     "words": [
       {
         "g": "οὐ"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:13",
-    "trans": "",
+    "trans": "그런데 내가 자녀들에게 말하듯이 말하니, 같은 보답(안티미스티아)으로 너희도 넓어지라(플라튄테테)",
     "words": [
       {
         "g": "τὴν"
@@ -617,7 +617,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:14",
-    "trans": "",
+    "trans": "믿지 않는 자들과 맞지 않는 멍에를 함께 메지(헤테로쥐군테스) 말라. 이는 의와 불법이 무슨 함께함(메토케)이 있으며, 빛과 어둠이 무슨 사귐(코이노니아)이 있겠느냐?",
     "words": [
       {
         "g": "Μὴ"
@@ -672,7 +672,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:15",
-    "trans": "",
+    "trans": "그리고 그리스도와 벨리알(벨리아르)이 무슨 조화(쉼포네시스)가 있으며, 믿는 자와 믿지 않는 자가 무슨 몫(메리스)이 있겠느냐?",
     "words": [
       {
         "g": "τίς"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:16",
-    "trans": "",
+    "trans": "그리고 하나님의 성전과 우상들이 무슨 일치(쉉카타테시스)가 있겠느냐? 이는 우리가 살아 계신 하나님의 성전이기 때문이니, 하나님께서 말씀하신 것과 같다. \"내가 그들 안에 거하며(에노이케소) 그들 가운데 걸어 다닐(엠페리파테소) 것이요, 나는 그들의 하나님이 되고 그들은 나의 백성이 되리라",
     "words": [
       {
         "g": "τίς"
@@ -818,7 +818,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:17",
-    "trans": "",
+    "trans": "그러므로 너희는 그들 가운데서 나오고 따로 구별되라(아포리스테테), 주께서 말씀하신다. 그리고 부정한 것을 만지지 말라. 그리하면 내가 너희를 받아들이리라(에이스덱소마이)",
     "words": [
       {
         "g": "Διὸ"
@@ -873,7 +873,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansB6'] = [
   },
   {
     "ref": "고린도후서 6:18",
-    "trans": "",
+    "trans": "그리고 나는 너희에게 아버지가 되고 너희는 나에게 아들들과 딸들이 되리라, 전능하신 주(퀴리오스 판토크라토르)께서 말씀하신다\"",
     "words": [
       {
         "g": "Καὶ"
