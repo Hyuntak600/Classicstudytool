@@ -22,6 +22,15 @@ export async function verifySignature(raw, header, key, now = Date.now()) {
   return h1.some(v => v && v.length === want.length && [...v].reduce((d, c, i) => d | (c.charCodeAt(0) ^ want.charCodeAt(i)), 0) === 0);
 }
 
+// 결제 표식(2026-12-22): 결제 창의 custom_data.user_id 는 브라우저가 정하는 값이라 그대로 믿으면 남의 계정에 구독을 붙일 수 있다.
+// 서버가 그 계정에만 주는 서명(tag = HMAC(SUBJECT_KEY, "paddle-tag:" + 계정 번호) 앞 32자, /api/me 의 payTag)이 맞을 때만 계정 번호를 믿는다.
+// 서명이 없거나 틀리면 이미 아는 구독 번호(paddle_sub_id)로만 찾는다 — 표식 이전 구독의 이후 이벤트도 그대로 처리된다.
+export async function payTag(env, userId) {
+  const k = await secret(env, 'SUBJECT_KEY');
+  if (!k || k.length < 32 || typeof userId !== 'string' || !userId) return null;
+  return hex(await hmacRaw(k, 'paddle-tag:' + userId)).slice(0, 32);
+}
+function same(a, b) { return typeof a === 'string' && typeof b === 'string' && a.length === b.length && [...a].reduce((d, c, i) => d | (c.charCodeAt(0) ^ b.charCodeAt(i)), 0) === 0; }
 export async function webhook(request, env, now = Date.now(), fetcher = fetch) {
   const raw = await request.text();
   if (raw.length > MAX_WEBHOOK) return j({ error: 'too-large' }, 413);
@@ -31,7 +40,9 @@ export async function webhook(request, env, now = Date.now(), fetcher = fetch) {
   let ev; try { ev = JSON.parse(raw); } catch (e) { return j({ error: 'bad-json' }, 400); }
   if (!ev || typeof ev.event_type !== 'string' || !ev.event_type.startsWith('subscription.') || !ev.data) return j({ ok: true });   // 다른 이벤트는 받기만 한다
   const d = ev.data;
-  let userId = d.custom_data && typeof d.custom_data.user_id === 'string' ? d.custom_data.user_id : null;
+  const cd = d.custom_data && typeof d.custom_data === 'object' ? d.custom_data : {};
+  let userId = null;
+  if (typeof cd.user_id === 'string' && same(cd.tag, await payTag(env, cd.user_id))) userId = cd.user_id;
   if (!userId && d.id) { const r = await env.DB.prepare('SELECT user_id FROM subscriptions WHERE paddle_sub_id = ?').bind(d.id).first(); userId = r && r.user_id; }
   if (!userId || !d.id || !d.customer_id || !d.status) return j({ ok: true, ignored: 'no-user' });
   const at = Date.parse(ev.occurred_at) || now;
