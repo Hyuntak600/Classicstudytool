@@ -2543,4 +2543,6 @@
 "Pro로 바뀌었어요.":"Ora hai Pro.",
 "결제 창을 열지 못했어요. 잠시 뒤 다시 시도해 주세요.":"Impossibile aprire il pagamento. Riprova tra poco.",
 "구독 관리 화면을 열지 못했어요. 잠시 뒤 다시 시도해 주세요.":"Impossibile aprire la gestione dell’abbonamento. Riprova tra poco.",
-"구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.":"Disdici prima l’abbonamento. Puoi farlo da Gestisci abbonamento."}
+"구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.":"Disdici prima l’abbonamento. Puoi farlo da Gestisci abbonamento.",
+"남은 체험이 끝나는 {0}에 첫 결제가 돼요. 그 전에 해지하면 결제되지 않아요.":"Il primo pagamento sarà il {0}, alla fine della prova. Se disdici prima, non ti verrà addebitato nulla.",
+"{0}에 첫 결제가 돼요.":"Primo pagamento il {0}."}

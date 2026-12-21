@@ -22,7 +22,7 @@ export async function verifySignature(raw, header, key, now = Date.now()) {
   return h1.some(v => v && v.length === want.length && [...v].reduce((d, c, i) => d | (c.charCodeAt(0) ^ want.charCodeAt(i)), 0) === 0);
 }
 
-export async function webhook(request, env, now = Date.now()) {
+export async function webhook(request, env, now = Date.now(), fetcher = fetch) {
   const raw = await request.text();
   if (raw.length > MAX_WEBHOOK) return j({ error: 'too-large' }, 413);
   const key = await secret(env, 'PADDLE_WEBHOOK_SECRET');
@@ -48,12 +48,31 @@ export async function webhook(request, env, now = Date.now()) {
     console.error('paddle webhook', e && e.message);   // 지운 계정 등: Paddle 이 계속 다시 보내지 않게 200
     return j({ ok: true, ignored: 'db' });
   }
+  // 체험 중에 구독했으면 첫 결제는 우리 체험이 끝나는 날(운영자 결정 2026-12-21).
+  // 체험용 가격(14일)으로 만들어진 구독의 다음 결제일을 남은 체험 끝으로 옮긴다. 옮긴 뒤 오는 updated 는 차이가 없어 다시 옮기지 않는다.
+  if (d.status === 'trialing' && d.next_billed_at) await alignTrial(env, userId, d.id, Date.parse(d.next_billed_at), now, fetcher);
   return j({ ok: true });
+}
+
+const HOUR = 3600000;
+export async function alignTrial(env, userId, subId, nextBilled, now, fetcher = fetch) {
+  const u = await env.DB.prepare('SELECT trial_ends_at FROM users WHERE id = ?').bind(userId).first();
+  const end = u && u.trial_ends_at;
+  if (!end || end < now + HOUR || !nextBilled || Math.abs(nextBilled - end) < HOUR) return false;   // Paddle 은 30분 뒤부터만 받는다
+  const key = await secret(env, 'PADDLE_API_KEY');
+  if (!key) return false;
+  const r = await fetcher(`${apiBase(env)}/subscriptions/${encodeURIComponent(subId)}`, {
+    method: 'PATCH', headers: { authorization: 'Bearer ' + key, 'content-type': 'application/json' },
+    body: JSON.stringify({ next_billed_at: new Date(end).toISOString(), proration_billing_mode: 'do_not_bill' }) });
+  if (!r.ok) console.error('paddle trial align', r.status);
+  return r.ok;
 }
 
 export function config(env) {
   if (!env.PADDLE_CLIENT_TOKEN || !env.PADDLE_PRICE_MONTH || !env.PADDLE_PRICE_YEAR) return j({ error: 'not-configured' }, 503);
-  return j({ env: env.PADDLE_ENV === 'live' ? 'production' : 'sandbox', token: env.PADDLE_CLIENT_TOKEN, prices: { month: env.PADDLE_PRICE_MONTH, year: env.PADDLE_PRICE_YEAR } });
+  const prices = { month: env.PADDLE_PRICE_MONTH, year: env.PADDLE_PRICE_YEAR };
+  if (env.PADDLE_PRICE_MONTH_TRIAL && env.PADDLE_PRICE_YEAR_TRIAL) { prices.monthTrial = env.PADDLE_PRICE_MONTH_TRIAL; prices.yearTrial = env.PADDLE_PRICE_YEAR_TRIAL; }
+  return j({ env: env.PADDLE_ENV === 'live' ? 'production' : 'sandbox', token: env.PADDLE_CLIENT_TOKEN, prices });
 }
 
 export async function portal(user, env, fetcher = fetch) {

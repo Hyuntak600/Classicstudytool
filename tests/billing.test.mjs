@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import worker, { loginDone } from '../worker/index.js';
-import { verifySignature, portal } from '../worker/paddle.js';
+import { verifySignature, portal, webhook } from '../worker/paddle.js';
 import { hmacRaw } from '../worker/auth.js';
 import { makeD1 } from './d1-shim.mjs';
 
@@ -91,4 +91,26 @@ test('설정·포털: 공개 값만 주고, 포털은 API 키로 Paddle 에 묻�
   });
   assert.deepEqual(await r.json(), { url: 'https://customer-portal.paddle.com/x' });
   assert.equal((await portal({ sub: null }, e)).status, 404);
+});
+
+test('체험 중 구독: 다음 결제일을 남은 체험 끝으로 옮기고, 이미 맞으면 다시 옮기지 않는다', async () => {
+  const e = env(); const { cookie, userId } = await login(e);
+  const trialEnd = (await e.DB.prepare('SELECT trial_ends_at FROM users WHERE id = ?').bind(userId).first()).trial_ends_at;
+  const calls = [];
+  const f = async (u, opt) => { calls.push({ u, body: JSON.parse(opt.body) }); return Response.json({ data: {} }); };
+  const send = async nextBilled => {
+    const ev = subEv(userId, 'trialing'); ev.event_type = 'subscription.created'; ev.data.next_billed_at = new Date(nextBilled).toISOString();
+    const raw = JSON.stringify(ev), ts = Math.floor(Date.now() / 1000);
+    const req = new Request(`${ORIGIN}/api/paddle/webhook`, { method: 'POST', headers: { 'paddle-signature': `ts=${ts};h1=${hex(await hmacRaw(SECRET, ts + ':' + raw))}` }, body: raw });
+    return webhook(req, e, Date.now(), f);
+  };
+  await send(Date.now() + 14 * 86400000 + 5 * 3600000);   // Paddle 의 14일 체험이 우리 체험보다 몇 시간 늦음
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].u, 'https://sandbox-api.paddle.com/subscriptions/sub_1');
+  assert.deepEqual(calls[0].body, { next_billed_at: new Date(trialEnd).toISOString(), proration_billing_mode: 'do_not_bill' });
+  await send(trialEnd);   // 옮긴 뒤 오는 이벤트
+  assert.equal(calls.length, 1, '다시 옮기지 않는다');
+  assert.equal((await me(e, cookie)).plan, 'pro');
+  const c = await (await worker.fetch(new Request(`${ORIGIN}/api/billing/config`), { ...e, PADDLE_PRICE_MONTH_TRIAL: 'pri_mt', PADDLE_PRICE_YEAR_TRIAL: 'pri_yt' })).json();
+  assert.deepEqual(c.prices, { month: 'pri_m', year: 'pri_y', monthTrial: 'pri_mt', yearTrial: 'pri_yt' });
 });
