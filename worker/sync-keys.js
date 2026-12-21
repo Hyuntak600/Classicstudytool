@@ -14,13 +14,14 @@
 //                                       받을 때 덮어쓰지 않고 합친다(SJ_score.mergeRows). 지우는 행은 보내지 않는다
 //   vocabLog␟YYYY-MM-DD              → [학습 수, 정답 수]
 //   bookmarks␟칸::ref                 → {t}
+//   readPos␟화면id                    → 읽던 위치 {idx: 행 번호, max: 가장 멀리 읽은 행, t} (localStorage readState.ch 를 옮겨 둔 것)
 //   userLines␟데이터변수␟ref           → 행 객체 (IndexedDB classicsUserData/kv 'userLines')
 
 export const SEP = '\u001f';
 export const PREFIX_KEYS = ['memo::', 'memoc::', 'memof::', 'scan::', 'mytrans::'];
 export const BOOK_ARRAY_KEYS = ['vocabData', 'vocabQuizSessions'];
 export const BOOK_MAP_KEYS = ['vocabMemorized', 'vocabSrs', 'vocabScore'];
-export const FLAT_MAP_KEYS = ['vocabLog', 'bookmarks'];
+export const FLAT_MAP_KEYS = ['vocabLog', 'bookmarks', 'readPos'];
 export const USER_LINES_KEY = 'userLines';
 export const MAX_KEY = 512;
 export const MAX_VALUE = 64 * 1024;
@@ -182,6 +183,12 @@ export function resolveRow(k, localV, serverV, localT, serverT) {
       out[dir] = !x ? y : !y ? x : ((+y.t || 0) > (+x.t || 0) ? y : x);
     }
     return merged(localV, serverV, JSON.stringify(out));
+  }
+  if (head === 'readPos') {   // 읽던 위치: 더 읽은 쪽(행 번호가 큰 쪽), 가장 멀리 읽은 행도 큰 쪽
+    const a = parse(localV), b = parse(serverV);
+    if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return { use: later };
+    const far = (+b.idx || 0) > (+a.idx || 0) ? b : a;
+    return merged(localV, serverV, JSON.stringify({ idx: +far.idx || 0, max: Math.max(+a.max || 0, +b.max || 0, +a.idx || 0, +b.idx || 0), t: Math.max(+a.t || 0, +b.t || 0) }));
   }
   if (head === 'vocabLog') {
     const a = parse(localV), b = parse(serverV);

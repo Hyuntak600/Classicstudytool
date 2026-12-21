@@ -10846,7 +10846,40 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
 /* ---------- 읽기 상태 / 이어 읽기 / 빠른 검색 ---------- */
 const READ_KEY = 'readState';
 function readState() { try { return JSON.parse(localStorage.getItem(READ_KEY) || '{}'); } catch (e) { return {}; } }
-function writeState(st) { try { localStorage.setItem(READ_KEY, JSON.stringify(st)); } catch (e) {} }
+function writeState(st) {
+  // 읽던 위치 동기화(운영자 2026-12-22): 바뀐 화면만 readPos 에 {idx, max, t} 로 옮겨 둔다. readPos 는 동기화 대상, readState 는 아님
+  let prev = {}; try { prev = (readState().ch) || {}; } catch (e) {}
+  try { localStorage.setItem(READ_KEY, JSON.stringify(st)); } catch (e) {}
+  try {
+    const ch = st.ch || {}, changed = Object.keys(ch).filter(v => ch[v] && ch[v].idx > 0 && (!prev[v] || prev[v].idx !== ch[v].idx));
+    if (!changed.length) return;
+    const rp = JSON.parse(localStorage.getItem('readPos') || '{}') || {};
+    changed.forEach(v => { const o = rp[v] || {}; rp[v] = { idx: ch[v].idx, max: Math.max(+o.max || 0, ch[v].idx), t: Date.now() }; });
+    localStorage.setItem('readPos', JSON.stringify(rp));
+  } catch (e) {}
+}
+/* 다른 기기에서 받은 읽던 위치를 이 기기의 readState 에 반영. 가장 최근에 읽은 화면을 '이어 읽기'로 */
+window.SJ_readPosIn = function () {
+  let rp = {}; try { rp = JSON.parse(localStorage.getItem('readPos') || '{}') || {}; } catch (e) { return; }
+  const st = readState(); st.ch = st.ch || {};
+  let newest = null, nt = +(localStorage.getItem('sjLastViewAt') || 0);
+  Object.keys(rp).forEach(v => {
+    const o = rp[v]; if (!o || !(o.idx > 0)) return;
+    (st.ch[v] = st.ch[v] || {}).idx = o.idx;
+    if ((+o.t || 0) > nt) { nt = +o.t; newest = v; }
+  });
+  try { localStorage.setItem(READ_KEY, JSON.stringify(st)); } catch (e) {}   // writeState 를 거치지 않는다(다시 올리지 않게)
+  if (newest) { try { localStorage.setItem('sjLastView', newest); localStorage.setItem('sjLastViewAt', String(nt)); } catch (e) {} }
+};
+/* 처음 한 번: 이미 있던 읽던 위치를 readPos 로 옮긴다(t 0 = 다른 기기 기록보다 앞서지 않게) */
+(function () {
+  try {
+    if (localStorage.getItem('readPos') != null) return;
+    const ch = readState().ch || {}, rp = {};
+    Object.keys(ch).forEach(v => { if (ch[v] && ch[v].idx > 0) rp[v] = { idx: ch[v].idx, max: ch[v].idx, t: 0 }; });
+    if (Object.keys(rp).length) localStorage.setItem('readPos', JSON.stringify(rp));
+  } catch (e) {}
+})();
 function chByView(viewId) { return STUDY_CHAPTERS.find(c => c.viewId === viewId); }
 function chLabel(viewId) { const h = document.querySelector('#' + viewId + ' h1'); return h ? h.textContent.replace(/\s+/g, ' ').trim() : viewId; }
 
@@ -20357,13 +20390,14 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 //                                       받을 때 덮어쓰지 않고 합친다(SJ_score.mergeRows). 지우는 행은 보내지 않는다
 //   vocabLog␟YYYY-MM-DD              → [학습 수, 정답 수]
 //   bookmarks␟칸::ref                 → {t}
+//   readPos␟화면id                    → 읽던 위치 {idx: 행 번호, max: 가장 멀리 읽은 행, t} (localStorage readState.ch 를 옮겨 둔 것)
 //   userLines␟데이터변수␟ref           → 행 객체 (IndexedDB classicsUserData/kv 'userLines')
 
 const SEP = '\u001f';
 const PREFIX_KEYS = ['memo::', 'memoc::', 'memof::', 'scan::', 'mytrans::'];
 const BOOK_ARRAY_KEYS = ['vocabData', 'vocabQuizSessions'];
 const BOOK_MAP_KEYS = ['vocabMemorized', 'vocabSrs', 'vocabScore'];
-const FLAT_MAP_KEYS = ['vocabLog', 'bookmarks'];
+const FLAT_MAP_KEYS = ['vocabLog', 'bookmarks', 'readPos'];
 const USER_LINES_KEY = 'userLines';
 const MAX_KEY = 512;
 const MAX_VALUE = 64 * 1024;
@@ -20526,6 +20560,12 @@ function resolveRow(k, localV, serverV, localT, serverT) {
     }
     return merged(localV, serverV, JSON.stringify(out));
   }
+  if (head === 'readPos') {   // 읽던 위치: 더 읽은 쪽(행 번호가 큰 쪽), 가장 멀리 읽은 행도 큰 쪽
+    const a = parse(localV), b = parse(serverV);
+    if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return { use: later };
+    const far = (+b.idx || 0) > (+a.idx || 0) ? b : a;
+    return merged(localV, serverV, JSON.stringify({ idx: +far.idx || 0, max: Math.max(+a.max || 0, +b.max || 0, +a.idx || 0, +b.idx || 0), t: Math.max(+a.t || 0, +b.t || 0) }));
+  }
   if (head === 'vocabLog') {
     const a = parse(localV), b = parse(serverV);
     if (!Array.isArray(a) || !Array.isArray(b)) return { use: later };
@@ -20548,6 +20588,8 @@ function merged(localV, serverV, v) {
   function saveDirty() { try { rawSet.call(LS, DIRTY_KEY, JSON.stringify(Object.keys(dirty))); } catch (e) {} }
   try { (JSON.parse(LS.getItem(DIRTY_KEY) || '[]') || []).forEach(function (k) { dirty[k] = 1; }); } catch (e) {}
   // 키마다 이 기기에서 마지막으로 고친 시각(두 기기가 같은 행을 고쳤을 때 나중 쪽을 고르려고). 서버로 가지 않음
+  // 읽던 위치(readPos)는 2026-12-22 에 동기화 대상이 됐다: 이미 켜 둔 기기는 처음 한 번 올린다
+  try { if (LS.getItem(ON_KEY) === '1' && LS.getItem('readPos') != null && LS.getItem('sjReadPosSent') !== '1') { dirty.readPos = 1; rawSet.call(LS, 'sjReadPosSent', '1'); rawSet.call(LS, DIRTY_KEY, JSON.stringify(Object.keys(dirty))); } } catch (e) {}
   var AT_KEY = 'sjSyncDirtyAt', dirtyAt = {};
   try { dirtyAt = JSON.parse(LS.getItem(AT_KEY) || '{}') || {}; } catch (e) { dirtyAt = {}; }
   function saveAt() { try { rawSet.call(LS, AT_KEY, JSON.stringify(dirtyAt)); } catch (e) {} }
@@ -20656,6 +20698,7 @@ function merged(localV, serverV, v) {
     var next = joined || '{}';
     if (head === USER_LINES_KEY) { try { saveUserLines(JSON.parse(next)); lastUlVer = ulVer(); } catch (e) {} }
     else rawSet.call(LS, head, next);
+    if (head === 'readPos' && window.SJ_readPosIn) { try { SJ_readPosIn(); } catch (e) {} }
     return items.length;
   }
 
@@ -21892,7 +21935,7 @@ dialog#sjAcct a:hover{color:var(--ax-on)}
     { v: 'view-meta1', lang: 'Latina', t: 'In nova fert animus' }
   ];
   var o = window.showStudyView;
-  if (typeof o === 'function') window.showStudyView = showStudyView = function (id) { try { localStorage.setItem('sjLastView', id); } catch (e) {} return o.apply(this, arguments); };
+  if (typeof o === 'function') window.showStudyView = showStudyView = function (id) { try { localStorage.setItem('sjLastView', id); localStorage.setItem('sjLastViewAt', String(Date.now())); } catch (e) {} return o.apply(this, arguments); };
   function lastView() {
     var id = null; try { id = localStorage.getItem('sjLastView'); } catch (e) {}
     if (!id) { var k = Object.keys((readState().ch) || {}).filter(function (x) { var m = readState().ch[x]; return m && m.idx > 0; }); id = k[k.length - 1] || null; }
