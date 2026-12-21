@@ -20288,14 +20288,14 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 /* 4. 서재 표지: 마우스를 올리면 살짝 떠오르며 빛이 표지 위를 한 번 지나간다 */
 #view-hub .bookshelf .book-row .shelf-head{transition:transform .35s var(--mo-ease),box-shadow .25s}
 #view-hub .bookshelf .book-row .shelf-head::before{display:block!important;content:""!important;position:absolute;inset:0;z-index:2!important;opacity:1!important;mix-blend-mode:normal!important;border-radius:inherit!important;pointer-events:none;
-  background:linear-gradient(115deg,transparent 35%,rgba(255,250,235,.26) 48%,rgba(170,195,255,.1) 54%,transparent 64%) no-repeat!important;background-size:250% 100%!important;background-position:120% 0!important;transition:background-position 0s .5s}
-#view-hub .bookshelf .book-row .shelf-head:hover::before,#view-hub .bookshelf .book-row .shelf-head:focus-visible::before{background-position:-30% 0!important;transition:background-position .9s var(--mo-ease)}
+  inset:0 auto 0 0!important;width:60%!important;background:linear-gradient(115deg,transparent 20%,rgba(255,250,235,.26) 46%,rgba(170,195,255,.1) 56%,transparent 80%) no-repeat!important;transform:translateX(-110%);transition:transform 0s .5s}
+#view-hub .bookshelf .book-row .shelf-head:hover::before,#view-hub .bookshelf .book-row .shelf-head:focus-visible::before{transform:translateX(230%);transition:transform .9s var(--mo-ease)}
 #view-hub .bookshelf .book-row .shelf-head:hover{transform:translateY(-3px)}
 #view-hub .bookshelf .book-row .shelf-head:active{transform:translateY(-1px);transition-duration:.1s}
 
 /* 5. 화면이 바뀔 때: 아래에서 6px 올라오며 */
-:root body[data-nav] .view.active:not(#view-hub){animation:moViewIn .38s var(--mo-ease) both!important}
-@keyframes moViewIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+:root body[data-nav] .view.active:not(#view-hub){animation:moViewIn .18s ease-out both!important}
+@keyframes moViewIn{from{opacity:.4}to{opacity:1}}
 #view-hub .hub-header .uv-hub-sub{animation:moInk .7s var(--mo-ease) .1s backwards}
 @keyframes moInk{from{clip-path:inset(-6px 100% -6px 0)}to{clip-path:inset(-6px 0 -6px 0)}}
 
@@ -20334,7 +20334,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 
 /* 6-3. AI 티 걷기(운영자 2026-12-21 "다 고쳐") */
 /* ① 읽기 화면 뒤로 단추가 둘(위 '← 서재로' + 컨트롤 줄 '← 서재') → 컨트롤 줄 하나만 */
-.view:has(.controls-row .cr-back)>.back-link{display:none!important}
+.view.mo-crb>.back-link{display:none!important}
 /* ③ 글자 기호(☆★·✓) → 그린 아이콘. 글자는 화면낭독기용으로 남기고 눈에는 아이콘만 */
 .vocab-save-btn::before{content:"";display:inline-block;width:1em;height:1em;margin-right:.4em;vertical-align:-.14em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
 .vocab-save-btn.saved::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z' stroke='%23000' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z' stroke='%23000' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E")}
@@ -20390,7 +20390,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
     return true;
   }
   // 카드 화면은 처음 열 때 만들어진다 → 열릴 때까지 지켜본다
-  if (!hook()) { var mo = new MutationObserver(function () { if (hook()) mo.disconnect(); }); mo.observe(document.body, { childList: true, subtree: true }); }
+  if (!hook()) { var onc = function () { setTimeout(function () { if (hook()) document.removeEventListener('click', onc, true); }, 0); }; document.addEventListener('click', onc, true); }
 })();
 </script>
 <style id="sj-vocab3-css">
@@ -20796,7 +20796,7 @@ html #view-vocab,html #view-vocab-work,html #view-vocab-practice{max-width:min(1
     return x;
   };
   /* 작품 요약: 막대를 같은 두 색(외움=놋쇠)으로 */
-  if (!hook()) { var mo = new MutationObserver(function () { if (hook()) mo.disconnect(); }); mo.observe(document.body, { childList: true, subtree: true }); }
+  if (!hook()) { var onc = function () { setTimeout(function () { if (hook()) document.removeEventListener('click', onc, true); }, 0); }; document.addEventListener('click', onc, true); }
 })();
 </script>
 <style id="sj-wool-css">
@@ -20856,5 +20856,16 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 @media (max-width:560px){#view-vocab>.v3-run{padding:22px 22px!important}#view-vocab>.v3-run::before,#view-vocab>.v3-run::after{width:55%}#v3Works .vocab-work-item.vh2-w.v4::before{left:100px}#view-vocab .v4-today .v4-n{font-size:30px!important}}
 @media (prefers-reduced-motion:reduce){#v3Works .vocab-work-item.vh2-w.v4::after{transition:none}}
 </style>
+<script id="sj-perf-js">
+/* 가볍게(운영자 2026-12-21 "로딩과 렉"): 읽기 화면에 컨트롤 줄 뒤로 단추가 있으면 위 '← 서재로'를 숨기는 표시를, 클릭·뒤로가기 뒤 한 번만 붙인다 */
+(function () {
+  var t = 0;
+  function mark() { t = 0; var v = document.querySelector('.view.active'); if (v && !v.classList.contains('mo-crb') && v.querySelector('.controls-row .cr-back')) v.classList.add('mo-crb'); }
+  function soon() { if (!t) t = setTimeout(mark, 60); }
+  document.addEventListener('click', soon, true);
+  window.addEventListener('popstate', soon); window.addEventListener('hashchange', soon);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', soon); else soon();
+})();
+</script>
 </body>
 </html>
