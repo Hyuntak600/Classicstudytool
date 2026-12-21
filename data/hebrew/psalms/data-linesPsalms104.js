@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   {
     "ref": "시편 104:1",
-    "trans": "",
+    "trans": "나의 영혼(나프쉬)아, 여호와를 송축하라. 여호와 나의 하나님이여, 당신은 매우 크시니, 존귀(호드)와 위엄(하다르)을 입으셨습니다.",
     "words": [
       {
         "g": "בָּרֲכִי"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:2",
-    "trans": "",
+    "trans": "빛을 겉옷처럼 두르시는 이, 하늘을 휘장(예리아)처럼 펴시는 이,",
     "words": [
       {
         "g": "עֹטֶה־אוֹר"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:3",
-    "trans": "",
+    "trans": "물 속에 그의 다락방들(알리요타우)의 들보를 놓으시는 이, 구름을 그의 병거로 삼으시는 이, 바람의 날개들 위에 다니시는 이,",
     "words": [
       {
         "g": "הַמְקָרֶה"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:4",
-    "trans": "",
+    "trans": "바람들을 그의 사자들로, 불꽃의 불을 그의 섬기는 자들로 삼으시는 이.",
     "words": [
       {
         "g": "עֹשֶׂה"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:5",
-    "trans": "",
+    "trans": "그가 땅을 그것의 기초들 위에 세우셨으니, 그것이 영원히 흔들리지 않으리라.",
     "words": [
       {
         "g": "יָסַד־אֶרֶץ"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:6",
-    "trans": "",
+    "trans": "깊음(테홈)을 옷처럼 당신께서 그것에 덮으셨으니, 산들 위에 물이 서 있었습니다.",
     "words": [
       {
         "g": "תְּהוֹם"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:7",
-    "trans": "",
+    "trans": "당신의 꾸짖음에서 그것들이 달아나고, 당신의 우레의 소리에서 그것들이 서둘러 갔습니다(예하페준).",
     "words": [
       {
         "g": "מִן־גַּעֲרָתְךָ"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:8",
-    "trans": "",
+    "trans": "그것들이 산들로 올라가고 골짜기들로 내려가, 당신께서 그것들을 위하여 세우신 곳으로 (갔습니다).",
     "words": [
       {
         "g": "יַעֲלוּ"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:9",
-    "trans": "",
+    "trans": "경계를 당신께서 두셨으니 그것들이 넘지 못하고, 땅을 덮으러 다시 돌아오지 못합니다.",
     "words": [
       {
         "g": "גְּבוּל־שַׂמְתָּ"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:10",
-    "trans": "",
+    "trans": "샘들을 시내들 속으로 보내시는 이, 산들 사이로 그것들이 흘러갑니다.",
     "words": [
       {
         "g": "הַמְשַׁלֵּחַ"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:11",
-    "trans": "",
+    "trans": "그것들이 들의 모든 짐승에게 마시게 하니, 들나귀들(페라임)이 그들의 목마름을 깹니다(이쉬베루).",
     "words": [
       {
         "g": "יַשְׁקוּ"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:12",
-    "trans": "",
+    "trans": "그것들 위에 하늘의 새가 거하니, 가지들 사이에서 그들이 소리를 냅니다.",
     "words": [
       {
         "g": "עֲלֵיהֶם"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:13",
-    "trans": "",
+    "trans": "그의 다락방들에서 산들을 적시시는 이, 당신의 일들의 열매로 땅이 배부릅니다.",
     "words": [
       {
         "g": "מַשְׁקֶה"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:14",
-    "trans": "",
+    "trans": "가축을 위하여 풀이, 사람(아담)의 일(아보다)을 위하여 채소가 돋게 하시는 이, 땅에서 빵을 내게 하시려는 것이요,",
     "words": [
       {
         "g": "מַצְמִיחַ"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:15",
-    "trans": "",
+    "trans": "그리고 포도주가 사람(에노쉬)의 마음을 기쁘게 하여, 기름보다 얼굴을 빛나게 하고, 빵이 사람의 마음을 붙들게(이스아드) 하시려는 것입니다.",
     "words": [
       {
         "g": "וְיַיִן"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:16",
-    "trans": "",
+    "trans": "여호와의 나무들, 그가 심으신 레바논의 백향목들이 배부르니,",
     "words": [
       {
         "g": "יִשְׂבְּעוּ"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:17",
-    "trans": "",
+    "trans": "거기에 새들이 둥지를 틀고, 황새(하시다)는 잣나무들(베로쉼)이 그것의 집입니다.",
     "words": [
       {
         "g": "אֲשֶׁר־שָׁם"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:18",
-    "trans": "",
+    "trans": "높은 산들은 산양들(예엘림)을 위한 것이요, 바위들은 바위너구리들(쉐파님)의 피난처입니다.",
     "words": [
       {
         "g": "הָרִים"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:19",
-    "trans": "",
+    "trans": "그가 정한 때들(모아딤)을 위하여 달을 만드셨으니, 해는 그것의 지는 곳을 압니다.",
     "words": [
       {
         "g": "עָשָׂה"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:20",
-    "trans": "",
+    "trans": "당신께서 어둠을 두시니 밤이 되고, 그 안에서 숲의 모든 짐승이 기어 다닙니다(티르모스).",
     "words": [
       {
         "g": "תָּשֶׁת־חֹשֶׁךְ"
@@ -530,7 +530,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:21",
-    "trans": "",
+    "trans": "젊은 사자들이 먹이를 위하여 울부짖고, 하나님(엘)께 그들의 음식을 구합니다.",
     "words": [
       {
         "g": "הַכְּפִירִים"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:22",
-    "trans": "",
+    "trans": "해가 떠오르면 그들이 거두어 가서, 그들의 굴들에 눕습니다.",
     "words": [
       {
         "g": "תִּזְרַח"
@@ -577,7 +577,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:23",
-    "trans": "",
+    "trans": "사람(아담)이 그의 일(포올로)로, 저녁까지 그의 수고(아보다)로 나갑니다.",
     "words": [
       {
         "g": "יֵצֵא"
@@ -599,7 +599,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:24",
-    "trans": "",
+    "trans": "당신의 일들이 어찌 그리 많은지요, 여호와여! 그것들 모두를 당신께서 지혜로 만드셨으니, 땅이 당신의 소유(킨야네카)로 가득합니다.",
     "words": [
       {
         "g": "מָה־רַבּוּ"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:25",
-    "trans": "",
+    "trans": "이 바다는 크고 양쪽(손들)이 넓으니, 거기에 셀 수 없는 기어 다니는 것(레메스), 작은 생물들과 큰 것들이 있습니다.",
     "words": [
       {
         "g": "זֶה"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:26",
-    "trans": "",
+    "trans": "거기에 배들이 다니고, 당신께서 그 안에서 놀게 하시려고 지으신 이 리워야단이 있습니다.",
     "words": [
       {
         "g": "שָׁם"
@@ -698,7 +698,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:27",
-    "trans": "",
+    "trans": "그것들 모두가 당신을 기다리니, 그것들의 음식을 그것의 때에 주시기를 (기다립니다).",
     "words": [
       {
         "g": "כֻּלָּם"
@@ -723,7 +723,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:28",
-    "trans": "",
+    "trans": "당신께서 그것들에게 주시면 그것들이 거두고, 당신께서 당신의 손을 여시면 그것들이 좋은 것으로 배부릅니다.",
     "words": [
       {
         "g": "תִּתֵּן"
@@ -751,7 +751,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:29",
-    "trans": "",
+    "trans": "당신께서 당신의 얼굴을 숨기시면 그것들이 놀라고(입바헬룬), 당신께서 그것들의 숨(루함)을 거두시면 그것들이 숨을 거두어 그것들의 티끌로 돌아갑니다.",
     "words": [
       {
         "g": "תַּסְתִּיר"
@@ -782,7 +782,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:30",
-    "trans": "",
+    "trans": "당신께서 당신의 영(루하카)을 보내시면 그것들이 창조되고(이브라운), 당신께서 땅의 얼굴을 새롭게 하십니다.",
     "words": [
       {
         "g": "תְּשַׁלַּח"
@@ -807,7 +807,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:31",
-    "trans": "",
+    "trans": "여호와의 영광이 영원하기를, 여호와께서 그의 일들 안에서 기뻐하시기를,",
     "words": [
       {
         "g": "יְהִי"
@@ -835,7 +835,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:32",
-    "trans": "",
+    "trans": "그가 땅을 보시면 그것이 떨고, 그가 산들에 닿으시면 그것들이 연기를 낸다.",
     "words": [
       {
         "g": "הַמַּבִּיט"
@@ -860,7 +860,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:33",
-    "trans": "",
+    "trans": "내가 나의 생명 동안 여호와께 노래하리니, 내가 아직 있는 동안 나의 하나님을 노래하리라.",
     "words": [
       {
         "g": "אָשִׁירָה"
@@ -885,7 +885,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:34",
-    "trans": "",
+    "trans": "나의 읊조림(시히)이 그에게 달기를. 나, 내가 여호와 안에서 기뻐하리라.",
     "words": [
       {
         "g": "יֶעֱרַב"
@@ -910,7 +910,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms104'] = [
   },
   {
     "ref": "시편 104:35",
-    "trans": "",
+    "trans": "죄인들이 땅에서 끝나고, 악인들이 더는 없기를. 나의 영혼아, 여호와를 송축하라. 할렐루야(할렐루 야흐).",
     "words": [
       {
         "g": "יִתַּמּוּ"
