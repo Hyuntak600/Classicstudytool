@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   {
     "ref": "빌립보서 4:1",
-    "trans": "",
+    "trans": "그러므로 나의 사랑하고 사모하는(에피포테토이) 형제들, 나의 기쁨이요 면류관(스테파노스)인 자들아, 이와 같이 주 안에 굳게 서라, 사랑하는 자들아",
     "words": [
       {
         "g": "Ὥστε,"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:2",
-    "trans": "",
+    "trans": "내가 유오디아(유오디아)에게 권하고 순두게(쉰튀케)에게 권한다. 주 안에서 같은 생각을 품으라",
     "words": [
       {
         "g": "Εὐοδίαν"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:3",
-    "trans": "",
+    "trans": "참으로 진실한 동료(그네시에 쉬쥐게)여, 내가 너에게도 부탁한다. 이 여자들을 도우라(쉴람바누). 그들은 글레멘드(클레멘스)와 그 밖의 나의 동역자들과 함께 복음 안에서 나와 함께 힘써 싸웠으니, 그들의 이름이 생명책(비블로스 조에스)에 있다",
     "words": [
       {
         "g": "ναὶ"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:4",
-    "trans": "",
+    "trans": "주 안에서 항상 기뻐하라. 내가 다시 말한다. 기뻐하라",
     "words": [
       {
         "g": "Χαίρετε"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:5",
-    "trans": "",
+    "trans": "너희의 관용(토 에피에이케스)을 모든 사람에게 알게 하라. 주께서 가까우시다",
     "words": [
       {
         "g": "τὸ"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:6",
-    "trans": "",
+    "trans": "아무것도 염려하지(메림나테) 말고, 오히려 모든 일에 기도와 간구로 감사함과 함께 너희가 구할 것들(아이테마타)을 하나님께 알리라",
     "words": [
       {
         "g": "Μηδὲν"
@@ -310,7 +310,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:7",
-    "trans": "",
+    "trans": "그리하면 모든 생각(누스)을 뛰어넘는 하나님의 평화가 그리스도 예수 안에서 너희 마음과 너희 생각들(노에마타)을 지키리라(프루레세이)",
     "words": [
       {
         "g": "καὶ"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:8",
-    "trans": "",
+    "trans": "끝으로 형제들아, 무엇이든지 참된 것들, 무엇이든지 경건한 것들(셈나), 무엇이든지 의로운 것들, 무엇이든지 깨끗한 것들(하그나), 무엇이든지 사랑스러운 것들(프로스필레), 무엇이든지 칭찬받을 만한 것들(유페마), 무슨 덕(아레테)이 있든지 무슨 칭찬(에파이노스)이 있든지, 이것들을 생각하라(로기제스테)",
     "words": [
       {
         "g": "Τὸ"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:9",
-    "trans": "",
+    "trans": "너희가 내 안에서 배우고 받고 듣고 본 것들, 이것들을 행하라. 그리하면 평화의 하나님께서 너희와 함께 계시리라",
     "words": [
       {
         "g": "ἃ"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:10",
-    "trans": "",
+    "trans": "그런데 너희가 마침내 다시 나를 위하여 생각하는 마음이 되살아난(아네탈레테) 것을 내가 주 안에서 크게 기뻐하였다. 너희가 생각은 하고 있었으나 기회가 없었다(에카이레이스테)",
     "words": [
       {
         "g": "Ἐχάρην"
@@ -593,7 +593,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:11",
-    "trans": "",
+    "trans": "내가 궁핍(휘스테레시스)을 따라 말하는 것이 아니다. 이는 내가 어떤 형편에 있든지 스스로 넉넉하게(아우타르케스) 여기기를 배웠기 때문이다",
     "words": [
       {
         "g": "οὐχ"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:12",
-    "trans": "",
+    "trans": "나는 낮아질 줄도 알고 넘칠 줄도 안다. 모든 일과 모든 형편에서 배부르고 배고프고, 넘치고 부족한 비결을 배웠다(메뮈에마이)",
     "words": [
       {
         "g": "οἶδα"
@@ -706,7 +706,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:13",
-    "trans": "",
+    "trans": "나에게 능력을 주시는 이(엔뒤나문티) 안에서 내가 모든 것을 할 수 있다(이스퀴오)",
     "words": [
       {
         "g": "πάντα"
@@ -731,7 +731,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:14",
-    "trans": "",
+    "trans": "그러나 너희가 나의 환난에 함께 참여하였으니(쉉코이노네산테스) 잘하였다",
     "words": [
       {
         "g": "Πλὴν"
@@ -759,7 +759,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:15",
-    "trans": "",
+    "trans": "빌립보 사람들(필립페시오이)아, 너희도 안다. 복음의 시작에 내가 마케도니아를 떠날 때에, 주고받는 일(로고스 도세오스 카이 렘프세오스)에 나와 함께 참여한 교회는 너희 외에 하나도 없었다",
     "words": [
       {
         "g": "οἴδατε"
@@ -847,7 +847,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:16",
-    "trans": "",
+    "trans": "이는 데살로니가(테살로니케)에서도 너희가 한 번, 두 번 나의 쓸 것을 보냈기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -893,7 +893,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:17",
-    "trans": "",
+    "trans": "내가 선물(도마)을 구하는 것이 아니요, 너희의 장부(로고스)에 넘치게 쌓이는 열매를 구한다",
     "words": [
       {
         "g": "Οὐχ"
@@ -942,7 +942,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:18",
-    "trans": "",
+    "trans": "그런데 내게는 모든 것이 있고 넘친다. 너희가 보낸 것들을 에바브로디도에게서 받으므로 내가 가득 찼으니, 그것은 향기로운 냄새요 받으실 만한 제물이요 하나님께서 기뻐하시는 것이다",
     "words": [
       {
         "g": "ἀπέχω"
@@ -1006,7 +1006,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:19",
-    "trans": "",
+    "trans": "나의 하나님께서 그리스도 예수 안에서 영광 가운데 그의 부요함을 따라 너희의 모든 쓸 것(크레이아)을 채우시리라",
     "words": [
       {
         "g": "Ὁ"
@@ -1064,7 +1064,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:20",
-    "trans": "",
+    "trans": "우리 하나님 아버지께 영광이 영원무궁히 있기를. 아멘",
     "words": [
       {
         "g": "τῷ"
@@ -1113,7 +1113,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:21",
-    "trans": "",
+    "trans": "그리스도 예수 안에서 모든 성도에게 문안하라. 나와 함께 있는 형제들이 너희에게 문안한다",
     "words": [
       {
         "g": "Ἀσπάσασθε"
@@ -1156,7 +1156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:22",
-    "trans": "",
+    "trans": "모든 성도가 너희에게 문안하되, 특히 가이사(카이사르)의 집 사람들이 (문안한다)",
     "words": [
       {
         "g": "Ἀσπάζονται"
@@ -1199,7 +1199,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians4'] = [
   },
   {
     "ref": "빌립보서 4:23",
-    "trans": "",
+    "trans": "주 예수 그리스도의 은혜가 너희 영과 함께 있기를",
     "words": [
       {
         "g": "Ἡ"

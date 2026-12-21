@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   {
     "ref": "빌립보서 3:1",
-    "trans": "",
+    "trans": "끝으로(토 로이폰) 나의 형제들아, 주 안에서 기뻐하라. 너희에게 같은 것들을 쓰는 것이 나에게는 번거롭지(오크네론) 않고 너희에게는 안전하다(아스팔레스)",
     "words": [
       {
         "g": "Τὸ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:2",
-    "trans": "",
+    "trans": "개들(퀴네스)을 조심하라. 악한 일꾼들을 조심하라. 몸을 잘라 내는 자들(카타토메)을 조심하라",
     "words": [
       {
         "g": "Βλέπετε"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:3",
-    "trans": "",
+    "trans": "이는 하나님의 영으로 섬기고(라트류온테스) 그리스도 예수 안에서 자랑하며 육체를 신뢰하지 않는 우리가 할례(페리토메)이기 때문이다",
     "words": [
       {
         "g": "ἡμεῖς"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:4",
-    "trans": "",
+    "trans": "그러나 나는 육체에도 신뢰할 것(페포이테시스)이 있는 자이다. 만일 누가 다른 사람이 육체를 신뢰할 수 있다고 생각한다면 나는 더욱 그러하다",
     "words": [
       {
         "g": "καίπερ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:5",
-    "trans": "",
+    "trans": "나는 팔 일 만에 할례를 받았고, 이스라엘 족속이요, 베냐민 지파요, 히브리인 중의 히브리인이요, 율법으로는 바리새인이요",
     "words": [
       {
         "g": "περιτομῇ"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:6",
-    "trans": "",
+    "trans": "열심으로는 교회를 박해하였고, 율법 안의 의로는 흠이 없는 자(아멤프토스)가 되었다",
     "words": [
       {
         "g": "κατὰ"
@@ -310,7 +310,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:7",
-    "trans": "",
+    "trans": "그러나 무엇이든지 나에게 유익하던(케르데) 것들, 이것들을 내가 그리스도 때문에 해(제미아)로 여겼다(헤게마이)",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:8",
-    "trans": "",
+    "trans": "그뿐 아니라 내가 모든 것을 해로 여기니, 이는 나의 주 그리스도 예수를 아는 지식의 뛰어남(휘페레콘) 때문이다. 내가 그를 위하여 모든 것을 잃었고(에제미오텐), 그것들을 배설물(스퀴발라)로 여기니, 이는 내가 그리스도를 얻고(케르데소)",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:9",
-    "trans": "",
+    "trans": "그 안에서 발견되려는 것이니, 율법으로부터 난 나의 의가 아니요 그리스도의 믿음을 통하여 난 의, 곧 믿음 위에서 하나님으로부터 난 의를 가지려는 것이다",
     "words": [
       {
         "g": "καὶ"
@@ -517,7 +517,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:10",
-    "trans": "",
+    "trans": "이는 내가 그와 그의 부활의 능력과 그의 고난들에 참여함(코이노니아)을 알고, 그의 죽음과 같은 모양이 되어(쉼모르피조메노스)",
     "words": [
       {
         "g": "τοῦ"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:11",
-    "trans": "",
+    "trans": "어떻게 해서든지 죽은 자들 가운데서의 부활(엑사나스타시스)에 이르려는(카탄테소) 것이다",
     "words": [
       {
         "g": "εἴ"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:12",
-    "trans": "",
+    "trans": "내가 이미 얻었다거나 이미 온전하여졌다(테텔레이오마이)는 것이 아니요, 오히려 내가 그리스도 예수께 붙잡힌(카텔렘프텐) 그것을 붙잡으려고(카탈라보) 좇아간다(디오코)",
     "words": [
       {
         "g": "Οὐχ"
@@ -679,7 +679,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:13",
-    "trans": "",
+    "trans": "형제들아, 나는 아직 내가 붙잡았다고 여기지 않는다. 그러나 한 가지 일, 곧 뒤에 있는 것들은 잊어버리고(에필란타노메노스) 앞에 있는 것들을 향하여 몸을 내밀며(에펙테이노메노스)",
     "words": [
       {
         "g": "ἀδελφοί,"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:14",
-    "trans": "",
+    "trans": "목표(스코포스)를 따라 그리스도 예수 안에서 위로 부르신 하나님의 부르심의 상(브라베이온)을 향하여 좇아간다",
     "words": [
       {
         "g": "κατὰ"
@@ -783,7 +783,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:15",
-    "trans": "",
+    "trans": "그러므로 온전한 자들(텔레이오이)은 누구든지 이렇게 생각하자. 그리고 만일 너희가 무슨 일에 다르게 생각한다면, 하나님께서 그것도 너희에게 나타내시리라",
     "words": [
       {
         "g": "Ὅσοι"
@@ -838,7 +838,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:16",
-    "trans": "",
+    "trans": "다만 우리가 어디에 이르렀든지(에프타사멘) 같은 것을 따라 줄 맞추어 걷자(스토이케인)",
     "words": [
       {
         "g": "πλὴν"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:17",
-    "trans": "",
+    "trans": "형제들아, 너희는 함께 나를 본받는 자들(쉼미메타이)이 되고, 우리를 본(튀포스)으로 삼은 것처럼 그렇게 걷는 자들을 눈여겨보라(스코페이테)",
     "words": [
       {
         "g": "Συμμιμηταί"
@@ -912,7 +912,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:18",
-    "trans": "",
+    "trans": "이는 많은 사람들이 걷고 있기 때문이니, 내가 여러 번 너희에게 말하였고 지금도 눈물을 흘리며 말한다. 그들은 그리스도의 십자가의 원수들이다",
     "words": [
       {
         "g": "πολλοὶ"
@@ -973,7 +973,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:19",
-    "trans": "",
+    "trans": "그들의 끝은 멸망이요, 그들의 신은 배(코일리아)요, 그들의 영광은 그들의 부끄러움에 있으니, 그들은 땅의 것들을 생각한다",
     "words": [
       {
         "g": "ὧν"
@@ -1040,7 +1040,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:20",
-    "trans": "",
+    "trans": "이는 우리의 시민권(폴리튜마)은 하늘에 있기 때문이니, 거기로부터 우리가 구원자, 곧 주 예수 그리스도를 기다린다(아펙데코메타)",
     "words": [
       {
         "g": "Ἡμῶν"
@@ -1092,7 +1092,7 @@ window.__RAW_CHAPTER_DATA['data-linesPhilippians3'] = [
   },
   {
     "ref": "빌립보서 3:21",
-    "trans": "",
+    "trans": "그는 만물을 자기에게 복종시키실 수 있는 능력의 역사를 따라, 우리의 낮은 몸(소마 테스 타페이노세오스)을 자기 영광의 몸과 같은 형체로(쉼모르폰) 변하게 하시리라(메타스케마티세이)",
     "words": [
       {
         "g": "ὃς"
