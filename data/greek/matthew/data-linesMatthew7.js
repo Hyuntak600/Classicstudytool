@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   {
     "ref": "마태복음 7:1",
-    "trans": "",
+    "trans": "\"심판하지(크리네테) 말라. 너희가 심판을 받지 않으려 함이다.",
     "words": [
       {
         "g": "Μὴ"
@@ -26,7 +26,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:2",
-    "trans": "",
+    "trans": "이는 너희가 심판하는 그 심판으로 너희가 심판을 받을 것이요, 너희가 헤아리는 그 헤아림(메트론)으로 너희에게 헤아려질 것이기 때문이다.",
     "words": [
       {
         "g": "ἐν"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:3",
-    "trans": "",
+    "trans": "그리고 어찌하여 너는 너의 형제의 눈 속에 있는 티(카르포스)는 보면서, 너의 눈 속에 있는 들보(도코스)는 깨닫지 못하느냐?",
     "words": [
       {
         "g": "Τί"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:4",
-    "trans": "",
+    "trans": "혹은 어찌하여 너의 형제에게 '내가 너의 눈에서 티를 빼게 하라' 하겠느냐? 그리고 보라, 너의 눈 속에 들보가 있다.",
     "words": [
       {
         "g": "ἢ"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:5",
-    "trans": "",
+    "trans": "위선자야, 먼저 너의 눈에서 들보를 빼라. 그 후에야 네가 밝히 보고(디아블렙세이스) 너의 형제의 눈에서 티를 뺄 수 있으리라.",
     "words": [
       {
         "g": "ὑποκριτά,"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:6",
-    "trans": "",
+    "trans": "거룩한 것을 개들에게 주지 말고, 너희의 진주들(마르가리타이)을 돼지들 앞에 던지지 말라. 그렇지 않으면 그것들이 그것들의 발로 그것들을 짓밟고 돌이켜 너희를 찢을까 하노라.",
     "words": [
       {
         "g": "Μὴ"
@@ -367,7 +367,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:7",
-    "trans": "",
+    "trans": "구하라(아이테이테). 그러면 너희에게 주어질 것이요, 찾으라. 그러면 너희가 찾을 것이요, 두드리라. 그러면 너희에게 열릴 것이다.",
     "words": [
       {
         "g": "Αἰτεῖτε"
@@ -407,7 +407,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:8",
-    "trans": "",
+    "trans": "이는 구하는 자마다 받고, 찾는 자는 찾고, 두드리는 자에게는 열릴 것이기 때문이다.",
     "words": [
       {
         "g": "πᾶς"
@@ -453,7 +453,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:9",
-    "trans": "",
+    "trans": "혹은 너희 중에 어떤 사람이 그의 아들이 떡을 구하는데 그에게 돌을 주겠느냐?",
     "words": [
       {
         "g": "Ἢ"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:10",
-    "trans": "",
+    "trans": "혹은 물고기를 구하는데 그에게 뱀을 주겠느냐?",
     "words": [
       {
         "g": "ἢ"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:11",
-    "trans": "",
+    "trans": "그러므로 너희가 악한 자들(포네로이)이면서도 좋은 선물들을 너희 자녀들에게 줄 줄 알거든, 하물며 하늘들에 계신 너희 아버지께서 그에게 구하는 자들에게 좋은 것들을 주시지 않겠느냐?",
     "words": [
       {
         "g": "εἰ"
@@ -624,7 +624,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:12",
-    "trans": "",
+    "trans": "그러므로 무엇이든지 사람들이 너희에게 해 주기를 원하는 모든 것을 너희도 그들에게 그렇게 하라. 이는 이것이 율법과 선지자들이기 때문이다.",
     "words": [
       {
         "g": "Πάντα"
@@ -700,7 +700,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:13",
-    "trans": "",
+    "trans": "좁은 문(스테네 퓔레)으로 들어가라. 이는 멸망(아폴레이아)으로 인도하는 문은 넓고 그 길은 넓어서, 그리로 들어가는 자들이 많기 때문이다.",
     "words": [
       {
         "g": "Εἰσέλθατε"
@@ -782,7 +782,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:14",
-    "trans": "",
+    "trans": "생명(조에)으로 인도하는 문은 좁고 그 길은 좁아서(테틀림메네, 짓눌려서), 그것을 찾는 자들이 적기 때문이다.",
     "words": [
       {
         "g": "ὅτι"
@@ -846,7 +846,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:15",
-    "trans": "",
+    "trans": "거짓 선지자들(프슈도프로페타이)을 삼가라. 그들은 양의 옷을 입고 너희에게 나아오나, 속은 사나운(하르파게스) 이리들이다.",
     "words": [
       {
         "g": "Προσέχετε"
@@ -901,7 +901,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:16",
-    "trans": "",
+    "trans": "그들의 열매들로 너희가 그들을 알아보리라(에피그노세스테). 사람들이 가시나무들에서 포도를, 엉겅퀴들에서 무화과를 따겠느냐?",
     "words": [
       {
         "g": "ἀπὸ"
@@ -953,7 +953,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:17",
-    "trans": "",
+    "trans": "이같이 모든 좋은 나무는 좋은 열매들을 맺고, 썩은(사프론) 나무는 나쁜 열매들을 맺는다.",
     "words": [
       {
         "g": "οὕτως"
@@ -1002,7 +1002,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:18",
-    "trans": "",
+    "trans": "좋은 나무가 나쁜 열매들을 맺을 수 없고, 썩은 나무가 좋은 열매들을 맺을 수 없다.",
     "words": [
       {
         "g": "οὐ"
@@ -1048,7 +1048,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:19",
-    "trans": "",
+    "trans": "좋은 열매를 맺지 않는 모든 나무는 찍혀 불에 던져진다.",
     "words": [
       {
         "g": "πᾶν"
@@ -1088,7 +1088,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:20",
-    "trans": "",
+    "trans": "그러므로 그들의 열매들로 너희가 그들을 알아보리라.",
     "words": [
       {
         "g": "ἄρα"
@@ -1119,7 +1119,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:21",
-    "trans": "",
+    "trans": "나에게 '주여, 주여(퀴리에 퀴리에)' 하는 자마다 하늘들의 나라에 들어갈 것이 아니요, 오직 하늘들에 계신 나의 아버지의 뜻을 행하는 자라야 (들어가리라).",
     "words": [
       {
         "g": "Οὐ"
@@ -1201,7 +1201,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:22",
-    "trans": "",
+    "trans": "그 날에 많은 이들이 나에게 말하리라. '주여, 주여, 우리가 당신의 이름으로 예언하지 않았으며, 당신의 이름으로 귀신들(다이모니아)을 쫓아내지 않았으며, 당신의 이름으로 많은 권능들(뒤나메이스)을 행하지 않았습니까?'",
     "words": [
       {
         "g": "πολλοὶ"
@@ -1289,7 +1289,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:23",
-    "trans": "",
+    "trans": "그리고 그때에 내가 그들에게 고백하리라(호몰로게소). '내가 너희를 결코 알지 못하였다. 불법(아노미아)을 행하는 자들아, 나에게서 떠나가라.'",
     "words": [
       {
         "g": "καὶ"
@@ -1341,7 +1341,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:24",
-    "trans": "",
+    "trans": "그러므로 누구든지 나의 이 말들(로구스)을 듣고 그것들을 행하는 자는 그의 집을 반석(페트라) 위에 지은 지혜로운(프로니모스) 사람 같으리라.",
     "words": [
       {
         "g": "Πᾶς"
@@ -1414,7 +1414,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:25",
-    "trans": "",
+    "trans": "그리고 비가 내리고 강들이 오고 바람들이 불어 그 집에 들이쳤으나 무너지지 않았으니, 이는 그것이 반석 위에 기초가 놓여 있었기(테테멜리오토) 때문이다.",
     "words": [
       {
         "g": "καὶ"
@@ -1496,7 +1496,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:26",
-    "trans": "",
+    "trans": "그리고 나의 이 말들을 듣고 그것들을 행하지 않는 자마다 그의 집을 모래 위에 지은 어리석은(모로스) 사람 같으리라.",
     "words": [
       {
         "g": "καὶ"
@@ -1572,7 +1572,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:27",
-    "trans": "",
+    "trans": "그리고 비가 내리고 강들이 오고 바람들이 불어 그 집에 부딪치니, 무너졌고 그것의 무너짐이 컸다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -1654,7 +1654,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:28",
-    "trans": "",
+    "trans": "그리고 예수께서 이 말씀들을 마치셨을 때, 무리들이 그의 가르침(디다케)에 놀랐다(엑세플렛손토)",
     "words": [
       {
         "g": "Καὶ"
@@ -1709,7 +1709,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew7'] = [
   },
   {
     "ref": "마태복음 7:29",
-    "trans": "",
+    "trans": "이는 그가 그들의 서기관들과 같지 않고, 권위(엑수시아)를 가진 자와 같이 그들을 가르치셨기 때문이다",
     "words": [
       {
         "g": "ἦν"

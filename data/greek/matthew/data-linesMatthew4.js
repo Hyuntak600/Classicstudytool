@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   {
     "ref": "마태복음 4:1",
-    "trans": "",
+    "trans": "그때에 예수께서 마귀(디아볼로스)에게 시험을 받으시려고(페이라스테나이) 성령에 이끌려 광야로 올라가셨다",
     "words": [
       {
         "g": "Τότε"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:2",
-    "trans": "",
+    "trans": "그리고 사십 일 낮과 사십 일 밤을 금식하신 후에, 나중에 주리셨다",
     "words": [
       {
         "g": "καὶ"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:3",
-    "trans": "",
+    "trans": "그리고 시험하는 자(호 페이라존)가 나아와 그에게 말하였다. \"만일 네가 하나님의 아들이면, 이 돌들이 떡들이 되라고 말하라.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -148,7 +148,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:4",
-    "trans": "",
+    "trans": "그러나 그가 대답하여 말씀하셨다. \"기록되어 있다(게그랍타이). '사람이 떡으로만 살 것이 아니요, 하나님의 입을 통하여 나오는 모든 말씀(레마)으로 (살리라).'\"",
     "words": [
       {
         "g": "Ὁ"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:5",
-    "trans": "",
+    "trans": "그때에 마귀가 그를 거룩한 성으로 데려가 성전(히에론)의 꼭대기(프테뤼기온, 날개)에 세우고",
     "words": [
       {
         "g": "Τότε"
@@ -273,7 +273,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:6",
-    "trans": "",
+    "trans": "그에게 말하였다. \"만일 네가 하나님의 아들이면, 아래로 뛰어내리라. 이는 '그가 너를 위하여 그의 천사들에게 명하시리니, 그들이 손으로 너를 들어 올려 너의 발이 돌에 부딪히지 않게 하리라' 하고 기록되어 있기 때문이다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -376,7 +376,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:7",
-    "trans": "",
+    "trans": "예수께서 그에게 말씀하셨다. \"또 기록되어 있다. '너는 주 너의 하나님을 시험하지 말라.'\"",
     "words": [
       {
         "g": "Ἔφη"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:8",
-    "trans": "",
+    "trans": "다시 마귀가 그를 매우 높은 산으로 데려가 그에게 세상(코스모스)의 모든 나라들과 그것들의 영광(독사)을 보이고",
     "words": [
       {
         "g": "Πάλιν"
@@ -489,7 +489,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:9",
-    "trans": "",
+    "trans": "그에게 말하였다. \"만일 네가 엎드려 나에게 절하면, 내가 이 모든 것을 너에게 주리라.\"",
     "words": [
       {
         "g": "καὶ"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:10",
-    "trans": "",
+    "trans": "그때에 예수께서 그에게 말씀하셨다. \"물러가라(휘파게), 사탄아. 이는 기록되어 있기 때문이다. '너는 주 너의 하나님께 절하고, 그만을 섬기라(라트류세이스).'\"",
     "words": [
       {
         "g": "Τότε"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:11",
-    "trans": "",
+    "trans": "그때에 마귀가 그를 떠났다. 그리고 보라, 천사들이 나아와 그를 섬겼다(디에코눈)",
     "words": [
       {
         "g": "Τότε"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:12",
-    "trans": "",
+    "trans": "그리고 그가 요한이 넘겨졌다(파레도테)는 말을 들으시고 갈릴리로 물러가셨다",
     "words": [
       {
         "g": "Ἀκούσας"
@@ -667,7 +667,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:13",
-    "trans": "",
+    "trans": "그리고 나사렛을 떠나 스불론과 납달리 지경에 있는 바닷가 가버나움에 가서 거하셨다",
     "words": [
       {
         "g": "καὶ"
@@ -719,7 +719,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:14",
-    "trans": "",
+    "trans": "이는 선지자 이사야를 통하여 말씀하신 것이 이루어지게 하려 함이니, 이르시기를,",
     "words": [
       {
         "g": "ἵνα"
@@ -753,7 +753,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:15",
-    "trans": "",
+    "trans": "\"스불론 땅과 납달리 땅, 바다의 길, 요단 건너편, 이방인들(에트네)의 갈릴리여,",
     "words": [
       {
         "g": "Γῆ"
@@ -799,7 +799,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:16",
-    "trans": "",
+    "trans": "어둠 속에 앉아 있던 백성이 큰 빛을 보았고, 죽음의 땅과 그늘에 앉아 있던 자들에게 빛이 떠올랐다\" 하셨다",
     "words": [
       {
         "g": "ὁ"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:17",
-    "trans": "",
+    "trans": "그때부터 예수께서 선포하시며 말씀하기 시작하셨다. \"회개하라. 하늘들의 나라가 가까이 왔기 때문이다.\"",
     "words": [
       {
         "g": "Ἀπὸ"
@@ -918,7 +918,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:18",
-    "trans": "",
+    "trans": "그리고 그가 갈릴리 바닷가를 걸으시다가 두 형제, 곧 베드로라 불리는 시몬과 그의 형제 안드레가 바다에 그물(암피블레스트론, 던지는 그물)을 던지는 것을 보셨으니, 그들은 어부들이었다",
     "words": [
       {
         "g": "Περιπατῶν"
@@ -1006,7 +1006,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:19",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말씀하셨다. \"내 뒤를 따라오라. 그러면 내가 너희를 사람들의 어부(할리에이스 안트로폰)가 되게 하리라.\"",
     "words": [
       {
         "g": "καὶ"
@@ -1046,7 +1046,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:20",
-    "trans": "",
+    "trans": "그리고 그들이 곧 그물들을 버려두고 그를 따랐다",
     "words": [
       {
         "g": "οἱ"
@@ -1077,7 +1077,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:21",
-    "trans": "",
+    "trans": "그리고 거기서 더 가시다가 다른 두 형제, 곧 세베대의 (아들) 야고보와 그의 형제 요한이 그들의 아버지 세베대와 함께 배에서 그들의 그물들을 고치는(카타르티존타스) 것을 보시고 그들을 부르셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -1177,7 +1177,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:22",
-    "trans": "",
+    "trans": "그리고 그들이 곧 배와 그들의 아버지를 버려두고 그를 따랐다",
     "words": [
       {
         "g": "οἱ"
@@ -1220,7 +1220,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:23",
-    "trans": "",
+    "trans": "그리고 그가 온 갈릴리를 두루 다니시며 그들의 회당들(쉬나고가이)에서 가르치시고, 나라의 복음(유앙겔리온)을 선포하시며, 백성 가운데 모든 병과 모든 약함을 고치셨다(테라퓨온)",
     "words": [
       {
         "g": "Καὶ"
@@ -1308,7 +1308,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:24",
-    "trans": "",
+    "trans": "그리고 그에 대한 소문(아코에)이 온 수리아에 퍼졌다. 그리고 그들이 여러 가지 병과 고통에 붙잡힌 모든 앓는 자들과 귀신 들린 자들(다이모니조메누스)과 간질하는 자들(셀레니아조메누스, 달에 맞은 자들)과 중풍 병자들을 그에게 데려오니, 그가 그들을 고치셨다",
     "words": [
       {
         "g": "καὶ"
@@ -1405,7 +1405,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew4'] = [
   },
   {
     "ref": "마태복음 4:25",
-    "trans": "",
+    "trans": "그리고 갈릴리와 데가볼리와 예루살렘과 유대와 요단 건너편에서 많은 무리들(오클로이)이 그를 따랐다",
     "words": [
       {
         "g": "Καὶ"

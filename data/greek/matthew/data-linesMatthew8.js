@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   {
     "ref": "마태복음 8:1",
-    "trans": "",
+    "trans": "그리고 그가 산에서 내려오시니 많은 무리들이 그를 따랐다",
     "words": [
       {
         "g": "Καταβάντος"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:2",
-    "trans": "",
+    "trans": "그리고 보라, 나병 환자(레프로스)가 나아와 그에게 절하며 말하였다. \"주여, 당신이 원하시면 나를 깨끗하게 하실(카타리사이) 수 있습니다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:3",
-    "trans": "",
+    "trans": "그리고 그가 손을 내밀어 그를 만지시며 말씀하셨다. \"내가 원한다. 깨끗하게 되라.\" 그리고 곧 그의 나병이 깨끗하게 되었다",
     "words": [
       {
         "g": "Καὶ"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:4",
-    "trans": "",
+    "trans": "그리고 예수께서 그에게 말씀하셨다. \"아무에게도 말하지 않도록 보라. 오직 가서 너 자신을 제사장에게 보이고, 모세가 명한 예물을 드려 그들에게 증거(마르튀리온)가 되게 하라.\"",
     "words": [
       {
         "g": "καὶ"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:5",
-    "trans": "",
+    "trans": "그리고 그가 가버나움에 들어가시니 백부장(헤카톤타르코스)이 그에게 나아와 그에게 간청하며",
     "words": [
       {
         "g": "Εἰσελθόντος"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:6",
-    "trans": "",
+    "trans": "말하였다. \"주여, 나의 하인(파이스)이 중풍으로 집에 누워 몹시 괴로워하고 있습니다(바사니조메노스).\"",
     "words": [
       {
         "g": "καὶ"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:7",
-    "trans": "",
+    "trans": "그리고 그가 그에게 말씀하셨다. \"내가 가서 그를 고치리라.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -329,7 +329,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:8",
-    "trans": "",
+    "trans": "그리고 백부장이 대답하여 말하였다. \"주여, 나는 당신이 나의 지붕 아래 들어오시기에 합당하지(히카노스) 않습니다. 오직 말씀(로고스)으로만 말씀하소서. 그러면 나의 하인이 나으리이다.",
     "words": [
       {
         "g": "Καὶ"
@@ -408,7 +408,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:9",
-    "trans": "",
+    "trans": "이는 나도 권위 아래 있는 사람이요, 내 아래에 군사들이 있어서, 이 사람에게 '가라' 하면 가고, 다른 사람에게 '오라' 하면 오며, 나의 종에게 '이것을 하라' 하면 하기 때문입니다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:10",
-    "trans": "",
+    "trans": "그리고 예수께서 들으시고 놀라시며(에타우마센) 따르는 자들에게 말씀하셨다. \"진실로 내가 너희에게 말하노니, 이스라엘 중에서 아무에게서도 이만한 믿음(피스티스)을 찾지 못하였다.",
     "words": [
       {
         "g": "Ἀκούσας"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:11",
-    "trans": "",
+    "trans": "그리고 내가 너희에게 말하노니, 많은 이들이 동쪽과 서쪽에서 와서 하늘들의 나라에서 아브라함과 이삭과 야곱과 함께 (잔치에) 기대어 앉을(아나클리테손타이) 것이요,",
     "words": [
       {
         "g": "λέγω"
@@ -648,7 +648,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:12",
-    "trans": "",
+    "trans": "나라의 아들들은 바깥 어둠에 쫓겨나리니, 거기서 울며 이를 갈리라(브뤼그모스 톤 오돈톤).\"",
     "words": [
       {
         "g": "οἱ"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:13",
-    "trans": "",
+    "trans": "그리고 예수께서 백부장에게 말씀하셨다. \"가라. 네가 믿은 대로 너에게 이루어지라.\" 그리고 그 시각에 그의 하인이 나았다",
     "words": [
       {
         "g": "Καὶ"
@@ -782,7 +782,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:14",
-    "trans": "",
+    "trans": "그리고 예수께서 베드로의 집에 들어가셔서 그의 장모가 누워 열병을 앓는 것을 보셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -834,7 +834,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:15",
-    "trans": "",
+    "trans": "그리고 그가 그녀의 손을 만지시니 열병이 그녀를 떠났다. 그리고 그녀가 일어나 그를 섬겼다(디에코네이)",
     "words": [
       {
         "g": "καὶ"
@@ -886,7 +886,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:16",
-    "trans": "",
+    "trans": "그리고 저녁이 되었을 때에 그들이 귀신 들린 자들을 많이 그에게 데려오니, 그가 말씀으로 영들을 쫓아내시고 앓는 자들을 다 고치셨다",
     "words": [
       {
         "g": "Ὀψίας"
@@ -947,7 +947,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:17",
-    "trans": "",
+    "trans": "이는 선지자 이사야를 통하여 말씀하신 것이 이루어지게 하려 함이니, 이르시기를 \"그가 친히 우리의 연약함들을 취하시고 병들을 짊어지셨다(에바스타센)\" 하셨다",
     "words": [
       {
         "g": "ὅπως"
@@ -1008,7 +1008,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:18",
-    "trans": "",
+    "trans": "그리고 예수께서 자기 주위의 무리를 보시고 건너편으로 가기를 명하셨다",
     "words": [
       {
         "g": "Ἰδὼν"
@@ -1051,7 +1051,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:19",
-    "trans": "",
+    "trans": "그리고 한 서기관이 나아와 그에게 말하였다. \"선생님(디다스칼레), 당신이 어디로 가시든지 내가 당신을 따르겠습니다.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1094,7 +1094,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:20",
-    "trans": "",
+    "trans": "그리고 예수께서 그에게 말씀하셨다. \"여우들도 굴이 있고 하늘의 새들도 깃들 곳(카타스케노세이스)이 있으나, 사람의 아들(호 휘오스 투 안트로푸)은 머리 둘 곳이 없다.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1179,7 +1179,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:21",
-    "trans": "",
+    "trans": "그리고 그의 제자들 중 다른 하나가 그에게 말하였다. \"주여, 내가 먼저 가서 나의 아버지를 장사하도록 허락하소서.\"",
     "words": [
       {
         "g": "Ἕτερος"
@@ -1237,7 +1237,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:22",
-    "trans": "",
+    "trans": "그러나 예수께서 그에게 말씀하셨다. \"나를 따르라. 그리고 죽은 자들이 그들의 죽은 자들을 장사하게 두라.\"",
     "words": [
       {
         "g": "Ὁ"
@@ -1289,7 +1289,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:23",
-    "trans": "",
+    "trans": "그리고 그가 배에 오르시니 그의 제자들이 그를 따랐다",
     "words": [
       {
         "g": "Καὶ"
@@ -1329,7 +1329,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:24",
-    "trans": "",
+    "trans": "그리고 보라, 바다에 큰 흔들림(세이스모스)이 일어나서 배가 물결들에 덮이게 되었으나, 그는 주무시고 계셨다",
     "words": [
       {
         "g": "καὶ"
@@ -1390,7 +1390,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:25",
-    "trans": "",
+    "trans": "그리고 그들이 나아와 그를 깨우며 말하였다. \"주여, 구원하소서. 우리가 죽게 되었습니다(아폴뤼메타).\"",
     "words": [
       {
         "g": "καὶ"
@@ -1421,7 +1421,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:26",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말씀하셨다. \"어찌하여 무서워하느냐(데일로이), 믿음이 작은 자들아?\" 그때에 그가 일어나 바람들과 바다를 꾸짖으시니(에페티메센), 크게 잔잔하여졌다(갈레네)",
     "words": [
       {
         "g": "Καὶ"
@@ -1485,7 +1485,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:27",
-    "trans": "",
+    "trans": "그리고 그 사람들이 놀라며 말하였다. \"이이가 어떠한 분이기에 바람들과 바다도 그에게 순종하는가?\"",
     "words": [
       {
         "g": "Οἱ"
@@ -1543,7 +1543,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:28",
-    "trans": "",
+    "trans": "그리고 그가 건너편 가다라 사람들의 지방에 이르시니, 귀신 들린 자 둘이 무덤들에서 나와 그를 만났는데, 매우 사나워서 아무도 그 길로 지나갈 수 없을 정도였다",
     "words": [
       {
         "g": "Καὶ"
@@ -1640,7 +1640,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:29",
-    "trans": "",
+    "trans": "그리고 보라, 그들이 소리 질러 말하였다. \"하나님의 아들이여, 우리와 당신에게 무슨 (상관이) 있습니까? 당신이 때(카이로스) 전에 우리를 괴롭히려고 여기 오셨습니까?\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1698,7 +1698,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:30",
-    "trans": "",
+    "trans": "그리고 그들에게서 멀리 많은 돼지 떼가 먹고 있었다",
     "words": [
       {
         "g": "Ἦν"
@@ -1732,7 +1732,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:31",
-    "trans": "",
+    "trans": "그리고 귀신들(다이모네스)이 그에게 간청하며 말하였다. \"당신이 우리를 쫓아내시려거든 우리를 돼지 떼에게로 보내소서.\"",
     "words": [
       {
         "g": "οἱ"
@@ -1787,7 +1787,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:32",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말씀하셨다. \"가라.\" 그리고 그들이 나와서 돼지들에게로 들어갔다. 그리고 보라, 온 떼가 비탈로 바다로 내달아 물에서 죽었다",
     "words": [
       {
         "g": "Καὶ"
@@ -1878,7 +1878,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:33",
-    "trans": "",
+    "trans": "그리고 치던 자들이 도망하여 성읍에 들어가 모든 일과 귀신 들린 자들의 일을 알렸다",
     "words": [
       {
         "g": "Οἱ"
@@ -1930,7 +1930,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew8'] = [
   },
   {
     "ref": "마태복음 8:34",
-    "trans": "",
+    "trans": "그리고 보라, 온 성읍이 예수를 만나러 나왔다. 그리고 그를 보고 그들의 지경에서 떠나가시기를 간청하였다",
     "words": [
       {
         "g": "καὶ"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   {
     "ref": "마태복음 3:1",
-    "trans": "",
+    "trans": "그리고 그 날들에 세례 요한(호 밥티스테스)이 와서 유대 광야에서 선포하며(케뤼쏜)",
     "words": [
       {
         "g": "Ἐν"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:2",
-    "trans": "",
+    "trans": "말하였다. \"회개하라(메타노에이테). 하늘들의 나라(헤 바실레이아 톤 우라논)가 가까이 왔기(엥기켄) 때문이다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:3",
-    "trans": "",
+    "trans": "이는 그가 선지자 이사야를 통하여 말씀하신 그 사람이기 때문이니, 이르시기를 \"광야에서 외치는 자의 소리라. '주의 길을 준비하고, 그의 오솔길들을 곧게 하라'\" 하셨다",
     "words": [
       {
         "g": "οὗτος"
@@ -169,7 +169,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:4",
-    "trans": "",
+    "trans": "그리고 요한 자신은 낙타 털로 된 그의 옷을 입고, 그의 허리에 가죽 띠를 띠었으며, 그의 음식은 메뚜기(아크리데스)와 들꿀이었다",
     "words": [
       {
         "g": "Αὐτὸς"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:5",
-    "trans": "",
+    "trans": "그때에 예루살렘과 온 유대와 요단 주변의 온 지역이 그에게로 나아가서",
     "words": [
       {
         "g": "Τότε"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:6",
-    "trans": "",
+    "trans": "그들의 죄들을 자백하며(엑소몰로구메노이) 요단 강에서 그에게 세례를 받았다(에밥티존토)",
     "words": [
       {
         "g": "καὶ"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:7",
-    "trans": "",
+    "trans": "그리고 그가 많은 바리새인들과 사두개인들이 그의 세례에 오는 것을 보고 그들에게 말하였다. \"독사들의 자식들(겐네마타 에키드논)아, 누가 너희에게 다가올 진노(오르게)를 피하라고 보여 주었느냐?",
     "words": [
       {
         "g": "Ἰδὼν"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:8",
-    "trans": "",
+    "trans": "그러므로 회개(메타노이아)에 합당한 열매를 맺으라.",
     "words": [
       {
         "g": "ποιήσατε"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:9",
-    "trans": "",
+    "trans": "그리고 너희 속으로 '우리에게는 아버지 아브라함이 있다' 하고 말하려고 생각하지 말라. 이는 내가 너희에게 말하노니, 하나님께서 이 돌들로도 아브라함에게 자식들을 일으키실 수 있기 때문이다.",
     "words": [
       {
         "g": "καὶ"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:10",
-    "trans": "",
+    "trans": "그리고 이미 도끼(악시네)가 나무들의 뿌리에 놓여 있으니, 그러므로 좋은 열매를 맺지 않는 모든 나무는 찍혀 불에 던져진다.",
     "words": [
       {
         "g": "ἤδη"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:11",
-    "trans": "",
+    "trans": "나는 너희에게 회개를 위하여 물로 세례를 주지만, 내 뒤에 오시는 이는 나보다 강하시니, 나는 그의 신을 들기에도 합당하지 않다. 그가 너희에게 성령과 불로 세례를 주실 것이다.",
     "words": [
       {
         "g": "Ἐγὼ"
@@ -711,7 +711,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:12",
-    "trans": "",
+    "trans": "그의 손에 키(프튀온)가 있으니, 그가 그의 타작마당을 깨끗이 하시고, 그의 알곡은 곳간에 모으시고, 쭉정이(아퀴론)는 꺼지지 않는 불(퓌리 아스베스토)에 태우시리라.\"",
     "words": [
       {
         "g": "οὗ"
@@ -796,7 +796,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:13",
-    "trans": "",
+    "trans": "그때에 예수께서 갈릴리에서 요단으로 요한에게 오셔서 그에게 세례를 받으려 하셨다",
     "words": [
       {
         "g": "Τότε"
@@ -854,7 +854,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:14",
-    "trans": "",
+    "trans": "그러나 요한이 그를 말리며(디에콜뤼엔) 말하였다. \"내가 당신에게 세례를 받아야 할 필요가 있는데, 당신이 나에게 오십니까?\"",
     "words": [
       {
         "g": "ὁ"
@@ -912,7 +912,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:15",
-    "trans": "",
+    "trans": "그러나 예수께서 대답하여 그에게 말씀하셨다. \"이제 허락하라(아페스). 이는 우리가 이렇게 모든 의(디카이오쉬네)를 이루는 것이 합당하기 때문이다.\" 그때에 그가 그를 허락하였다",
     "words": [
       {
         "g": "Ἀποκριθεὶς"
@@ -979,7 +979,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:16",
-    "trans": "",
+    "trans": "그리고 예수께서 세례를 받으시고 곧 물에서 올라오셨다. 그리고 보라, 하늘들이 그에게 열렸고, 그가 하나님의 영이 비둘기같이 내려와 그 위에 오시는 것을 보셨다",
     "words": [
       {
         "g": "Βαπτισθεὶς"
@@ -1070,7 +1070,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew3'] = [
   },
   {
     "ref": "마태복음 3:17",
-    "trans": "",
+    "trans": "그리고 보라, 하늘들에서 소리가 있어 말하였다. \"이는 나의 아들, 사랑하는 자(호 아가페토스)니, 내가 그를 기뻐하였다(유도케사).\"",
     "words": [
       {
         "g": "καὶ"

@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   {
     "ref": "마태복음 28:1",
-    "trans": "",
+    "trans": "그런데 안식일들이 지나고(옵세 삽바톤) 안식 후 첫날(미아 삽바톤)이 밝아 올 때에 막달라 마리아와 다른 마리아가 무덤을 보러 왔다",
     "words": [
       {
         "g": "Ὀψὲ"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:2",
-    "trans": "",
+    "trans": "그리고 보라, 큰 지진이 일어났으니, 이는 주의 천사가 하늘에서 내려와 나아가서 돌을 굴려 내고 그 위에 앉았기 때문이다",
     "words": [
       {
         "g": "Καὶ"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:3",
-    "trans": "",
+    "trans": "그런데 그의 모습(에이데아)은 번개 같고 그의 옷은 눈같이 희었다",
     "words": [
       {
         "g": "ἦν"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:4",
-    "trans": "",
+    "trans": "그리고 지키던 자들이 그를 두려워하여 떨며 죽은 자들같이 되었다",
     "words": [
       {
         "g": "ἀπὸ"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:5",
-    "trans": "",
+    "trans": "그런데 천사가 대답하여 여자들에게 말하였다. \"너희는 두려워하지 말라. 이는 너희가 십자가에 못 박히신 예수를 찾는 줄을 내가 알기 때문이다.",
     "words": [
       {
         "g": "Ἀποκριθεὶς"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:6",
-    "trans": "",
+    "trans": "그는 여기 계시지 않다. 이는 그가 말씀하신 대로 일으켜지셨기(에게르테) 때문이다. 와서 그가 누우셨던 곳을 보라.",
     "words": [
       {
         "g": "οὐκ"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:7",
-    "trans": "",
+    "trans": "그리고 빨리 가서 그의 제자들에게 말하라. '그가 죽은 자들 가운데서 일으켜지셨고, 보라, 너희보다 먼저 갈릴리로 가시니 거기서 너희가 그를 보리라.' 보라, 내가 너희에게 말하였다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:8",
-    "trans": "",
+    "trans": "그리고 그들이 두려움과 큰 기쁨으로 무덤에서 빨리 떠나 그의 제자들에게 알리러 달려갔다",
     "words": [
       {
         "g": "Καὶ"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:9",
-    "trans": "",
+    "trans": "그리고 보라, 예수께서 그들을 만나 말씀하셨다. \"평안하라(카이레테).\" 그러자 그들이 나아가 그의 발을 붙잡고 그에게 절하였다(프로세퀴네산)",
     "words": [
       {
         "g": "καὶ"
@@ -526,7 +526,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:10",
-    "trans": "",
+    "trans": "그때에 예수께서 그들에게 말씀하셨다. \"두려워하지 말라. 가서 나의 형제들에게 갈릴리로 가라고 알리라. 거기서 그들이 나를 보리라.\"",
     "words": [
       {
         "g": "τότε"
@@ -593,7 +593,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:11",
-    "trans": "",
+    "trans": "그런데 그들이 갈 때에, 보라, 경비병 중 몇이 도시에 들어가서 일어난 모든 일을 대제사장들에게 알렸다",
     "words": [
       {
         "g": "Πορευομένων"
@@ -651,7 +651,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:12",
-    "trans": "",
+    "trans": "그리고 그들이 장로들과 함께 모여 의논하고 군인들에게 많은 은(아르귀리아 히카나)을 주며",
     "words": [
       {
         "g": "καὶ"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:13",
-    "trans": "",
+    "trans": "말하였다. \"너희는 '그의 제자들이 밤에 와서 우리가 자는 동안에 그를 도둑질하여 갔다' 하라.",
     "words": [
       {
         "g": "λέγοντες·"
@@ -740,7 +740,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:14",
-    "trans": "",
+    "trans": "그리고 만일 이 말이 총독에게 들리면 우리가 그를 설득하여(페이소멘) 너희가 걱정 없게(아메림누스) 하리라.\"",
     "words": [
       {
         "g": "καὶ"
@@ -789,7 +789,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:15",
-    "trans": "",
+    "trans": "그러자 그들이 은을 받고 가르침 받은 대로 하였다. 그리고 이 말이 오늘까지 유대인들 가운데 퍼져 있다(디에페미스테)",
     "words": [
       {
         "g": "Οἱ"
@@ -853,7 +853,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:16",
-    "trans": "",
+    "trans": "그런데 열한 제자가 갈릴리로 가서 예수께서 그들에게 정하여 주신(에탁사토) 산에 이르러",
     "words": [
       {
         "g": "Οἱ"
@@ -908,7 +908,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:17",
-    "trans": "",
+    "trans": "그를 보고 절하였다. 그러나 어떤 이들은 의심하였다(에디스타산)",
     "words": [
       {
         "g": "καὶ"
@@ -936,7 +936,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:18",
-    "trans": "",
+    "trans": "그리고 예수께서 나아와 그들에게 말씀하여 이르셨다. \"하늘과 땅에서 모든 권세(엑수시아)가 나에게 주어졌다.",
     "words": [
       {
         "g": "Καὶ"
@@ -994,7 +994,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:19",
-    "trans": "",
+    "trans": "그러므로 너희는 가서 모든 민족들을 제자로 삼아(마테튜사테), 아버지와 아들과 성령(하기온 프뉴마)의 이름으로 그들에게 세례를 주고(밥티존테스)",
     "words": [
       {
         "g": "πορευθέντες"
@@ -1061,7 +1061,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew28'] = [
   },
   {
     "ref": "마태복음 28:20",
-    "trans": "",
+    "trans": "내가 너희에게 명한 모든 것을 지키도록 그들을 가르치라. 그리고 보라, 내가 세대의 끝(쉰텔레이아 투 아이오노스)까지 모든 날 동안 너희와 함께 있다.\"",
     "words": [
       {
         "g": "διδάσκοντες"

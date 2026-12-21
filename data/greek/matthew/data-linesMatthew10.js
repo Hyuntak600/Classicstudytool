@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   {
     "ref": "마태복음 10:1",
-    "trans": "",
+    "trans": "그리고 그가 그의 열두 제자를 불러 그들에게 더러운 영들(프뉴마타 아카타르타)을 (제어하는) 권세를 주시니, 그것들을 쫓아내고 모든 병과 모든 약함을 고치게 하려 함이었다",
     "words": [
       {
         "g": "Καὶ"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:2",
-    "trans": "",
+    "trans": "그리고 열두 사도(아포스톨로이)의 이름들은 이러하니, 첫째는 베드로라 하는 시몬과 그의 형제 안드레요, 세베대의 (아들) 야고보와 그의 형제 요한이요,",
     "words": [
       {
         "g": "Τῶν"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:3",
-    "trans": "",
+    "trans": "빌립과 바돌로매요, 도마와 세리 마태요, 알패오의 (아들) 야고보와 다대오요,",
     "words": [
       {
         "g": "Φίλιππος"
@@ -214,7 +214,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:4",
-    "trans": "",
+    "trans": "가나나인(카나나이오스) 시몬과 그를 넘겨준 가룟 유다이다",
     "words": [
       {
         "g": "Σίμων"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:5",
-    "trans": "",
+    "trans": "예수께서 이 열둘을 보내시며 그들에게 명하여 말씀하셨다. \"이방인들의 길로 가지 말고, 사마리아인들의 성읍에 들어가지 말라.",
     "words": [
       {
         "g": "Τούτους"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:6",
-    "trans": "",
+    "trans": "오히려 이스라엘 집의 잃어버린 양들에게로 가라.",
     "words": [
       {
         "g": "πορεύεσθε"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:7",
-    "trans": "",
+    "trans": "그리고 가면서 선포하여 '하늘들의 나라가 가까이 왔다' 하라.",
     "words": [
       {
         "g": "πορευόμενοι"
@@ -395,7 +395,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:8",
-    "trans": "",
+    "trans": "병든 자들을 고치고, 죽은 자들을 일으키고, 나병 환자들을 깨끗하게 하고, 귀신들을 쫓아내라. 너희가 값없이(도레안) 받았으니 값없이 주라.",
     "words": [
       {
         "g": "ἀσθενοῦντας"
@@ -438,7 +438,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:9",
-    "trans": "",
+    "trans": "너희의 전대(조나이)에 금이나 은이나 동전(칼코스)을 가지지 말고,",
     "words": [
       {
         "g": "Μὴ"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:10",
-    "trans": "",
+    "trans": "길을 위하여 배낭(페라)이나 두 벌 속옷이나 신이나 지팡이도 (가지지) 말라. 이는 일꾼이 그의 양식을 받기에 합당하기(악시오스) 때문이다.",
     "words": [
       {
         "g": "μὴ"
@@ -539,7 +539,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:11",
-    "trans": "",
+    "trans": "그리고 어떤 성읍이나 마을에 들어가든지, 그 안에 누가 합당한지 찾아보고, 너희가 떠날 때까지 거기 머물라.",
     "words": [
       {
         "g": "Εἰς"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:12",
-    "trans": "",
+    "trans": "그리고 그 집에 들어가면서 그 집에 인사하라(아스파사스테).",
     "words": [
       {
         "g": "εἰσερχόμενοι"
@@ -631,7 +631,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:13",
-    "trans": "",
+    "trans": "그리고 만일 그 집이 합당하면 너희의 평안(에이레네)이 그 집에 임하게 하고, 만일 합당하지 않으면 너희의 평안이 너희에게로 돌아오게 하라.",
     "words": [
       {
         "g": "καὶ"
@@ -710,7 +710,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:14",
-    "trans": "",
+    "trans": "그리고 누구든지 너희를 영접하지 않고 너희의 말을 듣지 않거든, 그 집이나 그 성읍에서 나가면서 너희의 발의 먼지(코니오르토스)를 떨어 버리라.",
     "words": [
       {
         "g": "καὶ"
@@ -792,7 +792,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:15",
-    "trans": "",
+    "trans": "진실로 내가 너희에게 말하노니, 심판의 날에 소돔과 고모라 땅이 그 성읍보다 견디기 쉬우리라(아넥토테론).",
     "words": [
       {
         "g": "ἀμὴν"
@@ -847,7 +847,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:16",
-    "trans": "",
+    "trans": "보라, 내가 너희를 보내는 것이 양들을 이리들 가운데로 (보냄) 같으니, 그러므로 뱀들같이 지혜롭고(프로니모이), 비둘기들같이 순결하라(아케라이오이).",
     "words": [
       {
         "g": "Ἰδοὺ"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:17",
-    "trans": "",
+    "trans": "그리고 사람들을 삼가라. 이는 그들이 너희를 공회들(쉬네드리아)에 넘겨주고, 그들의 회당들에서 너희를 채찍질할(마스티고수신) 것이기 때문이다.",
     "words": [
       {
         "g": "Προσέχετε"
@@ -972,7 +972,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:18",
-    "trans": "",
+    "trans": "그리고 너희가 나 때문에 총독들(헤게모네스)과 왕들 앞에 끌려가리니, 이는 그들과 이방인들에게 증거가 되게 하려 함이다.",
     "words": [
       {
         "g": "καὶ"
@@ -1024,7 +1024,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:19",
-    "trans": "",
+    "trans": "그러나 그들이 너희를 넘겨줄 때에 어떻게 혹은 무엇을 말할까 염려하지 말라. 이는 너희가 말할 것을 그 시각에 너희에게 주실 것이기 때문이다.",
     "words": [
       {
         "g": "ὅταν"
@@ -1088,7 +1088,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:20",
-    "trans": "",
+    "trans": "이는 말하는 이가 너희가 아니요, 너희 안에서 말씀하시는 너희 아버지의 영이시기 때문이다.",
     "words": [
       {
         "g": "οὐ"
@@ -1143,7 +1143,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:21",
-    "trans": "",
+    "trans": "그리고 형제가 형제를, 아버지가 자식을 죽음에 넘겨줄 것이요, 자식들이 부모를 거슬러 일어나 그들을 죽이리라.",
     "words": [
       {
         "g": "Παραδώσει"
@@ -1201,7 +1201,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:22",
-    "trans": "",
+    "trans": "그리고 너희가 나의 이름 때문에 모든 사람에게 미움을 받으리라. 그러나 끝(텔로스)까지 견디는(휘포메이나스) 자, 그는 구원을 받으리라.",
     "words": [
       {
         "g": "καὶ"
@@ -1256,7 +1256,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:23",
-    "trans": "",
+    "trans": "그러나 그들이 이 성읍에서 너희를 박해하거든 다른 (성읍으로) 도망하라. 이는 진실로 내가 너희에게 말하노니, 사람의 아들이 오기까지 너희가 이스라엘의 성읍들을 다 다니지 못하리라.",
     "words": [
       {
         "g": "Ὅταν"
@@ -1353,7 +1353,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:24",
-    "trans": "",
+    "trans": "제자가 선생보다 높지 않고, 종(둘로스)이 그의 주인보다 높지 않다.",
     "words": [
       {
         "g": "Οὐκ"
@@ -1396,7 +1396,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:25",
-    "trans": "",
+    "trans": "제자가 그의 선생같이, 종이 그의 주인같이 되는 것으로 족하다. 집주인(오이코데스포테스)을 바알세불이라 불렀거든, 하물며 그의 집안 사람들(오이키아코이)이랴?",
     "words": [
       {
         "g": "ἀρκετὸν"
@@ -1481,7 +1481,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:26",
-    "trans": "",
+    "trans": "그러므로 그들을 두려워하지 말라. 이는 덮인 것이 드러나지(아포칼륍테세타이) 않을 것이 없고, 숨긴 것이 알려지지 않을 것이 없기 때문이다.",
     "words": [
       {
         "g": "Μὴ"
@@ -1536,7 +1536,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:27",
-    "trans": "",
+    "trans": "내가 어둠 속에서 너희에게 말하는 것을 빛 가운데서 말하고, 너희가 귀에 (대고) 듣는 것을 지붕들 위에서 선포하라.",
     "words": [
       {
         "g": "ὃ"
@@ -1603,7 +1603,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:28",
-    "trans": "",
+    "trans": "그리고 몸은 죽여도 영혼(프쉬케)은 죽일 수 없는 자들을 두려워하지 말고, 오히려 영혼과 몸을 다 게헨나에서 멸하실 수 있는 이를 두려워하라.",
     "words": [
       {
         "g": "Καὶ"
@@ -1688,7 +1688,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:29",
-    "trans": "",
+    "trans": "참새(스트루티아) 두 마리가 한 앗사리온(앗사리온)에 팔리지 않느냐? 그러나 그것들 중 하나도 너희 아버지 없이는 땅에 떨어지지 않는다.",
     "words": [
       {
         "g": "Οὐχὶ"
@@ -1749,7 +1749,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:30",
-    "trans": "",
+    "trans": "그러나 너희에게는 머리털까지도 다 세어져(에리트메메나이) 있다.",
     "words": [
       {
         "g": "ὑμῶν"
@@ -1786,7 +1786,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:31",
-    "trans": "",
+    "trans": "그러므로 두려워하지 말라. 너희는 많은 참새들보다 귀하다.",
     "words": [
       {
         "g": "μὴ"
@@ -1814,7 +1814,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:32",
-    "trans": "",
+    "trans": "그러므로 누구든지 사람들 앞에서 나를 시인하는(호몰로게세이) 자마다 나도 하늘들에 계신 나의 아버지 앞에서 그를 시인할 것이요,",
     "words": [
       {
         "g": "Πᾶς"
@@ -1884,7 +1884,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:33",
-    "trans": "",
+    "trans": "누구든지 사람들 앞에서 나를 부인하는(아르네세타이) 자는 나도 하늘들에 계신 나의 아버지 앞에서 그를 부인하리라.",
     "words": [
       {
         "g": "ὅστις"
@@ -1948,7 +1948,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:34",
-    "trans": "",
+    "trans": "내가 땅에 평화를 주러(발레인, 던지러) 왔다고 생각하지 말라. 내가 평화를 주러 온 것이 아니라 칼(마카이라)을 (주러 왔다).",
     "words": [
       {
         "g": "Μὴ"
@@ -2000,7 +2000,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:35",
-    "trans": "",
+    "trans": "이는 내가 사람이 그의 아버지와, 딸이 그녀의 어머니와, 며느리가 그녀의 시어머니와 갈라서게(디카사이) 하러 왔기 때문이다.",
     "words": [
       {
         "g": "ἦλθον"
@@ -2067,7 +2067,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:36",
-    "trans": "",
+    "trans": "그리고 사람의 원수들이 그의 집안 사람들이리라.",
     "words": [
       {
         "g": "Καὶ"
@@ -2095,7 +2095,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:37",
-    "trans": "",
+    "trans": "나보다 아버지나 어머니를 더 사랑하는(필론) 자는 나에게 합당하지 않고, 나보다 아들이나 딸을 더 사랑하는 자도 나에게 합당하지 않다.",
     "words": [
       {
         "g": "Ὁ"
@@ -2171,7 +2171,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:38",
-    "trans": "",
+    "trans": "그리고 그의 십자가(스타우로스)를 지고 내 뒤를 따르지 않는 자도 나에게 합당하지 않다.",
     "words": [
       {
         "g": "καὶ"
@@ -2223,7 +2223,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:39",
-    "trans": "",
+    "trans": "그의 목숨(프쉬케)을 찾는 자는 그것을 잃을 것이요, 나 때문에 그의 목숨을 잃는 자는 그것을 찾으리라.",
     "words": [
       {
         "g": "ὁ"
@@ -2281,7 +2281,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:40",
-    "trans": "",
+    "trans": "너희를 영접하는 자는 나를 영접하는 것이요, 나를 영접하는 자는 나를 보내신 이를 영접하는 것이다.",
     "words": [
       {
         "g": "Ὁ"
@@ -2327,7 +2327,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:41",
-    "trans": "",
+    "trans": "선지자를 선지자의 이름으로 영접하는 자는 선지자의 상을 받을 것이요, 의인을 의인의 이름으로 영접하는 자는 의인의 상을 받으리라.",
     "words": [
       {
         "g": "ὁ"
@@ -2391,7 +2391,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew10'] = [
   },
   {
     "ref": "마태복음 10:42",
-    "trans": "",
+    "trans": "그리고 누구든지 이 작은 자들 중 하나에게 제자의 이름으로 냉수 한 잔만이라도 마시게 하는 자는, 진실로 내가 너희에게 말하노니, 결코 그의 상을 잃지 않으리라.\"",
     "words": [
       {
         "g": "καὶ"

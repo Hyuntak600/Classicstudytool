@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   {
     "ref": "마태복음 24:1",
-    "trans": "",
+    "trans": "그리고 예수께서 성전에서 나와 가실 때에 그의 제자들이 나아와 성전의 건물들(오이코도마이)을 그에게 보였다",
     "words": [
       {
         "g": "Καὶ"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:2",
-    "trans": "",
+    "trans": "그러자 그가 대답하여 그들에게 말씀하셨다. \"너희가 이 모든 것을 보지 못하느냐? 진실로 내가 너희에게 말하노니, 여기 돌 위에 돌 하나도 무너지지(카탈뤼테세타이) 않고 남겨지지 않으리라.\"",
     "words": [
       {
         "g": "ὁ"
@@ -141,7 +141,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:3",
-    "trans": "",
+    "trans": "그리고 그가 감람 산 위에 앉아 계실 때에 제자들이 따로 그에게 나아와 말하였다. \"우리에게 말씀하소서. 언제 이런 일들이 있겠으며, 당신의 오심(파루시아)과 세대의 끝(쉰텔레이아 투 아이오노스)의 표적(세메이온)이 무엇입니까?\"",
     "words": [
       {
         "g": "Καθημένου"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:4",
-    "trans": "",
+    "trans": "그러자 예수께서 대답하여 그들에게 말씀하셨다. \"아무도 너희를 미혹하지(플라네세) 않도록 보라.",
     "words": [
       {
         "g": "Καὶ"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:5",
-    "trans": "",
+    "trans": "이는 많은 이들이 나의 이름으로 와서 '내가 그리스도이다' 하며 많은 이들을 미혹하리라.",
     "words": [
       {
         "g": "πολλοὶ"
@@ -333,7 +333,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:6",
-    "trans": "",
+    "trans": "그리고 너희가 전쟁들과 전쟁들의 소문들(아코아이)을 들으려니와, 보라, 두려워하지(트로에이스테) 말라. 이는 (이 일이) 일어나야 하나(데이), 아직 끝(텔로스)은 아니기 때문이다.",
     "words": [
       {
         "g": "μελλήσετε"
@@ -394,7 +394,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:7",
-    "trans": "",
+    "trans": "이는 민족이 민족을, 나라가 나라를 대적하여 일어나고, 곳곳에 기근들과 지진들이 있으리라.",
     "words": [
       {
         "g": "ἐγερθήσεται"
@@ -449,7 +449,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:8",
-    "trans": "",
+    "trans": "그러나 이 모든 것은 해산의 고통들(오디네스)의 시작이다.",
     "words": [
       {
         "g": "πάντα"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:9",
-    "trans": "",
+    "trans": "그때에 그들이 너희를 환난(틀립시스)에 넘겨주고 너희를 죽이리니, 너희가 나의 이름 때문에 모든 민족들에게 미움을 받으리라.",
     "words": [
       {
         "g": "Τότε"
@@ -535,7 +535,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:10",
-    "trans": "",
+    "trans": "그리고 그때에 많은 이들이 걸려 넘어지고(스칸달리스테손타이) 서로 넘겨주고 서로 미워하리라.",
     "words": [
       {
         "g": "καὶ"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:11",
-    "trans": "",
+    "trans": "그리고 많은 거짓 선지자들(프슈도프로페타이)이 일어나 많은 이들을 미혹하리라.",
     "words": [
       {
         "g": "καὶ"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:12",
-    "trans": "",
+    "trans": "그리고 불법(아노미아)이 많아지므로 많은 이들의 사랑(아가페)이 식으리라(프쉬게세타이).",
     "words": [
       {
         "g": "Καὶ"
@@ -640,7 +640,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:13",
-    "trans": "",
+    "trans": "그러나 끝까지 견디는(휘포메이나스) 자, 그는 구원을 받으리라.",
     "words": [
       {
         "g": "ὁ"
@@ -668,7 +668,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:14",
-    "trans": "",
+    "trans": "그리고 이 나라의 복음(유앙겔리온)이 모든 민족들에게 증거(마르튀리온)가 되기 위하여 온 세상(오이쿠메네)에 전파되리니, 그때에야 끝이 오리라.",
     "words": [
       {
         "g": "Καὶ"
@@ -738,7 +738,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:15",
-    "trans": "",
+    "trans": "그러므로 너희가 선지자 다니엘을 통하여 말씀하신 '황폐하게 하는 가증한 것(브델뤼그마 테스 에레모세오스)'이 거룩한 곳에 선 것을 보거든 (읽는 자는 깨달으라)",
     "words": [
       {
         "g": "Ὅταν"
@@ -805,7 +805,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:16",
-    "trans": "",
+    "trans": "그때에 유대에 있는 자들은 산들로 도망하라.",
     "words": [
       {
         "g": "τότε"
@@ -839,7 +839,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:17",
-    "trans": "",
+    "trans": "지붕 위에 있는 자는 그의 집 안에 있는 것들을 가지러 내려가지 말라.",
     "words": [
       {
         "g": "ὁ"
@@ -882,7 +882,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:18",
-    "trans": "",
+    "trans": "그리고 밭에 있는 자는 그의 겉옷을 가지러 뒤로 돌아가지 말라.",
     "words": [
       {
         "g": "καὶ"
@@ -925,7 +925,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:19",
-    "trans": "",
+    "trans": "그러나 그날들에는 배 속에 가진 여자들(임신한 자들)과 젖 먹이는 자들에게 화가 있으리라.",
     "words": [
       {
         "g": "Οὐαὶ"
@@ -971,7 +971,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:20",
-    "trans": "",
+    "trans": "그리고 너희의 도망이 겨울에나 안식일에 되지 않도록 기도하라.",
     "words": [
       {
         "g": "προσεύχεσθε"
@@ -1011,7 +1011,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:21",
-    "trans": "",
+    "trans": "이는 그때에 큰 환난이 있으리니, 세상(코스모스)의 시작부터 지금까지 그와 같은 것이 없었고 결코 없으리라.",
     "words": [
       {
         "g": "ἔσται"
@@ -1072,7 +1072,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:22",
-    "trans": "",
+    "trans": "그리고 만일 그날들이 줄어들지(에콜로보테산) 않았더라면 모든 육체(사르크스)가 구원받지 못하였으리라. 그러나 택함받은 자들(에클렉토이) 때문에 그날들이 줄어들리라.",
     "words": [
       {
         "g": "καὶ"
@@ -1139,7 +1139,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:23",
-    "trans": "",
+    "trans": "그때에 만일 누가 너희에게 '보라, 그리스도가 여기 있다' 혹은 '여기 있다' 하여도 믿지 말라.",
     "words": [
       {
         "g": "Τότε"
@@ -1185,7 +1185,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:24",
-    "trans": "",
+    "trans": "이는 거짓 그리스도들(프슈도크리스토이)과 거짓 선지자들이 일어나 큰 표적들과 기사들(테라타)을 보여, 할 수만 있으면 택함받은 자들까지 미혹하려 하기 때문이다.",
     "words": [
       {
         "g": "ἐγερθήσονται"
@@ -1246,7 +1246,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:25",
-    "trans": "",
+    "trans": "보라, 내가 너희에게 미리 말하였다.",
     "words": [
       {
         "g": "ἰδοὺ"
@@ -1262,7 +1262,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:26",
-    "trans": "",
+    "trans": "그러므로 만일 그들이 너희에게 '보라, 그가 광야에 있다' 하여도 나가지 말고, '보라, 골방들(타메이아)에 있다' 하여도 믿지 말라.",
     "words": [
       {
         "g": "Ἐὰν"
@@ -1320,7 +1320,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:27",
-    "trans": "",
+    "trans": "이는 번개(아스트라페)가 동쪽에서 나와 서쪽까지 비침같이, 사람의 아들의 오심도 그러하리라.",
     "words": [
       {
         "g": "ὥσπερ"
@@ -1384,7 +1384,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:28",
-    "trans": "",
+    "trans": "주검(프토마)이 있는 곳마다 거기에 독수리들(아에토이)이 모이리라.",
     "words": [
       {
         "g": "ὅπου"
@@ -1418,7 +1418,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:29",
-    "trans": "",
+    "trans": "그리고 그날들의 환난 후에 곧 '해가 어두워지고 달이 그의 빛을 내지 않으며 별들이 하늘에서 떨어지고 하늘들의 권능들(뒤나메이스)이 흔들리리라(살류테손타이).'",
     "words": [
       {
         "g": "Εὐθέως"
@@ -1521,7 +1521,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:30",
-    "trans": "",
+    "trans": "그리고 그때에 사람의 아들의 표적이 하늘에 나타나리니, 그때에 땅의 모든 지파들이 가슴을 치며(코프손타이) 사람의 아들이 능력과 많은 영광(독사)으로 하늘의 구름들 위에 오는 것을 보리라.",
     "words": [
       {
         "g": "Καὶ"
@@ -1636,7 +1636,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:31",
-    "trans": "",
+    "trans": "그리고 그가 큰 나팔(살핑크스)과 함께 그의 천사들을 보내리니, 그들이 하늘들의 끝에서 저 끝까지 사방(네 바람)으로부터 그의 택함받은 자들을 모으리라.",
     "words": [
       {
         "g": "καὶ"
@@ -1715,7 +1715,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:32",
-    "trans": "",
+    "trans": "그러나 무화과나무에서 비유를 배우라. 그것의 가지가 벌써 연하여지고(하팔로스) 잎사귀들을 내면 여름(테로스)이 가까운 줄을 너희가 안다.",
     "words": [
       {
         "g": "Ἀπὸ"
@@ -1791,7 +1791,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:33",
-    "trans": "",
+    "trans": "이와 같이 너희도 이 모든 것을 보거든 그가 가까이 문들 앞에 있는 줄을 알라.",
     "words": [
       {
         "g": "οὕτως"
@@ -1837,7 +1837,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:34",
-    "trans": "",
+    "trans": "진실로 내가 너희에게 말하노니, 이 모든 일이 일어나기까지 이 세대(게네아)가 결코 지나가지 아니하리라.",
     "words": [
       {
         "g": "ἀμὴν"
@@ -1889,7 +1889,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:35",
-    "trans": "",
+    "trans": "하늘과 땅은 지나가겠으나 나의 말들(로고이)은 결코 지나가지 아니하리라.",
     "words": [
       {
         "g": "ὁ"
@@ -1935,7 +1935,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:36",
-    "trans": "",
+    "trans": "그러나 그날과 그 시(호라)에 대하여는 아무도 알지 못하나니, 하늘들의 천사들도 아들도 (알지 못하고) 오직 아버지만 (아신다).",
     "words": [
       {
         "g": "Περὶ"
@@ -2008,7 +2008,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:37",
-    "trans": "",
+    "trans": "이는 노아의 날들과 같이 사람의 아들의 오심도 그러하리라.",
     "words": [
       {
         "g": "ὥσπερ"
@@ -2057,7 +2057,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:38",
-    "trans": "",
+    "trans": "이는 홍수(카타클뤼스모스) 전 그날들에 노아가 방주(키보토스)에 들어가던 날까지 그들이 먹고 마시고 장가가고 시집가며 있다가,",
     "words": [
       {
         "g": "ὡς"
@@ -2139,7 +2139,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:39",
-    "trans": "",
+    "trans": "홍수가 나서 그들을 모두 쓸어 갈 때까지 알지 못하였음과 같이, 사람의 아들의 오심도 그러하리라.",
     "words": [
       {
         "g": "καὶ"
@@ -2203,7 +2203,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:40",
-    "trans": "",
+    "trans": "그때에 두 사람이 밭에 있으리니, 하나는 데려가고(파랄람바네타이) 하나는 남겨지리라(아피에타이).",
     "words": [
       {
         "g": "τότε"
@@ -2243,7 +2243,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:41",
-    "trans": "",
+    "trans": "두 여자가 맷돌을 갈고 있으리니, 하나는 데려가고 하나는 남겨지리라.",
     "words": [
       {
         "g": "δύο"
@@ -2280,7 +2280,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:42",
-    "trans": "",
+    "trans": "그러므로 깨어 있으라(그레고레이테). 이는 너희의 주가 어느 날에 오실지 너희가 알지 못하기 때문이다.",
     "words": [
       {
         "g": "Γρηγορεῖτε"
@@ -2320,7 +2320,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:43",
-    "trans": "",
+    "trans": "그러나 이것을 알라. 만일 집주인이 도둑이 어느 경점(퓔라케)에 올지 알았더라면 깨어 있어 그의 집이 뚫리도록(디오뤼크테나이) 두지 않았으리라.",
     "words": [
       {
         "g": "ἐκεῖνο"
@@ -2396,7 +2396,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:44",
-    "trans": "",
+    "trans": "이 때문에 너희도 준비되어(헤토이모이) 있으라. 이는 너희가 생각하지 않는 시에 사람의 아들이 오기 때문이다.",
     "words": [
       {
         "g": "διὰ"
@@ -2451,7 +2451,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:45",
-    "trans": "",
+    "trans": "그러면 주인이 그의 집안 하인들(오이케테이아) 위에 세워 제때에 그들에게 양식(트로페)을 주게 할 신실하고(피스토스) 슬기로운(프로니모스) 종이 누구냐?",
     "words": [
       {
         "g": "Τίς"
@@ -2527,7 +2527,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:46",
-    "trans": "",
+    "trans": "그의 주인이 와서 그가 이렇게 하고 있는 것을 볼 그 종은 복되도다(마카리오스).",
     "words": [
       {
         "g": "μακάριος"
@@ -2570,7 +2570,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:47",
-    "trans": "",
+    "trans": "진실로 내가 너희에게 말하노니, 주인이 그의 모든 소유 위에 그를 세우리라.",
     "words": [
       {
         "g": "ἀμὴν"
@@ -2610,7 +2610,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:48",
-    "trans": "",
+    "trans": "그러나 만일 저 악한 종이 그의 마음에 '나의 주인이 늦어진다(크로니제이)' 하며",
     "words": [
       {
         "g": "Ἐὰν"
@@ -2662,7 +2662,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:49",
-    "trans": "",
+    "trans": "그의 동료 종들을 때리기 시작하고 술 취한 자들과 함께 먹고 마시면,",
     "words": [
       {
         "g": "καὶ"
@@ -2708,7 +2708,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:50",
-    "trans": "",
+    "trans": "그 종의 주인이 그가 기대하지 않는 날, 그가 알지 못하는 시에 와서",
     "words": [
       {
         "g": "ἥξει"
@@ -2766,7 +2766,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew24'] = [
   },
   {
     "ref": "마태복음 24:51",
-    "trans": "",
+    "trans": "그를 둘로 쪼개고(디코토메세이) 그의 몫을 위선자들과 함께 두리니, 거기서 울음과 이를 갊이 있으리라.\"",
     "words": [
       {
         "g": "καὶ"
