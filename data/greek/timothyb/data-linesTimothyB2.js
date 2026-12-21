@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   {
     "ref": "디모데후서 2:1",
-    "trans": "",
+    "trans": "그러므로 나의 아들아, 너는 그리스도 예수 안에 있는 은혜로 강하여지라(엔뒤나무)",
     "words": [
       {
         "g": "Σὺ"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:2",
-    "trans": "",
+    "trans": "그리고 네가 많은 증인 앞에서 나에게 들은 것들을 신실한 사람들에게 맡기라(파라투). 그들이 다른 사람들도 가르칠 수 있으리라(히카노이)",
     "words": [
       {
         "g": "καὶ"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:3",
-    "trans": "",
+    "trans": "너는 그리스도 예수의 좋은 군사(스트라티오테스)로서 함께 고난을 받으라",
     "words": [
       {
         "g": "Συνκακοπάθησον"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:4",
-    "trans": "",
+    "trans": "군 복무를 하는 자는 아무도 생활의 일들(프라그마테이아이)에 얽매이지(엠플레케타이) 않으니, 이는 자기를 군사로 모집한 자(스트라톨로게사스)를 기쁘게 하려는 것이다",
     "words": [
       {
         "g": "οὐδεὶς"
@@ -173,7 +173,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:5",
-    "trans": "",
+    "trans": "또 누가 경기를 하더라도(아틀레) 규칙대로(노미모스) 경기하지 않으면 면류관을 얻지(스테파누타이) 못한다",
     "words": [
       {
         "g": "ἐὰν"
@@ -213,7 +213,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:6",
-    "trans": "",
+    "trans": "수고하는 농부(게오르고스)가 열매들을 먼저 받는 것이 마땅하다",
     "words": [
       {
         "g": "τὸν"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:7",
-    "trans": "",
+    "trans": "내가 말하는 것을 생각하라(노에이). 이는 주께서 모든 일에 너에게 깨달음(쉬네시스)을 주실 것이기 때문이다",
     "words": [
       {
         "g": "νόει"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:8",
-    "trans": "",
+    "trans": "나의 복음과 같이 다윗의 씨에서 나시고 죽은 자들 가운데서 일으켜지신 예수 그리스도를 기억하라",
     "words": [
       {
         "g": "Μνημόνευε"
@@ -330,7 +330,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:9",
-    "trans": "",
+    "trans": "이 복음 안에서 내가 악을 행하는 자(카쿠르고스)처럼 매이기까지 고난을 받으나, 하나님의 말씀은 매이지(데데타이) 않는다",
     "words": [
       {
         "g": "ἐν"
@@ -379,7 +379,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:10",
-    "trans": "",
+    "trans": "이 때문에 내가 택하심을 받은 자들을 위하여 모든 것을 참으니(휘포메노), 이는 그들도 그리스도 예수 안에 있는 구원을 영원한 영광과 함께 얻게(튀코신) 하려는 것이다",
     "words": [
       {
         "g": "διὰ"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:11",
-    "trans": "",
+    "trans": "이 말은 신실하다. 이는 우리가 그와 함께 죽었으면 또한 그와 함께 살 것이요",
     "words": [
       {
         "g": "Πιστὸς"
@@ -474,7 +474,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:12",
-    "trans": "",
+    "trans": "우리가 참으면 또한 그와 함께 왕 노릇 할 것이요, 우리가 그를 부인하면 그도 우리를 부인하실 것이요",
     "words": [
       {
         "g": "εἰ"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:13",
-    "trans": "",
+    "trans": "우리가 신실하지 못하더라도(아피스투멘) 그는 신실하시니, 이는 그가 자기를 부인하실 수 없기 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -545,7 +545,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:14",
-    "trans": "",
+    "trans": "너는 그들에게 이것들을 생각나게 하고(휘포밈네스케), 하나님 앞에서 엄히 증언하여(디아마르튀로메노스) 말다툼을 하지(로고마케인) 말게 하라. 그것은 아무 유익이 없고, 듣는 자들을 망하게 할(카타스트로페) 뿐이다",
     "words": [
       {
         "g": "Ταῦτα"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:15",
-    "trans": "",
+    "trans": "너는 진리의 말씀을 바르게 다루며(오르토토문타) 부끄러울 것이 없는 일꾼(에르가테스 아네파이스퀸토스)으로 인정받은 자(도키모스)로 너 자신을 하나님께 드리기를 힘쓰라(스푸다손)",
     "words": [
       {
         "g": "Σπούδασον"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:16",
-    "trans": "",
+    "trans": "그러나 속되고 헛된 말들(케노포니아이)을 피하라(페리이스타소). 이는 그들이 더욱더 경건하지 않음으로 나아갈(프로콥수신) 것이기 때문이요",
     "words": [
       {
         "g": "Τὰς"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:17",
-    "trans": "",
+    "trans": "그들의 말은 악성 종기(강그라이나)처럼 퍼져 나갈 것이기(노멘 헥세이) 때문이다. 그들 가운데 후메내오와 빌레도(필레토스)가 있으니",
     "words": [
       {
         "g": "καὶ"
@@ -726,7 +726,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:18",
-    "trans": "",
+    "trans": "그들은 진리에 관하여 빗나가서(에스토케산), 부활이 이미 지나갔다(게고네나이) 하여 어떤 자들의 믿음을 무너뜨린다(아나트레푸신)",
     "words": [
       {
         "g": "οἵτινες"
@@ -778,7 +778,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:19",
-    "trans": "",
+    "trans": "그러나 하나님의 견고한 터(스테레오스 테멜리오스)는 서 있으니, 이 인(스프라기스)을 가지고 있다. \"주께서 자기에게 속한 자들을 아신다.\" 그리고 \"주의 이름을 부르는 자는 다 불의에서 떠나라(아포스테토)\"",
     "words": [
       {
         "g": "Ὁ"
@@ -863,7 +863,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:20",
-    "trans": "",
+    "trans": "그런데 큰 집에는 금 그릇과 은 그릇만 있는 것이 아니요 나무 그릇과 질그릇도 있어, 어떤 것은 귀하게 쓰이고 어떤 것은 천하게 쓰인다",
     "words": [
       {
         "g": "Ἐν"
@@ -945,7 +945,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:21",
-    "trans": "",
+    "trans": "그러므로 누구든지 이런 것들에서 자기를 깨끗하게 하면(엑카타레), 그는 귀하게 쓰이는 그릇이 되어 거룩하게 되고 주인(데스포테스)에게 유용하며(유크레스톤) 모든 선한 일에 준비된 것이 되리라",
     "words": [
       {
         "g": "ἐὰν"
@@ -1012,7 +1012,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:22",
-    "trans": "",
+    "trans": "그러나 너는 젊음의 욕망들(네오테리카이 에피튀미아이)을 피하고, 깨끗한 마음으로 주를 부르는 자들과 함께 의와 믿음과 사랑과 평화를 좇으라",
     "words": [
       {
         "g": "Τὰς"
@@ -1076,7 +1076,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:23",
-    "trans": "",
+    "trans": "그리고 어리석고 배우지 못한(아파이듀토이) 변론들을 물리치라. 그것들이 다툼(마카이)을 낳는 줄을 네가 안다",
     "words": [
       {
         "g": "Τὰς"
@@ -1116,7 +1116,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:24",
-    "trans": "",
+    "trans": "주의 종은 다투지 말고 오히려 모든 사람에게 온화하며(에피오스) 가르치기를 잘하며 악을 참으며(아넥시카코스)",
     "words": [
       {
         "g": "δοῦλον"
@@ -1162,7 +1162,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:25",
-    "trans": "",
+    "trans": "거역하는 자들(안티디아티테메노이)을 온유로 바로잡아야(파이듀온타) 한다. 혹시 하나님께서 그들에게 회개를 주셔서 진리를 알게 하시고",
     "words": [
       {
         "g": "ἐν"
@@ -1211,7 +1211,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyB2'] = [
   },
   {
     "ref": "디모데후서 2:26",
-    "trans": "",
+    "trans": "그들이 마귀에게 사로잡혀(에조그레메노이) 그의 뜻을 따르다가 마귀의 올무에서 정신을 차리게(아나넵소신) 하실까 함이다",
     "words": [
       {
         "g": "καὶ"
