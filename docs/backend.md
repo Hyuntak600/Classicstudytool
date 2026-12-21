@@ -33,3 +33,9 @@ npx wrangler dev                        # http://localhost:8787/api/health
 - 계정 삭제 `DELETE /api/account`, Facebook 데이터 삭제 요청 `POST /api/auth/facebook/deletion`.
 - 설정: vars `GOOGLE_CLIENT_ID`, `FACEBOOK_APP_ID` / 비밀값 `GOOGLE_CLIENT_SECRET`, `FACEBOOK_APP_SECRET`. 넷 다 있어야 그 공급자가 켜진다(`/api/health` 의 login 칸).
 - 앱: 콘솔에서 `SJ_sync.login('google')`. 화면 버튼은 다음 단계(10개 언어 문구와 같이).
+
+## 3단계 결제 (Paddle, 2026-12-21)
+- 판매자(Merchant of Record)는 Paddle. 출시 상품은 전체 서재 하나(월·연), 통화별 가격은 BUSINESS.md 표 — `node scripts/paddle_setup.mjs`(샌드박스) / `--live`(출시 때)로 만든다.
+- 비밀값은 Secrets Store(같은 store): `PADDLE_API_KEY`, `PADDLE_WEBHOOK_SECRET`. 공개 값은 wrangler.jsonc vars: `PADDLE_ENV`, `PADDLE_CLIENT_TOKEN`, `PADDLE_PRICE_MONTH`, `PADDLE_PRICE_YEAR`.
+- Secrets Store 에 없는 이름을 묶으면 배포가 code 10182 로 실패한다 — 비밀값을 먼저 만들고 바인딩을 넣는다.
+- 웹훅 `/api/paddle/webhook` 은 Paddle-Signature 를 확인(5초)하고 subscription.* 만 기록. 구독 중인 계정은 해지 전 삭제 불가(409).
