@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   {
     "ref": "역대상 23:1",
-    "trans": "",
+    "trans": "그리고 다윗이 늙고 날들로 배불렀다(사바 야밈). 그리고 그가 그의 아들 솔로몬을 이스라엘 위에 왕으로 삼았다",
     "words": [
       {
         "g": "וְדָוִיד"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:2",
-    "trans": "",
+    "trans": "그리고 그가 이스라엘의 모든 지휘관들과 제사장들과 레위인들을 모았다",
     "words": [
       {
         "g": "וַיֶּאֱסֹף"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:3",
-    "trans": "",
+    "trans": "그리고 레위인들이 삼십 세 이상으로 계수되었다. 그리고 사람별로 그들의 머릿수(풀골로탐)대로 그들의 수가 삼만 팔천이었다",
     "words": [
       {
         "g": "וַיִּסָּפְרוּ"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:4",
-    "trans": "",
+    "trans": "이들 중에서 여호와의 집의 일을 감독하는 자(레낫체아흐)가 이만 사천이었고, 관리들(쇼테림)과 재판관들이 육천이었다",
     "words": [
       {
         "g": "מֵאֵלֶּה"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:5",
-    "trans": "",
+    "trans": "그리고 문지기가 사천이었고, 내가 찬양하려고 만든 악기들로 여호와를 찬양하는 자가 사천이었다",
     "words": [
       {
         "g": "וְאַרְבַּעַת"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:6",
-    "trans": "",
+    "trans": "그리고 다윗이 그들을 레위의 아들들, 게르손과 그핫과 므라리에 따라 반열들(마흘레코트)로 나누었다",
     "words": [
       {
         "g": "וַיֶּחָלְקֵם"
@@ -213,7 +213,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:7",
-    "trans": "",
+    "trans": "게르손 사람 중에서 라단과 시므이였다",
     "words": [
       {
         "g": "לַגֵּרְשֻׁנִּי"
@@ -229,7 +229,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:8",
-    "trans": "",
+    "trans": "라단의 아들들은 우두머리 여히엘과 세담과 요엘, 셋이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -257,7 +257,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:9",
-    "trans": "",
+    "trans": "시므이의 아들들은 슬로밋과 하시엘과 하란, 셋이었다. 이들은 라단의 조상들의 우두머리들이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:10",
-    "trans": "",
+    "trans": "그리고 시므이의 아들들은 야핫, 시나, 여우스와 브리아였다. 이 넷이 시므이의 아들들이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -328,7 +328,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:11",
-    "trans": "",
+    "trans": "그리고 야핫은 우두머리였고 시사는 둘째였다. 그러나 여우스와 브리아는 아들들이 많지 않았다. 그리고 그들이 한 조상의 집, 한 계수(프쿳다 에하트)가 되었다",
     "words": [
       {
         "g": "וַיְהִי־יַחַת"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:12",
-    "trans": "",
+    "trans": "그핫의 아들들은 아므람, 이스할, 헤브론과 웃시엘, 넷이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -402,7 +402,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:13",
-    "trans": "",
+    "trans": "아므람의 아들들은 아론과 모세였다. 그리고 아론은 구별되어(바이밧델) 지극히 거룩한 것을 거룩하게 하였으니, 그와 그의 아들들이 영원까지 여호와 앞에서 분향하고 그를 섬기고 그의 이름으로 영원까지 축복하게 하였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -463,7 +463,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:14",
-    "trans": "",
+    "trans": "그리고 하나님의 사람 모세, 그의 아들들은 레위 지파에 따라 불렸다",
     "words": [
       {
         "g": "וּמֹשֶׁה"
@@ -491,7 +491,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:15",
-    "trans": "",
+    "trans": "모세의 아들들은 게르솜과 엘리에셀이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -510,7 +510,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:16",
-    "trans": "",
+    "trans": "게르솜의 아들들은 우두머리 스브엘이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:17",
-    "trans": "",
+    "trans": "그리고 엘리에셀의 아들들은 우두머리 르하뱌였다. 그리고 엘리에셀에게 다른 아들들이 없었다. 그러나 르하뱌의 아들들은 위로 매우 많아졌다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:18",
-    "trans": "",
+    "trans": "이스할의 아들들은 우두머리 슬로밋이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -591,7 +591,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:19",
-    "trans": "",
+    "trans": "헤브론의 아들들은 우두머리 여리야, 둘째 아마랴, 셋째 야하시엘, 넷째 여가므암이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -628,7 +628,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:20",
-    "trans": "",
+    "trans": "웃시엘의 아들들은 우두머리 미가와 둘째 잇시야였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -653,7 +653,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:21",
-    "trans": "",
+    "trans": "므라리의 아들들은 말리와 무시였다. 말리의 아들들은 엘르아살과 기스였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -684,7 +684,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:22",
-    "trans": "",
+    "trans": "그리고 엘르아살이 죽었는데 그에게 아들들이 없고 딸들만 있었다. 그리고 그들의 형제들, 기스의 아들들이 그들을 아내로 취하였다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -721,7 +721,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:23",
-    "trans": "",
+    "trans": "무시의 아들들은 말리와 에델과 여레못, 셋이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -746,7 +746,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:24",
-    "trans": "",
+    "trans": "이들은 그들의 조상들의 집에 따른 레위의 아들들, 조상들의 우두머리들이었으니, 그들의 계수된 대로 이름의 수에 따라 머릿수대로 여호와의 집의 섬기는 일을 하는 자들, 이십 세 이상이었다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -810,7 +810,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:25",
-    "trans": "",
+    "trans": "다윗이 말하였기 때문이다. \"이스라엘의 하나님 여호와께서 그의 백성에게 안식을 주셨고, 그가 예루살렘에 영원까지 거하신다(바이쉬콘).",
     "words": [
       {
         "g": "כִּי"
@@ -847,7 +847,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:26",
-    "trans": "",
+    "trans": "그리고 또한 레위인들은 장막과 그것의 섬기는 일을 위한 그것의 모든 기구들을 멜 필요가 없다.\"",
     "words": [
       {
         "g": "וְגַם"
@@ -872,7 +872,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:27",
-    "trans": "",
+    "trans": "다윗의 마지막 말들(디브레 다비드 하아하로님)에 따라 레위의 아들들이 이십 세 이상으로 계수되었기 때문이다",
     "words": [
       {
         "g": "כִּי"
@@ -912,7 +912,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:28",
-    "trans": "",
+    "trans": "그들의 자리(마아마담)는 여호와의 집의 섬기는 일을 위하여 아론의 아들들의 손 곁에 (있어), 뜰들과 방들 위에, 그리고 모든 거룩한 것의 정결하게 함 위에, 그리고 하나님의 집의 섬기는 일의 일 위에 있었다",
     "words": [
       {
         "g": "כִּי"
@@ -964,7 +964,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:29",
-    "trans": "",
+    "trans": "그리고 진설병과 소제의 고운 가루와 누룩 없는 얇은 과자들과 번철(마하바트)과 반죽한 것(무르베케트)과 모든 분량과 치수를 위하여,",
     "words": [
       {
         "g": "וּלְלֶחֶם"
@@ -1001,7 +1001,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:30",
-    "trans": "",
+    "trans": "그리고 아침마다 서서 여호와께 감사하고 찬양하고, 저녁에도 그렇게 하고,",
     "words": [
       {
         "g": "וְלַעֲמֹד"
@@ -1032,7 +1032,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:31",
-    "trans": "",
+    "trans": "그리고 안식일들과 초하루들과 정한 절기들에 여호와께 번제들을 올리는 모든 일에, 그들에 대한 규례대로 수에 따라 항상 여호와 앞에서 (그렇게 하게) 하였다",
     "words": [
       {
         "g": "וּלְכֹל"
@@ -1078,7 +1078,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA23'] = [
   },
   {
     "ref": "역대상 23:32",
-    "trans": "",
+    "trans": "그리고 그들이 회막의 지킴과 성소의 지킴과 그들의 형제들, 아론의 아들들의 지킴을 여호와의 집의 섬기는 일을 위하여 지켰다",
     "words": [
       {
         "g": "וְשָׁמְרוּ"
