@@ -2499,4 +2499,8 @@
 "끄기":"Désactiver",
 "악센트 모두 보기":"Afficher tous les accents",
 "큰 끊김과 강세":"Pauses principales et accent tonique",
-"끊김 맞히기":"Deviner la pause"}
+"끊김 맞히기":"Deviner la pause",
+"단어장에 저장됨":"Dans le vocabulaire",
+"단어장에 저장하기":"Ajouter au vocabulaire",
+"이 단어의 주요형은 무엇일까요?":"Quels sont les temps primitifs de ce mot ?",
+"주요형 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.":"Aucun mot n’a de temps primitifs ; impossible de créer ce test."}

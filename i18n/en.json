@@ -2499,4 +2499,8 @@
 "끄기":"Off",
 "악센트 모두 보기":"Show all accents",
 "큰 끊김과 강세":"Main breaks and stress",
-"끊김 맞히기":"Guess the break"}
+"끊김 맞히기":"Guess the break",
+"단어장에 저장됨":"Saved to vocabulary",
+"단어장에 저장하기":"Save to vocabulary",
+"이 단어의 주요형은 무엇일까요?":"What are this word’s principal parts?",
+"주요형 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.":"No words have principal-parts data, so a principal-parts quiz can’t be made."}
