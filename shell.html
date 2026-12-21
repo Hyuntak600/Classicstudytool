@@ -20494,6 +20494,49 @@ function joinStorage(rows) {
   for (const head of Object.keys(objs)) out[head] = JSON.stringify(objs[head]);
   return out;
 }
+
+// ---------- 두 기기에서 같은 행을 고쳤을 때 (운영자 승인 2026-12-21) ----------
+// localV·serverV: 행 값 문자열(지운 행은 null). localT·serverT: 고친 시각(ms, 모르면 0).
+// 돌려주는 값 { use: 'local'|'server'|'merged', v?: 합친 값, keep?: 덮인 쪽 값(메모·내 번역만) }
+//   메모·내 번역: 나중에 고친 쪽, 덮인 쪽은 '다른 기기 버전'으로 남긴다
+//   외움: 두 방향 각각 어느 한쪽이라도 외웠으면 외움
+//   복습 칸(vocabSrs): 방향마다 마지막 복습(t)이 더 최근인 쪽
+//   공부한 날(vocabLog): [푼 수, 맞힌 수] 각각 큰 쪽(같은 날 두 번 세지 않게)
+//   그 밖(단어장 단어·시험 하나·책갈피·스캔·수정 행): 나중에 고친 쪽
+//   암기 점수(vocabScore)는 여기 오지 않는다 — SJ_score.mergeRows 가 기기별 시도 수를 합친다
+const KEEP_PREFIXES = ['memo::', 'memoc::', 'memof::', 'mytrans::'];
+function resolveRow(k, localV, serverV, localT, serverT) {
+  const head = k.includes(SEP) ? k.split(SEP)[0] : '';
+  const later = (serverT || 0) > (localT || 0) ? 'server' : 'local';
+  if (localV == null || serverV == null) return { use: later };   // 한쪽이 지움: 나중 쪽
+  const parse = s => { try { return JSON.parse(s); } catch (e) { return undefined; } };
+  if (head === 'vocabMemorized') {
+    const a = parse(localV), b = parse(serverV);
+    if (a === true || b === true) return merged(localV, serverV, 'true');
+    if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return { use: later };
+    return merged(localV, serverV, JSON.stringify(Object.assign({}, a, b, { g2k: !!(a.g2k || b.g2k), k2g: !!(a.k2g || b.k2g) })));
+  }
+  if (head === 'vocabSrs') {
+    const a = parse(localV), b = parse(serverV);
+    if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return { use: later };
+    const out = {};
+    for (const dir of new Set([...Object.keys(a), ...Object.keys(b)])) {
+      const x = a[dir], y = b[dir];
+      out[dir] = !x ? y : !y ? x : ((+y.t || 0) > (+x.t || 0) ? y : x);
+    }
+    return merged(localV, serverV, JSON.stringify(out));
+  }
+  if (head === 'vocabLog') {
+    const a = parse(localV), b = parse(serverV);
+    if (!Array.isArray(a) || !Array.isArray(b)) return { use: later };
+    return merged(localV, serverV, JSON.stringify([Math.max(+a[0] || 0, +b[0] || 0), Math.max(+a[1] || 0, +b[1] || 0)]));
+  }
+  if (!head && KEEP_PREFIXES.some(p => k.startsWith(p))) return later === 'server' ? { use: 'server', keep: localV } : { use: 'local', keep: serverV };
+  return { use: later };
+}
+function merged(localV, serverV, v) {
+  return v === localV ? { use: 'local' } : v === serverV ? { use: 'server' } : { use: 'merged', v };
+}
 /* SYNC-KEYS-END */
   var LS = window.localStorage, rawSet = Storage.prototype.setItem, rawRemove = Storage.prototype.removeItem;
   var ST_KEY = 'sjSyncState', ON_KEY = 'sjSyncOn', DIRTY_KEY = 'sjSyncDirty';
@@ -20504,6 +20547,13 @@ function joinStorage(rows) {
   function saveState(o) { try { rawSet.call(LS, ST_KEY, JSON.stringify(o)); } catch (e) {} }
   function saveDirty() { try { rawSet.call(LS, DIRTY_KEY, JSON.stringify(Object.keys(dirty))); } catch (e) {} }
   try { (JSON.parse(LS.getItem(DIRTY_KEY) || '[]') || []).forEach(function (k) { dirty[k] = 1; }); } catch (e) {}
+  // 키마다 이 기기에서 마지막으로 고친 시각(두 기기가 같은 행을 고쳤을 때 나중 쪽을 고르려고). 서버로 가지 않음
+  var AT_KEY = 'sjSyncDirtyAt', dirtyAt = {};
+  try { dirtyAt = JSON.parse(LS.getItem(AT_KEY) || '{}') || {}; } catch (e) { dirtyAt = {}; }
+  function saveAt() { try { rawSet.call(LS, AT_KEY, JSON.stringify(dirtyAt)); } catch (e) {} }
+  // 덮인 메모·내 번역을 남기는 곳: localStorage 'sjOther::원래키' = {v, at}. 동기화 대상이 아니라 이 기기에만
+  var OTHER = 'sjOther::', keptN = 0;
+  function keepOther(k, v) { try { rawSet.call(LS, OTHER + k, JSON.stringify({ v: v, at: Date.now() })); keptN++; } catch (e) {} }
   function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36) + '.' + s.length; }
 
   // 마지막으로 서버와 맞춘 행 값의 해시 (어느 행이 바뀌었는지·지워졌는지 알려고). IndexedDB sjSync/kv 'shadow'.
@@ -20514,7 +20564,7 @@ function joinStorage(rows) {
   function saveShadow() { return idbPut('shadow', shadow).catch(function () {}); }
 
   // 바뀐 저장 키 표시: localStorage 쓰기를 감싼다(동기화 대상 키만, 원래 동작은 그대로)
-  function mark(key) { if (!on() || !isSyncedStorageKey(key)) return; dirty[key] = 1; saveDirty(); schedule(); }
+  function mark(key) { if (!on() || !isSyncedStorageKey(key)) return; dirty[key] = 1; dirtyAt[key] = Date.now(); saveDirty(); saveAt(); schedule(); }
   Storage.prototype.setItem = function (k, v) { var r = rawSet.call(this, k, v); if (this === LS) { try { mark(String(k)); } catch (e) {} } return r; };
   Storage.prototype.removeItem = function (k) { var r = rawRemove.call(this, k); if (this === LS) { try { mark(String(k)); } catch (e) {} } return r; };
   function schedule() { clearTimeout(timer); timer = setTimeout(function () { sync(); }, PUSH_DELAY); }
@@ -20543,13 +20593,24 @@ function joinStorage(rows) {
     return api('GET', '/api/sync?since=' + since).then(function (j) {
       if (j.__status !== 200) return j;
       return loadShadow().then(function () {
-        var groups = {}, applied = 0;
+        var groups = {}, applied = 0, mergedBack = {};
         (j.items || []).forEach(function (it) {
           var head = it.k.indexOf(SEP) < 0 ? it.k : it.k.split(SEP)[0];
-          if (head !== SCORE_KEY && dirty[head] && localRowHash(head, it.k) !== shadow[it.k]) return;   // 이 기기 값이 이긴다(나중에 올림). 점수는 늘 합침
+          if (head !== SCORE_KEY && dirty[head]) {
+            var lh = localRowHash(head, it.k);
+            if (lh !== shadow[it.k]) {   // 이 기기에서도 고쳤다 → 겹침. 규칙은 resolveRow(sync-keys)
+              if (lh === (it.deleted ? undefined : hash(it.v))) { shadow[it.k] = lh; return; }   // 같은 값
+              var r = resolveRow(it.k, lh === undefined ? null : localRowValue(head, it.k), it.deleted ? null : it.v, dirtyAt[head] || 0, it.t || 0);
+              if (r.keep != null) keepOther(it.k, r.keep);
+              if (r.use === 'local') return;
+              if (r.use === 'merged') { mergedBack[it.k] = it.deleted ? undefined : hash(it.v); it = { k: it.k, v: r.v }; }
+            }
+          }   // 이 기기 값이 이긴다(나중에 올림). 점수는 늘 합침
           (groups[head] = groups[head] || []).push(it);
         });
         Object.keys(groups).forEach(function (head) { applied += applyRows(head, groups[head]); });
+        // 합친 행: 서버 값을 맞춘 값으로 기억해 두면 다음 올리기에 합친 값이 올라간다
+        Object.keys(mergedBack).forEach(function (k) { if (mergedBack[k] === undefined) delete shadow[k]; else shadow[k] = mergedBack[k]; });
         gotN += applied;
         if (shadow) saveShadow();
         st.cursor = j.more ? j.next : j.rev; saveState(st);
@@ -20557,6 +20618,13 @@ function joinStorage(rows) {
         return j.more ? pull() : j;
       });
     });
+  }
+  function localRowValue(head, k) {
+    var cur = currentValue(head);
+    if (head === k) return cur;
+    var d = {}; d[head] = cur; var rows = splitStorage(d).rows;
+    for (var i = 0; i < rows.length; i++) if (rows[i].k === k) return rows[i].v;
+    return null;
   }
   function localRowHash(head, k) {
     var cur = currentValue(head);
@@ -20659,6 +20727,7 @@ function joinStorage(rows) {
       .then(function (r) {
         busy = null; r = r || {}; r.got = gotN;
         if (!r.error && !r.stopped) { try { rawSet.call(LS, 'sjLastSync', String(Date.now())); } catch (e) {} }   // 동기화 대상 키가 아니라 서버로 가지 않음
+        if (keptN) { r.kept = keptN; if (window.SJ_notify) SJ_notify(SJ_f('두 기기에서 고친 메모·번역 {0}개가 있어서, 덮인 쪽을 남겨 뒀어요. 내 계정에서 볼 수 있어요.', keptN)); keptN = 0; }
         return r;
       });
     return busy;
@@ -20671,6 +20740,21 @@ function joinStorage(rows) {
   }
   window.SJ_sync = {
     status: function () { return { on: on(), state: state(), dirty: Object.keys(dirty), stopped: stopped }; },
+    // 덮인 메모·내 번역 목록 [{k, v, at}]
+    others: function () {
+      var out = [];
+      for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && k.indexOf(OTHER) === 0) { try { var o = JSON.parse(LS.getItem(k)); out.push({ k: k.slice(OTHER.length), v: o.v, at: o.at }); } catch (e) {} } }
+      return out.sort(function (a, b) { return b.at - a.at; });
+    },
+    // 남겨 둔 쪽으로 바꾸기: 지금 값을 대신 남긴다(되돌릴 수 있게)
+    useOther: function (k) {
+      var o; try { o = JSON.parse(LS.getItem(OTHER + k)); } catch (e) { return; }
+      if (!o) return;
+      var cur = LS.getItem(k);
+      if (cur == null) rawRemove.call(LS, OTHER + k); else rawSet.call(LS, OTHER + k, JSON.stringify({ v: cur, at: Date.now() }));
+      localStorage.setItem(k, o.v);
+    },
+    dropOther: function (k) { rawRemove.call(LS, OTHER + k); },
     now: sync,
     // 미리보기·로컬 전용 시험 로그인(운영에서는 서버가 404)
     devLogin: function () {
@@ -20906,6 +20990,25 @@ function joinStorage(rows) {
             if (syncMsg) { var sm = el('p', 'sj-acct-sync' + (syncMsg.err ? ' err' : '')); sm.textContent = syncMsg.t; sm.setAttribute('role', 'status'); box.appendChild(sm); syncMsg = null; }
           }
           else box.appendChild(btn('동기화 켜기', function () { turnOn(false); }, true));
+        }
+        // 두 기기에서 고쳐 덮인 메모·내 번역(동기화 규칙 2026-12-21): 있을 때만 보인다
+        var oth = window.SJ_sync && SJ_sync.others ? SJ_sync.others() : [];
+        if (oth.length) {
+          var og = el('div', 'sj-acct-other');
+          og.appendChild(el('p', 'sj-acct-st', F('다른 기기 버전 {0}개', oth.length)));
+          og.appendChild(el('p', 'sj-acct-hint', '두 기기에서 같은 메모를 고쳐서, 덮인 쪽을 여기 남겨 뒀어요.'));
+          oth.slice(0, 20).forEach(function (o) {
+            var parts = o.k.split('::'), kind = o.k.indexOf('mytrans::') === 0 ? T('내 번역') : T('메모');
+            var ref = o.k.indexOf('memo::') === 0 ? parts[1] : parts[2] || parts[1] || '';
+            var row = el('div', 'sj-acct-orow');
+            var hd = el('p', 'sj-acct-ohd'); hd.textContent = kind + ' · ' + ref + ' · ' + when(o.at); row.appendChild(hd);
+            var tx = el('p', 'sj-acct-otx'); tx.textContent = String(o.v || '').slice(0, 140) + (String(o.v || '').length > 140 ? '…' : ''); row.appendChild(tx);
+            var acts = el('div', 'sj-acct-oacts');
+            acts.appendChild(btn('이걸로 바꾸기', function () { SJ_sync.useOther(o.k); notify('메모를 바꿨어요. 지금 쓰던 글은 대신 남겨 뒀어요.'); render(false); }));
+            acts.appendChild(btn('지우기', function () { SJ_sync.dropOther(o.k); render(false); }));
+            row.appendChild(acts); og.appendChild(row);
+          });
+          box.appendChild(og);
         }
         if (pro) box.appendChild(btn('구독 관리', manage));
         else if (billing) prices(box, billing);
@@ -23173,5 +23276,15 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
   }
 })();
 </script>
+<style id="sj-conflict-css">
+/* 내 계정: 다른 기기 버전(덮인 메모·내 번역) 목록 */
+.sj-acct-other{margin:14px 0 6px;padding-top:12px;border-top:1px solid rgba(255,255,255,.12)}
+.sj-acct-other .sj-acct-hint{font-size:13px;opacity:.72;margin:2px 0 10px;line-height:1.5}
+.sj-acct-orow{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.sj-acct-ohd{font-size:12.5px;opacity:.7;margin:0 0 4px}
+.sj-acct-otx{font-size:14.5px;line-height:1.55;margin:0 0 8px;white-space:pre-wrap;word-break:break-word}
+.sj-acct-oacts{display:flex;gap:8px;flex-wrap:wrap}
+.sj-acct-oacts .sj-acct-btn{padding:6px 12px;font-size:13px;width:auto}
+</style>
 </body>
 </html>

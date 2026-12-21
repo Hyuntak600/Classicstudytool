@@ -2586,4 +2586,10 @@
 "점수":"Puntuación",
 "이 브라우저의 기본 저장 공간이 {0}% 찼어요. 서버에 사본이 있지만, 다 차면 새 메모와 단어가 이 기기에 저장되지 않아요. 필요 없는 메모나 수정분 백업을 정리해 주세요.":"El almacenamiento principal de este navegador está al {0}%. Hay una copia en el servidor, pero cuando se llene las notas y palabras nuevas no se guardarán en este dispositivo. Borra las notas o copias de ediciones que no necesites.",
 "이 브라우저의 기본 저장 공간이 {0}% 찼어요. 다 차면 새 메모와 단어가 저장되지 않아요. 백업 파일로 내보내 두고 필요 없는 메모를 정리하면 좋아요.":"El almacenamiento principal de este navegador está al {0}%. Cuando se llene, las notas y palabras nuevas no se guardarán. Conviene exportar una copia de seguridad y borrar las notas que no necesites.",
-"큰 저장소 (IndexedDB 등, % 제외)":"Almacenamiento grande (IndexedDB, etc.; no incluido en el %)"}
+"큰 저장소 (IndexedDB 등, % 제외)":"Almacenamiento grande (IndexedDB, etc.; no incluido en el %)",
+"두 기기에서 고친 메모·번역 {0}개가 있어서, 덮인 쪽을 남겨 뒀어요. 내 계정에서 볼 수 있어요.":"{0} notas o traducciones se editaron en dos dispositivos. Las versiones sobrescritas están en Mi cuenta.",
+"다른 기기 버전 {0}개":"Versiones de otro dispositivo: {0}",
+"두 기기에서 같은 메모를 고쳐서, 덮인 쪽을 여기 남겨 뒀어요.":"La misma nota se editó en dos dispositivos; aquí se guarda la versión sobrescrita.",
+"이걸로 바꾸기":"Usar esta",
+"메모를 바꿨어요. 지금 쓰던 글은 대신 남겨 뒀어요.":"Nota reemplazada. Lo que tenías queda guardado.",
+"지우기":"Eliminar"}

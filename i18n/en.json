@@ -2586,4 +2586,10 @@
 "점수":"Score",
 "이 브라우저의 기본 저장 공간이 {0}% 찼어요. 서버에 사본이 있지만, 다 차면 새 메모와 단어가 이 기기에 저장되지 않아요. 필요 없는 메모나 수정분 백업을 정리해 주세요.":"This browser’s main storage is {0}% full. Your server copy is safe, but once it’s full new notes and words won’t save on this device. Please clear notes or edit backups you don’t need.",
 "이 브라우저의 기본 저장 공간이 {0}% 찼어요. 다 차면 새 메모와 단어가 저장되지 않아요. 백업 파일로 내보내 두고 필요 없는 메모를 정리하면 좋아요.":"This browser’s main storage is {0}% full. Once it’s full, new notes and words won’t save. It’s a good idea to export a backup file and clear notes you don’t need.",
-"큰 저장소 (IndexedDB 등, % 제외)":"Large storage (IndexedDB etc., not in %)"}
+"큰 저장소 (IndexedDB 등, % 제외)":"Large storage (IndexedDB etc., not in %)",
+"두 기기에서 고친 메모·번역 {0}개가 있어서, 덮인 쪽을 남겨 뒀어요. 내 계정에서 볼 수 있어요.":"{0} notes or translations were edited on two devices. The overwritten versions are kept in My account.",
+"다른 기기 버전 {0}개":"Other-device versions: {0}",
+"두 기기에서 같은 메모를 고쳐서, 덮인 쪽을 여기 남겨 뒀어요.":"The same note was edited on two devices, so the overwritten version is kept here.",
+"이걸로 바꾸기":"Use this one",
+"메모를 바꿨어요. 지금 쓰던 글은 대신 남겨 뒀어요.":"Note replaced. The text you had is kept instead.",
+"지우기":"Delete"}
