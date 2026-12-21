@@ -20601,16 +20601,10 @@ function joinStorage(rows) {
   })();
   // ---------- 내 계정 (2026-12-21) ----------
   // 운영자 방침: Pro 를 앞세우지 않는다. 배너·팝업 없이 ⋯ 메뉴의 '내 계정'에서만 로그인·동기화·요금제 상태를 보여 준다.
-  // 결제가 생기기 전에는 가격을 보이지 않는다(BUSINESS.md §3.0). 출시 전에는 미리보기·localhost·sjLoginBeta=1 에서만 메뉴가 보인다.
+  // 2026-12-21 공개: 내 계정 메뉴는 모든 방문자에게 보인다(광고·팝업 없이 ⋯ 메뉴 안에만).
   function T(x) { return window.SJ_t ? SJ_t(x) : x; }
   function F(k) { return window.SJ_f ? SJ_f.apply(null, arguments) : k; }
   function notify(x) { if (window.SJ_notify) SJ_notify(T(x)); else console.info(x); }
-  function beta() {
-    var h = location.hostname;
-    if (h === 'localhost' || h === '127.0.0.1') return true;
-    if (/\.workers\.dev$/.test(h) && h !== 'classicstudytool.hyuntaks.workers.dev') return true;   // 브랜치 미리보기만(운영 workers.dev 주소 제외)
-    try { return LS.getItem('sjLoginBeta') === '1'; } catch (e) { return false; }
-  }
   function localCount() { var n = 0; for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && isSyncedStorageKey(k) && k !== USER_LINES_KEY) n++; } var u = ulString(); if (u && u !== '{}') n++; return n; }
   // 동기화 켜기: 이 기기에 자료가 있으면 합칠지 먼저 묻는다(처음 합치기). 아니라고 하면 로그인만 된 채로 둔다.
   function turnOn(fromLogin) {
@@ -20782,7 +20776,6 @@ function joinStorage(rows) {
     }, function () { draw(null, null); });
   }
   function addMenu() {
-    if (!beta()) return;
     var menu = document.getElementById('navMoreMenu');
     if (!menu || document.getElementById('sjAcctBtn')) return;
     var b = document.createElement('button'); b.className = 'site-nav-link'; b.id = 'sjAcctBtn'; b.type = 'button'; b.textContent = T('내 계정');
