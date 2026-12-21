@@ -52,6 +52,7 @@
   - `DEV_CODE` 가 없거나 24자보다 짧으면 이 기능은 꺼진다.
 - 계정을 지우면 그 닉네임은 풀려서 다른 사람이 쓸 수 있다(운영자 결정 2026-12-22).
 - 결제 표식: 결제 창이 Paddle 에 넘기는 custom_data 는 { user_id, tag }. tag 는 서버가 /api/me 의 payTag 로 그 계정에만 주는 서명(HMAC(SUBJECT_KEY, "paddle-tag:"+계정 번호) 앞 32자). 웹훅은 tag 가 맞을 때만 user_id 를 믿고, 아니면 이미 아는 구독 번호로만 찾는다 — 남의 계정 번호를 넣어 그 사람 구독 기록을 덮는 것을 막는다. SUBJECT_KEY 를 바꾸면 표식도 바뀌지만 기존 구독은 구독 번호로 이어진다.
+- 서버 남용 막기(2026-12-22): 계정당 서버 저장 5만 행·10MB, 하루 올리기 6,000행(넘으면 429/413, 앱은 멈추지 않고 나중에 다시 시도·"서버 저장 공간이 가득 찼어요" 안내). 같은 값을 다시 올리면 쓰지 않는다. 한도에 닿았을 때만 30일 지난 삭제 표시를 지운다. IP 당 요청·로그인 시도·계정당 동기화 요청 수 한도는 Workers Rate Limiting(wrangler.jsonc ratelimits). 값의 근거는 BUSINESS.md 4.4.
 - 계정 삭제는 지금처럼 서버 자료까지 지운다(개인정보 처리방침·삭제 확인 문구와 같음). 이 기기 자료는 그대로 남는다.
 
 ## 5. 배포 순서
@@ -62,4 +63,5 @@
    - 운영: npx wrangler d1 migrations apply unstolen-prod --remote
    - 미리보기 DB 는 wrangler.jsonc 의 previews 안에 있어 이름으로 못 찾는다. DB 하나만 적은 임시 설정(-c)으로 돌린다: d1_databases 에 database_name unstolen-preview, database_id 8793e7cf-23bc-4be1-bee6-961730d3156e, migrations_dir 은 저장소 migrations 의 절대 경로.
    - 콘솔에 SQL 을 직접 넣지 않는다(기록표가 어긋남). 넣었으면 d1_migrations 에 파일 이름을 같이 적는다.
-3. Worker 와 앱(shell.html)을 함께 배포한다. 앱만 먼저 나가면 아이디 정하기가 실패한다(서버가 아직 예전 닉네임 규칙).
+3. D1 마이그레이션 0008(저장 한도 칸 kv_rows·kv_bytes·kv_checked_at·wr_day·wr_rows) — **Worker 를 배포하기 전에** 미리보기·운영에 먼저 적용한다. 새 Worker 가 이 칸을 읽으므로 순서가 바뀌면 로그인한 모든 요청이 500 이다(칸을 더하기만 하므로 옛 Worker 는 그대로 돈다). 방법은 2번과 같다.
+4. Worker 와 앱(shell.html)을 함께 배포한다. 앱만 먼저 나가면 아이디 정하기가 실패한다(서버가 아직 예전 닉네임 규칙).

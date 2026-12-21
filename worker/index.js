@@ -12,6 +12,14 @@ const COOKIE = '__Host-sid';
 const MAX_BODY = 256 * 1024;   // 한 번에 받는 크기(무료 CPU 10ms 안에서 JSON 을 풀 수 있게)
 const MAX_ITEMS = 200;          // 한 번에 받는 행 수
 const PULL_LIMIT = 500;         // 한 번에 내려주는 행 수 (MAX_ITEMS 보다 커야 한다)
+// 남용 막기(2026-12-22): 계정 하나가 새 키를 끝없이 넣어 DB 를 채우거나, 넣었다 빼기를 되풀이해 쓰기 요금을 키우지 못하게 한다.
+// rows = 계정당 행 수(삭제 표시 포함), bytes = 값의 UTF-8 바이트 합, daily = 하루(UTC)에 올릴 수 있는 행 수
+// 값의 근거·요금 계산은 BUSINESS.md 4.4. 올리기 한 행은 D1 쓰기 2행으로 셈하므로 daily 6,000 = 무료 하루 쓰기의 약 12%다.
+// Workers Paid 로 옮기면 daily 는 wrangler.jsonc vars 의 SYNC_LIMIT_DAILY 로 올린다(ROWS·BYTES 도 같은 방식)
+const LIMITS = { rows: 50000, bytes: 10 * 1024 * 1024, daily: 6000 };
+const limit = (env, n) => Number(env['SYNC_LIMIT_' + n.toUpperCase()]) || LIMITS[n];   // 시험에서 작게 바꿀 수 있게(vars)
+const TOMB_KEEP = 30 * DAY;    // 한도에 닿았을 때만, 이보다 오래된 삭제 표시를 지워 자리를 비운다
+const RECOUNT_GAP = 3600000;   // 한도에 닿았을 때 정확히 다시 세는 것은 한 시간에 한 번까지(전체 행을 읽으므로)
 
 export default {
   async fetch(request, env, ctx) {
@@ -26,8 +34,21 @@ export default {
   }
 };
 
+// Workers Rate Limiting(wrangler.jsonc 의 ratelimits). 지역마다 따로 세는 느슨한 한도라 폭주만 막는다. 바인딩이 없으면(시험·로컬) 통과
+async function allow(rl, key) {
+  if (!rl || typeof rl.limit !== 'function') return true;
+  try { return (await rl.limit({ key })).success !== false; } catch (e) { return true; }
+}
+const tooMany = () => json({ error: 'rate' }, 429, { 'retry-after': '10' });
+
 async function route(request, env, url) {
   const p = url.pathname, m = request.method;
+  // IP 마다 요청 수 한도. Paddle·Facebook 서버가 보내는 요청은 서명으로 확인하므로 빼고(그쪽 IP 에 몰려도 막히지 않게)
+  const ip = request.headers.get('cf-connecting-ip') || '';
+  const fromServer = p === '/api/paddle/webhook' || p === '/api/auth/facebook/deletion';
+  if (ip && !fromServer && !await allow(env.RL_IP, 'ip:' + ip)) return tooMany();
+  // 로그인 시도: IP 마다 더 좁게
+  if (ip && (/^\/api\/auth\/(google|facebook)\/(start|callback)$/.test(p) || p === '/api/dev/login') && !await allow(env.RL_AUTH, 'auth:' + ip)) return tooMany();
   if (p === '/api/health' && m === 'GET') return json({ ok: true, env: env.APP_ENV || 'local', db: !!env.DB, login: env.SUBJECT_KEY ? Object.keys(PROVIDERS).filter(k => PROVIDERS[k].configured(env)) : [] });
   const a = p.match(/^\/api\/auth\/(google|facebook)\/(start|callback)$/);
   if (a && m === 'GET') {
@@ -93,7 +114,7 @@ export async function getUser(request, env, now = Date.now()) {
   const token = readCookie(request, COOKIE);
   if (!token || token.length > 100) return null;
   const h = await sha256(token);
-  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, u.terms_ver, u.nickname, u.nick_key, u.dev, s.expires_at, b.paddle_sub_id, b.paddle_customer_id, b.status AS sub_status, b.period_end, b.cancel_at FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN subscriptions b ON b.user_id = u.id WHERE s.id_hash = ? AND s.expires_at > ?')
+  const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, u.terms_ver, u.nickname, u.nick_key, u.dev, u.kv_rows, u.kv_bytes, u.kv_checked_at, u.wr_day, u.wr_rows, s.expires_at, b.paddle_sub_id, b.paddle_customer_id, b.status AS sub_status, b.period_end, b.cancel_at FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN subscriptions b ON b.user_id = u.id WHERE s.id_hash = ? AND s.expires_at > ?')
     .bind(h, now).first();
   if (!row) return null;
   // 재방문율: 마지막 활동 일시를 하루(UTC)에 한 번만 고친다 — 계정당 하루 쓰기 1행, 추가 읽기 0
@@ -105,6 +126,7 @@ export async function getUser(request, env, now = Date.now()) {
     await env.DB.prepare('UPDATE sessions SET expires_at = ? WHERE id_hash = ?').bind(now + SESSION_DAYS * DAY, h).run();
   }
   return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, termsVer: row.terms_ver, nickname: row.nickname || null, idSet: !!row.nick_key, dev: !!row.dev, tokenHash: h,
+    kvRows: row.kv_rows || 0, kvBytes: row.kv_bytes || 0, kvCheckedAt: row.kv_checked_at || 0, wrDay: row.wr_day || 0, wrRows: row.wr_rows || 0,
     sub: row.paddle_sub_id ? { id: row.paddle_sub_id, customerId: row.paddle_customer_id, status: row.sub_status, periodEnd: row.period_end, cancelAt: row.cancel_at } : null };
 }
 function parseMig(s) { try { const a = JSON.parse(s || '[]'); return Array.isArray(a) ? a.filter(x => typeof x === 'string') : []; } catch (e) { return []; } }
@@ -162,6 +184,7 @@ export async function loginDone(env, provider, rawSubject, termsVer = null, now 
 async function deleteAccount(request, env) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
+  if (!await allow(env.RL_USER, 'u:' + u.id)) return tooMany();
   // 결제가 이어지는 구독이 있으면 먼저 해지(고객 포털)하게 한다 — 계정만 지우고 결제가 남는 일을 막는다
   if (isPro(u) && u.sub && !u.sub.cancelAt && u.sub.status !== 'canceled') return json({ error: 'subscription' }, 409);
   await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(u.id).run();   // D1 은 외래 키를 기본으로 지킨다 → 연결된 행도 지워짐
@@ -202,6 +225,7 @@ const RESERVED = new Set(['개발자계정', '개발자', '운영자', '관리�
 async function setNickname(request, env) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
+  if (!await allow(env.RL_USER, 'u:' + u.id)) return tooMany();   // 개발자 코드 맞히기·닉네임 훑기도 이 한도에 걸린다
   if (u.idSet || u.dev) return json({ error: 'already' }, 409);
   let body; try { body = await request.json(); } catch (e) { return json({ error: 'bad-json' }, 400); }
   const raw = body && body.nickname;
@@ -233,6 +257,7 @@ async function logout(request, env) {
 export async function pull(request, env, url) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
+  if (!await allow(env.RL_USER, 'u:' + u.id)) return tooMany();
   if (url.searchParams.get('head') === '1') {
     const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM user_kv WHERE user_id = ? AND deleted = 0').bind(u.id).first();
     return json({ rev: u.rev, mig: u.mig, count: c ? c.n : 0 });
@@ -257,6 +282,7 @@ export async function push(request, env) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
   if (!canPush(u)) return json({ error: 'plan' }, 402);
+  if (!await allow(env.RL_USER, 'u:' + u.id)) return tooMany();
   const len = parseInt(request.headers.get('content-length') || '0', 10);
   if (len > MAX_BODY) return json({ error: 'too-large', max: MAX_BODY }, 413);
   const text = await request.text();
@@ -273,15 +299,52 @@ export async function push(request, env) {
     if (!it.deleted && (typeof it.v !== 'string' || it.v.length > MAX_VALUE)) return json({ error: 'bad-value', k: it.k }, 400);
   }
   if (!items.length) return json({ rev: u.rev });
-  const now = Date.now();
+  const byK = new Map(); for (const it of items) byK.set(it.k, it);   // 같은 키가 두 번 오면 뒤의 것
+  const list = [...byK.values()];
+  const now = Date.now(), today = Math.floor(now / DAY);
+  // 하루 쓰기 한도: 같은 것을 넣었다 뺐다 되풀이해도 하루에 이만큼까지만 쓴다. 기기는 429 를 받으면 30초 → … → 10분 간격으로 다시 시도한다
+  const usedToday = u.wrDay === today ? u.wrRows : 0;
+  if (usedToday + list.length > limit(env, 'daily')) return json({ error: 'daily', max: limit(env, 'daily') }, 429, { 'retry-after': String(Math.ceil(((today + 1) * DAY - now) / 1000)) });
+  // 저장 한도: 이번에 새로 생기는 행 수와 늘어나는 바이트를 미리 잰다(이미 있는 키는 크기 차이만). 지우기·줄이기는 늘 받는다
+  let d = await growth(env, u.id, list), rows = u.kvRows, bytes = u.kvBytes;
+  const over = () => (d.rows > 0 && rows + d.rows > limit(env, 'rows')) || (d.bytes > 0 && bytes + d.bytes > limit(env, 'bytes'));
+  if (over() && now - u.kvCheckedAt > RECOUNT_GAP) {
+    // 세어 둔 숫자가 어긋났거나 오래된 삭제 표시가 자리를 차지했을 수 있다 → 한 번 정리하고 정확히 센다
+    const c = await tidy(env, u.id, now); rows = c.rows; bytes = c.bytes;
+    if (c.purged) d = await growth(env, u.id, list);
+  }
+  if (over()) return json({ error: 'quota', rows, bytes, maxRows: limit(env, 'rows'), maxBytes: limit(env, 'bytes') }, 413);
   const mig = JSON.stringify([...new Set([...u.mig, ...clientMig])].sort());
-  const stmts = [env.DB.prepare('UPDATE users SET rev = rev + 1, mig = ? WHERE id = ?').bind(mig, u.id)];
+  const stmts = [env.DB.prepare('UPDATE users SET rev = rev + 1, mig = ?, kv_rows = MAX(0, kv_rows + ?), kv_bytes = MAX(0, kv_bytes + ?), wr_day = ?, wr_rows = ? WHERE id = ?')
+    .bind(mig, d.rows, d.bytes, today, usedToday + list.length, u.id)];
   const up = env.DB.prepare(
     'INSERT INTO user_kv (user_id, k, v, rev, updated_at, deleted) VALUES (?, ?, ?, (SELECT rev FROM users WHERE id = ?), ?, ?) ' +
-    'ON CONFLICT (user_id, k) DO UPDATE SET v = excluded.v, rev = excluded.rev, updated_at = excluded.updated_at, deleted = excluded.deleted');
-  for (const it of items) stmts.push(up.bind(u.id, it.k, it.deleted ? null : it.v, u.id, now, it.deleted ? 1 : 0));
+    'ON CONFLICT (user_id, k) DO UPDATE SET v = excluded.v, rev = excluded.rev, updated_at = excluded.updated_at, deleted = excluded.deleted ' +
+    'WHERE user_kv.v IS NOT excluded.v OR user_kv.deleted <> excluded.deleted');   // 같은 값을 다시 올리면 쓰지 않는다
+  for (const it of list) stmts.push(up.bind(u.id, it.k, it.deleted ? null : it.v, u.id, now, it.deleted ? 1 : 0));
   stmts.push(env.DB.prepare('SELECT rev FROM users WHERE id = ?').bind(u.id));
   const out = await env.DB.batch(stmts);   // 한 번의 batch = 한 트랜잭션 = 쿼리 1회로 셈
   const last = out[out.length - 1], rev = last && last.results && last.results[0] ? last.results[0].rev : u.rev + 1;
   return json({ rev });
+}
+
+// 이번 올리기로 늘어나는 행 수·바이트(UTF-8). 이미 있는 키는 크기 차이만, 새 키(삭제 표시 포함)는 한 행
+async function growth(env, uid, list) {
+  const old = await env.DB.prepare('SELECT k, length(CAST(v AS BLOB)) AS n FROM user_kv WHERE user_id = ? AND k IN (SELECT value FROM json_each(?))')
+    .bind(uid, JSON.stringify(list.map(it => it.k))).all();
+  const had = new Map((old.results || []).map(r => [r.k, r.n || 0]));
+  let rows = 0, bytes = 0;
+  for (const it of list) {
+    const nb = it.deleted ? 0 : enc.encode(it.v).length;
+    if (had.has(it.k)) bytes += nb - had.get(it.k); else { rows++; bytes += nb; }
+  }
+  return { rows, bytes };
+}
+// 한도에 닿았을 때: 오래된 삭제 표시를 지우고, 이 계정의 행 수·바이트를 정확히 다시 센다
+// (그 사이 오래 꺼져 있던 기기는 그 삭제를 받지 못할 수 있다 — 한도에 닿은 계정에서만 일어난다)
+async function tidy(env, uid, now) {
+  const del = await env.DB.prepare('DELETE FROM user_kv WHERE user_id = ? AND deleted = 1 AND updated_at < ?').bind(uid, now - TOMB_KEEP).run();
+  const c = await env.DB.prepare('SELECT COUNT(*) AS nr, COALESCE(SUM(length(CAST(v AS BLOB))), 0) AS nb FROM user_kv WHERE user_id = ?').bind(uid).first();
+  await env.DB.prepare('UPDATE users SET kv_rows = ?, kv_bytes = ?, kv_checked_at = ? WHERE id = ?').bind(c.nr, c.nb, now, uid).run();
+  return { rows: c.nr, bytes: c.nb, purged: !!(del && del.meta && del.meta.changes) };
 }

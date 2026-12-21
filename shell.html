@@ -9186,6 +9186,7 @@ function mergeStored(existing, incoming) {
 function snapshotLS() { const o = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null) o[k] = localStorage.getItem(k); } return o; }
 function restoreLS(snap) { try { localStorage.clear(); Object.keys(snap).forEach(k => localStorage.setItem(k, snap[k])); return true; } catch (e) { return false; } }
 function importAllData(file) {
+  if (file && file.size > 50 * 1024 * 1024) { SJ_notify('백업 파일이 너무 커요. 50MB까지 가져올 수 있어요.'); return; }
   const reader = new FileReader();
   reader.onload = () => {
     let parsed;
@@ -11195,6 +11196,9 @@ window.addEventListener('resize', updateBgArt);
   }
   const reload = () => tx('readonly', s => s.getAll()).then(r => { lib = (r || []).sort((a, b) => b.at - a.at); }).catch(() => { lib = []; });
 
+  // 그림 파일은 사진 형식만(SVG 처럼 글자로 된 그림은 받지 않음), 20MB까지. 이 기기(IndexedDB)에만 저장하고 서버로 보내지 않는다
+  const ART_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/avif'], ART_MAX = 20 * 1024 * 1024;
+  function artBad(f) { return !ART_TYPES.includes(f.type) ? SJ_t('그림은 JPG·PNG·WebP·GIF·AVIF 파일만 넣을 수 있어요.') : f.size > ART_MAX ? SJ_t('그림 파일이 너무 커요. 20MB까지 넣을 수 있어요.') : ''; }
   function shrink(file) {   // 너무 큰 사진은 긴 변 2400px 이하 JPEG로 줄여 저장 공간을 아낀다
     return new Promise((res, rej) => {
       const u = URL.createObjectURL(file), im = new Image();
@@ -11346,7 +11350,7 @@ window.addEventListener('resize', updateBgArt);
       (act === 'whole' && !t.preset ? '<button type="button" class="ap-del" data-a="del" data-id="' + esc(t.id) + '" aria-label="' + esc(SJ_t('삭제')) + '">✕</button>' : '') + '</div>';
     const offTile = '<div class="ap-t' + (whole === 'off' ? ' on' : '') + '"><button type="button" class="ap-b" data-a="whole" data-id="off" aria-pressed="' + (whole === 'off') + '">' +
       '<span class="ap-img ap-none" aria-hidden="true"></span><span class="ap-l">' + SJ_t('없음') + '</span></button></div>';
-    const upTile = '<div class="ap-t"><label class="ap-b ap-up"><input type="file" id="artFile" accept="image/*" class="ap-file">' +
+    const upTile = '<div class="ap-t"><label class="ap-b ap-up"><input type="file" id="artFile" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" class="ap-file">' +
       '<span class="ap-img ap-plus" aria-hidden="true">+</span><span class="ap-l">' + SJ_t('새 그림 올리기') + '</span></label></div>';
     const grid = offTile + items.map(t => tile(t, whole === t.id, 'whole')).join('') + upTile;
     const cells = nums.map(n => { const q = secs.find(x => n >= x.from && n <= x.to);
@@ -11378,6 +11382,7 @@ window.addEventListener('resize', updateBgArt);
     const nb = ov.querySelector('.ai-body'); if (nb) nb.scrollTop = keep;
   }
   async function upload(f) {   // 그림 파일을 올리고 이 권 전체 그림으로 건다 (제목은 파일 이름)
+    const bad = artBad(f); if (bad) return say(bad);
     say(SJ_t('저장하는 중…'));
     try {
       const blob = await shrink(f), id = 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
@@ -11501,6 +11506,7 @@ window.addEventListener('resize', updateBgArt);
       await reload(); apply(); render();
     } else if (a === 'up') {
       const f = ov.querySelector('#artFile').files[0]; if (!f) return say('그림 파일을 먼저 고르세요.');
+      const bad = artBad(f); if (bad) return say(bad);
       say('저장하는 중…');
       try {
         const blob = await shrink(f), id = 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
@@ -20592,7 +20598,7 @@ function merged(localV, serverV, v) {
   var LS = window.localStorage, rawSet = Storage.prototype.setItem, rawRemove = Storage.prototype.removeItem;
   var ST_KEY = 'sjSyncState', ON_KEY = 'sjSyncOn', DIRTY_KEY = 'sjSyncDirty';
   var CHUNK_ITEMS = 200, CHUNK_BYTES = 200 * 1024, PUSH_DELAY = 8000;
-  var dirty = {}, timer = 0, busy = null, shadow = null, lastUlVer = -1, stopped = '', gotN = 0;
+  var dirty = {}, timer = 0, busy = null, shadow = null, lastUlVer = -1, stopped = '', gotN = 0, full = false;   // full: 서버 저장 한도에 닿음(지우면 다시 올라감)
   function on() { try { return LS.getItem(ON_KEY) === '1'; } catch (e) { return false; } }
   function state() { try { return JSON.parse(LS.getItem(ST_KEY) || '{}') || {}; } catch (e) { return {}; } }
   function saveState(o) { try { rawSet.call(LS, ST_KEY, JSON.stringify(o)); } catch (e) {} }
@@ -20754,7 +20760,7 @@ function merged(localV, serverV, v) {
       function next() {
         if (i >= rows.length) {
           c.keys.forEach(function (k) { delete dirty[k]; }); saveDirty(); lastUlVer = ulVer(); lastScVer = scVer(); saveShadow();
-          return { pushed: rows.length, skipped: tooBig };
+          full = false; return { pushed: rows.length, skipped: tooBig };
         }
         var start = i, chunk = [], bytes = 0;
         while (i < rows.length && chunk.length < CHUNK_ITEMS) {
@@ -20773,7 +20779,8 @@ function merged(localV, serverV, v) {
             rows = rows.filter(function (r) { return r.k !== j.k; }); tooBig++; i = start;
             console.warn('[sync] 서버가 받지 않아 건너뜀', j.k); return next();
           }
-          if (j.__status === 402) stopped = 'plan';          // 체험·구독이 끝남: 서버는 읽기 전용. 로컬은 그대로
+          if (j.__status === 413 && j.error === 'quota') full = true;   // 서버 저장 한도: 멈추지 않는다 — 지우면 다음 올리기에 다시 들어간다
+          else if (j.__status === 402) stopped = 'plan';          // 체험·구독이 끝남: 서버는 읽기 전용. 로컬은 그대로
           else if (j.__status === 409) stopped = 'upgrade';  // 이 기기가 아직 안 거친 ref 이동이 서버에 있음 → 새로 고침 필요
           else if (j.__status === 401) stopped = 'auth';
           console.warn('[sync] 올리기 멈춤', j.__status, j.error || '');
@@ -20808,7 +20815,7 @@ function merged(localV, serverV, v) {
     dirty[USER_LINES_KEY] = 1; dirty[SCORE_KEY] = 1; saveDirty();
   }
   window.SJ_sync = {
-    status: function () { return { on: on(), state: state(), dirty: Object.keys(dirty), stopped: stopped }; },
+    status: function () { return { on: on(), state: state(), dirty: Object.keys(dirty), stopped: stopped, full: full }; },
     // 덮인 메모·내 번역 목록 [{k, v, at}]
     others: function () {
       var out = [];
@@ -20876,6 +20883,7 @@ function merged(localV, serverV, v) {
   function report(r) {
     if (stopped === 'plan') notify('서버 자료는 지금 읽기만 할 수 있어요.');
     else if (stopped === 'upgrade') notify('앱을 새로 고친 뒤 다시 동기화해 주세요.');
+    else if (full) notify('서버 저장 공간이 가득 찼어요.');
     else if (r && !r.error) notify('동기화했어요.');
   }
   var dlg = null, meCache = null;
@@ -21047,7 +21055,7 @@ function merged(localV, serverV, v) {
         else {
           var last = 0; try { last = +LS.getItem('sjLastSync') || 0; } catch (e) {}
           var srow = el('div', 'sj-ac-syncrow'); ss.appendChild(srow);
-          var st = el('p', 'sj-ac-val sm'); st.textContent = !on() ? T('동기화 꺼짐') : stopped === 'upgrade' ? T('앱을 새로 고친 뒤 다시 동기화해 주세요.') : offline() ? T('인터넷에 연결되면 자동으로 동기화해요.') : last ? F('마지막 동기화: {0}', when(last)) : T('동기화 켜짐'); srow.appendChild(st);
+          var st = el('p', 'sj-ac-val sm'); st.textContent = !on() ? T('동기화 꺼짐') : stopped === 'upgrade' ? T('앱을 새로 고친 뒤 다시 동기화해 주세요.') : full ? T('서버 저장 공간이 가득 찼어요.') : offline() ? T('인터넷에 연결되면 자동으로 동기화해요.') : last ? F('마지막 동기화: {0}', when(last)) : T('동기화 켜짐'); srow.appendChild(st);
           if (!on()) { var sb2 = el('button', 'sj-ac-pill', '동기화 켜기'); sb2.type = 'button'; sb2.onclick = function () { turnOn(false); }; srow.appendChild(sb2); }   // 로그인 때 이 기기 자료 합치기를 거절한 경우만. 켜져 있으면 누를 것 없음(자동)
         }
         // 두 기기에서 고쳐 덮인 메모·내 번역(동기화 규칙 2026-12-21): 있을 때만 보인다
