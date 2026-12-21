@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   {
     "ref": "디모데전서 4:1",
-    "trans": "",
+    "trans": "그런데 성령께서 분명하게(레토스) 말씀하시기를, 나중 때에(엔 휘스테로이스 카이로이스) 어떤 자들이 미혹하는 영들과 귀신들의 가르침들에 정신을 팔아 믿음에서 떠나리라(아포스테손타이) 하신다",
     "words": [
       {
         "g": "Τὸ"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:2",
-    "trans": "",
+    "trans": "그들은 거짓말하는 자들(프슈돌로고이)의 위선으로 (그리하리니), 그들은 자기 양심이 불로 지져진(케카우스테리아스메논) 자들이다",
     "words": [
       {
         "g": "ἐν"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:3",
-    "trans": "",
+    "trans": "그들은 결혼을 금하고 음식들을 멀리하라 하나, 그 음식들은 하나님께서 믿는 자들과 진리를 아는 자들이 감사함으로 받도록(메탈렘프시스) 지으신 것이다",
     "words": [
       {
         "g": "κωλυόντων"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:4",
-    "trans": "",
+    "trans": "이는 하나님께서 지으신 모든 것(크티스마)이 좋고, 감사함으로 받으면 버릴 것(아포블레톤)이 하나도 없기 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:5",
-    "trans": "",
+    "trans": "이는 그것이 하나님의 말씀과 기도(엔튜크시스)를 통하여 거룩하여지기 때문이다",
     "words": [
       {
         "g": "ἁγιάζεται"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:6",
-    "trans": "",
+    "trans": "네가 이것들을 형제들에게 일깨우면(휘포티테메노스) 그리스도 예수의 좋은 일꾼이 되리니, 믿음의 말씀들과 네가 따라온(파레콜루테카스) 좋은 가르침으로 양육을 받을(엔트레포메노스) 것이다",
     "words": [
       {
         "g": "Ταῦτα"
@@ -292,7 +292,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:7",
-    "trans": "",
+    "trans": "그러나 속되고 늙은 여자들의 이야기 같은(그라오데이스) 신화들은 물리치라(파라이투). 그리고 경건에 이르도록 너 자신을 훈련하라(귐나제)",
     "words": [
       {
         "g": "Τοὺς"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:8",
-    "trans": "",
+    "trans": "이는 몸의 훈련(소마티케 귐나시아)은 약간의 유익이 있으나, 경건은 모든 일에 유익하여 지금의 생명과 장차 올 생명의 약속을 가지고 있기 때문이다",
     "words": [
       {
         "g": "ἡ"
@@ -411,7 +411,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:9",
-    "trans": "",
+    "trans": "이 말은 신실하고 모든 사람이 받을 만한 것이다",
     "words": [
       {
         "g": "πιστὸς"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:10",
-    "trans": "",
+    "trans": "이는 우리가 이것을 위하여 수고하고 힘써 싸우니(아고니조메타), 이는 우리가 살아 계신 하나님께 소망을 두었기 때문이다. 그는 모든 사람의 구원자시요, 특히 믿는 자들의 구원자시다",
     "words": [
       {
         "g": "Εἰς"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:11",
-    "trans": "",
+    "trans": "너는 이것들을 명하고 가르치라",
     "words": [
       {
         "g": "Παράγγελλε"
@@ -519,7 +519,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:12",
-    "trans": "",
+    "trans": "아무도 너의 젊음(네오테스)을 업신여기지 못하게 하고, 오히려 말과 행실(아나스트로페)과 사랑과 믿음과 깨끗함(하그네이아)에서 믿는 자들의 본(튀포스)이 되라",
     "words": [
       {
         "g": "Μηδείς"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:13",
-    "trans": "",
+    "trans": "내가 갈 때까지 (성경을) 읽는 것(아나그노시스)과 권면하는 것과 가르치는 것에 전념하라(프로세케)",
     "words": [
       {
         "g": "ἕως"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:14",
-    "trans": "",
+    "trans": "너에게 있는 은사, 곧 장로회(프레스뷔테리온)의 안수(에피테시스 톤 케이론)와 함께 예언을 통하여 너에게 주어진 은사를 소홀히 하지(아멜레이) 말라",
     "words": [
       {
         "g": "Μὴ"
@@ -678,7 +678,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:15",
-    "trans": "",
+    "trans": "이것들을 힘써 행하고(멜레타) 이것들 안에 있으라. 이는 너의 진보(프로코페)가 모든 사람에게 드러나게 하려는 것이다",
     "words": [
       {
         "g": "ταῦτα"
@@ -721,7 +721,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA4'] = [
   },
   {
     "ref": "디모데전서 4:16",
-    "trans": "",
+    "trans": "너 자신과 가르침을 살피고(에페케), 이것들에 계속 머물러 있으라. 이는 네가 이렇게 함으로 너 자신과 네 말을 듣는 자들을 구원할 것이기 때문이다",
     "words": [
       {
         "g": "ἔπεχε"

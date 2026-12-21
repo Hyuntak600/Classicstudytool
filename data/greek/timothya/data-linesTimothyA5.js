@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   {
     "ref": "디모데전서 5:1",
-    "trans": "",
+    "trans": "늙은 남자를 꾸짖지(에피플렉세스) 말고 아버지에게 하듯 권하며, 젊은 남자들에게는 형제들에게 하듯 하고",
     "words": [
       {
         "g": "Πρεσβυτέρῳ"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:2",
-    "trans": "",
+    "trans": "늙은 여자들에게는 어머니들에게 하듯, 젊은 여자들에게는 모든 깨끗함으로 자매들에게 하듯 하라",
     "words": [
       {
         "g": "πρεσβυτέρας"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:3",
-    "trans": "",
+    "trans": "참으로(온토스) 과부인 과부들을 존대하라(티마)",
     "words": [
       {
         "g": "Χήρας"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:4",
-    "trans": "",
+    "trans": "그런데 만일 어떤 과부에게 자녀들이나 손자들(엑고나)이 있거든, 그들이 먼저 자기 집에 효도하여(유세베인) 부모에게 보답하기(아모이바스 아포디도나이)를 배우게 하라. 이것이 하나님 앞에 받으실 만한 것이다",
     "words": [
       {
         "g": "εἰ"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:5",
-    "trans": "",
+    "trans": "그런데 참 과부로서 홀로 남은(메모노메네) 자는 하나님께 소망을 두고 밤낮으로 간구와 기도에 계속 머문다(프로스메네이)",
     "words": [
       {
         "g": "Ἡ"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:6",
-    "trans": "",
+    "trans": "그러나 향락을 좇는(스파탈로사) 자는 살아 있으나 죽은 것이다",
     "words": [
       {
         "g": "ἡ"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:7",
-    "trans": "",
+    "trans": "그리고 이것들을 명하여 그들이 책망받을 것이 없게 하라",
     "words": [
       {
         "g": "Καὶ"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:8",
-    "trans": "",
+    "trans": "그런데 만일 누가 자기 친족, 특히 자기 집안 식구(오이케이오이)를 돌보지(프로노에이) 않으면, 그는 믿음을 부인한 자요 믿지 않는 자보다 더 나쁜 자이다",
     "words": [
       {
         "g": "εἰ"
@@ -351,7 +351,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:9",
-    "trans": "",
+    "trans": "과부로 명부에 올릴(카탈레게스토) 자는 나이가 육십 세 이상이 되고, 한 남편의 아내였으며",
     "words": [
       {
         "g": "Χήρα"
@@ -388,7 +388,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:10",
-    "trans": "",
+    "trans": "선한 행위들로 증거를 받은 자여야 하니, 곧 자녀를 양육하였거나(에테크노트로페센), 나그네를 대접하였거나(엑세노도케센), 성도들의 발을 씻겼거나, 환난 당한 자들을 구제하였거나(에페르케센), 모든 선한 일을 따랐거나(에페콜루테센) 한 자이다",
     "words": [
       {
         "g": "ἐν"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:11",
-    "trans": "",
+    "trans": "그러나 젊은 과부들은 물리치라. 이는 그들이 그리스도를 거슬러 정욕에 이끌리면(카타스트레니아소신) 결혼하고자 하기 때문이니",
     "words": [
       {
         "g": "Νεωτέρας"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:12",
-    "trans": "",
+    "trans": "처음 믿음(서약)을 저버렸으므로(에테테산) 정죄를 받는다",
     "words": [
       {
         "g": "ἔχουσαι"
@@ -523,7 +523,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:13",
-    "trans": "",
+    "trans": "또 동시에 그들은 게을러져서(아르가이) 집집마다 돌아다니기를 배우고, 게으를 뿐 아니라 쓸데없는 말을 하며(플뤼아로이) 남의 일에 참견하여(페리에르고이) 마땅하지 않은 것들을 말한다",
     "words": [
       {
         "g": "ἅμα"
@@ -593,7 +593,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:14",
-    "trans": "",
+    "trans": "그러므로 나는 젊은 여자들이 결혼하여 아이를 낳고 집을 다스려(오이코데스포테인), 대적하는 자에게 비방할(로이도리아스) 기회를 조금도 주지 않기를 원한다",
     "words": [
       {
         "g": "Βούλομαι"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:15",
-    "trans": "",
+    "trans": "이는 이미 어떤 자들이 사탄을 따라 빗나갔기(엑세트라페산) 때문이다",
     "words": [
       {
         "g": "ἤδη"
@@ -667,7 +667,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:16",
-    "trans": "",
+    "trans": "만일 어떤 믿는 여자에게 과부들이 있거든 그녀가 그들을 도와주고(에파르케이토) 교회가 짐을 지지 않게 하라. 이는 교회가 참 과부들을 도와주게 하려는 것이다",
     "words": [
       {
         "g": "Εἴ"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:17",
-    "trans": "",
+    "trans": "잘 다스리는(프로에스토테스) 장로들은 두 배의 존경(티메)을 받기에 합당하게 여기라. 특히 말씀과 가르침에 수고하는 자들이 그러하다",
     "words": [
       {
         "g": "Οἱ"
@@ -774,7 +774,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:18",
-    "trans": "",
+    "trans": "이는 성경이 \"타작하는 소에게 망을 씌우지(피모세이스) 말라\" 하였고, 또 \"일꾼이 자기 삯을 받는 것은 마땅하다\" 하였기 때문이다",
     "words": [
       {
         "g": "λέγει"
@@ -826,7 +826,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:19",
-    "trans": "",
+    "trans": "장로에 대한 고발(카테고리아)은 두세 증인이 없으면 받지(파라데쿠) 말라",
     "words": [
       {
         "g": "Κατὰ"
@@ -872,7 +872,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:20",
-    "trans": "",
+    "trans": "죄를 짓는 자들은 모든 사람 앞에서 책망하라(엘렝케). 이는 나머지 사람들도 두려워하게 하려는 것이다",
     "words": [
       {
         "g": "Τοὺς"
@@ -912,7 +912,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:21",
-    "trans": "",
+    "trans": "내가 하나님과 그리스도 예수와 택하심을 받은 천사들 앞에서 엄히 명한다(디아마르튀로마이). 너는 편견(프로크리마) 없이 이것들을 지키고, 아무 일도 치우쳐서(카타 프로스클리신) 하지 말라",
     "words": [
       {
         "g": "Διαμαρτύρομαι"
@@ -979,7 +979,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:22",
-    "trans": "",
+    "trans": "아무에게나 경솔하게(타케오스) 안수하지 말고, 다른 사람들의 죄에 참여하지 말라. 너 자신을 깨끗하게 지키라",
     "words": [
       {
         "g": "Χεῖρας"
@@ -1019,7 +1019,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:23",
-    "trans": "",
+    "trans": "이제부터는 물만 마시지(휘드로포테이) 말고, 너의 위장(스토마코스)과 잦은 병(아스테네이아이) 때문에 포도주를 조금 쓰라",
     "words": [
       {
         "g": "Μηκέτι"
@@ -1068,7 +1068,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:24",
-    "trans": "",
+    "trans": "어떤 사람들의 죄들은 분명하게 드러나서(프로델로이) 먼저 심판에 이르고, 어떤 사람들의 죄들은 뒤따라간다(에파콜루투신)",
     "words": [
       {
         "g": "Τινῶν"
@@ -1114,7 +1114,7 @@ window.__RAW_CHAPTER_DATA['data-linesTimothyA5'] = [
   },
   {
     "ref": "디모데전서 5:25",
-    "trans": "",
+    "trans": "이와 같이 선한 행위들도 분명하게 드러나고, 그렇지 않은 것들도 숨겨질 수 없다",
     "words": [
       {
         "g": "ὡσαύτως"
