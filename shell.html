@@ -20950,7 +20950,7 @@ function merged(localV, serverV, v) {
       var cfg = billing;
       loadPaddle(cfg).then(function (P) {
         dlg.close();
-        P.Checkout.open({ items: [{ priceId: priceId, quantity: 1 }], customData: { user_id: meCache.me.userId }, settings: { displayMode: 'overlay', theme: 'dark' } });   // 먹색 내 계정 창과 이어지게 어둡게(운영자 결정 2026-12-21)
+        P.Checkout.open({ items: [{ priceId: priceId, quantity: 1 }], customData: { user_id: meCache.me.userId, tag: meCache.me.payTag }, settings: { displayMode: 'overlay', theme: 'dark' } });   // 먹색 내 계정 창과 이어지게 어둡게(운영자 결정 2026-12-21)
       }, function () { notify('결제 창을 열지 못했어요. 잠시 뒤 다시 시도해 주세요.'); });
     }, true));
     box.appendChild(btn('취소', function () { render(false); }));

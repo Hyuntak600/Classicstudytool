@@ -21,12 +21,14 @@ async function hook(e, body, { ts = Math.floor(Date.now() / 1000), key = SECRET 
 }
 const subEv = (userId, status, { at = new Date().toISOString(), end = Date.now() + 30 * 86400000, cancel = null, custom = true } = {}) => ({
   event_type: 'subscription.updated', occurred_at: at,
-  data: { id: 'sub_1', customer_id: 'ctm_1', status, custom_data: custom ? { user_id: userId } : null,
+  data: { id: 'sub_1', customer_id: 'ctm_1', status, custom_data: custom ? { user_id: userId, tag: TAGS[userId] } : null,
     current_billing_period: { starts_at: new Date().toISOString(), ends_at: new Date(end).toISOString() },
     scheduled_change: cancel ? { action: 'cancel', effective_at: new Date(cancel).toISOString() } : null, items: [{ price: { id: 'pri_m' } }] } });
+const TAGS = {};   // 계정 번호 → 서버가 준 결제 표식(/api/me 의 payTag). 결제 창이 custom_data 에 같이 넣는다
 async function login(e) {
   const cookie = (await loginDone(e, 'google', 'buyer-' + Math.random(), '2026-12-21')).split(';')[0];
   const me = await (await worker.fetch(new Request(`${ORIGIN}/api/me`, { headers: { cookie } }), e)).json();
+  TAGS[me.userId] = me.payTag;
   return { cookie, userId: me.userId };
 }
 const me = async (e, cookie) => (await worker.fetch(new Request(`${ORIGIN}/api/me`, { headers: { cookie } }), e)).json();
@@ -113,4 +115,27 @@ test('체험 중 구독: 다음 결제일을 남은 체험 끝으로 옮기고, 
   assert.equal((await me(e, cookie)).plan, 'pro');
   const c = await (await worker.fetch(new Request(`${ORIGIN}/api/billing/config`), { ...e, PADDLE_PRICE_MONTH_TRIAL: 'pri_mt', PADDLE_PRICE_YEAR_TRIAL: 'pri_yt' })).json();
   assert.deepEqual(c.prices, { month: 'pri_m', year: 'pri_y', monthTrial: 'pri_mt', yearTrial: 'pri_yt' });
+});
+
+test('결제 표식: 서버가 준 서명이 없거나 남의 것이면 custom_data 의 계정 번호를 믿지 않는다', async () => {
+  const e = env();
+  const victim = await login(e), attacker = await login(e);
+  await endTrial(e, victim.userId); await endTrial(e, attacker.userId);
+  assert.match(TAGS[victim.userId], /^[0-9a-f]{32}$/);
+  assert.notEqual(TAGS[victim.userId], TAGS[attacker.userId]);
+  const forged = (tag, id = 'sub_evil') => { const ev = subEv(victim.userId, 'active'); ev.data.id = id; ev.data.customer_id = 'ctm_evil'; ev.data.custom_data = tag === undefined ? { user_id: victim.userId } : { user_id: victim.userId, tag }; return ev; };
+  for (const tag of [undefined, '', 'x'.repeat(32), TAGS[attacker.userId]]) {
+    const r = await (await hook(e, forged(tag))).json();
+    assert.equal(r.ignored, 'no-user', '표식이 틀리면 무시: ' + tag);
+  }
+  assert.equal((await me(e, victim.cookie)).plan, 'free', '남이 만든 구독이 붙지 않음');
+  // 피해자의 진짜 구독이 있을 때도, 위조 이벤트가 그 기록을 덮지 못한다
+  await hook(e, subEv(victim.userId, 'active'));
+  await hook(e, Object.assign(forged(TAGS[attacker.userId]), { occurred_at: new Date(Date.now() + 60000).toISOString() }));
+  const row = await e.DB.prepare('SELECT paddle_sub_id FROM subscriptions WHERE user_id = ?').bind(victim.userId).first();
+  assert.equal(row.paddle_sub_id, 'sub_1');
+  assert.equal((await me(e, victim.cookie)).plan, 'pro');
+  // 표식 이전 구독: custom_data 에 표식이 없어도 이미 아는 구독 번호면 처리
+  await hook(e, subEv(victim.userId, 'canceled', { custom: false, at: new Date(Date.now() + 120000).toISOString() }));
+  assert.equal((await me(e, victim.cookie)).plan, 'free');
 });
