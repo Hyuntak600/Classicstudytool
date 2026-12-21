@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   {
     "ref": "레위기 18:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하고 그들에게 말하라. '나는 너희 하나님 여호와이다.",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:3",
-    "trans": "",
+    "trans": "너희가 그 안에서 거주하였던 이집트 땅의 행위대로 너희는 행하지 말고, 내가 너희를 거기로 데려가는 가나안 땅의 행위대로 너희는 행하지 말며, 그들의 규례들로 너희는 걷지 말라.",
     "words": [
       {
         "g": "כְּמַעֲשֵׂה"
@@ -114,7 +114,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:4",
-    "trans": "",
+    "trans": "나의 법도들을 너희는 행하고 나의 규례들을 너희는 지켜 그것들로 걸으라. 나는 너희 하나님 여호와이다.",
     "words": [
       {
         "g": "אֶת־מִשְׁפָּטַי"
@@ -148,7 +148,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:5",
-    "trans": "",
+    "trans": "그리고 너희는 나의 규례들과 나의 법도들을 지키라. 사람(아담)이 그것들을 행하면 그것들로 살리라. 나는 여호와이다.",
     "words": [
       {
         "g": "וּשְׁמַרְתֶּם"
@@ -188,7 +188,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:6",
-    "trans": "",
+    "trans": "누구든지(사람, 사람) 그의 살의 모든 가까운 혈육에게 벌거벗음을 드러내려고 가까이 가지 말라. 나는 여호와이다.",
     "words": [
       {
         "g": "אִישׁ"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:7",
-    "trans": "",
+    "trans": "너의 아버지의 벌거벗음과 너의 어머니의 벌거벗음을 너는 드러내지 말라. 그녀는 너의 어머니이니, 너는 그녀의 벌거벗음을 드러내지 말라.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:8",
-    "trans": "",
+    "trans": "너의 아버지의 아내의 벌거벗음을 너는 드러내지 말라. 그것은 너의 아버지의 벌거벗음이다.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:9",
-    "trans": "",
+    "trans": "너의 누이, 너의 아버지의 딸이나 너의 어머니의 딸의 벌거벗음을, 집에서 태어났든 밖에서 태어났든, 너는 그녀들의 벌거벗음을 드러내지 말라.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -339,7 +339,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:10",
-    "trans": "",
+    "trans": "너의 아들의 딸이나 너의 딸의 딸의 벌거벗음을 너는 그녀들의 벌거벗음을 드러내지 말라. 그녀들은 너의 벌거벗음이기 때문이다.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -376,7 +376,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:11",
-    "trans": "",
+    "trans": "너의 아버지의 아내의 딸, 너의 아버지에게서 태어난 자의 벌거벗음을, 그녀는 너의 누이이니, 너는 그녀의 벌거벗음을 드러내지 말라.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:12",
-    "trans": "",
+    "trans": "너의 아버지의 누이의 벌거벗음을 너는 드러내지 말라. 그녀는 너의 아버지의 가까운 혈육이다.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:13",
-    "trans": "",
+    "trans": "너의 어머니의 누이의 벌거벗음을 너는 드러내지 말라. 그녀는 너의 어머니의 가까운 혈육이기 때문이다.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:14",
-    "trans": "",
+    "trans": "너의 아버지의 형제의 벌거벗음을 너는 드러내지 말라. 그의 아내에게 너는 가까이 가지 말라. 그녀는 너의 숙모이다.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:15",
-    "trans": "",
+    "trans": "너의 며느리의 벌거벗음을 너는 드러내지 말라. 그녀는 너의 아들의 아내이니, 너는 그녀의 벌거벗음을 드러내지 말라.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -540,7 +540,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:16",
-    "trans": "",
+    "trans": "너의 형제의 아내의 벌거벗음을 너는 드러내지 말라. 그것은 너의 형제의 벌거벗음이다.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -568,7 +568,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:17",
-    "trans": "",
+    "trans": "여자와 그녀의 딸의 벌거벗음을 너는 드러내지 말라. 그녀의 아들의 딸과 그녀의 딸의 딸을 너는 취하여 그녀의 벌거벗음을 드러내지 말라. 그녀들은 가까운 혈육이다. 그것은 음란함(짐마)이다.",
     "words": [
       {
         "g": "עֶרְוַת"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:18",
-    "trans": "",
+    "trans": "그리고 여자를 그녀의 자매에게 더하여 너는 취하지 말라, 그녀가 살아 있는 동안 그녀 위에 그녀의 벌거벗음을 드러내어 경쟁자가 되게 하려고.",
     "words": [
       {
         "g": "וְאִשָּׁה"
@@ -654,7 +654,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:19",
-    "trans": "",
+    "trans": "그리고 그녀의 부정의 월경 중에 있는 여자에게 너는 그녀의 벌거벗음을 드러내려고 가까이 가지 말라.",
     "words": [
       {
         "g": "וְאֶל־אִשָּׁה"
@@ -682,7 +682,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:20",
-    "trans": "",
+    "trans": "그리고 너의 동료의 아내에게 너는 너의 누움을 씨로 주어 그녀로 부정하게 되지 말라.",
     "words": [
       {
         "g": "וְאֶל־אֵשֶׁת"
@@ -707,7 +707,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:21",
-    "trans": "",
+    "trans": "그리고 너의 씨에서 몰렉에게 넘겨주려고(지나가게 하려고) 너는 주지 말고, 너의 하나님의 이름을 더럽히지 말라. 나는 여호와이다.",
     "words": [
       {
         "g": "וּמִזַּרְעֲךָ"
@@ -744,7 +744,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:22",
-    "trans": "",
+    "trans": "그리고 남자와 너는 여자의 누움으로 눕지 말라. 그것은 가증한 것(토에바)이다.",
     "words": [
       {
         "g": "וְאֶת־זָכָר"
@@ -772,7 +772,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:23",
-    "trans": "",
+    "trans": "그리고 어떤 짐승에게도 너는 너의 누움을 주어 그것으로 부정하게 되지 말라. 그리고 여자는 짐승 앞에 서서 그것과 교접하지 말라. 그것은 문란함(테벨)이다.",
     "words": [
       {
         "g": "וּבְכָל־בְּהֵמָה"
@@ -812,7 +812,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:24",
-    "trans": "",
+    "trans": "이 모든 것으로 너희는 부정하게 되지 말라. 이 모든 것으로 내가 너희 앞에서 보내는(쫓아내는) 민족들이 부정하게 되었기 때문이다.",
     "words": [
       {
         "g": "אַל־תִּטַּמְּאוּ"
@@ -846,7 +846,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:25",
-    "trans": "",
+    "trans": "그리고 그 땅이 부정하게 되었다. 그리고 내가 그것의 죄악을 그 위에 찾아갔다(벌하였다). 그리고 그 땅이 그것의 거주민들을 토해 내었다.",
     "words": [
       {
         "g": "וַתִּטְמָא"
@@ -877,7 +877,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:26",
-    "trans": "",
+    "trans": "그리고 너희는 나의 규례들과 나의 법도들을 지키고, 이 모든 가증한 것들 중에서 아무것도 행하지 말라, 본토인과 너희 가운데 머무는 나그네가.",
     "words": [
       {
         "g": "וּשְׁמַרְתֶּם"
@@ -923,7 +923,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:27",
-    "trans": "",
+    "trans": "너희 앞에 있던 그 땅의 사람들이 이 모든 가증한 것들을 행하였고, 그 땅이 부정하게 되었기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -957,7 +957,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:28",
-    "trans": "",
+    "trans": "그리고 너희가 그것을 부정하게 할 때에 그 땅이 너희 앞에 있던 민족을 토해 낸 것처럼 너희를 토해 내지 않도록.",
     "words": [
       {
         "g": "וְלֹא־תָקִיא"
@@ -994,7 +994,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:29",
-    "trans": "",
+    "trans": "누구든지 이 모든 가증한 것들 중에서 무엇이든 행하는 모든 자, 행하는 그 생명들은 그들의 백성 가운데서 끊어지리라.",
     "words": [
       {
         "g": "כִּי"
@@ -1034,7 +1034,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus18'] = [
   },
   {
     "ref": "레위기 18:30",
-    "trans": "",
+    "trans": "그리고 너희는 나의 지킬 것(직무)을 지켜, 너희 앞에서 행해진 가증한 규례들(관습들) 중에서 행하지 않고, 그것들로 너희가 부정하게 되지 말라. 나는 너희 하나님 여호와이다.'\"",
     "words": [
       {
         "g": "וּשְׁמַרְתֶּם"

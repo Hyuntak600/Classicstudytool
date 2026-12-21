@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   {
     "ref": "신명기 6:1",
-    "trans": "",
+    "trans": "그리고 이것이 여호와 너희 하나님께서 너희에게 가르치라고 명령하신 계명(미츠바), 규례들과 법도들이다, 너희가 건너가서 차지하려는 땅에서 행하도록",
     "words": [
       {
         "g": "וְזֹאת"
@@ -61,7 +61,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:2",
-    "trans": "",
+    "trans": "네가 여호와 너의 하나님을 경외하여 내가 너에게 명령하는 그의 모든 규례들과 그의 계명들을, 너와 너의 아들과 너의 아들의 아들이 너의 생명의 모든 날들 동안 지키도록, 그리고 너의 날들이 길어지도록",
     "words": [
       {
         "g": "לְמַעַן"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:3",
-    "trans": "",
+    "trans": "그리고 들으라, 이스라엘아, 그리고 지켜 행하라, 너에게 좋고 너희가 매우 많아지도록, 여호와 너의 조상들의 하나님께서 너에게 말씀하신 대로, 젖과 꿀이 흐르는 땅에서",
     "words": [
       {
         "g": "וְשָׁמַעְתָּ"
@@ -192,7 +192,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:4",
-    "trans": "",
+    "trans": "들으라(셰마), 이스라엘아. 여호와는 우리 하나님이시니, 여호와는 하나(에하드)이시다",
     "words": [
       {
         "g": "שְׁמַע"
@@ -217,7 +217,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:5",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님을 너의 온 마음(레바브)과 너의 온 생명(네페쉬)과 너의 온 힘(메오드)으로 사랑하라",
     "words": [
       {
         "g": "וְאָהַבְתָּ"
@@ -245,7 +245,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:6",
-    "trans": "",
+    "trans": "그리고 내가 오늘 너에게 명령하는 이 말씀들이 너의 마음 위에 있으라",
     "words": [
       {
         "g": "וְהָיוּ"
@@ -276,7 +276,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:7",
-    "trans": "",
+    "trans": "그리고 너는 그것들을 너의 아들들에게 되풀이하여 가르치고(쉰난타), 네가 너의 집에 앉아 있을 때나 길을 걸을 때나 누울 때나 일어날 때나 그것들에 대하여 말하라",
     "words": [
       {
         "g": "וְשִׁנַּנְתָּם"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:8",
-    "trans": "",
+    "trans": "그리고 너는 그것들을 너의 손 위에 표적으로 매고, 그것들이 너의 눈들 사이에 표(토타포트)가 되게 하라",
     "words": [
       {
         "g": "וּקְשַׁרְתָּם"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:9",
-    "trans": "",
+    "trans": "그리고 너는 그것들을 너의 집의 문설주들(므주조트) 위와 너의 성문들 위에 쓰라",
     "words": [
       {
         "g": "וּכְתַבְתָּם"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:10",
-    "trans": "",
+    "trans": "그리고 여호와 너의 하나님께서 너를 그가 너의 조상들, 아브라함과 이삭과 야곱에게 너에게 주리라 맹세하신 땅, 네가 짓지 않은 크고 좋은 성읍들,",
     "words": [
       {
         "g": "וְהָיָה"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:11",
-    "trans": "",
+    "trans": "그리고 네가 채우지 않은 모든 좋은 것으로 가득한 집들과 네가 파지 않은 파 놓은 우물들과 네가 심지 않은 포도원들과 올리브나무들로 데려가실 때에, 그리고 네가 먹고 배부를 때에,",
     "words": [
       {
         "g": "וּבָתִּים"
@@ -476,7 +476,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:12",
-    "trans": "",
+    "trans": "너를 위하여 조심하라, 네가 너를 이집트 땅, 종들의 집에서 이끌어 내신 여호와를 잊지 않도록",
     "words": [
       {
         "g": "הִשָּׁמֶר"
@@ -513,7 +513,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:13",
-    "trans": "",
+    "trans": "여호와 너의 하나님을 너는 경외하고 그를 섬기고 그의 이름으로 맹세하라",
     "words": [
       {
         "g": "אֶת־יְהוָה"
@@ -541,7 +541,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:14",
-    "trans": "",
+    "trans": "너희는 다른 신들, 너희 둘레에 있는 백성들의 신들 뒤를 따라가지 말라",
     "words": [
       {
         "g": "לֹא"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:15",
-    "trans": "",
+    "trans": "여호와 너의 하나님은 너의 가운데 계신 질투하는 하나님(엘 칸나)이시기 때문이다, 여호와 너의 하나님의 코가 너에게 타올라 그가 너를 땅(아다마)의 얼굴 위에서 멸하시지 않도록",
     "words": [
       {
         "g": "כִּי"
@@ -624,7 +624,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:16",
-    "trans": "",
+    "trans": "너희는 여호와 너희 하나님을 시험하지 말라, 너희가 맛사에서 시험한 대로",
     "words": [
       {
         "g": "לֹא"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:17",
-    "trans": "",
+    "trans": "너희는 여호와 너희 하나님의 계명들과 그가 너에게 명령하신 그의 증거들과 그의 규례들을 지키고 지키라(부지런히 지키라)",
     "words": [
       {
         "g": "שָׁמוֹר"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:18",
-    "trans": "",
+    "trans": "그리고 너는 여호와의 눈에 올바르고 좋은 것을 행하라, 너에게 좋고 네가 들어가서 여호와께서 너의 조상들에게 맹세하신 그 좋은 땅을 차지하도록,",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -738,7 +738,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:19",
-    "trans": "",
+    "trans": "너의 모든 원수들을 너의 앞에서 밀어내시려고, 여호와께서 말씀하신 대로",
     "words": [
       {
         "g": "לַהֲדֹף"
@@ -763,7 +763,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:20",
-    "trans": "",
+    "trans": "내일 너의 아들이 너에게 물어 '여호와 우리 하나님께서 너희에게 명령하신 증거들과 규례들과 법도들은 무엇입니까?' 말하면,",
     "words": [
       {
         "g": "כִּי־יִשְׁאָלְךָ"
@@ -809,7 +809,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:21",
-    "trans": "",
+    "trans": "너는 너의 아들에게 말하라. '우리는 이집트에서 파라오에게 종들이었다. 그리고 여호와께서 강한 손으로 우리를 이집트에서 이끌어 내셨다.",
     "words": [
       {
         "g": "וְאָמַרְתָּ"
@@ -849,7 +849,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:22",
-    "trans": "",
+    "trans": "그리고 여호와께서 이집트에, 파라오와 그의 온 집에, 우리의 눈앞에서 크고 악한(무서운) 표적들과 이적들을 주셨다.",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -886,7 +886,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:23",
-    "trans": "",
+    "trans": "그리고 우리를 그가 거기서 이끌어 내셨다, 우리를 데려가서 그가 우리의 조상들에게 맹세하신 땅을 우리에게 주시려고.",
     "words": [
       {
         "g": "וְאוֹתָנוּ"
@@ -929,7 +929,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:24",
-    "trans": "",
+    "trans": "그리고 여호와께서 우리에게 이 모든 규례들을 행하고 여호와 우리 하나님을 경외하라 명령하셨다, 모든 날들 동안 우리에게 좋도록, 오늘처럼 우리를 살리시려고.",
     "words": [
       {
         "g": "וַיְצַוֵּנוּ"
@@ -978,7 +978,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy6'] = [
   },
   {
     "ref": "신명기 6:25",
-    "trans": "",
+    "trans": "그리고 그것이 우리에게 의(체다카)가 되리라, 우리가 그가 우리에게 명령하신 대로 여호와 우리 하나님 앞에서 이 모든 계명을 지켜 행하면.'",
     "words": [
       {
         "g": "וּצְדָקָה"

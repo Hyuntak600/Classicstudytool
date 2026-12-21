@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   {
     "ref": "레위기 8:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:2",
-    "trans": "",
+    "trans": "\"아론과 그와 함께 그의 아들들과, 옷들과 기름 부음의 기름과 속죄제의 수소와 두 숫양과 무교병 광주리를 취하라.",
     "words": [
       {
         "g": "קַח"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:3",
-    "trans": "",
+    "trans": "그리고 온 회중을 만남의 장막 입구로 모으라.\"",
     "words": [
       {
         "g": "וְאֵת"
@@ -108,7 +108,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:4",
-    "trans": "",
+    "trans": "그리고 모세가 여호와께서 그에게 명령하신 대로 행하였다. 그리고 회중이 만남의 장막 입구로 모였다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -148,7 +148,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:5",
-    "trans": "",
+    "trans": "그리고 모세가 회중에게 말하였다. \"이것이 여호와께서 행하라고 명령하신 일이다.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -179,7 +179,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:6",
-    "trans": "",
+    "trans": "그리고 모세가 아론과 그의 아들들을 가까이 데려와 그들을 물로 씻겼다",
     "words": [
       {
         "g": "וַיַּקְרֵב"
@@ -207,7 +207,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:7",
-    "trans": "",
+    "trans": "그리고 그가 그에게 속옷을 입히고, 그에게 띠를 띠우고, 그에게 겉옷을 입히고, 그 위에 에봇을 두고, 에봇의 정교한 띠로 그를 띠워 그것으로 그에게 (에봇을) 매었다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:8",
-    "trans": "",
+    "trans": "그리고 그가 그 위에 흉패를 두고, 흉패에 우림과 둠밈을 넣었다",
     "words": [
       {
         "g": "וַיָּשֶׂם"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:9",
-    "trans": "",
+    "trans": "그리고 그가 관을 그의 머리 위에 두고, 관 위 그의 얼굴 맞은편에 금 꽃(패), 거룩한 관을 두었다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיָּשֶׂם"
@@ -354,7 +354,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:10",
-    "trans": "",
+    "trans": "그리고 모세가 기름 부음의 기름을 취하여 성막과 그 안에 있는 모든 것에 기름을 붓고 그것들을 거룩하게 하였다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -388,7 +388,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:11",
-    "trans": "",
+    "trans": "그리고 그가 그것에서 제단 위에 일곱 번 뿌리고, 제단과 그것의 모든 기구들과 물두멍과 그것의 받침에 기름을 부어 그것들을 거룩하게 하였다",
     "words": [
       {
         "g": "וַיַּז"
@@ -428,7 +428,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:12",
-    "trans": "",
+    "trans": "그리고 그가 기름 부음의 기름에서 아론의 머리 위에 붓고, 그에게 기름을 부어 그를 거룩하게 하였다",
     "words": [
       {
         "g": "וַיִּצֹק"
@@ -462,7 +462,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:13",
-    "trans": "",
+    "trans": "그리고 모세가 아론의 아들들을 가까이 데려와 그들에게 속옷들을 입히고, 그들에게 띠를 띠우고, 그들에게 머리 수건들을 감겼다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיַּקְרֵב"
@@ -517,7 +517,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:14",
-    "trans": "",
+    "trans": "그리고 그가 속죄제의 수소를 가까이 끌어왔다. 그리고 아론과 그의 아들들이 그들의 손들을 속죄제의 수소의 머리 위에 얹었다",
     "words": [
       {
         "g": "וַיַּגֵּשׁ"
@@ -557,7 +557,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:15",
-    "trans": "",
+    "trans": "그리고 그가 잡았다. 그리고 모세가 피를 취하여 그의 손가락으로 제단의 뿔들 위에 둘레에 두어 제단을 정결하게 하고(죄 없게 하고), 피를 제단의 밑동에 부어, 그것을 거룩하게 하여 그 위에 속죄하였다",
     "words": [
       {
         "g": "וַיִּשְׁחָט"
@@ -618,7 +618,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:16",
-    "trans": "",
+    "trans": "그리고 그가 내장 위에 있는 모든 기름과 간의 꺼풀과 두 콩팥과 그것들의 기름을 취하였다. 그리고 모세가 제단 위에서 연기로 올렸다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:17",
-    "trans": "",
+    "trans": "그리고 수소와 그것의 가죽과 그것의 고기와 그것의 똥은 그가 진영 밖에서 불로 태웠다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וְאֶת־הַפָּר"
@@ -707,7 +707,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:18",
-    "trans": "",
+    "trans": "그리고 그가 번제의 숫양을 가까이 드렸다. 그리고 아론과 그의 아들들이 그들의 손들을 숫양의 머리 위에 얹었다",
     "words": [
       {
         "g": "וַיַּקְרֵב"
@@ -744,7 +744,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:19",
-    "trans": "",
+    "trans": "그리고 그가 잡았다. 그리고 모세가 피를 제단 위에 둘레에 뿌렸다",
     "words": [
       {
         "g": "וַיִּשְׁחָט"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:20",
-    "trans": "",
+    "trans": "그리고 숫양을 그가 그것의 조각들로 잘랐다. 그리고 모세가 머리와 조각들과 기름을 연기로 올렸다",
     "words": [
       {
         "g": "וְאֶת־הָאַיִל"
@@ -800,7 +800,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:21",
-    "trans": "",
+    "trans": "그리고 내장과 다리들을 그가 물로 씻었다. 그리고 모세가 숫양 전체를 제단 위에서 연기로 올렸다. 그것은 진정시키는 향기를 위한 번제이니, 그것은 여호와께 화제이다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וְאֶת־הַקֶּרֶב"
@@ -861,7 +861,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:22",
-    "trans": "",
+    "trans": "그리고 그가 둘째 숫양, 위임(밀루임)의 숫양을 가까이 드렸다. 그리고 아론과 그의 아들들이 그들의 손들을 숫양의 머리 위에 얹었다",
     "words": [
       {
         "g": "וַיַּקְרֵב"
@@ -901,7 +901,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:23",
-    "trans": "",
+    "trans": "그리고 그가 잡았다. 그리고 모세가 그것의 피에서 취하여 아론의 오른쪽 귓불 위와 그의 오른손 엄지 위와 그의 오른발 엄지 위에 두었다",
     "words": [
       {
         "g": "וַיִּשְׁחָט"
@@ -950,7 +950,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:24",
-    "trans": "",
+    "trans": "그리고 그가 아론의 아들들을 가까이 데려왔다. 그리고 모세가 그 피에서 그들의 오른쪽 귓불 위와 그들의 오른손 엄지 위와 그들의 오른발 엄지 위에 두었다. 그리고 모세가 피를 제단 위에 둘레에 뿌렸다",
     "words": [
       {
         "g": "וַיַּקְרֵב"
@@ -1017,7 +1017,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:25",
-    "trans": "",
+    "trans": "그리고 그가 기름과 기름진 꼬리와 내장 위에 있는 모든 기름과 간의 꺼풀과 두 콩팥과 그것들의 기름과 오른쪽 넓적다리를 취하였다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -1069,7 +1069,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:26",
-    "trans": "",
+    "trans": "그리고 여호와 앞에 있는 무교병 광주리에서 그가 무교 과자 하나와 기름 빵 과자 하나와 전병 하나를 취하여, 기름들 위와 오른쪽 넓적다리 위에 두었다",
     "words": [
       {
         "g": "וּמִסַּל"
@@ -1136,7 +1136,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:27",
-    "trans": "",
+    "trans": "그리고 그가 그 모든 것을 아론의 손바닥들 위와 그의 아들들의 손바닥들 위에 두고, 그것들을 여호와 앞에서 흔드는 제물로 흔들었다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -1182,7 +1182,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:28",
-    "trans": "",
+    "trans": "그리고 모세가 그것들을 그들의 손바닥들 위에서 취하여 번제 위에 제단 위에서 연기로 올렸다. 그것들은 진정시키는 향기를 위한 위임이니, 그것은 여호와께 화제이다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -1234,7 +1234,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:29",
-    "trans": "",
+    "trans": "그리고 모세가 가슴을 취하여 그것을 여호와 앞에서 흔드는 제물로 흔들었다. 위임의 숫양에서 그것이 모세의 몫이 되었다, 여호와께서 모세에게 명령하신 대로",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -1289,7 +1289,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:30",
-    "trans": "",
+    "trans": "그리고 모세가 기름 부음의 기름에서와 제단 위에 있는 피에서 취하여 아론 위에, 그의 옷들 위에, 그리고 그와 함께 그의 아들들 위에와 그의 아들들의 옷들 위에 뿌렸다. 그리고 그가 아론과 그의 옷들과 그와 함께 그의 아들들과 그의 아들들의 옷들을 거룩하게 하였다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -1359,7 +1359,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:31",
-    "trans": "",
+    "trans": "그리고 모세가 아론과 그의 아들들에게 말하였다. \"고기를 만남의 장막 입구에서 삶으라. 그리고 거기서 너희는 그것과, 위임의 광주리에 있는 빵을 먹으라, 내가 명령하여 '아론과 그의 아들들이 그것을 먹으라' 말한 대로.",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1432,7 +1432,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:32",
-    "trans": "",
+    "trans": "그리고 고기와 빵에서 남은 것은 너희가 불로 태우라.",
     "words": [
       {
         "g": "וְהַנּוֹתָר"
@@ -1454,7 +1454,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:33",
-    "trans": "",
+    "trans": "그리고 만남의 장막 입구에서 너희는 칠 일 동안 나가지 말라, 너희 위임의 날들이 차는 날까지. 칠 일 동안 그가 너희 손을 채우기(너희를 위임하기) 때문이다.",
     "words": [
       {
         "g": "וּמִפֶּתַח"
@@ -1512,7 +1512,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:34",
-    "trans": "",
+    "trans": "그가 오늘 행한 것처럼 여호와께서 너희를 위하여 속죄하도록 행하라고 명령하셨다.",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -1546,7 +1546,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:35",
-    "trans": "",
+    "trans": "그리고 만남의 장막 입구에서 너희는 칠 일 동안 낮과 밤에 머물러, 여호와의 지킬 것(직무)을 지키라, 너희가 죽지 않도록. 내가 그렇게 명령을 받았기 때문이다.\"",
     "words": [
       {
         "g": "וּפֶתַח"
@@ -1598,7 +1598,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus8'] = [
   },
   {
     "ref": "레위기 8:36",
-    "trans": "",
+    "trans": "그리고 아론과 그의 아들들이 여호와께서 모세의 손으로 명령하신 모든 일들을 행하였다",
     "words": [
       {
         "g": "וַיַּעַשׂ"

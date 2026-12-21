@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   {
     "ref": "레위기 4:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 말하여 말하라. '생명(네페쉬, 사람)이 여호와의 계명들 중 행해서는 안 될 모든 것에서 실수로(비셰가가) 죄를 지어, 그것들 중 하나를 행하였을 때에,",
     "words": [
       {
         "g": "דַּבֵּר"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:3",
-    "trans": "",
+    "trans": "만일 기름 부음 받은 제사장이 죄를 지어 백성에게 죄책이 미치게 하면, 그가 지은 그의 죄를 위하여 흠 없는 수송아지를 여호와께 속죄제(하타트)로 가까이 드리라.",
     "words": [
       {
         "g": "אִם"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:4",
-    "trans": "",
+    "trans": "그리고 그가 그 수소를 만남의 장막 입구로 여호와 앞에 가져와, 그의 손을 수소의 머리 위에 얹고, 여호와 앞에서 그 수소를 잡으라.",
     "words": [
       {
         "g": "וְהֵבִיא"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:5",
-    "trans": "",
+    "trans": "그리고 기름 부음 받은 제사장이 수소의 피에서 취하여 그것을 만남의 장막으로 가져가라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:6",
-    "trans": "",
+    "trans": "그리고 제사장이 그의 손가락을 피에 담그고, 그 피에서 일곱 번 여호와 앞, 거룩한 곳의 휘장 앞에 뿌리라.",
     "words": [
       {
         "g": "וְטָבַל"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:7",
-    "trans": "",
+    "trans": "그리고 제사장이 그 피에서 만남의 장막 안 여호와 앞에 있는 향료들의 향의 제단의 뿔들 위에 두라. 그리고 수소의 모든 피를 그가 만남의 장막 입구에 있는 번제의 제단의 밑동에 쏟으라.",
     "words": [
       {
         "g": "וְנָתַן"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:8",
-    "trans": "",
+    "trans": "그리고 속죄제의 수소의 모든 기름을 그가 그것에서 들어 내라, 내장을 덮는 기름과 내장 위에 있는 모든 기름과,",
     "words": [
       {
         "g": "וְאֶת־כָּל־חֵלֶב"
@@ -380,7 +380,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:9",
-    "trans": "",
+    "trans": "그리고 두 콩팥과 그것들 위에, 허리 위에 있는 기름과, 간 위의 꺼풀을, 콩팥들과 함께 그가 그것을 떼어 내라,",
     "words": [
       {
         "g": "וְאֵת"
@@ -423,7 +423,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:10",
-    "trans": "",
+    "trans": "화목제의 제물의 소에서 들어 내는 것과 같이. 그리고 제사장이 그것들을 번제의 제단 위에서 연기로 올리라.",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -460,7 +460,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:11",
-    "trans": "",
+    "trans": "그리고 수소의 가죽과 그것의 모든 고기를, 그것의 머리와 그것의 다리들과 그것의 내장과 그것의 똥과 함께,",
     "words": [
       {
         "g": "וְאֶת־עוֹר"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:12",
-    "trans": "",
+    "trans": "곧 그 수소 전부를 그가 진영 밖으로, 정결한 곳으로, 재 버리는 곳으로 내가서, 그것을 나무 위에서 불로 태우라. 재 버리는 곳 위에서 그것이 태워지리라.",
     "words": [
       {
         "g": "וְהוֹצִיא"
@@ -540,7 +540,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:13",
-    "trans": "",
+    "trans": "그리고 만일 이스라엘의 온 회중이 실수하여, 일이 모임의 눈에서 숨겨져 있었는데, 그들이 여호와의 계명들 중 행해서는 안 될 모든 것 중 하나를 행하여 죄책을 지게 되었다가,",
     "words": [
       {
         "g": "וְאִם"
@@ -592,7 +592,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:14",
-    "trans": "",
+    "trans": "그들이 그것에 대하여 지은 죄가 알려지면, 모임이 수송아지를 속죄제로 가까이 드려 그것을 만남의 장막 앞으로 가져오라.",
     "words": [
       {
         "g": "וְנוֹדְעָה"
@@ -644,7 +644,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:15",
-    "trans": "",
+    "trans": "그리고 회중의 장로들이 그들의 손들을 여호와 앞에서 수소의 머리 위에 얹으라. 그리고 그가 여호와 앞에서 수소를 잡으라.",
     "words": [
       {
         "g": "וְסָמְכוּ"
@@ -687,7 +687,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:16",
-    "trans": "",
+    "trans": "그리고 기름 부음 받은 제사장이 수소의 피에서 만남의 장막으로 가져가라.",
     "words": [
       {
         "g": "וְהֵבִיא"
@@ -715,7 +715,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:17",
-    "trans": "",
+    "trans": "그리고 제사장이 그의 손가락을 피에 담가 일곱 번 여호와 앞, 휘장 앞에 뿌리라.",
     "words": [
       {
         "g": "וְטָבַל"
@@ -758,7 +758,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:18",
-    "trans": "",
+    "trans": "그리고 그 피에서 그가 만남의 장막 안 여호와 앞에 있는 제단의 뿔들 위에 두라. 그리고 모든 피를 그가 만남의 장막 입구에 있는 번제의 제단의 밑동에 쏟으라.",
     "words": [
       {
         "g": "וּמִן־הַדָּם"
@@ -822,7 +822,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:19",
-    "trans": "",
+    "trans": "그리고 그것의 모든 기름을 그가 그것에서 들어 내어 제단 위에서 연기로 올리라.",
     "words": [
       {
         "g": "וְאֵת"
@@ -847,7 +847,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:20",
-    "trans": "",
+    "trans": "그리고 그가 수소에게 속죄제의 수소에게 행한 것처럼 행하라. 그렇게 그가 그것에게 행하라. 그리고 제사장이 그들을 위하여 속죄하리니, 그들이 용서받으리라(니슬라흐).",
     "words": [
       {
         "g": "וְעָשָׂה"
@@ -893,7 +893,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:21",
-    "trans": "",
+    "trans": "그리고 그가 수소를 진영 밖으로 내가서, 그가 첫 수소를 태운 것처럼 그것을 태우라. 그것은 모임의 속죄제이다.",
     "words": [
       {
         "g": "וְהוֹצִיא"
@@ -942,7 +942,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:22",
-    "trans": "",
+    "trans": "족장이 죄를 지어, 그의 하나님 여호와의 계명들 중 행해서는 안 될 모든 것 중 하나를 실수로 행하여 죄책을 지게 되었다가,",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -985,7 +985,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:23",
-    "trans": "",
+    "trans": "또는 그가 그것으로 지은 그의 죄가 그에게 알려지면, 그가 그의 예물로 흠 없는 숫염소를 가져오라.",
     "words": [
       {
         "g": "אוֹ־הוֹדַע"
@@ -1028,7 +1028,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:24",
-    "trans": "",
+    "trans": "그리고 그가 그의 손을 숫염소의 머리 위에 얹고, 번제를 여호와 앞에서 잡는 곳에서 그것을 잡으라. 그것은 속죄제이다.",
     "words": [
       {
         "g": "וְסָמַךְ"
@@ -1074,7 +1074,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:25",
-    "trans": "",
+    "trans": "그리고 제사장이 속죄제의 피에서 그의 손가락으로 취하여 번제의 제단의 뿔들 위에 두라. 그리고 그것의 피를 그가 번제의 제단의 밑동에 쏟으라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -1123,7 +1123,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:26",
-    "trans": "",
+    "trans": "그리고 그것의 모든 기름을 그가 화목제의 제물의 기름처럼 제단 위에서 연기로 올리라. 그리고 제사장이 그를 위하여 그의 죄에서 (벗어나도록) 속죄하리니, 그가 용서받으리라.",
     "words": [
       {
         "g": "וְאֶת־כָּל־חֶלְבּוֹ"
@@ -1166,7 +1166,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:27",
-    "trans": "",
+    "trans": "그리고 만일 그 땅의 백성 중 한 생명이 실수로 죄를 지어, 여호와의 계명들 중 행해서는 안 될 것 중 하나를 행하여 죄책을 지게 되었다가,",
     "words": [
       {
         "g": "וְאִם־נֶפֶשׁ"
@@ -1212,7 +1212,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:28",
-    "trans": "",
+    "trans": "또는 그가 지은 그의 죄가 그에게 알려지면, 그가 그의 예물로 흠 없는 암염소를 그가 지은 그의 죄를 위하여 가져오라.",
     "words": [
       {
         "g": "אוֹ"
@@ -1264,7 +1264,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:29",
-    "trans": "",
+    "trans": "그리고 그가 그의 손을 속죄제물의 머리 위에 얹고, 번제의 곳에서 속죄제물을 잡으라.",
     "words": [
       {
         "g": "וְסָמַךְ"
@@ -1298,7 +1298,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:30",
-    "trans": "",
+    "trans": "그리고 제사장이 그것의 피에서 그의 손가락으로 취하여 번제의 제단의 뿔들 위에 두라. 그리고 그것의 모든 피를 그가 제단의 밑동에 쏟으라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -1341,7 +1341,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:31",
-    "trans": "",
+    "trans": "그리고 그것의 모든 기름을 그가 떼어 내라, 화목제의 제물에서 기름을 떼어 낸 것처럼. 그리고 제사장이 그것을 제단 위에서 여호와께 진정시키는 향기로 연기로 올리라. 그리고 제사장이 그를 위하여 속죄하리니, 그가 용서받으리라.",
     "words": [
       {
         "g": "וְאֶת־כָּל־חֶלְבָּהּ"
@@ -1405,7 +1405,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:32",
-    "trans": "",
+    "trans": "그리고 만일 그가 그의 예물로 어린 양을 속죄제로 가져오면, 흠 없는 암컷을 그가 가져오라.",
     "words": [
       {
         "g": "וְאִם־כֶּבֶשׂ"
@@ -1433,7 +1433,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:33",
-    "trans": "",
+    "trans": "그리고 그가 그의 손을 속죄제물의 머리 위에 얹고, 번제를 잡는 곳에서 그것을 속죄제로 잡으라.",
     "words": [
       {
         "g": "וְסָמַךְ"
@@ -1476,7 +1476,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:34",
-    "trans": "",
+    "trans": "그리고 제사장이 속죄제의 피에서 그의 손가락으로 취하여 번제의 제단의 뿔들 위에 두라. 그리고 그것의 모든 피를 그가 제단의 밑동에 쏟으라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -1522,7 +1522,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus4'] = [
   },
   {
     "ref": "레위기 4:35",
-    "trans": "",
+    "trans": "그리고 그것의 모든 기름을 그가 떼어 내라, 화목제의 제물에서 어린 양의 기름을 떼어 내는 것처럼. 그리고 제사장이 그것들을 제단 위에서 여호와의 화제들 위에 연기로 올리라. 그리고 제사장이 그를 위하여 그가 지은 그의 죄에 대하여 속죄하리니, 그가 용서받으리라.'\"",
     "words": [
       {
         "g": "וְאֶת־כָּל־חֶלְבָּה"

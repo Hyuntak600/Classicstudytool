@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   {
     "ref": "여호수아 19:1",
-    "trans": "",
+    "trans": "그리고 둘째 제비가 시므온에게, 시므온 아들들의 지파에게 그들의 가족들대로 나왔다. 그리고 그들의 유업이 유다 아들들의 유업 가운데 있었다",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:2",
-    "trans": "",
+    "trans": "그리고 그들에게 그들의 유업에 브엘세바와 세바와 몰라다가 있었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:3",
-    "trans": "",
+    "trans": "그리고 하살수알과 발라와 에셈,",
     "words": [
       {
         "g": "וַחֲצַר"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:4",
-    "trans": "",
+    "trans": "그리고 엘돌랏과 브둘과 호르마,",
     "words": [
       {
         "g": "וְאֶלְתּוֹלַד"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:5",
-    "trans": "",
+    "trans": "그리고 시글락과 벧말가봇과 하살수사,",
     "words": [
       {
         "g": "וְצִקְלַג"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:6",
-    "trans": "",
+    "trans": "그리고 벧르바옷과 사루헨이었다. 성읍 열셋과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וּבֵית"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:7",
-    "trans": "",
+    "trans": "아인, 림몬과 에델과 아산이었다. 성읍 넷과 그것들의 마을들이었다",
     "words": [
       {
         "g": "עַיִן"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:8",
-    "trans": "",
+    "trans": "그리고 이 성읍들 둘레에 있는 모든 마을들, 바알랏 브엘, 남쪽의 라마까지였다. 이것이 시므온 아들들의 지파의 유업이다, 그들의 가족들대로",
     "words": [
       {
         "g": "וְכָל־הַחֲצֵרִים"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:9",
-    "trans": "",
+    "trans": "유다 아들들의 측량줄(헤벨)에서 시므온 아들들의 유업이 나왔다. 유다 아들들의 몫이 그들에게 너무 많았기 때문이다. 그리고 시므온 아들들이 그들의 유업 가운데서 유업을 받았다",
     "words": [
       {
         "g": "מֵחֶבֶל"
@@ -279,7 +279,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:10",
-    "trans": "",
+    "trans": "그리고 셋째 제비가 스불론 아들들에게 그들의 가족들대로 올라왔다. 그리고 그들의 유업의 경계가 사릿까지 있었다",
     "words": [
       {
         "g": "וַיַּעַל"
@@ -316,7 +316,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:11",
-    "trans": "",
+    "trans": "그리고 그들의 경계가 서쪽으로 마랄라로 올라가서 답베셋에 닿고, 욕느암 앞에 있는 시내에 닿았다",
     "words": [
       {
         "g": "וְעָלָה"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:12",
-    "trans": "",
+    "trans": "그리고 그것이 사릿에서 동쪽으로, 해 돋는 쪽으로 기슬롯 다볼의 경계로 돌아가서 다브랏으로 나가 야비아로 올라갔다",
     "words": [
       {
         "g": "וְשָׁב"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:13",
-    "trans": "",
+    "trans": "그리고 거기서 그것이 동쪽으로 해 돋는 쪽으로 가드 헤벨, 엣 가신으로 지나가서 네아까지 그어진 림몬으로 나갔다",
     "words": [
       {
         "g": "וּמִשָּׁם"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:14",
-    "trans": "",
+    "trans": "그리고 그 경계가 그것을 북쪽으로 한나돈으로 돌아갔다. 그리고 그것의 끝은 입다엘 골짜기였다",
     "words": [
       {
         "g": "וְנָסַב"
@@ -476,7 +476,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:15",
-    "trans": "",
+    "trans": "그리고 갓닷과 나할랄과 시므론과 이달라와 베들레헴이었다. 성읍 열둘과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וְקַטָּת"
@@ -510,7 +510,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:16",
-    "trans": "",
+    "trans": "이것이 스불론 아들들의 유업이다, 그들의 가족들대로, 이 성읍들과 그것들의 마을들",
     "words": [
       {
         "g": "זֹאת"
@@ -538,7 +538,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:17",
-    "trans": "",
+    "trans": "잇사갈에게 넷째 제비가 나왔다, 잇사갈 아들들에게 그들의 가족들대로",
     "words": [
       {
         "g": "לְיִשָּׂשכָר"
@@ -566,7 +566,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:18",
-    "trans": "",
+    "trans": "그리고 그들의 경계는 이스르엘과 그술롯과 수넴,",
     "words": [
       {
         "g": "וַיְהִי"
@@ -588,7 +588,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:19",
-    "trans": "",
+    "trans": "그리고 하바라임과 시온과 아나하랏,",
     "words": [
       {
         "g": "וַחֲפָרַיִם"
@@ -604,7 +604,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:20",
-    "trans": "",
+    "trans": "그리고 랍빗과 기시온과 에베스,",
     "words": [
       {
         "g": "וְהָרַבִּית"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:21",
-    "trans": "",
+    "trans": "그리고 레멧과 언간님과 엔핫다와 벧바세스였다",
     "words": [
       {
         "g": "וְרֶמֶת"
@@ -645,7 +645,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:22",
-    "trans": "",
+    "trans": "그리고 그 경계가 다볼과 사하수마와 벧세메스에 닿았다. 그리고 그들의 경계의 끝은 요단이었다. 성읍 열여섯과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וּפָגַע"
@@ -691,7 +691,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:23",
-    "trans": "",
+    "trans": "이것이 잇사갈 아들들의 지파의 유업이다, 그들의 가족들대로, 성읍들과 그것들의 마을들",
     "words": [
       {
         "g": "זֹאת"
@@ -719,7 +719,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:24",
-    "trans": "",
+    "trans": "그리고 다섯째 제비가 아셀 아들들의 지파에게 그들의 가족들대로 나왔다",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -744,7 +744,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:25",
-    "trans": "",
+    "trans": "그리고 그들의 경계는 헬갓과 할리와 베덴과 악삽,",
     "words": [
       {
         "g": "וַיְהִי"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:26",
-    "trans": "",
+    "trans": "그리고 알람멜렉과 아맛과 미살이었다. 그리고 그것이 서쪽으로 갈멜과 시홀 림낫에 닿았다",
     "words": [
       {
         "g": "וְאַלַמֶּלֶךְ"
@@ -800,7 +800,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:27",
-    "trans": "",
+    "trans": "그리고 그것이 해 돋는 쪽으로 벧다곤으로 돌아가서 스불론과 입다엘 골짜기 북쪽에 닿고, 벧에멕과 느이엘로 가서 왼쪽(북쪽)으로 가불로 나갔다",
     "words": [
       {
         "g": "וְשָׁב"
@@ -855,7 +855,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:28",
-    "trans": "",
+    "trans": "그리고 에브론과 르홉과 함몬과 가나를 지나 큰 시돈까지였다",
     "words": [
       {
         "g": "וְעֶבְרֹן"
@@ -883,7 +883,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:29",
-    "trans": "",
+    "trans": "그리고 그 경계가 라마로, 견고한 성읍 두로(체르)까지 돌아갔다. 그리고 그 경계가 호사로 돌아갔다. 그리고 그것의 끝은 악십 지방의 바다였다",
     "words": [
       {
         "g": "וְשָׁב"
@@ -929,7 +929,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:30",
-    "trans": "",
+    "trans": "그리고 움마와 아벡과 르홉이었다. 성읍 스물둘과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וְעֻמָה"
@@ -957,7 +957,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:31",
-    "trans": "",
+    "trans": "이것이 아셀 아들들의 지파의 유업이다, 그들의 가족들대로, 이 성읍들과 그것들의 마을들",
     "words": [
       {
         "g": "זֹאת"
@@ -988,7 +988,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:32",
-    "trans": "",
+    "trans": "납달리 아들들에게 여섯째 제비가 나왔다, 납달리 아들들에게 그들의 가족들대로",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -1019,7 +1019,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:33",
-    "trans": "",
+    "trans": "그리고 그들의 경계는 헬렙에서부터, 사아난님의 상수리나무(엘론)에서부터, 그리고 아다미 네겝과 얍느엘에서 락굼까지였다. 그리고 그것의 끝은 요단이었다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -1062,7 +1062,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:34",
-    "trans": "",
+    "trans": "그리고 그 경계가 서쪽으로 아스놋 다볼로 돌아가서 거기서 훅곡으로 나갔다. 그리고 그것이 남쪽으로는 스불론에 닿고, 서쪽으로는 아셀에 닿고, 해 돋는 쪽으로는 요단의 유다에 닿았다",
     "words": [
       {
         "g": "וְשָׁב"
@@ -1123,7 +1123,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:35",
-    "trans": "",
+    "trans": "그리고 견고한 성읍들은 싯딤, 세르와 함맛, 락갓과 긴네렛,",
     "words": [
       {
         "g": "וְעָרֵי"
@@ -1151,7 +1151,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:36",
-    "trans": "",
+    "trans": "그리고 아다마와 라마와 하솔,",
     "words": [
       {
         "g": "וַאֲדָמָה"
@@ -1167,7 +1167,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:37",
-    "trans": "",
+    "trans": "그리고 게데스와 에드레이와 엔하솔,",
     "words": [
       {
         "g": "וְקֶדֶשׁ"
@@ -1186,7 +1186,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:38",
-    "trans": "",
+    "trans": "그리고 이론과 믹다렐, 호렘과 벧아낫과 벧세메스였다. 성읍 열아홉과 그것들의 마을들이었다",
     "words": [
       {
         "g": "וְיִרְאוֹן"
@@ -1220,7 +1220,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:39",
-    "trans": "",
+    "trans": "이것이 납달리 아들들의 지파의 유업이다, 그들의 가족들대로, 성읍들과 그것들의 마을들",
     "words": [
       {
         "g": "זֹאת"
@@ -1248,7 +1248,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:40",
-    "trans": "",
+    "trans": "단 아들들의 지파에게 그들의 가족들대로 일곱째 제비가 나왔다",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -1273,7 +1273,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:41",
-    "trans": "",
+    "trans": "그리고 그들의 유업의 경계는 소라와 에스다올과 이르세메스,",
     "words": [
       {
         "g": "וַיְהִי"
@@ -1301,7 +1301,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:42",
-    "trans": "",
+    "trans": "그리고 사알랍빈과 아얄론과 이들라,",
     "words": [
       {
         "g": "וְשַׁעֲלַבִּין"
@@ -1317,7 +1317,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:43",
-    "trans": "",
+    "trans": "그리고 엘론과 딤나와 에그론,",
     "words": [
       {
         "g": "וְאֵילוֹן"
@@ -1333,7 +1333,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:44",
-    "trans": "",
+    "trans": "그리고 엘드게와 깁브돈과 바알랏,",
     "words": [
       {
         "g": "וְאֶלְתְּקֵה"
@@ -1349,7 +1349,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:45",
-    "trans": "",
+    "trans": "그리고 여훗과 브네브락과 가드림몬,",
     "words": [
       {
         "g": "וִיהֻד"
@@ -1365,7 +1365,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:46",
-    "trans": "",
+    "trans": "그리고 메얄곤과 락곤과 욥바 맞은편의 경계였다",
     "words": [
       {
         "g": "וּמֵי"
@@ -1390,7 +1390,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:47",
-    "trans": "",
+    "trans": "그리고 단 아들들의 경계가 그들에게서 나갔다(벗어났다). 그리고 단 아들들이 올라가서 레셈과 싸워 그것을 점령하여 그것을 칼의 입으로 치고 그것을 차지하여 그 안에 거주하였다. 그리고 그들이 레셈을 그들의 아버지 단의 이름을 따라 단이라 불렀다",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -1463,7 +1463,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:48",
-    "trans": "",
+    "trans": "이것이 단 아들들의 지파의 유업이다, 그들의 가족들대로, 이 성읍들과 그것들의 마을들",
     "words": [
       {
         "g": "זֹאת"
@@ -1494,7 +1494,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:49",
-    "trans": "",
+    "trans": "그리고 그들이 그 땅을 그것의 경계들대로 유업으로 나누기를 마쳤다. 그리고 이스라엘의 아들들이 그들 가운데서 눈의 아들 여호수아에게 유업을 주었다",
     "words": [
       {
         "g": "וַיְכַלּוּ"
@@ -1528,7 +1528,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:50",
-    "trans": "",
+    "trans": "여호와의 입(명령)대로 그들이 그에게 그가 구한 성읍, 에브라임 산지의 딤낫 세라를 주었다. 그리고 그가 그 성읍을 세우고(지었고) 그 안에 거주하였다",
     "words": [
       {
         "g": "עַל־פִּי"
@@ -1577,7 +1577,7 @@ window.__RAW_CHAPTER_DATA['data-linesJoshua19'] = [
   },
   {
     "ref": "여호수아 19:51",
-    "trans": "",
+    "trans": "이것들이 제사장 엘르아살과 눈의 아들 여호수아와 이스라엘 아들들의 지파들의 조상들의 머리들이 실로에서 여호와 앞, 회막 입구에서 제비로 나누어 준 유업들이다. 그리고 그들이 그 땅을 나누기를 마쳤다",
     "words": [
       {
         "g": "אֵלֶּה"

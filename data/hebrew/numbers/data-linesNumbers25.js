@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   {
     "ref": "민수기 25:1",
-    "trans": "",
+    "trans": "그리고 이스라엘이 싯딤에 거주하였다. 그리고 백성이 모압의 딸들과 음행하기(리즈노트) 시작하였다",
     "words": [
       {
         "g": "וַיֵּשֶׁב"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:2",
-    "trans": "",
+    "trans": "그리고 그녀들이 백성을 그녀들의 신들의 제물들에 불렀다. 그리고 백성이 먹고 그녀들의 신들에게 엎드려 절하였다",
     "words": [
       {
         "g": "וַתִּקְרֶאןָ"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:3",
-    "trans": "",
+    "trans": "그리고 이스라엘이 브올의 바알에게 결합하였다(멍에를 함께 메었다). 그리고 여호와의 코가 이스라엘에게 타올랐다",
     "words": [
       {
         "g": "וַיִּצָּמֶד"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:4",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하셨다. \"백성의 모든 머리들을 취하여 그들을 해 앞에서 여호와께 매달아라(호카). 그리고 여호와의 코의 타오름이 이스라엘에게서 돌아서게 하라.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -145,7 +145,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:5",
-    "trans": "",
+    "trans": "그리고 모세가 이스라엘의 재판관들에게 말하였다. \"너희는 각 사람이 브올의 바알에게 결합한 그의 사람들을 죽이라.\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -182,7 +182,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:6",
-    "trans": "",
+    "trans": "그리고 보라, 이스라엘의 아들들 중 한 사람이 와서 모세의 눈앞과 이스라엘의 아들들의 온 회중의 눈앞에서 미디안 여자를 그의 형제들에게 가까이 데려왔다. 그리고 그들은 회막 입구에서 울고 있었다",
     "words": [
       {
         "g": "וְהִנֵּה"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:7",
-    "trans": "",
+    "trans": "그리고 제사장 아론의 아들 엘르아살의 아들 비느하스가 보고, 회중 가운데서 일어나 그의 손에 창(로마흐)을 취하였다",
     "words": [
       {
         "g": "וַיַּרְא"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:8",
-    "trans": "",
+    "trans": "그리고 그가 이스라엘 사람을 따라 장막 안방(쿠바)으로 들어가서 그들 둘을, 이스라엘 사람과 여자를 그녀의 배(코바타)로 찔렀다. 그리고 재앙이 이스라엘의 아들들에게서 그쳤다",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -338,7 +338,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:9",
-    "trans": "",
+    "trans": "그리고 재앙에 죽은 자들은 이만 사천이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -363,7 +363,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:10",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -382,7 +382,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:11",
-    "trans": "",
+    "trans": "\"제사장 아론의 아들 엘르아살의 아들 비느하스가 그들 가운데서 나의 질투를 질투함으로 나의 분노(헤마)를 이스라엘의 아들들 위에서 돌이켰다. 그리고 내가 나의 질투로 이스라엘의 아들들을 끝장내지 않았다.",
     "words": [
       {
         "g": "פִּינְחָס"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:12",
-    "trans": "",
+    "trans": "그러므로 말하라. '보라, 내가 그에게 나의 언약, 평화(샬롬)를 준다.",
     "words": [
       {
         "g": "לָכֵן"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:13",
-    "trans": "",
+    "trans": "그리고 그것이 그와 그의 뒤에 그의 씨에게 영원한 제사장직의 언약이 되리라, 그가 그의 하나님을 위하여 질투하고 이스라엘의 아들들을 위하여 속죄하였기 때문에.'\"",
     "words": [
       {
         "g": "וְהָיְתָה"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:14",
-    "trans": "",
+    "trans": "그리고 미디안 여자와 함께 치임을 당한 이스라엘 사람, 치임을 당한 자의 이름은 시므온 사람의 조상의 집의 족장, 살루의 아들 시므리였다",
     "words": [
       {
         "g": "וְשֵׁם"
@@ -551,7 +551,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:15",
-    "trans": "",
+    "trans": "그리고 치임을 당한 미디안 여자의 이름은 수르의 딸 고스비였다. 그는 미디안에서 조상의 집의 백성들(움모트)의 머리였다",
     "words": [
       {
         "g": "וְשֵׁם"
@@ -591,7 +591,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:16",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -610,7 +610,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:17",
-    "trans": "",
+    "trans": "\"미디안 사람들을 괴롭히라(차로르). 그리고 너희는 그들을 치라.",
     "words": [
       {
         "g": "צָרוֹר"
@@ -629,7 +629,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:18",
-    "trans": "",
+    "trans": "그들이 그들의 속임수들로 너희를 괴롭히는 자들이기 때문이다. 그들이 브올의 일과 그들의 누이인 미디안 족장의 딸 고스비, 브올의 일로 인한 재앙의 날에 치임을 당한 여자의 일로 너희를 속였기 때문이다.\"",
     "words": [
       {
         "g": "כִּי"
@@ -684,7 +684,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers25'] = [
   },
   {
     "ref": "민수기 25:19",
-    "trans": "",
+    "trans": "그리고 재앙 후에 일어났다",
     "words": [
       {
         "g": "וַיְהִי"

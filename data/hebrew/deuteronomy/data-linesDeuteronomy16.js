@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   {
     "ref": "신명기 16:1",
-    "trans": "",
+    "trans": "아빕(이삭) 달을 지켜 여호와 너의 하나님께 유월절을 행하라. 아빕 달에 여호와 너의 하나님께서 밤에 너를 이집트에서 이끌어 내셨기 때문이다",
     "words": [
       {
         "g": "שָׁמוֹר"
@@ -55,7 +55,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:2",
-    "trans": "",
+    "trans": "그리고 너는 여호와께서 그의 이름을 거기에 거하게 하시려고 택하실 곳에서, 양 떼와 소 떼로 여호와 너의 하나님께 유월절을 제사하라",
     "words": [
       {
         "g": "וְזָבַחְתָּ"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:3",
-    "trans": "",
+    "trans": "너는 그것과 함께 누룩 든 것을 먹지 말라. 칠 일 동안 너는 그것과 함께 무교병들, 괴로움의 빵(레헴 오니)을 먹으라. 네가 서둘러(베히파존) 이집트 땅에서 나왔기 때문이다, 네가 이집트 땅에서 나온 날을 너의 생명의 모든 날들 동안 기억하도록",
     "words": [
       {
         "g": "לֹא־תֹאכַל"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:4",
-    "trans": "",
+    "trans": "그리고 너의 모든 경계 안에서 칠 일 동안 누룩이 너에게 보이지 말라. 그리고 네가 첫째 날 저녁에 제사하는 고기에서 아무것도 아침까지 밤을 지내지 말라",
     "words": [
       {
         "g": "וְלֹא־יֵרָאֶה"
@@ -223,7 +223,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:5",
-    "trans": "",
+    "trans": "너는 여호와 너의 하나님께서 너에게 주시는 너의 성문들 중 하나에서 유월절을 제사할 수 없다",
     "words": [
       {
         "g": "לֹא"
@@ -260,7 +260,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:6",
-    "trans": "",
+    "trans": "오직 여호와 너의 하나님께서 그의 이름을 거하게 하시려고 택하실 곳에서, 거기서 너는 저녁에, 해가 질 때에, 네가 이집트에서 나온 정한 때에 유월절을 제사하라",
     "words": [
       {
         "g": "כִּי"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:7",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님께서 택하실 곳에서 (그것을) 삶아 먹고, 아침에 너는 돌이켜 너의 장막들로 가라",
     "words": [
       {
         "g": "וּבִשַּׁלְתָּ"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:8",
-    "trans": "",
+    "trans": "엿새 동안 너는 무교병들을 먹으라. 그리고 일곱째 날에는 여호와 너의 하나님께 성회(아체레트)가 있으리라. 너는 일을 하지 말라",
     "words": [
       {
         "g": "שֵׁשֶׁת"
@@ -401,7 +401,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:9",
-    "trans": "",
+    "trans": "일곱 주(샤부오트)를 너는 너를 위하여 세라. 낫을 곡식에 대기 시작할 때부터 너는 일곱 주를 세기 시작하라",
     "words": [
       {
         "g": "שִׁבְעָה"
@@ -438,7 +438,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:10",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님께 칠칠절(하그 샤부오트)을 행하라. 여호와 너의 하나님께서 너를 축복하신 대로 네가 줄 너의 손의 자원하는 예물의 분량(미사트)대로 (드리라)",
     "words": [
       {
         "g": "וְעָשִׂיתָ"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:11",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님 앞에서, 여호와 너의 하나님께서 그의 이름을 거기에 거하게 하시려고 택하실 곳에서 기뻐하라, 너와 너의 아들과 너의 딸과 너의 남종과 너의 여종과 너의 성문들 안에 있는 레위인과 너의 가운데 있는 나그네와 고아와 과부가",
     "words": [
       {
         "g": "וְשָׂמַחְתָּ"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:12",
-    "trans": "",
+    "trans": "그리고 너는 네가 이집트에서 종이었음을 기억하라. 그리고 너는 이 규례들을 지켜 행하라",
     "words": [
       {
         "g": "וְזָכַרְתָּ"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:13",
-    "trans": "",
+    "trans": "초막절(하그 핫수코트)을 너는 너를 위하여 칠 일 동안 행하라, 네가 너의 타작마당과 너의 포도주 틀에서 거두어들일 때에",
     "words": [
       {
         "g": "חַג"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:14",
-    "trans": "",
+    "trans": "그리고 너는 너의 절기에 기뻐하라, 너와 너의 아들과 너의 딸과 너의 남종과 너의 여종과 너의 성문들 안에 있는 레위인과 나그네와 고아와 과부가",
     "words": [
       {
         "g": "וְשָׂמַחְתָּ"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:15",
-    "trans": "",
+    "trans": "칠 일 동안 너는 여호와께서 택하실 곳에서 여호와 너의 하나님께 절기를 지키라. 여호와 너의 하나님께서 너의 모든 소산과 너의 손의 모든 일에 너를 축복하실 것이기 때문이다. 그리고 너는 오직 기뻐하는 자가 되리라",
     "words": [
       {
         "g": "שִׁבְעַת"
@@ -747,7 +747,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:16",
-    "trans": "",
+    "trans": "해에 세 번 너의 모든 남자가 여호와 너의 하나님 앞에, 그가 택하실 곳에 보이리라(나타나리라), 무교병들의 절기와 칠칠절과 초막절에. 그리고 그는 여호와 앞에 빈손으로 보이지 말라",
     "words": [
       {
         "g": "שָׁלוֹשׁ"
@@ -820,7 +820,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:17",
-    "trans": "",
+    "trans": "각 사람이 그의 손의 선물대로, 여호와 너의 하나님께서 너에게 주신 축복대로 (드리라)",
     "words": [
       {
         "g": "אִישׁ"
@@ -851,7 +851,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:18",
-    "trans": "",
+    "trans": "재판관들(쇼프팀)과 관리들을 너는 너를 위하여 여호와 너의 하나님께서 너에게 주시는 너의 모든 성문들 안에 너의 지파들대로 세우라. 그리고 그들은 백성을 의의 재판으로 재판하라",
     "words": [
       {
         "g": "שֹׁפְטִים"
@@ -897,7 +897,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:19",
-    "trans": "",
+    "trans": "너는 재판을 굽게 하지 말라. 너는 얼굴을 알아보지 말라. 그리고 너는 뇌물을 취하지 말라. 뇌물은 지혜로운 자들의 눈들을 멀게 하고 의로운 자들의 말들을 굽게 하기 때문이다",
     "words": [
       {
         "g": "לֹא־תַטֶּה"
@@ -949,7 +949,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:20",
-    "trans": "",
+    "trans": "의를, 의를 너는 따르라, 네가 살고 여호와 너의 하나님께서 너에게 주시는 땅을 차지하도록",
     "words": [
       {
         "g": "צֶדֶק"
@@ -989,7 +989,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:21",
-    "trans": "",
+    "trans": "너는 네가 너를 위하여 만들 여호와 너의 하나님의 제단 곁에 아세라, 어떤 나무도 너를 위하여 심지 말라",
     "words": [
       {
         "g": "לֹא־תִטַּע"
@@ -1026,7 +1026,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy16'] = [
   },
   {
     "ref": "신명기 16:22",
-    "trans": "",
+    "trans": "그리고 너는 여호와 너의 하나님께서 미워하시는 기둥을 너를 위하여 세우지 말라",
     "words": [
       {
         "g": "וְלֹא־תָקִים"

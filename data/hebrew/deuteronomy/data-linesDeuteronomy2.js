@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   {
     "ref": "신명기 2:1",
-    "trans": "",
+    "trans": "그리고 우리가 돌이켜 여호와께서 나에게 말씀하신 대로 갈대 바다 길로 광야로 떠났다. 그리고 우리가 세일 산을 여러 날 돌았다",
     "words": [
       {
         "g": "וַנֵּפֶן"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:2",
-    "trans": "",
+    "trans": "그리고 여호와께서 나에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:3",
-    "trans": "",
+    "trans": "'너희가 이 산을 돈 것이 너희에게 많다. 북쪽으로 돌이키라.",
     "words": [
       {
         "g": "רַב־לָכֶם"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:4",
-    "trans": "",
+    "trans": "그리고 백성에게 명령하여 말하라. \"너희는 세일에 거주하는 너희의 형제들, 에서의 아들들의 경계를 지나간다. 그리고 그들이 너희를 두려워하리라. 그리고 너희는 매우 조심하라.",
     "words": [
       {
         "g": "וְאֶת־הָעָם"
@@ -145,7 +145,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:5",
-    "trans": "",
+    "trans": "너희는 그들과 다투지(티트가루) 말라. 내가 그들의 땅에서 발바닥이 밟을 곳까지도 너희에게 주지 않을 것이기 때문이다. 내가 세일 산을 에서에게 소유로 주었기 때문이다.",
     "words": [
       {
         "g": "אַל־תִּתְגָּרוּ"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:6",
-    "trans": "",
+    "trans": "먹을 것을 너희는 은으로 그들에게서 사서 먹으라. 그리고 물도 너희는 은으로 그들에게서 사서(티크루) 마시라.",
     "words": [
       {
         "g": "אֹכֶל"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:7",
-    "trans": "",
+    "trans": "여호와 너의 하나님께서 너의 손의 모든 일에 너를 축복하셨기 때문이다. 그가 이 큰 광야에서 너의 걸음을 아셨다. 이 사십 년 동안 여호와 너의 하나님께서 너와 함께 계셨다. 너는 아무것도 부족하지 않았다.\"'",
     "words": [
       {
         "g": "כִּי"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:8",
-    "trans": "",
+    "trans": "그리고 우리가 세일에 거주하는 우리의 형제들, 에서의 아들들에게서, 엘랏과 에시온 게벨에서 (오는) 아라바 길에서 지나갔다. 그리고 우리가 돌이켜 모압 광야 길로 지나갔다",
     "words": [
       {
         "g": "וַנַּעֲבֹר"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:9",
-    "trans": "",
+    "trans": "그리고 여호와께서 나에게 말씀하셨다. '모압을 괴롭히지 말고 그들과 전쟁으로 다투지 말라. 내가 그의 땅에서 너에게 소유를 주지 않을 것이기 때문이다. 내가 아르를 롯의 아들들에게 소유로 주었기 때문이다.'",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:10",
-    "trans": "",
+    "trans": "엠 사람들이 전에 그 안에 거주하였다. 크고 많고 키가 큰 백성이니, 아낙 사람들 같았다",
     "words": [
       {
         "g": "הָאֵמִים"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:11",
-    "trans": "",
+    "trans": "르바임으로 그들도 아낙 사람들처럼 여겨진다. 그리고 모압 사람들은 그들을 엠 사람들이라 부른다",
     "words": [
       {
         "g": "רְפָאִים"
@@ -482,7 +482,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:12",
-    "trans": "",
+    "trans": "그리고 세일에는 호리 사람들이 전에 거주하였다. 그리고 에서의 아들들이 그들을 쫓아내고 그들을 그들 앞에서 멸하고 그들 대신에 거주하였다, 이스라엘이 여호와께서 그들에게 주신 그의 소유의 땅에 행한 대로",
     "words": [
       {
         "g": "וּבְשֵׂעִיר"
@@ -546,7 +546,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:13",
-    "trans": "",
+    "trans": "'이제 일어나서 세렛 골짜기를 건너라.' 그리고 우리가 세렛 골짜기를 건넜다",
     "words": [
       {
         "g": "עַתָּה"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:14",
-    "trans": "",
+    "trans": "그리고 우리가 가데스 바네아에서 걸어 나와 세렛 골짜기를 건너기까지의 날들은 삼십팔 년이었다, 싸움의 사람들의 온 세대가 진영 가운데서 다하기까지, 여호와께서 그들에게 맹세하신 대로",
     "words": [
       {
         "g": "וְהַיָּמִים"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:15",
-    "trans": "",
+    "trans": "그리고 또한 여호와의 손이 그들을 진영 가운데서 어지럽게 하여(르훔맘) 다하기까지 그들에게 있었다",
     "words": [
       {
         "g": "וְגַם"
@@ -684,7 +684,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:16",
-    "trans": "",
+    "trans": "그리고 모든 싸움의 사람들이 백성 가운데서 죽어 다하였을 때에 일어났다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -712,7 +712,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:17",
-    "trans": "",
+    "trans": "그리고 여호와께서 나에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -731,7 +731,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:18",
-    "trans": "",
+    "trans": "'너는 오늘 모압의 경계, 아르를 지나간다.",
     "words": [
       {
         "g": "אַתָּה"
@@ -756,7 +756,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:19",
-    "trans": "",
+    "trans": "그리고 너는 암몬의 아들들 맞은편에 가까이 이르리라. 그들을 괴롭히지 말고 그들과 다투지 말라. 내가 암몬의 아들들의 땅에서 너에게 소유를 주지 않을 것이기 때문이다. 내가 그것을 롯의 아들들에게 소유로 주었기 때문이다.'",
     "words": [
       {
         "g": "וְקָרַבְתָּ"
@@ -814,7 +814,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:20",
-    "trans": "",
+    "trans": "르바임의 땅으로 그것도 여겨진다. 르바임이 전에 그 안에 거주하였다. 그리고 암몬 사람들은 그들을 삼숨밈이라 부른다",
     "words": [
       {
         "g": "אֶרֶץ־רְפָאִים"
@@ -851,7 +851,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:21",
-    "trans": "",
+    "trans": "크고 많고 키가 큰 백성이니, 아낙 사람들 같았다. 그리고 여호와께서 그들을 그들(암몬) 앞에서 멸하셨다. 그리고 그들이 그들을 쫓아내고 그들 대신에 거주하였다",
     "words": [
       {
         "g": "עַם"
@@ -891,7 +891,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:22",
-    "trans": "",
+    "trans": "그가 세일에 거주하는 에서의 아들들에게 행하신 대로, 그가 그들 앞에서 호리 사람을 멸하셨다. 그리고 그들이 그들을 쫓아내고 그들 대신에 오늘까지 거주하였다",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -946,7 +946,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:23",
-    "trans": "",
+    "trans": "그리고 가사까지 마을들(하체림)에 거주하던 아위 사람들은, 갑돌에서 나온 갑돌 사람들이 그들을 멸하고 그들 대신에 거주하였다",
     "words": [
       {
         "g": "וְהָעַוִּים"
@@ -983,7 +983,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:24",
-    "trans": "",
+    "trans": "'일어나 떠나 아르논 골짜기를 건너라. 보라, 내가 너의 손에 헤스본 왕 아모리 사람 시혼과 그의 땅을 주었다. 차지하기 시작하라. 그리고 그와 전쟁으로 다투라.",
     "words": [
       {
         "g": "קוּמוּ"
@@ -1041,7 +1041,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:25",
-    "trans": "",
+    "trans": "이날에 내가 온 하늘 아래 있는 민족들의 얼굴 위에 너에 대한 공포와 너에 대한 두려움을 두기 시작하리라. 그들이 너의 소문을 듣고 떨며 너 때문에 몸부림치리라(힐루).'",
     "words": [
       {
         "g": "הַיּוֹם"
@@ -1096,7 +1096,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:26",
-    "trans": "",
+    "trans": "그리고 내가 그데못 광야에서 헤스본 왕 시혼에게 평화의 말들로 사자들을 보내어 말하였다",
     "words": [
       {
         "g": "וָאֶשְׁלַח"
@@ -1133,7 +1133,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:27",
-    "trans": "",
+    "trans": "'내가 당신의 땅을 지나가게 하라. 길로, 길로 내가 가겠다. 오른쪽으로나 왼쪽으로 치우치지 않겠다.",
     "words": [
       {
         "g": "אֶעְבְּרָה"
@@ -1167,7 +1167,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:28",
-    "trans": "",
+    "trans": "먹을 것을 은으로 당신이 나에게 팔아 내가 먹고, 물을 은으로 당신이 나에게 주어 내가 마시겠다. 오직 나의 발로 지나가게 하라,",
     "words": [
       {
         "g": "אֹכֶל"
@@ -1207,7 +1207,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:29",
-    "trans": "",
+    "trans": "세일에 거주하는 에서의 아들들과 아르에 거주하는 모압 사람들이 나에게 행한 대로, 내가 요단을 건너 여호와 우리 하나님께서 우리에게 주시는 땅으로 가기까지.'",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -1265,7 +1265,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:30",
-    "trans": "",
+    "trans": "그러나 헤스본 왕 시혼은 우리를 그를 통과하여 지나가게 하기를 원하지 않았다. 여호와 너의 하나님께서 그의 영을 완고하게 하시고 그의 마음을 강하게 하셨기 때문이다, 그를 오늘처럼 너의 손에 주시려고",
     "words": [
       {
         "g": "וְלֹא"
@@ -1326,7 +1326,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:31",
-    "trans": "",
+    "trans": "그리고 여호와께서 나에게 말씀하셨다. '보라, 내가 시혼과 그의 땅을 너의 앞에 주기 시작하였다. 차지하기 시작하라, 그의 땅을 차지하도록.'",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -1372,7 +1372,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:32",
-    "trans": "",
+    "trans": "그리고 시혼이 그와 그의 모든 백성이 야하스로 싸우러 우리를 맞으러 나왔다",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -1400,7 +1400,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:33",
-    "trans": "",
+    "trans": "그리고 여호와 우리 하나님께서 그를 우리 앞에 주셨다. 그리고 우리가 그와 그의 아들들과 그의 모든 백성을 쳤다",
     "words": [
       {
         "g": "וַיִּתְּנֵהוּ"
@@ -1431,7 +1431,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:34",
-    "trans": "",
+    "trans": "그리고 우리가 그때에 그의 모든 성읍들을 점령하고, 모든 성읍을, 남자들과 여자들과 어린아이들을 바쳤다(헤렘으로 멸하였다). 우리가 생존자를 남기지 않았다",
     "words": [
       {
         "g": "וַנִּלְכֹּד"
@@ -1474,7 +1474,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:35",
-    "trans": "",
+    "trans": "오직 짐승과 우리가 점령한 성읍들의 노략물을 우리가 우리를 위하여 약탈하였다",
     "words": [
       {
         "g": "רַק"
@@ -1505,7 +1505,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:36",
-    "trans": "",
+    "trans": "아르논 골짜기 가장자리에 있는 아로엘과 골짜기에 있는 성읍에서부터 길르앗까지, 우리에게서 높아서 (점령하지 못한) 성읍이 없었다. 그 모든 것을 여호와 우리 하나님께서 우리 앞에 주셨다",
     "words": [
       {
         "g": "מֵעֲרֹעֵר"
@@ -1569,7 +1569,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy2'] = [
   },
   {
     "ref": "신명기 2:37",
-    "trans": "",
+    "trans": "오직 암몬의 아들들의 땅에는 네가 가까이 가지 않았다, 얍복 골짜기의 모든 곁과 산지의 성읍들과 여호와 우리 하나님께서 명령하신 모든 것에",
     "words": [
       {
         "g": "רַק"

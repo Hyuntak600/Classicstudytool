@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   {
     "ref": "출애굽기 37:1",
-    "trans": "",
+    "trans": "그리고 브살렐이 싯딤 나무의 궤를 만들었다. 두 규빗 반이 그것의 길이, 한 규빗 반이 그것의 너비, 한 규빗 반이 그것의 높이였다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -52,7 +52,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:2",
-    "trans": "",
+    "trans": "그리고 그가 그것을 안과 밖으로 순금으로 입히고, 그것을 위하여 둘레에 금 테두리를 만들었다",
     "words": [
       {
         "g": "וַיְצַפֵּהוּ"
@@ -89,7 +89,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:3",
-    "trans": "",
+    "trans": "그리고 그가 그것을 위하여 금 고리 넷을 그것의 네 발 위에 부어 만들었다. 고리 둘은 그것의 한 옆구리에, 고리 둘은 그것의 둘째 옆구리에",
     "words": [
       {
         "g": "וַיִּצֹק"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:4",
-    "trans": "",
+    "trans": "그리고 그가 싯딤 나무의 채들을 만들어 그것들을 금으로 입혔다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:5",
-    "trans": "",
+    "trans": "그리고 그가 채들을 궤의 옆구리들에 있는 고리들에 꿰어 궤를 메게 하였다",
     "words": [
       {
         "g": "וַיָּבֵא"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:6",
-    "trans": "",
+    "trans": "그리고 그가 순금의 속죄소를 만들었다. 두 규빗 반이 그것의 길이, 한 규빗 반이 그것의 너비였다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:7",
-    "trans": "",
+    "trans": "그리고 그가 금의 그룹 둘을 만들었다. 두들겨 만든 것으로 그가 그것들을 속죄소의 두 끝에서 만들었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -277,7 +277,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:8",
-    "trans": "",
+    "trans": "한 그룹은 이쪽 끝에서, 한 그룹은 저쪽 끝에서. 속죄소에서(한 덩이로) 그가 그룹들을 그것의 두 끝에서 만들었다",
     "words": [
       {
         "g": "כְּרוּב־אֶחָד"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:9",
-    "trans": "",
+    "trans": "그리고 그룹들이 날개들을 위로 펴서 그들의 날개들로 속죄소 위를 덮었고, 그들의 얼굴들은 각자 그의 형제를 향하였다. 속죄소를 향하여 그룹들의 얼굴들이 있었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:10",
-    "trans": "",
+    "trans": "그리고 그가 싯딤 나무의 상을 만들었다. 두 규빗이 그것의 길이, 한 규빗이 그것의 너비, 한 규빗 반이 그것의 높이였다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:11",
-    "trans": "",
+    "trans": "그리고 그가 그것을 순금으로 입히고 그것을 위하여 둘레에 금 테두리를 만들었다",
     "words": [
       {
         "g": "וַיְצַף"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:12",
-    "trans": "",
+    "trans": "그리고 그가 그것을 위하여 둘레에 손바닥 너비의 턱을 만들고, 그것의 턱 둘레에 금 테두리를 만들었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -477,7 +477,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:13",
-    "trans": "",
+    "trans": "그리고 그가 그것을 위하여 금 고리 넷을 부어 만들어 그 고리들을 그것의 네 발에 있는 네 모퉁이에 두었다",
     "words": [
       {
         "g": "וַיִּצֹק"
@@ -523,7 +523,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:14",
-    "trans": "",
+    "trans": "턱 맞은편에 고리들이 있어 상을 메는 채들을 위한 집들이 되었다",
     "words": [
       {
         "g": "לְעֻמַּת"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:15",
-    "trans": "",
+    "trans": "그리고 그가 싯딤 나무로 채들을 만들어 그것들을 금으로 입혀 상을 메게 하였다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -588,7 +588,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:16",
-    "trans": "",
+    "trans": "그리고 그가 상 위에 있는 기구들, 그것의 대접들과 그것의 숟가락들과 그것의 잔들과 그것으로 부어 드릴 병들을 순금으로 만들었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -637,7 +637,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:17",
-    "trans": "",
+    "trans": "그리고 그가 순금의 등잔대를 만들었다. 두들겨 만든 것으로 그가 등잔대를 만들었다. 그것의 밑동과 그것의 줄기, 그것의 잔들, 그것의 꽃받침들과 그것의 꽃들이 그것에서 나왔다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:18",
-    "trans": "",
+    "trans": "그리고 여섯 가지가 그것의 옆들에서 나왔으니, 등잔대의 가지 셋이 그것의 한 옆에서, 등잔대의 가지 셋이 그것의 둘째 옆에서 나왔다",
     "words": [
       {
         "g": "וְשִׁשָּׁה"
@@ -735,7 +735,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:19",
-    "trans": "",
+    "trans": "아몬드 꽃 모양의 잔 셋이 한 가지에, 꽃받침과 꽃이 있고, 아몬드 꽃 모양의 잔 셋이 한 가지에, 꽃받침과 꽃이 있었다. 등잔대에서 나오는 여섯 가지에 그렇게 하였다",
     "words": [
       {
         "g": "שְׁלֹשָׁה"
@@ -799,7 +799,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:20",
-    "trans": "",
+    "trans": "그리고 등잔대(줄기)에는 아몬드 꽃 모양의 잔 넷이, 그것의 꽃받침들과 그것의 꽃들이 있었다",
     "words": [
       {
         "g": "וּבַמְּנֹרָה"
@@ -824,7 +824,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:21",
-    "trans": "",
+    "trans": "그리고 꽃받침 하나가 그것에서 나온 두 가지 아래에, 꽃받침 하나가 그것에서 나온 두 가지 아래에, 꽃받침 하나가 그것에서 나온 두 가지 아래에 있었다, 그것에서 나오는 여섯 가지를 위하여",
     "words": [
       {
         "g": "וְכַפְתֹּר"
@@ -885,7 +885,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:22",
-    "trans": "",
+    "trans": "그것들의 꽃받침들과 그것들의 가지들이 그것에서 나왔으니, 그 전체가 순금의 두들겨 만든 한 덩이였다",
     "words": [
       {
         "g": "כַּפְתֹּרֵיהֶם"
@@ -919,7 +919,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:23",
-    "trans": "",
+    "trans": "그리고 그가 그것의 등잔들 일곱과 그것의 불집게들과 그것의 불똥 그릇들을 순금으로 만들었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -947,7 +947,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:24",
-    "trans": "",
+    "trans": "순금 한 달란트로 그가 그것과 그것의 모든 기구들을 만들었다",
     "words": [
       {
         "g": "כִּכָּר"
@@ -975,7 +975,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:25",
-    "trans": "",
+    "trans": "그리고 그가 싯딤 나무로 향의 제단을 만들었다. 한 규빗이 그것의 길이, 한 규빗이 그것의 너비로 네모나고, 두 규빗이 그것의 높이였다. 그것에서 그것의 뿔들이 나왔다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -1027,7 +1027,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:26",
-    "trans": "",
+    "trans": "그리고 그가 그것을 순금으로 입혔다, 그것의 지붕과 그것의 벽들 둘레와 그것의 뿔들을. 그리고 그가 그것을 위하여 둘레에 금 테두리를 만들었다",
     "words": [
       {
         "g": "וַיְצַף"
@@ -1073,7 +1073,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:27",
-    "trans": "",
+    "trans": "그리고 금 고리 둘을 그가 그것을 위하여 그것의 테두리 아래에, 그것의 두 옆구리 위에, 그것의 두 옆 위에 만들어 그것을 메는 채들을 위한 집들로 삼았다",
     "words": [
       {
         "g": "וּשְׁתֵּי"
@@ -1131,7 +1131,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:28",
-    "trans": "",
+    "trans": "그리고 그가 싯딤 나무로 채들을 만들어 그것들을 금으로 입혔다",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -1159,7 +1159,7 @@ window.__RAW_CHAPTER_DATA['data-linesExodus37'] = [
   },
   {
     "ref": "출애굽기 37:29",
-    "trans": "",
+    "trans": "그리고 그가 거룩한 기름 부음의 기름과 향료들의 순수한 향을 향 만드는 자의 작품으로 만들었다",
     "words": [
       {
         "g": "וַיַּעַשׂ"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   {
     "ref": "민수기 34:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:2",
-    "trans": "",
+    "trans": "\"이스라엘의 아들들에게 명령하고 그들에게 말하라. '너희가 가나안 땅으로 들어갈 때에, 이것이 너희에게 유업으로 떨어질 땅, 그것의 경계들대로 가나안 땅이다.",
     "words": [
       {
         "g": "צַו"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:3",
-    "trans": "",
+    "trans": "그리고 너희에게 남쪽 끝(프아트 네게브)은 에돔 곁 신 광야에서부터 있으리라. 그리고 너희에게 남쪽 경계는 동쪽으로 소금 바다(얌 하멜라흐)의 끝에서부터 있으리라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -129,7 +129,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:4",
-    "trans": "",
+    "trans": "그리고 경계가 너희에게 남쪽에서 아그랍빔 비탈로 돌아 신으로 지나가고, 그것의 끝(나가는 곳)은 가데스 바네아 남쪽에 있으리라. 그리고 그것이 하살 아달로 나가서 아스몬으로 지나가리라.",
     "words": [
       {
         "g": "וְנָסַב"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:5",
-    "trans": "",
+    "trans": "그리고 경계가 아스몬에서 이집트 시내(나할 미츠라임)로 돌고, 그것의 끝은 바다가 되리라.",
     "words": [
       {
         "g": "וְנָסַב"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:6",
-    "trans": "",
+    "trans": "그리고 서쪽 경계는, 큰 바다와 (그) 경계가 너희에게 있으리라. 이것이 너희에게 서쪽 경계가 되리라.",
     "words": [
       {
         "g": "וּגְבוּל"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:7",
-    "trans": "",
+    "trans": "그리고 이것이 너희에게 북쪽 경계가 되리라. 큰 바다에서부터 너희는 호르 산까지 (선을) 그으라.",
     "words": [
       {
         "g": "וְזֶה־יִהְיֶה"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:8",
-    "trans": "",
+    "trans": "호르 산에서부터 너희는 하맛 어귀까지 그으라. 그리고 경계의 끝은 스닷으로 가리라.",
     "words": [
       {
         "g": "מֵהֹר"
@@ -329,7 +329,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:9",
-    "trans": "",
+    "trans": "그리고 경계가 시브론으로 나가고, 그것의 끝은 하살 에난이 되리라. 이것이 너희에게 북쪽 경계가 되리라.",
     "words": [
       {
         "g": "וְיָצָא"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:10",
-    "trans": "",
+    "trans": "그리고 너희는 동쪽 경계를 위하여 하살 에난에서부터 스밤까지 그으라.",
     "words": [
       {
         "g": "וְהִתְאַוִּיתֶם"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:11",
-    "trans": "",
+    "trans": "그리고 경계가 스밤에서 아인 동쪽의 리블라로 내려가고, 경계가 내려가서 동쪽으로 긴네렛 바다의 어깨(비탈)에 닿으리라.",
     "words": [
       {
         "g": "וְיָרַד"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:12",
-    "trans": "",
+    "trans": "그리고 경계가 요단으로 내려가고, 그것의 끝은 소금 바다가 되리라. 이것이 너희에게 그것의 경계들대로 둘레의 땅이 되리라.'\"",
     "words": [
       {
         "g": "וְיָרַד"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:13",
-    "trans": "",
+    "trans": "그리고 모세가 이스라엘의 아들들에게 명령하여 말하였다. \"이것이 여호와께서 아홉 지파와 반 지파에게 주라고 명령하신, 너희가 제비로 유업으로 받을 땅이다.",
     "words": [
       {
         "g": "וַיְצַו"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:14",
-    "trans": "",
+    "trans": "르우벤 자손의 아들들의 지파가 그들 조상의 집대로, 그리고 갓 자손의 아들들의 지파가 그들 조상의 집대로 취하였고, 므낫세 지파의 절반이 그들의 유업을 취하였기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -605,7 +605,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:15",
-    "trans": "",
+    "trans": "두 지파와 반 지파는 여리고 (맞은편) 요단 건너편, 동쪽 해 돋는 쪽에서 그들의 유업을 취하였다.\"",
     "words": [
       {
         "g": "שְׁנֵי"
@@ -645,7 +645,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:16",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:17",
-    "trans": "",
+    "trans": "\"이것들이 너희에게 그 땅을 유업으로 나눠 줄 사람들의 이름들이다. 제사장 엘르아살과 눈의 아들 여호수아이다.",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -701,7 +701,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:18",
-    "trans": "",
+    "trans": "그리고 지파마다 족장 하나, 족장 하나를 너희는 그 땅을 유업으로 나누려고 취하라.",
     "words": [
       {
         "g": "וְנָשִׂיא"
@@ -732,7 +732,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:19",
-    "trans": "",
+    "trans": "그리고 이것들이 그 사람들의 이름들이다. 유다 지파에서는 여분네의 아들 갈렙,",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -760,7 +760,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:20",
-    "trans": "",
+    "trans": "그리고 시므온의 아들들의 지파에서는 암미훗의 아들 스므엘,",
     "words": [
       {
         "g": "וּלְמַטֵּה"
@@ -782,7 +782,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:21",
-    "trans": "",
+    "trans": "베냐민 지파에서는 기슬론의 아들 엘리닷,",
     "words": [
       {
         "g": "לְמַטֵּה"
@@ -801,7 +801,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:22",
-    "trans": "",
+    "trans": "그리고 단의 아들들의 지파에서는 족장 요글리의 아들 북기,",
     "words": [
       {
         "g": "וּלְמַטֵּה"
@@ -823,7 +823,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:23",
-    "trans": "",
+    "trans": "요셉의 아들들에게, 므낫세의 아들들의 지파에서는 족장 에봇의 아들 한니엘,",
     "words": [
       {
         "g": "לִבְנֵי"
@@ -851,7 +851,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:24",
-    "trans": "",
+    "trans": "그리고 에브라임의 아들들의 지파에서는 족장 십단의 아들 그므엘,",
     "words": [
       {
         "g": "וּלְמַטֵּה"
@@ -873,7 +873,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:25",
-    "trans": "",
+    "trans": "그리고 스불론의 아들들의 지파에서는 족장 바르낙의 아들 엘리사반,",
     "words": [
       {
         "g": "וּלְמַטֵּה"
@@ -895,7 +895,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:26",
-    "trans": "",
+    "trans": "그리고 잇사갈의 아들들의 지파에서는 족장 앗산의 아들 발디엘,",
     "words": [
       {
         "g": "וּלְמַטֵּה"
@@ -917,7 +917,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:27",
-    "trans": "",
+    "trans": "그리고 아셀의 아들들의 지파에서는 족장 슬로미의 아들 아히훗,",
     "words": [
       {
         "g": "וּלְמַטֵּה"
@@ -939,7 +939,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:28",
-    "trans": "",
+    "trans": "그리고 납달리의 아들들의 지파에서는 족장 암미훗의 아들 브다헬이다.\"",
     "words": [
       {
         "g": "וּלְמַטֵּה"
@@ -961,7 +961,7 @@ window.__RAW_CHAPTER_DATA['data-linesNumbers34'] = [
   },
   {
     "ref": "민수기 34:29",
-    "trans": "",
+    "trans": "이들이 여호와께서 가나안 땅에서 이스라엘의 아들들에게 유업을 나눠 주라고 명령하신 자들이다",
     "words": [
       {
         "g": "אֵלֶּה"

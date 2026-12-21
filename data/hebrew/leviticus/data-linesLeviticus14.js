@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   {
     "ref": "레위기 14:1",
-    "trans": "",
+    "trans": "그리고 여호와가 모세에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:2",
-    "trans": "",
+    "trans": "\"이것이 악성 피부병 환자가 그의 정결의 날에 (받을) 가르침이 되리라. 그는 제사장에게 데려가지리라.",
     "words": [
       {
         "g": "זֹאת"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:3",
-    "trans": "",
+    "trans": "그리고 제사장이 진영 밖으로 나가라. 그리고 제사장이 보아, 보라, 악성 피부병의 환부가 그 환자에게서 나았으면,",
     "words": [
       {
         "g": "וְיָצָא"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:4",
-    "trans": "",
+    "trans": "제사장이 명령하여 정결하게 되는 자를 위하여 살아 있는 정결한 새 두 마리와 백향목과 주홍(벌레의 붉은) 실과 우슬초를 취하게 하라.",
     "words": [
       {
         "g": "וְצִוָּה"
@@ -133,7 +133,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:5",
-    "trans": "",
+    "trans": "그리고 제사장이 명령하여 새 한 마리를 질그릇 안에서 살아 있는(흐르는) 물 위에서 잡게 하라.",
     "words": [
       {
         "g": "וְצִוָּה"
@@ -164,7 +164,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:6",
-    "trans": "",
+    "trans": "살아 있는 새는, 그가 그것과 백향목과 주홍 실과 우슬초를 취하여, 그것들과 살아 있는 새를 살아 있는 물 위에서 잡힌 새의 피에 담그라.",
     "words": [
       {
         "g": "אֶת־הַצִּפֹּר"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:7",
-    "trans": "",
+    "trans": "그리고 그가 악성 피부병에서 정결하게 되는 자 위에 일곱 번 뿌리고 그를 정결하다 하라. 그리고 그가 살아 있는 새를 들의 얼굴(들판) 위로 놓아 보내라.",
     "words": [
       {
         "g": "וְהִזָּה"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:8",
-    "trans": "",
+    "trans": "그리고 정결하게 되는 자는 그의 옷들을 빨고, 그의 모든 털을 밀고, 물로 씻으라. 그리고 그는 정결하게 되리라. 그리고 그 후에 그는 진영에 들어오되, 칠 일 동안 그의 장막 밖에 머물라.",
     "words": [
       {
         "g": "וְכִבֶּס"
@@ -329,7 +329,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:9",
-    "trans": "",
+    "trans": "그리고 일곱째 날에 그는 그의 모든 털, 그의 머리와 그의 수염과 그의 눈썹들을 밀라. 그의 모든 털을 그는 밀라. 그리고 그는 그의 옷들을 빨고 그의 살을 물로 씻으라. 그리고 그는 정결하게 되리라.",
     "words": [
       {
         "g": "וְהָיָה"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:10",
-    "trans": "",
+    "trans": "그리고 여덟째 날에 그는 흠 없는 어린 숫양 둘과 일 년의 딸(일 년 된) 흠 없는 어린 암양 하나와, 소제로 기름 섞은 고운 가루 십분의 삼(에바)과 기름 한 록을 취하라.",
     "words": [
       {
         "g": "וּבַיּוֹם"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:11",
-    "trans": "",
+    "trans": "그리고 정결하게 하는 제사장이 정결하게 되는 사람과 그것들을 여호와 앞, 만남의 장막 입구에 세우라.",
     "words": [
       {
         "g": "וְהֶעֱמִיד"
@@ -494,7 +494,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:12",
-    "trans": "",
+    "trans": "그리고 제사장이 어린 숫양 하나를 취하여 그것을 속건제로 가까이 드리고, 기름 한 록과 함께 그것들을 여호와 앞에서 흔드는 제물로 흔들라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:13",
-    "trans": "",
+    "trans": "그리고 그가 그 어린 양을 속죄제와 번제를 잡는 곳, 거룩한 곳에서 잡으라. 속건제는 속죄제처럼 제사장의 것이기 때문이다. 그것은 거룩함들의 거룩함이다.",
     "words": [
       {
         "g": "וְשָׁחַט"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:14",
-    "trans": "",
+    "trans": "그리고 제사장이 속건제의 피에서 취하여, 제사장이 정결하게 되는 자의 오른쪽 귓불 위와 그의 오른손 엄지 위와 그의 오른발 엄지 위에 두라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -656,7 +656,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:15",
-    "trans": "",
+    "trans": "그리고 제사장이 기름 한 록에서 취하여 제사장의 왼쪽 손바닥 위에 부으라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -687,7 +687,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:16",
-    "trans": "",
+    "trans": "그리고 제사장이 그의 오른쪽 손가락을 그의 왼쪽 손바닥 위에 있는 기름에 담가, 그의 손가락으로 그 기름에서 일곱 번 여호와 앞에 뿌리라.",
     "words": [
       {
         "g": "וְטָבַל"
@@ -739,7 +739,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:17",
-    "trans": "",
+    "trans": "그리고 그의 손바닥 위에 있는 기름의 나머지에서 제사장이 정결하게 되는 자의 오른쪽 귓불 위와 그의 오른손 엄지 위와 그의 오른발 엄지 위에, 속건제의 피 위에 두라.",
     "words": [
       {
         "g": "וּמִיֶּתֶר"
@@ -803,7 +803,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:18",
-    "trans": "",
+    "trans": "그리고 제사장의 손바닥 위에 있는 기름에서 남은 것은 그가 정결하게 되는 자의 머리 위에 두라. 그리고 제사장이 여호와 앞에서 그를 위하여 속죄하리라.",
     "words": [
       {
         "g": "וְהַנּוֹתָר"
@@ -849,7 +849,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:19",
-    "trans": "",
+    "trans": "그리고 제사장이 속죄제를 행하여 정결하게 되는 자를 위하여 그의 부정에서 (벗어나도록) 속죄하라. 그리고 그 후에 그가 번제를 잡으라.",
     "words": [
       {
         "g": "וְעָשָׂה"
@@ -883,7 +883,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:20",
-    "trans": "",
+    "trans": "그리고 제사장이 번제와 소제를 제단 위에 올리라. 그리고 제사장이 그를 위하여 속죄하리니, 그가 정결하게 되리라.",
     "words": [
       {
         "g": "וְהֶעֱלָה"
@@ -917,7 +917,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:21",
-    "trans": "",
+    "trans": "그리고 만일 그가 가난하여 그의 손이 미치지 못하면, 그는 그를 위하여 속죄할 흔드는 제물로 속건제의 어린 양 하나와, 소제로 기름 섞은 고운 가루 십분의 일과 기름 한 록을 취하라.",
     "words": [
       {
         "g": "וְאִם־דַּל"
@@ -984,7 +984,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:22",
-    "trans": "",
+    "trans": "그리고 그의 손이 미치는 대로 산비둘기 둘이나 집비둘기의 아들들 둘을 (취하라). 그리고 하나는 속죄제가 되고 하나는 번제가 되리라.",
     "words": [
       {
         "g": "וּשְׁתֵּי"
@@ -1033,7 +1033,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:23",
-    "trans": "",
+    "trans": "그리고 그가 그것들을 여덟째 날에 그의 정결을 위하여 제사장에게, 만남의 장막 입구로 여호와 앞에 가져오라.",
     "words": [
       {
         "g": "וְהֵבִיא"
@@ -1070,7 +1070,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:24",
-    "trans": "",
+    "trans": "그리고 제사장이 속건제의 어린 양과 기름 한 록을 취하여, 제사장이 그것들을 여호와 앞에서 흔드는 제물로 흔들라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -1113,7 +1113,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:25",
-    "trans": "",
+    "trans": "그리고 그가 속건제의 어린 양을 잡으라. 그리고 제사장이 속건제의 피에서 취하여 정결하게 되는 자의 오른쪽 귓불 위와 그의 오른손 엄지 위와 그의 오른발 엄지 위에 두라.",
     "words": [
       {
         "g": "וְשָׁחַט"
@@ -1171,7 +1171,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:26",
-    "trans": "",
+    "trans": "그리고 그 기름에서 제사장이 제사장의 왼쪽 손바닥 위에 부으라.",
     "words": [
       {
         "g": "וּמִן־הַשֶּׁמֶן"
@@ -1196,7 +1196,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:27",
-    "trans": "",
+    "trans": "그리고 제사장이 그의 오른쪽 손가락으로 그의 왼쪽 손바닥 위에 있는 기름에서 일곱 번 여호와 앞에 뿌리라.",
     "words": [
       {
         "g": "וְהִזָּה"
@@ -1239,7 +1239,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:28",
-    "trans": "",
+    "trans": "그리고 제사장이 그의 손바닥 위에 있는 기름에서 정결하게 되는 자의 오른쪽 귓불 위와 그의 오른손 엄지 위와 그의 오른발 엄지 위에, 속건제의 피의 자리 위에 두라.",
     "words": [
       {
         "g": "וְנָתַן"
@@ -1300,7 +1300,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:29",
-    "trans": "",
+    "trans": "그리고 제사장의 손바닥 위에 있는 기름에서 남은 것은 그가 정결하게 되는 자의 머리 위에 두어, 여호와 앞에서 그를 위하여 속죄하라.",
     "words": [
       {
         "g": "וְהַנּוֹתָר"
@@ -1343,7 +1343,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:30",
-    "trans": "",
+    "trans": "그리고 그가 산비둘기들 중에서나 집비둘기의 아들들 중에서, 그의 손이 미치는 것에서 하나를 행하라,",
     "words": [
       {
         "g": "וְעָשָׂה"
@@ -1377,7 +1377,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:31",
-    "trans": "",
+    "trans": "그의 손이 미치는 것, 하나는 속죄제로, 하나는 번제로, 소제와 함께. 그리고 제사장이 정결하게 되는 자를 위하여 여호와 앞에서 속죄하리라.",
     "words": [
       {
         "g": "אֵת"
@@ -1426,7 +1426,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:32",
-    "trans": "",
+    "trans": "이것이 악성 피부병의 환부가 그에게 있으나 그의 정결에 (필요한 것에) 그의 손이 미치지 못하는 자에 대한 가르침이다.\"",
     "words": [
       {
         "g": "זֹאת"
@@ -1460,7 +1460,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:33",
-    "trans": "",
+    "trans": "그리고 여호와가 모세와 아론에게 말씀하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְדַבֵּר"
@@ -1482,7 +1482,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:34",
-    "trans": "",
+    "trans": "\"내가 너희에게 소유로 주는 가나안 땅에 너희가 들어갈 때에, 내가 너희 소유의 땅의 집에 악성 피부병(곰팡이)의 환부를 주면,",
     "words": [
       {
         "g": "כִּי"
@@ -1534,7 +1534,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:35",
-    "trans": "",
+    "trans": "그 집이 속한 자가 와서 제사장에게 알려 말하라. '환부 같은 것이 그 집에서 나에게 보였습니다.'",
     "words": [
       {
         "g": "וּבָא"
@@ -1571,7 +1571,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:36",
-    "trans": "",
+    "trans": "그리고 제사장이 명령하여, 제사장이 환부를 보러 들어가기 전에 그들이 그 집을 비우게 하라, 그 집에 있는 모든 것이 부정하게 되지 않도록. 그리고 그 후에 제사장이 그 집을 보러 들어가라.",
     "words": [
       {
         "g": "וְצִוָּה"
@@ -1635,7 +1635,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:37",
-    "trans": "",
+    "trans": "그리고 그가 환부를 보아, 보라, 환부가 그 집의 벽들에 푸르스름하거나 붉으스름한 움푹한 자국들로 있고, 그것들의 모습이 벽보다 낮으면,",
     "words": [
       {
         "g": "וְרָאָה"
@@ -1681,7 +1681,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:38",
-    "trans": "",
+    "trans": "제사장이 그 집에서 그 집의 입구로 나와서 그 집을 칠 일 동안 가두라(닫아 두라).",
     "words": [
       {
         "g": "וְיָצָא"
@@ -1715,7 +1715,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:39",
-    "trans": "",
+    "trans": "그리고 제사장이 일곱째 날에 돌아와서 보아, 보라, 환부가 그 집의 벽들에 퍼졌으면,",
     "words": [
       {
         "g": "וְשָׁב"
@@ -1752,7 +1752,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:40",
-    "trans": "",
+    "trans": "제사장이 명령하여 그들이 환부가 그것들에 있는 돌들을 빼내어, 그것들을 성 밖 부정한 곳에 던지게 하라.",
     "words": [
       {
         "g": "וְצִוָּה"
@@ -1798,7 +1798,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:41",
-    "trans": "",
+    "trans": "그리고 그 집은 그가 안에서 둘레를 긁어내게 하고, 그들이 긁어낸 흙은 성 밖 부정한 곳에 쏟으라.",
     "words": [
       {
         "g": "וְאֶת־הַבַּיִת"
@@ -1841,7 +1841,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:42",
-    "trans": "",
+    "trans": "그리고 그들이 다른 돌들을 취하여 그 돌들 자리에 넣고, 다른 흙을 그가 취하여 그 집을 바르라.",
     "words": [
       {
         "g": "וְלָקְחוּ"
@@ -1881,7 +1881,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:43",
-    "trans": "",
+    "trans": "그리고 만일 그가 돌들을 빼낸 후에, 그리고 그 집을 긁어낸 후에, 그리고 바른 후에 그 환부가 돌아와 그 집에 피어나면,",
     "words": [
       {
         "g": "וְאִם־יָשׁוּב"
@@ -1924,7 +1924,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:44",
-    "trans": "",
+    "trans": "제사장이 들어가서 보아, 보라, 환부가 그 집에 퍼졌으면, 그것은 그 집에 있는 악성의 악성 피부병이다. 그것은 부정하다.",
     "words": [
       {
         "g": "וּבָא"
@@ -1970,7 +1970,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:45",
-    "trans": "",
+    "trans": "그리고 그가 그 집을, 그것의 돌들과 그것의 나무와 그 집의 모든 흙을 헐어서 성 밖 부정한 곳으로 내가라.",
     "words": [
       {
         "g": "וְנָתַץ"
@@ -2013,7 +2013,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:46",
-    "trans": "",
+    "trans": "그리고 그 집이 닫혀 있는 모든 날들 동안 그 집에 들어가는 자는 저녁까지 부정하리라.",
     "words": [
       {
         "g": "וְהַבָּא"
@@ -2041,7 +2041,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:47",
-    "trans": "",
+    "trans": "그리고 그 집에서 눕는 자는 그의 옷들을 빨고, 그 집에서 먹는 자도 그의 옷들을 빨라.",
     "words": [
       {
         "g": "וְהַשֹּׁכֵב"
@@ -2072,7 +2072,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:48",
-    "trans": "",
+    "trans": "그러나 만일 제사장이 들어가고 들어가서 보아, 보라, 그 집을 바른 후에 환부가 그 집에 퍼지지 않았으면, 제사장은 그 집을 정결하다 하라. 환부가 나았기 때문이다.",
     "words": [
       {
         "g": "וְאִם־בֹּא"
@@ -2130,7 +2130,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:49",
-    "trans": "",
+    "trans": "그리고 그가 그 집을 정결하게 하려고(죄 없게 하려고) 새 두 마리와 백향목과 주홍 실과 우슬초를 취하라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -2167,7 +2167,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:50",
-    "trans": "",
+    "trans": "그리고 그가 새 한 마리를 질그릇 안에서 살아 있는 물 위에서 잡으라.",
     "words": [
       {
         "g": "וְשָׁחַט"
@@ -2192,7 +2192,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:51",
-    "trans": "",
+    "trans": "그리고 그가 백향목과 우슬초와 주홍 실과 살아 있는 새를 취하여, 그것들을 잡힌 새의 피와 살아 있는 물에 담가, 그 집에 일곱 번 뿌리라.",
     "words": [
       {
         "g": "וְלָקַח"
@@ -2259,7 +2259,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:52",
-    "trans": "",
+    "trans": "그리고 그가 새의 피와 살아 있는 물과 살아 있는 새와 백향목과 우슬초와 주홍 실로 그 집을 정결하게 하라.",
     "words": [
       {
         "g": "וְחִטֵּא"
@@ -2305,7 +2305,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:53",
-    "trans": "",
+    "trans": "그리고 그가 살아 있는 새를 성 밖으로 들의 얼굴 위로 놓아 보내라. 그리고 그가 그 집을 위하여 속죄하리니, 그것이 정결하게 되리라.",
     "words": [
       {
         "g": "וְשִׁלַּח"
@@ -2342,7 +2342,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:54",
-    "trans": "",
+    "trans": "이것이 악성 피부병의 모든 환부와 옴에 대한 가르침이요,",
     "words": [
       {
         "g": "זֹאת"
@@ -2364,7 +2364,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:55",
-    "trans": "",
+    "trans": "그리고 옷과 집의 악성 피부병에 대한,",
     "words": [
       {
         "g": "וּלְצָרַעַת"
@@ -2380,7 +2380,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:56",
-    "trans": "",
+    "trans": "그리고 부은 것과 딱지와 밝은 반점에 대한 것이니,",
     "words": [
       {
         "g": "וְלַשְׂאֵת"
@@ -2396,7 +2396,7 @@ window.__RAW_CHAPTER_DATA['data-linesLeviticus14'] = [
   },
   {
     "ref": "레위기 14:57",
-    "trans": "",
+    "trans": "부정한 날과 정결한 날을 가르치려 함이다. 이것이 악성 피부병의 가르침이다.\"",
     "words": [
       {
         "g": "לְהוֹרֹת"

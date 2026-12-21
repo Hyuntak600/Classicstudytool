@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   {
     "ref": "신명기 3:1",
-    "trans": "",
+    "trans": "그리고 우리가 돌이켜 바산 길로 올라갔다. 그리고 바산 왕 옥이 그와 그의 모든 백성이 에드레이로 싸우러 우리를 맞으러 나왔다",
     "words": [
       {
         "g": "וַנֵּפֶן"
@@ -46,7 +46,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:2",
-    "trans": "",
+    "trans": "그리고 여호와께서 나에게 말씀하셨다. '그를 두려워하지 말라. 내가 그와 그의 모든 백성과 그의 땅을 너의 손에 주었기 때문이다. 그리고 너는 헤스본에 거주하던 아모리 사람의 왕 시혼에게 행한 대로 그에게 행하리라.'",
     "words": [
       {
         "g": "וַיֹּאמֶר"
@@ -116,7 +116,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:3",
-    "trans": "",
+    "trans": "그리고 여호와 우리 하나님께서 바산 왕 옥과 그의 모든 백성도 우리의 손에 주셨다. 그리고 우리가 그에게 생존자가 남지 않기까지 그를 쳤다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:4",
-    "trans": "",
+    "trans": "그리고 우리가 그때에 그의 모든 성읍들을 점령하였다. 우리가 그들에게서 취하지 않은 성읍(키르야)이 없었으니, 육십 성읍, 아르곱의 모든 지역(헤벨), 바산에 있는 옥의 왕국이었다",
     "words": [
       {
         "g": "וַנִּלְכֹּד"
@@ -217,7 +217,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:5",
-    "trans": "",
+    "trans": "이 모든 것은 높은 성벽과 문들과 빗장으로 요새화된 성읍들이었고, 그 외에 성벽 없는 마을들의 성읍(페라지)이 매우 많았다",
     "words": [
       {
         "g": "כָּל־אֵלֶּה"
@@ -260,7 +260,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:6",
-    "trans": "",
+    "trans": "그리고 우리가 헤스본 왕 시혼에게 행한 대로 그것들을 바쳤다. 모든 성읍을, 남자들과 여자들과 어린아이들을 바쳤다",
     "words": [
       {
         "g": "וַנַּחֲרֵם"
@@ -303,7 +303,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:7",
-    "trans": "",
+    "trans": "그리고 모든 짐승과 성읍들의 노략물을 우리가 우리를 위하여 약탈하였다",
     "words": [
       {
         "g": "וְכָל־הַבְּהֵמָה"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:8",
-    "trans": "",
+    "trans": "그리고 우리가 그때에 요단 건너편에 있는 아모리 사람의 두 왕의 손에서 아르논 골짜기에서부터 헤르몬 산까지 그 땅을 취하였다",
     "words": [
       {
         "g": "וַנִּקַּח"
@@ -377,7 +377,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:9",
-    "trans": "",
+    "trans": "시돈 사람들은 헤르몬을 시룐이라 부르고, 아모리 사람은 그것을 스닐이라 부른다",
     "words": [
       {
         "g": "צִידֹנִים"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:10",
-    "trans": "",
+    "trans": "평원(미쇼르)의 모든 성읍들과 온 길르앗과 온 바산을 살르가와 에드레이까지, 바산에 있는 옥의 왕국의 성읍들을 (취하였다)",
     "words": [
       {
         "g": "כֹּל"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:11",
-    "trans": "",
+    "trans": "오직 바산 왕 옥만 르바임의 남은 자 중에서 남았기 때문이다. 보라, 그의 침대는 철 침대이니, 그것이 암몬의 아들들의 랍바에 있지 않느냐? 사람의 규빗으로 아홉 규빗이 그것의 길이요, 네 규빗이 그것의 너비이다",
     "words": [
       {
         "g": "כִּי"
@@ -521,7 +521,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:12",
-    "trans": "",
+    "trans": "그리고 이 땅을 우리가 그때에 차지하였다. 아르논 골짜기 곁의 아로엘에서부터, 그리고 길르앗 산지의 절반과 그것의 성읍들을 내가 르우벤 사람과 갓 사람에게 주었다",
     "words": [
       {
         "g": "וְאֶת־הָאָרֶץ"
@@ -570,7 +570,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:13",
-    "trans": "",
+    "trans": "그리고 길르앗의 나머지와 온 바산, 옥의 왕국을 내가 므낫세 지파의 절반에게 주었다. 아르곱의 모든 지역, 온 바산, 그것은 르바임의 땅이라 불린다",
     "words": [
       {
         "g": "וְיֶתֶר"
@@ -628,7 +628,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:14",
-    "trans": "",
+    "trans": "므낫세의 아들 야일이 그술 사람과 마아갓 사람의 경계까지 아르곱의 모든 지역을 취하였다. 그리고 그가 그것들, 바산을 그의 이름대로 하봇 야일이라 불렀다, 오늘까지",
     "words": [
       {
         "g": "יָאִיר"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:15",
-    "trans": "",
+    "trans": "그리고 마길에게 내가 길르앗을 주었다",
     "words": [
       {
         "g": "וּלְמָכִיר"
@@ -702,7 +702,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:16",
-    "trans": "",
+    "trans": "그리고 르우벤 사람과 갓 사람에게 내가 길르앗에서부터 아르논 골짜기까지, 골짜기의 가운데와 경계, 그리고 암몬의 아들들의 경계인 얍복 골짜기까지 주었다",
     "words": [
       {
         "g": "וְלָרֻאוּבֵנִי"
@@ -754,7 +754,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:17",
-    "trans": "",
+    "trans": "그리고 아라바와 요단과 경계, 긴네렛에서부터 아라바의 바다, 소금 바다까지, 동쪽으로 비스가의 산비탈들(아쉐도트) 아래까지 (주었다)",
     "words": [
       {
         "g": "וְהָעֲרָבָה"
@@ -800,7 +800,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:18",
-    "trans": "",
+    "trans": "그리고 내가 그때에 너희에게 명령하여 말하였다. '여호와 너희 하나님께서 이 땅을 너희에게 차지하라고 주셨다. 너희의 형제들, 이스라엘의 아들들 앞에서 너희는 무장하여 건너가라, 모든 힘의 아들들(용사들)이.",
     "words": [
       {
         "g": "וָאֲצַו"
@@ -861,7 +861,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:19",
-    "trans": "",
+    "trans": "오직 너희의 아내들과 너희의 어린아이들과 너희의 가축은, 내가 너희에게 가축이 많은 줄 아니, 내가 너희에게 준 너희의 성읍들에 거주하게 하라,",
     "words": [
       {
         "g": "רַק"
@@ -907,7 +907,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:20",
-    "trans": "",
+    "trans": "여호와께서 너희의 형제들에게도 너희처럼 쉬게 하시고, 그들도 여호와 너희 하나님께서 요단 건너편에서 그들에게 주시는 땅을 차지하기까지. 그리고 너희는 각 사람이 내가 너희에게 준 그의 소유지로 돌아가라.'",
     "words": [
       {
         "g": "עַד"
@@ -977,7 +977,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:21",
-    "trans": "",
+    "trans": "그리고 여호수아에게 내가 그때에 명령하여 말하였다. '너의 눈들이 여호와 너희 하나님께서 이 두 왕에게 행하신 모든 것을 보았다. 그렇게 여호와께서 네가 건너갈 모든 왕국들에게 행하시리라.",
     "words": [
       {
         "g": "וְאֶת־יְהוֹשׁוּעַ"
@@ -1050,7 +1050,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:22",
-    "trans": "",
+    "trans": "너희는 그들을 두려워하지 말라. 여호와 너희 하나님, 그가 너희를 위하여 싸우시는 분이기 때문이다.'",
     "words": [
       {
         "g": "לֹא"
@@ -1081,7 +1081,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:23",
-    "trans": "",
+    "trans": "그리고 내가 그때에 여호와께 은혜를 구하며(에트한난) 말하였다",
     "words": [
       {
         "g": "וָאֶתְחַנַּן"
@@ -1103,7 +1103,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:24",
-    "trans": "",
+    "trans": "'주(아도나이) 여호와여, 당신께서 당신의 종에게 당신의 크심과 당신의 강한 손을 보이기 시작하셨습니다. 하늘에서나 땅에서 누가 당신의 행하심들과 당신의 권능들처럼 행할 수 있는 신(엘)이 있습니까?",
     "words": [
       {
         "g": "אֲדֹנָי"
@@ -1158,7 +1158,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:25",
-    "trans": "",
+    "trans": "제발 내가 건너가서 요단 건너편에 있는 그 좋은 땅, 이 좋은 산지와 레바논을 보게 하소서.'",
     "words": [
       {
         "g": "אֶעְבְּרָה־נָּא"
@@ -1198,7 +1198,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:26",
-    "trans": "",
+    "trans": "그러나 여호와께서 너희 때문에 나에게 노하셨고(이트아베르) 나에게 듣지 않으셨다. 그리고 여호와께서 나에게 말씀하셨다. '너에게 많다(그만하라). 다시는 이 일로 나에게 말하지 말라.",
     "words": [
       {
         "g": "וַיִּתְעַבֵּר"
@@ -1256,7 +1256,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:27",
-    "trans": "",
+    "trans": "비스가의 꼭대기로 올라가서 너의 눈들을 서쪽과 북쪽과 남쪽과 동쪽으로 들어 너의 눈들로 보라. 네가 이 요단을 건너지 못할 것이기 때문이다.",
     "words": [
       {
         "g": "עֲלֵה"
@@ -1308,7 +1308,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:28",
-    "trans": "",
+    "trans": "그리고 여호수아에게 명령하고 그를 강하게 하고 그를 굳세게 하라. 그가 이 백성 앞에서 건너갈 것이요, 그가 그들에게 네가 볼 땅을 유업으로 나눠 줄 것이기 때문이다.'",
     "words": [
       {
         "g": "וְצַו"
@@ -1360,7 +1360,7 @@ window.__RAW_CHAPTER_DATA['data-linesDeuteronomy3'] = [
   },
   {
     "ref": "신명기 3:29",
-    "trans": "",
+    "trans": "그리고 우리가 벧브올 맞은편 골짜기에 거주하였다",
     "words": [
       {
         "g": "וַנֵּשֶׁב"
