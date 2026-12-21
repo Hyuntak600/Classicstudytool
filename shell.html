@@ -22182,9 +22182,9 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   #vEmpty .v9-pop{animation-name:sjqV9P!important}
   @keyframes sjqV9P{0%,22%{opacity:0;transform:translateY(4px)}34%,100%{opacity:1;transform:none}}
 }
-/* 동작 줄이기: 전부 끈다. 예전에 이 환경에서도 되살리던 서재 계통도·서랍 등의 규칙(아이디 선택자)보다 세게 */
+/* 동작 줄이기: 서재 첫 화면(황금 나선·계통도·책 펼침)만 빼고 전부 끈다. 서재는 예전처럼 이 환경에서도 움직인다(운영자 2026-12-21: "나선·책 열림이 사라졌다") */
 @media (prefers-reduced-motion:reduce){
-  :is(html,#sjq#sjq#sjq#sjq) *,:is(html,#sjq#sjq#sjq#sjq) *::before,:is(html,#sjq#sjq#sjq#sjq) *::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important}
+  :is(html,#sjq#sjq#sjq#sjq) *:not(#view-hub,#view-hub *),:is(html,#sjq#sjq#sjq#sjq) *:not(#view-hub,#view-hub *)::before,:is(html,#sjq#sjq#sjq#sjq) *:not(#view-hub,#view-hub *)::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important}
 }
 </style>
 <script id="sj-quiet-js">
