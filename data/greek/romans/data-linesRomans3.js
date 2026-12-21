@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   {
     "ref": "로마서 3:1",
-    "trans": "",
+    "trans": "그러면 유대인의 나은 점(토 페릿손)이 무엇이며 할례의 유익(오펠레이아)이 무엇이냐?",
     "words": [
       {
         "g": "Τί"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:2",
-    "trans": "",
+    "trans": "모든 면에서 많다. 먼저는 그들이 하나님의 말씀들(로기아)을 맡았기(에피스튜테산) 때문이다",
     "words": [
       {
         "g": "πολὺ"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:3",
-    "trans": "",
+    "trans": "그러면 무엇이냐? 어떤 이들이 믿지 않았다면, 그들의 믿지 않음(아피스티아)이 하나님의 신실하심(피스티스)을 무효로 만들겠느냐(카타르게세이)?",
     "words": [
       {
         "g": "Τί"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:4",
-    "trans": "",
+    "trans": "결코 그럴 수 없다(메 게노이토). 오히려 하나님은 참되시고 모든 사람은 거짓말쟁이로 여겨질지어다. 기록된 바 \"당신의 말씀들 가운데 당신이 의롭다 인정되시고, 당신이 판단받으실 때에 이기시리이다\" 함과 같다",
     "words": [
       {
         "g": "μὴ"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:5",
-    "trans": "",
+    "trans": "그런데 만일 우리의 불의가 하나님의 의를 드러낸다면(쉬니스테신), 우리가 무엇이라 말하랴? 진노를 내리시는(에피페론) 하나님이 불의하시냐? 나는 사람의 방식대로 말한다",
     "words": [
       {
         "g": "Εἰ"
@@ -297,7 +297,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:6",
-    "trans": "",
+    "trans": "결코 그럴 수 없다. 그렇다면 하나님께서 어떻게 세상을 심판하시겠느냐?",
     "words": [
       {
         "g": "μὴ"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:7",
-    "trans": "",
+    "trans": "그런데 만일 하나님의 진리가 나의 거짓(프슈스마)으로 말미암아 그의 영광에 이르도록 넘쳤다면(에페릿슈센), 어찌하여 아직도 내가 죄인처럼 심판을 받느냐?",
     "words": [
       {
         "g": "εἰ"
@@ -401,7 +401,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:8",
-    "trans": "",
+    "trans": "그리고 어떤 이들이 우리를 비방하여(블라스페무메타) 우리가 말한다고 주장하는 것처럼 \"선한 것들이 오도록 악한 것들을 행하자\" 하겠느냐? 그런 자들의 정죄(크리마)는 마땅하다(엔디콘)",
     "words": [
       {
         "g": "καὶ"
@@ -477,7 +477,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:9",
-    "trans": "",
+    "trans": "그러면 무엇이냐? 우리가 더 나으냐(프로에코메타)? 결코 그렇지 않다. 이는 우리가 유대인이나 헬라인이나 모두 죄 아래 있다고 이미 고발하였기(프로에티아사메타) 때문이다",
     "words": [
       {
         "g": "Τί"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:10",
-    "trans": "",
+    "trans": "기록된 바와 같이 \"의인은 없다, 하나도 없다.",
     "words": [
       {
         "g": "καθὼς"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:11",
-    "trans": "",
+    "trans": "깨닫는 자가 없고 하나님을 찾는 자가 없다.",
     "words": [
       {
         "g": "οὐκ"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:12",
-    "trans": "",
+    "trans": "모두가 빗나갔고(엑세클리난) 함께 쓸모없게 되었다(에크레오테산). 인자함을 행하는 자가 없다, 하나도 없다.",
     "words": [
       {
         "g": "πάντες"
@@ -643,7 +643,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:13",
-    "trans": "",
+    "trans": "그들의 목구멍(라륑크스)은 열린 무덤이요 그들의 혀로는 속여 왔고(에돌리우산) 독사들의 독(이오스 아스피돈)이 그들의 입술 아래에 있다.",
     "words": [
       {
         "g": "τάφος"
@@ -695,7 +695,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:14",
-    "trans": "",
+    "trans": "그들의 입은 저주(아라)와 쓴 것(피크리아)으로 가득하다.",
     "words": [
       {
         "g": "ὧν"
@@ -723,7 +723,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:15",
-    "trans": "",
+    "trans": "그들의 발은 피를 흘리는 데 빠르다.",
     "words": [
       {
         "g": "ὀξεῖς"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:16",
-    "trans": "",
+    "trans": "파멸(쉰트림마)과 비참함(탈라이포리아)이 그들의 길들에 있다.",
     "words": [
       {
         "g": "σύντριμμα"
@@ -776,7 +776,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:17",
-    "trans": "",
+    "trans": "그리고 평화의 길을 그들이 알지 못하였다.",
     "words": [
       {
         "g": "καὶ"
@@ -798,7 +798,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:18",
-    "trans": "",
+    "trans": "그들의 눈앞에 하나님에 대한 두려움이 없다.\"",
     "words": [
       {
         "g": "οὐκ"
@@ -829,7 +829,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:19",
-    "trans": "",
+    "trans": "그런데 우리가 알거니와 율법이 말하는 모든 것은 율법 아래 있는 자들에게 말하는 것이니, 이는 모든 입이 막히고(프라게) 온 세상이 하나님 앞에 심판받을 자(휘포디코스)가 되게 하려는 것이다",
     "words": [
       {
         "g": "Οἴδαμεν"
@@ -908,7 +908,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:20",
-    "trans": "",
+    "trans": "이는 율법의 행위들(에르가 노무)로는 어떤 육체(사르크스)도 그 앞에서 의롭다 하심을 받지 못하기 때문이니, 이는 율법을 통해서는 죄를 앎(에피그노시스)이 오기 때문이다",
     "words": [
       {
         "g": "διότι"
@@ -960,7 +960,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:21",
-    "trans": "",
+    "trans": "그러나 이제는 율법과 따로(코리스 노무) 하나님의 의가 나타났으니(페파네로타이), 율법과 선지자들에게 증언을 받은 것이다",
     "words": [
       {
         "g": "Νυνὶ"
@@ -1009,7 +1009,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:22",
-    "trans": "",
+    "trans": "곧 예수 그리스도의 믿음(피스티스)을 통하여 믿는 모든 자에게 이르는 하나님의 의이다. 이는 구별(디아스톨레)이 없기 때문이다",
     "words": [
       {
         "g": "δικαιοσύνη"
@@ -1061,7 +1061,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:23",
-    "trans": "",
+    "trans": "이는 모두가 죄를 지었고(헤마르톤) 하나님의 영광에 미치지 못하기(휘스테룬타이) 때문이다",
     "words": [
       {
         "g": "πάντες"
@@ -1095,7 +1095,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:24",
-    "trans": "",
+    "trans": "그들은 그리스도 예수 안에 있는 속량(아폴뤼트로시스)을 통하여 그의 은혜로 값없이(도레안) 의롭다 하심을 받는다",
     "words": [
       {
         "g": "δικαιούμενοι"
@@ -1138,7 +1138,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:25",
-    "trans": "",
+    "trans": "하나님께서 그를 그의 피 안에서 믿음을 통한 속죄의 자리(힐라스테리온)로 공개적으로 세우셨으니(프로에테토), 이는 전에 지은 죄들을 간과하심(파레시스)으로 말미암아 자기의 의를 나타내시려는(엔데익시스) 것이요,",
     "words": [
       {
         "g": "ὃν"
@@ -1214,7 +1214,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:26",
-    "trans": "",
+    "trans": "하나님의 참으심(아노케) 가운데, 지금 이때에 자기의 의를 나타내시려는 것이니, 그 자신이 의로우시며 또한 예수의 믿음으로부터 난 자를 의롭다 하시는 이가 되시려는 것이다",
     "words": [
       {
         "g": "ἐν"
@@ -1299,7 +1299,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:27",
-    "trans": "",
+    "trans": "그러면 자랑(카우케시스)이 어디 있느냐? 배제되었다(엑세클레이스테). 무슨 법을 통해서냐? 행위들의 (법이냐)? 아니다. 오히려 믿음의 법을 통해서이다",
     "words": [
       {
         "g": "Ποῦ"
@@ -1351,7 +1351,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:28",
-    "trans": "",
+    "trans": "이는 우리가 사람이 율법의 행위들과 따로 믿음으로 의롭다 하심을 받는다고 여기기(로기조메타) 때문이다",
     "words": [
       {
         "g": "λογιζόμεθα"
@@ -1382,7 +1382,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:29",
-    "trans": "",
+    "trans": "아니면 하나님은 유대인들만의 (하나님)이시냐? 민족들의 (하나님)도 아니시냐? 그렇다, 민족들의 (하나님)도 되신다",
     "words": [
       {
         "g": "Ἢ"
@@ -1422,7 +1422,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:30",
-    "trans": "",
+    "trans": "하나님은 한 분이시니, 그가 할례자를 믿음으로부터, 무할례자를 믿음을 통하여 의롭다 하실 것이기 때문이다",
     "words": [
       {
         "g": "εἴπερ"
@@ -1471,7 +1471,7 @@ window.__RAW_CHAPTER_DATA['data-linesRomans3'] = [
   },
   {
     "ref": "로마서 3:31",
-    "trans": "",
+    "trans": "그러면 우리가 믿음을 통하여 율법을 무효로 만드느냐(카타르구멘)? 결코 그럴 수 없다. 오히려 우리는 율법을 세운다(히스타노멘)",
     "words": [
       {
         "g": "Νόμον"
