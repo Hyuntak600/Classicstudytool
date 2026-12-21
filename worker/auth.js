@@ -4,6 +4,13 @@
 // 비밀값(GOOGLE_CLIENT_SECRET, FACEBOOK_APP_SECRET)은 Worker 비밀값으로만 둔다. ID(GOOGLE_CLIENT_ID, FACEBOOK_APP_ID)는 vars.
 
 const FLOW_COOKIE = '__Host-oauth';
+// 비밀값은 Worker 비밀값(문자열)이나 Secrets Store 바인딩(await .get()) 둘 다 받는다.
+// 운영 Worker 가 정적 파일만 있을 때는 대시보드가 Worker 비밀값을 못 받아서, 미리보기는 Secrets Store 를 쓴다(2026-12-21).
+export async function secret(env, name) {
+  const v = env[name];
+  if (v && typeof v === 'object' && typeof v.get === 'function') return await v.get();
+  return typeof v === 'string' ? v : '';
+}
 const FLOW_SEC = 600;
 const enc = new TextEncoder();
 
@@ -18,7 +25,7 @@ export const PROVIDERS = {
     // 토큰은 Google 토큰 엔드포인트에서 TLS 로 직접 받으므로 ID 토큰 서명 대신 aud·iss·exp 를 확인한다(OIDC Core 3.1.3.7).
     async subject(env, code, redirect, verifier, fetcher) {
       const r = await fetcher('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({ code, client_id: env.GOOGLE_CLIENT_ID, client_secret: env.GOOGLE_CLIENT_SECRET, redirect_uri: redirect, grant_type: 'authorization_code', code_verifier: verifier }) });
+        body: new URLSearchParams({ code, client_id: env.GOOGLE_CLIENT_ID, client_secret: await secret(env, 'GOOGLE_CLIENT_SECRET'), redirect_uri: redirect, grant_type: 'authorization_code', code_verifier: verifier }) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.id_token) throw new Error('google-token');
       const c = decodeJwtPayload(j.id_token);
@@ -36,13 +43,14 @@ export const PROVIDERS = {
       return u.toString();
     },
     async subject(env, code, redirect, verifier, fetcher) {
+      const fbSecret = await secret(env, 'FACEBOOK_APP_SECRET');
       const t = new URL('https://graph.facebook.com/oauth/access_token');
-      t.search = new URLSearchParams({ client_id: env.FACEBOOK_APP_ID, client_secret: env.FACEBOOK_APP_SECRET, redirect_uri: redirect, code });
+      t.search = new URLSearchParams({ client_id: env.FACEBOOK_APP_ID, client_secret: fbSecret, redirect_uri: redirect, code });
       const r = await fetcher(t.toString());
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.access_token) throw new Error('facebook-token');
       const me = new URL('https://graph.facebook.com/me');
-      me.search = new URLSearchParams({ fields: 'id', access_token: j.access_token, appsecret_proof: await hmacHex(env.FACEBOOK_APP_SECRET, j.access_token) });
+      me.search = new URLSearchParams({ fields: 'id', access_token: j.access_token, appsecret_proof: await hmacHex(fbSecret, j.access_token) });
       const r2 = await fetcher(me.toString());
       const m = await r2.json().catch(() => ({}));
       if (!r2.ok || !m.id) throw new Error('facebook-me');

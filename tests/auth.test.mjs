@@ -129,3 +129,14 @@ test('Facebook 데이터 삭제 요청: 서명이 맞을 때만 지운다', asyn
   assert.ok(j.url.includes('/api/auth/facebook/deletion-status?code=') && j.confirmation_code);
   assert.equal(e.DB.raw.prepare('SELECT COUNT(*) AS n FROM users').get().n, 0);
 });
+
+test('비밀값은 Secrets Store 바인딩(.get())으로도 받는다', async () => {
+  const e = env(); e.GOOGLE_CLIENT_SECRET = { get: async () => 'gsec' };
+  const { flow, state } = await begin(e, 'google');
+  const req = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=${state}`, { headers: { cookie: flow } });
+  let body = '';
+  const f = async (u, opt) => { body = String(opt.body); return googleFetch('g-ss')(u, opt); };
+  const r = await callback(req, e, new URL(req.url), 'google', loginDone, f);
+  assert.ok(r.headers.get('location').endsWith('sjLogin=ok'));
+  assert.ok(body.includes('client_secret=gsec'));
+});

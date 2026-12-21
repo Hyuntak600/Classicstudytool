@@ -2,7 +2,7 @@
 // 1단계: D1 과 동기화 API. 2단계: Google·Facebook 로그인(worker/auth.js). 결제(3단계)는 아직 없다.
 // 미리보기·로컬에서만 시험용 로그인 POST /api/dev/login 을 연다(운영에서는 404).
 import { isValidRowKey, MAX_VALUE } from './sync-keys.js';
-import { start as authStart, callback as authCallback, parseSignedRequest, PROVIDERS } from './auth.js';
+import { start as authStart, callback as authCallback, parseSignedRequest, PROVIDERS, secret } from './auth.js';
 
 const DAY = 86400000;
 const SESSION_DAYS = 30;
@@ -139,7 +139,7 @@ async function deleteAccount(request, env) {
 async function facebookDeletion(request, env, url) {
   if (!env.FACEBOOK_APP_SECRET || !env.DB) return json({ error: 'not-configured' }, 503);
   const form = await request.formData().catch(() => null);
-  const data = form && await parseSignedRequest(form.get('signed_request'), env.FACEBOOK_APP_SECRET);
+  const data = form && await parseSignedRequest(form.get('signed_request'), await secret(env, 'FACEBOOK_APP_SECRET'));
   if (!data || !data.user_id) return json({ error: 'bad-request' }, 400);
   const row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind('facebook', String(data.user_id)).first();
   if (row) await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(row.user_id).run();
