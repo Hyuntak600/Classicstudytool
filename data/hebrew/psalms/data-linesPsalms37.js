@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   {
     "ref": "시편 37:1",
-    "trans": "",
+    "trans": "다윗의 것. 악을 행하는 자들 때문에 불타오르지(성내지) 말고, 불의(아울라)를 행하는 자들을 부러워하지 말라.",
     "words": [
       {
         "g": "לְדָוִד"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:2",
-    "trans": "",
+    "trans": "그들은 풀처럼 속히 시들고, 푸른 풀처럼 마르리라.",
     "words": [
       {
         "g": "כִּי"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:3",
-    "trans": "",
+    "trans": "여호와를 의지하고 좋은 것을 행하라. 땅에 거하며 신실함(에무나)을 먹이로 삼으라(레에).",
     "words": [
       {
         "g": "בְּטַח"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:4",
-    "trans": "",
+    "trans": "그리고 여호와 위에서 기뻐하라(히트안낙). 그러면 그가 너의 마음의 구함들을 너에게 주시리라.",
     "words": [
       {
         "g": "וְהִתְעַנַּג"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:5",
-    "trans": "",
+    "trans": "여호와 위에 너의 길을 굴려 맡기라(골). 그리고 그를 의지하라. 그러면 그가 행하시리라.",
     "words": [
       {
         "g": "גּוֹל"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:6",
-    "trans": "",
+    "trans": "그리고 그가 너의 의를 빛처럼, 너의 공의(미쉬파테카)를 한낮처럼 내보내시리라.",
     "words": [
       {
         "g": "וְהוֹצִיא"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:7",
-    "trans": "",
+    "trans": "여호와 앞에 잠잠하고(돔) 그를 기다리라. 그의 길에서 형통하는 자 때문에, 계략들을 행하는 사람 때문에 불타오르지 말라.",
     "words": [
       {
         "g": "דּוֹם"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:8",
-    "trans": "",
+    "trans": "코(진노)를 그치고 분노를 버리라. 불타오르지 말라, 그것은 악을 행할 뿐이다.",
     "words": [
       {
         "g": "הֶרֶף"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:9",
-    "trans": "",
+    "trans": "악을 행하는 자들은 끊어지고, 여호와를 기다리는 자들, 그들이 땅을 상속하리라.",
     "words": [
       {
         "g": "כִּי־מְרֵעִים"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:10",
-    "trans": "",
+    "trans": "그리고 조금 더 있으면 악인이 없으리니, 네가 그의 곳을 살펴보아도 그가 없으리라.",
     "words": [
       {
         "g": "וְעוֹד"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:11",
-    "trans": "",
+    "trans": "그리고 겸손한 자들(아나윔)이 땅을 상속하고, 평화(샬롬)의 많음 위에서 기뻐하리라.",
     "words": [
       {
         "g": "וַעֲנָוִים"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:12",
-    "trans": "",
+    "trans": "악인이 의인을 향하여 꾀하고, 그를 향하여 그의 이를 간다.",
     "words": [
       {
         "g": "זֹמֵם"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:13",
-    "trans": "",
+    "trans": "주(아도나이)께서 그를 비웃으시니, 그의 날이 올 것을 보시기 때문이다.",
     "words": [
       {
         "g": "אֲדֹנָי"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:14",
-    "trans": "",
+    "trans": "악인들이 칼을 빼고 그들의 활을 당겨, 고난받는 자와 궁핍한 자를 넘어뜨리고, 길이 곧은 자들을 죽이려 한다.",
     "words": [
       {
         "g": "חֶרֶב"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:15",
-    "trans": "",
+    "trans": "그들의 칼이 그들의 마음에 들어가고, 그들의 활들이 꺾이리라.",
     "words": [
       {
         "g": "חַרְבָּם"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:16",
-    "trans": "",
+    "trans": "의인의 적은 것이 많은 악인들의 무리보다 낫다.",
     "words": [
       {
         "g": "טוֹב־מְעַט"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:17",
-    "trans": "",
+    "trans": "악인들의 팔은 꺾이나, 여호와께서 의인들을 붙드신다.",
     "words": [
       {
         "g": "כִּי"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:18",
-    "trans": "",
+    "trans": "여호와께서 온전한 자들(테미밈)의 날들을 아시니, 그들의 상속은 영원하리라.",
     "words": [
       {
         "g": "יוֹדֵעַ"
@@ -474,7 +474,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:19",
-    "trans": "",
+    "trans": "그들은 재앙의 때에 부끄러워하지 않고, 기근의 날들에 배부르리라.",
     "words": [
       {
         "g": "לֹא־יֵבֹשׁוּ"
@@ -499,7 +499,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:20",
-    "trans": "",
+    "trans": "그러나 악인들은 망하리니, 여호와의 원수들은 목초지의 귀한 것(이카르 카림)처럼 사라지고, 연기 속에서 사라지리라.",
     "words": [
       {
         "g": "כִּי"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:21",
-    "trans": "",
+    "trans": "악인은 빌리고 갚지 않으나, 의인은 은혜를 베풀고(호넨) 준다.",
     "words": [
       {
         "g": "לֹוֶה"
@@ -564,7 +564,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:22",
-    "trans": "",
+    "trans": "그의 복을 받은 자들은 땅을 상속하고, 그의 저주를 받은 자들은 끊어지리라.",
     "words": [
       {
         "g": "כִּי"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:23",
-    "trans": "",
+    "trans": "여호와에게서 사내(게베르)의 걸음들이 세워지니, 그가 그의 길을 기뻐하신다.",
     "words": [
       {
         "g": "מֵיְהוָה"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:24",
-    "trans": "",
+    "trans": "그가 넘어져도 내던져지지 않으리니, 여호와께서 그의 손을 붙드시기 때문이다.",
     "words": [
       {
         "g": "כִּי־יִפֹּל"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:25",
-    "trans": "",
+    "trans": "내가 젊었고 또한 늙었으나, 의인이 버려지는 것과 그의 씨가 빵을 구걸하는 것을 보지 못하였다.",
     "words": [
       {
         "g": "נַעַר"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:26",
-    "trans": "",
+    "trans": "온종일 그가 은혜를 베풀고 빌려주니, 그의 씨는 복이 된다.",
     "words": [
       {
         "g": "כָּל־הַיּוֹם"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:27",
-    "trans": "",
+    "trans": "악에서 떠나 좋은 것을 행하라. 그리고 영원히 거하라.",
     "words": [
       {
         "g": "סוּר"
@@ -708,7 +708,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:28",
-    "trans": "",
+    "trans": "여호와께서 공의(미쉬파트)를 사랑하시고, 그의 경건한 자들(하시다우)을 버리지 않으시기 때문이다. 영원히 그들이 지켜지나, 악인들의 씨는 끊어졌다.",
     "words": [
       {
         "g": "כִּי"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:29",
-    "trans": "",
+    "trans": "의인들이 땅을 상속하고, 영원히 그 위에 거하리라.",
     "words": [
       {
         "g": "צַדִּיקִים"
@@ -770,7 +770,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:30",
-    "trans": "",
+    "trans": "의인의 입은 지혜를 읊조리고(예흐게), 그의 혀는 공의를 말한다.",
     "words": [
       {
         "g": "פִּי־צַדִּיק"
@@ -795,7 +795,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:31",
-    "trans": "",
+    "trans": "그의 하나님의 가르침(토라)이 그의 마음에 있으니, 그의 걸음들이 미끄러지지 않으리라.",
     "words": [
       {
         "g": "תּוֹרַת"
@@ -820,7 +820,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:32",
-    "trans": "",
+    "trans": "악인이 의인을 엿보며, 그를 죽이기를 구한다.",
     "words": [
       {
         "g": "צוֹפֶה"
@@ -842,7 +842,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:33",
-    "trans": "",
+    "trans": "여호와께서 그를 그의 손에 버려두지 않으시고, 그가 재판을 받을 때에 그를 악하다 하지 않으시리라.",
     "words": [
       {
         "g": "יְהוָה"
@@ -867,7 +867,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:34",
-    "trans": "",
+    "trans": "여호와를 기다리고 그의 길을 지키라. 그러면 그가 너를 높이사 땅을 상속하게 하시리니, 악인들이 끊어질 때에 네가 보리라.",
     "words": [
       {
         "g": "קַוֵּה"
@@ -904,7 +904,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:35",
-    "trans": "",
+    "trans": "내가 포악한 악인을 보았으니, 그가 푸른 토착 나무(에즈라흐 라아난)처럼 퍼졌다.",
     "words": [
       {
         "g": "רָאִיתִי"
@@ -929,7 +929,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:36",
-    "trans": "",
+    "trans": "그러나 그가 지나가니, 보라, 그가 없었다. 내가 그를 찾았으나 그가 발견되지 않았다.",
     "words": [
       {
         "g": "וַיַּעֲבֹר"
@@ -954,7 +954,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:37",
-    "trans": "",
+    "trans": "온전한 자(탐)를 지켜보고 곧은 자를 보라. 평화(샬롬)의 사람에게는 나중(아하리트)이 있기 때문이다.",
     "words": [
       {
         "g": "שְׁמָר־תָּם"
@@ -979,7 +979,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:38",
-    "trans": "",
+    "trans": "그러나 허물을 범하는 자들은 함께 멸망하고, 악인들의 나중은 끊어졌다.",
     "words": [
       {
         "g": "וּפֹשְׁעִים"
@@ -1004,7 +1004,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:39",
-    "trans": "",
+    "trans": "그리고 의인들의 구원은 여호와에게서 (오니), 고난의 때에 그들의 요새(마우잠)이시다.",
     "words": [
       {
         "g": "וּתְשׁוּעַת"
@@ -1029,7 +1029,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms37'] = [
   },
   {
     "ref": "시편 37:40",
-    "trans": "",
+    "trans": "그리고 여호와께서 그들을 도우시고 그들을 구하시니, 악인들에게서 그들을 구하시고 그들을 구원하시리라, 그들이 그 안에 피하였기 때문이다.",
     "words": [
       {
         "g": "וַיַּעְזְרֵם"
