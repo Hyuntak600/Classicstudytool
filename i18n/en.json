@@ -2506,4 +2506,12 @@
 "주요형 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.":"No words have principal-parts data, so a principal-parts quiz can’t be made.",
 "번역·해설":"Translation & notes",
 "번역 있음":"Translation",
-"해설":"Notes"}
+"해설":"Notes",
+"원어":"Original",
+"{0}에서 {1} 단어를 {2}":"{1} words from {0}, {2}",
+"단어 연습":"Word practice",
+"이어 읽기":"Continue reading",
+"처음 읽기 좋은 본문":"Good places to start",
+"단어 하나 저장하는 법":"How to save a word",
+"입력 방식":"Input",
+"원문 단어, 번역, 행 번호로 찾을 수 있어요":"Search by original word, translation or line number"}
