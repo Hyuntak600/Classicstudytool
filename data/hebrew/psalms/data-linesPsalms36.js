@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   {
     "ref": "시편 36:1",
-    "trans": "",
+    "trans": "지휘자에게, 여호와의 종 다윗의 것.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:2",
-    "trans": "",
+    "trans": "악인의 허물(페샤)의 말이 내 마음 속에 있으니, 그의 눈 앞에 하나님에 대한 두려움(파하드 엘로힘)이 없다.",
     "words": [
       {
         "g": "נְאֻם־פֶּשַׁע"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:3",
-    "trans": "",
+    "trans": "그가 그의 눈으로 자기에게 아첨하니(헤헬리크), 그의 죄악(아우오노)을 찾아내어 미워하지 않는다.",
     "words": [
       {
         "g": "כִּי־הֶחֱלִיק"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:4",
-    "trans": "",
+    "trans": "그의 입의 말들은 악(아웬)과 속임이니, 그가 지혜롭게 행하고 좋은 것을 행하기를 그쳤다.",
     "words": [
       {
         "g": "דִּבְרֵי־פִיו"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:5",
-    "trans": "",
+    "trans": "그가 그의 침상 위에서 악을 꾀하고, 좋지 않은 길에 서며, 악을 싫어하지 않는다.",
     "words": [
       {
         "g": "אָוֶן"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:6",
-    "trans": "",
+    "trans": "여호와여, 하늘에 당신의 인애(헤세드)가, 구름(쉐하킴)까지 당신의 신실함이 (있습니다).",
     "words": [
       {
         "g": "יְהוָה"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:7",
-    "trans": "",
+    "trans": "당신의 의는 하나님의 산들(하레레 엘) 같고, 당신의 판결들은 큰 깊음(테홈 랍바)입니다. 사람(아담)과 짐승을 당신께서 구원하십니다, 여호와여.",
     "words": [
       {
         "g": "צִדְקָתְךָ"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:8",
-    "trans": "",
+    "trans": "당신의 인애가 얼마나 귀한지요, 하나님이여! 사람의 아들들이 당신의 날개들의 그늘에 피합니다.",
     "words": [
       {
         "g": "מַה־יָּקָר"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:9",
-    "trans": "",
+    "trans": "그들이 당신의 집의 기름진 것(데셴)으로 흠뻑 마시고, 당신의 기쁨의 시내(나할 아다네카)를 당신께서 그들에게 마시게 하십니다.",
     "words": [
       {
         "g": "יִרְוְיֻן"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:10",
-    "trans": "",
+    "trans": "당신과 함께 생명의 샘(메코르 하임)이 있으니, 당신의 빛 안에서 우리가 빛을 봅니다.",
     "words": [
       {
         "g": "כִּי־עִמְּךָ"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:11",
-    "trans": "",
+    "trans": "당신을 아는 자들에게 당신의 인애를, 마음이 곧은 자들에게 당신의 의를 이어 주소서(메쇼크).",
     "words": [
       {
         "g": "מְשֹׁךְ"
@@ -287,7 +287,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:12",
-    "trans": "",
+    "trans": "교만의 발이 나에게 오지 못하게 하시고, 악인들의 손이 나를 떠돌게 하지 못하게 하소서.",
     "words": [
       {
         "g": "אַל־תְּבוֹאֵנִי"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms36'] = [
   },
   {
     "ref": "시편 36:13",
-    "trans": "",
+    "trans": "거기서 악(아웬)을 행하는 자들이 넘어졌으니, 그들이 밀쳐져서 일어날 수 없었다.",
     "words": [
       {
         "g": "שָׁם"
