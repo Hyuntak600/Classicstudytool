@@ -20393,5 +20393,140 @@ body.sj-fold-zone #view-hub{cursor:pointer}
   if (!hook()) { var mo = new MutationObserver(function () { if (hook()) mo.disconnect(); }); mo.observe(document.body, { childList: true, subtree: true }); }
 })();
 </script>
+<style id="sj-vocab3-css">
+/* 단어장 풍성하게 (운영자 2026-12-21: "글자만 덜렁 있고 단조롭다") — 장식 없이, 이미 있는 그림·기록·원문으로.
+   ① 작품 목록에 서재 표지 썸네일 ② 오늘 복습 밑 최근 12주 학습 달력 ③ 카드: 원어를 크게, 그 단어가 나온 원문 한 줄 인용 ④ 자주 틀린 단어 타일 */
+/* ① 표지 썸네일 */
+#view-vocab .vocab-work-item.vh2-w.v3-has{grid-template-columns:44px minmax(0,1fr) auto;column-gap:14px}
+.vh2-w .v3-cov{grid-row:1/span 2;align-self:center;width:44px;height:66px;object-fit:cover;border-radius:2px 4px 4px 2px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15),0 4px 8px -5px rgba(20,12,4,.55);background:var(--bg-alt);transition:transform .3s var(--mo-ease,ease)}
+.vh2-w.v3-has .vh2-bar{grid-column:2/-1}
+.vh2-w:hover .v3-cov{transform:translateY(-2px) rotate(-1.5deg)}
+/* ② 12주 달력: 공부한 날은 칸이 짙어진다(그날 본 카드 수) */
+.v3-cal{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:14px 0 4px}
+.v3-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,11px);gap:3px}
+.v3-grid i{width:11px;height:11px;border-radius:2px;background:var(--border-soft)}
+.v3-grid i[data-l="1"]{background:color-mix(in srgb,var(--accent) 30%,var(--border-soft))}
+.v3-grid i[data-l="2"]{background:color-mix(in srgb,var(--accent) 55%,var(--border-soft))}
+.v3-grid i[data-l="3"]{background:color-mix(in srgb,var(--accent) 78%,var(--border-soft))}
+.v3-grid i[data-l="4"]{background:var(--accent)}
+.v3-grid i.v3-today{outline:1.5px solid var(--text-main);outline-offset:1px}
+.v3-grid i{animation:moFade .4s ease both;animation-delay:calc(var(--c,0) * 18ms)}
+.v3-streak{font:13px var(--sans);color:var(--text-sub);margin:0}
+.v3-streak b{font:500 22px var(--serif);color:var(--text-main);margin-right:4px;font-variant-numeric:lining-nums tabular-nums}
+/* ④ 자주 틀린 단어 타일 */
+.v3-wrong{margin:22px 0 4px}
+.v3-wrong h2{font:600 14px var(--sans);color:var(--text-sub);margin:0 0 10px}
+.v3-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+.v3-tile{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:96px;padding:12px 12px 10px;border:1px solid var(--border-soft);border-radius:4px;background:var(--card-bg);text-align:left;cursor:pointer;
+  transition:transform .2s var(--mo-ease,ease),border-color .2s,box-shadow .2s;animation:moCard .3s var(--mo-ease,ease) both;animation-delay:calc(var(--i,0) * 40ms)}
+.v3-tile:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 16px -12px rgba(20,12,4,.5)}
+.v3-tile .v3-g{font:500 24px/1.15 var(--serif);color:var(--text-main);overflow-wrap:anywhere}
+.v3-tile .v3-m{font:13px/1.35 var(--sans);color:var(--text-sub);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.v3-tile .v3-dots{margin-top:auto;display:flex;gap:3px}
+.v3-tile .v3-dots i{width:6px;height:6px;border-radius:50%;background:#b54a3c;opacity:.85}
+/* ③ 카드: 원어 크게 + 원문 한 줄 */
+#fcMain:not(.m){font-size:clamp(36px,6.4vw,52px);line-height:1.15;letter-spacing:.005em}
+.fc-src{margin:10px 0 0;max-width:560px;font:17px/1.6 var(--serif);color:var(--text-sub);overflow-wrap:anywhere;animation:moFade .3s ease both}
+.fc-src b{color:var(--text-main);font-weight:600;background:linear-gradient(var(--accent),var(--accent)) no-repeat 0 100%/100% 1.5px}
+.fc-src small{display:block;margin-top:2px;font:12px var(--sans);color:var(--text-faint)}
+@media (max-width:480px){.v3-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.v3-grid{grid-template-rows:repeat(7,9px);gap:2px}.v3-grid i{width:9px;height:9px}}
+@media (prefers-reduced-motion:reduce){
+  .v3-grid i,.fc-src{animation:moFade .3s ease both!important}
+  .v3-tile{animation:moFade .25s ease both!important}
+  .v3-tile:hover,.vh2-w:hover .v3-cov{transform:none}
+}
+</style>
+<script id="sj-vocab3-js">
+(function () {
+  if (typeof renderVocabHome !== 'function') return;
+  var T = function (s) { return window.SJ_t ? SJ_t(s) : s; };
+  var F = function () { return SJ_f.apply(null, arguments); };
+  var esc = function (s) { return escHtml(String(s == null ? '' : s)); };
+
+  /* ① 작품 → 서재 표지 그림(작은 그림) */
+  function coverOf(wk) {
+    try {
+      var ch = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (c) { return c.workKey === wk; })[0];
+      var id = ch && SJ_shelfOfView(ch.viewId), cv = id && (window.__COVERS || {})[id];
+      return cv && cv.img ? (typeof SJ_thumb === 'function' ? SJ_thumb(cv.img) : cv.img) : '';
+    } catch (e) { return ''; }
+  }
+  /* ② 최근 12주 달력 */
+  function calendar() {
+    var o = loadStudyLog(), d = new Date(), cells = [], today = dayKey();
+    d.setDate(d.getDate() - (d.getDay() + 7 * 11));   // 11주 전 일요일부터
+    for (var i = 0; i < 84; i++) {
+      var k = dayKey(d), n = (o[k] && o[k][0]) || 0, l = n ? n < 10 ? 1 : n < 25 ? 2 : n < 50 ? 3 : 4 : 0;
+      cells.push('<i data-l="' + l + '" style="--c:' + Math.floor(i / 7) + '"' + (k === today ? ' class="v3-today"' : '') + ' title="' + esc(k + (n ? ' · ' + n : '')) + '"></i>');
+      if (k === today) break;
+      d.setDate(d.getDate() + 1);
+    }
+    return '<div class="v3-cal"><div class="v3-grid" aria-hidden="true">' + cells.join('') + '</div><p class="v3-streak"><b>' + studyStreak() + '</b>' + esc(T('연속 학습일')) + '</p></div>';
+  }
+  /* ④ 자주 틀린 단어 타일 */
+  function tiles(ov) {
+    if (!ov.wrong.length) return '';
+    return '<section class="v3-wrong"><h2>' + esc(T('자주 틀린 단어')) + '</h2><div class="v3-tiles">'
+      + ov.wrong.slice(0, 8).map(function (x, i) {
+        var n = Math.min(x.miss || 1, 5), dots = ''; for (var j = 0; j < n; j++) dots += '<i></i>';
+        return '<button type="button" class="v3-tile" data-i="' + i + '" style="--i:' + i + '"><span class="v3-g"' + (SJ_workLang(x.wk) === 'hbo' ? ' dir="rtl"' : '') + '>' + esc(x.it.g) + '</span><span class="v3-m">' + esc(glossFullText(x.it)) + '</span><span class="v3-dots" role="img" aria-label="' + esc(F('{0}번 틀림', x.miss)) + '">' + dots + '</span></button>';
+      }).join('') + '</div></section>';
+  }
+  var orig = renderVocabHome;
+  renderVocabHome = window.renderVocabHome = function () {
+    var r = orig.apply(this, arguments);
+    try {
+      var ov = vocabOverview(), top = document.getElementById('vocabHomeTop'), today = top && top.querySelector('.vh2-today');
+      if (today) today.insertAdjacentHTML('afterend', calendar());
+      var head = top && top.querySelector('.vh2-h');
+      if (head) head.insertAdjacentHTML('beforebegin', tiles(ov));
+      top && top.querySelectorAll('.v3-tile').forEach(function (b) { b.onclick = function () { var x = ov.wrong[+b.dataset.i]; openVocabWords(x.wk, x.b, vocabWorkName(x.wk), vocabChapLabel(x.wk, x.b)); }; });
+      var btns = document.querySelectorAll('#vocabWorkList .vh2-w');
+      ov.works.forEach(function (w, i) {
+        var b = btns[i], src = b && coverOf(w.wk); if (!src) return;
+        var im = document.createElement('img'); im.className = 'v3-cov'; im.alt = ''; im.loading = 'lazy'; im.src = src;
+        b.classList.add('v3-has'); b.insertBefore(im, b.firstChild);
+      });
+    } catch (e) {}
+    return r;
+  };
+
+  /* ③ 카드: 그 단어가 나온 원문 한 줄. 뜻 → 원어 방향에서는 답이 보이므로 채점한 뒤에만 */
+  var cache = {};
+  function lineOf(wk, b, ref) {
+    var vn = VOCAB_LINE_SOURCES[wk] && VOCAB_LINE_SOURCES[wk][b]; if (!vn) return Promise.resolve(null);
+    if (!cache[vn]) cache[vn] = Promise.resolve(loadChapterData(vn)).then(function (ls) { var m = {}; (ls || []).forEach(function (l) { m[l.ref] = l; }); return m; }).catch(function () { return {}; });
+    return cache[vn].then(function (m) { return m[ref] || null; });
+  }
+  var seq = 0;
+  function paint() {
+    var s = currentFlashSession, ref = document.getElementById('fcRef'); if (!s || !ref || s.index >= s.list.length) return;
+    var old = document.getElementById('fcSrc'); if (old) old.remove();
+    var item = s.list[s.index], res = document.getElementById('fcRes'), answered = res && !res.hidden;
+    if (s.direction !== 'g2k' && !answered) return;
+    var my = ++seq;
+    lineOf(s.workKey, s.book, item.ref).then(function (ln) {
+      if (my !== seq || !ln || !ln.words || document.getElementById('fcSrc')) return;
+      var nospace = SJ_workLang(s.workKey) === 'lzh';
+      var txt = ln.words.map(function (w, i) { var t = esc(w && w.g); return i === item.wIdx ? '<b>' + t + '</b>' : t; }).join(nospace ? '' : ' ');
+      var p = document.createElement('p'); p.className = 'fc-src'; p.id = 'fcSrc'; p.lang = SJ_workLang(s.workKey) || '';
+      if (SJ_workLang(s.workKey) === 'hbo') p.dir = 'rtl';
+      p.innerHTML = txt + '<small>' + esc(fmtRef(item.ref, s.workKey, s.book)) + '</small>';
+      ref.parentNode.insertBefore(p, ref.nextSibling);
+    });
+  }
+  function hook() {
+    var prog = document.getElementById('fcProg'), v = document.getElementById('fcV'), res = document.getElementById('fcRes');
+    if (!prog || !v || prog._v3) return !!(prog && prog._v3);
+    prog._v3 = 1;
+    new MutationObserver(paint).observe(prog, { childList: true, characterData: true, subtree: true });
+    new MutationObserver(paint).observe(res, { attributes: true, attributeFilter: ['hidden'] });
+    var dir = document.getElementById('fcDir'); if (dir) new MutationObserver(paint).observe(dir, { childList: true, characterData: true, subtree: true });
+    paint();
+    return true;
+  }
+  if (!hook()) { var mo = new MutationObserver(function () { if (hook()) mo.disconnect(); }); mo.observe(document.body, { childList: true, subtree: true }); }
+})();
+</script>
 </body>
 </html>
