@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   {
     "ref": "욥기 36:1",
-    "trans": "",
+    "trans": "그리고 엘리후가 더하여 말하였다",
     "words": [
       {
         "g": "וַיֹּסֶף"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:2",
-    "trans": "",
+    "trans": "\"나를 조금 참으라, 그러면 내가 너에게 보이리니, 아직 하나님(엘로아흐)을 위한 말들이 있기 때문이다.",
     "words": [
       {
         "g": "כַּתַּר־לִי"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:3",
-    "trans": "",
+    "trans": "내가 멀리서 나의 지식을 가져오고, 나를 만드신 이에게 의(체데크)를 돌리리라.",
     "words": [
       {
         "g": "אֶשָּׂא"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:4",
-    "trans": "",
+    "trans": "참으로 나의 말들은 거짓이 아니니, 지식이 온전한 이(테밈 데오트)가 너와 함께 있다.",
     "words": [
       {
         "g": "כִּי־אָמְנָם"
@@ -94,7 +94,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:5",
-    "trans": "",
+    "trans": "보라, 하나님(엘)은 강하시나(카비르) 멸시하지 않으시니, 마음의 힘이 강하시다.",
     "words": [
       {
         "g": "הֶן־אֵל"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:6",
-    "trans": "",
+    "trans": "그는 악인을 살려 두지 않으시고, 고난받는 자들에게 공의(미쉬파트)를 주신다.",
     "words": [
       {
         "g": "לֹא־יְחַיֶּה"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:7",
-    "trans": "",
+    "trans": "그는 의인에게서 그의 눈을 거두지 않으시고, 왕들과 함께 보좌 위에 그들을 영원히 앉히시니, 그들이 높아진다.",
     "words": [
       {
         "g": "לֹא־יִגְרַע"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:8",
-    "trans": "",
+    "trans": "그리고 만일 그들이 족쇄에 매이고 고난의 줄에 잡히면,",
     "words": [
       {
         "g": "וְאִם־אֲסוּרִים"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:9",
-    "trans": "",
+    "trans": "그가 그들에게 그들의 행위와 그들의 허물들을 알리시니, 그들이 교만하게 행하였기(이트가바루) 때문이다.",
     "words": [
       {
         "g": "וַיַּגֵּד"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:10",
-    "trans": "",
+    "trans": "그리고 그가 징계를 위하여 그들의 귀를 여시고, 그들이 악(아웬)에서 돌아오도록 말씀하신다.",
     "words": [
       {
         "g": "וַיִּגֶל"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:11",
-    "trans": "",
+    "trans": "만일 그들이 듣고 섬기면 그들의 날들을 좋은 것으로, 그들의 해들을 즐거움으로 다 보내리라.",
     "words": [
       {
         "g": "אִם־יִשְׁמְעוּ"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:12",
-    "trans": "",
+    "trans": "그러나 만일 그들이 듣지 않으면 그들이 창(쉘라흐)으로 지나가고, 지식 없이 숨을 거두리라.",
     "words": [
       {
         "g": "וְאִם־לֹא"
@@ -297,7 +297,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:13",
-    "trans": "",
+    "trans": "그러나 마음이 불경건한 자들(하네페 레브)은 코(진노)를 쌓으니, 그가 그들을 묶으셔도 그들이 부르짖지 않는다.",
     "words": [
       {
         "g": "וְחַנְפֵי־לֵב"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:14",
-    "trans": "",
+    "trans": "그들의 영혼은 젊을 때에 죽고, 그들의 생명은 남창들(케데쉼) 가운데 (죽는다).",
     "words": [
       {
         "g": "תָּמֹת"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:15",
-    "trans": "",
+    "trans": "그가 고난받는 자를 그의 고난으로 건지시고, 압제(라하츠)로 그들의 귀를 여신다.",
     "words": [
       {
         "g": "יְחַלֵּץ"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:16",
-    "trans": "",
+    "trans": "그리고 또한 그가 너를 고난의 입에서 꾀어내어(헤시테카) 넓은 곳으로, 그 아래 좁음이 없는 곳으로 (이끄셨으니), 너의 상의 차림은 기름진 것으로 가득하였다.",
     "words": [
       {
         "g": "וְאַף"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:17",
-    "trans": "",
+    "trans": "그러나 네가 악인의 심판(딘)으로 가득하니, 심판과 공의가 (너를) 붙잡는다.",
     "words": [
       {
         "g": "וְדִין־רָשָׁע"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:18",
-    "trans": "",
+    "trans": "분노가 너를 조롱(사페크)으로 꾀지 않게 하라, 그리고 많은 몸값(코페르)이 너를 기울게 하지 않게 하라.",
     "words": [
       {
         "g": "כִּי־חֵמָה"
@@ -453,7 +453,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:19",
-    "trans": "",
+    "trans": "너의 부르짖음(슈아)이 고난 없이 (너를) 세우겠느냐, 힘의 모든 노력들이 (세우겠느냐)?",
     "words": [
       {
         "g": "הֲיַעֲרֹךְ"
@@ -478,7 +478,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:20",
-    "trans": "",
+    "trans": "밤을 헐떡이며 바라지 말라, 민족들이 그들의 자리에서 사라지는 때를.",
     "words": [
       {
         "g": "אַל־תִּשְׁאַף"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:21",
-    "trans": "",
+    "trans": "조심하라, 악(아웬)으로 돌아서지 말라. 이것을 네가 고난보다 택하였기 때문이다.",
     "words": [
       {
         "g": "הִשָּׁמֶר"
@@ -525,7 +525,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:22",
-    "trans": "",
+    "trans": "보라, 하나님(엘)은 그의 힘으로 높으시니, 그와 같은 가르치는 자(모레)가 누구냐?",
     "words": [
       {
         "g": "הֶן־אֵל"
@@ -550,7 +550,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:23",
-    "trans": "",
+    "trans": "누가 그에게 그의 길을 정하였으며, 누가 '당신께서 불의(아울라)를 행하셨습니다' 말하였느냐?",
     "words": [
       {
         "g": "מִי־פָקַד"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:24",
-    "trans": "",
+    "trans": "기억하라, 그의 행위를 높이도록, 사람들(아나쉼)이 그것을 노래하였다.",
     "words": [
       {
         "g": "זְכֹר"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:25",
-    "trans": "",
+    "trans": "모든 사람(아담)이 그것을 보았고, 사람(에노쉬)이 멀리서 바라본다.",
     "words": [
       {
         "g": "כָּל־אָדָם"
@@ -622,7 +622,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:26",
-    "trans": "",
+    "trans": "보라, 하나님(엘)은 크시니 우리가 알지 못하고, 그의 해들의 수는 헤아릴 수 없다.",
     "words": [
       {
         "g": "הֶן־אֵל"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:27",
-    "trans": "",
+    "trans": "그가 물방울들을 끌어 올리시니, 그것들이 그의 안개(에드)에서 비로 걸러진다,",
     "words": [
       {
         "g": "כִּי"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:28",
-    "trans": "",
+    "trans": "구름(쉐하킴)이 그것을 흘리고 사람(아담) 위에 많이 떨어뜨린다.",
     "words": [
       {
         "g": "אֲשֶׁר־יִזְּלוּ"
@@ -700,7 +700,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:29",
-    "trans": "",
+    "trans": "또한 누가 짙은 구름의 펼침들과 그의 초막(수카)의 우렛소리들을 깨닫겠느냐?",
     "words": [
       {
         "g": "אַף"
@@ -722,7 +722,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:30",
-    "trans": "",
+    "trans": "보라, 그가 그의 빛을 그 위에 펴시고, 바다의 뿌리들을 덮으신다.",
     "words": [
       {
         "g": "הֵן־פָּרַשׂ"
@@ -747,7 +747,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:31",
-    "trans": "",
+    "trans": "이것들로 그가 백성들을 재판하시고, 음식을 많이 주신다.",
     "words": [
       {
         "g": "כִּי־בָם"
@@ -769,7 +769,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:32",
-    "trans": "",
+    "trans": "두 손바닥 위에 그가 빛(번개)을 덮으시고, 과녁을 치도록(맙기아) 그것에게 명령하신다.",
     "words": [
       {
         "g": "עַל־כַּפַּיִם"
@@ -791,7 +791,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob36'] = [
   },
   {
     "ref": "욥기 36:33",
-    "trans": "",
+    "trans": "그의 소리가 그에 대하여 알리고, 가축도 (폭풍이) 올라오는 것에 대하여 (알린다).\"",
     "words": [
       {
         "g": "יַגִּיד"
