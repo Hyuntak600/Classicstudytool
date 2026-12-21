@@ -10196,10 +10196,23 @@ function renderStorage() {
       a.textContent = '코딩·수정한 행 (IndexedDB, % 제외)'; b.textContent = fmtSize(__ulStr.length); li.appendChild(a); li.appendChild(b); el.appendChild(li);
     }
   });
+  // 경고: 기본 저장(localStorage)이 정말 거의 찼을 때만(90% 이상). 동기화 중이면 서버 사본이 있다고 알리고 내보내기 권유는 뺀다(2026-12-21)
+  const syncing = !!(window.SJ_sync && SJ_sync.status && SJ_sync.status().on);
   set('stWarn', el => {
-    el.hidden = pct < 80;
-    el.textContent = pct >= 95 ? '⚠ 저장 공간이 거의 다 찼어요. 곧 메모·번역·단어장이 저장되지 않을 수 있어요. 지금 백업 파일로 내보낸 뒤, 필요 없는 메모나 수정분 백업을 정리하세요.'
-      : SJ_f('저장 공간이 {0}% 찼어요. 백업 파일로 내보내 두고, 필요 없는 메모나 수정분 백업을 정리해 두는 게 좋아요.', pct);
+    el.hidden = pct < 90;
+    el.textContent = syncing
+      ? SJ_f('이 브라우저의 기본 저장 공간이 {0}% 찼어요. 서버에 사본이 있지만, 다 차면 새 메모와 단어가 이 기기에 저장되지 않아요. 필요 없는 메모나 수정분 백업을 정리해 주세요.', pct)
+      : SJ_f('이 브라우저의 기본 저장 공간이 {0}% 찼어요. 다 차면 새 메모와 단어가 저장되지 않아요. 백업 파일로 내보내 두고 필요 없는 메모를 정리하면 좋아요.', pct);
+  });
+  // 큰 저장소(IndexedDB: 코딩·수정한 행, 점수 등)는 따로: 브라우저가 알려 주는 사용량
+  set('stList', el => {
+    if (!navigator.storage || !navigator.storage.estimate) return;
+    navigator.storage.estimate().then(e => {
+      if (!e || !e.usage) return;
+      let li = el.querySelector('.st-idb'); if (!li) { li = document.createElement('li'); li.className = 'st-idb'; li.appendChild(document.createElement('span')); li.appendChild(document.createElement('span')); el.appendChild(li); }
+      li.firstChild.textContent = T('큰 저장소 (IndexedDB 등, % 제외)');
+      li.lastChild.textContent = fmtSize(e.usage) + (e.quota ? ' / ' + fmtSize(e.quota) : '');
+    }).catch(() => {});
   });
   set('memoStorageLine', el => { el.textContent = SJ_f(measured ? '저장 공간 {0}% 사용' : '저장 공간 {0}% 사용 (추정)', pct); el.className = 'memo-storage' + (pct >= 80 ? ' warn' : ''); });
 }

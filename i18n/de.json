@@ -2583,4 +2583,7 @@
 "건너뛰기":"Überspringen",
 "알아요":"Kann ich",
 "아직":"Noch nicht",
-"점수":"Punkte"}
+"점수":"Punkte",
+"이 브라우저의 기본 저장 공간이 {0}% 찼어요. 서버에 사본이 있지만, 다 차면 새 메모와 단어가 이 기기에 저장되지 않아요. 필요 없는 메모나 수정분 백업을 정리해 주세요.":"Der Hauptspeicher dieses Browsers ist zu {0}% voll. Auf dem Server liegt eine Kopie, aber wenn er voll ist, werden neue Notizen und Wörter auf diesem Gerät nicht mehr gespeichert. Lösche Notizen oder Bearbeitungssicherungen, die du nicht brauchst.",
+"이 브라우저의 기본 저장 공간이 {0}% 찼어요. 다 차면 새 메모와 단어가 저장되지 않아요. 백업 파일로 내보내 두고 필요 없는 메모를 정리하면 좋아요.":"Der Hauptspeicher dieses Browsers ist zu {0}% voll. Wenn er voll ist, werden neue Notizen und Wörter nicht mehr gespeichert. Exportiere am besten eine Sicherungsdatei und lösche Notizen, die du nicht brauchst.",
+"큰 저장소 (IndexedDB 등, % 제외)":"Großer Speicher (IndexedDB usw., nicht im %)"}

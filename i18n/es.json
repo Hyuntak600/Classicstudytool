@@ -2583,4 +2583,7 @@
 "건너뛰기":"Omitir",
 "알아요":"La sé",
 "아직":"Aún no",
-"점수":"Puntuación"}
+"점수":"Puntuación",
+"이 브라우저의 기본 저장 공간이 {0}% 찼어요. 서버에 사본이 있지만, 다 차면 새 메모와 단어가 이 기기에 저장되지 않아요. 필요 없는 메모나 수정분 백업을 정리해 주세요.":"El almacenamiento principal de este navegador está al {0}%. Hay una copia en el servidor, pero cuando se llene las notas y palabras nuevas no se guardarán en este dispositivo. Borra las notas o copias de ediciones que no necesites.",
+"이 브라우저의 기본 저장 공간이 {0}% 찼어요. 다 차면 새 메모와 단어가 저장되지 않아요. 백업 파일로 내보내 두고 필요 없는 메모를 정리하면 좋아요.":"El almacenamiento principal de este navegador está al {0}%. Cuando se llene, las notas y palabras nuevas no se guardarán. Conviene exportar una copia de seguridad y borrar las notas que no necesites.",
+"큰 저장소 (IndexedDB 등, % 제외)":"Almacenamiento grande (IndexedDB, etc.; no incluido en el %)"}
