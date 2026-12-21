@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   {
     "ref": "마가복음 4:1",
-    "trans": "",
+    "trans": "그리고 그가 다시 바닷가에서 가르치기 시작하셨다. 그러자 매우 큰 무리가 그에게로 모여들어, 그가 배에 올라 바다에 앉으시고 온 무리는 바닷가 땅 위에 있었다",
     "words": [
       {
         "g": "Καὶ"
@@ -110,7 +110,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:2",
-    "trans": "",
+    "trans": "그리고 그가 비유들로 그들에게 많은 것을 가르치시며 그의 가르침 가운데 그들에게 말씀하셨다.",
     "words": [
       {
         "g": "Καὶ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:3",
-    "trans": "",
+    "trans": "\"들으라. 보라, 씨 뿌리는 자가 뿌리러 나갔다.",
     "words": [
       {
         "g": "Ἀκούετε."
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:4",
-    "trans": "",
+    "trans": "그리고 뿌릴 때에 일이 일어났으니, 어떤 것은 길가에 떨어지매 새들이 와서 그것을 먹어 버렸다.",
     "words": [
       {
         "g": "καὶ"
@@ -242,7 +242,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:5",
-    "trans": "",
+    "trans": "그리고 다른 것은 흙이 많지 않은 돌밭(페트로데스)에 떨어지매, 흙의 깊이가 없으므로 곧 싹이 났다.",
     "words": [
       {
         "g": "Καὶ"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:6",
-    "trans": "",
+    "trans": "그리고 해가 돋았을 때에 타서(에카우마티스테) 뿌리가 없으므로 말라 버렸다.",
     "words": [
       {
         "g": "καὶ"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:7",
-    "trans": "",
+    "trans": "그리고 다른 것은 가시덤불 속에 떨어지매 가시덤불이 자라 그것을 숨 막히게 하여(쉬네프닉산) 열매를 맺지 못하였다.",
     "words": [
       {
         "g": "Καὶ"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:8",
-    "trans": "",
+    "trans": "그리고 다른 것들은 좋은 땅에 떨어지매 자라고 커져서 열매를 맺었으니, 어떤 것은 삼십 배, 어떤 것은 육십 배, 어떤 것은 백 배가 되었다.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:9",
-    "trans": "",
+    "trans": "그리고 그가 말씀하셨다. \"들을 귀가 있는 자는 들으라.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -520,7 +520,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:10",
-    "trans": "",
+    "trans": "그리고 그가 홀로 계실 때에 그의 둘레에 있는 자들이 열둘과 함께 그 비유들에 대하여 그에게 물었다",
     "words": [
       {
         "g": "Καὶ"
@@ -572,7 +572,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:11",
-    "trans": "",
+    "trans": "그러자 그가 그들에게 말씀하셨다. \"너희에게는 하나님 나라의 비밀(뮈스테리온)이 주어졌으나, 바깥에 있는 저들에게는 모든 것이 비유들로 된다.",
     "words": [
       {
         "g": "Καὶ"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:12",
-    "trans": "",
+    "trans": "이는 '그들이 보기는 보아도 알지 못하고, 듣기는 들어도 깨닫지(쉬니오신) 못하여, 돌이켜 용서받지 못하게 하려 함'이다.\"",
     "words": [
       {
         "g": "ἵνα"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:13",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말씀하셨다. \"너희가 이 비유를 알지 못하느냐? 그러면 어떻게 모든 비유들을 알겠느냐?",
     "words": [
       {
         "g": "Καὶ"
@@ -746,7 +746,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:14",
-    "trans": "",
+    "trans": "씨 뿌리는 자는 말씀(로고스)을 뿌리는 것이다.",
     "words": [
       {
         "g": "Ὁ"
@@ -768,7 +768,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:15",
-    "trans": "",
+    "trans": "그리고 길가에 있는 자들은 이런 자들이니, 말씀이 뿌려지되 그들이 들을 때에 곧 사탄이 와서 그들 안에 뿌려진 말씀을 빼앗아 간다.",
     "words": [
       {
         "g": "οὗτοι"
@@ -853,7 +853,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:16",
-    "trans": "",
+    "trans": "그리고 돌밭에 뿌려진 자들은 이런 자들이니, 그들이 말씀을 들을 때에 곧 기쁨으로 그것을 받으나,",
     "words": [
       {
         "g": "Καὶ"
@@ -914,7 +914,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:17",
-    "trans": "",
+    "trans": "그들 안에 뿌리가 없어 잠시뿐(프로스카이로이)이요, 그 후에 말씀 때문에 환난이나 박해(디오그모스)가 일어나면 곧 걸려 넘어진다.",
     "words": [
       {
         "g": "καὶ"
@@ -978,7 +978,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:18",
-    "trans": "",
+    "trans": "그리고 가시덤불 속에 뿌려진 자들은 다른 이들이니, 이들은 말씀을 들었으나",
     "words": [
       {
         "g": "Καὶ"
@@ -1027,7 +1027,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:19",
-    "trans": "",
+    "trans": "세대의 염려들(메림나이)과 재물의 속임(아파테)과 다른 것들에 대한 욕심들(에피튀미아이)이 들어와 말씀을 숨 막히게 하여 열매 없게(아카르포스) 된다.",
     "words": [
       {
         "g": "καὶ"
@@ -1103,7 +1103,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:20",
-    "trans": "",
+    "trans": "그리고 좋은 땅에 뿌려진 자들은 저들이니, 그들은 말씀을 듣고 받아들여(파라데콘타이) 열매를 맺되 어떤 이는 삼십 배, 어떤 이는 육십 배, 어떤 이는 백 배이다.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1188,7 +1188,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:21",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말씀하셨다. \"등불(뤼크노스)이 됫박(모디오스) 아래나 침상 아래 두려고 오느냐? 등경(뤼크니아) 위에 두려고 (오는 것이) 아니냐?",
     "words": [
       {
         "g": "Καὶ"
@@ -1261,7 +1261,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:22",
-    "trans": "",
+    "trans": "이는 숨겨진 것은 드러나기 위한 것 외에는 없고, 감추어진 것은 드러나게 되기 위한 것 외에는 생기지 않았기 때문이다.",
     "words": [
       {
         "g": "οὐ"
@@ -1316,7 +1316,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:23",
-    "trans": "",
+    "trans": "누구든지 들을 귀가 있거든 들으라.\"",
     "words": [
       {
         "g": "Εἴ"
@@ -1341,7 +1341,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:24",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말씀하셨다. \"너희가 무엇을 듣는지 보라. 너희가 헤아리는 그 척도(메트론)로 너희가 헤아림을 받을 것이요 너희에게 더하여지리라.",
     "words": [
       {
         "g": "Καὶ"
@@ -1393,7 +1393,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:25",
-    "trans": "",
+    "trans": "이는 가진 자는 그에게 주어질 것이요, 가지지 않은 자는 그가 가진 것까지 그에게서 빼앗기리라.\"",
     "words": [
       {
         "g": "ὃς"
@@ -1445,7 +1445,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:26",
-    "trans": "",
+    "trans": "그리고 그가 말씀하셨다. \"하나님의 나라는 이와 같으니, 마치 사람이 씨(스포로스)를 땅에 뿌리고",
     "words": [
       {
         "g": "Καὶ"
@@ -1500,7 +1500,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:27",
-    "trans": "",
+    "trans": "밤낮 자고 일어나는데, 씨가 싹이 나고 자라되 그 자신은 어떻게 그리되는지 알지 못하는 것과 같다.",
     "words": [
       {
         "g": "καὶ"
@@ -1558,7 +1558,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:28",
-    "trans": "",
+    "trans": "땅이 스스로(아우토마테) 열매를 맺되 처음에는 싹이요, 그다음에는 이삭이요, 그다음에는 이삭에 충실한 곡식이다.",
     "words": [
       {
         "g": "αὐτομάτη"
@@ -1607,7 +1607,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:29",
-    "trans": "",
+    "trans": "그런데 열매가 익으면(파라도이) 곧 낫(드레파논)을 대나니, 이는 추수(테리스모스)가 이르렀기 때문이다.\"",
     "words": [
       {
         "g": "ὅταν"
@@ -1653,7 +1653,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:30",
-    "trans": "",
+    "trans": "그리고 그가 말씀하셨다. \"우리가 하나님의 나라를 무엇에 비하며 어떤 비유로 그것을 나타낼까?",
     "words": [
       {
         "g": "Καὶ"
@@ -1702,7 +1702,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:31",
-    "trans": "",
+    "trans": "(그것은) 겨자씨(콕코스 시나페오스) 한 알과 같으니, 그것이 땅에 뿌려질 때에는 땅 위의 모든 씨들보다 작으나,",
     "words": [
       {
         "g": "ὡς"
@@ -1763,7 +1763,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:32",
-    "trans": "",
+    "trans": "뿌려진 후에는 자라서 모든 채소(라카나)보다 커지고 큰 가지들을 내어, 하늘의 새들이 그 그늘 아래 깃들일(카타스케눈) 수 있게 된다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -1845,7 +1845,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:33",
-    "trans": "",
+    "trans": "그리고 그가 이러한 많은 비유들로 그들이 들을 수 있는 대로 그들에게 말씀을 말씀하셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -1885,7 +1885,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:34",
-    "trans": "",
+    "trans": "그리고 비유 없이는 그들에게 말씀하지 않으셨으나, 따로 그 자신의 제자들에게는 모든 것을 풀어 주셨다(에펠뤼엔)",
     "words": [
       {
         "g": "χωρὶς"
@@ -1934,7 +1934,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:35",
-    "trans": "",
+    "trans": "그리고 그날 저녁이 되었을 때에 그가 그들에게 말씀하셨다. \"건너편으로 건너가자.\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1980,7 +1980,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:36",
-    "trans": "",
+    "trans": "그리고 그들이 무리를 남겨두고 그가 배에 계신 그대로 그를 모시고 가니, 다른 배들도 그와 함께 있었다",
     "words": [
       {
         "g": "καὶ"
@@ -2038,7 +2038,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:37",
-    "trans": "",
+    "trans": "그리고 큰 광풍(라일랍스)이 일어나 물결들이 배에 들이쳐서 배가 벌써 가득 차게 되었다",
     "words": [
       {
         "g": "Καὶ"
@@ -2096,7 +2096,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:38",
-    "trans": "",
+    "trans": "그런데 그는 고물(프뤼므나)에서 베개를 베고 주무시고 계셨다. 그러자 그들이 그를 깨우며 그에게 말하였다. \"선생님, 우리가 죽게 된 것을 돌아보지 않으십니까(우 멜레이 소이)?\"",
     "words": [
       {
         "g": "καὶ"
@@ -2169,7 +2169,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:39",
-    "trans": "",
+    "trans": "그러자 그가 깨어 일어나 바람을 꾸짖으시고 바다에게 말씀하셨다. \"잠잠하라, 입을 다물라(페피모소).\" 그러자 바람이 그치고 아주 고요하여졌다(갈레네 메갈레)",
     "words": [
       {
         "g": "Καὶ"
@@ -2233,7 +2233,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:40",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말씀하셨다. \"어찌하여 너희가 겁이 많으냐(데일로이)? 아직도 믿음이 없느냐?\"",
     "words": [
       {
         "g": "Καὶ"
@@ -2267,7 +2267,7 @@ window.__RAW_CHAPTER_DATA['data-linesMark4'] = [
   },
   {
     "ref": "마가복음 4:41",
-    "trans": "",
+    "trans": "그러자 그들이 큰 두려움으로 두려워하여 서로 말하였다. \"그러면 이분이 누구시기에 바람과 바다도 그에게 순종하는가?\"",
     "words": [
       {
         "g": "Καὶ"
