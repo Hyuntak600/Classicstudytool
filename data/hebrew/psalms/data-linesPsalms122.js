@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms122'] = [
   {
     "ref": "시편 122:1",
-    "trans": "",
+    "trans": "올라감의 노래, 다윗의 것. 그들이 나에게 \"여호와의 집에 가자\" 말할 때에 내가 기뻐하였다.",
     "words": [
       {
         "g": "שִׁיר"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms122'] = [
   },
   {
     "ref": "시편 122:2",
-    "trans": "",
+    "trans": "우리의 발이 너의 문들 안에 서 있었다, 예루살렘아.",
     "words": [
       {
         "g": "עֹמְדוֹת"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms122'] = [
   },
   {
     "ref": "시편 122:3",
-    "trans": "",
+    "trans": "예루살렘, 함께 짜인(쉿후브라 라) 성읍처럼 지어진 곳이여,",
     "words": [
       {
         "g": "יְרוּשָׁלִַם"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms122'] = [
   },
   {
     "ref": "시편 122:4",
-    "trans": "",
+    "trans": "거기로 지파들, 야(야흐)의 지파들이 올라가니, 이스라엘에게 증거(에두트)로, 여호와의 이름을 찬양하려는 것이다.",
     "words": [
       {
         "g": "שֶׁשָּׁם"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms122'] = [
   },
   {
     "ref": "시편 122:5",
-    "trans": "",
+    "trans": "거기에 재판을 위한 보좌들이, 다윗의 집의 보좌들이 놓였기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms122'] = [
   },
   {
     "ref": "시편 122:6",
-    "trans": "",
+    "trans": "예루살렘의 평화(셸롬)를 구하라(샤알루). 너를 사랑하는 자들이 평안하리라(이슐라유).",
     "words": [
       {
         "g": "שַׁאֲלוּ"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms122'] = [
   },
   {
     "ref": "시편 122:7",
-    "trans": "",
+    "trans": "너의 성벽 안에 평화가, 너의 궁전들 안에 평안함(샬와)이 있기를.",
     "words": [
       {
         "g": "יְהִי־שָׁלוֹם"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms122'] = [
   },
   {
     "ref": "시편 122:8",
-    "trans": "",
+    "trans": "나의 형제들과 나의 이웃들 때문에 이제 내가 말하리라. \"너의 안에 평화가 있기를.\"",
     "words": [
       {
         "g": "לְמַעַן"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms122'] = [
   },
   {
     "ref": "시편 122:9",
-    "trans": "",
+    "trans": "여호와 우리 하나님의 집 때문에 내가 너의 좋은 것을 구하리라.",
     "words": [
       {
         "g": "לְמַעַן"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms120'] = [
   {
     "ref": "시편 120:1",
-    "trans": "",
+    "trans": "올라감의 노래(쉬르 함마알로트). 나의 고난 중에 내가 여호와께 불렀더니, 그가 나에게 대답하셨다.",
     "words": [
       {
         "g": "שִׁיר"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms120'] = [
   },
   {
     "ref": "시편 120:2",
-    "trans": "",
+    "trans": "여호와여, 거짓의 입술에서, 속임의 혀에서 나의 영혼(나프쉬)을 건지소서.",
     "words": [
       {
         "g": "יְהוָה"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms120'] = [
   },
   {
     "ref": "시편 120:3",
-    "trans": "",
+    "trans": "그가 너에게 무엇을 주며, 너에게 무엇을 더하겠느냐, 속임의 혀야?",
     "words": [
       {
         "g": "מַה־יִּתֵּן"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms120'] = [
   },
   {
     "ref": "시편 120:4",
-    "trans": "",
+    "trans": "용사의 날카로운 화살들과 싸리나무(레타밈)의 숯불이다.",
     "words": [
       {
         "g": "חִצֵּי"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms120'] = [
   },
   {
     "ref": "시편 120:5",
-    "trans": "",
+    "trans": "아, 나에게 화로다, 내가 메섹에 머물고(가르티), 게달의 장막들 곁에 거하였으니.",
     "words": [
       {
         "g": "אוֹיָה־לִי"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms120'] = [
   },
   {
     "ref": "시편 120:6",
-    "trans": "",
+    "trans": "나의 영혼이 평화(샬롬)를 미워하는 자와 함께 오래 거하였다.",
     "words": [
       {
         "g": "רַבַּת"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms120'] = [
   },
   {
     "ref": "시편 120:7",
-    "trans": "",
+    "trans": "나는 평화이나 내가 말할 때에 그들은 전쟁을 위하여 (있다).",
     "words": [
       {
         "g": "אֲנִי־שָׁלוֹם"
