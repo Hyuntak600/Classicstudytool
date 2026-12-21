@@ -21018,5 +21018,65 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
   if (typeof r === 'function') renderVocabHome = window.renderVocabHome = function () { var x = r.apply(this, arguments); try { draw(); } catch (e) {} return x; };
 })();
 </script>
+<style id="sj-vocab10-css">
+/* ===== 운영자 2026-12-21: 저장 공간은 설정(⋯ 메뉴)으로, 책 카드는 한입 크기로 고정, 원그래프 색 손보기 ===== */
+/* 책 카드: 넓이 고정(책이 하나여도 덩그러니 커지지 않게) */
+#view-vocab>#v3Works #vocabWorkList{grid-template-columns:repeat(auto-fill,340px)!important;gap:16px!important;justify-content:start}
+#v3Works .vocab-work-item.vh2-w.v4{grid-template-columns:72px minmax(0,1fr) 92px!important;gap:0 16px!important;padding:14px 16px 14px 14px!important;min-height:0}
+.vh2-w.v4 .v4-cov{width:72px!important;height:108px!important}
+#v3Works .vocab-work-item.vh2-w.v4::before{left:100px!important;top:14px!important;bottom:14px!important}
+#v3Works .vocab-work-item.vh2-w.v4::after{width:72px!important;height:72px!important}
+.vh2-w.v4 .v4-name{font-size:19px!important;padding-left:0!important}
+.vh2-w.v4 .v5-ring{width:92px!important;height:92px!important}
+.vh2-w.v4 .v5-ring .v5-c{font-size:24px!important}
+.vh2-w.v4 .v5-ring .v5-c small{font-size:11px!important;margin-top:2px!important}
+/* 원그래프 색: 외움 = 세이지 초록, 복습할 = 옅은 남색, 둥근 끝 */
+.vh2-w.v4 .v5-ring circle{stroke-width:9!important;stroke-linecap:round!important}
+.vh2-w.v4 .v5-ring .bg{stroke:rgba(255,255,255,.07)!important;stroke-linecap:butt!important}
+.vh2-w.v4 .v5-ring .m{stroke:#A8D5BA!important}
+.vh2-w.v4 .v5-ring .d{stroke:#9DB4F0!important}
+.vh2-w.v4 .v5-ring svg{filter:drop-shadow(0 0 6px rgba(168,213,186,.18))}
+.vh2-w.v4 .v5-ring .v5-c small{color:#A8D5BA!important}
+@media (max-width:560px){#view-vocab>#v3Works #vocabWorkList{grid-template-columns:1fr!important}}
+/* 단어장 화면의 백업·저장 공간은 숨기고 ⋯ 메뉴의 창으로 옮긴다 */
+#view-vocab>#vhMore{display:none!important}
+dialog#sjStoreDlg{padding:0;border:0;border-radius:8px;max-width:460px;width:calc(100% - 28px);overflow:hidden;background:var(--card-bg);color:var(--text-main);box-shadow:0 34px 70px -24px rgba(0,0,0,.5)}
+dialog#sjStoreDlg::backdrop{background:rgba(20,18,16,.5)}
+dialog#sjStoreDlg h2{margin:0;padding:22px 26px 18px;background:#1b1a18;color:#EDE9E2;font:500 21px var(--serif);letter-spacing:.03em}
+dialog#sjStoreDlg .sd-body{padding:16px 26px 22px;max-height:70vh;overflow:auto}
+dialog#sjStoreDlg #vhMore{display:block!important;margin:0!important;padding:0!important;border:0!important;background:none!important}
+dialog#sjStoreDlg #vhMore>summary{display:none}
+dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;border:1px solid var(--border);border-radius:4px;background:none;color:var(--text-main);font:500 14px var(--sans);cursor:pointer}
+</style>
+<script id="sj-vocab10-js">
+/* ⋯ 메뉴에 '백업 · 저장 공간'을 두고, 단어장 화면에 있던 그 칸(#vhMore, 단추·기능 그대로)을 창 안으로 옮겨 보여 준다 */
+(function () {
+  var dlg;
+  function open() {
+    var more = document.getElementById('vhMore'); if (!more) return;
+    if (!dlg) {
+      dlg = document.createElement('dialog'); dlg.id = 'sjStoreDlg'; dlg.setAttribute('aria-labelledby', 'sjStoreH');
+      dlg.innerHTML = '<h2 id="sjStoreH"></h2><div class="sd-body"></div>';
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+      document.body.appendChild(dlg);
+    }
+    dlg.querySelector('h2').textContent = T('백업 · 저장 공간');
+    var body = dlg.querySelector('.sd-body');
+    if (more.parentNode !== body) body.appendChild(more);
+    more.open = true;
+    var c = body.querySelector('.sd-close');
+    if (!c) { c = document.createElement('button'); c.type = 'button'; c.className = 'sd-close'; c.onclick = function () { dlg.close(); }; body.appendChild(c); }
+    c.textContent = T('닫기');
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  window.SJ_openStorage = open;
+  function addMenu() {
+    var menu = document.getElementById('navMoreMenu'); if (!menu || document.getElementById('sjStoreBtn')) return;
+    var b = document.createElement('button'); b.className = 'site-nav-link'; b.id = 'sjStoreBtn'; b.type = 'button'; b.textContent = T('백업 · 저장 공간'); b.onclick = open;
+    var row = menu.querySelector('.nav-more-row'); menu.insertBefore(b, row || null);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addMenu); else addMenu();
+})();
+</script>
 </body>
 </html>
