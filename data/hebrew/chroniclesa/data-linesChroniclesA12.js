@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   {
     "ref": "역대상 12:1",
-    "trans": "",
+    "trans": "그리고 이들은 다윗이 아직 기스의 아들 사울 앞에서 갇혀 있을 때에(아추르) 시글락으로 다윗에게 온 자들이다. 그리고 그들은 용사들 가운데 전쟁을 돕는 자들이었다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:2",
-    "trans": "",
+    "trans": "활을 갖춘 자들(노쉬케 케셰트)로, 오른손과 왼손으로 돌을 던지고 활로 화살을 쏘는 자들이었으니, 사울의 형제들, 베냐민 중에서였다",
     "words": [
       {
         "g": "נֹשְׁקֵי"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:3",
-    "trans": "",
+    "trans": "우두머리 아히에셀과 요아스, 기브아 사람 스마아의 아들들, 그리고 아스마웻의 아들들 여시엘과 벨렛, 그리고 브라가와 아나돗 사람 예후,",
     "words": [
       {
         "g": "הָרֹאשׁ"
@@ -132,7 +132,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:4",
-    "trans": "",
+    "trans": "그리고 기브온 사람 이스마야, 삼십 명 가운데 용사요 삼십 명 위에 (있는 자),",
     "words": [
       {
         "g": "וְיִשְׁמַעְיָה"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:5",
-    "trans": "",
+    "trans": "그리고 예레미야와 야하시엘과 요하난과 그데라 사람 요사밧,",
     "words": [
       {
         "g": "וְיִרְמְיָה"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:6",
-    "trans": "",
+    "trans": "엘루새와 여리못과 브알랴와 스마랴와 하룹 사람 스바댜,",
     "words": [
       {
         "g": "אֶלְעוּזַי"
@@ -201,7 +201,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:7",
-    "trans": "",
+    "trans": "고라 사람들 엘가나와 잇시야와 아사렐과 요에셀과 야소브암,",
     "words": [
       {
         "g": "אֶלְקָנָה"
@@ -226,7 +226,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:8",
-    "trans": "",
+    "trans": "그리고 그돌 출신 여로함의 아들들 요엘라와 스바댜였다",
     "words": [
       {
         "g": "וְיוֹעֵאלָה"
@@ -248,7 +248,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:9",
-    "trans": "",
+    "trans": "그리고 갓 사람 중에서 광야의 요새로 다윗에게 넘어온 자들(니브델루)은 용사들, 전쟁을 위한 군대의 사람들, 큰 방패와 창을 갖춘 자들이었으니, 그들의 얼굴은 사자의 얼굴이요 산들 위의 노루같이 빨랐다",
     "words": [
       {
         "g": "וּמִן־הַגָּדִי"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:10",
-    "trans": "",
+    "trans": "우두머리 에셀, 둘째 오바댜, 셋째 엘리압,",
     "words": [
       {
         "g": "עֵזֶר"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:11",
-    "trans": "",
+    "trans": "넷째 미스만나, 다섯째 예레미야,",
     "words": [
       {
         "g": "מִשְׁמַנָּה"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:12",
-    "trans": "",
+    "trans": "여섯째 앗대, 일곱째 엘리엘,",
     "words": [
       {
         "g": "עַתַּי"
@@ -375,7 +375,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:13",
-    "trans": "",
+    "trans": "여덟째 요하난, 아홉째 엘사밧,",
     "words": [
       {
         "g": "יוֹחָנָן"
@@ -394,7 +394,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:14",
-    "trans": "",
+    "trans": "열째 예레미야, 열한째 막반내였다",
     "words": [
       {
         "g": "יִרְמְיָהוּ"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:15",
-    "trans": "",
+    "trans": "이들은 갓 자손들 중에서 군대의 우두머리들이었다. 하나는 작은 자로 백 명에게, 큰 자는 천 명에게 (해당하였다)",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -450,7 +450,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:16",
-    "trans": "",
+    "trans": "이들은 첫째 달에 요단이 그것의 모든 언덕(기도타우)에 넘칠 때에 그것을 건넌 자들이다. 그리고 그들이 골짜기들의 모든 자를 동쪽과 서쪽으로 쫓아 버렸다",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -499,7 +499,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:17",
-    "trans": "",
+    "trans": "그리고 베냐민과 유다의 자손들 중에서 요새까지 다윗에게 왔다",
     "words": [
       {
         "g": "וַיָּבֹאוּ"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:18",
-    "trans": "",
+    "trans": "그리고 다윗이 그들 앞에 나가서 대답하여 그들에게 말하였다. \"만일 너희가 평화로 나를 돕기 위하여 나에게 왔으면, 나에게 너희와 하나 된 마음(레바브 레야하드)이 있으리라. 그러나 만일 나의 손에 폭력(하마스)이 없는데 나를 나의 대적들에게 속여 넘기려고(레람모트니) (왔으면), 우리 조상들의 하나님께서 보시고 꾸짖으시기를.\"",
     "words": [
       {
         "g": "וַיֵּצֵא"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:19",
-    "trans": "",
+    "trans": "그리고 영이 삼십 명의 우두머리 아마새를 입혔다(라베샤). \"다윗이여, 우리가 당신의 것이요, 이새의 아들이여, 당신과 함께합니다. 평화, 평화가 당신에게, 그리고 평화가 당신을 돕는 자에게. 당신의 하나님께서 당신을 도우시기 때문입니다.\" 그리고 다윗이 그들을 받아들여 그들을 무리의 우두머리들로 삼았다",
     "words": [
       {
         "g": "וְרוּחַ"
@@ -673,7 +673,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:20",
-    "trans": "",
+    "trans": "그리고 므낫세에서 다윗에게 넘어온 자들이 있었으니, 그가 사울을 향하여 전쟁하러 블레셋 사람들과 함께 왔을 때였다. 그러나 그들이 그들을 돕지 않았다, 블레셋 사람들의 군주들(사르네)이 의논하여 그를 보내며 말하기를 \"그가 우리의 머리를 걸고 그의 주 사울에게 넘어가리라\" 하였기 때문이다",
     "words": [
       {
         "g": "וּמִמְּנַשֶּׁה"
@@ -737,7 +737,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:21",
-    "trans": "",
+    "trans": "그가 시글락으로 갈 때에 므낫세에서 그에게 넘어온 자들은 아드나와 요사밧과 여디아엘과 미가엘과 요사밧과 엘리후와 실르대, 므낫세에 속한 천부장들이었다",
     "words": [
       {
         "g": "בְּלֶכְתּוֹ"
@@ -792,7 +792,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:22",
-    "trans": "",
+    "trans": "그리고 그들이 무리에 대하여 다윗을 도왔다, 그들 모두가 용사들이었기 때문이다. 그리고 그들이 군대의 지휘관들이 되었다",
     "words": [
       {
         "g": "וְהֵמָּה"
@@ -829,7 +829,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:23",
-    "trans": "",
+    "trans": "날마다 그를 돕기 위하여 다윗에게 오곤 하였기 때문이다, 하나님의 진같이 큰 진이 될 때까지",
     "words": [
       {
         "g": "כִּי"
@@ -866,7 +866,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:24",
-    "trans": "",
+    "trans": "그리고 이것들은 여호와의 말씀대로 사울의 왕국을 그에게 돌리려고 헤브론으로 다윗에게 온, 군대를 위하여 무장한 자들(할루체 하차바)의 우두머리들의 수이다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -915,7 +915,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:25",
-    "trans": "",
+    "trans": "유다의 자손들은 큰 방패와 창을 든 자가 육천팔백이었고 군대를 위하여 무장하였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -955,7 +955,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:26",
-    "trans": "",
+    "trans": "시므온의 자손들 중에서 군대의 용사들이 칠천백이었다",
     "words": [
       {
         "g": "מִן־בְּנֵי"
@@ -986,7 +986,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:27",
-    "trans": "",
+    "trans": "레위의 자손들 중에서 사천육백이었다",
     "words": [
       {
         "g": "מִן־בְּנֵי"
@@ -1011,7 +1011,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:28",
-    "trans": "",
+    "trans": "그리고 여호야다는 아론의 (집의) 통치자(나기드)였고, 그와 함께 삼천칠백이었다",
     "words": [
       {
         "g": "וִיהוֹיָדָע"
@@ -1042,7 +1042,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:29",
-    "trans": "",
+    "trans": "그리고 사독, 젊은 용사, 그리고 그의 조상의 집의 지휘관 스물둘이었다",
     "words": [
       {
         "g": "וְצָדוֹק"
@@ -1073,7 +1073,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:30",
-    "trans": "",
+    "trans": "그리고 사울의 형제들, 베냐민의 자손들 중에서 삼천이었다. 그리고 지금까지 그들의 대부분이 사울의 집의 지킴을 지키고 있었다",
     "words": [
       {
         "g": "וּמִן־בְּנֵי"
@@ -1116,7 +1116,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:31",
-    "trans": "",
+    "trans": "그리고 에브라임의 자손들 중에서 이만 팔백이었으니, 용사들, 그들의 조상들의 집의 이름 있는 사람들이었다",
     "words": [
       {
         "g": "וּמִן־בְּנֵי"
@@ -1159,7 +1159,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:32",
-    "trans": "",
+    "trans": "그리고 므낫세 지파의 절반 중에서 와서 다윗을 왕으로 삼으려고 이름으로 지명된 자(니크부 베셰모트)가 만 팔천이었다",
     "words": [
       {
         "g": "וּמֵחֲצִי"
@@ -1202,7 +1202,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:33",
-    "trans": "",
+    "trans": "그리고 잇사갈의 자손들 중에서 때들을 분별하는 이해(요데에 비나 라잇팀)가 있어 이스라엘이 무엇을 해야 할지 아는 자들, 그들의 우두머리들이 이백이었고, 그들의 모든 형제들이 그들의 입(명령)에 따랐다",
     "words": [
       {
         "g": "וּמִבְּנֵי"
@@ -1245,7 +1245,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:34",
-    "trans": "",
+    "trans": "스불론 중에서 군대에 나가는 자들, 모든 전쟁 무기로 전쟁을 준비하는 자들이 오만이었으니, 두 마음 없이(벨로 레브 바레브) 대열을 갖추는(라아도르) 자들이었다",
     "words": [
       {
         "g": "מִזְּבֻלוּן"
@@ -1288,7 +1288,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:35",
-    "trans": "",
+    "trans": "그리고 납달리 중에서 지휘관이 천이었고, 그들과 함께 큰 방패와 창을 든 자가 삼만 칠천이었다",
     "words": [
       {
         "g": "וּמִנַּפְתָּלִי"
@@ -1322,7 +1322,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:36",
-    "trans": "",
+    "trans": "그리고 단 사람 중에서 전쟁을 준비하는 자가 이만 팔천육백이었다",
     "words": [
       {
         "g": "וּמִן־הַדָּנִי"
@@ -1350,7 +1350,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:37",
-    "trans": "",
+    "trans": "그리고 아셀 중에서 군대에 나가 전쟁을 준비하는 자가 사만이었다",
     "words": [
       {
         "g": "וּמֵאָשֵׁר"
@@ -1378,7 +1378,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:38",
-    "trans": "",
+    "trans": "그리고 요단 건너편에서 르우벤 사람과 갓 사람과 므낫세 지파의 절반 중에서, 군대의 모든 전쟁 무기를 갖춘 자가 십이만이었다",
     "words": [
       {
         "g": "וּמֵעֵבֶר"
@@ -1427,7 +1427,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:39",
-    "trans": "",
+    "trans": "이 모든 전쟁의 사람들이 대열을 갖추어 온전한 마음(레바브 샬렘)으로 헤브론에 와서 다윗을 온 이스라엘 위에 왕으로 삼으려 하였다. 그리고 또한 이스라엘의 나머지 모두가 다윗을 왕으로 삼으려고 한 마음(레브 에하드)이었다",
     "words": [
       {
         "g": "כָּל־אֵלֶּה"
@@ -1491,7 +1491,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:40",
-    "trans": "",
+    "trans": "그리고 그들이 거기에서 다윗과 함께 사흘을 먹고 마시며 있었으니, 그들의 형제들이 그들을 위하여 준비하였기 때문이다",
     "words": [
       {
         "g": "וַיִּהְיוּ־שָׁם"
@@ -1525,7 +1525,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA12'] = [
   },
   {
     "ref": "역대상 12:41",
-    "trans": "",
+    "trans": "그리고 또한 그들에게 가까운 자들, 잇사갈과 스불론과 납달리까지의 자들이 나귀들과 낙타들과 노새들과 소들 위에 빵, 가루 음식, 무화과 덩이들과 건포도 송이들과 포도주와 기름과 소와 양을 많이 가져왔다, 이스라엘에 기쁨이 있었기 때문이다",
     "words": [
       {
         "g": "וְגַם"
