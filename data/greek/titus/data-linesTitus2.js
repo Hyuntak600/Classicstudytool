@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   {
     "ref": "디도서 2:1",
-    "trans": "",
+    "trans": "그러나 너는 바른 교훈에 맞는 것들을 말하라",
     "words": [
       {
         "g": "Σὺ"
@@ -35,7 +35,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:2",
-    "trans": "",
+    "trans": "늙은 남자들은 절제하며 단정하며 신중하며, 믿음과 사랑과 인내에 건전하게 하고",
     "words": [
       {
         "g": "Πρεσβύτας"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:3",
-    "trans": "",
+    "trans": "늙은 여자들도 이와 같이 행실(카타스테마)이 거룩한 자에게 맞게 하며(히에로프레페이스), 비방하지 않으며, 많은 술의 종이 되지 않으며, 선한 것을 가르치는 자들(칼로디다스칼로이)이 되게 하라",
     "words": [
       {
         "g": "πρεσβύτιδας"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:4",
-    "trans": "",
+    "trans": "이는 그들이 젊은 여자들을 일깨워(소프로니조신) 남편을 사랑하며 자녀를 사랑하며",
     "words": [
       {
         "g": "ἵνα"
@@ -149,7 +149,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:5",
-    "trans": "",
+    "trans": "신중하며 깨끗하며 집안일을 잘하며(오이쿠르구스) 선하며 자기 남편에게 복종하게 하려는 것이니, 이는 하나님의 말씀이 비방을 받지 않게 하려는 것이다",
     "words": [
       {
         "g": "σώφρονας"
@@ -201,7 +201,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:6",
-    "trans": "",
+    "trans": "젊은 남자들도 이와 같이 신중하라고 권하라",
     "words": [
       {
         "g": "Τοὺς"
@@ -223,7 +223,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:7",
-    "trans": "",
+    "trans": "모든 일에 너 자신을 선한 행위들의 본으로 보이며, 가르치는 일에 부패하지 않음(아프토리아)과 단정함과",
     "words": [
       {
         "g": "Περὶ"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:8",
-    "trans": "",
+    "trans": "책망할 것이 없는(아카타그노스톤) 바른 말을 보이라. 이는 반대하는 자가 우리에 관하여 악하게 말할 것이 없어 부끄러워하게(엔트라페) 하려는 것이다",
     "words": [
       {
         "g": "λόγον"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:9",
-    "trans": "",
+    "trans": "종들은 모든 일에 자기 주인에게 복종하여 기쁘게 하며, 말대꾸하지(안틸레곤타스) 않으며",
     "words": [
       {
         "g": "Δούλους"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:10",
-    "trans": "",
+    "trans": "훔쳐 내지(노스피조메누스) 않고, 오히려 모든 선한 신실함을 보이게 하라. 이는 그들이 모든 일에 우리 구원자 하나님의 가르침을 빛나게 하려는(코스모신) 것이다",
     "words": [
       {
         "g": "μὴ"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:11",
-    "trans": "",
+    "trans": "이는 모든 사람에게 구원을 가져오는(소테리오스) 하나님의 은혜가 나타나서(에페파네)",
     "words": [
       {
         "g": "Ἐπεφάνη"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:12",
-    "trans": "",
+    "trans": "우리를 교육하여(파이듀우사), 경건하지 않음과 세상의 욕망들을 부인하고 지금 이 세대에서 신중하고 의롭고 경건하게 살게 하기 때문이니",
     "words": [
       {
         "g": "παιδεύουσα"
@@ -514,7 +514,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:13",
-    "trans": "",
+    "trans": "복된 소망과 우리의 크신 하나님이시요 구원자이신 예수 그리스도의 영광이 나타나기를 기다리게(프로스데코메노이) 한다",
     "words": [
       {
         "g": "προσδεχόμενοι"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:14",
-    "trans": "",
+    "trans": "그가 우리를 위하여 자기 자신을 주셨으니, 이는 우리를 모든 불법에서 속량하시고(뤼트로세타이) 선한 일에 열심을 내는(젤로텐) 자기 소유의 백성(라오스 페리우시오스)을 자기를 위하여 깨끗하게 하시려는 것이다",
     "words": [
       {
         "g": "ὃς"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesTitus2'] = [
   },
   {
     "ref": "디도서 2:15",
-    "trans": "",
+    "trans": "너는 이것들을 말하고 권하고 모든 권위(에피타게)로 책망하라. 아무도 너를 업신여기지(페리프로네이토) 못하게 하라",
     "words": [
       {
         "g": "Ταῦτα"
