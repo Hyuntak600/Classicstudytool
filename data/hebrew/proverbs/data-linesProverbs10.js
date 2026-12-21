@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   {
     "ref": "잠언 10:1",
-    "trans": "",
+    "trans": "솔로몬의 잠언들. 지혜로운 아들은 아버지를 기쁘게 하나, 미련한 아들은 그의 어머니의 슬픔(투가)이다.",
     "words": [
       {
         "g": "מִשְׁלֵי"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:2",
-    "trans": "",
+    "trans": "악의 보물들은 유익하지 않으나, 의는 죽음에서 건진다.",
     "words": [
       {
         "g": "לֹא־יוֹעִילוּ"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:3",
-    "trans": "",
+    "trans": "여호와께서 의인의 영혼을 굶주리게 하지 않으시나, 악인들의 욕망(하왓)은 밀쳐 내신다.",
     "words": [
       {
         "g": "לֹא־יַרְעִיב"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:4",
-    "trans": "",
+    "trans": "게으른 손바닥(카프 레미야)으로 일하는 자는 가난해지나(라쉬), 부지런한 자들(하루침)의 손은 부유하게 한다.",
     "words": [
       {
         "g": "רָאשׁ"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:5",
-    "trans": "",
+    "trans": "여름에 모으는 자는 통찰하는 아들(벤 마스킬)이요, 추수 때에 깊이 잠자는 자(니르담)는 부끄럽게 하는 아들(벤 메비쉬)이다.",
     "words": [
       {
         "g": "אֹגֵר"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:6",
-    "trans": "",
+    "trans": "복들이 의인의 머리에 있으나, 악인들의 입은 폭력(하마스)을 덮는다.",
     "words": [
       {
         "g": "בְּרָכוֹת"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:7",
-    "trans": "",
+    "trans": "의인의 기억(제케르)은 복이 되나, 악인들의 이름은 썩으리라(이르카브).",
     "words": [
       {
         "g": "זֵכֶר"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:8",
-    "trans": "",
+    "trans": "마음이 지혜로운 자는 명령들을 받으나, 입술이 미련한 자(에윌 세파타임)는 넘어지리라(일라베트).",
     "words": [
       {
         "g": "חֲכַם־לֵב"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:9",
-    "trans": "",
+    "trans": "온전함(톰)으로 걷는 자는 안전히 걸으나, 그의 길들을 굽게 하는 자는 알려지리라.",
     "words": [
       {
         "g": "הוֹלֵךְ"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:10",
-    "trans": "",
+    "trans": "눈으로 눈짓하는 자는 고통(앗체벳)을 주고, 입술이 미련한 자는 넘어지리라.",
     "words": [
       {
         "g": "קֹרֵץ"
@@ -280,7 +280,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:11",
-    "trans": "",
+    "trans": "의인의 입은 생명의 샘(메코르 하임)이나, 악인들의 입은 폭력을 덮는다.",
     "words": [
       {
         "g": "מְקוֹר"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:12",
-    "trans": "",
+    "trans": "미움은 다툼들을 일으키나, 사랑은 모든 허물들을 덮는다.",
     "words": [
       {
         "g": "שִׂנְאָה"
@@ -339,7 +339,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:13",
-    "trans": "",
+    "trans": "명철한 자의 입술에서는 지혜가 발견되나, 마음이 없는 자의 등을 위하여는 막대기가 있다.",
     "words": [
       {
         "g": "בְּשִׂפְתֵי"
@@ -367,7 +367,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:14",
-    "trans": "",
+    "trans": "지혜로운 자들은 지식을 간직하나, 미련한 자의 입은 가까운 멸망(메힛타)이다.",
     "words": [
       {
         "g": "חֲכָמִים"
@@ -389,7 +389,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:15",
-    "trans": "",
+    "trans": "부자의 재산은 그의 강한 성읍(키르야트 웃조)이요, 가난한 자들(달림)의 멸망은 그들의 가난(레샴)이다.",
     "words": [
       {
         "g": "הוֹן"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:16",
-    "trans": "",
+    "trans": "의인의 삯(페울라트)은 생명으로 (가고), 악인의 소득(테부아트)은 죄로 (간다).",
     "words": [
       {
         "g": "פְּעֻלַּת"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:17",
-    "trans": "",
+    "trans": "징계를 지키는 자는 생명으로 가는 길(오라흐)이나, 꾸짖음을 버리는 자는 헤매게 한다(마트에).",
     "words": [
       {
         "g": "אֹרַח"
@@ -470,7 +470,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:18",
-    "trans": "",
+    "trans": "미움을 덮는 자는 거짓의 입술이요, 헐뜯음(딥바)을 내보내는 자는 미련한 자이다.",
     "words": [
       {
         "g": "מְכַסֶּה"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:19",
-    "trans": "",
+    "trans": "말들이 많은 데에는 허물이 그치지 않으나, 그의 입술을 막는 자(호세크)는 통찰하는 자이다.",
     "words": [
       {
         "g": "בְּרֹב"
@@ -526,7 +526,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:20",
-    "trans": "",
+    "trans": "의인의 혀는 고른 은이나, 악인들의 마음은 적은 것(키므아트)이다.",
     "words": [
       {
         "g": "כֶּסֶף"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:21",
-    "trans": "",
+    "trans": "의인의 입술은 많은 자들을 먹이나(이르우), 미련한 자들은 마음이 없음으로 죽는다.",
     "words": [
       {
         "g": "שִׂפְתֵי"
@@ -582,7 +582,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:22",
-    "trans": "",
+    "trans": "여호와의 복, 그것이 부유하게 하니, 그것과 함께 그가 고통(에체브)을 더하지 않으신다.",
     "words": [
       {
         "g": "בִּרְכַּת"
@@ -610,7 +610,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:23",
-    "trans": "",
+    "trans": "미련한 자에게는 계략(짐마)을 행하는 것이 웃음 같으나, 명철한 사람(이쉬 테부나)에게는 지혜가 (그러하다).",
     "words": [
       {
         "g": "כִּשְׂחוֹק"
@@ -638,7 +638,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:24",
-    "trans": "",
+    "trans": "악인이 두려워하는 것(메고라트), 그것이 그에게 오고, 의인들의 소원은 그가 주시리라.",
     "words": [
       {
         "g": "מְגוֹרַת"
@@ -666,7 +666,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:25",
-    "trans": "",
+    "trans": "회오리바람이 지나갈 때에 악인은 없어지나, 의인은 영원한 기초이다.",
     "words": [
       {
         "g": "כַּעֲבוֹר"
@@ -694,7 +694,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:26",
-    "trans": "",
+    "trans": "이에 식초 같고 눈에 연기 같으니, 그렇게 게으른 자는 그를 보내는 자들에게 (그러하다).",
     "words": [
       {
         "g": "כַּחֹמֶץ"
@@ -722,7 +722,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:27",
-    "trans": "",
+    "trans": "여호와를 경외하는 것은 날들을 더하나, 악인들의 해들은 짧아지리라.",
     "words": [
       {
         "g": "יִרְאַת"
@@ -750,7 +750,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:28",
-    "trans": "",
+    "trans": "의인들의 기다림(토헬레트)은 기쁨이나, 악인들의 소망은 망하리라.",
     "words": [
       {
         "g": "תּוֹחֶלֶת"
@@ -775,7 +775,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:29",
-    "trans": "",
+    "trans": "여호와의 길은 온전한 자에게 요새(마오즈)이나, 악(아웬)을 행하는 자들에게는 멸망이다.",
     "words": [
       {
         "g": "מָעוֹז"
@@ -803,7 +803,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:30",
-    "trans": "",
+    "trans": "의인은 영원히 흔들리지 않으나, 악인들은 땅에 거하지 못하리라.",
     "words": [
       {
         "g": "צַדִּיק"
@@ -828,7 +828,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:31",
-    "trans": "",
+    "trans": "의인의 입은 지혜를 내나(야누브), 굽은 것들의 혀는 잘리리라.",
     "words": [
       {
         "g": "פִּי־צַדִּיק"
@@ -853,7 +853,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs10'] = [
   },
   {
     "ref": "잠언 10:32",
-    "trans": "",
+    "trans": "의인의 입술은 기쁨(라촌)을 알고, 악인들의 입은 굽은 것들을 (안다).",
     "words": [
       {
         "g": "שִׂפְתֵי"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   {
     "ref": "잠언 12:1",
-    "trans": "",
+    "trans": "징계를 사랑하는 자는 지식을 사랑하나, 꾸짖음을 미워하는 자는 짐승 같다(바아르).",
     "words": [
       {
         "g": "אֹהֵב"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:2",
-    "trans": "",
+    "trans": "좋은 자는 여호와에게서 은총을 얻으나, 계략들의 사람(이쉬 메짐모트)을 그가 악하다 하신다.",
     "words": [
       {
         "g": "טוֹב"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:3",
-    "trans": "",
+    "trans": "사람(아담)은 악으로 굳게 서지 못하나, 의인들의 뿌리는 흔들리지 않는다.",
     "words": [
       {
         "g": "לֹא־יִכּוֹן"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:4",
-    "trans": "",
+    "trans": "힘 있는 여자(에셰트 하일)는 그녀의 남편의 관이나, 부끄럽게 하는 자(메비샤)는 그의 뼈들 속의 썩음 같다.",
     "words": [
       {
         "g": "אֵשֶׁת־חַיִל"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:5",
-    "trans": "",
+    "trans": "의인들의 생각들은 공의이나, 악인들의 지도는 속임이다.",
     "words": [
       {
         "g": "מַחְשְׁבוֹת"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:6",
-    "trans": "",
+    "trans": "악인들의 말들은 피를 위하여 숨어 기다리는 것이나, 곧은 자들의 입은 그들을 건진다.",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:7",
-    "trans": "",
+    "trans": "악인들은 뒤엎어져 없어지나, 의인들의 집은 서 있다.",
     "words": [
       {
         "g": "הָפוֹךְ"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:8",
-    "trans": "",
+    "trans": "그의 통찰(시클로)의 입대로 사람이 칭찬을 받으나, 마음이 굽은 자(나아웨 레브)는 멸시를 받으리라.",
     "words": [
       {
         "g": "לְפִי־שִׂכְלוֹ"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:9",
-    "trans": "",
+    "trans": "낮게 여겨지나 종을 가진 자가, 자기를 높이나 빵이 없는 자보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:10",
-    "trans": "",
+    "trans": "의인은 그의 짐승의 영혼을 알아주나(요데아), 악인들의 긍휼들은 잔혹하다.",
     "words": [
       {
         "g": "יוֹדֵעַ"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:11",
-    "trans": "",
+    "trans": "그의 땅을 가는 자는 빵으로 배부르나, 헛된 것들(레킴)을 쫓는 자는 마음이 없다.",
     "words": [
       {
         "g": "עֹבֵד"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:12",
-    "trans": "",
+    "trans": "악인은 악한 자들의 그물(메초드)을 탐하나, 의인들의 뿌리는 (열매를) 낸다(잇텐).",
     "words": [
       {
         "g": "חָמַד"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:13",
-    "trans": "",
+    "trans": "입술의 허물 속에 악한 자의 덫(모케쉬)이 있으나, 의인은 고난에서 벗어난다.",
     "words": [
       {
         "g": "בְּפֶשַׁע"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:14",
-    "trans": "",
+    "trans": "사람의 입의 열매로 그가 좋은 것으로 배부르고, 사람의 손의 행한 것(게물)이 그에게 돌아오리라.",
     "words": [
       {
         "g": "מִפְּרִי"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:15",
-    "trans": "",
+    "trans": "미련한 자의 길은 그의 눈에 곧으나, 모략을 듣는 자는 지혜롭다.",
     "words": [
       {
         "g": "דֶּרֶךְ"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:16",
-    "trans": "",
+    "trans": "미련한 자의 분노는 그날에 알려지나, 슬기로운 자(아룸)는 수치를 덮는다.",
     "words": [
       {
         "g": "אֱוִיל"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:17",
-    "trans": "",
+    "trans": "진실을 쏟아 내는 자(야피아흐 에무나)는 의를 알리나, 거짓 증인은 속임을 (알린다).",
     "words": [
       {
         "g": "יָפִיחַ"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:18",
-    "trans": "",
+    "trans": "칼의 찌름들처럼 함부로 말하는 자(보테)가 있으나, 지혜로운 자들의 혀는 치료이다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -480,7 +480,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:19",
-    "trans": "",
+    "trans": "진실의 입술은 영원히 굳게 서나, 거짓의 혀는 눈 깜짝할 동안(아드 아르기아)이다.",
     "words": [
       {
         "g": "שְׂפַת־אֱמֶת"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:20",
-    "trans": "",
+    "trans": "악을 꾀하는 자들의 마음에는 속임이 있으나, 평화를 조언하는 자들에게는 기쁨이 있다.",
     "words": [
       {
         "g": "מִרְמָה"
@@ -530,7 +530,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:21",
-    "trans": "",
+    "trans": "의인에게는 어떤 악(아웬)도 닥치지 않으나, 악인들은 악으로 가득하다.",
     "words": [
       {
         "g": "לֹא־יְאֻנֶּה"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:22",
-    "trans": "",
+    "trans": "거짓의 입술은 여호와께서 싫어하시는 것이나, 진실을 행하는 자들은 그의 기뻐하심이다.",
     "words": [
       {
         "g": "תּוֹעֲבַת"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:23",
-    "trans": "",
+    "trans": "슬기로운 사람은 지식을 덮으나, 미련한 자들의 마음은 어리석음을 외친다.",
     "words": [
       {
         "g": "אָדָם"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:24",
-    "trans": "",
+    "trans": "부지런한 자들의 손은 다스리나, 게으름(레미야)은 노역(마스)이 되리라.",
     "words": [
       {
         "g": "יַד־חָרוּצִים"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:25",
-    "trans": "",
+    "trans": "사람의 마음 속의 근심(데아가)은 그것을 숙이게 하나, 좋은 말이 그것을 기쁘게 한다.",
     "words": [
       {
         "g": "דְּאָגָה"
@@ -658,7 +658,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:26",
-    "trans": "",
+    "trans": "의인은 그의 이웃을 정탐하나(야테르, 또는 '이끄나'), 악인들의 길은 그들을 헤매게 한다.",
     "words": [
       {
         "g": "יָתֵר"
@@ -683,7 +683,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:27",
-    "trans": "",
+    "trans": "게으름은 그의 사냥한 것을 굽지 않으나, 부지런한 사람의 재산은 귀하다.",
     "words": [
       {
         "g": "לֹא־יַחֲרֹךְ"
@@ -708,7 +708,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs12'] = [
   },
   {
     "ref": "잠언 12:28",
-    "trans": "",
+    "trans": "의의 길(오라흐)에는 생명이 있고, 길(네티바)의 걸음에는 죽음이 없다(알 마웨트).",
     "words": [
       {
         "g": "בְּאֹרַח־צְדָקָה"

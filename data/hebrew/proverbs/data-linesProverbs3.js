@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   {
     "ref": "잠언 3:1",
-    "trans": "",
+    "trans": "나의 아들아, 나의 가르침(토라티)을 잊지 말고, 나의 명령들을 너의 마음이 간직하라(이초르).",
     "words": [
       {
         "g": "בְּנִי"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:2",
-    "trans": "",
+    "trans": "날들의 길이와 생명의 해들과 평안(샬롬)을 그것들이 너에게 더할 것이기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:3",
-    "trans": "",
+    "trans": "인애와 진실(헤세드 웨에메트)이 너를 떠나지 않게 하라. 그것들을 너의 목에 매고, 너의 마음의 판(루아흐 립베카)에 쓰라.",
     "words": [
       {
         "g": "חֶסֶד"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:4",
-    "trans": "",
+    "trans": "그러면 하나님과 사람(아담)의 눈에 은혜와 좋은 통찰(세켈 토브)을 찾으리라.",
     "words": [
       {
         "g": "וּמְצָא־חֵן"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:5",
-    "trans": "",
+    "trans": "너의 온 마음으로 여호와를 의지하고, 너의 명철에 기대지(티샤엔) 말라.",
     "words": [
       {
         "g": "בְּטַח"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:6",
-    "trans": "",
+    "trans": "너의 모든 길들에서 그를 알라. 그러면 그가 너의 길들(오르호테카)을 곧게 하시리라.",
     "words": [
       {
         "g": "בְּכָל־דְּרָכֶיךָ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:7",
-    "trans": "",
+    "trans": "너의 눈에 지혜롭게 되지 말라. 여호와를 경외하고 악에서 떠나라.",
     "words": [
       {
         "g": "אַל־תְּהִי"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:8",
-    "trans": "",
+    "trans": "그것이 너의 배꼽(샤르레카)에 치료가, 너의 뼈들에 진액(쉭쿠이)이 되리라.",
     "words": [
       {
         "g": "רִפְאוּת"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:9",
-    "trans": "",
+    "trans": "너의 재산으로, 그리고 너의 모든 소출의 첫 열매로 여호와를 공경하라(칵베드).",
     "words": [
       {
         "g": "כַּבֵּד"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:10",
-    "trans": "",
+    "trans": "그러면 너의 곳간들이 풍족함(사바)으로 채워지고, 너의 포도주 틀들이 새 포도주로 넘치리라(이프로추).",
     "words": [
       {
         "g": "וְיִמָּלְאוּ"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:11",
-    "trans": "",
+    "trans": "나의 아들아, 여호와의 징계를 거절하지(팀아스) 말고, 그의 꾸짖음을 싫어하지(타코츠) 말라.",
     "words": [
       {
         "g": "מוּסַר"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:12",
-    "trans": "",
+    "trans": "여호와께서 사랑하시는 자를 그가 꾸짖으시니, 아버지가 그가 기뻐하는 아들을 (꾸짖는 것) 같기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:13",
-    "trans": "",
+    "trans": "복되도다 지혜를 찾은 사람(아담), 명철을 얻는(야피크) 사람은.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:14",
-    "trans": "",
+    "trans": "그것의 장사(사하라)가 은의 장사보다 좋고, 그것의 소득이 순금(하루츠)보다 (좋기) 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:15",
-    "trans": "",
+    "trans": "그것은 진주들(페니님)보다 귀하니, 너의 모든 탐스러운 것들이 그것과 견주어지지 못한다.",
     "words": [
       {
         "g": "יְקָרָה"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:16",
-    "trans": "",
+    "trans": "날들의 길이가 그것의 오른손에, 그것의 왼손에 부와 영광이 있다.",
     "words": [
       {
         "g": "אֹרֶךְ"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:17",
-    "trans": "",
+    "trans": "그것의 길들은 아름다움(노암)의 길들이요, 그것의 모든 길들(네티보테하)은 평화이다.",
     "words": [
       {
         "g": "דְּרָכֶיהָ"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:18",
-    "trans": "",
+    "trans": "그것은 그것을 붙잡는 자들에게 생명나무(에츠 하임)이니, 그것을 굳게 잡는 자는 복되다(메웃샤르).",
     "words": [
       {
         "g": "עֵץ־חַיִּים"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:19",
-    "trans": "",
+    "trans": "여호와께서 지혜로 땅의 기초를 놓으셨고, 명철로 하늘을 굳게 세우셨다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -484,7 +484,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:20",
-    "trans": "",
+    "trans": "그의 지식으로 깊음들(테호모트)이 쪼개졌고, 구름(쉐하킴)이 이슬을 떨어뜨린다.",
     "words": [
       {
         "g": "בְּדַעְתּוֹ"
@@ -506,7 +506,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:21",
-    "trans": "",
+    "trans": "나의 아들아, 그것들이 너의 눈에서 떠나지(얄루주) 않게 하고, 성공(투시야)과 분별을 지키라.",
     "words": [
       {
         "g": "בְּנִי"
@@ -531,7 +531,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:22",
-    "trans": "",
+    "trans": "그러면 그것들이 너의 영혼에 생명이, 너의 목에 은혜가 되리라.",
     "words": [
       {
         "g": "וְיִהְיוּ"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:23",
-    "trans": "",
+    "trans": "그때에 네가 안전히 너의 길을 걸어가고, 너의 발이 부딪히지 않으리라.",
     "words": [
       {
         "g": "אָז"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:24",
-    "trans": "",
+    "trans": "만일 네가 누워도 두려워하지 않으리니, 네가 누우면 너의 잠이 달리라(아레바).",
     "words": [
       {
         "g": "אִם־תִּשְׁכַּב"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:25",
-    "trans": "",
+    "trans": "갑작스러운 두려움(파하드 핏옴)과, 악인들이 오는 멸망(쇼아)을 두려워하지 말라.",
     "words": [
       {
         "g": "אַל־תִּירָא"
@@ -631,7 +631,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:26",
-    "trans": "",
+    "trans": "여호와께서 너의 의지할 것(키슬레카)이 되시고, 너의 발을 덫(레케드)에서 지키시리라.",
     "words": [
       {
         "g": "כִּי־יְהוָה"
@@ -656,7 +656,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:27",
-    "trans": "",
+    "trans": "좋은 것을 그것의 주인들에게서 막지 말라, 그것을 행할 힘이 너의 손에 있을 때에.",
     "words": [
       {
         "g": "אַל־תִּמְנַע־טוֹב"
@@ -681,7 +681,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:28",
-    "trans": "",
+    "trans": "네가 그것을 가지고 있을 때에 너의 이웃에게 \"가라, 그리고 돌아오라, 내일 내가 주리라\" 말하지 말라.",
     "words": [
       {
         "g": "אַל־תֹּאמַר"
@@ -712,7 +712,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:29",
-    "trans": "",
+    "trans": "너의 이웃이 너와 함께 안전히 거하는데 그를 향하여 악을 꾀하지(타하로쉬) 말라.",
     "words": [
       {
         "g": "אַל־תַּחֲרֹשׁ"
@@ -737,7 +737,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:30",
-    "trans": "",
+    "trans": "사람(아담)이 너에게 악을 행하지 않았거든 까닭 없이 그와 다투지 말라.",
     "words": [
       {
         "g": "אַל־תרוב"
@@ -762,7 +762,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:31",
-    "trans": "",
+    "trans": "폭력의 사람(이쉬 하마스)을 부러워하지 말고, 그의 모든 길들을 택하지 말라.",
     "words": [
       {
         "g": "אַל־תְּקַנֵּא"
@@ -784,7 +784,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:32",
-    "trans": "",
+    "trans": "여호와께서 굽은 자(나로즈)를 싫어하시고(토아바), 곧은 자들과 함께 그의 은밀한 사귐(소도)이 있기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -809,7 +809,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:33",
-    "trans": "",
+    "trans": "여호와의 저주가 악인의 집에 있으나, 의인들의 거처는 그가 축복하신다.",
     "words": [
       {
         "g": "מְאֵרַת"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:34",
-    "trans": "",
+    "trans": "비웃는 자들을 그가 비웃으시나, 겸손한 자들(아나윔)에게는 은혜를 주신다.",
     "words": [
       {
         "g": "אִם־לַלֵּצִים"
@@ -856,7 +856,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs3'] = [
   },
   {
     "ref": "잠언 3:35",
-    "trans": "",
+    "trans": "지혜로운 자들은 영광을 상속하나, 미련한 자들은 수치를 높이 든다(메림 칼론).",
     "words": [
       {
         "g": "כָּבוֹד"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   {
     "ref": "잠언 28:1",
-    "trans": "",
+    "trans": "악인들은 쫓는 자가 없어도 달아나나, 의인들은 젊은 사자처럼 담대하다(입타흐).",
     "words": [
       {
         "g": "נָסוּ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:2",
-    "trans": "",
+    "trans": "땅의 허물로 그것의 지휘관들이 많으나, 명철하고 아는 사람으로 그렇게 오래간다.",
     "words": [
       {
         "g": "בְּפֶשַׁע"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:3",
-    "trans": "",
+    "trans": "가난한 자들을 압제하는 가난한 사내(게베르 라쉬)는, 빵이 없게 휩쓸어 가는 비(마타르 소헤프)이다.",
     "words": [
       {
         "g": "גֶּבֶר"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:4",
-    "trans": "",
+    "trans": "가르침(토라)을 버리는 자들은 악인을 칭찬하나, 가르침을 지키는 자들은 그들과 싸운다(이트가루).",
     "words": [
       {
         "g": "עֹזְבֵי"
@@ -124,7 +124,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:5",
-    "trans": "",
+    "trans": "악한 사람들은 공의를 깨닫지 못하나, 여호와를 찾는 자들은 모든 것을 깨닫는다.",
     "words": [
       {
         "g": "אַנְשֵׁי־רָע"
@@ -152,7 +152,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:6",
-    "trans": "",
+    "trans": "그의 온전함으로 걷는 가난한 자가, 길이 굽은 부자(익케쉬 데라카임)보다 낫다.",
     "words": [
       {
         "g": "טוֹב־רָשׁ"
@@ -180,7 +180,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:7",
-    "trans": "",
+    "trans": "가르침을 지키는 자는 명철한 아들이나, 탐식하는 자들의 동무는 그의 아버지를 부끄럽게 한다.",
     "words": [
       {
         "g": "נוֹצֵר"
@@ -211,7 +211,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:8",
-    "trans": "",
+    "trans": "이자(네셰크)와 늘린 것(타르비트)으로 그의 재산을 많게 하는 자는, 가난한 자들을 불쌍히 여기는 자를 위하여 그것을 모은다.",
     "words": [
       {
         "g": "מַרְבֶּה"
@@ -239,7 +239,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:9",
-    "trans": "",
+    "trans": "가르침을 듣지 않으려고 그의 귀를 돌이키는 자, 그의 기도도 싫어하시는 것이다.",
     "words": [
       {
         "g": "מֵסִיר"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:10",
-    "trans": "",
+    "trans": "곧은 자들을 악한 길로 헤매게 하는 자는 그의 구덩이(슈흐토)에 빠지나, 온전한 자들은 좋은 것을 상속하리라.",
     "words": [
       {
         "g": "מַשְׁגֶּה"
@@ -295,7 +295,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:11",
-    "trans": "",
+    "trans": "부자는 그의 눈에 지혜로우나, 명철한 가난한 자는 그를 살핀다(야흐케렌누).",
     "words": [
       {
         "g": "חָכָם"
@@ -323,7 +323,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:12",
-    "trans": "",
+    "trans": "의인들이 크게 기뻐할 때에 영광(티프아레트)이 크나, 악인들이 일어날 때에 사람이 숨긴다(예훗파스).",
     "words": [
       {
         "g": "בַּעֲלֹץ"
@@ -354,7 +354,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:13",
-    "trans": "",
+    "trans": "그의 허물들을 덮는 자는 형통하지 못하나, 고백하고 버리는 자는 긍휼을 입으리라(예루함).",
     "words": [
       {
         "g": "מְכַסֶּה"
@@ -382,7 +382,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:14",
-    "trans": "",
+    "trans": "복되도다 항상 두려워하는 사람(아담)은. 그러나 그의 마음을 굳게 하는 자는 악에 빠지리라.",
     "words": [
       {
         "g": "אַשְׁרֵי"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:15",
-    "trans": "",
+    "trans": "울부짖는 사자와 덤벼드는 곰(도브 쇼케크), 가난한 백성 위의 악한 다스리는 자가 (그러하다).",
     "words": [
       {
         "g": "אֲרִי־נֹהֵם"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:16",
-    "trans": "",
+    "trans": "명철이 모자란 지도자(나기드)는 압제들이 많으나, 이익을 미워하는 자는 날들을 길게 하리라.",
     "words": [
       {
         "g": "נָגִיד"
@@ -475,7 +475,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:17",
-    "trans": "",
+    "trans": "영혼의 피로 짓눌린 사람(아담 아쉬크)은 구덩이까지 달아나리니, 그를 붙잡지 말라.",
     "words": [
       {
         "g": "אָדָם"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:18",
-    "trans": "",
+    "trans": "온전하게 걷는 자는 구원받으나, 두 길로 굽게 가는 자(네엑카쉬 데라카임)는 하나에서 넘어지리라.",
     "words": [
       {
         "g": "הוֹלֵךְ"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:19",
-    "trans": "",
+    "trans": "그의 땅을 가는 자는 빵으로 배부르나, 헛된 것들을 쫓는 자는 가난으로 배부르리라.",
     "words": [
       {
         "g": "עֹבֵד"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:20",
-    "trans": "",
+    "trans": "신실한 사람(이쉬 에무노트)은 복들이 많으나, 부유하게 되려고 서두르는 자는 죄 없다 함을 받지 못하리라.",
     "words": [
       {
         "g": "אִישׁ"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:21",
-    "trans": "",
+    "trans": "얼굴을 알아보는 것은 좋지 않으니, 빵 한 조각 때문에 사내가 허물을 범하리라.",
     "words": [
       {
         "g": "הַכֵּר־פָּנִים"
@@ -600,7 +600,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:22",
-    "trans": "",
+    "trans": "눈이 악한 사람(이쉬 라 아인)은 재산을 향하여 서두르나(니브할), 궁핍(헤세르)이 그에게 올 것을 알지 못한다.",
     "words": [
       {
         "g": "נִבֳהָל"
@@ -631,7 +631,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:23",
-    "trans": "",
+    "trans": "사람을 책망하는 자는 나중에, 혀로 매끄럽게 하는 자보다 은혜를 더 얻으리라.",
     "words": [
       {
         "g": "מוֹכִיחַ"
@@ -659,7 +659,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:24",
-    "trans": "",
+    "trans": "그의 아버지와 그의 어머니를 빼앗고 \"허물이 아니다\" 말하는 자는, 멸망시키는 사람의 동무이다.",
     "words": [
       {
         "g": "גּוֹזֵל"
@@ -693,7 +693,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:25",
-    "trans": "",
+    "trans": "영혼이 넓은 자(레하브 네페쉬, 곧 욕심 많은 자)는 다툼을 일으키나, 여호와를 의지하는 자는 기름지게 되리라.",
     "words": [
       {
         "g": "רְחַב־נֶפֶשׁ"
@@ -718,7 +718,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:26",
-    "trans": "",
+    "trans": "그의 마음을 의지하는 자, 그는 미련한 자이나, 지혜로 걷는 자, 그는 벗어나리라.",
     "words": [
       {
         "g": "בּוֹטֵחַ"
@@ -749,7 +749,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:27",
-    "trans": "",
+    "trans": "가난한 자에게 주는 자는 궁핍이 없으나, 그의 눈을 가리는 자(마알림)는 많은 저주를 (받으리라).",
     "words": [
       {
         "g": "נוֹתֵן"
@@ -777,7 +777,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs28'] = [
   },
   {
     "ref": "잠언 28:28",
-    "trans": "",
+    "trans": "악인들이 일어날 때에 사람이 숨으나, 그들이 망할 때에 의인들이 많아진다.",
     "words": [
       {
         "g": "בְּקוּם"

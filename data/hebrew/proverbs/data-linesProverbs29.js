@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   {
     "ref": "잠언 29:1",
-    "trans": "",
+    "trans": "책망을 받으면서 목을 굳게 하는 사람(이쉬 토카호트 마크쉐 오레프)은, 갑자기 깨어지고 치료가 없으리라.",
     "words": [
       {
         "g": "אִישׁ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:2",
-    "trans": "",
+    "trans": "의인들이 많아지면 백성이 기뻐하나, 악인이 다스리면 백성이 탄식한다.",
     "words": [
       {
         "g": "בִּרְבוֹת"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:3",
-    "trans": "",
+    "trans": "지혜를 사랑하는 사람은 그의 아버지를 기쁘게 하나, 음행하는 여자들과 사귀는 자는 재산을 잃는다(예압베드).",
     "words": [
       {
         "g": "אִישׁ־אֹהֵב"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:4",
-    "trans": "",
+    "trans": "왕은 공의로 땅을 세우나, 예물들의 사람(이쉬 테루모트)은 그것을 허문다.",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -118,7 +118,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:5",
-    "trans": "",
+    "trans": "그의 이웃에게 아첨하는 사내(게베르 마하리크)는 그의 걸음 위에 그물을 편다.",
     "words": [
       {
         "g": "גֶּבֶר"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:6",
-    "trans": "",
+    "trans": "악한 사람의 허물에는 덫이 있으나, 의인은 환호하고 기뻐한다.",
     "words": [
       {
         "g": "בְּפֶשַׁע"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:7",
-    "trans": "",
+    "trans": "의인은 가난한 자들의 소송을 알아주나(요데아), 악인은 지식을 깨닫지 못한다.",
     "words": [
       {
         "g": "יֹדֵעַ"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:8",
-    "trans": "",
+    "trans": "비웃는 사람들(안셰 라촌)은 성읍을 불어 일으키나(야피후), 지혜로운 자들은 코(분노)를 돌이킨다.",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:9",
-    "trans": "",
+    "trans": "지혜로운 사람이 미련한 사람과 재판하면, 그가 노하든지 웃든지 쉼(나하트)이 없다.",
     "words": [
       {
         "g": "אִישׁ־חָכָם"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:10",
-    "trans": "",
+    "trans": "피의 사람들은 온전한 자를 미워하나, 곧은 자들은 그의 영혼을 구한다.",
     "words": [
       {
         "g": "אַנְשֵׁי"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:11",
-    "trans": "",
+    "trans": "미련한 자는 그의 모든 영(루호)을 내보내나, 지혜로운 자는 뒤에서 그것을 잠잠하게 한다(예샵브헨나).",
     "words": [
       {
         "g": "כָּל־רוּחוֹ"
@@ -308,7 +308,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:12",
-    "trans": "",
+    "trans": "거짓의 말에 주의하는 다스리는 자는, 그의 모든 섬기는 자들이 악하다.",
     "words": [
       {
         "g": "מֹשֵׁל"
@@ -330,7 +330,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:13",
-    "trans": "",
+    "trans": "가난한 자와 압제하는 사람(이쉬 테카킴)이 만나니, 그 둘의 눈을 밝히시는 이는 여호와이시다.",
     "words": [
       {
         "g": "רָשׁ"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:14",
-    "trans": "",
+    "trans": "진실로 가난한 자들을 재판하는 왕은, 그의 보좌가 영원히 굳게 서리라.",
     "words": [
       {
         "g": "מֶלֶךְ"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:15",
-    "trans": "",
+    "trans": "막대기와 책망은 지혜를 주나, 내버려 둔 아이(나아르 메슐라흐)는 그의 어머니를 부끄럽게 한다.",
     "words": [
       {
         "g": "שֵׁבֶט"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:16",
-    "trans": "",
+    "trans": "악인들이 많아지면 허물이 많아지나, 의인들은 그들의 넘어짐을 보리라.",
     "words": [
       {
         "g": "בִּרְבוֹת"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:17",
-    "trans": "",
+    "trans": "너의 아들을 징계하라, 그러면 그가 너를 쉬게 하고, 너의 영혼에 맛있는 것들(마아단님)을 주리라.",
     "words": [
       {
         "g": "יַסֵּר"
@@ -467,7 +467,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:18",
-    "trans": "",
+    "trans": "환상(하존)이 없으면 백성이 제멋대로 되나(입파라), 가르침을 지키는 자는 복되다.",
     "words": [
       {
         "g": "בְּאֵין"
@@ -495,7 +495,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:19",
-    "trans": "",
+    "trans": "말로는 종이 징계를 받지 않으니, 그가 깨달아도 대답하지 않기 때문이다.",
     "words": [
       {
         "g": "בִּדְבָרִים"
@@ -520,7 +520,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:20",
-    "trans": "",
+    "trans": "그의 말들에 서두르는 사람을 네가 보았느냐? 그보다 미련한 자에게 소망이 더 있다.",
     "words": [
       {
         "g": "חָזִיתָ"
@@ -548,7 +548,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:21",
-    "trans": "",
+    "trans": "젊을 때부터 그의 종을 응석받이로 기르는 자(메팟넥), 그의 나중에 그가 아들 노릇(마논)을 하리라.",
     "words": [
       {
         "g": "מְפַנֵּק"
@@ -573,7 +573,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:22",
-    "trans": "",
+    "trans": "코(분노)의 사람은 다툼을 일으키고, 분노의 주인은 허물이 많다.",
     "words": [
       {
         "g": "אִישׁ־אַף"
@@ -598,7 +598,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:23",
-    "trans": "",
+    "trans": "사람의 교만(가아와트)은 그를 낮추나, 영이 낮은 자(셰팔 루아흐)는 영광을 붙잡으리라.",
     "words": [
       {
         "g": "גַּאֲוַת"
@@ -623,7 +623,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:24",
-    "trans": "",
+    "trans": "도둑과 나누는 자는 그의 영혼을 미워하는 것이니, 저주(알라)를 들어도 그가 알리지 않는다.",
     "words": [
       {
         "g": "חוֹלֵק"
@@ -654,7 +654,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:25",
-    "trans": "",
+    "trans": "사람에 대한 떨림(헤르다트 아담)은 덫을 놓으나, 여호와를 의지하는 자는 높이 들리리라.",
     "words": [
       {
         "g": "חֶרְדַּת"
@@ -682,7 +682,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:26",
-    "trans": "",
+    "trans": "많은 자들이 다스리는 자의 얼굴을 구하나, 사람의 판결은 여호와에게서 (온다).",
     "words": [
       {
         "g": "רַבִּים"
@@ -704,7 +704,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs29'] = [
   },
   {
     "ref": "잠언 29:27",
-    "trans": "",
+    "trans": "불의한 사람(이쉬 아웰)은 의인들이 싫어하는 것이요, 길이 곧은 자는 악인이 싫어하는 것이다.",
     "words": [
       {
         "g": "תּוֹעֲבַת"

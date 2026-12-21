@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   {
     "ref": "잠언 2:1",
-    "trans": "",
+    "trans": "나의 아들아, 만일 네가 나의 말들을 받고, 나의 명령들을 너와 함께 간직하면(티츠폰),",
     "words": [
       {
         "g": "בְּנִי"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:2",
-    "trans": "",
+    "trans": "너의 귀를 지혜에 기울이고, 너의 마음을 명철(테부나)에 기울이면,",
     "words": [
       {
         "g": "לְהַקְשִׁיב"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:3",
-    "trans": "",
+    "trans": "참으로 만일 네가 깨달음(비나)을 부르고, 명철에게 너의 소리를 내면,",
     "words": [
       {
         "g": "כִּי"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:4",
-    "trans": "",
+    "trans": "만일 네가 그것을 은처럼 구하고, 숨겨진 보물처럼 그것을 찾으면(타흐페센나),",
     "words": [
       {
         "g": "אִם־תְּבַקְשֶׁנָּה"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:5",
-    "trans": "",
+    "trans": "그때에 네가 여호와를 경외하는 것을 깨닫고, 하나님을 아는 지식을 찾으리라.",
     "words": [
       {
         "g": "אָז"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:6",
-    "trans": "",
+    "trans": "여호와께서 지혜를 주시고, 그의 입에서 지식과 명철이 (나오기) 때문이다.",
     "words": [
       {
         "g": "כִּי־יְהוָה"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:7",
-    "trans": "",
+    "trans": "그가 곧은 자들을 위하여 성공(투시야)을 간직하시니, 온전하게 걷는 자들에게 방패시다,",
     "words": [
       {
         "g": "וצפן"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:8",
-    "trans": "",
+    "trans": "공의의 길들(오르호트 미쉬파트)을 지키시고, 그의 경건한 자들(하시다우)의 길을 보호하시려는 것이다.",
     "words": [
       {
         "g": "לִנְצֹר"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:9",
-    "trans": "",
+    "trans": "그때에 네가 의와 공의와 곧음들, 모든 좋은 길(마갈 토브)을 깨달으리라.",
     "words": [
       {
         "g": "אָז"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:10",
-    "trans": "",
+    "trans": "지혜가 너의 마음에 들어오고, 지식이 너의 영혼에 즐거우리니(인암),",
     "words": [
       {
         "g": "כִּי־תָבוֹא"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:11",
-    "trans": "",
+    "trans": "분별(메짐마)이 너를 지키고, 명철이 너를 보호하여,",
     "words": [
       {
         "g": "מְזִמָּה"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:12",
-    "trans": "",
+    "trans": "너를 악한 길에서, 굽은 것들(타흐푸코트)을 말하는 사람에게서 건지리라,",
     "words": [
       {
         "g": "לְהַצִּילְךָ"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:13",
-    "trans": "",
+    "trans": "곧음의 길들을 버리고 어둠의 길들로 걸어가는 자들,",
     "words": [
       {
         "g": "הַעֹזְבִים"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:14",
-    "trans": "",
+    "trans": "악을 행하기를 기뻐하고, 악의 굽은 것들로 즐거워하는 자들,",
     "words": [
       {
         "g": "הַשְּׂמֵחִים"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:15",
-    "trans": "",
+    "trans": "그들의 길들이 굽고, 그들의 길(마겔로탐)이 비뚤어진(넬로짐) 자들에게서.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -369,7 +369,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:16",
-    "trans": "",
+    "trans": "너를 낯선 여자(잇샤 자라)에게서, 그녀의 말들로 매끄럽게 하는 이방 여자(노크리야)에게서 건지리라,",
     "words": [
       {
         "g": "לְהַצִּילְךָ"
@@ -394,7 +394,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:17",
-    "trans": "",
+    "trans": "그녀의 젊을 때의 동무(알루프)를 버리고, 그녀의 하나님의 언약을 잊은 자에게서.",
     "words": [
       {
         "g": "הַעֹזֶבֶת"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:18",
-    "trans": "",
+    "trans": "그녀의 집은 죽음으로, 그녀의 길들은 그늘들(레파임)로 기울어지기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -444,7 +444,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:19",
-    "trans": "",
+    "trans": "그녀에게 들어가는 모든 자들이 돌아오지 못하고, 생명의 길들에 이르지 못한다.",
     "words": [
       {
         "g": "כָּל־בָּאֶיהָ"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:20",
-    "trans": "",
+    "trans": "그러므로 너는 좋은 자들의 길에서 걷고, 의인들의 길들을 지키리라.",
     "words": [
       {
         "g": "לְמַעַן"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:21",
-    "trans": "",
+    "trans": "곧은 자들이 땅에 거하고, 온전한 자들이 그 안에 남을 것이기 때문이다.",
     "words": [
       {
         "g": "כִּי־יְשָׁרִים"
@@ -522,7 +522,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs2'] = [
   },
   {
     "ref": "잠언 2:22",
-    "trans": "",
+    "trans": "그러나 악인들은 땅에서 끊어지고, 배신하는 자들(보그딤)은 그것에서 뽑히리라.",
     "words": [
       {
         "g": "וּרְשָׁעִים"

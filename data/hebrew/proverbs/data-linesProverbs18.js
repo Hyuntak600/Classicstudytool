@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   {
     "ref": "잠언 18:1",
-    "trans": "",
+    "trans": "갈라져 나간 자(니프라드)는 욕망을 구하니, 모든 성공(투시야)에 맞서 터져 나온다(이트갈라).",
     "words": [
       {
         "g": "לְתַאֲוָה"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:2",
-    "trans": "",
+    "trans": "미련한 자는 명철을 기뻐하지 않고, 오직 그의 마음을 드러내기를 (기뻐한다).",
     "words": [
       {
         "g": "לֹא־יַחְפֹּץ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:3",
-    "trans": "",
+    "trans": "악인이 오면 멸시도 오고, 수치와 함께 모욕이 (온다).",
     "words": [
       {
         "g": "בְּבוֹא־רָשָׁע"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:4",
-    "trans": "",
+    "trans": "사람의 입의 말들은 깊은 물이요, 지혜의 샘(메코르 호크마)은 넘쳐흐르는 시내이다.",
     "words": [
       {
         "g": "מַיִם"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:5",
-    "trans": "",
+    "trans": "악인의 얼굴을 들어 주는 것은 좋지 않으니, 재판에서 의인을 밀어내는 것이다.",
     "words": [
       {
         "g": "שְׂאֵת"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:6",
-    "trans": "",
+    "trans": "미련한 자의 입술은 다툼으로 들어가고, 그의 입은 매질(마할루모트)을 부른다.",
     "words": [
       {
         "g": "שִׂפְתֵי"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:7",
-    "trans": "",
+    "trans": "미련한 자의 입은 그의 멸망이요, 그의 입술은 그의 영혼의 덫이다.",
     "words": [
       {
         "g": "פִּי־כְסִיל"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:8",
-    "trans": "",
+    "trans": "속삭이는 자의 말들은 맛있는 음식들(미트라할밈) 같으니, 그것들이 배의 방들로 내려간다.",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:9",
-    "trans": "",
+    "trans": "또한 그의 일에 게으른 자(미트라페)는 멸망시키는 자(바알 마쉬히트)의 형제이다.",
     "words": [
       {
         "g": "גַּם"
@@ -231,7 +231,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:10",
-    "trans": "",
+    "trans": "여호와의 이름은 견고한 망대(믹달 오즈)이니, 의인이 그 안으로 달려가 높이 들린다(니스갑).",
     "words": [
       {
         "g": "מִגְדַּל־עֹז"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:11",
-    "trans": "",
+    "trans": "부자의 재산은 그의 강한 성읍이요, 그의 생각(마스키토)에는 높은 성벽 같다.",
     "words": [
       {
         "g": "הוֹן"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:12",
-    "trans": "",
+    "trans": "깨어짐 앞에 사람의 마음이 높아지고, 영광 앞에 겸손이 있다.",
     "words": [
       {
         "g": "לִפְנֵי־שֶׁבֶר"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:13",
-    "trans": "",
+    "trans": "듣기 전에 대답하는 자, 그것이 그에게 어리석음이요 수치이다.",
     "words": [
       {
         "g": "מֵשִׁיב"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:14",
-    "trans": "",
+    "trans": "사람의 영은 그의 병을 견디나, 상한 영은 누가 지겠느냐?",
     "words": [
       {
         "g": "רוּחַ־אִישׁ"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:15",
-    "trans": "",
+    "trans": "명철한 자의 마음은 지식을 얻고, 지혜로운 자들의 귀는 지식을 찾는다.",
     "words": [
       {
         "g": "לֵב"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:16",
-    "trans": "",
+    "trans": "사람의 선물(맛탄)은 그를 위하여 넓히고, 큰 자들 앞으로 그를 인도한다.",
     "words": [
       {
         "g": "מַתָּן"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:17",
-    "trans": "",
+    "trans": "그의 소송에서 처음인 자가 의로워 보이나, 그의 이웃이 와서 그를 살핀다(하카로).",
     "words": [
       {
         "g": "צַדִּיק"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:18",
-    "trans": "",
+    "trans": "제비(고랄)는 다툼들을 그치게 하고, 강한 자들 사이를 가른다(야프리드).",
     "words": [
       {
         "g": "מִדְיָנִים"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:19",
-    "trans": "",
+    "trans": "배신당한 형제는 강한 성읍보다 (얻기 어렵고), 다툼들은 성채의 빗장 같다.",
     "words": [
       {
         "g": "אָח"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:20",
-    "trans": "",
+    "trans": "사람의 입의 열매로 그의 배가 배부르고, 그의 입술의 소출로 그가 배부르리라.",
     "words": [
       {
         "g": "מִפְּרִי"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:21",
-    "trans": "",
+    "trans": "죽음과 생명이 혀의 손에 있으니, 그것을 사랑하는 자들이 그것의 열매를 먹으리라.",
     "words": [
       {
         "g": "מָוֶת"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:22",
-    "trans": "",
+    "trans": "아내를 찾은 자는 좋은 것을 찾았고, 여호와에게서 은총을 얻었다.",
     "words": [
       {
         "g": "מָצָא"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:23",
-    "trans": "",
+    "trans": "가난한 자는 간구들로 말하나, 부자는 거칠게(아조트) 대답한다.",
     "words": [
       {
         "g": "תַּחֲנוּנִים"
@@ -593,7 +593,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs18'] = [
   },
   {
     "ref": "잠언 18:24",
-    "trans": "",
+    "trans": "친구들이 많은 사람은 깨어지게 되나(레히트로에아), 형제보다 가까이 붙는(다베크) 사랑하는 자가 있다.",
     "words": [
       {
         "g": "אִישׁ"

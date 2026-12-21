@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   {
     "ref": "잠언 5:1",
-    "trans": "",
+    "trans": "나의 아들아, 나의 지혜에 주의하라. 나의 명철에 너의 귀를 기울이라,",
     "words": [
       {
         "g": "בְּנִי"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:2",
-    "trans": "",
+    "trans": "분별(메짐모트)을 지키고, 너의 입술이 지식을 간직하게 하려는 것이다.",
     "words": [
       {
         "g": "לִשְׁמֹר"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:3",
-    "trans": "",
+    "trans": "낯선 여자(자라)의 입술은 꿀이 떨어지고, 그녀의 입천장은 기름보다 매끄럽기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:4",
-    "trans": "",
+    "trans": "그러나 그녀의 나중은 쑥(라아나)처럼 쓰고, 양날 칼처럼 날카롭다.",
     "words": [
       {
         "g": "וְאַחֲרִיתָהּ"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:5",
-    "trans": "",
+    "trans": "그녀의 발은 죽음으로 내려가고, 그녀의 걸음은 스올을 붙잡는다.",
     "words": [
       {
         "g": "רַגְלֶיהָ"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:6",
-    "trans": "",
+    "trans": "생명의 길을 그녀가 평탄하게 하지 않으니(펜 테팔레스), 그녀의 길들이 헤매나 그녀는 알지 못한다.",
     "words": [
       {
         "g": "אֹרַח"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:7",
-    "trans": "",
+    "trans": "그리고 이제 아들들아, 나에게 들으라. 그리고 나의 입의 말들에서 떠나지 말라.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:8",
-    "trans": "",
+    "trans": "너의 길을 그녀에게서 멀리하고, 그녀의 집의 문에 가까이 가지 말라,",
     "words": [
       {
         "g": "הַרְחֵק"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:9",
-    "trans": "",
+    "trans": "너의 존귀(호데카)를 다른 자들에게, 너의 해들을 잔혹한 자(아크자리)에게 주지 않도록,",
     "words": [
       {
         "g": "פֶּן־תִּתֵּן"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:10",
-    "trans": "",
+    "trans": "낯선 자들이 너의 힘(코헤카)으로 배부르고, 너의 수고가 이방인의 집에 (가지) 않도록,",
     "words": [
       {
         "g": "פֶּן־יִשְׂבְּעוּ"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:11",
-    "trans": "",
+    "trans": "그리고 너의 나중에 네가 신음하지 않도록, 너의 살과 너의 육체가 다할 때에,",
     "words": [
       {
         "g": "וְנָהַמְתָּ"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:12",
-    "trans": "",
+    "trans": "그리고 네가 말하기를 \"어찌하여 내가 징계를 미워하였고, 나의 마음이 꾸짖음을 멸시하였던가?",
     "words": [
       {
         "g": "וְאָמַרְתָּ"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:13",
-    "trans": "",
+    "trans": "그리고 내가 나를 가르치는 자들의 소리를 듣지 않았고, 나를 가르치는 자들(메람메다이)에게 나의 귀를 기울이지 않았다.",
     "words": [
       {
         "g": "וְלֹא־שָׁמַעְתִּי"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:14",
-    "trans": "",
+    "trans": "회중과 무리(카할 웨에다) 가운데서 내가 거의 모든 악 속에 있었다\" 하지 않도록.",
     "words": [
       {
         "g": "כִּמְעַט"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:15",
-    "trans": "",
+    "trans": "너의 우물(보르카)에서 물을 마시고, 너의 샘(베에레카) 가운데서 흐르는 물을 (마시라).",
     "words": [
       {
         "g": "שְׁתֵה־מַיִם"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:16",
-    "trans": "",
+    "trans": "너의 샘들이 바깥으로, 물의 시내들이 광장들로 넘쳐 흘러야 하겠느냐?",
     "words": [
       {
         "g": "יָפוּצוּ"
@@ -394,7 +394,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:17",
-    "trans": "",
+    "trans": "그것들이 너 홀로를 위한 것이 되게 하고, 너와 함께 낯선 자들을 위한 것이 되지 않게 하라.",
     "words": [
       {
         "g": "יִהְיוּ־לְךָ"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:18",
-    "trans": "",
+    "trans": "너의 샘(메코르카)이 복을 받게 하고, 너의 젊을 때의 아내로 기뻐하라,",
     "words": [
       {
         "g": "יְהִי־מְקוֹרְךָ"
@@ -438,7 +438,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:19",
-    "trans": "",
+    "trans": "사랑스러운 암사슴(아옐레트 아하빔)과 은혜로운 산양(야알라트 헨)이니, 그녀의 젖가슴이 모든 때에 너를 흠뻑 적시게 하고, 그녀의 사랑으로 네가 항상 길을 잃게(티쉬게) 하라.",
     "words": [
       {
         "g": "אַיֶּלֶת"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:20",
-    "trans": "",
+    "trans": "그리고 어찌하여 나의 아들아, 네가 낯선 여자로 길을 잃고, 이방 여자의 품을 껴안겠느냐?",
     "words": [
       {
         "g": "וְלָמָּה"
@@ -500,7 +500,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:21",
-    "trans": "",
+    "trans": "사람의 길들은 여호와의 눈 앞에 있으니, 그가 그의 모든 길들(마겔로타우)을 평탄하게 살피시기(메팔레스) 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:22",
-    "trans": "",
+    "trans": "그의 죄악들이 악인을 잡고, 그의 죄의 줄들(헤블레)로 그가 붙들리리라.",
     "words": [
       {
         "g": "עַווֹנוֹתָיו"
@@ -553,7 +553,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs5'] = [
   },
   {
     "ref": "잠언 5:23",
-    "trans": "",
+    "trans": "그는 징계 없이 죽고, 그의 어리석음의 많음 속에서 길을 잃으리라(이쉬게).",
     "words": [
       {
         "g": "הוּא"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   {
     "ref": "잠언 23:1",
-    "trans": "",
+    "trans": "네가 다스리는 자와 함께 먹으려고 앉거든, 네 앞에 있는 것을 깊이 살피라(빈 타빈).",
     "words": [
       {
         "g": "כִּי־תֵשֵׁב"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:2",
-    "trans": "",
+    "trans": "만일 네가 영혼의 주인(바알 네페쉬, 곧 식욕이 강한 자)이거든, 너의 목구멍에 칼을 두라.",
     "words": [
       {
         "g": "וְשַׂמְתָּ"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:3",
-    "trans": "",
+    "trans": "그의 맛있는 음식들(맛트암모타우)을 탐하지 말라, 그것은 속이는 빵이다.",
     "words": [
       {
         "g": "אַל־תִּתְאָו"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:4",
-    "trans": "",
+    "trans": "부유하게 되려고 수고하지 말고, 너의 명철에서 그치라.",
     "words": [
       {
         "g": "אַל־תִּיגַע"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:5",
-    "trans": "",
+    "trans": "네가 너의 눈을 그것 위로 날리겠느냐(하타이프)? 그것이 없으니, 참으로 그것이 독수리처럼 날개를 스스로 만들어 하늘로 날아가리라.",
     "words": [
       {
         "g": "התעוף"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:6",
-    "trans": "",
+    "trans": "눈이 악한 자(라 아인)의 빵을 먹지 말고, 그의 맛있는 음식들을 탐하지 말라.",
     "words": [
       {
         "g": "אַל־תִּלְחַם"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:7",
-    "trans": "",
+    "trans": "그는 그의 영혼에 헤아리는 대로(샤아르) 그러하니, \"먹으라, 마시라\" 그가 너에게 말하나, 그의 마음은 너와 함께 있지 않다.",
     "words": [
       {
         "g": "כִּי"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:8",
-    "trans": "",
+    "trans": "네가 먹은 너의 조각을 네가 토하고, 너의 아름다운 말들을 네가 허비하리라.",
     "words": [
       {
         "g": "פִּתְּךָ־אָכַלְתָּ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:9",
-    "trans": "",
+    "trans": "미련한 자의 귀에 말하지 말라, 그가 너의 말들의 통찰을 멸시하리라.",
     "words": [
       {
         "g": "בְּאָזְנֵי"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:10",
-    "trans": "",
+    "trans": "옛날의 경계를 옮기지 말고, 고아들의 밭에 들어가지 말라.",
     "words": [
       {
         "g": "אַל־תַּסֵּג"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:11",
-    "trans": "",
+    "trans": "그들의 구속자(고알람)는 강하시니, 그가 너와 함께 그들의 소송을 다투시리라.",
     "words": [
       {
         "g": "כִּי־גֹאֲלָם"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:12",
-    "trans": "",
+    "trans": "징계에 너의 마음을, 지식의 말들에 너의 귀를 가져오라.",
     "words": [
       {
         "g": "הָבִיאָה"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:13",
-    "trans": "",
+    "trans": "아이에게서 징계를 막지 말라, 네가 그를 막대기로 쳐도 그가 죽지 않으리라.",
     "words": [
       {
         "g": "אַל־תִּמְנַע"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:14",
-    "trans": "",
+    "trans": "너는 막대기로 그를 치라, 그러면 그의 영혼을 스올에서 건지리라.",
     "words": [
       {
         "g": "אַתָּה"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:15",
-    "trans": "",
+    "trans": "나의 아들아, 만일 너의 마음이 지혜로우면, 나의 마음, 또한 나도 기뻐하리라.",
     "words": [
       {
         "g": "בְּנִי"
@@ -393,7 +393,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:16",
-    "trans": "",
+    "trans": "그리고 나의 콩팥들(킬요타이)이 크게 기뻐하리니, 너의 입술이 곧은 것들을 말할 때에.",
     "words": [
       {
         "g": "וְתַעְלֹזְנָה"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:17",
-    "trans": "",
+    "trans": "너의 마음이 죄인들을 부러워하지 말고, 오직 온종일 여호와를 경외하는 데에 (있으라).",
     "words": [
       {
         "g": "אַל־יְקַנֵּא"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:18",
-    "trans": "",
+    "trans": "참으로 나중(아하리트)이 있으니, 너의 소망이 끊어지지 않으리라.",
     "words": [
       {
         "g": "כִּי"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:19",
-    "trans": "",
+    "trans": "들으라, 나의 아들아, 그리고 지혜롭게 되라. 그리고 길에서 너의 마음을 곧게 하라(앗셰르).",
     "words": [
       {
         "g": "שְׁמַע־אַתָּה"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:20",
-    "trans": "",
+    "trans": "포도주를 마시는 자들(소베에 야인) 가운데, 고기를 탐식하는 자들(졸렐레 바사르) 가운데 있지 말라.",
     "words": [
       {
         "g": "אַל־תְּהִי"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:21",
-    "trans": "",
+    "trans": "마시는 자와 탐식하는 자는 가난해지고, 졸음(누마)은 누더기를 입히기 때문이다.",
     "words": [
       {
         "g": "כִּי־סֹבֵא"
@@ -537,7 +537,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:22",
-    "trans": "",
+    "trans": "너를 낳은 너의 아버지에게 듣고, 너의 어머니가 늙었을 때에 멸시하지 말라.",
     "words": [
       {
         "g": "שְׁמַע"
@@ -565,7 +565,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:23",
-    "trans": "",
+    "trans": "진실을 사고 팔지 말라, 지혜와 징계와 명철을 (사라).",
     "words": [
       {
         "g": "אֱמֶת"
@@ -590,7 +590,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:24",
-    "trans": "",
+    "trans": "의인의 아버지는 크게 기뻐하고 기뻐하니(길 야길), 지혜로운 자를 낳은 자는 그로 인하여 즐거워하리라.",
     "words": [
       {
         "g": "גול"
@@ -618,7 +618,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:25",
-    "trans": "",
+    "trans": "너의 아버지와 너의 어머니가 기뻐하고, 너를 낳은 여자가 기뻐하게 하라.",
     "words": [
       {
         "g": "יִשְׂמַח־אָבִיךָ"
@@ -637,7 +637,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:26",
-    "trans": "",
+    "trans": "나의 아들아, 너의 마음을 나에게 주고, 너의 눈이 나의 길들을 지키게(티초르나) 하라.",
     "words": [
       {
         "g": "תְּנָה־בְנִי"
@@ -662,7 +662,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:27",
-    "trans": "",
+    "trans": "음행하는 여자는 깊은 구덩이(슈하 아묵카)요, 이방 여자는 좁은 우물(베에르 차라)이기 때문이다.",
     "words": [
       {
         "g": "כִּי־שׁוּחָה"
@@ -687,7 +687,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:28",
-    "trans": "",
+    "trans": "또한 그녀가 강도(헤테프)처럼 숨어 기다리니, 사람들 가운데 배신하는 자들을 더한다.",
     "words": [
       {
         "g": "אַף־הִיא"
@@ -712,7 +712,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:29",
-    "trans": "",
+    "trans": "누구에게 화(오이)가 있느냐? 누구에게 아(아보이)가 있느냐? 누구에게 다툼들이, 누구에게 탄식이, 누구에게 까닭 없는 상처들이, 누구에게 붉은 눈(하클릴루트 에나임)이 있느냐?",
     "words": [
       {
         "g": "לְמִי"
@@ -761,7 +761,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:30",
-    "trans": "",
+    "trans": "포도주 곁에 늦게까지 머무는 자들, 섞은 술(맘사크)을 찾으러 오는 자들에게이다.",
     "words": [
       {
         "g": "לַמְאַחֲרִים"
@@ -783,7 +783,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:31",
-    "trans": "",
+    "trans": "포도주가 붉을 때에, 잔에서 그것의 눈(빛)을 낼 때에, 그것이 곧게 흘러갈 때에 너는 그것을 보지 말라.",
     "words": [
       {
         "g": "אַל־תֵּרֶא"
@@ -817,7 +817,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:32",
-    "trans": "",
+    "trans": "그것의 나중에 그것이 뱀처럼 물고, 독사(치프오니)처럼 쏘리라.",
     "words": [
       {
         "g": "אַחֲרִיתוֹ"
@@ -839,7 +839,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:33",
-    "trans": "",
+    "trans": "너의 눈이 낯선 것들을 보고, 너의 마음이 굽은 것들을 말하리라.",
     "words": [
       {
         "g": "עֵינֶיךָ"
@@ -864,7 +864,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:34",
-    "trans": "",
+    "trans": "그리고 너는 바다 가운데 눕는 자 같고, 돛대 꼭대기(로쉬 히벨)에 눕는 자 같으리라.",
     "words": [
       {
         "g": "וְהָיִיתָ"
@@ -889,7 +889,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs23'] = [
   },
   {
     "ref": "잠언 23:35",
-    "trans": "",
+    "trans": "\"그들이 나를 쳤으나 내가 아프지 않았고, 나를 때렸으나 내가 알지 못하였다. 언제 내가 깨어날까? 내가 다시 그것을 찾으리라.\"",
     "words": [
       {
         "g": "הִכּוּנִי"

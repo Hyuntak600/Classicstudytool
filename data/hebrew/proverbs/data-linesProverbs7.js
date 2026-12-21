@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   {
     "ref": "잠언 7:1",
-    "trans": "",
+    "trans": "나의 아들아, 나의 말들을 지키고, 나의 명령들을 너와 함께 간직하라.",
     "words": [
       {
         "g": "בְּנִי"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:2",
-    "trans": "",
+    "trans": "나의 명령들을 지키라, 그리고 살라. 그리고 나의 가르침을 너의 눈의 눈동자(이숀)처럼 (지키라).",
     "words": [
       {
         "g": "שְׁמֹר"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:3",
-    "trans": "",
+    "trans": "그것들을 너의 손가락들에 매고, 너의 마음의 판에 그것들을 쓰라.",
     "words": [
       {
         "g": "קָשְׁרֵם"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:4",
-    "trans": "",
+    "trans": "지혜에게 \"너는 나의 누이\"라 말하고, 명철을 \"친족(모다)\"이라 부르라,",
     "words": [
       {
         "g": "אֱמֹר"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:5",
-    "trans": "",
+    "trans": "너를 낯선 여자에게서, 그녀의 말들로 매끄럽게 하는 이방 여자에게서 지키게 하려는 것이다.",
     "words": [
       {
         "g": "לִשְׁמָרְךָ"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:6",
-    "trans": "",
+    "trans": "내가 나의 집의 창문으로, 나의 창살(에쉬납)을 통하여 내려다보았다.",
     "words": [
       {
         "g": "כִּי"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:7",
-    "trans": "",
+    "trans": "그리고 내가 어리석은 자들(페타임) 가운데서 보았고, 아들들 가운데서 마음이 없는 젊은이를 알아보았다.",
     "words": [
       {
         "g": "וָאֵרֶא"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:8",
-    "trans": "",
+    "trans": "거리에서 그녀의 모퉁이(핀나) 곁으로 지나가며, 그녀의 집의 길로 걸어가니(이츠아드),",
     "words": [
       {
         "g": "עֹבֵר"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:9",
-    "trans": "",
+    "trans": "해 질 녘(네셰프)에, 날의 저녁에, 밤의 눈동자(이숀 라옐라)와 어두움 속에서이다.",
     "words": [
       {
         "g": "בְּנֶשֶׁף־בְּעֶרֶב"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:10",
-    "trans": "",
+    "trans": "그리고 보라, 한 여자가 그를 맞으니, 음행하는 여자의 차림(쉬트 조나)이요 마음이 간교한(네추라트 레브) 자이다.",
     "words": [
       {
         "g": "וְהִנֵּה"
@@ -256,7 +256,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:11",
-    "trans": "",
+    "trans": "그녀는 소란하고(호미야) 고집 세며(소라레트), 그녀의 발이 그녀의 집에 머물지 않는다.",
     "words": [
       {
         "g": "הֹמִיָּה"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:12",
-    "trans": "",
+    "trans": "한때는 바깥에, 한때는 광장들에서, 모든 모퉁이 곁에서 그녀가 숨어 기다린다.",
     "words": [
       {
         "g": "פַּעַם"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:13",
-    "trans": "",
+    "trans": "그리고 그녀가 그를 붙잡아 그에게 입맞추고, 그녀의 얼굴을 굳게 하여(헤에자) 그에게 말한다.",
     "words": [
       {
         "g": "וְהֶחֱזִיקָה"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:14",
-    "trans": "",
+    "trans": "\"화목의 제사들(지브헤 셸라밈)이 나에게 (있으니), 오늘 내가 나의 서원들을 갚았다.",
     "words": [
       {
         "g": "זִבְחֵי"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:15",
-    "trans": "",
+    "trans": "그러므로 내가 너를 맞으러, 너의 얼굴을 간절히 찾으러 나왔더니, 너를 찾았다.",
     "words": [
       {
         "g": "עַל־כֵּן"
@@ -387,7 +387,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:16",
-    "trans": "",
+    "trans": "침대보들(마르바딤)을 내가 나의 침상에 펴니, 이집트의 실로 짠 줄무늬 천(하투보트 에툰)이다.",
     "words": [
       {
         "g": "מַרְבַדִּים"
@@ -412,7 +412,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:17",
-    "trans": "",
+    "trans": "내가 나의 잠자리에 몰약과 침향과 계피를 뿌렸다.",
     "words": [
       {
         "g": "נַפְתִּי"
@@ -434,7 +434,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:18",
-    "trans": "",
+    "trans": "오라, 아침까지 사랑(도딤)으로 흠뻑 마시자, 사랑들(오하빔)로 즐거워하자.",
     "words": [
       {
         "g": "לְכָה"
@@ -459,7 +459,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:19",
-    "trans": "",
+    "trans": "남편(하이쉬)이 그의 집에 없으니, 그가 먼 길을 갔기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:20",
-    "trans": "",
+    "trans": "은 주머니를 그의 손에 가지고 갔으니, 보름날(욤 하케세)에 그의 집에 오리라.\"",
     "words": [
       {
         "g": "צְרוֹר־הַכֶּסֶף"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:21",
-    "trans": "",
+    "trans": "그녀가 그녀의 많은 배움(레카흐)으로 그를 기울게 하고, 그녀의 입술의 매끄러움으로 그를 밀고 간다(탓디헨누).",
     "words": [
       {
         "g": "הִטַּתּוּ"
@@ -540,7 +540,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:22",
-    "trans": "",
+    "trans": "그가 갑자기 그녀를 따라가니, 소가 도살장으로 가는 것 같고, 족쇄에 (매여) 미련한 자의 징계로 (가는 것) 같으니,",
     "words": [
       {
         "g": "הוֹלֵךְ"
@@ -574,7 +574,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:23",
-    "trans": "",
+    "trans": "화살이 그의 간을 꿰뚫을 때까지, 새가 올무로 서두르는 것 같으니, 그것이 그의 영혼에 (대한 것)임을 알지 못한다.",
     "words": [
       {
         "g": "עַד"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:24",
-    "trans": "",
+    "trans": "그리고 이제 아들들아, 나에게 들으라. 그리고 나의 입의 말들에 주의하라.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:25",
-    "trans": "",
+    "trans": "너의 마음이 그녀의 길들로 기울지 말고, 그녀의 길들(네티보테하)에서 헤매지 말라.",
     "words": [
       {
         "g": "אַל־יֵשְׂטְ"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:26",
-    "trans": "",
+    "trans": "그녀가 많은 죽임 당한 자들을 넘어뜨렸으니, 그녀에게 죽임 당한 모든 자들이 힘센 자들(아추밈)이다.",
     "words": [
       {
         "g": "כִּי־רַבִּים"
@@ -677,7 +677,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs7'] = [
   },
   {
     "ref": "잠언 7:27",
-    "trans": "",
+    "trans": "그녀의 집은 스올의 길들이니, 죽음의 방들(하드레 마웨트)로 내려간다.",
     "words": [
       {
         "g": "דַּרְכֵי"

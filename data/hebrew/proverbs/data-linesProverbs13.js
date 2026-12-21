@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   {
     "ref": "잠언 13:1",
-    "trans": "",
+    "trans": "지혜로운 아들은 아버지의 징계를 (듣고), 비웃는 자는 꾸짖음을 듣지 않는다.",
     "words": [
       {
         "g": "בֵּן"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:2",
-    "trans": "",
+    "trans": "사람의 입의 열매에서 그가 좋은 것을 먹으나, 배신하는 자들의 영혼은 폭력을 (먹는다).",
     "words": [
       {
         "g": "מִפְּרִי"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:3",
-    "trans": "",
+    "trans": "그의 입을 지키는 자는 그의 영혼을 지키나, 그의 입술을 크게 벌리는 자에게는 멸망이 있다.",
     "words": [
       {
         "g": "נֹצֵר"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:4",
-    "trans": "",
+    "trans": "게으른 자의 영혼은 갈망하나 (아무것도) 없고, 부지런한 자들의 영혼은 기름지게 되리라.",
     "words": [
       {
         "g": "מִתְאַוָּה"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:5",
-    "trans": "",
+    "trans": "거짓의 말을 의인은 미워하나, 악인은 악취를 내고(야브이쉬) 부끄럽게 한다.",
     "words": [
       {
         "g": "דְּבַר־שֶׁקֶר"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:6",
-    "trans": "",
+    "trans": "의는 길이 온전한 자를 지키나, 악은 죄인을 뒤엎는다.",
     "words": [
       {
         "g": "צְדָקָה"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:7",
-    "trans": "",
+    "trans": "부자인 체하나 아무것도 없는 자가 있고, 가난한 체하나 재산이 많은 자가 있다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:8",
-    "trans": "",
+    "trans": "사람의 영혼의 몸값은 그의 부이나, 가난한 자는 꾸짖음을 듣지 않는다.",
     "words": [
       {
         "g": "כֹּפֶר"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:9",
-    "trans": "",
+    "trans": "의인들의 빛은 기뻐하나, 악인들의 등불은 꺼지리라.",
     "words": [
       {
         "g": "אוֹר־צַדִּיקִים"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:10",
-    "trans": "",
+    "trans": "교만(자돈)으로는 다툼만 일으키나, 의논하는 자들(노아침)과 함께 지혜가 있다.",
     "words": [
       {
         "g": "רַק־בְּזָדוֹן"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:11",
-    "trans": "",
+    "trans": "헛된 것(헤벨)에서 (얻은) 재산은 줄어드나, 손으로 모으는 자는 늘린다.",
     "words": [
       {
         "g": "הוֹן"
@@ -287,7 +287,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:12",
-    "trans": "",
+    "trans": "미루어진 소망(토헬레트 메무샤카)은 마음을 병들게 하나, 이루어진 소원은 생명나무이다.",
     "words": [
       {
         "g": "תּוֹחֶלֶת"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:13",
-    "trans": "",
+    "trans": "말씀을 멸시하는 자는 그것에게 저당 잡히나(예하벨), 명령을 경외하는 자는 갚음을 받으리라.",
     "words": [
       {
         "g": "בָּז"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:14",
-    "trans": "",
+    "trans": "지혜로운 자의 가르침(토라트 하캄)은 생명의 샘이니, 죽음의 올무들에서 떠나게 한다.",
     "words": [
       {
         "g": "תּוֹרַת"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:15",
-    "trans": "",
+    "trans": "좋은 통찰은 은혜를 주나, 배신하는 자들의 길은 굳다(에탄).",
     "words": [
       {
         "g": "שֵׂכֶל־טוֹב"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:16",
-    "trans": "",
+    "trans": "모든 슬기로운 자는 지식으로 행하나, 미련한 자는 어리석음을 펼친다.",
     "words": [
       {
         "g": "כָּל־עָרוּם"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:17",
-    "trans": "",
+    "trans": "악한 사자는 악에 빠지나, 신실한 사신(치르 에무님)은 치료이다.",
     "words": [
       {
         "g": "מַלְאָךְ"
@@ -449,7 +449,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:18",
-    "trans": "",
+    "trans": "징계를 물리치는 자에게는 가난과 수치가 있으나, 꾸짖음을 지키는 자는 영광을 받는다.",
     "words": [
       {
         "g": "רֵישׁ"
@@ -477,7 +477,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:19",
-    "trans": "",
+    "trans": "이루어진 소원은 영혼에 달고, 악에서 떠나는 것은 미련한 자들이 싫어하는 것이다.",
     "words": [
       {
         "g": "תַּאֲוָה"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:20",
-    "trans": "",
+    "trans": "지혜로운 자들과 함께 걷는 자는 지혜롭게 되나, 미련한 자들의 동무(로에)는 해를 입는다(예로아).",
     "words": [
       {
         "g": "הלוך"
@@ -533,7 +533,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:21",
-    "trans": "",
+    "trans": "악이 죄인들을 쫓으나, 의인들에게는 좋은 것으로 갚으리라.",
     "words": [
       {
         "g": "חַטָּאִים"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:22",
-    "trans": "",
+    "trans": "좋은 자는 아들들의 아들들에게 상속을 남기나, 죄인의 재산은 의인을 위하여 쌓여 있다.",
     "words": [
       {
         "g": "טוֹב"
@@ -583,7 +583,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:23",
-    "trans": "",
+    "trans": "가난한 자들의 묵은 밭(니르)에는 많은 양식이 있으나, 공의가 없음으로 휩쓸려 가는 것이 있다.",
     "words": [
       {
         "g": "רָב־אֹכֶל"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:24",
-    "trans": "",
+    "trans": "그의 막대기를 아끼는 자는 그의 아들을 미워하는 것이나, 그를 사랑하는 자는 그를 일찍 징계한다(쉬하로).",
     "words": [
       {
         "g": "חוֹשֵׂךְ"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs13'] = [
   },
   {
     "ref": "잠언 13:25",
-    "trans": "",
+    "trans": "의인은 그의 영혼이 배부르도록 먹으나, 악인들의 배는 모자라리라.",
     "words": [
       {
         "g": "צַדִּיק"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   {
     "ref": "잠언 4:1",
-    "trans": "",
+    "trans": "들으라, 아들들아, 아버지의 징계를. 그리고 명철을 알도록 주의하라.",
     "words": [
       {
         "g": "שִׁמְעוּ"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:2",
-    "trans": "",
+    "trans": "내가 너희에게 좋은 배움(레카흐 토브)을 주었으니, 나의 가르침을 버리지 말라.",
     "words": [
       {
         "g": "כִּי"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:3",
-    "trans": "",
+    "trans": "나도 나의 아버지에게 아들이었고, 나의 어머니 앞에서 연약하고(라크) 외아들(야히드)이었다.",
     "words": [
       {
         "g": "כִּי־בֵן"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:4",
-    "trans": "",
+    "trans": "그리고 그가 나를 가르치며(와요레니) 나에게 말하였다. \"너의 마음이 나의 말들을 붙잡게 하라. 나의 명령들을 지키라, 그리고 살라.",
     "words": [
       {
         "g": "וַיֹּרֵנִי"
@@ -118,7 +118,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:5",
-    "trans": "",
+    "trans": "지혜를 얻으라(케네), 명철을 얻으라. 잊지 말고, 나의 입의 말들에서 기울지 말라.",
     "words": [
       {
         "g": "קְנֵה"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:6",
-    "trans": "",
+    "trans": "그것을 버리지 말라, 그러면 그것이 너를 지키리라. 그것을 사랑하라, 그러면 그것이 너를 보호하리라.",
     "words": [
       {
         "g": "אַל־תַּעַזְבֶהָ"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:7",
-    "trans": "",
+    "trans": "지혜의 시작(레쉬트)은, 지혜를 얻으라. 그리고 너의 모든 얻은 것(킨야네카)으로 명철을 얻으라.",
     "words": [
       {
         "g": "רֵאשִׁית"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:8",
-    "trans": "",
+    "trans": "그것을 높이라(살스레하), 그러면 그것이 너를 높이리라. 네가 그것을 품으면 그것이 너를 영화롭게 하리라.",
     "words": [
       {
         "g": "סַלְסְלֶהָ"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:9",
-    "trans": "",
+    "trans": "그것이 너의 머리에 은혜의 화관을 두고, 영광의 관(아테레트 티프아레트)을 너에게 주리라.\"",
     "words": [
       {
         "g": "תִּתֵּן"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:10",
-    "trans": "",
+    "trans": "들으라, 나의 아들아, 그리고 나의 말들을 받으라. 그러면 너에게 생명의 해들이 많아지리라.",
     "words": [
       {
         "g": "שְׁמַע"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:11",
-    "trans": "",
+    "trans": "지혜의 길로 내가 너를 가르쳤고, 곧음의 길들(마글레 요셰르)로 너를 걷게 하였다.",
     "words": [
       {
         "g": "בְּדֶרֶךְ"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:12",
-    "trans": "",
+    "trans": "네가 걸어갈 때에 너의 걸음이 좁아지지(예차르) 않고, 만일 네가 달려도 넘어지지 않으리라.",
     "words": [
       {
         "g": "בְּלֶכְתְּךָ"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:13",
-    "trans": "",
+    "trans": "징계를 붙잡고 놓지 말라. 그것을 지키라, 그것은 너의 생명이기 때문이다.",
     "words": [
       {
         "g": "הַחֲזֵק"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:14",
-    "trans": "",
+    "trans": "악인들의 길(오라흐)로 들어가지 말고, 악한 자들의 길에서 걸어가지(테앗셰르) 말라.",
     "words": [
       {
         "g": "בְּאֹרַח"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:15",
-    "trans": "",
+    "trans": "그것을 피하고, 그것으로 지나가지 말라. 그것에서 돌아서서 지나가라.",
     "words": [
       {
         "g": "פְּרָעֵהוּ"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:16",
-    "trans": "",
+    "trans": "그들은 악을 행하지 않으면 잠들지 못하고, 넘어지게 하지 않으면 그들의 잠이 빼앗기기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:17",
-    "trans": "",
+    "trans": "그들은 악의 빵을 먹고, 폭력의 포도주를 마시기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:18",
-    "trans": "",
+    "trans": "그러나 의인들의 길은 새벽의 빛(오르 노가흐) 같으니, 한낮이 굳게 서기까지 점점 밝아진다.",
     "words": [
       {
         "g": "וְאֹרַח"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:19",
-    "trans": "",
+    "trans": "악인들의 길은 짙은 어둠(아펠라) 같으니, 그들이 무엇에 걸려 넘어지는지 알지 못한다.",
     "words": [
       {
         "g": "דֶּרֶךְ"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:20",
-    "trans": "",
+    "trans": "나의 아들아, 나의 말들에 주의하라. 나의 말씀들에 너의 귀를 기울이라.",
     "words": [
       {
         "g": "בְּנִי"
@@ -533,7 +533,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:21",
-    "trans": "",
+    "trans": "그것들이 너의 눈에서 떠나지 않게 하고, 너의 마음 가운데 그것들을 지키라.",
     "words": [
       {
         "g": "אַל־יַלִּיזוּ"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:22",
-    "trans": "",
+    "trans": "그것들은 그것들을 찾는 자들에게 생명이요, 그의 온 육체에 치료(마르페)이기 때문이다.",
     "words": [
       {
         "g": "כִּי־חַיִּים"
@@ -577,7 +577,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:23",
-    "trans": "",
+    "trans": "모든 지킴보다 더 너의 마음을 지키라(민콜 미쉬마르 네초르 립베카), 생명의 나가는 곳들(토츠오트)이 그것에서 (나오기) 때문이다.",
     "words": [
       {
         "g": "מִכָּל־מִשְׁמָר"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:24",
-    "trans": "",
+    "trans": "굽은 입(익크쉬트 페)을 너에게서 치우고, 비뚤어진 입술(렐루트 세파타임)을 너에게서 멀리하라.",
     "words": [
       {
         "g": "הָסֵר"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:25",
-    "trans": "",
+    "trans": "너의 눈은 앞을 향하여 바라보고, 너의 눈꺼풀은 너의 앞을 향하여 곧게 하라.",
     "words": [
       {
         "g": "עֵינֶיךָ"
@@ -658,7 +658,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:26",
-    "trans": "",
+    "trans": "너의 발의 길(마갈)을 평탄하게 하라(팔레스). 그러면 너의 모든 길들이 굳게 서리라.",
     "words": [
       {
         "g": "פַּלֵּס"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs4'] = [
   },
   {
     "ref": "잠언 4:27",
-    "trans": "",
+    "trans": "오른쪽으로나 왼쪽으로 기울지 말고, 너의 발을 악에서 떠나게 하라.",
     "words": [
       {
         "g": "אַל־תֵּט־יָמִין"

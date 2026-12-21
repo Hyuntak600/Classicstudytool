@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   {
     "ref": "잠언 9:1",
-    "trans": "",
+    "trans": "지혜(호크모트)가 그녀의 집을 지었으니, 그녀의 일곱 기둥을 깎아 세웠다.",
     "words": [
       {
         "g": "חָכְמוֹת"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:2",
-    "trans": "",
+    "trans": "그녀가 그녀의 짐승을 잡고, 그녀의 포도주를 섞었으며, 또한 그녀의 상을 차렸다.",
     "words": [
       {
         "g": "טָבְחָה"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:3",
-    "trans": "",
+    "trans": "그녀가 그녀의 젊은 여자들(나아로테하)을 보내어, 성읍의 높은 곳들의 등성이들(갑페) 위에서 부른다.",
     "words": [
       {
         "g": "שָׁלְחָה"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:4",
-    "trans": "",
+    "trans": "\"누구든지 어리석은 자는 이리로 돌이키라.\" 마음이 없는 자에게 그녀가 말하였다.",
     "words": [
       {
         "g": "מִי־פֶתִי"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:5",
-    "trans": "",
+    "trans": "\"오라, 나의 빵을 먹고, 내가 섞은 포도주를 마시라.",
     "words": [
       {
         "g": "לְכוּ"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:6",
-    "trans": "",
+    "trans": "어리석음들(페타임)을 버리고 살라. 그리고 명철의 길로 걸어가라(이쉬루).\"",
     "words": [
       {
         "g": "עִזְבוּ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:7",
-    "trans": "",
+    "trans": "비웃는 자를 징계하는 자는 자기에게 수치를 얻고, 악인을 책망하는 자는 그의 흠(무모)을 (얻는다).",
     "words": [
       {
         "g": "יֹסֵר"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:8",
-    "trans": "",
+    "trans": "비웃는 자를 책망하지 말라, 그가 너를 미워하지 않도록. 지혜로운 자를 책망하라, 그러면 그가 너를 사랑하리라.",
     "words": [
       {
         "g": "אַל־תּוֹכַח"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:9",
-    "trans": "",
+    "trans": "지혜로운 자에게 주라, 그러면 그가 더 지혜롭게 되리라. 의인에게 알게 하라, 그러면 그가 배움을 더하리라.",
     "words": [
       {
         "g": "תֵּן"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:10",
-    "trans": "",
+    "trans": "지혜의 시작(테힐라트 호크마)은 여호와를 경외하는 것이요, 거룩한 자들의 지식(다아트 케도쉼)이 명철이다.",
     "words": [
       {
         "g": "תְּחִלַּת"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:11",
-    "trans": "",
+    "trans": "나로 말미암아 너의 날들이 많아지고, 생명의 해들이 너에게 더해지리라.",
     "words": [
       {
         "g": "כִּי־בִי"
@@ -296,7 +296,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:12",
-    "trans": "",
+    "trans": "만일 네가 지혜로우면 너를 위하여 지혜로운 것이요, 네가 비웃으면 너 홀로 지리라.",
     "words": [
       {
         "g": "אִם־חָכַמְתָּ"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:13",
-    "trans": "",
+    "trans": "미련한 여자(에셰트 케실루트)는 소란하니(호미야), 어리석음이요 아무것도 알지 못한다.",
     "words": [
       {
         "g": "אֵשֶׁת"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:14",
-    "trans": "",
+    "trans": "그리고 그녀가 그녀의 집의 문에, 성읍의 높은 곳들의 자리 위에 앉아,",
     "words": [
       {
         "g": "וְיָשְׁבָה"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:15",
-    "trans": "",
+    "trans": "길을 지나가는 자들, 그들의 길들을 곧게 가는 자들을 부르니,",
     "words": [
       {
         "g": "לִקְרֹא"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:16",
-    "trans": "",
+    "trans": "\"누구든지 어리석은 자는 이리로 돌이키라.\" 그리고 마음이 없는 자에게 그녀가 말하였다.",
     "words": [
       {
         "g": "מִי־פֶתִי"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:17",
-    "trans": "",
+    "trans": "\"훔친 물이 달고, 숨겨진 빵이 맛있다(인암).\"",
     "words": [
       {
         "g": "מַיִם־גְּנוּבִים"
@@ -437,7 +437,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs9'] = [
   },
   {
     "ref": "잠언 9:18",
-    "trans": "",
+    "trans": "그러나 그는 그늘들(레파임)이 거기 있음을, 그녀의 부른 자들이 스올의 깊은 곳들에 있음을 알지 못한다.",
     "words": [
       {
         "g": "וְלֹא־יָדַע"

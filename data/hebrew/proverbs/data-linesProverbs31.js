@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   {
     "ref": "잠언 31:1",
-    "trans": "",
+    "trans": "맛사의 왕 르무엘의 말씀들(또는 '왕 르무엘의 말씀들, 신탁'), 그의 어머니가 그를 가르친 것이다.",
     "words": [
       {
         "g": "דִּבְרֵי"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:2",
-    "trans": "",
+    "trans": "무엇이냐, 나의 아들(바르)아? 무엇이냐, 나의 배의 아들아? 무엇이냐, 나의 서원의 아들아?",
     "words": [
       {
         "g": "מַה־בְּרִי"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:3",
-    "trans": "",
+    "trans": "너의 힘(헤일)을 여자들에게 주지 말고, 너의 길들을 왕들을 멸하는 자들에게 (주지 말라).",
     "words": [
       {
         "g": "אַל־תִּתֵּן"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:4",
-    "trans": "",
+    "trans": "왕들에게는 아니다, 르무엘아, 왕들에게는 포도주를 마시는 것이 아니요, 군주들에게는 \"독주가 어디 있느냐(케티브 오, 케레 에)\"가 아니다,",
     "words": [
       {
         "g": "אַל"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:5",
-    "trans": "",
+    "trans": "그가 마시고 정한 것(메훅카크)을 잊고, 고난의 모든 아들들의 판결을 바꾸지 않도록.",
     "words": [
       {
         "g": "פֶּן־יִשְׁתֶּה"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:6",
-    "trans": "",
+    "trans": "독주를 망해 가는 자에게, 포도주를 영혼이 쓰라린 자들에게 주라.",
     "words": [
       {
         "g": "תְּנוּ־שֵׁכָר"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:7",
-    "trans": "",
+    "trans": "그가 마시고 그의 가난을 잊으며, 그의 고난을 다시 기억하지 않게 하라.",
     "words": [
       {
         "g": "יִשְׁתֶּה"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:8",
-    "trans": "",
+    "trans": "말 못하는 자를 위하여, 사라져 가는 모든 아들들(베네 할로프)의 판결을 위하여 너의 입을 열라.",
     "words": [
       {
         "g": "פְּתַח־פִּיךָ"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:9",
-    "trans": "",
+    "trans": "너의 입을 열어 의로 재판하고, 고난받는 자와 궁핍한 자의 소송을 다투라.",
     "words": [
       {
         "g": "פְּתַח־פִּיךָ"
@@ -222,7 +222,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:10",
-    "trans": "",
+    "trans": "(알레프) 힘 있는 여자(에셰트 하일)를 누가 찾겠느냐? 그녀의 값은 진주들보다 멀다(라호크).",
     "words": [
       {
         "g": "אֵשֶׁת־חַיִל"
@@ -247,7 +247,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:11",
-    "trans": "",
+    "trans": "(베트) 그녀의 남편의 마음이 그녀를 의지하니, 노략물(샬랄)이 모자라지 않는다.",
     "words": [
       {
         "g": "בָּטַח"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:12",
-    "trans": "",
+    "trans": "(기멜) 그녀가 그녀의 생명의 모든 날들에 그에게 좋은 것을 갚고 악을 갚지 않는다.",
     "words": [
       {
         "g": "גְּמָלַתְהוּ"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:13",
-    "trans": "",
+    "trans": "(달레트) 그녀가 양털과 삼(피쉬팀)을 찾아, 그녀의 손바닥들의 기쁨으로 일한다.",
     "words": [
       {
         "g": "דָּרְשָׁה"
@@ -325,7 +325,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:14",
-    "trans": "",
+    "trans": "(헤) 그녀가 상인의 배들 같아서, 먼 곳에서 그녀의 빵을 가져온다.",
     "words": [
       {
         "g": "הָיְתָה"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:15",
-    "trans": "",
+    "trans": "(와우) 그리고 그녀가 아직 밤일 때에 일어나, 그녀의 집에 먹이(테레프)를, 그녀의 젊은 여자들에게 정한 몫(호크)을 준다.",
     "words": [
       {
         "g": "וַתָּקָם"
@@ -381,7 +381,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:16",
-    "trans": "",
+    "trans": "(자인) 그녀가 밭을 생각하고 그것을 취하며, 그녀의 손바닥들의 열매로 포도원을 심는다(케레).",
     "words": [
       {
         "g": "זָמְמָה"
@@ -409,7 +409,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:17",
-    "trans": "",
+    "trans": "(헤트) 그녀가 힘으로 그녀의 허리를 동이고, 그녀의 팔들을 굳세게 한다.",
     "words": [
       {
         "g": "חָגְרָה"
@@ -431,7 +431,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:18",
-    "trans": "",
+    "trans": "(테트) 그녀가 그녀의 장사가 좋음을 맛보니, 그녀의 등불이 밤에도 꺼지지 않는다.",
     "words": [
       {
         "g": "טָעֲמָה"
@@ -456,7 +456,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:19",
-    "trans": "",
+    "trans": "(요드) 그녀가 그녀의 손들을 물레 가락(키쇼르)에 내밀고, 그녀의 손바닥들이 가락(펠레크)을 붙잡는다.",
     "words": [
       {
         "g": "יָדֶיהָ"
@@ -481,7 +481,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:20",
-    "trans": "",
+    "trans": "(카프) 그녀가 그녀의 손바닥을 고난받는 자에게 펴고, 그녀의 손들을 궁핍한 자에게 내민다.",
     "words": [
       {
         "g": "כַּפָּהּ"
@@ -506,7 +506,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:21",
-    "trans": "",
+    "trans": "(라메드) 그녀가 그녀의 집 때문에 눈을 두려워하지 않으니, 그녀의 온 집이 붉은 옷(샤님)을 입었기 때문이다.",
     "words": [
       {
         "g": "לֹא־תִירָא"
@@ -534,7 +534,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:22",
-    "trans": "",
+    "trans": "(멤) 침대보들(마르바딤)을 그녀가 자기를 위하여 만들고, 고운 베와 자색이 그녀의 옷이다.",
     "words": [
       {
         "g": "מַרְבַדִּים"
@@ -556,7 +556,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:23",
-    "trans": "",
+    "trans": "(눈) 그녀의 남편은 성문에서 알려지니, 그가 땅의 장로들과 함께 앉을 때에이다.",
     "words": [
       {
         "g": "נוֹדָע"
@@ -578,7 +578,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:24",
-    "trans": "",
+    "trans": "(사메크) 그녀가 베옷(사딘)을 만들어 팔고, 띠를 가나안 사람(상인)에게 준다.",
     "words": [
       {
         "g": "סָדִין"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:25",
-    "trans": "",
+    "trans": "(아인) 힘과 존귀(오즈 웨하다르)가 그녀의 옷이니, 그녀가 나중의 날(욤 아하론)을 웃는다.",
     "words": [
       {
         "g": "עֹז־וְהָדָר"
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:26",
-    "trans": "",
+    "trans": "(페) 그녀가 그녀의 입을 지혜로 열고, 인애의 가르침(토라트 헤세드)이 그녀의 혀에 있다.",
     "words": [
       {
         "g": "פִּיהָ"
@@ -647,7 +647,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:27",
-    "trans": "",
+    "trans": "(차데) 그녀가 그녀의 집의 길들(할리코트)을 살피니, 게으름의 빵을 먹지 않는다.",
     "words": [
       {
         "g": "צוֹפִיָּה"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:28",
-    "trans": "",
+    "trans": "(코프) 그녀의 아들들이 일어나 그녀를 복되다 하고, 그녀의 남편도 그녀를 칭찬한다.",
     "words": [
       {
         "g": "קָמוּ"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:29",
-    "trans": "",
+    "trans": "(레쉬) \"많은 딸들이 힘을 행하였으나, 너는 그들 모두 위에 올라갔다.\"",
     "words": [
       {
         "g": "רַבּוֹת"
@@ -725,7 +725,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:30",
-    "trans": "",
+    "trans": "(쉰) 은혜(헨)는 거짓이요 아름다움은 입김(헤벨)이나, 여호와를 경외하는 여자, 그녀가 칭찬을 받으리라.",
     "words": [
       {
         "g": "שֶׁקֶר"
@@ -756,7 +756,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs31'] = [
   },
   {
     "ref": "잠언 31:31",
-    "trans": "",
+    "trans": "(타우) 그녀의 손들의 열매에서 그녀에게 주라. 그리고 성문들에서 그녀의 행위들이 그녀를 칭찬하게 하라.",
     "words": [
       {
         "g": "תְּנוּ־לָהּ"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   {
     "ref": "잠언 22:1",
-    "trans": "",
+    "trans": "이름이 많은 재산보다 택할 만하고, 은과 금보다 좋은 은혜(헨 토브)가 (낫다).",
     "words": [
       {
         "g": "נִבְחָר"
@@ -34,7 +34,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:2",
-    "trans": "",
+    "trans": "부자와 가난한 자가 서로 만나니, 그들 모두를 만드신 이는 여호와이시다.",
     "words": [
       {
         "g": "עָשִׁיר"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:3",
-    "trans": "",
+    "trans": "슬기로운 자는 악을 보고 숨으나, 어리석은 자들은 지나가다가 벌을 받는다(네에나슈).",
     "words": [
       {
         "g": "עָרוּם"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:4",
-    "trans": "",
+    "trans": "겸손(아나와)의 대가(에케브), 여호와를 경외하는 것은 부와 영광과 생명이다.",
     "words": [
       {
         "g": "עֵקֶב"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:5",
-    "trans": "",
+    "trans": "가시들과 올무들이 굽은 자의 길에 있으니, 그의 영혼을 지키는 자는 그것들에게서 멀어진다.",
     "words": [
       {
         "g": "צִנִּים"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:6",
-    "trans": "",
+    "trans": "아이(나아르)를 그의 길의 입(알 피 다르코)에 따라 가르치라(하노크), 그러면 그가 늙어서도 그것에서 떠나지 않으리라.",
     "words": [
       {
         "g": "חֲנֹךְ"
@@ -177,7 +177,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:7",
-    "trans": "",
+    "trans": "부자는 가난한 자들을 다스리고, 빌리는 자(로웨)는 빌려주는 사람의 종이 된다.",
     "words": [
       {
         "g": "עָשִׁיר"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:8",
-    "trans": "",
+    "trans": "불의(아울라)를 씨 뿌리는 자는 악(아웬)을 거두리니, 그의 분노의 막대기는 다하리라.",
     "words": [
       {
         "g": "זוֹרֵעַ"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:9",
-    "trans": "",
+    "trans": "눈이 좋은 자(토브 아인)는 복을 받으리니, 그가 그의 빵에서 가난한 자에게 주었기 때문이다.",
     "words": [
       {
         "g": "טוֹב־עַיִן"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:10",
-    "trans": "",
+    "trans": "비웃는 자를 쫓아내라, 그러면 다툼이 나가고, 싸움(딘)과 수치가 그치리라.",
     "words": [
       {
         "g": "גָּרֵשׁ"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:11",
-    "trans": "",
+    "trans": "마음의 깨끗함을 사랑하는 자, 그의 입술의 은혜로 왕이 그의 친구가 되리라.",
     "words": [
       {
         "g": "אֹהֵב"
@@ -308,7 +308,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:12",
-    "trans": "",
+    "trans": "여호와의 눈은 지식을 지키시나, 배신하는 자의 말들은 뒤엎으신다(와이살레프).",
     "words": [
       {
         "g": "עֵינֵי"
@@ -336,7 +336,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:13",
-    "trans": "",
+    "trans": "게으른 자가 말하기를 \"사자가 바깥에 있으니, 광장들 가운데서 내가 죽임을 당하리라\" 한다.",
     "words": [
       {
         "g": "אָמַר"
@@ -364,7 +364,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:14",
-    "trans": "",
+    "trans": "낯선 여자들의 입은 깊은 구덩이(슈하 아묵카)이니, 여호와의 분노를 받은 자(제움)가 거기에 빠지리라.",
     "words": [
       {
         "g": "שׁוּחָה"
@@ -392,7 +392,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:15",
-    "trans": "",
+    "trans": "어리석음이 아이의 마음에 매여 있으나, 징계의 막대기가 그것을 그에게서 멀리하리라.",
     "words": [
       {
         "g": "אִוֶּלֶת"
@@ -420,7 +420,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:16",
-    "trans": "",
+    "trans": "자기를 늘리려고 가난한 자를 압제하는 자와, 부자에게 주는 자는 궁핍으로만 (가리라).",
     "words": [
       {
         "g": "עֹשֵׁק"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:17",
-    "trans": "",
+    "trans": "너의 귀를 기울여 지혜로운 자들의 말들을 듣고, 너의 마음을 나의 지식에 두라.",
     "words": [
       {
         "g": "הַט"
@@ -479,7 +479,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:18",
-    "trans": "",
+    "trans": "네가 그것들을 너의 배 속에 지키면 아름다우니(나임), 그것들이 함께 너의 입술 위에 굳게 서리라.",
     "words": [
       {
         "g": "כִּי־נָעִים"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:19",
-    "trans": "",
+    "trans": "너의 의지함이 여호와께 있게 하려고, 오늘 내가 너에게, 참으로 너에게 알게 하였다.",
     "words": [
       {
         "g": "לִהְיוֹת"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:20",
-    "trans": "",
+    "trans": "내가 너를 위하여 뛰어난 것들(케레 샬리쉼; 케티브 \"그저께\")을 모략과 지식으로 쓰지 않았느냐,",
     "words": [
       {
         "g": "הֲלֹא"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:21",
-    "trans": "",
+    "trans": "너에게 진실의 말들의 확실함(코쉬트)을 알게 하여, 너를 보내는 자들에게 진실의 말들을 돌려주게 하려는 것이다.",
     "words": [
       {
         "g": "לְהוֹדִיעֲךָ"
@@ -585,7 +585,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:22",
-    "trans": "",
+    "trans": "가난한 자가 가난하므로 그를 빼앗지 말고, 성문에서 고난받는 자를 짓누르지 말라.",
     "words": [
       {
         "g": "אַל־תִּגְזָל־דָּל"
@@ -610,7 +610,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:23",
-    "trans": "",
+    "trans": "여호와께서 그들의 소송을 다투시고, 그들을 빼앗는 자들의 영혼을 빼앗으시리라(카바).",
     "words": [
       {
         "g": "כִּי־יְהוָה"
@@ -635,7 +635,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:24",
-    "trans": "",
+    "trans": "코(분노)의 주인(바알 아프)과 사귀지 말고, 분노의 사람과 함께 가지 말라,",
     "words": [
       {
         "g": "אַל־תִּתְרַע"
@@ -663,7 +663,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:25",
-    "trans": "",
+    "trans": "네가 그의 길들을 배우고, 너의 영혼에 덫을 취하지 않도록.",
     "words": [
       {
         "g": "פֶּן־תֶּאֱלַף"
@@ -685,7 +685,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:26",
-    "trans": "",
+    "trans": "손바닥을 치는 자들, 빚을 위하여 보증 서는 자들 가운데 있지 말라.",
     "words": [
       {
         "g": "אַל־תְּהִי"
@@ -704,7 +704,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:27",
-    "trans": "",
+    "trans": "만일 너에게 갚을 것이 없으면, 어찌하여 그가 너의 아래에서 너의 잠자리를 취하겠느냐?",
     "words": [
       {
         "g": "אִם־אֵין־לְךָ"
@@ -729,7 +729,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:28",
-    "trans": "",
+    "trans": "너의 조상들이 만든 옛날의 경계(게불 올람)를 옮기지 말라.",
     "words": [
       {
         "g": "אַל־תַּסֵּג"
@@ -754,7 +754,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs22'] = [
   },
   {
     "ref": "잠언 22:29",
-    "trans": "",
+    "trans": "그의 일에 능숙한(마히르) 사람을 네가 보았느냐? 그는 왕들 앞에 서리니, 비천한 자들(하슈킴) 앞에 서지 않으리라.",
     "words": [
       {
         "g": "חָזִיתָ"
