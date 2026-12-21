@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   {
     "ref": "요한계시록 13:1",
-    "trans": "",
+    "trans": "그리고 내가 보니, 바다에서 짐승(떼리온)이 올라오는데, 열 뿔과 일곱 머리를 가졌고, 그 뿔들 위에는 열 왕관이 있고, 그 머리들 위에는 신성모독의 이름들(오노마타 블라스페미아스)이 있었다",
     "words": [
       {
         "g": "Καὶ"
@@ -92,7 +92,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:2",
-    "trans": "",
+    "trans": "그리고 내가 본 짐승은 표범(파르달리스)과 같고 그 발은 곰(아르코스)의 (발) 같고 그 입은 사자의 입 같았다. 그리고 용이 자기의 능력과 자기의 왕좌와 큰 권세를 그에게 주었다",
     "words": [
       {
         "g": "καὶ"
@@ -207,7 +207,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:3",
-    "trans": "",
+    "trans": "그리고 그의 머리들 가운데 하나가 죽게 된 것처럼(호스 에스파그메넨) 상하였는데, 그의 죽게 된 상처(플레게)가 나았다(에떼라퓨떼). 그러자 온 땅이 놀라서(에따우마스떼) 짐승을 따랐다",
     "words": [
       {
         "g": "Καὶ"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:4",
-    "trans": "",
+    "trans": "그리고 그들이 용이 짐승에게 권세를 주었으므로 용에게 경배하고, 짐승에게 경배하며 말하였다. \"누가 짐승과 같으며 누가 능히 그와 싸울 수 있겠느냐?\"",
     "words": [
       {
         "g": "καὶ"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:5",
-    "trans": "",
+    "trans": "그리고 그에게 큰 말들과 신성모독들을 말하는 입이 주어졌고, 마흔두 달 동안 일할 권세가 주어졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:6",
-    "trans": "",
+    "trans": "그리고 그가 입을 열어 하나님을 향하여 모독하되, 그의 이름과 그의 장막(스케네), 곧 하늘에 거하는 자들을 모독하였다",
     "words": [
       {
         "g": "καὶ"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:7",
-    "trans": "",
+    "trans": "그리고 그에게 성도들과 싸워 그들을 이기는 것이 허락되었고(에도떼), 모든 족속과 백성과 언어와 민족을 다스리는 권세가 주어졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -584,7 +584,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:8",
-    "trans": "",
+    "trans": "그리고 땅에 사는 모든 자가 그에게 경배하리니, 곧 세상의 기초를 놓을 때부터 죽임을 당한 어린양의 생명책에 그 이름이 기록되지 않은 자들이다",
     "words": [
       {
         "g": "καὶ"
@@ -672,7 +672,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:9",
-    "trans": "",
+    "trans": "누구든지 귀가 있으면 들으라",
     "words": [
       {
         "g": "Εἴ"
@@ -694,7 +694,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:10",
-    "trans": "",
+    "trans": "누구든지 사로잡힐(아이크말로시아) 자는 사로잡혀 가고, 누구든지 칼로 죽임을 당할 자는 칼로 죽임을 당하리라. 성도들의 인내와 믿음이 여기 있다",
     "words": [
       {
         "g": "Εἴ"
@@ -776,7 +776,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:11",
-    "trans": "",
+    "trans": "그리고 내가 보니, 다른 짐승이 땅에서 올라오는데, 어린양 같은 두 뿔을 가졌고 용처럼 말하였다",
     "words": [
       {
         "g": "Καὶ"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:12",
-    "trans": "",
+    "trans": "그리고 그가 첫째 짐승의 모든 권세를 그 앞에서 행하고, 땅과 그 가운데 사는 자들로 하여금 죽게 된 상처가 나은 첫째 짐승에게 경배하게 한다",
     "words": [
       {
         "g": "καὶ"
@@ -940,7 +940,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:13",
-    "trans": "",
+    "trans": "그리고 그가 큰 표적들을 행하여, 사람들 앞에서 불이 하늘로부터 땅에 내려오게까지 한다",
     "words": [
       {
         "g": "Καὶ"
@@ -1001,7 +1001,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:14",
-    "trans": "",
+    "trans": "그리고 그가 짐승 앞에서 행하도록 그에게 허락된 표적들로 땅에 사는 자들을 미혹하며(플라나), 땅에 사는 자들에게 칼에 상하였다가 살아난 짐승을 위하여 형상(에이콘)을 만들라고 말한다",
     "words": [
       {
         "g": "καὶ"
@@ -1113,7 +1113,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:15",
-    "trans": "",
+    "trans": "그리고 그에게 짐승의 형상에게 생기(프뉴마)를 주는 것이 허락되어, 짐승의 형상이 말하게도 하고, 짐승의 형상에게 경배하지 않는 자는 누구든지 죽임을 당하게 한다",
     "words": [
       {
         "g": "καὶ"
@@ -1204,7 +1204,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:16",
-    "trans": "",
+    "trans": "그리고 그가 모든 자, 곧 작은 자들과 큰 자들, 부자들과 가난한 자들, 자유인들과 종들에게 그들의 오른손이나 이마에 표(카라그마)를 받게 하여",
     "words": [
       {
         "g": "Καὶ"
@@ -1316,7 +1316,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:17",
-    "trans": "",
+    "trans": "누구든지 그 표, 곧 짐승의 이름이나 그 이름의 수(아리뜨모스)를 가진 자 외에는 사거나 팔 수 없게 한다",
     "words": [
       {
         "g": "καὶ"
@@ -1395,7 +1395,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation13'] = [
   },
   {
     "ref": "요한계시록 13:18",
-    "trans": "",
+    "trans": "지혜가 여기 있다. 지각(누스)이 있는 자는 짐승의 수를 세어 보라(프세피사토). 이는 그것이 사람의 수이기 때문이다. 그리고 그의 수는 육백육십육이다",
     "words": [
       {
         "g": "Ὧδε"
