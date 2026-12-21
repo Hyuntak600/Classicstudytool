@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms4'] = [
   {
     "ref": "시편 4:1",
-    "trans": "",
+    "trans": "지휘자에게(람나체아흐), 현악기들에 맞추어(비네기노트), 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms4'] = [
   },
   {
     "ref": "시편 4:2",
-    "trans": "",
+    "trans": "내가 부르짖을 때에 나에게 대답하소서, 나의 의의 하나님이여. 좁은 곳에서 당신께서 나를 넓히셨으니, 나를 불쌍히 여기시고 나의 기도를 들으소서.",
     "words": [
       {
         "g": "בְּקָרְאִי"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms4'] = [
   },
   {
     "ref": "시편 4:3",
-    "trans": "",
+    "trans": "사람의 아들들(베네 이쉬)아, 언제까지 나의 영광이 수치가 되겠느냐? 너희가 헛된 것을 사랑하고 거짓을 구하겠느냐? 셀라",
     "words": [
       {
         "g": "בְּנֵי"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms4'] = [
   },
   {
     "ref": "시편 4:4",
-    "trans": "",
+    "trans": "그리고 알라, 여호와께서 경건한 자(하시드)를 그를 위하여 구별하셨음을. 내가 그에게 부르짖을 때에 여호와께서 들으시리라.",
     "words": [
       {
         "g": "וּדְעוּ"
@@ -130,7 +130,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms4'] = [
   },
   {
     "ref": "시편 4:5",
-    "trans": "",
+    "trans": "떨라(리그주), 그리고 죄를 짓지 말라. 너희의 침상 위에서 너희의 마음으로 말하고 잠잠하라. 셀라",
     "words": [
       {
         "g": "רִגְזוּ"
@@ -158,7 +158,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms4'] = [
   },
   {
     "ref": "시편 4:6",
-    "trans": "",
+    "trans": "의의 제사들을 드리고 여호와를 의지하라.",
     "words": [
       {
         "g": "זִבְחוּ"
@@ -177,7 +177,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms4'] = [
   },
   {
     "ref": "시편 4:7",
-    "trans": "",
+    "trans": "많은 자들이 말한다. \"누가 우리에게 좋은 것을 보이겠느냐?\" 당신의 얼굴의 빛을 우리 위에 드소서, 여호와여.",
     "words": [
       {
         "g": "רַבִּים"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms4'] = [
   },
   {
     "ref": "시편 4:8",
-    "trans": "",
+    "trans": "당신께서 내 마음에 기쁨을 주셨으니, 그들의 곡식과 그들의 새 포도주가 많아질 때보다 (더하다).",
     "words": [
       {
         "g": "נָתַתָּה"
@@ -236,7 +236,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms4'] = [
   },
   {
     "ref": "시편 4:9",
-    "trans": "",
+    "trans": "평안(샬롬) 안에서 함께 내가 눕고 잠들리니, 당신, 여호와여, 당신만이 나를 안전히 거하게 하시기 때문입니다.",
     "words": [
       {
         "g": "בְּשָׁלוֹם"

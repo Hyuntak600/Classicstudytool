@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms3'] = [
   {
     "ref": "시편 3:1",
-    "trans": "",
+    "trans": "다윗의 노래(미즈모르), 그가 그의 아들 압살롬 앞에서 달아날 때에.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms3'] = [
   },
   {
     "ref": "시편 3:2",
-    "trans": "",
+    "trans": "여호와여, 나의 대적들이 어찌 그리 많은지요! 많은 자들이 나를 거슬러 일어납니다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms3'] = [
   },
   {
     "ref": "시편 3:3",
-    "trans": "",
+    "trans": "많은 자들이 나의 영혼(나프쉬)에게 말합니다. \"그에게는 하나님 안에 구원(예슈아타)이 없다.\" 셀라",
     "words": [
       {
         "g": "רַבִּים"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms3'] = [
   },
   {
     "ref": "시편 3:4",
-    "trans": "",
+    "trans": "그러나 당신, 여호와여, 나를 두르는 방패시요, 나의 영광이시요, 나의 머리를 드시는 이십니다.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms3'] = [
   },
   {
     "ref": "시편 3:5",
-    "trans": "",
+    "trans": "나의 소리로 내가 여호와께 부르짖으면, 그가 그의 거룩한 산에서 나에게 대답하셨다. 셀라",
     "words": [
       {
         "g": "קוֹלִי"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms3'] = [
   },
   {
     "ref": "시편 3:6",
-    "trans": "",
+    "trans": "나, 내가 누워 잠들었고, 내가 깨었으니, 여호와께서 나를 붙드시기 때문이다.",
     "words": [
       {
         "g": "אֲנִי"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms3'] = [
   },
   {
     "ref": "시편 3:7",
-    "trans": "",
+    "trans": "나를 둘러 진을 친 백성의 만만(리브보트)을 내가 두려워하지 않으리라.",
     "words": [
       {
         "g": "לֹא־אִירָא"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms3'] = [
   },
   {
     "ref": "시편 3:8",
-    "trans": "",
+    "trans": "일어나소서, 여호와여! 나를 구원하소서, 나의 하나님이여! 당신께서 나의 모든 원수들의 뺨을 치시고, 악인들의 이를 꺾으셨기 때문입니다.",
     "words": [
       {
         "g": "קוּמָה"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms3'] = [
   },
   {
     "ref": "시편 3:9",
-    "trans": "",
+    "trans": "구원(예슈아)은 여호와께 (속하였으니), 당신의 복이 당신의 백성 위에 있습니다. 셀라",
     "words": [
       {
         "g": "לַיהוָה"

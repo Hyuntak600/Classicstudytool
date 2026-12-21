@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   {
     "ref": "시편 5:1",
-    "trans": "",
+    "trans": "지휘자에게, 관악기들에 맞추어(엘 한네힐로트), 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:2",
-    "trans": "",
+    "trans": "나의 말들에 귀 기울이소서, 여호와여. 나의 읊조림(하기기)을 깨달으소서.",
     "words": [
       {
         "g": "אֲמָרַי"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:3",
-    "trans": "",
+    "trans": "나의 부르짖음의 소리에 주의하소서, 나의 왕, 나의 하나님이여, 내가 당신께 기도하기 때문입니다.",
     "words": [
       {
         "g": "הַקְשִׁיבָה"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:4",
-    "trans": "",
+    "trans": "여호와여, 아침에 당신께서 나의 소리를 들으시리니, 아침에 내가 당신께 (기도를) 늘어놓고(에에로크) 바라보리이다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:5",
-    "trans": "",
+    "trans": "당신은 악을 기뻐하시는 하나님(엘)이 아니시니, 악한 자가 당신과 함께 머물지 못합니다.",
     "words": [
       {
         "g": "כִּי"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:6",
-    "trans": "",
+    "trans": "자랑하는 자들(호레림)이 당신의 눈 앞에 서지 못하니, 당신께서 악(아웬)을 행하는 모든 자들을 미워하십니다.",
     "words": [
       {
         "g": "לֹא־יִתְיַצְּבוּ"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:7",
-    "trans": "",
+    "trans": "당신께서 거짓을 말하는 자들을 멸하시니, 피와 속임의 사람을 여호와께서 싫어하십니다.",
     "words": [
       {
         "g": "תְּאַבֵּד"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:8",
-    "trans": "",
+    "trans": "그러나 나는 당신의 인애(헤세드)의 많음으로 당신의 집에 들어가, 당신을 경외함으로 당신의 거룩한 성전을 향하여 엎드리리이다.",
     "words": [
       {
         "g": "וַאֲנִי"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:9",
-    "trans": "",
+    "trans": "여호와여, 나를 지켜보는 자들(쇼레라이) 때문에 당신의 의로 나를 인도하소서. 내 앞에 당신의 길을 곧게 하소서.",
     "words": [
       {
         "g": "יְהוָה"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:10",
-    "trans": "",
+    "trans": "그들의 입에는 확실한 것이 없고, 그들의 속은 재앙(하웃)이며, 그들의 목구멍은 열린 무덤이요, 그들의 혀로 그들이 매끄럽게 합니다.",
     "words": [
       {
         "g": "כִּי"
@@ -286,7 +286,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:11",
-    "trans": "",
+    "trans": "하나님이여, 그들을 죄 있다 하소서(하아쉬멤). 그들이 그들의 모략으로 넘어지게 하소서. 그들의 허물들의 많음으로 그들을 쫓아내소서. 그들이 당신을 거역하였기 때문입니다.",
     "words": [
       {
         "g": "הַאֲשִׁימֵם"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:12",
-    "trans": "",
+    "trans": "그러나 당신에게 피하는 모든 자들은 기뻐하고 영원히 환호하게 하소서. 그리고 당신께서 그들을 덮어 주시어, 당신의 이름을 사랑하는 자들이 당신 안에서 즐거워하게 하소서.",
     "words": [
       {
         "g": "וְיִשְׂמְחוּ"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms5'] = [
   },
   {
     "ref": "시편 5:13",
-    "trans": "",
+    "trans": "당신, 여호와여, 의인을 축복하시고, 큰 방패(친나)처럼 은총(라촌)으로 그를 두르십니다.",
     "words": [
       {
         "g": "כִּי־אַתָּה"

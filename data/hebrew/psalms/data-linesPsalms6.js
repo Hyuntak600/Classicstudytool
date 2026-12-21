@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   {
     "ref": "시편 6:1",
-    "trans": "",
+    "trans": "지휘자에게, 현악기들에 맞추어, 여덟째 (줄)에(알 핫셰미니트), 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:2",
-    "trans": "",
+    "trans": "여호와여, 당신의 코(진노)로 나를 책망하지 마시고, 당신의 분노로 나를 징계하지 마소서.",
     "words": [
       {
         "g": "יְהוָה"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:3",
-    "trans": "",
+    "trans": "나를 불쌍히 여기소서, 여호와여, 내가 시들었습니다(움랄). 나를 고치소서, 여호와여, 나의 뼈들이 떨기 때문입니다.",
     "words": [
       {
         "g": "חָנֵּנִי"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:4",
-    "trans": "",
+    "trans": "그리고 나의 영혼(나프쉬)이 몹시 떨고 있습니다. 그리고 당신, 여호와여, 언제까지입니까?",
     "words": [
       {
         "g": "וְנַפְשִׁי"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:5",
-    "trans": "",
+    "trans": "돌아오소서, 여호와여, 나의 영혼을 건지소서. 당신의 인애(헤세드) 때문에 나를 구원하소서.",
     "words": [
       {
         "g": "שׁוּבָה"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:6",
-    "trans": "",
+    "trans": "죽음 안에서는 당신에 대한 기억이 없으니, 스올에서 누가 당신을 찬양하겠습니까(요데)?",
     "words": [
       {
         "g": "כִּי"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:7",
-    "trans": "",
+    "trans": "내가 나의 탄식으로 지쳤습니다. 밤마다 내가 나의 침상을 헤엄치게 하고, 나의 눈물로 나의 잠자리를 녹입니다.",
     "words": [
       {
         "g": "יָגַעְתִּי"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:8",
-    "trans": "",
+    "trans": "나의 눈이 분노로 쇠하였고, 나의 모든 대적들 때문에 늙었습니다.",
     "words": [
       {
         "g": "עָשְׁשָׁה"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:9",
-    "trans": "",
+    "trans": "악(아웬)을 행하는 모든 자들아, 나에게서 떠나라. 여호와께서 나의 울음의 소리를 들으셨기 때문이다.",
     "words": [
       {
         "g": "סוּרוּ"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:10",
-    "trans": "",
+    "trans": "여호와께서 나의 간구를 들으셨으니, 여호와께서 나의 기도를 받으시리라.",
     "words": [
       {
         "g": "שָׁמַע"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms6'] = [
   },
   {
     "ref": "시편 6:11",
-    "trans": "",
+    "trans": "나의 모든 원수들이 부끄러워하고 몹시 떨며, 그들이 돌아가 순간에 부끄러워하리라.",
     "words": [
       {
         "g": "יֵבֹשׁוּ"
