@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   {
     "ref": "요한계시록 9:1",
-    "trans": "",
+    "trans": "그리고 다섯째 천사가 나팔을 부니, 내가 보니 하늘에서 땅에 떨어진 별 하나가 있는데, 그에게 무저갱(아뷧소스)의 구덩이(프레아르) 열쇠가 주어졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -83,7 +83,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:2",
-    "trans": "",
+    "trans": "그리고 그가 무저갱의 구덩이를 여니, 그 구덩이에서 큰 풀무의 연기 같은 연기가 올라와서, 해와 공기(아에르)가 그 구덩이의 연기로 어두워졌다",
     "words": [
       {
         "g": "καὶ"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:3",
-    "trans": "",
+    "trans": "그리고 연기에서 메뚜기들(아크리데스)이 나와 땅 위로 퍼지니, 그것들에게 땅의 전갈들(스코르피오이)이 가진 권세 같은 권세가 주어졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -241,7 +241,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:4",
-    "trans": "",
+    "trans": "그리고 그것들에게 말씀하시기를, 땅의 풀이나 어떤 푸른 것이나 어떤 나무도 해치지 말고, 오직 이마에 하나님의 인이 없는 사람들만 (해치라) 하셨다",
     "words": [
       {
         "g": "καὶ"
@@ -338,7 +338,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:5",
-    "trans": "",
+    "trans": "그리고 그것들에게 그들을 죽이지는 말고 다섯 달 동안 괴롭게 하라는(바사니스떼손타이) (권세가) 주어졌으니, 그 괴로움(바사니스모스)은 전갈이 사람을 쏠(파이세) 때의 괴로움 같았다",
     "words": [
       {
         "g": "καὶ"
@@ -411,7 +411,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:6",
-    "trans": "",
+    "trans": "그리고 그 날들에는 사람들이 죽음을 구하여도 결코 찾지 못하고, 죽기를 원하여도 죽음이 그들을 피하리라(퓨게이)",
     "words": [
       {
         "g": "καὶ"
@@ -490,7 +490,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:7",
-    "trans": "",
+    "trans": "그리고 메뚜기들의 모양(호모이오마타)은 전쟁을 위하여 준비된 말들 같고, 그 머리에는 금 같은 면류관 같은 것이 있고, 그 얼굴들은 사람의 얼굴들 같았다",
     "words": [
       {
         "g": "Καὶ"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:8",
-    "trans": "",
+    "trans": "그리고 여자들의 머리털 같은 머리털이 있고, 그 이빨들은 사자들의 (이빨) 같았다",
     "words": [
       {
         "g": "καὶ"
@@ -621,7 +621,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:9",
-    "trans": "",
+    "trans": "그리고 쇠 흉갑(또라케스) 같은 흉갑이 있고, 그 날개들의 소리는 전쟁으로 달려가는 많은 말들의 병거들(하르마타) 소리 같았다",
     "words": [
       {
         "g": "καὶ"
@@ -688,7 +688,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:10",
-    "trans": "",
+    "trans": "그리고 전갈과 같은 꼬리들과 쏘는 침들(켄트라)이 있으니, 그 꼬리들에 다섯 달 동안 사람들을 해치는 권세가 있다",
     "words": [
       {
         "g": "καὶ"
@@ -755,7 +755,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:11",
-    "trans": "",
+    "trans": "그것들 위에 왕이 있으니 무저갱의 천사이다. 그의 이름은 히브리어로 아바돈이요 헬라어로는 아폴뤼온(멸망시키는 자)이라는 이름을 가졌다",
     "words": [
       {
         "g": "ἔχουσιν"
@@ -819,7 +819,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:12",
-    "trans": "",
+    "trans": "첫째 화가 지나갔다. 보라, 이 후에 아직 두 화가 온다",
     "words": [
       {
         "g": "Ἡ"
@@ -862,7 +862,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:13",
-    "trans": "",
+    "trans": "그리고 여섯째 천사가 나팔을 부니, 하나님 앞 금 제단의 네 뿔(케라타)에서 한 음성이 나오는 것을 내가 들었다",
     "words": [
       {
         "g": "Καὶ"
@@ -932,7 +932,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:14",
-    "trans": "",
+    "trans": "그것이 나팔을 가진 여섯째 천사에게 말하였다. \"큰 강 유브라데에 결박되어 있는(데데메누스) 네 천사를 풀어 주라\"",
     "words": [
       {
         "g": "λέγοντα"
@@ -999,7 +999,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:15",
-    "trans": "",
+    "trans": "그러자 그 시와 날과 달과 해를 위하여 준비된 네 천사가 풀려났으니, 이는 사람들의 삼분의 일을 죽이려는 것이었다",
     "words": [
       {
         "g": "καὶ"
@@ -1072,7 +1072,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:16",
-    "trans": "",
+    "trans": "그리고 기병대(힙피콘)의 군대들의 수는 이만만(디스뮈리아데스 뮈리아돈)이었으니, 내가 그들의 수를 들었다",
     "words": [
       {
         "g": "καὶ"
@@ -1118,7 +1118,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:17",
-    "trans": "",
+    "trans": "그리고 내가 환상(호라시스) 가운데 이같이 말들과 그 위에 앉은 자들을 보니, 불빛과 자줏빛(휘아킨띠노스)과 유황빛(떼이오데이스) 흉갑을 가졌고, 말들의 머리는 사자들의 머리 같으며, 그 입들에서 불과 연기와 유황(떼이온)이 나왔다",
     "words": [
       {
         "g": "Καὶ"
@@ -1242,7 +1242,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:18",
-    "trans": "",
+    "trans": "이 세 재앙(플레가이), 곧 그들의 입에서 나오는 불과 연기와 유황으로 사람들의 삼분의 일이 죽임을 당하였다",
     "words": [
       {
         "g": "ἀπὸ"
@@ -1324,7 +1324,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:19",
-    "trans": "",
+    "trans": "이는 말들의 권세가 그 입에와 그 꼬리들에 있기 때문이니, 그 꼬리들은 뱀들 같고 머리들이 있어 그것들로 해친다",
     "words": [
       {
         "g": "ἡ"
@@ -1412,7 +1412,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:20",
-    "trans": "",
+    "trans": "그리고 이 재앙들로 죽임을 당하지 않은 나머지 사람들은 그들의 손으로 행한 일들을 회개하지 않고, 귀신들과 보지도 듣지도 걷지도 못하는 금과 은과 동과 돌과 나무로 된 우상들에게 절하기를 그치지 않았다",
     "words": [
       {
         "g": "Καὶ"
@@ -1569,7 +1569,7 @@ window.__RAW_CHAPTER_DATA['data-linesRevelation9'] = [
   },
   {
     "ref": "요한계시록 9:21",
-    "trans": "",
+    "trans": "그리고 그들의 살인들과 그들의 마술들(파르마카)과 그들의 음행과 그들의 도둑질들(클렘마타)을 회개하지 않았다",
     "words": [
       {
         "g": "καὶ"
