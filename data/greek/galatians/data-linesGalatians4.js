@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   {
     "ref": "갈라디아서 4:1",
-    "trans": "",
+    "trans": "그런데 내가 말한다. 상속자(클레로노모스)가 모든 것의 주인이라도 어린아이(네피오스)인 동안에는 종과 다를 것이 없고",
     "words": [
       {
         "g": "Λέγω"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:2",
-    "trans": "",
+    "trans": "오히려 아버지가 미리 정한 기한(프로테스미아)까지 후견인들(에피트로포이)과 관리인들(오이코노모이) 아래 있다",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:3",
-    "trans": "",
+    "trans": "이와 같이 우리도 어린아이였을 때에 세상의 초보적 원리들(스토이케이아) 아래에서 종 노릇 하였다(데둘로메노이)",
     "words": [
       {
         "g": "οὕτως"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:4",
-    "trans": "",
+    "trans": "그러나 때가 차매(플레로마 투 크로누), 하나님께서 자기 아들을 보내셨으니(엑사페스테일렌), 여자에게서 나게 하시고 율법 아래 나게 하셨다",
     "words": [
       {
         "g": "Ὅτε"
@@ -206,7 +206,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:5",
-    "trans": "",
+    "trans": "이는 율법 아래 있는 자들을 속량하시고(엑사고라세), 우리가 아들의 신분(휘오테시아)을 받게 하려는 것이다",
     "words": [
       {
         "g": "ἵνα"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:6",
-    "trans": "",
+    "trans": "그리고 너희가 아들들이므로, 하나님께서 그의 아들의 영을 우리 마음에 보내셔서 \"압바, 아버지\" 하고 부르짖게(크라존) 하셨다",
     "words": [
       {
         "g": "Ὅτι"
@@ -307,7 +307,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:7",
-    "trans": "",
+    "trans": "그러므로 너는 더 이상 종이 아니요 아들이다. 그런데 아들이면 하나님을 통하여 상속자이기도 하다",
     "words": [
       {
         "g": "ὥστε"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:8",
-    "trans": "",
+    "trans": "그러나 그때에는 너희가 하나님을 알지 못하여 본래 신이 아닌 것들에게 종 노릇 하였다",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:9",
-    "trans": "",
+    "trans": "그러나 이제는 너희가 하나님을 알았고, 아니 오히려 하나님께 알려진 바 되었는데, 어찌하여 약하고 천박한(프토카) 초보적 원리들로 다시 돌아가서 그것들에게 다시 처음부터 종 노릇 하려 하느냐?",
     "words": [
       {
         "g": "νῦν"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:10",
-    "trans": "",
+    "trans": "너희가 날들과 달들과 절기들(카이로이)과 해들을 지키는구나(파라테레이스테)",
     "words": [
       {
         "g": "ἡμέρας"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:11",
-    "trans": "",
+    "trans": "내가 너희를 위하여 수고한 것이 혹시 헛된(에이케) 일이 될까 너희를 두려워한다",
     "words": [
       {
         "g": "φοβοῦμαι"
@@ -534,7 +534,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:12",
-    "trans": "",
+    "trans": "형제들아, 내가 너희에게 간청한다(데오마이). 나도 너희와 같이 되었으니 너희도 나와 같이 되라. 너희가 나에게 아무 잘못도 하지 않았다",
     "words": [
       {
         "g": "Γίνεσθε"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:13",
-    "trans": "",
+    "trans": "너희가 아는 바와 같이 내가 처음에(토 프로테론) 육체의 약함(아스테네이아) 때문에 너희에게 복음을 전하였는데",
     "words": [
       {
         "g": "Οἴδατε"
@@ -620,7 +620,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:14",
-    "trans": "",
+    "trans": "내 육체에 있는 너희의 시험거리(페이라스모스)를 너희가 업신여기지도 않고 침 뱉지도(엑세프튀사테) 않고, 오히려 나를 하나님의 천사처럼, 그리스도 예수처럼 영접하였다",
     "words": [
       {
         "g": "καὶ"
@@ -690,7 +690,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:15",
-    "trans": "",
+    "trans": "그러면 너희의 그 복됨(마카리스모스)이 어디 있느냐? 이는 내가 너희에게 증언한다. 할 수만 있었다면 너희가 너희 눈이라도 빼어(엑소뤽산테스) 나에게 주었을 것이기 때문이다",
     "words": [
       {
         "g": "ποῦ"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:16",
-    "trans": "",
+    "trans": "그러면 내가 너희에게 참말을 함으로(알레튜온) 너희의 원수가 되었느냐?",
     "words": [
       {
         "g": "ὥστε"
@@ -773,7 +773,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:17",
-    "trans": "",
+    "trans": "그들이 너희에게 열심을 내는(젤루신) 것은 좋은 뜻이 아니요, 오히려 너희를 (우리에게서) 떼어 놓으려(에클레이사이) 하니, 이는 너희가 그들에게 열심을 내게 하려는 것이다",
     "words": [
       {
         "g": "Ζηλοῦσιν"
@@ -813,7 +813,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:18",
-    "trans": "",
+    "trans": "그런데 좋은 일에 항상 열심을 받는 것은 좋으니, 내가 너희와 함께 있을 때만 그럴 것이 아니다",
     "words": [
       {
         "g": "καλὸν"
@@ -865,7 +865,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:19",
-    "trans": "",
+    "trans": "나의 자녀들(테크나)아, 그리스도의 형상이 너희 안에 이루어지기(모르포테) 까지 내가 다시 너희를 위하여 해산의 고통을 겪는다(오디노)",
     "words": [
       {
         "g": "Τέκνα"
@@ -905,7 +905,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:20",
-    "trans": "",
+    "trans": "그런데 내가 지금 너희와 함께 있어서 나의 음성(포네)을 바꾸기를 원하니, 이는 내가 너희 때문에 어찌할 바를 모르기(아포루마이) 때문이다",
     "words": [
       {
         "g": "ἤθελον"
@@ -957,7 +957,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:21",
-    "trans": "",
+    "trans": "율법 아래 있기를 원하는 자들아, 나에게 말하라. 너희가 율법을 듣지 못하느냐?",
     "words": [
       {
         "g": "Λέγετέ"
@@ -997,7 +997,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:22",
-    "trans": "",
+    "trans": "이는 아브라함에게 두 아들이 있었는데 하나는 여종(파이디스케)에게서, 하나는 자유로운 여자에게서 났다고 기록되었기 때문이다",
     "words": [
       {
         "g": "γέγραπται"
@@ -1052,7 +1052,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:23",
-    "trans": "",
+    "trans": "그러나 여종에게서 난 자는 육을 따라 났고, 자유로운 여자에게서 난 자는 약속을 통하여 났다",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -1107,7 +1107,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:24",
-    "trans": "",
+    "trans": "이것들은 비유로 말한 것(알레고루메나)이다. 이는 이 여자들이 두 언약이기 때문이니, 하나는 시내 산(시나)으로부터 나서 종 됨(둘레이아)에 이르게 낳는 자이니 하갈(하가르)이다",
     "words": [
       {
         "g": "ἅτινά"
@@ -1171,7 +1171,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:25",
-    "trans": "",
+    "trans": "그런데 하갈은 아라비아에 있는 시내 산이요, 지금의 예루살렘과 같은 줄에 선다(쉬스토이케이). 이는 그녀가 그녀의 자녀들과 함께 종 노릇 하기 때문이다",
     "words": [
       {
         "g": "τὸ"
@@ -1238,7 +1238,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:26",
-    "trans": "",
+    "trans": "그러나 위에 있는 예루살렘은 자유로우니, 그녀는 우리 어머니이다",
     "words": [
       {
         "g": "ἡ"
@@ -1275,7 +1275,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:27",
-    "trans": "",
+    "trans": "이는 \"잉태하지 못하는 여자(스테이라)여, 해산하지 못하는 자여, 즐거워하라(유프란테티). 해산의 고통을 모르는 자여, 소리 질러(렉손) 외치라. 이는 홀로 사는(에레모스) 여자의 자녀가 남편 있는 여자의 자녀보다 많기 때문이다\" 하고 기록되었기 때문이다",
     "words": [
       {
         "g": "γέγραπται"
@@ -1357,7 +1357,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:28",
-    "trans": "",
+    "trans": "그런데 형제들아, 너희는 이삭을 따라 약속의 자녀들이다",
     "words": [
       {
         "g": "Ὑμεῖς"
@@ -1388,7 +1388,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:29",
-    "trans": "",
+    "trans": "그러나 그때에 육을 따라 난 자가 영을 따라 난 자를 박해한 것같이 지금도 그러하다",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -1437,7 +1437,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:30",
-    "trans": "",
+    "trans": "그러나 성경이 무엇을 말하느냐? \"여종과 그녀의 아들을 내쫓으라. 이는 여종의 아들이 자유로운 여자의 아들과 함께 결코 상속하지 못할 것이기 때문이다\"",
     "words": [
       {
         "g": "Ἀλλὰ"
@@ -1519,7 +1519,7 @@ window.__RAW_CHAPTER_DATA['data-linesGalatians4'] = [
   },
   {
     "ref": "갈라디아서 4:31",
-    "trans": "",
+    "trans": "그러므로 형제들아, 우리는 여종의 자녀가 아니요 자유로운 여자의 (자녀이다)",
     "words": [
       {
         "g": "διό,"
