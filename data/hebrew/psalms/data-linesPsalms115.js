@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   {
     "ref": "시편 115:1",
-    "trans": "",
+    "trans": "우리에게가 아니요, 여호와여, 우리에게가 아니요, 오직 당신의 이름에 영광을 돌리소서, 당신의 인애 때문에, 당신의 진실 때문에.",
     "words": [
       {
         "g": "לֹא"
@@ -40,7 +40,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:2",
-    "trans": "",
+    "trans": "어찌하여 민족들이 \"이제 그들의 하나님이 어디 있느냐?\" 말하겠습니까?",
     "words": [
       {
         "g": "לָמָּה"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:3",
-    "trans": "",
+    "trans": "그러나 우리 하나님은 하늘에 계시니, 그가 기뻐하시는 모든 것을 행하셨다.",
     "words": [
       {
         "g": "וֵאלֹהֵינוּ"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:4",
-    "trans": "",
+    "trans": "그들의 우상들(아차베헴)은 은과 금이요, 사람(아담)의 손들의 일이다.",
     "words": [
       {
         "g": "עֲצַבֵּיהֶם"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:5",
-    "trans": "",
+    "trans": "그것들에게 입이 있으나 말하지 못하고, 눈이 있으나 보지 못한다.",
     "words": [
       {
         "g": "פֶּה־לָהֶם"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:6",
-    "trans": "",
+    "trans": "그것들에게 귀가 있으나 듣지 못하고, 코가 있으나 냄새 맡지 못한다.",
     "words": [
       {
         "g": "אָזְנַיִם"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:7",
-    "trans": "",
+    "trans": "그것들의 손이 있으나 만지지 못하고, 그것들의 발이 있으나 걷지 못하며, 그것들의 목구멍으로 소리를 내지(예흐구) 못한다.",
     "words": [
       {
         "g": "יְדֵיהֶם"
@@ -199,7 +199,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:8",
-    "trans": "",
+    "trans": "그것들을 만드는 자들, 그것들을 의지하는 모든 자가 그것들과 같으리라.",
     "words": [
       {
         "g": "כְּמוֹהֶם"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:9",
-    "trans": "",
+    "trans": "이스라엘아, 여호와를 의지하라. 그는 그들의 도움이요 그들의 방패시다.",
     "words": [
       {
         "g": "יִשְׂרָאֵל"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:10",
-    "trans": "",
+    "trans": "아론의 집아, 여호와를 의지하라. 그는 그들의 도움이요 그들의 방패시다.",
     "words": [
       {
         "g": "בֵּית"
@@ -277,7 +277,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:11",
-    "trans": "",
+    "trans": "여호와를 경외하는 자들아, 여호와를 의지하라. 그는 그들의 도움이요 그들의 방패시다.",
     "words": [
       {
         "g": "יִרְאֵי"
@@ -305,7 +305,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:12",
-    "trans": "",
+    "trans": "여호와께서 우리를 기억하셨으니 그가 축복하시리라. 그가 이스라엘의 집을 축복하시고, 그가 아론의 집을 축복하시리라.",
     "words": [
       {
         "g": "יְהוָה"
@@ -339,7 +339,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:13",
-    "trans": "",
+    "trans": "그가 여호와를 경외하는 자들을 축복하시리니, 작은 자들과 큰 자들이다.",
     "words": [
       {
         "g": "יְבָרֵךְ"
@@ -361,7 +361,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:14",
-    "trans": "",
+    "trans": "여호와께서 너희 위에 더하시기를, 너희 위에와 너희의 아들들 위에.",
     "words": [
       {
         "g": "יֹסֵף"
@@ -383,7 +383,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:15",
-    "trans": "",
+    "trans": "너희는 하늘과 땅을 만드신 여호와께 복을 받은 자들이다.",
     "words": [
       {
         "g": "בְּרוּכִים"
@@ -408,7 +408,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:16",
-    "trans": "",
+    "trans": "하늘, 하늘은 여호와께 속하였으나, 땅은 그가 사람의 아들들에게 주셨다.",
     "words": [
       {
         "g": "הַשָּׁמַיִם"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:17",
-    "trans": "",
+    "trans": "죽은 자들은 야(야흐)를 찬양하지 못하니, 침묵(두마)으로 내려가는 모든 자들도 (그러하다).",
     "words": [
       {
         "g": "לֹא"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms115'] = [
   },
   {
     "ref": "시편 115:18",
-    "trans": "",
+    "trans": "그러나 우리는 야를 송축하리니, 지금부터 영원까지이다. 할렐루야.",
     "words": [
       {
         "g": "וַאֲנַחְנוּ"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms117'] = [
   {
     "ref": "시편 117:1",
-    "trans": "",
+    "trans": "여호와를 찬양하라, 모든 민족들아. 그를 칭송하라(샵베후후), 모든 백성들(움밈)아.",
     "words": [
       {
         "g": "הַלְלוּ"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms117'] = [
   },
   {
     "ref": "시편 117:2",
-    "trans": "",
+    "trans": "그의 인애(헤세드)가 우리 위에 크고(가바르), 여호와의 진실(에메트)이 영원하기 때문이다. 할렐루야.",
     "words": [
       {
         "g": "כִּי"
