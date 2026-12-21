@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB27'] = [
   {
     "ref": "역대하 27:1",
-    "trans": "",
+    "trans": "요담이 다스리기 시작할 때에 이십오 세였고, 그가 예루살렘에서 십육 년을 다스렸다. 그리고 그의 어머니의 이름은 여루사, 사독의 딸이었다",
     "words": [
       {
         "g": "בֶּן־עֶשְׂרִים"
@@ -49,7 +49,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB27'] = [
   },
   {
     "ref": "역대하 27:2",
-    "trans": "",
+    "trans": "그리고 그가 그의 아버지 웃시야가 행한 모든 대로 여호와의 눈에 옳은 것을 행하였다. 다만 그가 여호와의 성전에 들어가지 않았다. 그러나 백성은 아직 부패하게 행하고 있었다(마쉬히팀)",
     "words": [
       {
         "g": "וַיַּעַשׂ"
@@ -101,7 +101,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB27'] = [
   },
   {
     "ref": "역대하 27:3",
-    "trans": "",
+    "trans": "그가 여호와의 집의 윗문을 지었다. 그리고 오벨의 성벽에 그가 많이 지었다",
     "words": [
       {
         "g": "הוּא"
@@ -135,7 +135,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB27'] = [
   },
   {
     "ref": "역대하 27:4",
-    "trans": "",
+    "trans": "그리고 그가 유다의 산지에 성읍들을 지었다. 그리고 숲들에 그가 요새들과 망대들을 지었다",
     "words": [
       {
         "g": "וְעָרִים"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB27'] = [
   },
   {
     "ref": "역대하 27:5",
-    "trans": "",
+    "trans": "그리고 그가 암몬 자손들의 왕과 싸워 그들을 이겼다. 그리고 암몬의 자손들이 그해에 그에게 은 백 달란트와 밀 만 고르와 보리 만 (고르)를 주었다. 이것을 암몬의 자손들이 둘째 해와 셋째 해에도 그에게 돌려주었다(헤쉬부)",
     "words": [
       {
         "g": "וְהוּא"
@@ -251,7 +251,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB27'] = [
   },
   {
     "ref": "역대하 27:6",
-    "trans": "",
+    "trans": "그리고 요담이 강하게 되었으니, 그가 그의 길들을 여호와 그의 하나님 앞에서 굳게 하였기 때문이다",
     "words": [
       {
         "g": "וַיִּתְחַזֵּק"
@@ -282,7 +282,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB27'] = [
   },
   {
     "ref": "역대하 27:7",
-    "trans": "",
+    "trans": "그리고 요담의 나머지 일들과 그의 모든 전쟁들과 그의 길들은, 보라, 이스라엘과 유다 왕들의 책에 기록되어 있다",
     "words": [
       {
         "g": "וְיֶתֶר"
@@ -319,7 +319,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB27'] = [
   },
   {
     "ref": "역대하 27:8",
-    "trans": "",
+    "trans": "그가 다스리기 시작할 때에 이십오 세였고, 그가 예루살렘에서 십육 년을 다스렸다",
     "words": [
       {
         "g": "בֶּן־עֶשְׂרִים"
@@ -353,7 +353,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB27'] = [
   },
   {
     "ref": "역대하 27:9",
-    "trans": "",
+    "trans": "그리고 요담이 그의 조상들과 함께 누웠다. 그리고 그들이 그를 다윗의 성에 장사하였다. 그리고 그의 아들 아하스가 그의 대신에 다스렸다",
     "words": [
       {
         "g": "וַיִּשְׁכַּב"
