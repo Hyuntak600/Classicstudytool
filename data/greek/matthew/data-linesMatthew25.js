@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   {
     "ref": "마태복음 25:1",
-    "trans": "",
+    "trans": "\"그때에 하늘들의 나라는 그들의 등불들(람파데스)을 가지고 신랑(뉨피오스)을 맞으러 나간 열 처녀(파르테노이)와 같아지리라.",
     "words": [
       {
         "g": "Τότε"
@@ -65,7 +65,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:2",
-    "trans": "",
+    "trans": "그런데 그들 중 다섯은 어리석고(모라이) 다섯은 슬기로웠다(프로니모이).",
     "words": [
       {
         "g": "πέντε"
@@ -99,7 +99,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:3",
-    "trans": "",
+    "trans": "이는 어리석은 자들은 그들의 등불들을 가졌으나 그들과 함께 기름(엘라이온)을 가지지 않았기 때문이다.",
     "words": [
       {
         "g": "αἱ"
@@ -142,7 +142,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:4",
-    "trans": "",
+    "trans": "그러나 슬기로운 자들은 그들의 등불들과 함께 그릇들에 기름을 가졌다.",
     "words": [
       {
         "g": "αἱ"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:5",
-    "trans": "",
+    "trans": "그런데 신랑이 늦어지므로 그들이 모두 졸며 잠들었다.",
     "words": [
       {
         "g": "χρονίζοντος"
@@ -216,7 +216,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:6",
-    "trans": "",
+    "trans": "그런데 한밤중에 외치는 소리(크라우게)가 났다. '보라, 신랑이다. 그를 맞으러 나오라.'",
     "words": [
       {
         "g": "Μέσης"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:7",
-    "trans": "",
+    "trans": "그때에 저 처녀들이 모두 일어나 그들의 등불들을 손질하였다(에코스메산).",
     "words": [
       {
         "g": "Τότε"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:8",
-    "trans": "",
+    "trans": "그런데 어리석은 자들이 슬기로운 자들에게 말하였다. '너희 기름에서 우리에게 좀 나누어 달라. 이는 우리의 등불들이 꺼져 가기 때문이다.'",
     "words": [
       {
         "g": "αἱ"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:9",
-    "trans": "",
+    "trans": "그러나 슬기로운 자들이 대답하여 말하였다. '우리와 너희에게 결코 넉넉하지 못할까 하니, 차라리 파는 자들에게 가서 너희를 위하여 사라.'",
     "words": [
       {
         "g": "Ἀπεκρίθησαν"
@@ -424,7 +424,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:10",
-    "trans": "",
+    "trans": "그런데 그들이 사러 갔을 때에 신랑이 왔다. 그리고 준비된 자들은 그와 함께 혼인 잔치에 들어갔고 문이 닫혔다.",
     "words": [
       {
         "g": "Ἀπερχομένων"
@@ -491,7 +491,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:11",
-    "trans": "",
+    "trans": "그리고 나중에 나머지 처녀들도 와서 말하였다. '주여, 주여, 우리에게 열어 주소서.'",
     "words": [
       {
         "g": "Ὕστερον"
@@ -534,7 +534,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:12",
-    "trans": "",
+    "trans": "그러나 그가 대답하여 말하였다. '진실로 내가 너희에게 말하노니, 내가 너희를 알지 못한다.'",
     "words": [
       {
         "g": "Ὁ"
@@ -571,7 +571,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:13",
-    "trans": "",
+    "trans": "그러므로 깨어 있으라. 이는 너희가 그날도 그 시도 알지 못하기 때문이다.",
     "words": [
       {
         "g": "Γρηγορεῖτε"
@@ -608,7 +608,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:14",
-    "trans": "",
+    "trans": "이는 (그것이) 마치 떠나가는(아포데몬) 어떤 사람이 자기 종들을 불러 그의 소유를 그들에게 넘겨준 것과 같기 때문이다.",
     "words": [
       {
         "g": "Ὥσπερ"
@@ -657,7 +657,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:15",
-    "trans": "",
+    "trans": "그리고 하나에게는 다섯 달란트를, 하나에게는 둘을, 하나에게는 하나를, 각각 그 자신의 능력(뒤나미스)대로 주고 떠나갔다. 곧",
     "words": [
       {
         "g": "καὶ"
@@ -724,7 +724,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:16",
-    "trans": "",
+    "trans": "다섯 달란트 받은 자는 가서 그것으로 일하여 다른 다섯을 남겼다(에케르데센).",
     "words": [
       {
         "g": "Πορευθεὶς"
@@ -770,7 +770,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:17",
-    "trans": "",
+    "trans": "그와 같이 둘 받은 자도 다른 둘을 남겼다.",
     "words": [
       {
         "g": "ὡσαύτως"
@@ -798,7 +798,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:18",
-    "trans": "",
+    "trans": "그러나 하나 받은 자는 가서 땅을 파고 그의 주인의 은(아르귀리온)을 감추었다.",
     "words": [
       {
         "g": "ὁ"
@@ -850,7 +850,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:19",
-    "trans": "",
+    "trans": "그런데 오랜 시간 후에 저 종들의 주인이 와서 그들과 셈(로고스)을 정산한다(쉬나이레이).",
     "words": [
       {
         "g": "Μετὰ"
@@ -902,7 +902,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:20",
-    "trans": "",
+    "trans": "그리고 다섯 달란트 받은 자가 나아와 다른 다섯 달란트를 가져와 말하였다. '주인이여, 당신이 나에게 다섯 달란트를 넘겨주셨습니다. 보소서, 내가 다른 다섯 달란트를 남겼습니다.'",
     "words": [
       {
         "g": "καὶ"
@@ -975,7 +975,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:21",
-    "trans": "",
+    "trans": "그의 주인이 그에게 말하였다. '잘하였다(유), 선하고 신실한 종아. 네가 적은 것들에 신실하였으니 내가 많은 것들 위에 너를 세우리라. 너의 주인의 기쁨(카라)에 들어가라.'",
     "words": [
       {
         "g": "Ἔφη"
@@ -1057,7 +1057,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:22",
-    "trans": "",
+    "trans": "그리고 두 달란트 받은 자도 나아와 말하였다. '주인이여, 당신이 나에게 두 달란트를 넘겨주셨습니다. 보소서, 내가 다른 두 달란트를 남겼습니다.'",
     "words": [
       {
         "g": "Προσελθὼν"
@@ -1118,7 +1118,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:23",
-    "trans": "",
+    "trans": "그의 주인이 그에게 말하였다. '잘하였다, 선하고 신실한 종아. 네가 적은 것들에 신실하였으니 내가 많은 것들 위에 너를 세우리라. 너의 주인의 기쁨에 들어가라.'",
     "words": [
       {
         "g": "Ἔφη"
@@ -1200,7 +1200,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:24",
-    "trans": "",
+    "trans": "그리고 한 달란트 받았던 자도 나아와 말하였다. '주인이여, 내가 당신을 알기를, 당신은 굳은(스클레로스) 사람이어서 심지 않은 데서 거두고 흩지 않은 데서 모으는 줄을 알았습니다.",
     "words": [
       {
         "g": "Προσελθὼν"
@@ -1282,7 +1282,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:25",
-    "trans": "",
+    "trans": "그래서 두려워하여 가서 당신의 달란트를 땅에 감추었습니다. 보소서, 당신의 것을 가지셨습니다.'",
     "words": [
       {
         "g": "καὶ"
@@ -1331,7 +1331,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:26",
-    "trans": "",
+    "trans": "그러나 그의 주인이 대답하여 그에게 말하였다. '악하고 게으른(오크네레) 종아, 내가 심지 않은 데서 거두고 흩지 않은 데서 모으는 줄을 네가 알았느냐?",
     "words": [
       {
         "g": "Ἀποκριθεὶς"
@@ -1404,7 +1404,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:27",
-    "trans": "",
+    "trans": "그러면 네가 나의 은을 환전상들(트라페지타이)에게 맡겼어야 마땅하였으니, 그리하였으면 내가 와서 나의 것을 이자(토코스)와 함께 받았으리라.",
     "words": [
       {
         "g": "ἔδει"
@@ -1465,7 +1465,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:28",
-    "trans": "",
+    "trans": "그러므로 그에게서 그 달란트를 빼앗아 열 달란트 가진 자에게 주라.",
     "words": [
       {
         "g": "Ἄρατε"
@@ -1511,7 +1511,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:29",
-    "trans": "",
+    "trans": "이는 가진 자마다 받아 넉넉하게 되고(페릿슈테세타이), 가지지 않은 자는 그가 가진 것까지 빼앗기리라.",
     "words": [
       {
         "g": "τῷ"
@@ -1569,7 +1569,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:30",
-    "trans": "",
+    "trans": "그리고 쓸모없는(아크레이오스) 종을 바깥 어두움으로 내던지라. 거기서 울음과 이를 갊이 있으리라.'",
     "words": [
       {
         "g": "καὶ"
@@ -1633,7 +1633,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:31",
-    "trans": "",
+    "trans": "그런데 사람의 아들이 그의 영광 가운데 오고 모든 천사들이 그와 함께 올 때에, 그때에 그가 그의 영광의 보좌에 앉으리라.",
     "words": [
       {
         "g": "Ὅταν"
@@ -1709,7 +1709,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:32",
-    "trans": "",
+    "trans": "그리고 모든 민족들이 그 앞에 모이리니, 목자(포이멘)가 양들을 염소들에게서 갈라내듯이(아포리제이) 그가 그들을 서로 갈라내어,",
     "words": [
       {
         "g": "καὶ"
@@ -1779,7 +1779,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:33",
-    "trans": "",
+    "trans": "양들은 그의 오른편에, 염소들은 왼편에 세우리라.",
     "words": [
       {
         "g": "καὶ"
@@ -1825,7 +1825,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:34",
-    "trans": "",
+    "trans": "그때에 왕이 그의 오른편에 있는 자들에게 말하리라. '오라, 나의 아버지께 복 받은 자들아. 세상의 창조(카타볼레 코스무)로부터 너희를 위하여 준비된 나라를 상속하라(클레로노메사테).",
     "words": [
       {
         "g": "Τότε"
@@ -1898,7 +1898,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:35",
-    "trans": "",
+    "trans": "이는 내가 주릴 때에 너희가 나에게 먹을 것을 주었고, 목마를 때에 너희가 나에게 마시게 하였고, 나그네(크세노스)였을 때에 너희가 나를 맞아들였고,",
     "words": [
       {
         "g": "ἐπείνασα"
@@ -1950,7 +1950,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:36",
-    "trans": "",
+    "trans": "헐벗었을 때에 너희가 나에게 입혔고, 병들었을 때에 너희가 나를 돌보았고(에페스켑사스테), 옥에 있을 때에 너희가 나에게 왔기 때문이다.'",
     "words": [
       {
         "g": "γυμνὸς"
@@ -2002,7 +2002,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:37",
-    "trans": "",
+    "trans": "그때에 의인들이 그에게 대답하여 말하리라. '주여, 우리가 언제 당신이 주리신 것을 보고 먹였으며, 목마르신 것을 보고 마시게 하였습니까?",
     "words": [
       {
         "g": "Τότε"
@@ -2060,7 +2060,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:38",
-    "trans": "",
+    "trans": "그리고 언제 당신이 나그네 되신 것을 보고 맞아들였으며, 헐벗으신 것을 보고 입혔습니까?",
     "words": [
       {
         "g": "πότε"
@@ -2100,7 +2100,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:39",
-    "trans": "",
+    "trans": "그리고 언제 당신이 병드신 것이나 옥에 계신 것을 보고 당신께 갔습니까?'",
     "words": [
       {
         "g": "πότε"
@@ -2143,7 +2143,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:40",
-    "trans": "",
+    "trans": "그러자 왕이 대답하여 그들에게 말하리라. '진실로 내가 너희에게 말하노니, 너희가 나의 이 형제들 중 지극히 작은 자(엘라키스토이) 하나에게 한 것이 곧 나에게 한 것이다.'",
     "words": [
       {
         "g": "Καὶ"
@@ -2213,7 +2213,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:41",
-    "trans": "",
+    "trans": "그때에 그가 왼편에 있는 자들에게도 말하리라. '저주받은 자들아, 나를 떠나 마귀(디아볼로스)와 그의 천사들을 위하여 준비된 영원한 불에 들어가라.",
     "words": [
       {
         "g": "Τότε"
@@ -2292,7 +2292,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:42",
-    "trans": "",
+    "trans": "이는 내가 주릴 때에 너희가 나에게 먹을 것을 주지 않았고, 목마를 때에 너희가 나에게 마시게 하지 않았고,",
     "words": [
       {
         "g": "ἐπείνασα"
@@ -2335,7 +2335,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:43",
-    "trans": "",
+    "trans": "나그네였을 때에 너희가 나를 맞아들이지 않았고, 헐벗었을 때에 너희가 나에게 입히지 않았고, 병들고 옥에 있을 때에 너희가 나를 돌보지 않았기 때문이다.'",
     "words": [
       {
         "g": "ξένος"
@@ -2399,7 +2399,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:44",
-    "trans": "",
+    "trans": "그때에 그들도 대답하여 말하리라. '주여, 우리가 언제 당신이 주리시거나 목마르시거나 나그네 되시거나 헐벗으시거나 병드시거나 옥에 계신 것을 보고 당신을 섬기지(디에코네사멘) 않았습니까?'",
     "words": [
       {
         "g": "Τότε"
@@ -2481,7 +2481,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:45",
-    "trans": "",
+    "trans": "그때에 그가 그들에게 대답하여 말하리라. '진실로 내가 너희에게 말하노니, 너희가 이 지극히 작은 자 하나에게 하지 않은 것이 곧 나에게 하지 않은 것이다.'",
     "words": [
       {
         "g": "Τότε"
@@ -2542,7 +2542,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew25'] = [
   },
   {
     "ref": "마태복음 25:46",
-    "trans": "",
+    "trans": "그리고 이들은 영원한 형벌(콜라시스 아이오니오스)로, 의인들은 영원한 생명(조에 아이오니오스)으로 들어가리라.\"",
     "words": [
       {
         "g": "Καὶ"

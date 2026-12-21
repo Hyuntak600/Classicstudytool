@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   {
     "ref": "마태복음 22:1",
-    "trans": "",
+    "trans": "그리고 예수께서 대답하여 다시 비유들로 그들에게 말씀하여 이르셨다.",
     "words": [
       {
         "g": "Καὶ"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:2",
-    "trans": "",
+    "trans": "\"하늘들의 나라는 그의 아들을 위하여 혼인 잔치(가무스)를 베푼 어떤 왕인 사람과 같아졌다(호모이오테).",
     "words": [
       {
         "g": "Ὡμοιώθη"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:3",
-    "trans": "",
+    "trans": "그리고 그가 청함 받은 자들(케클레메노이)을 혼인 잔치에 부르려고 그의 종들을 보냈으나, 그들이 오기를 원하지 않았다.",
     "words": [
       {
         "g": "καὶ"
@@ -139,7 +139,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:4",
-    "trans": "",
+    "trans": "다시 그가 다른 종들을 보내며 말하였다. '청함 받은 자들에게 말하라. 보라, 내가 나의 오찬(아리스톤)을 준비하였고 나의 소들과 살진 것들(시티스타)을 잡았고 모든 것이 준비되었으니, 혼인 잔치로 오라.'",
     "words": [
       {
         "g": "Πάλιν"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:5",
-    "trans": "",
+    "trans": "그러나 그들이 개의치 않고(아멜레산테스) 떠나갔으니, 하나는 자기 밭으로, 하나는 그의 장사(엠포리아)로 갔다.",
     "words": [
       {
         "g": "Οἱ"
@@ -282,7 +282,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:6",
-    "trans": "",
+    "trans": "그리고 나머지는 그의 종들을 붙잡아 모욕하고(휘브리산) 죽였다.",
     "words": [
       {
         "g": "οἱ"
@@ -319,7 +319,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:7",
-    "trans": "",
+    "trans": "그러자 왕이 노하여 그의 군대들을 보내 저 살인자들을 멸하고 그들의 도시를 불살랐다.",
     "words": [
       {
         "g": "Ὁ"
@@ -380,7 +380,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:8",
-    "trans": "",
+    "trans": "그때에 그가 그의 종들에게 말하였다. '혼인 잔치는 준비되었으나 청함 받은 자들은 합당하지(악시오이) 않았다.",
     "words": [
       {
         "g": "τότε"
@@ -435,7 +435,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:9",
-    "trans": "",
+    "trans": "그러므로 너희는 길들의 갈림목들(디엑소도이)로 가서 만나는 자마다 혼인 잔치에 부르라.'",
     "words": [
       {
         "g": "πορεύεσθε"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:10",
-    "trans": "",
+    "trans": "그리고 저 종들이 길들로 나가서 악한 자나 선한 자나 만나는 자들을 모두 모으니, 혼인 잔치가 기대어 앉은 자들(아나케이메노이)로 가득 찼다.",
     "words": [
       {
         "g": "Καὶ"
@@ -557,7 +557,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:11",
-    "trans": "",
+    "trans": "그런데 왕이 기대어 앉은 자들을 보러 들어와서 거기서 혼인 예복(엔뒤마 가무)을 입지 않은 사람 하나를 보았다.",
     "words": [
       {
         "g": "Εἰσελθὼν"
@@ -606,7 +606,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:12",
-    "trans": "",
+    "trans": "그리고 그에게 말하였다. '친구여, 어떻게 네가 혼인 예복도 없이 여기 들어왔느냐?' 그러나 그는 입이 막혔다(에피모테).",
     "words": [
       {
         "g": "καὶ"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:13",
-    "trans": "",
+    "trans": "그때에 왕이 시중드는 자들(디아코노이)에게 말하였다. '그의 발과 손을 묶어 그를 바깥 어두움으로 내던지라. 거기서 울음과 이를 갊이 있으리라.'",
     "words": [
       {
         "g": "Τότε"
@@ -743,7 +743,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:14",
-    "trans": "",
+    "trans": "이는 부름받은 자들(클레토이)은 많으나 택함받은 자들(에클렉토이)은 적기 때문이다.\"",
     "words": [
       {
         "g": "Πολλοὶ"
@@ -771,7 +771,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:15",
-    "trans": "",
+    "trans": "그때에 바리새인들이 가서 어떻게 하면 그를 말(로고스)로 올무에 걸리게 할지(파기듀소신) 의논하였다(쉼불리온 엘라본).",
     "words": [
       {
         "g": "Τότε"
@@ -811,7 +811,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:16",
-    "trans": "",
+    "trans": "그리고 그들이 그들의 제자들을 헤롯 당원들(헤로디아노이)과 함께 그에게 보내어 말하였다. \"선생님, 우리가 아나이다. 당신은 참되시고 하나님의 길을 진리로 가르치시며 아무에게도 거리끼지 않으시니, 이는 당신이 사람들의 얼굴을 보지 않으시기 때문입니다.",
     "words": [
       {
         "g": "καὶ"
@@ -923,7 +923,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:17",
-    "trans": "",
+    "trans": "그러므로 당신의 생각이 어떠한지 우리에게 말씀하소서. 가이사에게 인두세(켄소스)를 바치는 것이 합당합니까, 아니합니까?\"",
     "words": [
       {
         "g": "εἰπὲ"
@@ -966,7 +966,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:18",
-    "trans": "",
+    "trans": "그러나 예수께서 그들의 악함(포네리아)을 아시고 말씀하셨다. \"어찌하여 나를 시험하느냐, 위선자들(휘포크리타이)아?",
     "words": [
       {
         "g": "Γνοὺς"
@@ -1009,7 +1009,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:19",
-    "trans": "",
+    "trans": "인두세 돈(노미스마)을 나에게 보이라.\" 그러자 그들이 데나리온 하나를 그에게 가져왔다.",
     "words": [
       {
         "g": "ἐπιδείξατέ"
@@ -1049,7 +1049,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:20",
-    "trans": "",
+    "trans": "그리고 그가 그들에게 말씀하셨다. \"이 형상(에이콘)과 새긴 글(에피그라페)이 누구의 것이냐?\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1086,7 +1086,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:21",
-    "trans": "",
+    "trans": "그들이 그에게 말하였다. \"가이사의 것입니다.\" 그때에 그가 그들에게 말씀하셨다. \"그러면 가이사의 것은 가이사에게, 하나님의 것은 하나님께 돌려드리라(아포도테).\"",
     "words": [
       {
         "g": "Λέγουσιν"
@@ -1144,7 +1144,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:22",
-    "trans": "",
+    "trans": "그리고 그들이 듣고 놀랍게 여겨, 그를 두고 떠나갔다.",
     "words": [
       {
         "g": "Καὶ"
@@ -1172,7 +1172,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:23",
-    "trans": "",
+    "trans": "그날에 부활(아나스타시스)이 없다고 말하는 사두개인들이 그에게 나아와 그에게 물어",
     "words": [
       {
         "g": "Ἐν"
@@ -1221,7 +1221,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:24",
-    "trans": "",
+    "trans": "말하였다. \"선생님, 모세가 말하기를 '만일 어떤 사람이 자식 없이 죽으면, 그의 형제가 그의 아내와 형사취수하여(에피감브류세이) 그의 형제에게 씨(스페르마)를 일으키리라' 하였습니다.",
     "words": [
       {
         "g": "λέγοντες·"
@@ -1297,7 +1297,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:25",
-    "trans": "",
+    "trans": "그런데 우리에게 일곱 형제가 있었는데, 첫째가 결혼하였다가 죽어 씨가 없으므로 그의 아내를 그의 형제에게 남겼습니다.",
     "words": [
       {
         "g": "ἦσαν"
@@ -1370,7 +1370,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:26",
-    "trans": "",
+    "trans": "둘째와 셋째도 그와 같이 하여 일곱째까지 그리하였습니다.",
     "words": [
       {
         "g": "ὁμοίως"
@@ -1407,7 +1407,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:27",
-    "trans": "",
+    "trans": "그리고 모두의 마지막에 그 여자도 죽었습니다.",
     "words": [
       {
         "g": "ὕστερον"
@@ -1432,7 +1432,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:28",
-    "trans": "",
+    "trans": "그러면 부활 때에 그녀는 일곱 중 누구의 아내가 되겠습니까? 이는 모두가 그녀를 취하였기 때문입니다.\"",
     "words": [
       {
         "g": "ἐν"
@@ -1478,7 +1478,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:29",
-    "trans": "",
+    "trans": "그러나 예수께서 대답하여 그들에게 말씀하셨다. \"너희가 성경들도 하나님의 능력(뒤나미스)도 알지 못하므로 미혹되었다(플라나스테).",
     "words": [
       {
         "g": "Ἀποκριθεὶς"
@@ -1533,7 +1533,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:30",
-    "trans": "",
+    "trans": "이는 부활 때에는 장가가지도 시집가지도 않고, 하늘에 있는 천사들과 같기 때문이다.",
     "words": [
       {
         "g": "ἐν"
@@ -1585,7 +1585,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:31",
-    "trans": "",
+    "trans": "그러나 죽은 자들의 부활에 대하여는 하나님께서 너희에게 말씀하신 것을 너희가 읽지 못하였느냐? 이르시기를",
     "words": [
       {
         "g": "περὶ"
@@ -1637,7 +1637,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:32",
-    "trans": "",
+    "trans": "'나는 아브라함의 하나님이요 이삭의 하나님이요 야곱의 하나님이다' 하셨으니, 그는 죽은 자들의 하나님이 아니시요 살아 있는 자들의 (하나님이시다).\"",
     "words": [
       {
         "g": "Ἐγώ"
@@ -1704,7 +1704,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:33",
-    "trans": "",
+    "trans": "그리고 무리들이 듣고 그의 가르침(디다케)에 놀랐다(엑세플레쏜토)",
     "words": [
       {
         "g": "Καὶ"
@@ -1738,7 +1738,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:34",
-    "trans": "",
+    "trans": "그러나 바리새인들은 그가 사두개인들의 입을 막으셨다는 것을 듣고 함께 모였다",
     "words": [
       {
         "g": "Οἱ"
@@ -1781,7 +1781,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:35",
-    "trans": "",
+    "trans": "그리고 그들 중 하나인 율법사(노미코스)가 그를 시험하여 물었다.",
     "words": [
       {
         "g": "καὶ"
@@ -1812,7 +1812,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:36",
-    "trans": "",
+    "trans": "\"선생님, 율법(노모스)에서 어느 계명이 큽니까?\"",
     "words": [
       {
         "g": "Διδάσκαλε,"
@@ -1840,7 +1840,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:37",
-    "trans": "",
+    "trans": "그러자 그가 그에게 말씀하셨다. \"'너는 너의 온 마음(카르디아)과 너의 온 목숨(프쉬케)과 너의 온 생각(디아노이아)으로 주 너의 하나님을 사랑하라(아가페세이스).'",
     "words": [
       {
         "g": "Ὁ"
@@ -1925,7 +1925,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:38",
-    "trans": "",
+    "trans": "이것이 크고 첫째 되는 계명이다.",
     "words": [
       {
         "g": "αὕτη"
@@ -1953,7 +1953,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:39",
-    "trans": "",
+    "trans": "그리고 둘째도 그와 같으니, '너는 너의 이웃을 너 자신같이 사랑하라.'",
     "words": [
       {
         "g": "δευτέρα"
@@ -1990,7 +1990,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:40",
-    "trans": "",
+    "trans": "이 두 계명에 온 율법과 선지자들이 달려 있다(크레마타이).\"",
     "words": [
       {
         "g": "ἐν"
@@ -2033,7 +2033,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:41",
-    "trans": "",
+    "trans": "그리고 바리새인들이 모여 있을 때에 예수께서 그들에게 물어",
     "words": [
       {
         "g": "Συνηγμένων"
@@ -2064,7 +2064,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:42",
-    "trans": "",
+    "trans": "말씀하셨다. \"너희는 그리스도(크리스토스)에 대하여 어떻게 생각하느냐? 그가 누구의 아들이냐?\" 그들이 그에게 말하였다. \"다윗의 (아들)입니다.\"",
     "words": [
       {
         "g": "λέγων·"
@@ -2113,7 +2113,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:43",
-    "trans": "",
+    "trans": "그가 그들에게 말씀하셨다. \"그러면 어찌하여 다윗이 영(프뉴마) 안에서 그를 주라 부르며 말하기를",
     "words": [
       {
         "g": "Λέγει"
@@ -2153,7 +2153,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:44",
-    "trans": "",
+    "trans": "'주께서 나의 주께 말씀하시되, 내가 너의 원수들을 너의 발아래 둘 때까지 나의 오른편에 앉으라' 하였느냐?",
     "words": [
       {
         "g": "Εἶπεν"
@@ -2217,7 +2217,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:45",
-    "trans": "",
+    "trans": "그러므로 만일 다윗이 그를 주라 부른다면 어떻게 그가 그의 아들이냐?\"",
     "words": [
       {
         "g": "Εἰ"
@@ -2254,7 +2254,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew22'] = [
   },
   {
     "ref": "마태복음 22:46",
-    "trans": "",
+    "trans": "그리고 아무도 그에게 한 마디도 대답할 수 없었고, 그날부터 아무도 더 이상 감히 그에게 묻지 못하였다",
     "words": [
       {
         "g": "Καὶ"
