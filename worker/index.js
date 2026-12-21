@@ -2,7 +2,7 @@
 // 1단계: D1 과 동기화 API. 2단계: Google·Facebook 로그인(worker/auth.js). 결제(3단계)는 아직 없다.
 // 미리보기·로컬에서만 시험용 로그인 POST /api/dev/login 을 연다(운영에서는 404).
 import { isValidRowKey, MAX_VALUE } from './sync-keys.js';
-import { start as authStart, callback as authCallback, parseSignedRequest, PROVIDERS, secret } from './auth.js';
+import { start as authStart, callback as authCallback, parseSignedRequest, PROVIDERS, secret, hmacRaw } from './auth.js';
 
 const DAY = 86400000;
 const SESSION_DAYS = 30;
@@ -27,7 +27,7 @@ export default {
 
 async function route(request, env, url) {
   const p = url.pathname, m = request.method;
-  if (p === '/api/health' && m === 'GET') return json({ ok: true, env: env.APP_ENV || 'local', db: !!env.DB, login: Object.keys(PROVIDERS).filter(k => PROVIDERS[k].configured(env)) });
+  if (p === '/api/health' && m === 'GET') return json({ ok: true, env: env.APP_ENV || 'local', db: !!env.DB, login: env.SUBJECT_KEY ? Object.keys(PROVIDERS).filter(k => PROVIDERS[k].configured(env)) : [] });
   const a = p.match(/^\/api\/auth\/(google|facebook)\/(start|callback)$/);
   if (a && m === 'GET') {
     if (!env.DB) return json({ error: 'no-db' }, 503);
@@ -121,7 +121,15 @@ async function devLogin(request, env, url) {
 
 // ---------- 로그인 완료 · 계정 삭제 ----------
 // 공급자 ID 로 계정을 찾고, 없으면 새로 만든다(첫 계정: 체험 14일). 세션 쿠키를 돌려준다.
-export async function loginDone(env, provider, subject, now = Date.now()) {
+// 공급자 고유 ID 는 원래 값 대신 HMAC-SHA256(SUBJECT_KEY, "공급자:ID") 로 저장한다(운영자 결정 2026-12-21).
+// DB 만으로는 어느 Google 계정인지 알 수 없다. SUBJECT_KEY 를 잃거나 바꾸면 모두 새 계정이 되므로 따로 보관한다.
+export async function subjectId(env, provider, raw) {
+  const key = await secret(env, 'SUBJECT_KEY');
+  if (!key || key.length < 32) throw new Error('subject-key');   // 키 없이 원래 ID 를 저장하지 않는다
+  return [...await hmacRaw(key, provider + ':' + raw)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+export async function loginDone(env, provider, rawSubject, now = Date.now()) {
+  const subject = await subjectId(env, provider, rawSubject);
   let row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind(provider, subject).first();
   let userId = row && row.user_id;
   if (!userId) {
@@ -146,7 +154,7 @@ async function facebookDeletion(request, env, url) {
   const form = await request.formData().catch(() => null);
   const data = form && await parseSignedRequest(form.get('signed_request'), await secret(env, 'FACEBOOK_APP_SECRET'));
   if (!data || !data.user_id) return json({ error: 'bad-request' }, 400);
-  const row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind('facebook', String(data.user_id)).first();
+  const row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind('facebook', await subjectId(env, 'facebook', String(data.user_id))).first();
   if (row) await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(row.user_id).run();
   const code = crypto.randomUUID();
   return json({ url: `${url.origin}/api/auth/facebook/deletion-status?code=${code}`, confirmation_code: code });

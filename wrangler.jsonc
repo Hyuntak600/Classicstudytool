@@ -24,7 +24,9 @@
     // 비밀값은 파일에 넣지 않는다. 운영 Worker 가 정적 파일만 있어 대시보드가 Worker 비밀값을 받지 않으므로
     // 계정의 Secrets Store 에 넣고 여기서 이름으로만 묶는다(값은 Cloudflare 안에만 있음).
     "secrets_store_secrets": [
-      { "binding": "GOOGLE_CLIENT_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "GOOGLE_CLIENT_SECRET" }
+      { "binding": "GOOGLE_CLIENT_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "GOOGLE_CLIENT_SECRET" },
+      // 공급자 ID 를 HMAC 으로 저장할 때 쓰는 키(40자 이상). 잃으면 모든 계정이 새로 만들어지므로 따로 보관.
+      { "binding": "SUBJECT_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "SUBJECT_KEY" }
     ],
     // 미리보기는 운영 설정을 물려받지 않으므로 D1 을 따로 묶는다. 모든 브랜치 미리보기가 이 DB 하나를 같이 쓴다.
     "d1_databases": [

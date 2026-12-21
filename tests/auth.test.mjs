@@ -10,7 +10,7 @@ import { makeD1 } from './d1-shim.mjs';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://feat-backend-payment-classicstudytool.hyuntaks.workers.dev';
 const env = () => ({ APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') },
-  GOOGLE_CLIENT_ID: 'gid.apps.googleusercontent.com', GOOGLE_CLIENT_SECRET: 'gsec', FACEBOOK_APP_ID: '123', FACEBOOK_APP_SECRET: 'fsec' });
+  SUBJECT_KEY: 'k'.repeat(40), GOOGLE_CLIENT_ID: 'gid.apps.googleusercontent.com', GOOGLE_CLIENT_SECRET: 'gsec', FACEBOOK_APP_ID: '123', FACEBOOK_APP_SECRET: 'fsec' });
 const jwt = payload => 'h.' + b64url(new TextEncoder().encode(JSON.stringify(payload))) + '.s';
 const cookieOf = (r, name) => r.headers.getSetCookie().map(c => c.split(';')[0]).find(c => c.startsWith(name + '='));
 
@@ -43,7 +43,10 @@ test('Google 로그인: openid 만 요청하고 고유 ID 로 계정·세션을 
   assert.equal((await me.json()).canPush, true, '첫 계정은 체험 14일');
   // DB 에는 공급자 ID 만 있고 이메일은 없다
   const rows = e.DB.raw.prepare('SELECT * FROM identities').all();
-  assert.deepEqual(rows.map(x => [x.provider, x.subject]), [['google', 'g-sub-1']]);
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].provider, 'google');
+  assert.match(rows[0].subject, /^[0-9a-f]{64}$/, 'HMAC 값');
+  assert.ok(!JSON.stringify(e.DB.raw.prepare('SELECT * FROM identities').all()).includes('g-sub-1'), '원래 Google ID 는 DB 에 없음');
   assert.ok(!JSON.stringify(e.DB.raw.prepare('SELECT * FROM users').all()).includes('x@y'));
 
   // 같은 Google 계정으로 다시 들어오면 같은 사용자
@@ -139,4 +142,11 @@ test('비밀값은 Secrets Store 바인딩(.get())으로도 받는다', async ()
   const r = await callback(req, e, new URL(req.url), 'google', loginDone, f);
   assert.ok(r.headers.get('location').endsWith('sjLogin=ok'));
   assert.ok(body.includes('client_secret=gsec'));
+});
+
+test('SUBJECT_KEY 가 없으면 로그인하지 않는다(원래 ID 를 저장하지 않음)', async () => {
+  const e = env(); delete e.SUBJECT_KEY;
+  await assert.rejects(loginDone(e, 'google', 'x'), /subject-key/);
+  const h = await (await worker.fetch(new Request(`${ORIGIN}/api/health`), e)).json();
+  assert.deepEqual(h.login, []);
 });
