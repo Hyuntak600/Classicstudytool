@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   {
     "ref": "전도서 5:1",
-    "trans": "",
+    "trans": "너의 입으로 서두르지 말고, 너의 마음이 하나님 앞에서 말을 내기를 급하게 하지 말라. 하나님은 하늘에 계시고 너는 땅 위에 있으니, 그러므로 너의 말들이 적게 하라.",
     "words": [
       {
         "g": "אַל־תְּבַהֵל"
@@ -61,7 +61,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:2",
-    "trans": "",
+    "trans": "많은 일(로브 인얀)로 꿈이 오고, 많은 말들로 미련한 자의 소리가 (온다).",
     "words": [
       {
         "g": "כִּי"
@@ -95,7 +95,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:3",
-    "trans": "",
+    "trans": "네가 하나님께 서원하였거든 그것을 갚는 데 늦추지 말라. 그가 미련한 자들을 기뻐하지 않으시니, 네가 서원한 것을 갚으라.",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -141,7 +141,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:4",
-    "trans": "",
+    "trans": "네가 서원하고 갚지 않는 것보다, 서원하지 않는 것이 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:5",
-    "trans": "",
+    "trans": "너의 입이 너의 육체를 죄짓게 하지 말고, 사자(말아크) 앞에서 \"그것은 실수(쉐가가)였다\" 말하지 말라. 어찌하여 하나님께서 너의 소리 때문에 노하시어 너의 손들의 일을 멸하시게 하겠느냐?",
     "words": [
       {
         "g": "אַל־תִּתֵּן"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:6",
-    "trans": "",
+    "trans": "꿈들이 많고 헛된 것들과 말들이 많은 데에서도, 오직 하나님을 경외하라.",
     "words": [
       {
         "g": "כִּי"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:7",
-    "trans": "",
+    "trans": "만일 네가 지방에서 가난한 자의 압제와 공의와 의의 빼앗음(게젤)을 보거든, 그 일(헤페츠)에 놀라지 말라. 높은 자 위에 높은 자가 지켜보고, 그들 위에 높은 자들이 있기 때문이다.",
     "words": [
       {
         "g": "אִם־עֹשֶׁק"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:8",
-    "trans": "",
+    "trans": "그리고 땅의 이익은 모든 것 가운데 있으니, 밭을 위하여 섬김을 받는 왕(멜레크 레사데 네에바드)이 (있다).",
     "words": [
       {
         "g": "וְיִתְרוֹן"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:9",
-    "trans": "",
+    "trans": "은을 사랑하는 자는 은으로 배부르지 않고, 많은 것(하몬)을 사랑하는 자는 소득으로 (배부르지) 않다. 이것도 헛되다.",
     "words": [
       {
         "g": "אֹהֵב"
@@ -378,7 +378,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:10",
-    "trans": "",
+    "trans": "좋은 것이 많아지면 그것을 먹는 자들이 많아지니, 그것의 주인에게 무슨 유익(키슈론)이 있느냐, 그의 눈으로 보는 것 외에?",
     "words": [
       {
         "g": "בִּרְבוֹת"
@@ -412,7 +412,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:11",
-    "trans": "",
+    "trans": "일하는 자의 잠은 달다, 그가 적게 먹든지 많이 먹든지. 그러나 부자의 배부름(사바)은 그에게 잠을 허락하지 않는다.",
     "words": [
       {
         "g": "מְתוּקָה"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:12",
-    "trans": "",
+    "trans": "해 아래서 내가 본 병든 악(라아 홀라)이 있으니, 그것의 주인이 그의 악(해)을 위하여 지킨 부이다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:13",
-    "trans": "",
+    "trans": "그리고 그 부가 악한 일(인얀 라)로 망하니, 그가 아들을 낳았으나 그의 손에 아무것도 없다.",
     "words": [
       {
         "g": "וְאָבַד"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:14",
-    "trans": "",
+    "trans": "그가 그의 어머니의 배에서 나온 것처럼, 벌거벗고 그가 온 것처럼 다시 가리니, 그가 그의 수고에서 그의 손에 가져갈 수 있는 것을 아무것도 지니지 못하리라.",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:15",
-    "trans": "",
+    "trans": "그리고 이것도 병든 악이니, 그가 온 대로 꼭 그렇게(콜 우맛트) 가리니, 바람을 위하여 수고하는 그에게 무슨 이익이 있느냐?",
     "words": [
       {
         "g": "וְגַם־זֹה"
@@ -615,7 +615,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:16",
-    "trans": "",
+    "trans": "또한 그의 모든 날들에 그가 어둠 속에서 먹고, 분노가 많고, 그의 병과 진노(카체프)가 (있다).",
     "words": [
       {
         "g": "גַּם"
@@ -646,7 +646,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:17",
-    "trans": "",
+    "trans": "보라, 내가 본 것, 좋은 것, 아름다운 것은, 먹고 마시며, 하나님께서 그에게 주신 그의 생명의 날들의 수 동안 해 아래서 그가 수고하는 그의 모든 수고 안에서 좋은 것을 보는 것이니, 그것이 그의 몫이기 때문이다.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -704,7 +704,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:18",
-    "trans": "",
+    "trans": "또한 하나님께서 부와 재산을 주시고, 그것에서 먹고 그의 몫을 취하며 그의 수고 안에서 기뻐하도록 그를 다스리게 하신 모든 사람, 이것은 하나님의 선물이다.",
     "words": [
       {
         "g": "גַּם"
@@ -765,7 +765,7 @@ window.__RAW_CHAPTER_DATA['data-linesEcclesiastes5'] = [
   },
   {
     "ref": "전도서 5:19",
-    "trans": "",
+    "trans": "그가 그의 생명의 날들을 많이 기억하지 않으리니, 하나님께서 그의 마음의 기쁨으로 (그에게) 대답하시기(마아네) 때문이다.",
     "words": [
       {
         "g": "כִּי"
