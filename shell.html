@@ -18042,12 +18042,12 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 /* 예전 범례 글자(학습 가능·준비 중·원문 · 해설 추가 중)는 숨기고 설정 버튼만 남긴다 */
 #view-hub .shelf .legend > span:not(:has(a,button)){display:none}
 /* 권 칸 세 단계(화면 언어마다, 2026-12-21 운영자: 범례 줄 없이 칸 모양만으로)
-   원문만 = 비어 보이는 칸(가는 테두리) · 번역 있음 = 색이 찬 칸 · 번역·해설 = 색이 찬 칸 + 표지 밑과 같은 금색 줄
+   원문만 = 비어 보이는 칸(가는 테두리) · 번역 있음 = 색이 찬 칸 · 번역·해설 = 색이 찬 칸 + 표지처럼 맨 아래 끝에 붙은 금색 띠
    해설이 일부만 있으면 금색 줄이 그 비율만큼 · 없음 = 거의 비어 보이게 */
 #view-hub .mac-tiles .mac-tile.cv-full,#view-hub .mac-tiles .mac-tile.cv-tr{background:var(--accent)!important;color: var(--on-accent)!important;box-shadow:none!important}
 #view-hub .mac-tiles .mac-tile.cv-plain{background:transparent!important;color:var(--text-sub)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--text-faint) 45%,transparent)!important;text-shadow:none!important}
-#view-hub .mac-tiles .mac-tile.cv-prog{position:relative}
-#view-hub .mac-tiles .mac-tile.cv-prog::after{content:"";position:absolute;left:18%;bottom:7px;height:3px;width:calc(var(--cv,0%) * .64);background:#e9d8a0;pointer-events:none}
+#view-hub .mac-tiles .mac-tile.cv-prog{position:relative;overflow:hidden}
+#view-hub .mac-tiles .mac-tile.cv-prog::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:var(--cv,0%);background:#e9d8a0;pointer-events:none}
 #view-hub .mac-tiles .mac-tile.cv-none{background:transparent!important;color:var(--text-faint)!important;box-shadow:none!important;outline:0;opacity:.45}
 .cv-legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin:10px 4px 0;font-size:12px;color:var(--text-sub)}
 .cv-legend .k{width:12px;height:12px;border-radius:3px;margin-left:8px}
