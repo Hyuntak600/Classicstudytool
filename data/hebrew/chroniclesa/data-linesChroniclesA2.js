@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   {
     "ref": "역대상 2:1",
-    "trans": "",
+    "trans": "이들은 이스라엘의 아들들이다. 르우벤, 시므온, 레위와 유다, 잇사갈과 스불론,",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:2",
-    "trans": "",
+    "trans": "단, 요셉과 베냐민, 납달리, 갓과 아셀",
     "words": [
       {
         "g": "דָּן"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:3",
-    "trans": "",
+    "trans": "유다의 아들들은 에르와 오난과 셀라였다. 셋이 가나안 여자 수아의 딸에게서 그에게 태어났다. 그리고 유다의 맏아들 에르가 여호와의 눈에 악하였다. 그리고 그가 그를 죽이셨다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:4",
-    "trans": "",
+    "trans": "그리고 그의 며느리(칼라토) 다말이 그에게 베레스와 세라를 낳았다. 유다의 모든 아들들은 다섯이었다",
     "words": [
       {
         "g": "וְתָמָר"
@@ -157,7 +157,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:5",
-    "trans": "",
+    "trans": "베레스의 아들들은 헤스론과 하물이었다",
     "words": [
       {
         "g": "בְּנֵי־פֶרֶץ"
@@ -173,7 +173,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:6",
-    "trans": "",
+    "trans": "그리고 세라의 아들들은 시므리와 에단과 헤만과 갈골과 다라, 모두 다섯이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -207,7 +207,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:7",
-    "trans": "",
+    "trans": "그리고 갈미의 아들들은 아갈, 진멸하여 바친 것(헤렘)에 대하여 범죄하여(마알) 이스라엘을 괴롭게 한 자(오케르)였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -238,7 +238,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:8",
-    "trans": "",
+    "trans": "그리고 에단의 아들들은 아사랴였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -254,7 +254,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:9",
-    "trans": "",
+    "trans": "그리고 그에게 태어난 헤스론의 아들들은 여라므엘과 람과 글루배였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -282,7 +282,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:10",
-    "trans": "",
+    "trans": "그리고 람이 암미나답을 낳았고, 암미나답이 유다 자손들의 통치자(나시) 나손을 낳았다",
     "words": [
       {
         "g": "וְרָם"
@@ -316,7 +316,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:11",
-    "trans": "",
+    "trans": "그리고 나손이 살마를 낳았고, 살마가 보아스를 낳았다",
     "words": [
       {
         "g": "וְנַחְשׁוֹן"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:12",
-    "trans": "",
+    "trans": "그리고 보아스가 오벳을 낳았고, 오벳이 이새를 낳았다",
     "words": [
       {
         "g": "וּבֹעַז"
@@ -366,7 +366,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:13",
-    "trans": "",
+    "trans": "그리고 이새가 그의 맏아들 엘리압과 둘째 아비나답과 셋째 시므아와",
     "words": [
       {
         "g": "וְאִישַׁי"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:14",
-    "trans": "",
+    "trans": "넷째 느다넬과 다섯째 랏대와",
     "words": [
       {
         "g": "נְתַנְאֵל"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:15",
-    "trans": "",
+    "trans": "여섯째 오셈과 일곱째 다윗을 낳았다",
     "words": [
       {
         "g": "אֹצֶם"
@@ -435,7 +435,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:16",
-    "trans": "",
+    "trans": "그리고 그들의 누이들은 스루야와 아비가일이었다. 그리고 스루야의 아들들은 아비새와 요압과 아사헬, 셋이었다",
     "words": [
       {
         "g": "ואחיתיהם"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:17",
-    "trans": "",
+    "trans": "그리고 아비가일이 아마사를 낳았다. 그리고 아마사의 아버지는 이스마엘 사람 예델이었다",
     "words": [
       {
         "g": "וַאֲבִיגַיִל"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:18",
-    "trans": "",
+    "trans": "그리고 헤스론의 아들 갈렙이 그의 아내 아수바와 여리옷에게서 (아들들을) 낳았다. 그리고 이들은 그녀의 아들들이다. 예셀과 소밥과 아르돈",
     "words": [
       {
         "g": "וְכָלֵב"
@@ -537,7 +537,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:19",
-    "trans": "",
+    "trans": "그리고 아수바가 죽었다. 그리고 갈렙이 그를 위하여 에브랏을 취하였다. 그리고 그녀가 그에게 훌을 낳았다",
     "words": [
       {
         "g": "וַתָּמָת"
@@ -568,7 +568,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:20",
-    "trans": "",
+    "trans": "그리고 훌이 우리를 낳았고, 우리가 브살렐을 낳았다",
     "words": [
       {
         "g": "וְחוּר"
@@ -593,7 +593,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:21",
-    "trans": "",
+    "trans": "그리고 그 후에 헤스론이 길르앗의 아버지 마길의 딸에게 들어갔다. 그리고 그가 육십 세였을 때에 그녀를 취하였다. 그리고 그녀가 그에게 스굽을 낳았다",
     "words": [
       {
         "g": "וְאַחַר"
@@ -642,7 +642,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:22",
-    "trans": "",
+    "trans": "그리고 스굽이 야일을 낳았다. 그리고 그에게 길르앗 땅에 성읍 스물셋이 있었다",
     "words": [
       {
         "g": "וּשְׂגוּב"
@@ -676,7 +676,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:23",
-    "trans": "",
+    "trans": "그리고 그술과 아람이 그들에게서 야일의 마을들(하보트 야이르)과 그낫과 그것의 딸들(베노테하), 육십 성읍을 취하였다. 이 모두가 길르앗의 아버지 마길의 아들들이었다",
     "words": [
       {
         "g": "וַיִּקַּח"
@@ -722,7 +722,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:24",
-    "trans": "",
+    "trans": "그리고 헤스론이 갈렙 에브라다에서 죽은 후에, 헤스론의 아내 아비야가 그에게 드고아의 아버지 아스훌을 낳았다",
     "words": [
       {
         "g": "וְאַחַר"
@@ -765,7 +765,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:25",
-    "trans": "",
+    "trans": "그리고 헤스론의 맏아들 여라므엘의 아들들은 맏아들 람과 브나와 오렌과 오셈과 아히야였다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -802,7 +802,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:26",
-    "trans": "",
+    "trans": "그리고 여라므엘에게 다른 아내가 있었는데 그녀의 이름은 아다라였다. 그녀는 오남의 어머니였다",
     "words": [
       {
         "g": "וַתְּהִי"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:27",
-    "trans": "",
+    "trans": "그리고 여라므엘의 맏아들 람의 아들들은 마아스와 야민과 에겔이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -864,7 +864,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:28",
-    "trans": "",
+    "trans": "그리고 오남의 아들들은 삼매와 야다였다. 그리고 삼매의 아들들은 나답과 아비술이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -895,7 +895,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:29",
-    "trans": "",
+    "trans": "그리고 아비술의 아내의 이름은 아비하일이었다. 그리고 그녀가 그에게 아반과 몰릿을 낳았다",
     "words": [
       {
         "g": "וְשֵׁם"
@@ -926,7 +926,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:30",
-    "trans": "",
+    "trans": "그리고 나답의 아들들은 셀렛과 압바임이었다. 그리고 셀렛은 아들들 없이 죽었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -957,7 +957,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:31",
-    "trans": "",
+    "trans": "그리고 압바임의 아들들은 이시였다. 그리고 이시의 아들들은 세산이었다. 그리고 세산의 아들들은 알래였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -991,7 +991,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:32",
-    "trans": "",
+    "trans": "그리고 삼매의 형제 야다의 아들들은 예델과 요나단이었다. 그리고 예델은 아들들 없이 죽었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1028,7 +1028,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:33",
-    "trans": "",
+    "trans": "그리고 요나단의 아들들은 벨렛과 사사였다. 이들이 여라므엘의 아들들이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1059,7 +1059,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:34",
-    "trans": "",
+    "trans": "그리고 세산에게는 아들들이 없고 딸들만 있었다. 그리고 세산에게 이집트 사람 종이 있었는데 그의 이름은 야르하였다",
     "words": [
       {
         "g": "וְלֹא־הָיָה"
@@ -1096,7 +1096,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:35",
-    "trans": "",
+    "trans": "그리고 세산이 그의 딸을 그의 종 야르하에게 아내로 주었다. 그리고 그녀가 그에게 앗대를 낳았다",
     "words": [
       {
         "g": "וַיִּתֵּן"
@@ -1130,7 +1130,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:36",
-    "trans": "",
+    "trans": "그리고 앗대가 나단을 낳았고, 나단이 사밧을 낳았다",
     "words": [
       {
         "g": "וְעַתַּי"
@@ -1155,7 +1155,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:37",
-    "trans": "",
+    "trans": "그리고 사밧이 에블랄을 낳았고, 에블랄이 오벳을 낳았다",
     "words": [
       {
         "g": "וְזָבָד"
@@ -1180,7 +1180,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:38",
-    "trans": "",
+    "trans": "그리고 오벳이 예후를 낳았고, 예후가 아사랴를 낳았다",
     "words": [
       {
         "g": "וְעוֹבֵד"
@@ -1205,7 +1205,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:39",
-    "trans": "",
+    "trans": "그리고 아사랴가 헬레스를 낳았고, 헬레스가 엘르아사를 낳았다",
     "words": [
       {
         "g": "וַעֲזַרְיָה"
@@ -1230,7 +1230,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:40",
-    "trans": "",
+    "trans": "그리고 엘르아사가 시스매를 낳았고, 시스매가 살룸을 낳았다",
     "words": [
       {
         "g": "וְאֶלְעָשָׂה"
@@ -1255,7 +1255,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:41",
-    "trans": "",
+    "trans": "그리고 살룸이 여가마를 낳았고, 여가마가 엘리사마를 낳았다",
     "words": [
       {
         "g": "וְשַׁלּוּם"
@@ -1280,7 +1280,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:42",
-    "trans": "",
+    "trans": "그리고 여라므엘의 형제 갈렙의 아들들은 그의 맏아들 메사, 그는 십의 아버지였다, 그리고 헤브론의 아버지 마레사의 아들들이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1323,7 +1323,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:43",
-    "trans": "",
+    "trans": "그리고 헤브론의 아들들은 고라와 답부아와 레겜과 세마였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1348,7 +1348,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:44",
-    "trans": "",
+    "trans": "그리고 세마가 요르그암의 아버지 라함을 낳았고, 레겜이 삼매를 낳았다",
     "words": [
       {
         "g": "וְשֶׁמַע"
@@ -1379,7 +1379,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:45",
-    "trans": "",
+    "trans": "그리고 삼매의 아들은 마온이었다. 그리고 마온은 벧술의 아버지였다",
     "words": [
       {
         "g": "וּבֶן־שַׁמַּי"
@@ -1401,7 +1401,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:46",
-    "trans": "",
+    "trans": "그리고 갈렙의 첩 에바가 하란과 모사와 가세스를 낳았다. 그리고 하란이 가세스를 낳았다",
     "words": [
       {
         "g": "וְעֵיפָה"
@@ -1438,7 +1438,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:47",
-    "trans": "",
+    "trans": "그리고 야대의 아들들은 레겜과 요단과 게산과 벨렛과 에바와 사압이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -1469,7 +1469,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:48",
-    "trans": "",
+    "trans": "갈렙의 첩 마아가가 세벨과 디르하나를 낳았다",
     "words": [
       {
         "g": "פִּלֶגֶשׁ"
@@ -1494,7 +1494,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:49",
-    "trans": "",
+    "trans": "그리고 그녀가 맛만나의 아버지 사압과 막베나의 아버지이며 기브아의 아버지인 스와를 낳았다. 그리고 갈렙의 딸은 악사였다",
     "words": [
       {
         "g": "וַתֵּלֶד"
@@ -1534,7 +1534,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:50",
-    "trans": "",
+    "trans": "이들이 갈렙의 아들들이었다. 에브라다의 맏아들 훌의 아들들은 기럇여아림의 아버지 소발,",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -1574,7 +1574,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:51",
-    "trans": "",
+    "trans": "베들레헴의 아버지 살마, 벧가델의 아버지 하렙이었다",
     "words": [
       {
         "g": "שַׂלְמָא"
@@ -1599,7 +1599,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:52",
-    "trans": "",
+    "trans": "그리고 기럇여아림의 아버지 소발에게 아들들이 있었으니, 하로에와 므누홋의 절반이었다",
     "words": [
       {
         "g": "וַיִּהְיוּ"
@@ -1633,7 +1633,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:53",
-    "trans": "",
+    "trans": "그리고 기럇여아림의 족속들은 이델 사람과 붓 사람과 수맛 사람과 미스라 사람이었다. 이들에게서 소라 사람과 에스다올 사람이 나왔다",
     "words": [
       {
         "g": "וּמִשְׁפְּחוֹת"
@@ -1673,7 +1673,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:54",
-    "trans": "",
+    "trans": "살마의 아들들은 베들레헴과 느도바 사람과 아다롯벳요압과 마하낫 사람의 절반, 소라 사람이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1713,7 +1713,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA2'] = [
   },
   {
     "ref": "역대상 2:55",
-    "trans": "",
+    "trans": "그리고 야베스에 거주하는 서기관들(소프림)의 족속들은 디랏 사람과 시므앗 사람과 수갓 사람이었다. 이들은 레갑의 집의 아버지 함맛에게서 나온 겐 사람들이었다",
     "words": [
       {
         "g": "וּמִשְׁפְּחוֹת"

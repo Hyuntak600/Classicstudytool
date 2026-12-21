@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   {
     "ref": "역대상 1:1",
-    "trans": "",
+    "trans": "아담, 셋, 에노스,",
     "words": [
       {
         "g": "אָדָם"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:2",
-    "trans": "",
+    "trans": "게난, 마할랄렐, 야렛,",
     "words": [
       {
         "g": "קֵינָן"
@@ -35,7 +35,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:3",
-    "trans": "",
+    "trans": "에녹, 므두셀라, 라멕,",
     "words": [
       {
         "g": "חֲנוֹךְ"
@@ -51,7 +51,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:4",
-    "trans": "",
+    "trans": "노아, 셈, 함, 그리고 야벳",
     "words": [
       {
         "g": "נֹחַ"
@@ -70,7 +70,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:5",
-    "trans": "",
+    "trans": "야벳의 아들들은 고멜과 마곡과 마대와 야완과 두발과 메섹과 디라스였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -104,7 +104,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:6",
-    "trans": "",
+    "trans": "그리고 고멜의 아들들은 아스그나스와 디밧과 도갈마였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -126,7 +126,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:7",
-    "trans": "",
+    "trans": "그리고 야완의 아들들은 엘리사와 다시스, 깃딤과 로다님이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -151,7 +151,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:8",
-    "trans": "",
+    "trans": "함의 아들들은 구스와 미스라임과 붓과 가나안이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -176,7 +176,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:9",
-    "trans": "",
+    "trans": "그리고 구스의 아들들은 스바와 하윌라와 삽다와 라아마와 삽드가였다. 그리고 라아마의 아들들은 스바와 드단이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -216,7 +216,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:10",
-    "trans": "",
+    "trans": "그리고 구스가 니므롯을 낳았다. 그가 땅에서 용사(깁보르)가 되기 시작하였다",
     "words": [
       {
         "g": "וְכוּשׁ"
@@ -247,7 +247,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:11",
-    "trans": "",
+    "trans": "그리고 미스라임이 루딤과 아나밈과 르하빔과 납두힘을 낳았다",
     "words": [
       {
         "g": "וּמִצְרַיִם"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:12",
-    "trans": "",
+    "trans": "그리고 바드루심과 가슬루힘, 거기에서 블레셋 사람들이 나왔다, 그리고 갑도림을 (낳았다)",
     "words": [
       {
         "g": "וְאֶת־פַּתְרֻסִים"
@@ -300,7 +300,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:13",
-    "trans": "",
+    "trans": "그리고 가나안이 그의 맏아들 시돈과 헷을 낳았다",
     "words": [
       {
         "g": "וּכְנַעַן"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:14",
-    "trans": "",
+    "trans": "그리고 여부스 사람과 아모리 사람과 기르가스 사람과",
     "words": [
       {
         "g": "וְאֶת־הַיְבוּסִי"
@@ -341,7 +341,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:15",
-    "trans": "",
+    "trans": "그리고 히위 사람과 알가 사람과 신 사람과",
     "words": [
       {
         "g": "וְאֶת־הַחִוִּי"
@@ -357,7 +357,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:16",
-    "trans": "",
+    "trans": "그리고 아르왓 사람과 스말 사람과 하맛 사람을 (낳았다)",
     "words": [
       {
         "g": "וְאֶת־הָאַרְוָדִי"
@@ -373,7 +373,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:17",
-    "trans": "",
+    "trans": "셈의 아들들은 엘람과 앗수르와 아르박삿과 룻과 아람과 우스와 훌과 게델과 메섹이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:18",
-    "trans": "",
+    "trans": "그리고 아르박삿이 셀라를 낳았고, 셀라가 에벨을 낳았다",
     "words": [
       {
         "g": "וְאַרְפַּכְשַׁד"
@@ -438,7 +438,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:19",
-    "trans": "",
+    "trans": "그리고 에벨에게 두 아들이 태어났다. 하나의 이름은 벨렉이니, 그의 날들에 땅이 나뉘었기(닛펠가) 때문이다. 그리고 그의 형제의 이름은 욕단이었다",
     "words": [
       {
         "g": "וּלְעֵבֶר"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:20",
-    "trans": "",
+    "trans": "그리고 욕단이 알모닷과 셀렙과 하살마웻과 예라를 낳았다",
     "words": [
       {
         "g": "וְיָקְטָן"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:21",
-    "trans": "",
+    "trans": "그리고 하도람과 우살과 디글라와",
     "words": [
       {
         "g": "וְאֶת־הֲדוֹרָם"
@@ -528,7 +528,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:22",
-    "trans": "",
+    "trans": "그리고 에발과 아비마엘과 스바와",
     "words": [
       {
         "g": "וְאֶת־עֵיבָל"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:23",
-    "trans": "",
+    "trans": "그리고 오빌과 하윌라와 요밥을 (낳았다). 이 모두가 욕단의 아들들이었다",
     "words": [
       {
         "g": "וְאֶת־אוֹפִיר"
@@ -569,7 +569,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:24",
-    "trans": "",
+    "trans": "셈, 아르박삿, 셀라,",
     "words": [
       {
         "g": "שֵׁם"
@@ -585,7 +585,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:25",
-    "trans": "",
+    "trans": "에벨, 벨렉, 르우,",
     "words": [
       {
         "g": "עֵבֶר"
@@ -601,7 +601,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:26",
-    "trans": "",
+    "trans": "스룩, 나홀, 데라,",
     "words": [
       {
         "g": "שְׂרוּג"
@@ -617,7 +617,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:27",
-    "trans": "",
+    "trans": "아브람, 그는 아브라함이다",
     "words": [
       {
         "g": "אַבְרָם"
@@ -633,7 +633,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:28",
-    "trans": "",
+    "trans": "아브라함의 아들들은 이삭과 이스마엘이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:29",
-    "trans": "",
+    "trans": "이것들은 그들의 족보(톨도탐)이다. 이스마엘의 맏아들 느바욧, 그리고 게달과 앗브엘과 밉삼,",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -683,7 +683,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:30",
-    "trans": "",
+    "trans": "미스마와 두마, 맛사, 하닷과 데마,",
     "words": [
       {
         "g": "מִשְׁמָע"
@@ -705,7 +705,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:31",
-    "trans": "",
+    "trans": "여둘, 나비스, 그리고 게드마. 이들이 이스마엘의 아들들이었다",
     "words": [
       {
         "g": "יְטוּר"
@@ -733,7 +733,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:32",
-    "trans": "",
+    "trans": "그리고 아브라함의 첩 그두라의 아들들, 그녀가 시므란과 욕산과 므단과 미디안과 이스박과 수아를 낳았다. 그리고 욕산의 아들들은 스바와 드단이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -785,7 +785,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:33",
-    "trans": "",
+    "trans": "그리고 미디안의 아들들은 에바와 에벨과 하녹과 아비다와 엘다아였다. 이 모두가 그두라의 아들들이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -822,7 +822,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:34",
-    "trans": "",
+    "trans": "그리고 아브라함이 이삭을 낳았다. 이삭의 아들들은 에서와 이스라엘이었다",
     "words": [
       {
         "g": "וַיּוֹלֶד"
@@ -850,7 +850,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:35",
-    "trans": "",
+    "trans": "에서의 아들들은 엘리바스, 르우엘, 여우스와 얄람과 고라였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -878,7 +878,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:36",
-    "trans": "",
+    "trans": "엘리바스의 아들들은 데만과 오말, 스비와 가담, 그나스와 딤나와 아말렉이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -912,7 +912,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:37",
-    "trans": "",
+    "trans": "르우엘의 아들들은 나핫, 세라, 삼마와 밋사였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -937,7 +937,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:38",
-    "trans": "",
+    "trans": "그리고 세일의 아들들은 로단과 소발과 시브온과 아나와 디손과 에셀과 디산이었다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -971,7 +971,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:39",
-    "trans": "",
+    "trans": "그리고 로단의 아들들은 호리와 호맘이었다. 그리고 로단의 누이는 딤나였다",
     "words": [
       {
         "g": "וּבְנֵי"
@@ -999,7 +999,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:40",
-    "trans": "",
+    "trans": "소발의 아들들은 알랸과 마나핫과 에발, 스비와 오남이었다. 그리고 시브온의 아들들은 아야와 아나였다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1039,7 +1039,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:41",
-    "trans": "",
+    "trans": "아나의 아들들은 디손이었다. 그리고 디손의 아들들은 하므란과 에스반과 이드란과 그란이었다",
     "words": [
       {
         "g": "בְּנֵי"
@@ -1073,7 +1073,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:42",
-    "trans": "",
+    "trans": "에셀의 아들들은 빌한과 사아완과 야아간이었다. 디산의 아들들은 우스와 아란이었다",
     "words": [
       {
         "g": "בְּנֵי־אֵצֶר"
@@ -1104,7 +1104,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:43",
-    "trans": "",
+    "trans": "그리고 이들은 이스라엘의 자손들에게 왕이 다스리기 전에 에돔 땅에서 다스린 왕들이다. 브올의 아들 벨라, 그리고 그의 성읍의 이름은 딘하바였다",
     "words": [
       {
         "g": "וְאֵלֶּה"
@@ -1156,7 +1156,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:44",
-    "trans": "",
+    "trans": "그리고 벨라가 죽었다. 그리고 보스라 출신 세라의 아들 요밥이 그의 대신에 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1184,7 +1184,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:45",
-    "trans": "",
+    "trans": "그리고 요밥이 죽었다. 그리고 데만 사람의 땅 출신 후삼이 그의 대신에 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1212,7 +1212,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:46",
-    "trans": "",
+    "trans": "그리고 후삼이 죽었다. 그리고 모압 들에서 미디안을 친 브닷의 아들 하닷이 그의 대신에 다스렸다. 그리고 그의 성읍의 이름은 아윗이었다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1258,7 +1258,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:47",
-    "trans": "",
+    "trans": "그리고 하닷이 죽었다. 그리고 마스레가 출신 삼라가 그의 대신에 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1283,7 +1283,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:48",
-    "trans": "",
+    "trans": "그리고 삼라가 죽었다. 그리고 강 가의 르호봇 출신 사울이 그의 대신에 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1311,7 +1311,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:49",
-    "trans": "",
+    "trans": "그리고 사울이 죽었다. 그리고 악볼의 아들 바알하난이 그의 대신에 다스렸다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1339,7 +1339,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:50",
-    "trans": "",
+    "trans": "그리고 바알하난이 죽었다. 그리고 하닷이 그의 대신에 다스렸다. 그리고 그의 성읍의 이름은 바이였다. 그리고 그의 아내의 이름은 므헤다벨, 메사합의 딸 마드렛의 딸이었다",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1394,7 +1394,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:51",
-    "trans": "",
+    "trans": "그리고 하닷이 죽었다. 그리고 에돔의 족장들(알루페)이 있었으니, 딤나 족장, 알랴 족장, 여뎃 족장,",
     "words": [
       {
         "g": "וַיָּמָת"
@@ -1434,7 +1434,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:52",
-    "trans": "",
+    "trans": "오홀리바마 족장, 엘라 족장, 비논 족장,",
     "words": [
       {
         "g": "אַלּוּף"
@@ -1459,7 +1459,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:53",
-    "trans": "",
+    "trans": "그나스 족장, 데만 족장, 밉살 족장,",
     "words": [
       {
         "g": "אַלּוּף"
@@ -1484,7 +1484,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesA1'] = [
   },
   {
     "ref": "역대상 1:54",
-    "trans": "",
+    "trans": "막디엘 족장, 이람 족장. 이들이 에돔의 족장들이었다",
     "words": [
       {
         "g": "אַלּוּף"
