@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   {
     "ref": "잠언 17:1",
-    "trans": "",
+    "trans": "마른 빵 조각과 함께 평온함(샬와)이 있는 것이, 다툼의 제사들로 가득한 집보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:2",
-    "trans": "",
+    "trans": "통찰하는 종은 부끄럽게 하는 아들을 다스리고, 형제들 가운데서 상속을 나누리라.",
     "words": [
       {
         "g": "עֶבֶד־מַשְׂכִּיל"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:3",
-    "trans": "",
+    "trans": "도가니는 은을 위하여, 풀무는 금을 위하여 (있으나), 마음들을 시험하시는 이는 여호와이시다.",
     "words": [
       {
         "g": "מַצְרֵף"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:4",
-    "trans": "",
+    "trans": "악을 행하는 자는 악(아웬)의 입술에 주의하고, 거짓말쟁이는 재앙(하웃)의 혀에 귀 기울인다.",
     "words": [
       {
         "g": "מֵרַע"
@@ -118,7 +118,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:5",
-    "trans": "",
+    "trans": "가난한 자를 비웃는 자는 그를 지으신 이를 모욕하는 것이요, 재앙(에드)에 기뻐하는 자는 죄 없다 함을 받지 못하리라.",
     "words": [
       {
         "g": "לֹעֵג"
@@ -149,7 +149,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:6",
-    "trans": "",
+    "trans": "아들들의 아들들은 늙은 자들의 관이요, 아들들의 영광은 그들의 아버지들이다.",
     "words": [
       {
         "g": "עֲטֶרֶת"
@@ -177,7 +177,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:7",
-    "trans": "",
+    "trans": "미련한 자(나발)에게 뛰어난 입술(세파트 예테르)이 어울리지 않거든, 하물며 귀족에게 거짓의 입술이랴.",
     "words": [
       {
         "g": "לֹא־נָאוָה"
@@ -202,7 +202,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:8",
-    "trans": "",
+    "trans": "뇌물은 그것의 주인의 눈에 은혜의 돌(에벤 헨)이니, 그가 돌아서는 모든 곳에서 형통한다.",
     "words": [
       {
         "g": "אֶבֶן־חֵן"
@@ -230,7 +230,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:9",
-    "trans": "",
+    "trans": "허물을 덮는 자는 사랑을 구하나, 일을 거듭 말하는 자(쇼네 베다바르)는 친한 벗을 갈라놓는다.",
     "words": [
       {
         "g": "מְכַסֶּה־פֶּשַׁע"
@@ -258,7 +258,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:10",
-    "trans": "",
+    "trans": "꾸짖음이 명철한 자에게 들어가는 것이, 미련한 자를 백 번 치는 것보다 깊다(테하트).",
     "words": [
       {
         "g": "תֵּחַת"
@@ -283,7 +283,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:11",
-    "trans": "",
+    "trans": "악한 자는 거역(메리)만 구하니, 잔혹한 사자가 그에게 보내지리라.",
     "words": [
       {
         "g": "אַךְ־מְרִי"
@@ -305,7 +305,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:12",
-    "trans": "",
+    "trans": "새끼를 잃은 곰(도브 샤쿨)이 사람(이쉬)을 만나는 것이, 그의 어리석음 속의 미련한 자를 (만나는 것)보다 낫다.",
     "words": [
       {
         "g": "פָּגוֹשׁ"
@@ -330,7 +330,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:13",
-    "trans": "",
+    "trans": "좋은 것 대신 악을 갚는 자, 그의 집에서 악이 떠나지 않으리라.",
     "words": [
       {
         "g": "מֵשִׁיב"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:14",
-    "trans": "",
+    "trans": "다툼의 시작은 물을 터뜨리는 것(포테르 마임)과 같으니, 싸움이 터지기 전에 버려두라.",
     "words": [
       {
         "g": "פּוֹטֵר"
@@ -389,7 +389,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:15",
-    "trans": "",
+    "trans": "악인을 의롭다 하는 자와 의인을 악하다 하는 자, 그 둘 다 여호와께서 싫어하시는 것이다.",
     "words": [
       {
         "g": "מַצְדִּיק"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:16",
-    "trans": "",
+    "trans": "어찌하여 미련한 자의 손에 지혜를 살 값이 있느냐, 마음이 없는데?",
     "words": [
       {
         "g": "לָמָּה־זֶּה"
@@ -442,7 +442,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:17",
-    "trans": "",
+    "trans": "친구는 모든 때에 사랑하고, 형제는 고난을 위하여 태어난다(이왈레드).",
     "words": [
       {
         "g": "בְּכָל־עֵת"
@@ -467,7 +467,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:18",
-    "trans": "",
+    "trans": "마음이 없는 사람은 손을 치며(보증하며), 그의 이웃 앞에서 보증을 선다.",
     "words": [
       {
         "g": "אָדָם"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:19",
-    "trans": "",
+    "trans": "허물을 사랑하는 자는 싸움을 사랑하고, 그의 문(입구)을 높이는 자는 깨어짐을 구한다.",
     "words": [
       {
         "g": "אֹהֵב"
@@ -526,7 +526,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:20",
-    "trans": "",
+    "trans": "마음이 굽은 자(익케쉬 레브)는 좋은 것을 찾지 못하고, 그의 혀로 뒤엎는 자(네흐팍)는 악에 빠지리라.",
     "words": [
       {
         "g": "עִקֶּשׁ־לֵב"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:21",
-    "trans": "",
+    "trans": "미련한 자를 낳은 자는 그에게 슬픔(투가)이 되고, 미련한 자(나발)의 아버지는 기뻐하지 못한다.",
     "words": [
       {
         "g": "יֹלֵד"
@@ -582,7 +582,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:22",
-    "trans": "",
+    "trans": "기쁜 마음은 좋은 치료(게하)를 주나, 상한 영은 뼈를 마르게 한다.",
     "words": [
       {
         "g": "לֵב"
@@ -610,7 +610,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:23",
-    "trans": "",
+    "trans": "악인은 품에서 뇌물을 취하니, 공의의 길들을 굽게 하려는 것이다.",
     "words": [
       {
         "g": "שֹׁחַד"
@@ -638,7 +638,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:24",
-    "trans": "",
+    "trans": "지혜는 명철한 자의 얼굴 앞에 있으나, 미련한 자의 눈은 땅의 끝에 있다.",
     "words": [
       {
         "g": "אֶת־פְּנֵי"
@@ -663,7 +663,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:25",
-    "trans": "",
+    "trans": "미련한 아들은 그의 아버지에게 분노(카아스)요, 그를 낳은 여자에게 쓰라림(메메르)이다.",
     "words": [
       {
         "g": "כַּעַס"
@@ -688,7 +688,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:26",
-    "trans": "",
+    "trans": "의인을 벌금으로 벌하는 것(아노쉬)도 좋지 않거든, 귀족들을 곧음 때문에 치는 것이랴.",
     "words": [
       {
         "g": "גַּם"
@@ -716,7 +716,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:27",
-    "trans": "",
+    "trans": "그의 말들을 아끼는 자(호세크)는 지식을 아는 자요, 영이 차가운 자(카르 루아흐)는 명철한 사람이다.",
     "words": [
       {
         "g": "חוֹשֵׂךְ"
@@ -744,7 +744,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs17'] = [
   },
   {
     "ref": "잠언 17:28",
-    "trans": "",
+    "trans": "미련한 자도 잠잠하면 지혜롭다 여겨지고, 그의 입술을 닫는 자는 명철하다 (여겨진다).",
     "words": [
       {
         "g": "גַּם"
