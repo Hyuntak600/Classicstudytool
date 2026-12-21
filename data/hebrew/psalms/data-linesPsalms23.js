@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms23'] = [
   {
     "ref": "시편 23:1",
-    "trans": "",
+    "trans": "다윗의 노래. 여호와는 나의 목자(로이)시니, 내가 부족하지 않으리라.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms23'] = [
   },
   {
     "ref": "시편 23:2",
-    "trans": "",
+    "trans": "푸른 풀(데셰)의 목초지에 그가 나를 눕히시고, 쉼의 물(메 메누호트) 가로 나를 이끄신다.",
     "words": [
       {
         "g": "בִּנְאוֹת"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms23'] = [
   },
   {
     "ref": "시편 23:3",
-    "trans": "",
+    "trans": "나의 영혼(나프쉬)을 그가 돌이키시고, 그의 이름 때문에 의의 길들(마글레 체데크)로 나를 인도하신다.",
     "words": [
       {
         "g": "נַפְשִׁי"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms23'] = [
   },
   {
     "ref": "시편 23:4",
-    "trans": "",
+    "trans": "또한 내가 죽음의 그늘(찰마웨트)의 골짜기로 걸어갈지라도 내가 악을 두려워하지 않으리니, 당신께서 나와 함께 계시기 때문입니다. 당신의 막대기(쉬브테카)와 당신의 지팡이(미쉬아네테카), 그것들이 나를 위로합니다.",
     "words": [
       {
         "g": "גַּם"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms23'] = [
   },
   {
     "ref": "시편 23:5",
-    "trans": "",
+    "trans": "당신께서 나의 대적들 앞에서 내 앞에 상을 차리시고, 기름으로 내 머리를 기름지게 하시니(딧신타), 나의 잔이 넘칩니다(레와야).",
     "words": [
       {
         "g": "תַּעֲרֹךְ"
@@ -158,7 +158,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms23'] = [
   },
   {
     "ref": "시편 23:6",
-    "trans": "",
+    "trans": "참으로 좋은 것과 인애(헤세드)가 나의 생명의 모든 날들에 나를 쫓으리니(이르데푸니), 내가 날들의 길이만큼 여호와의 집에 돌아오리라(웨샤브티).",
     "words": [
       {
         "g": "אַךְ"
