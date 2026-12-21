@@ -20560,15 +20560,101 @@ function joinStorage(rows) {
     var res = q.get('sjLogin'); if (!res) return;
     q.delete('sjLogin');
     try { history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash); } catch (e) {}
-    if (res !== 'ok') { console.warn('[sync] 로그인하지 못했어요'); return; }
+    if (res !== 'ok') { notify('로그인하지 못했어요. 다시 시도해 주세요.'); return; }
     api('GET', '/api/me').then(function (me) {
       if (me.__status !== 200) return;
       var st = state();
-      if (st.userId !== me.userId || !on()) { saveState({ userId: me.userId, cursor: 0 }); shadow = {}; saveShadow(); stopped = ''; markAll(); }
-      rawSet.call(LS, ON_KEY, '1');
-      return sync();
+      if (on() && st.userId === me.userId) return sync();
+      saveState({ userId: me.userId, cursor: 0 });
+      return turnOn(true);
     });
   })();
+  // ---------- 내 계정 (2026-12-21) ----------
+  // 운영자 방침: Pro 를 앞세우지 않는다. 배너·팝업 없이 ⋯ 메뉴의 '내 계정'에서만 로그인·동기화·요금제 상태를 보여 준다.
+  // 결제가 생기기 전에는 가격을 보이지 않는다(BUSINESS.md §3.0). 출시 전에는 미리보기·localhost·sjLoginBeta=1 에서만 메뉴가 보인다.
+  function T(x) { return window.SJ_t ? SJ_t(x) : x; }
+  function F(k) { return window.SJ_f ? SJ_f.apply(null, arguments) : k; }
+  function notify(x) { if (window.SJ_notify) SJ_notify(T(x)); else console.info(x); }
+  function beta() {
+    var h = location.hostname;
+    if (h === 'localhost' || h === '127.0.0.1') return true;
+    if (/\.workers\.dev$/.test(h) && h !== 'classicstudytool.hyuntaks.workers.dev') return true;   // 브랜치 미리보기만(운영 workers.dev 주소 제외)
+    try { return LS.getItem('sjLoginBeta') === '1'; } catch (e) { return false; }
+  }
+  function localCount() { var n = 0; for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && isSyncedStorageKey(k) && k !== USER_LINES_KEY) n++; } var u = ulString(); if (u && u !== '{}') n++; return n; }
+  // 동기화 켜기: 이 기기에 자료가 있으면 합칠지 먼저 묻는다(처음 합치기). 아니라고 하면 로그인만 된 채로 둔다.
+  function turnOn(fromLogin) {
+    var n = localCount();
+    if (n && !confirm(F('이 기기의 학습 자료 {0}개를 계정에 합칠까요? 합치면 다른 기기에서도 이어서 볼 수 있어요.', n))) { render(); return Promise.resolve({ declined: true }); }
+    shadow = {}; saveShadow(); stopped = ''; markAll();
+    rawSet.call(LS, ON_KEY, '1');
+    return sync().then(function (r) { render(); if (!fromLogin || n) report(r); return r; });
+  }
+  function report(r) {
+    if (stopped === 'plan') notify('서버 자료는 지금 읽기만 할 수 있어요.');
+    else if (stopped === 'upgrade') notify('앱을 새로 고친 뒤 다시 동기화해 주세요.');
+    else if (r && !r.error) notify('동기화했어요.');
+  }
+  var dlg = null, meCache = null;
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = T(text); return e; }
+  function btn(text, fn, primary) { var b = el('button', 'sj-acct-btn' + (primary ? ' primary' : ''), text); b.type = 'button'; b.onclick = fn; return b; }
+  function open() {
+    if (!dlg) {
+      var css = document.createElement('style');
+      css.textContent = '#sjAcct{border:1px solid var(--border);border-radius:14px;padding:20px;max-width:360px;width:calc(100% - 32px);background:var(--card-bg);color:var(--text-main);box-shadow:var(--shadow-lg)}#sjAcct::backdrop{background:rgba(0,0,0,.35)}#sjAcct h2{margin:0 0 10px;font-size:1.1rem}#sjAcct p{margin:0 0 12px;color:var(--text-sub);font-size:.92rem;line-height:1.5}#sjAcct .sj-acct-row{display:flex;flex-direction:column;gap:8px;margin-top:8px}.sj-acct-btn{padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:transparent;color:inherit;font:inherit;cursor:pointer}.sj-acct-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}.sj-acct-btn.danger{color:var(--bad)}#sjAcct .sj-acct-st{font-size:.85rem;color:var(--text-faint);margin:0 0 6px}';
+      document.head.appendChild(css);
+      dlg = document.createElement('dialog'); dlg.id = 'sjAcct'; dlg.setAttribute('aria-labelledby', 'sjAcctH');
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+      document.body.appendChild(dlg);
+    }
+    render(true);
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  function render(fetchMe) {
+    if (!dlg) return;
+    dlg.innerHTML = '';
+    var h = el('h2', '', '내 계정'); h.id = 'sjAcctH'; dlg.appendChild(h);
+    var box = el('div', 'sj-acct-row'); dlg.appendChild(box);
+    function draw(me, health) {
+      box.innerHTML = '';
+      if (!me) {
+        box.appendChild(el('p', '', '로그인하면 메모와 단어장을 다른 기기에서도 이어서 볼 수 있어요.'));
+        var prov = (health && health.login) || [];
+        if (prov.indexOf('google') >= 0) box.appendChild(btn('Google로 로그인', function () { SJ_sync.login('google'); }, true));
+        if (prov.indexOf('facebook') >= 0) box.appendChild(btn('Facebook으로 로그인', function () { SJ_sync.login('facebook'); }, true));
+      } else {
+        var left = me.trialEndsAt ? Math.ceil((me.trialEndsAt - Date.now()) / 86400000) : 0;
+        box.appendChild(el('p', 'sj-acct-st', on() ? '동기화 켜짐' : '동기화 꺼짐'));
+        var plan = el('p', 'sj-acct-st'); plan.textContent = T('요금제') + ': ' + (left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')); box.appendChild(plan);
+        if (on()) box.appendChild(btn('지금 동기화', function () { sync().then(function (r) { report(r); render(); }); }, true));
+        else box.appendChild(btn('동기화 켜기', function () { turnOn(false); }, true));
+        box.appendChild(btn('로그아웃', function () { SJ_sync.off().then(function () { meCache = null; notify('로그아웃했어요.'); render(true); }); }));
+        var del = btn('계정 삭제', function () {
+          if (!confirm(T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'))) return;
+          SJ_sync.deleteAccount().then(function (j) { if (j.__status === 200) { meCache = null; saveState({}); notify('계정을 지웠어요.'); } render(true); });
+        }); del.className += ' danger'; box.appendChild(del);
+      }
+      box.appendChild(btn('닫기', function () { dlg.close(); }));
+    }
+    if (!fetchMe && meCache !== null) { draw(meCache.me, meCache.health); return; }
+    box.appendChild(el('p', '', '확인 중…'));
+    // 메뉴를 열었을 때만 서버에 묻는다(비로그인 방문자는 이 화면을 열기 전까지 요청 0)
+    Promise.all([api('GET', '/api/me'), api('GET', '/api/health')]).then(function (r) {
+      meCache = { me: r[0].__status === 200 ? r[0] : null, health: r[1] };
+      draw(meCache.me, meCache.health);
+    }, function () { draw(null, null); });
+  }
+  function addMenu() {
+    if (!beta()) return;
+    var menu = document.getElementById('navMoreMenu');
+    if (!menu || document.getElementById('sjAcctBtn')) return;
+    var b = document.createElement('button'); b.className = 'site-nav-link'; b.id = 'sjAcctBtn'; b.type = 'button'; b.textContent = T('내 계정');
+    b.onclick = function () { open(); };
+    menu.insertBefore(b, menu.firstChild);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addMenu); else addMenu();
+  window.SJ_openAccount = open;
+
   if (on()) {
     setTimeout(sync, 1500);   // 수정본(IndexedDB)을 읽을 시간을 두고 시작
     document.addEventListener('visibilitychange', function () { if (document.hidden && Object.keys(dirty).length) sync(); else if (!document.hidden) sync(); });

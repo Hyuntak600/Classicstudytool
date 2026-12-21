@@ -66,7 +66,8 @@ function makeDevice(env, jar) {
   const ctx = {
     localStorage, Storage, indexedDB, fetch, console: { info() {}, warn: console.warn },
     setTimeout: (f, ms) => setTimeout(f, Math.min(ms, 5)), clearTimeout,
-    document: { addEventListener() {}, hidden: false },
+    document: { addEventListener() {}, hidden: false, readyState: 'complete', getElementById: () => null },
+    location: { hostname: 'unstolenclassics.com', search: '', pathname: '/shell.html', hash: '' }, URLSearchParams, confirm: () => true,
     Math, JSON, Object, Promise, String, Array,
     __ulStr: '{}', __ulVer: 0, __ulReady: true, __ulLS: false, USER_LINES_KEY: 'userLines'
   };
