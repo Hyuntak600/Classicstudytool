@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   {
     "ref": "시편 83:1",
-    "trans": "",
+    "trans": "노래, 아삽의 노래.",
     "words": [
       {
         "g": "שִׁיר"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:2",
-    "trans": "",
+    "trans": "하나님이여, 침묵(도미)이 당신께 없게 하소서. 잠잠하지 마시고 고요하지(티쉬코트) 마소서, 하나님(엘)이여.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:3",
-    "trans": "",
+    "trans": "보소서, 당신의 원수들이 소란하고(예헤마윤), 당신을 미워하는 자들이 머리를 들었습니다.",
     "words": [
       {
         "g": "כִּי־הִנֵּה"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:4",
-    "trans": "",
+    "trans": "당신의 백성을 향하여 그들이 간교한 모의(소드)를 꾸미고, 당신의 숨기신 자들(체푸네카)을 향하여 의논합니다.",
     "words": [
       {
         "g": "עַל־עַמְּךָ"
@@ -88,7 +88,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:5",
-    "trans": "",
+    "trans": "그들이 말하였습니다. \"오라, 그들을 민족에서 끊어 버리자. 이스라엘의 이름이 다시는 기억되지 못하게 하자.\"",
     "words": [
       {
         "g": "אָמְרוּ"
@@ -116,7 +116,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:6",
-    "trans": "",
+    "trans": "그들이 한마음으로 함께 의논하였으니, 당신을 거슬러 언약을 맺었습니다,",
     "words": [
       {
         "g": "כִּי"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:7",
-    "trans": "",
+    "trans": "에돔의 장막들과 이스마엘 사람들, 모압과 하갈 사람들,",
     "words": [
       {
         "g": "אָהֳלֵי"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:8",
-    "trans": "",
+    "trans": "그발과 암몬과 아말렉, 블레셋과 두로에 거하는 자들과 함께.",
     "words": [
       {
         "g": "גְּבָל"
@@ -191,7 +191,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:9",
-    "trans": "",
+    "trans": "또한 앗수르도 그들과 연합하였으니, 그들이 롯의 아들들에게 팔(제로아)이 되었습니다. 셀라",
     "words": [
       {
         "g": "גַּם־אַשּׁוּר"
@@ -219,7 +219,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:10",
-    "trans": "",
+    "trans": "그들에게 미디안에게 하신 것처럼, 기손 시내에서 시스라에게, 야빈에게 (하신 것처럼) 행하소서,",
     "words": [
       {
         "g": "עֲשֵׂה־לָהֶם"
@@ -244,7 +244,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:11",
-    "trans": "",
+    "trans": "그들이 엔돌에서 멸망하여 땅의 거름(도멘)이 되었습니다.",
     "words": [
       {
         "g": "נִשְׁמְדוּ"
@@ -266,7 +266,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:12",
-    "trans": "",
+    "trans": "그들의 귀족들을 오렙과 스엡처럼, 그들의 모든 군주들(네시케모)을 세바와 살문나처럼 두소서,",
     "words": [
       {
         "g": "שִׁיתֵמוֹ"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:13",
-    "trans": "",
+    "trans": "그들이 말하기를 \"하나님의 목장들(네오트)을 우리를 위하여 소유하자\" 하였습니다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:14",
-    "trans": "",
+    "trans": "나의 하나님이여, 그들을 회오리바람의 검불(갈갈)처럼, 바람 앞의 짚처럼 두소서.",
     "words": [
       {
         "g": "אֱלֹהַי"
@@ -344,7 +344,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:15",
-    "trans": "",
+    "trans": "숲을 태우는 불처럼, 산들을 불사르는 불꽃처럼,",
     "words": [
       {
         "g": "כְּאֵשׁ"
@@ -366,7 +366,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:16",
-    "trans": "",
+    "trans": "그렇게 당신의 폭풍(사아르)으로 그들을 쫓으시고, 당신의 회오리바람(수파)으로 그들을 놀라게 하소서.",
     "words": [
       {
         "g": "כֵּן"
@@ -388,7 +388,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:17",
-    "trans": "",
+    "trans": "그들의 얼굴을 수치로 채우소서, 그들이 당신의 이름을 찾도록, 여호와여.",
     "words": [
       {
         "g": "מַלֵּא"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:18",
-    "trans": "",
+    "trans": "그들이 영원히 부끄러워하고 놀라며, 낯이 붉어지고 망하게 하소서.",
     "words": [
       {
         "g": "יֵבֹשׁוּ"
@@ -435,7 +435,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms83'] = [
   },
   {
     "ref": "시편 83:19",
-    "trans": "",
+    "trans": "그리고 그들이 알게 하소서, 당신, 당신의 이름이 여호와이신 이, 당신만이 온 땅 위에 지극히 높으신 이(엘욘)이심을.",
     "words": [
       {
         "g": "וְיֵדְעוּ"

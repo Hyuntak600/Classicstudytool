@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   {
     "ref": "시편 80:1",
-    "trans": "",
+    "trans": "지휘자에게, 증거의 백합화(쇼샨님 에두트)에 맞추어, 아삽의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:2",
-    "trans": "",
+    "trans": "이스라엘의 목자여, 귀 기울이소서, 요셉을 양 떼처럼 인도하시는 이여. 그룹들(케루빔) 위에 앉으신 이여, 빛을 비추소서(호피아).",
     "words": [
       {
         "g": "רֹעֵה"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:3",
-    "trans": "",
+    "trans": "에브라임과 베냐민과 므낫세 앞에서 당신의 힘(게부라테카)을 깨우시고, 우리를 구원하러 오소서.",
     "words": [
       {
         "g": "לִפְנֵי"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:4",
-    "trans": "",
+    "trans": "하나님이여, 우리를 돌이키소서(하쉬베누). 그리고 당신의 얼굴을 비추소서, 그러면 우리가 구원받으리이다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -115,7 +115,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:5",
-    "trans": "",
+    "trans": "여호와 만군의 하나님이여, 언제까지 당신의 백성의 기도에 연기를 내시겠습니까(아샨타)?",
     "words": [
       {
         "g": "יְהוָה"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:6",
-    "trans": "",
+    "trans": "당신께서 그들에게 눈물의 빵을 먹이시고, 그들에게 한 되(샬리쉬)의 눈물을 마시게 하셨습니다.",
     "words": [
       {
         "g": "הֶאֱכַלְתָּם"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:7",
-    "trans": "",
+    "trans": "당신께서 우리를 우리의 이웃들에게 다툼거리(마돈)로 두시니, 우리의 원수들이 자기들끼리 비웃습니다.",
     "words": [
       {
         "g": "תְּשִׂימֵנוּ"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:8",
-    "trans": "",
+    "trans": "만군의 하나님이여, 우리를 돌이키소서. 그리고 당신의 얼굴을 비추소서, 그러면 우리가 구원받으리이다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:9",
-    "trans": "",
+    "trans": "포도나무를 당신께서 이집트에서 옮겨 오시고, 민족들을 쫓아내시고 그것을 심으셨습니다.",
     "words": [
       {
         "g": "גֶּפֶן"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:10",
-    "trans": "",
+    "trans": "당신께서 그것 앞에 (땅을) 치우셨으니, 그것이 그것의 뿌리를 뿌리내려 땅을 채웠습니다.",
     "words": [
       {
         "g": "פִּנִּיתָ"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:11",
-    "trans": "",
+    "trans": "산들이 그것의 그늘로 덮였고, 그것의 가지들이 하나님의 백향목들(아르제 엘)을 (덮었습니다).",
     "words": [
       {
         "g": "כָּסּוּ"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:12",
-    "trans": "",
+    "trans": "그것이 그것의 가지들을 바다까지, 그것의 순들(요네코테하)을 강까지 뻗었습니다.",
     "words": [
       {
         "g": "תְּשַׁלַּח"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:13",
-    "trans": "",
+    "trans": "어찌하여 당신께서 그것의 울타리들을 허셔서, 길을 지나가는 모든 자들이 그것을 따게 하십니까?",
     "words": [
       {
         "g": "לָמָּה"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:14",
-    "trans": "",
+    "trans": "숲의 멧돼지(하지르)가 그것을 갉아먹고, 들의 움직이는 것(지즈 사다이)이 그것을 뜯어먹습니다.",
     "words": [
       {
         "g": "יְכַרְסְמֶנָּה"
@@ -356,7 +356,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:15",
-    "trans": "",
+    "trans": "만군의 하나님이여, 이제 돌아오소서. 하늘에서 내려다보시고 보소서. 그리고 이 포도나무를 찾아오소서(페코드),",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -390,7 +390,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:16",
-    "trans": "",
+    "trans": "당신의 오른손이 심은 그루(칸나), 그리고 당신께서 당신을 위하여 굳세게 하신 아들 위에.",
     "words": [
       {
         "g": "וְכַנָּה"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:17",
-    "trans": "",
+    "trans": "그것이 불에 타고 베어졌으니, 당신의 얼굴의 꾸짖음으로 그들이 망합니다.",
     "words": [
       {
         "g": "שְׂרֻפָה"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:18",
-    "trans": "",
+    "trans": "당신의 손이 당신의 오른쪽의 사람(이쉬 예미네카) 위에, 당신께서 당신을 위하여 굳세게 하신 사람의 아들(벤 아담) 위에 있게 하소서.",
     "words": [
       {
         "g": "תְּהִי־יָדְךָ"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:19",
-    "trans": "",
+    "trans": "그러면 우리가 당신에게서 물러가지 않으리니, 우리를 살리소서, 그러면 우리가 당신의 이름을 부르리이다.",
     "words": [
       {
         "g": "וְלֹא־נָסוֹג"
@@ -487,7 +487,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms80'] = [
   },
   {
     "ref": "시편 80:20",
-    "trans": "",
+    "trans": "여호와 만군의 하나님이여, 우리를 돌이키소서. 당신의 얼굴을 비추소서, 그러면 우리가 구원받으리이다.",
     "words": [
       {
         "g": "יְהוָה"
