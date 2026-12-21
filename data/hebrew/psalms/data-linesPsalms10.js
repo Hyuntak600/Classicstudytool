@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   {
     "ref": "시편 10:1",
-    "trans": "",
+    "trans": "어찌하여 여호와여, 당신께서 멀리 서 계시며, 고난의 때들에 숨으십니까?",
     "words": [
       {
         "g": "לָמָה"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:2",
-    "trans": "",
+    "trans": "악인의 교만으로 가난한 자가 불타오르니(이들라크), 그들이 그들이 꾀한 계략들에 잡히게 하소서.",
     "words": [
       {
         "g": "בְּגַאֲוַת"
@@ -62,7 +62,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:3",
-    "trans": "",
+    "trans": "악인이 그의 영혼(나프쇼)의 욕망을 자랑하고, 탐욕스러운 자(보체아)가 축복하며(곧 저주하며) 여호와를 멸시합니다.",
     "words": [
       {
         "g": "כִּי־הִלֵּל"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:4",
-    "trans": "",
+    "trans": "악인은 그의 코의 높음(교만)으로 (말하기를) '그가 찾지 않으신다' 하니, '하나님이 없다'는 것이 그의 모든 계략입니다.",
     "words": [
       {
         "g": "רָשָׁע"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:5",
-    "trans": "",
+    "trans": "그의 길들이 모든 때에 견고하고, 당신의 심판들은 그의 앞에서 높이(멀리) 있으며, 그의 모든 대적들을 그가 불어 버립니다(야피아흐).",
     "words": [
       {
         "g": "יָחִילוּ"
@@ -155,7 +155,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:6",
-    "trans": "",
+    "trans": "그가 그의 마음에 말하기를 '내가 흔들리지 않으리니, 대대로 재앙에 있지 않으리라' 합니다.",
     "words": [
       {
         "g": "אָמַר"
@@ -183,7 +183,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:7",
-    "trans": "",
+    "trans": "그의 입은 저주(알라)와 속임과 학대로 가득하고, 그의 혀 아래에는 고난과 악(아웬)이 있습니다.",
     "words": [
       {
         "g": "אָלָה"
@@ -217,7 +217,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:8",
-    "trans": "",
+    "trans": "그가 마을들의 매복하는 곳에 앉아, 숨은 곳들에서 죄 없는 자를 죽이니, 그의 눈은 불쌍한 자(헬카)를 엿봅니다.",
     "words": [
       {
         "g": "יֵשֵׁב"
@@ -251,7 +251,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:9",
-    "trans": "",
+    "trans": "그가 숨은 곳에서 그의 굴 속의 사자처럼 매복하여, 가난한 자를 잡으려고 매복하니, 그가 가난한 자를 그의 그물로 끌어당겨 잡습니다.",
     "words": [
       {
         "g": "יֶאֱרֹב"
@@ -291,7 +291,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:10",
-    "trans": "",
+    "trans": "그리고 그가 짓눌러 엎드리니, 불쌍한 자들이 그의 강한 것들에 넘어집니다.",
     "words": [
       {
         "g": "ודכה"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:11",
-    "trans": "",
+    "trans": "그가 그의 마음에 말하기를 '하나님(엘)이 잊으셨고, 그의 얼굴을 숨기셨으니, 영원히 보지 않으시리라' 합니다.",
     "words": [
       {
         "g": "אָמַר"
@@ -344,7 +344,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:12",
-    "trans": "",
+    "trans": "일어나소서, 여호와여! 하나님(엘)이여, 당신의 손을 드소서! 가난한 자들을 잊지 마소서!",
     "words": [
       {
         "g": "קוּמָה"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:13",
-    "trans": "",
+    "trans": "어찌하여 악인이 하나님을 멸시하며, 그의 마음에 '당신께서 찾지 않으시리라' 말합니까?",
     "words": [
       {
         "g": "עַל־מֶה"
@@ -403,7 +403,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:14",
-    "trans": "",
+    "trans": "당신께서 보셨으니, 당신께서 고난과 분노를 지켜보시어 당신의 손으로 갚으려 하십니다. 당신에게 불쌍한 자가 (자기를) 맡기니, 고아에게 당신께서 돕는 이가 되셨습니다.",
     "words": [
       {
         "g": "רָאִתָה"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:15",
-    "trans": "",
+    "trans": "악인의 팔을 꺾으소서. 그리고 악한 자의 악을 찾으시되, 찾지 못하도록 (찾으소서).",
     "words": [
       {
         "g": "שְׁבֹר"
@@ -477,7 +477,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:16",
-    "trans": "",
+    "trans": "여호와께서 영원히 영원히 왕이시니, 민족들이 그의 땅에서 망하였다.",
     "words": [
       {
         "g": "יְהוָה"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:17",
-    "trans": "",
+    "trans": "가난한 자들의 소원을 당신께서 들으셨습니다, 여호와여. 당신께서 그들의 마음을 굳게 하시고, 당신의 귀를 기울이시어,",
     "words": [
       {
         "g": "תַּאֲוַת"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms10'] = [
   },
   {
     "ref": "시편 10:18",
-    "trans": "",
+    "trans": "고아와 억눌린 자를 위하여 재판하시니, 땅에서 난 사람(에노쉬)이 다시 놀라게 하지 못하게 하십니다.",
     "words": [
       {
         "g": "לִשְׁפֹּט"
