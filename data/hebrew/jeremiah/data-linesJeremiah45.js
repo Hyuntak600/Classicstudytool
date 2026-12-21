@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJeremiah45'] = [
   {
     "ref": "예레미야 45:1",
-    "trans": "",
+    "trans": "유다 왕 요시야의 아들 여호야김 사 년에 네리야의 아들 바룩이 예레미야의 입에서 이 말들을 책에 기록할 때에 선지자 예레미야가 그에게 말한 말씀이니, 말하기를",
     "words": [
       {
         "g": "הַדָּבָר"
@@ -70,7 +70,7 @@ window.__RAW_CHAPTER_DATA['data-linesJeremiah45'] = [
   },
   {
     "ref": "예레미야 45:2",
-    "trans": "",
+    "trans": "\"여호와, 이스라엘의 하나님께서 너에 대하여 이렇게 말씀하신다, 바룩아.",
     "words": [
       {
         "g": "כֹּה־אָמַר"
@@ -95,7 +95,7 @@ window.__RAW_CHAPTER_DATA['data-linesJeremiah45'] = [
   },
   {
     "ref": "예레미야 45:3",
-    "trans": "",
+    "trans": "너는 말하였다. '화 있도다(오이 나), 나여! 여호와께서 나의 고통 위에 슬픔을 더하셨으니, 내가 나의 탄식으로 지쳤고 쉼(메누하)을 찾지 못하였다.'",
     "words": [
       {
         "g": "אָמַרְתָּ"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesJeremiah45'] = [
   },
   {
     "ref": "예레미야 45:4",
-    "trans": "",
+    "trans": "너는 그에게 이렇게 말하라. '여호와께서 이렇게 말씀하신다. 보라, 내가 건축한 것을 내가 허물고, 내가 심은 것을 내가 뽑으리니, 온 땅, 그것이다.",
     "words": [
       {
         "g": "כֹּה"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesJeremiah45'] = [
   },
   {
     "ref": "예레미야 45:5",
-    "trans": "",
+    "trans": "그런데 너는 너를 위하여 큰 일들(게돌로트)을 구하느냐? 구하지 말라. 보라, 내가 모든 육체에게 재앙을 가져오리니.' 여호와의 말씀이다. '그러나 네가 가는 모든 곳에서 내가 너에게 너의 목숨을 노획물(샬랄)로 주리라.'\"",
     "words": [
       {
         "g": "וְאַתָּה"
