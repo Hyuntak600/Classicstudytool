@@ -20826,7 +20826,10 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 #view-vocab .v4-today .v4-wr{background:transparent!important;border:1px solid rgba(255,255,255,.28)!important;color:var(--lb-on)!important}
 #view-vocab .v4-today .v4-wr:hover{border-color:var(--lb-on)!important}
 #view-vocab .v4-today button:active{transform:translateY(1px)}
-#view-vocab>#v3Works{margin:0 0 34px!important;padding:4px 34px 34px!important;border:0!important;border-radius:0 0 6px 6px;background:var(--lb-ink);box-shadow:0 22px 34px -26px rgba(0,0,0,.6)}
+#view-vocab>#v3Works{margin:0 0 34px!important;padding:6px 34px 34px!important;border:0!important;border-radius:0 0 6px 6px!important;background:var(--lb-ink)!important;box-shadow:0 22px 34px -26px rgba(0,0,0,.6)!important}
+#view-vocab>.v3-run{box-shadow:none!important}
+/* 위 머리띠에 '서재로 가기'가 있으니 단어장 첫 화면의 '← 이전 화면'은 뺀다 */
+#view-vocab>.back-link{display:none!important}
 #v3Works>.v3-sh{display:none!important}
 /* 책: 한 단 밝은 먹색 타일, 서재처럼 표지 오른쪽 아래 삼각 */
 #v3Works .vocab-work-item.vh2-w.v4{position:relative;overflow:hidden;border:1px solid var(--lb-line)!important;border-radius:4px!important;color:var(--lb-on);background:var(--lb-card)!important;box-shadow:none!important;transition:transform .25s ease,border-color .2s}
@@ -20874,7 +20877,7 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 #view-vocab-work>.v3-run{position:relative;overflow:hidden;margin:4px 0 0!important;padding:28px 34px 6px!important;border:0!important;border-radius:6px 6px 0 0;background:var(--lb-ink);color:var(--lb-on)!important;font:500 26px var(--serif)!important;letter-spacing:.03em}
 #view-vocab-work>.v3-run *{color:inherit!important}
 #view-vocab-work>.v3-run::before{content:'';position:absolute;right:0;top:0;width:30%;height:100%;pointer-events:none;background:rgba(255,255,255,.035);clip-path:polygon(100% 0,100% 100%,0 0)}
-#view-vocab-work #v3Head{margin:0!important;padding:18px 34px 30px!important;border:0!important;border-radius:0 0 6px 6px;background:var(--lb-ink);color:var(--lb-on)}
+#view-vocab-work #v3Head{margin:0!important;padding:18px 34px 30px!important;border:0!important;border-radius:0 0 6px 6px!important;background:var(--lb-ink)!important;color:var(--lb-on)}
 #view-vocab-work #v3Head .vh-stat b{color:var(--lb-on)!important}
 #view-vocab-work #v3Head .vh-stat span{color:var(--lb-on2)!important}
 #view-vocab-work #v3Head .vh-stat{border-color:var(--lb-line)!important}
@@ -20943,6 +20946,76 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
   if (typeof o === 'function') window.openVocabWork = function () { var x = o.apply(this, arguments); try { draw(false); } catch (e) {} return x; };
   var t = document.getElementById('vwTitle');
   if (t) new MutationObserver(function () { try { draw(false); } catch (e) {} }).observe(t, { childList: true, characterData: true, subtree: true });
+})();
+</script>
+<style id="sj-vocab9-css">
+/* ===== 빈 단어장(운영자: "아무것도 없을 때 비어 보인다") — 먹색 판 안에 이어 읽기 · 처음 읽기 좋은 본문 · 저장하는 법 한 장면 ===== */
+#view-vocab.v9-empty>.subtitle,#view-vocab.v9-empty .vh-none{display:none!important}
+#view-vocab.v9-empty>.v3-run{border-radius:6px 6px 0 0}
+#vEmpty{margin:0 0 34px;padding:6px 34px 34px;border-radius:0 0 6px 6px;background:var(--lb-ink,#1b1a18);color:var(--lb-on,#EDE9E2);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;box-shadow:0 22px 34px -26px rgba(0,0,0,.6)}
+#vEmpty h3{margin:0 0 12px;font:600 12px var(--sans);letter-spacing:.06em;color:var(--lb-on2,#A8A299)}
+#vEmpty .v9-go{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;margin:0 0 22px;padding:16px 18px;border:1px solid rgba(255,255,255,.28);border-radius:4px;background:transparent;color:var(--lb-on,#EDE9E2);font:500 19px var(--serif);text-align:left;cursor:pointer;transition:border-color .2s,background-color .2s}
+#vEmpty .v9-go:hover{border-color:#EDE9E2;background:rgba(255,255,255,.04)}
+#vEmpty .v9-go small{display:block;margin-bottom:4px;font:600 12px var(--sans);letter-spacing:.04em;color:var(--lb-on2,#A8A299)}
+#vEmpty .v9-go i{font-style:normal;font-size:20px;transition:transform .2s ease}
+#vEmpty .v9-go:hover i{transform:translateX(3px)}
+#vEmpty .v9-list{display:grid;gap:8px}
+#vEmpty .v9-p{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 14px;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;color:var(--lb-on,#EDE9E2);text-align:left;cursor:pointer;transition:transform .2s ease,border-color .2s}
+#vEmpty .v9-p:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.24)}
+#vEmpty .v9-p b{font:500 16px var(--serif)}
+#vEmpty .v9-p span{font:500 15px var(--serif);color:var(--lb-on2,#A8A299);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#vEmpty .v9-p em{font:italic 13px var(--serif);color:var(--lb-on2,#A8A299)}
+/* 저장하는 법: 원문 한 줄 → 단어를 누르면 작은 창 → 별이 찬다(되풀이) */
+#vEmpty .v9-demo{position:relative;min-height:210px;padding:26px 22px;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;overflow:hidden}
+#vEmpty .v9-line{font:500 22px/1.6 var(--serif);color:#EDE9E2;letter-spacing:.01em}
+#vEmpty .v9-w{position:relative;background-image:linear-gradient(#EDE9E2,#EDE9E2);background-repeat:no-repeat;background-position:0 100%;background-size:0 1.5px;animation:v9U 5s ease infinite}
+#vEmpty .v9-tap{position:absolute;width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.75);left:62px;top:44px;opacity:0;animation:v9T 5s ease infinite}
+#vEmpty .v9-pop{position:absolute;left:22px;top:92px;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:4px;background:#EDE9E2;color:#1b1a18;font:600 13px var(--sans);opacity:0;transform:translateY(6px);animation:v9P 5s ease infinite}
+#vEmpty .v9-pop svg{width:16px;height:16px}
+#vEmpty .v9-pop .st{fill:none;stroke:#1b1a18;stroke-width:1.6;animation:v9S 5s ease infinite}
+#vEmpty .v9-cap{position:absolute;left:22px;right:22px;bottom:18px;font:13px/1.5 var(--sans);color:var(--lb-on2,#A8A299)}
+@keyframes v9U{0%,14%{background-size:0 1.5px}22%,100%{background-size:100% 1.5px}}
+@keyframes v9T{0%,8%{opacity:0;transform:scale(1.6)}14%{opacity:1;transform:scale(1)}24%,100%{opacity:0;transform:scale(1)}}
+@keyframes v9P{0%,22%{opacity:0;transform:translateY(6px)}30%,88%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}
+@keyframes v9S{0%,46%{fill:none}54%,100%{fill:#1b1a18}}
+@media (max-width:760px){#vEmpty{grid-template-columns:1fr;padding:6px 20px 24px}}
+@media (prefers-reduced-motion:reduce){#vEmpty .v9-w{animation:none;background-size:100% 1.5px}#vEmpty .v9-tap{display:none}#vEmpty .v9-pop{animation:none;opacity:1;transform:none}#vEmpty .v9-pop .st{animation:none;fill:#1b1a18}}
+</style>
+<script id="sj-vocab9-js">
+/* 빈 단어장 채우기 + 마지막에 연 본문을 기억한다(이어 읽기용) */
+(function () {
+  var STARTERS = [
+    { v: 'view-genesis1', lang: 'עִבְרִית', t: 'בְּרֵאשִׁית בָּרָא אֱלֹהִים', rtl: 1 },
+    { v: 'view-iliad1', lang: 'Ἑλληνικά', t: 'μῆνιν ἄειδε θεὰ' },
+    { v: 'view-meta1', lang: 'Latina', t: 'In nova fert animus' }
+  ];
+  var o = window.showStudyView;
+  if (typeof o === 'function') window.showStudyView = showStudyView = function (id) { try { localStorage.setItem('sjLastView', id); } catch (e) {} return o.apply(this, arguments); };
+  function lastView() {
+    var id = null; try { id = localStorage.getItem('sjLastView'); } catch (e) {}
+    if (!id) { var k = Object.keys((readState().ch) || {}).filter(function (x) { var m = readState().ch[x]; return m && m.idx > 0; }); id = k[k.length - 1] || null; }
+    return id && chByView(id) ? id : null;
+  }
+  function draw() {
+    var v = document.getElementById('view-vocab'); if (!v) return;
+    var empty = !vocabOverview().total, box = document.getElementById('vEmpty');
+    v.classList.toggle('v9-empty', empty);
+    if (!empty) { if (box) box.remove(); return; }
+    if (!box) { box = document.createElement('div'); box.id = 'vEmpty'; }
+    var run = v.querySelector(':scope > .v3-run'); if (run && run.nextSibling !== box) v.insertBefore(box, run.nextSibling);
+    var lv = lastView(), h = '<div>';
+    if (lv) h += '<button type="button" class="v9-go" data-v="' + escHtml(lv) + '"><span><small>' + escHtml(T('이어 읽기')) + '</small>' + escHtml(chLabel(lv)) + '</span><i aria-hidden="true">→</i></button>';
+    h += '<h3>' + escHtml(T('처음 읽기 좋은 본문')) + '</h3><div class="v9-list">' + STARTERS.filter(function (x) { return chByView(x.v); }).map(function (x) {
+      return '<button type="button" class="v9-p" data-v="' + x.v + '"><em>' + x.lang + '</em><b>' + escHtml(chLabel(x.v)) + '</b><span' + (x.rtl ? ' dir="rtl"' : '') + '>' + x.t + '</span></button>';
+    }).join('') + '</div></div>';
+    h += '<div><h3>' + escHtml(T('단어 하나 저장하는 법')) + '</h3><div class="v9-demo" aria-hidden="true"><div class="v9-line"><span class="v9-w">μῆνιν</span> ἄειδε θεὰ</div><span class="v9-tap"></span>'
+      + '<div class="v9-pop"><svg viewBox="0 0 16 16"><path class="st" d="M8 1.6l1.9 4 4.4.5-3.3 3 .9 4.3L8 11.2l-3.9 2.2.9-4.3-3.3-3 4.4-.5z"/></svg>' + escHtml(T('단어장에 저장하기')) + '</div>'
+      + '<p class="v9-cap">' + escHtml(T('본문에서 단어를 누르고 저장하면 여기에 모입니다.')) + '</p></div></div>';
+    box.innerHTML = h;
+    box.querySelectorAll('[data-v]').forEach(function (b) { b.onclick = function () { showStudyView(b.dataset.v); }; });
+  }
+  var r = window.renderVocabHome;
+  if (typeof r === 'function') renderVocabHome = window.renderVocabHome = function () { var x = r.apply(this, arguments); try { draw(); } catch (e) {} return x; };
 })();
 </script>
 </body>

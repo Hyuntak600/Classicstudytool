@@ -2506,4 +2506,7 @@
 "주요형 정보가 있는 단어가 없어 주요형 시험을 만들 수 없습니다.":"Aucun mot n’a de temps primitifs ; impossible de créer ce test.",
 "원어":"Original",
 "{0}에서 {1} 단어를 {2}":"{1} mots de {0}, {2}",
-"단어 연습":"Exercice de vocabulaire"}
+"단어 연습":"Exercice de vocabulaire",
+"이어 읽기":"Reprendre la lecture",
+"처음 읽기 좋은 본문":"Bons textes pour commencer",
+"단어 하나 저장하는 법":"Comment enregistrer un mot"}
