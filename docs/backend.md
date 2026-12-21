@@ -24,3 +24,11 @@ npx wrangler dev                        # http://localhost:8787/api/health
 ## 미리보기 D1
 미리보기 `unstolen-preview`, 운영 `unstolen-prod` (대시보드 Storage & databases → D1). ID 는 `wrangler.jsonc` 에 있다.
 표 만들기는 D1 화면의 Console 에서 한다. Console 은 줄바꿈을 없애므로 `--` 주석을 뺀 SQL 을 붙여 넣는다(2026-12-21 두 DB 모두 0001 적용).
+
+## 2단계 로그인 (Google · Facebook)
+- `worker/auth.js` — 라이브러리 없이 fetch·Web Crypto 로 OAuth. Google 은 scope `openid` 만(PKCE), Facebook 은 `public_profile` 만 요청하고 `/me?fields=id` 로 고유 ID 만 받는다. 이메일·이름은 받지도 저장하지도 않는다.
+- `migrations/0002_auth.sql` — identities(provider, subject → user_id).
+- 주소: `/api/auth/{google|facebook}/start?return=/경로`, 돌아오는 주소 `/api/auth/{google|facebook}/callback`, 앱으로 돌아갈 때 `?sjLogin=ok|fail`.
+- 계정 삭제 `DELETE /api/account`, Facebook 데이터 삭제 요청 `POST /api/auth/facebook/deletion`.
+- 설정: vars `GOOGLE_CLIENT_ID`, `FACEBOOK_APP_ID` / 비밀값 `GOOGLE_CLIENT_SECRET`, `FACEBOOK_APP_SECRET`. 넷 다 있어야 그 공급자가 켜진다(`/api/health` 의 login 칸).
+- 앱: 콘솔에서 `SJ_sync.login('google')`. 화면 버튼은 다음 단계(10개 언어 문구와 같이).

@@ -20261,7 +20261,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 <script id="sj-sync-js">
 /* 2026-12-21 계정 동기화 1단계 (feat/backend-payment). 설계: Claude Doc "Cloudflare 백엔드·로그인·결제 설계 리뷰".
    - 꺼져 있으면 아무것도 하지 않는다(서버 요청 0). localStorage.sjSyncOn === '1' 인 기기만 동작.
-     지금은 미리보기·로컬에서 콘솔의 SJ_sync.devLogin() 으로만 켠다. 화면 버튼·로그인은 2단계.
+     켜는 법: SJ_sync.login('google'|'facebook') 로그인(2단계), 미리보기·로컬은 SJ_sync.devLogin() 도 됨. 화면 버튼은 다음 단계.
    - 로컬이 원본. 서버 오류·한도 초과·체험 끝(402)이어도 로컬 자료는 그대로이고, 못 보낸 변경은 다음에 다시 보낸다.
    - 동기화 대상: 메모·내 번역·스캔·단어장·암기·복습·시험·학습 기록·북마크·수정본(IndexedDB userLines).
      설정·API 키(aiGem)·이동 표시(sjMig_*)는 올리지 않는다. 키 규칙은 worker/sync-keys.js 와 같다(아래 복사본).
@@ -20548,8 +20548,27 @@ function joinStorage(rows) {
         return sync();
       });
     },
-    off: function () { rawRemove.call(LS, ON_KEY); clearTimeout(timer); return api('POST', '/api/auth/logout', {}); }
+    // 2단계: Google·Facebook 로그인. 돌아오면 아래 sjLogin=ok 처리에서 동기화를 켠다
+    login: function (provider) { location.href = '/api/auth/' + encodeURIComponent(provider) + '/start?return=' + encodeURIComponent(location.pathname + location.search); },
+    off: function () { rawRemove.call(LS, ON_KEY); clearTimeout(timer); return api('POST', '/api/auth/logout', {}); },
+    deleteAccount: function () { rawRemove.call(LS, ON_KEY); clearTimeout(timer); return api('DELETE', '/api/account', {}); }
   };
+  // 로그인에서 돌아옴(?sjLogin=ok|fail): 주소에서 표시를 지우고, 성공이면 이 계정으로 동기화를 켠다.
+  // 처음이면 이 기기 자료를 모두 올려 보고 서버 자료를 받는다(1단계 규칙). 다른 계정이었으면 기록을 새로 시작한다.
+  (function () {
+    var q; try { q = new URLSearchParams(location.search); } catch (e) { return; }
+    var res = q.get('sjLogin'); if (!res) return;
+    q.delete('sjLogin');
+    try { history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash); } catch (e) {}
+    if (res !== 'ok') { console.warn('[sync] 로그인하지 못했어요'); return; }
+    api('GET', '/api/me').then(function (me) {
+      if (me.__status !== 200) return;
+      var st = state();
+      if (st.userId !== me.userId || !on()) { saveState({ userId: me.userId, cursor: 0 }); shadow = {}; saveShadow(); stopped = ''; markAll(); }
+      rawSet.call(LS, ON_KEY, '1');
+      return sync();
+    });
+  })();
   if (on()) {
     setTimeout(sync, 1500);   // 수정본(IndexedDB)을 읽을 시간을 두고 시작
     document.addEventListener('visibilitychange', function () { if (document.hidden && Object.keys(dirty).length) sync(); else if (!document.hidden) sync(); });

@@ -1,7 +1,8 @@
 // Unstolen Worker — /api/* 만 처리하고 나머지는 정적 파일(env.ASSETS)로 넘긴다.
-// 1단계: D1 과 동기화 API. 로그인(2단계)·결제(3단계)는 아직 없다.
+// 1단계: D1 과 동기화 API. 2단계: Google·Facebook 로그인(worker/auth.js). 결제(3단계)는 아직 없다.
 // 미리보기·로컬에서만 시험용 로그인 POST /api/dev/login 을 연다(운영에서는 404).
 import { isValidRowKey, MAX_VALUE } from './sync-keys.js';
+import { start as authStart, callback as authCallback, parseSignedRequest, PROVIDERS } from './auth.js';
 
 const DAY = 86400000;
 const SESSION_DAYS = 30;
@@ -26,12 +27,21 @@ export default {
 
 async function route(request, env, url) {
   const p = url.pathname, m = request.method;
-  if (p === '/api/health' && m === 'GET') return json({ ok: true, env: env.APP_ENV || 'local', db: !!env.DB });
+  if (p === '/api/health' && m === 'GET') return json({ ok: true, env: env.APP_ENV || 'local', db: !!env.DB, login: Object.keys(PROVIDERS).filter(k => PROVIDERS[k].configured(env)) });
+  const a = p.match(/^\/api\/auth\/(google|facebook)\/(start|callback)$/);
+  if (a && m === 'GET') {
+    if (!env.DB) return json({ error: 'no-db' }, 503);
+    return a[2] === 'start' ? authStart(request, env, url, a[1]) : authCallback(request, env, url, a[1], loginDone);
+  }
+  // Facebook 이 서버에서 직접 보내는 요청이라 같은 사이트 확인을 하지 않는다(대신 앱 비밀값 서명을 확인)
+  if (p === '/api/auth/facebook/deletion' && m === 'POST') return facebookDeletion(request, env, url);
+  if (p === '/api/auth/facebook/deletion-status' && m === 'GET') return json({ status: 'deleted', code: url.searchParams.get('code') || '' });
   if (m !== 'GET' && m !== 'HEAD' && !sameOrigin(request, url)) return json({ error: 'origin' }, 403);
   if (p === '/api/dev/login' && m === 'POST') return devLogin(request, env, url);
   if (!env.DB) return json({ error: 'no-db' }, 503);
   if (p === '/api/me' && m === 'GET') return me(request, env);
   if (p === '/api/auth/logout' && m === 'POST') return logout(request, env);
+  if (p === '/api/account' && m === 'DELETE') return deleteAccount(request, env);
   if (p === '/api/sync' && m === 'GET') return pull(request, env, url);
   if (p === '/api/sync' && m === 'POST') return push(request, env);
   return json({ error: 'not-found' }, 404);
@@ -102,6 +112,39 @@ async function devLogin(request, env, url) {
   await env.DB.prepare('INSERT INTO users (id, created_at, trial_ends_at) VALUES (?, ?, ?)').bind(id, now, now + TRIAL_DAYS * DAY).run();
   const token = await createSession(env, id, now);
   return json({ userId: id }, 200, { 'set-cookie': sessionCookie(token, SESSION_DAYS * 86400) });
+}
+
+// ---------- 로그인 완료 · 계정 삭제 ----------
+// 공급자 ID 로 계정을 찾고, 없으면 새로 만든다(첫 계정: 체험 14일). 세션 쿠키를 돌려준다.
+export async function loginDone(env, provider, subject, now = Date.now()) {
+  let row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind(provider, subject).first();
+  let userId = row && row.user_id;
+  if (!userId) {
+    userId = crypto.randomUUID();
+    await env.DB.batch([
+      env.DB.prepare('INSERT INTO users (id, created_at, trial_ends_at) VALUES (?, ?, ?)').bind(userId, now, now + TRIAL_DAYS * DAY),
+      env.DB.prepare('INSERT INTO identities (provider, subject, user_id, created_at) VALUES (?, ?, ?, ?)').bind(provider, subject, userId, now)
+    ]);
+  }
+  return sessionCookie(await createSession(env, userId, now), SESSION_DAYS * 86400);
+}
+// 계정과 서버의 학습 자료·세션을 모두 지운다(ON DELETE CASCADE). 이 기기의 로컬 자료는 그대로.
+// 3단계: 구독이 있으면 결제사에서 먼저 해지한 뒤 지운다.
+async function deleteAccount(request, env) {
+  const u = await getUser(request, env);
+  if (!u) return json({ error: 'auth' }, 401);
+  await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(u.id).run();   // D1 은 외래 키를 기본으로 지킨다 → 연결된 행도 지워짐
+  return json({ ok: true }, 200, { 'set-cookie': sessionCookie('', 0) });
+}
+async function facebookDeletion(request, env, url) {
+  if (!env.FACEBOOK_APP_SECRET || !env.DB) return json({ error: 'not-configured' }, 503);
+  const form = await request.formData().catch(() => null);
+  const data = form && await parseSignedRequest(form.get('signed_request'), env.FACEBOOK_APP_SECRET);
+  if (!data || !data.user_id) return json({ error: 'bad-request' }, 400);
+  const row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind('facebook', String(data.user_id)).first();
+  if (row) await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(row.user_id).run();
+  const code = crypto.randomUUID();
+  return json({ url: `${url.origin}/api/auth/facebook/deletion-status?code=${code}`, confirmation_code: code });
 }
 
 async function me(request, env) {

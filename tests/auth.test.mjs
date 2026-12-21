@@ -1,0 +1,131 @@
+// 2단계 로그인: 시작 → 돌아옴 → 계정·세션, 위조·취소, 계정 삭제, Facebook 데이터 삭제 요청
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import worker, { loginDone } from '../worker/index.js';
+import { callback, safeReturn, b64url, hmacRaw } from '../worker/auth.js';
+import { makeD1 } from './d1-shim.mjs';
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const ORIGIN = 'https://feat-backend-payment-classicstudytool.hyuntaks.workers.dev';
+const env = () => ({ APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') },
+  GOOGLE_CLIENT_ID: 'gid.apps.googleusercontent.com', GOOGLE_CLIENT_SECRET: 'gsec', FACEBOOK_APP_ID: '123', FACEBOOK_APP_SECRET: 'fsec' });
+const jwt = payload => 'h.' + b64url(new TextEncoder().encode(JSON.stringify(payload))) + '.s';
+const cookieOf = (r, name) => r.headers.getSetCookie().map(c => c.split(';')[0]).find(c => c.startsWith(name + '='));
+
+async function begin(e, provider, ret = '/shell.html?x=1') {
+  const r = await worker.fetch(new Request(`${ORIGIN}/api/auth/${provider}/start?return=${encodeURIComponent(ret)}`), e);
+  assert.equal(r.status, 302);
+  const loc = new URL(r.headers.get('location'));
+  return { loc, flow: cookieOf(r, '__Host-oauth'), state: loc.searchParams.get('state') };
+}
+const googleFetch = sub => async (u, opt) => {
+  assert.equal(u, 'https://oauth2.googleapis.com/token');
+  assert.ok(String(opt.body).includes('code_verifier='), 'PKCE');
+  return Response.json({ id_token: jwt({ iss: 'https://accounts.google.com', aud: 'gid.apps.googleusercontent.com', sub, exp: Math.floor(Date.now() / 1000) + 600, email: 'x@y' }) });
+};
+
+test('Google 로그인: openid 만 요청하고 고유 ID 로 계정·세션을 만든다', async () => {
+  const e = env();
+  const { loc, flow, state } = await begin(e, 'google');
+  assert.equal(loc.host, 'accounts.google.com');
+  assert.equal(loc.searchParams.get('scope'), 'openid');
+  assert.equal(loc.searchParams.get('redirect_uri'), `${ORIGIN}/api/auth/google/callback`);
+  const req = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=${state}`, { headers: { cookie: flow } });
+  const r = await callback(req, e, new URL(req.url), 'google', loginDone, googleFetch('g-sub-1'));
+  assert.equal(r.status, 302);
+  assert.equal(r.headers.get('location'), '/shell.html?x=1&sjLogin=ok');
+  const sid = cookieOf(r, '__Host-sid');
+  assert.ok(sid && sid.length > 20);
+  const me = await worker.fetch(new Request(`${ORIGIN}/api/me`, { headers: { cookie: sid } }), e);
+  assert.equal(me.status, 200);
+  assert.equal((await me.json()).canPush, true, '첫 계정은 체험 14일');
+  // DB 에는 공급자 ID 만 있고 이메일은 없다
+  const rows = e.DB.raw.prepare('SELECT * FROM identities').all();
+  assert.deepEqual(rows.map(x => [x.provider, x.subject]), [['google', 'g-sub-1']]);
+  assert.ok(!JSON.stringify(e.DB.raw.prepare('SELECT * FROM users').all()).includes('x@y'));
+
+  // 같은 Google 계정으로 다시 들어오면 같은 사용자
+  const s2 = await begin(e, 'google');
+  const req2 = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=${s2.state}`, { headers: { cookie: s2.flow } });
+  await callback(req2, e, new URL(req2.url), 'google', loginDone, googleFetch('g-sub-1'));
+  assert.equal(e.DB.raw.prepare('SELECT COUNT(*) AS n FROM users').get().n, 1);
+});
+
+test('state 가 안 맞거나 취소하면 로그인 안 됨', async () => {
+  const e = env();
+  const { flow } = await begin(e, 'google');
+  const req = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=forged`, { headers: { cookie: flow } });
+  const r = await callback(req, e, new URL(req.url), 'google', loginDone, googleFetch('x'));
+  assert.ok(r.headers.get('location').endsWith('sjLogin=fail'));
+  assert.equal(cookieOf(r, '__Host-sid'), undefined);
+  const req2 = new Request(`${ORIGIN}/api/auth/google/callback?error=access_denied`, { headers: { cookie: flow } });
+  const r2 = await callback(req2, e, new URL(req2.url), 'google', loginDone, googleFetch('x'));
+  assert.ok(r2.headers.get('location').endsWith('sjLogin=fail'));
+});
+
+test('다른 앱용 Google 토큰(aud 다름)은 거절', async () => {
+  const e = env();
+  const { flow, state } = await begin(e, 'google');
+  const req = new Request(`${ORIGIN}/api/auth/google/callback?code=c&state=${state}`, { headers: { cookie: flow } });
+  const bad = async () => Response.json({ id_token: jwt({ iss: 'https://accounts.google.com', aud: 'other', sub: 's', exp: 9e9 }) });
+  const r = await callback(req, e, new URL(req.url), 'google', loginDone, bad);
+  assert.ok(r.headers.get('location').endsWith('sjLogin=fail'));
+});
+
+test('Facebook 로그인: public_profile 만, /me 는 id 만', async () => {
+  const e = env();
+  const { loc, flow, state } = await begin(e, 'facebook');
+  assert.equal(loc.searchParams.get('scope'), 'public_profile');
+  const seen = [];
+  const fb = async u => {
+    seen.push(u);
+    if (u.startsWith('https://graph.facebook.com/oauth/access_token')) return Response.json({ access_token: 'tok' });
+    const q = new URL(u).searchParams;
+    assert.equal(q.get('fields'), 'id');
+    assert.ok(q.get('appsecret_proof'));
+    return Response.json({ id: 'fb-42' });
+  };
+  const req = new Request(`${ORIGIN}/api/auth/facebook/callback?code=c&state=${state}`, { headers: { cookie: flow } });
+  const r = await callback(req, e, new URL(req.url), 'facebook', loginDone, fb);
+  assert.ok(r.headers.get('location').endsWith('sjLogin=ok'));
+  assert.equal(seen.length, 2);
+});
+
+test('돌아갈 주소는 같은 사이트 경로만', () => {
+  assert.equal(safeReturn('https://evil.example/'), '/shell.html');
+  assert.equal(safeReturn('//evil.example/'), '/shell.html');
+  assert.equal(safeReturn('/api/sync'), '/shell.html');
+  assert.equal(safeReturn('/iliad/1/'), '/iliad/1/');
+});
+
+test('설정이 없으면 시작하지 않는다', async () => {
+  const e = env(); delete e.FACEBOOK_APP_SECRET;
+  const r = await worker.fetch(new Request(`${ORIGIN}/api/auth/facebook/start`), e);
+  assert.equal(r.status, 503);
+});
+
+test('계정 삭제: 사용자·자료·세션이 모두 지워진다', async () => {
+  const e = env();
+  const sid = (await loginDone(e, 'google', 'del-me')).split(';')[0];
+  const h = { cookie: sid, origin: ORIGIN, 'content-type': 'application/json' };
+  await worker.fetch(new Request(`${ORIGIN}/api/sync`, { method: 'POST', headers: h, body: JSON.stringify({ items: [{ k: 'memo::a::0', v: 'x' }] }) }), e);
+  const r = await worker.fetch(new Request(`${ORIGIN}/api/account`, { method: 'DELETE', headers: h, body: '{}' }), e);
+  assert.equal(r.status, 200);
+  for (const t of ['users', 'identities', 'sessions', 'user_kv']) assert.equal(e.DB.raw.prepare(`SELECT COUNT(*) AS n FROM ${t}`).get().n, 0, t);
+});
+
+test('Facebook 데이터 삭제 요청: 서명이 맞을 때만 지운다', async () => {
+  const e = env();
+  await loginDone(e, 'facebook', 'fb-7');
+  const payload = b64url(new TextEncoder().encode(JSON.stringify({ algorithm: 'HMAC-SHA256', user_id: 'fb-7' })));
+  const good = b64url(await hmacRaw('fsec', payload)) + '.' + payload;
+  const post = sr => worker.fetch(new Request(`${ORIGIN}/api/auth/facebook/deletion`, { method: 'POST', body: new URLSearchParams({ signed_request: sr }) }), e);
+  assert.equal((await post('bad.' + payload)).status, 400);
+  assert.equal(e.DB.raw.prepare('SELECT COUNT(*) AS n FROM users').get().n, 1);
+  const r = await post(good);
+  const j = await r.json();
+  assert.ok(j.url.includes('/api/auth/facebook/deletion-status?code=') && j.confirmation_code);
+  assert.equal(e.DB.raw.prepare('SELECT COUNT(*) AS n FROM users').get().n, 0);
+});
