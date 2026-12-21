@@ -104,7 +104,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 
 ### 4단계 — Pro 유료 플랜 (일 방문자 1,000명 돌파 **후** 도입)
 - 가격은 BUSINESS.md 3단계 구독 표를 따른다(전체 서재 월 US$5.99 / 연 $55, 통화별 가격, Paddle). 2026-12-21 확정
-  1. PC·아이패드·폰 클라우드 동기화 (Cloudflare Workers + D1, 현재 localStorage 키들을 서버로 — feat/backend-payment 브랜치)
+  1. PC·아이패드·폰 클라우드 동기화 (Cloudflare Workers + D1, 현재 localStorage 키들을 서버로 — feat/backend-payment 브랜치) — **동기화·계정 규칙은 docs/sync-rules.md** (Pro는 누를 것 없이 자동, 오프라인은 이 기기 자료가 원본이고 올릴 것 목록만 지움, 닉네임 = 겹치지 않는 아이디, 개발자 계정 DEV_CODE)
   2. 출판용 대역 PDF/Word 조판 (③의 .docx 내보내기를 확장)
   3. 내 전자책(EPUB/PDF) 업로드 리더기
   4. 100% 광고 제거

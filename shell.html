@@ -20620,7 +20620,21 @@ function merged(localV, serverV, v) {
   function mark(key) { if (!on() || !isSyncedStorageKey(key)) return; dirty[key] = 1; dirtyAt[key] = Date.now(); saveDirty(); saveAt(); schedule(); }
   Storage.prototype.setItem = function (k, v) { var r = rawSet.call(this, k, v); if (this === LS) { try { mark(String(k)); } catch (e) {} } return r; };
   Storage.prototype.removeItem = function (k) { var r = rawRemove.call(this, k); if (this === LS) { try { mark(String(k)); } catch (e) {} } return r; };
-  function schedule() { clearTimeout(timer); timer = setTimeout(function () { sync(); }, PUSH_DELAY); }
+  // 자동 동기화 규칙(docs/sync-rules.md): 바뀐 뒤 8초 모아 올림. 계속 바뀌어도 첫 변경에서 60초 안에는 한 번. 화면이 한가할 때 시작(입력 중 끊김 없게)
+  var MAX_WAIT = 60000, firstAt = 0, retryT = 0, retryN = 0, lastRun = 0;
+  function idle(f) { if (typeof requestIdleCallback === 'function') requestIdleCallback(f, { timeout: 3000 }); else f(); }
+  function schedule() {
+    var now = Date.now(); if (!firstAt) firstAt = now;
+    clearTimeout(timer); timer = setTimeout(function () { timer = 0; idle(function () { sync(); }); }, Math.max(0, Math.min(PUSH_DELAY, firstAt + MAX_WAIT - now)));
+  }
+  function offline() { try { return typeof navigator !== 'undefined' && navigator.onLine === false; } catch (e) { return false; } }
+  // 실패(인터넷 끊김·서버 오류)면 30초 → 1분 → 2분 … 최대 10분 뒤 다시. 멈춤(요금제 끝·로그인 만료·새로 고침 필요)은 다시 시도하지 않는다
+  function retry(r) {
+    clearTimeout(retryT); retryT = 0;
+    var bad = r && r.error && (typeof r.error === 'string' || r.error >= 500 || r.error === 429);
+    if (!bad) { if (r && !r.offline) retryN = 0; return; }
+    retryT = setTimeout(function () { retryT = 0; if (on()) sync(); }, Math.min(600000, 30000 * Math.pow(2, retryN++)));
+  }
 
   function migFlags() { var a = []; for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && k.indexOf('sjMig_') === 0 && k.indexOf('sjMigUndo_') !== 0) a.push(k); } return a.sort(); }
   function ulString() { try { return typeof __ulStr === 'string' ? __ulStr : null; } catch (e) { return null; } }
@@ -20773,13 +20787,14 @@ function merged(localV, serverV, v) {
   function sync() {
     if (!on()) return Promise.resolve({ off: true });
     if (busy) return busy;
+    if (offline()) return Promise.resolve({ offline: true });   // 인터넷이 없으면 요청하지 않는다. 올릴 것 목록은 이 기기에 남고 'online' 때 올린다
     if ((!ulReady() || !scReady()) && waits++ < 20) return new Promise(function (res) { setTimeout(function () { res(sync()); }, 1000); });   // 수정본·암기 점수(IndexedDB)를 다 읽은 뒤에 시작
     // 암기 점수가 생긴 뒤 처음 한 번: 처음부터 다시 받는다(옛 버전 앱이 점수 행을 받기만 하고 버렸을 수 있어서). 받은 행은 합치므로 여러 번 받아도 같다
     if (LS.getItem('sjScoreResync') !== '1') { var st0 = state(); if (st0.cursor) { st0.cursor = 0; saveState(st0); } rawSet.call(LS, 'sjScoreResync', '1'); }
-    gotN = 0;
+    gotN = 0; firstAt = 0; lastRun = Date.now();
     busy = pull().then(function (j) { if (j && j.__status && j.__status !== 200) return { error: j.__status }; return push(); }).catch(function (e) { console.warn('[sync] 실패(다음에 다시 시도)', e); return { error: String(e) }; })
       .then(function (r) {
-        busy = null; r = r || {}; r.got = gotN;
+        busy = null; r = r || {}; r.got = gotN; retry(r);
         if (!r.error && !r.stopped) { try { rawSet.call(LS, 'sjLastSync', String(Date.now())); } catch (e) {} }   // 동기화 대상 키가 아니라 서버로 가지 않음
         if (keptN) { r.kept = keptN; if (window.SJ_notify) SJ_notify(SJ_f('두 기기에서 고친 메모·번역 {0}개가 있어서, 덮인 쪽을 남겨 뒀어요. 내 계정에서 볼 수 있어요.', keptN)); keptN = 0; }
         return r;
@@ -20835,8 +20850,8 @@ function merged(localV, serverV, v) {
     api('GET', '/api/me').then(function (me) {
       if (me.__status !== 200) return;
       var st = state();
-      // 처음 가입(체험이 방금 시작된 계정)이고 닉네임이 없으면, 동기화를 켠 뒤 닉네임을 한 번 묻는다(건너뛸 수 있음)
-      var fresh = !me.nickname && me.trialEndsAt && Date.now() - (me.trialEndsAt - 14 * 86400000) < 15 * 60000;
+      // 아이디(닉네임)를 아직 안 정했으면 동기화를 켠 뒤 정하게 한다(2026-12-22: 닉네임 = 겹치지 않는 아이디, 가입 때 한 번)
+      var fresh = !me.idSet;   // 아이디(닉네임)를 아직 안 정한 계정이면 가입 마무리 창을 연다
       var then = function (r) { if (fresh) setTimeout(function () { nickStep(); }, 300); return r; };
       if (on() && st.userId === me.userId) return sync().then(then);
       saveState({ userId: me.userId, cursor: 0 });
@@ -20863,7 +20878,7 @@ function merged(localV, serverV, v) {
     else if (stopped === 'upgrade') notify('앱을 새로 고친 뒤 다시 동기화해 주세요.');
     else if (r && !r.error) notify('동기화했어요.');
   }
-  var dlg = null, meCache = null, syncMsg = null;
+  var dlg = null, meCache = null;
   function day(ms) { try { return new Date(ms).toLocaleDateString(window.UI_LANG || 'ko', { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { return new Date(ms).toDateString(); } }
   function when(ms) {
     if (Date.now() - ms < 60000) return T('방금');
@@ -20948,24 +20963,26 @@ function merged(localV, serverV, v) {
     });
   }
   // 처음 가입한 뒤 한 번: 닉네임 정하기(추천 이름을 채워 두고, 건너뛰면 비워 둠). 나중에 내 계정에서 바꿀 수 있다
-  function nickStep() {
-    open();
-    var box = dlg.querySelector('.sj-acct-row'); box.innerHTML = '';
+  function nickStep() { open(); }   // 열면 아이디가 없는 계정은 idStep 이 나온다
+  // 가입 마무리: 닉네임 = 아이디. 처음 한 번만, 다른 사람과 겹칠 수 없다. 개발자 코드를 넣으면 서버가 개발자 계정으로 만든다(코드는 저장 안 함)
+  function idStep(box, me) {
     dlg.querySelector('h2').textContent = T('닉네임 정하기');
-    box.appendChild(el('p', '', '내 계정에 보일 이름이에요. 나중에 언제든 바꿀 수 있어요.'));
+    box.appendChild(el('p', '', '닉네임을 정해 주세요. 다른 사람과 겹칠 수 없고, 나중에 바꿀 수 없어요.'));
     var f = document.createElement('form'); f.className = 'sj-nick';
-    var i = document.createElement('input'); i.type = 'text'; i.maxLength = 80; i.value = T('독자') + ' ' + (1000 + Math.floor(Math.random() * 9000)); i.setAttribute('aria-label', T('닉네임')); i.autocomplete = 'nickname';
-    var b = el('button', 'sj-acct-btn primary', '저장'); b.type = 'submit';
+    var i = document.createElement('input'); i.type = 'text'; i.maxLength = 80; i.value = me.nickname || ''; i.setAttribute('aria-label', T('닉네임')); i.autocomplete = 'off'; i.spellcheck = false;
+    var b = el('button', 'sj-acct-btn primary', '정하기'); b.type = 'submit';
     f.appendChild(i); f.appendChild(b); box.appendChild(f);
+    var msg = el('p', 'sj-acct-sync err'); msg.setAttribute('role', 'status'); msg.hidden = true; box.appendChild(msg);
+    var ERR = { taken: '이미 쓰는 닉네임이에요.', short: '두 글자 이상 써 주세요.', reserved: '쓸 수 없는 닉네임이에요.' };
     f.onsubmit = function (e) {
-      e.preventDefault(); b.disabled = true;
+      e.preventDefault(); b.disabled = true; msg.hidden = true;
       api('POST', '/api/me/nickname', { nickname: i.value }).then(function (j) {
         b.disabled = false;
-        if (j.__status === 200) { meCache = null; notify('닉네임을 저장했어요.'); render(true); }
-        else notify('저장하지 못했어요. 잠시 뒤 다시 해 주세요.');
+        if (j.__status === 200) { meCache = null; i.value = ''; notify(j.dev ? '개발자 계정이 되었어요.' : '닉네임을 정했어요.'); render(true); return; }
+        if (j.error === 'already') { meCache = null; render(true); return; }
+        msg.textContent = T(ERR[j.error] || '저장하지 못했어요. 잠시 뒤 다시 해 주세요.'); msg.hidden = false; i.focus();
       });
     };
-    box.appendChild(btn('건너뛰기', function () { render(true); }));
     setTimeout(function () { i.focus(); i.select(); }, 50);
   }
   // 로그인 전 동의 창: 약관·개인정보처리방침 링크, 체험 시작 안내, 서버에 남는 것
@@ -21005,6 +21022,8 @@ function merged(localV, serverV, v) {
         var prov = (health && health.login) || [];
         if (prov.indexOf('google') >= 0) box.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
         if (prov.indexOf('facebook') >= 0) box.appendChild(btn('Facebook으로 로그인', function () { consent('facebook'); }, true));
+      } else if (!me.idSet) {
+        idStep(box, me);   // 아이디(닉네임)를 아직 안 정한 계정: 가입 마무리(기존 계정도 한 번)
       } else {
         var left = me.trialEndsAt ? Math.ceil((me.trialEndsAt - Date.now()) / 86400000) : 0;
         // 로그인 = 체험 시작(운영자 결정 2026-12-21). 체험이 끝나면 동기화만 멈추고 자료는 기기·서버에 그대로(서버는 읽기 전용)
@@ -21012,30 +21031,15 @@ function merged(localV, serverV, v) {
         // 내 계정 v4(운영자 2026-12-22 "중요도에 따라 나누고 구획을 기능에 따라"): ① 이름 ② 요금제 ③ 동기화 ④ 계정(로그아웃·삭제는 작게)
         function sec(label) { var d = el('section', 'sj-ac-sec'); if (label) d.appendChild(el('h3', 'sj-ac-lbl', label)); box.appendChild(d); return d; }
         function small(text, fn, cls) { var b = el('button', 'sj-ac-link' + (cls ? ' ' + cls : ''), text); b.type = 'button'; b.onclick = fn; return b; }
-        // ① 이름: 닉네임은 이름처럼 크게 보여 주고, 고칠 때만 작은 입력칸(20자까지, 서버에는 이것만 따로 남음)
+        // ① 이름(아이디): 가입 때 한 번 정하고 바꾸지 않는다(2026-12-22). 개발자 계정은 '개발자 계정'. 크게 보여 준다(v4)
         var who = sec(null); who.classList.add('sj-ac-who');
-        var nmRow = el('div', 'sj-ac-namerow'); who.appendChild(nmRow);
-        var nm = el('p', 'sj-ac-name' + (me.nickname ? '' : ' none')); nm.textContent = me.nickname || T('닉네임 없음'); nmRow.appendChild(nm);
-        var nk = document.createElement('form'); nk.className = 'sj-nick sj-ac-nick'; nk.hidden = true;
-        var ni = document.createElement('input'); ni.type = 'text'; ni.maxLength = 80; ni.value = me.nickname || ''; ni.placeholder = T('닉네임 (선택)'); ni.setAttribute('aria-label', T('닉네임')); ni.autocomplete = 'nickname';
-        var ns = el('button', 'sj-ac-pill', '저장'); ns.type = 'submit';
-        var nc = small('취소', function () { nk.hidden = true; nmRow.hidden = false; });
-        nk.appendChild(ni); nk.appendChild(ns); nk.appendChild(nc); who.appendChild(nk);
-        nmRow.appendChild(small('바꾸기', function () { nmRow.hidden = true; nk.hidden = false; ni.focus(); ni.select(); }));
-        nk.onsubmit = function (e) {
-          e.preventDefault(); ns.disabled = true;
-          api('POST', '/api/me/nickname', { nickname: ni.value }).then(function (j) {
-            ns.disabled = false;
-            if (j.__status === 200) { if (meCache && meCache.me) meCache.me.nickname = j.nickname; notify(j.nickname ? '닉네임을 저장했어요.' : '닉네임을 지웠어요.'); render(false); }
-            else notify('저장하지 못했어요. 잠시 뒤 다시 해 주세요.');
-          });
-        };
+        var nm = el('p', 'sj-ac-name'); nm.textContent = me.dev ? T('개발자 계정') : (me.nickname || ''); who.appendChild(nm);
         // ② 요금제
         var ps = sec('요금제');
         var pv = el('p', 'sj-ac-val'); pv.textContent = pro ? 'Pro' : left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료'); ps.appendChild(pv);
         if (pro && me.sub && me.sub.status === 'trialing' && me.sub.periodEnd && !me.sub.cancelAt) ps.appendChild(el('p', 'sj-ac-note', F('{0}에 첫 결제가 돼요.', day(me.sub.periodEnd))));
         if (pro && me.sub && me.sub.cancelAt) ps.appendChild(el('p', 'sj-ac-note', F('{0}에 구독이 끝나요.', day(me.sub.cancelAt))));
-        if (pro) ps.appendChild(small('구독 관리', manage, 'more'));
+        if (pro) { if (!me.dev) ps.appendChild(small('구독 관리', manage, 'more')); }   // 개발자 계정은 결제가 없다
         else if (billing) prices(ps, billing);
         // ③ 동기화
         var ss = sec('동기화');
@@ -21043,23 +21047,8 @@ function merged(localV, serverV, v) {
         else {
           var last = 0; try { last = +LS.getItem('sjLastSync') || 0; } catch (e) {}
           var srow = el('div', 'sj-ac-syncrow'); ss.appendChild(srow);
-          var st = el('p', 'sj-ac-val sm'); st.textContent = !on() ? T('동기화 꺼짐') : last ? F('마지막 동기화: {0}', when(last)) : T('동기화 켜짐'); srow.appendChild(st);
-          if (on()) {
-            var sb = el('button', 'sj-ac-pill', '지금 동기화'); sb.type = 'button';
-            sb.onclick = function () {
-              sb.disabled = true; sb.textContent = T('동기화 중…'); st.textContent = T('동기화 중…');
-              sync().then(function (r) {
-                syncMsg = r.error ? { err: 1, t: T('동기화하지 못했어요. 잠시 뒤 다시 해 주세요.') }
-                  : r.stopped ? null
-                  : { t: (r.pushed || r.got) ? F('동기화했어요. 올림 {0} · 받음 {1}', r.pushed || 0, r.got || 0) : T('동기화했어요. 바뀐 것이 없어요.') };
-                if (r.stopped) report(r);
-                render(true);
-              });
-            };
-            srow.appendChild(sb);
-            if (syncMsg) { var sm = el('p', 'sj-acct-sync sj-ac-note' + (syncMsg.err ? ' err' : '')); sm.textContent = syncMsg.t; sm.setAttribute('role', 'status'); ss.appendChild(sm); syncMsg = null; }
-          }
-          else { var sb2 = el('button', 'sj-ac-pill', '동기화 켜기'); sb2.type = 'button'; sb2.onclick = function () { turnOn(false); }; srow.appendChild(sb2); }
+          var st = el('p', 'sj-ac-val sm'); st.textContent = !on() ? T('동기화 꺼짐') : stopped === 'upgrade' ? T('앱을 새로 고친 뒤 다시 동기화해 주세요.') : offline() ? T('인터넷에 연결되면 자동으로 동기화해요.') : last ? F('마지막 동기화: {0}', when(last)) : T('동기화 켜짐'); srow.appendChild(st);
+          if (!on()) { var sb2 = el('button', 'sj-ac-pill', '동기화 켜기'); sb2.type = 'button'; sb2.onclick = function () { turnOn(false); }; srow.appendChild(sb2); }   // 로그인 때 이 기기 자료 합치기를 거절한 경우만. 켜져 있으면 누를 것 없음(자동)
         }
         // 두 기기에서 고쳐 덮인 메모·내 번역(동기화 규칙 2026-12-21): 있을 때만 보인다
         var oth = window.SJ_sync && SJ_sync.others ? SJ_sync.others() : [];
@@ -21120,10 +21109,21 @@ function merged(localV, serverV, v) {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addMenu); else addMenu();
   window.SJ_openAccount = open;
 
-  if (on()) {
-    setTimeout(sync, 1500);   // 수정본(IndexedDB)을 읽을 시간을 두고 시작
-    document.addEventListener('visibilitychange', function () { if (document.hidden && Object.keys(dirty).length) sync(); else if (!document.hidden) sync(); });
-  }
+  // 자동 동기화: Pro·체험 사용자는 누를 것이 없다(docs/sync-rules.md). 켜져 있을 때만 돈다 — 무료·로그인 안 한 사람은 요청 0
+  var PULL_GAP = 60000, PULL_EVERY = 300000;
+  function changedIdb() { return (ulVer() !== lastUlVer && ulString() != null) || (scVer() !== lastScVer && scString() != null); }
+  setTimeout(function () { if (on()) sync(); }, 1500);   // 수정본·점수(IndexedDB)를 읽을 시간을 두고 시작
+  document.addEventListener('visibilitychange', function () {
+    if (!on()) return;
+    if (document.hidden) { if (Object.keys(dirty).length || changedIdb()) sync(); }   // 떠날 때 남은 것을 올림
+    else if (Date.now() - lastRun > PULL_GAP) sync();   // 돌아오면 다른 기기 것을 받음(1분에 한 번까지)
+  });
+  if (typeof addEventListener === 'function') addEventListener('online', function () { if (on()) { retryN = 0; sync(); } });   // 인터넷이 돌아오면 바로
+  if (typeof setInterval === 'function') setInterval(function () {
+    if (!on() || document.hidden || busy || offline()) return;
+    if (changedIdb()) { if (!timer) schedule(); }   // 수정 행·암기 점수는 저장 감싸기가 없어 판 번호로 본다
+    else if (Date.now() - lastRun > PULL_EVERY) sync();   // 보고 있는 동안 5분마다 받기(바뀐 것이 없으면 빈 응답)
+  }, 15000);
 })();
 </script>
 <style id="sj-motion-css">
