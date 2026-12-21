@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   {
     "ref": "욥기 28:1",
-    "trans": "",
+    "trans": "\"참으로 은에게는 나오는 곳(모차)이 있고, 금에게는 그들이 정련하는 곳이 있다.",
     "words": [
       {
         "g": "כִּי"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:2",
-    "trans": "",
+    "trans": "철은 흙에서 취하여지고, 돌은 녹아 구리가 된다.",
     "words": [
       {
         "g": "בַּרְזֶל"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:3",
-    "trans": "",
+    "trans": "어둠에 끝을 두고, 모든 끝까지 그가 캐니, 어둠과 죽음의 그늘(찰마웨트)의 돌을 (캔다).",
     "words": [
       {
         "g": "קֵץ"
@@ -90,7 +90,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:4",
-    "trans": "",
+    "trans": "그가 거하는 자에게서 멀리 갱도(나할)를 뚫으니, 발에 잊혀진 자들이 사람(에노쉬)에게서 멀리 매달려 흔들린다.",
     "words": [
       {
         "g": "פָּרַץ"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:5",
-    "trans": "",
+    "trans": "땅, 그것에서 빵이 나오나, 그것의 아래는 불처럼 뒤집혔다.",
     "words": [
       {
         "g": "אֶרֶץ"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:6",
-    "trans": "",
+    "trans": "그것의 돌들은 청옥(사피르)의 곳이요, 금의 티끌이 그에게 있다.",
     "words": [
       {
         "g": "מְקוֹם־סַפִּיר"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:7",
-    "trans": "",
+    "trans": "맹금(아이트)도 그 길을 알지 못하고, 매(아야)의 눈도 그것을 보지 못하였다.",
     "words": [
       {
         "g": "נָתִיב"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:8",
-    "trans": "",
+    "trans": "교만한 짐승들(베네 샤하츠)이 그것을 밟지 않았고, 사자(샤할)가 그 위를 지나가지 않았다.",
     "words": [
       {
         "g": "לֹא־הִדְרִיכֻהוּ"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:9",
-    "trans": "",
+    "trans": "그가 굳은 돌(할라미쉬)에 그의 손을 대고, 산들을 뿌리째 뒤엎는다.",
     "words": [
       {
         "g": "בַּחַלָּמִישׁ"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:10",
-    "trans": "",
+    "trans": "바위들 속에 그가 수로들(예오림)을 쪼개고, 모든 귀한 것을 그의 눈이 본다.",
     "words": [
       {
         "g": "בַּצּוּרוֹת"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:11",
-    "trans": "",
+    "trans": "그가 강물들을 막아 새지 않게 하고, 숨겨진 것을 빛으로 내온다.",
     "words": [
       {
         "g": "מִבְּכִי"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:12",
-    "trans": "",
+    "trans": "그러나 지혜, 그것이 어디서 발견되겠느냐? 그리고 깨달음(비나)의 곳이 어디냐?",
     "words": [
       {
         "g": "וְהַחָכְמָה"
@@ -321,7 +321,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:13",
-    "trans": "",
+    "trans": "사람(에노쉬)이 그것의 값을 알지 못하고, 그것은 산 자들의 땅에서 발견되지 않는다.",
     "words": [
       {
         "g": "לֹא־יָדַע"
@@ -349,7 +349,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:14",
-    "trans": "",
+    "trans": "깊음(테홈)이 말하기를 '그것이 내 안에 없다' 하고, 바다가 말하기를 '그것이 나와 함께 있지 않다' 한다.",
     "words": [
       {
         "g": "תְּהוֹם"
@@ -380,7 +380,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:15",
-    "trans": "",
+    "trans": "순금(세고르)이 그것 대신 주어지지 못하고, 은이 그것의 값으로 달아지지 못한다.",
     "words": [
       {
         "g": "לֹא־יֻתַּן"
@@ -408,7 +408,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:16",
-    "trans": "",
+    "trans": "그것은 오빌의 금(케템)으로도, 귀한 마노(쇼함)와 청옥으로도 달아지지 못한다.",
     "words": [
       {
         "g": "לֹא־תְסֻלֶּה"
@@ -433,7 +433,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:17",
-    "trans": "",
+    "trans": "금과 유리가 그것과 견주어지지 못하고, 순금(파즈)의 그릇들이 그것과 바꾸어지지 못한다.",
     "words": [
       {
         "g": "לֹא־יַעַרְכֶנָּה"
@@ -455,7 +455,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:18",
-    "trans": "",
+    "trans": "산호와 수정(가비쉬)은 기억되지도 못하니, 지혜를 끌어냄(메셰크)이 진주들(페니님)보다 낫다.",
     "words": [
       {
         "g": "רָאמוֹת"
@@ -483,7 +483,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:19",
-    "trans": "",
+    "trans": "구스의 황옥(피테다)이 그것과 견주어지지 못하고, 순금(케템 타호르)으로도 그것이 달아지지 못한다.",
     "words": [
       {
         "g": "לֹא־יַעַרְכֶנָּה"
@@ -508,7 +508,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:20",
-    "trans": "",
+    "trans": "그러면 지혜, 그것이 어디서 오느냐? 그리고 깨달음의 곳이 어디냐?",
     "words": [
       {
         "g": "וְהַחָכְמָה"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:21",
-    "trans": "",
+    "trans": "그것이 모든 산 자의 눈에서 숨겨졌고, 하늘의 새에게서 감추어졌다.",
     "words": [
       {
         "g": "וְנֶעֶלְמָה"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:22",
-    "trans": "",
+    "trans": "멸망(아바돈)과 죽음(마웨트)이 말하기를 '우리가 우리의 귀로 그것의 소문을 들었다' 한다.",
     "words": [
       {
         "g": "אֲבַדּוֹן"
@@ -586,7 +586,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:23",
-    "trans": "",
+    "trans": "하나님(엘로힘)이 그것의 길을 깨달으시고, 그가 그것의 곳을 아신다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -611,7 +611,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:24",
-    "trans": "",
+    "trans": "그가 땅의 끝들까지 보시고, 온 하늘 아래를 살피시기 때문이다,",
     "words": [
       {
         "g": "כִּי־הוּא"
@@ -636,7 +636,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:25",
-    "trans": "",
+    "trans": "바람(루아흐)에 무게를 정하시고, 물을 되로 재셨을 때에,",
     "words": [
       {
         "g": "לַעֲשׂוֹת"
@@ -661,7 +661,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:26",
-    "trans": "",
+    "trans": "그가 비에 정한 법(호크)을 정하시고, 우렛소리의 번개에 길을 (정하셨을) 때에,",
     "words": [
       {
         "g": "בַּעֲשֹׂתוֹ"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:27",
-    "trans": "",
+    "trans": "그때에 그가 그것을 보시고 그것을 이야기하셨으며, 그것을 세우시고 또한 그것을 살피셨다.",
     "words": [
       {
         "g": "אָז"
@@ -708,7 +708,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob28'] = [
   },
   {
     "ref": "욥기 28:28",
-    "trans": "",
+    "trans": "그리고 그가 사람(아담)에게 말씀하셨다. '보라, 주(아도나이)를 경외하는 것, 그것이 지혜요, 악에서 떠나는 것이 깨달음이다.'\"",
     "words": [
       {
         "g": "וַיֹּאמֶר"

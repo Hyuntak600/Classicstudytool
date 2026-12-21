@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   {
     "ref": "욥기 27:1",
-    "trans": "",
+    "trans": "그리고 욥이 그의 비유(메샬로)를 다시 들어 말하였다",
     "words": [
       {
         "g": "וַיֹּסֶף"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:2",
-    "trans": "",
+    "trans": "\"나의 공의(미쉬파티)를 치우신 하나님(엘)이 살아 계심과, 나의 영혼(나프쉬)을 쓰라리게 하신 전능자(샤다이)를 (두고 맹세하니),",
     "words": [
       {
         "g": "חַי־אֵל"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:3",
-    "trans": "",
+    "trans": "나의 숨(니쉬마티)이 아직 내 안에 온전히 있고, 하나님(엘로아흐)의 숨(루아흐)이 내 코에 있는 동안,",
     "words": [
       {
         "g": "כִּי־כָל־עוֹד"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:4",
-    "trans": "",
+    "trans": "내 입술이 불의(아울라)를 말하지 않으며, 내 혀가 속임을 중얼거리지 않으리라.",
     "words": [
       {
         "g": "אִם־תְּדַבֵּרְנָה"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:5",
-    "trans": "",
+    "trans": "내가 너희를 의롭다 하는 것은 나에게 결코 그렇지 않으니(할릴라), 내가 숨을 거둘 때까지 나의 온전함(툼마티)을 내게서 치우지 않으리라.",
     "words": [
       {
         "g": "חָלִילָה"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:6",
-    "trans": "",
+    "trans": "나의 의(치드카티)를 내가 굳게 잡고 놓지 않으리니, 나의 마음이 나의 날들 중의 어느 날도 꾸짖지(예헤라프) 않으리라.",
     "words": [
       {
         "g": "בְּצִדְקָתִי"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:7",
-    "trans": "",
+    "trans": "나의 원수가 악인처럼 되고, 나를 대적하여 일어나는 자가 불의한 자처럼 되게 하라.",
     "words": [
       {
         "g": "יְהִי"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:8",
-    "trans": "",
+    "trans": "불경건한 자(하네프)가 이익을 얻을 때에, 하나님(엘로아흐)이 그의 영혼(나프쇼)을 빼내실 때에 그의 소망이 무엇이냐?",
     "words": [
       {
         "g": "כִּי"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:9",
-    "trans": "",
+    "trans": "고난이 그 위에 올 때에 하나님(엘)이 그의 부르짖음을 들으시겠느냐?",
     "words": [
       {
         "g": "הַצַעֲקָתוֹ"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:10",
-    "trans": "",
+    "trans": "그가 전능자(샤다이) 위에서 기뻐하겠으며(이트안낙), 모든 때에 하나님(엘로아흐)을 부르겠느냐?",
     "words": [
       {
         "g": "אִם־עַל־שַׁדַּי"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:11",
-    "trans": "",
+    "trans": "내가 하나님(엘)의 손에 대하여 너희를 가르치리니, 전능자(샤다이)와 함께 있는 것을 내가 숨기지 않으리라.",
     "words": [
       {
         "g": "אוֹרֶה"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:12",
-    "trans": "",
+    "trans": "보라, 너희 모두가 보았거늘, 어찌하여 이렇게 헛된 것으로 헛되이 행하느냐(헤벨 테흐발루)?",
     "words": [
       {
         "g": "הֵן־אַתֶּם"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:13",
-    "trans": "",
+    "trans": "이것이 하나님(엘)과 함께 있는 악한 사람(아담)의 몫이요, 포악한 자들이 전능자(샤다이)에게서 받을 상속이다.",
     "words": [
       {
         "g": "זֶה"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:14",
-    "trans": "",
+    "trans": "만일 그의 아들들이 많아져도 칼을 위함이요, 그의 후손들은 빵으로 배부르지 못하리라.",
     "words": [
       {
         "g": "אִם־יִרְבּוּ"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:15",
-    "trans": "",
+    "trans": "그의 살아남은 자들은 죽음(마웨트)으로 묻히고, 그의 과부들은 울지 못하리라.",
     "words": [
       {
         "g": "שרידו"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:16",
-    "trans": "",
+    "trans": "만일 그가 은을 티끌처럼 쌓고, 옷을 진흙처럼 준비하여도,",
     "words": [
       {
         "g": "אִם־יִצְבֹּר"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:17",
-    "trans": "",
+    "trans": "그가 준비하나 의인이 입고, 은은 죄 없는 자가 나누리라.",
     "words": [
       {
         "g": "יָכִין"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:18",
-    "trans": "",
+    "trans": "그가 그의 집을 좀처럼 짓고, 파수꾼이 만든 초막(수카)처럼 (짓는다).",
     "words": [
       {
         "g": "בָּנָה"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:19",
-    "trans": "",
+    "trans": "부자로 그가 눕지만 거두어지지 않으니, 그가 그의 눈을 여나 그가 없다.",
     "words": [
       {
         "g": "עָשִׁיר"
@@ -499,7 +499,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:20",
-    "trans": "",
+    "trans": "두려움들이 물처럼 그를 따라잡고, 밤에 폭풍(수파)이 그를 훔쳐 간다.",
     "words": [
       {
         "g": "תַּשִּׂיגֵהוּ"
@@ -524,7 +524,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:21",
-    "trans": "",
+    "trans": "동풍(카딤)이 그를 들어 올려 그가 가고, 그를 그의 곳에서 휩쓸어 간다.",
     "words": [
       {
         "g": "יִשָּׂאֵהוּ"
@@ -546,7 +546,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:22",
-    "trans": "",
+    "trans": "그리고 그것이 그 위에 던지고 아끼지 않으니, 그것의 손에서 그가 달아나고 달아난다(바로아흐 이브라흐).",
     "words": [
       {
         "g": "וְיַשְׁלֵךְ"
@@ -574,7 +574,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob27'] = [
   },
   {
     "ref": "욥기 27:23",
-    "trans": "",
+    "trans": "그것이 그를 향하여 그것의 손바닥들을 치고, 그의 곳에서 그를 향하여 휘파람을 분다.\"",
     "words": [
       {
         "g": "יִשְׂפֹּק"
