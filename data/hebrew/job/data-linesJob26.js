@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   {
     "ref": "욥기 26:1",
-    "trans": "",
+    "trans": "그리고 욥이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:2",
-    "trans": "",
+    "trans": "\"힘없는 자를 네가 얼마나 도왔으며, 힘(오즈) 없는 팔을 네가 얼마나 구원하였느냐!",
     "words": [
       {
         "g": "מֶה־עָזַרְתָּ"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:3",
-    "trans": "",
+    "trans": "지혜 없는 자에게 네가 얼마나 조언하였으며, 성공(투시야)을 많이 알게 하였느냐!",
     "words": [
       {
         "g": "מַה־יָּעַצְתָּ"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:4",
-    "trans": "",
+    "trans": "누구에게 네가 말들을 알렸으며, 누구의 숨(니쉬마)이 너에게서 나왔느냐?",
     "words": [
       {
         "g": "אֶת־מִי"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:5",
-    "trans": "",
+    "trans": "그늘들(레파임)이 물들과 그것들에 거하는 자들 아래에서 떤다.",
     "words": [
       {
         "g": "הָרְפָאִים"
@@ -113,7 +113,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:6",
-    "trans": "",
+    "trans": "스올이 그의 앞에 벌거벗었고, 멸망(아바돈)에 덮개가 없다.",
     "words": [
       {
         "g": "עָרוֹם"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:7",
-    "trans": "",
+    "trans": "그가 북쪽을 빈 곳(토후) 위에 펴시고, 땅을 아무것도 없는 것(벨리마) 위에 다신다.",
     "words": [
       {
         "g": "נֹטֶה"
@@ -163,7 +163,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:8",
-    "trans": "",
+    "trans": "물을 그의 짙은 구름 속에 싸시되, 구름이 그것들 아래에서 터지지 않는다.",
     "words": [
       {
         "g": "צֹרֵר־מַיִם"
@@ -185,7 +185,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:9",
-    "trans": "",
+    "trans": "그가 보름달(케세)의 얼굴을 가리시고, 그 위에 그의 구름을 펴신다.",
     "words": [
       {
         "g": "מְאַחֵז"
@@ -207,7 +207,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:10",
-    "trans": "",
+    "trans": "물의 얼굴 위에 둘레(호크)를 그으시니, 빛과 어둠의 끝까지이다.",
     "words": [
       {
         "g": "חֹק־חָג"
@@ -229,7 +229,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:11",
-    "trans": "",
+    "trans": "하늘의 기둥들이 떨고, 그의 꾸짖음에 놀란다.",
     "words": [
       {
         "g": "עַמּוּדֵי"
@@ -251,7 +251,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:12",
-    "trans": "",
+    "trans": "그의 힘으로 그가 바다를 휘저으시고(라가), 그의 통찰로 라합을 쳐부수셨다.",
     "words": [
       {
         "g": "בְּכֹחוֹ"
@@ -276,7 +276,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:13",
-    "trans": "",
+    "trans": "그의 숨(루아흐)으로 하늘이 맑아지고(쉬프라), 그의 손이 도망하는 뱀(나하쉬 바리아흐)을 꿰뚫었다.",
     "words": [
       {
         "g": "בְּרוּחוֹ"
@@ -304,7 +304,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob26'] = [
   },
   {
     "ref": "욥기 26:14",
-    "trans": "",
+    "trans": "보라, 이것들은 그의 길들의 가장자리들이니, 그에 대하여 우리가 듣는 것은 얼마나 작은 속삭임(셰메츠)이냐! 그러나 그의 능력들의 우레를 누가 깨닫겠느냐?\"",
     "words": [
       {
         "g": "הֶן־אֵלֶּה"

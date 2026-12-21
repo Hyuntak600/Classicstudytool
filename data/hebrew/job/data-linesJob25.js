@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob25'] = [
   {
     "ref": "욥기 25:1",
-    "trans": "",
+    "trans": "그리고 수아 사람 빌닷이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob25'] = [
   },
   {
     "ref": "욥기 25:2",
-    "trans": "",
+    "trans": "\"다스림과 두려움(함쉘 와파하드)이 그와 함께 있으니, 그는 그의 높은 곳들에서 평화(샬롬)를 이루신다.",
     "words": [
       {
         "g": "הַמְשֵׁל"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob25'] = [
   },
   {
     "ref": "욥기 25:3",
-    "trans": "",
+    "trans": "그의 군대들에게 수가 있겠느냐? 그리고 누구 위에 그의 빛이 일어나지 않겠느냐?",
     "words": [
       {
         "g": "הֲיֵשׁ"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob25'] = [
   },
   {
     "ref": "욥기 25:4",
-    "trans": "",
+    "trans": "그러니 사람(에노쉬)이 어떻게 하나님(엘)과 함께 의로우며, 여자에게서 난 자가 어떻게 깨끗하겠느냐?",
     "words": [
       {
         "g": "וּמַה־יִּצְדַּק"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob25'] = [
   },
   {
     "ref": "욥기 25:5",
-    "trans": "",
+    "trans": "보라, 달까지도 밝지 않고, 별들도 그의 눈에 깨끗하지 않다.",
     "words": [
       {
         "g": "הֵן"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob25'] = [
   },
   {
     "ref": "욥기 25:6",
-    "trans": "",
+    "trans": "하물며 구더기인 사람(에노쉬), 벌레(톨레아)인 사람의 아들(벤 아담)이랴.\"",
     "words": [
       {
         "g": "אַף"
