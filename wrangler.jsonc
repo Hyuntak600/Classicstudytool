@@ -20,7 +20,8 @@
     { "binding": "DB", "database_name": "unstolen-prod", "database_id": "11e1938c-f571-4576-8dae-f9c6928518e5", "migrations_dir": "migrations" }
   ],
   "previews": {
-    "vars": { "APP_ENV": "preview" },
+    "vars": { "APP_ENV": "preview", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com" },
+    // 비밀값(GOOGLE_CLIENT_SECRET, FACEBOOK_APP_SECRET)은 대시보드 Settings → Variables and secrets → Previews Base 에. 파일에 넣지 않는다.
     // 미리보기는 운영 설정을 물려받지 않으므로 D1 을 따로 묶는다. 모든 브랜치 미리보기가 이 DB 하나를 같이 쓴다.
     "d1_databases": [
       { "binding": "DB", "database_name": "unstolen-preview", "database_id": "8793e7cf-23bc-4be1-bee6-961730d3156e", "migrations_dir": "migrations" }
