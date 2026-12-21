@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   {
     "ref": "시편 20:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   },
   {
     "ref": "시편 20:2",
-    "trans": "",
+    "trans": "여호와께서 고난의 날에 너에게 대답하시고, 야곱의 하나님의 이름이 너를 높이 두시기를(예삭게브카).",
     "words": [
       {
         "g": "יַעַנְךָ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   },
   {
     "ref": "시편 20:3",
-    "trans": "",
+    "trans": "그가 성소에서 너의 도움을 보내시고, 시온에서 너를 붙드시기를.",
     "words": [
       {
         "g": "יִשְׁלַח־עֶזְרְךָ"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   },
   {
     "ref": "시편 20:4",
-    "trans": "",
+    "trans": "그가 너의 모든 소제물들(미느호테카)을 기억하시고, 너의 번제를 기름지게 여기시기를(예닷쉐네). 셀라",
     "words": [
       {
         "g": "יִזְכֹּר"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   },
   {
     "ref": "시편 20:5",
-    "trans": "",
+    "trans": "그가 너의 마음대로 너에게 주시고, 너의 모든 계획(아차테카)을 채우시기를.",
     "words": [
       {
         "g": "יִתֶּן־לְךָ"
@@ -110,7 +110,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   },
   {
     "ref": "시편 20:6",
-    "trans": "",
+    "trans": "우리가 너의 구원 안에서 환호하고, 우리의 하나님의 이름으로 깃발을 들리라(니드골). 여호와께서 너의 모든 구함을 채우시기를.",
     "words": [
       {
         "g": "נְרַנְּנָה"
@@ -138,7 +138,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   },
   {
     "ref": "시편 20:7",
-    "trans": "",
+    "trans": "이제 내가 아니, 여호와께서 그의 기름 부음 받은 자(메시호)를 구원하셨다. 그의 거룩한 하늘에서 그의 오른손의 구원의 힘들(게부로트)로 그에게 대답하시리라.",
     "words": [
       {
         "g": "עַתָּה"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   },
   {
     "ref": "시편 20:8",
-    "trans": "",
+    "trans": "이들은 병거로, 저들은 말로 (자랑하나), 우리는 여호와 우리 하나님의 이름을 기억하리라(나즈키르).",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   },
   {
     "ref": "시편 20:9",
-    "trans": "",
+    "trans": "그들은 굽어지고 넘어졌으나, 우리는 일어나 곧게 섰다(니트오다드).",
     "words": [
       {
         "g": "הֵמָּה"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms20'] = [
   },
   {
     "ref": "시편 20:10",
-    "trans": "",
+    "trans": "여호와여, 구원하소서. 왕이 우리가 부르는 날에 우리에게 대답하시기를.",
     "words": [
       {
         "g": "יְהוָה"
