@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   {
     "ref": "욥기 30:1",
-    "trans": "",
+    "trans": "\"그러나 이제 나보다 날이 적은 자들이 나를 비웃으니, 그들의 아버지들을 내가 나의 양 떼의 개들과 함께 두기를 거절하였던 자들이다.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -43,7 +43,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:2",
-    "trans": "",
+    "trans": "또한 그들의 손의 힘이 나에게 무엇이랴? 그들에게서 원기(켈라흐)가 사라졌다.",
     "words": [
       {
         "g": "גַּם־כֹּחַ"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:3",
-    "trans": "",
+    "trans": "궁핍과 굶주림으로 메마른(갈무드) 자들이 사막을 갉아먹으니, 어제의 황폐함과 황무지이다.",
     "words": [
       {
         "g": "בְּחֶסֶר"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:4",
-    "trans": "",
+    "trans": "그들이 덤불 곁에서 짠 나물(말루아흐)을 꺾고, 싸리나무(로템)의 뿌리가 그들의 빵이다.",
     "words": [
       {
         "g": "הַקֹּטְפִים"
@@ -127,7 +127,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:5",
-    "trans": "",
+    "trans": "그들이 무리에서 쫓겨나니, 도둑에게 하듯이 그들에게 소리친다.",
     "words": [
       {
         "g": "מִן־גֵּו"
@@ -149,7 +149,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:6",
-    "trans": "",
+    "trans": "골짜기의 비탈에 그들이 거하니, 흙과 바위들의 구멍들이다.",
     "words": [
       {
         "g": "בַּעֲרוּץ"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:7",
-    "trans": "",
+    "trans": "덤불 사이에서 그들이 울부짖고, 가시나무 아래 그들이 모여 붙는다.",
     "words": [
       {
         "g": "בֵּין־שִׂיחִים"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:8",
-    "trans": "",
+    "trans": "어리석은 자들의 아들들, 또한 이름 없는 자들의 아들들이 땅에서 매질 당하여 쫓겨났다.",
     "words": [
       {
         "g": "בְּנֵי־נָבָל"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:9",
-    "trans": "",
+    "trans": "그러나 이제 내가 그들의 노래(네기나탐)가 되었고, 내가 그들에게 말거리(밀라)가 되었다.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:10",
-    "trans": "",
+    "trans": "그들이 나를 싫어하여 나에게서 멀리하고, 내 얼굴에 침 뱉기를 아끼지 않는다.",
     "words": [
       {
         "g": "תִּעֲבוּנִי"
@@ -268,7 +268,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:11",
-    "trans": "",
+    "trans": "그가 나의 활줄(이트리)을 풀고 나를 괴롭히셨기 때문에, 그들도 내 앞에서 고삐를 풀어 놓았다.",
     "words": [
       {
         "g": "כִּי־יתרו"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:12",
-    "trans": "",
+    "trans": "오른쪽에서 어린 자들(피르하흐)이 일어나 내 발들을 밀어내고, 나를 향하여 그들의 멸망의 길들을 쌓아 올린다.",
     "words": [
       {
         "g": "עַל־יָמִין"
@@ -327,7 +327,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:13",
-    "trans": "",
+    "trans": "그들이 나의 길을 허물고, 나의 재앙을 돕되 그들을 도울 자가 없다.",
     "words": [
       {
         "g": "נָתְסוּ"
@@ -355,7 +355,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:14",
-    "trans": "",
+    "trans": "넓은 깨뜨린 틈으로 오듯이 그들이 오고, 황폐함 아래에서 굴러든다.",
     "words": [
       {
         "g": "כְּפֶרֶץ"
@@ -380,7 +380,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:15",
-    "trans": "",
+    "trans": "두려움들이 나를 향하여 뒤집혔으니, 그것이 바람처럼 나의 고귀함(네디바티)을 쫓고, 구름처럼 나의 구원이 지나갔다.",
     "words": [
       {
         "g": "הָהְפַּךְ"
@@ -414,7 +414,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:16",
-    "trans": "",
+    "trans": "그리고 이제 나의 영혼(나프쉬)이 내 위에 쏟아지니, 고난의 날들이 나를 잡는다.",
     "words": [
       {
         "g": "וְעַתָּה"
@@ -439,7 +439,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:17",
-    "trans": "",
+    "trans": "밤이 내 뼈들을 내 위에서 쑤시고, 나를 갉는 것들이 눕지 않는다.",
     "words": [
       {
         "g": "לַיְלָה"
@@ -467,7 +467,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:18",
-    "trans": "",
+    "trans": "큰 힘으로 나의 옷이 일그러지고, 나의 속옷의 깃처럼 그것이 나를 졸라맨다.",
     "words": [
       {
         "g": "בְּרָב־כֹּחַ"
@@ -492,7 +492,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:19",
-    "trans": "",
+    "trans": "그가 나를 진흙에 던지셨으니, 내가 티끌과 재처럼 되었다.",
     "words": [
       {
         "g": "הֹרָנִי"
@@ -514,7 +514,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:20",
-    "trans": "",
+    "trans": "내가 당신께 부르짖어도 당신께서 나에게 대답하지 않으시고, 내가 서 있어도 당신께서 나를 살피기만 하십니다.",
     "words": [
       {
         "g": "אֲשַׁוַּע"
@@ -542,7 +542,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:21",
-    "trans": "",
+    "trans": "당신께서 나에게 잔인한 자(아크자르)로 변하셨고, 당신의 손의 힘으로 나를 미워하십니다(티스테메니).",
     "words": [
       {
         "g": "תֵּהָפֵךְ"
@@ -567,7 +567,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:22",
-    "trans": "",
+    "trans": "당신께서 나를 바람 위에 들어 올려 타게 하시고, 나를 녹이시며 (나의) 성공(투시야)을 (없애십니다).",
     "words": [
       {
         "g": "תִּשָּׂאֵנִי"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:23",
-    "trans": "",
+    "trans": "내가 아오니, 당신께서 나를 죽음(마웨트)으로, 모든 산 자에게 정하여진 모임의 집(베트 모에드)으로 돌아가게 하시리이다.",
     "words": [
       {
         "g": "כִּי־יָדַעְתִּי"
@@ -614,7 +614,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:24",
-    "trans": "",
+    "trans": "그러나 무너진 더미에서 사람이 손을 내밀지 않겠으며, 그의 재앙 중에 그것들을 위하여 부르짖지 않겠느냐?",
     "words": [
       {
         "g": "אַךְ"
@@ -639,7 +639,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:25",
-    "trans": "",
+    "trans": "내가 힘든 날(케셰 욤)을 가진 자를 위하여 울지 않았느냐? 나의 영혼이 궁핍한 자를 위하여 슬퍼하지 않았느냐?",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -664,7 +664,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:26",
-    "trans": "",
+    "trans": "내가 좋은 것을 바랐으나 악이 왔고, 내가 빛을 기다렸으나 어둠이 왔다.",
     "words": [
       {
         "g": "כִּי"
@@ -698,7 +698,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:27",
-    "trans": "",
+    "trans": "나의 창자가 끓어 그치지 않으니, 고난의 날들이 나를 맞았다.",
     "words": [
       {
         "g": "מֵעַי"
@@ -720,7 +720,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:28",
-    "trans": "",
+    "trans": "내가 해 없이 검어져(코데르) 다니며, 회중 가운데 일어나 부르짖는다.",
     "words": [
       {
         "g": "קֹדֵר"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:29",
-    "trans": "",
+    "trans": "내가 승냥이들(탄님)의 형제가 되었고, 타조의 딸들(베노트 야아나)의 친구가 되었다.",
     "words": [
       {
         "g": "אָח"
@@ -773,7 +773,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:30",
-    "trans": "",
+    "trans": "나의 가죽이 내 위에서 검어지고, 나의 뼈가 열기로 탄다.",
     "words": [
       {
         "g": "עוֹרִי"
@@ -795,7 +795,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob30'] = [
   },
   {
     "ref": "욥기 30:31",
-    "trans": "",
+    "trans": "그리고 나의 수금은 애도가 되었고, 나의 피리는 우는 자들의 소리가 되었다.\"",
     "words": [
       {
         "g": "וַיְהִי"

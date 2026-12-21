@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   {
     "ref": "욥기 31:1",
-    "trans": "",
+    "trans": "\"내가 나의 눈과 언약을 맺었으니, 어찌 내가 처녀(베툴라)를 주목하겠느냐?",
     "words": [
       {
         "g": "בְּרִית"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:2",
-    "trans": "",
+    "trans": "그러면 위에서 하나님(엘로아흐)의 몫이 무엇이며, 높은 곳에서 전능자(샤다이)의 상속이 무엇이겠느냐?",
     "words": [
       {
         "g": "וּמֶה"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:3",
-    "trans": "",
+    "trans": "불의한 자에게 재앙(에드)이, 악(아웬)을 행하는 자들에게 낯선 일(네케르)이 있지 않으냐?",
     "words": [
       {
         "g": "הֲלֹא־אֵיד"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:4",
-    "trans": "",
+    "trans": "그가 나의 길들을 보시고, 나의 모든 걸음을 세지 않으시느냐?",
     "words": [
       {
         "g": "הֲלֹא־הוּא"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:5",
-    "trans": "",
+    "trans": "만일 내가 헛된 것(샤웨)과 함께 걸었고, 나의 발이 속임으로 서둘렀다면,",
     "words": [
       {
         "g": "אִם־הָלַכְתִּי"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:6",
-    "trans": "",
+    "trans": "그가 나를 의(체데크)의 저울에 다시게 하라, 그러면 하나님(엘로아흐)이 나의 온전함(툼마티)을 아시리라.",
     "words": [
       {
         "g": "יִשְׁקְלֵנִי"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:7",
-    "trans": "",
+    "trans": "만일 나의 걸음이 길에서 기울었고, 나의 마음이 나의 눈을 따라갔으며, 나의 손바닥에 흠(뭄)이 붙었다면,",
     "words": [
       {
         "g": "אִם"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:8",
-    "trans": "",
+    "trans": "내가 심고 다른 사람이 먹으며, 나의 소출이 뿌리째 뽑히게 하라.",
     "words": [
       {
         "g": "אֶזְרְעָה"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:9",
-    "trans": "",
+    "trans": "만일 내 마음이 여자에게 미혹되었고(니프타), 내가 나의 이웃의 문에서 숨어 기다렸다면,",
     "words": [
       {
         "g": "אִם־נִפְתָּה"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:10",
-    "trans": "",
+    "trans": "나의 아내가 다른 사람을 위하여 맷돌을 갈고(티트한), 다른 자들이 그녀 위에 엎드리게 하라.",
     "words": [
       {
         "g": "תִּטְחַן"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:11",
-    "trans": "",
+    "trans": "그것은 음란(짐마)이요, 그것은 재판관들의 죄악(아우온)이기 때문이다.",
     "words": [
       {
         "g": "כִּי־הוא"
@@ -281,7 +281,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:12",
-    "trans": "",
+    "trans": "그것은 멸망(아바돈)까지 삼키는 불이니, 나의 모든 소출을 뿌리째 뽑으리라.",
     "words": [
       {
         "g": "כִּי"
@@ -309,7 +309,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:13",
-    "trans": "",
+    "trans": "만일 나의 남종과 나의 여종이 나와 다툴 때에 내가 그들의 소송을 거절하였다면,",
     "words": [
       {
         "g": "אִם־אֶמְאַס"
@@ -334,7 +334,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:14",
-    "trans": "",
+    "trans": "하나님(엘)이 일어나실 때에 내가 무엇을 하겠으며, 그가 찾아오실(이프코드) 때에 내가 그에게 무엇을 대답하겠느냐?",
     "words": [
       {
         "g": "וּמָה"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:15",
-    "trans": "",
+    "trans": "태 속에서 나를 만드신 이가 그를 만들지 않으셨느냐? 한 분이 우리를 태 속에서 짓지 않으셨느냐?",
     "words": [
       {
         "g": "הֲלֹא־בַבֶּטֶן"
@@ -387,7 +387,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:16",
-    "trans": "",
+    "trans": "만일 내가 가난한 자들의 소원을 막았고, 과부의 눈을 꺼지게 하였다면,",
     "words": [
       {
         "g": "אִם־אֶמְנַע"
@@ -412,7 +412,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:17",
-    "trans": "",
+    "trans": "그리고 나의 빵 조각을 나 혼자 먹고, 고아가 그것에서 먹지 못하였다면,",
     "words": [
       {
         "g": "וְאֹכַל"
@@ -437,7 +437,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:18",
-    "trans": "",
+    "trans": "참으로 나의 젊을 때부터 그가 아버지에게처럼 나와 함께 자랐고, 내 어머니의 배에서부터 내가 그녀(과부)를 인도하였다.",
     "words": [
       {
         "g": "כִּי"
@@ -465,7 +465,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:19",
-    "trans": "",
+    "trans": "만일 내가 옷이 없어 망해 가는 자와, 덮을 것이 없는 궁핍한 자를 보았다면,",
     "words": [
       {
         "g": "אִם־אֶרְאֶה"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:20",
-    "trans": "",
+    "trans": "만일 그의 허리가 나를 축복하지 않았고, 나의 양털로 그가 따뜻해지지 않았다면,",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:21",
-    "trans": "",
+    "trans": "만일 내가 성문에서 나의 도움을 보고 고아 위에 나의 손을 휘둘렀다면,",
     "words": [
       {
         "g": "אִם־הֲנִיפוֹתִי"
@@ -543,7 +543,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:22",
-    "trans": "",
+    "trans": "나의 어깨가 그것의 어깨뼈(쉬크마)에서 떨어지고, 나의 팔이 그것의 마디(카네)에서 부러지게 하라.",
     "words": [
       {
         "g": "כְּתֵפִי"
@@ -568,7 +568,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:23",
-    "trans": "",
+    "trans": "하나님(엘)에게서 오는 재앙(에드)이 나에게 두려움이었고, 그의 높으심 때문에 내가 할 수 없었기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -599,7 +599,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:24",
-    "trans": "",
+    "trans": "만일 내가 금을 나의 의지(키슬리)로 삼았고, 순금(케템)에게 '나의 믿는 것'이라 말하였다면,",
     "words": [
       {
         "g": "אִם־שַׂמְתִּי"
@@ -624,7 +624,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:25",
-    "trans": "",
+    "trans": "만일 내 재산이 많음과, 내 손이 많이 얻은 것으로 내가 기뻐하였다면,",
     "words": [
       {
         "g": "אִם־אֶשְׂמַח"
@@ -649,7 +649,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:26",
-    "trans": "",
+    "trans": "만일 내가 빛(해)이 비칠 때와, 귀한 달이 걸어가는 것을 보고,",
     "words": [
       {
         "g": "אִם־אֶרְאֶה"
@@ -677,7 +677,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:27",
-    "trans": "",
+    "trans": "나의 마음이 몰래 미혹되어, 나의 손이 내 입에 입맞추었다면,",
     "words": [
       {
         "g": "וַיִּפְתְּ"
@@ -702,7 +702,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:28",
-    "trans": "",
+    "trans": "이것도 재판관의 죄악이니, 위에 계신 하나님(엘)을 내가 부인하였을 것이기 때문이다.",
     "words": [
       {
         "g": "גַּם־הוּא"
@@ -727,7 +727,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:29",
-    "trans": "",
+    "trans": "만일 내가 나를 미워하는 자의 재앙에 기뻐하였고, 악이 그를 만났을 때에 내가 일어났다면(흥겨워하였다면),",
     "words": [
       {
         "g": "אִם־אֶשְׂמַח"
@@ -752,7 +752,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:30",
-    "trans": "",
+    "trans": "나는 나의 입천장이 저주로 그의 영혼(나프쇼)을 구하여 죄짓게 하지 않았다.",
     "words": [
       {
         "g": "וְלֹא־נָתַתִּי"
@@ -777,7 +777,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:31",
-    "trans": "",
+    "trans": "만일 내 장막의 사람들이 '누가 그의 고기로 배부르지 않은 자를 주겠느냐?' 말하지 않았다면,",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -808,7 +808,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:32",
-    "trans": "",
+    "trans": "나그네(게르)가 거리에서 밤을 지내지 않았고, 나는 나의 문들을 길에 열어 주었다.",
     "words": [
       {
         "g": "בַּחוּץ"
@@ -833,7 +833,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:33",
-    "trans": "",
+    "trans": "만일 내가 사람(아담)처럼 나의 허물들을 덮고, 나의 품에 나의 죄악을 숨겼다면,",
     "words": [
       {
         "g": "אִם־כִּסִּיתִי"
@@ -858,7 +858,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:34",
-    "trans": "",
+    "trans": "큰 무리를 내가 두려워하고 가족들의 멸시가 나를 놀라게 하여, 내가 잠잠하고 문 밖으로 나가지 않았다면,",
     "words": [
       {
         "g": "כִּי"
@@ -892,7 +892,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:35",
-    "trans": "",
+    "trans": "오, 나에게 들을 자가 있다면! 보라, 나의 서명(타위)이 (여기 있으니), 전능자(샤다이)가 나에게 대답하시기를! 그리고 나의 소송자(이쉬 리비)가 쓴 문서(세페르)가!",
     "words": [
       {
         "g": "מִי"
@@ -932,7 +932,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:36",
-    "trans": "",
+    "trans": "참으로 내가 그것을 나의 어깨 위에 메고, 그것을 관처럼 나에게 매리라.",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -957,7 +957,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:37",
-    "trans": "",
+    "trans": "나의 걸음들의 수를 내가 그에게 알리리니, 지휘관(나기드)처럼 내가 그에게 가까이 가리라.",
     "words": [
       {
         "g": "מִסְפַּר"
@@ -979,7 +979,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:38",
-    "trans": "",
+    "trans": "만일 나를 향하여 나의 땅이 부르짖고, 그것의 이랑들이 함께 울었다면,",
     "words": [
       {
         "g": "אִם־עָלַי"
@@ -1004,7 +1004,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:39",
-    "trans": "",
+    "trans": "만일 내가 그것의 힘(코하)을 은 없이 먹고, 그것의 주인들의 영혼을 숨지게 하였다면,",
     "words": [
       {
         "g": "אִם־כֹּחָהּ"
@@ -1029,7 +1029,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob31'] = [
   },
   {
     "ref": "욥기 31:40",
-    "trans": "",
+    "trans": "밀 대신 가시덤불이, 보리 대신 악취 나는 풀(보샤)이 나게 하라.\" 욥의 말들이 끝났다(탐무)",
     "words": [
       {
         "g": "תַּחַת"
