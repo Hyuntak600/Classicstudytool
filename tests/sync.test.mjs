@@ -224,3 +224,15 @@ test('겹칠 때 규칙: 외움은 합치고, 복습 칸은 최근 복습, 공�
   assert.deepEqual(resolveRow(['vocabData', 'Il', '1', 'r::0'].join(SEP), '{"i":0}', '{"i":1}', 5, 9), { use: 'server' });
   assert.deepEqual(resolveRow('memo::r::0', null, 'x', 9, 5), { use: 'local' }, '이 기기에서 나중에 지움');
 });
+
+test('읽던 위치: 행으로 나눠 올리고, 겹치면 더 읽은 쪽', async () => {
+  const { splitStorage, joinStorage, resolveRow, SEP } = await import('../worker/sync-keys.js');
+  const rp = { 'view-iliad24': { idx: 141, max: 200, t: 5 }, 'view-mark1': { idx: 3, max: 3, t: 9 } };
+  const { rows } = splitStorage({ readPos: JSON.stringify(rp) });
+  assert.equal(rows.length, 2);
+  assert.deepEqual(JSON.parse(joinStorage(rows).readPos), rp);
+  const r = resolveRow(['readPos', 'view-iliad24'].join(SEP), '{"idx":141,"max":200,"t":5}', '{"idx":300,"max":300,"t":2}', 9, 1);
+  assert.equal(JSON.parse(r.v).idx, 300, '다른 기기가 더 읽었으면 그쪽 위치');
+  const r2 = resolveRow(['readPos', 'view-iliad24'].join(SEP), '{"idx":150,"max":150,"t":5}', '{"idx":120,"max":400,"t":8}', 0, 0);
+  assert.equal(r2.use, 'merged'); assert.deepEqual(JSON.parse(r2.v), { idx: 150, max: 400, t: 8 });
+});
