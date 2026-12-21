@@ -8445,7 +8445,7 @@ function openQuizSessionDetail(workKey, book, session, sessionNum, workLabel, ch
     ' ' + new Date(session.date).toLocaleTimeString(window.UI_LANG || 'ko', { hour: '2-digit', minute: '2-digit' });
   document.getElementById('vocabQuizDetailSubtitle').textContent = wrongOnly
     ? dateStr + ' · ' + SJ_f('이 차시에서 틀렸던 단어 {0}개', results.length)
-    : dateStr + ' · ' + SJ_t(directionLabel(session.direction, workKey)) + ' · ' + SJ_f('{0} / {1}개 정답', session.correct, session.total);
+    : [dateStr, SJ_t(directionLabel(session.direction, workKey)), SJ_f('{0} / {1}개 정답', session.correct, session.total)].filter(Boolean).join(' · ');   // 유형이 섞인 시험은 유형 이름이 비어 '· ·' 로 보이던 것
 
   const container = document.getElementById('vocabQuizDetailList');
   container.innerHTML = '';
@@ -15012,7 +15012,7 @@ document.addEventListener('keydown', e => {
         onPick: r => { const chg = sel.selectedIndex !== r.ref.index; sel.selectedIndex = r.ref.index; if (chg) { sel.dispatchEvent(new Event('input', { bubbles: true })); sel.dispatchEvent(new Event('change', { bubbles: true })); } },
         onClose: refocus => { wrap.classList.remove('open'); if (refocus) sel.focus({ preventScroll: true }); } });
     }
-    hit.addEventListener('click', () => { sel.focus({ preventScroll: true }); openIt(); });
+    hit.addEventListener('click', e => { e.preventDefault(); sel.focus({ preventScroll: true }); openIt(); });   // label 안의 select(인용 창)에서 label 이 select 를 다시 눌러 기본 메뉴도 같이 뜨던 것을 막는다(2026-12-22)
     sel.addEventListener('keydown', e => { if (active && active.owner === sel) return; if (!sel.disabled && (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowDown' || e.key === 'ArrowUp') && !e.altKey && !e.ctrlKey && !e.metaKey) { e.preventDefault(); openIt(); } });
   }
   document.querySelectorAll('select').forEach(enhance);
@@ -15856,11 +15856,10 @@ function buildCite(rows) {
   if (st === 'sbl' && m.bible) AB = AB.replace(/\./g, '');
   var trRows = trMode() === 'none' ? [] : rows.filter(function (x) { return x.tr; }), who = '';
   if (trRows.length) {
-    var nm = ($('#sjName').value || '').trim(), mine = trRows.some(function (x) { return x.src === 'mine'; }), app = trRows.some(function (x) { return x.src === 'app'; });
-    who = [mine ? trPhrase(l, nm) : '', app ? trPhrase(l, 'Unstolen (AI)') : ''].filter(Boolean).join(' / ');
+    who = trPhrase(l, ($('#sjName').value || '').trim());   // 번역을 함께 인용하면 번역자는 언제나 밝힌다(이름을 비우면 '필자 역' 류)
   }
-  var q = QM[l] || QM.en, body = trRows.length ? trRows.map(function (x) { return x.tr; }).join(' / ') : rows.map(function (x) { return x.text; }).join(' / ');
-  var quote = esc(q[0] + body + q[1]), w = who ? esc(who) : '', edName = ED.replace(/\s*\(.*\)\s*$/, '');
+  var q = QM[l] || QM.en, orig = rows.map(function (x) { return x.text; }).join(' / '), tq = l === 'de' ? ['‚', '‘'] : ['‘', '’'];
+  var quote = esc(q[0] + orig + q[1]) + (trRows.length ? ' ' + esc(tq[0] + trRows.map(function (x) { return x.tr; }).join(' / ') + tq[1]) : ''), w = who ? esc(who) : '', edName = ED.replace(/\s*\(.*\)\s*$/, '');
   var Tb = m.bible ? esc(T) : I(T), inText;
   switch (st) {
     case 'classics': inText = quote + ' (' + (AB ? esc(AB) : I(T)) + ' ' + esc(L) + (w ? '; ' + w : '') + ')'; break;
@@ -15870,8 +15869,9 @@ function buildCite(rows) {
     case 'gbt': inText = quote + '（' + (A ? esc(A) : '') + (m.bible ? esc(T) : '《' + esc(T) + '》') + esc(L) + (w ? '，' + w : '') + '）'; break;
     case 'iso': inText = quote + ' (' + (A ? esc(A) + ', ' : '') + Tb + ' ' + esc(L) + (w ? ', ' + w : '') + ')'; break;
     default: {   // 각주식: Chicago·한국 학술
-      var note = st === 'ko' ? (A ? esc(A) + ', ' : '') + (m.bible ? esc(T) : '『' + esc(T) + '』') + ' ' + esc(L) + (w ? ', ' + w : '') + '.'
-                             : (A ? esc(A) + ', ' : '') + Tb + ' ' + esc(L) + (w ? ', ' + w : '') + '.';
+      var dot = /\.$/.test(who) ? '' : '.';   // 'trans. 이름.' 처럼 이미 점으로 끝나면 또 찍지 않는다
+      var note = st === 'ko' ? (A ? esc(A) + ', ' : '') + (m.bible ? esc(T) : '『' + esc(T) + '』') + ' ' + esc(L) + (w ? ', ' + w : '') + dot
+                             : (A ? esc(A) + ', ' : '') + Tb + ' ' + esc(L) + (w ? ', ' + w : '') + dot;
       inText = quote + '<sup>1</sup><br><br><sup>1</sup> ' + note;
     }
   }
@@ -15906,13 +15906,13 @@ function ensureDlg() {
   var d = document.createElement('div'); d.id = 'sjExpOv'; d.className = 'sj-ov';
   d.innerHTML = '<div class="sj-card" role="dialog" aria-modal="true" aria-label="인용"><button class="sj-x" type="button" aria-label="닫기">×</button><h3>인용</h3><p class="sj-st" id="sjNone">구절은 작품의 권 화면에서 열면 내보낼 수 있어요.</p><div id="sjPass"><p class="sj-cite" id="sjCite" data-noi18n></p>' +
     '<div class="sj-row"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label><button type="button" class="sj-btn sj-mini" id="sjAll">권 전체</button></div>' +
-    '<div class="sj-row"><label>인용할 글 <select id="sjTr"><option value="none">원문</option><option value="mine">내 번역</option>' + ((window.UI_LANG || 'ko') === 'ko' ? '<option value="mine-app">내 번역 (없으면 앱 번역)</option><option value="app">앱 번역</option>' : '') + '</select></label></div>' +
+    '<div class="sj-row"><label>인용할 글 <select id="sjTr"><option value="none">원문</option><option value="mine">원문과 내 번역</option></select></label></div>' +
     '<div class="sj-row"><label>양식 <select id="sjStyle">' + CITE_STYLES.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + '</option>'; }).join('') + '</select></label></div>' +
     '<div class="sj-row" id="sjNameRow"><label>번역자 <input id="sjName" type="text" autocomplete="name" placeholder="비우면 ‘필자 역’"></label></div>' +
     '<div class="sj-out"><div class="sj-out-h"><b>본문 인용</b><button type="button" class="sj-btn sj-mini" data-copy="in">복사</button></div><div class="sj-out-v" id="sjInText" data-noi18n></div></div>' +
     '<div class="sj-out"><div class="sj-out-h"><b>참고문헌</b><button type="button" class="sj-btn sj-mini" data-copy="bib">복사</button></div><div class="sj-out-v" id="sjBib" data-noi18n></div></div>' +
     '<div class="sj-row sj-btns"><button type="button" class="sj-btn" id="sjMd">.md</button><button type="button" class="sj-btn" id="sjDocx">.docx (대역 표)</button></div><p class="sj-st" id="sjSt" aria-live="polite"></p></div>' +
-    '<h4 class="sj-h4">단어장 (Anki)</h4><div class="sj-row"><label>범위 <select id="sjScope"></select></label></div><div class="sj-row sj-btns"><button type="button" class="sj-btn" data-k="tsv">.tsv</button><button type="button" class="sj-btn" data-k="csv">.csv</button></div><p class="sj-st" id="sjAnkiSt" aria-live="polite"></p></div>';
+    '</div>';
   document.body.appendChild(d);
   d.addEventListener('click', function (e) { if (e.target === d || e.target.className === 'sj-x') d.classList.remove('show'); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.classList.remove('show'); });
@@ -15928,7 +15928,6 @@ function ensureDlg() {
   $('#sjAll').onclick = function () { $('#sjFrom').value = 0; $('#sjTo').value = S.lines.length - 1; refresh(); };
   d.querySelectorAll('[data-copy]').forEach(function (b) { b.onclick = function () { doCopy(b.getAttribute('data-copy')); }; });
   $('#sjMd').onclick = doMd; $('#sjDocx').onclick = doDocx;
-  d.querySelectorAll('[data-k]').forEach(function (b) { b.onclick = function () { var st = function (t) { $('#sjAnkiSt').textContent = t; }; ankiDownload(ankiScopes(), b.getAttribute('data-k'), st).catch(function (er) { st(TT('내보내지 못했어요') + ': ' + er.message); }); }; });
 }
 function trMode() { return $('#sjTr').value; }
 function getRows() {
@@ -15936,9 +15935,9 @@ function getRows() {
   for (var i = Math.min(a, b); i <= Math.max(a, b); i++) {
     var ln = S.lines[i], mine = '';
     try { mine = localStorage.getItem('mytrans::' + S.containerId + '::' + ln.ref) || ''; } catch (e) {}
-    mine = nfc(mine).trim(); var app = nfc(ln.trans || '').trim();
+    mine = nfc(mine).trim();
     var tr = '', src = '';
-    if (m === 'mine') { tr = mine; src = 'mine'; } else if (m === 'mine-app') { tr = mine || app; src = mine ? 'mine' : 'app'; } else if (m === 'app') { tr = app; src = 'app'; }
+    if (m === 'mine') { tr = mine; src = 'mine'; }
     out.push({ n: lineNo(ln.ref), text: lineText(ln, S.workKey), tr: tr, src: tr ? src : '' });
   }
   return out;
@@ -15952,7 +15951,8 @@ function status(t) { $('#sjSt').textContent = t; }
 var LAST = null;
 function refresh() {
   var r = getRows(), st = $('#sjStyle').value;
-  $('#sjCite').textContent = citeOf(r) + ' · ' + SJ_f('{0}행', r.length);
+  var wm = workMeta(S.workKey), wt = titleIn(wm, uiL());   // 맨 위 줄은 화면 언어의 작품 이름(Hom. Il. 같은 약어는 아래 인용문에서만)
+  $('#sjCite').textContent = (wt ? wt + ' ' + locOf(r) : citeOf(r)) + ' · ' + SJ_f('{0}행', r.length);
   $('#sjNameRow').hidden = trMode() === 'none';
   status('');
   needDict(styleLang(st)).then(function () { if (!S) return; LAST = buildCite(getRows()); $('#sjInText').innerHTML = LAST.inText; $('#sjBib').innerHTML = LAST.bib; });
@@ -15979,7 +15979,7 @@ function doDocx() {
   try { DOCFOOT = LAST ? htmlText(LAST.bib) : ''; download(fname(c, 'docx'), 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', docxBlob(S, r, c, trMode() !== 'none')); status(TT('.docx 파일을 내려받았어요.')); }
   catch (e) { status(TT('docx 생성에 실패했어요') + ': ' + e.message); }
 }
-window.SJ_openExport = function () {   // 지금 보는 권의 구절 + 단어장 Anki를 한 창에서
+window.SJ_openExport = function () {   // 지금 보는 권의 구절 인용·내보내기(Anki 는 단어장 화면에서)
   ensureDlg();
   var ch = STUDY_CHAPTERS.find(function (c) { var v = document.getElementById(c.viewId); return v && v.classList.contains('active'); });
   var lines = ch && window[ch.dataVar];
@@ -15991,11 +15991,11 @@ window.SJ_openExport = function () {   // 지금 보는 권의 구절 + 단어�
     var opts = lines.map(function (l, n) { var no = lineNo(l.ref); return '<option value="' + n + '">' + esc(/^\d+$/.test(no) ? rowLabel(S.workKey, no, S.book) : no) + '</option>'; }).join('');
     $('#sjFrom').innerHTML = opts; $('#sjTo').innerHTML = opts; $('#sjFrom').value = idx; $('#sjTo').value = idx;
     $('#sjStyle').value = lsGet('sjCiteStyle', '') || defStyle(); if (!$('#sjStyle').value) $('#sjStyle').value = defStyle();
-    $('#sjTr').value = lsGet('sjCiteTr', 'none'); if (!$('#sjTr').value) $('#sjTr').value = 'none';
+    var tr0 = lsGet('sjCiteTr', 'none'); if (tr0 === 'mine-app' || tr0 === 'app') tr0 = 'mine';   // 예전 선택지(앱 번역)는 '원문과 내 번역'으로
+    $('#sjTr').value = tr0; if (!$('#sjTr').value) $('#sjTr').value = 'none';
     refresh();
   }
-  $('#sjScope').innerHTML = (S ? '<option value="ch">이 권</option>' : '') + '<option value="all">전체 단어장</option>';
-  $('#sjAnkiSt').textContent = ''; $('#sjExpOv').classList.add('show');
+  $('#sjExpOv').classList.add('show');
 };
 function ankiScopes() {
   var d = loadVocabData(), sc = [], one = $('#sjScope').value === 'ch';
@@ -20723,8 +20723,10 @@ function joinStorage(rows) {
       var fresh = !me.idSet;   // 아이디(닉네임)를 아직 안 정한 계정이면 가입 마무리 창을 연다
       var then = function (r) { if (fresh) setTimeout(function () { nickStep(); }, 300); return r; };
       if (on() && st.userId === me.userId) return sync().then(then);
+      // 묻는 것은 '이 기기가 다른 계정으로 동기화한 적이 있을 때'뿐이다(남의 자료가 이 계정에 섞이는 것을 막으려고). 같은 계정으로 다시 로그인하거나 처음 로그인이면 묻지 않고 합친다(운영자 2026-12-22)
+      var other = !!(st.userId && st.userId !== me.userId);
       saveState({ userId: me.userId, cursor: 0 });
-      return turnOn(true).then(then);
+      return turnOn(true, other).then(then);
     });
   })();
   // ---------- 내 계정 (2026-12-21) ----------
@@ -20735,9 +20737,9 @@ function joinStorage(rows) {
   function notify(x) { if (window.SJ_notify) SJ_notify(T(x)); else console.info(x); }
   function localCount() { var n = 0; for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && isSyncedStorageKey(k) && k !== USER_LINES_KEY) n++; } var u = ulString(); if (u && u !== '{}') n++; return n; }
   // 동기화 켜기: 이 기기에 자료가 있으면 합칠지 먼저 묻는다(처음 합치기). 아니라고 하면 로그인만 된 채로 둔다.
-  function turnOn(fromLogin) {
+  function turnOn(fromLogin, ask) {
     var n = localCount();
-    if (n && !confirm(F('이 기기의 학습 자료 {0}개를 계정에 합칠까요? 합치면 다른 기기에서도 이어서 볼 수 있어요.', n))) { render(); return Promise.resolve({ declined: true }); }
+    if (n && ask && !confirm(F('이 기기의 학습 자료 {0}개를 계정에 합칠까요? 합치면 다른 기기에서도 이어서 볼 수 있어요.', n))) { render(); return Promise.resolve({ declined: true }); }
     shadow = {}; saveShadow(); stopped = ''; markAll();
     rawSet.call(LS, ON_KEY, '1');
     return sync().then(function (r) { render(); if (!fromLogin || n) report(r); return r; });
@@ -20900,8 +20902,8 @@ function joinStorage(rows) {
         // 이름(아이디): 가입 때 한 번 정하고 바꾸지 않는다(2026-12-22). 개발자 계정은 '개발자 계정'
         var nm = el('p', 'sj-acct-st'); nm.textContent = me.dev ? T('개발자 계정') : (me.nickname || ''); box.appendChild(nm);
         var plan = el('p', 'sj-acct-st'); plan.textContent = T('요금제') + ': ' + (pro ? 'Pro' : left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')); box.appendChild(plan);
-        if (pro && me.sub && me.sub.status === 'trialing' && me.sub.periodEnd && !me.sub.cancelAt) box.appendChild(el('p', 'sj-acct-st', F('{0}에 첫 결제가 돼요.', day(me.sub.periodEnd))));
-        if (pro && me.sub && me.sub.cancelAt) box.appendChild(el('p', 'sj-acct-st', F('{0}에 구독이 끝나요.', day(me.sub.cancelAt))));
+        if (pro && !me.dev && me.sub && me.sub.status === 'trialing' && me.sub.periodEnd && !me.sub.cancelAt) box.appendChild(el('p', 'sj-acct-st', F('{0}에 첫 결제가 돼요.', day(me.sub.periodEnd))));
+        if (pro && !me.dev && me.sub && me.sub.cancelAt) box.appendChild(el('p', 'sj-acct-st', F('{0}에 구독이 끝나요.', day(me.sub.cancelAt))));
         if (!me.canPush) box.appendChild(el('p', '', '서버 자료는 지금 읽기만 할 수 있어요.'));
         else {
           var last = 0; try { last = +LS.getItem('sjLastSync') || 0; } catch (e) {}
@@ -20923,9 +20925,7 @@ function joinStorage(rows) {
         }); del.className += ' danger'; box.appendChild(del);
       }
       box.appendChild(btn('닫기', function () { dlg.close(); }));
-      var pl = document.createElement('p'); pl.className = 'sj-acct-links';
-      POLICY.forEach(function (x, i) { if (i) pl.appendChild(document.createTextNode(' · ')); pl.appendChild(link(i)); });
-      box.appendChild(pl);
+      // 이용약관·개인정보·환불·가격 링크는 페이지 맨 아래 푸터에 있고 결제 직전 동의 칸에도 있어서 이 창에서는 뺐다(운영자 2026-12-22)
     }
     if (!fetchMe && meCache !== null) { draw(meCache.me, meCache.health); return; }
     box.appendChild(el('p', '', '확인 중…'));
@@ -22392,6 +22392,26 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   #vocabFlashModalOverlay .fc-kbd{margin:20px 24px 0!important}
   #vocabFlashModalOverlay .fc-res{padding:14px 18px 16px}
 }
+/* 카드 창 v3(운영자 2026-12-22): 창을 키우면 글자·입력칸·자판도 같이 커지고 가운데로 모인다. 자판 그림은 창에 잘리지 않는다 */
+#vocabFlashModalOverlay .vocab-flash-modal-card{overflow:visible!important}
+#vocabFlashModalOverlay .fc-kbd .sj-tl-tip{left:auto;right:0}
+@media (min-width:761px) and (hover:hover) and (pointer:fine){
+  #vocabFlashModalOverlay .vocab-flash-modal-card.sj-fl-sized{max-width:none!important;display:flex;flex-direction:column;container-type:size;min-height:360px!important}   /* 위쪽 max-width:440px!important 가 크기 조절을 막아 세로 여백만 늘던 것을 푼다 */
+  #vocabFlashModalOverlay .sj-fl-sized>.fc{flex:1 1 auto;min-height:0}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-main{margin-top:auto!important;font-size:clamp(38px,min(8cqw,13cqh),112px)!important}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-main.m{font-size:clamp(22px,min(4.4cqw,7cqh),56px)!important}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-src{font-size:clamp(15px,min(2.6cqw,4cqh),30px)!important}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-ref{font-size:clamp(11.5px,min(1.8cqw,2.8cqh),18px)!important}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-top{font-size:clamp(12px,1.7cqw,17px)}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-dir{font-size:clamp(12px,1.7cqw,17px)}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-kbd{max-width:min(60cqw,640px)!important}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-in{font-size:clamp(17px,min(3.2cqw,5cqh),42px)!important;min-height:clamp(38px,min(6cqw,9cqh),84px)!important}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-go{font-size:clamp(14px,min(2.2cqw,3.4cqh),22px)!important;min-height:clamp(36px,min(5cqw,7cqh),60px)}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-lnk{font-size:clamp(14px,min(2.2cqw,3.4cqh),22px)}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-a{font-size:clamp(21px,min(3.6cqw,6cqh),48px)!important}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-x{font-size:clamp(14px,min(2cqw,3.2cqh),22px)!important}
+  #vocabFlashModalOverlay .sj-fl-sized .fc-nav{margin-top:auto!important}
+}
 </style>
 <style id="sj-nav-narrow-css">
 /* 360px 이하 머리말: 프랑스어 등에서 "Rechercher"가 ⋯ 와 겹쳤다(넘침은 없고 글자만 겹침). 상표·메뉴 글자를 조금 줄이고 메뉴 글자가 칸 밖으로 나가지 않게 */
@@ -23183,6 +23203,58 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
       return SJ_f('{0}일 뒤 복습', Math.max(1, srsDaysUntilDue(st, t) || 1));
     };
   }
+})();
+</script>
+<style id="sj-cite-css">
+/* 인용 창(운영자 2026-12-22 "비율이 안 예쁨, 디자인 통일감"): 앱의 다른 창처럼 먹색 글자·얇은 괘선·작은 글씨. 칸은 위에 이름, 아래에 전체 폭 */
+#sjExpOv .sj-card{width:min(480px,100%);max-height:calc(100vh - 32px);overflow:auto;padding:26px 26px 22px;border-radius:6px}
+#sjExpOv .sj-card h3{margin:0 0 14px;font:500 20px/1.2 var(--serif);color:var(--text-main)}
+#sjExpOv .sj-x{top:12px;right:14px;font-size:22px;line-height:1;color:var(--text-sub)}
+#sjExpOv .sj-cite{margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--border-soft,var(--border));font:500 14px var(--sans);color:var(--text-main)}
+#sjExpOv .sj-row{display:flex;gap:12px;align-items:flex-end;margin:0 0 14px}
+#sjExpOv .sj-row label{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:stretch;gap:5px;font:12px var(--sans);color:var(--text-sub)}
+#sjExpOv .sj-row label .mac-dd{display:block;width:100%}
+#sjExpOv .sj-row label select,#sjExpOv .sj-row label input{width:100%;box-sizing:border-box;min-height:36px;padding:6px 10px;border:1px solid var(--border);border-radius:4px;background:var(--card-bg);color:var(--text-main);font:14px var(--sans)}
+#sjExpOv .sj-row label input:focus{outline:0;border-color:var(--text-main)}
+#sjExpOv .sj-mini{flex:none;min-height:36px;padding:0 12px;border:1px solid var(--border);border-radius:4px;background:none;color:var(--text-main);font:13px var(--sans);cursor:pointer}
+#sjExpOv .sj-mini:hover{border-color:var(--text-main)}
+#sjExpOv .sj-out{margin:0 0 12px;border:1px solid var(--border-soft,var(--border));border-radius:4px}
+#sjExpOv .sj-out-h{display:flex;align-items:center;justify-content:space-between;padding:6px 6px 6px 12px;border-bottom:1px solid var(--border-soft,var(--border));font:500 12px var(--sans);color:var(--text-sub)}
+#sjExpOv .sj-out-h b{font-weight:500}
+#sjExpOv .sj-out-h .sj-mini{min-height:28px;padding:0 10px;font-size:12px}
+#sjExpOv .sj-out-v{max-height:9.5em;overflow:auto;padding:10px 12px;font:14px/1.65 var(--serif);color:var(--text-main);user-select:text;overflow-wrap:anywhere}
+#sjExpOv .sj-btns{margin:4px 0 0}
+#sjExpOv .sj-btns button{flex:1;min-height:40px;padding:0 12px;border:0;border-radius:3px;background:var(--text-main);color:var(--card-bg);font:600 14px var(--sans);cursor:pointer}
+#sjExpOv .sj-btns button:hover{opacity:.88}
+#sjExpOv .sj-st{min-height:1.2em;margin:8px 0 0;font:12px var(--sans);color:var(--text-sub)}
+@media (max-width:480px){#sjExpOv .sj-card{padding:22px 18px 18px}#sjExpOv .sj-row{flex-wrap:wrap}}
+</style>
+<style id="sj-qdetail-css">
+/* 시험 결과 상세(운영자 2026-12-22 "디자인 통일감"): 파란 밑줄·알약 배지를 빼고 단어장 다른 화면처럼 먹색 글자·얇은 괘선 */
+#view-vocab-quiz-detail h1{margin:14px 0 8px;font:500 28px/1.25 var(--serif);color:var(--text-main)}
+#view-vocab-quiz-detail h1::after{height:1px;width:100%;margin-top:14px;background:var(--border-soft,var(--border));border-radius:0}
+#view-vocab-quiz-detail .subtitle{margin:0 0 6px;font:13px var(--sans);color:var(--text-sub)}
+#view-vocab-quiz-detail .quiz-detail-list{margin-top:4px}
+#view-vocab-quiz-detail .quiz-detail-item{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr) auto;align-items:start;gap:6px 22px;padding:16px 0;border-top:1px solid var(--border-soft,var(--border))}
+#view-vocab-quiz-detail .quiz-detail-item:first-child{border-top:0}
+#view-vocab-quiz-detail .quiz-detail-g{font-size:20px;line-height:1.3}
+#view-vocab-quiz-detail .quiz-detail-ref{font:11.5px var(--sans);font-weight:400;color:var(--text-faint)}
+#view-vocab-quiz-detail .quiz-detail-gloss{font:15px/1.55 var(--serif)}
+#view-vocab-quiz-detail .quiz-detail-parse{font:12px/1.5 var(--sans)}
+#view-vocab-quiz-detail .quiz-detail-badge{padding:2px 0;border:0;border-radius:0;background:none;font:500 12px var(--sans);white-space:nowrap}
+#view-vocab-quiz-detail .quiz-detail-badge.correct{color:#3f6e52}
+#view-vocab-quiz-detail .quiz-detail-badge.wrong{color:#9b4335}
+:root[data-theme="dark"] #view-vocab-quiz-detail .quiz-detail-badge.correct{color:#8fc0a0}
+:root[data-theme="dark"] #view-vocab-quiz-detail .quiz-detail-badge.wrong{color:#e3938a}
+@media (max-width:560px){#view-vocab-quiz-detail .quiz-detail-item{grid-template-columns:minmax(0,1fr) auto}#view-vocab-quiz-detail .quiz-detail-gloss{grid-column:1/-1;grid-row:2}}
+</style>
+<script id="sj-nodrag-js">
+(function () {
+  /* 단어를 빠르게 두 번 누르면 브라우저가 낱말 선택(끈 것처럼 파랗게)을 한다. 두 번째·세 번째 누름의 기본 동작만 막는다.
+     첫 누름에서 끌면(실제 드래그) 그대로 선택된다. 단어 칸에서만 — 메모·내 번역 입력칸은 건드리지 않음 (운영자 2026-12-22) */
+  document.addEventListener('mousedown', function (e) {
+    if (e.detail > 1 && e.button === 0 && e.target && e.target.closest && e.target.closest('.greek-word')) e.preventDefault();
+  }, true);
 })();
 </script>
 </body>
