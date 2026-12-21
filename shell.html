@@ -8428,6 +8428,11 @@ function renderQuizSessionList(workKey, book, workLabel, chapterLabel) {
       clearTimeout(armTimer);
       deleteQuizSession(workKey, book, s.id);
       renderQuizSessionList(workKey, book, workLabel, chapterLabel);
+      if (window.SJ_notify) SJ_notify('시험 기록을 지웠어요.', { action: '되돌리기', ms: 8000, onAction: () => {   // 지운 한 줄만 제자리에 다시 넣는다(그 사이 다른 기록은 그대로)
+        const d = loadQuizSessions(); d[workKey] = d[workKey] || {}; const l = d[workKey][book] = d[workKey][book] || [];
+        if (!l.some(x => x.id === s.id)) { l.push(s); l.sort((a, b) => (a.date || 0) - (b.date || 0)); }
+        saveQuizSessionsObj(d); renderQuizSessionList(workKey, book, workLabel, chapterLabel);
+      } });
     });
     row.addEventListener('click', () => openQuizSessionDetail(workKey, book, s, i + 1, workLabel, chapterLabel));
     container.appendChild(row);
@@ -24014,6 +24019,56 @@ dialog#sjAcct .sj-acct-btn.danger{padding:0 2px;margin-top:8px}
 #view-vocab-quiz-detail .quiz-detail-item{gap:8px 24px;padding:16px 0}
 #view-vocab-quiz-detail .wrongnote-btn{min-height:48px;padding:0 24px}
 </style>
+<style id="sj-motion2-css">
+/* ===== 움직임 2차(운영자 2026-12-22): 8 버튼 눌림 · 5 카드 넘김 방향 · 1 숫자 세기(JS). 동작 줄이기면 전부 끔 =====
+   눌림은 :where 라 낮은 우선순위 — 이미 자기 눌림 효과가 있는 단추는 그대로 */
+:where(button,[role="button"]){transition:transform .12s ease-out}
+:where(button,[role="button"]):not(:disabled):active{transform:scale(.97)}
+@keyframes fcInR{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@keyframes fcInL{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+#vocabFlashModalOverlay .fc.dir-n>:is(.fc-main,.fc-src,.fc-ref){animation:fcInR .24s cubic-bezier(.22,.61,.36,1) both!important}
+#vocabFlashModalOverlay .fc.dir-p>:is(.fc-main,.fc-src,.fc-ref){animation:fcInL .24s cubic-bezier(.22,.61,.36,1) both!important}
+.vh-stat b{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){:where(button,[role="button"]):not(:disabled):active{transform:none}#vocabFlashModalOverlay .fc.dir-n>*,#vocabFlashModalOverlay .fc.dir-p>*{animation:none!important}}
+</style>
+<script id="sj-motion2-js">
+(function () {
+  var reduce = function () { return window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches; };
+  /* 1. 숫자 세기: 먹색 판의 큰 수가 0에서 올라간다(0.7초, 끝이 느리게). 줄이기 설정이면 그대로 */
+  function countUp(el) {
+    var t = el.firstChild; if (!t || t.nodeType !== 3) return;
+    var n = parseInt(t.nodeValue, 10); if (!/^\d+$/.test(t.nodeValue.trim()) || !(n > 0) || el._cuv === n) return;
+    el._cuv = n; if (reduce()) return;
+    var t0 = performance.now(), D = 700;
+    (function step(now) {
+      var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3);
+      t.nodeValue = String(Math.round(n * e));
+      if (k < 1) requestAnimationFrame(step); else t.nodeValue = String(n);
+    })(t0);
+    t.nodeValue = '0';
+  }
+  function sweep(root) { (root.querySelectorAll ? root.querySelectorAll('.vh-stat b') : []).forEach(countUp); }
+  ['view-vocab-work', 'view-vocab'].forEach(function (id) {
+    var v = document.getElementById(id); if (!v) return;
+    new MutationObserver(function (ms) { ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { if (n.matches && n.matches('.vh-stat')) countUp(n.querySelector('b') || n); sweep(n); } }); }); }).observe(v, { childList: true, subtree: true });
+  });
+  /* 5. 넘김 방향: 다음·건너뛰기는 오른쪽에서, 이전은 왼쪽에서 들어온다 */
+  var dir = 1;
+  document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('#fcPrev,#fcFwd,#fcNext,#fcSkip'); if (b) dir = b.id === 'fcPrev' ? -1 : 1; }, true);
+  function watch() {
+    var prog = document.getElementById('fcProg'), body = document.getElementById('fcBody'); if (!prog || !body) return false;
+    if (prog._dir) return true; prog._dir = 1;
+    var last = prog.textContent.split('/')[0];
+    new MutationObserver(function () {
+      var n = prog.textContent.split('/')[0]; if (n === last) return; last = n;
+      body.classList.remove('dir-n', 'dir-p'); void body.offsetWidth; body.classList.add(dir < 0 ? 'dir-p' : 'dir-n'); dir = 1;
+    }).observe(prog, { childList: true, characterData: true, subtree: true });
+    return true;
+  }
+  var ov = document.getElementById('vocabFlashModalOverlay');
+  if (ov && !watch()) { var mo = new MutationObserver(function () { if (watch()) mo.disconnect(); }); mo.observe(ov, { childList: true, subtree: true }); }
+})();
+</script>
 <script id="sj-nodrag-js">
 (function () {
   /* 단어를 빠르게 두 번 누르면 브라우저가 낱말 선택(끈 것처럼 파랗게)을 한다. 두 번째·세 번째 누름의 기본 동작만 막는다.
