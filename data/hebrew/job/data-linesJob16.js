@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   {
     "ref": "욥기 16:1",
-    "trans": "",
+    "trans": "그리고 욥이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:2",
-    "trans": "",
+    "trans": "\"내가 이런 것들을 많이 들었으니, 너희 모두는 고난의 위로자들(메나하메 아말)이로구나.",
     "words": [
       {
         "g": "שָׁמַעְתִּי"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:3",
-    "trans": "",
+    "trans": "바람(루아흐)의 말들에 끝이 있겠느냐? 무엇이 너를 자극하기에 네가 대답하느냐?",
     "words": [
       {
         "g": "הֲקֵץ"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:4",
-    "trans": "",
+    "trans": "나도 너희처럼 말할 수 있으리니, 만일 너희의 영혼이 내 영혼의 자리에 있다면, 내가 너희를 향하여 말들로 묶고(아흐비라), 너희를 향하여 내 머리를 흔들리라.",
     "words": [
       {
         "g": "גַּם"
@@ -121,7 +121,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:5",
-    "trans": "",
+    "trans": "내가 나의 입으로 너희를 강하게 하리니, 내 입술의 위로(니드)가 (너희 고통을) 덜리라.",
     "words": [
       {
         "g": "אֲאַמִּצְכֶם"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:6",
-    "trans": "",
+    "trans": "만일 내가 말하여도 나의 고통이 덜어지지 않고, 내가 그쳐도 무엇이 나에게서 떠나겠느냐?",
     "words": [
       {
         "g": "אִם־אֲדַבְּרָה"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:7",
-    "trans": "",
+    "trans": "그러나 이제 그가 나를 지치게 하셨으니, 당신께서 나의 온 무리를 황폐하게 하셨습니다.",
     "words": [
       {
         "g": "אַךְ־עַתָּה"
@@ -187,7 +187,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:8",
-    "trans": "",
+    "trans": "그리고 당신께서 나를 움켜잡으시니(티크메테니) 그것이 증인이 되었고, 나의 여윔(카하쉬)이 내 안에서 일어나 내 얼굴 앞에서 대답합니다.",
     "words": [
       {
         "g": "וַתִּקְמְטֵנִי"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:9",
-    "trans": "",
+    "trans": "그의 코(진노)가 찢고 나를 미워하며(와이스테메니), 그의 이로 나를 향하여 갈고, 나의 대적이 그의 눈을 나에게 날카롭게 합니다.",
     "words": [
       {
         "g": "אַפּוֹ"
@@ -255,7 +255,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:10",
-    "trans": "",
+    "trans": "그들이 나를 향하여 그들의 입을 크게 벌리고, 수치로 나의 뺨을 치며, 함께 나를 향하여 모여듭니다.",
     "words": [
       {
         "g": "פָּעֲרוּ"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:11",
-    "trans": "",
+    "trans": "하나님(엘)이 나를 악한 자(아윌)에게 넘기시고, 악인들의 손에 나를 던지십니다.",
     "words": [
       {
         "g": "יַסְגִּירֵנִי"
@@ -317,7 +317,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:12",
-    "trans": "",
+    "trans": "내가 평안하였는데 그가 나를 흔드시고, 내 목덜미를 잡아 나를 부수시고, 나를 그의 과녁(마타라)으로 세우셨습니다.",
     "words": [
       {
         "g": "שָׁלֵו"
@@ -351,7 +351,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:13",
-    "trans": "",
+    "trans": "그의 활 쏘는 자들이 나를 둘러싸고, 그가 내 콩팥(킬리요타이)을 쪼개시되 아끼지 않으시며, 내 쓸개를 땅에 쏟으십니다.",
     "words": [
       {
         "g": "יָסֹבּוּ"
@@ -388,7 +388,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:14",
-    "trans": "",
+    "trans": "그가 나를 깨뜨림 위에 깨뜨림으로 깨뜨리시고(파레츠 알 페네 파레츠), 용사처럼 나를 향하여 달려오십니다.",
     "words": [
       {
         "g": "יִפְרְצֵנִי"
@@ -413,7 +413,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:15",
-    "trans": "",
+    "trans": "내가 굵은 베를 내 가죽 위에 꿰매고, 내 뿔(케렌)을 티끌에 묻었습니다.",
     "words": [
       {
         "g": "שַׂק"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:16",
-    "trans": "",
+    "trans": "내 얼굴은 울음으로 붉어졌고, 내 눈꺼풀 위에는 죽음의 그늘(찰마웨트)이 있습니다.",
     "words": [
       {
         "g": "פָּנַי"
@@ -466,7 +466,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:17",
-    "trans": "",
+    "trans": "내 손바닥에 폭력(하마스)이 없고, 나의 기도는 깨끗한데도.",
     "words": [
       {
         "g": "עַל"
@@ -488,7 +488,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:18",
-    "trans": "",
+    "trans": "땅이여, 나의 피를 덮지 말라. 그리고 나의 부르짖음에 쉴 곳이 없게 하라.",
     "words": [
       {
         "g": "אֶרֶץ"
@@ -513,7 +513,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:19",
-    "trans": "",
+    "trans": "이제 보라, 하늘에 나의 증인이 있고, 나의 증언자(사하디)가 높은 곳에 계신다.",
     "words": [
       {
         "g": "גַּם־עַתָּה"
@@ -535,7 +535,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:20",
-    "trans": "",
+    "trans": "나의 친구들은 나의 비웃는 자들(멜리차이)이나, 하나님(엘로아흐)을 향하여 내 눈이 눈물을 흘린다.",
     "words": [
       {
         "g": "מְלִיצַי"
@@ -557,7 +557,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:21",
-    "trans": "",
+    "trans": "그가 사내(게베르)를 위하여 하나님(엘로아흐)과 변론하시기를, 사람의 아들(벤 아담)이 그의 친구를 위하여 (변론하듯이).",
     "words": [
       {
         "g": "וְיוֹכַח"
@@ -579,7 +579,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob16'] = [
   },
   {
     "ref": "욥기 16:22",
-    "trans": "",
+    "trans": "몇 해가 오면, 내가 돌아오지 못할 길로 가리라.\"",
     "words": [
       {
         "g": "כִּי־שְׁנוֹת"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   {
     "ref": "욥기 15:1",
-    "trans": "",
+    "trans": "그리고 데만 사람 엘리바스가 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:2",
-    "trans": "",
+    "trans": "\"지혜로운 자가 바람(루아흐)의 지식으로 대답하며, 동풍(카딤)으로 그의 배를 채우겠느냐?",
     "words": [
       {
         "g": "הֶחָכָם"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:3",
-    "trans": "",
+    "trans": "유익하지 않은 말로 변론하며, 쓸모없는 말들로 (변론하겠느냐)?",
     "words": [
       {
         "g": "הוֹכֵחַ"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:4",
-    "trans": "",
+    "trans": "또한 너는 경외(이르아)를 깨뜨리고, 하나님(엘) 앞에서 묵상(시하)을 줄이는구나.",
     "words": [
       {
         "g": "אַף־אַתָּה"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:5",
-    "trans": "",
+    "trans": "너의 죄악(아우온)이 너의 입을 가르치고, 네가 간교한 자들의 혀를 택하기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:6",
-    "trans": "",
+    "trans": "너의 입이 너를 악하다 하고 내가 아니니, 너의 입술이 너를 향하여 증언한다.",
     "words": [
       {
         "g": "יַרְשִׁיעֲךָ"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:7",
-    "trans": "",
+    "trans": "네가 사람(아담)들 중에 처음 태어났느냐? 언덕들보다 먼저 네가 낳아졌느냐?",
     "words": [
       {
         "g": "הֲרִאישׁוֹן"
@@ -175,7 +175,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:8",
-    "trans": "",
+    "trans": "하나님(엘로아흐)의 은밀한 회의(소드)를 네가 들었느냐? 그리고 지혜를 너에게로 줄였느냐(독차지하였느냐)?",
     "words": [
       {
         "g": "הַבְסוֹד"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:9",
-    "trans": "",
+    "trans": "우리가 알지 못하는 무엇을 네가 아느냐? 우리에게 없는 무엇을 네가 깨닫느냐?",
     "words": [
       {
         "g": "מַה־יָּדַעְתָּ"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:10",
-    "trans": "",
+    "trans": "머리가 센 자도 늙은 자도 우리 가운데 있으니, 너의 아버지보다 날이 많은 자이다.",
     "words": [
       {
         "g": "גַּם־שָׂב"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:11",
-    "trans": "",
+    "trans": "하나님(엘)의 위로들이 너에게 작으냐, 너와 함께 부드럽게 한 말이 (작으냐)?",
     "words": [
       {
         "g": "הַמְעַט"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:12",
-    "trans": "",
+    "trans": "어찌하여 너의 마음이 너를 끌어가며, 어찌하여 너의 눈이 번뜩이느냐(이르즈문),",
     "words": [
       {
         "g": "מַה־יִּקָּחֲךָ"
@@ -297,7 +297,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:13",
-    "trans": "",
+    "trans": "네가 하나님(엘)을 향하여 너의 영(루아흐)을 돌이키고 너의 입에서 말들을 내보내니?",
     "words": [
       {
         "g": "כִּי־תָשִׁיב"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:14",
-    "trans": "",
+    "trans": "사람(에노쉬)이 무엇이기에 깨끗하겠으며, 여자에게서 난 자가 (무엇이기에) 의롭겠느냐?",
     "words": [
       {
         "g": "מָה־אֱנוֹשׁ"
@@ -344,7 +344,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:15",
-    "trans": "",
+    "trans": "보라, 그가 그의 거룩한 자들도 믿지 않으시니, 하늘도 그의 눈에 깨끗하지 않다.",
     "words": [
       {
         "g": "הֵן"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:16",
-    "trans": "",
+    "trans": "하물며 가증하고 썩은 자, 불의(아울라)를 물처럼 마시는 사람(이쉬)이랴.",
     "words": [
       {
         "g": "אַף"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:17",
-    "trans": "",
+    "trans": "내가 너에게 보이리니, 나에게 들으라. 그리고 내가 본 것, 그것을 내가 이야기하리라,",
     "words": [
       {
         "g": "אֲחַוְךָ"
@@ -416,7 +416,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:18",
-    "trans": "",
+    "trans": "지혜로운 자들이 알리고 그들의 조상들에게서 숨기지 않은 것을,",
     "words": [
       {
         "g": "אֲשֶׁר־חֲכָמִים"
@@ -438,7 +438,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:19",
-    "trans": "",
+    "trans": "그들에게만 땅이 주어졌고, 낯선 자가 그들 가운데로 지나가지 않았던 (때의 것을).",
     "words": [
       {
         "g": "לָהֶם"
@@ -466,7 +466,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:20",
-    "trans": "",
+    "trans": "악인은 그의 모든 날들에 몸부림치고(미톨렐), 포악한 자에게 정해진 해들의 수가 숨겨져 있다.",
     "words": [
       {
         "g": "כָּל־יְמֵי"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:21",
-    "trans": "",
+    "trans": "두려운 소리들이 그의 귀에 있고, 평안할 때에 약탈자가 그에게 온다.",
     "words": [
       {
         "g": "קוֹל־פְּחָדִים"
@@ -519,7 +519,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:22",
-    "trans": "",
+    "trans": "그는 어둠에서 돌아오기를 믿지 못하고, 그는 칼을 위하여 지켜보아진다(차푸).",
     "words": [
       {
         "g": "לֹא־יַאֲמִין"
@@ -544,7 +544,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:23",
-    "trans": "",
+    "trans": "그는 빵을 찾아 헤매며 '어디 있느냐?' (하고), 어둠의 날이 그의 손에 준비된 줄 안다.",
     "words": [
       {
         "g": "נֹדֵד"
@@ -575,7 +575,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:24",
-    "trans": "",
+    "trans": "고난과 고통이 그를 놀라게 하고, 공격할 준비가 된 왕처럼 그를 이긴다.",
     "words": [
       {
         "g": "יְבַעֲתֻהוּ"
@@ -603,7 +603,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:25",
-    "trans": "",
+    "trans": "그가 하나님(엘)을 향하여 그의 손을 내밀었고, 전능자(샤다이)를 향하여 힘을 쓰며(이트가바르),",
     "words": [
       {
         "g": "כִּי־נָטָה"
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:26",
-    "trans": "",
+    "trans": "목을 곧게 하고(베차와르) 그를 향하여 달려가니, 그의 방패들의 두꺼운 등으로 (달려간다).",
     "words": [
       {
         "g": "יָרוּץ"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:27",
-    "trans": "",
+    "trans": "그가 그의 얼굴을 그의 기름으로 덮었고, 허리 위에 비계를 쌓았기 때문이다.",
     "words": [
       {
         "g": "כִּי־כִסָּה"
@@ -675,7 +675,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:28",
-    "trans": "",
+    "trans": "그리고 그가 망한 성읍들에, 사람이 거하지 않을 집들, 돌무더기가 되도록 정해진 곳들에 거하였다.",
     "words": [
       {
         "g": "וַיִּשְׁכּוֹן"
@@ -709,7 +709,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:29",
-    "trans": "",
+    "trans": "그가 부유하지 못하고 그의 재산이 서지 못하며, 그들의 소유가 땅으로 뻗지 못하리라.",
     "words": [
       {
         "g": "לֹא־יֶעְשַׁר"
@@ -734,7 +734,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:30",
-    "trans": "",
+    "trans": "그가 어둠에서 떠나지 못하고, 불꽃이 그의 어린 가지를 말리며, 그는 그의 입의 숨으로 떠나가리라.",
     "words": [
       {
         "g": "לֹא־יָסוּר"
@@ -765,7 +765,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:31",
-    "trans": "",
+    "trans": "헛된 것(샤웨)을 믿지 말라, 속은 자가 되리니. 헛된 것이 그의 대가가 되리라.",
     "words": [
       {
         "g": "אַל־יַאֲמֵן"
@@ -790,7 +790,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:32",
-    "trans": "",
+    "trans": "그의 날이 오기 전에 그것이 채워지리니, 그의 가지가 푸르지 못하리라.",
     "words": [
       {
         "g": "בְּלֹא־יוֹמוֹ"
@@ -812,7 +812,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:33",
-    "trans": "",
+    "trans": "포도나무처럼 그의 익지 않은 열매를 떨어뜨리고, 올리브 나무처럼 그의 꽃을 던지리라.",
     "words": [
       {
         "g": "יַחְמֹס"
@@ -837,7 +837,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:34",
-    "trans": "",
+    "trans": "불경건한 자(하네프)의 무리는 메마르고(갈무드), 불이 뇌물의 장막들을 삼키기 때문이다.",
     "words": [
       {
         "g": "כִּי־עֲדַת"
@@ -862,7 +862,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob15'] = [
   },
   {
     "ref": "욥기 15:35",
-    "trans": "",
+    "trans": "고난을 잉태하여 악(아웬)을 낳으니, 그들의 배가 속임을 준비한다.\"",
     "words": [
       {
         "g": "הָרֹה"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   {
     "ref": "욥기 18:1",
-    "trans": "",
+    "trans": "그리고 수아 사람 빌닷이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:2",
-    "trans": "",
+    "trans": "\"언제까지 너희가 말들에 올무(킨체)를 놓겠느냐? 깨달으라, 그 후에 우리가 말하리라.",
     "words": [
       {
         "g": "עַד־אָנָה"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:3",
-    "trans": "",
+    "trans": "어찌하여 우리가 짐승처럼 여겨지고, 너희의 눈에 더럽게(니트미누) 되었느냐?",
     "words": [
       {
         "g": "מַדּוּעַ"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:4",
-    "trans": "",
+    "trans": "그의 코(진노)로 그의 영혼(네페쉬)을 찢는 자여, 너 때문에 땅이 버려지겠으며, 바위가 그것의 자리에서 옮겨지겠느냐?",
     "words": [
       {
         "g": "טֹרֵף"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:5",
-    "trans": "",
+    "trans": "또한 악인들의 빛은 꺼지고, 그의 불의 불꽃은 빛나지 않으리라.",
     "words": [
       {
         "g": "גַּם"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:6",
-    "trans": "",
+    "trans": "빛이 그의 장막에서 어두워지고, 그 위의 그의 등불은 꺼지리라.",
     "words": [
       {
         "g": "אוֹר"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:7",
-    "trans": "",
+    "trans": "그의 힘찬 걸음들이 좁아지고, 그의 모략(에차)이 그를 던지리라.",
     "words": [
       {
         "g": "יֵצְרוּ"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:8",
-    "trans": "",
+    "trans": "그가 그의 발로 그물에 보내지고, 얽힌 망(세바카) 위를 걸어가기 때문이다.",
     "words": [
       {
         "g": "כִּי־שֻׁלַּח"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:9",
-    "trans": "",
+    "trans": "덫이 발꿈치를 잡고, 올가미(참밈)가 그를 이기리라.",
     "words": [
       {
         "g": "יֹאחֵז"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:10",
-    "trans": "",
+    "trans": "그를 위한 줄이 땅에 숨겨져 있고, 그를 위한 함정이 길 위에 있다.",
     "words": [
       {
         "g": "טָמוּן"
@@ -250,7 +250,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:11",
-    "trans": "",
+    "trans": "두려움들(발라호트)이 사방에서 그를 놀라게 하고, 그의 발들을 따라 그를 흩으리라.",
     "words": [
       {
         "g": "סָבִיב"
@@ -272,7 +272,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:12",
-    "trans": "",
+    "trans": "그의 힘(오노)이 굶주리고, 재앙(에드)이 그의 곁에 준비되어 있다.",
     "words": [
       {
         "g": "יְהִי־רָעֵב"
@@ -294,7 +294,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:13",
-    "trans": "",
+    "trans": "그것이 그의 가죽의 지체들을 먹으리니, 죽음의 맏아들(베코르 마웨트)이 그의 지체들을 먹으리라.",
     "words": [
       {
         "g": "יֹאכַל"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:14",
-    "trans": "",
+    "trans": "그가 그의 의지하던 장막에서 뽑혀 나가, 그것이 그를 두려움들의 왕에게로 걸어가게 하리라.",
     "words": [
       {
         "g": "יִנָּתֵק"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:15",
-    "trans": "",
+    "trans": "그의 것이 아닌 것이 그의 장막에 거하고, 그의 거처 위에 유황이 뿌려지리라.",
     "words": [
       {
         "g": "תִּשְׁכּוֹן"
@@ -372,7 +372,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:16",
-    "trans": "",
+    "trans": "아래로는 그의 뿌리들이 마르고, 위로는 그의 가지가 베어지리라.",
     "words": [
       {
         "g": "מִתַּחַת"
@@ -397,7 +397,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:17",
-    "trans": "",
+    "trans": "그의 기억이 땅에서 망하고, 그에게 거리의 얼굴 위에 이름이 없으리라.",
     "words": [
       {
         "g": "זִכְרוֹ־אָבַד"
@@ -419,7 +419,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:18",
-    "trans": "",
+    "trans": "그들이 그를 빛에서 어둠으로 밀어내고, 세상(테벨)에서 그를 쫓아내리라.",
     "words": [
       {
         "g": "יֶהְדְּפֻהוּ"
@@ -441,7 +441,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:19",
-    "trans": "",
+    "trans": "그에게는 그의 백성 가운데 자손(닌)도 후손(네케드)도 없고, 그의 거하는 곳들에 살아남은 자가 없으리라.",
     "words": [
       {
         "g": "לֹא"
@@ -472,7 +472,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:20",
-    "trans": "",
+    "trans": "그의 날에 서쪽 사람들이 놀라고, 동쪽 사람들이 소름이 끼치리라(아하주 사아르).",
     "words": [
       {
         "g": "עַל־יוֹמוֹ"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob18'] = [
   },
   {
     "ref": "욥기 18:21",
-    "trans": "",
+    "trans": "참으로 이것들이 불의한 자의 거처들이요, 이것이 하나님(엘)을 알지 못하는 자의 곳이다.\"",
     "words": [
       {
         "g": "אַךְ־אֵלֶּה"
