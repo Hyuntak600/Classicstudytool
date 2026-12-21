@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   {
     "ref": "잠언 15:1",
-    "trans": "",
+    "trans": "부드러운 대답(마아네 락크)은 분노를 돌이키나, 고통의 말(드바르 에체브)은 코(분노)를 일으킨다.",
     "words": [
       {
         "g": "מַעֲנֶה־רַּךְ"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:2",
-    "trans": "",
+    "trans": "지혜로운 자들의 혀는 지식을 좋게 하나, 미련한 자들의 입은 어리석음을 쏟아 낸다.",
     "words": [
       {
         "g": "לְשׁוֹן"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:3",
-    "trans": "",
+    "trans": "모든 곳에 여호와의 눈이 있으니, 악한 자들과 좋은 자들을 지켜보신다(초포트).",
     "words": [
       {
         "g": "בְּכָל־מָקוֹם"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:4",
-    "trans": "",
+    "trans": "혀의 치료(마르페 라숀)는 생명나무이나, 그것의 비뚤어짐(셀레프)은 영(루아흐)의 깨어짐이다.",
     "words": [
       {
         "g": "מַרְפֵּא"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:5",
-    "trans": "",
+    "trans": "미련한 자는 그의 아버지의 징계를 멸시하나, 꾸짖음을 지키는 자는 슬기롭게 된다.",
     "words": [
       {
         "g": "אֱוִיל"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:6",
-    "trans": "",
+    "trans": "의인의 집에는 많은 보물이 있으나, 악인의 소득에는 괴로움(네카라트)이 있다.",
     "words": [
       {
         "g": "בֵּית"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:7",
-    "trans": "",
+    "trans": "지혜로운 자들의 입술은 지식을 흩으나, 미련한 자들의 마음은 그렇지 않다(로 켄).",
     "words": [
       {
         "g": "שִׂפְתֵי"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:8",
-    "trans": "",
+    "trans": "악인들의 제사는 여호와께서 싫어하시는 것이나, 곧은 자들의 기도는 그의 기뻐하심이다.",
     "words": [
       {
         "g": "זֶבַח"
@@ -224,7 +224,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:9",
-    "trans": "",
+    "trans": "악인의 길은 여호와께서 싫어하시는 것이나, 의를 쫓는 자를 그가 사랑하신다.",
     "words": [
       {
         "g": "תּוֹעֲבַת"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:10",
-    "trans": "",
+    "trans": "길을 버리는 자에게는 악한 징계가 있고, 꾸짖음을 미워하는 자는 죽으리라.",
     "words": [
       {
         "g": "מוּסָר"
@@ -280,7 +280,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:11",
-    "trans": "",
+    "trans": "스올과 멸망(아바돈)이 여호와 앞에 있거든, 하물며 사람의 아들들의 마음들이랴.",
     "words": [
       {
         "g": "שְׁאוֹל"
@@ -308,7 +308,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:12",
-    "trans": "",
+    "trans": "비웃는 자는 그를 책망하는 자를 사랑하지 않으니, 지혜로운 자들에게 가지 않는다.",
     "words": [
       {
         "g": "לֹא"
@@ -336,7 +336,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:13",
-    "trans": "",
+    "trans": "기쁜 마음은 얼굴을 좋게 하나, 마음의 고통(앗체베트 레브)으로 영이 상한다(네케아).",
     "words": [
       {
         "g": "לֵב"
@@ -364,7 +364,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:14",
-    "trans": "",
+    "trans": "명철한 마음은 지식을 찾으나, 미련한 자들의 입(케레: 얼굴)은 어리석음을 먹는다(이르에).",
     "words": [
       {
         "g": "לֵב"
@@ -392,7 +392,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:15",
-    "trans": "",
+    "trans": "고난받는 자의 모든 날들은 악하나, 마음이 좋은 자(토브 레브)는 항상 잔치이다.",
     "words": [
       {
         "g": "כָּל־יְמֵי"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:16",
-    "trans": "",
+    "trans": "여호와를 경외하면서 적은 것이 큰 보물과 함께 소란(메후마)이 있는 것보다 낫다.",
     "words": [
       {
         "g": "טוֹב־מְעַט"
@@ -445,7 +445,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:17",
-    "trans": "",
+    "trans": "사랑이 있는 곳에서 채소 한 접시(아루하트 야라크)가, 미움과 함께 살진 소보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -473,7 +473,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:18",
-    "trans": "",
+    "trans": "분노의 사람은 다툼을 일으키나, 코(분노)가 긴 자는 싸움을 잠잠하게 한다.",
     "words": [
       {
         "g": "אִישׁ"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:19",
-    "trans": "",
+    "trans": "게으른 자의 길은 가시나무의 울타리(메수카트 하데크) 같으나, 곧은 자들의 길은 돋우어진 길(셀룰라)이다.",
     "words": [
       {
         "g": "דֶּרֶךְ"
@@ -532,7 +532,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:20",
-    "trans": "",
+    "trans": "지혜로운 아들은 아버지를 기쁘게 하나, 미련한 사람은 그의 어머니를 멸시한다.",
     "words": [
       {
         "g": "בֵּן"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:21",
-    "trans": "",
+    "trans": "어리석음은 마음이 없는 자에게 기쁨이나, 명철한 사람은 곧게 걸어간다.",
     "words": [
       {
         "g": "אִוֶּלֶת"
@@ -585,7 +585,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:22",
-    "trans": "",
+    "trans": "의논(소드)이 없으면 계획들이 깨지나, 모사들이 많으면 그것이 서리라.",
     "words": [
       {
         "g": "הָפֵר"
@@ -613,7 +613,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:23",
-    "trans": "",
+    "trans": "사람에게 그의 입의 대답으로 기쁨이 있으니, 그것의 때에 (하는) 말이 얼마나 좋은지!",
     "words": [
       {
         "g": "שִׂמְחָה"
@@ -638,7 +638,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:24",
-    "trans": "",
+    "trans": "생명의 길은 통찰하는 자를 위하여 위로 (향하니), 아래의 스올에서 떠나게 하려는 것이다.",
     "words": [
       {
         "g": "אֹרַח"
@@ -669,7 +669,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:25",
-    "trans": "",
+    "trans": "교만한 자들(게임)의 집을 여호와께서 허시나, 과부의 경계는 세우신다.",
     "words": [
       {
         "g": "בֵּית"
@@ -697,7 +697,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:26",
-    "trans": "",
+    "trans": "악한 계획들(마흐세보트 라)은 여호와께서 싫어하시는 것이나, 아름다움의 말들(이므레 노암)은 깨끗하다.",
     "words": [
       {
         "g": "תּוֹעֲבַת"
@@ -722,7 +722,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:27",
-    "trans": "",
+    "trans": "이익을 탐하는 자(보체아 바차)는 그의 집을 괴롭히나, 선물들(맛타노트)을 미워하는 자는 살리라.",
     "words": [
       {
         "g": "עֹכֵר"
@@ -750,7 +750,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:28",
-    "trans": "",
+    "trans": "의인의 마음은 대답하기를 읊조리나(예흐게), 악인들의 입은 악들을 쏟아 낸다.",
     "words": [
       {
         "g": "לֵב"
@@ -781,7 +781,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:29",
-    "trans": "",
+    "trans": "여호와는 악인들에게서 머시나, 의인들의 기도는 들으신다.",
     "words": [
       {
         "g": "רָחוֹק"
@@ -806,7 +806,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:30",
-    "trans": "",
+    "trans": "눈의 빛은 마음을 기쁘게 하고, 좋은 소식은 뼈를 기름지게 한다.",
     "words": [
       {
         "g": "מְאוֹר־עֵינַיִם"
@@ -828,7 +828,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:31",
-    "trans": "",
+    "trans": "생명의 꾸짖음을 듣는 귀는 지혜로운 자들 가운데 머물리라(탈린).",
     "words": [
       {
         "g": "אֹזֶן"
@@ -856,7 +856,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:32",
-    "trans": "",
+    "trans": "징계를 물리치는 자는 그의 영혼을 멸시하는 것이나, 꾸짖음을 듣는 자는 마음을 얻는다.",
     "words": [
       {
         "g": "פּוֹרֵעַ"
@@ -887,7 +887,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs15'] = [
   },
   {
     "ref": "잠언 15:33",
-    "trans": "",
+    "trans": "여호와를 경외하는 것은 지혜의 징계요, 영광 앞에 겸손(아나와)이 있다.",
     "words": [
       {
         "g": "יִרְאַת"

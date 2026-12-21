@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   {
     "ref": "잠언 14:1",
-    "trans": "",
+    "trans": "여자들의 지혜(하크모트 나쉼)는 그녀의 집을 세우나, 어리석음(이웰레트)은 그녀의 손으로 그것을 허문다.",
     "words": [
       {
         "g": "חַכְמוֹת"
@@ -31,7 +31,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:2",
-    "trans": "",
+    "trans": "그의 곧음으로 걷는 자는 여호와를 경외하나, 그의 길들이 굽은 자(넬로즈)는 그를 멸시한다.",
     "words": [
       {
         "g": "הוֹלֵךְ"
@@ -59,7 +59,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:3",
-    "trans": "",
+    "trans": "미련한 자의 입에는 교만의 막대기(호테르 가아와)가 있으나, 지혜로운 자들의 입술은 그들을 지킨다.",
     "words": [
       {
         "g": "בְּפִי־אֱוִיל"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:4",
-    "trans": "",
+    "trans": "소들이 없으면 구유가 깨끗하나, 수소의 힘으로 소출이 많다.",
     "words": [
       {
         "g": "בְּאֵין"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:5",
-    "trans": "",
+    "trans": "신실한 증인(에드 에무님)은 거짓말하지 않으나, 거짓 증인은 거짓들을 쏟아 낸다.",
     "words": [
       {
         "g": "עֵד"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:6",
-    "trans": "",
+    "trans": "비웃는 자는 지혜를 찾아도 없으나, 명철한 자에게는 지식이 쉽다(나칼).",
     "words": [
       {
         "g": "בִּקֶּשׁ־לֵץ"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:7",
-    "trans": "",
+    "trans": "미련한 사람 앞에서 떠나가라, 네가 지식의 입술을 알지 못하였다.",
     "words": [
       {
         "g": "לֵךְ"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:8",
-    "trans": "",
+    "trans": "슬기로운 자의 지혜는 그의 길을 깨닫는 것이나, 미련한 자들의 어리석음은 속임이다.",
     "words": [
       {
         "g": "חָכְמַת"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:9",
-    "trans": "",
+    "trans": "미련한 자들은 속건제(아샴)를 비웃으나, 곧은 자들 사이에는 은총(라촌)이 있다.",
     "words": [
       {
         "g": "אֱוִלִים"
@@ -246,7 +246,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:10",
-    "trans": "",
+    "trans": "마음은 그 영혼의 쓰라림(마랏 나프쇼)을 알고, 그것의 기쁨에 낯선 자는 끼어들지 못한다.",
     "words": [
       {
         "g": "לֵב"
@@ -274,7 +274,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:11",
-    "trans": "",
+    "trans": "악인들의 집은 망하나, 곧은 자들의 장막은 꽃피리라.",
     "words": [
       {
         "g": "בֵּית"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:12",
-    "trans": "",
+    "trans": "사람(이쉬) 앞에 곧은 길이 있으나, 그것의 끝(아하리타)은 죽음의 길들이다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -324,7 +324,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:13",
-    "trans": "",
+    "trans": "웃음 속에서도 마음이 아프고, 기쁨의 끝은 슬픔이다.",
     "words": [
       {
         "g": "גַּם־בִּשְׂחוֹק"
@@ -346,7 +346,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:14",
-    "trans": "",
+    "trans": "그의 길들로 마음이 물러간 자(수그 레브)는 배부르고, 좋은 사람도 그에게서 (배부르다).",
     "words": [
       {
         "g": "מִדְּרָכָיו"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:15",
-    "trans": "",
+    "trans": "어리석은 자는 모든 말을 믿으나, 슬기로운 자는 그의 걸음을 살핀다(야빈).",
     "words": [
       {
         "g": "פֶּתִי"
@@ -399,7 +399,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:16",
-    "trans": "",
+    "trans": "지혜로운 자는 두려워하여 악에서 떠나나, 미련한 자는 격노하며(미트압베르) 믿는다(보테아흐).",
     "words": [
       {
         "g": "חָכָם"
@@ -427,7 +427,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:17",
-    "trans": "",
+    "trans": "코(분노)가 짧은 자(케체르 앞파임)는 어리석음을 행하고, 계략들의 사람은 미움을 받는다.",
     "words": [
       {
         "g": "קְצַר־אַפַּיִם"
@@ -452,7 +452,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:18",
-    "trans": "",
+    "trans": "어리석은 자들은 어리석음을 상속하나, 슬기로운 자들은 지식으로 관을 쓴다(야크티루).",
     "words": [
       {
         "g": "נָחֲלוּ"
@@ -477,7 +477,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:19",
-    "trans": "",
+    "trans": "악한 자들이 좋은 자들 앞에, 악인들이 의인의 문들 곁에 굽힌다.",
     "words": [
       {
         "g": "שַׁחוּ"
@@ -505,7 +505,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:20",
-    "trans": "",
+    "trans": "가난한 자는 그의 이웃에게도 미움을 받으나, 부자를 사랑하는 자들은 많다.",
     "words": [
       {
         "g": "גַּם־לְרֵעֵהוּ"
@@ -530,7 +530,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:21",
-    "trans": "",
+    "trans": "그의 이웃을 멸시하는 자는 죄를 짓는 것이나, 고난받는 자들을 불쌍히 여기는 자는 복되다.",
     "words": [
       {
         "g": "בָּז־לְרֵעֵהוּ"
@@ -552,7 +552,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:22",
-    "trans": "",
+    "trans": "악을 꾀하는 자들이 헤매지 않겠느냐? 그러나 좋은 것을 꾀하는 자들에게는 인애와 진실이 (있다).",
     "words": [
       {
         "g": "הֲלוֹא־יִתְעוּ"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:23",
-    "trans": "",
+    "trans": "모든 수고에는 이익(모타르)이 있으나, 입술의 말은 궁핍으로만 (간다).",
     "words": [
       {
         "g": "בְּכָל־עֶצֶב"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:24",
-    "trans": "",
+    "trans": "지혜로운 자들의 관은 그들의 부이나, 미련한 자들의 어리석음은 어리석음이다.",
     "words": [
       {
         "g": "עֲטֶרֶת"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:25",
-    "trans": "",
+    "trans": "진실한 증인은 영혼들을 건지나, 거짓들을 쏟아 내는 자는 속임이다.",
     "words": [
       {
         "g": "מַצִּיל"
@@ -655,7 +655,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:26",
-    "trans": "",
+    "trans": "여호와를 경외하는 것에 굳센 의지함(미브타흐 오즈)이 있으니, 그의 아들들에게 피난처가 있으리라.",
     "words": [
       {
         "g": "בְּיִרְאַת"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:27",
-    "trans": "",
+    "trans": "여호와를 경외하는 것은 생명의 샘이니, 죽음의 올무들에서 떠나게 한다.",
     "words": [
       {
         "g": "יִרְאַת"
@@ -708,7 +708,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:28",
-    "trans": "",
+    "trans": "백성의 많음에 왕의 영광(하드라트 멜레크)이 있으나, 백성(레옴)이 없음에 군주(라존)의 멸망이 있다.",
     "words": [
       {
         "g": "בְּרָב־עָם"
@@ -733,7 +733,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:29",
-    "trans": "",
+    "trans": "코(분노)가 긴 자(에레크 앞파임)는 명철이 많으나, 영이 짧은 자(케차르 루아흐)는 어리석음을 높인다.",
     "words": [
       {
         "g": "אֶרֶךְ"
@@ -758,7 +758,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:30",
-    "trans": "",
+    "trans": "평온한 마음(레브 마르페)은 육체들의 생명이나, 질투는 뼈들의 썩음이다.",
     "words": [
       {
         "g": "חַיֵּי"
@@ -786,7 +786,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:31",
-    "trans": "",
+    "trans": "약한 자를 압제하는 자는 그를 지으신 이를 모욕하는 것이나, 궁핍한 자를 불쌍히 여기는 자는 그를 공경한다.",
     "words": [
       {
         "g": "עֹשֵׁק־דָּל"
@@ -811,7 +811,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:32",
-    "trans": "",
+    "trans": "그의 악 속에서 악인은 밀려나나, 의인은 그의 죽음 속에서도 피난처를 (가진다).",
     "words": [
       {
         "g": "בְּרָעָתוֹ"
@@ -836,7 +836,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:33",
-    "trans": "",
+    "trans": "명철한 자의 마음에는 지혜가 머무나, 미련한 자들 가운데서는 그것이 알려진다.",
     "words": [
       {
         "g": "בְּלֵב"
@@ -864,7 +864,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:34",
-    "trans": "",
+    "trans": "의는 민족을 높이나, 백성들(레움밈)에게 죄는 수치(헤세드, 곧 치욕)이다.",
     "words": [
       {
         "g": "צְדָקָה"
@@ -886,7 +886,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs14'] = [
   },
   {
     "ref": "잠언 14:35",
-    "trans": "",
+    "trans": "통찰하는 종에게 왕의 은총이 있으나, 그의 분노는 부끄럽게 하는 자에게 있으리라.",
     "words": [
       {
         "g": "רְצוֹן־מֶלֶךְ"

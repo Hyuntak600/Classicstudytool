@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   {
     "ref": "잠언 16:1",
-    "trans": "",
+    "trans": "마음의 계획들(마아르케 레브)은 사람(아담)에게 있으나, 혀의 대답은 여호와에게서 (온다).",
     "words": [
       {
         "g": "לְאָדָם"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:2",
-    "trans": "",
+    "trans": "사람의 모든 길들은 그의 눈에 깨끗하나, 영들을 저울질하시는 이(토켄 루호트)는 여호와이시다.",
     "words": [
       {
         "g": "כָּל־דַּרְכֵי־אִישׁ"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:3",
-    "trans": "",
+    "trans": "여호와께 너의 일들을 굴려 맡기라(골), 그러면 너의 생각들이 굳게 세워지리라.",
     "words": [
       {
         "g": "גֹּל"
@@ -72,7 +72,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:4",
-    "trans": "",
+    "trans": "여호와께서 모든 것을 그것의 목적(라마아네후)을 위하여 만드셨으니, 악인도 재앙의 날을 위하여 (만드셨다).",
     "words": [
       {
         "g": "כֹּל"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:5",
-    "trans": "",
+    "trans": "마음이 높은 모든 자는 여호와께서 싫어하시는 것이니, 손에서 손으로 그는 죄 없다 함을 받지 못하리라.",
     "words": [
       {
         "g": "תּוֹעֲבַת"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:6",
-    "trans": "",
+    "trans": "인애와 진실로 죄악이 덮이고(예쿠파르), 여호와를 경외함으로 악에서 떠난다.",
     "words": [
       {
         "g": "בְּחֶסֶד"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:7",
-    "trans": "",
+    "trans": "사람의 길들이 여호와를 기쁘게 하면, 그의 원수들도 그와 화목하게 하신다.",
     "words": [
       {
         "g": "בִּרְצוֹת"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:8",
-    "trans": "",
+    "trans": "의로 적은 것이, 공의 없이 많은 소득보다 낫다.",
     "words": [
       {
         "g": "טוֹב־מְעַט"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:9",
-    "trans": "",
+    "trans": "사람의 마음이 그의 길을 계획하나, 여호와께서 그의 걸음을 굳게 세우신다.",
     "words": [
       {
         "g": "לֵב"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:10",
-    "trans": "",
+    "trans": "왕의 입술에 신탁(케셈)이 있으니, 재판에서 그의 입이 거스르지(로 이므알) 않으리라.",
     "words": [
       {
         "g": "קֶסֶם"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:11",
-    "trans": "",
+    "trans": "공정한 추(펠레스)와 저울은 여호와의 것이요, 주머니의 모든 돌들(저울추)은 그가 만드신 것이다.",
     "words": [
       {
         "g": "פֶּלֶס"
@@ -284,7 +284,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:12",
-    "trans": "",
+    "trans": "악을 행하는 것은 왕들이 싫어하는 것이니, 의로 보좌가 굳게 서기 때문이다.",
     "words": [
       {
         "g": "תּוֹעֲבַת"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:13",
-    "trans": "",
+    "trans": "의의 입술은 왕들의 기뻐하심이요, 곧은 것들을 말하는 자를 그가 사랑한다.",
     "words": [
       {
         "g": "רְצוֹן"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:14",
-    "trans": "",
+    "trans": "왕의 분노는 죽음의 사자들이나, 지혜로운 사람은 그것을 덮으리라(예캅페렌나).",
     "words": [
       {
         "g": "חֲמַת־מֶלֶךְ"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:15",
-    "trans": "",
+    "trans": "왕의 얼굴의 빛에 생명이 있고, 그의 은총은 늦은 비(말코쉬)의 구름 같다.",
     "words": [
       {
         "g": "בְּאוֹר־פְּנֵי־מֶלֶךְ"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:16",
-    "trans": "",
+    "trans": "지혜를 얻는 것이 금보다 얼마나 좋으며, 명철을 얻는 것이 은보다 택할 만하다(니브하르).",
     "words": [
       {
         "g": "קְנֹה־חָכְמָה"
@@ -412,7 +412,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:17",
-    "trans": "",
+    "trans": "곧은 자들의 큰길(메실라)은 악에서 떠나는 것이니, 그의 길을 지키는 자는 그의 영혼을 지킨다.",
     "words": [
       {
         "g": "מְסִלַּת"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:18",
-    "trans": "",
+    "trans": "깨어짐 앞에 교만(가온)이, 넘어짐 앞에 높은 영(고바 루아흐)이 있다.",
     "words": [
       {
         "g": "לִפְנֵי־שֶׁבֶר"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:19",
-    "trans": "",
+    "trans": "겸손한 자들(아나윔, 케레)과 함께 영을 낮추는 것이, 교만한 자들(게임)과 노략물을 나누는 것보다 낫다.",
     "words": [
       {
         "g": "טוֹב"
@@ -493,7 +493,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:20",
-    "trans": "",
+    "trans": "말씀에 통찰하는 자(마스킬 알 다바르)는 좋은 것을 찾으리니, 여호와를 의지하는 자는 복되다.",
     "words": [
       {
         "g": "מַשְׂכִּיל"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:21",
-    "trans": "",
+    "trans": "마음이 지혜로운 자는 명철하다 불리고, 입술의 단 것(메테크 세파타임)은 배움을 더한다.",
     "words": [
       {
         "g": "לַחֲכַם־לֵב"
@@ -546,7 +546,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:22",
-    "trans": "",
+    "trans": "통찰은 그것의 주인들에게 생명의 샘이나, 미련한 자들의 징계는 어리석음이다.",
     "words": [
       {
         "g": "מְקוֹר"
@@ -574,7 +574,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:23",
-    "trans": "",
+    "trans": "지혜로운 자의 마음은 그의 입을 통찰하게 하고, 그의 입술 위에 배움을 더한다.",
     "words": [
       {
         "g": "לֵב"
@@ -602,7 +602,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:24",
-    "trans": "",
+    "trans": "아름다움의 말들은 꿀송이(추프 데바쉬)이니, 영혼에 달고 뼈에 치료이다.",
     "words": [
       {
         "g": "צוּף־דְּבַשׁ"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:25",
-    "trans": "",
+    "trans": "사람(이쉬) 앞에 곧은 길이 있으나, 그것의 끝은 죽음의 길들이다.",
     "words": [
       {
         "g": "יֵשׁ"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:26",
-    "trans": "",
+    "trans": "수고하는 자의 영혼(네페쉬 아멜)이 그를 위하여 수고하니, 그의 입이 그를 재촉하기(아카프) 때문이다.",
     "words": [
       {
         "g": "נֶפֶשׁ"
@@ -680,7 +680,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:27",
-    "trans": "",
+    "trans": "쓸모없는 사람(이쉬 벨리야알)은 악을 파니, 그의 입술 위에는 태우는 불 같은 것이 있다.",
     "words": [
       {
         "g": "אִישׁ"
@@ -708,7 +708,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:28",
-    "trans": "",
+    "trans": "굽은 것들의 사람은 다툼을 내보내고, 속삭이는 자(니르간)는 친한 벗(알루프)을 갈라놓는다.",
     "words": [
       {
         "g": "אִישׁ"
@@ -736,7 +736,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:29",
-    "trans": "",
+    "trans": "폭력의 사람은 그의 이웃을 꾀어, 좋지 않은 길로 그를 걷게 한다.",
     "words": [
       {
         "g": "אִישׁ"
@@ -764,7 +764,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:30",
-    "trans": "",
+    "trans": "그의 눈을 감는 자(오체)는 굽은 것들을 꾀하려는 것이요, 그의 입술을 다무는 자(코레츠)는 악을 이룬다.",
     "words": [
       {
         "g": "עֹצֶה"
@@ -795,7 +795,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:31",
-    "trans": "",
+    "trans": "흰머리(세바)는 영광의 관이니, 의의 길에서 그것이 발견된다.",
     "words": [
       {
         "g": "עֲטֶרֶת"
@@ -820,7 +820,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:32",
-    "trans": "",
+    "trans": "코(분노)가 긴 자는 용사보다 낫고, 그의 영을 다스리는 자는 성읍을 빼앗는 자보다 (낫다).",
     "words": [
       {
         "g": "טוֹב"
@@ -851,7 +851,7 @@ window.__RAW_CHAPTER_DATA['data-linesProverbs16'] = [
   },
   {
     "ref": "잠언 16:33",
-    "trans": "",
+    "trans": "품 속에 제비(고랄)가 던져지나, 그것의 모든 판결(미쉬파트)은 여호와에게서 (온다).",
     "words": [
       {
         "g": "בַּחֵיק"
