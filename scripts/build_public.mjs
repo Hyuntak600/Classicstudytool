@@ -98,6 +98,11 @@ if (SITE) {
   // 이력이 얕으면(fetch-depth 1) 날짜를 알 수 없으니 lastmod 를 아예 뺀다
   const GITDATE = new Map();
   try {
+    // Cloudflare Pages 는 얕게 받아 오므로 먼저 이력을 더 받아 본다(실패하면 lastmod 생략)
+    if (execSync('git rev-parse --is-shallow-repository', { cwd: ROOT }).toString().trim() === 'true') {
+      try { execSync('git fetch --unshallow --quiet', { cwd: ROOT, timeout: 120000, stdio: 'ignore' }); console.log('git 이력을 전부 받았습니다(사이트맵 lastmod 용)'); }
+      catch (e) { console.warn('git 이력 받기 실패:', e.message.split('\n')[0]); }
+    }
     if (execSync('git rev-parse --is-shallow-repository', { cwd: ROOT }).toString().trim() === 'false') {
       let d; for (const l of execSync('git log --format=@%cs --name-only --no-renames', { cwd: ROOT, maxBuffer: 1 << 30 }).toString().split('\n')) {
         if (l.startsWith('@')) d = l.slice(1); else if (l && !GITDATE.has(l)) GITDATE.set(l, d);
