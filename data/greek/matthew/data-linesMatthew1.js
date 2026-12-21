@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   {
     "ref": "마태복음 1:1",
-    "trans": "",
+    "trans": "다윗의 아들, 아브라함의 아들 예수 그리스도의 기원의 책(비블로스 게네세오스)이다",
     "words": [
       {
         "g": "Βίβλος"
@@ -35,7 +35,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:2",
-    "trans": "",
+    "trans": "아브라함이 이삭을 낳았고, 이삭이 야곱을 낳았고, 야곱이 유다와 그의 형제들을 낳았고,",
     "words": [
       {
         "g": "Ἀβραὰμ"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:3",
-    "trans": "",
+    "trans": "유다가 다말에게서 베레스와 세라를 낳았고, 베레스가 헤스론을 낳았고, 헤스론이 람을 낳았고,",
     "words": [
       {
         "g": "Ἰούδας"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:4",
-    "trans": "",
+    "trans": "람이 아미나답을 낳았고, 아미나답이 나손을 낳았고, 나손이 살몬을 낳았고,",
     "words": [
       {
         "g": "Ἀρὰμ"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:5",
-    "trans": "",
+    "trans": "살몬이 라합에게서 보아스를 낳았고, 보아스가 룻에게서 오벳을 낳았고, 오벳이 이새를 낳았고,",
     "words": [
       {
         "g": "Σαλμὼν"
@@ -288,7 +288,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:6",
-    "trans": "",
+    "trans": "이새가 다윗 왕을 낳았다. 다윗이 우리아의 (아내)에게서 솔로몬을 낳았고,",
     "words": [
       {
         "g": "Ἰεσσαὶ"
@@ -343,7 +343,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:7",
-    "trans": "",
+    "trans": "솔로몬이 르호보암을 낳았고, 르호보암이 아비야를 낳았고, 아비야가 아삽을 낳았고,",
     "words": [
       {
         "g": "Σολομὼν"
@@ -395,7 +395,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:8",
-    "trans": "",
+    "trans": "아삽이 여호사밧을 낳았고, 여호사밧이 요람을 낳았고, 요람이 웃시야를 낳았고,",
     "words": [
       {
         "g": "Ἀσὰφ"
@@ -447,7 +447,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:9",
-    "trans": "",
+    "trans": "웃시야가 요담을 낳았고, 요담이 아하스를 낳았고, 아하스가 히스기야를 낳았고,",
     "words": [
       {
         "g": "Ὀζίας"
@@ -499,7 +499,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:10",
-    "trans": "",
+    "trans": "히스기야가 므낫세를 낳았고, 므낫세가 아모스를 낳았고, 아모스가 요시야를 낳았고,",
     "words": [
       {
         "g": "Ἑζεκίας"
@@ -551,7 +551,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:11",
-    "trans": "",
+    "trans": "요시야가 바벨론으로 옮겨 갈(메토이케시아) 때에 여고냐와 그의 형제들을 낳았다",
     "words": [
       {
         "g": "Ἰωσίας"
@@ -597,7 +597,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:12",
-    "trans": "",
+    "trans": "바벨론으로 옮겨 간 후에 여고냐가 스알디엘을 낳았고, 스알디엘이 스룹바벨을 낳았고,",
     "words": [
       {
         "g": "Μετὰ"
@@ -646,7 +646,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:13",
-    "trans": "",
+    "trans": "스룹바벨이 아비훗을 낳았고, 아비훗이 엘리아김을 낳았고, 엘리아김이 아소르를 낳았고,",
     "words": [
       {
         "g": "Ζοροβαβὲλ"
@@ -698,7 +698,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:14",
-    "trans": "",
+    "trans": "아소르가 사독을 낳았고, 사독이 아킴을 낳았고, 아킴이 엘리웃을 낳았고,",
     "words": [
       {
         "g": "Ἀζὼρ"
@@ -750,7 +750,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:15",
-    "trans": "",
+    "trans": "엘리웃이 엘르아살을 낳았고, 엘르아살이 맛단을 낳았고, 맛단이 야곱을 낳았고,",
     "words": [
       {
         "g": "Ἐλιοὺδ"
@@ -802,7 +802,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:16",
-    "trans": "",
+    "trans": "야곱이 마리아의 남편 요셉을 낳았으니, 그녀에게서 그리스도(크리스토스)라 불리는 예수께서 나셨다(에겐네테)",
     "words": [
       {
         "g": "Ἰακὼβ"
@@ -854,7 +854,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:17",
-    "trans": "",
+    "trans": "그러므로 모든 세대가 아브라함부터 다윗까지 열네 세대요, 다윗부터 바벨론으로 옮겨 갈 때까지 열네 세대요, 바벨론으로 옮겨 간 때부터 그리스도까지 열네 세대이다",
     "words": [
       {
         "g": "Πᾶσαι"
@@ -948,7 +948,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:18",
-    "trans": "",
+    "trans": "그리고 예수 그리스도의 기원(게네시스)은 이러하였다. 그의 어머니 마리아가 요셉과 약혼하였을 때(므네스튜테이세스), 그들이 함께 오기 전에 그녀가 성령(프뉴마 하기온)으로 말미암아 배에 가진 것이 드러났다",
     "words": [
       {
         "g": "Τοῦ"
@@ -1033,7 +1033,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:19",
-    "trans": "",
+    "trans": "그리고 그녀의 남편 요셉은 의로운 사람(디카이오스)이라 그녀를 드러내어 욕보이기(데이그마티사이)를 원하지 않아, 몰래 그녀를 놓아 보내려고(아폴뤼사이) 뜻하였다",
     "words": [
       {
         "g": "Ἰωσὴφ"
@@ -1088,7 +1088,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:20",
-    "trans": "",
+    "trans": "그런데 그가 이것들을 생각하고 있을 때에, 보라(이두), 주의 천사(앙겔로스 퀴리우)가 꿈에 그에게 나타나 말하였다. \"다윗의 아들 요셉아, 너의 아내 마리아를 데려오기를 두려워하지 말라. 이는 그녀 안에 잉태된 것이 성령으로 말미암은 것이기 때문이다.",
     "words": [
       {
         "g": "Ταῦτα"
@@ -1188,7 +1188,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:21",
-    "trans": "",
+    "trans": "그리고 그녀가 아들을 낳으리니, 너는 그의 이름을 예수라 부르라. 이는 그가 그의 백성을 그들의 죄들(하마르티아이)에서 구원하실(소세이) 것이기 때문이다.\"",
     "words": [
       {
         "g": "τέξεται"
@@ -1252,7 +1252,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:22",
-    "trans": "",
+    "trans": "그리고 이 모든 일이 일어난 것은 주께서 선지자를 통하여 말씀하신 것이 이루어지게(플레로테) 하려 함이니, 이르시기를,",
     "words": [
       {
         "g": "Τοῦτο"
@@ -1301,7 +1301,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:23",
-    "trans": "",
+    "trans": "\"보라, 처녀(파르테노스)가 잉태하여 아들을 낳으리니, 그들이 그의 이름을 임마누엘이라 부르리라\" 하셨으니, 이는 번역하면 '하나님이 우리와 함께 계시다'이다",
     "words": [
       {
         "g": "Ἰδοὺ"
@@ -1374,7 +1374,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:24",
-    "trans": "",
+    "trans": "그리고 요셉이 잠에서 일어나, 주의 천사가 그에게 명한 대로 행하여 그의 아내를 데려왔다",
     "words": [
       {
         "g": "Ἐγερθεὶς"
@@ -1438,7 +1438,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew1'] = [
   },
   {
     "ref": "마태복음 1:25",
-    "trans": "",
+    "trans": "그리고 그녀가 아들을 낳을 때까지 그녀를 알지(에기노스켄) 않았다. 그리고 그가 그의 이름을 예수라 불렀다",
     "words": [
       {
         "g": "καὶ"
