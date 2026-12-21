@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   {
     "ref": "고린도전서 10:1",
-    "trans": "",
+    "trans": "이는 형제들아, 내가 너희가 이것을 알지 못하기를 원하지 않기 때문이니, 우리 조상들이 다 구름(네펠레) 아래 있었고 다 바다를 통과하였으며",
     "words": [
       {
         "g": "Οὐ"
@@ -74,7 +74,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:2",
-    "trans": "",
+    "trans": "다 구름과 바다 안에서 모세에게 속하는 세례를 받았고",
     "words": [
       {
         "g": "καὶ"
@@ -120,7 +120,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:3",
-    "trans": "",
+    "trans": "다 같은 영적인 음식을 먹었으며",
     "words": [
       {
         "g": "καὶ"
@@ -148,7 +148,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:4",
-    "trans": "",
+    "trans": "다 같은 영적인 음료(포마)를 마셨다는 것이다. 이는 그들이 따라오는(아콜루투세스) 영적인 바위(페트라)에서 마셨기 때문이니, 그 바위는 그리스도였다",
     "words": [
       {
         "g": "καὶ"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:5",
-    "trans": "",
+    "trans": "그러나 하나님께서 그들 가운데 대부분을 기뻐하지 않으셨으니, 이는 그들이 광야에서 엎드러졌기(카테스트로테산) 때문이다",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:6",
-    "trans": "",
+    "trans": "그런데 이 일들은 우리의 본보기들(튀포이)이 되었으니, 이는 그들이 탐한 것같이 우리가 악한 것들을 탐하는 자들(에피튀메타이)이 되지 않게 하려는 것이다",
     "words": [
       {
         "g": "Ταῦτα"
@@ -313,7 +313,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:7",
-    "trans": "",
+    "trans": "그들 가운데 어떤 자들처럼 우상 숭배자들이 되지 말라. 기록된 바 \"백성이 앉아 먹고 마시고, 일어나 놀았다(파이제인)\" 함과 같다",
     "words": [
       {
         "g": "μηδὲ"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:8",
-    "trans": "",
+    "trans": "그들 가운데 어떤 자들이 음행하다가 하루에 이만 삼천 명이 쓰러진 것처럼 우리는 음행하지 말자",
     "words": [
       {
         "g": "μηδὲ"
@@ -417,7 +417,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:9",
-    "trans": "",
+    "trans": "그들 가운데 어떤 자들이 시험하다가 뱀들에게 멸망한 것처럼 우리는 그리스도를 시험하지(엑페이라조멘) 말자",
     "words": [
       {
         "g": "μηδὲ"
@@ -463,7 +463,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:10",
-    "trans": "",
+    "trans": "그들 가운데 어떤 자들이 원망하다가(에공귀산) 멸하는 자(올로트류테스)에게 멸망한 것처럼 너희는 원망하지 말라",
     "words": [
       {
         "g": "μηδὲ"
@@ -503,7 +503,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:11",
-    "trans": "",
+    "trans": "그런데 이 일들이 본보기로(튀피코스) 그들에게 일어났고, 세대들의 끝들(텔레 톤 아이오논)이 이른(카테테켄) 우리를 훈계하기(누테시아) 위하여 기록되었다",
     "words": [
       {
         "g": "Ταῦτα"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:12",
-    "trans": "",
+    "trans": "그러므로 서 있다고 생각하는 자는 넘어지지 않도록 조심하라",
     "words": [
       {
         "g": "Ὥστε"
@@ -589,7 +589,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:13",
-    "trans": "",
+    "trans": "사람이 감당할 시험(페이라스모스) 외에는 너희에게 닥친(에일레펜) 것이 없다. 그런데 하나님은 신실하시니, 너희가 감당할 수 있는 것 이상으로 시험받게 두지(에아세이) 않으시고, 오히려 시험과 함께 피할 길(에크바시스)도 내셔서 너희가 견딜(휘페넹케인) 수 있게 하시리라",
     "words": [
       {
         "g": "πειρασμὸς"
@@ -686,7 +686,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:14",
-    "trans": "",
+    "trans": "그러므로 나의 사랑하는 자들아, 우상 숭배(에이돌롤라트리아)를 피하라",
     "words": [
       {
         "g": "Διόπερ,"
@@ -714,7 +714,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:15",
-    "trans": "",
+    "trans": "내가 슬기로운 자들에게 말하듯이 말하니, 내가 말하는 것을 너희가 판단하라",
     "words": [
       {
         "g": "ὡς"
@@ -742,7 +742,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:16",
-    "trans": "",
+    "trans": "우리가 축복하는 축복의 잔(포테리온)은 그리스도의 피에 참여함(코이노니아)이 아니냐? 우리가 떼는(클로멘) 떡은 그리스도의 몸에 참여함이 아니냐?",
     "words": [
       {
         "g": "Τὸ"
@@ -821,7 +821,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:17",
-    "trans": "",
+    "trans": "떡이 하나이므로 많은 우리가 한 몸이니, 이는 우리가 다 한 떡에 함께 참여하기(메테코멘) 때문이다",
     "words": [
       {
         "g": "ὅτι"
@@ -876,7 +876,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:18",
-    "trans": "",
+    "trans": "육을 따른 이스라엘을 보라. 제물들을 먹는 자들은 제단에 참여하는 자들(코이노노이)이 아니냐?",
     "words": [
       {
         "g": "βλέπετε"
@@ -925,7 +925,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:19",
-    "trans": "",
+    "trans": "그러면 내가 무엇을 말하느냐? 우상에게 바쳐진 제물이 무엇이라는 것이냐, 혹은 우상이 무엇이라는 것이냐?",
     "words": [
       {
         "g": "Τί"
@@ -968,7 +968,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:20",
-    "trans": "",
+    "trans": "오히려 그들이 제사하는 것은 귀신들(다이모니아)에게 제사하는 것이요 하나님께 제사하는 것이 아니라는 것이다. 그런데 나는 너희가 귀신들과 참여하는 자들이 되기를 원하지 않는다",
     "words": [
       {
         "g": "ἀλλ᾽"
@@ -1026,7 +1026,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:21",
-    "trans": "",
+    "trans": "너희가 주의 잔과 귀신들의 잔을 함께 마실 수 없고, 주의 식탁(트라페자)과 귀신들의 식탁에 함께 참여할 수 없다",
     "words": [
       {
         "g": "οὐ"
@@ -1081,7 +1081,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:22",
-    "trans": "",
+    "trans": "아니면 우리가 주를 질투하시게 하려느냐(파라젤루멘)? 우리가 그보다 강한 자들이냐?",
     "words": [
       {
         "g": "ἢ"
@@ -1112,7 +1112,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:23",
-    "trans": "",
+    "trans": "\"모든 것이 허락되어 있다.\" 그러나 모든 것이 유익한 것은 아니다. \"모든 것이 허락되어 있다.\" 그러나 모든 것이 세워 주는 것은 아니다",
     "words": [
       {
         "g": "Πάντα"
@@ -1155,7 +1155,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:24",
-    "trans": "",
+    "trans": "아무도 자기의 것을 구하지 말고 다른 사람의 것을 (구하라)",
     "words": [
       {
         "g": "μηδεὶς"
@@ -1186,7 +1186,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:25",
-    "trans": "",
+    "trans": "시장(마켈론)에서 팔리는 것은 무엇이든 양심 때문에 아무것도 묻지 말고(아나크리논테스) 먹으라",
     "words": [
       {
         "g": "Πᾶν"
@@ -1226,7 +1226,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:26",
-    "trans": "",
+    "trans": "이는 \"땅과 거기에 가득한 것(플레로마)이 주의 것\"이기 때문이다",
     "words": [
       {
         "g": "Τοῦ"
@@ -1260,7 +1260,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:27",
-    "trans": "",
+    "trans": "만일 믿지 않는 자들 가운데 누가 너희를 청하여 너희가 가고자 하거든, 너희 앞에 차려 놓은 것은 무엇이든 양심 때문에 아무것도 묻지 말고 먹으라",
     "words": [
       {
         "g": "Εἴ"
@@ -1324,7 +1324,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:28",
-    "trans": "",
+    "trans": "그러나 만일 누가 너희에게 \"이것은 제물로 바쳐진 것(히에로퀴톤)이다\" 하고 말하거든, 알려 준(메뉘산타) 그 사람과 양심 때문에 먹지 말라",
     "words": [
       {
         "g": "ἐὰν"
@@ -1382,7 +1382,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:29",
-    "trans": "",
+    "trans": "내가 말하는 양심은 너 자신의 것이 아니요 다른 사람의 것이다. 이는 어찌하여 나의 자유(엘류테리아)가 다른 사람의 양심에 의하여 판단을 받겠느냐?",
     "words": [
       {
         "g": "συνείδησιν"
@@ -1446,7 +1446,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:30",
-    "trans": "",
+    "trans": "만일 내가 감사함으로(카리티) 참여한다면, 어찌하여 내가 감사하는 것 때문에 비방을 받겠느냐(블라스페무마이)?",
     "words": [
       {
         "g": "εἰ"
@@ -1483,7 +1483,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:31",
-    "trans": "",
+    "trans": "그러므로 너희가 먹든지 마시든지 무엇을 하든지, 모든 것을 하나님의 영광을 위하여 하라",
     "words": [
       {
         "g": "Εἴτε"
@@ -1529,7 +1529,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:32",
-    "trans": "",
+    "trans": "유대인들에게도 헬라인들에게도 하나님의 교회에도 걸림이 없는 자들(아프로스코포이)이 되라",
     "words": [
       {
         "g": "ἀπρόσκοποι"
@@ -1569,7 +1569,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA10'] = [
   },
   {
     "ref": "고린도전서 10:33",
-    "trans": "",
+    "trans": "나도 모든 일에 모든 사람을 기쁘게 하여(아레스코) 나 자신의 유익을 구하지 않고 많은 사람의 유익을 구하는 것같이 하라. 이는 그들이 구원을 받게 하려는 것이다",
     "words": [
       {
         "g": "καθὼς"

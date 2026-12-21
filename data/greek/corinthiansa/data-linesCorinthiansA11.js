@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   {
     "ref": "고린도전서 11:1",
-    "trans": "",
+    "trans": "내가 그리스도를 본받는 자인 것같이 너희는 나를 본받는 자들(미메타이)이 되라",
     "words": [
       {
         "g": "Μιμηταί"
@@ -29,7 +29,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:2",
-    "trans": "",
+    "trans": "그런데 너희가 모든 일에 나를 기억하고(메므네스테), 내가 너희에게 넘겨준 대로 전통들(파라도세이스)을 붙들고 있으므로(카테케테) 내가 너희를 칭찬한다(에파이노)",
     "words": [
       {
         "g": "Ἐπαινῶ"
@@ -78,7 +78,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:3",
-    "trans": "",
+    "trans": "그런데 나는 너희가 알기를 원한다. 모든 남자의 머리(케팔레)는 그리스도시요, 여자의 머리는 남자요, 그리스도의 머리는 하나님이시다",
     "words": [
       {
         "g": "Θέλω"
@@ -154,7 +154,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:4",
-    "trans": "",
+    "trans": "머리에 (무엇을) 쓰고(카타 케팔레스 에콘) 기도하거나 예언하는 남자는 누구든지 자기 머리를 부끄럽게 한다(카타이스퀴네이)",
     "words": [
       {
         "g": "Πᾶς"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:5",
-    "trans": "",
+    "trans": "그러나 머리를 가리지 않고(아카타칼륍토) 기도하거나 예언하는 여자는 누구든지 자기 머리를 부끄럽게 하니, 이는 그것이 머리를 민(엑쉬레메네) 것과 하나요 같은 것이기 때문이다",
     "words": [
       {
         "g": "πᾶσα"
@@ -267,7 +267,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:6",
-    "trans": "",
+    "trans": "이는 만일 여자가 가리지 않으려면 머리털을 깎을 것이요(케이라스토), 깎거나 미는 것이 여자에게 부끄러운 일(아이스크론)이면 가릴 것이기(카타칼륍테스토) 때문이다",
     "words": [
       {
         "g": "εἰ"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:7",
-    "trans": "",
+    "trans": "이는 남자는 하나님의 형상(에이콘)이요 영광이므로 머리를 가려서는 안 되기 때문이다. 그러나 여자는 남자의 영광이다",
     "words": [
       {
         "g": "Ἀνὴρ"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:8",
-    "trans": "",
+    "trans": "이는 남자가 여자로부터 나지 않고 여자가 남자로부터 났기 때문이다",
     "words": [
       {
         "g": "οὐ"
@@ -423,7 +423,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:9",
-    "trans": "",
+    "trans": "또 남자가 여자를 위하여 지음을 받지(에크티스테) 않고 여자가 남자를 위하여 (지음을 받았기) 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:10",
-    "trans": "",
+    "trans": "이 때문에 여자는 천사들로 인하여 머리 위에 권위(엑수시아)를 두어야 한다",
     "words": [
       {
         "g": "διὰ"
@@ -515,7 +515,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:11",
-    "trans": "",
+    "trans": "그러나 주 안에서는 남자 없이 여자만 있지 않고, 여자 없이 남자만 있지 않다",
     "words": [
       {
         "g": "Πλὴν"
@@ -555,7 +555,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:12",
-    "trans": "",
+    "trans": "이는 여자가 남자로부터 난 것같이, 그와 같이 남자도 여자를 통하여 났기 때문이다. 그런데 모든 것은 하나님으로부터 났다",
     "words": [
       {
         "g": "ὥσπερ"
@@ -622,7 +622,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:13",
-    "trans": "",
+    "trans": "너희 스스로 판단하라. 여자가 가리지 않고 하나님께 기도하는 것이 마땅하냐(프레폰)?",
     "words": [
       {
         "g": "Ἐν"
@@ -662,7 +662,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:14",
-    "trans": "",
+    "trans": "본성(퓌시스) 자체도 너희에게 가르치지 않느냐? 남자가 긴 머리를 하면(코마) 그에게 부끄러움(아티미아)이 되나",
     "words": [
       {
         "g": "οὐδὲ"
@@ -711,7 +711,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:15",
-    "trans": "",
+    "trans": "여자가 긴 머리를 하면 그녀에게 영광이 된다. 이는 긴 머리털(코메)이 덮는 옷(페리볼라이온) 대신 그녀에게 주어졌기 때문이다",
     "words": [
       {
         "g": "γυνὴ"
@@ -760,7 +760,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:16",
-    "trans": "",
+    "trans": "그러나 만일 누가 다투기를 좋아하는 자(필로네이코스)로 보이려 하면, 우리에게는 이런 관습(쉬네테이아)이 없고 하나님의 교회들에도 없다",
     "words": [
       {
         "g": "Εἰ"
@@ -815,7 +815,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:17",
-    "trans": "",
+    "trans": "그런데 내가 이것을 지시하면서(파랑겔론) 칭찬하지 않는 것은, 너희가 모이는(쉬네르케스테) 것이 더 나은 쪽으로가 아니라 더 못한 쪽으로 되기 때문이다",
     "words": [
       {
         "g": "Τοῦτο"
@@ -867,7 +867,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:18",
-    "trans": "",
+    "trans": "이는 먼저, 너희가 교회로 모일 때에 너희 가운데 분열들(스키스마타)이 있다는 말을 듣고, 내가 어느 정도(메로스 티) 믿기 때문이다",
     "words": [
       {
         "g": "πρῶτον"
@@ -922,7 +922,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:19",
-    "trans": "",
+    "trans": "이는 너희 가운데 파당들(하이레세이스)도 있어야 너희 가운데 인정받은 자들(도키모이)이 드러날 것이기 때문이다",
     "words": [
       {
         "g": "δεῖ"
@@ -974,7 +974,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:20",
-    "trans": "",
+    "trans": "그러므로 너희가 한곳에 모여도 주의 만찬(퀴리아콘 데이프논)을 먹는 것이 아니다",
     "words": [
       {
         "g": "Συνερχομένων"
@@ -1014,7 +1014,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:21",
-    "trans": "",
+    "trans": "이는 먹을 때에 각 사람이 자기 만찬을 먼저 가져다 먹으므로(프롤람바네이), 어떤 사람은 주리고 어떤 사람은 취하기(메뛰에이) 때문이다",
     "words": [
       {
         "g": "ἕκαστος"
@@ -1069,7 +1069,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:22",
-    "trans": "",
+    "trans": "너희에게 먹고 마실 집이 없느냐? 혹은 너희가 하나님의 교회를 업신여기고(카타프로네이테), 가지지 못한 자들을 부끄럽게 하느냐? 내가 너희에게 무엇을 말하랴? 너희를 칭찬하랴? 이 일에는 칭찬하지 않는다",
     "words": [
       {
         "g": "μὴ"
@@ -1166,7 +1166,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:23",
-    "trans": "",
+    "trans": "이는 내가 주께로부터 받은(파렐라본) 것을 너희에게도 넘겨주었기(파레도카) 때문이니, 곧 주 예수께서 넘겨지시던 밤에 떡을 취하시고",
     "words": [
       {
         "g": "Ἐγὼ"
@@ -1236,7 +1236,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:24",
-    "trans": "",
+    "trans": "감사하신 후에 떼시고 말씀하셨다. \"이것은 너희를 위한 나의 몸이다. 이것을 행하여 나를 기억하라(아남네시스)\"",
     "words": [
       {
         "g": "καὶ"
@@ -1300,7 +1300,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:25",
-    "trans": "",
+    "trans": "그와 같이 만찬 후에 잔도 (취하시고) 말씀하셨다. \"이 잔은 나의 피 안에 있는 새 언약(카이네 디아테케)이다. 이것을 행하여, 너희가 마실 때마다 나를 기억하라\"",
     "words": [
       {
         "g": "ὡσαύτως"
@@ -1391,7 +1391,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:26",
-    "trans": "",
+    "trans": "이는 너희가 이 떡을 먹고 잔을 마실 때마다 주께서 오실 때까지 주의 죽음을 전하는(카탕겔레테) 것이기 때문이다",
     "words": [
       {
         "g": "ὁσάκις"
@@ -1455,7 +1455,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:27",
-    "trans": "",
+    "trans": "그러므로 누구든지 합당하지 않게(아낙시오스) 주의 떡을 먹거나 잔을 마시면 주의 몸과 피에 대하여 죄가 있으리라(에노코스)",
     "words": [
       {
         "g": "Ὥστε"
@@ -1528,7 +1528,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:28",
-    "trans": "",
+    "trans": "그런데 사람은 자기를 시험하고(도키마제토), 그렇게 하여 그 떡에서 먹고 그 잔에서 마시라",
     "words": [
       {
         "g": "δοκιμαζέτω"
@@ -1580,7 +1580,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:29",
-    "trans": "",
+    "trans": "이는 몸을 분별하지(디아크리논) 못하고 먹고 마시는 자는 자기에게 심판(크리마)을 먹고 마시는 것이기 때문이다",
     "words": [
       {
         "g": "ὁ"
@@ -1629,7 +1629,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:30",
-    "trans": "",
+    "trans": "이 때문에 너희 가운데 약한 자와 병든 자(아르로스토이)가 많고, 잠든(코이몬타이) 자도 적지 않다(히카노이)",
     "words": [
       {
         "g": "διὰ"
@@ -1669,7 +1669,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:31",
-    "trans": "",
+    "trans": "그런데 만일 우리가 우리 자신을 분별하였더라면 판단을 받지 않았을 것이다",
     "words": [
       {
         "g": "Εἰ"
@@ -1697,7 +1697,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:32",
-    "trans": "",
+    "trans": "그러나 우리가 주께 판단을 받는 것은 징계를 받는(파이듀오메타) 것이니, 이는 우리가 세상과 함께 정죄를 받지 않게 하려는 것이다",
     "words": [
       {
         "g": "κρινόμενοι"
@@ -1740,7 +1740,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:33",
-    "trans": "",
+    "trans": "그러므로 내 형제들아, 너희가 먹으러 모일 때에 서로 기다리라(엑데케스테)",
     "words": [
       {
         "g": "Ὥστε,"
@@ -1774,7 +1774,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA11'] = [
   },
   {
     "ref": "고린도전서 11:34",
-    "trans": "",
+    "trans": "만일 누가 주리거든 집에서 먹으라. 이는 너희가 심판을 받으러 모이지 않게 하려는 것이다. 그리고 나머지 일들은 내가 갈 때에 지시하리라(디아탁소마이)",
     "words": [
       {
         "g": "εἴ"

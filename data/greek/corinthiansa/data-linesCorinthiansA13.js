@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   {
     "ref": "고린도전서 13:1",
-    "trans": "",
+    "trans": "내가 사람들의 방언들과 천사들의 (방언들로) 말할지라도 사랑(아가페)이 없으면, 나는 울리는 구리(칼코스 에콘)나 요란한 꽹과리(퀌발론 알랄라존)가 되었다",
     "words": [
       {
         "g": "Ἐὰν"
@@ -68,7 +68,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:2",
-    "trans": "",
+    "trans": "그리고 내가 예언을 가지고 모든 비밀과 모든 지식을 알고, 산들을 옮길(메티스타나이) 만큼 모든 믿음을 가지고 있을지라도 사랑이 없으면, 나는 아무것도 아니다",
     "words": [
       {
         "g": "καὶ"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:3",
-    "trans": "",
+    "trans": "그리고 내가 나의 모든 소유를 나누어 먹이고(프소미소), 자랑하려고 내 몸을 넘겨줄지라도 사랑이 없으면, 나에게 아무 유익(오펠루마이)이 없다",
     "words": [
       {
         "g": "κἂν"
@@ -226,7 +226,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:4",
-    "trans": "",
+    "trans": "사랑은 오래 참고(마크로튀메이), 사랑은 친절하며(크레스튜에타이), 시기하지(젤로이) 않는다. 사랑은 뽐내지(페르페류에타이) 않고, 교만하지(퓌시우타이) 않으며",
     "words": [
       {
         "g": "Ἡ"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:5",
-    "trans": "",
+    "trans": "무례히 행하지(아스케모네이) 않고, 자기의 것을 구하지 않으며, 성내지(파록쉬네타이) 않고, 악을 따져 두지(로기제타이) 않으며",
     "words": [
       {
         "g": "οὐκ"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:6",
-    "trans": "",
+    "trans": "불의(아디키아)를 기뻐하지 않고, 진리와 함께 기뻐한다(쉉카이레이)",
     "words": [
       {
         "g": "οὐ"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:7",
-    "trans": "",
+    "trans": "모든 것을 덮어 주고(스테게이), 모든 것을 믿으며, 모든 것을 바라고, 모든 것을 견딘다(휘포메네이)",
     "words": [
       {
         "g": "πάντα"
@@ -383,7 +383,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:8",
-    "trans": "",
+    "trans": "사랑은 결코 떨어지지(핍테이) 않는다. 그러나 예언들도 폐하여지고(카타르게테손타이), 방언들도 그치고(파우손타이), 지식도 폐하여지리라",
     "words": [
       {
         "g": "Ἡ"
@@ -432,7 +432,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:9",
-    "trans": "",
+    "trans": "이는 우리가 부분적으로(엑 메루스) 알고 부분적으로 예언하기 때문이다",
     "words": [
       {
         "g": "ἐκ"
@@ -463,7 +463,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:10",
-    "trans": "",
+    "trans": "그러나 온전한 것(토 텔레이온)이 올 때에는 부분적인 것이 폐하여지리라",
     "words": [
       {
         "g": "ὅταν"
@@ -497,7 +497,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:11",
-    "trans": "",
+    "trans": "내가 어린아이(네피오스)였을 때에는 어린아이처럼 말하고 어린아이처럼 생각하고 어린아이처럼 헤아렸으나, 어른(아네르)이 되어서는 어린아이의 것들을 버렸다(카테르게카)",
     "words": [
       {
         "g": "Ὅτε"
@@ -561,7 +561,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:12",
-    "trans": "",
+    "trans": "이는 우리가 지금은 거울(에소프트론)을 통하여 희미하게(엔 아이니그마티) 보나, 그때에는 얼굴과 얼굴을 마주하여 볼 것이기 때문이다. 지금은 내가 부분적으로 아나, 그때에는 내가 알려진 것같이 온전히 알리라(에피그노소마이)",
     "words": [
       {
         "g": "βλέπομεν"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesCorinthiansA13'] = [
   },
   {
     "ref": "고린도전서 13:13",
-    "trans": "",
+    "trans": "그런데 이제 믿음, 소망, 사랑, 이 셋은 남아 있다(메네이). 그러나 이것들 가운데 가장 큰 것은 사랑이다",
     "words": [
       {
         "g": "Νυνὶ"
