@@ -10,6 +10,8 @@
 //   (예전 형식 vocabData␟작품␟권 = 권 배열 통째도 읽는다. 새로 올릴 때 예전 행은 지워진다)
 //   vocabMemorized␟작품␟권␟ref::wIdx → {g2k, k2g} (또는 예전 true)
 //   vocabSrs␟작품␟권␟ref::wIdx       → {g2k:{b,m,due,t}, k2g:…}
+//   vocabScore␟작품␟권␟ref::wIdx     → 암기 점수 [p, s, 분, k, m, 기기, 시도, 맞힘, …] (IndexedDB classicsUserData/kv 'vocabScore', srs/model.js).
+//                                       받을 때 덮어쓰지 않고 합친다(SJ_score.mergeRows). 지우는 행은 보내지 않는다
 //   vocabLog␟YYYY-MM-DD              → [학습 수, 정답 수]
 //   bookmarks␟칸::ref                 → {t}
 //   userLines␟데이터변수␟ref           → 행 객체 (IndexedDB classicsUserData/kv 'userLines')
@@ -17,7 +19,7 @@
 export const SEP = '\u001f';
 export const PREFIX_KEYS = ['memo::', 'memoc::', 'memof::', 'scan::', 'mytrans::'];
 export const BOOK_ARRAY_KEYS = ['vocabData', 'vocabQuizSessions'];
-export const BOOK_MAP_KEYS = ['vocabMemorized', 'vocabSrs'];
+export const BOOK_MAP_KEYS = ['vocabMemorized', 'vocabSrs', 'vocabScore'];
 export const FLAT_MAP_KEYS = ['vocabLog', 'bookmarks'];
 export const USER_LINES_KEY = 'userLines';
 export const MAX_KEY = 512;
