@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   {
     "ref": "히브리서 3:1",
-    "trans": "",
+    "trans": "그러므로 하늘의 부르심에 함께 참여한 자들(메토코이)인 거룩한 형제들아, 우리가 고백하는(호몰로기아) 사도요 대제사장이신 예수를 깊이 생각하라(카타노에사테)",
     "words": [
       {
         "g": "Ὅθεν,"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:2",
-    "trans": "",
+    "trans": "그는 모세가 하나님의 온 집에서 그러하였던 것같이 자기를 세우신 이에게 신실하셨다",
     "words": [
       {
         "g": "πιστὸν"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:3",
-    "trans": "",
+    "trans": "이는 집을 지은 자(카타스큐아사스)가 집보다 더 큰 존귀를 가지는 것만큼, 이분이 모세보다 더 큰 영광을 받기에 합당하게 여겨지셨기(에크시오타이) 때문이다",
     "words": [
       {
         "g": "Πλείονος"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:4",
-    "trans": "",
+    "trans": "이는 모든 집은 누군가에 의하여 지어지나, 만물을 지으신 이는 하나님이시기 때문이다",
     "words": [
       {
         "g": "πᾶς"
@@ -200,7 +200,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:5",
-    "trans": "",
+    "trans": "그리고 모세는 장차 말씀하실 것들을 증언하기 위하여 하나님의 온 집에서 섬기는 자(테라폰)로서 신실하였고",
     "words": [
       {
         "g": "Καὶ"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:6",
-    "trans": "",
+    "trans": "그리스도께서는 아들로서 그의 집을 맡아 (신실하셨으니), 우리가 그 집이니, 우리가 담대함(파르레시아)과 소망의 자랑을 굳게 붙들면(카타스코멘) 그러하다",
     "words": [
       {
         "g": "Χριστὸς"
@@ -322,7 +322,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:7",
-    "trans": "",
+    "trans": "그러므로 성령께서 말씀하시는 것과 같으니 \"오늘 너희가 그의 음성을 듣거든",
     "words": [
       {
         "g": "Διό,"
@@ -368,7 +368,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:8",
-    "trans": "",
+    "trans": "광야에서 시험하던 날에 거역할 때(파라피크라스모스)와 같이 너희 마음을 완고하게 하지(스클레뤼네테) 말라",
     "words": [
       {
         "g": "μὴ"
@@ -426,7 +426,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:9",
-    "trans": "",
+    "trans": "거기서 너희 조상들이 나를 시험하여 시험해 보았고(엔 도키마시아) 사십 년 동안 나의 일들을 보았다",
     "words": [
       {
         "g": "οὗ"
@@ -469,7 +469,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:10",
-    "trans": "",
+    "trans": "그러므로 내가 이 세대에게 노하여(프로소크티사) 말하였다. '그들은 항상 마음이 미혹되어 있고, 그들은 나의 길들을 알지 못하였다'",
     "words": [
       {
         "g": "τεσσεράκοντα"
@@ -536,7 +536,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:11",
-    "trans": "",
+    "trans": "그래서 내가 노하여 맹세하기를 '그들이 결코 나의 안식(카타파우시스)에 들어오지 못하리라' 하였다\" 하셨다",
     "words": [
       {
         "g": "ὡς"
@@ -579,7 +579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:12",
-    "trans": "",
+    "trans": "형제들아, 너희 가운데 누구든지 믿지 않는 악한 마음을 품어 살아 계신 하나님에게서 떨어져 나가는(아포스테나이) 일이 없도록 조심하라",
     "words": [
       {
         "g": "Βλέπετε,"
@@ -634,7 +634,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:13",
-    "trans": "",
+    "trans": "오직 \"오늘\"이라 일컫는 동안에 날마다 서로 권하여, 너희 가운데 아무도 죄의 속임(아파테)으로 완고하게 되지 않게 하라",
     "words": [
       {
         "g": "ἀλλὰ"
@@ -701,7 +701,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:14",
-    "trans": "",
+    "trans": "이는 우리가 처음의 확신(아르케 테스 휘포스타세오스)을 끝까지 굳게 붙들면 그리스도와 함께 참여한 자들이 되었기 때문이다",
     "words": [
       {
         "g": "Μέτοχοι"
@@ -750,7 +750,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:15",
-    "trans": "",
+    "trans": "\"오늘 너희가 그의 음성을 듣거든, 거역할 때와 같이 너희 마음을 완고하게 하지 말라\" 하였으니",
     "words": [
       {
         "g": "ἐν"
@@ -811,7 +811,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:16",
-    "trans": "",
+    "trans": "이는 누가 듣고도 거역하였느냐(파레피크라난)? 모세를 통하여 이집트에서 나온 모든 자가 아니냐?",
     "words": [
       {
         "g": "Τίνες"
@@ -857,7 +857,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:17",
-    "trans": "",
+    "trans": "그리고 그가 누구에게 사십 년 동안 노하셨느냐? 죄를 지은 자들, 곧 그 시체들(콜라)이 광야에 엎드러진 자들에게가 아니냐?",
     "words": [
       {
         "g": "τίσιν"
@@ -909,7 +909,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:18",
-    "trans": "",
+    "trans": "그리고 그가 누구에게 그의 안식에 들어오지 못하리라고 맹세하셨느냐? 순종하지 않은 자들에게가 아니냐?",
     "words": [
       {
         "g": "τίσιν"
@@ -955,7 +955,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews3'] = [
   },
   {
     "ref": "히브리서 3:19",
-    "trans": "",
+    "trans": "그리하여 우리는 그들이 믿지 않음(아피스티아) 때문에 들어갈 수 없었던 것을 본다",
     "words": [
       {
         "g": "καὶ"

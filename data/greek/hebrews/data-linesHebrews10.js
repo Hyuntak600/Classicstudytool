@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   {
     "ref": "히브리서 10:1",
-    "trans": "",
+    "trans": "이는 율법은 장차 올 좋은 것들의 그림자를 가지고 있을 뿐 그것들의 실체의 형상(에이콘) 자체는 아니므로, 해마다 계속하여(에이스 토 디에네케스) 드리는 같은 제물들로는 나아오는 자들을 결코 온전하게 할 수 없기 때문이다",
     "words": [
       {
         "g": "Σκιὰν"
@@ -98,7 +98,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:2",
-    "trans": "",
+    "trans": "그렇지 않으면 섬기는 자들이 한 번 깨끗하게 되어 더 이상 죄에 대한 양심(쉬네이데시스)이 없을 것이므로 제물 드리는 일이 그쳐지지 않았겠느냐?",
     "words": [
       {
         "g": "ἐπεὶ"
@@ -153,7 +153,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:3",
-    "trans": "",
+    "trans": "그러나 이 제물들로 해마다 죄를 생각나게 함(아남네시스)이 있다",
     "words": [
       {
         "g": "Ἀλλ᾽"
@@ -181,7 +181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:4",
-    "trans": "",
+    "trans": "이는 황소들과 염소들의 피가 죄들을 없앨(아파이레인) 수 없기 때문이다",
     "words": [
       {
         "g": "ἀδύνατον"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:5",
-    "trans": "",
+    "trans": "그러므로 그가 세상에 들어오실 때에 말씀하신다. \"당신이 제물과 예물을 원하지 않으시고 오직 나를 위하여 한 몸을 예비하셨습니다(카테르티소)",
     "words": [
       {
         "g": "Διὸ"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:6",
-    "trans": "",
+    "trans": "당신이 번제들(홀로카우토마타)과 속죄제들을 기뻐하지 않으셨습니다",
     "words": [
       {
         "g": "Ὁλοκαυτώματα"
@@ -289,7 +289,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:7",
-    "trans": "",
+    "trans": "그때에 내가 말하였습니다. '보소서, 하나님이여, 내가 당신의 뜻을 행하러 왔습니다(헤코). 두루마리 책(케팔리스 비블리우)에 나에 관하여 기록된 대로입니다'\"",
     "words": [
       {
         "g": "Τότε"
@@ -347,7 +347,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:8",
-    "trans": "",
+    "trans": "위에서 \"당신이 제물과 예물과 번제들과 속죄제들을 원하지도 기뻐하지도 않으셨습니다\" 하신 후에 — 이것들은 율법을 따라 드리는 것이다 —",
     "words": [
       {
         "g": "Ἀνώτερον"
@@ -411,7 +411,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:9",
-    "trans": "",
+    "trans": "그때에 \"보소서, 내가 당신의 뜻을 행하러 왔습니다\" 하셨으니, 그는 첫째 것을 폐하시고(아나이레이) 둘째 것을 세우신다",
     "words": [
       {
         "g": "τότε"
@@ -466,7 +466,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:10",
-    "trans": "",
+    "trans": "이 뜻을 따라 예수 그리스도의 몸을 단번에 드리심(프로스포라)을 통하여 우리가 거룩하게 되었다(헤기아스메노이)",
     "words": [
       {
         "g": "ἐν"
@@ -512,7 +512,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:11",
-    "trans": "",
+    "trans": "그리고 모든 제사장은 날마다 서서 섬기며 죄들을 결코 없앨(페리엘레인) 수 없는 같은 제물들을 여러 번 드리나",
     "words": [
       {
         "g": "Καὶ"
@@ -576,7 +576,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:12",
-    "trans": "",
+    "trans": "이분은 죄들을 위하여 한 제물을 드리신 후에 영원히(에이스 토 디에네케스) 하나님 오른편에 앉으셔서",
     "words": [
       {
         "g": "οὗτος"
@@ -628,7 +628,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:13",
-    "trans": "",
+    "trans": "그 후로는 그의 원수들이 그의 발판이 되기까지 기다리신다(엑데코메노스)",
     "words": [
       {
         "g": "τὸ"
@@ -671,7 +671,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:14",
-    "trans": "",
+    "trans": "이는 그가 한 제물로 거룩하게 되는 자들을 영원히 온전하게 하셨기(테텔레이오켄) 때문이다",
     "words": [
       {
         "g": "μιᾷ"
@@ -705,7 +705,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:15",
-    "trans": "",
+    "trans": "그리고 성령께서도 우리에게 증언하신다. 이는 먼저 말씀하시기를",
     "words": [
       {
         "g": "Μαρτυρεῖ"
@@ -748,7 +748,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:16",
-    "trans": "",
+    "trans": "\"그 날들 후에 내가 그들과 맺을 언약이 이것이다. 주께서 말씀하신다. 내가 나의 법들을 그들의 마음에 두고 그들의 생각에 그것들을 기록하리라\" 하신 후에",
     "words": [
       {
         "g": "Αὕτη"
@@ -833,7 +833,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:17",
-    "trans": "",
+    "trans": "\"그리고 그들의 죄들과 그들의 불법들을 내가 다시는 결코 기억하지 않으리라\" 하셨기 때문이다",
     "words": [
       {
         "g": "Καὶ"
@@ -876,7 +876,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:18",
-    "trans": "",
+    "trans": "그런데 이것들의 용서가 있는 곳에는 더 이상 죄를 위하여 드리는 것이 없다",
     "words": [
       {
         "g": "Ὅπου"
@@ -907,7 +907,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:19",
-    "trans": "",
+    "trans": "그러므로 형제들아, 우리가 예수의 피 안에서 성소에 들어갈(에이소도스) 담대함을 얻었으니",
     "words": [
       {
         "g": "Ἔχοντες"
@@ -953,7 +953,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:20",
-    "trans": "",
+    "trans": "그 길은 그가 우리를 위하여 휘장, 곧 그의 육체를 통하여 열어 놓으신(에네카이니센) 새롭고(프로스파토스) 살아 있는 길이다",
     "words": [
       {
         "g": "ἣν"
@@ -1005,7 +1005,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:21",
-    "trans": "",
+    "trans": "그리고 하나님의 집을 다스리는 큰 제사장이 계시니",
     "words": [
       {
         "g": "καὶ"
@@ -1036,7 +1036,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:22",
-    "trans": "",
+    "trans": "우리가 마음에 뿌림을 받아(레란티스메노이) 악한 양심에서 벗어나고 몸을 맑은 물로 씻고(렐루스메노이), 참된 마음과 믿음의 온전한 확신(플레로포리아)으로 나아가자",
     "words": [
       {
         "g": "προσερχώμεθα"
@@ -1100,7 +1100,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:23",
-    "trans": "",
+    "trans": "소망의 고백을 흔들림 없이(아클리네) 굳게 붙들자. 이는 약속하신 이는 신실하시기 때문이다",
     "words": [
       {
         "g": "Κατέχωμεν"
@@ -1137,7 +1137,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:24",
-    "trans": "",
+    "trans": "그리고 서로 돌아보아(카타노오멘) 사랑과 선한 행위들을 북돋우자(에이스 파록쉬스몬)",
     "words": [
       {
         "g": "καὶ"
@@ -1171,7 +1171,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:25",
-    "trans": "",
+    "trans": "어떤 자들의 습관(에토스)과 같이 우리가 함께 모이는 것(에피쉬나고게)을 버리지 말고, 오히려 서로 권하되, 그 날이 가까워지는 것을 볼수록 더욱 그리하자",
     "words": [
       {
         "g": "μὴ"
@@ -1232,7 +1232,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:26",
-    "trans": "",
+    "trans": "이는 우리가 진리를 아는 지식을 받은 후에 고의로(헤쿠시오스) 죄를 짓고 있으면, 더 이상 죄들을 위한 제물이 남아 있지 않고",
     "words": [
       {
         "g": "Ἑκουσίως"
@@ -1287,7 +1287,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:27",
-    "trans": "",
+    "trans": "오직 심판에 대한 어떤 무서운 기다림(엑도케)과 대적하는 자들(휘페난티오이)을 삼킬 맹렬한 불(퓌로스 젤로스)만 있기 때문이다",
     "words": [
       {
         "g": "φοβερὰ"
@@ -1330,7 +1330,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:28",
-    "trans": "",
+    "trans": "모세의 율법을 저버린(아테테사스) 자도 두세 증인의 말로 불쌍히 여김(오이크티르모이)을 받지 못하고 죽었거든",
     "words": [
       {
         "g": "ἀθετήσας"
@@ -1373,7 +1373,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:29",
-    "trans": "",
+    "trans": "하물며 하나님의 아들을 짓밟고(카타파테사스), 자기를 거룩하게 한 언약의 피를 부정한 것(코이논)으로 여기고, 은혜의 성령을 모욕한(에뉘브리사스) 자가 얼마나 더 무거운 형벌(티모리아)을 받기에 합당하다고 생각하느냐?",
     "words": [
       {
         "g": "πόσῳ"
@@ -1461,7 +1461,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:30",
-    "trans": "",
+    "trans": "이는 \"원수 갚는 것은 나의 것이니 내가 갚으리라\" 하시고, 또다시 \"주께서 그의 백성을 심판하시리라\" 하신 이를 우리가 알기 때문이다",
     "words": [
       {
         "g": "Οἴδαμεν"
@@ -1513,7 +1513,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:31",
-    "trans": "",
+    "trans": "살아 계신 하나님의 손에 빠지는 것은 무서운 일(포베론)이다",
     "words": [
       {
         "g": "φοβερὸν"
@@ -1541,7 +1541,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:32",
-    "trans": "",
+    "trans": "그러나 너희가 빛을 받은 후에 고난의 큰 싸움(아틀레시스)을 견디어 낸 이전의 날들을 기억하라",
     "words": [
       {
         "g": "Ἀναμιμνῄσκεσθε"
@@ -1584,7 +1584,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:33",
-    "trans": "",
+    "trans": "한편으로는 비방들과 환난들로 구경거리가 되었고(테아트리조메노이), 한편으로는 이런 일을 당하는 자들과 함께 참여하는 자들이 되었다",
     "words": [
       {
         "g": "τοῦτο"
@@ -1633,7 +1633,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:34",
-    "trans": "",
+    "trans": "이는 너희가 갇힌 자들을 함께 동정하였고(쉬네파테사테), 너희가 더 좋고 영원히 남아 있는 소유(휘파르크시스)가 있는 줄을 알아서 너희 재산을 빼앗기는 것(하르파게)도 기쁨으로 받아들였기 때문이다",
     "words": [
       {
         "g": "καὶ"
@@ -1703,7 +1703,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:35",
-    "trans": "",
+    "trans": "그러므로 너희의 담대함을 버리지(아포발레테) 말라. 그것은 큰 상(미스타포도시아)을 가져온다",
     "words": [
       {
         "g": "Μὴ"
@@ -1740,7 +1740,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:36",
-    "trans": "",
+    "trans": "이는 너희가 하나님의 뜻을 행한 후에 약속을 받기(코미세스테) 위하여 인내가 필요하기 때문이다",
     "words": [
       {
         "g": "ὑπομονῆς"
@@ -1786,7 +1786,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:37",
-    "trans": "",
+    "trans": "이는 \"잠시 잠깐(미크론 호손 호손) 후면 오실 이가 오시리니 지체하지(크로니세이) 않으시리라",
     "words": [
       {
         "g": "ἔτι"
@@ -1826,7 +1826,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:38",
-    "trans": "",
+    "trans": "그러나 나의 의인은 믿음으로부터 살리라. 그리고 만일 그가 뒤로 물러가면(휘포스테일레타이) 나의 혼이 그를 기뻐하지 않으리라\" 하였기 때문이다",
     "words": [
       {
         "g": "ὁ"
@@ -1884,7 +1884,7 @@ window.__RAW_CHAPTER_DATA['data-linesHebrews10'] = [
   },
   {
     "ref": "히브리서 10:39",
-    "trans": "",
+    "trans": "그러나 우리는 뒤로 물러가 멸망에 이르는 자들이 아니요, 믿어서 혼을 얻는(에이스 페리포이에신 프쉬케스) 자들이다",
     "words": [
       {
         "g": "Ἡμεῖς"
