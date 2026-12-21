@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   {
     "ref": "시편 63:1",
-    "trans": "",
+    "trans": "다윗의 노래, 그가 유다 광야에 있을 때에.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -25,7 +25,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:2",
-    "trans": "",
+    "trans": "하나님이여, 당신은 나의 하나님(엘리)이시니, 내가 당신을 간절히 찾습니다(아샤하레카). 나의 영혼(나프쉬)이 당신을 목말라하고, 나의 육체가 당신을 그리워합니다(카마), 물이 없어 메마르고 지친 땅에서.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -71,7 +71,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:3",
-    "trans": "",
+    "trans": "그렇게 성소에서 내가 당신을 바라보았으니, 당신의 힘과 당신의 영광을 보려는 것이었습니다.",
     "words": [
       {
         "g": "כֵּן"
@@ -96,7 +96,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:4",
-    "trans": "",
+    "trans": "당신의 인애(헤세드)가 생명보다 낫기 때문에, 나의 입술이 당신을 칭송하리이다(예샤브흐눈카).",
     "words": [
       {
         "g": "כִּי־טוֹב"
@@ -118,7 +118,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:5",
-    "trans": "",
+    "trans": "그렇게 내가 나의 생명 동안에 당신을 송축하고, 당신의 이름으로 나의 손바닥들을 들리이다.",
     "words": [
       {
         "g": "כֵּן"
@@ -143,7 +143,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:6",
-    "trans": "",
+    "trans": "기름과 기름진 것(헬레브 와데셴)으로 배부르듯이 나의 영혼이 배부르리니, 환호의 입술로 나의 입이 찬양하리이다.",
     "words": [
       {
         "g": "כְּמוֹ"
@@ -174,7 +174,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:7",
-    "trans": "",
+    "trans": "내가 나의 잠자리 위에서 당신을 기억할 때에, 밤의 파수들(아쉬무로트) 동안 당신을 읊조립니다.",
     "words": [
       {
         "g": "אִם־זְכַרְתִּיךָ"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:8",
-    "trans": "",
+    "trans": "당신께서 나의 도움이 되셨으니, 당신의 날개들의 그늘에서 내가 환호하리이다.",
     "words": [
       {
         "g": "כִּי־הָיִיתָ"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:9",
-    "trans": "",
+    "trans": "나의 영혼이 당신의 뒤에 붙었으니(다브카), 당신의 오른손이 나를 붙드십니다.",
     "words": [
       {
         "g": "דָּבְקָה"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:10",
-    "trans": "",
+    "trans": "그러나 그들은 멸망을 위하여(레쇼아) 나의 영혼을 찾으니, 그들이 땅의 깊은 곳들로 들어가리이다.",
     "words": [
       {
         "g": "וְהֵמָּה"
@@ -271,7 +271,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:11",
-    "trans": "",
+    "trans": "그들이 칼의 손에 쏟아지리니(얏기루후), 그들이 여우들(슈알림)의 몫이 되리이다.",
     "words": [
       {
         "g": "יַגִּירֻהוּ"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms63'] = [
   },
   {
     "ref": "시편 63:12",
-    "trans": "",
+    "trans": "그러나 왕은 하나님 안에서 기뻐하리니, 그를 두고 맹세하는 모든 자가 자랑하리라. 거짓을 말하는 자들의 입이 막히리라.",
     "words": [
       {
         "g": "וְהַמֶּלֶךְ"
