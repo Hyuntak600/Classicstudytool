@@ -264,7 +264,7 @@ export async function pull(request, env, url) {
   }
   const since = Math.max(0, parseInt(url.searchParams.get('since') || '0', 10) || 0);
   if (since >= u.rev) return json({ rev: u.rev, mig: u.mig, items: [], next: u.rev, more: false });   // 바뀐 것 없음: users 1행만 읽고 끝
-  const res = await env.DB.prepare('SELECT k, v, rev, deleted FROM user_kv WHERE user_id = ? AND rev > ? ORDER BY rev LIMIT ?')
+  const res = await env.DB.prepare('SELECT k, v, rev, deleted, updated_at FROM user_kv WHERE user_id = ? AND rev > ? ORDER BY rev LIMIT ?')
     .bind(u.id, since, PULL_LIMIT + 1).all();
   let items = res.results || [], more = false, next = u.rev;
   if (items.length > PULL_LIMIT) {
@@ -274,7 +274,7 @@ export async function pull(request, env, url) {
     items = items.slice(0, PULL_LIMIT).filter(r => r.rev < lastRev);
     next = lastRev - 1;
   }
-  return json({ rev: u.rev, mig: u.mig, items: items.map(r => ({ k: r.k, v: r.v, rev: r.rev, deleted: !!r.deleted })), next, more });
+  return json({ rev: u.rev, mig: u.mig, items: items.map(r => ({ k: r.k, v: r.v, rev: r.rev, deleted: !!r.deleted, t: r.updated_at || 0 })), next, more });
 }
 
 // POST /api/sync  { mig:[...], items:[{k, v} | {k, deleted:true}] }  → { rev }
