@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesLamentations3'] = [
   },
   {
     "ref": "예레미야애가 3:23",
-    "trans": "아침마다 새로우니, 주의 신실하심(에무나테카)이 크도다",
+    "trans": "아침마다 새로우니, 주의 신실하심(에무나테카)이 크다",
     "words": [
       {
         "g": "חֲדָשִׁים"
