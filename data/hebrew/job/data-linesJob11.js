@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   {
     "ref": "욥기 11:1",
-    "trans": "",
+    "trans": "그리고 나아마 사람 소발이 대답하여 말하였다",
     "words": [
       {
         "g": "וַיַּעַן"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:2",
-    "trans": "",
+    "trans": "\"말들이 많은데 대답하지 않겠느냐? 입술의 사람이 의롭다 함을 받겠느냐?",
     "words": [
       {
         "g": "הֲרֹב"
@@ -50,7 +50,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:3",
-    "trans": "",
+    "trans": "너의 헛소리(바데카)가 사람들을 잠잠하게 하겠느냐? 네가 비웃는데 너를 부끄럽게 할 자가 없겠느냐?",
     "words": [
       {
         "g": "בַּדֶּיךָ"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:4",
-    "trans": "",
+    "trans": "네가 말하기를 '나의 가르침(리키)은 깨끗하고, 나는 당신의 눈에 정결하다' 하는구나.",
     "words": [
       {
         "g": "וַתֹּאמֶר"
@@ -100,7 +100,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:5",
-    "trans": "",
+    "trans": "그러나 오, 하나님(엘로아흐)이 말씀하시고, 너를 향하여 그의 입술을 여신다면!",
     "words": [
       {
         "g": "וְאוּלָם"
@@ -128,7 +128,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:6",
-    "trans": "",
+    "trans": "그리고 지혜의 숨겨진 것들을 너에게 알리시면, 성공(투시야)에는 두 겹이 있음을 (알리라). 그러면 하나님(엘로아흐)이 너의 죄악(아우온)의 일부를 잊으심을 알라.",
     "words": [
       {
         "g": "וְיַגֶּד־לְךָ"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:7",
-    "trans": "",
+    "trans": "하나님(엘로아흐)의 깊은 곳(헤케르)을 네가 찾아낼 수 있겠느냐? 전능자(샤다이)의 끝까지 네가 찾아낼 수 있겠느냐?",
     "words": [
       {
         "g": "הַחֵקֶר"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:8",
-    "trans": "",
+    "trans": "하늘의 높이인데 네가 무엇을 하겠느냐? 스올보다 깊은데 네가 무엇을 알겠느냐?",
     "words": [
       {
         "g": "גָּבְהֵי"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:9",
-    "trans": "",
+    "trans": "그것의 길이는 땅보다 길고 바다보다 넓다.",
     "words": [
       {
         "g": "אֲרֻכָּה"
@@ -240,7 +240,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:10",
-    "trans": "",
+    "trans": "만일 그가 지나가시며 가두시고 모으시면, 누가 그를 돌이키겠느냐?",
     "words": [
       {
         "g": "אִם־יַחֲלֹף"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:11",
-    "trans": "",
+    "trans": "그는 헛된 사람들(메테 샤웨)을 아시고, 악(아웬)을 보시되 살피지 않으시겠느냐?",
     "words": [
       {
         "g": "כִּי־הוּא"
@@ -287,7 +287,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:12",
-    "trans": "",
+    "trans": "그러나 빈 사내(이쉬 나부브)는 지각을 얻을 것이니, 들나귀의 새끼가 사람으로 태어날 때에야.",
     "words": [
       {
         "g": "וְאִישׁ"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:13",
-    "trans": "",
+    "trans": "만일 네가 너의 마음을 준비하고 그를 향하여 너의 손바닥들을 펴면,",
     "words": [
       {
         "g": "אִם־אַתָּה"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:14",
-    "trans": "",
+    "trans": "만일 너의 손에 악(아웬)이 있거든 그것을 멀리하고, 너의 장막에 불의(아울라)가 거하지 못하게 하라.",
     "words": [
       {
         "g": "אִם־אָוֶן"
@@ -365,7 +365,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:15",
-    "trans": "",
+    "trans": "그러면 네가 흠 없이 너의 얼굴을 들고, 단단히 서서 두려워하지 않으리라.",
     "words": [
       {
         "g": "כִּי־אָז"
@@ -396,7 +396,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:16",
-    "trans": "",
+    "trans": "네가 고난을 잊으리니, 지나간 물처럼 기억하리라.",
     "words": [
       {
         "g": "כִּי־אַתָּה"
@@ -421,7 +421,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:17",
-    "trans": "",
+    "trans": "그리고 한낮보다 (밝게) 수명이 일어나고, 어둠도 아침처럼 되리라.",
     "words": [
       {
         "g": "וּמִצָּהֳרַיִם"
@@ -446,7 +446,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:18",
-    "trans": "",
+    "trans": "그리고 소망이 있으므로 네가 믿으리라. 그리고 네가 살펴보고(하파르타) 안전히 누우리라.",
     "words": [
       {
         "g": "וּבָטַחְתָּ"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:19",
-    "trans": "",
+    "trans": "그리고 네가 누워도 놀라게 할 자가 없고, 많은 자들이 너의 얼굴을 달래리라(힐루).",
     "words": [
       {
         "g": "וְרָבַצְתָּ"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob11'] = [
   },
   {
     "ref": "욥기 11:20",
-    "trans": "",
+    "trans": "그러나 악인들의 눈은 다하고, 피할 곳이 그들에게서 사라지며, 그들의 소망은 숨을 거둠(마파흐 네페쉬)이리라.\"",
     "words": [
       {
         "g": "וְעֵינֵי"

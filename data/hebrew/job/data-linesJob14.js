@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   {
     "ref": "욥기 14:1",
-    "trans": "",
+    "trans": "\"여자에게서 난 사람(아담)은 날들이 짧고 소동(로게즈)으로 가득하다.",
     "words": [
       {
         "g": "אָדָם"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:2",
-    "trans": "",
+    "trans": "꽃처럼 그가 나왔다가 시들고, 그림자처럼 달아나서 서지 못한다.",
     "words": [
       {
         "g": "כְּצִיץ"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:3",
-    "trans": "",
+    "trans": "또한 이런 자 위에 당신께서 당신의 눈을 여시고, 나를 당신과 함께 재판에 끌어들이십니까?",
     "words": [
       {
         "g": "אַף־עַל־זֶה"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:4",
-    "trans": "",
+    "trans": "누가 부정한 것에서 깨끗한 것을 내겠습니까? 하나도 없습니다.",
     "words": [
       {
         "g": "מִי־יִתֵּן"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:5",
-    "trans": "",
+    "trans": "만일 그의 날들이 정해졌고, 그의 달들의 수가 당신께 있으며, 당신께서 그의 경계들을 지으셔서 그가 넘어가지 못한다면,",
     "words": [
       {
         "g": "אִם"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:6",
-    "trans": "",
+    "trans": "그에게서 눈을 돌이키소서, 그가 그치게(쉬게) 하소서, 그가 품꾼처럼 그의 날을 기뻐할 때까지.",
     "words": [
       {
         "g": "שְׁעֵה"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:7",
-    "trans": "",
+    "trans": "나무에게는 소망(티크와)이 있으니, 그것이 베어져도 다시 움이 돋고(야할리프), 그것의 어린 가지가 그치지 않는다.",
     "words": [
       {
         "g": "כִּי"
@@ -202,7 +202,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:8",
-    "trans": "",
+    "trans": "만일 그것의 뿌리가 땅에서 늙고 그것의 그루터기가 흙 속에서 죽어도,",
     "words": [
       {
         "g": "אִם־יַזְקִין"
@@ -227,7 +227,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:9",
-    "trans": "",
+    "trans": "물의 냄새로 그것이 싹이 나고, 새로 심은 것처럼 가지를 낸다.",
     "words": [
       {
         "g": "מֵרֵיחַ"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:10",
-    "trans": "",
+    "trans": "그러나 사내(게베르)는 죽어서 쇠약해지고, 사람(아담)은 숨을 거두니, 그가 어디에 있느냐?",
     "words": [
       {
         "g": "וְגֶבֶר"
@@ -277,7 +277,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:11",
-    "trans": "",
+    "trans": "물이 바다에서 사라지고 강이 마르고 마르듯이,",
     "words": [
       {
         "g": "אָזְלוּ־מַיִם"
@@ -299,7 +299,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:12",
-    "trans": "",
+    "trans": "그렇게 사람(이쉬)은 누워서 일어나지 못한다. 하늘이 없어질 때까지 그들이 깨지 못하고, 그들의 잠에서 일으켜지지 못한다.",
     "words": [
       {
         "g": "וְאִישׁ"
@@ -333,7 +333,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:13",
-    "trans": "",
+    "trans": "오, 당신께서 나를 스올에 감추시고, 당신의 코(진노)가 돌이킬 때까지 나를 숨기시며, 나에게 정한 때(호크)를 두시고 나를 기억하신다면!",
     "words": [
       {
         "g": "מִי"
@@ -373,7 +373,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:14",
-    "trans": "",
+    "trans": "만일 사내가 죽으면 그가 살겠습니까? 나의 복무(체바이)의 모든 날들에 내가 기다리리니, 나의 바뀜(할리파티)이 올 때까지.",
     "words": [
       {
         "g": "אִם־יָמוּת"
@@ -404,7 +404,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:15",
-    "trans": "",
+    "trans": "당신께서 부르시면 내가 당신께 대답하리이다. 당신의 손들의 일을 당신께서 그리워하시리이다(티크소프).",
     "words": [
       {
         "g": "תִּקְרָא"
@@ -429,7 +429,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:16",
-    "trans": "",
+    "trans": "그러나 이제 당신께서 나의 걸음들을 세시고, 나의 죄를 지켜보지 않으십니까?",
     "words": [
       {
         "g": "כִּי־עַתָּה"
@@ -451,7 +451,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:17",
-    "trans": "",
+    "trans": "나의 허물이 주머니 속에 봉인되었고, 당신께서 나의 죄악 위에 덧칠하십니다(티트폴).",
     "words": [
       {
         "g": "חָתֻם"
@@ -473,7 +473,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:18",
-    "trans": "",
+    "trans": "그러나 무너지는 산은 시들고, 바위는 그것의 자리에서 옮겨집니다.",
     "words": [
       {
         "g": "וְאוּלָם"
@@ -498,7 +498,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:19",
-    "trans": "",
+    "trans": "물이 돌들을 닳게 하고, 그것의 넘쳐흐름이 땅의 흙을 쓸어가듯이, 그렇게 당신께서 사람(에노쉬)의 소망을 멸하십니다.",
     "words": [
       {
         "g": "אֲבָנִים"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:20",
-    "trans": "",
+    "trans": "당신께서 영원히 그를 이기시니 그가 가고, 그의 얼굴을 바꾸시고 그를 보내십니다.",
     "words": [
       {
         "g": "תִּתְקְפֵהוּ"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:21",
-    "trans": "",
+    "trans": "그의 아들들이 존귀하게 되어도 그가 알지 못하고, 그들이 낮아져도 그가 그들을 깨닫지 못합니다.",
     "words": [
       {
         "g": "יִכְבְּדוּ"
@@ -582,7 +582,7 @@ window.__RAW_CHAPTER_DATA['data-linesJob14'] = [
   },
   {
     "ref": "욥기 14:22",
-    "trans": "",
+    "trans": "다만 그의 살은 그 위에서 아프고, 그의 영혼(네페쉬)은 그 위에서 애도합니다.\"",
     "words": [
       {
         "g": "אַךְ־בְּשָׂרוֹ"
