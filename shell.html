@@ -20395,7 +20395,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 </script>
 <style id="sj-vocab3-css">
 /* 단어장 풍성하게 (운영자 2026-12-21: "글자만 덜렁 있고 단조롭다") — 장식 없이, 이미 있는 그림·기록·원문으로.
-   ① 작품 목록에 서재 표지 썸네일 ② 오늘 복습 밑 최근 12주 학습 달력 ③ 카드: 원어를 크게, 그 단어가 나온 원문 한 줄 인용 ④ 자주 틀린 단어 타일 */
+   ① 작품 목록에 서재 표지 썸네일 ③ 카드: 원어를 크게, 그 단어가 나온 원문 한 줄 인용 ④ 자주 틀린 단어 타일 */
 /* ① 표지 썸네일 */
 #view-vocab .vocab-work-item.vh2-w.v3-has{grid-template-columns:44px minmax(0,1fr) auto;column-gap:14px}
 .vh2-w .v3-cov{grid-row:1/span 2;align-self:center;width:44px;height:66px;object-fit:cover;border-radius:2px 4px 4px 2px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15),0 4px 8px -5px rgba(20,12,4,.55);background:var(--bg-alt);transition:transform .3s var(--mo-ease,ease)}
@@ -20406,18 +20406,6 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 #view-vocab-work .vw-act,#view-vocab-work .vw-act:first-child{flex:none;min-height:40px;padding:0 18px;border-radius:4px;font:500 15px var(--sans);align-items:center;justify-content:center}
 #view-vocab-work .vw-act:first-child{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#fff)}
 #view-vocab-work .vw-act:first-child:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:var(--on-accent,#fff)}
-/* ② 12주 달력: 공부한 날은 칸이 짙어진다(그날 본 카드 수) */
-.v3-cal{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:14px 0 4px}
-.v3-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,11px);gap:3px}
-.v3-grid i{width:11px;height:11px;border-radius:2px;background:var(--border-soft)}
-.v3-grid i[data-l="1"]{background:color-mix(in srgb,var(--accent) 30%,var(--border-soft))}
-.v3-grid i[data-l="2"]{background:color-mix(in srgb,var(--accent) 55%,var(--border-soft))}
-.v3-grid i[data-l="3"]{background:color-mix(in srgb,var(--accent) 78%,var(--border-soft))}
-.v3-grid i[data-l="4"]{background:var(--accent)}
-.v3-grid i.v3-today{outline:1.5px solid var(--text-main);outline-offset:1px}
-.v3-grid i{animation:moFade .4s ease both;animation-delay:calc(var(--c,0) * 18ms)}
-.v3-streak{font:13px var(--sans);color:var(--text-sub);margin:0}
-.v3-streak b{font:500 22px var(--serif);color:var(--text-main);margin-right:4px;font-variant-numeric:lining-nums tabular-nums}
 /* ④ 자주 틀린 단어 타일 */
 .v3-wrong{margin:22px 0 4px}
 .v3-wrong h2{font:600 14px var(--sans);color:var(--text-sub);margin:0 0 10px}
@@ -20434,9 +20422,9 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 .fc-src{margin:10px 0 0;max-width:560px;font:17px/1.6 var(--serif);color:var(--text-sub);overflow-wrap:anywhere;animation:moFade .3s ease both}
 .fc-src b{color:var(--text-main);font-weight:600;background:linear-gradient(var(--accent),var(--accent)) no-repeat 0 100%/100% 1.5px}
 .fc-src small{display:block;margin-top:2px;font:12px var(--sans);color:var(--text-faint)}
-@media (max-width:480px){.v3-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.v3-grid{grid-template-rows:repeat(7,9px);gap:2px}.v3-grid i{width:9px;height:9px}}
+@media (max-width:480px){.v3-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){
-  .v3-grid i,.fc-src{animation:moFade .3s ease both!important}
+  .fc-src{animation:moFade .3s ease both!important}
   .v3-tile{animation:moFade .25s ease both!important}
   .v3-tile:hover,.vh2-w:hover .v3-cov{transform:none}
 }
@@ -20456,18 +20444,6 @@ body.sj-fold-zone #view-hub{cursor:pointer}
       return cv && cv.img ? (typeof SJ_thumb === 'function' ? SJ_thumb(cv.img) : cv.img) : '';
     } catch (e) { return ''; }
   }
-  /* ② 최근 12주 달력 */
-  function calendar() {
-    var o = loadStudyLog(), d = new Date(), cells = [], today = dayKey();
-    d.setDate(d.getDate() - (d.getDay() + 7 * 11));   // 11주 전 일요일부터
-    for (var i = 0; i < 84; i++) {
-      var k = dayKey(d), n = (o[k] && o[k][0]) || 0, l = n ? n < 10 ? 1 : n < 25 ? 2 : n < 50 ? 3 : 4 : 0;
-      cells.push('<i data-l="' + l + '" style="--c:' + Math.floor(i / 7) + '"' + (k === today ? ' class="v3-today"' : '') + ' title="' + esc(k + (n ? ' · ' + n : '')) + '"></i>');
-      if (k === today) break;
-      d.setDate(d.getDate() + 1);
-    }
-    return '<div class="v3-cal"><div class="v3-grid" aria-hidden="true">' + cells.join('') + '</div><p class="v3-streak"><b>' + studyStreak() + '</b>' + esc(T('연속 학습일')) + '</p></div>';
-  }
   /* ④ 자주 틀린 단어 타일 */
   function tiles(ov) {
     if (!ov.wrong.length) return '';
@@ -20481,8 +20457,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
   renderVocabHome = window.renderVocabHome = function () {
     var r = orig.apply(this, arguments);
     try {
-      var ov = vocabOverview(), top = document.getElementById('vocabHomeTop'), today = top && top.querySelector('.vh2-today');
-      if (today) today.insertAdjacentHTML('afterend', calendar());
+      var ov = vocabOverview(), top = document.getElementById('vocabHomeTop');
       var head = top && top.querySelector('.vh2-h');
       if (head) head.insertAdjacentHTML('beforebegin', tiles(ov));
       top && top.querySelectorAll('.v3-tile').forEach(function (b) { b.onclick = function () { var x = ov.wrong[+b.dataset.i]; openVocabWords(x.wk, x.b, vocabWorkName(x.wk), vocabChapLabel(x.wk, x.b)); }; });
