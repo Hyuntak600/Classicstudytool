@@ -4,7 +4,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   {
     "ref": "마태복음 9:1",
-    "trans": "",
+    "trans": "그리고 그가 배에 오르셔서 건너가 그 자신의 성읍에 이르셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:2",
-    "trans": "",
+    "trans": "그리고 보라, 그들이 침상에 누운 중풍 병자를 그에게 데려왔다. 그리고 예수께서 그들의 믿음을 보시고 중풍 병자에게 말씀하셨다. \"아이(테크논)야, 안심하라(타르세이). 너의 죄들이 용서되었다(아피엔타이).\"",
     "words": [
       {
         "g": "Καὶ"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:3",
-    "trans": "",
+    "trans": "그리고 보라, 서기관들 중 몇이 속으로 말하였다. \"이 사람이 신성을 모독한다(블라스페메이).\"",
     "words": [
       {
         "g": "Καὶ"
@@ -160,7 +160,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:4",
-    "trans": "",
+    "trans": "그리고 예수께서 그들의 생각들을 보시고 말씀하셨다. \"어찌하여 너희가 너희 마음에 악한 것들을 생각하느냐?",
     "words": [
       {
         "g": "Καὶ"
@@ -212,7 +212,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:5",
-    "trans": "",
+    "trans": "이는 '너의 죄들이 용서되었다' 하는 것과 '일어나 걸어가라' 하는 것 중에 어느 것이 더 쉬우냐?",
     "words": [
       {
         "g": "τί"
@@ -261,7 +261,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:6",
-    "trans": "",
+    "trans": "그러나 사람의 아들이 땅에서 죄들을 용서하는 권세(엑수시아)가 있는 줄을 너희가 알게 하려 함이라\" 하시고, 그때에 중풍 병자에게 말씀하셨다. \"일어나 너의 침상을 들고 너의 집으로 가라.\"",
     "words": [
       {
         "g": "ἵνα"
@@ -358,7 +358,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:7",
-    "trans": "",
+    "trans": "그리고 그가 일어나 그의 집으로 갔다",
     "words": [
       {
         "g": "καὶ"
@@ -386,7 +386,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:8",
-    "trans": "",
+    "trans": "그리고 무리들이 보고 두려워하며, 이러한 권세를 사람들에게 주신 하나님을 영화롭게 하였다",
     "words": [
       {
         "g": "Ἰδόντες"
@@ -438,7 +438,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:9",
-    "trans": "",
+    "trans": "그리고 예수께서 거기서 지나가시다가 마태라 하는 사람이 세관(텔로니온)에 앉아 있는 것을 보시고 그에게 말씀하셨다. \"나를 따르라.\" 그리고 그가 일어나 그를 따랐다",
     "words": [
       {
         "g": "Καὶ"
@@ -511,7 +511,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:10",
-    "trans": "",
+    "trans": "그리고 그가 집에서 (식탁에) 기대어 앉아 계실 때에, 보라, 많은 세리들과 죄인들(하마르톨로이)이 와서 예수와 그의 제자들과 함께 기대어 앉았다",
     "words": [
       {
         "g": "Καὶ"
@@ -581,7 +581,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:11",
-    "trans": "",
+    "trans": "그리고 바리새인들이 보고 그의 제자들에게 말하였다. \"어찌하여 너희 선생은 세리들과 죄인들과 함께 먹느냐?\"",
     "words": [
       {
         "g": "καὶ"
@@ -645,7 +645,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:12",
-    "trans": "",
+    "trans": "그러나 그가 들으시고 말씀하셨다. \"건강한 자들(이스퀴온테스)에게는 의사가 필요 없고 앓는 자들에게는 (필요하다).",
     "words": [
       {
         "g": "Ὁ"
@@ -694,7 +694,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:13",
-    "trans": "",
+    "trans": "그러나 너희는 가서 '내가 긍휼(엘레오스)을 원하고 희생(튀시아)을 원하지 않는다' 하신 것이 무엇인지 배우라. 이는 내가 의인들을 부르러 온 것이 아니라 죄인들을 (부르러 왔기) 때문이다.\"",
     "words": [
       {
         "g": "πορευθέντες"
@@ -752,7 +752,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:14",
-    "trans": "",
+    "trans": "그때에 요한의 제자들이 그에게 나아와 말하였다. \"어찌하여 우리와 바리새인들은 많이 금식하는데, 당신의 제자들은 금식하지 않습니까?\"",
     "words": [
       {
         "g": "Τότε"
@@ -822,7 +822,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:15",
-    "trans": "",
+    "trans": "그리고 예수께서 그들에게 말씀하셨다. \"신방의 아들들(휘오이 투 뉨포노스, 혼인 잔치 손님들)이 신랑이 그들과 함께 있는 동안에 슬퍼할 수 있느냐? 그러나 신랑을 그들에게서 빼앗길(아파르테) 날들이 오리니, 그때에는 그들이 금식하리라.",
     "words": [
       {
         "g": "Καὶ"
@@ -922,7 +922,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:16",
-    "trans": "",
+    "trans": "그리고 아무도 낡은 옷에 생베(아그나포스, 빨지 않은) 조각을 대지 않는다. 이는 그 채운 것(플레로마)이 옷을 당겨 더 나쁜 찢어짐(스키스마)이 되기 때문이다.",
     "words": [
       {
         "g": "Οὐδεὶς"
@@ -992,7 +992,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:17",
-    "trans": "",
+    "trans": "그리고 새 포도주를 낡은 가죽 부대들(아스코이)에 넣지 않는다. 그렇지 않으면 부대들이 터져 포도주가 쏟아지고 부대들도 망가진다. 오직 새 포도주를 새 부대들에 넣으니, 둘이 함께 보전된다.\"",
     "words": [
       {
         "g": "Οὐδὲ"
@@ -1095,7 +1095,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:18",
-    "trans": "",
+    "trans": "그가 이것들을 그들에게 말씀하실 때에, 보라, 한 관리(아르콘)가 와서 그에게 절하며 말하였다. \"나의 딸이 방금 죽었습니다. 그러나 오셔서 당신의 손을 그녀에게 얹으소서. 그러면 그녀가 살아나리이다.\"",
     "words": [
       {
         "g": "Ταῦτα"
@@ -1183,7 +1183,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:19",
-    "trans": "",
+    "trans": "그리고 예수께서 일어나 그를 따라가시니, 그의 제자들도 (따라갔다)",
     "words": [
       {
         "g": "Καὶ"
@@ -1220,7 +1220,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:20",
-    "trans": "",
+    "trans": "그리고 보라, 열두 해 동안 혈루증을 앓는(하이모로우사) 여자가 뒤로 와서 그의 겉옷의 술(크라스페돈)을 만졌다",
     "words": [
       {
         "g": "Καὶ"
@@ -1269,7 +1269,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:21",
-    "trans": "",
+    "trans": "이는 그녀가 속으로 '내가 그의 겉옷만 만져도 구원을 받으리라(소테소마이)' 하고 말하였기 때문이다",
     "words": [
       {
         "g": "ἔλεγεν"
@@ -1309,7 +1309,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:22",
-    "trans": "",
+    "trans": "그러나 예수께서 돌아서서 그녀를 보시고 말씀하셨다. \"딸아, 안심하라. 너의 믿음이 너를 구원하였다(세소켄).\" 그리고 그 시각부터 그 여자가 구원을 받았다",
     "words": [
       {
         "g": "Ὁ"
@@ -1385,7 +1385,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:23",
-    "trans": "",
+    "trans": "그리고 예수께서 관리의 집에 이르러 피리 부는 자들(아울레타이)과 소란한 무리를 보시고",
     "words": [
       {
         "g": "Καὶ"
@@ -1443,7 +1443,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:24",
-    "trans": "",
+    "trans": "말씀하셨다. \"물러가라. 소녀(코라시온)가 죽은 것이 아니라 자고 있다.\" 그리고 그들이 그를 비웃었다",
     "words": [
       {
         "g": "ἔλεγεν·"
@@ -1486,7 +1486,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:25",
-    "trans": "",
+    "trans": "그러나 무리가 쫓겨난 후에 그가 들어가 그녀의 손을 잡으시니, 소녀가 일어났다(에게르테)",
     "words": [
       {
         "g": "Ὅτε"
@@ -1535,7 +1535,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:26",
-    "trans": "",
+    "trans": "그리고 이 소문(페메)이 그 온 땅에 퍼졌다",
     "words": [
       {
         "g": "καὶ"
@@ -1572,7 +1572,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:27",
-    "trans": "",
+    "trans": "그리고 예수께서 거기서 지나가실 때에 맹인 둘이 그를 따라오며 소리 질러 말하였다. \"다윗의 아들이여, 우리를 불쌍히 여기소서(엘레에손).\"",
     "words": [
       {
         "g": "Καὶ"
@@ -1627,7 +1627,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:28",
-    "trans": "",
+    "trans": "그리고 그가 집에 들어가시니 맹인들이 그에게 나아왔다. 그리고 예수께서 그들에게 말씀하셨다. \"내가 이것을 할 수 있는 줄 너희가 믿느냐?\" 그들이 그에게 말하였다. \"예, 주여.\"",
     "words": [
       {
         "g": "Ἐλθόντι"
@@ -1703,7 +1703,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:29",
-    "trans": "",
+    "trans": "그때에 그가 그들의 눈들을 만지시며 말씀하셨다. \"너희의 믿음대로 너희에게 이루어지라.\"",
     "words": [
       {
         "g": "Τότε"
@@ -1746,7 +1746,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:30",
-    "trans": "",
+    "trans": "그리고 그들의 눈들이 열렸다. 그리고 예수께서 그들에게 엄히 경고하시며(에네브리메테) 말씀하셨다. \"아무도 알지 못하게 하라.\"",
     "words": [
       {
         "g": "καὶ"
@@ -1795,7 +1795,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:31",
-    "trans": "",
+    "trans": "그러나 그들이 나가서 그 온 땅에 그를 퍼뜨렸다",
     "words": [
       {
         "g": "οἱ"
@@ -1832,7 +1832,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:32",
-    "trans": "",
+    "trans": "그리고 그들이 나갈 때에, 보라, 사람들이 귀신 들려 말 못하는(코포스) 사람을 그에게 데려왔다",
     "words": [
       {
         "g": "Αὐτῶν"
@@ -1866,7 +1866,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:33",
-    "trans": "",
+    "trans": "그리고 귀신이 쫓겨나자 말 못하는 사람이 말하였다. 그리고 무리들이 놀라며 말하였다. \"이스라엘에서 이같이 나타난 적이 결코 없었다.\"",
     "words": [
       {
         "g": "καὶ"
@@ -1927,7 +1927,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:34",
-    "trans": "",
+    "trans": "그러나 바리새인들은 말하였다. \"그가 귀신들의 우두머리(아르콘)를 힘입어 귀신들을 쫓아낸다.\"",
     "words": [
       {
         "g": "Οἱ"
@@ -1970,7 +1970,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:35",
-    "trans": "",
+    "trans": "그리고 예수께서 모든 성읍과 마을을 두루 다니시며 그들의 회당들에서 가르치시고, 나라의 복음을 선포하시며, 모든 병과 모든 약함을 고치셨다",
     "words": [
       {
         "g": "Καὶ"
@@ -2061,7 +2061,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:36",
-    "trans": "",
+    "trans": "그리고 그가 무리들을 보시고 그들을 불쌍히 여기셨으니(에스플랑크니스테, 창자가 움직이셨으니), 이는 그들이 목자 없는 양들같이 고생하며(에스퀼메노이) 내버려져(에리메노이) 있었기 때문이다",
     "words": [
       {
         "g": "Ἰδὼν"
@@ -2119,7 +2119,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:37",
-    "trans": "",
+    "trans": "그때에 그가 그의 제자들에게 말씀하셨다. \"추수할 것(테리스모스)은 많으나 일꾼들(에르가타이)은 적다.",
     "words": [
       {
         "g": "Τότε"
@@ -2165,7 +2165,7 @@ window.__RAW_CHAPTER_DATA['data-linesMatthew9'] = [
   },
   {
     "ref": "마태복음 9:38",
-    "trans": "",
+    "trans": "그러므로 추수의 주인께 그의 추수에 일꾼들을 보내 주시기를(엑발레) 간구하라.\"",
     "words": [
       {
         "g": "δεήθητε"
