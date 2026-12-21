@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   {
     "ref": "시편 58:1",
-    "trans": "",
+    "trans": "지휘자에게, 멸하지 말라, 다윗의 믹담.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:2",
-    "trans": "",
+    "trans": "참으로 너희가 침묵 속에서(엘렘) 의를 말하느냐? 곧음(메샤림)으로 너희가 사람의 아들들을 재판하느냐?",
     "words": [
       {
         "g": "הַאֻמְנָם"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:3",
-    "trans": "",
+    "trans": "참으로 마음으로 너희가 불의(올로트)를 행하고, 땅에서 너희의 손들의 폭력(하마스)을 저울질한다.",
     "words": [
       {
         "g": "אַף־בְּלֵב"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:4",
-    "trans": "",
+    "trans": "악인들은 태에서부터 낯설게 되었고(조루), 배에서부터 거짓을 말하는 자들이 헤매었다.",
     "words": [
       {
         "g": "זֹרוּ"
@@ -109,7 +109,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:5",
-    "trans": "",
+    "trans": "그들의 독은 뱀의 독과 같으니, 그의 귀를 막는 귀먹은 독사(페텐) 같아서,",
     "words": [
       {
         "g": "חֲמַת־לָמוֹ"
@@ -137,7 +137,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:6",
-    "trans": "",
+    "trans": "주문 외는 자들(멜라하쉼)의 소리, 능숙하게 주문을 묶는 자(호베르 하바림)의 (소리를) 듣지 않는다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -165,7 +165,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:7",
-    "trans": "",
+    "trans": "하나님이여, 그들의 입에서 그들의 이를 부수소서. 여호와여, 젊은 사자들의 큰 어금니들을 꺾으소서.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -193,7 +193,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:8",
-    "trans": "",
+    "trans": "그들이 물처럼 녹아 흘러가게 하시고, 그가 그의 화살들을 당길 때에 그것들이 꺾인 것처럼 되게 하소서.",
     "words": [
       {
         "g": "יִמָּאֲסוּ"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:9",
-    "trans": "",
+    "trans": "녹아 가는 달팽이(샤블룰)처럼 그가 가고, 여자의 낙태아(네펠 에셰트)처럼 그들이 해를 보지 못하게 하소서.",
     "words": [
       {
         "g": "כְּמוֹ"
@@ -252,7 +252,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:10",
-    "trans": "",
+    "trans": "너희의 솥들이 가시나무(아타드)를 깨닫기 전에, 생것이든 불붙은 것이든 그가 그것을 회오리바람으로 날려 버리시리라.",
     "words": [
       {
         "g": "בְּטֶרֶם"
@@ -280,7 +280,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:11",
-    "trans": "",
+    "trans": "의인이 원수 갚음(나캄)을 보고 기뻐하리니, 그가 악인의 피로 그의 발을 씻으리라.",
     "words": [
       {
         "g": "יִשְׂמַח"
@@ -311,7 +311,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms58'] = [
   },
   {
     "ref": "시편 58:12",
-    "trans": "",
+    "trans": "그리고 사람(아담)이 말하리라. \"참으로 의인에게 열매(페리)가 있고, 참으로 땅에서 재판하시는 하나님이 계신다.\"",
     "words": [
       {
         "g": "וְיֹאמַר"

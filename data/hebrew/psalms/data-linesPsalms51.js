@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   {
     "ref": "시편 51:1",
-    "trans": "",
+    "trans": "지휘자에게, 다윗의 노래,",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:2",
-    "trans": "",
+    "trans": "그가 밧세바에게 들어간 후에 선지자 나단이 그에게 왔을 때에.",
     "words": [
       {
         "g": "בְּבוֹא־אֵלָיו"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:3",
-    "trans": "",
+    "trans": "나를 불쌍히 여기소서(혼네니), 하나님이여, 당신의 인애(헤세드)대로. 당신의 긍휼들의 많음대로 나의 허물들을 지우소서(메헤).",
     "words": [
       {
         "g": "חָנֵּנִי"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:4",
-    "trans": "",
+    "trans": "나의 죄악(아우오니)에서 나를 많이 씻으시고, 나의 죄에서 나를 깨끗하게 하소서(타하레니).",
     "words": [
       {
         "g": "הרבה"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:5",
-    "trans": "",
+    "trans": "나의 허물들을 내가 알고, 나의 죄가 항상 내 앞에 있기 때문입니다.",
     "words": [
       {
         "g": "כִּי־פְשָׁעַי"
@@ -116,7 +116,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:6",
-    "trans": "",
+    "trans": "당신께, 당신께만 내가 죄를 지었고, 당신의 눈에 악한 것을 행하였으니, 당신께서 말씀하실 때에 의로우시고, 당신께서 재판하실 때에 깨끗하시려는 것입니다.",
     "words": [
       {
         "g": "לְךָ"
@@ -156,7 +156,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:7",
-    "trans": "",
+    "trans": "보소서, 죄악 가운데 내가 산고로 태어났고(홀랄티), 죄 가운데 내 어머니가 나를 잉태하였습니다.",
     "words": [
       {
         "g": "הֵן־בְּעָווֹן"
@@ -178,7 +178,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:8",
-    "trans": "",
+    "trans": "보소서, 진실을 당신께서 속(투호트)에서 기뻐하시니, 숨겨진 곳(사툼)에서 나에게 지혜를 알게 하십니다.",
     "words": [
       {
         "g": "הֵן־אֱמֶת"
@@ -203,7 +203,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:9",
-    "trans": "",
+    "trans": "우슬초로 나를 정결하게 하소서(테핫테에니), 그러면 내가 깨끗하리이다. 나를 씻으소서, 그러면 내가 눈보다 희어지리이다.",
     "words": [
       {
         "g": "תְּחַטְּאֵנִי"
@@ -228,7 +228,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:10",
-    "trans": "",
+    "trans": "나에게 기쁨과 즐거움을 듣게 하소서. 당신께서 부수신 뼈들이 즐거워하리이다(타겔나).",
     "words": [
       {
         "g": "תַּשְׁמִיעֵנִי"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:11",
-    "trans": "",
+    "trans": "나의 죄들에서 당신의 얼굴을 숨기시고, 나의 모든 죄악들을 지우소서.",
     "words": [
       {
         "g": "הַסְתֵּר"
@@ -275,7 +275,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:12",
-    "trans": "",
+    "trans": "깨끗한 마음을 나를 위하여 창조하소서(베라), 하나님이여. 그리고 견고한 영(루아흐 나콘)을 내 속에 새롭게 하소서.",
     "words": [
       {
         "g": "לֵב"
@@ -306,7 +306,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:13",
-    "trans": "",
+    "trans": "당신의 얼굴 앞에서 나를 던져 버리지 마시고, 당신의 거룩한 영(루아흐 코드쉐카)을 나에게서 거두지 마소서.",
     "words": [
       {
         "g": "אַל־תַּשְׁלִיכֵנִי"
@@ -331,7 +331,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:14",
-    "trans": "",
+    "trans": "당신의 구원의 기쁨을 나에게 돌려주시고, 자원하는 영(루아흐 네디바)으로 나를 붙드소서.",
     "words": [
       {
         "g": "הָשִׁיבָה"
@@ -359,7 +359,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:15",
-    "trans": "",
+    "trans": "내가 허물을 범하는 자들에게 당신의 길들을 가르치리니, 죄인들이 당신께로 돌아오리이다.",
     "words": [
       {
         "g": "אֲלַמְּדָה"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:16",
-    "trans": "",
+    "trans": "피들(다밈)에서 나를 건지소서, 하나님이여, 나의 구원의 하나님이여. 나의 혀가 당신의 의를 환호하리이다.",
     "words": [
       {
         "g": "הַצִּילֵנִי"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:17",
-    "trans": "",
+    "trans": "주(아도나이)여, 나의 입술을 여소서. 그러면 나의 입이 당신의 찬양을 알리리이다.",
     "words": [
       {
         "g": "אֲדֹנָי"
@@ -440,7 +440,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:18",
-    "trans": "",
+    "trans": "당신께서 제사를 기뻐하지 않으시니, 그렇지 않으면 내가 드렸으리이다. 번제를 당신께서 받지 않으십니다.",
     "words": [
       {
         "g": "כִּי"
@@ -468,7 +468,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:19",
-    "trans": "",
+    "trans": "하나님의 제사들은 깨진 영(루아흐 니쉬바라)이니, 깨지고 짓눌린 마음(레브 니쉬바르 웨니드케)을, 하나님이여, 당신께서 멸시하지 않으시리이다.",
     "words": [
       {
         "g": "זִבְחֵי"
@@ -502,7 +502,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:20",
-    "trans": "",
+    "trans": "당신의 기뻐하심으로 시온에 좋은 것을 행하시고, 예루살렘의 성벽들을 세우소서.",
     "words": [
       {
         "g": "הֵיטִיבָה"
@@ -527,7 +527,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms51'] = [
   },
   {
     "ref": "시편 51:21",
-    "trans": "",
+    "trans": "그때에 당신께서 의의 제사들, 번제와 온전한 번제(칼릴)를 기뻐하시리니, 그때에 그들이 당신의 제단 위에 수소들을 올리리이다.",
     "words": [
       {
         "g": "אָז"

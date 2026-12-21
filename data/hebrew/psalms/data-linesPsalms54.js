@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms54'] = [
   {
     "ref": "시편 54:1",
-    "trans": "",
+    "trans": "지휘자에게, 현악기들에 맞추어, 다윗의 마스길,",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms54'] = [
   },
   {
     "ref": "시편 54:2",
-    "trans": "",
+    "trans": "십 사람들이 와서 사울에게 \"다윗이 우리와 함께 숨어 있지 않습니까?\" 말하였을 때에.",
     "words": [
       {
         "g": "בְּבוֹא"
@@ -53,7 +53,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms54'] = [
   },
   {
     "ref": "시편 54:3",
-    "trans": "",
+    "trans": "하나님이여, 당신의 이름으로 나를 구원하시고, 당신의 힘(게부라테카)으로 나를 재판하소서(변호하소서).",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -75,7 +75,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms54'] = [
   },
   {
     "ref": "시편 54:4",
-    "trans": "",
+    "trans": "하나님이여, 나의 기도를 들으소서. 나의 입의 말들에 귀 기울이소서.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -97,7 +97,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms54'] = [
   },
   {
     "ref": "시편 54:5",
-    "trans": "",
+    "trans": "낯선 자들(자림)이 나를 거슬러 일어났고, 포악한 자들이 나의 영혼(나프쉬)을 찾으니, 그들이 하나님을 그들 앞에 두지 않았기 때문입니다. 셀라",
     "words": [
       {
         "g": "כִּי"
@@ -140,7 +140,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms54'] = [
   },
   {
     "ref": "시편 54:6",
-    "trans": "",
+    "trans": "보라, 하나님은 나를 돕는 이시요, 주(아도나이)는 나의 영혼을 붙드는 자들 가운데 계신다.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -168,7 +168,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms54'] = [
   },
   {
     "ref": "시편 54:7",
-    "trans": "",
+    "trans": "그가 나를 지켜보는 자들(쇼레라이)에게 악을 돌려주시리니, 당신의 진실로 그들을 끊으소서.",
     "words": [
       {
         "g": "ישוב"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms54'] = [
   },
   {
     "ref": "시편 54:8",
-    "trans": "",
+    "trans": "자원함으로(빈다바) 내가 당신께 제사를 드리고, 당신의 이름을 찬양하리이다, 여호와여, 그것이 좋기 때문입니다.",
     "words": [
       {
         "g": "בִּנְדָבָה"
@@ -215,7 +215,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms54'] = [
   },
   {
     "ref": "시편 54:9",
-    "trans": "",
+    "trans": "그가 모든 고난에서 나를 건지셨고, 나의 원수들 위에서 나의 눈이 보았기 때문입니다.",
     "words": [
       {
         "g": "כִּי"

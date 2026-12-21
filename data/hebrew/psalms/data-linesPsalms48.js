@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   {
     "ref": "시편 48:1",
-    "trans": "",
+    "trans": "노래, 고라의 아들들의 노래(미즈모르).",
     "words": [
       {
         "g": "שִׁיר"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:2",
-    "trans": "",
+    "trans": "여호와는 크시니, 우리 하나님의 성읍에서, 그의 거룩한 산에서 크게 찬양받으신다.",
     "words": [
       {
         "g": "גָּדוֹל"
@@ -47,7 +47,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:3",
-    "trans": "",
+    "trans": "높이가 아름답고(예페 노프) 온 땅의 기쁨이신 시온 산, 북쪽의 끝(야르케테 차폰), 큰 왕의 성읍이다.",
     "words": [
       {
         "g": "יְפֵה"
@@ -84,7 +84,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:4",
-    "trans": "",
+    "trans": "하나님께서 그것의 궁전들에서 높은 피난처(미스갑)로 알려지셨다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -103,7 +103,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:5",
-    "trans": "",
+    "trans": "보라, 왕들이 모였고, 그들이 함께 지나갔다.",
     "words": [
       {
         "g": "כִּי־הִנֵּה"
@@ -125,7 +125,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:6",
-    "trans": "",
+    "trans": "그들이 보고 그렇게 놀라며, 당황하여 서둘러 달아났다.",
     "words": [
       {
         "g": "הֵמָּה"
@@ -150,7 +150,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:7",
-    "trans": "",
+    "trans": "떨림이 거기서 그들을 잡았으니, 해산하는 여자 같은 고통(힐)이었다.",
     "words": [
       {
         "g": "רְעָדָה"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:8",
-    "trans": "",
+    "trans": "동풍으로 당신께서 다시스의 배들을 깨뜨리십니다.",
     "words": [
       {
         "g": "בְּרוּחַ"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:9",
-    "trans": "",
+    "trans": "우리가 들은 대로 그렇게 우리가 보았으니, 만군의 여호와의 성읍, 우리 하나님의 성읍에서이다. 하나님께서 그것을 영원히 세우시리라. 셀라",
     "words": [
       {
         "g": "כַּאֲשֶׁר"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:10",
-    "trans": "",
+    "trans": "우리가 당신의 성전 가운데서, 하나님이여, 당신의 인애(헤세드)를 생각하였습니다(딤미누).",
     "words": [
       {
         "g": "דִּמִּינוּ"
@@ -259,7 +259,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:11",
-    "trans": "",
+    "trans": "당신의 이름처럼, 하나님이여, 그렇게 당신의 찬양이 땅의 끝들 위에 있으니, 당신의 오른손이 의로 가득합니다.",
     "words": [
       {
         "g": "כְּשִׁמְךָ"
@@ -290,7 +290,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:12",
-    "trans": "",
+    "trans": "시온 산이 기뻐하고, 유다의 딸들이 당신의 판결들 때문에 즐거워하게 하라.",
     "words": [
       {
         "g": "יִשְׂמַח"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:13",
-    "trans": "",
+    "trans": "시온을 두르고 그것을 돌며, 그것의 망대들을 세라.",
     "words": [
       {
         "g": "סֹבּוּ"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:14",
-    "trans": "",
+    "trans": "그것의 성벽(헬라)에 너희의 마음을 두고, 그것의 궁전들을 살펴보라(팟스구), 다음 세대에게 이야기하려고.",
     "words": [
       {
         "g": "שִׁיתוּ"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms48'] = [
   },
   {
     "ref": "시편 48:15",
-    "trans": "",
+    "trans": "이 하나님은 영원히 영원히 우리의 하나님이시니, 그가 죽음을 넘어서까지(알 무트) 우리를 인도하시리라.",
     "words": [
       {
         "g": "כִּי"

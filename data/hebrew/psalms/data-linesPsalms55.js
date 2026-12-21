@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   {
     "ref": "시편 55:1",
-    "trans": "",
+    "trans": "지휘자에게, 현악기들에 맞추어, 다윗의 마스길.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:2",
-    "trans": "",
+    "trans": "귀 기울이소서, 하나님이여, 나의 기도에. 그리고 나의 간구에서 숨지 마소서.",
     "words": [
       {
         "g": "הַאֲזִינָה"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:3",
-    "trans": "",
+    "trans": "나에게 주의하시고 나에게 대답하소서. 내가 나의 탄식 속에서 헤매며(아리드) 소란합니다,",
     "words": [
       {
         "g": "הַקְשִׁיבָה"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:4",
-    "trans": "",
+    "trans": "원수의 소리 때문에, 악인의 압박(아카트) 때문에. 그들이 내 위에 악(아웬)을 기울이고, 분노 속에서 나를 미워하기 때문입니다.",
     "words": [
       {
         "g": "מִקּוֹל"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:5",
-    "trans": "",
+    "trans": "나의 마음이 내 속에서 떨고(야힐), 죽음의 두려움들이 내 위에 떨어졌습니다.",
     "words": [
       {
         "g": "לִבִּי"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:6",
-    "trans": "",
+    "trans": "두려움과 떨림이 나에게 오고, 소름(팔라추트)이 나를 덮었습니다.",
     "words": [
       {
         "g": "יִרְאָה"
@@ -159,7 +159,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:7",
-    "trans": "",
+    "trans": "그래서 내가 말하였습니다. \"오, 누가 나에게 비둘기 같은 날개(에베르)를 준다면! 내가 날아가서 머물리라.",
     "words": [
       {
         "g": "וָאֹמַר"
@@ -184,7 +184,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:8",
-    "trans": "",
+    "trans": "보라, 내가 멀리 떠돌다가 광야에서 밤을 지내리라. 셀라",
     "words": [
       {
         "g": "הִנֵּה"
@@ -209,7 +209,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:9",
-    "trans": "",
+    "trans": "내가 서둘러 나의 피난처로 가리니, 몰아치는 바람과 폭풍(사아르)에서 (피하리라).\"",
     "words": [
       {
         "g": "אָחִישָׁה"
@@ -234,7 +234,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:10",
-    "trans": "",
+    "trans": "삼키소서, 주(아도나이)여, 그들의 혀를 가르소서(팔라그). 내가 성읍에서 폭력(하마스)과 다툼을 보았기 때문입니다.",
     "words": [
       {
         "g": "בַּלַּע"
@@ -265,7 +265,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:11",
-    "trans": "",
+    "trans": "낮과 밤에 그것들이 그것의 성벽들 위로 그것을 두르고, 악(아웬)과 고난이 그것의 가운데 있습니다.",
     "words": [
       {
         "g": "יוֹמָם"
@@ -293,7 +293,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:12",
-    "trans": "",
+    "trans": "재앙들(하우오트)이 그것의 가운데 있고, 압제와 속임이 그것의 광장에서 떠나지 않습니다.",
     "words": [
       {
         "g": "הַוּוֹת"
@@ -318,7 +318,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:13",
-    "trans": "",
+    "trans": "나를 모욕하는 자가 원수가 아니니, 그렇다면 내가 참았으리라. 나를 향하여 크게 하는 자가 나를 미워하는 자가 아니니, 그렇다면 내가 그에게서 숨었으리라.",
     "words": [
       {
         "g": "כִּי"
@@ -352,7 +352,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:14",
-    "trans": "",
+    "trans": "그러나 너, 나와 같은 사람(에노쉬 케에르키), 나의 동무(알루피), 나와 친한 자(메윳다이)로다.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -374,7 +374,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:15",
-    "trans": "",
+    "trans": "함께 우리가 은밀한 사귐(소드)을 달게 하였고, 하나님의 집에서 무리(레게쉬) 가운데 걸었다.",
     "words": [
       {
         "g": "אֲשֶׁר"
@@ -405,7 +405,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:16",
-    "trans": "",
+    "trans": "죽음이 그들 위에 덮치기를(케티브 예쉬마웨트, 케레 야쉬 마웨트), 그들이 산 채로 스올로 내려가기를. 악들이 그들의 거처에, 그들의 가운데 있기 때문이다.",
     "words": [
       {
         "g": "ישימות"
@@ -436,7 +436,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:17",
-    "trans": "",
+    "trans": "나는 하나님께 부르리니, 여호와께서 나를 구원하시리라.",
     "words": [
       {
         "g": "אֲנִי"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:18",
-    "trans": "",
+    "trans": "저녁과 아침과 한낮에 내가 탄식하고 신음하니, 그가 나의 소리를 들으셨다.",
     "words": [
       {
         "g": "עֶרֶב"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:19",
-    "trans": "",
+    "trans": "그가 나를 향한 싸움에서 평안(샬롬) 가운데 나의 영혼(나프쉬)을 구속하셨으니(파다), 많은 자들이 나와 함께 있었기 때문이다.",
     "words": [
       {
         "g": "פָּדָה"
@@ -514,7 +514,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:20",
-    "trans": "",
+    "trans": "하나님(엘)이 들으시고 그들을 낮추시리니, 옛적부터 앉아 계신 이시다. 셀라 그들에게는 바뀜(할리포트)이 없고, 그들이 하나님을 경외하지 않기 때문이다.",
     "words": [
       {
         "g": "יִשְׁמַע"
@@ -560,7 +560,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:21",
-    "trans": "",
+    "trans": "그가 그의 평화로운 자들에게 그의 손을 내밀었고, 그의 언약을 더럽혔다.",
     "words": [
       {
         "g": "שָׁלַח"
@@ -582,7 +582,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:22",
-    "trans": "",
+    "trans": "그의 입의 버터 같은 것들(마흐마오트)은 매끄러우나 그의 마음은 전쟁이요, 그의 말들은 기름보다 부드러우나 그것들은 뽑힌 칼들(페티호트)이다.",
     "words": [
       {
         "g": "חָלְקוּ"
@@ -616,7 +616,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:23",
-    "trans": "",
+    "trans": "여호와 위에 너의 짐(예하브카)을 던지라. 그러면 그가 너를 붙드시리니, 그가 의인이 흔들리는 것을 영원히 허락하지 않으시리라.",
     "words": [
       {
         "g": "הַשְׁלֵךְ"
@@ -650,7 +650,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms55'] = [
   },
   {
     "ref": "시편 55:24",
-    "trans": "",
+    "trans": "그러나 당신, 하나님이여, 그들을 멸망의 구덩이(베에르 샤하트)로 내리시리니, 피와 속임의 사람들은 그들의 날들의 절반도 살지 못하리이다. 그러나 나는 당신을 의지하리이다.",
     "words": [
       {
         "g": "וְאַתָּה"

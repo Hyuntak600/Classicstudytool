@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   {
     "ref": "시편 60:1",
-    "trans": "",
+    "trans": "지휘자에게, 증거의 백합화(슈산 에두트)에 맞추어, 다윗의 믹담, 가르치기 위하여,",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:2",
-    "trans": "",
+    "trans": "그가 아람 나하라임과 아람 소바와 싸울 때에, 그리고 요압이 돌아와 소금 골짜기에서 에돔 만 이천을 쳤을 때에.",
     "words": [
       {
         "g": "בְּהַצּוֹתוֹ"
@@ -77,7 +77,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:3",
-    "trans": "",
+    "trans": "하나님이여, 당신께서 우리를 물리치시고 우리를 깨뜨리셨으며 노하셨습니다. 우리를 돌이키소서(테쇼베브).",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -102,7 +102,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:4",
-    "trans": "",
+    "trans": "당신께서 땅을 흔드시고 그것을 쪼개셨으니(페찜타), 그것의 깨진 곳들을 고치소서, 그것이 흔들리기 때문입니다.",
     "words": [
       {
         "g": "הִרְעַשְׁתָּה"
@@ -127,7 +127,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:5",
-    "trans": "",
+    "trans": "당신께서 당신의 백성에게 어려운 것을 보이시고, 우리에게 비틀거리게 하는 포도주(야인 타르엘라)를 마시게 하셨습니다.",
     "words": [
       {
         "g": "הִרְאִיתָה"
@@ -152,7 +152,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:6",
-    "trans": "",
+    "trans": "당신께서 당신을 경외하는 자들에게 깃발(네스)을 주시어, 활(코셰트, 또는 '진리') 앞에서 그것을 높이 들게 하셨습니다. 셀라",
     "words": [
       {
         "g": "נָתַתָּה"
@@ -180,7 +180,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:7",
-    "trans": "",
+    "trans": "당신께서 사랑하시는 자들이 건짐을 받도록, 당신의 오른손으로 구원하시고 나에게 대답하소서.",
     "words": [
       {
         "g": "לְמַעַן"
@@ -205,7 +205,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:8",
-    "trans": "",
+    "trans": "하나님께서 그의 거룩함으로 말씀하셨다. \"내가 크게 기뻐하리니, 내가 세겜을 나누고 숙곳 골짜기를 재리라.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -239,7 +239,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:9",
-    "trans": "",
+    "trans": "길르앗이 나의 것이요 므낫세가 나의 것이며, 에브라임은 나의 머리의 요새(마오즈)요, 유다는 나의 홀(메호케키)이다.",
     "words": [
       {
         "g": "לִי"
@@ -273,7 +273,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:10",
-    "trans": "",
+    "trans": "모압은 나의 씻는 대야요, 에돔 위에 내가 나의 신을 던지리라. 블레셋아, 나 때문에 소리 질러라(히트로아이).\"",
     "words": [
       {
         "g": "מוֹאָב"
@@ -307,7 +307,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:11",
-    "trans": "",
+    "trans": "누가 나를 요새의 성읍으로 데려가겠으며, 누가 나를 에돔까지 인도하겠습니까?",
     "words": [
       {
         "g": "מִי"
@@ -335,7 +335,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:12",
-    "trans": "",
+    "trans": "하나님이여, 당신께서 우리를 물리치지 않으셨습니까? 그리고 하나님이여, 우리의 군대들과 함께 나가지 않으십니까?",
     "words": [
       {
         "g": "הֲלֹא־אַתָּה"
@@ -360,7 +360,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:13",
-    "trans": "",
+    "trans": "대적에게서 우리에게 도움을 주소서. 사람(아담)의 구원은 헛것(샤웨)입니다.",
     "words": [
       {
         "g": "הָבָה־לָּנוּ"
@@ -385,7 +385,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms60'] = [
   },
   {
     "ref": "시편 60:14",
-    "trans": "",
+    "trans": "하나님 안에서 우리가 용맹을 행하리니(나아세 하일), 그가 우리의 대적들을 짓밟으시리라.",
     "words": [
       {
         "g": "בֵּאלֹהִים"
