@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   {
     "ref": "시편 8:1",
-    "trans": "",
+    "trans": "지휘자에게, 깃딧에 맞추어(알 학깃티트), 다윗의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -22,7 +22,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   },
   {
     "ref": "시편 8:2",
-    "trans": "",
+    "trans": "여호와 우리의 주(아도네누)여, 온 땅에 당신의 이름이 어찌 그리 위엄 있는지요(아디르)! 당신의 존귀(호드)를 하늘 위에 두신 이여.",
     "words": [
       {
         "g": "יְהוָה"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   },
   {
     "ref": "시편 8:3",
-    "trans": "",
+    "trans": "어린아이들과 젖먹이들의 입에서 당신께서 힘(오즈)을 세우셨으니, 당신의 대적들 때문에, 원수와 원수 갚는 자를 그치게 하시려고.",
     "words": [
       {
         "g": "מִפִּי"
@@ -93,7 +93,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   },
   {
     "ref": "시편 8:4",
-    "trans": "",
+    "trans": "당신의 손가락들의 일, 당신의 하늘과, 당신께서 세우신 달과 별들을 내가 볼 때에,",
     "words": [
       {
         "g": "כִּי־אֶרְאֶה"
@@ -124,7 +124,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   },
   {
     "ref": "시편 8:5",
-    "trans": "",
+    "trans": "사람(에노쉬)이 무엇이기에 당신께서 그를 기억하시며, 사람의 아들(벤 아담)이 무엇이기에 당신께서 그를 찾아오십니까(티프크데누)?",
     "words": [
       {
         "g": "מָה־אֱנוֹשׁ"
@@ -146,7 +146,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   },
   {
     "ref": "시편 8:6",
-    "trans": "",
+    "trans": "그리고 당신께서 그를 하나님(엘로힘)보다 조금 못하게 하시고, 영광과 존귀(하다르)로 그에게 관을 씌우셨습니다.",
     "words": [
       {
         "g": "וַתְּחַסְּרֵהוּ"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   },
   {
     "ref": "시편 8:7",
-    "trans": "",
+    "trans": "당신의 손들의 일들 위에 그를 다스리게 하시고, 모든 것을 그의 발 아래 두셨으니,",
     "words": [
       {
         "g": "תַּמְשִׁילֵהוּ"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   },
   {
     "ref": "시편 8:8",
-    "trans": "",
+    "trans": "양 떼와 소 떼 모두, 그리고 또한 들의 짐승들,",
     "words": [
       {
         "g": "צֹנֶה"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   },
   {
     "ref": "시편 8:9",
-    "trans": "",
+    "trans": "하늘의 새와 바다의 물고기, 바다의 길들을 지나가는 것이다.",
     "words": [
       {
         "g": "צִפּוֹר"
@@ -249,7 +249,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms8'] = [
   },
   {
     "ref": "시편 8:10",
-    "trans": "",
+    "trans": "여호와 우리의 주여, 온 땅에 당신의 이름이 어찌 그리 위엄 있는지요!",
     "words": [
       {
         "g": "יְהוָה"

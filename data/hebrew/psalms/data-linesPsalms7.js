@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   {
     "ref": "시편 7:1",
-    "trans": "",
+    "trans": "다윗의 식가욘(쉭가욘), 베냐민 사람 구스의 말들에 대하여 그가 여호와께 노래한 것.",
     "words": [
       {
         "g": "שִׁגָּיוֹן"
@@ -28,7 +28,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:2",
-    "trans": "",
+    "trans": "여호와 나의 하나님이여, 당신에게 내가 피하였습니다. 나를 쫓는 모든 자들에게서 나를 구원하시고 나를 건지소서,",
     "words": [
       {
         "g": "יְהוָה"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:3",
-    "trans": "",
+    "trans": "그가 사자처럼 나의 영혼(나프쉬)을 찢어, 건질 자가 없는데 찢어발기지 않도록.",
     "words": [
       {
         "g": "פֶּן־יִטְרֹף"
@@ -81,7 +81,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:4",
-    "trans": "",
+    "trans": "여호와 나의 하나님이여, 만일 내가 이것을 행하였다면, 만일 나의 손바닥에 불의(아웰)가 있다면,",
     "words": [
       {
         "g": "יְהוָה"
@@ -106,7 +106,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:5",
-    "trans": "",
+    "trans": "만일 내가 나와 화평한 자에게 악을 갚았다면, 그리고 까닭 없이 나의 대적을 약탈하였다면,",
     "words": [
       {
         "g": "אִם־גָּמַלְתִּי"
@@ -131,7 +131,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:6",
-    "trans": "",
+    "trans": "원수가 나의 영혼을 쫓아 그것을 따라잡고, 나의 생명을 땅에 짓밟으며, 나의 영광을 티끌에 거하게 하소서. 셀라",
     "words": [
       {
         "g": "יִרַדֹּף"
@@ -171,7 +171,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:7",
-    "trans": "",
+    "trans": "일어나소서, 여호와여, 당신의 코(진노)로. 나의 대적들의 분노들에 맞서 들리소서. 그리고 나를 위하여 깨소서, 당신께서 공의(미쉬파트)를 명령하셨습니다.",
     "words": [
       {
         "g": "קוּמָה"
@@ -208,7 +208,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:8",
-    "trans": "",
+    "trans": "그리고 민족들의 회중이 당신을 두르게 하시고, 그 위로 높은 곳에 돌아오소서.",
     "words": [
       {
         "g": "וַעֲדַת"
@@ -233,7 +233,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:9",
-    "trans": "",
+    "trans": "여호와께서 백성들을 재판하시니, 여호와여, 나의 의대로, 그리고 내 안의 나의 온전함(툼미)대로 나를 재판하소서.",
     "words": [
       {
         "g": "יְהוָה"
@@ -264,7 +264,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:10",
-    "trans": "",
+    "trans": "오, 악인들의 악이 끝나고 의인을 세우소서. 마음과 콩팥(레보트 우켈라요트)을 시험하시는 이는 의로운 하나님이십니다.",
     "words": [
       {
         "g": "יִגְמָר־נָא"
@@ -301,7 +301,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:11",
-    "trans": "",
+    "trans": "나의 방패는 하나님께 있으니, 마음이 곧은 자들을 구원하시는 이시다.",
     "words": [
       {
         "g": "מָגִנִּי"
@@ -320,7 +320,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:12",
-    "trans": "",
+    "trans": "하나님은 의로운 재판관이시요, 날마다 분노하시는 하나님(엘)이시다.",
     "words": [
       {
         "g": "אֱלֹהִים"
@@ -345,7 +345,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:13",
-    "trans": "",
+    "trans": "만일 그가 돌이키지 않으면, 그가 그의 칼을 가시고, 그의 활을 당겨 그것을 준비하셨다.",
     "words": [
       {
         "g": "אִם־לֹא"
@@ -373,7 +373,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:14",
-    "trans": "",
+    "trans": "그리고 그를 위하여 죽음의 무기들을 준비하시고, 그의 화살들을 불타는 것들로 만드신다.",
     "words": [
       {
         "g": "וְלוֹ"
@@ -398,7 +398,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:15",
-    "trans": "",
+    "trans": "보라, 그가 악(아웬)을 낳으려고 산고를 겪으니(예할렐), 고난을 잉태하여 거짓을 낳았다.",
     "words": [
       {
         "g": "הִנֵּה"
@@ -423,7 +423,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:16",
-    "trans": "",
+    "trans": "그가 구덩이를 파서 그것을 깊게 하였으나, 그가 만든 함정에 그가 빠졌다.",
     "words": [
       {
         "g": "בּוֹר"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:17",
-    "trans": "",
+    "trans": "그의 고난이 그의 머리로 돌아오고, 그의 폭력(하마스)이 그의 정수리 위에 내려오리라.",
     "words": [
       {
         "g": "יָשׁוּב"
@@ -476,7 +476,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms7'] = [
   },
   {
     "ref": "시편 7:18",
-    "trans": "",
+    "trans": "내가 여호와를 그의 의대로 찬양하고(오데), 지극히 높으신 여호와(야훼 엘욘)의 이름을 노래하리라(아잠메라).",
     "words": [
       {
         "g": "אוֹדֶה"
