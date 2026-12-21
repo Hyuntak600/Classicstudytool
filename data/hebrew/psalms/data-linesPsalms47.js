@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   {
     "ref": "시편 47:1",
-    "trans": "",
+    "trans": "지휘자에게, 고라의 아들들의 것, 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   },
   {
     "ref": "시편 47:2",
-    "trans": "",
+    "trans": "모든 백성들아, 손바닥을 치라. 환호의 소리(콜 린나)로 하나님께 외치라(하리우).",
     "words": [
       {
         "g": "כָּל־הָעַמִּים"
@@ -44,7 +44,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   },
   {
     "ref": "시편 47:3",
-    "trans": "",
+    "trans": "지극히 높으신 여호와는 두려우시니, 온 땅 위에 큰 왕이시기 때문이다.",
     "words": [
       {
         "g": "כִּי־יְהוָה"
@@ -69,7 +69,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   },
   {
     "ref": "시편 47:4",
-    "trans": "",
+    "trans": "그가 백성들을 우리 아래, 민족들(레움밈)을 우리의 발 아래 굴복시키신다.",
     "words": [
       {
         "g": "יַדְבֵּר"
@@ -94,7 +94,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   },
   {
     "ref": "시편 47:5",
-    "trans": "",
+    "trans": "그가 우리를 위하여 우리의 상속, 그가 사랑하신 야곱의 자랑(게온)을 택하신다. 셀라",
     "words": [
       {
         "g": "יִבְחַר־לָנוּ"
@@ -122,7 +122,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   },
   {
     "ref": "시편 47:6",
-    "trans": "",
+    "trans": "하나님께서 환호(테루아) 가운데 올라가셨으니, 여호와께서 뿔나팔(쇼파르) 소리 가운데 (올라가셨다).",
     "words": [
       {
         "g": "עָלָה"
@@ -147,7 +147,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   },
   {
     "ref": "시편 47:7",
-    "trans": "",
+    "trans": "하나님을 노래하라(잠메루), 노래하라. 우리의 왕을 노래하라, 노래하라.",
     "words": [
       {
         "g": "זַמְּרוּ"
@@ -172,7 +172,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   },
   {
     "ref": "시편 47:8",
-    "trans": "",
+    "trans": "하나님은 온 땅의 왕이시니, 마스길(마스킬)로 노래하라.",
     "words": [
       {
         "g": "כִּי"
@@ -197,7 +197,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   },
   {
     "ref": "시편 47:9",
-    "trans": "",
+    "trans": "하나님께서 민족들 위에 왕이 되셨으니(말라크), 하나님께서 그의 거룩한 보좌 위에 앉으셨다.",
     "words": [
       {
         "g": "מָלַךְ"
@@ -225,7 +225,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms47'] = [
   },
   {
     "ref": "시편 47:10",
-    "trans": "",
+    "trans": "백성들의 귀족들(네디베 암밈)이 아브라함의 하나님의 백성으로 모였으니, 땅의 방패들이 하나님께 속하였기 때문이다. 그가 크게 높아지셨다.",
     "words": [
       {
         "g": "נְדִיבֵי"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   {
     "ref": "시편 50:1",
-    "trans": "",
+    "trans": "아삽의 노래. 신들의 하나님(엘 엘로힘) 여호와께서 말씀하시고, 해 뜨는 곳에서부터 그것이 지는 곳까지 땅을 부르셨다.",
     "words": [
       {
         "g": "מִזְמוֹר"
@@ -37,7 +37,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:2",
-    "trans": "",
+    "trans": "아름다움의 완전함(미클랄 요피)인 시온에서 하나님께서 빛을 비추셨다(호피아).",
     "words": [
       {
         "g": "מִצִּיּוֹן"
@@ -56,7 +56,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:3",
-    "trans": "",
+    "trans": "우리 하나님께서 오시고 잠잠하지 않으시리니, 그의 앞에서 불이 삼키고, 그의 둘레에 매우 폭풍이 친다(니세아라).",
     "words": [
       {
         "g": "יָבֹא"
@@ -87,7 +87,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:4",
-    "trans": "",
+    "trans": "그가 위의 하늘과 땅을 부르시니, 그의 백성을 재판하시려는 것이다.",
     "words": [
       {
         "g": "יִקְרָא"
@@ -112,7 +112,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:5",
-    "trans": "",
+    "trans": "\"나의 경건한 자들(하시다이)을 나에게로 모으라, 제사로 나의 언약을 맺은 자들을.\"",
     "words": [
       {
         "g": "אִסְפוּ־לִי"
@@ -134,7 +134,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:6",
-    "trans": "",
+    "trans": "그리고 하늘이 그의 의를 알리니, 하나님 그가 재판하시는 이시기 때문이다. 셀라",
     "words": [
       {
         "g": "וַיַּגִּידוּ"
@@ -162,7 +162,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:7",
-    "trans": "",
+    "trans": "\"들으라, 나의 백성아, 그러면 내가 말하리라. 이스라엘아, 내가 너에게 증언하리라. 하나님, 너의 하나님이 나다.",
     "words": [
       {
         "g": "שִׁמְעָה"
@@ -196,7 +196,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:8",
-    "trans": "",
+    "trans": "너의 제사들에 대하여 내가 너를 책망하지 않으니, 너의 번제들은 항상 내 앞에 있다.",
     "words": [
       {
         "g": "לֹא"
@@ -221,7 +221,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:9",
-    "trans": "",
+    "trans": "내가 너의 집에서 수소를, 너의 우리들에서 숫염소들을 취하지 않으리라.",
     "words": [
       {
         "g": "לֹא־אֶקַּח"
@@ -243,7 +243,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:10",
-    "trans": "",
+    "trans": "숲의 모든 짐승이 나의 것이요, 천 산들(하레레 알레프)의 가축들이 (나의 것이기) 때문이다.",
     "words": [
       {
         "g": "כִּי־לִי"
@@ -262,7 +262,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:11",
-    "trans": "",
+    "trans": "내가 산들의 모든 새를 알고, 들의 움직이는 것(지즈 사다이)이 나와 함께 있다.",
     "words": [
       {
         "g": "יָדַעְתִּי"
@@ -287,7 +287,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:12",
-    "trans": "",
+    "trans": "만일 내가 굶주려도 너에게 말하지 않으리니, 세상(테벨)과 그것을 채운 것이 나의 것이기 때문이다.",
     "words": [
       {
         "g": "אִם־אֶרְעַב"
@@ -312,7 +312,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:13",
-    "trans": "",
+    "trans": "내가 힘센 자들(압비림)의 고기를 먹으며, 숫염소들의 피를 마시겠느냐?",
     "words": [
       {
         "g": "הַאוֹכַל"
@@ -337,7 +337,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:14",
-    "trans": "",
+    "trans": "하나님께 감사(토다)로 제사를 드리고, 지극히 높으신 이(엘욘)에게 너의 서원들을 갚으라.",
     "words": [
       {
         "g": "זְבַח"
@@ -362,7 +362,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:15",
-    "trans": "",
+    "trans": "그리고 고난의 날에 나를 부르라. 내가 너를 건지리니, 너는 나를 영화롭게 하리라.\"",
     "words": [
       {
         "g": "וּקְרָאֵנִי"
@@ -384,7 +384,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:16",
-    "trans": "",
+    "trans": "그리고 악인에게 하나님께서 말씀하셨다. \"네가 무엇이기에 나의 정한 법들(훅카이)을 이야기하며, 나의 언약을 너의 입에 올리느냐?",
     "words": [
       {
         "g": "וְלָרָשָׁע"
@@ -418,7 +418,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:17",
-    "trans": "",
+    "trans": "너는 징계(무사르)를 미워하고, 나의 말들을 너의 뒤로 던졌다.",
     "words": [
       {
         "g": "וְאַתָּה"
@@ -443,7 +443,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:18",
-    "trans": "",
+    "trans": "네가 도둑을 보면 그와 함께 기뻐하였고(티레츠), 간음하는 자들과 함께 너의 몫이 있었다.",
     "words": [
       {
         "g": "אִם־רָאִיתָ"
@@ -471,7 +471,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:19",
-    "trans": "",
+    "trans": "너의 입을 네가 악에 보냈고, 너의 혀는 속임을 엮는다.",
     "words": [
       {
         "g": "פִּיךָ"
@@ -496,7 +496,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:20",
-    "trans": "",
+    "trans": "네가 앉아서 너의 형제를 향하여 말하고, 너의 어머니의 아들에게 흠(도피)을 준다.",
     "words": [
       {
         "g": "תֵּשֵׁב"
@@ -518,7 +518,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:21",
-    "trans": "",
+    "trans": "이것들을 네가 행하였어도 내가 잠잠하였더니, 네가 생각하기를 내가 참으로(하요트) 너와 같으리라 하였다. 내가 너를 책망하고 너의 눈 앞에 늘어놓으리라.",
     "words": [
       {
         "g": "אֵלֶּה"
@@ -552,7 +552,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:22",
-    "trans": "",
+    "trans": "이것을 깨달으라, 하나님(엘로아흐)을 잊는 자들아. 내가 찢어도 건질 자가 없지 않도록.",
     "words": [
       {
         "g": "בִּינוּ־נָא"
@@ -580,7 +580,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms50'] = [
   },
   {
     "ref": "시편 50:23",
-    "trans": "",
+    "trans": "감사로 제사를 드리는 자가 나를 영화롭게 하고, 길을 두는 자(삼 데레크)에게 내가 하나님의 구원을 보이리라.\"",
     "words": [
       {
         "g": "זֹבֵחַ"

@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   {
     "ref": "시편 49:1",
-    "trans": "",
+    "trans": "지휘자에게, 고라의 아들들의 노래.",
     "words": [
       {
         "g": "לַמְנַצֵּחַ"
@@ -19,7 +19,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:2",
-    "trans": "",
+    "trans": "이것을 들으라, 모든 백성들아. 귀 기울이라, 세상(헬레드)에 거하는 모든 자들아,",
     "words": [
       {
         "g": "שִׁמְעוּ־זֹאת"
@@ -41,7 +41,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:3",
-    "trans": "",
+    "trans": "사람의 아들들(베네 아담)도, 사내의 아들들(베네 이쉬)도, 함께 부자와 궁핍한 자도.",
     "words": [
       {
         "g": "גַּם־בְּנֵי"
@@ -66,7 +66,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:4",
-    "trans": "",
+    "trans": "나의 입이 지혜들(호크모트)을 말하고, 나의 마음의 읊조림은 깨달음들이다.",
     "words": [
       {
         "g": "פִּי"
@@ -91,7 +91,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:5",
-    "trans": "",
+    "trans": "내가 비유(마샬)에 나의 귀를 기울이고, 수금으로 나의 수수께끼(히다)를 열리라.",
     "words": [
       {
         "g": "אַטֶּה"
@@ -116,7 +116,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:6",
-    "trans": "",
+    "trans": "어찌하여 내가 악의 날들에 두려워하겠느냐, 나의 발꿈치들의 죄악(아온 아케바이)이 나를 둘러쌀 때에?",
     "words": [
       {
         "g": "לָמָּה"
@@ -144,7 +144,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:7",
-    "trans": "",
+    "trans": "그들의 재산을 의지하는 자들, 그들의 부의 많음을 자랑하는 자들,",
     "words": [
       {
         "g": "הַבֹּטְחִים"
@@ -166,7 +166,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:8",
-    "trans": "",
+    "trans": "형제를 사람(이쉬)이 구속하고 구속하지(파도 이프데) 못하며, 하나님께 그의 몸값(코프로)을 주지 못한다.",
     "words": [
       {
         "g": "אָח"
@@ -194,7 +194,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:9",
-    "trans": "",
+    "trans": "그리고 그들의 영혼(나프샴)의 구속(피드욘)이 귀하니, 그것이 영원히 그쳤다,",
     "words": [
       {
         "g": "וְיֵקַר"
@@ -216,7 +216,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:10",
-    "trans": "",
+    "trans": "그가 영원히 살고 구덩이(샤하트)를 보지 않기를 (바라도).",
     "words": [
       {
         "g": "וִיחִי־עוֹד"
@@ -238,7 +238,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:11",
-    "trans": "",
+    "trans": "그가 보니, 지혜로운 자들이 죽고, 어리석은 자와 미련한 자가 함께 망하며, 그들의 재산을 다른 자들에게 남긴다.",
     "words": [
       {
         "g": "כִּי"
@@ -278,7 +278,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:12",
-    "trans": "",
+    "trans": "그들의 속마음(키르밤)은 그들의 집들이 영원히, 그들의 거처들이 대대로 (있으리라는 것이니), 그들이 땅들 위에 그들의 이름들로 불렀다.",
     "words": [
       {
         "g": "קִרְבָּם"
@@ -315,7 +315,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:13",
-    "trans": "",
+    "trans": "그러나 사람(아담)은 존귀(예카르) 안에서 밤을 지내지 못하니, 그는 멸망하는 짐승들 같다.",
     "words": [
       {
         "g": "וְאָדָם"
@@ -340,7 +340,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:14",
-    "trans": "",
+    "trans": "이것이 그들의 길이니, 어리석음(케셀)이 그들에게 있고, 그들의 뒤를 따르는 자들이 그들의 입을 기뻐한다. 셀라",
     "words": [
       {
         "g": "זֶה"
@@ -371,7 +371,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:15",
-    "trans": "",
+    "trans": "양처럼 그들이 스올에 두어지고, 죽음이 그들을 치니(이르엠), 아침에 곧은 자들이 그들을 다스리고, 그들의 모습(치람)은 스올이 닳게 하여 그것에게 거처가 없으리라.",
     "words": [
       {
         "g": "כַּצֹּאן"
@@ -420,7 +420,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:16",
-    "trans": "",
+    "trans": "그러나 하나님께서 나의 영혼(나프쉬)을 스올의 손에서 구속하시리니, 그가 나를 취하시리라(이카헤니). 셀라",
     "words": [
       {
         "g": "אַךְ־אֱלֹהִים"
@@ -448,7 +448,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:17",
-    "trans": "",
+    "trans": "사람(이쉬)이 부유하게 될 때에, 그의 집의 영광이 많아질 때에 두려워하지 말라.",
     "words": [
       {
         "g": "אַל־תִּירָא"
@@ -473,7 +473,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:18",
-    "trans": "",
+    "trans": "그가 죽을 때에 아무것도 가져가지 못하고, 그의 영광이 그를 따라 내려가지 못하기 때문이다.",
     "words": [
       {
         "g": "כִּי"
@@ -504,7 +504,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:19",
-    "trans": "",
+    "trans": "그가 살아 있는 동안에 그의 영혼을 축복하였고, 네가 너 자신에게 잘하면 그들이 너를 찬양하나,",
     "words": [
       {
         "g": "כִּי־נַפְשׁוֹ"
@@ -529,7 +529,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:20",
-    "trans": "",
+    "trans": "그는 그의 조상들의 세대에게로 가리니, 영원히 그들이 빛을 보지 못하리라.",
     "words": [
       {
         "g": "תָּבוֹא"
@@ -554,7 +554,7 @@ window.__RAW_CHAPTER_DATA['data-linesPsalms49'] = [
   },
   {
     "ref": "시편 49:21",
-    "trans": "",
+    "trans": "사람(아담)이 존귀 안에 있으나 깨닫지 못하면, 그는 멸망하는 짐승들 같다.",
     "words": [
       {
         "g": "אָדָם"
