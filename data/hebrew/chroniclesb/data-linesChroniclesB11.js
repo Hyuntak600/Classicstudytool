@@ -3,7 +3,7 @@ window.__RAW_CHAPTER_DATA = window.__RAW_CHAPTER_DATA || {};
 window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   {
     "ref": "역대하 11:1",
-    "trans": "",
+    "trans": "그리고 르호보암이 예루살렘에 와서 유다의 집과 베냐민, 전쟁을 하는 택한 자 십팔만을 모아 이스라엘과 싸워 왕국을 르호보암에게 돌리려 하였다",
     "words": [
       {
         "g": "וַיָּבֹא"
@@ -64,7 +64,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:2",
-    "trans": "",
+    "trans": "그리고 여호와의 말씀이 하나님의 사람 스마야에게 임하여 말씀하셨다",
     "words": [
       {
         "g": "וַיְהִי"
@@ -86,7 +86,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:3",
-    "trans": "",
+    "trans": "\"유다 왕 솔로몬의 아들 르호보암과 유다와 베냐민에 있는 온 이스라엘에게 말하여 말하라.",
     "words": [
       {
         "g": "אֱמֹר"
@@ -123,7 +123,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:4",
-    "trans": "",
+    "trans": "'여호와께서 이렇게 말씀하신다. 너희는 올라가지 말고 너희의 형제들과 싸우지 말라. 각 사람은 그의 집으로 돌아가라, 이 일이 나에게서 나왔기 때문이다.'\" 그리고 그들이 여호와의 말씀들을 듣고 여로보암을 치러 가는 데서 돌아갔다",
     "words": [
       {
         "g": "כֹּה"
@@ -190,7 +190,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:5",
-    "trans": "",
+    "trans": "그리고 르호보암이 예루살렘에 거주하고 유다에 요새를 위한 성읍들(아림 레마초르)을 지었다",
     "words": [
       {
         "g": "וַיֵּשֶׁב"
@@ -218,7 +218,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:6",
-    "trans": "",
+    "trans": "그리고 그가 베들레헴과 에담과 드고아와",
     "words": [
       {
         "g": "וַיִּבֶן"
@@ -237,7 +237,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:7",
-    "trans": "",
+    "trans": "그리고 벧술과 소고와 아둘람과",
     "words": [
       {
         "g": "וְאֶת־בֵּית־צוּר"
@@ -253,7 +253,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:8",
-    "trans": "",
+    "trans": "그리고 가드와 마레사와 십과",
     "words": [
       {
         "g": "וְאֶת־גַּת"
@@ -269,7 +269,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:9",
-    "trans": "",
+    "trans": "그리고 아도라임과 라기스와 아세가와",
     "words": [
       {
         "g": "וְאֶת־אֲדוֹרַיִם"
@@ -285,7 +285,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:10",
-    "trans": "",
+    "trans": "그리고 소라와 아얄론과 헤브론, 유다와 베냐민에 있는 견고한 성읍들(아레 메추로트)을 지었다",
     "words": [
       {
         "g": "וְאֶת־צָרְעָה"
@@ -316,7 +316,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:11",
-    "trans": "",
+    "trans": "그리고 그가 요새들을 강하게 하고 그 안에 지휘관들과 양식과 기름과 포도주의 창고들을 두었다",
     "words": [
       {
         "g": "וַיְחַזֵּק"
@@ -350,7 +350,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:12",
-    "trans": "",
+    "trans": "그리고 각 성읍에 큰 방패들과 창들을 (두어) 그것들을 매우 많이 강하게 하였다. 그리고 유다와 베냐민이 그에게 속하였다",
     "words": [
       {
         "g": "וּבְכָל־עִיר"
@@ -387,7 +387,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:13",
-    "trans": "",
+    "trans": "그리고 온 이스라엘에 있는 제사장들과 레위인들이 그들의 모든 경계에서 그에게 와서 섰다(히트얏체부)",
     "words": [
       {
         "g": "וְהַכֹּהֲנִים"
@@ -415,7 +415,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:14",
-    "trans": "",
+    "trans": "레위인들이 그들의 목초지들과 그들의 소유를 버리고 유다와 예루살렘으로 왔기 때문이다, 여로보암과 그의 아들들이 그들을 여호와께 제사장 직분을 행하는 데서 버렸기(헤즈니훔) 때문이다",
     "words": [
       {
         "g": "כִּי־עָזְבוּ"
@@ -458,7 +458,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:15",
-    "trans": "",
+    "trans": "그리고 그가 그를 위하여 산당들과 숫염소들(세이림)과 그가 만든 송아지들을 위하여 제사장들을 세웠다",
     "words": [
       {
         "g": "וַיַּעֲמֶד־לוֹ"
@@ -486,7 +486,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:16",
-    "trans": "",
+    "trans": "그리고 그들의 뒤를 따라 이스라엘의 모든 지파들 중에서 그들의 마음을 두어(하노트님 에트 레바밤) 이스라엘의 하나님 여호와를 구하는 자들이 그들의 조상들의 하나님 여호와께 제사하러 예루살렘으로 왔다",
     "words": [
       {
         "g": "וְאַחֲרֵיהֶם"
@@ -541,7 +541,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:17",
-    "trans": "",
+    "trans": "그리고 그들이 유다의 왕국을 강하게 하고 솔로몬의 아들 르호보암을 삼 년 동안 굳세게 하였다, 그들이 삼 년 동안 다윗과 솔로몬의 길로 걸었기 때문이다",
     "words": [
       {
         "g": "וַיְחַזְּקוּ"
@@ -593,7 +593,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:18",
-    "trans": "",
+    "trans": "그리고 르호보암이 그를 위하여 다윗의 아들 여리못의 딸 마할랏과 이새의 아들 엘리압의 딸 아비하일을 아내로 취하였다",
     "words": [
       {
         "g": "וַיִּקַּח־לוֹ"
@@ -627,7 +627,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:19",
-    "trans": "",
+    "trans": "그리고 그녀가 그에게 아들들, 여우스와 스마랴와 사함을 낳았다",
     "words": [
       {
         "g": "וַתֵּלֶד"
@@ -652,7 +652,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:20",
-    "trans": "",
+    "trans": "그리고 그녀 후에 그가 압살롬의 딸 마아가를 취하였다. 그리고 그녀가 그에게 아비야와 앗대와 시사와 슬로밋을 낳았다",
     "words": [
       {
         "g": "וְאַחֲרֶיהָ"
@@ -689,7 +689,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:21",
-    "trans": "",
+    "trans": "그리고 르호보암이 그의 모든 아내들과 그의 첩들보다 압살롬의 딸 마아가를 사랑하였다, 그가 아내 열여덟과 첩 육십을 취하였고 아들 스물여덟과 딸 육십을 낳았기 때문이다",
     "words": [
       {
         "g": "וַיֶּאֱהַב"
@@ -750,7 +750,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:22",
-    "trans": "",
+    "trans": "그리고 르호보암이 마아가의 아들 아비야를 우두머리로, 그의 형제들 가운데 통치자로 세웠으니, 그를 왕으로 삼으려 함이었다",
     "words": [
       {
         "g": "וַיַּעֲמֵד"
@@ -784,7 +784,7 @@ window.__RAW_CHAPTER_DATA['data-linesChroniclesB11'] = [
   },
   {
     "ref": "역대하 11:23",
-    "trans": "",
+    "trans": "그리고 그가 분별 있게 행하여(바야빈) 그의 모든 아들들 중에서 유다와 베냐민의 모든 땅들, 모든 견고한 성읍들에 흩어 두었다. 그리고 그가 그들에게 양식을 많이 주었다. 그리고 그가 많은 아내들을 구하였다",
     "words": [
       {
         "g": "וַיָּבֶן"
