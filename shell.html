@@ -21967,6 +21967,7 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
         }
       }
       function up() {
+        if (!el.classList.contains('sj-fl-drag')) return;   // pointerup 뒤 lostpointercapture 로 한 번 더 불릴 때
         tgt.removeEventListener('pointermove', mv); tgt.removeEventListener('pointerup', up); tgt.removeEventListener('pointercancel', up);
         el.classList.remove('sj-fl-drag'); el.style.willChange = '';
         if (mode === 'move') { el.style.transform = ''; el.style.left = (r.left + dx) + 'px'; el.style.top = (r.top + dy) + 'px'; }
@@ -21974,6 +21975,7 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
         save(k, { x: Math.round(q.left), y: Math.round(q.top), w: mode === 'size' ? Math.round(q.width) : prev.w, h: mode === 'size' ? Math.round(q.height) : prev.h });
       }
       tgt.addEventListener('pointermove', mv); tgt.addEventListener('pointerup', up); tgt.addEventListener('pointercancel', up);
+      tgt.addEventListener('lostpointercapture', up, { once: true });   // 커서가 브라우저 밖에서 놓여도 끌기를 끝낸다
     }
     function headOf(t) { var h = headSel && t.closest && t.closest(headSel); return h && el.contains(h) ? h : null; }
     if (headSel) {
@@ -21986,9 +21988,23 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
     grip.addEventListener('pointerdown', function (e) { drag(e, 'size'); });
   }
   /* 창 목록: 열리는 표시(class show / dialog open)를 그 요소 하나만 지켜보다가 열릴 때 기억한 자리로 */
+  /* 창 안에서 누르고 창 밖(배경)에서 놓으면 브라우저는 그걸 '배경 클릭'으로 보낸다 → 배경 클릭으로 닫는 코드가 창을 닫던 버그(운영자 2026-12-21).
+     누른 곳이 창 안이었으면 그 클릭은 배경까지 보내지 않는다. 창 옮기기·크기 바꾸기·글자 고르기 모두 해당 */
+  var REGS = [], downT = null;
+  window.addEventListener('pointerdown', function (e) { downT = e.target; }, true);
+  window.addEventListener('click', function (e) {
+    var d = downT; downT = null; if (!d || d === e.target) return;
+    for (var i = 0; i < REGS.length; i++) {
+      var h = REGS[i][0], c = REGS[i][1];
+      var onBack = e.target === h || (h !== c && h.contains(e.target) && !c.contains(e.target));
+      var fromIn = d !== h && c.contains(d);
+      if (onBack && fromIn) { e.stopImmediatePropagation(); e.preventDefault(); return; }
+    }
+  }, true);
   function reg(k, host, cardSel, headSel, attr) {
     if (!host) return;
     var card = cardSel ? host.querySelector(cardSel) : host; if (!card) return;
+    REGS.push([host, card]);
     bind(k, card, headSel);
     var isOpen = function () { return attr === 'open' ? host.hasAttribute('open') : host.classList.contains('show'); }, was = isOpen();
     if (was) restore(k, card);
