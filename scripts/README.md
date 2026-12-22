@@ -12,6 +12,8 @@ cp .env.example .env
 - 외부 `npm install` 없이 **Node.js 22+**만으로 즉시 실행됩니다.
 - `.env` 및 `data/.cost-ledger.json`, `data/.review-notes.json`, `data/.build-progress.json`, `data/.batch-jobs.json`은 `.gitignore`로 자동 보호됩니다.
 
+> 직접 채우기(`scripts/direct_fill.mjs`)는 `--from=N --to=M` 으로 행 범위를 지정할 수 있다(시험 지정 범위부터 채울 때). 유료 Batch 는 운영자가 승인한 뒤에만 돌린다.
+
 ## 2. 현황 조회 및 Dry-Run (무료 · API 호출 0회)
 
 ```bash

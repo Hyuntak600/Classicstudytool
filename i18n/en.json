@@ -2623,4 +2623,8 @@
 "절 가운데 큰 끊김(아트나흐)이 있는 단어를 눌러 보세요.":"Tap the word that carries the verse's main pause (atnach).",
 "맞힘":"Correct",
 "90점 이상 단어는 시험보기에서 복습해요.":"Words at 90 or above are reviewed in the quiz.",
-"오늘 올릴 수 있는 양을 다 올렸어요. 내일 이어서 올라가요.":"You've uploaded everything allowed for today. The rest will continue tomorrow."}
+"오늘 올릴 수 있는 양을 다 올렸어요. 내일 이어서 올라가요.":"You've uploaded everything allowed for today. The rest will continue tomorrow.",
+"{0}–{1}행":"Lines {0}–{1}",
+"{0}행부터 · 끝 행을 눌러 주세요":"From line {0} · tap the last line",
+"행을 골라 주세요":"Choose lines",
+"시험 설정":"Quiz settings"}

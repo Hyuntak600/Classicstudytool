@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 import { AUDIENCES, AT } from './seo_audiences.mjs';
+import { titleOf, descOf, kindOf, APP, SECT, wlen } from './seo_titles.mjs';
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const CJK = /[\u3400-\u9fff\uf900-\ufaff]/, HANGUL = /[가-힣]/;
 const joinWords = ws => ws.map(w => w.g || '').join(ws[0] && CJK.test(ws[0].g || '') ? '' : ' ').normalize('NFC');
@@ -224,8 +225,10 @@ export function buildSeoPages({ root, out, site }) {
   const safe = (L, v) => { const t = tr(L, v); return t && !(L.ui !== 'ko' && HANGUL.test(t)) ? t : ''; };
   const subLine = (L, w) => [safe(L, w.langName), w.orig, safe(L, w.author || w.cat), safe(L, w.note)].filter(Boolean).join(' · ');
 
+  const ONLY = process.env.SEO_ONLY ? new Set(process.env.SEO_ONLY.split(',')) : null;   // 점검용: SEO_ONLY=iliad,psalms 처럼 일부 작품만 만든다(배포 빌드에서는 쓰지 않음)
   for (const [key, chs] of Object.entries(byWork)) {
     const w = cat.works[key]; if (!w) continue;
+    if (ONLY && !ONLY.has(key)) continue;
     const have = [];
     for (const c of chs) { const rows = rowsOf(root, c, cache); if (rows.length) have.push({ c, rows }); }
     cache.clear();   // 작품이 바뀌면 묶음을 비운다(메모리)
@@ -243,7 +246,7 @@ export function buildSeoPages({ root, out, site }) {
       const n = c.book, prev = have[i - 1], next = have[i + 1];
       const chAlts = LANGS.filter(L => FULL.has(L.ui)).map(L => ({ L, rel: `${key}/${n}` }));
       for (const L of LANGS.filter(L => FULL.has(L.ui))) {
-        const ko = L.ui === 'ko', s = S[L.ui], wn = workName(L, w), label = ko ? `${w.title} ${n}${w.unit || '권'}` : `${wn} ${unitName(L, w, key, n)}`;
+        const ko = L.ui === 'ko', s = S[L.ui], wn = workName(L, w), label = ko ? `${w.title} ${n}${w.unit || '권'}` : (L.ui === 'en' && PSALMS.has(key) && w.unit === '편' && /Psalms$/.test(wn)) ? `${wn.slice(0, -1)} ${n}` : `${wn} ${unitName(L, w, key, n)}`;
         const lem = x => { const t = String(x.lemma || '').normalize('NFC'); if (ko) return t; const c = t.replace(/\s*[(（][^()（）]*[가-힣][^()（）]*[)）]/g, '').trim(); return HANGUL.test(c) ? '' : c; };
         const gloss = x => ko ? (x.gloss_kr || x.meaning) : (x.gloss_en && !HANGUL.test(x.gloss_en) ? x.gloss_en : '');
         const analyzed = rows.some(r => r.words.some(x => gloss(x)));
@@ -253,10 +256,11 @@ export function buildSeoPages({ root, out, site }) {
         const firstTr = ko ? (rows.find(r => r.trans) || {}).trans || '' : (trMap ? trTxt(rows.find(r => trTxt(r)) || rows[0]) : '');
         if (ko && !firstTr && !analyzed) thin++;
         const langName = ko ? w.langName : safe(L, w.langName);
-        const title = ko ? `${label} 원문${firstTr ? '·번역' : ''}${analyzed ? '·단어 분석' : ''} | Unstolen` : (firstTr && s.chTrTitle ? fmt(s.chTrTitle, label, langName) : fmt(s.chTitle, label, langName, analyzed ? s.chGloss : ''));
+        const kind = kindOf(key, w);
+        const title = ko ? `${label} 원문${firstTr ? '·번역' : ''}${analyzed ? '·단어 분석' : ''} | Unstolen` : titleOf(L.ui, { head: label, kind, name: langName, tr: !!firstTr, parse: analyzed });
         const sum = ((SEO[L.ui][key] || {}).books || {})[String(n)] || '';
-        const desc0 = ko ? (firstTr ? `${label}: ${firstTr}`.slice(0, 120) + '… ' : '') + `${w.langName} 원문${analyzed ? '을 단어별 문법 분석과 함께' : '을'} 읽는 학습 페이지.` : (firstTr ? `“${firstTr.replace(/[,;:.]+$/, '')}…” `.slice(0, 90) : '') + fmt(s.chDesc, label, langName);
-        const desc = sum ? clip(sum.length < 125 ? sum + ' ' + (ko ? `${w.langName} 원문${firstTr ? '과 번역' : ''}${analyzed ? ', 단어별 문법 분석' : ''}으로 읽기.` : fmt(s.chDesc, label, langName)) : sum) : desc0;
+        const desc0 = ko ? descOf('ko', { head: label, kind, name: w.langName, tr: !!firstTr, parse: analyzed, extra: firstTr ? firstTr.replace(/\s+/g, ' ').slice(0, 90) + '… ' + APP.ko : APP.ko }) : descOf(L.ui, { head: label, kind, name: langName, tr: !!firstTr, parse: analyzed, extra: firstTr ? `“${firstTr.replace(/[,;:.\s]+$/, '')}” Read it line by line in the free study app.` : 'Read it line by line, then open the free study app for word notes, grammar and your own translation.' });
+        const desc = sum ? (ko ? clip(sum.length < 125 ? sum + ' ' + `${w.langName} 원문${firstTr ? '과 번역' : ''}${analyzed ? ', 단어별 문법 분석' : ''}으로 읽기.` : sum) : descOf(L.ui, { head: label, kind, name: langName, tr: !!firstTr, parse: analyzed, extra: sum })) : desc0;
         const lines = rows.map(r => {
           const ref = r.sec != null ? `${ko ? w.title : wn} ${n}.${r.sec}` : (ko || !HANGUL.test(r.ref || '') ? r.ref : `${wn} ${n}.${lineNo(r.ref)}`);
           const wd = r.words.filter(x => x.lemma && gloss(x));
@@ -290,8 +294,8 @@ ${lines}
       const sx = SEO[L.ui][key] || {}, intro = sx.intro || '', auth = sx.author || (ko ? w.author : safe(L, w.author));
       const href = n => full ? `${n}/` : `${up}shell.html?lang=${L.ui}#/${key}/${n}`;
       write(L, key, page({ L, rel: key, site, alts: workAlts,
-        title: fmt(s.workTitle, wn + (w.orig ? ` (${w.orig})` : '')),
-        desc: intro ? clip(intro.split(/\n\n+/)[0], 180) : fmt(s.workDesc, wn, langName, ko ? (w.unit || '권') : '', have.length),
+        title: titleOf(L.ui, { head: wn + (w.orig && w.orig !== wn && wlen(`${wn} (${w.orig})`) <= 44 ? ` (${w.orig})` : ''), kind: kindOf(key, w), name: langName, tr: info[key].tr[L.ui], parse: info[key].aKo || info[key].aEn }),
+        desc: descOf(L.ui, { head: wn, kind: kindOf(key, w), name: langName, tr: info[key].tr[L.ui], parse: info[key].aKo || info[key].aEn, author: auth, extra: intro ? intro.split(/\n\n+/)[0] : fmt(SECT[L.ui], have.length) + ' ' + APP[L.ui] }),
         ld: { '@context': 'https://schema.org', '@type': 'Book', name: wn, ...(w.orig ? { alternateName: w.orig } : {}), ...(auth ? { author: { '@type': 'Person', name: auth } } : {}), ...(intro ? { description: clip(intro, 300) } : {}), inLanguage: w.lang, isAccessibleForFree: true, publisher: { '@type': 'Organization', name: 'Unstolen' }, url: site ? site + '/' + relOf(L, key) : undefined },
         body: `<p class="crumb"><a href="../library/">${esc(s.lib)}</a></p>
 <h1>${esc(wn)}</h1>

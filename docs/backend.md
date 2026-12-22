@@ -1,6 +1,6 @@
-# 백엔드 (Cloudflare Worker + D1) — feat/backend-payment
+# 백엔드 (Cloudflare Worker + D1)
 
-설계: Claude Doc "Cloudflare 백엔드·로그인·결제 설계 리뷰". 이 브랜치는 1단계(D1·동기화 API)까지.
+설계: Claude Doc "Cloudflare 백엔드·로그인·결제 설계 리뷰". 1단계(D1·동기화 API)·2단계(로그인)·3단계(Paddle 결제)가 모두 main 에 들어 있다. 아래 "운영 값"이 지금 기준이다.
 
 ## 구조
 - `wrangler.jsonc` — Worker 이름 classicstudytool, 정적 파일은 저장소 뿌리(운영과 같게, 내부 파일은 .assetsignore 로 뺌), `/api/*` 만 Worker 로. 빈 칸이라도 `previews` 가 있어야 브랜치 미리보기(`npx wrangler preview`)가 돈다.
@@ -40,4 +40,11 @@ npx wrangler dev                        # http://localhost:8787/api/health
 - Secrets Store 에 없는 이름을 묶으면 배포가 code 10182 로 실패한다 — 비밀값을 먼저 만들고 바인딩을 넣는다.
 - 웹훅 `/api/paddle/webhook` 은 Paddle-Signature 를 확인(5초)하고 subscription.* 만 기록. 구독 중인 계정은 해지 전 삭제 불가(409).
 
-동기화가 언제 돌고 오프라인에서 어떻게 하는지, 닉네임(아이디)·개발자 계정 규칙은 .
+동기화가 언제 돌고 오프라인에서 어떻게 하는지, 닉네임(아이디)·개발자 계정 규칙은 docs/sync-rules.md 를 본다.
+
+## 운영 값 (2026-12-22)
+- 로그인 유지: 세션·쿠키 90일, 쓰는 동안 남은 기간이 절반 아래면 DB 만료일과 쿠키를 같이 늘린다.
+- 요청 한도(`wrangler.jsonc` ratelimits, 운영·미리보기 같음): IP 당 10초 300회, 로그인 분당 60회, 계정당 10초 30회. 바꾼 값은 Worker 를 다시 배포해야 반영된다.
+- 서버 저장 한도: 계정당 5만 행·10MB, 하루 올리기 6,000행(넘으면 429/413, 앱은 멈추지 않고 "내일 이어서 올라가요"). 마이그레이션 0008 은 Worker 보다 먼저 적용한다.
+- 결제 표식: custom_data 의 계정 번호는 서버가 /api/me 로 준 서명(payTag)이 맞을 때만 믿는다(남의 계정에 구독 붙이기 막음).
+- 개발자 계정은 구독 칸·구독 관리가 보이지 않는다. 비밀값은 어떤 문서·파일에도 적지 않는다.
