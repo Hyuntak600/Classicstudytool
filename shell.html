@@ -10527,7 +10527,7 @@ function SJ_setSubtitle(ch, arr) {
   if (!sub || !Array.isArray(arr)) return;
   const n = arr.length, c = arr.filter(l => l && !l.plain && Array.isArray(l.words) && l.words.length && l.words.some(w => w && (w.pos || w.lemma || w.gloss_kr || w.meaning))).length;
   const T = k => (window.SJ_t ? SJ_t(k) : k), F = (k, x) => (window.SJ_f ? SJ_f(k, x) : k.replace('{0}', x));
-  sub.textContent = F('{0}행', n) + ' · ' + (!c ? T('원문만 있음') : c === n ? T('모든 행에 단어 분석') : F('단어 분석 {0}행', c));
+  sub.textContent = ''; sub.hidden = true; sub.style.display = 'none';   // 운영자 2026-12-22: '31행 · 단어 분석 8행' 줄은 필요 없다
   sub.setAttribute('data-noi18n', '');
 }
 // 챕터 화면으로 들어갈 때 호출: 처음 열 때만 (1) 해당 작품 폰트 그룹, (2) 원문 데이터 파일을
@@ -11615,34 +11615,9 @@ function goToLine(viewId, idx) {
   const KEY = 'readFontScale', MIN = 70, MAX = 160, STEP = 5;
   let pct = 100;
   try { const v = parseInt(localStorage.getItem(KEY), 10); if (v >= MIN && v <= MAX) pct = v; } catch (e) { /* 무시 */ }
-  const rows = [];
-  function apply(v, persist, st) {
-    st = st || STEP;
-    pct = Math.max(MIN, Math.min(MAX, Math.round(v / st) * st));
-    document.documentElement.style.setProperty('--read-scale', String(pct / 100));
-    rows.forEach(r => { r.range.value = pct; r.val.textContent = pct + '%'; });
-    if (persist) { try { localStorage.setItem(KEY, String(pct)); } catch (e) { /* 저장 실패 시 무시 */ } }
-  }
-  document.querySelectorAll('.font-pop-panel').forEach((panel, i) => {
-    const id = 'fontSizeRange' + i;
-    const row = document.createElement('div'); row.className = 'font-size-row';
-    row.innerHTML = '<div class="fs-head"><label for="' + id + '">글씨 크기</label><button type="button" class="fs-val" title="100%로 되돌리기"></button></div>' +
-      '<div class="fs-ctl"><button type="button" class="fs-step fs-minus" aria-label="글씨 작게">−</button>' +
-      '<input type="range" id="' + id + '" min="' + MIN + '" max="' + MAX + '" step="1">' +
-      '<button type="button" class="fs-step fs-plus" aria-label="글씨 크게">+</button></div>';
-    panel.appendChild(row);
-    const range = row.querySelector('input'), val = row.querySelector('.fs-val');
-    rows.push({ range, val });
-    let raf = 0, pend = 0;   // 드래그 중 입력을 프레임당 한 번만 반영해 덜덜거림을 줄인다
-    range.addEventListener('input', () => {
-      pend = parseInt(range.value, 10);
-      if (!raf) raf = requestAnimationFrame(() => { raf = 0; apply(pend, true, 1); });
-    });
-    row.querySelector('.fs-minus').addEventListener('click', () => apply(pct - STEP, true));
-    row.querySelector('.fs-plus').addEventListener('click', () => apply(pct + STEP, true));
-    val.addEventListener('click', () => apply(100, true));
-  });
-  apply(pct, false, 1);
+  // 운영자 2026-12-22: '글씨 크기' 슬라이더는 '글자 크기'와 겹쳐 뺐다. 예전에 저장한 값도 지워 100%로 돌린다
+  try { localStorage.removeItem(KEY); } catch (e) { /* 무시 */ }
+  document.documentElement.style.setProperty('--read-scale', '1');
 })();
 
 // 헤더 '더보기' 메뉴 + 컨트롤 바 글꼴 팝오버 (바깥을 누르거나 Esc로 닫힘)
@@ -20243,6 +20218,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
 /* 지금 켜진 것에 ✓, 테아밈 단추는 켜져 있으면 점(운영자 2026-12-22) */
 .controls-row .sj-tm-menu button{position:relative;padding-left:34px}
 .controls-row .sj-tm-menu button[aria-checked="true"]::before{content:"✓";position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:12px;font-weight:700}
+.controls-row .sj-tm-menu button:not(.cr-back):not(.font-pop-btn):not(.fp-opt):not(.zz),.controls-row .sj-tm-menu button:not(.cr-back):not(.font-pop-btn):not(.fp-opt):not(.zz):hover,.controls-row .sj-tm-menu button:not(.cr-back):not(.font-pop-btn):not(.fp-opt):not(.zz)[aria-checked="true"]{background-image:none!important}   /* 메뉴 칸에는 단어 밑줄(스윽 그려지는 선)이 걸리지 않게 — 체크 표시와 굵은 글씨로 충분 */
 .sj-tm-btn.active::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;border-radius:50%;background:var(--accent);vertical-align:middle}
 .sj-tm-hint{margin:8px 0 0;font:13px/1.5 var(--sans);color:var(--text-sub)}
 .greek-word.sj-tm-atn::after{content:'';display:inline-block;width:1.5px;height:.85em;margin-inline-start:.28em;vertical-align:-.08em;background:var(--accent);opacity:.75}
