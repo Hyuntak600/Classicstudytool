@@ -11,6 +11,7 @@ import path from 'node:path';
 
 import { AUDIENCES, AT } from './seo_audiences.mjs';
 import { titleOf, descOf, kindOf, APP, SECT, wlen } from './seo_titles.mjs';
+import { HOME } from './seo_home.mjs';
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const CJK = /[\u3400-\u9fff\uf900-\ufaff]/, HANGUL = /[가-힣]/;
 const joinWords = ws => ws.map(w => w.g || '').join(ws[0] && CJK.test(ws[0].g || '') ? '' : ' ').normalize('NFC');
@@ -160,7 +161,7 @@ function rowsOf(root, c, cache) {
 }
 
 // rel = 'library' | '<key>' | '<key>/<n>' (언어 앞부분 없이). alts = [{ L, rel }] 같은 내용의 언어판들
-const relOf = (L, rel) => (L.dir ? L.dir + '/' : '') + rel + '/';
+const relOf = (L, rel) => (L.dir ? L.dir + '/' : '') + (rel ? rel + '/' : '');   // rel 이 빈 글자면 그 언어의 첫 화면(/, /en/)
 // 장 페이지는 JS가 되면 같은 주소에서 앱(shell.html)으로 바뀐다: 로딩 표시 → shell.html 을 받아 <base> 를 넣고 document.write.
 // 다른 주소로 보내지 않으므로(리디렉션 아님) 구글이 그린 화면도 이 주소의 것이고, 정적 페이지의 제목·설명·canonical·hreflang 을 앱 머리에 옮겨 둔다.
 // 받기에 실패하거나 12초가 넘으면 정적 페이지를 그대로 보여 준다. ?static 을 붙이면 정적 페이지만 본다
@@ -171,7 +172,7 @@ const bootHead = (S, up, keep) => `<style>${BOOT_CSS}</style>
 var S=${JSON.stringify(S)},K=${JSON.stringify(keep).replace(/</g, '\\u003c')},B=${JSON.stringify(up)};function fail(){d.classList.remove('sj-boot');d.classList.add('sj-booted')}var t=setTimeout(fail,12000);
 fetch(B+'shell.html',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){if(!d.classList.contains('sj-boot'))return;clearTimeout(t);
 h=h.replace(/<title>[\\s\\S]*?<\\/title>/,'').replace(/<meta name="description"[^>]*>/,'').replace(/<link rel="canonical"[^>]*>/,'').replace('<head>',function(){return '<head><base href="'+B+'"><script>window.__SJ_STATIC='+JSON.stringify(S)+'<\\/script>'+K});
-history.replaceState(null,'',location.pathname+'#/'+S.work+'/'+S.book);document.open();document.write(h);document.close()}).catch(fail)})()</script>
+history.replaceState(null,'',location.pathname+(S.work?'#/'+S.work+'/'+S.book:''));document.open();document.write(h);document.close()}).catch(fail)})()</script>
 `;
 const page = ({ L, rel, title, desc, site, alts, ld, body, boot }) => {
   const depth = relOf(L, rel).split('/').length - 1, up = '../'.repeat(depth), s = S[L.ui];
@@ -293,7 +294,7 @@ ${lines}
       const up = L.dir ? '../../' : '../';
       const sx = SEO[L.ui][key] || {}, intro = sx.intro || '', auth = sx.author || (ko ? w.author : safe(L, w.author));
       const href = n => full ? `${n}/` : `${up}shell.html?lang=${L.ui}#/${key}/${n}`;
-      write(L, key, page({ L, rel: key, site, alts: workAlts,
+      write(L, key, page({ L, rel: key, site, alts: workAlts, boot: { lang: L.ui, work: key, book: have[0].c.book },
         title: titleOf(L.ui, { head: wn + (w.orig && w.orig !== wn && wlen(`${wn} (${w.orig})`) <= 44 ? ` (${w.orig})` : ''), kind: kindOf(key, w), name: langName, tr: info[key].tr[L.ui], parse: info[key].aKo || info[key].aEn }),
         desc: descOf(L.ui, { head: wn, kind: kindOf(key, w), name: langName, tr: info[key].tr[L.ui], parse: info[key].aKo || info[key].aEn, author: auth, extra: intro ? intro.split(/\n\n+/)[0] : fmt(SECT[L.ui], have.length) + ' ' + APP[L.ui] }),
         ld: { '@context': 'https://schema.org', '@type': 'Book', name: wn, ...(w.orig ? { alternateName: w.orig } : {}), ...(auth ? { author: { '@type': 'Person', name: auth } } : {}), ...(intro ? { description: clip(intro, 300) } : {}), inLanguage: w.lang, isAccessibleForFree: true, publisher: { '@type': 'Organization', name: 'Unstolen' }, url: site ? site + '/' + relOf(L, key) : undefined },
@@ -332,7 +333,7 @@ ${intro ? `<section class="intro">${intro.split(/\n\n+/).map(p => `<p>${esc(p)}<
         { '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: S[L.ui].lib, item: site ? site + '/' + relOf(L, 'library') : undefined },
           { '@type': 'ListItem', position: 2, name: x.name }] }] };
-      write(L, `learn/${A.slug}`, page({ L, rel: `learn/${A.slug}`, site, alts, title: x.t, desc: clip(x.d, 160), ld,
+      write(L, `learn/${A.slug}`, page({ L, rel: `learn/${A.slug}`, site, alts, boot: { lang: L.ui, hub: true }, title: x.t, desc: clip(x.d, 160), ld,
         body: `<p class="crumb"><a href="${up}${dp}library/">${esc(S[L.ui].lib)}</a> › ${esc(t.nav)}</p>
 <h1>${esc(x.h)}</h1>
 <p class="lead">${esc(x.lead)}</p>
@@ -348,11 +349,22 @@ ${x.note ? `<p class="note">${esc(x.note)}</p>\n` : ''}<h2>${esc(t.nav)}</h2><ul
   for (const L of LANGS) {
     const s = S[L.ui];
     const groups = LANG_ORDER.map(([lang, name]) => [lang === 'ko-Hani' ? s.hanKr : (tr(L, name) || name), Object.entries(cat.works).filter(([k, w]) => w.lang === lang && done[k])]).filter(g => g[1].length);
-    write(L, 'library', page({ L, rel: 'library', site, alts: libAlts, title: s.libTitle, desc: s.libDesc,
+    write(L, 'library', page({ L, rel: 'library', site, alts: libAlts, boot: { lang: L.ui, hub: true }, title: s.libTitle, desc: s.libDesc,
       body: `<h1>${esc(s.lib)}</h1>\n<p class="sub">${esc(fmt(s.count, Object.keys(done).length))}</p>\n<ul class="aud" aria-label="${esc(AT[L.ui].nav)}">${AUDIENCES.map(a => `<li><a href="../learn/${a.slug}/">${esc(AT[L.ui][a.slug].name)}</a></li>`).join('')}</ul>\n`
         + groups.map(([name, ws]) => `<h2>${esc(name)}</h2><ul class="works">${ws.map(([k, w]) => `<li><a href="../${k}/">${esc(workName(L, w))}</a>${w.orig ? ` <small lang="${esc(w.lang)}">${esc(w.orig)}</small>` : ''}</li>`).join('')}</ul>`).join('\n') }));
   }
+  // 언어별 첫 화면(/, /en/, /it/ …): 그 언어의 제목·설명·로그인 혜택 문구, 눌러서 들어오면 같은 주소에서 앱(서재)으로 바뀐다
+  const homeAlts = LANGS.map(L => ({ L, rel: '' }));
+  for (const L of LANGS) {
+    const s = S[L.ui], h = HOME[L.ui], up = L.dir ? '../' : '';   // up: shell.html 까지. 본문 링크(작품·목록)는 이 언어 폴더 안이라 앞에 아무것도 붙이지 않는다
+    const groups = LANG_ORDER.map(([lang, name]) => [lang === 'ko-Hani' ? s.hanKr : (tr(L, name) || name), Object.entries(cat.works).filter(([k, w]) => w.lang === lang && done[k])]).filter(g => g[1].length);
+    write(L, '', page({ L, rel: '', site, alts: homeAlts, boot: { lang: L.ui, hub: true }, title: h.title, desc: h.desc,
+      ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Unstolen', url: site ? site + '/' + relOf(L, '') : undefined, inLanguage: L.hl, description: h.desc },
+      body: `<h1>${esc(h.h)}</h1>\n<p class="lead">${esc(h.lead)}</p>\n<a class="open" href="${up}shell.html?lang=${L.ui}">${esc(s.open)}</a>\n<ul class="pts">${h.pts.map(p => `<li>${esc(p)}</li>`).join('')}</ul>\n<h2>${esc(h.loginH)}</h2>\n<p>${esc(h.loginP)}</p>\n<h2>${esc(s.lib)}</h2>\n<ul class="aud" aria-label="${esc(AT[L.ui].nav)}">${AUDIENCES.map(a => `<li><a href="learn/${a.slug}/">${esc(AT[L.ui][a.slug].name)}</a></li>`).join('')}</ul>\n`
+        + groups.map(([name, ws]) => `<h2>${esc(name)}</h2><ul class="works">${ws.map(([k, w]) => `<li><a href="${k}/">${esc(workName(L, w))}</a>${w.orig ? ` <small lang="${esc(w.lang)}">${esc(w.orig)}</small>` : ''}</li>`).join('')}</ul>`).join('\n') }));
+  }
   // 목록 페이지가 사이트맵 앞쪽에
+
   urls.sort((a, b) => (b.endsWith('library/') - a.endsWith('library/')));
   return { urls, pages, bytes, thin, perLang, mixed };
 }

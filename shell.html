@@ -5242,6 +5242,10 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
 </div>
 
 <!-- ================= 메모 모아보기 ================= -->
+<div id="view-account" class="view">
+  <button class="back-link" onclick="goBackView()">← 이전 화면</button>
+  <div id="sjAcct" aria-labelledby="sjAcctH"></div>
+</div>
 <div id="view-memos" class="view">
   <button class="back-link" onclick="goBackView()">← 이전 화면</button>
   <h1>메모 모아보기</h1>
@@ -6766,14 +6770,19 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
   // 한 번씩 따로 호출했다. 여기서는 localStorage를 한 번만 훑어 memo:: 접두사 키만
   // Map에 담아 두고, 단어별 체크는 이 Map 조회로 대체한다(값이 없거나 실패하면
   // null로 두고 기존 방식(getItem)으로 자연스럽게 폴백한다).
-  let memoValueMap = null;
+  let memoValueMap = null, memofSet = null;
   try {
-    memoValueMap = new Map();
+    memoValueMap = new Map(); memofSet = new Set();
     for (let i = 0; i < localStorage.length; i++) {
       const k = localStorage.key(i);
-      if (k && (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0)) memoValueMap.set(k, localStorage.getItem(k));
+      if (!k) continue;
+      if (k.indexOf('memo::') === 0 || k.indexOf('memoc::') === 0) memoValueMap.set(k, localStorage.getItem(k));
+      else if (k.indexOf('memof::') === 0) {   // 직접 채운 칸(품사·원형·뜻·메모…)도 '메모' 로 본다(운영자 2026-12-23: 메모에 뭐가 있으면 점)
+        const j = k.lastIndexOf('::'); const v = localStorage.getItem(k);
+        if (j > 7 && v && v.trim()) memofSet.add(k.slice(7, j));
+      }
     }
-  } catch (e) { memoValueMap = null; }
+  } catch (e) { memoValueMap = null; memofSet = null; }
 
   { // 다른 언어 화면: 이 권에 그 언어 번역이 있을 때만 '번역' 버튼을 보인다
     const chT = (typeof STUDY_CHAPTERS !== 'undefined') && STUDY_CHAPTERS.find(c => c.containerId === containerId);
@@ -6891,7 +6900,7 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
             existingMemo = old;
           }
         }
-        if (existingMemo !== null && existingMemo.trim().length > 0) {
+        if ((existingMemo !== null && existingMemo.trim().length > 0) || (memofSet && memofSet.has(memoKey))) {
           span.classList.add('has-memo');
         }
       } catch (e) { /* localStorage 접근 불가 시 무시 */ }
@@ -16754,6 +16763,16 @@ function fixPP(panel, w) {
   });
 }
 window.SJ_decoratePanel = function (panel, w, memoKey, el) {
+  try {   // 패널 안 어느 칸이든(내 메모·직접 채운 칸) 글이 있으면 단어 위 점을 켜고, 모두 비면 끈다
+    if (el && !panel.__sjDot) {
+      panel.__sjDot = 1;
+      var upd = function () {
+        var any = [].some.call(panel.querySelectorAll('textarea.memo-box, textarea[data-k], .sj-pp-i'), function (t) { return t.value && t.value.trim(); });
+        el.classList.toggle('has-memo', any);
+      };
+      panel.addEventListener('input', upd, true); panel.addEventListener('change', upd, true);
+    }
+  } catch (e) {}
   try { fixPP(panel, w); } catch (e) {}
   try { topSave(panel); } catch (e) {}
   try { plainPanel(panel, w, memoKey, el); } catch (e) {}
@@ -17255,23 +17274,25 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
     try {
       var ST = window.__SJ_STATIC;
       if (ST) {   // 정적 장 페이지 위에 뜬 앱: 그 장이면 주소·제목·canonical(정적 페이지 것)을 그대로 두고, 다른 화면이면 앱 주소로 바꾼다(<base> 기준 상대 주소)
-        var c0 = chapOf(viewId), same = c0 && c0.workKey === ST.work && String(c0.book) === String(ST.book);
-        nav(same ? location.pathname + '#/' + ST.work + '/' + ST.book : 'shell.html?lang=' + (window.UI_LANG || 'ko') + (c0 ? '#/' + c0.workKey + '/' + c0.book : ''), viewId);
+        var c0 = chapOf(viewId), same = ST.hub ? viewId === 'view-hub' : (c0 && c0.workKey === ST.work && String(c0.book) === String(ST.book));   // hub: 첫 화면·목록·독자층 페이지가 서재(허브)로 띄운 경우
+        nav(same ? location.pathname + (ST.hub ? '' : '#/' + ST.work + '/' + ST.book) : 'shell.html?lang=' + (window.UI_LANG || 'ko') + (c0 ? '#/' + c0.workKey + '/' + c0.book : ''), viewId);
         if (same) return;
       }
-      var c = chapOf(viewId), t = BASE_T, d = BASE_D, path = '/shell', h = '';
+      var c = chapOf(viewId), t = BASE_T, d = BASE_D, path = '/', h = '';
       if (c) {
         var nm = NAME[c.workKey] || c.workKey, u = UNIT[c.workKey] || '권';
         t = nm + ' ' + c.book + u + ' · 단어별 문법 분석 | Unstolen';
         d = nm + ' ' + c.book + u + ' — ' + (LANG[c.workKey] || '') + ' 원문을 단어별 문법 분석과 한국어 번역으로 읽는 학습 페이지입니다. 해설은 AI가 생성한 참고 자료입니다.';
         path = '/' + c.workKey + '/' + c.book + '/'; h = '#/' + c.workKey + '/' + c.book;
       }
+      if (viewId === 'view-account') h = '#/account';
       document.title = t; setMeta('meta[name="description"]', 'content', d);
       setMeta('#sjOgTitle', 'content', t); setMeta('#sjOgDesc', 'content', d); if (SITE.indexOf('YOUR') < 0) setMeta('#sjCanonical', 'href', SITE + path);
       if (!ST && !/^#embed=/.test(location.hash)) nav(location.pathname + location.search + h, viewId);
     } catch (e) {}
   };
   function fromHash() {
+    if (location.hash === '#/account') { var av = document.getElementById('view-account'); if (window.SJ_openAccount && !(av && av.classList.contains('active'))) SJ_openAccount(); return; }
     var m = /^#\/([a-z][a-z0-9]*)\/(\d+)\/?$/.exec(location.hash); if (!m) return;   // vg1sa·lxx1sa 처럼 숫자가 든 작품 키도
     var v = viewOf(m[1], m[2]); var ve = v && document.getElementById(v); if (ve && ve.classList.contains('active')) return;   // 뒤로·앞으로(popstate)가 이미 연 화면: 두 번 열면 읽던 자리가 맨 위로 튄다
     if (v && typeof showView === 'function') { ensureStudyView(v); if (document.getElementById(v)) (typeof showStudyView === 'function' ? showStudyView : showView)(v); }   // showStudyView 라야 처음 여는 권의 데이터를 읽는다
@@ -21119,22 +21140,21 @@ function merged(localV, serverV, v) {
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = T(text); return e; }
   function btn(text, fn, primary) { var b = el('button', 'sj-acct-btn' + (primary ? ' primary' : ''), text); b.type = 'button'; b.onclick = fn; return b; }
   function open() {
+    // 내 계정은 떠 있는 창이 아니라 한 화면(view-account)이다(운영자 2026-12-23). 안쪽 그림·결제·동의 단계는 같은 상자(dlg)를 그대로 쓴다
     if (!dlg) {
-      var css = document.createElement('style');
-      css.textContent = '#sjAcct{border:1px solid var(--border);border-radius:14px;padding:20px;max-width:360px;width:calc(100% - 32px);background:var(--card-bg);color:var(--text-main);box-shadow:var(--shadow-lg)}#sjAcct::backdrop{background:rgba(0,0,0,.35)}#sjAcct h2{margin:0 0 10px;font-size:1.1rem}#sjAcct p{margin:0 0 12px;color:var(--text-sub);font-size:.92rem;line-height:1.5}#sjAcct .sj-acct-row{display:flex;flex-direction:column;gap:8px;margin-top:8px}.sj-acct-btn{padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:transparent;color:inherit;font:inherit;cursor:pointer}.sj-acct-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}.sj-acct-btn.danger{color:var(--bad)}#sjAcct .sj-acct-st{font-size:.85rem;color:var(--text-faint);margin:0 0 6px}#sjAcct .sj-acct-links{margin:10px 0 0;font-size:.8rem;text-align:center}#sjAcct a{color:var(--accent-dark)}';
-      document.head.appendChild(css);
-      dlg = document.createElement('dialog'); dlg.id = 'sjAcct'; dlg.setAttribute('aria-labelledby', 'sjAcctH');
-      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-      document.body.appendChild(dlg);
+      dlg = document.getElementById('sjAcct'); if (!dlg) return;
+      dlg.classList.add('sj-acct-pg');
+      dlg.close = function () {};   // 모달이 아니라서 결제 창을 열 때 닫을 것이 없다(Paddle 창은 이 화면 위에 뜬다)
+      Object.defineProperty(dlg, 'open', { get: function () { var v = document.getElementById('view-account'); return !!(v && v.classList.contains('active')); } });
     }
     render(true);
-    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    if (typeof showView === 'function') showView('view-account');
   }
   function render(fetchMe) {
     if (!dlg) return;
     dlg.innerHTML = '';
     var h = el('h2', '', '내 계정'); h.id = 'sjAcctH'; dlg.appendChild(h);
-    var xb = document.createElement('button'); xb.type = 'button'; xb.className = 'sj-ac-x'; xb.setAttribute('aria-label', T('닫기')); xb.textContent = '×'; xb.onclick = function () { dlg.close(); }; dlg.appendChild(xb);
+    // (모달일 때 있던 × 단추는 페이지가 되면서 뺐다. 돌아가기는 화면 위의 '← 이전 화면')
     var box = el('div', 'sj-acct-row'); dlg.appendChild(box);
     function draw(me, health) {
       box.innerHTML = '';
@@ -21844,84 +21864,84 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 <style id="sj-acct-css">
 /* ===== 내 계정 창 모양만(운영자 2026-12-21 "버튼 쌓아 둔 게 AI 같다") — 단추가 하는 일·결제 흐름은 그대로, 이 블록만 지우면 원래 모양 =====
    먹색 머리띠(단어장과 같은 판) · 본문은 줄로 나눈 목록 · 주 단추 하나만 채움 · 월/연은 나란한 두 칸 · 계정 삭제는 맨 아래 작은 글자 */
-dialog#sjAcct{--ax-ink:#1b1a18;--ax-on:#EDE9E2;--ax-on2:#A8A299;padding:0;border:0;border-radius:8px;max-width:400px;width:calc(100% - 28px);overflow:hidden;background:var(--card-bg);color:var(--text-main);box-shadow:0 34px 70px -24px rgba(0,0,0,.5),0 0 0 1px rgba(0,0,0,.06)}
-dialog#sjAcct[open]{animation:axIn .22s ease-out}
-dialog#sjAcct::backdrop{background:rgba(20,18,16,.5)}
+#sjAcct{--ax-ink:#1b1a18;--ax-on:#EDE9E2;--ax-on2:#A8A299;padding:0;border:0;border-radius:8px;max-width:400px;width:calc(100% - 28px);overflow:hidden;background:var(--card-bg);color:var(--text-main);box-shadow:0 34px 70px -24px rgba(0,0,0,.5),0 0 0 1px rgba(0,0,0,.06)}
+#sjAcct[open]{animation:axIn .22s ease-out}
+#sjAcct::backdrop{background:rgba(20,18,16,.5)}
 @keyframes axIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-dialog#sjAcct h2{position:relative;overflow:hidden;margin:0;padding:24px 28px 20px;background:var(--ax-ink);color:var(--ax-on);font:500 22px/1.2 var(--serif);letter-spacing:.03em}
-dialog#sjAcct h2::before{content:'';position:absolute;right:0;top:0;width:42%;height:100%;background:rgba(255,255,255,.04);clip-path:polygon(100% 0,100% 100%,0 0)}
-dialog#sjAcct h2::after{content:'';position:absolute;right:0;top:0;width:42%;height:100%;background:linear-gradient(to bottom left,transparent calc(50% - .5px),rgba(255,255,255,.3) 50%,transparent calc(50% + .5px))}
-dialog#sjAcct>.sj-acct-row{display:flex;flex-direction:column;gap:0;margin:0;padding:18px 28px 22px}
-dialog#sjAcct p{margin:0 0 12px;font:14px/1.6 var(--sans);color:var(--text-sub)}
-dialog#sjAcct .sj-acct-st{margin:0 0 4px;font:500 14px/1.5 var(--sans);color:var(--text-main)}
-dialog#sjAcct .sj-acct-st:first-child{margin-bottom:6px;font:500 17px/1.4 var(--serif)}
-dialog#sjAcct .sj-acct-st+p:not(.sj-acct-st){margin-top:8px}
+#sjAcct h2{position:relative;overflow:hidden;margin:0;padding:24px 28px 20px;background:var(--ax-ink);color:var(--ax-on);font:500 22px/1.2 var(--serif);letter-spacing:.03em}
+#sjAcct h2::before{content:'';position:absolute;right:0;top:0;width:42%;height:100%;background:rgba(255,255,255,.04);clip-path:polygon(100% 0,100% 100%,0 0)}
+#sjAcct h2::after{content:'';position:absolute;right:0;top:0;width:42%;height:100%;background:linear-gradient(to bottom left,transparent calc(50% - .5px),rgba(255,255,255,.3) 50%,transparent calc(50% + .5px))}
+#sjAcct>.sj-acct-row{display:flex;flex-direction:column;gap:0;margin:0;padding:18px 28px 22px}
+#sjAcct p{margin:0 0 12px;font:14px/1.6 var(--sans);color:var(--text-sub)}
+#sjAcct .sj-acct-st{margin:0 0 4px;font:500 14px/1.5 var(--sans);color:var(--text-main)}
+#sjAcct .sj-acct-st:first-child{margin-bottom:6px;font:500 17px/1.4 var(--serif)}
+#sjAcct .sj-acct-st+p:not(.sj-acct-st){margin-top:8px}
 /* 줄 단추: 테두리 상자 대신 위 괘선 + 오른쪽 화살표 */
-dialog#sjAcct .sj-acct-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:0;padding:13px 2px;border:0;border-top:1px solid var(--border-soft);border-radius:0;background:none;color:var(--text-main);font:500 15px var(--sans);text-align:left;cursor:pointer;transition:color .15s}
-dialog#sjAcct .sj-acct-btn::after{content:'→';color:var(--text-faint,var(--text-sub));transition:transform .2s ease,color .15s}
-dialog#sjAcct .sj-acct-btn:hover{color:var(--accent-dark,var(--text-main))}
-dialog#sjAcct .sj-acct-btn:hover::after{transform:translateX(3px);color:inherit}
-dialog#sjAcct .sj-acct-btn:active{transform:translateY(1px)}
+#sjAcct .sj-acct-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:0;padding:13px 2px;border:0;border-top:1px solid var(--border-soft);border-radius:0;background:none;color:var(--text-main);font:500 15px var(--sans);text-align:left;cursor:pointer;transition:color .15s}
+#sjAcct .sj-acct-btn::after{content:'→';color:var(--text-faint,var(--text-sub));transition:transform .2s ease,color .15s}
+#sjAcct .sj-acct-btn:hover{color:var(--accent-dark,var(--text-main))}
+#sjAcct .sj-acct-btn:hover::after{transform:translateX(3px);color:inherit}
+#sjAcct .sj-acct-btn:active{transform:translateY(1px)}
 /* 주 단추: 하나만 먹색으로 채움 */
-dialog#sjAcct .sj-acct-btn.primary{justify-content:center;margin:8px 0 14px;padding:13px 16px;border:0;border-radius:4px;background:var(--ax-ink);color:var(--ax-on);font-weight:600}
-dialog#sjAcct .sj-acct-btn.primary::after{content:none}
-dialog#sjAcct .sj-acct-btn.primary:hover{background:#000;color:#fff}
-dialog#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary{margin-top:-6px;background:none;color:var(--text-main);box-shadow:inset 0 0 0 1px var(--border)}
+#sjAcct .sj-acct-btn.primary{justify-content:center;margin:8px 0 14px;padding:13px 16px;border:0;border-radius:4px;background:var(--ax-ink);color:var(--ax-on);font-weight:600}
+#sjAcct .sj-acct-btn.primary::after{content:none}
+#sjAcct .sj-acct-btn.primary:hover{background:#000;color:#fff}
+#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary{margin-top:-6px;background:none;color:var(--text-main);box-shadow:inset 0 0 0 1px var(--border)}
 /* 월·연 구독: 나란한 두 칸 */
-dialog#sjAcct .sj-acct-row .sj-acct-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 12px;padding:0}
-dialog#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn{display:block;min-height:64px;padding:12px 14px;border:1px solid var(--border);border-radius:4px;font:500 14px/1.4 var(--sans);transition:border-color .15s,transform .15s}
-dialog#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn::after{content:none}
-dialog#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn:hover{border-color:var(--text-main);transform:translateY(-1px)}
+#sjAcct .sj-acct-row .sj-acct-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 12px;padding:0}
+#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn{display:block;min-height:64px;padding:12px 14px;border:1px solid var(--border);border-radius:4px;font:500 14px/1.4 var(--sans);transition:border-color .15s,transform .15s}
+#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn::after{content:none}
+#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn:hover{border-color:var(--text-main);transform:translateY(-1px)}
 /* 계정 삭제: 맨 아래 작은 붉은 글자 */
-dialog#sjAcct .sj-acct-btn.danger{justify-content:flex-start;padding:12px 2px 4px;color:var(--bad,#b54a3c);font-size:13px;font-weight:400}
-dialog#sjAcct .sj-acct-btn.danger::after{content:none}
-dialog#sjAcct .sj-acct-btn.danger+.sj-acct-btn{border-top:1px solid var(--border-soft);margin-top:10px}
-dialog#sjAcct .sj-acct-links{margin:16px 0 0;font:12px var(--sans);color:var(--text-faint,var(--text-sub));text-align:left}
-dialog#sjAcct a{color:var(--text-sub);text-decoration:underline;text-underline-offset:2px}
-dialog#sjAcct a:hover{color:var(--text-main)}
-:root[data-theme="dark"] dialog#sjAcct{--ax-ink:#0f0e0d}
-:root[data-theme="dark"] dialog#sjAcct .sj-acct-btn.primary{background:var(--ax-on);color:#1b1a18}
-@media (prefers-reduced-motion:reduce){dialog#sjAcct[open]{animation:none}}
+#sjAcct .sj-acct-btn.danger{justify-content:flex-start;padding:12px 2px 4px;color:var(--bad,#b54a3c);font-size:13px;font-weight:400}
+#sjAcct .sj-acct-btn.danger::after{content:none}
+#sjAcct .sj-acct-btn.danger+.sj-acct-btn{border-top:1px solid var(--border-soft);margin-top:10px}
+#sjAcct .sj-acct-links{margin:16px 0 0;font:12px var(--sans);color:var(--text-faint,var(--text-sub));text-align:left}
+#sjAcct a{color:var(--text-sub);text-decoration:underline;text-underline-offset:2px}
+#sjAcct a:hover{color:var(--text-main)}
+:root[data-theme="dark"] #sjAcct{--ax-ink:#0f0e0d}
+:root[data-theme="dark"] #sjAcct .sj-acct-btn.primary{background:var(--ax-on);color:#1b1a18}
+@media (prefers-reduced-motion:reduce){#sjAcct[open]{animation:none}}
 </style>
 <style id="sj-acct2-css">
 /* ===== 내 계정 창 v2(운영자 2026-12-21, 단어장·검색창과 같은 방향): 창 전체가 먹색 판 하나, 금색·파란 강조 없음, 글자 작고 차분하게, 칸 대신 괘선, 줄 끝 화살표 없음.
    단추가 하는 일·결제 흐름은 그대로. 이 블록만 지우면 sj-acct-css 모양으로 돌아감 */
-dialog#sjAcct{--ax-ink:#1b1a18;--ax-on:#EDE9E2;--ax-on2:#A8A299;--ax-on3:#8F897F;--ax-rule:rgba(255,255,255,.13);--ax-rule2:rgba(255,255,255,.08);
+#sjAcct{--ax-ink:#1b1a18;--ax-on:#EDE9E2;--ax-on2:#A8A299;--ax-on3:#8F897F;--ax-rule:rgba(255,255,255,.13);--ax-rule2:rgba(255,255,255,.08);
   max-width:380px;border-radius:6px;background:var(--ax-ink);color:var(--ax-on);box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
-:root[data-theme="dark"] dialog#sjAcct{--ax-ink:#1b1a18;border:1px solid rgba(255,255,255,.1)}
-dialog#sjAcct[open]{animation:axIn2 .22s cubic-bezier(.22,.61,.36,1)}
+:root[data-theme="dark"] #sjAcct{--ax-ink:#1b1a18;border:1px solid rgba(255,255,255,.1)}
+#sjAcct[open]{animation:axIn2 .22s cubic-bezier(.22,.61,.36,1)}
 @keyframes axIn2{from{opacity:0;transform:translateY(4px)}}
-dialog#sjAcct ::selection{background:rgba(237,233,226,.25)}
-dialog#sjAcct h2{padding:22px 26px 16px;border-bottom:1px solid var(--ax-rule);background:none;font:500 20px/1.2 var(--serif);user-select:none}
-dialog#sjAcct h2::after{opacity:.45}
-dialog#sjAcct>.sj-acct-row{padding:14px 26px 18px}
-dialog#sjAcct p{margin:0 0 10px;font:13.5px/1.6 var(--sans);color:var(--ax-on2)}
-dialog#sjAcct .sj-acct-st{margin:0 0 2px;font:500 13.5px/1.5 var(--sans);color:var(--ax-on)}
-dialog#sjAcct .sj-acct-st:first-child{margin-bottom:4px;font:500 16px/1.4 var(--serif);font-variant-numeric:lining-nums}
+#sjAcct ::selection{background:rgba(237,233,226,.25)}
+#sjAcct h2{padding:22px 26px 16px;border-bottom:1px solid var(--ax-rule);background:none;font:500 20px/1.2 var(--serif);user-select:none}
+#sjAcct h2::after{opacity:.45}
+#sjAcct>.sj-acct-row{padding:14px 26px 18px}
+#sjAcct p{margin:0 0 10px;font:13.5px/1.6 var(--sans);color:var(--ax-on2)}
+#sjAcct .sj-acct-st{margin:0 0 2px;font:500 13.5px/1.5 var(--sans);color:var(--ax-on)}
+#sjAcct .sj-acct-st:first-child{margin-bottom:4px;font:500 16px/1.4 var(--serif);font-variant-numeric:lining-nums}
 /* 줄 단추: 괘선만, 화살표 없음 */
-dialog#sjAcct .sj-acct-btn{padding:12px 0;border-top:1px solid var(--ax-rule2);color:var(--ax-on);font:500 14px var(--sans);transform:none!important}
-dialog#sjAcct .sj-acct-btn::after{content:none}
-dialog#sjAcct .sj-acct-btn:hover{color:#fff}
-dialog#sjAcct .sj-acct-btn:focus-visible{outline:1px solid var(--ax-on);outline-offset:2px}
+#sjAcct .sj-acct-btn{padding:12px 0;border-top:1px solid var(--ax-rule2);color:var(--ax-on);font:500 14px var(--sans);transform:none!important}
+#sjAcct .sj-acct-btn::after{content:none}
+#sjAcct .sj-acct-btn:hover{color:#fff}
+#sjAcct .sj-acct-btn:focus-visible{outline:1px solid var(--ax-on);outline-offset:2px}
 /* 주 단추: 종이색 하나만 채움. 둘째 주 단추(다른 로그인)는 테두리만 */
-dialog#sjAcct .sj-acct-btn.primary{margin:10px 0 12px;padding:11px 16px;border:0;border-radius:3px;background:var(--ax-on);color:var(--ax-ink);font-weight:600}
-dialog#sjAcct .sj-acct-btn.primary:hover{background:#fff;color:var(--ax-ink)}
-dialog#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary{margin-top:-4px;background:none;color:var(--ax-on);box-shadow:inset 0 0 0 1px var(--ax-rule)}
-dialog#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary:hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
-:root[data-theme="dark"] dialog#sjAcct .sj-acct-btn.primary{background:var(--ax-on);color:var(--ax-ink)}
+#sjAcct .sj-acct-btn.primary{margin:10px 0 12px;padding:11px 16px;border:0;border-radius:3px;background:var(--ax-on);color:var(--ax-ink);font-weight:600}
+#sjAcct .sj-acct-btn.primary:hover{background:#fff;color:var(--ax-ink)}
+#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary{margin-top:-4px;background:none;color:var(--ax-on);box-shadow:inset 0 0 0 1px var(--ax-rule)}
+#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary:hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+:root[data-theme="dark"] #sjAcct .sj-acct-btn.primary{background:var(--ax-on);color:var(--ax-ink)}
 /* 월·연 구독: 칸 두 개 대신 위아래 괘선 사이 두 단, 가운데 세로 괘선 */
-dialog#sjAcct .sj-acct-row .sj-acct-row{gap:0;margin:4px 0 0;border-top:1px solid var(--ax-rule2);border-bottom:0}
-dialog#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn{min-height:0;padding:14px 0;border:0;border-radius:0;font:500 14px/1.45 var(--sans);font-variant-numeric:tabular-nums;transform:none}
-dialog#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn+.sj-acct-btn{padding-left:16px;border-left:1px solid var(--ax-rule2)}
-dialog#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn:hover{border-color:var(--ax-rule2);color:#fff}
+#sjAcct .sj-acct-row .sj-acct-row{gap:0;margin:4px 0 0;border-top:1px solid var(--ax-rule2);border-bottom:0}
+#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn{min-height:0;padding:14px 0;border:0;border-radius:0;font:500 14px/1.45 var(--sans);font-variant-numeric:tabular-nums;transform:none}
+#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn+.sj-acct-btn{padding-left:16px;border-left:1px solid var(--ax-rule2)}
+#sjAcct .sj-acct-row .sj-acct-row .sj-acct-btn:hover{border-color:var(--ax-rule2);color:#fff}
 /* 계정 삭제: 작은 옅은 붉은 글자 */
-dialog#sjAcct .sj-acct-btn.danger{padding:12px 0 4px;color:#E3938A;font-size:13px}
-dialog#sjAcct .sj-acct-btn.danger:hover{color:#F2B3AB}
-dialog#sjAcct .sj-acct-btn.danger+.sj-acct-btn{border-top-color:var(--ax-rule2)}
-dialog#sjAcct .sj-acct-links{margin:14px 0 0;color:var(--ax-on3)}
-dialog#sjAcct a{color:var(--ax-on2)}
-dialog#sjAcct a:hover{color:var(--ax-on)}
-@media (prefers-reduced-motion:reduce){dialog#sjAcct[open]{animation:none}}
+#sjAcct .sj-acct-btn.danger{padding:12px 0 4px;color:#E3938A;font-size:13px}
+#sjAcct .sj-acct-btn.danger:hover{color:#F2B3AB}
+#sjAcct .sj-acct-btn.danger+.sj-acct-btn{border-top-color:var(--ax-rule2)}
+#sjAcct .sj-acct-links{margin:14px 0 0;color:var(--ax-on3)}
+#sjAcct a{color:var(--ax-on2)}
+#sjAcct a:hover{color:var(--ax-on)}
+@media (prefers-reduced-motion:reduce){#sjAcct[open]{animation:none}}
 </style>
 <script id="sj-acct2-js">
 /* 내 계정 창도 다른 떠 있는 창처럼 머리를 잡고 옮기고 크기를 바꾼다(vocab-rich 의 sj-float 가 있을 때만. 없으면 아무 일도 안 함).
@@ -21931,13 +21951,39 @@ dialog#sjAcct a:hover{color:var(--ax-on)}
   var b = document.getElementById('sjAcctBtn');
   window.SJ_openAccount = function () {
     var x = o.apply(this, arguments), d = document.getElementById('sjAcct');
-    if (d && !d.__sjReg && typeof window.SJ_float === 'function') { d.__sjReg = 1; SJ_float('acct', d, null, 'h2', 'open'); }
+    // (모달 시절에는 여기서 SJ_float 로 옮기기·크기 바꾸기를 붙였다. 페이지가 되어 뺐다 — 2026-12-23)
     return x;
   };
   if (b) b.onclick = function () { window.SJ_openAccount(); };
   else document.addEventListener('DOMContentLoaded', function () { var c = document.getElementById('sjAcctBtn'); if (c) c.onclick = function () { window.SJ_openAccount(); }; });
 })();
 </script>
+<style id="sj-acct-page-css">
+/* ===== 내 계정 페이지(운영자 2026-12-23: 작은 창 대신 한 화면). 위 sj-acct-css·sj-acct2-css 는 같은 변수(--ax-*)를 쓰므로 여기서 빛 바탕 값으로 바꾼다.
+   먹색 머리판(작품 화면과 같은 판) + 아래는 왼쪽 라벨 | 오른쪽 내용. 휴대폰은 1단. 이 블록을 지우면 안쪽 모양이 어두운 판으로 돌아간다 ===== */
+#view-account{max-width:780px;margin:0 auto;padding:28px 20px 90px;line-height:1.6}
+#view-account .back-link{font-size:13px}
+#sjAcct.sj-acct-pg{--ax-ink:var(--card-bg);--ax-on:var(--text-main);--ax-on2:var(--text-sub);--ax-on3:var(--text-faint,var(--text-sub));--ax-rule:var(--border);--ax-rule2:var(--border-soft);
+  width:auto;max-width:none;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--text-main);box-shadow:none;overflow:visible}
+#sjAcct.sj-acct-pg h2{margin:14px 0 8px;padding:32px 32px 28px;border:0;border-radius:6px;background:#1b1a18;color:#EDE9E2;font:500 30px/1.15 var(--serif);letter-spacing:.02em}
+#sjAcct.sj-acct-pg>.sj-acct-row{padding:8px 4px 0}
+#sjAcct.sj-acct-pg>.sj-acct-row>:not(.sj-ac-sec):not(.sj-ac-foot){max-width:460px}
+#sjAcct.sj-acct-pg p{color:var(--text-sub)}
+#sjAcct.sj-acct-pg .sj-acct-btn:hover,#sjAcct.sj-acct-pg .sj-acct-row .sj-acct-row .sj-acct-btn:hover{color:var(--text-main)}
+#sjAcct.sj-acct-pg .sj-acct-btn.primary:hover{background:var(--ax-on);color:var(--ax-ink);opacity:.88}
+#sjAcct.sj-acct-pg .sj-acct-btn.danger,#sjAcct.sj-acct-pg .sj-ac-link.danger{color:var(--bad,#b54a3c)}
+#sjAcct.sj-acct-pg .sj-acct-btn.danger:hover,#sjAcct.sj-acct-pg .sj-ac-link.danger:hover{color:var(--bad,#b54a3c);text-decoration:underline}
+#sjAcct.sj-acct-pg .sj-acct-sync.err{color:var(--bad,#b54a3c)}
+#sjAcct.sj-acct-pg ::selection{background:color-mix(in srgb,var(--text-main) 18%,transparent)}
+@media(min-width:720px){
+  #sjAcct.sj-acct-pg .sj-ac-sec{display:grid;grid-template-columns:10rem minmax(0,1fr);column-gap:32px;padding:24px 0}
+  #sjAcct.sj-acct-pg .sj-ac-sec>*{grid-column:2;min-width:0}
+  #sjAcct.sj-acct-pg .sj-ac-sec>.sj-ac-lbl{grid-column:1;grid-row:1}
+  #sjAcct.sj-acct-pg .sj-ac-sec.sj-ac-who{display:block;padding:24px 0}
+  #sjAcct.sj-acct-pg .sj-ac-foot{padding:16px 0 0;border-top:1px solid var(--border-soft)}
+}
+@media(max-width:560px){#view-account{padding:20px 16px 80px}#sjAcct.sj-acct-pg h2{padding:24px 20px 20px;font-size:24px}}
+</style>
 <style id="sj-vocab8-css">
 /* ===== 작품 화면(운영자: "밑이 너무 빈다. 검은 베젤은 두고 그 밑에 단어 목록, 그 옆이나 밑에 연습하기·시험보기") ===== */
 #view-vocab-work{--lb-ink:#1b1a18;--lb-card:#252320;--lb-line:rgba(255,255,255,.09);--lb-on:#EDE9E2;--lb-on2:#A8A299;--lb-hair:rgba(255,255,255,.34);--lb-lapis:#8BA4E0;--lb-chalk:#E4DED3;max-width:1180px}
@@ -23531,36 +23577,36 @@ body:not([data-art="on"]) .study-view .controls-row.sticky{
 </style>
 <style id="sj-acct4-css">
 /* ===== 내 계정 v4(운영자 2026-12-22): 기능별 구획 + 중요도별 크기. 이름(크게) → 요금제 → 동기화 → 계정(작게). 닫기는 오른쪽 위 × ===== */
-dialog#sjAcct{position:relative}
-dialog#sjAcct .sj-ac-x{position:absolute;top:14px;right:14px;z-index:2;width:34px;height:34px;border:0;border-radius:50%;background:transparent;color:var(--ax-on2,#A8A299);font:300 24px/1 var(--sans);cursor:pointer}
-dialog#sjAcct .sj-ac-x:hover{background:rgba(255,255,255,.08);color:var(--ax-on,#EDE9E2)}
-dialog#sjAcct>.sj-acct-row{padding:6px 24px 20px!important}
-dialog#sjAcct .sj-ac-sec{margin:0;padding:16px 0;border-top:1px solid var(--ax-rule2,rgba(255,255,255,.08))}
-dialog#sjAcct .sj-ac-sec.sj-ac-who{border-top:0;padding-top:10px}
-dialog#sjAcct .sj-ac-lbl{margin:0 0 8px;font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ax-on3,#8F897F)}
-dialog#sjAcct .sj-ac-namerow{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
-dialog#sjAcct .sj-ac-namerow[hidden]{display:none}
-dialog#sjAcct p.sj-ac-name{margin:0;font:500 24px/1.25 var(--serif);color:var(--ax-on,#EDE9E2);overflow-wrap:anywhere}
-dialog#sjAcct p.sj-ac-name.none{font-size:18px;color:var(--ax-on3,#8F897F);font-style:italic}
-dialog#sjAcct .sj-ac-nick{display:flex;align-items:center;gap:8px;margin:0}
-dialog#sjAcct .sj-ac-nick[hidden]{display:none}
-dialog#sjAcct .sj-ac-nick input{flex:1;min-width:0;height:34px;padding:0 10px;border:1px solid var(--ax-rule,rgba(255,255,255,.13));border-radius:6px;background:rgba(255,255,255,.04);color:var(--ax-on,#EDE9E2);font:15px var(--sans)}
-dialog#sjAcct .sj-ac-nick input:focus{outline:none;border-color:var(--ax-on2,#A8A299)}
-dialog#sjAcct p.sj-ac-val{margin:0;font:500 17px/1.4 var(--sans);color:var(--ax-on,#EDE9E2)}
-dialog#sjAcct p.sj-ac-val.sm{font-size:14px;font-weight:400;color:var(--ax-on2,#A8A299)}
-dialog#sjAcct p.sj-ac-note{margin:4px 0 0;font:13.5px/1.5 var(--sans);color:var(--ax-on2,#A8A299)}
-dialog#sjAcct p.sj-ac-note.err{color:var(--bad,#d06a5a)}
-dialog#sjAcct .sj-ac-syncrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
-dialog#sjAcct .sj-ac-pill{flex:none;height:32px;padding:0 14px;border:1px solid var(--ax-rule,rgba(255,255,255,.13));border-radius:999px;background:rgba(255,255,255,.06);color:var(--ax-on,#EDE9E2);font:500 13px var(--sans);cursor:pointer;white-space:nowrap}
-dialog#sjAcct .sj-ac-pill:hover{background:rgba(255,255,255,.12)}
-dialog#sjAcct .sj-ac-pill:disabled{opacity:.6;cursor:default}
-dialog#sjAcct .sj-ac-link{flex:none;padding:2px 0;border:0;background:none;color:var(--ax-on2,#A8A299);font:13px var(--sans);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.25);cursor:pointer}
-dialog#sjAcct .sj-ac-link:hover{color:var(--ax-on,#EDE9E2)}
-dialog#sjAcct .sj-ac-link.more{display:inline-block;margin-top:10px}
-dialog#sjAcct .sj-ac-link.danger{color:#c97a6c;text-decoration-color:rgba(201,122,108,.35)}
-dialog#sjAcct .sj-ac-foot{display:flex;justify-content:space-between;align-items:center;margin:0;padding:14px 0 0;border-top:1px solid var(--ax-rule2,rgba(255,255,255,.08))}
-dialog#sjAcct .sj-ac-sec .sj-acct-other{margin:12px 0 0;padding-top:10px}
-dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
+#sjAcct{position:relative}
+#sjAcct .sj-ac-x{position:absolute;top:14px;right:14px;z-index:2;width:34px;height:34px;border:0;border-radius:50%;background:transparent;color:var(--ax-on2,#A8A299);font:300 24px/1 var(--sans);cursor:pointer}
+#sjAcct .sj-ac-x:hover{background:rgba(255,255,255,.08);color:var(--ax-on,#EDE9E2)}
+#sjAcct>.sj-acct-row{padding:6px 24px 20px!important}
+#sjAcct .sj-ac-sec{margin:0;padding:16px 0;border-top:1px solid var(--ax-rule2,rgba(255,255,255,.08))}
+#sjAcct .sj-ac-sec.sj-ac-who{border-top:0;padding-top:10px}
+#sjAcct .sj-ac-lbl{margin:0 0 8px;font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ax-on3,#8F897F)}
+#sjAcct .sj-ac-namerow{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+#sjAcct .sj-ac-namerow[hidden]{display:none}
+#sjAcct p.sj-ac-name{margin:0;font:500 24px/1.25 var(--serif);color:var(--ax-on,#EDE9E2);overflow-wrap:anywhere}
+#sjAcct p.sj-ac-name.none{font-size:18px;color:var(--ax-on3,#8F897F);font-style:italic}
+#sjAcct .sj-ac-nick{display:flex;align-items:center;gap:8px;margin:0}
+#sjAcct .sj-ac-nick[hidden]{display:none}
+#sjAcct .sj-ac-nick input{flex:1;min-width:0;height:34px;padding:0 10px;border:1px solid var(--ax-rule,rgba(255,255,255,.13));border-radius:6px;background:rgba(255,255,255,.04);color:var(--ax-on,#EDE9E2);font:15px var(--sans)}
+#sjAcct .sj-ac-nick input:focus{outline:none;border-color:var(--ax-on2,#A8A299)}
+#sjAcct p.sj-ac-val{margin:0;font:500 17px/1.4 var(--sans);color:var(--ax-on,#EDE9E2)}
+#sjAcct p.sj-ac-val.sm{font-size:14px;font-weight:400;color:var(--ax-on2,#A8A299)}
+#sjAcct p.sj-ac-note{margin:4px 0 0;font:13.5px/1.5 var(--sans);color:var(--ax-on2,#A8A299)}
+#sjAcct p.sj-ac-note.err{color:var(--bad,#d06a5a)}
+#sjAcct .sj-ac-syncrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#sjAcct .sj-ac-pill{flex:none;height:32px;padding:0 14px;border:1px solid var(--ax-rule,rgba(255,255,255,.13));border-radius:999px;background:rgba(255,255,255,.06);color:var(--ax-on,#EDE9E2);font:500 13px var(--sans);cursor:pointer;white-space:nowrap}
+#sjAcct .sj-ac-pill:hover{background:rgba(255,255,255,.12)}
+#sjAcct .sj-ac-pill:disabled{opacity:.6;cursor:default}
+#sjAcct .sj-ac-link{flex:none;padding:2px 0;border:0;background:none;color:var(--ax-on2,#A8A299);font:13px var(--sans);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.25);cursor:pointer}
+#sjAcct .sj-ac-link:hover{color:var(--ax-on,#EDE9E2)}
+#sjAcct .sj-ac-link.more{display:inline-block;margin-top:10px}
+#sjAcct .sj-ac-link.danger{color:#c97a6c;text-decoration-color:rgba(201,122,108,.35)}
+#sjAcct .sj-ac-foot{display:flex;justify-content:space-between;align-items:center;margin:0;padding:14px 0 0;border-top:1px solid var(--ax-rule2,rgba(255,255,255,.08))}
+#sjAcct .sj-ac-sec .sj-acct-other{margin:12px 0 0;padding-top:10px}
+#sjAcct .sj-acct-links{margin:14px 0 0!important}
 </style>
 <style id="sj-memo2-css">
 /* ===== 메모 모아보기 v2(운영자 2026-12-22 "단어장이랑 통일감 있게"): 먹색 머리 판(제목·수·검색·책 표지 줄) + 권별 목록(단어 | 메모 | 이동) ===== */
@@ -24154,16 +24200,16 @@ function back() { var bb = $('vp3Bar'), oldRow = bb && bb.querySelector(':scope 
 #sjExpOv .sj-st{margin:8px 0 0}
 
 /* 내 계정 */
-dialog#sjAcct h2{padding:24px}
-dialog#sjAcct>.sj-acct-row{padding:24px!important}
-dialog#sjAcct .sj-acct-st{margin:0 0 8px}
-dialog#sjAcct .sj-acct-st:first-child{margin-bottom:24px}
-dialog#sjAcct p{margin:0 0 8px}
-dialog#sjAcct .sj-acct-btn{min-height:48px;padding:0 2px}
-dialog#sjAcct .sj-acct-btn.primary{margin:8px 0 24px;padding:0 16px}
-dialog#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary{margin-top:-16px}
-dialog#sjAcct .sj-acct-row .sj-acct-row{gap:8px;margin:8px 0 24px}
-dialog#sjAcct .sj-acct-btn.danger{padding:0 2px;margin-top:8px}
+#sjAcct h2{padding:24px}
+#sjAcct>.sj-acct-row{padding:24px!important}
+#sjAcct .sj-acct-st{margin:0 0 8px}
+#sjAcct .sj-acct-st:first-child{margin-bottom:24px}
+#sjAcct p{margin:0 0 8px}
+#sjAcct .sj-acct-btn{min-height:48px;padding:0 2px}
+#sjAcct .sj-acct-btn.primary{margin:8px 0 24px;padding:0 16px}
+#sjAcct .sj-acct-btn.primary+.sj-acct-btn.primary{margin-top:-16px}
+#sjAcct .sj-acct-row .sj-acct-row{gap:8px;margin:8px 0 24px}
+#sjAcct .sj-acct-btn.danger{padding:0 2px;margin-top:8px}
 
 /* 워크시트 인쇄 · 문맥 복습 */
 #sjPrintDlg .box,#sjRecall .box{width:min(520px,100%);padding:24px;border-radius:6px}

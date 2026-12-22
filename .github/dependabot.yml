@@ -1,0 +1,15 @@
+# 의존성 자동 점검(2026-12-22). 이 저장소는 npm 패키지가 없고(package.json 에 scripts 만 있음) GitHub Actions 만 외부 코드를 끌어온다.
+# 그래서 Actions 버전만 주 1회 본다. 올라온 PR 은 npm test 와 i18n-check 가 통과하는지 보고 합친다.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 3
+    groups:
+      actions:
+        patterns: ['*']
+    commit-message:
+      prefix: 'chore(actions)'
