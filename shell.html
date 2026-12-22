@@ -23884,6 +23884,34 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
 #vwQuizPane .quiz-session-item{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 10px!important;padding:16px 20px!important;border:1px solid var(--border-soft)!important;border-radius:6px!important;background:none!important}
 @media (max-width:560px){#vwQuizPane .quiz-setup-row{grid-template-columns:minmax(0,1fr)}#vwQuizPane .quiz-setup-card{padding:20px 18px!important}}
 @media (prefers-reduced-motion:reduce){#view-vocab-work #vpList,#vwQuizPane{transition:none}}
+
+/* 시험 설정을 베젤 안으로(운영자 2026-12-22): 아래 먹색 카드는 시험 시작 단추만 남긴다 */
+#vwQuizPane .quiz-setup-card{margin:0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;color:var(--text-main)}
+#view-vocab-work #vwQuizPane #quizStartBtn{border-color:#1b1a18!important;background:#1b1a18!important;color:#f3efe6!important}
+#view-vocab-work #vwQuizPane #quizStartBtn:hover{background:#000!important}
+:root[data-theme="dark"] #view-vocab-work #vwQuizPane #quizStartBtn{border-color:#EDE9E2!important;background:#EDE9E2!important;color:#1b1a18!important}
+#vwQuizPane .quiz-setup-card .quiz-setup-row{display:none!important}
+#vwQuizPane .quiz-setup-card .sj-qz-go{display:block;margin:16px 0 0!important}
+#vwQuizPane .quiz-setup-card .quiz-setup-error{margin:8px 0 0}
+#vwQuizPane #quizSetupCard .vocab-empty{margin:24px 0 0}
+#view-vocab-work #vp3Bar>.vwq-ctl{display:flex;flex-wrap:wrap;align-items:center;flex:1 1 0;min-width:0;gap:8px;margin:0}
+#view-vocab-work.vw-quiz-on .vp3-bar{flex-wrap:wrap!important;overflow:visible!important}
+#view-vocab-work #vp3Bar>.vwq-ctl button.vq-pill{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 12px;border:0;border-radius:8px;background:transparent;color:var(--text-main);font:500 14px var(--sans);white-space:nowrap;cursor:pointer;transition:background .15s,color .15s}
+#view-vocab-work #vp3Bar>.vwq-ctl button.vq-pill:hover,#view-vocab-work #vp3Bar>.vwq-ctl button.vq-pill[aria-expanded="true"]{background:color-mix(in srgb,var(--text-main) 8%,transparent);color:var(--text-main)}
+#view-vocab-work #vp3Bar>.vwq-ctl .vq-k{color:var(--text-sub);font-weight:400}
+#view-vocab-work #vp3Bar>.vwq-ctl .vq-v{font-weight:500}
+#view-vocab-work #vp3Bar>.vwq-ctl .vq-pill>i{flex:none;width:6px;height:6px;margin:-3px 0 0 2px;border:solid var(--text-sub);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);transition:transform .2s}
+#view-vocab-work #vp3Bar>.vwq-ctl .vq-pill[aria-expanded="true"]>i{transform:rotate(-135deg);margin-top:3px}
+#view-vocab-work #vp3Bar>.vwq-ctl button.vq-pill[aria-pressed="true"]{background:color-mix(in srgb,var(--text-main) 10%,transparent);font-weight:600}
+#view-vocab-work #vp3Bar>.vwq-ctl button.vq-pill[aria-pressed]::before{content:"";flex:none;width:14px;height:14px;box-sizing:border-box;border:1.5px solid var(--text-sub);border-radius:50%;transition:background .15s,border-color .15s}
+#view-vocab-work #vp3Bar>.vwq-ctl button.vq-pill[aria-pressed="true"]::before{border-color:var(--text-main);background:radial-gradient(circle,var(--text-main) 0 3.5px,transparent 4px)}
+.vq-menu{position:fixed;z-index:9500;min-width:160px;max-width:min(320px,calc(100vw - 16px));max-height:min(320px,60vh);overflow:auto;padding:8px;border:.5px solid var(--border);border-radius:10px;background:var(--card-bg);box-shadow:0 12px 32px rgba(20,16,10,.18);animation:vqMenu .16s ease}
+@keyframes vqMenu{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.vq-opt{display:flex;align-items:center;gap:8px;width:100%;min-height:40px;padding:0 12px 0 32px;border:0;border-radius:6px;background:transparent;color:var(--text-main);font:14px var(--sans);text-align:left;white-space:nowrap;position:relative;cursor:pointer}
+.vq-opt:hover{background:color-mix(in srgb,var(--text-main) 8%,transparent)}
+.vq-opt[aria-selected="true"]{font-weight:600}
+.vq-opt[aria-selected="true"]::before{content:"✓";position:absolute;left:12px;font-size:12px}
+@media (pointer:coarse){#view-vocab-work #vp3Bar>.vwq-ctl button.vq-pill{height:44px}.vq-opt{min-height:44px}}
 </style>
 <script id="sj-vwq-js">
 (function () {
@@ -23918,24 +23946,90 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
     try { openVocabQuizHome(w.wk, b, w.name, vocabChapLabel(w.wk, b)); } finally { window.showView = showView = keep; }
     try { localStorage.setItem('sjQuizBook:' + w.wk, String(b)); } catch (e) {}
   }
+  /* 베젤 안 시험 설정(운영자 2026-12-22): 권 · 범위 · 문제 수 · 유형(드롭다운) · 틀렸던 단어 먼저를 위 유리 바에 단추로, 시험 시작만 그 아래.
+     진짜 칸(범위 단추·문제 수·출제 방향·체크)은 숨겨 두고 이 단추들이 그 칸을 눌러 준다 — 시험을 만드는 원래 코드는 그대로 */
+  var menuEl = null, menuFor = null;
+  function closeMenu() { if (menuEl) { menuEl.remove(); menuEl = null; } if (menuFor) { menuFor.setAttribute('aria-expanded', 'false'); menuFor = null; } }
+  document.addEventListener('pointerdown', function (e) { if (menuEl && !e.target.closest('.vq-menu') && !e.target.closest('.vq-pill')) closeMenu(); }, true);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+  window.addEventListener('scroll', function () { closeMenu(); }, true);
+  window.addEventListener('resize', closeMenu);
+  function openMenu(pill, items, multi, done) {
+    if (menuFor === pill) { closeMenu(); return; }
+    closeMenu();
+    var m = document.createElement('div'); m.className = 'vq-menu'; m.setAttribute('role', 'listbox'); if (multi) m.setAttribute('aria-multiselectable', 'true');
+    items.forEach(function (it) {
+      var o = document.createElement('button'); o.type = 'button'; o.className = 'vq-opt'; o.setAttribute('role', 'option');
+      o.setAttribute('aria-selected', String(!!it.get())); o.textContent = it.label;
+      o.addEventListener('click', function (e) {
+        e.stopPropagation(); it.fn();
+        if (multi) o.setAttribute('aria-selected', String(!!it.get())); else closeMenu();
+        if (done) done();
+      });
+      m.appendChild(o);
+    });
+    document.body.appendChild(m);
+    var r = pill.getBoundingClientRect(), mw = m.offsetWidth;
+    m.style.left = Math.max(8, Math.min(r.left, window.innerWidth - mw - 8)) + 'px';
+    m.style.top = (r.bottom + 8) + 'px';
+    var on = m.querySelector('[aria-selected="true"]'); if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest' });
+    menuEl = m; menuFor = pill; pill.setAttribute('aria-expanded', 'true');
+  }
+  function mkPill(cap, toggle) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'vq-pill';
+    b.innerHTML = (cap ? '<span class="vq-k"></span>' : '') + '<b class="vq-v"></b>' + (toggle ? '' : '<i aria-hidden="true"></i>');
+    if (cap) b.querySelector('.vq-k').textContent = cap;
+    if (!toggle) { b.setAttribute('aria-haspopup', 'listbox'); b.setAttribute('aria-expanded', 'false'); }
+    return b;
+  }
+  var ctlTimer = 0;
+  function buildCtl(w, b, books) {
+    var bar = $('vp3Bar'); if (!bar) return;
+    var old = bar.querySelector(':scope > .vwq-books'); if (old) old.remove();
+    clearInterval(ctlTimer); closeMenu();
+    var row = document.createElement('div'); row.className = 'vwq-books vwq-ctl'; row.setAttribute('role', 'group'); row.setAttribute('aria-label', T('시험 설정'));
+    var count = $('quizCountInput'), range = $('quizRangeBtn'), chk = $('quizPriorityWrongCheck');
+    var dirs = function () { return [].slice.call(document.querySelectorAll('#quizDirectionOptions .quiz-dir-btn')); };
+    var pBook = mkPill(''), pRange = mkPill(''), pCount = mkPill(T('문제 수')), pType = mkPill(T('유형')), pWrong = mkPill('', true);
+    pWrong.setAttribute('aria-pressed', 'false'); pWrong.querySelector('.vq-v').textContent = T('틀렸던 단어 먼저');
+    [pBook, pRange, pCount, pType, pWrong].forEach(function (x) { row.appendChild(x); });
+    if (books.length < 2) pBook.hidden = true;
+    function put(pill, v) { var e = pill.querySelector('.vq-v'); if (e._vq !== v) { e._vq = v; e.textContent = v; } }   // 바뀔 때만 쓴다(화면 문구 번역이 매번 다시 돌지 않게)
+    function sync() {
+      if (!row.isConnected) { clearInterval(ctlTimer); closeMenu(); return; }
+      put(pBook, vocabChapLabel(w.wk, b));
+      put(pRange, (range && range.textContent || '').trim());
+      put(pCount, count ? count.value : '');
+      var on = dirs().filter(function (x) { return x.classList.contains('active'); });
+      put(pType, on.length ? on[0].textContent.trim() + (on.length > 1 ? ' +' + (on.length - 1) : '') : '');
+      pWrong.setAttribute('aria-pressed', String(!!(chk && chk.checked)));
+    }
+    pBook.addEventListener('click', function () {
+      openMenu(pBook, books.map(function (bk) { return { label: vocabChapLabel(w.wk, bk), get: function () { return String(bk) === String(b); }, fn: function () { fill(w, bk); } }; }), false);
+    });
+    pRange.addEventListener('click', function () { closeMenu(); if (range) range.click(); });
+    pCount.addEventListener('click', function () {
+      var max = parseInt(count && count.max, 10) || 0, ns = [5, 10, 20, 30, 50].filter(function (n) { return !max || n <= max; });
+      if (max && ns.indexOf(max) < 0 && max <= 200) ns.push(max);
+      if (!ns.length && max) ns = [max];
+      openMenu(pCount, ns.map(function (n) { return { label: String(n), get: function () { return String(n) === String(count.value); }, fn: function () { count.value = String(n); count.dispatchEvent(new Event('input', { bubbles: true })); count.dispatchEvent(new Event('change', { bubbles: true })); } }; }), false, sync);
+    });
+    pType.addEventListener('click', function () {
+      openMenu(pType, dirs().map(function (x) { return { label: x.textContent.trim(), get: function () { return x.classList.contains('active'); }, fn: function () { x.click(); } }; }), true, sync);
+    });
+    pWrong.addEventListener('click', function () { closeMenu(); if (chk) chk.click(); sync(); });
+    bar.insertBefore(row, bar.firstChild);
+    sync(); ctlTimer = setInterval(sync, 400);
+  }
   function fill(w, b) {
     var p = pane(); giveBack(); borrow();   // 이미 빌려 와 창 안에 있으면 먼저 제자리로 돌려놓고 다시 빌린다 — 안 그러면 비우는 순간 칸이 문서에서 사라져 두 번 누르면 아래가 없어졌다(2026-12-22)
     p.textContent = '';
     var bar0 = $('vp3Bar'), old0 = bar0 && bar0.querySelector(':scope > .vwq-books'); if (old0) old0.remove();   // 권 칩은 위 유리 바 안으로(운영자 2026-12-22)
 var vw0 = $('view-vocab-work'); if (vw0) vw0.classList.add('vw-quiz-on');
 var books = vocabBooksOf(w.wk, loadVocabData());
-    if (books.length > 1) {
-      var row = document.createElement('div'); row.className = 'vwq-books'; row.setAttribute('role', 'group'); row.setAttribute('aria-label', T('권 선택'));
-      books.forEach(function (bk) {
-        var x = document.createElement('button'); x.type = 'button'; x.textContent = vocabChapLabel(w.wk, bk);
-        x.setAttribute('aria-pressed', String(bk) === String(b) ? 'true' : 'false');
-        x.onclick = function () { fill(w, bk); };
-        row.appendChild(x);
-      });
-      var bar1 = $('vp3Bar'); if (bar1) bar1.insertBefore(row, bar1.firstChild); else p.appendChild(row);
-    }
     setup(w, b);
     parts.forEach(function (q) { p.appendChild(q.el); });
+    buildCtl(w, b, books);
   }
   window.SJ_quizInline = function () {
     var v = $('view-vocab-work'), w = wkNow(); if (!v || !w) return;
