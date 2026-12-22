@@ -15,10 +15,12 @@
     "run_worker_first": ["/api/*"]
   },
   // 운영 공개 값(2026-12-21, Paddle 실제 계정).
-  "vars": { "APP_ENV": "production", "PADDLE_ENV": "live", "PADDLE_CLIENT_TOKEN": "live_d32f0978055beaa252577559417", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com", "PADDLE_PRICE_MONTH": "pri_01mabnk76sj1w70gekkks9d1n2", "PADDLE_PRICE_YEAR": "pri_01mabnk7g3yea2rjqfxdnh3hbm", "PADDLE_PRICE_MONTH_TRIAL": "pri_01mabnk8ekkn4phmeh1p05ymsr", "PADDLE_PRICE_YEAR_TRIAL": "pri_01mabnk9ebq85bs0rpn5cr6ba4" },
+  "vars": { "APP_ENV": "production", "PADDLE_ENV": "live", "PADDLE_CLIENT_TOKEN": "live_d32f0978055beaa252577559417", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com", "PADDLE_PRICE_MONTH": "pri_01mabnk76sj1w70gekkks9d1n2", "PADDLE_PRICE_YEAR": "pri_01mabnk7g3yea2rjqfxdnh3hbm", "PADDLE_PRICE_MONTH_TRIAL": "pri_01mabnk8ekkn4phmeh1p05ymsr", "PADDLE_PRICE_YEAR_TRIAL": "pri_01mabnk9ebq85bs0rpn5cr6ba4", "FACEBOOK_APP_ID": "1724732225968241" },
   // 운영 비밀값: 미리보기와 같은 Secrets Store. Paddle 은 실제 계정 값(PADDLE_LIVE_*)을 코드가 쓰는 이름으로 묶는다.
   "secrets_store_secrets": [
     { "binding": "GOOGLE_CLIENT_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "GOOGLE_CLIENT_SECRET" },
+    // Facebook 로그인(2026-12-23): 앱 ID 는 위 vars, 앱 시크릿은 Secrets Store 에 FACEBOOK_APP_SECRET 으로 넣어 둠. 둘 다 있어야 로그인 단추가 켜진다
+    { "binding": "FACEBOOK_APP_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "FACEBOOK_APP_SECRET" },
     { "binding": "SUBJECT_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "SUBJECT_KEY" },
     // 개발자 계정 코드(24자 이상). 가입 때 닉네임 칸에 넣으면 늘 Pro. Secrets Store 에 DEV_CODE 를 먼저 넣고 배포할 것
     { "binding": "DEV_CODE", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "DEV_CODE" },
