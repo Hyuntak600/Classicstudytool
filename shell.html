@@ -6923,6 +6923,8 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
         if (trailText) {
           greekLine.appendChild(document.createTextNode(trailText));
         }
+        // 아주 긴 문단(고백록 등)은 안에서 스크롤하지 않고 문장마다 줄을 나눠 한눈에 보이게(운영자 2026-12-22)
+        if (block.classList.contains('sj-long') && wIdx < line.words.length - 1 && /[.?!][\u201d\u2019"')\]\u00bb]*\s*$/.test(coreText + (trailText || ''))) greekLine.appendChild(Object.assign(document.createElement('span'), { className: 'sj-brk', ariaHidden: 'true' }));
       }
     });
     if (hanCarry) { (hanNb || greekLine).appendChild(document.createTextNode(hanCarry)); hanCarry = ''; }
@@ -17501,7 +17503,8 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 </script>
 <style id="sj-patch-jump-css">
 .greek-word.w-it{font-style:italic}
-.line-block.sj-long .greek-line{max-height:max(200px,38vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:6px;border-bottom:1px dashed var(--border-soft)}
+.line-block.sj-long .greek-line{max-height:none;overflow:visible}
+.line-block.sj-long .greek-line .sj-brk{display:block;height:8px}   /* 긴 문단: 스크롤 대신 문장마다 줄바꿈(운영자 2026-12-22) */
 .jump-nav .jn-pick{font-size:14px;font-weight:700;color:var(--accent);border-bottom:1px solid var(--border);border-radius:0;align-self:stretch}
 .row-pick{position:fixed;z-index:1200;top:50%;transform:translateY(-50%);box-sizing:border-box;width:min(380px,calc(100vw - 64px));max-height:min(76vh,620px);display:flex;flex-direction:column;gap:10px;padding:12px;background:var(--card-bg);color:var(--text-main);border:1px solid var(--border);border-radius:14px;box-shadow:0 18px 50px -12px rgba(0,0,0,.45)}
 .row-pick input{box-sizing:border-box;width:100%;padding:9px 12px;font:16px var(--sans);color:var(--text-main);background:var(--bg-alt);border:1px solid var(--border);border-radius:8px}
