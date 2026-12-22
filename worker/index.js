@@ -6,7 +6,8 @@ import { start as authStart, callback as authCallback, parseSignedRequest, PROVI
 import { webhook as paddleWebhook, config as billingConfig, portal as billingPortal, payTag, ACTIVE } from './paddle.js';
 
 const DAY = 86400000;
-const SESSION_DAYS = 30;
+const SESSION_DAYS = 90;   // 로그인 유지 기간(2026-12-22: 30 → 90일). 쓰는 동안은 반쯤 지났을 때 DB 만료일과 쿠키 둘 다 다시 늘린다
+const renewedCookie = new WeakMap();   // 요청 → 이번에 새로 늘린 세션 토큰(응답에 쿠키를 다시 실어 보낸다)
 const TRIAL_DAYS = 14;
 const COOKIE = '__Host-sid';
 const MAX_BODY = 256 * 1024;   // 한 번에 받는 크기(무료 CPU 10ms 안에서 JSON 을 풀 수 있게)
@@ -26,7 +27,12 @@ export default {
     const url = new URL(request.url);
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
     try {
-      return await route(request, env, url);
+      const res = await route(request, env, url);
+      const tok = renewedCookie.get(request);
+      if (!tok) return res;
+      const out = new Response(res.body, res);   // 응답 머리를 고칠 수 있게 복사
+      out.headers.append('set-cookie', sessionCookie(tok, SESSION_DAYS * 86400));
+      return out;
     } catch (e) {
       console.error('api error', e && e.stack || e);
       return json({ error: 'server' }, 500);
@@ -124,6 +130,7 @@ export async function getUser(request, env, now = Date.now()) {
   }
   if (row.expires_at - now < SESSION_DAYS * DAY / 2) {
     await env.DB.prepare('UPDATE sessions SET expires_at = ? WHERE id_hash = ?').bind(now + SESSION_DAYS * DAY, h).run();
+    renewedCookie.set(request, token);   // 쿠키 Max-Age 도 같이 늘려야 한다. 안 그러면 DB 는 살아 있어도 브라우저가 처음 로그인 뒤 30일에 쿠키를 버린다
   }
   return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, termsVer: row.terms_ver, nickname: row.nickname || null, idSet: !!row.nick_key, dev: !!row.dev, tokenHash: h,
     kvRows: row.kv_rows || 0, kvBytes: row.kv_bytes || 0, kvCheckedAt: row.kv_checked_at || 0, wrDay: row.wr_day || 0, wrRows: row.wr_rows || 0,

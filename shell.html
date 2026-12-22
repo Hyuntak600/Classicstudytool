@@ -7483,13 +7483,14 @@ function vocabOverview() {
   return { works, due, fresh, wrong, total, memN };
 }
 const VOCAB_NEW_PER_DAY = 10;   // 오늘 복습에 섞는 새 단어 수
+const VOCAB_DUE_PER_DAY = 50;   // 오늘 복습에 넣는 복습 단어 수 상한(밀린 단어가 수백 개여도 하루치는 이만큼. 많이 틀린 것부터. 2026-12-22)
 function vocabSessionList(xs) { return xs.map(x => Object.assign({}, x.it, { _wk: x.wk, _bk: x.b })); }
 function vT(t) { return window.SJ_t ? SJ_t(t) : t; }   // 한국어 화면엔 SJ_t 가 없다
 function renderVocabHome() {
   const container = document.getElementById('vocabWorkList'), ov = vocabOverview();
   let top = document.getElementById('vocabHomeTop');   // 요약·틀린 단어는 작품 목록 카드 바깥(위)에
   if (!top) { top = document.createElement('div'); top.id = 'vocabHomeTop'; container.parentNode.insertBefore(top, container); }
-  const todayList = ov.due.concat(ov.fresh.slice(0, VOCAB_NEW_PER_DAY)), streak = studyStreak();
+  const todayList = ov.due.slice(0, VOCAB_DUE_PER_DAY).concat(ov.fresh.slice(0, VOCAB_NEW_PER_DAY)), streak = studyStreak();
   const nNew = Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY);
   const stat = (k, n) => '<div class="vh-stat"><b>' + n + '</b><span>' + vT(k) + '</span></div>';
   let h = '<h2 class="vh-h">' + vT('오늘') + '</h2>';
@@ -19591,7 +19592,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     var top = $('vocabHomeTop');
     if (!top) { top = document.createElement('div'); top.id = 'vocabHomeTop'; container.parentNode.insertBefore(top, container); }
     view.classList.toggle('vh2-has', !!ov.total);
-    var todayList = ov.due.concat(ov.fresh.slice(0, VOCAB_NEW_PER_DAY)), h = '';
+    var todayList = ov.due.slice(0, VOCAB_DUE_PER_DAY).concat(ov.fresh.slice(0, VOCAB_NEW_PER_DAY)), h = '';
     if (ov.total) {
       h += '<div class="vh2-today"><p>' + T('오늘 복습') + '<b>' + todayList.length + '</b></p><div class="vh2-go">'
         + (ov.wrong.length ? '<button type="button" class="vh2-btn q" id="vhWrongGo">' + T('자주 틀린 단어') + ' ' + Math.min(ov.wrong.length, 30) + '</button>' : '')
@@ -21687,7 +21688,7 @@ html #view-vocab,html #view-vocab-work,html #view-vocab-practice{max-width:min(1
   renderVocabHome = window.renderVocabHome = function () {
     var x = orig4.apply(this, arguments);
     try {
-      var ov = vocabOverview(), run = document.querySelector('#view-vocab > .v3-run'), todayN = ov.due.length + Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY);
+      var ov = vocabOverview(), run = document.querySelector('#view-vocab > .v3-run'), todayN = Math.min(ov.due.length, VOCAB_DUE_PER_DAY) + Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY);
       if (run && ov.total) {
         var t = document.createElement('div'); t.className = 'v4-today';
         t.innerHTML = '<span class="v4-n"><small>' + esc(T('오늘 복습')) + '</small>' + todayN + '</span>'
@@ -22707,7 +22708,7 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
         + '<span class="v12-num">' + escHtml(T(F('단어 {0}개', n) + ' · ' + T('외움') + ' ' + m + (d ? ' · ' + T('복습할 차례') + ' ' + d : ''))) + '</span>'
         + '<span class="v12-bar" role="img" aria-label="' + escHtml(T('외움') + ' ' + m + ' / ' + n) + '"><i class="m" style="width:' + pc(m) + '"></i><i class="d" style="width:' + pc(d) + '"></i></span></span></button>';
     }).join('') + '</div></div>';
-    var lv = window.SJ_lastView ? SJ_lastView() : null, nNew = Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY), todayN = ov.due.length + nNew;
+    var lv = window.SJ_lastView ? SJ_lastView() : null, nNew = Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY), todayN = Math.min(ov.due.length, VOCAB_DUE_PER_DAY) + nNew;
     h += '<div class="v12-side">';
     if (lv) h += '<button type="button" class="v9-go" data-v="' + escHtml(lv) + '"><span><small>' + escHtml(T('이어 읽기')) + '</small>' + escHtml(chLabel(lv)) + '</span><i aria-hidden="true">→</i></button>';
     h += '<div><h3>' + escHtml(T('오늘 복습')) + '</h3><div class="v12-today"><div class="v12-big">' + todayN + '</div>'
