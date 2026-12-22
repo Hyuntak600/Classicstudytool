@@ -18484,16 +18484,43 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
     if (!lines.length) { SJ_notify('이 권의 원문을 불러오지 못했어요.'); return; }
     close('sjPrintDlg');
     var d = document.createElement('div'); d.id = 'sjPrintDlg'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'sjPrintH');
-    d.innerHTML = '<div class="box"><h2 id="sjPrintH">워크시트 인쇄</h2>'
-      + '<div class="pr-g"><label>처음 <input type="number" id="sjPA" min="1" max="' + lines.length + '" value="1"></label>'
-      + '<label>끝 <input type="number" id="sjPB" min="1" max="' + lines.length + '" value="' + Math.min(lines.length, 30) + '"></label></div>'
+    var ra = 1, rb = Math.min(lines.length, 30), anc = null;   // 범위: 처음·끝 행(바둑판에서 눌러 정함). anc 는 처음만 누른 상태
+    d.innerHTML = '<div class="box"><div class="pr-hd"><h2 id="sjPrintH">워크시트 인쇄</h2><button type="button" class="pr-x" data-a="x" aria-label="닫기">×</button></div><div class="pr-bd">'
+      + '<p class="pr-h">범위</p><button type="button" class="pr-rng" id="sjPR" aria-expanded="false" aria-controls="sjPG"><span id="sjPRt"></span><i aria-hidden="true"></i></button>'
+      + '<div class="pr-grid" id="sjPG" hidden></div>'
       + '<div class="pr-g">' + ((window.UI_LANG || 'ko') === 'ko' ? '<label class="pr-ck"><input type="checkbox" id="sjPT"><i aria-hidden="true"></i><span>번역 같이</span></label>' : '')
       + '<label>필기 줄 <input type="number" id="sjPN" min="0" max="6" value="2"></label></div>'
       + '<p class="pr-h">미리보기</p><div class="pr-pv" id="sjPV" aria-live="polite"></div>'
-      + '<div class="sj-row"><button type="button" data-a="x">닫기</button><button type="button" class="pri" data-a="p">인쇄</button></div></div>';
+      + '<div class="sj-row"><button type="button" data-a="x">닫기</button><button type="button" class="pri" data-a="p" id="sjPP">인쇄</button></div></div></div>';
+    function rngText() {
+      var F = window.SJ_f ? SJ_f : function (k) { return k.replace('{0}', arguments[1]).replace('{1}', arguments[2]); };
+      if (anc != null) return F('{0}행부터 · 끝 행을 눌러 주세요', anc);
+      if (ra == null) return window.SJ_t ? SJ_t('행을 골라 주세요') : '행을 골라 주세요';
+      return F('{0}–{1}행', ra, rb) + '  ·  ' + F('{0}행', rb - ra + 1);
+    }
+    function paintRange() {   // 바둑판 칸 색과 머리글자를 지금 범위에 맞춘다
+      var g = $('#sjPG'); if (g && !g.firstChild) {
+        var h = ''; for (var n = 1; n <= lines.length; n++) h += '<button type="button" class="pg" data-n="' + n + '">' + n + '</button>';
+        g.innerHTML = h;
+      }
+      if (g) [].forEach.call(g.children, function (c) { var n = +c.getAttribute('data-n'); c.classList.toggle('on', ra != null && n >= ra && n <= rb); c.classList.toggle('anc', anc === n); });
+      var t = $('#sjPRt'); if (t) { t.textContent = rngText(); t.setAttribute('data-noi18n', ''); }
+      var p = $('#sjPP'); if (p) p.disabled = ra == null || anc != null;
+    }
+    function rangeClick(e) {   // 정보 추가의 번호 격자와 같은 방식: 처음 → 끝을 누르면 사이가 채워지고, 선택한 칸을 다시 누르면 풀린다
+      var c = e.target.closest && e.target.closest('.pg'), tg = e.target.closest && e.target.closest('.pr-rng');
+      if (tg) { var g = $('#sjPG'), o = g.hidden; g.hidden = !o; tg.setAttribute('aria-expanded', String(o)); if (o) { var on = g.querySelector('.on'); if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest' }); } return; }
+      if (!c) return;
+      var n = +c.getAttribute('data-n');
+      if (anc != null) {
+        if (n === anc) { ra = rb = anc = null; }   // 처음으로 누른 칸을 다시 누르면 풀린다
+        else { ra = Math.min(anc, n); rb = Math.max(anc, n); anc = null; var gg = $('#sjPG'); gg.hidden = true; $('#sjPR').setAttribute('aria-expanded', 'false'); }
+      } else { anc = n; ra = rb = n; }   // 이미 고른 범위가 있어도 누르면 새 처음
+      paintRange(); pv();
+    }
     function fontOf() { var v = document.getElementById(ch.viewId), w0 = v && v.querySelector('.line-block:not(.dehyd) .word, .line-block:not(.dehyd) [class*="word"]'); return w0 ? getComputedStyle(w0).fontFamily : 'serif'; }
     function pv() {   // 인쇄될 모양 그대로 처음 두 행만 보여 준다(범위·번역·필기 줄을 바꾸면 바로 다시 그림)
-      var a = +$('#sjPA').value || 1, b = +$('#sjPB').value || lines.length; if (a > b) { var t = a; a = b; b = t; }
+      var a = ra, b = rb; if (a == null) { $('#sjPV').innerHTML = ''; return; }
       a = Math.max(1, Math.min(a, lines.length)); b = Math.max(1, Math.min(b, lines.length));
       var wt = !!($('#sjPT') && $('#sjPT').checked), n = Math.max(0, Math.min(6, +$('#sjPN').value || 0)), rtl = isRtl(ch.workKey), font = fontOf(), out = '';
       for (var i = a - 1; i < Math.min(b, a + 1); i++) {
@@ -18504,13 +18531,13 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
       if (b - a + 1 > 2) out += '<p class="more">… ' + (window.SJ_f ? SJ_f('{0}행', b - a + 1) : (b - a + 1)) + '</p>';
       $('#sjPV').innerHTML = out;
     }
-    d.addEventListener('input', pv); d.addEventListener('change', pv);
+    d.addEventListener('input', pv); d.addEventListener('change', pv); d.addEventListener('click', rangeClick);
     d.addEventListener('click', function (e) {
       var a = e.target.getAttribute && e.target.getAttribute('data-a');
       if (e.target === d || a === 'x') close('sjPrintDlg');
-      if (a === 'p') { doPrint(ch, lines, +$('#sjPA').value || 1, +$('#sjPB').value || lines.length, !!($('#sjPT') && $('#sjPT').checked), Math.max(0, Math.min(6, +$('#sjPN').value || 0))); close('sjPrintDlg'); }
+      if (a === 'p' && ra != null && anc == null) { doPrint(ch, lines, ra, rb, !!($('#sjPT') && $('#sjPT').checked), Math.max(0, Math.min(6, +$('#sjPN').value || 0))); close('sjPrintDlg'); }
     });
-    document.body.appendChild(d); pv(); $('#sjPA').focus();
+    document.body.appendChild(d); paintRange(); pv(); $('#sjPR').focus();
   }
   function doPrint(ch, lines, a, b, withTrans, n) {
     if (a > b) { var t = a; a = b; b = t; }
@@ -24065,7 +24092,30 @@ dialog#sjAcct .sj-acct-btn.danger{padding:0 2px;margin-top:8px}
 #sjPrintDlg .pr-pv .more{margin:8px 0 0;font:12px var(--sans);color:#666}
 #sjPrintDlg .sj-row,#sjRecall .sj-row{gap:8px;margin:24px 0 0;justify-content:flex-end}
 #sjPrintDlg .sj-row{margin-top:0}
-#sjPrintDlg .sj-row button,#sjRecall .sj-row button{min-height:48px;padding:0 24px;border-radius:4px;font:600 14px var(--sans)}
+#sjPrintDlg .sj-row button,#sjRecall .sj-row button{min-height:48px;padding:0 24px;border-radius:4px;font:600 14px var(--sans)}
+/* 워크시트 인쇄 v2 (운영자 2026-12-22): 먹색 머리판, 범위는 드롭다운 한 칸 + 바둑판, 여백 8·16·24 */
+#sjPrintDlg .box{padding:0;overflow:hidden auto;border-radius:6px}
+#sjPrintDlg .pr-hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:8px 8px 8px 24px;background:#1b1a18;color:#f3efe6}
+#sjPrintDlg .pr-hd h2{margin:0;font:500 20px/1.3 var(--serif);color:inherit}
+#sjPrintDlg .pr-x{flex:none;width:48px;height:48px;border:0;border-radius:4px;background:transparent;color:inherit;font:300 28px/1 var(--sans);cursor:pointer;transition:background .15s}
+#sjPrintDlg .pr-x:hover{background:rgba(255,255,255,.12)}
+#sjPrintDlg .pr-bd{padding:24px}
+#sjPrintDlg .pr-h{margin:0 0 8px;font:12px var(--sans);color:var(--text-sub)}
+#sjPrintDlg .pr-bd>.pr-h~.pr-h,#sjPrintDlg .pr-g+.pr-h{margin-top:24px}
+#sjPrintDlg .pr-rng{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:48px;padding:0 16px;border:1px solid var(--border);border-radius:4px;background:var(--card-bg);color:var(--text-main);font:14px var(--sans);text-align:left;cursor:pointer;transition:border-color .15s}
+#sjPrintDlg .pr-rng:hover,#sjPrintDlg .pr-rng[aria-expanded="true"]{border-color:var(--text-main)}
+#sjPrintDlg .pr-rng i{flex:none;width:8px;height:8px;margin-top:-4px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);transition:transform .2s}
+#sjPrintDlg .pr-rng[aria-expanded="true"] i{transform:rotate(-135deg);margin-top:4px}
+#sjPrintDlg .pr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px;max-height:232px;margin:8px 0 0;padding:8px;overflow:auto;border:1px solid var(--border);border-radius:4px;background:var(--card-bg);animation:prGrid .22s ease}
+#sjPrintDlg .pr-grid[hidden]{display:none}
+@keyframes prGrid{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+#sjPrintDlg .pg{min-height:48px;padding:0;border:1px solid var(--border);border-radius:4px;background:var(--bg);color:var(--text-main);font:13px var(--sans);font-variant-numeric:tabular-nums;cursor:pointer;transition:background .12s,color .12s,border-color .12s}
+#sjPrintDlg .pg:hover{border-color:var(--text-main)}
+#sjPrintDlg .pg.on{background:#1b1a18;border-color:#1b1a18;color:#f3efe6}
+#sjPrintDlg .pg.anc{outline:2px solid #1b1a18;outline-offset:2px}
+#sjPrintDlg .pr-g{margin:24px 0 0}
+#sjPrintDlg .sj-row button:disabled{opacity:.4;cursor:not-allowed}
+@media (max-width:420px){#sjPrintDlg .pr-hd{padding-left:16px}#sjPrintDlg .pr-bd{padding:16px}}
 #sjRecall .hd{margin:0 0 24px}
 #sjRecall .nav{gap:8px}
 #sjRecall .nav button{width:48px;height:48px}

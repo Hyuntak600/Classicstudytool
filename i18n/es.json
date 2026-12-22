@@ -2623,4 +2623,7 @@
 "절 가운데 큰 끊김(아트나흐)이 있는 단어를 눌러 보세요.":"Toca la palabra con la pausa principal del versículo (atnaj).",
 "맞힘":"Aciertos",
 "90점 이상 단어는 시험보기에서 복습해요.":"Las palabras de 90 o más se repasan en el examen.",
-"오늘 올릴 수 있는 양을 다 올렸어요. 내일 이어서 올라가요.":"Has subido todo lo permitido por hoy. El resto continuará mañana."}
+"오늘 올릴 수 있는 양을 다 올렸어요. 내일 이어서 올라가요.":"Has subido todo lo permitido por hoy. El resto continuará mañana.",
+"{0}–{1}행":"Líneas {0}–{1}",
+"{0}행부터 · 끝 행을 눌러 주세요":"Desde la línea {0} · toca la última",
+"행을 골라 주세요":"Elige las líneas"}
