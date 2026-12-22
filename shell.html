@@ -18335,7 +18335,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
   #memoChapterSel,#bmChapterSel{min-height:44px;min-width:9em}
   .bm-btn,.sj-scan-btn,.controls-row .font-pop-btn{position:relative}
   .bm-btn::after,.sj-scan-btn::after,.controls-row .font-pop-btn::after{content:'';position:absolute;inset:-6px -4px}
-  .sj-scan-btn::after{inset:-7px -4px}
+  .sj-scan-btn::after{inset:-7px -4px 0 -4px}   /* 아래로는 늘리지 않는다 — 바로 밑 첫 단어의 눌리는 자리를 가로채 단어가 안 눌리던 문제(운영자 2026-12-22) */
   .controls-row .font-pop-btn::after{inset:-7px}
 }
 @media (pointer:coarse){.back-link{min-height:40px;display:inline-flex;align-items:center}}
@@ -24045,6 +24045,10 @@ dialog#sjAcct .sj-acct-btn.danger{padding:0 2px;margin-top:8px}
    눌림은 :where 라 낮은 우선순위 — 이미 자기 눌림 효과가 있는 단추는 그대로 */
 :where(button,[role="button"]){transition:transform .12s ease-out}
 :where(button,[role="button"]):not(:disabled):active{transform:scale(.97)}
+/* 서재 블록: 눌림은 블록 안쪽만 줄었다 커진다 — 블록 자체를 줄이면 아래로 이어진 연결선(::after·하위 목록 선)이 어긋난다(운영자 2026-12-22) */
+#view-hub :is(.lang-head,.shelf-head):not(:disabled):active{transform:none}
+#view-hub :is(.lang-head,.shelf-head)>*{transition:transform .14s ease-out}
+#view-hub :is(.lang-head,.shelf-head):active>*{transform:scale(.95)}
 @keyframes fcInR{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
 @keyframes fcInL{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
 #vocabFlashModalOverlay .fc.dir-n>:is(.fc-main,.fc-src,.fc-ref){animation:fcInR .24s cubic-bezier(.22,.61,.36,1) both!important}
