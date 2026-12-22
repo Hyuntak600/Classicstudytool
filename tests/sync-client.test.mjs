@@ -162,3 +162,32 @@ test('자동 동기화: 연결이 끊겨 실패하면 잠시 뒤 스스로 다�
   const row = await env.DB.prepare('SELECT v FROM user_kv WHERE k = ?').bind('memo::y::0').first();
   assert.equal(row && row.v, '끊겼다 이어짐', '다시 시도해서 올라감');
 });
+
+test('앱을 다시 열어도 그대로인 수정본은 다시 나눠 올리지 않고, 고친 단어장이 있어도 많은 행을 빨리 받는다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jarA = {}, A = makeDevice(env, jarA);
+  A.localStorage.setItem('sjMig_m14ref1', '1');
+  const words = []; for (let i = 0; i < 1500; i++) words.push({ ref: 'Iliad 1.' + i, idx: 0, w: 'λόγος' + i, savedAt: i });
+  A.localStorage.setItem('vocabData', JSON.stringify({ iliad: { 1: words } }));
+  A.__ulStr = JSON.stringify({ linesIliad: { 'Iliad 1.1': { ref: 'Iliad 1.1', trans: '수정' } } }); A.__ulVer = 1;
+  await A.SJ_sync.devLogin();
+
+  // 같은 기기를 다시 연 것처럼: 판 번호는 처음부터지만 글은 그대로 → 올릴 행 0
+  const A2 = makeDevice(env, jarA);
+  for (const k of ['sjMig_m14ref1', 'sjSyncOn', 'sjSyncState', 'sjSyncWhole', 'sjScoreResync', 'vocabData']) A2.localStorage.setItem(k, A.localStorage.getItem(k));
+  A2.__ulStr = A.__ulStr; A2.__ulVer = 0;
+  const shadowRows = await new Promise(res => { const q = A.indexedDB.open(); q.onsuccess = () => { const t = q.result.transaction(); const g = t.objectStore().get('shadow'); g.onsuccess = () => res(g.result); }; });
+  await new Promise(res => { const q = A2.indexedDB.open(); q.onsuccess = () => { const t = q.result.transaction(); t.oncomplete = res; t.objectStore().put(shadowRows, 'shadow'); }; });
+  const r2 = await A2.SJ_sync.now();
+  assert.equal(r2.pushed, 0, JSON.stringify(r2));
+
+  // B: 단어장을 이 기기에서도 고친 채(아직 안 올림) 1500행을 받는다 — 행마다 단어장 전체를 다시 나누지 않아야 빠르다
+  const jarB = { cookie: jarA.cookie }, B = makeDevice(env, jarB);
+  B.localStorage.setItem('sjMig_m14ref1', '1'); B.localStorage.setItem('sjSyncOn', '1');
+  B.localStorage.setItem('sjSyncState', JSON.stringify({ cursor: 0 }));
+  B.localStorage.setItem('vocabData', JSON.stringify({ iliad: { 1: words.slice(0, 1400).concat([{ ref: 'Iliad 2.1', idx: 0, w: 'νέος', savedAt: 9999 }]) } }));
+  const t0 = Date.now(); await B.SJ_sync.now(); const ms = Date.now() - t0;
+  const got = JSON.parse(B.localStorage.getItem('vocabData')).iliad['1'];
+  assert.ok(got.length >= 1500, String(got.length));
+  assert.ok(ms < 3000, ms + 'ms');
+});
