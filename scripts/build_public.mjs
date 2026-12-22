@@ -10,6 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
 import { buildSeoPages } from './build_seo_pages.mjs';
+import { CSP } from './csp.mjs';
 import { buildSearchIndex } from './build_search_index.mjs';
 import { translatePage, POLICY_PAGES } from './i18n_harvest_pages.mjs';
 
@@ -27,7 +28,7 @@ const DIRS = [
   ['fonts', /\.(woff2|css|txt)$/i, null],                   // 직접 올린 글꼴(scripts/fetch_fonts.mjs). OFL.txt 도 같이 올린다(OFL 조건)                                 // 화면 문구 사전(i18n/<언어>.js). keys.json·<언어>.json·pages/ 는 원본이라 올리지 않는다
 ];
 // 색인할 주소(Cloudflare Pages 는 .html 을 뗀 주소로 보낸다). 초안 약관 3종은 noindex 라 넣지 않는다
-const INDEXED = ['shell', 'about', 'privacy', 'contact'];
+const INDEXED = ['about', 'privacy', 'contact'];   // 첫 화면('/')·언어별 첫 화면은 buildSeoPages 가 만들어 seo.urls 로 들어온다(2026-12-23)
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
@@ -87,8 +88,7 @@ if (seo.mixed.length) console.warn(`  한국어가 섞인 다른 언어 페이�
 // canonical: 자리표시 도메인을 실제 도메인으로. 앱의 작품·권 화면은 위 정적 주소를 canonical 로 쓴다(sj-route-js 의 SITE)
 if (SITE) {
   const fix = (f, from, to) => { const p = path.join(OUT, f); const s = fs.readFileSync(p, 'utf8'); if (!s.includes(from)) { console.warn('canonical 못 찾음:', f); return; } fs.writeFileSync(p, s.replace(from, to)); };
-  fix('shell.html', 'href="https://YOUR-DOMAIN.example/shell.html"', `href="${SITE}/shell"`);
-  fix('index.html', 'rel="canonical" href="shell.html"', `rel="canonical" href="${SITE}/shell"`);
+  fix('shell.html', 'href="https://YOUR-DOMAIN.example/shell.html"', `href="${SITE}/"`);   // 앱 주소(/shell)는 첫 화면('/')으로 합친다
   fix('shell.html', "var SITE = 'https://YOUR-DOMAIN.example';", `var SITE = '${SITE}';`);
   fix('shell.html', 'content="https://YOUR-DOMAIN.example/img/og-image.png"', `content="${SITE}/img/og-image.png"`);
   // 사이트맵 3단: sitemap.xml(색인 파일) → sitemap-core.xml(앱·정책·작품 목록·작품 페이지·각 작품 첫 장) + sitemap-chapters.xml(나머지 장).
@@ -122,7 +122,7 @@ if (SITE) {
     const seg = u.replace(/\/$/, '').split('/'); const ui = UI_OF[seg[0]] ? UI_OF[seg.shift()] : '', r = seg.join('/');
     if (seg.length === 2 && /^\d+$/.test(seg[1])) return chapDate[`${ui}|${r}`] || '';
     if (seg.length === 1 && workDate[`${ui}|${r}`] !== undefined) return workDate[`${ui}|${r}`];
-    if (r === 'library' || seg[0] === 'learn') return allDate;
+    if (r === '' || r === 'library' || seg[0] === 'learn') return allDate;
     if (fs.existsSync(path.join(ROOT, r + '.html'))) return maxD(GITDATE.get(r + '.html'), ui ? GITDATE.get(`i18n/pages/${ui}.json`) : '');
     return '';
   };
@@ -148,8 +148,8 @@ if (SITE) {
 const FULL_DIRS = new Set(['en']);
 fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n'
   + PLANGS.filter(([, dir]) => !FULL_DIRS.has(dir)).map(([ui, dir]) => `/${dir}/:work/:n/ /shell.html?lang=${ui}#/:work/:n 302\n/${dir}/:work/:n /shell.html?lang=${ui}#/:work/:n 302`).join('\n') + '\n');
-// _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 인라인 스크립트가 많아 아직 넣지 않는다
-fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n/version.json\n  Cache-Control: no-store\n/fonts/*.woff2\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n');   // 글꼴 조각 이름은 내용이 바뀌면 바뀐다
+// _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 scripts/csp.mjs 한 곳에서 정한다(인라인 스크립트가 많아 'unsafe-inline' 은 남기고 나가는 길을 좁힘)
+fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n  Content-Security-Policy: ' + CSP + '\n/version.json\n  Cache-Control: no-store\n/fonts/*.woff2\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n');   // 글꼴 조각 이름은 내용이 바뀌면 바뀐다
 // 새 버전 알림: shell.html 의 __SJ_BUILD 와 version.json 에 같은 값을 넣는다(sj-version-js 가 둘을 비교해 예전 화면이면 새로고침).
 {
   let BUILD = (process.env.GITHUB_SHA || '').slice(0, 12);
