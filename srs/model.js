@@ -49,12 +49,14 @@ export function srsBand(score, mastered, cfg = SRS_CONFIG) {
 export function srsIsDue(st, now, cfg = SRS_CONFIG) {
   if (!st || (!srsTotals(st).n && !st.m)) return false;   // 한 번도 복습 안 한 새 단어는 '새 단어'로 따로 낸다
   if (now - st.t < cfg.minGapHours * 3600000) return false;
+  if (st.m && cfg.masteredDueRatio) return srsScore(st, now, cfg) < st.p * cfg.masteredDueRatio;   // 외운 단어: 최고점의 95% 아래로 내려오면 시험 복습
   return srsScore(st, now, cfg) < (st.m ? cfg.masteredReviewLine : cfg.reviewLine);
 }
 
 // 복습 한 번. grade: 1 맞음 · 0.5 거의 맞음 · 0 틀림. type: SRS_TYPES 중 하나. dev: 이 기기 ID
 // 돌려주는 값 { st: 새 상태, prev: 복습 직전 점수 }
-export function srsReview(st0, grade, type, now, dev, cfg = SRS_CONFIG) {
+// src: 'practice'(연습하기: 맞히면 점수 +practiceGain) · 'exam'(시험보기: 맞히면 examScore 까지) · 없으면 예전 계산
+export function srsReview(st0, grade, type, now, dev, cfg = SRS_CONFIG, src = '') {
   const st = st0 ? { ...st0, a: { ...st0.a } } : srsNew(now, cfg);
   const prev = srsScore(st0 || null, now, cfg);
   const w = cfg.typeWeight[type] != null ? cfg.typeWeight[type] : 1;
@@ -67,18 +69,30 @@ export function srsReview(st0, grade, type, now, dev, cfg = SRS_CONFIG) {
   if (grade >= 1) {
     const wasM = !!st.m;
     st.k = (st.k || 0) + 1;
-    st.p = Math.min(100, st.p + (100 - st.p) * Math.min(1, cfg.gain * w * gsp));
     const bonus = wasM ? cfg.streakBonus * Math.min(st.k, cfg.streakCap) : 0;
-    st.s = st.s * (1 + cfg.growth * w * sp + bonus);
+    const high = st.p >= cfg.examScore;   // 이미 90 이상(시험으로 오른 점수)
+    if (src === 'exam') {
+      if (!high) { st.p = cfg.examScore; st.s = Math.max(st.s * (1 + cfg.growth * w * sp + bonus), cfg.examMinStability); }
+      else { st.p = st.p + (100 - st.p) * cfg.examStep; if (st.p >= cfg.perfectAt) st.p = 100; st.s = st.s * cfg.examGrowth; }
+    } else if (src === 'practice') {
+      // 연습만으로는 89 까지. 90 이상인 단어는 점수를 건드리지 않는다(시험보기로만)
+      if (!high) st.p = Math.min(cfg.practiceCap, st.p + cfg.practiceGain * (cram ? cfg.crammingGain : 1));
+      st.s = st.s * (1 + cfg.growth * w * sp + bonus);
+    } else {
+      st.p = Math.min(100, st.p + (100 - st.p) * Math.min(1, cfg.gain * w * gsp));
+      st.s = st.s * (1 + cfg.growth * w * sp + bonus);
+    }
   } else if (grade > 0) {
     st.p = Math.min(100, st.p + (100 - st.p) * Math.min(1, cfg.partialGain * w * gsp));
     st.s = st.s * (1 + cfg.partialGrowth * w * sp);
   } else {
     st.k = 0;
-    if (st.m) { st.p = Math.min(st.p * cfg.wrongScoreMul, cfg.masteredLapseScore); st.s = Math.min(st.s * cfg.masteredLapseStabilityMul, cfg.masteredLapseMaxStability); st.m = 0; }
+    if (src === 'exam' && (st.m || st.p >= cfg.examScore)) {   // 90 이상에서 시험을 틀림: 점수는 조금, 안정도는 크게 줄어 떨어지는 속도가 빨라진다
+      st.p = st.p * cfg.examWrongHigh.scoreMul; st.s = Math.max(cfg.minStability, st.s * cfg.examWrongHigh.stabilityMul); st.m = st.p >= cfg.masteredAt ? 1 : 0;
+    } else if (st.m) { st.p = Math.min(st.p * cfg.wrongScoreMul, cfg.masteredLapseScore); st.s = Math.min(st.s * cfg.masteredLapseStabilityMul, cfg.masteredLapseMaxStability); st.m = 0; }
     else { st.p = st.p * cfg.wrongScoreMul; st.s = Math.min(st.s * cfg.wrongStabilityMul, cfg.wrongMaxStability); }
   }
-  if (grade > 0 && st.p >= cfg.masteredAt) st.m = 1;
+  if (grade > 0 && st.p >= cfg.masteredAt && src !== 'practice') st.m = 1;   // 연습만으로는 외움이 되지 않는다
   st.p = srsR1(st.p);
   st.s = srsR2(srsClamp(st.s, cfg.minStability, cfg.maxStability));
   st.t = now;
@@ -88,7 +102,7 @@ export function srsReview(st0, grade, type, now, dev, cfg = SRS_CONFIG) {
 // 복습할 차례까지 남은 날(올림). 새 단어는 null
 export function srsDaysUntilDue(st, now, cfg = SRS_CONFIG) {
   if (!st || (!srsTotals(st).n && !st.m)) return null;
-  const line = st.m ? cfg.masteredReviewLine : cfg.reviewLine, el = (now - st.t) / SRS_DAY, gap = cfg.minGapHours / 24 - el;
+  const line = st.m && cfg.masteredDueRatio ? st.p * cfg.masteredDueRatio : st.m ? cfg.masteredReviewLine : cfg.reviewLine, el = (now - st.t) / SRS_DAY, gap = cfg.minGapHours / 24 - el;
   const d = st.p > line ? Math.max(cfg.minStability, st.s) * Math.log(line / st.p) / Math.log(cfg.decayBase) - el : 0;
   return Math.max(0, Math.ceil(Math.max(d, gap)));
 }
