@@ -10896,7 +10896,13 @@ window.SJ_readPosIn = function () {
   } catch (e) {}
 })();
 function chByView(viewId) { return STUDY_CHAPTERS.find(c => c.viewId === viewId); }
-function chLabel(viewId) { const h = document.querySelector('#' + viewId + ' h1'); return h ? h.textContent.replace(/\s+/g, ' ').trim() : viewId; }
+function chLabel(viewId) {
+  const h = document.querySelector('#' + viewId + ' h1'); if (h) return h.textContent.replace(/\s+/g, ' ').trim();
+  // 제목 칸이 아직 없는 권(삼국지 10회 등)은 '작품 · 권'으로 — view-… 같은 내부 이름을 그대로 보이지 않게(운영자 2026-12-22)
+  const c = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).find(x => x.viewId === viewId);
+  if (c) { try { return window.SJ_t ? vocabWorkName(c.workKey) + ' ' + vocabChapLabel(c.workKey, c.book) : vocabWorkName(c.workKey) + ' ' + vocabChapLabel(c.workKey, c.book); } catch (e) {} }
+  return viewId;
+}
 
 
 
@@ -19488,7 +19494,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
       return '<div class="vp-hc"><button type="button" class="vp-cover">' + T('눌러서 보기') + '</button><div hidden>' + shown + '</div></div>';   // 한 칸으로 묶는다(따로 두면 격자 칸이 하나 더 생겨 뜻이 첫 칸으로 밀렸다)
     };
     list.innerHTML = out.slice(0, P.lim).map(function (x, k) {
-      return '<div class="vp-row' + (x.m ? ' done' : '') + '" data-k="' + k + '"><button type="button" class="vp-ck' + (x.m ? ' on' : '') + '" aria-pressed="' + (x.m ? 'true' : 'false') + '" aria-label="' + escHtml(T('외움')) + '">✓</button>' + cell(x, 'g') + cell(x, 'm')
+      return '<div class="vp-row' + (x.m ? ' done' : '') + '" data-k="' + k + '" data-wk="' + escHtml(String(P.wk)) + '" data-b="' + escHtml(String(x.b)) + '" data-ref="' + escHtml(String((x.it && x.it.ref) || '')) + '" data-g="' + escHtml(String((x.it && x.it.g) || '')) + '" data-wi="' + (x.it && x.it.wIdx != null ? x.it.wIdx : '') + '"><button type="button" class="vp-ck' + (x.m ? ' on' : '') + '" aria-pressed="' + (x.m ? 'true' : 'false') + '" aria-label="' + escHtml(T('외움')) + '">✓</button>' + cell(x, 'g') + cell(x, 'm')
         + (function () { var sc = typeof window.SJ_vocabScore === 'function' ? Math.max(0, Math.min(100, Math.round(+SJ_vocabScore({ wk: P.wk, b: x.b, it: x.it }) || 0))) : (x.m ? 100 : 0);   // 점수제가 들어오면 SJ_vocabScore(0~100), 지금은 외움 = 100
           return '<div class="vp-sc" role="img" aria-label="' + escHtml(T('점수') + ' ' + sc) + '"><span><i style="width:' + sc + '%"></i></span><b>' + sc + '</b></div>'; })()
         + '<div class="vp-acts"><button type="button" class="vp-yes" aria-pressed="' + (x.m ? 'true' : 'false') + '">' + T('알아요') + '</button><button type="button" class="vp-no" aria-pressed="' + (x.m ? 'false' : 'true') + '">' + T('아직') + '</button></div></div>';
@@ -21610,8 +21616,9 @@ html #view-vocab,html #view-vocab-work,html #view-vocab-practice{max-width:min(1
   renderVocabHome = window.renderVocabHome = function () { var x = orig3.apply(this, arguments); try { var ov = vocabOverview(); runHead('view-vocab', T('단어장'), ov.total ? F('{0}개', ov.total) : ''); } catch (e) {} return x; };
   function workHead() { var t = $('vwTitle'); if (t) runHead('view-vocab-work', t.textContent, ''); }
   function practiceHead() {
-    var t = $('vpTitle'), r = runHead('view-vocab-practice', (t ? t.textContent : '') + ' · ' + T('단어 연습'), null), c = $('vpCount');
-    if (r && c) { r.removeChild(r.lastChild); r.appendChild(c); }
+    var t = $('vpTitle'), c = $('vpCount');   // 머리줄을 다시 그리면(innerHTML) 그 안에 있던 개수 칸이 문서에서 떨어져 나가므로, 그리기 전에 붙잡아 둔다 — 두 번째로 들어가면 목록이 비던 버그(2026-12-22)
+    var r = runHead('view-vocab-practice', (t ? t.textContent : '') + ' · ' + T('단어 연습'), null);
+    if (r && c) { if (c.parentNode === r) r.removeChild(c); else r.removeChild(r.lastChild); r.appendChild(c); }
   }
   function sentence() {
     var v = $('view-vocab-practice'), tb = $('v3Tools'); if (!v || !tb || $('v3Sent')) return;
@@ -23566,7 +23573,7 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
 .vw-seg-pill.drop{animation:vwDrop .56s cubic-bezier(.5,0,.15,1),vwWave .7s ease-out}
 @keyframes vwWave{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--text-main) 30%,transparent)}100%{box-shadow:0 0 0 12px color-mix(in srgb,var(--text-main) 0%,transparent)}}
 @keyframes vwDrop{0%{scale:1 1}40%{scale:1.22 .82}70%{scale:.94 1.06}100%{scale:1 1}}
-@media (prefers-reduced-motion:reduce){.vw-seg-pill{transition:none}.vw-seg-pill.drop{animation:none}}
+@media (prefers-reduced-motion:reduce){.vw-seg-pill{transition-duration:.56s!important}.vw-seg-pill.drop{animation-duration:.56s,.7s!important}.vw-seg>button{transition-duration:.2s!important}}
 #view-vocab-work .vw-actions.vw-seg #vwPracticeBtn{display:inline-block!important}
 #view-vocab-quiz-home .vw-seg{margin:2px 0 14px!important}
 /* ② 거르기 줄 */
@@ -23682,7 +23689,7 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
     b.onclick = function () { qSeg.place(1, true); };
     new MutationObserver(function () { if (qh.classList.contains('active')) qSeg.place(1, false); }).observe(qh, { attributes: true, attributeFilter: ['class'] });
   }
-  addEventListener('resize', function () { if (workSeg) workSeg.place(+(document.getElementById('vwTestBtn') || {}).getAttribute?.('aria-pressed') === 'true' ? 1 : 0, false); if (qSeg) qSeg.place(1, false); });
+  addEventListener('resize', function () { if (workSeg) workSeg.place((document.getElementById('view-vocab-work') || document.body).classList.contains('vw-quiz') ? 1 : 0, false); if (qSeg) qSeg.place(1, false); });
   // ⑤ 시험 설정: 짧은 이름표, 긴 설명은 숨김, 시작 단추와 '틀린 단어 먼저'를 한 줄에
   function tidyQuiz() {
     if (!qh) return;
@@ -23806,7 +23813,7 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
     try { localStorage.setItem('sjQuizBook:' + w.wk, String(b)); } catch (e) {}
   }
   function fill(w, b) {
-    var p = pane(); borrow();
+    var p = pane(); giveBack(); borrow();   // 이미 빌려 와 창 안에 있으면 먼저 제자리로 돌려놓고 다시 빌린다 — 안 그러면 비우는 순간 칸이 문서에서 사라져 두 번 누르면 아래가 없어졌다(2026-12-22)
     p.textContent = '';
     var bar0 = $('vp3Bar'), old0 = bar0 && bar0.querySelector(':scope > .vwq-books'); if (old0) old0.remove();   // 권 칩은 위 유리 바 안으로(운영자 2026-12-22)
 var vw0 = $('view-vocab-work'); if (vw0) vw0.classList.add('vw-quiz-on');
@@ -24009,7 +24016,7 @@ dialog#sjAcct .sj-acct-btn.danger{padding:0 2px;margin-top:8px}
 #view-vocab-work #vp3Bar>.vwq-books button{height:36px;padding:0 16px;border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-sub);font:500 14px var(--sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 #view-vocab-work #vp3Bar>.vwq-books button:hover{border-color:var(--text-main);color:var(--text-main)}
 #view-vocab-work #vp3Bar>.vwq-books button[aria-pressed="true"]{background:var(--text-main);border-color:var(--text-main);color:var(--card-bg)}
-#view-vocab-work #vp3Bar{align-items:flex-start!important;flex-wrap:wrap}
+#view-vocab-work #vp3Bar{align-items:center!important;flex-wrap:wrap}
 #vwQuizPane{margin:8px 0 0}
 /* 시험 결과 */
 #view-vocab-quiz-detail h1{margin:16px 0 8px}
@@ -24039,7 +24046,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 .ai-seg>.ai-seg-pill{position:absolute;z-index:0;top:3px;bottom:3px;left:3px;width:0;border-radius:6px;background:var(--card-bg);box-shadow:0 1px 3px rgba(0,0,0,.14);transition:left .28s cubic-bezier(.65,0,.2,1),width .28s cubic-bezier(.65,0,.2,1);pointer-events:none}
 .ai-seg.has-pill>button{position:relative;z-index:1}
 .ai-seg.has-pill>button.on{background:transparent!important;box-shadow:none!important}
-@media (prefers-reduced-motion:reduce){#vocabFlashModalOverlay #fcRes:not([hidden]),details[open]>:not(summary){animation:none}.ai-seg>.ai-seg-pill{transition:none}:where(button,[role="button"]):not(:disabled):active{transform:none}#vocabFlashModalOverlay .fc.dir-n>*,#vocabFlashModalOverlay .fc.dir-p>*{animation:none!important}}
+@media (prefers-reduced-motion:reduce){:where(button,[role="button"]){transition-duration:.12s!important}#vocabFlashModalOverlay #fcRes:not([hidden]){animation-duration:.28s!important}details[open]>:not(summary){animation-duration:.22s!important}.ai-seg>.ai-seg-pill{transition-duration:.28s!important}#vocabFlashModalOverlay .fc.dir-n>:is(.fc-main,.fc-src,.fc-ref),#vocabFlashModalOverlay .fc.dir-p>:is(.fc-main,.fc-src,.fc-ref){animation-duration:.24s!important}}
 </style>
 <script id="sj-motion2-js">
 (function () {
@@ -24048,7 +24055,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
   function countUp(el) {
     var t = el.firstChild; if (!t || t.nodeType !== 3) return;
     var n = parseInt(t.nodeValue, 10); if (!/^\d+$/.test(t.nodeValue.trim()) || !(n > 0) || el._cuv === n) return;
-    el._cuv = n; if (reduce()) return;
+    el._cuv = n;
     var t0 = performance.now(), D = 700;
     (function step(now) {
       var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3);
@@ -24093,6 +24100,120 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
   document.querySelectorAll('.ai-seg').forEach(pill);
   var ov = document.getElementById('vocabFlashModalOverlay');
   if (ov && !watch()) { var mo = new MutationObserver(function () { if (watch()) mo.disconnect(); }); mo.observe(ov, { childList: true, subtree: true }); }
+})();
+</script>
+<style id="sj-ring-css">
+/* ===== 둥근 점수 그래프·막대 오르기·시험 설정 간소화·문맥 창(운영자 2026-12-22) =====
+   그래프는 화면이 열릴 때 쫙 올라간다. 운영자 PC 는 동작 줄이기라 reduce 에서도 지속시간을 되살린다 */
+@property --rp{syntax:'<number>';inherits:false;initial-value:0}
+@keyframes ringFill{from{--rp:0}to{--rp:var(--p)}}
+@keyframes barGrow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:28px minmax(0,.9fr) minmax(0,1.3fr) 48px!important;gap:16px!important;cursor:pointer}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row::before{text-align:left!important}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc{position:relative;display:grid!important;place-items:center;width:44px;height:44px;justify-self:end;gap:0!important}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span{position:absolute;inset:0;flex:none!important;height:auto!important;width:auto!important;overflow:visible!important;border-radius:50%!important;background:conic-gradient(var(--rc,var(--text-main)) calc(var(--rp)*1%),var(--border-soft) 0)!important;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));animation:ringFill .9s cubic-bezier(.22,.61,.36,1) both}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span i{display:none}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc b{position:relative;width:auto!important;flex:none;font:600 13px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-main)}
+.vp-sc[data-lv="hi"]{--rc:#6E9B69}
+.vh2-bar i,.v4-bar i,.v12-bar i,.vw-bar span{animation:barGrow .9s cubic-bezier(.22,.61,.36,1) both}
+@media (max-width:720px){:is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:28px minmax(0,1fr) 48px!important;gap:8px 16px!important}}
+@media (prefers-reduced-motion:reduce){:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span{animation-duration:.9s!important}.vh2-bar i,.v4-bar i,.v12-bar i,.vw-bar span{animation-duration:.9s!important}}
+/* 거르기 줄: 개수는 거르는 칸 곁에, 연습하기|시험보기는 언제나 오른쪽 끝 */
+#view-vocab-work .vp3-bar .vp3-n{margin-left:8px!important}
+#view-vocab-work .vp3-bar>.vw-actions{margin-left:auto!important}
+/* 시험 설정: 크게 둘 것 없이 한 줄씩. 시작 단추는 높이 48 × 폭 126(황금비 1:φ² 약 2.618)으로 고정 */
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-card{padding:24px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-row{display:grid!important;grid-template-columns:96px minmax(0,1fr)!important;align-items:center;gap:8px 16px!important;margin:0 0 16px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-row .quiz-setup-hint{grid-column:2/-1;margin:0!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .sj-qz-go{margin-top:8px!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) #quizStartBtn{flex:none!important;width:126px!important;min-width:0!important;height:48px!important;min-height:48px!important;padding:0!important;white-space:nowrap}
+@media (max-width:560px){:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-row{grid-template-columns:minmax(0,1fr)!important}}
+:is(#view-vocab-quiz-home,#vwQuizPane) .sj-qz-go #quizPriorityRow{flex:1 1 auto;min-width:0;margin:0!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-priority-toggle,:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-priority-toggle span{white-space:nowrap}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-error:empty{display:none!important}
+:is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-card>:last-child{margin-bottom:0!important}
+/* 문맥 창 */
+#sjCtx{width:min(560px,calc(100vw - 32px));max-height:calc(100vh - 32px);padding:24px;border:1px solid var(--border);border-radius:6px;background:var(--card-bg);color:var(--text-main);box-shadow:0 24px 48px -24px rgba(0,0,0,.4);overflow:auto}
+#sjCtx::backdrop{background:rgba(20,18,15,.38)}
+#sjCtx[open]{display:flex;flex-direction:column;gap:16px}
+#sjCtx h2{margin:0;padding-right:48px;font:500 20px/1.2 var(--serif);color:var(--text-main);cursor:move}
+#sjCtx .sj-ctx-x{position:absolute;top:8px;right:8px;width:48px;height:48px;border:0;background:transparent;color:var(--text-sub);font:22px var(--sans);cursor:pointer}
+#sjCtx .sj-ctx-body{flex:1 1 auto;min-height:0;overflow:auto}
+#sjCtx.sj-fl-sized .sj-ctx-body{max-height:none}
+#sjCtx .sj-ctx-line{padding:16px 0;border-top:1px solid var(--border-soft)}
+#sjCtx .sj-ctx-line:first-child{border-top:0;padding-top:0}
+#sjCtx .sj-ctx-ref{margin:0 0 8px;font:12px var(--sans);color:var(--text-faint,var(--text-sub))}
+#sjCtx .sj-ctx-g{margin:0 0 8px;font:22px/1.6 var(--serif);color:var(--text-sub)}
+#sjCtx .sj-ctx-t{margin:0;font:15px/1.6 var(--sans);color:var(--text-sub)}
+#sjCtx .sj-ctx-line.cur .sj-ctx-g{color:var(--text-main)}
+#sjCtx .sj-ctx-line.cur .sj-ctx-t{color:var(--text-main)}
+#sjCtx mark{background:color-mix(in srgb,var(--text-main) 12%,transparent);color:inherit;border-radius:3px;padding:0 2px}
+#sjCtx .sj-ctx-none{margin:0;font:14px var(--sans);color:var(--text-sub)}
+</style>
+<script id="sj-ring-js">
+(function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  /* 점수 둥근 그래프: 막대의 너비(점수)를 읽어 --p 로 옮긴다 */
+  function ring(sc) {
+    var i = sc.querySelector('i'); if (!i) return;
+    var p = Math.max(0, Math.min(100, parseFloat(i.style.width) || 0));
+    if (sc.style.getPropertyValue('--p') === String(p)) return;
+    sc.style.setProperty('--p', p); sc.dataset.lv = p >= 80 ? 'hi' : p >= 40 ? 'mid' : 'lo';
+    var span = sc.querySelector('span'); if (span) { span.style.animation = 'none'; void span.offsetWidth; span.style.animation = ''; }
+  }
+  function sweep(root) { (root.querySelectorAll ? root.querySelectorAll('.vp-sc') : []).forEach(ring); }
+  var list = document.getElementById('vpList');
+  if (list) new MutationObserver(function (ms) {
+    ms.forEach(function (m) {
+      if (m.type === 'attributes') { var sc = m.target.closest && m.target.closest('.vp-sc'); if (sc) ring(sc); return; }
+      m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { if (n.matches && n.matches('.vp-sc')) ring(n); sweep(n); } });
+    });
+  }).observe(list, { childList: true, subtree: true, attributes: true, attributeFilter: ['style'] });
+  /* 문맥 창: 단어 줄을 누르면 그 단어를 담았던 행(앞뒤 한 줄씩)이 뜬다. 창은 끌어 옮기고 모서리를 끌어 키운다 */
+  var dlg = null;
+  function ensure() {
+    if (dlg) return dlg;
+    dlg = document.createElement('dialog'); dlg.id = 'sjCtx'; dlg.setAttribute('aria-labelledby', 'sjCtxH');
+    dlg.innerHTML = '<h2 id="sjCtxH"></h2><button type="button" class="sj-ctx-x"></button><div class="sj-ctx-body"></div>';
+    var x = dlg.querySelector('.sj-ctx-x'); x.textContent = '×'; x.setAttribute('aria-label', T('닫기')); x.onclick = function () { dlg.close(); };
+    document.body.appendChild(dlg);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    if (typeof window.SJ_float === 'function') SJ_float('ctx', dlg, null, 'h2', 'open');
+    return dlg;
+  }
+  function words(l) { return Array.isArray(l.words) ? l.words : []; }
+  async function show(wk, b, ref, g, wi) {
+    var d = ensure(), body = d.querySelector('.sj-ctx-body'), h = d.querySelector('h2');
+    var ch = (window.STUDY_CHAPTERS || STUDY_CHAPTERS).find(function (c) { return c.workKey === wk && String(c.book) === String(b); });
+    h.textContent = T('문맥') + ' · ' + (typeof fmtRef === 'function' ? fmtRef(ref, wk, b) : ref); body.textContent = '';
+    if (!d.open) d.showModal();
+    var lines = null; try { lines = ch && await loadChapterData(ch.dataVar); } catch (e) {}
+    var no = function (r) { var m = String(r || '').match(/(\d+(?:\s*[-–]\s*\d+)?)\s*$/); return m ? m[1].replace(/\s+/g, '') : String(r || ''); };
+    var at = lines ? lines.findIndex(function (l) { return l && (l.ref === ref || no(l.ref) === no(ref)); }) : -1;
+    if (at < 0) { var p = document.createElement('p'); p.className = 'sj-ctx-none'; p.textContent = T('이 행을 찾지 못했어요.'); body.appendChild(p); return; }
+    var lang = typeof SJ_workLang === 'function' ? SJ_workLang(wk) : '', rtl = lang === 'hbo', join = lang === 'lzh' ? '' : ' ';
+    [at - 1, at, at + 1].forEach(function (k) {
+      var l = lines[k]; if (!l) return;
+      var box = document.createElement('div'); box.className = 'sj-ctx-line' + (k === at ? ' cur' : '');
+      var r = document.createElement('p'); r.className = 'sj-ctx-ref'; r.textContent = typeof fmtRef === 'function' ? fmtRef(l.ref, wk, b) : l.ref; box.appendChild(r);
+      var gp = document.createElement('p'); gp.className = 'sj-ctx-g'; if (rtl) gp.dir = 'rtl'; gp.lang = ({ grc: 'grc', la: 'la', hbo: 'he', lzh: 'zh-Hant', es: 'es', pt: 'pt' }[lang] || lang);
+      words(l).forEach(function (w, n) {
+        if (n) gp.appendChild(document.createTextNode(join));
+        var hit = k === at && ((wi !== '' && +wi === n) || (wi === '' && g && w.g === g));
+        var node = hit ? document.createElement('mark') : document.createElement('span'); node.textContent = w.g; gp.appendChild(node);
+      });
+      box.appendChild(gp);
+      if (l.trans) { var t = document.createElement('p'); t.className = 'sj-ctx-t'; t.textContent = l.trans; box.appendChild(t); }
+      body.appendChild(box);
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var row = e.target.closest && e.target.closest('#vpList .vp-row'); if (!row) return;
+    if (e.target.closest('button,input,select,a,.vp-hc,textarea')) return;
+    if (!row.dataset.ref) return;
+    show(row.dataset.wk, row.dataset.b, row.dataset.ref, row.dataset.g, row.dataset.wi);
+  });
+  if (list) sweep(list);
 })();
 </script>
 <script id="sj-nodrag-js">

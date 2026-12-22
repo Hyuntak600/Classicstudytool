@@ -2616,4 +2616,6 @@
 "유형":"Type",
 "틀렸던 단어 먼저":"Missed words first",
 "시험 기록을 지웠어요.":"Quiz record deleted.",
-"되돌리기":"Undo"}
+"되돌리기":"Undo",
+"문맥":"Context",
+"이 행을 찾지 못했어요.":"Couldn't find this line."}
