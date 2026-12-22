@@ -20644,7 +20644,7 @@ function merged(localV, serverV, v) {
   var LS = window.localStorage, rawSet = Storage.prototype.setItem, rawRemove = Storage.prototype.removeItem;
   var ST_KEY = 'sjSyncState', ON_KEY = 'sjSyncOn', DIRTY_KEY = 'sjSyncDirty';
   var CHUNK_ITEMS = 200, CHUNK_BYTES = 200 * 1024, PUSH_DELAY = 8000;
-  var dirty = {}, timer = 0, busy = null, shadow = null, lastUlVer = -1, stopped = '', gotN = 0, full = false;   // full: 서버 저장 한도에 닿음(지우면 다시 올라감)
+  var dirty = {}, timer = 0, busy = null, shadow = null, lastUlVer = -1, stopped = '', gotN = 0, full = false, capped = false;   // full: 서버 저장 한도에 닿음(지우면 다시 올라감) / capped: 오늘 올릴 수 있는 양을 다 올림(내일 이어서 올라감)
   function on() { try { return LS.getItem(ON_KEY) === '1'; } catch (e) { return false; } }
   function state() { try { return JSON.parse(LS.getItem(ST_KEY) || '{}') || {}; } catch (e) { return {}; } }
   function saveState(o) { try { rawSet.call(LS, ST_KEY, JSON.stringify(o)); } catch (e) {} }
@@ -20824,7 +20824,7 @@ function merged(localV, serverV, v) {
         if (i >= rows.length) {
           c.keys.forEach(function (k) { delete dirty[k]; }); saveDirty(); lastUlVer = ulVer(); lastScVer = scVer(); saveShadow();
           if (!tooBig) { [USER_LINES_KEY, SCORE_KEY].forEach(function (k) { if (c.keys.indexOf(k) >= 0) { var v = currentValue(k); if (v != null) whole[k] = hash(v); } }); try { rawSet.call(LS, WHOLE_KEY, JSON.stringify(whole)); } catch (e) {} }
-          full = false; return { pushed: rows.length, skipped: tooBig };
+          full = false; capped = false; return { pushed: rows.length, skipped: tooBig };
         }
         var start = i, chunk = [], bytes = 0;
         while (i < rows.length && chunk.length < CHUNK_ITEMS) {
@@ -20843,7 +20843,8 @@ function merged(localV, serverV, v) {
             rows = rows.filter(function (r) { return r.k !== j.k; }); tooBig++; i = start;
             console.warn('[sync] 서버가 받지 않아 건너뜀', j.k); return next();
           }
-          if (j.__status === 413 && j.error === 'quota') full = true;   // 서버 저장 한도: 멈추지 않는다 — 지우면 다음 올리기에 다시 들어간다
+          if (j.__status === 429 && j.error === 'daily') capped = true;   // 하루 올리기 한도(처음 올리는 큰 자료): 로컬은 그대로, 내일 이어서 올라간다
+          else if (j.__status === 413 && j.error === 'quota') full = true;   // 서버 저장 한도: 멈추지 않는다 — 지우면 다음 올리기에 다시 들어간다
           else if (j.__status === 402) stopped = 'plan';          // 체험·구독이 끝남: 서버는 읽기 전용. 로컬은 그대로
           else if (j.__status === 409) stopped = 'upgrade';  // 이 기기가 아직 안 거친 ref 이동이 서버에 있음 → 새로 고침 필요
           else if (j.__status === 401) stopped = 'auth';
@@ -20879,7 +20880,7 @@ function merged(localV, serverV, v) {
     dirty[USER_LINES_KEY] = 1; dirty[SCORE_KEY] = 1; saveDirty();
   }
   window.SJ_sync = {
-    status: function () { return { on: on(), state: state(), dirty: Object.keys(dirty), stopped: stopped, full: full }; },
+    status: function () { return { on: on(), state: state(), dirty: Object.keys(dirty), stopped: stopped, full: full, capped: capped }; },
     // 덮인 메모·내 번역 목록 [{k, v, at}]
     others: function () {
       var out = [];
@@ -20950,6 +20951,7 @@ function merged(localV, serverV, v) {
     if (stopped === 'plan') notify('서버 자료는 지금 읽기만 할 수 있어요.');
     else if (stopped === 'upgrade') notify('앱을 새로 고친 뒤 다시 동기화해 주세요.');
     else if (full) notify('서버 저장 공간이 가득 찼어요.');
+    else if (capped) notify('오늘 올릴 수 있는 양을 다 올렸어요. 내일 이어서 올라가요.');
     else if (r && !r.error) notify('동기화했어요.');
   }
   var dlg = null, meCache = null;
@@ -21121,7 +21123,7 @@ function merged(localV, serverV, v) {
         else {
           var last = 0; try { last = +LS.getItem('sjLastSync') || 0; } catch (e) {}
           var srow = el('div', 'sj-ac-syncrow'); ss.appendChild(srow);
-          var st = el('p', 'sj-ac-val sm'); st.textContent = !on() ? T('동기화 꺼짐') : stopped === 'upgrade' ? T('앱을 새로 고친 뒤 다시 동기화해 주세요.') : full ? T('서버 저장 공간이 가득 찼어요.') : offline() ? T('인터넷에 연결되면 자동으로 동기화해요.') : last ? F('마지막 동기화: {0}', when(last)) : T('동기화 켜짐'); srow.appendChild(st);
+          var st = el('p', 'sj-ac-val sm'); st.textContent = !on() ? T('동기화 꺼짐') : stopped === 'upgrade' ? T('앱을 새로 고친 뒤 다시 동기화해 주세요.') : full ? T('서버 저장 공간이 가득 찼어요.') : capped ? T('오늘 올릴 수 있는 양을 다 올렸어요. 내일 이어서 올라가요.') : offline() ? T('인터넷에 연결되면 자동으로 동기화해요.') : last ? F('마지막 동기화: {0}', when(last)) : T('동기화 켜짐'); srow.appendChild(st);
           if (!on()) { var sb2 = el('button', 'sj-ac-pill', '동기화 켜기'); sb2.type = 'button'; sb2.onclick = function () { turnOn(false); }; srow.appendChild(sb2); }   // 로그인 때 이 기기 자료 합치기를 거절한 경우만. 켜져 있으면 누를 것 없음(자동)
         }
         // 두 기기에서 고쳐 덮인 메모·내 번역(동기화 규칙 2026-12-21): 있을 때만 보인다
