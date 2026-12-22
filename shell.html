@@ -7900,6 +7900,12 @@ let currentFlashSession = null;
 
 function openVocabFlashModal(list, workKey, book, direction, displayList, home) {
   if (!list.length) return;
+  // 90점 이상 단어는 시험보기로만 복습한다(운영자 2026-12-22) — 연습 카드에서는 뺀다
+  if (window.SJ_score && typeof window.SJ_score.stats === 'function') {
+    const keep = list.filter(it => { try { return !(SJ_score.stats(it._wk !== undefined ? it._wk : workKey, it._bk !== undefined ? it._bk : book, it).score >= 90); } catch (e) { return true; } });
+    if (!keep.length) { if (window.SJ_notify) SJ_notify('90점 이상 단어는 시험보기에서 복습해요.'); return; }
+    list = keep;
+  }
   currentFlashSession = { list: list.slice(), baseLen: list.length, displayList: displayList || list, workKey, book, direction, index: 0, known: 0, missed: 0, retry: {}, home: !!home };
   document.querySelector('#vocabFlashModalMemG2k .vocab-mem-box-label').textContent = langLabelL(workKey);
   document.querySelector('#vocabFlashModalMemK2g .vocab-mem-box-label').textContent = meanLabel();
@@ -19812,7 +19818,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     r.skip = skip; r.v = v; r.dir = s.direction;
     var c = window.rateSrsQ(s.workKey, s.book, item, s.direction, skip ? 0 : r.s === 1 ? 5 : r.s ? 3 : 1);
     r.iv = r.s ? c.iv : 0;
-    var sc = window.SJ_score && SJ_score.record(s.workKey, s.book, item, skip ? 0 : r.s, s.direction);   // 암기 점수(sj-srs-js). 다음 복습 날도 점수로
+    var sc = window.SJ_score && SJ_score.record(s.workKey, s.book, item, skip ? 0 : r.s, s.direction, 'practice');   // 암기 점수(sj-srs-js). 다음 복습 날도 점수로
     if (sc && r.s) r.iv = Math.max(1, sc.days || 1);
     if (r.s === 1) s.known++; else if (r.s) s.part = (s.part || 0) + 1; else {
       s.missed++; var k = vocabMemKey(item); if (!s.retry[k]) { s.retry[k] = 1; s.list.push(item); }
@@ -20084,7 +20090,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     var w = q.word, sd = srsDir(q.direction);
     if (sd) { var c = window.rateSrsQ(Q.workKey, Q.book, w, sd, r.skip ? 0 : r.s === 1 ? 5 : r.s ? 3 : 1); r.iv = r.s ? c.iv : 0; }
     else logStudy(r.s === 1);
-    var sc = window.SJ_score && SJ_score.record(Q.workKey, Q.book, w, r.skip ? 0 : r.s, q.direction);   // 암기 점수: 문법 분석·주요형까지 모든 유형(유형별 가중치)
+    var sc = window.SJ_score && SJ_score.record(Q.workKey, Q.book, w, r.skip ? 0 : r.s, q.direction, 'exam');   // 암기 점수: 문법 분석·주요형까지 모든 유형(유형별 가중치)
     if (sc && r.s && sd) r.iv = Math.max(1, sc.days || 1);
     return {
       ref: w.ref, wIdx: w.wIdx, g: w.g, gloss_kr: w.gloss_kr, gloss_en: w.gloss_en, parse: w.parse, principalParts: w.principalParts,
@@ -20111,7 +20117,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     if (r.s) Q.partCount--; Q.correctCount++;
     r.s = 1; r.why = ''; r.mine = 1;
     var sd = srsDir(q.direction); if (sd) { var c = window.rateSrsQ(Q.workKey, Q.book, q.word, sd, 4); r.iv = c.iv; }
-    var sc = window.SJ_score && SJ_score.amend(Q.workKey, Q.book, q.word, 1, q.direction);   // 방금 기록을 맞음으로 바꿈(두 번 세지 않음)
+    var sc = window.SJ_score && SJ_score.amend(Q.workKey, Q.book, q.word, 1, q.direction, 'exam');   // 방금 기록을 맞음으로 바꿈(두 번 세지 않음)
     if (sc && sd) r.iv = Math.max(1, sc.days || 1);
     res.correct = true; res.score = 1; res.why = ''; res.byUser = true;
     show(r, q, Q);
@@ -22878,7 +22884,16 @@ window.SJ_workInline = function (wk) {
 // 실제 사용 기록으로 조정하는 법은 docs/srs.md '조정하기' 참고.
 const SRS_CONFIG = {
   // 점수(0~100)
-  startScore: 10,          // 새 단어의 시작 점수
+  startScore: 10,          // 새 단어의 시작 점수 (10 아래로 떨어지면 빨강 — 별표만 누르고 방치한 단어)
+  practiceGain: 20,        // 연습하기에서 맞힐 때 오르는 점수(운영자 2026-12-22). 몰아서 맞히면 crammingGain 배
+  practiceCap: 89,         // 연습만으로는 이 점수까지만 — 90 이상은 시험보기로만 오른다
+  examScore: 90,           // 시험보기에서 처음 맞히면 점수를 이 값으로(10~90 노랑, 90 이상 초록)
+  examMinStability: 3,     // 그때 안정도는 적어도 이 날 수(90점이 바로 꺼지지 않게)
+  examStep: 0.5,           // 90 이상에서 시험을 또 맞히면 남은 거리(100−점수)의 이만큼 더 오른다 → 90 → 95 → 97.5 → 98.75 → 100
+  examGrowth: 2.2,         // 그때마다 안정도 ×이 값 → 복습 간격이 점점 길어진다
+  perfectAt: 99,           // 맞힌 뒤 점수가 이 이상이면 100 으로
+  masteredDueRatio: 0.95,  // 외운(90 이상) 단어는 점수가 마지막 최고점의 이 비율 아래로 내려가면 시험 복습에 나온다
+  examWrongHigh: { scoreMul: 0.93, stabilityMul: 0.3 },   // 90 이상에서 시험을 틀리면: 점수 ×, 안정도 × → 떨어지는 속도가 빨라진다
   masteredAt: 90,          // 맞힌 직후 점수가 이 값 이상이면 '외움'
   bands: [30, 60, 90],     // 0~30 새로 익히기 · 30~60 다시 보기 · 60~90 굳히기 · 90 이상 외움
 
@@ -22982,12 +22997,14 @@ function srsBand(score, mastered, cfg = SRS_CONFIG) {
 function srsIsDue(st, now, cfg = SRS_CONFIG) {
   if (!st || (!srsTotals(st).n && !st.m)) return false;   // 한 번도 복습 안 한 새 단어는 '새 단어'로 따로 낸다
   if (now - st.t < cfg.minGapHours * 3600000) return false;
+  if (st.m && cfg.masteredDueRatio) return srsScore(st, now, cfg) < st.p * cfg.masteredDueRatio;   // 외운 단어: 최고점의 95% 아래로 내려오면 시험 복습
   return srsScore(st, now, cfg) < (st.m ? cfg.masteredReviewLine : cfg.reviewLine);
 }
 
 // 복습 한 번. grade: 1 맞음 · 0.5 거의 맞음 · 0 틀림. type: SRS_TYPES 중 하나. dev: 이 기기 ID
 // 돌려주는 값 { st: 새 상태, prev: 복습 직전 점수 }
-function srsReview(st0, grade, type, now, dev, cfg = SRS_CONFIG) {
+// src: 'practice'(연습하기: 맞히면 점수 +practiceGain) · 'exam'(시험보기: 맞히면 examScore 까지) · 없으면 예전 계산
+function srsReview(st0, grade, type, now, dev, cfg = SRS_CONFIG, src = '') {
   const st = st0 ? { ...st0, a: { ...st0.a } } : srsNew(now, cfg);
   const prev = srsScore(st0 || null, now, cfg);
   const w = cfg.typeWeight[type] != null ? cfg.typeWeight[type] : 1;
@@ -23000,18 +23017,30 @@ function srsReview(st0, grade, type, now, dev, cfg = SRS_CONFIG) {
   if (grade >= 1) {
     const wasM = !!st.m;
     st.k = (st.k || 0) + 1;
-    st.p = Math.min(100, st.p + (100 - st.p) * Math.min(1, cfg.gain * w * gsp));
     const bonus = wasM ? cfg.streakBonus * Math.min(st.k, cfg.streakCap) : 0;
-    st.s = st.s * (1 + cfg.growth * w * sp + bonus);
+    const high = st.p >= cfg.examScore;   // 이미 90 이상(시험으로 오른 점수)
+    if (src === 'exam') {
+      if (!high) { st.p = cfg.examScore; st.s = Math.max(st.s * (1 + cfg.growth * w * sp + bonus), cfg.examMinStability); }
+      else { st.p = st.p + (100 - st.p) * cfg.examStep; if (st.p >= cfg.perfectAt) st.p = 100; st.s = st.s * cfg.examGrowth; }
+    } else if (src === 'practice') {
+      // 연습만으로는 89 까지. 90 이상인 단어는 점수를 건드리지 않는다(시험보기로만)
+      if (!high) st.p = Math.min(cfg.practiceCap, st.p + cfg.practiceGain * (cram ? cfg.crammingGain : 1));
+      st.s = st.s * (1 + cfg.growth * w * sp + bonus);
+    } else {
+      st.p = Math.min(100, st.p + (100 - st.p) * Math.min(1, cfg.gain * w * gsp));
+      st.s = st.s * (1 + cfg.growth * w * sp + bonus);
+    }
   } else if (grade > 0) {
     st.p = Math.min(100, st.p + (100 - st.p) * Math.min(1, cfg.partialGain * w * gsp));
     st.s = st.s * (1 + cfg.partialGrowth * w * sp);
   } else {
     st.k = 0;
-    if (st.m) { st.p = Math.min(st.p * cfg.wrongScoreMul, cfg.masteredLapseScore); st.s = Math.min(st.s * cfg.masteredLapseStabilityMul, cfg.masteredLapseMaxStability); st.m = 0; }
+    if (src === 'exam' && (st.m || st.p >= cfg.examScore)) {   // 90 이상에서 시험을 틀림: 점수는 조금, 안정도는 크게 줄어 떨어지는 속도가 빨라진다
+      st.p = st.p * cfg.examWrongHigh.scoreMul; st.s = Math.max(cfg.minStability, st.s * cfg.examWrongHigh.stabilityMul); st.m = st.p >= cfg.masteredAt ? 1 : 0;
+    } else if (st.m) { st.p = Math.min(st.p * cfg.wrongScoreMul, cfg.masteredLapseScore); st.s = Math.min(st.s * cfg.masteredLapseStabilityMul, cfg.masteredLapseMaxStability); st.m = 0; }
     else { st.p = st.p * cfg.wrongScoreMul; st.s = Math.min(st.s * cfg.wrongStabilityMul, cfg.wrongMaxStability); }
   }
-  if (grade > 0 && st.p >= cfg.masteredAt) st.m = 1;
+  if (grade > 0 && st.p >= cfg.masteredAt && src !== 'practice') st.m = 1;   // 연습만으로는 외움이 되지 않는다
   st.p = srsR1(st.p);
   st.s = srsR2(srsClamp(st.s, cfg.minStability, cfg.maxStability));
   st.t = now;
@@ -23021,7 +23050,7 @@ function srsReview(st0, grade, type, now, dev, cfg = SRS_CONFIG) {
 // 복습할 차례까지 남은 날(올림). 새 단어는 null
 function srsDaysUntilDue(st, now, cfg = SRS_CONFIG) {
   if (!st || (!srsTotals(st).n && !st.m)) return null;
-  const line = st.m ? cfg.masteredReviewLine : cfg.reviewLine, el = (now - st.t) / SRS_DAY, gap = cfg.minGapHours / 24 - el;
+  const line = st.m && cfg.masteredDueRatio ? st.p * cfg.masteredDueRatio : st.m ? cfg.masteredReviewLine : cfg.reviewLine, el = (now - st.t) / SRS_DAY, gap = cfg.minGapHours / 24 - el;
   const d = st.p > line ? Math.max(cfg.minStability, st.s) * Math.log(line / st.p) / Math.log(cfg.decayBase) - el : 0;
   return Math.max(0, Math.ceil(Math.max(d, gap)));
 }
@@ -23198,11 +23227,11 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
   }
 
   // 복습 한 번 기록. grade 1 맞음 · 0.5 거의 맞음 · 0 틀림, type = config.typeWeight 의 이름
-  function record(wk, b, it, grade, type) {
+  function record(wk, b, it, grade, type, src) {
     if (!it || it.ref == null || !okKey(String(wk))) return null;
     b = String(b); var ik = ikOf(it), t = now(), cur = getSt(wk, b, ik);
     var base = cur || srsNew(it.savedAt && it.savedAt < t ? it.savedAt : t);
-    var r = srsReview(base, +grade || 0, type, t, dev());
+    var r = srsReview(base, +grade || 0, type, t, dev(), undefined, src || '');
     last[wk + SEP + b + SEP + ik] = { before: cur, logLen: logA.length };
     var st = canon(r.st); setSt(wk, b, ik, st);
     logA = srsLogAdd(logA, wk + '|' + b + '|' + ik, +grade || 0, r.prev, type, t); dirtyL = true;
@@ -23210,13 +23239,13 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
     return { prev: Math.round(r.prev), stats: srsStats(st, t), days: srsDaysUntilDue(st, t) };
   }
   // 방금 채점을 바꿈(시험에서 '맞은 걸로'): 직전 기록을 되돌리고 다시 기록
-  function amend(wk, b, it, grade, type) {
+  function amend(wk, b, it, grade, type, src) {
     b = String(b); var ik = ikOf(it), l = last[wk + SEP + b + SEP + ik];
     if (l) {
       if (l.before) setSt(wk, b, ik, l.before); else if (D[wk] && D[wk][b]) delete D[wk][b][ik];
       if (logA.length > l.logLen) logA.splice(l.logLen, 1);
     }
-    return record(wk, b, it, grade, type);
+    return record(wk, b, it, grade, type, src);
   }
   // 직접 '외움' 체크·해제
   function setMastered(wk, b, it, on) {
@@ -23327,8 +23356,8 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
     get: function (wk, b, it) { return getSt(wk, String(b), ikOf(it)); },
     stats: function (wk, b, it) { return srsStats(getSt(wk, String(b), ikOf(it)), now()); },
     daysUntilDue: function (wk, b, it) { return srsDaysUntilDue(getSt(wk, String(b), ikOf(it)), now()); },
-    record: function (wk, b, it, grade, type) { return later(function () { return record(wk, b, it, grade, TYPE_OF[type] || type); }); },
-    amend: function (wk, b, it, grade, type) { return later(function () { return amend(wk, b, it, grade, TYPE_OF[type] || type); }); },
+    record: function (wk, b, it, grade, type, src) { return later(function () { return record(wk, b, it, grade, TYPE_OF[type] || type, src); }); },
+    amend: function (wk, b, it, grade, type, src) { return later(function () { return amend(wk, b, it, grade, TYPE_OF[type] || type, src); }); },
     setMastered: function (wk, b, it, on) { return later(function () { return setMastered(wk, b, it, on); }); },
     // 담은 단어 목록 [{ it, wk, b, st }] (wk·b 를 주면 그 작품·권만)
     entries: entries,
@@ -23348,7 +23377,7 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
   // 연습의 알았어요·몰랐어요(스스로 채점)
   if (typeof rateSrs === 'function') {
     var oRate = rateSrs;
-    window.rateSrs = rateSrs = function (wk, b, it, dir, know) { var r = oRate.apply(this, arguments); window.SJ_score.record(wk, b, it, know ? 1 : 0, 'self'); return r; };
+    window.rateSrs = rateSrs = function (wk, b, it, dir, know) { var r = oRate.apply(this, arguments); window.SJ_score.record(wk, b, it, know ? 1 : 0, 'self', 'practice'); return r; };
   }
   // 직접 '외움' 체크·해제(뜻 방향이 외움 기준)
   if (typeof srsFromMem === 'function') {
@@ -23583,7 +23612,7 @@ dialog#sjAcct .sj-acct-links{margin:14px 0 0!important}
    ⑤ 시험 설정: 넓게, 말 줄이고, 유형 단추 한 줄 */
 .vw-seg{position:relative;display:inline-flex!important;align-items:center;gap:0!important;margin:0!important;padding:3px;border:1px solid var(--border);border-radius:999px;background:color-mix(in srgb,var(--card-bg) 86%,transparent)}
 .vw-seg>button{position:relative;z-index:1;height:34px;min-width:92px;padding:0 18px!important;border:0!important;border-radius:999px!important;background:transparent!important;color:var(--text-sub)!important;font:600 14px var(--sans)!important;box-shadow:none!important;cursor:pointer;transition:color .3s ease}
-.vw-seg>button[aria-pressed="true"]{color:var(--card-bg)!important}
+.vw-seg>button[aria-pressed="true"]{color:var(--card-bg)!important;transition-delay:.12s!important}
 .vw-seg-pill{position:absolute;z-index:0;top:3px;bottom:3px;left:3px;width:0;border-radius:999px;background:var(--text-main);transition:left .56s cubic-bezier(.65,0,.2,1),width .56s cubic-bezier(.65,0,.2,1);pointer-events:none}
 .vw-seg-pill.drop{animation:vwDrop .56s cubic-bezier(.5,0,.15,1),vwWave .7s ease-out}
 @keyframes vwWave{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--text-main) 30%,transparent)}100%{box-shadow:0 0 0 12px color-mix(in srgb,var(--text-main) 0%,transparent)}}
@@ -24130,15 +24159,28 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 :is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:28px minmax(0,.9fr) minmax(0,1.3fr) 56px!important;gap:16px!important;cursor:pointer}
 :is(#view-vocab-work,#view-vocab-practice) .vp-row::before{text-align:left!important}
 :is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc{position:relative;display:grid!important;place-items:center;width:56px;height:56px;justify-self:end;gap:0!important}
-:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span{position:absolute;inset:0;flex:none!important;height:auto!important;width:auto!important;overflow:visible!important;border-radius:50%!important;background:conic-gradient(var(--rc,var(--text-main)) calc(var(--rp)*1%),var(--border-soft) 0)!important;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px));mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px));animation:ringFill .9s cubic-bezier(.22,.61,.36,1) both}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span{position:absolute;inset:0;flex:none!important;height:auto!important;width:auto!important;overflow:visible!important;border-radius:50%!important;background:conic-gradient(from 0deg,var(--rc2,var(--rc,var(--text-main))) 0,var(--rc,var(--text-main)) calc(var(--rp)*1%),color-mix(in srgb,var(--text-main) 9%,transparent) 0)!important;filter:drop-shadow(0 1px 2px color-mix(in srgb,var(--rc,var(--text-main)) 38%,transparent));-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px));mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px));animation:ringFill .9s cubic-bezier(.22,.61,.36,1) both}
 :is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span i{display:none}
 :is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc b{position:relative;width:auto!important;flex:none;font:600 15px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-main)}
-.vp-sc[data-lv="hi"]{--rc:#5E9A63}
-.vp-sc[data-lv="mid"]{--rc:#D2A24C}
-.vp-sc[data-lv="lo"]{--rc:#C0675A}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc{cursor:pointer}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc b{display:flex;flex-direction:column;align-items:center;line-height:1.05;text-align:center}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc b small{font:500 9px var(--sans);color:var(--text-sub)}
+@keyframes ringFlip{from{transform:rotateY(90deg);opacity:0}to{transform:none;opacity:1}}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc[data-flip] b{animation:ringFlip .28s ease-out}
+@media (prefers-reduced-motion:reduce){:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc[data-flip] b{animation-duration:.28s!important}}
+.vp-sc[data-lv="hi"]{--rc:#4F8A56;--rc2:#A6D39A}
+.vp-sc[data-lv="mid"]{--rc:#C8902F;--rc2:#F2D58E}
+.vp-sc[data-lv="lo"]{--rc:#B5524A;--rc2:#EDA79C}
+/* 안쪽 둥근 판: 살짝 도드라진 면 + 안쪽 그림자 */
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc::before{content:"";position:absolute;inset:7px;border-radius:50%;background:radial-gradient(circle at 32% 26%,var(--card-bg),color-mix(in srgb,var(--text-main) 5%,var(--card-bg)));box-shadow:inset 0 1px 2px color-mix(in srgb,var(--text-main) 14%,transparent)}
 .vh2-bar i,.v4-bar i,.v12-bar i,.vw-bar span{animation:barGrow .9s cubic-bezier(.22,.61,.36,1) both}
 @media (max-width:720px){:is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:28px minmax(0,1fr) 56px!important;gap:8px 16px!important}}
 @media (prefers-reduced-motion:reduce){:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span{animation-duration:.9s!important}.vh2-bar i,.v4-bar i,.v12-bar i,.vw-bar span{animation-duration:.9s!important}}
+/* 연습하기 ↔ 시험보기: 아래 창이 옆으로 밀려 바뀐다(시험 쪽은 오른쪽). 운영자 PC 는 동작 줄이기라 reduce 에서도 지속시간을 되살린다 */
+#view-vocab-work #vpList.vw-out{transform:translateX(-28px)!important}
+#vwQuizPane.vw-out{transform:translateX(28px)!important}
+#view-vocab-work #vpList,#vwQuizPane{transition-duration:.32s,.32s!important;transition-timing-function:cubic-bezier(.22,.61,.36,1)!important}
+@media (prefers-reduced-motion:reduce){#view-vocab-work #vpList,#vwQuizPane{transition-duration:.32s,.32s!important}}
 /* 거르기 줄: 개수는 거르는 칸 곁에, 연습하기|시험보기는 언제나 오른쪽 끝 */
 #view-vocab-work .vp3-bar .vp3-n{margin-left:8px!important}
 #view-vocab-work .vp3-bar .vw-actions.vw-seg{margin-left:auto!important}
@@ -24179,7 +24221,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     var i = sc.querySelector('i'); if (!i) return;
     var p = Math.max(0, Math.min(100, parseFloat(i.style.width) || 0));
     if (sc.style.getPropertyValue('--p') === String(p)) return;
-    sc.style.setProperty('--p', p); sc.dataset.lv = p >= 80 ? 'hi' : p >= 40 ? 'mid' : 'lo';
+    sc.style.setProperty('--p', p); sc.dataset.lv = p >= 90 ? 'hi' : p >= 10 ? 'mid' : 'lo';
     var span = sc.querySelector('span'); if (span) { span.style.animation = 'none'; void span.offsetWidth; span.style.animation = ''; }
   }
   function sweep(root) { (root.querySelectorAll ? root.querySelectorAll('.vp-sc') : []).forEach(ring); }
@@ -24229,6 +24271,16 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     });
   }
   document.addEventListener('click', function (e) {
+    var ringEl = e.target.closest && e.target.closest('#vpList .vp-sc');
+    if (ringEl) {   // 원 안을 누르면 숫자가 돌아 '맞힌 수 / 시도 수'가 보인다. 다시 누르면 점수
+      var rw = ringEl.closest('.vp-row'), b = ringEl.querySelector('b'); if (!rw || !b || !window.SJ_score) return;
+      if (ringEl.dataset.flip === '1') { b.textContent = b.dataset.score || b.textContent; ringEl.dataset.flip = ''; return; }
+      var st; try { st = SJ_score.stats(rw.dataset.wk, rw.dataset.b, { ref: rw.dataset.ref, wIdx: rw.dataset.wi === '' ? undefined : +rw.dataset.wi, g: rw.dataset.g }); } catch (x) { return; }
+      if (!st) return;
+      b.dataset.score = b.textContent; ringEl.dataset.flip = '1';
+      b.innerHTML = ''; var n1 = document.createElement('em'); n1.style.fontStyle = 'normal'; n1.textContent = st.correct + '/' + st.attempts; var l1 = document.createElement('small'); l1.textContent = T('맞힘'); b.appendChild(n1); b.appendChild(l1);
+      return;
+    }
     var row = e.target.closest && e.target.closest('#vpList .vp-row'); if (!row) return;
     if (e.target.closest('button,input,select,a,.vp-hc,textarea')) return;
     if (!row.dataset.ref) return;
