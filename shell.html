@@ -20666,7 +20666,7 @@ function merged(localV, serverV, v) {
     return api('GET', '/api/sync?since=' + since).then(function (j) {
       if (j.__status !== 200) return j;
       return loadShadow().then(function () {
-        var groups = {}, applied = 0, mergedBack = {};
+        var groups = {}, applied = 0, mergedBack = {}; rowCache = {};
         (j.items || []).forEach(function (it) {
           var head = it.k.indexOf(SEP) < 0 ? it.k : it.k.split(SEP)[0];
           if (head !== SCORE_KEY && dirty[head]) {
@@ -20681,6 +20681,7 @@ function merged(localV, serverV, v) {
           }   // 이 기기 값이 이긴다(나중에 올림). 점수는 늘 합침
           (groups[head] = groups[head] || []).push(it);
         });
+        rowCache = null;
         Object.keys(groups).forEach(function (head) { applied += applyRows(head, groups[head]); });
         // 합친 행: 서버 값을 맞춘 값으로 기억해 두면 다음 올리기에 합친 값이 올라간다
         Object.keys(mergedBack).forEach(function (k) { if (mergedBack[k] === undefined) delete shadow[k]; else shadow[k] = mergedBack[k]; });
@@ -20692,19 +20693,23 @@ function merged(localV, serverV, v) {
       });
     });
   }
-  function localRowValue(head, k) {
+  // 한 번 받는 동안 키마다 한 번만 나눈다(단어 하나씩 행이 되면서, 행마다 단어장 전체를 다시 나누면 수천 행에서 몇 초씩 멈췄다. 2026-12-22)
+  var rowCache = null;
+  function rowsOf(head) {
     var cur = currentValue(head);
-    if (head === k) return cur;
-    var d = {}; d[head] = cur; var rows = splitStorage(d).rows;
-    for (var i = 0; i < rows.length; i++) if (rows[i].k === k) return rows[i].v;
-    return null;
+    if (rowCache && rowCache[head] && rowCache[head].cur === cur) return rowCache[head].byK;
+    var d = {}; d[head] = cur; var rows = splitStorage(d).rows, byK = {};
+    for (var i = 0; i < rows.length; i++) byK[rows[i].k] = rows[i].v;
+    if (rowCache) rowCache[head] = { cur: cur, byK: byK };
+    return byK;
+  }
+  function localRowValue(head, k) {
+    if (head === k) return currentValue(head);
+    var v = rowsOf(head)[k]; return v == null ? null : v;
   }
   function localRowHash(head, k) {
-    var cur = currentValue(head);
-    if (head === k) return cur == null ? undefined : hash(cur);
-    var d = {}; d[head] = cur; var rows = splitStorage(d).rows;
-    for (var i = 0; i < rows.length; i++) if (rows[i].k === k) return hash(rows[i].v);
-    return undefined;
+    if (head === k) { var cur = currentValue(head); return cur == null ? undefined : hash(cur); }
+    var v = rowsOf(head)[k]; return v == null ? undefined : hash(v);
   }
   function applyRows(head, items) {
     if (head === SCORE_KEY) {   // 시도·맞힌 수는 기기별로 합치고 나머지는 최근 복습 쪽. 합친 값이 받은 값과 다르면 다음 올리기에 올라간다
@@ -20734,9 +20739,21 @@ function merged(localV, serverV, v) {
   }
 
   // 올리기: 바뀐 저장 키를 행으로 나눠, 서버와 맞춘 값(shadow)과 다른 행·없어진 행만 보낸다.
+  // 수정본·암기 점수는 판 번호로 바뀜을 본다. 앱을 열 때마다 번호가 처음부터라 매번 전체를 나눠 비교했다(서재가 열리는 동안 멈칫).
+  // 마지막으로 다 올린 글의 해시를 남겨 두고, 같으면 나누지 않는다(2026-12-22)
+  var WHOLE_KEY = 'sjSyncWhole', whole = {};
+  try { whole = JSON.parse(LS.getItem(WHOLE_KEY) || '{}') || {}; } catch (e) { whole = {}; }
+  function verDirty(key, verChanged, str) {
+    if (!verChanged || str == null) return false;
+    if (dirty[key]) return true;
+    var h = hash(str); if (whole[key] === h) return 'same';
+    return true;
+  }
   function changedRows() {
-    if (ulVer() !== lastUlVer && ulString() != null) dirty[USER_LINES_KEY] = 1;
-    if (scVer() !== lastScVer && scString() != null) dirty[SCORE_KEY] = 1;
+    var u = verDirty(USER_LINES_KEY, ulVer() !== lastUlVer, ulString());
+    var sc = verDirty(SCORE_KEY, scVer() !== lastScVer, scString());
+    if (u === 'same') lastUlVer = ulVer(); else if (u) dirty[USER_LINES_KEY] = 1;
+    if (sc === 'same') lastScVer = scVer(); else if (sc) dirty[SCORE_KEY] = 1;
     var keys = Object.keys(dirty).filter(function (k) { return !(k === USER_LINES_KEY && (!ulReady() || ulString() == null)) && !(k === SCORE_KEY && scString() == null); }), out = [];
     keys.forEach(function (key) {
       if (key === USER_LINES_KEY && (!ulReady() || ulString() == null)) return;   // 수정본을 아직 못 읽었으면 지운 것으로 착각하지 않게 건너뜀
@@ -20760,6 +20777,7 @@ function merged(localV, serverV, v) {
       function next() {
         if (i >= rows.length) {
           c.keys.forEach(function (k) { delete dirty[k]; }); saveDirty(); lastUlVer = ulVer(); lastScVer = scVer(); saveShadow();
+          if (!tooBig) { [USER_LINES_KEY, SCORE_KEY].forEach(function (k) { if (c.keys.indexOf(k) >= 0) { var v = currentValue(k); if (v != null) whole[k] = hash(v); } }); try { rawSet.call(LS, WHOLE_KEY, JSON.stringify(whole)); } catch (e) {} }
           full = false; return { pushed: rows.length, skipped: tooBig };
         }
         var start = i, chunk = [], bytes = 0;
@@ -21119,8 +21137,8 @@ function merged(localV, serverV, v) {
 
   // 자동 동기화: Pro·체험 사용자는 누를 것이 없다(docs/sync-rules.md). 켜져 있을 때만 돈다 — 무료·로그인 안 한 사람은 요청 0
   var PULL_GAP = 60000, PULL_EVERY = 300000;
-  function changedIdb() { return (ulVer() !== lastUlVer && ulString() != null) || (scVer() !== lastScVer && scString() != null); }
-  setTimeout(function () { if (on()) sync(); }, 1500);   // 수정본·점수(IndexedDB)를 읽을 시간을 두고 시작
+  function changedIdb() { return (ulVer() !== lastUlVer && ulString() != null) || (scVer() !== lastScVer && scString() != null); }   // 같은 글이면 changedRows 가 번호만 맞춘다
+  setTimeout(function () { if (on()) idle(function () { sync(); }); }, 4500);   // 서재가 펼쳐지는 동안(약 4초)은 비켜 두고, 화면이 한가할 때 시작(2026-12-22)
   document.addEventListener('visibilitychange', function () {
     if (!on()) return;
     if (document.hidden) { if (Object.keys(dirty).length || changedIdb()) sync(); }   // 떠날 때 남은 것을 올림
