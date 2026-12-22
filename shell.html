@@ -17742,9 +17742,8 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 /* 쪽 번호로 인용하는 책: 첫 쪽보다 앞 번호 칸은 숨긴다 */
 </style>
 <style id="sj-patch-zoom-css">
-/* Ctrl+휠: 위 메뉴·제목·버튼은 그대로 두고 아래 글 상자(서재에서는 칸들)만 커지고 작아진다. 상자 폭도 함께 */
-html.sj-zoomed #view-hub .bookshelf,html.sj-zoomed .view [id^="linesContainer"]:not([id*="-"]){zoom:var(--sjz,1);width:min(100% * var(--sjz,1),(100vw - 72px) / var(--sjz,1));margin-left:calc((100% - min(100% * var(--sjz,1),(100vw - 72px) / var(--sjz,1))) / 2)}
-html.sj-zoomed .view.split-pane [id^="linesContainer"]:not([id*="-"]){width:auto;margin-left:0}
+/* Ctrl+휠: 위 메뉴·제목·버튼은 그대로 두고 아래 글 상자(서재에서는 칸들)만 커지고 작아진다. 폭은 제목·베젤과 같은 선에 둔다 */
+html.sj-zoomed #view-hub .bookshelf,html.sj-zoomed .view [id^="linesContainer"]:not([id*="-"]){zoom:var(--sjz,1)}   /* 폭은 그대로(제목·베젤·줄이 같은 왼쪽·오른쪽 선). 넓히는 것은 ⋯ 메뉴의 화면 폭 슬라이더(--pwk)가 제목·베젤·줄을 함께 한다(운영자 2026-12-23) */
 #sjZoomTag{position:fixed;left:12px;bottom:12px;z-index:9999;border:0;border-radius:999px;padding:8px 14px;background:rgba(28,28,32,.88);color:#fff;font-size:13px;cursor:pointer}
 #sjZoomTag[hidden]{display:none}
 </style>
