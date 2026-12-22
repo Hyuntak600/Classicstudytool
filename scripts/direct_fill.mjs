@@ -64,6 +64,8 @@ function parseArgs(argv) {
     else if (a === '--summary') opts.summary = true;
     else if (a === '--push') opts.push = true;
     else if (a === '--push-on-book') opts.pushOnBook = true;
+    else if (a.startsWith('--from=')) opts.from = parseInt(a.slice(7), 10) || 0;   // 이 행 번호부터(시험 지정 범위만 먼저 채울 때)
+    else if (a.startsWith('--to=')) opts.to = parseInt(a.slice(5), 10) || 0;     // 이 행 번호까지
     else if (a.startsWith('--apply=')) opts.apply = a.slice(8).trim();
     else if (a === '--apply') opts.apply = next().trim();
     else if (a.startsWith('--work=')) opts.work = a.slice(7).trim().toLowerCase();
@@ -125,7 +127,8 @@ function runNext(meta, work, opts) {
   }
   const { book, state, pending } = found;
   const codedCount = state.rows.length - pending.length;
-  const slice = pending.slice(0, opts.limit);
+  const inRange = r => { const n = parseInt(String(r.ref || r.r || '').match(/(\d+)\s*$/)?.[1] || '0', 10); return (!opts.from || n >= opts.from) && (!opts.to || n <= opts.to); };
+  const slice = pending.filter(inRange).slice(0, opts.limit);
   const isPunctOnly = s => /^[\p{P}\p{S}\s]+$/u.test(String(s || '').trim());
 
   const allGreekTokens = [];

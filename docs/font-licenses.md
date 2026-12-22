@@ -1,5 +1,7 @@
 # 글꼴 출처와 라이선스 (2026-12-18 확인)
 
+**2026-12-22 재확인:** google/fonts 저장소 main 의 `ofl/<글꼴>/METADATA.pb` 를 37개 모두 다시 받아 `license: "OFL"` 임을 확인했다. `fonts/<글꼴>/OFL.txt` 는 37개 모두 있고 비어 있지 않다. shell.html·정책 페이지·fonts/*.css 에 외부 글꼴·CDN 주소가 없고, font-family 에는 번들 글꼴과 일반 대체(serif 등)만 있다. about.html 글꼴 표에도 한자 글꼴 이름이 올라 있다.
+
 2026-12-18부터 글꼴을 **사이트에 직접 올려 둔다**(운영자: "글꼴 직접 올려줘"). 방문자 브라우저는 Google 에 글꼴을 요청하지 않는다.
 - `node scripts/fetch_fonts.mjs` 가 Google Fonts 에서 woff2 조각(글자 구역별 unicode-range)을 받아 `fonts/<글꼴>/` 에 두고 `fonts/ui.css`·`greek.css`·`latin.css`·`hebrew.css`·`chinese.css` 를 만든다. 각 폴더에 `OFL.txt`(라이선스 전문)를 같이 둔다 — OFL 은 글꼴을 다시 배포할 때 라이선스를 같이 두라고 한다.
 - `ui.css` 는 앱·정책 페이지가 바로 읽고, 나머지 넷은 작품 화면에 처음 들어갈 때 `loadFontGroup()` 이 읽는다. 브라우저는 화면에 나온 글자 구역의 조각만 받는다(한자 글꼴도 필요한 조각만).

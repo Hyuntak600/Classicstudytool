@@ -241,3 +241,22 @@ test('닉네임: 이모지·여러 문자 체계는 그대로, 20글자(보이�
   assert.equal(cleanNickname('👨‍👩‍👧'.repeat(25)), '👨‍👩‍👧'.repeat(20));
   assert.equal(cleanNickname('ابن رشد'), 'ابن رشد');
 });
+
+test('로그인 유지: 90일 세션, 절반이 지나 쓰면 쿠키도 다시 90일로 늘려 보낸다', async () => {
+  const ROOT2 = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const e = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT2, 'migrations')), ASSETS: { fetch: async () => new Response('') }, SUBJECT_KEY: 'k'.repeat(40) };
+  const set = await loginDone(e, 'google', 'keep-1', '2026-12-22');
+  assert.match(set, /Max-Age=7776000/, '처음 로그인 쿠키는 90일');
+  const cookie = set.split(';')[0], O = 'https://example.workers.dev';
+  const me = () => worker.fetch(new Request(`${O}/api/me`, { headers: { cookie } }), e);
+  const fresh = await me();
+  assert.equal(fresh.status, 200);
+  assert.equal(fresh.headers.get('set-cookie'), null, '갓 만든 세션은 쿠키를 다시 보내지 않는다');
+  // 남은 기간 10일(절반 아래)로 줄이면 다음 요청이 DB 와 쿠키를 같이 늘린다
+  await e.DB.prepare('UPDATE sessions SET expires_at = ?').bind(Date.now() + 10 * 86400000).run();
+  const renewed = await me();
+  assert.equal(renewed.status, 200);
+  assert.match(renewed.headers.get('set-cookie') || '', /Max-Age=7776000/, '쿠키 수명도 늘어난다');
+  const row = await e.DB.prepare('SELECT expires_at FROM sessions').first();
+  assert.ok(row.expires_at > Date.now() + 80 * 86400000, 'DB 만료일도 약 90일 뒤');
+});
