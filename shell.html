@@ -17563,7 +17563,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 </script>
 <style id="sj-patch-wide-css">
 /* 화면 폭: 메인 메뉴는 알맞게 끊고, 읽는 화면은 글 상자가 답답하지 않을 만큼만 넓게 */
-.site-header-inner{max-width:calc(1040px * var(--pwk,1))}
+.site-header-inner{max-width:1040px}   /* 머리줄은 화면 폭 슬라이더에 따라 움직이지 않는다 — 슬라이더가 든 ⋯ 메뉴가 같이 밀려 커서 밑에서 떨던 버그(운영자 2026-12-22) */
 #view-hub{max-width:calc(900px * var(--pwk,1))}
 .study-view:not(.split-pane),#view-vocab,#view-vocab-chapters,#view-vocab-words,#view-vocab-quiz-home,#view-vocab-quiz-detail,#view-vocab-quiz-session,#view-memos,#view-bookmarks{max-width:calc(1040px * var(--pwk,1))}
 @media (min-width:800px){
@@ -17612,6 +17612,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   #view-hub .book-row,#view-hub .sub-list{grid-template-columns:repeat(auto-fill,minmax(min(calc(138px * var(--bs,1)),100%),1fr))}
 }
 @media (max-width:799px){#sjSizeBox label+label{display:none}}
+#sjSizeBox.no-hub label:first-of-type{display:none}
 #sjSizeBox{position:fixed;z-index:1100;top:64px;right:12px;width:min(300px,calc(100vw - 24px));box-sizing:border-box;padding:14px;background:var(--card-bg);color:var(--text-main);border:1px solid var(--border);border-radius:12px;box-shadow:0 18px 50px -14px rgba(0,0,0,.45);font:13px var(--sans)}
 #sjSizeBox[hidden]{display:none}
 #sjSizeBox label{display:block;margin-bottom:12px;font-weight:600}
@@ -17644,7 +17645,8 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   br.addEventListener('input', function () { v.box = +br.value; save(); });
   wr.addEventListener('input', function () { v.width = +wr.value; save(); });
   box.querySelector('#sjSizeReset').addEventListener('click', function () { v = { box: 100, width: 100, ver: 2 }; save(); });
-  open.addEventListener('click', function (e) { e.stopPropagation(); box.hidden = !box.hidden; sync(); });
+  function hubOnly() { var h = document.getElementById('view-hub'); box.classList.toggle('no-hub', !(h && h.classList.contains('active'))); }   // 상자 크기는 서재 책장에만 걸리므로 다른 화면에서는 보이지 않게(운영자 2026-12-22 "아무것도 안 된다")
+  open.addEventListener('click', function (e) { e.stopPropagation(); hubOnly(); box.hidden = !box.hidden; sync(); });
   document.addEventListener('pointerdown', function (e) { if (!box.hidden && !box.contains(e.target) && e.target !== open) box.hidden = true; }, true);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.hidden = true; });
 })();
@@ -24108,19 +24110,21 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 @property --rp{syntax:'<number>';inherits:false;initial-value:0}
 @keyframes ringFill{from{--rp:0}to{--rp:var(--p)}}
 @keyframes barGrow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
-:is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:28px minmax(0,.9fr) minmax(0,1.3fr) 48px!important;gap:16px!important;cursor:pointer}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:28px minmax(0,.9fr) minmax(0,1.3fr) 56px!important;gap:16px!important;cursor:pointer}
 :is(#view-vocab-work,#view-vocab-practice) .vp-row::before{text-align:left!important}
-:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc{position:relative;display:grid!important;place-items:center;width:44px;height:44px;justify-self:end;gap:0!important}
-:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span{position:absolute;inset:0;flex:none!important;height:auto!important;width:auto!important;overflow:visible!important;border-radius:50%!important;background:conic-gradient(var(--rc,var(--text-main)) calc(var(--rp)*1%),var(--border-soft) 0)!important;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));animation:ringFill .9s cubic-bezier(.22,.61,.36,1) both}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc{position:relative;display:grid!important;place-items:center;width:56px;height:56px;justify-self:end;gap:0!important}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span{position:absolute;inset:0;flex:none!important;height:auto!important;width:auto!important;overflow:visible!important;border-radius:50%!important;background:conic-gradient(var(--rc,var(--text-main)) calc(var(--rp)*1%),var(--border-soft) 0)!important;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px));mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px));animation:ringFill .9s cubic-bezier(.22,.61,.36,1) both}
 :is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span i{display:none}
-:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc b{position:relative;width:auto!important;flex:none;font:600 13px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-main)}
-.vp-sc[data-lv="hi"]{--rc:#6E9B69}
+:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc b{position:relative;width:auto!important;flex:none;font:600 15px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-main)}
+.vp-sc[data-lv="hi"]{--rc:#5E9A63}
+.vp-sc[data-lv="mid"]{--rc:#D2A24C}
+.vp-sc[data-lv="lo"]{--rc:#C0675A}
 .vh2-bar i,.v4-bar i,.v12-bar i,.vw-bar span{animation:barGrow .9s cubic-bezier(.22,.61,.36,1) both}
-@media (max-width:720px){:is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:28px minmax(0,1fr) 48px!important;gap:8px 16px!important}}
+@media (max-width:720px){:is(#view-vocab-work,#view-vocab-practice) .vp-row{grid-template-columns:28px minmax(0,1fr) 56px!important;gap:8px 16px!important}}
 @media (prefers-reduced-motion:reduce){:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-sc span{animation-duration:.9s!important}.vh2-bar i,.v4-bar i,.v12-bar i,.vw-bar span{animation-duration:.9s!important}}
 /* 거르기 줄: 개수는 거르는 칸 곁에, 연습하기|시험보기는 언제나 오른쪽 끝 */
 #view-vocab-work .vp3-bar .vp3-n{margin-left:8px!important}
-#view-vocab-work .vp3-bar>.vw-actions{margin-left:auto!important}
+#view-vocab-work .vp3-bar .vw-actions.vw-seg{margin-left:auto!important}
 /* 시험 설정: 크게 둘 것 없이 한 줄씩. 시작 단추는 높이 48 × 폭 126(황금비 1:φ² 약 2.618)으로 고정 */
 :is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-card{padding:24px!important}
 :is(#view-vocab-quiz-home,#vwQuizPane) .quiz-setup-row{display:grid!important;grid-template-columns:96px minmax(0,1fr)!important;align-items:center;gap:8px 16px!important;margin:0 0 16px!important}
@@ -24214,6 +24218,74 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     show(row.dataset.wk, row.dataset.b, row.dataset.ref, row.dataset.g, row.dataset.wi);
   });
   if (list) sweep(list);
+})();
+</script>
+<style id="sj-uline-css">
+/* 단어 밑줄(운영자 2026-12-22): ① 히브리어는 글자 상자가 높아 밑줄이 한참 아래에 떠 있었음 → 글자 바로 밑으로 ② 올리면 읽는 방향으로 스윽 그려지고(히브리어 오른→왼, 나머지 왼→오른) 떠나면 반대쪽으로 걷힘 ③ 누르면 굵게 확정되며 톡 튄다.
+   운영자 PC 는 동작 줄이기라 reduce 에서도 지속시간을 되살린다 */
+.study-view .greek-word::before{transform-origin:100% 50%;transition:transform .34s cubic-bezier(.22,.61,.36,1),opacity .2s ease,height .18s ease,transform-origin 0s!important}
+.study-view .greek-word:hover::before,.study-view .greek-word.active::before{transform-origin:0 50%}
+.study-view .greek-word:dir(rtl)::before,:is(#view-genesis1,.heb-view) .greek-word::before{transform-origin:0 50%}
+.study-view .greek-word:dir(rtl):hover::before,.study-view .greek-word:dir(rtl).active::before,:is(#view-genesis1,.heb-view) .greek-word:hover::before,:is(#view-genesis1,.heb-view) .greek-word.active::before{transform-origin:100% 50%}
+:is(#view-genesis1,.heb-view) .greek-word{line-height:1.5;padding:0 .3em 2px;margin-inline:-.3em .12em}   /* 글자 상자: 위아래는 글자에 맞게 줄이고(1.95em→1.5em), 좌우는 .3em 넓힌다(바깥 간격은 그대로 — 안 겹치게 마이너스 여백) */
+:is(#view-genesis1,.heb-view) .greek-word::before{bottom:-.02em!important;left:.3em;right:.3em}
+.study-view .greek-word:hover::before{opacity:.32}
+.study-view .greek-word.active::before{height:2px;opacity:1}
+@keyframes wordSet{0%{transform:none}35%{transform:scaleY(2.6)}100%{transform:none}}
+.study-view .greek-word.sj-set::before{animation:wordSet .36s cubic-bezier(.34,1.56,.64,1)}
+@media (prefers-reduced-motion:reduce){.study-view .greek-word::before{transition-duration:.34s,.2s,.18s,0s!important}.study-view .greek-word.sj-set::before{animation-duration:.36s!important}}
+</style>
+<script id="sj-uline-js">
+(function () {
+  document.addEventListener('click', function (e) {
+    var w = e.target.closest && e.target.closest('.study-view .greek-word'); if (!w) return;
+    w.classList.remove('sj-set'); void w.offsetWidth; w.classList.add('sj-set');
+    setTimeout(function () { w.classList.remove('sj-set'); }, 420);
+  }, true);
+})();
+</script>
+<style id="sj-fsz-css">
+/* 글꼴 창: 글자 크기 조절 + 목록 스크롤바는 쉬면 서서히 사라진다(운영자 2026-12-22) */
+.font-pop-panel .sj-fsz{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px 16px;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--border-soft)}
+.font-pop-panel .sj-fsz label{font:600 12px var(--sans);color:var(--text-sub)}
+.font-pop-panel .sj-fsz input[type=range]{width:100%;min-width:0;margin:0;height:48px}
+.font-pop-panel .sj-fsz output{min-width:44px;text-align:right;font:12px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-sub)}
+.study-view .greek-line{zoom:var(--rfs,1)}
+.font-pop-panel .fp-list,.font-pop-panel{scrollbar-width:thin;scrollbar-color:transparent transparent;transition:scrollbar-color .6s ease}
+.font-pop-panel .fp-list.sj-sb,.font-pop-panel.sj-sb{scrollbar-color:color-mix(in srgb,var(--text-faint) 70%,transparent) transparent}
+.font-pop-panel .fp-list::-webkit-scrollbar-thumb{background:transparent;transition:background .6s ease}
+.font-pop-panel .fp-list.sj-sb::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--text-faint) 70%,transparent)}
+@media (prefers-reduced-motion:reduce){.font-pop-panel .fp-list,.font-pop-panel{transition-duration:.6s!important}.font-pop-panel .fp-list::-webkit-scrollbar-thumb{transition-duration:.6s!important}}
+</style>
+<script id="sj-fsz-js">
+(function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  function viewOf(panel) { return panel.closest('.study-view'); }
+  function add(panel) {
+    if (panel.__fsz) return; var v = viewOf(panel); if (!v || !v.id) return; panel.__fsz = 1;
+    var key = 'sjRfs:' + v.id, cur = 100;
+    try { cur = Math.min(160, Math.max(70, +localStorage.getItem(key) || 100)); } catch (e) {}
+    var row = document.createElement('div'); row.className = 'sj-fsz';
+    var id = 'sjFsz-' + v.id;
+    row.innerHTML = '<label for="' + id + '"></label><input type="range" id="' + id + '" min="70" max="160" step="5"><output></output>';
+    row.querySelector('label').textContent = T('글자 크기');
+    var r = row.querySelector('input'), o = row.querySelector('output');
+    function apply() { v.style.setProperty('--rfs', String(cur / 100)); r.value = cur; o.textContent = cur + '%'; }
+    r.addEventListener('input', function () { cur = +r.value; apply(); try { localStorage.setItem(key, String(cur)); } catch (e) {} });
+    row.addEventListener('dblclick', function () { cur = 100; apply(); try { localStorage.removeItem(key); } catch (e) {} });
+    apply(); panel.appendChild(row);
+  }
+  function sweep() { document.querySelectorAll('.study-view .font-pop-panel').forEach(add); }
+  sweep(); new MutationObserver(sweep).observe(document.body, { childList: true, subtree: true });
+  // 저장된 크기는 창을 열기 전에도 적용
+  document.querySelectorAll('.study-view').forEach(function (v) { try { var c = +localStorage.getItem('sjRfs:' + v.id); if (c) v.style.setProperty('--rfs', String(Math.min(160, Math.max(70, c)) / 100)); } catch (e) {} });
+  // 스크롤바: 움직일 때만 보이고 1초 뒤 사라진다
+  var tm = new WeakMap();
+  document.addEventListener('scroll', function (e) {
+    var t = e.target; if (!t || !t.classList || !(t.classList.contains('fp-list') || t.classList.contains('font-pop-panel'))) return;
+    t.classList.add('sj-sb'); clearTimeout(tm.get(t)); tm.set(t, setTimeout(function () { t.classList.remove('sj-sb'); }, 1000));
+  }, true);
+  document.addEventListener('pointerenter', function (e) { var t = e.target; if (t && t.classList && t.classList.contains('fp-list')) { t.classList.add('sj-sb'); clearTimeout(tm.get(t)); tm.set(t, setTimeout(function () { t.classList.remove('sj-sb'); }, 1400)); } }, true);
 })();
 </script>
 <script id="sj-nodrag-js">
