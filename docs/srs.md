@@ -46,7 +46,7 @@
 - 90 이상 단어는 연습 카드에서 빠지고 **시험보기로만** 복습한다. 외운 단어는 점수가 마지막 최고점의 95% 아래로 내려오면 시험 복습에 나온다(`masteredDueRatio`).
 - 원 그래프를 누르면 점수 대신 '맞힌 수/시도 수'가 보인다(연습·시험 합친 수). 연습만의 횟수는 따로 저장하지 않는다.
 - 값은 전부 `srs/config.js`(practiceGain · practiceCap · examScore · examStep · examGrowth · perfectAt · masteredDueRatio · examWrongHigh).
-- 하루에 공부할 양: 오늘 복습(복습할 차례인 단어) + 새 단어 10개(`vocabOverview` 의 기존 값). 상한은 아직 따로 두지 않았다.
+- 하루에 공부할 양: 오늘 복습(복습할 차례인 단어) + 새 단어 10개(`vocabOverview` 의 기존 값). 복습할 차례인 단어가 많아도 하루치는 **50개까지**(`VOCAB_DUE_PER_DAY`, 많이 틀린 것부터, 2026-12-22). 새 단어는 10개(`VOCAB_NEW_PER_DAY`). 나머지는 다음 날로 남는다.
 
 ### 예시 한 단어 (μῆνιν, 뜻 쓰기로 복습)
 

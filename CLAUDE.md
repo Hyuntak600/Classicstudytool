@@ -11,19 +11,23 @@
 - **프레임워크 없음.** 순수 HTML/CSS/JS, 빌드 단계 없음. Next.js/React/Vite로 갈아엎지 않는다.
 - 메인 앱은 단일 파일 `shell.html` (약 820KB, 1만 2천 줄+). CSS·JS가 인라인이다.
 - 원문 데이터는 `data/` 폴더의 `*.js` 파일들이며, 챕터를 열 때 `loadChapterData()`가 `<script>` 태그로 동적 로드한다. (`CHAPTER_DATA_IDS`가 변수명↔파일 매핑)
-- 사용자 데이터(단어장·메모·내 번역·시험기록·큐)는 전부 **브라우저 localStorage**. 서버·계정 없음.
-- 정적 호스팅 전제(Cloudflare Pages). 서버 코드 없음.
+- 사용자 데이터(단어장·메모·내 번역·시험기록·큐)의 원본은 **브라우저 localStorage·IndexedDB**. 로그인하지 않아도 앱은 그대로 동작한다.
+- 계정·동기화·결제만 서버가 맡는다: **Cloudflare Worker(`worker/`) + D1(`migrations/`)**, 결제는 Paddle. 규칙은 docs/sync-rules.md, 구조는 docs/backend.md. 정적 파일은 같은 Worker가 올린다(`wrangler.jsonc`).
 
 ## 2. 파일 구조
 
 ```
 shell.html       메인 앱 (SPA형, 뷰 전환은 showView())
 index.html       shell.html로 리다이렉트만 함 (SEO에는 불리 — 3단계에서 정리 대상)
-about.html / privacy.html / contact.html   정책 페이지 3종 (AdSense 심사용)
+about / privacy / contact / terms / refund / security .html   정책 페이지 6종 (배포 때 10개 언어판 생성)
 manifest.json    PWA 매니페스트 (아이콘: img/icon-192.png, icon-512.png, icon-maskable-512.png)
 fonts/           직접 올린 글꼴(woff2 조각 + OFL.txt, fonts/<묶음>.css). `node scripts/fetch_fonts.mjs` 로 다시 받는다. Google Fonts 요청 없음(2026-12-18). docs/font-licenses.md
 sw.js            서비스 워커 "해제용". 예전 설치분 정리용이므로 **지우지 말 것**
 data/            작품·권별 분석 데이터 *.js  (Claude Code가 직접 확인할 것)
+worker/ migrations/   계정·동기화·결제 서버(Worker, D1 표 0001~0008). 배포는 운영자 확인 뒤
+srs/             암기 점수 규칙(config.js·model.js). 고친 뒤 `node scripts/srs_inline.mjs` 로 shell.html 에 복사
+i18n/            화면 문구 10개 언어 사전(§6 2단계 절차)
+tests/ docs/     `npm test`(80개) · 규칙·검토·조사 문서(docs/research/ 에 수요·달력·수익 조사)
 classics_data_generation_prompt.md   6개 작품 공통 데이터 생성 규격 (v5)
 iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스어 전용)
 ```

@@ -56,7 +56,7 @@
 
 아래 값은 학습 본문과 별개인 기기 설정·편집 도구 자료다. 기존 데이터 백업에는 함께 들어갈 수 있지만, 기본 설계에서는 계정 동기화하지 않는다.
 
-- 화면·서체 설정: `uiLang`, `theme`, `hebrewFontChoice`, 스크립트별 동적 글꼴 선택 키, `readFontScale`, `sjZoom`, `sjViewSize`
+- 화면·서체 설정: `uiLang`, `theme`, `hebrewFontChoice`, 스크립트별 동적 글꼴 선택 키, (`readFontScale` 은 2026-12-22 글씨 크기 슬라이더를 없애며 앱이 지운다), `sjZoom`, `sjViewSize`
 - 서재·그림 선택: `shelfCover`, `galleryBg`, `artChoice`, `artSections`; 예전 `presetArt`는 현재 `artChoice`로 옮긴 뒤 제거하는 마이그레이션 코드가 있다.
 - 인용 설정: `sjCiteStyle`, `sjCiteTr`, `sjCiteName`
 - 정보 추가 창: `aiQueues`(코딩 큐와 `|plain` 원문 큐는 별도), `aiPlainLast`, `aiSpec`, `aiPickByHow`, `aiLastPick`, `aiHow`, `aiNumMulti`, `userLinesExported`
