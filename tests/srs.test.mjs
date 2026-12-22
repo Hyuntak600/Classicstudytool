@@ -21,7 +21,20 @@ const H = 3600000;
 const J = x => JSON.parse(JSON.stringify(x));   // vm 안에서 만든 객체를 비교할 수 있게
 const rev = (st, g, type, t, dev = 'dA') => srsReview(st, g, type, t, dev).st;
 
-/* ---------- 계산 ---------- */
+/* ---------- 계산 ---------- */
+// 로그인 흉내(2026-12-23): 로그인하면 계정 공간으로 들어가려고 켜짐 신호를 적고 화면을 다시 불러온다. 시험에서는 다시 불러온 뒤의 상태(sjSyncOn·sjSyncState)를 만들고 첫 동기화를 한다.
+async function signIn(A) {
+  let reloaded = 0; A.location = A.location || {}; A.location.reload = () => { reloaded++; };
+  A.SJ_sync.devLogin();   // 다시 불러오느라 끝나지 않는 약속이라 기다리지 않는다
+  for (let i = 0; i < 200 && !reloaded; i++) await new Promise(r => setTimeout(r, 5));
+  if (!reloaded) throw new Error('다시 불러오기가 불리지 않음');
+  const nx = A.localStorage.getItem('sjSpaceNext'); if (nx) { A.localStorage.setItem('sjSyncState', nx); A.localStorage.removeItem('sjSpaceNext'); }
+  A.localStorage.removeItem('sjAskUpload');
+  // 이 시험 기기의 자료를 '계정 공간에 이미 있는 자료'처럼 서버에 올린다(동기화 규칙만 검사한다. 기기 공간→계정 공간 이동은 tests/space.test.mjs)
+  A.SJ_sync.markAll();
+  return A.SJ_sync.now();
+}
+
 test('shell.html 의 점수 계산 사본이 srs/config.js·model.js 와 같다', () => {
   const a = SHELL.indexOf(START), b = SHELL.indexOf(END);
   assert.ok(a > 0 && b > a);
@@ -371,7 +384,7 @@ test('Pro 두 기기: 무료 때 쌓은 점수도 첫 동기화에 올라가고,
   const jarA = {}, A = makeApp(env, jarA, { seed: { vocabData: JSON.stringify({ iliad: { 1: [W] } }) } });
   await ready(A);
   A.SJ_score.record('iliad', 1, W, 1, 'g2k'); A.SJ_score.record('iliad', 1, W, 0, 'g2k'); A.SJ_score.record('iliad', 1, W, 1, 'k2g');
-  const r = await A.SJ_sync.devLogin();   // 무료 → 로그인: 첫 동기화
+  const r = await signIn(A);   // 무료 → 로그인: 첫 동기화
   assert.ok(r.pushed > 0, JSON.stringify(r));
   const row = await env.DB.prepare('SELECT v FROM user_kv WHERE k = ?').bind(ROWK).first();
   assert.ok(row && row.v.startsWith('['), '서버에 점수 행이 있다');
@@ -405,7 +418,7 @@ test('옛 버전 앱과 섞여도: 옛 앱은 점수 행을 받아도 깨지지 
   const jarA = {}, A = makeApp(env, jarA, { seed: { vocabData: JSON.stringify({ iliad: { 1: [W] } }), 'memo::x::0': '메모' } });
   await ready(A);
   A.SJ_score.record('iliad', 1, W, 1, 'g2k');
-  await A.SJ_sync.devLogin();
+  await signIn(A);
   const O = makeApp(env, { cookie: jarA.cookie }, { oldApp: true, seed: { sjSyncOn: '1', sjSyncState: JSON.stringify({ cursor: 0 }) } });
   await O.SJ_sync.now();
   assert.equal(O.localStorage.getItem('memo::x::0'), '메모', '다른 자료는 그대로 받음');

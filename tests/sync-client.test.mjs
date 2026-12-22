@@ -17,6 +17,19 @@ function scriptById(id) {
   const a = SHELL.indexOf(`<script id="${id}">`), b = SHELL.indexOf('</script>', a);
   return SHELL.slice(a + `<script id="${id}">`.length, b);
 }
+
+// 로그인 흉내(2026-12-23): 로그인하면 계정 공간으로 들어가려고 켜짐 신호를 적고 화면을 다시 불러온다. 시험에서는 다시 불러온 뒤의 상태(sjSyncOn·sjSyncState)를 만들고 첫 동기화를 한다.
+async function signIn(A) {
+  let reloaded = 0; A.location = A.location || {}; A.location.reload = () => { reloaded++; };
+  A.SJ_sync.devLogin();   // 다시 불러오느라 끝나지 않는 약속이라 기다리지 않는다
+  for (let i = 0; i < 200 && !reloaded; i++) await new Promise(r => setTimeout(r, 5));
+  if (!reloaded) throw new Error('다시 불러오기가 불리지 않음');
+  const nx = A.localStorage.getItem('sjSpaceNext'); if (nx) { A.localStorage.setItem('sjSyncState', nx); A.localStorage.removeItem('sjSpaceNext'); }
+  A.localStorage.removeItem('sjAskUpload');
+  // 이 시험 기기의 자료를 '계정 공간에 이미 있는 자료'처럼 서버에 올린다(동기화 규칙만 검사한다. 기기 공간→계정 공간 이동은 tests/space.test.mjs)
+  A.SJ_sync.markAll();
+  return A.SJ_sync.now();
+}
 
 test('shell.html 의 키 규칙 복사본이 worker/sync-keys.js 와 같다', () => {
   const s = scriptById('sj-sync-js');
@@ -87,7 +100,7 @@ test('기기 두 대: 올리고 받기, 수정·삭제, 설정 키는 안 감', 
   A.localStorage.setItem('aiGem', JSON.stringify({ key: 'secret' }));
   A.localStorage.setItem('sjMig_m14ref1', '1');
   A.__ulStr = JSON.stringify({ linesIliad: { 'Iliad 1.1': { ref: 'Iliad 1.1', trans: '수정' } } }); A.__ulVer = 1;
-  const r = await A.SJ_sync.devLogin();
+  const r = await signIn(A);
   assert.ok(r.pushed > 0, JSON.stringify(r));
 
   // B 는 같은 계정(쿠키 공유)으로 빈 기기에서 시작
@@ -132,7 +145,7 @@ test('자동 동기화: 인터넷이 없으면 요청하지 않고 올릴 것을
   const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
   const nav = { onLine: true }, on = {};
   const A = makeDevice(env, {}, { navigator: nav, addEventListener: (t, f) => { (on[t] = on[t] || []).push(f); } });
-  await A.SJ_sync.devLogin();
+  await signIn(A);
   nav.onLine = false;
   let calls = 0; const f = A.fetch; A.fetch = (...a) => { calls++; return f(...a); };
   A.localStorage.setItem('memo::x::0', '비행기에서 쓴 메모');
@@ -152,7 +165,7 @@ test('자동 동기화: 인터넷이 없으면 요청하지 않고 올릴 것을
 test('자동 동기화: 연결이 끊겨 실패하면 잠시 뒤 스스로 다시 시도한다', async () => {
   const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
   const A = makeDevice(env, {});
-  await A.SJ_sync.devLogin();
+  await signIn(A);
   const f = A.fetch; let fail = 1;
   A.fetch = (...a) => fail-- > 0 ? Promise.reject(new TypeError('Failed to fetch')) : f(...a);
   A.localStorage.setItem('memo::y::0', '끊겼다 이어짐');
@@ -170,7 +183,7 @@ test('앱을 다시 열어도 그대로인 수정본은 다시 나눠 올리지 
   const words = []; for (let i = 0; i < 1500; i++) words.push({ ref: 'Iliad 1.' + i, idx: 0, w: 'λόγος' + i, savedAt: i });
   A.localStorage.setItem('vocabData', JSON.stringify({ iliad: { 1: words } }));
   A.__ulStr = JSON.stringify({ linesIliad: { 'Iliad 1.1': { ref: 'Iliad 1.1', trans: '수정' } } }); A.__ulVer = 1;
-  await A.SJ_sync.devLogin();
+  await signIn(A);
 
   // 같은 기기를 다시 연 것처럼: 판 번호는 처음부터지만 글은 그대로 → 올릴 행 0
   const A2 = makeDevice(env, jarA);

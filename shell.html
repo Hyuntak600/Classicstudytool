@@ -231,6 +231,78 @@ shell.html 안에 전혀 없고 오직 data/data-lines(챕터명).js 안에만 �
 <head>
 <meta charset="UTF-8">
 <script>window.__SJ_BUILD='dev';window.__SJ_V=function(){var b=window.__SJ_BUILD;return b&&b!=='dev'?'?v='+b:''};</script>
+<script id="sj-space-boot">
+/* 기기 공간 / 계정 공간 (운영자 확정 2026-12-23, docs/sync-rules.md §0). 앱 코드가 저장소를 읽기 전에 맨 먼저 돌아, 동기화 켜짐(sjSyncOn)에 맞춰 공간을 바꾼다.
+   - 로그인(켜짐): 기기 자료(동기화 대상 localStorage 키)를 sjSpaceDev:: 로 따로 보관 → 확인 → 원래 자리를 비운다. IndexedDB 는 계정 전용 새 이름을 쓴다(기기 DB 는 손대지 않음)
+   - 로그아웃(꺼짐): 계정 임시 사본을 지우고 보관해 둔 기기 자료를 되돌린다. 계정 전용 DB 는 지운다
+   - 보관하다 저장 공간이 모자라면 바꾸지 않고 기기 공간을 그대로 둔다(sjSpaceErr) */
+(function () {
+  var LS; try { LS = window.localStorage; LS.getItem('x'); } catch (e) { return; }
+  var ACTIVE = 'sjSpaceActive', DBA = 'sjDbA', DBD = 'sjDbD', STASH = 'sjSpaceDev::', BASE = 'classicsUserData';
+  var PREFIX = ['memo::', 'memoc::', 'memof::', 'scan::', 'mytrans::'];
+  var KEYS = ['vocabData', 'vocabQuizSessions', 'vocabMemorized', 'vocabSrs', 'vocabScore', 'vocabLog', 'bookmarks', 'readPos', 'userLines', 'readState'];
+  var INTERNAL = ['sjSyncState', 'sjSyncDirty', 'sjSyncDirtyAt', 'sjSyncWhole', 'sjLastSync', 'sjScoreResync'];
+  function isSp(k) { return KEYS.indexOf(k) >= 0 || PREFIX.some(function (p) { return k.indexOf(p) === 0; }); }
+  function isInt(k) { return INTERNAL.indexOf(k) >= 0 || k.indexOf('sjOther::') === 0; }
+  function keys() { var a = []; for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k) a.push(k); } return a; }
+  function rand() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
+  function junk(n) { try { var g = JSON.parse(LS.getItem('sjDbJunk') || '[]'); if (g.indexOf(n) < 0) g.push(n); LS.setItem('sjDbJunk', JSON.stringify(g)); } catch (e) {} }
+  function applyNext() { var n = LS.getItem('sjSpaceNext'); if (n) { LS.setItem('sjSyncState', n); LS.removeItem('sjSpaceNext'); } }
+  function enter(ks) {   // 계정 공간으로: 새 DB 이름, 기기 쪽 원래 자리 비우기, 새 계정의 처음 상태
+    var old = LS.getItem(DBA);
+    LS.setItem(ACTIVE, 'acct');
+    if (old && old !== LS.getItem(DBD)) junk(old);
+    LS.setItem(DBA, BASE + '@a' + rand());
+    ks.forEach(function (k) { LS.removeItem(k); });
+    keys().filter(isInt).forEach(function (k) { LS.removeItem(k); });
+    applyNext(); LS.removeItem('sjSpaceReset'); LS.setItem('sjSpaceFresh', '1');
+  }
+  function toAcct() {
+    var ks = keys().filter(isSp), done = [];
+    keys().filter(function (k) { return k.indexOf(STASH) === 0; }).forEach(function (k) { LS.removeItem(k); });   // 지난번 찌꺼기
+    try {
+      ks.forEach(function (k) { LS.setItem(STASH + k, LS.getItem(k)); done.push(k); });
+      ks.forEach(function (k) { if (LS.getItem(STASH + k) !== LS.getItem(k)) throw new Error('verify'); });
+    } catch (e) {   // 보관하지 못했다(저장 공간 부족 등): 아무것도 바꾸지 않고 기기 공간에 둔다
+      done.forEach(function (k) { try { LS.removeItem(STASH + k); } catch (x) {} });
+      try { LS.removeItem('sjSyncOn'); LS.removeItem('sjSpaceNext'); LS.setItem('sjSpaceErr', 'stash'); } catch (x) {}
+      return;
+    }
+    enter(ks);
+  }
+  function toDevice() {
+    var old = LS.getItem(DBA);
+    keys().filter(function (k) { return isSp(k) || isInt(k); }).forEach(function (k) { LS.removeItem(k); });
+    var back = keys().filter(function (k) { return k.indexOf(STASH) === 0; });
+    try { back.forEach(function (k) { LS.setItem(k.slice(STASH.length), LS.getItem(k)); }); back.forEach(function (k) { LS.removeItem(k); }); }
+    catch (e) { try { LS.setItem('sjSpaceErr', 'restore'); } catch (x) {} }   // 보관분은 지우지 않았으므로 다음에 다시 시도할 수 있다
+    LS.setItem(ACTIVE, 'device');
+    if (old && old !== LS.getItem(DBD)) junk(old);
+    LS.setItem(DBA, BASE + '@a' + rand());
+    LS.removeItem('sjSpaceFresh'); LS.removeItem('sjAskUpload'); LS.removeItem('sjSpaceNext'); LS.removeItem('sjSpaceReset');
+  }
+  try {
+    var want = LS.getItem('sjSyncOn') === '1' ? 'acct' : 'device', have = LS.getItem(ACTIVE);
+    if (!have) {   // 처음: 지금 상태를 그대로 그 공간으로 본다(이미 동기화 중인 사람의 자료는 계정 공간으로 이어 받는다 — 지워지는 것 없음)
+      if (want === 'acct') { LS.setItem(ACTIVE, 'acct'); LS.setItem(DBA, BASE); LS.setItem(DBD, BASE + '@d'); }
+      else { LS.setItem(ACTIVE, 'device'); LS.setItem(DBD, BASE); LS.setItem(DBA, BASE + '@a' + rand()); }
+      have = LS.getItem(ACTIVE);
+    }
+    if (have === 'device' && want === 'acct') toAcct();
+    else if (have === 'acct' && want === 'device') toDevice();
+    else if (have === 'acct' && LS.getItem('sjSpaceReset') === '1') enter(keys().filter(isSp));
+    window.__SJ_SPACE = LS.getItem(ACTIVE);
+    window.__SJ_DB = function (b) { if (b !== BASE) return b; try { return LS.getItem(LS.getItem(ACTIVE) === 'acct' ? DBA : DBD) || BASE; } catch (e) { return BASE; } };
+    // 쓰지 않는 예전 계정 DB 지우기(열려 있는 연결이 없는 지금이 가장 안전)
+    var g = []; try { g = JSON.parse(LS.getItem('sjDbJunk') || '[]'); } catch (e) {}
+    if (g.length && window.indexedDB) {
+      var cur = [LS.getItem(DBA), LS.getItem(DBD)], left = [];
+      g.forEach(function (n) { if (cur.indexOf(n) >= 0) return; try { var q = indexedDB.deleteDatabase(n); q.onerror = q.onblocked = function () { try { var l = JSON.parse(LS.getItem('sjDbJunk') || '[]'); if (l.indexOf(n) < 0) l.push(n); LS.setItem('sjDbJunk', JSON.stringify(l)); } catch (e) {} }; } catch (e) { left.push(n); } });
+      LS.setItem('sjDbJunk', JSON.stringify(left));
+    }
+  } catch (e) { window.__SJ_DB = function (b) { return b; }; }
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <style id="sj-boot-css">
 /* 첫 화면: 새 디자인(파일 끝의 패치)이 다 적용될 때까지 옛 모습을 보이지 않게 가린다 */
@@ -6223,7 +6295,7 @@ var __ulVer = 0;   // 수정본이 저장될 때마다 올라가는 번호 (정�
 var __ulStr = null, __ulReady = false, __ulLS = false, __ulErr = false, __ulT = 0, __ulDirtyFlag = false, __ulBusy = Promise.resolve();
 const __ulWaiters = [];
 function __ulWhenReady(f) { if (__ulReady) f(); else __ulWaiters.push(f); }
-function __ulIdb() { return new Promise((res, rej) => { if (!window.indexedDB) { rej(new Error('no idb')); return; } const q = indexedDB.open('classicsUserData', 1); q.onupgradeneeded = () => { q.result.createObjectStore('kv'); }; q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); }
+function __ulIdb() { return new Promise((res, rej) => { if (!window.indexedDB) { rej(new Error('no idb')); return; } const q = indexedDB.open(window.__SJ_DB ? __SJ_DB('classicsUserData') : 'classicsUserData', 1); q.onupgradeneeded = () => { q.result.createObjectStore('kv'); }; q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); }
 async function __ulPut(str) { const d = await __ulIdb(); try { await new Promise((res, rej) => { const t = d.transaction('kv', 'readwrite'); t.objectStore('kv').put(str, USER_LINES_KEY); t.oncomplete = () => res(); t.onerror = () => rej(t.error); t.onabort = () => rej(t.error); }); } finally { d.close(); } }
 async function __ulGet() { const d = await __ulIdb(); try { const v = await new Promise((res, rej) => { const q = d.transaction('kv').objectStore('kv').get(USER_LINES_KEY); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); return typeof v === 'string' ? v : null; } finally { d.close(); } }
 function __ulFlush() {   // 모아 둔 수정본을 지금 IndexedDB에 쓴다. 끝나면 resolve되는 Promise
@@ -9123,7 +9195,7 @@ const BACKUP_NEVER = ['__quota_probe__', 'sjDev'];   // sjDev: 기기 ID(암기 
 function collectBackupData() {
   const data = {};
   for (let i = 0; i < localStorage.length; i++) {
-    const key = localStorage.key(i); if (key == null || BACKUP_NEVER.indexOf(key) >= 0) continue;
+    const key = localStorage.key(i); if (key == null || BACKUP_NEVER.indexOf(key) >= 0 || key.indexOf('sjSpace') === 0 || key.indexOf('sjDb') === 0) continue;
     let val = localStorage.getItem(key);
     if (key === 'aiGem') { try { const o = JSON.parse(val); delete o.key; val = JSON.stringify(o); } catch (e) {} }   // API 키는 백업 파일에 넣지 않는다
     data[key] = val;
@@ -20931,6 +21003,7 @@ function merged(localV, serverV, v) {
     busy = pull().then(function (j) { if (j && j.__status && j.__status !== 200) return { error: j.__status }; return push(); }).catch(function (e) { console.warn('[sync] 실패(다음에 다시 시도)', e); return { error: String(e) }; })
       .then(function (r) {
         busy = null; r = r || {}; r.got = gotN; retry(r);
+        if (!r.error && !r.stopped) setTimeout(maybeAskUpload, 400);
         if (!r.error && !r.stopped) { try { rawSet.call(LS, 'sjLastSync', String(Date.now())); } catch (e) {} }   // 동기화 대상 키가 아니라 서버로 가지 않음
         if (keptN) { r.kept = keptN; if (window.SJ_notify) SJ_notify(SJ_f('두 기기에서 고친 메모·번역 {0}개가 있어서, 덮인 쪽을 남겨 뒀어요. 내 계정에서 볼 수 있어요.', keptN)); keptN = 0; }
         return r;
@@ -20943,6 +21016,149 @@ function merged(localV, serverV, v) {
     for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && isSyncedStorageKey(k)) dirty[k] = 1; }
     dirty[USER_LINES_KEY] = 1; dirty[SCORE_KEY] = 1; saveDirty();
   }
+  // ---------- 기기 공간 · 계정 공간 (운영자 확정 2026-12-23, docs/sync-rules.md §0) ----------
+  // 공간을 바꾸는 일은 앱이 켜질 때 맨 먼저 도는 sj-space-boot 가 한다. 여기서는 켜기·끄기 신호(sjSyncOn)를 바꾸고 다시 불러온다.
+  var STASH = 'sjSpaceDev::';
+  function deviceKeys() { var a = []; for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && k.indexOf(STASH) === 0) a.push(k); } return a; }
+  function readDeviceIdb() {   // 로그인 전 기기 공간의 수정본·암기 점수(IndexedDB). 없는 DB 는 새로 만들지 않는다
+    var name = LS.getItem('sjDbD') || 'classicsUserData';
+    return new Promise(function (res) {
+      if (!window.indexedDB) return res({});
+      var q; try { q = indexedDB.open(name, 1); } catch (e) { return res({}); }
+      q.onupgradeneeded = function () { try { q.transaction.abort(); } catch (e) {} };
+      q.onerror = function () { res({}); }; q.onblocked = function () { res({}); };
+      q.onsuccess = function () {
+        var d = q.result, out = {}, n = 2;
+        function fin() { if (!--n) { try { d.close(); } catch (e) {} res(out); } }
+        try {
+          var os = d.transaction('kv').objectStore('kv');
+          ['userLines', SCORE_KEY].forEach(function (k) { var g = os.get(k); g.onsuccess = function () { var v = g.result; if (v != null) out[k] = typeof v === 'string' ? v : JSON.stringify(v); fin(); }; g.onerror = fin; });
+        } catch (e) { try { d.close(); } catch (x) {} res(out); }
+      };
+    });
+  }
+  function deviceData() {
+    var d = {};
+    deviceKeys().forEach(function (sk) { var b = sk.slice(STASH.length); if (isSyncedStorageKey(b) && b !== SCORE_KEY) d[b] = LS.getItem(sk); });
+    return readDeviceIdb().then(function (o) { if (o.userLines) d.userLines = o.userLines; if (o[SCORE_KEY]) d[SCORE_KEY] = o[SCORE_KEY]; return d; });
+  }
+  function deviceRows() { return deviceData().then(function (d) { return splitStorage(d).rows; }); }
+  // 이 앱의 창(브라우저 confirm 대신). 닫기·Esc 는 '아니요'
+  function askBox(o) {
+    return new Promise(function (res) {
+      var d = document.createElement('dialog'); d.className = 'sj-ask';
+      var h = document.createElement('h2'); h.textContent = T(o.title); d.appendChild(h);
+      var b = document.createElement('div'); b.className = 'sj-ask-b';
+      (o.body || []).forEach(function (t) { var p = document.createElement('p'); p.textContent = t; b.appendChild(p); }); d.appendChild(b);
+      var a = document.createElement('div'); a.className = 'sj-ask-a';
+      function done(v) { try { d.close(); } catch (e) {} if (d.parentNode) d.parentNode.removeChild(d); res(v); }
+      var no = document.createElement('button'); no.type = 'button'; no.className = 'sj-ask-no'; no.textContent = T(o.no); no.onclick = function () { done(false); };
+      var ok = document.createElement('button'); ok.type = 'button'; ok.className = 'sj-ask-ok' + (o.danger ? ' danger' : ''); ok.textContent = T(o.ok); ok.onclick = function () { done(true); };
+      a.appendChild(no); a.appendChild(ok); d.appendChild(a);
+      d.addEventListener('cancel', function (e) { e.preventDefault(); done(false); });
+      document.body.appendChild(d); if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+      setTimeout(function () { (o.danger ? no : ok).focus(); }, 30);
+    });
+  }
+  // 기기 → 계정: 보관해 둔 기기 자료를 서버로 복사하고 이 화면(계정 공간)에도 합친다. 기기 공간 자료는 지우지 않는다. 같은 키는 기기 값이 이긴다
+  function uploadDevice() {
+    return deviceData().then(function (data) {
+      var rows = splitStorage(data).rows;
+      if (!rows.length) return { pushed: 0 };
+      return loadShadow().then(function () {
+        var i = 0, pushed = 0;
+        function next() {
+          if (i >= rows.length) return { pushed: pushed };
+          var chunk = [], bytes = 0;
+          while (i < rows.length && chunk.length < CHUNK_ITEMS) {
+            var r = rows[i];
+            if (r.v && r.v.length > MAX_VALUE) { i++; continue; }
+            var n = r.k.length + (r.v ? r.v.length : 0) + 40;
+            if (chunk.length && bytes + n > CHUNK_BYTES) break;
+            chunk.push(r); bytes += n; i++;
+          }
+          if (!chunk.length) return next();
+          return api('POST', '/api/sync', { mig: migFlags(), items: chunk }).then(function (j) {
+            if (j.__status !== 200) return { error: j.__status };
+            var groups = {};
+            chunk.forEach(function (r) { var head = r.k.indexOf(SEP) < 0 ? r.k : r.k.split(SEP)[0]; (groups[head] = groups[head] || []).push({ k: r.k, v: r.v }); });
+            Object.keys(groups).forEach(function (h) { try { applyRows(h, groups[h]); } catch (e) {} });
+            var st = state(); if (st.cursor === j.rev - 1) { st.cursor = j.rev; saveState(st); }
+            pushed += chunk.length; return next();
+          });
+        }
+        return next();
+      }).then(function (r) { saveShadow(); return r; });
+    });
+  }
+  function reportUpload(r) {
+    if (!r || r.error) notify('올리지 못했어요. 잠시 뒤 다시 해 주세요.'); else notify('올렸어요.');
+    try { var v = document.getElementById('view-account'); if (v && v.classList.contains('active') && dlg) render(true); } catch (e) {}
+  }
+  var asking = false;
+  function maybeAskUpload() {   // 로그인 뒤 처음 서버와 맞춘 다음, 이 기기 자료가 있으면 한 번만 묻는다
+    if (asking || LS.getItem('sjAskUpload') !== '1' || !on() || !LS.getItem('sjLastSync')) return Promise.resolve();
+    asking = true;
+    return deviceRows().then(function (rows) {
+      if (!rows.length) { rawRemove.call(LS, 'sjAskUpload'); asking = false; return; }
+      return askBox({ title: '계정에 올릴까요?', body: [F('이 기기에 로그인 전 학습 자료 {0}개가 있어요.', rows.length), T('올리면 다른 기기에서도 볼 수 있어요. 올리지 않으면 이 기기 자료는 그대로 따로 두고, 로그아웃하면 다시 볼 수 있어요.')], ok: '올리기', no: '올리지 않기' }).then(function (yes) {
+        rawRemove.call(LS, 'sjAskUpload'); asking = false;
+        if (!yes) return;
+        return uploadDevice().then(reportUpload);
+      });
+    }).catch(function () { asking = false; });
+  }
+  // 계정 공간으로: 켜짐 신호와 새 계정 상태를 적어 두고 다시 불러온다(맨 앞의 sj-space-boot 가 공간을 바꾼다)
+  function enterAccount(me) {
+    var st = state();
+    if (on() && st.userId && st.userId !== me.userId) rawSet.call(LS, 'sjSpaceReset', '1');   // 다른 계정이 남긴 임시 사본은 비운다
+    rawSet.call(LS, 'sjSpaceNext', JSON.stringify({ userId: me.userId, cursor: 0 }));
+    rawSet.call(LS, 'sjAskUpload', '1');
+    rawSet.call(LS, ON_KEY, '1');
+    location.reload();
+    return new Promise(function () {});
+  }
+  // 로그아웃: 못 올린 변경이 없으면 바로, 있으면 앱 창으로 알리고 고르게 한다. 끝나면 다시 불러와 기기 공간으로 돌아간다
+  function doLogout() {
+    if (offline()) { notify('인터넷에 연결된 뒤에 로그아웃할 수 있어요.'); return Promise.resolve({ cancelled: true }); }
+    function go() {
+      clearTimeout(timer);
+      return api('POST', '/api/auth/logout', {}).then(function () {
+        rawRemove.call(LS, ON_KEY); rawSet.call(LS, 'sjSpaceNote', 'logout');
+        location.reload(); return new Promise(function () {});
+      }, function () { notify('로그아웃하지 못했어요. 잠시 뒤 다시 해 주세요.'); return { error: true }; });
+    }
+    if (!on()) return go();
+    return sync().then(function (r) {
+      var pending = Object.keys(dirty).length || changedIdb();
+      if (!pending && !(r && (r.error || r.stopped))) return go();
+      return askBox({ title: '아직 올리지 못한 변경이 있어요', body: [T('지금 로그아웃하면 올라가지 않은 변경은 사라져요. 그래도 로그아웃할까요?')], ok: '그래도 로그아웃', no: '취소', danger: true }).then(function (yes) { return yes ? go() : { cancelled: true }; });
+    });
+  }
+  // 로그인 중 오프라인: 앱 안 띠로 알린다(계정 자료를 못 받았으면 더 분명하게)
+  function offBar() {
+    var bar = document.getElementById('sjOffBar'), show = on() && offline();
+    if (!show) { if (bar) bar.hidden = true; return; }
+    if (!document.body) return;
+    if (!bar) { bar = document.createElement('div'); bar.id = 'sjOffBar'; bar.setAttribute('role', 'status'); document.body.appendChild(bar); }
+    bar.textContent = T(LS.getItem('sjLastSync') ? '오프라인이에요. 연결되면 자동으로 올라가요. 그 전에 이 기기의 브라우저 저장소를 지우면 올리지 못한 변경이 사라질 수 있어요.' : '오프라인이에요. 계정 자료를 아직 받지 못했어요. 이 상태에서 적은 내용은 연결되기 전에 앱을 닫거나 로그아웃하면 사라질 수 있어요.');
+    bar.hidden = false;
+  }
+  (function () {
+    var note = LS.getItem('sjSpaceNote'), err = LS.getItem('sjSpaceErr');
+    if (note) rawRemove.call(LS, 'sjSpaceNote'); if (err) rawRemove.call(LS, 'sjSpaceErr');
+    if (note || err) setTimeout(function () {
+      if (err) notify(err === 'stash' ? '이 기기의 저장 공간이 부족해서 계정을 열지 못했어요. 이 기기 자료는 그대로예요.' : '이 기기 자료를 되돌리지 못했어요. 저장 공간을 확인해 주세요.');
+      else if (note === 'logout') notify('로그아웃했어요.'); else if (note === 'deleted') notify('계정을 지웠어요.');
+    }, 1200);
+    if (LS.getItem('sjSpaceFresh') === '1' && on()) {   // 방금 계정 공간으로 들어옴: 서버에서 계정 자료를 받는다(기기 자료는 따로 보관 중)
+      rawRemove.call(LS, 'sjSpaceFresh'); shadow = {}; saveShadow(); stopped = '';
+      setTimeout(function () {
+        sync().then(function (r) { if (r && (r.offline || r.error)) return; return api('GET', '/api/me').then(function (me) { if (me.__status === 200 && !me.idSet) nickStep(); }); });
+      }, 700);
+    }
+    setTimeout(offBar, 1500); if (typeof addEventListener === 'function') { addEventListener('offline', offBar); addEventListener('online', offBar); }
+  })();
   window.SJ_sync = {
     status: function () { return { on: on(), state: state(), dirty: Object.keys(dirty), stopped: stopped, full: full, capped: capped }; },
     // 덮인 메모·내 번역 목록 [{k, v, at}]
@@ -20965,15 +21181,17 @@ function merged(localV, serverV, v) {
     devLogin: function () {
       return api('POST', '/api/dev/login', {}).then(function (j) {
         if (j.__status !== 200) { console.warn('[sync] 시험 로그인 실패', j.__status); return j; }
-        rawSet.call(LS, ON_KEY, '1'); saveState({ userId: j.userId, cursor: 0 }); shadow = {}; saveShadow(); stopped = ''; markAll();
-        return sync();
+        return enterAccount({ userId: j.userId });
       });
     },
     // 2단계: Google·Facebook 로그인. 돌아오면 아래 sjLogin=ok 처리에서 동기화를 켠다
     // tv = 동의한 약관 버전. 서버는 tv 없는 로그인을 받지 않는다(동의 창을 거쳐야 함)
     login: function (provider) { location.href = '/api/auth/' + encodeURIComponent(provider) + '/start?tv=' + TERMS_VER + '&return=' + encodeURIComponent(location.pathname + location.search); },
     off: function () { rawRemove.call(LS, ON_KEY); clearTimeout(timer); return api('POST', '/api/auth/logout', {}); },
-    deleteAccount: function () { return api('DELETE', '/api/account', {}).then(function (j) { if (j.__status === 200) { rawRemove.call(LS, ON_KEY); clearTimeout(timer); } return j; }); }
+    logout: doLogout,
+    markAll: markAll,
+    uploadDevice: uploadDevice,
+    deleteAccount: function () { return api('DELETE', '/api/account', {}).then(function (j) { if (j.__status === 200) { rawRemove.call(LS, ON_KEY); clearTimeout(timer); rawSet.call(LS, 'sjSpaceNote', 'deleted'); } return j; }); }
   };
   // 로그인에서 돌아옴(?sjLogin=ok|fail): 주소에서 표시를 지우고, 성공이면 이 계정으로 동기화를 켠다.
   // 처음이면 이 기기 자료를 모두 올려 보고 서버 자료를 받는다(1단계 규칙). 다른 계정이었으면 기록을 새로 시작한다.
@@ -20986,14 +21204,10 @@ function merged(localV, serverV, v) {
     api('GET', '/api/me').then(function (me) {
       if (me.__status !== 200) return;
       var st = state();
-      // 아이디(닉네임)를 아직 안 정했으면 동기화를 켠 뒤 정하게 한다(2026-12-22: 닉네임 = 겹치지 않는 아이디, 가입 때 한 번)
-      var fresh = !me.idSet;   // 아이디(닉네임)를 아직 안 정한 계정이면 가입 마무리 창을 연다
-      var then = function (r) { if (fresh) setTimeout(function () { nickStep(); }, 300); return r; };
-      if (on() && st.userId === me.userId) return sync().then(then);
-      // 묻는 것은 '이 기기가 다른 계정으로 동기화한 적이 있을 때'뿐이다(남의 자료가 이 계정에 섞이는 것을 막으려고). 같은 계정으로 다시 로그인하거나 처음 로그인이면 묻지 않고 합친다(운영자 2026-12-22)
-      var other = !!(st.userId && st.userId !== me.userId);
-      saveState({ userId: me.userId, cursor: 0 });
-      return turnOn(true, other).then(then);
+      if (on() && st.userId === me.userId) {   // 같은 계정으로 다시 로그인: 이미 계정 공간이다
+        return sync().then(function (r) { if (!me.idSet) setTimeout(function () { nickStep(); }, 300); return r; });
+      }
+      return enterAccount(me);   // 새 로그인(다른 계정 포함): 공간을 바꾸려고 켜고 다시 불러온다. 닉네임 정하기는 다시 열린 뒤에
     });
   })();
   // ---------- 내 계정 (2026-12-21) ----------
@@ -21003,13 +21217,12 @@ function merged(localV, serverV, v) {
   function F(k) { return window.SJ_f ? SJ_f.apply(null, arguments) : k; }
   function notify(x) { if (window.SJ_notify) SJ_notify(T(x)); else console.info(x); }
   function localCount() { var n = 0; for (var i = 0; i < LS.length; i++) { var k = LS.key(i); if (k && isSyncedStorageKey(k) && k !== USER_LINES_KEY) n++; } var u = ulString(); if (u && u !== '{}') n++; return n; }
-  // 동기화 켜기: 이 기기에 자료가 있으면 합칠지 먼저 묻는다(처음 합치기). 아니라고 하면 로그인만 된 채로 둔다.
+  // 계정 공간 켜기(2026-12-23): 로그인된 채로 이 기기가 아직 계정 자료를 쓰지 않을 때(예전 버전에서 합치기를 거절한 경우 등) 계정 공간으로 들어간다.
   function turnOn(fromLogin, ask) {
-    var n = localCount();
-    if (n && ask && !confirm(F('이 기기의 학습 자료 {0}개를 계정에 합칠까요? 합치면 다른 기기에서도 이어서 볼 수 있어요.', n))) { render(); return Promise.resolve({ declined: true }); }
-    shadow = {}; saveShadow(); stopped = ''; markAll();
-    rawSet.call(LS, ON_KEY, '1');
-    return sync().then(function (r) { render(); if (!fromLogin || n) report(r); return r; });
+    return api('GET', '/api/me').then(function (me) {
+      if (me.__status !== 200) { notify('로그인이 필요해요.'); return { error: me.__status }; }
+      return enterAccount(me);
+    });
   }
   function report(r) {
     if (stopped === 'plan') notify('서버 자료는 지금 읽기만 할 수 있어요.');
@@ -21232,21 +21445,34 @@ function merged(localV, serverV, v) {
           });
           ss.appendChild(og);
         }
+        // 이 기기 자료: 로그인 전 기기 공간 자료가 따로 보관돼 있으면 알리고 올릴 수 있게(올리기 전에는 계정에 들어가지 않는다)
+        var dsec = sec('이 기기 자료'); dsec.hidden = true;
+        deviceRows().then(function (rows) {
+          if (!rows.length) return; dsec.hidden = false;
+          dsec.appendChild(el('p', 'sj-ac-note', F('로그인하기 전 이 기기에 있던 자료 {0}개가 따로 보관돼 있어요. 올리기 전에는 계정에 들어가지 않아요.', rows.length)));
+          var ub = el('button', 'sj-ac-act', '계정에 올리기'); ub.type = 'button';
+          ub.onclick = function () { ub.disabled = true; uploadDevice().then(function (r) { ub.disabled = false; reportUpload(r); }); };
+          dsec.appendChild(ub);
+        });
         // 머리판: 이름 크게 + 한 줄 요약(요금제 · 동기화)
         var hh = dlg.querySelector('h2'); hh.textContent = '';
         hh.appendChild(el('span', 'sj-hero-t', T('내 계정'))); hh.appendChild(el('span', 'sj-hero-n', F('안녕하세요, {0}님', nick)));
         hh.appendChild(el('span', 'sj-hero-b' + (pro ? ' pro' : ''), pro ? T('Pro 사용 중') : left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')));
         // ④ 계정: 로그아웃·삭제는 작은 글자, 삭제는 맨 끝
         var foot = el('div', 'sj-ac-foot');
-        foot.appendChild(small('로그아웃', function () { SJ_sync.off().then(function () { meCache = null; notify('로그아웃했어요.'); render(true); }); }));
+        foot.appendChild(small('로그아웃', function () { SJ_sync.logout(); }));
         var del = btn('계정 삭제', function () {
           // 해지 예약된 구독은 결제가 더 일어나지 않아 지울 수 있지만, 남은 기간도 함께 사라진다는 걸 먼저 알린다
-          var paidLeft = me.sub && me.sub.cancelAt && me.sub.cancelAt > Date.now();
-          if (!confirm((paidLeft ? F('구독은 {0}까지 남아 있지만, 계정을 지우면 그 기간도 쓸 수 없어요.', day(me.sub.cancelAt)) + '\n' : '') + T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'))) return;
-          SJ_sync.deleteAccount().then(function (j) {
-            if (j.__status === 200) { meCache = null; saveState({}); notify('계정을 지웠어요.'); }
-            else if (j.__status === 409) notify('구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.');
-            render(true);
+          var paidLeft = me.sub && me.sub.cancelAt && me.sub.cancelAt > Date.now(), body = [];
+          if (paidLeft) body.push(F('구독은 {0}까지 남아 있지만, 계정을 지우면 그 기간도 쓸 수 없어요.', day(me.sub.cancelAt)));
+          body.push(T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'));
+          askBox({ title: '계정 삭제', body: body, ok: '삭제', no: '취소', danger: true }).then(function (yes) {
+            if (!yes) return;
+            SJ_sync.deleteAccount().then(function (j) {
+              if (j.__status === 200) { meCache = null; location.reload(); return; }   // 다시 불러오면 기기 공간으로 돌아간다
+              if (j.__status === 409) notify('구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.');
+              render(true);
+            });
           });
         }); del.className = 'sj-ac-link danger'; foot.appendChild(del); box.appendChild(foot);
       }
@@ -22033,7 +22259,7 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 #sjAcct.sj-acct-pg .sj-ac-act{margin:14px 0 0;padding:10px 18px;border:1px solid var(--border);border-radius:6px;background:none;color:var(--text-main);font:500 14px var(--sans);cursor:pointer;transition:border-color .18s ease}
 #sjAcct.sj-acct-pg .sj-ac-act:hover{border-color:var(--text-main)}
 #sjAcct.sj-acct-pg .sj-ac-act:focus-visible{outline:2px solid var(--text-main);outline-offset:2px}
-#sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:16px 0 0}
+#sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:16px 0 0!important}
 #sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec{display:block;margin:0;padding:20px 22px;border:1px solid var(--border-soft);border-radius:8px;background:var(--card-bg)}
 #sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-lbl{margin:0 0 14px}
 #sjAcct.sj-acct-pg .sj-ac-grid .sj-plans{max-width:none;margin-top:12px}
@@ -22042,6 +22268,28 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 @media(min-width:800px){#sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){#sjAcct.sj-acct-pg h2:has(.sj-hero-n){padding:22px 20px 20px}#sjAcct.sj-acct-pg .sj-hero-t{font-size:26px}}
 @media(max-width:560px){#view-account{padding:20px 16px 80px}#sjAcct.sj-acct-pg h2{padding:24px 20px 20px;font-size:24px}}
+</style>
+<style id="sj-space-css">
+/* 앱 안 묻는 창(브라우저 confirm 대신)과 오프라인 띠 — 2026-12-23 */
+dialog.sj-ask{padding:0;border:0;border-radius:8px;width:min(440px,calc(100% - 32px));background:var(--card-bg);color:var(--text-main);box-shadow:0 34px 70px -24px rgba(0,0,0,.5),0 0 0 1px rgba(0,0,0,.06);overflow:hidden}
+dialog.sj-ask::backdrop{background:rgba(20,18,16,.5)}
+dialog.sj-ask[open]{animation:askIn .2s ease-out}
+@keyframes askIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+dialog.sj-ask h2{margin:0;padding:20px 24px;background:#1b1a18;color:#EDE9E2;font:500 20px/1.3 var(--serif);letter-spacing:.02em}
+dialog.sj-ask .sj-ask-b{padding:20px 24px 8px}
+dialog.sj-ask .sj-ask-b p{margin:0 0 12px;font:15px/1.6 var(--sans);color:var(--text-main)}
+dialog.sj-ask .sj-ask-b p+p{color:var(--text-sub)}
+dialog.sj-ask .sj-ask-a{display:flex;justify-content:flex-end;gap:8px;padding:8px 24px 20px}
+dialog.sj-ask button{min-height:44px;padding:0 20px;border-radius:6px;font:600 15px var(--sans);cursor:pointer}
+dialog.sj-ask .sj-ask-no{border:1px solid var(--border);background:none;color:var(--text-main)}
+dialog.sj-ask .sj-ask-ok{border:0;background:var(--text-main);color:var(--card-bg)}
+dialog.sj-ask .sj-ask-ok.danger{background:var(--bad,#b54a3c);color:#fff}
+dialog.sj-ask button:hover{opacity:.88}
+dialog.sj-ask button:focus-visible{outline:2px solid var(--text-main);outline-offset:2px}
+#sjAcct .sj-ac-sec[hidden]{display:none!important}
+#sjOffBar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9000;width:max-content;max-width:min(640px,calc(100vw - 24px));box-sizing:border-box;padding:10px 16px;border-radius:8px;background:#1b1a18;color:#EDE9E2;font:13px/1.55 var(--sans);box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
+#sjOffBar[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){dialog.sj-ask[open]{animation:none}}
 </style>
 <style id="sj-vocab8-css">
 /* ===== 작품 화면(운영자: "밑이 너무 빈다. 검은 베젤은 두고 그 밑에 단어 목록, 그 옆이나 밑에 연습하기·시험보기") ===== */
@@ -23345,7 +23593,7 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
     if (!devId || !/^d[a-z0-9]{4,12}$/.test(devId)) { devId = 'd' + Math.random().toString(36).slice(2, 9); try { localStorage.setItem(DEVK, devId); } catch (e) {} }
     return devId;
   }
-  function db() { return new Promise(function (res, rej) { if (!window.indexedDB) { rej(new Error('no idb')); return; } var q = indexedDB.open('classicsUserData', 1); q.onupgradeneeded = function () { q.result.createObjectStore('kv'); }; q.onsuccess = function () { res(q.result); }; q.onerror = function () { rej(q.error); }; }); }
+  function db() { return new Promise(function (res, rej) { if (!window.indexedDB) { rej(new Error('no idb')); return; } var q = indexedDB.open(window.__SJ_DB ? __SJ_DB('classicsUserData') : 'classicsUserData', 1); q.onupgradeneeded = function () { q.result.createObjectStore('kv'); }; q.onsuccess = function () { res(q.result); }; q.onerror = function () { rej(q.error); }; }); }
   function idbGet(keys) { return db().then(function (d) { return new Promise(function (res, rej) { var t = d.transaction('kv'), os = t.objectStore('kv'), out = {}; keys.forEach(function (k) { var q = os.get(k); q.onsuccess = function () { out[k] = q.result; }; }); t.oncomplete = function () { d.close(); res(out); }; t.onerror = t.onabort = function () { d.close(); rej(t.error); }; }); }); }
   function idbPut(o) { return db().then(function (d) { return new Promise(function (res, rej) { var t = d.transaction('kv', 'readwrite'), os = t.objectStore('kv'); Object.keys(o).forEach(function (k) { if (o[k] === undefined) os.delete(k); else os.put(o[k], k); }); t.oncomplete = function () { d.close(); res(); }; t.onerror = t.onabort = function () { d.close(); rej(t.error); }; }); }); }
 
