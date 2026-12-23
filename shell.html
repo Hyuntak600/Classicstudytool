@@ -10258,7 +10258,7 @@ function openBookmarks() {
    브라우저는 사이트마다 보통 5MB(약 500만 자)까지만 localStorage에 저장하게 한다.
    모든 항목의 '키 + 값' 글자 수를 세어 분류별로 보여 주고, '정확히 재기'는 실제로 더 쓸 수 있는 양을 시험 저장으로 잰다. */
 const LS_LIMIT_GUESS = 5 * 1024 * 1024;
-const LS_CAT_LABEL = { vocab: '단어장', quiz: '시험·암기 기록', memo: '메모', bookmark: '북마크', mytrans: '내 번역', edits: '내 수정분 (정보 추가)', backup: '수정분 백업', other: '그 밖 (설정·읽던 위치 등)' };
+const LS_CAT_LABEL = { vocab: '단어장', quiz: '시험·암기 기록', memo: '메모', bookmark: '북마크', mytrans: '내 번역', edits: '내 수정분 (정보 추가)', backup: '수정분 백업', stash: '이 기기 자료 보관분 (로그인 중)', syncint: '동기화 관리용', aiq: '정보 추가(AI) 큐·설정', bkfile: '백업 파일 사본', other: '그 밖 (설정·읽던 위치 등)' };
 function lsCategory(k) {
   if (k === 'vocabData') return 'vocab';
   if (k === 'vocabQuizSessions' || k === 'vocabSrs' || k === 'vocabMemorized' || k === 'vocabLog' || k === 'vocabScore') return 'quiz';
@@ -10267,18 +10267,22 @@ function lsCategory(k) {
   if (k === BM_KEY) return 'bookmark';
   if (k === 'userLinesBackup') return 'backup';
   if (k === 'userLines') return 'edits';
+  if (k.indexOf('sjSpaceDev::') === 0) return 'stash';
+  if (k.indexOf('sjSync') === 0 || k.indexOf('sjOther::') === 0 || k === 'sjLastSync' || k === 'sjScoreResync') return 'syncint';
+  if (k === 'aiQueues' || /^ai[A-Z]/.test(k)) return 'aiq';
+  if (k === 'classicsBackupFiles') return 'bkfile';
   return 'other';
 }
 function lsUsage() {
-  const by = {}; Object.keys(LS_CAT_LABEL).forEach(c => { by[c] = 0; }); let total = 0;
+  const by = {}; Object.keys(LS_CAT_LABEL).forEach(c => { by[c] = 0; }); let total = 0; const all = [];
   try {
     for (let i = 0; i < localStorage.length; i++) {
       const k = localStorage.key(i); if (k == null) continue;
       const n = k.length + (localStorage.getItem(k) || '').length;
-      total += n; by[lsCategory(k)] += n;
+      total += n; by[lsCategory(k)] += n; if (n > 40960) all.push([k, n]);
     }
   } catch (e) {}
-  return { total, by };
+  return { total, by, top: all.sort((a, b) => b[1] - a[1]).slice(0, 3) };
 }
 let LS_FREE_MEASURED = null;
 function lsProbeFree() {
@@ -10307,6 +10311,10 @@ function renderStorage() {
     Object.keys(LS_CAT_LABEL).filter(c => u.by[c] > 0).sort((a, b) => u.by[b] - u.by[a]).forEach(c => {
       const li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span');
       a.textContent = LS_CAT_LABEL[c]; b.textContent = fmtSize(u.by[c]); li.appendChild(a); li.appendChild(b); el.appendChild(li);
+    });
+    (u.top || []).forEach(p => {   // 가장 큰 키(40KB 넘는 것만 3개까지): 어디서 찼는지 바로 보이게(2026-12-23)
+      const li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span');
+      li.className = 'st-top'; a.textContent = '· ' + (p[0].length > 34 ? p[0].slice(0, 34) + '…' : p[0]); b.textContent = fmtSize(p[1]); li.appendChild(a); li.appendChild(b); el.appendChild(li);
     });
     if (!__ulLS && __ulStr && __ulStr.length > 2) {   // 코딩·수정한 행은 IndexedDB에 있어 위 % 에는 안 들어간다
       const li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span');
@@ -22410,6 +22418,29 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
 .sj-pro-band button:hover,.sj-pro-band button:focus-visible{background:#fff}
 @media (max-width:560px){.sj-pro-band{flex-wrap:wrap;gap:10px 12px;padding:14px 16px}.sj-pro-band p{flex-basis:100%;order:3}.sj-pro-band button{margin-left:auto}}
 </style>
+<script id="sj-lsmove-js">
+/* localStorage 5MB 를 비우는 1회 이전(2026-12-23): 읽는 코드가 없는 옛 보관분을 IndexedDB('kv' 'ls:<키>')로 옮긴다.
+   쓴 뒤 다시 읽어 글자가 같을 때만 localStorage 키를 지운다. 실패하면 그대로 둔다(아무것도 잃지 않음). 실행은 앱이 자리 잡은 뒤. */
+(function () {
+  var MOVE = ['userLinesBackup'];
+  function run() {
+    if (!window.indexedDB || typeof __ulIdb !== 'function') return;
+    MOVE.reduce(function (p, k) {
+      return p.then(function () {
+        var v = null; try { v = localStorage.getItem(k); } catch (e) {}
+        if (v == null || v.length < 2) return null;
+        return __ulIdb().then(function (db) {
+          function done(x) { try { db.close(); } catch (e) {} return x; }
+          return new Promise(function (res, rej) { var t = db.transaction('kv', 'readwrite'); t.objectStore('kv').put(v, 'ls:' + k); t.oncomplete = res; t.onerror = function () { rej(t.error); }; t.onabort = function () { rej(t.error || new Error('abort')); }; })
+            .then(function () { return new Promise(function (res, rej) { var q = db.transaction('kv').objectStore('kv').get('ls:' + k); q.onsuccess = function () { res(q.result); }; q.onerror = function () { rej(q.error); }; }); })
+            .then(function (back) { if (back === v) { try { localStorage.removeItem(k); } catch (e) {} } return done(); }, function () { return done(); });
+        });
+      }).catch(function () {});
+    }, Promise.resolve()).then(function () { if (typeof renderStorage === 'function') { try { renderStorage(); } catch (e) {} } });
+  }
+  setTimeout(run, 5000);
+})();
+</script>
 <script id="sj-pro-js">
 (function () {
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
