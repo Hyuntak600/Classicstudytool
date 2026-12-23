@@ -13,7 +13,7 @@
 | 언어 | 판 | 출처·조건 | 상태 |
 |---|---|---|---|
 | en | Berean Standard Bible (BSB Publishing, LLC) | eBible.org `engbsb`, 퍼블릭 도메인. 현대 영어 직역 계열 | 65권(요한삼서 제외), 1,189장 중 1,106장 |
-| it | Riveduta 1927 (Giovanni Luzzi, 이탈리아 성서공회) | eBible.org `ita1927`, 퍼블릭 도메인. 직역이지만 말투가 낡음(Iddio, Figliuolo 등) | 65권, 1,085장. **임시** — 원어 AI 직역이 장 단위로 나오면 교체 |
+| it | Riveduta 1927 (Giovanni Luzzi, 이탈리아 성서공회) | eBible.org `ita1927`, 퍼블릭 도메인. 직역이지만 말투가 낡음(Iddio, Figliuolo 등) | 65권, 1,085장. **확정(운영자 2026-12-23)** — 낡은 말투가 있어도 그대로 쓴다. AI 직역으로 덮어쓰지 않는다 |
 | es | (AI 직역) | 창세기만 | 나머지 책 없음 |
 | fr·de·ru·zh-Hans·zh-Hant·pt | 없음 | 아래 "검토했지만 안 쓴 판" 참고 | 없음 |
 
@@ -41,4 +41,5 @@ node scripts/build_it_bible.mjs <usfm 폴더> --lang=en --tag=engbsb --name="Ber
 - 번역은 항상 현대 단어, 직역에 가깝게, 의역·예스러운 말투 금지. 그리스어·히브리어 원문을 기준으로 하고 다른 번역은 참고만(중역 금지).
 - 퍼블릭 도메인 판은 베끼지 않는다. 대조해서 어긋난 곳만 고친다. 참고한 판은 커밋 메시지에 적는다.
 - "AI 번역" 표시는 shell.html 이 붙이므로 파일에 넣지 않는다.
+- 이탈리아어(it)는 Riveduta 1927 로 확정이라 AI 직역 대상이 아니다. 영어(en)도 BSB 로 확정.
 - 새 책 파일을 넣으면 `SJ_TR_BOOKS` 등록이 필요하다(shell.html 은 sync-auto 에서만 고친다).
