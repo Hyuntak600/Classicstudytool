@@ -1,4 +1,4 @@
-// 이탈리아어 성경(Riveduta 1927, Luzzi — eBible.org ita1927, 퍼블릭 도메인) → data/trans/it/data-book<책>.js
+// 성경 번역(eBible.org USFM, 퍼블릭 도메인 판) → data/trans/<언어>/data-book<책>.js (기본은 이탈리아어 Riveduta 1927)
 // 사용: node scripts/build_it_bible.mjs <usfm 폴더> [--write]   (--write 가 없으면 보고만 한다)
 // USFM 은 https://ebible.org/Scriptures/ita1927_usfm.zip 을 새 빈 폴더에 풀어 둔 것.
 // 앱의 번역 칸 구조(shell.html SJ_attachLineTrans): window.__SJ_TR['it:data-lines<책><장>'] = { 절: 번역 }.
@@ -11,6 +11,8 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = process.argv[2], WRITE = process.argv.includes('--write');
+const ARG = n => (process.argv.find(a => a.startsWith('--' + n + '=')) || '').slice(n.length + 3);
+const LANG = ARG('lang') || 'it', TAG = ARG('tag') || 'ita1927', NAME = ARG('name') || 'Riveduta 1927 (Giovanni Luzzi)';   // 예: --lang=en --tag=engbsb --name="Berean Standard Bible"
 if (!SRC) { console.error('사용: node scripts/build_it_bible.mjs <usfm 폴더> [--write]'); process.exit(1); }
 
 // [앱 폴더, 앱 책 이름(파일 이름에 쓰는 것), USFM 코드, 원문 언어 폴더]
@@ -45,7 +47,7 @@ function clean(s) {
     .replace(/\s+/g, ' ').trim();
 }
 function readBook(code) {
-  const f = fs.readdirSync(SRC).find(x => x.includes(code + 'ita1927') && x.endsWith('.usfm'));
+  const f = fs.readdirSync(SRC).find(x => x.includes(code + TAG) && x.endsWith('.usfm'));
   if (!f) return null;
   const chapters = {}, titles = {}, ranged = new Set();
   let ch = 0, v = null;
@@ -118,6 +120,12 @@ for (const [folder, name, code, lang] of BOOKS) {
       // d=0 이면 번호가 같고 제목이 1절에 들어 있는 것도 같으므로 그대로 붙인다(아래 길이 상관 검사가 한 번 더 거른다).
       const d = appNums.size - itNums.length, titled = TITLE_RE.test(it[1] || '');
       if (d === 0 && [...appNums].every(n => itSet.has(n))) map = direct();
+      else if (bk.titles[ch] && (d === 1 || d === 2) && Math.max(...appNums) === itNums.length + d && appNums.size === Math.max(...appNums)) {
+        // 제목이 따로 있는 판(\\d 줄, 예: 영어): 히브리어 1절(제목)에 제목을, 나머지는 한 줄씩 밀어 붙인다
+        const o = {}; let ok = true;
+        for (const k of keys) { const parts = range(k).map(n => n <= d ? (n === 1 ? bk.titles[ch] : '') : it[n - d]); if (parts.some(x => x == null)) { ok = false; break; } const s2 = parts.filter(Boolean).join(' '); if (s2) o[k] = s2; }
+        if (ok) { map = o; shifted = true; report.psalmOffset++; }
+      }
       else if (titled && (d === 1 || d === 2) && Math.max(...appNums) === itNums.length + d && appNums.size === Math.max(...appNums)) {
         const o = {}; let ok = true;
         for (const k of keys) { const parts = range(k).map(n => n <= d ? '' : (n === d + 1 ? it[1] : it[n - d])); if (parts.some(x => x == null)) { ok = false; break; } const s = parts.filter(Boolean).join(' '); if (s) o[k] = s; }
@@ -136,12 +144,12 @@ const byBook = {}; report.skipped.forEach(s => { const [b, c] = s.split(' '); (b
 console.log('건너뛴 장:', Object.entries(byBook).map(([b, c]) => `${b}[${c.join(',')}]`).join(' ').slice(0, 2400));
 
 if (WRITE) {
-  const dir = path.join(ROOT, 'data', 'trans', 'it'); fs.mkdirSync(dir, { recursive: true });
+  const dir = path.join(ROOT, 'data', 'trans', LANG); fs.mkdirSync(dir, { recursive: true });
   for (const [name, chs] of Object.entries(outBooks)) {
-    let s = `// ${name} 이탈리아어: Riveduta 1927 (Giovanni Luzzi), 퍼블릭 도메인 — eBible.org ita1927. scripts/build_it_bible.mjs 로 만든다(앱 절 번호와 맞는 장만).\nwindow.__SJ_TR = window.__SJ_TR || {};\n`;
-    for (const ch of Object.keys(chs).map(Number).sort((a, b) => a - b)) s += `window.__SJ_TR["it:data-lines${name}${ch}"] = ${JSON.stringify(chs[ch])};\n`;
+    let s = `// ${name} (${LANG}): ${NAME}, 퍼블릭 도메인 — eBible.org ${TAG}. scripts/build_it_bible.mjs 로 만든다(앱 절 번호와 맞는 장만).\nwindow.__SJ_TR = window.__SJ_TR || {};\n`;
+    for (const ch of Object.keys(chs).map(Number).sort((a, b) => a - b)) s += `window.__SJ_TR["${LANG}:data-lines${name}${ch}"] = ${JSON.stringify(chs[ch])};\n`;
     fs.writeFileSync(path.join(dir, `data-book${name}.js`), s);
   }
   fs.writeFileSync(path.join(dir, '_bible-books.json'), JSON.stringify(Object.keys(outBooks)) + '\n');
-  console.log(`쓴 책 파일 ${Object.keys(outBooks).length}개 → data/trans/it/`);
+  console.log(`쓴 책 파일 ${Object.keys(outBooks).length}개 → data/trans/${LANG}/`);
 }
