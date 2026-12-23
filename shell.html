@@ -21422,13 +21422,16 @@ function merged(localV, serverV, v) {
     function draw(me, health) {
       box.innerHTML = ''; box.className = 'sj-acct-row' + (me && !me.idSet ? '' : ' sj-ac-grid');
       if (!me) {
+        box.classList.add('sj-ac-login');   // 왼쪽 안내 · 오른쪽 로그인 단추(운영자 2026-12-23, sj-login2-css)
         var gs = el('section', 'sj-ac-sec'); gs.appendChild(el('h3', 'sj-ac-lbl', '로그인하면')); box.appendChild(gs);
         var ul = el('ul', 'sj-ac-list'); gs.appendChild(ul);
         ['메모·내 번역·단어장·읽던 위치가 PC·태블릿·폰에서 이어져요.', '처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.', '이메일이나 이름은 받지 않아요. 로그인 업체의 고유 번호 하나만 써요.', '로그인하지 않아도 앱은 그대로 쓸 수 있고, 자료는 이 기기에 남아요.'].forEach(function (t) { ul.appendChild(el('li', '', t)); });
         var prov = (health && health.login) || [];
         var gl = el('section', 'sj-ac-sec'); gl.appendChild(el('h3', 'sj-ac-lbl', '로그인')); box.appendChild(gl);
         if (prov.indexOf('google') >= 0) gl.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
-        if (prov.indexOf('facebook') >= 0) gl.appendChild(btn('Facebook으로 로그인', function () { consent('facebook'); }, true));
+        // Facebook 로그인은 아직 연결이 안 돼 단추만 잠시 숨김(운영자 2026-12-23). 다시 켤 때는 FB_BTN 을 true 로
+        var FB_BTN = false;
+        if (FB_BTN && prov.indexOf('facebook') >= 0) gl.appendChild(btn('Facebook으로 로그인', function () { consent('facebook'); }, true));
         if (!prov.length) gl.appendChild(el('p', 'sj-ac-note', '로그인 서버에 연결하지 못했어요. 잠시 뒤 다시 열어 주세요.'));
       } else if (!me.idSet) {
         idStep(box, me);   // 아이디(닉네임)를 아직 안 정한 계정: 가입 마무리(기존 계정도 한 번)
@@ -23437,6 +23440,20 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   #sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list li{padding:15px 20px;box-shadow:inset 0 -1px 0 var(--border-soft)!important}
   #sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list li:last-child{box-shadow:none!important}
 }
+</style>
+<style id="sj-login2-css">
+/* 로그인 안 한 내 계정(운영자 2026-12-23): 왼쪽 안내, 오른쪽 로그인 단추만. 좁은 화면은 안내 위 · 로그인 아래 */
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec{grid-column:auto!important;padding:24px 26px!important}
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list{display:block;margin:0;border-top:0}
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li{padding:12px 0!important;border-top:1px solid var(--border-soft);box-shadow:none!important}
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li:first-child{padding-top:0!important;border-top:0}
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li:last-child{padding-bottom:0!important}
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login .sj-acct-btn.primary{margin:0 0 10px}
+@media(min-width:800px){
+  #sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid.sj-ac-login{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+  #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec+.sj-ac-sec{border-top:0!important;border-left:1px solid var(--border-soft)!important}
+}
+@media(max-width:480px){#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec{padding:20px!important}}
 </style>
 <style id="sj-qs3-css">
 /* 빠른 검색 다듬기(운영자 2026-12-21): 머리 위 여백 줄이고, 입력칸은 보통 높이, 파란 초점 테두리가 칸 가장자리와 겹치지 않게 밑줄 하나로 */
