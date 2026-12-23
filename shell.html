@@ -23245,6 +23245,11 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 #vFull .v12-leg li b{font:500 20px var(--serif);color:#EDE9E2;font-variant-numeric:tabular-nums}
 @media not all{#vFull .v12-ring .a,#vFull .v12-ring .b{animation-duration:.9s!important}}
 @media (max-width:480px){#vFull .v9-list{grid-template-columns:1fr}#vFull .v12-ring{width:124px;height:124px}}
+/* 태블릿(2026-12-23): 오른쪽 칸이 좁아 복습 카드가 삐져나오고 범례가 한 글자씩 쪼개졌다 → 1060px 이하에서는 위아래로 쌓고, 도넛 줄은 줄바꿈 허용 */
+@media (max-width:1060px){:is(#vEmpty,#vFull){grid-template-columns:minmax(0,1fr);gap:26px;padding:6px 28px 28px}#vFull .v9-list{grid-template-columns:repeat(2,minmax(0,1fr))}#vFull .v12-side{max-width:560px}}
+#vFull .v12-ringrow{flex-wrap:wrap}
+#vFull .v12-leg{min-width:132px}
+#vFull .v12-leg li{white-space:nowrap}
 </style>
 <style id="sj-qs3-css">
 /* 빠른 검색 다듬기(운영자 2026-12-21): 머리 위 여백 줄이고, 입력칸은 보통 높이, 파란 초점 테두리가 칸 가장자리와 겹치지 않게 밑줄 하나로 */
