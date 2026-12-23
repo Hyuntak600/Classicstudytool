@@ -6305,4 +6305,4 @@
 
 | 언어 | 끝낸 책(파일 data/trans/<언어>/data-book<책>.js) |
 |---|---|
-| es | Genesis, John, Mark, Matthew, Luke, Acts, Romans, CorinthiansA, CorinthiansB |
+| es | Genesis, John, Mark, Matthew, Luke, Acts, Romans, CorinthiansA, CorinthiansB, Galatians |
