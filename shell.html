@@ -6457,7 +6457,7 @@ async function loadChapterData(varName) {
 // 번역 파일을 새로 넣으면 아래 목록에 fileId 를 더한다. 한국어 화면은 data 의 trans 를 그대로 쓴다.
 const SJ_TR_AVAIL = { en: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16', 'data-linesIliad17', 'data-linesIliad18', 'data-linesIliad19', 'data-linesIliad20', 'data-linesIliad21', 'data-linesIliad22', 'data-linesIliad23', 'data-linesOdyssey1', 'data-linesOdyssey2', 'data-linesOdyssey3', 'data-linesOdyssey4', 'data-linesOdyssey5', 'data-linesOdyssey6', 'data-linesOdyssey7', 'data-linesOdyssey8', 'data-linesOdyssey9', 'data-linesOdyssey10', 'data-linesOdyssey11', 'data-linesOdyssey12', 'data-linesOdyssey13', 'data-linesOdyssey14', 'data-linesOdyssey15', 'data-linesOdyssey16', 'data-linesOdyssey17', 'data-linesOdyssey18', 'data-linesOdyssey19', 'data-linesOdyssey20', 'data-linesOdyssey21', 'data-linesOdyssey22', 'data-linesOdyssey23', 'data-linesOdyssey24', 'data-linesAeneid1', 'data-linesAeneid2', 'data-linesAeneid3', 'data-linesAeneid4', 'data-linesAeneid5', 'data-linesAeneid6', 'data-linesAeneid7', 'data-linesAeneid8', 'data-linesAeneid9', 'data-linesAeneid10', 'data-linesAeneid11', 'data-linesAeneid12'], es: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16'], pt: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], de: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], fr: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], it: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], ru: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hans': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hant': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'] };
 // 성경처럼 장이 많은 책은 책 하나에 번역 파일 하나: data/trans/<언어>/data-book<책>.js 가 장마다 __SJ_TR['<언어>:data-lines<책><장>'] 을 채운다.
-const SJ_TR_BOOKS = { es: ['Genesis'] }, __sjTrBookDone = {};
+const SJ_TR_BOOKS = { en: ['Acts', 'Amos', 'ChroniclesA', 'ChroniclesB', 'Colossians', 'CorinthiansA', 'CorinthiansB', 'Daniel', 'Deuteronomy', 'Ecclesiastes', 'Ephesians', 'Esther', 'Exodus', 'Ezekiel', 'Ezra', 'Galatians', 'Genesis', 'Habakkuk', 'Haggai', 'Hebrews', 'Hosea', 'Isaiah', 'James', 'Jeremiah', 'Job', 'Joel', 'John', 'JohnA', 'JohnB', 'Jonah', 'Joshua', 'Jude', 'Judges', 'KingsA', 'KingsB', 'Lamentations', 'Leviticus', 'Luke', 'Malachi', 'Mark', 'Matthew', 'Micah', 'Nahum', 'Nehemiah', 'Numbers', 'Obadiah', 'PeterA', 'PeterB', 'Philemon', 'Philippians', 'Proverbs', 'Psalms', 'Revelation', 'Romans', 'Ruth', 'SamuelA', 'SamuelB', 'Song', 'ThessaloniansA', 'ThessaloniansB', 'TimothyA', 'TimothyB', 'Titus', 'Zechariah', 'Zephaniah'], es: ['Genesis'], it: ['Acts', 'Amos', 'ChroniclesA', 'ChroniclesB', 'Colossians', 'CorinthiansA', 'CorinthiansB', 'Daniel', 'Deuteronomy', 'Ecclesiastes', 'Ephesians', 'Esther', 'Exodus', 'Ezekiel', 'Ezra', 'Galatians', 'Genesis', 'Habakkuk', 'Haggai', 'Hebrews', 'Hosea', 'Isaiah', 'James', 'Jeremiah', 'Job', 'Joel', 'John', 'JohnA', 'JohnB', 'Jonah', 'Joshua', 'Jude', 'Judges', 'KingsA', 'KingsB', 'Lamentations', 'Leviticus', 'Luke', 'Malachi', 'Mark', 'Matthew', 'Micah', 'Nahum', 'Nehemiah', 'Numbers', 'Obadiah', 'PeterA', 'PeterB', 'Philemon', 'Philippians', 'Proverbs', 'Psalms', 'Revelation', 'Romans', 'Ruth', 'SamuelA', 'SamuelB', 'Song', 'ThessaloniansA', 'ThessaloniansB', 'TimothyA', 'TimothyB', 'Titus', 'Zechariah', 'Zephaniah'] }, __sjTrBookDone = {};
 function SJ_attachLineTrans(fileId, lines) {
   const L = window.UI_LANG || 'ko';
   const bk = (SJ_TR_BOOKS[L] || []).find(b => new RegExp('^data-lines' + b + '\\d+$').test(fileId));
@@ -10258,7 +10258,7 @@ function openBookmarks() {
    브라우저는 사이트마다 보통 5MB(약 500만 자)까지만 localStorage에 저장하게 한다.
    모든 항목의 '키 + 값' 글자 수를 세어 분류별로 보여 주고, '정확히 재기'는 실제로 더 쓸 수 있는 양을 시험 저장으로 잰다. */
 const LS_LIMIT_GUESS = 5 * 1024 * 1024;
-const LS_CAT_LABEL = { vocab: '단어장', quiz: '시험·암기 기록', memo: '메모', bookmark: '북마크', mytrans: '내 번역', edits: '내 수정분 (정보 추가)', backup: '수정분 백업', other: '그 밖 (설정·읽던 위치 등)' };
+const LS_CAT_LABEL = { vocab: '단어장', quiz: '시험·암기 기록', memo: '메모', bookmark: '북마크', mytrans: '내 번역', edits: '내 수정분 (정보 추가)', backup: '수정분 백업', stash: '이 기기 자료 보관분 (로그인 중)', syncint: '동기화 관리용', aiq: '정보 추가(AI) 큐·설정', bkfile: '백업 파일 사본', other: '그 밖 (설정·읽던 위치 등)' };
 function lsCategory(k) {
   if (k === 'vocabData') return 'vocab';
   if (k === 'vocabQuizSessions' || k === 'vocabSrs' || k === 'vocabMemorized' || k === 'vocabLog' || k === 'vocabScore') return 'quiz';
@@ -10267,18 +10267,22 @@ function lsCategory(k) {
   if (k === BM_KEY) return 'bookmark';
   if (k === 'userLinesBackup') return 'backup';
   if (k === 'userLines') return 'edits';
+  if (k.indexOf('sjSpaceDev::') === 0) return 'stash';
+  if (k.indexOf('sjSync') === 0 || k.indexOf('sjOther::') === 0 || k === 'sjLastSync' || k === 'sjScoreResync') return 'syncint';
+  if (k === 'aiQueues' || /^ai[A-Z]/.test(k)) return 'aiq';
+  if (k === 'classicsBackupFiles') return 'bkfile';
   return 'other';
 }
 function lsUsage() {
-  const by = {}; Object.keys(LS_CAT_LABEL).forEach(c => { by[c] = 0; }); let total = 0;
+  const by = {}; Object.keys(LS_CAT_LABEL).forEach(c => { by[c] = 0; }); let total = 0; const all = [];
   try {
     for (let i = 0; i < localStorage.length; i++) {
       const k = localStorage.key(i); if (k == null) continue;
       const n = k.length + (localStorage.getItem(k) || '').length;
-      total += n; by[lsCategory(k)] += n;
+      total += n; by[lsCategory(k)] += n; if (n > 40960) all.push([k, n]);
     }
   } catch (e) {}
-  return { total, by };
+  return { total, by, top: all.sort((a, b) => b[1] - a[1]).slice(0, 3) };
 }
 let LS_FREE_MEASURED = null;
 function lsProbeFree() {
@@ -10307,6 +10311,10 @@ function renderStorage() {
     Object.keys(LS_CAT_LABEL).filter(c => u.by[c] > 0).sort((a, b) => u.by[b] - u.by[a]).forEach(c => {
       const li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span');
       a.textContent = LS_CAT_LABEL[c]; b.textContent = fmtSize(u.by[c]); li.appendChild(a); li.appendChild(b); el.appendChild(li);
+    });
+    (u.top || []).forEach(p => {   // 가장 큰 키(40KB 넘는 것만 3개까지): 어디서 찼는지 바로 보이게(2026-12-23)
+      const li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span');
+      li.className = 'st-top'; a.textContent = '· ' + (p[0].length > 34 ? p[0].slice(0, 34) + '…' : p[0]); b.textContent = fmtSize(p[1]); li.appendChild(a); li.appendChild(b); el.appendChild(li);
     });
     if (!__ulLS && __ulStr && __ulStr.length > 2) {   // 코딩·수정한 행은 IndexedDB에 있어 위 % 에는 안 들어간다
       const li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('span');
@@ -21403,6 +21411,41 @@ function merged(localV, serverV, v) {
     render(true);
     if (typeof showView === 'function') showView('view-account');
   }
+  // 공부 통계 구획: 기기 자료(vocabLog·SJ_score)만 읽는다. 자료가 하나도 없으면 안내 한 줄
+  function statBlock() {
+    var log = typeof loadStudyLog === 'function' ? loadStudyLog() : {}, dk = typeof dayKey === 'function' ? dayKey : null; if (!dk) return null;
+    var sc = null; try { if (window.SJ_score && SJ_score.ready()) sc = SJ_score.summary(); } catch (e) {}
+    var d = new Date(), days = [], i; d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - 13);
+    for (i = 0; i < 14; i++) { var k = dk(d), v = Array.isArray(log[k]) ? log[k] : [0, 0]; days.push({ k: k, d: d.getDate(), n: +v[0] || 0, c: +v[1] || 0 }); d.setDate(d.getDate() + 1); }
+    var tot = days.reduce(function (a, x) { return a + x.n; }, 0), cor = days.reduce(function (a, x) { return a + x.c; }, 0), week = days.slice(7).reduce(function (a, x) { return a + x.n; }, 0);
+    var streak = typeof studyStreak === 'function' ? studyStreak() : 0;
+    var sec2 = el('section', 'sj-ac-sec sj-ac-stat'); sec2.appendChild(el('h3', 'sj-ac-lbl', '공부 통계'));
+    if (!tot && !(sc && sc.n)) { sec2.appendChild(el('p', 'sj-ac-note', '아직 푼 기록이 없어요. 단어장에서 연습하면 여기에 쌓여요.')); return sec2; }
+    var nums = el('div', 'sj-st-nums');
+    [[sc ? sc.n : 0, '담은 단어'], [streak, '연속 학습일'], [week, '이번 주 푼 수'], [tot ? Math.round(cor / tot * 100) + '%' : '–', '최근 14일 정답률']].forEach(function (p) {
+      var c = el('div', 'sj-st-num'); c.appendChild(el('b', '', String(p[0]))); c.appendChild(el('span', '', p[1])); nums.appendChild(c);
+    });
+    sec2.appendChild(nums);
+    if (sc && sc.n) {
+      var bl = [['learn', '새로 배우는 단어'], ['again', '다시 볼 단어'], ['firm', '익숙한 단어'], ['mastered', '외운 단어']];
+      var bar = el('div', 'sj-st-bar'); bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', T('점수대'));
+      var leg = el('div', 'sj-st-leg');
+      bl.forEach(function (p, j) {
+        var n = sc.bands[p[0]] || 0, seg = el('i', 'sj-st-b' + j); seg.style.flexGrow = String(n); if (!n) seg.style.display = 'none'; bar.appendChild(seg);
+        var li = el('span', ''); li.appendChild(el('i', 'sj-st-b' + j)); li.appendChild(document.createTextNode(T(p[1]) + ' ' + n)); leg.appendChild(li);
+      });
+      var g = el('div', 'sj-st-grp'); g.appendChild(el('h4', '', '점수대')); g.appendChild(bar); g.appendChild(leg); sec2.appendChild(g);
+    }
+    var max = Math.max.apply(null, days.map(function (x) { return x.n; }).concat([1]));
+    var cht = el('div', 'sj-st-days'); cht.setAttribute('role', 'img'); cht.setAttribute('aria-label', T('최근 14일'));
+    days.forEach(function (x) {
+      var col = el('div', 'sj-st-day'), tr = el('div', 'sj-st-track'), fill = el('i', ''); fill.style.height = Math.round(x.n / max * 100) + '%';
+      var ok = el('u', ''); ok.style.height = x.n ? Math.round(x.c / x.n * 100) + '%' : '0%'; fill.appendChild(ok); tr.appendChild(fill);
+      col.title = x.k + ' · ' + x.n + (x.n ? ' (' + x.c + ')' : ''); col.appendChild(tr); col.appendChild(el('span', '', String(x.d))); cht.appendChild(col);
+    });
+    var g2 = el('div', 'sj-st-grp'); g2.appendChild(el('h4', '', '최근 14일')); g2.appendChild(cht); g2.appendChild(el('p', 'sj-ac-note', '막대는 푼 수, 짙은 부분은 맞힌 수예요.')); sec2.appendChild(g2);
+    return sec2;
+  }
   function render(fetchMe) {
     if (!dlg) return;
     dlg.innerHTML = '';
@@ -21445,6 +21488,8 @@ function merged(localV, serverV, v) {
         if (pro) {
           if (!me.dev) { var mb = el('button', 'sj-ac-act', '구독 관리'); mb.type = 'button'; mb.onclick = manage; ps.appendChild(mb); ps.appendChild(el('p', 'sj-ac-note', '해지와 결제 수단 변경은 구독 관리에서 할 수 있어요.')); }   // 개발자 계정은 결제가 없다
         } else if (billing) prices(ps, billing);
+        // ② 공부 통계(운영자 2026-12-23): 이 기기 자료로 그린다 — 숫자 넷, 점수대 막대, 최근 14일 막대
+        try { var stc = statBlock(); if (stc) box.appendChild(stc); } catch (e) {}
         // ③ 동기화
         var ss = sec('동기화');
         if (!me.canPush) ss.appendChild(el('p', 'sj-ac-note', '서버 자료는 지금 읽기만 할 수 있어요.'));
@@ -22373,17 +22418,41 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
 .sj-pro-band button:hover,.sj-pro-band button:focus-visible{background:#fff}
 @media (max-width:560px){.sj-pro-band{flex-wrap:wrap;gap:10px 12px;padding:14px 16px}.sj-pro-band p{flex-basis:100%;order:3}.sj-pro-band button{margin-left:auto}}
 </style>
+<script id="sj-lsmove-js">
+/* localStorage 5MB 를 비우는 1회 이전(2026-12-23): 읽는 코드가 없는 옛 보관분을 IndexedDB('kv' 'ls:<키>')로 옮긴다.
+   쓴 뒤 다시 읽어 글자가 같을 때만 localStorage 키를 지운다. 실패하면 그대로 둔다(아무것도 잃지 않음). 실행은 앱이 자리 잡은 뒤. */
+(function () {
+  var MOVE = ['userLinesBackup'];
+  function run() {
+    if (!window.indexedDB || typeof __ulIdb !== 'function') return;
+    MOVE.reduce(function (p, k) {
+      return p.then(function () {
+        var v = null; try { v = localStorage.getItem(k); } catch (e) {}
+        if (v == null || v.length < 2) return null;
+        return __ulIdb().then(function (db) {
+          function done(x) { try { db.close(); } catch (e) {} return x; }
+          return new Promise(function (res, rej) { var t = db.transaction('kv', 'readwrite'); t.objectStore('kv').put(v, 'ls:' + k); t.oncomplete = res; t.onerror = function () { rej(t.error); }; t.onabort = function () { rej(t.error || new Error('abort')); }; })
+            .then(function () { return new Promise(function (res, rej) { var q = db.transaction('kv').objectStore('kv').get('ls:' + k); q.onsuccess = function () { res(q.result); }; q.onerror = function () { rej(q.error); }; }); })
+            .then(function (back) { if (back === v) { try { localStorage.removeItem(k); } catch (e) {} } return done(); }, function () { return done(); });
+        });
+      }).catch(function () {});
+    }, Promise.resolve()).then(function () { if (typeof renderStorage === 'function') { try { renderStorage(); } catch (e) {} } });
+  }
+  setTimeout(run, 5000);
+})();
+</script>
 <script id="sj-pro-js">
 (function () {
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
   function openAcct() { if (typeof window.SJ_openAccount === 'function') window.SJ_openAccount(); }
+  var inAcct = false; try { inAcct = localStorage.getItem('sjSyncOn') === '1'; } catch (e) {}   // 로그인해 쓰는 사람(Pro·체험 포함)에게는 Pro 안내(알약·띠)를 아예 만들지 않는다
   var more = document.getElementById('navMore');
-  if (more && more.parentNode && !document.getElementById('sjProPill')) {
+  if (!inAcct && more && more.parentNode && !document.getElementById('sjProPill')) {
     var b = document.createElement('button'); b.type = 'button'; b.id = 'sjProPill'; b.className = 'sj-pro-pill'; b.textContent = 'Pro'; b.setAttribute('aria-label', 'Pro'); b.onclick = openAcct;
     more.parentNode.insertBefore(b, more);
   }
   var shelf = document.querySelector('#view-hub .bookshelf');
-  if (shelf && shelf.parentNode && !document.getElementById('sjProBand')) {
+  if (!inAcct && shelf && shelf.parentNode && !document.getElementById('sjProBand')) {
     var d = document.createElement('div'); d.id = 'sjProBand'; d.className = 'sj-pro-band';
     d.innerHTML = '<span class="sj-pro-tag">Pro</span><p></p><button type="button"></button>';
     d.querySelector('p').textContent = T('처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.');
@@ -22393,6 +22462,39 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
   }
 })();
 </script>
+<style id="sj-heb-fix-css">
+/* 히브리어 단어 밑줄(2026-12-23): 글자 밑 모음 기호(니쿠드)에 밑줄·눌림 배경이 닿아 답답하던 것 — 단어 칸 아래를 글자 크기에 비례해 띄운다(모든 히브리어 책·모든 화면 언어) */
+:is(#view-genesis1,.heb-view) .greek-line{line-height:1.95}
+/* 단어 패널 맨 아래(2026-12-23): 내 메모 밑 저장 상태 줄(빈 18px)+패널 아래 여백이 겹쳐 잘린 듯 비어 보이던 것.
+   상태 줄은 높이를 차지하지 않고 메모 칸 오른쪽 아래에 겹쳐 뜬다 */
+.info-panel .memo-actions{height:0;margin-top:0;position:relative;overflow:visible}
+.info-panel .memo-status{position:absolute;right:2px;bottom:6px;line-height:16px;pointer-events:none}
+.info-panel-inner .pad{padding-bottom:14px}
+.word-sheet .info-panel-inner .pad{padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+</style>
+<style id="sj-stat-css">
+/* 내 계정 공부 통계(2026-12-23): 카드와 같은 먹색·얇은 선. 막대는 둥근 끝 */
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec.sj-ac-stat{grid-column:1/-1}
+.sj-st-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.sj-st-num{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--border-soft);border-radius:8px}
+.sj-st-num b{font:600 26px/1.1 var(--serif,var(--sans));font-variant-numeric:tabular-nums;color:var(--text-main)}
+.sj-st-num span{font:500 12px/1.3 var(--sans);color:var(--text-muted,#6b655b)}
+.sj-st-grp{margin-top:18px}
+.sj-st-grp h4{margin:0 0 8px;font:600 13px var(--sans);color:var(--text-main)}
+.sj-st-bar{display:flex;gap:3px;height:14px}
+.sj-st-bar>i{flex-basis:0;min-width:6px;border-radius:7px}
+.sj-st-b0{background:#cfc6b4}.sj-st-b1{background:#a89d86}.sj-st-b2{background:#5b564b}.sj-st-b3{background:#1b1a18}
+.sj-st-leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font:500 12px var(--sans);color:var(--text-muted,#6b655b)}
+.sj-st-leg>span{display:inline-flex;align-items:center;gap:6px}
+.sj-st-leg>span>i{width:9px;height:9px;border-radius:50%}
+.sj-st-days{display:flex;gap:5px;align-items:flex-end;height:96px}
+.sj-st-day{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%}
+.sj-st-track{flex:1 1 auto;width:100%;display:flex;align-items:flex-end;border-radius:6px;background:color-mix(in srgb,var(--text-main) 6%,transparent)}
+.sj-st-track>i{display:block;width:100%;min-height:0;border-radius:6px;background:#a89d86;position:relative;overflow:hidden}
+.sj-st-track>i>u{position:absolute;left:0;right:0;bottom:0;background:#1b1a18;border-radius:0}
+.sj-st-day>span{font:500 10px var(--sans);color:var(--text-muted,#6b655b);font-variant-numeric:tabular-nums}
+@media(max-width:520px){.sj-st-nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 <style id="sj-hub2-css">
 /* 메인 메뉴(2026-12-23, 아주 조금만): 맨 위 줄을 살짝 얇게, 칸 사이를 살짝 띄움. 나머지는 그대로 */
 body .site-header-inner{padding-top:8px!important;padding-bottom:8px!important}
@@ -25062,8 +25164,8 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 .study-view .greek-word:hover::before,.study-view .greek-word.active::before{transform-origin:0 50%}
 .study-view .greek-word:dir(rtl)::before,:is(#view-genesis1,.heb-view) .greek-word::before{transform-origin:0 50%}
 .study-view .greek-word:dir(rtl):hover::before,.study-view .greek-word:dir(rtl).active::before,:is(#view-genesis1,.heb-view) .greek-word:hover::before,:is(#view-genesis1,.heb-view) .greek-word.active::before{transform-origin:100% 50%}
-:is(#view-genesis1,.heb-view) .greek-word{box-sizing:border-box;height:1.4em;line-height:1.4;padding:0 .3em;margin-inline:-.3em .12em;vertical-align:baseline}   /* 높이를 못 박는다: 닉쿠드 글꼴이 섞이면 줄 상자가 1.95em 까지 부풀어 올랐다 */   /* 글자 상자: 위아래는 글자에 맞게 줄이고(1.95em→1.5em), 좌우는 .3em 넓힌다(바깥 간격은 그대로 — 안 겹치게 마이너스 여백) */
-:is(#view-genesis1,.heb-view) .greek-word::before{bottom:-.02em!important;left:.3em;right:.3em}
+:is(#view-genesis1,.heb-view) .greek-word{box-sizing:border-box;height:1.72em;line-height:1.72;padding:0 .3em;margin-inline:-.3em .12em;vertical-align:baseline}   /* 높이를 못 박는다: 닉쿠드 글꼴이 섞이면 줄 상자가 1.95em 까지 부풀어 올랐다 */   /* 글자 상자: 위아래는 글자에 맞게 줄이고(1.95em→1.5em), 좌우는 .3em 넓힌다(바깥 간격은 그대로 — 안 겹치게 마이너스 여백) */
+:is(#view-genesis1,.heb-view) .greek-word::before{bottom:.04em!important;left:.3em;right:.3em}   /* 모음 기호(니쿠드)가 글자 밑으로 내려오므로 밑줄은 그 아래(2026-12-23) */
 .study-view .greek-word:hover::before{opacity:.32}
 .study-view .greek-word.active::before{height:2px;opacity:1}
 .study-view .greek-word.active{background-image:none!important}   /* 예전 파란 배경 밑줄이 새 밑줄과 겹쳐 두 줄로 보이던 것 */

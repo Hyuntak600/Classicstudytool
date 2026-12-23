@@ -102,3 +102,21 @@ test('요청 수 한도: 바인딩이 막으면 429, 서명으로 확인하는 �
   const e4 = env({ RL_USER: { limit: async () => { throw new Error('down'); } } }), c4 = await login(e4);
   assert.equal((await push(e4, c4, [memo(1)])).status, 200);
 });
+
+test('개발자 일괄 올리기: DEV_BULK_UNTIL 이 지금보다 뒤일 때만 개발자 계정이 하루·저장 한도를 건너뛴다', async () => {
+  const items = [1, 2, 3, 4, 5, 6].map(i => memo(i));
+  // 보통 계정은 DEV_BULK_UNTIL 이 있어도 건너뛰지 못한다
+  let e = env({ SYNC_LIMIT_DAILY: '3', SYNC_LIMIT_ROWS: '3', DEV_BULK_UNTIL: String(Date.now() + DAY) }), cookie = await login(e);
+  assert.equal((await push(e, cookie, items)).status, 429, '개발자가 아니면 한도 그대로');
+  // 개발자 계정 + 기간 안: 통과, 행 수 계산도 맞는다
+  e = env({ SYNC_LIMIT_DAILY: '3', SYNC_LIMIT_ROWS: '3', DEV_BULK_UNTIL: String(Date.now() + DAY) }); cookie = await login(e);
+  await e.DB.prepare('UPDATE users SET dev = 1').run();
+  assert.equal((await push(e, cookie, items)).status, 200);
+  assert.equal((await user(e)).kv_rows, 6);
+  // 기간이 지났거나 값이 없으면 개발자도 한도에 걸린다
+  for (const v of [String(Date.now() - 1000), undefined]) {
+    e = env({ SYNC_LIMIT_DAILY: '3', SYNC_LIMIT_ROWS: '3', ...(v ? { DEV_BULK_UNTIL: v } : {}) }); cookie = await login(e);
+    await e.DB.prepare('UPDATE users SET dev = 1').run();
+    assert.equal((await push(e, cookie, items)).status, 429, '기간 밖: 한도 그대로');
+  }
+});

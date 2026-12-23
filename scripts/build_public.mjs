@@ -154,11 +154,10 @@ fs.copyFileSync(path.join(ROOT, 'img/favicon-32.png'), path.join(OUT, 'favicon-3
 fs.copyFileSync(path.join(ROOT, 'img/favicon.svg'), path.join(OUT, 'favicon.svg'));
 fs.copyFileSync(path.join(ROOT, 'manifest.json'), path.join(OUT, 'manifest.webmanifest'));
 fs.writeFileSync(path.join(OUT, 'browserconfig.xml'), '<?xml version="1.0" encoding="utf-8"?>\n<browserconfig><msapplication><tile><square150x150logo src="/img/icon-192.png"/><TileColor>#1b1a18</TileColor></tile></msapplication></browserconfig>\n');
-// 언어 폴더 밑으로 잘못 풀린 에셋 경로(/it/img/…)는 뿌리의 같은 파일로 보낸다. 아래 /<언어>/:work/:n 규칙보다 앞에 둔다(그 규칙이 에셋 경로까지 삼켜 앱으로 302 하던 것)
-const assetRules = PLANGS.map(([, dir]) => ['img', 'fonts', 'data', 'i18n'].map(d => `/${dir}/${d}/* /${d}/:splat 301`).join('\n')).join('\n');
+// 참고(2026-12-23 운영 확인): /de/img/… 같은 에셋 경로는 아래 /<언어>/:work/:n 규칙이 받아 앱으로 302 된다. 그 앞에 /<언어>/img/* 301 규칙을 둬도 운영(Cloudflare)은 :work/:n 쪽을 먼저 적용해서 소용이 없었다. 404 가 아니라 302 이고 사용자 화면에는 영향이 없어 그대로 둔다
 // /<언어>/learn (끝에 learn 만) 은 서재 목록으로
 const learnRules = PLANGS.map(([, dir]) => `/${dir}/learn /${dir}/library/ 301\n/${dir}/learn/ /${dir}/library/ 301`).join('\n') + '\n/learn /library/ 301\n/learn/ /library/ 301';
-fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n' + assetRules + '\n' + learnRules + '\n'
+fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n' + learnRules + '\n'
   + PLANGS.filter(([, dir]) => !FULL_DIRS.has(dir)).map(([ui, dir]) => `/${dir}/:work/:n/ /shell.html?lang=${ui}#/:work/:n 302\n/${dir}/:work/:n /shell.html?lang=${ui}#/:work/:n 302`).join('\n') + '\n');
 // _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 scripts/csp.mjs 한 곳에서 정한다(인라인 스크립트가 많아 'unsafe-inline' 은 남기고 나가는 길을 좁힘)
 fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n  Content-Security-Policy: ' + CSP + '\n/version.json\n  Cache-Control: no-store\n/fonts/*.woff2\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n');   // 글꼴 조각 이름은 내용이 바뀌면 바뀐다
