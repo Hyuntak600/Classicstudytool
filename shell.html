@@ -22317,17 +22317,9 @@ dialog.sj-ask button:focus-visible{outline:2px solid var(--text-main);outline-of
 @media not all{dialog.sj-ask[open]{animation:none}}
 </style>
 <style id="sj-hub2-css">
-/* 메인 메뉴 비율(2026-12-23): 맨 위 줄을 얇게, 머리와 중복되던 큰 로고를 빼고, 가운데(언어 칸)를 키우고 아래 여백을 늘린다 */
+/* 메인 메뉴(2026-12-23, 아주 조금만): 맨 위 줄을 살짝 얇게, 칸 사이를 살짝 띄움. 나머지는 그대로 */
 body .site-header-inner{padding-top:8px!important;padding-bottom:8px!important}
-body .site-header .uv-wm{height:18px!important;width:auto}
-body #view-hub{max-width:calc(1120px * var(--pwk,1))!important}   /* 칸은 황금비(1.618:1)라 폭을 넓히면 높이도 같은 비율로 커진다 */
-body #view-hub{padding-top:44px!important;padding-bottom:140px!important}
-body #view-hub .hub-header h1{display:none!important}
-body #view-hub .hub-kicker{margin-bottom:8px}
-body #view-hub .uv-hub-sub{margin:0 0 34px!important;font:500 24px/1.35 var(--serif)!important;color:var(--text-main)!important;letter-spacing:.01em}
-body #view-hub .bookshelf{row-gap:26px;grid-template-columns:repeat(3,minmax(0,1fr))}
-@media (max-width:900px){body #view-hub .bookshelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){body #view-hub .bookshelf{grid-template-columns:minmax(0,1fr)}}
+body #view-hub .bookshelf{row-gap:24px}
 </style>
 <style id="sj-polish-css">
 /* 다듬기(2026-12-23): 툴바 순환 버튼·범위 창 색·시험 기록 행·내 계정 하단·카드 창 머리띠·모드 단추 글자 세로 맞춤 */
