@@ -276,3 +276,23 @@ test('올리기 묶음은 글자 수가 아니라 바이트로 센다: 한글이
   let n = 0; for (let i = 1; i <= 150; i++) if ((B.localStorage.getItem('memoc::linesContainerIliad::Iliad 1.' + i + '::0') || '').length === 1001 + String(i).length - 1) n++;
   assert.equal(n, 150, '150개 모두 받아짐');
 });
+
+test('올리기: 서버가 요청이 몰렸다(429)고 하면 기다렸다 같은 묶음을 다시 보내 끝까지 올린다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jar = {};
+  let fails = 2;
+  const A = makeDevice(env, jar);
+  await signIn(A);
+  const realFetch = A.fetch;
+  A.fetch = async (p, opt = {}) => {
+    if (opt.method === 'POST' && String(p).startsWith('/api/sync') && fails > 0) { fails--; return new Response(JSON.stringify({ error: 'rate' }), { status: 429, headers: { 'content-type': 'application/json' } }); }
+    return realFetch(p, opt);
+  };
+  for (let i = 1; i <= 30; i++) A.localStorage.setItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 2.' + i + '::0', '메모' + i);
+  const seen = [];
+  const r = await A.SJ_sync.uploadDevice((n, t) => seen.push(n + '/' + t));
+  assert.ok(!r.error, '429 를 두 번 받아도 끝까지: ' + JSON.stringify(r));
+  assert.ok(r.pushed >= 30, JSON.stringify(r));
+  assert.ok(seen.length >= 1, '진행 표시가 불린다');
+  assert.equal(fails, 0, '가짜 429 가 실제로 두 번 쓰였다');
+});
