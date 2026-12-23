@@ -25734,7 +25734,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 #view-vocab-quiz-session .vqz-prog i.part{background:#E3B456}
 #view-vocab-quiz-session .vqz-prog i.no{background:#D97A6E}
 #view-vocab-quiz-session .vqz-prog i.cur{background:#EDE9E2}
-#view-vocab-quiz-session .qz>:not(.fc-top):not(.vqz-prog){width:auto!important;max-width:none!important;margin-left:32px!important;margin-right:32px!important}
+#view-vocab-quiz-session .qz>:not(.fc-top):not(.vqz-prog){width:auto!important;margin-left:32px!important;margin-right:32px!important}
 #view-vocab-quiz-session .qz [hidden],#view-vocab-quiz-session .qz .fc-sub[hidden],#view-vocab-quiz-session .qz .fc-res[hidden]{display:none!important}
 #view-vocab-quiz-session .qz #qzMain{margin-top:36px!important;margin-bottom:8px!important;font:500 52px/1.15 var(--serif)!important;color:var(--text-main);text-align:left!important;overflow-wrap:anywhere}
 #view-vocab-quiz-session .qz #qzMain.m{font-size:28px!important;line-height:1.35!important}
@@ -25801,7 +25801,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 #vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.part{background:#E3B456}
 #vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.no{background:#D97A6E}
 #vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.cur{background:#EDE9E2}
-#vocabFlashModalOverlay .vocab-flash-modal-card .fc>:not(.fc-top):not(.vqz-prog){width:auto!important;max-width:none!important;margin-left:32px!important;margin-right:32px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc>:not(.fc-top):not(.vqz-prog){width:auto!important;margin-left:32px!important;margin-right:32px!important}
 #vocabFlashModalOverlay .vocab-flash-modal-card .fc [hidden],#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-sub[hidden],#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-res[hidden]{display:none!important}
 #vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain{margin-top:36px!important;margin-bottom:8px!important;font:500 52px/1.15 var(--serif)!important;color:var(--text-main);text-align:left!important;overflow-wrap:anywhere}
 #vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain.m{font-size:28px!important;line-height:1.35!important}
@@ -25877,6 +25877,27 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res[hidden]{display:none!important}
 :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>*{align-self:stretch}
 :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>.fc-v{align-self:flex-start;width:auto!important}
+/* 정렬 다시(운영자 2026-12-23 "정답 칸이 좌우로 너무 넓고 여백이 제각각"): 카드 폭을 줄이고, 모든 줄을 같은 왼쪽 선(28px)에서 시작,
+   위아래 간격은 8·16·24 세 가지만. 입력칸은 360px 까지, 단추는 입력칸 바로 아래 같은 선에 */
+#view-vocab-quiz-session{max-width:calc(600px * var(--pwk,1))!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card{width:min(560px,calc(100vw - 24px))!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc)>:not(.fc-top):not(.vqz-prog){margin-left:28px!important;margin-right:28px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-top{padding-left:28px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzMain,#fcMain){margin-top:28px!important;margin-bottom:8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzHint){margin-bottom:8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzRef,#fcRef){margin-bottom:24px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src{margin-bottom:8px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcRef{margin-top:0!important;margin-bottom:24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-kbd{width:100%!important;max-width:360px!important;margin-bottom:16px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-in{height:48px!important;font-size:18px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzSub,#fcSub){margin-bottom:28px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res{margin-top:8px!important;margin-bottom:28px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-v{margin:0 0 8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-a{margin:0!important;font-size:22px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-sub{justify-content:flex-start!important;margin:24px 0 0!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(.fc-go,.fc-lnk){min-height:44px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-nav{padding:12px 0!important}
+@media (max-width:560px){:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc)>:not(.fc-top):not(.vqz-prog){margin-left:18px!important;margin-right:18px!important}:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-top{padding-left:18px!important}:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-kbd{max-width:none!important}}
 </style>
 <script id="sj-vqt2-js">
 (function () {
