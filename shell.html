@@ -23156,6 +23156,17 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; }, F = function () { return SJ_f.apply(null, arguments); };
   var LANG = { hbo: 'עִבְרִית', grc: 'Ἑλληνικά', la: 'Latina', es: 'Español', pt: 'Português', lzh: '漢文' };
   function viewOf(wk) { var ch = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (c) { return c.workKey === wk; })[0]; return ch && ch.viewId; }
+  // 굵은 도넛: 오늘 할 복습과 새 단어의 비율, 가운데에 오늘 할 개수. 끝은 둥글게, 색은 밝은 그라데이션
+  function donut(a, b, tot) {
+    var R = 50, W = 20, C = 2 * Math.PI * R, both = a > 0 && b > 0, gap = both ? W + 6 : 0, t = (a + b) || 1;
+    var la = a ? Math.max(1, a / t * C - gap) : 0, lb = b ? Math.max(1, b / t * C - gap) : 0;
+    function arc(cls, len, off) { return len ? '<circle class="' + cls + '" cx="70" cy="70" r="' + R + '" stroke-dasharray="' + len.toFixed(1) + ' ' + C.toFixed(1) + '" stroke-dashoffset="' + (-off).toFixed(1) + '" style="--len:' + len.toFixed(1) + '"/>' : ''; }
+    return '<svg class="v12-ring" viewBox="0 0 140 140" role="img" aria-label="' + escHtml(T('오늘 복습') + ' ' + tot) + '"><defs>'
+      + '<linearGradient id="v12ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3EFE6"/><stop offset="1" stop-color="#B9B0A0"/></linearGradient>'
+      + '<linearGradient id="v12gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6F3B6"/><stop offset="1" stop-color="#3FAE68"/></linearGradient></defs>'
+      + '<circle class="t" cx="70" cy="70" r="' + R + '"/>' + arc('a', la, both ? gap / 2 : 0) + arc('b', lb, both ? la + gap * 1.5 : 0)
+      + '<text x="70" y="76" text-anchor="middle" class="n">' + tot + '</text></svg>';
+  }
   function draw() {
     var v = document.getElementById('view-vocab'); if (!v) return;
     var ov = vocabOverview(), box = document.getElementById('vFull');
@@ -23172,9 +23183,10 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
     }).join('') + '</div></div>';
     var lv = window.SJ_lastView ? SJ_lastView() : null, nNew = Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY), todayN = Math.min(ov.due.length, VOCAB_DUE_PER_DAY) + nNew;
     h += '<div class="v12-side">';
-    if (lv) h += '<button type="button" class="v9-go" data-v="' + escHtml(lv) + '"><span><small>' + escHtml(T('이어 읽기')) + '</small>' + escHtml(chLabel(lv)) + '</span><i aria-hidden="true">→</i></button>';
-    h += '<div><h3>' + escHtml(T('오늘 복습')) + '</h3><div class="v12-today"><div class="v12-big">' + todayN + '</div>'
-      + '<p>' + escHtml(T('복습할 차례') + ' ' + ov.due.length + ' · ' + T('새 단어') + ' ' + nNew) + '</p><div class="v12-btns">'
+    if (lv) h += '<div><h3>' + escHtml(T('이어 읽기')) + '</h3><button type="button" class="v9-go" data-v="' + escHtml(lv) + '"><span>' + escHtml(chLabel(lv)) + '</span><i aria-hidden="true">→</i></button></div>';
+    var dueToday = Math.min(ov.due.length, VOCAB_DUE_PER_DAY);
+    h += '<div><h3>' + escHtml(T('오늘 복습')) + '</h3><div class="v12-today"><div class="v12-ringrow">' + donut(dueToday, nNew, todayN)
+      + '<ul class="v12-leg"><li><i class="a"></i><span>' + escHtml(T('복습할 차례')) + '</span><b>' + ov.due.length + '</b></li><li><i class="b"></i><span>' + escHtml(T('새 단어')) + '</span><b>' + nNew + '</b></li></ul></div><div class="v12-btns">'
       + (todayN ? '<button type="button" class="go">' + escHtml(T('시작')) + '</button>' : '')
       + (ov.wrong.length ? '<button type="button" class="wr">' + escHtml(T('자주 틀린 단어')) + ' ' + Math.min(ov.wrong.length, 30) + '</button>' : '') + '</div></div></div>'
       + '<div class="v12-tot"><span><b>' + ov.total + '</b>' + escHtml(T('저장한 단어')) + '</span><span><b>' + (ov.memN || 0) + '</b>' + escHtml(T('외움')) + '</span></div></div>';
@@ -23190,6 +23202,32 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   if (typeof r === 'function') renderVocabHome = window.renderVocabHome = function () { var x = r.apply(this, arguments); try { draw(); } catch (e) {} return x; };
 })();
 </script>
+<style id="sj-home2-css">
+/* 단어장 첫 화면(2026-12-23): 책은 가로 카드로 작게, 이어 읽기도 제목줄을 두어 윗선을 맞추고, 오늘 복습은 굵은 도넛 하나로 */
+#vFull .v9-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#vFull .v9-p{flex-direction:row;align-items:stretch}
+#vFull .v9-cov{width:84px;flex:none;aspect-ratio:3/4;height:auto}
+#vFull .v9-cov.none{font-size:28px}
+#vFull .v9-meta{align-content:center;min-width:0;padding:12px 14px}
+#vFull .v9-meta b{font-size:17px}
+#vFull .v9-go{margin:0}
+#vFull .v12-ringrow{display:flex;align-items:center;gap:22px;margin:0 0 18px}
+#vFull .v12-ring{flex:none;width:148px;height:148px;transform:rotate(-90deg);overflow:visible;filter:drop-shadow(0 0 10px rgba(198,243,182,.18))}
+#vFull .v12-ring circle{fill:none;stroke-width:20;stroke-linecap:round}
+#vFull .v12-ring .t{stroke:rgba(255,255,255,.08)}
+#vFull .v12-ring .a{stroke:url(#v12ga);animation:v12ring .9s cubic-bezier(.22,.61,.36,1) both}
+#vFull .v12-ring .b{stroke:url(#v12gb);animation:v12ring .9s .12s cubic-bezier(.22,.61,.36,1) both}
+#vFull .v12-ring text{transform:rotate(90deg);transform-origin:70px 70px;fill:#EDE9E2;font:500 40px var(--serif)}
+@keyframes v12ring{from{stroke-dasharray:0 999}}
+#vFull .v12-leg{list-style:none;margin:0;padding:0;display:grid;gap:12px;flex:1;min-width:0}
+#vFull .v12-leg li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;align-items:center;gap:10px;font:14px var(--sans);color:var(--lb-on2,#A8A299)}
+#vFull .v12-leg li i{width:12px;height:12px;border-radius:50%}
+#vFull .v12-leg li i.a{background:linear-gradient(135deg,#F3EFE6,#B9B0A0)}
+#vFull .v12-leg li i.b{background:linear-gradient(135deg,#C6F3B6,#3FAE68)}
+#vFull .v12-leg li b{font:500 20px var(--serif);color:#EDE9E2;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){#vFull .v12-ring .a,#vFull .v12-ring .b{animation-duration:.9s!important}}
+@media (max-width:480px){#vFull .v9-list{grid-template-columns:1fr}#vFull .v12-ring{width:124px;height:124px}}
+</style>
 <style id="sj-qs3-css">
 /* 빠른 검색 다듬기(운영자 2026-12-21): 머리 위 여백 줄이고, 입력칸은 보통 높이, 파란 초점 테두리가 칸 가장자리와 겹치지 않게 밑줄 하나로 */
 #qsOverlay .qs-hd{padding:8px 16px 0}
