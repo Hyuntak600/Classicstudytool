@@ -19041,7 +19041,8 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
     btn.querySelector('.sj-lang-lab').textContent = LABEL[LANG] || 'Language';
     btn.querySelector('.sj-lang-cur').textContent = NAMES[LANG] || LANG;
     var list = document.createElement('div'); list.id = 'sjLangList'; list.className = 'sj-lang-list'; list.setAttribute('role', 'listbox'); list.hidden = true;
-    Object.keys(NAMES).forEach(function (k) {
+    // 지금 쓰는 언어를 맨 위에 두고(운영자 2026-12-23), 나머지는 원래 순서
+    Object.keys(NAMES).sort(function (x, y) { return (y === LANG) - (x === LANG); }).forEach(function (k) {
       var o = document.createElement('button'); o.type = 'button'; o.className = 'sj-lang-opt'; o.lang = k; o.setAttribute('role', 'option');
       o.textContent = NAMES[k];
       if (k === LANG) { o.classList.add('on'); o.setAttribute('aria-selected', 'true'); }
@@ -21176,6 +21177,7 @@ function merged(localV, serverV, v) {
     if (!document.body) return;
     if (!bar) { bar = document.createElement('div'); bar.id = 'sjOffBar'; bar.setAttribute('role', 'status'); document.body.appendChild(bar); }
     bar.textContent = T(LS.getItem('sjLastSync') ? '오프라인이에요. 연결되면 자동으로 올라가요. 그 전에 이 기기의 브라우저 저장소를 지우면 올리지 못한 변경이 사라질 수 있어요.' : '오프라인이에요. 계정 자료를 아직 받지 못했어요. 이 상태에서 적은 내용은 연결되기 전에 앱을 닫거나 로그아웃하면 사라질 수 있어요.');
+    var pend = Object.keys(dirty).length; if (pend && LS.getItem('sjLastSync')) bar.textContent += ' ' + F('올리지 못한 변경 {0}개', pend);
     bar.hidden = false;
   }
   (function () {
@@ -23421,6 +23423,20 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 #vFull .v12-ring text.n{transform:none;transform-origin:0 0;fill:#EDE9E2;font:500 38px var(--serif);text-anchor:start;dominant-baseline:alphabetic;font-variant-numeric:lining-nums tabular-nums}
 #vFull .v12-tot{padding-top:2px}
 @media (max-width:480px){#vFull .v12-ring{width:108px;height:108px}}
+/* 로그인 안 한 내 계정: 혜택 네 줄을 얇은 선으로 나뉜 2×2 칸으로(문장은 그대로, 칸만 정리) */
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list{max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0 -26px 0;border-top:1px solid var(--border-soft)}
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list li{border:0;padding:18px 26px;font:14.5px/1.6 var(--sans);color:var(--text-sub);box-shadow:inset 0 -1px 0 var(--border-soft)}
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list li:nth-child(odd){box-shadow:inset 0 -1px 0 var(--border-soft),inset -1px 0 0 var(--border-soft)}
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list li:nth-last-child(-n+2){box-shadow:inset -1px 0 0 var(--border-soft)}
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list li:nth-last-child(-n+2):nth-child(even){box-shadow:none}
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list li:first-child{padding-top:18px}
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec:has(>.sj-ac-list){grid-column:1/-1;padding-bottom:0}
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec:has(>.sj-ac-list)+.sj-ac-sec{grid-column:1/-1;border-left:0!important;border-top:1px solid var(--border-soft)}
+@media(max-width:700px){
+  #sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list{grid-template-columns:minmax(0,1fr);margin:0 -20px 0}
+  #sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list li{padding:15px 20px;box-shadow:inset 0 -1px 0 var(--border-soft)!important}
+  #sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec>.sj-ac-list li:last-child{box-shadow:none!important}
+}
 </style>
 <style id="sj-qs3-css">
 /* 빠른 검색 다듬기(운영자 2026-12-21): 머리 위 여백 줄이고, 입력칸은 보통 높이, 파란 초점 테두리가 칸 가장자리와 겹치지 않게 밑줄 하나로 */

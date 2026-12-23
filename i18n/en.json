@@ -2686,4 +2686,5 @@
 "이 기기 자료 보관분 (로그인 중)":"This device's data kept aside (while signed in)",
 "동기화 관리용":"Sync bookkeeping",
 "정보 추가(AI) 큐·설정":"Add-info (AI) queue and settings",
-"백업 파일 사본":"Backup file copies"}
+"백업 파일 사본":"Backup file copies",
+"올리지 못한 변경 {0}개":"{0} changes not uploaded yet"}
