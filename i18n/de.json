@@ -2669,4 +2669,7 @@
 "이 기기 자료를 되돌리지 못했어요. 저장 공간을 확인해 주세요.":"Die Daten dieses Geräts konnten nicht wiederhergestellt werden. Bitte prüfe den Speicherplatz.",
 "이 기기 자료":"Daten auf diesem Gerät",
 "로그인하기 전 이 기기에 있던 자료 {0}개가 따로 보관돼 있어요. 올리기 전에는 계정에 들어가지 않아요.":"{0} Einträge aus der Zeit vor der Anmeldung liegen getrennt auf diesem Gerät. Sie gelangen erst nach dem Hochladen in dein Konto.",
-"계정에 올리기":"In Konto hochladen"}
+"계정에 올리기":"In Konto hochladen",
+"오늘 올릴 수 있는 양을 넘었어요. {0}개는 올렸고, 나머지는 내일 다시 올려 주세요.":"Das heutige Upload-Limit ist erreicht. {0} Einträge wurden hochgeladen, den Rest lädst du morgen hoch.",
+"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 로그아웃하면 그대로 돌아오고, 올리면 계정에도 들어가요.":"Auf diesem Gerät liegen {0} Einträge aus der Zeit vor der Anmeldung. Nach dem Abmelden sind sie unverändert zurück, und beim Hochladen gelangen sie auch in dein Konto.",
+"지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.":"Gelöschte Daten lassen sich nicht wiederherstellen. Zum Fortfahren gib DELETE ein."}

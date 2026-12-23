@@ -131,7 +131,9 @@ if (SITE) {
   const first = {};
   for (const u of seo.urls) { const c = chap(u); if (c && (first[c.k] == null || c.n < first[c.k])) first[c.k] = c.n; }
   const core = [...INDEXED, ...policyUrls], rest = [];
-  for (const u of seo.urls) { const c = chap(u); (!c || c.n === first[c.k] ? core : rest).push(u); }
+  // /<언어>/learn/<독자층>/ (en·ko 빼고)은 아래 _redirects 의 /<언어>/:work/:n 규칙에 가려 앱으로 302 되므로 사이트맵에 넣지 않는다(200 이 아닌 주소는 사이트맵에 두지 않는다)
+  const shadowed = u => PLANGS.some(([, d]) => d !== 'en' && u.startsWith(d + '/learn/'));
+  for (const u of seo.urls.filter(u => !shadowed(u))) { const c = chap(u); (!c || c.n === first[c.k] ? core : rest).push(u); }
   const urlset = list => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + list.map(u => { const d = lastmodOf(u); return `  <url><loc>${SITE}/${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`; }).join('\n') + '\n</urlset>\n';
   fs.writeFileSync(path.join(OUT, 'sitemap-core.xml'), urlset(core));
@@ -146,7 +148,17 @@ if (SITE) {
 // 한국어는 뿌리 경로라 /ko/... 로 들어오면 뿌리로 옮긴다. 정적 파일 전체를 shell.html 로 받는 SPA 방식(/* /shell.html 200)은 쓰지 않는다:
 // shell.html 의 상대 경로(data/·i18n/·img/)가 깊은 주소에서 깨지고, 없는 주소가 모두 200 이 되어 Search Console 에 '소프트 404' 로 잡힌다
 const FULL_DIRS = new Set(['en']);
-fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n'
+// 자동 요청 파일 별칭(2026-12-23): 아이폰 사파리·메신저 링크 미리보기·구형 브라우저가 <link> 와 상관없이 뿌리에서 찾는 파일. 404 가 쌓이지 않게 같은 파일을 뿌리에도 둔다
+for (const a of ['apple-touch-icon.png', 'apple-touch-icon-precomposed.png', 'apple-touch-icon-120x120.png', 'apple-touch-icon-180x180.png']) fs.copyFileSync(path.join(ROOT, 'img/apple-touch-icon.png'), path.join(OUT, a));
+fs.copyFileSync(path.join(ROOT, 'img/favicon-32.png'), path.join(OUT, 'favicon-32.png'));
+fs.copyFileSync(path.join(ROOT, 'img/favicon.svg'), path.join(OUT, 'favicon.svg'));
+fs.copyFileSync(path.join(ROOT, 'manifest.json'), path.join(OUT, 'manifest.webmanifest'));
+fs.writeFileSync(path.join(OUT, 'browserconfig.xml'), '<?xml version="1.0" encoding="utf-8"?>\n<browserconfig><msapplication><tile><square150x150logo src="/img/icon-192.png"/><TileColor>#1b1a18</TileColor></tile></msapplication></browserconfig>\n');
+// 언어 폴더 밑으로 잘못 풀린 에셋 경로(/it/img/…)는 뿌리의 같은 파일로 보낸다. 아래 /<언어>/:work/:n 규칙보다 앞에 둔다(그 규칙이 에셋 경로까지 삼켜 앱으로 302 하던 것)
+const assetRules = PLANGS.map(([, dir]) => ['img', 'fonts', 'data', 'i18n'].map(d => `/${dir}/${d}/* /${d}/:splat 301`).join('\n')).join('\n');
+// /<언어>/learn (끝에 learn 만) 은 서재 목록으로
+const learnRules = PLANGS.map(([, dir]) => `/${dir}/learn /${dir}/library/ 301\n/${dir}/learn/ /${dir}/library/ 301`).join('\n') + '\n/learn /library/ 301\n/learn/ /library/ 301';
+fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n' + assetRules + '\n' + learnRules + '\n'
   + PLANGS.filter(([, dir]) => !FULL_DIRS.has(dir)).map(([ui, dir]) => `/${dir}/:work/:n/ /shell.html?lang=${ui}#/:work/:n 302\n/${dir}/:work/:n /shell.html?lang=${ui}#/:work/:n 302`).join('\n') + '\n');
 // _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 scripts/csp.mjs 한 곳에서 정한다(인라인 스크립트가 많아 'unsafe-inline' 은 남기고 나가는 길을 좁힘)
 fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n  Content-Security-Policy: ' + CSP + '\n/version.json\n  Cache-Control: no-store\n/fonts/*.woff2\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n');   // 글꼴 조각 이름은 내용이 바뀌면 바뀐다
@@ -162,7 +174,7 @@ fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X
   fs.writeFileSync(path.join(OUT, 'version.json'), JSON.stringify({ v: BUILD }) + '\n');
   console.log('빌드 번호 ' + BUILD);
 }
-fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n' + (SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''));
+fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n\n# 백링크·사이트 감사 봇: 검색 순위와 무관하고 요청만 늘린다(2026-12-23)\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: SERankingBacklinksBot\nDisallow: /\n' + (SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''));
 
 // Cloudflare 무료 플랜: 배포 1회 파일 20,000개까지
 const total = (function count(d) { return fs.readdirSync(d, { withFileTypes: true }).reduce((a, e) => a + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0); })(OUT);
