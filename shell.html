@@ -23347,17 +23347,44 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; }, F = function () { return SJ_f.apply(null, arguments); };
   var LANG = { hbo: 'עִבְרִית', grc: 'Ἑλληνικά', la: 'Latina', es: 'Español', pt: 'Português', lzh: '漢文' };
   function viewOf(wk) { var ch = (typeof STUDY_CHAPTERS !== 'undefined' ? STUDY_CHAPTERS : []).filter(function (c) { return c.workKey === wk; })[0]; return ch && ch.viewId; }
-  // 굵은 도넛: 오늘 할 복습과 새 단어의 비율, 가운데에 오늘 할 개수. 끝은 둥글게, 색은 밝은 그라데이션
-  function donut(a, b, tot) {
-    var R = 50, W = 20, C = 2 * Math.PI * R, both = a > 0 && b > 0, gap = both ? W + 6 : 0, t = (a + b) || 1;
-    var la = a ? Math.max(1, a / t * C - gap) : 0, lb = b ? Math.max(1, b / t * C - gap) : 0;
-    function arc(cls, len, off) { return len ? '<circle class="' + cls + '" cx="70" cy="70" r="' + R + '" stroke-dasharray="' + len.toFixed(1) + ' ' + C.toFixed(1) + '" stroke-dashoffset="' + (-off).toFixed(1) + '" style="--len:' + len.toFixed(1) + '"/>' : ''; }
+  // 진행 원(운영자 2026-12-23): 12시에서 시계 방향으로, 오늘 할 양 대비 끝낸 양만큼 호. 호 끝은 둥글고 작은 점이 붙는다.
+  // 100% 여도 한 덩어리로 잇지 않고 12시 바로 앞에서 끝내 작은 틈을 남긴다. 0% 는 12시의 끝 점만. 가운데 숫자는 남은 개수.
+  var RR = 50, RW = 16, RC = 2 * Math.PI * RR, RMAX = RC - RW - 7;   // 호가 갈 수 있는 최대 길이: 시작·끝 둥근 끝(각 RW/2)과 틈 7
+  function ringXY(len) { var a = len / RR - Math.PI / 2; return [70 + RR * Math.cos(a), 70 + RR * Math.sin(a)]; }
+  function donut(p, tot) {
+    p = Math.max(0, Math.min(1, p));
+    var len = p * RMAX, xy = ringXY(len);
     return '<svg class="v12-ring" viewBox="0 0 140 140" role="img" aria-label="' + escHtml(T('오늘 복습') + ' ' + tot) + '"><defs>'
-      + '<linearGradient id="v12ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3EFE6"/><stop offset="1" stop-color="#B9B0A0"/></linearGradient>'
       + '<linearGradient id="v12gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6F3B6"/><stop offset="1" stop-color="#3FAE68"/></linearGradient></defs>'
-      + '<circle class="t" cx="70" cy="70" r="' + R + '"/>' + arc('a', la, both ? gap / 2 : 0) + arc('b', lb, both ? la + gap * 1.5 : 0)
-      + '<text x="70" y="76" text-anchor="middle" class="n">' + tot + '</text></svg>';
+      + '<circle class="t" cx="70" cy="70" r="' + RR + '"/>'
+      + '<circle class="p" cx="70" cy="70" r="' + RR + '" transform="rotate(-90 70 70)" stroke-dasharray="' + len.toFixed(2) + ' ' + RC.toFixed(2) + '"' + (len < .5 ? ' opacity="0"' : '') + '/>'
+      + '<circle class="d' + (len < .5 ? ' z' : '') + '" cx="' + xy[0].toFixed(2) + '" cy="' + xy[1].toFixed(2) + '" r="3.4"/>'
+      + '<text class="n" x="70" y="70" font-size="38">' + tot + '</text></svg>';
   }
+  // 숫자를 글자 먹(잉크) 기준으로 원의 한가운데에: 글꼴 기준선·좌우 여백 때문에 치우치지 않게 캔버스로 실제 글자 경계를 재서 맞춘다
+  function centerNums(root) {
+    var cv = centerNums.cv || (centerNums.cv = document.createElement('canvas').getContext('2d'));
+    root.querySelectorAll('.v12-ring text.n').forEach(function (t) {
+      var cs = getComputedStyle(t); cv.font = cs.fontWeight + ' 38px ' + cs.fontFamily;
+      var m = cv.measureText(t.textContent);
+      if (!(m.actualBoundingBoxAscent >= 0)) return;
+      t.setAttribute('x', (70 - (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2).toFixed(2));   // 글자 먹의 가로 중심(왼쪽 한계 L, 오른쪽 R)
+      t.setAttribute('y', (70 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2).toFixed(2));
+    });
+  }
+  // 값이 바뀔 때 호가 0.4초 동안 부드럽게 늘어난다(이전 값에서 새 값으로). 운영자 결정(2026-12-23)에 따라 동작 줄이기 설정에서도 움직인다
+  function animRing(box, from, to) {
+    var arc = box.querySelector('.v12-ring .p'), dot = box.querySelector('.v12-ring .d'); if (!arc || !dot || from === to) return;
+    var t0 = performance.now(), D = 400;
+    (function step(now) {
+      var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3), len = (from + (to - from) * e) * RMAX, xy = ringXY(len);
+      arc.setAttribute('stroke-dasharray', len.toFixed(2) + ' ' + RC.toFixed(2)); arc.setAttribute('opacity', len < .5 ? '0' : '1');
+      dot.setAttribute('cx', xy[0].toFixed(2)); dot.setAttribute('cy', xy[1].toFixed(2)); dot.classList.toggle('z', len < .5);
+      if (k < 1) requestAnimationFrame(step);
+    })(t0);
+  }
+  window.__v12Test = { donut: donut, center: centerNums };   // 화면 확인용(숫자 가운데·100% 틈)
+  function todayDone() { try { var o = typeof loadStudyLog === 'function' ? loadStudyLog() : {}, v = o[dayKey()]; return v && v[0] ? +v[0] : 0; } catch (e) { return 0; } }
   function draw() {
     var v = document.getElementById('view-vocab'); if (!v) return;
     var ov = vocabOverview(), box = document.getElementById('vFull');
@@ -23375,13 +23402,16 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
     var lv = window.SJ_lastView ? SJ_lastView() : null, nNew = Math.min(ov.fresh.length, VOCAB_NEW_PER_DAY), todayN = Math.min(ov.due.length, VOCAB_DUE_PER_DAY) + nNew;
     h += '<div class="v12-side">';
     if (lv) h += '<div><h3>' + escHtml(T('이어 읽기')) + '</h3><button type="button" class="v9-go" data-v="' + escHtml(lv) + '"><span>' + escHtml(chLabel(lv)) + '</span><i aria-hidden="true">→</i></button></div>';
-    var dueToday = Math.min(ov.due.length, VOCAB_DUE_PER_DAY);
-    h += '<div><h3>' + escHtml(T('오늘 복습')) + '</h3><div class="v12-today"><div class="v12-ringrow">' + donut(dueToday, nNew, todayN)
+    var done = todayDone(), quota = todayN + done, pNow = quota ? Math.min(1, done / quota) : 1, pPrev = typeof window.__v12P === 'number' ? window.__v12P : 0;
+    window.__v12P = pNow;
+    h += '<div><h3>' + escHtml(T('오늘 복습')) + '</h3><div class="v12-today"><div class="v12-ringrow">' + donut(pPrev, todayN)
       + '<ul class="v12-leg"><li><i class="a"></i><span>' + escHtml(T('복습할 차례')) + '</span><b>' + ov.due.length + '</b></li><li><i class="b"></i><span>' + escHtml(T('새 단어')) + '</span><b>' + nNew + '</b></li></ul></div><div class="v12-btns">'
       + (todayN ? '<button type="button" class="go">' + escHtml(T('시작')) + '</button>' : '')
       + (ov.wrong.length ? '<button type="button" class="wr">' + escHtml(T('자주 틀린 단어')) + ' ' + Math.min(ov.wrong.length, 30) + '</button>' : '') + '</div></div></div>'
       + '<div class="v12-tot"><span><b>' + ov.total + '</b>' + escHtml(T('저장한 단어')) + '</span><span><b>' + (ov.memN || 0) + '</b>' + escHtml(T('외움')) + '</span></div></div>';
     box.innerHTML = h;
+    centerNums(box); animRing(box, pPrev, pNow);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { centerNums(box); });
     var btns = document.querySelectorAll('#vocabWorkList .vh2-w');
     box.querySelectorAll('[data-i]').forEach(function (b) { b.onclick = function () { var o = btns[+b.dataset.i]; if (o) o.click(); }; });
     box.querySelectorAll('[data-v]').forEach(function (b) { b.onclick = function () { showStudyView(b.dataset.v); }; });
@@ -23425,6 +23455,22 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 #vFull .v12-ringrow{flex-wrap:wrap}
 #vFull .v12-leg{min-width:132px}
 #vFull .v12-leg li{white-space:nowrap}
+</style>
+<style id="sj-ring-css">
+/* 단어장 오른쪽 열(2026-12-23 review-ring): 이어 읽기는 납작하게, 오늘 복습은 위로 올리고 원은 작게, 진행 호는 12시 시작·시계 방향·둥근 끝+끝 점 */
+:is(#vEmpty,#vFull) .v9-go{margin:0;padding:10px 16px;font-size:17px}
+#vFull .v12-side{gap:14px}
+#vFull .v12-today{padding:14px 16px 14px}
+#vFull .v12-ringrow{gap:18px;margin:0 0 12px}
+#vFull .v12-ring{width:118px;height:118px;transform:none;filter:drop-shadow(0 0 8px rgba(198,243,182,.16))}
+#vFull .v12-ring circle{fill:none;stroke-width:16;stroke-linecap:round}
+#vFull .v12-ring .t{stroke:rgba(255,255,255,.1)}
+#vFull .v12-ring .p{stroke:url(#v12gb);animation:none}
+#vFull .v12-ring .d{fill:#252320;stroke:none}
+#vFull .v12-ring .d.z{fill:#EDE9E2}
+#vFull .v12-ring text.n{transform:none;transform-origin:0 0;fill:#EDE9E2;font:500 38px var(--serif);text-anchor:start;dominant-baseline:alphabetic;font-variant-numeric:lining-nums tabular-nums}
+#vFull .v12-tot{padding-top:2px}
+@media (max-width:480px){#vFull .v12-ring{width:108px;height:108px}}
 </style>
 <style id="sj-qs3-css">
 /* 빠른 검색 다듬기(운영자 2026-12-21): 머리 위 여백 줄이고, 입력칸은 보통 높이, 파란 초점 테두리가 칸 가장자리와 겹치지 않게 밑줄 하나로 */
