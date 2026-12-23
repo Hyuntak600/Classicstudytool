@@ -25877,27 +25877,44 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res[hidden]{display:none!important}
 :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>*{align-self:stretch}
 :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>.fc-v{align-self:flex-start;width:auto!important}
-/* 정렬 다시(운영자 2026-12-23 "정답 칸이 좌우로 너무 넓고 여백이 제각각"): 카드 폭을 줄이고, 모든 줄을 같은 왼쪽 선(28px)에서 시작,
-   위아래 간격은 8·16·24 세 가지만. 입력칸은 360px 까지, 단추는 입력칸 바로 아래 같은 선에 */
+/* 정렬·여백 규칙(운영자 2026-12-23 "정답 칸이 너무 넓고 여백이 제각각", "여백을 몇 개만 확정해서"): 여백은 8·16·24 세 가지만.
+   같은 묶음 안 8(단어↔위치, 입력칸↔단추 사이 단추끼리), 묶음 사이 16(단어↔본문 줄, 입력칸↔단추), 큰 덩어리 사이·카드 안쪽 24. 모든 줄은 같은 왼쪽 선(24). 입력칸은 360px 까지 */
 #view-vocab-quiz-session{max-width:calc(600px * var(--pwk,1))!important}
 #vocabFlashModalOverlay .vocab-flash-modal-card{width:min(560px,calc(100vw - 24px))!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc)>:not(.fc-top):not(.vqz-prog){margin-left:28px!important;margin-right:28px!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-top{padding-left:28px!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzMain,#fcMain){margin-top:28px!important;margin-bottom:8px!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzHint){margin-bottom:8px!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzRef,#fcRef){margin-bottom:24px!important}
-#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src{margin-bottom:8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc)>:not(.fc-top):not(.vqz-prog){margin-left:24px!important;margin-right:24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-top{padding:16px 64px 16px 24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzMain,#fcMain){margin-top:24px!important;margin-bottom:8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) #qzHint{margin-bottom:8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) #qzRef{margin-bottom:24px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain{margin-bottom:16px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src{margin-top:0!important;margin-bottom:8px!important;padding:8px 16px!important}
 #vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcRef{margin-top:0!important;margin-bottom:24px!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-kbd{width:100%!important;max-width:360px!important;margin-bottom:16px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-kbd{width:auto!important;max-width:360px!important;margin-bottom:16px!important;box-sizing:border-box}
 :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-in{height:48px!important;font-size:18px!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzSub,#fcSub){margin-bottom:28px!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res{margin-top:8px!important;margin-bottom:28px!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-v{margin:0 0 8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-sub{gap:8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzSub,#fcSub){margin-bottom:24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res{margin-top:0!important;margin-bottom:24px!important}
 :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-a{margin:0!important;font-size:22px!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-sub{justify-content:flex-start!important;margin:24px 0 0!important}
-:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(.fc-go,.fc-lnk){min-height:44px!important}
-#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-nav{padding:12px 0!important}
-@media (max-width:560px){:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc)>:not(.fc-top):not(.vqz-prog){margin-left:18px!important;margin-right:18px!important}:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-top{padding-left:18px!important}:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-kbd{max-width:none!important}}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-sub{justify-content:flex-end!important;margin:16px 0 0!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(.fc-go,.fc-lnk){min-height:48px!important;padding-left:24px!important;padding-right:24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-lnk{padding-left:16px!important;padding-right:16px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-nav{padding:16px 0!important}
+@media (max-width:560px){:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc)>:not(.fc-top):not(.vqz-prog){margin-left:16px!important;margin-right:16px!important}:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-top{padding-left:16px!important}:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-kbd{max-width:none!important}}
+/* 맞음·틀림은 글자 배지 대신 색으로(운영자 2026-12-23 "틀림 상자 밤티, 색깔로 대신, 엔터 누르면 붉은 빛 + 진동"):
+   배지는 화면 읽기용으로만 남기고, 입력칸이 빛과 함께 흔들리거나(틀림) 초록으로 차오른다(맞음). 정답은 입력칸 바로 밑에 색 글자로 */
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>.fc-v{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res{margin-top:0!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-a{font-size:22px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-no .fc-res .fc-a{color:#B5483D!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-part .fc-res .fc-a{color:#9A6A12!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-ok .fc-res .fc-a{color:#2F7D4B!important}
+:root[data-theme="dark"] :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-no .fc-res .fc-a{color:#e3938a!important}
+:root[data-theme="dark"] :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-part .fc-res .fc-a{color:#E5B85A!important}
+:root[data-theme="dark"] :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-ok .fc-res .fc-a{color:#8fc0a0!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-no .fc-in[readonly]{border-color:#D2483D!important;background:color-mix(in srgb,#D2483D 7%,var(--card-bg))!important;box-shadow:0 0 0 4px color-mix(in srgb,#D2483D 16%,transparent),0 0 22px color-mix(in srgb,#D2483D 30%,transparent)!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-part .fc-in[readonly]{border-color:#E0A01E!important;background:color-mix(in srgb,#E0A01E 8%,var(--card-bg))!important;box-shadow:0 0 0 4px color-mix(in srgb,#E0A01E 16%,transparent),0 0 22px color-mix(in srgb,#E0A01E 26%,transparent)!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-ok .fc-in[readonly]{border-color:#2FA05B!important;background:color-mix(in srgb,#2FA05B 7%,var(--card-bg))!important;box-shadow:0 0 0 4px color-mix(in srgb,#2FA05B 16%,transparent),0 0 22px color-mix(in srgb,#2FA05B 28%,transparent)!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-sub{margin-top:16px!important}
 </style>
 <script id="sj-vqt2-js">
 (function () {
@@ -25940,6 +25957,35 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     });
   }
   /* ---------- 시험 보는 화면: 머리의 그만하기 · 칸 진행 막대 · 채점 색 ---------- */
+  // 채점 순간 한 번: 틀림 = 붉은 빛과 좌우 흔들림, 거의 맞음 = 짧게 한 번 흔들림, 맞음 = 초록 빛이 퍼짐(동작 줄이기 설정에서도 — 운영자 결정)
+  // 다음 문제로: 지금 내용이 왼쪽으로 밀려 나가고(단추를 누를 때) 새 내용이 오른쪽에서 들어온다(운영자 2026-12-23 "스와이프 되는 듯한 애니메이션")
+  function parts(body) { return [].filter.call(body.children, function (c) { return !c.classList.contains('fc-top') && !c.classList.contains('vqz-prog') && !c.hidden; }); }
+  function swipeIn(body) {
+    if (!Element.prototype.animate) return;
+    parts(body).forEach(function (c) { c.animate([{ opacity: 0, transform: 'translateX(48px)' }, { opacity: 1, transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.22,.9,.3,1)', fill: 'backwards' }); });
+  }
+  ['qzNext', 'fcNext', 'fcFwd', 'fcPrev'].forEach(function (id) {
+    var b = $(id); if (!b) return;
+    b.addEventListener('click', function (e) {
+      if (b.__swOk) { b.__swOk = 0; return; }
+      var body = b.closest('.fc'); if (!body || !Element.prototype.animate || b.disabled) return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      var back = id === 'fcPrev';
+      body.__swDir = back ? -1 : 1;
+      var as = parts(body).map(function (c) { return c.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(' + (back ? 48 : -48) + 'px)' }], { duration: 160, easing: 'ease-in', fill: 'forwards' }); });
+      setTimeout(function () { b.__swOk = 1; b.click(); as.forEach(function (a) { a.cancel(); }); }, 160);
+    }, true);
+  });
+  function feel(body, st) {
+    if (body.__vqzSt === st) return; body.__vqzSt = st;
+    var inp = body.querySelector('.fc-in'); if (!st || !inp || !inp.animate) return;
+    var c = st === 'no' ? '210,72,61' : st === 'part' ? '224,160,30' : '47,160,91';
+    inp.animate([{ boxShadow: '0 0 0 0 rgba(' + c + ',.55),0 0 0 rgba(' + c + ',0)' }, { boxShadow: '0 0 0 6px rgba(' + c + ',.22),0 0 30px rgba(' + c + ',.45)', offset: .35 }, { boxShadow: '0 0 0 4px rgba(' + c + ',.16),0 0 22px rgba(' + c + ',.3)' }], { duration: 520, easing: 'ease-out' });
+    if (st === 'no') inp.animate([{ transform: 'none' }, { transform: 'translateX(-9px)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(-6px)' }, { transform: 'translateX(4px)' }, { transform: 'translateX(-2px)' }, { transform: 'none' }], { duration: 420, easing: 'ease-out' });
+    else if (st === 'part') inp.animate([{ transform: 'none' }, { transform: 'translateX(-4px)' }, { transform: 'translateX(4px)' }, { transform: 'none' }], { duration: 260, easing: 'ease-out' });
+    else inp.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.015)', offset: .4 }, { transform: 'scale(1)' }], { duration: 360, easing: 'ease-out' });
+    var a = body.querySelector('.fc-res .fc-a'); if (a && a.animate) a.animate([{ opacity: 0, transform: 'translateY(-4px)' }, { opacity: 1, transform: 'none' }], { duration: 260, delay: 120, easing: 'ease-out', fill: 'backwards' });
+  }
   var card = $('quizCard'), seen = false;
   function prog() {
     var body = $('qzBody'); if (!body || !currentQuiz) return;
@@ -25953,6 +25999,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     var bar = body.querySelector(':scope > .vqz-prog');
     if (!bar) { bar = document.createElement('div'); bar.className = 'vqz-prog'; bar.setAttribute('aria-hidden', 'true'); top.parentNode.insertBefore(bar, top.nextSibling); }
     var Q = currentQuiz, n = Q.questions.length;
+    if (body.__idx !== Q.index) { var first = body.__idx == null; body.__idx = Q.index; if (!first) swipeIn(body); }
     if (bar.children.length !== n) { bar.innerHTML = ''; for (var i = 0; i < n; i++) bar.appendChild(document.createElement('i')); }
     for (var k = 0; k < n; k++) {
       var r = Q.results[k], c = r ? (r.correct ? 'ok' : r.score > 0 ? 'part' : 'no') : (k === Q.index ? 'cur' : '');
@@ -25960,6 +26007,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     }
     var v = $('qzV'), res = $('qzRes'), st = res && !res.hidden && v ? (v.classList.contains('ok') ? 'ok' : v.classList.contains('part') ? 'part' : 'no') : '';
     body.classList.toggle('vqz-ok', st === 'ok'); body.classList.toggle('vqz-part', st === 'part'); body.classList.toggle('vqz-no', st === 'no');
+    feel(body, st);
   }
   function fcProg() {   // 카드로 창: 머리 밑에 진행 막대(카드가 많아 칸 대신 채워지는 막대), 채점 색
     var body = $('fcBody'); if (!body) return;
@@ -25968,8 +26016,10 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     if (!bar) { bar = document.createElement('div'); bar.className = 'vqz-prog'; bar.setAttribute('aria-hidden', 'true'); bar.innerHTML = '<i class="fill"></i><i></i>'; top.parentNode.insertBefore(bar, top.nextSibling); }
     var m = /(\d+)\s*\/\s*(\d+)/.exec(pg.textContent || ''), f = m ? Math.min(1, +m[1] / Math.max(1, +m[2])) : 0;
     bar.firstChild.style.width = (f * 100).toFixed(2) + '%';
+    var key = pg.textContent; if (body.__idx !== key) { var first = body.__idx == null; body.__idx = key; if (!first) { var d = body.__swDir || 1; body.__swDir = 1; parts(body).forEach(function (c) { if (c.animate) c.animate([{ opacity: 0, transform: 'translateX(' + (48 * d) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.22,.9,.3,1)', fill: 'backwards' }); }); } }
     var v = $('fcV'), res = $('fcRes'), st = res && !res.hidden && v ? (v.classList.contains('ok') ? 'ok' : v.classList.contains('part') ? 'part' : 'no') : '';
     body.classList.toggle('vqz-ok', st === 'ok'); body.classList.toggle('vqz-part', st === 'part'); body.classList.toggle('vqz-no', st === 'no');
+    feel(body, st);
   }
   var fseen = false, fcard = document.querySelector('#vocabFlashModalOverlay .vocab-flash-modal-card');
   if (fcard) new MutationObserver(function () { if (!fseen) { fseen = true; requestAnimationFrame(function () { fseen = false; fcProg(); }); } })
