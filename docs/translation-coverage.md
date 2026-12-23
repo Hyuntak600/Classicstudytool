@@ -6298,3 +6298,11 @@
 장 파일과 묶음 파일 모두에서 `ref` 행을 찾지 못한 장입니다. 원문 데이터가 추가되기 전까지 번역 커버리지는 계산할 수 없습니다.
 
 - **70인역 잠언 (`lxxproverbs`)**: 30
+
+## 성경 AI 직역 (원문에서 직접, 화면 언어별)
+
+`scripts/translation_coverage.mjs` 가 이 파일을 새로 쓰면 이 절이 지워지니, 다시 만든 뒤 덧붙인다. `shell.html` 의 `SJ_TR_BOOKS` 등록용 목록.
+
+| 언어 | 끝낸 책(파일 data/trans/<언어>/data-book<책>.js) |
+|---|---|
+| es | Genesis, John |
