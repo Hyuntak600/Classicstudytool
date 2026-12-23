@@ -22327,10 +22327,72 @@ dialog.sj-ask button:focus-visible{outline:2px solid var(--text-main);outline-of
 #sjOffBar[hidden]{display:none}
 @media not all{dialog.sj-ask[open]{animation:none}}
 </style>
+<style id="sj-qs4-css">
+/* 빠른 검색(운영자 2026-12-23): 더 크게, 한가운데가 아니라 검색 단추 아래에서, '빠른 검색' 글자는 크고 하얗고 굵게. 어둡게 덮는 정도도 줄임 */
+body #qsOverlay{background:rgba(20,18,16,.26);align-items:flex-start;justify-content:flex-start}
+body #qsOverlay .qs-card{width:min(720px,calc(100vw - 32px));max-width:none}
+body #qsOverlay .qs-hd{padding:14px 22px 0}
+body #qsOverlay .qs-hd span{font:700 18px/1.2 var(--sans);color:#fff;letter-spacing:.01em}
+body #qsOverlay .qs-hd kbd{font:600 12px var(--sans);color:var(--q-on2)}
+body #qsOverlay .qs-input{padding:14px 22px 16px;font-size:22px}
+body #qsOverlay .qs-input::placeholder{font-size:16px}
+body #qsOverlay .qs-item{padding:13px 22px}
+body #qsOverlay .qs-list{max-height:60vh}
+</style>
+<script id="sj-qs4-js">
+(function () {
+  var ov = document.getElementById('qsOverlay'); if (!ov) return;
+  function aim() {   // 검색 단추 바로 아래, 오른쪽 끝을 단추에 맞춘다(좁은 화면은 가로 가득)
+    var vw = innerWidth, w = Math.min(720, vw - 32), b = [].slice.call(document.querySelectorAll('button[onclick*="openQuickSearch"]')).filter(function (x) { return x.getBoundingClientRect().width > 0; })[0], r = b ? b.getBoundingClientRect() : null;
+    var top = r && r.bottom > 0 ? Math.round(r.bottom + 10) : 64, left = r && vw >= 640 ? Math.round(Math.min(Math.max(r.right - w, 16), vw - w - 16)) : Math.max(16, Math.round((vw - w) / 2));
+    ov.style.paddingTop = top + 'px'; ov.style.paddingLeft = left + 'px'; ov.style.paddingRight = '16px';
+  }
+  new MutationObserver(function () { if (ov.classList.contains('show')) aim(); }).observe(ov, { attributes: true, attributeFilter: ['class'] });
+})();
+</script>
+<style id="sj-pro-css">
+/* 눌러서 보기(2026-12-23): 덮개가 hidden 이 돼도 display:block 이 이겨서 남아 있고 글자가 그 밑에 붙었다 → hidden 이면 반드시 사라지게 */
+#vpList .vp-cover[hidden],:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-cover[hidden]{display:none!important}
+/* Pro 알리기(운영자 2026-12-23): 팝업·가로막는 배너 없이, 머리줄의 작은 'Pro' 알약과 서재 맨 아래 한 줄 띠. 금색·리본 없음, 먹색 한 가지 */
+.sj-pro-pill{display:inline-flex;align-items:center;height:24px;margin:0 2px;padding:0 10px;border:1px solid color-mix(in srgb,var(--text-main,#1b1a18) 55%,transparent);border-radius:999px;background:transparent;color:var(--text-main,#1b1a18);font:600 12px/1 var(--sans);letter-spacing:.08em;cursor:pointer;touch-action:manipulation;transition:background .18s,color .18s,border-color .18s}
+.sj-pro-pill:hover,.sj-pro-pill:focus-visible{background:var(--text-main,#1b1a18);color:var(--bg,#fdfcfa);border-color:var(--text-main,#1b1a18)}
+.sj-pro-band{display:flex;align-items:center;gap:16px;margin:30px 0 0;padding:16px 22px;border-radius:6px;background:var(--lb-ink,#1b1a18);color:var(--lb-on,#EDE9E2);text-align:left}
+.sj-pro-band[hidden]{display:none}
+.sj-pro-band .sj-pro-tag{flex:none;padding:5px 11px;border:1px solid rgba(237,233,226,.5);border-radius:999px;font:600 12px/1 var(--sans);letter-spacing:.08em}
+.sj-pro-band p{flex:1;min-width:0;margin:0;font:500 15px/1.5 var(--sans)}
+.sj-pro-band button{flex:none;min-height:40px;padding:0 18px;border:0;border-radius:6px;background:#EDE9E2;color:#1b1a18;font:600 14px var(--sans);cursor:pointer;touch-action:manipulation}
+.sj-pro-band button:hover,.sj-pro-band button:focus-visible{background:#fff}
+@media (max-width:560px){.sj-pro-band{flex-wrap:wrap;gap:10px 12px;padding:14px 16px}.sj-pro-band p{flex-basis:100%;order:3}.sj-pro-band button{margin-left:auto}}
+</style>
+<script id="sj-pro-js">
+(function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  function openAcct() { if (typeof window.SJ_openAccount === 'function') window.SJ_openAccount(); }
+  var more = document.getElementById('navMore');
+  if (more && more.parentNode && !document.getElementById('sjProPill')) {
+    var b = document.createElement('button'); b.type = 'button'; b.id = 'sjProPill'; b.className = 'sj-pro-pill'; b.textContent = 'Pro'; b.setAttribute('aria-label', 'Pro'); b.onclick = openAcct;
+    more.parentNode.insertBefore(b, more);
+  }
+  var shelf = document.querySelector('#view-hub .bookshelf');
+  if (shelf && shelf.parentNode && !document.getElementById('sjProBand')) {
+    var d = document.createElement('div'); d.id = 'sjProBand'; d.className = 'sj-pro-band';
+    d.innerHTML = '<span class="sj-pro-tag">Pro</span><p></p><button type="button"></button>';
+    d.querySelector('p').textContent = T('처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.');
+    var bt = d.querySelector('button'); bt.textContent = T('내 계정'); bt.onclick = openAcct;
+    try { if (localStorage.getItem('sjSyncOn') === '1') d.hidden = true; } catch (e) {}   // 이미 로그인해 쓰는 사람에게는 띠를 보이지 않는다
+    shelf.parentNode.insertBefore(d, shelf.nextSibling);
+  }
+})();
+</script>
 <style id="sj-hub2-css">
 /* 메인 메뉴(2026-12-23, 아주 조금만): 맨 위 줄을 살짝 얇게, 칸 사이를 살짝 띄움. 나머지는 그대로 */
 body .site-header-inner{padding-top:8px!important;padding-bottom:8px!important}
-body #view-hub .bookshelf{row-gap:24px}
+/* 행 사이 간격(2026-12-23): row-gap 은 열린 패널 연결선을 끊어서, 타일 위 여백 16px 로 넓히고 격자는 같은 만큼 위로 당긴다 */
+body #view-hub .bookshelf{row-gap:0;margin-top:-16px}
+body #view-hub .bookshelf>.lang>.lang-head{margin-top:16px}
+/* 닫힐 때 책 밑 금색 게이지가 칸과 같이 눌려 움직이던 것: 접히는 동안은 바로 사라지게 */
+#view-hub .bookshelf .lang.uv-closing .mac-tile.cv-prog{--cv:0%!important;--cvn:0!important;transition:none!important}
+#view-hub .bookshelf .lang.uv-closing .mac-tile.cv-prog::after{transition:none!important}
 </style>
 <style id="sj-polish-css">
 /* 카드 창 머리띠의 "1 / N": 먹색 띠 위라 밝은 글자로(2026-12-23, 어두운 갈색이라 안 보였음) */
