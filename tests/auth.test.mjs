@@ -10,7 +10,7 @@ import { makeD1 } from './d1-shim.mjs';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://feat-backend-payment-classicstudytool.hyuntaks.workers.dev';
 const env = () => ({ APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') },
-  SUBJECT_KEY: 'k'.repeat(40), GOOGLE_CLIENT_ID: 'gid.apps.googleusercontent.com', GOOGLE_CLIENT_SECRET: 'gsec', FACEBOOK_APP_ID: '123', FACEBOOK_APP_SECRET: 'fsec' });
+  SUBJECT_KEY: 'k'.repeat(40), GOOGLE_CLIENT_ID: 'gid.apps.googleusercontent.com', GOOGLE_CLIENT_SECRET: 'gsec', FACEBOOK_APP_ID: '123', FACEBOOK_APP_SECRET: 'fsec', FACEBOOK_LOGIN_ENABLED: 'true' });
 const jwt = payload => 'h.' + b64url(new TextEncoder().encode(JSON.stringify(payload))) + '.s';
 const cookieOf = (r, name) => r.headers.getSetCookie().map(c => c.split(';')[0]).find(c => c.startsWith(name + '='));
 
@@ -259,4 +259,23 @@ test('로그인 유지: 90일 세션, 절반이 지나 쓰면 쿠키도 다시 9
   assert.match(renewed.headers.get('set-cookie') || '', /Max-Age=7776000/, '쿠키 수명도 늘어난다');
   const row = await e.DB.prepare('SELECT expires_at FROM sessions').first();
   assert.ok(row.expires_at > Date.now() + 80 * 86400000, 'DB 만료일도 약 90일 뒤');
+});
+
+test('Facebook 로그인 기능 플래그: 기본은 꺼짐 — 단추 목록에서 빠지고 시작·돌아옴은 막히지만, 삭제 콜백은 늘 동작한다', async () => {
+  for (const flag of [undefined, '', 'false', '1', 'TRUE']) {
+    const e = env(); if (flag === undefined) delete e.FACEBOOK_LOGIN_ENABLED; else e.FACEBOOK_LOGIN_ENABLED = flag;
+    const h = await (await worker.fetch(new Request(`${ORIGIN}/api/health`), e)).json();
+    assert.deepEqual(h.login, ['google'], '플래그 ' + flag + ': Facebook 단추가 안 보인다');
+    assert.equal((await worker.fetch(new Request(`${ORIGIN}/api/auth/facebook/start`), e)).status, 503);
+    assert.equal((await worker.fetch(new Request(`${ORIGIN}/api/auth/facebook/callback?code=c&state=s`), e)).status, 503);
+  }
+  const on = env();
+  assert.deepEqual((await (await worker.fetch(new Request(`${ORIGIN}/api/health`), on)).json()).login, ['google', 'facebook']);
+  // 꺼져 있어도 이미 Facebook 으로 가입한 사람의 삭제 요청은 처리한다
+  const e = env(); await loginDone(e, 'facebook', 'fb-9'); e.FACEBOOK_LOGIN_ENABLED = 'false';
+  const payload = b64url(new TextEncoder().encode(JSON.stringify({ algorithm: 'HMAC-SHA256', user_id: 'fb-9' })));
+  const sr = b64url(await hmacRaw('fsec', payload)) + '.' + payload;
+  const r = await worker.fetch(new Request(`${ORIGIN}/api/auth/facebook/deletion`, { method: 'POST', body: new URLSearchParams({ signed_request: sr }) }), e);
+  assert.equal(r.status, 200);
+  assert.equal(e.DB.raw.prepare('SELECT COUNT(*) AS n FROM users').get().n, 0);
 });

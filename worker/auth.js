@@ -36,7 +36,9 @@ export const PROVIDERS = {
     }
   },
   facebook: {
-    configured: env => !!(env.FACEBOOK_APP_ID && env.FACEBOOK_APP_SECRET),
+    // 기능 플래그(2026-12-23): FACEBOOK_LOGIN_ENABLED 가 정확히 'true' 일 때만 켜진다. 기본은 꺼짐 — Meta 비즈니스 인증이 끝난 뒤에 켠다(docs/facebook-login.md).
+    // 꺼져 있으면 /api/health 의 login 목록에서 빠져 화면에 단추가 보이지 않고, start·callback 은 503 이다. 데이터 삭제 콜백(/api/auth/facebook/deletion)은 플래그와 상관없이 늘 동작한다.
+    configured: env => env.FACEBOOK_LOGIN_ENABLED === 'true' && !!(env.FACEBOOK_APP_ID && env.FACEBOOK_APP_SECRET),
     authUrl(env, redirect, state) {
       const u = new URL('https://www.facebook.com/dialog/oauth');
       u.search = new URLSearchParams({ client_id: env.FACEBOOK_APP_ID, redirect_uri: redirect, response_type: 'code', scope: 'public_profile', state });
@@ -114,6 +116,7 @@ export async function start(request, env, url, name) {
 export async function callback(request, env, url, name, done, fetcher = fetch) {
   const p = PROVIDERS[name];
   if (!p) return new Response('not found', { status: 404 });
+  if (!p.configured(env)) return new Response('login not configured', { status: 503 });   // 꺼진 공급자(플래그)로는 돌아와도 로그인시키지 않는다
   let flow = null;
   try { flow = JSON.parse(new TextDecoder().decode(b64urlDecode(readCookie(request, FLOW_COOKIE) || ''))); } catch (e) {}
   const clear = flowCookie('', 0);

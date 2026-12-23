@@ -19,7 +19,7 @@
   // 운영 비밀값: 미리보기와 같은 Secrets Store. Paddle 은 실제 계정 값(PADDLE_LIVE_*)을 코드가 쓰는 이름으로 묶는다.
   "secrets_store_secrets": [
     { "binding": "GOOGLE_CLIENT_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "GOOGLE_CLIENT_SECRET" },
-    // Facebook 로그인(2026-12-23): 앱 ID 는 위 vars, 앱 시크릿은 Secrets Store 에 FACEBOOK_APP_SECRET 으로 넣어 둠. 둘 다 있어야 로그인 단추가 켜진다
+    // Facebook 로그인(2026-12-23): 앱 ID 는 위 vars, 앱 시크릿은 Secrets Store 에 FACEBOOK_APP_SECRET 으로 넣어 둠. 둘 다 있고 vars 에 FACEBOOK_LOGIN_ENABLED 가 "true" 일 때만 로그인 단추가 켜진다(없으면 꺼짐 — docs/facebook-login.md)
     { "binding": "FACEBOOK_APP_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "FACEBOOK_APP_SECRET" },
     { "binding": "SUBJECT_KEY", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "SUBJECT_KEY" },
     // 개발자 계정 코드(24자 이상). 가입 때 닉네임 칸에 넣으면 늘 Pro. Secrets Store 에 DEV_CODE 를 먼저 넣고 배포할 것
