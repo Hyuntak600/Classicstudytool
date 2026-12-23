@@ -2669,4 +2669,7 @@
 "이 기기 자료를 되돌리지 못했어요. 저장 공간을 확인해 주세요.":"No se pudieron restaurar los datos de este dispositivo. Revisa el espacio de almacenamiento.",
 "이 기기 자료":"Datos de este dispositivo",
 "로그인하기 전 이 기기에 있던 자료 {0}개가 따로 보관돼 있어요. 올리기 전에는 계정에 들어가지 않아요.":"{0} elementos de antes de iniciar sesión se guardan aparte en este dispositivo. No entran en tu cuenta hasta que los subas.",
-"계정에 올리기":"Subir a la cuenta"}
+"계정에 올리기":"Subir a la cuenta",
+"오늘 올릴 수 있는 양을 넘었어요. {0}개는 올렸고, 나머지는 내일 다시 올려 주세요.":"Has superado el límite de subida de hoy. Se subieron {0} elementos; sube el resto mañana.",
+"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 로그아웃하면 그대로 돌아오고, 올리면 계정에도 들어가요.":"Tienes {0} elementos de antes de iniciar sesión en este dispositivo. Vuelven tal cual al cerrar sesión, y entran en tu cuenta si los subes.",
+"지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.":"Los datos eliminados no se pueden recuperar. Para continuar, escribe DELETE."}

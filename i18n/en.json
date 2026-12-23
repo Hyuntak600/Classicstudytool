@@ -2669,4 +2669,7 @@
 "이 기기 자료를 되돌리지 못했어요. 저장 공간을 확인해 주세요.":"Couldn't restore this device's data. Please check your storage space.",
 "이 기기 자료":"Data on this device",
 "로그인하기 전 이 기기에 있던 자료 {0}개가 따로 보관돼 있어요. 올리기 전에는 계정에 들어가지 않아요.":"{0} items from before you signed in are kept separately on this device. They don't go into your account until you upload them.",
-"계정에 올리기":"Upload to account"}
+"계정에 올리기":"Upload to account",
+"오늘 올릴 수 있는 양을 넘었어요. {0}개는 올렸고, 나머지는 내일 다시 올려 주세요.":"You've reached today's upload limit. {0} items were uploaded; please upload the rest tomorrow.",
+"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 로그아웃하면 그대로 돌아오고, 올리면 계정에도 들어가요.":"You have {0} items from before you signed in on this device. They come back as they were when you sign out, and go into your account if you upload them.",
+"지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.":"Deleted data can't be restored. To continue, type DELETE."}
