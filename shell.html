@@ -25790,6 +25790,93 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
   #view-vocab-quiz-session .qz .fc-go::after{display:none}
   #view-vocab-quiz-session .qz .fc-x{grid-template-columns:minmax(64px,max-content) minmax(0,1fr)}
 }
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc{display:flex!important;flex-direction:column!important;align-items:stretch!important;text-align:left!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-top{position:relative;display:flex!important;align-items:center;justify-content:flex-start;gap:10px;margin:0!important;padding:16px 64px 16px 24px!important;background:#1b1a18;color:#A8A299;font:500 13px var(--sans)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-top>span[aria-hidden]{opacity:.5}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-prog{color:#EDE9E2;font-weight:600}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .qz-kind{color:#A8A299}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog{display:flex;gap:3px;height:4px;padding:0;background:#1b1a18}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i{flex:1;background:rgba(255,255,255,.12);transition:background .25s}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.ok{background:#6FBF83}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.part{background:#E3B456}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.no{background:#D97A6E}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.cur{background:#EDE9E2}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc>:not(.fc-top):not(.vqz-prog){width:auto!important;max-width:none!important;margin-left:32px!important;margin-right:32px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc [hidden],#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-sub[hidden],#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-res[hidden]{display:none!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain{margin-top:36px!important;margin-bottom:8px!important;font:500 52px/1.15 var(--serif)!important;color:var(--text-main);text-align:left!important;overflow-wrap:anywhere}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain.m{font-size:28px!important;line-height:1.35!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain.cz{font-size:22px!important;line-height:1.7!important;max-width:none}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .qz-hint{margin-bottom:6px!important;font:14px/1.5 var(--sans)!important;color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcRef{margin-top:0!important;margin-bottom:26px!important;font:13px var(--sans)!important;color:var(--text-sub)!important;text-align:left!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-kbd{display:flex!important;align-items:center;gap:8px;width:auto!important;max-width:none!important;margin-bottom:16px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-in{flex:1;min-width:0;height:54px!important;min-height:0!important;padding:0 16px!important;border:1px solid var(--border)!important;border-radius:6px!important;background:var(--card-bg)!important;color:var(--text-main)!important;font:20px var(--serif)!important;text-align:left!important;box-shadow:none!important;outline:0;transition:border-color .15s,box-shadow .15s}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-in:focus{border-color:var(--text-main)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--text-main) 10%,transparent)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-in::placeholder{color:var(--text-faint,var(--text-sub));font-family:var(--sans);font-size:16px}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-in[readonly]{background:color-mix(in srgb,var(--text-main) 3%,var(--card-bg))!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc.vqz-ok .fc-in[readonly]{border-color:#6FBF83!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc.vqz-part .fc-in[readonly]{border-color:#E3B456!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc.vqz-no .fc-in[readonly]{border-color:#D97A6E!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-sub{display:flex!important;justify-content:flex-start!important;align-items:center;gap:8px!important;margin-top:0!important;margin-bottom:32px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-go{display:inline-flex;align-items:center;gap:10px;min-height:48px!important;padding:0 24px!important;border:0!important;border-radius:6px!important;background:var(--text-main)!important;color:var(--card-bg)!important;font:600 15px var(--sans)!important;box-shadow:none!important;text-decoration:none!important;cursor:pointer}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-go::after{content:"Enter";padding:2px 6px;border:1px solid color-mix(in srgb,var(--card-bg) 40%,transparent);border-radius:4px;font:500 11px var(--sans);opacity:.7}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-go:hover{opacity:.9}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-lnk{min-height:48px;padding:0 16px!important;border:0!important;border-radius:6px;background:transparent!important;color:var(--text-sub)!important;font:500 15px var(--sans)!important;text-decoration:none!important;cursor:pointer}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-lnk:hover{background:color-mix(in srgb,var(--text-main) 6%,transparent)!important;color:var(--text-main)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-res{margin-top:0!important;padding:0!important;border:0!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-res .fc-sub{justify-content:flex-end!important;margin:24px 0 28px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px!important;padding:6px 12px 6px 8px;border-radius:999px;font:600 14px var(--sans)!important;animation:none!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v::before{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font:700 12px/1 var(--sans);color:#fff}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.ok{background:color-mix(in srgb,#2FA05B 13%,transparent);color:#2F7D4B!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.ok::before{content:"✓";background:#2FA05B}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.part{background:color-mix(in srgb,#E0A01E 16%,transparent);color:#9A6A12!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.part::before{content:"~";background:#E0A01E}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.no{background:color-mix(in srgb,#D2483D 12%,transparent);color:#B5483D!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.no::before{content:"✕";background:#D2483D}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v small{margin-left:2px;font-weight:400;color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-a{margin:0 0 14px!important;font:500 24px/1.4 var(--serif)!important;color:var(--text-main)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcX{display:grid;gap:6px;padding:14px 0 0;border-top:1px solid var(--border-soft,var(--border))}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcX:empty{display:none}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-x{display:grid;grid-template-columns:minmax(88px,max-content) minmax(0,1fr);gap:12px;margin:0!important;font:14px/1.5 var(--sans)!important;color:var(--text-main)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-x b{font-weight:500;color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-due{margin:12px 0 0!important;font:13px var(--sans);color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-due:empty{display:none}
+:root[data-theme="dark"] #vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.ok{color:#8fc0a0!important}
+:root[data-theme="dark"] #vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.part{color:#E5B85A!important}
+:root[data-theme="dark"] #vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.no{color:#e3938a!important}
+/* ===== 연습하기 '카드로' 창(운영자 2026-12-23 "카드로 창도 바꿔"): 시험 보는 카드와 같은 모양 ===== */
+#vocabFlashModalOverlay .vocab-flash-modal-card{width:min(640px,calc(100vw - 24px))!important;max-width:none!important;padding:0!important;border:.5px solid var(--border)!important;border-radius:6px!important;background:var(--card-bg)!important;box-shadow:0 30px 60px -30px rgba(20,16,10,.55)!important;overflow:hidden}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc{display:flex!important;flex-direction:column!important;align-items:stretch!important;padding:0!important;text-align:left!important}
+#vocabFlashModalOverlay .vocab-flash-modal-close{z-index:3;top:9px!important;right:10px!important;width:40px!important;height:40px!important;border:0!important;border-radius:50%!important;background:transparent!important;color:#A8A299!important;font-size:17px!important;box-shadow:none!important}
+#vocabFlashModalOverlay .vocab-flash-modal-close:hover{background:rgba(255,255,255,.08)!important;color:#EDE9E2!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-top{border-bottom:0!important;cursor:move}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-dir{height:30px;padding:0 10px!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:999px!important;background:transparent!important;color:#EDE9E2!important;font:500 13px var(--sans)!important;text-decoration:none!important;cursor:pointer}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-dir:hover{background:rgba(255,255,255,.08)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.fill{flex:none;background:#EDE9E2;transition:width .3s ease}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain{margin-top:32px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcRef{margin-bottom:10px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src{margin-top:0!important;margin-bottom:22px!important;padding:12px 14px!important;border-left:2px solid var(--border)!important;border-radius:0 4px 4px 0;background:color-mix(in srgb,var(--text-main) 3%,transparent)!important;font:17px/1.65 var(--serif)!important;color:var(--text-main)!important;opacity:1!important;text-align:left!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src b{font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src small{margin-left:8px;font:12px var(--sans);color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-nav{display:flex!important;justify-content:space-between;margin-top:0!important;margin-bottom:0!important;padding:12px 0 16px!important;border-top:1px solid var(--border-soft,var(--border))!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-ar{width:44px!important;height:44px!important;border:1px solid var(--border)!important;border-radius:50%!important;background:transparent!important;color:var(--text-main)!important;font-size:17px!important;cursor:pointer}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-ar:hover:not(:disabled){background:color-mix(in srgb,var(--text-main) 6%,transparent)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-ar:disabled{opacity:.3;cursor:default}
+#vocabFlashModalOverlay .vocab-flash-modal-done{padding:40px 32px 32px!important;text-align:center}
+#vocabFlashModalOverlay .vocab-flash-modal-done .vocab-flash-modal-nav{justify-content:center!important;gap:8px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-done .vocab-flash-modal-nav-btn{min-height:44px!important;padding:0 18px!important;border:1px solid var(--border)!important;border-radius:6px!important;background:transparent!important;color:var(--text-main)!important;font:500 14px var(--sans)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-done .vocab-flash-modal-nav-btn.primary{border-color:var(--text-main)!important;background:var(--text-main)!important;color:var(--card-bg)!important;font-weight:600!important}
+@media (max-width:560px){#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain{font-size:40px!important}#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src{font-size:16px!important}}
+/* 글자 줄이기(운영자 2026-12-23 "맞았는지 틀렸는지 사람이 고르게 하지 마", "텍스트가 많아 AI 같다"):
+   '맞은 걸로' 단추 없음 · Enter 표시 없음 · 유형 이름·다음 복습 안내·원형/문법 분석 표 없음 — 채점 뒤엔 맞음/틀림 배지와 정답만 */
+#view-vocab-quiz-session .qz #qzOk,#view-vocab-quiz-session .qz #qzX,#view-vocab-quiz-session .qz #qzDue,#view-vocab-quiz-session .qz .qz-kind,#view-vocab-quiz-session .qz .fc-top>span[aria-hidden],
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcX,#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcDue,
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-v small{display:none!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-go::after{display:none!important;content:none!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-sub{margin-top:20px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res{display:flex!important;flex-direction:column;align-items:flex-start}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res[hidden]{display:none!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>*{align-self:stretch}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>.fc-v{align-self:flex-start;width:auto!important}
 </style>
 <script id="sj-vqt2-js">
 (function () {
@@ -25853,6 +25940,19 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     var v = $('qzV'), res = $('qzRes'), st = res && !res.hidden && v ? (v.classList.contains('ok') ? 'ok' : v.classList.contains('part') ? 'part' : 'no') : '';
     body.classList.toggle('vqz-ok', st === 'ok'); body.classList.toggle('vqz-part', st === 'part'); body.classList.toggle('vqz-no', st === 'no');
   }
+  function fcProg() {   // 카드로 창: 머리 밑에 진행 막대(카드가 많아 칸 대신 채워지는 막대), 채점 색
+    var body = $('fcBody'); if (!body) return;
+    var top = body.querySelector('.fc-top'), pg = $('fcProg'); if (!top || !pg) return;
+    var bar = body.querySelector(':scope > .vqz-prog');
+    if (!bar) { bar = document.createElement('div'); bar.className = 'vqz-prog'; bar.setAttribute('aria-hidden', 'true'); bar.innerHTML = '<i class="fill"></i><i></i>'; top.parentNode.insertBefore(bar, top.nextSibling); }
+    var m = /(\d+)\s*\/\s*(\d+)/.exec(pg.textContent || ''), f = m ? Math.min(1, +m[1] / Math.max(1, +m[2])) : 0;
+    bar.firstChild.style.width = (f * 100).toFixed(2) + '%';
+    var v = $('fcV'), res = $('fcRes'), st = res && !res.hidden && v ? (v.classList.contains('ok') ? 'ok' : v.classList.contains('part') ? 'part' : 'no') : '';
+    body.classList.toggle('vqz-ok', st === 'ok'); body.classList.toggle('vqz-part', st === 'part'); body.classList.toggle('vqz-no', st === 'no');
+  }
+  var fseen = false, fcard = document.querySelector('#vocabFlashModalOverlay .vocab-flash-modal-card');
+  if (fcard) new MutationObserver(function () { if (!fseen) { fseen = true; requestAnimationFrame(function () { fseen = false; fcProg(); }); } })
+    .observe(fcard, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden'] });
   if (card) new MutationObserver(function () { if (!seen) { seen = true; requestAnimationFrame(function () { seen = false; prog(); }); } })
     .observe(card, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden'] });
 })();
