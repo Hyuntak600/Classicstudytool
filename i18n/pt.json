@@ -2689,4 +2689,12 @@
 "백업 파일 사본":"Cópias de arquivos de backup",
 "올리지 못한 변경 {0}개":"{0} alterações ainda não enviadas",
 "내가 쓴 답":"Minha resposta",
-"기록 삭제":"Excluir registro"}
+"기록 삭제":"Excluir registro",
+"로그인하면 메모·단어장·읽던 위치가 모든 기기에서 이어져요. 처음 14일은 카드 없이 써 볼 수 있어요.":"Ao entrar, suas notas, vocabulário e posição de leitura acompanham você em todos os dispositivos. Os primeiros 14 dias são grátis, sem cartão.",
+"계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올리지 않으면 이 기기 자료는 그대로 따로 두고, 로그아웃하면 다시 볼 수 있어요.":"O que já está na sua conta nunca é sobrescrito; só se acrescenta o que falta. Se não enviar, os dados deste dispositivo ficam à parte e voltam ao sair.",
+"이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.":"Este dispositivo tem {0} itens de estudo de antes do login. Só sobem os que ainda não estão na conta.",
+"계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올라간 자료는 이 기기에서 지우고, 올리지 않은 자료만 남아요.":"O que já está na sua conta nunca é sobrescrito; só se acrescenta o que falta. O que for enviado é apagado deste dispositivo; só fica o que você não enviar.",
+"올리는 계정: {0}":"Enviando para a conta: {0}",
+"{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.":"{0} itens foram recusados pelo servidor e ignorados. O restante foi enviado.",
+"올렸어요. 올라간 자료는 이 기기에서 지웠어요.":"Enviado. O que foi enviado foi apagado deste dispositivo.",
+"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.":"Há {0} itens de antes do login neste dispositivo. Ao enviar, eles vão para a conta e são apagados deste dispositivo."}

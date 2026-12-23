@@ -2689,4 +2689,12 @@
 "백업 파일 사본":"Kopien von Sicherungsdateien",
 "올리지 못한 변경 {0}개":"{0} Änderungen noch nicht hochgeladen",
 "내가 쓴 답":"Meine Antwort",
-"기록 삭제":"Eintrag löschen"}
+"기록 삭제":"Eintrag löschen",
+"로그인하면 메모·단어장·읽던 위치가 모든 기기에서 이어져요. 처음 14일은 카드 없이 써 볼 수 있어요.":"Nach der Anmeldung folgen dir Notizen, Vokabeln und Leseposition auf alle Geräte. Die ersten 14 Tage sind kostenlos, ohne Karte.",
+"계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올리지 않으면 이 기기 자료는 그대로 따로 두고, 로그아웃하면 다시 볼 수 있어요.":"Was schon in deinem Konto ist, wird nie überschrieben; nur Fehlendes wird ergänzt. Ohne Hochladen bleiben die Daten dieses Geräts getrennt und kommen nach der Abmeldung zurück.",
+"이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.":"Dieses Gerät hat {0} Lerndaten von vor der Anmeldung. Nur was im Konto fehlt, wird hochgeladen.",
+"계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올라간 자료는 이 기기에서 지우고, 올리지 않은 자료만 남아요.":"Was schon im Konto ist, wird nie überschrieben; nur Fehlendes wird ergänzt. Hochgeladenes wird von diesem Gerät gelöscht, es bleibt nur, was du nicht hochlädst.",
+"올리는 계정: {0}":"Hochladen in Konto: {0}",
+"{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.":"{0} Einträge hat der Server abgelehnt und übersprungen. Der Rest wurde hochgeladen.",
+"올렸어요. 올라간 자료는 이 기기에서 지웠어요.":"Hochgeladen. Das Hochgeladene wurde von diesem Gerät gelöscht.",
+"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.":"Auf diesem Gerät sind {0} Einträge aus der Zeit vor der Anmeldung. Beim Hochladen wandern sie ins Konto und werden vom Gerät gelöscht."}
