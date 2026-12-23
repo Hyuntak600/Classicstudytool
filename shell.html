@@ -24843,7 +24843,8 @@ function back() { var bb = $('vp3Bar'), oldRow = bb && bb.querySelector(':scope 
 #sjPrintDlg .pr-pv .more{margin:8px 0 0;font:12px var(--sans);color:#666}
 #sjPrintDlg .sj-row,#sjRecall .sj-row{gap:8px;margin:24px 0 0;justify-content:flex-end}
 #sjPrintDlg .sj-row{margin-top:0}
-#sjPrintDlg .sj-row button,#sjRecall .sj-row button{min-height:48px;padding:0 24px;border-radius:4px;font:600 14px var(--sans)}
+#sjPrintDlg .sj-row button,#sjRecall .sj-row button{min-height:48px;padding:0 24px;border-radius:4px;font:600 14px var(--sans)}
+
 /* 워크시트 인쇄 v2 (운영자 2026-12-22): 먹색 머리판, 범위는 드롭다운 한 칸 + 바둑판, 여백 8·16·24 */
 #sjPrintDlg .box{padding:0;overflow:hidden auto;border-radius:6px}
 #sjPrintDlg .pr-hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:8px 8px 8px 24px;background:#1b1a18;color:#f3efe6}
@@ -25229,6 +25230,366 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
   document.addEventListener('mousedown', function (e) {
     if (e.detail > 1 && e.button === 0 && e.target && e.target.closest && e.target.closest('.greek-word')) e.preventDefault();
   }, true);
+})();
+</script>
+<style id="sj-vqt-css">
+/* ===== 단어장 시험보기 다시 짜기(운영자 2026-12-23): 시험 기록·차시 결과를 단어장 첫 화면·연습하기와 같은 먹색 판·괘선·원그래프로.
+   옛 시험 설정 화면(검정 판)은 더는 띄우지 않는다 — 어디서 불러도 작품 단어장의 '시험보기'로 간다 ===== */
+#view-vocab-quiz-home{display:none!important}
+/* 원그래프: 12시에서 시계 방향, 둥근 끝 + 끝 점, 100% 여도 틈을 남긴다(단어장 첫 화면 오늘 복습과 같은 모양) */
+.vqt-ring{display:block;overflow:visible}
+.vqt-ring circle{fill:none;stroke-linecap:round}
+.vqt-ring .t{stroke:color-mix(in srgb,var(--text-main) 9%,transparent)}
+.vqt-ring .d{stroke:none;fill:var(--card-bg)}
+.vqt-ring .d.z{fill:var(--rc,var(--text-main))}
+.vqt-ring[data-lv="hi"]{--rc:#2FA05B;--rc2:#B7F0A8}
+.vqt-ring[data-lv="mid"]{--rc:#E0A01E;--rc2:#FFE79A}
+.vqt-ring[data-lv="lo"]{--rc:#D2483D;--rc2:#FFB3A7}
+.vqt-ring .g0{stop-color:var(--rc2)}.vqt-ring .g1{stop-color:var(--rc)}
+.vqt-ring text{fill:var(--text-main);font-family:var(--sans);font-variant-numeric:lining-nums tabular-nums}
+/* --- 시험보기(작품 단어장 안): 머리 줄 + 기록 줄 --- */
+#vwQuizPane .sj-qz-go,#vwQuizPane .quiz-history-header{display:none!important}
+#vwQuizPane #quizSetupCard{display:contents!important}
+#vwQuizPane #quizFormBody:not([style*="none"]){display:contents}
+#vwQuizPane #quizSetupCard .quiz-setup-error:empty{display:none}
+#vocabQuizDetailList{display:none!important}
+#vwQuizPane #quizSetupCard .quiz-setup-error{margin:0 0 8px!important;font:13px var(--sans)}
+#vwQuizPane{margin-top:8px!important}
+#vwQuizPane .vqt-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:16px 0 0;padding:0 6px 12px;border-bottom:1px solid var(--border-soft,var(--border))}
+#vwQuizPane .vqt-head h2{display:flex;align-items:baseline;gap:10px;margin:0;font:500 19px var(--serif);color:var(--text-main)}
+#vwQuizPane .vqt-head h2 small{font:500 13px var(--sans);color:var(--text-sub);font-variant-numeric:tabular-nums}
+#vwQuizPane .vqt-start{min-height:44px;padding:0 24px;border:1px solid var(--text-main);border-radius:6px;background:var(--text-main);color:var(--card-bg);font:600 15px var(--sans);cursor:pointer;transition:opacity .15s,transform .1s}
+#vwQuizPane .vqt-start:hover{opacity:.88}
+#vwQuizPane .vqt-start:active{transform:translateY(1px)}
+#vwQuizPane .vqt-start[hidden]{display:none}
+#vwQuizPane .quiz-session-list{margin:0;counter-reset:none}
+#vwQuizPane .vqt-row{display:grid;grid-template-columns:28px minmax(0,.9fr) minmax(0,1.3fr) 168px 56px;gap:16px;align-items:center;padding:14px 6px;border-bottom:1px solid var(--border-soft,var(--border));cursor:pointer;transition:background .15s}
+#vwQuizPane .vqt-row:hover{background:color-mix(in srgb,var(--text-main) 3%,transparent)}
+#vwQuizPane .vqt-row:focus-visible{outline:1px solid var(--border);outline-offset:-1px}
+#vwQuizPane .vqt-n{font:500 13px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-faint,var(--text-sub))}
+#vwQuizPane .vqt-t b{display:block;font:500 19px/1.3 var(--serif);color:var(--text-main)}
+#vwQuizPane .vqt-t small{display:block;margin-top:2px;font:12.5px var(--sans);color:var(--text-sub)}
+#vwQuizPane .vqt-m{display:flex;flex-direction:column;gap:4px;min-width:0}
+#vwQuizPane .vqt-kind{font:14px var(--sans);color:var(--text-main);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vqt-tally{display:flex;flex-wrap:wrap;gap:4px 14px;font:13px var(--sans);color:var(--text-sub);font-variant-numeric:tabular-nums}
+.vqt-tally span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.vqt-tally i{width:7px;height:7px;border-radius:50%;background:var(--text-faint,var(--text-sub))}
+.vqt-tally i.ok{background:#2FA05B}.vqt-tally i.part{background:#E0A01E}.vqt-tally i.no{background:#D2483D}
+.vqt-tally b{font-weight:600;color:var(--text-main)}
+#vwQuizPane .vqt-acts{display:flex;align-items:center;justify-content:flex-end;gap:4px}
+#vwQuizPane .vqt-wn,#vwQuizPane .vqt-del{min-height:36px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:var(--text-sub);font:500 13px var(--sans);white-space:nowrap;cursor:pointer;transition:background .15s,color .15s}
+#vwQuizPane .vqt-wn:hover,#vwQuizPane .vqt-del:hover{background:color-mix(in srgb,var(--text-main) 7%,transparent);color:var(--text-main)}
+#vwQuizPane .vqt-del{width:36px;padding:0;font-size:15px;opacity:.55}
+#vwQuizPane .vqt-row:hover .vqt-del,#vwQuizPane .vqt-del:focus-visible,#vwQuizPane .vqt-del.confirm{opacity:1}
+#vwQuizPane .vqt-del.confirm{width:auto;padding:0 10px;color:#B5524A;font-size:13px}
+#vwQuizPane .vqt-row .vqt-ring{width:56px;height:56px;justify-self:end}
+#vwQuizPane .vqt-empty{margin:0;padding:28px 6px;font:14px var(--sans);color:var(--text-sub)}
+@media (pointer:coarse){#vwQuizPane .vqt-del{opacity:1}#vwQuizPane .vqt-wn,#vwQuizPane .vqt-del{min-height:44px}#vwQuizPane .vqt-del{width:44px}}
+@media (max-width:720px){
+  #vwQuizPane .vqt-row{grid-template-columns:22px minmax(0,1fr) 52px;gap:6px 12px}
+  #vwQuizPane .vqt-row .vqt-m{grid-column:2;grid-row:2}
+  #vwQuizPane .vqt-row .vqt-acts{grid-column:2/-1;grid-row:3;justify-content:flex-start;margin-left:-10px}
+  #vwQuizPane .vqt-row .vqt-ring{grid-column:3;grid-row:1/3;width:52px;height:52px}
+  #vwQuizPane .vqt-head{margin-top:16px}
+}
+/* --- 차시 결과: 단어장 작품 화면과 같은 폭, 위 먹색 판에 큰 원그래프 --- */
+#view-vocab-quiz-detail{max-width:min(1180px,100%)!important;padding:28px 48px 90px!important;box-sizing:border-box}
+#view-vocab-quiz-detail>h1,#view-vocab-quiz-detail>.subtitle,#view-vocab-quiz-detail>#vocabQuizDetailActions{display:none!important}
+#view-vocab-quiz-detail .vqt-hero{position:relative;overflow:hidden;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:32px;margin:12px 0 0;padding:28px 34px;border-radius:6px;background:#1b1a18;color:#EDE9E2}
+#view-vocab-quiz-detail .vqt-hero::before{content:'';position:absolute;right:0;top:0;width:30%;height:100%;pointer-events:none;background:rgba(255,255,255,.035);clip-path:polygon(100% 0,100% 100%,0 0)}
+#view-vocab-quiz-detail .vqt-hero>*{position:relative}
+#view-vocab-quiz-detail .vqt-hero .vqt-ring{width:132px;height:132px;filter:drop-shadow(0 0 10px color-mix(in srgb,var(--rc) 28%,transparent))}
+#view-vocab-quiz-detail .vqt-hero .vqt-ring .t{stroke:rgba(255,255,255,.1)}
+#view-vocab-quiz-detail .vqt-hero .vqt-ring .d{fill:#1b1a18}
+#view-vocab-quiz-detail .vqt-hero .vqt-ring text{fill:#EDE9E2}
+#view-vocab-quiz-detail .vqt-hero .vqt-ring text.s{fill:#A8A299}
+#view-vocab-quiz-detail .vqt-hero h2{margin:0;font:500 26px/1.25 var(--serif);color:#EDE9E2;letter-spacing:.02em}
+#view-vocab-quiz-detail .vqt-hero .vqt-meta{margin:6px 0 18px;font:13px var(--sans);color:#A8A299}
+#view-vocab-quiz-detail .vqt-hero .vqt-tally{gap:8px 22px;font-size:14px;color:#A8A299}
+#view-vocab-quiz-detail .vqt-hero .vqt-tally b{font:500 20px var(--serif);color:#EDE9E2}
+#view-vocab-quiz-detail .vqt-bar{position:sticky;top:64px;z-index:5;display:flex;align-items:center;gap:6px;margin:14px 0 8px;padding:6px 10px;border:.5px solid var(--border);border-radius:14px;background:color-mix(in srgb,var(--card-bg) 86%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px -12px rgba(0,0,0,.25)}
+#view-vocab-quiz-detail .vqt-bar .vqt-f{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 12px;border:0;border-radius:8px;background:transparent;color:var(--text-sub);font:500 14px var(--sans);cursor:pointer;transition:background .15s,color .15s}
+#view-vocab-quiz-detail .vqt-bar .vqt-f small{font:500 12.5px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-faint,var(--text-sub))}
+#view-vocab-quiz-detail .vqt-bar .vqt-f:hover{background:color-mix(in srgb,var(--text-main) 7%,transparent);color:var(--text-main)}
+#view-vocab-quiz-detail .vqt-bar .vqt-f[aria-pressed="true"]{background:color-mix(in srgb,var(--text-main) 10%,transparent);color:var(--text-main);font-weight:600}
+#view-vocab-quiz-detail .vqt-bar .vqt-retry{margin-left:auto;height:36px;padding:0 16px;border:0;border-radius:999px;background:var(--text-main);color:var(--card-bg);font:600 13.5px var(--sans);white-space:nowrap;cursor:pointer}
+#view-vocab-quiz-detail .vqt-bar .vqt-retry:hover{opacity:.88}
+#view-vocab-quiz-detail .vqt-list{margin:0}
+#view-vocab-quiz-detail .vqt-r{display:grid;grid-template-columns:28px minmax(0,.9fr) minmax(0,1.3fr) 96px;gap:16px;align-items:center;padding:14px 6px;border-bottom:1px solid var(--border-soft,var(--border))}
+#view-vocab-quiz-detail .vqt-r[hidden]{display:none}
+#view-vocab-quiz-detail .vqt-r .vqt-n{font:500 13px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-faint,var(--text-sub))}
+#view-vocab-quiz-detail .vqt-g{min-width:0;font-size:22px;line-height:1.3;color:var(--text-main);overflow-wrap:anywhere}
+#view-vocab-quiz-detail .vqt-g small{display:block;margin-top:2px;font:12px var(--sans);color:var(--text-sub)}
+#view-vocab-quiz-detail .vqt-a{min-width:0}
+#view-vocab-quiz-detail .vqt-a p{margin:0}
+#view-vocab-quiz-detail .vqt-gl{font:15.5px/1.55 var(--serif);color:var(--text-main)}
+#view-vocab-quiz-detail .vqt-gl em{font-style:italic;color:var(--text-sub)}
+#view-vocab-quiz-detail .vqt-x{margin-top:2px!important;font:12.5px/1.5 var(--sans);color:var(--text-sub)}
+#view-vocab-quiz-detail .vqt-x b,#view-vocab-quiz-detail .vqt-mine b{margin-right:6px;font-weight:500;color:var(--text-faint,var(--text-sub))}
+#view-vocab-quiz-detail .vqt-mine{margin-top:4px!important;font:13px/1.5 var(--sans);color:var(--text-main)}
+#view-vocab-quiz-detail .vqt-r[data-s="no"] .vqt-mine span{color:#B5524A;text-decoration:line-through;text-decoration-color:color-mix(in srgb,#B5524A 55%,transparent)}
+#view-vocab-quiz-detail .vqt-r[data-s="part"] .vqt-mine span{color:#A87412}
+#view-vocab-quiz-detail .vqt-mine small{margin-left:6px;color:var(--text-sub)}
+#view-vocab-quiz-detail .vqt-mk{justify-self:end;display:inline-flex;align-items:center;gap:8px;font:500 13px var(--sans);white-space:nowrap}
+#view-vocab-quiz-detail .vqt-mk i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal}
+#view-vocab-quiz-detail .vqt-mk svg{width:14px;height:14px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#view-vocab-quiz-detail .vqt-r[data-s="ok"] .vqt-mk{color:#2F7D4B}
+#view-vocab-quiz-detail .vqt-r[data-s="ok"] .vqt-mk i{background:color-mix(in srgb,#2FA05B 14%,transparent)}
+#view-vocab-quiz-detail .vqt-r[data-s="part"] .vqt-mk{color:#A87412}
+#view-vocab-quiz-detail .vqt-r[data-s="part"] .vqt-mk i{background:color-mix(in srgb,#E0A01E 18%,transparent)}
+#view-vocab-quiz-detail .vqt-r[data-s="no"] .vqt-mk{color:#B5524A}
+#view-vocab-quiz-detail .vqt-r[data-s="no"] .vqt-mk i{background:color-mix(in srgb,#D2483D 13%,transparent)}
+#view-vocab-quiz-detail .vqt-empty{margin:0;padding:28px 6px;font:14px var(--sans);color:var(--text-sub)}
+:root[data-theme="dark"] #view-vocab-quiz-detail .vqt-hero{box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+:root[data-theme="dark"] #view-vocab-quiz-detail .vqt-r[data-s="ok"] .vqt-mk{color:#8fc0a0}
+:root[data-theme="dark"] #view-vocab-quiz-detail .vqt-r[data-s="part"] .vqt-mk,:root[data-theme="dark"] #view-vocab-quiz-detail .vqt-r[data-s="part"] .vqt-mine span{color:#E5B85A}
+:root[data-theme="dark"] #view-vocab-quiz-detail .vqt-r[data-s="no"] .vqt-mk,:root[data-theme="dark"] #view-vocab-quiz-detail .vqt-r[data-s="no"] .vqt-mine span{color:#e3938a}
+@media (max-width:720px){
+  #view-vocab-quiz-detail{padding:20px 16px 80px!important}
+  #view-vocab-quiz-detail .vqt-hero{grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:22px 20px}
+  #view-vocab-quiz-detail .vqt-hero .vqt-ring{grid-column:2;grid-row:1;width:96px;height:96px}
+  #view-vocab-quiz-detail .vqt-hero>div{grid-column:1;grid-row:1}
+  #view-vocab-quiz-detail .vqt-hero h2{font-size:21px}
+  #view-vocab-quiz-detail .vqt-hero .vqt-meta{margin-bottom:12px}
+  #view-vocab-quiz-detail .vqt-bar{top:56px;flex-wrap:wrap}
+  #view-vocab-quiz-detail .vqt-r{grid-template-columns:22px minmax(0,1fr) 34px;gap:6px 12px}
+  #view-vocab-quiz-detail .vqt-r .vqt-a{grid-column:2/-1;grid-row:2}
+  #view-vocab-quiz-detail .vqt-mk b{display:none}
+}
+/* --- 시험 끝 화면: 점수를 같은 원그래프로 --- */
+#view-vocab-quiz-session .quiz-result-score .vqt-ring{width:132px;height:132px;margin:0 auto 6px}
+</style>
+<script id="sj-vqt-js">
+(function () {
+  if (typeof openQuizSessionDetail !== 'function' || typeof renderQuizSessionList !== 'function') return;
+  var T = function (s) { return window.SJ_t ? SJ_t(s) : s; };
+  var F = function () { return SJ_f.apply(null, arguments); };
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return escHtml(String(s == null ? '' : s)); };
+  var ctx = null;   // 마지막으로 연 시험(작품·권·이름)
+
+  /* ---------- 원그래프 ---------- */
+  var RR = 50, RC = 2 * Math.PI * RR, uid = 0;
+  function lvOf(p) { return p >= 0.9 ? 'hi' : p >= 0.5 ? 'mid' : 'lo'; }
+  function maxLen(sw) { return RC - sw - 7; }   // 시작·끝 둥근 끝(각 sw/2)과 틈 7
+  function xy(len) { var a = len / RR - Math.PI / 2; return [70 + RR * Math.cos(a), 70 + RR * Math.sin(a)]; }
+  // p: 0~1, big/small: 가운데 글자, sw: 고리 두께
+  function ring(p, big, small, sw, label) {
+    p = Math.max(0, Math.min(1, p || 0)); sw = sw || 14;
+    var id = 'vqtg' + (++uid), len = p * maxLen(sw), d = xy(len), fs = small ? 34 : 40;
+    return '<svg class="vqt-ring" viewBox="0 0 140 140" data-lv="' + lvOf(p) + '" data-p="' + p.toFixed(4) + '" data-sw="' + sw + '" role="img" aria-label="' + esc(label || '') + '">'
+      + '<defs><linearGradient id="' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="g0"/><stop offset="1" class="g1"/></linearGradient></defs>'
+      + '<circle class="t" cx="70" cy="70" r="' + RR + '" stroke-width="' + sw + '"/>'
+      + '<circle class="p" cx="70" cy="70" r="' + RR + '" stroke-width="' + sw + '" stroke="url(#' + id + ')" transform="rotate(-90 70 70)" stroke-dasharray="' + len.toFixed(2) + ' ' + RC.toFixed(2) + '"' + (len < .5 ? ' opacity="0"' : '') + '/>'
+      + '<circle class="d' + (len < .5 ? ' z' : '') + '" cx="' + d[0].toFixed(2) + '" cy="' + d[1].toFixed(2) + '" r="' + (sw * 0.22).toFixed(2) + '"/>'
+      + (small
+        ? '<text class="b" x="70" y="70" font-size="' + fs + '" font-weight="600" text-anchor="middle" dominant-baseline="central" dy="-6">' + esc(big) + '</text><text class="s" x="70" y="96" font-size="15" text-anchor="middle">' + esc(small) + '</text>'
+        : '<text class="b" x="70" y="70" font-size="' + fs + '" font-weight="600" text-anchor="middle" dominant-baseline="central">' + esc(big) + '</text>')
+      + '</svg>';
+  }
+  // 그린 뒤 0 에서 값까지 호가 늘어난다(0.6초). 운영자 결정(2026-12-23)대로 동작 줄이기에서도 움직인다
+  function grow(root) {
+    (root.querySelectorAll ? root.querySelectorAll('.vqt-ring') : []).forEach(function (s) {
+      var arc = s.querySelector('.p'), dot = s.querySelector('.d'), to = +s.dataset.p || 0, sw = +s.dataset.sw || 14, M = maxLen(sw);
+      if (!arc || !dot || to <= 0) return;
+      var t0 = performance.now(), D = 600;
+      (function step(now) {
+        var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3), len = to * e * M, q = xy(len);
+        arc.setAttribute('stroke-dasharray', len.toFixed(2) + ' ' + RC.toFixed(2)); arc.setAttribute('opacity', len < .5 ? '0' : '1');
+        dot.setAttribute('cx', q[0].toFixed(2)); dot.setAttribute('cy', q[1].toFixed(2)); dot.classList.toggle('z', len < .5);
+        if (k < 1) requestAnimationFrame(step);
+      })(t0);
+    });
+  }
+  function tally(res) {
+    var ok = 0, part = 0, no = 0;
+    res.forEach(function (r) { if (r.correct) ok++; else if (r.score > 0 && r.score < 1) part++; else no++; });
+    return { ok: ok, part: part, no: no };
+  }
+  function tallyHtml(t, total) {
+    var h = '<span><i class="ok"></i>' + esc(T('맞음')) + ' <b>' + t.ok + '</b></span>';
+    if (t.part) h += '<span><i class="part"></i>' + esc(T('거의 맞음')) + ' <b>' + t.part + '</b></span>';
+    h += '<span><i class="no"></i>' + esc(T('틀림')) + ' <b>' + (total != null ? Math.max(0, total - t.ok - t.part) : t.no) + '</b></span>';
+    return '<div class="vqt-tally">' + h + '</div>';
+  }
+  function dateOf(ts, long) {
+    var loc = window.UI_LANG || 'ko', d = new Date(ts);
+    return d.toLocaleDateString(loc, long ? { year: 'numeric', month: 'long', day: 'numeric' } : { month: 'short', day: 'numeric' }) + ' ' + d.toLocaleTimeString(loc, { hour: 'numeric', minute: '2-digit' });
+  }
+
+  /* ---------- 시험 기록 목록(작품 단어장 '시험보기' 안) ---------- */
+  function head() {
+    var hs = $('quizHistorySection'); if (!hs) return null;
+    var h = hs.querySelector(':scope > .vqt-head');
+    if (!h) {
+      h = document.createElement('div'); h.className = 'vqt-head';
+      h.innerHTML = '<h2><span></span><small></small></h2><button type="button" class="vqt-start"></button>';
+      hs.insertBefore(h, hs.firstChild);
+      h.querySelector('.vqt-start').onclick = function () { var b = $('quizStartBtn'); if (b) b.click(); };
+    }
+    h.querySelector('h2 span').textContent = T('시험 기록');
+    h.querySelector('.vqt-start').textContent = T('시험 시작');
+    var fb = $('quizFormBody'); h.querySelector('.vqt-start').hidden = !!(fb && fb.style.display === 'none');
+    return h;
+  }
+  window.renderQuizSessionList = renderQuizSessionList = function (workKey, book, workLabel, chapterLabel) {
+    ctx = { wk: workKey, b: book, wl: workLabel, cl: chapterLabel };
+    var box = $('quizSessionList'); if (!box) return;
+    var sessions = getQuizSessions(workKey, book).slice().sort(function (a, b) { return a.date - b.date; });
+    var h = head(); if (h) h.querySelector('h2 small').textContent = sessions.length ? String(sessions.length) : '';
+    box.innerHTML = '';
+    if (!sessions.length) { box.innerHTML = '<p class="vqt-empty">' + esc(T('아직 시험 기록이 없어요.')) + '</p>'; return; }
+    sessions.forEach(function (s, i) {
+      var res = s.results || [], t = tally(res), total = s.total || res.length, wrong = res.filter(function (r) { return !r.correct; }).length;
+      if (!res.length) t = { ok: s.correct || 0, part: s.part || 0, no: 0 };
+      if (s.part && !t.part) t.part = s.part;
+      var p = total ? (s.correct || 0) / total : 0;
+      var row = document.createElement('div'); row.className = 'vqt-row'; row.tabIndex = 0; row.setAttribute('role', 'button');
+      row.innerHTML = '<span class="vqt-n">' + (i + 1) + '</span>'
+        + '<div class="vqt-t"><b>' + esc(F('{0}차시', i + 1)) + '</b><small>' + esc(dateOf(s.date)) + '</small></div>'
+        + '<div class="vqt-m"><span class="vqt-kind">' + esc(directionLabel(s.direction, workKey) || '') + '</span>' + tallyHtml(t, total) + '</div>'
+        + '<div class="vqt-acts">' + (wrong ? '<button type="button" class="vqt-wn">' + esc(F('오답노트 ({0})', wrong)) + '</button>' : '')
+        + '<button type="button" class="vqt-del" aria-label="' + esc(T('기록 삭제')) + '">✕</button></div>'
+        + ring(p, String(s.correct || 0), '', 12, (s.correct || 0) + ' / ' + total);
+      var open = function (wo) { openQuizSessionDetail(workKey, book, s, i + 1, workLabel, chapterLabel, wo); };
+      row.addEventListener('click', function () { open(false); });
+      row.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target === row) { e.preventDefault(); open(false); } });
+      var wn = row.querySelector('.vqt-wn'); if (wn) wn.addEventListener('click', function (e) { e.stopPropagation(); open(true); });
+      var del = row.querySelector('.vqt-del'), armed = false, armT = 0;
+      del.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (!armed) { armed = true; del.textContent = T('삭제?'); del.classList.add('confirm'); armT = setTimeout(function () { armed = false; del.textContent = '✕'; del.classList.remove('confirm'); }, 2500); return; }
+        clearTimeout(armT);
+        deleteQuizSession(workKey, book, s.id);
+        renderQuizSessionList(workKey, book, workLabel, chapterLabel);
+        if (window.SJ_notify) SJ_notify(T('시험 기록을 지웠어요.'), { action: T('되돌리기'), ms: 8000, onAction: function () {   // 지운 한 줄만 제자리에 다시 넣는다
+          var d = loadQuizSessions(); d[workKey] = d[workKey] || {}; var l = d[workKey][book] = d[workKey][book] || [];
+          if (!l.some(function (x) { return x.id === s.id; })) { l.push(s); l.sort(function (a, b) { return (a.date || 0) - (b.date || 0); }); }
+          saveQuizSessionsObj(d); renderQuizSessionList(workKey, book, workLabel, chapterLabel);
+        } });
+      });
+      box.appendChild(row);
+    });
+    grow(box);
+  };
+
+  /* ---------- 차시 결과 ---------- */
+  var CHECK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 8.4l3 3 6.6-7"/></svg>';
+  var CROSS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>';
+  var TILDE = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 9.2c1.6-2.4 3.2-2.4 5 0s3.4 2.4 5 0"/></svg>';
+  var cameFrom = null;
+  var origDetail = openQuizSessionDetail;
+  window.openQuizSessionDetail = openQuizSessionDetail = function (workKey, book, session, sessionNum, workLabel, chapterLabel, wrongOnly) {
+    var act = document.querySelector('.view.active'); if (act && act.id !== 'view-vocab-quiz-detail') cameFrom = act.id;
+    ctx = { wk: workKey, b: book, wl: workLabel, cl: chapterLabel };
+    origDetail.apply(this, arguments);   // 제목·오답노트 다시 공부하기 단추·화면 열기는 원래 코드
+    var v = $('view-vocab-quiz-detail'); if (!v) return;
+    var res = session.results || [], total = session.total || res.length, t = tally(res);
+    if (!res.length) t = { ok: session.correct || 0, part: session.part || 0, no: 0 };
+    var p = total ? (session.correct || 0) / total : 0;
+    var nWrong = res.filter(function (r) { return !r.correct; }).length;
+    var hero = v.querySelector(':scope > .vqt-hero');
+    if (!hero) { hero = document.createElement('section'); hero.className = 'vqt-hero'; var bk = $('vocabQuizDetailBack'); v.insertBefore(hero, bk ? bk.nextSibling : v.firstChild); }
+    var kinds = directionLabel(session.direction, workKey);
+    hero.innerHTML = ring(p, String(session.correct || 0), '/ ' + total, 14, (session.correct || 0) + ' / ' + total)
+      + '<div><h2>' + esc(T(workLabel) + ' ' + T(chapterLabel) + ' · ' + F('{0}차시', sessionNum)) + '</h2>'
+      + '<p class="vqt-meta">' + esc([dateOf(session.date, true), kinds ? T(kinds) : ''].filter(Boolean).join(' · ')) + '</p>'
+      + tallyHtml(t, total) + '</div>';
+    // 거르기 바: 전체 · 오답노트 · (오답노트 다시 공부하기)
+    var bar = v.querySelector(':scope > .vqt-bar');
+    if (!bar) { bar = document.createElement('div'); bar.className = 'vqt-bar'; bar.setAttribute('role', 'group'); hero.parentNode.insertBefore(bar, hero.nextSibling); }
+    bar.innerHTML = '<button type="button" class="vqt-f" data-f="all">' + esc(T('전체')) + ' <small>' + res.length + '</small></button>'
+      + (nWrong ? '<button type="button" class="vqt-f" data-f="wrong">' + esc(T('오답노트')) + ' <small>' + nWrong + '</small></button>' : '');
+    var retry = $('vocabWrongRetryBtn');
+    // 목록
+    var list = v.querySelector(':scope > .vqt-list');
+    if (!list) { list = document.createElement('div'); list.className = 'vqt-list'; bar.parentNode.insertBefore(list, bar.nextSibling); }
+    var old = $('vocabQuizDetailList'); if (old) old.hidden = true;
+    var mixed = Array.isArray(session.direction) && session.direction.length > 1;
+    var vocab = getVocabList(workKey, book), lang = SJ_workLang(workKey);
+    list.innerHTML = '';
+    if (!res.length) list.innerHTML = '<p class="vqt-empty">' + esc(T('이 기록에는 문항별 내역이 없어요.')) + '</p>';
+    res.forEach(function (r, i) {
+      var w = wrongWordFromResult(workKey, book, r, vocab), s = r.correct ? 'ok' : (r.score > 0 && r.score < 1) ? 'part' : 'no';
+      var ui = window.UI_LANG || 'ko', en = w.gloss_en || r.gloss_en, kr = (ui !== 'ko' && en) ? '' : (w.gloss_kr || r.gloss_kr || '');
+      var gl = kr ? esc(kr) + (en ? ' <em>(' + esc(en) + ')</em>' : '') : esc(en || '');
+      var dir = r.direction || 'g2k', parse = w.parse || r.parse, pp = w.principalParts || r.principalParts;
+      var x = '';
+      if (dir === 'parse' && parse) x += '<p class="vqt-x"><b>' + esc(T('문법 분석')) + '</b>' + esc(window.SJ_gramL ? SJ_gramL(parse) : parse) + '</p>';
+      if (dir === 'pparts' && pp) x += '<p class="vqt-x"><b>' + esc(T('주요형')) + '</b>' + esc(window.SJ_gramL ? SJ_gramL(pp) : pp) + '</p>';
+      var mine = r.userAnswer !== undefined ? '<p class="vqt-mine"><b>' + esc(T('내가 쓴 답')) + '</b><span>' + esc(r.userAnswer || T('(입력 안 함)')) + '</span>' + (r.why ? '<small>' + esc(T(r.why)) + '</small>' : '') + '</p>' : '';
+      var sub = [w.lemma && w.lemma !== w.g ? w.lemma : '', fmtRef(r.ref, workKey, book), mixed ? directionLabel(dir, workKey) : ''].filter(Boolean).join(' · ');
+      var mk = s === 'ok' ? [CHECK, '맞음'] : s === 'part' ? [TILDE, '거의 맞음'] : [CROSS, '틀림'];
+      var row = document.createElement('div'); row.className = 'vqt-r'; row.dataset.s = s;
+      row.innerHTML = '<span class="vqt-n">' + (i + 1) + '</span>'
+        + '<div class="vqt-g"><span' + (lang === 'hbo' ? ' dir="rtl"' : '') + '>' + esc(w.g || r.g) + '</span><small>' + esc(sub) + '</small></div>'
+        + '<div class="vqt-a"><p class="vqt-gl">' + gl + '</p>' + x + mine + '</div>'
+        + '<span class="vqt-mk" title="' + esc(T(mk[1])) + '"><i>' + mk[0] + '</i><b>' + esc(T(mk[1])) + '</b></span>';
+      list.appendChild(row);
+    });
+    function filt(f) {
+      bar.querySelectorAll('.vqt-f').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.f === f)); });
+      list.querySelectorAll('.vqt-r').forEach(function (r) { r.hidden = f === 'wrong' && r.dataset.s === 'ok'; });
+      var rb = bar.querySelector('.vqt-retry'); if (rb) rb.remove();
+      if (nWrong && retry) {   // 오답노트 다시 공부하기: 원래 단추는 '오답노트로 열었을 때'만 동작하니, 없으면 그 화면을 먼저 만든다
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'vqt-retry'; b.textContent = F('오답노트 {0}개 다시 공부하기', nWrong);
+        b.onclick = function () { if (!retry.onclick) origDetail(workKey, book, session, sessionNum, workLabel, chapterLabel, true); if (retry.onclick) retry.onclick(); };
+        bar.appendChild(b);
+      }
+    }
+    bar.querySelectorAll('.vqt-f').forEach(function (b) { b.onclick = function () { filt(b.dataset.f); }; });
+    filt(wrongOnly && nWrong ? 'wrong' : 'all');
+    var back = $('vocabQuizDetailBack');
+    if (back) { back.textContent = T('← 시험 기록으로'); back.onclick = function () { goBack(); }; }
+    grow(hero);
+    try { window.scrollTo({ top: 0, behavior: 'instant' }); } catch (e) {}
+  };
+
+  /* ---------- 옛 시험 설정 화면 대신: 작품 단어장의 '시험보기'로 ---------- */
+  function wkOnScreen() {
+    var t = $('vwTitle'); if (!t) return null; var n = t.textContent;
+    var w = (vocabOverview().works || []).filter(function (x) { return x.name === n || T(x.name) === n; })[0];
+    return w ? w.wk : null;
+  }
+  function toWorkQuiz(c) {
+    c = c || ctx; if (!c) { if (typeof openVocabHome === 'function') openVocabHome(); return; }
+    var v = $('view-vocab-work'), key = 'sjQuizBook:' + c.wk, was = null;
+    try { was = localStorage.getItem(key); localStorage.setItem(key, String(c.b)); } catch (e) {}
+    var same = v && wkOnScreen() === c.wk && v.classList.contains('vw-quiz');
+    if (same) {
+      showView('view-vocab-work');
+      if (was !== String(c.b) && window.SJ_quizInline) SJ_quizInline();   // 다른 권이면 다시 채운다(같은 권이면 목록은 이미 새로 그려져 있다)
+      return;
+    }
+    if (typeof window.openVocabWork === 'function') window.openVocabWork(c.wk);
+    setTimeout(function () { var tb = $('vwTestBtn'); var w2 = $('view-vocab-work'); if (tb && w2 && !w2.classList.contains('vw-quiz')) tb.click(); }, 120);   // 연습하기로 되돌리는 처리(30ms) 뒤에 시험보기를 누른다
+  }
+  function goBack() {
+    var v = $('view-vocab-work');
+    if (cameFrom === 'view-vocab-work' && v && v.classList.contains('vw-quiz') && window.SJ_canBack && SJ_canBack()) { history.back(); return; }
+    toWorkQuiz(ctx);
+  }
+  var oh = window.openVocabQuizHome;
+  if (typeof oh === 'function') window.openVocabQuizHome = openVocabQuizHome = function (workKey, book, workLabel, chapterLabel) {
+    ctx = { wk: workKey, b: book, wl: workLabel, cl: chapterLabel };
+    return oh.apply(this, arguments);
+  };
+  var sv = window.showView;
+  if (typeof sv === 'function') window.showView = showView = function (id) {
+    if (id === 'view-vocab-quiz-home') { toWorkQuiz(ctx); return; }   // 옛 검정 시험 설정 화면은 열지 않는다
+    if (id === 'view-vocab-quiz-session' && !currentQuiz && ctx) { toWorkQuiz(ctx); return; }   // 끝낸 시험 화면으로 '뒤로' 오면 빈 시험 대신 시험 기록으로
+    return sv.apply(this, arguments);
+  };
+
+  /* ---------- 시험 끝 화면 점수도 원그래프로 ---------- */
+  var of = window.finishQuizSession;
+  if (typeof of === 'function') window.finishQuizSession = finishQuizSession = function () {
+    var Q = currentQuiz, n = Q ? Q.questions.length : 0, ok = Q ? Q.correctCount : 0;
+    var r = of.apply(this, arguments);
+    var sc = $('quizResultScore');
+    if (sc && Q) { sc.innerHTML = ring(n ? ok / n : 0, String(ok), '/ ' + n, 14, ok + ' / ' + n); grow(sc); }
+    return r;
+  };
 })();
 </script>
 </body>
