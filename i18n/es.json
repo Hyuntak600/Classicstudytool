@@ -2672,4 +2672,14 @@
 "계정에 올리기":"Subir a la cuenta",
 "오늘 올릴 수 있는 양을 넘었어요. {0}개는 올렸고, 나머지는 내일 다시 올려 주세요.":"Has superado el límite de subida de hoy. Se subieron {0} elementos; sube el resto mañana.",
 "로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 로그아웃하면 그대로 돌아오고, 올리면 계정에도 들어가요.":"Tienes {0} elementos de antes de iniciar sesión en este dispositivo. Vuelven tal cual al cerrar sesión, y entran en tu cuenta si los subes.",
-"지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.":"Los datos eliminados no se pueden recuperar. Para continuar, escribe DELETE."}
+"지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.":"Los datos eliminados no se pueden recuperar. Para continuar, escribe DELETE.",
+"공부 통계":"Estadísticas de estudio",
+"아직 푼 기록이 없어요. 단어장에서 연습하면 여기에 쌓여요.":"Aún no hay respuestas. Practica en tus listas de palabras y aparecerán aquí.",
+"이번 주 푼 수":"Respondidas esta semana",
+"최근 14일 정답률":"Aciertos, últimos 14 días",
+"점수대":"Por puntuación",
+"새로 배우는 단어":"Nuevas",
+"다시 볼 단어":"Por repasar",
+"익숙한 단어":"Familiares",
+"최근 14일":"Últimos 14 días",
+"막대는 푼 수, 짙은 부분은 맞힌 수예요.":"Las barras muestran respuestas; la parte oscura son los aciertos."}

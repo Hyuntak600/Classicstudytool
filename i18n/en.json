@@ -2672,4 +2672,14 @@
 "계정에 올리기":"Upload to account",
 "오늘 올릴 수 있는 양을 넘었어요. {0}개는 올렸고, 나머지는 내일 다시 올려 주세요.":"You've reached today's upload limit. {0} items were uploaded; please upload the rest tomorrow.",
 "로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 로그아웃하면 그대로 돌아오고, 올리면 계정에도 들어가요.":"You have {0} items from before you signed in on this device. They come back as they were when you sign out, and go into your account if you upload them.",
-"지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.":"Deleted data can't be restored. To continue, type DELETE."}
+"지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.":"Deleted data can't be restored. To continue, type DELETE.",
+"공부 통계":"Study stats",
+"아직 푼 기록이 없어요. 단어장에서 연습하면 여기에 쌓여요.":"No answers yet. Practice in your word lists and they will show up here.",
+"이번 주 푼 수":"Answered this week",
+"최근 14일 정답률":"Accuracy, last 14 days",
+"점수대":"By score",
+"새로 배우는 단어":"New",
+"다시 볼 단어":"To review",
+"익숙한 단어":"Familiar",
+"최근 14일":"Last 14 days",
+"막대는 푼 수, 짙은 부분은 맞힌 수예요.":"Bars show answers; the dark part is correct ones."}

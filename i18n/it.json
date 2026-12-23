@@ -2672,4 +2672,14 @@
 "계정에 올리기":"Carica sull'account",
 "오늘 올릴 수 있는 양을 넘었어요. {0}개는 올렸고, 나머지는 내일 다시 올려 주세요.":"Hai raggiunto il limite di caricamento di oggi. {0} elementi sono stati caricati; carica il resto domani.",
 "로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 로그아웃하면 그대로 돌아오고, 올리면 계정에도 들어가요.":"Su questo dispositivo ci sono {0} elementi precedenti all'accesso. Tornano com'erano alla disconnessione ed entrano nell'account se li carichi.",
-"지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.":"I dati eliminati non si possono recuperare. Per continuare, digita DELETE."}
+"지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.":"I dati eliminati non si possono recuperare. Per continuare, digita DELETE.",
+"공부 통계":"Statistiche di studio",
+"아직 푼 기록이 없어요. 단어장에서 연습하면 여기에 쌓여요.":"Ancora nessuna risposta. Esercitati nelle liste di parole e compariranno qui.",
+"이번 주 푼 수":"Risposte questa settimana",
+"최근 14일 정답률":"Precisione, ultimi 14 giorni",
+"점수대":"Per punteggio",
+"새로 배우는 단어":"Nuove",
+"다시 볼 단어":"Da ripassare",
+"익숙한 단어":"Familiari",
+"최근 14일":"Ultimi 14 giorni",
+"막대는 푼 수, 짙은 부분은 맞힌 수예요.":"Le barre mostrano le risposte; la parte scura sono quelle giuste."}

@@ -21403,6 +21403,41 @@ function merged(localV, serverV, v) {
     render(true);
     if (typeof showView === 'function') showView('view-account');
   }
+  // 공부 통계 구획: 기기 자료(vocabLog·SJ_score)만 읽는다. 자료가 하나도 없으면 안내 한 줄
+  function statBlock() {
+    var log = typeof loadStudyLog === 'function' ? loadStudyLog() : {}, dk = typeof dayKey === 'function' ? dayKey : null; if (!dk) return null;
+    var sc = null; try { if (window.SJ_score && SJ_score.ready()) sc = SJ_score.summary(); } catch (e) {}
+    var d = new Date(), days = [], i; d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - 13);
+    for (i = 0; i < 14; i++) { var k = dk(d), v = Array.isArray(log[k]) ? log[k] : [0, 0]; days.push({ k: k, d: d.getDate(), n: +v[0] || 0, c: +v[1] || 0 }); d.setDate(d.getDate() + 1); }
+    var tot = days.reduce(function (a, x) { return a + x.n; }, 0), cor = days.reduce(function (a, x) { return a + x.c; }, 0), week = days.slice(7).reduce(function (a, x) { return a + x.n; }, 0);
+    var streak = typeof studyStreak === 'function' ? studyStreak() : 0;
+    var sec2 = el('section', 'sj-ac-sec sj-ac-stat'); sec2.appendChild(el('h3', 'sj-ac-lbl', '공부 통계'));
+    if (!tot && !(sc && sc.n)) { sec2.appendChild(el('p', 'sj-ac-note', '아직 푼 기록이 없어요. 단어장에서 연습하면 여기에 쌓여요.')); return sec2; }
+    var nums = el('div', 'sj-st-nums');
+    [[sc ? sc.n : 0, '담은 단어'], [streak, '연속 학습일'], [week, '이번 주 푼 수'], [tot ? Math.round(cor / tot * 100) + '%' : '–', '최근 14일 정답률']].forEach(function (p) {
+      var c = el('div', 'sj-st-num'); c.appendChild(el('b', '', String(p[0]))); c.appendChild(el('span', '', p[1])); nums.appendChild(c);
+    });
+    sec2.appendChild(nums);
+    if (sc && sc.n) {
+      var bl = [['learn', '새로 배우는 단어'], ['again', '다시 볼 단어'], ['firm', '익숙한 단어'], ['mastered', '외운 단어']];
+      var bar = el('div', 'sj-st-bar'); bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', T('점수대'));
+      var leg = el('div', 'sj-st-leg');
+      bl.forEach(function (p, j) {
+        var n = sc.bands[p[0]] || 0, seg = el('i', 'sj-st-b' + j); seg.style.flexGrow = String(n); if (!n) seg.style.display = 'none'; bar.appendChild(seg);
+        var li = el('span', ''); li.appendChild(el('i', 'sj-st-b' + j)); li.appendChild(document.createTextNode(T(p[1]) + ' ' + n)); leg.appendChild(li);
+      });
+      var g = el('div', 'sj-st-grp'); g.appendChild(el('h4', '', '점수대')); g.appendChild(bar); g.appendChild(leg); sec2.appendChild(g);
+    }
+    var max = Math.max.apply(null, days.map(function (x) { return x.n; }).concat([1]));
+    var cht = el('div', 'sj-st-days'); cht.setAttribute('role', 'img'); cht.setAttribute('aria-label', T('최근 14일'));
+    days.forEach(function (x) {
+      var col = el('div', 'sj-st-day'), tr = el('div', 'sj-st-track'), fill = el('i', ''); fill.style.height = Math.round(x.n / max * 100) + '%';
+      var ok = el('u', ''); ok.style.height = x.n ? Math.round(x.c / x.n * 100) + '%' : '0%'; fill.appendChild(ok); tr.appendChild(fill);
+      col.title = x.k + ' · ' + x.n + (x.n ? ' (' + x.c + ')' : ''); col.appendChild(tr); col.appendChild(el('span', '', String(x.d))); cht.appendChild(col);
+    });
+    var g2 = el('div', 'sj-st-grp'); g2.appendChild(el('h4', '', '최근 14일')); g2.appendChild(cht); g2.appendChild(el('p', 'sj-ac-note', '막대는 푼 수, 짙은 부분은 맞힌 수예요.')); sec2.appendChild(g2);
+    return sec2;
+  }
   function render(fetchMe) {
     if (!dlg) return;
     dlg.innerHTML = '';
@@ -21445,6 +21480,8 @@ function merged(localV, serverV, v) {
         if (pro) {
           if (!me.dev) { var mb = el('button', 'sj-ac-act', '구독 관리'); mb.type = 'button'; mb.onclick = manage; ps.appendChild(mb); ps.appendChild(el('p', 'sj-ac-note', '해지와 결제 수단 변경은 구독 관리에서 할 수 있어요.')); }   // 개발자 계정은 결제가 없다
         } else if (billing) prices(ps, billing);
+        // ② 공부 통계(운영자 2026-12-23): 이 기기 자료로 그린다 — 숫자 넷, 점수대 막대, 최근 14일 막대
+        try { var stc = statBlock(); if (stc) box.appendChild(stc); } catch (e) {}
         // ③ 동기화
         var ss = sec('동기화');
         if (!me.canPush) ss.appendChild(el('p', 'sj-ac-note', '서버 자료는 지금 읽기만 할 수 있어요.'));
@@ -22377,13 +22414,14 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
 (function () {
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
   function openAcct() { if (typeof window.SJ_openAccount === 'function') window.SJ_openAccount(); }
+  var inAcct = false; try { inAcct = localStorage.getItem('sjSyncOn') === '1'; } catch (e) {}   // 로그인해 쓰는 사람(Pro·체험 포함)에게는 Pro 안내(알약·띠)를 아예 만들지 않는다
   var more = document.getElementById('navMore');
-  if (more && more.parentNode && !document.getElementById('sjProPill')) {
+  if (!inAcct && more && more.parentNode && !document.getElementById('sjProPill')) {
     var b = document.createElement('button'); b.type = 'button'; b.id = 'sjProPill'; b.className = 'sj-pro-pill'; b.textContent = 'Pro'; b.setAttribute('aria-label', 'Pro'); b.onclick = openAcct;
     more.parentNode.insertBefore(b, more);
   }
   var shelf = document.querySelector('#view-hub .bookshelf');
-  if (shelf && shelf.parentNode && !document.getElementById('sjProBand')) {
+  if (!inAcct && shelf && shelf.parentNode && !document.getElementById('sjProBand')) {
     var d = document.createElement('div'); d.id = 'sjProBand'; d.className = 'sj-pro-band';
     d.innerHTML = '<span class="sj-pro-tag">Pro</span><p></p><button type="button"></button>';
     d.querySelector('p').textContent = T('처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.');
@@ -22393,6 +22431,29 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
   }
 })();
 </script>
+<style id="sj-stat-css">
+/* 내 계정 공부 통계(2026-12-23): 카드와 같은 먹색·얇은 선. 막대는 둥근 끝 */
+#sjAcct.sj-acct-pg .sj-ac-grid>.sj-ac-sec.sj-ac-stat{grid-column:1/-1}
+.sj-st-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.sj-st-num{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--border-soft);border-radius:8px}
+.sj-st-num b{font:600 26px/1.1 var(--serif,var(--sans));font-variant-numeric:tabular-nums;color:var(--text-main)}
+.sj-st-num span{font:500 12px/1.3 var(--sans);color:var(--text-muted,#6b655b)}
+.sj-st-grp{margin-top:18px}
+.sj-st-grp h4{margin:0 0 8px;font:600 13px var(--sans);color:var(--text-main)}
+.sj-st-bar{display:flex;gap:3px;height:14px}
+.sj-st-bar>i{flex-basis:0;min-width:6px;border-radius:7px}
+.sj-st-b0{background:#cfc6b4}.sj-st-b1{background:#a89d86}.sj-st-b2{background:#5b564b}.sj-st-b3{background:#1b1a18}
+.sj-st-leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font:500 12px var(--sans);color:var(--text-muted,#6b655b)}
+.sj-st-leg>span{display:inline-flex;align-items:center;gap:6px}
+.sj-st-leg>span>i{width:9px;height:9px;border-radius:50%}
+.sj-st-days{display:flex;gap:5px;align-items:flex-end;height:96px}
+.sj-st-day{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%}
+.sj-st-track{flex:1 1 auto;width:100%;display:flex;align-items:flex-end;border-radius:6px;background:color-mix(in srgb,var(--text-main) 6%,transparent)}
+.sj-st-track>i{display:block;width:100%;min-height:0;border-radius:6px;background:#a89d86;position:relative;overflow:hidden}
+.sj-st-track>i>u{position:absolute;left:0;right:0;bottom:0;background:#1b1a18;border-radius:0}
+.sj-st-day>span{font:500 10px var(--sans);color:var(--text-muted,#6b655b);font-variant-numeric:tabular-nums}
+@media(max-width:520px){.sj-st-nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 <style id="sj-hub2-css">
 /* 메인 메뉴(2026-12-23, 아주 조금만): 맨 위 줄을 살짝 얇게, 칸 사이를 살짝 띄움. 나머지는 그대로 */
 body .site-header-inner{padding-top:8px!important;padding-bottom:8px!important}
