@@ -204,3 +204,26 @@ test('앱을 다시 열어도 그대로인 수정본은 다시 나눠 올리지 
   assert.ok(got.length >= 1500, String(got.length));
   assert.ok(ms < 3000, ms + 'ms');
 });
+
+test('이 기기 자료 올리기: 계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더한다(엉뚱한 계정에 올려도 원래 자료가 남는다)', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jar = {}, A = makeDevice(env, jar);
+  A.localStorage.setItem('memoc::linesContainerIliad::Iliad 1.1::0', '계정의 원래 메모');
+  await signIn(A);
+  // 로그인 전 기기 공간에 있던 자료(보관분): 같은 메모는 다른 내용, 다른 메모는 새 것
+  A.localStorage.setItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 1.1::0', '기기의 엉뚱한 메모');
+  A.localStorage.setItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 1.2::0', '기기에만 있는 메모');
+  const rows = await A.SJ_sync.deviceRows();
+  const keys = rows.map(r => r.k).filter(k => k.startsWith('memoc'));
+  assert.equal(JSON.stringify(keys), JSON.stringify(['memoc::linesContainerIliad::Iliad 1.2::0']), '이미 계정에 있는 행은 올릴 목록에도, 개수에도 없다');
+  const r = await A.SJ_sync.uploadDevice();
+  assert.ok(r.pushed >= 1, JSON.stringify(r));
+  // 새 기기로 받아 확인
+  const B = makeDevice(env, { cookie: jar.cookie });
+  B.localStorage.setItem('sjMig_m14ref1', '1'); B.localStorage.setItem('sjSyncOn', '1'); B.localStorage.setItem('sjSyncState', JSON.stringify({ cursor: 0 }));
+  await B.SJ_sync.now();
+  assert.equal(B.localStorage.getItem('memoc::linesContainerIliad::Iliad 1.1::0'), '계정의 원래 메모', '덮어쓰지 않음');
+  assert.equal(B.localStorage.getItem('memoc::linesContainerIliad::Iliad 1.2::0'), '기기에만 있는 메모', '없던 것은 더함');
+  // 다시 물어도 올릴 것이 없다
+  assert.equal((await A.SJ_sync.deviceRows()).filter(r => r.k.startsWith('memoc')).length, 0);
+});

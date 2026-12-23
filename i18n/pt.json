@@ -2687,4 +2687,7 @@
 "동기화 관리용":"Controle de sincronização",
 "정보 추가(AI) 큐·설정":"Fila e ajustes de adicionar informações (IA)",
 "백업 파일 사본":"Cópias de arquivos de backup",
-"올리지 못한 변경 {0}개":"{0} alterações ainda não enviadas"}
+"올리지 못한 변경 {0}개":"{0} alterações ainda não enviadas",
+"로그인하면 메모·단어장·읽던 위치가 모든 기기에서 이어져요. 처음 14일은 카드 없이 써 볼 수 있어요.":"Ao entrar, suas notas, vocabulário e posição de leitura acompanham você em todos os dispositivos. Os primeiros 14 dias são grátis, sem cartão.",
+"계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올리지 않으면 이 기기 자료는 그대로 따로 두고, 로그아웃하면 다시 볼 수 있어요.":"O que já está na sua conta nunca é sobrescrito; só se acrescenta o que falta. Se não enviar, os dados deste dispositivo ficam à parte e voltam ao sair.",
+"이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.":"Este dispositivo tem {0} itens de estudo de antes do login. Só sobem os que ainda não estão na conta."}
