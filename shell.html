@@ -25255,43 +25255,53 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 #vocabQuizDetailList{display:none!important}
 #vwQuizPane #quizSetupCard .quiz-setup-error{margin:0 0 8px!important;font:13px var(--sans)}
 #vwQuizPane{margin-top:8px!important}
-#vwQuizPane .vqt-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:16px 0 0;padding:0 6px 12px;border-bottom:1px solid var(--border-soft,var(--border))}
-#vwQuizPane .vqt-head h2{display:flex;align-items:baseline;gap:10px;margin:0;font:500 19px var(--serif);color:var(--text-main)}
-#vwQuizPane .vqt-head h2 small{font:500 13px var(--sans);color:var(--text-sub);font-variant-numeric:tabular-nums}
-#vwQuizPane .vqt-start{min-height:44px;padding:0 24px;border:1px solid var(--text-main);border-radius:6px;background:var(--text-main);color:var(--card-bg);font:600 15px var(--sans);cursor:pointer;transition:opacity .15s,transform .1s}
-#vwQuizPane .vqt-start:hover{opacity:.88}
+/* 시험 기록 판: 단어장 첫 화면 '내 책'과 같은 먹색 판 · 같은 카드(#252320, 가는 흰 테두리, 모서리 4) */
+#vwQuizPane #quizHistorySection{margin:8px 0 0;padding:22px 28px 28px;border-radius:6px;background:#1b1a18;color:#EDE9E2;position:relative;overflow:hidden}
+#vwQuizPane #quizHistorySection::before{content:'';position:absolute;right:0;top:0;width:30%;height:100%;pointer-events:none;background:rgba(255,255,255,.035);clip-path:polygon(100% 0,100% 100%,0 0)}
+#vwQuizPane #quizHistorySection>*{position:relative}
+#vwQuizPane .vqt-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 14px}
+#vwQuizPane .vqt-head h2{display:flex;align-items:baseline;gap:8px;margin:0;font:600 13px var(--sans);letter-spacing:.02em;color:#A8A299}
+#vwQuizPane .vqt-head h2 small{font:500 13px var(--sans);color:#8F897F;font-variant-numeric:tabular-nums}
+#vwQuizPane .vqt-start{min-height:44px;padding:0 22px;border:0;border-radius:4px;background:#EDE9E2;color:#1b1a18;font:600 14px var(--sans);cursor:pointer;transition:background .15s,transform .1s}
+#vwQuizPane .vqt-start:hover{background:#fff}
 #vwQuizPane .vqt-start:active{transform:translateY(1px)}
 #vwQuizPane .vqt-start[hidden]{display:none}
-#vwQuizPane .quiz-session-list{margin:0;counter-reset:none}
-#vwQuizPane .vqt-row{display:grid;grid-template-columns:28px minmax(0,.9fr) minmax(0,1.3fr) 168px 56px;gap:16px;align-items:center;padding:14px 6px;border-bottom:1px solid var(--border-soft,var(--border));cursor:pointer;transition:background .15s}
-#vwQuizPane .vqt-row:hover{background:color-mix(in srgb,var(--text-main) 3%,transparent)}
-#vwQuizPane .vqt-row:focus-visible{outline:1px solid var(--border);outline-offset:-1px}
-#vwQuizPane .vqt-n{font:500 13px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-faint,var(--text-sub))}
-#vwQuizPane .vqt-t b{display:block;font:500 19px/1.3 var(--serif);color:var(--text-main)}
-#vwQuizPane .vqt-t small{display:block;margin-top:2px;font:12.5px var(--sans);color:var(--text-sub)}
-#vwQuizPane .vqt-m{display:flex;flex-direction:column;gap:4px;min-width:0}
-#vwQuizPane .vqt-kind{font:14px var(--sans);color:var(--text-main);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#vwQuizPane .quiz-session-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
+#vwQuizPane .vqt-card{position:relative;display:flex;align-items:stretch;min-height:128px;border:1px solid rgba(255,255,255,.09);border-radius:4px;background:#252320;color:#EDE9E2;text-align:left;cursor:pointer;overflow:hidden;transition:transform .25s ease,border-color .25s,box-shadow .25s}
+#vwQuizPane .vqt-card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.26);box-shadow:0 18px 26px -18px rgba(0,0,0,.8)}
+#vwQuizPane .vqt-card:focus-visible{outline:1px solid rgba(255,255,255,.5);outline-offset:2px}
+#vwQuizPane .vqt-cv{flex:none;display:grid;place-items:center;width:104px;background:#211f1c}
+#vwQuizPane .vqt-cv .vqt-ring{width:70px;height:70px}
+#vwQuizPane .vqt-ring .t{stroke:rgba(255,255,255,.1)}
+#vwQuizPane .vqt-ring .d{fill:#211f1c}
+#vwQuizPane .vqt-ring text{fill:#EDE9E2}
+#vwQuizPane .vqt-meta{display:grid;align-content:center;gap:5px;min-width:0;flex:1;padding:12px 16px 12px 14px}
+#vwQuizPane .vqt-meta em{font:italic 13px var(--serif);color:#A8A299;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:40px}
+#vwQuizPane .vqt-meta b{font:500 17px/1.3 var(--serif);color:#EDE9E2}
+#vwQuizPane .vqt-num{font:500 13px var(--sans);color:#A8A299;font-variant-numeric:tabular-nums}
+#vwQuizPane .vqt-bar{display:flex;height:4px;margin-top:6px;border-radius:2px;background:rgba(255,255,255,.1);overflow:hidden}
+#vwQuizPane .vqt-bar i{display:block;height:100%;animation:barGrow .9s cubic-bezier(.22,.61,.36,1) both}
+#vwQuizPane .vqt-bar .ok{background:#6FBF83}#vwQuizPane .vqt-bar .part{background:#E3B456}#vwQuizPane .vqt-bar .no{background:#D97A6E}
+#vwQuizPane .vqt-acts{display:flex;align-items:center;gap:2px;margin-top:4px;margin-left:-8px}
+#vwQuizPane .vqt-wn,#vwQuizPane .vqt-del{min-height:32px;padding:0 8px;border:0;border-radius:4px;background:transparent;color:#A8A299;font:500 12.5px var(--sans);white-space:nowrap;cursor:pointer;transition:background .15s,color .15s,opacity .15s}
+#vwQuizPane .vqt-wn:hover,#vwQuizPane .vqt-del:hover{background:rgba(255,255,255,.08);color:#EDE9E2}
+#vwQuizPane .vqt-del{position:absolute;top:6px;right:6px;width:32px;padding:0;font-size:14px;opacity:0}
+#vwQuizPane .vqt-card:hover .vqt-del,#vwQuizPane .vqt-del:focus-visible,#vwQuizPane .vqt-del.confirm{opacity:1}
+#vwQuizPane .vqt-del.confirm{width:auto;padding:0 10px;background:rgba(217,122,110,.16);color:#F0A99F}
+#vwQuizPane .vqt-empty{margin:0;padding:18px 0 6px;font:14px var(--sans);color:#A8A299}
+@media not all{#vwQuizPane .vqt-bar i{animation-duration:.9s!important}}
+@media (pointer:coarse){#vwQuizPane .vqt-del{opacity:1}#vwQuizPane .vqt-wn{min-height:44px}#vwQuizPane .vqt-del{width:44px;min-height:44px;top:2px;right:2px}}
+@media (max-width:720px){
+  #vwQuizPane #quizHistorySection{padding:18px 16px 20px}
+  #vwQuizPane .quiz-session-list{grid-template-columns:1fr;gap:10px}
+  #vwQuizPane .vqt-cv{width:84px}
+  #vwQuizPane .vqt-cv .vqt-ring{width:60px;height:60px}
+}
 .vqt-tally{display:flex;flex-wrap:wrap;gap:4px 14px;font:13px var(--sans);color:var(--text-sub);font-variant-numeric:tabular-nums}
 .vqt-tally span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .vqt-tally i{width:7px;height:7px;border-radius:50%;background:var(--text-faint,var(--text-sub))}
 .vqt-tally i.ok{background:#2FA05B}.vqt-tally i.part{background:#E0A01E}.vqt-tally i.no{background:#D2483D}
 .vqt-tally b{font-weight:600;color:var(--text-main)}
-#vwQuizPane .vqt-acts{display:flex;align-items:center;justify-content:flex-end;gap:4px}
-#vwQuizPane .vqt-wn,#vwQuizPane .vqt-del{min-height:36px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:var(--text-sub);font:500 13px var(--sans);white-space:nowrap;cursor:pointer;transition:background .15s,color .15s}
-#vwQuizPane .vqt-wn:hover,#vwQuizPane .vqt-del:hover{background:color-mix(in srgb,var(--text-main) 7%,transparent);color:var(--text-main)}
-#vwQuizPane .vqt-del{width:36px;padding:0;font-size:15px;opacity:.55}
-#vwQuizPane .vqt-row:hover .vqt-del,#vwQuizPane .vqt-del:focus-visible,#vwQuizPane .vqt-del.confirm{opacity:1}
-#vwQuizPane .vqt-del.confirm{width:auto;padding:0 10px;color:#B5524A;font-size:13px}
-#vwQuizPane .vqt-row .vqt-ring{width:56px;height:56px;justify-self:end}
-#vwQuizPane .vqt-empty{margin:0;padding:28px 6px;font:14px var(--sans);color:var(--text-sub)}
-@media (pointer:coarse){#vwQuizPane .vqt-del{opacity:1}#vwQuizPane .vqt-wn,#vwQuizPane .vqt-del{min-height:44px}#vwQuizPane .vqt-del{width:44px}}
-@media (max-width:720px){
-  #vwQuizPane .vqt-row{grid-template-columns:22px minmax(0,1fr) 52px;gap:6px 12px}
-  #vwQuizPane .vqt-row .vqt-m{grid-column:2;grid-row:2}
-  #vwQuizPane .vqt-row .vqt-acts{grid-column:2/-1;grid-row:3;justify-content:flex-start;margin-left:-10px}
-  #vwQuizPane .vqt-row .vqt-ring{grid-column:3;grid-row:1/3;width:52px;height:52px}
-  #vwQuizPane .vqt-head{margin-top:16px}
-}
 /* --- 차시 결과: 단어장 작품 화면과 같은 폭, 위 먹색 판에 큰 원그래프 --- */
 #view-vocab-quiz-detail{max-width:min(1180px,100%)!important;padding:28px 48px 90px!important;box-sizing:border-box}
 #view-vocab-quiz-detail>h1,#view-vocab-quiz-detail>.subtitle,#view-vocab-quiz-detail>#vocabQuizDetailActions{display:none!important}
@@ -25444,13 +25454,16 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
       if (!res.length) t = { ok: s.correct || 0, part: s.part || 0, no: 0 };
       if (s.part && !t.part) t.part = s.part;
       var p = total ? (s.correct || 0) / total : 0;
-      var row = document.createElement('div'); row.className = 'vqt-row'; row.tabIndex = 0; row.setAttribute('role', 'button');
-      row.innerHTML = '<span class="vqt-n">' + (i + 1) + '</span>'
-        + '<div class="vqt-t"><b>' + esc(F('{0}차시', i + 1)) + '</b><small>' + esc(dateOf(s.date)) + '</small></div>'
-        + '<div class="vqt-m"><span class="vqt-kind">' + esc(directionLabel(s.direction, workKey) || '') + '</span>' + tallyHtml(t, total) + '</div>'
-        + '<div class="vqt-acts">' + (wrong ? '<button type="button" class="vqt-wn">' + esc(F('오답노트 ({0})', wrong)) + '</button>' : '')
-        + '<button type="button" class="vqt-del" aria-label="' + esc(T('기록 삭제')) + '">✕</button></div>'
-        + ring(p, String(s.correct || 0), '', 12, (s.correct || 0) + ' / ' + total);
+      var ok = s.correct || 0, pt = Math.min(t.part || 0, total - ok), pc = function (n) { return total ? (n / total * 100).toFixed(1) + '%' : '0%'; };
+      var row = document.createElement('div'); row.className = 'vqt-card'; row.tabIndex = 0; row.setAttribute('role', 'button');
+      row.setAttribute('aria-label', F('{0}차시', i + 1) + ' · ' + F('{0}개 중 {1}개 맞음', total, ok));
+      row.innerHTML = '<div class="vqt-cv">' + ring(p, String(ok), '', 13, ok + ' / ' + total) + '</div>'
+        + '<div class="vqt-meta"><em>' + esc(directionLabel(s.direction, workKey) || '') + '</em>'
+        + '<b>' + esc(F('{0}차시', i + 1)) + '</b>'
+        + '<span class="vqt-num">' + esc(F('{0}개 중 {1}개 맞음', total, ok)) + ' · ' + esc(dateOf(s.date)) + '</span>'
+        + '<span class="vqt-bar" aria-hidden="true"><i class="ok" style="width:' + pc(ok) + '"></i><i class="part" style="width:' + pc(pt) + '"></i><i class="no" style="width:' + pc(Math.max(0, total - ok - pt)) + '"></i></span>'
+        + (wrong ? '<div class="vqt-acts"><button type="button" class="vqt-wn">' + esc(F('오답노트 ({0})', wrong)) + '</button></div>' : '')
+        + '</div><button type="button" class="vqt-del" aria-label="' + esc(T('기록 삭제')) + '">✕</button>';
       var open = function (wo) { openQuizSessionDetail(workKey, book, s, i + 1, workLabel, chapterLabel, wo); };
       row.addEventListener('click', function () { open(false); });
       row.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target === row) { e.preventDefault(); open(false); } });
@@ -25509,8 +25522,9 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     var vocab = getVocabList(workKey, book), lang = SJ_workLang(workKey);
     list.innerHTML = '';
     if (!res.length) list.innerHTML = '<p class="vqt-empty">' + esc(T('이 기록에는 문항별 내역이 없어요.')) + '</p>';
-    res.forEach(function (r, i) {
-      var w = wrongWordFromResult(workKey, book, r, vocab), s = r.correct ? 'ok' : (r.score > 0 && r.score < 1) ? 'part' : 'no';
+    var rank = function (r) { return r.correct ? 2 : (r.score > 0 && r.score < 1) ? 1 : 0; };   // 틀린 것 → 거의 맞음 → 맞음 순(같은 칸 안에서는 문제 순서)
+    res.map(function (r, k) { return { r: r, k: k }; }).sort(function (x, y) { return rank(x.r) - rank(y.r) || x.k - y.k; }).forEach(function (o, i) {
+      var r = o.r, w = wrongWordFromResult(workKey, book, r, vocab), s = r.correct ? 'ok' : (r.score > 0 && r.score < 1) ? 'part' : 'no';
       var ui = window.UI_LANG || 'ko', en = w.gloss_en || r.gloss_en, kr = (ui !== 'ko' && en) ? '' : (w.gloss_kr || r.gloss_kr || '');
       var gl = kr ? esc(kr) + (en ? ' <em>(' + esc(en) + ')</em>' : '') : esc(en || '');
       var dir = r.direction || 'g2k', parse = w.parse || r.parse, pp = w.principalParts || r.principalParts;
