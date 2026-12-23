@@ -2697,4 +2697,13 @@
 "올리는 계정: {0}":"Uploading to: {0}",
 "{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.":"{0} items were rejected by the server and skipped. The rest were uploaded.",
 "올렸어요. 올라간 자료는 이 기기에서 지웠어요.":"Uploaded. What was uploaded has been removed from this device.",
-"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.":"You have {0} items from before you signed in on this device. If you upload them they move to your account and are removed from this device."}
+"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.":"You have {0} items from before you signed in on this device. If you upload them they move to your account and are removed from this device.",
+"인터넷에 연결되어 있지 않거나 서버에 닿지 않았어요. 연결을 확인하고 다시 눌러 주세요.":"You're offline or the server couldn't be reached. Check your connection and try again.",
+"로그인이 풀렸어요. 다시 로그인한 뒤 눌러 주세요.":"You've been signed out. Sign in again and retry.",
+"체험·구독이 끝나서 올릴 수 없어요. 구독하면 다시 올릴 수 있어요.":"Your trial or subscription has ended, so uploads are paused. Subscribe to upload again.",
+"앱이 새 버전으로 바뀌었어요. 새로 고침(Ctrl+F5)한 뒤 다시 눌러 주세요.":"The app has updated. Refresh (Ctrl+F5) and try again.",
+"한 번에 보내는 양이 너무 커요. 문의로 알려 주세요. (오류 {0})":"Too much data in one request. Please tell us via Contact. (error {0})",
+"요청이 너무 많아요. 1분 정도 기다린 뒤 다시 눌러 주세요.":"Too many requests. Wait about a minute and try again.",
+"서버에 문제가 생겼어요. 몇 분 뒤 다시 눌러 주세요. (오류 {0})":"The server had a problem. Try again in a few minutes. (error {0})",
+"올리지 못했어요. 문의로 알려 주세요. (오류 {0}{1})":"Couldn't upload. Please tell us via Contact. (error {0}{1})",
+"(그 전까지 {0}개는 올라갔어요)":"({0} were uploaded before that)"}

@@ -72,6 +72,7 @@ function makeDevice(env, jar, extra = {}) {
     const headers = { ...(opt.headers || {}) };
     if (jar.cookie) headers.cookie = jar.cookie;
     if (opt.method && opt.method !== 'GET') headers.origin = ORIGIN;
+    if (opt.body) headers['content-length'] = String(Buffer.byteLength(opt.body));   // 실제 브라우저처럼 바이트 길이를 보낸다(서버 한도는 바이트)
     const r = await worker.fetch(new Request(ORIGIN + p, { method: opt.method || 'GET', headers, body: opt.body }), env);
     const sc = r.headers.get('set-cookie'); if (sc) jar.cookie = sc.split(';')[0];
     return r;
@@ -258,4 +259,20 @@ test('이 기기 자료 올리기: 서버와 같아진 자료는 이 기기에�
   assert.equal(A.localStorage.getItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 1.2::0'), null, '올라간 자료는 기기에서 지움');
   assert.equal(A.localStorage.getItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 1.1::0'), '기기의 다른 메모', '겹친 자료는 그대로 남김');
   assert.equal(A.__idb.has('vocabScore'), false, '올라간 점수도 기기에서 지움');
+});
+
+test('올리기 묶음은 글자 수가 아니라 바이트로 센다: 한글이 많아도 서버 한도(413)에 걸리지 않고 전부 올라간다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jar = {}, A = makeDevice(env, jar);
+  await signIn(A);
+  const big = '가'.repeat(1000);   // 글자 1,000개 = 3,000바이트
+  for (let i = 1; i <= 150; i++) A.localStorage.setItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 1.' + i + '::0', big + i);
+  const r = await A.SJ_sync.uploadDevice();
+  assert.ok(!r.error, '413 없이 올라가야 한다: ' + JSON.stringify(r));
+  assert.ok(r.pushed >= 150, JSON.stringify(r));
+  const B = makeDevice(env, { cookie: jar.cookie });
+  B.localStorage.setItem('sjMig_m14ref1', '1'); B.localStorage.setItem('sjSyncOn', '1'); B.localStorage.setItem('sjSyncState', JSON.stringify({ cursor: 0 }));
+  await B.SJ_sync.now();
+  let n = 0; for (let i = 1; i <= 150; i++) if ((B.localStorage.getItem('memoc::linesContainerIliad::Iliad 1.' + i + '::0') || '').length === 1001 + String(i).length - 1) n++;
+  assert.equal(n, 150, '150개 모두 받아짐');
 });

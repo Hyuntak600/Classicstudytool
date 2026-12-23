@@ -2697,4 +2697,13 @@
 "올리는 계정: {0}":"Envoi vers le compte : {0}",
 "{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.":"{0} éléments ont été refusés par le serveur et ignorés. Le reste a été envoyé.",
 "올렸어요. 올라간 자료는 이 기기에서 지웠어요.":"Envoyé. Ce qui a été envoyé a été supprimé de cet appareil.",
-"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.":"Cet appareil contient {0} éléments d’avant la connexion. En les envoyant, ils passent dans le compte et sont supprimés de l’appareil."}
+"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.":"Cet appareil contient {0} éléments d’avant la connexion. En les envoyant, ils passent dans le compte et sont supprimés de l’appareil.",
+"인터넷에 연결되어 있지 않거나 서버에 닿지 않았어요. 연결을 확인하고 다시 눌러 주세요.":"Vous êtes hors ligne ou le serveur est injoignable. Vérifiez votre connexion et réessayez.",
+"로그인이 풀렸어요. 다시 로그인한 뒤 눌러 주세요.":"Vous avez été déconnecté. Reconnectez-vous puis réessayez.",
+"체험·구독이 끝나서 올릴 수 없어요. 구독하면 다시 올릴 수 있어요.":"Votre essai ou abonnement est terminé, l’envoi est suspendu. Abonnez-vous pour envoyer à nouveau.",
+"앱이 새 버전으로 바뀌었어요. 새로 고침(Ctrl+F5)한 뒤 다시 눌러 주세요.":"L’application a été mise à jour. Actualisez la page (Ctrl+F5) et réessayez.",
+"한 번에 보내는 양이 너무 커요. 문의로 알려 주세요. (오류 {0})":"Trop de données en une seule requête. Merci de nous le signaler via Contact. (erreur {0})",
+"요청이 너무 많아요. 1분 정도 기다린 뒤 다시 눌러 주세요.":"Trop de requêtes. Attendez environ une minute puis réessayez.",
+"서버에 문제가 생겼어요. 몇 분 뒤 다시 눌러 주세요. (오류 {0})":"Le serveur a rencontré un problème. Réessayez dans quelques minutes. (erreur {0})",
+"올리지 못했어요. 문의로 알려 주세요. (오류 {0}{1})":"Échec de l’envoi. Merci de nous le signaler via Contact. (erreur {0}{1})",
+"(그 전까지 {0}개는 올라갔어요)":"({0} avaient été envoyés avant)"}
