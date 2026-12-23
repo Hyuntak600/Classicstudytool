@@ -25674,7 +25674,8 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     var same = v && wkOnScreen() === c.wk && v.classList.contains('vw-quiz');
     if (same) {
       showView('view-vocab-work');
-      if (was !== String(c.b) && window.SJ_quizInline) SJ_quizInline();   // 다른 권이면 다시 채운다(같은 권이면 목록은 이미 새로 그려져 있다)
+      if (was !== String(c.b) && window.SJ_quizInline) SJ_quizInline();
+      else if (c.wl != null) renderQuizSessionList(c.wk, c.b, c.wl, c.cl);   // 방금 끝낸 시험이 목록에 바로 보이게   // 다른 권이면 다시 채운다(같은 권이면 목록은 이미 새로 그려져 있다)
       return;
     }
     if (typeof window.openVocabWork === 'function') window.openVocabWork(c.wk);
@@ -25704,8 +25705,413 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     var r = of.apply(this, arguments);
     var sc = $('quizResultScore');
     if (sc && Q) { sc.innerHTML = ring(n ? ok / n : 0, String(ok), '/ ' + n, 14, ok + ' / ' + n); grow(sc); }
+    var bb = $('quizResultBackBtn');   // '단어 목록으로'(연습하기) 대신 방금 본 시험이 쌓인 시험 기록으로
+    if (bb && Q) { bb.textContent = T('시험 기록'); bb.onclick = function () { currentQuiz = null; toWorkQuiz({ wk: Q.workKey, b: Q.book, wl: Q.workLabel, cl: Q.chapterLabel }); }; }
     return r;
   };
+})();
+</script>
+<style id="sj-seg2-css">
+/* 연습하기|시험보기 물방울(운영자 2026-12-23 "한 번 걸리고 쑥 넘어감, 렉 같음"): left·width 전환은 화면 그리기와 같은 줄에서 돌아
+   시험 설정을 채우는 동안 멈췄다가 튀었다. 위치는 그 자리에 바로 두고, 움직임은 transform 애니메이션(합성 단계)으로 따로 돌린다 */
+.vw-seg-pill{transition:none!important;will-change:transform}
+.vw-seg-pill.drop{animation:none!important}
+.vw-seg-pill::after{content:'';position:absolute;inset:0;border-radius:inherit;background:var(--text-main);opacity:0;pointer-events:none}
+</style>
+<script id="sj-seg2-js">
+(function () {
+  if (!Element.prototype.animate) return;
+  function hook(pill) {
+    if (pill.__seg2) return; pill.__seg2 = 1;
+    var last = { l: parseFloat(pill.style.left) || 0, w: parseFloat(pill.style.width) || 0 };
+    new MutationObserver(function (recs) {
+      var l = parseFloat(pill.style.left) || 0, w = parseFloat(pill.style.width) || 0, p = last;
+      last = { l: l, w: w };
+      // 움직임 없이 놓는 경우(처음 그릴 때·창 크기 바뀔 때)는 원래 코드가 transition 을 잠깐 none 으로 둔다
+      var still = recs.some(function (r) { return /transition:\s*none/.test(r.oldValue || '') || /transition:\s*none/.test(pill.getAttribute('style') || ''); });
+      if (still || !p.w || !w || (Math.abs(p.l - l) < 1 && Math.abs(p.w - w) < 1)) return;
+      var dx = p.l - l, sx = p.w / w, mid = (sx + 1) / 2;
+      pill.getAnimations().forEach(function (a) { a.cancel(); });
+      pill.style.transformOrigin = 'left center';
+      // 한 번에 이어지는 움직임: 출발하며 옆으로 늘어나고(물방울), 도착하며 살짝 눌렸다 제 모양으로
+      pill.animate([
+        { transform: 'translateX(' + dx + 'px) scale(' + sx + ',1)' },
+        { transform: 'translateX(' + (dx * 0.5).toFixed(1) + 'px) scale(' + (mid * 1.12).toFixed(3) + ',.9)', offset: 0.45 },
+        { transform: 'translateX(0) scale(.97,1.05)', offset: 0.8 },
+        { transform: 'none' }
+      ], { duration: 520, easing: 'cubic-bezier(.3,.7,.25,1)' });
+      try {
+        pill.animate([{ opacity: 0.22, transform: 'scale(1,1)' }, { opacity: 0, transform: 'scale(1.1,1.55)' }],
+          { duration: 620, delay: 300, easing: 'ease-out', pseudoElement: '::after', fill: 'backwards' });
+      } catch (e) {}
+    }).observe(pill, { attributes: true, attributeFilter: ['style'], attributeOldValue: true });
+  }
+  function sweep() { document.querySelectorAll('.vw-seg-pill').forEach(hook); }
+  sweep();
+  new MutationObserver(function (ms) { if (ms.some(function (m) { return m.addedNodes.length; })) sweep(); }).observe(document.body, { childList: true, subtree: true });
+})();
+</script>
+<style id="sj-vqt2-css">
+/* ===== 공부할 단어 고르기 창(운영자 2026-12-23 "옛날 거, 통일감·UI UX"): 단어장과 같은 먹색 글자·가는 괘선·둥근 체크, 찾기 칸 ===== */
+#vocabRangeModalOverlay .vocab-range-modal-card{display:flex!important;flex-direction:column;width:min(600px,calc(100vw - 24px))!important;max-width:none!important;max-height:min(760px,calc(100vh - 32px))!important;padding:0!important;border:.5px solid var(--border)!important;border-radius:6px!important;background:var(--card-bg)!important;box-shadow:0 30px 60px -30px rgba(20,16,10,.55)!important;overflow:hidden}
+#vocabRangeModalOverlay .vocab-range-modal-title{margin:0!important;padding:22px 64px 4px 24px!important;font:500 20px/1.3 var(--serif)!important;color:var(--text-main)!important;text-align:left!important}
+#vocabRangeModalOverlay .vocab-flash-modal-close{top:12px!important;right:12px!important;width:40px!important;height:40px!important;border:0!important;border-radius:50%!important;background:transparent!important;color:var(--text-sub)!important;font-size:18px!important;box-shadow:none!important}
+#vocabRangeModalOverlay .vocab-flash-modal-close:hover{background:color-mix(in srgb,var(--text-main) 7%,transparent)!important;color:var(--text-main)!important}
+#vocabRangeModalOverlay .vocab-range-modal-toolbar{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px!important;margin:0!important;padding:14px 24px 16px!important;border:0!important;background:none!important}
+#vocabRangeModalOverlay .vqr-find{flex:1 1 100%;position:relative}
+#vocabRangeModalOverlay .vqr-find input{width:100%;box-sizing:border-box;height:42px;padding:0 14px 0 38px;border:1px solid var(--border);border-radius:6px;background:var(--card-bg);color:var(--text-main);font:15px var(--sans);outline:0;transition:border-color .15s}
+#vocabRangeModalOverlay .vqr-find input:focus{border-color:var(--text-main)}
+#vocabRangeModalOverlay .vqr-find svg{position:absolute;left:13px;top:50%;width:15px;height:15px;margin-top:-7.5px;fill:none;stroke:var(--text-sub);stroke-width:1.6;stroke-linecap:round;pointer-events:none}
+#vocabRangeModalOverlay .vocab-range-modal-quickrange{display:flex!important;align-items:center;gap:6px!important;margin:0!important}
+#vocabRangeModalOverlay .vocab-range-modal-quickrange>span{color:var(--text-sub)}
+#vocabRangeModalOverlay .vocab-range-num-input{width:72px!important;height:38px!important;padding:0 10px!important;border:1px solid var(--border)!important;border-radius:6px!important;background:var(--card-bg)!important;color:var(--text-main)!important;font:15px var(--sans)!important;text-align:center;box-shadow:none!important;-moz-appearance:textfield}
+#vocabRangeModalOverlay .vocab-range-num-input::-webkit-inner-spin-button,#vocabRangeModalOverlay .vocab-range-num-input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+#vocabRangeModalOverlay .vocab-range-num-input:focus{border-color:var(--text-main)!important;outline:0}
+#vocabRangeModalOverlay :is(.vocab-range-apply-btn,.vocab-range-bulk-btn){height:38px!important;padding:0 12px!important;border:0!important;border-radius:6px!important;background:transparent!important;color:var(--text-main)!important;font:500 14px var(--sans)!important;box-shadow:none!important;cursor:pointer;transition:background .15s}
+#vocabRangeModalOverlay .vocab-range-apply-btn{border:1px solid var(--border)!important}
+#vocabRangeModalOverlay :is(.vocab-range-apply-btn,.vocab-range-bulk-btn):hover{background:color-mix(in srgb,var(--text-main) 7%,transparent)!important}
+#vocabRangeModalOverlay .vocab-range-modal-bulk{display:flex!important;gap:2px!important;margin:0!important}
+#vocabRangeModalOverlay .vocab-range-modal-bulk .vocab-range-bulk-btn{color:var(--text-sub)!important}
+#vocabRangeModalOverlay .vocab-range-modal-list{flex:1 1 auto;min-height:160px;max-height:none!important;margin:0!important;padding:0!important;border:0!important;border-top:1px solid var(--border-soft,var(--border))!important;border-bottom:1px solid var(--border-soft,var(--border))!important;border-radius:0!important;background:none!important;overflow:auto;overscroll-behavior:contain}
+#vocabRangeModalOverlay .vocab-range-item{position:relative;display:grid!important;grid-template-columns:22px 32px auto minmax(0,1fr) auto;align-items:center;gap:12px!important;margin:0!important;padding:11px 24px!important;border:0!important;border-bottom:1px solid var(--border-soft,var(--border))!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--text-main);cursor:pointer;user-select:none;transition:background .12s}
+#vocabRangeModalOverlay .vocab-range-item:last-child{border-bottom:0!important}
+#vocabRangeModalOverlay .vocab-range-item:hover{background:color-mix(in srgb,var(--text-main) 3%,transparent)!important}
+#vocabRangeModalOverlay .vocab-range-item[hidden]{display:none!important}
+#vocabRangeModalOverlay .vocab-range-item-check{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+#vocabRangeModalOverlay .vocab-range-item-checkmark{grid-column:1;display:grid!important;place-items:center;width:20px!important;height:20px!important;margin:0!important;border:1.5px solid var(--border)!important;border-radius:50%!important;background:transparent!important;color:transparent!important;-webkit-text-fill-color:transparent!important;font:700 11px/1 var(--sans)!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-mask:none!important;mask:none!important;opacity:1!important;visibility:visible!important;transition:background .12s,border-color .12s}
+#vocabRangeModalOverlay .vocab-range-item.checked .vocab-range-item-checkmark{border-color:var(--text-main)!important;background:var(--text-main)!important;color:var(--card-bg)!important;-webkit-text-fill-color:var(--card-bg)!important}
+#vocabRangeModalOverlay .vocab-range-item-check:focus-visible+.vocab-range-item-checkmark{outline:2px solid var(--text-main);outline-offset:2px}
+#vocabRangeModalOverlay .vocab-range-item-num{grid-column:2;font:500 12.5px var(--sans)!important;font-variant-numeric:tabular-nums;color:var(--text-faint,var(--text-sub))!important;text-align:right}
+#vocabRangeModalOverlay .vocab-range-item-g{grid-column:3;font:500 18px/1.3 var(--serif)!important;color:var(--text-main)!important;white-space:nowrap}
+#vocabRangeModalOverlay .vocab-range-item-gloss{grid-column:4;min-width:0;font:14px/1.4 var(--sans)!important;color:var(--text-sub)!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#vocabRangeModalOverlay .vocab-range-item-ref{grid-column:5;font:12px var(--sans)!important;color:var(--text-faint,var(--text-sub))!important;white-space:nowrap}
+#vocabRangeModalOverlay .vocab-range-item:not(.checked) :is(.vocab-range-item-g,.vocab-range-item-gloss){opacity:.55}
+#vocabRangeModalOverlay .vqr-none{margin:0;padding:28px 24px;font:14px var(--sans);color:var(--text-sub)}
+#vocabRangeModalOverlay .vocab-range-modal-footer{display:flex!important;align-items:center;justify-content:space-between;gap:12px;margin:0!important;padding:14px 24px 16px!important;border:0!important;background:none!important}
+#vocabRangeModalOverlay .vocab-range-modal-count{font:14px var(--sans)!important;color:var(--text-sub)!important;font-variant-numeric:tabular-nums}
+#vocabRangeModalOverlay .vocab-range-modal-count b{font-weight:600;color:var(--text-main)}
+#vocabRangeModalOverlay .vocab-range-modal-footer-btns{display:flex!important;gap:8px!important}
+#vocabRangeModalOverlay .vocab-range-modal-footer-btns .vocab-flash-modal-nav-btn{min-height:44px!important;padding:0 20px!important;border:1px solid var(--border)!important;border-radius:6px!important;background:transparent!important;color:var(--text-main)!important;font:500 14px var(--sans)!important;box-shadow:none!important}
+#vocabRangeModalOverlay .vocab-range-modal-footer-btns .vocab-flash-modal-nav-btn.primary{border-color:var(--text-main)!important;background:var(--text-main)!important;color:var(--card-bg)!important;font-weight:600!important}
+#vocabRangeModalOverlay .vocab-range-modal-footer-btns .vocab-flash-modal-nav-btn:hover{opacity:.88}
+@media (max-width:560px){
+  #vocabRangeModalOverlay .vocab-range-modal-card{width:100vw!important;max-height:calc(100vh - 40px)!important;margin-top:auto!important;border-radius:12px 12px 0 0!important}
+  #vocabRangeModalOverlay .vocab-range-item{grid-template-columns:22px 26px minmax(0,1fr) auto;gap:4px 10px!important;padding:10px 16px!important}
+  #vocabRangeModalOverlay .vocab-range-item-gloss{grid-column:3/-1;grid-row:2}
+  #vocabRangeModalOverlay .vocab-range-item-ref{grid-column:4;grid-row:1}
+  #vocabRangeModalOverlay :is(.vocab-range-modal-title,.vocab-range-modal-toolbar,.vocab-range-modal-footer){padding-left:16px!important;padding-right:16px!important}
+}
+
+/* ===== 시험 보는 화면(운영자 2026-12-23 "카드 시험 싹 고쳐"): 한 장의 카드 — 먹색 머리(진행·유형·그만하기) · 칸마다 색이 차는 진행 막대 · 큰 문제 · 상자 입력 · 채점 뒤 색 배지 ===== */
+#view-vocab-quiz-session{max-width:calc(720px * var(--pwk,1))!important}
+#view-vocab-quiz-session>#vocabQuizSessionBack{visibility:hidden;height:0;margin:0;padding:0;overflow:hidden}
+#view-vocab-quiz-session>.quiz-progress{display:none!important}
+#view-vocab-quiz-session #quizCard.qz-on{margin:12px 0 0!important;padding:0!important;border:.5px solid var(--border)!important;border-radius:6px!important;background:var(--card-bg)!important;box-shadow:0 24px 44px -30px rgba(20,16,10,.5)!important;overflow:hidden}
+#view-vocab-quiz-session .qz{display:flex!important;flex-direction:column!important;align-items:stretch!important;text-align:left!important}
+#view-vocab-quiz-session .qz .fc-top{position:relative;display:flex!important;align-items:center;justify-content:flex-start;gap:10px;margin:0!important;padding:16px 64px 16px 24px!important;background:#1b1a18;color:#A8A299;font:500 13px var(--sans)!important}
+#view-vocab-quiz-session .qz .fc-top>span[aria-hidden]{opacity:.5}
+#view-vocab-quiz-session .qz .fc-prog{color:#EDE9E2;font-weight:600}
+#view-vocab-quiz-session .qz .qz-kind{color:#A8A299}
+#view-vocab-quiz-session .vqz-stop{position:absolute;right:10px;top:50%;width:40px;height:40px;margin-top:-20px;border:0;border-radius:50%;background:transparent;color:#A8A299;font-size:17px;cursor:pointer;transition:background .15s,color .15s}
+#view-vocab-quiz-session .vqz-stop:hover{background:rgba(255,255,255,.08);color:#EDE9E2}
+#view-vocab-quiz-session .vqz-prog{display:flex;gap:3px;height:4px;padding:0;background:#1b1a18}
+#view-vocab-quiz-session .vqz-prog i{flex:1;background:rgba(255,255,255,.12);transition:background .25s}
+#view-vocab-quiz-session .vqz-prog i.ok{background:#6FBF83}
+#view-vocab-quiz-session .vqz-prog i.part{background:#E3B456}
+#view-vocab-quiz-session .vqz-prog i.no{background:#D97A6E}
+#view-vocab-quiz-session .vqz-prog i.cur{background:#EDE9E2}
+#view-vocab-quiz-session .qz>:not(.fc-top):not(.vqz-prog){width:auto!important;margin-left:32px!important;margin-right:32px!important}
+#view-vocab-quiz-session .qz [hidden],#view-vocab-quiz-session .qz .fc-sub[hidden],#view-vocab-quiz-session .qz .fc-res[hidden]{display:none!important}
+#view-vocab-quiz-session .qz #qzMain{margin-top:36px!important;margin-bottom:8px!important;font:500 52px/1.15 var(--serif)!important;color:var(--text-main);text-align:left!important;overflow-wrap:anywhere}
+#view-vocab-quiz-session .qz #qzMain.m{font-size:28px!important;line-height:1.35!important}
+#view-vocab-quiz-session .qz #qzMain.cz{font-size:22px!important;line-height:1.7!important;max-width:none}
+#view-vocab-quiz-session .qz .qz-hint{margin-bottom:6px!important;font:14px/1.5 var(--sans)!important;color:var(--text-sub)}
+#view-vocab-quiz-session .qz #qzRef{margin-top:0!important;margin-bottom:26px!important;font:13px var(--sans)!important;color:var(--text-sub)!important;text-align:left!important}
+#view-vocab-quiz-session .qz .fc-kbd{display:flex!important;align-items:center;gap:8px;width:auto!important;max-width:none!important;margin-bottom:16px!important}
+#view-vocab-quiz-session .qz .fc-in{flex:1;min-width:0;height:54px!important;min-height:0!important;padding:0 16px!important;border:1px solid var(--border)!important;border-radius:6px!important;background:var(--card-bg)!important;color:var(--text-main)!important;font:20px var(--serif)!important;text-align:left!important;box-shadow:none!important;outline:0;transition:border-color .15s,box-shadow .15s}
+#view-vocab-quiz-session .qz .fc-in:focus{border-color:var(--text-main)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--text-main) 10%,transparent)!important}
+#view-vocab-quiz-session .qz .fc-in::placeholder{color:var(--text-faint,var(--text-sub));font-family:var(--sans);font-size:16px}
+#view-vocab-quiz-session .qz .fc-in[readonly]{background:color-mix(in srgb,var(--text-main) 3%,var(--card-bg))!important}
+#view-vocab-quiz-session .qz.vqz-ok .fc-in[readonly]{border-color:#6FBF83!important}
+#view-vocab-quiz-session .qz.vqz-part .fc-in[readonly]{border-color:#E3B456!important}
+#view-vocab-quiz-session .qz.vqz-no .fc-in[readonly]{border-color:#D97A6E!important}
+#view-vocab-quiz-session .qz .fc-sub{display:flex!important;justify-content:flex-start!important;align-items:center;gap:8px!important;margin-top:0!important;margin-bottom:32px!important}
+#view-vocab-quiz-session .qz .fc-go{display:inline-flex;align-items:center;gap:10px;min-height:48px!important;padding:0 24px!important;border:0!important;border-radius:6px!important;background:var(--text-main)!important;color:var(--card-bg)!important;font:600 15px var(--sans)!important;box-shadow:none!important;text-decoration:none!important;cursor:pointer}
+#view-vocab-quiz-session .qz .fc-go::after{content:"Enter";padding:2px 6px;border:1px solid color-mix(in srgb,var(--card-bg) 40%,transparent);border-radius:4px;font:500 11px var(--sans);opacity:.7}
+#view-vocab-quiz-session .qz .fc-go:hover{opacity:.9}
+#view-vocab-quiz-session .qz .fc-lnk{min-height:48px;padding:0 16px!important;border:0!important;border-radius:6px;background:transparent!important;color:var(--text-sub)!important;font:500 15px var(--sans)!important;text-decoration:none!important;cursor:pointer}
+#view-vocab-quiz-session .qz .fc-lnk:hover{background:color-mix(in srgb,var(--text-main) 6%,transparent)!important;color:var(--text-main)!important}
+#view-vocab-quiz-session .qz .fc-res{margin-top:0!important;padding:0!important;border:0!important}
+#view-vocab-quiz-session .qz .fc-res .fc-sub{justify-content:flex-end!important;margin:24px 0 28px!important}
+#view-vocab-quiz-session .qz .fc-v{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px!important;padding:6px 12px 6px 8px;border-radius:999px;font:600 14px var(--sans)!important;animation:none!important}
+#view-vocab-quiz-session .qz .fc-v::before{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font:700 12px/1 var(--sans);color:#fff}
+#view-vocab-quiz-session .qz .fc-v.ok{background:color-mix(in srgb,#2FA05B 13%,transparent);color:#2F7D4B!important}
+#view-vocab-quiz-session .qz .fc-v.ok::before{content:"✓";background:#2FA05B}
+#view-vocab-quiz-session .qz .fc-v.part{background:color-mix(in srgb,#E0A01E 16%,transparent);color:#9A6A12!important}
+#view-vocab-quiz-session .qz .fc-v.part::before{content:"~";background:#E0A01E}
+#view-vocab-quiz-session .qz .fc-v.no{background:color-mix(in srgb,#D2483D 12%,transparent);color:#B5483D!important}
+#view-vocab-quiz-session .qz .fc-v.no::before{content:"✕";background:#D2483D}
+#view-vocab-quiz-session .qz .fc-v small{margin-left:2px;font-weight:400;color:var(--text-sub)}
+#view-vocab-quiz-session .qz .fc-a{margin:0 0 14px!important;font:500 24px/1.4 var(--serif)!important;color:var(--text-main)}
+#view-vocab-quiz-session .qz #qzX{display:grid;gap:6px;padding:14px 0 0;border-top:1px solid var(--border-soft,var(--border))}
+#view-vocab-quiz-session .qz #qzX:empty{display:none}
+#view-vocab-quiz-session .qz .fc-x{display:grid;grid-template-columns:minmax(88px,max-content) minmax(0,1fr);gap:12px;margin:0!important;font:14px/1.5 var(--sans)!important;color:var(--text-main)}
+#view-vocab-quiz-session .qz .fc-x b{font-weight:500;color:var(--text-sub)}
+#view-vocab-quiz-session .qz .fc-due{margin:12px 0 0!important;font:13px var(--sans);color:var(--text-sub)}
+#view-vocab-quiz-session .qz .fc-due:empty{display:none}
+:root[data-theme="dark"] #view-vocab-quiz-session .qz .fc-v.ok{color:#8fc0a0!important}
+:root[data-theme="dark"] #view-vocab-quiz-session .qz .fc-v.part{color:#E5B85A!important}
+:root[data-theme="dark"] #view-vocab-quiz-session .qz .fc-v.no{color:#e3938a!important}
+/* 시험 끝: 같은 카드 안에 원그래프 · 세 갈래 숫자 · 단추 */
+#view-vocab-quiz-session .quiz-result-card.show{margin:12px 0 0!important;padding:40px 32px 32px!important;border:.5px solid var(--border)!important;border-radius:6px!important;background:var(--card-bg)!important;box-shadow:0 24px 44px -30px rgba(20,16,10,.5)!important}
+#view-vocab-quiz-session .quiz-result-actions{gap:8px!important;margin-top:8px}
+#view-vocab-quiz-session .quiz-result-actions button{min-height:44px!important;padding:0 18px!important;border:1px solid var(--border)!important;border-radius:6px!important;color:var(--text-main)!important;font:500 14px var(--sans)!important}
+#view-vocab-quiz-session .quiz-result-actions button:hover{background:color-mix(in srgb,var(--text-main) 6%,transparent)!important;border-color:var(--border)!important}
+#view-vocab-quiz-session .quiz-result-actions #quizResultRetryBtn{border-color:var(--text-main)!important;background:var(--text-main)!important;color:var(--card-bg)!important;font-weight:600!important}
+#view-vocab-quiz-session .quiz-result-actions #qzWrongNote{color:var(--text-main)!important;border-color:var(--border)!important}
+@media (max-width:560px){
+  #view-vocab-quiz-session .qz>:not(.fc-top):not(.vqz-prog){margin-left:18px!important;margin-right:18px!important}
+  #view-vocab-quiz-session .qz .fc-top{padding:14px 56px 14px 18px!important}
+  #view-vocab-quiz-session .qz #qzMain{margin-top:26px!important;font-size:40px!important}
+  #view-vocab-quiz-session .qz .fc-go::after{display:none}
+  #view-vocab-quiz-session .qz .fc-x{grid-template-columns:minmax(64px,max-content) minmax(0,1fr)}
+}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc{display:flex!important;flex-direction:column!important;align-items:stretch!important;text-align:left!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-top{position:relative;display:flex!important;align-items:center;justify-content:flex-start;gap:10px;margin:0!important;padding:16px 64px 16px 24px!important;background:#1b1a18;color:#A8A299;font:500 13px var(--sans)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-top>span[aria-hidden]{opacity:.5}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-prog{color:#EDE9E2;font-weight:600}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .qz-kind{color:#A8A299}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog{display:flex;gap:3px;height:4px;padding:0;background:#1b1a18}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i{flex:1;background:rgba(255,255,255,.12);transition:background .25s}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.ok{background:#6FBF83}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.part{background:#E3B456}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.no{background:#D97A6E}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.cur{background:#EDE9E2}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc>:not(.fc-top):not(.vqz-prog){width:auto!important;margin-left:32px!important;margin-right:32px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc [hidden],#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-sub[hidden],#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-res[hidden]{display:none!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain{margin-top:36px!important;margin-bottom:8px!important;font:500 52px/1.15 var(--serif)!important;color:var(--text-main);text-align:left!important;overflow-wrap:anywhere}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain.m{font-size:28px!important;line-height:1.35!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain.cz{font-size:22px!important;line-height:1.7!important;max-width:none}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .qz-hint{margin-bottom:6px!important;font:14px/1.5 var(--sans)!important;color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcRef{margin-top:0!important;margin-bottom:26px!important;font:13px var(--sans)!important;color:var(--text-sub)!important;text-align:left!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-kbd{display:flex!important;align-items:center;gap:8px;width:auto!important;max-width:none!important;margin-bottom:16px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-in{flex:1;min-width:0;height:54px!important;min-height:0!important;padding:0 16px!important;border:1px solid var(--border)!important;border-radius:6px!important;background:var(--card-bg)!important;color:var(--text-main)!important;font:20px var(--serif)!important;text-align:left!important;box-shadow:none!important;outline:0;transition:border-color .15s,box-shadow .15s}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-in:focus{border-color:var(--text-main)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--text-main) 10%,transparent)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-in::placeholder{color:var(--text-faint,var(--text-sub));font-family:var(--sans);font-size:16px}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-in[readonly]{background:color-mix(in srgb,var(--text-main) 3%,var(--card-bg))!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc.vqz-ok .fc-in[readonly]{border-color:#6FBF83!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc.vqz-part .fc-in[readonly]{border-color:#E3B456!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc.vqz-no .fc-in[readonly]{border-color:#D97A6E!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-sub{display:flex!important;justify-content:flex-start!important;align-items:center;gap:8px!important;margin-top:0!important;margin-bottom:32px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-go{display:inline-flex;align-items:center;gap:10px;min-height:48px!important;padding:0 24px!important;border:0!important;border-radius:6px!important;background:var(--text-main)!important;color:var(--card-bg)!important;font:600 15px var(--sans)!important;box-shadow:none!important;text-decoration:none!important;cursor:pointer}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-go::after{content:"Enter";padding:2px 6px;border:1px solid color-mix(in srgb,var(--card-bg) 40%,transparent);border-radius:4px;font:500 11px var(--sans);opacity:.7}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-go:hover{opacity:.9}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-lnk{min-height:48px;padding:0 16px!important;border:0!important;border-radius:6px;background:transparent!important;color:var(--text-sub)!important;font:500 15px var(--sans)!important;text-decoration:none!important;cursor:pointer}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-lnk:hover{background:color-mix(in srgb,var(--text-main) 6%,transparent)!important;color:var(--text-main)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-res{margin-top:0!important;padding:0!important;border:0!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-res .fc-sub{justify-content:flex-end!important;margin:24px 0 28px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px!important;padding:6px 12px 6px 8px;border-radius:999px;font:600 14px var(--sans)!important;animation:none!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v::before{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font:700 12px/1 var(--sans);color:#fff}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.ok{background:color-mix(in srgb,#2FA05B 13%,transparent);color:#2F7D4B!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.ok::before{content:"✓";background:#2FA05B}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.part{background:color-mix(in srgb,#E0A01E 16%,transparent);color:#9A6A12!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.part::before{content:"~";background:#E0A01E}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.no{background:color-mix(in srgb,#D2483D 12%,transparent);color:#B5483D!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.no::before{content:"✕";background:#D2483D}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v small{margin-left:2px;font-weight:400;color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-a{margin:0 0 14px!important;font:500 24px/1.4 var(--serif)!important;color:var(--text-main)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcX{display:grid;gap:6px;padding:14px 0 0;border-top:1px solid var(--border-soft,var(--border))}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcX:empty{display:none}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-x{display:grid;grid-template-columns:minmax(88px,max-content) minmax(0,1fr);gap:12px;margin:0!important;font:14px/1.5 var(--sans)!important;color:var(--text-main)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-x b{font-weight:500;color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-due{margin:12px 0 0!important;font:13px var(--sans);color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-due:empty{display:none}
+:root[data-theme="dark"] #vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.ok{color:#8fc0a0!important}
+:root[data-theme="dark"] #vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.part{color:#E5B85A!important}
+:root[data-theme="dark"] #vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-v.no{color:#e3938a!important}
+/* ===== 연습하기 '카드로' 창(운영자 2026-12-23 "카드로 창도 바꿔"): 시험 보는 카드와 같은 모양 ===== */
+#vocabFlashModalOverlay .vocab-flash-modal-card{width:min(640px,calc(100vw - 24px))!important;max-width:none!important;padding:0!important;border:.5px solid var(--border)!important;border-radius:6px!important;background:var(--card-bg)!important;box-shadow:0 30px 60px -30px rgba(20,16,10,.55)!important;overflow:hidden}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc{display:flex!important;flex-direction:column!important;align-items:stretch!important;padding:0!important;text-align:left!important}
+#vocabFlashModalOverlay .vocab-flash-modal-close{z-index:3;top:9px!important;right:10px!important;width:40px!important;height:40px!important;border:0!important;border-radius:50%!important;background:transparent!important;color:#A8A299!important;font-size:17px!important;box-shadow:none!important}
+#vocabFlashModalOverlay .vocab-flash-modal-close:hover{background:rgba(255,255,255,.08)!important;color:#EDE9E2!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-top{border-bottom:0!important;cursor:move}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-dir{height:30px;padding:0 10px!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:999px!important;background:transparent!important;color:#EDE9E2!important;font:500 13px var(--sans)!important;text-decoration:none!important;cursor:pointer}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-dir:hover{background:rgba(255,255,255,.08)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .vqz-prog i.fill{flex:none;background:#EDE9E2;transition:width .3s ease}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain{margin-top:32px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcRef{margin-bottom:10px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src{margin-top:0!important;margin-bottom:22px!important;padding:12px 14px!important;border-left:2px solid var(--border)!important;border-radius:0 4px 4px 0;background:color-mix(in srgb,var(--text-main) 3%,transparent)!important;font:17px/1.65 var(--serif)!important;color:var(--text-main)!important;opacity:1!important;text-align:left!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src b{font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src small{margin-left:8px;font:12px var(--sans);color:var(--text-sub)}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-nav{display:flex!important;justify-content:space-between;margin-top:0!important;margin-bottom:0!important;padding:12px 0 16px!important;border-top:1px solid var(--border-soft,var(--border))!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-ar{width:44px!important;height:44px!important;border:1px solid var(--border)!important;border-radius:50%!important;background:transparent!important;color:var(--text-main)!important;font-size:17px!important;cursor:pointer}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-ar:hover:not(:disabled){background:color-mix(in srgb,var(--text-main) 6%,transparent)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-ar:disabled{opacity:.3;cursor:default}
+#vocabFlashModalOverlay .vocab-flash-modal-done{padding:40px 32px 32px!important;text-align:center}
+#vocabFlashModalOverlay .vocab-flash-modal-done .vocab-flash-modal-nav{justify-content:center!important;gap:8px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-done .vocab-flash-modal-nav-btn{min-height:44px!important;padding:0 18px!important;border:1px solid var(--border)!important;border-radius:6px!important;background:transparent!important;color:var(--text-main)!important;font:500 14px var(--sans)!important}
+#vocabFlashModalOverlay .vocab-flash-modal-done .vocab-flash-modal-nav-btn.primary{border-color:var(--text-main)!important;background:var(--text-main)!important;color:var(--card-bg)!important;font-weight:600!important}
+@media (max-width:560px){#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain{font-size:40px!important}#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src{font-size:16px!important}}
+/* 글자 줄이기(운영자 2026-12-23 "맞았는지 틀렸는지 사람이 고르게 하지 마", "텍스트가 많아 AI 같다"):
+   '맞은 걸로' 단추 없음 · Enter 표시 없음 · 유형 이름·다음 복습 안내·원형/문법 분석 표 없음 — 채점 뒤엔 맞음/틀림 배지와 정답만 */
+#view-vocab-quiz-session .qz #qzOk,#view-vocab-quiz-session .qz #qzX,#view-vocab-quiz-session .qz #qzDue,#view-vocab-quiz-session .qz .qz-kind,#view-vocab-quiz-session .qz .fc-top>span[aria-hidden],
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcX,#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcDue,
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-v small{display:none!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-go::after{display:none!important;content:none!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-sub{margin-top:20px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res{display:flex!important;flex-direction:column;align-items:flex-start}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res[hidden]{display:none!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>*{align-self:stretch}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>.fc-v{align-self:flex-start;width:auto!important}
+/* 정렬·여백 규칙(운영자 2026-12-23 "정답 칸이 너무 넓고 여백이 제각각", "여백을 몇 개만 확정해서"): 여백은 8·16·24 세 가지만.
+   같은 묶음 안 8(단어↔위치, 입력칸↔단추 사이 단추끼리), 묶음 사이 16(단어↔본문 줄, 입력칸↔단추), 큰 덩어리 사이·카드 안쪽 24. 모든 줄은 같은 왼쪽 선(24). 입력칸은 360px 까지 */
+#view-vocab-quiz-session{max-width:calc(600px * var(--pwk,1))!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card{width:min(560px,calc(100vw - 24px))!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc)>:not(.fc-top):not(.vqz-prog){margin-left:24px!important;margin-right:24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-top{padding:16px 64px 16px 24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzMain,#fcMain){margin-top:24px!important;margin-bottom:8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) #qzHint{margin-bottom:8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) #qzRef{margin-bottom:24px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcMain{margin-bottom:16px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-src{margin-top:0!important;margin-bottom:8px!important;padding:8px 16px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc #fcRef{margin-top:0!important;margin-bottom:24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-kbd{width:auto!important;max-width:360px!important;margin-bottom:16px!important;box-sizing:border-box}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-in{height:48px!important;font-size:18px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-sub{gap:8px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(#qzSub,#fcSub){margin-bottom:24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res{margin-top:0!important;margin-bottom:24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-a{margin:0!important;font-size:22px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-sub{justify-content:flex-end!important;margin:16px 0 0!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) :is(.fc-go,.fc-lnk){min-height:48px!important;padding-left:24px!important;padding-right:24px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-lnk{padding-left:16px!important;padding-right:16px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card .fc .fc-nav{padding:16px 0!important}
+@media (max-width:560px){:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc)>:not(.fc-top):not(.vqz-prog){margin-left:16px!important;margin-right:16px!important}:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-top{padding-left:16px!important}:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-kbd{max-width:none!important}}
+/* 맞음·틀림은 글자 배지 대신 색으로(운영자 2026-12-23 "틀림 상자 밤티, 색깔로 대신, 엔터 누르면 붉은 빛 + 진동"):
+   배지는 화면 읽기용으로만 남기고, 입력칸이 빛과 함께 흔들리거나(틀림) 초록으로 차오른다(맞음). 정답은 입력칸 바로 밑에 색 글자로 */
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res>.fc-v{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res{margin-top:0!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-a{font-size:22px!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-no .fc-res .fc-a{color:#B5483D!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-part .fc-res .fc-a{color:#9A6A12!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-ok .fc-res .fc-a{color:#2F7D4B!important}
+:root[data-theme="dark"] :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-no .fc-res .fc-a{color:#e3938a!important}
+:root[data-theme="dark"] :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-part .fc-res .fc-a{color:#E5B85A!important}
+:root[data-theme="dark"] :is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-ok .fc-res .fc-a{color:#8fc0a0!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-no .fc-in[readonly]{border-color:#D2483D!important;background:color-mix(in srgb,#D2483D 7%,var(--card-bg))!important;box-shadow:0 0 0 4px color-mix(in srgb,#D2483D 16%,transparent),0 0 22px color-mix(in srgb,#D2483D 30%,transparent)!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-part .fc-in[readonly]{border-color:#E0A01E!important;background:color-mix(in srgb,#E0A01E 8%,var(--card-bg))!important;box-shadow:0 0 0 4px color-mix(in srgb,#E0A01E 16%,transparent),0 0 22px color-mix(in srgb,#E0A01E 26%,transparent)!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc).vqz-ok .fc-in[readonly]{border-color:#2FA05B!important;background:color-mix(in srgb,#2FA05B 7%,var(--card-bg))!important;box-shadow:0 0 0 4px color-mix(in srgb,#2FA05B 16%,transparent),0 0 22px color-mix(in srgb,#2FA05B 28%,transparent)!important}
+:is(#view-vocab-quiz-session .qz,#vocabFlashModalOverlay .vocab-flash-modal-card .fc) .fc-res .fc-sub{margin-top:16px!important}
+</style>
+<script id="sj-vqt2-js">
+(function () {
+  var T = function (s) { return window.SJ_t ? SJ_t(s) : s; };
+  var $ = function (id) { return document.getElementById(id); };
+  /* ---------- 단어 고르기 창: 찾기 칸 · Enter 로 범위 · 개수 굵게 ---------- */
+  var tb = document.querySelector('#vocabRangeModalOverlay .vocab-range-modal-toolbar');
+  if (tb && typeof renderVocabRangeList === 'function') {
+    var fd = document.createElement('label'); fd.className = 'vqr-find';
+    fd.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.5 10.5l3.5 3.5"/></svg><input type="search" autocomplete="off" spellcheck="false">';
+    var q = fd.querySelector('input'); q.placeholder = T('원문·원형·뜻으로 검색'); q.setAttribute('aria-label', q.placeholder);
+    tb.insertBefore(fd, tb.firstChild);
+    var norm = function (s) { s = String(s || '').toLowerCase(); return typeof normalizeForCompare === 'function' ? normalizeForCompare(s) : s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+    var none = null;
+    var filt = function () {
+      var v = norm(q.value.trim()), box = $('vocabRangeModalList'), n = 0;
+      box.querySelectorAll('.vocab-range-item').forEach(function (r) {
+        if (r._vq == null) r._vq = norm(r.textContent);
+        var hit = !v || r._vq.indexOf(v) >= 0; r.hidden = !hit; if (hit) n++;
+      });
+      if (!none) { none = document.createElement('p'); none.className = 'vqr-none'; }
+      none.textContent = T('검색 결과가 없어요.');
+      if (!n && v) { if (none.parentNode !== box) box.appendChild(none); } else if (none.parentNode) none.remove();
+    };
+    q.addEventListener('input', filt);
+    q.addEventListener('keydown', function (e) { if (e.key === 'Escape' && q.value) { e.stopPropagation(); q.value = ''; filt(); } });
+    var rl = renderVocabRangeList;
+    window.renderVocabRangeList = renderVocabRangeList = function () { var r = rl.apply(this, arguments); filt(); return r; };
+    var op = openVocabRangePicker;
+    window.openVocabRangePicker = openVocabRangePicker = function () { q.value = ''; return op.apply(this, arguments); };
+    var uc = updateVocabRangeCount;
+    window.updateVocabRangeCount = updateVocabRangeCount = function () {
+      uc.apply(this, arguments);
+      var el = $('vocabRangeModalCount'), st = vocabRangePickerState; if (!el || !st) return;
+      el.innerHTML = '<b>' + st.checked.size + '</b> / ' + st.list.length;
+      var ok = $('vocabRangeConfirmBtn'); if (ok) ok.disabled = !st.checked.size;
+    };
+    ['vocabRangeFromInput', 'vocabRangeToInput'].forEach(function (id) {
+      var i = $(id); if (i) i.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); var a = $('vocabRangeApplyBtn'); if (a) a.click(); } });
+    });
+  }
+  /* ---------- 시험 보는 화면: 머리의 그만하기 · 칸 진행 막대 · 채점 색 ---------- */
+  // 채점 순간 한 번: 틀림 = 붉은 빛과 좌우 흔들림, 거의 맞음 = 짧게 한 번 흔들림, 맞음 = 초록 빛이 퍼짐(동작 줄이기 설정에서도 — 운영자 결정)
+  // 다음 문제로: 지금 내용이 왼쪽으로 밀려 나가고(단추를 누를 때) 새 내용이 오른쪽에서 들어온다(운영자 2026-12-23 "스와이프 되는 듯한 애니메이션")
+  function parts(body) { return [].filter.call(body.children, function (c) { return !c.classList.contains('fc-top') && !c.classList.contains('vqz-prog') && !c.hidden; }); }
+  function swipeIn(body) {
+    if (!Element.prototype.animate) return;
+    parts(body).forEach(function (c) { c.animate([{ opacity: 0, transform: 'translateX(48px)' }, { opacity: 1, transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.22,.9,.3,1)', fill: 'backwards' }); });
+  }
+  ['qzNext', 'fcNext', 'fcFwd', 'fcPrev'].forEach(function (id) {
+    var b = $(id); if (!b) return;
+    b.addEventListener('click', function (e) {
+      if (b.__swOk) { b.__swOk = 0; return; }
+      var body = b.closest('.fc'); if (!body || !Element.prototype.animate || b.disabled) return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      var back = id === 'fcPrev';
+      body.__swDir = back ? -1 : 1;
+      var as = parts(body).map(function (c) { return c.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(' + (back ? 48 : -48) + 'px)' }], { duration: 160, easing: 'ease-in', fill: 'forwards' }); });
+      setTimeout(function () { b.__swOk = 1; b.click(); as.forEach(function (a) { a.cancel(); }); }, 160);
+    }, true);
+  });
+  function feel(body, st) {
+    if (body.__vqzSt === st) return; body.__vqzSt = st;
+    var inp = body.querySelector('.fc-in'); if (!st || !inp || !inp.animate) return;
+    var c = st === 'no' ? '210,72,61' : st === 'part' ? '224,160,30' : '47,160,91';
+    inp.animate([{ boxShadow: '0 0 0 0 rgba(' + c + ',.55),0 0 0 rgba(' + c + ',0)' }, { boxShadow: '0 0 0 6px rgba(' + c + ',.22),0 0 30px rgba(' + c + ',.45)', offset: .35 }, { boxShadow: '0 0 0 4px rgba(' + c + ',.16),0 0 22px rgba(' + c + ',.3)' }], { duration: 520, easing: 'ease-out' });
+    if (st === 'no') inp.animate([{ transform: 'none' }, { transform: 'translateX(-9px)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(-6px)' }, { transform: 'translateX(4px)' }, { transform: 'translateX(-2px)' }, { transform: 'none' }], { duration: 420, easing: 'ease-out' });
+    else if (st === 'part') inp.animate([{ transform: 'none' }, { transform: 'translateX(-4px)' }, { transform: 'translateX(4px)' }, { transform: 'none' }], { duration: 260, easing: 'ease-out' });
+    else inp.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.015)', offset: .4 }, { transform: 'scale(1)' }], { duration: 360, easing: 'ease-out' });
+    var a = body.querySelector('.fc-res .fc-a'); if (a && a.animate) a.animate([{ opacity: 0, transform: 'translateY(-4px)' }, { opacity: 1, transform: 'none' }], { duration: 260, delay: 120, easing: 'ease-out', fill: 'backwards' });
+  }
+  var card = $('quizCard'), seen = false;
+  function prog() {
+    var body = $('qzBody'); if (!body || !currentQuiz) return;
+    var top = body.querySelector('.fc-top'); if (!top) return;
+    if (!top.querySelector('.vqz-stop')) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'vqz-stop'; b.textContent = '✕';
+      var lb = T('■ 그만하기').replace(/^■\s*/, ''); b.setAttribute('aria-label', lb); b.title = lb;
+      b.onclick = function () { var s = $('vocabQuizSessionBack'); if (s) s.click(); };
+      top.appendChild(b);
+    }
+    var bar = body.querySelector(':scope > .vqz-prog');
+    if (!bar) { bar = document.createElement('div'); bar.className = 'vqz-prog'; bar.setAttribute('aria-hidden', 'true'); top.parentNode.insertBefore(bar, top.nextSibling); }
+    var Q = currentQuiz, n = Q.questions.length;
+    if (body.__idx !== Q.index) { var first = body.__idx == null; body.__idx = Q.index; if (!first) swipeIn(body); }
+    if (bar.children.length !== n) { bar.innerHTML = ''; for (var i = 0; i < n; i++) bar.appendChild(document.createElement('i')); }
+    for (var k = 0; k < n; k++) {
+      var r = Q.results[k], c = r ? (r.correct ? 'ok' : r.score > 0 ? 'part' : 'no') : (k === Q.index ? 'cur' : '');
+      bar.children[k].className = c;
+    }
+    var v = $('qzV'), res = $('qzRes'), st = res && !res.hidden && v ? (v.classList.contains('ok') ? 'ok' : v.classList.contains('part') ? 'part' : 'no') : '';
+    body.classList.toggle('vqz-ok', st === 'ok'); body.classList.toggle('vqz-part', st === 'part'); body.classList.toggle('vqz-no', st === 'no');
+    feel(body, st);
+  }
+  function fcProg() {   // 카드로 창: 머리 밑에 진행 막대(카드가 많아 칸 대신 채워지는 막대), 채점 색
+    var body = $('fcBody'); if (!body) return;
+    var top = body.querySelector('.fc-top'), pg = $('fcProg'); if (!top || !pg) return;
+    var bar = body.querySelector(':scope > .vqz-prog');
+    if (!bar) { bar = document.createElement('div'); bar.className = 'vqz-prog'; bar.setAttribute('aria-hidden', 'true'); bar.innerHTML = '<i class="fill"></i><i></i>'; top.parentNode.insertBefore(bar, top.nextSibling); }
+    var m = /(\d+)\s*\/\s*(\d+)/.exec(pg.textContent || ''), f = m ? Math.min(1, +m[1] / Math.max(1, +m[2])) : 0;
+    bar.firstChild.style.width = (f * 100).toFixed(2) + '%';
+    var key = pg.textContent; if (body.__idx !== key) { var first = body.__idx == null; body.__idx = key; if (!first) { var d = body.__swDir || 1; body.__swDir = 1; parts(body).forEach(function (c) { if (c.animate) c.animate([{ opacity: 0, transform: 'translateX(' + (48 * d) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.22,.9,.3,1)', fill: 'backwards' }); }); } }
+    var v = $('fcV'), res = $('fcRes'), st = res && !res.hidden && v ? (v.classList.contains('ok') ? 'ok' : v.classList.contains('part') ? 'part' : 'no') : '';
+    body.classList.toggle('vqz-ok', st === 'ok'); body.classList.toggle('vqz-part', st === 'part'); body.classList.toggle('vqz-no', st === 'no');
+    feel(body, st);
+  }
+  var fseen = false, fcard = document.querySelector('#vocabFlashModalOverlay .vocab-flash-modal-card');
+  if (fcard) new MutationObserver(function () { if (!fseen) { fseen = true; requestAnimationFrame(function () { fseen = false; fcProg(); }); } })
+    .observe(fcard, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden'] });
+  if (card) new MutationObserver(function () { if (!seen) { seen = true; requestAnimationFrame(function () { seen = false; prog(); }); } })
+    .observe(card, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden'] });
 })();
 </script>
 </body>
