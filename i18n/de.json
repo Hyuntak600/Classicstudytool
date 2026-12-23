@@ -2706,4 +2706,6 @@
 "요청이 너무 많아요. 1분 정도 기다린 뒤 다시 눌러 주세요.":"Zu viele Anfragen. Warte etwa eine Minute und versuche es erneut.",
 "서버에 문제가 생겼어요. 몇 분 뒤 다시 눌러 주세요. (오류 {0})":"Der Server hatte ein Problem. Versuche es in ein paar Minuten erneut. (Fehler {0})",
 "올리지 못했어요. 문의로 알려 주세요. (오류 {0}{1})":"Hochladen fehlgeschlagen. Bitte melde es uns über Kontakt. (Fehler {0}{1})",
-"(그 전까지 {0}개는 올라갔어요)":"(bis dahin wurden {0} hochgeladen)"}
+"(그 전까지 {0}개는 올라갔어요)":"(bis dahin wurden {0} hochgeladen)",
+"올리는 중…":"Wird hochgeladen…",
+"올리는 중… {0} / {1}":"Wird hochgeladen… {0} / {1}"}

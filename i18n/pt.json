@@ -2706,4 +2706,6 @@
 "요청이 너무 많아요. 1분 정도 기다린 뒤 다시 눌러 주세요.":"Muitas requisições. Aguarde cerca de um minuto e tente de novo.",
 "서버에 문제가 생겼어요. 몇 분 뒤 다시 눌러 주세요. (오류 {0})":"O servidor teve um problema. Tente de novo em alguns minutos. (erro {0})",
 "올리지 못했어요. 문의로 알려 주세요. (오류 {0}{1})":"Não foi possível enviar. Avise-nos em Contato. (erro {0}{1})",
-"(그 전까지 {0}개는 올라갔어요)":"({0} foram enviados antes disso)"}
+"(그 전까지 {0}개는 올라갔어요)":"({0} foram enviados antes disso)",
+"올리는 중…":"Enviando…",
+"올리는 중… {0} / {1}":"Enviando… {0} / {1}"}
