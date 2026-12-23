@@ -58,7 +58,7 @@ function makeDevice(env, jar, extra = {}) {
           transaction() {
             const t = { objectStore: () => ({
               get(k) { const q = {}; later(() => { q.result = idbData.get(k); q.onsuccess && q.onsuccess(); }); return q; },
-              put(v, k) { idbData.set(k, structuredClone(v)); later(() => t.oncomplete && t.oncomplete()); }
+              put(v, k) { idbData.set(k, structuredClone(v)); later(() => t.oncomplete && t.oncomplete()); }              ,delete(k) { idbData.delete(k); later(() => t.oncomplete && t.oncomplete()); }
             }) };
             return t;
           }
@@ -86,6 +86,7 @@ function makeDevice(env, jar, extra = {}) {
   };
   Object.assign(ctx, extra);
   ctx.window = ctx;
+  ctx.__idb = idbData;   // 시험에서 기기 공간 IndexedDB 를 직접 채울 때 쓴다
   ctx.saveUserLines = o => { ctx.__ulStr = JSON.stringify(o); ctx.__ulVer++; return true; };
   vm.createContext(ctx);
   vm.runInContext(scriptById('sj-sync-js'), ctx);
@@ -226,4 +227,35 @@ test('이 기기 자료 올리기: 계정에 이미 있는 항목은 덮어쓰�
   assert.equal(B.localStorage.getItem('memoc::linesContainerIliad::Iliad 1.2::0'), '기기에만 있는 메모', '없던 것은 더함');
   // 다시 물어도 올릴 것이 없다
   assert.equal((await A.SJ_sync.deviceRows()).filter(r => r.k.startsWith('memoc')).length, 0);
+});
+
+test('이 기기 자료 올리기: 기기 쪽 IndexedDB 의 암기 점수도 올릴 목록에 들어간다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jar = {}, A = makeDevice(env, jar);
+  await signIn(A);
+  const sc = { iliad: { 1: {}, 24: {} } };
+  for (let i = 1; i <= 40; i++) sc.iliad[1]['Iliad 1.' + i + '::0'] = [30, 2.8, 3669458, 1, 0, 'dwy1duxy', 1, 1];
+  sc.iliad[24]['Iliad 24.5::2'] = [55, 1, 3610358, 0, 0, 'm0', 3, 3];
+  A.__idb.set('vocabScore', JSON.stringify(sc));
+  const rows = await A.SJ_sync.deviceRows();
+  const n = rows.filter(r => r.k.startsWith('vocabScore')).length;
+  assert.equal(n, 41, '기기 점수 41개가 올릴 목록에 있어야 한다: ' + n);
+  const r = await A.SJ_sync.uploadDevice();
+  assert.ok(r.pushed >= 41, JSON.stringify(r));
+});
+
+test('이 기기 자료 올리기: 서버와 같아진 자료는 이 기기에서 지우고, 못 올린(겹친) 자료만 남긴다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jar = {}, A = makeDevice(env, jar);
+  A.localStorage.setItem('memoc::linesContainerIliad::Iliad 1.1::0', '계정의 원래 메모');
+  await signIn(A);
+  A.localStorage.setItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 1.1::0', '기기의 다른 메모');   // 겹침: 계정 것이 이긴다 → 기기에 남는다
+  A.localStorage.setItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 1.2::0', '새 메모');            // 올라감 → 기기에서 지운다
+  A.__idb.set('vocabScore', JSON.stringify({ iliad: { 1: { 'Iliad 1.1::0': [30, 2.8, 3669458, 1, 0, 'dwy1duxy', 1, 1] } } }));
+  A.SJ_score = { ready: () => true, mergeRows: () => 0, ver: () => 0, str: () => null };   // 점수 블록이 준비된 실제 앱처럼(받은 행을 합치고 서버와 맞춘 값으로 기억한다)
+  const r = await A.SJ_sync.uploadDevice();
+  assert.ok(!r.error, JSON.stringify(r));
+  assert.equal(A.localStorage.getItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 1.2::0'), null, '올라간 자료는 기기에서 지움');
+  assert.equal(A.localStorage.getItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 1.1::0'), '기기의 다른 메모', '겹친 자료는 그대로 남김');
+  assert.equal(A.__idb.has('vocabScore'), false, '올라간 점수도 기기에서 지움');
 });

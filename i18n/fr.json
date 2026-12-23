@@ -2690,4 +2690,9 @@
 "올리지 못한 변경 {0}개":"{0} modifications pas encore envoyées",
 "로그인하면 메모·단어장·읽던 위치가 모든 기기에서 이어져요. 처음 14일은 카드 없이 써 볼 수 있어요.":"Une fois connecté, vos notes, votre vocabulaire et votre position de lecture vous suivent sur tous vos appareils. Les 14 premiers jours sont gratuits, sans carte.",
 "계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올리지 않으면 이 기기 자료는 그대로 따로 두고, 로그아웃하면 다시 볼 수 있어요.":"Ce qui est déjà dans votre compte n’est jamais écrasé ; seuls les éléments manquants sont ajoutés. Sans envoi, les données de cet appareil restent à part et reviennent à la déconnexion.",
-"이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.":"Cet appareil contient {0} éléments d’étude d’avant la connexion. Seuls ceux absents du compte sont envoyés."}
+"이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.":"Cet appareil contient {0} éléments d’étude d’avant la connexion. Seuls ceux absents du compte sont envoyés.",
+"계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올라간 자료는 이 기기에서 지우고, 올리지 않은 자료만 남아요.":"Ce qui est déjà dans le compte n’est jamais écrasé ; seuls les éléments manquants sont ajoutés. Ce qui est envoyé est supprimé de cet appareil ; seul reste ce que vous n’envoyez pas.",
+"올리는 계정: {0}":"Envoi vers le compte : {0}",
+"{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.":"{0} éléments ont été refusés par le serveur et ignorés. Le reste a été envoyé.",
+"올렸어요. 올라간 자료는 이 기기에서 지웠어요.":"Envoyé. Ce qui a été envoyé a été supprimé de cet appareil.",
+"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.":"Cet appareil contient {0} éléments d’avant la connexion. En les envoyant, ils passent dans le compte et sont supprimés de l’appareil."}

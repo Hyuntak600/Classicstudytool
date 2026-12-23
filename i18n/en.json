@@ -2690,4 +2690,9 @@
 "올리지 못한 변경 {0}개":"{0} changes not uploaded yet",
 "로그인하면 메모·단어장·읽던 위치가 모든 기기에서 이어져요. 처음 14일은 카드 없이 써 볼 수 있어요.":"Sign in and your notes, vocabulary and reading position follow you to every device. The first 14 days are free, no card needed.",
 "계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올리지 않으면 이 기기 자료는 그대로 따로 두고, 로그아웃하면 다시 볼 수 있어요.":"Items already in your account are never overwritten; only missing ones are added. If you don't upload, this device's data stays separate and returns when you sign out.",
-"이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.":"This device has {0} study items from before you signed in. Only those missing from your account will be uploaded."}
+"이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.":"This device has {0} study items from before you signed in. Only those missing from your account will be uploaded.",
+"계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올라간 자료는 이 기기에서 지우고, 올리지 않은 자료만 남아요.":"Items already in your account are never overwritten; only missing ones are added. What gets uploaded is removed from this device; only what you don't upload stays.",
+"올리는 계정: {0}":"Uploading to: {0}",
+"{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.":"{0} items were rejected by the server and skipped. The rest were uploaded.",
+"올렸어요. 올라간 자료는 이 기기에서 지웠어요.":"Uploaded. What was uploaded has been removed from this device.",
+"로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.":"You have {0} items from before you signed in on this device. If you upload them they move to your account and are removed from this device."}

@@ -21000,7 +21000,7 @@ function merged(localV, serverV, v) {
             return next();
           }
           saveShadow();
-          if (j.__status === 400 && j.error === 'bad-value' && j.k) {   // 한 행 때문에 나머지를 멈추지 않는다
+          if (j.__status === 400 && (j.error === 'bad-value' || j.error === 'bad-key') && j.k) {   // 한 행 때문에 나머지를 멈추지 않는다
             rows = rows.filter(function (r) { return r.k !== j.k; }); tooBig++; i = start;
             console.warn('[sync] 서버가 받지 않아 건너뜀', j.k); return next();
           }
@@ -21076,7 +21076,7 @@ function merged(localV, serverV, v) {
       var d = document.createElement('dialog'); d.className = 'sj-ask';
       var h = document.createElement('h2'); h.textContent = T(o.title); d.appendChild(h);
       var b = document.createElement('div'); b.className = 'sj-ask-b';
-      (o.body || []).forEach(function (t) { var p = document.createElement('p'); p.textContent = t; b.appendChild(p); }); d.appendChild(b);
+      (o.body || []).forEach(function (t) { if (!t) return; var p = document.createElement('p'); p.textContent = t; b.appendChild(p); }); d.appendChild(b);
       var a = document.createElement('div'); a.className = 'sj-ask-a';
       function done(v) { try { d.close(); } catch (e) {} if (d.parentNode) d.parentNode.removeChild(d); res(v); }
       var no = document.createElement('button'); no.type = 'button'; no.className = 'sj-ask-no'; no.textContent = T(o.no); no.onclick = function () { done(false); };
@@ -21094,26 +21094,56 @@ function merged(localV, serverV, v) {
     });
   }
   // 기기 → 계정: 보관해 둔 기기 자료를 서버로 복사하고 이 화면(계정 공간)에도 합친다. 기기 공간 자료는 지우지 않는다. 같은 키는 기기 값이 이긴다
+  // 서버가 거절한 행 하나 때문에 올리기 전체가 멈추지 않게 건너뛴다(점수는 목록 맨 끝이라 앞에서 막히면 영영 못 올라갔다. 2026-12-23)
+  function delDeviceIdb(keys) {   // 기기 공간 IndexedDB 에서 올라간 항목(수정본·점수)을 지운다
+    var name = LS.getItem('sjDbD') || 'classicsUserData';
+    return new Promise(function (res) {
+      if (!window.indexedDB || !keys.length) return res();
+      var q; try { q = indexedDB.open(name, 1); } catch (e) { return res(); }
+      q.onupgradeneeded = function () { try { q.transaction.abort(); } catch (e) {} };
+      q.onerror = q.onblocked = function () { res(); };
+      q.onsuccess = function () {
+        var d = q.result; function end() { try { d.close(); } catch (e) {} res(); }
+        try { var t = d.transaction('kv', 'readwrite'); keys.forEach(function (k) { t.objectStore('kv').delete(k); }); t.oncomplete = end; t.onerror = t.onabort = end; } catch (e) { end(); }
+      };
+    });
+  }
+  // 철칙(운영자 2026-12-23): 서버와 맞춘 자료는 이 기기에서 지운다. 서버에 없는 것만 기기에 남는다.
+  // 키 하나(단어장·메모·점수 …)의 모든 행이 서버와 같을 때만 그 키를 통째로 지운다(하나라도 다르거나 못 올렸으면 그대로 둔다).
+  function wipeSynced(all) {
+    var by = {}, drop = [], idbKeys = [];
+    all.forEach(function (r) { var h = r.k.indexOf(SEP) < 0 ? r.k : r.k.split(SEP)[0]; (by[h] = by[h] || []).push(r); });
+    Object.keys(by).forEach(function (h) {
+      if (!by[h].every(function (r) { return shadow[r.k] === hash(r.v); })) return;
+      if (h === USER_LINES_KEY || h === SCORE_KEY) idbKeys.push(h); else drop.push(h);
+    });
+    drop.forEach(function (h) { try { rawRemove.call(LS, STASH + h); } catch (e) {} });
+    return delDeviceIdb(idbKeys).then(function () { return drop.length + idbKeys.length; });
+  }
   function uploadDevice() {
+    var skipped = [];
     return deviceData().then(function (data) {
-      var rows = splitStorage(data).rows;
-      if (!rows.length) return { pushed: 0 };
+      var all = splitStorage(data).rows;
+      if (!all.length) return { pushed: 0 };
       return loadShadow().then(function () {
-        rows = rows.filter(function (r) { var sc = r.k.split(SEP)[0] === SCORE_KEY; return sc ? shadow[r.k] !== hash(r.v) : shadow[r.k] === undefined; });   // 계정에 이미 있는 행은 덮어쓰지 않는다. 한도에 걸려 멈춘 뒤 이어 올릴 땐 못 올린 행만 남아 있다
-        if (!rows.length) return { pushed: 0 };
+        var rows = all.filter(function (r) { var sc = r.k.split(SEP)[0] === SCORE_KEY; return sc ? shadow[r.k] !== hash(r.v) : shadow[r.k] === undefined; });   // 계정에 이미 있는 행은 덮어쓰지 않는다. 한도에 걸려 멈춘 뒤 이어 올릴 땐 못 올린 행만 남아 있다
         var i = 0, pushed = 0;
         function next() {
           if (i >= rows.length) return { pushed: pushed };
-          var chunk = [], bytes = 0;
+          var chunk = [], bytes = 0, start = i;
           while (i < rows.length && chunk.length < CHUNK_ITEMS) {
             var r = rows[i];
-            if (r.v && r.v.length > MAX_VALUE) { i++; continue; }
+            if (r.v && r.v.length > MAX_VALUE) { skipped.push(r.k); i++; continue; }
             var n = r.k.length + (r.v ? r.v.length : 0) + 40;
             if (chunk.length && bytes + n > CHUNK_BYTES) break;
             chunk.push(r); bytes += n; i++;
           }
           if (!chunk.length) return next();
           return api('POST', '/api/sync', { mig: migFlags(), items: chunk }).then(function (j) {
+            if ((j.__status === 400 && (j.error === 'bad-key' || j.error === 'bad-value')) && j.k) {   // 한 행 때문에 나머지를 멈추지 않는다
+              skipped.push(j.k); console.warn('[sync] 서버가 받지 않아 건너뜀', j.error, String(j.k).slice(0, 80));
+              rows = rows.filter(function (r) { return r.k !== j.k; }); i = start; return next();
+            }
             if (j.__status !== 200) return { error: j.__status, daily: j.__status === 429 && j.error === 'daily', quota: j.__status === 413 && j.error === 'quota', pushed: pushed };
             var groups = {};
             chunk.forEach(function (r) { var head = r.k.indexOf(SEP) < 0 ? r.k : r.k.split(SEP)[0]; (groups[head] = groups[head] || []).push({ k: r.k, v: r.v }); });
@@ -21122,14 +21152,20 @@ function merged(localV, serverV, v) {
             pushed += chunk.length; return next();
           });
         }
-        return next();
-      }).then(function (r) { saveShadow(); return r; });
+        return Promise.resolve(rows.length ? next() : { pushed: 0 }).then(function (r) {
+          saveShadow(); r.skipped = skipped;
+          if (r.error || r.daily || r.quota) return r;
+          return wipeSynced(all).then(function (n) { r.cleared = n; return r; });
+        });
+      });
     });
   }
   function reportUpload(r) {
     if (r && r.daily) notify(F('오늘 올릴 수 있는 양을 넘었어요. {0}개는 올렸고, 나머지는 내일 다시 올려 주세요.', r.pushed || 0));
     else if (r && r.quota) notify('서버 저장 공간이 가득 찼어요.');
-    else if (!r || r.error) notify('올리지 못했어요. 잠시 뒤 다시 해 주세요.'); else notify('올렸어요.');
+    else if (!r || r.error) notify('올리지 못했어요. 잠시 뒤 다시 해 주세요.');
+    else if (r.skipped && r.skipped.length) notify(F('{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.', r.skipped.length));
+    else notify(r.cleared ? '올렸어요. 올라간 자료는 이 기기에서 지웠어요.' : '올렸어요.');
     try { var v = document.getElementById('view-account'); if (v && v.classList.contains('active') && dlg) render(true); } catch (e) {}
   }
   var asking = false;
@@ -21138,7 +21174,7 @@ function merged(localV, serverV, v) {
     asking = true;
     return deviceRows().then(function (rows) {
       if (!rows.length) { rawRemove.call(LS, 'sjAskUpload'); asking = false; return; }
-      return askBox({ title: '계정에 올릴까요?', body: [F('이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.', rows.length), T('계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올리지 않으면 이 기기 자료는 그대로 따로 두고, 로그아웃하면 다시 볼 수 있어요.')], ok: '올리기', no: '올리지 않기' }).then(function (yes) {
+      return askBox({ title: '계정에 올릴까요?', body: [F('이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.', rows.length), (typeof meCache !== 'undefined' && meCache && meCache.me && meCache.me.nickname) ? F('올리는 계정: {0}', meCache.me.nickname) : null, T('계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올라간 자료는 이 기기에서 지우고, 올리지 않은 자료만 남아요.')], ok: '올리기', no: '올리지 않기' }).then(function (yes) {
         rawRemove.call(LS, 'sjAskUpload'); asking = false;
         if (!yes) return;
         return uploadDevice().then(reportUpload);
@@ -21494,7 +21530,7 @@ function merged(localV, serverV, v) {
         var dsec = sec('이 기기 자료'); dsec.hidden = true;
         deviceRows().then(function (rows) {
           if (!rows.length) return; dsec.hidden = false;
-          dsec.appendChild(el('p', 'sj-ac-note', F('로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 로그아웃하면 그대로 돌아오고, 올리면 계정에도 들어가요.', rows.length)));
+          dsec.appendChild(el('p', 'sj-ac-note', F('로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.', rows.length)));
           var ub = el('button', 'sj-ac-act', '계정에 올리기'); ub.type = 'button';
           ub.onclick = function () { ub.disabled = true; uploadDevice().then(function (r) { ub.disabled = false; reportUpload(r); }); };
           dsec.appendChild(ub);
@@ -23333,7 +23369,7 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
   function draw() {
     var v = document.getElementById('view-vocab'); if (!v) return;
     var ov = vocabOverview(), box = document.getElementById('vFull');
-    v.classList.toggle('v12', !!ov.total);
+    v.classList.toggle('v12', !!ov.total); v.setAttribute('data-v12', ov.total ? '1' : '0');   // 새 디자인 여부가 정해졌다는 표시(그 전에는 옛 목록을 가린다)
     if (!ov.total) { if (box) box.remove(); return; }
     if (!box) { box = document.createElement('div'); box.id = 'vFull'; }
     var run = v.querySelector(':scope > .v3-run'); if (run && run.nextSibling !== box) v.insertBefore(box, run.nextSibling);
@@ -23412,6 +23448,8 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 }
 </style>
 <style id="sj-v12ring-css">
+/* 단어장 첫 화면: 새 디자인(v12)을 그릴지 정해지기 전에는 옛 책 목록·요약이 잠깐 보이지 않게(운영자 2026-12-23: 처음 들어갈 때 옛 화면이 번쩍) */
+#view-vocab:not([data-v12]) :is(#vocabHomeTop,#vocabWorkList){visibility:hidden}
 /* 단어장 오른쪽 열(2026-12-23 review-ring): 이어 읽기는 납작하게, 오늘 복습은 위로 올리고 원은 작게, 진행 호는 12시 시작·시계 방향·둥근 끝+끝 점 */
 :is(#vEmpty,#vFull) .v9-go{margin:0;padding:10px 16px;font-size:17px}
 #vFull .v12-side{gap:14px}
