@@ -19646,7 +19646,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     };
     list.innerHTML = out.slice(0, P.lim).map(function (x, k) {
       return '<div class="vp-row' + (x.m ? ' done' : '') + '" data-k="' + k + '" data-wk="' + escHtml(String(P.wk)) + '" data-b="' + escHtml(String(x.b)) + '" data-ref="' + escHtml(String((x.it && x.it.ref) || '')) + '" data-g="' + escHtml(String((x.it && x.it.g) || '')) + '" data-wi="' + (x.it && x.it.wIdx != null ? x.it.wIdx : '') + '"><button type="button" class="vp-ck' + (x.m ? ' on' : '') + '" aria-pressed="' + (x.m ? 'true' : 'false') + '" aria-label="' + escHtml(T('외움')) + '">✓</button>' + cell(x, 'g') + cell(x, 'm')
-        + (function () { var sc = typeof window.SJ_vocabScore === 'function' ? Math.max(0, Math.min(100, Math.round(+SJ_vocabScore({ wk: P.wk, b: x.b, it: x.it }) || 0))) : (x.m ? 100 : 0);   // 점수제가 들어오면 SJ_vocabScore(0~100), 지금은 외움 = 100
+        + (function () { var sc = (function () { var v = typeof window.SJ_vocabScore === 'function' ? SJ_vocabScore({ wk: P.wk, b: x.b, it: x.it }) : null; return v == null ? (x.m ? 100 : 0) : Math.max(0, Math.min(100, Math.round(+v || 0))); })();   // 점수제가 들어오면 SJ_vocabScore(0~100), 지금은 외움 = 100
           return '<div class="vp-sc" role="img" aria-label="' + escHtml(T('점수') + ' ' + sc) + '"><span><i style="width:' + sc + '%"></i></span><b>' + sc + '</b></div>'; })()
         + '<div class="vp-acts"><button type="button" class="vp-yes" aria-pressed="' + (x.m ? 'true' : 'false') + '">' + T('알아요') + '</button><button type="button" class="vp-no" aria-pressed="' + (x.m ? 'false' : 'true') + '">' + T('아직') + '</button></div></div>';
     }).join('') + (out.length > P.lim ? '<button type="button" class="vp-tog vp-more">' + F('{0}개 더 보기', Math.min(200, out.length - P.lim)) + '</button>' : '');
@@ -19672,6 +19672,15 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     inp.classList.toggle('ok', ok); inp.classList.toggle('no', !ok);
     ans.hidden = ok; ans.textContent = ok ? '' : (inp.dataset.s === 'g' ? it.g + (it.lemma ? ' · ' + it.lemma : '') : glossFullText(it));
     logStudy(ok);
+    // 연습 입력도 점수에 넣는다(2026-12-23 운영자): 같은 답을 다시 판정하면 두 번 세지 않고, 부분 점수는 최대 0.5. 점수 원은 막대 너비를 읽으므로 너비만 바꾼다
+    if (inp.dataset.sv !== v && window.SJ_score && typeof SJ_score.record === 'function') {
+      inp.dataset.sv = v;
+      var mode = inp.dataset.s === 'g' ? 'g' : 'm', gr = ok ? 1 : 0;
+      if (!ok && typeof window.SJ_gradeVocab === 'function') { try { var rr = SJ_gradeVocab(v, it, mode, typeof window.SJ_workLang === 'function' ? SJ_workLang(P.wk) : undefined); if (rr && rr.s) gr = Math.min(0.5, +rr.s || 0); } catch (er) {} }
+      try { SJ_score.record(P.wk, x.b, it, gr, mode === 'm' ? 'g2k' : 'k2g', 'practice'); } catch (er) {}
+      var sc1 = typeof window.SJ_vocabScore === 'function' ? Math.max(0, Math.min(100, Math.round(+SJ_vocabScore({ wk: P.wk, b: x.b, it: it }) || 0))) : null, bar1 = row.querySelector('.vp-sc');
+      if (sc1 != null && bar1) { bar1.querySelector('i').style.width = sc1 + '%'; bar1.querySelector('b').textContent = sc1; }
+    }
   }
 
   function init() {
@@ -24886,6 +24895,11 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 <script id="sj-ring-js">
 (function () {
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  /* 연습 목록의 점수 원이 읽는 값(0~100). 지금까지는 이 함수가 없어 외움이면 100, 아니면 0 만 보였다(2026-12-23): 암기 점수(sj-srs-js)의 실제 점수를 읽는다.
+     점수 자료가 아직 안 올라왔으면 null(=기존처럼 외움 여부로 그림) */
+  if (typeof window.SJ_vocabScore !== 'function') window.SJ_vocabScore = function (o) {
+    try { if (!o || !window.SJ_score || !SJ_score.ready()) return null; var st = SJ_score.stats(o.wk, o.b, o.it); return st && st.score != null ? st.score : null; } catch (e) { return null; }
+  };
   /* 점수 둥근 그래프: 막대의 너비(점수)를 읽어 --p 로 옮긴다 */
   function ring(sc) {
     var i = sc.querySelector('i'); if (!i) return;
