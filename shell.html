@@ -22351,6 +22351,15 @@ body #qsOverlay .qs-list{max-height:60vh}
 })();
 </script>
 <style id="sj-pro-css">
+/* 휴대폰 연습 목록 행(2026-12-23): 옛 규칙(.vp-m 1/-1, .vp-sc 1열)이 3열 구성과 어긋나 점수 원이 왼쪽 아래로 밀렸다 → 번호 | 원어·뜻 | 점수 원 으로 확정 */
+@media (max-width:720px){
+body :is(#view-vocab-work,#view-vocab-practice) .vp-row::before{grid-column:1!important;grid-row:1/span 2!important;align-self:center}
+body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-g{grid-column:2!important;grid-row:1!important}
+body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-m,body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-hc,body :is(#view-vocab-work,#view-vocab-practice) .vp-row>div:nth-of-type(2){grid-column:2!important;grid-row:2!important}
+body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!important;grid-row:1/span 2!important;justify-self:end;align-self:center}
+}
+/* 360 이하: 머리줄이 좁아 로고와 "서재로 가기"가 붙는다 → 로고가 이미 서재로 가므로 그 단추는 감춘다 */
+@media (max-width:379px){button.site-nav-link[onclick*="view-hub"]{display:none}}
 /* 눌러서 보기(2026-12-23): 덮개가 hidden 이 돼도 display:block 이 이겨서 남아 있고 글자가 그 밑에 붙었다 → hidden 이면 반드시 사라지게 */
 #vpList .vp-cover[hidden],:is(#view-vocab-work,#view-vocab-practice) .vp-row .vp-cover[hidden]{display:none!important}
 /* Pro 알리기(운영자 2026-12-23): 팝업·가로막는 배너 없이, 머리줄의 작은 'Pro' 알약과 서재 맨 아래 한 줄 띠. 금색·리본 없음, 먹색 한 가지 */
@@ -23308,7 +23317,9 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 @media not all{#vFull .v12-ring .a,#vFull .v12-ring .b{animation-duration:.9s!important}}
 @media (max-width:480px){#vFull .v9-list{grid-template-columns:1fr}#vFull .v12-ring{width:124px;height:124px}}
 /* 태블릿(2026-12-23): 오른쪽 칸이 좁아 복습 카드가 삐져나오고 범례가 한 글자씩 쪼개졌다 → 1060px 이하에서는 위아래로 쌓고, 도넛 줄은 줄바꿈 허용 */
-@media (max-width:1060px){:is(#vEmpty,#vFull){grid-template-columns:minmax(0,1fr);gap:26px;padding:6px 28px 28px}#vFull .v9-list{grid-template-columns:repeat(2,minmax(0,1fr))}#vFull .v12-side{max-width:560px}}
+@media (max-width:1060px){:is(#vEmpty,#vFull){grid-template-columns:minmax(0,1fr);gap:26px;padding:6px 28px 28px}#vFull .v12-side{max-width:560px}}
+@media (min-width:561px) and (max-width:1060px){#vFull .v9-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){:is(#vEmpty,#vFull){padding:6px 20px 24px}#vFull .v9-list{grid-template-columns:minmax(0,1fr)}}
 #vFull .v12-ringrow{flex-wrap:wrap}
 #vFull .v12-leg{min-width:132px}
 #vFull .v12-leg li{white-space:nowrap}
