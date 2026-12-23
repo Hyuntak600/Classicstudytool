@@ -23445,9 +23445,12 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 /* 로그인 안 한 내 계정(운영자 2026-12-23): 왼쪽 안내, 오른쪽 로그인 단추만. 좁은 화면은 안내 위 · 로그인 아래 */
 #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec{grid-column:auto!important;padding:24px 26px!important}
 #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list{display:block;margin:0;border-top:0}
-#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li{padding:12px 0!important;border-top:1px solid var(--border-soft);box-shadow:none!important}
-#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li:first-child{padding-top:0!important;border-top:0}
-#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li:last-child{padding-bottom:0!important}
+/* 안내 네 줄은 선으로 칸을 나누지 않고 점 목록으로(운영자 2026-12-23: 칸은 나뉘었는데 글은 이어져 보여 어색) */
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li{position:relative;margin:0 0 12px;padding:0 0 0 18px!important;border:0;box-shadow:none!important}
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li:last-child{margin-bottom:0}
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li{text-wrap:pretty}
+html[lang="ko"] #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li{word-break:keep-all}
+#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-list li::before{content:"";position:absolute;left:2px;top:.68em;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.55}
 #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login .sj-acct-btn.primary{margin:0 0 10px}
 @media(min-width:800px){
   #sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid.sj-ac-login{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
