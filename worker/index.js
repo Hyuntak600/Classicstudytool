@@ -311,7 +311,9 @@ export async function push(request, env) {
   const now = Date.now(), today = Math.floor(now / DAY);
   // 하루 쓰기 한도: 같은 것을 넣었다 뺐다 되풀이해도 하루에 이만큼까지만 쓴다. 기기는 429 를 받으면 30초 → … → 10분 간격으로 다시 시도한다
   const usedToday = u.wrDay === today ? u.wrRows : 0;
-  if (usedToday + list.length > limit(env, 'daily')) return json({ error: 'daily', max: limit(env, 'daily') }, 429, { 'retry-after': String(Math.ceil(((today + 1) * DAY - now) / 1000)) });
+  // 개발자 계정 한정 일괄 올리기(운영자 결정 2026-12-23): DEV_BULK_UNTIL(밀리초 시각)이 지금보다 뒤인 동안만 하루 쓰기·저장 한도를 건너뛴다. 값을 지우면 끝
+  const bulk = u.dev && Number(env.DEV_BULK_UNTIL) > now;
+  if (!bulk && usedToday + list.length > limit(env, 'daily')) return json({ error: 'daily', max: limit(env, 'daily') }, 429, { 'retry-after': String(Math.ceil(((today + 1) * DAY - now) / 1000)) });
   // 저장 한도: 이번에 새로 생기는 행 수와 늘어나는 바이트를 미리 잰다(이미 있는 키는 크기 차이만). 지우기·줄이기는 늘 받는다
   let d = await growth(env, u.id, list), rows = u.kvRows, bytes = u.kvBytes;
   const over = () => (d.rows > 0 && rows + d.rows > limit(env, 'rows')) || (d.bytes > 0 && bytes + d.bytes > limit(env, 'bytes'));
@@ -320,7 +322,7 @@ export async function push(request, env) {
     const c = await tidy(env, u.id, now); rows = c.rows; bytes = c.bytes;
     if (c.purged) d = await growth(env, u.id, list);
   }
-  if (over()) return json({ error: 'quota', rows, bytes, maxRows: limit(env, 'rows'), maxBytes: limit(env, 'bytes') }, 413);
+  if (!bulk && over()) return json({ error: 'quota', rows, bytes, maxRows: limit(env, 'rows'), maxBytes: limit(env, 'bytes') }, 413);
   const mig = JSON.stringify([...new Set([...u.mig, ...clientMig])].sort());
   const stmts = [env.DB.prepare('UPDATE users SET rev = rev + 1, mig = ?, kv_rows = MAX(0, kv_rows + ?), kv_bytes = MAX(0, kv_bytes + ?), wr_day = ?, wr_rows = ? WHERE id = ?')
     .bind(mig, d.rows, d.bytes, today, usedToday + list.length, u.id)];
