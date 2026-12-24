@@ -17744,8 +17744,8 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 @media (max-width:560px){
   #view-hub .book-row,#view-hub .sub-list{grid-template-columns:repeat(auto-fill,minmax(min(calc(138px * var(--bs,1)),100%),1fr))}
 }
-@media (max-width:799px){#sjSizeBox label+label{display:none}}
-#sjSizeBox.no-hub label:first-of-type{display:none}
+@media (max-width:799px){#sjSizeBox .sj-only-wide{display:none}}
+#sjSizeBox.no-hub .sj-only-hub{display:none}
 #sjSizeBox{position:fixed;z-index:1100;top:64px;right:12px;width:min(300px,calc(100vw - 24px));box-sizing:border-box;padding:14px;background:var(--card-bg);color:var(--text-main);border:1px solid var(--border);border-radius:12px;box-shadow:0 18px 50px -14px rgba(0,0,0,.45);font:13px var(--sans)}
 #sjSizeBox[hidden]{display:none}
 #sjSizeBox label{display:block;margin-bottom:12px;font-weight:600}
@@ -17756,8 +17756,16 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 (function () {
   var KEY = 'sjViewSize', v = { box: 100, width: 100, ver: 2 };
   try { var old = JSON.parse(localStorage.getItem(KEY) || '{}'); if (old.ver !== 2) delete old.width; Object.assign(v, old); } catch (e) {}   // 예전 '폭'은 화면 비율이었어서 버린다
+  if (!v.text) {   // 예전에 권마다 따로 저장한 글자 크기(sjRfs:화면)는 가장 큰 값 하나로 합쳐 옮긴다
+    try {
+      var olds = Object.keys(localStorage).filter(function (k) { return k.indexOf('sjRfs:') === 0; });
+      v.text = olds.reduce(function (m, k) { return Math.max(m, +localStorage.getItem(k) || 0); }, 0) || 100;
+      if (olds.length) { localStorage.setItem(KEY, JSON.stringify(v)); olds.forEach(function (k) { localStorage.removeItem(k); }); }
+    } catch (e) { v.text = 100; }
+  }
   function apply() {
     var r = document.documentElement.style;
+    r.setProperty('--rfs', Math.min(160, Math.max(70, v.text || 100)) / 100);
     r.setProperty('--bs', Math.min(150, Math.max(60, v.box || 100)) / 100);
     if (v.width === 100) r.removeProperty('--pwk'); else r.setProperty('--pwk', Math.min(160, Math.max(70, v.width)) / 100);
   }
@@ -17768,16 +17776,18 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   var open = document.createElement('button'); open.type = 'button'; open.className = menu.className; open.id = 'sjSizeBtn'; open.textContent = '화면 크기';
   menu.parentNode.insertBefore(open, menu);
   var box = document.createElement('div'); box.id = 'sjSizeBox'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', '화면 크기');
-  box.innerHTML = '<label>상자 크기 <span id="sjBoxOut"></span><input type="range" id="sjBoxRange" min="60" max="150" step="5"></label>'
-    + '<label>화면 폭 <span id="sjWidthOut"></span><input type="range" id="sjWidthRange" min="70" max="160" step="5"></label>'
+  box.innerHTML = '<label>글자 크기 <span id="sjTextOut"></span><input type="range" id="sjTextRange" min="70" max="160" step="5"></label>'
+    + '<label class="sj-only-hub">상자 크기 <span id="sjBoxOut"></span><input type="range" id="sjBoxRange" min="60" max="150" step="5"></label>'
+    + '<label class="sj-only-wide">화면 폭 <span id="sjWidthOut"></span><input type="range" id="sjWidthRange" min="70" max="160" step="5"></label>'
     + '<button type="button" id="sjSizeReset">처음 크기로</button>';
   document.body.appendChild(box);
-  var br = box.querySelector('#sjBoxRange'), wr = box.querySelector('#sjWidthRange');
-  function sync() { br.value = v.box; wr.value = v.width; box.querySelector('#sjBoxOut').textContent = v.box + '%'; box.querySelector('#sjWidthOut').textContent = v.width + '%'; }
+  var tr = box.querySelector('#sjTextRange'), br = box.querySelector('#sjBoxRange'), wr = box.querySelector('#sjWidthRange');
+  function sync() { tr.value = v.text; box.querySelector('#sjTextOut').textContent = v.text + '%'; br.value = v.box; wr.value = v.width; box.querySelector('#sjBoxOut').textContent = v.box + '%'; box.querySelector('#sjWidthOut').textContent = v.width + '%'; }
   function save() { apply(); sync(); try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} window.dispatchEvent(new Event('resize')); }
+  tr.addEventListener('input', function () { v.text = +tr.value; save(); });
   br.addEventListener('input', function () { v.box = +br.value; save(); });
   wr.addEventListener('input', function () { v.width = +wr.value; save(); });
-  box.querySelector('#sjSizeReset').addEventListener('click', function () { v = { box: 100, width: 100, ver: 2 }; save(); });
+  box.querySelector('#sjSizeReset').addEventListener('click', function () { v = { box: 100, width: 100, text: 100, ver: 2 }; save(); });
   function hubOnly() { var h = document.getElementById('view-hub'); box.classList.toggle('no-hub', !(h && h.classList.contains('active'))); }   // 상자 크기는 서재 책장에만 걸리므로 다른 화면에서는 보이지 않게(운영자 2026-12-22 "아무것도 안 된다")
   open.addEventListener('click', function (e) { e.stopPropagation(); hubOnly(); box.hidden = !box.hidden; sync(); });
   document.addEventListener('pointerdown', function (e) { if (!box.hidden && !box.contains(e.target) && e.target !== open) box.hidden = true; }, true);
@@ -25353,11 +25363,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 })();
 </script>
 <style id="sj-fsz-css">
-/* 글꼴 창: 글자 크기 조절 + 목록 스크롤바는 쉬면 서서히 사라진다(운영자 2026-12-22) */
-.font-pop-panel .sj-fsz{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px 16px;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--border-soft)}
-.font-pop-panel .sj-fsz label{font:600 12px var(--sans);color:var(--text-sub)}
-.font-pop-panel .sj-fsz input[type=range]{width:100%;min-width:0;margin:0;height:48px}
-.font-pop-panel .sj-fsz output{min-width:44px;text-align:right;font:12px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-sub)}
+/* 글꼴 창 목록 스크롤바는 쉬면 서서히 사라진다(운영자 2026-12-22). 글자 크기(--rfs)는 ⋯ 메뉴 > 화면 크기에서 조절한다(운영자 2026-12-24) */
 .study-view :is(.greek-line,.trans-box,.my-trans-box){zoom:var(--rfs,1)}   /* 원문뿐 아니라 번역·내 번역 글씨도 같이 */
 .font-pop-panel .fp-list,.font-pop-panel{scrollbar-width:thin;scrollbar-color:transparent transparent;transition:scrollbar-color .6s ease}
 .font-pop-panel .fp-list.sj-sb,.font-pop-panel.sj-sb{scrollbar-color:color-mix(in srgb,var(--text-faint) 70%,transparent) transparent}
@@ -25367,26 +25373,6 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 </style>
 <script id="sj-fsz-js">
 (function () {
-  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
-  function viewOf(panel) { return panel.closest('.study-view'); }
-  function add(panel) {
-    if (panel.__fsz) return; var v = viewOf(panel); if (!v || !v.id) return; panel.__fsz = 1;
-    var key = 'sjRfs:' + v.id, cur = 100;
-    try { cur = Math.min(160, Math.max(70, +localStorage.getItem(key) || 100)); } catch (e) {}
-    var row = document.createElement('div'); row.className = 'sj-fsz';
-    var id = 'sjFsz-' + v.id;
-    row.innerHTML = '<label for="' + id + '"></label><input type="range" id="' + id + '" min="70" max="160" step="5"><output></output>';
-    row.querySelector('label').textContent = T('글자 크기');
-    var r = row.querySelector('input'), o = row.querySelector('output');
-    function apply() { v.style.setProperty('--rfs', String(cur / 100)); r.value = cur; o.textContent = cur + '%'; }
-    r.addEventListener('input', function () { cur = +r.value; apply(); try { localStorage.setItem(key, String(cur)); } catch (e) {} });
-    row.addEventListener('dblclick', function () { cur = 100; apply(); try { localStorage.removeItem(key); } catch (e) {} });
-    apply(); panel.appendChild(row);
-  }
-  function sweep() { document.querySelectorAll('.study-view .font-pop-panel').forEach(add); }
-  sweep(); new MutationObserver(sweep).observe(document.body, { childList: true, subtree: true });
-  // 저장된 크기는 창을 열기 전에도 적용
-  document.querySelectorAll('.study-view').forEach(function (v) { try { var c = +localStorage.getItem('sjRfs:' + v.id); if (c) v.style.setProperty('--rfs', String(Math.min(160, Math.max(70, c)) / 100)); } catch (e) {} });
   // 스크롤바: 움직일 때만 보이고 1초 뒤 사라진다
   var tm = new WeakMap();
   document.addEventListener('scroll', function (e) {
