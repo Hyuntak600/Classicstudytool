@@ -18032,7 +18032,10 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 @keyframes uvTrunk{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @keyframes uvBranch{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes uvInk{from{clip-path:inset(-8px 100% -8px 0)}to{clip-path:inset(-8px 0 -8px 0)}}
-@keyframes uvCover{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+/* 표지는 투명도·위치만 바꾼다(2026-12-24): clip-path 는 표지 수십 장을 프레임마다 다시 그려, 책이 많은 칸(히브리어)을 열 때 멈칫했다 */
+@keyframes uvCover{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+/* 열 때는 앞 10권만 움직인다. 나머지는 거의 화면 밖이라, 움직이게 두면 그리는 일만 늘어난다 */
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.book-row>.shelf:nth-child(n+11)>.shelf-head{animation:none}
 /* 2026-12-18 운영자: 묶음을 열 때 안에 열려 있던 갈래·표지·장 목록이 제 이름보다 먼저 튀어나오지 않게. 스크립트(sj-patch-ux-js)가 열리는 칸 안의
    열린 갈래 몸통에 .uv-late 와 --uv-d(그 갈래 이름이 다 찍힌 뒤의 시각)를 붙이고, 그 안의 그리기는 모두 --uv-d 만큼 늦게 시작한다 */
 #view-hub .bookshelf .lang-body.uv-late>.lang-body-inner{animation:uvLate .25s ease backwards;animation-delay:var(--uv-d,0s)}
@@ -18063,7 +18066,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 @keyframes uvBranchOut{from{transform:scaleX(1)}to{transform:scaleX(0)}}
 @keyframes uvTrunkOut{from{transform:scaleY(1)}to{transform:scaleY(0)}}
 @keyframes uvElbowOut{0%{clip-path:inset(0 0 0 0)}65%{clip-path:inset(0 0 0 calc(100% - 2px))}100%{clip-path:inset(0 0 100% calc(100% - 2px))}}
-@keyframes uvCoverOut{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 100% 0)}}
+@keyframes uvCoverOut{from{opacity:1;transform:none}to{opacity:0;transform:translateY(-8px)}}
 
 /* ③ 책 = 세로로 긴 황금비 표지 1 : 1.618. 테는 금박 대신 민박(색 없이 눌러 찍은 선) */
 #view-hub .shelf .shelf-head::before{opacity:.12!important}
