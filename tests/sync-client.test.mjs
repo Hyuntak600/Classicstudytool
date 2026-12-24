@@ -311,3 +311,27 @@ test('이 기기 자료 올리기: 올리는 중에 또 눌러도 새로 시작�
   assert.equal(posts, 1, '한 번만 보냄(둘이 겹쳐 보내지 않음): ' + posts);
   assert.notEqual(A.SJ_sync.startUpload(), p1, '끝난 뒤에는 새 작업');
 });
+
+test('이 기기 자료 올리기: 서버 한도(64KB)를 넘는 시험 기록 한 건은 중복 필드를 덜어 올리고, 올라간 뒤 기기에서 지운다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jar = {}, A = makeDevice(env, jar);
+  await signIn(A);
+  const results = [];
+  for (let i = 1; i <= 450; i++) results.push({ ref: 'Iliad 6.' + i, wIdx: i % 7, g: 'ἀγαθός' + i, gloss_kr: '좋은, 훌륭한 ' + i, gloss_en: 'good, noble, brave ' + 'x'.repeat(60), parse: '형용사 단수 남성 주격 ' + 'y'.repeat(40), principalParts: 'p1 – p2 – p3 – p4 – p5 – p6 ' + 'z'.repeat(60), direction: 'g2k', correct: i % 3 !== 0, userAnswer: '답' + i });
+  const session = { id: 1794470158208, date: 1794470158208, total: 450, correct: 300, direction: 'g2k', results };
+  const full = JSON.stringify({ iliad: { 6: [session] } });
+  assert.ok(JSON.stringify({ i: 0, d: session }).length > 65536, '시험 기록이 한도를 넘는 크기여야 시험이 의미 있다');
+  A.localStorage.setItem('sjSpaceDev::vocabQuizSessions', full);
+  const r = await A.SJ_sync.uploadDevice();
+  assert.ok(!r.error, JSON.stringify(r));
+  assert.equal((r.skipped || []).length, 0, '건너뜀 없이 올라간다: ' + JSON.stringify(r.skipped));
+  assert.equal(A.localStorage.getItem('sjSpaceDev::vocabQuizSessions'), null, '올라간 시험 기록은 기기에서 지운다');
+  const B = makeDevice(env, { cookie: jar.cookie });
+  B.localStorage.setItem('sjMig_m14ref1', '1'); B.localStorage.setItem('sjSyncOn', '1'); B.localStorage.setItem('sjSyncState', JSON.stringify({ cursor: 0 }));
+  await B.SJ_sync.now();
+  const got = JSON.parse(B.localStorage.getItem('vocabQuizSessions')).iliad['6'][0];
+  assert.equal(got.results.length, 450, '문제 450개가 그대로');
+  assert.equal(got.results[0].g, 'ἀγαθός1', '원문 단어 유지');
+  assert.equal(got.results[2].correct, false, '정답 여부 유지');
+  assert.equal(got.results[0].userAnswer, '답1', '내 답 유지');
+});

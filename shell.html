@@ -21133,10 +21133,23 @@ function merged(localV, serverV, v) {
     drop.forEach(function (h) { try { rawRemove.call(LS, STASH + h); } catch (e) {} });
     return delDeviceIdb(idbKeys).then(function () { return drop.length + idbKeys.length; });
   }
+  // 시험 기록 한 건이 서버의 행 한도(64KB)를 넘으면(문제 수백 개에 단어 정보가 통째로 들어 있음) 중복 필드를 덜어 낸다(2026-12-24).
+  // 단어 정보(뜻·파싱·주요형)는 단어장에 있고 시험 기록은 단어장에서 되살려 쓰므로, 1단계: 영어 뜻·파싱·주요형을 뺌 → 그래도 크면 2단계: 원어·뜻도 뺌(문제·정답·내 답은 남음)
+  function slimRow(r) {
+    if (!r || !r.v || r.v.length <= MAX_VALUE - 1024 || r.k.split(SEP)[0] !== 'vocabQuizSessions') return r;
+    try {
+      var o = JSON.parse(r.v), d = o && o.d; if (!d || !Array.isArray(d.results)) return r;
+      var orig = d.results;
+      function pick(keep) { d.results = orig.map(function (x) { var y = {}; keep.forEach(function (k) { if (x && x[k] !== undefined) y[k] = x[k]; }); return y; }); return JSON.stringify(o); }
+      var v = pick(['ref', 'wIdx', 'g', 'gloss_kr', 'direction', 'correct', 'userAnswer']);
+      if (v.length > MAX_VALUE - 1024) v = pick(['ref', 'wIdx', 'direction', 'correct', 'userAnswer']);
+      return { k: r.k, v: v };
+    } catch (e) { return r; }
+  }
   function uploadDevice(onProgress) {
     var skipped = [], retries429 = 0;
     return deviceData().then(function (data) {
-      var all = splitStorage(data).rows;
+      var all = splitStorage(data).rows.map(slimRow);   // 줄인 값으로 올리고, 지우기 비교도 같은 값으로 한다
       if (!all.length) return { pushed: 0 };
       return loadShadow().then(function () {
         var rows = all.filter(function (r) { var sc = r.k.split(SEP)[0] === SCORE_KEY; return sc ? shadow[r.k] !== hash(r.v) : shadow[r.k] === undefined; });   // 계정에 이미 있는 행은 덮어쓰지 않는다. 한도에 걸려 멈춘 뒤 이어 올릴 땐 못 올린 행만 남아 있다
