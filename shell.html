@@ -21143,11 +21143,13 @@ function merged(localV, serverV, v) {
       function pick(keep) { d.results = orig.map(function (x) { var y = {}; keep.forEach(function (k) { if (x && x[k] !== undefined) y[k] = x[k]; }); return y; }); return JSON.stringify(o); }
       var v = pick(['ref', 'wIdx', 'g', 'gloss_kr', 'direction', 'correct', 'userAnswer']);
       if (v.length > MAX_VALUE - 1024) v = pick(['ref', 'wIdx', 'direction', 'correct', 'userAnswer']);
+      if (v.length > MAX_VALUE - 1024) v = pick(['ref', 'wIdx', 'direction', 'correct']);   // 3단계: 내 답도 뺌(맞았는지만 남음)
       return { k: r.k, v: v };
     } catch (e) { return r; }
   }
   function uploadDevice(onProgress) {
-    var skipped = [], retries429 = 0;
+    var skipped = [], retries429 = 0, info = [];
+    function skip(r, why) { skipped.push(r.k); info.push({ k: String(r.k).split(SEP).slice(0, 2).join('/'), n: r.v ? r.v.length : 0, why: why }); console.warn('[sync] 올리지 못한 행', why, String(r.k).split(SEP).join(' | ').slice(0, 100), (r.v ? r.v.length : 0) + '자'); }
     return deviceData().then(function (data) {
       var all = splitStorage(data).rows.map(slimRow);   // 줄인 값으로 올리고, 지우기 비교도 같은 값으로 한다
       if (!all.length) return { pushed: 0 };
@@ -21159,7 +21161,7 @@ function merged(localV, serverV, v) {
           var chunk = [], bytes = 0, start = i;
           while (i < rows.length && chunk.length < CHUNK_ITEMS) {
             var r = rows[i];
-            if (r.v && r.v.length > MAX_VALUE) { skipped.push(r.k); i++; continue; }
+            if (r.v && r.v.length > MAX_VALUE) { skip(r, 'size'); i++; continue; }
             var n = ulen(r.k) + ulen(r.v) + 60;
             if (chunk.length && bytes + n > limitB) break;
             chunk.push(r); bytes += n; i++;
@@ -21168,12 +21170,12 @@ function merged(localV, serverV, v) {
           return pace().then(function () { return api('POST', '/api/sync', { mig: migFlags(), items: chunk }); }).catch(function () { return { __status: 0, error: 'net' }; }).then(function (j) {
             if (j.__status === 429 && j.error !== 'daily' && retries429 < 8) { retries429++; i = start; return sleep(11000).then(next); }   // 요청이 몰림: 10초 창이 지나길 기다렸다 같은 묶음을 다시
             if ((j.__status === 400 && (j.error === 'bad-key' || j.error === 'bad-value')) && j.k) {   // 한 행 때문에 나머지를 멈추지 않는다
-              skipped.push(j.k); console.warn('[sync] 서버가 받지 않아 건너뜀', j.error, String(j.k).slice(0, 80));
+              var bad = chunk.filter(function (r) { return r.k === j.k; })[0] || { k: j.k, v: '' }; skip(bad, j.error);
               rows = rows.filter(function (r) { return r.k !== j.k; }); i = start; return next();
             }
             if (j.__status === 413 && j.error === 'too-large') {
               if (chunk.length > 1) { limitB = Math.max(4096, limitB >> 1); i = start; return next(); }
-              skipped.push(chunk[0].k); rows = rows.filter(function (r) { return r.k !== chunk[0].k; }); i = start; return next();
+              skip(chunk[0], 'too-large'); rows = rows.filter(function (r) { return r.k !== chunk[0].k; }); i = start; return next();
             }
             if (j.__status !== 200) { console.warn('[sync] 기기 자료 올리기 멈춤', j.__status, j.error || ''); return { error: j.__status || 'net', code: j.error || '', daily: j.__status === 429 && j.error === 'daily', quota: j.__status === 413 && j.error === 'quota', pushed: pushed }; }
             var groups = {};
@@ -21184,7 +21186,7 @@ function merged(localV, serverV, v) {
           });
         }
         return Promise.resolve(rows.length ? next() : { pushed: 0 }).then(function (r) {
-          limitB = CHUNK_BYTES; saveShadow(); r.skipped = skipped;
+          limitB = CHUNK_BYTES; saveShadow(); r.skipped = skipped; r.skippedInfo = info;
           if (r.error || r.daily || r.quota) return r;
           return wipeSynced(all).then(function (n) { r.cleared = n; return r; });
         });
@@ -21219,7 +21221,7 @@ function merged(localV, serverV, v) {
     if (r && r.daily) notify(F('오늘 올릴 수 있는 양을 넘었어요. {0}개는 올렸고, 나머지는 내일 다시 올려 주세요.', r.pushed || 0));
     else if (r && r.quota) notify('서버 저장 공간이 가득 찼어요.');
     else if (!r || r.error) notify(uploadFailText(r));
-    else if (r.skipped && r.skipped.length) notify(F('{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.', r.skipped.length));
+    else if (r.skipped && r.skipped.length) notify(F('{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.', r.skipped.length) + ' ' + F('(건너뛴 것: {0})', (r.skippedInfo || []).slice(0, 2).map(function (x) { return x.k + ' ' + x.n + '자 ' + x.why; }).join(', ') || '?'));
     else notify(r.cleared ? '올렸어요. 올라간 자료는 이 기기에서 지웠어요.' : '올렸어요.');
     try { var v = document.getElementById('view-account'); if (v && v.classList.contains('active') && dlg) render(true); } catch (e) {}
   }
