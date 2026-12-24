@@ -21133,10 +21133,23 @@ function merged(localV, serverV, v) {
     drop.forEach(function (h) { try { rawRemove.call(LS, STASH + h); } catch (e) {} });
     return delDeviceIdb(idbKeys).then(function () { return drop.length + idbKeys.length; });
   }
+  // 시험 기록 한 건이 서버의 행 한도(64KB)를 넘으면(문제 수백 개에 단어 정보가 통째로 들어 있음) 중복 필드를 덜어 낸다(2026-12-24).
+  // 단어 정보(뜻·파싱·주요형)는 단어장에 있고 시험 기록은 단어장에서 되살려 쓰므로, 1단계: 영어 뜻·파싱·주요형을 뺌 → 그래도 크면 2단계: 원어·뜻도 뺌(문제·정답·내 답은 남음)
+  function slimRow(r) {
+    if (!r || !r.v || r.v.length <= MAX_VALUE - 1024 || r.k.split(SEP)[0] !== 'vocabQuizSessions') return r;
+    try {
+      var o = JSON.parse(r.v), d = o && o.d; if (!d || !Array.isArray(d.results)) return r;
+      var orig = d.results;
+      function pick(keep) { d.results = orig.map(function (x) { var y = {}; keep.forEach(function (k) { if (x && x[k] !== undefined) y[k] = x[k]; }); return y; }); return JSON.stringify(o); }
+      var v = pick(['ref', 'wIdx', 'g', 'gloss_kr', 'direction', 'correct', 'userAnswer']);
+      if (v.length > MAX_VALUE - 1024) v = pick(['ref', 'wIdx', 'direction', 'correct', 'userAnswer']);
+      return { k: r.k, v: v };
+    } catch (e) { return r; }
+  }
   function uploadDevice(onProgress) {
     var skipped = [], retries429 = 0;
     return deviceData().then(function (data) {
-      var all = splitStorage(data).rows;
+      var all = splitStorage(data).rows.map(slimRow);   // 줄인 값으로 올리고, 지우기 비교도 같은 값으로 한다
       if (!all.length) return { pushed: 0 };
       return loadShadow().then(function () {
         var rows = all.filter(function (r) { var sc = r.k.split(SEP)[0] === SCORE_KEY; return sc ? shadow[r.k] !== hash(r.v) : shadow[r.k] === undefined; });   // 계정에 이미 있는 행은 덮어쓰지 않는다. 한도에 걸려 멈춘 뒤 이어 올릴 땐 못 올린 행만 남아 있다
@@ -21178,6 +21191,18 @@ function merged(localV, serverV, v) {
       });
     });
   }
+  // 올리기 작업은 한 번에 하나(2026-12-24): 화면을 나갔다 와서 단추가 새로 그려져도 같은 작업의 진행을 보여 주고, 또 눌러도 새로 시작하지 않는다
+  var upJob = null, upProg = { n: 0, t: 0 }, upSubs = [];
+  function upNotify() { upSubs = upSubs.filter(function (cb) { try { return cb(upJob ? upProg : null) !== false; } catch (e) { return false; } }); }
+  function startUpload() {
+    if (upJob) return upJob;
+    upProg = { n: 0, t: 0 }; upNotify();
+    upJob = uploadDevice(function (n, t) { upProg = { n: n, t: t }; upNotify(); }).catch(function () { return { error: 'net' }; }).then(function (r) {
+      upJob = null; upNotify(); reportUpload(r); return r;
+    });
+    upNotify(); return upJob;
+  }
+  if (typeof addEventListener === 'function') addEventListener('beforeunload', function (e) { if (upJob) { e.preventDefault(); e.returnValue = ''; } });   // 올리는 도중 창을 닫거나 새로 고치려 하면 한 번 묻는다
   // 올리기가 실패한 이유를 사람이 할 일과 함께 알려 준다("잠시 뒤 다시"만으로는 어떻게 할지 알 수 없다. 운영자 2026-12-23)
   function uploadFailText(r) {
     var e = r && r.error, c = r && r.code, n = r && r.pushed ? ' ' + F('(그 전까지 {0}개는 올라갔어요)', r.pushed) : '';
@@ -21207,7 +21232,7 @@ function merged(localV, serverV, v) {
       return askBox({ title: '계정에 올릴까요?', body: [F('이 기기에 로그인 전 학습 자료 {0}개가 있어요. 지금 계정에 없는 것만 올라가요.', rows.length), (typeof meCache !== 'undefined' && meCache && meCache.me && meCache.me.nickname) ? F('올리는 계정: {0}', meCache.me.nickname) : null, T('계정에 이미 있는 항목은 덮어쓰지 않고, 없는 것만 더해요. 올라간 자료는 이 기기에서 지우고, 올리지 않은 자료만 남아요.')], ok: '올리기', no: '올리지 않기' }).then(function (yes) {
         rawRemove.call(LS, 'sjAskUpload'); asking = false;
         if (!yes) return;
-        return uploadDevice().catch(function () { return { error: 'net' }; }).then(reportUpload);
+        return startUpload();
       });
     }).catch(function () { asking = false; });
   }
@@ -21295,6 +21320,7 @@ function merged(localV, serverV, v) {
     logout: doLogout,
     markAll: markAll,
     uploadDevice: uploadDevice,
+    startUpload: startUpload,
     deviceRows: deviceRows,
     deleteAccount: function () { return api('DELETE', '/api/account', {}).then(function (j) { if (j.__status === 200) { rawRemove.call(LS, ON_KEY); clearTimeout(timer); rawSet.call(LS, 'sjSpaceNote', 'deleted'); } return j; }); }
   };
@@ -21374,7 +21400,7 @@ function merged(localV, serverV, v) {
     notify('결제가 확인되면 Pro로 바뀌어요.');
     var n = 0; (function again() {
       api('GET', '/api/me').then(function (m) {
-        if (m.plan === 'pro') { meCache = null; if (!on()) turnOn(false); notify('Pro로 바뀌었어요.'); if (dlg && dlg.open) render(true); }
+        if (m.plan === 'pro') { meCache = null; try { rawSet.call(LS, 'sjPlan', 'pro'); } catch (e) {} if (window.SJ_proPill) SJ_proPill(); if (!on()) turnOn(false); notify('Pro로 바뀌었어요.'); if (dlg && dlg.open) render(true); }
         else if (++n < 10) setTimeout(again, 3000);
       });
     })();
@@ -21565,7 +21591,16 @@ function merged(localV, serverV, v) {
           if (!rows.length) return; dsec.hidden = false;
           dsec.appendChild(el('p', 'sj-ac-note', F('로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.', rows.length)));
           var ub = el('button', 'sj-ac-act', '계정에 올리기'); ub.type = 'button';
-          ub.onclick = function () { ub.disabled = true; var lab = ub.textContent; ub.textContent = T('올리는 중…'); uploadDevice(function (n, t) { ub.textContent = F('올리는 중… {0} / {1}', n, t); }).catch(function () { return { error: 'net' }; }).then(function (r) { ub.disabled = false; ub.textContent = lab; reportUpload(r); }); };
+          var upNote = el('p', 'sj-ac-note', '올리는 중이에요. 다른 화면으로 가도 계속 올라가요. 창을 닫거나 새로 고치지는 마세요.'); upNote.hidden = true;
+          function paintUb(p) {   // p: 진행 중이면 {n, t}, 끝났으면 null. false 를 돌려주면 이 단추는 화면에서 사라진 것이라 구독을 끊는다
+            if (!ub.isConnected && ub._seen) return false;
+            ub._seen = ub._seen || ub.isConnected;
+            if (p) { ub.disabled = true; ub.textContent = p.t ? F('올리는 중… {0} / {1}', p.n, p.t) : T('올리는 중…'); upNote.hidden = false; }
+            else { ub.disabled = false; ub.textContent = T('계정에 올리기'); upNote.hidden = true; }
+          }
+          ub.onclick = function () { startUpload(); };
+          upSubs.push(paintUb); if (upJob) paintUb(upProg);
+          dsec.appendChild(upNote);
           dsec.appendChild(ub);
         });
         // 머리판: 이름 크게 + 한 줄 요약(요금제 · 동기화)
@@ -22453,7 +22488,13 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
 .sj-pro-band p{flex:1;min-width:0;margin:0;font:500 15px/1.5 var(--sans)}
 .sj-pro-band button{flex:none;min-height:40px;padding:0 18px;border:0;border-radius:6px;background:#EDE9E2;color:#1b1a18;font:600 14px var(--sans);cursor:pointer;touch-action:manipulation}
 .sj-pro-band button:hover,.sj-pro-band button:focus-visible{background:#fff}
-@media (max-width:560px){.sj-pro-band{flex-wrap:wrap;gap:10px 12px;padding:14px 16px}.sj-pro-band p{flex-basis:100%;order:3}.sj-pro-band button{margin-left:auto}}
+.sj-pro-pill[hidden]{display:none}
+.sj-pro-pill{white-space:nowrap;flex:none}   /* '로그인' 이 좁은 머리줄에서 두 줄로 꺾이던 것(2026-12-24) */
+/* 휴대폰 머리줄: 읽는 중 행 칸('1…'로 잘려 뜻이 없음)은 감추고, 로고가 잘리지 않게 한다 */
+@media (max-width:430px){.site-header .cur-line{display:none!important}}
+.sj-pro-pill.on{background:var(--text-main,#1b1a18);color:var(--bg,#fdfcfa);border-color:var(--text-main,#1b1a18)}
+/* 휴대폰: 글 먼저, 단추는 그 아래 한 줄로 가득(예전에는 Pro 표지가 있던 자리 때문에 단추가 글 위로 떴다) */
+@media (max-width:560px){.sj-pro-band{flex-direction:column;align-items:stretch;gap:12px;padding:16px}.sj-pro-band p{flex:none;font-size:14.5px}.sj-pro-band button{width:100%;margin:0}}
 </style>
 <script id="sj-lsmove-js">
 /* localStorage 5MB 를 비우는 1회 이전(2026-12-23): 읽는 코드가 없는 옛 보관분을 IndexedDB('kv' 'ls:<키>')로 옮긴다.
@@ -22484,10 +22525,30 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
   function openAcct() { if (typeof window.SJ_openAccount === 'function') window.SJ_openAccount(); }
   var inAcct = false; try { inAcct = localStorage.getItem('sjSyncOn') === '1'; } catch (e) {}   // 로그인해 쓰는 사람(Pro·체험 포함)에게는 Pro 안내(알약·띠)를 아예 만들지 않는다
   var more = document.getElementById('navMore');
-  if (!inAcct && more && more.parentNode && !document.getElementById('sjProPill')) {
-    var b = document.createElement('button'); b.type = 'button'; b.id = 'sjProPill'; b.className = 'sj-pro-pill'; b.textContent = T('로그인'); b.setAttribute('aria-label', T('로그인')); b.onclick = openAcct;   // 로그인 안 한 사람에게는 'Pro' 가 아니라 '로그인'(운영자 2026-12-23)
-    more.parentNode.insertBefore(b, more);
+  function pillSet(plan) {   // plan: '' = 아직 모름(로그인한 사람의 첫 화면에서는 알약을 두지 않는다)
+    var b = document.getElementById('sjProPill'), label = '', on = false;
+    if (!inAcct) label = T('로그인');
+    else if (plan === 'pro' || plan === 'trial') { label = 'Pro'; on = true; }
+    else if (plan === 'free') label = T('구독하기');
+    if (!label) { if (b) b.hidden = true; return; }
+    if (!b) {
+      if (!more || !more.parentNode) return;
+      b = document.createElement('button'); b.type = 'button'; b.id = 'sjProPill'; b.className = 'sj-pro-pill'; b.onclick = openAcct;
+      more.parentNode.insertBefore(b, more);
+    }
+    b.hidden = false; b.textContent = label; b.setAttribute('aria-label', label); b.classList.toggle('on', on);
   }
+  function askPlan() {   // 로그인한 사람만: 요금제를 한 번 묻고 이 기기에 적어 둔다(다음 화면은 바로 그리고, 뒤에서 맞춘다)
+    if (!inAcct || !window.fetch) return;
+    fetch('/api/me', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (m) {
+      if (!m || !m.plan) return;
+      try { localStorage.setItem('sjPlan', m.plan); } catch (e) {}
+      pillSet(m.plan);
+    }).catch(function () {});
+  }
+  window.SJ_proPill = askPlan;   // 결제가 끝난 직후 등 요금제가 바뀐 뒤에 다시 부른다
+  var plan0 = ''; try { plan0 = inAcct ? (localStorage.getItem('sjPlan') || '') : ''; } catch (e) {}
+  pillSet(plan0); askPlan();
   var shelf = document.querySelector('#view-hub .bookshelf');
   if (!inAcct && shelf && shelf.parentNode && !document.getElementById('sjProBand')) {
     var d = document.createElement('div'); d.id = 'sjProBand'; d.className = 'sj-pro-band';
