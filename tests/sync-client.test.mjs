@@ -296,3 +296,18 @@ test('올리기: 서버가 요청이 몰렸다(429)고 하면 기다렸다 같�
   assert.ok(seen.length >= 1, '진행 표시가 불린다');
   assert.equal(fails, 0, '가짜 429 가 실제로 두 번 쓰였다');
 });
+
+test('이 기기 자료 올리기: 올리는 중에 또 눌러도 새로 시작하지 않고 같은 작업을 쓴다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jar = {}, A = makeDevice(env, jar);
+  await signIn(A);
+  for (let i = 1; i <= 20; i++) A.localStorage.setItem('sjSpaceDev::memoc::linesContainerIliad::Iliad 3.' + i + '::0', '메모' + i);
+  let posts = 0; const realFetch = A.fetch;
+  A.fetch = async (p, opt = {}) => { if (opt.method === 'POST' && String(p).startsWith('/api/sync')) posts++; return realFetch(p, opt); };
+  const p1 = A.SJ_sync.startUpload(), p2 = A.SJ_sync.startUpload();
+  assert.equal(p1, p2, '같은 작업');
+  const r = await p1;
+  assert.ok(!r.error, JSON.stringify(r));
+  assert.equal(posts, 1, '한 번만 보냄(둘이 겹쳐 보내지 않음): ' + posts);
+  assert.notEqual(A.SJ_sync.startUpload(), p1, '끝난 뒤에는 새 작업');
+});
