@@ -22573,9 +22573,8 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
 <style id="sj-hub2-css">
 /* 메인 메뉴(2026-12-23, 아주 조금만): 맨 위 줄을 살짝 얇게, 칸 사이를 살짝 띄움. 나머지는 그대로 */
 body .site-header-inner{padding-top:8px!important;padding-bottom:8px!important}
-/* 행 사이 간격(2026-12-23): row-gap 은 열린 패널 연결선을 끊어서, 타일 위 여백 16px 로 넓히고 격자는 같은 만큼 위로 당긴다 */
-body #view-hub .bookshelf{row-gap:0;margin-top:-16px}
-body #view-hub .bookshelf>.lang>.lang-head{margin-top:16px}
+/* 칸 사이 간격(2026-12-24, 운영자): 위아래도 좌우와 같은 12px(칸 아래 여백). row-gap 은 열린 패널 연결선을 끊으므로 0 */
+body #view-hub .bookshelf{row-gap:0;margin-top:0}
 /* 닫힐 때 책 밑 금색 게이지가 칸과 같이 눌려 움직이던 것: 접히는 동안은 바로 사라지게 */
 #view-hub .bookshelf .lang.uv-closing .mac-tile.cv-prog{--cv:0%!important;--cvn:0!important;transition:none!important}
 #view-hub .bookshelf .lang.uv-closing .mac-tile.cv-prog::after{transition:none!important}
