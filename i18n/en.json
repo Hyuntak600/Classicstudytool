@@ -2717,4 +2717,14 @@
 "링크 복사":"Copy link",
 "복사했어요. Chrome이나 Safari 주소창에 붙여 넣으세요.":"Copied. Paste it into the address bar in Chrome or Safari.",
 "오른쪽 위 ··· 메뉴의 ‘브라우저에서 열기’를 눌러도 돼요.":"You can also tap ··· at the top right and choose “Open in browser”."
-}
+,
+"‘동의하고 결제’를 누르면 자동 갱신과 {0}, {1}에 동의하게 돼요.":"By tapping ‘Agree and pay’ you agree to automatic renewal, the {0} and the {1}.",
+"금액은 결제창에서 확인할 수 있어요":"The amount is shown in the checkout window",
+"만 16세 이상이에요.":"I am 16 or older.",
+"첫 결제는 지금 돼요.":"The first payment is taken now.",
+"체험에는 카드가 필요 없고 자동으로 결제되지 않아요.":"The trial needs no card and never charges you automatically.",
+"해지는 내 계정의 구독 관리에서 언제든 할 수 있어요. 지금 기간이 끝날 때 적용돼요.":"You can cancel any time from Manage subscription in My account. It takes effect at the end of the current period.",
+"해지할 때까지 매년 자동으로 결제돼요.":"You are charged automatically every year until you cancel.",
+"해지할 때까지 매달 자동으로 결제돼요.":"You are charged automatically every month until you cancel.",
+"해지할 때까지 자동으로 갱신돼요. 구독 관리에서 언제든 해지할 수 있어요.":"Renews automatically until you cancel. You can cancel any time from Manage subscription.",
+"환불은 {0}을 따라요.":"Refunds follow the {0}."}

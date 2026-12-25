@@ -2717,4 +2717,14 @@
 "링크 복사":"Copier le lien",
 "복사했어요. Chrome이나 Safari 주소창에 붙여 넣으세요.":"Copié. Collez-le dans la barre d’adresse de Chrome ou Safari.",
 "오른쪽 위 ··· 메뉴의 ‘브라우저에서 열기’를 눌러도 돼요.":"Vous pouvez aussi toucher ··· en haut à droite puis « Ouvrir dans le navigateur »."
-}
+,
+"‘동의하고 결제’를 누르면 자동 갱신과 {0}, {1}에 동의하게 돼요.":"En appuyant sur « Accepter et payer », vous acceptez le renouvellement automatique ainsi que : {0}, {1}.",
+"금액은 결제창에서 확인할 수 있어요":"Le montant s’affiche dans la fenêtre de paiement",
+"만 16세 이상이에요.":"J’ai 16 ans ou plus.",
+"첫 결제는 지금 돼요.":"Le premier paiement est prélevé maintenant.",
+"체험에는 카드가 필요 없고 자동으로 결제되지 않아요.":"L’essai ne demande pas de carte et ne prélève jamais automatiquement.",
+"해지는 내 계정의 구독 관리에서 언제든 할 수 있어요. 지금 기간이 끝날 때 적용돼요.":"Vous pouvez résilier à tout moment dans « Gérer l’abonnement », sous « Mon compte ». La résiliation prend effet à la fin de la période en cours.",
+"해지할 때까지 매년 자동으로 결제돼요.":"Prélèvement automatique chaque année jusqu’à résiliation.",
+"해지할 때까지 매달 자동으로 결제돼요.":"Prélèvement automatique chaque mois jusqu’à résiliation.",
+"해지할 때까지 자동으로 갱신돼요. 구독 관리에서 언제든 해지할 수 있어요.":"Renouvellement automatique jusqu’à résiliation. Vous pouvez résilier à tout moment dans « Gérer l’abonnement ».",
+"환불은 {0}을 따라요.":"Pour les remboursements : {0}."}

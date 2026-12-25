@@ -38,7 +38,7 @@ test('홈 문구: 로그인 혜택(14일 체험·로그인 수단)과 AI 해설 
   for (const l of LANGS) {
     const { loginP, pts } = HOME[l];
     assert.ok(/14/.test(loginP), `${l} 로그인 문구에 14일 체험이 없다`);
-    assert.ok(/Google/.test(loginP) && /Facebook/.test(loginP), `${l} 로그인 수단 표시`);
+    assert.ok(/Google/.test(loginP) && !/Facebook/.test(loginP), `${l} 로그인 수단 표시(Facebook 단추는 숨겨 둠 — 다시 켜면 함께 되돌린다)`);
     assert.ok(/AI|IA|KI|ИИ/.test(pts[0]), `${l} 첫 항목에 AI 생성 표시가 없다`);
   }
 });

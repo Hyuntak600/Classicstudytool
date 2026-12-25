@@ -20606,7 +20606,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
    - 1단계 충돌 규칙: 아직 못 올린 이 기기 수정이 있는 행은 이 기기 값을 지키고(나중에 올림), 나머지는 서버 값을 받는다.
      글 충돌 사본·단어장 합집합 등 처음 합치기 규칙은 2단계에서 더한다. */
 (function () {
-  var TERMS_VER = '2026-12-21';   // 약관·개인정보처리방침 버전. 문서를 크게 바꾸면 날짜를 올린다
+  var TERMS_VER = '2026-12-25';   // 약관·개인정보처리방침 버전. 문서를 크게 바꾸면 날짜를 올린다
   /* SYNC-KEYS-START (scripts/sync_inline.mjs 가 worker/sync-keys.js 에서 복사) */
 // localStorage·IndexedDB 자료 ↔ 서버 행(k, v) 나누기·합치기.
 // 원칙: 키 이름과 JSON 필드명은 바꾸지 않는다. v 에는 원래 값을 문자열 그대로 넣는다.
@@ -21420,6 +21420,7 @@ function merged(localV, serverV, v) {
       });
     })();
   }
+  var priceText = {};   // Paddle 이 알려 준 월·연 금액(결제 전 확인 화면에서 다시 보여 준다)
   function prices(box, cfg) {
     // 월·연 두 칸: 이름 / 가격(Paddle 이 나라별로 알려 준 값) / 갱신 주기. 연이 얼마나 싼지는 받은 값으로 계산한다(2026-12-23)
     var row = el('div', 'sj-plans'); box.appendChild(row);
@@ -21431,14 +21432,15 @@ function merged(localV, serverV, v) {
     }
     var pm = tile('month', '월 구독', '매달 자동 갱신'), py = tile('year', '연 구독', '매년 자동 갱신');
     var save = el('p', 'sj-ac-note'); save.hidden = true; box.appendChild(save);
-    box.appendChild(el('p', 'sj-ac-note', '언제든 해지 · 결제 후 14일 안 전액 환불'));
+    box.appendChild(el('p', 'sj-ac-note', '해지할 때까지 자동으로 갱신돼요. 구독 관리에서 언제든 해지할 수 있어요.'));
+    var rf = linked('환불은 {0}을 따라요.', [link(2)]); rf.className = 'sj-ac-note'; box.appendChild(rf);
     // 나라별 가격(세금 포함 여부 포함)은 Paddle 이 알려 준 값을 그대로 쓴다
     loadPaddle(cfg).then(function (P) {
       return P.PricePreview({ items: [{ priceId: cfg.prices.month, quantity: 1 }, { priceId: cfg.prices.year, quantity: 1 }] });
     }).then(function (r) {
       var li = r && r.data && r.data.details && r.data.details.lineItems || [];
-      if (li[0]) pm.textContent = li[0].formattedTotals.total;
-      if (li[1]) py.textContent = li[1].formattedTotals.total;
+      if (li[0]) pm.textContent = priceText.month = li[0].formattedTotals.total;
+      if (li[1]) py.textContent = priceText.year = li[1].formattedTotals.total;
       var m = li[0] && +li[0].totals.total, y = li[1] && +li[1].totals.total;
       if (m > 0 && y > 0 && y < 12 * m) { var pct = Math.round((1 - y / (12 * m)) * 100); if (pct >= 1) { save.textContent = F('연 결제는 월 결제보다 {0}% 저렴해요', pct); save.hidden = false; } }
     }).catch(function () {});
@@ -21453,10 +21455,22 @@ function merged(localV, serverV, v) {
     var me0 = meCache && meCache.me, cfg0 = billing;
     var inTrial = me0 && me0.plan === 'trial' && me0.trialEndsAt - Date.now() > 2 * 3600000 && cfg0.prices.monthTrial;
     var priceId = inTrial ? cfg0.prices[which + 'Trial'] : cfg0.prices[which];
-    if (inTrial) box.appendChild(el('p', '', F('남은 체험이 끝나는 {0}에 첫 결제가 돼요. 그 전에 해지하면 결제되지 않아요.', new Date(me0.trialEndsAt).toLocaleDateString())));
-    box.appendChild(el('p', '', '구독은 자동으로 갱신되고 언제든 해지할 수 있어요. 결제 후 14일 안에는 전액 환불을 요청할 수 있어요.'));
+    var sum = el('p', 'sj-ac-val'), amount = el('span', '', ''), yearly = which === 'year';
+    sum.appendChild(el('span', '', yearly ? '연 구독' : '월 구독')); sum.appendChild(document.createTextNode(' · ')); sum.appendChild(amount); box.appendChild(sum);
+    if (priceText[which]) amount.textContent = priceText[which];
+    else {
+      amount.textContent = T('금액은 결제창에서 확인할 수 있어요');
+      loadPaddle(cfg0).then(function (P) { return P.PricePreview({ items: [{ priceId: cfg0.prices[which], quantity: 1 }] }); }).then(function (r) {
+        var li = r && r.data && r.data.details && r.data.details.lineItems || [];
+        if (li[0]) amount.textContent = priceText[which] = li[0].formattedTotals.total;
+      }).catch(function () {});
+    }
+    if (inTrial) box.appendChild(el('p', '', F('남은 체험이 끝나는 {0}에 첫 결제가 돼요. 그 전에 해지하면 결제되지 않아요.', day(me0.trialEndsAt))));
+    else box.appendChild(el('p', '', '첫 결제는 지금 돼요.'));
+    box.appendChild(el('p', '', yearly ? '해지할 때까지 매년 자동으로 결제돼요.' : '해지할 때까지 매달 자동으로 결제돼요.'));
+    box.appendChild(el('p', '', '해지는 내 계정의 구독 관리에서 언제든 할 수 있어요. 지금 기간이 끝날 때 적용돼요.'));
     box.appendChild(el('p', '', '주문과 결제는 판매 대행사 Paddle이 처리해요.'));
-    box.appendChild(linked('계속하면 {0}과 {1}에 동의하게 돼요.', [link(0), link(2)]));
+    box.appendChild(linked('‘동의하고 결제’를 누르면 자동 갱신과 {0}, {1}에 동의하게 돼요.', [link(0), link(2)]));
     box.appendChild(btn('동의하고 결제', function () {
       var cfg = billing;
       loadPaddle(cfg).then(function (P) {
@@ -21477,6 +21491,27 @@ function merged(localV, serverV, v) {
   }
   // 처음 가입한 뒤 한 번: 닉네임 정하기(추천 이름을 채워 두고, 건너뛰면 비워 둠). 나중에 내 계정에서 바꿀 수 있다
   function nickStep() { open(); }   // 열면 아이디가 없는 계정은 idStep 이 나온다
+  // 계정: 로그아웃·삭제는 작은 글자, 삭제는 맨 끝. 닉네임을 정하기 전에도 지울 수 있어야 한다(2026-12-25)
+  function accountFoot(box, me) {
+    function small(text, fn, cls) { var b = el('button', 'sj-ac-link' + (cls ? ' ' + cls : ''), text); b.type = 'button'; b.onclick = fn; return b; }
+    var foot = el('div', 'sj-ac-foot');
+    foot.appendChild(small('로그아웃', function () { SJ_sync.logout(); }));
+    var del = btn('계정 삭제', function () {
+      // 해지 예약된 구독은 결제가 더 일어나지 않아 지울 수 있지만, 남은 기간도 함께 사라진다는 걸 먼저 알린다
+      var paidLeft = me.sub && me.sub.cancelAt && me.sub.cancelAt > Date.now(), body = [];
+      if (paidLeft) body.push(F('구독은 {0}까지 남아 있지만, 계정을 지우면 그 기간도 쓸 수 없어요.', day(me.sub.cancelAt)));
+      body.push(T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'));
+      body.push(T('지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.'));
+      askBox({ title: '계정 삭제', body: body, ok: '삭제', no: '취소', danger: true, type: 'DELETE' }).then(function (yes) {
+        if (!yes) return;
+        SJ_sync.deleteAccount().then(function (j) {
+          if (j.__status === 200) { meCache = null; location.reload(); return; }   // 다시 불러오면 기기 공간으로 돌아간다
+          if (j.__status === 409) notify('구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.');
+          render(true);
+        });
+      });
+    }); del.className = 'sj-ac-link danger'; foot.appendChild(del); box.appendChild(foot);
+  }
   // 가입 마무리: 닉네임 = 아이디. 처음 한 번만, 다른 사람과 겹칠 수 없다. 개발자 코드를 넣으면 서버가 개발자 계정으로 만든다(코드는 저장 안 함)
   function idStep(box, me) {
     box.classList.remove('sj-ac-grid');
@@ -21523,8 +21558,13 @@ function merged(localV, serverV, v) {
     dlg.querySelector('h2').textContent = T('약관 동의');
     box.appendChild(linked('로그인하면 {0}과 {1}에 동의하게 돼요.', [link(0), link(1)]));
     box.appendChild(el('p', '', '로그인과 함께 14일 무료 체험이 시작돼요. 체험이 끝나도 자료는 그대로 남고 동기화만 멈춰요.'));
+    box.appendChild(el('p', '', '체험에는 카드가 필요 없고 자동으로 결제되지 않아요.'));
     box.appendChild(el('p', '', '서버에는 이메일이나 이름을 저장하지 않아요.'));
-    box.appendChild(btn('동의하고 계속', function () { SJ_sync.login(provider); }, true));
+    var age = el('label', 'sj-ac-age'), ck = document.createElement('input'); ck.type = 'checkbox';
+    age.appendChild(ck); age.appendChild(el('span', '', '만 16세 이상이에요.')); box.appendChild(age);
+    var go = btn('동의하고 계속', function () { if (ck.checked) SJ_sync.login(provider); }, true); go.disabled = true;
+    ck.onchange = function () { go.disabled = !ck.checked; };
+    box.appendChild(go);
     box.appendChild(btn('취소', function () { render(false); }));
   }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = T(text); return e; }
@@ -21564,13 +21604,13 @@ function merged(localV, serverV, v) {
         if (!prov.length) gl.appendChild(el('p', 'sj-ac-note', '로그인 서버에 연결하지 못했어요. 잠시 뒤 다시 열어 주세요.'));
       } else if (!me.idSet) {
         idStep(box, me);   // 아이디(닉네임)를 아직 안 정한 계정: 가입 마무리(기존 계정도 한 번)
+        accountFoot(box, me);
       } else {
         var left = me.trialEndsAt ? Math.ceil((me.trialEndsAt - Date.now()) / 86400000) : 0;
         // 로그인 = 체험 시작(운영자 결정 2026-12-21). 체험이 끝나면 동기화만 멈추고 자료는 기기·서버에 그대로(서버는 읽기 전용)
         var pro = me.plan === 'pro';
         // 내 계정 v4(운영자 2026-12-22 "중요도에 따라 나누고 구획을 기능에 따라"): ① 이름 ② 요금제 ③ 동기화 ④ 계정(로그아웃·삭제는 작게)
         function sec(label) { var d = el('section', 'sj-ac-sec'); if (label) d.appendChild(el('h3', 'sj-ac-lbl', label)); box.appendChild(d); return d; }
-        function small(text, fn, cls) { var b = el('button', 'sj-ac-link' + (cls ? ' ' + cls : ''), text); b.type = 'button'; b.onclick = fn; return b; }
         // ① 이름(아이디): 가입 때 한 번 정하고 바꾸지 않는다(2026-12-22). 개발자 계정은 '개발자 계정'. 크게 보여 준다(v4)
         var nick = me.dev ? T('개발자 계정') : (me.nickname || '');
         // ② 구독 상태(운영자 2026-12-23): 상태 · 유효 기간 · 관리·해지 단추를 바로 한 칸에
@@ -21641,24 +21681,7 @@ function merged(localV, serverV, v) {
         var hh = dlg.querySelector('h2'); hh.textContent = '';
         hh.appendChild(el('span', 'sj-hero-t', T('내 계정'))); hh.appendChild(el('span', 'sj-hero-n', F('안녕하세요, {0}님', nick)));
         hh.appendChild(el('span', 'sj-hero-b' + (pro ? ' pro' : ''), pro ? T('Pro 사용 중') : left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')));
-        // ④ 계정: 로그아웃·삭제는 작은 글자, 삭제는 맨 끝
-        var foot = el('div', 'sj-ac-foot');
-        foot.appendChild(small('로그아웃', function () { SJ_sync.logout(); }));
-        var del = btn('계정 삭제', function () {
-          // 해지 예약된 구독은 결제가 더 일어나지 않아 지울 수 있지만, 남은 기간도 함께 사라진다는 걸 먼저 알린다
-          var paidLeft = me.sub && me.sub.cancelAt && me.sub.cancelAt > Date.now(), body = [];
-          if (paidLeft) body.push(F('구독은 {0}까지 남아 있지만, 계정을 지우면 그 기간도 쓸 수 없어요.', day(me.sub.cancelAt)));
-          body.push(T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'));
-          body.push(T('지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.'));
-          askBox({ title: '계정 삭제', body: body, ok: '삭제', no: '취소', danger: true, type: 'DELETE' }).then(function (yes) {
-            if (!yes) return;
-            SJ_sync.deleteAccount().then(function (j) {
-              if (j.__status === 200) { meCache = null; location.reload(); return; }   // 다시 불러오면 기기 공간으로 돌아간다
-              if (j.__status === 409) notify('구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.');
-              render(true);
-            });
-          });
-        }); del.className = 'sj-ac-link danger'; foot.appendChild(del); box.appendChild(foot);
+        accountFoot(box, me);   // ④ 계정
       }
       // 이용약관·개인정보·환불·가격 링크는 페이지 맨 아래 푸터와 결제 직전 동의 칸에 있어서 이 창에서는 뺐다(운영자 2026-12-22)
     }
@@ -22452,6 +22475,18 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 @media(min-width:800px){#sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){#sjAcct.sj-acct-pg h2:has(.sj-hero-n){padding:22px 20px 20px}#sjAcct.sj-acct-pg .sj-hero-t{font-size:26px}}
 @media(max-width:560px){#view-account{padding:20px 16px 80px}#sjAcct.sj-acct-pg h2{padding:24px 20px 20px;font-size:24px}}
+/* 로그인 전 나이 확인(2026-12-25). 누르는 칸 44px */
+#sjAcct.sj-acct-pg .sj-ac-age{display:flex;align-items:center;gap:10px;min-height:44px;margin:4px 0 0;font:500 14px/1.5 var(--sans);color:var(--text-main);cursor:pointer}
+#sjAcct.sj-acct-pg .sj-ac-age input{width:18px;height:18px;margin:0;flex:none;accent-color:var(--text-main)}
+#sjAcct.sj-acct-pg .sj-acct-btn.primary:disabled{opacity:.4;cursor:default}
+/* 320~360px 긴 언어에서 연 구독 칸·동기화 단추·계정 삭제가 오른쪽에서 잘리던 것: 안 들어가면 다음 줄로(2026-12-25) */
+#sjAcct.sj-acct-pg .sj-plans{display:flex;flex-wrap:wrap}
+#sjAcct.sj-acct-pg .sj-plan{flex:1 1 0}
+#sjAcct.sj-acct-pg .sj-ac-syncrow{flex-wrap:wrap;row-gap:8px}
+#sjAcct.sj-acct-pg .sj-ac-foot{flex-wrap:wrap}
+/* 닉네임 정하기 화면의 구분선은 입력 칸 폭에 맞춘다 · 결제·동의 안내가 낱말 중간에서 끊기지 않게 */
+#sjAcct.sj-acct-pg>.sj-acct-row:not(.sj-ac-grid)>.sj-ac-foot{max-width:460px}
+#sjAcct.sj-acct-pg:lang(ko){word-break:keep-all;overflow-wrap:break-word}
 </style>
 <style id="sj-space-css">
 /* 앱 안 묻는 창(브라우저 confirm 대신)과 오프라인 띠 — 2026-12-23 */
