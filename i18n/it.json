@@ -2592,6 +2592,7 @@
 "닉네임을 정해 주세요. 다른 사람과 겹칠 수 없고, 나중에 바꿀 수 없어요.":"Scegli un nickname. Deve essere unico e non potrai cambiarlo in seguito.",
 "닉네임을 정했어요.":"Nickname impostato.",
 "두 글자 이상 써 주세요.":"Almeno 2 caratteri.",
+"닉네임은 20자까지 쓸 수 있어요.":"Al massimo 20 caratteri.",
 "쓸 수 없는 닉네임이에요.":"Questo nickname non è consentito.",
 "이미 쓰는 닉네임이에요.":"Questo nickname è già in uso.",
 "인터넷에 연결되면 자동으로 동기화해요.":"Si sincronizza quando torni online.",
@@ -2710,4 +2711,10 @@
 "올리는 중…":"Caricamento…",
 "올리는 중… {0} / {1}":"Caricamento… {0} / {1}",
 "올리는 중이에요. 다른 화면으로 가도 계속 올라가요. 창을 닫거나 새로 고치지는 마세요.":"Caricamento in corso. Continua anche se cambi schermata. Non chiudere né aggiornare la finestra.",
-"(건너뛴 것: {0})":"(saltato: {0})"}
+"(건너뛴 것: {0})":"(saltato: {0})",
+"이 앱 속 브라우저에서는 Google 로그인이 막혀요. Chrome이나 Safari에서 열면 로그인할 수 있어요.":"Google blocca l’accesso nel browser interno di questa app. Apri la pagina in Chrome o Safari per accedere.",
+"Chrome에서 열기":"Apri in Chrome",
+"링크 복사":"Copia link",
+"복사했어요. Chrome이나 Safari 주소창에 붙여 넣으세요.":"Copiato. Incollalo nella barra degli indirizzi di Chrome o Safari.",
+"오른쪽 위 ··· 메뉴의 ‘브라우저에서 열기’를 눌러도 돼요.":"Puoi anche toccare ··· in alto a destra e scegliere “Apri nel browser”."
+}

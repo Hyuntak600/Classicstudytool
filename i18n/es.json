@@ -2592,6 +2592,7 @@
 "닉네임을 정해 주세요. 다른 사람과 겹칠 수 없고, 나중에 바꿀 수 없어요.":"Elige un apodo. Debe ser único y no podrás cambiarlo después.",
 "닉네임을 정했어요.":"Apodo guardado.",
 "두 글자 이상 써 주세요.":"Usa al menos 2 caracteres.",
+"닉네임은 20자까지 쓸 수 있어요.":"Usa como máximo 20 caracteres.",
 "쓸 수 없는 닉네임이에요.":"Este apodo no está permitido.",
 "이미 쓰는 닉네임이에요.":"Ese apodo ya está en uso.",
 "인터넷에 연결되면 자동으로 동기화해요.":"Se sincronizará al volver a conectarte.",
@@ -2710,4 +2711,10 @@
 "올리는 중…":"Subiendo…",
 "올리는 중… {0} / {1}":"Subiendo… {0} / {1}",
 "올리는 중이에요. 다른 화면으로 가도 계속 올라가요. 창을 닫거나 새로 고치지는 마세요.":"Subiendo. Sigue aunque cambies de pantalla. No cierres ni actualices la ventana.",
-"(건너뛴 것: {0})":"(omitido: {0})"}
+"(건너뛴 것: {0})":"(omitido: {0})",
+"이 앱 속 브라우저에서는 Google 로그인이 막혀요. Chrome이나 Safari에서 열면 로그인할 수 있어요.":"Google bloquea el inicio de sesión en el navegador de esta app. Abre la página en Chrome o Safari para entrar.",
+"Chrome에서 열기":"Abrir en Chrome",
+"링크 복사":"Copiar enlace",
+"복사했어요. Chrome이나 Safari 주소창에 붙여 넣으세요.":"Copiado. Pégalo en la barra de direcciones de Chrome o Safari.",
+"오른쪽 위 ··· 메뉴의 ‘브라우저에서 열기’를 눌러도 돼요.":"También puedes tocar ··· arriba a la derecha y elegir “Abrir en el navegador”."
+}
