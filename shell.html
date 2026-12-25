@@ -15411,7 +15411,7 @@ select:not([multiple]),.mac-dd-btn{border-radius:8px!important;border:1px solid 
 .sj-h4{margin:14px 0 8px;padding-top:12px;border-top:1px solid var(--border);font-size:.9rem}
 /* 한국어가 아닌 화면: 한국어 AI 해설 접힘 칸 */
 /* 폰: 행 칸이 양옆으로 24px 번지는데 화면 여백은 20px → 4px 넘침(문서 폭 394). 여백만큼만 번지게 */
-@media (max-width:640px){.study-view .line-block{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
+@media (max-width:799px){.study-view .line-block{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}}
 /* 폰(2026-12-17): 한 줄에 단어가 2~3개밖에 안 들어가 답답함 → 원문 글씨 80%, 원문 칸·행 좌우 여백과 단어 사이 간격을 줄임. 글씨 크기 설정(--read-scale)은 그대로 곱해진다 */
 @media (max-width:640px){
   .study-view .line-block{padding-left:10px;padding-right:10px}
@@ -19661,7 +19661,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
         : '<div class="vp-m">' + escHtml(glossFullText(it)) + '</div>';
       if (P.hide !== side) return shown;
       if (P.type) return '<div><input class="vp-in" data-s="' + side + '" lang="' + (side === 'g' ? ({ grc: 'grc', la: 'la', hbo: 'he', lzh: 'zh-Hant', es: 'es', pt: 'pt' }[lang] || lang) : (window.UI_LANG || 'ko')) + '"' + (side === 'g' && rtl ? ' dir="rtl"' : '') + ' enterkeyhint="done" aria-label="' + escHtml(T(side === 'g' ? '원어 입력' : '뜻 입력')) + '"><span class="vp-ans" hidden></span></div>';
-      return '<div class="vp-hc"><button type="button" class="vp-cover">' + T('눌러서 보기') + '</button><div hidden>' + shown + '</div></div>';   // 한 칸으로 묶는다(따로 두면 격자 칸이 하나 더 생겨 뜻이 첫 칸으로 밀렸다)
+      return '<div class="vp-hc vp-hc-' + side + '"><button type="button" class="vp-cover">' + T('눌러서 보기') + '</button><div hidden>' + shown + '</div></div>';   // 한 칸으로 묶는다(따로 두면 격자 칸이 하나 더 생겨 뜻이 첫 칸으로 밀렸다)
     };
     list.innerHTML = out.slice(0, P.lim).map(function (x, k) {
       return '<div class="vp-row' + (x.m ? ' done' : '') + '" data-k="' + k + '" data-wk="' + escHtml(String(P.wk)) + '" data-b="' + escHtml(String(x.b)) + '" data-ref="' + escHtml(String((x.it && x.it.ref) || '')) + '" data-g="' + escHtml(String((x.it && x.it.g) || '')) + '" data-wi="' + (x.it && x.it.wIdx != null ? x.it.wIdx : '') + '"><button type="button" class="vp-ck' + (x.m ? ' on' : '') + '" aria-pressed="' + (x.m ? 'true' : 'false') + '" aria-label="' + escHtml(T('외움')) + '">✓</button>' + cell(x, 'g') + cell(x, 'm')
@@ -26189,5 +26189,43 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     .observe(card, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden'] });
 })();
 </script>
+<style id="sj-mobile-css">
+/* 휴대폰 손보기(2026-12-25) */
+/* 원어 가리기: 덮개가 뜻과 같은 칸에 놓여 글자가 겹쳤다 → 덮개는 원어 자리(첫 줄) */
+@media (max-width:720px){body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-hc.vp-hc-g{grid-row:1!important}}
+/* 머리줄: 좁은 화면에서 검색을 돋보기로 바꾸는 규칙이 글자 크기 !important 에 져서 글자가 겹쳤다 */
+html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-size:0!important;padding:0!important}
+@media (max-width:359px){
+  html.hdr-t2 .site-header-inner>.brand .brand-text{font-size:13px!important;letter-spacing:.04em!important}
+  html.hdr-t2 .site-header-inner>.site-nav-link:not([onclick="openQuickSearch()"]){font-size:12px!important}
+  html.hdr-t2 .site-header-inner .nav-more-btn{width:34px!important}
+}
+/* 아이폰은 16px 보다 작은 입력칸을 누르면 화면을 확대한다 */
+@media (pointer:coarse){
+  html body :is(textarea.memo-box,textarea.sj-fmemo,input.memo-search,input.vp-in,input.ai-keybox,#sjPN,#aiViewBox){font-size:16px!important}
+}
+/* 작은 단추: 보이는 모양은 그대로, 손가락이 닿는 범위만 넓힘 */
+@media (pointer:coarse){
+  .site-header .brand,.sj-pro-pill,.cr-back,.vocab-save-btn,#fcDir,.qs-kbt{position:relative}
+  .info-panel-close::after,.site-header .brand::after,.sj-pro-pill::after,.cr-back::after,.vocab-save-btn::after,#fcDir::after,.qs-kbt::after{content:"";position:absolute;left:0;right:0;top:-8px;bottom:-8px}
+  .site-header .brand::after{top:-14px;bottom:-14px}
+  .cr-back::after{left:-10px;right:-10px}
+  .info-panel-close::after{left:-8px;right:-8px}
+  html body .memo-link,html body #memoList .mm-row .memo-link{padding-top:12px!important;padding-bottom:12px!important;margin-top:-6px!important;margin-bottom:-6px!important}
+}
+/* 로그인 동의 화면: 취소 단추 위에 둥근 선 조각이 보이던 것 */
+#sjAcct.sj-acct-pg>.sj-acct-row:not(.sj-ac-grid) .sj-acct-btn{border-top:0!important}
+/* 긴 말(es·de·fr·ru)이 첫 화면 언어 칸 위에서 잘리고, 단어장 숫자 설명이 낱말 중간에서 끊기던 것 */
+@media (max-width:359px){
+  #view-hub .bookshelf>.lang>.lang-head{aspect-ratio:auto!important;min-height:108px!important}
+  #view-vocab-work #v3Head{padding-left:16px!important;padding-right:16px!important}
+  #view-vocab-work #v3Head .vw-sum{width:100%!important}
+  #view-vocab-work #v3Head .vw-sum .vh-stat{flex:1 1 auto!important;min-width:0;padding-left:5px!important;padding-right:5px!important}
+  #view-vocab-work #v3Head .vw-sum .vh-stat span{font-size:11px!important}
+}
+/* 태블릿 세로·휴대폰 가로: 오른쪽 행 번호 바가 단어 창의 × 와 글 끝을 덮던 것 */
+@media (min-width:641px) and (max-width:799px){.study-view:not(.split-pane){padding-right:56px}}
+#view-hub .uv-hub-sub{word-break:keep-all}
+</style>
 </body>
 </html>
