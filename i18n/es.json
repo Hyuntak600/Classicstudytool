@@ -2592,6 +2592,7 @@
 "닉네임을 정해 주세요. 다른 사람과 겹칠 수 없고, 나중에 바꿀 수 없어요.":"Elige un apodo. Debe ser único y no podrás cambiarlo después.",
 "닉네임을 정했어요.":"Apodo guardado.",
 "두 글자 이상 써 주세요.":"Usa al menos 2 caracteres.",
+"닉네임은 20자까지 쓸 수 있어요.":"Usa como máximo 20 caracteres.",
 "쓸 수 없는 닉네임이에요.":"Este apodo no está permitido.",
 "이미 쓰는 닉네임이에요.":"Ese apodo ya está en uso.",
 "인터넷에 연결되면 자동으로 동기화해요.":"Se sincronizará al volver a conectarte.",

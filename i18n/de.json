@@ -2592,6 +2592,7 @@
 "닉네임을 정해 주세요. 다른 사람과 겹칠 수 없고, 나중에 바꿀 수 없어요.":"Wähle einen Spitznamen. Er muss eindeutig sein und lässt sich später nicht ändern.",
 "닉네임을 정했어요.":"Spitzname festgelegt.",
 "두 글자 이상 써 주세요.":"Mindestens 2 Zeichen.",
+"닉네임은 20자까지 쓸 수 있어요.":"Ein Spitzname darf höchstens 20 Zeichen haben.",
 "쓸 수 없는 닉네임이에요.":"Dieser Spitzname ist nicht erlaubt.",
 "이미 쓰는 닉네임이에요.":"Dieser Spitzname ist vergeben.",
 "인터넷에 연결되면 자동으로 동기화해요.":"Wird synchronisiert, sobald du wieder online bist.",
