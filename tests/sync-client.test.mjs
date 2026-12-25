@@ -113,7 +113,7 @@ test('기기 두 대: 올리고 받기, 수정·삭제, 설정 키는 안 감', 
   await B.SJ_sync.now();
   assert.equal(B.localStorage.getItem('memoc::linesContainerIliad::Iliad 1.1::0'), '첫 메모');
   assert.deepEqual(Object.keys(JSON.parse(B.localStorage.getItem('vocabSrs')).iliad['1']).sort(), ['Iliad 1.1::0', 'Iliad 1.2::3']);
-  assert.equal(JSON.parse(B.__ulStr).linesIliad['Iliad 1.1'].trans, '수정');
+  assert.equal(B.__ulStr, '{}', '정보 추가로 만든 행(userLines)은 앱 자체라 동기화하지 않는다(운영자 2026-12-25)');
   assert.equal(B.localStorage.getItem('aiGem'), null, 'API 키는 안 감');
 
   // A 에서 메모 고치고 복습 항목 하나 지우기 → B 에 반영
@@ -334,4 +334,20 @@ test('이 기기 자료 올리기: 서버 한도(64KB)를 넘는 시험 기록 �
   assert.equal(got.results[0].g, 'ἀγαθός1', '원문 단어 유지');
   assert.equal(got.results[2].correct, false, '정답 여부 유지');
   assert.equal(got.results[0].userAnswer, '답1', '내 답 유지');
+});
+
+test('정보 추가로 만든 행(userLines)은 올리지도 받지도 않는다: 기기 자료 올리기에도 안 들어가고 기기에 그대로 남는다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jar = {}, A = makeDevice(env, jar);
+  await signIn(A);
+  A.__idb.set('userLines', JSON.stringify({ linesIliad: { 'Iliad 1.1': { ref: 'Iliad 1.1', trans: '수정', words: [] } } }));
+  const rows = (await A.SJ_sync.deviceRows()).filter(r => r.k.startsWith('userLines'));
+  assert.equal(rows.length, 0, '올릴 목록에 없다');
+  const r = await A.SJ_sync.uploadDevice();
+  assert.ok(!r.error, JSON.stringify(r));
+  assert.equal(A.__idb.has('userLines'), true, '기기의 수정본은 지우지 않는다');
+  const B = makeDevice(env, { cookie: jar.cookie });
+  B.localStorage.setItem('sjMig_m14ref1', '1'); B.localStorage.setItem('sjSyncOn', '1'); B.localStorage.setItem('sjSyncState', JSON.stringify({ cursor: 0 }));
+  await B.SJ_sync.now();
+  assert.equal(B.__ulStr, '{}');
 });
