@@ -2592,6 +2592,7 @@
 "닉네임을 정해 주세요. 다른 사람과 겹칠 수 없고, 나중에 바꿀 수 없어요.":"Choisissez un pseudo. Il doit être unique et ne pourra plus être modifié.",
 "닉네임을 정했어요.":"Pseudo enregistré.",
 "두 글자 이상 써 주세요.":"Au moins 2 caractères.",
+"닉네임은 20자까지 쓸 수 있어요.":"20 caractères maximum.",
 "쓸 수 없는 닉네임이에요.":"Ce pseudo n’est pas autorisé.",
 "이미 쓰는 닉네임이에요.":"Ce pseudo est déjà pris.",
 "인터넷에 연결되면 자동으로 동기화해요.":"Synchronisation automatique dès le retour en ligne.",

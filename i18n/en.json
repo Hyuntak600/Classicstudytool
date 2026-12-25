@@ -2592,6 +2592,7 @@
 "닉네임을 정해 주세요. 다른 사람과 겹칠 수 없고, 나중에 바꿀 수 없어요.":"Choose a nickname. It must be unique and can’t be changed later.",
 "닉네임을 정했어요.":"Nickname set.",
 "두 글자 이상 써 주세요.":"Use at least 2 characters.",
+"닉네임은 20자까지 쓸 수 있어요.":"Use no more than 20 characters.",
 "쓸 수 없는 닉네임이에요.":"This nickname isn’t allowed.",
 "이미 쓰는 닉네임이에요.":"That nickname is taken.",
 "인터넷에 연결되면 자동으로 동기화해요.":"Will sync automatically when you’re back online.",
