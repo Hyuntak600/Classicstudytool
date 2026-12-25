@@ -22,6 +22,7 @@ function make(lines = {}, opts = {}) {
     ],
     VOCAB_LINE_SOURCES: opts.vs || { iliad: { 6: 'linesIliad6' } },   // 옛 표: 6권만 있다
     loadChapterData: async dv => { loads.push(dv); if (!lines[dv]) throw new Error('없음'); return lines[dv]; },
+    loadVocabData: () => JSON.parse(ls.get('vocabData') || '{}'), toggleVocabWord: () => true, document: { addEventListener() {}, querySelector() { return null; } }, setTimeout: () => 0,
     Promise, JSON, String, Array, Object
   };
   ctx.window = ctx;
@@ -92,4 +93,25 @@ test('정적 파일이 고쳐져 위치 번호가 다른 단어를 가리키면 
   // 그 글자가 행에 없으면(단어가 지워짐) 위치 0 의 다른 단어 뜻을 대신 보이지 않는다
   r = await V.resolve('iliad', 6, { ref: 'Iliad 6.1', wIdx: 0, g: '없는말' });
   assert.equal(r.gloss_kr, ''); assert.equal(r.registered, false);
+});
+
+test('단어장 덮어쓰기: 정적·내 칸으로 읽은 값이 항목 위에 얹히고, 읽기 전에는 옛 복사본이 그대로 보인다', async () => {
+  const { V, ls } = make({ linesIliad6: L6 });
+  const ctxLoad = () => V;   // 읽기 전: 복사본 그대로
+  ls.set('vocabData', JSON.stringify({ iliad: { 6: [{ ref: 'Iliad 6.1', wIdx: 0, g: 'Αὐτὰρ', gloss_kr: '옛 복사본', savedAt: 1 }] } }));
+  // loadVocabData 는 make 의 ctx 에 있다 — 시험용으로 SJ_vinfo 를 통해 직접 읽는다
+  await V.hydrate();
+  const cache = V._cache();
+  assert.equal(cache['iliad|6|Iliad 6.1|0'].gloss_kr, '그러나', '정적 데이터가 옛 복사본보다 우선');
+  assert.equal(V.ready(), true);
+});
+
+test('미등록: 뜻이 없는 단어는 미등록이고, 내가 뜻을 쓰면 바로 등록이 된다', async () => {
+  const { V, ls } = make({ linesIliad7: L7 });
+  const it = { ref: 'Iliad 7.1', wIdx: 1, g: 'εἰπὼν' };
+  assert.equal(V.unreg('iliad', 7, it), true);
+  assert.equal(V.registered('iliad', 7, it), false);
+  ls.set('memof::memoc::linesContainerIliad7::Iliad 7.1::1::meaning', '말하고서');
+  assert.equal(V.unreg('iliad', 7, it), false, '내가 뜻을 쓰면 등록');
+  assert.equal(V.unreg('iliad', 6, { ref: 'Iliad 6.1', wIdx: 0, gloss_kr: '그러나' }), false, '뜻이 있는 단어는 등록');
 });

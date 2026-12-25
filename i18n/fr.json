@@ -2711,4 +2711,7 @@
 "올리는 중…":"Envoi en cours…",
 "올리는 중… {0} / {1}":"Envoi… {0} / {1}",
 "올리는 중이에요. 다른 화면으로 가도 계속 올라가요. 창을 닫거나 새로 고치지는 마세요.":"Envoi en cours. Il continue si vous changez d’écran. Ne fermez pas et n’actualisez pas la fenêtre.",
-"(건너뛴 것: {0})":"(ignoré : {0})"}
+"(건너뛴 것: {0})":"(ignoré : {0})",
+"뜻을 적으면 등록돼요":"Écrivez le sens pour l'enregistrer",
+"미등록":"Non enregistré",
+"등록했어요. 10점으로 시작해요.":"Enregistré. Il commence à 10 points."}
