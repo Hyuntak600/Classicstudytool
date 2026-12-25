@@ -20987,6 +20987,7 @@ function merged(localV, serverV, v) {
         return;
       }
       var d = {}; d[key] = cur; var res = splitStorage(d);
+      if (key === USER_LINES_KEY) res.rows = res.rows.filter(notStaticDup);   // 정적 파일에 있는 수정본은 올리지 않고, 이미 올라간 것은 서버에서 지운다
       res.rows.forEach(function (r) { seen[r.k] = 1; if (shadow[r.k] !== hash(r.v)) out.push(r); });
       if (!res.skipped.length && key !== SCORE_KEY) Object.keys(shadow).forEach(function (k) { if (underKey(k, key) && k !== key && !seen[k]) out.push({ k: k, deleted: true }); });
     });
@@ -20994,7 +20995,7 @@ function merged(localV, serverV, v) {
   }
   function push() {
     if (stopped) return Promise.resolve({ stopped: stopped });
-    return loadShadow().then(function () {
+    return loadShadow().then(preloadUserLinesStatic).then(function () {
       var c = changedRows(), mig = migFlags(), i = 0, tooBig = 0;
       var rows = c.rows.filter(function (r) { if (!r.deleted && r.v && r.v.length > MAX_VALUE) { tooBig++; console.warn('[sync] 너무 커서 건너뜀', r.k); return false; } return true; });
       function next() {
@@ -21087,9 +21088,33 @@ function merged(localV, serverV, v) {
     deviceKeys().forEach(function (sk) { var b = sk.slice(STASH.length); if (isSyncedStorageKey(b) && b !== SCORE_KEY) d[b] = LS.getItem(sk); });
     return readDeviceIdb().then(function (o) { if (o.userLines) d.userLines = o.userLines; if (o[SCORE_KEY]) d[SCORE_KEY] = o[SCORE_KEY]; return d; });
   }
+  // 정적 데이터가 원본(운영자 2026-12-25): 정적 파일에 이미 있는 행과 같은 수정본(userLines)은 서버에 올리지 않고 기기에서도 지운다.
+  // 같다 = 정적 파일에 같은 ref 가 있고, 내 행이 '원문만(plain)'이거나 번역·단어 목록이 정적 행과 똑같을 때. 다르게 고친 행은 사용자 자료라 그대로 올린다.
+  var STATIC = {};   // 데이터 변수(linesIliad20 …) → {ref: 서명} (못 읽으면 null → 걸러내지 않고 올린다)
+  function rowSig(r) { try { return JSON.stringify([r.trans || '', r.words || []]); } catch (e) { return ''; } }
+  function preloadDvs(dvs) {
+    var todo = dvs.filter(function (dv) { return STATIC[dv] === undefined && typeof loadChapterScript === 'function'; });
+    return Promise.all(todo.map(function (dv) {
+      return Promise.resolve().then(function () { return loadChapterScript('data-' + dv); }).then(function (rows) {
+        var m = {}; (rows || []).forEach(function (x) { if (x && x.ref) m[x.ref] = rowSig(x); }); STATIC[dv] = m;
+      }, function () { STATIC[dv] = null; });
+    }));
+  }
+  function preloadRows(rows) { var d = {}; rows.forEach(function (r) { var p = r.k.split(SEP); if (p[0] === USER_LINES_KEY && p[1]) d[p[1]] = 1; }); return preloadDvs(Object.keys(d)); }
+  function notStaticDup(r) {
+    if (!r || r.deleted || !r.k) return true;
+    var p = r.k.split(SEP); if (p[0] !== USER_LINES_KEY) return true;
+    var m = STATIC[p[1]]; if (!m || m[p[2]] === undefined) return true;
+    try { var u = JSON.parse(r.v); return !(u && (u.plain === true || rowSig(u) === m[p[2]])); } catch (e) { return true; }
+  }
+  function preloadUserLinesStatic() {
+    var str = ulReady() ? ulString() : null; if (!str) return Promise.resolve();
+    var o; try { o = JSON.parse(str); } catch (e) { return Promise.resolve(); }
+    return preloadDvs(Object.keys(o || {}));
+  }
   // 올릴 수 있는 이 기기 행 = 계정(서버와 맞춘 값 shadow)에 아직 없는 것만. 이미 있는 행은 같든 다르든 건드리지 않는다
   // (운영자 2026-12-23: 엉뚱한 계정에 올리기를 눌러도 그 계정의 원래 자료가 덮여 사라지지 않게. 점수는 늘 합치므로 예외)
-  function deviceRows() { return deviceData().then(function (d) { return splitStorage(d).rows; }).then(function (rows) { return loadShadow().then(function () { return rows.filter(function (r) { return r.k.split(SEP)[0] === SCORE_KEY || shadow[r.k] === undefined; }); }); }); }
+  function deviceRows() { return deviceData().then(function (d) { var rows = splitStorage(d).rows; return preloadRows(rows).then(function () { return rows.filter(notStaticDup); }); }).then(function (rows) { return loadShadow().then(function () { return rows.filter(function (r) { return r.k.split(SEP)[0] === SCORE_KEY || shadow[r.k] === undefined; }); }); }); }
   // 이 앱의 창(브라우저 confirm 대신). 닫기·Esc 는 '아니요'
   function askBox(o) {
     return new Promise(function (res) {
@@ -21157,8 +21182,8 @@ function merged(localV, serverV, v) {
   function uploadDevice(onProgress) {
     var skipped = [], retries429 = 0, info = [];
     function skip(r, why) { skipped.push(r.k); info.push({ k: String(r.k).split(SEP).slice(0, 2).join('/'), n: r.v ? r.v.length : 0, why: why }); console.warn('[sync] 올리지 못한 행', why, String(r.k).split(SEP).join(' | ').slice(0, 100), (r.v ? r.v.length : 0) + '자'); }
-    return deviceData().then(function (data) {
-      var all = splitStorage(data).rows.map(slimRow);   // 줄인 값으로 올리고, 지우기 비교도 같은 값으로 한다
+    return deviceData().then(function (data) { return preloadRows(splitStorage(data).rows).then(function () { return data; }); }).then(function (data) {
+      var all = splitStorage(data).rows.filter(notStaticDup).map(slimRow);   // 줄인 값으로 올리고, 지우기 비교도 같은 값으로 한다
       if (!all.length) return { pushed: 0 };
       return loadShadow().then(function () {
         var rows = all.filter(function (r) { var sc = r.k.split(SEP)[0] === SCORE_KEY; return sc ? shadow[r.k] !== hash(r.v) : shadow[r.k] === undefined; });   // 계정에 이미 있는 행은 덮어쓰지 않는다. 한도에 걸려 멈춘 뒤 이어 올릴 땐 못 올린 행만 남아 있다

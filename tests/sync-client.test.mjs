@@ -335,3 +335,32 @@ test('이 기기 자료 올리기: 서버 한도(64KB)를 넘는 시험 기록 �
   assert.equal(got.results[2].correct, false, '정답 여부 유지');
   assert.equal(got.results[0].userAnswer, '답1', '내 답 유지');
 });
+
+test('정적 데이터가 원본: 정적 파일에 같은 행이 있는 수정본(userLines)은 올리지 않고, 고친 행·새 행·못 읽은 파일의 행은 올린다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const staticRows = [{ ref: 'Iliad 9.1', trans: 'a', words: [{ g: 'x' }] }, { ref: 'Iliad 9.2', trans: 'b', words: [{ g: 'y' }] }, { ref: 'Iliad 9.4', trans: 'c', words: [{ g: 'z' }] }];
+  const loadChapterScript = id => id === 'data-linesIliadZ' ? Promise.resolve(staticRows) : Promise.reject(new Error('없음'));
+  const jar = {}, A = makeDevice(env, jar, { loadChapterScript });
+  await signIn(A);
+  A.__idb.set('userLines', JSON.stringify({
+    linesIliadZ: {
+      'Iliad 9.1': { ref: 'Iliad 9.1', trans: '', words: [{ g: 'x' }], plain: true },        // 정적에 있는 원문만 → 올리지 않음
+      'Iliad 9.2': { ref: 'Iliad 9.2', trans: '내가 고침', words: [{ g: 'y' }] },             // 정적과 다르게 고친 행 → 올림
+      'Iliad 9.3': { ref: 'Iliad 9.3', trans: 'd', words: [{ g: 'w' }], plain: true },       // 정적에 없는 새 행 → 올림
+      'Iliad 9.4': { ref: 'Iliad 9.4', trans: 'c', words: [{ g: 'z' }] }                      // 정적과 똑같은 분석 행 → 올리지 않음
+    },
+    linesMissing: { 'Foo 1.1': { ref: 'Foo 1.1', trans: '', words: [], plain: true } }          // 정적 파일을 못 읽음 → 걸러내지 않고 올림
+  }));
+  const rows = (await A.SJ_sync.deviceRows()).filter(r => r.k.startsWith('userLines'));
+  assert.equal(JSON.stringify(rows.map(r => r.k.split('\u001f').slice(1).join('|')).sort()), JSON.stringify(['linesIliadZ|Iliad 9.2', 'linesIliadZ|Iliad 9.3', 'linesMissing|Foo 1.1']));
+  const r = await A.SJ_sync.uploadDevice();
+  assert.ok(!r.error, JSON.stringify(r));
+  assert.equal(A.__idb.has('userLines'), false, '올라간 뒤 기기의 수정본은 정적과 같은 것까지 함께 지운다');
+  const B = makeDevice(env, { cookie: jar.cookie }, { loadChapterScript });
+  B.localStorage.setItem('sjMig_m14ref1', '1'); B.localStorage.setItem('sjSyncOn', '1'); B.localStorage.setItem('sjSyncState', JSON.stringify({ cursor: 0 }));
+  await B.SJ_sync.now();
+  const got = JSON.parse(B.__ulStr || '{}');
+  assert.equal(JSON.stringify(Object.keys(got.linesIliadZ || {}).sort()), JSON.stringify(['Iliad 9.2', 'Iliad 9.3']));
+  assert.equal(got.linesIliadZ['Iliad 9.2'].trans, '내가 고침');
+  assert.ok(got.linesMissing && got.linesMissing['Foo 1.1']);
+});
