@@ -122,7 +122,7 @@ if (SITE) {
     const seg = u.replace(/\/$/, '').split('/'); const ui = UI_OF[seg[0]] ? UI_OF[seg.shift()] : '', r = seg.join('/');
     if (seg.length === 2 && /^\d+$/.test(seg[1])) return chapDate[`${ui}|${r}`] || '';
     if (seg.length === 1 && workDate[`${ui}|${r}`] !== undefined) return workDate[`${ui}|${r}`];
-    if (r === '' || r === 'library' || seg[0] === 'learn') return allDate;
+    if (r === '' || r === 'ko' || r === 'library' || seg[0] === 'learn') return allDate;
     if (fs.existsSync(path.join(ROOT, r + '.html'))) return maxD(GITDATE.get(r + '.html'), ui ? GITDATE.get(`i18n/pages/${ui}.json`) : '');
     return '';
   };

@@ -21504,7 +21504,7 @@ function merged(localV, serverV, v) {
   function outsideStep(sec) {
     var url = location.origin + '/shell.html?lang=' + (window.UI_LANG || 'ko') + '&acct=1', android = /Android/.test(navigator.userAgent);
     sec.appendChild(el('p', 'sj-ac-note', '이 앱 속 브라우저에서는 Google 로그인이 막혀요. Chrome이나 Safari에서 열면 로그인할 수 있어요.'));
-    if (android) sec.appendChild(btn('Chrome에서 열기', function () { location.href = 'intent://' + url.replace(/^https?:\/\//, '') + '#Intent;scheme=' + location.protocol.slice(0, -1) + ';package=com.android.chrome;end'; }, true));
+    if (android) sec.appendChild(btn('Chrome에서 열기', function () { location.href = 'intent://' + url.replace(/^https?:\/\//, '') + '#Intent;scheme=' + location.protocol.slice(0, -1) + ';package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(url) + ';end'; }, true));
     var field = document.createElement('input'); field.className = 'sj-ac-url'; field.readOnly = true; field.value = url; field.setAttribute('aria-label', T('링크 복사'));
     field.onfocus = function () { field.select(); };
     var copy = btn('링크 복사', function () {
@@ -23624,6 +23624,8 @@ html[lang="ko"] #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-lis
 /* 앱 속 브라우저에서 바깥 브라우저로 나가는 안내 */
 #sjAcct.sj-acct-pg .sj-ac-login p.sj-ac-note{margin:0 0 14px;font:14.5px/1.6 var(--sans);color:var(--text-sub);text-wrap:pretty}
 html[lang="ko"] #sjAcct.sj-acct-pg .sj-ac-login p.sj-ac-note{word-break:keep-all}
+#sjAcct.sj-acct-pg .sj-ac-login .sj-acct-btn.primary{justify-content:center;text-align:center}
+:root[data-theme="dark"] #sjAcct.sj-acct-pg .sj-ac-login .sj-acct-btn.primary+.sj-acct-btn.primary{background:none;color:var(--text-main);border:1px solid var(--border)}
 #sjAcct.sj-acct-pg .sj-ac-login .sj-ac-url{display:block;box-sizing:border-box;width:100%;margin:0 0 14px;padding:9px 10px;border:1px solid var(--border);border-radius:4px;background:none;color:var(--text-sub);font:13px var(--sans)}
 </style>
 <style id="sj-qs3-css">
