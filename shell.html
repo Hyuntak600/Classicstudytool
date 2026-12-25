@@ -26190,5 +26190,104 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     .observe(card, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden'] });
 })();
 </script>
+<script id="sj-vocab-info-js">
+/* 단어 정보 읽는 함수 (2026-12-25, 운영자 결정: 단어장에는 위치만 두고 뜻은 정적 데이터와 내가 쓴 칸에서 읽는다)
+   - 정적 데이터(AI 코딩)와 내가 직접 채운 칸(memof::<memoKey>::<칸>)을 합쳐 돌려준다. 어디에도 복사해 두지 않는다.
+   - 뜻 우선순위: 내가 쓴 것 → AI → (옛 단어장에 복사돼 있던 값, 정적 데이터를 못 읽을 때만). 채점 정답은 가진 것 전부를 인정한다.
+   - 책·장 연결은 STUDY_CHAPTERS(앱이 여는 장 목록)를 따른다. 장이 새로 등록되면 이 함수도 자동으로 그 장을 읽는다.
+   - 이 단계는 읽기만 한다. 단어장 저장 방식·점수·화면은 바꾸지 않는다. */
+(function () {
+  'use strict';
+  var OWN_FIELDS = ['pos', 'lemma', 'parse', 'meaning', 'reading', 'shift', 'role', 'func'];
+  var idxCache = {};   // dataVar → Promise<{ ref: words[] } | null>
+
+  function chapter(wk, bk) {
+    try { return STUDY_CHAPTERS.filter(function (c) { return c.workKey === wk && String(c.book) === String(bk); })[0] || null; } catch (e) { return null; }
+  }
+  // 이 책의 데이터 변수(예: 'linesIliad6'). 옛 표(VOCAB_LINE_SOURCES)가 있으면 그걸 먼저, 없으면 앱이 여는 장 목록에서 찾는다
+  function dataVar(wk, bk) {
+    var vs = null; try { vs = VOCAB_LINE_SOURCES[wk]; } catch (e) {}
+    if (vs && vs[bk]) return vs[bk];
+    var c = chapter(wk, bk); return c ? c.dataVar : null;
+  }
+  // 단어 하나의 메모 키(저장 키: memoc::… / 직접 채운 칸: memof::<이 값>::<칸>)
+  function memoKey(wk, bk, ref, wi) {
+    var c = chapter(wk, bk); return c ? 'memoc::' + c.containerId + '::' + ref + '::' + wi : null;
+  }
+  function lsGet(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  // 내가 직접 채운 칸(비어 있지 않은 것만)
+  function own(wk, bk, ref, wi) {
+    var mk = memoKey(wk, bk, ref, wi), o = {}; if (!mk) return o;
+    OWN_FIELDS.forEach(function (f) { var v = lsGet('memof::' + mk + '::' + f).trim(); if (v) o[f] = v; });
+    return o;
+  }
+  function lineIndex(wk, bk) {
+    var dv = dataVar(wk, bk); if (!dv) return Promise.resolve(null);
+    if (!idxCache[dv]) {
+      idxCache[dv] = Promise.resolve().then(function () { return loadChapterData(dv); }).then(function (arr) {
+        var m = {}; (arr || []).forEach(function (l) { if (l && l.ref) m[l.ref] = l.words || []; }); return m;
+      }).catch(function () { delete idxCache[dv]; return null; });
+    }
+    return idxCache[dv];
+  }
+  // 정적 데이터의 그 단어(없으면 null). 정적 파일이 고쳐져 위치 번호가 다른 단어를 가리키면(g 가 다르면) 같은 행에서 같은 글자의 단어를 찾는다(가장 가까운 것)
+  function ai(wk, bk, ref, wi, g) {
+    return lineIndex(wk, bk).then(function (m) {
+      var ws = m && m[ref]; if (!ws) return null;
+      var w = ws[wi];
+      if (g && (!w || w.g !== g)) {
+        var best = -1; ws.forEach(function (x, i) { if (x && x.g === g && (best < 0 || Math.abs(i - wi) < Math.abs(best - wi))) best = i; });
+        if (best >= 0) { moved(ref, wi, best); return ws[best]; }
+        return w && !g ? w : null;   // 글자가 어디에도 없으면 엉뚱한 단어의 뜻을 보이지 않는다
+      }
+      return w || null;
+    });
+  }
+  var movedLog = [];   // 위치가 옮겨진 단어 기록(점검용)
+  function moved(ref, from, to) { if (movedLog.length < 200) movedLog.push([ref, from, to]); }
+  function firstText() { for (var i = 0; i < arguments.length; i++) { var v = arguments[i]; if (typeof v === 'string' && v.trim()) return v.trim(); } return ''; }
+  function aiGloss(w) { return w ? firstText(w.gloss_kr, w.meaning, w.gloss) : ''; }
+  // 단어 하나의 모든 정보. item 은 단어장에 담긴 항목({ref, wIdx, g, savedAt, …} — 옛 복사본 필드가 있으면 마지막 대안으로 쓴다)
+  function resolve(wk, bk, item) {
+    var ref = item.ref, wi = item.wIdx, mine = own(wk, bk, ref, wi);
+    return ai(wk, bk, ref, wi, item && item.g).then(function (w) {
+      var a = w || {}, copy = item || {};
+      var gAi = aiGloss(w), gCopy = firstText(copy.gloss_kr), gMine = mine.meaning || '';
+      var gloss = gMine || gAi || gCopy;
+      var answers = []; [gMine, gAi, gCopy].forEach(function (x) { if (x && answers.indexOf(x) < 0) answers.push(x); });
+      return {
+        ref: ref, wIdx: wi, g: firstText(a.g, copy.g),
+        lemma: firstText(mine.lemma, a.lemma, copy.lemma), pos: firstText(mine.pos, a.pos, copy.pos),
+        parse: firstText(mine.parse, a.parse, copy.parse), principalParts: firstText(a.principalParts, copy.principalParts),
+        root: firstText(a.root, copy.root), gloss_kr: gloss, gloss_en: firstText(a.gloss_en, copy.gloss_en),
+        pinyin: firstText(a.pinyin, copy.pinyin), kr_reading: firstText(a.kr_reading, copy.kr_reading), simplified: firstText(a.simplified, copy.simplified),
+        own: mine, ai: w, answers: answers,
+        glossFrom: gMine ? 'own' : gAi ? 'ai' : gCopy ? 'copy' : null,
+        registered: !!gloss        // 뜻이 하나라도 있어야 등록된 단어(점수·복습·시험이 시작된다)
+      };
+    });
+  }
+  // 책 목록(작품·권)에 필요한 장을 미리 조금씩 불러 둔다(한 번에 몰리지 않게 순서대로)
+  function preload(pairs, onEach) {
+    var i = 0;
+    function next() {
+      if (i >= pairs.length) return Promise.resolve();
+      var p = pairs[i++];
+      return lineIndex(p[0], p[1]).then(function () { try { if (onEach) onEach(p); } catch (e) {} }).then(next);
+    }
+    return next();
+  }
+  // 단어 앞뒤 낱말(같은 행 안, 좌우 문맥 보기용)
+  function context(wk, bk, ref, wi, n) {
+    n = n || 4;
+    return lineIndex(wk, bk).then(function (m) {
+      var ws = m && m[ref]; if (!ws) return null;
+      return { ref: ref, left: ws.slice(Math.max(0, wi - n), wi).map(function (x) { return x && x.g; }), word: ws[wi] ? ws[wi].g : '',
+               right: ws.slice(wi + 1, wi + 1 + n).map(function (x) { return x && x.g; }) };
+    });
+  }
+  window.SJ_vinfo = { moved: function () { return movedLog.slice(); }, chapter: chapter, dataVar: dataVar, memoKey: memoKey, own: own, ai: ai, resolve: resolve, preload: preload, context: context, _reset: function () { idxCache = {}; } };
+})();
+</script>
 </body>
 </html>
