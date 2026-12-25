@@ -15,7 +15,7 @@
     "run_worker_first": ["/api/*"]
   },
   // 운영 공개 값(2026-12-21, Paddle 실제 계정).
-  "vars": { "APP_ENV": "production", "DEV_BULK_UNTIL": "1798172541917", "PADDLE_ENV": "live", "PADDLE_CLIENT_TOKEN": "live_d32f0978055beaa252577559417", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com", "PADDLE_PRICE_MONTH": "pri_01mabnk76sj1w70gekkks9d1n2", "PADDLE_PRICE_YEAR": "pri_01mabnk7g3yea2rjqfxdnh3hbm", "PADDLE_PRICE_MONTH_TRIAL": "pri_01mabnk8ekkn4phmeh1p05ymsr", "PADDLE_PRICE_YEAR_TRIAL": "pri_01mabnk9ebq85bs0rpn5cr6ba4", "FACEBOOK_APP_ID": "1724732225968241" },
+  "vars": { "APP_ENV": "production", "PADDLE_ENV": "live", "PADDLE_CLIENT_TOKEN": "live_d32f0978055beaa252577559417", "GOOGLE_CLIENT_ID": "612243739298-1itpb4s0769kojsi3h771jsi96smr16g.apps.googleusercontent.com", "PADDLE_PRICE_MONTH": "pri_01mabnk76sj1w70gekkks9d1n2", "PADDLE_PRICE_YEAR": "pri_01mabnk7g3yea2rjqfxdnh3hbm", "PADDLE_PRICE_MONTH_TRIAL": "pri_01mabnk8ekkn4phmeh1p05ymsr", "PADDLE_PRICE_YEAR_TRIAL": "pri_01mabnk9ebq85bs0rpn5cr6ba4", "FACEBOOK_APP_ID": "1724732225968241" },
   // 운영 비밀값: 미리보기와 같은 Secrets Store. Paddle 은 실제 계정 값(PADDLE_LIVE_*)을 코드가 쓰는 이름으로 묶는다.
   "secrets_store_secrets": [
     { "binding": "GOOGLE_CLIENT_SECRET", "store_id": "ec56083e50fb4e26a6a439a4571c00bd", "secret_name": "GOOGLE_CLIENT_SECRET" },
