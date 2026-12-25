@@ -26221,8 +26221,30 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 </script>
 <style id="sj-mobile-css">
 /* 휴대폰 손보기(2026-12-25) */
-/* 원어 가리기: 덮개가 뜻과 같은 칸에 놓여 글자가 겹쳤다 → 덮개는 원어 자리(첫 줄) */
-@media (max-width:720px){body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-hc.vp-hc-g{grid-row:1!important}}
+/* 단어장 눌러서 보기(운영자 2026-12-25 "데스크톱처럼"): 휴대폰에서도 원어 | 뜻 나란히. 덮개는 가려진 글 위에 그대로 덮여, 눌러도 자리가 안 바뀐다 */
+@media (max-width:720px){
+  html body #view-vocab-work .vp-row:has(>.vp-hc){grid-template-columns:22px minmax(0,1fr) minmax(0,1.25fr) 56px!important;gap:0 10px!important;align-items:center}
+  html body #view-vocab-work .vp-row:has(>.vp-hc)::before{grid-column:1!important;grid-row:1!important}
+  html body #view-vocab-work .vp-row:has(>.vp-hc)>:nth-child(2){grid-column:2!important;grid-row:1!important;min-width:0}
+  html body #view-vocab-work .vp-row:has(>.vp-hc)>:nth-child(3){grid-column:3!important;grid-row:1!important;min-width:0}
+  html body #view-vocab-work .vp-row:has(>.vp-hc)>.vp-sc{grid-column:4!important;grid-row:1!important}
+  #view-vocab-work .vp-hc{display:grid;align-self:stretch;align-content:stretch}
+  #view-vocab-work .vp-hc>*{grid-area:1/1}
+  html body #view-vocab-work .vp-hc>div[hidden]{display:block!important;visibility:hidden;align-self:center}
+  html body #view-vocab-work .vp-hc>div:not([hidden]){align-self:center}
+  html body #view-vocab-work .vp-row .vp-hc>.vp-cover{height:100%;min-height:44px;padding:0 6px;text-align:center}
+}
+@media (max-width:420px){html body #view-vocab-work .vp-row:has(>.vp-hc) .vp-g{font-size:18px!important}}
+@media (max-width:359px){
+  html body #view-vocab-work .vp-row:has(>.vp-hc){gap:0 7px!important}
+  html body #view-vocab-work .vp-row:has(>.vp-hc) .vp-g{font-size:17px!important}
+  html body #view-vocab-work .vp-row:has(>.vp-hc) .vp-m{font-size:14px!important}
+}
+/* 연습하기 | 시험보기: 글씨를 키우고 단추 가운데에 */
+html body #view-vocab-work .vw-actions.vw-seg>button,html body #view-vocab-work .vw-actions.vw-seg>#vwPracticeBtn{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;font-size:15px!important}
+@media (max-width:720px){
+  html body #view-vocab-work .vw-actions.vw-seg>button,html body #view-vocab-work .vw-actions.vw-seg>#vwPracticeBtn{height:42px!important;min-height:42px!important;font-size:16px!important}
+}
 /* 머리줄: 좁은 화면에서 검색을 돋보기로 바꾸는 규칙이 글자 크기 !important 에 져서 글자가 겹쳤다 */
 html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-size:0!important;padding:0!important}
 @media (max-width:359px){
@@ -26257,6 +26279,9 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
 @media (min-width:641px) and (max-width:799px){.study-view:not(.split-pane){padding-right:56px}}
 /* 어두운 화면: 내 계정 화면 바깥에 옛 창 테두리가 한 겹 더 보이던 것 */
 :root[data-theme="dark"] #sjAcct.sj-acct-pg{border:0}
+@media (max-width:359px){
+  html body #view-vocab-work .vw-actions.vw-seg>button,html body #view-vocab-work .vw-actions.vw-seg>#vwPracticeBtn{font-size:14px!important;padding:0 6px!important;white-space:nowrap}
+}
 #view-hub .uv-hub-sub{word-break:keep-all}
 </style>
 </body>
