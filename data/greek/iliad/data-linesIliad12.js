@@ -35804,8 +35804,8 @@ window.__RAW_CHAPTER_DATA['data-linesIliad12'] = [
         "pos": "부사",
         "lemma": "ὣς",
         "parse": "adv.",
-        "gloss_kr": "@사전",
-        "gloss_en": "@사전",
+        "gloss_kr": "그처럼",
+        "gloss_en": "so, thus",
         "syntax": "@사전",
         "background": "@사전",
         "etymology": ""
@@ -35815,8 +35815,8 @@ window.__RAW_CHAPTER_DATA['data-linesIliad12'] = [
         "pos": "소사",
         "lemma": "ἄρα",
         "parse": "particle",
-        "gloss_kr": "@사전",
-        "gloss_en": "@사전",
+        "gloss_kr": "과연, 바로",
+        "gloss_en": "then, just so",
         "syntax": "@사전",
         "background": "@사전",
         "etymology": "ἄρα는 확정된 PIE 재구형이 없는 소사로, ἀραρίσκω(맞추다)와 같은 어근 *h₂er-(맞추다)에서 나왔다는 설이 있다. 이 경우 ‘꼭 들어맞게’라는 뜻에서 ‘그렇다면, 과연’이라는 추론·확인의 표지가 된 것이다. 같은 어근에 속하는 것으로 보는 라틴어 ars·artus와 산스크리트어 ṛtá가 있으나 ἄρα와의 직접 연결은 확정적이지 않다. 호메로스에서는 ἄρ와 후접형 ῥά로도 나타나며 운율에 따라 고르고, 현대 그리스어 άρα는 ‘그러므로’의 뜻으로 쓰인다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
@@ -35871,8 +35871,8 @@ window.__RAW_CHAPTER_DATA['data-linesIliad12'] = [
         "pos": "접속사",
         "lemma": "δέ",
         "parse": "conj.",
-        "gloss_kr": "@사전",
-        "gloss_en": "@사전",
+        "gloss_kr": "그리고, 그러나",
+        "gloss_en": "and, but",
         "syntax": "@사전",
         "background": "@사전",
         "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."

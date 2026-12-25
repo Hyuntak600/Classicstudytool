@@ -15312,6 +15312,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "lemma": "ἄν",
     "parse": "modal particle",
     "gloss_kr": "(목적)",
+    "gloss_en": "(would, in order to: modal particle)",
     "syntax": "목적절의 가정법에 붙는다. [CP ὡς [ἄν] …]다. 헤로도토스에 흔한 결합이다.",
     "background": "ὡς ἄν + 가정법은 목적을 나타낸다. 아티카 산문에서는 덜 흔하다. 문법의 특징이다.",
     "etymology": "PIE *an 계열의 소사다. 라틴어 an과 고트어 an이 비교형이다. 가능·불확정의 뜻을 준다. 현대 그리스어 αν('만약')에 남아 있다(Beekes, EDG s.v. ἄν)."
@@ -29578,6 +29579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "lemma": "μέν",
     "parse": "particle",
     "gloss_kr": "한편",
+    "gloss_en": "on the one hand",
     "syntax": "뒤의 δὲ와 짝이 되어 단계를 나눈다. [CP ὁρμᾶσθαι [μέν] … πιστεύοντα δὲ …]다. 상관이다.",
     "background": "출발과 배 선택을 나란히 놓는다. 이야기의 단계 표시다. 정연하다.",
     "etymology": "(1.1.1의 μέν 항목 참조.)"
