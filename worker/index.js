@@ -217,13 +217,13 @@ async function me(request, env) {
 }
 
 // 닉네임: 사용자가 직접 정하는 표시 이름. 앞뒤 공백·제어 문자 없애고 20자(코드 포인트)까지, 비우면 지움
-export function cleanNickname(v) {
+export function cleanNickname(v, max = 20) {
   if (typeof v !== 'string') return null;
   const t = v.replace(/[\u0000-\u001f\u007f-\u009f\u200b\u200e\u200f\ufeff\u2028-\u202e\u2066-\u2069]/g, '').replace(/\s+/g, ' ').trim();
   if (!t) return '';
   // 글자 수는 화면에 보이는 글자 단위로(이모지·결합 문자도 한 글자). 그 밖의 유니코드는 무엇이든 받는다
   const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(t), x => x.segment) : Array.from(t);
-  return seg.slice(0, 20).join('').trim();
+  return seg.slice(0, max).join('').trim();
 }
 // 닉네임 = 아이디(2026-12-22): 처음 한 번만 정하고, 다른 사람과 겹칠 수 없다(대소문자·공백·전각/반각 차이도 같은 것으로 봄).
 // 아이디 칸에 비밀값 DEV_CODE(24자 이상)를 넣으면 개발자 계정이 된다(늘 Pro). 그 글자는 어디에도 저장하지 않는다.
@@ -244,6 +244,7 @@ async function setNickname(request, env) {
   }
   const n = cleanNickname(raw), key = n ? nickKey(n) : '';
   if (Array.from(key).length < 2) return json({ error: 'short' }, 400);
+  if (n !== cleanNickname(raw, Infinity)) return json({ error: 'long' }, 400);   // 말없이 잘라서 정하면 바꿀 수 없으니 다시 쓰게 한다
   if (RESERVED.has(key) || key.startsWith('dev:')) return json({ error: 'reserved' }, 409);
   if (await env.DB.prepare('SELECT 1 AS x FROM users WHERE nick_key = ?').bind(key).first()) return json({ error: 'taken' }, 409);
   try {

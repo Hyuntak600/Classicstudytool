@@ -21231,7 +21231,8 @@ function merged(localV, serverV, v) {
     else if (!r || r.error) notify(uploadFailText(r));
     else if (r.skipped && r.skipped.length) notify(F('{0}개는 서버가 받지 않아 건너뛰었어요. 나머지는 올렸어요.', r.skipped.length) + ' ' + F('(건너뛴 것: {0})', (r.skippedInfo || []).slice(0, 2).map(function (x) { return x.k + ' ' + x.n + '자 ' + x.why; }).join(', ') || '?'));
     else notify(r.cleared ? '올렸어요. 올라간 자료는 이 기기에서 지웠어요.' : '올렸어요.');
-    try { var v = document.getElementById('view-account'); if (v && v.classList.contains('active') && dlg) render(true); } catch (e) {}
+    // 닉네임을 쓰는 중에는 다시 그리지 않는다(칸이 새로 만들어지면 쓰던 글이 사라진다)
+    try { var v = document.getElementById('view-account'); if (v && v.classList.contains('active') && dlg && !dlg.querySelector('.sj-nick')) render(true); } catch (e) {}
   }
   var asking = false;
   function maybeAskUpload() {   // 로그인 뒤 처음 서버와 맞춘 다음, 이 기기 자료가 있으면 한 번만 묻는다
@@ -21482,7 +21483,7 @@ function merged(localV, serverV, v) {
     var b = el('button', 'sj-acct-btn primary', '정하기'); b.type = 'submit';
     f.appendChild(i); f.appendChild(b); box.appendChild(f);
     var msg = el('p', 'sj-acct-sync err'); msg.setAttribute('role', 'status'); msg.hidden = true; box.appendChild(msg);
-    var ERR = { taken: '이미 쓰는 닉네임이에요.', short: '두 글자 이상 써 주세요.', reserved: '쓸 수 없는 닉네임이에요.' };
+    var ERR = { taken: '이미 쓰는 닉네임이에요.', short: '두 글자 이상 써 주세요.', long: '닉네임은 20자까지 쓸 수 있어요.', reserved: '쓸 수 없는 닉네임이에요.' };
     f.onsubmit = function (e) {
       e.preventDefault(); b.disabled = true; msg.hidden = true;
       api('POST', '/api/me/nickname', { nickname: i.value }).then(function (j) {
@@ -23397,10 +23398,10 @@ dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;
 </style>
 <style id="sj-acct3-css">
 /* 내 계정: 닉네임 칸, 동기화 결과 줄 (2026-12-21) */
-#sjAcct .sj-nick{display:flex;gap:8px;margin:0 0 14px}
-#sjAcct .sj-nick input{flex:1;min-width:0;height:38px;padding:0 12px;border:1px solid var(--border,rgba(255,255,255,.2));border-radius:4px;background:transparent;color:inherit;font:15px var(--sans)}
+/* 닉네임 칸은 한 줄 전체, 단추는 그 아래: 옆에 두면 단추(width:100%)가 칸을 밀어 폭이 26px 이 됐다(2026-12-25). 16px 미만이면 아이폰이 화면을 확대한다 */
+#sjAcct .sj-nick{display:flex;flex-direction:column;margin:0 0 14px}
+#sjAcct .sj-nick input{box-sizing:border-box;width:100%;min-width:0;height:48px;padding:0 14px;border:1px solid var(--border,rgba(255,255,255,.2));border-radius:8px;background:transparent;color:inherit;font:16px var(--sans)}
 #sjAcct .sj-nick input:focus{outline:none;border-color:currentColor}
-#sjAcct .sj-nick .sj-acct-btn{width:auto;margin:0;padding:0 16px;height:38px}
 #sjAcct .sj-acct-sync{margin:8px 0 0;font:13px/1.5 var(--sans);color:var(--text-sub,#A8A299)}
 #sjAcct .sj-acct-sync.err{color:#E0A39A}
 #sjAcct .sj-acct-btn:disabled{opacity:.6;cursor:progress}

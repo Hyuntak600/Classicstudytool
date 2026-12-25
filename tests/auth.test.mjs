@@ -215,7 +215,7 @@ test('개발자 계정: 아이디 칸에 DEV_CODE 를 넣으면 늘 Pro, 코드�
   };
   const d = await login('g-dev', e);
   const near = await (await d.post({ nickname: code.slice(0, -1) + 'x' })).json();
-  assert.equal(near.dev, undefined, '한 글자 다르면 개발자 계정 아님(그냥 닉네임, 20글자까지)'); assert.equal(near.nickname, code.slice(0, 20));
+  assert.equal(near.dev, undefined, '한 글자 다르면 개발자 계정 아님'); assert.equal(near.error, 'long', '20글자를 넘으면 잘라서 정하지 않고 돌려보냄');
   const d2 = await login('g-dev2', e);
   assert.deepEqual(await (await d2.post({ nickname: ' ' + code + ' ' })).json(), { nickname: null, dev: true });
   const me = await d2.me();
