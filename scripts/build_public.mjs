@@ -145,7 +145,7 @@ if (SITE) {
   console.warn('SITE_URL 이 없어 canonical·sitemap.xml 을 만들지 않았습니다.');
 }
 // _redirects(Cloudflare 정적 파일 규칙): 장 단위 정적 페이지가 없는 8개 언어의 /<언어>/<작품>/<권>/ 은 그 언어 앱의 같은 권으로 보낸다(302, 사이트맵에는 없음).
-// 한국어는 뿌리 경로라 /ko/... 로 들어오면 뿌리로 옮긴다. 정적 파일 전체를 shell.html 로 받는 SPA 방식(/* /shell.html 200)은 쓰지 않는다:
+// 한국어는 뿌리 경로라 /ko/... 로 들어오면 뿌리로 옮긴다(첫 화면 /ko/ 만 제 페이지가 있어 그대로 둔다, 2026-12-25). 정적 파일 전체를 shell.html 로 받는 SPA 방식(/* /shell.html 200)은 쓰지 않는다:
 // shell.html 의 상대 경로(data/·i18n/·img/)가 깊은 주소에서 깨지고, 없는 주소가 모두 200 이 되어 Search Console 에 '소프트 404' 로 잡힌다
 const FULL_DIRS = new Set(['en']);
 // 자동 요청 파일 별칭(2026-12-23): 아이폰 사파리·메신저 링크 미리보기·구형 브라우저가 <link> 와 상관없이 뿌리에서 찾는 파일. 404 가 쌓이지 않게 같은 파일을 뿌리에도 둔다
@@ -157,7 +157,7 @@ fs.writeFileSync(path.join(OUT, 'browserconfig.xml'), '<?xml version="1.0" encod
 // 참고(2026-12-23 운영 확인): /de/img/… 같은 에셋 경로는 아래 /<언어>/:work/:n 규칙이 받아 앱으로 302 된다. 그 앞에 /<언어>/img/* 301 규칙을 둬도 운영(Cloudflare)은 :work/:n 쪽을 먼저 적용해서 소용이 없었다. 404 가 아니라 302 이고 사용자 화면에는 영향이 없어 그대로 둔다
 // /<언어>/learn (끝에 learn 만) 은 서재 목록으로
 const learnRules = PLANGS.map(([, dir]) => `/${dir}/learn /${dir}/library/ 301\n/${dir}/learn/ /${dir}/library/ 301`).join('\n') + '\n/learn /library/ 301\n/learn/ /library/ 301';
-fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n' + learnRules + '\n'
+fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/:a /:a 301\n/ko/:a/* /:a/:splat 301\n' + learnRules + '\n'
   + PLANGS.filter(([, dir]) => !FULL_DIRS.has(dir)).map(([ui, dir]) => `/${dir}/:work/:n/ /shell.html?lang=${ui}#/:work/:n 302\n/${dir}/:work/:n /shell.html?lang=${ui}#/:work/:n 302`).join('\n') + '\n');
 // _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 scripts/csp.mjs 한 곳에서 정한다(인라인 스크립트가 많아 'unsafe-inline' 은 남기고 나가는 길을 좁힘)
 fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n  Content-Security-Policy: ' + CSP + '\n/version.json\n  Cache-Control: no-store\n/fonts/*.woff2\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n');   // 글꼴 조각 이름은 내용이 바뀌면 바뀐다
