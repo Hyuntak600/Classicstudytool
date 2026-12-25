@@ -10852,7 +10852,7 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
     m.innerHTML = '<div class="sm-h"></div>'; m.firstChild.textContent = heading;
     STUDY_CHAPTERS.forEach(ch => {
       if (exclude.indexOf(ch.viewId) >= 0) return;
-      const b = document.createElement('button'); b.type = 'button'; b.textContent = label(ch.viewId) + (notes && notes[ch.viewId] ? '  (' + notes[ch.viewId] + ')' : '');
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = label(ch.viewId) + (notes && notes[ch.viewId] ? '  (' + SJ_t(notes[ch.viewId]) + ')' : '');
       b.addEventListener('click', () => { closeMenu(); onPick(ch.viewId); });
       m.appendChild(b);
     });
