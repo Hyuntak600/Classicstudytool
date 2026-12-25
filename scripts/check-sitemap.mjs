@@ -8,7 +8,7 @@ const DATA = path.join(ROOT, 'data');
 const SITEMAP_DIR = path.resolve(process.argv[2] || path.join(ROOT, 'public'));
 const OUTPUT = path.join(ROOT, 'docs', 'sitemap-check.md');
 const LANG_DIRS = ['en', 'zh', 'zh-hant', 'es', 'pt', 'ru', 'de', 'fr', 'it'];
-const SPECIAL_PAGES = new Set(['library', 'shell', 'about', 'privacy', 'contact', 'terms', 'refund', 'security']);
+const SPECIAL_PAGES = new Set(['ko', 'library', 'shell', 'about', 'privacy', 'contact', 'terms', 'refund', 'security']);
 const fileCache = new Map();
 const catalog = JSON.parse(fs.readFileSync(path.join(DATA, 'catalog.json'), 'utf8'));
 
