@@ -6128,7 +6128,7 @@ function loadChapterScript(fileId) {
     if (raw[bookId] && !raw[fileId]) { delete raw[bookId]; delete __chapterScriptPromises[bookId]; }   // 데이터를 비운 뒤 다시 읽기
     return loadScriptFile(bookId).then(() => {
       const data = window.__RAW_CHAPTER_DATA[fileId];
-      if (!data) throw new Error(resolveDataUrl(bookId) + ' 에 ' + fileId + ' 가 없습니다.');
+      if (!data) throw new Error(SJ_f('{0} 에 {1} 가 없습니다.', resolveDataUrl(bookId), fileId));
       return data;
     });
   };
@@ -6150,7 +6150,7 @@ function loadScriptFile(fileId) {
   if (__chapterScriptPromises[fileId]) return __chapterScriptPromises[fileId];
 
   const url = resolveDataUrl(fileId);
-  const fail = () => new Error(url + ' 파일을 찾을 수 없거나 불러오지 못했습니다. shell.html과 같은 위치에 data 폴더가 있는지 확인하세요.');
+  const fail = () => new Error(SJ_f('{0} 파일을 찾을 수 없거나 불러오지 못했습니다. shell.html과 같은 위치에 data 폴더가 있는지 확인하세요.', url));
   const done = (resolve, reject) => {
     const data = window.__RAW_CHAPTER_DATA && window.__RAW_CHAPTER_DATA[fileId];
     if (!data) reject(new Error(url + ' 를 불러왔지만 __RAW_CHAPTER_DATA[\'' + fileId + '\']가 비어 있습니다.'));
@@ -7453,6 +7453,11 @@ async function migrateVocabParseData() {
           item.root = w.root;
           changed = true;
         }
+        // 영어 뜻이 나중에 채워진 데이터(한문 등): 예전에 저장한 단어에도 넣는다
+        if (!SJ_noKo(item.gloss_en) && SJ_noKo(w.gloss_en)) {
+          item.gloss_en = w.gloss_en;
+          changed = true;
+        }
       });
     }
   }
@@ -7461,6 +7466,7 @@ async function migrateVocabParseData() {
     Object.keys(cur).forEach(wk => Object.keys(cur[wk] || {}).forEach(b => (cur[wk][b] || []).forEach(it => {
       const src = ((data[wk] || {})[b] || []).find(x => x.ref === it.ref && x.wIdx === it.wIdx); if (!src) return;
       ['parse', 'principalParts', 'root'].forEach(f => { if (it[f] === undefined && src[f] !== undefined) it[f] = src[f]; });
+      if (!SJ_noKo(it.gloss_en) && SJ_noKo(src.gloss_en)) it.gloss_en = src.gloss_en;
     })));
     saveVocabDataObj(cur);
   }
@@ -7491,6 +7497,10 @@ async function migrateQuizSessionParseData() {
           }
           if (r.principalParts === undefined && w.principalParts !== undefined) {
             r.principalParts = w.principalParts;
+            changed = true;
+          }
+          if (!SJ_noKo(r.gloss_en) && SJ_noKo(w.gloss_en)) {
+            r.gloss_en = w.gloss_en;
             changed = true;
           }
         });
@@ -7838,7 +7848,7 @@ function renderVocabWordRows(list, workKey, book) {
         '<span class="vocab-word-ref">' + fmtRef(item.ref, workKey, book) + '</span>' +
       '</button>' +
       '<button type="button" class="vocab-word-gloss vocab-word-toggle">' +
-        '<span class="vocab-word-toggle-icon"></span><span class="vocab-word-toggle-text">' + ((window.UI_LANG || 'ko') !== 'ko' && sv.gloss_en ? sv.gloss_en : (sv.gloss_kr || '') + glossEn) + '</span>' +
+        '<span class="vocab-word-toggle-icon"></span><span class="vocab-word-toggle-text">' + ((window.UI_LANG || 'ko') !== 'ko' ? SJ_safeRich(glossFullText(item)) : (sv.gloss_kr || '') + glossEn) + '</span>' +
       '</button>';
     wireMemToggleRow(workKey, book, item, row);
     container.appendChild(row);
@@ -8065,7 +8075,7 @@ function renderFlashModalCard() {
   if (item.principalParts) {
     answerHtml += '<span class="vocab-flash-modal-parse">주요형 · ' + SJ_safeRich(gramL(item.principalParts)) + '</span>';
   }
-  const lemmaText = item.lemma || '';
+  const lemmaText = SJ_lemL(item.lemma);
   const showLemma = lemmaText && lemmaText !== mainText && lemmaText !== answerText;
   if (showLemma) {
     answerHtml += '<span class="vocab-flash-modal-parse">원형 · ' + SJ_safeRich(lemmaText) + '</span>';
@@ -8564,11 +8574,12 @@ function openQuizSessionDetail(workKey, book, session, sessionNum, workLabel, ch
       // 그 사이 단어장에서 정보를 수정했다면 최신 정보(원형 포함)로 보여준다.
       const word = wrongOnly ? wrongWordFromResult(workKey, book, r, vocabListForLookup) : null;
       const g = word ? word.g : r.g;
-      const glossEnText = word ? word.gloss_en : r.gloss_en;
-      const glossKrText = ((window.UI_LANG || 'ko') !== 'ko' && glossEnText) ? '' : ((word ? word.gloss_kr : r.gloss_kr) || '');   // 한국어가 아닌 화면: 영어 뜻만
+      const foreign = (window.UI_LANG || 'ko') !== 'ko';
+      const glossEnText = foreign ? SJ_safeRich(glossFullText(wrongWordFromResult(workKey, book, r, vocabListForLookup || getVocabList(workKey, book)))) : (word ? word.gloss_en : r.gloss_en);
+      const glossKrText = foreign ? '' : ((word ? word.gloss_kr : r.gloss_kr) || '');   // 한국어가 아닌 화면: 영어 뜻만
       const parseText = window.SJ_gramL ? SJ_gramL(word ? word.parse : r.parse) : (word ? word.parse : r.parse);
       const ppartsText = window.SJ_gramL ? SJ_gramL(word ? word.principalParts : r.principalParts) : (word ? word.principalParts : r.principalParts);
-      const lemmaText = word ? word.lemma : null;
+      const lemmaText = word ? SJ_lemL(word.lemma) : null;
 
       const row = document.createElement('div');
       row.className = 'quiz-detail-item';
@@ -8622,7 +8633,7 @@ function openQuizSessionDetail(workKey, book, session, sessionNum, workLabel, ch
 
 function openVocabQuizHome(workKey, book, workLabel, chapterLabel) {
   const wrongCounts = getVocabWrongCounts(workKey, book);
-  const allWords = getVocabList(workKey, book).slice().sort((a, b) => a.savedAt - b.savedAt);
+  const allWords = getVocabList(workKey, book).filter(w => !(window.SJ_vinfo && SJ_vinfo.unreg(workKey, book, w))).sort((a, b) => a.savedAt - b.savedAt);   // 미등록 단어는 뜻을 채워 등록해야 시험에 나온다(운영자 2026-12-25)
   const wrongWordCount = allWords.filter(w => (wrongCounts[w.ref + '::' + w.wIdx] || 0) > 0).length;
 
   // 사용자가 "단어 범위" 버튼으로 특정 단어들만 골랐다면 그 안에서만 출제한다. null이면 전체.
@@ -8865,7 +8876,7 @@ function renderQuizQuestion() {
     answerHtml += '<span class="quiz-answer-parse">문법 분석 · ' + SJ_safeRich(gramL(w.parse)) + '</span>';
   }
   // 원형(사전형)이 있고 이미 화면에 표시된 내용과 다르면 항상 같이 보여준다
-  const lemmaText = w.lemma || '';
+  const lemmaText = SJ_lemL(w.lemma);
   const showLemma = lemmaText && lemmaText !== mainText && lemmaText !== answerText;
   if (showLemma) {
     answerHtml += '<span class="quiz-answer-parse">원형 · ' + SJ_safeRich(lemmaText) + '</span>';
@@ -9192,8 +9203,21 @@ setupBetaCodeInput(document.getElementById('quizAnswerInput'));
 
 /* ---------- 책장 스파인 토글 ---------- */
 // 한국어 뜻 + (영어 뜻) 형태로 합쳐주는 공통 헬퍼 (플래시카드/시험 화면에서 공용으로 사용)
+function SJ_noKo(s) { s = s == null ? '' : String(s); return /[가-힣]|@사전/.test(s) ? '' : s; }
+function SJ_myMeaning(item) {   // 단어 창의 '뜻' 칸에 직접 적어 둔 글(memof::…::행::위치::meaning)
+  try {
+    const tail = '::' + item.ref + '::' + item.wIdx + '::meaning';
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.indexOf('memof::') === 0 && k.endsWith(tail)) return localStorage.getItem(k) || ''; }
+  } catch (e) {}
+  return '';
+}
+function SJ_lemL(t) {   // 원형: 데이터에 섞인 한국어 문법 설명(예: 호메로스式 속격)은 한국어가 아닌 화면에서 영어로
+  if (!t || (window.UI_LANG || 'ko') === 'ko') return t || '';
+  return window.SJ_gramL ? SJ_gramL(t) : SJ_noKo(t);
+}
 function glossFullText(item) {
-  if ((window.UI_LANG || 'ko') !== 'ko' && item.gloss_en) return item.gloss_en;   // 한국어가 아닌 화면: 영어 뜻이 있으면 그것만 (없으면 한국어 뜻이라도)
+  // 한국어가 아닌 화면에는 한국어 뜻을 내지 않는다(2026-12-25): 영어 뜻 → 직접 적은 뜻 → 한글 없는 뜻 → '—'
+  if ((window.UI_LANG || 'ko') !== 'ko') return SJ_noKo(item.gloss_en) || SJ_myMeaning(item) || SJ_noKo(item.gloss_kr) || '—';
   return (item.gloss_kr || '') + (item.gloss_en ? ' (' + item.gloss_en + ')' : '');
 }
 
@@ -9249,7 +9273,7 @@ function exportAllData() {
   try { localStorage.setItem('lastBackupAt', String(Date.now())); } catch (e) {}
   updateBackupHint();
   const el = document.getElementById('backupLast');
-  if (el) el.textContent += ' · 방금 내보낸 파일: ' + sum.text + ' (' + fmtSize(sum.total) + '). 파일이 내려받기 폴더에 저장됐는지 꼭 확인하세요.';
+  if (el) el.textContent += ' · ' + SJ_f('방금 내보낸 파일: {0} ({1}). 파일이 내려받기 폴더에 저장됐는지 꼭 확인하세요.', sum.text, fmtSize(sum.total));
 }
 
 function updateBackupHint() {
@@ -9257,7 +9281,7 @@ function updateBackupHint() {
   let t = 0; try { t = parseInt(localStorage.getItem('lastBackupAt') || '0', 10); } catch (e) {}
   if (!t) { el.textContent = '아직 백업한 적이 없어요.'; return; }
   const d = Math.floor((Date.now() - t) / 86400000);
-  el.textContent = '마지막 백업: ' + (d <= 0 ? '오늘' : d + '일 전') + (d >= 14 ? ' — 오래됐어요, 한 번 더 백업해 두세요.' : '');
+  el.textContent = (d <= 0 ? SJ_t('마지막 백업: 오늘') : SJ_f('마지막 백업: {0}일 전', d)) + (d >= 14 ? SJ_t(' — 오래됐어요, 한 번 더 백업해 두세요.') : '');
   try { const u = lsUsage(), lim = LS_FREE_MEASURED != null ? u.total + LS_FREE_MEASURED : LS_LIMIT_GUESS, pct = Math.round(u.total / lim * 100); if (pct >= 80) el.textContent += ' ' + SJ_f('⚠ 저장 공간 {0}% 사용 중 — 지금 내보내기를 권해요.', pct); } catch (e) {}
 }
 
@@ -9305,7 +9329,7 @@ function importAllData(file) {
     if (window.SJ_ilref && !(SJ_ilref.FLAG in data)) { if (SJ_ilref.needs(data)) { const nd = SJ_ilref.rewriteMap(data); Object.keys(data).forEach(k => delete data[k]); Object.assign(data, nd); } data[SJ_ilref.FLAG] = '1'; }
     const sum = summarizeBackupData(data);
     if (!sum.keys) { SJ_notify('백업 파일에 가져올 내용이 없어요.'); return; }
-    const when = parsed.exportedAt ? new Date(parsed.exportedAt).toLocaleString('ko-KR') : '날짜 정보 없음';
+    const when = parsed.exportedAt ? new Date(parsed.exportedAt).toLocaleString(window.UI_LANG || 'ko') : SJ_t('날짜 정보 없음');
     const head = SJ_f('백업 파일: {0}\n내용: {1} ({2})', when, sum.text, fmtSize(sum.total)) + '\n\n';
     const merge = confirm(head + '[확인] 병합: 이 기기의 데이터는 그대로 두고 백업 내용을 합칩니다 (기기 간 옮길 때 추천)\n[취소] 다음 단계에서 "전체 대체"를 고를 수 있습니다');
     if (!merge && !confirm(head + '이 기기의 단어장·시험 기록·메모가 백업 파일 내용으로 모두 대체됩니다.\n(대체 전에 지금 데이터를 안전 백업 파일로 먼저 내려받아요.) 계속할까요?')) return;
@@ -9331,14 +9355,14 @@ function importAllData(file) {
       }
     } catch (e) {
       const ok = restoreLS(snap);
-      SJ_notify('가져오는 중 저장 공간이 부족하거나 문제가 생겼어요. ' + (ok ? '가져오기 전 상태로 되돌렸어요. 필요 없는 메모·수정분 백업을 정리한 뒤 다시 시도하세요.' : '되돌리기에도 실패했어요. 방금 내려받은 안전 백업 파일을 다시 가져와 주세요.'));
+      SJ_notify(SJ_t('가져오는 중 저장 공간이 부족하거나 문제가 생겼어요.') + ' ' + SJ_t(ok ? '가져오기 전 상태로 되돌렸어요. 필요 없는 메모·수정분 백업을 정리한 뒤 다시 시도하세요.' : '되돌리기에도 실패했어요. 방금 내려받은 안전 백업 파일을 다시 가져와 주세요.'));
       return;
     }
     const finish = () => { SJ_notify(SJ_f('가져오기가 완료되었습니다 ({0}). 페이지를 새로고침합니다.', sum.text)); setTimeout(() => location.reload(), 1600); };
     // 암기 점수: 백업에 있으면 합치거나 바꾸고, 점수 없는 예전 백업으로 전체를 바꿨으면 비워서 다시 열 때 예전 자료에서 새로 옮긴다
     const scP = !window.SJ_score ? Promise.resolve() : typeof data.vocabScore === 'string' ? SJ_score.importStr(data.vocabScore, merge) : merge ? Promise.resolve() : SJ_score.reset();
     scP.catch(e => console.warn('[srs] 백업 점수 가져오기 실패', e)).then(() => {
-      if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => SJ_notify('수정본(IndexedDB)을 가져오지 못했어요: ' + (e && e.message ? e.message : e) + '\n나머지 내용은 가져왔어요.'));
+      if (data[USER_LINES_KEY]) __ulImport(data[USER_LINES_KEY], merge).then(finish).catch(e => SJ_notify(SJ_f('수정본(IndexedDB)을 가져오지 못했어요: {0}', e && e.message ? e.message : e) + '\n' + SJ_t('나머지 내용은 가져왔어요.')));
       else finish();
     });
   };
@@ -9863,12 +9887,12 @@ function buildBookGrid(containerId, total, readyViewMap, workName, accentKey) {
     tile.className = 'mac-tile' + (textOnly ? ' src' : (isReady ? ' ready' : ''));
     if (isReady && !textOnly) tile.dataset.view = readyViewMap[n];
     tile.textContent = n;
-    tile.setAttribute('aria-label', workName + ' ' + n + unit + (textOnly ? ' (원문)' : (isReady ? ' (학습 가능)' : ' (준비 중)')));
+    tile.setAttribute('aria-label', SJ_t(workName + ' ' + n + unit) + ' ' + SJ_t(textOnly ? '(원문)' : (isReady ? '(학습 가능)' : '(준비 중)')));
     tile.addEventListener('click', () => isReady ? showStudyView(readyViewMap[n]) : openBookFromFile(accentKey, n, workName, tile));
     const apo = APOCRYPHA_CH[accentKey] && APOCRYPHA_CH[accentKey][n];
-    if (apo) { tile.classList.add(apo === 'all' ? 'apo' : 'apo-part'); tile.title = apo === 'all' ? '외경' : '일부 외경: ' + apo; tile.setAttribute('aria-label', tile.getAttribute('aria-label') + (apo === 'all' ? ' · 외경' : ' · 일부 외경')); }
+    if (apo) { tile.classList.add(apo === 'all' ? 'apo' : 'apo-part'); tile.title = apo === 'all' ? '외경' : '일부 외경: ' + apo; tile.setAttribute('aria-label', tile.getAttribute('aria-label') + ' · ' + SJ_t(apo === 'all' ? '외경' : '일부 외경')); }
     const plus = LXX_PLUS_CH[accentKey] && LXX_PLUS_CH[accentKey][n];
-    if (plus) { tile.classList.add('lxx-plus'); tile.title = '70인역에만 있음: ' + plus; tile.setAttribute('aria-label', tile.getAttribute('aria-label') + ' · 70인역에만 있는 부분'); }
+    if (plus) { tile.classList.add('lxx-plus'); tile.title = SJ_f('70인역에만 있음: {0}', plus); tile.setAttribute('aria-label', tile.getAttribute('aria-label') + ' · ' + SJ_t('70인역에만 있는 부분')); }
     const hw = HAN_WORKS.find(w => w.key === accentKey) || ROM_WORKS.find(w => w.key === accentKey), part = (accentKey === 'sanguozhi' && { 1: '魏書 위서 1–30', 31: '蜀書 촉서 31–45', 46: '吳書 오서 46–65' }[n]) || (hw && hw.parts && hw.parts[n]);
     if (part) { const h = document.createElement('div'); h.textContent = part; h.style.cssText = 'grid-column:1/-1;flex-basis:100%;width:100%;font-size:13px;opacity:.7;margin-top:6px'; group.appendChild(h); }
     group.appendChild(tile);
@@ -10773,7 +10797,7 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
   function addLastEntry(anchor, view) {
     const s = readSplit(); if (!s || !menuEl) return;
     const m = menuEl, b = document.createElement('button'); b.type = 'button';
-    b.textContent = '↻ 지난번 조합 다시 열기: ' + label(s.l) + ' + ' + label(s.r) + (s.l === s.r ? ' (별도 창)' : '');
+    b.textContent = SJ_f('↻ 지난번 조합 다시 열기: {0}', SJ_t(label(s.l)) + ' + ' + SJ_t(label(s.r))) + (s.l === s.r ? ' ' + SJ_t('(별도 창)') : '');
     b.style.cssText = 'border-bottom:1px solid var(--border-soft);margin-bottom:4px;font-weight:600;';
     b.addEventListener('click', () => { closeMenu(); if (view.id !== s.l) showStudyView(s.l, true); enter(s.l, s.r); });
     m.insertBefore(b, m.children[1] || null);
@@ -10816,7 +10840,7 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
   function setTop() { if (!SP.wrap) return; const hd = document.querySelector('.site-header'); SP.wrap.style.setProperty('--split-top', (hd ? Math.round(hd.getBoundingClientRect().bottom) : 58) + 'px'); }
   function paintBar() {
     SP.wrap.querySelector('.sb-l').textContent = label(SP.left) + ' ▾';
-    SP.wrap.querySelector('.sb-r').textContent = label(SP.right) + (SP.left === SP.right ? ' · 별도 창' : '') + ' ▾';
+    SP.wrap.querySelector('.sb-r').textContent = label(SP.right) + (SP.left === SP.right ? ' · ' + SJ_t('별도 창') : '') + ' ▾';
   }
 
   let menuEl = null;
@@ -10828,7 +10852,7 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
     m.innerHTML = '<div class="sm-h"></div>'; m.firstChild.textContent = heading;
     STUDY_CHAPTERS.forEach(ch => {
       if (exclude.indexOf(ch.viewId) >= 0) return;
-      const b = document.createElement('button'); b.type = 'button'; b.textContent = label(ch.viewId) + (notes && notes[ch.viewId] ? '  (' + notes[ch.viewId] + ')' : '');
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = label(ch.viewId) + (notes && notes[ch.viewId] ? '  (' + SJ_t(notes[ch.viewId]) + ')' : '');
       b.addEventListener('click', () => { closeMenu(); onPick(ch.viewId); });
       m.appendChild(b);
     });
@@ -10842,7 +10866,7 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
 
   function makeFrame(id) {
     const d = document.createElement('div'); d.className = 'split-pane split-frame';
-    const f = document.createElement('iframe'); f.title = label(id) + ' (별도 창)';
+    const f = document.createElement('iframe'); f.title = SJ_t(label(id)) + ' ' + SJ_t('(별도 창)');
     f.src = location.href.split('#')[0] + '#embed=' + encodeURIComponent(id);
     d.appendChild(f); return d;
   }
@@ -13019,7 +13043,7 @@ function goToLine(viewId, idx) {
   }
   $('aiQSpecPick').addEventListener('click', () => $('aiQSpecFile').click());
   $('aiSpecPick2').addEventListener('click', () => $('aiQSpecFile').click());
-  function specSync() { const t = $('aiSpecState'); if (t) { t.textContent = SPEC ? '규칙 파일: ' + specFrom + ' ✓' : '규칙 파일: 아직 못 찾음 — shell.html과 같은 폴더에 ' + SPEC_FILE + ' 를 두거나 직접 선택하세요.'; t.style.color = SPEC ? 'var(--ok)' : 'var(--bad)'; } }
+  function specSync() { const t = $('aiSpecState'); if (t) { t.textContent = SPEC ? SJ_f('규칙 파일: {0} ✓', specFrom) : '규칙 파일: 아직 못 찾음 — shell.html과 같은 폴더에 ' + SPEC_FILE + ' 를 두거나 직접 선택하세요.'; t.style.color = SPEC ? 'var(--ok)' : 'var(--bad)'; } }
   $('aiQSpecFile').addEventListener('change', async e => {
     const f = e.target.files && e.target.files[0]; e.target.value = ''; if (!f) return;
     const s = await f.text();
@@ -16160,12 +16184,12 @@ async function ankiRows(scopes) {
         if (memo === null && !(typeof isAmbigLegacyRef === 'function' && isAmbigLegacyRef(it.ref))) memo = localStorage.getItem('memo::' + it.ref + '::' + it.wIdx);
       } catch (e) { memo = ''; }
       memo = (memo || '').trim();
-      var meaning = esc(nfc(!KO && it.gloss_en ? it.gloss_en : (it.gloss_kr || '') + (it.gloss_en ? ' (' + it.gloss_en + ')' : '')));
+      var meaning = esc(nfc(!KO ? glossFullText(it) : (it.gloss_kr || '') + (it.gloss_en ? ' (' + it.gloss_en + ')' : '')));
       var front = '<div style="font-size:1.5em"><b>' + esc(nfc(it.g)) + '</b></div>' + (ex ? '<br>' + ex : '');
       var back = [
-        '<b>' + esc(nfc(it.lemma || '')) + '</b>',
-        esc([it.pos, it.parse].filter(Boolean).join(' · ')),
-        it.principalParts || it.root ? esc(nfc(it.principalParts || it.root)) : '',
+        '<b>' + esc(nfc(SJ_lemL(it.lemma))) + '</b>',
+        esc([KO ? it.pos : SJ_posL(it.pos), KO ? it.parse : SJ_gramL(it.parse)].filter(Boolean).join(' · ')),
+        it.principalParts || it.root ? esc(nfc(SJ_lemL(it.principalParts || it.root))) : '',
         '<b>' + TT('뜻') + '</b> ' + meaning,
         KO && ln && ln.trans ? '<b>예문 번역</b> ' + esc(ln.trans) : '',
         ling,
@@ -16267,7 +16291,7 @@ var POS_FIX = { '형사': '형용사', '형형사': '형용사', '불화사': '�
 var POS_EN = {'목적격':'object marker','상호대명사':'reciprocal pron.','의문형용사':'interrog. adj.','부사구':'adv. phrase','부정소사':'neg. particle','소유':'possessive','정동사':'finite verb','대명사적':'pronominal','조동사':'auxiliary verb','명사화':'nominalization','융합':'fusion','파생':'derived','어분리':'separated','서수사':'ordinal numeral','형수사':'numeral adj.','수사형용사':'numeral adj.','종족명':'ethnonym','대명소':'pron.','후접':'enclitic','입자':'particle'};   /* 사전(i18n)에 없는 품사 낱말: 영어로, 그래도 없으면 뺀다 */
 function posL(p) { return String(p).replace(/[가-힣]+/g, function (k) { k = POS_FIX[k] || k; var r = window.SJ_t ? SJ_t(k) : k; if (/[가-힣]/.test(r)) { r = POS_EN[k]; if (r === undefined) r = GRAM_EN[k]; if (r === undefined) r = ''; } return r; }).replace(/\+\s*(?=$|[)+,])/g, '').replace(/^[\s+]+/, '').replace(/ {2,}/g, ' ').trim(); }
 /* 단어장·시험 화면도 같은 규칙을 쓰게: 한국어 화면이면 그대로 돌려준다 */
-window.SJ_gramL = function (t) { return t && (window.UI_LANG || 'ko') !== 'ko' ? gramEn(t) : t; };
+window.SJ_gramL = function (t) { return t && (window.UI_LANG || 'ko') !== 'ko' ? (String(t).indexOf('@사전') >= 0 ? '' : gramEn(t)) : t; };
 window.SJ_posL = function (t) { return t && (window.UI_LANG || 'ko') !== 'ko' ? posL(t) : t; };
 function foreignPanel(panel, w, memoKey) {
   if ((window.UI_LANG || 'ko') === 'ko' || panel.classList.contains('sj-plain-panel')) return;   // 코딩 안 된 단어는 plainPanel 이 이미 빈 칸을 다 둠
@@ -16282,7 +16306,7 @@ function foreignPanel(panel, w, memoKey) {
     var v = lab.nextElementSibling, t = lab.textContent.trim();
     if (v && v.classList.contains('field-val') && (t === '원형' || t === '어근' || /^주요형 \d+개$/.test(t)) && H.test(v.textContent)) v.textContent = gramEn(v.textContent);
   });
-  var g = panel.querySelector('p.gloss'); if (g && w.gloss_en && w.gloss === undefined && w.meaning === undefined) { g.textContent = w.gloss_en; g.lang = 'en'; }
+  var g = panel.querySelector('p.gloss'); if (g && w.gloss_en && w.gloss === undefined) { g.textContent = w.gloss_en; g.lang = 'en'; }
   [].forEach.call(panel.querySelectorAll('p.meta'), function (m) {
     if (w.parse && m.textContent === w.parse) { m.textContent = gramEn(w.parse); m.lang = 'en'; }
     else if (/^기본형: /.test(m.textContent)) { m.textContent = (window.SJ_t ? SJ_t('원형') : '원형') + ': ' + gramEn(w.lemma || '-') + ' · ' + posL(w.pos || '-'); m.setAttribute('data-noi18n', ''); }
@@ -16861,6 +16885,7 @@ window.SJ_decoratePanel = function (panel, w, memoKey, el) {
       panel.addEventListener('input', upd, true); panel.addEventListener('change', upd, true);
     }
   } catch (e) {}
+  panel.classList.remove('sj-plain-panel');   // 같은 단어 창을 다시 씀: 해설 없는 단어의 표시가 남으면 다음 단어의 한국어 해설이 영어 화면에 그대로 나온다
   try { fixPP(panel, w); } catch (e) {}
   try { topSave(panel); } catch (e) {}
   try { plainPanel(panel, w, memoKey, el); } catch (e) {}
@@ -18699,7 +18724,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
       var it = items[k], ln = byRef[it.ref], ctx;
       if (ln) ctx = (ln.words || []).map(function (w, i) { var g = esc(String(w.g).normalize('NFC')); return i === it.wIdx ? '<b>' + g + '</b>' : g; }).join(gap(ln.words));
       else ctx = '<b>' + esc(it.g) + '</b>';
-      var ans = shown ? '<div class="ans"><b>' + esc(it.lemma || it.g) + '</b> — ' + esc(glossFullText(it))
+      var ans = shown ? '<div class="ans"><b>' + esc(SJ_lemL(it.lemma) || it.g) + '</b> — ' + esc(glossFullText(it))
         + '<small data-noi18n>' + esc([window.SJ_posL ? SJ_posL(it.pos) : it.pos, window.SJ_gramL ? SJ_gramL(it.parse) : it.parse].filter(Boolean).join(' · ')) + '</small>' + (ln && ln.trans && (window.UI_LANG || 'ko') === 'ko' ? '<small>' + esc(ln.trans) + '</small>' : '') + '</div>' : '';
       d.innerHTML = '<div class="box"><div class="hd"><h2 id="sjRecallH">문맥 복습</h2><span class="nav"><button type="button" data-a="p" aria-label="이전" title="이전">←</button><span class="count">' + (k + 1) + ' / ' + items.length + '</span><button type="button" data-a="n" aria-label="다음" title="다음">→</button></span></div>'
         + '<div class="ctx" dir="' + (rtl ? 'rtl' : 'ltr') + '">' + ctx + '</div><div class="cite">' + esc(fmtRef(it.ref, st.workKey, st.book)) + '</div>' + ans
@@ -19109,7 +19134,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   var PDIR_OK = LANG !== 'ko' && /^https?:$/.test(location.protocol) && !/^(localhost|127\.|0\.0\.0\.0|\[::1\]|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname);
   function doAttrs(el) {
     if (el.closest && el.closest('[data-noi18n]')) return;
-    if (el.tagName === 'A') { var hr = el.getAttribute('href'); if (hr && /^(about|privacy|contact|terms|refund|security)\.html/.test(hr) && PDIR_OK) el.setAttribute('href', PDIR + '/' + hr); }
+    if (el.tagName === 'A') { var hr = el.getAttribute('href'); if (hr && /^(about|privacy|contact|terms|refund|security|pricing)\.html/.test(hr) && PDIR_OK) el.setAttribute('href', PDIR + '/' + hr); }
     for (var i = 0; i < ATTRS.length; i++) { var v = el.getAttribute(ATTRS[i]); if (v && H.test(v)) { var r = tr(v); if (r != null) el.setAttribute(ATTRS[i], r); } }
   }
   var FIELD = 'textarea,input';   // 입력칸 내용은 안 건드리지만 placeholder·aria-label 은 옮긴다
@@ -19655,10 +19680,10 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     if (!out.length) { list.innerHTML = '<p class="vp-empty">' + T('고른 범위에 단어가 없어요') + '</p>'; return; }
     var rtl = lang === 'hbo';
     var cell = function (x, side) {
-      var it = x.it, lemma = it.lemma && normalizeForCompare(it.lemma) !== normalizeForCompare(it.g) ? it.lemma : '';
+      var it = x.it, lemma = it.lemma && normalizeForCompare(it.lemma) !== normalizeForCompare(it.g) ? SJ_lemL(it.lemma) : '';
       var shown = side === 'g'
         ? '<div class="vp-g"' + (rtl ? ' dir="rtl"' : '') + '>' + escHtml(it.g) + (lemma ? '<small>' + escHtml(lemma) + '</small>' : '') + '</div>'
-        : '<div class="vp-m">' + escHtml(glossFullText(it)) + '</div>';
+        : (window.SJ_vinfo && SJ_vinfo.unreg(P.wk, x.b, it) ? '<div class="vp-m vp-unreg"><input class="vp-unreg-in" type="text" enterkeyhint="done" lang="' + (window.UI_LANG || 'ko') + '" placeholder="' + escHtml(T('뜻을 적으면 등록돼요')) + '" aria-label="' + escHtml(T('뜻 입력')) + '"></div>' : '<div class="vp-m">' + escHtml(glossFullText(it)) + '</div>');
       if (P.hide !== side) return shown;
       if (P.type) return '<div><input class="vp-in" data-s="' + side + '" lang="' + (side === 'g' ? ({ grc: 'grc', la: 'la', hbo: 'he', lzh: 'zh-Hant', es: 'es', pt: 'pt' }[lang] || lang) : (window.UI_LANG || 'ko')) + '"' + (side === 'g' && rtl ? ' dir="rtl"' : '') + ' enterkeyhint="done" aria-label="' + escHtml(T(side === 'g' ? '원어 입력' : '뜻 입력')) + '"><span class="vp-ans" hidden></span></div>';
       return '<div class="vp-hc vp-hc-' + side + '"><button type="button" class="vp-cover">' + T('눌러서 보기') + '</button><div hidden>' + shown + '</div></div>';   // 한 칸으로 묶는다(따로 두면 격자 칸이 하나 더 생겨 뜻이 첫 칸으로 밀렸다)
@@ -19666,6 +19691,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     list.innerHTML = out.slice(0, P.lim).map(function (x, k) {
       return '<div class="vp-row' + (x.m ? ' done' : '') + '" data-k="' + k + '" data-wk="' + escHtml(String(P.wk)) + '" data-b="' + escHtml(String(x.b)) + '" data-ref="' + escHtml(String((x.it && x.it.ref) || '')) + '" data-g="' + escHtml(String((x.it && x.it.g) || '')) + '" data-wi="' + (x.it && x.it.wIdx != null ? x.it.wIdx : '') + '"><button type="button" class="vp-ck' + (x.m ? ' on' : '') + '" aria-pressed="' + (x.m ? 'true' : 'false') + '" aria-label="' + escHtml(T('외움')) + '">✓</button>' + cell(x, 'g') + cell(x, 'm')
         + (function () { var sc = (function () { var v = typeof window.SJ_vocabScore === 'function' ? SJ_vocabScore({ wk: P.wk, b: x.b, it: x.it }) : null; return v == null ? (x.m ? 100 : 0) : Math.max(0, Math.min(100, Math.round(+v || 0))); })();   // 점수제가 들어오면 SJ_vocabScore(0~100), 지금은 외움 = 100
+          if (window.SJ_vinfo && SJ_vinfo.unreg(P.wk, x.b, x.it)) return '<div class="vp-sc vp-sc-un" role="img" aria-label="' + escHtml(T('미등록')) + '"><span><i style="width:0"></i></span><b>—</b></div>';   // 등록해야 10점으로 시작한다
           return '<div class="vp-sc" role="img" aria-label="' + escHtml(T('점수') + ' ' + sc) + '"><span><i style="width:' + sc + '%"></i></span><b>' + sc + '</b></div>'; })()
         + '<div class="vp-acts"><button type="button" class="vp-yes" aria-pressed="' + (x.m ? 'true' : 'false') + '">' + T('알아요') + '</button><button type="button" class="vp-no" aria-pressed="' + (x.m ? 'false' : 'true') + '">' + T('아직') + '</button></div></div>';
     }).join('') + (out.length > P.lim ? '<button type="button" class="vp-tog vp-more">' + F('{0}개 더 보기', Math.min(200, out.length - P.lim)) + '</button>' : '');
@@ -19689,7 +19715,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     if (inp.dataset.s === 'g') { var nv = normalizeForCompare(v); ok = nv === normalizeForCompare(it.g) || (!!it.lemma && answerTokensMatch(v, it.lemma)); }
     else ok = meanMatch(v, glossFullText(it));
     inp.classList.toggle('ok', ok); inp.classList.toggle('no', !ok);
-    ans.hidden = ok; ans.textContent = ok ? '' : (inp.dataset.s === 'g' ? it.g + (it.lemma ? ' · ' + it.lemma : '') : glossFullText(it));
+    ans.hidden = ok; ans.textContent = ok ? '' : (inp.dataset.s === 'g' ? it.g + (it.lemma ? ' · ' + SJ_lemL(it.lemma) : '') : glossFullText(it));
     logStudy(ok);
     // 연습 입력도 점수에 넣는다(2026-12-23 운영자): 같은 답을 다시 판정하면 두 번 세지 않고, 부분 점수는 최대 0.5. 점수 원은 막대 너비를 읽으므로 너비만 바꾼다
     if (inp.dataset.sv !== v && window.SJ_score && typeof SJ_score.record === 'function') {
@@ -19972,7 +19998,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     var g2k = r.dir === 'g2k', gloss = glossFullText(item);
     $('fcA').textContent = g2k ? gloss : item.g; $('fcA').dir = !g2k && SJ_workLang(s.workKey) === 'hbo' ? 'rtl' : 'auto';
     var x = '';
-    if (item.lemma && item.lemma !== item.g) x += '<p class="fc-x"><b>' + esc(T('원형')) + '</b>' + SJ_safeRich(item.lemma) + '</p>';
+    if (item.lemma && item.lemma !== item.g) x += '<p class="fc-x"><b>' + esc(T('원형')) + '</b>' + SJ_safeRich(SJ_lemL(item.lemma)) + '</p>';
     if (item.parse) x += '<p class="fc-x"><b>' + esc(T('문법 분석')) + '</b>' + SJ_safeRich(gramL(item.parse)) + '</p>';
     if (item.principalParts) x += '<p class="fc-x"><b>' + esc(T('주요형')) + '</b>' + SJ_safeRich(gramL(item.principalParts)) + '</p>';
     $('fcX').innerHTML = x;
@@ -20248,7 +20274,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     var a = $('qzA'); a.textContent = answerOf(dir, w); a.dir = dir !== 'g2k' && dir !== 'parse' && SJ_workLang(Q.workKey) === 'hbo' ? 'rtl' : 'auto';
     var x = '';
     if (dir !== 'g2k') x += '<p class="fc-x"><b>' + esc(T('뜻')) + '</b>' + SJ_safeRich(glossFullText(w)) + '</p>';
-    if (w.lemma && w.lemma !== w.g && dir !== 'pparts') x += '<p class="fc-x"><b>' + esc(T('원형')) + '</b>' + SJ_safeRich(w.lemma) + '</p>';
+    if (w.lemma && w.lemma !== w.g && dir !== 'pparts') x += '<p class="fc-x"><b>' + esc(T('원형')) + '</b>' + SJ_safeRich(SJ_lemL(w.lemma)) + '</p>';
     if (w.parse && dir !== 'parse') x += '<p class="fc-x"><b>' + esc(T('문법 분석')) + '</b>' + SJ_safeRich(gramL(w.parse)) + '</p>';
     if (w.principalParts && dir !== 'pparts') x += '<p class="fc-x"><b>' + esc(T('주요형')) + '</b>' + SJ_safeRich(gramL(w.principalParts)) + '</p>';
     $('qzX').innerHTML = x;
@@ -22752,8 +22778,8 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
       if (books.length > 1) html += '<div class="v8-bk">' + escHtml(vocabChapLabel(wk, b)) + '</div>';
       xs.forEach(function (x) {
         if (!all && shown >= LIM) return; shown++;
-        var it = x.it, lem = it.lemma && normalizeForCompare(it.lemma) !== normalizeForCompare(it.g) ? it.lemma : '', on = vocabMemG2k(mem, wk, b, it);
-        html += '<div class="v8-r' + (on ? ' on' : '') + '"><div class="v8-g"' + (rtl ? ' dir="rtl"' : '') + '>' + escHtml(it.g || it.lemma || '') + (lem ? '<small>' + escHtml(lem) + '</small>' : '') + '</div><div class="v8-m">' + escHtml(glossFullText(it)) + '</div><span class="v8-d" role="img" aria-label="' + escHtml(T(on ? '외움' : '외울 단어')) + '"></span></div>';
+        var it = x.it, lem = it.lemma && normalizeForCompare(it.lemma) !== normalizeForCompare(it.g) ? SJ_lemL(it.lemma) : '', on = vocabMemG2k(mem, wk, b, it);
+        html += '<div class="v8-r' + (on ? ' on' : '') + '"><div class="v8-g"' + (rtl ? ' dir="rtl"' : '') + '>' + escHtml(it.g || SJ_lemL(it.lemma)) + (lem ? '<small>' + escHtml(lem) + '</small>' : '') + '</div><div class="v8-m">' + escHtml(glossFullText(it)) + '</div><span class="v8-d" role="img" aria-label="' + escHtml(T(on ? '외움' : '외울 단어')) + '"></span></div>';
       });
     });
     bar.querySelector('h2').innerHTML = escHtml(T('담은 단어')) + '<small>' + escHtml(SJ_f('{0}개', total)) + '</small>';
@@ -24364,6 +24390,7 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
           });
           ov.memN += w.mem;
         });
+        all = all.filter(function (x) { return !(window.SJ_vinfo && SJ_vinfo.unreg(x.wk, x.b, x.it)); }); fresh = fresh.filter(function (x) { return !(window.SJ_vinfo && SJ_vinfo.unreg(x.wk, x.b, x.it)); });   // 미등록은 점수 계산에서 뺀다
         fresh.sort(function (x, y) { return (x.it.savedAt || 0) - (y.it.savedAt || 0); });
         ov.due = srsReviewOrder(all, t); ov.fresh = fresh; ov.wrong = srsOftenMissed(all);
       } catch (e) { console.warn('[srs] 요약 실패', e); }
@@ -24377,10 +24404,11 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
     window.orderBySrs = orderBySrs = function (list, wk, b) {
       if (!ready) return oOrder.apply(this, arguments);
       var t = now(), xs = list.map(function (it) { return { it: it, st: stOfItem(it, wk, b) }; });
+      var un = xs.filter(function (x) { return window.SJ_vinfo && SJ_vinfo.unreg(wk, b, x.it); }); xs = xs.filter(function (x) { return un.indexOf(x) < 0; });   // 미등록은 맨 뒤
       var due = srsReviewOrder(xs, t), inDue = new Set(due), fresh = [], rest = [];
       xs.forEach(function (x) { if (inDue.has(x)) return; if (srsStats(x.st, t).fresh) fresh.push(x); else rest.push(x); });
       rest.sort(function (x, y) { return srsScore(x.st, t) - srsScore(y.st, t); });
-      return due.concat(fresh, rest).map(function (x) { return x.it; });
+      return due.concat(fresh, rest, un).map(function (x) { return x.it; });
     };
   }
   if (typeof reviewCounts === 'function') {
@@ -24388,7 +24416,7 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
     window.reviewCounts = reviewCounts = function (list, wk, b) {
       if (!ready) return oCounts.apply(this, arguments);
       var t = now(), due = 0, fresh = 0;
-      list.forEach(function (it) { var s = srsStats(stOfItem(it, wk, b), t); if (s.fresh) fresh++; else if (s.due) due++; });
+      list.forEach(function (it) { if (window.SJ_vinfo && SJ_vinfo.unreg(wk, b, it)) return; var s = srsStats(stOfItem(it, wk, b), t); if (s.fresh) fresh++; else if (s.due) due++; });
       return { due: due, fresh: fresh };
     };
   }
@@ -24397,6 +24425,7 @@ function srsLogPrune(log, now, cfg = SRS_CONFIG) {
     window.srsStatusText = srsStatusText = function (wk, b, it) {
       if (!ready) return oStat.apply(this, arguments);
       var st = getSt(wk, String(b), vocabMemKey(it)), t = now(), s = srsStats(st, t);
+      if (window.SJ_vinfo && SJ_vinfo.unreg(wk, b, it)) return '미등록';
       if (s.fresh) return '새 단어';
       if (s.due) return '복습할 차례';
       return SJ_f('{0}일 뒤 복습', Math.max(1, srsDaysUntilDue(st, t) || 1));
@@ -25767,14 +25796,14 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     var rank = function (r) { return r.correct ? 2 : (r.score > 0 && r.score < 1) ? 1 : 0; };   // 틀린 것 → 거의 맞음 → 맞음 순(같은 칸 안에서는 문제 순서)
     res.map(function (r, k) { return { r: r, k: k }; }).sort(function (x, y) { return rank(x.r) - rank(y.r) || x.k - y.k; }).forEach(function (o, i) {
       var r = o.r, w = wrongWordFromResult(workKey, book, r, vocab), s = r.correct ? 'ok' : (r.score > 0 && r.score < 1) ? 'part' : 'no';
-      var ui = window.UI_LANG || 'ko', en = w.gloss_en || r.gloss_en, kr = (ui !== 'ko' && en) ? '' : (w.gloss_kr || r.gloss_kr || '');
-      var gl = kr ? esc(kr) + (en ? ' <em>(' + esc(en) + ')</em>' : '') : esc(en || '');
+      var ui = window.UI_LANG || 'ko', en = w.gloss_en || r.gloss_en, kr = w.gloss_kr || r.gloss_kr || '';
+      var gl = ui !== 'ko' ? esc(glossFullText(w)) : kr ? esc(kr) + (en ? ' <em>(' + esc(en) + ')</em>' : '') : esc(en || '');
       var dir = r.direction || 'g2k', parse = w.parse || r.parse, pp = w.principalParts || r.principalParts;
       var x = '';
       if (dir === 'parse' && parse) x += '<p class="vqt-x"><b>' + esc(T('문법 분석')) + '</b>' + esc(window.SJ_gramL ? SJ_gramL(parse) : parse) + '</p>';
       if (dir === 'pparts' && pp) x += '<p class="vqt-x"><b>' + esc(T('주요형')) + '</b>' + esc(window.SJ_gramL ? SJ_gramL(pp) : pp) + '</p>';
       var mine = r.userAnswer !== undefined ? '<p class="vqt-mine"><b>' + esc(T('내가 쓴 답')) + '</b><span>' + esc(r.userAnswer || T('(입력 안 함)')) + '</span>' + (r.why ? '<small>' + esc(T(r.why)) + '</small>' : '') + '</p>' : '';
-      var sub = [w.lemma && w.lemma !== w.g ? w.lemma : '', fmtRef(r.ref, workKey, book), mixed ? directionLabel(dir, workKey) : ''].filter(Boolean).join(' · ');
+      var sub = [w.lemma && w.lemma !== w.g ? SJ_lemL(w.lemma) : '', fmtRef(r.ref, workKey, book), mixed ? directionLabel(dir, workKey) : ''].filter(Boolean).join(' · ');
       var mk = s === 'ok' ? [CHECK, '맞음'] : s === 'part' ? [TILDE, '거의 맞음'] : [CROSS, '틀림'];
       var row = document.createElement('div'); row.className = 'vqt-r'; row.dataset.s = s;
       row.innerHTML = '<span class="vqt-n">' + (i + 1) + '</span>'
@@ -26320,5 +26349,241 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
 }
 #view-hub .uv-hub-sub{word-break:keep-all}
 </style>
+<script id="sj-vocab-info-js">
+/* 단어 정보 읽는 함수 (2026-12-25, 운영자 결정: 단어장에는 위치만 두고 뜻은 정적 데이터와 내가 쓴 칸에서 읽는다)
+   - 정적 데이터(AI 코딩)와 내가 직접 채운 칸(memof::<memoKey>::<칸>)을 합쳐 돌려준다. 어디에도 복사해 두지 않는다.
+   - 뜻 우선순위: 내가 쓴 것 → AI → (옛 단어장에 복사돼 있던 값, 정적 데이터를 못 읽을 때만). 채점 정답은 가진 것 전부를 인정한다.
+   - 책·장 연결은 STUDY_CHAPTERS(앱이 여는 장 목록)를 따른다. 장이 새로 등록되면 이 함수도 자동으로 그 장을 읽는다.
+   - 이 단계는 읽기만 한다. 단어장 저장 방식·점수·화면은 바꾸지 않는다. */
+(function () {
+  'use strict';
+  var OWN_FIELDS = ['pos', 'lemma', 'parse', 'meaning', 'reading', 'shift', 'role', 'func'];
+  var idxCache = {};   // dataVar → Promise<{ ref: words[] } | null>
+
+  function chapter(wk, bk) {
+    try { return STUDY_CHAPTERS.filter(function (c) { return c.workKey === wk && String(c.book) === String(bk); })[0] || null; } catch (e) { return null; }
+  }
+  // 이 책의 데이터 변수(예: 'linesIliad6'). 옛 표(VOCAB_LINE_SOURCES)가 있으면 그걸 먼저, 없으면 앱이 여는 장 목록에서 찾는다
+  function dataVar(wk, bk) {
+    var vs = null; try { vs = VOCAB_LINE_SOURCES[wk]; } catch (e) {}
+    if (vs && vs[bk]) return vs[bk];
+    var c = chapter(wk, bk); return c ? c.dataVar : null;
+  }
+  // 단어 하나의 메모 키(저장 키: memoc::… / 직접 채운 칸: memof::<이 값>::<칸>)
+  function memoKey(wk, bk, ref, wi) {
+    var c = chapter(wk, bk); return c ? 'memoc::' + c.containerId + '::' + ref + '::' + wi : null;
+  }
+  function lsGet(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  // 내가 직접 채운 칸(비어 있지 않은 것만)
+  function own(wk, bk, ref, wi) {
+    var mk = memoKey(wk, bk, ref, wi), o = {}; if (!mk) return o;
+    OWN_FIELDS.forEach(function (f) { var v = lsGet('memof::' + mk + '::' + f).trim(); if (v) o[f] = v; });
+    return o;
+  }
+  function lineIndex(wk, bk) {
+    var dv = dataVar(wk, bk); if (!dv) return Promise.resolve(null);
+    if (!idxCache[dv]) {
+      idxCache[dv] = Promise.resolve().then(function () { return loadChapterData(dv); }).then(function (arr) {
+        var m = {}; (arr || []).forEach(function (l) { if (l && l.ref) m[l.ref] = l.words || []; }); return m;
+      }).catch(function () { delete idxCache[dv]; return null; });
+    }
+    return idxCache[dv];
+  }
+  // 정적 데이터의 그 단어(없으면 null). 정적 파일이 고쳐져 위치 번호가 다른 단어를 가리키면(g 가 다르면) 같은 행에서 같은 글자의 단어를 찾는다(가장 가까운 것)
+  function ai(wk, bk, ref, wi, g) {
+    return lineIndex(wk, bk).then(function (m) {
+      var ws = m && m[ref]; if (!ws) return null;
+      var w = ws[wi];
+      if (g && (!w || w.g !== g)) {
+        var best = -1; ws.forEach(function (x, i) { if (x && x.g === g && (best < 0 || Math.abs(i - wi) < Math.abs(best - wi))) best = i; });
+        if (best >= 0) { moved(ref, wi, best); return ws[best]; }
+        return w && !g ? w : null;   // 글자가 어디에도 없으면 엉뚱한 단어의 뜻을 보이지 않는다
+      }
+      return w || null;
+    });
+  }
+  var movedLog = [];   // 위치가 옮겨진 단어 기록(점검용)
+  function moved(ref, from, to) { if (movedLog.length < 200) movedLog.push([ref, from, to]); }
+  function firstText() { for (var i = 0; i < arguments.length; i++) { var v = arguments[i]; if (typeof v === 'string' && v.trim()) return v.trim(); } return ''; }
+  function aiGloss(w) { return w ? firstText(w.gloss_kr, w.meaning, w.gloss) : ''; }
+  // 단어 하나의 모든 정보. item 은 단어장에 담긴 항목({ref, wIdx, g, savedAt, …} — 옛 복사본 필드가 있으면 마지막 대안으로 쓴다)
+  function resolve(wk, bk, item) {
+    var ref = item.ref, wi = item.wIdx, mine = own(wk, bk, ref, wi);
+    return ai(wk, bk, ref, wi, item && item.g).then(function (w) {
+      var a = w || {}, copy = item || {};
+      var gAi = aiGloss(w), gCopy = firstText(copy.gloss_kr), gMine = mine.meaning || '';
+      var gloss = gMine || gAi || gCopy;
+      var answers = []; [gMine, gAi, gCopy].forEach(function (x) { if (x && answers.indexOf(x) < 0) answers.push(x); });
+      return {
+        ref: ref, wIdx: wi, g: firstText(a.g, copy.g),
+        lemma: firstText(mine.lemma, a.lemma, copy.lemma), pos: firstText(mine.pos, a.pos, copy.pos),
+        parse: firstText(mine.parse, a.parse, copy.parse), principalParts: firstText(a.principalParts, copy.principalParts),
+        root: firstText(a.root, copy.root), gloss_kr: gloss, gloss_en: firstText(a.gloss_en, copy.gloss_en),
+        pinyin: firstText(a.pinyin, copy.pinyin), kr_reading: firstText(a.kr_reading, copy.kr_reading), simplified: firstText(a.simplified, copy.simplified),
+        own: mine, ai: w, answers: answers,
+        glossFrom: gMine ? 'own' : gAi ? 'ai' : gCopy ? 'copy' : null,
+        registered: !!gloss        // 뜻이 하나라도 있어야 등록된 단어(점수·복습·시험이 시작된다)
+      };
+    });
+  }
+  // 책 목록(작품·권)에 필요한 장을 미리 조금씩 불러 둔다(한 번에 몰리지 않게 순서대로)
+  function preload(pairs, onEach) {
+    var i = 0;
+    function next() {
+      if (i >= pairs.length) return Promise.resolve();
+      var p = pairs[i++];
+      return lineIndex(p[0], p[1]).then(function () { try { if (onEach) onEach(p); } catch (e) {} }).then(next);
+    }
+    return next();
+  }
+  // 단어 앞뒤 낱말(같은 행 안, 좌우 문맥 보기용)
+  function context(wk, bk, ref, wi, n) {
+    n = n || 4;
+    return lineIndex(wk, bk).then(function (m) {
+      var ws = m && m[ref]; if (!ws) return null;
+      return { ref: ref, left: ws.slice(Math.max(0, wi - n), wi).map(function (x) { return x && x.g; }), word: ws[wi] ? ws[wi].g : '',
+               right: ws.slice(wi + 1, wi + 1 + n).map(function (x) { return x && x.g; }) };
+    });
+  }
+  /* ---- 2단계: 단어장 화면들이 같은 정보를 읽도록 덮어쓰기 층 ----
+     loadVocabData() 를 감싸서, 정적 데이터·내 칸으로 읽어 둔 값(cache)을 항목 위에 얹는다(저장하지는 않는다 — 저장은 3단계).
+     읽어 둔 값이 없으면 항목에 들어 있는 옛 복사본을 그대로 쓴다(정적 파일을 못 읽어도 화면이 비지 않는다). */
+  var cache = {}, oLoad = null;   // 'wk|bk|ref|wIdx' → resolve 결과 / 감싸기 전 loadVocabData
+  var FIELDS = ['g', 'lemma', 'pos', 'parse', 'principalParts', 'root', 'gloss_kr', 'gloss_en', 'pinyin', 'kr_reading', 'simplified'];
+  function ck(wk, bk, it) { return wk + '|' + bk + '|' + it.ref + '|' + it.wIdx; }
+  var pend = {}, pendT = 0, lastWk = null, oOpenWork = null;
+  function hasUnread(wk) {
+    var raw; try { raw = JSON.parse(localStorage.getItem('vocabData') || '{}'); } catch (e) { return false; }
+    var bs = raw[wk] || {}; return Object.keys(bs).some(function (bk) { return (bs[bk] || []).some(function (it) { return it && it.ref != null && !cache[ck(wk, bk, it)]; }); });
+  }
+  function need(wk) {   // 읽어 둔 값이 없는 항목을 만났다 → 잠시 뒤 그 작품을 한 번에 읽고, 보고 있는 단어장 화면은 다시 그린다
+    pend[wk] = 1; if (pendT) return;
+    pendT = setTimeout(function () {
+      pendT = 0; var ws = Object.keys(pend); pend = {};
+      ws.forEach(function (w) { startHydrate([w]).then(function () { try { var v = document.querySelector('.view.active'); if (!v) return;
+        if (v.id === 'view-vocab' && typeof renderVocabHome === 'function') renderVocabHome();
+        else if (v.id === 'view-vocab-work' && lastWk === w && typeof oOpenWork === 'function') oOpenWork(w); } catch (e) {} }); });
+    }, 60);
+  }
+  function overlay(wk, bk, it) {
+    var r = cache[ck(wk, bk, it)]; if (!r) { if (!(it.gloss_kr || it.lemma || it.pos)) need(wk); return it; }   // 복사본도 읽어 둔 값도 없으면 읽을 차례
+    if (r.glossFrom === 'copy') return it;
+    FIELDS.forEach(function (k) { if (r[k]) it[k] = r[k]; });
+    return it;
+  }
+  // 이 단어가 등록됐나: 뜻(AI·내가 쓴 것·옛 복사본) 중 하나라도 있으면 등록. 내가 쓴 뜻은 칸에서 바로 읽는다
+  function registered(wk, bk, it) {
+    if (!it) return false;
+    if (typeof it.gloss_kr === 'string' ? it.gloss_kr.trim() : it.gloss_kr) return true;
+    var o = own(wk, bk, it.ref, it.wIdx); return !!o.meaning;
+  }
+  function unreg(wk, bk, it) {
+    if (!it) return false;
+    var b = it._bk != null ? it._bk : bk, w = it._wk != null ? it._wk : wk; return !registered(w, b, it);
+  }
+  /* ---- 3단계: 저장은 위치·글자·시각만 (운영자 2026-12-25) ----
+     정적 데이터나 내 칸에서 읽은 항목은 저장 때 복사해 둔 뜻·파싱 등을 떼어 낸다. 읽은 값이 없는 항목(정적 파일을 못 읽음·코딩 안 된 책)은 그대로 둔다.
+     남기는 것: ref, wIdx, g(위치가 어긋났는지 알아보는 글자), savedAt. 나머지는 화면이 열릴 때 loadVocabData 가 다시 얹는다. */
+  var COPY_FIELDS = ['lemma', 'pos', 'parse', 'principalParts', 'root', 'gloss_kr', 'gloss_en', 'pinyin', 'kr_reading', 'simplified'];
+  function strip(wk, bk, it) {
+    var r = cache[ck(wk, bk, it)]; if (!r || r.glossFrom === 'copy' || r.glossFrom == null) return it;
+    // 필드마다: 정적 데이터(또는 내 칸)에 그 값이 있을 때만 복사본을 뗀다. 정적에 없는 값을 복사본에만 갖고 있으면 그대로 둔다
+    function filled(v) { return v !== undefined && v !== null && String(v).trim() !== ''; }
+    function has(k) { if (k === 'gloss_kr') return r.glossFrom === 'ai' || r.glossFrom === 'own'; return !!((r.ai && filled(r.ai[k])) || (r.own && filled(r.own[k]))); }
+    var o = {}, cut = 0; Object.keys(it).forEach(function (k) { if (COPY_FIELDS.indexOf(k) >= 0 && has(k)) { cut++; return; } o[k] = it[k]; });
+    return cut ? o : it;
+  }
+  function slimmed(data) {
+    var out = {}, n = 0;
+    Object.keys(data || {}).forEach(function (wk) {
+      var bs = data[wk]; if (!bs || typeof bs !== 'object' || Array.isArray(bs)) { out[wk] = bs; return; }
+      out[wk] = {};
+      Object.keys(bs).forEach(function (bk) {
+        var arr = bs[bk]; if (!Array.isArray(arr)) { out[wk][bk] = arr; return; }
+        out[wk][bk] = arr.map(function (it) { if (!it || it.ref == null) return it; var o = strip(wk, bk, it); if (o !== it) n++; return o; });
+      });
+    });
+    return { data: out, n: n };
+  }
+  function slimStore() {   // 저장된 단어장에 떼어 낼 복사본이 있으면 한 번 줄여 다시 저장한다(저장 키·모양은 그대로, 필드만 줄어든다)
+    var raw = oLoad(), sl = slimmed(raw);
+    if (!sl.n) return 0;
+    var before = localStorage.getItem('vocabData') || '', after = JSON.stringify(sl.data);
+    if (after.length >= before.length) return 0;
+    try { localStorage.setItem('vocabData', after); } catch (e) { return 0; }
+    return sl.n;
+  }
+  var hydrating = null, hydDone = false, subs = [];
+  function hydrate(only) {   // 저장된 단어가 있는 책을 하나씩 읽어 cache 를 채운다(한꺼번에 몰리지 않게 순서대로)
+    var raw; try { raw = JSON.parse(localStorage.getItem('vocabData') || '{}'); } catch (e) { return Promise.resolve(); }
+    var jobs = []; Object.keys(raw).forEach(function (wk) { Object.keys(raw[wk] || {}).forEach(function (bk) { if (!only || (only[0] === wk && (only[1] == null || String(only[1]) === String(bk)))) jobs.push([wk, bk, raw[wk][bk] || []]); }); });
+    var i = 0;
+    function nextJob() {
+      if (i >= jobs.length) return Promise.resolve();
+      var j = jobs[i++], k = 0;
+      function nextItem() {
+        if (k >= j[2].length) return nextJob();
+        var it = j[2][k++]; if (!it || it.ref == null) return nextItem();
+        return resolve(j[0], j[1], it).then(function (r) { cache[ck(j[0], j[1], it)] = r; }, function () {}).then(nextItem);
+      }
+      return lineIndex(j[0], j[1]).then(nextItem, nextItem);
+    }
+    return nextJob();
+  }
+  function startHydrate(only) {
+    var p = hydrate(only).then(function () { if (!only) hydDone = true; try { slimStore(); } catch (e) { console.warn('[vocab] 줄이기 실패', e); } subs.forEach(function (f) { try { f(); } catch (e) {} }); });
+    if (!only) hydrating = p; return p;
+  }
+  if (typeof loadVocabData === 'function') {
+    oLoad = loadVocabData;
+    window.loadVocabData = loadVocabData = function () {
+      var data = oLoad.apply(this, arguments);
+      try { Object.keys(data).forEach(function (wk) { var bs = data[wk]; if (bs && typeof bs === 'object') Object.keys(bs).forEach(function (bk) { if (Array.isArray(bs[bk])) bs[bk].forEach(function (it) { if (it && it.ref != null) overlay(wk, bk, it); }); }); }); } catch (e) {}
+      return data;
+    };
+  }
+  // 단어를 새로 담으면 그 책을 다시 읽어 둔다
+  if (typeof toggleVocabWord === 'function') {
+    var oTog = toggleVocabWord;
+    window.toggleVocabWord = toggleVocabWord = function (wk, bk) { var r = oTog.apply(this, arguments); try { startHydrate([wk, bk]); } catch (e) {} return r; };
+  }
+  if (typeof saveVocabDataObj === 'function') {
+    var oSave = saveVocabDataObj;
+    window.saveVocabDataObj = saveVocabDataObj = function (data) { try { data = slimmed(data).data; } catch (e) {} return oSave.call(this, data); };
+  }
+  // 작품 화면을 열 때 그 작품의 책을 먼저 읽어 둔다(복사본이 없어도 뜻이 비지 않게). 이미 읽었으면 바로 연다
+  if (typeof openVocabWork === 'function') {
+    var oOpen = openVocabWork; oOpenWork = oOpen;
+    window.openVocabWork = openVocabWork = function (wk) {
+      var args = arguments, self = this; lastWk = wk;
+      if (hydDone && !hasUnread(wk)) return oOpen.apply(self, args);
+      return startHydrate([wk]).then(function () { return oOpen.apply(self, args); }, function () { return oOpen.apply(self, args); });
+    };
+  }
+  // 시험 문제 풀: 미등록 단어는 낼 수 없다(뜻을 채워 등록하면 들어온다)
+  if (typeof openVocabQuizHome === 'function') { /* 아래 getVocabList 감싸기로 처리하지 않고, 시험 화면이 쓰는 목록에서만 거른다 */ }
+  setTimeout(function () { try { startHydrate(); } catch (e) {} }, 800);   // 앱이 뜬 뒤 한가할 때 미리 읽어 둔다(운영자: 필요하면 미리 조금 불러오기)
+  // 미등록 단어의 뜻 칸: 적고 Enter·포커스를 옮기면 내 칸(memof … meaning)에 저장 → 등록. 줄의 점수는 10점으로 시작한다
+  function saveOwnMeaning(inp) {
+    var row = inp.closest('.vp-row'); if (!row) return;
+    var v = inp.value.trim(); if (!v) return;
+    var wk = row.dataset.wk, bk = row.dataset.b, ref = row.dataset.ref, wi = +row.dataset.wi, mk = memoKey(wk, bk, ref, wi);
+    if (!mk) return;
+    try { localStorage.setItem('memof::' + mk + '::meaning', v); } catch (e) { return; }
+    var cellEl = inp.closest('.vp-unreg'); if (cellEl) { cellEl.classList.remove('vp-unreg'); cellEl.textContent = v; }
+    var sc = row.querySelector('.vp-sc'); if (sc) { sc.classList.remove('vp-sc-un'); sc.setAttribute('aria-label', '10'); var i = sc.querySelector('i'), b = sc.querySelector('b'); if (i) i.style.width = '10%'; if (b) b.textContent = '10'; }
+    try { if (window.SJ_notify) SJ_notify('등록했어요. 10점으로 시작해요.'); } catch (e) {}
+  }
+  document.addEventListener('change', function (e) { if (e.target && e.target.classList && e.target.classList.contains('vp-unreg-in')) saveOwnMeaning(e.target); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target && e.target.classList && e.target.classList.contains('vp-unreg-in')) { e.preventDefault(); e.target.blur(); } });
+  window.SJ_vinfo = { slim: slimStore, moved: function () { return movedLog.slice(); }, registered: registered, unreg: unreg, hydrate: startHydrate, ready: function () { return hydDone; },
+    whenHydrated: function (f) { if (hydDone) f(); else subs.push(f); }, _cache: function () { return cache; }, _own: own, chapter: chapter, dataVar: dataVar, memoKey: memoKey, own: own, ai: ai, resolve: resolve, preload: preload, context: context, _reset: function () { idxCache = {}; } };
+})();
+</script>
+<style id="sj-vocab-info-css">
+.vp-unreg-in{width:100%;box-sizing:border-box;font:inherit;padding:6px 8px;border:0;border-bottom:1px dashed var(--border,rgba(128,128,128,.5));background:transparent;color:inherit}
+.vp-unreg-in::placeholder{opacity:.55}
+.vp-sc-un{filter:grayscale(1);opacity:.6}
+.vp-sc-un b{opacity:.8}</style>
 </body>
 </html>
