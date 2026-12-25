@@ -22,7 +22,7 @@ function make(lines = {}, opts = {}) {
     ],
     VOCAB_LINE_SOURCES: opts.vs || { iliad: { 6: 'linesIliad6' } },   // 옛 표: 6권만 있다
     loadChapterData: async dv => { loads.push(dv); if (!lines[dv]) throw new Error('없음'); return lines[dv]; },
-    loadVocabData: () => JSON.parse(ls.get('vocabData') || '{}'), toggleVocabWord: () => true, document: { addEventListener() {}, querySelector() { return null; } }, setTimeout: () => 0,
+    loadVocabData: () => JSON.parse(ls.get('vocabData') || '{}'), toggleVocabWord: () => true, openVocabWork: () => 'opened', saveVocabDataObj: d => ls.set('vocabData', JSON.stringify(d)), document: { addEventListener() {}, querySelector() { return null; } }, setTimeout: () => 0,
     Promise, JSON, String, Array, Object
   };
   ctx.window = ctx;
@@ -114,4 +114,17 @@ test('미등록: 뜻이 없는 단어는 미등록이고, 내가 뜻을 쓰면 �
   ls.set('memof::memoc::linesContainerIliad7::Iliad 7.1::1::meaning', '말하고서');
   assert.equal(V.unreg('iliad', 7, it), false, '내가 뜻을 쓰면 등록');
   assert.equal(V.unreg('iliad', 6, { ref: 'Iliad 6.1', wIdx: 0, gloss_kr: '그러나' }), false, '뜻이 있는 단어는 등록');
+});
+
+test('저장 줄이기: 정적·내 칸에서 읽은 값은 복사본을 떼고, 정적에 없는 값과 못 읽은 책의 항목은 그대로 둔다', async () => {
+  const { V, ls } = make({ linesIliad6: L6 });
+  const full = { ref: 'Iliad 6.1', wIdx: 0, g: 'Αὐτὰρ', lemma: 'αὐτάρ', pos: '접속사', gloss_kr: '그러나', parse: '불변화', principalParts: '복사본에만 있는 주요형', gloss_en: 'but', savedAt: 5 };
+  const lost = { ref: 'Iliad 9.9', wIdx: 0, g: '못읽음', gloss_kr: '복사본 뜻', lemma: 'x', savedAt: 6 };   // 7권 아닌 책: 정적 데이터 없음
+  ls.set('vocabData', JSON.stringify({ iliad: { 6: [full], 9: [lost] } }));
+  await V.hydrate();
+  const saved = JSON.parse(ls.get('vocabData'));
+  assert.equal(JSON.stringify(Object.keys(saved.iliad[6][0]).sort()), JSON.stringify(['g', 'gloss_en', 'principalParts', 'ref', 'savedAt', 'wIdx']), '정적에 있는 값(원형·품사·뜻·형태 분석)은 떼고, 정적에 없는 주요형·영어 뜻은 남긴다');
+  assert.equal(saved.iliad[6][0].principalParts, '복사본에만 있는 주요형');
+  assert.equal(saved.iliad[9][0].gloss_kr, '복사본 뜻', '못 읽은 책은 그대로');
+  assert.equal(saved.iliad[9][0].lemma, 'x');
 });
