@@ -361,7 +361,7 @@ html.sj-booted::before{content:none!important;display:none!important}
 <title>Unstolen · 고전 원문 학습 도구</title>
 <meta name="description" content="일리아스·변신 이야기·창세기 등 고전 원문을 단어별 문법 분석과 한국어 번역으로 읽는 무료 학습 도구.">
 <link rel="canonical" href="https://YOUR-DOMAIN.example/shell.html" id="sjCanonical">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Unstolen"><meta property="og:title" content="Unstolen · 고전 원문 학습 도구" id="sjOgTitle"><meta property="og:description" content="고전 원문을 단어별 문법 분석과 함께 읽는 학습 도구." id="sjOgDesc"><meta property="og:image" content="https://YOUR-DOMAIN.example/img/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Unstolen Classics"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Unstolen"><meta property="og:title" content="Unstolen — Read Greek, Hebrew &amp; Latin Texts Word by Word" id="sjOgTitle"><meta property="og:description" content="Free app for reading the Bible, the Iliad and Ovid in the original, with every word parsed and translated." id="sjOgDesc"><meta property="og:image" content="https://YOUR-DOMAIN.example/img/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Unstolen Classics"><meta name="twitter:card" content="summary_large_image">
 <!-- 서재(허브) 화면과 공통 UI에 쓰는 기본 폰트만 즉시 로드. 작품별(그리스어/라틴어/히브리어)
      장식 폰트 26종은 해당 작품 화면에 처음 들어갈 때 loadFontGroup()이 동적으로 추가함
      (스크립트 하단 WORK_FONT_URLS 참고). -->
@@ -20935,6 +20935,7 @@ function merged(localV, serverV, v) {
     var v = rowsOf(head)[k]; return v == null ? undefined : hash(v);
   }
   function applyRows(head, items) {
+    if (head === USER_LINES_KEY) return 0;   // 서버에 예전에 올라간 수정본이 남아 있어도 받지 않는다
     if (head === SCORE_KEY) {   // 시도·맞힌 수는 기기별로 합치고 나머지는 최근 복습 쪽. 합친 값이 받은 값과 다르면 다음 올리기에 올라간다
       var sa = scApi();
       if (!sa || !sa.ready()) { var box = window.__sjScoreInbox = window.__sjScoreInbox || []; box.push.apply(box, items); return items.length; }   // 준비되면 sj-srs-js 가 합친다. shadow 는 안 바꿔 다음에 다시 맞춘다
@@ -20977,7 +20978,7 @@ function merged(localV, serverV, v) {
     var sc = verDirty(SCORE_KEY, scVer() !== lastScVer, scString());
     if (u === 'same') lastUlVer = ulVer(); else if (u) dirty[USER_LINES_KEY] = 1;
     if (sc === 'same') lastScVer = scVer(); else if (sc) dirty[SCORE_KEY] = 1;
-    var keys = Object.keys(dirty).filter(function (k) { return !(k === USER_LINES_KEY && (!ulReady() || ulString() == null)) && !(k === SCORE_KEY && scString() == null); }), out = [];
+    var keys = Object.keys(dirty).filter(function (k) { return k !== USER_LINES_KEY && !(k === SCORE_KEY && scString() == null); }), out = [];   // 정보 추가로 만든 행(userLines)은 동기화하지 않는다: 앱 자체이지 사용자 기록이 아님(운영자 2026-12-25)
     keys.forEach(function (key) {
       if (key === USER_LINES_KEY && (!ulReady() || ulString() == null)) return;   // 수정본을 아직 못 읽었으면 지운 것으로 착각하지 않게 건너뜀
       var cur = currentValue(key), seen = {};
@@ -21085,7 +21086,7 @@ function merged(localV, serverV, v) {
   function deviceData() {
     var d = {};
     deviceKeys().forEach(function (sk) { var b = sk.slice(STASH.length); if (isSyncedStorageKey(b) && b !== SCORE_KEY) d[b] = LS.getItem(sk); });
-    return readDeviceIdb().then(function (o) { if (o.userLines) d.userLines = o.userLines; if (o[SCORE_KEY]) d[SCORE_KEY] = o[SCORE_KEY]; return d; });
+    return readDeviceIdb().then(function (o) { if (o[SCORE_KEY]) d[SCORE_KEY] = o[SCORE_KEY]; return d; });
   }
   // 올릴 수 있는 이 기기 행 = 계정(서버와 맞춘 값 shadow)에 아직 없는 것만. 이미 있는 행은 같든 다르든 건드리지 않는다
   // (운영자 2026-12-23: 엉뚱한 계정에 올리기를 눌러도 그 계정의 원래 자료가 덮여 사라지지 않게. 점수는 늘 합치므로 예외)
@@ -21338,6 +21339,10 @@ function merged(localV, serverV, v) {
   // 처음이면 이 기기 자료를 모두 올려 보고 서버 자료를 받는다(1단계 규칙). 다른 계정이었으면 기록을 새로 시작한다.
   (function () {
     var q; try { q = new URLSearchParams(location.search); } catch (e) { return; }
+    if (q.get('acct')) {   // 앱 속 브라우저에서 건너온 링크: 내 계정을 바로 연다
+      q.delete('acct');
+      try { history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + '#/account'); } catch (e) {}
+    }
     var res = q.get('sjLogin'); if (!res) return;
     q.delete('sjLogin');
     try { history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash); } catch (e) {}
@@ -21494,6 +21499,23 @@ function merged(localV, serverV, v) {
     };
     setTimeout(function () { i.focus(); i.select(); }, 50);
   }
+  // 페이스북·인스타그램 같은 앱 속 브라우저에서는 Google 이 로그인을 막는다(403 disallowed_useragent, 2026-12-25).
+  // 눌러 봐야 Google 오류 화면이라, 바깥 브라우저로 나가는 방법을 대신 보여 준다
+  var IN_APP = /FBAN|FBAV|FB_IAB|Instagram|BytedanceWebview|musical_ly|KAKAOTALK|NAVER\(inapp|MicroMessenger|Snapchat| Line\/|; wv\)/;
+  function outsideStep(sec) {
+    var url = location.origin + '/shell.html?lang=' + (window.UI_LANG || 'ko') + '&acct=1', android = /Android/.test(navigator.userAgent);
+    sec.appendChild(el('p', 'sj-ac-note', '이 앱 속 브라우저에서는 Google 로그인이 막혀요. Chrome이나 Safari에서 열면 로그인할 수 있어요.'));
+    if (android) sec.appendChild(btn('Chrome에서 열기', function () { location.href = 'intent://' + url.replace(/^https?:\/\//, '') + '#Intent;scheme=' + location.protocol.slice(0, -1) + ';package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(url) + ';end'; }, true));
+    var field = document.createElement('input'); field.className = 'sj-ac-url'; field.readOnly = true; field.value = url; field.setAttribute('aria-label', T('링크 복사'));
+    field.onfocus = function () { field.select(); };
+    var copy = btn('링크 복사', function () {
+      var done = function () { copy.textContent = T('복사했어요. Chrome이나 Safari 주소창에 붙여 넣으세요.'); };
+      var old = function () { field.select(); field.setSelectionRange(0, url.length); try { if (document.execCommand('copy')) done(); } catch (e) {} };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, old); else old();
+    }, true);   // Android 에서는 'Chrome에서 열기' 뒤의 둘째 주 단추(테두리만)
+    sec.appendChild(copy); sec.appendChild(field);
+    sec.appendChild(el('p', 'sj-ac-note', '오른쪽 위 ··· 메뉴의 ‘브라우저에서 열기’를 눌러도 돼요.'));
+  }
   // 로그인 전 동의 창: 약관·개인정보처리방침 링크, 체험 시작 안내, 서버에 남는 것
   function consent(provider) {
     var box = dlg.querySelector('.sj-acct-row'); box.innerHTML = '';
@@ -21533,7 +21555,9 @@ function merged(localV, serverV, v) {
         ['메모·내 번역·단어장·읽던 위치가 PC·태블릿·폰에서 이어져요.', '처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.', '이메일이나 이름은 받지 않아요. 로그인 업체의 고유 번호 하나만 써요.', '로그인하지 않아도 앱은 그대로 쓸 수 있고, 자료는 이 기기에 남아요.'].forEach(function (t) { ul.appendChild(el('li', '', t)); });
         var prov = (health && health.login) || [];
         var gl = el('section', 'sj-ac-sec'); gl.appendChild(el('h3', 'sj-ac-lbl', '로그인')); box.appendChild(gl);
-        if (prov.indexOf('google') >= 0) gl.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
+        var inApp = IN_APP.test(navigator.userAgent || '');
+        if (prov.indexOf('google') >= 0 && inApp) outsideStep(gl);
+        else if (prov.indexOf('google') >= 0) gl.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
         // Facebook 로그인은 아직 연결이 안 돼 단추만 잠시 숨김(운영자 2026-12-23). 다시 켤 때는 FB_BTN 을 true 로
         var FB_BTN = false;
         if (FB_BTN && prov.indexOf('facebook') >= 0) gl.appendChild(btn('Facebook으로 로그인', function () { consent('facebook'); }, true));
@@ -23598,6 +23622,12 @@ html[lang="ko"] #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec>.sj-ac-lis
   #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec+.sj-ac-sec{border-top:0!important;border-left:1px solid var(--border-soft)!important}
 }
 @media(max-width:480px){#sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec{padding:20px!important}}
+/* 앱 속 브라우저에서 바깥 브라우저로 나가는 안내 */
+#sjAcct.sj-acct-pg .sj-ac-login p.sj-ac-note{margin:0 0 14px;font:14.5px/1.6 var(--sans);color:var(--text-sub);text-wrap:pretty}
+html[lang="ko"] #sjAcct.sj-acct-pg .sj-ac-login p.sj-ac-note{word-break:keep-all}
+#sjAcct.sj-acct-pg .sj-ac-login .sj-acct-btn.primary{justify-content:center;text-align:center}
+:root[data-theme="dark"] #sjAcct.sj-acct-pg .sj-ac-login .sj-acct-btn.primary+.sj-acct-btn.primary{background:none;color:var(--text-main);border:1px solid var(--border)}
+#sjAcct.sj-acct-pg .sj-ac-login .sj-ac-url{display:block;box-sizing:border-box;width:100%;margin:0 0 14px;padding:9px 10px;border:1px solid var(--border);border-radius:4px;background:none;color:var(--text-sub);font:13px var(--sans)}
 </style>
 <style id="sj-qs3-css">
 /* 빠른 검색 다듬기(운영자 2026-12-21): 머리 위 여백 줄이고, 입력칸은 보통 높이, 파란 초점 테두리가 칸 가장자리와 겹치지 않게 밑줄 하나로 */
