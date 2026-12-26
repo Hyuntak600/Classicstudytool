@@ -17,7 +17,8 @@ function scriptById(id) {
   const a = SHELL.indexOf(`<script id="${id}">`), b = SHELL.indexOf('</script>', a);
   return SHELL.slice(a + `<script id="${id}">`.length, b);
 }
-
+
+
 // 로그인 흉내(2026-12-23): 로그인하면 계정 공간으로 들어가려고 켜짐 신호를 적고 화면을 다시 불러온다. 시험에서는 다시 불러온 뒤의 상태(sjSyncOn·sjSyncState)를 만들고 첫 동기화를 한다.
 async function signIn(A) {
   let reloaded = 0; A.location = A.location || {}; A.location.reload = () => { reloaded++; };
@@ -33,7 +34,7 @@ async function signIn(A) {
 
 test('shell.html 의 키 규칙 복사본이 worker/sync-keys.js 와 같다', () => {
   const s = scriptById('sj-sync-js');
-  const inner = s.slice(s.indexOf(START) + START.length, s.indexOf(END)).trim();
+  const inner = s.slice(s.indexOf(START) + START.length, s.indexOf(END)).replace(/\r/g, '').trim();   // shell.html 줄 끝이 CRLF 여도 같은 규칙
   assert.equal(inner, inlineKeysCode(), 'node scripts/sync_inline.mjs 를 돌리세요');
 });
 
@@ -350,4 +351,53 @@ test('정보 추가로 만든 행(userLines)은 올리지도 받지도 않는다
   B.localStorage.setItem('sjMig_m14ref1', '1'); B.localStorage.setItem('sjSyncOn', '1'); B.localStorage.setItem('sjSyncState', JSON.stringify({ cursor: 0 }));
   await B.SJ_sync.now();
   assert.equal(B.__ulStr, '{}');
+});
+
+test('1단계: 받은 적이 있으면 올리기 한 번에 받기까지 — 두 기기가 같은 메모를 고쳐도 나중 쪽이 이기고 덮인 쪽은 남는다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const jarA = {}, A = makeDevice(env, jarA);
+  A.localStorage.setItem('sjMig_m14ref1', '1');
+  A.localStorage.setItem('memoc::linesContainerIliad::Iliad 1.1::0', '처음');
+  A.localStorage.setItem('vocabMemorized', JSON.stringify({ iliad: { 1: { 'Iliad 1.1::0': true } } }));
+  await signIn(A);
+  const jarB = { cookie: jarA.cookie }, B = makeDevice(env, jarB);
+  B.localStorage.setItem('sjMig_m14ref1', '1'); B.localStorage.setItem('sjSyncOn', '1');
+  B.localStorage.setItem('sjSyncState', JSON.stringify({ cursor: 0 }));
+  await B.SJ_sync.now();
+  assert.equal(B.localStorage.getItem('memoc::linesContainerIliad::Iliad 1.1::0'), '처음');
+
+  // A 가 먼저 고쳐 올림 → B 가 나중에 같은 메모와 외움을 고침(아직 A 것을 안 받음)
+  A.localStorage.setItem('memoc::linesContainerIliad::Iliad 1.1::0', 'A 고침');
+  const mA = JSON.parse(A.localStorage.getItem('vocabMemorized')); mA.iliad['1']['Iliad 1.2::0'] = true; A.localStorage.setItem('vocabMemorized', JSON.stringify(mA));
+  await A.SJ_sync.now();
+  await new Promise(r => setTimeout(r, 5));
+  B.localStorage.setItem('memoc::linesContainerIliad::Iliad 1.1::0', 'B 고침');
+  const mB = JSON.parse(B.localStorage.getItem('vocabMemorized')); mB.iliad['1']['Iliad 1.3::0'] = true; B.localStorage.setItem('vocabMemorized', JSON.stringify(mB));
+  const calls = []; const f0 = B.fetch; B.fetch = (p, o = {}) => { calls.push((o.method || 'GET') + ' ' + p.split('?')[0]); return f0(p, o); };
+  const r = await B.SJ_sync.now();
+  assert.ok(!r.error, JSON.stringify(r));
+  assert.ok(!calls.includes('GET /api/sync'), '따로 받지 않음: ' + calls.join(', '));
+  assert.equal(B.localStorage.getItem('memoc::linesContainerIliad::Iliad 1.1::0'), 'B 고침', '나중 쪽');
+  assert.equal(JSON.parse(B.localStorage.getItem('sjOther::memoc::linesContainerIliad::Iliad 1.1::0')).v, 'A 고침', '덮인 쪽 남김');
+  assert.deepEqual(Object.keys(JSON.parse(B.localStorage.getItem('vocabMemorized')).iliad['1']).sort(), ['Iliad 1.1::0', 'Iliad 1.2::0', 'Iliad 1.3::0'], '외움은 합침');
+  // A 가 받으면 B 의 결과가 온다
+  await A.SJ_sync.now();
+  assert.equal(A.localStorage.getItem('memoc::linesContainerIliad::Iliad 1.1::0'), 'B 고침');
+  assert.deepEqual(Object.keys(JSON.parse(A.localStorage.getItem('vocabMemorized')).iliad['1']).sort(), ['Iliad 1.1::0', 'Iliad 1.2::0', 'Iliad 1.3::0']);
+  // 바뀐 게 없으면 받기 한 번(빈 응답)
+  calls.length = 0; await B.SJ_sync.now();
+  assert.deepEqual(calls, ['GET /api/sync']);
+});
+
+test('1단계: 쌓이는 자료(점수·외움·읽던 위치)는 3분, 사람이 쓴 자료(메모·단어장)는 8초 뒤 올리기를 예약한다', async () => {
+  const env = { APP_ENV: 'preview', DB: makeD1(path.join(ROOT, 'migrations')), ASSETS: { fetch: async () => new Response('') } };
+  const delays = [];
+  const A = makeDevice(env, {}, { setTimeout: (f, ms) => { delays.push(ms); return delays.length; }, clearTimeout: () => {}, requestIdleCallback: f => f() });
+  A.localStorage.setItem('sjSyncOn', '1');
+  delays.length = 0;
+  A.localStorage.setItem('readPos', '{}');
+  A.localStorage.setItem('vocabMemorized', '{}');
+  assert.deepEqual(delays.filter(d => d >= 1000), [180000], '쌓이는 자료: 3분 한 번(더 바뀌어도 미루지 않음)');
+  A.localStorage.setItem('memoc::linesContainerIliad::Iliad 1.1::0', 'x');
+  assert.ok(delays.includes(8000), '메모: 8초');
 });

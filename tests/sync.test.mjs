@@ -236,3 +236,33 @@ test('읽던 위치: 행으로 나눠 올리고, 겹치면 더 읽은 쪽', asyn
   const r2 = resolveRow(['readPos', 'view-iliad24'].join(SEP), '{"idx":150,"max":150,"t":5}', '{"idx":120,"max":400,"t":8}', 0, 0);
   assert.equal(r2.use, 'merged'); assert.deepEqual(JSON.parse(r2.v), { idx: 150, max: 400, t: 8 });
 });
+
+test('올리기에 since 를 주면: 다른 기기가 고친 키는 held 로 돌려주고 안 쓰며, 그 사이 바뀐 행을 같이 준다', async () => {
+  const e = env(), cookie = await login(e), mig = ['sjMig_m14ref1'];
+  const post = body => worker.fetch(req('POST', '/api/sync', { body: { mig, ...body }, cookie }), e).then(r => r.json());
+  const r1 = await post({ items: [{ k: 'memo::Iliad 1.1::0', v: 'A1' }, { k: 'memo::Iliad 1.2::0', v: 'B1' }] });
+  assert.equal(r1.rev, 1);
+  // 다른 기기가 1.1 을 고침(rev 2)
+  const r2 = await post({ items: [{ k: 'memo::Iliad 1.1::0', v: '다른 기기' }] });
+  assert.equal(r2.rev, 2);
+  // 이 기기는 rev 1 까지만 받은 채 1.1·1.3 을 올림
+  const r3 = await post({ since: 1, items: [{ k: 'memo::Iliad 1.1::0', v: '이 기기' }, { k: 'memo::Iliad 1.3::0', v: 'C1' }] });
+  assert.deepEqual(r3.held, ['memo::Iliad 1.1::0']);
+  assert.equal(r3.rev, 3);
+  assert.deepEqual(r3.items.map(i => [i.k, i.v]), [['memo::Iliad 1.1::0', '다른 기기']], '내가 방금 쓴 rev 3 은 빼고 rev 2 만');
+  assert.equal(r3.more, false); assert.equal(r3.next, 3);
+  const all = await (await worker.fetch(req('GET', '/api/sync?since=0', { cookie }), e)).json();
+  const byK = Object.fromEntries(all.items.map(i => [i.k, i.v]));
+  assert.equal(byK['memo::Iliad 1.1::0'], '다른 기기', 'held 는 쓰지 않음');
+  assert.equal(byK['memo::Iliad 1.3::0'], 'C1');
+  // 전부 held 면 쓰지 않고 rev 그대로
+  const r4 = await post({ since: 1, items: [{ k: 'memo::Iliad 1.1::0', v: '또' }] });
+  assert.equal(r4.rev, 3); assert.deepEqual(r4.held, ['memo::Iliad 1.1::0']);
+  assert.ok(r4.items.length >= 2);
+  // since 없으면 예전처럼 rev 만
+  const r5 = await post({ items: [{ k: 'memo::Iliad 1.4::0', v: 'D' }] });
+  assert.deepEqual(Object.keys(r5), ['rev']);
+  // 빈 올리기 + since = 받기
+  const r6 = await post({ since: 3, items: [] });
+  assert.deepEqual(r6.items.map(i => i.k), ['memo::Iliad 1.4::0']);
+});
