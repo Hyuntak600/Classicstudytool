@@ -6,7 +6,8 @@ import { start as authStart, callback as authCallback, parseSignedRequest, PROVI
 import { webhook as paddleWebhook, config as billingConfig, portal as billingPortal, payTag, ACTIVE } from './paddle.js';
 
 const DAY = 86400000;
-const SESSION_DAYS = 30;
+const SESSION_DAYS = 90;   // 로그인 유지 기간(2026-12-22: 30 → 90일). 쓰는 동안은 반쯤 지났을 때 DB 만료일과 쿠키 둘 다 다시 늘린다
+const renewedCookie = new WeakMap();   // 요청 → 이번에 새로 늘린 세션 토큰(응답에 쿠키를 다시 실어 보낸다)
 const TRIAL_DAYS = 14;
 const COOKIE = '__Host-sid';
 const MAX_BODY = 256 * 1024;   // 한 번에 받는 크기(무료 CPU 10ms 안에서 JSON 을 풀 수 있게)
@@ -26,7 +27,12 @@ export default {
     const url = new URL(request.url);
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
     try {
-      return await route(request, env, url);
+      const res = await route(request, env, url);
+      const tok = renewedCookie.get(request);
+      if (!tok) return res;
+      const out = new Response(res.body, res);   // 응답 머리를 고칠 수 있게 복사
+      out.headers.append('set-cookie', sessionCookie(tok, SESSION_DAYS * 86400));
+      return out;
     } catch (e) {
       console.error('api error', e && e.stack || e);
       return json({ error: 'server' }, 500);
@@ -124,6 +130,7 @@ export async function getUser(request, env, now = Date.now()) {
   }
   if (row.expires_at - now < SESSION_DAYS * DAY / 2) {
     await env.DB.prepare('UPDATE sessions SET expires_at = ? WHERE id_hash = ?').bind(now + SESSION_DAYS * DAY, h).run();
+    renewedCookie.set(request, token);   // 쿠키 Max-Age 도 같이 늘려야 한다. 안 그러면 DB 는 살아 있어도 브라우저가 처음 로그인 뒤 30일에 쿠키를 버린다
   }
   return { id: row.id, rev: row.rev, mig: parseMig(row.mig), trialEndsAt: row.trial_ends_at, termsVer: row.terms_ver, nickname: row.nickname || null, idSet: !!row.nick_key, dev: !!row.dev, tokenHash: h,
     kvRows: row.kv_rows || 0, kvBytes: row.kv_bytes || 0, kvCheckedAt: row.kv_checked_at || 0, wrDay: row.wr_day || 0, wrRows: row.wr_rows || 0,
@@ -206,17 +213,17 @@ async function me(request, env) {
   if (!u) return json({ error: 'auth' }, 401);
   const pro = isPro(u);
   return json({ userId: u.id, rev: u.rev, mig: u.mig, canPush: canPush(u), trialEndsAt: u.trialEndsAt, termsVer: u.termsVer || null, nickname: u.nickname, idSet: u.idSet || u.dev, dev: u.dev, payTag: await payTag(env, u.id),
-    plan: pro ? 'pro' : (u.trialEndsAt > Date.now() ? 'trial' : 'free'), sub: pro && u.sub ? { status: u.sub.status, periodEnd: u.sub.periodEnd, cancelAt: u.sub.cancelAt } : null });
+    plan: pro ? 'pro' : (u.trialEndsAt > Date.now() ? 'trial' : 'free'), sub: pro && u.sub && !u.dev ? { status: u.sub.status, periodEnd: u.sub.periodEnd, cancelAt: u.sub.cancelAt } : null });
 }
 
 // 닉네임: 사용자가 직접 정하는 표시 이름. 앞뒤 공백·제어 문자 없애고 20자(코드 포인트)까지, 비우면 지움
-export function cleanNickname(v) {
+export function cleanNickname(v, max = 20) {
   if (typeof v !== 'string') return null;
   const t = v.replace(/[\u0000-\u001f\u007f-\u009f\u200b\u200e\u200f\ufeff\u2028-\u202e\u2066-\u2069]/g, '').replace(/\s+/g, ' ').trim();
   if (!t) return '';
   // 글자 수는 화면에 보이는 글자 단위로(이모지·결합 문자도 한 글자). 그 밖의 유니코드는 무엇이든 받는다
   const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(t), x => x.segment) : Array.from(t);
-  return seg.slice(0, 20).join('').trim();
+  return seg.slice(0, max).join('').trim();
 }
 // 닉네임 = 아이디(2026-12-22): 처음 한 번만 정하고, 다른 사람과 겹칠 수 없다(대소문자·공백·전각/반각 차이도 같은 것으로 봄).
 // 아이디 칸에 비밀값 DEV_CODE(24자 이상)를 넣으면 개발자 계정이 된다(늘 Pro). 그 글자는 어디에도 저장하지 않는다.
@@ -237,6 +244,7 @@ async function setNickname(request, env) {
   }
   const n = cleanNickname(raw), key = n ? nickKey(n) : '';
   if (Array.from(key).length < 2) return json({ error: 'short' }, 400);
+  if (n !== cleanNickname(raw, Infinity)) return json({ error: 'long' }, 400);   // 말없이 잘라서 정하면 바꿀 수 없으니 다시 쓰게 한다
   if (RESERVED.has(key) || key.startsWith('dev:')) return json({ error: 'reserved' }, 409);
   if (await env.DB.prepare('SELECT 1 AS x FROM users WHERE nick_key = ?').bind(key).first()) return json({ error: 'taken' }, 409);
   try {
@@ -304,7 +312,9 @@ export async function push(request, env) {
   const now = Date.now(), today = Math.floor(now / DAY);
   // 하루 쓰기 한도: 같은 것을 넣었다 뺐다 되풀이해도 하루에 이만큼까지만 쓴다. 기기는 429 를 받으면 30초 → … → 10분 간격으로 다시 시도한다
   const usedToday = u.wrDay === today ? u.wrRows : 0;
-  if (usedToday + list.length > limit(env, 'daily')) return json({ error: 'daily', max: limit(env, 'daily') }, 429, { 'retry-after': String(Math.ceil(((today + 1) * DAY - now) / 1000)) });
+  // 개발자 계정 한정 일괄 올리기(운영자 결정 2026-12-23): DEV_BULK_UNTIL(밀리초 시각)이 지금보다 뒤인 동안만 하루 쓰기·저장 한도를 건너뛴다. 값을 지우면 끝
+  const bulk = u.dev && Number(env.DEV_BULK_UNTIL) > now;
+  if (!bulk && usedToday + list.length > limit(env, 'daily')) return json({ error: 'daily', max: limit(env, 'daily') }, 429, { 'retry-after': String(Math.ceil(((today + 1) * DAY - now) / 1000)) });
   // 저장 한도: 이번에 새로 생기는 행 수와 늘어나는 바이트를 미리 잰다(이미 있는 키는 크기 차이만). 지우기·줄이기는 늘 받는다
   let d = await growth(env, u.id, list), rows = u.kvRows, bytes = u.kvBytes;
   const over = () => (d.rows > 0 && rows + d.rows > limit(env, 'rows')) || (d.bytes > 0 && bytes + d.bytes > limit(env, 'bytes'));
@@ -313,7 +323,7 @@ export async function push(request, env) {
     const c = await tidy(env, u.id, now); rows = c.rows; bytes = c.bytes;
     if (c.purged) d = await growth(env, u.id, list);
   }
-  if (over()) return json({ error: 'quota', rows, bytes, maxRows: limit(env, 'rows'), maxBytes: limit(env, 'bytes') }, 413);
+  if (!bulk && over()) return json({ error: 'quota', rows, bytes, maxRows: limit(env, 'rows'), maxBytes: limit(env, 'bytes') }, 413);
   const mig = JSON.stringify([...new Set([...u.mig, ...clientMig])].sort());
   const stmts = [env.DB.prepare('UPDATE users SET rev = rev + 1, mig = ?, kv_rows = MAX(0, kv_rows + ?), kv_bytes = MAX(0, kv_bytes + ?), wr_day = ?, wr_rows = ? WHERE id = ?')
     .bind(mig, d.rows, d.bytes, today, usedToday + list.length, u.id)];

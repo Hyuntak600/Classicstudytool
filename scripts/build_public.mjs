@@ -10,6 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
 import { buildSeoPages } from './build_seo_pages.mjs';
+import { CSP } from './csp.mjs';
 import { buildSearchIndex } from './build_search_index.mjs';
 import { translatePage, POLICY_PAGES } from './i18n_harvest_pages.mjs';
 
@@ -27,7 +28,7 @@ const DIRS = [
   ['fonts', /\.(woff2|css|txt)$/i, null],                   // 직접 올린 글꼴(scripts/fetch_fonts.mjs). OFL.txt 도 같이 올린다(OFL 조건)                                 // 화면 문구 사전(i18n/<언어>.js). keys.json·<언어>.json·pages/ 는 원본이라 올리지 않는다
 ];
 // 색인할 주소(Cloudflare Pages 는 .html 을 뗀 주소로 보낸다). 초안 약관 3종은 noindex 라 넣지 않는다
-const INDEXED = ['shell', 'about', 'privacy', 'contact'];
+const INDEXED = ['about', 'privacy', 'contact'];   // 첫 화면('/')·언어별 첫 화면은 buildSeoPages 가 만들어 seo.urls 로 들어온다(2026-12-23)
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
@@ -87,8 +88,7 @@ if (seo.mixed.length) console.warn(`  한국어가 섞인 다른 언어 페이�
 // canonical: 자리표시 도메인을 실제 도메인으로. 앱의 작품·권 화면은 위 정적 주소를 canonical 로 쓴다(sj-route-js 의 SITE)
 if (SITE) {
   const fix = (f, from, to) => { const p = path.join(OUT, f); const s = fs.readFileSync(p, 'utf8'); if (!s.includes(from)) { console.warn('canonical 못 찾음:', f); return; } fs.writeFileSync(p, s.replace(from, to)); };
-  fix('shell.html', 'href="https://YOUR-DOMAIN.example/shell.html"', `href="${SITE}/shell"`);
-  fix('index.html', 'rel="canonical" href="shell.html"', `rel="canonical" href="${SITE}/shell"`);
+  fix('shell.html', 'href="https://YOUR-DOMAIN.example/shell.html"', `href="${SITE}/"`);   // 앱 주소(/shell)는 첫 화면('/')으로 합친다
   fix('shell.html', "var SITE = 'https://YOUR-DOMAIN.example';", `var SITE = '${SITE}';`);
   fix('shell.html', 'content="https://YOUR-DOMAIN.example/img/og-image.png"', `content="${SITE}/img/og-image.png"`);
   // 사이트맵 3단: sitemap.xml(색인 파일) → sitemap-core.xml(앱·정책·작품 목록·작품 페이지·각 작품 첫 장) + sitemap-chapters.xml(나머지 장).
@@ -122,7 +122,7 @@ if (SITE) {
     const seg = u.replace(/\/$/, '').split('/'); const ui = UI_OF[seg[0]] ? UI_OF[seg.shift()] : '', r = seg.join('/');
     if (seg.length === 2 && /^\d+$/.test(seg[1])) return chapDate[`${ui}|${r}`] || '';
     if (seg.length === 1 && workDate[`${ui}|${r}`] !== undefined) return workDate[`${ui}|${r}`];
-    if (r === 'library' || seg[0] === 'learn') return allDate;
+    if (r === '' || r === 'ko' || r === 'library' || seg[0] === 'learn') return allDate;
     if (fs.existsSync(path.join(ROOT, r + '.html'))) return maxD(GITDATE.get(r + '.html'), ui ? GITDATE.get(`i18n/pages/${ui}.json`) : '');
     return '';
   };
@@ -131,7 +131,9 @@ if (SITE) {
   const first = {};
   for (const u of seo.urls) { const c = chap(u); if (c && (first[c.k] == null || c.n < first[c.k])) first[c.k] = c.n; }
   const core = [...INDEXED, ...policyUrls], rest = [];
-  for (const u of seo.urls) { const c = chap(u); (!c || c.n === first[c.k] ? core : rest).push(u); }
+  // /<언어>/learn/<독자층>/ (en·ko 빼고)은 아래 _redirects 의 /<언어>/:work/:n 규칙에 가려 앱으로 302 되므로 사이트맵에 넣지 않는다(200 이 아닌 주소는 사이트맵에 두지 않는다)
+  const shadowed = u => PLANGS.some(([, d]) => d !== 'en' && u.startsWith(d + '/learn/'));
+  for (const u of seo.urls.filter(u => !shadowed(u))) { const c = chap(u); (!c || c.n === first[c.k] ? core : rest).push(u); }
   const urlset = list => '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + list.map(u => { const d = lastmodOf(u); return `  <url><loc>${SITE}/${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`; }).join('\n') + '\n</urlset>\n';
   fs.writeFileSync(path.join(OUT, 'sitemap-core.xml'), urlset(core));
@@ -143,13 +145,22 @@ if (SITE) {
   console.warn('SITE_URL 이 없어 canonical·sitemap.xml 을 만들지 않았습니다.');
 }
 // _redirects(Cloudflare 정적 파일 규칙): 장 단위 정적 페이지가 없는 8개 언어의 /<언어>/<작품>/<권>/ 은 그 언어 앱의 같은 권으로 보낸다(302, 사이트맵에는 없음).
-// 한국어는 뿌리 경로라 /ko/... 로 들어오면 뿌리로 옮긴다. 정적 파일 전체를 shell.html 로 받는 SPA 방식(/* /shell.html 200)은 쓰지 않는다:
+// 한국어는 뿌리 경로라 /ko/... 로 들어오면 뿌리로 옮긴다(첫 화면 /ko/ 만 제 페이지가 있어 그대로 둔다, 2026-12-25). 정적 파일 전체를 shell.html 로 받는 SPA 방식(/* /shell.html 200)은 쓰지 않는다:
 // shell.html 의 상대 경로(data/·i18n/·img/)가 깊은 주소에서 깨지고, 없는 주소가 모두 200 이 되어 Search Console 에 '소프트 404' 로 잡힌다
 const FULL_DIRS = new Set(['en']);
-fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/* /:splat 301\n'
+// 자동 요청 파일 별칭(2026-12-23): 아이폰 사파리·메신저 링크 미리보기·구형 브라우저가 <link> 와 상관없이 뿌리에서 찾는 파일. 404 가 쌓이지 않게 같은 파일을 뿌리에도 둔다
+for (const a of ['apple-touch-icon.png', 'apple-touch-icon-precomposed.png', 'apple-touch-icon-120x120.png', 'apple-touch-icon-180x180.png']) fs.copyFileSync(path.join(ROOT, 'img/apple-touch-icon.png'), path.join(OUT, a));
+fs.copyFileSync(path.join(ROOT, 'img/favicon-32.png'), path.join(OUT, 'favicon-32.png'));
+fs.copyFileSync(path.join(ROOT, 'img/favicon.svg'), path.join(OUT, 'favicon.svg'));
+fs.copyFileSync(path.join(ROOT, 'manifest.json'), path.join(OUT, 'manifest.webmanifest'));
+fs.writeFileSync(path.join(OUT, 'browserconfig.xml'), '<?xml version="1.0" encoding="utf-8"?>\n<browserconfig><msapplication><tile><square150x150logo src="/img/icon-192.png"/><TileColor>#1b1a18</TileColor></tile></msapplication></browserconfig>\n');
+// 참고(2026-12-23 운영 확인): /de/img/… 같은 에셋 경로는 아래 /<언어>/:work/:n 규칙이 받아 앱으로 302 된다. 그 앞에 /<언어>/img/* 301 규칙을 둬도 운영(Cloudflare)은 :work/:n 쪽을 먼저 적용해서 소용이 없었다. 404 가 아니라 302 이고 사용자 화면에는 영향이 없어 그대로 둔다
+// /<언어>/learn (끝에 learn 만) 은 서재 목록으로
+const learnRules = PLANGS.map(([, dir]) => `/${dir}/learn /${dir}/library/ 301\n/${dir}/learn/ /${dir}/library/ 301`).join('\n') + '\n/learn /library/ 301\n/learn/ /library/ 301';
+fs.writeFileSync(path.join(OUT, '_redirects'), '/ko/:a /:a 301\n/ko/:a/* /:a/:splat 301\n' + learnRules + '\n'
   + PLANGS.filter(([, dir]) => !FULL_DIRS.has(dir)).map(([ui, dir]) => `/${dir}/:work/:n/ /shell.html?lang=${ui}#/:work/:n 302\n/${dir}/:work/:n /shell.html?lang=${ui}#/:work/:n 302`).join('\n') + '\n');
-// _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 인라인 스크립트가 많아 아직 넣지 않는다
-fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n/version.json\n  Cache-Control: no-store\n/fonts/*.woff2\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n');   // 글꼴 조각 이름은 내용이 바뀌면 바뀐다
+// _headers(Cloudflare): 기본 보안 응답 헤더(docs/security-review.md '낮음' 항목). CSP 는 scripts/csp.mjs 한 곳에서 정한다(인라인 스크립트가 많아 'unsafe-inline' 은 남기고 나가는 길을 좁힘)
+fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n  Content-Security-Policy: ' + CSP + '\n/version.json\n  Cache-Control: no-store\n/fonts/*.woff2\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n');   // 글꼴 조각 이름은 내용이 바뀌면 바뀐다
 // 새 버전 알림: shell.html 의 __SJ_BUILD 와 version.json 에 같은 값을 넣는다(sj-version-js 가 둘을 비교해 예전 화면이면 새로고침).
 {
   let BUILD = (process.env.GITHUB_SHA || '').slice(0, 12);
@@ -162,7 +173,7 @@ fs.writeFileSync(path.join(OUT, '_headers'), '/*\n  Cache-Control: no-cache\n  X
   fs.writeFileSync(path.join(OUT, 'version.json'), JSON.stringify({ v: BUILD }) + '\n');
   console.log('빌드 번호 ' + BUILD);
 }
-fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n' + (SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''));
+fs.writeFileSync(path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\n\n# 백링크·사이트 감사 봇: 검색 순위와 무관하고 요청만 늘린다(2026-12-23)\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: SERankingBacklinksBot\nDisallow: /\n' + (SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''));
 
 // Cloudflare 무료 플랜: 배포 1회 파일 20,000개까지
 const total = (function count(d) { return fs.readdirSync(d, { withFileTypes: true }).reduce((a, e) => a + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0); })(OUT);

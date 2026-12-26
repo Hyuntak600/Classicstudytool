@@ -21,7 +21,20 @@ const H = 3600000;
 const J = x => JSON.parse(JSON.stringify(x));   // vm 안에서 만든 객체를 비교할 수 있게
 const rev = (st, g, type, t, dev = 'dA') => srsReview(st, g, type, t, dev).st;
 
-/* ---------- 계산 ---------- */
+/* ---------- 계산 ---------- */
+// 로그인 흉내(2026-12-23): 로그인하면 계정 공간으로 들어가려고 켜짐 신호를 적고 화면을 다시 불러온다. 시험에서는 다시 불러온 뒤의 상태(sjSyncOn·sjSyncState)를 만들고 첫 동기화를 한다.
+async function signIn(A) {
+  let reloaded = 0; A.location = A.location || {}; A.location.reload = () => { reloaded++; };
+  A.SJ_sync.devLogin();   // 다시 불러오느라 끝나지 않는 약속이라 기다리지 않는다
+  for (let i = 0; i < 200 && !reloaded; i++) await new Promise(r => setTimeout(r, 5));
+  if (!reloaded) throw new Error('다시 불러오기가 불리지 않음');
+  const nx = A.localStorage.getItem('sjSpaceNext'); if (nx) { A.localStorage.setItem('sjSyncState', nx); A.localStorage.removeItem('sjSpaceNext'); }
+  A.localStorage.removeItem('sjAskUpload');
+  // 이 시험 기기의 자료를 '계정 공간에 이미 있는 자료'처럼 서버에 올린다(동기화 규칙만 검사한다. 기기 공간→계정 공간 이동은 tests/space.test.mjs)
+  A.SJ_sync.markAll();
+  return A.SJ_sync.now();
+}
+
 test('shell.html 의 점수 계산 사본이 srs/config.js·model.js 와 같다', () => {
   const a = SHELL.indexOf(START), b = SHELL.indexOf(END);
   assert.ok(a > 0 && b > a);
@@ -84,14 +97,54 @@ test('외운 단어: 연속 정답일수록 안정도가 더 크게 늘고, 선 
   const a = rev(m, 1, 'meaning', t), b = rev({ ...m, m: 0 }, 1, 'meaning', t);
   assert.ok(a.s > b.s, '외운 단어는 연속 정답 보너스');
   assert.ok(rev({ ...m, k: 4 }, 1, 'meaning', t).s > a.s, '연속 정답이 길수록 더');
-  // 90 아래로 내려가도 외움, 복습 선(70) 아래일 때만 복습
-  const later = T0 + 40 * SRS_DAY;
-  assert.ok(srsScore(m, later) < 90 && srsScore(m, later) > C.masteredReviewLine);
-  assert.equal(srsStats(m, later).band, 'mastered');
-  assert.equal(srsIsDue(m, later), false);
-  const far = T0 + 400 * SRS_DAY;
-  assert.ok(srsScore(m, far) < C.masteredReviewLine);
-  assert.equal(srsIsDue(m, far), true);
+  // 외운 단어(최고점 92): 점수가 최고점의 95%(87.4) 아래로 내려가면 시험 복습에 나온다. 그 전에는 외움 그대로
+  const soon = T0 + 5 * SRS_DAY;
+  assert.ok(srsScore(m, soon) > 92 * C.masteredDueRatio);
+  assert.equal(srsStats(m, soon).band, 'mastered');
+  assert.equal(srsIsDue(m, soon), false);
+  const later = T0 + 20 * SRS_DAY;
+  assert.ok(srsScore(m, later) < 92 * C.masteredDueRatio);
+  assert.equal(srsIsDue(m, later), true);
+  assert.equal(srsStats(m, T0 + 40 * SRS_DAY).band, 'mastered', '90 아래로 내려가도 외움 표시는 유지');
+});
+
+test('연습하기: 처음 별표 10점 → 맞힐 때마다 +20, 89 까지만(외움이 되지 않음), 몰아서 하면 덜 오름', () => {
+  let st = srsNew(T0);
+  assert.equal(srsScore(st, T0), C.startScore);
+  st = srsReview(st, 1, 'meaning', T0 + 1 * SRS_DAY, 'dA', C, 'practice').st;
+  assert.ok(Math.abs(st.p - 30) < 0.11, '10 + 20');
+  for (let i = 2; i <= 6; i++) st = srsReview(st, 1, 'meaning', T0 + i * SRS_DAY, 'dA', C, 'practice').st;
+  assert.equal(st.p, C.practiceCap, '연습만으로는 89');
+  assert.equal(st.m, 0, '연습만으로는 외움이 되지 않는다');
+  const cram = srsReview(srsNew(T0), 1, 'meaning', T0, 'dA', C, 'practice').st, cram2 = srsReview(cram, 1, 'meaning', T0 + H, 'dA', C, 'practice').st;
+  assert.ok(cram2.p - cram.p < 10, '8시간 안에 다시 맞히면 덜 오른다');
+  assert.equal(srsReview(srsNew(T0), 1, 'meaning', T0 + SRS_DAY, 'dA', C, 'practice').st.p < srsReview(srsNew(T0), 1, 'meaning', T0 + SRS_DAY, 'dA', C, 'exam').st.p, true);
+});
+
+test('시험보기: 처음 맞히면 90, 90 이상에서는 100 쪽으로 계단, 안정도가 크게 늘어 점점 천천히 떨어진다', () => {
+  let st = srsReview(srsNew(T0), 1, 'meaning', T0 + SRS_DAY, 'dA', C, 'exam').st;
+  assert.equal(st.p, 90); assert.equal(st.m, 1); assert.ok(st.s >= C.examMinStability);
+  const ps = [st.p], ss = [st.s];
+  let t = T0 + SRS_DAY;
+  for (let i = 0; i < 6; i++) { t += Math.ceil(st.s) * SRS_DAY; st = srsReview(st, 1, 'meaning', t, 'dA', C, 'exam').st; ps.push(st.p); ss.push(st.s); }
+  assert.deepEqual(ps.slice(0, 4), [90, 95, 97.5, 98.8], '90 → 95 → 97.5 → 98.8 …');
+  assert.equal(st.p, 100, '결국 100');
+  for (let i = 1; i < ss.length; i++) assert.ok(ss[i] > ss[i - 1], '안정도는 계속 늘어난다');
+  assert.ok(st.s > 100, '거의 안 떨어진다');
+  // 100 은 한참 뒤에야 99 쯤으로 내려오고, 그때 맞히면 다시 100
+  const t99 = t + Math.round(st.s * Math.log(0.99) / Math.log(C.decayBase)) * SRS_DAY;
+  assert.ok(srsScore(st, t99) >= 98.5 && srsScore(st, t99) <= 99.6);
+  assert.equal(srsReview(st, 1, 'meaning', t99, 'dA', C, 'exam').st.p, 100);
+});
+
+test('시험보기에서 90 이상 단어를 틀리면 점수는 조금, 안정도는 크게 줄어 떨어지는 속도가 빨라진다', () => {
+  let st = { ...srsNew(T0), p: 100, s: 100, m: 1, k: 4, a: { dA: [8, 8] }, t: T0 };
+  const t = T0 + 30 * SRS_DAY;
+  const w = srsReview(st, 0, 'meaning', t, 'dA', C, 'exam').st;
+  assert.ok(w.p < st.p && w.p >= 90, '점수는 조금');
+  assert.ok(w.s <= st.s * C.examWrongHigh.stabilityMul + 0.01, '안정도는 크게');
+  assert.ok(srsScore(w, t + 10 * SRS_DAY) < srsScore(st, t + 10 * SRS_DAY), '같은 날이 지나도 더 많이 떨어진다');
+  assert.equal(w.k, 0);
 });
 
 test('외운 단어를 틀리면 외움에서 내려오고 다시 자주 복습한다', () => {
@@ -172,7 +225,7 @@ test('예전 자료 옮기기: 칸 → 점수, 외움 표시 → 외움, 시험 
   assert.deepEqual(srsTotals(s2), { n: 9, c: 7 });
   const s3 = srsFromLegacy({ mem: true, savedAt: T0 - SRS_DAY, now: T0 });
   assert.equal(s3.m, 1); assert.equal(s3.t, T0 - SRS_DAY); assert.equal(srsStats(s3, T0).fresh, false);
-  assert.ok(srsDaysUntilDue(s3, T0) > 30, '외운 단어는 한참 뒤 복습');
+  assert.ok(srsDaysUntilDue(s3, T0) > 10, '외운 단어는 한참 뒤 복습(안정도 30일 → 약 15일)');
 });
 
 test('복습 기록: 오래된 것·넘치는 것은 앞에서부터 정리', () => {
@@ -331,7 +384,7 @@ test('Pro 두 기기: 무료 때 쌓은 점수도 첫 동기화에 올라가고,
   const jarA = {}, A = makeApp(env, jarA, { seed: { vocabData: JSON.stringify({ iliad: { 1: [W] } }) } });
   await ready(A);
   A.SJ_score.record('iliad', 1, W, 1, 'g2k'); A.SJ_score.record('iliad', 1, W, 0, 'g2k'); A.SJ_score.record('iliad', 1, W, 1, 'k2g');
-  const r = await A.SJ_sync.devLogin();   // 무료 → 로그인: 첫 동기화
+  const r = await signIn(A);   // 무료 → 로그인: 첫 동기화
   assert.ok(r.pushed > 0, JSON.stringify(r));
   const row = await env.DB.prepare('SELECT v FROM user_kv WHERE k = ?').bind(ROWK).first();
   assert.ok(row && row.v.startsWith('['), '서버에 점수 행이 있다');
@@ -365,7 +418,7 @@ test('옛 버전 앱과 섞여도: 옛 앱은 점수 행을 받아도 깨지지 
   const jarA = {}, A = makeApp(env, jarA, { seed: { vocabData: JSON.stringify({ iliad: { 1: [W] } }), 'memo::x::0': '메모' } });
   await ready(A);
   A.SJ_score.record('iliad', 1, W, 1, 'g2k');
-  await A.SJ_sync.devLogin();
+  await signIn(A);
   const O = makeApp(env, { cookie: jarA.cookie }, { oldApp: true, seed: { sjSyncOn: '1', sjSyncState: JSON.stringify({ cursor: 0 }) } });
   await O.SJ_sync.now();
   assert.equal(O.localStorage.getItem('memo::x::0'), '메모', '다른 자료는 그대로 받음');

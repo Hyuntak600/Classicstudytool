@@ -11,19 +11,23 @@
 - **프레임워크 없음.** 순수 HTML/CSS/JS, 빌드 단계 없음. Next.js/React/Vite로 갈아엎지 않는다.
 - 메인 앱은 단일 파일 `shell.html` (약 820KB, 1만 2천 줄+). CSS·JS가 인라인이다.
 - 원문 데이터는 `data/` 폴더의 `*.js` 파일들이며, 챕터를 열 때 `loadChapterData()`가 `<script>` 태그로 동적 로드한다. (`CHAPTER_DATA_IDS`가 변수명↔파일 매핑)
-- 사용자 데이터(단어장·메모·내 번역·시험기록·큐)는 전부 **브라우저 localStorage**. 서버·계정 없음.
-- 정적 호스팅 전제(Cloudflare Pages). 서버 코드 없음.
+- 사용자 데이터(단어장·메모·내 번역·시험기록·큐)의 원본은 **브라우저 localStorage·IndexedDB**. 로그인하지 않아도 앱은 그대로 동작한다.
+- 계정·동기화·결제만 서버가 맡는다: **Cloudflare Worker(`worker/`) + D1(`migrations/`)**, 결제는 Paddle. 규칙은 docs/sync-rules.md, 구조는 docs/backend.md. 정적 파일은 같은 Worker가 올린다(`wrangler.jsonc`).
 
 ## 2. 파일 구조
 
 ```
 shell.html       메인 앱 (SPA형, 뷰 전환은 showView())
 index.html       shell.html로 리다이렉트만 함 (SEO에는 불리 — 3단계에서 정리 대상)
-about.html / privacy.html / contact.html   정책 페이지 3종 (AdSense 심사용)
+about / privacy / contact / terms / refund / security .html   정책 페이지 6종 (배포 때 10개 언어판 생성)
 manifest.json    PWA 매니페스트 (아이콘: img/icon-192.png, icon-512.png, icon-maskable-512.png)
 fonts/           직접 올린 글꼴(woff2 조각 + OFL.txt, fonts/<묶음>.css). `node scripts/fetch_fonts.mjs` 로 다시 받는다. Google Fonts 요청 없음(2026-12-18). docs/font-licenses.md
 sw.js            서비스 워커 "해제용". 예전 설치분 정리용이므로 **지우지 말 것**
 data/            작품·권별 분석 데이터 *.js  (Claude Code가 직접 확인할 것)
+worker/ migrations/   계정·동기화·결제 서버(Worker, D1 표 0001~0008). 배포는 운영자 확인 뒤
+srs/             암기 점수 규칙(config.js·model.js). 고친 뒤 `node scripts/srs_inline.mjs` 로 shell.html 에 복사
+i18n/            화면 문구 10개 언어 사전(§6 2단계 절차)
+tests/ docs/     `npm test`(80개) · 규칙·검토·조사 문서(docs/research/ 에 수요·달력·수익 조사)
 classics_data_generation_prompt.md   6개 작품 공통 데이터 생성 규격 (v5)
 iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스어 전용)
 ```
@@ -104,7 +108,7 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 
 ### 4단계 — Pro 유료 플랜 (일 방문자 1,000명 돌파 **후** 도입)
 - 가격은 BUSINESS.md 3단계 구독 표를 따른다(전체 서재 월 US$5.99 / 연 $55, 통화별 가격, Paddle). 2026-12-21 확정
-  1. PC·아이패드·폰 클라우드 동기화 (Cloudflare Workers + D1, 현재 localStorage 키들을 서버로 — feat/backend-payment 브랜치) — **동기화·계정 규칙은 docs/sync-rules.md** (Pro는 누를 것 없이 자동, 오프라인은 이 기기 자료가 원본이고 올릴 것 목록만 지움, 닉네임 = 겹치지 않는 아이디, 개발자 계정 DEV_CODE)
+  1. PC·아이패드·폰 클라우드 동기화 (Cloudflare Workers + D1, 현재 localStorage 키들을 서버로 — feat/backend-payment 브랜치) — **동기화·계정 규칙은 docs/sync-rules.md** (Pro는 누를 것 없이 자동, 서버와 맞춘 자료는 이 기기에서 지우고 서버에 없는 것만 기기에 남김, 닉네임 = 겹치지 않는 아이디, 개발자 계정 DEV_CODE)
   2. 출판용 대역 PDF/Word 조판 (③의 .docx 내보내기를 확장)
   3. 내 전자책(EPUB/PDF) 업로드 리더기
   4. 100% 광고 제거
@@ -117,8 +121,9 @@ iliad_prompt_v6.md                   일리아스 전용 규격 (v6, 그리스�
 - 새 기능은 가능한 한 `sj-patch-*` 블록 쪽에 모으고, 원본 로직에 거는 훅은 최소로.
 - localStorage 키를 바꾸거나 스키마를 바꿀 때는 **마이그레이션**을 같이 쓴다(사용자 단어장·메모가 날아가면 안 됨). 백업 내보내기/가져오기 기능과 호환 유지.
 - 데이터에서 날조 금지: 서지 쪽수·항목번호, 존재 불확실한 PIE 재구, 가짜 ASIN/URL.
-- 외부 요청 없는 구조를 유지한다(오프라인 동작, 개인정보 최소). AdSense·Analytics를 붙이면 `privacy.html`을 같이 갱신한다.
+- 외부 요청은 최소로 유지한다(개인정보 최소). 오프라인 동작은 설계 기준이 아니다 — 앱은 온라인이 기준이고, 오프라인·모바일 앱은 BUSINESS.md "나중에 할 일"로 미뤘다(운영자 2026-12-25). 서버에는 사람이 남긴 기록만 올리고 정적 데이터·정보 추가 행(userLines)은 올리지 않는다(docs/sync-rules.md). AdSense·Analytics를 붙이면 `privacy.html`을 같이 갱신한다.
 - 접근성·모바일: 기존이 폰 하단 시트(`word-sheet`) 기준으로 설계돼 있다. 새 UI도 모바일 먼저.
+- **화면(UI)·디자인을 바꿀 때마다**(운영자 2026-12-25): 데스크톱(1280)·태블릿(768)·휴대폰(360, 좁은 것은 320) 폭에서 확인한다. 보고하기 전에 따로 둔 검토 서브에이전트가 화면을 한 번 더 본다. 보고에는 세 폭의 화면 사진을 붙인다. 이 확인 없이 디자인 변경을 끝내지 않는다.
 - 한국어 UI 문구는 짧고 담백하게. 설명 문구를 늘어놓지 않는다(운영자가 정보 추가 화면의 안내문을 의도적으로 걷어냈다).
 
 ## 8. 열린 질문 (운영자에게 확인할 것)
