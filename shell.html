@@ -17769,8 +17769,8 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 @media (max-width:560px){
   #view-hub .book-row,#view-hub .sub-list{grid-template-columns:repeat(auto-fill,minmax(min(calc(138px * var(--bs,1)),100%),1fr))}
 }
-@media (max-width:799px){#sjSizeBox label+label{display:none}}
-#sjSizeBox.no-hub label:first-of-type{display:none}
+@media (max-width:799px){#sjSizeBox .sj-only-wide{display:none}}
+#sjSizeBox.no-hub .sj-only-hub{display:none}
 #sjSizeBox{position:fixed;z-index:1100;top:64px;right:12px;width:min(300px,calc(100vw - 24px));box-sizing:border-box;padding:14px;background:var(--card-bg);color:var(--text-main);border:1px solid var(--border);border-radius:12px;box-shadow:0 18px 50px -14px rgba(0,0,0,.45);font:13px var(--sans)}
 #sjSizeBox[hidden]{display:none}
 #sjSizeBox label{display:block;margin-bottom:12px;font-weight:600}
@@ -17781,8 +17781,16 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
 (function () {
   var KEY = 'sjViewSize', v = { box: 100, width: 100, ver: 2 };
   try { var old = JSON.parse(localStorage.getItem(KEY) || '{}'); if (old.ver !== 2) delete old.width; Object.assign(v, old); } catch (e) {}   // 예전 '폭'은 화면 비율이었어서 버린다
+  if (!v.text) {   // 예전에 권마다 따로 저장한 글자 크기(sjRfs:화면)는 가장 큰 값 하나로 합쳐 옮긴다
+    try {
+      var olds = Object.keys(localStorage).filter(function (k) { return k.indexOf('sjRfs:') === 0; });
+      v.text = olds.reduce(function (m, k) { return Math.max(m, +localStorage.getItem(k) || 0); }, 0) || 100;
+      if (olds.length) { localStorage.setItem(KEY, JSON.stringify(v)); olds.forEach(function (k) { localStorage.removeItem(k); }); }
+    } catch (e) { v.text = 100; }
+  }
   function apply() {
     var r = document.documentElement.style;
+    r.setProperty('--rfs', Math.min(160, Math.max(70, v.text || 100)) / 100);
     r.setProperty('--bs', Math.min(150, Math.max(60, v.box || 100)) / 100);
     if (v.width === 100) r.removeProperty('--pwk'); else r.setProperty('--pwk', Math.min(160, Math.max(70, v.width)) / 100);
   }
@@ -17793,16 +17801,18 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   var open = document.createElement('button'); open.type = 'button'; open.className = menu.className; open.id = 'sjSizeBtn'; open.textContent = '화면 크기';
   menu.parentNode.insertBefore(open, menu);
   var box = document.createElement('div'); box.id = 'sjSizeBox'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', '화면 크기');
-  box.innerHTML = '<label>상자 크기 <span id="sjBoxOut"></span><input type="range" id="sjBoxRange" min="60" max="150" step="5"></label>'
-    + '<label>화면 폭 <span id="sjWidthOut"></span><input type="range" id="sjWidthRange" min="70" max="160" step="5"></label>'
+  box.innerHTML = '<label>글자 크기 <span id="sjTextOut"></span><input type="range" id="sjTextRange" min="70" max="160" step="5"></label>'
+    + '<label class="sj-only-hub">상자 크기 <span id="sjBoxOut"></span><input type="range" id="sjBoxRange" min="60" max="150" step="5"></label>'
+    + '<label class="sj-only-wide">화면 폭 <span id="sjWidthOut"></span><input type="range" id="sjWidthRange" min="70" max="160" step="5"></label>'
     + '<button type="button" id="sjSizeReset">처음 크기로</button>';
   document.body.appendChild(box);
-  var br = box.querySelector('#sjBoxRange'), wr = box.querySelector('#sjWidthRange');
-  function sync() { br.value = v.box; wr.value = v.width; box.querySelector('#sjBoxOut').textContent = v.box + '%'; box.querySelector('#sjWidthOut').textContent = v.width + '%'; }
+  var tr = box.querySelector('#sjTextRange'), br = box.querySelector('#sjBoxRange'), wr = box.querySelector('#sjWidthRange');
+  function sync() { tr.value = v.text; box.querySelector('#sjTextOut').textContent = v.text + '%'; br.value = v.box; wr.value = v.width; box.querySelector('#sjBoxOut').textContent = v.box + '%'; box.querySelector('#sjWidthOut').textContent = v.width + '%'; }
   function save() { apply(); sync(); try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} window.dispatchEvent(new Event('resize')); }
+  tr.addEventListener('input', function () { v.text = +tr.value; save(); });
   br.addEventListener('input', function () { v.box = +br.value; save(); });
   wr.addEventListener('input', function () { v.width = +wr.value; save(); });
-  box.querySelector('#sjSizeReset').addEventListener('click', function () { v = { box: 100, width: 100, ver: 2 }; save(); });
+  box.querySelector('#sjSizeReset').addEventListener('click', function () { v = { box: 100, width: 100, text: 100, ver: 2 }; save(); });
   function hubOnly() { var h = document.getElementById('view-hub'); box.classList.toggle('no-hub', !(h && h.classList.contains('active'))); }   // 상자 크기는 서재 책장에만 걸리므로 다른 화면에서는 보이지 않게(운영자 2026-12-22 "아무것도 안 된다")
   open.addEventListener('click', function (e) { e.stopPropagation(); hubOnly(); box.hidden = !box.hidden; sync(); });
   document.addEventListener('pointerdown', function (e) { if (!box.hidden && !box.contains(e.target) && e.target !== open) box.hidden = true; }, true);
@@ -20632,7 +20642,7 @@ body.sj-fold-zone #view-hub{cursor:pointer}
    - 1단계 충돌 규칙: 아직 못 올린 이 기기 수정이 있는 행은 이 기기 값을 지키고(나중에 올림), 나머지는 서버 값을 받는다.
      글 충돌 사본·단어장 합집합 등 처음 합치기 규칙은 2단계에서 더한다. */
 (function () {
-  var TERMS_VER = '2026-12-21';   // 약관·개인정보처리방침 버전. 문서를 크게 바꾸면 날짜를 올린다
+  var TERMS_VER = '2026-12-26';   // 약관·개인정보처리방침 버전. 문서를 크게 바꾸면 날짜를 올린다
   /* SYNC-KEYS-START (scripts/sync_inline.mjs 가 worker/sync-keys.js 에서 복사) */
 // localStorage·IndexedDB 자료 ↔ 서버 행(k, v) 나누기·합치기.
 // 원칙: 키 이름과 JSON 필드명은 바꾸지 않는다. v 에는 원래 값을 문자열 그대로 넣는다.
@@ -21483,6 +21493,7 @@ function merged(localV, serverV, v) {
       });
     })();
   }
+  var priceText = {};   // Paddle 이 알려 준 월·연 금액(결제 전 확인 화면에서 다시 보여 준다)
   function prices(box, cfg) {
     // 월·연 두 칸: 이름 / 가격(Paddle 이 나라별로 알려 준 값) / 갱신 주기. 연이 얼마나 싼지는 받은 값으로 계산한다(2026-12-23)
     var row = el('div', 'sj-plans'); box.appendChild(row);
@@ -21494,14 +21505,15 @@ function merged(localV, serverV, v) {
     }
     var pm = tile('month', '월 구독', '매달 자동 갱신'), py = tile('year', '연 구독', '매년 자동 갱신');
     var save = el('p', 'sj-ac-note'); save.hidden = true; box.appendChild(save);
-    box.appendChild(el('p', 'sj-ac-note', '언제든 해지 · 결제 후 14일 안 전액 환불'));
+    box.appendChild(el('p', 'sj-ac-note', '해지할 때까지 자동으로 갱신돼요. 구독 관리에서 언제든 해지할 수 있어요.'));
+    var rf = linked('환불은 {0}을 따라요.', [link(2)]); rf.className = 'sj-ac-note'; box.appendChild(rf);
     // 나라별 가격(세금 포함 여부 포함)은 Paddle 이 알려 준 값을 그대로 쓴다
     loadPaddle(cfg).then(function (P) {
       return P.PricePreview({ items: [{ priceId: cfg.prices.month, quantity: 1 }, { priceId: cfg.prices.year, quantity: 1 }] });
     }).then(function (r) {
       var li = r && r.data && r.data.details && r.data.details.lineItems || [];
-      if (li[0]) pm.textContent = li[0].formattedTotals.total;
-      if (li[1]) py.textContent = li[1].formattedTotals.total;
+      if (li[0]) pm.textContent = priceText.month = li[0].formattedTotals.total;
+      if (li[1]) py.textContent = priceText.year = li[1].formattedTotals.total;
       var m = li[0] && +li[0].totals.total, y = li[1] && +li[1].totals.total;
       if (m > 0 && y > 0 && y < 12 * m) { var pct = Math.round((1 - y / (12 * m)) * 100); if (pct >= 1) { save.textContent = F('연 결제는 월 결제보다 {0}% 저렴해요', pct); save.hidden = false; } }
     }).catch(function () {});
@@ -21516,10 +21528,22 @@ function merged(localV, serverV, v) {
     var me0 = meCache && meCache.me, cfg0 = billing;
     var inTrial = me0 && me0.plan === 'trial' && me0.trialEndsAt - Date.now() > 2 * 3600000 && cfg0.prices.monthTrial;
     var priceId = inTrial ? cfg0.prices[which + 'Trial'] : cfg0.prices[which];
-    if (inTrial) box.appendChild(el('p', '', F('남은 체험이 끝나는 {0}에 첫 결제가 돼요. 그 전에 해지하면 결제되지 않아요.', new Date(me0.trialEndsAt).toLocaleDateString())));
-    box.appendChild(el('p', '', '구독은 자동으로 갱신되고 언제든 해지할 수 있어요. 결제 후 14일 안에는 전액 환불을 요청할 수 있어요.'));
+    var sum = el('p', 'sj-ac-val'), amount = el('span', '', ''), yearly = which === 'year';
+    sum.appendChild(el('span', '', yearly ? '연 구독' : '월 구독')); sum.appendChild(document.createTextNode(' · ')); sum.appendChild(amount); box.appendChild(sum);
+    if (priceText[which]) amount.textContent = priceText[which];
+    else {
+      amount.textContent = T('금액은 결제창에서 확인할 수 있어요');
+      loadPaddle(cfg0).then(function (P) { return P.PricePreview({ items: [{ priceId: cfg0.prices[which], quantity: 1 }] }); }).then(function (r) {
+        var li = r && r.data && r.data.details && r.data.details.lineItems || [];
+        if (li[0]) amount.textContent = priceText[which] = li[0].formattedTotals.total;
+      }).catch(function () {});
+    }
+    if (inTrial) box.appendChild(el('p', '', F('남은 체험이 끝나는 {0}에 첫 결제가 돼요. 그 전에 해지하면 결제되지 않아요.', day(me0.trialEndsAt))));
+    else box.appendChild(el('p', '', '첫 결제는 지금 돼요.'));
+    box.appendChild(el('p', '', yearly ? '해지할 때까지 매년 자동으로 결제돼요.' : '해지할 때까지 매달 자동으로 결제돼요.'));
+    box.appendChild(el('p', '', '해지는 내 계정의 구독 관리에서 언제든 할 수 있어요. 지금 기간이 끝날 때 적용돼요.'));
     box.appendChild(el('p', '', '주문과 결제는 판매 대행사 Paddle이 처리해요.'));
-    box.appendChild(linked('계속하면 {0}과 {1}에 동의하게 돼요.', [link(0), link(2)]));
+    box.appendChild(linked('‘동의하고 결제’를 누르면 자동 갱신과 {0}, {1}에 동의하게 돼요.', [link(0), link(2)]));
     box.appendChild(btn('동의하고 결제', function () {
       var cfg = billing;
       loadPaddle(cfg).then(function (P) {
@@ -21540,6 +21564,27 @@ function merged(localV, serverV, v) {
   }
   // 처음 가입한 뒤 한 번: 닉네임 정하기(추천 이름을 채워 두고, 건너뛰면 비워 둠). 나중에 내 계정에서 바꿀 수 있다
   function nickStep() { open(); }   // 열면 아이디가 없는 계정은 idStep 이 나온다
+  // 계정: 로그아웃·삭제는 작은 글자, 삭제는 맨 끝. 닉네임을 정하기 전에도 지울 수 있어야 한다(2026-12-25)
+  function accountFoot(box, me) {
+    function small(text, fn, cls) { var b = el('button', 'sj-ac-link' + (cls ? ' ' + cls : ''), text); b.type = 'button'; b.onclick = fn; return b; }
+    var foot = el('div', 'sj-ac-foot');
+    foot.appendChild(small('로그아웃', function () { SJ_sync.logout(); }));
+    var del = btn('계정 삭제', function () {
+      // 해지 예약된 구독은 결제가 더 일어나지 않아 지울 수 있지만, 남은 기간도 함께 사라진다는 걸 먼저 알린다
+      var paidLeft = me.sub && me.sub.cancelAt && me.sub.cancelAt > Date.now(), body = [];
+      if (paidLeft) body.push(F('구독은 {0}까지 남아 있지만, 계정을 지우면 그 기간도 쓸 수 없어요.', day(me.sub.cancelAt)));
+      body.push(T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'));
+      body.push(T('지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.'));
+      askBox({ title: '계정 삭제', body: body, ok: '삭제', no: '취소', danger: true, type: 'DELETE' }).then(function (yes) {
+        if (!yes) return;
+        SJ_sync.deleteAccount().then(function (j) {
+          if (j.__status === 200) { meCache = null; location.reload(); return; }   // 다시 불러오면 기기 공간으로 돌아간다
+          if (j.__status === 409) notify('구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.');
+          render(true);
+        });
+      });
+    }); del.className = 'sj-ac-link danger'; foot.appendChild(del); box.appendChild(foot);
+  }
   // 가입 마무리: 닉네임 = 아이디. 처음 한 번만, 다른 사람과 겹칠 수 없다. 개발자 코드를 넣으면 서버가 개발자 계정으로 만든다(코드는 저장 안 함)
   function idStep(box, me) {
     box.classList.remove('sj-ac-grid');
@@ -21586,8 +21631,13 @@ function merged(localV, serverV, v) {
     dlg.querySelector('h2').textContent = T('약관 동의');
     box.appendChild(linked('로그인하면 {0}과 {1}에 동의하게 돼요.', [link(0), link(1)]));
     box.appendChild(el('p', '', '로그인과 함께 14일 무료 체험이 시작돼요. 체험이 끝나도 자료는 그대로 남고 동기화만 멈춰요.'));
+    box.appendChild(el('p', '', '체험에는 카드가 필요 없고 자동으로 결제되지 않아요.'));
     box.appendChild(el('p', '', '서버에는 이메일이나 이름을 저장하지 않아요.'));
-    box.appendChild(btn('동의하고 계속', function () { SJ_sync.login(provider); }, true));
+    var age = el('label', 'sj-ac-age'), ck = document.createElement('input'); ck.type = 'checkbox';
+    age.appendChild(ck); age.appendChild(el('span', '', '만 16세 이상이에요.')); box.appendChild(age);
+    var go = btn('동의하고 계속', function () { if (ck.checked) SJ_sync.login(provider); }, true); go.disabled = true;
+    ck.onchange = function () { go.disabled = !ck.checked; };
+    box.appendChild(go);
     box.appendChild(btn('취소', function () { render(false); }));
   }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = T(text); return e; }
@@ -21627,13 +21677,13 @@ function merged(localV, serverV, v) {
         if (!prov.length) gl.appendChild(el('p', 'sj-ac-note', '로그인 서버에 연결하지 못했어요. 잠시 뒤 다시 열어 주세요.'));
       } else if (!me.idSet) {
         idStep(box, me);   // 아이디(닉네임)를 아직 안 정한 계정: 가입 마무리(기존 계정도 한 번)
+        accountFoot(box, me);
       } else {
         var left = me.trialEndsAt ? Math.ceil((me.trialEndsAt - Date.now()) / 86400000) : 0;
         // 로그인 = 체험 시작(운영자 결정 2026-12-21). 체험이 끝나면 동기화만 멈추고 자료는 기기·서버에 그대로(서버는 읽기 전용)
         var pro = me.plan === 'pro';
         // 내 계정 v4(운영자 2026-12-22 "중요도에 따라 나누고 구획을 기능에 따라"): ① 이름 ② 요금제 ③ 동기화 ④ 계정(로그아웃·삭제는 작게)
         function sec(label) { var d = el('section', 'sj-ac-sec'); if (label) d.appendChild(el('h3', 'sj-ac-lbl', label)); box.appendChild(d); return d; }
-        function small(text, fn, cls) { var b = el('button', 'sj-ac-link' + (cls ? ' ' + cls : ''), text); b.type = 'button'; b.onclick = fn; return b; }
         // ① 이름(아이디): 가입 때 한 번 정하고 바꾸지 않는다(2026-12-22). 개발자 계정은 '개발자 계정'. 크게 보여 준다(v4)
         var nick = me.dev ? T('개발자 계정') : (me.nickname || '');
         // ② 구독 상태(운영자 2026-12-23): 상태 · 유효 기간 · 관리·해지 단추를 바로 한 칸에
@@ -21704,24 +21754,7 @@ function merged(localV, serverV, v) {
         var hh = dlg.querySelector('h2'); hh.textContent = '';
         hh.appendChild(el('span', 'sj-hero-t', T('내 계정'))); hh.appendChild(el('span', 'sj-hero-n', F('안녕하세요, {0}님', nick)));
         hh.appendChild(el('span', 'sj-hero-b' + (pro ? ' pro' : ''), pro ? T('Pro 사용 중') : left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')));
-        // ④ 계정: 로그아웃·삭제는 작은 글자, 삭제는 맨 끝
-        var foot = el('div', 'sj-ac-foot');
-        foot.appendChild(small('로그아웃', function () { SJ_sync.logout(); }));
-        var del = btn('계정 삭제', function () {
-          // 해지 예약된 구독은 결제가 더 일어나지 않아 지울 수 있지만, 남은 기간도 함께 사라진다는 걸 먼저 알린다
-          var paidLeft = me.sub && me.sub.cancelAt && me.sub.cancelAt > Date.now(), body = [];
-          if (paidLeft) body.push(F('구독은 {0}까지 남아 있지만, 계정을 지우면 그 기간도 쓸 수 없어요.', day(me.sub.cancelAt)));
-          body.push(T('계정과 서버의 학습 자료를 지울까요? 이 기기의 자료는 그대로 남아요.'));
-          body.push(T('지운 자료는 되돌릴 수 없어요. 계속하려면 DELETE 를 입력하세요.'));
-          askBox({ title: '계정 삭제', body: body, ok: '삭제', no: '취소', danger: true, type: 'DELETE' }).then(function (yes) {
-            if (!yes) return;
-            SJ_sync.deleteAccount().then(function (j) {
-              if (j.__status === 200) { meCache = null; location.reload(); return; }   // 다시 불러오면 기기 공간으로 돌아간다
-              if (j.__status === 409) notify('구독을 먼저 해지해 주세요. 구독 관리에서 할 수 있어요.');
-              render(true);
-            });
-          });
-        }); del.className = 'sj-ac-link danger'; foot.appendChild(del); box.appendChild(foot);
+        accountFoot(box, me);   // ④ 계정
       }
       // 이용약관·개인정보·환불·가격 링크는 페이지 맨 아래 푸터와 결제 직전 동의 칸에 있어서 이 창에서는 뺐다(운영자 2026-12-22)
     }
@@ -22516,6 +22549,18 @@ html.sj-boot,html.sj-boot-out{background:#FDFDFB}
 @media(min-width:800px){#sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){#sjAcct.sj-acct-pg h2:has(.sj-hero-n){padding:22px 20px 20px}#sjAcct.sj-acct-pg .sj-hero-t{font-size:26px}}
 @media(max-width:560px){#view-account{padding:20px 16px 80px}#sjAcct.sj-acct-pg h2{padding:24px 20px 20px;font-size:24px}}
+/* 로그인 전 나이 확인(2026-12-25). 누르는 칸 44px */
+#sjAcct.sj-acct-pg .sj-ac-age{display:flex;align-items:center;gap:10px;min-height:44px;margin:4px 0 0;font:500 14px/1.5 var(--sans);color:var(--text-main);cursor:pointer}
+#sjAcct.sj-acct-pg .sj-ac-age input{width:18px;height:18px;margin:0;flex:none;accent-color:var(--text-main)}
+#sjAcct.sj-acct-pg .sj-acct-btn.primary:disabled{opacity:.4;cursor:default}
+/* 320~360px 긴 언어에서 연 구독 칸·동기화 단추·계정 삭제가 오른쪽에서 잘리던 것: 안 들어가면 다음 줄로(2026-12-25) */
+#sjAcct.sj-acct-pg .sj-plans{display:flex;flex-wrap:wrap}
+#sjAcct.sj-acct-pg .sj-plan{flex:1 1 0}
+#sjAcct.sj-acct-pg .sj-ac-syncrow{flex-wrap:wrap;row-gap:8px}
+#sjAcct.sj-acct-pg .sj-ac-foot{flex-wrap:wrap}
+/* 닉네임 정하기 화면의 구분선은 입력 칸 폭에 맞춘다 · 결제·동의 안내가 낱말 중간에서 끊기지 않게 */
+#sjAcct.sj-acct-pg>.sj-acct-row:not(.sj-ac-grid)>.sj-ac-foot{max-width:460px}
+#sjAcct.sj-acct-pg:lang(ko){word-break:keep-all;overflow-wrap:break-word}
 </style>
 <style id="sj-space-css">
 /* 앱 안 묻는 창(브라우저 confirm 대신)과 오프라인 띠 — 2026-12-23 */
@@ -22586,6 +22631,11 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
 .sj-pro-band p{flex:1;min-width:0;margin:0;font:500 15px/1.5 var(--sans)}
 .sj-pro-band button{flex:none;min-height:40px;padding:0 18px;border:0;border-radius:6px;background:#EDE9E2;color:#1b1a18;font:600 14px var(--sans);cursor:pointer;touch-action:manipulation}
 .sj-pro-band button:hover,.sj-pro-band button:focus-visible{background:#fff}
+#sjTrialBand{margin-top:14px;padding:12px 16px}
+#sjTrialBand p{font-size:14px}
+#sjTrialBand button.x{min-height:32px;width:32px;padding:0;background:transparent;color:inherit;opacity:.65;font:400 20px/1 var(--sans)}
+#sjTrialBand button.x:hover,#sjTrialBand button.x:focus-visible{opacity:1;background:rgba(255,255,255,.12)}
+@media (max-width:560px){#sjTrialBand{flex-wrap:wrap;gap:10px;position:relative}#sjTrialBand p{flex:1 1 100%;padding-right:26px}#sjTrialBand button.go{flex:1}#sjTrialBand button.x{position:absolute;top:6px;right:6px}}
 .sj-pro-pill[hidden]{display:none}
 .sj-pro-pill{white-space:nowrap;flex:none}   /* '로그인' 이 좁은 머리줄에서 두 줄로 꺾이던 것(2026-12-24) */
 /* 휴대폰 머리줄: 읽는 중 행 칸('1…'로 잘려 뜻이 없음)은 감추고, 로고가 잘리지 않게 한다 */
@@ -22623,9 +22673,12 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
   function openAcct() { if (typeof window.SJ_openAccount === 'function') window.SJ_openAccount(); }
   var inAcct = false; try { inAcct = localStorage.getItem('sjSyncOn') === '1'; } catch (e) {}   // 로그인해 쓰는 사람(Pro·체험 포함)에게는 Pro 안내(알약·띠)를 아예 만들지 않는다
   var more = document.getElementById('navMore');
-  function pillSet(plan) {   // plan: '' = 아직 모름(로그인한 사람의 첫 화면에서는 알약을 두지 않는다)
+  var F = function (x, n) { return window.SJ_f ? SJ_f(x, n) : x.replace('{0}', n); };
+  function daysLeft(end) { return end ? Math.ceil((end - Date.now()) / 86400000) : 0; }
+  function pillSet(plan, end) {   // plan: '' = 아직 모름(로그인한 사람의 첫 화면에서는 알약을 두지 않는다)
     var b = document.getElementById('sjProPill'), label = '', on = false;
     if (!inAcct) label = T('로그인');
+    else if (plan === 'trial' && daysLeft(end) > 0) { label = F('체험 {0}일', daysLeft(end)); on = true; }   // 체험 중임을 알약에 바로(운영자 2026-12-26: 결제 정보를 미리 받지 않는 대신 구독 안내를 조금씩 계속)
     else if (plan === 'pro' || plan === 'trial') { label = 'Pro'; on = true; }
     else if (plan === 'free') label = T('구독하기');
     if (!label) { if (b) b.hidden = true; return; }
@@ -22640,13 +22693,33 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
     if (!inAcct || !window.fetch) return;
     fetch('/api/me', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (m) {
       if (!m || !m.plan) return;
-      try { localStorage.setItem('sjPlan', m.plan); } catch (e) {}
-      pillSet(m.plan);
+      try { localStorage.setItem('sjPlan', m.plan); localStorage.setItem('sjTrialEnd', String(m.trialEndsAt || 0)); } catch (e) {}
+      pillSet(m.plan, m.trialEndsAt); bandSet(m.plan, m.trialEndsAt);
     }).catch(function () {});
   }
   window.SJ_proPill = askPlan;   // 결제가 끝난 직후 등 요금제가 바뀐 뒤에 다시 부른다
-  var plan0 = ''; try { plan0 = inAcct ? (localStorage.getItem('sjPlan') || '') : ''; } catch (e) {}
-  pillSet(plan0); askPlan();
+  // 체험이 7일 이하로 남았거나 끝난 로그인 사용자에게 허브 아래 얇은 구독 안내(하루 한 번 닫을 수 있음)
+  function bandSet(plan, end) {
+    var shelf = document.querySelector('#view-hub .bookshelf'), b = document.getElementById('sjTrialBand');
+    var left = daysLeft(end), today = new Date().toISOString().slice(0, 10), shut = false;
+    try { shut = localStorage.getItem('sjBandX') === today; } catch (e) {}
+    var show = inAcct && !shut && (plan === 'free' || (plan === 'trial' && left > 0 && left <= 7));
+    if (!show) { if (b) b.hidden = true; return; }
+    if (!shelf || !shelf.parentNode) return;
+    if (!b) {
+      b = document.createElement('div'); b.id = 'sjTrialBand'; b.className = 'sj-pro-band';
+      b.innerHTML = '<p></p><button type="button" class="go"></button><button type="button" class="x"></button>';
+      b.querySelector('.go').onclick = openAcct;
+      var x = b.querySelector('.x'); x.textContent = '×'; x.setAttribute('aria-label', T('닫기'));
+      x.onclick = function () { try { localStorage.setItem('sjBandX', new Date().toISOString().slice(0, 10)); } catch (e) {} b.hidden = true; };
+      shelf.parentNode.insertBefore(b, shelf.nextSibling);
+    }
+    b.hidden = false;
+    b.querySelector('p').textContent = plan === 'free' ? T('체험이 끝나 동기화가 멈췄어요. 구독하면 다시 이어져요. 자료는 그대로 남아 있어요.') : F('체험이 {0}일 남았어요. 이어서 쓰려면 구독해 주세요.', left);
+    b.querySelector('.go').textContent = T('구독하기');
+  }
+  var plan0 = '', end0 = 0; try { plan0 = inAcct ? (localStorage.getItem('sjPlan') || '') : ''; end0 = inAcct ? (+localStorage.getItem('sjTrialEnd') || 0) : 0; } catch (e) {}
+  pillSet(plan0, end0); bandSet(plan0, end0); askPlan();
   var shelf = document.querySelector('#view-hub .bookshelf');
   if (!inAcct && shelf && shelf.parentNode && !document.getElementById('sjProBand')) {
     var d = document.createElement('div'); d.id = 'sjProBand'; d.className = 'sj-pro-band';
@@ -25454,11 +25527,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 })();
 </script>
 <style id="sj-fsz-css">
-/* 글꼴 창: 글자 크기 조절 + 목록 스크롤바는 쉬면 서서히 사라진다(운영자 2026-12-22) */
-.font-pop-panel .sj-fsz{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px 16px;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--border-soft)}
-.font-pop-panel .sj-fsz label{font:600 12px var(--sans);color:var(--text-sub)}
-.font-pop-panel .sj-fsz input[type=range]{width:100%;min-width:0;margin:0;height:48px}
-.font-pop-panel .sj-fsz output{min-width:44px;text-align:right;font:12px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-sub)}
+/* 글꼴 창 목록 스크롤바는 쉬면 서서히 사라진다(운영자 2026-12-22). 글자 크기(--rfs)는 ⋯ 메뉴 > 화면 크기에서 조절한다(운영자 2026-12-24) */
 .study-view :is(.greek-line,.trans-box,.my-trans-box){zoom:var(--rfs,1)}   /* 원문뿐 아니라 번역·내 번역 글씨도 같이 */
 .font-pop-panel .fp-list,.font-pop-panel{scrollbar-width:thin;scrollbar-color:transparent transparent;transition:scrollbar-color .6s ease}
 .font-pop-panel .fp-list.sj-sb,.font-pop-panel.sj-sb{scrollbar-color:color-mix(in srgb,var(--text-faint) 70%,transparent) transparent}
@@ -25468,26 +25537,6 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 </style>
 <script id="sj-fsz-js">
 (function () {
-  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
-  function viewOf(panel) { return panel.closest('.study-view'); }
-  function add(panel) {
-    if (panel.__fsz) return; var v = viewOf(panel); if (!v || !v.id) return; panel.__fsz = 1;
-    var key = 'sjRfs:' + v.id, cur = 100;
-    try { cur = Math.min(160, Math.max(70, +localStorage.getItem(key) || 100)); } catch (e) {}
-    var row = document.createElement('div'); row.className = 'sj-fsz';
-    var id = 'sjFsz-' + v.id;
-    row.innerHTML = '<label for="' + id + '"></label><input type="range" id="' + id + '" min="70" max="160" step="5"><output></output>';
-    row.querySelector('label').textContent = T('글자 크기');
-    var r = row.querySelector('input'), o = row.querySelector('output');
-    function apply() { v.style.setProperty('--rfs', String(cur / 100)); r.value = cur; o.textContent = cur + '%'; }
-    r.addEventListener('input', function () { cur = +r.value; apply(); try { localStorage.setItem(key, String(cur)); } catch (e) {} });
-    row.addEventListener('dblclick', function () { cur = 100; apply(); try { localStorage.removeItem(key); } catch (e) {} });
-    apply(); panel.appendChild(row);
-  }
-  function sweep() { document.querySelectorAll('.study-view .font-pop-panel').forEach(add); }
-  sweep(); new MutationObserver(sweep).observe(document.body, { childList: true, subtree: true });
-  // 저장된 크기는 창을 열기 전에도 적용
-  document.querySelectorAll('.study-view').forEach(function (v) { try { var c = +localStorage.getItem('sjRfs:' + v.id); if (c) v.style.setProperty('--rfs', String(Math.min(160, Math.max(70, c)) / 100)); } catch (e) {} });
   // 스크롤바: 움직일 때만 보이고 1초 뒤 사라진다
   var tm = new WeakMap();
   document.addEventListener('scroll', function (e) {

@@ -1,7 +1,7 @@
 // 언어별 첫 화면(/, /en/, /it/ …)의 검색 제목·설명과 본문 문구 (2026-12-23). build_seo_pages.mjs 가 읽는다.
 // 구글은 같은 사이트라도 검색하는 사람의 언어에 맞는 주소(hreflang)를 보여 주므로, 언어마다 제목·설명을 따로 둔다.
 // 주장은 앱이 실제로 하는 것만 적는다: 단어별 분석·번역, 단어장 복습(간격 반복)·시험, 행별 메모와 내 번역, 워크시트 인쇄,
-// 로그인(Google·Facebook)하면 기기 사이 동기화, 처음 로그인하면 카드 없이 14일 Pro 체험, 로그인 없이도 읽기·학습은 그대로 무료.
+// 로그인(Google)하면 기기 사이 동기화, 처음 로그인하면 카드 없이 14일 Pro 체험, 로그인 없이도 읽기·학습은 그대로 무료.
 // 해설은 AI 생성 참고 자료라는 것도 밝힌다(CLAUDE.md §5).
 export const HOME = {
   ko: {
@@ -11,7 +11,7 @@ export const HOME = {
     lead: '히브리어·그리스어·라틴어·한문 원문에 단어별 문법 분석과 번역을 붙였습니다. 읽기와 학습은 모두 무료이고 가입도 필요 없습니다.',
     pts: ['단어를 누르면 품사·형태·원형·뜻과 구문 해설이 열립니다(해설은 AI가 만든 참고 자료입니다).', '모르는 단어는 단어장에 담아 복습하고 시험으로 점검합니다.', '행마다 메모와 내 번역을 적고, 워크시트로 인쇄할 수 있습니다.'],
     loginH: '로그인하면',
-    loginP: 'Google 또는 Facebook으로 로그인하면 메모·내 번역·단어장·진도가 여러 기기에서 이어집니다. 처음 로그인하면 14일 동안 카드 등록 없이 Pro를 써 볼 수 있고, 로그인하지 않아도 앱은 그대로 쓸 수 있습니다.',
+    loginP: 'Google로 로그인하면 메모·내 번역·단어장·진도가 여러 기기에서 이어집니다. 처음 로그인하면 14일 동안 카드 등록 없이 Pro를 써 볼 수 있고, 로그인하지 않아도 앱은 그대로 쓸 수 있습니다.',
   },
   en: {
     title: 'Unstolen — Read Greek, Hebrew & Latin Texts Word by Word',
@@ -20,7 +20,7 @@ export const HOME = {
     lead: 'Hebrew, Greek, Latin and Literary Chinese texts with word-by-word grammar analysis and translations. Reading and studying are free, and you do not need an account.',
     pts: ['Tap any word for its part of speech, form, lemma, meaning and a syntax note (the commentary is AI-generated reference material).', 'Save the words you do not know, review them with spaced repetition and test yourself.', 'Write notes and your own translation line by line, and print a worksheet.'],
     loginH: 'Why log in',
-    loginP: 'Logging in with Google or Facebook keeps your notes, translations, vocabulary and progress in sync across your devices. Your first login starts a 14-day Pro trial with no card needed, and the app works the same without logging in.',
+    loginP: 'Logging in with Google keeps your notes, translations, vocabulary and progress in sync across your devices. Your first login starts a 14-day Pro trial with no card needed, and the app works the same without logging in.',
   },
   'zh-Hans': {
     title: 'Unstolen — 逐词语法分析，阅读古典与圣经原文',
@@ -29,7 +29,7 @@ export const HOME = {
     lead: '希伯来语、希腊语、拉丁语和汉文原文，附逐词语法分析与译文。阅读与学习完全免费，也不需要账号。',
     pts: ['点击任意单词，查看词性、词形、原形、词义和句法说明（解说为 AI 生成的参考资料）。', '把不认识的词加入词汇本，按间隔复习并用测验检查。', '逐行写笔记和自己的译文，还可以打印练习单。'],
     loginH: '登录有什么好处',
-    loginP: '用 Google 或 Facebook 登录后，笔记、译文、词汇和进度会在你的多台设备间同步。首次登录可免费试用 14 天 Pro，无需绑定银行卡；不登录也能照常使用。',
+    loginP: '用 Google 登录后，笔记、译文、词汇和进度会在你的多台设备间同步。首次登录可免费试用 14 天 Pro，无需绑定银行卡；不登录也能照常使用。',
   },
   'zh-Hant': {
     title: 'Unstolen — 逐詞語法分析，閱讀古典與聖經原文',
@@ -38,7 +38,7 @@ export const HOME = {
     lead: '希伯來語、希臘語、拉丁語與漢文原文，附逐詞語法分析與譯文。閱讀與學習完全免費，也不需要帳號。',
     pts: ['點選任一單詞，查看詞性、詞形、原形、詞義與句法說明（解說為 AI 生成的參考資料）。', '把不認識的詞加入詞彙本，按間隔複習並以測驗檢查。', '逐行寫筆記與自己的譯文，還可以列印練習單。'],
     loginH: '登入有什麼好處',
-    loginP: '用 Google 或 Facebook 登入後，筆記、譯文、詞彙與進度會在你的多台裝置間同步。首次登入可免費試用 14 天 Pro，無須綁定信用卡；不登入也能照常使用。',
+    loginP: '用 Google 登入後，筆記、譯文、詞彙與進度會在你的多台裝置間同步。首次登入可免費試用 14 天 Pro，無須綁定信用卡；不登入也能照常使用。',
   },
   es: {
     title: 'Unstolen — Clásicos en griego, hebreo y latín, palabra por palabra',
@@ -47,7 +47,7 @@ export const HOME = {
     lead: 'Textos originales en hebreo, griego, latín y chino clásico con análisis gramatical palabra por palabra y traducciones. Leer y estudiar es gratis y no hace falta una cuenta.',
     pts: ['Toca cualquier palabra para ver su categoría, forma, lema, significado y una nota de sintaxis (el comentario es material de referencia generado por IA).', 'Guarda las palabras que no conoces, repásalas con repetición espaciada y ponte a prueba.', 'Escribe notas y tu propia traducción línea por línea, e imprime una hoja de ejercicios.'],
     loginH: 'Para qué sirve iniciar sesión',
-    loginP: 'Si inicias sesión con Google o Facebook, tus notas, traducciones, vocabulario y progreso se sincronizan entre tus dispositivos. El primer inicio de sesión activa 14 días de prueba de Pro sin tarjeta, y la app funciona igual sin iniciar sesión.',
+    loginP: 'Si inicias sesión con Google, tus notas, traducciones, vocabulario y progreso se sincronizan entre tus dispositivos. El primer inicio de sesión activa 14 días de prueba de Pro sin tarjeta, y la app funciona igual sin iniciar sesión.',
   },
   pt: {
     title: 'Unstolen — Clássicos em grego, hebraico e latim, palavra por palavra',
@@ -56,7 +56,7 @@ export const HOME = {
     lead: 'Textos originais em hebraico, grego, latim e chinês clássico com análise gramatical palavra por palavra e traduções. Ler e estudar é grátis e não é preciso ter conta.',
     pts: ['Toque em qualquer palavra para ver classe gramatical, forma, lema, significado e uma nota de sintaxe (o comentário é material de referência gerado por IA).', 'Guarde as palavras que não conhece, revise-as com repetição espaçada e teste-se.', 'Escreva notas e a sua própria tradução linha a linha e imprima uma folha de exercícios.'],
     loginH: 'Para que serve entrar na conta',
-    loginP: 'Ao entrar com Google ou Facebook, suas notas, traduções, vocabulário e progresso sincronizam entre seus dispositivos. O primeiro acesso inicia 14 dias de teste do Pro sem cartão, e o app funciona igual sem login.',
+    loginP: 'Ao entrar com o Google, suas notas, traduções, vocabulário e progresso sincronizam entre seus dispositivos. O primeiro acesso inicia 14 dias de teste do Pro sem cartão, e o app funciona igual sem login.',
   },
   ru: {
     title: 'Unstolen — классика на греческом, иврите и латыни по словам',
@@ -65,7 +65,7 @@ export const HOME = {
     lead: 'Тексты на иврите, греческом, латыни и вэньяне с грамматическим разбором каждого слова и переводами. Читать и учиться можно бесплатно и без аккаунта.',
     pts: ['Нажмите на любое слово: часть речи, форма, лемма, значение и заметка о синтаксисе (комментарий создан ИИ и служит справочным материалом).', 'Сохраняйте незнакомые слова, повторяйте их с интервалами и проверяйте себя тестами.', 'Пишите заметки и собственный перевод строка за строкой и печатайте листы с заданиями.'],
     loginH: 'Зачем входить в аккаунт',
-    loginP: 'После входа через Google или Facebook заметки, переводы, словарь и прогресс синхронизируются между вашими устройствами. При первом входе начинается 14-дневный пробный период Pro без карты, а без входа приложение работает так же.',
+    loginP: 'После входа через Google заметки, переводы, словарь и прогресс синхронизируются между вашими устройствами. При первом входе начинается 14-дневный пробный период Pro без карты, а без входа приложение работает так же.',
   },
   de: {
     title: 'Unstolen — Antike Klassiker im Original, Wort für Wort',
@@ -74,7 +74,7 @@ export const HOME = {
     lead: 'Originaltexte auf Hebräisch, Griechisch, Latein und Klassischem Chinesisch mit Grammatikanalyse zu jedem Wort und Übersetzungen. Lesen und Lernen ist kostenlos und ohne Konto möglich.',
     pts: ['Tippe auf ein Wort: Wortart, Form, Lemma, Bedeutung und ein Hinweis zur Syntax (der Kommentar ist KI-generiertes Referenzmaterial).', 'Speichere unbekannte Wörter, wiederhole sie mit verteilter Wiederholung und teste dich.', 'Schreibe Notizen und deine eigene Übersetzung Zeile für Zeile und drucke ein Arbeitsblatt.'],
     loginH: 'Wozu ein Login',
-    loginP: 'Mit Google- oder Facebook-Login werden Notizen, Übersetzungen, Vokabeln und Fortschritt auf deinen Geräten synchronisiert. Beim ersten Login startet eine 14-tägige Pro-Testphase ohne Karte; ohne Login funktioniert die App genauso.',
+    loginP: 'Mit dem Google-Login werden Notizen, Übersetzungen, Vokabeln und Fortschritt auf deinen Geräten synchronisiert. Beim ersten Login startet eine 14-tägige Pro-Testphase ohne Karte; ohne Login funktioniert die App genauso.',
   },
   fr: {
     title: 'Unstolen — Les classiques en grec, hébreu et latin, mot à mot',
@@ -83,7 +83,7 @@ export const HOME = {
     lead: 'Textes originaux en hébreu, grec, latin et chinois classique avec analyse grammaticale de chaque mot et traductions. Lire et étudier est gratuit, sans compte.',
     pts: ['Touchez un mot pour voir sa classe, sa forme, son lemme, son sens et une note de syntaxe (le commentaire est un support de référence généré par IA).', 'Enregistrez les mots inconnus, révisez-les par répétition espacée et testez-vous.', 'Écrivez des notes et votre propre traduction ligne par ligne, puis imprimez une fiche d’exercices.'],
     loginH: 'À quoi sert la connexion',
-    loginP: 'En vous connectant avec Google ou Facebook, vos notes, traductions, vocabulaire et progression se synchronisent entre vos appareils. La première connexion lance 14 jours d’essai Pro sans carte, et l’application fonctionne de la même façon sans connexion.',
+    loginP: 'En vous connectant avec Google, vos notes, traductions, vocabulaire et progression se synchronisent entre vos appareils. La première connexion lance 14 jours d’essai Pro sans carte, et l’application fonctionne de la même façon sans connexion.',
   },
   it: {
     title: 'Unstolen — I classici in greco, ebraico e latino, parola per parola',
@@ -92,6 +92,6 @@ export const HOME = {
     lead: 'Testi originali in ebraico, greco, latino e cinese classico con analisi grammaticale di ogni parola e traduzioni. Leggere e studiare è gratis e non serve un account.',
     pts: ['Tocca una parola per vedere categoria, forma, lemma, significato e una nota di sintassi (il commento è materiale di riferimento generato dall’IA).', 'Salva le parole che non conosci, ripassale con la ripetizione dilazionata e mettiti alla prova.', 'Scrivi note e la tua traduzione riga per riga e stampa una scheda di esercizi.'],
     loginH: 'A cosa serve accedere',
-    loginP: 'Accedendo con Google o Facebook, note, traduzioni, vocabolario e progressi si sincronizzano tra i tuoi dispositivi. Al primo accesso parte una prova di Pro di 14 giorni senza carta, e l’app funziona allo stesso modo anche senza accedere.',
+    loginP: 'Accedendo con Google, note, traduzioni, vocabolario e progressi si sincronizzano tra i tuoi dispositivi. Al primo accesso parte una prova di Pro di 14 giorni senza carta, e l’app funziona allo stesso modo anche senza accedere.',
   },
 };
