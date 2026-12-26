@@ -2764,4 +2764,12 @@
 "해지할 때까지 매년 자동으로 결제돼요.":"Wird jedes Jahr automatisch abgebucht, bis du kündigst.",
 "해지할 때까지 매달 자동으로 결제돼요.":"Wird jeden Monat automatisch abgebucht, bis du kündigst.",
 "해지할 때까지 자동으로 갱신돼요. 구독 관리에서 언제든 해지할 수 있어요.":"Verlängert sich automatisch, bis du kündigst. Kündigen kannst du jederzeit unter „Abo verwalten“.",
-"환불은 {0}을 따라요.":"Für Erstattungen gilt: {0}."}
+"환불은 {0}을 따라요.":"Für Erstattungen gilt: {0}.",
+"그리스 산문 전체 사용 빈도(추정)":"Häufigkeit in der gesamten griechischen Prosa (Schätzung)",
+"기본형":"Grundform",
+"처음 크기":"Ausgangsgröße",
+"저장 공간이 가득 차서 방금 변경이 저장되지 않았어요.":"Der Speicher ist voll, die letzte Änderung wurde nicht gespeichert.",
+"단어장 화면에서 백업을 내려받고, 필요 없는 메모를 정리해 주세요.":"Lade auf der Vokabelseite eine Sicherung herunter und lösche nicht benötigte Notizen.",
+"수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요":"Deine Änderungen konnten nicht auf diesem Gerät gespeichert werden (IndexedDB)",
+"잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.":"Lade die Datei jetzt über „Exportieren“ herunter, damit nichts verloren geht.",
+"자판":"Tastatur"}
