@@ -150,6 +150,12 @@ export function isPro(user, now = Date.now()) {
 export function canPush(user, now = Date.now()) {
   return isPro(user, now) || !!(user.trialEndsAt && user.trialEndsAt > now);
 }
+// 관리자/통계 API 이중 잠금(2026-12-26): 개발자 계정(dev=1)이면서 ADMIN_USER_ID 가 설정된 경우 그 ID 와 일치해야만 통과
+export async function isAdmin(user, env) {
+  if (!user || !user.dev) return false;
+  const allowId = await secret(env, 'ADMIN_USER_ID');
+  return !allowId || user.id === allowId;
+}
 
 // ---------- 시험용 로그인 (미리보기·로컬 전용) ----------
 async function devLogin(request, env, url) {
