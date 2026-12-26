@@ -22376,8 +22376,9 @@ html[data-theme="paper"].sj-boot,html[data-theme="paper"].sj-boot-out{background
 .study-view .greek-word::before{background:var(--accent)!important;height:1px!important}
 .study-view .greek-word.active::before{height:1.25px!important}
 .study-view .greek-word.sj-set::before{animation:none!important}
-.study-view .greek-word.has-vocab{display:inline-block;line-height:1.22;vertical-align:baseline;padding:.05em .18em;border-radius:4px;background:color-mix(in srgb,var(--accent) 18%,transparent);border-bottom:2px solid color-mix(in srgb,var(--accent) 55%,transparent)}
-.study-view .greek-word.has-vocab.active{background:color-mix(in srgb,var(--accent) 28%,transparent)}
+.study-view .greek-word.has-vocab::before{display:none!important}
+.study-view .greek-word.has-vocab{display:inline-block;line-height:1.22;vertical-align:baseline;padding:.05em .18em;border-radius:4px;background:color-mix(in srgb,var(--accent) 18%,transparent);border-bottom:1.5px solid color-mix(in srgb,var(--accent) 55%,transparent)}
+.study-view .greek-word.has-vocab.active{background:color-mix(in srgb,var(--accent) 28%,transparent);border-bottom-color:var(--accent)}
 /* 스캔션이 켜진 단어: padding-top(기호 자리)까지 배경이 덮지 않도록 부모 배경을 비우고 음절(.sy) 글자 영역만 칠한다 */
 .study-view .sj-scanned .greek-word[data-scan-txt].has-vocab{background:transparent!important;border-bottom-color:transparent!important;padding-inline:0;padding-bottom:0}
 .study-view .sj-scanned .greek-word[data-scan-txt].has-vocab .sy{line-height:1.22;background:color-mix(in srgb,var(--accent) 18%,transparent);border-bottom:2px solid color-mix(in srgb,var(--accent) 55%,transparent);padding-block:.05em}
