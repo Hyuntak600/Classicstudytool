@@ -9419,6 +9419,9 @@ function toggleTheme() {
   const root = document.documentElement;
   const cur = root.getAttribute('data-theme') || 'light';
   const next = cur === 'light' ? 'paper' : (cur === 'paper' ? 'dark' : 'light');
+  root.classList.add('sj-theme-fade');
+  clearTimeout(window.__sjThemeFadeT);
+  window.__sjThemeFadeT = setTimeout(() => root.classList.remove('sj-theme-fade'), 380);
   root.setAttribute('data-theme', next);
   const m = document.getElementById('themeColorMeta');
   if (m) m.setAttribute('content', next === 'dark' ? '#14120F' : (next === 'paper' ? '#D5C6A8' : '#E5DCC8'));
@@ -22370,6 +22373,7 @@ html.sj-boot,html.sj-boot-out{background:#E5DCC8}
   --text-main:#211911;--text-sub:#574B38;--text-faint:#7E7059}
 html[data-theme="paper"].sj-boot,html[data-theme="paper"].sj-boot-out{background:#D5C6A8}
 :root[data-theme="paper"] :is(#view-vocab,#view-vocab-work,#view-vocab-practice,#vocabFlashModalOverlay){--cv-stone:#CCBC9C;--cv-joint:#B3A07C}
+html.sj-theme-fade,html.sj-theme-fade *,html.sj-theme-fade *::before,html.sj-theme-fade *::after{transition:background-color .35s cubic-bezier(.22,1,.36,1),color .35s cubic-bezier(.22,1,.36,1),border-color .35s cubic-bezier(.22,1,.36,1),fill .35s cubic-bezier(.22,1,.36,1),stroke .35s cubic-bezier(.22,1,.36,1),box-shadow .35s cubic-bezier(.22,1,.36,1)!important}
 </style>
 <style id="sj-word-scan-fix-css">
 /* 2026-12-26: ① 단어 밑줄을 언어/작품별 테마 색(--accent) + 얇은 선(1px/1.25px)으로, 클릭 시 두꺼워지는 애니메이션 제거 ② 선택(.active)·단어장(.has-vocab) 박스 크기를 중간 크기(line-height:1.42)로 통일 ③ 스캔션 기호 분리·대비 강화 */
