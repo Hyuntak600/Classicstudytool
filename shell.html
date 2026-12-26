@@ -22372,8 +22372,10 @@ html[data-theme="paper"].sj-boot,html[data-theme="paper"].sj-boot-out{background
 :root[data-theme="paper"] :is(#view-vocab,#view-vocab-work,#view-vocab-practice,#vocabFlashModalOverlay){--cv-stone:#CCBC9C;--cv-joint:#B3A07C}
 </style>
 <style id="sj-word-scan-fix-css">
-/* 2026-12-26: ① 단어 밑줄을 언어/작품별 테마 색(--accent)으로 ② 단어장 저장 박스 좌우·상하 비율 정리(글씨 크기 변경 시에도 일정 비율 유지, 옆 단어 안 붙게) ③ 스캔션 기호를 박스가 덮지 않게 + 기호 대비 강화 */
-.study-view .greek-word::before{background:var(--accent)!important}
+/* 2026-12-26: ① 단어 밑줄을 언어/작품별 테마 색(--accent) + 얇은 선(1px/1.25px)으로, 클릭 시 두꺼워지는 애니메이션 제거 ② 단어장 저장 박스 비율 정리 ③ 스캔션 기호 분리·대비 강화 */
+.study-view .greek-word::before{background:var(--accent)!important;height:1px!important}
+.study-view .greek-word.active::before{height:1.25px!important}
+.study-view .greek-word.sj-set::before{animation:none!important}
 .study-view .greek-word.has-vocab{display:inline-block;line-height:1.22;vertical-align:baseline;padding:.05em .18em;border-radius:4px;background:color-mix(in srgb,var(--accent) 18%,transparent);border-bottom:2px solid color-mix(in srgb,var(--accent) 55%,transparent)}
 .study-view .greek-word.has-vocab.active{background:color-mix(in srgb,var(--accent) 28%,transparent)}
 /* 스캔션이 켜진 단어: padding-top(기호 자리)까지 배경이 덮지 않도록 부모 배경을 비우고 음절(.sy) 글자 영역만 칠한다 */
