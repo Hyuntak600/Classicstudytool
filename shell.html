@@ -3677,12 +3677,6 @@ html.sj-booted::before{content:none!important;display:none!important}
   #view-hub .work-title, #view-hub .shelf-head:hover .work-title { color: #efdca0; }
 
   /* 명패 문구 */
-  #shelfGenesis .shelf-head::after { content: "미켈란젤로 〈아담의 창조〉 1512"; }
-  #shelfIliad .shelf-head::after { content: "A. 이바노프 〈프리아모스와 아킬레우스〉 1824"; }
-  #shelfMeta .shelf-head::after { content: "팔레트 · 티치아노, 신화화"; }
-  #shelfCid .shelf-head::after { content: "팔레트 · 벨라스케스"; }
-  #shelfLusiadas .shelf-head::after { content: "팔레트 · 터너 〈전함 테메레르〉"; }
-  :is(#shelfSanguo,#shelfSanguozhi,.han-shelf) .shelf-head::after { content: "팔레트 · 송대 수묵 산수"; }
 
   /* 변신 이야기: 티치아노의 진홍과 군청 */
   #shelfMeta .shelf-head { background-color: #3a1411;
@@ -6329,7 +6323,7 @@ function __ulFlush() {   // 모아 둔 수정본을 지금 IndexedDB에 쓴다. 
   clearTimeout(__ulT); __ulT = 0;
   if (!__ulDirtyFlag || __ulStr == null) return __ulBusy;
   __ulDirtyFlag = false; const s = __ulStr;
-  __ulBusy = __ulBusy.then(() => __ulPut(s)).catch(e => { __ulDirtyFlag = true; if (!__ulErr) { __ulErr = true; SJ_notify('수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요: ' + (e && e.message ? e.message : e) + '\n\n잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.'); } });
+  __ulBusy = __ulBusy.then(() => __ulPut(s)).catch(e => { __ulDirtyFlag = true; if (!__ulErr) { __ulErr = true; SJ_notify(SJ_f('수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요: {0}', e && e.message ? e.message : e) + '\n\n' + SJ_t('잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.')); } });
   return __ulBusy;
 }
 function loadUserLines() {
@@ -6763,7 +6757,7 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
     if (w.freq_prose !== undefined) {
       html +=
         '<p class="field-label">그리스 산문 전체 사용 빈도(추정)</p>' +
-        '<p class="field-val">' + w.freq_prose.toLocaleString() + '회</p>';
+        '<p class="field-val">' + ((window.UI_LANG || 'ko') === 'ko' ? w.freq_prose.toLocaleString() + '회' : SJ_f('{0}회(빈도)', w.freq_prose.toLocaleString())) + '</p>';
     }
   } else {
     html =
@@ -9941,7 +9935,7 @@ function buildBookGrid(containerId, total, readyViewMap, workName, accentKey) {
     tile.setAttribute('aria-label', SJ_t(workName + ' ' + n + unit) + ' ' + SJ_t(textOnly ? '(원문)' : (isReady ? '(학습 가능)' : '(준비 중)')));
     tile.addEventListener('click', () => isReady ? showStudyView(readyViewMap[n]) : openBookFromFile(accentKey, n, workName, tile));
     const apo = APOCRYPHA_CH[accentKey] && APOCRYPHA_CH[accentKey][n];
-    if (apo) { tile.classList.add(apo === 'all' ? 'apo' : 'apo-part'); tile.title = apo === 'all' ? '외경' : '일부 외경: ' + apo; tile.setAttribute('aria-label', tile.getAttribute('aria-label') + ' · ' + SJ_t(apo === 'all' ? '외경' : '일부 외경')); }
+    if (apo) { tile.classList.add(apo === 'all' ? 'apo' : 'apo-part'); tile.title = apo === 'all' ? SJ_t('외경') : SJ_f('일부 외경: {0}', apo); tile.setAttribute('aria-label', tile.getAttribute('aria-label') + ' · ' + SJ_t(apo === 'all' ? '외경' : '일부 외경')); }
     const plus = LXX_PLUS_CH[accentKey] && LXX_PLUS_CH[accentKey][n];
     if (plus) { tile.classList.add('lxx-plus'); tile.title = SJ_f('70인역에만 있음: {0}', plus); tile.setAttribute('aria-label', tile.getAttribute('aria-label') + ' · ' + SJ_t('70인역에만 있는 부분')); }
     const hw = HAN_WORKS.find(w => w.key === accentKey) || ROM_WORKS.find(w => w.key === accentKey), part = (accentKey === 'sanguozhi' && { 1: '魏書 위서 1–30', 31: '蜀書 촉서 31–45', 46: '吳書 오서 46–65' }[n]) || (hw && hw.parts && hw.parts[n]);
@@ -16263,8 +16257,9 @@ async function ankiDownload(scopes, kind, st) {
   var rows = await ankiRows(scopes);
   if (!rows.length) { st('저장된 단어가 없어요.'); return; }
   var out, tsv = kind === 'tsv';
-  if (tsv) out = '#separator:tab\n#html:true\n#columns:' + AH.join('\t') + '\n#tags column:3\n' + rows.map(function (r) { return r.map(function (c) { return flat(c, true); }).join('\t'); }).join('\n') + '\n';
-  else out = '\ufeff' + [AH].concat(rows).map(function (r) { return r.map(function (c) { return '"' + flat(c, false).replace(/"/g, '""') + '"'; }).join(','); }).join('\r\n') + '\r\n';
+  var ah = [TT('앞면'), TT('뒷면'), 'Tags'];
+  if (tsv) out = '#separator:tab\n#html:true\n#columns:' + ah.join('\t') + '\n#tags column:3\n' + rows.map(function (r) { return r.map(function (c) { return flat(c, true); }).join('\t'); }).join('\n') + '\n';
+  else out = '\ufeff' + [ah].concat(rows).map(function (r) { return r.map(function (c) { return '"' + flat(c, false).replace(/"/g, '""') + '"'; }).join(','); }).join('\r\n') + '\r\n';
   download('seojae_anki_' + new Date().toISOString().slice(0, 10) + '.' + kind, tsv ? 'text/tab-separated-values;charset=utf-8' : 'text/csv;charset=utf-8', out);
   st(rows.length + '개 단어를 내려받았어요. Anki에서 가져올 때 "HTML 허용"을 켜 주세요.');
 }
@@ -18527,7 +18522,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
       tile.classList.remove('cv-full', 'cv-part', 'cv-tr', 'cv-plain', 'cv-none', 'cv-prog'); tile.classList.add('cv-' + st[0]);
       tile.classList.toggle('cv-prog', st[1] > 0 && (st[0] === 'full' || !!window.__TIERS));
       tile.style.setProperty('--cv', Math.round(st[1] * 100) + '%'); tile.style.setProperty('--cvn', st[1].toFixed(3));
-      var base = (tile.getAttribute('aria-label') || '').replace(/ \((원문|학습 가능|준비 중)\)/, '').replace(/ · .*$/, ''), lab = cvT(CV_LABEL[st[0]]);
+      var base = (tile.getAttribute('aria-label') || '').replace(/ · .*$/, ''); ['(원문)', '(학습 가능)', '(준비 중)'].forEach(function (s) { var ts = cvT(s); if (base.endsWith(' ' + ts)) base = base.slice(0, -ts.length - 1); else if (base.endsWith(' ' + s)) base = base.slice(0, -s.length - 1); }); var lab = cvT(CV_LABEL[st[0]]);
       tile.setAttribute('aria-label', base + ' · ' + lab); tile.title = lab + (tile.classList.contains('cv-prog') && st[0] !== 'full' ? ' · ' + cvT('해설') + ' ' + Math.round(st[1] * 100) + '%' : '');
     });
     // 예전 범례(학습 가능·준비 중 등)는 새 범례와 겹치므로 글자만 있는 항목은 숨긴다(설정 버튼은 그대로)
@@ -19178,7 +19173,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
     if (r == null && (m = /^(.+?) 외 (\d+)(권|개|건)$/.exec(t)) && D['외 {0}'] != null) { var nm = H.test(m[1]) ? tr(m[1]) : m[1]; r = (nm != null ? nm : m[1]) + fill(D['외 {0}'], [m[2]]); }   // "창세기 외 38권" = 창세기와 38권 더
     if (r == null && (m = UNIT.exec(t))) { var a = tr(m[1]), u = D['{0}' + m[3]]; if (a != null || u != null) r = (a != null ? a : m[1]) + ' ' + (u != null ? fill(u, [m[2]]) : m[2] + m[3]); }
     if (r == null && (m = REF.exec(t) || TAIL.exec(t))) { var b = tr(m[1]); if (b != null) r = b + ' ' + m[2]; }
-    if (r == null && (m = /^([^:：]{1,24})[:：]\s*(.+)$/.exec(t))) { var c = D[m[1].trim()]; if (c != null) r = c + ': ' + m[2]; }
+    if (r == null && (m = /^([^:：]{1,24})[:：]\s*(.+)$/.exec(t))) { var c = D[m[1].trim()]; if (c != null) { var v2 = H.test(m[2]) ? tr(m[2]) : null; r = c + ': ' + (v2 != null ? v2 : m[2]); } }
     if (r == null && /\d\s?(권|장|편|회|막|칸타르|부)(?![가-힣])/.test(t)) {   // ⑤-2 "…3권 …" 처럼 숫자+단위가 끼어 있으면 그 부분을 "Book 3" 틀로 먼저 바꾼다
       var t2 = t.replace(/(?:제\s?)?(?<!\d)(\d+)\s?(권|장|편|회|막|칸타르|부)(?![가-힣])/g, function (x, n, u) { var v = D['{0}' + u]; return v != null ? fill(v, [n]) : x; });
       if (t2 !== t) { r = H.test(t2) ? tr(t2) : t2; if (r == null) r = t2; }
@@ -19188,6 +19183,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
       var hit = false, out = t.split(/((?<!\d)\d+(?:[.,:]\d+)*)/).map(function (p) { if (!H.test(p)) return p; var q = p.trim(), x = D[q]; if (x == null) return p; hit = true; return p.slice(0, p.indexOf(q)) + x + p.slice(p.indexOf(q) + q.length); });
       if (hit) r = out.join('');
     }
+    if (r == null && t.indexOf('\n') >= 0) { var hitL = false, ls = t.split('\n').map(function (ln) { if (!H.test(ln)) return ln; var x = tr(ln); if (x != null) { hitL = true; return x; } return ln; }); if (hitL) r = ls.join('\n'); }
     if (r != null && t !== s) r = s.slice(0, s.indexOf(t)) + r + s.slice(s.indexOf(t) + t.length);   // 앞뒤 공백 유지
     cache.set(s, r);
     return r;
@@ -23244,7 +23240,7 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
     if (more.parentNode !== box) box.appendChild(more);
     more.open = true;
     var sb = document.getElementById('storageBox');
-    if (sb) { sb.open = true; if (sb.parentNode === more) more.insertBefore(sb, more.querySelector('.vocab-backup-row')); }
+    if (sb) { sb.open = true; var br = more.querySelector('.vocab-backup-row'); if (sb.parentNode === more && br && br.parentNode === more) more.insertBefore(sb, br); }
     var lbl = document.getElementById('stRingLbl'); if (lbl) lbl.textContent = T('사용 중');
     if (typeof renderStorage === 'function') renderStorage();
     if (typeof updateBackupLast === 'function') updateBackupLast();
