@@ -6739,20 +6739,24 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
       (showOrigin ? '<p class="field-label">' + originLabel + '</p><p class="field-val">' + originVal + '</p>' : '') +
       (w.root ? '<p class="field-label">원형</p><p class="field-val">' + w.lemma + '</p>' : '') +
       (w.parse ? '<p class="field-label">형태 분석</p><p class="field-val">' + w.parse + '</p>' : '') +
+      (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
       (w.meaning !== undefined
         ? '<p class="field-label">뜻</p><p class="field-val">' + w.meaning + '</p>'
         : '<p class="field-label">뜻</p><p class="field-val">' + w.gloss_kr + ' <span class="en">(' + w.gloss_en + ')</span></p>') +
       '<p class="field-label">통사</p>' +
       '<p class="field-val">' + w.syntax + '</p>' +
-      (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
-      (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
-      (w.simplified ? '<p class="field-label">간체자</p><p class="field-val">' + w.simplified + '</p>' : '') +
       '<p class="field-label">배경</p>' +
       '<p class="field-val bg">' + w.background + '</p>';
     if (w.etymology) {
       html +=
         '<p class="field-label">어원</p>' +
         '<p class="field-val bg">' + w.etymology + '</p>';
+    }
+    if (w.pinyin) {
+      html += '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>';
+    }
+    if (w.simplified) {
+      html += '<p class="field-label">간체자</p><p class="field-val">' + w.simplified + '</p>';
     }
     if (w.freq_prose !== undefined) {
       html +=
@@ -6767,15 +6771,19 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
       '<div class="vocab-actions"><button class="vocab-save-btn" type="button"></button></div>' +
       '</div>' +
       (w.parse ? '<p class="meta">' + w.parse + '</p>' : '') +
-      '<p class="gloss">' + (w.gloss !== undefined ? w.gloss : (w.meaning !== undefined ? w.meaning : (w.gloss_kr || '') + (w.gloss_en ? ' (' + w.gloss_en + ')' : ''))) + '</p>' +
-      (w.syntax ? '<p class="field-label">통사</p><p class="field-val">' + w.syntax + '</p>' : '') +
-      (w.pinyin ? '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>' : '') +
       (w.kr_reading ? '<p class="field-label">훈음(訓音)</p><p class="field-val">' + w.kr_reading + '</p>' : '') +
-      (w.simplified ? '<p class="field-label">간체자</p><p class="field-val">' + w.simplified + '</p>' : '');
+      '<p class="gloss">' + (w.gloss !== undefined ? w.gloss : (w.meaning !== undefined ? w.meaning : (w.gloss_kr || '') + (w.gloss_en ? ' (' + w.gloss_en + ')' : ''))) + '</p>' +
+      (w.syntax ? '<p class="field-label">통사</p><p class="field-val">' + w.syntax + '</p>' : '');
     if (w.etymology) {
       html +=
         '<p class="field-label">어원</p>' +
         '<p class="field-val bg">' + w.etymology + '</p>';
+    }
+    if (w.pinyin) {
+      html += '<p class="field-label">병음</p><p class="field-val">' + w.pinyin + '</p>';
+    }
+    if (w.simplified) {
+      html += '<p class="field-label">간체자</p><p class="field-val">' + w.simplified + '</p>';
     }
   }
 
@@ -7047,7 +7055,10 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
         hanNb = document.createElement('span'); hanNb.className = 'sj-nb';
         if (hanCarry) { hanNb.appendChild(document.createTextNode(hanCarry)); hanCarry = ''; }
         hanNb.appendChild(span); greekLine.appendChild(hanNb);
-        if (trailText) hanPunct(trailText);
+        if (trailText) {
+          hanPunct(trailText);
+          if (/[。，、；：！？》」』）]/.test(trailText)) hanNb.classList.add('sj-nb-p');
+        }
       } else {
         greekLine.appendChild(span);
         if (trailText) {
@@ -7058,6 +7069,9 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
       }
     });
     if (hanCarry) { (hanNb || greekLine).appendChild(document.createTextNode(hanCarry)); hanCarry = ''; }
+    if (HAN_KEYS.has(workKey) && !line.plain && line.words.some(w => w && (w.pos || w.meaning || w.background))) {
+      greekLine.classList.add('sj-han-seg');
+    }
 
     block.appendChild(greekLine);
     if (window.SJ_scanLine) SJ_scanLine(block, ref, greekLine, workKey, containerId, line.ref);   // 운율 작품만: 행 번호 옆 스캔션 버튼
@@ -16443,7 +16457,7 @@ function multiChips(ta, list) {
 }
 function lzhExtra(box, w) {
   var rd = fillTa(box, 'reading'), sh = fillTa(box, 'shift'), role = fillTa(box, 'role'), fn = box.querySelector('.sj-pf[data-f="func"]');
-  if (rd) { rd.placeholder = w && w.pinyin ? '' : ((window.UI_LANG || 'ko') === 'ko' ? 'huà · 말씀 화' : 'huà'); }   // 훈음(한국어 읽기) 예시는 한국어 화면에서만
+  if (rd) { rd.placeholder = w && w.pinyin ? '' : ((window.UI_LANG || 'ko') === 'ko' ? '말씀 화 · huà' : 'huà'); }   // 훈음(한국어 읽기) 예시는 한국어 화면에서만
   if (sh) sh.placeholder = SJ_tt('예: 명사 → 동사');
   if (role) multiChips(role, LZH_ROLES);
   if (fn) {
@@ -20640,6 +20654,65 @@ body.sj-fold-zone #view-hub{cursor:pointer}
     var v = block.closest('.view, .study-view');
     if (v) addControl(v); else setTimeout(function () { addControl(lineEl.closest('.view, .study-view')); }, 0);   // 행이 아직 화면에 붙기 전이면 붙은 뒤에
     if (mode !== 'off') apply(lineEl);
+  };
+})();
+</script>
+<style id="sj-han-gap-css">
+/* 한문 형태소별 띄어쓰기 토글(2026-12-26): 히브리어 테아밈 버튼과 같은 자리(.font-pop 앞)에 배치.
+   ON(html.sj-han-gap): 코딩·형태소 분리된 행(.sj-han-seg)을 형태소 단위로 또렷하게 띄워 표시.
+   OFF(기본 해제): 원문 한문처럼 형태소·글자 사이 여백 없이 붙여쓰기. */
+.sj-hg-btn{flex:none;white-space:nowrap}
+.sj-hg-btn.active::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;border-radius:50%;background:var(--accent);vertical-align:middle}
+:is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .sj-nb{transition:margin .16s ease}
+:is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-word{transition:margin .16s ease,padding .16s ease}
+html.sj-han-gap :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-line.sj-han-seg .sj-nb{margin-inline-end:.32em}
+html.sj-han-gap :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-line.sj-han-seg .sj-nb.sj-nb-p{margin-inline-end:.06em}
+html.sj-han-gap :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-line.sj-han-seg .sj-nb:last-child{margin-inline-end:0}
+html.sj-han-gap :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-line.sj-han-seg .greek-word{margin-right:0;padding:.02em .04em}
+html:not(.sj-han-gap) :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .sj-nb{margin-inline-end:0}
+html:not(.sj-han-gap) :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-word{margin-right:0;padding:.02em 0}
+html:not(.sj-han-gap) :is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-word.has-vocab{padding:.04em .06em}
+</style>
+<script id="sj-han-gap-js">
+(function () {
+  var KEY = 'sjHanGap';
+  var on = true;
+  try { on = localStorage.getItem(KEY) !== 'off'; } catch (e) {}
+  var T = function (s) { return window.SJ_t ? SJ_t(s) : s; };
+  var isHan = function (k) { return typeof HAN_KEYS !== 'undefined' && HAN_KEYS.has(k); };
+  function sync() {
+    document.documentElement.classList.toggle('sj-han-gap', on);
+    document.querySelectorAll('.sj-hg-btn').forEach(function (b) {
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.classList.toggle('active', on);
+      b.title = T(on ? '형태소별 띄어쓰기 켜짐 (클릭하여 붙여쓰기)' : '원문 붙여쓰기 (클릭하여 형태소별 띄어쓰기)');
+    });
+  }
+  function addControl(view) {
+    var row = view && view.querySelector('.controls-row.sticky');
+    if (!row || row.querySelector('.sj-hg-btn')) return;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'sj-hg-btn';
+    b.textContent = T('띄어쓰기');
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      on = !on;
+      try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch (err) {}
+      sync();
+    });
+    var fp = row.querySelector('.font-pop');
+    row.insertBefore(b, fp || null);
+    sync();
+  }
+  sync();
+  var orig = window.SJ_scanLine;
+  window.SJ_scanLine = function (block, refEl, lineEl, work, cid, ref) {
+    if (orig) orig.apply(this, arguments);
+    if (!isHan(work) || !lineEl) return;
+    var v = block && block.closest('.view, .study-view');
+    if (v) addControl(v);
+    else setTimeout(function () { addControl(lineEl.closest('.view, .study-view')); }, 0);
   };
 })();
 </script>

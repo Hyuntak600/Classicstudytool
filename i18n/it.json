@@ -2783,5 +2783,8 @@
   "수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요: {0}": "Impossibile salvare le righe modificate nella memoria del dispositivo (IndexedDB): {0}",
   "{0}회(빈도)": "{0} volte",
   "일부 외경: {0}": "In parte deuterocanonico: {0}",
-  "(참고용 학습 해설) · 전문 검수 전, 오류 가능 — 인용 전 사전·교감본으로 확인하세요": "(Nota di studio) · Non revisionata, possibili errori — verifica su un dizionario e un’edizione critica prima di citare"
+  "(참고용 학습 해설) · 전문 검수 전, 오류 가능 — 인용 전 사전·교감본으로 확인하세요": "(Nota di studio) · Non revisionata, possibili errori — verifica su un dizionario e un’edizione critica prima di citare",
+  "띄어쓰기": "Spaziatura",
+  "형태소별 띄어쓰기 켜짐 (클릭하여 붙여쓰기)": "Spaziatura per parola attiva (clicca per testo continuo)",
+  "원문 붙여쓰기 (클릭하여 형태소별 띄어쓰기)": "Testo continuo (clicca per spaziatura per parola)"
 }

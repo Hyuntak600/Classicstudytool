@@ -416,15 +416,21 @@ function loadShellMetadata() {
   const lcEnd = html.indexOf('};', lcStart) + 2;
   const lcCode = html.slice(lcStart, lcEnd);
 
+  // HAN_WORKS 추출 (정사 삼국지 외 한문 고전 11작품)
+  const hwStart = html.indexOf('const HAN_WORKS = [');
+  const hwEnd = hwStart >= 0 ? html.indexOf('];', hwStart) + 2 : -1;
+  const hwCode = hwStart >= 0 && hwEnd > hwStart ? html.slice(hwStart, hwEnd) : 'const HAN_WORKS = [];';
+
   const ctx = {};
   vm.runInNewContext(
-    `${hebCode}\n${gntCode}\n${cdiCode}\n${ewCode}\n${scCode}\n${lcCode}\n` +
+    `${hebCode}\n${gntCode}\n${cdiCode}\n${ewCode}\n${scCode}\n${lcCode}\n${hwCode}\n` +
     `this.HEB_BOOKS = HEB_BOOKS;\n` +
     `this.GNT_BOOKS = GNT_BOOKS;\n` +
     `this.CHAPTER_DATA_IDS = CHAPTER_DATA_IDS;\n` +
     `this.EXTRA_WORKS = EXTRA_WORKS;\n` +
     `this.STUDY_CHAPTERS = STUDY_CHAPTERS;\n` +
-    `this.LINE_COUNTS = LINE_COUNTS;\n`,
+    `this.LINE_COUNTS = LINE_COUNTS;\n` +
+    `this.HAN_WORKS = HAN_WORKS;\n`,
     ctx
   );
 
@@ -435,10 +441,10 @@ function loadShellMetadata() {
     if (fid) staticFileIdMap.set(`${ch.workKey}:${ch.book}`, fid);
   }
 
-  // 전 작품 카탈로그 생성 (핵심 6대 작품 + HEB_BOOKS 38 + GNT_BOOKS 153 = 총 197개)
+  // 전 작품 카탈로그 생성
   const works = [];
 
-  // (A) 핵심 6대 작품
+  // (A) 핵심 작품 + 정사 삼국지 + HAN_WORKS
   const coreDefs = [
     {
       key: 'iliad', name: 'Iliad', label: '일리아드', unit: '권',
@@ -482,8 +488,24 @@ function loadShellMetadata() {
       refPrefix: '삼국지연의 ', refSep: '回.', bookCount: 120,
       counts: [],
     },
+    {
+      key: 'sanguozhi', name: 'Sanguozhi', label: '정사 삼국지', unit: '권',
+      category: 'hanmun', categoryLabel: '한문 고전',
+      langGroup: 'chinese', dialectNote: '진수 정사 삼국지 문언문 (그룹 B 스키마)',
+      refPrefix: '정사삼국지 ', refSep: '권.', bookCount: 65,
+      counts: [],
+    },
   ];
   works.push(...coreDefs);
+  for (const h of ctx.HAN_WORKS || []) {
+    works.push({
+      key: h.key, name: h.name, label: h.label, unit: h.unit || '권',
+      category: 'hanmun', categoryLabel: '한문 고전',
+      langGroup: 'chinese', dialectNote: `${h.label}(${h.orig || ''}) 고전 한문 (그룹 B 스키마)`,
+      refPrefix: h.ref || `${h.label} `, refSep: h.sep || '권.', bookCount: h.max || 1,
+      counts: [],
+    });
+  }
 
   // (B) 히브리 구약 성경 38권 (창세기 제외)
   for (const b of ctx.HEB_BOOKS) {
