@@ -26893,5 +26893,221 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
 .vp-unreg-in::placeholder{opacity:.55}
 .vp-sc-un{filter:grayscale(1);opacity:.6}
 .vp-sc-un b{opacity:.8}</style>
+<style id="sj-scholar-gamify-css">
+/* 2026-12-26: 고전 서재 게임화 3종 (① 학습 달력 히트맵 ② 완독 인장 Ex Libris ③ 오늘의 고전 1행) */
+/* ③ 오늘의 고전 1행 (서재 상단) */
+#sjDailyLine{display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:780px;margin:0 auto 20px;padding:13px 18px 13px 16px;border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;background:var(--card-bg);color:var(--text-main);cursor:pointer;text-align:left;transition:border-color .2s ease,box-shadow .2s ease}
+#sjDailyLine:hover{border-color:var(--accent);box-shadow:var(--shadow-sm)}
+#sjDailyLine .sjdl-body{min-width:0;flex:1}
+#sjDailyLine .sjdl-kicker{display:flex;align-items:center;gap:8px;font:600 11px/1.2 var(--sans);color:var(--accent-dark);letter-spacing:.03em;margin-bottom:5px}
+#sjDailyLine .sjdl-ref{font-weight:500;color:var(--text-sub)}
+#sjDailyLine .sjdl-quote{font-family:var(--serif);font-size:18px;line-height:1.45;color:var(--text-main);margin:0;overflow-wrap:anywhere}
+#sjDailyLine .sjdl-quote[lang="he"]{font-family:"Frank Ruhl Libre","Noto Serif Hebrew",var(--serif);direction:rtl;text-align:right;font-size:20px}
+#sjDailyLine .sjdl-quote[lang="lzh"]{font-family:"Noto Serif SC","Noto Serif TC",var(--serif);font-size:17.5px}
+#sjDailyLine .sjdl-side{display:flex;align-items:center;gap:6px;flex:none}
+#sjDailyLine .sjdl-next{width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--text-sub);font-size:14px;cursor:pointer;transition:background-color .15s ease,color .15s ease}
+#sjDailyLine .sjdl-next:hover{background:color-mix(in srgb,var(--text-main) 8%,transparent);color:var(--text-main)}
+#sjDailyLine .sjdl-arr{font-size:15px;color:var(--text-sub);transition:transform .2s ease,color .2s ease}
+#sjDailyLine:hover .sjdl-arr{transform:translateX(3px);color:var(--accent-dark)}
+/* ② 완독 인장 (Ex Libris) */
+.mac-tile.sj-done{position:relative}
+.mac-tile.sj-done::before{content:"✦";position:absolute;top:3px;right:4px;font-size:9px;line-height:1;color:#C89B3C;pointer-events:none;z-index:2;text-shadow:0 1px 2px rgba(0,0,0,.22)}
+:root[data-theme="dark"] .mac-tile.sj-done::before{color:#F0CE8C}
+.sj-exlibris-badge{display:inline-flex;align-items:center;gap:4px;margin-left:8px;padding:1px 7px;border-radius:999px;font:600 11px/1.5 var(--sans);color:var(--accent-dark);background:color-mix(in srgb,var(--accent) 16%,transparent);vertical-align:middle}
+.sj-exlibris-badge.all{color:#8a6214;background:color-mix(in srgb,#C89B3C 22%,transparent)}
+:root[data-theme="dark"] .sj-exlibris-badge.all{color:#F0CE8C;background:rgba(240,206,140,.18)}
+/* ① 학습 달력 (잔디/히트맵, 단어장 먹색 베젤 통일) */
+#sjCalCard{padding:16px 34px 18px;background:#1b1a18;color:#EDE9E2;border-top:1px solid rgba(255,255,255,.08)}
+#sjCalCard .sjc-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+#sjCalCard .sjc-title{font:500 14px var(--serif);color:#EDE9E2;letter-spacing:.02em}
+#sjCalCard .sjc-meta{font:500 12px var(--sans);color:#A8A299}
+#sjCalCard .sjc-meta b{color:#A8D5BA;font-weight:600}
+#sjCalCard .sjc-grid{display:grid;grid-template-rows:repeat(7,11px);grid-auto-flow:column;grid-auto-columns:11px;gap:3px;overflow-x:auto;padding-bottom:2px}
+#sjCalCard .sjc-cell{width:11px;height:11px;border-radius:2.5px;background:rgba(255,255,255,.07)}
+#sjCalCard .sjc-cell.l1{background:rgba(168,213,186,.34)}
+#sjCalCard .sjc-cell.l2{background:rgba(168,213,186,.62)}
+#sjCalCard .sjc-cell.l3{background:#A8D5BA}
+#sjCalCard .sjc-cell.l4{background:#E5B85A}
+#sjCalCard .sjc-cell.today{outline:1.5px solid rgba(237,233,226,.7);outline-offset:-.5px}
+#sjCalCard .sjc-foot{display:flex;align-items:center;justify-content:flex-end;gap:4px;margin-top:8px;font:500 10.5px var(--sans);color:#A8A299}
+#sjCalCard .sjc-foot i{display:inline-block;width:9px;height:9px;border-radius:2px}
+@media(max-width:560px){#sjDailyLine{padding:11px 13px;margin-bottom:14px}#sjDailyLine .sjdl-quote{font-size:16px}#sjCalCard{padding:14px 18px 16px}}
+</style>
+<script id="sj-scholar-gamify-js">
+(function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  var F = function (k, a) { return window.SJ_f ? SJ_f(k, a) : String(k).replace('{0}', a); };
+  var DONE_KEY = 'sjDoneChapters', RLOG_KEY = 'sjReadLog';
+
+  /* ③ 오늘의 고전 1행 목록 (6대 언어권 대표 1차 사료) */
+  var DAILY = [
+    { wk: 'iliad', b: 1, idx: 0, lang: 'grc', q: 'Μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος', ref: 'Iliad 1.1' },
+    { wk: 'odyssey', b: 1, idx: 0, lang: 'grc', q: 'Ἄνδρα μοι ἔννεπε, Μοῦσα, πολύτροπον, ὃς μάλα πολλὰ πλάγχθη', ref: 'Odyssey 1.1' },
+    { wk: 'aeneid', b: 1, idx: 0, lang: 'la', q: 'Arma virumque cano, Troiae qui primus ab oris', ref: 'Aeneid 1.1' },
+    { wk: 'meta', b: 1, idx: 0, lang: 'la', q: 'In nova fert animus mutatas dicere formas corpora', ref: 'Metamorphoses 1.1' },
+    { wk: 'genesis', b: 1, idx: 0, lang: 'he', q: 'בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ', ref: 'Genesis 1.1' },
+    { wk: 'psalms', b: 23, idx: 0, lang: 'he', q: 'יְהוָה רֹעִי לֹא אֶחְסָר', ref: 'Psalms 23.1' },
+    { wk: 'john', b: 1, idx: 0, lang: 'grc', q: 'Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν', ref: 'John 1.1' },
+    { wk: 'lunyu', b: 1, idx: 0, lang: 'lzh', q: '子曰：「學而時習之，不亦說乎？」', ref: '論語 1.1' },
+    { wk: 'daodejing', b: 1, idx: 0, lang: 'lzh', q: '道可道，非常道。名可名，非常名。', ref: '道德經 1' },
+    { wk: 'sunzi', b: 1, idx: 0, lang: 'lzh', q: '兵者，國之大事，死生之地，存亡之道，不可不察也。', ref: '孫子兵法 1' },
+    { wk: 'sanguo', b: 1, idx: 0, lang: 'lzh', q: '話說天下大勢，分久必合，合久必分。', ref: '三國演義 1' },
+    { wk: 'lusiadas', b: 1, idx: 0, lang: 'pt', q: 'As armas e os barões assinalados', ref: 'Os Lusíadas 1.1' },
+    { wk: 'cid', b: 1, idx: 0, lang: 'es', q: 'De los sos ojos tan fuertemientre llorando', ref: 'Cantar de mio Cid 1' },
+    { wk: 'herodotus', b: 1, idx: 0, lang: 'grc', q: 'Ἡροδότου Ἁλικαρνησσέος ἱστορίης ἀπόδεξις ἥδε', ref: 'Herodotus 1.1' }
+  ];
+
+  function localDay(d) {
+    var x = d || new Date();
+    return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0');
+  }
+  function findCh(wk, b) {
+    if (typeof STUDY_CHAPTERS === 'undefined' || !Array.isArray(STUDY_CHAPTERS)) return null;
+    for (var i = 0; i < STUDY_CHAPTERS.length; i++) if (STUDY_CHAPTERS[i].workKey === wk && +STUDY_CHAPTERS[i].book === +b) return STUDY_CHAPTERS[i];
+    return null;
+  }
+  var dailyOffset = 0;
+  function renderDailyLine() {
+    var hub = document.getElementById('view-hub'); if (!hub) return;
+    var shelf = hub.querySelector('.bookshelf'); if (!shelf) return;
+    var card = document.getElementById('sjDailyLine');
+    if (!card) {
+      card = document.createElement('div'); card.id = 'sjDailyLine'; card.setAttribute('role', 'button'); card.tabIndex = 0;
+      card.innerHTML = '<div class="sjdl-body"><div class="sjdl-kicker"><span class="sjdl-lbl"></span><span class="sjdl-ref"></span></div><p class="sjdl-quote"></p></div><div class="sjdl-side"><button type="button" class="sjdl-next" title="다른 문장 보기" aria-label="다른 문장 보기">↻</button><span class="sjdl-arr" aria-hidden="true">→</span></div>';
+      shelf.parentNode.insertBefore(card, shelf);
+      card.querySelector('.sjdl-next').addEventListener('click', function (e) { e.stopPropagation(); dailyOffset++; renderDailyLine(); });
+      card.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.click(); } });
+    }
+    var avail = DAILY.filter(function (d) { return !!findCh(d.wk, d.b); });
+    if (!avail.length) { card.hidden = true; return; }
+    var dStr = localDay(), seed = 0;
+    for (var i = 0; i < dStr.length; i++) seed = (seed * 31 + dStr.charCodeAt(i)) >>> 0;
+    var item = avail[(seed + dailyOffset) % avail.length];
+    var ch = findCh(item.wk, item.b);
+    card.querySelector('.sjdl-lbl').textContent = T('오늘의 1행');
+    card.querySelector('.sjdl-ref').textContent = item.ref;
+    var qEl = card.querySelector('.sjdl-quote');
+    qEl.textContent = item.q;
+    qEl.setAttribute('lang', item.lang);
+    card.onclick = function () {
+      if (ch && typeof goToLine === 'function') goToLine(ch.viewId, item.idx);
+      else if (ch && typeof showStudyView === 'function') showStudyView(ch.viewId);
+    };
+    card.hidden = false;
+  }
+
+  /* ② 완독 인장 (Ex Libris) — 끝까지 읽은 권 기록 및 서재 타일/책장 표시 */
+  function loadJson(k) { try { var o = JSON.parse(localStorage.getItem(k) || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
+  function markReadToday() {
+    try {
+      var log = loadJson(RLOG_KEY), k = localDay();
+      log[k] = (Number(log[k]) || 0) + 1;
+      localStorage.setItem(RLOG_KEY, JSON.stringify(log));
+    } catch (e) {}
+  }
+  function checkChapterCompletion() {
+    var v = document.querySelector('.view.active.study-view'); if (!v) return;
+    var ch = typeof chByView === 'function' ? chByView(v.id) : null; if (!ch) return;
+    var box = document.getElementById(ch.containerId); if (!box) return;
+    var total = box.querySelectorAll('.line-block').length;
+    if (total < 3) return;
+    var last = box.lastElementChild;
+    if (!last) return;
+    var rect = last.getBoundingClientRect();
+    if (rect.top <= window.innerHeight + 120) {
+      var done = loadJson(DONE_KEY);
+      if (!done[v.id]) {
+        done[v.id] = Date.now();
+        try { localStorage.setItem(DONE_KEY, JSON.stringify(done)); } catch (e) {}
+      }
+    }
+  }
+  function getDoneSet() {
+    var done = loadJson(DONE_KEY), out = {};
+    Object.keys(done).forEach(function (k) { if (done[k]) out[k] = true; });
+    try {
+      var rp = loadJson('readPos');
+      Object.keys(rp).forEach(function (vid) {
+        var o = rp[vid]; if (!o || !o.max) return;
+        var ch = typeof chByView === 'function' ? chByView(vid) : null; if (!ch) return;
+        var arr = window[ch.dataVar];
+        if (Array.isArray(arr) && arr.length > 2 && o.max >= arr.length - 3) out[vid] = true;
+      });
+    } catch (e) {}
+    return out;
+  }
+  function renderExLibris() {
+    var done = getDoneSet();
+    document.querySelectorAll('.mac-tile[data-view]').forEach(function (t) {
+      var isDone = !!done[t.dataset.view];
+      t.classList.toggle('sj-done', isDone);
+      if (isDone && t.title.indexOf(T('완독')) === -1) t.title = (t.title ? t.title + ' · ' : '') + T('완독');
+    });
+    document.querySelectorAll('#view-hub .shelf').forEach(function (sh) {
+      var tiles = sh.querySelectorAll('.mac-tile[data-view]'); if (!tiles.length) return;
+      var cnt = 0; tiles.forEach(function (t) { if (done[t.dataset.view]) cnt++; });
+      var meta = sh.querySelector('.work-lang'); if (!meta) return;
+      var badge = meta.querySelector('.sj-exlibris-badge');
+      if (!cnt) { if (badge) badge.remove(); return; }
+      if (!badge) { badge = document.createElement('span'); badge.className = 'sj-exlibris-badge'; meta.appendChild(badge); }
+      badge.classList.toggle('all', cnt >= tiles.length);
+      badge.textContent = '✦ ' + T('완독') + ' ' + cnt + '/' + tiles.length;
+    });
+  }
+
+  /* ① 학습 달력 (잔디/히트맵 — 최근 12주 / 84일) */
+  function renderCalendar() {
+    var vv = document.getElementById('view-vocab'); if (!vv) return;
+    var card = document.getElementById('sjCalCard');
+    if (!card) {
+      card = document.createElement('div'); card.id = 'sjCalCard';
+      var anchor = vv.querySelector('.sj-anki-bar') || vv.querySelector('.v3-run');
+      if (anchor) anchor.insertAdjacentElement('afterend', card);
+      else vv.insertBefore(card, vv.firstChild);
+    }
+    var vlog = typeof loadStudyLog === 'function' ? loadStudyLog() : loadJson('vocabLog');
+    var rlog = loadJson(RLOG_KEY);
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    var todayKey = localDay(today);
+    var cells = [], activeDays = 0;
+    for (var i = 83; i >= 0; i--) {
+      var d = new Date(today.getTime() - i * 86400000);
+      var k = localDay(d);
+      var vc = Array.isArray(vlog[k]) ? (+vlog[k][0] || 0) : 0;
+      var rc = Number(rlog[k]) || 0;
+      var score = vc + rc;
+      if (score > 0) activeDays++;
+      var lv = score === 0 ? '' : (score < 5 ? 'l1' : (score < 15 ? 'l2' : (score < 30 ? 'l3' : 'l4')));
+      cells.push('<span class="sjc-cell' + (lv ? ' ' + lv : '') + (k === todayKey ? ' today' : '') + '" title="' + k + ' · ' + score + '"></span>');
+    }
+    var streak = typeof studyStreak === 'function' ? studyStreak() : 0;
+    card.innerHTML = '<div class="sjc-head"><span class="sjc-title">' + T('학습 달력') + '</span><span class="sjc-meta">' + T('연속 학습일') + ' <b>' + streak + '</b> · ' + F('최근 12주 {0}일', activeDays) + '</span></div>'
+      + '<div class="sjc-grid" aria-label="' + T('학습 달력') + '">' + cells.join('') + '</div>'
+      + '<div class="sjc-foot"><span>' + T('적음') + '</span><i style="background:rgba(255,255,255,.07)"></i><i style="background:rgba(168,213,186,.34)"></i><i style="background:rgba(168,213,186,.62)"></i><i style="background:#A8D5BA"></i><i style="background:#E5B85A"></i><span>' + T('많음') + '</span></div>';
+  }
+
+  var readPinged = false;
+  function syncAll() {
+    var hub = document.getElementById('view-hub');
+    if (hub && hub.classList.contains('active')) { renderDailyLine(); renderExLibris(); }
+    var vv = document.getElementById('view-vocab');
+    if (vv && vv.classList.contains('active')) renderCalendar();
+    var sv = document.querySelector('.study-view.active');
+    if (sv && !readPinged) { readPinged = true; markReadToday(); }
+  }
+  function init() {
+    syncAll();
+    var stT = 0;
+    window.addEventListener('scroll', function () {
+      if (stT) return;
+      stT = setTimeout(function () { stT = 0; checkChapterCompletion(); }, 900);
+    }, { passive: true });
+    if (typeof MutationObserver === 'function') {
+      new MutationObserver(function () { syncAll(); }).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['class'] });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
 </body>
 </html>

@@ -2775,5 +2775,12 @@
   "잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.": "To avoid losing them, download the file now with ‘Export’.",
   "자판": "Keyboard",
   "테마 변경": "Theme",
-  "사용 중": "Used"
+  "사용 중": "Used",
+  "오늘의 1행": "Daily Line",
+  "다른 문장 보기": "Another line",
+  "완독": "Finished",
+  "학습 달력": "Study calendar",
+  "최근 12주 {0}일": "{0} days in 12 weeks",
+  "적음": "Less",
+  "많음": "More"
 }

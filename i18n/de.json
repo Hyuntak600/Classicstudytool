@@ -2775,5 +2775,12 @@
   "잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.": "Lade die Datei jetzt über „Exportieren“ herunter, damit nichts verloren geht.",
   "자판": "Tastatur",
   "테마 변경": "Design",
-  "사용 중": "Belegt"
+  "사용 중": "Belegt",
+  "오늘의 1행": "Zeile des Tages",
+  "다른 문장 보기": "Andere Zeile",
+  "완독": "Gelesen",
+  "학습 달력": "Lernkalender",
+  "최근 12주 {0}일": "{0} Tage in 12 Wochen",
+  "적음": "Weniger",
+  "많음": "Mehr"
 }
