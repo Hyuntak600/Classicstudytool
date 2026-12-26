@@ -22470,7 +22470,9 @@ html.sj-theme-fade,html.sj-theme-fade *,html.sj-theme-fade *::before,html.sj-the
 </style>
 <style id="sj-word-scan-fix-css">
 /* 2026-12-26: ① 단어 밑줄을 언어/작품별 테마 색(--accent) + 얇은 선(1px/1.25px)으로, 클릭 시 두꺼워지는 애니메이션 제거 ② 선택(.active)·단어장(.has-vocab) 박스 크기를 중간 크기(line-height:1.42)로 통일 ③ 스캔션 기호 분리·대비 강화 */
-.study-view .greek-word{line-height:1.42;padding:.04em .14em;border-radius:4px}
+.study-view .greek-word{line-height:1.42;padding:.03em .08em;margin-right:.28em;border-radius:4px}
+:is(#view-genesis1,.heb-view) .greek-word{margin-right:0;margin-left:.28em}
+:is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-word{margin-right:2px;padding:.02em .04em}
 .study-view .greek-word::before{background:var(--accent)!important;height:1px!important}
 .study-view .greek-word.active::before{height:1.25px!important}
 .study-view .greek-word.sj-set::before{animation:none!important}
@@ -22486,7 +22488,11 @@ html.sj-theme-fade,html.sj-theme-fade *,html.sj-theme-fade *::before,html.sj-the
 /* 스캔션 기호 가독성: 연한 회색 대신 또렷한 잉크색, 빈 동그라미도 잘 보이게 */
 .sj-scanned .sy .sm,.sj-scanned .sy .sd{color:var(--text-main)}
 .sj-scanned .sy .sm::before,.sj-scanned .sy .sd::before{font-weight:600}
-.sj-scanned .sy .sm[data-m=""]::before{color:var(--text-sub);opacity:.78;font-size:.36em}
+.study-view .sj-scanned .greek-word[data-scan-txt]:has(.sm:hover,.sd:hover,.sm:active,.sd:active)::before{opacity:0!important;transform:scaleX(0)!important}
+@media (hover:none),(pointer:coarse){.study-view .sj-scanned .greek-word[data-scan-txt]:hover::before{opacity:0!important;transform:scaleX(0)!important}}
+.sj-scanned .sy .sm[data-m=""]::before{content:"·"!important;color:var(--text-sub);opacity:.38!important;font-size:.46em!important}
+.sj-scanned .sy .sd[data-d=""]::before{opacity:0!important}
+@media (max-width:1024px){.study-view .greek-line{line-height:1.75;padding:14px 16px}}
 </style>
 <style id="sj-nav-motion-css">
 /* 2026-12-26: 화면 전환·서재 진입 애니메이션 정리 — 과한 슬라이드(64px/0.55s)와 뒤로 가기 시 자식별 시간차 꼬임 제거 */
