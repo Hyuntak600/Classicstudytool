@@ -2764,4 +2764,12 @@
 "해지할 때까지 매년 자동으로 결제돼요.":"Prélèvement automatique chaque année jusqu’à résiliation.",
 "해지할 때까지 매달 자동으로 결제돼요.":"Prélèvement automatique chaque mois jusqu’à résiliation.",
 "해지할 때까지 자동으로 갱신돼요. 구독 관리에서 언제든 해지할 수 있어요.":"Renouvellement automatique jusqu’à résiliation. Vous pouvez résilier à tout moment dans « Gérer l’abonnement ».",
-"환불은 {0}을 따라요.":"Pour les remboursements : {0}."}
+"환불은 {0}을 따라요.":"Pour les remboursements : {0}.",
+"그리스 산문 전체 사용 빈도(추정)":"Fréquence dans l’ensemble de la prose grecque (estimation)",
+"기본형":"Forme de base",
+"처음 크기":"taille d’origine",
+"저장 공간이 가득 차서 방금 변경이 저장되지 않았어요.":"Le stockage est plein : la dernière modification n’a pas été enregistrée.",
+"단어장 화면에서 백업을 내려받고, 필요 없는 메모를 정리해 주세요.":"Téléchargez une sauvegarde depuis le vocabulaire et supprimez les notes inutiles.",
+"수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요":"Impossible d’écrire vos modifications sur cet appareil (IndexedDB)",
+"잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.":"Pour ne rien perdre, téléchargez le fichier avec « Exporter ».",
+"자판":"Clavier"}
