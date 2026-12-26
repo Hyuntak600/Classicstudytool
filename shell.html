@@ -5316,9 +5316,20 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
     <details class="storage-box" id="storageBox">
       <summary>저장 공간 <span id="stSummary"></span></summary>
       <div class="storage-body">
-        <div class="st-bar"><div class="st-fill" id="stFill"></div></div>
-        <p class="st-text" id="stText"></p>
-        <ul class="st-list" id="stList"></ul>
+        <div class="st-ring-row">
+          <div class="st-ring" id="stRing" role="img" aria-label="저장 공간 사용량">
+            <svg viewBox="0 0 132 132" aria-hidden="true">
+              <circle class="st-ring-bg" cx="66" cy="66" r="52"/>
+              <circle class="st-ring-arc" id="stRingArc" cx="66" cy="66" r="52" stroke-dasharray="0 327"/>
+            </svg>
+            <div class="st-ring-c"><span id="stRingPct">0%</span><small id="stRingLbl">사용 중</small></div>
+          </div>
+          <div class="st-ring-info">
+            <div class="st-bar" hidden><div class="st-fill" id="stFill"></div></div>
+            <p class="st-text" id="stText"></p>
+            <ul class="st-list" id="stList"></ul>
+          </div>
+        </div>
         <div class="vocab-backup-row">
           <button class="vocab-backup-btn" id="stProbeBtn" type="button">정확히 재기</button>
           <button class="vocab-backup-btn" type="button" onclick="openMemoHome()">메모 모아보기</button>
@@ -10347,6 +10358,10 @@ function renderStorage() {
   const pct = Math.min(100, Math.round(u.total / limit * 100)), measured = LS_FREE_MEASURED != null;
   const set = (id, fn) => { const el = document.getElementById(id); if (el) fn(el); };
   set('stFill', el => { el.style.width = Math.max(1, pct) + '%'; el.className = 'st-fill' + (pct >= 95 ? ' bad' : pct >= 80 ? ' warn' : ''); });
+  const C = 2 * Math.PI * 52, dash = (Math.max(pct > 0 ? 2 : 0, pct) / 100) * C;
+  set('stRingArc', el => { el.setAttribute('stroke-dasharray', dash.toFixed(1) + ' ' + C.toFixed(1)); el.setAttribute('class', 'st-ring-arc' + (pct >= 95 ? ' bad' : pct >= 80 ? ' warn' : '')); });
+  set('stRingPct', el => { el.textContent = pct + '%'; });
+  set('stRing', el => { el.setAttribute('aria-label', (window.SJ_t ? window.SJ_t('저장 공간') : '저장 공간') + ' ' + pct + '%'); });
   const T = (k, ...a) => (window.SJ_t ? window.SJ_t(k) : k).replace(/\{(\d)\}/g, (_, i) => a[i]);   // 숫자·크기를 끼워 넣는 문장은 틀째 번역한다
   set('stSummary', el => { el.textContent = '— ' + T(measured ? '{0}% 사용' : '{0}% 사용 (추정)', pct); });
   set('stText', el => { el.textContent = measured ? T('{0} 사용 / 약 {1} 중 {2} 남음', fmtSize(u.total), fmtSize(limit), fmtSize(LS_FREE_MEASURED)) : T('{0} 사용 / 보통 약 5 MB까지 (정확히 재기로 확인)', fmtSize(u.total)); });
@@ -23019,45 +23034,69 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
 #view-vocab .v4-today .v4-n small{font-size:12px!important;margin-right:6px!important}
 #view-vocab .v4-today button{min-height:32px!important;padding:0 13px!important;font-size:13px!important}
 @media (max-width:560px){#view-vocab>#v3Works #vocabWorkList{grid-template-columns:1fr!important}}
-/* 단어장 화면의 백업·저장 공간은 숨기고 ⋯ 메뉴의 창으로 옮긴다 */
+/* 단어장 화면의 백업·저장 공간은 숨기고 내 계정(#view-account) 화면의 원그래프 카드로 옮긴다(2026-12-26) */
 #view-vocab>#vhMore{display:none!important}
-dialog#sjStoreDlg{padding:0;border:0;border-radius:8px;max-width:460px;width:calc(100% - 28px);overflow:hidden;background:var(--card-bg);color:var(--text-main);box-shadow:0 34px 70px -24px rgba(0,0,0,.5)}
-dialog#sjStoreDlg::backdrop{background:rgba(20,18,16,.5)}
-dialog#sjStoreDlg h2{margin:0;padding:22px 26px 18px;background:#1b1a18;color:#EDE9E2;font:500 21px var(--serif);letter-spacing:.03em}
-dialog#sjStoreDlg .sd-body{padding:16px 26px 22px;max-height:70vh;overflow:auto}
-dialog#sjStoreDlg #vhMore{display:block!important;margin:0!important;padding:0!important;border:0!important;background:none!important}
-dialog#sjStoreDlg #vhMore>summary{display:none}
-dialog#sjStoreDlg .sd-close{display:block;margin:16px 0 0 auto;padding:9px 16px;border:1px solid var(--border);border-radius:4px;background:none;color:var(--text-main);font:500 14px var(--sans);cursor:pointer}
+#sjAcctStore{margin-top:20px;padding:22px 24px;border:1px solid var(--border);border-radius:10px;background:var(--card-bg)}
+#sjAcctStore>h3{margin:0 0 14px;font:500 18px var(--serif);color:var(--text-main);letter-spacing:.02em}
+#sjAcctStore #vhMore{display:block!important;margin:0!important;padding:0!important;border:0!important;background:none!important}
+#sjAcctStore #vhMore>summary,#sjAcctStore #storageBox>summary{display:none}
+#sjAcctStore #storageBox{margin-top:16px;padding:0;border:0;background:none}
+#sjAcctStore .storage-body{padding:0}
+.st-ring-row{display:flex;align-items:center;gap:22px;margin:6px 0 16px}
+.st-ring{position:relative;flex:none;width:116px;height:116px}
+.st-ring svg{width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
+.st-ring circle{fill:none;stroke-width:10}
+.st-ring .st-ring-bg{stroke:var(--border)}
+.st-ring .st-ring-arc{stroke:var(--accent);stroke-linecap:round;transition:stroke-dasharray .7s cubic-bezier(.22,1,.36,1),stroke .3s ease}
+.st-ring .st-ring-arc.warn{stroke:#D99B38}
+.st-ring .st-ring-arc.bad{stroke:var(--bad)}
+.st-ring .st-ring-c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:500 26px/1 var(--serif);color:var(--text-main);font-variant-numeric:lining-nums tabular-nums}
+.st-ring .st-ring-c small{margin-top:4px;font:600 11px var(--sans);color:var(--text-sub)}
+.st-ring-info{flex:1;min-width:0}
+.st-ring-info .st-text{margin:0 0 8px;font-size:13px;color:var(--text-main)}
+.st-ring-info .st-list{margin:0}
+@media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px}.st-ring{margin:0 auto;width:104px;height:104px}.st-ring .st-ring-c{font-size:23px}}
 </style>
 <script id="sj-vocab10-js">
-/* ⋯ 메뉴에 '백업 · 저장 공간'을 두고, 단어장 화면에 있던 그 칸(#vhMore, 단추·기능 그대로)을 창 안으로 옮겨 보여 준다 */
+/* 백업 · 저장 공간(#vhMore)을 ⋯ 메뉴에서 빼고 내 계정 화면(#view-account) 안에 원그래프 카드로 배치한다(2026-12-26) */
 (function () {
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
-  var dlg;
-  function open() {
-    var more = document.getElementById('vhMore'); if (!more) return;
-    if (!dlg) {
-      dlg = document.createElement('dialog'); dlg.id = 'sjStoreDlg'; dlg.setAttribute('aria-labelledby', 'sjStoreH');
-      dlg.innerHTML = '<h2 id="sjStoreH"></h2><div class="sd-body"></div>';
-      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-      document.body.appendChild(dlg);
+  function mountInAccount() {
+    var acct = document.getElementById('view-account'), more = document.getElementById('vhMore');
+    if (!acct || !more) return;
+    var box = document.getElementById('sjAcctStore');
+    if (!box) {
+      box = document.createElement('section'); box.id = 'sjAcctStore';
+      box.innerHTML = '<h3></h3>';
+      acct.appendChild(box);
     }
-    dlg.querySelector('h2').textContent = T('백업 · 저장 공간');
-    var body = dlg.querySelector('.sd-body');
-    if (more.parentNode !== body) body.appendChild(more);
+    box.querySelector('h3').textContent = T('백업 · 저장 공간');
+    if (more.parentNode !== box) box.appendChild(more);
     more.open = true;
-    var c = body.querySelector('.sd-close');
-    if (!c) { c = document.createElement('button'); c.type = 'button'; c.className = 'sd-close'; c.onclick = function () { dlg.close(); }; body.appendChild(c); }
-    c.textContent = T('닫기');
-    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    var sb = document.getElementById('storageBox'); if (sb) sb.open = true;
+    var lbl = document.getElementById('stRingLbl'); if (lbl) lbl.textContent = T('사용 중');
+    if (typeof renderStorage === 'function') renderStorage();
+    if (typeof updateBackupLast === 'function') updateBackupLast();
   }
-  window.SJ_openStorage = open;
-  function addMenu() {
-    var menu = document.getElementById('navMoreMenu'); if (!menu || document.getElementById('sjStoreBtn')) return;
-    var b = document.createElement('button'); b.className = 'site-nav-link'; b.id = 'sjStoreBtn'; b.type = 'button'; b.textContent = T('백업 · 저장 공간'); b.onclick = open;
-    var row = menu.querySelector('.nav-more-row'); menu.insertBefore(b, row || null);
+  window.SJ_openStorage = function () {
+    mountInAccount();
+    if (window.SJ_openAccount) SJ_openAccount();
+    else if (typeof showView === 'function') showView('view-account');
+    setTimeout(function () {
+      var el = document.getElementById('sjAcctStore');
+      if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 120);
+  };
+  function init() {
+    mountInAccount();
+    var acct = document.getElementById('view-account');
+    if (acct && typeof MutationObserver === 'function') {
+      new MutationObserver(function () {
+        if (acct.classList.contains('active')) mountInAccount();
+      }).observe(acct, { attributes: true, attributeFilter: ['class'] });
+    }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addMenu); else addMenu();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 </script>
 <style id="sj-vocab8b-css">

@@ -2774,5 +2774,6 @@
   "수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요": "Could not write your edits to this device’s storage (IndexedDB)",
   "잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.": "To avoid losing them, download the file now with ‘Export’.",
   "자판": "Keyboard",
-  "테마 변경": "Theme"
+  "테마 변경": "Theme",
+  "사용 중": "Used"
 }

@@ -2774,5 +2774,6 @@
   "수정본을 이 기기의 저장소(IndexedDB)에 쓰지 못했어요": "Deine Änderungen konnten nicht auf diesem Gerät gespeichert werden (IndexedDB)",
   "잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.": "Lade die Datei jetzt über „Exportieren“ herunter, damit nichts verloren geht.",
   "자판": "Tastatur",
-  "테마 변경": "Design"
+  "테마 변경": "Design",
+  "사용 중": "Belegt"
 }
