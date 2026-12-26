@@ -6864,6 +6864,24 @@ function SJ_workLang(workKey) {
 function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey, book) {
   const container = document.getElementById(containerId);
   container.innerHTML = '';
+  // 전수 보정(2026-12-26): ① 번역(trans)이 하나도 없는 권은 상단 '번역' 버튼을 숨긴다 ② 동적 뷰에 lang 속성이 빠져 파싱 블록이 안 뜨는 문제 방지
+  try {
+    const view = container.closest && container.closest('.study-view');
+    if (view) {
+      const hasTrans = Array.isArray(linesArr) && linesArr.some(l => l && l.trans && String(l.trans).trim());
+      const tBtn = view.querySelector('button[id^="transToggle"]');
+      if (tBtn) tBtn.hidden = !hasTrans;
+      if (!container.getAttribute('lang')) {
+        const lg = view.classList.contains('gnt-view') || /^view-iliad|^view-odyssey/.test(view.id) ? 'grc'
+          : view.classList.contains('lat-view') || /^view-meta/.test(view.id) ? 'la'
+          : view.classList.contains('heb-view') || /^view-genesis/.test(view.id) ? 'he'
+          : view.classList.contains('han-view') || /^view-sanguo/.test(view.id) ? 'lzh'
+          : /^view-cid|^view-quijote|^view-lazarillo|^view-celestina/.test(view.id) ? 'es'
+          : /^view-lusiadas|^view-brascubas|^view-casmurro|^view-osmaias/.test(view.id) ? 'pt' : '';
+        if (lg) container.setAttribute('lang', lg);
+      }
+    }
+  } catch (e) {}
 
   // 예전에는 단어 하나를 그릴 때마다 isVocabSaved()가 localStorage의 단어장
   // 전체를 매번 다시 JSON.parse해서 뒤졌다. 챕터 단어 수 × 누적 단어장 크기만큼
