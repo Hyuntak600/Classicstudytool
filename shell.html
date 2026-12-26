@@ -22498,8 +22498,8 @@ html.sj-theme-fade,html.sj-theme-fade *,html.sj-theme-fade *::before,html.sj-the
 .memo-tools .memo-search{height:40px;box-sizing:border-box;border-radius:8px}
 /* 태블릿 한문(삼국지연의 등) 행 박스·글자 비율 보정 */
 @media (max-width:1024px){:is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-line{font-size:24px!important;line-height:1.85!important;padding:14px 16px!important}}
-/* 내 번역 라벨: 기존 박스 디자인은 그대로 두고 '내 번역' 글자의 위·아래 여백 균형만 맞춤 */
-.my-trans-box .my-trans-label{margin:5px 0 4px!important;line-height:1.3}
+/* 내 번역 칸: 기존 단일 박스 유지 + '내 번역' 글자 위·아래 여백 균형 보정 */
+.my-trans-box .mt-grow::after,.my-trans-box .mt-grow textarea{padding:5px 10px 6px}
 </style>
 <style id="sj-nav-motion-css">
 /* 2026-12-26: 화면 전환·서재 진입 애니메이션 정리 — 과한 슬라이드(64px/0.55s)와 뒤로 가기 시 자식별 시간차 꼬임 제거 */
