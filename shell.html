@@ -23085,34 +23085,63 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
 @media (max-width:560px){#view-vocab>#v3Works #vocabWorkList{grid-template-columns:1fr!important}}
 /* 단어장 화면의 백업·저장 공간은 숨기고 내 계정(#view-account) 화면의 원그래프 카드로 옮긴다(2026-12-26) */
 #view-vocab>#vhMore{display:none!important}
-#sjAcctStore{margin-top:20px;padding:22px 24px;border:1px solid var(--border);border-radius:10px;background:var(--card-bg)}
-#sjAcctStore>h3{margin:0 0 14px;font:500 18px var(--serif);color:var(--text-main);letter-spacing:.02em}
+#sjAcctStore{margin-top:20px;padding:22px 24px;border:0;border-radius:10px;background:#1b1a18;color:#EDE9E2}
+#sjAcctStore>h3{margin:0 0 16px;font:500 18px var(--serif);color:#EDE9E2;letter-spacing:.02em}
 #sjAcctStore #vhMore{display:block!important;margin:0!important;padding:0!important;border:0!important;background:none!important}
 #sjAcctStore #vhMore>summary,#sjAcctStore #storageBox>summary{display:none}
-#sjAcctStore #storageBox{margin-top:16px;padding:0;border:0;background:none}
+#sjAcctStore #storageBox{margin-top:0;padding:0;border:0;background:none}
 #sjAcctStore .storage-body{padding:0}
-.st-ring-row{display:flex;align-items:center;gap:22px;margin:6px 0 16px}
-.st-ring{position:relative;flex:none;width:116px;height:116px}
-.st-ring svg{width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
-.st-ring circle{fill:none;stroke-width:10}
-.st-ring .st-ring-bg{stroke:var(--border)}
-.st-ring .st-ring-arc{stroke:var(--accent);stroke-linecap:round;transition:stroke-dasharray .7s cubic-bezier(.22,1,.36,1),stroke .3s ease}
-.st-ring .st-ring-arc.warn{stroke:#D99B38}
-.st-ring .st-ring-arc.bad{stroke:var(--bad)}
-.st-ring .st-ring-c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:500 26px/1 var(--serif);color:var(--text-main);font-variant-numeric:lining-nums tabular-nums}
-.st-ring .st-ring-c small{margin-top:4px;font:600 11px var(--sans);color:var(--text-sub)}
+#sjAcctStore .vocab-backup-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#sjAcctStore .vocab-backup-btn{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#EDE9E2;font-size:13px;padding:7px 13px;border-radius:6px}
+#sjAcctStore .vocab-backup-btn:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff}
+#sjAcctStore .vocab-backup-hint{margin:10px 0 0;font-size:12px;color:#A8A299}
+#sjAcctStore #storageBox .vocab-backup-hint{display:none}
+.st-ring-row{display:flex;align-items:center;gap:22px;margin:2px 0 14px;padding:16px 18px;border-radius:8px;background:#252320}
+.st-ring{position:relative;flex:none;width:96px;height:96px}
+.st-ring svg{width:100%;height:100%;transform:rotate(-90deg);overflow:visible;filter:drop-shadow(0 0 6px rgba(168,213,186,.18))}
+.st-ring circle{fill:none;stroke-width:9}
+.st-ring .st-ring-bg{stroke:rgba(255,255,255,.08)}
+.st-ring .st-ring-arc{stroke:#A8D5BA;stroke-linecap:round;transition:stroke-dasharray .7s cubic-bezier(.22,1,.36,1),stroke .3s ease}
+.st-ring .st-ring-arc.warn{stroke:#E5B85A}
+.st-ring .st-ring-arc.bad{stroke:#E3938A}
+.st-ring .st-ring-c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:500 24px/1 var(--serif);color:#EDE9E2;font-variant-numeric:lining-nums tabular-nums}
+.st-ring .st-ring-c small{margin-top:3px;font:600 11px var(--sans);color:#A8D5BA}
 .st-ring-info{flex:1;min-width:0}
-.st-ring-info .st-text{margin:0 0 8px;font-size:13px;color:var(--text-main)}
-.st-ring-info .st-list{margin:0}
-@media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px}.st-ring{margin:0 auto;width:104px;height:104px}.st-ring .st-ring-c{font-size:23px}}
+.st-ring-info .st-text{margin:0 0 8px;font-size:13px;font-weight:500;color:#EDE9E2}
+.st-ring-info .st-list{margin:0;padding:0;list-style:none}
+.st-ring-info .st-list li{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:12px;color:#A8A299;border-bottom:1px solid rgba(255,255,255,.06)}
+.st-ring-info .st-list li:last-child{border-bottom:0}
+.st-ring-info .st-list li:nth-child(n+4),.st-ring-info .st-list li.st-top,.st-ring-info .st-list li.st-idb{display:none}
+/* 단어장 상단 베젤 안의 Anki 내보내기 버튼 */
+#view-vocab .sj-anki-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 34px 14px;background:#1b1a18;border-top:1px solid rgba(255,255,255,.08)}
+#view-vocab .sj-anki-bar .sj-anki{display:inline-flex;align-items:center;gap:6px;margin:0}
+#view-vocab .sj-anki-bar .vocab-backup-btn{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#EDE9E2;font-size:12px;padding:5px 11px;border-radius:5px}
+#view-vocab .sj-anki-bar .vocab-backup-btn:hover{background:rgba(255,255,255,.14);color:#fff}
+#view-vocab .sj-anki-bar .sj-st{color:#A8A299;margin:0 0 0 6px;font-size:12px}
+@media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px;padding:14px}.st-ring{margin:0 auto;width:88px;height:88px}.st-ring .st-ring-c{font-size:21px}#view-vocab .sj-anki-bar{padding:10px 18px 14px}}
 </style>
 <script id="sj-vocab10-js">
-/* 백업 · 저장 공간(#vhMore)을 ⋯ 메뉴에서 빼고 내 계정 화면(#view-account) 안에 원그래프 카드로 배치한다(2026-12-26) */
+/* 백업 · 저장 공간(#vhMore)을 내 계정 화면(#view-account) 안에 먹색 원그래프 카드로 배치하고, Anki 내보내기는 단어장 베젤로 옮긴다(2026-12-26) */
 (function () {
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  function moveAnkiToVocab() {
+    var more = document.getElementById('vhMore'), vv = document.getElementById('view-vocab');
+    if (!more || !vv) return;
+    var anki = more.querySelector('.sj-anki');
+    if (!anki) return;
+    var bar = vv.querySelector('.sj-anki-bar');
+    if (!bar) {
+      bar = document.createElement('div'); bar.className = 'sj-anki-bar';
+      var run = vv.querySelector('.v3-run');
+      if (run) run.insertAdjacentElement('afterend', bar);
+      else vv.insertBefore(bar, vv.firstChild);
+    }
+    if (anki.parentNode !== bar) bar.appendChild(anki);
+  }
   function mountInAccount() {
     var acct = document.getElementById('view-account'), more = document.getElementById('vhMore');
     if (!acct || !more) return;
+    moveAnkiToVocab();
     var box = document.getElementById('sjAcctStore');
     if (!box) {
       box = document.createElement('section'); box.id = 'sjAcctStore';
@@ -23122,7 +23151,8 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
     box.querySelector('h3').textContent = T('백업 · 저장 공간');
     if (more.parentNode !== box) box.appendChild(more);
     more.open = true;
-    var sb = document.getElementById('storageBox'); if (sb) sb.open = true;
+    var sb = document.getElementById('storageBox');
+    if (sb) { sb.open = true; if (sb.parentNode === more) more.insertBefore(sb, more.querySelector('.vocab-backup-row')); }
     var lbl = document.getElementById('stRingLbl'); if (lbl) lbl.textContent = T('사용 중');
     if (typeof renderStorage === 'function') renderStorage();
     if (typeof updateBackupLast === 'function') updateBackupLast();
@@ -23138,6 +23168,7 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
   };
   function init() {
     mountInAccount();
+    setTimeout(moveAnkiToVocab, 300);
     var acct = document.getElementById('view-account');
     if (acct && typeof MutationObserver === 'function') {
       new MutationObserver(function () {
