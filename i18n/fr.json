@@ -2775,5 +2775,17 @@
   "잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.": "Pour ne rien perdre, téléchargez le fichier avec « Exporter ».",
   "자판": "Clavier",
   "테마 변경": "Thème",
-  "사용 중": "Utilisé"
+  "사용 중": "Utilisé",
+  "학습 달력": "Calendrier d’étude",
+  "최근 12주 {0}일": "{0} j sur 12 sem.",
+  "적음": "Moins",
+  "많음": "Plus",
+  "완독 · 업적": "Accomplissements",
+  "달성": "Obtenu",
+  "첫 완독": "Premier chapitre",
+  "다독가": "5 chapitres",
+  "서재의 주인": "20 chapitres",
+  "어휘 수집가": "50 mots",
+  "꾸준한 독자": "7 jours de suite",
+  "다언어 탐험가": "2 langues"
 }

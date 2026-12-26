@@ -2775,5 +2775,17 @@
   "잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.": "Lade die Datei jetzt über „Exportieren“ herunter, damit nichts verloren geht.",
   "자판": "Tastatur",
   "테마 변경": "Design",
-  "사용 중": "Belegt"
+  "사용 중": "Belegt",
+  "학습 달력": "Lernkalender",
+  "최근 12주 {0}일": "{0} Tage in 12 Wochen",
+  "적음": "Weniger",
+  "많음": "Mehr",
+  "완독 · 업적": "Meilensteine",
+  "달성": "Erreicht",
+  "첫 완독": "Erstes Kapitel",
+  "다독가": "5 Kapitel",
+  "서재의 주인": "20 Kapitel",
+  "어휘 수집가": "50 Wörter",
+  "꾸준한 독자": "7 Tage in Folge",
+  "다언어 탐험가": "2 Sprachen"
 }

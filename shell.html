@@ -23204,31 +23204,30 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
 .st-ring-info .st-list li{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:12px;color:#A8A299;border-bottom:1px solid rgba(255,255,255,.06)}
 .st-ring-info .st-list li:last-child{border-bottom:0}
 .st-ring-info .st-list li:nth-child(n+4),.st-ring-info .st-list li.st-top,.st-ring-info .st-list li.st-idb{display:none}
-/* 단어장 상단 베젤 안의 Anki 내보내기 버튼 */
-#view-vocab .sj-anki-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 34px 14px;background:#1b1a18;border-top:1px solid rgba(255,255,255,.08)}
-#view-vocab .sj-anki-bar .sj-anki{display:inline-flex;align-items:center;gap:6px;margin:0}
-#view-vocab .sj-anki-bar .vocab-backup-btn{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#EDE9E2;font-size:12px;padding:5px 11px;border-radius:5px}
-#view-vocab .sj-anki-bar .vocab-backup-btn:hover{background:rgba(255,255,255,.14);color:#fff}
-#view-vocab .sj-anki-bar .sj-st{color:#A8A299;margin:0 0 0 6px;font-size:12px}
-@media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px;padding:14px}.st-ring{margin:0 auto;width:88px;height:88px}.st-ring .st-ring-c{font-size:21px}#view-vocab .sj-anki-bar{padding:10px 18px 14px}}
+/* 단어장(#v3Works) 원래 창 안 하단에 Anki 내보내기 버튼을 깔끔하게 통합 */
+#view-vocab .sj-anki-foot{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+#view-vocab .sj-anki-foot .sj-anki{display:inline-flex;align-items:center;gap:6px;margin:0}
+#view-vocab .sj-anki-foot .vocab-backup-btn{background:transparent;border:1px solid rgba(255,255,255,.16);color:#D5CFC4;font-size:12px;padding:5px 11px;border-radius:4px;transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+#view-vocab .sj-anki-foot .vocab-backup-btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.32);color:#fff}
+#view-vocab .sj-anki-foot .sj-st{color:#A8A299;margin:0 6px 0 0;font-size:12px}
+#view-vocab.v9-empty .sj-anki-foot{display:none}
+@media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px;padding:14px}.st-ring{margin:0 auto;width:88px;height:88px}.st-ring .st-ring-c{font-size:21px}#view-vocab .sj-anki-foot{justify-content:flex-start}}
 </style>
 <script id="sj-vocab10-js">
 /* 백업 · 저장 공간(#vhMore)을 내 계정 화면(#view-account) 안에 먹색 원그래프 카드로 배치하고, Anki 내보내기는 단어장 베젤로 옮긴다(2026-12-26) */
 (function () {
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
   function moveAnkiToVocab() {
-    var more = document.getElementById('vhMore'), vv = document.getElementById('view-vocab');
-    if (!more || !vv) return;
-    var anki = more.querySelector('.sj-anki');
+    var more = document.getElementById('vhMore'), works = document.getElementById('v3Works') || document.getElementById('view-vocab');
+    if (!more || !works) return;
+    var anki = more.querySelector('.sj-anki') || document.querySelector('#view-vocab .sj-anki');
     if (!anki) return;
-    var bar = vv.querySelector('.sj-anki-bar');
-    if (!bar) {
-      bar = document.createElement('div'); bar.className = 'sj-anki-bar';
-      var run = vv.querySelector('.v3-run');
-      if (run) run.insertAdjacentElement('afterend', bar);
-      else vv.insertBefore(bar, vv.firstChild);
+    var foot = works.querySelector('.sj-anki-foot');
+    if (!foot) {
+      foot = document.createElement('div'); foot.className = 'sj-anki-foot';
+      works.appendChild(foot);
     }
-    if (anki.parentNode !== bar) bar.appendChild(anki);
+    if (anki.parentNode !== foot) foot.appendChild(anki);
   }
   function mountInAccount() {
     var acct = document.getElementById('view-account'), more = document.getElementById('vhMore');
@@ -26890,5 +26889,138 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
 .vp-unreg-in::placeholder{opacity:.55}
 .vp-sc-un{filter:grayscale(1);opacity:.6}
 .vp-sc-un b{opacity:.8}</style>
+<style id="sj-acct-scholar-css">
+/* 2026-12-26: 내 계정(#view-account) 전용 학습 달력 & 완독 업적 배지 (내 계정 에디토리얼 카드 디자인과 통일) */
+#sjAcctScholar{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:16px}
+#sjAcctScholar .sjs-card{padding:20px 22px;border:1px solid var(--border-soft);border-radius:8px;background:var(--card-bg);color:var(--text-main)}
+#sjAcctScholar .sjs-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+#sjAcctScholar .sjs-title{margin:0;font:500 17px/1.25 var(--serif);color:var(--text-main);letter-spacing:.01em}
+#sjAcctScholar .sjs-meta{font:500 12px var(--sans);color:var(--text-sub);font-variant-numeric:tabular-nums}
+#sjAcctScholar .sjs-meta b{color:var(--text-main);font-weight:600}
+/* 학습 달력 (최근 12주) */
+#sjAcctScholar .sjc-grid{display:grid;grid-template-rows:repeat(7,12px);grid-auto-flow:column;grid-auto-columns:12px;gap:4px;overflow-x:auto;padding:2px 0 4px}
+#sjAcctScholar .sjc-cell{width:12px;height:12px;border-radius:3px;background:var(--border-soft)}
+#sjAcctScholar .sjc-cell.l1{background:color-mix(in srgb,var(--accent) 28%,var(--card-bg))}
+#sjAcctScholar .sjc-cell.l2{background:color-mix(in srgb,var(--accent) 52%,var(--card-bg))}
+#sjAcctScholar .sjc-cell.l3{background:color-mix(in srgb,var(--accent) 78%,var(--card-bg))}
+#sjAcctScholar .sjc-cell.l4{background:var(--accent)}
+#sjAcctScholar .sjc-cell.today{outline:1.5px solid var(--text-main);outline-offset:-.5px}
+#sjAcctScholar .sjc-foot{display:flex;align-items:center;justify-content:flex-end;gap:4px;margin-top:8px;font:500 11px var(--sans);color:var(--text-sub)}
+#sjAcctScholar .sjc-foot i{display:inline-block;width:10px;height:10px;border-radius:2.5px}
+/* 완독 · 업적 배지 */
+#sjAcctScholar .sjb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#sjAcctScholar .sjb-item{display:flex;align-items:center;gap:11px;padding:11px 12px;border:1px solid var(--border-soft);border-radius:8px;background:var(--bg);transition:border-color .18s ease}
+#sjAcctScholar .sjb-item.on{border-color:color-mix(in srgb,var(--accent) 55%,var(--border));background:color-mix(in srgb,var(--accent) 8%,var(--card-bg))}
+#sjAcctScholar .sjb-seal{flex:none;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);color:var(--text-faint);background:var(--card-bg)}
+#sjAcctScholar .sjb-item.on .sjb-seal{border-color:var(--accent);color:var(--accent-dark);background:color-mix(in srgb,var(--accent) 14%,var(--card-bg))}
+#sjAcctScholar .sjb-seal svg{width:17px;height:17px}
+#sjAcctScholar .sjb-txt{min-width:0;flex:1}
+#sjAcctScholar .sjb-name{display:block;font:600 13px/1.3 var(--sans);color:var(--text-sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#sjAcctScholar .sjb-item.on .sjb-name{color:var(--text-main)}
+#sjAcctScholar .sjb-sub{display:block;margin-top:2px;font:500 11.5px/1.3 var(--sans);color:var(--text-faint);font-variant-numeric:tabular-nums}
+#sjAcctScholar .sjb-item.on .sjb-sub{color:var(--accent-dark)}
+@media(max-width:700px){#sjAcctScholar .sjb-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){#sjAcctScholar .sjb-grid{grid-template-columns:1fr}#sjAcctScholar .sjs-card{padding:16px}}
+</style>
+<script id="sj-acct-scholar-js">
+(function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  var F = function (k, a) { return window.SJ_f ? SJ_f(k, a) : String(k).replace('{0}', a); };
+  var DONE_KEY = 'sjDoneChapters', RLOG_KEY = 'sjReadLog';
+  function loadJson(k) { try { var o = JSON.parse(localStorage.getItem(k) || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
+  function localDay(d) { var x = d || new Date(); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); }
+  function markReadToday() {
+    try { var log = loadJson(RLOG_KEY), k = localDay(); log[k] = (Number(log[k]) || 0) + 1; localStorage.setItem(RLOG_KEY, JSON.stringify(log)); } catch (e) {}
+  }
+  function checkChapterCompletion() {
+    var v = document.querySelector('.view.active.study-view'); if (!v) return;
+    var ch = typeof chByView === 'function' ? chByView(v.id) : null; if (!ch) return;
+    var box = document.getElementById(ch.containerId); if (!box) return;
+    if (box.querySelectorAll('.line-block').length < 3 || !box.lastElementChild) return;
+    if (box.lastElementChild.getBoundingClientRect().top <= window.innerHeight + 120) {
+      var done = loadJson(DONE_KEY);
+      if (!done[v.id]) { done[v.id] = Date.now(); try { localStorage.setItem(DONE_KEY, JSON.stringify(done)); } catch (e) {} }
+    }
+  }
+  function stats() {
+    var done = loadJson(DONE_KEY), doneIds = {};
+    Object.keys(done).forEach(function (k) { if (done[k]) doneIds[k] = true; });
+    var rp = loadJson('readPos'), langs = {};
+    Object.keys(rp).forEach(function (vid) {
+      var o = rp[vid], ch = typeof chByView === 'function' ? chByView(vid) : null;
+      if (ch && typeof SJ_workLang === 'function') { var lg = SJ_workLang(ch.workKey); if (lg) langs[lg] = true; }
+      if (o && o.max && ch) { var arr = window[ch.dataVar]; if (Array.isArray(arr) && arr.length > 2 && o.max >= arr.length - 3) doneIds[vid] = true; }
+    });
+    Object.keys(doneIds).forEach(function (vid) {
+      var ch = typeof chByView === 'function' ? chByView(vid) : null;
+      if (ch && typeof SJ_workLang === 'function') { var lg = SJ_workLang(ch.workKey); if (lg) langs[lg] = true; }
+    });
+    var memN = 0; try { if (typeof vocabOverview === 'function') memN = vocabOverview().memN || 0; } catch (e) {}
+    var streak = typeof studyStreak === 'function' ? studyStreak() : 0;
+    return { doneN: Object.keys(doneIds).length, memN: memN, streak: streak, langN: Object.keys(langs).length };
+  }
+  var ICONS = {
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+    stack: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5z"/><path d="m2 13 10 5 10-5"/><path d="m2 18 10 5 10-5"/></svg>',
+    laurel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-2.5L17 21l-1.5-7.5"/></svg>',
+    lex: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h10M4 19h14"/><circle cx="18" cy="12" r="2.5"/></svg>',
+    flame: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3.5 6 5.5 6 10a6 6 0 1 1-12 0c0-2.5 1.5-5 3-6.5.5 2 2 2.5 2.5 1.5C12.5 6 12 4.5 12 3z"/></svg>',
+    globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg>'
+  };
+  function renderAccountScholar() {
+    var acct = document.getElementById('view-account'); if (!acct) return;
+    var wrap = document.getElementById('sjAcctScholar');
+    if (!wrap) {
+      wrap = document.createElement('div'); wrap.id = 'sjAcctScholar';
+      var store = document.getElementById('sjAcctStore');
+      if (store && store.parentNode === acct) acct.insertBefore(wrap, store); else acct.appendChild(wrap);
+    }
+    var vlog = typeof loadStudyLog === 'function' ? loadStudyLog() : loadJson('vocabLog');
+    var rlog = loadJson(RLOG_KEY);
+    var today = new Date(); today.setHours(0, 0, 0, 0); var todayKey = localDay(today);
+    var cells = [], activeDays = 0;
+    for (var i = 83; i >= 0; i--) {
+      var d = new Date(today.getTime() - i * 86400000), k = localDay(d);
+      var sc = (Array.isArray(vlog[k]) ? (+vlog[k][0] || 0) : 0) + (Number(rlog[k]) || 0);
+      if (sc > 0) activeDays++;
+      var lv = sc === 0 ? '' : (sc < 5 ? 'l1' : (sc < 15 ? 'l2' : (sc < 30 ? 'l3' : 'l4')));
+      cells.push('<span class="sjc-cell' + (lv ? ' ' + lv : '') + (k === todayKey ? ' today' : '') + '" title="' + k + ' · ' + sc + '"></span>');
+    }
+    var st = stats();
+    var badges = [
+      { ic: ICONS.book, name: T('첫 완독'), cur: st.doneN, goal: 1 },
+      { ic: ICONS.stack, name: T('다독가'), cur: st.doneN, goal: 5 },
+      { ic: ICONS.laurel, name: T('서재의 주인'), cur: st.doneN, goal: 20 },
+      { ic: ICONS.lex, name: T('어휘 수집가'), cur: st.memN, goal: 50 },
+      { ic: ICONS.flame, name: T('꾸준한 독자'), cur: st.streak, goal: 7 },
+      { ic: ICONS.globe, name: T('다언어 탐험가'), cur: st.langN, goal: 2 }
+    ];
+    var earnedN = badges.filter(function (b) { return b.cur >= b.goal; }).length;
+    var calHtml = '<section class="sjs-card"><div class="sjs-head"><h3 class="sjs-title">' + T('학습 달력') + '</h3><span class="sjs-meta">' + T('연속 학습일') + ' <b>' + st.streak + '</b> · ' + F('최근 12주 {0}일', activeDays) + '</span></div>'
+      + '<div class="sjc-grid" aria-label="' + T('학습 달력') + '">' + cells.join('') + '</div>'
+      + '<div class="sjc-foot"><span>' + T('적음') + '</span><i style="background:var(--border-soft)"></i><i style="background:color-mix(in srgb,var(--accent) 28%,var(--card-bg))"></i><i style="background:color-mix(in srgb,var(--accent) 52%,var(--card-bg))"></i><i style="background:color-mix(in srgb,var(--accent) 78%,var(--card-bg))"></i><i style="background:var(--accent)"></i><span>' + T('많음') + '</span></div></section>';
+    var badgeHtml = '<section class="sjs-card"><div class="sjs-head"><h3 class="sjs-title">' + T('완독 · 업적') + '</h3><span class="sjs-meta"><b>' + earnedN + '</b> / ' + badges.length + '</span></div><div class="sjb-grid">'
+      + badges.map(function (b) {
+          var on = b.cur >= b.goal;
+          return '<div class="sjb-item' + (on ? ' on' : '') + '"><span class="sjb-seal" aria-hidden="true">' + b.ic + '</span><span class="sjb-txt"><span class="sjb-name">' + b.name + '</span><span class="sjb-sub">' + (on ? T('달성') : (Math.min(b.cur, b.goal) + ' / ' + b.goal)) + '</span></span></div>';
+        }).join('') + '</div></section>';
+    wrap.innerHTML = calHtml + badgeHtml;
+  }
+  var pinged = false;
+  function sync() {
+    var acct = document.getElementById('view-account');
+    if (acct && acct.classList.contains('active')) renderAccountScholar();
+    var sv = document.querySelector('.study-view.active');
+    if (sv && !pinged) { pinged = true; markReadToday(); }
+  }
+  function init() {
+    sync();
+    var stT = 0;
+    window.addEventListener('scroll', function () { if (stT) return; stT = setTimeout(function () { stT = 0; checkChapterCompletion(); }, 900); }, { passive: true });
+    if (typeof MutationObserver === 'function') new MutationObserver(sync).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['class'] });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
 </body>
 </html>

@@ -2775,5 +2775,17 @@
   "잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.": "To avoid losing them, download the file now with ‘Export’.",
   "자판": "Keyboard",
   "테마 변경": "Theme",
-  "사용 중": "Used"
+  "사용 중": "Used",
+  "학습 달력": "Study calendar",
+  "최근 12주 {0}일": "{0} days in 12 weeks",
+  "적음": "Less",
+  "많음": "More",
+  "완독 · 업적": "Milestones",
+  "달성": "Earned",
+  "첫 완독": "First Chapter",
+  "다독가": "Five Chapters",
+  "서재의 주인": "Twenty Chapters",
+  "어휘 수집가": "50 Words Mastered",
+  "꾸준한 독자": "7-Day Streak",
+  "다언어 탐험가": "Two Languages"
 }
