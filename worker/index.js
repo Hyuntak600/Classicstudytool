@@ -272,17 +272,21 @@ export async function pull(request, env, url) {
   }
   const since = Math.max(0, parseInt(url.searchParams.get('since') || '0', 10) || 0);
   if (since >= u.rev) return json({ rev: u.rev, mig: u.mig, items: [], next: u.rev, more: false });   // 바뀐 것 없음: users 1행만 읽고 끝
-  const res = await env.DB.prepare('SELECT k, v, rev, deleted, updated_at FROM user_kv WHERE user_id = ? AND rev > ? ORDER BY rev LIMIT ?')
-    .bind(u.id, since, PULL_LIMIT + 1).all();
-  let items = res.results || [], more = false, next = u.rev;
+  return json({ rev: u.rev, mig: u.mig, ...await changesSince(env, u.id, since, u.rev, 0) });
+}
+
+// since 뒤에 바뀐 행(skipRev 는 빼고: 방금 이 요청이 쓴 묶음). 같은 rev(한 번의 올리기)가 두 쪽으로 잘리지 않게 마지막 rev 묶음은 다음 번에 통째로 준다
+async function changesSince(env, uid, since, curRev, skipRev) {
+  const res = await env.DB.prepare('SELECT k, v, rev, deleted, updated_at FROM user_kv WHERE user_id = ? AND rev > ? AND rev <> ? ORDER BY rev LIMIT ?')
+    .bind(uid, since, skipRev, PULL_LIMIT + 1).all();
+  let items = res.results || [], more = false, next = curRev;
   if (items.length > PULL_LIMIT) {
-    // 같은 rev(한 번의 올리기)가 두 쪽으로 잘리지 않게 마지막 rev 묶음은 다음 번에 통째로 준다
     more = true;
     const lastRev = items[PULL_LIMIT].rev;
     items = items.slice(0, PULL_LIMIT).filter(r => r.rev < lastRev);
     next = lastRev - 1;
   }
-  return json({ rev: u.rev, mig: u.mig, items: items.map(r => ({ k: r.k, v: r.v, rev: r.rev, deleted: !!r.deleted, t: r.updated_at || 0 })), next, more });
+  return { items: items.map(r => ({ k: r.k, v: r.v, rev: r.rev, deleted: !!r.deleted, t: r.updated_at || 0 })), next, more };
 }
 
 // POST /api/sync  { mig:[...], items:[{k, v} | {k, deleted:true}] }  → { rev }
@@ -306,9 +310,19 @@ export async function push(request, env) {
     if (!it || !isValidRowKey(it.k)) return json({ error: 'bad-key', k: it && it.k }, 400);
     if (!it.deleted && (typeof it.v !== 'string' || it.v.length > MAX_VALUE)) return json({ error: 'bad-value', k: it.k }, 400);
   }
-  if (!items.length) return json({ rev: u.rev });
+  // since(선택, 2026-12-26 동기화 1단계): 기기가 마지막으로 받은 판 번호. 주면 올리기와 받기를 한 요청으로 한다 —
+  // 그 뒤 다른 기기가 고친 키는 쓰지 않고 held 로 돌려주고(기기가 겹칠 때 규칙으로 정한 뒤 다시 올림), 응답에 since 뒤 바뀐 행을 싣는다
+  const since = Number.isInteger(body.since) && body.since > 0 ? body.since : null;
+  if (!items.length) return json(since == null ? { rev: u.rev } : { rev: u.rev, held: [], ...await changesSince(env, u.id, since, u.rev, 0) });
   const byK = new Map(); for (const it of items) byK.set(it.k, it);   // 같은 키가 두 번 오면 뒤의 것
-  const list = [...byK.values()];
+  let list = [...byK.values()], held = [];
+  if (since != null) {
+    const old = await env.DB.prepare('SELECT k FROM user_kv WHERE user_id = ? AND rev > ? AND k IN (SELECT value FROM json_each(?))')
+      .bind(u.id, since, JSON.stringify(list.map(it => it.k))).all();
+    const hs = new Set((old.results || []).map(r => r.k));
+    if (hs.size) { held = list.filter(it => hs.has(it.k)).map(it => it.k); list = list.filter(it => !hs.has(it.k)); }
+    if (!list.length) return json({ rev: u.rev, held, ...await changesSince(env, u.id, since, u.rev, 0) });
+  }
   const now = Date.now(), today = Math.floor(now / DAY);
   // 하루 쓰기 한도: 같은 것을 넣었다 뺐다 되풀이해도 하루에 이만큼까지만 쓴다. 기기는 429 를 받으면 30초 → … → 10분 간격으로 다시 시도한다
   const usedToday = u.wrDay === today ? u.wrRows : 0;
@@ -335,7 +349,8 @@ export async function push(request, env) {
   stmts.push(env.DB.prepare('SELECT rev FROM users WHERE id = ?').bind(u.id));
   const out = await env.DB.batch(stmts);   // 한 번의 batch = 한 트랜잭션 = 쿼리 1회로 셈
   const last = out[out.length - 1], rev = last && last.results && last.results[0] ? last.results[0].rev : u.rev + 1;
-  return json({ rev });
+  if (since == null) return json({ rev });
+  return json({ rev, held, ...await changesSince(env, u.id, since, rev, rev) });
 }
 
 // 이번 올리기로 늘어나는 행 수·바이트(UTF-8). 이미 있는 키는 크기 차이만, 새 키(삭제 표시 포함)는 한 행

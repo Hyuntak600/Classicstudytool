@@ -20872,13 +20872,19 @@ function merged(localV, serverV, v) {
   function saveShadow() { return idbPut('shadow', shadow).catch(function () {}); }
 
   // 바뀐 저장 키 표시: localStorage 쓰기를 감싼다(동기화 대상 키만, 원래 동작은 그대로)
-  function mark(key) { if (!on() || !isSyncedStorageKey(key)) return; dirty[key] = 1; dirtyAt[key] = Date.now(); saveDirty(); saveAt(); schedule(); }
+  // 자료 등급(2026-12-26, docs/sync-rules.md 6장 1단계): 사람이 쓴 자료(메모·번역·단어장·책갈피)는 8초 모아 올리고,
+  // 쌓이는 자료(암기 점수·복습 칸·외움·공부 기록·시험 기록·읽던 위치)는 3분 모아 올린다. 떠날 때는 둘 다 바로 올린다
+  var LAZY_HEADS = ['vocabScore', 'vocabSrs', 'vocabMemorized', 'vocabLog', 'vocabQuizSessions', 'readPos'];
+  function lazyKey(k) { var h = String(k).split(SEP)[0]; return LAZY_HEADS.indexOf(h) >= 0; }
+  function mark(key) { if (!on() || !isSyncedStorageKey(key)) return; dirty[key] = 1; dirtyAt[key] = Date.now(); saveDirty(); saveAt(); schedule(lazyKey(key)); }
   Storage.prototype.setItem = function (k, v) { var r = rawSet.call(this, k, v); if (this === LS) { try { mark(String(k)); } catch (e) {} } return r; };
   Storage.prototype.removeItem = function (k) { var r = rawRemove.call(this, k); if (this === LS) { try { mark(String(k)); } catch (e) {} } return r; };
   // 자동 동기화 규칙(docs/sync-rules.md): 바뀐 뒤 8초 모아 올림. 계속 바뀌어도 첫 변경에서 60초 안에는 한 번. 화면이 한가할 때 시작(입력 중 끊김 없게)
   var MAX_WAIT = 60000, firstAt = 0, retryT = 0, retryN = 0, lastRun = 0;
   function idle(f) { if (typeof requestIdleCallback === 'function') requestIdleCallback(f, { timeout: 3000 }); else f(); }
-  function schedule() {
+  var LAZY_DELAY = 180000, lazyT = 0;
+  function schedule(lazy) {
+    if (lazy) { if (!timer && !lazyT) lazyT = setTimeout(function () { lazyT = 0; idle(function () { sync(); }); }, LAZY_DELAY); return; }   // 3분 뒤 한 번(더 바뀌어도 미루지 않음). 빠른 예약이 있으면 거기에 같이 간다
     var now = Date.now(); if (!firstAt) firstAt = now;
     clearTimeout(timer); timer = setTimeout(function () { timer = 0; idle(function () { sync(); }); }, Math.max(0, Math.min(PUSH_DELAY, firstAt + MAX_WAIT - now)));
   }
@@ -20915,8 +20921,16 @@ function merged(localV, serverV, v) {
     return api('GET', '/api/sync?since=' + since).then(function (j) {
       if (j.__status !== 200) return j;
       return loadShadow().then(function () {
+        absorb(j.items || []);
+        st.cursor = j.more ? j.next : j.rev; saveState(st);
+        return j.more ? pull() : j;
+      });
+    });
+  }
+  // 받은 행을 로컬에 넣는다(받기·합친 올리기 응답이 같이 씀). 이 기기에서도 고친 행은 겹칠 때 규칙(resolveRow)으로 정한다. 넣은 행 수를 돌려준다
+  function absorb(list) {
         var groups = {}, applied = 0, mergedBack = {}; rowCache = {};
-        (j.items || []).forEach(function (it) {
+        list.forEach(function (it) {
           var head = it.k.indexOf(SEP) < 0 ? it.k : it.k.split(SEP)[0];
           if (head !== SCORE_KEY && dirty[head]) {
             var lh = localRowHash(head, it.k);
@@ -20936,11 +20950,8 @@ function merged(localV, serverV, v) {
         Object.keys(mergedBack).forEach(function (k) { if (mergedBack[k] === undefined) delete shadow[k]; else shadow[k] = mergedBack[k]; });
         gotN += applied;
         if (shadow) saveShadow();
-        st.cursor = j.more ? j.next : j.rev; saveState(st);
         if (applied) console.info('[sync] 서버에서 ' + applied + '행을 받았어요. 화면에 바로 안 보이면 새로 고침하세요.');
-        return j.more ? pull() : j;
-      });
-    });
+        return applied;
   }
   // 한 번 받는 동안 키마다 한 번만 나눈다(단어 하나씩 행이 되면서, 행마다 단어장 전체를 다시 나누면 수천 행에서 몇 초씩 멈췄다. 2026-12-22)
   var rowCache = null;
@@ -21019,16 +21030,22 @@ function merged(localV, serverV, v) {
     });
     return { keys: keys, rows: out };
   }
-  function push() {
+  // withPull(2026-12-26): 받기를 따로 하지 않고 올리기 응답으로 받는다(요청 하나). 서버는 그사이 다른 기기가 고친 키를 쓰지 않고 held 로 돌려준다.
+  // held 키와, 응답으로 받은 키가 아직 안 보낸 묶음에 있으면 그 키는 빼고 dirty 로 남긴다 → 겹칠 때 규칙으로 정한 뒤 한 번 더 올린다(retry)
+  function push(withPull) {
     if (stopped) return Promise.resolve({ stopped: stopped });
     return loadShadow().then(function () {
-      var c = changedRows(), mig = migFlags(), i = 0, tooBig = 0;
+      var c = changedRows(), mig = migFlags(), i = 0, tooBig = 0, again = {}, needPull = false;
       var rows = c.rows.filter(function (r) { if (!r.deleted && r.v && r.v.length > MAX_VALUE) { tooBig++; console.warn('[sync] 너무 커서 건너뜀', r.k); return false; } return true; });
+      function headOf(k) { return k.indexOf(SEP) < 0 ? k : k.split(SEP)[0]; }
+      if (withPull && !rows.length) return pull().then(function (j) { if (j && j.__status && j.__status !== 200) return { error: j.__status }; return next(); });
       function next() {
         if (i >= rows.length) {
-          c.keys.forEach(function (k) { delete dirty[k]; }); saveDirty(); lastUlVer = ulVer(); lastScVer = scVer(); saveShadow();
+          if (needPull) { needPull = false; return pull().then(function (j) { if (j && j.__status && j.__status !== 200) return { error: j.__status }; return next(); }); }
+          var retryN2 = Object.keys(again).length;
+          c.keys.forEach(function (k) { if (!again[k]) delete dirty[k]; }); saveDirty(); if (!again[SCORE_KEY]) { lastUlVer = ulVer(); lastScVer = scVer(); } saveShadow();
           if (!tooBig) { [USER_LINES_KEY, SCORE_KEY].forEach(function (k) { if (c.keys.indexOf(k) >= 0) { var v = currentValue(k); if (v != null) whole[k] = hash(v); } }); try { rawSet.call(LS, WHOLE_KEY, JSON.stringify(whole)); } catch (e) {} }
-          full = false; capped = false; limitB = CHUNK_BYTES; return { pushed: rows.length, skipped: tooBig };
+          full = false; capped = false; limitB = CHUNK_BYTES; return { pushed: rows.length, skipped: tooBig, retry: retryN2 };
         }
         var start = i, chunk = [], bytes = 0;
         while (i < rows.length && chunk.length < CHUNK_ITEMS) {
@@ -21036,10 +21053,24 @@ function merged(localV, serverV, v) {
           if (chunk.length && bytes + n > limitB) break;
           chunk.push(rows[i]); bytes += n; i++;
         }
-        return pace().then(function () { return api('POST', '/api/sync', { mig: mig, items: chunk }); }).then(function (j) {
+        var since0 = withPull ? (state().cursor || 0) : 0, body = { mig: mig, items: chunk };
+        if (since0 > 0) body.since = since0;
+        return pace().then(function () { return api('POST', '/api/sync', body); }).then(function (j) {
           if (j.__status === 200) {
-            chunk.forEach(function (r) { if (r.deleted) delete shadow[r.k]; else shadow[r.k] = hash(r.v); });
-            var st = state(); if (st.cursor === j.rev - 1) { st.cursor = j.rev; saveState(st); }   // 내가 올린 것을 다시 받지 않게
+            var held = {}; (j.held || []).forEach(function (k) { held[k] = 1; });
+            chunk.forEach(function (r) { if (held[r.k]) { again[headOf(r.k)] = 1; return; } if (r.deleted) delete shadow[r.k]; else shadow[r.k] = hash(r.v); });
+            var st = state();
+            if (since0 > 0 && Array.isArray(j.items)) {
+              var got = {}; j.items.forEach(function (it) { got[it.k] = 1; });
+              if (j.items.length) absorb(j.items);
+              st = state(); st.cursor = j.more ? j.next : j.rev; saveState(st);
+              if (j.more) needPull = true;
+              // 받은 키가 아직 안 보낸 묶음에 있으면 빼 둔다(겹칠 때 규칙으로 정한 값으로 다음에 다시 계산)
+              if (j.items.length) rows = rows.slice(0, i).concat(rows.slice(i).filter(function (r) { if (got[r.k]) { again[headOf(r.k)] = 1; return false; } return true; }));
+            } else {
+              if (since0 > 0) needPull = true;   // 옛 서버(since 를 모름): 올린 뒤 따로 받는다
+              if (st.cursor === j.rev - 1) { st.cursor = j.rev; saveState(st); }   // 내가 올린 것을 다시 받지 않게
+            }
             return next();
           }
           saveShadow();
@@ -21072,9 +21103,15 @@ function merged(localV, serverV, v) {
     // 암기 점수가 생긴 뒤 처음 한 번: 처음부터 다시 받는다(옛 버전 앱이 점수 행을 받기만 하고 버렸을 수 있어서). 받은 행은 합치므로 여러 번 받아도 같다
     if (LS.getItem('sjScoreResync') !== '1') { var st0 = state(); if (st0.cursor) { st0.cursor = 0; saveState(st0); } rawSet.call(LS, 'sjScoreResync', '1'); }
     gotN = 0; firstAt = 0; lastRun = Date.now();
-    busy = pull().then(function (j) { if (j && j.__status && j.__status !== 200) return { error: j.__status }; return push(); }).catch(function (e) { console.warn('[sync] 실패(다음에 다시 시도)', e); return { error: String(e) }; })
+    clearTimeout(lazyT); lazyT = 0;   // 이번에 쌓인 자료도 같이 올라간다
+    // 받은 적이 있으면(cursor>0) 올리기 한 번에 받기까지. 처음·다시 받기(cursor 0)는 예전처럼 받은 뒤 올린다
+    var withPull = (state().cursor || 0) > 0;
+    busy = (withPull ? push(true) : pull().then(function (j) { if (j && j.__status && j.__status !== 200) return { error: j.__status }; return push(false); }))
+      .then(function (r) { return r && r.retry && !r.error && !r.stopped ? push(true).then(function (r2) { r2 = r2 || {}; r2.pushed = (r2.pushed || 0) + (r.pushed || 0); return r2; }) : r; })
+      .catch(function (e) { console.warn('[sync] 실패(다음에 다시 시도)', e); return { error: String(e) }; })
       .then(function (r) {
         busy = null; r = r || {}; r.got = gotN; retry(r);
+        if (r.got > 0) pullStep = 0; else if (!r.error && !r.offline) pullStep++;
         if (!r.error && !r.stopped) setTimeout(maybeAskUpload, 400);
         if (!r.error && !r.stopped) { try { rawSet.call(LS, 'sjLastSync', String(Date.now())); } catch (e) {} }   // 동기화 대상 키가 아니라 서버로 가지 않음
         if (keptN) { r.kept = keptN; if (window.SJ_notify) SJ_notify(SJ_f('두 기기에서 고친 메모·번역 {0}개가 있어서, 덮인 쪽을 남겨 뒀어요. 내 계정에서 볼 수 있어요.', keptN)); keptN = 0; }
@@ -21710,19 +21747,20 @@ function merged(localV, serverV, v) {
   window.SJ_openAccount = open;
 
   // 자동 동기화: Pro·체험 사용자는 누를 것이 없다(docs/sync-rules.md). 켜져 있을 때만 돈다 — 무료·로그인 안 한 사람은 요청 0
-  var PULL_GAP = 60000, PULL_EVERY = 300000;
+  var PULL_GAP = 60000, PULL_STEPS = [300000, 600000, 1800000], pullStep = 0;   // 보는 동안 받기: 빈 응답이 이어지면 5 → 10 → 30분, 받은 게 있거나 화면으로 돌아오면 5분(2026-12-26)
+  function pullEvery() { return PULL_STEPS[Math.min(pullStep, PULL_STEPS.length - 1)]; }
   function changedIdb() { return (ulVer() !== lastUlVer && ulString() != null) || (scVer() !== lastScVer && scString() != null); }   // 같은 글이면 changedRows 가 번호만 맞춘다
   setTimeout(function () { if (on()) idle(function () { sync(); }); }, 4500);   // 서재가 펼쳐지는 동안(약 4초)은 비켜 두고, 화면이 한가할 때 시작(2026-12-22)
   document.addEventListener('visibilitychange', function () {
     if (!on()) return;
     if (document.hidden) { if (Object.keys(dirty).length || changedIdb()) sync(); }   // 떠날 때 남은 것을 올림
-    else if (Date.now() - lastRun > PULL_GAP) sync();   // 돌아오면 다른 기기 것을 받음(1분에 한 번까지)
+    else { pullStep = 0; if (Date.now() - lastRun > PULL_GAP) sync(); }   // 돌아오면 다른 기기 것을 받음(1분에 한 번까지)
   });
   if (typeof addEventListener === 'function') addEventListener('online', function () { if (on()) { retryN = 0; sync(); } });   // 인터넷이 돌아오면 바로
   if (typeof setInterval === 'function') setInterval(function () {
     if (!on() || document.hidden || busy || offline()) return;
-    if (changedIdb()) { if (!timer) schedule(); }   // 수정 행·암기 점수는 저장 감싸기가 없어 판 번호로 본다
-    else if (Date.now() - lastRun > PULL_EVERY) sync();   // 보고 있는 동안 5분마다 받기(바뀐 것이 없으면 빈 응답)
+    if (changedIdb()) { if (!timer && !lazyT) schedule(true); }   // 암기 점수는 저장 감싸기가 없어 판 번호로 본다(쌓이는 자료라 3분)
+    if (!timer && Date.now() - lastRun > pullEvery()) sync();   // 보고 있는 동안 받기(바뀐 것이 없으면 빈 응답)
   }, 15000);
 })();
 </script>
