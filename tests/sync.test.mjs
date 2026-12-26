@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { splitStorage, joinStorage, isValidRowKey, isSyncedStorageKey, SEP } from '../worker/sync-keys.js';
+import { splitStorage, joinStorage, isValidRowKey, isSyncedStorageKey, packMemoRows, resolveRow, MAX_VALUE, SEP } from '../worker/sync-keys.js';
 import worker from '../worker/index.js';
 import { makeD1 } from './d1-shim.mjs';
 
@@ -265,4 +265,51 @@ test('올리기에 since 를 주면: 다른 기기가 고친 키는 held 로 돌
   // 빈 올리기 + since = 받기
   const r6 = await post({ since: 3, items: [] });
   assert.deepEqual(r6.items.map(i => i.k), ['memo::Iliad 1.4::0']);
+});
+
+test('2단계 메모 묶기: 같은 권 메모를 1행으로 묶고 joinStorage 로 원상 복구하며, 50KB 초과 시 자동 청크 분할', () => {
+  const rows = packMemoRows({
+    'memoc::linesIliad::Iliad 1.1::0': { v: '분노', t: 100 },
+    'memoc::linesIliad::Iliad 1.2::3': { v: '노래하라', t: 200 },
+    'memoc::linesIliad::Iliad 1.3::1': { v: null, t: 300 },
+    'memoc::linesIliad6::Iliad 6.1::0': { v: '6권 메모', t: 150 },
+  });
+  assert.equal(rows.length, 2, '두 권 → 2행');
+  assert.ok(rows.every(r => isValidRowKey(r.k)));
+  const joined = joinStorage(rows);
+  assert.equal(joined['memoc::linesIliad::Iliad 1.1::0'], '분노');
+  assert.equal(joined['memoc::linesIliad::Iliad 1.2::3'], '노래하라');
+  assert.equal(joined['memoc::linesIliad::Iliad 1.3::1'], undefined, '삭제 표시(v:null)는 복원에서 제외');
+  assert.equal(joined['memoc::linesIliad6::Iliad 6.1::0'], '6권 메모');
+
+  // 50KB 초과 시 자동 청크 분할
+  const big = {};
+  for (let i = 0; i < 120; i++) big['memoc::linesIliad::Iliad 1.' + i + '::0'] = { v: '가'.repeat(500), t: i };
+  const chunked = packMemoRows(big);
+  assert.ok(chunked.length >= 2, '50KB 초과 시 2개 이상 청크로 분할');
+  assert.ok(chunked.every(r => isValidRowKey(r.k) && r.v.length <= MAX_VALUE));
+  assert.equal(Object.keys(joinStorage(chunked)).length, 120);
+});
+
+test('2단계 메모 묶기: resolveRow 가 메모별 타임스탬프(t) 기준으로 병합하고 덮인 메모는 keepMap 에 남긴다', () => {
+  const k = ['memoPack', 'linesIliad', '0'].join(SEP);
+  const localV = JSON.stringify({
+    'memoc::linesIliad::Iliad 1.1::0': { v: '로컬 새 메모', t: 300 },
+    'memoc::linesIliad::Iliad 1.2::0': { v: '로컬 옛 메모', t: 100 },
+    'memoc::linesIliad::Iliad 1.3::0': { v: '로컬 전용', t: 150 },
+  });
+  const serverV = JSON.stringify({
+    'memoc::linesIliad::Iliad 1.1::0': { v: '서버 옛 메모', t: 200 },
+    'memoc::linesIliad::Iliad 1.2::0': { v: '서버 새 메모', t: 250 },
+    'memoc::linesIliad::Iliad 1.4::0': { v: '서버 전용', t: 180 },
+  });
+  const res = resolveRow(k, localV, serverV, 300, 250);
+  assert.equal(res.use, 'merged');
+  const m = JSON.parse(res.v);
+  assert.equal(m['memoc::linesIliad::Iliad 1.1::0'].v, '로컬 새 메모');
+  assert.equal(m['memoc::linesIliad::Iliad 1.2::0'].v, '서버 새 메모');
+  assert.equal(m['memoc::linesIliad::Iliad 1.3::0'].v, '로컬 전용');
+  assert.equal(m['memoc::linesIliad::Iliad 1.4::0'].v, '서버 전용');
+  assert.equal(res.keepMap['memoc::linesIliad::Iliad 1.1::0'], '서버 옛 메모');
+  assert.equal(res.keepMap['memoc::linesIliad::Iliad 1.2::0'], '로컬 옛 메모');
 });

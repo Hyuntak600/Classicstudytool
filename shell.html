@@ -20725,6 +20725,8 @@ const BOOK_ARRAY_KEYS = ['vocabData', 'vocabQuizSessions'];
 const BOOK_MAP_KEYS = ['vocabMemorized', 'vocabSrs', 'vocabScore'];
 const FLAT_MAP_KEYS = ['vocabLog', 'bookmarks', 'readPos'];
 const USER_LINES_KEY = 'userLines';
+const MEMO_PACK_HEAD = 'memoPack';
+const MEMO_CHUNK_LIMIT = 50 * 1024;
 const MAX_KEY = 512;
 const MAX_VALUE = 64 * 1024;
 
@@ -20735,11 +20737,57 @@ function isSyncedStorageKey(key) {
   return typeof key === 'string' && (PREFIX_KEYS.some(p => key.startsWith(p)) || STRUCT.has(key));
 }
 
+// 메모·내 번역·스캔션 키에서 권 단위 묶음 이름 추출 (2단계: 권 단위 묶기)
+function memoGroupOf(key) {
+  if (typeof key !== 'string') return 'misc';
+  let rest = key;
+  if (rest.startsWith('memof::')) rest = rest.slice(7);
+  if (rest.startsWith('memoc::') || rest.startsWith('mytrans::') || rest.startsWith('scan::')) {
+    const p = rest.split('::')[1];
+    return p && !p.includes(SEP) ? p : 'misc';
+  }
+  if (rest.startsWith('memo::')) {
+    const ref = rest.split('::')[1] || '';
+    const m = ref.match(/^(.+?\s+\d+)/);
+    const g = (m ? m[1] : ref || 'misc').replace(/[\u0000-\u001f]/g, '');
+    return g || 'misc';
+  }
+  return 'misc';
+}
+
+// { [localStorageKey]: { v: string|null, t: number } } → 50KB 초과 시 자동 청크 분할된 memoPack 행 배열
+function packMemoRows(entries, chunkLimit = MEMO_CHUNK_LIMIT) {
+  const groups = {};
+  for (const key of Object.keys(entries || {}).sort()) {
+    if (!PREFIX_KEYS.some(p => key.startsWith(p)) || key.includes(SEP)) continue;
+    const item = entries[key];
+    if (!item || typeof item !== 'object') continue;
+    const g = memoGroupOf(key);
+    (groups[g] || (groups[g] = [])).push([key, { v: item.v == null ? null : String(item.v), t: +item.t || 0 }]);
+  }
+  const rows = [];
+  for (const g of Object.keys(groups).sort()) {
+    let chunk = {}, idx = 0;
+    for (const [k, val] of groups[g]) {
+      const next = Object.assign({}, chunk, { [k]: val });
+      if (Object.keys(chunk).length > 0 && JSON.stringify(next).length > chunkLimit) {
+        rows.push({ k: [MEMO_PACK_HEAD, g, String(idx++)].join(SEP), v: JSON.stringify(chunk) });
+        chunk = { [k]: val };
+      } else {
+        chunk = next;
+      }
+    }
+    if (Object.keys(chunk).length > 0) rows.push({ k: [MEMO_PACK_HEAD, g, String(idx)].join(SEP), v: JSON.stringify(chunk) });
+  }
+  return rows;
+}
+
 // 서버가 받을 수 있는 행 키인가
 function isValidRowKey(k) {
   if (typeof k !== 'string' || !k || k.length > MAX_KEY) return false;
   if (PREFIX_KEYS.some(p => k.startsWith(p))) return !k.includes(SEP);
   const parts = k.split(SEP), head = parts[0];
+  if (head === MEMO_PACK_HEAD) return parts.length === 3 && !!parts[1] && /^\d+$/.test(parts[2]);
   if (BOOK_ARRAY_KEYS.includes(head)) return (parts.length === 3 || parts.length === 4) && parts.every(Boolean);
   if (BOOK_MAP_KEYS.includes(head) || head === USER_LINES_KEY) return parts.length === (head === USER_LINES_KEY ? 3 : 4) && parts.every(Boolean);
   if (FLAT_MAP_KEYS.includes(head)) return parts.length === 2 && parts.every(Boolean);
@@ -20837,6 +20885,15 @@ function joinStorage(rows) {
     if (!r.k.includes(SEP)) { out[r.k] = r.v; continue; }
     const [head, ...path] = r.k.split(SEP);
     let val; try { val = JSON.parse(r.v); } catch (e) { continue; }
+    if (head === MEMO_PACK_HEAD) {
+      if (val && typeof val === 'object' && !Array.isArray(val)) {
+        for (const mk of Object.keys(val)) {
+          const item = val[mk];
+          if (item && typeof item === 'object' && typeof item.v === 'string') out[mk] = item.v;
+        }
+      }
+      continue;
+    }
     if (BOOK_ARRAY_KEYS.includes(head)) {
       const g = arr[[head, path[0], path[1]].join(SEP)] || (arr[[head, path[0], path[1]].join(SEP)] = { head, work: path[0], book: path[1], items: [], old: [] });
       if (path.length === 3) { if (val && typeof val === 'object' && 'd' in val) g.items.push({ i: +val.i || 0, d: val.d, k: path[2] }); }
@@ -20896,6 +20953,24 @@ function resolveRow(k, localV, serverV, localT, serverT) {
     const a = parse(localV), b = parse(serverV);
     if (!Array.isArray(a) || !Array.isArray(b)) return { use: later };
     return merged(localV, serverV, JSON.stringify([Math.max(+a[0] || 0, +b[0] || 0), Math.max(+a[1] || 0, +b[1] || 0)]));
+  }
+  if (head === MEMO_PACK_HEAD) {
+    const a = parse(localV), b = parse(serverV);
+    if (!a || !b || typeof a !== 'object' || typeof b !== 'object' || Array.isArray(a) || Array.isArray(b)) return { use: later };
+    const out = {}, keepMap = {};
+    for (const mk of new Set([...Object.keys(a), ...Object.keys(b)])) {
+      const x = a[mk], y = b[mk];
+      if (!x) { out[mk] = y; continue; }
+      if (!y) { out[mk] = x; continue; }
+      const pickServer = (+y.t || 0) > (+x.t || 0);
+      out[mk] = pickServer ? y : x;
+      if (x.v !== y.v && typeof x.v === 'string' && typeof y.v === 'string' && KEEP_PREFIXES.some(p => mk.startsWith(p))) {
+        keepMap[mk] = pickServer ? x.v : y.v;
+      }
+    }
+    const res = merged(localV, serverV, JSON.stringify(out));
+    if (Object.keys(keepMap).length) res.keepMap = keepMap;
+    return res;
   }
   if (!head && KEEP_PREFIXES.some(p => k.startsWith(p))) return later === 'server' ? { use: 'server', keep: localV } : { use: 'local', keep: serverV };
   return { use: later };
