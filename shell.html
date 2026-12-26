@@ -16908,12 +16908,14 @@ function fixPP(panel, w) {
   });
 }
 window.SJ_decoratePanel = function (panel, w, memoKey, el) {
-  try {   // 패널 안 어느 칸이든(내 메모·직접 채운 칸) 글이 있으면 단어 위 점을 켜고, 모두 비면 끈다
+  try {   // 패널 안 어느 칸이든(내 메모·직접 채운 칸) 글이 있으면 현재 열린 단어 위 점을 켜고, 모두 비면 끈다
+    panel.__sjDotEl = el || null;
     if (el && !panel.__sjDot) {
       panel.__sjDot = 1;
       var upd = function () {
+        var cur = panel.__sjDotEl; if (!cur) return;
         var any = [].some.call(panel.querySelectorAll('textarea.memo-box, textarea[data-k], .sj-pp-i'), function (t) { return t.value && t.value.trim(); });
-        el.classList.toggle('has-memo', any);
+        cur.classList.toggle('has-memo', any);
       };
       panel.addEventListener('input', upd, true); panel.addEventListener('change', upd, true);
     }
