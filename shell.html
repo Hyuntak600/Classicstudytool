@@ -6838,7 +6838,8 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
   if (vocabCtx) {
     const saveBtn = panel.querySelector('.vocab-save-btn');
     const setBtnState = (saved) => {
-      saveBtn.textContent = saved ? '단어장에 저장됨' : '단어장에 저장하기';
+      const txt = saved ? '단어장에 저장됨' : '단어장에 저장하기';
+      saveBtn.textContent = window.SJ_t ? SJ_t(txt) : txt;
       saveBtn.classList.toggle('saved', saved);
     };
     setBtnState(isVocabSaved(vocabCtx.workKey, vocabCtx.book, vocabCtx.ref, vocabCtx.wIdx));
@@ -6874,11 +6875,11 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
       if (!container.getAttribute('lang')) {
         const lg = view.classList.contains('gnt-view') || /^view-iliad|^view-odyssey/.test(view.id) ? 'grc'
           : view.classList.contains('lat-view') || /^view-meta/.test(view.id) ? 'la'
-          : view.classList.contains('heb-view') || /^view-genesis/.test(view.id) ? 'he'
+          : view.classList.contains('heb-view') || /^view-genesis/.test(view.id) ? 'hbo'
           : view.classList.contains('han-view') || /^view-sanguo/.test(view.id) ? 'lzh'
           : /^view-cid|^view-quijote|^view-lazarillo|^view-celestina/.test(view.id) ? 'es'
           : /^view-lusiadas|^view-brascubas|^view-casmurro|^view-osmaias/.test(view.id) ? 'pt' : '';
-        if (lg) container.setAttribute('lang', lg);
+        if (lg) container.dataset.fallbackLang = lg;
       }
     }
   } catch (e) {}
@@ -6931,7 +6932,7 @@ function buildLines(linesArr, containerId, showTransRef, showMyTransRef, workKey
 
     const greekLine = document.createElement('div');
     greekLine.className = 'greek-line';
-    { const lg = SJ_workLang(workKey); if (lg) greekLine.lang = lg; }   // 화면낭독기가 원문을 원문 언어 규칙으로 읽게
+    { const lg = SJ_workLang(workKey) || container.dataset.fallbackLang; if (lg) greekLine.lang = lg; }   // 화면낭독기가 원문을 원문 언어 규칙으로 읽게
     // 산문의 아주 긴 문단: 원문 칸만 높이를 줄이고 안에서 스크롤 → 번역·내 번역·단어 정보가 바로 밑에 보이게
     if (Array.isArray(line.words) && line.words.reduce((n, w) => n + String(w && w.g || '').length + 1, 0) > 400) block.classList.add('sj-long');
 
@@ -22501,12 +22502,8 @@ html.sj-theme-fade,html.sj-theme-fade *,html.sj-theme-fade *::before,html.sj-the
 .memo-tools .memo-search{height:40px;box-sizing:border-box;border-radius:8px}
 /* 태블릿 한문(삼국지연의 등) 행 박스·글자 비율 보정 */
 @media (max-width:1024px){:is(#view-sanguo1,[id^="view-sanguozhi"],.han-view) .greek-line{font-size:24px!important;line-height:1.85!important;padding:14px 16px!important}}
-/* 내 번역 창(.my-trans-box): 라벨과 텍스트 박스 비율을 원문 카드와 통일 */
-.my-trans-box .my-trans-inner{background:var(--card-bg)!important;border:1px solid var(--border)!important;border-radius:8px}
-.my-trans-box .my-trans-inner .pad{padding:10px 14px!important}
-.my-trans-box .my-trans-label{display:block;font-size:12px!important;font-weight:600;color:var(--text-sub);margin:0 0 6px!important;line-height:1.3}
-.my-trans-box .mt-grow::after,.my-trans-box .mt-grow textarea{width:100%;padding:8px 11px!important;font-size:15px!important;line-height:1.55!important;border-radius:6px;background:var(--bg)!important}
-@media (pointer:coarse){.my-trans-box .mt-grow::after,.my-trans-box .mt-grow textarea{font-size:16px!important}}
+/* 내 번역 라벨: 기존 박스 디자인은 그대로 두고 '내 번역' 글자의 위·아래 여백 균형만 맞춤 */
+.my-trans-box .my-trans-label{margin:5px 0 4px!important;line-height:1.3}
 </style>
 <style id="sj-nav-motion-css">
 /* 2026-12-26: 화면 전환·서재 진입 애니메이션 정리 — 과한 슬라이드(64px/0.55s)와 뒤로 가기 시 자식별 시간차 꼬임 제거 */
