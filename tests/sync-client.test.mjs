@@ -34,7 +34,7 @@ async function signIn(A) {
 
 test('shell.html 의 키 규칙 복사본이 worker/sync-keys.js 와 같다', () => {
   const s = scriptById('sj-sync-js');
-  const inner = s.slice(s.indexOf(START) + START.length, s.indexOf(END)).trim();
+  const inner = s.slice(s.indexOf(START) + START.length, s.indexOf(END)).replace(/\r/g, '').trim();   // shell.html 줄 끝이 CRLF 여도 같은 규칙
   assert.equal(inner, inlineKeysCode(), 'node scripts/sync_inline.mjs 를 돌리세요');
 });
 
