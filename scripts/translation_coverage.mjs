@@ -45,15 +45,32 @@ function chapterRows(chapter) {
   return Array.isArray(rows) ? rows.filter(row => row && typeof row.ref === 'string') : [];
 }
 
+const transIndex = new Map();
+function ensureTransIndex(language) {
+  if (transIndex.has(language)) return transIndex.get(language);
+  const byChapter = new Map();
+  const dir = path.join(DATA, 'trans', language);
+  if (fs.existsSync(dir)) {
+    for (const name of fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort()) {
+      const obj = loadFile(path.join(dir, name), '__SJ_TR');
+      for (const [k, v] of Object.entries(obj)) {
+        if (k.startsWith(language + ':') && v && typeof v === 'object') {
+          byChapter.set(k.slice(language.length + 1), v);
+        }
+      }
+    }
+  }
+  transIndex.set(language, byChapter);
+  return byChapter;
+}
+
 function translationMap(language, chapter) {
   if (language === 'ko') return null;
-  const file = path.join(DATA, 'trans', language, path.basename(chapter.file || ''));
-  if (!chapter.file || !fs.existsSync(file)) return {};
-  const translations = loadFile(file, '__SJ_TR');
-  const exact = translations[language + ':' + chapter.id];
-  if (exact && typeof exact === 'object') return exact;
-  const fallback = Object.values(translations)[0];
-  return fallback && typeof fallback === 'object' ? fallback : {};
+  const byChapter = ensureTransIndex(language);
+  const exact = byChapter.get(chapter.id);
+  if (exact) return exact;
+  const base = path.basename(chapter.file || '', '.js');
+  return byChapter.get(base) || {};
 }
 
 function missingRanges(numbers) {
@@ -124,7 +141,8 @@ const lines = [
   '- 카탈로그: 작품 ' + Object.keys(catalog.works).length.toLocaleString('ko') + '개, 권·장 ' + catalog.chapters.length.toLocaleString('ko') + '개.',
   '- 원문 행이 있는 장: ' + chaptersWithRows.length.toLocaleString('ko') + '개. 장 파일과 묶음 파일 모두에서 원문 행을 찾지 못한 장: ' + chaptersWithoutRows.length.toLocaleString('ko') + '개.',
   '- `ref`가 있는 행을 원문 행으로 셌으며, 미분석(plain) 행도 포함합니다. 비어 있지 않은 번역만 해당 원문 행과 연결해 셉니다. 번역이 없는 행 번호는 연속 범위로 묶었습니다.',
-  '- 한국어는 각 행의 `trans` 필드, 그 외 언어는 앱과 같이 `data/trans/<언어>/<파일>.js`의 장별 행 번호 사전으로 셌습니다.',
+  '- 한눈에 보는 요약 문서는 `docs/translation-status.md`를 참고하세요.',
+  '- 한국어는 각 행의 `trans` 필드, 그 외 언어는 앱과 같이 `data/trans/<언어>/data-lines*.js` 및 성경 책 묶음 `data/trans/<언어>/data-book*.js`의 장별 행 번호 사전으로 셌습니다.',
   '',
   '## 전체 합계',
   '',
