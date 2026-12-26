@@ -2775,5 +2775,8 @@
   "잃지 않으려면 지금 ‘내보내기’로 파일을 받아 두세요.": "To avoid losing them, download the file now with ‘Export’.",
   "자판": "Keyboard",
   "테마 변경": "Theme",
-  "사용 중": "Used"
+  "사용 중": "Used",
+  "이어서 읽기": "Continue reading",
+  "다음 권": "Next",
+  "이 권 단어 {0}개 복습": "Review {0} saved words"
 }
