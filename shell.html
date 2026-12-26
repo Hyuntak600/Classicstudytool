@@ -22654,7 +22654,7 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
 @media (max-width:430px){.site-header .cur-line{display:none!important}}
 .sj-pro-pill.on{background:var(--text-main,#1b1a18);color:var(--bg,#fdfcfa);border-color:var(--text-main,#1b1a18)}
 /* 휴대폰: 글 먼저, 단추는 그 아래 한 줄로 가득(예전에는 Pro 표지가 있던 자리 때문에 단추가 글 위로 떴다) */
-@media (max-width:560px){.sj-pro-band{flex-direction:column;align-items:stretch;gap:12px;padding:16px}.sj-pro-band p{flex:none;font-size:14.5px}.sj-pro-band button{width:100%;margin:0}}
+@media (max-width:560px){.sj-pro-band{flex-direction:column;align-items:stretch;gap:12px;margin-top:12px;padding:16px;border-radius:2px;box-shadow:0 1px 1px rgba(20,12,4,.3),0 8px 14px -10px rgba(20,12,4,.55)}.sj-pro-band p{flex:none;font-size:14.5px;text-wrap:pretty}.sj-pro-band p:lang(ko){word-break:keep-all}.sj-pro-band button{width:100%;min-height:44px;margin:0;border-radius:2px}}
 </style>
 <script id="sj-lsmove-js">
 /* localStorage 5MB 를 비우는 1회 이전(2026-12-23): 읽는 코드가 없는 옛 보관분을 IndexedDB('kv' 'ls:<키>')로 옮긴다.
