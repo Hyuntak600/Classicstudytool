@@ -164,32 +164,44 @@ function rowsOf(root, c, cache) {
 const relOf = (L, rel) => (L.dir ? L.dir + '/' : '') + (rel ? rel + '/' : '');   // rel 이 빈 글자면 그 언어의 첫 화면(/, /en/)
 // 장 페이지는 JS가 되면 같은 주소에서 앱(shell.html)으로 바뀐다: 로딩 표시 → shell.html 을 받아 <base> 를 넣고 document.write.
 // 다른 주소로 보내지 않으므로(리디렉션 아님) 구글이 그린 화면도 이 주소의 것이고, 정적 페이지의 제목·설명·canonical·hreflang 을 앱 머리에 옮겨 둔다.
+// 뿌리(/)는 광고·주소 검색으로 누구나 들어오는 곳이라 한 언어로 고정하지 않는다(S.auto, 2026-12-25): 앱 언어와 탭 제목은 방문자 언어를 따르고,
+// 검색·링크 미리보기 로봇이 읽는 정적 문구는 영어(국제 기본, x-default). 한국어 첫 화면은 /ko/.
+// S.auto 일 때 keep 은 { 언어: 머리 글 }, common 은 언어와 무관한 canonical·hreflang
 // 받기에 실패하거나 12초가 넘으면 정적 페이지를 그대로 보여 준다. ?static 을 붙이면 정적 페이지만 본다
 // 기다리는 화면은 shell.html 의 것(종이 바탕·로고·청금석 줄)을 그대로 쓴다 — 정적 페이지에서 앱으로 바뀔 때 화면이 이어진다. main() 이 shell.html 에서 읽어 넣는다
 let BOOT_CSS = '';
-const bootHead = (S, up, keep) => `<style>${BOOT_CSS}</style>
+const bootHead = (S, up, keep, common = '') => `<style>${BOOT_CSS}</style>
 <script>(function(){var d=document.documentElement;if(!window.fetch||!history.replaceState||/[?&]static\\b/.test(location.search))return;d.classList.add('sj-boot');try{d.setAttribute('data-theme',localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))}catch(e){}
-var S=${JSON.stringify(S)},K=${JSON.stringify(keep).replace(/</g, '\\u003c')},B=${JSON.stringify(up)};function fail(){d.classList.remove('sj-boot');d.classList.add('sj-booted')}var t=setTimeout(fail,12000);
+var S=${JSON.stringify(S)},K=${JSON.stringify(keep).replace(/</g, '\\u003c')},C=${JSON.stringify(common).replace(/</g, '\\u003c')},B=${JSON.stringify(up)};function fail(){d.classList.remove('sj-boot');d.classList.add('sj-booted')}var t=setTimeout(fail,12000);
+if(S.auto){K=(K[visitor()]||K.en)+C;S=null}
+function pick(v){v=String(v||'').toLowerCase();if(!v)return'';if(/^zh/.test(v))return/hant|tw|hk|mo/.test(v)?'zh-hant':'zh-hans';var b=v.split('-')[0];return['ko','en','es','pt','ru','de','fr','it'].indexOf(b)>=0?b:''}
+function visitor(){var q=(location.search.match(/[?&]lang=([\\w-]+)/)||[])[1],x=pick(q),n=navigator.languages||[navigator.language],i;if(!x)try{x=pick(localStorage.getItem('uiLang'))}catch(e){}for(i=0;i<n.length&&!x;i++)x=pick(n[i]);return x||'en'}
 fetch(B+'shell.html',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){if(!d.classList.contains('sj-boot'))return;clearTimeout(t);
-h=h.replace(/<title>[\\s\\S]*?<\\/title>/,'').replace(/<meta name="description"[^>]*>/,'').replace(/<link rel="canonical"[^>]*>/,'').replace('<head>',function(){return '<head><base href="'+B+'"><script>window.__SJ_STATIC='+JSON.stringify(S)+'<\\/script>'+K});
-history.replaceState(null,'',location.pathname+(S.work?'#/'+S.work+'/'+S.book:''));document.open();document.write(h);document.close()}).catch(fail)})()</script>
+h=h.replace(/<title>[\\s\\S]*?<\\/title>/,'').replace(/<meta name="description"[^>]*>/,'').replace(/<link rel="canonical"[^>]*>/,'').replace('<head>',function(){return '<head><base href="'+B+'">'+(S?'<script>window.__SJ_STATIC='+JSON.stringify(S)+'<\\/script>':'')+K});
+history.replaceState(null,'',location.pathname+location.search+(S&&S.work?'#/'+S.work+'/'+S.book:location.hash));document.open();document.write(h);document.close()}).catch(fail)})()</script>
 `;
-const page = ({ L, rel, title, desc, site, alts, ld, body, boot }) => {
-  const depth = relOf(L, rel).split('/').length - 1, up = '../'.repeat(depth), s = S[L.ui];
+// atRoot: 내용은 L 언어지만 주소는 뿌리(/). xdef: x-default 가 가리킬 주소(없으면 영어판)
+const headOf = (title, desc) => `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">`;
+const page = ({ L, rel, title, desc, site, alts, ld, body, boot, atRoot, xdef }) => {
+  const depth = atRoot ? 0 : relOf(L, rel).split('/').length - 1, up = '../'.repeat(depth), s = S[L.ui];
   const abs = r => site ? site + '/' + r : '';
-  const canonical = abs(relOf(L, rel));
+  const canonical = abs(atRoot ? '' : relOf(L, rel));
   const enAlt = alts.find(a => a.L.ui === 'en');
   const hreflang = site ? alts.map(a => `<link rel="alternate" hreflang="${a.L.hl}" href="${esc(abs(relOf(a.L, a.rel)))}">`).join('\n')
-    + (enAlt ? `\n<link rel="alternate" hreflang="x-default" href="${esc(abs(relOf(enAlt.L, enAlt.rel)))}">` : '') + '\n' : '';
-  const others = alts.filter(a => a.L !== L);
-  const app = `${up}shell.html?lang=${L.ui}`, pol = up + (L.dir ? L.dir + "/" : "");   // 정책 페이지도 언어판(build_public.mjs 가 만든다)
+    + (enAlt ? `\n<link rel="alternate" hreflang="x-default" href="${esc(abs(xdef != null ? xdef : relOf(enAlt.L, enAlt.rel)))}">` : '') + '\n' : '';
+  const others = atRoot ? alts : alts.filter(a => a.L !== L);
+  const app = atRoot ? 'shell.html' : `${up}shell.html?lang=${L.ui}`, pol = up + (L.dir ? L.dir + "/" : "");   // 정책 페이지도 언어판(build_public.mjs 가 만든다)
+  const links = (canonical ? `<link rel="canonical" href="${esc(canonical)}">` : '') + hreflang;
+  const bootOf = () => boot.auto
+    ? bootHead(boot, up, Object.fromEntries(Object.entries(HOME).map(([ui, h]) => [ui.toLowerCase(), headOf(h.title, h.desc)])), links)
+    : bootHead(boot, up, headOf(title, desc) + links);
   return `<!DOCTYPE html>
 <html lang="${L.hl}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 ${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n<meta property="og:url" content="${esc(canonical)}">\n` : ''}${hreflang}<meta property="og:type" content="article"><meta property="og:site_name" content="Unstolen"><meta property="og:locale" content="${L.hl.replace('-', '_')}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">${site ? `<meta property="og:image" content="${esc(site)}/img/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">` : ''}<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${up}img/favicon.svg" type="image/svg+xml"><link rel="icon" href="${up}img/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="${up}img/apple-touch-icon.png"><link rel="manifest" href="${up}manifest.json">
 <style>${CSS}</style>
-${boot ? bootHead(boot, up, `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">` + (canonical ? `<link rel="canonical" href="${esc(canonical)}">` : '') + hreflang) : ''}${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n` : ''}</head>
+${boot ? bootOf() : ''}${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n` : ''}</head>
 <body><div class="wrap">
 <header><a class="brand" href="${app}" lang="en">Unstolen</a><a href="${up}${L.dir ? L.dir + '/' : ''}library/">${esc(s.lib)}</a><a href="${pol}about">About</a></header>
 <main>
@@ -208,6 +220,7 @@ export function buildSeoPages({ root, out, site }) {
     BOOT_CSS = a > 0 && b > a ? sh.slice(a, b).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '') : 'html.sj-boot body>*{visibility:hidden}'; }
   const SEO = {}; for (const L of LANGS) SEO[L.ui] = seoOf(root, L.ui);
   const D = {}; for (const L of LANGS) if (L.ui !== 'ko') D[L.ui] = JSON.parse(fs.readFileSync(path.join(root, 'i18n', L.ui + '.json'), 'utf8'));
+  if (cat.works.ko) throw new Error("작품 키 'ko' 가 한국어 첫 화면 주소와 겹칩니다");
   for (const L of LANGS) if (L.dir && cat.works[L.dir]) throw new Error(`작품 키 '${L.dir}' 가 언어 주소와 겹칩니다`);
   const tr = (L, ko) => L.ui === 'ko' || ko == null || ko === '' ? ko : (D[L.ui][ko] != null ? D[L.ui][ko] : null);
   const urls = [], cache = new Map(), done = {}, perLang = {}, mixed = [];
@@ -354,15 +367,21 @@ ${x.note ? `<p class="note">${esc(x.note)}</p>\n` : ''}<h2>${esc(t.nav)}</h2><ul
         + groups.map(([name, ws]) => `<h2>${esc(name)}</h2><ul class="works">${ws.map(([k, w]) => `<li><a href="../${k}/">${esc(workName(L, w))}</a>${w.orig ? ` <small lang="${esc(w.lang)}">${esc(w.orig)}</small>` : ''}</li>`).join('')}</ul>`).join('\n') }));
   }
   // 언어별 첫 화면(/, /en/, /it/ …): 그 언어의 제목·설명·로그인 혜택 문구, 눌러서 들어오면 같은 주소에서 앱(서재)으로 바뀐다
-  const homeAlts = LANGS.map(L => ({ L, rel: '' }));
-  for (const L of LANGS) {
-    const s = S[L.ui], h = HOME[L.ui], up = L.dir ? '../' : '';   // up: shell.html 까지. 본문 링크(작품·목록)는 이 언어 폴더 안이라 앞에 아무것도 붙이지 않는다
+  // 뿌리(/)는 영어 문구(검색·링크 미리보기용, x-default) + 방문자 언어로 여는 앱. 한국어 첫 화면은 /ko/
+  const homeAlts = LANGS.map(L => ({ L, rel: L.ui === 'ko' ? 'ko' : '' }));
+  const home = (L, atRoot) => {
+    const s = S[L.ui], h = HOME[L.ui], rel = L.ui === 'ko' ? 'ko' : '';
+    const pre = atRoot ? L.dir + '/' : L.ui === 'ko' ? '../' : '';   // 본문 링크(작품·목록) 앞부분: 그 언어 폴더로
+    const app = atRoot ? 'shell.html' : `${L.ui === 'ko' || L.dir ? '../' : ''}shell.html?lang=${L.ui}`;
     const groups = LANG_ORDER.map(([lang, name]) => [lang === 'ko-Hani' ? s.hanKr : (tr(L, name) || name), Object.entries(cat.works).filter(([k, w]) => w.lang === lang && done[k])]).filter(g => g[1].length);
-    write(L, '', page({ L, rel: '', site, alts: homeAlts, boot: { lang: L.ui, hub: true }, title: h.title, desc: h.desc,
-      ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Unstolen', url: site ? site + '/' + relOf(L, '') : undefined, inLanguage: L.hl, description: h.desc },
-      body: `<h1>${esc(h.h)}</h1>\n<p class="lead">${esc(h.lead)}</p>\n<a class="open" href="${up}shell.html?lang=${L.ui}">${esc(s.open)}</a>\n<ul class="pts">${h.pts.map(p => `<li>${esc(p)}</li>`).join('')}</ul>\n<h2>${esc(h.loginH)}</h2>\n<p>${esc(h.loginP)}</p>\n<h2>${esc(s.lib)}</h2>\n<ul class="aud" aria-label="${esc(AT[L.ui].nav)}">${AUDIENCES.map(a => `<li><a href="learn/${a.slug}/">${esc(AT[L.ui][a.slug].name)}</a></li>`).join('')}</ul>\n`
-        + groups.map(([name, ws]) => `<h2>${esc(name)}</h2><ul class="works">${ws.map(([k, w]) => `<li><a href="${k}/">${esc(workName(L, w))}</a>${w.orig ? ` <small lang="${esc(w.lang)}">${esc(w.orig)}</small>` : ''}</li>`).join('')}</ul>`).join('\n') }));
-  }
+    return page({ L, rel, site, alts: homeAlts, atRoot, xdef: '', boot: atRoot ? { hub: true, auto: true } : { lang: L.ui, hub: true }, title: h.title, desc: h.desc,
+      ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Unstolen', url: site ? site + '/' + (atRoot ? '' : relOf(L, rel)) : undefined, inLanguage: L.hl, description: h.desc },
+      body: `<h1>${esc(h.h)}</h1>\n<p class="lead">${esc(h.lead)}</p>\n<a class="open" href="${app}">${esc(s.open)}</a>\n<ul class="pts">${h.pts.map(p => `<li>${esc(p)}</li>`).join('')}</ul>\n<h2>${esc(h.loginH)}</h2>\n<p>${esc(h.loginP)}</p>\n<h2>${esc(s.lib)}</h2>\n<ul class="aud" aria-label="${esc(AT[L.ui].nav)}">${AUDIENCES.map(a => `<li><a href="${pre}learn/${a.slug}/">${esc(AT[L.ui][a.slug].name)}</a></li>`).join('')}</ul>\n`
+        + groups.map(([name, ws]) => `<h2>${esc(name)}</h2><ul class="works">${ws.map(([k, w]) => `<li><a href="${pre}${k}/">${esc(workName(L, w))}</a>${w.orig ? ` <small lang="${esc(w.lang)}">${esc(w.orig)}</small>` : ''}</li>`).join('')}</ul>`).join('\n') });
+  };
+  for (const L of LANGS) write(L, L.ui === 'ko' ? 'ko' : '', home(L, false));
+  const EN = LANGS.find(L => L.ui === 'en');
+  write({ ...EN, dir: '' }, '', home(EN, true));
   // 목록 페이지가 사이트맵 앞쪽에
 
   urls.sort((a, b) => (b.endsWith('library/') - a.endsWith('library/')));

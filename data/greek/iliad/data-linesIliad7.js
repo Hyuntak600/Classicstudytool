@@ -7022,7 +7022,7 @@ window.__RAW_CHAPTER_DATA['data-linesIliad7'] = [
         "lemma": "ἐϋσσέλμος, ἐϋσσέλμον (보통 복수형으로 쓰임)",
         "parse": "pl.acc.f.",
         "gloss_kr": "잘 짜인, 벤치(노 젓는 자리)가 훌륭한",
-        "gloss_en": "well-벤치진, well-benched (ships)",
+        "gloss_en": "well-benched (ships)",
         "syntax": "LFG f-구조상 νῆας 명사를 수식하는 형용사적 ADJUNCT 기능을 한다.",
         "background": "호메로스 서사시에서 그리스 전함들의 뛰어난 건조 상태를 묘사하는 대표적인 고정 수식어(epithet)이다.",
         "etymology": "부사적 접두사 εὖ('잘')와 ἴστος/σέλμα('배의 횡단면 벤치, 노 젓는 단')의 결합으로 분석된다. Chantraine(DELG)은 선박 건조 기술과 관련된 호메로스 시대의 특수 시어임을 밝힌다."
