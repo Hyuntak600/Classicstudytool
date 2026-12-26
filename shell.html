@@ -22372,10 +22372,10 @@ html[data-theme="paper"].sj-boot,html[data-theme="paper"].sj-boot-out{background
 <style id="sj-word-scan-fix-css">
 /* 2026-12-26: ① 단어 밑줄을 언어/작품별 테마 색(--accent)으로 ② 단어장 저장 박스 좌우·상하 비율 정리(글씨 크기 변경 시에도 일정 비율 유지, 옆 단어 안 붙게) ③ 스캔션 기호를 박스가 덮지 않게 + 기호 대비 강화 */
 .study-view .greek-word::before{background:var(--accent)!important}
-.study-view .greek-word.has-vocab{display:inline-block;line-height:1.22;vertical-align:baseline;padding:.05em .18em;margin:0 .04em;border-radius:4px;background:color-mix(in srgb,var(--accent) 18%,transparent);border-bottom:2px solid color-mix(in srgb,var(--accent) 55%,transparent)}
+.study-view .greek-word.has-vocab{display:inline-block;line-height:1.22;vertical-align:baseline;padding:.05em .18em;border-radius:4px;background:color-mix(in srgb,var(--accent) 18%,transparent);border-bottom:2px solid color-mix(in srgb,var(--accent) 55%,transparent)}
 .study-view .greek-word.has-vocab.active{background:color-mix(in srgb,var(--accent) 28%,transparent)}
 /* 스캔션이 켜진 단어: padding-top(기호 자리)까지 배경이 덮지 않도록 부모 배경을 비우고 음절(.sy) 글자 영역만 칠한다 */
-.study-view .sj-scanned .greek-word[data-scan-txt].has-vocab{background:transparent!important;border-bottom-color:transparent!important;padding-inline:0;padding-bottom:0;margin:0}
+.study-view .sj-scanned .greek-word[data-scan-txt].has-vocab{background:transparent!important;border-bottom-color:transparent!important;padding-inline:0;padding-bottom:0}
 .study-view .sj-scanned .greek-word[data-scan-txt].has-vocab .sy{line-height:1.22;background:color-mix(in srgb,var(--accent) 18%,transparent);border-bottom:2px solid color-mix(in srgb,var(--accent) 55%,transparent);padding-block:.05em}
 .study-view .sj-scanned .greek-word[data-scan-txt].has-vocab.active .sy{background:color-mix(in srgb,var(--accent) 28%,transparent)}
 .study-view .sj-scanned .greek-word[data-scan-txt].has-vocab .sy:first-child{padding-inline-start:.16em;border-top-left-radius:4px;border-bottom-left-radius:4px}
