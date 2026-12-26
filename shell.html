@@ -22395,6 +22395,27 @@ html.sj-theme-fade,html.sj-theme-fade *,html.sj-theme-fade *::before,html.sj-the
 .sj-scanned .sy .sm::before,.sj-scanned .sy .sd::before{font-weight:600}
 .sj-scanned .sy .sm[data-m=""]::before{color:var(--text-sub);opacity:.78;font-size:.36em}
 </style>
+<style id="sj-nav-motion-css">
+/* 2026-12-26: 화면 전환·서재 진입 애니메이션 정리 — 과한 슬라이드(64px/0.55s)와 뒤로 가기 시 자식별 시간차 꼬임 제거 */
+@keyframes sjViewFwd{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@keyframes sjViewBack{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+@keyframes sjRiseClean{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.view.active{animation:fadeIn .2s ease both}
+body[data-nav="fwd"] .view.active{animation:sjViewFwd .24s cubic-bezier(.22,1,.36,1) both}
+body[data-nav="back"] .view.active{animation:sjViewBack .22s cubic-bezier(.22,1,.36,1) both}
+/* 서재 최초 진입: 위에서 아래로 1→2→3→4→5 질서 있게(specificity 정확히 일치) */
+#view-hub.active .hub-header{animation:sjRiseClean .28s cubic-bezier(.22,1,.36,1) 0ms both}
+#view-hub.active .bookshelf>*{animation:sjRiseClean .3s cubic-bezier(.22,1,.36,1) both;animation-delay:0ms}
+#view-hub.active .bookshelf>:nth-child(1){animation-delay:25ms}
+#view-hub.active .bookshelf>:nth-child(2){animation-delay:55ms}
+#view-hub.active .bookshelf>:nth-child(3){animation-delay:85ms}
+#view-hub.active .bookshelf>:nth-child(4){animation-delay:115ms}
+#view-hub.active .bookshelf>:nth-child(5){animation-delay:145ms}
+#view-hub.active .bookshelf>:nth-child(n+6){animation-delay:175ms}
+/* 권에서 뒤로 가기 할 때는 이미 열려 있던 책장이 한 덩어리로 깔끔하게 나타나도록 자식별 중복 스태거 제거 */
+body[data-nav="back"] #view-hub.active .hub-header,
+body[data-nav="back"] #view-hub.active .bookshelf>*{animation:none!important}
+</style>
 <style id="sj-vocab7-css">
 /* ===== 단어장 v7(운영자: "금색이 너무 밤티", "제목 상자와 작품이 따로 노는 것 같다") — 금색 없이 먹색 한 판, 제목·오늘·책이 한 덩어리 ===== */
 #view-vocab{--lb-ink:#1b1a18;--lb-card:#252320;--lb-line:rgba(255,255,255,.09);--lb-on:#EDE9E2;--lb-on2:#A8A299;--lb-hair:rgba(255,255,255,.34);--lb-lapis:#8BA4E0;--lb-chalk:#E4DED3}
