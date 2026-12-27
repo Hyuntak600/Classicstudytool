@@ -34,3 +34,5 @@ public
 mobile/*
 !mobile/preview.html
 !mobile/src
+!mobile/smoke.html
+!mobile/frames.html

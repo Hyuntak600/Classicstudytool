@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>smoke</title>
+<pre id="o">…</pre>
+<script>
+(async function () {
+  var out = [], o = document.getElementById('o'), step = new URLSearchParams(location.search).get('step') || 'login';
+  if (!/\.workers\.dev$/.test(location.hostname)) return;
+  async function call(m, p, body) {
+    var r = await fetch(p, { method: m, credentials: 'same-origin', headers: body ? { 'content-type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
+    var t = await r.text(); out.push(m + ' ' + p + ' → ' + r.status + ' ' + t.replace(/"(userId|token|payTag)":"[^"]*"/g, '"$1":"…"').slice(0, 220)); o.textContent = out.join('\n'); return r;
+  }
+  await call('GET', '/api/health');
+  if (step === 'login') {
+    await call('POST', '/api/dev/login', {});
+    await call('POST', '/api/me/nickname', { nickname: 'apptest' + Math.floor(Math.random() * 1e6) });
+    await call('POST', '/api/sync', { items: [{ k: 'memo::apptest::0', v: 'x' }] });
+    await call('GET', '/api/me');
+  } else {
+    await call('DELETE', '/api/account', {});
+    await call('GET', '/api/me');
+  }
+  out.push('끝'); o.textContent = out.join('\n');
+})();
+</script>
