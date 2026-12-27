@@ -36,6 +36,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const dayFmt = new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' });
 const day = t => t ? dayFmt.format(t) : '-';
 const shortDay = t => day(t).slice(5).replace('-', '.');
+const dayCell = t => t ? `<span class="c">${day(t).slice(0, 2)}</span>${day(t).slice(2)}` : '-';
 
 // 요금 칸: [글, 강조 여부]
 function planOf(r, now, isPro) {
@@ -68,11 +69,13 @@ tbody tr:nth-child(even){background:var(--alt)}
   main{padding:1.25rem 1rem 3rem}
   table,tbody{display:block}
   thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-  tbody tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem .5rem;padding:.75rem .5rem;border-bottom:1px solid var(--line)}
-  td,td.n{display:block;padding:0;border:0;text-align:left;white-space:normal}
-  td::before{content:attr(data-l);display:block;font-size:.6875rem;font-weight:400;color:var(--faint)}
-  td.no{grid-column:span 1;font-size:1.0625rem}
-  td.id{grid-column:span 2}
+  tbody tr{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:.4rem .375rem;padding:.75rem .5rem;border-bottom:1px solid var(--line)}
+  /* 세 줄: 번호·가입·접속 / 요금·로그인·DB ID / 개수 넷 */
+  td,td.n{display:block;grid-column:span 4;padding:0;border:0;text-align:left}
+  td.n{grid-column:span 3}
+  td::before{content:attr(data-l);display:block;font:400 .6875rem/1.5 "Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;color:var(--faint)}
+  td.no{font-size:1.0625rem}
+  .c{display:none}   /* 좁은 화면은 연도 앞 두 자리를 줄인다 */
 }`;
 
 // 화면 전체를 감싼다. 스크립트·외부 요청 없음
@@ -93,18 +96,19 @@ export function renderUsers(users, isPro, now = Date.now()) {
   const paid = plans.filter(p => p[1]).length;
   const devs = users.filter(r => r.dev).length;
   const active = users.filter(r => r.last_active_at && r.last_active_at >= weekAgo).length;
-  const td = (label, value, cls = '') => `<td${cls ? ` class="${cls}"` : ''} data-l="${label}">${esc(value)}</td>`;
+  const cell = (label, html, cls = '') => `<td${cls ? ` class="${cls}"` : ''} data-l="${label}">${html}</td>`;
+  const td = (label, value, cls) => cell(label, esc(value), cls);
   const rows = users.slice(0, MAX_ROWS).map((r, i) => '<tr>'
     + td('번호', '#' + r.no, 'no')
-    + td('가입', day(r.created_at))
-    + td('마지막 접속', day(r.last_active_at))
+    + cell('가입', dayCell(r.created_at))
+    + cell('마지막 접속', dayCell(r.last_active_at))
     + td('요금', plans[i][0], plans[i][1] ? 'on' : '')
     + td('로그인', (r.provider || '-').split(', ').map(p => PROVIDER_NAMES[p] || p).join(', '))
-    + td('단어', r.words, 'n') + td('메모', r.memos, 'n') + td('번역', r.trans, 'n') + td('북마크', r.marks, 'n')
     + td('DB ID 앞자리', r.id.slice(0, 8), 'id')
+    + td('단어', r.words, 'n') + td('메모', r.memos, 'n') + td('번역', r.trans, 'n') + td('북마크', r.marks, 'n')
     + '</tr>').join('');
   const table = users.length
-    ? `<table><thead><tr><th>번호</th><th>가입</th><th>마지막 접속</th><th>요금</th><th>로그인</th><th class="n">단어</th><th class="n">메모</th><th class="n">번역</th><th class="n">북마크</th><th>DB ID 앞자리</th></tr></thead><tbody>${rows}</tbody></table>`
+    ? `<table><thead><tr><th>번호</th><th>가입</th><th>마지막 접속</th><th>요금</th><th>로그인</th><th>DB ID 앞자리</th><th class="n">단어</th><th class="n">메모</th><th class="n">번역</th><th class="n">북마크</th></tr></thead><tbody>${rows}</tbody></table>`
     : '<p>아직 가입한 사람이 없어요.</p>';
   const more = users.length > MAX_ROWS ? ` 새로 가입한 ${MAX_ROWS}명만 보여요.` : '';
   return page(`<h1>사용자</h1><p>전체 ${users.length}명 · 최근 7일 접속 ${active}명 · 구독 ${paid}명 · 개발자 계정 ${devs}개.${more}</p>${table}`);
