@@ -44,12 +44,13 @@
   paint();
 
   /* ---- 안드로이드 뒤로: 열린 창 닫기 → 앞 화면 → 서재 → 앱 내려놓기 ---- */
-  var OPEN = '.info-panel.word-sheet.show, .ai-overlay.show, #qsOverlay.show, .vocab-flash-modal-overlay.show, .vocab-range-modal-overlay.show, #artView.in, #navMore.open, .mac-dd-menu, .mac-ng, #sjPrintDlg, #sjRecall';
+  var OPEN = '.info-panel.word-sheet.show, .ai-overlay.show, #qsOverlay.show, .vocab-flash-modal-overlay.show, .vocab-range-modal-overlay.show, #artView.in, #navMore.open, .mac-dd-menu, .mac-ng, #sjPrintDlg, #sjRecall, .sj-ov.show, .sc-overlay.show, .vw-pick, .vq-menu, .row-pick, #sjSizeBox, .font-pop.open, .split-menu';
+  function shown(el) { return el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden'; }   // 닫혀서 안 보이는 것은 세지 않는다
   var App = window.capacitorApp && window.capacitorApp.App;
   if (App) App.addListener('backButton', function () {
     var dlg = document.querySelector('dialog[open]');
     if (dlg) { dlg.close(); return; }
-    if (document.querySelector(OPEN)) {
+    if (Array.prototype.some.call(document.querySelectorAll(OPEN), shown)) {
       (document.activeElement || document.body).dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
       return;
     }
