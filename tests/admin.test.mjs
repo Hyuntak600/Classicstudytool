@@ -76,7 +76,7 @@ test('개발자 계정: 가입 순 번호·개수가 보이고, 내용·닉네�
   assert.match(r.headers.get('content-security-policy'), /default-src 'none'/);
   const rows = [...r.text.matchAll(/<tr><td.*?<\/tr>/g)].map(m => [...m[0].matchAll(/<td[^>]*>(.*?)<\/td>/g)].map(x => x[1]));
   assert.deepEqual(rows.map(x => x[0]), ['#3', '#2', '#1'], '새 가입이 위, 번호는 가입 순');
-  assert.deepEqual(rows[0].slice(4), ['Google', '5', '1', '1', '1', 'newer222']);
+  assert.deepEqual(rows[0].slice(4), ['Google', 'newer222', '5', '1', '1', '1']);
   assert.equal(rows[2][3], '구독');
   assert.equal(rows[1][3], '개발자');
   assert.ok(r.text.includes('전체 3명') && r.text.includes('구독 1명') && r.text.includes('개발자 계정 1개'));
