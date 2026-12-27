@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Unstolen 앱 화면 미리보기</title>
+<script>
+/* 휴대폰 앱의 화면 조정(src/)을 브라우저에서 보는 미리보기. 브랜치 미리보기 전용이고 운영 도메인에서는 첫 화면으로 보낸다 */
+if (/(^|\.)unstolenclassics\.com$/.test(location.hostname)) location.replace('/');
+else fetch('/shell.html').then(function (r) { return r.text(); }).then(function (h) {
+  h = h.replace('<meta name="viewport"', '<base href="/">\n<script>window.__APP_PREVIEW=true<\/script>\n<meta name="viewport"');
+  var i = h.lastIndexOf('</body>');
+  h = h.slice(0, i) + '<link rel="stylesheet" href="/mobile/src/app.css">\n<script src="/mobile/src/app.js"><\/script>\n' + h.slice(i);
+  document.open(); document.write(h); document.close();
+});
+</script>

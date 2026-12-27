@@ -1,0 +1,8 @@
+{
+  "appId": "com.unstolenclassics.app",
+  "appName": "Unstolen",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": { "insetsHandling": "css", "initialViewportFitValueHint": "cover" }
+  }
+}

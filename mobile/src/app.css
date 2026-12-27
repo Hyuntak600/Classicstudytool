@@ -1,0 +1,41 @@
+/* 휴대폰 앱에서만 얹는 화면 조정. 웹사이트(shell.html)는 건드리지 않는다: build.mjs 가 앱용 복사본에만 넣는다.
+   모든 규칙은 html.sj-app 아래에 둔다(app.js 가 앱·미리보기일 때만 붙임) */
+
+/* 앱에서 아직 안 되거나 스토어 규칙에 걸리는 것: 계정·동기화·구독(웹 결제), 워크시트 인쇄, 키보드 단축키 표시 */
+html.sj-app :is(#sjAcctBtn, #sjProPill, #sjTrialBand, #sjPrintMenuBtn, .sj-print-open, .site-nav-link .kbd),
+html.sj-app .site-footer a[href$="pricing.html"],
+html.sj-app .site-footer a[href$="refund.html"] { display: none !important; }
+
+html.sj-app { -webkit-tap-highlight-color: transparent; }
+.sj-tabbar { display: none; }
+
+/* 휴대폰 폭: 머리줄의 이동 단추를 아래 탭 막대로 옮긴다. 태블릿(700px 이상)은 머리줄 그대로 */
+@media (max-width: 699px) {
+  html.sj-app { --sj-tab-h: calc(57px + env(safe-area-inset-bottom, 0px)); }
+  html.sj-app body { padding-bottom: var(--sj-tab-h); }
+  html.sj-app .site-header-inner > .site-nav-link { display: none !important; }
+  html.sj-app .site-header-inner > .nav-more { margin-left: auto; }
+
+  html.sj-app .sj-tabbar {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;   /* 단어 칸(120)·검색(200)·창들보다 아래 */
+    padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    background: var(--card-bg); border-top: 1px solid var(--border);
+  }
+  html.sj-app .sj-tabbar button {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+    min-width: 0; min-height: 56px; margin: 0; padding: 6px 2px; border: 0; background: none;
+    color: var(--text-sub); font: 500 11px/1.2 var(--sans); cursor: pointer;
+    -webkit-user-select: none; user-select: none; touch-action: manipulation;
+  }
+  html.sj-app .sj-tabbar button span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  html.sj-app .sj-tabbar button[aria-current="page"] { color: var(--accent-dark); font-weight: 700; }
+  html.sj-app .sj-tabbar svg { width: 22px; height: 22px; flex: none; }
+
+  /* 화면 아래에 붙는 것들은 탭 막대 위로 */
+  html.sj-app #bgCap { bottom: calc(var(--sj-tab-h) + 12px); }
+  html.sj-app #artDock { bottom: calc(var(--sj-tab-h) + 52px); }
+  html.sj-app .sj-toast { bottom: calc(var(--sj-tab-h) + 12px); }
+  html.sj-app .sj-newver, html.sj-app #sjOffBar { bottom: calc(var(--sj-tab-h) + 12px); }
+  html.sj-app #sjZoomTag { bottom: calc(var(--sj-tab-h) + 8px); }
+}
