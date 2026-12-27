@@ -1,8 +1,10 @@
 /* 휴대폰 앱에서만 얹는 화면 조정. 웹사이트(shell.html)는 건드리지 않는다: build.mjs 가 앱용 복사본에만 넣는다.
    모든 규칙은 html.sj-app 아래에 둔다(app.js 가 앱·미리보기일 때만 붙임) */
 
-/* 앱에서 아직 안 되거나 스토어 규칙에 걸리는 것: 계정·동기화·구독(웹 결제), 워크시트 인쇄, 키보드 단축키 표시 */
-html.sj-app :is(#sjAcctBtn, #sjProPill, .sj-pro-band, #sjPrintMenuBtn, .sj-print-open, .site-nav-link .kbd),
+/* 앱에서 아직 안 되거나 스토어 규칙에 걸리는 것: 구독(웹 결제) 단추, 워크시트 인쇄, 키보드 단축키 표시.
+   로그인·내 계정은 sj-login(안드로이드)에서만 보인다. 앱에서는 팔지 않는다 */
+html.sj-app :is(#sjProPill, #sjTrialBand, .sj-ac-manage, #sjPrintMenuBtn, .sj-print-open, .site-nav-link .kbd),
+html.sj-app:not(.sj-login) :is(#sjAcctBtn, #sjProBand),
 html.sj-app .site-footer a[href$="pricing.html"],
 html.sj-app .site-footer a[href$="refund.html"] { display: none !important; }
 

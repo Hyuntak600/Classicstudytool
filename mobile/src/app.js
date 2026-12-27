@@ -31,6 +31,9 @@
   new MutationObserver(mark).observe(document.body, { attributes: true, attributeFilter: ['data-bg'] });   // showView 가 data-bg 를 바꾼다
   mark();
 
+  /* ---- 로그인: 안드로이드만(아이폰은 애플 로그인을 함께 넣어야 해서 아직 숨김). 미리보기는 화면만 보인다 ---- */
+  if (!native || C.getPlatform() === 'android') document.documentElement.classList.add('sj-login');
+
   if (!native) return;   // 아래는 기기 기능이 필요하다
 
   /* ---- 상태 막대 글자색을 테마에 맞춤 ---- */
@@ -58,6 +61,60 @@
     else if (activeId() !== 'view-hub') window.showView('view-hub');
     else App.minimizeApp();
   });
+
+  /* ---- 로그인: 기기 브라우저(Custom Tab)에서 Google 로그인 → 서버가 앱 주소로 돌려보냄 → 코드를 토큰으로 바꿈 ----
+     Google 은 앱 안 웹 화면(WebView)에서의 로그인을 막는다(disallowed_useragent). 코드는 검증값을 가진 이 앱만 바꿀 수 있다 */
+  var SERVER = window.__SJ_SERVER, BR = window.capacitorBrowser && window.capacitorBrowser.Browser;
+  function openOutside(path) { if (BR) BR.open({ url: SERVER + path }).catch(function () {}); }
+  function b64url(bytes) { return btoa(String.fromCharCode.apply(null, bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+  if (SERVER && App && C.getPlatform() === 'android') {
+    window.SJ_appLogin = function (startPath) {
+      var verifier = b64url(crypto.getRandomValues(new Uint8Array(48)));
+      crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)).then(function (d) {
+        localStorage.setItem('sjAppFlow', JSON.stringify({ v: verifier, at: Date.now() }));
+        openOutside(startPath + '&app=1&challenge=' + b64url(new Uint8Array(d)) + '&lang=' + encodeURIComponent(window.UI_LANG || 'ko'));
+      });
+    };
+    var done = function (url) {
+      if (!url || url.indexOf('com.unstolenclassics.app://login') !== 0) return;
+      var flow = null; try { flow = JSON.parse(localStorage.getItem('sjAppFlow')); } catch (e) {}
+      if (!flow || Date.now() - flow.at > 15 * 60000) return;   // 이 앱이 시작하지 않았거나 이미 처리한 주소
+      localStorage.removeItem('sjAppFlow');
+      var code = (/[?&]code=([^&]+)/.exec(url) || [])[1];
+      var back = function (result) { location.replace('index.html?sjLogin=' + result); };   // 그다음은 웹 코드가 한다(sj-sync-js)
+      if (!code) return back('fail');
+      fetch('/api/app/token', { method: 'POST', body: JSON.stringify({ code: decodeURIComponent(code), verifier: flow.v }) })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+        .then(function (j) { window.__SJ_token(j.token); back('ok'); }, function () { back('fail'); });
+    };
+    App.addListener('appUrlOpen', function (e) { done(e.url); });
+    App.getLaunchUrl().then(function (r) { if (r) done(r.url); }).catch(function () {});   // 로그인하는 동안 앱이 꺼졌던 경우
+  }
+
+  /* 약관·개인정보 링크는 기기 브라우저로: 앱 화면을 떠나지 않아 로그인 창이 그대로 남는다 */
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[target="_blank"]') : null;
+    var href = a && a.getAttribute('href');
+    if (!href || !SERVER || !/^[a-z-]+\.html$/.test(href)) return;
+    e.preventDefault(); openOutside('/' + href);
+  }, true);
+
+  /* 시험판(미리보기 서버)에서만: Google 설정 없이 동기화를 써 보는 시험 계정. 운영 서버에는 이 길이 없다(404) */
+  if (window.__SJ_TEST_LOGIN && C.getPlatform() === 'android') {
+    var view = document.getElementById('view-account');
+    var addTest = function () {
+      var box = view && view.querySelector('.sj-ac-login');
+      if (!box || box.querySelector('.sj-app-test') || !window.SJ_sync) return;
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'sj-acct-btn sj-app-test';
+      b.textContent = '시험 계정으로 로그인';
+      b.onclick = function () {
+        b.disabled = true;
+        window.SJ_sync.devLogin().catch(function () { b.disabled = false; if (window.SJ_notify) window.SJ_notify('로그인하지 못했어요. 다시 시도해 주세요.'); });
+      };
+      box.lastElementChild.appendChild(b);
+    };
+    if (view) { new MutationObserver(addTest).observe(view, { childList: true, subtree: true }); addTest(); }
+  }
 
   /* ---- 내보내기(Anki·Word·백업 JSON): 웹뷰는 a[download] 를 저장하지 못한다 → 임시 파일로 쓰고 공유 창을 연다 ---- */
   var FS = window.capacitorFilesystemPluginCapacitor, SH = window.capacitorShare;

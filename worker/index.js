@@ -26,19 +26,69 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
+    const app = appOrigin(request);
+    if (app && request.method === 'OPTIONS') return new Response(null, { status: 204, headers: corsHeaders(app) });
+    const withCors = res => { if (!app) return res; const out = new Response(res.body, res); for (const [k, v] of Object.entries(corsHeaders(app))) out.headers.set(k, v); return out; };
     try {
       const res = await route(request, env, url);
       const tok = renewedCookie.get(request);
+      if (app) return withCors(res);   // 앱은 쿠키를 쓰지 않는다
       if (!tok) return res;
       const out = new Response(res.body, res);   // 응답 머리를 고칠 수 있게 복사
       out.headers.append('set-cookie', sessionCookie(tok, SESSION_DAYS * 86400));
       return out;
     } catch (e) {
       console.error('api error', e && e.stack || e);
-      return json({ error: 'server' }, 500);
+      return withCors(json({ error: 'server' }, 500));
     }
   }
 };
+
+// ---------- 휴대폰 앱 (2026-12-27) ----------
+// 앱 화면의 출처(Capacitor: 안드로이드 https://localhost, iOS capacitor://localhost)에서 오는 요청만 CORS 를 연다.
+// 앱은 쿠키 대신 Authorization: Bearer <세션 토큰> 을 쓴다. 쿠키를 허용하지 않으므로(Allow-Credentials 없음) 다른 쪽에서 로그인 상태를 빌려 쓸 수 없다
+const APP_ORIGINS = ['https://localhost', 'capacitor://localhost'];
+function appOrigin(request) {
+  const o = request.headers.get('origin');
+  return APP_ORIGINS.includes(o) ? o : null;
+}
+function corsHeaders(origin) {
+  return { 'access-control-allow-origin': origin, 'access-control-allow-methods': 'GET, POST, DELETE, OPTIONS', 'access-control-allow-headers': 'authorization, content-type', 'access-control-max-age': '86400', vary: 'Origin' };
+}
+function bearer(request) {
+  const m = /^Bearer ([A-Za-z0-9_-]{20,100})$/.exec(request.headers.get('authorization') || '');
+  return m ? m[1] : null;
+}
+// 앱의 쓰기 요청: 토큰을 가졌거나, 로그인 코드를 바꾸는 요청(코드 + 검증값이 있어야 함)이거나, 미리보기 시험 로그인
+function appWrite(request, path) {
+  return !!appOrigin(request) && (request.headers.get('content-type') || '').toLowerCase().startsWith('application/json')
+    && (!!bearer(request) || path === '/api/app/token' || path === '/api/dev/login');
+}
+const sessionToken = request => appOrigin(request) ? bearer(request) : readCookie(request, COOKIE);
+
+const APP_CODE_MS = 2 * 60000;
+async function appCode(env, provider, rawSubject, termsVer, challenge, now = Date.now()) {
+  const userId = await loginUser(env, provider, rawSubject, termsVer, now);
+  const key = await secret(env, 'SUBJECT_KEY');
+  const payload = b64url(enc.encode(JSON.stringify({ u: userId, c: challenge, e: now + APP_CODE_MS })));
+  return payload + '.' + b64url(await hmacRaw(key, 'app-login:' + payload));
+}
+export { appCode as appCodeForTest };
+// POST /api/app/token { code, verifier } → { token }. 코드는 2분만 살고, 로그인을 시작한 앱만 검증값을 안다
+async function appToken(request, env, now = Date.now()) {
+  let body = null;
+  try { body = JSON.parse((await request.text()).slice(0, 2000)); } catch (e) {}
+  const code = body && typeof body.code === 'string' ? body.code : '', verifier = body && typeof body.verifier === 'string' ? body.verifier : '';
+  const [payload, sig] = code.split('.');
+  const key = await secret(env, 'SUBJECT_KEY');
+  if (!payload || !sig || !verifier || !key || key.length < 32 || sig !== b64url(await hmacRaw(key, 'app-login:' + payload))) return json({ error: 'code' }, 400);
+  let c = null;
+  try { c = JSON.parse(atob(payload.replace(/-/g, '+').replace(/_/g, '/'))); } catch (e) {}
+  const challenge = b64url(new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(verifier))));
+  if (!c || !(c.e > now) || c.c !== challenge) return json({ error: 'code' }, 400);
+  if (!await env.DB.prepare('SELECT id FROM users WHERE id = ?').bind(c.u).first()) return json({ error: 'code' }, 400);
+  return json({ token: await createSession(env, c.u, now) });
+}
 
 // Workers Rate Limiting(wrangler.jsonc 의 ratelimits). 지역마다 따로 세는 느슨한 한도라 폭주만 막는다. 바인딩이 없으면(시험·로컬) 통과
 async function allow(rl, key) {
@@ -54,12 +104,12 @@ async function route(request, env, url) {
   const fromServer = p === '/api/paddle/webhook' || p === '/api/auth/facebook/deletion';
   if (ip && !fromServer && !await allow(env.RL_IP, 'ip:' + ip)) return tooMany();
   // 로그인 시도: IP 마다 더 좁게
-  if (ip && (/^\/api\/auth\/(google|facebook)\/(start|callback)$/.test(p) || p === '/api/dev/login') && !await allow(env.RL_AUTH, 'auth:' + ip)) return tooMany();
+  if (ip && (/^\/api\/auth\/(google|facebook)\/(start|callback)$/.test(p) || p === '/api/dev/login' || p === '/api/app/token') && !await allow(env.RL_AUTH, 'auth:' + ip)) return tooMany();
   if (p === '/api/health' && m === 'GET') return json({ ok: true, env: env.APP_ENV || 'local', db: !!env.DB, login: env.SUBJECT_KEY ? Object.keys(PROVIDERS).filter(k => PROVIDERS[k].configured(env)) : [] });
   const a = p.match(/^\/api\/auth\/(google|facebook)\/(start|callback)$/);
   if (a && m === 'GET') {
     if (!env.DB) return json({ error: 'no-db' }, 503);
-    return a[2] === 'start' ? authStart(request, env, url, a[1]) : authCallback(request, env, url, a[1], loginDone);
+    return a[2] === 'start' ? authStart(request, env, url, a[1]) : authCallback(request, env, url, a[1], loginDone, fetch, appCode);
   }
   // Facebook 이 서버에서 직접 보내는 요청이라 같은 사이트 확인을 하지 않는다(대신 앱 비밀값 서명을 확인)
   if (p === '/api/auth/facebook/deletion' && m === 'POST') return facebookDeletion(request, env, url);
@@ -67,9 +117,10 @@ async function route(request, env, url) {
   if (p === '/api/paddle/webhook' && m === 'POST') return env.DB ? paddleWebhook(request, env) : json({ error: 'no-db' }, 503);
   if (p === '/api/billing/config' && m === 'GET') return billingConfig(env);
   if (p === '/api/auth/facebook/deletion-status' && m === 'GET') return json({ status: 'deleted', code: url.searchParams.get('code') || '' });
-  if (m !== 'GET' && m !== 'HEAD' && !sameOrigin(request, url)) return json({ error: 'origin' }, 403);
+  if (m !== 'GET' && m !== 'HEAD' && !sameOrigin(request, url) && !appWrite(request, p)) return json({ error: 'origin' }, 403);
   if (p === '/api/dev/login' && m === 'POST') return devLogin(request, env, url);
   if (!env.DB) return json({ error: 'no-db' }, 503);
+  if (p === '/api/app/token' && m === 'POST') return appToken(request, env);
   if (p === '/api/me' && m === 'GET') return me(request, env);
   if (p === '/api/me/nickname' && m === 'POST') return setNickname(request, env);
   if (p === '/api/auth/logout' && m === 'POST') return logout(request, env);
@@ -117,7 +168,7 @@ export async function createSession(env, userId, now = Date.now()) {
 }
 // 세션과 사용자를 한 번에 읽는다(요청당 D1 읽기 최소). 남은 기간이 절반 이하일 때만 늘린다(매 요청 쓰기 금지).
 export async function getUser(request, env, now = Date.now()) {
-  const token = readCookie(request, COOKIE);
+  const token = sessionToken(request);
   if (!token || token.length > 100) return null;
   const h = await sha256(token);
   const row = await env.DB.prepare('SELECT u.id, u.rev, u.mig, u.trial_ends_at, u.last_active_at, u.terms_ver, u.nickname, u.nick_key, u.dev, u.kv_rows, u.kv_bytes, u.kv_checked_at, u.wr_day, u.wr_rows, s.expires_at, b.paddle_sub_id, b.paddle_customer_id, b.status AS sub_status, b.period_end, b.cancel_at FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN subscriptions b ON b.user_id = u.id WHERE s.id_hash = ? AND s.expires_at > ?')
@@ -165,6 +216,7 @@ async function devLogin(request, env, url) {
   const now = Date.now(), id = crypto.randomUUID();
   await env.DB.prepare('INSERT INTO users (id, created_at, trial_ends_at) VALUES (?, ?, ?)').bind(id, now, now + TRIAL_DAYS * DAY).run();
   const token = await createSession(env, id, now);
+  if (appOrigin(request)) return json({ userId: id, token });   // 앱은 토큰으로
   return json({ userId: id }, 200, { 'set-cookie': sessionCookie(token, SESSION_DAYS * 86400) });
 }
 
@@ -178,6 +230,11 @@ export async function subjectId(env, provider, raw) {
   return [...await hmacRaw(key, provider + ':' + raw)].map(b => b.toString(16).padStart(2, '0')).join('');
 }
 export async function loginDone(env, provider, rawSubject, termsVer = null, now = Date.now()) {
+  const userId = await loginUser(env, provider, rawSubject, termsVer, now);
+  return sessionCookie(await createSession(env, userId, now), SESSION_DAYS * 86400);
+}
+// 공급자 ID 로 계정을 찾거나 만든다(웹·앱 공통)
+async function loginUser(env, provider, rawSubject, termsVer, now) {
   const subject = await subjectId(env, provider, rawSubject);
   let row = await env.DB.prepare('SELECT user_id FROM identities WHERE provider = ? AND subject = ?').bind(provider, subject).first();
   let userId = row && row.user_id;
@@ -190,7 +247,7 @@ export async function loginDone(env, provider, rawSubject, termsVer = null, now 
   } else if (termsVer) {   // 새 약관에 동의하고 다시 로그인하면 버전만 올린다
     await env.DB.prepare('UPDATE users SET terms_ver = ? WHERE id = ? AND (terms_ver IS NULL OR terms_ver < ?)').bind(termsVer, userId, termsVer).run();
   }
-  return sessionCookie(await createSession(env, userId, now), SESSION_DAYS * 86400);
+  return userId;
 }
 // 계정과 서버의 학습 자료·세션을 모두 지운다(ON DELETE CASCADE). 이 기기의 로컬 자료는 그대로.
 // 3단계: 구독이 있으면 결제사에서 먼저 해지한 뒤 지운다.
@@ -260,7 +317,7 @@ async function setNickname(request, env) {
 }
 
 async function logout(request, env) {
-  const token = readCookie(request, COOKIE);
+  const token = sessionToken(request);
   if (token) await env.DB.prepare('DELETE FROM sessions WHERE id_hash = ?').bind(await sha256(token)).run();
   return json({ ok: true }, 200, { 'set-cookie': sessionCookie('', 0) });
 }

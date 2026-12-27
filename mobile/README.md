@@ -17,7 +17,14 @@ GitHub 의 Actions → "휴대폰 앱 시험판" 실행에서 `unstolen-android-
 
 Xcode 에서 Signing 의 Team 을 본인 Apple ID 로 고르고 연결한 아이폰에서 실행한다. 무료 Apple ID 는 7일 뒤 다시 설치해야 한다.
 
+## 로그인 (안드로이드)
+
+기기 브라우저에서 Google 로그인한 뒤 앱 주소(`com.unstolenclassics.app://login`)로 돌아온다(앱 안 웹 화면은 Google 이 막음). 서버는 `worker/` 의 `/api/app/token` 과 앱 출처용 CORS·Bearer. 앱에서는 팔지 않는다(구독 단추 없음, 웹 구독자는 Pro 동기화를 쓴다).
+
+- 기본 서버는 브랜치 미리보기(시험 DB). 실제 계정으로 쓰려면 서버 변경을 운영에 올리고 `APP_SERVER=https://unstolenclassics.com node build.mjs` 로 만든다(workflow 의 `APP_SERVER`)
+- 미리보기에서 Google 로그인을 쓰려면 Google 콘솔의 승인된 리디렉션 URI 에 `<미리보기 주소>/api/auth/google/callback` 이 있어야 한다. 없으면 앱의 "시험 계정으로 로그인"(미리보기 전용)
+
 ## 시험판에서 아직 안 되는 것
 
-- 로그인·동기화·구독(앱에서는 숨김), 워크시트 인쇄
+- 구독 결제, 아이폰 로그인(애플 로그인이 함께 필요해 숨김), 워크시트 인쇄
 - 스토어 등록 전에 정할 것: 앱 ID(`com.unstolenclassics.app`), 데이터 크기(지금 약 600MB, 앱에 전부 담음)

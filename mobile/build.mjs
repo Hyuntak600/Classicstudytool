@@ -31,6 +31,7 @@ const vendor = {
   'capacitor.js': '@capacitor/core/dist/capacitor.js',
   'synapse.js': '@capacitor/synapse/dist/synapse.js',
   'plugin-app.js': '@capacitor/app/dist/plugin.js',
+  'plugin-browser.js': '@capacitor/browser/dist/plugin.js',
   'plugin-filesystem.js': '@capacitor/filesystem/dist/plugin.js',
   'plugin-share.js': '@capacitor/share/dist/plugin.js',
 };
@@ -39,14 +40,20 @@ for (const [to, from] of Object.entries(vendor)) fs.copyFileSync(path.join(HERE,
 fs.appendFileSync(path.join(OUT, 'app', 'synapse.js'), '\nwindow.synapse = window.outsystemsSynapse;\n');
 for (const f of ['app.css', 'app.js', 'early.js']) fs.copyFileSync(path.join(HERE, 'src', f), path.join(OUT, 'app', f));
 
+// 로그인·동기화 서버. 지금은 브랜치 미리보기(시험 DB). 서버 변경을 운영에 올린 뒤에는 APP_SERVER=https://unstolenclassics.com 으로 만든다
+const SERVER = (process.env.APP_SERVER || 'https://app-phone-trial-classicstudytool.hyuntaks.workers.dev').replace(/\/+$/, '');
+const TEST = /\.workers\.dev$/.test(new URL(SERVER).hostname);
+fs.writeFileSync(path.join(OUT, 'app', 'config.js'), `window.__SJ_SERVER=${JSON.stringify(SERVER)};window.__SJ_TEST_LOGIN=${TEST};\n`);
+console.log('로그인 서버: ' + SERVER);
+
 const shellPath = path.join(OUT, 'shell.html');
 let shell = fs.readFileSync(shellPath, 'utf8');
 // 앱은 version.json 새 버전 확인을 하지 않는다(파일이 앱 안에 있음)
 shell = shell.replace(/window\.__SJ_BUILD='[^']*'/, "window.__SJ_BUILD='dev'");
 const headAt = shell.indexOf('<meta name="viewport"');
 if (headAt < 0) throw new Error('shell.html 에서 viewport 자리를 찾지 못했습니다');
-shell = shell.slice(0, headAt) + '<script src="app/early.js"></script>\n' + shell.slice(headAt);
-const tail = ['capacitor', 'synapse', 'plugin-app', 'plugin-filesystem', 'plugin-share', 'app'].map((n) => `<script src="app/${n}.js"></script>`).join('\n');
+shell = shell.slice(0, headAt) + '<script src="app/config.js"></script>\n<script src="app/early.js"></script>\n' + shell.slice(headAt);
+const tail = ['capacitor', 'synapse', 'plugin-app', 'plugin-browser', 'plugin-filesystem', 'plugin-share', 'app'].map((n) => `<script src="app/${n}.js"></script>`).join('\n');
 const bodyAt = shell.lastIndexOf('</body>');
 if (bodyAt < 0) throw new Error('shell.html 에 </body> 가 없습니다');
 shell = shell.slice(0, bodyAt) + '<link rel="stylesheet" href="app/app.css">\n' + tail + '\n' + shell.slice(bodyAt);
