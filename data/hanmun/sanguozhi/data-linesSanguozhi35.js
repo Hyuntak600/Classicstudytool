@@ -27578,863 +27578,1623 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi35'] = [
  },
  {
   "ref": "정사삼국지 35권.159",
-  "trans": "",
+  "trans": "제갈량의 아우 제갈균은 벼슬이 장수교위에 이르렀다.",
   "words": [
    {
-    "g": "亮"
+    "g": "亮",
+    "pos": "고유명사",
+    "lemma": "亮",
+    "pinyin": "Liàng",
+    "kr_reading": "밝을 량",
+    "syntax": "[NP [MOD 亮] 弟] 관형어다.",
+    "meaning": "제갈량의",
+    "background": "가족 기록이 시작된다.",
+    "etymology": "《說文解字》(설문해자)에 별도 두목이 없고 諒과 통용되다가 고대 비문에서 명석함의 인명으로 굳었다. 《廣韻》(광운)은 거성 漾운으로 수록한다.",
+    "simplified": "亮"
    },
    {
-    "g": "弟"
+    "g": "弟",
+    "pos": "명사",
+    "lemma": "弟",
+    "pinyin": "dì",
+    "kr_reading": "아우 제",
+    "syntax": "[NP 亮弟 [APP 均]] 친족 명사다.",
+    "meaning": "아우",
+    "background": "융중에서 함께 살던 동생이다.",
+    "etymology": "《說文解字》(설문해자)는 끈을 차례로 감은 모양(𢎘)에서 차서·아우의 뜻이 나왔다고 풀이한다. Baxter-Sagart는 상고음 *lˤəjʔ를 재구한다.",
+    "simplified": "弟"
    },
    {
-    "g": "均，"
+    "g": "均，",
+    "pos": "고유명사",
+    "lemma": "均",
+    "pinyin": "Jūn",
+    "kr_reading": "고를 균",
+    "syntax": "[S [SUBJ 均]] 주어다.",
+    "meaning": "제갈균",
+    "background": "촉에서 벼슬하였다.",
+    "etymology": "土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 여기서는 제갈량의 아우 이름이다.",
+    "simplified": "均"
    },
    {
-    "g": "官"
+    "g": "官",
+    "pos": "명사",
+    "lemma": "官",
+    "pinyin": "guān",
+    "kr_reading": "벼슬 관",
+    "syntax": "[S [SUBJ 官]] 주어 구실을 하는 명사다.",
+    "meaning": "벼슬",
+    "background": "관직 경력이다.",
+    "etymology": "집(宀) 아래 군대의 주둔지를 뜻하는 글자가 있는 모양으로 관청을 뜻한다.",
+    "simplified": "官"
    },
    {
-    "g": "至"
+    "g": "至",
+    "pos": "동사",
+    "lemma": "至",
+    "pinyin": "zhì",
+    "kr_reading": "이를 지",
+    "syntax": "[VP [V 至] [OBJ 長水校尉]] 동사다.",
+    "meaning": "이르다",
+    "background": "최고 관직이다.",
+    "etymology": "화살이 땅에 날아와 꽂힌 모습을 그린 상형자이다. 화살촉이 땅에 닿아 멈춘 순간을 형상화하여 '이르다, 도달하다'라는 뜻을 나타낸 것으로 해석된다. 이후 공간적 도달뿐 아니라 시간적·서열적 도달, 즉 '어떤 시점이나 순서에 이르다'라는 뜻으로도 폭넓게 확장되어 쓰인다.",
+    "simplified": "至"
    },
    {
-    "g": "長"
-   },
-   {
-    "g": "水"
-   },
-   {
-    "g": "校"
-   },
-   {
-    "g": "尉。"
+    "g": "長水校尉。",
+    "pos": "명사",
+    "lemma": "長水校尉",
+    "pinyin": "Chángshuǐ xiàowèi",
+    "kr_reading": "길 장, 물 수, 학교 교, 벼슬 위",
+    "syntax": "[VP 至 [OBJ 長水校尉]] 목적어다.",
+    "meaning": "장수교위",
+    "background": "금위 부대의 장이다.",
+    "etymology": "수도 주둔군을 지휘하는 오교위의 하나다. 長水는 지명에서 왔다.",
+    "simplified": "长水校尉"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.160",
-  "trans": "",
+  "trans": "제갈량의 아들 제갈첨이 작위를 이었다.",
   "words": [
    {
-    "g": "亮"
+    "g": "亮",
+    "pos": "고유명사",
+    "lemma": "亮",
+    "pinyin": "Liàng",
+    "kr_reading": "밝을 량",
+    "syntax": "[NP [MOD 亮] 子] 관형어다.",
+    "meaning": "제갈량의",
+    "background": "후사 기록이다.",
+    "etymology": "《說文解字》(설문해자)에 별도 두목이 없고 諒과 통용되다가 고대 비문에서 명석함의 인명으로 굳었다. 《廣韻》(광운)은 거성 漾운으로 수록한다.",
+    "simplified": "亮"
    },
    {
-    "g": "子"
+    "g": "子",
+    "pos": "명사",
+    "lemma": "子",
+    "pinyin": "zǐ",
+    "kr_reading": "아들 자",
+    "syntax": "[NP 亮子 [APP 瞻]] 친족 명사다.",
+    "meaning": "아들",
+    "background": "늦게 얻은 친아들이다.",
+    "etymology": "子는 포대기에 싸인 어린아이의 상형자로 《說文解字》(설문해자)에 수록되었다.",
+    "simplified": "子"
    },
    {
-    "g": "瞻，"
+    "g": "瞻，",
+    "pos": "고유명사",
+    "lemma": "瞻",
+    "pinyin": "Zhān",
+    "kr_reading": "볼 첨",
+    "syntax": "[S [SUBJ 瞻]] 주어다.",
+    "meaning": "제갈첨",
+    "background": "263년 면죽에서 전사한다.",
+    "etymology": "目을 뜻으로, 詹을 소리로 한 글자로 ‘우러러봄’을 뜻한다. 여기서는 제갈량의 아들 이름이다.",
+    "simplified": "瞻"
    },
    {
-    "g": "嗣"
-   },
-   {
-    "g": "爵。"
+    "g": "嗣爵。",
+    "pos": "동사",
+    "lemma": "嗣爵",
+    "pinyin": "sìjué",
+    "kr_reading": "이을 사, 벼슬 작",
+    "syntax": "[VP [V 嗣] [OBJ 爵]] 동사구다.",
+    "meaning": "작위를 잇다",
+    "background": "무향후 작위다.",
+    "etymology": "嗣(잇다)와 爵(술잔에서 ‘작위’)의 결합으로 ‘작위를 잇다’를 뜻한다.",
+    "simplified": "嗣爵"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.161",
-  "trans": "",
+  "trans": "《제갈씨집》 목록.",
   "words": [
    {
-    "g": "諸"
+    "g": "諸葛氏集",
+    "pos": "고유명사",
+    "lemma": "諸葛氏集",
+    "pinyin": "Zhūgě shì jí",
+    "kr_reading": "모두 제, 칡 갈, 성씨 씨, 모을 집",
+    "syntax": "[NP [MOD 諸葛氏集] 目錄] 관형어다.",
+    "meaning": "《제갈씨집》",
+    "background": "진수가 편찬한 문집이다.",
+    "etymology": "제갈씨의 글을 모은 문집 이름이다.",
+    "simplified": "诸葛氏集"
    },
    {
-    "g": "葛"
-   },
-   {
-    "g": "氏"
-   },
-   {
-    "g": "集"
-   },
-   {
-    "g": "目"
-   },
-   {
-    "g": "錄"
+    "g": "目錄",
+    "pos": "명사",
+    "lemma": "目錄",
+    "pinyin": "mùlù",
+    "kr_reading": "눈 목, 기록할 록",
+    "syntax": "[NP [HEAD 目錄]] 표제어다.",
+    "meaning": "목록",
+    "background": "이하 24편의 차례다.",
+    "etymology": "目(눈, 조목)과 錄(기록)의 결합으로 조목을 적은 차례를 뜻한다.",
+    "simplified": "目录"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.162",
-  "trans": "",
+  "trans": "개부작목 제1, 권제 제2, 남정 제3,",
   "words": [
    {
-    "g": "開"
+    "g": "開府作牧",
+    "pos": "명사",
+    "lemma": "開府作牧",
+    "pinyin": "kāifǔ zuòmù",
+    "kr_reading": "열 개, 마을 부, 지을 작, 칠 목",
+    "syntax": "[NP 開府作牧 [NUM 第一]] 편 제목이다.",
+    "meaning": "‘개부작목’편",
+    "background": "승상부와 익주목에 관한 글이다.",
+    "etymology": "문집의 편 이름으로 ‘관부를 열고 주목이 됨’을 뜻한다. 牧은 소를 치는 모양에서 지방 장관이 되었다.",
+    "simplified": "开府作牧"
    },
    {
-    "g": "府"
+    "g": "第一",
+    "pos": "수사",
+    "lemma": "第一",
+    "pinyin": "dì-yī",
+    "kr_reading": "차례 제, 한 일",
+    "syntax": "[NumP 第一] 후치 서수다.",
+    "meaning": "제1",
+    "background": "첫 편이다.",
+    "etymology": "第(대쪽의 차례)를 수사 앞에 붙여 서수를 만든 것이다.",
+    "simplified": "第一"
    },
    {
-    "g": "作"
+    "g": "權制",
+    "pos": "명사",
+    "lemma": "權制",
+    "pinyin": "quánzhì",
+    "kr_reading": "권세 권, 억제할 제",
+    "syntax": "[NP 權制 [NUM 第二]] 편 제목이다.",
+    "meaning": "‘권제’편",
+    "background": "임시 제도에 관한 글이다.",
+    "etymology": "權(저울추, 임기응변)과 制(제도)의 결합으로 때에 맞춘 제도를 뜻한다.",
+    "simplified": "权制"
    },
    {
-    "g": "牧"
+    "g": "第二",
+    "pos": "수사",
+    "lemma": "第二",
+    "pinyin": "dì-èr",
+    "kr_reading": "차례 제, 두 이",
+    "syntax": "[NumP 第二] 후치 서수다.",
+    "meaning": "제2",
+    "background": "둘째 편이다.",
+    "etymology": "서수 접두사 第와 二의 결합이다.",
+    "simplified": "第二"
    },
    {
-    "g": "第"
+    "g": "南征",
+    "pos": "명사",
+    "lemma": "南征",
+    "pinyin": "nánzhēng",
+    "kr_reading": "남녘 남, 칠 정",
+    "syntax": "[NP 南征 [NUM 第三]] 편 제목이다.",
+    "meaning": "‘남정’편",
+    "background": "남중 정벌에 관한 글이다.",
+    "etymology": "南(남쪽)과 征(정벌)의 결합이다.",
+    "simplified": "南征"
    },
    {
-    "g": "一"
-   },
-   {
-    "g": "權"
-   },
-   {
-    "g": "制"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "南"
-   },
-   {
-    "g": "征"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "三"
+    "g": "第三",
+    "pos": "수사",
+    "lemma": "第三",
+    "pinyin": "dì-sān",
+    "kr_reading": "차례 제, 석 삼",
+    "syntax": "[NumP 第三] 후치 서수다.",
+    "meaning": "제3",
+    "background": "셋째 편이다.",
+    "etymology": "서수 접두사 第와 三의 결합이다.",
+    "simplified": "第三"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.163",
-  "trans": "",
+  "trans": "북출 제4, 계산 제5, 훈려 제6,",
   "words": [
    {
-    "g": "北"
+    "g": "北出",
+    "pos": "명사",
+    "lemma": "北出",
+    "pinyin": "běichū",
+    "kr_reading": "북녘 북, 날 출",
+    "syntax": "[NP 北出 [NUM 第四]] 편 제목이다.",
+    "meaning": "‘북출’편",
+    "background": "북벌에 관한 글이다.",
+    "etymology": "北(두 사람이 등진 모양)과 出의 결합으로 북쪽 출정을 뜻한다.",
+    "simplified": "北出"
    },
    {
-    "g": "出"
+    "g": "第四",
+    "pos": "수사",
+    "lemma": "第四",
+    "pinyin": "dì-sì",
+    "kr_reading": "차례 제, 넉 사",
+    "syntax": "[NumP 第四] 후치 서수다.",
+    "meaning": "제4",
+    "background": "넷째 편이다.",
+    "etymology": "서수 접두사 第와 四의 결합이다.",
+    "simplified": "第四"
    },
    {
-    "g": "第"
+    "g": "計算",
+    "pos": "명사",
+    "lemma": "計算",
+    "pinyin": "jìsuàn",
+    "kr_reading": "셀 계, 셈 산",
+    "syntax": "[NP 計算 [NUM 第五]] 편 제목이다.",
+    "meaning": "‘계산’편",
+    "background": "계책에 관한 글이다.",
+    "etymology": "計(말로 셈)와 算(산가지로 셈)을 겹친 낱말로 계책과 헤아림을 뜻한다.",
+    "simplified": "计算"
    },
    {
-    "g": "四"
+    "g": "第五",
+    "pos": "수사",
+    "lemma": "第五",
+    "pinyin": "dì-wǔ",
+    "kr_reading": "차례 제, 다섯 오",
+    "syntax": "[NumP 第五] 후치 서수다.",
+    "meaning": "제5",
+    "background": "다섯째 편이다.",
+    "etymology": "서수 접두사 第와 五의 결합이다.",
+    "simplified": "第五"
    },
    {
-    "g": "計"
+    "g": "訓厲",
+    "pos": "명사",
+    "lemma": "訓厲",
+    "pinyin": "xùnlì",
+    "kr_reading": "가르칠 훈, 갈 려",
+    "syntax": "[NP 訓厲 [NUM 第六]] 편 제목이다.",
+    "meaning": "‘훈려’편",
+    "background": "훈계와 격려의 글이다.",
+    "etymology": "訓(가르침)과 厲(갈고 북돋움)의 결합으로 훈계와 격려를 뜻한다.",
+    "simplified": "训厉"
    },
    {
-    "g": "算"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "五"
-   },
-   {
-    "g": "訓"
-   },
-   {
-    "g": "厲"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "六"
+    "g": "第六",
+    "pos": "수사",
+    "lemma": "第六",
+    "pinyin": "dì-liù",
+    "kr_reading": "차례 제, 여섯 륙",
+    "syntax": "[NumP 第六] 후치 서수다.",
+    "meaning": "제6",
+    "background": "여섯째 편이다.",
+    "etymology": "서수 접두사 第와 六의 결합이다.",
+    "simplified": "第六"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.164",
-  "trans": "",
+  "trans": "종핵 상 제7, 종핵 하 제8, 잡언 상 제9,",
   "words": [
    {
-    "g": "綜"
+    "g": "綜覈",
+    "pos": "명사",
+    "lemma": "綜覈",
+    "pinyin": "zōnghé",
+    "kr_reading": "모을 종, 핵실할 핵",
+    "syntax": "[NP 綜覈 上] 편 제목이다.",
+    "meaning": "‘종핵’편",
+    "background": "사실을 따져 살피는 글이다.",
+    "etymology": "綜(실을 모아 엮음)과 覈(속을 따져 살핌)의 결합으로 총괄해 사실을 따짐이다.",
+    "simplified": "综核"
    },
    {
-    "g": "覈"
+    "g": "上",
+    "pos": "방위사",
+    "lemma": "上",
+    "pinyin": "shàng",
+    "kr_reading": "위 상",
+    "syntax": "[NP 綜覈 [MOD 上]] 분권 표시다.",
+    "meaning": "상",
+    "background": "앞부분이다.",
+    "etymology": "기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 책의 상편을 가리키기도 한다.",
+    "simplified": "上"
    },
    {
-    "g": "上"
+    "g": "第七",
+    "pos": "수사",
+    "lemma": "第七",
+    "pinyin": "dì-qī",
+    "kr_reading": "차례 제, 일곱 칠",
+    "syntax": "[NumP 第七] 후치 서수다.",
+    "meaning": "제7",
+    "background": "일곱째 편이다.",
+    "etymology": "서수 접두사 第와 七의 결합이다.",
+    "simplified": "第七"
    },
    {
-    "g": "第"
+    "g": "綜覈",
+    "pos": "명사",
+    "lemma": "綜覈",
+    "pinyin": "zōnghé",
+    "kr_reading": "모을 종, 핵실할 핵",
+    "syntax": "[NP 綜覈 下] 편 제목이다.",
+    "meaning": "‘종핵’편",
+    "background": "같은 주제의 뒷부분이다.",
+    "etymology": "綜(실을 모아 엮음)과 覈(속을 따져 살핌)의 결합으로 총괄해 사실을 따짐이다.",
+    "simplified": "综核"
    },
    {
-    "g": "七"
+    "g": "下",
+    "pos": "방위사",
+    "lemma": "下",
+    "pinyin": "xià",
+    "kr_reading": "아래 하",
+    "syntax": "[NP 綜覈 [MOD 下]] 분권 표시다.",
+    "meaning": "하",
+    "background": "뒷부분이다.",
+    "etymology": "기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 하편을 가리키기도 한다.",
+    "simplified": "下"
    },
    {
-    "g": "綜"
+    "g": "第八",
+    "pos": "수사",
+    "lemma": "第八",
+    "pinyin": "dì-bā",
+    "kr_reading": "차례 제, 여덟 팔",
+    "syntax": "[NumP 第八] 후치 서수다.",
+    "meaning": "제8",
+    "background": "여덟째 편이다.",
+    "etymology": "서수 접두사 第와 八의 결합이다.",
+    "simplified": "第八"
    },
    {
-    "g": "覈"
+    "g": "雜言",
+    "pos": "명사",
+    "lemma": "雜言",
+    "pinyin": "záyán",
+    "kr_reading": "섞일 잡, 말씀 언",
+    "syntax": "[NP 雜言 上] 편 제목이다.",
+    "meaning": "‘잡언’편",
+    "background": "여러 말을 모은 것이다.",
+    "etymology": "雜(섞임)과 言의 결합으로 여러 가지 말을 모은 것이다.",
+    "simplified": "杂言"
    },
    {
-    "g": "下"
+    "g": "上",
+    "pos": "방위사",
+    "lemma": "上",
+    "pinyin": "shàng",
+    "kr_reading": "위 상",
+    "syntax": "[NP 雜言 [MOD 上]] 분권 표시다.",
+    "meaning": "상",
+    "background": "앞부분이다.",
+    "etymology": "기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 책의 상편을 가리키기도 한다.",
+    "simplified": "上"
    },
    {
-    "g": "第"
-   },
-   {
-    "g": "八"
-   },
-   {
-    "g": "雜"
-   },
-   {
-    "g": "言"
-   },
-   {
-    "g": "上"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "九"
+    "g": "第九",
+    "pos": "수사",
+    "lemma": "第九",
+    "pinyin": "dì-jiǔ",
+    "kr_reading": "차례 제, 아홉 구",
+    "syntax": "[NumP 第九] 후치 서수다.",
+    "meaning": "제9",
+    "background": "아홉째 편이다.",
+    "etymology": "서수 접두사 第와 九의 결합이다.",
+    "simplified": "第九"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.165",
-  "trans": "",
+  "trans": "잡언 제10, 귀화 제11, 병요 제12,",
   "words": [
    {
-    "g": "雜"
+    "g": "雜言",
+    "pos": "명사",
+    "lemma": "雜言",
+    "pinyin": "záyán",
+    "kr_reading": "섞일 잡, 말씀 언",
+    "syntax": "[NP 雜言 [NUM 第十]] 편 제목이다.",
+    "meaning": "‘잡언’편",
+    "background": "앞 편의 이어지는 부분이다.",
+    "etymology": "雜(섞임)과 言의 결합으로 여러 가지 말을 모은 것이다.",
+    "simplified": "杂言"
    },
    {
-    "g": "言"
+    "g": "第十",
+    "pos": "수사",
+    "lemma": "第十",
+    "pinyin": "dì-shí",
+    "kr_reading": "차례 제, 열 십",
+    "syntax": "[NumP 第十] 후치 서수다.",
+    "meaning": "제10",
+    "background": "열째 편이다.",
+    "etymology": "서수 접두사 第와 十의 결합이다.",
+    "simplified": "第十"
    },
    {
-    "g": "第"
+    "g": "貴和",
+    "pos": "명사",
+    "lemma": "貴和",
+    "pinyin": "guìhé",
+    "kr_reading": "귀할 귀, 화할 화",
+    "syntax": "[NP 貴和 [NUM 第十一]] 편 제목이다.",
+    "meaning": "‘귀화’편",
+    "background": "화합을 귀히 여기는 글이다.",
+    "etymology": "貴(귀하게 여기다)와 和(화합)의 결합이다. 《논어》의 和爲貴를 떠올리게 한다.",
+    "simplified": "贵和"
    },
    {
-    "g": "十"
+    "g": "第十一",
+    "pos": "수사",
+    "lemma": "第十一",
+    "pinyin": "dì-shíyī",
+    "kr_reading": "차례 제, 열 십, 한 일",
+    "syntax": "[NumP 第十一] 후치 서수다.",
+    "meaning": "제11",
+    "background": "열한째 편이다.",
+    "etymology": "서수 접두사 第와 十一의 결합이다.",
+    "simplified": "第十一"
    },
    {
-    "g": "貴"
+    "g": "兵要",
+    "pos": "명사",
+    "lemma": "兵要",
+    "pinyin": "bīngyào",
+    "kr_reading": "병사 병, 요긴할 요",
+    "syntax": "[NP 兵要 [NUM 第十二]] 편 제목이다.",
+    "meaning": "‘병요’편",
+    "background": "병법의 요점이다.",
+    "etymology": "兵(군사)과 要(허리, 요점)의 결합으로 병법의 요점이다.",
+    "simplified": "兵要"
    },
    {
-    "g": "和"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "一"
-   },
-   {
-    "g": "兵"
-   },
-   {
-    "g": "要"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "二"
+    "g": "第十二",
+    "pos": "수사",
+    "lemma": "第十二",
+    "pinyin": "dì-shí'èr",
+    "kr_reading": "차례 제, 열 십, 두 이",
+    "syntax": "[NumP 第十二] 후치 서수다.",
+    "meaning": "제12",
+    "background": "열두째 편이다.",
+    "etymology": "서수 접두사 第와 十二의 결합이다.",
+    "simplified": "第十二"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.166",
-  "trans": "",
+  "trans": "전운 제13, 여손권서 제14, 여제갈근서 제15,",
   "words": [
    {
-    "g": "傳"
+    "g": "傳運",
+    "pos": "명사",
+    "lemma": "傳運",
+    "pinyin": "chuányùn",
+    "kr_reading": "전할 전, 옮길 운",
+    "syntax": "[NP 傳運 [NUM 第十三]] 편 제목이다.",
+    "meaning": "‘전운’편",
+    "background": "수송에 관한 글이다.",
+    "etymology": "傳(전하다)과 運(옮기다)의 결합으로 물자 수송을 뜻한다.",
+    "simplified": "传运"
    },
    {
-    "g": "運"
+    "g": "第十三",
+    "pos": "수사",
+    "lemma": "第十三",
+    "pinyin": "dì-shísān",
+    "kr_reading": "차례 제, 열 십, 석 삼",
+    "syntax": "[NumP 第十三] 후치 서수다.",
+    "meaning": "제13",
+    "background": "열셋째 편이다.",
+    "etymology": "서수 접두사 第와 十三의 결합이다.",
+    "simplified": "第十三"
    },
    {
-    "g": "第"
+    "g": "與孫權書",
+    "pos": "명사",
+    "lemma": "與孫權書",
+    "pinyin": "yǔ Sūn Quán shū",
+    "kr_reading": "더불 여, 손자 손, 권세 권, 글 서",
+    "syntax": "[NP 與孫權書] 편 제목이다.",
+    "meaning": "‘손권에게 보낸 편지’",
+    "background": "외교 서한이다.",
+    "etymology": "‘손권에게 보낸 편지’라는 편 이름이다.",
+    "simplified": "与孙权书"
    },
    {
-    "g": "十"
+    "g": "第十四",
+    "pos": "수사",
+    "lemma": "第十四",
+    "pinyin": "dì-shísì",
+    "kr_reading": "차례 제, 열 십, 넉 사",
+    "syntax": "[NumP 第十四] 후치 서수다.",
+    "meaning": "제14",
+    "background": "열넷째 편이다.",
+    "etymology": "서수 접두사 第와 十四의 결합이다.",
+    "simplified": "第十四"
    },
    {
-    "g": "三"
+    "g": "與諸葛謹書",
+    "pos": "명사",
+    "lemma": "與諸葛謹書",
+    "pinyin": "yǔ Zhūgě Jǐn shū",
+    "kr_reading": "더불 여, 모두 제, 칡 갈, 삼갈 근, 글 서",
+    "syntax": "[NP 與諸葛謹書] 편 제목이다.",
+    "meaning": "‘제갈근에게 보낸 편지’",
+    "background": "오나라에서 벼슬한 형에게 보낸 글이다.",
+    "etymology": "‘제갈근에게 보낸 편지’라는 편 이름이다. 원문의 謹은 瑾을 적은 것이다.",
+    "simplified": "与诸葛谨书"
    },
    {
-    "g": "與"
-   },
-   {
-    "g": "孫"
-   },
-   {
-    "g": "權"
-   },
-   {
-    "g": "書"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "四"
-   },
-   {
-    "g": "與"
-   },
-   {
-    "g": "諸"
-   },
-   {
-    "g": "葛"
-   },
-   {
-    "g": "謹"
-   },
-   {
-    "g": "書"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "五"
+    "g": "第十五",
+    "pos": "수사",
+    "lemma": "第十五",
+    "pinyin": "dì-shíwǔ",
+    "kr_reading": "차례 제, 열 십, 다섯 오",
+    "syntax": "[NumP 第十五] 후치 서수다.",
+    "meaning": "제15",
+    "background": "열다섯째 편이다.",
+    "etymology": "서수 접두사 第와 十五의 결합이다.",
+    "simplified": "第十五"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.167",
-  "trans": "",
+  "trans": "여맹달서 제16, 폐이평 제17, 법검 상 제18,",
   "words": [
    {
-    "g": "與"
+    "g": "與孟達書",
+    "pos": "명사",
+    "lemma": "與孟達書",
+    "pinyin": "yǔ Mèng Dá shū",
+    "kr_reading": "더불 여, 맏 맹, 통달할 달, 글 서",
+    "syntax": "[NP 與孟達書] 편 제목이다.",
+    "meaning": "‘맹달에게 보낸 편지’",
+    "background": "위에 있던 맹달을 회유한 글이다.",
+    "etymology": "‘맹달에게 보낸 편지’라는 편 이름이다.",
+    "simplified": "与孟达书"
    },
    {
-    "g": "孟"
+    "g": "第十六",
+    "pos": "수사",
+    "lemma": "第十六",
+    "pinyin": "dì-shíliù",
+    "kr_reading": "차례 제, 열 십, 여섯 륙",
+    "syntax": "[NumP 第十六] 후치 서수다.",
+    "meaning": "제16",
+    "background": "열여섯째 편이다.",
+    "etymology": "서수 접두사 第와 十六의 결합이다.",
+    "simplified": "第十六"
    },
    {
-    "g": "達"
+    "g": "廢李平",
+    "pos": "명사",
+    "lemma": "廢李平",
+    "pinyin": "fèi Lǐ Píng",
+    "kr_reading": "폐할 폐, 오얏 리, 평평할 평",
+    "syntax": "[NP 廢李平] 편 제목이다.",
+    "meaning": "‘이평을 폐함’",
+    "background": "231년 군량 사건의 처분 문서다.",
+    "etymology": "‘이평을 폐함’이라는 편 이름이다. 李平은 이엄의 바꾼 이름이다.",
+    "simplified": "废李平"
    },
    {
-    "g": "書"
+    "g": "第十七",
+    "pos": "수사",
+    "lemma": "第十七",
+    "pinyin": "dì-shíqī",
+    "kr_reading": "차례 제, 열 십, 일곱 칠",
+    "syntax": "[NumP 第十七] 후치 서수다.",
+    "meaning": "제17",
+    "background": "열일곱째 편이다.",
+    "etymology": "서수 접두사 第와 十七의 결합이다.",
+    "simplified": "第十七"
    },
    {
-    "g": "第"
+    "g": "法檢",
+    "pos": "명사",
+    "lemma": "法檢",
+    "pinyin": "fǎjiǎn",
+    "kr_reading": "법 법, 검사할 검",
+    "syntax": "[NP 法檢 上] 편 제목이다.",
+    "meaning": "‘법검’편",
+    "background": "법 단속에 관한 글이다.",
+    "etymology": "法(법)과 檢(봉함을 살핌, 단속)의 결합으로 법의 단속 규정이다.",
+    "simplified": "法检"
    },
    {
-    "g": "十"
+    "g": "上",
+    "pos": "방위사",
+    "lemma": "上",
+    "pinyin": "shàng",
+    "kr_reading": "위 상",
+    "syntax": "[NP 法檢 [MOD 上]] 분권 표시다.",
+    "meaning": "상",
+    "background": "앞부분이다.",
+    "etymology": "기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 책의 상편을 가리키기도 한다.",
+    "simplified": "上"
    },
    {
-    "g": "六"
-   },
-   {
-    "g": "廢"
-   },
-   {
-    "g": "李"
-   },
-   {
-    "g": "平"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "七"
-   },
-   {
-    "g": "法"
-   },
-   {
-    "g": "檢"
-   },
-   {
-    "g": "上"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "八"
+    "g": "第十八",
+    "pos": "수사",
+    "lemma": "第十八",
+    "pinyin": "dì-shíbā",
+    "kr_reading": "차례 제, 열 십, 여덟 팔",
+    "syntax": "[NumP 第十八] 후치 서수다.",
+    "meaning": "제18",
+    "background": "열여덟째 편이다.",
+    "etymology": "서수 접두사 第와 十八의 결합이다.",
+    "simplified": "第十八"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.168",
-  "trans": "",
+  "trans": "법검 하 제19, 과령 상 제20, 과령 하 제21,",
   "words": [
    {
-    "g": "法"
+    "g": "法檢",
+    "pos": "명사",
+    "lemma": "法檢",
+    "pinyin": "fǎjiǎn",
+    "kr_reading": "법 법, 검사할 검",
+    "syntax": "[NP 法檢 下] 편 제목이다.",
+    "meaning": "‘법검’편",
+    "background": "법 단속의 뒷부분이다.",
+    "etymology": "法(법)과 檢(봉함을 살핌, 단속)의 결합으로 법의 단속 규정이다.",
+    "simplified": "法检"
    },
    {
-    "g": "檢"
+    "g": "下",
+    "pos": "방위사",
+    "lemma": "下",
+    "pinyin": "xià",
+    "kr_reading": "아래 하",
+    "syntax": "[NP 法檢 [MOD 下]] 분권 표시다.",
+    "meaning": "하",
+    "background": "뒷부분이다.",
+    "etymology": "기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 하편을 가리키기도 한다.",
+    "simplified": "下"
    },
    {
-    "g": "下"
+    "g": "第十九",
+    "pos": "수사",
+    "lemma": "第十九",
+    "pinyin": "dì-shíjiǔ",
+    "kr_reading": "차례 제, 열 십, 아홉 구",
+    "syntax": "[NumP 第十九] 후치 서수다.",
+    "meaning": "제19",
+    "background": "열아홉째 편이다.",
+    "etymology": "서수 접두사 第와 十九의 결합이다.",
+    "simplified": "第十九"
    },
    {
-    "g": "第"
+    "g": "科令",
+    "pos": "명사",
+    "lemma": "科令",
+    "pinyin": "kēlìng",
+    "kr_reading": "과목 과, 하여금 령",
+    "syntax": "[NP 科令 上] 편 제목이다.",
+    "meaning": "‘과령’편",
+    "background": "법령 조목이다.",
+    "etymology": "科(조목)와 令(명령)의 결합으로 조목별 법령이다.",
+    "simplified": "科令"
    },
    {
-    "g": "十"
+    "g": "上",
+    "pos": "방위사",
+    "lemma": "上",
+    "pinyin": "shàng",
+    "kr_reading": "위 상",
+    "syntax": "[NP 科令 [MOD 上]] 분권 표시다.",
+    "meaning": "상",
+    "background": "앞부분이다.",
+    "etymology": "기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 책의 상편을 가리키기도 한다.",
+    "simplified": "上"
    },
    {
-    "g": "九"
+    "g": "第二十",
+    "pos": "수사",
+    "lemma": "第二十",
+    "pinyin": "dì-èrshí",
+    "kr_reading": "차례 제, 두 이, 열 십",
+    "syntax": "[NumP 第二十] 후치 서수다.",
+    "meaning": "제20",
+    "background": "스무째 편이다.",
+    "etymology": "서수 접두사 第와 二十의 결합이다.",
+    "simplified": "第二十"
    },
    {
-    "g": "科"
+    "g": "科令",
+    "pos": "명사",
+    "lemma": "科令",
+    "pinyin": "kēlìng",
+    "kr_reading": "과목 과, 하여금 령",
+    "syntax": "[NP 科令 下] 편 제목이다.",
+    "meaning": "‘과령’편",
+    "background": "법령의 뒷부분이다.",
+    "etymology": "科(조목)와 令(명령)의 결합으로 조목별 법령이다.",
+    "simplified": "科令"
    },
    {
-    "g": "令"
+    "g": "下",
+    "pos": "방위사",
+    "lemma": "下",
+    "pinyin": "xià",
+    "kr_reading": "아래 하",
+    "syntax": "[NP 科令 [MOD 下]] 분권 표시다.",
+    "meaning": "하",
+    "background": "뒷부분이다.",
+    "etymology": "기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 하편을 가리키기도 한다.",
+    "simplified": "下"
    },
    {
-    "g": "上"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "科"
-   },
-   {
-    "g": "令"
-   },
-   {
-    "g": "下"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "一"
+    "g": "第二十一",
+    "pos": "수사",
+    "lemma": "第二十一",
+    "pinyin": "dì-èrshíyī",
+    "kr_reading": "차례 제, 두 이, 열 십, 한 일",
+    "syntax": "[NumP 第二十一] 후치 서수다.",
+    "meaning": "제21",
+    "background": "스물한째 편이다.",
+    "etymology": "서수 접두사 第와 二十一의 결합이다.",
+    "simplified": "第二十一"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.169",
-  "trans": "",
+  "trans": "군령 상 제22, 군령 중 제23, 군령 하 제24.",
   "words": [
    {
-    "g": "軍"
+    "g": "軍令",
+    "pos": "명사",
+    "lemma": "軍令",
+    "pinyin": "jūnlìng",
+    "kr_reading": "군사 군, 하여금 령",
+    "syntax": "[NP 軍令 上] 편 제목이다.",
+    "meaning": "‘군령’편",
+    "background": "군대의 명령문이다.",
+    "etymology": "軍과 令의 결합으로 군대의 명령이다.",
+    "simplified": "军令"
    },
    {
-    "g": "令"
+    "g": "上",
+    "pos": "방위사",
+    "lemma": "上",
+    "pinyin": "shàng",
+    "kr_reading": "위 상",
+    "syntax": "[NP 軍令 [MOD 上]] 분권 표시다.",
+    "meaning": "상",
+    "background": "첫 부분이다.",
+    "etymology": "기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 책의 상편을 가리키기도 한다.",
+    "simplified": "上"
    },
    {
-    "g": "上"
+    "g": "第二十二",
+    "pos": "수사",
+    "lemma": "第二十二",
+    "pinyin": "dì-èrshí'èr",
+    "kr_reading": "차례 제, 두 이, 열 십, 두 이",
+    "syntax": "[NumP 第二十二] 후치 서수다.",
+    "meaning": "제22",
+    "background": "스물두째 편이다.",
+    "etymology": "서수 접두사 第와 二十二의 결합이다.",
+    "simplified": "第二十二"
    },
    {
-    "g": "第"
+    "g": "軍令",
+    "pos": "명사",
+    "lemma": "軍令",
+    "pinyin": "jūnlìng",
+    "kr_reading": "군사 군, 하여금 령",
+    "syntax": "[NP 軍令 中] 편 제목이다.",
+    "meaning": "‘군령’편",
+    "background": "군령의 가운데 부분이다.",
+    "etymology": "軍과 令의 결합으로 군대의 명령이다.",
+    "simplified": "军令"
    },
    {
-    "g": "二"
+    "g": "中",
+    "pos": "방위사",
+    "lemma": "中",
+    "pinyin": "zhōng",
+    "kr_reading": "가운데 중",
+    "syntax": "[NP 軍令 [MOD 中]] 분권 표시다.",
+    "meaning": "중",
+    "background": "가운데 부분이다.",
+    "etymology": "깃대나 표적의 가운데를 그린 글자다. 중편을 가리키기도 한다.",
+    "simplified": "中"
    },
    {
-    "g": "十"
+    "g": "第二十三",
+    "pos": "수사",
+    "lemma": "第二十三",
+    "pinyin": "dì-èrshísān",
+    "kr_reading": "차례 제, 두 이, 열 십, 석 삼",
+    "syntax": "[NumP 第二十三] 후치 서수다.",
+    "meaning": "제23",
+    "background": "스물셋째 편이다.",
+    "etymology": "서수 접두사 第와 二十三의 결합이다.",
+    "simplified": "第二十三"
    },
    {
-    "g": "二"
+    "g": "軍令",
+    "pos": "명사",
+    "lemma": "軍令",
+    "pinyin": "jūnlìng",
+    "kr_reading": "군사 군, 하여금 령",
+    "syntax": "[NP 軍令 下] 편 제목이다.",
+    "meaning": "‘군령’편",
+    "background": "군령의 끝부분이다.",
+    "etymology": "軍과 令의 결합으로 군대의 명령이다.",
+    "simplified": "军令"
    },
    {
-    "g": "軍"
+    "g": "下",
+    "pos": "방위사",
+    "lemma": "下",
+    "pinyin": "xià",
+    "kr_reading": "아래 하",
+    "syntax": "[NP 軍令 [MOD 下]] 분권 표시다.",
+    "meaning": "하",
+    "background": "끝부분이다.",
+    "etymology": "기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 하편을 가리키기도 한다.",
+    "simplified": "下"
    },
    {
-    "g": "令"
-   },
-   {
-    "g": "中"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "三"
-   },
-   {
-    "g": "軍"
-   },
-   {
-    "g": "令"
-   },
-   {
-    "g": "下"
-   },
-   {
-    "g": "第"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "四"
+    "g": "第二十四",
+    "pos": "수사",
+    "lemma": "第二十四",
+    "pinyin": "dì-èrshísì",
+    "kr_reading": "차례 제, 두 이, 열 십, 넉 사",
+    "syntax": "[NumP 第二十四] 후치 서수다.",
+    "meaning": "제24",
+    "background": "마지막 편이다.",
+    "etymology": "서수 접두사 第와 二十四의 결합이다.",
+    "simplified": "第二十四"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.170",
-  "trans": "",
+  "trans": "이상 24편, 모두 10만 4112자이다.",
   "words": [
    {
-    "g": "右"
+    "g": "右",
+    "pos": "방위사",
+    "lemma": "右",
+    "pinyin": "yòu",
+    "kr_reading": "오른 우",
+    "syntax": "[NP [HEAD 右]] 앞의 목록을 가리킨다.",
+    "meaning": "이상",
+    "background": "세로쓰기에서 오른쪽이 앞부분이다.",
+    "etymology": "손(又)과 口의 결합으로 ‘오른쪽’을 뜻한다. 세로쓰기에서 ‘이상(以上)’을 가리킨다.",
+    "simplified": "右"
    },
    {
-    "g": "二"
+    "g": "二十四篇，",
+    "pos": "수량사",
+    "lemma": "二十四篇",
+    "pinyin": "èrshísì piān",
+    "kr_reading": "두 이, 열 십, 넉 사, 책 편",
+    "syntax": "[QP 二十四篇] 右와 동격인 수량어다.",
+    "meaning": "24편",
+    "background": "목록의 편수다.",
+    "etymology": "수사 二十四와 편을 세는 篇의 결합이다.",
+    "simplified": "二十四篇"
    },
    {
-    "g": "十"
+    "g": "凡",
+    "pos": "부사",
+    "lemma": "凡",
+    "pinyin": "fán",
+    "kr_reading": "무릇 범",
+    "syntax": "[AdvP 凡] 총계 부사다.",
+    "meaning": "모두",
+    "background": "합산을 나타낸다.",
+    "etymology": "돛 또는 쟁반 모양이라는 글자로 ‘무릇, 모두 합해’를 뜻한다.",
+    "simplified": "凡"
    },
    {
-    "g": "四"
-   },
-   {
-    "g": "篇，"
-   },
-   {
-    "g": "凡"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "萬"
-   },
-   {
-    "g": "四"
-   },
-   {
-    "g": "千"
-   },
-   {
-    "g": "一"
-   },
-   {
-    "g": "百"
-   },
-   {
-    "g": "一"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "字。"
+    "g": "十萬四千一百一十二字。",
+    "pos": "수량사",
+    "lemma": "十萬四千一百一十二字",
+    "pinyin": "shíwàn sìqiān yìbǎi yìshí'èr zì",
+    "kr_reading": "열 십, 일만 만, 넉 사, 일천 천, 일백 백, 글자 자",
+    "syntax": "[VP [V 十萬四千一百一十二字]] 수량 술어다.",
+    "meaning": "10만 4112자",
+    "background": "문집의 분량이다.",
+    "etymology": "십만 사천백십이 자라는 글자 수를 적은 수량 표현이다.",
+    "simplified": "十万四千一百一十二字"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.171",
-  "trans": "",
+  "trans": "“신 진수 등이 아룁니다. 신이 전에 저작랑으로 있을 때, 시중 영 중서감 제북후 신 순욱과 중서령 관내후 신 화교가 아뢰어, 신에게 옛 촉의 승상 제갈량의 고사를 정리하게 하였습니다.",
   "words": [
    {
-    "g": "臣"
+    "g": "臣",
+    "pos": "대명사",
+    "lemma": "臣",
+    "pinyin": "chén",
+    "kr_reading": "신하 신",
+    "syntax": "[NP 臣 [APP 壽]] 상주자의 자칭이다.",
+    "meaning": "신",
+    "background": "진수다.",
+    "etymology": "《說文解字》(설문해자)는 끌려온 사람이 몸을 굽힌 모양이라 하고, 갑골문은 세워 놓은 눈을 그렸다. 노예에서 신하로, 다시 신하가 군주 앞에서 자기를 일컫는 말로 옮겨 갔다.",
+    "simplified": "臣"
    },
    {
-    "g": "壽"
+    "g": "壽",
+    "pos": "고유명사",
+    "lemma": "壽",
+    "pinyin": "Shòu",
+    "kr_reading": "목숨 수",
+    "syntax": "[NP [CONJ 壽] 等] 이름이다.",
+    "meaning": "진수",
+    "background": "《삼국지》의 저자다.",
+    "etymology": "오래 삶을 뜻하는 글자다. 여기서는 《삼국지》의 저자 진수의 이름이다.",
+    "simplified": "寿"
    },
    {
-    "g": "等"
+    "g": "等",
+    "pos": "조사",
+    "lemma": "等",
+    "pinyin": "děng",
+    "kr_reading": "무리 등",
+    "syntax": "[NP 壽 [PART 等]] 복수 조사다.",
+    "meaning": "등",
+    "background": "함께 편찬한 이들이 있었다.",
+    "etymology": "竹과 寺의 결합으로 대쪽을 가지런히 함을 뜻한다. 복수를 나타낸다.",
+    "simplified": "等"
    },
    {
-    "g": "言："
+    "g": "言：",
+    "pos": "동사",
+    "lemma": "言",
+    "pinyin": "yán",
+    "kr_reading": "말씀 언",
+    "syntax": "[VP [V 言]] 상주문의 서두 동사다.",
+    "meaning": "아룁니다",
+    "background": "진서표(進書表)의 시작이다.",
+    "etymology": "입에서 말이 나가는 모양의 글자다. 상주문의 첫머리에서 ‘아뢰다’의 뜻이다.",
+    "simplified": "言"
    },
    {
-    "g": "臣"
+    "g": "臣",
+    "pos": "대명사",
+    "lemma": "臣",
+    "pinyin": "chén",
+    "kr_reading": "신하 신",
+    "syntax": "[S [SUBJ 臣]] 주어다.",
+    "meaning": "신",
+    "background": "진수다.",
+    "etymology": "《說文解字》(설문해자)는 끌려온 사람이 몸을 굽힌 모양이라 하고, 갑골문은 세워 놓은 눈을 그렸다. 노예에서 신하로, 다시 신하가 군주 앞에서 자기를 일컫는 말로 옮겨 갔다.",
+    "simplified": "臣"
    },
    {
-    "g": "前"
+    "g": "前",
+    "pos": "방위사",
+    "lemma": "前",
+    "pinyin": "qián",
+    "kr_reading": "앞 전",
+    "syntax": "[AdvP 前] 시간 부사다.",
+    "meaning": "전에",
+    "background": "과거 경력이다.",
+    "etymology": "발(止)이 배(舟) 위에 있는 모양에서 나아감을 뜻했고 ‘앞’이 되었다.",
+    "simplified": "前"
    },
    {
-    "g": "在"
+    "g": "在",
+    "pos": "동사",
+    "lemma": "在",
+    "pinyin": "zài",
+    "kr_reading": "있을 재",
+    "syntax": "[VP [V 在] [OBJ 著作郎]] 동사다.",
+    "meaning": "있다",
+    "background": "재직이다.",
+    "etymology": "才(싹)와 土로 이루어져 ‘있다’를 뜻한다.",
+    "simplified": "在"
    },
    {
-    "g": "著"
+    "g": "著作郎，",
+    "pos": "명사",
+    "lemma": "著作郎",
+    "pinyin": "zhùzuòláng",
+    "kr_reading": "나타날 저, 지을 작, 사내 랑",
+    "syntax": "[VP 在 [OBJ 著作郎]] 목적어다.",
+    "meaning": "저작랑",
+    "background": "사관직이다.",
+    "etymology": "국사 편찬을 맡은 관직이다.",
+    "simplified": "著作郎"
    },
    {
-    "g": "作"
+    "g": "侍中",
+    "pos": "명사",
+    "lemma": "侍中",
+    "pinyin": "shì zhōng",
+    "kr_reading": "모실 시, 가운데 중",
+    "syntax": "[NP [APP 侍中] 荀勖] 관직 열거다.",
+    "meaning": "시중",
+    "background": "순욱의 관직이다.",
+    "etymology": "侍는 人과 寺의 형성자이고 中은 가운데를 뜻한다. 《說文解字》(설문해자)는 侍를 承也로 풀이한다.",
+    "simplified": "侍中"
    },
    {
-    "g": "郎，"
+    "g": "領",
+    "pos": "동사",
+    "lemma": "領",
+    "pinyin": "lǐng",
+    "kr_reading": "거느릴 령",
+    "syntax": "[VP [V 領] [OBJ 中書監]] 겸직 동사다.",
+    "meaning": "겸임한",
+    "background": "본관 외의 직책이다.",
+    "etymology": "頁(머리)과 令의 결합으로 목덜미를 뜻하며 ‘거느리다, 겸하다’로 쓴다.",
+    "simplified": "领"
    },
    {
-    "g": "侍"
+    "g": "中書監",
+    "pos": "명사",
+    "lemma": "中書監",
+    "pinyin": "zhōngshūjiān",
+    "kr_reading": "가운데 중, 글 서, 볼 감",
+    "syntax": "[VP 領 [OBJ 中書監]] 목적어다.",
+    "meaning": "중서감",
+    "background": "기밀을 맡는다.",
+    "etymology": "황제의 조령을 맡는 중서성의 장관이다.",
+    "simplified": "中书监"
    },
    {
-    "g": "中"
+    "g": "濟北侯",
+    "pos": "고유명사",
+    "lemma": "濟北侯",
+    "pinyin": "Jǐběi Hóu",
+    "kr_reading": "건널 제, 북녘 북, 제후 후",
+    "syntax": "[NP [APP 濟北侯] 荀勖] 작위 동격어다.",
+    "meaning": "제북후",
+    "background": "작위다.",
+    "etymology": "濟水 북쪽 땅의 이름에 작위 侯를 붙인 것이다.",
+    "simplified": "济北侯"
    },
    {
-    "g": "領"
+    "g": "臣",
+    "pos": "대명사",
+    "lemma": "臣",
+    "pinyin": "chén",
+    "kr_reading": "신하 신",
+    "syntax": "[NP 臣 [APP 荀勖]] 상주문 속 칭신이다.",
+    "meaning": "신",
+    "background": "황제 앞이라 臣을 붙였다.",
+    "etymology": "《說文解字》(설문해자)는 끌려온 사람이 몸을 굽힌 모양이라 하고, 갑골문은 세워 놓은 눈을 그렸다. 노예에서 신하로, 다시 신하가 군주 앞에서 자기를 일컫는 말로 옮겨 갔다.",
+    "simplified": "臣"
    },
    {
-    "g": "中"
+    "g": "荀勖、",
+    "pos": "고유명사",
+    "lemma": "荀勖",
+    "pinyin": "Xún Xù",
+    "kr_reading": "성 순, 힘쓸 욱",
+    "syntax": "[S [SUBJ 荀勖]] 주어 첫 항이다.",
+    "meaning": "순욱",
+    "background": "진의 중신이다.",
+    "etymology": "荀은 성씨, 勖은 ‘힘쓰다’를 뜻하는 이름자다. 서진 초의 중신이다.",
+    "simplified": "荀勖"
    },
    {
-    "g": "書"
+    "g": "中書令",
+    "pos": "명사",
+    "lemma": "中書令",
+    "pinyin": "zhōngshūlìng",
+    "kr_reading": "가운데 중, 글 서, 하여금 령",
+    "syntax": "[NP [APP 中書令] 和嶠] 관직 동격어다.",
+    "meaning": "중서령",
+    "background": "화교의 직책이다.",
+    "etymology": "중서성의 장관직이다.",
+    "simplified": "中书令"
    },
    {
-    "g": "監"
+    "g": "關內侯",
+    "pos": "명사",
+    "lemma": "關內侯",
+    "pinyin": "guānnèihóu",
+    "kr_reading": "관계할 관, 안 내, 제후 후",
+    "syntax": "[NP [APP 關內侯] 和嶠] 작위 동격어다.",
+    "meaning": "관내후",
+    "background": "작위다.",
+    "etymology": "봉지 없이 받는 작위의 하나다.",
+    "simplified": "关内侯"
    },
    {
-    "g": "濟"
+    "g": "臣",
+    "pos": "대명사",
+    "lemma": "臣",
+    "pinyin": "chén",
+    "kr_reading": "신하 신",
+    "syntax": "[NP 臣 [APP 和嶠]] 칭신이다.",
+    "meaning": "신",
+    "background": "같은 용법이다.",
+    "etymology": "《說文解字》(설문해자)는 끌려온 사람이 몸을 굽힌 모양이라 하고, 갑골문은 세워 놓은 눈을 그렸다. 노예에서 신하로, 다시 신하가 군주 앞에서 자기를 일컫는 말로 옮겨 갔다.",
+    "simplified": "臣"
    },
    {
-    "g": "北"
+    "g": "和嶠",
+    "pos": "고유명사",
+    "lemma": "和嶠",
+    "pinyin": "Hé Qiáo",
+    "kr_reading": "화할 화, 높을 교",
+    "syntax": "[S [SUBJ 和嶠]] 주어 둘째 항이다.",
+    "meaning": "화교",
+    "background": "진의 관료다.",
+    "etymology": "和는 성씨, 嶠는 뾰족한 산을 뜻하는 이름자다. 서진의 관료다.",
+    "simplified": "和峤"
    },
    {
-    "g": "侯"
+    "g": "奏：",
+    "pos": "동사",
+    "lemma": "奏",
+    "pinyin": "zòu",
+    "kr_reading": "아뢸 주",
+    "syntax": "[VP [V 奏] [COMP …]] 상주 동사다.",
+    "meaning": "아뢰다",
+    "background": "건의 내용을 이끈다.",
+    "etymology": "두 손으로 물건을 받들어 올리는 모양의 글자로 ‘아뢰다’를 뜻한다.",
+    "simplified": "奏"
    },
    {
-    "g": "臣"
+    "g": "使",
+    "pos": "동사",
+    "lemma": "使",
+    "pinyin": "shǐ",
+    "kr_reading": "부릴 사",
+    "syntax": "[VP [V 使] [OBJ 臣] [COMP 定…]] 사동 구조다.",
+    "meaning": "~하게 하다",
+    "background": "편찬 명령 요청이다.",
+    "etymology": "使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다.",
+    "simplified": "使"
    },
    {
-    "g": "荀"
+    "g": "臣",
+    "pos": "대명사",
+    "lemma": "臣",
+    "pinyin": "chén",
+    "kr_reading": "신하 신",
+    "syntax": "[VP 使 [OBJ 臣]] 겸어다.",
+    "meaning": "신에게",
+    "background": "진수다.",
+    "etymology": "《說文解字》(설문해자)는 끌려온 사람이 몸을 굽힌 모양이라 하고, 갑골문은 세워 놓은 눈을 그렸다. 노예에서 신하로, 다시 신하가 군주 앞에서 자기를 일컫는 말로 옮겨 갔다.",
+    "simplified": "臣"
    },
    {
-    "g": "勖、"
+    "g": "定",
+    "pos": "동사",
+    "lemma": "定",
+    "pinyin": "dìng",
+    "kr_reading": "정할 정",
+    "syntax": "[VP [V 定] [OBJ …故事]] 겸어의 서술어다.",
+    "meaning": "정리하다",
+    "background": "교정·편차함이다.",
+    "etymology": "집(宀)과 正의 결합으로 자리를 잡음을 뜻한다. ‘글을 바로잡아 정하다’로도 쓴다.",
+    "simplified": "定"
    },
    {
-    "g": "中"
+    "g": "故",
+    "pos": "형용사",
+    "lemma": "故",
+    "pinyin": "gù",
+    "kr_reading": "연고 고",
+    "syntax": "[NP [MOD 故] 蜀丞相] 관형어다.",
+    "meaning": "옛",
+    "background": "망한 나라의 관직임을 밝힌다.",
+    "etymology": "古와 攴의 결합으로 ‘까닭’을 뜻하며, ‘옛, 이전의’의 뜻으로도 쓴다.",
+    "simplified": "故"
    },
    {
-    "g": "書"
+    "g": "蜀",
+    "pos": "고유명사",
+    "lemma": "蜀",
+    "pinyin": "Shǔ",
+    "kr_reading": "나라 촉",
+    "syntax": "[NP [MOD 蜀] 丞相] 관형어다.",
+    "meaning": "촉",
+    "background": "촉한이다.",
+    "etymology": "눈이 큰 벌레를 그린 글자로 사천 지방의 이름이 되었다.",
+    "simplified": "蜀"
    },
    {
-    "g": "令"
+    "g": "丞相",
+    "pos": "명사",
+    "lemma": "丞相",
+    "pinyin": "chéngxiàng",
+    "kr_reading": "정승 승, 도울 상",
+    "syntax": "[NP [APP 丞相] 諸葛亮] 동격어다.",
+    "meaning": "승상",
+    "background": "생전 관직이다.",
+    "etymology": "丞은 아래에서 떠받들어 돕는 모양이고 相은 살피고 돕는다는 뜻이다. 진·한 이래 백관을 거느리는 최고 행정관의 이름이 되었다.",
+    "simplified": "丞相"
    },
    {
-    "g": "關"
+    "g": "諸葛亮",
+    "pos": "고유명사",
+    "lemma": "諸葛亮",
+    "pinyin": "Zhūgě Liàng",
+    "kr_reading": "모두 제, 칡 갈, 밝을 량",
+    "syntax": "[NP [MOD 諸葛亮] 故事] 관형어다.",
+    "meaning": "제갈량",
+    "background": "글의 주인이다.",
+    "etymology": "복성 諸葛은 《說文解字》(설문해자)에서 言·者와 艸·曷의 형성자로 풀이되며 亮은 儿(사람) 위의 高 생략형에서 유래했다. 《廣韻》(광운)은 亮을 거성 漾운으로 분류하고 Schuessler는 밝음과 보좌의 의미 분화를 짚는다.",
+    "simplified": "诸葛亮"
    },
    {
-    "g": "內"
-   },
-   {
-    "g": "侯"
-   },
-   {
-    "g": "臣"
-   },
-   {
-    "g": "和"
-   },
-   {
-    "g": "嶠"
-   },
-   {
-    "g": "奏："
-   },
-   {
-    "g": "使"
-   },
-   {
-    "g": "臣"
-   },
-   {
-    "g": "定"
-   },
-   {
-    "g": "故"
-   },
-   {
-    "g": "蜀"
-   },
-   {
-    "g": "丞"
-   },
-   {
-    "g": "相"
-   },
-   {
-    "g": "諸"
-   },
-   {
-    "g": "葛"
-   },
-   {
-    "g": "亮"
-   },
-   {
-    "g": "故"
-   },
-   {
-    "g": "事。"
+    "g": "故事。",
+    "pos": "명사",
+    "lemma": "故事",
+    "pinyin": "gùshì",
+    "kr_reading": "연고 고, 일 사",
+    "syntax": "[VP 定 [OBJ 故事]] 목적어다.",
+    "meaning": "고사(옛 문서)",
+    "background": "남은 문서와 기록이다.",
+    "etymology": "故(옛)와 事(일)의 결합으로 옛일과 그 문서를 뜻한다. 현대어의 ‘이야기’ 뜻은 뒤에 생겼다.",
+    "simplified": "故事"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.172",
-  "trans": "",
+  "trans": "제갈량은 위태로운 나라를 보좌하여 험지를 믿고 복종하지 않았으나, 그럼에도 오히려 그의 말을 보존하여 기록하고 좋은 것이 빠짐을 부끄러워하시니, 이는 참으로 대진의 밝고 지극한 덕이 끝없이 은택을 미치는 것으로, 예로부터 이에 견줄 만한 일이 없었습니다.",
   "words": [
    {
-    "g": "亮"
+    "g": "亮",
+    "pos": "고유명사",
+    "lemma": "亮",
+    "pinyin": "Liàng",
+    "kr_reading": "밝을 량",
+    "syntax": "[S [SUBJ 亮]] 주어다.",
+    "meaning": "제갈량",
+    "background": "평가 대상이다.",
+    "etymology": "《說文解字》(설문해자)에 별도 두목이 없고 諒과 통용되다가 고대 비문에서 명석함의 인명으로 굳었다. 《廣韻》(광운)은 거성 漾운으로 수록한다.",
+    "simplified": "亮"
    },
    {
-    "g": "毗"
+    "g": "毗佐",
+    "pos": "동사",
+    "lemma": "毗佐",
+    "pinyin": "pízuǒ",
+    "kr_reading": "도울 비, 도울 좌",
+    "syntax": "[VP [V 毗佐] [OBJ 危國]] 타동사다.",
+    "meaning": "보좌하다",
+    "background": "신하의 역할이다.",
+    "etymology": "毗(곁에서 도움)와 佐(돕다)를 겹친 낱말이다.",
+    "simplified": "毗佐"
    },
    {
-    "g": "佐"
+    "g": "危國，",
+    "pos": "명사",
+    "lemma": "危國",
+    "pinyin": "wēiguó",
+    "kr_reading": "위태할 위, 나라 국",
+    "syntax": "[VP 毗佐 [OBJ 危國]] 목적어다.",
+    "meaning": "위태로운 나라",
+    "background": "촉한이다.",
+    "etymology": "危(위태로움)와 國의 결합으로 위태로운 나라다.",
+    "simplified": "危国"
    },
    {
-    "g": "危"
+    "g": "負阻",
+    "pos": "동사",
+    "lemma": "負阻",
+    "pinyin": "fùzǔ",
+    "kr_reading": "질 부, 막힐 조",
+    "syntax": "[VP [V 負] [OBJ 阻]] 동사구다.",
+    "meaning": "험지를 믿다",
+    "background": "촉의 지형을 믿음이다.",
+    "etymology": "負(등지다)와 阻(험한 지형)의 결합으로 ‘험지를 믿고 버티다’를 뜻한다.",
+    "simplified": "负阻"
    },
    {
-    "g": "國，"
+    "g": "不賓，",
+    "pos": "동사",
+    "lemma": "不賓",
+    "pinyin": "bùbīn",
+    "kr_reading": "아닐 불, 손 빈",
+    "syntax": "[VP [V 不賓]] 서술어다.",
+    "meaning": "복종하지 않다",
+    "background": "진의 처지에서 쓴 표현이다.",
+    "etymology": "不과 賓(손님이 되어 복종함)의 결합으로 ‘복종하지 않다’를 뜻한다.",
+    "simplified": "不宾"
    },
    {
-    "g": "負"
+    "g": "然",
+    "pos": "동사",
+    "lemma": "然",
+    "pinyin": "rán",
+    "kr_reading": "그러할 연",
+    "syntax": "[CP [C 然]] 전환 접속사다.",
+    "meaning": "그러나",
+    "background": "적국 신하였음에도라는 뜻이다.",
+    "etymology": "然은 肉(고기)·犬(개)·火(불)의 회의자로 본래 '굽다'였으나 '그러하다·옳게 여기다'로 가차되었다.",
+    "simplified": "然"
    },
    {
-    "g": "阻"
+    "g": "猶",
+    "pos": "부사",
+    "lemma": "猶",
+    "pinyin": "yóu",
+    "kr_reading": "오히려 유",
+    "syntax": "[AdvP 猶] 양보의 부사다.",
+    "meaning": "오히려",
+    "background": "관대함을 강조한다.",
+    "etymology": "원숭이 종류를 뜻하던 글자가 ‘오히려’로 가차되었다.",
+    "simplified": "犹"
    },
    {
-    "g": "不"
+    "g": "存錄",
+    "pos": "동사",
+    "lemma": "存錄",
+    "pinyin": "cúnlù",
+    "kr_reading": "있을 존, 기록할 록",
+    "syntax": "[VP [V 存錄] [OBJ 其言]] 타동사다.",
+    "meaning": "보존해 기록하다",
+    "background": "문집 편찬이다.",
+    "etymology": "存(보존하다)과 錄(기록하다)의 결합이다.",
+    "simplified": "存录"
    },
    {
-    "g": "賓，"
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[NP [DET 其] 言] 관형어다.",
+    "meaning": "그의",
+    "background": "제갈량이다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
    },
    {
-    "g": "然"
+    "g": "言，",
+    "pos": "동사",
+    "lemma": "言",
+    "pinyin": "yán",
+    "kr_reading": "말씀 언",
+    "syntax": "[VP 存錄 [OBJ 言]] 목적어다.",
+    "meaning": "말",
+    "background": "글과 발언이다.",
+    "etymology": "입에서 말이 나가는 모양의 글자다. 상주문의 첫머리에서 ‘아뢰다’의 뜻이다.",
+    "simplified": "言"
    },
    {
-    "g": "猶"
+    "g": "恥",
+    "pos": "동사",
+    "lemma": "恥",
+    "pinyin": "chǐ",
+    "kr_reading": "부끄러울 치",
+    "syntax": "[VP [V 恥] [CP 善有遺]] 심리 동사다.",
+    "meaning": "부끄러워하다",
+    "background": "황제의 태도다.",
+    "etymology": "耳와 心의 결합으로 부끄러움을 뜻한다.",
+    "simplified": "耻"
    },
    {
-    "g": "存"
+    "g": "善",
+    "pos": "명사",
+    "lemma": "善",
+    "pinyin": "shàn",
+    "kr_reading": "착할 선",
+    "syntax": "[S [SUBJ 善] [PRED 有遺]] 내포절 주어다.",
+    "meaning": "좋은 것",
+    "background": "훌륭한 말과 일이다.",
+    "etymology": "羊과 言이 합쳐진 자형에서 ‘좋음’을 뜻한다.",
+    "simplified": "善"
    },
    {
-    "g": "錄"
+    "g": "有遺，",
+    "pos": "yǒuyí",
+    "lemma": "有遺",
+    "pinyin": "있을 유, 남길 유",
+    "kr_reading": "동사",
+    "syntax": "[VP [V 有] [OBJ 遺]] 존재 동사구다.",
+    "meaning": "빠짐이 있다",
+    "background": "누락을 말한다.",
+    "etymology": "有(있다)와 遺(빠뜨리다)의 결합으로 ‘빠짐이 있다’를 뜻한다.",
+    "simplified": "有遗"
    },
    {
-    "g": "其"
+    "g": "誠",
+    "pos": "부사",
+    "lemma": "誠",
+    "pinyin": "chéng",
+    "kr_reading": "정성 성",
+    "syntax": "[AdvP 誠] 강조 부사다.",
+    "meaning": "참으로",
+    "background": "칭송의 말이다.",
+    "etymology": "言과 成의 결합으로 말이 참됨을 뜻한다. ‘참으로’의 부사로 쓴다.",
+    "simplified": "诚"
    },
    {
-    "g": "言，"
+    "g": "是",
+    "pos": "동사",
+    "lemma": "是",
+    "pinyin": "shì",
+    "kr_reading": "이 시",
+    "syntax": "[S [SUBJ 是]] 판단 주어다.",
+    "meaning": "이것은",
+    "background": "앞의 일을 받는다.",
+    "etymology": "是는 日(해)과 正(바르다)의 회의자로 《說文解字》(설문해자)에 '곧고 바름(直)'으로 풀이된다. Schuessler는 지시사에서 계사로의 문법화를 상세히 논했다.",
+    "simplified": "是"
    },
    {
-    "g": "恥"
+    "g": "大晉",
+    "pos": "고유명사",
+    "lemma": "大晉",
+    "pinyin": "Dà Jìn",
+    "kr_reading": "큰 대, 나아갈 진",
+    "syntax": "[NP [MOD 大晉] 光明至德] 관형어다.",
+    "meaning": "대진",
+    "background": "편찬을 명한 왕조다.",
+    "etymology": "왕조 晉을 높여 부른 말이다. 晉은 화살 또는 해가 나아감을 그린 글자다.",
+    "simplified": "大晋"
    },
    {
-    "g": "善"
+    "g": "光明",
+    "pos": "형용사",
+    "lemma": "光明",
+    "pinyin": "guāngmíng",
+    "kr_reading": "빛 광, 밝을 명",
+    "syntax": "[NP [MOD 光明] 至德] 관형 성분이다.",
+    "meaning": "밝은",
+    "background": "덕의 수식어다.",
+    "etymology": "光과 明을 겹쳐 ‘밝고 떳떳하다’를 뜻한다.",
+    "simplified": "光明"
    },
    {
-    "g": "有"
+    "g": "至德，",
+    "pos": "명사",
+    "lemma": "至德",
+    "pinyin": "zhìdé",
+    "kr_reading": "이를 지, 덕 덕",
+    "syntax": "[NP [HEAD 至德]] 판단문의 중심어다.",
+    "meaning": "지극한 덕",
+    "background": "황제의 덕이다.",
+    "etymology": "至(지극함)와 德의 결합으로 지극한 덕을 뜻한다.",
+    "simplified": "至德"
    },
    {
-    "g": "遺，"
+    "g": "澤",
+    "pos": "명사",
+    "lemma": "澤",
+    "pinyin": "zé",
+    "kr_reading": "못 택",
+    "syntax": "[NP [HEAD 澤]] 부사처럼 쓰인 명사다.",
+    "meaning": "은택",
+    "background": "은혜를 말한다.",
+    "etymology": "水를 뜻으로 해 못을 뜻하며, ‘은택’으로 쓴다.",
+    "simplified": "泽"
    },
    {
-    "g": "誠"
+    "g": "被",
+    "pos": "동사",
+    "lemma": "被",
+    "pinyin": "bèi",
+    "kr_reading": "입을 피",
+    "syntax": "[VP [V 被]] 서술어다.",
+    "meaning": "미치다",
+    "background": "널리 덮음이다.",
+    "etymology": "衣와 皮의 결합으로 덮는 이불을 뜻했고 ‘덮다, 미치다’가 되었다.",
+    "simplified": "被"
    },
    {
-    "g": "是"
+    "g": "無疆，",
+    "pos": "형용사",
+    "lemma": "無疆",
+    "pinyin": "wújiāng",
+    "kr_reading": "없을 무, 지경 강",
+    "syntax": "[VP 被 [COMP 無疆]] 보어다.",
+    "meaning": "끝없이",
+    "background": "한계가 없음이다.",
+    "etymology": "無와 疆(밭의 경계)의 결합으로 ‘끝이 없다’를 뜻한다.",
+    "simplified": "无疆"
    },
    {
-    "g": "大"
+    "g": "自古",
+    "pos": "부사",
+    "lemma": "自古",
+    "pinyin": "zìgǔ",
+    "kr_reading": "스스로 자, 예 고",
+    "syntax": "[AdvP 自古] 시간 부사다.",
+    "meaning": "예로부터",
+    "background": "비교의 범위다.",
+    "etymology": "自(~로부터)와 古(옛)의 결합이다.",
+    "simplified": "自古"
    },
    {
-    "g": "晉"
+    "g": "以來，",
+    "pos": "방위사",
+    "lemma": "以來",
+    "pinyin": "yǐlái",
+    "kr_reading": "써 이, 올 래",
+    "syntax": "[NP 自古 [HEAD 以來]] 기간 표지다.",
+    "meaning": "이래",
+    "background": "지금까지라는 뜻이다.",
+    "etymology": "以와 來가 결합해 어떤 시점부터 지금까지를 나타내는 뒤치사로 굳었다. 현대어에도 그대로 쓴다.",
+    "simplified": "以来"
    },
    {
-    "g": "光"
+    "g": "未有",
+    "pos": "명사",
+    "lemma": "未有",
+    "pinyin": "wèi yǒu",
+    "kr_reading": "아닐 미, 있을 유",
+    "syntax": "[NegP [NEG 未] [V 有]] 존재의 부정이다.",
+    "meaning": "아직 ~있지 않았다",
+    "background": "전례가 없음을 말한다.",
+    "etymology": "未(아닐 미)·有(있을 유)의 글자가 이어진 말로, 각 글자의 뜻이 합쳐져 한 덩어리의 뜻을 이룬다.",
+    "simplified": "未有"
    },
    {
-    "g": "明"
+    "g": "之",
+    "pos": "소사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [MOD 之] 倫] 지시 관형어다.",
+    "meaning": "이러한",
+    "background": "‘이에 견줄’의 뜻이다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "至"
+    "g": "倫",
+    "pos": "명사",
+    "lemma": "倫",
+    "pinyin": "lún",
+    "kr_reading": "인륜 륜",
+    "syntax": "[NP [HEAD 倫]] 有의 내용을 보충한다.",
+    "meaning": "견줄 것",
+    "background": "비할 데 없다는 말이다.",
+    "etymology": "人과 侖(차례)의 결합으로 ‘무리, 견줄 만한 것’을 뜻한다.",
+    "simplified": "伦"
    },
    {
-    "g": "德，"
-   },
-   {
-    "g": "澤"
-   },
-   {
-    "g": "被"
-   },
-   {
-    "g": "無"
-   },
-   {
-    "g": "疆，"
-   },
-   {
-    "g": "自"
-   },
-   {
-    "g": "古"
-   },
-   {
-    "g": "以"
-   },
-   {
-    "g": "來，"
-   },
-   {
-    "g": "未"
-   },
-   {
-    "g": "有"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "倫"
-   },
-   {
-    "g": "也。"
+    "g": "也。",
+    "pos": "어조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S … [PART 也]] 판단 종결이다.",
+    "meaning": "~이다",
+    "background": "칭송을 맺는다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 35권.173",
