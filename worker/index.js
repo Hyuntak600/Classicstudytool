@@ -1,9 +1,10 @@
-// Unstolen Worker — /api/* 만 처리하고 나머지는 정적 파일(env.ASSETS)로 넘긴다.
+// Unstolen Worker — /api/* 와 운영자 전용 /admin 만 처리하고 나머지는 정적 파일(env.ASSETS)로 넘긴다.
 // 1단계: D1 과 동기화 API. 2단계: Google·Facebook 로그인(worker/auth.js). 3단계: Paddle 구독(worker/paddle.js).
 // 미리보기·로컬에서만 시험용 로그인 POST /api/dev/login 을 연다(운영에서는 404).
 import { isValidRowKey, MAX_VALUE } from './sync-keys.js';
 import { start as authStart, callback as authCallback, parseSignedRequest, PROVIDERS, secret, hmacRaw } from './auth.js';
 import { webhook as paddleWebhook, config as billingConfig, portal as billingPortal, payTag, ACTIVE } from './paddle.js';
+import { page as adminPage, loadUsers, renderUsers } from './admin.js';
 
 const DAY = 86400000;
 const SESSION_DAYS = 90;   // 로그인 유지 기간(2026-12-22: 30 → 90일). 쓰는 동안은 반쯤 지났을 때 DB 만료일과 쿠키 둘 다 다시 늘린다
@@ -25,9 +26,10 @@ const RECOUNT_GAP = 3600000;   // 한도에 닿았을 때 정확히 다시 세�
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
-    if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
+    const admin = url.pathname === '/admin' || url.pathname === '/admin/';
+    if (!admin && !url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
     try {
-      const res = await route(request, env, url);
+      const res = admin ? await adminRoute(request, env) : await route(request, env, url);
       const tok = renewedCookie.get(request);
       if (!tok) return res;
       const out = new Response(res.body, res);   // 응답 머리를 고칠 수 있게 복사
@@ -39,6 +41,18 @@ export default {
     }
   }
 };
+
+// 운영자 전용 사용자 목록. 권한은 여기(서버)에서만 정한다: 로그인 안 함 → 401(자료 없음), 운영자가 아닌 계정 → 없는 주소처럼 404.
+async function adminRoute(request, env) {
+  const notFound = () => adminPage('<p>없는 주소예요.</p>', 404);
+  if (request.method !== 'GET' && request.method !== 'HEAD') return notFound();
+  if (!env.DB) return adminPage('<p>DB 가 연결돼 있지 않아요.</p>', 503);
+  const u = await getUser(request, env);
+  if (!u) return adminPage('<h1>로그인이 필요해요</h1><p><a href="/shell.html">앱</a>에서 개발자 계정으로 로그인한 뒤 다시 열어 주세요.</p>', 401);
+  if (!await isAdmin(u, env)) return notFound();
+  if (!await allow(env.RL_USER, 'u:' + u.id)) return tooMany();
+  return renderUsers(await loadUsers(env), isPro);
+}
 
 // Workers Rate Limiting(wrangler.jsonc 의 ratelimits). 지역마다 따로 세는 느슨한 한도라 폭주만 막는다. 바인딩이 없으면(시험·로컬) 통과
 async function allow(rl, key) {
