@@ -49,14 +49,13 @@ jobs:
 
   # 서명 없이 시뮬레이터용으로 컴파일만 해서 iOS 프로젝트가 깨지지 않았는지 본다(설치 파일은 만들지 않음)
   ios:
-    runs-on: macos-26
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Xcode 27 고르기
-        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_27*.app | sort -V | tail -1)" && xcodebuild -version
+      - run: xcodebuild -version
       - name: 웹 파일 모으기
         working-directory: mobile
         run: npm ci && node build.mjs && npx cap sync ios
