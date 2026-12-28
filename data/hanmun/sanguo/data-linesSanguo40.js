@@ -11165,16 +11165,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo40'] = [
     "simplified": "不特"
    },
    {
-    "g": "曹操兵來",
+    "g": "曹操",
+    "pos": "고유명사",
+    "lemma": "曹操",
+    "pinyin": "Cáo Cāo",
+    "kr_reading": "성 조, 잡을 조",
+    "syntax": "[NP [MOD 曹操] ] 를 꾸미는 관형어다.",
+    "meaning": "조조의",
+    "background": "위의 창업자다.",
+    "etymology": "위의 기틀을 세운 인물이다.",
+    "simplified": "曹操"
+   },
+   {
+    "g": "兵",
     "pos": "명사",
-    "lemma": "曹操兵來",
-    "pinyin": "cáo Cāo bīng lái",
-    "kr_reading": "무리 조 / 성 조, 잡을 조, 병사 병, 올 래",
-    "syntax": "[S [SUBJ 曹操兵來]] 주어다.",
-    "meaning": "조조 군이 오는 것이",
-    "background": "적의 침입이다.",
-    "etymology": "曹: 가로 지를 왈(曰)과 갈라질 재(㸦, 좌우 대칭 요소)가 결합한 형성자로 본다. 操: 操는 扌와 喿의 형성자이다.",
-    "simplified": "曹操兵来"
+    "lemma": "兵",
+    "pinyin": "bīng",
+    "kr_reading": "병사 병",
+    "syntax": "[S [SUBJ 兵]] 주어다.",
+    "meaning": "군사가",
+    "background": "병력이다.",
+    "etymology": "兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다. 《說文解字》(설문해자)는 械也로 풀이하며, Baxter-Sagart 상고음은 /*praŋ/이다.",
+    "simplified": "兵"
+   },
+   {
+    "g": "來",
+    "pos": "동사",
+    "lemma": "來",
+    "pinyin": "lái",
+    "kr_reading": "올 래",
+    "syntax": "[VP [V 來]] 서술어다.",
+    "meaning": "오는 것이",
+    "background": "접근이다.",
+    "etymology": "來는 보리 이삭의 상형자에서 '오다'로 가차되었으며 Baxter-Sagart 상고음 *mə.rˤək으로 재구된다.",
+    "simplified": "来"
    },
    {
     "g": "為",
