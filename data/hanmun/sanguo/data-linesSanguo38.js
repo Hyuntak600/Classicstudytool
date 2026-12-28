@@ -14957,7 +14957,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo38'] = [
     "pinyin": "sān jiǔ",
     "kr_reading": "석 삼, 아홉 구",
     "syntax": "[NP [HEAD 三九]] 명사 성분이다.",
-    "meaning": "서른아홉이 아닌 스물일곱",
+    "meaning": "스물일곱 살",
     "background": "삼 곱하기 구로 스물일곱이다.",
     "etymology": "三: 《說文解字》(설문해자)는 하늘·땅·사람의 셋을 세 가로획으로 그린 지사자로 풀이한다. 九: 굽은 팔 모양의 글자를 수 ‘아홉’에 빌려 썼다.",
     "simplified": "三九"
