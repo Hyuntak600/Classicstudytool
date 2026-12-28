@@ -40094,7 +40094,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi17'] = [
  },
  {
   "ref": "정사삼국지 17권.283",
-  "trans": "원공이 역양의 항복을 받아 여러 성에 보여 주면 소문만 듣고 따르지 않는 곳이 없을 것입니다.”",
+  "trans": "원컨대 공이 역양을 항복시켜 여러 성에 보여 주면 소문만 듣고 따르지 않는 곳이 없을 것입니다.”",
   "words": [
    {
     "g": "原",
@@ -40103,22 +40103,82 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi17'] = [
     "pinyin": "yuán",
     "kr_reading": "언덕 원",
     "syntax": "[NP [ADV 原]] 때를 나타내는 말이다.",
-    "meaning": "바라건대",
+    "meaning": "원컨대",
     "background": "願과 통한다.",
     "etymology": "벼랑 아래 샘물에서 ‘본래’가 되었다.",
     "simplified": "原"
    },
    {
-    "g": "公降易陽以示諸城，",
+    "g": "公",
+    "pos": "대명사",
+    "lemma": "公",
+    "pinyin": "gōng",
+    "kr_reading": "공 공",
+    "syntax": "[S [SUBJ 公] [PRED 降易陽以示諸城，]] 降易陽以示諸城，의 주어다.",
+    "meaning": "공께서",
+    "background": "조조를 가리킨다.",
+    "etymology": "公은 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공정함을 뜻한다. 《說文解字》(설문해자)에 '공평히 나눔(平分也)'으로 기록되어 있다.",
+    "simplified": "公"
+   },
+   {
+    "g": "降",
     "pos": "동사",
-    "lemma": "公降易陽以示諸城",
-    "pinyin": "gōng xiáng yì yáng yǐ shì zhū chéng",
-    "kr_reading": "공 공, 항복할 항, 바꿀 역, 볕 양, 써 이, 보일 시, 모두 제, 성 성",
-    "syntax": "[NP [HEAD 公降易陽以示諸城]] 조건절이다.",
-    "meaning": "공이 역양을 항복시켜 여러 성에 보이시면",
-    "background": "항복을 받아 본보기로 삼음이다.",
-    "etymology": "公: 公은 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공정함을 뜻한다. 降: 언덕에서 내려옴을 그린 글자로 ‘항복’일 때 xiáng이다.",
-    "simplified": "公降易阳以示诸城"
+    "lemma": "降",
+    "pinyin": "xiáng",
+    "kr_reading": "항복할 항",
+    "syntax": "[VP [V 降] [OBJ 易陽]] 易陽를 목적어로 하는 동사다.",
+    "meaning": "항복시켜",
+    "background": "사동이다.",
+    "etymology": "언덕에서 내려옴을 그린 글자로 ‘항복’일 때 xiáng이다.",
+    "simplified": "降"
+   },
+   {
+    "g": "易陽",
+    "pos": "고유명사",
+    "lemma": "易陽",
+    "pinyin": "yì yáng",
+    "kr_reading": "바꿀 역, 볕 양",
+    "syntax": "[VP 降 [OBJ 易陽]] 降의 목적어다.",
+    "meaning": "역양을",
+    "background": "현 이름이다.",
+    "etymology": "易: 도마뱀 또는 그릇의 물을 옮기는 모양이라 하며 ‘바꾸다’를 뜻한다. 陽: 阜와 昜의 결합으로 언덕의 볕 드는 쪽이다.",
+    "simplified": "易阳"
+   },
+   {
+    "g": "以",
+    "pos": "접속사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[ConjP [C 以]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "그로써",
+    "background": "목적을 잇는다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
+   },
+   {
+    "g": "示",
+    "pos": "동사",
+    "lemma": "示",
+    "pinyin": "shì",
+    "kr_reading": "보일 시",
+    "syntax": "[VP [V 示] [OBJ 諸城，]] 諸城，를 목적어로 하는 동사다.",
+    "meaning": "보여 주면",
+    "background": "본보기로 삼음이다.",
+    "etymology": "제단을 본뜬 글자에서 ‘보이다’가 되었다.",
+    "simplified": "示"
+   },
+   {
+    "g": "諸城，",
+    "pos": "명사",
+    "lemma": "諸城",
+    "pinyin": "zhū chéng",
+    "kr_reading": "모두 제, 성 성",
+    "syntax": "[VP 示 [OBJ 諸城]] 示의 목적어다.",
+    "meaning": "여러 성에",
+    "background": "함락되지 않은 성들이다.",
+    "etymology": "諸: 言을 뜻으로, 者를 소리로 한 형성자다. 城: 城은 土(흙)와 成(성부)의 형성자로 흙을 쌓아 방어벽을 이룸을 뜻한다.",
+    "simplified": "诸城"
    },
    {
     "g": "則",
@@ -41741,16 +41801,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi17'] = [
   "trans": "참호와 목책을 만드는 것이 끝나기 전에 도적 양흥이 밤에 보병·기병 오천여 명을 거느려 황을 치자 황이 쳐 쫓으니 태조의 군이 건널 수 있었다.",
   "words": [
    {
-    "g": "作塹柵",
+    "g": "作",
     "pos": "동사",
-    "lemma": "作塹柵",
-    "pinyin": "zuò qiàn zhà",
-    "kr_reading": "지을 작, 구덩이 참, 울타리 책",
-    "syntax": "[S [SUBJ 作塹柵] [PRED 未成，]] 未成，의 주어다.",
-    "meaning": "참호와 목책 만들기가",
-    "background": "방어 시설 축조다.",
-    "etymology": "作: 옷깃을 짓는 모양이라는 글자로 ‘만들다, 일으키다’를 뜻한다. 塹: 土를 뜻으로, 斬을 소리로 해 파서 만든 도랑이다.",
-    "simplified": "作堑栅"
+    "lemma": "作",
+    "pinyin": "zuò",
+    "kr_reading": "지을 작",
+    "syntax": "[S [SUBJ 作] [PRED 未成，]] 未成，의 주어다.",
+    "meaning": "만들기가",
+    "background": "축조다.",
+    "etymology": "옷깃을 짓는 모양이라는 글자로 ‘만들다, 일으키다’를 뜻한다.",
+    "simplified": "作"
+   },
+   {
+    "g": "塹",
+    "pos": "명사",
+    "lemma": "塹",
+    "pinyin": "qiàn",
+    "kr_reading": "구덩이 참",
+    "syntax": "[VP 作 [OBJ 塹]] 作의 목적어다.",
+    "meaning": "참호와",
+    "background": "해자다.",
+    "etymology": "土를 뜻으로, 斬을 소리로 해 파서 만든 도랑이다.",
+    "simplified": "堑"
+   },
+   {
+    "g": "柵",
+    "pos": "명사",
+    "lemma": "柵",
+    "pinyin": "zhà",
+    "kr_reading": "울타리 책",
+    "syntax": "[VP 作 [OBJ 柵]] 作의 목적어다.",
+    "meaning": "목책을",
+    "background": "방어 울타리다.",
+    "etymology": "木을 뜻으로, 冊을 소리로 한 울타리다.",
+    "simplified": "栅"
    },
    {
     "g": "未",
