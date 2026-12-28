@@ -21871,7 +21871,7 @@ function merged(localV, serverV, v) {
         ['메모·내 번역·단어장·읽던 위치가 PC·태블릿·폰에서 이어져요.', '처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.', '이메일이나 이름은 받지 않아요. 로그인 업체의 고유 번호 하나만 써요.', '로그인하지 않아도 앱은 그대로 쓸 수 있고, 자료는 이 기기에 남아요.'].forEach(function (t) { ul.appendChild(el('li', '', t)); });
         var prov = (health && health.login) || [];
         var gl = el('section', 'sj-ac-sec'); gl.appendChild(el('h3', 'sj-ac-lbl', '로그인')); box.appendChild(gl);
-        var inApp = IN_APP.test(navigator.userAgent || '');
+        var inApp = !window.SJ_appLogin && IN_APP.test(navigator.userAgent || '');
         if (prov.indexOf('google') >= 0 && inApp) outsideStep(gl);
         else if (prov.indexOf('google') >= 0) gl.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
         // Facebook 로그인은 아직 연결이 안 돼 단추만 잠시 숨김(운영자 2026-12-23). 다시 켤 때는 FB_BTN 을 true 로

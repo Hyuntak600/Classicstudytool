@@ -135,3 +135,10 @@ test('앱의 fetch: /api 만 서버로 보내고 토큰을 싣는다, 결제 정
   await g.fetch('/api/auth/logout', { method: 'POST', body: '{}' });
   assert.equal(store.has('sjAppToken'), false);
 });
+
+test('앱의 WebView 는 앱 속 브라우저로 치지 않는다(Google 단추가 나와야 한다)', () => {
+  const src = fs.readFileSync(path.join(ROOT, 'shell.html'), 'utf8');
+  const re = new RegExp(src.match(/var IN_APP = \/(.*)\/;/)[1]);
+  assert.ok(re.test('Mozilla/5.0 (Linux; Android 15; Pixel 9; wv) AppleWebKit/537.36 Chrome/140 Mobile Safari/537.36'));
+  assert.match(src, /var inApp = !window\.SJ_appLogin && IN_APP\.test\(/);
+});

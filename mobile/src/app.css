@@ -44,3 +44,5 @@ html.sj-app { -webkit-tap-highlight-color: transparent; }
   html.sj-app .sj-newver, html.sj-app #sjOffBar { bottom: calc(var(--sj-tab-h) + 12px); }
   html.sj-app #sjZoomTag { bottom: calc(var(--sj-tab-h) + 8px); }
 }
+/* 손가락으로 누르는 크기: 동기화 켜기 단추(웹은 32px) */
+html.sj-app #sjAcct .sj-ac-pill { height: 44px; }

@@ -44,7 +44,8 @@
       b.textContent = '시험 계정으로 로그인';
       b.onclick = function () {
         b.disabled = true;
-        window.SJ_sync.devLogin().catch(function () { b.disabled = false; if (window.SJ_notify) window.SJ_notify('로그인하지 못했어요. 다시 시도해 주세요.'); });
+        var fail = function () { b.disabled = false; if (window.SJ_notify) window.SJ_notify('로그인하지 못했어요. 다시 시도해 주세요.'); };
+        window.SJ_sync.devLogin().then(function (j) { if (j && j.__status) fail(); }, fail);   // 서버 오류는 __status 로 돌아온다
       };
       box.lastElementChild.appendChild(b);
     };
