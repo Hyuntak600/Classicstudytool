@@ -25763,16 +25763,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo28'] = [
     "simplified": "数日"
    },
    {
-    "g": "為見軍少，",
+    "g": "為",
+    "pos": "전치사",
+    "lemma": "為",
+    "pinyin": "wèi",
+    "kr_reading": "할 위",
+    "syntax": "[PP [P 為] [NP 見軍少]] 見軍少를 이끄는 전치사다.",
+    "meaning": "~때문에",
+    "background": "이유의 전치사다.",
+    "etymology": "손으로 코끼리를 부리는 모양의 글자다. ‘~을 위하여’일 때는 거성 wèi로 읽는다.",
+    "simplified": "为"
+   },
+   {
+    "g": "見",
     "pos": "동사",
-    "lemma": "為見軍少",
-    "pinyin": "wèi jiàn jūn shào",
-    "kr_reading": "할 위, 볼 견, 군사 군, 젊을 소",
-    "syntax": "[VP [V 為見軍少]] 서술어다.",
-    "meaning": "군사가 적음을 보시고",
-    "background": "이유다. 為는 ~때문에의 뜻이다.",
-    "etymology": "為: 손으로 코끼리를 부리는 모양의 글자다. 見: 눈을 크게 그린 사람 모양이다.",
-    "simplified": "为见军少"
+    "lemma": "見",
+    "pinyin": "jiàn",
+    "kr_reading": "볼 견",
+    "syntax": "[VP [V 見] [OBJ 軍少]] 軍少를 목적어로 하는 동사다.",
+    "meaning": "보시고",
+    "background": "관찰이다.",
+    "etymology": "눈을 크게 그린 사람 모양이다.",
+    "simplified": "见"
+   },
+   {
+    "g": "軍",
+    "pos": "명사",
+    "lemma": "軍",
+    "pinyin": "jūn",
+    "kr_reading": "군사 군",
+    "syntax": "[S [SUBJ 軍] [PRED 少]] 少의 주어다.",
+    "meaning": "군사가",
+    "background": "병력이다.",
+    "etymology": "전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
+    "simplified": "军"
+   },
+   {
+    "g": "少，",
+    "pos": "부사",
+    "lemma": "少",
+    "pinyin": "shào",
+    "kr_reading": "젊을 소",
+    "syntax": "[VP 見 [OBJ 少]] 見의 목적어다.",
+    "meaning": "적음을",
+    "background": "부족이다.",
+    "etymology": "少는 小(작다)에서 분화한 지사자로 \"적다(shǎo)\"에서 성조 분화로 \"어리다·젊다(shào)\"를 뜻하게 되었다. 《說文解字》(설문해자)는 不多也로 풀이하며, 《廣韻》(광운)이 상성·거성을 구분한다.",
+    "simplified": "少"
    },
    {
     "g": "復",
@@ -26375,16 +26411,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo28'] = [
     "simplified": "曰"
    },
    {
-    "g": "有此一城，",
+    "g": "有",
     "pos": "동사",
-    "lemma": "有此一城",
-    "pinyin": "yǒu cǐ yī chéng",
-    "kr_reading": "있을 유, 이 차, 한 일, 성 성",
-    "syntax": "[VP [V 有此一城]] 서술어다.",
-    "meaning": "\"이 성 하나가 있는 것이",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有] [OBJ 此一城]] 此一城를 목적어로 하는 동사다.",
+    "meaning": "있는 것이",
     "background": "존재다.",
-    "etymology": "有: 고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다.",
-    "simplified": "有此一城"
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
+   },
+   {
+    "g": "此",
+    "pos": "대명사",
+    "lemma": "此",
+    "pinyin": "cǐ",
+    "kr_reading": "이 차",
+    "syntax": "[NP [MOD 此] 城] 城를 꾸미는 관형어다.",
+    "meaning": "이",
+    "background": "지시다.",
+    "etymology": "발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 발이 멈춰 있는 가까운 지점을 가리킨다는 데서 근칭 지시대명사 '이, 이것'이라는 뜻이 나왔다. 오늘날에도 차후(此後), 여차(如此) 등의 단어에서 '이것'을 가리키는 지시 기능이 그대로 쓰인다.",
+    "simplified": "此"
+   },
+   {
+    "g": "一",
+    "pos": "수사",
+    "lemma": "一",
+    "pinyin": "yī",
+    "kr_reading": "한 일",
+    "syntax": "[NP [MOD 一] 城] 城를 꾸미는 관형어다.",
+    "meaning": "하나의",
+    "background": "수다.",
+    "etymology": "하나의 가로 선을 그어 수를 나타낸 지사자이다.",
+    "simplified": "一"
+   },
+   {
+    "g": "城，",
+    "pos": "명사",
+    "lemma": "城",
+    "pinyin": "chéng",
+    "kr_reading": "성 성",
+    "syntax": "[VP 有 [OBJ 城]] 有의 목적어다.",
+    "meaning": "성이",
+    "background": "고성이다.",
+    "etymology": "城은 土(흙)와 成(성부)의 형성자로 흙을 쌓아 방어벽을 이룸을 뜻한다. 《說文解字》(설문해자)는 以盛民也로 풀이하며, Baxter-Sagart 상고음은 /*[d]eŋ/이다.",
+    "simplified": "城"
    },
    {
     "g": "便",
@@ -27113,16 +27185,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo28'] = [
     "simplified": "曰"
    },
    {
-    "g": "約有四五百。」",
+    "g": "約",
+    "pos": "부사",
+    "lemma": "約",
+    "pinyin": "yuē",
+    "kr_reading": "묶을 약",
+    "syntax": "[VP [ADV 約] 有四五百] 서술어를 꾸미는 부사어다.",
+    "meaning": "대략",
+    "background": "어림이다.",
+    "etymology": "糸를 뜻으로 해 묶어 단속함이다.",
+    "simplified": "约"
+   },
+   {
+    "g": "有",
     "pos": "동사",
-    "lemma": "約有四五百",
-    "pinyin": "yuē yǒu sì wǔ bǎi",
-    "kr_reading": "묶을 약, 있을 유, 석 사 / 넉 사, 다섯 오, 일백 백",
-    "syntax": "[VP [V 約有四五百]] 서술어다.",
-    "meaning": "\"대략 사오백입니다",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有] [OBJ 四五百]] 四五百를 목적어로 하는 동사다.",
+    "meaning": "있습니다",
+    "background": "존재다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
+   },
+   {
+    "g": "四五百。」",
+    "pos": "명사",
+    "lemma": "四五百",
+    "pinyin": "sì wǔ bǎi",
+    "kr_reading": "석 사 / 넉 사, 다섯 오, 일백 백",
+    "syntax": "[VP 有 [OBJ 四五百]] 有의 목적어다.",
+    "meaning": "사오백이",
     "background": "어림수다.",
-    "etymology": "約: 糸를 뜻으로 해 묶어 단속함이다. 有: 고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다.",
-    "simplified": "约有四五百"
+    "etymology": "四: 옛 갑골문에서는 가로획 네 개로 수를 나타냈으나, 이후 자형이 변화하여 입 구(口) 안에 사람이 나누어진 모습(현재의 자형)으로 굳어졌다는 설이 있다. 五: 두 획이 위아래 선 사이에서 엇갈리는 모양의 글자로, 《說文解字》(설문해자)는 음양이 천지 사이에서 교차함이라 풀었다.",
+    "simplified": "四五百"
    }
   ]
  },
@@ -36593,16 +36689,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo28'] = [
     "simplified": "之"
    },
    {
-    "g": "借此安身。",
+    "g": "借",
     "pos": "동사",
-    "lemma": "借此安身",
-    "pinyin": "jiè cǐ ān shēn",
-    "kr_reading": "빌릴 차, 이 차, 편안할 안, 몸 신",
-    "syntax": "[VP [V 借此安身]] 서술어다.",
-    "meaning": "이를 빌려 몸을 붙였습니다",
+    "lemma": "借",
+    "pinyin": "jiè",
+    "kr_reading": "빌릴 차",
+    "syntax": "[VP [V 借] [OBJ 此]] 此를 목적어로 하는 동사다.",
+    "meaning": "빌려",
+    "background": "빌림이다.",
+    "etymology": "人과 昔의 결합으로 빌림이다.",
+    "simplified": "借"
+   },
+   {
+    "g": "此",
+    "pos": "대명사",
+    "lemma": "此",
+    "pinyin": "cǐ",
+    "kr_reading": "이 차",
+    "syntax": "[VP 借 [OBJ 此]] 借의 목적어다.",
+    "meaning": "이를",
+    "background": "산채를 말한다.",
+    "etymology": "발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 발이 멈춰 있는 가까운 지점을 가리킨다는 데서 근칭 지시대명사 '이, 이것'이라는 뜻이 나왔다. 오늘날에도 차후(此後), 여차(如此) 등의 단어에서 '이것'을 가리키는 지시 기능이 그대로 쓰인다.",
+    "simplified": "此"
+   },
+   {
+    "g": "安身。",
+    "pos": "동사",
+    "lemma": "安身",
+    "pinyin": "ān shēn",
+    "kr_reading": "편안할 안, 몸 신",
+    "syntax": "[VP [V 安身]] 서술어다.",
+    "meaning": "몸을 붙였습니다",
     "background": "거처다.",
-    "etymology": "借: 人과 昔의 결합으로 빌림이다. 此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다.",
-    "simplified": "借此安身"
+    "etymology": "安: 安은 宀(집) 아래 女(여자)가 있는 회의자로 《說文解字》(설문해자)에 '고요하고 평안함(靜)'이라 풀이된다. 身: 사람의 불룩한 몸통을 그린 글자다.",
+    "simplified": "安身"
    }
   ]
  },
