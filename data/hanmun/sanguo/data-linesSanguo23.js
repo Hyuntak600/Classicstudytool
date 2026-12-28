@@ -527,16 +527,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo23'] = [
     "simplified": "来春"
    },
    {
-    "g": "未為晚也。",
+    "g": "未",
+    "pos": "부사",
+    "lemma": "未",
+    "pinyin": "wèi",
+    "kr_reading": "아닐 미",
+    "syntax": "[VP [ADV 未] 為] 서술어를 꾸미는 부사어다.",
+    "meaning": "아직 ~않다",
+    "background": "부정이다.",
+    "etymology": "未는 나무(木) 위에 가지와 잎이 무성한 모양의 상형자로, 음차를 통해 시간적 부정(\"아직 ~않다\")을 뜻하게 되었다. 《說文解字》(설문해자)는 맛이 짙어지는 오월의 나무로 풀이하며, Baxter-Sagart는 /*m[ə]t-s/로 재구한다.",
+    "simplified": "未"
+   },
+   {
+    "g": "為",
     "pos": "동사",
-    "lemma": "未為晚也",
-    "pinyin": "wèi wèi wǎn yě",
-    "kr_reading": "아닐 미, 할 위, 늦을 만, 어조사 야",
-    "syntax": "[VP [V 未為晚也]] 서술어다.",
-    "meaning": "늦지 않습니다",
-    "background": "때가 있음이다.",
-    "etymology": "未: 未는 나무(木) 위에 가지와 잎이 무성한 모양의 상형자로, 음차를 통해 시간적 부정(\"아직 ~않다\")을 뜻하게 되었다. 為: 손으로 코끼리를 부리는 모양의 글자다.",
-    "simplified": "未为晚也"
+    "lemma": "為",
+    "pinyin": "wéi",
+    "kr_reading": "할 위",
+    "syntax": "[VP [V 為] 晚] 판단의 서술어다.",
+    "meaning": "~이 되다",
+    "background": "됨이다.",
+    "etymology": "손으로 코끼리를 부려 일을 시키는 모습을 그린 회의자라는 설이 있다. 갑골문의 자형은 손(爪)과 코끼리(象)가 결합한 형태로 보이며, 사람이 코끼리를 길들여 노동에 이용하던 고대의 상황을 반영한다는 해석이다. '하다, 다스리다'라는 본뜻에서 뜻이 넓어져 '~이 되다', '~을 위하여' 등 다양한 문법적 용법으로 확장되었다.",
+    "simplified": "为"
+   },
+   {
+    "g": "晚",
+    "pos": "형용사",
+    "lemma": "晚",
+    "pinyin": "wǎn",
+    "kr_reading": "늦을 만",
+    "syntax": "[VP 為 [COMP 晚]] 為의 보어다.",
+    "meaning": "늦음",
+    "background": "때가 지남이다.",
+    "etymology": "日과 免의 결합으로 해가 저묾이다.",
+    "simplified": "晚"
+   },
+   {
+    "g": "也。",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "~이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
   ]
  },
