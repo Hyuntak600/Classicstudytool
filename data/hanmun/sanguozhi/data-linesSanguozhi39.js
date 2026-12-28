@@ -1745,16 +1745,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi39'] = [
     "simplified": "机衡"
    },
    {
-    "g": "二十馀年，",
+    "g": "二十",
     "pos": "명사",
-    "lemma": "二十馀年",
-    "pinyin": "èr shí yú nián",
-    "kr_reading": "두 이, 열 십, 남을 여, 해 년",
-    "syntax": "[NP [HEAD 二十馀年]] 기간",
-    "meaning": "20여 년",
-    "background": "재직 기간",
-    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
-    "simplified": "二十余年"
+    "lemma": "二十",
+    "pinyin": "èr shí",
+    "kr_reading": "두 이, 열 십",
+    "syntax": "[NP [HEAD 二十]] 수량",
+    "meaning": "스물 남짓",
+    "background": "재직 햇수",
+    "etymology": "二와 十의 수사이다.",
+    "simplified": "二十"
+   },
+   {
+    "g": "馀",
+    "pos": "명사",
+    "lemma": "馀",
+    "pinyin": "yú",
+    "kr_reading": "남을 여",
+    "syntax": "[NP [HEAD 馀]] 수량",
+    "meaning": "남짓",
+    "background": "어림수",
+    "etymology": "먹을 食과 余 음이 결합해 남은 것을 뜻한다. 餘의 다른 글자다.",
+    "simplified": "余"
+   },
+   {
+    "g": "年，",
+    "pos": "명사",
+    "lemma": "年",
+    "pinyin": "nián",
+    "kr_reading": "해 년",
+    "syntax": "[NP [ADV 年]] 때를 나타내는 말이다.",
+    "meaning": "해",
+    "background": "기간",
+    "etymology": "벼 화(禾)와 사람 인(人)이 결합한 형성자이다. 사람이 벼를 짊어지고 가는 모습, 곧 한 해 농사를 거두어들이는 장면을 형상화한 것으로, 곡식이 익어 수확하기까지의 한 주기, 즉 '한 해'를 가리키게 되었다. 농경사회에서 시간의 단위가 곧 수확의 주기와 직결되어 있었음을 보여주는 대표적 글자이다.",
+    "simplified": "年"
    },
    {
     "g": "死",
