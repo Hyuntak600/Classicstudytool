@@ -43973,16 +43973,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi40'] = [
     "simplified": "忍"
    },
    {
-    "g": "有所偏廢",
+    "g": "有所",
     "pos": "동사",
-    "lemma": "有所偏廢",
-    "pinyin": "yǒu suǒ piān fèi",
-    "kr_reading": "있을 유, 바 소, 치우칠 편, 폐할 폐",
-    "syntax": "[VP 忍 [OBJ 有所偏廢]] 忍의 목적어다.",
-    "meaning": "한쪽을 버리는 바가 있음",
+    "lemma": "有所",
+    "pinyin": "yǒusuǒ",
+    "kr_reading": "있을 유, 바 소",
+    "syntax": "[VP [V 有所] [OBJ 偏廢]] 偏廢를 목적어로 하는 동사다.",
+    "meaning": "~하는 바가 있다",
+    "background": "존재",
+    "etymology": "有(있다)와 결구 조사 所의 결합으로, 뒤의 동사를 받아 ‘~하는 바가 있다’를 뜻한다. 所는 본래 나무 베는 소리를 뜻하다 가차된 글자다.",
+    "simplified": "有所"
+   },
+   {
+    "g": "偏廢",
+    "pos": "동사",
+    "lemma": "偏廢",
+    "pinyin": "piān fèi",
+    "kr_reading": "치우칠 편, 폐할 폐",
+    "syntax": "[VP 有所 [OBJ 偏廢]] 有所의 목적어다.",
+    "meaning": "한쪽을 버리다",
     "background": "편파적 폐출",
-    "etymology": "有: 고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다.",
-    "simplified": "有所偏废"
+    "etymology": "偏: 人과 扁의 결합으로 한쪽으로 기움이다. 廢: 廢는 广(집)과 發(성부)의 형성자로 본뜻은 \"집이 무너져 버려지다\"에서 \"폐위하다\"로 확장되었다.",
+    "simplified": "偏废"
    },
    {
     "g": "也。",
