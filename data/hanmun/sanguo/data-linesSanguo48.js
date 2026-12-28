@@ -257,16 +257,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo48'] = [
   "trans": "서서가 웃으며 말하였다. \"그럼 이곳의 팔십삼만 인마의 목숨은 어떻게 되오?\"",
   "words": [
    {
-    "g": "庶笑曰：「",
+    "g": "庶",
+    "pos": "고유명사",
+    "lemma": "庶",
+    "pinyin": "shù",
+    "kr_reading": "여러 서",
+    "syntax": "[S [SUBJ 庶]] 주어다.",
+    "meaning": "서가",
+    "background": "서서다.",
+    "etymology": "집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다.",
+    "simplified": "庶"
+   },
+   {
+    "g": "笑曰：「",
     "pos": "동사",
-    "lemma": "庶笑曰",
-    "pinyin": "shù xiào yuē",
-    "kr_reading": "여러 서, 웃음 소, 가로 왈",
-    "syntax": "[VP [V 庶笑曰]] 서술어다.",
-    "meaning": "서가 웃으며 말했다",
+    "lemma": "笑曰",
+    "pinyin": "xiào yuē",
+    "kr_reading": "웃음 소, 가로 왈",
+    "syntax": "[VP [V 笑曰]] 서술어다.",
+    "meaning": "웃으며 말했다",
     "background": "발언이다.",
-    "etymology": "庶: 집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다. 笑: 웃는 모양을 뜻하는 글자다.",
-    "simplified": "庶笑曰"
+    "etymology": "笑: 웃는 모양을 뜻하는 글자다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "笑曰"
    },
    {
     "g": "此間八十三萬人馬，",
@@ -353,16 +365,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo48'] = [
   "trans": "서서가 말하였다. \"나는 유 황숙의 두터운 은혜에 감격하여 보답하기를 잊은 적이 없소.",
   "words": [
    {
-    "g": "庶曰：「",
+    "g": "庶",
+    "pos": "고유명사",
+    "lemma": "庶",
+    "pinyin": "shù",
+    "kr_reading": "여러 서",
+    "syntax": "[S [SUBJ 庶]] 주어다.",
+    "meaning": "서가",
+    "background": "서서다.",
+    "etymology": "집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다.",
+    "simplified": "庶"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "庶曰",
-    "pinyin": "shù yuē",
-    "kr_reading": "여러 서, 가로 왈",
-    "syntax": "[VP [V 庶曰]] 서술어다.",
-    "meaning": "서가 말했다",
-    "background": "발언이다.",
-    "etymology": "庶: 집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "庶曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "吾",
@@ -707,16 +731,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo48'] = [
   "trans": "서서가 말하였다. \"선생께서 가르쳐 주시기 바라오.\"",
   "words": [
    {
-    "g": "庶曰：「",
+    "g": "庶",
+    "pos": "고유명사",
+    "lemma": "庶",
+    "pinyin": "shù",
+    "kr_reading": "여러 서",
+    "syntax": "[S [SUBJ 庶]] 주어다.",
+    "meaning": "서가",
+    "background": "서서다.",
+    "etymology": "집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다.",
+    "simplified": "庶"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "庶曰",
-    "pinyin": "shù yuē",
-    "kr_reading": "여러 서, 가로 왈",
-    "syntax": "[VP [V 庶曰]] 서술어다.",
-    "meaning": "서가 말했다",
-    "background": "발언이다.",
-    "etymology": "庶: 집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "庶曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "願",
@@ -5771,16 +5807,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo48'] = [
   "trans": "조조가 말하였다. \"무릇 불로 공격하려면 반드시 바람의 힘을 빌려야 하오.",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "凡用火攻，",
@@ -6251,16 +6299,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo48'] = [
   "trans": "조조가 말하였다. \"너희는 모두 북방에서 나고 자랐으니 배를 타는 것이 불편할까 두렵다.",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "汝等皆生長北方，",
@@ -6389,16 +6449,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo48'] = [
   "trans": "조조가 말하였다. \"전선은 모두 이미 이어 묶었고 작은 배만 있다.",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "戰船盡已連鎖，",
@@ -6563,16 +6635,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo48'] = [
   "trans": "조조가 말하였다. \"너희에게 배 스무 척을 주고 정예병 오백 명을 내어 주겠으니 모두 긴 창과 굳센 쇠뇌를 가지게 하라.",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "吾與汝二十隻船，",
