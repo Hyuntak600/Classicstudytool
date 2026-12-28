@@ -100,7 +100,7 @@
   }, true);
 
   /* 시험판(미리보기 서버)에서만: Google 설정 없이 동기화를 써 보는 시험 계정. 운영 서버에는 이 길이 없다(404) */
-  if (window.__SJ_TEST_LOGIN && C.getPlatform() === 'android') {
+  if (window.__SJ_TEST_LOGIN && (window.__APP_PREVIEW || C.getPlatform() === 'android')) {
     var view = document.getElementById('view-account');
     var addTest = function () {
       var box = view && view.querySelector('.sj-ac-login');
