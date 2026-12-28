@@ -5348,7 +5348,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "3rd.sg.dat. (enclitic)",
     "gloss_kr": "그의",
     "gloss_en": "to himself",
-    "syntax": "[VP [V οἱ] [OBL οἱ]] οἱ에 걸리는 여격이다.",
+    "syntax": "[VP [OBL οἱ]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
@@ -19121,7 +19121,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.gen.m. (Ionic)",
     "gloss_kr": "왕의 (딸).",
     "gloss_en": "king's",
-    "syntax": "[VP [V ὁμοίως] [OBL βασιλέος]] ὁμοίως에 걸리는 여격이다.",
+    "syntax": "[VP [OBL βασιλέος]] 서술에 걸리는 여격이다.",
     "background": "왕의 딸과 같은 차림이다.",
     "etymology": "어원이 명확히 밝혀지지 않은 선그리스어(Pre-Greek) 차용어 기층 어휘로 분류된다. 미케네 선형B 문자 텍스트(PY Jn 431)에서 qa-si-re-u 형태(지역 제철 조합의 장 또는 지방 소군주)로 선구적 확인이 이루어진다. 비-인도유럽어족 기원 어근 *-eu- 명사 형성 접미사가 결합한 구조로, 음운적으로 호메로스 방언 특유의 장모음 대격 어미 -ῆα(아티카 방언의 -έα에 대응)가 보전되었다. Beekes(EDG)는 이 단어가 미케네 상층부 파괴 이후 왕권 체제 재편 과정에서 의미가 격상된 비-인도유럽계 기층 어휘임을 강조하며 Frisk(GEW)의 종래 PIE 재구 시도를 정면으로 비판한다."
    }
@@ -20667,7 +20667,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~만큼,",
     "gloss_en": "as much as",
-    "syntax": "[VP [V καὶ] [OBJ ὅσα]] καὶ의 직접목적어다.",
+    "syntax": "[VP [OBJ ὅσα]] 동사의 직접목적어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "PIE 재구형 *yot-ti- 또는 *yoti-s-('얼마나 많은')에서 파생된 수량/정도 관계형용사로, 상관대명사 *yo-(관계사 어근)와 수량 접미사의 결합으로 본다. 산스크리트어 yáti('얼마나 많이'), 라틴어 quot('몇개의') 등이 의미상·구조상 대응되는 동계어다. 어두의 *y-가 그리스어 기식음(rough breathing ἁ/ὁ)으로 변화하고 어중의 *-ti-/*-ki- 소리가 구개음화 및 중화(gemination)를 거쳐 이오니아-호메로스 방언의 ὅσσος, 아티카 방언의 ὅσος로 발전하였다; Beekes(EDG)는 이 구개음화 경로를 기식음 수반 음운 법칙으로 서술한다. 현대 그리스어 ὅσος, ὅσοι('~한 모든 사람')에 직접형이 그대로 남아 일상용어로 사용된다."
    },
@@ -29847,7 +29847,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "포이니케인에게,",
     "gloss_en": "with the Phoenicians",
-    "syntax": "[VP [V Φοίνιξι] [OBL Φοίνιξι]] Φοίνιξι에 걸리는 여격이다.",
+    "syntax": "[VP [OBL Φοίνιξι]] 서술에 걸리는 여격이다.",
     "background": "포이니케의 사람이다.",
     "etymology": "φοῖνιξ는 '대추야자'다. 페니키아와 이어지는 말이다(Beekes, EDG)."
    },
@@ -35084,7 +35084,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "왕이",
     "gloss_en": "king",
-    "syntax": "[TP [DP βασιλέα] [VP τὸν]] τὸν의 주어다.",
+    "syntax": "[TP [DP βασιλέα]] 이 절의 주어다.",
     "background": "에티오피아 왕이다.",
     "etymology": "어원이 명확히 밝혀지지 않은 선그리스어(Pre-Greek) 차용어 기층 어휘로 분류된다. 미케네 선형B 문자 텍스트(PY Jn 431)에서 qa-si-re-u 형태(지역 제철 조합의 장 또는 지방 소군주)로 선구적 확인이 이루어진다. 비-인도유럽어족 기원 어근 *-eu- 명사 형성 접미사가 결합한 구조로, 음운적으로 호메로스 방언 특유의 장모음 대격 어미 -ῆα(아티카 방언의 -έα에 대응)가 보전되었다. Beekes(EDG)는 이 단어가 미케네 상층부 파괴 이후 왕권 체제 재편 과정에서 의미가 격상된 비-인도유럽계 기층 어휘임을 강조하며 Frisk(GEW)의 종래 PIE 재구 시도를 정면으로 비판한다."
    },
@@ -36687,7 +36687,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "청동이",
     "gloss_en": "bronze",
-    "syntax": "[TP [DP χαλκὸς] [VP καὶ]] καὶ의 주어다.",
+    "syntax": "[TP [DP χαλκὸς]] 이 절의 주어다.",
     "background": "금보다 귀하다.",
     "etymology": "χαλκός는 '청동'이다. 어원은 확실하지 않다. chalcolithic이 여기서 온다(Beekes, EDG)."
    },
@@ -37745,7 +37745,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "그에게",
     "gloss_en": "him",
-    "syntax": "[VP [V ὁμοίως] [OBL αὐτῷ]] ὁμοίως에 걸리는 여격이다.",
+    "syntax": "[VP [OBL αὐτῷ]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -37767,7 +37767,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "죽은 이에게.",
     "gloss_en": "corpse",
-    "syntax": "[VP [V ὁμοίως] [OBL νέκυϊ]] ὁμοίως에 걸리는 여격이다.",
+    "syntax": "[VP [OBL νέκυϊ]] 서술에 걸리는 여격이다.",
     "background": "시신의 모습 그대로다.",
     "etymology": "νέκυς는 '시신'이다. PIE *neḱ-(죽다)에서 왔다. necro-, 라틴어 nex가 동계다(Beekes, EDG)."
    }
@@ -39887,7 +39887,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "병사들은",
     "gloss_en": "soldier",
-    "syntax": "[TP [DP στρατιῶται] [VP ἐπεὶ]] ἐπεὶ의 주어다.",
+    "syntax": "[TP [DP στρατιῶται]] 이 절의 주어다.",
     "background": "원정군이다.",
     "etymology": "στρατιώτης는 στρατιά(군대)의 '병사'다. PIE *ster-에서 왔다(Beekes, EDG)."
    },
@@ -41433,7 +41433,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "암몬인들과",
     "gloss_en": "Ammonian",
-    "syntax": "[TP [DP Ἀμμώνιοι] [VP ὅτι]] ὅτι의 주어다.",
+    "syntax": "[TP [DP Ἀμμώνιοι]] 이 절의 주어다.",
     "background": "오아시스의 신전 민족이다.",
     "etymology": "Ἀμμώνιος는 암몬 신 오아시스의 사람이다. 이집트 신 Amun에서 왔다."
    },
@@ -41478,7 +41478,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "aor.act.part.pl.nom.m.",
     "gloss_kr": "들은 이들",
     "gloss_en": "having heard",
-    "syntax": "[TP [DP ἀκούσαντες] [VP ὅτι]] ὅτι의 주어다.",
+    "syntax": "[TP [DP ἀκούσαντες]] 이 절의 주어다.",
     "background": "전해 들은 사람이다.",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
@@ -45470,7 +45470,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "신은,",
     "gloss_en": "god",
-    "syntax": "[TP [DP θεός] [VP μέν]] μέν의 주어다.",
+    "syntax": "[TP [DP θεός]] 이 절의 주어다.",
     "background": "아피스를 비웃는다.",
     "etymology": "θεός는 확정된 PIE 재구형이 없는 명사로, *dʰeh₁s-(신성한 것)에서 왔다는 설이 있으며 이 경우 라틴어 fānum(신전)·fēstus(축제의)·fēriae(휴일)와 같은 어근이 된다. 이 어근을 *dʰeh₁-(놓다, 세우다)와 연결하는 설명도 있으나 모두 확정적이지 않다. 라틴어 deus는 θεός와 같은 어원이 아니라 *dyēus, 곧 Ζεύς 계열이므로 두 단어의 모양이 닮은 것은 우연으로 본다. 어두 *dʰ가 그리스어에서 무성 유기음 θ로 나타난 것이 이 설의 음운 근거이며, 여성형은 θεά다. 영어 theology(θεολογία), atheism(ἄθεος), enthusiasm(ἐνθουσιασμός), pantheon(πάνθειον)에 이 어간이 남아 있고 현대 그리스어 θεός로 그대로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -54120,7 +54120,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "1st.sg.dat.",
     "gloss_kr": "“나에게는",
     "gloss_en": "to me",
-    "syntax": "[VP [V οὐ] [OBL ἐμοὶ]] οὐ에 걸리는 여격이다.",
+    "syntax": "[VP [OBL ἐμοὶ]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -56710,7 +56710,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.f.",
     "gloss_kr": "미리 헤아림.",
     "gloss_en": "forethought",
-    "syntax": "[TP [DP προμηθίη] [VP δὲ]] δὲ의 주어다.",
+    "syntax": "[TP [DP προμηθίη]] 이 절의 주어다.",
     "background": "신중함의 미덕이다.",
     "etymology": "προμηθίη는 πρό와 μῆτις의 '미리 살핌'이다. Prometheus가 동계다(Beekes, EDG)."
    },
@@ -58935,7 +58935,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "시간",
     "gloss_en": "by time",
-    "syntax": "[VP [V ὕστερον] [OBL χρόνῳ]] ὕστερον에 걸리는 여격이다.",
+    "syntax": "[VP [OBL χρόνῳ]] 서술에 걸리는 여격이다.",
     "background": "시간을 말한다.",
     "etymology": "χρόνος는 '시간'이다. 어원은 확실하지 않다. chronology가 여기서 왔다(Beekes, EDG)."
    },
@@ -60141,7 +60141,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "그것",
     "gloss_en": "the",
-    "syntax": "[VP [V ἢ] [OBJ τὸ]] ἢ의 직접목적어다.",
+    "syntax": "[VP [OBJ τὸ]] 동사의 직접목적어다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -64584,7 +64584,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pres.inf.mid.",
     "gloss_kr": "알게 되는 것은",
     "gloss_en": "to learn by inquiry",
-    "syntax": "[TP [DP πυνθάνεσθαι] [VP ἡδὺ]] ἡδὺ의 주어다.",
+    "syntax": "[TP [DP πυνθάνεσθαι]] 이 절의 주어다.",
     "background": "친구의 소식을 안다.",
     "etymology": "πυνθάνομαι는 '물어 알다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. bid, Buddha와 동계다(Beekes, EDG)."
    },
@@ -74650,7 +74650,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "한 세대",
     "gloss_en": "generation",
-    "syntax": "[VP [V πρότερον] [OBL γενεῇ]] πρότερον에 걸리는 여격이다.",
+    "syntax": "[VP [OBL γενεῇ]] 서술에 걸리는 여격이다.",
     "background": "한 세대 전이다.",
     "etymology": "γενεή는 γίγνομαι의 '태어남'이다. PIE *ǵenh₁-에서 왔다. genealogy가 동계다(Beekes, EDG)."
    },
@@ -75632,7 +75632,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "밤에",
     "gloss_en": "night",
-    "syntax": "[VP [V γὰρ] [OBL νυκτὸς]] γὰρ에 걸리는 여격이다.",
+    "syntax": "[VP [OBL νυκτὸς]] 서술에 걸리는 여격이다.",
     "background": "밤마다다.",
     "etymology": "νύξ는 '밤'이다. PIE *nókʷts에서 왔다. night, nocturnal이 동계다(Beekes, EDG)."
    },
@@ -75823,7 +75823,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "춤꾼 무리를",
     "gloss_en": "dance, chorus",
-    "syntax": "[VP [V δὲ] [OBJ χοροὺς]] δὲ의 직접목적어다.",
+    "syntax": "[VP [OBJ χοροὺς]] 동사의 직접목적어다.",
     "background": "춤꾼 무리다.",
     "etymology": "χορός는 '춤, 합창단'이다. PIE *gʰer-(둘러싸다)에 잇는다. chorus, choir가 여기서 왔다(Beekes, EDG)."
    },
@@ -76696,7 +76696,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "3rd.pl.dat.m. (Ionic)",
     "gloss_kr": "자기들끼리",
     "gloss_en": "for themselves",
-    "syntax": "[VP [V ἑωυτοῖσι] [OBL ἑωυτοῖσι]] ἑωυτοῖσι에 걸리는 여격이다.",
+    "syntax": "[VP [OBL ἑωυτοῖσι]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ἕ(3인칭 재귀)와 αὐτός의 융합이다. PIE *swe-('자신')로 라틴어 sē가 동계어다. '자기 자신을'이 뜻이다. 현대 그리스어 εαυτός에 남아 있다(Beekes, EDG s.v. ἕ)."
    }
@@ -79415,7 +79415,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "~한 그는",
     "gloss_en": "the",
-    "syntax": "[TP [DP ὁ] [VP ἀπὸ]] ἀπὸ의 주어다.",
+    "syntax": "[TP [DP ὁ]] 이 절의 주어다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -81229,7 +81229,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "2nd.sg.acc. (enclitic)",
     "gloss_kr": "너에게,",
     "gloss_en": "you",
-    "syntax": "[VP [V ἥκιστα] [OBL σε]] ἥκιστα에 걸리는 여격이다.",
+    "syntax": "[VP [OBL σε]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -81531,7 +81531,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "~만큼",
     "gloss_en": "how much",
-    "syntax": "[VP [V ὅσῳ] [OBL ὅσῳ]] ὅσῳ에 걸리는 여격이다.",
+    "syntax": "[VP [OBL ὅσῳ]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "PIE 재구형 *yot-ti- 또는 *yoti-s-('얼마나 많은')에서 파생된 수량/정도 관계형용사로, 상관대명사 *yo-(관계사 어근)와 수량 접미사의 결합으로 본다. 산스크리트어 yáti('얼마나 많이'), 라틴어 quot('몇개의') 등이 의미상·구조상 대응되는 동계어다. 어두의 *y-가 그리스어 기식음(rough breathing ἁ/ὁ)으로 변화하고 어중의 *-ti-/*-ki- 소리가 구개음화 및 중화(gemination)를 거쳐 이오니아-호메로스 방언의 ὅσσος, 아티카 방언의 ὅσος로 발전하였다; Beekes(EDG)는 이 구개음화 경로를 기식음 수반 음운 법칙으로 서술한다. 현대 그리스어 ὅσος, ὅσοι('~한 모든 사람')에 직접형이 그대로 남아 일상용어로 사용된다."
    },
@@ -81807,7 +81807,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "perf.inf.mid.",
     "gloss_kr": "성내는 것인지를,",
     "gloss_en": "to be angry",
-    "syntax": "[TP [DP τεθυμῶσθαι] [VP τεθυμῶσθαι]] τεθυμῶσθαι의 주어다.",
+    "syntax": "[TP [DP τεθυμῶσθαι]] 이 절의 주어다.",
     "background": "아버지에게 맞서는 일이다.",
     "etymology": "θυμόομαι는 θυμός의 '성내다'다. PIE *dʰewh₂-에서 왔다(Beekes, EDG)."
    },
@@ -83644,7 +83644,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "이 딸이",
     "gloss_en": "that",
-    "syntax": "[TP [DP ταύτης] [VP ταύτης]] ταύτης의 주어다.",
+    "syntax": "[TP [DP ταύτης]] 이 절의 주어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -86444,7 +86444,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "~에",
     "gloss_en": "a day",
-    "syntax": "[VP [V ἡμέρην] [OBJ ἡμέρην]] ἡμέρην의 직접목적어다.",
+    "syntax": "[VP [OBJ ἡμέρην]] 동사의 직접목적어다.",
     "background": "그날 하루다.",
     "etymology": "PIE 재구형 *h₁eh₁-('낮')에서 파생되었으며, 이는 *h₁es-('빛나다') 어근과 관련이 있다. Beekes(EDG)는 이 단어가 선그리스어 기층 어휘일 가능성을 배제하고 인도유럽어 공통 어근에서 기원했음을 강력히 지지한다. 산스크리트어 áhar('낮')와 고대 영어 dæg('낮')이 동계어 관계에 있다. 현대 그리스어 ἡμέρα로 이어지며, 일상적인 시간 단위로 정착하였다."
    },
@@ -87357,7 +87357,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "3rd.sg.dat. (enclitic)",
     "gloss_kr": "그의",
     "gloss_en": "to himself",
-    "syntax": "[VP [V τὸν] [OBL οἱ]] τὸν에 걸리는 여격이다.",
+    "syntax": "[VP [OBL οἱ]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
@@ -87496,7 +87496,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.nom.f.",
     "gloss_kr": "날이",
     "gloss_en": "days",
-    "syntax": "[TP [DP ἡμέραι] [VP ἡμέραι]] ἡμέραι의 주어다.",
+    "syntax": "[TP [DP ἡμέραι]] 이 절의 주어다.",
     "background": "사십 일이다.",
     "etymology": "PIE 재구형 *h₁eh₁-('낮')에서 파생되었으며, 이는 *h₁es-('빛나다') 어근과 관련이 있다. Beekes(EDG)는 이 단어가 선그리스어 기층 어휘일 가능성을 배제하고 인도유럽어 공통 어근에서 기원했음을 강력히 지지한다. 산스크리트어 áhar('낮')와 고대 영어 dæg('낮')이 동계어 관계에 있다. 현대 그리스어 ἡμέρα로 이어지며, 일상적인 시간 단위로 정착하였다."
    },
@@ -89967,7 +89967,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "이것이",
     "gloss_en": "this",
-    "syntax": "[TP [DP τοῦτο] [VP τοῦτο]] τοῦτο의 주어다.",
+    "syntax": "[TP [DP τοῦτο]] 이 절의 주어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -100866,7 +100866,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "그만큼만 (말했다).",
     "gloss_en": "this much",
-    "syntax": "[VP [V τοσαῦτα] [OBJ τοσαῦτα]] τοσαῦτα의 직접목적어다.",
+    "syntax": "[VP [OBJ τοσαῦτα]] 동사의 직접목적어다.",
     "background": "말을 거기서 그친다.",
     "etymology": "τοσοῦτος는 τόσος와 οὗτος의 '그만큼'이다. PIE *to-에서 왔다(Beekes, EDG)."
    },
@@ -100877,7 +100877,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.dat.f.",
     "gloss_kr": "날에",
     "gloss_en": "day",
-    "syntax": "[VP [V ὕστερον] [OBL ἡμέρῃσι]] ὕστερον에 걸리는 여격이다.",
+    "syntax": "[VP [OBL ἡμέρῃσι]] 서술에 걸리는 여격이다.",
     "background": "며칠 지난 때다.",
     "etymology": "ἡμέρη는 '날'이다. PIE *h₂em-(덥다, 낮)에 잇는 설이 있다. ephemeral이 여기서 왔다(Beekes, EDG)."
    },
@@ -102724,7 +102724,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "마고스인들이",
     "gloss_en": "Magi",
-    "syntax": "[TP [DP Μάγοι] [VP Μάγοι]] Μάγοι의 주어다.",
+    "syntax": "[TP [DP Μάγοι]] 이 절의 주어다.",
     "background": "찬탈자들이다.",
     "etymology": "Μάγοι는 메디아의 제사 부족 이름이다. 고대 페르시아어 maguš를 옮긴 말이다. 영어 magic, magus가 여기서 나왔다. LSJ는 '마고스, 마술사'로 풀이한다."
    },
@@ -104475,7 +104475,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "캄뷔세스는",
     "gloss_en": "Cambyses",
-    "syntax": "[TP [DP Καμβύσης] [VP Καμβύσης]] Καμβύσης의 주어다.",
+    "syntax": "[TP [DP Καμβύσης]] 이 절의 주어다.",
     "background": "병든 왕이다.",
     "etymology": "Καμβύσης는 페르시아 왕 캄뷔세스다. 옛 페르시아어 Kambūjiya에서 왔다."
    },
@@ -111417,7 +111417,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.f. (Ionic)",
     "gloss_kr": "날이",
     "gloss_en": "day",
-    "syntax": "[TP [DP ἡμέρη] [VP ἡμέρη]] ἡμέρη의 주어다.",
+    "syntax": "[TP [DP ἡμέρη]] 이 절의 주어다.",
     "background": "아침을 말한다.",
     "etymology": "PIE 재구형 *h₁eh₁-('낮')에서 파생되었으며, 이는 *h₁es-('빛나다') 어근과 관련이 있다. Beekes(EDG)는 이 단어가 선그리스어 기층 어휘일 가능성을 배제하고 인도유럽어 공통 어근에서 기원했음을 강력히 지지한다. 산스크리트어 áhar('낮')와 고대 영어 dæg('낮')이 동계어 관계에 있다. 현대 그리스어 ἡμέρα로 이어지며, 일상적인 시간 단위로 정착하였다."
    },
@@ -116677,7 +116677,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "3rd.pl.dat. (enclitic)",
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
-    "syntax": "[VP [V σφι] [OBL σφι]] σφι에 걸리는 여격이다.",
+    "syntax": "[VP [OBL σφι]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
@@ -116796,7 +116796,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "아무것도",
     "gloss_en": "nothing",
-    "syntax": "[VP [V μηδὲν] [OBJ μηδὲν]] μηδὲν의 직접목적어다.",
+    "syntax": "[VP [OBJ μηδὲν]] 동사의 직접목적어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "μηδείς는 μηδέ(~조차 아닌)와 εἷς(하나)의 합성이다. PIE *meh₁(금지)와 *sem-(하나)에서 왔다(Beekes, EDG)."
    },
@@ -133623,7 +133623,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "이것이",
     "gloss_en": "this",
-    "syntax": "[TP [DP τοῦτο] [VP τοῦτο]] τοῦτο의 주어다.",
+    "syntax": "[TP [DP τοῦτο]] 이 절의 주어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -134554,7 +134554,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.f.",
     "gloss_kr": "자유가",
     "gloss_en": "freedom",
-    "syntax": "[TP [DP ἐλευθερίη] [VP ἐλευθερίη]] ἐλευθερίη의 주어다.",
+    "syntax": "[TP [DP ἐλευθερίη]] 이 절의 주어다.",
     "background": "페르시아의 독립이다.",
     "etymology": "ἐλευθερία(이오니아 ἐλευθερίη)는 ἐλεύθερος의 '자유'다. PIE *h₁lewdʰ-(백성)에서 왔다. liberal이 동계다(Beekes, EDG)."
    },
@@ -147574,7 +147574,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "이것이",
     "gloss_en": "this",
-    "syntax": "[TP [DP οὗτος] [VP δὲ]] δὲ의 주어다.",
+    "syntax": "[TP [DP οὗτος]] 이 절의 주어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -161972,7 +161972,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "빠르기는",
     "gloss_en": "speed",
-    "syntax": "[VP [V οὕτω] [OBJ ταχυτῆτα]] οὕτω의 직접목적어다.",
+    "syntax": "[VP [OBJ ταχυτῆτα]] 동사의 직접목적어다.",
     "background": "개미의 빠르기다.",
     "etymology": "ταχυτής는 ταχύς의 '빠르기'다. tachometer가 여기서 온다(Beekes, EDG)."
    },
@@ -163143,7 +163143,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "조금",
     "gloss_en": "small, narrow",
-    "syntax": "[VP [V πρότερον] [OBL ὀλίγῳ]] πρότερον에 걸리는 여격이다.",
+    "syntax": "[VP [OBL ὀλίγῳ]] 서술에 걸리는 여격이다.",
     "background": "조금 전이다.",
     "etymology": "ὀλίγος는 '적은'이다. PIE *h₃leyg-(부족하다)에서 왔다. oligarchy가 여기서 왔다(Beekes, EDG)."
    },
@@ -168706,7 +168706,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "계피류는",
     "gloss_en": "cassia",
-    "syntax": "[VP [V ὧδε] [OBJ κασίην]] ὧδε의 직접목적어다.",
+    "syntax": "[VP [OBJ κασίην]] 동사의 직접목적어다.",
     "background": "향신료다.",
     "etymology": "κασίη는 '계피류'다. 셈어 qəṣīʿā 차용어다. cassia가 여기서 온다."
    },
@@ -179972,7 +179972,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "이것을",
     "gloss_en": "this",
-    "syntax": "[VP [V δὲ] [OBJ τοῦτο]] δὲ의 직접목적어다.",
+    "syntax": "[VP [OBJ τοῦτο]] 동사의 직접목적어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -185709,7 +185709,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그대 자신을,",
     "gloss_en": "yourself",
-    "syntax": "[VP [V μὲν] [OBJ σεωυτόν]] μὲν의 직접목적어다.",
+    "syntax": "[VP [OBJ σεωυτόν]] 동사의 직접목적어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "σεαυτοῦ는 σύ와 αὐτός의 '너 자신'이다. PIE *tuh₂-(너)에서 왔다. thou가 동계다(Beekes, EDG)."
    },
@@ -190307,7 +190307,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "왕권 (동안)",
     "gloss_en": "kingship",
-    "syntax": "[VP [V ἐν] [OBJ βασιληίην]] ἐν의 직접목적어다.",
+    "syntax": "[VP [OBJ βασιληίην]] 동사의 직접목적어다.",
     "background": "왕위를 차지한 때다.",
     "etymology": "βασιληίη는 βασιλεύς(왕)의 '왕권'이다. βασιλεύς의 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -192348,7 +192348,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "일은",
     "gloss_en": "deed",
-    "syntax": "[TP [DP ἔργον] [VP ἔργον]] ἔργον의 주어다.",
+    "syntax": "[TP [DP ἔργον]] 이 절의 주어다.",
     "background": "힘 쓸 일이 없다.",
     "etymology": "ἔργον은 '일'이다. PIE *werǵ-(일하다)에서 왔다. work, ergonomics, energy가 동계다(Beekes, EDG)."
    },
@@ -199328,7 +199328,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "3rd.sg.acc. (enclitic, Ionic)",
     "gloss_kr": "그를",
     "gloss_en": "him",
-    "syntax": "[VP [V δημοσίῃ] [OBJ μιν]] δημοσίῃ의 직접목적어다.",
+    "syntax": "[VP [OBJ μιν]] 동사의 직접목적어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "호메로스 및 이오니아·도리스 방언의 3인칭 대격 대명사 μιν은 PIE 지시대명사/인칭대명사 어근 *me- / *mi- (혹은 지시어근 *i-에 대격 자음 *m-이 결합한 형태)에서 유래한 것으로 재구된다. 고대 아베스타어 im('이것을'), 고대 페르시아어 imam('이 사람을'), 라틴어 is/id의 대격 형태 등과 인도유럽어 대명사 어근 차원에서 동계 관계를 맺는다. Chantraine(DELG)과 Beekes(EDG)는 μιν이 아르카도-키프로스 방언 및 이오니아 방언 특유의 쇄클리틱 대격 형태로, 아티카 방언의 αὐτόν/νιν에 대응하는 서사시 고형(archaic form)이라고 설명한다. 현대 그리스어 일상어에서는 이 형태가 완벽히 소멸하고 현대 3인칭 대명사 τον/την/το 체계로 대체되었으나, 고전 문헌학 연구에서 서사시 전승의 방언적 기층을 증명하는 결정적 지표어로 남아 있다."
    },
@@ -199372,7 +199372,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "아이기나인이",
     "gloss_en": "Aeginetan",
-    "syntax": "[TP [DP Αἰγινῆται] [VP δημοσίῃ]] δημοσίῃ의 주어다.",
+    "syntax": "[TP [DP Αἰγινῆται]] 이 절의 주어다.",
     "background": "섬 사람들이다.",
     "etymology": "Αἰγινῆται는 아이기나 사람이다. 섬 이름에서 왔다."
    },
@@ -199383,7 +199383,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "adj. sg.dat.f.",
     "gloss_kr": "공공의",
     "gloss_en": "at public expense",
-    "syntax": "[VP [V δημοσίῃ] [OBL δημοσίῃ]] δημοσίῃ에 걸리는 여격이다.",
+    "syntax": "[VP [OBL δημοσίῃ]] 서술에 걸리는 여격이다.",
     "background": "국가가 고용한다.",
     "etymology": "δημόσιος는 δῆμος의 '나라의'다. democracy, endemic이 동계다(Beekes, EDG)."
    },
@@ -199439,7 +199439,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "아테나이인이",
     "gloss_en": "Athenians",
-    "syntax": "[TP [DP Ἀθηναῖοι] [VP δημοσίῃ]] δημοσίῃ의 주어다.",
+    "syntax": "[TP [DP Ἀθηναῖοι]] 이 절의 주어다.",
     "background": "아테네 사람이다.",
     "etymology": "Ἀθηναῖος는 아테네 사람이다. 도시 이름은 선그리스 말로 본다."
    },
@@ -199505,7 +199505,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "폴뤼크라테스가",
     "gloss_en": "Polycrates",
-    "syntax": "[TP [DP Πολυκράτης] [VP δημοσίῃ]] δημοσίῃ의 주어다.",
+    "syntax": "[TP [DP Πολυκράτης]] 이 절의 주어다.",
     "background": "참주다.",
     "etymology": "Πολυκράτης는 사모스의 참주다. πολύς와 κράτος의 '힘이 많은 이'다(Beekes, EDG)."
    },
@@ -200799,7 +200799,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "데모케데스는",
     "gloss_en": "Democedes",
-    "syntax": "[TP [DP Δημοκήδης] [VP δὲ]] δὲ의 주어다.",
+    "syntax": "[TP [DP Δημοκήδης]] 이 절의 주어다.",
     "background": "의사다.",
     "etymology": "Δημοκήδης는 크로톤 출신의 의사다. δῆμος와 κήδομαι(돌보다)의 '백성을 돌보는 이'다(Beekes, EDG)."
    },
@@ -204024,7 +204024,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "낱낱이",
     "gloss_en": "each",
-    "syntax": "[VP [V τε] [OBJ ἕκαστα]] τε의 직접목적어다.",
+    "syntax": "[VP [OBJ ἕκαστα]] 동사의 직접목적어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "PIE 복합 어근 *swe-('자신', 재귀 어근) + *kas-('누구, 어떤')의 결합형 *swe-kas-to-s에서 유래하였다고 Beekes(EDG) 및 Frisk(GEW)는 설명한다. 산스크리트어 eka-('하나') 및 고대 아베스타어 aēva-('하나의, 유일한')가 인근 인도유럽어족 내 동계 요소로 제시된다. 어두의 재귀 자음 *sw-가 그리스어에서 기식음(rough breathing, ἑ-)으로 약화되고, 최상급/분배 접미사 *-sto-가 결합하면서 *swe-kas-to- > ἕκαστος 형태가 완성되었다. 현대 그리스어 ἕκαστος(각각의) 및 현대 학술 용어에 어휘적 전통이 그대로 지속되고 있다."
    },
@@ -206640,7 +206640,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.dat.f. (epic form)",
     "gloss_kr": "그것들과",
     "gloss_en": "the very, themselves",
-    "syntax": "[VP [V δὲ] [OBL αὐτῇσι]] δὲ에 걸리는 여격이다.",
+    "syntax": "[VP [OBL αὐτῇσι]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "PIE 지시사 어근 *h₂eu-와 결합된 형태론적 발전으로 보이며, 그리스어 내부에서 강조 및 3인칭 대명사로 분화하였다. Beekes(EDG)는 이 대명사의 선사시대적 기원이 매우 오래되었으며 그리스어 전역에서 3인칭 대명사와 동일시되었다고 본다. 현대 그리스어에서도 αὐτός는 강력한 3인칭 지시사 및 강조사(자동사적 용법 포함)로 활발하게 쓰이고 있다."
    },
@@ -211455,7 +211455,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "~한",
     "gloss_en": "who",
-    "syntax": "[TP [DP οἳ] [VP κατʼ]] κατʼ의 주어다.",
+    "syntax": "[TP [DP οἳ]] 이 절의 주어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -211656,7 +211656,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "쉴로손이,",
     "gloss_en": "Syloson",
-    "syntax": "[TP [DP Συλοσῶν] [VP καὶ]] καὶ의 주어다.",
+    "syntax": "[TP [DP Συλοσῶν]] 이 절의 주어다.",
     "background": "폴뤼크라테스의 동생이다.",
     "etymology": "Συλοσῶν은 폴뤼크라테스의 동생이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -211830,7 +211830,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.nom.f. (Ionic)",
     "gloss_kr": "행운이",
     "gloss_en": "good fortune",
-    "syntax": "[TP [DP εὐτυχίη] [VP εὐτυχίη]] εὐτυχίη의 주어다.",
+    "syntax": "[TP [DP εὐτυχίη]] 이 절의 주어다.",
     "background": "닥친 일이다.",
     "etymology": "(1.32.5의 εὐτυχέες 항목 참조.)"
    },
@@ -212676,7 +212676,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "이것을",
     "gloss_en": "this",
-    "syntax": "[VP [V διʼ] [OBJ τοῦτό]] διʼ의 직접목적어다.",
+    "syntax": "[VP [OBJ τοῦτό]] 동사의 직접목적어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -212687,7 +212687,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "3rd.sg.dat. (enclitic)",
     "gloss_kr": "자기에게",
     "gloss_en": "to himself",
-    "syntax": "[VP [V διʼ] [OBL οἱ]] διʼ에 걸리는 여격이다.",
+    "syntax": "[VP [OBL οἱ]] 서술에 걸리는 여격이다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
@@ -216795,7 +216795,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "~에게",
     "gloss_en": "by the",
-    "syntax": "[VP [V πέλας] [OBL τῷ]] πέλας에 걸리는 여격이다.",
+    "syntax": "[VP [OBL τῷ]] 서술에 걸리는 여격이다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -218905,7 +218905,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "~에게",
     "gloss_en": "by the",
-    "syntax": "[VP [V τῷ] [OBL τῷ]] τῷ에 걸리는 여격이다.",
+    "syntax": "[VP [OBL τῷ]] 서술에 걸리는 여격이다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -220210,7 +220210,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "마이안드리오스와",
     "gloss_en": "Maeandrius",
-    "syntax": "[VP [V ἐς] [OBL Μαιανδρίῳ]] ἐς에 걸리는 여격이다.",
+    "syntax": "[VP [OBL Μαιανδρίῳ]] 서술에 걸리는 여격이다.",
     "background": "서기였던 형이다.",
     "etymology": "Μαιάνδριος는 폴뤼크라테스의 서기다. 강 이름에서 온 사람 이름이다."
    },
@@ -221905,7 +221905,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "페르시아인이",
     "gloss_en": "the Persians",
-    "syntax": "[TP [DP Πέρσαι] [VP τοῖσι]] τοῖσι의 주어다.",
+    "syntax": "[TP [DP Πέρσαι]] 이 절의 주어다.",
     "background": "페르시아 사람들이다.",
     "etymology": "Πέρσης는 페르시아 사람이다. 옛 페르시아어 Pārsa에서 왔다."
    },
@@ -228913,7 +228913,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "노새가",
     "gloss_en": "mules",
-    "syntax": "[TP [DP ἡμίονοι] [VP ἡμίονοι]] ἡμίονοι의 주어다.",
+    "syntax": "[TP [DP ἡμίονοι]] 이 절의 주어다.",
     "background": "노새다.",
     "etymology": "ἡμίονος는 ἡμι(반)와 ὄνος의 '반당나귀, 노새'다. hemi-가 동계다. PIE *sēmi-(Beekes, EDG)."
    },
@@ -230218,7 +230218,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "머리카락을",
     "gloss_en": "hair",
-    "syntax": "[VP [V καὶ] [OBJ κόμην]] καὶ의 직접목적어다.",
+    "syntax": "[VP [OBJ κόμην]] 동사의 직접목적어다.",
     "background": "머리카락이다.",
     "etymology": "κόμη는 '머리카락'이다. comet가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -230728,7 +230728,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "2nd.sg.nom.",
     "gloss_kr": "당신이,",
     "gloss_en": "you",
-    "syntax": "[TP [DP σύ] [VP σύ]] σύ의 주어다.",
+    "syntax": "[TP [DP σύ]] 이 절의 주어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -230929,7 +230929,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "1st.sg.nom.",
     "gloss_kr": "내가",
     "gloss_en": "I",
-    "syntax": "[TP [DP ἐγὼ] [VP ἐγὼ]] ἐγὼ의 주어다.",
+    "syntax": "[TP [DP ἐγὼ]] 이 절의 주어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -232086,7 +232086,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus3'] = [
     "parse": "2nd.sg.nom.",
     "gloss_kr": "그대는",
     "gloss_en": "you",
-    "syntax": "[TP [DP σὺ] [VP τὸ]] τὸ의 주어다.",
+    "syntax": "[TP [DP σὺ]] 이 절의 주어다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
