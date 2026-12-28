@@ -1511,16 +1511,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi28'] = [
     "simplified": "之"
    },
    {
-    "g": "不容於口。",
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] 容於口。] 서술어를 꾸미는 부사어다.",
+    "meaning": "수 없었다",
+    "background": "불가다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
+   },
+   {
+    "g": "容",
     "pos": "동사",
-    "lemma": "不容於口",
-    "pinyin": "bù róng yú kǒu",
-    "kr_reading": "아니 불, 얼굴 용, 어조사 어, 입 구",
-    "syntax": "[VP [V 不容於口]] 서술어다.",
-    "meaning": "입에 다 담을 수 없었다",
-    "background": "칭송이 넘침을 이르는 말이다.",
-    "etymology": "不: 부정을 나타내는 지사자이다. 容: 집(宀) 안에 물건을 담는 모양으로 ‘담다, 받아들이다’를 뜻한다.",
-    "simplified": "不容于口"
+    "lemma": "容",
+    "pinyin": "róng",
+    "kr_reading": "얼굴 용",
+    "syntax": "[VP [V 容] [OBJ 於口。]] 於口。를 목적어로 하는 동사다.",
+    "meaning": "담을",
+    "background": "수용이다.",
+    "etymology": "집(宀) 안에 물건을 담는 모양으로 ‘담다, 받아들이다’를 뜻한다.",
+    "simplified": "容"
+   },
+   {
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP 口。]] 口。를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
+   },
+   {
+    "g": "口。",
+    "pos": "명사",
+    "lemma": "口",
+    "pinyin": "kǒu",
+    "kr_reading": "입 구",
+    "syntax": "[PP 於 [NP 口]] 전치사 於의 목적어다.",
+    "meaning": "입",
+    "background": "말이다.",
+    "etymology": "입을 본뜬 글자다.",
+    "simplified": "口"
    }
   ]
  },
@@ -10469,16 +10505,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi28'] = [
   "trans": "베고 받아들인 자가 모두 8천여 명이었고, 공을 논해 상을 주니 후가 된 자가 100여 명이었다.",
   "words": [
    {
-    "g": "諸所誅納",
-    "pos": "명사",
-    "lemma": "諸所誅納",
-    "pinyin": "zhū suǒ zhū nà",
-    "kr_reading": "모두 제, 바 소, 벤 주, 들일 납",
-    "syntax": "[S [SUBJ 諸所誅納] [PRED 八千餘口，]] 八千餘口，의 주어다.",
-    "meaning": "베고 거둔 것이 모두",
-    "background": "성과의 총계다.",
-    "etymology": "諸: 言을 뜻으로, 者를 소리로 한 형성자다. 所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다.",
-    "simplified": "诸所诛纳"
+    "g": "諸",
+    "pos": "관형사",
+    "lemma": "諸",
+    "pinyin": "zhū",
+    "kr_reading": "모두 제",
+    "syntax": "[NP [MOD 諸] 所誅納] 所誅納를 꾸미는 관형어다.",
+    "meaning": "모두",
+    "background": "총계다.",
+    "etymology": "言을 뜻으로, 者를 소리로 한 형성자다. ‘여러’의 뜻과 之於의 합음 겸사로 쓰이며 현대어 諸位에 남아 있다.",
+    "simplified": "诸"
+   },
+   {
+    "g": "所",
+    "pos": "조사",
+    "lemma": "所",
+    "pinyin": "suǒ",
+    "kr_reading": "바 소",
+    "syntax": "[NP [HEAD 所]] 명사화한다.",
+    "meaning": "~한 바",
+    "background": "것이다.",
+    "etymology": "본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다.",
+    "simplified": "所"
+   },
+   {
+    "g": "誅",
+    "pos": "동사",
+    "lemma": "誅",
+    "pinyin": "zhū",
+    "kr_reading": "벤 주",
+    "syntax": "[VP [V 誅]] 서술어다.",
+    "meaning": "베고",
+    "background": "처형이다.",
+    "etymology": "말씀 언(言)과 붉을 주(朱)가 결합한 형성자이다. 죄를 지은 자를 말로써 낱낱이 꾸짖어 성토한 뒤 처단한다는 데서 '베다, 죄를 물어 처형하다'라는 뜻이 나왔다. 오늘날에도 주벌(誅罰), 필주(筆誅) 등의 단어에서 '죄를 물어 엄히 다스리다'라는 본래의 뜻이 이어지고 있다.",
+    "simplified": "诛"
+   },
+   {
+    "g": "納",
+    "pos": "동사",
+    "lemma": "納",
+    "pinyin": "nà",
+    "kr_reading": "들일 납",
+    "syntax": "[VP [V 納]] 서술어다.",
+    "meaning": "거둔 것이",
+    "background": "수용이다.",
+    "etymology": "糸와 內의 결합으로 받아들임을 뜻한다.",
+    "simplified": "纳"
    },
    {
     "g": "八千餘口，",
@@ -33293,16 +33365,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi28'] = [
     "simplified": "兽心"
    },
    {
-    "g": "不以義親，",
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] 以義親，] 서술어를 꾸미는 부사어다.",
+    "meaning": "않고",
+    "background": "부정이다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
+   },
+   {
+    "g": "以",
+    "pos": "전치사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[PP [P 以] [NP 義]] 義를 이끄는 전치사다.",
+    "meaning": "~로써",
+    "background": "수단의 전치사다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
+   },
+   {
+    "g": "義",
+    "pos": "부사",
+    "lemma": "義",
+    "pinyin": "yì",
+    "kr_reading": "옳을 의",
+    "syntax": "[PP 以 [NP 義]] 전치사 以의 목적어다.",
+    "meaning": "의리",
+    "background": "도의다.",
+    "etymology": "義는 羊(아름다움·제물)과 我(성부·위엄)의 형성·회의자로 마땅한 도리를 뜻한다. 《說文解字》(설문해자)는 己之威儀也로 풀이하며, Baxter-Sagart 상고음은 /*ŋ(r)aj-s/이다.",
+    "simplified": "义"
+   },
+   {
+    "g": "親，",
     "pos": "동사",
-    "lemma": "不以義親",
-    "pinyin": "bù yǐ yì qīn",
-    "kr_reading": "아니 불, 써 이, 옳을 의, 친할 친",
-    "syntax": "[VP [V 不以義親]] 서술어다.",
-    "meaning": "의리로 친해지지 않고",
-    "background": "교화 불가다.",
-    "etymology": "不: 부정을 나타내는 지사자이다. 以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
-    "simplified": "不以义亲"
+    "lemma": "親",
+    "pinyin": "qīn",
+    "kr_reading": "친할 친",
+    "syntax": "[VP [V 親]] 서술어다.",
+    "meaning": "친해지지",
+    "background": "교화다.",
+    "etymology": "親은 見과 亲(성부)의 형성자이다. 《說文解字》(설문해자)는 至也로 풀이한다.",
+    "simplified": "亲"
    },
    {
     "g": "強",
@@ -43775,16 +43883,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi28'] = [
     "simplified": "则"
    },
    {
-    "g": "應涪之兵",
+    "g": "應",
+    "pos": "동사",
+    "lemma": "應",
+    "pinyin": "yìng",
+    "kr_reading": "응할 응",
+    "syntax": "[NP [MOD 應] 兵] 兵를 꾸미는 관형어다.",
+    "meaning": "응원할",
+    "background": "지원이다.",
+    "etymology": "心을 뜻으로 해 마음으로 받아 대답함을 뜻한다. ‘호응하다’일 때는 거성으로 읽는다.",
+    "simplified": "应"
+   },
+   {
+    "g": "涪",
+    "pos": "고유명사",
+    "lemma": "涪",
+    "pinyin": "Fú",
+    "kr_reading": "물이름 부",
+    "syntax": "[VP 應 [OBJ 涪]] 應의 목적어다.",
+    "meaning": "부현을",
+    "background": "현 이름이다.",
+    "etymology": "강 이름이자 현 이름으로 지명에서는 fú로 읽는다.",
+    "simplified": "涪"
+   },
+   {
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
+   },
+   {
+    "g": "兵",
     "pos": "명사",
-    "lemma": "應涪之兵",
-    "pinyin": "yìng Fú zhī bīng",
-    "kr_reading": "응할 응, 물이름 부, 갈 지, 병사 병",
-    "syntax": "[S [SUBJ 應涪之兵] [PRED 寡矣。]] 寡矣。의 주어다.",
-    "meaning": "부를 응원할 병력이",
+    "lemma": "兵",
+    "pinyin": "bīng",
+    "kr_reading": "병사 병",
+    "syntax": "[S [SUBJ 兵] [PRED 寡矣。]] 寡矣。의 주어다.",
+    "meaning": "병력이",
     "background": "원군이다.",
-    "etymology": "應: 心을 뜻으로 해 마음으로 받아 대답함을 뜻한다. 涪: 강 이름이자 현 이름으로 지명에서는 fú로 읽는다.",
-    "simplified": "应涪之兵"
+    "etymology": "兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다. 《說文解字》(설문해자)는 械也로 풀이하며, Baxter-Sagart 상고음은 /*praŋ/이다.",
+    "simplified": "兵"
    },
    {
     "g": "寡",
@@ -52691,16 +52835,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi28'] = [
     "simplified": "也"
    },
    {
-    "g": "不利東北，",
-    "pos": "명사",
-    "lemma": "不利東北",
-    "pinyin": "bù lì dōng běi",
-    "kr_reading": "아니 불, 이로울 리, 동녘 동, 북녘 북",
-    "syntax": "[NP [HEAD 不利東北]] 주제를 띄운다.",
-    "meaning": "동북이 이롭지 않음은",
+    "g": "不利",
+    "pos": "동사",
+    "lemma": "不利",
+    "pinyin": "bù lì",
+    "kr_reading": "아니 불, 이로울 리",
+    "syntax": "[NP [HEAD 不利]] 주제를 띄운다.",
+    "meaning": "이롭지 않음은",
     "background": "괘사 인용이다.",
     "etymology": "不: 부정을 나타내는 지사자이다. 利: 《說文解字》(설문해자)는 刀와 禾의 회의자로 낫으로 벼를 베듯 날카롭고 이로움을 뜻한다.",
-    "simplified": "不利东北"
+    "simplified": "不利"
+   },
+   {
+    "g": "東北，",
+    "pos": "부사",
+    "lemma": "東北",
+    "pinyin": "dōng běi",
+    "kr_reading": "동녘 동, 북녘 북",
+    "syntax": "[VP 不利 [OBJ 東北]] 不利의 목적어다.",
+    "meaning": "동북이",
+    "background": "방위다.",
+    "etymology": "東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다. 北: 《說文解字》(설문해자)는 두 사람이 등을 맞댄 회의자(背의 본자)에서 방위 '북쪽'으로 가차되었다.",
+    "simplified": "东北"
    },
    {
     "g": "其",
@@ -68633,16 +68789,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi28'] = [
     "simplified": "巴蜀"
    },
    {
-    "g": "一州之眾，",
+    "g": "一州",
     "pos": "명사",
-    "lemma": "一州之眾",
-    "pinyin": "yī zhōu zhī zhòng",
-    "kr_reading": "한 일, 고을 주, 갈 지, 무리 중",
-    "syntax": "[NP [HEAD 一州之眾]] 주제를 띄운다.",
-    "meaning": "한 주의 무리로",
-    "background": "적은 병력이다.",
+    "lemma": "一州",
+    "pinyin": "yī zhōu",
+    "kr_reading": "한 일, 고을 주",
+    "syntax": "[NP [MOD 一州] 眾，] 眾，를 꾸미는 관형어다.",
+    "meaning": "한 주",
+    "background": "익주를 이른다.",
     "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 州: 州는 물 가운데 땅의 상형자이다.",
-    "simplified": "一州之众"
+    "simplified": "一州"
+   },
+   {
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
+   },
+   {
+    "g": "眾，",
+    "pos": "명사",
+    "lemma": "眾",
+    "pinyin": "zhòng",
+    "kr_reading": "무리 중",
+    "syntax": "[NP [HEAD 眾]] 주제를 띄운다.",
+    "meaning": "무리로",
+    "background": "적은 병력이다.",
+    "etymology": "眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다.",
+    "simplified": "众"
    },
    {
     "g": "分張",
@@ -75593,16 +75773,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi28'] = [
     "simplified": "向化"
    },
    {
-    "g": "無思不服，",
+    "g": "無",
     "pos": "동사",
-    "lemma": "無思不服",
-    "pinyin": "wú sī bù fú",
-    "kr_reading": "없을 무, 생각 사, 아니 불, 옷 복",
-    "syntax": "[VP [V 無思不服]] 서술어다.",
-    "meaning": "복종하려 하지 않는 이가 없으며",
-    "background": "『시경』의 표현이다.",
-    "etymology": "無: 無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 思: 머리(囟)와 마음(心)의 결합으로 생각함이다.",
-    "simplified": "无思不服"
+    "lemma": "無",
+    "pinyin": "wú",
+    "kr_reading": "없을 무",
+    "syntax": "[VP [V 無] [OBJ 思不服，]] 思不服，를 목적어로 하는 동사다.",
+    "meaning": "없으며",
+    "background": "부재다.",
+    "etymology": "無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 《說文解字》(설문해자)에 원래 亡의 뜻으로 풀이되며 Schuessler는 상고음 *ma로 재구한다.",
+    "simplified": "无"
+   },
+   {
+    "g": "思",
+    "pos": "명사",
+    "lemma": "思",
+    "pinyin": "sī",
+    "kr_reading": "생각 사",
+    "syntax": "[VP 無 [OBJ 思]] 無의 목적어다.",
+    "meaning": "생각하는 이가",
+    "background": "마음이다.",
+    "etymology": "머리(囟)와 마음(心)의 결합으로 생각함이다.",
+    "simplified": "思"
+   },
+   {
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] 服，] 서술어를 꾸미는 부사어다.",
+    "meaning": "않으려고",
+    "background": "부정이다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
+   },
+   {
+    "g": "服，",
+    "pos": "동사",
+    "lemma": "服",
+    "pinyin": "fú",
+    "kr_reading": "옷 복",
+    "syntax": "[VP [V 服]] 서술어다.",
+    "meaning": "복종하지",
+    "background": "귀순이다.",
+    "etymology": "舟(盤)와 사람을 누르는 손의 결합으로 ‘복종하다’를 뜻한다.",
+    "simplified": "服"
    },
    {
     "g": "師",
@@ -76163,16 +76379,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi28'] = [
     "simplified": "逸豫"
    },
    {
-    "g": "後來其蘇，",
+    "g": "後",
     "pos": "명사",
-    "lemma": "後來其蘇",
-    "pinyin": "hòu lái qí Sū",
-    "kr_reading": "뒤 후, 올 래, 그 기, 되살아날 소",
-    "syntax": "[S [SUBJ 後來其蘇] [PRED 義無以過。]] 義無以過。의 주어다.",
-    "meaning": "임금이 오면 살아난다는 것도",
-    "background": "『서경』의 인용이다.",
-    "etymology": "後: 길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다. 來: 來는 보리 이삭의 상형자에서 '오다'로 가차되었으며 Baxter-Sagart 상고음 *mə.rˤək으로 재구된다.",
-    "simplified": "后来其苏"
+    "lemma": "後",
+    "pinyin": "hòu",
+    "kr_reading": "뒤 후",
+    "syntax": "[S [SUBJ 後] [PRED 來其蘇，]] 來其蘇，의 주어다.",
+    "meaning": "임금이",
+    "background": "后의 뜻으로 『서경』의 말이다.",
+    "etymology": "길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다.",
+    "simplified": "后"
+   },
+   {
+    "g": "來",
+    "pos": "동사",
+    "lemma": "來",
+    "pinyin": "lái",
+    "kr_reading": "올 래",
+    "syntax": "[VP [V 來]] 서술어다.",
+    "meaning": "오면",
+    "background": "도래다.",
+    "etymology": "來는 보리 이삭의 상형자에서 '오다'로 가차되었으며 Baxter-Sagart 상고음 *mə.rˤək으로 재구된다.",
+    "simplified": "来"
+   },
+   {
+    "g": "其",
+    "pos": "부사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[VP [ADV 其] 蘇，] 서술어를 꾸미는 부사어다.",
+    "meaning": "그",
+    "background": "어기를 돕는다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
+   },
+   {
+    "g": "蘇，",
+    "pos": "동사",
+    "lemma": "蘇",
+    "pinyin": "Sū",
+    "kr_reading": "되살아날 소",
+    "syntax": "[VP [V 蘇]] 서술어다.",
+    "meaning": "살아난다는 것도",
+    "background": "소생이다.",
+    "etymology": "여기서는 성이다.",
+    "simplified": "苏"
    },
    {
     "g": "義",
@@ -76823,16 +77075,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi28'] = [
     "simplified": "独克"
    },
    {
-    "g": "有征無戰。",
+    "g": "有",
     "pos": "동사",
-    "lemma": "有征無戰",
-    "pinyin": "yǒu zhēng wú zhàn",
-    "kr_reading": "있을 유, 칠 정, 없을 무, 싸움 전",
-    "syntax": "[VP [V 有征無戰]] 서술어다.",
-    "meaning": "정벌은 있어도 전투는 없었다",
-    "background": "무혈 평정이다.",
-    "etymology": "有: 고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 征: 彳과 正의 결합으로, 正(성읍을 향해 발이 나아감)에 길의 뜻을 더한 글자다.",
-    "simplified": "有征无战"
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有] [OBJ 征]] 征를 목적어로 하는 동사다.",
+    "meaning": "있어도",
+    "background": "존재다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
+   },
+   {
+    "g": "征",
+    "pos": "동사",
+    "lemma": "征",
+    "pinyin": "zhēng",
+    "kr_reading": "칠 정",
+    "syntax": "[VP 有 [OBJ 征]] 有의 목적어다.",
+    "meaning": "정벌은",
+    "background": "바로잡는 원정이다.",
+    "etymology": "彳과 正의 결합으로, 正(성읍을 향해 발이 나아감)에 길의 뜻을 더한 글자다. 먼 길을 가다에서 윗사람이 아랫사람을 치는 정벌의 뜻으로 굳었다.",
+    "simplified": "征"
+   },
+   {
+    "g": "無",
+    "pos": "동사",
+    "lemma": "無",
+    "pinyin": "wú",
+    "kr_reading": "없을 무",
+    "syntax": "[VP [V 無] [OBJ 戰。]] 戰。를 목적어로 하는 동사다.",
+    "meaning": "없었다",
+    "background": "부재다.",
+    "etymology": "無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 《說文解字》(설문해자)에 원래 亡의 뜻으로 풀이되며 Schuessler는 상고음 *ma로 재구한다.",
+    "simplified": "无"
+   },
+   {
+    "g": "戰。",
+    "pos": "동사",
+    "lemma": "戰",
+    "pinyin": "zhàn",
+    "kr_reading": "싸움 전",
+    "syntax": "[VP 無 [OBJ 戰]] 無의 목적어다.",
+    "meaning": "전투는",
+    "background": "교전이다.",
+    "etymology": "單(사냥 도구·무기)과 戈(창)의 결합으로 ‘싸우다’를 뜻한다.",
+    "simplified": "战"
    }
   ]
  },
