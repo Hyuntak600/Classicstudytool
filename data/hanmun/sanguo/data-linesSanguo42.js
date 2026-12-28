@@ -2765,16 +2765,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo42'] = [
     "simplified": "有"
    },
    {
-    "g": "詩曰：",
+    "g": "詩",
+    "pos": "명사",
+    "lemma": "詩",
+    "pinyin": "shī",
+    "kr_reading": "시 시",
+    "syntax": "[S [SUBJ 詩]] 주어다.",
+    "meaning": "시에",
+    "background": "읊은 작품이다.",
+    "etymology": "詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 《說文解字》(설문해자)는 志也로 풀이하며, Baxter-Sagart 상고음은 /*s.tə/이다.",
+    "simplified": "诗"
+   },
+   {
+    "g": "曰：",
     "pos": "동사",
-    "lemma": "詩曰",
-    "pinyin": "shī yuē",
-    "kr_reading": "시 시, 가로 왈",
-    "syntax": "[VP [V 詩曰]] 서술어다.",
-    "meaning": "시로 말했다",
-    "background": "찬미다.",
-    "etymology": "詩: 詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "诗曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    }
   ]
  },
@@ -5939,16 +5951,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo42'] = [
     "simplified": "有"
    },
    {
-    "g": "詩曰：",
+    "g": "詩",
+    "pos": "명사",
+    "lemma": "詩",
+    "pinyin": "shī",
+    "kr_reading": "시 시",
+    "syntax": "[S [SUBJ 詩]] 주어다.",
+    "meaning": "시에",
+    "background": "읊은 작품이다.",
+    "etymology": "詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 《說文解字》(설문해자)는 志也로 풀이하며, Baxter-Sagart 상고음은 /*s.tə/이다.",
+    "simplified": "诗"
+   },
+   {
+    "g": "曰：",
     "pos": "동사",
-    "lemma": "詩曰",
-    "pinyin": "shī yuē",
-    "kr_reading": "시 시, 가로 왈",
-    "syntax": "[VP [V 詩曰]] 서술어다.",
-    "meaning": "시로 말했다",
-    "background": "찬미다.",
-    "etymology": "詩: 詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "诗曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    }
   ]
  },
@@ -19049,16 +19073,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo42'] = [
     "simplified": "谓"
    },
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕에게 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "魯肅",
