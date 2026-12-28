@@ -10175,16 +10175,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi51'] = [
     "simplified": "建安"
    },
    {
-    "g": "二十四年",
-    "pos": "부사",
-    "lemma": "二十四年",
-    "pinyin": "èr shí sì nián",
-    "kr_reading": "두 이, 열 십, 넉 사, 해 년",
-    "syntax": "[VP [ADV 二十四年] 卒] 서술어를 꾸미는 부사어다.",
-    "meaning": "24년",
-    "background": "219년",
-    "etymology": "二·十·四는 수사이고 年은 禾와 人(千)의 형성·회의자이다. 《說文解字》(설문해자)는 年을 穀熟也로 풀이한다.",
-    "simplified": "二十四年"
+    "g": "二十四",
+    "pos": "수사",
+    "lemma": "二十四",
+    "pinyin": "èr shí sì",
+    "kr_reading": "두 이, 열 십, 석 사 / 넉 사",
+    "syntax": "[NP [NUM 二十四] 年] 햇수를 나타낸다.",
+    "meaning": "24",
+    "background": "수",
+    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
+    "simplified": "二十四"
+   },
+   {
+    "g": "年",
+    "pos": "명사",
+    "lemma": "年",
+    "pinyin": "nián",
+    "kr_reading": "해 년",
+    "syntax": "[NP [HEAD 年]] 햇수의 단위다.",
+    "meaning": "년",
+    "background": "단위",
+    "etymology": "벼 화(禾)와 사람 인(人)이 결합한 형성자이다. 사람이 벼를 짊어지고 가는 모습, 곧 한 해 농사를 거두어들이는 장면을 형상화한 것으로, 곡식이 익어 수확하기까지의 한 주기, 즉 '한 해'를 가리키게 되었다. 농경사회에서 시간의 단위가 곧 수확의 주기와 직결되어 있었음을 보여주는 대표적 글자이다.",
+    "simplified": "年"
    },
    {
     "g": "卒。",
