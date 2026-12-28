@@ -25799,16 +25799,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo32'] = [
     "simplified": "引"
    },
    {
-    "g": "三百壯士，",
-    "pos": "명사",
-    "lemma": "三百壯士",
-    "pinyin": "sān bǎi zhuàng shì",
-    "kr_reading": "석 삼, 일백 백, 씩씩할 장, 선비 사",
-    "syntax": "[VP  [OBJ 三百壯士]] 의 목적어다.",
-    "meaning": "장사 삼백을",
-    "background": "병사다.",
+    "g": "三百",
+    "pos": "수량사",
+    "lemma": "三百",
+    "pinyin": "sān bǎi",
+    "kr_reading": "석 삼, 일백 백",
+    "syntax": "[NP [MOD 三百] 壯士] 壯士를 꾸미는 관형어다.",
+    "meaning": "삼백",
+    "background": "수다.",
     "etymology": "三: 《說文解字》(설문해자)는 하늘·땅·사람의 셋을 세 가로획으로 그린 지사자로 풀이한다. 百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다.",
-    "simplified": "三百壮士"
+    "simplified": "三百"
+   },
+   {
+    "g": "壯士，",
+    "pos": "명사",
+    "lemma": "壯士",
+    "pinyin": "zhuàng shì",
+    "kr_reading": "씩씩할 장, 선비 사",
+    "syntax": "[VP 引 [OBJ 壯士]] 引의 목적어다.",
+    "meaning": "장사를",
+    "background": "병사다.",
+    "etymology": "壯: 壯은 士(남자)와 爿(성부)의 형성자로 크고 건장함을 뜻한다. 士: 士는 도끼 상형에서 선비·무사로 확장되었다.",
+    "simplified": "壮士"
    },
    {
     "g": "夤夜",
@@ -26051,16 +26063,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo32'] = [
     "simplified": "在"
    },
    {
-    "g": "突門閣上，",
+    "g": "突門",
     "pos": "명사",
-    "lemma": "突門閣上",
-    "pinyin": "tū mén gé shàng",
-    "kr_reading": "갑자기 돌, 문 문, 누각 각, 위 상",
-    "syntax": "[VP  [OBJ 突門閣上]] 의 목적어다.",
-    "meaning": "돌문 누각 위에",
-    "background": "성루다.",
+    "lemma": "突門",
+    "pinyin": "tū mén",
+    "kr_reading": "갑자기 돌, 문 문",
+    "syntax": "[NP [MOD 突門] 閣] 閣를 꾸미는 관형어다.",
+    "meaning": "돌문",
+    "background": "성의 비상문이다.",
     "etymology": "突: 구멍에서 개가 튀어나오는 모양이다. 門: 두 짝 문을 본뜬 글자다.",
-    "simplified": "突门阁上"
+    "simplified": "突门"
+   },
+   {
+    "g": "閣",
+    "pos": "명사",
+    "lemma": "閣",
+    "pinyin": "gé",
+    "kr_reading": "누각 각",
+    "syntax": "[PP 在 [NP 閣]] 전치사 在의 목적어다.",
+    "meaning": "누각",
+    "background": "문루다.",
+    "etymology": "門을 뜻으로, 各을 소리로 한 누각이다.",
+    "simplified": "阁"
+   },
+   {
+    "g": "上，",
+    "pos": "방위사",
+    "lemma": "上",
+    "pinyin": "shàng",
+    "kr_reading": "위 상",
+    "syntax": "[NP [HEAD 上]] 누각 위라는 뜻이다.",
+    "meaning": "위에",
+    "background": "방위를 나타낸다.",
+    "etymology": "기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 책의 상편을 가리키기도 한다.",
+    "simplified": "上"
    },
    {
     "g": "望見",
@@ -26351,16 +26387,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo32'] = [
     "simplified": "及"
    },
    {
-    "g": "三百壯士，",
-    "pos": "명사",
-    "lemma": "三百壯士",
-    "pinyin": "sān bǎi zhuàng shì",
-    "kr_reading": "석 삼, 일백 백, 씩씩할 장, 선비 사",
-    "syntax": "[S [SUBJ 三百壯士]] 주어다.",
-    "meaning": "장사 삼백이",
-    "background": "병사다.",
+    "g": "三百",
+    "pos": "수량사",
+    "lemma": "三百",
+    "pinyin": "sān bǎi",
+    "kr_reading": "석 삼, 일백 백",
+    "syntax": "[NP [MOD 三百] 壯士] 壯士를 꾸미는 관형어다.",
+    "meaning": "삼백",
+    "background": "수다.",
     "etymology": "三: 《說文解字》(설문해자)는 하늘·땅·사람의 셋을 세 가로획으로 그린 지사자로 풀이한다. 百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다.",
-    "simplified": "三百壮士"
+    "simplified": "三百"
+   },
+   {
+    "g": "壯士，",
+    "pos": "명사",
+    "lemma": "壯士",
+    "pinyin": "zhuàng shì",
+    "kr_reading": "씩씩할 장, 선비 사",
+    "syntax": "[S [SUBJ 壯士] [PRED 死]] 死의 주어다.",
+    "meaning": "장사가",
+    "background": "병사다.",
+    "etymology": "壯: 壯은 士(남자)와 爿(성부)의 형성자로 크고 건장함을 뜻한다. 士: 士는 도끼 상형에서 선비·무사로 확장되었다.",
+    "simplified": "壮士"
    },
    {
     "g": "皆",
