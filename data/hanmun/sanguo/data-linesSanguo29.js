@@ -6023,16 +6023,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo29'] = [
   "trans": "경솔하고 대비가 없으며 성급하고 꾀가 적으니 필부의 용맹일 뿐이라, 뒷날 반드시 소인의 손에 죽을 것이라 하였습니다.\"",
   "words": [
    {
-    "g": "輕而無備，",
+    "g": "輕",
     "pos": "동사",
-    "lemma": "輕而無備",
-    "pinyin": "qīng ér wú Bèi",
-    "kr_reading": "가벼울 경, 말이을 이, 없을 무, 갖출 비",
-    "syntax": "[VP [V 輕而無備]] 서술어다.",
-    "meaning": "가볍고 방비가 없으며",
+    "lemma": "輕",
+    "pinyin": "qīng",
+    "kr_reading": "가벼울 경",
+    "syntax": "[VP [V 輕]] 서술어다.",
+    "meaning": "가볍고",
     "background": "경솔이다.",
-    "etymology": "輕: 輕은 車와 巠(소리)의 형성자로 《說文解字》(설문해자)에 '가벼운 수레'에서 '업신여기다'가 파생되었다. 而: 본래 턱수염이 늘어진 모습을 그린 상형자였다는 설이 유력하다.",
-    "simplified": "轻而无备"
+    "etymology": "輕은 車와 巠(소리)의 형성자로 《說文解字》(설문해자)에 '가벼운 수레'에서 '업신여기다'가 파생되었다.",
+    "simplified": "轻"
+   },
+   {
+    "g": "而",
+    "pos": "접속사",
+    "lemma": "而",
+    "pinyin": "ér",
+    "kr_reading": "말이을 이",
+    "syntax": "[ConjP [C 而]] 두 술어를 잇는 접속사다.",
+    "meaning": "그리고",
+    "background": "앞뒤 동작을 연결한다.",
+    "etymology": "본래 턱수염이 늘어진 모습을 그린 상형자였다는 설이 유력하다. 수염이라는 구체적 형상과는 무관하게, 이후 그 발음만 빌려 문장 성분을 이어주는 접속사로 가차되어 쓰이게 되었다. 오늘날 而가 부수로 들어간 글자 중에는 본래의 '수염' 이미지가 남아 있는 경우가 거의 없을 만큼, 가차 용법이 본래 뜻을 완전히 대체한 대표적 사례이다.",
+    "simplified": "而"
+   },
+   {
+    "g": "無備，",
+    "pos": "동사",
+    "lemma": "無備",
+    "pinyin": "wú Bèi",
+    "kr_reading": "없을 무, 갖출 비",
+    "syntax": "[VP [V 無備]] 서술어다.",
+    "meaning": "방비가 없으며",
+    "background": "무대비다.",
+    "etymology": "無: 無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 備: 備는 人과 𤰇의 형성자이다.",
+    "simplified": "无备"
    },
    {
     "g": "性急",
@@ -9173,16 +9197,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo29'] = [
     "simplified": "人"
    },
    {
-    "g": "衣服飲食，",
+    "g": "衣服",
     "pos": "명사",
-    "lemma": "衣服飲食",
-    "pinyin": "yī fú yǐn shí",
-    "kr_reading": "옷 의, 옷 복, 마실 음, 먹을 식",
-    "syntax": "[NP [HEAD 衣服飲食]] 주제를 띄운다.",
-    "meaning": "옷과 음식은",
-    "background": "생활필수품이다.",
+    "lemma": "衣服",
+    "pinyin": "yī fú",
+    "kr_reading": "옷 의, 옷 복",
+    "syntax": "[NP [HEAD 衣服]] 주제를 띄운다.",
+    "meaning": "옷과",
+    "background": "의복이다.",
     "etymology": "衣: 윗옷의 깃과 섶을 본뜬 상형자다. 服: 舟(盤)와 사람을 누르는 손의 결합으로 ‘복종하다’를 뜻한다.",
-    "simplified": "衣服饮食"
+    "simplified": "衣服"
+   },
+   {
+    "g": "飲食，",
+    "pos": "동사",
+    "lemma": "飲食",
+    "pinyin": "yǐn shí",
+    "kr_reading": "마실 음, 먹을 식",
+    "syntax": "[NP [HEAD 飲食]] 주제를 띄운다.",
+    "meaning": "음식은",
+    "background": "먹을거리다.",
+    "etymology": "飲은 欠(입 벌림)과 酉(술병) 계열의 회의자이고 食은 亼과 皀(밥그릇)의 회의자이다. 《說文解字》(설문해자)는 飲을 歠也로 풀이한다.",
+    "simplified": "饮食"
    },
    {
     "g": "從",
@@ -27347,16 +27383,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo29'] = [
     "simplified": "力"
    },
    {
-    "g": "繼之以死！」",
+    "g": "繼",
     "pos": "동사",
-    "lemma": "繼之以死",
-    "pinyin": "jì zhī yǐ sǐ",
-    "kr_reading": "이을 계, 갈 지, 써 이, 죽을 사",
-    "syntax": "[VP [V 繼之以死]] 서술어다.",
-    "meaning": "죽음으로 잇겠습니다",
-    "background": "목숨을 다함이다.",
-    "etymology": "繼: 繼는 糸와 㡭의 회의자이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
-    "simplified": "继之以死"
+    "lemma": "繼",
+    "pinyin": "jì",
+    "kr_reading": "이을 계",
+    "syntax": "[VP [V 繼] [OBJ 之以死！」]] 之以死！」를 목적어로 하는 동사다.",
+    "meaning": "잇겠습니다",
+    "background": "이어 감이다.",
+    "etymology": "繼는 糸와 㡭의 회의자이다. 《說文解字》(설문해자)는 續也로 풀이한다.",
+    "simplified": "继"
+   },
+   {
+    "g": "之",
+    "pos": "소사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[VP 繼 [OBJ 之]] 繼의 목적어다.",
+    "meaning": "그 일을",
+    "background": "충성을 가리킨다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
+   },
+   {
+    "g": "以",
+    "pos": "전치사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[PP [P 以] [NP 死！」]] 死！」를 이끄는 전치사다.",
+    "meaning": "~으로써",
+    "background": "수단의 전치사다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
+   },
+   {
+    "g": "死！」",
+    "pos": "동사",
+    "lemma": "死",
+    "pinyin": "sǐ",
+    "kr_reading": "죽을 사",
+    "syntax": "[PP 以 [NP 死]] 전치사 以의 목적어다.",
+    "meaning": "죽음",
+    "background": "목숨을 바침이다.",
+    "etymology": "뼈 앞에 사람이 무릎 꿇은 모양이다.",
+    "simplified": "死"
    }
   ]
  },
