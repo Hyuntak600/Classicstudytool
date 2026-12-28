@@ -28673,16 +28673,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi48'] = [
     "simplified": "西南"
    },
    {
-    "g": "百八十丈。",
-    "pos": "명사",
-    "lemma": "百八十丈",
-    "pinyin": "bǎi bā shí zhàng",
-    "kr_reading": "일백 백, 여덟 팔, 열 십, 어른 장",
-    "syntax": "[VP 燒 [OBJ 百八十丈]] 燒의 목적어다.",
-    "meaning": "180장",
-    "background": "길이",
+    "g": "百八十",
+    "pos": "수사",
+    "lemma": "百八十",
+    "pinyin": "bǎi bā shí",
+    "kr_reading": "일백 백, 여덟 팔, 열 십",
+    "syntax": "[NP [NUM 百八十] 丈] 길이의 수를 나타낸다.",
+    "meaning": "180",
+    "background": "수",
     "etymology": "百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다. 八: 八은 사물이 양쪽으로 갈라진 형상의 지사자로 수사 8을 나타낸다.",
-    "simplified": "百八十丈"
+    "simplified": "百八十"
+   },
+   {
+    "g": "丈。",
+    "pos": "명사",
+    "lemma": "丈",
+    "pinyin": "zhàng",
+    "kr_reading": "어른 장",
+    "syntax": "[NP [HEAD 丈]] 길이의 단위다.",
+    "meaning": "장",
+    "background": "단위",
+    "etymology": "열 자 길이의 단위다.",
+    "simplified": "丈"
    }
   ]
  },
@@ -43907,16 +43919,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi48'] = [
     "simplified": "使者"
    },
    {
-    "g": "二十五人",
-    "pos": "명사",
-    "lemma": "二十五人",
-    "pinyin": "èr shí wǔ rén",
-    "kr_reading": "두 이, 열 십, 다섯 오, 사람 인",
-    "syntax": "[NP [HEAD 二十五人]] 동격",
-    "meaning": "스물다섯 사람",
+    "g": "二十五",
+    "pos": "수사",
+    "lemma": "二十五",
+    "pinyin": "èr shí wǔ",
+    "kr_reading": "두 이, 열 십, 다섯 오",
+    "syntax": "[NP [NUM 二十五] 人] 인원 수를 나타낸다.",
+    "meaning": "25",
     "background": "수",
     "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
-    "simplified": "二十五人"
+    "simplified": "二十五"
+   },
+   {
+    "g": "人",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[NP [HEAD 人]] 인원의 단위다.",
+    "meaning": "사람",
+    "background": "인원",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    },
    {
     "g": "分",
