@@ -20723,16 +20723,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi44'] = [
     "simplified": "步兵"
    },
    {
-    "g": "五六千人。",
-    "pos": "명사",
-    "lemma": "五六千人",
-    "pinyin": "wǔ liù qiān rén",
-    "kr_reading": "다섯 오, 여섯 륙, 일천 천, 사람 인",
-    "syntax": "[NP [HEAD 五六千人]] 보어",
-    "meaning": "5, 6천 명",
-    "background": "수량",
+    "g": "五六千",
+    "pos": "수사",
+    "lemma": "五六千",
+    "pinyin": "wǔ liù qiān",
+    "kr_reading": "다섯 오, 여섯 륙, 일천 천",
+    "syntax": "[NP [NUM 五六千] 人] 어림수를 나타낸다.",
+    "meaning": "5, 6천",
+    "background": "수",
     "etymology": "五: 두 획이 위아래 선 사이에서 엇갈리는 모양의 글자로, 《說文解字》(설문해자)는 음양이 천지 사이에서 교차함이라 풀었다. 六: 지붕을 덮은 집 모양의 글자가 수 ‘여섯’으로 가차되었다.",
-    "simplified": "五六千人"
+    "simplified": "五六千"
+   },
+   {
+    "g": "人。",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[NP [HEAD 人]] 사람을 세는 말이다.",
+    "meaning": "명",
+    "background": "인원",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    }
   ]
  },
