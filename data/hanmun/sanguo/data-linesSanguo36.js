@@ -9959,16 +9959,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "曰"
    },
    {
-    "g": "徐庶之",
+    "g": "徐庶",
     "pos": "고유명사",
-    "lemma": "徐庶之",
-    "pinyin": "Xú shù zhī",
-    "kr_reading": "천천히 서, 여러 서, 갈 지",
-    "syntax": "[NP [MOD 徐庶之] ] 를 꾸미는 관형어다.",
-    "meaning": "\"서서의",
-    "background": "서원직이다.",
-    "etymology": "徐: 彳을 뜻으로 해 천천히 감이며 여기서는 서주다. 庶: 집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다.",
-    "simplified": "徐庶之"
+    "lemma": "徐庶",
+    "pinyin": "Xú Shù",
+    "kr_reading": "천천할 서, 여러 서",
+    "syntax": "[NP [MOD 徐庶] ] 를 꾸미는 관형어다.",
+    "meaning": "서서의",
+    "background": "모사다.",
+    "etymology": "徐는 彳과 余의 형성자, 庶는 《說文解字》(설문해자)에서 广(집) 아래 炗(많은 빛·불)을 두어 많음을 뜻한다고 풀이한다. Baxter-Sagart는 庶를 *s-tak-s로 재구한다.",
+    "simplified": "徐庶"
+   },
+   {
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
     "g": "才，",
@@ -11123,16 +11135,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "谓"
    },
    {
-    "g": "之曰：「",
+    "g": "之",
+    "pos": "소사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[VP  [OBJ 之]] 의 목적어다.",
+    "meaning": "그에게",
+    "background": "앞의 인물이다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "之曰",
-    "pinyin": "zhī yuē",
-    "kr_reading": "갈 지, 가로 왈",
-    "syntax": "[VP [V 之曰]] 서술어다.",
-    "meaning": "그에게 말했다",
-    "background": "발언이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "之曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "聞",
@@ -13301,16 +13325,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "谏"
    },
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조에게 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "徐母",
@@ -16367,16 +16403,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "见"
    },
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕에게 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "某",
@@ -18377,16 +18425,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "谓"
    },
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕에게 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "元直",
@@ -19583,16 +19643,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "饮酒"
    },
    {
-    "g": "庶曰：「",
+    "g": "庶",
+    "pos": "고유명사",
+    "lemma": "庶",
+    "pinyin": "shù",
+    "kr_reading": "여러 서",
+    "syntax": "[S [SUBJ 庶]] 주어다.",
+    "meaning": "서가",
+    "background": "서서다.",
+    "etymology": "집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다.",
+    "simplified": "庶"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "庶曰",
-    "pinyin": "shù yuē",
-    "kr_reading": "여러 서, 가로 왈",
-    "syntax": "[VP [V 庶曰]] 서술어다.",
-    "meaning": "서가 말했다",
-    "background": "발언이다.",
-    "etymology": "庶: 집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "庶曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "今",
@@ -20309,16 +20381,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "谓"
    },
    {
-    "g": "徐庶曰：「",
+    "g": "徐庶",
+    "pos": "고유명사",
+    "lemma": "徐庶",
+    "pinyin": "Xú Shù",
+    "kr_reading": "천천할 서, 여러 서",
+    "syntax": "[PP  [NP 徐庶]] 전치사 의 목적어다.",
+    "meaning": "서서에게",
+    "background": "서서다.",
+    "etymology": "徐는 彳과 余의 형성자, 庶는 《說文解字》(설문해자)에서 广(집) 아래 炗(많은 빛·불)을 두어 많음을 뜻한다고 풀이한다. Baxter-Sagart는 庶를 *s-tak-s로 재구한다.",
+    "simplified": "徐庶"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "徐庶曰",
-    "pinyin": "Xú shù yuē",
-    "kr_reading": "천천히 서, 여러 서, 가로 왈",
-    "syntax": "[VP [V 徐庶曰]] 서술어다.",
-    "meaning": "서서에게 말했다",
-    "background": "발언이다.",
-    "etymology": "徐: 彳을 뜻으로 해 천천히 감이며 여기서는 서주다. 庶: 집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다.",
-    "simplified": "徐庶曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "備",
@@ -21929,16 +22013,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "谓"
    },
    {
-    "g": "諸將曰：「",
+    "g": "諸將",
+    "pos": "명사",
+    "lemma": "諸將",
+    "pinyin": "zhū jiàng",
+    "kr_reading": "여러 제, 장수 장",
+    "syntax": "[PP  [NP 諸將]] 전치사 의 목적어다.",
+    "meaning": "여러 장수에게",
+    "background": "장수들이다.",
+    "etymology": "諸는 言과 者(성부)의 형성자로 여러·모두를 뜻하고 將은 寸·肉·爿의 회의·형성자이다. 《說文解字》(설문해자)는 諸를 辯也로 풀이한다.",
+    "simplified": "诸将"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "諸將曰",
-    "pinyin": "zhū jiāng yuē",
-    "kr_reading": "모두 제, 장수 장, 가로 왈",
-    "syntax": "[VP [V 諸將曰]] 서술어다.",
-    "meaning": "여러 장수에게 말했다",
-    "background": "발언이다.",
-    "etymology": "諸: 言을 뜻으로, 者를 소리로 한 형성자다. 將: ‘장차 ~하려 하다’의 뜻을 나타내는 글자다.",
-    "simplified": "诸将曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "願",
@@ -22535,28 +22631,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "执"
    },
    {
-    "g": "庶之",
+    "g": "庶",
     "pos": "고유명사",
-    "lemma": "庶之",
-    "pinyin": "shù zhī",
-    "kr_reading": "여러 서, 갈 지",
-    "syntax": "[NP [MOD 庶之] ] 를 꾸미는 관형어다.",
+    "lemma": "庶",
+    "pinyin": "shù",
+    "kr_reading": "여러 서",
+    "syntax": "[NP [MOD 庶] ] 를 꾸미는 관형어다.",
     "meaning": "서의",
     "background": "서서다.",
-    "etymology": "庶: 집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
-    "simplified": "庶之"
+    "etymology": "집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다.",
+    "simplified": "庶"
    },
    {
-    "g": "手曰：「",
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
+   },
+   {
+    "g": "手",
+    "pos": "명사",
+    "lemma": "手",
+    "pinyin": "shǒu",
+    "kr_reading": "손 수",
+    "syntax": "[VP  [OBJ 手]] 의 목적어다.",
+    "meaning": "손을",
+    "background": "신체다.",
+    "etymology": "손가락을 편 손을 본뜬 글자다.",
+    "simplified": "手"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "手曰",
-    "pinyin": "shǒu yuē",
-    "kr_reading": "손 수, 가로 왈",
-    "syntax": "[VP [V 手曰]] 서술어다.",
-    "meaning": "손을 잡고 말했다",
-    "background": "발언이다.",
-    "etymology": "手: 손가락을 편 손을 본뜬 글자다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "手曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "先生",
@@ -23375,16 +23495,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "何故"
    },
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "因",
@@ -23903,16 +24035,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "谓"
    },
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕에게 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "某",
@@ -27383,16 +27527,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "诸葛"
    },
    {
-    "g": "詩曰：",
+    "g": "詩",
+    "pos": "명사",
+    "lemma": "詩",
+    "pinyin": "shī",
+    "kr_reading": "시 시",
+    "syntax": "[S [SUBJ 詩]] 주어다.",
+    "meaning": "시에",
+    "background": "읊은 작품이다.",
+    "etymology": "詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 《說文解字》(설문해자)는 志也로 풀이하며, Baxter-Sagart 상고음은 /*s.tə/이다.",
+    "simplified": "诗"
+   },
+   {
+    "g": "曰：",
     "pos": "동사",
-    "lemma": "詩曰",
-    "pinyin": "shī yuē",
-    "kr_reading": "시 시, 가로 왈",
-    "syntax": "[VP [V 詩曰]] 서술어다.",
-    "meaning": "시를 지어 말했다",
-    "background": "시작이다.",
-    "etymology": "詩: 詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "诗曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    }
   ]
  },
@@ -27803,16 +27959,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo36'] = [
     "simplified": "闻"
    },
    {
-    "g": "徐庶之",
+    "g": "徐庶",
     "pos": "고유명사",
-    "lemma": "徐庶之",
-    "pinyin": "Xú shù zhī",
-    "kr_reading": "천천히 서, 여러 서, 갈 지",
-    "syntax": "[NP [MOD 徐庶之] ] 를 꾸미는 관형어다.",
+    "lemma": "徐庶",
+    "pinyin": "Xú Shù",
+    "kr_reading": "천천할 서, 여러 서",
+    "syntax": "[NP [MOD 徐庶] ] 를 꾸미는 관형어다.",
     "meaning": "서서의",
     "background": "모사다.",
-    "etymology": "徐: 彳을 뜻으로 해 천천히 감이며 여기서는 서주다. 庶: 집 안에서 돌을 달구어 삶는 모양의 글자로, ‘많다’와 ‘바라건대’의 뜻으로 가차되어 쓰인다.",
-    "simplified": "徐庶之"
+    "etymology": "徐는 彳과 余의 형성자, 庶는 《說文解字》(설문해자)에서 广(집) 아래 炗(많은 빛·불)을 두어 많음을 뜻한다고 풀이한다. Baxter-Sagart는 庶를 *s-tak-s로 재구한다.",
+    "simplified": "徐庶"
+   },
+   {
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
     "g": "語，",

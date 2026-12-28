@@ -317,16 +317,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "조조가 말하였다. \"공은 고명한 선비인데 무슨 까닭으로 몸을 굽혀 유비를 섬겼소?\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "公",
@@ -743,16 +755,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "조조가 말하였다. \"공이 이제 여기 왔으니 아침저녁으로 어머님을 모실 수 있게 되었고 나도 맑은 가르침을 들을 수 있게 되었소.\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "公",
@@ -2867,16 +2891,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
     "simplified": "有"
    },
    {
-    "g": "徐母讚曰：",
-    "pos": "동사",
-    "lemma": "徐母讚曰",
-    "pinyin": "Xú mǔ zàn yuē",
-    "kr_reading": "천천히 서, 어미 모, 기릴 찬, 가로 왈",
-    "syntax": "[VP [V 徐母讚曰]] 서술어다.",
-    "meaning": "서모를 찬양하는 글을 지어 말했다",
-    "background": "찬미다.",
+    "g": "徐母",
+    "pos": "고유명사",
+    "lemma": "徐母",
+    "pinyin": "Xú mǔ",
+    "kr_reading": "천천히 서, 어미 모",
+    "syntax": "[VP  [OBJ 徐母]] 의 목적어다.",
+    "meaning": "서서의 어머니를",
+    "background": "모친이다.",
     "etymology": "徐: 彳을 뜻으로 해 천천히 감이며 여기서는 서주다. 母: 母는 어머니의 상형자이다.",
-    "simplified": "徐母赞曰"
+    "simplified": "徐母"
+   },
+   {
+    "g": "讚",
+    "pos": "동사",
+    "lemma": "讚",
+    "pinyin": "zàn",
+    "kr_reading": "기릴 찬",
+    "syntax": "[VP [V 讚]] 서술어다.",
+    "meaning": "찬양해",
+    "background": "찬미다.",
+    "etymology": "讚은 言과 贊의 형성자이다. 《廣韻》(광운)에서 讚은 칭송하고 기림(稱美也)으로 풀이된다.",
+    "simplified": "赞"
+   },
+   {
+    "g": "曰：",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    }
   ]
  },
@@ -4745,16 +4793,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"이분이 혹시 공명이 아닐까?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "此",
@@ -5267,16 +5327,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "사마휘가 말하였다. \"서원직이 여기 있다고 들어 특별히 만나러 왔소.\"",
   "words": [
    {
-    "g": "徽曰：「",
+    "g": "徽",
+    "pos": "고유명사",
+    "lemma": "徽",
+    "pinyin": "huī",
+    "kr_reading": "아름다울 휘",
+    "syntax": "[S [SUBJ 徽]] 주어다.",
+    "meaning": "휘가",
+    "background": "사마휘다.",
+    "etymology": "여기서는 인명이다.",
+    "simplified": "徽"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "徽曰",
-    "pinyin": "huī yuē",
-    "kr_reading": "아름다울 휘, 가로 왈",
-    "syntax": "[VP [V 徽曰]] 서술어다.",
-    "meaning": "휘가 말했다",
-    "background": "발언이다.",
-    "etymology": "徽: 여기서는 인명이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "徽曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "聞",
@@ -5369,16 +5441,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"근래 조조가 그 어머니를 가두자 서서의 어머니가 사람을 보내 편지로 불러 허창으로 돌아갔습니다.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "近",
@@ -5531,16 +5615,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "사마휘가 말하였다. \"그것은 조조의 계책에 걸린 것이오!",
   "words": [
    {
-    "g": "徽曰：「",
+    "g": "徽",
+    "pos": "고유명사",
+    "lemma": "徽",
+    "pinyin": "huī",
+    "kr_reading": "아름다울 휘",
+    "syntax": "[S [SUBJ 徽]] 주어다.",
+    "meaning": "휘가",
+    "background": "사마휘다.",
+    "etymology": "여기서는 인명이다.",
+    "simplified": "徽"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "徽曰",
-    "pinyin": "huī yuē",
-    "kr_reading": "아름다울 휘, 가로 왈",
-    "syntax": "[VP [V 徽曰]] 서술어다.",
-    "meaning": "휘가 말했다",
-    "background": "발언이다.",
-    "etymology": "徽: 여기서는 인명이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "徽曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "此",
@@ -6101,16 +6197,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "사마휘가 말하였다. \"서서의 어머니는 의리가 높으니 반드시 아들을 보기를 부끄러워할 것이오.\"",
   "words": [
    {
-    "g": "徽曰：「",
+    "g": "徽",
+    "pos": "고유명사",
+    "lemma": "徽",
+    "pinyin": "huī",
+    "kr_reading": "아름다울 휘",
+    "syntax": "[S [SUBJ 徽]] 주어다.",
+    "meaning": "휘가",
+    "background": "사마휘다.",
+    "etymology": "여기서는 인명이다.",
+    "simplified": "徽"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "徽曰",
-    "pinyin": "huī yuē",
-    "kr_reading": "아름다울 휘, 가로 왈",
-    "syntax": "[VP [V 徽曰]] 서술어다.",
-    "meaning": "휘가 말했다",
-    "background": "발언이다.",
-    "etymology": "徽: 여기서는 인명이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "徽曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "徐母",
@@ -6203,16 +6311,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"원직이 떠날 때 남양의 제갈량을 천거하였는데 그 사람은 어떻습니까?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "元直",
@@ -6305,16 +6425,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "사마휘가 웃으며 말하였다. \"원직이 떠나려면 저나 떠날 것이지 어찌 또 그 사람을 끌어내어 심혈을 쏟게 하는가?\"",
   "words": [
    {
-    "g": "徽笑曰：「",
+    "g": "徽",
+    "pos": "고유명사",
+    "lemma": "徽",
+    "pinyin": "huī",
+    "kr_reading": "아름다울 휘",
+    "syntax": "[S [SUBJ 徽]] 주어다.",
+    "meaning": "휘가",
+    "background": "사마휘다.",
+    "etymology": "여기서는 인명이다.",
+    "simplified": "徽"
+   },
+   {
+    "g": "笑曰：「",
     "pos": "동사",
-    "lemma": "徽笑曰",
-    "pinyin": "huī xiào yuē",
-    "kr_reading": "아름다울 휘, 웃음 소, 가로 왈",
-    "syntax": "[VP [V 徽笑曰]] 서술어다.",
-    "meaning": "휘가 웃으며 말했다",
+    "lemma": "笑曰",
+    "pinyin": "xiào yuē",
+    "kr_reading": "웃음 소, 가로 왈",
+    "syntax": "[VP [V 笑曰]] 서술어다.",
+    "meaning": "웃으며 말했다",
     "background": "발언이다.",
-    "etymology": "徽: 여기서는 인명이다. 笑: 웃는 모양을 뜻하는 글자다.",
-    "simplified": "徽笑曰"
+    "etymology": "笑: 웃는 모양을 뜻하는 글자다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "笑曰"
    },
    {
     "g": "元直",
@@ -6491,16 +6623,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"선생께서는 어찌 그런 말씀을 하십니까?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "先生",
@@ -6557,16 +6701,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "사마휘가 말하였다. \"공명은 박릉의 최주평, 영천의 석광원, 여남의 맹공위, 그리고 서원직 네 사람과 가까운 벗이오.",
   "words": [
    {
-    "g": "徽曰：「",
+    "g": "徽",
+    "pos": "고유명사",
+    "lemma": "徽",
+    "pinyin": "huī",
+    "kr_reading": "아름다울 휘",
+    "syntax": "[S [SUBJ 徽]] 주어다.",
+    "meaning": "휘가",
+    "background": "사마휘다.",
+    "etymology": "여기서는 인명이다.",
+    "simplified": "徽"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "徽曰",
-    "pinyin": "huī yuē",
-    "kr_reading": "아름다울 휘, 가로 왈",
-    "syntax": "[VP [V 徽曰]] 서술어다.",
-    "meaning": "휘가 말했다",
-    "background": "발언이다.",
-    "etymology": "徽: 여기서는 인명이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "徽曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "孔明",
@@ -7307,16 +7463,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"영천에는 어찌 그리 어진 이가 많습니까!\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "何",
@@ -7397,16 +7565,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "사마휘가 말하였다. \"옛날 천문을 잘 보던 은규가 일찍이 뭇별이 영천 자리에 모였으니 그 땅에는 반드시 어진 선비가 많을 것이라 하였소.\"",
   "words": [
    {
-    "g": "徽曰：「",
+    "g": "徽",
+    "pos": "고유명사",
+    "lemma": "徽",
+    "pinyin": "huī",
+    "kr_reading": "아름다울 휘",
+    "syntax": "[S [SUBJ 徽]] 주어다.",
+    "meaning": "휘가",
+    "background": "사마휘다.",
+    "etymology": "여기서는 인명이다.",
+    "simplified": "徽"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "徽曰",
-    "pinyin": "huī yuē",
-    "kr_reading": "아름다울 휘, 가로 왈",
-    "syntax": "[VP [V 徽曰]] 서술어다.",
-    "meaning": "휘가 말했다",
-    "background": "발언이다.",
-    "etymology": "徽: 여기서는 인명이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "徽曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "昔",
@@ -7895,16 +8075,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "사마휘가 웃으며 말하였다. \"내가 보기에는 이 두 사람에게 견주는 것은 마땅치 않소.",
   "words": [
    {
-    "g": "徽笑曰：「",
+    "g": "徽",
+    "pos": "고유명사",
+    "lemma": "徽",
+    "pinyin": "huī",
+    "kr_reading": "아름다울 휘",
+    "syntax": "[S [SUBJ 徽]] 주어다.",
+    "meaning": "휘가",
+    "background": "사마휘다.",
+    "etymology": "여기서는 인명이다.",
+    "simplified": "徽"
+   },
+   {
+    "g": "笑曰：「",
     "pos": "동사",
-    "lemma": "徽笑曰",
-    "pinyin": "huī xiào yuē",
-    "kr_reading": "아름다울 휘, 웃음 소, 가로 왈",
-    "syntax": "[VP [V 徽笑曰]] 서술어다.",
-    "meaning": "휘가 웃으며 말했다",
+    "lemma": "笑曰",
+    "pinyin": "xiào yuē",
+    "kr_reading": "웃음 소, 가로 왈",
+    "syntax": "[VP [V 笑曰]] 서술어다.",
+    "meaning": "웃으며 말했다",
     "background": "발언이다.",
-    "etymology": "徽: 여기서는 인명이다. 笑: 웃는 모양을 뜻하는 글자다.",
-    "simplified": "徽笑曰"
+    "etymology": "笑: 웃는 모양을 뜻하는 글자다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "笑曰"
    },
    {
     "g": "以",
@@ -8153,16 +8345,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "사마휘가 말하였다. \"주나라를 일으켜 팔백 년을 누리게 한 강자아와 한나라를 일으켜 사백 년을 누리게 한 장자방에 견줄 만하오.\"",
   "words": [
    {
-    "g": "徽曰：「",
+    "g": "徽",
+    "pos": "고유명사",
+    "lemma": "徽",
+    "pinyin": "huī",
+    "kr_reading": "아름다울 휘",
+    "syntax": "[S [SUBJ 徽]] 주어다.",
+    "meaning": "휘가",
+    "background": "사마휘다.",
+    "etymology": "여기서는 인명이다.",
+    "simplified": "徽"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "徽曰",
-    "pinyin": "huī yuē",
-    "kr_reading": "아름다울 휘, 가로 왈",
-    "syntax": "[VP [V 徽曰]] 서술어다.",
-    "meaning": "휘가 말했다",
-    "background": "발언이다.",
-    "etymology": "徽: 여기서는 인명이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "徽曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "可",
@@ -9557,16 +9761,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"와룡 선생은 어디에 사시오?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "臥龍",
@@ -10145,16 +10361,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "시는 이러하였다.",
   "words": [
    {
-    "g": "詩曰：",
+    "g": "詩",
+    "pos": "명사",
+    "lemma": "詩",
+    "pinyin": "shī",
+    "kr_reading": "시 시",
+    "syntax": "[S [SUBJ 詩]] 주어다.",
+    "meaning": "시에",
+    "background": "읊은 작품이다.",
+    "etymology": "詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 《說文解字》(설문해자)는 志也로 풀이하며, Baxter-Sagart 상고음은 /*s.tə/이다.",
+    "simplified": "诗"
+   },
+   {
+    "g": "曰：",
     "pos": "동사",
-    "lemma": "詩曰",
-    "pinyin": "shī yuē",
-    "kr_reading": "시 시, 가로 왈",
-    "syntax": "[VP [V 詩曰]] 서술어다.",
-    "meaning": "시에 말했다",
-    "background": "시작이다.",
-    "etymology": "詩: 詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "诗曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    }
   ]
  },
@@ -11381,16 +11609,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"한나라 좌장군 의성정후 영예주목 황숙 유비가 특별히 선생을 뵈러 왔다.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "漢",
@@ -11621,16 +11861,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"그냥 유비가 찾아왔다고만 말하여라.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "你",
@@ -11699,16 +11951,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "아이가 말하였다. \"선생님께서는 오늘 아침 이미 나가셨습니다.\"",
   "words": [
    {
-    "g": "童子曰：「",
-    "pos": "동사",
-    "lemma": "童子曰",
-    "pinyin": "tóng zǐ yuē",
-    "kr_reading": "아이 동, 아들 자, 가로 왈",
-    "syntax": "[VP [V 童子曰]] 서술어다.",
-    "meaning": "동자가 말했다",
-    "background": "발언이다.",
+    "g": "童子",
+    "pos": "명사",
+    "lemma": "童子",
+    "pinyin": "tóng zǐ",
+    "kr_reading": "아이 동, 아들 자",
+    "syntax": "[S [SUBJ 童子]] 주어다.",
+    "meaning": "동자가",
+    "background": "아이다.",
     "etymology": "童: 본디 종의 뜻에서 아이를 뜻한다. 子: 포대기에 싸인 아이를 본뜬 글자다.",
-    "simplified": "童子曰"
+    "simplified": "童子"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "先生",
@@ -11765,16 +12029,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"어디로 가셨느냐?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "何處",
@@ -11807,16 +12083,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "아이가 말하였다. \"다니시는 곳이 일정하지 않아 어디로 가셨는지 모릅니다.\"",
   "words": [
    {
-    "g": "童子曰：「",
-    "pos": "동사",
-    "lemma": "童子曰",
-    "pinyin": "tóng zǐ yuē",
-    "kr_reading": "아이 동, 아들 자, 가로 왈",
-    "syntax": "[VP [V 童子曰]] 서술어다.",
-    "meaning": "동자가 말했다",
-    "background": "발언이다.",
+    "g": "童子",
+    "pos": "명사",
+    "lemma": "童子",
+    "pinyin": "tóng zǐ",
+    "kr_reading": "아이 동, 아들 자",
+    "syntax": "[S [SUBJ 童子]] 주어다.",
+    "meaning": "동자가",
+    "background": "아이다.",
     "etymology": "童: 본디 종의 뜻에서 아이를 뜻한다. 子: 포대기에 싸인 아이를 본뜬 글자다.",
-    "simplified": "童子曰"
+    "simplified": "童子"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "蹤跡",
@@ -11885,16 +12173,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"언제 돌아오시느냐?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "幾時",
@@ -11927,16 +12227,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "아이가 말하였다. \"돌아오실 날도 일정하지 않아 사나흘 걸리기도 하고 열흘 남짓 걸리기도 합니다.\"",
   "words": [
    {
-    "g": "童子曰：「",
-    "pos": "동사",
-    "lemma": "童子曰",
-    "pinyin": "tóng zǐ yuē",
-    "kr_reading": "아이 동, 아들 자, 가로 왈",
-    "syntax": "[VP [V 童子曰]] 서술어다.",
-    "meaning": "동자가 말했다",
-    "background": "발언이다.",
+    "g": "童子",
+    "pos": "명사",
+    "lemma": "童子",
+    "pinyin": "tóng zǐ",
+    "kr_reading": "아이 동, 아들 자",
+    "syntax": "[S [SUBJ 童子]] 주어다.",
+    "meaning": "동자가",
+    "background": "아이다.",
     "etymology": "童: 본디 종의 뜻에서 아이를 뜻한다. 子: 포대기에 싸인 아이를 본뜬 글자다.",
-    "simplified": "童子曰"
+    "simplified": "童子"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "歸期",
@@ -12161,16 +12473,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"잠시 기다려 보세.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "且",
@@ -12215,16 +12539,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "운장이 말하였다. \"우선 돌아가셨다가 다시 사람을 보내 알아보시는 것이 낫겠습니다.\"",
   "words": [
    {
-    "g": "雲長曰：「",
+    "g": "雲長",
+    "pos": "고유명사",
+    "lemma": "雲長",
+    "pinyin": "Yúncháng",
+    "kr_reading": "구름 운, 길 장",
+    "syntax": "[S [SUBJ 雲長]] 주어다.",
+    "meaning": "운장이",
+    "background": "관우다.",
+    "etymology": "관우의 자다.",
+    "simplified": "云长"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "雲長曰",
-    "pinyin": "yún zhǎng yuē",
-    "kr_reading": "구름 운, 어른 장, 가로 왈",
-    "syntax": "[VP [V 雲長曰]] 서술어다.",
-    "meaning": "운장이 말했다",
-    "background": "발언이다.",
-    "etymology": "雲: 雲은 구름 상형자이다. 長: 머리털이 긴 사람을 그린 글자다.",
-    "simplified": "云长曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "不如",
@@ -13091,16 +13427,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"이분이 틀림없이 와룡 선생이시다.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "此",
@@ -13349,16 +13697,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"유비입니다.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "劉備",
@@ -13541,16 +13901,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"오래전부터 큰 이름을 들었는데 다행히 만나 뵙게 되었습니다.",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "久",
@@ -13847,16 +14219,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "최주평이 말하였다. \"장군은 무슨 까닭으로 공명을 만나려 하시오?\"",
   "words": [
    {
-    "g": "州平曰：「",
-    "pos": "동사",
-    "lemma": "州平曰",
-    "pinyin": "zhōu píng yuē",
-    "kr_reading": "고을 주, 평평할 평, 가로 왈",
-    "syntax": "[VP [V 州平曰]] 서술어다.",
-    "meaning": "주평이 말했다",
-    "background": "발언이다.",
+    "g": "州平",
+    "pos": "고유명사",
+    "lemma": "州平",
+    "pinyin": "zhōu píng",
+    "kr_reading": "고을 주, 평평할 평",
+    "syntax": "[S [SUBJ 州平]] 주어다.",
+    "meaning": "주평이",
+    "background": "최주평이다.",
     "etymology": "州: 州는 물 가운데 땅의 상형자이다. 平: 《說文解字》(설문해자)의 어기가 고르게 펴지는 지사·회의자에서 평정을 뜻한다.",
-    "simplified": "州平曰"
+    "simplified": "州平"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "將軍",
@@ -13925,16 +14309,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"지금 천하가 크게 어지럽고 사방이 구름처럼 소란하니 공명을 만나 나라를 편안히 하고 안정시킬 계책을 구하려 할 뿐입니다.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "方今",
@@ -14111,16 +14507,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "최주평이 웃으며 말하였다. \"공께서 난리를 평정하는 것을 주로 삼으시니 비록 어진 마음이기는 하나, 예로부터 다스려짐과 어지러움은 늘 같지 않았소.",
   "words": [
    {
-    "g": "州平笑曰：「",
-    "pos": "동사",
-    "lemma": "州平笑曰",
-    "pinyin": "zhōu píng xiào yuē",
-    "kr_reading": "고을 주, 평평할 평, 웃음 소, 가로 왈",
-    "syntax": "[VP [V 州平笑曰]] 서술어다.",
-    "meaning": "주평이 웃으며 말했다",
-    "background": "발언이다.",
+    "g": "州平",
+    "pos": "고유명사",
+    "lemma": "州平",
+    "pinyin": "zhōu píng",
+    "kr_reading": "고을 주, 평평할 평",
+    "syntax": "[S [SUBJ 州平]] 주어다.",
+    "meaning": "주평이",
+    "background": "최주평이다.",
     "etymology": "州: 州는 물 가운데 땅의 상형자이다. 平: 《說文解字》(설문해자)의 어기가 고르게 펴지는 지사·회의자에서 평정을 뜻한다.",
-    "simplified": "州平笑曰"
+    "simplified": "州平"
+   },
+   {
+    "g": "笑曰：「",
+    "pos": "동사",
+    "lemma": "笑曰",
+    "pinyin": "xiào yuē",
+    "kr_reading": "웃음 소, 가로 왈",
+    "syntax": "[VP [V 笑曰]] 서술어다.",
+    "meaning": "웃으며 말했다",
+    "background": "발언이다.",
+    "etymology": "笑: 웃는 모양을 뜻하는 글자다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "笑曰"
    },
    {
     "g": "公",
@@ -15473,16 +15881,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"선생의 말씀은 참으로 높은 식견입니다.",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "先生",
@@ -15737,16 +16157,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "최주평이 말하였다. \"산야의 사내라 천하의 일을 함께 논하기에 모자라나 마침 밝은 물음을 받았기에 함부로 말씀드렸소.\"",
   "words": [
    {
-    "g": "州平曰：「",
-    "pos": "동사",
-    "lemma": "州平曰",
-    "pinyin": "zhōu píng yuē",
-    "kr_reading": "고을 주, 평평할 평, 가로 왈",
-    "syntax": "[VP [V 州平曰]] 서술어다.",
-    "meaning": "주평이 말했다",
-    "background": "발언이다.",
+    "g": "州平",
+    "pos": "고유명사",
+    "lemma": "州平",
+    "pinyin": "zhōu píng",
+    "kr_reading": "고을 주, 평평할 평",
+    "syntax": "[S [SUBJ 州平]] 주어다.",
+    "meaning": "주평이",
+    "background": "최주평이다.",
     "etymology": "州: 州는 물 가운데 땅의 상형자이다. 平: 《說文解字》(설문해자)의 어기가 고르게 펴지는 지사·회의자에서 평정을 뜻한다.",
-    "simplified": "州平曰"
+    "simplified": "州平"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "山野",
@@ -15923,16 +16355,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"선생의 가르침을 입었습니다. 그런데 공명이 어디로 갔는지 모르시는지요?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "蒙",
@@ -16049,16 +16493,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "최주평이 말하였다. \"나도 그를 찾아가려던 참인데 마침 어디로 갔는지 모르오.\"",
   "words": [
    {
-    "g": "州平曰：「",
-    "pos": "동사",
-    "lemma": "州平曰",
-    "pinyin": "zhōu píng yuē",
-    "kr_reading": "고을 주, 평평할 평, 가로 왈",
-    "syntax": "[VP [V 州平曰]] 서술어다.",
-    "meaning": "주평이 말했다",
-    "background": "발언이다.",
+    "g": "州平",
+    "pos": "고유명사",
+    "lemma": "州平",
+    "pinyin": "zhōu píng",
+    "kr_reading": "고을 주, 평평할 평",
+    "syntax": "[S [SUBJ 州平]] 주어다.",
+    "meaning": "주평이",
+    "background": "최주평이다.",
     "etymology": "州: 州는 물 가운데 땅의 상형자이다. 平: 《說文解字》(설문해자)의 어기가 고르게 펴지는 지사·회의자에서 평정을 뜻한다.",
-    "simplified": "州平曰"
+    "simplified": "州平"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "吾",
@@ -16175,16 +16631,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"선생께서 저희 현으로 함께 가 주시면 어떻겠습니까?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "請",
@@ -16253,16 +16721,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "최주평이 말하였다. \"어리석은 내 성품이 한가롭게 지내기를 즐겨 공명에 뜻이 없은 지 오래되었소.",
   "words": [
    {
-    "g": "州平曰：「",
-    "pos": "동사",
-    "lemma": "州平曰",
-    "pinyin": "zhōu píng yuē",
-    "kr_reading": "고을 주, 평평할 평, 가로 왈",
-    "syntax": "[VP [V 州平曰]] 서술어다.",
-    "meaning": "주평이 말했다",
-    "background": "발언이다.",
+    "g": "州平",
+    "pos": "고유명사",
+    "lemma": "州平",
+    "pinyin": "zhōu píng",
+    "kr_reading": "고을 주, 평평할 평",
+    "syntax": "[S [SUBJ 州平]] 주어다.",
+    "meaning": "주평이",
+    "background": "최주평이다.",
     "etymology": "州: 州는 물 가운데 땅의 상형자이다. 平: 《說文解字》(설문해자)의 어기가 고르게 펴지는 지사·회의자에서 평정을 뜻한다.",
-    "simplified": "州平曰"
+    "simplified": "州平"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "愚",
@@ -16577,16 +17057,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "장비가 말하였다. \"공명은 또 찾지 못하고 이 썩은 선비를 만나 한참이나 쓸데없는 이야기만 하였소!\"",
   "words": [
    {
-    "g": "張飛曰：「",
+    "g": "張飛",
+    "pos": "고유명사",
+    "lemma": "張飛",
+    "pinyin": "Zhāng Fēi",
+    "kr_reading": "베풀 장, 날 비",
+    "syntax": "[S [SUBJ 張飛]] 주어다.",
+    "meaning": "장비가",
+    "background": "의형제다.",
+    "etymology": "촉의 장수다.",
+    "simplified": "张飞"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "張飛曰",
-    "pinyin": "Zhāng fēi yuē",
-    "kr_reading": "베풀 장, 날 비, 가로 왈",
-    "syntax": "[VP [V 張飛曰]] 서술어다.",
-    "meaning": "장비가 말했다",
-    "background": "발언이다.",
-    "etymology": "張: 張은 弓과 長의 형성자이다. 飛: 새가 날개를 활짝 펴고 하늘을 나는 모습을 그린 상형자이다.",
-    "simplified": "张飞曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "孔明",
@@ -16703,16 +17195,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"그것 또한 숨어 사는 사람의 말이네.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "此",
@@ -17039,16 +17543,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "장비가 말하였다. \"헤아려 보건대 한낱 시골 사내인데 어찌 형님께서 몸소 가실 것이 있습니까?",
   "words": [
    {
-    "g": "張飛曰：「",
+    "g": "張飛",
+    "pos": "고유명사",
+    "lemma": "張飛",
+    "pinyin": "Zhāng Fēi",
+    "kr_reading": "베풀 장, 날 비",
+    "syntax": "[S [SUBJ 張飛]] 주어다.",
+    "meaning": "장비가",
+    "background": "의형제다.",
+    "etymology": "촉의 장수다.",
+    "simplified": "张飞"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "張飛曰",
-    "pinyin": "Zhāng fēi yuē",
-    "kr_reading": "베풀 장, 날 비, 가로 왈",
-    "syntax": "[VP [V 張飛曰]] 서술어다.",
-    "meaning": "장비가 말했다",
-    "background": "발언이다.",
-    "etymology": "張: 張은 弓과 長의 형성자이다. 飛: 새가 날개를 활짝 펴고 하늘을 나는 모습을 그린 상형자이다.",
-    "simplified": "张飞曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "量",
@@ -17987,16 +18503,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "장비가 말하였다. \"하늘은 춥고 땅은 얼어 군사도 쓰지 않는 때인데 어찌 멀리 쓸모없는 사람을 만나러 가는 것이 마땅하겠습니까?",
   "words": [
    {
-    "g": "張飛曰：「",
+    "g": "張飛",
+    "pos": "고유명사",
+    "lemma": "張飛",
+    "pinyin": "Zhāng Fēi",
+    "kr_reading": "베풀 장, 날 비",
+    "syntax": "[S [SUBJ 張飛]] 주어다.",
+    "meaning": "장비가",
+    "background": "의형제다.",
+    "etymology": "촉의 장수다.",
+    "simplified": "张飞"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "張飛曰",
-    "pinyin": "Zhāng fēi yuē",
-    "kr_reading": "베풀 장, 날 비, 가로 왈",
-    "syntax": "[VP [V 張飛曰]] 서술어다.",
-    "meaning": "장비가 말했다",
-    "background": "발언이다.",
-    "etymology": "張: 張은 弓과 長의 형성자이다. 飛: 새가 날개를 활짝 펴고 하늘을 나는 모습을 그린 상형자이다.",
-    "simplified": "张飞曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "天寒",
@@ -18239,16 +18767,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"나는 바로 공명에게 내 정성스러운 뜻을 알리고자 하는 것이네.",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "吾",
@@ -18455,16 +18995,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "장비가 말하였다. \"죽음도 두렵지 않은데 어찌 추위를 두려워하겠습니까?",
   "words": [
    {
-    "g": "飛曰：「",
+    "g": "飛",
+    "pos": "고유명사",
+    "lemma": "飛",
+    "pinyin": "fēi",
+    "kr_reading": "날 비",
+    "syntax": "[S [SUBJ 飛]] 주어다.",
+    "meaning": "비가",
+    "background": "장비다.",
+    "etymology": "새가 날개를 활짝 펴고 하늘을 나는 모습을 그린 상형자이다. 새의 몸통과 양 날개, 꼬리깃의 형상이 어우러진 자형에서 '날다'라는 뜻이 그대로 나왔으며, 오늘날까지 자형과 의미 모두 비교적 크게 변하지 않고 이어지는 대표적 상형자 가운데 하나이다.",
+    "simplified": "飞"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "飛曰",
-    "pinyin": "fēi yuē",
-    "kr_reading": "날 비, 가로 왈",
-    "syntax": "[VP [V 飛曰]] 서술어다.",
-    "meaning": "비가 말했다",
-    "background": "발언이다.",
-    "etymology": "飛: 새가 날개를 활짝 펴고 하늘을 나는 모습을 그린 상형자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "飞曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "死",
@@ -18623,16 +19175,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"여러 말 말고 그저 함께 따라오게.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "勿",
@@ -20573,16 +21137,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"와룡이 이 안에 있는가?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "臥龍",
@@ -21041,16 +21617,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"저는 유비입니다.",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "某",
@@ -21713,16 +22301,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "석광원이 말하였다. \"우리는 모두 산야의 게으른 무리라 나라를 다스리고 백성을 편안히 하는 일은 알지 못하니 물으실 것 없소.",
   "words": [
    {
-    "g": "廣元曰：「",
-    "pos": "동사",
-    "lemma": "廣元曰",
-    "pinyin": "guǎng yuán yuē",
-    "kr_reading": "넓을 광, 으뜸 원, 가로 왈",
-    "syntax": "[VP [V 廣元曰]] 서술어다.",
-    "meaning": "광원이 말했다",
-    "background": "발언이다.",
+    "g": "廣元",
+    "pos": "고유명사",
+    "lemma": "廣元",
+    "pinyin": "guǎng yuán",
+    "kr_reading": "넓을 광, 으뜸 원",
+    "syntax": "[S [SUBJ 廣元]] 주어다.",
+    "meaning": "광원이",
+    "background": "석광원이다.",
     "etymology": "廣: 廣은 广과 黃(성부)의 형성자이다. 元: 사람의 머리를 강조한 글자로 ‘으뜸’이다.",
-    "simplified": "广元曰"
+    "simplified": "广元"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "吾等",
@@ -22121,16 +22721,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
     "simplified": "问"
    },
    {
-    "g": "童子曰：「",
-    "pos": "동사",
-    "lemma": "童子曰",
-    "pinyin": "tóng zǐ yuē",
-    "kr_reading": "아이 동, 아들 자, 가로 왈",
-    "syntax": "[VP [V 童子曰]] 서술어다.",
-    "meaning": "동자에게 말했다",
-    "background": "발언이다.",
+    "g": "童子",
+    "pos": "명사",
+    "lemma": "童子",
+    "pinyin": "tóng zǐ",
+    "kr_reading": "아이 동, 아들 자",
+    "syntax": "[S [SUBJ 童子]] 주어다.",
+    "meaning": "동자가",
+    "background": "아이다.",
     "etymology": "童: 본디 종의 뜻에서 아이를 뜻한다. 子: 포대기에 싸인 아이를 본뜬 글자다.",
-    "simplified": "童子曰"
+    "simplified": "童子"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "先生",
@@ -22199,16 +22811,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "아이가 말하였다. \"지금 대청에서 글을 읽고 계십니다.\"",
   "words": [
    {
-    "g": "童子曰：「",
-    "pos": "동사",
-    "lemma": "童子曰",
-    "pinyin": "tóng zǐ yuē",
-    "kr_reading": "아이 동, 아들 자, 가로 왈",
-    "syntax": "[VP [V 童子曰]] 서술어다.",
-    "meaning": "동자가 말했다",
-    "background": "발언이다.",
+    "g": "童子",
+    "pos": "명사",
+    "lemma": "童子",
+    "pinyin": "tóng zǐ",
+    "kr_reading": "아이 동, 아들 자",
+    "syntax": "[S [SUBJ 童子]] 주어다.",
+    "meaning": "동자가",
+    "background": "아이다.",
     "etymology": "童: 본디 종의 뜻에서 아이를 뜻한다. 子: 포대기에 싸인 아이를 본뜬 글자다.",
-    "simplified": "童子曰"
+    "simplified": "童子"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "現",
@@ -23927,16 +24551,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "젊은이가 말하였다. \"저는 와룡의 아우 제갈균입니다.",
   "words": [
    {
-    "g": "少年曰：「",
-    "pos": "동사",
-    "lemma": "少年曰",
-    "pinyin": "shào nián yuē",
-    "kr_reading": "젊을 소, 해 년, 가로 왈",
-    "syntax": "[VP [V 少年曰]] 서술어다.",
-    "meaning": "소년이 말했다",
-    "background": "발언이다.",
+    "g": "少年",
+    "pos": "명사",
+    "lemma": "少年",
+    "pinyin": "shào nián",
+    "kr_reading": "젊을 소, 해 년",
+    "syntax": "[S [SUBJ 少年]] 주어다.",
+    "meaning": "소년이",
+    "background": "제갈균이다.",
     "etymology": "少: 少는 小(작다)에서 분화한 지사자로 \"적다(shǎo)\"에서 성조 분화로 \"어리다·젊다(shào)\"를 뜻하게 되었다. 年: 벼 화(禾)와 사람 인(人)이 결합한 형성자이다.",
-    "simplified": "少年曰"
+    "simplified": "少年"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "某",
@@ -24221,16 +24857,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"와룡께서는 지금 집에 계시오?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "臥龍",
@@ -24299,16 +24947,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "제갈균이 말하였다. \"어제 최주평과 약속하여 밖으로 한가로이 노닐러 나가셨습니다.\"",
   "words": [
    {
-    "g": "均曰：「",
+    "g": "均",
+    "pos": "고유명사",
+    "lemma": "均",
+    "pinyin": "Jūn",
+    "kr_reading": "고를 균",
+    "syntax": "[S [SUBJ 均]] 주어다.",
+    "meaning": "균이",
+    "background": "제갈균이다.",
+    "etymology": "土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 여기서는 제갈량의 아우 이름이다.",
+    "simplified": "均"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "均曰",
-    "pinyin": "Jūn yuē",
-    "kr_reading": "고를 균, 가로 왈",
-    "syntax": "[VP [V 均曰]] 서술어다.",
-    "meaning": "균이 말했다",
-    "background": "발언이다.",
-    "etymology": "均: 土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "均曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "昨",
@@ -24401,16 +25061,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"어디로 노닐러 가셨소?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "何處",
@@ -24443,16 +25115,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "제갈균이 말하였다. \"작은 배를 타고 강호에 노닐기도 하고, 산마루에 승려와 도사를 찾아가기도 하고, 마을에 벗을 찾아가기도 하고, 동굴 속에서 거문고와 바둑을 즐기기도 하시니 오가는 것을 헤아릴 수 없어 가신 곳을 모르겠습니다.\"",
   "words": [
    {
-    "g": "均曰：「",
+    "g": "均",
+    "pos": "고유명사",
+    "lemma": "均",
+    "pinyin": "Jūn",
+    "kr_reading": "고를 균",
+    "syntax": "[S [SUBJ 均]] 주어다.",
+    "meaning": "균이",
+    "background": "제갈균이다.",
+    "etymology": "土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 여기서는 제갈량의 아우 이름이다.",
+    "simplified": "均"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "均曰",
-    "pinyin": "Jūn yuē",
-    "kr_reading": "고를 균, 가로 왈",
-    "syntax": "[VP [V 均曰]] 서술어다.",
-    "meaning": "균이 말했다",
-    "background": "발언이다.",
-    "etymology": "均: 土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "均曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "或",
@@ -24857,16 +25541,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"이 유비는 어찌 이토록 인연이 얕고 박하여 두 번이나 큰 현인을 만나지 못하는가!\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "劉備",
@@ -24971,16 +25667,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "제갈균이 말하였다. \"잠시 앉으시면 차를 올리겠습니다.\"",
   "words": [
    {
-    "g": "均曰：「",
+    "g": "均",
+    "pos": "고유명사",
+    "lemma": "均",
+    "pinyin": "Jūn",
+    "kr_reading": "고를 균",
+    "syntax": "[S [SUBJ 均]] 주어다.",
+    "meaning": "균이",
+    "background": "제갈균이다.",
+    "etymology": "土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 여기서는 제갈량의 아우 이름이다.",
+    "simplified": "均"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "均曰",
-    "pinyin": "Jūn yuē",
-    "kr_reading": "고를 균, 가로 왈",
-    "syntax": "[VP [V 均曰]] 서술어다.",
-    "meaning": "균이 말했다",
-    "background": "발언이다.",
-    "etymology": "均: 土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "均曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "小坐",
@@ -25013,16 +25721,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "장비가 말하였다. \"그 선생이 없으니 형님께서는 말에 오르십시오.\"",
   "words": [
    {
-    "g": "張飛曰：「",
+    "g": "張飛",
+    "pos": "고유명사",
+    "lemma": "張飛",
+    "pinyin": "Zhāng Fēi",
+    "kr_reading": "베풀 장, 날 비",
+    "syntax": "[S [SUBJ 張飛]] 주어다.",
+    "meaning": "장비가",
+    "background": "의형제다.",
+    "etymology": "촉의 장수다.",
+    "simplified": "张飞"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "張飛曰",
-    "pinyin": "Zhāng fēi yuē",
-    "kr_reading": "베풀 장, 날 비, 가로 왈",
-    "syntax": "[VP [V 張飛曰]] 서술어다.",
-    "meaning": "장비가 말했다",
-    "background": "발언이다.",
-    "etymology": "張: 張은 弓과 長의 형성자이다. 飛: 새가 날개를 활짝 펴고 하늘을 나는 모습을 그린 상형자이다.",
-    "simplified": "张飞曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "那",
@@ -25115,16 +25835,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"내가 이미 이곳에 왔는데 어찌 한마디 말도 없이 돌아가겠는가?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "我",
@@ -25265,16 +25997,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
     "simplified": "问"
    },
    {
-    "g": "諸葛均曰：「",
-    "pos": "동사",
-    "lemma": "諸葛均曰",
-    "pinyin": "zhū gě Jūn yuē",
-    "kr_reading": "모두 제, 칡 갈, 고를 균, 가로 왈",
-    "syntax": "[VP [V 諸葛均曰]] 서술어다.",
-    "meaning": "제갈균에게 말했다",
-    "background": "발언이다.",
+    "g": "諸葛均",
+    "pos": "고유명사",
+    "lemma": "諸葛均",
+    "pinyin": "zhū gě Jūn",
+    "kr_reading": "모두 제, 칡 갈, 고를 균",
+    "syntax": "[PP  [NP 諸葛均]] 전치사 의 목적어다.",
+    "meaning": "제갈균에게",
+    "background": "량의 아우다.",
     "etymology": "諸: 言을 뜻으로, 者를 소리로 한 형성자다. 葛: 艸를 뜻으로 한 글자로 칡이며 성씨에 쓴다.",
-    "simplified": "诸葛均曰"
+    "simplified": "诸葛均"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "聞",
@@ -25439,16 +26183,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "제갈균이 말하였다. \"모릅니다.\"",
   "words": [
    {
-    "g": "均曰：「",
+    "g": "均",
+    "pos": "고유명사",
+    "lemma": "均",
+    "pinyin": "Jūn",
+    "kr_reading": "고를 균",
+    "syntax": "[S [SUBJ 均]] 주어다.",
+    "meaning": "균이",
+    "background": "제갈균이다.",
+    "etymology": "土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 여기서는 제갈량의 아우 이름이다.",
+    "simplified": "均"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "均曰",
-    "pinyin": "Jūn yuē",
-    "kr_reading": "고를 균, 가로 왈",
-    "syntax": "[VP [V 均曰]] 서술어다.",
-    "meaning": "균이 말했다",
-    "background": "발언이다.",
-    "etymology": "均: 土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "均曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "不知。」",
@@ -25469,16 +26225,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "장비가 말하였다. \"그 사람에게 물어 무엇 하십니까!",
   "words": [
    {
-    "g": "張飛曰：「",
+    "g": "張飛",
+    "pos": "고유명사",
+    "lemma": "張飛",
+    "pinyin": "Zhāng Fēi",
+    "kr_reading": "베풀 장, 날 비",
+    "syntax": "[S [SUBJ 張飛]] 주어다.",
+    "meaning": "장비가",
+    "background": "의형제다.",
+    "etymology": "촉의 장수다.",
+    "simplified": "张飞"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "張飛曰",
-    "pinyin": "Zhāng fēi yuē",
-    "kr_reading": "베풀 장, 날 비, 가로 왈",
-    "syntax": "[VP [V 張飛曰]] 서술어다.",
-    "meaning": "장비가 말했다",
-    "background": "발언이다.",
-    "etymology": "張: 張은 弓과 長의 형성자이다. 飛: 새가 날개를 활짝 펴고 하늘을 나는 모습을 그린 상형자이다.",
-    "simplified": "张飞曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "問",
@@ -25643,16 +26411,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "제갈균이 말하였다. \"형님이 계시지 않으니 감히 오래 수레와 말을 붙들어 둘 수 없습니다. 다른 날 답례하러 가겠습니다.\"",
   "words": [
    {
-    "g": "均曰：「",
+    "g": "均",
+    "pos": "고유명사",
+    "lemma": "均",
+    "pinyin": "Jūn",
+    "kr_reading": "고를 균",
+    "syntax": "[S [SUBJ 均]] 주어다.",
+    "meaning": "균이",
+    "background": "제갈균이다.",
+    "etymology": "土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 여기서는 제갈량의 아우 이름이다.",
+    "simplified": "均"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "均曰",
-    "pinyin": "Jūn yuē",
-    "kr_reading": "고를 균, 가로 왈",
-    "syntax": "[VP [V 均曰]] 서술어다.",
-    "meaning": "균이 말했다",
-    "background": "발언이다.",
-    "etymology": "均: 土와 勻의 결합으로 ‘땅이 고름’을 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "均曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "家兄",
@@ -25793,16 +26573,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"어찌 감히 선생께서 몸을 굽혀 오시기를 바라겠소.",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "豈",
@@ -27947,16 +28739,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "시는 이러하였다.",
   "words": [
    {
-    "g": "詩曰：",
+    "g": "詩",
+    "pos": "명사",
+    "lemma": "詩",
+    "pinyin": "shī",
+    "kr_reading": "시 시",
+    "syntax": "[S [SUBJ 詩]] 주어다.",
+    "meaning": "시에",
+    "background": "읊은 작품이다.",
+    "etymology": "詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 《說文解字》(설문해자)는 志也로 풀이하며, Baxter-Sagart 상고음은 /*s.tə/이다.",
+    "simplified": "诗"
+   },
+   {
+    "g": "曰：",
     "pos": "동사",
-    "lemma": "詩曰",
-    "pinyin": "shī yuē",
-    "kr_reading": "시 시, 가로 왈",
-    "syntax": "[VP [V 詩曰]] 서술어다.",
-    "meaning": "시에 말했다",
-    "background": "시작이다.",
-    "etymology": "詩: 詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "诗曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    }
   ]
  },
@@ -28805,16 +29609,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"방금 읊으신 구절이 지극히 높고 묘합니다.\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "適間",
@@ -28907,16 +29723,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "황승언이 말하였다. \"늙은이가 사위의 집에서 「양보음」을 보다가 이 한 편을 기억하였는데, 방금 작은 다리를 지나다가 우연히 울타리 사이의 매화를 보고 느낌이 있어 읊은 것이오.",
   "words": [
    {
-    "g": "承彥曰：「",
-    "pos": "동사",
-    "lemma": "承彥曰",
-    "pinyin": "chéng Yàn yuē",
-    "kr_reading": "이을 승, 선비 언, 가로 왈",
-    "syntax": "[VP [V 承彥曰]] 서술어다.",
-    "meaning": "승언이 말했다",
-    "background": "발언이다.",
+    "g": "承彥",
+    "pos": "고유명사",
+    "lemma": "承彥",
+    "pinyin": "chéng Yàn",
+    "kr_reading": "이을 승, 선비 언",
+    "syntax": "[S [SUBJ 承彥]] 주어다.",
+    "meaning": "승언이",
+    "background": "황승언이다.",
     "etymology": "承: 承은 두 손(廾)과 손(手)으로 사람(卩)을 받드는 회의자이다. 彥: 조상의 아우다.",
-    "simplified": "承彦曰"
+    "simplified": "承彦"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "老夫",
@@ -29255,16 +30083,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "현덕이 말하였다. \"사위 되시는 분을 보셨습니까?\"",
   "words": [
    {
-    "g": "玄德曰：「",
+    "g": "玄德",
+    "pos": "고유명사",
+    "lemma": "玄德",
+    "pinyin": "Xuándé",
+    "kr_reading": "검을 현, 덕 덕",
+    "syntax": "[S [SUBJ 玄德]] 주어다.",
+    "meaning": "현덕이",
+    "background": "유비다.",
+    "etymology": "유비의 자다.",
+    "simplified": "玄德"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "玄德曰",
-    "pinyin": "xuán dé yuē",
-    "kr_reading": "검을 현, 큰 덕, 가로 왈",
-    "syntax": "[VP [V 玄德曰]] 서술어다.",
-    "meaning": "현덕이 말했다",
-    "background": "발언이다.",
-    "etymology": "玄: 玄은 가닥을 꼬아 물들인 실의 상형자에서 \"검고 그윽하다\"로 확장되었다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
-    "simplified": "玄德曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "曾",
@@ -29321,16 +30161,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "황승언이 말하였다. \"늙은이도 바로 그를 보러 온 것이오.\"",
   "words": [
    {
-    "g": "承彥曰：「",
-    "pos": "동사",
-    "lemma": "承彥曰",
-    "pinyin": "chéng Yàn yuē",
-    "kr_reading": "이을 승, 선비 언, 가로 왈",
-    "syntax": "[VP [V 承彥曰]] 서술어다.",
-    "meaning": "승언이 말했다",
-    "background": "발언이다.",
+    "g": "承彥",
+    "pos": "고유명사",
+    "lemma": "承彥",
+    "pinyin": "chéng Yàn",
+    "kr_reading": "이을 승, 선비 언",
+    "syntax": "[S [SUBJ 承彥]] 주어다.",
+    "meaning": "승언이",
+    "background": "황승언이다.",
     "etymology": "承: 承은 두 손(廾)과 손(手)으로 사람(卩)을 받드는 회의자이다. 彥: 조상의 아우다.",
-    "simplified": "承彦曰"
+    "simplified": "承彦"
+   },
+   {
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "便是",
@@ -29705,16 +30557,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo37'] = [
   "trans": "시는 이러하였다.",
   "words": [
    {
-    "g": "詩曰：",
+    "g": "詩",
+    "pos": "명사",
+    "lemma": "詩",
+    "pinyin": "shī",
+    "kr_reading": "시 시",
+    "syntax": "[S [SUBJ 詩]] 주어다.",
+    "meaning": "시에",
+    "background": "읊은 작품이다.",
+    "etymology": "詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 《說文解字》(설문해자)는 志也로 풀이하며, Baxter-Sagart 상고음은 /*s.tə/이다.",
+    "simplified": "诗"
+   },
+   {
+    "g": "曰：",
     "pos": "동사",
-    "lemma": "詩曰",
-    "pinyin": "shī yuē",
-    "kr_reading": "시 시, 가로 왈",
-    "syntax": "[VP [V 詩曰]] 서술어다.",
-    "meaning": "시에 말했다",
-    "background": "시작이다.",
-    "etymology": "詩: 詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "诗曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    }
   ]
  },
