@@ -25109,4275 +25109,10097 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo33'] = [
   "trans": "이에 지휘하는 깃발을 장료에게 주었다.",
   "words": [
    {
-    "g": "乃"
+    "g": "乃",
+    "pos": "부사",
+    "lemma": "乃",
+    "pinyin": "nǎi",
+    "kr_reading": "이에 내",
+    "syntax": "[VP [ADV 乃] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이에",
+    "background": "그래서다.",
+    "etymology": "乃는 《說文解字》(설문해자)에서 기운이 어렵게 나오는 상형으로 풀이되며 접속사·판단 부사로 널리 쓰인다. Baxter-Sagart 상고음 *nˤəʔ로 재구된다.",
+    "simplified": "乃"
    },
    {
-    "g": "以"
+    "g": "以",
+    "pos": "전치사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[PP [P 以] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~을",
+    "background": "목적을 앞세운다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
    },
    {
-    "g": "麾"
+    "g": "麾",
+    "pos": "동사",
+    "lemma": "麾",
+    "pinyin": "huī",
+    "kr_reading": "대장기 휘",
+    "syntax": "[PP  [NP 麾]] 전치사 의 목적어다.",
+    "meaning": "대장기",
+    "background": "지휘기다.",
+    "etymology": "毛와 麻의 결합으로 지휘하는 깃발이다.",
+    "simplified": "麾"
    },
    {
-    "g": "授"
+    "g": "授",
+    "pos": "동사",
+    "lemma": "授",
+    "pinyin": "shòu",
+    "kr_reading": "줄 수",
+    "syntax": "[VP [V 授]] 서술어다.",
+    "meaning": "주었다",
+    "background": "수여다.",
+    "etymology": "授는 扌(손)와 受(받다·소리)의 형성자로 《說文解字》(설문해자)에 '주다(予)'로 풀이된다. Baxter-Sagart 상고음 *[d]uʔ-s로 재구된다.",
+    "simplified": "授"
    },
    {
-    "g": "遼。"
+    "g": "遼。",
+    "pos": "고유명사",
+    "lemma": "遼",
+    "pinyin": "liáo",
+    "kr_reading": "멀 료",
+    "syntax": "[VP  [OBJ 遼]] 의 목적어다.",
+    "meaning": "요에게",
+    "background": "장료다.",
+    "etymology": "遼는 辵과 尞의 형성자이다. 《說文解字》(설문해자)는 遠也로 풀이한다.",
+    "simplified": "辽"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.202",
   "trans": "장료가 허저, 우금, 서황을 이끌고 네 갈래로 나누어 산을 내려가 힘을 떨쳐 급히 쳤다.",
   "words": [
    {
-    "g": "遼"
+    "g": "遼",
+    "pos": "고유명사",
+    "lemma": "遼",
+    "pinyin": "liáo",
+    "kr_reading": "멀 료",
+    "syntax": "[S [SUBJ 遼]] 주어다.",
+    "meaning": "요는",
+    "background": "장료다.",
+    "etymology": "遼는 辵과 尞의 형성자이다. 《說文解字》(설문해자)는 遠也로 풀이한다.",
+    "simplified": "辽"
    },
    {
-    "g": "引"
+    "g": "引",
+    "pos": "동사",
+    "lemma": "引",
+    "pinyin": "yǐn",
+    "kr_reading": "이끌 인",
+    "syntax": "[VP [V 引]] 서술어다.",
+    "meaning": "이끌고",
+    "background": "인솔이다.",
+    "etymology": "引은 弓과 丨의 회의자로 활시위를 당겨 엶에서 이끌다로 확장되었다. 《說文解字》(설문해자)에 활을 당겨 엶(開弓也)으로 풀이된다.",
+    "simplified": "引"
    },
    {
-    "g": "許"
+    "g": "許褚、",
+    "pos": "고유명사",
+    "lemma": "許褚",
+    "pinyin": "xǔ chǔ",
+    "kr_reading": "허락할 허, 솜옷 저",
+    "syntax": "[VP  [OBJ 許褚]] 의 목적어다.",
+    "meaning": "허저,",
+    "background": "장수다.",
+    "etymology": "許는 言과 午(성부)의 형성자이고 褚는 衣와 者(성부)의 형성자이다. 《廣韻》(광운) 上聲 語韻에 褚(chǔ)가 배속된다.",
+    "simplified": "许褚"
    },
    {
-    "g": "褚、"
+    "g": "于禁、",
+    "pos": "고유명사",
+    "lemma": "于禁",
+    "pinyin": "yú jìn",
+    "kr_reading": "어조사 우, 금할 금",
+    "syntax": "[VP  [OBJ 于禁]] 의 목적어다.",
+    "meaning": "우금,",
+    "background": "조조의 장수다.",
+    "etymology": "于는 기운이 펴지는 지사자에서 성씨가 되었고 禁은 林(숲·성부)과 示(제사)의 형성·회의자이다. 《說文解字》(설문해자)는 禁을 吉凶之忌也로 풀이한다.",
+    "simplified": "于禁"
    },
    {
-    "g": "于"
+    "g": "徐晃",
+    "pos": "고유명사",
+    "lemma": "徐晃",
+    "pinyin": "xú huǎng",
+    "kr_reading": "천천할 서, 밝을 황",
+    "syntax": "[VP  [OBJ 徐晃]] 의 목적어다.",
+    "meaning": "서황을",
+    "background": "장수다.",
+    "etymology": "徐는 彳과 余의 형성자이고 晃은 日(해)과 光(성부)의 형성·회의자이다. 《廣韻》(광운) 上聲 蕩韻에 晃이 속한다.",
+    "simplified": "徐晃"
    },
    {
-    "g": "禁、"
+    "g": "分",
+    "pos": "동사",
+    "lemma": "分",
+    "pinyin": "fēn",
+    "kr_reading": "나눌 분",
+    "syntax": "[VP [V 分]] 서술어다.",
+    "meaning": "나누어",
+    "background": "분병이다.",
+    "etymology": "칼 도(刀)와 여덟 팔(八)이 결합한 회의자(會意字)로, 칼로 물건을 여덟(양쪽)으로 가른다는 데서 '나누다'라는 뜻이 나왔다.",
+    "simplified": "分"
    },
    {
-    "g": "徐"
+    "g": "四路",
+    "pos": "부사",
+    "lemma": "四路",
+    "pinyin": "sì lù",
+    "kr_reading": "석 사 / 넉 사, 길 로",
+    "syntax": "[VP [ADV 四路] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "네 갈래로",
+    "background": "네 길이다.",
+    "etymology": "四: 옛 갑골문에서는 가로획 네 개로 수를 나타냈으나, 이후 자형이 변화하여 입 구(口) 안에 사람이 나누어진 모습(현재의 자형)으로 굳어졌다는 설이 있다. 路: 足을 뜻으로, 各을 소리로 한 형성자다.",
+    "simplified": "四路"
    },
    {
-    "g": "晃"
+    "g": "下山，",
+    "pos": "동사",
+    "lemma": "下山",
+    "pinyin": "xià shān",
+    "kr_reading": "아래 하, 메 산",
+    "syntax": "[VP [V 下山]] 서술어다.",
+    "meaning": "산을 내려와",
+    "background": "하산이다.",
+    "etymology": "下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 山: 봉우리 셋을 본뜬 상형자다.",
+    "simplified": "下山"
    },
    {
-    "g": "分"
+    "g": "奮力",
+    "pos": "동사",
+    "lemma": "奮力",
+    "pinyin": "fèn lì",
+    "kr_reading": "떨칠 분, 힘 력",
+    "syntax": "[VP [V 奮力]] 서술어다.",
+    "meaning": "힘을 떨쳐",
+    "background": "분투다.",
+    "etymology": "奮: 새가 밭에서 날갯짓하는 모양에서 ‘떨치다’가 되었다. 力: 力은 쟁기(보습)를 본뜬 상형자로 농경의 힘에서 역량으로 의미가 넓어졌다.",
+    "simplified": "奋力"
    },
    {
-    "g": "四"
-   },
-   {
-    "g": "路"
-   },
-   {
-    "g": "下"
-   },
-   {
-    "g": "山，"
-   },
-   {
-    "g": "奮"
-   },
-   {
-    "g": "力"
-   },
-   {
-    "g": "急"
-   },
-   {
-    "g": "攻。"
+    "g": "急攻。",
+    "pos": "동사",
+    "lemma": "急攻",
+    "pinyin": "jí gōng",
+    "kr_reading": "급할 급, 칠 공",
+    "syntax": "[VP [V 急攻]] 서술어다.",
+    "meaning": "급히 공격했다",
+    "background": "공격이다.",
+    "etymology": "急: 마음 심(心)과 미칠 급(及)이 결합한 형성자이다. 攻: 工과 攴(치다)의 결합으로 ‘치다’를 뜻한다.",
+    "simplified": "急攻"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.203",
   "trans": "묵돌의 군사가 크게 어지러워졌다.",
   "words": [
    {
-    "g": "冒"
+    "g": "冒頓",
+    "pos": "고유명사",
+    "lemma": "冒頓",
+    "pinyin": "mào dùn",
+    "kr_reading": "무릅쓸 모, 조아릴 돈",
+    "syntax": "[S [SUBJ 冒頓]] 주어다.",
+    "meaning": "묵특이",
+    "background": "흉노식 군주 이름이다.",
+    "etymology": "冒: 눈 위에 모자를 덮은 모양에서 ‘무릅쓰다, 범하다’가 되었다. 頓: 屯과 頁의 결합으로 머리를 땅에 대는 것이다.",
+    "simplified": "冒顿"
    },
    {
-    "g": "頓"
-   },
-   {
-    "g": "大"
-   },
-   {
-    "g": "亂。"
+    "g": "大亂。",
+    "pos": "동사",
+    "lemma": "大亂",
+    "pinyin": "dà luàn",
+    "kr_reading": "큰 대, 어지러울 란",
+    "syntax": "[VP [V 大亂]] 서술어다.",
+    "meaning": "크게 어지러워졌다",
+    "background": "혼란이다.",
+    "etymology": "大와 亂의 결합이다.",
+    "simplified": "大乱"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.204",
   "trans": "장료가 말을 치며 달려가 묵돌을 베어 말 아래로 떨어뜨리니 나머지 무리는 모두 항복하였다.",
   "words": [
    {
-    "g": "遼"
+    "g": "遼",
+    "pos": "고유명사",
+    "lemma": "遼",
+    "pinyin": "liáo",
+    "kr_reading": "멀 료",
+    "syntax": "[S [SUBJ 遼]] 주어다.",
+    "meaning": "요가",
+    "background": "장료다.",
+    "etymology": "遼는 辵과 尞의 형성자이다. 《說文解字》(설문해자)는 遠也로 풀이한다.",
+    "simplified": "辽"
    },
    {
-    "g": "拍"
+    "g": "拍馬",
+    "pos": "동사",
+    "lemma": "拍馬",
+    "pinyin": "pāi mǎ",
+    "kr_reading": "칠 박, 말 마",
+    "syntax": "[VP [V 拍馬]] 서술어다.",
+    "meaning": "말을 몰아",
+    "background": "질주다.",
+    "etymology": "拍은 手(扌)와 白의 형성자이고 馬는 말 상형자이다. 《廣韻》(광운)에서 拍은 손바닥으로 침으로 풀이된다.",
+    "simplified": "拍马"
    },
    {
-    "g": "馬"
+    "g": "斬",
+    "pos": "동사",
+    "lemma": "斬",
+    "pinyin": "zhǎn",
+    "kr_reading": "벨 참",
+    "syntax": "[VP [V 斬]] 서술어다.",
+    "meaning": "베자",
+    "background": "참살이다.",
+    "etymology": "車와 斤(도끼)의 결합으로 베어 자름을 뜻한다.",
+    "simplified": "斩"
    },
    {
-    "g": "斬"
+    "g": "冒頓",
+    "pos": "고유명사",
+    "lemma": "冒頓",
+    "pinyin": "mào dùn",
+    "kr_reading": "무릅쓸 모, 조아릴 돈",
+    "syntax": "[VP  [OBJ 冒頓]] 의 목적어다.",
+    "meaning": "묵특을",
+    "background": "흉노식 군주 이름이다.",
+    "etymology": "冒: 눈 위에 모자를 덮은 모양에서 ‘무릅쓰다, 범하다’가 되었다. 頓: 屯과 頁의 결합으로 머리를 땅에 대는 것이다.",
+    "simplified": "冒顿"
    },
    {
-    "g": "冒"
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에서",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
    },
    {
-    "g": "頓"
+    "g": "馬下，",
+    "pos": "명사",
+    "lemma": "馬下",
+    "pinyin": "mǎ xià",
+    "kr_reading": "말 마, 아래 하",
+    "syntax": "[PP  [NP 馬下]] 전치사 의 목적어다.",
+    "meaning": "말 아래",
+    "background": "낙마다.",
+    "etymology": "馬: 馬는 말의 전신 상형자이다. 下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다.",
+    "simplified": "马下"
    },
    {
-    "g": "於"
+    "g": "餘眾",
+    "pos": "명사",
+    "lemma": "餘眾",
+    "pinyin": "yú zhòng",
+    "kr_reading": "남을 여, 무리 중",
+    "syntax": "[S [SUBJ 餘眾]] 주어다.",
+    "meaning": "남은 무리가",
+    "background": "부하들이다.",
+    "etymology": "餘: 食과 余의 결합으로 먹고 남음이다. 眾: 眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다.",
+    "simplified": "余众"
    },
    {
-    "g": "馬"
+    "g": "皆",
+    "pos": "부사",
+    "lemma": "皆",
+    "pinyin": "jiē",
+    "kr_reading": "다 개",
+    "syntax": "[VP [ADV 皆] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "모두",
+    "background": "전부다.",
+    "etymology": "皆는 比와 白의 회의자로 《說文解字》(설문해자)에 '모두(俱詞)'로 풀이된다.",
+    "simplified": "皆"
    },
    {
-    "g": "下，"
-   },
-   {
-    "g": "餘"
-   },
-   {
-    "g": "眾"
-   },
-   {
-    "g": "皆"
-   },
-   {
-    "g": "降。"
+    "g": "降。",
+    "pos": "동사",
+    "lemma": "降",
+    "pinyin": "xiáng",
+    "kr_reading": "항복할 항",
+    "syntax": "[VP [V 降]] 서술어다.",
+    "meaning": "항복했다",
+    "background": "투항이다.",
+    "etymology": "언덕에서 내려옴을 그린 글자로 ‘항복’일 때 xiáng이다.",
+    "simplified": "降"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.205",
   "trans": "원희와 원상은 기병 수천을 이끌고 요동으로 달아났다.",
   "words": [
    {
-    "g": "袁"
+    "g": "袁熙、",
+    "pos": "고유명사",
+    "lemma": "袁熙",
+    "pinyin": "Yuán Xī",
+    "kr_reading": "성 원, 빛날 희",
+    "syntax": "[S [SUBJ 袁熙]] 주어다.",
+    "meaning": "원희와",
+    "background": "둘째 아들이다.",
+    "etymology": "원소의 둘째 아들 성명이다.",
+    "simplified": "袁熙"
    },
    {
-    "g": "熙、"
+    "g": "袁尚",
+    "pos": "고유명사",
+    "lemma": "袁尚",
+    "pinyin": "Yuán Shàng",
+    "kr_reading": "성 원, 오히려 상",
+    "syntax": "[S [SUBJ 袁尚]] 주어다.",
+    "meaning": "원상은",
+    "background": "셋째 아들이다.",
+    "etymology": "원소의 막내아들 성명이다.",
+    "simplified": "袁尚"
    },
    {
-    "g": "袁"
+    "g": "引",
+    "pos": "동사",
+    "lemma": "引",
+    "pinyin": "yǐn",
+    "kr_reading": "이끌 인",
+    "syntax": "[VP [V 引]] 서술어다.",
+    "meaning": "이끌고",
+    "background": "인솔이다.",
+    "etymology": "引은 弓과 丨의 회의자로 활시위를 당겨 엶에서 이끌다로 확장되었다. 《說文解字》(설문해자)에 활을 당겨 엶(開弓也)으로 풀이된다.",
+    "simplified": "引"
    },
    {
-    "g": "尚"
+    "g": "數千騎",
+    "pos": "수량사",
+    "lemma": "數千騎",
+    "pinyin": "shù qiān jì",
+    "kr_reading": "셈 수, 일천 천, 말탈 기",
+    "syntax": "[VP  [OBJ 數千騎]] 의 목적어다.",
+    "meaning": "수천 기병을",
+    "background": "기병이다.",
+    "etymology": "數: 헤아림을 뜻하며 ‘몇’으로 쓴다. 千: 人에 획을 더해 ‘천’을 나타냈다.",
+    "simplified": "数千骑"
    },
    {
-    "g": "引"
+    "g": "投",
+    "pos": "동사",
+    "lemma": "投",
+    "pinyin": "tóu",
+    "kr_reading": "향할 투",
+    "syntax": "[VP [V 投]] 서술어다.",
+    "meaning": "의탁하러",
+    "background": "귀의다.",
+    "etymology": "投는 手와 殳의 형성자이다. 《說文解字》(설문해자)에 던짐에서 몸을 의탁해 향함으로 확장되었다.",
+    "simplified": "投"
    },
    {
-    "g": "數"
+    "g": "遼東",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[VP  [OBJ 遼東]] 의 목적어다.",
+    "meaning": "요동으로",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "千"
-   },
-   {
-    "g": "騎"
-   },
-   {
-    "g": "投"
-   },
-   {
-    "g": "遼"
-   },
-   {
-    "g": "東"
-   },
-   {
-    "g": "去"
-   },
-   {
-    "g": "了。"
+    "g": "去了。",
+    "pos": "동사",
+    "lemma": "去了",
+    "pinyin": "qù le",
+    "kr_reading": "갈 거, 마칠 료",
+    "syntax": "[VP [V 去了]] 서술어다.",
+    "meaning": "가 버렸다",
+    "background": "이탈이다.",
+    "etymology": "去와 완료 조사 了의 결합이다.",
+    "simplified": "去了"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.206",
   "trans": "조조는 군사를 거두어 유성으로 들어가 전주를 유정후로 봉하고 유성을 지키게 하였다.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조는",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "收"
+    "g": "收軍",
+    "pos": "동사",
+    "lemma": "收軍",
+    "pinyin": "shōu jūn",
+    "kr_reading": "거둘 수, 군사 군",
+    "syntax": "[VP [V 收軍]] 서술어다.",
+    "meaning": "군대를 거두어",
+    "background": "철수다.",
+    "etymology": "收: 收는 丩(소리·얽다)와 攵(치다)의 형성자로 《說文解字》(설문해자)에 '잡아들이다(捕)'로 풀이된다. 軍: 전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
+    "simplified": "收军"
    },
    {
-    "g": "軍"
+    "g": "入",
+    "pos": "동사",
+    "lemma": "入",
+    "pinyin": "rù",
+    "kr_reading": "들 입",
+    "syntax": "[VP [V 入]] 서술어다.",
+    "meaning": "들어가",
+    "background": "진입이다.",
+    "etymology": "들어가는 모양의 화살표 꼴 글자다.",
+    "simplified": "入"
    },
    {
-    "g": "入"
+    "g": "柳城，",
+    "pos": "고유명사",
+    "lemma": "柳城",
+    "pinyin": "Liǔchéng",
+    "kr_reading": "버들 류, 성 성",
+    "syntax": "[VP  [OBJ 柳城]] 의 목적어다.",
+    "meaning": "유성에",
+    "background": "지명이다.",
+    "etymology": "오환의 본거지였던 요서의 성이다.",
+    "simplified": "柳城"
    },
    {
-    "g": "柳"
+    "g": "封",
+    "pos": "동사",
+    "lemma": "封",
+    "pinyin": "fēng",
+    "kr_reading": "봉할 봉",
+    "syntax": "[VP [V 封]] 서술어다.",
+    "meaning": "봉해",
+    "background": "책봉이다.",
+    "etymology": "封은 흙을 쌓아 경계를 짓는 회의자로 봉건 제후 임명을 뜻한다.",
+    "simplified": "封"
    },
    {
-    "g": "城，"
+    "g": "田疇",
+    "pos": "고유명사",
+    "lemma": "田疇",
+    "pinyin": "Tián Chóu",
+    "kr_reading": "밭 전, 이랑 주",
+    "syntax": "[VP  [OBJ 田疇]] 의 목적어다.",
+    "meaning": "전주를",
+    "background": "전주다.",
+    "etymology": "조조를 길 안내한 우북평의 선비 성명이다.",
+    "simplified": "田畴"
    },
    {
-    "g": "封"
+    "g": "為",
+    "pos": "동사",
+    "lemma": "為",
+    "pinyin": "wèi",
+    "kr_reading": "할 위",
+    "syntax": "[VP [V 為]] 서술어다.",
+    "meaning": "삼아",
+    "background": "임명이다.",
+    "etymology": "손으로 코끼리를 부리는 모양의 글자다. ‘~을 위하여’일 때는 거성 wèi로 읽는다.",
+    "simplified": "为"
    },
    {
-    "g": "田"
+    "g": "柳亭侯，",
+    "pos": "명사",
+    "lemma": "柳亭侯",
+    "pinyin": "liǔ tíng hóu",
+    "kr_reading": "버들 류, 정자 정, 제후 후",
+    "syntax": "[VP  [OBJ 柳亭侯]] 의 목적어다.",
+    "meaning": "유정후로",
+    "background": "작위다.",
+    "etymology": "柳: 木과 卯의 결합으로 버드나무다. 亭: 높은 역참 건물을 그린 글자다.",
+    "simplified": "柳亭侯"
    },
    {
-    "g": "疇"
+    "g": "以",
+    "pos": "접속사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[ConjP [C 以]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "그로써",
+    "background": "목적을 잇는다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
    },
    {
-    "g": "為"
+    "g": "守",
+    "pos": "동사",
+    "lemma": "守",
+    "pinyin": "shǒu",
+    "kr_reading": "지킬 수",
+    "syntax": "[VP [V 守]] 서술어다.",
+    "meaning": "지키게 했다",
+    "background": "수비다.",
+    "etymology": "宀(집)과 寸(손)의 결합으로 관청에서 직무를 맡아 지킴을 뜻한다. 지조를 지킨다는 뜻으로도 쓴다.",
+    "simplified": "守"
    },
    {
-    "g": "柳"
-   },
-   {
-    "g": "亭"
-   },
-   {
-    "g": "侯，"
-   },
-   {
-    "g": "以"
-   },
-   {
-    "g": "守"
-   },
-   {
-    "g": "柳"
-   },
-   {
-    "g": "城。"
+    "g": "柳城。",
+    "pos": "고유명사",
+    "lemma": "柳城",
+    "pinyin": "Liǔchéng",
+    "kr_reading": "버들 류, 성 성",
+    "syntax": "[VP  [OBJ 柳城]] 의 목적어다.",
+    "meaning": "유성을",
+    "background": "지명이다.",
+    "etymology": "오환의 본거지였던 요서의 성이다.",
+    "simplified": "柳城"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.207",
   "trans": "전주가 눈물을 흘리며 말하였다. \"저는 의리를 저버리고 달아나 숨은 사람일 뿐인데 두터운 은혜를 입어 목숨을 보전하였으니 다행이 많습니다. 어찌 노룡의 요새를 팔아 상과 녹을 구하겠습니까!",
   "words": [
    {
-    "g": "疇"
+    "g": "疇",
+    "pos": "고유명사",
+    "lemma": "疇",
+    "pinyin": "chóu",
+    "kr_reading": "이랑 주",
+    "syntax": "[S [SUBJ 疇]] 주어다.",
+    "meaning": "주가",
+    "background": "전주다.",
+    "etymology": "田을 뜻으로 한 밭이랑이며 여기서는 전주다.",
+    "simplified": "畴"
    },
    {
-    "g": "涕"
+    "g": "涕泣",
+    "pos": "동사",
+    "lemma": "涕泣",
+    "pinyin": "tìqì",
+    "kr_reading": "눈물 체, 울 읍",
+    "syntax": "[VP [V 涕泣]] 서술어다.",
+    "meaning": "눈물 흘리며",
+    "background": "통곡이다.",
+    "etymology": "涕는 水와 弟의 형성자로 눈물을, 泣은 水와 立의 형성자로 소리 없이 우는 것을 뜻한다. 비슷한 뜻을 겹친 연합식 낱말로 '눈물 흘리며 울다'가 되었다.",
+    "simplified": "涕泣"
    },
    {
-    "g": "泣"
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
-    "g": "曰：「"
+    "g": "某",
+    "pos": "대명사",
+    "lemma": "某",
+    "pinyin": "mǒu",
+    "kr_reading": "아무 모",
+    "syntax": "[S [SUBJ 某]] 주어다.",
+    "meaning": "\"저는",
+    "background": "전주의 자칭이다.",
+    "etymology": "某는 甘과 木의 회의자로 원래 매실(梅)의 본자였으나 부정·1인칭 대명사로 가차되었다. 《說文解字》(설문해자)에 '신 과일'로 풀이된다.",
+    "simplified": "某"
    },
    {
-    "g": "某"
+    "g": "負義",
+    "pos": "동사",
+    "lemma": "負義",
+    "pinyin": "fù yì",
+    "kr_reading": "질 부, 옳을 의",
+    "syntax": "[VP [V 負義]] 서술어다.",
+    "meaning": "의를 저버리고",
+    "background": "배신이다.",
+    "etymology": "負: 人과 貝의 결합으로 재물을 등에 짐을 뜻한다. 義: 義는 羊(아름다움·제물)과 我(성부·위엄)의 형성·회의자로 마땅한 도리를 뜻한다.",
+    "simplified": "负义"
    },
    {
-    "g": "負"
+    "g": "逃竄",
+    "pos": "동사",
+    "lemma": "逃竄",
+    "pinyin": "táo cuàn",
+    "kr_reading": "도망할 도, 숨을 찬",
+    "syntax": "[VP [V 逃竄]] 서술어다.",
+    "meaning": "달아나 숨은",
+    "background": "도피다.",
+    "etymology": "逃(辵+兆 형성자, 달아나다)와 竄(穴+鼠 회의자, 쥐가 굴에 숨듯 도망치다)의 동의 복합 동사이다. 《說文解字》(설문해자)는 竄을 匿也로 풀이한다.",
+    "simplified": "逃窜"
    },
    {
-    "g": "義"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "逃"
+    "g": "人",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[NP [HEAD 人]] 판단의 술어다.",
+    "meaning": "사람일",
+    "background": "도망자다.",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    },
    {
-    "g": "竄"
+    "g": "耳，",
+    "pos": "어기사",
+    "lemma": "耳",
+    "pinyin": "ěr",
+    "kr_reading": "뿐 이",
+    "syntax": "[NP [HEAD 耳]] 명사 성분이다.",
+    "meaning": "뿐인데",
+    "background": "한정 어기조사다.",
+    "etymology": "耳는 귀를 본뜬 상형자이나 문말 한정 어기사로 가차되었다. 王力은 耳가 而已의 합음(合音)에서 기원했다고 설명한다.",
+    "simplified": "耳"
    },
    {
-    "g": "之"
+    "g": "蒙",
+    "pos": "동사",
+    "lemma": "蒙",
+    "pinyin": "méng",
+    "kr_reading": "입을 몽",
+    "syntax": "[VP [V 蒙]] 서술어다.",
+    "meaning": "입어",
+    "background": "수혜다.",
+    "etymology": "은혜를 입음이다.",
+    "simplified": "蒙"
    },
    {
-    "g": "人"
+    "g": "厚恩",
+    "pos": "명사",
+    "lemma": "厚恩",
+    "pinyin": "hòu ēn",
+    "kr_reading": "두터울 후, 은혜 은",
+    "syntax": "[VP  [OBJ 厚恩]] 의 목적어다.",
+    "meaning": "두터운 은혜를",
+    "background": "큰 은혜다.",
+    "etymology": "厚는 두터움의 회의자이고 恩은 心과 因의 형성자이다. 《說文解字》(설문해자)는 恩을 惠也로 풀이한다.",
+    "simplified": "厚恩"
    },
    {
-    "g": "耳，"
+    "g": "全活，",
+    "pos": "동사",
+    "lemma": "全活",
+    "pinyin": "quán huó",
+    "kr_reading": "온전할 전, 살 활",
+    "syntax": "[VP [V 全活]] 서술어다.",
+    "meaning": "온전히 살았으니",
+    "background": "생존이다.",
+    "etymology": "全: 흠 없는 옥에서 ‘온전히’가 되었다. 活: 水와 舌 모양의 결합으로 물 흐르는 소리에서 ‘살다’가 되었다.",
+    "simplified": "全活"
    },
    {
-    "g": "蒙"
+    "g": "為",
+    "pos": "동사",
+    "lemma": "為",
+    "pinyin": "wèi",
+    "kr_reading": "할 위",
+    "syntax": "[VP [V 為]] 서술어다.",
+    "meaning": "됨이",
+    "background": "판단이다.",
+    "etymology": "손으로 코끼리를 부리는 모양의 글자다. ‘~을 위하여’일 때는 거성 wèi로 읽는다.",
+    "simplified": "为"
    },
    {
-    "g": "厚"
+    "g": "幸多",
+    "pos": "명사",
+    "lemma": "幸多",
+    "pinyin": "xìng duō",
+    "kr_reading": "다행 행, 많을 다",
+    "syntax": "[VP  [OBJ 幸多]] 의 목적어다.",
+    "meaning": "다행이 많게",
+    "background": "행운이다.",
+    "etymology": "幸: ‘다행’의 글자며 임금의 총애를 뜻하기도 한다. 多: 多는 고기를 포갠 회의자이다.",
+    "simplified": "幸多"
    },
    {
-    "g": "恩"
+    "g": "矣；",
+    "pos": "조사",
+    "lemma": "矣",
+    "pinyin": "yǐ",
+    "kr_reading": "어조사 의",
+    "syntax": "[S [PART 矣]] 변화·완료를 알리는 어기조사다.",
+    "meaning": "~게 되었다",
+    "background": "새 상황을 알린다.",
+    "etymology": "矣는 화살(矢)과 厶의 결합으로 《說文解字》(설문해자)에 '말을 마치는 어조사(語已詞)'로 풀이된다. Baxter-Sagart 상고음 *qəʔ로 재구된다.",
+    "simplified": "矣"
    },
    {
-    "g": "全"
+    "g": "豈可",
+    "pos": "부사",
+    "lemma": "豈可",
+    "pinyin": "qǐ kě",
+    "kr_reading": "어찌 기, 옳을 가",
+    "syntax": "[VP [ADV 豈可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "어찌 ~할 수 있겠습니까",
+    "background": "반문이다.",
+    "etymology": "豈는 북 상형에서 반어 의문부사로 가차되었으며 Baxter-Sagart 상고음 *C.qʰəjʔ로 재구된다.",
+    "simplified": "岂可"
    },
    {
-    "g": "活，"
+    "g": "賣",
+    "pos": "동사",
+    "lemma": "賣",
+    "pinyin": "mài",
+    "kr_reading": "팔 매",
+    "syntax": "[VP [V 賣]] 서술어다.",
+    "meaning": "팔아",
+    "background": "팔아넘김이다.",
+    "etymology": "出과 買의 결합으로 내다 팖이다.",
+    "simplified": "卖"
    },
    {
-    "g": "為"
+    "g": "盧龍",
+    "pos": "고유명사",
+    "lemma": "盧龍",
+    "pinyin": "Lú lóng",
+    "kr_reading": "성 로, 용 룡",
+    "syntax": "[NP [MOD 盧龍] ] 를 꾸미는 관형어다.",
+    "meaning": "노룡의",
+    "background": "관문 지명이다.",
+    "etymology": "盧: 본래 밥그릇을 뜻한 글자이며 성씨로 쓴다. 龍: 용을 본뜬 상형자다.",
+    "simplified": "卢龙"
    },
    {
-    "g": "幸"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "多"
+    "g": "寨，",
+    "pos": "명사",
+    "lemma": "寨",
+    "pinyin": "zhài",
+    "kr_reading": "목책 채",
+    "syntax": "[VP  [OBJ 寨]] 의 목적어다.",
+    "meaning": "요새를",
+    "background": "험지다.",
+    "etymology": "목책을 두른 진영이다.",
+    "simplified": "寨"
    },
    {
-    "g": "矣；"
+    "g": "以",
+    "pos": "접속사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[ConjP [C 以]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "그로써",
+    "background": "목적을 잇는다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
    },
    {
-    "g": "豈"
+    "g": "邀",
+    "pos": "동사",
+    "lemma": "邀",
+    "pinyin": "yāo",
+    "kr_reading": "맞을 요",
+    "syntax": "[VP [V 邀]] 서술어다.",
+    "meaning": "바라겠습니까",
+    "background": "요청이다.",
+    "etymology": "邀는 辵과 敫(성부)의 형성자로 맞이하다·가로막다를 뜻한다. 《廣韻》(광운) 平聲 宵韻에 배속된다.",
+    "simplified": "邀"
    },
    {
-    "g": "可"
+    "g": "賞祿",
+    "pos": "명사",
+    "lemma": "賞祿",
+    "pinyin": "shǎng lù",
+    "kr_reading": "상줄 상, 녹 록",
+    "syntax": "[VP  [OBJ 賞祿]] 의 목적어다.",
+    "meaning": "상과 녹을",
+    "background": "보상이다.",
+    "etymology": "賞: 貝를 뜻으로 해 재물을 내림이다. 祿: 示를 뜻으로 한 복록과 봉급이다.",
+    "simplified": "赏禄"
    },
    {
-    "g": "賣"
-   },
-   {
-    "g": "盧"
-   },
-   {
-    "g": "龍"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "寨，"
-   },
-   {
-    "g": "以"
-   },
-   {
-    "g": "邀"
-   },
-   {
-    "g": "賞"
-   },
-   {
-    "g": "祿"
-   },
-   {
-    "g": "哉！"
+    "g": "哉！",
+    "pos": "조사",
+    "lemma": "哉",
+    "pinyin": "zāi",
+    "kr_reading": "어조사 재",
+    "syntax": "[NP [HEAD 哉]] 명사 성분이다.",
+    "meaning": "인가",
+    "background": "반문 어기조사다.",
+    "etymology": "《說文解字》(설문해자)는 口와 𢦏의 형성자로 말의 시작·감탄을 표시하는 문말사다. Baxter-Sagart는 상고음 *[ts]ˤə를 재구한다.",
+    "simplified": "哉"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.208",
   "trans": "죽어도 감히 후작을 받을 수 없습니다.\"",
   "words": [
    {
-    "g": "死"
+    "g": "死",
+    "pos": "부사",
+    "lemma": "死",
+    "pinyin": "sǐ",
+    "kr_reading": "죽을 사",
+    "syntax": "[VP [ADV 死] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "죽어도",
+    "background": "죽음이다.",
+    "etymology": "뼈 앞에 사람이 무릎 꿇은 모양이다.",
+    "simplified": "死"
    },
    {
-    "g": "不"
+    "g": "不敢",
+    "pos": "부사",
+    "lemma": "不敢",
+    "pinyin": "bùgǎn",
+    "kr_reading": "아니 불, 감히 감",
+    "syntax": "[VP [ADV 不敢] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "감히 ~못하겠습니다",
+    "background": "부정이다.",
+    "etymology": "不과 敢의 결합으로 겸손과 경계의 뜻을 이룬다. Baxter-Sagart는 敢을 *[k]ˤamʔ로 재구한다.",
+    "simplified": "不敢"
    },
    {
-    "g": "敢"
+    "g": "受",
+    "pos": "동사",
+    "lemma": "受",
+    "pinyin": "shòu",
+    "kr_reading": "받을 수",
+    "syntax": "[VP [V 受]] 서술어다.",
+    "meaning": "받지",
+    "background": "수령이다.",
+    "etymology": "위아래 두 손이 배 모양의 물건을 주고받는 글자로 ‘받다’를 뜻한다.",
+    "simplified": "受"
    },
    {
-    "g": "受"
-   },
-   {
-    "g": "侯"
-   },
-   {
-    "g": "爵。」"
+    "g": "侯爵。」",
+    "pos": "명사",
+    "lemma": "侯爵",
+    "pinyin": "hóu jué",
+    "kr_reading": "제후 후, 벼슬 작",
+    "syntax": "[VP  [OBJ 侯爵]] 의 목적어다.",
+    "meaning": "후작의 작위를",
+    "background": "작위다.",
+    "etymology": "侯: 과녁에 화살을 쏘는 모양에서 ‘제후’가 되었다. 爵: 새 모양 술잔에서 작위가 되었다.",
+    "simplified": "侯爵"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.209",
   "trans": "조조는 그를 의롭게 여겨 전주를 의랑에 임명하였다.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조는",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "義"
+    "g": "義之，",
+    "pos": "동사",
+    "lemma": "義之",
+    "pinyin": "yì zhī",
+    "kr_reading": "옳을 의, 갈 지",
+    "syntax": "[VP [V 義之]] 서술어다.",
+    "meaning": "그를 의롭게 여겨",
+    "background": "평가다.",
+    "etymology": "義: 義는 羊(아름다움·제물)과 我(성부·위엄)의 형성·회의자로 마땅한 도리를 뜻한다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "义之"
    },
    {
-    "g": "之，"
+    "g": "乃",
+    "pos": "부사",
+    "lemma": "乃",
+    "pinyin": "nǎi",
+    "kr_reading": "이에 내",
+    "syntax": "[VP [ADV 乃] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이에",
+    "background": "그래서다.",
+    "etymology": "乃는 《說文解字》(설문해자)에서 기운이 어렵게 나오는 상형으로 풀이되며 접속사·판단 부사로 널리 쓰인다. Baxter-Sagart 상고음 *nˤəʔ로 재구된다.",
+    "simplified": "乃"
    },
    {
-    "g": "乃"
+    "g": "拜",
+    "pos": "동사",
+    "lemma": "拜",
+    "pinyin": "bài",
+    "kr_reading": "절 배",
+    "syntax": "[VP [V 拜]] 서술어다.",
+    "meaning": "임명해",
+    "background": "제수다.",
+    "etymology": "拜는 양손(手)을 모아 땅에 이르게 하는 회의자로 《說文解字》(설문해자)에 '머리 숙여 절하다(首至地)'로 풀이된다.",
+    "simplified": "拜"
    },
    {
-    "g": "拜"
+    "g": "疇",
+    "pos": "고유명사",
+    "lemma": "疇",
+    "pinyin": "chóu",
+    "kr_reading": "이랑 주",
+    "syntax": "[VP  [OBJ 疇]] 의 목적어다.",
+    "meaning": "전주를",
+    "background": "전주다.",
+    "etymology": "田을 뜻으로 한 밭이랑이며 여기서는 전주다.",
+    "simplified": "畴"
    },
    {
-    "g": "疇"
+    "g": "為",
+    "pos": "동사",
+    "lemma": "為",
+    "pinyin": "wèi",
+    "kr_reading": "할 위",
+    "syntax": "[VP [V 為]] 서술어다.",
+    "meaning": "삼았다",
+    "background": "임명이다.",
+    "etymology": "손으로 코끼리를 부리는 모양의 글자다. ‘~을 위하여’일 때는 거성 wèi로 읽는다.",
+    "simplified": "为"
    },
    {
-    "g": "為"
-   },
-   {
-    "g": "議"
-   },
-   {
-    "g": "郎。"
+    "g": "議郎。",
+    "pos": "명사",
+    "lemma": "議郎",
+    "pinyin": "yì láng",
+    "kr_reading": "의논할 의, 사내 랑",
+    "syntax": "[VP  [OBJ 議郎]] 의 목적어다.",
+    "meaning": "의랑으로",
+    "background": "자문 관직이다.",
+    "etymology": "議는 言과 義(소리)의 형성자로 《說文解字》(설문해자)에 '의논하다'로 풀이되며, 郎은 良(소리)과 阝(고을)의 형성자로 시종 관원을 뜻한다.",
+    "simplified": "议郎"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.210",
   "trans": "조조는 선우의 무리를 위로하고 준마 만 필을 거두어 그날로 군사를 돌렸다.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조는",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "撫"
+    "g": "撫慰",
+    "pos": "동사",
+    "lemma": "撫慰",
+    "pinyin": "fǔ wèi",
+    "kr_reading": "어루만질 무, 위로할 위",
+    "syntax": "[VP [V 撫慰]] 서술어다.",
+    "meaning": "어루만져 위로하고",
+    "background": "위무다.",
+    "etymology": "撫: 手를 뜻으로 해 어루만짐이다. 慰: 尉(다리미로 폄)와 心의 결합으로 마음을 펴 줌이다.",
+    "simplified": "抚慰"
    },
    {
-    "g": "慰"
+    "g": "單于人",
+    "pos": "명사",
+    "lemma": "單于人",
+    "pinyin": "dān yú rén",
+    "kr_reading": "홑 단, 어조사 우, 사람 인",
+    "syntax": "[VP  [OBJ 單于人]] 의 목적어다.",
+    "meaning": "선우의 사람",
+    "background": "흉노 사람이다.",
+    "etymology": "單: 오로지·따로의 뜻으로 쓴다. 于: 《說文解字》(설문해자)는 기운이 펴지는 모양의 지사자에서 처소·시점 개사로 정착했다고 본다.",
+    "simplified": "单于人"
    },
    {
-    "g": "單"
+    "g": "等，",
+    "pos": "조사",
+    "lemma": "等",
+    "pinyin": "děng",
+    "kr_reading": "무리 등",
+    "syntax": "[NP [HEAD 等]] 명사 성분이다.",
+    "meaning": "등을",
+    "background": "복수를 나타낸다.",
+    "etymology": "竹과 寺의 결합으로 대쪽을 가지런히 함을 뜻한다. 복수를 나타낸다.",
+    "simplified": "等"
    },
    {
-    "g": "于"
+    "g": "收得",
+    "pos": "동사",
+    "lemma": "收得",
+    "pinyin": "shōu dé",
+    "kr_reading": "거둘 수, 얻을 득",
+    "syntax": "[VP [V 收得]] 서술어다.",
+    "meaning": "거두어 얻고",
+    "background": "획득이다.",
+    "etymology": "收: 收는 丩(소리·얽다)와 攵(치다)의 형성자로 《說文解字》(설문해자)에 '잡아들이다(捕)'로 풀이된다. 得: 得은 彳(걷다)·貝(재물)·寸(손)의 회의자로 《說文解字》(설문해자)에 '길에서 줍다·얻다'로 풀이된다.",
+    "simplified": "收得"
    },
    {
-    "g": "人"
+    "g": "駿馬",
+    "pos": "명사",
+    "lemma": "駿馬",
+    "pinyin": "jùn mǎ",
+    "kr_reading": "준마 준, 말 마",
+    "syntax": "[NP [MOD 駿馬] ] 를 꾸미는 관형어다.",
+    "meaning": "준마",
+    "background": "좋은 말이다.",
+    "etymology": "駿: 馬를 뜻으로, 夋을 소리로 해 뛰어난 말이다. 馬: 馬는 말의 전신 상형자이다.",
+    "simplified": "骏马"
    },
    {
-    "g": "等，"
+    "g": "萬匹，",
+    "pos": "명사",
+    "lemma": "萬匹",
+    "pinyin": "wàn pǐ",
+    "kr_reading": "일만 만, 짝 필",
+    "syntax": "[VP  [OBJ 萬匹]] 의 목적어다.",
+    "meaning": "만 필을",
+    "background": "수다.",
+    "etymology": "萬: 전갈을 본뜬 글자가 수 ‘만’으로 가차되었다. 匹: 천의 필 또는 말을 세는 단위에서 ‘짝’이 되었다.",
+    "simplified": "万匹"
    },
    {
-    "g": "收"
+    "g": "即日",
+    "pos": "부사",
+    "lemma": "即日",
+    "pinyin": "jí rì",
+    "kr_reading": "곧 즉, 날 일",
+    "syntax": "[NP [ADV 即日]] 때를 나타내는 말이다.",
+    "meaning": "그날로",
+    "background": "당일이다.",
+    "etymology": "即: 밥그릇을 뜻하는 皀과 사람이 그 앞에 무릎을 꿇은 모습(卩)이 결합한 회의자이다. 日: 밝게 빛나는 태양의 둥근 모양을 그린 상형자로, 그 안의 점 또는 짧은 획은 태양 흑점이나 광채를 형상화한 것으로 해석된다.",
+    "simplified": "即日"
    },
    {
-    "g": "得"
-   },
-   {
-    "g": "駿"
-   },
-   {
-    "g": "馬"
-   },
-   {
-    "g": "萬"
-   },
-   {
-    "g": "匹，"
-   },
-   {
-    "g": "即"
-   },
-   {
-    "g": "日"
-   },
-   {
-    "g": "回"
-   },
-   {
-    "g": "兵。"
+    "g": "回兵。",
+    "pos": "동사",
+    "lemma": "回兵",
+    "pinyin": "huí bīng",
+    "kr_reading": "돌아올 회, 병사 병",
+    "syntax": "[VP [V 回兵]] 서술어다.",
+    "meaning": "군대를 돌렸다",
+    "background": "회군이다.",
+    "etymology": "回: 回는 돌아감을 뜻한다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "回兵"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.211",
   "trans": "그때 날씨가 춥고 가물어 이백 리에 물이 없었고 군사들은 양식마저 모자라 말을 잡아먹었으며, 땅을 서너 길이나 파서야 물을 얻었다.",
   "words": [
    {
-    "g": "時"
+    "g": "時",
+    "pos": "부사",
+    "lemma": "時",
+    "pinyin": "shí",
+    "kr_reading": "때 시",
+    "syntax": "[NP [ADV 時]] 때를 나타내는 말이다.",
+    "meaning": "이때",
+    "background": "당시다.",
+    "etymology": "날 일(日)과 갈 지(之) 등이 결합한 형성자(形聲字)로, 시간의 흐름인 '때'를 뜻한다.",
+    "simplified": "时"
    },
    {
-    "g": "天"
+    "g": "天氣",
+    "pos": "명사",
+    "lemma": "天氣",
+    "pinyin": "tiān qì",
+    "kr_reading": "하늘 천, 기운 기",
+    "syntax": "[S [SUBJ 天氣]] 주어다.",
+    "meaning": "날씨가",
+    "background": "기후다.",
+    "etymology": "天: 《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다. 氣: 본래 손님에게 보내는 곡식(米)을 뜻했고, 气(구름 기운)를 대신해 ‘기운’을 나타내게 되었다.",
+    "simplified": "天气"
    },
    {
-    "g": "氣"
+    "g": "寒",
+    "pos": "동사",
+    "lemma": "寒",
+    "pinyin": "hán",
+    "kr_reading": "찰 한",
+    "syntax": "[VP [V 寒]] 서술어다.",
+    "meaning": "춥고",
+    "background": "한랭이다.",
+    "etymology": "집 안에서 풀로 몸을 덮은 모양으로 ‘춥다, 가난하다’다.",
+    "simplified": "寒"
    },
    {
-    "g": "寒"
+    "g": "且",
+    "pos": "부사",
+    "lemma": "且",
+    "pinyin": "qiě",
+    "kr_reading": "또 차",
+    "syntax": "[VP [ADV 且] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "또",
+    "background": "첨가다.",
+    "etymology": "且는 제사상 상형에서 부사로 가차되었다.",
+    "simplified": "且"
    },
    {
-    "g": "且"
+    "g": "旱，",
+    "pos": "동사",
+    "lemma": "旱",
+    "pinyin": "hàn",
+    "kr_reading": "가물 한",
+    "syntax": "[VP [V 旱]] 서술어다.",
+    "meaning": "가물어",
+    "background": "가뭄이다.",
+    "etymology": "日을 뜻으로, 干을 소리로 해 가뭄이다.",
+    "simplified": "旱"
    },
    {
-    "g": "旱，"
+    "g": "二百里",
+    "pos": "부사",
+    "lemma": "二百里",
+    "pinyin": "èr bǎi lǐ",
+    "kr_reading": "두 이, 일백 백, 마을 리",
+    "syntax": "[VP [ADV 二百里] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이백 리에",
+    "background": "거리다.",
+    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다.",
+    "simplified": "二百里"
    },
    {
-    "g": "二"
+    "g": "無水，",
+    "pos": "동사",
+    "lemma": "無水",
+    "pinyin": "wú shuǐ",
+    "kr_reading": "없을 무, 물 수",
+    "syntax": "[VP [V 無水]] 서술어다.",
+    "meaning": "물이 없고",
+    "background": "부족이다.",
+    "etymology": "無: 無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 水: 水는 흐르는 물줄기의 상형자이다.",
+    "simplified": "无水"
    },
    {
-    "g": "百"
+    "g": "軍",
+    "pos": "명사",
+    "lemma": "軍",
+    "pinyin": "jūn",
+    "kr_reading": "군사 군",
+    "syntax": "[S [SUBJ 軍]] 주어다.",
+    "meaning": "군대는",
+    "background": "병력이다.",
+    "etymology": "전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
+    "simplified": "军"
    },
    {
-    "g": "里"
+    "g": "又",
+    "pos": "부사",
+    "lemma": "又",
+    "pinyin": "yòu",
+    "kr_reading": "또 우",
+    "syntax": "[VP [ADV 又] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "또",
+    "background": "첨가다.",
+    "etymology": "오른손을 그린 상형자에서 비롯되었으며, 동작이 반복됨을 나타내는 '또, 다시'라는 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "又"
    },
    {
-    "g": "無"
+    "g": "乏",
+    "pos": "동사",
+    "lemma": "乏",
+    "pinyin": "fá",
+    "kr_reading": "가난할 핍",
+    "syntax": "[VP [V 乏]] 서술어다.",
+    "meaning": "모자라",
+    "background": "결핍이다.",
+    "etymology": "正을 뒤집은 모양에서 모자람을 뜻한다.",
+    "simplified": "乏"
    },
    {
-    "g": "水，"
+    "g": "糧，",
+    "pos": "명사",
+    "lemma": "糧",
+    "pinyin": "liáng",
+    "kr_reading": "양식 량",
+    "syntax": "[VP  [OBJ 糧]] 의 목적어다.",
+    "meaning": "양식이",
+    "background": "군량이다.",
+    "etymology": "米를 뜻으로, 量을 소리로 한 글자로 길 떠날 때의 곡식을 뜻한다.",
+    "simplified": "粮"
    },
    {
-    "g": "軍"
+    "g": "殺馬",
+    "pos": "동사",
+    "lemma": "殺馬",
+    "pinyin": "shā mǎ",
+    "kr_reading": "죽일 살, 말 마",
+    "syntax": "[VP [V 殺馬]] 서술어다.",
+    "meaning": "말을 죽여",
+    "background": "도살이다.",
+    "etymology": "殺: 殺은 죽음을 뜻하는 형성자이다. 馬: 馬는 말의 전신 상형자이다.",
+    "simplified": "杀马"
    },
    {
-    "g": "又"
+    "g": "為食；",
+    "pos": "동사",
+    "lemma": "為食",
+    "pinyin": "wèi shí",
+    "kr_reading": "할 위, 먹을 식",
+    "syntax": "[VP [V 為食]] 서술어다.",
+    "meaning": "식량으로 삼고",
+    "background": "식용이다.",
+    "etymology": "為: 손으로 코끼리를 부리는 모양의 글자다. 食: 食은 亼과 皀의 회의자이다.",
+    "simplified": "为食"
    },
    {
-    "g": "乏"
+    "g": "鑿地",
+    "pos": "동사",
+    "lemma": "鑿地",
+    "pinyin": "záo dì",
+    "kr_reading": "뚫을 착, 땅 지",
+    "syntax": "[VP [V 鑿地]] 서술어다.",
+    "meaning": "땅을 파",
+    "background": "굴착이다.",
+    "etymology": "鑿: 金과 끌을 잡은 손을 합해 구멍을 뚫음을 뜻한다. 地: 地는 土와 也의 형성자이다.",
+    "simplified": "凿地"
    },
    {
-    "g": "糧，"
+    "g": "三四丈，",
+    "pos": "명사",
+    "lemma": "三四丈",
+    "pinyin": "sān sì zhàng",
+    "kr_reading": "석 삼, 석 사 / 넉 사, 어른 장",
+    "syntax": "[NP [HEAD 三四丈]] 명사 성분이다.",
+    "meaning": "서너 길을",
+    "background": "깊이다.",
+    "etymology": "三: 《說文解字》(설문해자)는 하늘·땅·사람의 셋을 세 가로획으로 그린 지사자로 풀이한다. 四: 옛 갑골문에서는 가로획 네 개로 수를 나타냈으나, 이후 자형이 변화하여 입 구(口) 안에 사람이 나누어진 모습(현재의 자형)으로 굳어졌다는 설이 있다.",
+    "simplified": "三四丈"
    },
    {
-    "g": "殺"
+    "g": "方",
+    "pos": "부사",
+    "lemma": "方",
+    "pinyin": "fāng",
+    "kr_reading": "바야흐로 방",
+    "syntax": "[VP [ADV 方] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "비로소",
+    "background": "겨우다.",
+    "etymology": "배 두 척을 나란히 묶어놓은 모습을 본뜬 상형자로 보는 견해가 있다. 두 물체가 나란히 놓인 형상에서 '모, 네모'라는 뜻과 함께, 어떤 동작이 다른 동작과 동시에 나란히 일어난다는 '바야흐로, 막'이라는 시간 부사의 뜻이 함께 파생된 것으로 풀이된다.",
+    "simplified": "方"
    },
    {
-    "g": "馬"
+    "g": "得",
+    "pos": "동사",
+    "lemma": "得",
+    "pinyin": "dé",
+    "kr_reading": "얻을 득",
+    "syntax": "[VP [V 得]] 서술어다.",
+    "meaning": "얻었다",
+    "background": "획득이다.",
+    "etymology": "得은 彳(걷다)·貝(재물)·寸(손)의 회의자로 《說文解字》(설문해자)에 '길에서 줍다·얻다'로 풀이된다. Baxter-Sagart 상고음 *tˤək으로 재구된다.",
+    "simplified": "得"
    },
    {
-    "g": "為"
-   },
-   {
-    "g": "食；"
-   },
-   {
-    "g": "鑿"
-   },
-   {
-    "g": "地"
-   },
-   {
-    "g": "三"
-   },
-   {
-    "g": "四"
-   },
-   {
-    "g": "丈，"
-   },
-   {
-    "g": "方"
-   },
-   {
-    "g": "得"
-   },
-   {
-    "g": "水。"
+    "g": "水。",
+    "pos": "명사",
+    "lemma": "水",
+    "pinyin": "shuǐ",
+    "kr_reading": "물 수",
+    "syntax": "[VP  [OBJ 水]] 의 목적어다.",
+    "meaning": "물을",
+    "background": "식수다.",
+    "etymology": "水는 흐르는 물줄기의 상형자이다. 《說文解字》(설문해자)는 準也로 풀이하며, Baxter-Sagart 상고음은 /*s.tujʔ/이다.",
+    "simplified": "水"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.212",
   "trans": "조조는 역주로 돌아와 앞서 간하였던 자들에게 무거운 상을 내리고 장수들에게 말하였다. \"나는 앞서 위험을 무릅쓰고 멀리 나가 싸워 요행으로 공을 이루었소.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "回"
+    "g": "回",
+    "pos": "동사",
+    "lemma": "回",
+    "pinyin": "huí",
+    "kr_reading": "돌아올 회",
+    "syntax": "[VP [V 回]] 서술어다.",
+    "meaning": "돌아와",
+    "background": "귀환이다.",
+    "etymology": "回는 돌아감을 뜻한다.",
+    "simplified": "回"
    },
    {
-    "g": "至"
+    "g": "至",
+    "pos": "동사",
+    "lemma": "至",
+    "pinyin": "zhì",
+    "kr_reading": "이를 지",
+    "syntax": "[VP [V 至]] 서술어다.",
+    "meaning": "이르러",
+    "background": "도착이다.",
+    "etymology": "화살이 땅에 날아와 꽂힌 모습을 그린 상형자이다. 화살촉이 땅에 닿아 멈춘 순간을 형상화하여 '이르다, 도달하다'라는 뜻을 나타낸 것으로 해석된다. 이후 공간적 도달뿐 아니라 시간적·서열적 도달, 즉 '어떤 시점이나 순서에 이르다'라는 뜻으로도 폭넓게 확장되어 쓰인다.",
+    "simplified": "至"
    },
    {
-    "g": "易"
+    "g": "易州，",
+    "pos": "고유명사",
+    "lemma": "易州",
+    "pinyin": "yì zhōu",
+    "kr_reading": "바꿀 역, 고을 주",
+    "syntax": "[VP  [OBJ 易州]] 의 목적어다.",
+    "meaning": "역주에",
+    "background": "지명이다.",
+    "etymology": "易: 도마뱀 또는 그릇의 물을 옮기는 모양이라 하며 ‘바꾸다’를 뜻한다. 州: 州는 물 가운데 땅의 상형자이다.",
+    "simplified": "易州"
    },
    {
-    "g": "州，"
+    "g": "重賞",
+    "pos": "동사",
+    "lemma": "重賞",
+    "pinyin": "zhòng shǎng",
+    "kr_reading": "무거울 중, 상줄 상",
+    "syntax": "[VP [V 重賞]] 서술어다.",
+    "meaning": "후하게 상 주고",
+    "background": "포상이다.",
+    "etymology": "重: 사람이 무거운 자루를 진 모양의 글자로 ‘무겁다, 중대하다’를 뜻한다. 賞: 貝를 뜻으로 해 재물을 내림이다.",
+    "simplified": "重赏"
    },
    {
-    "g": "重"
+    "g": "先曾諫者；",
+    "pos": "명사",
+    "lemma": "先曾諫者",
+    "pinyin": "xiān céng jiàn zhě",
+    "kr_reading": "먼저 선, 일찍 증, 간할 간, 놈 자",
+    "syntax": "[VP  [OBJ 先曾諫者]] 의 목적어다.",
+    "meaning": "전에 간했던 이들에게",
+    "background": "간언자다.",
+    "etymology": "先: 발이 사람 앞에 있는 모양이다. 曾: 曾은 시루 상형에서 과거 부사 '일찍이'로 가차되었으며 Baxter-Sagart 상고음 *[dz]ˤəŋ으로 재구된다.",
+    "simplified": "先曾谏者"
    },
    {
-    "g": "賞"
+    "g": "因",
+    "pos": "부사",
+    "lemma": "因",
+    "pinyin": "yīn",
+    "kr_reading": "인할 인",
+    "syntax": "[VP [ADV 因] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이어서",
+    "background": "계기다.",
+    "etymology": "돗자리 위에 사람이 누운 모양이라는 글자로 ‘기대다, 말미암다’를 뜻한다.",
+    "simplified": "因"
    },
    {
-    "g": "先"
+    "g": "謂",
+    "pos": "동사",
+    "lemma": "謂",
+    "pinyin": "wèi",
+    "kr_reading": "이를 위",
+    "syntax": "[VP [V 謂]] 서술어다.",
+    "meaning": "말했다",
+    "background": "발언이다.",
+    "etymology": "謂는 言과 胃의 형성자이다. 《說文解字》(설문해자)에 '알려 말함(報也)'으로 풀이된다.",
+    "simplified": "谓"
    },
    {
-    "g": "曾"
+    "g": "眾將曰：「",
+    "pos": "동사",
+    "lemma": "眾將曰",
+    "pinyin": "zhòng jiāng yuē",
+    "kr_reading": "무리 중, 장수 장, 가로 왈",
+    "syntax": "[VP [V 眾將曰]] 서술어다.",
+    "meaning": "여러 장수에게 말했다",
+    "background": "발언이다.",
+    "etymology": "眾: 眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다. 將: ‘장차 ~하려 하다’의 뜻을 나타내는 글자다.",
+    "simplified": "众将曰"
    },
    {
-    "g": "諫"
+    "g": "孤",
+    "pos": "동사",
+    "lemma": "孤",
+    "pinyin": "gū",
+    "kr_reading": "외로울 고",
+    "syntax": "[S [SUBJ 孤]] 주어다.",
+    "meaning": "\"내가",
+    "background": "제후의 자칭이다.",
+    "etymology": "《說文解字》(설문해자)는 子와 瓜(성부)의 형성자로 아버지 없는 아이를 뜻한다고 정의한다. 《廣韻》(광운)은 평성 模운에 배속하며 Schuessler는 *kʷâ를 재구한다.",
+    "simplified": "孤"
    },
    {
-    "g": "者；"
+    "g": "前者",
+    "pos": "명사",
+    "lemma": "前者",
+    "pinyin": "qián zhě",
+    "kr_reading": "앞 전, 놈 자",
+    "syntax": "[NP [ADV 前者]] 때를 나타내는 말이다.",
+    "meaning": "전에",
+    "background": "과거다.",
+    "etymology": "前: 발(止)이 배(舟) 위에 있는 모양에서 나아감을 뜻했고 ‘앞’이 되었다. 者: 者는 문언 명사화 허사로 《說文解字》(설문해자)에 '구별하는 말(別事詞)'로 풀이된다.",
+    "simplified": "前者"
    },
    {
-    "g": "因"
+    "g": "乘危",
+    "pos": "동사",
+    "lemma": "乘危",
+    "pinyin": "chéng wēi",
+    "kr_reading": "탈 승, 위태할 위",
+    "syntax": "[VP [V 乘危]] 서술어다.",
+    "meaning": "위험을 무릅쓰고",
+    "background": "모험이다.",
+    "etymology": "乘: 乘은 나무에 오르는 회의자로 《說文解字》(설문해자)에 '덮어 타다(覆)'로 풀이된다. 危: 《說文解字》(설문해자)는 높은 벼랑(厂) 위에 사람이 웅크린(卩) 회의자로 위태로움을 뜻한다.",
+    "simplified": "乘危"
    },
    {
-    "g": "謂"
+    "g": "遠征，",
+    "pos": "동사",
+    "lemma": "遠征",
+    "pinyin": "yuàn zhēng",
+    "kr_reading": "멀 원, 칠 정",
+    "syntax": "[VP [V 遠征]] 서술어다.",
+    "meaning": "멀리 정벌하여",
+    "background": "원정이다.",
+    "etymology": "遠: 辵을 뜻으로, 袁을 소리로 한 글자로 ‘길이 멂’을 뜻한다. 征: 彳과 正의 결합으로, 正(성읍을 향해 발이 나아감)에 길의 뜻을 더한 글자다.",
+    "simplified": "远征"
    },
    {
-    "g": "眾"
+    "g": "僥倖",
+    "pos": "부사",
+    "lemma": "僥倖",
+    "pinyin": "jiǎo xìng",
+    "kr_reading": "요행 요, 요행 행",
+    "syntax": "[VP [ADV 僥倖] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "요행으로",
+    "background": "뜻밖의 행운이다.",
+    "etymology": "僥: 사람 人과 堯 음이 결합해 뜻밖의 행운을 바람을 뜻한다. 倖: 人을 뜻으로, 幸을 소리로 해 뜻밖의 요행을 얻음이다.",
+    "simplified": "侥幸"
    },
    {
-    "g": "將"
-   },
-   {
-    "g": "曰：「"
-   },
-   {
-    "g": "孤"
-   },
-   {
-    "g": "前"
-   },
-   {
-    "g": "者"
-   },
-   {
-    "g": "乘"
-   },
-   {
-    "g": "危"
-   },
-   {
-    "g": "遠"
-   },
-   {
-    "g": "征，"
-   },
-   {
-    "g": "僥"
-   },
-   {
-    "g": "倖"
-   },
-   {
-    "g": "成"
-   },
-   {
-    "g": "功。"
+    "g": "成功。",
+    "pos": "동사",
+    "lemma": "成功",
+    "pinyin": "chéng gōng",
+    "kr_reading": "이룰 성, 공 공",
+    "syntax": "[VP [V 成功]] 서술어다.",
+    "meaning": "성공했소",
+    "background": "성취다.",
+    "etymology": "成: 《說文解字》(설문해자)는 戊(무기)와 丁(성부)의 형성자로 이루다·완성함을 뜻한다. 功: 功은 力과 工(성부)의 형성자이다.",
+    "simplified": "成功"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.213",
   "trans": "비록 이기기는 하였으나 하늘이 도운 것이니 본보기로 삼을 수는 없소.",
   "words": [
    {
-    "g": "雖"
+    "g": "雖",
+    "pos": "접속사",
+    "lemma": "雖",
+    "pinyin": "suī",
+    "kr_reading": "비록 수",
+    "syntax": "[ConjP [C 雖]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "비록",
+    "background": "양보다.",
+    "etymology": "《說文解字》(설문해자)는 본래 도마뱀류 벌레(虫·唯)에서 양보 접속사로 가차되었다. Baxter-Sagart는 상고음 *s.qʷij를 재구한다.",
+    "simplified": "虽"
    },
    {
-    "g": "得"
+    "g": "得勝，",
+    "pos": "동사",
+    "lemma": "得勝",
+    "pinyin": "dé shèng",
+    "kr_reading": "얻을 득, 이길 승",
+    "syntax": "[VP [V 得勝]] 서술어다.",
+    "meaning": "이겼으나",
+    "background": "승리다.",
+    "etymology": "得: 得은 彳(걷다)·貝(재물)·寸(손)의 회의자로 《說文解字》(설문해자)에 '길에서 줍다·얻다'로 풀이된다. 勝: 力을 뜻으로, 朕을 소리로 한 글자로 감당하고 이김이다.",
+    "simplified": "得胜"
    },
    {
-    "g": "勝，"
+    "g": "天",
+    "pos": "명사",
+    "lemma": "天",
+    "pinyin": "tiān",
+    "kr_reading": "하늘 천",
+    "syntax": "[S [SUBJ 天]] 주어다.",
+    "meaning": "하늘이",
+    "background": "천명이다.",
+    "etymology": "《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다. Baxter-Sagart는 *l̥ˤin을 재구한다.",
+    "simplified": "天"
    },
    {
-    "g": "天"
+    "g": "所",
+    "pos": "부사",
+    "lemma": "所",
+    "pinyin": "suǒ",
+    "kr_reading": "바 소",
+    "syntax": "[VP [ADV 所] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "바",
+    "background": "명사절을 만든다.",
+    "etymology": "본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다.",
+    "simplified": "所"
    },
    {
-    "g": "所"
+    "g": "佑",
+    "pos": "동사",
+    "lemma": "佑",
+    "pinyin": "yòu",
+    "kr_reading": "도울 우",
+    "syntax": "[VP [V 佑]] 서술어다.",
+    "meaning": "도운",
+    "background": "보우다.",
+    "etymology": "人을 뜻으로, 右를 소리로 해 도움이다.",
+    "simplified": "佑"
    },
    {
-    "g": "佑"
+    "g": "也，",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "~이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    },
    {
-    "g": "也，"
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "않소",
+    "background": "부정이다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
    },
    {
-    "g": "不"
+    "g": "可以",
+    "pos": "부사",
+    "lemma": "可以",
+    "pinyin": "kěyǐ",
+    "kr_reading": "옳을 가, 써 이",
+    "syntax": "[VP [ADV 可以] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "삼을 수",
+    "background": "가능이다.",
+    "etymology": "可는 허가·가능, 以는 수단 개사가 결합해 문언문 핵심 가능 표현으로 굳었다. Baxter-Sagart는 可를 *[k]ʰˤajʔ, 以를 *ləʔ로 재구한다.",
+    "simplified": "可以"
    },
    {
-    "g": "可"
-   },
-   {
-    "g": "以"
-   },
-   {
-    "g": "為"
-   },
-   {
-    "g": "法。"
+    "g": "為法。",
+    "pos": "동사",
+    "lemma": "為法",
+    "pinyin": "wèi fǎ",
+    "kr_reading": "할 위, 법 법",
+    "syntax": "[VP [V 為法]] 서술어다.",
+    "meaning": "본보기로 삼지",
+    "background": "법도다.",
+    "etymology": "為: 손으로 코끼리를 부리는 모양의 글자다. 法: 옛 자형 灋은 水·廌(해치)·去로 이루어져 공평한 판결을 상징한다.",
+    "simplified": "为法"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.214",
   "trans": "그대들의 간언은 만전을 기하는 계책이었기에 상을 주는 것이오.",
   "words": [
    {
-    "g": "諸"
+    "g": "諸君",
+    "pos": "명사",
+    "lemma": "諸君",
+    "pinyin": "zhūjūn",
+    "kr_reading": "모두 제, 임금 군",
+    "syntax": "[NP [MOD 諸君] ] 를 꾸미는 관형어다.",
+    "meaning": "여러분의",
+    "background": "장수들이다.",
+    "etymology": "諸는 여럿, 君은 존칭으로 《說文解字》(설문해자)가 각각 言·者 형성자와 尹·口 회의자로 풀이한다. Baxter-Sagart는 君을 *C.qur로 재구한다.",
+    "simplified": "诸君"
    },
    {
-    "g": "君"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "之"
+    "g": "諫，",
+    "pos": "동사",
+    "lemma": "諫",
+    "pinyin": "jiàn",
+    "kr_reading": "간할 간",
+    "syntax": "[S [SUBJ 諫]] 주어다.",
+    "meaning": "간언은",
+    "background": "직언이다.",
+    "etymology": "言과 柬의 형성자로 윗사람의 잘못을 바로잡도록 말함을 뜻한다. 현대어 進諫·勸諫에 남아 있다.",
+    "simplified": "谏"
    },
    {
-    "g": "諫，"
+    "g": "乃",
+    "pos": "동사",
+    "lemma": "乃",
+    "pinyin": "nǎi",
+    "kr_reading": "이에 내",
+    "syntax": "[VP [V 乃]] 서술어다.",
+    "meaning": "바로",
+    "background": "판단이다.",
+    "etymology": "乃는 《說文解字》(설문해자)에서 기운이 어렵게 나오는 상형으로 풀이되며 접속사·판단 부사로 널리 쓰인다. Baxter-Sagart 상고음 *nˤəʔ로 재구된다.",
+    "simplified": "乃"
    },
    {
-    "g": "乃"
+    "g": "萬安",
+    "pos": "명사",
+    "lemma": "萬安",
+    "pinyin": "wàn ān",
+    "kr_reading": "일만 만, 편안할 안",
+    "syntax": "[NP [MOD 萬安] ] 를 꾸미는 관형어다.",
+    "meaning": "만 번 안전한",
+    "background": "확실함이다.",
+    "etymology": "萬: 전갈을 본뜬 글자가 수 ‘만’으로 가차되었다. 安: 安은 宀(집) 아래 女(여자)가 있는 회의자로 《說文解字》(설문해자)에 '고요하고 평안함(靜)'이라 풀이된다.",
+    "simplified": "万安"
    },
    {
-    "g": "萬"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "安"
+    "g": "計，",
+    "pos": "명사",
+    "lemma": "計",
+    "pinyin": "jì",
+    "kr_reading": "셈할 계",
+    "syntax": "[VP  [OBJ 計]] 의 목적어다.",
+    "meaning": "계책이라",
+    "background": "방책이다.",
+    "etymology": "計는 言(말)과 十(열·수)의 회의자로 \"셈을 맞추다·계획을 의논하다\"가 본뜻이다. 《說文解字》(설문해자)는 會也算也로 풀이하며, Baxter-Sagart는 /*kˤij-s/로 재구한다.",
+    "simplified": "计"
    },
    {
-    "g": "之"
+    "g": "是以",
+    "pos": "접속사",
+    "lemma": "是以",
+    "pinyin": "shì yǐ",
+    "kr_reading": "이 시, 써 이",
+    "syntax": "[ConjP [C 是以]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "이 때문에",
+    "background": "결과를 잇는다.",
+    "etymology": "是는 지시 대명사이고 以는 개사이다. 《說文解字》(설문해자)는 是를 直也로 풀이한다.",
+    "simplified": "是以"
    },
    {
-    "g": "計，"
-   },
-   {
-    "g": "是"
-   },
-   {
-    "g": "以"
-   },
-   {
-    "g": "相"
-   },
-   {
-    "g": "賞。"
+    "g": "相賞。",
+    "pos": "동사",
+    "lemma": "相賞",
+    "pinyin": "Xiàng shǎng",
+    "kr_reading": "서로 상, 상줄 상",
+    "syntax": "[VP [V 相賞]] 서술어다.",
+    "meaning": "상을 내리는 것이오",
+    "background": "포상이다.",
+    "etymology": "相: 패국의 현 이름이다. 賞: 貝를 뜻으로 해 재물을 내림이다.",
+    "simplified": "相赏"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.215",
   "trans": "앞으로도 말하기를 어려워하지 마시오.\"",
   "words": [
    {
-    "g": "後"
+    "g": "後",
+    "pos": "명사",
+    "lemma": "後",
+    "pinyin": "hòu",
+    "kr_reading": "뒤 후",
+    "syntax": "[NP [ADV 後]] 때를 나타내는 말이다.",
+    "meaning": "뒤에도",
+    "background": "앞으로다.",
+    "etymology": "길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다.",
+    "simplified": "后"
    },
    {
-    "g": "勿"
+    "g": "勿",
+    "pos": "부사",
+    "lemma": "勿",
+    "pinyin": "wù",
+    "kr_reading": "말 물",
+    "syntax": "[VP [ADV 勿] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "말고",
+    "background": "금지다.",
+    "etymology": "깃발이나 칼로 베는 모양이라는 설이 있는 글자로, ‘~하지 말라’는 금지 부사로 가차되었다.",
+    "simplified": "勿"
    },
    {
-    "g": "難"
+    "g": "難",
+    "pos": "동사",
+    "lemma": "難",
+    "pinyin": "nàn",
+    "kr_reading": "어려울 난",
+    "syntax": "[VP [V 難]] 서술어다.",
+    "meaning": "어려워하지",
+    "background": "주저다.",
+    "etymology": "본래 새 이름 글자가 ‘어렵다, 난리’로 가차되었다.",
+    "simplified": "难"
    },
    {
-    "g": "言。」"
+    "g": "言。」",
+    "pos": "동사",
+    "lemma": "言",
+    "pinyin": "yán",
+    "kr_reading": "말씀 언",
+    "syntax": "[VP  [OBJ 言]] 의 목적어다.",
+    "meaning": "말하기를",
+    "background": "진언이다.",
+    "etymology": "입에서 말이 나가는 모양의 글자다. 상주문의 첫머리에서 ‘아뢰다’의 뜻이다.",
+    "simplified": "言"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.216",
   "trans": "조조가 역주에 이르렀을 때 곽가는 이미 죽은 지 며칠이 되어 관을 관청에 모셔 두고 있었다.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "到"
+    "g": "到",
+    "pos": "동사",
+    "lemma": "到",
+    "pinyin": "dào",
+    "kr_reading": "이를 도",
+    "syntax": "[VP [V 到]] 서술어다.",
+    "meaning": "이르렀을",
+    "background": "도착이다.",
+    "etymology": "至와 刀의 결합으로 다다름이다.",
+    "simplified": "到"
    },
    {
-    "g": "易"
+    "g": "易州",
+    "pos": "고유명사",
+    "lemma": "易州",
+    "pinyin": "yì zhōu",
+    "kr_reading": "바꿀 역, 고을 주",
+    "syntax": "[VP  [OBJ 易州]] 의 목적어다.",
+    "meaning": "역주에",
+    "background": "지명이다.",
+    "etymology": "易: 도마뱀 또는 그릇의 물을 옮기는 모양이라 하며 ‘바꾸다’를 뜻한다. 州: 州는 물 가운데 땅의 상형자이다.",
+    "simplified": "易州"
    },
    {
-    "g": "州"
+    "g": "時，",
+    "pos": "부사",
+    "lemma": "時",
+    "pinyin": "shí",
+    "kr_reading": "때 시",
+    "syntax": "[NP [ADV 時]] 때를 나타내는 말이다.",
+    "meaning": "때에는",
+    "background": "시점이다.",
+    "etymology": "날 일(日)과 갈 지(之) 등이 결합한 형성자(形聲字)로, 시간의 흐름인 '때'를 뜻한다.",
+    "simplified": "时"
    },
    {
-    "g": "時，"
+    "g": "郭嘉",
+    "pos": "고유명사",
+    "lemma": "郭嘉",
+    "pinyin": "Guō Jiā",
+    "kr_reading": "성 곽, 아름다울 가",
+    "syntax": "[S [SUBJ 郭嘉]] 주어다.",
+    "meaning": "곽가가",
+    "background": "모사다.",
+    "etymology": "조조의 모사다.",
+    "simplified": "郭嘉"
    },
    {
-    "g": "郭"
+    "g": "已",
+    "pos": "부사",
+    "lemma": "已",
+    "pinyin": "yǐ",
+    "kr_reading": "이미 이",
+    "syntax": "[VP [ADV 已] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이미",
+    "background": "완료다.",
+    "etymology": "已는 태아나 쟁기 상형에서 '그치다·이미'로 가차되었으며 Baxter-Sagart 상고음 *ɢəʔ로 재구된다.",
+    "simplified": "已"
    },
    {
-    "g": "嘉"
+    "g": "死",
+    "pos": "동사",
+    "lemma": "死",
+    "pinyin": "sǐ",
+    "kr_reading": "죽을 사",
+    "syntax": "[VP [V 死]] 서술어다.",
+    "meaning": "죽은 지",
+    "background": "사망이다.",
+    "etymology": "뼈 앞에 사람이 무릎 꿇은 모양이다.",
+    "simplified": "死"
    },
    {
-    "g": "已"
+    "g": "數日，",
+    "pos": "수량사",
+    "lemma": "數日",
+    "pinyin": "shù rì",
+    "kr_reading": "셈 수, 날 일",
+    "syntax": "[NP [HEAD 數日]] 명사 성분이다.",
+    "meaning": "며칠이 되어",
+    "background": "기간이다.",
+    "etymology": "數: 헤아림을 뜻하며 ‘몇’으로 쓴다. 日: 밝게 빛나는 태양의 둥근 모양을 그린 상형자로, 그 안의 점 또는 짧은 획은 태양 흑점이나 광채를 형상화한 것으로 해석된다.",
+    "simplified": "数日"
    },
    {
-    "g": "死"
+    "g": "停柩",
+    "pos": "동사",
+    "lemma": "停柩",
+    "pinyin": "tíng jiù",
+    "kr_reading": "머무를 정, 널 구",
+    "syntax": "[VP [V 停柩]] 서술어다.",
+    "meaning": "관이 머물러 있었다",
+    "background": "안치다.",
+    "etymology": "停: 人과 亭의 결합으로 머무름이다. 柩: 木과 匛의 결합으로 시신 든 널이다.",
+    "simplified": "停柩"
    },
    {
-    "g": "數"
+    "g": "在",
+    "pos": "전치사",
+    "lemma": "在",
+    "pinyin": "zài",
+    "kr_reading": "있을 재",
+    "syntax": "[PP [P 在] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "장소의 전치사다.",
+    "etymology": "才(싹)와 土로 이루어져 ‘있다’를 뜻한다.",
+    "simplified": "在"
    },
    {
-    "g": "日，"
-   },
-   {
-    "g": "停"
-   },
-   {
-    "g": "柩"
-   },
-   {
-    "g": "在"
-   },
-   {
-    "g": "公"
-   },
-   {
-    "g": "廨。"
+    "g": "公廨。",
+    "pos": "명사",
+    "lemma": "公廨",
+    "pinyin": "gōng xiè",
+    "kr_reading": "공 공, 관아 해",
+    "syntax": "[PP  [NP 公廨]] 전치사 의 목적어다.",
+    "meaning": "관청",
+    "background": "관아다.",
+    "etymology": "公: 公은 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공정함을 뜻한다. 廨: 집 广과 解 음이 결합해 관청 건물을 뜻한다.",
+    "simplified": "公廨"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.217",
   "trans": "조조가 가서 제사를 지내며 크게 울었다. \"봉효가 죽은 것은 하늘이 나를 망하게 하는 것이다!\"",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "往"
+    "g": "往",
+    "pos": "동사",
+    "lemma": "往",
+    "pinyin": "wǎng",
+    "kr_reading": "갈 왕",
+    "syntax": "[VP [V 往]] 서술어다.",
+    "meaning": "가서",
+    "background": "이동이다.",
+    "etymology": "彳을 뜻으로 해 어디로 감이다.",
+    "simplified": "往"
    },
    {
-    "g": "祭"
+    "g": "祭之，",
+    "pos": "동사",
+    "lemma": "祭之",
+    "pinyin": "jì zhī",
+    "kr_reading": "제사 제, 갈 지",
+    "syntax": "[VP [V 祭之]] 서술어다.",
+    "meaning": "그를 제사하며",
+    "background": "제례다.",
+    "etymology": "祭: 고기(肉)를 손(又)으로 들어 제단(示)에 올리는 모양이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "祭之"
    },
    {
-    "g": "之，"
+    "g": "大哭曰：「",
+    "pos": "동사",
+    "lemma": "大哭曰",
+    "pinyin": "dà kū yuē",
+    "kr_reading": "큰 대, 울 곡, 가로 왈",
+    "syntax": "[VP [V 大哭曰]] 서술어다.",
+    "meaning": "크게 울며 말했다",
+    "background": "통곡이다.",
+    "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 哭: 여러 입과 개로 이루어져 크게 욺을 뜻한다.",
+    "simplified": "大哭曰"
    },
    {
-    "g": "大"
+    "g": "奉孝",
+    "pos": "고유명사",
+    "lemma": "奉孝",
+    "pinyin": "fèng xiào",
+    "kr_reading": "받들 봉, 효도 효",
+    "syntax": "[S [SUBJ 奉孝]] 주어다.",
+    "meaning": "\"봉효가",
+    "background": "곽가의 자다.",
+    "etymology": "奉: 두 손으로 받드는 모양이다. 孝: 노인(耂)을 자식(子)이 받드는 모양이다.",
+    "simplified": "奉孝"
    },
    {
-    "g": "哭"
+    "g": "死，",
+    "pos": "동사",
+    "lemma": "死",
+    "pinyin": "sǐ",
+    "kr_reading": "죽을 사",
+    "syntax": "[VP [V 死]] 서술어다.",
+    "meaning": "죽었으니",
+    "background": "사망이다.",
+    "etymology": "뼈 앞에 사람이 무릎 꿇은 모양이다.",
+    "simplified": "死"
    },
    {
-    "g": "曰：「"
+    "g": "乃",
+    "pos": "동사",
+    "lemma": "乃",
+    "pinyin": "nǎi",
+    "kr_reading": "이에 내",
+    "syntax": "[VP [V 乃]] 서술어다.",
+    "meaning": "바로",
+    "background": "판단이다.",
+    "etymology": "乃는 《說文解字》(설문해자)에서 기운이 어렵게 나오는 상형으로 풀이되며 접속사·판단 부사로 널리 쓰인다. Baxter-Sagart 상고음 *nˤəʔ로 재구된다.",
+    "simplified": "乃"
    },
    {
-    "g": "奉"
+    "g": "天",
+    "pos": "명사",
+    "lemma": "天",
+    "pinyin": "tiān",
+    "kr_reading": "하늘 천",
+    "syntax": "[S [SUBJ 天]] 주어다.",
+    "meaning": "하늘이",
+    "background": "천명이다.",
+    "etymology": "《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다. Baxter-Sagart는 *l̥ˤin을 재구한다.",
+    "simplified": "天"
    },
    {
-    "g": "孝"
+    "g": "喪吾",
+    "pos": "동사",
+    "lemma": "喪吾",
+    "pinyin": "sāng wú",
+    "kr_reading": "잃을 상, 나 오",
+    "syntax": "[VP [V 喪吾]] 서술어다.",
+    "meaning": "나를 망치는 것이",
+    "background": "멸망이다.",
+    "etymology": "喪: 뽕나무(桑)와 哭으로 이루어져 죽음·초상을 뜻한다. 吾: 五와 口의 결합으로 1인칭 대명사에 빌려 쓴다.",
+    "simplified": "丧吾"
    },
    {
-    "g": "死，"
-   },
-   {
-    "g": "乃"
-   },
-   {
-    "g": "天"
-   },
-   {
-    "g": "喪"
-   },
-   {
-    "g": "吾"
-   },
-   {
-    "g": "也！」"
+    "g": "也！」",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "~이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.218",
   "trans": "관원들을 돌아보며 말하였다. \"그대들의 나이는 모두 나와 비슷한데 오직 봉효만이 가장 젊었소.",
   "words": [
    {
-    "g": "回"
+    "g": "回顧",
+    "pos": "동사",
+    "lemma": "回顧",
+    "pinyin": "huí gù",
+    "kr_reading": "돌아올 회, 돌아볼 고",
+    "syntax": "[VP [V 回顧]] 서술어다.",
+    "meaning": "돌아보며",
+    "background": "돌아봄이다.",
+    "etymology": "回: 回는 돌아감을 뜻한다. 顧: 頁(머리)을 뜻으로, 雇를 소리로 한 글자로 ‘고개를 돌려 봄’을 뜻한다.",
+    "simplified": "回顾"
    },
    {
-    "g": "顧"
+    "g": "眾官曰：「",
+    "pos": "동사",
+    "lemma": "眾官曰",
+    "pinyin": "zhòng guān yuē",
+    "kr_reading": "무리 중, 벼슬 관, 가로 왈",
+    "syntax": "[VP [V 眾官曰]] 서술어다.",
+    "meaning": "여러 관리에게 말했다",
+    "background": "발언이다.",
+    "etymology": "眾: 眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다. 官: 집(宀) 아래 군대의 주둔지를 뜻하는 글자가 있는 모양으로 관청을 뜻한다.",
+    "simplified": "众官曰"
    },
    {
-    "g": "眾"
+    "g": "諸君",
+    "pos": "명사",
+    "lemma": "諸君",
+    "pinyin": "zhūjūn",
+    "kr_reading": "모두 제, 임금 군",
+    "syntax": "[NP [MOD 諸君] ] 를 꾸미는 관형어다.",
+    "meaning": "\"여러분의",
+    "background": "장수와 관리다.",
+    "etymology": "諸는 여럿, 君은 존칭으로 《說文解字》(설문해자)가 각각 言·者 형성자와 尹·口 회의자로 풀이한다. Baxter-Sagart는 君을 *C.qur로 재구한다.",
+    "simplified": "诸君"
    },
    {
-    "g": "官"
+    "g": "年齒，",
+    "pos": "명사",
+    "lemma": "年齒",
+    "pinyin": "nián chǐ",
+    "kr_reading": "해 년, 이 치",
+    "syntax": "[S [SUBJ 年齒]] 주어다.",
+    "meaning": "나이는",
+    "background": "연령이다.",
+    "etymology": "年: 벼 화(禾)와 사람 인(人)이 결합한 형성자이다. 齒: 이를 본뜬 글자로 ‘나란히 끼워 주다’의 뜻이 있다.",
+    "simplified": "年齿"
    },
    {
-    "g": "曰：「"
+    "g": "皆",
+    "pos": "부사",
+    "lemma": "皆",
+    "pinyin": "jiē",
+    "kr_reading": "다 개",
+    "syntax": "[VP [ADV 皆] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "모두",
+    "background": "전부다.",
+    "etymology": "皆는 比와 白의 회의자로 《說文解字》(설문해자)에 '모두(俱詞)'로 풀이된다.",
+    "simplified": "皆"
    },
    {
-    "g": "諸"
+    "g": "孤等輩，",
+    "pos": "동사",
+    "lemma": "孤等輩",
+    "pinyin": "gū děng bèi",
+    "kr_reading": "외로울 고, 무리 등, 무리 배",
+    "syntax": "[VP [V 孤等輩]] 서술어다.",
+    "meaning": "나와 같은 또래인데",
+    "background": "동년배다.",
+    "etymology": "孤: 《說文解字》(설문해자)는 子와 瓜(성부)의 형성자로 아버지 없는 아이를 뜻한다고 정의한다. 等: 竹과 寺의 결합으로 대쪽을 가지런히 함을 뜻한다.",
+    "simplified": "孤等辈"
    },
    {
-    "g": "君"
+    "g": "惟",
+    "pos": "부사",
+    "lemma": "惟",
+    "pinyin": "wéi",
+    "kr_reading": "생각할 유",
+    "syntax": "[VP [ADV 惟] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "오직",
+    "background": "한정이다.",
+    "etymology": "心과 隹의 결합으로 ‘생각하다’를 뜻하며, 문두의 발어사로 쓴다.",
+    "simplified": "惟"
    },
    {
-    "g": "年"
+    "g": "奉孝",
+    "pos": "고유명사",
+    "lemma": "奉孝",
+    "pinyin": "fèng xiào",
+    "kr_reading": "받들 봉, 효도 효",
+    "syntax": "[S [SUBJ 奉孝]] 주어다.",
+    "meaning": "봉효만이",
+    "background": "곽가다.",
+    "etymology": "奉: 두 손으로 받드는 모양이다. 孝: 노인(耂)을 자식(子)이 받드는 모양이다.",
+    "simplified": "奉孝"
    },
    {
-    "g": "齒，"
+    "g": "最",
+    "pos": "부사",
+    "lemma": "最",
+    "pinyin": "zuì",
+    "kr_reading": "가장 최",
+    "syntax": "[VP [ADV 最] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "가장",
+    "background": "최상급이다.",
+    "etymology": "위험을 무릅쓰고 취함에서 으뜸의 뜻이 되었다.",
+    "simplified": "最"
    },
    {
-    "g": "皆"
-   },
-   {
-    "g": "孤"
-   },
-   {
-    "g": "等"
-   },
-   {
-    "g": "輩，"
-   },
-   {
-    "g": "惟"
-   },
-   {
-    "g": "奉"
-   },
-   {
-    "g": "孝"
-   },
-   {
-    "g": "最"
-   },
-   {
-    "g": "少。"
+    "g": "少。",
+    "pos": "동사",
+    "lemma": "少",
+    "pinyin": "shào",
+    "kr_reading": "젊을 소",
+    "syntax": "[VP [V 少]] 서술어다.",
+    "meaning": "젊었소",
+    "background": "연소다.",
+    "etymology": "少는 小(작다)에서 분화한 지사자로 \"적다(shǎo)\"에서 성조 분화로 \"어리다·젊다(shào)\"를 뜻하게 되었다. 《說文解字》(설문해자)는 不多也로 풀이하며, 《廣韻》(광운)이 상성·거성을 구분한다.",
+    "simplified": "少"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.219",
   "trans": "나는 그에게 뒷일을 맡기려 하였는데 뜻밖에 한창 나이에 일찍 죽으니 내 애간장이 무너지고 찢어지는구려!\"",
   "words": [
    {
-    "g": "吾"
+    "g": "吾",
+    "pos": "대명사",
+    "lemma": "吾",
+    "pinyin": "wú",
+    "kr_reading": "나 오",
+    "syntax": "[S [SUBJ 吾]] 주어다.",
+    "meaning": "내가",
+    "background": "조조다.",
+    "etymology": "五와 口의 결합으로 1인칭 대명사에 빌려 쓴다.",
+    "simplified": "吾"
    },
    {
-    "g": "欲"
+    "g": "欲",
+    "pos": "부사",
+    "lemma": "欲",
+    "pinyin": "yù",
+    "kr_reading": "하고자할 욕",
+    "syntax": "[VP [ADV 欲] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "~하려 했는데",
+    "background": "의도다.",
+    "etymology": "欠(입을 벌림)과 谷의 결합으로 ‘바라다’를 뜻한다.",
+    "simplified": "欲"
    },
    {
-    "g": "託"
+    "g": "託",
+    "pos": "동사",
+    "lemma": "託",
+    "pinyin": "tuō",
+    "kr_reading": "부탁할 탁",
+    "syntax": "[VP [V 託]] 서술어다.",
+    "meaning": "맡기려",
+    "background": "위탁이다.",
+    "etymology": "言과 乇의 결합으로 말로 맡김이며 핑계의 뜻도 있다.",
+    "simplified": "托"
    },
    {
-    "g": "以"
+    "g": "以後事，",
+    "pos": "명사",
+    "lemma": "以後事",
+    "pinyin": "yǐ hòu shì",
+    "kr_reading": "써 이, 뒤 후, 일 사",
+    "syntax": "[VP  [OBJ 以後事]] 의 목적어다.",
+    "meaning": "뒷일을",
+    "background": "후사다.",
+    "etymology": "以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다. 後: 길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다.",
+    "simplified": "以后事"
    },
    {
-    "g": "後"
+    "g": "不期",
+    "pos": "부사",
+    "lemma": "不期",
+    "pinyin": "bù qī",
+    "kr_reading": "아니 불, 기약할 기",
+    "syntax": "[VP [ADV 不期] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "뜻밖에",
+    "background": "예기치 않음이다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 期: 月을 뜻으로, 其를 소리로 해 때를 정해 바람이다.",
+    "simplified": "不期"
    },
    {
-    "g": "事，"
+    "g": "中年",
+    "pos": "명사",
+    "lemma": "中年",
+    "pinyin": "zhōng nián",
+    "kr_reading": "가운데 중, 해 년",
+    "syntax": "[NP [ADV 中年]] 때를 나타내는 말이다.",
+    "meaning": "중년에",
+    "background": "나이 중간이다.",
+    "etymology": "中: 깃대나 표적의 가운데를 그린 글자다. 年: 벼 화(禾)와 사람 인(人)이 결합한 형성자이다.",
+    "simplified": "中年"
    },
    {
-    "g": "不"
+    "g": "夭折，",
+    "pos": "동사",
+    "lemma": "夭折",
+    "pinyin": "yāo zhé",
+    "kr_reading": "일찍 죽을 요, 꺾을 절",
+    "syntax": "[VP [V 夭折]] 서술어다.",
+    "meaning": "요절하여",
+    "background": "이른 죽음이다.",
+    "etymology": "夭: 夭는 고개를 꺾고 달리는 사람의 상형에서 꺾이다·요절하다로 확장되었다. 折: 도끼로 풀·나무를 끊는 모양이다.",
+    "simplified": "夭折"
    },
    {
-    "g": "期"
+    "g": "使",
+    "pos": "동사",
+    "lemma": "使",
+    "pinyin": "shǐ",
+    "kr_reading": "부릴 사",
+    "syntax": "[VP [V 使]] 서술어다.",
+    "meaning": "하게 하니",
+    "background": "사역이다.",
+    "etymology": "使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다.",
+    "simplified": "使"
    },
    {
-    "g": "中"
+    "g": "吾",
+    "pos": "대명사",
+    "lemma": "吾",
+    "pinyin": "wú",
+    "kr_reading": "나 오",
+    "syntax": "[NP [MOD 吾] ] 를 꾸미는 관형어다.",
+    "meaning": "내",
+    "background": "조조다.",
+    "etymology": "五와 口의 결합으로 1인칭 대명사에 빌려 쓴다.",
+    "simplified": "吾"
    },
    {
-    "g": "年"
+    "g": "心腸",
+    "pos": "명사",
+    "lemma": "心腸",
+    "pinyin": "xīn cháng",
+    "kr_reading": "마음 심, 창자 장",
+    "syntax": "[S [SUBJ 心腸]] 주어다.",
+    "meaning": "마음과 창자가",
+    "background": "속마음이다.",
+    "etymology": "心: 心은 심장의 상형자이다. 腸: 肉을 뜻으로, 昜을 소리로 한 창자다.",
+    "simplified": "心肠"
    },
    {
-    "g": "夭"
+    "g": "崩裂",
+    "pos": "동사",
+    "lemma": "崩裂",
+    "pinyin": "bēng liè",
+    "kr_reading": "무너질 붕, 찢어질 렬",
+    "syntax": "[VP [V 崩裂]] 서술어다.",
+    "meaning": "찢어지는 듯하다",
+    "background": "비통이다.",
+    "etymology": "崩은 山과 朋(소리)의 형성자로 《說文解字》(설문해자)에 '산이 무너지다'로 풀이된다. 裂은 衣(옷)와 列(소리·나누다)의 형성자로 찢어짐을 뜻한다.",
+    "simplified": "崩裂"
    },
    {
-    "g": "折，"
-   },
-   {
-    "g": "使"
-   },
-   {
-    "g": "吾"
-   },
-   {
-    "g": "心"
-   },
-   {
-    "g": "腸"
-   },
-   {
-    "g": "崩"
-   },
-   {
-    "g": "裂"
-   },
-   {
-    "g": "矣！」"
+    "g": "矣！」",
+    "pos": "조사",
+    "lemma": "矣",
+    "pinyin": "yǐ",
+    "kr_reading": "어조사 의",
+    "syntax": "[S [PART 矣]] 변화·완료를 알리는 어기조사다.",
+    "meaning": "~게 되었다",
+    "background": "새 상황을 알린다.",
+    "etymology": "矣는 화살(矢)과 厶의 결합으로 《說文解字》(설문해자)에 '말을 마치는 어조사(語已詞)'로 풀이된다. Baxter-Sagart 상고음 *qəʔ로 재구된다.",
+    "simplified": "矣"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.220",
   "trans": "곽가의 좌우가 곽가가 죽을 때 봉해 둔 편지를 올리며 말하였다. \"곽공께서 돌아가실 때 손수 이것을 쓰시고 당부하시기를, '승상께서 만약 편지에 쓴 대로 따르시면 요동의 일은 정해질 것이다' 하셨습니다.\"",
   "words": [
    {
-    "g": "嘉"
+    "g": "嘉",
+    "pos": "고유명사",
+    "lemma": "嘉",
+    "pinyin": "jiā",
+    "kr_reading": "아름다울 가",
+    "syntax": "[NP [MOD 嘉] ] 를 꾸미는 관형어다.",
+    "meaning": "가의",
+    "background": "곽가다.",
+    "etymology": "壴(북)와 加의 결합으로 ‘좋게 여겨 기림’을 뜻한다.",
+    "simplified": "嘉"
    },
    {
-    "g": "之"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "左"
+    "g": "左右，",
+    "pos": "방위사",
+    "lemma": "左右",
+    "pinyin": "zuǒyòu",
+    "kr_reading": "왼 좌, 오른 우",
+    "syntax": "[S [SUBJ 左右]] 주어다.",
+    "meaning": "측근이",
+    "background": "시종이다.",
+    "etymology": "左와 右를 합쳐 ‘주변’을 뜻한다.",
+    "simplified": "左右"
    },
    {
-    "g": "右，"
+    "g": "將",
+    "pos": "전치사",
+    "lemma": "將",
+    "pinyin": "jiāng",
+    "kr_reading": "장수 장",
+    "syntax": "[PP [P 將] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~을",
+    "background": "목적어를 앞세운다.",
+    "etymology": "‘장차 ~하려 하다’의 뜻을 나타내는 글자다. ‘장수’일 때는 jiàng으로 읽는다.",
+    "simplified": "将"
    },
    {
-    "g": "將"
+    "g": "嘉",
+    "pos": "고유명사",
+    "lemma": "嘉",
+    "pinyin": "jiā",
+    "kr_reading": "아름다울 가",
+    "syntax": "[S [SUBJ 嘉]] 주어다.",
+    "meaning": "가가",
+    "background": "곽가다.",
+    "etymology": "壴(북)와 加의 결합으로 ‘좋게 여겨 기림’을 뜻한다.",
+    "simplified": "嘉"
    },
    {
-    "g": "嘉"
+    "g": "臨死",
+    "pos": "동사",
+    "lemma": "臨死",
+    "pinyin": "lín sǐ",
+    "kr_reading": "임할 림, 죽을 사",
+    "syntax": "[VP [V 臨死]] 서술어다.",
+    "meaning": "죽음에 이르러",
+    "background": "임종이다.",
+    "etymology": "臨: 臨은 사람이 위에서 여러 물건을 내려다보는 회의자이다. 死: 뼈 앞에 사람이 무릎 꿇은 모양이다.",
+    "simplified": "临死"
    },
    {
-    "g": "臨"
+    "g": "封",
+    "pos": "동사",
+    "lemma": "封",
+    "pinyin": "fēng",
+    "kr_reading": "봉할 봉",
+    "syntax": "[VP [V 封]] 서술어다.",
+    "meaning": "봉해 둔",
+    "background": "밀봉이다.",
+    "etymology": "封은 흙을 쌓아 경계를 짓는 회의자로 봉건 제후 임명을 뜻한다.",
+    "simplified": "封"
    },
    {
-    "g": "死"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "封"
+    "g": "書",
+    "pos": "동사",
+    "lemma": "書",
+    "pinyin": "shū",
+    "kr_reading": "글 서",
+    "syntax": "[VP  [OBJ 書]] 의 목적어다.",
+    "meaning": "편지를",
+    "background": "서신이다.",
+    "etymology": "書는 聿과 者의 형성자로 《說文解字》(설문해자)에 '쓰다(箸)'로 풀이된다.",
+    "simplified": "书"
    },
    {
-    "g": "之"
+    "g": "呈上",
+    "pos": "동사",
+    "lemma": "呈上",
+    "pinyin": "chéng shàng",
+    "kr_reading": "드릴 정, 위 상",
+    "syntax": "[VP [V 呈上]] 서술어다.",
+    "meaning": "올리며",
+    "background": "헌상이다.",
+    "etymology": "呈: 윗사람에게 바쳐 올림이다. 上: 기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다.",
+    "simplified": "呈上"
    },
    {
-    "g": "書"
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
-    "g": "呈"
+    "g": "郭公",
+    "pos": "고유명사",
+    "lemma": "郭公",
+    "pinyin": "guō gōng",
+    "kr_reading": "성곽 곽, 공 공",
+    "syntax": "[S [SUBJ 郭公]] 주어다.",
+    "meaning": "\"곽공께서",
+    "background": "곽가다.",
+    "etymology": "郭: 바깥 성이다. 公: 公은 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공정함을 뜻한다.",
+    "simplified": "郭公"
    },
    {
-    "g": "上"
+    "g": "臨死，",
+    "pos": "동사",
+    "lemma": "臨死",
+    "pinyin": "lín sǐ",
+    "kr_reading": "임할 림, 죽을 사",
+    "syntax": "[VP [V 臨死]] 서술어다.",
+    "meaning": "죽음에 임해",
+    "background": "임종이다.",
+    "etymology": "臨: 臨은 사람이 위에서 여러 물건을 내려다보는 회의자이다. 死: 뼈 앞에 사람이 무릎 꿇은 모양이다.",
+    "simplified": "临死"
    },
    {
-    "g": "曰：「"
+    "g": "親筆",
+    "pos": "부사",
+    "lemma": "親筆",
+    "pinyin": "qīn bǐ",
+    "kr_reading": "친할 친, 붓 필",
+    "syntax": "[VP [ADV 親筆] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "친필로",
+    "background": "직접 쓴 글씨다.",
+    "etymology": "親: 親은 見과 亲(성부)의 형성자이다. 筆: 손에 붓을 쥔 모양에서 붓이 되었다.",
+    "simplified": "亲笔"
    },
    {
-    "g": "郭"
+    "g": "書此，",
+    "pos": "동사",
+    "lemma": "書此",
+    "pinyin": "shū cǐ",
+    "kr_reading": "글 서, 이 차",
+    "syntax": "[VP [V 書此]] 서술어다.",
+    "meaning": "이것을 쓰시며",
+    "background": "작성이다.",
+    "etymology": "書: 書는 聿과 者의 형성자로 《說文解字》(설문해자)에 '쓰다(箸)'로 풀이된다. 此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다.",
+    "simplified": "书此"
    },
    {
-    "g": "公"
+    "g": "囑曰：『",
+    "pos": "동사",
+    "lemma": "囑曰",
+    "pinyin": "zhǔ yuē",
+    "kr_reading": "부탁할 촉, 가로 왈",
+    "syntax": "[VP [V 囑曰]] 서술어다.",
+    "meaning": "당부해 말씀하시길",
+    "background": "당부다.",
+    "etymology": "囑: 입 口와 屬 음이 결합해 입으로 일을 맡김을 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "嘱曰"
    },
    {
-    "g": "臨"
+    "g": "丞相",
+    "pos": "명사",
+    "lemma": "丞相",
+    "pinyin": "chéngxiàng",
+    "kr_reading": "정승 승, 도울 상",
+    "syntax": "[S [SUBJ 丞相]] 주어다.",
+    "meaning": "'승상께서",
+    "background": "조조다.",
+    "etymology": "丞은 아래에서 떠받들어 돕는 모양이고 相은 살피고 돕는다는 뜻이다. 진·한 이래 백관을 거느리는 최고 행정관의 이름이 되었다.",
+    "simplified": "丞相"
    },
    {
-    "g": "死，"
+    "g": "若",
+    "pos": "접속사",
+    "lemma": "若",
+    "pinyin": "ruò",
+    "kr_reading": "같을 약",
+    "syntax": "[ConjP [C 若]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "만약",
+    "background": "가정이다.",
+    "etymology": "머리를 빗는 사람 모양이라는 글자로 ‘같다, 만약’의 뜻으로 쓴다.",
+    "simplified": "若"
    },
    {
-    "g": "親"
+    "g": "從",
+    "pos": "동사",
+    "lemma": "從",
+    "pinyin": "cóng",
+    "kr_reading": "좇을 종",
+    "syntax": "[VP [V 從]] 서술어다.",
+    "meaning": "따르시면",
+    "background": "수용이다.",
+    "etymology": "두 사람(人人)이 앞뒤로 나란히 뒤따라가는 모습을 그린 회의자이다. 한 사람이 다른 사람을 뒤쫓아 따라가는 모습에서 '따르다'라는 본뜻이 나왔고, 이로부터 어떤 지점이나 출처를 표시하는 '~로부터'라는 전치사의 용법으로 확장되었다.",
+    "simplified": "从"
    },
    {
-    "g": "筆"
+    "g": "書中",
+    "pos": "명사",
+    "lemma": "書中",
+    "pinyin": "shū zhōng",
+    "kr_reading": "글 서, 가운데 중",
+    "syntax": "[NP [MOD 書中] ] 를 꾸미는 관형어다.",
+    "meaning": "글 속의",
+    "background": "편지 내용이다.",
+    "etymology": "書: 書는 聿과 者의 형성자로 《說文解字》(설문해자)에 '쓰다(箸)'로 풀이된다. 中: 깃대나 표적의 가운데를 그린 글자다.",
+    "simplified": "书中"
    },
    {
-    "g": "書"
+    "g": "所言，",
+    "pos": "명사",
+    "lemma": "所言",
+    "pinyin": "suǒ yán",
+    "kr_reading": "바 소, 말씀 언",
+    "syntax": "[VP  [OBJ 所言]] 의 목적어다.",
+    "meaning": "말대로",
+    "background": "권고다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 言: 입에서 말이 나가는 모양의 글자다.",
+    "simplified": "所言"
    },
    {
-    "g": "此，"
+    "g": "遼東事",
+    "pos": "명사",
+    "lemma": "遼東事",
+    "pinyin": "liáo dōng shì",
+    "kr_reading": "멀 료, 동녘 동, 일 사",
+    "syntax": "[S [SUBJ 遼東事]] 주어다.",
+    "meaning": "요동의 일은",
+    "background": "요동 평정이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东事"
    },
    {
-    "g": "囑"
+    "g": "定",
+    "pos": "동사",
+    "lemma": "定",
+    "pinyin": "dìng",
+    "kr_reading": "정할 정",
+    "syntax": "[VP [V 定]] 서술어다.",
+    "meaning": "정해질 것입니다",
+    "background": "평정이다.",
+    "etymology": "집(宀)과 正의 결합으로 자리를 잡음을 뜻한다. ‘글을 바로잡아 정하다’로도 쓴다.",
+    "simplified": "定"
    },
    {
-    "g": "曰：『"
-   },
-   {
-    "g": "丞"
-   },
-   {
-    "g": "相"
-   },
-   {
-    "g": "若"
-   },
-   {
-    "g": "從"
-   },
-   {
-    "g": "書"
-   },
-   {
-    "g": "中"
-   },
-   {
-    "g": "所"
-   },
-   {
-    "g": "言，"
-   },
-   {
-    "g": "遼"
-   },
-   {
-    "g": "東"
-   },
-   {
-    "g": "事"
-   },
-   {
-    "g": "定"
-   },
-   {
-    "g": "矣。』」"
+    "g": "矣。』」",
+    "pos": "조사",
+    "lemma": "矣",
+    "pinyin": "yǐ",
+    "kr_reading": "어조사 의",
+    "syntax": "[S [PART 矣]] 변화·완료를 알리는 어기조사다.",
+    "meaning": "~게 되었다",
+    "background": "새 상황을 알린다.",
+    "etymology": "矣는 화살(矢)과 厶의 결합으로 《說文解字》(설문해자)에 '말을 마치는 어조사(語已詞)'로 풀이된다. Baxter-Sagart 상고음 *qəʔ로 재구된다.",
+    "simplified": "矣"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.221",
   "trans": "조조는 편지를 뜯어 보고 고개를 끄덕이며 탄식하였다.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "拆"
+    "g": "拆書",
+    "pos": "동사",
+    "lemma": "拆書",
+    "pinyin": "chāi shū",
+    "kr_reading": "뜯을 탁, 글 서",
+    "syntax": "[VP [V 拆書]] 서술어다.",
+    "meaning": "편지를 뜯어",
+    "background": "개봉이다.",
+    "etymology": "拆: 手를 뜻으로, 斥을 소리로 해 열어 가름이다. 書: 書는 聿과 者의 형성자로 《說文解字》(설문해자)에 '쓰다(箸)'로 풀이된다.",
+    "simplified": "拆书"
    },
    {
-    "g": "書"
+    "g": "視之，",
+    "pos": "동사",
+    "lemma": "視之",
+    "pinyin": "shì zhī",
+    "kr_reading": "볼 시, 갈 지",
+    "syntax": "[VP [V 視之]] 서술어다.",
+    "meaning": "그것을 보고",
+    "background": "열람이다.",
+    "etymology": "視: 見과 示의 결합으로 살펴봄이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "视之"
    },
    {
-    "g": "視"
+    "g": "點頭",
+    "pos": "동사",
+    "lemma": "點頭",
+    "pinyin": "diǎn tóu",
+    "kr_reading": "점 점, 머리 두",
+    "syntax": "[VP [V 點頭]] 서술어다.",
+    "meaning": "머리를 끄덕이며",
+    "background": "수긍이다.",
+    "etymology": "點: 黑과 占의 결합으로 점이며 ‘점검해 뽑다’로도 쓴다. 頭: 頁을 뜻으로, 豆를 소리로 한 글자다.",
+    "simplified": "点头"
    },
    {
-    "g": "之，"
-   },
-   {
-    "g": "點"
-   },
-   {
-    "g": "頭"
-   },
-   {
-    "g": "嗟"
-   },
-   {
-    "g": "歎。"
+    "g": "嗟歎。",
+    "pos": "동사",
+    "lemma": "嗟歎",
+    "pinyin": "jiē tàn",
+    "kr_reading": "탄식할 차, 탄식할 탄",
+    "syntax": "[VP [V 嗟歎]] 서술어다.",
+    "meaning": "탄식했다",
+    "background": "감탄이다.",
+    "etymology": "嗟: 口와 差의 결합으로 탄식하는 소리다. 歎: 歎은 欠(입을 벌리고 숨 내쉼)과 𦰩의 형성자이다.",
+    "simplified": "嗟叹"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.222",
   "trans": "사람들은 모두 그 뜻을 알지 못하였다.",
   "words": [
    {
-    "g": "諸"
+    "g": "諸人",
+    "pos": "명사",
+    "lemma": "諸人",
+    "pinyin": "zhū rén",
+    "kr_reading": "모두 제, 사람 인",
+    "syntax": "[S [SUBJ 諸人]] 주어다.",
+    "meaning": "모든 사람이",
+    "background": "관리들이다.",
+    "etymology": "諸: 言을 뜻으로, 者를 소리로 한 형성자다. 人: 人은 사람의 상형자이다.",
+    "simplified": "诸人"
    },
    {
-    "g": "人"
+    "g": "皆",
+    "pos": "부사",
+    "lemma": "皆",
+    "pinyin": "jiē",
+    "kr_reading": "다 개",
+    "syntax": "[VP [ADV 皆] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "모두",
+    "background": "전부다.",
+    "etymology": "皆는 比와 白의 회의자로 《說文解字》(설문해자)에 '모두(俱詞)'로 풀이된다.",
+    "simplified": "皆"
    },
    {
-    "g": "皆"
+    "g": "不知",
+    "pos": "동사",
+    "lemma": "不知",
+    "pinyin": "bùzhī",
+    "kr_reading": "아니 불, 알 지",
+    "syntax": "[VP [V 不知]] 서술어다.",
+    "meaning": "알지 못했다",
+    "background": "무지다.",
+    "etymology": "知는 《說文解字》(설문해자)에서 矢(화살처럼 빠름)와 口의 회의자로 앎을 뜻한다. Baxter-Sagart는 知를 *tre로 재구한다.",
+    "simplified": "不知"
    },
    {
-    "g": "不"
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[NP [MOD 其] ] 를 꾸미는 관형어다.",
+    "meaning": "그",
+    "background": "조조의다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
    },
    {
-    "g": "知"
-   },
-   {
-    "g": "其"
-   },
-   {
-    "g": "意。"
+    "g": "意。",
+    "pos": "명사",
+    "lemma": "意",
+    "pinyin": "yì",
+    "kr_reading": "뜻 의",
+    "syntax": "[VP  [OBJ 意]] 의 목적어다.",
+    "meaning": "뜻을",
+    "background": "의도다.",
+    "etymology": "意는 音과 心의 회의자이다.",
+    "simplified": "意"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.223",
   "trans": "이튿날 하후돈이 여러 사람을 이끌고 들어와 아뢰었다. \"요동태수 공손강은 오래도록 복종하지 않았습니다.",
   "words": [
    {
-    "g": "次"
+    "g": "次日，",
+    "pos": "명사",
+    "lemma": "次日",
+    "pinyin": "cì rì",
+    "kr_reading": "버금 차, 날 일",
+    "syntax": "[NP [ADV 次日]] 때를 나타내는 말이다.",
+    "meaning": "다음 날",
+    "background": "이튿날이다.",
+    "etymology": "次는 欠과 二의 회의·형성자이고 日은 태양 상형자이다. 《說文解字》(설문해자)에 次는 정하지 않고 버금가는 순서로 풀이된다.",
+    "simplified": "次日"
    },
    {
-    "g": "日，"
+    "g": "夏侯惇",
+    "pos": "고유명사",
+    "lemma": "夏侯惇",
+    "pinyin": "Xiàhóu Dūn",
+    "kr_reading": "여름 하, 제후 후, 도타울 돈",
+    "syntax": "[S [SUBJ 夏侯惇]] 주어다.",
+    "meaning": "하후돈이",
+    "background": "조조의 장수다.",
+    "etymology": "조조의 장수다.",
+    "simplified": "夏侯惇"
    },
    {
-    "g": "夏"
+    "g": "引眾",
+    "pos": "동사",
+    "lemma": "引眾",
+    "pinyin": "yǐn zhòng",
+    "kr_reading": "이끌 인, 무리 중",
+    "syntax": "[VP [V 引眾]] 서술어다.",
+    "meaning": "무리를 이끌고",
+    "background": "인솔이다.",
+    "etymology": "引: 引은 弓과 丨의 회의자로 활시위를 당겨 엶에서 이끌다로 확장되었다. 眾: 眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다.",
+    "simplified": "引众"
    },
    {
-    "g": "侯"
+    "g": "入",
+    "pos": "동사",
+    "lemma": "入",
+    "pinyin": "rù",
+    "kr_reading": "들 입",
+    "syntax": "[VP [V 入]] 서술어다.",
+    "meaning": "들어와",
+    "background": "진입이다.",
+    "etymology": "들어가는 모양의 화살표 꼴 글자다.",
+    "simplified": "入"
    },
    {
-    "g": "惇"
+    "g": "稟曰：「",
+    "pos": "동사",
+    "lemma": "稟曰",
+    "pinyin": "bǐng yuē",
+    "kr_reading": "여쭐 품, 가로 왈",
+    "syntax": "[VP [V 稟曰]] 서술어다.",
+    "meaning": "아뢰어 말했다",
+    "background": "보고다.",
+    "etymology": "稟: 윗사람에게 아룀이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "禀曰"
    },
    {
-    "g": "引"
+    "g": "遼東",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[NP [MOD 遼東] ] 를 꾸미는 관형어다.",
+    "meaning": "\"요동",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "眾"
+    "g": "太守",
+    "pos": "명사",
+    "lemma": "太守",
+    "pinyin": "tài shǒu",
+    "kr_reading": "클 태, 지킬 수",
+    "syntax": "[NP [MOD 太守] ] 를 꾸미는 관형어다.",
+    "meaning": "태수",
+    "background": "군의 장관이다.",
+    "etymology": "太는 큼을, 守는 宀(집)과 寸(법도)의 회의자로 《說文解字》(설문해자)에 '관청을 지키다'로 풀이된다.",
+    "simplified": "太守"
    },
    {
-    "g": "入"
+    "g": "公孫康，",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[S [SUBJ 公孫康]] 주어다.",
+    "meaning": "공손강은",
+    "background": "요동의 지배자다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "稟"
+    "g": "久",
+    "pos": "부사",
+    "lemma": "久",
+    "pinyin": "jiǔ",
+    "kr_reading": "오랠 구",
+    "syntax": "[VP [ADV 久] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "오래도록",
+    "background": "긴 시간이다.",
+    "etymology": "사람이 뒤에서 지팡이나 물건에 기대어 오래 서 있는 모습을 그린 상형자로 추정되며, 여기서 '시간이 오래 지속되다'라는 뜻이 파생되었다.",
+    "simplified": "久"
    },
    {
-    "g": "曰：「"
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "않았습니다",
+    "background": "부정이다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
    },
    {
-    "g": "遼"
-   },
-   {
-    "g": "東"
-   },
-   {
-    "g": "太"
-   },
-   {
-    "g": "守"
-   },
-   {
-    "g": "公"
-   },
-   {
-    "g": "孫"
-   },
-   {
-    "g": "康，"
-   },
-   {
-    "g": "久"
-   },
-   {
-    "g": "不"
-   },
-   {
-    "g": "賓"
-   },
-   {
-    "g": "服。"
+    "g": "賓服。",
+    "pos": "동사",
+    "lemma": "賓服",
+    "pinyin": "bīn fú",
+    "kr_reading": "손 빈, 옷 복",
+    "syntax": "[VP [V 賓服]] 서술어다.",
+    "meaning": "복종하지",
+    "background": "귀순이다.",
+    "etymology": "賓: 貝를 뜻으로 해 예물을 가지고 온 손님이다. 服: 舟(盤)와 사람을 누르는 손의 결합으로 ‘복종하다’를 뜻한다.",
+    "simplified": "宾服"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.224",
   "trans": "이제 원희와 원상이 또 그에게 의탁하러 갔으니 반드시 뒷날의 근심이 될 것입니다.",
   "words": [
    {
-    "g": "今"
+    "g": "今",
+    "pos": "명사",
+    "lemma": "今",
+    "pinyin": "jīn",
+    "kr_reading": "이제 금",
+    "syntax": "[NP [ADV 今]] 때를 나타내는 말이다.",
+    "meaning": "지금",
+    "background": "현재다.",
+    "etymology": "今은 亼(모이다)과 𠃌의 결합으로 《說文解字》(설문해자)에 '지금(是時)'이라 풀이된다. Baxter-Sagart 상고음 *[k]r[ə]m으로 재구된다.",
+    "simplified": "今"
    },
    {
-    "g": "袁"
+    "g": "袁熙、",
+    "pos": "고유명사",
+    "lemma": "袁熙",
+    "pinyin": "Yuán Xī",
+    "kr_reading": "성 원, 빛날 희",
+    "syntax": "[S [SUBJ 袁熙]] 주어다.",
+    "meaning": "원희와",
+    "background": "둘째 아들이다.",
+    "etymology": "원소의 둘째 아들 성명이다.",
+    "simplified": "袁熙"
    },
    {
-    "g": "熙、"
+    "g": "袁尚",
+    "pos": "고유명사",
+    "lemma": "袁尚",
+    "pinyin": "Yuán Shàng",
+    "kr_reading": "성 원, 오히려 상",
+    "syntax": "[S [SUBJ 袁尚]] 주어다.",
+    "meaning": "원상이",
+    "background": "셋째 아들이다.",
+    "etymology": "원소의 막내아들 성명이다.",
+    "simplified": "袁尚"
    },
    {
-    "g": "袁"
+    "g": "又",
+    "pos": "부사",
+    "lemma": "又",
+    "pinyin": "yòu",
+    "kr_reading": "또 우",
+    "syntax": "[VP [ADV 又] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "또",
+    "background": "첨가다.",
+    "etymology": "오른손을 그린 상형자에서 비롯되었으며, 동작이 반복됨을 나타내는 '또, 다시'라는 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "又"
    },
    {
-    "g": "尚"
+    "g": "往",
+    "pos": "동사",
+    "lemma": "往",
+    "pinyin": "wǎng",
+    "kr_reading": "갈 왕",
+    "syntax": "[VP [V 往]] 서술어다.",
+    "meaning": "가서",
+    "background": "이동이다.",
+    "etymology": "彳을 뜻으로 해 어디로 감이다.",
+    "simplified": "往"
    },
    {
-    "g": "又"
+    "g": "投之，",
+    "pos": "동사",
+    "lemma": "投之",
+    "pinyin": "tóu zhī",
+    "kr_reading": "향할 투, 갈 지",
+    "syntax": "[VP [V 投之]] 서술어다.",
+    "meaning": "그에게 의탁하니",
+    "background": "귀의다.",
+    "etymology": "投: 投는 手와 殳의 형성자이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "投之"
    },
    {
-    "g": "往"
+    "g": "必",
+    "pos": "부사",
+    "lemma": "必",
+    "pinyin": "bì",
+    "kr_reading": "반드시 필",
+    "syntax": "[VP [ADV 必] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "반드시",
+    "background": "확실이다.",
+    "etymology": "본래 마음 심(心)과 관련된 갈라진 나무 모양이 합쳐진 글자로 보는 설이 있으며, 이후 '반드시, 틀림없이'라는 확신의 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "必"
    },
    {
-    "g": "投"
+    "g": "為",
+    "pos": "동사",
+    "lemma": "為",
+    "pinyin": "wèi",
+    "kr_reading": "할 위",
+    "syntax": "[VP [V 為]] 서술어다.",
+    "meaning": "될 것입니다",
+    "background": "판단이다.",
+    "etymology": "손으로 코끼리를 부리는 모양의 글자다. ‘~을 위하여’일 때는 거성 wèi로 읽는다.",
+    "simplified": "为"
    },
    {
-    "g": "之，"
-   },
-   {
-    "g": "必"
-   },
-   {
-    "g": "為"
-   },
-   {
-    "g": "後"
-   },
-   {
-    "g": "患。"
+    "g": "後患。",
+    "pos": "명사",
+    "lemma": "後患",
+    "pinyin": "hòu huàn",
+    "kr_reading": "뒤 후, 근심 환",
+    "syntax": "[VP  [OBJ 後患]] 의 목적어다.",
+    "meaning": "뒷날의 근심이",
+    "background": "화근이다.",
+    "etymology": "後: 길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다. 患: 心을 뜻으로, 串을 소리로 한 글자로 ‘근심함’을 뜻한다.",
+    "simplified": "后患"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.225",
   "trans": "그가 움직이기 전에 서둘러 가서 치면 요동을 얻을 수 있습니다.\"",
   "words": [
    {
-    "g": "不"
+    "g": "不如",
+    "pos": "동사",
+    "lemma": "不如",
+    "pinyin": "bù rú",
+    "kr_reading": "아니 불, 같을 여",
+    "syntax": "[VP [V 不如]] 서술어다.",
+    "meaning": "~만 못합니다",
+    "background": "비교다.",
+    "etymology": "不과 如의 비교 관용 구문이다.",
+    "simplified": "不如"
    },
    {
-    "g": "如"
+    "g": "乘",
+    "pos": "동사",
+    "lemma": "乘",
+    "pinyin": "chéng",
+    "kr_reading": "탈 승",
+    "syntax": "[VP [V 乘]] 서술어다.",
+    "meaning": "틈타",
+    "background": "기회 이용이다.",
+    "etymology": "乘은 나무에 오르는 회의자로 《說文解字》(설문해자)에 '덮어 타다(覆)'로 풀이된다.",
+    "simplified": "乘"
    },
    {
-    "g": "乘"
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[NP [MOD 其] ] 를 꾸미는 관형어다.",
+    "meaning": "그",
+    "background": "저들의다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
    },
    {
-    "g": "其"
+    "g": "未動，",
+    "pos": "동사",
+    "lemma": "未動",
+    "pinyin": "wèi dòng",
+    "kr_reading": "아닐 미, 움직일 동",
+    "syntax": "[VP  [OBJ 未動]] 의 목적어다.",
+    "meaning": "움직이기 전을",
+    "background": "정지 상태다.",
+    "etymology": "未: 未는 나무(木) 위에 가지와 잎이 무성한 모양의 상형자로, 음차를 통해 시간적 부정(\"아직 ~않다\")을 뜻하게 되었다. 動: 動은 力과 重(성부)의 형성자이다.",
+    "simplified": "未动"
    },
    {
-    "g": "未"
+    "g": "速",
+    "pos": "부사",
+    "lemma": "速",
+    "pinyin": "sù",
+    "kr_reading": "빠를 속",
+    "syntax": "[VP [ADV 速] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "빨리",
+    "background": "신속이다.",
+    "etymology": "速은 빠름을 뜻한다.",
+    "simplified": "速"
    },
    {
-    "g": "動，"
+    "g": "往",
+    "pos": "동사",
+    "lemma": "往",
+    "pinyin": "wǎng",
+    "kr_reading": "갈 왕",
+    "syntax": "[VP [V 往]] 서술어다.",
+    "meaning": "가서",
+    "background": "이동이다.",
+    "etymology": "彳을 뜻으로 해 어디로 감이다.",
+    "simplified": "往"
    },
    {
-    "g": "速"
+    "g": "征之，",
+    "pos": "동사",
+    "lemma": "征之",
+    "pinyin": "zhēng zhī",
+    "kr_reading": "칠 정, 갈 지",
+    "syntax": "[VP [V 征之]] 서술어다.",
+    "meaning": "그를 정벌하는 것",
+    "background": "정벌이다.",
+    "etymology": "征: 彳과 正의 결합으로, 正(성읍을 향해 발이 나아감)에 길의 뜻을 더한 글자다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "征之"
    },
    {
-    "g": "往"
+    "g": "遼東",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[VP  [OBJ 遼東]] 의 목적어다.",
+    "meaning": "요동을",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "征"
+    "g": "可",
+    "pos": "부사",
+    "lemma": "可",
+    "pinyin": "kě",
+    "kr_reading": "옳을 가",
+    "syntax": "[VP [ADV 可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "수 있습니다",
+    "background": "가능이다.",
+    "etymology": "可는 口와 丂의 형성자이다.",
+    "simplified": "可"
    },
    {
-    "g": "之，"
+    "g": "得",
+    "pos": "동사",
+    "lemma": "得",
+    "pinyin": "dé",
+    "kr_reading": "얻을 득",
+    "syntax": "[VP [V 得]] 서술어다.",
+    "meaning": "얻을",
+    "background": "획득이다.",
+    "etymology": "得은 彳(걷다)·貝(재물)·寸(손)의 회의자로 《說文解字》(설문해자)에 '길에서 줍다·얻다'로 풀이된다. Baxter-Sagart 상고음 *tˤək으로 재구된다.",
+    "simplified": "得"
    },
    {
-    "g": "遼"
-   },
-   {
-    "g": "東"
-   },
-   {
-    "g": "可"
-   },
-   {
-    "g": "得"
-   },
-   {
-    "g": "也。」"
+    "g": "也。」",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "~이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.226",
   "trans": "조조가 웃으며 말하였다. \"여러분의 범 같은 위엄을 번거롭게 할 것 없소. 며칠 뒤면 공손강이 스스로 두 원씨의 머리를 보내올 것이오.\"",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "笑"
+    "g": "笑曰：「",
+    "pos": "동사",
+    "lemma": "笑曰",
+    "pinyin": "xiào yuē",
+    "kr_reading": "웃음 소, 가로 왈",
+    "syntax": "[VP [V 笑曰]] 서술어다.",
+    "meaning": "웃으며 말했다",
+    "background": "웃음이다.",
+    "etymology": "笑: 웃는 모양을 뜻하는 글자다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "笑曰"
    },
    {
-    "g": "曰：「"
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "\"않아도",
+    "background": "부정이다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
    },
    {
-    "g": "不"
+    "g": "煩",
+    "pos": "동사",
+    "lemma": "煩",
+    "pinyin": "fán",
+    "kr_reading": "번거로울 번",
+    "syntax": "[VP [V 煩]] 서술어다.",
+    "meaning": "번거롭게 하지",
+    "background": "수고다.",
+    "etymology": "火와 頁의 결합으로 머리에 열이 남에서 ‘번거롭다’가 되었다.",
+    "simplified": "烦"
    },
    {
-    "g": "煩"
+    "g": "諸公",
+    "pos": "명사",
+    "lemma": "諸公",
+    "pinyin": "zhū gōng",
+    "kr_reading": "모두 제, 공 공",
+    "syntax": "[NP [MOD 諸公] ] 를 꾸미는 관형어다.",
+    "meaning": "여러분의",
+    "background": "장수들이다.",
+    "etymology": "諸: 言을 뜻으로, 者를 소리로 한 형성자다. 公: 公은 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공정함을 뜻한다.",
+    "simplified": "诸公"
    },
    {
-    "g": "諸"
+    "g": "虎威，",
+    "pos": "명사",
+    "lemma": "虎威",
+    "pinyin": "hǔwēi",
+    "kr_reading": "범 호, 위엄 위",
+    "syntax": "[VP  [OBJ 虎威]] 의 목적어다.",
+    "meaning": "범 같은 위엄을",
+    "background": "무용이다.",
+    "etymology": "범 같은 위엄으로 상대를 높이는 말이다.",
+    "simplified": "虎威"
    },
    {
-    "g": "公"
+    "g": "數日",
+    "pos": "수량사",
+    "lemma": "數日",
+    "pinyin": "shù rì",
+    "kr_reading": "셈 수, 날 일",
+    "syntax": "[NP [ADV 數日]] 때를 나타내는 말이다.",
+    "meaning": "며칠",
+    "background": "짧은 기간이다.",
+    "etymology": "數: 헤아림을 뜻하며 ‘몇’으로 쓴다. 日: 밝게 빛나는 태양의 둥근 모양을 그린 상형자로, 그 안의 점 또는 짧은 획은 태양 흑점이나 광채를 형상화한 것으로 해석된다.",
+    "simplified": "数日"
    },
    {
-    "g": "虎"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "威，"
+    "g": "後，",
+    "pos": "명사",
+    "lemma": "後",
+    "pinyin": "hòu",
+    "kr_reading": "뒤 후",
+    "syntax": "[NP [ADV 後]] 때를 나타내는 말이다.",
+    "meaning": "뒤에",
+    "background": "이후다.",
+    "etymology": "길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다.",
+    "simplified": "后"
    },
    {
-    "g": "數"
+    "g": "公孫康",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[S [SUBJ 公孫康]] 주어다.",
+    "meaning": "공손강이",
+    "background": "요동태수다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "日"
+    "g": "自",
+    "pos": "부사",
+    "lemma": "自",
+    "pinyin": "zì",
+    "kr_reading": "스스로 자",
+    "syntax": "[VP [ADV 自] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "스스로",
+    "background": "자발이다.",
+    "etymology": "사람의 코를 정면에서 그린 상형자이다. 옛사람들이 자기 자신을 가리킬 때 흔히 자기 코를 손으로 가리켰던 습관에서 '스스로, 자기'라는 뜻이 나왔다고 전해진다. 이후 그 지시 대상이 사물이나 사건의 출발점으로 확장되어 '~로부터'라는 개사로도 널리 쓰이게 되었다.",
+    "simplified": "自"
    },
    {
-    "g": "之"
+    "g": "送",
+    "pos": "동사",
+    "lemma": "送",
+    "pinyin": "sòng",
+    "kr_reading": "보낼 송",
+    "syntax": "[VP [V 送]] 서술어다.",
+    "meaning": "보내",
+    "background": "송부다.",
+    "etymology": "辵을 뜻으로 해 물건을 보냄이다.",
+    "simplified": "送"
    },
    {
-    "g": "後，"
+    "g": "二袁",
+    "pos": "고유명사",
+    "lemma": "二袁",
+    "pinyin": "èr Yuán",
+    "kr_reading": "두 이, 성 원",
+    "syntax": "[NP [MOD 二袁] ] 를 꾸미는 관형어다.",
+    "meaning": "두 원씨의",
+    "background": "희와 상이다.",
+    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 袁: 옷이 긴 모양이며 성씨로 쓴다.",
+    "simplified": "二袁"
    },
    {
-    "g": "公"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "孫"
+    "g": "首",
+    "pos": "명사",
+    "lemma": "首",
+    "pinyin": "shǒu",
+    "kr_reading": "머리 수",
+    "syntax": "[VP  [OBJ 首]] 의 목적어다.",
+    "meaning": "머리를",
+    "background": "수급이다.",
+    "etymology": "머리털 있는 머리를 그린 글자다.",
+    "simplified": "首"
    },
    {
-    "g": "康"
+    "g": "至",
+    "pos": "동사",
+    "lemma": "至",
+    "pinyin": "zhì",
+    "kr_reading": "이를 지",
+    "syntax": "[VP [V 至]] 서술어다.",
+    "meaning": "올",
+    "background": "도착이다.",
+    "etymology": "화살이 땅에 날아와 꽂힌 모습을 그린 상형자이다. 화살촉이 땅에 닿아 멈춘 순간을 형상화하여 '이르다, 도달하다'라는 뜻을 나타낸 것으로 해석된다. 이후 공간적 도달뿐 아니라 시간적·서열적 도달, 즉 '어떤 시점이나 순서에 이르다'라는 뜻으로도 폭넓게 확장되어 쓰인다.",
+    "simplified": "至"
    },
    {
-    "g": "自"
-   },
-   {
-    "g": "送"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "袁"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "首"
-   },
-   {
-    "g": "至"
-   },
-   {
-    "g": "矣。」"
+    "g": "矣。」",
+    "pos": "조사",
+    "lemma": "矣",
+    "pinyin": "yǐ",
+    "kr_reading": "어조사 의",
+    "syntax": "[S [PART 矣]] 변화·완료를 알리는 어기조사다.",
+    "meaning": "~게 되었다",
+    "background": "새 상황을 알린다.",
+    "etymology": "矣는 화살(矢)과 厶의 결합으로 《說文解字》(설문해자)에 '말을 마치는 어조사(語已詞)'로 풀이된다. Baxter-Sagart 상고음 *qəʔ로 재구된다.",
+    "simplified": "矣"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.227",
   "trans": "장수들은 모두 믿으려 하지 않았다.",
   "words": [
    {
-    "g": "諸"
+    "g": "諸將",
+    "pos": "명사",
+    "lemma": "諸將",
+    "pinyin": "zhū jiàng",
+    "kr_reading": "여러 제, 장수 장",
+    "syntax": "[S [SUBJ 諸將]] 주어다.",
+    "meaning": "여러 장수가",
+    "background": "장수들이다.",
+    "etymology": "諸는 言과 者(성부)의 형성자로 여러·모두를 뜻하고 將은 寸·肉·爿의 회의·형성자이다. 《說文解字》(설문해자)는 諸를 辯也로 풀이한다.",
+    "simplified": "诸将"
    },
    {
-    "g": "將"
+    "g": "皆",
+    "pos": "부사",
+    "lemma": "皆",
+    "pinyin": "jiē",
+    "kr_reading": "다 개",
+    "syntax": "[VP [ADV 皆] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "모두",
+    "background": "전부다.",
+    "etymology": "皆는 比와 白의 회의자로 《說文解字》(설문해자)에 '모두(俱詞)'로 풀이된다.",
+    "simplified": "皆"
    },
    {
-    "g": "皆"
+    "g": "不肯",
+    "pos": "부사",
+    "lemma": "不肯",
+    "pinyin": "bù kěn",
+    "kr_reading": "아니 불, 즐길 긍",
+    "syntax": "[VP [ADV 不肯] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "~하려 하지 않았다",
+    "background": "거절이다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 肯: 뼈에 붙은 살을 그린 글자로 ‘기꺼이’가 되었다.",
+    "simplified": "不肯"
    },
    {
-    "g": "不"
-   },
-   {
-    "g": "肯"
-   },
-   {
-    "g": "信。"
+    "g": "信。",
+    "pos": "동사",
+    "lemma": "信",
+    "pinyin": "xìn",
+    "kr_reading": "믿을 신",
+    "syntax": "[VP [V 信]] 서술어다.",
+    "meaning": "믿으려",
+    "background": "신뢰다.",
+    "etymology": "사람 인(亻)과 말씀 언(言)이 결합한 회의자이다. 사람이 하는 말에는 거짓이 없어야 한다는 도덕적 이상에서 '믿다, 신뢰하다'라는 뜻이 나왔으며, 이는 유가(儒家)에서 매우 중시하는 다섯 가지 덕목(仁義禮智信) 가운데 하나이기도 하다. 이 문장에서는 그 신뢰의 대상이 환관이라는 점에서, 본래 긍정적인 이 글자가 오히려 군주의 실정을 드러내는 데 쓰인 아이러니가 돋보인다.",
+    "simplified": "信"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.228",
   "trans": "한편 원희와 원상은 기병 수천을 이끌고 요동으로 달아났다.",
   "words": [
    {
-    "g": "卻"
+    "g": "卻說",
+    "pos": "접속사",
+    "lemma": "卻說",
+    "pinyin": "què shuō",
+    "kr_reading": "물리칠 각, 말씀 설",
+    "syntax": "[ConjP [C 卻說]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "각설하고",
+    "background": "화제를 여는 말이다.",
+    "etymology": "卻과 說의 결합이다.",
+    "simplified": "却说"
    },
    {
-    "g": "說"
+    "g": "袁熙、",
+    "pos": "고유명사",
+    "lemma": "袁熙",
+    "pinyin": "Yuán Xī",
+    "kr_reading": "성 원, 빛날 희",
+    "syntax": "[S [SUBJ 袁熙]] 주어다.",
+    "meaning": "원희와",
+    "background": "둘째 아들이다.",
+    "etymology": "원소의 둘째 아들 성명이다.",
+    "simplified": "袁熙"
    },
    {
-    "g": "袁"
+    "g": "袁尚",
+    "pos": "고유명사",
+    "lemma": "袁尚",
+    "pinyin": "Yuán Shàng",
+    "kr_reading": "성 원, 오히려 상",
+    "syntax": "[S [SUBJ 袁尚]] 주어다.",
+    "meaning": "원상이",
+    "background": "셋째 아들이다.",
+    "etymology": "원소의 막내아들 성명이다.",
+    "simplified": "袁尚"
    },
    {
-    "g": "熙、"
+    "g": "引",
+    "pos": "동사",
+    "lemma": "引",
+    "pinyin": "yǐn",
+    "kr_reading": "이끌 인",
+    "syntax": "[VP [V 引]] 서술어다.",
+    "meaning": "이끌고",
+    "background": "인솔이다.",
+    "etymology": "引은 弓과 丨의 회의자로 활시위를 당겨 엶에서 이끌다로 확장되었다. 《說文解字》(설문해자)에 활을 당겨 엶(開弓也)으로 풀이된다.",
+    "simplified": "引"
    },
    {
-    "g": "袁"
+    "g": "數千騎",
+    "pos": "수량사",
+    "lemma": "數千騎",
+    "pinyin": "shù qiān jì",
+    "kr_reading": "셈 수, 일천 천, 말탈 기",
+    "syntax": "[VP  [OBJ 數千騎]] 의 목적어다.",
+    "meaning": "수천 기병을",
+    "background": "기병이다.",
+    "etymology": "數: 헤아림을 뜻하며 ‘몇’으로 쓴다. 千: 人에 획을 더해 ‘천’을 나타냈다.",
+    "simplified": "数千骑"
    },
    {
-    "g": "尚"
+    "g": "奔",
+    "pos": "동사",
+    "lemma": "奔",
+    "pinyin": "bēn",
+    "kr_reading": "달릴 분",
+    "syntax": "[VP [V 奔]] 서술어다.",
+    "meaning": "달아났다",
+    "background": "도주다.",
+    "etymology": "달릴 대(大)와 여러 개의 발 모양이 결합한 회의자로, 사람이 두 팔을 앞뒤로 크게 휘저으며 전력으로 질주하는 모습을 형상화한 것으로 해석된다. 이로부터 '달리다, 급히 내닫다'라는 뜻이 나왔으며, 특히 위급한 상황에서 황급히 도망치는 동작을 나타내는 데 자주 쓰인다.",
+    "simplified": "奔"
    },
    {
-    "g": "引"
-   },
-   {
-    "g": "數"
-   },
-   {
-    "g": "千"
-   },
-   {
-    "g": "騎"
-   },
-   {
-    "g": "奔"
-   },
-   {
-    "g": "遼"
-   },
-   {
-    "g": "東。"
+    "g": "遼東。",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[VP  [OBJ 遼東]] 의 목적어다.",
+    "meaning": "요동으로",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.229",
   "trans": "요동태수 공손강은 본디 양평 사람으로 무위장군 공손도의 아들이었다.",
   "words": [
    {
-    "g": "遼"
+    "g": "遼東",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[NP [MOD 遼東] ] 를 꾸미는 관형어다.",
+    "meaning": "요동",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "東"
+    "g": "太守",
+    "pos": "명사",
+    "lemma": "太守",
+    "pinyin": "tài shǒu",
+    "kr_reading": "클 태, 지킬 수",
+    "syntax": "[NP [MOD 太守] ] 를 꾸미는 관형어다.",
+    "meaning": "태수",
+    "background": "군의 장관이다.",
+    "etymology": "太는 큼을, 守는 宀(집)과 寸(법도)의 회의자로 《說文解字》(설문해자)에 '관청을 지키다'로 풀이된다.",
+    "simplified": "太守"
    },
    {
-    "g": "太"
+    "g": "公孫康，",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[S [SUBJ 公孫康]] 주어다.",
+    "meaning": "공손강은",
+    "background": "요동의 지배자다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "守"
+    "g": "本",
+    "pos": "부사",
+    "lemma": "本",
+    "pinyin": "běn",
+    "kr_reading": "근본 본",
+    "syntax": "[VP [ADV 本] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "본래",
+    "background": "원래다.",
+    "etymology": "本은 木(나무) 아래 뿌리에 한 획을 그은 지사자로 《說文解字》(설문해자)에 '나무 뿌리'라 풀이된다. Baxter-Sagart 상고음 *C.pˤə[n]ʔ로 재구된다.",
+    "simplified": "本"
    },
    {
-    "g": "公"
+    "g": "襄平",
+    "pos": "고유명사",
+    "lemma": "襄平",
+    "pinyin": "Xiāngpíng",
+    "kr_reading": "도울 양, 평평할 평",
+    "syntax": "[NP [MOD 襄平] ] 를 꾸미는 관형어다.",
+    "meaning": "양평",
+    "background": "현 이름이다.",
+    "etymology": "요동군의 치소다.",
+    "simplified": "襄平"
    },
    {
-    "g": "孫"
+    "g": "人，",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[NP [HEAD 人]] 판단의 술어다.",
+    "meaning": "사람으로",
+    "background": "출신지다.",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    },
    {
-    "g": "康，"
+    "g": "武威將軍",
+    "pos": "명사",
+    "lemma": "武威將軍",
+    "pinyin": "wǔ wēi jiāng jūn",
+    "kr_reading": "호반 무, 위엄 위, 장수 장, 군사 군",
+    "syntax": "[NP [MOD 武威將軍] ] 를 꾸미는 관형어다.",
+    "meaning": "무위장군",
+    "background": "장군 칭호다.",
+    "etymology": "武: 그칠 止와 창 戈의 회의자이다. 威: 威는 戌(도끼)과 女의 회의자로 위엄과 경외를 뜻한다.",
+    "simplified": "武威将军"
    },
    {
-    "g": "本"
+    "g": "公孫度",
+    "pos": "고유명사",
+    "lemma": "公孫度",
+    "pinyin": "gōng Sūn dù",
+    "kr_reading": "공 공, 손자 손, 법도 도",
+    "syntax": "[NP [MOD 公孫度] ] 를 꾸미는 관형어다.",
+    "meaning": "공손도의",
+    "background": "요동을 세운 사람이다.",
+    "etymology": "公: 公은 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공정함을 뜻한다. 孫: 子와 系의 결합으로 대를 이은 자손이며 성씨로 쓴다.",
+    "simplified": "公孙度"
    },
    {
-    "g": "襄"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "平"
+    "g": "子",
+    "pos": "명사",
+    "lemma": "子",
+    "pinyin": "zǐ",
+    "kr_reading": "아들 자",
+    "syntax": "[VP  [OBJ 子]] 의 목적어다.",
+    "meaning": "아들",
+    "background": "자식이다.",
+    "etymology": "포대기에 싸인 아이를 본뜬 글자다.",
+    "simplified": "子"
    },
    {
-    "g": "人，"
-   },
-   {
-    "g": "武"
-   },
-   {
-    "g": "威"
-   },
-   {
-    "g": "將"
-   },
-   {
-    "g": "軍"
-   },
-   {
-    "g": "公"
-   },
-   {
-    "g": "孫"
-   },
-   {
-    "g": "度"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "子"
-   },
-   {
-    "g": "也。"
+    "g": "也。",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "~이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.230",
   "trans": "그날 원희와 원상이 의탁하러 온 것을 알고 자기 속관들을 모아 이 일을 의논하였다.",
   "words": [
    {
-    "g": "當"
+    "g": "當日",
+    "pos": "명사",
+    "lemma": "當日",
+    "pinyin": "dāng rì",
+    "kr_reading": "마땅할 당, 날 일",
+    "syntax": "[NP [ADV 當日]] 때를 나타내는 말이다.",
+    "meaning": "그날",
+    "background": "당일이다.",
+    "etymology": "當과 日의 결합 시간 명사이다.",
+    "simplified": "当日"
    },
    {
-    "g": "日"
+    "g": "知",
+    "pos": "동사",
+    "lemma": "知",
+    "pinyin": "zhī",
+    "kr_reading": "알 지",
+    "syntax": "[VP [V 知]] 서술어다.",
+    "meaning": "알고",
+    "background": "인지다.",
+    "etymology": "知는 矢(화살)와 口(입)의 회의자로 화살처럼 빠르고 정확히 말하고 앎을 뜻한다. 《說文解字》(설문해자)는 詞也로 풀이하며, Baxter-Sagart 상고음은 /*tre/이다.",
+    "simplified": "知"
    },
    {
-    "g": "知"
+    "g": "袁熙、",
+    "pos": "고유명사",
+    "lemma": "袁熙",
+    "pinyin": "Yuán Xī",
+    "kr_reading": "성 원, 빛날 희",
+    "syntax": "[S [SUBJ 袁熙]] 주어다.",
+    "meaning": "원희와",
+    "background": "둘째 아들이다.",
+    "etymology": "원소의 둘째 아들 성명이다.",
+    "simplified": "袁熙"
    },
    {
-    "g": "袁"
+    "g": "袁尚",
+    "pos": "고유명사",
+    "lemma": "袁尚",
+    "pinyin": "Yuán Shàng",
+    "kr_reading": "성 원, 오히려 상",
+    "syntax": "[S [SUBJ 袁尚]] 주어다.",
+    "meaning": "원상이",
+    "background": "셋째 아들이다.",
+    "etymology": "원소의 막내아들 성명이다.",
+    "simplified": "袁尚"
    },
    {
-    "g": "熙、"
+    "g": "來投，",
+    "pos": "동사",
+    "lemma": "來投",
+    "pinyin": "lái tóu",
+    "kr_reading": "올 래, 향할 투",
+    "syntax": "[VP [V 來投]] 서술어다.",
+    "meaning": "와서 의탁한 것을",
+    "background": "귀의다.",
+    "etymology": "來: 來는 보리 이삭의 상형자에서 '오다'로 가차되었으며 Baxter-Sagart 상고음 *mə.rˤək으로 재구된다. 投: 投는 手와 殳의 형성자이다.",
+    "simplified": "来投"
    },
    {
-    "g": "袁"
+    "g": "遂",
+    "pos": "부사",
+    "lemma": "遂",
+    "pinyin": "suì",
+    "kr_reading": "드디어 수",
+    "syntax": "[VP [ADV 遂] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "마침내",
+    "background": "이에다.",
+    "etymology": "辵을 뜻으로 해 앞으로 나아감에서 ‘마침내’가 되었다.",
+    "simplified": "遂"
    },
    {
-    "g": "尚"
+    "g": "聚",
+    "pos": "동사",
+    "lemma": "聚",
+    "pinyin": "jù",
+    "kr_reading": "모을 취",
+    "syntax": "[VP [V 聚]] 서술어다.",
+    "meaning": "모아",
+    "background": "소집이다.",
+    "etymology": "聚는 乑(여러 사람)과 取의 형성·회의자이다. 《說文解字》(설문해자)에 '모여 읍락을 이룸(會也)'으로 풀이된다.",
+    "simplified": "聚"
    },
    {
-    "g": "來"
+    "g": "本部",
+    "pos": "명사",
+    "lemma": "本部",
+    "pinyin": "běn bù",
+    "kr_reading": "근본 본, 떼 부",
+    "syntax": "[NP [MOD 本部] ] 를 꾸미는 관형어다.",
+    "meaning": "자기 관할의",
+    "background": "요동의다.",
+    "etymology": "本은 뿌리·원래, 部는 咅과 邑(阝)의 형성자이다. 《廣韻》(광운)에서 部는 통솔 단위·부대로 풀이된다.",
+    "simplified": "本部"
    },
    {
-    "g": "投，"
+    "g": "屬官",
+    "pos": "명사",
+    "lemma": "屬官",
+    "pinyin": "zhǔ guān",
+    "kr_reading": "부탁할 촉, 벼슬 관",
+    "syntax": "[VP  [OBJ 屬官]] 의 목적어다.",
+    "meaning": "속관을",
+    "background": "부하 관리다.",
+    "etymology": "屬: 屬은 尾와 蜀의 형성자이다. 官: 집(宀) 아래 군대의 주둔지를 뜻하는 글자가 있는 모양으로 관청을 뜻한다.",
+    "simplified": "属官"
    },
    {
-    "g": "遂"
+    "g": "商議",
+    "pos": "동사",
+    "lemma": "商議",
+    "pinyin": "shāng yì",
+    "kr_reading": "헤아릴 상, 의논할 의",
+    "syntax": "[VP [V 商議]] 서술어다.",
+    "meaning": "의논했다",
+    "background": "논의다.",
+    "etymology": "商은 원래 헤아리다·상량하다로 쓰이며 《說文解字》(설문해자)에 '밖에서 안을 알다'로 풀이되고, 議는 言과 義의 형성자이다.",
+    "simplified": "商议"
    },
    {
-    "g": "聚"
-   },
-   {
-    "g": "本"
-   },
-   {
-    "g": "部"
-   },
-   {
-    "g": "屬"
-   },
-   {
-    "g": "官"
-   },
-   {
-    "g": "商"
-   },
-   {
-    "g": "議"
-   },
-   {
-    "g": "此"
-   },
-   {
-    "g": "事。"
+    "g": "此事。",
+    "pos": "명사",
+    "lemma": "此事",
+    "pinyin": "cǐ shì",
+    "kr_reading": "이 차, 일 사",
+    "syntax": "[VP  [OBJ 此事]] 의 목적어다.",
+    "meaning": "이 일을",
+    "background": "안건이다.",
+    "etymology": "此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 事: 손에 깃발이나 문서를 든 모습을 그린 회의자로, 본래 관직에 있는 사람이 맡아 처리하는 직무를 뜻하는 글자였다.",
+    "simplified": "此事"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.231",
   "trans": "공손공이 말하였다. \"원소가 살아 있을 때 늘 요동을 삼킬 마음이 있었습니다. 이제 원희와 원상이 군사가 패하고 장수가 죽어 의지할 곳이 없어 여기 와서 의탁하니, 이는 비둘기가 까치 둥지를 빼앗으려는 뜻입니다.",
   "words": [
    {
-    "g": "公"
+    "g": "公孫恭",
+    "pos": "고유명사",
+    "lemma": "公孫恭",
+    "pinyin": "Gōngsūn Gōng",
+    "kr_reading": "공평할 공, 손자 손, 공손할 공",
+    "syntax": "[S [SUBJ 公孫恭]] 주어다.",
+    "meaning": "공손공이",
+    "background": "공손강의 아우다.",
+    "etymology": "요동태수의 성명이다.",
+    "simplified": "公孙恭"
    },
    {
-    "g": "孫"
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
-    "g": "恭"
+    "g": "袁紹",
+    "pos": "고유명사",
+    "lemma": "袁紹",
+    "pinyin": "Yuán Shào",
+    "kr_reading": "성 원, 이을 소",
+    "syntax": "[S [SUBJ 袁紹]] 주어다.",
+    "meaning": "\"원소가",
+    "background": "옛 기주의 주인이다.",
+    "etymology": "제후의 맹주다.",
+    "simplified": "袁绍"
    },
    {
-    "g": "曰：「"
+    "g": "存日，",
+    "pos": "명사",
+    "lemma": "存日",
+    "pinyin": "cún rì",
+    "kr_reading": "있을 존, 날 일",
+    "syntax": "[NP [ADV 存日]] 때를 나타내는 말이다.",
+    "meaning": "살아 있을 때",
+    "background": "생전이다.",
+    "etymology": "存: 새싹과 子를 합해 살아 있음을 뜻한다. 日: 밝게 빛나는 태양의 둥근 모양을 그린 상형자로, 그 안의 점 또는 짧은 획은 태양 흑점이나 광채를 형상화한 것으로 해석된다.",
+    "simplified": "存日"
    },
    {
-    "g": "袁"
+    "g": "常",
+    "pos": "부사",
+    "lemma": "常",
+    "pinyin": "cháng",
+    "kr_reading": "항상 상",
+    "syntax": "[VP [ADV 常] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "늘",
+    "background": "항상이다.",
+    "etymology": "常은 巾과 尚의 형성자로 '항상' 빈도 부사로 쓰인다.",
+    "simplified": "常"
    },
    {
-    "g": "紹"
+    "g": "有",
+    "pos": "동사",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有]] 서술어다.",
+    "meaning": "있었습니다",
+    "background": "존재다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
    },
    {
-    "g": "存"
+    "g": "吞",
+    "pos": "동사",
+    "lemma": "吞",
+    "pinyin": "tūn",
+    "kr_reading": "삼킬 탄",
+    "syntax": "[VP [V 吞]] 서술어다.",
+    "meaning": "삼키려는",
+    "background": "병탄이다.",
+    "etymology": "口를 뜻으로, 天을 소리로 해 통째로 삼킴이다.",
+    "simplified": "吞"
    },
    {
-    "g": "日，"
+    "g": "遼東",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[VP  [OBJ 遼東]] 의 목적어다.",
+    "meaning": "요동을",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "常"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "有"
+    "g": "心；",
+    "pos": "명사",
+    "lemma": "心",
+    "pinyin": "xīn",
+    "kr_reading": "마음 심",
+    "syntax": "[VP  [OBJ 心]] 의 목적어다.",
+    "meaning": "마음이",
+    "background": "야심이다.",
+    "etymology": "心은 심장의 상형자이다. 《說文解字》(설문해자)는 人心土藏在身之中로 풀이한다.",
+    "simplified": "心"
    },
    {
-    "g": "吞"
+    "g": "今",
+    "pos": "명사",
+    "lemma": "今",
+    "pinyin": "jīn",
+    "kr_reading": "이제 금",
+    "syntax": "[NP [ADV 今]] 때를 나타내는 말이다.",
+    "meaning": "지금",
+    "background": "현재다.",
+    "etymology": "今은 亼(모이다)과 𠃌의 결합으로 《說文解字》(설문해자)에 '지금(是時)'이라 풀이된다. Baxter-Sagart 상고음 *[k]r[ə]m으로 재구된다.",
+    "simplified": "今"
    },
    {
-    "g": "遼"
+    "g": "袁熙、",
+    "pos": "고유명사",
+    "lemma": "袁熙",
+    "pinyin": "Yuán Xī",
+    "kr_reading": "성 원, 빛날 희",
+    "syntax": "[S [SUBJ 袁熙]] 주어다.",
+    "meaning": "원희와",
+    "background": "둘째 아들이다.",
+    "etymology": "원소의 둘째 아들 성명이다.",
+    "simplified": "袁熙"
    },
    {
-    "g": "東"
+    "g": "袁尚",
+    "pos": "고유명사",
+    "lemma": "袁尚",
+    "pinyin": "Yuán Shàng",
+    "kr_reading": "성 원, 오히려 상",
+    "syntax": "[S [SUBJ 袁尚]] 주어다.",
+    "meaning": "원상이",
+    "background": "셋째 아들이다.",
+    "etymology": "원소의 막내아들 성명이다.",
+    "simplified": "袁尚"
    },
    {
-    "g": "之"
+    "g": "兵敗",
+    "pos": "동사",
+    "lemma": "兵敗",
+    "pinyin": "bīng bài",
+    "kr_reading": "병사 병, 패할 패",
+    "syntax": "[VP [V 兵敗]] 서술어다.",
+    "meaning": "군사가 패하고",
+    "background": "패전이다.",
+    "etymology": "兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다. 敗: 조개나 솥을 쳐서 깨는 모양에서 ‘지다’가 되었다.",
+    "simplified": "兵败"
    },
    {
-    "g": "心；"
+    "g": "將亡，",
+    "pos": "동사",
+    "lemma": "將亡",
+    "pinyin": "jiāng wáng",
+    "kr_reading": "장차 장, 망할 망",
+    "syntax": "[VP [V 將亡]] 서술어다.",
+    "meaning": "장수가 죽어",
+    "background": "손실이다.",
+    "etymology": "亡은 숨거나 사라짐을 뜻하며 《說文解字》(설문해자)에 '도망하다·없어지다(逃)'로 풀이된다.",
+    "simplified": "将亡"
    },
    {
-    "g": "今"
+    "g": "無處",
+    "pos": "동사",
+    "lemma": "無處",
+    "pinyin": "wú chù",
+    "kr_reading": "없을 무, 곳 처",
+    "syntax": "[VP [V 無處]] 서술어다.",
+    "meaning": "곳이 없어",
+    "background": "부재다.",
+    "etymology": "無: 無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 處: 걸터앉아 머무는 모양에서 ‘곳’이 되었다.",
+    "simplified": "无处"
    },
    {
-    "g": "袁"
+    "g": "依棲，",
+    "pos": "동사",
+    "lemma": "依棲",
+    "pinyin": "yī qī",
+    "kr_reading": "의지할 의, 깃들일 서",
+    "syntax": "[VP [V 依棲]] 서술어다.",
+    "meaning": "의지해 살",
+    "background": "거처다.",
+    "etymology": "依: 依는 亻과 衣의 형성자이다. 棲: 木과 妻의 결합으로 새가 나무에 깃듦이다.",
+    "simplified": "依栖"
    },
    {
-    "g": "熙、"
+    "g": "來",
+    "pos": "동사",
+    "lemma": "來",
+    "pinyin": "lái",
+    "kr_reading": "올 래",
+    "syntax": "[VP [V 來]] 서술어다.",
+    "meaning": "와서",
+    "background": "접근이다.",
+    "etymology": "來는 보리 이삭의 상형자에서 '오다'로 가차되었으며 Baxter-Sagart 상고음 *mə.rˤək으로 재구된다.",
+    "simplified": "来"
    },
    {
-    "g": "袁"
+    "g": "此相投，",
+    "pos": "동사",
+    "lemma": "此相投",
+    "pinyin": "cǐ Xiàng tóu",
+    "kr_reading": "이 차, 서로 상, 향할 투",
+    "syntax": "[VP [V 此相投]] 서술어다.",
+    "meaning": "여기에 의탁하니",
+    "background": "귀의다.",
+    "etymology": "此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 相: 패국의 현 이름이다.",
+    "simplified": "此相投"
    },
    {
-    "g": "尚"
+    "g": "是",
+    "pos": "동사",
+    "lemma": "是",
+    "pinyin": "shì",
+    "kr_reading": "이 시",
+    "syntax": "[VP [V 是]] 서술어다.",
+    "meaning": "이는",
+    "background": "판단이다.",
+    "etymology": "是는 日(해)과 正(바르다)의 회의자로 《說文解字》(설문해자)에 '곧고 바름(直)'으로 풀이된다. Schuessler는 지시사에서 계사로의 문법화를 상세히 논했다.",
+    "simplified": "是"
    },
    {
-    "g": "兵"
+    "g": "鳩奪鵲巢",
+    "pos": "명사",
+    "lemma": "鳩奪鵲巢",
+    "pinyin": "jiū duó què cháo",
+    "kr_reading": "모을 구, 빼앗을 탈, 까치 작, 새집 소",
+    "syntax": "[NP [MOD 鳩奪鵲巢] ] 를 꾸미는 관형어다.",
+    "meaning": "비둘기가 까치 둥지를 빼앗는",
+    "background": "남의 자리를 차지하는 비유다.",
+    "etymology": "鳩: 鳥를 뜻으로, 九를 소리로 한 비둘기이며 모으다로 빌려 쓴다. 奪: 손에서 새가 빠져나가는 모양에서 ‘빼앗다’가 되었다.",
+    "simplified": "鸠夺鹊巢"
    },
    {
-    "g": "敗"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "將"
+    "g": "意",
+    "pos": "명사",
+    "lemma": "意",
+    "pinyin": "yì",
+    "kr_reading": "뜻 의",
+    "syntax": "[VP  [OBJ 意]] 의 목적어다.",
+    "meaning": "뜻",
+    "background": "의도다.",
+    "etymology": "意는 音과 心의 회의자이다.",
+    "simplified": "意"
    },
    {
-    "g": "亡，"
-   },
-   {
-    "g": "無"
-   },
-   {
-    "g": "處"
-   },
-   {
-    "g": "依"
-   },
-   {
-    "g": "棲，"
-   },
-   {
-    "g": "來"
-   },
-   {
-    "g": "此"
-   },
-   {
-    "g": "相"
-   },
-   {
-    "g": "投，"
-   },
-   {
-    "g": "是"
-   },
-   {
-    "g": "鳩"
-   },
-   {
-    "g": "奪"
-   },
-   {
-    "g": "鵲"
-   },
-   {
-    "g": "巢"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "意"
-   },
-   {
-    "g": "也。"
+    "g": "也。",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "~이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.232",
   "trans": "만약 받아들이면 뒷날 반드시 우리를 도모할 것입니다.",
   "words": [
    {
-    "g": "若"
+    "g": "若",
+    "pos": "접속사",
+    "lemma": "若",
+    "pinyin": "ruò",
+    "kr_reading": "같을 약",
+    "syntax": "[ConjP [C 若]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "만약",
+    "background": "가정이다.",
+    "etymology": "머리를 빗는 사람 모양이라는 글자로 ‘같다, 만약’의 뜻으로 쓴다.",
+    "simplified": "若"
    },
    {
-    "g": "容"
+    "g": "容納之，",
+    "pos": "동사",
+    "lemma": "容納之",
+    "pinyin": "róng nà zhī",
+    "kr_reading": "얼굴 용, 들일 납, 갈 지",
+    "syntax": "[VP [V 容納之]] 서술어다.",
+    "meaning": "그들을 받아들이면",
+    "background": "수용이다.",
+    "etymology": "容: 집(宀) 안에 물건을 담는 모양으로 ‘담다, 받아들이다’를 뜻한다. 納: 糸와 內의 결합으로 받아들임을 뜻한다.",
+    "simplified": "容纳之"
    },
    {
-    "g": "納"
+    "g": "後",
+    "pos": "명사",
+    "lemma": "後",
+    "pinyin": "hòu",
+    "kr_reading": "뒤 후",
+    "syntax": "[NP [ADV 後]] 때를 나타내는 말이다.",
+    "meaning": "뒤에",
+    "background": "그 후다.",
+    "etymology": "길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다.",
+    "simplified": "后"
    },
    {
-    "g": "之，"
+    "g": "必",
+    "pos": "부사",
+    "lemma": "必",
+    "pinyin": "bì",
+    "kr_reading": "반드시 필",
+    "syntax": "[VP [ADV 必] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "반드시",
+    "background": "확실이다.",
+    "etymology": "본래 마음 심(心)과 관련된 갈라진 나무 모양이 합쳐진 글자로 보는 설이 있으며, 이후 '반드시, 틀림없이'라는 확신의 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "必"
    },
    {
-    "g": "後"
+    "g": "相",
+    "pos": "부사",
+    "lemma": "相",
+    "pinyin": "Xiàng",
+    "kr_reading": "서로 상",
+    "syntax": "[VP [ADV 相] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "서로",
+    "background": "상호다.",
+    "etymology": "패국의 현 이름이다.",
+    "simplified": "相"
    },
    {
-    "g": "必"
-   },
-   {
-    "g": "相"
-   },
-   {
-    "g": "圖。"
+    "g": "圖。",
+    "pos": "동사",
+    "lemma": "圖",
+    "pinyin": "tú",
+    "kr_reading": "그림 도",
+    "syntax": "[VP [V 圖]] 서술어다.",
+    "meaning": "도모할 것입니다",
+    "background": "모해다.",
+    "etymology": "《說文解字》(설문해자)는 囗(둘레)와 啚의 회의자로 지도를 그리며 계획함에서 '도모하다'로 확장되었다. Baxter-Sagart는 상고음 *[d]ˤa를 재구한다.",
+    "simplified": "图"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.233",
   "trans": "차라리 성안으로 속여 들여 죽이고 그 머리를 조공에게 바치는 것만 못하니, 그러면 조공이 반드시 우리를 중히 대접할 것입니다.\"",
   "words": [
    {
-    "g": "不"
+    "g": "不如",
+    "pos": "동사",
+    "lemma": "不如",
+    "pinyin": "bù rú",
+    "kr_reading": "아니 불, 같을 여",
+    "syntax": "[VP [V 不如]] 서술어다.",
+    "meaning": "~만 못합니다",
+    "background": "비교다.",
+    "etymology": "不과 如의 비교 관용 구문이다.",
+    "simplified": "不如"
    },
    {
-    "g": "如"
+    "g": "賺",
+    "pos": "동사",
+    "lemma": "賺",
+    "pinyin": "zhuàn",
+    "kr_reading": "속일 잠",
+    "syntax": "[VP [V 賺]] 서술어다.",
+    "meaning": "속여",
+    "background": "속임이다.",
+    "etymology": "貝를 뜻으로, 兼을 소리로 해 이익을 남김에서 속여 끌어들임이 되었다.",
+    "simplified": "赚"
    },
    {
-    "g": "賺"
+    "g": "入",
+    "pos": "동사",
+    "lemma": "入",
+    "pinyin": "rù",
+    "kr_reading": "들 입",
+    "syntax": "[VP [V 入]] 서술어다.",
+    "meaning": "들여",
+    "background": "진입이다.",
+    "etymology": "들어가는 모양의 화살표 꼴 글자다.",
+    "simplified": "入"
    },
    {
-    "g": "入"
+    "g": "城中",
+    "pos": "명사",
+    "lemma": "城中",
+    "pinyin": "chéng zhōng",
+    "kr_reading": "성 성, 가운데 중",
+    "syntax": "[VP  [OBJ 城中]] 의 목적어다.",
+    "meaning": "성안에",
+    "background": "성 내부다.",
+    "etymology": "城은 성곽이고 中은 안쪽이다. 《說文解字》(설문해자)는 城을 以盛民也로 풀이한다.",
+    "simplified": "城中"
    },
    {
-    "g": "城"
+    "g": "殺之，",
+    "pos": "동사",
+    "lemma": "殺之",
+    "pinyin": "shā zhī",
+    "kr_reading": "죽일 살, 갈 지",
+    "syntax": "[VP [V 殺之]] 서술어다.",
+    "meaning": "그들을 죽이고",
+    "background": "살해다.",
+    "etymology": "殺: 殺은 죽음을 뜻하는 형성자이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "杀之"
    },
    {
-    "g": "中"
+    "g": "獻頭",
+    "pos": "동사",
+    "lemma": "獻頭",
+    "pinyin": "xiàn tóu",
+    "kr_reading": "드릴 헌, 머리 두",
+    "syntax": "[VP [V 獻頭]] 서술어다.",
+    "meaning": "머리를 바쳐",
+    "background": "헌상이다.",
+    "etymology": "獻: 개(犬)를 솥에 담아 바치는 모양이다. 頭: 頁을 뜻으로, 豆를 소리로 한 글자다.",
+    "simplified": "献头"
    },
    {
-    "g": "殺"
+    "g": "與",
+    "pos": "전치사",
+    "lemma": "與",
+    "pinyin": "yǔ",
+    "kr_reading": "더불 여",
+    "syntax": "[PP [P 與] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에게",
+    "background": "대상의 전치사다.",
+    "etymology": "與는 양손으로 함께 들어 올리는 회의자로 《說文解字》(설문해자)에 '함께 주다·더불다'로 풀이된다. Baxter-Sagart 상고음 *m-q(r)aʔ로 재구된다.",
+    "simplified": "与"
    },
    {
-    "g": "之，"
+    "g": "曹公，",
+    "pos": "고유명사",
+    "lemma": "曹公",
+    "pinyin": "Cáo Gōng",
+    "kr_reading": "무리 조, 공변될 공",
+    "syntax": "[PP  [NP 曹公]] 전치사 의 목적어다.",
+    "meaning": "조공",
+    "background": "조조다.",
+    "etymology": "公은 《說文解字》(설문해자)에서 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공평함에서 최고 작위·존칭이 되었다. Baxter-Sagart는 公을 *C.qˤoŋ으로 재구한다.",
+    "simplified": "曹公"
    },
    {
-    "g": "獻"
+    "g": "曹公",
+    "pos": "고유명사",
+    "lemma": "曹公",
+    "pinyin": "Cáo Gōng",
+    "kr_reading": "무리 조, 공변될 공",
+    "syntax": "[S [SUBJ 曹公]] 주어다.",
+    "meaning": "조공은",
+    "background": "조조다.",
+    "etymology": "公은 《說文解字》(설문해자)에서 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공평함에서 최고 작위·존칭이 되었다. Baxter-Sagart는 公을 *C.qˤoŋ으로 재구한다.",
+    "simplified": "曹公"
    },
    {
-    "g": "頭"
+    "g": "必",
+    "pos": "부사",
+    "lemma": "必",
+    "pinyin": "bì",
+    "kr_reading": "반드시 필",
+    "syntax": "[VP [ADV 必] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "반드시",
+    "background": "확실이다.",
+    "etymology": "본래 마음 심(心)과 관련된 갈라진 나무 모양이 합쳐진 글자로 보는 설이 있으며, 이후 '반드시, 틀림없이'라는 확신의 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "必"
    },
    {
-    "g": "與"
+    "g": "重待",
+    "pos": "동사",
+    "lemma": "重待",
+    "pinyin": "zhòng dài",
+    "kr_reading": "무거울 중, 기다릴 대",
+    "syntax": "[VP [V 重待]] 서술어다.",
+    "meaning": "중히 대접할 것입니다",
+    "background": "우대다.",
+    "etymology": "重: 사람이 무거운 자루를 진 모양의 글자로 ‘무겁다, 중대하다’를 뜻한다. 待: 待는 彳과 寺의 형성자이다.",
+    "simplified": "重待"
    },
    {
-    "g": "曹"
-   },
-   {
-    "g": "公，"
-   },
-   {
-    "g": "曹"
-   },
-   {
-    "g": "公"
-   },
-   {
-    "g": "必"
-   },
-   {
-    "g": "重"
-   },
-   {
-    "g": "待"
-   },
-   {
-    "g": "我。」"
+    "g": "我。」",
+    "pos": "대명사",
+    "lemma": "我",
+    "pinyin": "wǒ",
+    "kr_reading": "나 아",
+    "syntax": "[VP  [OBJ 我]] 의 목적어다.",
+    "meaning": "우리를",
+    "background": "공손씨다.",
+    "etymology": "我는 1인칭 대명사이다.",
+    "simplified": "我"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.234",
   "trans": "공손강이 말하였다. \"다만 조조가 군사를 이끌고 요동으로 내려올까 두려우니, 그렇다면 두 원씨를 받아들여 우리를 돕게 하는 편이 나을 것이오.\"",
   "words": [
    {
-    "g": "康"
+    "g": "康",
+    "pos": "고유명사",
+    "lemma": "康",
+    "pinyin": "kāng",
+    "kr_reading": "편안할 강",
+    "syntax": "[S [SUBJ 康]] 주어다.",
+    "meaning": "강이",
+    "background": "공손강이다.",
+    "etymology": "康은 庚과 米의 형성·회의자이다. 《說文解字》(설문해자)는 穀皮也로 풀이한다.",
+    "simplified": "康"
    },
    {
-    "g": "曰：「"
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
-    "g": "只"
+    "g": "只",
+    "pos": "부사",
+    "lemma": "只",
+    "pinyin": "zhǐ",
+    "kr_reading": "다만 지",
+    "syntax": "[VP [ADV 只] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "\"다만",
+    "background": "한정이다.",
+    "etymology": "입 구(口)와 새 추(隹)가 결합한 형성자로 본다. 본래의 구체적 자원에 대해서는 이견이 있으나, 이후 그 형태와 무관하게 '다만, 오직'이라는 한정의 뜻을 나타내는 부사로 가차되어 널리 쓰이게 되었다.",
+    "simplified": "只"
    },
    {
-    "g": "怕"
+    "g": "怕",
+    "pos": "동사",
+    "lemma": "怕",
+    "pinyin": "pà",
+    "kr_reading": "두려워할 파",
+    "syntax": "[VP [V 怕]] 서술어다.",
+    "meaning": "두려운 것은",
+    "background": "염려다.",
+    "etymology": "心을 뜻으로, 白을 소리로 해 겁냄이다.",
+    "simplified": "怕"
    },
    {
-    "g": "曹"
+    "g": "曹操",
+    "pos": "고유명사",
+    "lemma": "曹操",
+    "pinyin": "Cáo Cāo",
+    "kr_reading": "성 조, 잡을 조",
+    "syntax": "[S [SUBJ 曹操]] 주어다.",
+    "meaning": "조조가",
+    "background": "위의 창업자다.",
+    "etymology": "위의 기틀을 세운 인물이다.",
+    "simplified": "曹操"
    },
    {
-    "g": "操"
+    "g": "引兵",
+    "pos": "동사",
+    "lemma": "引兵",
+    "pinyin": "yǐn bīng",
+    "kr_reading": "이끌 인, 군사 병",
+    "syntax": "[VP [V 引兵]] 서술어다.",
+    "meaning": "군사를 이끌고",
+    "background": "인솔이다.",
+    "etymology": "引과 兵의 결합이다.",
+    "simplified": "引兵"
    },
    {
-    "g": "引"
+    "g": "下",
+    "pos": "동사",
+    "lemma": "下",
+    "pinyin": "xià",
+    "kr_reading": "아래 하",
+    "syntax": "[VP [V 下]] 서술어다.",
+    "meaning": "내려오면",
+    "background": "진격이다.",
+    "etymology": "기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 하편을 가리키기도 한다.",
+    "simplified": "下"
    },
    {
-    "g": "兵"
+    "g": "遼東，",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[VP  [OBJ 遼東]] 의 목적어다.",
+    "meaning": "요동으로",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "下"
+    "g": "又",
+    "pos": "부사",
+    "lemma": "又",
+    "pinyin": "yòu",
+    "kr_reading": "또 우",
+    "syntax": "[VP [ADV 又] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "또",
+    "background": "첨가다.",
+    "etymology": "오른손을 그린 상형자에서 비롯되었으며, 동작이 반복됨을 나타내는 '또, 다시'라는 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "又"
    },
    {
-    "g": "遼"
+    "g": "不如",
+    "pos": "동사",
+    "lemma": "不如",
+    "pinyin": "bù rú",
+    "kr_reading": "아니 불, 같을 여",
+    "syntax": "[VP [V 不如]] 서술어다.",
+    "meaning": "~만 못하다",
+    "background": "비교다.",
+    "etymology": "不과 如의 비교 관용 구문이다.",
+    "simplified": "不如"
    },
    {
-    "g": "東，"
+    "g": "納",
+    "pos": "동사",
+    "lemma": "納",
+    "pinyin": "nà",
+    "kr_reading": "들일 납",
+    "syntax": "[VP [V 納]] 서술어다.",
+    "meaning": "받아들여",
+    "background": "수용이다.",
+    "etymology": "糸와 內의 결합으로 받아들임을 뜻한다.",
+    "simplified": "纳"
    },
    {
-    "g": "又"
+    "g": "二袁",
+    "pos": "고유명사",
+    "lemma": "二袁",
+    "pinyin": "èr Yuán",
+    "kr_reading": "두 이, 성 원",
+    "syntax": "[VP  [OBJ 二袁]] 의 목적어다.",
+    "meaning": "두 원씨를",
+    "background": "희와 상이다.",
+    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 袁: 옷이 긴 모양이며 성씨로 쓴다.",
+    "simplified": "二袁"
    },
    {
-    "g": "不"
+    "g": "使",
+    "pos": "동사",
+    "lemma": "使",
+    "pinyin": "shǐ",
+    "kr_reading": "부릴 사",
+    "syntax": "[VP [V 使]] 서술어다.",
+    "meaning": "하게 하는 것",
+    "background": "사역이다.",
+    "etymology": "使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다.",
+    "simplified": "使"
    },
    {
-    "g": "如"
+    "g": "為",
+    "pos": "동사",
+    "lemma": "為",
+    "pinyin": "wèi",
+    "kr_reading": "할 위",
+    "syntax": "[VP [V 為]] 서술어다.",
+    "meaning": "~이 되게",
+    "background": "신분이다.",
+    "etymology": "손으로 코끼리를 부리는 모양의 글자다. ‘~을 위하여’일 때는 거성 wèi로 읽는다.",
+    "simplified": "为"
    },
    {
-    "g": "納"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "袁"
-   },
-   {
-    "g": "使"
-   },
-   {
-    "g": "為"
-   },
-   {
-    "g": "我"
-   },
-   {
-    "g": "助。」"
+    "g": "我助。」",
+    "pos": "명사",
+    "lemma": "我助",
+    "pinyin": "wǒ zhù",
+    "kr_reading": "나 아, 도울 조",
+    "syntax": "[VP  [OBJ 我助]] 의 목적어다.",
+    "meaning": "내 도움",
+    "background": "원조다.",
+    "etymology": "我: 我는 1인칭 대명사이다. 助: 助는 且(소리)와 力(힘)의 형성자로 《說文解字》(설문해자)에 '왼쪽에서 돕다(左)'로 풀이된다.",
+    "simplified": "我助"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.235",
   "trans": "공손공이 말하였다. \"사람을 시켜 알아보게 하십시오.",
   "words": [
    {
-    "g": "恭"
+    "g": "恭",
+    "pos": "고유명사",
+    "lemma": "恭",
+    "pinyin": "gōng",
+    "kr_reading": "공손할 공",
+    "syntax": "[S [SUBJ 恭]] 주어다.",
+    "meaning": "공이",
+    "background": "공손공이다.",
+    "etymology": "心을 뜻으로, 共을 소리로 한 공손함이다.",
+    "simplified": "恭"
    },
    {
-    "g": "曰：「"
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
-    "g": "可"
+    "g": "可",
+    "pos": "부사",
+    "lemma": "可",
+    "pinyin": "kě",
+    "kr_reading": "옳을 가",
+    "syntax": "[VP [ADV 可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "\"~하는 것이 좋습니다",
+    "background": "권유다.",
+    "etymology": "可는 口와 丂의 형성자이다.",
+    "simplified": "可"
    },
    {
-    "g": "使"
+    "g": "使",
+    "pos": "동사",
+    "lemma": "使",
+    "pinyin": "shǐ",
+    "kr_reading": "부릴 사",
+    "syntax": "[VP [V 使]] 서술어다.",
+    "meaning": "시켜",
+    "background": "사역이다.",
+    "etymology": "使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다.",
+    "simplified": "使"
    },
    {
-    "g": "人"
+    "g": "人",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[VP  [OBJ 人]] 의 목적어다.",
+    "meaning": "사람에게",
+    "background": "정탐이다.",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    },
    {
-    "g": "探"
-   },
-   {
-    "g": "聽。"
+    "g": "探聽。",
+    "pos": "동사",
+    "lemma": "探聽",
+    "pinyin": "tàn tīng",
+    "kr_reading": "찾을 탐, 들을 청",
+    "syntax": "[VP [V 探聽]] 서술어다.",
+    "meaning": "염탐하게",
+    "background": "정탐이다.",
+    "etymology": "探: 手를 뜻으로 해 더듬어 찾음이다. 聽: 聽은 耳(귀)·壬·悳(곧은 마음)의 회의·형성자로 \"귀 기울여 듣다·받아들이다\"가 본뜻이다.",
+    "simplified": "探听"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.236",
   "trans": "만약 조조의 군사가 쳐들어오면 두 원씨를 남겨 두고, 움직이지 않으면 두 원씨를 죽여 조공에게 보내십시오.\"",
   "words": [
    {
-    "g": "如"
+    "g": "如",
+    "pos": "접속사",
+    "lemma": "如",
+    "pinyin": "rú",
+    "kr_reading": "같을 여",
+    "syntax": "[ConjP [C 如]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "만약",
+    "background": "가정이다.",
+    "etymology": "如는 女와 口의 회의자로 《說文解字》(설문해자)에 '따르다·같다(從隨)'로 풀이된다.",
+    "simplified": "如"
    },
    {
-    "g": "曹"
+    "g": "曹兵",
+    "pos": "고유명사",
+    "lemma": "曹兵",
+    "pinyin": "cáo bīng",
+    "kr_reading": "무리 조 / 성 조, 병사 병",
+    "syntax": "[S [SUBJ 曹兵]] 주어다.",
+    "meaning": "조조 군사가",
+    "background": "군대다.",
+    "etymology": "曹: 가로 지를 왈(曰)과 갈라질 재(㸦, 좌우 대칭 요소)가 결합한 형성자로 본다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "曹兵"
    },
    {
-    "g": "兵"
+    "g": "來攻，",
+    "pos": "동사",
+    "lemma": "來攻",
+    "pinyin": "lái gōng",
+    "kr_reading": "올 래, 칠 공",
+    "syntax": "[VP [V 來攻]] 서술어다.",
+    "meaning": "와서 공격하면",
+    "background": "공격이다.",
+    "etymology": "來: 來는 보리 이삭의 상형자에서 '오다'로 가차되었으며 Baxter-Sagart 상고음 *mə.rˤək으로 재구된다. 攻: 工과 攴(치다)의 결합으로 ‘치다’를 뜻한다.",
+    "simplified": "来攻"
    },
    {
-    "g": "來"
+    "g": "則",
+    "pos": "접속사",
+    "lemma": "則",
+    "pinyin": "zé",
+    "kr_reading": "곧 즉",
+    "syntax": "[ConjP [C 則]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "곧",
+    "background": "결과를 잇는다.",
+    "etymology": "則은 鼎(솥)과 刀의 회의자로 솥에 법도를 새김에서 법칙·접속사로 확장되었다. 《說文解字》(설문해자)에 법도를 나눔으로 풀이된다.",
+    "simplified": "则"
    },
    {
-    "g": "攻，"
+    "g": "留",
+    "pos": "동사",
+    "lemma": "留",
+    "pinyin": "liú",
+    "kr_reading": "머무를 류",
+    "syntax": "[VP [V 留]] 서술어다.",
+    "meaning": "남기고",
+    "background": "잔류다.",
+    "etymology": "留는 田과 丣의 형성자이다. 《說文解字》(설문해자)에 '멈추어 머묾(止也)'으로 풀이된다.",
+    "simplified": "留"
    },
    {
-    "g": "則"
+    "g": "二袁；",
+    "pos": "고유명사",
+    "lemma": "二袁",
+    "pinyin": "èr Yuán",
+    "kr_reading": "두 이, 성 원",
+    "syntax": "[VP  [OBJ 二袁]] 의 목적어다.",
+    "meaning": "두 원씨를",
+    "background": "희와 상이다.",
+    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 袁: 옷이 긴 모양이며 성씨로 쓴다.",
+    "simplified": "二袁"
    },
    {
-    "g": "留"
+    "g": "如",
+    "pos": "접속사",
+    "lemma": "如",
+    "pinyin": "rú",
+    "kr_reading": "같을 여",
+    "syntax": "[ConjP [C 如]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "만약",
+    "background": "가정이다.",
+    "etymology": "如는 女와 口의 회의자로 《說文解字》(설문해자)에 '따르다·같다(從隨)'로 풀이된다.",
+    "simplified": "如"
    },
    {
-    "g": "二"
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[NP [MOD 其] ] 를 꾸미는 관형어다.",
+    "meaning": "저들이",
+    "background": "조조군이다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
    },
    {
-    "g": "袁；"
+    "g": "不動，",
+    "pos": "동사",
+    "lemma": "不動",
+    "pinyin": "bù dòng",
+    "kr_reading": "아니 불, 움직일 동",
+    "syntax": "[VP [V 不動]] 서술어다.",
+    "meaning": "움직이지 않으면",
+    "background": "정지다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 動: 動은 力과 重(성부)의 형성자이다.",
+    "simplified": "不动"
    },
    {
-    "g": "如"
+    "g": "則",
+    "pos": "접속사",
+    "lemma": "則",
+    "pinyin": "zé",
+    "kr_reading": "곧 즉",
+    "syntax": "[ConjP [C 則]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "곧",
+    "background": "결과를 잇는다.",
+    "etymology": "則은 鼎(솥)과 刀의 회의자로 솥에 법도를 새김에서 법칙·접속사로 확장되었다. 《說文解字》(설문해자)에 법도를 나눔으로 풀이된다.",
+    "simplified": "则"
    },
    {
-    "g": "其"
+    "g": "殺",
+    "pos": "동사",
+    "lemma": "殺",
+    "pinyin": "shā",
+    "kr_reading": "죽일 살",
+    "syntax": "[VP [V 殺]] 서술어다.",
+    "meaning": "죽여",
+    "background": "살해다.",
+    "etymology": "殺은 죽음을 뜻하는 형성자이다.",
+    "simplified": "杀"
    },
    {
-    "g": "不"
+    "g": "二袁，",
+    "pos": "고유명사",
+    "lemma": "二袁",
+    "pinyin": "èr Yuán",
+    "kr_reading": "두 이, 성 원",
+    "syntax": "[VP  [OBJ 二袁]] 의 목적어다.",
+    "meaning": "두 원씨를",
+    "background": "희와 상이다.",
+    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 袁: 옷이 긴 모양이며 성씨로 쓴다.",
+    "simplified": "二袁"
    },
    {
-    "g": "動，"
+    "g": "送",
+    "pos": "동사",
+    "lemma": "送",
+    "pinyin": "sòng",
+    "kr_reading": "보낼 송",
+    "syntax": "[VP [V 送]] 서술어다.",
+    "meaning": "보내",
+    "background": "송부다.",
+    "etymology": "辵을 뜻으로 해 물건을 보냄이다.",
+    "simplified": "送"
    },
    {
-    "g": "則"
+    "g": "與",
+    "pos": "전치사",
+    "lemma": "與",
+    "pinyin": "yǔ",
+    "kr_reading": "더불 여",
+    "syntax": "[PP [P 與] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에게",
+    "background": "대상의 전치사다.",
+    "etymology": "與는 양손으로 함께 들어 올리는 회의자로 《說文解字》(설문해자)에 '함께 주다·더불다'로 풀이된다. Baxter-Sagart 상고음 *m-q(r)aʔ로 재구된다.",
+    "simplified": "与"
    },
    {
-    "g": "殺"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "袁，"
-   },
-   {
-    "g": "送"
-   },
-   {
-    "g": "與"
-   },
-   {
-    "g": "曹"
-   },
-   {
-    "g": "公。」"
+    "g": "曹公。」",
+    "pos": "고유명사",
+    "lemma": "曹公",
+    "pinyin": "Cáo Gōng",
+    "kr_reading": "무리 조, 공변될 공",
+    "syntax": "[PP  [NP 曹公]] 전치사 의 목적어다.",
+    "meaning": "조공",
+    "background": "조조다.",
+    "etymology": "公은 《說文解字》(설문해자)에서 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공평함에서 최고 작위·존칭이 되었다. Baxter-Sagart는 公을 *C.qˤoŋ으로 재구한다.",
+    "simplified": "曹公"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.237",
   "trans": "공손강은 그 말을 따라 사람을 보내 소식을 알아보게 하였다.",
   "words": [
    {
-    "g": "康"
+    "g": "康",
+    "pos": "고유명사",
+    "lemma": "康",
+    "pinyin": "kāng",
+    "kr_reading": "편안할 강",
+    "syntax": "[S [SUBJ 康]] 주어다.",
+    "meaning": "강이",
+    "background": "공손강이다.",
+    "etymology": "康은 庚과 米의 형성·회의자이다. 《說文解字》(설문해자)는 穀皮也로 풀이한다.",
+    "simplified": "康"
    },
    {
-    "g": "從"
+    "g": "從之，",
+    "pos": "동사",
+    "lemma": "從之",
+    "pinyin": "cóng zhī",
+    "kr_reading": "좇을 종, 갈 지",
+    "syntax": "[VP [V 從之]] 서술어다.",
+    "meaning": "그 말을 따라",
+    "background": "수용이다.",
+    "etymology": "從: 두 사람(人人)이 앞뒤로 나란히 뒤따라가는 모습을 그린 회의자이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "从之"
    },
    {
-    "g": "之，"
+    "g": "使",
+    "pos": "동사",
+    "lemma": "使",
+    "pinyin": "shǐ",
+    "kr_reading": "부릴 사",
+    "syntax": "[VP [V 使]] 서술어다.",
+    "meaning": "시켜",
+    "background": "사역이다.",
+    "etymology": "使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다.",
+    "simplified": "使"
    },
    {
-    "g": "使"
+    "g": "人",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[VP  [OBJ 人]] 의 목적어다.",
+    "meaning": "사람에게",
+    "background": "정탐이다.",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    },
    {
-    "g": "人"
+    "g": "去",
+    "pos": "동사",
+    "lemma": "去",
+    "pinyin": "qù",
+    "kr_reading": "갈 거",
+    "syntax": "[VP [V 去]] 서술어다.",
+    "meaning": "가서",
+    "background": "이동이다.",
+    "etymology": "去는 大(사람)와 凵(그릇·덮개)의 회의자로 자리를 떠남을 뜻하며 《說文解字》(설문해자)에 '사람이 서로 어긋나 떠나다'로 풀이된다.",
+    "simplified": "去"
    },
    {
-    "g": "去"
+    "g": "探",
+    "pos": "동사",
+    "lemma": "探",
+    "pinyin": "tàn",
+    "kr_reading": "찾을 탐",
+    "syntax": "[VP [V 探]] 서술어다.",
+    "meaning": "알아보게 했다",
+    "background": "정탐이다.",
+    "etymology": "手를 뜻으로 해 더듬어 찾음이다.",
+    "simplified": "探"
    },
    {
-    "g": "探"
-   },
-   {
-    "g": "消"
-   },
-   {
-    "g": "息。"
+    "g": "消息。",
+    "pos": "명사",
+    "lemma": "消息",
+    "pinyin": "xiāo xī",
+    "kr_reading": "사라질 소, 쉴 식",
+    "syntax": "[VP  [OBJ 消息]] 의 목적어다.",
+    "meaning": "소식을",
+    "background": "동향이다.",
+    "etymology": "消는 氵와 肖의 형성자, 息은 自와 心의 회의자이다.",
+    "simplified": "消息"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.238",
   "trans": "한편 원희와 원상은 요동에 이르러 두 사람이 은밀히 의논하였다. \"요동의 군사가 수만이니 조조와 겨룰 만하다.",
   "words": [
    {
-    "g": "卻"
+    "g": "卻說",
+    "pos": "접속사",
+    "lemma": "卻說",
+    "pinyin": "què shuō",
+    "kr_reading": "물리칠 각, 말씀 설",
+    "syntax": "[ConjP [C 卻說]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "각설하고",
+    "background": "화제를 여는 말이다.",
+    "etymology": "卻과 說의 결합이다.",
+    "simplified": "却说"
    },
    {
-    "g": "說"
+    "g": "袁熙、",
+    "pos": "고유명사",
+    "lemma": "袁熙",
+    "pinyin": "Yuán Xī",
+    "kr_reading": "성 원, 빛날 희",
+    "syntax": "[S [SUBJ 袁熙]] 주어다.",
+    "meaning": "원희와",
+    "background": "둘째 아들이다.",
+    "etymology": "원소의 둘째 아들 성명이다.",
+    "simplified": "袁熙"
    },
    {
-    "g": "袁"
+    "g": "袁尚",
+    "pos": "고유명사",
+    "lemma": "袁尚",
+    "pinyin": "Yuán Shàng",
+    "kr_reading": "성 원, 오히려 상",
+    "syntax": "[S [SUBJ 袁尚]] 주어다.",
+    "meaning": "원상이",
+    "background": "셋째 아들이다.",
+    "etymology": "원소의 막내아들 성명이다.",
+    "simplified": "袁尚"
    },
    {
-    "g": "熙、"
+    "g": "至",
+    "pos": "동사",
+    "lemma": "至",
+    "pinyin": "zhì",
+    "kr_reading": "이를 지",
+    "syntax": "[VP [V 至]] 서술어다.",
+    "meaning": "이르러",
+    "background": "도착이다.",
+    "etymology": "화살이 땅에 날아와 꽂힌 모습을 그린 상형자이다. 화살촉이 땅에 닿아 멈춘 순간을 형상화하여 '이르다, 도달하다'라는 뜻을 나타낸 것으로 해석된다. 이후 공간적 도달뿐 아니라 시간적·서열적 도달, 즉 '어떤 시점이나 순서에 이르다'라는 뜻으로도 폭넓게 확장되어 쓰인다.",
+    "simplified": "至"
    },
    {
-    "g": "袁"
+    "g": "遼東，",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[VP  [OBJ 遼東]] 의 목적어다.",
+    "meaning": "요동에",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "尚"
+    "g": "二人",
+    "pos": "명사구",
+    "lemma": "二人",
+    "pinyin": "èr rén",
+    "kr_reading": "두 이, 사람 인",
+    "syntax": "[S [SUBJ 二人]] 주어다.",
+    "meaning": "두 사람이",
+    "background": "희와 상이다.",
+    "etymology": "二는 숫자 둘 지사자이고 人은 사람 상형자이다. 《說文解字》(설문해자)에 人은 사람으로 풀이된다.",
+    "simplified": "二人"
    },
    {
-    "g": "至"
+    "g": "密",
+    "pos": "부사",
+    "lemma": "密",
+    "pinyin": "mì",
+    "kr_reading": "빽빽할 밀",
+    "syntax": "[VP [ADV 密] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "몰래",
+    "background": "은밀이다.",
+    "etymology": "집 면(宀)과 반드시 필(必)이 결합한 형성자로 보는 견해가 있다. 산속 깊은 곳에 있는 초목이 빽빽하게 우거진 모습, 또는 외부와 차단된 은밀한 공간의 이미지에서 '빽빽하다, 촘촘하다'라는 뜻이 나왔고, 이로부터 '치밀하다, 비밀스럽다'라는 뜻으로 확장되었다. 오늘날에도 비밀(祕密), 정밀(精密) 등의 단어에 그 뜻이 이어진다.",
+    "simplified": "密"
    },
    {
-    "g": "遼"
+    "g": "議曰：「",
+    "pos": "동사",
+    "lemma": "議曰",
+    "pinyin": "yì yuē",
+    "kr_reading": "의논할 의, 가로 왈",
+    "syntax": "[VP [V 議曰]] 서술어다.",
+    "meaning": "의논해 말했다",
+    "background": "논의다.",
+    "etymology": "議: 《說文解字》(설문해자)는 言과 義의 형성자로 마땅함을 따져 의논함을 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "议曰"
    },
    {
-    "g": "東，"
+    "g": "遼東",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[NP [MOD 遼東] ] 를 꾸미는 관형어다.",
+    "meaning": "\"요동의",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "二"
+    "g": "軍兵",
+    "pos": "명사",
+    "lemma": "軍兵",
+    "pinyin": "jūn bīng",
+    "kr_reading": "군사 군, 병사 병",
+    "syntax": "[S [SUBJ 軍兵]] 주어다.",
+    "meaning": "군사가",
+    "background": "병력이다.",
+    "etymology": "軍: 전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "军兵"
    },
    {
-    "g": "人"
+    "g": "數萬，",
+    "pos": "수사",
+    "lemma": "數萬",
+    "pinyin": "shùwàn",
+    "kr_reading": "셀 수, 일만 만",
+    "syntax": "[NP [HEAD 數萬]] 명사 성분이다.",
+    "meaning": "수만이니",
+    "background": "수다.",
+    "etymology": "數는 '몇, 수(약간)'일 때 《廣韻》(광운) 거성 遇운(shù)으로 읽히며 《說文解字》(설문해자)는 攴·婁 형성자로 풀이한다. Schuessler는 *srôh를 재구한다.",
+    "simplified": "数万"
    },
    {
-    "g": "密"
+    "g": "足可",
+    "pos": "부사",
+    "lemma": "足可",
+    "pinyin": "zú kě",
+    "kr_reading": "발 족, 옳을 가",
+    "syntax": "[VP [ADV 足可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "충분히 ~할 수 있다",
+    "background": "가능이다.",
+    "etymology": "足: 정강이와 발을 본뜬 상형자다. 可: 可는 口와 丂의 형성자이다.",
+    "simplified": "足可"
    },
    {
-    "g": "議"
+    "g": "與",
+    "pos": "전치사",
+    "lemma": "與",
+    "pinyin": "yǔ",
+    "kr_reading": "더불 여",
+    "syntax": "[PP [P 與] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~와",
+    "background": "상대의 전치사다.",
+    "etymology": "與는 양손으로 함께 들어 올리는 회의자로 《說文解字》(설문해자)에 '함께 주다·더불다'로 풀이된다. Baxter-Sagart 상고음 *m-q(r)aʔ로 재구된다.",
+    "simplified": "与"
    },
    {
-    "g": "曰：「"
+    "g": "曹操",
+    "pos": "고유명사",
+    "lemma": "曹操",
+    "pinyin": "Cáo Cāo",
+    "kr_reading": "성 조, 잡을 조",
+    "syntax": "[PP  [NP 曹操]] 전치사 의 목적어다.",
+    "meaning": "조조",
+    "background": "위의 창업자다.",
+    "etymology": "위의 기틀을 세운 인물이다.",
+    "simplified": "曹操"
    },
    {
-    "g": "遼"
-   },
-   {
-    "g": "東"
-   },
-   {
-    "g": "軍"
-   },
-   {
-    "g": "兵"
-   },
-   {
-    "g": "數"
-   },
-   {
-    "g": "萬，"
-   },
-   {
-    "g": "足"
-   },
-   {
-    "g": "可"
-   },
-   {
-    "g": "與"
-   },
-   {
-    "g": "曹"
-   },
-   {
-    "g": "操"
-   },
-   {
-    "g": "爭"
-   },
-   {
-    "g": "衡。"
+    "g": "爭衡。",
+    "pos": "동사",
+    "lemma": "爭衡",
+    "pinyin": "zhēng héng",
+    "kr_reading": "다툴 쟁, 저울대 형",
+    "syntax": "[VP [V 爭衡]] 서술어다.",
+    "meaning": "겨룰",
+    "background": "대항이다.",
+    "etymology": "爭: 두 손이 한 물건을 끌어당기는 모양이다. 衡: 저울대·가로대를 뜻한다.",
+    "simplified": "争衡"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.239",
   "trans": "지금은 잠시 의탁하였다가 뒤에 공손강을 죽이고 그 땅을 빼앗아 힘을 길러 중원에 맞서면 하북을 되찾을 수 있을 것이다.\"",
   "words": [
    {
-    "g": "今"
+    "g": "今",
+    "pos": "명사",
+    "lemma": "今",
+    "pinyin": "jīn",
+    "kr_reading": "이제 금",
+    "syntax": "[NP [ADV 今]] 때를 나타내는 말이다.",
+    "meaning": "지금은",
+    "background": "현재다.",
+    "etymology": "今은 亼(모이다)과 𠃌의 결합으로 《說文解字》(설문해자)에 '지금(是時)'이라 풀이된다. Baxter-Sagart 상고음 *[k]r[ə]m으로 재구된다.",
+    "simplified": "今"
    },
    {
-    "g": "暫"
+    "g": "暫",
+    "pos": "부사",
+    "lemma": "暫",
+    "pinyin": "zàn",
+    "kr_reading": "잠깐 잠",
+    "syntax": "[VP [ADV 暫] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "잠시",
+    "background": "임시다.",
+    "etymology": "日을 뜻으로, 斬을 소리로 한 글자다.",
+    "simplified": "暂"
    },
    {
-    "g": "投"
+    "g": "投之，",
+    "pos": "동사",
+    "lemma": "投之",
+    "pinyin": "tóu zhī",
+    "kr_reading": "향할 투, 갈 지",
+    "syntax": "[VP [V 投之]] 서술어다.",
+    "meaning": "그에게 의탁하고",
+    "background": "귀의다.",
+    "etymology": "投: 投는 手와 殳의 형성자이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "投之"
    },
    {
-    "g": "之，"
+    "g": "後",
+    "pos": "명사",
+    "lemma": "後",
+    "pinyin": "hòu",
+    "kr_reading": "뒤 후",
+    "syntax": "[NP [ADV 後]] 때를 나타내는 말이다.",
+    "meaning": "뒤에",
+    "background": "그 후다.",
+    "etymology": "길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다.",
+    "simplified": "后"
    },
    {
-    "g": "後"
+    "g": "當",
+    "pos": "부사",
+    "lemma": "當",
+    "pinyin": "dāng",
+    "kr_reading": "마땅 당",
+    "syntax": "[VP [ADV 當] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "마땅히",
+    "background": "당위다.",
+    "etymology": "田을 뜻으로, 尚을 소리로 한 글자로 밭끼리 맞먹음을 뜻한다. ‘해당하다, 감당하다’로 쓴다.",
+    "simplified": "当"
    },
    {
-    "g": "當"
+    "g": "殺",
+    "pos": "동사",
+    "lemma": "殺",
+    "pinyin": "shā",
+    "kr_reading": "죽일 살",
+    "syntax": "[VP [V 殺]] 서술어다.",
+    "meaning": "죽이고",
+    "background": "살해다.",
+    "etymology": "殺은 죽음을 뜻하는 형성자이다.",
+    "simplified": "杀"
    },
    {
-    "g": "殺"
+    "g": "公孫康",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[VP  [OBJ 公孫康]] 의 목적어다.",
+    "meaning": "공손강을",
+    "background": "요동태수다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "公"
+    "g": "而",
+    "pos": "접속사",
+    "lemma": "而",
+    "pinyin": "ér",
+    "kr_reading": "말이을 이",
+    "syntax": "[ConjP [C 而]] 두 술어를 잇는 접속사다.",
+    "meaning": "그리고",
+    "background": "앞뒤 동작을 연결한다.",
+    "etymology": "본래 턱수염이 늘어진 모습을 그린 상형자였다는 설이 유력하다. 수염이라는 구체적 형상과는 무관하게, 이후 그 발음만 빌려 문장 성분을 이어주는 접속사로 가차되어 쓰이게 되었다. 오늘날 而가 부수로 들어간 글자 중에는 본래의 '수염' 이미지가 남아 있는 경우가 거의 없을 만큼, 가차 용법이 본래 뜻을 완전히 대체한 대표적 사례이다.",
+    "simplified": "而"
    },
    {
-    "g": "孫"
+    "g": "奪",
+    "pos": "동사",
+    "lemma": "奪",
+    "pinyin": "duó",
+    "kr_reading": "빼앗을 탈",
+    "syntax": "[VP [V 奪]] 서술어다.",
+    "meaning": "빼앗아",
+    "background": "탈취다.",
+    "etymology": "손에서 새가 빠져나가는 모양에서 ‘빼앗다’가 되었다.",
+    "simplified": "夺"
    },
    {
-    "g": "康"
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[NP [MOD 其] ] 를 꾸미는 관형어다.",
+    "meaning": "그의",
+    "background": "강의다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
    },
    {
-    "g": "而"
+    "g": "地，",
+    "pos": "명사",
+    "lemma": "地",
+    "pinyin": "dì",
+    "kr_reading": "땅 지",
+    "syntax": "[VP  [OBJ 地]] 의 목적어다.",
+    "meaning": "땅을",
+    "background": "영토다.",
+    "etymology": "地는 土와 也의 형성자이다.",
+    "simplified": "地"
    },
    {
-    "g": "奪"
+    "g": "養成",
+    "pos": "동사",
+    "lemma": "養成",
+    "pinyin": "yǎng chéng",
+    "kr_reading": "기를 양, 이룰 성",
+    "syntax": "[VP [V 養成]] 서술어다.",
+    "meaning": "길러",
+    "background": "양성이다.",
+    "etymology": "養: 羊과 食의 결합으로 먹여 기름이다. 成: 《說文解字》(설문해자)는 戊(무기)와 丁(성부)의 형성자로 이루다·완성함을 뜻한다.",
+    "simplified": "养成"
    },
    {
-    "g": "其"
+    "g": "氣力",
+    "pos": "명사",
+    "lemma": "氣力",
+    "pinyin": "qì lì",
+    "kr_reading": "기운 기, 힘 력",
+    "syntax": "[VP  [OBJ 氣力]] 의 목적어다.",
+    "meaning": "힘을",
+    "background": "세력이다.",
+    "etymology": "氣: 본래 손님에게 보내는 곡식(米)을 뜻했고, 气(구름 기운)를 대신해 ‘기운’을 나타내게 되었다. 力: 力은 쟁기(보습)를 본뜬 상형자로 농경의 힘에서 역량으로 의미가 넓어졌다.",
+    "simplified": "气力"
    },
    {
-    "g": "地，"
+    "g": "而",
+    "pos": "접속사",
+    "lemma": "而",
+    "pinyin": "ér",
+    "kr_reading": "말이을 이",
+    "syntax": "[ConjP [C 而]] 두 술어를 잇는 접속사다.",
+    "meaning": "그리고",
+    "background": "앞뒤 동작을 연결한다.",
+    "etymology": "본래 턱수염이 늘어진 모습을 그린 상형자였다는 설이 유력하다. 수염이라는 구체적 형상과는 무관하게, 이후 그 발음만 빌려 문장 성분을 이어주는 접속사로 가차되어 쓰이게 되었다. 오늘날 而가 부수로 들어간 글자 중에는 본래의 '수염' 이미지가 남아 있는 경우가 거의 없을 만큼, 가차 용법이 본래 뜻을 완전히 대체한 대표적 사례이다.",
+    "simplified": "而"
    },
    {
-    "g": "養"
+    "g": "抗",
+    "pos": "동사",
+    "lemma": "抗",
+    "pinyin": "kàng",
+    "kr_reading": "겨룰 항",
+    "syntax": "[VP [V 抗]] 서술어다.",
+    "meaning": "맞서면",
+    "background": "항거다.",
+    "etymology": "《說文解字》(설문해자)는 手와 亢의 형성자로 맞서 들어 올림·대항을 뜻한다. 《廣韻》(광운)은 거성 宕운에 둔다.",
+    "simplified": "抗"
    },
    {
-    "g": "成"
+    "g": "中原，",
+    "pos": "고유명사",
+    "lemma": "中原",
+    "pinyin": "Zhōngyuán",
+    "kr_reading": "가운데 중, 언덕 원",
+    "syntax": "[VP  [OBJ 中原]] 의 목적어다.",
+    "meaning": "중원에",
+    "background": "중국 중심부다.",
+    "etymology": "中(가운데)과 原(들판)의 결합으로 황하 중하류의 중심 지역을 가리킨다.",
+    "simplified": "中原"
    },
    {
-    "g": "氣"
+    "g": "可",
+    "pos": "부사",
+    "lemma": "可",
+    "pinyin": "kě",
+    "kr_reading": "옳을 가",
+    "syntax": "[VP [ADV 可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "수 있다",
+    "background": "가능이다.",
+    "etymology": "可는 口와 丂의 형성자이다.",
+    "simplified": "可"
    },
    {
-    "g": "力"
+    "g": "復",
+    "pos": "동사",
+    "lemma": "復",
+    "pinyin": "fù",
+    "kr_reading": "다시 부",
+    "syntax": "[VP [V 復]] 서술어다.",
+    "meaning": "되찾을",
+    "background": "회복이다.",
+    "etymology": "復은 彳과 复의 형성자이다. 《說文解字》(설문해자)에 '갔던 길을 돌아옴(往來也)'에서 다시의 부사로 파생되었다.",
+    "simplified": "复"
    },
    {
-    "g": "而"
+    "g": "河北",
+    "pos": "고유명사",
+    "lemma": "河北",
+    "pinyin": "hé běi",
+    "kr_reading": "강 하, 북녘 북",
+    "syntax": "[VP  [OBJ 河北]] 의 목적어다.",
+    "meaning": "하북을",
+    "background": "지역 이름이다.",
+    "etymology": "河: 水와 可의 결합으로 본래 황하를 가리켰다. 北: 《說文解字》(설문해자)는 두 사람이 등을 맞댄 회의자(背의 본자)에서 방위 '북쪽'으로 가차되었다.",
+    "simplified": "河北"
    },
    {
-    "g": "抗"
-   },
-   {
-    "g": "中"
-   },
-   {
-    "g": "原，"
-   },
-   {
-    "g": "可"
-   },
-   {
-    "g": "復"
-   },
-   {
-    "g": "河"
-   },
-   {
-    "g": "北"
-   },
-   {
-    "g": "也。」"
+    "g": "也。」",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "~이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.240",
   "trans": "의논을 정하고 들어가 공손강을 뵈려 하였으나, 공손강은 그들을 관역에 머물게 하고 병을 핑계로 곧 만나 주지 않았다.",
   "words": [
    {
-    "g": "商"
+    "g": "商議",
+    "pos": "동사",
+    "lemma": "商議",
+    "pinyin": "shāng yì",
+    "kr_reading": "헤아릴 상, 의논할 의",
+    "syntax": "[S [SUBJ 商議]] 주어다.",
+    "meaning": "의논이",
+    "background": "논의다.",
+    "etymology": "商은 원래 헤아리다·상량하다로 쓰이며 《說文解字》(설문해자)에 '밖에서 안을 알다'로 풀이되고, 議는 言과 義의 형성자이다.",
+    "simplified": "商议"
    },
    {
-    "g": "議"
+    "g": "已",
+    "pos": "부사",
+    "lemma": "已",
+    "pinyin": "yǐ",
+    "kr_reading": "이미 이",
+    "syntax": "[VP [ADV 已] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이미",
+    "background": "완료다.",
+    "etymology": "已는 태아나 쟁기 상형에서 '그치다·이미'로 가차되었으며 Baxter-Sagart 상고음 *ɢəʔ로 재구된다.",
+    "simplified": "已"
    },
    {
-    "g": "已"
+    "g": "定，",
+    "pos": "동사",
+    "lemma": "定",
+    "pinyin": "dìng",
+    "kr_reading": "정할 정",
+    "syntax": "[VP [V 定]] 서술어다.",
+    "meaning": "정해지자",
+    "background": "확정이다.",
+    "etymology": "집(宀)과 正의 결합으로 자리를 잡음을 뜻한다. ‘글을 바로잡아 정하다’로도 쓴다.",
+    "simplified": "定"
    },
    {
-    "g": "定，"
+    "g": "乃",
+    "pos": "부사",
+    "lemma": "乃",
+    "pinyin": "nǎi",
+    "kr_reading": "이에 내",
+    "syntax": "[VP [ADV 乃] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이에",
+    "background": "그래서다.",
+    "etymology": "乃는 《說文解字》(설문해자)에서 기운이 어렵게 나오는 상형으로 풀이되며 접속사·판단 부사로 널리 쓰인다. Baxter-Sagart 상고음 *nˤəʔ로 재구된다.",
+    "simplified": "乃"
    },
    {
-    "g": "乃"
+    "g": "入",
+    "pos": "동사",
+    "lemma": "入",
+    "pinyin": "rù",
+    "kr_reading": "들 입",
+    "syntax": "[VP [V 入]] 서술어다.",
+    "meaning": "들어가",
+    "background": "진입이다.",
+    "etymology": "들어가는 모양의 화살표 꼴 글자다.",
+    "simplified": "入"
    },
    {
-    "g": "入"
+    "g": "見",
+    "pos": "동사",
+    "lemma": "見",
+    "pinyin": "jiàn",
+    "kr_reading": "볼 견",
+    "syntax": "[VP [V 見]] 서술어다.",
+    "meaning": "뵙자",
+    "background": "알현이다.",
+    "etymology": "눈을 크게 그린 사람 모양이다.",
+    "simplified": "见"
    },
    {
-    "g": "見"
+    "g": "公孫康，",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[VP  [OBJ 公孫康]] 의 목적어다.",
+    "meaning": "공손강을",
+    "background": "요동태수다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "公"
+    "g": "康",
+    "pos": "고유명사",
+    "lemma": "康",
+    "pinyin": "kāng",
+    "kr_reading": "편안할 강",
+    "syntax": "[S [SUBJ 康]] 주어다.",
+    "meaning": "강은",
+    "background": "공손강이다.",
+    "etymology": "康은 庚과 米의 형성·회의자이다. 《說文解字》(설문해자)는 穀皮也로 풀이한다.",
+    "simplified": "康"
    },
    {
-    "g": "孫"
+    "g": "留",
+    "pos": "동사",
+    "lemma": "留",
+    "pinyin": "liú",
+    "kr_reading": "머무를 류",
+    "syntax": "[VP [V 留]] 서술어다.",
+    "meaning": "머물게 하고",
+    "background": "유치다.",
+    "etymology": "留는 田과 丣의 형성자이다. 《說文解字》(설문해자)에 '멈추어 머묾(止也)'으로 풀이된다.",
+    "simplified": "留"
    },
    {
-    "g": "康，"
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
    },
    {
-    "g": "康"
+    "g": "館驛，",
+    "pos": "명사",
+    "lemma": "館驛",
+    "pinyin": "guǎn yì",
+    "kr_reading": "집 관, 역 역",
+    "syntax": "[PP  [NP 館驛]] 전치사 의 목적어다.",
+    "meaning": "관역",
+    "background": "객사다.",
+    "etymology": "館: 食과 官의 결합으로 손이 묵는 집이다. 驛: 馬와 睪의 결합으로 역마를 두는 곳이다.",
+    "simplified": "馆驿"
    },
    {
-    "g": "留"
+    "g": "只",
+    "pos": "부사",
+    "lemma": "只",
+    "pinyin": "zhǐ",
+    "kr_reading": "다만 지",
+    "syntax": "[VP [ADV 只] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "다만",
+    "background": "한정이다.",
+    "etymology": "입 구(口)와 새 추(隹)가 결합한 형성자로 본다. 본래의 구체적 자원에 대해서는 이견이 있으나, 이후 그 형태와 무관하게 '다만, 오직'이라는 한정의 뜻을 나타내는 부사로 가차되어 널리 쓰이게 되었다.",
+    "simplified": "只"
    },
    {
-    "g": "於"
+    "g": "推",
+    "pos": "동사",
+    "lemma": "推",
+    "pinyin": "tuī",
+    "kr_reading": "밀 추",
+    "syntax": "[VP [V 推]] 서술어다.",
+    "meaning": "핑계 대고",
+    "background": "구실이다.",
+    "etymology": "손 수(扌)와 새 추(隹)가 결합한 형성자이다. 隹는 소리를 나타내는 성부이며, 손으로 물건을 앞으로 밀어내는 동작이 본뜻이다. 이 '밀다'라는 물리적 동작에서 생각을 밀고 나가 이치를 헤아린다는 '미루어 생각하다, 추론하다'라는 추상적 의미가 파생되었다.",
+    "simplified": "推"
    },
    {
-    "g": "館"
+    "g": "有",
+    "pos": "동사",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有]] 서술어다.",
+    "meaning": "있다고",
+    "background": "존재다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
    },
    {
-    "g": "驛，"
+    "g": "病，",
+    "pos": "동사",
+    "lemma": "病",
+    "pinyin": "bìng",
+    "kr_reading": "병 병",
+    "syntax": "[VP  [OBJ 病]] 의 목적어다.",
+    "meaning": "병이",
+    "background": "질병이다.",
+    "etymology": "《說文解字》(설문해자)는 疒(병들어 누움)과 丙의 형성자로 '병이 더해짐'이라 풀었다. 질병 일반에서 결점·근심의 뜻으로 넓어졌고 현대어 生病에 쓴다.",
+    "simplified": "病"
    },
    {
-    "g": "只"
+    "g": "不即",
+    "pos": "부사",
+    "lemma": "不即",
+    "pinyin": "bù jí",
+    "kr_reading": "아니 불, 곧 즉",
+    "syntax": "[VP [ADV 不即] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "곧바로 ~않았다",
+    "background": "지연이다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 即: 밥그릇을 뜻하는 皀과 사람이 그 앞에 무릎을 꿇은 모습(卩)이 결합한 회의자이다.",
+    "simplified": "不即"
    },
    {
-    "g": "推"
-   },
-   {
-    "g": "有"
-   },
-   {
-    "g": "病，"
-   },
-   {
-    "g": "不"
-   },
-   {
-    "g": "即"
-   },
-   {
-    "g": "相"
-   },
-   {
-    "g": "見。"
+    "g": "相見。",
+    "pos": "동사",
+    "lemma": "相見",
+    "pinyin": "xiāng jiàn",
+    "kr_reading": "서로 상, 볼 견",
+    "syntax": "[VP [V 相見]] 서술어다.",
+    "meaning": "만나 주지",
+    "background": "접견이다.",
+    "etymology": "相은 木과 目의 회의자이고 見은 目과 儿의 회의자이다. 《說文解字》(설문해자)에 見은 봄으로 풀이된다.",
+    "simplified": "相见"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.241",
   "trans": "하루도 못 되어 첩자가 돌아와 알렸다. \"조조의 군사는 역주에 주둔하고 있을 뿐 요동으로 내려올 뜻이 전혀 없습니다.\"",
   "words": [
    {
-    "g": "不"
+    "g": "不一日，",
+    "pos": "명사",
+    "lemma": "不一日",
+    "pinyin": "bù yī rì",
+    "kr_reading": "아니 불, 한 일, 날 일",
+    "syntax": "[NP [ADV 不一日]] 때를 나타내는 말이다.",
+    "meaning": "하루가 못 되어",
+    "background": "곧이다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 一: 하나의 가로 선을 그어 수를 나타낸 지사자이다.",
+    "simplified": "不一日"
    },
    {
-    "g": "一"
+    "g": "細作",
+    "pos": "명사",
+    "lemma": "細作",
+    "pinyin": "xì zuò",
+    "kr_reading": "가늘 세, 지을 작",
+    "syntax": "[S [SUBJ 細作]] 주어다.",
+    "meaning": "첩자가",
+    "background": "간첩이다.",
+    "etymology": "細: 糸를 뜻으로 한 글자로 실이 가늚이다. 作: 옷깃을 짓는 모양이라는 글자로 ‘만들다, 일으키다’를 뜻한다.",
+    "simplified": "细作"
    },
    {
-    "g": "日，"
+    "g": "回報：「",
+    "pos": "동사",
+    "lemma": "回報",
+    "pinyin": "huíbào",
+    "kr_reading": "돌 회, 갚을 보",
+    "syntax": "[VP [V 回報]] 서술어다.",
+    "meaning": "돌아와 보고했다",
+    "background": "보고다.",
+    "etymology": "돌아와 알림이다.",
+    "simplified": "回报"
    },
    {
-    "g": "細"
+    "g": "曹操",
+    "pos": "고유명사",
+    "lemma": "曹操",
+    "pinyin": "Cáo Cāo",
+    "kr_reading": "성 조, 잡을 조",
+    "syntax": "[NP [MOD 曹操] ] 를 꾸미는 관형어다.",
+    "meaning": "\"조조",
+    "background": "위의 창업자다.",
+    "etymology": "위의 기틀을 세운 인물이다.",
+    "simplified": "曹操"
    },
    {
-    "g": "作"
+    "g": "兵",
+    "pos": "명사",
+    "lemma": "兵",
+    "pinyin": "bīng",
+    "kr_reading": "병사 병",
+    "syntax": "[S [SUBJ 兵]] 주어다.",
+    "meaning": "군대가",
+    "background": "병력이다.",
+    "etymology": "兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다. 《說文解字》(설문해자)는 械也로 풀이하며, Baxter-Sagart 상고음은 /*praŋ/이다.",
+    "simplified": "兵"
    },
    {
-    "g": "回"
+    "g": "屯",
+    "pos": "동사",
+    "lemma": "屯",
+    "pinyin": "tún",
+    "kr_reading": "진칠 둔",
+    "syntax": "[VP [V 屯]] 서술어다.",
+    "meaning": "주둔해",
+    "background": "주둔이다.",
+    "etymology": "싹이 땅을 뚫고 나오기 어려운 모양의 글자다. ‘모이다, 주둔하다’로 쓰이며 屯田에 남아 있다.",
+    "simplified": "屯"
    },
    {
-    "g": "報：「"
+    "g": "易州，",
+    "pos": "고유명사",
+    "lemma": "易州",
+    "pinyin": "yì zhōu",
+    "kr_reading": "바꿀 역, 고을 주",
+    "syntax": "[VP  [OBJ 易州]] 의 목적어다.",
+    "meaning": "역주에",
+    "background": "지명이다.",
+    "etymology": "易: 도마뱀 또는 그릇의 물을 옮기는 모양이라 하며 ‘바꾸다’를 뜻한다. 州: 州는 물 가운데 땅의 상형자이다.",
+    "simplified": "易州"
    },
    {
-    "g": "曹"
+    "g": "並",
+    "pos": "부사",
+    "lemma": "並",
+    "pinyin": "bìng",
+    "kr_reading": "아우를 병",
+    "syntax": "[VP [ADV 並] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "결코",
+    "background": "전혀다.",
+    "etymology": "두 사람이 나란히 서 있는 모습을 그린 회의자로, '나란히 하다, 아우르다'라는 뜻이 나왔다.",
+    "simplified": "并"
    },
    {
-    "g": "操"
+    "g": "無",
+    "pos": "동사",
+    "lemma": "無",
+    "pinyin": "wú",
+    "kr_reading": "없을 무",
+    "syntax": "[VP [V 無]] 서술어다.",
+    "meaning": "없습니다",
+    "background": "부재다.",
+    "etymology": "無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 《說文解字》(설문해자)에 원래 亡의 뜻으로 풀이되며 Schuessler는 상고음 *ma로 재구한다.",
+    "simplified": "无"
    },
    {
-    "g": "兵"
+    "g": "下",
+    "pos": "동사",
+    "lemma": "下",
+    "pinyin": "xià",
+    "kr_reading": "아래 하",
+    "syntax": "[VP [V 下]] 서술어다.",
+    "meaning": "내려올",
+    "background": "진격이다.",
+    "etymology": "기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 하편을 가리키기도 한다.",
+    "simplified": "下"
    },
    {
-    "g": "屯"
+    "g": "遼東",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[VP  [OBJ 遼東]] 의 목적어다.",
+    "meaning": "요동으로",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "易"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "州，"
-   },
-   {
-    "g": "並"
-   },
-   {
-    "g": "無"
-   },
-   {
-    "g": "下"
-   },
-   {
-    "g": "遼"
-   },
-   {
-    "g": "東"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "意。」"
+    "g": "意。」",
+    "pos": "명사",
+    "lemma": "意",
+    "pinyin": "yì",
+    "kr_reading": "뜻 의",
+    "syntax": "[VP  [OBJ 意]] 의 목적어다.",
+    "meaning": "뜻이",
+    "background": "의도다.",
+    "etymology": "意는 音과 心의 회의자이다.",
+    "simplified": "意"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.242",
   "trans": "공손강은 크게 기뻐하며 먼저 벽에 친 휘장 안에 칼과 도끼를 든 군사를 숨겨 두고 두 원씨를 들어오게 하였다.",
   "words": [
    {
-    "g": "公"
+    "g": "公孫康",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[S [SUBJ 公孫康]] 주어다.",
+    "meaning": "공손강이",
+    "background": "요동태수다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "孫"
+    "g": "大喜，",
+    "pos": "동사",
+    "lemma": "大喜",
+    "pinyin": "dà xǐ",
+    "kr_reading": "큰 대, 기쁠 희",
+    "syntax": "[VP [V 大喜]] 서술어다.",
+    "meaning": "크게 기뻐하여",
+    "background": "환희다.",
+    "etymology": "大는 사람의 상형자이고 喜는 壴와 口의 회의자이다. 《說文解字》(설문해자)에 喜는 기뻐 즐김(樂也)으로 풀이된다.",
+    "simplified": "大喜"
    },
    {
-    "g": "康"
+    "g": "乃",
+    "pos": "부사",
+    "lemma": "乃",
+    "pinyin": "nǎi",
+    "kr_reading": "이에 내",
+    "syntax": "[VP [ADV 乃] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이에",
+    "background": "그래서다.",
+    "etymology": "乃는 《說文解字》(설문해자)에서 기운이 어렵게 나오는 상형으로 풀이되며 접속사·판단 부사로 널리 쓰인다. Baxter-Sagart 상고음 *nˤəʔ로 재구된다.",
+    "simplified": "乃"
    },
    {
-    "g": "大"
+    "g": "先",
+    "pos": "부사",
+    "lemma": "先",
+    "pinyin": "xiān",
+    "kr_reading": "먼저 선",
+    "syntax": "[VP [ADV 先] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "먼저",
+    "background": "우선이다.",
+    "etymology": "발이 사람 앞에 있는 모양이다.",
+    "simplified": "先"
    },
    {
-    "g": "喜，"
+    "g": "伏",
+    "pos": "동사",
+    "lemma": "伏",
+    "pinyin": "fú",
+    "kr_reading": "엎드릴 복",
+    "syntax": "[VP [V 伏]] 서술어다.",
+    "meaning": "매복시키고",
+    "background": "매복이다.",
+    "etymology": "伏은 人(亻)과 犬의 회의자로 개가 사람 곁에 엎드린 모양에서 숨다·매복하다로 확장되었다. 《說文解字》(설문해자)에 伏은 엎드려 지킴(司也)으로 풀이된다.",
+    "simplified": "伏"
    },
    {
-    "g": "乃"
+    "g": "刀斧手",
+    "pos": "명사",
+    "lemma": "刀斧手",
+    "pinyin": "dāofǔshǒu",
+    "kr_reading": "칼 도, 도끼 부, 손 수",
+    "syntax": "[VP  [OBJ 刀斧手]] 의 목적어다.",
+    "meaning": "도부수를",
+    "background": "칼과 도끼를 든 병사다.",
+    "etymology": "칼과 도끼를 든 처형·매복 병사다.",
+    "simplified": "刀斧手"
    },
    {
-    "g": "先"
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
    },
    {
-    "g": "伏"
+    "g": "壁衣",
+    "pos": "명사",
+    "lemma": "壁衣",
+    "pinyin": "bì yī",
+    "kr_reading": "벽 벽, 옷 의",
+    "syntax": "[PP  [NP 壁衣]] 전치사 의 목적어다.",
+    "meaning": "벽 휘장",
+    "background": "장막이다.",
+    "etymology": "壁: 土를 뜻으로, 辟을 소리로 해 흙담과 보루를 뜻한다. 衣: 윗옷의 깃과 섶을 본뜬 상형자다.",
+    "simplified": "壁衣"
    },
    {
-    "g": "刀"
+    "g": "中，",
+    "pos": "방위사",
+    "lemma": "中",
+    "pinyin": "zhōng",
+    "kr_reading": "가운데 중",
+    "syntax": "[PP  [NP 中]] 전치사 의 목적어다.",
+    "meaning": "속",
+    "background": "안쪽이다.",
+    "etymology": "깃대나 표적의 가운데를 그린 글자다. 중편을 가리키기도 한다.",
+    "simplified": "中"
    },
    {
-    "g": "斧"
+    "g": "使",
+    "pos": "동사",
+    "lemma": "使",
+    "pinyin": "shǐ",
+    "kr_reading": "부릴 사",
+    "syntax": "[VP [V 使]] 서술어다.",
+    "meaning": "하게 했다",
+    "background": "사역이다.",
+    "etymology": "使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다.",
+    "simplified": "使"
    },
    {
-    "g": "手"
+    "g": "二袁",
+    "pos": "고유명사",
+    "lemma": "二袁",
+    "pinyin": "èr Yuán",
+    "kr_reading": "두 이, 성 원",
+    "syntax": "[VP  [OBJ 二袁]] 의 목적어다.",
+    "meaning": "두 원씨를",
+    "background": "희와 상이다.",
+    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 袁: 옷이 긴 모양이며 성씨로 쓴다.",
+    "simplified": "二袁"
    },
    {
-    "g": "於"
-   },
-   {
-    "g": "壁"
-   },
-   {
-    "g": "衣"
-   },
-   {
-    "g": "中，"
-   },
-   {
-    "g": "使"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "袁"
-   },
-   {
-    "g": "入。"
+    "g": "入。",
+    "pos": "동사",
+    "lemma": "入",
+    "pinyin": "rù",
+    "kr_reading": "들 입",
+    "syntax": "[VP [V 入]] 서술어다.",
+    "meaning": "들어오게",
+    "background": "진입이다.",
+    "etymology": "들어가는 모양의 화살표 꼴 글자다.",
+    "simplified": "入"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.243",
   "trans": "서로 만나 예를 마치자 앉으라고 하였다.",
   "words": [
    {
-    "g": "相"
+    "g": "相見",
+    "pos": "동사",
+    "lemma": "相見",
+    "pinyin": "xiāng jiàn",
+    "kr_reading": "서로 상, 볼 견",
+    "syntax": "[VP [V 相見]] 서술어다.",
+    "meaning": "서로 만나는",
+    "background": "접견이다.",
+    "etymology": "相은 木과 目의 회의자이고 見은 目과 儿의 회의자이다. 《說文解字》(설문해자)에 見은 봄으로 풀이된다.",
+    "simplified": "相见"
    },
    {
-    "g": "見"
+    "g": "禮",
+    "pos": "명사",
+    "lemma": "禮",
+    "pinyin": "lǐ",
+    "kr_reading": "예도 례",
+    "syntax": "[VP  [OBJ 禮]] 의 목적어다.",
+    "meaning": "예를",
+    "background": "의례다.",
+    "etymology": "禮는 示(제단)와 豊(제기)의 회의·형성자로 제사 의례에서 예법·예우로 확장되었다. 《說文解字》(설문해자)는 履也로 풀이하며, Baxter-Sagart 상고음은 /*[r]ˤijʔ/이다.",
+    "simplified": "礼"
    },
    {
-    "g": "禮"
+    "g": "畢，",
+    "pos": "동사",
+    "lemma": "畢",
+    "pinyin": "bì",
+    "kr_reading": "마칠 필",
+    "syntax": "[VP [V 畢]] 서술어다.",
+    "meaning": "마치고",
+    "background": "종료다.",
+    "etymology": "畢는 그물 상형자에서 마치다로 가차되었다. 《說文解字》(설문해자)에 작은 그물로 본의가 실려 있다.",
+    "simplified": "毕"
    },
    {
-    "g": "畢，"
+    "g": "命",
+    "pos": "동사",
+    "lemma": "命",
+    "pinyin": "mìng",
+    "kr_reading": "목숨 명",
+    "syntax": "[VP [V 命]] 서술어다.",
+    "meaning": "명해",
+    "background": "지시다.",
+    "etymology": "令에 口를 더한 글자로 말로 시킴을 뜻한다. 명령·목숨의 뜻으로 쓴다.",
+    "simplified": "命"
    },
    {
-    "g": "命"
-   },
-   {
-    "g": "坐。"
+    "g": "坐。",
+    "pos": "동사",
+    "lemma": "坐",
+    "pinyin": "zuò",
+    "kr_reading": "앉을 좌",
+    "syntax": "[VP [V 坐]] 서술어다.",
+    "meaning": "앉게 했다",
+    "background": "착석이다.",
+    "etymology": "坐는 두 사람(从)이 땅(土) 위에 마주 앉은 회의자로 《說文解字》(설문해자)에 '머물러 앉다'에서 '송사에 걸려 죄를 입다'가 파생되었다.",
+    "simplified": "坐"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.244",
   "trans": "그때 날씨가 몹시 추웠는데 원상이 걸상 위에 깔개가 없는 것을 보고 공손강에게 말하였다. \"앉을 자리를 깔아 주시기 바라오.\"",
   "words": [
    {
-    "g": "時"
+    "g": "時",
+    "pos": "부사",
+    "lemma": "時",
+    "pinyin": "shí",
+    "kr_reading": "때 시",
+    "syntax": "[NP [ADV 時]] 때를 나타내는 말이다.",
+    "meaning": "이때",
+    "background": "당시다.",
+    "etymology": "날 일(日)과 갈 지(之) 등이 결합한 형성자(形聲字)로, 시간의 흐름인 '때'를 뜻한다.",
+    "simplified": "时"
    },
    {
-    "g": "天"
+    "g": "天氣",
+    "pos": "명사",
+    "lemma": "天氣",
+    "pinyin": "tiān qì",
+    "kr_reading": "하늘 천, 기운 기",
+    "syntax": "[S [SUBJ 天氣]] 주어다.",
+    "meaning": "날씨가",
+    "background": "기후다.",
+    "etymology": "天: 《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다. 氣: 본래 손님에게 보내는 곡식(米)을 뜻했고, 气(구름 기운)를 대신해 ‘기운’을 나타내게 되었다.",
+    "simplified": "天气"
    },
    {
-    "g": "氣"
+    "g": "嚴寒，",
+    "pos": "동사",
+    "lemma": "嚴寒",
+    "pinyin": "yán hán",
+    "kr_reading": "엄할 엄, 찰 한",
+    "syntax": "[VP [V 嚴寒]] 서술어다.",
+    "meaning": "몹시 추웠는데",
+    "background": "혹한이다.",
+    "etymology": "嚴: 嚴은 口 둘과 敢(성부)의 형성자이다. 寒: 집 안에서 풀로 몸을 덮은 모양으로 ‘춥다, 가난하다’다.",
+    "simplified": "严寒"
    },
    {
-    "g": "嚴"
+    "g": "尚",
+    "pos": "고유명사",
+    "lemma": "尚",
+    "pinyin": "shàng",
+    "kr_reading": "오히려 상",
+    "syntax": "[S [SUBJ 尚]] 주어다.",
+    "meaning": "상은",
+    "background": "원상이다.",
+    "etymology": "尚은 八·向의 결합으로 '오히려·더욱' 부사로 쓰인다.",
+    "simplified": "尚"
    },
    {
-    "g": "寒，"
+    "g": "見",
+    "pos": "동사",
+    "lemma": "見",
+    "pinyin": "jiàn",
+    "kr_reading": "볼 견",
+    "syntax": "[VP [V 見]] 서술어다.",
+    "meaning": "보고",
+    "background": "목격이다.",
+    "etymology": "눈을 크게 그린 사람 모양이다.",
+    "simplified": "见"
    },
    {
-    "g": "尚"
+    "g": "床榻",
+    "pos": "명사",
+    "lemma": "床榻",
+    "pinyin": "chuáng tà",
+    "kr_reading": "평상 상, 걸상 탑",
+    "syntax": "[NP [MOD 床榻] ] 를 꾸미는 관형어다.",
+    "meaning": "평상",
+    "background": "앉는 자리다.",
+    "etymology": "床: 床은 牀의 속자·이체자로 爿(나무 침상 상형)과 木의 회의·형성자이다. 榻: 木을 뜻으로 한 낮은 침상이다.",
+    "simplified": "床榻"
    },
    {
-    "g": "見"
+    "g": "上",
+    "pos": "방위사",
+    "lemma": "上",
+    "pinyin": "shàng",
+    "kr_reading": "위 상",
+    "syntax": "[VP  [OBJ 上]] 의 목적어다.",
+    "meaning": "위에",
+    "background": "위다.",
+    "etymology": "기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 책의 상편을 가리키기도 한다.",
+    "simplified": "上"
    },
    {
-    "g": "床"
+    "g": "無",
+    "pos": "동사",
+    "lemma": "無",
+    "pinyin": "wú",
+    "kr_reading": "없을 무",
+    "syntax": "[VP [V 無]] 서술어다.",
+    "meaning": "없는 것을",
+    "background": "부재다.",
+    "etymology": "無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 《說文解字》(설문해자)에 원래 亡의 뜻으로 풀이되며 Schuessler는 상고음 *ma로 재구한다.",
+    "simplified": "无"
    },
    {
-    "g": "榻"
+    "g": "裀褥，",
+    "pos": "명사",
+    "lemma": "裀褥",
+    "pinyin": "yīn rù",
+    "kr_reading": "요 인, 요 욕",
+    "syntax": "[VP  [OBJ 裀褥]] 의 목적어다.",
+    "meaning": "요와 깔개가",
+    "background": "방석이다.",
+    "etymology": "裀: 옷 衣와 因 음이 결합해 바닥에 까는 요를 뜻한다. 褥: 衣를 뜻으로, 辱을 소리로 한 깔개다.",
+    "simplified": "裀褥"
    },
    {
-    "g": "上"
+    "g": "謂康曰：「",
+    "pos": "동사",
+    "lemma": "謂康曰",
+    "pinyin": "wèi kāng yuē",
+    "kr_reading": "이를 위, 편안할 강, 가로 왈",
+    "syntax": "[VP [V 謂康曰]] 서술어다.",
+    "meaning": "강에게 말했다",
+    "background": "발언이다.",
+    "etymology": "謂: 謂는 言과 胃의 형성자이다. 康: 康은 庚과 米의 형성·회의자이다.",
+    "simplified": "谓康曰"
    },
    {
-    "g": "無"
+    "g": "願",
+    "pos": "동사",
+    "lemma": "願",
+    "pinyin": "yuàn",
+    "kr_reading": "원할 원",
+    "syntax": "[VP [V 願]] 서술어다.",
+    "meaning": "\"바라건대",
+    "background": "희망이다.",
+    "etymology": "願은 頁과 原의 형성자이다. 《說文解字》(설문해자)에 삼가 원함으로 풀이된다.",
+    "simplified": "愿"
    },
    {
-    "g": "裀"
+    "g": "鋪",
+    "pos": "동사",
+    "lemma": "鋪",
+    "pinyin": "pū",
+    "kr_reading": "펼 포",
+    "syntax": "[VP [V 鋪]] 서술어다.",
+    "meaning": "깔아 주시오",
+    "background": "펼침이다.",
+    "etymology": "金을 뜻으로, 甫를 소리로 해 넓게 깖이다.",
+    "simplified": "铺"
    },
    {
-    "g": "褥，"
-   },
-   {
-    "g": "謂"
-   },
-   {
-    "g": "康"
-   },
-   {
-    "g": "曰：「"
-   },
-   {
-    "g": "願"
-   },
-   {
-    "g": "鋪"
-   },
-   {
-    "g": "坐"
-   },
-   {
-    "g": "席。」"
+    "g": "坐席。」",
+    "pos": "명사",
+    "lemma": "坐席",
+    "pinyin": "zuò xí",
+    "kr_reading": "앉을 좌, 자리 석",
+    "syntax": "[VP  [OBJ 坐席]] 의 목적어다.",
+    "meaning": "앉을 자리를",
+    "background": "깔개다.",
+    "etymology": "坐: 坐는 두 사람(从)이 땅(土) 위에 마주 앉은 회의자로 《說文解字》(설문해자)에 '머물러 앉다'에서 '송사에 걸려 죄를 입다'가 파생되었다. 席: 席은 巾(천)과 庶(성부) 계열의 형성·회의자이다.",
+    "simplified": "坐席"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.245",
   "trans": "공손강이 눈을 부라리며 말하였다. \"너희 두 사람의 머리가 곧 만 리 길을 갈 것인데",
   "words": [
    {
-    "g": "康"
+    "g": "康",
+    "pos": "고유명사",
+    "lemma": "康",
+    "pinyin": "kāng",
+    "kr_reading": "편안할 강",
+    "syntax": "[S [SUBJ 康]] 주어다.",
+    "meaning": "강이",
+    "background": "공손강이다.",
+    "etymology": "康은 庚과 米의 형성·회의자이다. 《說文解字》(설문해자)는 穀皮也로 풀이한다.",
+    "simplified": "康"
    },
    {
-    "g": "瞋"
+    "g": "瞋目",
+    "pos": "동사",
+    "lemma": "瞋目",
+    "pinyin": "chēn mù",
+    "kr_reading": "부릅뜰 진, 눈 목",
+    "syntax": "[VP [V 瞋目]] 서술어다.",
+    "meaning": "눈을 부릅뜨고",
+    "background": "노목이다.",
+    "etymology": "瞋은 目(눈)과 真(성부)의 형성자로 성내어 눈을 부릅뜨다를 뜻하고 目은 눈의 상형자이다. 《說文解字》(설문해자)는 瞋을 張目也로 풀이한다.",
+    "simplified": "瞋目"
    },
    {
-    "g": "目"
+    "g": "言曰：「",
+    "pos": "동사",
+    "lemma": "言曰",
+    "pinyin": "yán yuē",
+    "kr_reading": "말씀 언, 가로 왈",
+    "syntax": "[VP [V 言曰]] 서술어다.",
+    "meaning": "말하였다",
+    "background": "발언이다.",
+    "etymology": "言과 曰 모두 말을 뜻하는 고전 기본 한자이다.",
+    "simplified": "言曰"
    },
    {
-    "g": "言"
+    "g": "汝",
+    "pos": "대명사",
+    "lemma": "汝",
+    "pinyin": "rǔ",
+    "kr_reading": "너 여",
+    "syntax": "[NP [MOD 汝] ] 를 꾸미는 관형어다.",
+    "meaning": "\"너희",
+    "background": "희와 상이다.",
+    "etymology": "汝는 氵와 女(소리)의 형성자로 원래 강 이름이나 2인칭 대명사(女)로 가차되었다. Baxter-Sagart 상고음 *naʔ로 재구된다.",
+    "simplified": "汝"
    },
    {
-    "g": "曰：「"
+    "g": "二人",
+    "pos": "명사구",
+    "lemma": "二人",
+    "pinyin": "èr rén",
+    "kr_reading": "두 이, 사람 인",
+    "syntax": "[NP [MOD 二人] ] 를 꾸미는 관형어다.",
+    "meaning": "두 사람",
+    "background": "인원이다.",
+    "etymology": "二는 숫자 둘 지사자이고 人은 사람 상형자이다. 《說文解字》(설문해자)에 人은 사람으로 풀이된다.",
+    "simplified": "二人"
    },
    {
-    "g": "汝"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "二"
+    "g": "頭，",
+    "pos": "명사",
+    "lemma": "頭",
+    "pinyin": "tóu",
+    "kr_reading": "머리 두",
+    "syntax": "[S [SUBJ 頭]] 주어다.",
+    "meaning": "머리는",
+    "background": "수급이다.",
+    "etymology": "頁을 뜻으로, 豆를 소리로 한 글자다.",
+    "simplified": "头"
    },
    {
-    "g": "人"
+    "g": "將",
+    "pos": "부사",
+    "lemma": "將",
+    "pinyin": "jiāng",
+    "kr_reading": "장수 장",
+    "syntax": "[VP [ADV 將] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "장차",
+    "background": "미래다.",
+    "etymology": "‘장차 ~하려 하다’의 뜻을 나타내는 글자다. ‘장수’일 때는 jiàng으로 읽는다.",
+    "simplified": "将"
    },
    {
-    "g": "之"
+    "g": "行",
+    "pos": "동사",
+    "lemma": "行",
+    "pinyin": "xíng",
+    "kr_reading": "다닐 행",
+    "syntax": "[VP [V 行]] 서술어다.",
+    "meaning": "갈 것이다",
+    "background": "이동이다.",
+    "etymology": "네거리를 본뜬 글자로 길에서 ‘가다, 행하다’의 뜻이 나왔다.",
+    "simplified": "行"
    },
    {
-    "g": "頭，"
-   },
-   {
-    "g": "將"
-   },
-   {
-    "g": "行"
-   },
-   {
-    "g": "萬"
-   },
-   {
-    "g": "里！"
+    "g": "萬里！",
+    "pos": "수량사",
+    "lemma": "萬里",
+    "pinyin": "wàn lǐ",
+    "kr_reading": "일만 만, 마을 리",
+    "syntax": "[VP  [OBJ 萬里]] 의 목적어다.",
+    "meaning": "만 리를",
+    "background": "먼 길이다.",
+    "etymology": "萬은 수사이고 里는 田과 土의 회의자이다. 《說文解字》(설문해자)는 里를 居也로 풀이한다.",
+    "simplified": "万里"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.246",
   "trans": "자리는 무슨 자리냐?\"",
   "words": [
    {
-    "g": "何"
+    "g": "何",
+    "pos": "고유명사",
+    "lemma": "何",
+    "pinyin": "Hé",
+    "kr_reading": "어찌 하",
+    "syntax": "[NP [MOD 何] ] 를 꾸미는 관형어다.",
+    "meaning": "무슨",
+    "background": "의문이다.",
+    "etymology": "짐을 멘 사람 모양에서 의문사가 되었고 인명에도 쓴다.",
+    "simplified": "何"
    },
    {
-    "g": "席"
+    "g": "席",
+    "pos": "명사",
+    "lemma": "席",
+    "pinyin": "xí",
+    "kr_reading": "자리 석",
+    "syntax": "[S [SUBJ 席]] 주어다.",
+    "meaning": "자리가",
+    "background": "깔개다.",
+    "etymology": "席은 巾(천)과 庶(성부) 계열의 형성·회의자이다. 《說文解字》(설문해자)는 藉也로 풀이하며, Baxter-Sagart 상고음은 /*s-m-tAk/이다.",
+    "simplified": "席"
    },
    {
-    "g": "之"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "有？」"
+    "g": "有？」",
+    "pos": "동사",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有]] 서술어다.",
+    "meaning": "필요 있겠느냐",
+    "background": "반문이다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.247",
   "trans": "원상은 크게 놀랐다.",
   "words": [
    {
-    "g": "尚"
+    "g": "尚",
+    "pos": "고유명사",
+    "lemma": "尚",
+    "pinyin": "shàng",
+    "kr_reading": "오히려 상",
+    "syntax": "[S [SUBJ 尚]] 주어다.",
+    "meaning": "상이",
+    "background": "원상이다.",
+    "etymology": "尚은 八·向의 결합으로 '오히려·더욱' 부사로 쓰인다.",
+    "simplified": "尚"
    },
    {
-    "g": "大"
-   },
-   {
-    "g": "驚。"
+    "g": "大驚。",
+    "pos": "동사",
+    "lemma": "大驚",
+    "pinyin": "dà jīng",
+    "kr_reading": "큰 대, 놀랄 경",
+    "syntax": "[VP [V 大驚]] 서술어다.",
+    "meaning": "크게 놀랐다",
+    "background": "경악이다.",
+    "etymology": "大와 驚의 결합이다.",
+    "simplified": "大惊"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.248",
   "trans": "공손강이 꾸짖었다. \"좌우는 어찌 손을 쓰지 않느냐!\"",
   "words": [
    {
-    "g": "康"
+    "g": "康",
+    "pos": "고유명사",
+    "lemma": "康",
+    "pinyin": "kāng",
+    "kr_reading": "편안할 강",
+    "syntax": "[S [SUBJ 康]] 주어다.",
+    "meaning": "강이",
+    "background": "공손강이다.",
+    "etymology": "康은 庚과 米의 형성·회의자이다. 《說文解字》(설문해자)는 穀皮也로 풀이한다.",
+    "simplified": "康"
    },
    {
-    "g": "叱"
+    "g": "叱曰：「",
+    "pos": "동사",
+    "lemma": "叱曰",
+    "pinyin": "chì yuē",
+    "kr_reading": "꾸짖을 질, 가로 왈",
+    "syntax": "[VP [V 叱曰]] 서술어다.",
+    "meaning": "꾸짖어 말했다",
+    "background": "질책이다.",
+    "etymology": "叱: 口를 뜻으로 해 큰 소리로 꾸짖음이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "叱曰"
    },
    {
-    "g": "曰：「"
+    "g": "左右",
+    "pos": "방위사",
+    "lemma": "左右",
+    "pinyin": "zuǒyòu",
+    "kr_reading": "왼 좌, 오른 우",
+    "syntax": "[S [SUBJ 左右]] 주어다.",
+    "meaning": "\"좌우는",
+    "background": "측근이다.",
+    "etymology": "左와 右를 합쳐 ‘주변’을 뜻한다.",
+    "simplified": "左右"
    },
    {
-    "g": "左"
+    "g": "何不",
+    "pos": "부사",
+    "lemma": "何不",
+    "pinyin": "hé bù",
+    "kr_reading": "어찌 하, 아니 불",
+    "syntax": "[VP [ADV 何不] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "어찌 ~않느냐",
+    "background": "반문이다.",
+    "etymology": "何는 의문사 가차자이고 不는 부정사이다. 《說文解字》(설문해자)에 何는 본래 메다(儋也)에서 의문사로 쓰였다.",
+    "simplified": "何不"
    },
    {
-    "g": "右"
-   },
-   {
-    "g": "何"
-   },
-   {
-    "g": "不"
-   },
-   {
-    "g": "下"
-   },
-   {
-    "g": "手！」"
+    "g": "下手！」",
+    "pos": "동사",
+    "lemma": "下手",
+    "pinyin": "xià shǒu",
+    "kr_reading": "아래 하, 손 수",
+    "syntax": "[VP [V 下手]] 서술어다.",
+    "meaning": "손을 쓰지",
+    "background": "실행이다.",
+    "etymology": "下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 手: 손가락을 편 손을 본뜬 글자다.",
+    "simplified": "下手"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.249",
   "trans": "칼과 도끼를 든 군사들이 몰려나와 앉은자리에서 두 사람의 머리를 베었다. 나무 상자에 담아 사람을 시켜 역주로 보내 조조를 뵙게 하였다.",
   "words": [
    {
-    "g": "刀"
+    "g": "刀斧手",
+    "pos": "명사",
+    "lemma": "刀斧手",
+    "pinyin": "dāofǔshǒu",
+    "kr_reading": "칼 도, 도끼 부, 손 수",
+    "syntax": "[S [SUBJ 刀斧手]] 주어다.",
+    "meaning": "도부수가",
+    "background": "무사다.",
+    "etymology": "칼과 도끼를 든 처형·매복 병사다.",
+    "simplified": "刀斧手"
    },
    {
-    "g": "斧"
+    "g": "擁出，",
+    "pos": "동사",
+    "lemma": "擁出",
+    "pinyin": "yōng chū",
+    "kr_reading": "안을 옹, 날 출",
+    "syntax": "[VP [V 擁出]] 서술어다.",
+    "meaning": "몰려나와",
+    "background": "돌출이다.",
+    "etymology": "擁: 《說文解字》(설문해자)는 手와 雍의 형성자로 껴안아 지님을 본의로 삼는다. 出: 발(止)이 구덩이 밖으로 나가는 모양의 글자다.",
+    "simplified": "拥出"
    },
    {
-    "g": "手"
+    "g": "就",
+    "pos": "전치사",
+    "lemma": "就",
+    "pinyin": "jiù",
+    "kr_reading": "나아갈 취",
+    "syntax": "[PP [P 就] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "그대로",
+    "background": "장소를 잇는 전치사다.",
+    "etymology": "就는 京과 尤의 형성자이다. 《說文解字》(설문해자)에 높은 곳으로 나아감이라 풀이되며 근세 백화에서 즉시·곧의 부사로 문법화되었다.",
+    "simplified": "就"
    },
    {
-    "g": "擁"
+    "g": "坐席",
+    "pos": "명사",
+    "lemma": "坐席",
+    "pinyin": "zuò xí",
+    "kr_reading": "앉을 좌, 자리 석",
+    "syntax": "[PP  [NP 坐席]] 전치사 의 목적어다.",
+    "meaning": "자리",
+    "background": "깔개다.",
+    "etymology": "坐: 坐는 두 사람(从)이 땅(土) 위에 마주 앉은 회의자로 《說文解字》(설문해자)에 '머물러 앉다'에서 '송사에 걸려 죄를 입다'가 파생되었다. 席: 席은 巾(천)과 庶(성부) 계열의 형성·회의자이다.",
+    "simplified": "坐席"
    },
    {
-    "g": "出，"
+    "g": "上",
+    "pos": "부사",
+    "lemma": "上",
+    "pinyin": "shàng",
+    "kr_reading": "위 상",
+    "syntax": "[VP [ADV 上] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "위에서",
+    "background": "그 자리다.",
+    "etymology": "기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 책의 상편을 가리키기도 한다.",
+    "simplified": "上"
    },
    {
-    "g": "就"
+    "g": "砍下",
+    "pos": "동사",
+    "lemma": "砍下",
+    "pinyin": "kǎn xià",
+    "kr_reading": "벨 감, 아래 하",
+    "syntax": "[VP [V 砍下]] 서술어다.",
+    "meaning": "베어 내고",
+    "background": "참수다.",
+    "etymology": "砍: 石을 뜻으로 해 도끼 따위로 내리쳐 벰이다. 下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다.",
+    "simplified": "砍下"
    },
    {
-    "g": "坐"
+    "g": "二人",
+    "pos": "명사구",
+    "lemma": "二人",
+    "pinyin": "èr rén",
+    "kr_reading": "두 이, 사람 인",
+    "syntax": "[NP [MOD 二人] ] 를 꾸미는 관형어다.",
+    "meaning": "두 사람의",
+    "background": "희와 상이다.",
+    "etymology": "二는 숫자 둘 지사자이고 人은 사람 상형자이다. 《說文解字》(설문해자)에 人은 사람으로 풀이된다.",
+    "simplified": "二人"
    },
    {
-    "g": "席"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "上"
+    "g": "頭，",
+    "pos": "명사",
+    "lemma": "頭",
+    "pinyin": "tóu",
+    "kr_reading": "머리 두",
+    "syntax": "[VP  [OBJ 頭]] 의 목적어다.",
+    "meaning": "머리를",
+    "background": "수급이다.",
+    "etymology": "頁을 뜻으로, 豆를 소리로 한 글자다.",
+    "simplified": "头"
    },
    {
-    "g": "砍"
+    "g": "用",
+    "pos": "전치사",
+    "lemma": "用",
+    "pinyin": "yòng",
+    "kr_reading": "쓸 용",
+    "syntax": "[PP [P 用] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "도구의 전치사다.",
+    "etymology": "종 또는 통 모양이라는 글자로 ‘쓰다’를 뜻한다. ‘이 때문에’의 접속 용법도 있다.",
+    "simplified": "用"
    },
    {
-    "g": "下"
+    "g": "木匣",
+    "pos": "명사",
+    "lemma": "木匣",
+    "pinyin": "mù xiá",
+    "kr_reading": "나무 목, 갑 갑",
+    "syntax": "[PP  [NP 木匣]] 전치사 의 목적어다.",
+    "meaning": "나무 상자",
+    "background": "함이다.",
+    "etymology": "木: 나무의 줄기와 가지, 뿌리를 본뜬 상형자다. 匣: 匚을 뜻으로 한 상자다.",
+    "simplified": "木匣"
    },
    {
-    "g": "二"
+    "g": "盛貯，",
+    "pos": "동사",
+    "lemma": "盛貯",
+    "pinyin": "chéng zhù",
+    "kr_reading": "담을 성, 쌓을 저",
+    "syntax": "[VP [V 盛貯]] 서술어다.",
+    "meaning": "담아 두고",
+    "background": "보관이다.",
+    "etymology": "盛: 皿과 成의 결합으로 그릇에 담음이며 이 뜻일 때 chéng이다. 貯: 貝를 뜻으로, 宁을 소리로 해 재물을 담아 둠이다.",
+    "simplified": "盛贮"
    },
    {
-    "g": "人"
+    "g": "使",
+    "pos": "동사",
+    "lemma": "使",
+    "pinyin": "shǐ",
+    "kr_reading": "부릴 사",
+    "syntax": "[VP [V 使]] 서술어다.",
+    "meaning": "시켜",
+    "background": "사역이다.",
+    "etymology": "使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다.",
+    "simplified": "使"
    },
    {
-    "g": "之"
+    "g": "人",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[VP  [OBJ 人]] 의 목적어다.",
+    "meaning": "사람에게",
+    "background": "사자다.",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    },
    {
-    "g": "頭，"
+    "g": "送到",
+    "pos": "동사",
+    "lemma": "送到",
+    "pinyin": "sòng dào",
+    "kr_reading": "보낼 송, 이를 도",
+    "syntax": "[VP [V 送到]] 서술어다.",
+    "meaning": "보내 이르게 하여",
+    "background": "송부다.",
+    "etymology": "送: 辵을 뜻으로 해 물건을 보냄이다. 到: 至와 刀의 결합으로 다다름이다.",
+    "simplified": "送到"
    },
    {
-    "g": "用"
+    "g": "易州，",
+    "pos": "고유명사",
+    "lemma": "易州",
+    "pinyin": "yì zhōu",
+    "kr_reading": "바꿀 역, 고을 주",
+    "syntax": "[VP  [OBJ 易州]] 의 목적어다.",
+    "meaning": "역주로",
+    "background": "지명이다.",
+    "etymology": "易: 도마뱀 또는 그릇의 물을 옮기는 모양이라 하며 ‘바꾸다’를 뜻한다. 州: 州는 물 가운데 땅의 상형자이다.",
+    "simplified": "易州"
    },
    {
-    "g": "木"
+    "g": "來見",
+    "pos": "동사",
+    "lemma": "來見",
+    "pinyin": "lái jiàn",
+    "kr_reading": "올 래, 볼 견",
+    "syntax": "[VP [V 來見]] 서술어다.",
+    "meaning": "와서 뵙게 했다",
+    "background": "알현이다.",
+    "etymology": "來는 오다, 見은 目과 儿의 회의자이다. 《說文解字》(설문해자)에 見은 봄·뵙다로 풀이된다.",
+    "simplified": "来见"
    },
    {
-    "g": "匣"
-   },
-   {
-    "g": "盛"
-   },
-   {
-    "g": "貯，"
-   },
-   {
-    "g": "使"
-   },
-   {
-    "g": "人"
-   },
-   {
-    "g": "送"
-   },
-   {
-    "g": "到"
-   },
-   {
-    "g": "易"
-   },
-   {
-    "g": "州，"
-   },
-   {
-    "g": "來"
-   },
-   {
-    "g": "見"
-   },
-   {
-    "g": "曹"
-   },
-   {
-    "g": "操。"
+    "g": "曹操。",
+    "pos": "고유명사",
+    "lemma": "曹操",
+    "pinyin": "Cáo Cāo",
+    "kr_reading": "성 조, 잡을 조",
+    "syntax": "[VP  [OBJ 曹操]] 의 목적어다.",
+    "meaning": "조조를",
+    "background": "위의 창업자다.",
+    "etymology": "위의 기틀을 세운 인물이다.",
+    "simplified": "曹操"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.250",
   "trans": "그때 조조는 역주에서 군사를 멈추고 움직이지 않았다.",
   "words": [
    {
-    "g": "時"
+    "g": "時",
+    "pos": "부사",
+    "lemma": "時",
+    "pinyin": "shí",
+    "kr_reading": "때 시",
+    "syntax": "[NP [ADV 時]] 때를 나타내는 말이다.",
+    "meaning": "이때",
+    "background": "당시다.",
+    "etymology": "날 일(日)과 갈 지(之) 등이 결합한 형성자(形聲字)로, 시간의 흐름인 '때'를 뜻한다.",
+    "simplified": "时"
    },
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조는",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "在"
+    "g": "在",
+    "pos": "동사",
+    "lemma": "在",
+    "pinyin": "zài",
+    "kr_reading": "있을 재",
+    "syntax": "[VP [V 在]] 서술어다.",
+    "meaning": "있으며",
+    "background": "위치다.",
+    "etymology": "才(싹)와 土로 이루어져 ‘있다’를 뜻한다.",
+    "simplified": "在"
    },
    {
-    "g": "易"
+    "g": "易州，",
+    "pos": "고유명사",
+    "lemma": "易州",
+    "pinyin": "yì zhōu",
+    "kr_reading": "바꿀 역, 고을 주",
+    "syntax": "[VP  [OBJ 易州]] 의 목적어다.",
+    "meaning": "역주에",
+    "background": "지명이다.",
+    "etymology": "易: 도마뱀 또는 그릇의 물을 옮기는 모양이라 하며 ‘바꾸다’를 뜻한다. 州: 州는 물 가운데 땅의 상형자이다.",
+    "simplified": "易州"
    },
    {
-    "g": "州，"
+    "g": "按兵",
+    "pos": "동사",
+    "lemma": "按兵",
+    "pinyin": "ànbīng",
+    "kr_reading": "누를 안, 병사 병",
+    "syntax": "[VP [V 按兵]] 서술어다.",
+    "meaning": "군사를 멈추고",
+    "background": "정지다.",
+    "etymology": "군대를 멈추고 움직이지 않음이다.",
+    "simplified": "按兵"
    },
    {
-    "g": "按"
-   },
-   {
-    "g": "兵"
-   },
-   {
-    "g": "不"
-   },
-   {
-    "g": "動。"
+    "g": "不動。",
+    "pos": "동사",
+    "lemma": "不動",
+    "pinyin": "bù dòng",
+    "kr_reading": "아니 불, 움직일 동",
+    "syntax": "[VP [V 不動]] 서술어다.",
+    "meaning": "움직이지 않았다",
+    "background": "대기다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 動: 動은 力과 重(성부)의 형성자이다.",
+    "simplified": "不动"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.251",
   "trans": "하후돈과 장료가 들어와 아뢰었다. \"요동으로 내려가지 않으실 거라면 허도로 돌아가십시오. 유표가 딴마음을 먹을까 두렵습니다.\"",
   "words": [
    {
-    "g": "夏"
+    "g": "夏侯惇、",
+    "pos": "고유명사",
+    "lemma": "夏侯惇",
+    "pinyin": "Xiàhóu Dūn",
+    "kr_reading": "여름 하, 제후 후, 도타울 돈",
+    "syntax": "[S [SUBJ 夏侯惇]] 주어다.",
+    "meaning": "하후돈과",
+    "background": "장수다.",
+    "etymology": "조조의 장수다.",
+    "simplified": "夏侯惇"
    },
    {
-    "g": "侯"
+    "g": "張遼",
+    "pos": "고유명사",
+    "lemma": "張遼",
+    "pinyin": "zhāng liáo",
+    "kr_reading": "베풀 장, 멀 료",
+    "syntax": "[S [SUBJ 張遼]] 주어다.",
+    "meaning": "장료가",
+    "background": "장수다.",
+    "etymology": "張은 弓과 長의 형성자이고 遼는 辵(걷다)과 尞(성부)의 형성자로 멀다를 뜻한다. 《說文解字》(설문해자)는 遼를 遠也로 풀이한다.",
+    "simplified": "张辽"
    },
    {
-    "g": "惇、"
+    "g": "入",
+    "pos": "동사",
+    "lemma": "入",
+    "pinyin": "rù",
+    "kr_reading": "들 입",
+    "syntax": "[VP [V 入]] 서술어다.",
+    "meaning": "들어와",
+    "background": "진입이다.",
+    "etymology": "들어가는 모양의 화살표 꼴 글자다.",
+    "simplified": "入"
    },
    {
-    "g": "張"
+    "g": "稟曰：「",
+    "pos": "동사",
+    "lemma": "稟曰",
+    "pinyin": "bǐng yuē",
+    "kr_reading": "여쭐 품, 가로 왈",
+    "syntax": "[VP [V 稟曰]] 서술어다.",
+    "meaning": "아뢰어 말했다",
+    "background": "보고다.",
+    "etymology": "稟: 윗사람에게 아룀이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "禀曰"
    },
    {
-    "g": "遼"
+    "g": "如",
+    "pos": "접속사",
+    "lemma": "如",
+    "pinyin": "rú",
+    "kr_reading": "같을 여",
+    "syntax": "[ConjP [C 如]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "\"만약",
+    "background": "가정이다.",
+    "etymology": "如는 女와 口의 회의자로 《說文解字》(설문해자)에 '따르다·같다(從隨)'로 풀이된다.",
+    "simplified": "如"
    },
    {
-    "g": "入"
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "않으시려면",
+    "background": "부정이다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
    },
    {
-    "g": "稟"
+    "g": "下",
+    "pos": "동사",
+    "lemma": "下",
+    "pinyin": "xià",
+    "kr_reading": "아래 하",
+    "syntax": "[VP [V 下]] 서술어다.",
+    "meaning": "내려가지",
+    "background": "진격이다.",
+    "etymology": "기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 하편을 가리키기도 한다.",
+    "simplified": "下"
    },
    {
-    "g": "曰：「"
+    "g": "遼東，",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[VP  [OBJ 遼東]] 의 목적어다.",
+    "meaning": "요동으로",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "如"
+    "g": "可",
+    "pos": "부사",
+    "lemma": "可",
+    "pinyin": "kě",
+    "kr_reading": "옳을 가",
+    "syntax": "[VP [ADV 可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "~하시는 것이 좋겠습니다",
+    "background": "권유다.",
+    "etymology": "可는 口와 丂의 형성자이다.",
+    "simplified": "可"
    },
    {
-    "g": "不"
+    "g": "回",
+    "pos": "동사",
+    "lemma": "回",
+    "pinyin": "huí",
+    "kr_reading": "돌아올 회",
+    "syntax": "[VP [V 回]] 서술어다.",
+    "meaning": "돌아가심이",
+    "background": "귀환이다.",
+    "etymology": "回는 돌아감을 뜻한다.",
+    "simplified": "回"
    },
    {
-    "g": "下"
+    "g": "許都；",
+    "pos": "고유명사",
+    "lemma": "許都",
+    "pinyin": "xǔ dū",
+    "kr_reading": "허락할 허, 도읍 도",
+    "syntax": "[VP  [OBJ 許都]] 의 목적어다.",
+    "meaning": "허도로",
+    "background": "도읍이다.",
+    "etymology": "許는 言과 午(성부)의 형성자이고 都는 者(성부)와 邑의 형성자로 도읍을 뜻한다. 《說文解字》(설문해자)는 都를 有先君之舊宗廟曰都로 풀이한다.",
+    "simplified": "许都"
    },
    {
-    "g": "遼"
+    "g": "恐",
+    "pos": "동사",
+    "lemma": "恐",
+    "pinyin": "kǒng",
+    "kr_reading": "두려워할 공",
+    "syntax": "[VP [V 恐]] 서술어다.",
+    "meaning": "두렵습니다",
+    "background": "염려다.",
+    "etymology": "恐은 心과 巩(성부)의 형성자이다. 《說文解字》(설문해자)는 懼也로 풀이한다.",
+    "simplified": "恐"
    },
    {
-    "g": "東，"
+    "g": "劉表",
+    "pos": "고유명사",
+    "lemma": "劉表",
+    "pinyin": "Liú Biǎo",
+    "kr_reading": "성 류, 겉 표",
+    "syntax": "[S [SUBJ 劉表]] 주어다.",
+    "meaning": "유표가",
+    "background": "형주목이다.",
+    "etymology": "형주자사다.",
+    "simplified": "刘表"
    },
    {
-    "g": "可"
-   },
-   {
-    "g": "回"
-   },
-   {
-    "g": "許"
-   },
-   {
-    "g": "都；"
-   },
-   {
-    "g": "恐"
-   },
-   {
-    "g": "劉"
-   },
-   {
-    "g": "表"
-   },
-   {
-    "g": "生"
-   },
-   {
-    "g": "心。」"
+    "g": "生心。」",
+    "pos": "동사",
+    "lemma": "生心",
+    "pinyin": "shēng xīn",
+    "kr_reading": "날 생, 마음 심",
+    "syntax": "[VP [V 生心]] 서술어다.",
+    "meaning": "딴마음을 낼까",
+    "background": "반심이다.",
+    "etymology": "生: 生은 초목 싹의 상형자이다. 心: 心은 심장의 상형자이다.",
+    "simplified": "生心"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.252",
   "trans": "조조가 말하였다. \"두 원씨의 머리가 이르기를 기다렸다가 곧 군사를 돌리겠소.\"",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "曰：「"
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
-    "g": "待"
+    "g": "待",
+    "pos": "동사",
+    "lemma": "待",
+    "pinyin": "dài",
+    "kr_reading": "기다릴 대",
+    "syntax": "[VP [V 待]] 서술어다.",
+    "meaning": "\"기다려",
+    "background": "대기다.",
+    "etymology": "待는 彳과 寺의 형성자이다. 《說文解字》(설문해자)에 '기다림(竢也)'으로 풀이되며 근세 구어에서 의도 조동사로 문법화되었다.",
+    "simplified": "待"
    },
    {
-    "g": "二"
+    "g": "二袁",
+    "pos": "고유명사",
+    "lemma": "二袁",
+    "pinyin": "èr Yuán",
+    "kr_reading": "두 이, 성 원",
+    "syntax": "[NP [MOD 二袁] ] 를 꾸미는 관형어다.",
+    "meaning": "두 원씨의",
+    "background": "희와 상이다.",
+    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 袁: 옷이 긴 모양이며 성씨로 쓴다.",
+    "simplified": "二袁"
    },
    {
-    "g": "袁"
+    "g": "首級",
+    "pos": "명사",
+    "lemma": "首級",
+    "pinyin": "shǒu jí",
+    "kr_reading": "머리 수, 등급 급",
+    "syntax": "[S [SUBJ 首級]] 주어다.",
+    "meaning": "수급이",
+    "background": "머리다.",
+    "etymology": "首: 머리털 있는 머리를 그린 글자다. 級: 糸와 及의 결합으로 차례며, 벤 머리를 세는 말이다.",
+    "simplified": "首级"
    },
    {
-    "g": "首"
+    "g": "至，",
+    "pos": "동사",
+    "lemma": "至",
+    "pinyin": "zhì",
+    "kr_reading": "이를 지",
+    "syntax": "[VP [V 至]] 서술어다.",
+    "meaning": "이르면",
+    "background": "도착이다.",
+    "etymology": "화살이 땅에 날아와 꽂힌 모습을 그린 상형자이다. 화살촉이 땅에 닿아 멈춘 순간을 형상화하여 '이르다, 도달하다'라는 뜻을 나타낸 것으로 해석된다. 이후 공간적 도달뿐 아니라 시간적·서열적 도달, 즉 '어떤 시점이나 순서에 이르다'라는 뜻으로도 폭넓게 확장되어 쓰인다.",
+    "simplified": "至"
    },
    {
-    "g": "級"
+    "g": "即便",
+    "pos": "부사",
+    "lemma": "即便",
+    "pinyin": "jí biàn",
+    "kr_reading": "곧 즉, 곧 변",
+    "syntax": "[VP [ADV 即便] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "곧바로",
+    "background": "즉시다.",
+    "etymology": "即: 밥그릇을 뜻하는 皀과 사람이 그 앞에 무릎을 꿇은 모습(卩)이 결합한 회의자이다. 便: 便은 亻과 更의 회의자로 '편하다·곧(biàn)' 부사로 쓰인다.",
+    "simplified": "即便"
    },
    {
-    "g": "至，"
-   },
-   {
-    "g": "即"
-   },
-   {
-    "g": "便"
-   },
-   {
-    "g": "回"
-   },
-   {
-    "g": "兵。」"
+    "g": "回兵。」",
+    "pos": "동사",
+    "lemma": "回兵",
+    "pinyin": "huí bīng",
+    "kr_reading": "돌아올 회, 병사 병",
+    "syntax": "[VP [V 回兵]] 서술어다.",
+    "meaning": "군대를 돌리겠다",
+    "background": "회군이다.",
+    "etymology": "回: 回는 돌아감을 뜻한다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "回兵"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.253",
   "trans": "모두 속으로 비웃었다.",
   "words": [
    {
-    "g": "眾"
+    "g": "眾",
+    "pos": "명사",
+    "lemma": "眾",
+    "pinyin": "zhòng",
+    "kr_reading": "무리 중",
+    "syntax": "[S [SUBJ 眾]] 주어다.",
+    "meaning": "무리가",
+    "background": "신하들이다.",
+    "etymology": "眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다.",
+    "simplified": "众"
    },
    {
-    "g": "皆"
+    "g": "皆",
+    "pos": "부사",
+    "lemma": "皆",
+    "pinyin": "jiē",
+    "kr_reading": "다 개",
+    "syntax": "[VP [ADV 皆] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "모두",
+    "background": "전부다.",
+    "etymology": "皆는 比와 白의 회의자로 《說文解字》(설문해자)에 '모두(俱詞)'로 풀이된다.",
+    "simplified": "皆"
    },
    {
-    "g": "暗"
+    "g": "暗",
+    "pos": "부사",
+    "lemma": "暗",
+    "pinyin": "àn",
+    "kr_reading": "어두울 암",
+    "syntax": "[VP [ADV 暗] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "몰래",
+    "background": "속으로다.",
+    "etymology": "日과 音의 결합으로 해가 가려 어두움이다.",
+    "simplified": "暗"
    },
    {
-    "g": "笑。"
+    "g": "笑。",
+    "pos": "동사",
+    "lemma": "笑",
+    "pinyin": "xiào",
+    "kr_reading": "웃음 소",
+    "syntax": "[VP [V 笑]] 서술어다.",
+    "meaning": "비웃었다",
+    "background": "비소다.",
+    "etymology": "웃는 모양을 뜻하는 글자다.",
+    "simplified": "笑"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.254",
   "trans": "문득 요동의 공손강이 사람을 보내 원희와 원상의 머리를 보내왔다는 보고가 오니 모두 크게 놀랐다.",
   "words": [
    {
-    "g": "忽"
+    "g": "忽",
+    "pos": "부사",
+    "lemma": "忽",
+    "pinyin": "hū",
+    "kr_reading": "문득 홀",
+    "syntax": "[VP [ADV 忽] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "문득",
+    "background": "갑자기다.",
+    "etymology": "忽은 勿과 心의 결합이다.",
+    "simplified": "忽"
    },
    {
-    "g": "報"
+    "g": "報",
+    "pos": "동사",
+    "lemma": "報",
+    "pinyin": "bào",
+    "kr_reading": "알릴 보",
+    "syntax": "[VP [V 報]] 서술어다.",
+    "meaning": "보고가 왔다",
+    "background": "보고다.",
+    "etymology": "報는 幸과 𠬝의 회의자로 '답하다·알리다'로 널리 쓰인다.",
+    "simplified": "报"
    },
    {
-    "g": "遼"
+    "g": "遼東",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[NP [MOD 遼東] ] 를 꾸미는 관형어다.",
+    "meaning": "요동의",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "東"
+    "g": "公孫康",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[S [SUBJ 公孫康]] 주어다.",
+    "meaning": "공손강이",
+    "background": "요동태수다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "公"
+    "g": "遣",
+    "pos": "동사",
+    "lemma": "遣",
+    "pinyin": "qiǎn",
+    "kr_reading": "보낼 견",
+    "syntax": "[VP [V 遣]] 서술어다.",
+    "meaning": "보내",
+    "background": "파견이다.",
+    "etymology": "遣은 辶과 𠂤·口 등의 형성자로 《說文解字》(설문해자)에 '보내다(縱)'로 풀이된다. Baxter-Sagart 상고음 *[k]ʰ[e][n]ʔ로 재구된다.",
+    "simplified": "遣"
    },
    {
-    "g": "孫"
+    "g": "人",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[VP  [OBJ 人]] 의 목적어다.",
+    "meaning": "사람을",
+    "background": "사자다.",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    },
    {
-    "g": "康"
+    "g": "送",
+    "pos": "동사",
+    "lemma": "送",
+    "pinyin": "sòng",
+    "kr_reading": "보낼 송",
+    "syntax": "[VP [V 送]] 서술어다.",
+    "meaning": "보냈으니",
+    "background": "송부다.",
+    "etymology": "辵을 뜻으로 해 물건을 보냄이다.",
+    "simplified": "送"
    },
    {
-    "g": "遣"
+    "g": "袁熙、",
+    "pos": "고유명사",
+    "lemma": "袁熙",
+    "pinyin": "Yuán Xī",
+    "kr_reading": "성 원, 빛날 희",
+    "syntax": "[VP  [OBJ 袁熙]] 의 목적어다.",
+    "meaning": "원희와",
+    "background": "둘째 아들이다.",
+    "etymology": "원소의 둘째 아들 성명이다.",
+    "simplified": "袁熙"
    },
    {
-    "g": "人"
+    "g": "袁尚",
+    "pos": "고유명사",
+    "lemma": "袁尚",
+    "pinyin": "Yuán Shàng",
+    "kr_reading": "성 원, 오히려 상",
+    "syntax": "[NP [MOD 袁尚] ] 를 꾸미는 관형어다.",
+    "meaning": "원상의",
+    "background": "셋째 아들이다.",
+    "etymology": "원소의 막내아들 성명이다.",
+    "simplified": "袁尚"
    },
    {
-    "g": "送"
+    "g": "首級",
+    "pos": "명사",
+    "lemma": "首級",
+    "pinyin": "shǒu jí",
+    "kr_reading": "머리 수, 등급 급",
+    "syntax": "[S [SUBJ 首級]] 주어다.",
+    "meaning": "수급이",
+    "background": "머리다.",
+    "etymology": "首: 머리털 있는 머리를 그린 글자다. 級: 糸와 及의 결합으로 차례며, 벤 머리를 세는 말이다.",
+    "simplified": "首级"
    },
    {
-    "g": "袁"
+    "g": "至，",
+    "pos": "동사",
+    "lemma": "至",
+    "pinyin": "zhì",
+    "kr_reading": "이를 지",
+    "syntax": "[VP [V 至]] 서술어다.",
+    "meaning": "이르렀다",
+    "background": "도착이다.",
+    "etymology": "화살이 땅에 날아와 꽂힌 모습을 그린 상형자이다. 화살촉이 땅에 닿아 멈춘 순간을 형상화하여 '이르다, 도달하다'라는 뜻을 나타낸 것으로 해석된다. 이후 공간적 도달뿐 아니라 시간적·서열적 도달, 즉 '어떤 시점이나 순서에 이르다'라는 뜻으로도 폭넓게 확장되어 쓰인다.",
+    "simplified": "至"
    },
    {
-    "g": "熙、"
+    "g": "眾",
+    "pos": "명사",
+    "lemma": "眾",
+    "pinyin": "zhòng",
+    "kr_reading": "무리 중",
+    "syntax": "[S [SUBJ 眾]] 주어다.",
+    "meaning": "무리가",
+    "background": "신하들이다.",
+    "etymology": "眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다.",
+    "simplified": "众"
    },
    {
-    "g": "袁"
+    "g": "皆",
+    "pos": "부사",
+    "lemma": "皆",
+    "pinyin": "jiē",
+    "kr_reading": "다 개",
+    "syntax": "[VP [ADV 皆] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "모두",
+    "background": "전부다.",
+    "etymology": "皆는 比와 白의 회의자로 《說文解字》(설문해자)에 '모두(俱詞)'로 풀이된다.",
+    "simplified": "皆"
    },
    {
-    "g": "尚"
-   },
-   {
-    "g": "首"
-   },
-   {
-    "g": "級"
-   },
-   {
-    "g": "至，"
-   },
-   {
-    "g": "眾"
-   },
-   {
-    "g": "皆"
-   },
-   {
-    "g": "大"
-   },
-   {
-    "g": "驚。"
+    "g": "大驚。",
+    "pos": "동사",
+    "lemma": "大驚",
+    "pinyin": "dà jīng",
+    "kr_reading": "큰 대, 놀랄 경",
+    "syntax": "[VP [V 大驚]] 서술어다.",
+    "meaning": "크게 놀랐다",
+    "background": "경악이다.",
+    "etymology": "大와 驚의 결합이다.",
+    "simplified": "大惊"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.255",
   "trans": "사자가 편지를 올렸다.",
   "words": [
    {
-    "g": "使"
+    "g": "使者",
+    "pos": "명사",
+    "lemma": "使者",
+    "pinyin": "shǐ zhě",
+    "kr_reading": "부릴 사, 놈 자",
+    "syntax": "[S [SUBJ 使者]] 주어다.",
+    "meaning": "사자가",
+    "background": "공손강의 사자다.",
+    "etymology": "使: 使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다. 者: 者는 문언 명사화 허사로 《說文解字》(설문해자)에 '구별하는 말(別事詞)'로 풀이된다.",
+    "simplified": "使者"
    },
    {
-    "g": "者"
+    "g": "呈上",
+    "pos": "동사",
+    "lemma": "呈上",
+    "pinyin": "chéng shàng",
+    "kr_reading": "드릴 정, 위 상",
+    "syntax": "[VP [V 呈上]] 서술어다.",
+    "meaning": "올렸다",
+    "background": "헌상이다.",
+    "etymology": "呈: 윗사람에게 바쳐 올림이다. 上: 기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다.",
+    "simplified": "呈上"
    },
    {
-    "g": "呈"
-   },
-   {
-    "g": "上"
-   },
-   {
-    "g": "書"
-   },
-   {
-    "g": "信。"
+    "g": "書信。",
+    "pos": "명사",
+    "lemma": "書信",
+    "pinyin": "shū xìn",
+    "kr_reading": "글 서, 믿을 신",
+    "syntax": "[VP  [OBJ 書信]] 의 목적어다.",
+    "meaning": "편지를",
+    "background": "서신이다.",
+    "etymology": "書: 書는 聿과 者의 형성자로 《說文解字》(설문해자)에 '쓰다(箸)'로 풀이된다. 信: 사람 인(亻)과 말씀 언(言)이 결합한 회의자이다.",
+    "simplified": "书信"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.256",
   "trans": "조조가 크게 웃으며 말하였다. \"과연 봉효의 짐작을 벗어나지 않았구나!\"",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "大"
+    "g": "大笑曰：「",
+    "pos": "동사",
+    "lemma": "大笑曰",
+    "pinyin": "dà xiào yuē",
+    "kr_reading": "큰 대, 웃음 소, 가로 왈",
+    "syntax": "[VP [V 大笑曰]] 서술어다.",
+    "meaning": "크게 웃으며 말했다",
+    "background": "웃음이다.",
+    "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 笑: 웃는 모양을 뜻하는 글자다.",
+    "simplified": "大笑曰"
    },
    {
-    "g": "笑"
+    "g": "果",
+    "pos": "부사",
+    "lemma": "果",
+    "pinyin": "guǒ",
+    "kr_reading": "과연 과",
+    "syntax": "[VP [ADV 果] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "\"과연",
+    "background": "예상대로다.",
+    "etymology": "果는 나무(木) 위 열매(田)의 상형자에서 결과·과연으로 확장되었다. 《說文解字》(설문해자)는 木實也로 풀이한다.",
+    "simplified": "果"
    },
    {
-    "g": "曰：「"
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "않았구나",
+    "background": "부정이다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
    },
    {
-    "g": "果"
+    "g": "出",
+    "pos": "동사",
+    "lemma": "出",
+    "pinyin": "chū",
+    "kr_reading": "날 출",
+    "syntax": "[VP [V 出]] 서술어다.",
+    "meaning": "벗어나지",
+    "background": "일치다.",
+    "etymology": "발(止)이 구덩이 밖으로 나가는 모양의 글자다.",
+    "simplified": "出"
    },
    {
-    "g": "不"
+    "g": "奉孝",
+    "pos": "고유명사",
+    "lemma": "奉孝",
+    "pinyin": "fèng xiào",
+    "kr_reading": "받들 봉, 효도 효",
+    "syntax": "[NP [MOD 奉孝] ] 를 꾸미는 관형어다.",
+    "meaning": "봉효의",
+    "background": "곽가다.",
+    "etymology": "奉: 두 손으로 받드는 모양이다. 孝: 노인(耂)을 자식(子)이 받드는 모양이다.",
+    "simplified": "奉孝"
    },
    {
-    "g": "出"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "奉"
-   },
-   {
-    "g": "孝"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "料！」"
+    "g": "料！」",
+    "pos": "동사",
+    "lemma": "料",
+    "pinyin": "liào",
+    "kr_reading": "헤아릴 료",
+    "syntax": "[VP  [OBJ 料]] 의 목적어다.",
+    "meaning": "헤아림을",
+    "background": "예측이다.",
+    "etymology": "米와 斗를 합해 쌀을 되질하여 헤아림이다.",
+    "simplified": "料"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.257",
   "trans": "온 사자에게 무거운 상을 내리고 공손강을 양평후 좌장군으로 봉하였다.",
   "words": [
    {
-    "g": "重"
+    "g": "重賞",
+    "pos": "동사",
+    "lemma": "重賞",
+    "pinyin": "zhòng shǎng",
+    "kr_reading": "무거울 중, 상줄 상",
+    "syntax": "[VP [V 重賞]] 서술어다.",
+    "meaning": "후히 상 주고",
+    "background": "포상이다.",
+    "etymology": "重: 사람이 무거운 자루를 진 모양의 글자로 ‘무겁다, 중대하다’를 뜻한다. 賞: 貝를 뜻으로 해 재물을 내림이다.",
+    "simplified": "重赏"
    },
    {
-    "g": "賞"
+    "g": "來使，",
+    "pos": "명사",
+    "lemma": "來使",
+    "pinyin": "lái shǐ",
+    "kr_reading": "올 래, 부릴 사",
+    "syntax": "[VP  [OBJ 來使]] 의 목적어다.",
+    "meaning": "온 사자에게",
+    "background": "사신이다.",
+    "etymology": "來: 來는 보리 이삭의 상형자에서 '오다'로 가차되었으며 Baxter-Sagart 상고음 *mə.rˤək으로 재구된다. 使: 使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다.",
+    "simplified": "来使"
    },
    {
-    "g": "來"
+    "g": "封",
+    "pos": "동사",
+    "lemma": "封",
+    "pinyin": "fēng",
+    "kr_reading": "봉할 봉",
+    "syntax": "[VP [V 封]] 서술어다.",
+    "meaning": "봉해",
+    "background": "책봉이다.",
+    "etymology": "封은 흙을 쌓아 경계를 짓는 회의자로 봉건 제후 임명을 뜻한다.",
+    "simplified": "封"
    },
    {
-    "g": "使，"
+    "g": "公孫康",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[VP  [OBJ 公孫康]] 의 목적어다.",
+    "meaning": "공손강을",
+    "background": "요동태수다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "封"
+    "g": "為",
+    "pos": "동사",
+    "lemma": "為",
+    "pinyin": "wèi",
+    "kr_reading": "할 위",
+    "syntax": "[VP [V 為]] 서술어다.",
+    "meaning": "삼았다",
+    "background": "임명이다.",
+    "etymology": "손으로 코끼리를 부리는 모양의 글자다. ‘~을 위하여’일 때는 거성 wèi로 읽는다.",
+    "simplified": "为"
    },
    {
-    "g": "公"
+    "g": "襄平侯",
+    "pos": "명사",
+    "lemma": "襄平侯",
+    "pinyin": "xiāng píng hóu",
+    "kr_reading": "도울 양, 평평할 평, 제후 후",
+    "syntax": "[VP  [OBJ 襄平侯]] 의 목적어다.",
+    "meaning": "양평후",
+    "background": "작위다.",
+    "etymology": "襄: 여기서는 지명 글자다. 平: 《說文解字》(설문해자)의 어기가 고르게 펴지는 지사·회의자에서 평정을 뜻한다.",
+    "simplified": "襄平侯"
    },
    {
-    "g": "孫"
-   },
-   {
-    "g": "康"
-   },
-   {
-    "g": "為"
-   },
-   {
-    "g": "襄"
-   },
-   {
-    "g": "平"
-   },
-   {
-    "g": "侯"
-   },
-   {
-    "g": "左"
-   },
-   {
-    "g": "將"
-   },
-   {
-    "g": "軍。"
+    "g": "左將軍。",
+    "pos": "명사",
+    "lemma": "左將軍",
+    "pinyin": "zuǒ jiāng jūn",
+    "kr_reading": "왼 좌, 장수 장, 군사 군",
+    "syntax": "[VP  [OBJ 左將軍]] 의 목적어다.",
+    "meaning": "좌장군으로",
+    "background": "장군 칭호다.",
+    "etymology": "左는 왼손이고 將軍은 군사 통수관이다. 《說文解字》(설문해자)는 左를 手相左助也로 풀이한다.",
+    "simplified": "左将军"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.258",
   "trans": "관원들이 물었다. \"어찌하여 봉효의 짐작을 벗어나지 않았다고 하십니까?\"",
   "words": [
    {
-    "g": "眾"
+    "g": "眾官",
+    "pos": "명사",
+    "lemma": "眾官",
+    "pinyin": "zhòng guān",
+    "kr_reading": "무리 중, 벼슬 관",
+    "syntax": "[S [SUBJ 眾官]] 주어다.",
+    "meaning": "여러 관리가",
+    "background": "신하들이다.",
+    "etymology": "眾: 眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다. 官: 집(宀) 아래 군대의 주둔지를 뜻하는 글자가 있는 모양으로 관청을 뜻한다.",
+    "simplified": "众官"
    },
    {
-    "g": "官"
+    "g": "問曰；「",
+    "pos": "동사",
+    "lemma": "問曰",
+    "pinyin": "wèn yuē",
+    "kr_reading": "물을 문, 가로 왈",
+    "syntax": "[VP [V 問曰]] 서술어다.",
+    "meaning": "물어 말했다",
+    "background": "질문이다.",
+    "etymology": "問과 曰의 결합이다.",
+    "simplified": "问曰"
    },
    {
-    "g": "問"
+    "g": "何為",
+    "pos": "부사",
+    "lemma": "何為",
+    "pinyin": "hé wéi",
+    "kr_reading": "어찌 하, 할 위",
+    "syntax": "[VP [ADV 何為] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "\"어찌하여",
+    "background": "의문이다.",
+    "etymology": "何는 의문사이고 為는 하다·위하다이다. 《說文解字》(설문해자)는 何를 儋也로 풀이한다.",
+    "simplified": "何为"
    },
    {
-    "g": "曰；「"
+    "g": "不出",
+    "pos": "동사",
+    "lemma": "不出",
+    "pinyin": "bù chū",
+    "kr_reading": "아니 불, 날 출",
+    "syntax": "[VP [V 不出]] 서술어다.",
+    "meaning": "벗어나지 않았다는 것입니까",
+    "background": "일치다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 出: 발(止)이 구덩이 밖으로 나가는 모양의 글자다.",
+    "simplified": "不出"
    },
    {
-    "g": "何"
+    "g": "奉孝之",
+    "pos": "고유명사",
+    "lemma": "奉孝之",
+    "pinyin": "fèng xiào zhī",
+    "kr_reading": "받들 봉, 효도 효, 갈 지",
+    "syntax": "[NP [MOD 奉孝之] ] 를 꾸미는 관형어다.",
+    "meaning": "봉효의",
+    "background": "곽가다.",
+    "etymology": "奉: 두 손으로 받드는 모양이다. 孝: 노인(耂)을 자식(子)이 받드는 모양이다.",
+    "simplified": "奉孝之"
    },
    {
-    "g": "為"
-   },
-   {
-    "g": "不"
-   },
-   {
-    "g": "出"
-   },
-   {
-    "g": "奉"
-   },
-   {
-    "g": "孝"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "所"
-   },
-   {
-    "g": "料？」"
+    "g": "所料？」",
+    "pos": "명사",
+    "lemma": "所料",
+    "pinyin": "suǒ liào",
+    "kr_reading": "바 소, 헤아릴 료",
+    "syntax": "[VP  [OBJ 所料]] 의 목적어다.",
+    "meaning": "헤아린 바를",
+    "background": "예측이다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 料: 米와 斗를 합해 쌀을 되질하여 헤아림이다.",
+    "simplified": "所料"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.259",
   "trans": "조조는 마침내 곽가의 편지를 꺼내 보여 주었다.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조는",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "遂"
+    "g": "遂",
+    "pos": "부사",
+    "lemma": "遂",
+    "pinyin": "suì",
+    "kr_reading": "드디어 수",
+    "syntax": "[VP [ADV 遂] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "마침내",
+    "background": "이에다.",
+    "etymology": "辵을 뜻으로 해 앞으로 나아감에서 ‘마침내’가 되었다.",
+    "simplified": "遂"
    },
    {
-    "g": "出"
+    "g": "出",
+    "pos": "동사",
+    "lemma": "出",
+    "pinyin": "chū",
+    "kr_reading": "날 출",
+    "syntax": "[VP [V 出]] 서술어다.",
+    "meaning": "꺼내",
+    "background": "제시다.",
+    "etymology": "발(止)이 구덩이 밖으로 나가는 모양의 글자다.",
+    "simplified": "出"
    },
    {
-    "g": "郭"
+    "g": "郭嘉",
+    "pos": "고유명사",
+    "lemma": "郭嘉",
+    "pinyin": "Guō Jiā",
+    "kr_reading": "성 곽, 아름다울 가",
+    "syntax": "[NP [MOD 郭嘉] ] 를 꾸미는 관형어다.",
+    "meaning": "곽가의",
+    "background": "모사다.",
+    "etymology": "조조의 모사다.",
+    "simplified": "郭嘉"
    },
    {
-    "g": "嘉"
+    "g": "書",
+    "pos": "동사",
+    "lemma": "書",
+    "pinyin": "shū",
+    "kr_reading": "글 서",
+    "syntax": "[VP  [OBJ 書]] 의 목적어다.",
+    "meaning": "편지를",
+    "background": "서신이다.",
+    "etymology": "書는 聿과 者의 형성자로 《說文解字》(설문해자)에 '쓰다(箸)'로 풀이된다.",
+    "simplified": "书"
    },
    {
-    "g": "書"
+    "g": "以",
+    "pos": "접속사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[ConjP [C 以]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "그로써",
+    "background": "목적을 잇는다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
    },
    {
-    "g": "以"
-   },
-   {
-    "g": "示"
-   },
-   {
-    "g": "之。"
+    "g": "示之。",
+    "pos": "동사",
+    "lemma": "示之",
+    "pinyin": "shì zhī",
+    "kr_reading": "보일 시, 갈 지",
+    "syntax": "[VP [V 示之]] 서술어다.",
+    "meaning": "그것을 보였다",
+    "background": "공개다.",
+    "etymology": "示: 제단을 본뜬 글자에서 ‘보이다’가 되었다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "示之"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.260",
   "trans": "편지의 대략은 이러하였다.",
   "words": [
    {
-    "g": "書"
+    "g": "書",
+    "pos": "동사",
+    "lemma": "書",
+    "pinyin": "shū",
+    "kr_reading": "글 서",
+    "syntax": "[S [SUBJ 書]] 주어다.",
+    "meaning": "편지를",
+    "background": "서신이다.",
+    "etymology": "書는 聿과 者의 형성자로 《說文解字》(설문해자)에 '쓰다(箸)'로 풀이된다.",
+    "simplified": "书"
    },
    {
-    "g": "略"
-   },
-   {
-    "g": "曰："
+    "g": "略曰：",
+    "pos": "동사",
+    "lemma": "略曰",
+    "pinyin": "lüè yuē",
+    "kr_reading": "대략 략, 가로 왈",
+    "syntax": "[VP [V 略曰]] 서술어다.",
+    "meaning": "간추려 말하면",
+    "background": "요약이다.",
+    "etymology": "略: 《說文解字》(설문해자)는 田과 各의 형성자로 밭 경계를 다스림에서 '대략'으로 파생되었다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "略曰"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.261",
   "trans": "이제 원희와 원상이 요동으로 의탁하러 갔다고 들었으니 명공께서는 결코 군사를 보내셔서는 안 됩니다.",
   "words": [
    {
-    "g": "今"
+    "g": "今",
+    "pos": "명사",
+    "lemma": "今",
+    "pinyin": "jīn",
+    "kr_reading": "이제 금",
+    "syntax": "[NP [ADV 今]] 때를 나타내는 말이다.",
+    "meaning": "\"지금",
+    "background": "현재다.",
+    "etymology": "今은 亼(모이다)과 𠃌의 결합으로 《說文解字》(설문해자)에 '지금(是時)'이라 풀이된다. Baxter-Sagart 상고음 *[k]r[ə]m으로 재구된다.",
+    "simplified": "今"
    },
    {
-    "g": "聞"
+    "g": "聞",
+    "pos": "동사",
+    "lemma": "聞",
+    "pinyin": "wén",
+    "kr_reading": "들을 문",
+    "syntax": "[VP [V 聞]] 서술어다.",
+    "meaning": "들으니",
+    "background": "전문이다.",
+    "etymology": "聞은 耳(귀)와 門의 형성자이다. 《說文解字》(설문해자)에 '소리를 알음(知聲也)'이라 풀이된다.",
+    "simplified": "闻"
    },
    {
-    "g": "袁"
+    "g": "袁熙、",
+    "pos": "고유명사",
+    "lemma": "袁熙",
+    "pinyin": "Yuán Xī",
+    "kr_reading": "성 원, 빛날 희",
+    "syntax": "[S [SUBJ 袁熙]] 주어다.",
+    "meaning": "원희와",
+    "background": "둘째 아들이다.",
+    "etymology": "원소의 둘째 아들 성명이다.",
+    "simplified": "袁熙"
    },
    {
-    "g": "熙、"
+    "g": "袁尚",
+    "pos": "고유명사",
+    "lemma": "袁尚",
+    "pinyin": "Yuán Shàng",
+    "kr_reading": "성 원, 오히려 상",
+    "syntax": "[S [SUBJ 袁尚]] 주어다.",
+    "meaning": "원상이",
+    "background": "셋째 아들이다.",
+    "etymology": "원소의 막내아들 성명이다.",
+    "simplified": "袁尚"
    },
    {
-    "g": "袁"
+    "g": "往",
+    "pos": "동사",
+    "lemma": "往",
+    "pinyin": "wǎng",
+    "kr_reading": "갈 왕",
+    "syntax": "[VP [V 往]] 서술어다.",
+    "meaning": "가서",
+    "background": "이동이다.",
+    "etymology": "彳을 뜻으로 해 어디로 감이다.",
+    "simplified": "往"
    },
    {
-    "g": "尚"
+    "g": "投",
+    "pos": "동사",
+    "lemma": "投",
+    "pinyin": "tóu",
+    "kr_reading": "향할 투",
+    "syntax": "[VP [V 投]] 서술어다.",
+    "meaning": "의탁했다니",
+    "background": "귀의다.",
+    "etymology": "投는 手와 殳의 형성자이다. 《說文解字》(설문해자)에 던짐에서 몸을 의탁해 향함으로 확장되었다.",
+    "simplified": "投"
    },
    {
-    "g": "往"
+    "g": "遼東，",
+    "pos": "고유명사",
+    "lemma": "遼東",
+    "pinyin": "liáo dōng",
+    "kr_reading": "멀 료, 동녘 동",
+    "syntax": "[VP  [OBJ 遼東]] 의 목적어다.",
+    "meaning": "요동에",
+    "background": "지명이다.",
+    "etymology": "遼: 遼는 辵과 尞의 형성자이다. 東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다.",
+    "simplified": "辽东"
    },
    {
-    "g": "投"
+    "g": "明公",
+    "pos": "명사",
+    "lemma": "明公",
+    "pinyin": "míng gōng",
+    "kr_reading": "밝을 명, 공 공",
+    "syntax": "[S [SUBJ 明公]] 주어다.",
+    "meaning": "밝으신 공께서는",
+    "background": "조조다.",
+    "etymology": "明은 日과 月의 회의자로 밝음을, 公은 존칭을 뜻한다.",
+    "simplified": "明公"
    },
    {
-    "g": "遼"
+    "g": "切",
+    "pos": "부사",
+    "lemma": "切",
+    "pinyin": "qiè",
+    "kr_reading": "간절할 절",
+    "syntax": "[VP [ADV 切] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "절대로",
+    "background": "강한 금지다.",
+    "etymology": "절대로라는 강조의 뜻으로 쓴다.",
+    "simplified": "切"
    },
    {
-    "g": "東，"
+    "g": "不可",
+    "pos": "부사",
+    "lemma": "不可",
+    "pinyin": "bùkě",
+    "kr_reading": "아니 불, 옳을 가",
+    "syntax": "[VP [ADV 不可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "마십시오",
+    "background": "금지다.",
+    "etymology": "不과 可의 결합으로 문언문에서 불가·금지를 나타낸다. Schuessler는 不을 *pə로 재구한다.",
+    "simplified": "不可"
    },
    {
-    "g": "明"
-   },
-   {
-    "g": "公"
-   },
-   {
-    "g": "切"
-   },
-   {
-    "g": "不"
-   },
-   {
-    "g": "可"
-   },
-   {
-    "g": "加"
-   },
-   {
-    "g": "兵。"
+    "g": "加兵。",
+    "pos": "동사",
+    "lemma": "加兵",
+    "pinyin": "jiā bīng",
+    "kr_reading": "더할 가, 병사 병",
+    "syntax": "[VP [V 加兵]] 서술어다.",
+    "meaning": "군사를 더하지",
+    "background": "공격이다.",
+    "etymology": "加: 加는 力(힘)과 口(입)의 회의자로 힘을 더하다를 뜻한다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "加兵"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.262",
   "trans": "공손강은 오래도록 원씨에게 삼켜질까 두려워하였으니 두 원씨가 의탁하러 가면 반드시 의심할 것입니다.",
   "words": [
    {
-    "g": "公"
+    "g": "公孫康",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[S [SUBJ 公孫康]] 주어다.",
+    "meaning": "공손강은",
+    "background": "요동태수다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "孫"
+    "g": "久",
+    "pos": "부사",
+    "lemma": "久",
+    "pinyin": "jiǔ",
+    "kr_reading": "오랠 구",
+    "syntax": "[VP [ADV 久] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "오래",
+    "background": "긴 시간이다.",
+    "etymology": "사람이 뒤에서 지팡이나 물건에 기대어 오래 서 있는 모습을 그린 상형자로 추정되며, 여기서 '시간이 오래 지속되다'라는 뜻이 파생되었다.",
+    "simplified": "久"
    },
    {
-    "g": "康"
+    "g": "畏",
+    "pos": "동사",
+    "lemma": "畏",
+    "pinyin": "wèi",
+    "kr_reading": "두려워할 외",
+    "syntax": "[VP [V 畏]] 서술어다.",
+    "meaning": "두려워했으니",
+    "background": "공포다.",
+    "etymology": "귀신 머리를 한 것이 몽둥이를 든 모양이다.",
+    "simplified": "畏"
    },
    {
-    "g": "久"
+    "g": "袁氏",
+    "pos": "고유명사",
+    "lemma": "袁氏",
+    "pinyin": "Yuán shì",
+    "kr_reading": "성 원, 성씨 씨",
+    "syntax": "[S [SUBJ 袁氏]] 주어다.",
+    "meaning": "원씨가",
+    "background": "원소의 가문이다.",
+    "etymology": "袁: 옷이 긴 모양이며 성씨로 쓴다. 氏: 씨족을 나타내는 글자다.",
+    "simplified": "袁氏"
    },
    {
-    "g": "畏"
+    "g": "吞併，",
+    "pos": "동사",
+    "lemma": "吞併",
+    "pinyin": "tūn bìng",
+    "kr_reading": "삼킬 탄, 아우를 병",
+    "syntax": "[VP [V 吞併]] 서술어다.",
+    "meaning": "삼켜 합칠 것을",
+    "background": "병탄이다.",
+    "etymology": "吞: 口를 뜻으로, 天을 소리로 해 통째로 삼킴이다. 併: 人을 뜻으로, 幷을 소리로 해 나란히 합침이다.",
+    "simplified": "吞并"
    },
    {
-    "g": "袁"
+    "g": "二袁",
+    "pos": "고유명사",
+    "lemma": "二袁",
+    "pinyin": "èr Yuán",
+    "kr_reading": "두 이, 성 원",
+    "syntax": "[S [SUBJ 二袁]] 주어다.",
+    "meaning": "두 원씨가",
+    "background": "희와 상이다.",
+    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 袁: 옷이 긴 모양이며 성씨로 쓴다.",
+    "simplified": "二袁"
    },
    {
-    "g": "氏"
+    "g": "往投",
+    "pos": "동사",
+    "lemma": "往投",
+    "pinyin": "wǎng tóu",
+    "kr_reading": "갈 왕, 향할 투",
+    "syntax": "[VP [V 往投]] 서술어다.",
+    "meaning": "가서 의탁하면",
+    "background": "귀의다.",
+    "etymology": "往: 彳을 뜻으로 해 어디로 감이다. 投: 投는 手와 殳의 형성자이다.",
+    "simplified": "往投"
    },
    {
-    "g": "吞"
+    "g": "必",
+    "pos": "부사",
+    "lemma": "必",
+    "pinyin": "bì",
+    "kr_reading": "반드시 필",
+    "syntax": "[VP [ADV 必] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "반드시",
+    "background": "확실이다.",
+    "etymology": "본래 마음 심(心)과 관련된 갈라진 나무 모양이 합쳐진 글자로 보는 설이 있으며, 이후 '반드시, 틀림없이'라는 확신의 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "必"
    },
    {
-    "g": "併，"
-   },
-   {
-    "g": "二"
-   },
-   {
-    "g": "袁"
-   },
-   {
-    "g": "往"
-   },
-   {
-    "g": "投"
-   },
-   {
-    "g": "必"
-   },
-   {
-    "g": "疑。"
+    "g": "疑。",
+    "pos": "동사",
+    "lemma": "疑",
+    "pinyin": "yí",
+    "kr_reading": "의심할 의",
+    "syntax": "[VP [V 疑]] 서술어다.",
+    "meaning": "의심할 것입니다",
+    "background": "의심이다.",
+    "etymology": "망설이는 사람의 모양이다.",
+    "simplified": "疑"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.263",
   "trans": "만약 군사로 치면 반드시 힘을 합쳐 맞설 것이니 급히 함락시킬 수 없고, 느긋하게 두면 공손강과 원씨는 반드시 저희끼리 서로 도모할 것이니 형세가 그러합니다.",
   "words": [
    {
-    "g": "若"
+    "g": "若",
+    "pos": "접속사",
+    "lemma": "若",
+    "pinyin": "ruò",
+    "kr_reading": "같을 약",
+    "syntax": "[ConjP [C 若]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "만약",
+    "background": "가정이다.",
+    "etymology": "머리를 빗는 사람 모양이라는 글자로 ‘같다, 만약’의 뜻으로 쓴다.",
+    "simplified": "若"
    },
    {
-    "g": "以"
+    "g": "以兵",
+    "pos": "부사",
+    "lemma": "以兵",
+    "pinyin": "yǐ bīng",
+    "kr_reading": "써 이, 병사 병",
+    "syntax": "[VP [ADV 以兵] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "군사로써",
+    "background": "병력으로다.",
+    "etymology": "以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "以兵"
    },
    {
-    "g": "兵"
+    "g": "擊之，",
+    "pos": "동사",
+    "lemma": "擊之",
+    "pinyin": "jī zhī",
+    "kr_reading": "칠 격, 갈 지",
+    "syntax": "[VP [V 擊之]] 서술어다.",
+    "meaning": "그를 치면",
+    "background": "공격이다.",
+    "etymology": "擊: 手를 뜻으로, 毄를 소리로 한 글자로 ‘치다’를 뜻한다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "击之"
    },
    {
-    "g": "擊"
+    "g": "必",
+    "pos": "부사",
+    "lemma": "必",
+    "pinyin": "bì",
+    "kr_reading": "반드시 필",
+    "syntax": "[VP [ADV 必] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "반드시",
+    "background": "확실이다.",
+    "etymology": "본래 마음 심(心)과 관련된 갈라진 나무 모양이 합쳐진 글자로 보는 설이 있으며, 이후 '반드시, 틀림없이'라는 확신의 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "必"
    },
    {
-    "g": "之，"
+    "g": "併力",
+    "pos": "동사",
+    "lemma": "併力",
+    "pinyin": "bìng lì",
+    "kr_reading": "아우를 병, 힘 력",
+    "syntax": "[VP [V 併力]] 서술어다.",
+    "meaning": "힘을 합쳐",
+    "background": "협력이다.",
+    "etymology": "併: 人을 뜻으로, 幷을 소리로 해 나란히 합침이다. 力: 力은 쟁기(보습)를 본뜬 상형자로 농경의 힘에서 역량으로 의미가 넓어졌다.",
+    "simplified": "并力"
    },
    {
-    "g": "必"
+    "g": "迎敵，",
+    "pos": "동사",
+    "lemma": "迎敵",
+    "pinyin": "yíng dí",
+    "kr_reading": "맞을 영, 대적할 적",
+    "syntax": "[VP [V 迎敵]] 서술어다.",
+    "meaning": "맞서 싸워",
+    "background": "응전이다.",
+    "etymology": "迎: 《說文解字》(설문해자)는 辵과 卬의 형성자로 마주 나아가 맞이함을 뜻한다. 敵: 敵은 攴과 啇(성부)의 형성자로 맞서다·적을 뜻한다.",
+    "simplified": "迎敌"
    },
    {
-    "g": "併"
+    "g": "急",
+    "pos": "부사",
+    "lemma": "急",
+    "pinyin": "jí",
+    "kr_reading": "급할 급",
+    "syntax": "[VP [ADV 急] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "급해도",
+    "background": "서두름이다.",
+    "etymology": "마음 심(心)과 미칠 급(及)이 결합한 형성자이다. 무언가에 뒤쫓기듯 마음이 조급하게 다그쳐지는 상태에서 '급하다, 다급하다'라는 뜻이 나왔다. 及이 '뒤에서 손이 미치다'라는 뜻을 담고 있다는 점에서, 시간이나 위험이 코앞까지 닥쳐온 절박함이 이 글자에 함께 담겨 있다고 볼 수 있다.",
+    "simplified": "急"
    },
    {
-    "g": "力"
+    "g": "不可",
+    "pos": "부사",
+    "lemma": "不可",
+    "pinyin": "bùkě",
+    "kr_reading": "아니 불, 옳을 가",
+    "syntax": "[VP [ADV 不可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "수 없습니다",
+    "background": "불가다.",
+    "etymology": "不과 可의 결합으로 문언문에서 불가·금지를 나타낸다. Schuessler는 不을 *pə로 재구한다.",
+    "simplified": "不可"
    },
    {
-    "g": "迎"
+    "g": "下；",
+    "pos": "동사",
+    "lemma": "下",
+    "pinyin": "xià",
+    "kr_reading": "아래 하",
+    "syntax": "[VP [V 下]] 서술어다.",
+    "meaning": "함락할",
+    "background": "함락이다.",
+    "etymology": "기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 하편을 가리키기도 한다.",
+    "simplified": "下"
    },
    {
-    "g": "敵，"
+    "g": "若",
+    "pos": "접속사",
+    "lemma": "若",
+    "pinyin": "ruò",
+    "kr_reading": "같을 약",
+    "syntax": "[ConjP [C 若]] 앞뒤를 잇는 접속 성분이다.",
+    "meaning": "만약",
+    "background": "가정이다.",
+    "etymology": "머리를 빗는 사람 모양이라는 글자로 ‘같다, 만약’의 뜻으로 쓴다.",
+    "simplified": "若"
    },
    {
-    "g": "急"
+    "g": "緩之，",
+    "pos": "동사",
+    "lemma": "緩之",
+    "pinyin": "huǎn zhī",
+    "kr_reading": "느릴 완, 갈 지",
+    "syntax": "[VP [V 緩之]] 서술어다.",
+    "meaning": "늦추면",
+    "background": "지연이다.",
+    "etymology": "緩: 糸를 뜻으로 해 실이 늘어짐에서 느슨하고 느림을 뜻한다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "缓之"
    },
    {
-    "g": "不"
+    "g": "公孫康、",
+    "pos": "고유명사",
+    "lemma": "公孫康",
+    "pinyin": "Gōngsūn Kāng",
+    "kr_reading": "공평할 공, 손자 손, 편안할 강",
+    "syntax": "[S [SUBJ 公孫康]] 주어다.",
+    "meaning": "공손강과",
+    "background": "요동태수다.",
+    "etymology": "요동태수 공손도의 아들 성명이다.",
+    "simplified": "公孙康"
    },
    {
-    "g": "可"
+    "g": "袁氏",
+    "pos": "고유명사",
+    "lemma": "袁氏",
+    "pinyin": "Yuán shì",
+    "kr_reading": "성 원, 성씨 씨",
+    "syntax": "[S [SUBJ 袁氏]] 주어다.",
+    "meaning": "원씨는",
+    "background": "원소의 가문이다.",
+    "etymology": "袁: 옷이 긴 모양이며 성씨로 쓴다. 氏: 씨족을 나타내는 글자다.",
+    "simplified": "袁氏"
    },
    {
-    "g": "下；"
+    "g": "必",
+    "pos": "부사",
+    "lemma": "必",
+    "pinyin": "bì",
+    "kr_reading": "반드시 필",
+    "syntax": "[VP [ADV 必] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "반드시",
+    "background": "확실이다.",
+    "etymology": "본래 마음 심(心)과 관련된 갈라진 나무 모양이 합쳐진 글자로 보는 설이 있으며, 이후 '반드시, 틀림없이'라는 확신의 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "必"
    },
    {
-    "g": "若"
+    "g": "自",
+    "pos": "부사",
+    "lemma": "自",
+    "pinyin": "zì",
+    "kr_reading": "스스로 자",
+    "syntax": "[VP [ADV 自] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "스스로",
+    "background": "저절로다.",
+    "etymology": "사람의 코를 정면에서 그린 상형자이다. 옛사람들이 자기 자신을 가리킬 때 흔히 자기 코를 손으로 가리켰던 습관에서 '스스로, 자기'라는 뜻이 나왔다고 전해진다. 이후 그 지시 대상이 사물이나 사건의 출발점으로 확장되어 '~로부터'라는 개사로도 널리 쓰이게 되었다.",
+    "simplified": "自"
    },
    {
-    "g": "緩"
+    "g": "相圖，",
+    "pos": "동사",
+    "lemma": "相圖",
+    "pinyin": "Xiàng tú",
+    "kr_reading": "서로 상, 그림 도",
+    "syntax": "[VP [V 相圖]] 서술어다.",
+    "meaning": "서로 도모할 것이니",
+    "background": "내분이다.",
+    "etymology": "相: 패국의 현 이름이다. 圖: 《說文解字》(설문해자)는 囗(둘레)와 啚의 회의자로 지도를 그리며 계획함에서 '도모하다'로 확장되었다.",
+    "simplified": "相图"
    },
    {
-    "g": "之，"
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[NP [MOD 其] ] 를 꾸미는 관형어다.",
+    "meaning": "그",
+    "background": "지시다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
    },
    {
-    "g": "公"
+    "g": "勢",
+    "pos": "명사",
+    "lemma": "勢",
+    "pinyin": "shì",
+    "kr_reading": "기세 세",
+    "syntax": "[S [SUBJ 勢]] 주어다.",
+    "meaning": "형세가",
+    "background": "추세다.",
+    "etymology": "《說文解字》(설문해자)는 力과 埶의 형성자로 성대한 힘과 기세를 뜻한다. 《廣韻》(광운)은 거성 祭운에 둔다.",
+    "simplified": "势"
    },
    {
-    "g": "孫"
-   },
-   {
-    "g": "康、"
-   },
-   {
-    "g": "袁"
-   },
-   {
-    "g": "氏"
-   },
-   {
-    "g": "必"
-   },
-   {
-    "g": "自"
-   },
-   {
-    "g": "相"
-   },
-   {
-    "g": "圖，"
-   },
-   {
-    "g": "其"
-   },
-   {
-    "g": "勢"
-   },
-   {
-    "g": "然"
-   },
-   {
-    "g": "也。"
+    "g": "然也。",
+    "pos": "동사",
+    "lemma": "然也",
+    "pinyin": "rán yě",
+    "kr_reading": "그러할 연, 어조사 야",
+    "syntax": "[NP [HEAD 然也]] 명사 성분이다.",
+    "meaning": "그러합니다",
+    "background": "판단을 맺는다.",
+    "etymology": "然: 然은 肉(고기)·犬(개)·火(불)의 회의자로 본래 '굽다'였으나 '그러하다·옳게 여기다'로 가차되었다. 也: 也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "然也"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.264",
   "trans": "모두 펄쩍 뛰며 훌륭하다고 칭찬하였다.",
   "words": [
    {
-    "g": "眾"
+    "g": "眾",
+    "pos": "명사",
+    "lemma": "眾",
+    "pinyin": "zhòng",
+    "kr_reading": "무리 중",
+    "syntax": "[S [SUBJ 眾]] 주어다.",
+    "meaning": "무리가",
+    "background": "신하들이다.",
+    "etymology": "眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다.",
+    "simplified": "众"
    },
    {
-    "g": "皆"
+    "g": "皆",
+    "pos": "부사",
+    "lemma": "皆",
+    "pinyin": "jiē",
+    "kr_reading": "다 개",
+    "syntax": "[VP [ADV 皆] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "모두",
+    "background": "전부다.",
+    "etymology": "皆는 比와 白의 회의자로 《說文解字》(설문해자)에 '모두(俱詞)'로 풀이된다.",
+    "simplified": "皆"
    },
    {
-    "g": "踴"
+    "g": "踴躍",
+    "pos": "동사",
+    "lemma": "踴躍",
+    "pinyin": "yǒng yuè",
+    "kr_reading": "뛸 용, 뛸 약",
+    "syntax": "[VP [V 踴躍]] 서술어다.",
+    "meaning": "뛸 듯이 기뻐하며",
+    "background": "환희다.",
+    "etymology": "踴: 足을 뜻으로, 勇을 소리로 해 솟구쳐 뜀이다. 躍: 足을 뜻으로 해 뛰어오름이다.",
+    "simplified": "踊跃"
    },
    {
-    "g": "躍"
-   },
-   {
-    "g": "稱"
-   },
-   {
-    "g": "善。"
+    "g": "稱善。",
+    "pos": "동사",
+    "lemma": "稱善",
+    "pinyin": "chēng shàn",
+    "kr_reading": "일컬을 칭, 착할 선",
+    "syntax": "[VP [V 稱善]] 서술어다.",
+    "meaning": "좋다고 칭찬했다",
+    "background": "찬동이다.",
+    "etymology": "稱: 稱은 禾와 爯의 형성자이다. 善: 羊과 言이 합쳐진 자형에서 ‘좋음’을 뜻한다.",
+    "simplified": "称善"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.265",
   "trans": "조조는 관원들을 이끌고 다시 곽가의 영전에 제사를 차렸다. 곽가가 죽은 나이는 서른여덟 살이었다.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "引"
+    "g": "引",
+    "pos": "동사",
+    "lemma": "引",
+    "pinyin": "yǐn",
+    "kr_reading": "이끌 인",
+    "syntax": "[VP [V 引]] 서술어다.",
+    "meaning": "이끌고",
+    "background": "인솔이다.",
+    "etymology": "引은 弓과 丨의 회의자로 활시위를 당겨 엶에서 이끌다로 확장되었다. 《說文解字》(설문해자)에 활을 당겨 엶(開弓也)으로 풀이된다.",
+    "simplified": "引"
    },
    {
-    "g": "眾"
+    "g": "眾官",
+    "pos": "명사",
+    "lemma": "眾官",
+    "pinyin": "zhòng guān",
+    "kr_reading": "무리 중, 벼슬 관",
+    "syntax": "[VP  [OBJ 眾官]] 의 목적어다.",
+    "meaning": "여러 관리를",
+    "background": "신하들이다.",
+    "etymology": "眾: 眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다. 官: 집(宀) 아래 군대의 주둔지를 뜻하는 글자가 있는 모양으로 관청을 뜻한다.",
+    "simplified": "众官"
    },
    {
-    "g": "官"
+    "g": "復",
+    "pos": "부사",
+    "lemma": "復",
+    "pinyin": "fù",
+    "kr_reading": "다시 부",
+    "syntax": "[VP [ADV 復] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "다시",
+    "background": "거듭이다.",
+    "etymology": "復은 彳과 复의 형성자이다. 《說文解字》(설문해자)에 '갔던 길을 돌아옴(往來也)'에서 다시의 부사로 파생되었다.",
+    "simplified": "复"
    },
    {
-    "g": "復"
+    "g": "設祭",
+    "pos": "동사",
+    "lemma": "設祭",
+    "pinyin": "shè jì",
+    "kr_reading": "베풀 설, 제사 제",
+    "syntax": "[VP [V 設祭]] 서술어다.",
+    "meaning": "제사를 베풀었다",
+    "background": "제례다.",
+    "etymology": "設: 設은 言과 殳의 회의자로 《說文解字》(설문해자)에 '베풀어 세우다(施陳)'로 풀이된다. 祭: 고기(肉)를 손(又)으로 들어 제단(示)에 올리는 모양이다.",
+    "simplified": "设祭"
    },
    {
-    "g": "設"
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에서",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
    },
    {
-    "g": "祭"
+    "g": "郭嘉",
+    "pos": "고유명사",
+    "lemma": "郭嘉",
+    "pinyin": "Guō Jiā",
+    "kr_reading": "성 곽, 아름다울 가",
+    "syntax": "[NP [MOD 郭嘉] ] 를 꾸미는 관형어다.",
+    "meaning": "곽가의",
+    "background": "모사다.",
+    "etymology": "조조의 모사다.",
+    "simplified": "郭嘉"
    },
    {
-    "g": "於"
+    "g": "靈前，",
+    "pos": "명사",
+    "lemma": "靈前",
+    "pinyin": "Líng qián",
+    "kr_reading": "신령 령, 앞 전",
+    "syntax": "[VP  [OBJ 靈前]] 의 목적어다.",
+    "meaning": "영전에",
+    "background": "영좌다.",
+    "etymology": "靈: 후한 영제를 이른다. 前: 발(止)이 배(舟) 위에 있는 모양에서 나아감을 뜻했고 ‘앞’이 되었다.",
+    "simplified": "灵前"
    },
    {
-    "g": "郭"
+    "g": "亡年",
+    "pos": "명사",
+    "lemma": "亡年",
+    "pinyin": "wáng nián",
+    "kr_reading": "망할 망, 해 년",
+    "syntax": "[S [SUBJ 亡年]] 주어다.",
+    "meaning": "죽은 나이가",
+    "background": "향년이다.",
+    "etymology": "亡: 사람이 가려져 사라지는 모양에서 도망과 멸망을 뜻한다. 年: 벼 화(禾)와 사람 인(人)이 결합한 형성자이다.",
+    "simplified": "亡年"
    },
    {
-    "g": "嘉"
-   },
-   {
-    "g": "靈"
-   },
-   {
-    "g": "前，"
-   },
-   {
-    "g": "亡"
-   },
-   {
-    "g": "年"
-   },
-   {
-    "g": "三"
-   },
-   {
-    "g": "十"
-   },
-   {
-    "g": "八"
-   },
-   {
-    "g": "歲。"
+    "g": "三十八歲。",
+    "pos": "명사",
+    "lemma": "三十八歲",
+    "pinyin": "sān shí bā suì",
+    "kr_reading": "석 삼, 열 십, 여덟 팔, 해 세",
+    "syntax": "[NP [HEAD 三十八歲]] 명사 성분이다.",
+    "meaning": "서른여덟 살이었다",
+    "background": "나이다.",
+    "etymology": "三: 《說文解字》(설문해자)는 하늘·땅·사람의 셋을 세 가로획으로 그린 지사자로 풀이한다. 十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
+    "simplified": "三十八岁"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.266",
   "trans": "조조를 따라 싸운 지 열한 해 동안 기이한 공을 많이 세웠다.",
   "words": [
    {
-    "g": "從"
+    "g": "從征",
+    "pos": "동사",
+    "lemma": "從征",
+    "pinyin": "cóng zhēng",
+    "kr_reading": "좇을 종, 칠 정",
+    "syntax": "[VP [V 從征]] 서술어다.",
+    "meaning": "정벌을 따른 지",
+    "background": "종군이다.",
+    "etymology": "從: 두 사람(人人)이 앞뒤로 나란히 뒤따라가는 모습을 그린 회의자이다. 征: 彳과 正의 결합으로, 正(성읍을 향해 발이 나아감)에 길의 뜻을 더한 글자다.",
+    "simplified": "从征"
    },
    {
-    "g": "征"
+    "g": "十有一年，",
+    "pos": "명사",
+    "lemma": "十有一年",
+    "pinyin": "shí yǒu yī nián",
+    "kr_reading": "열 십, 있을 유, 한 일, 해 년",
+    "syntax": "[NP [HEAD 十有一年]] 명사 성분이다.",
+    "meaning": "십일 년에",
+    "background": "기간이다.",
+    "etymology": "十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다. 有: 고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다.",
+    "simplified": "十有一年"
    },
    {
-    "g": "十"
+    "g": "多",
+    "pos": "부사",
+    "lemma": "多",
+    "pinyin": "duō",
+    "kr_reading": "많을 다",
+    "syntax": "[VP [ADV 多] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "많이",
+    "background": "다수다.",
+    "etymology": "多는 고기를 포갠 회의자이다.",
+    "simplified": "多"
    },
    {
-    "g": "有"
+    "g": "立",
+    "pos": "동사",
+    "lemma": "立",
+    "pinyin": "lì",
+    "kr_reading": "설 립",
+    "syntax": "[VP [V 立]] 서술어다.",
+    "meaning": "세웠다",
+    "background": "공적이다.",
+    "etymology": "立은 사람(大)이 땅(一) 위에 두 발을 딛고 선 회의자로 《說文解字》(설문해자)에 '머물러 서다(住)'로 풀이된다. Baxter-Sagart 상고음 *k.rəp으로 재구된다.",
+    "simplified": "立"
    },
    {
-    "g": "一"
-   },
-   {
-    "g": "年，"
-   },
-   {
-    "g": "多"
-   },
-   {
-    "g": "立"
-   },
-   {
-    "g": "奇"
-   },
-   {
-    "g": "勳。"
+    "g": "奇勳。",
+    "pos": "명사",
+    "lemma": "奇勳",
+    "pinyin": "qí xūn",
+    "kr_reading": "기이할 기, 공 훈",
+    "syntax": "[VP  [OBJ 奇勳]] 의 목적어다.",
+    "meaning": "뛰어난 공훈을",
+    "background": "공로다.",
+    "etymology": "奇: 奇는 大와 可(소리)의 형성자로 《說文解字》(설문해자)에 '다르다·비범하다(異)'로 풀이된다. 勳: 力을 뜻으로, 熏을 소리로 한 공로다.",
+    "simplified": "奇勋"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.267",
   "trans": "후세 사람이 시를 지어 기렸다.",
   "words": [
    {
-    "g": "後"
+    "g": "後人",
+    "pos": "명사",
+    "lemma": "後人",
+    "pinyin": "hòu rén",
+    "kr_reading": "뒤 후, 사람 인",
+    "syntax": "[S [SUBJ 後人]] 주어다.",
+    "meaning": "후세 사람이",
+    "background": "후대인이다.",
+    "etymology": "後는 뒤, 人은 사람 상형자이다. 《說文解字》(설문해자)에 後는 뒤처짐으로 풀이된다.",
+    "simplified": "后人"
    },
    {
-    "g": "人"
+    "g": "有",
+    "pos": "동사",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有]] 서술어다.",
+    "meaning": "있어",
+    "background": "존재다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
    },
    {
-    "g": "有"
+    "g": "詩",
+    "pos": "명사",
+    "lemma": "詩",
+    "pinyin": "shī",
+    "kr_reading": "시 시",
+    "syntax": "[VP  [OBJ 詩]] 의 목적어다.",
+    "meaning": "시를 지어",
+    "background": "시가다.",
+    "etymology": "詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 《說文解字》(설문해자)는 志也로 풀이하며, Baxter-Sagart 상고음은 /*s.tə/이다.",
+    "simplified": "诗"
    },
    {
-    "g": "詩"
-   },
-   {
-    "g": "讚"
-   },
-   {
-    "g": "曰："
+    "g": "讚曰：",
+    "pos": "동사",
+    "lemma": "讚曰",
+    "pinyin": "zàn yuē",
+    "kr_reading": "기릴 찬, 가로 왈",
+    "syntax": "[VP [V 讚曰]] 서술어다.",
+    "meaning": "찬양해 말했다",
+    "background": "찬미다.",
+    "etymology": "讚: 讚은 言과 贊의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "赞曰"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.268",
   "trans": "하늘이 곽봉효를 내시니, 호걸 가운데 뭇 영재의 으뜸이었도다.",
   "words": [
    {
-    "g": "天"
+    "g": "天",
+    "pos": "명사",
+    "lemma": "天",
+    "pinyin": "tiān",
+    "kr_reading": "하늘 천",
+    "syntax": "[S [SUBJ 天]] 주어다.",
+    "meaning": "하늘이",
+    "background": "천명이다.",
+    "etymology": "《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다. Baxter-Sagart는 *l̥ˤin을 재구한다.",
+    "simplified": "天"
    },
    {
-    "g": "生"
+    "g": "生",
+    "pos": "동사",
+    "lemma": "生",
+    "pinyin": "shēng",
+    "kr_reading": "날 생",
+    "syntax": "[VP [V 生]] 서술어다.",
+    "meaning": "낳은",
+    "background": "탄생이다.",
+    "etymology": "生은 초목 싹의 상형자이다.",
+    "simplified": "生"
    },
    {
-    "g": "郭"
+    "g": "郭奉孝，",
+    "pos": "고유명사",
+    "lemma": "郭奉孝",
+    "pinyin": "guō fèng xiào",
+    "kr_reading": "성곽 곽, 받들 봉, 효도 효",
+    "syntax": "[VP  [OBJ 郭奉孝]] 의 목적어다.",
+    "meaning": "곽봉효는",
+    "background": "곽가의 자다.",
+    "etymology": "郭: 바깥 성이다. 奉: 두 손으로 받드는 모양이다.",
+    "simplified": "郭奉孝"
    },
    {
-    "g": "奉"
+    "g": "豪傑",
+    "pos": "명사",
+    "lemma": "豪傑",
+    "pinyin": "háo jié",
+    "kr_reading": "호걸 호, 뛰어날 걸",
+    "syntax": "[S [SUBJ 豪傑]] 주어다.",
+    "meaning": "호걸들 가운데",
+    "background": "인걸이다.",
+    "etymology": "豪는 高(소리)와 豕(산돼지)의 형성자로 뻣뻣한 털에서 '호방함'을 뜻하고, 傑은 亻과 桀의 형성자로 《說文解字》(설문해자)에 '뛰어남(傲·才過萬人)'이라 풀이된다.",
+    "simplified": "豪杰"
    },
    {
-    "g": "孝，"
+    "g": "冠",
+    "pos": "동사",
+    "lemma": "冠",
+    "pinyin": "guàn",
+    "kr_reading": "으뜸 관",
+    "syntax": "[VP [V 冠]] 서술어다.",
+    "meaning": "으뜸이며",
+    "background": "우두머리다.",
+    "etymology": "冠은 冖·元·寸의 회의자로 관을 씌우다에서 으뜸가다(guàn)로 분화되었다. 《廣韻》(광운) 去聲 換韻에 동사 음의가 실린다.",
+    "simplified": "冠"
    },
    {
-    "g": "豪"
-   },
-   {
-    "g": "傑"
-   },
-   {
-    "g": "冠"
-   },
-   {
-    "g": "群"
-   },
-   {
-    "g": "英。"
+    "g": "群英。",
+    "pos": "명사",
+    "lemma": "群英",
+    "pinyin": "qún yīng",
+    "kr_reading": "무리 군, 꽃부리 영",
+    "syntax": "[VP  [OBJ 群英]] 의 목적어다.",
+    "meaning": "뭇 영웅에",
+    "background": "영걸들이다.",
+    "etymology": "群: 羊을 뜻으로, 君을 소리로 한 글자로 무리다. 英: 艸를 뜻으로 한 글자로 꽃에서 ‘빼어난 사람’이 되었다.",
+    "simplified": "群英"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.269",
   "trans": "뱃속에는 경서와 사서를 품었고, 가슴속에는 갑옷 입은 군사를 숨겼네.",
   "words": [
    {
-    "g": "腹"
+    "g": "腹內",
+    "pos": "부사",
+    "lemma": "腹內",
+    "pinyin": "fù nèi",
+    "kr_reading": "배 복, 안 내",
+    "syntax": "[VP [ADV 腹內] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "뱃속에는",
+    "background": "마음속이다.",
+    "etymology": "腹: 肉과 复의 결합으로 배다. 內: 《說文解字》(설문해자)는 冂(경계)과 入의 회의자로 안으로 들어감을 뜻한다.",
+    "simplified": "腹内"
    },
    {
-    "g": "內"
+    "g": "藏",
+    "pos": "동사",
+    "lemma": "藏",
+    "pinyin": "cáng",
+    "kr_reading": "감출 장",
+    "syntax": "[VP [V 藏]] 서술어다.",
+    "meaning": "간직했고",
+    "background": "함축이다.",
+    "etymology": "艸를 뜻으로, 臧을 소리로 해 깊이 감춤이다.",
+    "simplified": "藏"
    },
    {
-    "g": "藏"
+    "g": "經史，",
+    "pos": "명사",
+    "lemma": "經史",
+    "pinyin": "jīng shǐ",
+    "kr_reading": "지날 경, 사기 사",
+    "syntax": "[VP  [OBJ 經史]] 의 목적어다.",
+    "meaning": "경서와 역사를",
+    "background": "학문이다.",
+    "etymology": "經: 날실에서 ‘다스리다, 거치다’가 되었다. 史: 손으로 기록 도구를 잡은 모양이다.",
+    "simplified": "经史"
    },
    {
-    "g": "經"
+    "g": "胸中",
+    "pos": "부사",
+    "lemma": "胸中",
+    "pinyin": "xiōng zhōng",
+    "kr_reading": "가슴 흉, 가운데 중",
+    "syntax": "[VP [ADV 胸中] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "가슴속에는",
+    "background": "마음속이다.",
+    "etymology": "胸: 肉을 뜻으로, 匈을 소리로 한 가슴이다. 中: 깃대나 표적의 가운데를 그린 글자다.",
+    "simplified": "胸中"
    },
    {
-    "g": "史，"
+    "g": "隱",
+    "pos": "동사",
+    "lemma": "隱",
+    "pinyin": "yǐn",
+    "kr_reading": "숨을 은",
+    "syntax": "[VP [V 隱]] 서술어다.",
+    "meaning": "감추었다",
+    "background": "은닉이다.",
+    "etymology": "阜를 뜻으로 해 가려 숨김을 뜻한다.",
+    "simplified": "隐"
    },
    {
-    "g": "胸"
-   },
-   {
-    "g": "中"
-   },
-   {
-    "g": "隱"
-   },
-   {
-    "g": "甲"
-   },
-   {
-    "g": "兵。"
+    "g": "甲兵。",
+    "pos": "명사",
+    "lemma": "甲兵",
+    "pinyin": "jiǎ bīng",
+    "kr_reading": "갑옷 갑, 병사 병",
+    "syntax": "[VP  [OBJ 甲兵]] 의 목적어다.",
+    "meaning": "갑옷과 병기를",
+    "background": "군사의 지략이다.",
+    "etymology": "甲: 十자 모양의 옛 글자로 씨의 껍질, 갑옷을 뜻하게 되었고 천간의 첫째로도 쓴다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "甲兵"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.270",
   "trans": "꾀를 운용함은 범려와 같고, 계책을 결단함은 진평과 같았도다.",
   "words": [
    {
-    "g": "運"
+    "g": "運謀",
+    "pos": "명사",
+    "lemma": "運謀",
+    "pinyin": "yùn móu",
+    "kr_reading": "옮길 운, 꾀 모",
+    "syntax": "[S [SUBJ 運謀]] 주어다.",
+    "meaning": "꾀를 쓰는 것이",
+    "background": "책략이다.",
+    "etymology": "運: 辵을 뜻으로, 軍을 소리로 한 글자로 ‘옮김’을 뜻한다. 謀: 言을 뜻으로, 某를 소리로 해 의논하여 헤아림이다.",
+    "simplified": "运谋"
    },
    {
-    "g": "謀"
+    "g": "如",
+    "pos": "동사",
+    "lemma": "如",
+    "pinyin": "rú",
+    "kr_reading": "같을 여",
+    "syntax": "[VP [V 如]] 서술어다.",
+    "meaning": "같고",
+    "background": "비유다.",
+    "etymology": "如는 女와 口의 회의자로 《說文解字》(설문해자)에 '따르다·같다(從隨)'로 풀이된다.",
+    "simplified": "如"
    },
    {
-    "g": "如"
+    "g": "范蠡，",
+    "pos": "고유명사",
+    "lemma": "范蠡",
+    "pinyin": "Fàn lǐ",
+    "kr_reading": "성 범, 좀먹을 려",
+    "syntax": "[VP  [OBJ 范蠡]] 의 목적어다.",
+    "meaning": "범려와",
+    "background": "월의 모사다.",
+    "etymology": "范: 풀 이름에서 성과 지명이 되었으며 여기서는 범현이다. 蠡: 蟲을 뜻으로, 彖을 소리로 하며 지명 蠡城에 쓴다.",
+    "simplified": "范蠡"
    },
    {
-    "g": "范"
+    "g": "決策",
+    "pos": "명사",
+    "lemma": "決策",
+    "pinyin": "jué cè",
+    "kr_reading": "결단할 결, 꾀 책, 책봉할 책",
+    "syntax": "[S [SUBJ 決策]] 주어다.",
+    "meaning": "계책을 정함이",
+    "background": "결단이다.",
+    "etymology": "決: 水와 夬의 형성자로 《說文解字》(설문해자)는 물길을 터서 흘려보냄이라 풀었다. 策: 《說文解字》(설문해자)는 竹과 朿의 형성자로 말 채찍과 죽간 문서에서 '책봉하다'로 확장되었다.",
+    "simplified": "决策"
    },
    {
-    "g": "蠡，"
+    "g": "似",
+    "pos": "동사",
+    "lemma": "似",
+    "pinyin": "sì",
+    "kr_reading": "닮을 사",
+    "syntax": "[VP [V 似]] 서술어다.",
+    "meaning": "닮았다",
+    "background": "유사다.",
+    "etymology": "人과 以의 결합으로 비슷함이다.",
+    "simplified": "似"
    },
    {
-    "g": "決"
-   },
-   {
-    "g": "策"
-   },
-   {
-    "g": "似"
-   },
-   {
-    "g": "陳"
-   },
-   {
-    "g": "平。"
+    "g": "陳平。",
+    "pos": "고유명사",
+    "lemma": "陳平",
+    "pinyin": "chén píng",
+    "kr_reading": "베풀 진 / 성 진, 평평할 평",
+    "syntax": "[VP  [OBJ 陳平]] 의 목적어다.",
+    "meaning": "진평을",
+    "background": "한의 모사다.",
+    "etymology": "陳: 언덕 부(阝)와 동녘 진(申의 변형 등)이 결합한 형성자로 본다. 平: 《說文解字》(설문해자)의 어기가 고르게 펴지는 지사·회의자에서 평정을 뜻한다.",
+    "simplified": "陈平"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.271",
   "trans": "아깝게도 몸이 먼저 죽으니, 중원의 기둥과 들보가 기울었네.",
   "words": [
    {
-    "g": "可"
+    "g": "可惜",
+    "pos": "부사",
+    "lemma": "可惜",
+    "pinyin": "kě xī",
+    "kr_reading": "옳을 가, 아낄 석",
+    "syntax": "[VP [ADV 可惜] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "애석하게도",
+    "background": "아쉬움이다.",
+    "etymology": "可는 口와 丂의 형성자로 허가·가능을 뜻하고, 惜은 忄과 昔(소리)의 형성자로 《說文解字》(설문해자)에 '아파하고 아까워하다(痛)'로 풀이된다.",
+    "simplified": "可惜"
    },
    {
-    "g": "惜"
+    "g": "身",
+    "pos": "부사",
+    "lemma": "身",
+    "pinyin": "shēn",
+    "kr_reading": "몸 신",
+    "syntax": "[S [SUBJ 身]] 주어다.",
+    "meaning": "몸이",
+    "background": "목숨이다.",
+    "etymology": "사람의 불룩한 몸통을 그린 글자다. 동사 앞에서 ‘몸소’의 뜻으로 쓴다.",
+    "simplified": "身"
    },
    {
-    "g": "身"
+    "g": "先",
+    "pos": "부사",
+    "lemma": "先",
+    "pinyin": "xiān",
+    "kr_reading": "먼저 선",
+    "syntax": "[VP [ADV 先] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "먼저",
+    "background": "우선이다.",
+    "etymology": "발이 사람 앞에 있는 모양이다.",
+    "simplified": "先"
    },
    {
-    "g": "先"
+    "g": "喪，",
+    "pos": "동사",
+    "lemma": "喪",
+    "pinyin": "sāng",
+    "kr_reading": "잃을 상",
+    "syntax": "[VP [V 喪]] 서술어다.",
+    "meaning": "죽으니",
+    "background": "사망이다.",
+    "etymology": "뽕나무(桑)와 哭으로 이루어져 죽음·초상을 뜻한다.",
+    "simplified": "丧"
    },
    {
-    "g": "喪，"
+    "g": "中原",
+    "pos": "고유명사",
+    "lemma": "中原",
+    "pinyin": "Zhōngyuán",
+    "kr_reading": "가운데 중, 언덕 원",
+    "syntax": "[NP [MOD 中原] ] 를 꾸미는 관형어다.",
+    "meaning": "중원의",
+    "background": "중국 중심부다.",
+    "etymology": "中(가운데)과 原(들판)의 결합으로 황하 중하류의 중심 지역을 가리킨다.",
+    "simplified": "中原"
    },
    {
-    "g": "中"
+    "g": "梁棟",
+    "pos": "명사",
+    "lemma": "梁棟",
+    "pinyin": "Liáng dòng",
+    "kr_reading": "들보 량, 마룻대 동",
+    "syntax": "[S [SUBJ 梁棟]] 주어다.",
+    "meaning": "들보와 기둥이",
+    "background": "나라의 인재 비유다.",
+    "etymology": "梁: 물 위에 걸친 나무에서 들보이며 여기서는 양현이다. 棟: 木을 뜻으로, 東을 소리로 한다.",
+    "simplified": "梁栋"
    },
    {
-    "g": "原"
-   },
-   {
-    "g": "梁"
-   },
-   {
-    "g": "棟"
-   },
-   {
-    "g": "傾。"
+    "g": "傾。",
+    "pos": "동사",
+    "lemma": "傾",
+    "pinyin": "qīng",
+    "kr_reading": "기울 경",
+    "syntax": "[VP [V 傾]] 서술어다.",
+    "meaning": "기울었다",
+    "background": "붕괴다.",
+    "etymology": "人과 頃을 합해 머리를 기울임이다.",
+    "simplified": "倾"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.272",
   "trans": "조조는 군사를 거느리고 기주로 돌아가면서 사람을 시켜 먼저 곽가의 영구를 모시고 허도로 가서 장사 지내게 하였다.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조는",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "領"
+    "g": "領兵",
+    "pos": "동사",
+    "lemma": "領兵",
+    "pinyin": "lǐng bīng",
+    "kr_reading": "거느릴 령, 군사 병",
+    "syntax": "[VP [V 領兵]] 서술어다.",
+    "meaning": "군사를 거느리고",
+    "background": "통솔이다.",
+    "etymology": "領과 兵의 결합이다.",
+    "simplified": "领兵"
    },
    {
-    "g": "兵"
+    "g": "還",
+    "pos": "동사",
+    "lemma": "還",
+    "pinyin": "huán",
+    "kr_reading": "돌아올 환",
+    "syntax": "[VP [V 還]] 서술어다.",
+    "meaning": "돌아와",
+    "background": "귀환이다.",
+    "etymology": "辵을 뜻으로, 睘을 소리로 한 글자로 ‘되돌아옴’을 뜻한다. 현대어 還給에 남아 있고 부사일 때는 hái로 읽는다.",
+    "simplified": "还"
    },
    {
-    "g": "還"
+    "g": "冀州，",
+    "pos": "고유명사",
+    "lemma": "冀州",
+    "pinyin": "jì zhōu",
+    "kr_reading": "바랄 기, 고을 주",
+    "syntax": "[VP  [OBJ 冀州]] 의 목적어다.",
+    "meaning": "기주로",
+    "background": "주 이름이다.",
+    "etymology": "冀(北+異 형성·회의자, 북방의 고을·바라다)와 州(행정구획)의 합성 지명이다. 《說文解字》(설문해자)는 冀를 北方州也로 풀이한다.",
+    "simplified": "冀州"
    },
    {
-    "g": "冀"
+    "g": "使",
+    "pos": "동사",
+    "lemma": "使",
+    "pinyin": "shǐ",
+    "kr_reading": "부릴 사",
+    "syntax": "[VP [V 使]] 서술어다.",
+    "meaning": "시켜",
+    "background": "사역이다.",
+    "etymology": "使는 亻과 吏(관리)의 회의·형성자로 《說文解字》(설문해자)에 '명령해 부리다(伶)'로 풀이된다.",
+    "simplified": "使"
    },
    {
-    "g": "州，"
+    "g": "人",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[VP  [OBJ 人]] 의 목적어다.",
+    "meaning": "사람에게",
+    "background": "호송자다.",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    },
    {
-    "g": "使"
+    "g": "先",
+    "pos": "부사",
+    "lemma": "先",
+    "pinyin": "xiān",
+    "kr_reading": "먼저 선",
+    "syntax": "[VP [ADV 先] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "먼저",
+    "background": "우선이다.",
+    "etymology": "발이 사람 앞에 있는 모양이다.",
+    "simplified": "先"
    },
    {
-    "g": "人"
+    "g": "扶",
+    "pos": "동사",
+    "lemma": "扶",
+    "pinyin": "fú",
+    "kr_reading": "도울 부",
+    "syntax": "[VP [V 扶]] 서술어다.",
+    "meaning": "모셔",
+    "background": "운구다.",
+    "etymology": "手와 夫의 결합으로 붙들어 도움이다.",
+    "simplified": "扶"
    },
    {
-    "g": "先"
+    "g": "郭嘉",
+    "pos": "고유명사",
+    "lemma": "郭嘉",
+    "pinyin": "Guō Jiā",
+    "kr_reading": "성 곽, 아름다울 가",
+    "syntax": "[NP [MOD 郭嘉] ] 를 꾸미는 관형어다.",
+    "meaning": "곽가의",
+    "background": "모사다.",
+    "etymology": "조조의 모사다.",
+    "simplified": "郭嘉"
    },
    {
-    "g": "扶"
+    "g": "靈柩",
+    "pos": "명사",
+    "lemma": "靈柩",
+    "pinyin": "Líng jiù",
+    "kr_reading": "신령 령, 널 구",
+    "syntax": "[VP  [OBJ 靈柩]] 의 목적어다.",
+    "meaning": "영구를",
+    "background": "관이다.",
+    "etymology": "靈: 후한 영제를 이른다. 柩: 木과 匛의 결합으로 시신 든 널이다.",
+    "simplified": "灵柩"
    },
    {
-    "g": "郭"
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
    },
    {
-    "g": "嘉"
+    "g": "許都",
+    "pos": "고유명사",
+    "lemma": "許都",
+    "pinyin": "xǔ dū",
+    "kr_reading": "허락할 허, 도읍 도",
+    "syntax": "[PP  [NP 許都]] 전치사 의 목적어다.",
+    "meaning": "허도",
+    "background": "도읍이다.",
+    "etymology": "許는 言과 午(성부)의 형성자이고 都는 者(성부)와 邑의 형성자로 도읍을 뜻한다. 《說文解字》(설문해자)는 都를 有先君之舊宗廟曰都로 풀이한다.",
+    "simplified": "许都"
    },
    {
-    "g": "靈"
-   },
-   {
-    "g": "柩"
-   },
-   {
-    "g": "於"
-   },
-   {
-    "g": "許"
-   },
-   {
-    "g": "都"
-   },
-   {
-    "g": "安"
-   },
-   {
-    "g": "葬。"
+    "g": "安葬。",
+    "pos": "동사",
+    "lemma": "安葬",
+    "pinyin": "ān zàng",
+    "kr_reading": "편안할 안, 장사 지낼 장",
+    "syntax": "[VP [V 安葬]] 서술어다.",
+    "meaning": "안장하게 했다",
+    "background": "장례다.",
+    "etymology": "安: 安은 宀(집) 아래 女(여자)가 있는 회의자로 《說文解字》(설문해자)에 '고요하고 평안함(靜)'이라 풀이된다. 葬: 풀숲에 시신을 두는 모양이다.",
+    "simplified": "安葬"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.273",
   "trans": "정욱 등이 청하였다. \"북방이 이미 평정되었으니 이제 허도로 돌아가시면 일찍 강남으로 내려갈 계책을 세우십시오.\"",
   "words": [
    {
-    "g": "程"
+    "g": "程昱",
+    "pos": "고유명사",
+    "lemma": "程昱",
+    "pinyin": "Chéng Yù",
+    "kr_reading": "길 정, 빛날 욱",
+    "syntax": "[S [SUBJ 程昱]] 주어다.",
+    "meaning": "정욱",
+    "background": "조조의 모사다.",
+    "etymology": "조조의 모신이다.",
+    "simplified": "程昱"
    },
    {
-    "g": "昱"
+    "g": "等",
+    "pos": "조사",
+    "lemma": "等",
+    "pinyin": "děng",
+    "kr_reading": "무리 등",
+    "syntax": "[NP [HEAD 等]] 명사 성분이다.",
+    "meaning": "등이",
+    "background": "복수를 나타낸다.",
+    "etymology": "竹과 寺의 결합으로 대쪽을 가지런히 함을 뜻한다. 복수를 나타낸다.",
+    "simplified": "等"
    },
    {
-    "g": "等"
+    "g": "請曰：「",
+    "pos": "동사",
+    "lemma": "請曰",
+    "pinyin": "qǐng yuē",
+    "kr_reading": "청할 청, 가로 왈",
+    "syntax": "[VP [V 請曰]] 서술어다.",
+    "meaning": "청해 말했다",
+    "background": "요청이다.",
+    "etymology": "請: 請은 言과 青의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "请曰"
    },
    {
-    "g": "請"
+    "g": "北方",
+    "pos": "명사",
+    "lemma": "北方",
+    "pinyin": "běi fāng",
+    "kr_reading": "북녘 북, 모 방",
+    "syntax": "[S [SUBJ 北方]] 주어다.",
+    "meaning": "\"북방이",
+    "background": "북쪽이다.",
+    "etymology": "北은 등 돌린 두 사람의 회의자이고 方은 방향이다. 《說文解字》(설문해자)는 北을 乖也로 풀이한다.",
+    "simplified": "北方"
    },
    {
-    "g": "曰：「"
+    "g": "既",
+    "pos": "부사",
+    "lemma": "既",
+    "pinyin": "jì",
+    "kr_reading": "이미 기",
+    "syntax": "[VP [ADV 既] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이미",
+    "background": "완료다.",
+    "etymology": "既는 皀(음식 그릇)과 旡(고개를 돌린 사람)의 회의자로 다 먹고 물러남에서 '이미'로 확장되었다. 《說文解字》(설문해자)에 작은 식사를 마침으로 풀이된다.",
+    "simplified": "既"
    },
    {
-    "g": "北"
+    "g": "定，",
+    "pos": "동사",
+    "lemma": "定",
+    "pinyin": "dìng",
+    "kr_reading": "정할 정",
+    "syntax": "[VP [V 定]] 서술어다.",
+    "meaning": "평정되었으니",
+    "background": "평정이다.",
+    "etymology": "집(宀)과 正의 결합으로 자리를 잡음을 뜻한다. ‘글을 바로잡아 정하다’로도 쓴다.",
+    "simplified": "定"
    },
    {
-    "g": "方"
+    "g": "今",
+    "pos": "명사",
+    "lemma": "今",
+    "pinyin": "jīn",
+    "kr_reading": "이제 금",
+    "syntax": "[NP [ADV 今]] 때를 나타내는 말이다.",
+    "meaning": "이제",
+    "background": "현재다.",
+    "etymology": "今은 亼(모이다)과 𠃌의 결합으로 《說文解字》(설문해자)에 '지금(是時)'이라 풀이된다. Baxter-Sagart 상고음 *[k]r[ə]m으로 재구된다.",
+    "simplified": "今"
    },
    {
-    "g": "既"
+    "g": "還",
+    "pos": "동사",
+    "lemma": "還",
+    "pinyin": "huán",
+    "kr_reading": "돌아올 환",
+    "syntax": "[VP [V 還]] 서술어다.",
+    "meaning": "돌아가",
+    "background": "귀환이다.",
+    "etymology": "辵을 뜻으로, 睘을 소리로 한 글자로 ‘되돌아옴’을 뜻한다. 현대어 還給에 남아 있고 부사일 때는 hái로 읽는다.",
+    "simplified": "还"
    },
    {
-    "g": "定，"
+    "g": "許都，",
+    "pos": "고유명사",
+    "lemma": "許都",
+    "pinyin": "xǔ dū",
+    "kr_reading": "허락할 허, 도읍 도",
+    "syntax": "[VP  [OBJ 許都]] 의 목적어다.",
+    "meaning": "허도로",
+    "background": "도읍이다.",
+    "etymology": "許는 言과 午(성부)의 형성자이고 都는 者(성부)와 邑의 형성자로 도읍을 뜻한다. 《說文解字》(설문해자)는 都를 有先君之舊宗廟曰都로 풀이한다.",
+    "simplified": "许都"
    },
    {
-    "g": "今"
+    "g": "可",
+    "pos": "부사",
+    "lemma": "可",
+    "pinyin": "kě",
+    "kr_reading": "옳을 가",
+    "syntax": "[VP [ADV 可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "~하시어야 합니다",
+    "background": "권유다.",
+    "etymology": "可는 口와 丂의 형성자이다.",
+    "simplified": "可"
    },
    {
-    "g": "還"
+    "g": "早",
+    "pos": "부사",
+    "lemma": "早",
+    "pinyin": "zǎo",
+    "kr_reading": "이를 조",
+    "syntax": "[VP [ADV 早] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "일찍",
+    "background": "서두름이다.",
+    "etymology": "《說文解字》(설문해자)는 日과 甲의 합자로 해가 갑(나무·초목 위)에 뜬 이른 아침을 나타낸다고 풀이한다. Baxter-Sagart는 상고음 *tsˤuʔ를 재구한다.",
+    "simplified": "早"
    },
    {
-    "g": "許"
+    "g": "建",
+    "pos": "동사",
+    "lemma": "建",
+    "pinyin": "Jiàn",
+    "kr_reading": "세울 건",
+    "syntax": "[VP [V 建]] 서술어다.",
+    "meaning": "세우십시오",
+    "background": "수립이다.",
+    "etymology": "‘세우다’를 뜻하며 여기서는 번건의 이름이다.",
+    "simplified": "建"
    },
    {
-    "g": "都，"
+    "g": "下江南",
+    "pos": "명사",
+    "lemma": "下江南",
+    "pinyin": "xià jiāng nán",
+    "kr_reading": "아래 하, 강 강, 남녘 남",
+    "syntax": "[NP [MOD 下江南] ] 를 꾸미는 관형어다.",
+    "meaning": "강남으로 내려가는",
+    "background": "남정이다.",
+    "etymology": "下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 江: 江은 水와 工(성부)의 형성자로 장강을 뜻한다.",
+    "simplified": "下江南"
    },
    {
-    "g": "可"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "早"
-   },
-   {
-    "g": "建"
-   },
-   {
-    "g": "下"
-   },
-   {
-    "g": "江"
-   },
-   {
-    "g": "南"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "策。」"
+    "g": "策。」",
+    "pos": "명사",
+    "lemma": "策",
+    "pinyin": "cè",
+    "kr_reading": "꾀 책, 책봉할 책",
+    "syntax": "[VP  [OBJ 策]] 의 목적어다.",
+    "meaning": "계책을",
+    "background": "방책이다.",
+    "etymology": "《說文解字》(설문해자)는 竹과 朿의 형성자로 말 채찍과 죽간 문서에서 '책봉하다'로 확장되었다. 《廣韻》(광운)은 입성 麥운에 둔다.",
+    "simplified": "策"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.274",
   "trans": "조조가 웃으며 말하였다. \"나는 오래전부터 그런 뜻이 있었소.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "笑"
+    "g": "笑曰：「",
+    "pos": "동사",
+    "lemma": "笑曰",
+    "pinyin": "xiào yuē",
+    "kr_reading": "웃음 소, 가로 왈",
+    "syntax": "[VP [V 笑曰]] 서술어다.",
+    "meaning": "웃으며 말했다",
+    "background": "웃음이다.",
+    "etymology": "笑: 웃는 모양을 뜻하는 글자다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "笑曰"
    },
    {
-    "g": "曰：「"
+    "g": "吾",
+    "pos": "대명사",
+    "lemma": "吾",
+    "pinyin": "wú",
+    "kr_reading": "나 오",
+    "syntax": "[S [SUBJ 吾]] 주어다.",
+    "meaning": "\"내가",
+    "background": "조조다.",
+    "etymology": "五와 口의 결합으로 1인칭 대명사에 빌려 쓴다.",
+    "simplified": "吾"
    },
    {
-    "g": "吾"
+    "g": "有",
+    "pos": "동사",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有]] 서술어다.",
+    "meaning": "품은 지",
+    "background": "보유다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
    },
    {
-    "g": "有"
+    "g": "此",
+    "pos": "대명사",
+    "lemma": "此",
+    "pinyin": "cǐ",
+    "kr_reading": "이 차",
+    "syntax": "[NP [MOD 此] ] 를 꾸미는 관형어다.",
+    "meaning": "이",
+    "background": "지시다.",
+    "etymology": "발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 발이 멈춰 있는 가까운 지점을 가리킨다는 데서 근칭 지시대명사 '이, 이것'이라는 뜻이 나왔다. 오늘날에도 차후(此後), 여차(如此) 등의 단어에서 '이것'을 가리키는 지시 기능이 그대로 쓰인다.",
+    "simplified": "此"
    },
    {
-    "g": "此"
+    "g": "志",
+    "pos": "명사",
+    "lemma": "志",
+    "pinyin": "zhì",
+    "kr_reading": "뜻 지",
+    "syntax": "[VP  [OBJ 志]] 의 목적어다.",
+    "meaning": "뜻을",
+    "background": "의지다.",
+    "etymology": "《說文解字》(설문해자)는 心과 之(성부·나아감)의 형성·회의자로 마음이 향하는 바를 뜻한다. Baxter-Sagart는 상고음 *tə-s를 재구한다.",
+    "simplified": "志"
    },
    {
-    "g": "志"
+    "g": "久",
+    "pos": "부사",
+    "lemma": "久",
+    "pinyin": "jiǔ",
+    "kr_reading": "오랠 구",
+    "syntax": "[VP [ADV 久] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "오래",
+    "background": "긴 시간이다.",
+    "etymology": "사람이 뒤에서 지팡이나 물건에 기대어 오래 서 있는 모습을 그린 상형자로 추정되며, 여기서 '시간이 오래 지속되다'라는 뜻이 파생되었다.",
+    "simplified": "久"
    },
    {
-    "g": "久"
-   },
-   {
-    "g": "矣。"
+    "g": "矣。",
+    "pos": "조사",
+    "lemma": "矣",
+    "pinyin": "yǐ",
+    "kr_reading": "어조사 의",
+    "syntax": "[S [PART 矣]] 변화·완료를 알리는 어기조사다.",
+    "meaning": "~게 되었다",
+    "background": "새 상황을 알린다.",
+    "etymology": "矣는 화살(矢)과 厶의 결합으로 《說文解字》(설문해자)에 '말을 마치는 어조사(語已詞)'로 풀이된다. Baxter-Sagart 상고음 *qəʔ로 재구된다.",
+    "simplified": "矣"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.275",
   "trans": "여러분의 말이 바로 내 뜻에 맞소.\"",
   "words": [
    {
-    "g": "諸"
+    "g": "諸君",
+    "pos": "명사",
+    "lemma": "諸君",
+    "pinyin": "zhūjūn",
+    "kr_reading": "모두 제, 임금 군",
+    "syntax": "[NP [MOD 諸君] ] 를 꾸미는 관형어다.",
+    "meaning": "여러분의",
+    "background": "모사들이다.",
+    "etymology": "諸는 여럿, 君은 존칭으로 《說文解字》(설문해자)가 각각 言·者 형성자와 尹·口 회의자로 풀이한다. Baxter-Sagart는 君을 *C.qur로 재구한다.",
+    "simplified": "诸君"
    },
    {
-    "g": "君"
+    "g": "所言，",
+    "pos": "명사",
+    "lemma": "所言",
+    "pinyin": "suǒ yán",
+    "kr_reading": "바 소, 말씀 언",
+    "syntax": "[S [SUBJ 所言]] 주어다.",
+    "meaning": "말이",
+    "background": "의견이다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 言: 입에서 말이 나가는 모양의 글자다.",
+    "simplified": "所言"
    },
    {
-    "g": "所"
+    "g": "止",
+    "pos": "부사",
+    "lemma": "止",
+    "pinyin": "zhǐ",
+    "kr_reading": "그칠 지",
+    "syntax": "[VP [ADV 止] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "다만",
+    "background": "한정이다.",
+    "etymology": "止는 사람의 발바닥을 본뜬 상형자로 《說文解字》(설문해자)에 '발뿌리·머무르다'로 풀이된다. Baxter-Sagart 상고음 *təʔ로 재구된다.",
+    "simplified": "止"
    },
    {
-    "g": "言，"
+    "g": "合",
+    "pos": "동사",
+    "lemma": "合",
+    "pinyin": "hé",
+    "kr_reading": "합할 합",
+    "syntax": "[VP [V 合]] 서술어다.",
+    "meaning": "맞소",
+    "background": "일치다.",
+    "etymology": "그릇과 그 뚜껑이 맞아떨어지는 모습을 그린 상형·회의자로, 두 물건이 꼭 맞아 하나가 된다는 데서 '합하다'라는 뜻이 나왔다.",
+    "simplified": "合"
    },
    {
-    "g": "止"
-   },
-   {
-    "g": "合"
-   },
-   {
-    "g": "吾"
-   },
-   {
-    "g": "意。」"
+    "g": "吾意。」",
+    "pos": "명사",
+    "lemma": "吾意",
+    "pinyin": "wú yì",
+    "kr_reading": "나 오, 뜻 의",
+    "syntax": "[VP  [OBJ 吾意]] 의 목적어다.",
+    "meaning": "내 뜻에",
+    "background": "생각이다.",
+    "etymology": "吾: 五와 口의 결합으로 1인칭 대명사에 빌려 쓴다. 意: 意는 音과 心의 회의자이다.",
+    "simplified": "吾意"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.276",
   "trans": "그날 밤 기주성 동쪽 모퉁이 누각 위에서 묵으며 난간에 기대어 천문을 우러러보았다.",
   "words": [
    {
-    "g": "是"
+    "g": "是夜",
+    "pos": "명사",
+    "lemma": "是夜",
+    "pinyin": "shì yè",
+    "kr_reading": "이 시, 밤 야",
+    "syntax": "[NP [ADV 是夜]] 때를 나타내는 말이다.",
+    "meaning": "그날 밤",
+    "background": "그 밤이다.",
+    "etymology": "是: 是는 日(해)과 正(바르다)의 회의자로 《說文解字》(설문해자)에 '곧고 바름(直)'으로 풀이된다. 夜: 달이 겨드랑이 아래 있는 모양으로 밤을 뜻한다.",
+    "simplified": "是夜"
    },
    {
-    "g": "夜"
+    "g": "宿",
+    "pos": "동사",
+    "lemma": "宿",
+    "pinyin": "sù",
+    "kr_reading": "묵을 숙",
+    "syntax": "[VP [V 宿]] 서술어다.",
+    "meaning": "묵었는데",
+    "background": "숙박이다.",
+    "etymology": "집 안 자리에 사람이 누운 모양에서 ‘묵다, 본래부터’가 되었다.",
+    "simplified": "宿"
    },
    {
-    "g": "宿"
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
    },
    {
-    "g": "於"
+    "g": "冀州城",
+    "pos": "고유명사",
+    "lemma": "冀州城",
+    "pinyin": "jì zhōu chéng",
+    "kr_reading": "바랄 기, 고을 주, 성 성",
+    "syntax": "[NP [MOD 冀州城] ] 를 꾸미는 관형어다.",
+    "meaning": "기주성",
+    "background": "성 이름이다.",
+    "etymology": "冀: 《說文解字》(설문해자)는 北과 異의 합자로 본래 북방 기주(冀州)에서 '바라다'로 가차되었다. 州: 州는 물 가운데 땅의 상형자이다.",
+    "simplified": "冀州城"
    },
    {
-    "g": "冀"
+    "g": "東角樓",
+    "pos": "명사",
+    "lemma": "東角樓",
+    "pinyin": "dōng jiǎo lóu",
+    "kr_reading": "동녘 동, 뿔 각 / 모 각, 다락 루",
+    "syntax": "[NP [MOD 東角樓] ] 를 꾸미는 관형어다.",
+    "meaning": "동쪽 각루",
+    "background": "성의 모퉁이 누각이다.",
+    "etymology": "東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다. 角: 짐승의 뾰족한 뿔 모양을 본뜬 상형자이다.",
+    "simplified": "东角楼"
    },
    {
-    "g": "州"
+    "g": "上，",
+    "pos": "방위사",
+    "lemma": "上",
+    "pinyin": "shàng",
+    "kr_reading": "위 상",
+    "syntax": "[VP  [OBJ 上]] 의 목적어다.",
+    "meaning": "위에서",
+    "background": "위다.",
+    "etymology": "기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 책의 상편을 가리키기도 한다.",
+    "simplified": "上"
    },
    {
-    "g": "城"
+    "g": "憑欄",
+    "pos": "동사",
+    "lemma": "憑欄",
+    "pinyin": "píng lán",
+    "kr_reading": "기댈 빙, 난간 란",
+    "syntax": "[VP [V 憑欄]] 서술어다.",
+    "meaning": "난간에 기대어",
+    "background": "기댐이다.",
+    "etymology": "憑: 心을 뜻으로 해 의지함이다. 欄: 木을 뜻으로, 闌을 소리로 해 가로막는 난간이다.",
+    "simplified": "凭栏"
    },
    {
-    "g": "東"
+    "g": "仰觀",
+    "pos": "동사",
+    "lemma": "仰觀",
+    "pinyin": "yǎng Guān",
+    "kr_reading": "우러를 앙, 볼 관",
+    "syntax": "[VP [V 仰觀]] 서술어다.",
+    "meaning": "우러러 살폈다",
+    "background": "관찰이다.",
+    "etymology": "仰: 人과 卬의 결합으로 올려다봄이다. 觀: 왕관의 이름이다.",
+    "simplified": "仰观"
    },
    {
-    "g": "角"
-   },
-   {
-    "g": "樓"
-   },
-   {
-    "g": "上，"
-   },
-   {
-    "g": "憑"
-   },
-   {
-    "g": "欄"
-   },
-   {
-    "g": "仰"
-   },
-   {
-    "g": "觀"
-   },
-   {
-    "g": "天"
-   },
-   {
-    "g": "文。"
+    "g": "天文。",
+    "pos": "명사",
+    "lemma": "天文",
+    "pinyin": "tiān wén",
+    "kr_reading": "하늘 천, 글월 문",
+    "syntax": "[VP  [OBJ 天文]] 의 목적어다.",
+    "meaning": "천문을",
+    "background": "별자리다.",
+    "etymology": "天: 《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다. 文: 무늬를 새긴 사람 모양에서 글·문서가 되었다.",
+    "simplified": "天文"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.277",
   "trans": "그때 순유가 곁에 있었다.",
   "words": [
    {
-    "g": "時"
+    "g": "時",
+    "pos": "부사",
+    "lemma": "時",
+    "pinyin": "shí",
+    "kr_reading": "때 시",
+    "syntax": "[NP [ADV 時]] 때를 나타내는 말이다.",
+    "meaning": "이때",
+    "background": "당시다.",
+    "etymology": "날 일(日)과 갈 지(之) 등이 결합한 형성자(形聲字)로, 시간의 흐름인 '때'를 뜻한다.",
+    "simplified": "时"
    },
    {
-    "g": "荀"
+    "g": "荀攸",
+    "pos": "고유명사",
+    "lemma": "荀攸",
+    "pinyin": "Xún Yōu",
+    "kr_reading": "성 순, 바 유",
+    "syntax": "[S [SUBJ 荀攸]] 주어다.",
+    "meaning": "순유가",
+    "background": "조조의 모사다.",
+    "etymology": "조조의 참모 성명이다.",
+    "simplified": "荀攸"
    },
    {
-    "g": "攸"
-   },
-   {
-    "g": "在"
-   },
-   {
-    "g": "側。"
+    "g": "在側。",
+    "pos": "동사",
+    "lemma": "在側",
+    "pinyin": "zài cè",
+    "kr_reading": "있을 재, 곁 측",
+    "syntax": "[VP [V 在側]] 서술어다.",
+    "meaning": "곁에 있었다",
+    "background": "수행이다.",
+    "etymology": "在: 才(싹)와 土로 이루어져 ‘있다’를 뜻한다. 側: 人과 則의 결합으로 곁이다.",
+    "simplified": "在侧"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.278",
   "trans": "조조가 가리키며 말하였다. \"남쪽의 왕성한 기운이 찬란하니 아직 도모할 수 없을 듯하오.\"",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "指"
+    "g": "指曰：「",
+    "pos": "동사",
+    "lemma": "指曰",
+    "pinyin": "zhǐ yuē",
+    "kr_reading": "가리킬 지, 가로 왈",
+    "syntax": "[VP [V 指曰]] 서술어다.",
+    "meaning": "가리키며 말했다",
+    "background": "지목이다.",
+    "etymology": "指: 《說文解字》(설문해자)는 手와 旨의 형성자로 손가락에서 '가리키다'로 확장되었다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
+    "simplified": "指曰"
    },
    {
-    "g": "曰：「"
+    "g": "南方",
+    "pos": "명사",
+    "lemma": "南方",
+    "pinyin": "nánfāng",
+    "kr_reading": "남녘 남, 모 방",
+    "syntax": "[NP [MOD 南方] ] 를 꾸미는 관형어다.",
+    "meaning": "\"남방의",
+    "background": "남쪽이다.",
+    "etymology": "南과 方(방향)의 결합으로 남쪽 지방을 뜻한다.",
+    "simplified": "南方"
    },
    {
-    "g": "南"
+    "g": "旺氣",
+    "pos": "명사",
+    "lemma": "旺氣",
+    "pinyin": "wàng qì",
+    "kr_reading": "왕성할 왕, 기운 기",
+    "syntax": "[S [SUBJ 旺氣]] 주어다.",
+    "meaning": "왕성한 기운이",
+    "background": "길한 기운이다.",
+    "etymology": "旺: 日을 뜻으로, 王을 소리로 해 기운이 성함이다. 氣: 본래 손님에게 보내는 곡식(米)을 뜻했고, 气(구름 기운)를 대신해 ‘기운’을 나타내게 되었다.",
+    "simplified": "旺气"
    },
    {
-    "g": "方"
+    "g": "燦然，",
+    "pos": "동사",
+    "lemma": "燦然",
+    "pinyin": "càn rán",
+    "kr_reading": "빛날 찬, 그러할 연",
+    "syntax": "[VP [V 燦然]] 서술어다.",
+    "meaning": "찬란하니",
+    "background": "광채다.",
+    "etymology": "燦: 火를 뜻으로 해 눈부심이다. 然: 然은 肉(고기)·犬(개)·火(불)의 회의자로 본래 '굽다'였으나 '그러하다·옳게 여기다'로 가차되었다.",
+    "simplified": "灿然"
    },
    {
-    "g": "旺"
+    "g": "恐",
+    "pos": "부사",
+    "lemma": "恐",
+    "pinyin": "kǒng",
+    "kr_reading": "두려워할 공",
+    "syntax": "[VP [ADV 恐] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "아마",
+    "background": "추측이다.",
+    "etymology": "恐은 心과 巩(성부)의 형성자이다. 《說文解字》(설문해자)는 懼也로 풀이한다.",
+    "simplified": "恐"
    },
    {
-    "g": "氣"
+    "g": "未可",
+    "pos": "부사",
+    "lemma": "未可",
+    "pinyin": "wèi kě",
+    "kr_reading": "아닐 미, 옳을 가",
+    "syntax": "[VP [ADV 未可] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "수 없을 듯하오",
+    "background": "불가다.",
+    "etymology": "未: 未는 나무(木) 위에 가지와 잎이 무성한 모양의 상형자로, 음차를 통해 시간적 부정(\"아직 ~않다\")을 뜻하게 되었다. 可: 可는 口와 丂의 형성자이다.",
+    "simplified": "未可"
    },
    {
-    "g": "燦"
+    "g": "圖",
+    "pos": "동사",
+    "lemma": "圖",
+    "pinyin": "tú",
+    "kr_reading": "그림 도",
+    "syntax": "[VP [V 圖]] 서술어다.",
+    "meaning": "도모할",
+    "background": "도모다.",
+    "etymology": "《說文解字》(설문해자)는 囗(둘레)와 啚의 회의자로 지도를 그리며 계획함에서 '도모하다'로 확장되었다. Baxter-Sagart는 상고음 *[d]ˤa를 재구한다.",
+    "simplified": "图"
    },
    {
-    "g": "然，"
-   },
-   {
-    "g": "恐"
-   },
-   {
-    "g": "未"
-   },
-   {
-    "g": "可"
-   },
-   {
-    "g": "圖"
-   },
-   {
-    "g": "也。」"
+    "g": "也。」",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "~이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.279",
   "trans": "순유가 말하였다. \"승상의 하늘 같은 위엄으로 무엇인들 복종하지 않겠습니까?\"",
   "words": [
    {
-    "g": "攸"
+    "g": "攸",
+    "pos": "고유명사",
+    "lemma": "攸",
+    "pinyin": "yōu",
+    "kr_reading": "바 유",
+    "syntax": "[S [SUBJ 攸]] 주어다.",
+    "meaning": "유가",
+    "background": "순유다.",
+    "etymology": "‘~하는 바’를 뜻하는 옛 허사다.",
+    "simplified": "攸"
    },
    {
-    "g": "曰：「"
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
-    "g": "以"
+    "g": "以",
+    "pos": "전치사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[PP [P 以] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "\"~로써",
+    "background": "수단의 전치사다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
    },
    {
-    "g": "丞"
+    "g": "丞相",
+    "pos": "명사",
+    "lemma": "丞相",
+    "pinyin": "chéngxiàng",
+    "kr_reading": "정승 승, 도울 상",
+    "syntax": "[NP [MOD 丞相] ] 를 꾸미는 관형어다.",
+    "meaning": "승상의",
+    "background": "조조다.",
+    "etymology": "丞은 아래에서 떠받들어 돕는 모양이고 相은 살피고 돕는다는 뜻이다. 진·한 이래 백관을 거느리는 최고 행정관의 이름이 되었다.",
+    "simplified": "丞相"
    },
    {
-    "g": "相"
+    "g": "天威，",
+    "pos": "명사",
+    "lemma": "天威",
+    "pinyin": "tiān wēi",
+    "kr_reading": "하늘 천, 위엄 위",
+    "syntax": "[PP  [NP 天威]] 전치사 의 목적어다.",
+    "meaning": "하늘 같은 위엄",
+    "background": "위세다.",
+    "etymology": "天은 하늘이고 威는 위엄이다. 《說文解字》(설문해자)는 天을 顛也로 풀이한다.",
+    "simplified": "天威"
    },
    {
-    "g": "天"
+    "g": "何所",
+    "pos": "부사",
+    "lemma": "何所",
+    "pinyin": "Hé suǒ",
+    "kr_reading": "어찌 하, 바 소",
+    "syntax": "[S [SUBJ 何所]] 주어다.",
+    "meaning": "어디가",
+    "background": "의문 대명사다.",
+    "etymology": "何: 짐을 멘 사람 모양에서 의문사가 되었고 인명에도 쓴다. 所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다.",
+    "simplified": "何所"
    },
    {
-    "g": "威，"
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "않겠습니까",
+    "background": "부정이다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
    },
    {
-    "g": "何"
-   },
-   {
-    "g": "所"
-   },
-   {
-    "g": "不"
-   },
-   {
-    "g": "服？」"
+    "g": "服？」",
+    "pos": "동사",
+    "lemma": "服",
+    "pinyin": "fú",
+    "kr_reading": "옷 복",
+    "syntax": "[VP [V 服]] 서술어다.",
+    "meaning": "복종하지",
+    "background": "귀순이다.",
+    "etymology": "舟(盤)와 사람을 누르는 손의 결합으로 ‘복종하다’를 뜻한다.",
+    "simplified": "服"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.280",
   "trans": "한창 바라보는데 문득 한 줄기 금빛이 땅에서 일어났다.",
   "words": [
    {
-    "g": "正"
+    "g": "正",
+    "pos": "부사",
+    "lemma": "正",
+    "pinyin": "zhèng",
+    "kr_reading": "바를 정",
+    "syntax": "[VP [ADV 正] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "막",
+    "background": "진행이다.",
+    "etymology": "正은 진행 부사 '마침'으로 쓰인다.",
+    "simplified": "正"
    },
    {
-    "g": "看"
+    "g": "看",
+    "pos": "동사",
+    "lemma": "看",
+    "pinyin": "kàn",
+    "kr_reading": "볼 간",
+    "syntax": "[VP [V 看]] 서술어다.",
+    "meaning": "보는",
+    "background": "관찰이다.",
+    "etymology": "看은 手와 目의 회의자이다. 《說文解字》(설문해자)에 눈 위에 손을 얹어 바라봄(睎也)으로 풀이된다.",
+    "simplified": "看"
    },
    {
-    "g": "間，"
+    "g": "間，",
+    "pos": "명사",
+    "lemma": "間",
+    "pinyin": "jiān",
+    "kr_reading": "사이 간",
+    "syntax": "[NP [ADV 間]] 때를 나타내는 말이다.",
+    "meaning": "사이에",
+    "background": "도중이다.",
+    "etymology": "문(門) 틈으로 달빛(月)이 비치는 모양의 閒에서 나온 글자다. 틈에서 ‘사이, 동안’의 뜻이 되었다.",
+    "simplified": "间"
    },
    {
-    "g": "忽"
+    "g": "忽",
+    "pos": "부사",
+    "lemma": "忽",
+    "pinyin": "hū",
+    "kr_reading": "문득 홀",
+    "syntax": "[VP [ADV 忽] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "문득",
+    "background": "갑자기다.",
+    "etymology": "忽은 勿과 心의 결합이다.",
+    "simplified": "忽"
    },
    {
-    "g": "見"
+    "g": "見",
+    "pos": "동사",
+    "lemma": "見",
+    "pinyin": "jiàn",
+    "kr_reading": "볼 견",
+    "syntax": "[VP [V 見]] 서술어다.",
+    "meaning": "보이니",
+    "background": "목격이다.",
+    "etymology": "눈을 크게 그린 사람 모양이다.",
+    "simplified": "见"
    },
    {
-    "g": "一"
+    "g": "一道",
+    "pos": "명사",
+    "lemma": "一道",
+    "pinyin": "yī dào",
+    "kr_reading": "한 일, 길 도",
+    "syntax": "[NP [MOD 一道] ] 를 꾸미는 관형어다.",
+    "meaning": "한 줄기",
+    "background": "수량이다.",
+    "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 道: 道는 辵과 首의 회의자이다.",
+    "simplified": "一道"
    },
    {
-    "g": "道"
+    "g": "金光，",
+    "pos": "명사",
+    "lemma": "金光",
+    "pinyin": "jīn guāng",
+    "kr_reading": "쇠 금, 빛 광",
+    "syntax": "[VP  [OBJ 金光]] 의 목적어다.",
+    "meaning": "금빛이",
+    "background": "빛줄기다.",
+    "etymology": "金: 金은 흙(土) 속 광맥(丶丶)과 덮개(亼·今 성부)의 형성·회의자이다. 光: 사람 머리 위에 불이 있는 모양의 회의자다.",
+    "simplified": "金光"
    },
    {
-    "g": "金"
+    "g": "從",
+    "pos": "전치사",
+    "lemma": "從",
+    "pinyin": "cóng",
+    "kr_reading": "좇을 종",
+    "syntax": "[PP [P 從] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에서",
+    "background": "기점의 전치사다.",
+    "etymology": "두 사람(人人)이 앞뒤로 나란히 뒤따라가는 모습을 그린 회의자이다. 한 사람이 다른 사람을 뒤쫓아 따라가는 모습에서 '따르다'라는 본뜻이 나왔고, 이로부터 어떤 지점이나 출처를 표시하는 '~로부터'라는 전치사의 용법으로 확장되었다.",
+    "simplified": "从"
    },
    {
-    "g": "光，"
+    "g": "地",
+    "pos": "명사",
+    "lemma": "地",
+    "pinyin": "dì",
+    "kr_reading": "땅 지",
+    "syntax": "[PP  [NP 地]] 전치사 의 목적어다.",
+    "meaning": "땅",
+    "background": "지면이다.",
+    "etymology": "地는 土와 也의 형성자이다.",
+    "simplified": "地"
    },
    {
-    "g": "從"
+    "g": "而",
+    "pos": "접속사",
+    "lemma": "而",
+    "pinyin": "ér",
+    "kr_reading": "말이을 이",
+    "syntax": "[ConjP [C 而]] 두 술어를 잇는 접속사다.",
+    "meaning": "그리고",
+    "background": "앞뒤 동작을 연결한다.",
+    "etymology": "본래 턱수염이 늘어진 모습을 그린 상형자였다는 설이 유력하다. 수염이라는 구체적 형상과는 무관하게, 이후 그 발음만 빌려 문장 성분을 이어주는 접속사로 가차되어 쓰이게 되었다. 오늘날 而가 부수로 들어간 글자 중에는 본래의 '수염' 이미지가 남아 있는 경우가 거의 없을 만큼, 가차 용법이 본래 뜻을 완전히 대체한 대표적 사례이다.",
+    "simplified": "而"
    },
    {
-    "g": "地"
-   },
-   {
-    "g": "而"
-   },
-   {
-    "g": "起。"
+    "g": "起。",
+    "pos": "동사",
+    "lemma": "起",
+    "pinyin": "qǐ",
+    "kr_reading": "일어날 기",
+    "syntax": "[VP [V 起]] 서술어다.",
+    "meaning": "솟아올랐다",
+    "background": "발생이다.",
+    "etymology": "달릴 주(走)와 몸 기(己)가 결합한 형성자이다. 몸을 일으켜 세워 달려 나가는 모습에서 '일어나다, 발생하다'라는 뜻이 나왔으며, 사람의 동작뿐 아니라 바람이나 사건이 '일어나다'라는 자연현상·사건의 발생을 나타내는 데도 널리 쓰인다.",
+    "simplified": "起"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.281",
   "trans": "순유가 말하였다. \"땅 밑에 반드시 보물이 있을 것입니다.\"",
   "words": [
    {
-    "g": "攸"
+    "g": "攸",
+    "pos": "고유명사",
+    "lemma": "攸",
+    "pinyin": "yōu",
+    "kr_reading": "바 유",
+    "syntax": "[S [SUBJ 攸]] 주어다.",
+    "meaning": "유가",
+    "background": "순유다.",
+    "etymology": "‘~하는 바’를 뜻하는 옛 허사다.",
+    "simplified": "攸"
    },
    {
-    "g": "曰：「"
+    "g": "曰：「",
+    "pos": "동사",
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
-    "g": "此"
+    "g": "此",
+    "pos": "대명사",
+    "lemma": "此",
+    "pinyin": "cǐ",
+    "kr_reading": "이 차",
+    "syntax": "[S [SUBJ 此]] 주어다.",
+    "meaning": "\"이는",
+    "background": "지시다.",
+    "etymology": "발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 발이 멈춰 있는 가까운 지점을 가리킨다는 데서 근칭 지시대명사 '이, 이것'이라는 뜻이 나왔다. 오늘날에도 차후(此後), 여차(如此) 등의 단어에서 '이것'을 가리키는 지시 기능이 그대로 쓰인다.",
+    "simplified": "此"
    },
    {
-    "g": "必"
+    "g": "必",
+    "pos": "부사",
+    "lemma": "必",
+    "pinyin": "bì",
+    "kr_reading": "반드시 필",
+    "syntax": "[VP [ADV 必] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "반드시",
+    "background": "확실이다.",
+    "etymology": "본래 마음 심(心)과 관련된 갈라진 나무 모양이 합쳐진 글자로 보는 설이 있으며, 이후 '반드시, 틀림없이'라는 확신의 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "必"
    },
    {
-    "g": "有"
+    "g": "有",
+    "pos": "동사",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有]] 서술어다.",
+    "meaning": "있다는 것입니다",
+    "background": "존재다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
    },
    {
-    "g": "寶"
+    "g": "寶",
+    "pos": "고유명사",
+    "lemma": "寶",
+    "pinyin": "Bǎo",
+    "kr_reading": "보배 보",
+    "syntax": "[VP  [OBJ 寶]] 의 목적어다.",
+    "meaning": "보물이",
+    "background": "귀물이다.",
+    "etymology": "집 안에 옥과 조개를 둔 모양이다.",
+    "simplified": "宝"
    },
    {
-    "g": "於"
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
    },
    {
-    "g": "地"
-   },
-   {
-    "g": "下。」"
+    "g": "地下。」",
+    "pos": "명사",
+    "lemma": "地下",
+    "pinyin": "dì xià",
+    "kr_reading": "땅 지, 아래 하",
+    "syntax": "[PP  [NP 地下]] 전치사 의 목적어다.",
+    "meaning": "땅속",
+    "background": "지중이다.",
+    "etymology": "地: 地는 土와 也의 형성자이다. 下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다.",
+    "simplified": "地下"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.282",
   "trans": "조조는 누각을 내려가 사람을 시켜 빛을 따라 파게 하였다.",
   "words": [
    {
-    "g": "操"
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
    },
    {
-    "g": "下"
+    "g": "下樓",
+    "pos": "동사",
+    "lemma": "下樓",
+    "pinyin": "xià lóu",
+    "kr_reading": "아래 하, 다락 루",
+    "syntax": "[VP [V 下樓]] 서술어다.",
+    "meaning": "누각에서 내려와",
+    "background": "하강이다.",
+    "etymology": "下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다. 樓: 木을 뜻으로, 婁를 소리로 한 누각이다.",
+    "simplified": "下楼"
    },
    {
-    "g": "樓"
+    "g": "令",
+    "pos": "동사",
+    "lemma": "令",
+    "pinyin": "lìng",
+    "kr_reading": "하여금 령",
+    "syntax": "[VP [V 令]] 서술어다.",
+    "meaning": "명해",
+    "background": "지시다.",
+    "etymology": "집 아래 무릎 꿇은 사람을 그려 명령을 내림을 나타낸 글자다.",
+    "simplified": "令"
    },
    {
-    "g": "令"
+    "g": "人",
+    "pos": "명사",
+    "lemma": "人",
+    "pinyin": "rén",
+    "kr_reading": "사람 인",
+    "syntax": "[VP  [OBJ 人]] 의 목적어다.",
+    "meaning": "사람에게",
+    "background": "인부다.",
+    "etymology": "人은 사람의 상형자이다.",
+    "simplified": "人"
    },
    {
-    "g": "人"
+    "g": "隨光",
+    "pos": "동사",
+    "lemma": "隨光",
+    "pinyin": "suí guāng",
+    "kr_reading": "따를 수, 빛 광",
+    "syntax": "[VP [V 隨光]] 서술어다.",
+    "meaning": "빛을 따라",
+    "background": "추적이다.",
+    "etymology": "隨: 《說文解字》(설문해자)는 辵과 𡐦 생략 성부의 형성자로 뒤따라감을 뜻한다. 光: 사람 머리 위에 불이 있는 모양의 회의자다.",
+    "simplified": "随光"
    },
    {
-    "g": "隨"
-   },
-   {
-    "g": "光"
-   },
-   {
-    "g": "掘"
-   },
-   {
-    "g": "之。"
+    "g": "掘之。",
+    "pos": "동사",
+    "lemma": "掘之",
+    "pinyin": "jué zhī",
+    "kr_reading": "팔 굴, 갈 지",
+    "syntax": "[VP [V 掘之]] 서술어다.",
+    "meaning": "그곳을 파게 했다",
+    "background": "굴착이다.",
+    "etymology": "掘: 手를 뜻으로, 屈을 소리로 해 파냄이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "掘之"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.283",
   "trans": "바로 이러하였다.",
   "words": [
    {
-    "g": "正"
-   },
-   {
-    "g": "是："
+    "g": "正是：",
+    "pos": "동사",
+    "lemma": "正是",
+    "pinyin": "zhèng shì",
+    "kr_reading": "바를 정, 이 시",
+    "syntax": "[VP [V 正是]] 서술어다.",
+    "meaning": "바로 이러하다",
+    "background": "결구를 여는 말이다.",
+    "etymology": "正과 是의 결합이다.",
+    "simplified": "正是"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.284",
   "trans": "별자리는 바야흐로 남쪽을 가리키는데, 금보는 문득 북쪽 땅에서 나는구나.",
   "words": [
    {
-    "g": "星"
+    "g": "星文",
+    "pos": "명사",
+    "lemma": "星文",
+    "pinyin": "xīng wén",
+    "kr_reading": "별 성, 글월 문",
+    "syntax": "[S [SUBJ 星文]] 주어다.",
+    "meaning": "별의 무늬가",
+    "background": "천문 현상이다.",
+    "etymology": "星: 빛나는 별 여러 개를 본뜬 글자다. 文: 무늬를 새긴 사람 모양에서 글·문서가 되었다.",
+    "simplified": "星文"
    },
    {
-    "g": "文"
+    "g": "方",
+    "pos": "부사",
+    "lemma": "方",
+    "pinyin": "fāng",
+    "kr_reading": "바야흐로 방",
+    "syntax": "[VP [ADV 方] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "바야흐로",
+    "background": "막이다.",
+    "etymology": "배 두 척을 나란히 묶어놓은 모습을 본뜬 상형자로 보는 견해가 있다. 두 물체가 나란히 놓인 형상에서 '모, 네모'라는 뜻과 함께, 어떤 동작이 다른 동작과 동시에 나란히 일어난다는 '바야흐로, 막'이라는 시간 부사의 뜻이 함께 파생된 것으로 풀이된다.",
+    "simplified": "方"
    },
    {
-    "g": "方"
+    "g": "向",
+    "pos": "동사",
+    "lemma": "向",
+    "pinyin": "xiàng",
+    "kr_reading": "향할 향",
+    "syntax": "[VP [V 向]] 서술어다.",
+    "meaning": "향해",
+    "background": "방향이다.",
+    "etymology": "《說文解字》(설문해자)는 宀(집)과 口(북쪽 창)의 상형·회의자로 북향 창에서 '향하다'로 확장되었다. Baxter-Sagart는 상고음 *n̥aŋ-s를 재구한다.",
+    "simplified": "向"
    },
    {
-    "g": "向"
+    "g": "南中",
+    "pos": "고유명사",
+    "lemma": "南中",
+    "pinyin": "Nánzhōng",
+    "kr_reading": "남녘 남, 가운데 중",
+    "syntax": "[VP  [OBJ 南中]] 의 목적어다.",
+    "meaning": "남쪽 하늘",
+    "background": "남방이다.",
+    "etymology": "'남쪽 가운데 땅'이라는 뜻의 지역 명칭이다. 촉한 시기 지금의 윈난·구이저우·쓰촨 남부 일대를 통틀어 일컬었다.",
+    "simplified": "南中"
    },
    {
-    "g": "南"
+    "g": "指，",
+    "pos": "동사",
+    "lemma": "指",
+    "pinyin": "zhǐ",
+    "kr_reading": "가리킬 지",
+    "syntax": "[VP [V 指]] 서술어다.",
+    "meaning": "가리키고",
+    "background": "지향이다.",
+    "etymology": "《說文解字》(설문해자)는 手와 旨의 형성자로 손가락에서 '가리키다'로 확장되었다. Baxter-Sagart는 상고음 *kijʔ를 재구한다.",
+    "simplified": "指"
    },
    {
-    "g": "中"
+    "g": "金寶",
+    "pos": "명사",
+    "lemma": "金寶",
+    "pinyin": "jīn Bǎo",
+    "kr_reading": "쇠 금, 보배 보",
+    "syntax": "[S [SUBJ 金寶]] 주어다.",
+    "meaning": "금 보물이",
+    "background": "귀물이다.",
+    "etymology": "金: 金은 흙(土) 속 광맥(丶丶)과 덮개(亼·今 성부)의 형성·회의자이다. 寶: 집 안에 옥과 조개를 둔 모양이다.",
+    "simplified": "金宝"
    },
    {
-    "g": "指，"
+    "g": "旋",
+    "pos": "부사",
+    "lemma": "旋",
+    "pinyin": "xuán",
+    "kr_reading": "돌 선",
+    "syntax": "[VP [ADV 旋] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "곧이어",
+    "background": "다시다.",
+    "etymology": "깃발과 발의 모양으로 빙 돎이다.",
+    "simplified": "旋"
    },
    {
-    "g": "金"
+    "g": "從",
+    "pos": "전치사",
+    "lemma": "從",
+    "pinyin": "cóng",
+    "kr_reading": "좇을 종",
+    "syntax": "[PP [P 從] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에서",
+    "background": "기점의 전치사다.",
+    "etymology": "두 사람(人人)이 앞뒤로 나란히 뒤따라가는 모습을 그린 회의자이다. 한 사람이 다른 사람을 뒤쫓아 따라가는 모습에서 '따르다'라는 본뜻이 나왔고, 이로부터 어떤 지점이나 출처를 표시하는 '~로부터'라는 전치사의 용법으로 확장되었다.",
+    "simplified": "从"
    },
    {
-    "g": "寶"
+    "g": "北地",
+    "pos": "고유명사",
+    "lemma": "北地",
+    "pinyin": "běi dì",
+    "kr_reading": "북녘 북, 땅 지",
+    "syntax": "[PP  [NP 北地]] 전치사 의 목적어다.",
+    "meaning": "북쪽 땅",
+    "background": "북방이다.",
+    "etymology": "北: 《說文解字》(설문해자)는 두 사람이 등을 맞댄 회의자(背의 본자)에서 방위 '북쪽'으로 가차되었다. 地: 地는 土와 也의 형성자이다.",
+    "simplified": "北地"
    },
    {
-    "g": "旋"
-   },
-   {
-    "g": "從"
-   },
-   {
-    "g": "北"
-   },
-   {
-    "g": "地"
-   },
-   {
-    "g": "生。"
+    "g": "生。",
+    "pos": "동사",
+    "lemma": "生",
+    "pinyin": "shēng",
+    "kr_reading": "날 생",
+    "syntax": "[VP [V 生]] 서술어다.",
+    "meaning": "나온다",
+    "background": "출현이다.",
+    "etymology": "生은 초목 싹의 상형자이다.",
+    "simplified": "生"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "삼국지연의 33回.285",
   "trans": "무엇을 얻었는지 모르겠으니 다음 회에서 풀어 보기로 하자.",
   "words": [
    {
-    "g": "不"
+    "g": "不知",
+    "pos": "동사",
+    "lemma": "不知",
+    "pinyin": "bùzhī",
+    "kr_reading": "아니 불, 알 지",
+    "syntax": "[VP [V 不知]] 서술어다.",
+    "meaning": "알지 못하겠으니",
+    "background": "불가지다.",
+    "etymology": "知는 《說文解字》(설문해자)에서 矢(화살처럼 빠름)와 口의 회의자로 앎을 뜻한다. Baxter-Sagart는 知를 *tre로 재구한다.",
+    "simplified": "不知"
    },
    {
-    "g": "知"
+    "g": "所得",
+    "pos": "명사",
+    "lemma": "所得",
+    "pinyin": "suǒ dé",
+    "kr_reading": "바 소, 얻을 득",
+    "syntax": "[S [SUBJ 所得]] 주어다.",
+    "meaning": "얻은 것이",
+    "background": "획득물이다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 得: 得은 彳(걷다)·貝(재물)·寸(손)의 회의자로 《說文解字》(설문해자)에 '길에서 줍다·얻다'로 풀이된다.",
+    "simplified": "所得"
    },
    {
-    "g": "所"
+    "g": "何物，",
+    "pos": "명사",
+    "lemma": "何物",
+    "pinyin": "Hé wù",
+    "kr_reading": "어찌 하, 물건 물",
+    "syntax": "[VP  [OBJ 何物]] 의 목적어다.",
+    "meaning": "무슨 물건인지",
+    "background": "의문이다.",
+    "etymology": "何: 짐을 멘 사람 모양에서 의문사가 되었고 인명에도 쓴다. 物: 牛와 勿의 결합으로 얼룩소에서 ‘사물’이 되었다.",
+    "simplified": "何物"
    },
    {
-    "g": "得"
+    "g": "且",
+    "pos": "부사",
+    "lemma": "且",
+    "pinyin": "qiě",
+    "kr_reading": "또 차",
+    "syntax": "[VP [ADV 且] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "우선",
+    "background": "잠시다.",
+    "etymology": "且는 제사상 상형에서 부사로 가차되었다.",
+    "simplified": "且"
    },
    {
-    "g": "何"
+    "g": "看",
+    "pos": "동사",
+    "lemma": "看",
+    "pinyin": "kàn",
+    "kr_reading": "볼 간",
+    "syntax": "[VP [V 看]] 서술어다.",
+    "meaning": "보라",
+    "background": "열람이다.",
+    "etymology": "看은 手와 目의 회의자이다. 《說文解字》(설문해자)에 눈 위에 손을 얹어 바라봄(睎也)으로 풀이된다.",
+    "simplified": "看"
    },
    {
-    "g": "物，"
+    "g": "下文",
+    "pos": "명사",
+    "lemma": "下文",
+    "pinyin": "xià wén",
+    "kr_reading": "아래 하, 글월 문",
+    "syntax": "[NP [MOD 下文] ] 를 꾸미는 관형어다.",
+    "meaning": "다음 회의",
+    "background": "뒤의 글이다.",
+    "etymology": "下와 文의 결합이다.",
+    "simplified": "下文"
    },
    {
-    "g": "且"
-   },
-   {
-    "g": "看"
-   },
-   {
-    "g": "下"
-   },
-   {
-    "g": "文"
-   },
-   {
-    "g": "分"
-   },
-   {
-    "g": "解。"
+    "g": "分解。",
+    "pos": "동사",
+    "lemma": "分解",
+    "pinyin": "fēn jiě",
+    "kr_reading": "나눌 분, 풀 해",
+    "syntax": "[VP  [OBJ 分解]] 의 목적어다.",
+    "meaning": "풀이를",
+    "background": "설명이다.",
+    "etymology": "分은 나눔을, 解는 角·刀·牛의 회의자로 《說文解字》(설문해자)에 '소의 뿔을 갈라 풀다(判)'로 풀이된다.",
+    "simplified": "分解"
    }
-  ],
-  "plain": true
+  ]
  }
 ];
