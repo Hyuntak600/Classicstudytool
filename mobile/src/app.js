@@ -34,6 +34,23 @@
   /* ---- 로그인: 안드로이드만(아이폰은 애플 로그인을 함께 넣어야 해서 아직 숨김). 미리보기는 화면만 보인다 ---- */
   if (!native || C.getPlatform() === 'android') document.documentElement.classList.add('sj-login');
 
+  /* 시험판(미리보기 서버)에서만: Google 설정 없이 동기화를 써 보는 시험 계정. 운영 서버에는 이 길이 없다(404) */
+  if (window.__SJ_TEST_LOGIN && (!native || C.getPlatform() === 'android')) {
+    var view = document.getElementById('view-account');
+    var addTest = function () {
+      var box = view && view.querySelector('.sj-ac-login');
+      if (!box || box.querySelector('.sj-app-test') || !window.SJ_sync) return;
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'sj-acct-btn sj-app-test';
+      b.textContent = '시험 계정으로 로그인';
+      b.onclick = function () {
+        b.disabled = true;
+        window.SJ_sync.devLogin().catch(function () { b.disabled = false; if (window.SJ_notify) window.SJ_notify('로그인하지 못했어요. 다시 시도해 주세요.'); });
+      };
+      box.lastElementChild.appendChild(b);
+    };
+    if (view) { new MutationObserver(addTest).observe(view, { childList: true, subtree: true }); addTest(); }
+  }
+
   if (!native) return;   // 아래는 기기 기능이 필요하다
 
   /* ---- 상태 막대 글자색을 테마에 맞춤 ---- */
@@ -99,22 +116,6 @@
     e.preventDefault(); openOutside('/' + href);
   }, true);
 
-  /* 시험판(미리보기 서버)에서만: Google 설정 없이 동기화를 써 보는 시험 계정. 운영 서버에는 이 길이 없다(404) */
-  if (window.__SJ_TEST_LOGIN && (window.__APP_PREVIEW || C.getPlatform() === 'android')) {
-    var view = document.getElementById('view-account');
-    var addTest = function () {
-      var box = view && view.querySelector('.sj-ac-login');
-      if (!box || box.querySelector('.sj-app-test') || !window.SJ_sync) return;
-      var b = document.createElement('button'); b.type = 'button'; b.className = 'sj-acct-btn sj-app-test';
-      b.textContent = '시험 계정으로 로그인';
-      b.onclick = function () {
-        b.disabled = true;
-        window.SJ_sync.devLogin().catch(function () { b.disabled = false; if (window.SJ_notify) window.SJ_notify('로그인하지 못했어요. 다시 시도해 주세요.'); });
-      };
-      box.lastElementChild.appendChild(b);
-    };
-    if (view) { new MutationObserver(addTest).observe(view, { childList: true, subtree: true }); addTest(); }
-  }
 
   /* ---- 내보내기(Anki·Word·백업 JSON): 웹뷰는 a[download] 를 저장하지 못한다 → 임시 파일로 쓰고 공유 창을 연다 ---- */
   var FS = window.capacitorFilesystemPluginCapacitor, SH = window.capacitorShare;
