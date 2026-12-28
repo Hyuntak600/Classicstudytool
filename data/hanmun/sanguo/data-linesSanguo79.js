@@ -707,16 +707,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo79'] = [
     "simplified": "非"
    },
    {
-    "g": "君侯之所宜問",
+    "g": "君侯",
     "pos": "명사",
-    "lemma": "君侯之所宜問",
-    "pinyin": "jūn hóu zhī suǒ yí wèn",
-    "kr_reading": "임금 군, 제후 후, 갈 지, 바 소, 마땅 의, 물을 문",
-    "syntax": "[VP  [OBJ 君侯之所宜問]] 의 목적어다.",
-    "meaning": "군후께서 물으실 바가",
-    "background": "여기서는 ‘군후께서 물으실 바가’의 뜻으로 쓰였다.",
+    "lemma": "君侯",
+    "pinyin": "jūn hóu",
+    "kr_reading": "임금 군, 제후 후",
+    "syntax": "[S [SUBJ 君侯]] 주어다.",
+    "meaning": "군후",
+    "background": "‘군후께서 물으실 바가’에 해당하는 구절의 한 성분이다.",
     "etymology": "君: 君은 尹(다스리는 손)과 口(명령)의 회의자로 《說文解字》(설문해자)에 '존귀한 이(尊)'라 풀이된다. 侯: 과녁에 화살을 쏘는 모양에서 ‘제후’가 되었다.",
-    "simplified": "君侯之所宜问"
+    "simplified": "君侯"
+   },
+   {
+    "g": "之",
+    "pos": "소사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [HEAD 之]] 명사 성분이다.",
+    "meaning": "~이",
+    "background": "‘군후께서 물으실 바가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
+   },
+   {
+    "g": "所宜問",
+    "pos": "명사",
+    "lemma": "所宜問",
+    "pinyin": "suǒ yí wèn",
+    "kr_reading": "바 소, 마땅 의, 물을 문",
+    "syntax": "[VP  [OBJ 所宜問]] 의 목적어다.",
+    "meaning": "물을 일",
+    "background": "‘군후께서 물으실 바가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 宜: 도마 위에 고기를 차린 모양에서 ‘알맞다’가 되었다.",
+    "simplified": "所宜问"
    },
    {
     "g": "也。」",
@@ -7661,16 +7685,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo79'] = [
     "simplified": "绝"
    },
    {
-    "g": "天下文人之口。」",
+    "g": "天下",
     "pos": "명사",
-    "lemma": "天下文人之口",
-    "pinyin": "tiān xià wén rén zhī kǒu",
-    "kr_reading": "하늘 천, 아래 하, 글월 문, 사람 인, 갈 지, 입 구",
-    "syntax": "[VP  [OBJ 天下文人之口]] 의 목적어다.",
-    "meaning": "천하 문인의 입을",
-    "background": "여기서는 ‘천하 문인의 입을’의 뜻으로 쓰였다.",
-    "etymology": "天: 《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다. 下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다.",
-    "simplified": "天下文人之口"
+    "lemma": "天下",
+    "pinyin": "tiān xià",
+    "kr_reading": "하늘 천, 아래 하",
+    "syntax": "[NP [MOD 天下] ] 를 꾸미는 관형어다.",
+    "meaning": "천하",
+    "background": "‘천하 문인의 입을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "天(하늘)과 下(아래)가 결합한 복합어로, 문자 그대로는 '하늘 아래'를 뜻한다. 상고 중국의 천명(天命) 사상에서 하늘이 다스림을 위임한 온 세상이라는 뜻으로 굳어졌다.",
+    "simplified": "天下"
+   },
+   {
+    "g": "文人",
+    "pos": "명사",
+    "lemma": "文人",
+    "pinyin": "wén rén",
+    "kr_reading": "글월 문, 사람 인",
+    "syntax": "[NP [MOD 文人] ] 를 꾸미는 관형어다.",
+    "meaning": "문인",
+    "background": "‘천하 문인의 입을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "文: 무늬를 새긴 사람 모양에서 글·문서가 되었다. 人: 人은 사람의 상형자이다.",
+    "simplified": "文人"
+   },
+   {
+    "g": "之口。」",
+    "pos": "명사",
+    "lemma": "之口",
+    "pinyin": "zhī kǒu",
+    "kr_reading": "갈 지, 입 구",
+    "syntax": "[VP  [OBJ 之口]] 의 목적어다.",
+    "meaning": "입",
+    "background": "‘천하 문인의 입을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 口: 입을 본뜬 글자다.",
+    "simplified": "之口"
    }
   ]
  },
@@ -20069,16 +20117,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo79'] = [
     "simplified": "误"
    },
    {
-    "g": "吾叔姪之義，",
+    "g": "吾",
+    "pos": "대명사",
+    "lemma": "吾",
+    "pinyin": "wú",
+    "kr_reading": "나 오",
+    "syntax": "[NP [MOD 吾] ] 를 꾸미는 관형어다.",
+    "meaning": "우리",
+    "background": "‘내 숙질의 의리를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "五와 口의 결합으로 1인칭 대명사에 빌려 쓴다.",
+    "simplified": "吾"
+   },
+   {
+    "g": "叔姪",
     "pos": "명사",
-    "lemma": "吾叔姪之義",
-    "pinyin": "wú shū zhí zhī yì",
-    "kr_reading": "나 오, 아재비 숙, 조카 질, 갈 지, 옳을 의",
-    "syntax": "[VP  [OBJ 吾叔姪之義]] 의 목적어다.",
-    "meaning": "내 숙질의 의리를",
-    "background": "여기서는 ‘내 숙질의 의리를’의 뜻으로 쓰였다.",
-    "etymology": "吾: 五와 口의 결합으로 1인칭 대명사에 빌려 쓴다. 叔: 叔은 작은아버지를 뜻한다.",
-    "simplified": "吾叔侄之义"
+    "lemma": "叔姪",
+    "pinyin": "shū zhí",
+    "kr_reading": "아재비 숙, 조카 질",
+    "syntax": "[NP [MOD 叔姪] ] 를 꾸미는 관형어다.",
+    "meaning": "숙질",
+    "background": "‘내 숙질의 의리를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "叔: 叔은 작은아버지를 뜻한다. 姪: 女와 至의 결합으로 조카다.",
+    "simplified": "叔侄"
+   },
+   {
+    "g": "之義，",
+    "pos": "명사",
+    "lemma": "之義",
+    "pinyin": "zhī yì",
+    "kr_reading": "갈 지, 옳을 의",
+    "syntax": "[VP  [OBJ 之義]] 의 목적어다.",
+    "meaning": "의리",
+    "background": "‘내 숙질의 의리를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 義: 義는 羊(아름다움·제물)과 我(성부·위엄)의 형성·회의자로 마땅한 도리를 뜻한다.",
+    "simplified": "之义"
    },
    {
     "g": "又",
@@ -20105,16 +20177,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo79'] = [
     "simplified": "间"
    },
    {
-    "g": "吾父子之親，",
+    "g": "吾",
+    "pos": "대명사",
+    "lemma": "吾",
+    "pinyin": "wú",
+    "kr_reading": "나 오",
+    "syntax": "[NP [MOD 吾] ] 를 꾸미는 관형어다.",
+    "meaning": "우리",
+    "background": "‘내 부자의 정을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "五와 口의 결합으로 1인칭 대명사에 빌려 쓴다.",
+    "simplified": "吾"
+   },
+   {
+    "g": "父子",
+    "pos": "부사",
+    "lemma": "父子",
+    "pinyin": "fù zǐ",
+    "kr_reading": "아비 부, 아들 자",
+    "syntax": "[NP [MOD 父子] ] 를 꾸미는 관형어다.",
+    "meaning": "부자",
+    "background": "‘내 부자의 정을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "父는 아버지이고 子는 아들이다. 《說文解字》(설문해자)는 父를 矩也로 풀이한다.",
+    "simplified": "父子"
+   },
+   {
+    "g": "之親，",
     "pos": "명사",
-    "lemma": "吾父子之親",
-    "pinyin": "wú fù zǐ zhī qīn",
-    "kr_reading": "나 오, 아비 부, 아들 자, 갈 지, 친할 친",
-    "syntax": "[VP  [OBJ 吾父子之親]] 의 목적어다.",
-    "meaning": "내 부자의 정을",
-    "background": "여기서는 ‘내 부자의 정을’의 뜻으로 쓰였다.",
-    "etymology": "吾: 五와 口의 결합으로 1인칭 대명사에 빌려 쓴다. 父: 父는 손에 막대를 쥔 가장의 상형자이다.",
-    "simplified": "吾父子之亲"
+    "lemma": "之親",
+    "pinyin": "zhī qīn",
+    "kr_reading": "갈 지, 친할 친",
+    "syntax": "[VP  [OBJ 之親]] 의 목적어다.",
+    "meaning": "친함",
+    "background": "‘내 부자의 정을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 親: 親은 見과 亲(성부)의 형성자이다.",
+    "simplified": "之亲"
    },
    {
     "g": "使",
@@ -20153,16 +20249,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo79'] = [
     "simplified": "为"
    },
    {
-    "g": "不忠不孝之人",
-    "pos": "명사",
-    "lemma": "不忠不孝之人",
-    "pinyin": "bù zhōng bù xiào zhī rén",
-    "kr_reading": "아니 불, 충성 충, 아니 불, 효도 효, 갈 지, 사람 인",
-    "syntax": "[VP  [OBJ 不忠不孝之人]] 의 목적어다.",
-    "meaning": "불충불효한 사람이",
-    "background": "여기서는 ‘불충불효한 사람이’의 뜻으로 쓰였다.",
+    "g": "不忠",
+    "pos": "형용사",
+    "lemma": "不忠",
+    "pinyin": "bù zhōng",
+    "kr_reading": "아니 불, 충성 충",
+    "syntax": "[NP [MOD 不忠] ] 를 꾸미는 관형어다.",
+    "meaning": "불충",
+    "background": "‘불충불효한 사람이’에 해당하는 구절의 한 성분이다.",
     "etymology": "不: 부정을 나타내는 지사자이다. 忠: 心과 中의 형성자로 마음을 다함을 뜻한다.",
-    "simplified": "不忠不孝之人"
+    "simplified": "不忠"
+   },
+   {
+    "g": "不孝",
+    "pos": "형용사",
+    "lemma": "不孝",
+    "pinyin": "bù xiào",
+    "kr_reading": "아니 불, 효도 효",
+    "syntax": "[NP [MOD 不孝] ] 를 꾸미는 관형어다.",
+    "meaning": "불효",
+    "background": "‘불충불효한 사람이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 孝: 노인(耂)을 자식(子)이 받드는 모양이다.",
+    "simplified": "不孝"
+   },
+   {
+    "g": "之人",
+    "pos": "명사구",
+    "lemma": "之人",
+    "pinyin": "zhī rén",
+    "kr_reading": "갈 지, 사람 인",
+    "syntax": "[VP  [OBJ 之人]] 의 목적어다.",
+    "meaning": "사람",
+    "background": "‘불충불효한 사람이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之는 관형격 조사이고, 人은 사람의 상형자이다.",
+    "simplified": "之人"
    },
    {
     "g": "也！」",

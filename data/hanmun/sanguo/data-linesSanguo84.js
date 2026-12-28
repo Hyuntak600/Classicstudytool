@@ -5975,16 +5975,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo84'] = [
     "simplified": "此"
    },
    {
-    "g": "兵法之大忌",
+    "g": "兵法",
     "pos": "명사",
-    "lemma": "兵法之大忌",
-    "pinyin": "bīng fǎ zhī dà jì",
-    "kr_reading": "병사 병, 법 법, 갈 지, 큰 대, 꺼릴 기",
-    "syntax": "[VP  [OBJ 兵法之大忌]] 의 목적어다.",
-    "meaning": "병법의 큰 금기이다",
-    "background": "여기서는 ‘병법의 큰 금기이다’의 뜻으로 쓰였다.",
-    "etymology": "兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다. 法: 옛 자형 灋은 水·廌(해치)·去로 이루어져 공평한 판결을 상징한다.",
-    "simplified": "兵法之大忌"
+    "lemma": "兵法",
+    "pinyin": "bīngfǎ",
+    "kr_reading": "병사 병, 법 법",
+    "syntax": "[NP [MOD 兵法] ] 를 꾸미는 관형어다.",
+    "meaning": "병법",
+    "background": "‘병법의 큰 금기이다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "兵(군사)과 法의 결합이다.",
+    "simplified": "兵法"
+   },
+   {
+    "g": "之大忌",
+    "pos": "명사",
+    "lemma": "之大忌",
+    "pinyin": "zhī dà jì",
+    "kr_reading": "갈 지, 큰 대, 꺼릴 기",
+    "syntax": "[VP  [OBJ 之大忌]] 의 목적어다.",
+    "meaning": "큰 금기",
+    "background": "‘병법의 큰 금기이다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 大: 두 팔을 벌리고 선 사람을 본뜬 글자다.",
+    "simplified": "之大忌"
    },
    {
     "g": "也。",
@@ -7277,16 +7289,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo84'] = [
     "simplified": "旁涧"
    },
    {
-    "g": "林木茂盛之處。",
+    "g": "林木",
     "pos": "명사",
-    "lemma": "林木茂盛之處",
-    "pinyin": "lín mù mào chéng zhī chù",
-    "kr_reading": "수풀 림, 나무 목, 무성할 무, 담을 성, 갈 지, 곳 처",
-    "syntax": "[VP  [OBJ 林木茂盛之處]] 의 목적어다.",
-    "meaning": "숲이 무성한 곳입니다",
-    "background": "여기서는 ‘숲이 무성한 곳입니다’의 뜻으로 쓰였다.",
+    "lemma": "林木",
+    "pinyin": "lín mù",
+    "kr_reading": "수풀 림, 나무 목",
+    "syntax": "[S [SUBJ 林木]] 주어다.",
+    "meaning": "숲",
+    "background": "‘숲이 무성한 곳입니다’에 해당하는 구절의 한 성분이다.",
     "etymology": "林: 나무 두 그루로 숲을 나타낸 회의자다. 木: 나무의 줄기와 가지, 뿌리를 본뜬 상형자다.",
-    "simplified": "林木茂盛之处"
+    "simplified": "林木"
+   },
+   {
+    "g": "茂盛",
+    "pos": "동사",
+    "lemma": "茂盛",
+    "pinyin": "mào chéng",
+    "kr_reading": "무성할 무, 담을 성",
+    "syntax": "[VP [V 茂盛]] 서술어다.",
+    "meaning": "우거진",
+    "background": "‘숲이 무성한 곳입니다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "茂: 艸를 뜻으로 해 우거지고 빼어남이다. 盛: 皿과 成의 결합으로 그릇에 담음이며 이 뜻일 때 chéng이다.",
+    "simplified": "茂盛"
+   },
+   {
+    "g": "之處。",
+    "pos": "명사",
+    "lemma": "之處",
+    "pinyin": "zhī chù",
+    "kr_reading": "갈 지, 곳 처",
+    "syntax": "[VP  [OBJ 之處]] 의 목적어다.",
+    "meaning": "곳",
+    "background": "‘숲이 무성한 곳입니다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 處: 걸터앉아 머무는 모양에서 ‘곳’이 되었다.",
+    "simplified": "之处"
    }
   ]
  },
@@ -7895,16 +7931,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo84'] = [
     "simplified": "此"
    },
    {
-    "g": "兵家之大忌。",
+    "g": "兵家",
     "pos": "명사",
-    "lemma": "兵家之大忌",
-    "pinyin": "bīng jiā zhī dà jì",
-    "kr_reading": "병사 병, 집 가, 갈 지, 큰 대, 꺼릴 기",
-    "syntax": "[VP  [OBJ 兵家之大忌]] 의 목적어다.",
-    "meaning": "병가의 큰 금기요",
-    "background": "여기서는 ‘병가의 큰 금기요’의 뜻으로 쓰였다.",
+    "lemma": "兵家",
+    "pinyin": "bīng jiā",
+    "kr_reading": "병사 병, 집 가",
+    "syntax": "[NP [MOD 兵家] ] 를 꾸미는 관형어다.",
+    "meaning": "병가",
+    "background": "‘병가의 큰 금기요’에 해당하는 구절의 한 성분이다.",
     "etymology": "兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다. 家: 家는 宀과 豕의 회의·형성자이다.",
-    "simplified": "兵家之大忌"
+    "simplified": "兵家"
+   },
+   {
+    "g": "之大忌。",
+    "pos": "명사",
+    "lemma": "之大忌",
+    "pinyin": "zhī dà jì",
+    "kr_reading": "갈 지, 큰 대, 꺼릴 기",
+    "syntax": "[VP  [OBJ 之大忌]] 의 목적어다.",
+    "meaning": "큰 금기",
+    "background": "‘병가의 큰 금기요’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 大: 두 팔을 벌리고 선 사람을 본뜬 글자다.",
+    "simplified": "之大忌"
    }
   ]
  },
@@ -11771,16 +11819,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo84'] = [
     "simplified": "试"
    },
    {
-    "g": "敵人之虛人之虛實",
+    "g": "敵人",
     "pos": "명사",
-    "lemma": "敵人之虛人之虛實",
-    "pinyin": "dí rén zhī xū rén zhī xū shí",
-    "kr_reading": "대적할 적, 사람 인, 갈 지, 빌 허, 사람 인, 갈 지, 빌 허, 열매 실",
-    "syntax": "[VP  [OBJ 敵人之虛人之虛實]] 의 목적어다.",
-    "meaning": "적의 허실을 (人之虛는 겹쳐 쓴 글자)",
-    "background": "여기서는 ‘적의 허실을 (人之虛는 겹쳐 쓴 글자)’의 뜻으로 쓰였다.",
+    "lemma": "敵人",
+    "pinyin": "dí rén",
+    "kr_reading": "대적할 적, 사람 인",
+    "syntax": "[NP [MOD 敵人] ] 를 꾸미는 관형어다.",
+    "meaning": "적",
+    "background": "‘적의 허실을 (人之虛는 겹쳐 쓴 글자)’에 해당하는 구절의 한 성분이다.",
     "etymology": "敵: 敵은 攴과 啇(성부)의 형성자로 맞서다·적을 뜻한다. 人: 人은 사람의 상형자이다.",
-    "simplified": "敌人之虚人之虚实"
+    "simplified": "敌人"
+   },
+   {
+    "g": "之虛",
+    "pos": "명사",
+    "lemma": "之虛",
+    "pinyin": "zhī xū",
+    "kr_reading": "갈 지, 빌 허",
+    "syntax": "[VP  [OBJ 之虛]] 의 목적어다.",
+    "meaning": "허실",
+    "background": "‘적의 허실을 (人之虛는 겹쳐 쓴 글자)’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 虛: 큰 언덕에서 ‘비다, 거짓’이 되었다.",
+    "simplified": "之虚"
+   },
+   {
+    "g": "人之",
+    "pos": "명사",
+    "lemma": "人之",
+    "pinyin": "rén zhī",
+    "kr_reading": "사람 인, 갈 지",
+    "syntax": "[NP [MOD 人之] ] 를 꾸미는 관형어다.",
+    "meaning": "남의",
+    "background": "‘적의 허실을 (人之虛는 겹쳐 쓴 글자)’에 해당하는 구절의 한 성분이다.",
+    "etymology": "人: 人은 사람의 상형자이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "人之"
+   },
+   {
+    "g": "虛實",
+    "pos": "명사",
+    "lemma": "虛實",
+    "pinyin": "xū shí",
+    "kr_reading": "빌 허, 열매 실",
+    "syntax": "[VP  [OBJ 虛實]] 의 목적어다.",
+    "meaning": "허실",
+    "background": "‘적의 허실을 (人之虛는 겹쳐 쓴 글자)’에 해당하는 구절의 한 성분이다.",
+    "etymology": "虛: 큰 언덕에서 ‘비다, 거짓’이 되었다. 實: 집 안에 재물이 가득한 모양이다.",
+    "simplified": "虚实"
    },
    {
     "g": "耳。",

@@ -2447,16 +2447,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo82'] = [
     "simplified": "以"
    },
    {
-    "g": "輕重大小之事，",
+    "g": "輕重",
     "pos": "명사",
-    "lemma": "輕重大小之事",
-    "pinyin": "qīng zhòng dà xiǎo zhī shì",
-    "kr_reading": "가벼울 경, 무거울 중, 큰 대, 작을 소, 갈 지, 일 사",
-    "syntax": "[PP  [NP 輕重大小之事]] 전치사 의 목적어다.",
-    "meaning": "가볍고 무겁고 크고 작은 일",
-    "background": "여기서는 ‘가볍고 무겁고 크고 작은 일’의 뜻으로 쓰였다.",
+    "lemma": "輕重",
+    "pinyin": "qīng zhòng",
+    "kr_reading": "가벼울 경, 무거울 중",
+    "syntax": "[NP [MOD 輕重] ] 를 꾸미는 관형어다.",
+    "meaning": "크고 작은",
+    "background": "‘가볍고 무겁고 크고 작은 일’에 해당하는 구절의 한 성분이다.",
     "etymology": "輕: 輕은 車와 巠(소리)의 형성자로 《說文解字》(설문해자)에 '가벼운 수레'에서 '업신여기다'가 파생되었다. 重: 사람이 무거운 자루를 진 모양의 글자로 ‘무겁다, 중대하다’를 뜻한다.",
-    "simplified": "轻重大小之事"
+    "simplified": "轻重"
+   },
+   {
+    "g": "大小",
+    "pos": "명사",
+    "lemma": "大小",
+    "pinyin": "dàxiǎo",
+    "kr_reading": "큰 대, 작을 소",
+    "syntax": "[NP [MOD 大小] ] 를 꾸미는 관형어다.",
+    "meaning": "대소",
+    "background": "‘가볍고 무겁고 크고 작은 일’에 해당하는 구절의 한 성분이다.",
+    "etymology": "大(크다)와 小(작다)의 반대말을 합쳐 ‘크고 작음, 모든 것’을 뜻한다. 현대어에서는 ‘크기’라는 뜻으로 쓴다.",
+    "simplified": "大小"
+   },
+   {
+    "g": "之事，",
+    "pos": "명사",
+    "lemma": "之事",
+    "pinyin": "zhī shì",
+    "kr_reading": "갈 지, 일 사",
+    "syntax": "[VP  [OBJ 之事]] 의 목적어다.",
+    "meaning": "일",
+    "background": "‘가볍고 무겁고 크고 작은 일’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 事: 손에 깃발이나 문서를 든 모습을 그린 회의자로, 본래 관직에 있는 사람이 맡아 처리하는 직무를 뜻하는 글자였다.",
+    "simplified": "之事"
    },
    {
     "g": "與",
@@ -4757,16 +4781,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo82'] = [
     "simplified": "非"
    },
    {
-    "g": "外言所得間",
+    "g": "外言",
     "pos": "명사",
-    "lemma": "外言所得間",
-    "pinyin": "wài yán suǒ dé jiān",
-    "kr_reading": "바깥 외, 말씀 언, 바 소, 얻을 득, 사이 간",
-    "syntax": "[VP  [OBJ 外言所得間]] 의 목적어다.",
-    "meaning": "바깥 말로 이간할 바가",
-    "background": "여기서는 ‘바깥 말로 이간할 바가’의 뜻으로 쓰였다.",
+    "lemma": "外言",
+    "pinyin": "wài yán",
+    "kr_reading": "바깥 외, 말씀 언",
+    "syntax": "[S [SUBJ 外言]] 주어다.",
+    "meaning": "바깥 말",
+    "background": "‘바깥 말로 이간할 바가’에 해당하는 구절의 한 성분이다.",
     "etymology": "外: 《說文解字》(설문해자)는 夕(저녁)과 卜(점침)의 회의자로 저녁에 점을 치는 바깥·이례에서 '바깥'이 되었다고 본다. 言: 입에서 말이 나가는 모양의 글자다.",
-    "simplified": "外言所得间"
+    "simplified": "外言"
+   },
+   {
+    "g": "所得",
+    "pos": "부사",
+    "lemma": "所得",
+    "pinyin": "suǒ dé",
+    "kr_reading": "바 소, 얻을 득",
+    "syntax": "[VP [ADV 所得] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "~할 바",
+    "background": "‘바깥 말로 이간할 바가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 得: 得은 彳(걷다)·貝(재물)·寸(손)의 회의자로 《說文解字》(설문해자)에 '길에서 줍다·얻다'로 풀이된다.",
+    "simplified": "所得"
+   },
+   {
+    "g": "間",
+    "pos": "동사",
+    "lemma": "間",
+    "pinyin": "jiān",
+    "kr_reading": "사이 간",
+    "syntax": "[VP [V 間]] 서술어다.",
+    "meaning": "이간",
+    "background": "‘바깥 말로 이간할 바가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "문(門) 틈으로 달빛(月)이 비치는 모양의 閒에서 나온 글자다. 틈에서 ‘사이, 동안’의 뜻이 되었다.",
+    "simplified": "间"
    },
    {
     "g": "也。」",
@@ -9863,16 +9911,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo82'] = [
     "simplified": "天下"
    },
    {
-    "g": "欲降者之心；",
+    "g": "欲降者",
     "pos": "명사",
-    "lemma": "欲降者之心",
-    "pinyin": "yù xiáng zhě zhī xīn",
-    "kr_reading": "하고자할 욕, 항복할 항, 놈 자, 갈 지, 마음 심",
-    "syntax": "[VP  [OBJ 欲降者之心]] 의 목적어다.",
-    "meaning": "항복하려는 자의 마음을",
-    "background": "여기서는 ‘항복하려는 자의 마음을’의 뜻으로 쓰였다.",
+    "lemma": "欲降者",
+    "pinyin": "yù xiáng zhě",
+    "kr_reading": "하고자할 욕, 항복할 항, 놈 자",
+    "syntax": "[NP [MOD 欲降者] ] 를 꾸미는 관형어다.",
+    "meaning": "항복하려는 자",
+    "background": "‘항복하려는 자의 마음을’에 해당하는 구절의 한 성분이다.",
     "etymology": "欲: 欠(입을 벌림)과 谷의 결합으로 ‘바라다’를 뜻한다. 降: 언덕에서 내려옴을 그린 글자로 ‘항복’일 때 xiáng이다.",
-    "simplified": "欲降者之心"
+    "simplified": "欲降者"
+   },
+   {
+    "g": "之心；",
+    "pos": "명사",
+    "lemma": "之心",
+    "pinyin": "zhī xīn",
+    "kr_reading": "갈 지, 마음 심",
+    "syntax": "[VP  [OBJ 之心]] 의 목적어다.",
+    "meaning": "마음",
+    "background": "‘항복하려는 자의 마음을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 心: 心은 심장의 상형자이다.",
+    "simplified": "之心"
    },
    {
     "g": "不若",
@@ -10151,16 +10211,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo82'] = [
     "simplified": "尚有"
    },
    {
-    "g": "畏中原之心；",
+    "g": "畏",
+    "pos": "동사",
+    "lemma": "畏",
+    "pinyin": "wèi",
+    "kr_reading": "두려워할 외",
+    "syntax": "[VP [V 畏]] 서술어다.",
+    "meaning": "두려워",
+    "background": "‘중원을 두려워하는 마음이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "귀신 머리를 한 것이 몽둥이를 든 모양이다.",
+    "simplified": "畏"
+   },
+   {
+    "g": "中原",
+    "pos": "고유명사",
+    "lemma": "中原",
+    "pinyin": "Zhōngyuán",
+    "kr_reading": "가운데 중, 언덕 원",
+    "syntax": "[VP  [OBJ 中原]] 의 목적어다.",
+    "meaning": "중원",
+    "background": "‘중원을 두려워하는 마음이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "中(가운데)과 原(들판)의 결합으로 황하 중하류의 중심 지역을 가리킨다.",
+    "simplified": "中原"
+   },
+   {
+    "g": "之心；",
     "pos": "명사",
-    "lemma": "畏中原之心",
-    "pinyin": "wèi zhōng yuán zhī xīn",
-    "kr_reading": "두려워할 외, 가운데 중, 언덕 원, 갈 지, 마음 심",
-    "syntax": "[VP  [OBJ 畏中原之心]] 의 목적어다.",
-    "meaning": "중원을 두려워하는 마음이",
-    "background": "여기서는 ‘중원을 두려워하는 마음이’의 뜻으로 쓰였다.",
-    "etymology": "畏: 귀신 머리를 한 것이 몽둥이를 든 모양이다. 中: 깃대나 표적의 가운데를 그린 글자다.",
-    "simplified": "畏中原之心"
+    "lemma": "之心",
+    "pinyin": "zhī xīn",
+    "kr_reading": "갈 지, 마음 심",
+    "syntax": "[VP  [OBJ 之心]] 의 목적어다.",
+    "meaning": "마음",
+    "background": "‘중원을 두려워하는 마음이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 心: 心은 심장의 상형자이다.",
+    "simplified": "之心"
    },
    {
     "g": "若",
@@ -14639,16 +14723,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo82'] = [
     "simplified": "有"
    },
    {
-    "g": "萬夫不當之勇。",
+    "g": "萬夫",
     "pos": "명사",
-    "lemma": "萬夫不當之勇",
-    "pinyin": "wàn fú bù dāng zhī yǒng",
-    "kr_reading": "일만 만, 지아비 부, 아니 불, 마땅 당, 갈 지, 날랠 용",
-    "syntax": "[VP  [OBJ 萬夫不當之勇]] 의 목적어다.",
-    "meaning": "만 사람이 당하지 못할 용맹이",
-    "background": "여기서는 ‘만 사람이 당하지 못할 용맹이’의 뜻으로 쓰였다.",
+    "lemma": "萬夫",
+    "pinyin": "wàn fú",
+    "kr_reading": "일만 만, 지아비 부",
+    "syntax": "[S [SUBJ 萬夫]] 주어다.",
+    "meaning": "만 사람",
+    "background": "‘만 사람이 당하지 못할 용맹이’에 해당하는 구절의 한 성분이다.",
     "etymology": "萬: 전갈을 본뜬 글자가 수 ‘만’으로 가차되었다. 夫: 비녀를 꽂은 성인 남자를 그린 글자다.",
-    "simplified": "万夫不当之勇"
+    "simplified": "万夫"
+   },
+   {
+    "g": "不當",
+    "pos": "동사",
+    "lemma": "不當",
+    "pinyin": "bù dāng",
+    "kr_reading": "아니 불, 마땅 당",
+    "syntax": "[VP [V 不當]] 서술어다.",
+    "meaning": "못 당할",
+    "background": "‘만 사람이 당하지 못할 용맹이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 當: 田을 뜻으로, 尚을 소리로 한 글자로 밭끼리 맞먹음을 뜻한다.",
+    "simplified": "不当"
+   },
+   {
+    "g": "之勇。",
+    "pos": "명사",
+    "lemma": "之勇",
+    "pinyin": "zhī yǒng",
+    "kr_reading": "갈 지, 날랠 용",
+    "syntax": "[VP  [OBJ 之勇]] 의 목적어다.",
+    "meaning": "용맹",
+    "background": "‘만 사람이 당하지 못할 용맹이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 勇: 勇은 力과 甬(성부)의 형성자이다.",
+    "simplified": "之勇"
    }
   ]
  },
@@ -18083,16 +18191,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo82'] = [
     "simplified": "射中"
    },
    {
-    "g": "張苞所騎之馬。",
-    "pos": "명사",
-    "lemma": "張苞所騎之馬",
-    "pinyin": "Zhāng bāo suǒ jì zhī mǎ",
-    "kr_reading": "베풀 장, 덤불 포, 바 소, 말탈 기, 갈 지, 말 마",
-    "syntax": "[VP  [OBJ 張苞所騎之馬]] 의 목적어다.",
-    "meaning": "장포가 탄 말을",
-    "background": "여기서는 ‘장포가 탄 말을’의 뜻으로 쓰였다.",
+    "g": "張苞",
+    "pos": "고유명사",
+    "lemma": "張苞",
+    "pinyin": "Zhāng bāo",
+    "kr_reading": "베풀 장, 덤불 포",
+    "syntax": "[S [SUBJ 張苞]] 주어다.",
+    "meaning": "장포",
+    "background": "‘장포가 탄 말을’에 해당하는 구절의 한 성분이다.",
     "etymology": "張: 張은 弓과 長의 형성자이다. 苞: 苞는 艸와 包(성부)의 형성자이다.",
-    "simplified": "张苞所骑之马"
+    "simplified": "张苞"
+   },
+   {
+    "g": "所騎",
+    "pos": "명사",
+    "lemma": "所騎",
+    "pinyin": "suǒ jì",
+    "kr_reading": "바 소, 말탈 기",
+    "syntax": "[NP [MOD 所騎] ] 를 꾸미는 관형어다.",
+    "meaning": "타는",
+    "background": "‘장포가 탄 말을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 騎: 말 탄 군사를 뜻하며 車騎의 騎는 옛 음이 jì다.",
+    "simplified": "所骑"
+   },
+   {
+    "g": "之馬。",
+    "pos": "명사",
+    "lemma": "之馬",
+    "pinyin": "zhī mǎ",
+    "kr_reading": "갈 지, 말 마",
+    "syntax": "[VP  [OBJ 之馬]] 의 목적어다.",
+    "meaning": "말",
+    "background": "‘장포가 탄 말을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 馬: 馬는 말의 전신 상형자이다.",
+    "simplified": "之马"
    }
   ]
  },

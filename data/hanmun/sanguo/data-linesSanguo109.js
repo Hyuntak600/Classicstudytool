@@ -9935,16 +9935,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo109'] = [
     "simplified": "皆"
    },
    {
-    "g": "在寨外屯紮，",
+    "g": "在",
+    "pos": "전치사",
+    "lemma": "在",
+    "pinyin": "zài",
+    "kr_reading": "있을 재",
+    "syntax": "[PP [P 在] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "‘진채 밖에 주둔하게’에 해당하는 구절의 한 성분이다.",
+    "etymology": "才(싹)와 土로 이루어져 ‘있다’를 뜻한다.",
+    "simplified": "在"
+   },
+   {
+    "g": "寨外",
+    "pos": "명사",
+    "lemma": "寨外",
+    "pinyin": "zhài wài",
+    "kr_reading": "목책 채, 바깥 외",
+    "syntax": "[PP  [NP 寨外]] 전치사 의 목적어다.",
+    "meaning": "진 밖",
+    "background": "‘진채 밖에 주둔하게’에 해당하는 구절의 한 성분이다.",
+    "etymology": "寨: 목책을 두른 진영이다. 外: 《說文解字》(설문해자)는 夕(저녁)과 卜(점침)의 회의자로 저녁에 점을 치는 바깥·이례에서 '바깥'이 되었다고 본다.",
+    "simplified": "寨外"
+   },
+   {
+    "g": "屯紮，",
     "pos": "동사",
-    "lemma": "在寨外屯紮",
-    "pinyin": "zài zhài wài tún zhā",
-    "kr_reading": "있을 재, 목책 채, 바깥 외, 진칠 둔, 묶을 찰",
-    "syntax": "[VP [V 在寨外屯紮]] 서술어다.",
-    "meaning": "진채 밖에 주둔하게",
-    "background": "‘다 진채 밖에 주둔케 하니’에 해당하는 구절의 한 성분이다.",
-    "etymology": "在: 才(싹)와 土로 이루어져 ‘있다’를 뜻한다. 寨: 목책을 두른 진영이다.",
-    "simplified": "在寨外屯扎"
+    "lemma": "屯紮",
+    "pinyin": "tún zhā",
+    "kr_reading": "진칠 둔, 묶을 찰",
+    "syntax": "[VP [V 屯紮]] 서술어다.",
+    "meaning": "주둔",
+    "background": "‘진채 밖에 주둔하게’에 해당하는 구절의 한 성분이다.",
+    "etymology": "屯: 싹이 땅을 뚫고 나오기 어려운 모양의 글자다. 紮: 糸를 뜻으로 해 진을 침을 뜻한다.",
+    "simplified": "屯扎"
    },
    {
     "g": "迷當",

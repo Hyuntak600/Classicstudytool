@@ -2237,16 +2237,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo119'] = [
     "simplified": "趁"
    },
    {
-    "g": "平生之願矣。」",
+    "g": "平生",
     "pos": "명사",
-    "lemma": "平生之願矣",
-    "pinyin": "píng shēng zhī yuàn yǐ",
-    "kr_reading": "평평할 평, 날 생, 갈 지, 원할 원, 어조사 의",
-    "syntax": "[VP  [OBJ 平生之願矣]] 의 목적어다.",
-    "meaning": "평생 소원",
-    "background": "여기서는 ‘평생 소원’의 뜻으로 쓰였다.",
+    "lemma": "平生",
+    "pinyin": "píng shēng",
+    "kr_reading": "평평할 평, 날 생",
+    "syntax": "[NP [MOD 平生] ] 를 꾸미는 관형어다.",
+    "meaning": "평생",
+    "background": "‘평생 소원’에 해당하는 구절의 한 성분이다.",
     "etymology": "平: 《說文解字》(설문해자)의 어기가 고르게 펴지는 지사·회의자에서 평정을 뜻한다. 生: 生은 초목 싹의 상형자이다.",
-    "simplified": "平生之愿矣"
+    "simplified": "平生"
+   },
+   {
+    "g": "之願矣。」",
+    "pos": "명사",
+    "lemma": "之願矣",
+    "pinyin": "zhī yuàn yǐ",
+    "kr_reading": "갈 지, 원할 원, 어조사 의",
+    "syntax": "[VP  [OBJ 之願矣]] 의 목적어다.",
+    "meaning": "소원",
+    "background": "‘평생 소원’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 願: 願은 頁과 原의 형성자이다.",
+    "simplified": "之愿矣"
    }
   ]
  },
@@ -10571,16 +10583,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo119'] = [
     "simplified": "死"
    },
    {
-    "g": "於亂軍之中。",
+    "g": "於",
     "pos": "전치사",
-    "lemma": "於亂軍之中",
-    "pinyin": "yú luàn jūn zhī zhōng",
-    "kr_reading": "어조사 어, 어지러울 란, 군사 군, 갈 지, 가운데 중",
-    "syntax": "[PP [P 於亂軍之中] [NP ]] 를 이끄는 전치사다.",
-    "meaning": "난군 중에",
-    "background": "여기서는 ‘난군 중에’의 뜻으로 쓰였다.",
-    "etymology": "於: 본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다. 亂: 실타래를 뜻하는 요소와 손으로 다스리는 모습이 결합한 회의자로 본다.",
-    "simplified": "于乱军之中"
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "‘난군 중에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
+   },
+   {
+    "g": "亂軍",
+    "pos": "명사",
+    "lemma": "亂軍",
+    "pinyin": "luàn jūn",
+    "kr_reading": "어지러울 란, 군사 군",
+    "syntax": "[NP [MOD 亂軍] ] 를 꾸미는 관형어다.",
+    "meaning": "난군",
+    "background": "‘난군 중에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "亂: 실타래를 뜻하는 요소와 손으로 다스리는 모습이 결합한 회의자로 본다. 軍: 전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
+    "simplified": "乱军"
+   },
+   {
+    "g": "之中。",
+    "pos": "명사",
+    "lemma": "之中",
+    "pinyin": "zhī zhōng",
+    "kr_reading": "갈 지, 가운데 중",
+    "syntax": "[PP  [NP 之中]] 전치사 의 목적어다.",
+    "meaning": "속",
+    "background": "‘난군 중에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 中: 깃대나 표적의 가운데를 그린 글자다.",
+    "simplified": "之中"
    }
   ]
  },
@@ -11789,16 +11825,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo119'] = [
     "simplified": "死"
    },
    {
-    "g": "於亂軍之中。",
+    "g": "於",
     "pos": "전치사",
-    "lemma": "於亂軍之中",
-    "pinyin": "yú luàn jūn zhī zhōng",
-    "kr_reading": "어조사 어, 어지러울 란, 군사 군, 갈 지, 가운데 중",
-    "syntax": "[PP [P 於亂軍之中] [NP ]] 를 이끄는 전치사다.",
-    "meaning": "난군 중",
-    "background": "여기서는 ‘난군 중’의 뜻으로 쓰였다.",
-    "etymology": "於: 본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다. 亂: 실타래를 뜻하는 요소와 손으로 다스리는 모습이 결합한 회의자로 본다.",
-    "simplified": "于乱军之中"
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "‘난군 중’에 해당하는 구절의 한 성분이다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
+   },
+   {
+    "g": "亂軍",
+    "pos": "명사",
+    "lemma": "亂軍",
+    "pinyin": "luàn jūn",
+    "kr_reading": "어지러울 란, 군사 군",
+    "syntax": "[NP [MOD 亂軍] ] 를 꾸미는 관형어다.",
+    "meaning": "난군",
+    "background": "‘난군 중’에 해당하는 구절의 한 성분이다.",
+    "etymology": "亂: 실타래를 뜻하는 요소와 손으로 다스리는 모습이 결합한 회의자로 본다. 軍: 전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
+    "simplified": "乱军"
+   },
+   {
+    "g": "之中。",
+    "pos": "명사",
+    "lemma": "之中",
+    "pinyin": "zhī zhōng",
+    "kr_reading": "갈 지, 가운데 중",
+    "syntax": "[PP  [NP 之中]] 전치사 의 목적어다.",
+    "meaning": "속",
+    "background": "‘난군 중’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 中: 깃대나 표적의 가운데를 그린 글자다.",
+    "simplified": "之中"
    }
   ]
  },

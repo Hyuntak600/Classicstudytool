@@ -15059,16 +15059,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo76'] = [
     "simplified": "有"
    },
    {
-    "g": "周亞夫之風",
-    "pos": "명사",
-    "lemma": "周亞夫之風",
-    "pinyin": "zhōu yà fú zhī fēng",
-    "kr_reading": "두루 주, 버금 아, 지아비 부, 갈 지, 바람 풍",
-    "syntax": "[VP  [OBJ 周亞夫之風]] 의 목적어다.",
-    "meaning": "주아부의 풍모가",
-    "background": "여기서는 ‘주아부의 풍모가’의 뜻으로 쓰였다.",
+    "g": "周亞夫",
+    "pos": "고유명사",
+    "lemma": "周亞夫",
+    "pinyin": "zhōu yà fú",
+    "kr_reading": "두루 주, 버금 아, 지아비 부",
+    "syntax": "[NP [MOD 周亞夫] ] 를 꾸미는 관형어다.",
+    "meaning": "주아부",
+    "background": "‘주아부의 풍모가’에 해당하는 구절의 한 성분이다.",
     "etymology": "周: 빽빽이 채운 밭 모양에서 ‘두루’가 되었다. 亞: 亞는 고대 종묘나 무덤 평면의 상형자에서 버금·둘째로 가차되었다.",
-    "simplified": "周亚夫之风"
+    "simplified": "周亚夫"
+   },
+   {
+    "g": "之風",
+    "pos": "명사",
+    "lemma": "之風",
+    "pinyin": "zhī fēng",
+    "kr_reading": "갈 지, 바람 풍",
+    "syntax": "[VP  [OBJ 之風]] 의 목적어다.",
+    "meaning": "풍모",
+    "background": "‘주아부의 풍모가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 風: 무릇 범(凡)과 벌레 충(虫)이 결합한 형성자로 본다.",
+    "simplified": "之风"
    },
    {
     "g": "矣！」",
@@ -17015,16 +17027,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo76'] = [
     "simplified": "乃"
    },
    {
-    "g": "一己之私見；",
+    "g": "一己",
     "pos": "명사",
-    "lemma": "一己之私見",
-    "pinyin": "yī jǐ zhī sī jiàn",
-    "kr_reading": "한 일, 몸 기, 갈 지, 사사 사, 볼 견",
-    "syntax": "[VP  [OBJ 一己之私見]] 의 목적어다.",
-    "meaning": "한 사람의 사사로운 생각이었고",
-    "background": "여기서는 ‘한 사람의 사사로운 생각이었고’의 뜻으로 쓰였다.",
+    "lemma": "一己",
+    "pinyin": "yī jǐ",
+    "kr_reading": "한 일, 몸 기",
+    "syntax": "[NP [MOD 一己] ] 를 꾸미는 관형어다.",
+    "meaning": "한 사람",
+    "background": "‘한 사람의 사사로운 생각이었고’에 해당하는 구절의 한 성분이다.",
     "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 己: 새끼줄이 구부러진 모양이라는 글자로 ‘자기’를 뜻하게 되었다.",
-    "simplified": "一己之私见"
+    "simplified": "一己"
+   },
+   {
+    "g": "之私見；",
+    "pos": "명사",
+    "lemma": "之私見",
+    "pinyin": "zhī sī jiàn",
+    "kr_reading": "갈 지, 사사 사, 볼 견",
+    "syntax": "[VP  [OBJ 之私見]] 의 목적어다.",
+    "meaning": "사견",
+    "background": "‘한 사람의 사사로운 생각이었고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 私: 禾를 뜻으로, 厶를 소리로 한 글자로 개인의 몫, 사사로움을 뜻한다.",
+    "simplified": "之私见"
    },
    {
     "g": "今日之事，",
@@ -24089,16 +24113,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo76'] = [
     "simplified": "敌得"
    },
    {
-    "g": "兩家之強兵？",
+    "g": "兩家",
     "pos": "명사",
-    "lemma": "兩家之強兵",
-    "pinyin": "liǎng jiā zhī qiáng bīng",
-    "kr_reading": "두 량, 집 가, 갈 지, 강할 강, 병사 병",
-    "syntax": "[VP  [OBJ 兩家之強兵]] 의 목적어다.",
-    "meaning": "두 집안의 강한 군사를",
-    "background": "여기서는 ‘두 집안의 강한 군사를’의 뜻으로 쓰였다.",
+    "lemma": "兩家",
+    "pinyin": "liǎng jiā",
+    "kr_reading": "두 량, 집 가",
+    "syntax": "[NP [MOD 兩家] ] 를 꾸미는 관형어다.",
+    "meaning": "두 집",
+    "background": "‘두 집안의 강한 군사를’에 해당하는 구절의 한 성분이다.",
     "etymology": "兩: 수레의 두 멍에를 그린 글자에서 ‘둘’이 되었다. 家: 家는 宀과 豕의 회의·형성자이다.",
-    "simplified": "两家之强兵"
+    "simplified": "两家"
+   },
+   {
+    "g": "之強兵？",
+    "pos": "명사",
+    "lemma": "之強兵",
+    "pinyin": "zhī qiáng bīng",
+    "kr_reading": "갈 지, 강할 강, 병사 병",
+    "syntax": "[VP  [OBJ 之強兵]] 의 목적어다.",
+    "meaning": "강병",
+    "background": "‘두 집안의 강한 군사를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 強: 《說文解字》(설문해자)는 본래 虫과 弘의 형성자로 쌀벌레를 뜻하나 활(弓)의 힘센 뜻인 彊으로 가차되었다.",
+    "simplified": "之强兵"
    }
   ]
  },
@@ -26201,16 +26237,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo76'] = [
     "simplified": "救"
    },
    {
-    "g": "一車薪之火",
+    "g": "一車",
     "pos": "명사",
-    "lemma": "一車薪之火",
-    "pinyin": "yī chē xīn zhī huǒ",
-    "kr_reading": "한 일, 수레 거, 섶 신, 갈 지, 불 화",
-    "syntax": "[VP  [OBJ 一車薪之火]] 의 목적어다.",
-    "meaning": "한 수레 땔나무의 불을",
-    "background": "여기서는 ‘한 수레 땔나무의 불을’의 뜻으로 쓰였다.",
+    "lemma": "一車",
+    "pinyin": "yī chē",
+    "kr_reading": "한 일, 수레 거",
+    "syntax": "[NP [HEAD 一車]] 명사 성분이다.",
+    "meaning": "한 수레",
+    "background": "‘한 수레 땔나무의 불을’에 해당하는 구절의 한 성분이다.",
     "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 車: 수레를 본뜬 글자다.",
-    "simplified": "一车薪之火"
+    "simplified": "一车"
+   },
+   {
+    "g": "薪",
+    "pos": "명사",
+    "lemma": "薪",
+    "pinyin": "xīn",
+    "kr_reading": "섶 신",
+    "syntax": "[NP [MOD 薪] ] 를 꾸미는 관형어다.",
+    "meaning": "땔나무",
+    "background": "‘한 수레 땔나무의 불을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "艸를 뜻으로 한 땔나무다.",
+    "simplified": "薪"
+   },
+   {
+    "g": "之火",
+    "pos": "명사",
+    "lemma": "之火",
+    "pinyin": "zhī huǒ",
+    "kr_reading": "갈 지, 불 화",
+    "syntax": "[VP  [OBJ 之火]] 의 목적어다.",
+    "meaning": "불",
+    "background": "‘한 수레 땔나무의 불을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 火: 火는 타오르는 불꽃의 상형자이다.",
+    "simplified": "之火"
    },
    {
     "g": "乎？",
@@ -29147,16 +29207,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo76'] = [
     "simplified": "伤"
    },
    {
-    "g": "其兄弟之情",
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[NP [MOD 其] ] 를 꾸미는 관형어다.",
+    "meaning": "그",
+    "background": "‘그 형제의 정을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
+   },
+   {
+    "g": "兄弟",
     "pos": "명사",
-    "lemma": "其兄弟之情",
-    "pinyin": "qí xiōng dì zhī qíng",
-    "kr_reading": "그 기, 형 형, 아우 제, 갈 지, 뜻 정",
-    "syntax": "[VP  [OBJ 其兄弟之情]] 의 목적어다.",
-    "meaning": "그 형제의 정을",
-    "background": "여기서는 ‘그 형제의 정을’의 뜻으로 쓰였다.",
-    "etymology": "其: 대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 兄: 兄은 口와 儿의 회의자이다.",
-    "simplified": "其兄弟之情"
+    "lemma": "兄弟",
+    "pinyin": "xiōng dì",
+    "kr_reading": "형 형, 아우 제",
+    "syntax": "[NP [MOD 兄弟] ] 를 꾸미는 관형어다.",
+    "meaning": "형제",
+    "background": "‘그 형제의 정을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "兄은 口와 儿의 회의자로 윗사람이 축원하는 데서 '형'을 뜻하고, 弟는 《說文解字》(설문해자)에 가죽끈을 차례로 감은 모양에서 '차례·아우' 뜻이 나왔다고 풀이된다.",
+    "simplified": "兄弟"
+   },
+   {
+    "g": "之情",
+    "pos": "명사",
+    "lemma": "之情",
+    "pinyin": "zhī qíng",
+    "kr_reading": "갈 지, 뜻 정",
+    "syntax": "[VP  [OBJ 之情]] 의 목적어다.",
+    "meaning": "정",
+    "background": "‘그 형제의 정을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 情: 情은 心(마음)과 青(성부)의 형성자로 본래 마음의 감정과 실정을 뜻한다.",
+    "simplified": "之情"
    },
    {
     "g": "也。」",

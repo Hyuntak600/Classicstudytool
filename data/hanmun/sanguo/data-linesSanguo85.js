@@ -6599,16 +6599,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "乃"
    },
    {
-    "g": "百戰百勝之勢。",
-    "pos": "명사",
-    "lemma": "百戰百勝之勢",
-    "pinyin": "bǎi zhàn bǎi shèng zhī shì",
-    "kr_reading": "일백 백, 싸움 전, 일백 백, 이길 승, 갈 지, 기세 세",
-    "syntax": "[VP  [OBJ 百戰百勝之勢]] 의 목적어다.",
-    "meaning": "백 번 싸워 백 번 이기는 형세이다",
-    "background": "여기서는 ‘백 번 싸워 백 번 이기는 형세이다’의 뜻으로 쓰였다.",
+    "g": "百戰",
+    "pos": "동사",
+    "lemma": "百戰",
+    "pinyin": "bǎi zhàn",
+    "kr_reading": "일백 백, 싸움 전",
+    "syntax": "[VP [V 百戰]] 서술어다.",
+    "meaning": "백 번 싸워",
+    "background": "‘백 번 싸워 백 번 이기는 형세이다’에 해당하는 구절의 한 성분이다.",
     "etymology": "百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다. 戰: 單(사냥 도구·무기)과 戈(창)의 결합으로 ‘싸우다’를 뜻한다.",
-    "simplified": "百战百胜之势"
+    "simplified": "百战"
+   },
+   {
+    "g": "百勝",
+    "pos": "동사",
+    "lemma": "百勝",
+    "pinyin": "bǎi shèng",
+    "kr_reading": "일백 백, 이길 승",
+    "syntax": "[VP [V 百勝]] 서술어다.",
+    "meaning": "백 번 이길",
+    "background": "‘백 번 싸워 백 번 이기는 형세이다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다. 勝: 力을 뜻으로, 朕을 소리로 한 글자로 감당하고 이김이다.",
+    "simplified": "百胜"
+   },
+   {
+    "g": "之勢。",
+    "pos": "명사",
+    "lemma": "之勢",
+    "pinyin": "zhī shì",
+    "kr_reading": "갈 지, 기세 세",
+    "syntax": "[VP  [OBJ 之勢]] 의 목적어다.",
+    "meaning": "형세",
+    "background": "‘백 번 싸워 백 번 이기는 형세이다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 勢: 《說文解字》(설문해자)는 力과 埶의 형성자로 성대한 힘과 기세를 뜻한다.",
+    "simplified": "之势"
    }
   ]
  },
@@ -7499,16 +7523,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "无数"
    },
    {
-    "g": "旌旗軍器戰馬。",
+    "g": "旌旗",
     "pos": "명사",
-    "lemma": "旌旗軍器戰馬",
-    "pinyin": "jīng qí jūn qì zhàn mǎ",
-    "kr_reading": "기 정, 기 기, 군사 군, 그릇 기, 싸움 전, 말 마",
-    "syntax": "[VP  [OBJ 旌旗軍器戰馬]] 의 목적어다.",
-    "meaning": "깃발과 병기와 전마를",
-    "background": "여기서는 ‘깃발과 병기와 전마를’의 뜻으로 쓰였다.",
-    "etymology": "旌: 깃대 끝에 깃털을 단 깃발이다. 旗: 깃발(㫃)과 其의 결합이다.",
-    "simplified": "旌旗军器战马"
+    "lemma": "旌旗",
+    "pinyin": "jīngqí",
+    "kr_reading": "기 정, 기 기",
+    "syntax": "[S [SUBJ 旌旗]] 주어다.",
+    "meaning": "깃발",
+    "background": "‘깃발과 병기와 전마를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "깃대 끝에 장식을 한 깃발이다.",
+    "simplified": "旌旗"
+   },
+   {
+    "g": "軍器",
+    "pos": "명사",
+    "lemma": "軍器",
+    "pinyin": "jūn qì",
+    "kr_reading": "군사 군, 그릇 기",
+    "syntax": "[S [SUBJ 軍器]] 주어다.",
+    "meaning": "무기",
+    "background": "‘깃발과 병기와 전마를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "軍은 勹와 車의 회의자이고 器는 네 口와 犬의 회의자이다. 《說文解字》(설문해자)에 器는 여러 그릇과 도구로 풀이된다.",
+    "simplified": "军器"
+   },
+   {
+    "g": "戰馬。",
+    "pos": "명사",
+    "lemma": "戰馬",
+    "pinyin": "zhàn mǎ",
+    "kr_reading": "싸움 전, 말 마",
+    "syntax": "[S [SUBJ 戰馬]] 주어다.",
+    "meaning": "싸움말",
+    "background": "‘깃발과 병기와 전마를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "戰: 單(사냥 도구·무기)과 戈(창)의 결합으로 ‘싸우다’를 뜻한다. 馬: 馬는 말의 전신 상형자이다.",
+    "simplified": "战马"
    }
   ]
  },
@@ -11591,16 +11639,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "亦"
    },
    {
-    "g": "當世之英才",
+    "g": "當世",
     "pos": "명사",
-    "lemma": "當世之英才",
-    "pinyin": "dāng shì zhī yīng cái",
-    "kr_reading": "마땅 당, 세상 세, 갈 지, 꽃부리 영, 재주 재",
-    "syntax": "[VP  [OBJ 當世之英才]] 의 목적어다.",
-    "meaning": "당대의 뛰어난 인재입니다",
-    "background": "여기서는 ‘당대의 뛰어난 인재입니다’의 뜻으로 쓰였다.",
-    "etymology": "當: 田을 뜻으로, 尚을 소리로 한 글자로 밭끼리 맞먹음을 뜻한다. 世: 世는 十(열)을 셋 겹친 卅의 변형 지사자로 30년, 즉 한 세대를 뜻한다.",
-    "simplified": "当世之英才"
+    "lemma": "當世",
+    "pinyin": "dāngshì",
+    "kr_reading": "마땅 당, 인간 세",
+    "syntax": "[NP [MOD 當世] ] 를 꾸미는 관형어다.",
+    "meaning": "당세",
+    "background": "‘당대의 뛰어난 인재입니다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "當(마주하다, 그때)과 世(세상)의 결합으로 ‘지금 세상’을 뜻한다.",
+    "simplified": "当世"
+   },
+   {
+    "g": "之英才",
+    "pos": "명사",
+    "lemma": "之英才",
+    "pinyin": "zhī yīng cái",
+    "kr_reading": "갈 지, 꽃부리 영, 재주 재",
+    "syntax": "[VP  [OBJ 之英才]] 의 목적어다.",
+    "meaning": "영재",
+    "background": "‘당대의 뛰어난 인재입니다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 英: 艸를 뜻으로 한 글자로 꽃에서 ‘빼어난 사람’이 되었다.",
+    "simplified": "之英才"
    },
    {
     "g": "也。」",
@@ -21023,16 +21083,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "一应"
    },
    {
-    "g": "朝廷、選法、錢糧、詞訟",
+    "g": "朝廷、",
     "pos": "명사",
-    "lemma": "朝廷選法錢糧詞訟",
-    "pinyin": "cháo tíng xuǎn fǎ qián liáng cí sòng",
-    "kr_reading": "아침 조, 조정 정, 가릴 선, 법 법, 돈 전, 양식 량, 말씀 사, 송사할 송",
-    "syntax": "[VP  [OBJ 朝廷選法錢糧詞訟]] 의 목적어다.",
-    "meaning": "조정·선거·전곡·송사",
-    "background": "여기서는 ‘조정·선거·전곡·송사’의 뜻으로 쓰였다.",
-    "etymology": "朝: 해와 달이 함께 보이는 아침이며 ‘조회하다’일 때 cháo다. 廷: 임금이 정사를 보는 뜰이다.",
-    "simplified": "朝廷选法钱粮词讼"
+    "lemma": "朝廷",
+    "pinyin": "cháotíng",
+    "kr_reading": "아침 조, 조정 정",
+    "syntax": "[NP [MOD 朝廷] ] 를 꾸미는 관형어다.",
+    "meaning": "조정",
+    "background": "‘조정·선거·전곡·송사’에 해당하는 구절의 한 성분이다.",
+    "etymology": "임금이 정사를 보는 곳이다.",
+    "simplified": "朝廷"
+   },
+   {
+    "g": "選法、",
+    "pos": "명사",
+    "lemma": "選法",
+    "pinyin": "xuǎn fǎ",
+    "kr_reading": "가릴 선, 법 법",
+    "syntax": "[S [SUBJ 選法]] 주어다.",
+    "meaning": "선발법",
+    "background": "‘조정·선거·전곡·송사’에 해당하는 구절의 한 성분이다.",
+    "etymology": "選: 《說文解字》(설문해자)는 辵(가다)과 巽의 형성자로 보내다·가려 뽑다를 뜻한다. 法: 옛 자형 灋은 水·廌(해치)·去로 이루어져 공평한 판결을 상징한다.",
+    "simplified": "选法"
+   },
+   {
+    "g": "錢糧、",
+    "pos": "명사",
+    "lemma": "錢糧",
+    "pinyin": "qián liáng",
+    "kr_reading": "돈 전, 양식 량",
+    "syntax": "[S [SUBJ 錢糧]] 주어다.",
+    "meaning": "전량",
+    "background": "‘조정·선거·전곡·송사’에 해당하는 구절의 한 성분이다.",
+    "etymology": "錢: 錢은 金과 戔(성부)의 형성자로 본래 농기구(삽)에서 화폐로 확장되었다. 糧: 米를 뜻으로, 量을 소리로 한 글자로 길 떠날 때의 곡식을 뜻한다.",
+    "simplified": "钱粮"
+   },
+   {
+    "g": "詞訟",
+    "pos": "명사",
+    "lemma": "詞訟",
+    "pinyin": "cí sòng",
+    "kr_reading": "말씀 사, 송사할 송",
+    "syntax": "[S [SUBJ 詞訟]] 주어다.",
+    "meaning": "송사",
+    "background": "‘조정·선거·전곡·송사’에 해당하는 구절의 한 성분이다.",
+    "etymology": "詞: 言을 뜻으로, 司를 소리로 한 말이다. 訟: 言을 뜻으로 한 다툼의 판결이다.",
+    "simplified": "词讼"
    },
    {
     "g": "等",
@@ -26279,16 +26375,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "有"
    },
    {
-    "g": "鬼神不測之機",
+    "g": "鬼神",
     "pos": "명사",
-    "lemma": "鬼神不測之機",
-    "pinyin": "guǐ shén bù cè zhī jī",
-    "kr_reading": "귀신 귀, 귀신 신, 아니 불, 잴 측, 갈 지, 틀 기",
-    "syntax": "[VP  [OBJ 鬼神不測之機]] 의 목적어다.",
-    "meaning": "귀신도 헤아리지 못할 계책이",
-    "background": "여기서는 ‘귀신도 헤아리지 못할 계책이’의 뜻으로 쓰였다.",
-    "etymology": "鬼: 큰 머리의 귀신 모양이다. 神: 示를 뜻으로, 申을 소리로 한 신령이다.",
-    "simplified": "鬼神不测之机"
+    "lemma": "鬼神",
+    "pinyin": "guǐshén",
+    "kr_reading": "귀신 귀, 귀신 신",
+    "syntax": "[S [SUBJ 鬼神]] 주어다.",
+    "meaning": "귀신",
+    "background": "‘귀신도 헤아리지 못할 계책이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "죽은 이의 혼과 신령을 아울러 이른다.",
+    "simplified": "鬼神"
+   },
+   {
+    "g": "不測",
+    "pos": "동사",
+    "lemma": "不測",
+    "pinyin": "búcè",
+    "kr_reading": "아닐 불, 헤아릴 측",
+    "syntax": "[VP [V 不測]] 서술어다.",
+    "meaning": "못 헤아릴",
+    "background": "‘귀신도 헤아리지 못할 계책이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "헤아릴 수 없는 뜻밖의 변고다.",
+    "simplified": "不测"
+   },
+   {
+    "g": "之機",
+    "pos": "명사",
+    "lemma": "之機",
+    "pinyin": "zhī jī",
+    "kr_reading": "갈 지, 틀 기",
+    "syntax": "[VP  [OBJ 之機]] 의 목적어다.",
+    "meaning": "계략",
+    "background": "‘귀신도 헤아리지 못할 계책이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 機: 《說文解字》(설문해자)는 木과 幾의 형성자로 쇠뇌 발사 장치(主發謂之機)에서 결정적 기회로 확장되었다.",
+    "simplified": "之机"
    },
    {
     "g": "也！",

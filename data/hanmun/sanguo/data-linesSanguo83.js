@@ -23711,16 +23711,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo83'] = [
     "simplified": "有"
    },
    {
-    "g": "不聽號令者，",
-    "pos": "명사",
-    "lemma": "不聽號令者",
-    "pinyin": "bù tīng hào lìng zhě",
-    "kr_reading": "아니 불, 들을 청, 이름 호, 하여금 령, 놈 자",
-    "syntax": "[VP  [OBJ 不聽號令者]] 의 목적어다.",
-    "meaning": "호령을 듣지 않는 자가",
-    "background": "여기서는 ‘호령을 듣지 않는 자가’의 뜻으로 쓰였다.",
+    "g": "不聽",
+    "pos": "동사",
+    "lemma": "不聽",
+    "pinyin": "bù tīng",
+    "kr_reading": "아니 불, 들을 청",
+    "syntax": "[VP [V 不聽]] 서술어다.",
+    "meaning": "안 듣는",
+    "background": "‘호령을 듣지 않는 자가’에 해당하는 구절의 한 성분이다.",
     "etymology": "不: 부정을 나타내는 지사자이다. 聽: 聽은 耳(귀)·壬·悳(곧은 마음)의 회의·형성자로 \"귀 기울여 듣다·받아들이다\"가 본뜻이다.",
-    "simplified": "不听号令者"
+    "simplified": "不听"
+   },
+   {
+    "g": "號令者，",
+    "pos": "명사",
+    "lemma": "號令者",
+    "pinyin": "hào lìng zhě",
+    "kr_reading": "이름 호, 하여금 령, 놈 자",
+    "syntax": "[VP  [OBJ 號令者]] 의 목적어다.",
+    "meaning": "호령을 ~자",
+    "background": "‘호령을 듣지 않는 자가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "號: 号와 虎의 결합으로 크게 부름이다. 令: 집 아래 무릎 꿇은 사람을 그려 명령을 내림을 나타낸 글자다.",
+    "simplified": "号令者"
    },
    {
     "g": "先",
@@ -24593,16 +24605,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo83'] = [
     "simplified": "赐"
    },
    {
-    "g": "以寶劍卬綬，",
+    "g": "以",
+    "pos": "전치사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[PP [P 以] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~로써",
+    "background": "‘보검과 인끈을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
+   },
+   {
+    "g": "寶劍",
     "pos": "명사",
-    "lemma": "以寶劍卬綬",
-    "pinyin": "yǐ Bǎo jiàn áng shòu",
-    "kr_reading": "써 이, 보배 보, 칼 검, 도장 앙, 인끈 수",
-    "syntax": "[VP  [OBJ 以寶劍卬綬]] 의 목적어다.",
-    "meaning": "보검과 인끈을",
-    "background": "여기서는 ‘보검과 인끈을’의 뜻으로 쓰였다.",
-    "etymology": "以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다. 寶: 집 안에 옥과 조개를 둔 모양이다.",
-    "simplified": "以宝剑卬绶"
+    "lemma": "寶劍",
+    "pinyin": "Bǎo jiàn",
+    "kr_reading": "보배 보, 칼 검",
+    "syntax": "[PP  [NP 寶劍]] 전치사 의 목적어다.",
+    "meaning": "보검",
+    "background": "‘보검과 인끈을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "寶: 집 안에 옥과 조개를 둔 모양이다. 劍: 刀를 뜻으로 해 양날 칼이다.",
+    "simplified": "宝剑"
+   },
+   {
+    "g": "卬綬，",
+    "pos": "명사",
+    "lemma": "卬綬",
+    "pinyin": "áng shòu",
+    "kr_reading": "도장 앙, 인끈 수",
+    "syntax": "[PP  [NP 卬綬]] 전치사 의 목적어다.",
+    "meaning": "인수 (卬은 印)",
+    "background": "‘보검과 인끈을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "卬: 높이 우러름을 뜻하는 글자를 도장 印 대신 쓴 것이다. 綬: 糸를 뜻으로, 受를 소리로 한 인끈이다.",
+    "simplified": "卬绶"
    },
    {
     "g": "令",
@@ -29507,16 +29543,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo83'] = [
     "simplified": "系"
    },
    {
-    "g": "此人之詭計。」",
+    "g": "此人",
+    "pos": "명사구",
+    "lemma": "此人",
+    "pinyin": "cǐ rén",
+    "kr_reading": "이 차, 사람 인",
+    "syntax": "[NP [MOD 此人] ] 를 꾸미는 관형어다.",
+    "meaning": "이 사람",
+    "background": "‘이 사람의 속임수에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "此와 人의 결합이다.",
+    "simplified": "此人"
+   },
+   {
+    "g": "之詭計。」",
     "pos": "명사",
-    "lemma": "此人之詭計",
-    "pinyin": "cǐ rén zhī guǐ jì",
-    "kr_reading": "이 차, 사람 인, 갈 지, 속일 궤, 셈할 계",
-    "syntax": "[VP  [OBJ 此人之詭計]] 의 목적어다.",
-    "meaning": "이 사람의 속임수에",
-    "background": "여기서는 ‘이 사람의 속임수에’의 뜻으로 쓰였다.",
-    "etymology": "此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 人: 人은 사람의 상형자이다.",
-    "simplified": "此人之诡计"
+    "lemma": "之詭計",
+    "pinyin": "zhī guǐ jì",
+    "kr_reading": "갈 지, 속일 궤, 셈할 계",
+    "syntax": "[VP  [OBJ 之詭計]] 의 목적어다.",
+    "meaning": "간계",
+    "background": "‘이 사람의 속임수에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 詭: 言을 뜻으로, 危를 소리로 해 말이 바르지 않음이다.",
+    "simplified": "之诡计"
    }
   ]
  },

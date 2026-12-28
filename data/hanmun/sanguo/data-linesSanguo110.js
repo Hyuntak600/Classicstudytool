@@ -7907,16 +7907,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo110'] = [
     "simplified": "从"
    },
    {
-    "g": "肉瘤瘡口內",
+    "g": "肉瘤",
     "pos": "명사",
-    "lemma": "肉瘤瘡口內",
-    "pinyin": "ròu liú chuāng kǒu nèi",
-    "kr_reading": "고기 육, 혹 류, 부스럼 창, 입 구, 안 내",
-    "syntax": "[NP [HEAD 肉瘤瘡口內]] 명사 성분이다.",
-    "meaning": "혹 상처 안",
-    "background": "‘혹 상처 안에서’에 해당하는 구절의 한 성분이다.",
+    "lemma": "肉瘤",
+    "pinyin": "ròu liú",
+    "kr_reading": "고기 육, 혹 류",
+    "syntax": "[NP [MOD 肉瘤] ] 를 꾸미는 관형어다.",
+    "meaning": "혹",
+    "background": "‘혹 상처 안’에 해당하는 구절의 한 성분이다.",
     "etymology": "肉: 저민 고깃덩이를 본뜬 글자다. 瘤: 병 疒과 留 음이 결합해 몸에 머물러 생긴 혹을 뜻한다.",
-    "simplified": "肉瘤疮口内"
+    "simplified": "肉瘤"
+   },
+   {
+    "g": "瘡口",
+    "pos": "명사",
+    "lemma": "瘡口",
+    "pinyin": "chuāng kǒu",
+    "kr_reading": "부스럼 창, 입 구",
+    "syntax": "[NP [MOD 瘡口] ] 를 꾸미는 관형어다.",
+    "meaning": "상처",
+    "background": "‘혹 상처 안’에 해당하는 구절의 한 성분이다.",
+    "etymology": "瘡: 疒을 뜻으로, 倉을 소리로 해 상처나 헌데다. 口: 입을 본뜬 글자다.",
+    "simplified": "疮口"
+   },
+   {
+    "g": "內",
+    "pos": "부사",
+    "lemma": "內",
+    "pinyin": "nèi",
+    "kr_reading": "안 내",
+    "syntax": "[NP [HEAD 內]] 명사 성분이다.",
+    "meaning": "안",
+    "background": "‘혹 상처 안’에 해당하는 구절의 한 성분이다.",
+    "etymology": "《說文解字》(설문해자)는 冂(경계)과 入의 회의자로 안으로 들어감을 뜻한다. Baxter-Sagart는 상고음 *nˤ[u]p-s를 재구한다.",
+    "simplified": "内"
    },
    {
     "g": "迸出，",
@@ -20105,16 +20129,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo110'] = [
     "simplified": "尽带"
    },
    {
-    "g": "旌旗、鼓角、烽火之類，",
+    "g": "旌旗、",
     "pos": "명사",
-    "lemma": "旌旗鼓角烽火之類",
-    "pinyin": "jīng qí gǔ jiǎo fēng huǒ zhī lèi",
-    "kr_reading": "기 정, 기 기, 북 고, 뿔 각 / 모 각, 봉화 봉, 불 화, 갈 지, 무리 류",
-    "syntax": "[VP  [OBJ 旌旗鼓角烽火之類]] 의 목적어다.",
-    "meaning": "깃발·북·나팔·봉화 따위를",
-    "background": "여기서는 ‘깃발·북·나팔·봉화 따위를’의 뜻으로 쓰였다.",
-    "etymology": "旌: 깃대 끝에 깃털을 단 깃발이다. 旗: 깃발(㫃)과 其의 결합이다.",
-    "simplified": "旌旗鼓角烽火之类"
+    "lemma": "旌旗",
+    "pinyin": "jīngqí",
+    "kr_reading": "기 정, 기 기",
+    "syntax": "[S [SUBJ 旌旗]] 주어다.",
+    "meaning": "깃발",
+    "background": "‘깃발·북·나팔·봉화 따위를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "깃대 끝에 장식을 한 깃발이다.",
+    "simplified": "旌旗"
+   },
+   {
+    "g": "鼓角、",
+    "pos": "명사",
+    "lemma": "鼓角",
+    "pinyin": "gǔ jiǎo",
+    "kr_reading": "북 고, 뿔 각 / 모 각",
+    "syntax": "[S [SUBJ 鼓角]] 주어다.",
+    "meaning": "북 뿔피리",
+    "background": "‘깃발·북·나팔·봉화 따위를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "鼓: 북을 세워 놓고 치는 모양이다. 角: 짐승의 뾰족한 뿔 모양을 본뜬 상형자이다.",
+    "simplified": "鼓角"
+   },
+   {
+    "g": "烽火",
+    "pos": "명사",
+    "lemma": "烽火",
+    "pinyin": "fēng huǒ",
+    "kr_reading": "봉화 봉, 불 화",
+    "syntax": "[S [SUBJ 烽火]] 주어다.",
+    "meaning": "봉화",
+    "background": "‘깃발·북·나팔·봉화 따위를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "烽: 火를 뜻으로, 夆을 소리로 해 신호로 올리는 불이다. 火: 火는 타오르는 불꽃의 상형자이다.",
+    "simplified": "烽火"
+   },
+   {
+    "g": "之類，",
+    "pos": "명사",
+    "lemma": "之類",
+    "pinyin": "zhī lèi",
+    "kr_reading": "갈 지, 무리 류",
+    "syntax": "[NP [HEAD 之類]] 명사 성분이다.",
+    "meaning": "따위",
+    "background": "‘깃발·북·나팔·봉화 따위를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 類: 쌀 미(米)와 개 견(犬), 머리 혈(頁)이 결합한 형성자로 보는 설이 유력하다.",
+    "simplified": "之类"
    },
    {
     "g": "日伏",

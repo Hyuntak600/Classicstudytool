@@ -10967,16 +10967,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo117'] = [
     "simplified": "拜伏"
    },
    {
-    "g": "於公堂之下，",
+    "g": "於",
     "pos": "전치사",
-    "lemma": "於公堂之下",
-    "pinyin": "yú gōng táng zhī xià",
-    "kr_reading": "어조사 어, 공 공, 집 당, 갈 지, 아래 하",
-    "syntax": "[PP [P 於公堂之下] [NP ]] 를 이끄는 전치사다.",
-    "meaning": "공당 아래",
-    "background": "여기서는 ‘공당 아래’의 뜻으로 쓰였다.",
-    "etymology": "於: 본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다. 公: 公은 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공정함을 뜻한다.",
-    "simplified": "于公堂之下"
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "‘공당 아래’에 해당하는 구절의 한 성분이다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
+   },
+   {
+    "g": "公堂",
+    "pos": "명사",
+    "lemma": "公堂",
+    "pinyin": "gōng táng",
+    "kr_reading": "공 공, 집 당",
+    "syntax": "[NP [MOD 公堂] ] 를 꾸미는 관형어다.",
+    "meaning": "공당",
+    "background": "‘공당 아래’에 해당하는 구절의 한 성분이다.",
+    "etymology": "公: 公은 八(나눔)과 厶(사사로움)의 회의자로 사사로움을 등진 공정함을 뜻한다. 堂: 尚과 土의 결합으로 높게 쌓은 터의 집이다.",
+    "simplified": "公堂"
+   },
+   {
+    "g": "之下，",
+    "pos": "명사",
+    "lemma": "之下",
+    "pinyin": "zhīxià",
+    "kr_reading": "갈 지, 아래 하",
+    "syntax": "[PP  [NP 之下]] 전치사 의 목적어다.",
+    "meaning": "아래",
+    "background": "‘공당 아래’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之(조조)와 下(아래)의 결합으로 《說文解字》(설문해자)가 下를 기준선 아래 지사자로 풀이한다. Baxter-Sagart는 下를 *gˤraʔ로 재구한다.",
+    "simplified": "之下"
    },
    {
     "g": "泣告曰：「",

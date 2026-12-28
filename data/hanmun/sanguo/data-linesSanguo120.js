@@ -4739,16 +4739,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo120'] = [
     "simplified": "不久"
    },
    {
-    "g": "屬於他人矣！」",
+    "g": "屬於",
     "pos": "동사",
-    "lemma": "屬於他人矣",
-    "pinyin": "zhǔ yú tā rén yǐ",
-    "kr_reading": "부탁할 촉, 어조사 어, 다를 타, 사람 인, 어조사 의",
-    "syntax": "[VP [V 屬於他人矣]] 서술어다.",
-    "meaning": "남의 것",
-    "background": "여기서는 ‘남의 것’의 뜻으로 쓰였다.",
+    "lemma": "屬於",
+    "pinyin": "zhǔ yú",
+    "kr_reading": "부탁할 촉, 어조사 어",
+    "syntax": "[VP [V 屬於]] 서술어다.",
+    "meaning": "속함",
+    "background": "‘남의 것’에 해당하는 구절의 한 성분이다.",
     "etymology": "屬: 屬은 尾와 蜀의 형성자이다. 於: 본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
-    "simplified": "属于他人矣"
+    "simplified": "属于"
+   },
+   {
+    "g": "他人矣！」",
+    "pos": "명사",
+    "lemma": "他人矣",
+    "pinyin": "tā rén yǐ",
+    "kr_reading": "다를 타, 사람 인, 어조사 의",
+    "syntax": "[VP  [OBJ 他人矣]] 의 목적어다.",
+    "meaning": "남에게",
+    "background": "‘남의 것’에 해당하는 구절의 한 성분이다.",
+    "etymology": "他: 他는 亻과 也의 형성자이다. 人: 人은 사람의 상형자이다.",
+    "simplified": "他人矣"
    }
   ]
  },
@@ -19823,16 +19835,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo120'] = [
     "simplified": "旌旗"
    },
    {
-    "g": "於山林之處，",
+    "g": "於",
     "pos": "전치사",
-    "lemma": "於山林之處",
-    "pinyin": "yú shān lín zhī chù",
-    "kr_reading": "어조사 어, 메 산, 수풀 림, 갈 지, 곳 처",
-    "syntax": "[PP [P 於山林之處] [NP ]] 를 이끄는 전치사다.",
-    "meaning": "산림 곳곳",
-    "background": "여기서는 ‘산림 곳곳’의 뜻으로 쓰였다.",
-    "etymology": "於: 본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다. 山: 봉우리 셋을 본뜬 상형자다.",
-    "simplified": "于山林之处"
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "‘산림 곳곳’에 해당하는 구절의 한 성분이다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
+   },
+   {
+    "g": "山林",
+    "pos": "명사",
+    "lemma": "山林",
+    "pinyin": "shān lín",
+    "kr_reading": "메 산, 수풀 림",
+    "syntax": "[NP [MOD 山林] ] 를 꾸미는 관형어다.",
+    "meaning": "산림",
+    "background": "‘산림 곳곳’에 해당하는 구절의 한 성분이다.",
+    "etymology": "山: 봉우리 셋을 본뜬 상형자다. 林: 나무 두 그루로 숲을 나타낸 회의자다.",
+    "simplified": "山林"
+   },
+   {
+    "g": "之處，",
+    "pos": "명사",
+    "lemma": "之處",
+    "pinyin": "zhī chù",
+    "kr_reading": "갈 지, 곳 처",
+    "syntax": "[PP  [NP 之處]] 전치사 의 목적어다.",
+    "meaning": "곳",
+    "background": "‘산림 곳곳’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 處: 걸터앉아 머무는 모양에서 ‘곳’이 되었다.",
+    "simplified": "之处"
    },
    {
     "g": "日則",
@@ -22295,16 +22331,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo120'] = [
     "simplified": "无复"
    },
    {
-    "g": "有著手處也。」",
+    "g": "有",
+    "pos": "동사",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有]] 서술어다.",
+    "meaning": "있다",
+    "background": "‘손댈 곳’에 해당하는 구절의 한 성분이다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
+   },
+   {
+    "g": "著手處也。」",
     "pos": "명사",
-    "lemma": "有著手處也",
-    "pinyin": "yǒu zhù shǒu chù yě",
-    "kr_reading": "있을 유, 나타날 저, 손 수, 곳 처, 어조사 야",
-    "syntax": "[VP  [OBJ 有著手處也]] 의 목적어다.",
+    "lemma": "著手處也",
+    "pinyin": "zhù shǒu chù yě",
+    "kr_reading": "나타날 저, 손 수, 곳 처, 어조사 야",
+    "syntax": "[VP  [OBJ 著手處也]] 의 목적어다.",
     "meaning": "손댈 곳",
-    "background": "여기서는 ‘손댈 곳’의 뜻으로 쓰였다.",
-    "etymology": "有: 고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 著: 《說文解字》(설문해자)는 艸와 者의 형성자(箸의 파생)로 분명히 드러남을 뜻한다.",
-    "simplified": "有著手处也"
+    "background": "‘손댈 곳’에 해당하는 구절의 한 성분이다.",
+    "etymology": "著: 《說文解字》(설문해자)는 艸와 者의 형성자(箸의 파생)로 분명히 드러남을 뜻한다. 手: 손가락을 편 손을 본뜬 글자다.",
+    "simplified": "著手处也"
    }
   ]
  },
@@ -24413,16 +24461,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo120'] = [
     "simplified": "死"
    },
    {
-    "g": "於亂軍之中。",
+    "g": "於",
     "pos": "전치사",
-    "lemma": "於亂軍之中",
-    "pinyin": "yú luàn jūn zhī zhōng",
-    "kr_reading": "어조사 어, 어지러울 란, 군사 군, 갈 지, 가운데 중",
-    "syntax": "[PP [P 於亂軍之中] [NP ]] 를 이끄는 전치사다.",
-    "meaning": "난군 중",
-    "background": "여기서는 ‘난군 중’의 뜻으로 쓰였다.",
-    "etymology": "於: 본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다. 亂: 실타래를 뜻하는 요소와 손으로 다스리는 모습이 결합한 회의자로 본다.",
-    "simplified": "于乱军之中"
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "‘난군 중’에 해당하는 구절의 한 성분이다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
+   },
+   {
+    "g": "亂軍",
+    "pos": "명사",
+    "lemma": "亂軍",
+    "pinyin": "luàn jūn",
+    "kr_reading": "어지러울 란, 군사 군",
+    "syntax": "[NP [MOD 亂軍] ] 를 꾸미는 관형어다.",
+    "meaning": "난군",
+    "background": "‘난군 중’에 해당하는 구절의 한 성분이다.",
+    "etymology": "亂: 실타래를 뜻하는 요소와 손으로 다스리는 모습이 결합한 회의자로 본다. 軍: 전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
+    "simplified": "乱军"
+   },
+   {
+    "g": "之中。",
+    "pos": "명사",
+    "lemma": "之中",
+    "pinyin": "zhī zhōng",
+    "kr_reading": "갈 지, 가운데 중",
+    "syntax": "[PP  [NP 之中]] 전치사 의 목적어다.",
+    "meaning": "속",
+    "background": "‘난군 중’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 中: 깃대나 표적의 가운데를 그린 글자다.",
+    "simplified": "之中"
    }
   ]
  },
@@ -29873,16 +29945,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo120'] = [
     "simplified": "惜其"
    },
    {
-    "g": "不親見之耳！」",
+    "g": "不親見",
     "pos": "동사",
-    "lemma": "不親見之耳",
-    "pinyin": "bù qīn jiàn zhī ěr",
-    "kr_reading": "아니 불, 친할 친, 볼 견, 갈 지, 뿐 이",
-    "syntax": "[VP [V 不親見之耳]] 서술어다.",
+    "lemma": "不親見",
+    "pinyin": "bù qīn jiàn",
+    "kr_reading": "아니 불, 친할 친, 볼 견",
+    "syntax": "[VP [V 不親見]] 서술어다.",
     "meaning": "몸소 못 봄",
-    "background": "여기서는 ‘몸소 못 봄’의 뜻으로 쓰였다.",
+    "background": "‘몸소 못 봄’에 해당하는 구절의 한 성분이다.",
     "etymology": "不: 부정을 나타내는 지사자이다. 親: 親은 見과 亲(성부)의 형성자이다.",
-    "simplified": "不亲见之耳"
+    "simplified": "不亲见"
+   },
+   {
+    "g": "之耳！」",
+    "pos": "명사",
+    "lemma": "之耳",
+    "pinyin": "zhī ěr",
+    "kr_reading": "갈 지, 뿐 이",
+    "syntax": "[NP [HEAD 之耳]] 명사 성분이다.",
+    "meaning": "~뿐이다",
+    "background": "‘몸소 못 봄’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 耳: 耳는 귀를 본뜬 상형자이나 문말 한정 어기사로 가차되었다.",
+    "simplified": "之耳"
    }
   ]
  },

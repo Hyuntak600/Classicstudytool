@@ -14105,16 +14105,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo115'] = [
     "simplified": "正"
    },
    {
-    "g": "避禍之計也。",
-    "pos": "명사",
-    "lemma": "避禍之計也",
-    "pinyin": "bì huò zhī jì yě",
-    "kr_reading": "피할 피, 재앙 화, 갈 지, 셈할 계, 어조사 야",
-    "syntax": "[VP  [OBJ 避禍之計也]] 의 목적어다.",
-    "meaning": "화 피할 계책",
-    "background": "‘바로 화 피할 계책’에 해당하는 구절의 한 성분이다.",
+    "g": "避禍",
+    "pos": "동사",
+    "lemma": "避禍",
+    "pinyin": "bì huò",
+    "kr_reading": "피할 피, 재앙 화",
+    "syntax": "[NP [MOD 避禍] ] 를 꾸미는 관형어다.",
+    "meaning": "화 피할",
+    "background": "‘화 피할 계책’에 해당하는 구절의 한 성분이다.",
     "etymology": "避: 쉬엄쉬엄 갈 착(辶)과 임금 벽(辟)이 결합한 형성자이다. 禍: 示를 뜻으로 해 신이 내린 재앙이다.",
-    "simplified": "避祸之计也"
+    "simplified": "避祸"
+   },
+   {
+    "g": "之計也。",
+    "pos": "명사",
+    "lemma": "之計也",
+    "pinyin": "zhī jì yě",
+    "kr_reading": "갈 지, 셈할 계, 어조사 야",
+    "syntax": "[VP  [OBJ 之計也]] 의 목적어다.",
+    "meaning": "계책",
+    "background": "‘화 피할 계책’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 計: 計는 言(말)과 十(열·수)의 회의자로 \"셈을 맞추다·계획을 의논하다\"가 본뜻이다.",
+    "simplified": "之计也"
    }
   ]
  },

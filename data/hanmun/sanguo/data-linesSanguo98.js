@@ -2117,16 +2117,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "休言"
    },
    {
-    "g": "是吾所陳之意，",
+    "g": "是",
+    "pos": "동사",
+    "lemma": "是",
+    "pinyin": "shì",
+    "kr_reading": "이 시",
+    "syntax": "[VP [V 是]] 서술어다.",
+    "meaning": "~이다",
+    "background": "‘내가 아뢴 뜻이라고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "是는 日(해)과 正(바르다)의 회의자로 《說文解字》(설문해자)에 '곧고 바름(直)'으로 풀이된다. Schuessler는 지시사에서 계사로의 문법화를 상세히 논했다.",
+    "simplified": "是"
+   },
+   {
+    "g": "吾",
+    "pos": "대명사",
+    "lemma": "吾",
+    "pinyin": "wú",
+    "kr_reading": "나 오",
+    "syntax": "[S [SUBJ 吾]] 주어다.",
+    "meaning": "내",
+    "background": "‘내가 아뢴 뜻이라고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "五와 口의 결합으로 1인칭 대명사에 빌려 쓴다.",
+    "simplified": "吾"
+   },
+   {
+    "g": "所陳",
     "pos": "명사",
-    "lemma": "是吾所陳之意",
-    "pinyin": "shì wú suǒ chén zhī yì",
-    "kr_reading": "이 시, 나 오, 바 소, 베풀 진 / 성 진, 갈 지, 뜻 의",
-    "syntax": "[VP  [OBJ 是吾所陳之意]] 의 목적어다.",
-    "meaning": "내가 아뢴 뜻이라고",
-    "background": "여기서는 ‘내가 아뢴 뜻이라고’의 뜻으로 쓰였다.",
-    "etymology": "是: 是는 日(해)과 正(바르다)의 회의자로 《說文解字》(설문해자)에 '곧고 바름(直)'으로 풀이된다. 吾: 五와 口의 결합으로 1인칭 대명사에 빌려 쓴다.",
-    "simplified": "是吾所陈之意"
+    "lemma": "所陳",
+    "pinyin": "suǒ chén",
+    "kr_reading": "바 소, 베풀 진 / 성 진",
+    "syntax": "[NP [MOD 所陳] ] 를 꾸미는 관형어다.",
+    "meaning": "아뢴",
+    "background": "‘내가 아뢴 뜻이라고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 陳: 언덕 부(阝)와 동녘 진(申의 변형 등)이 결합한 형성자로 본다.",
+    "simplified": "所陈"
+   },
+   {
+    "g": "之意，",
+    "pos": "조사·명사구",
+    "lemma": "之意",
+    "pinyin": "zhī yì",
+    "kr_reading": "갈 지, 뜻 의",
+    "syntax": "[VP  [OBJ 之意]] 의 목적어다.",
+    "meaning": "뜻",
+    "background": "‘내가 아뢴 뜻이라고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之는 관형격 조사 가차자이고 意는 心과 音의 회의·형성자이다. 《說文解字》(설문해자)에 意는 마음속 뜻(志也)으로 풀이된다.",
+    "simplified": "之意"
    },
    {
     "g": "只",
@@ -2267,16 +2303,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "遣"
    },
    {
-    "g": "性急氣躁者",
-    "pos": "명사",
-    "lemma": "性急氣躁者",
-    "pinyin": "xìng jí qì zào zhě",
-    "kr_reading": "성품 성, 급할 급, 기운 기, 조급할 조, 놈 자",
-    "syntax": "[VP  [OBJ 性急氣躁者]] 의 목적어다.",
-    "meaning": "성미 급하고 조급한 자를",
-    "background": "여기서는 ‘성미 급하고 조급한 자를’의 뜻으로 쓰였다.",
+    "g": "性急",
+    "pos": "동사",
+    "lemma": "性急",
+    "pinyin": "xìng jí",
+    "kr_reading": "성품 성, 급할 급",
+    "syntax": "[VP [V 性急]] 서술어다.",
+    "meaning": "성급",
+    "background": "‘성미 급하고 조급한 자를’에 해당하는 구절의 한 성분이다.",
     "etymology": "性: 心과 生의 결합으로 타고난 마음의 바탕을 뜻한다. 急: 마음 심(心)과 미칠 급(及)이 결합한 형성자이다.",
-    "simplified": "性急气躁者"
+    "simplified": "性急"
+   },
+   {
+    "g": "氣躁者",
+    "pos": "명사",
+    "lemma": "氣躁者",
+    "pinyin": "qì zào zhě",
+    "kr_reading": "기운 기, 조급할 조, 놈 자",
+    "syntax": "[VP  [OBJ 氣躁者]] 의 목적어다.",
+    "meaning": "조급한 자",
+    "background": "‘성미 급하고 조급한 자를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "氣: 본래 손님에게 보내는 곡식(米)을 뜻했고, 气(구름 기운)를 대신해 ‘기운’을 나타내게 되었다. 躁: 足을 뜻으로 해 발을 동동 구름이다.",
+    "simplified": "气躁者"
    },
    {
     "g": "追之。」",
@@ -3155,16 +3203,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "待"
    },
    {
-    "g": "其糧盡兵退，",
-    "pos": "명사",
-    "lemma": "其糧盡兵退",
-    "pinyin": "qí liáng jìn bīng tuì",
-    "kr_reading": "그 기, 양식 량, 다할 진, 병사 병, 물러날 퇴",
-    "syntax": "[VP  [OBJ 其糧盡兵退]] 의 목적어다.",
-    "meaning": "그 양식이 다해 물러감을",
-    "background": "여기서는 ‘그 양식이 다해 물러감을’의 뜻으로 쓰였다.",
-    "etymology": "其: 대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 糧: 米를 뜻으로, 量을 소리로 한 글자로 길 떠날 때의 곡식을 뜻한다.",
-    "simplified": "其粮尽兵退"
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[S [SUBJ 其]] 주어다.",
+    "meaning": "그",
+    "background": "‘그 양식이 다해 물러감을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
+   },
+   {
+    "g": "糧盡",
+    "pos": "동사",
+    "lemma": "糧盡",
+    "pinyin": "liángjìn",
+    "kr_reading": "양식 량, 다할 진",
+    "syntax": "[VP [V 糧盡]] 서술어다.",
+    "meaning": "양식 다해",
+    "background": "‘그 양식이 다해 물러감을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "糧(양식)과 盡(다하다)의 결합으로 ‘군량이 떨어지다’를 뜻한다.",
+    "simplified": "粮尽"
+   },
+   {
+    "g": "兵退，",
+    "pos": "동사",
+    "lemma": "兵退",
+    "pinyin": "bīng tuì",
+    "kr_reading": "병사 병, 물러날 퇴",
+    "syntax": "[VP [V 兵退]] 서술어다.",
+    "meaning": "군 물러남",
+    "background": "‘그 양식이 다해 물러감을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다. 退: 退는 辵과 艮(또는 𠬝)의 형성·회의자이다.",
+    "simplified": "兵退"
    },
    {
     "g": "乘勢",
@@ -3377,16 +3449,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "干柴茅草"
    },
    {
-    "g": "以硫黃燄硝",
+    "g": "以",
     "pos": "전치사",
-    "lemma": "以硫黃燄硝",
-    "pinyin": "yǐ liú Huáng yàn xiāo",
-    "kr_reading": "써 이, 유황 류, 누를 황, 불꽃 염, 초석 초",
-    "syntax": "[PP [P 以硫黃燄硝] [NP ]] 를 이끄는 전치사다.",
-    "meaning": "유황과 염초를",
-    "background": "여기서는 ‘유황과 염초를’의 뜻으로 쓰였다.",
-    "etymology": "以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다. 硫: 돌 石과 㐬 음이 결합해 노란 광물인 유황을 뜻한다.",
-    "simplified": "以硫黄焰硝"
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[PP [P 以] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~로써",
+    "background": "‘유황과 염초를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
+   },
+   {
+    "g": "硫黃",
+    "pos": "명사",
+    "lemma": "硫黃",
+    "pinyin": "liú Huáng",
+    "kr_reading": "유황 류, 누를 황",
+    "syntax": "[PP  [NP 硫黃]] 전치사 의 목적어다.",
+    "meaning": "유황",
+    "background": "‘유황과 염초를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "硫: 돌 石과 㐬 음이 결합해 노란 광물인 유황을 뜻한다. 黃: 노란빛 패옥을 찬 사람 모양이라는 글자다.",
+    "simplified": "硫黄"
+   },
+   {
+    "g": "燄硝",
+    "pos": "명사",
+    "lemma": "燄硝",
+    "pinyin": "yàn xiāo",
+    "kr_reading": "불꽃 염, 초석 초",
+    "syntax": "[PP  [NP 燄硝]] 전치사 의 목적어다.",
+    "meaning": "염초",
+    "background": "‘유황과 염초를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "燄: 焰과 같아 타오르는 불꽃이다. 硝: 돌 石과 肖 음이 결합해 화약 원료인 초석을 뜻한다.",
+    "simplified": "焰硝"
    },
    {
     "g": "灌之，",
@@ -4385,16 +4481,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "料"
    },
    {
-    "g": "吾軍中無糧",
-    "pos": "명사",
-    "lemma": "吾軍中無糧",
-    "pinyin": "wú jūn zhōng wú liáng",
-    "kr_reading": "나 오, 군사 군, 가운데 중, 없을 무, 양식 량",
-    "syntax": "[VP  [OBJ 吾軍中無糧]] 의 목적어다.",
-    "meaning": "우리 군중에 양식이 없음을",
-    "background": "여기서는 ‘우리 군중에 양식이 없음을’의 뜻으로 쓰였다.",
-    "etymology": "吾: 五와 口의 결합으로 1인칭 대명사에 빌려 쓴다. 軍: 전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
-    "simplified": "吾军中无粮"
+    "g": "吾",
+    "pos": "대명사",
+    "lemma": "吾",
+    "pinyin": "wú",
+    "kr_reading": "나 오",
+    "syntax": "[S [SUBJ 吾]] 주어다.",
+    "meaning": "우리",
+    "background": "‘우리 군중에 양식이 없음을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "五와 口의 결합으로 1인칭 대명사에 빌려 쓴다.",
+    "simplified": "吾"
+   },
+   {
+    "g": "軍中",
+    "pos": "명사구",
+    "lemma": "軍中",
+    "pinyin": "jūn zhōng",
+    "kr_reading": "군사 군, 가운데 중",
+    "syntax": "[NP [HEAD 軍中]] 명사 성분이다.",
+    "meaning": "군중",
+    "background": "‘우리 군중에 양식이 없음을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "軍은 군사 회의자이고 中은 가운데 지사자이다. 《說文解字》(설문해자)에 中은 안·가운데로 풀이된다.",
+    "simplified": "军中"
+   },
+   {
+    "g": "無糧",
+    "pos": "동사",
+    "lemma": "無糧",
+    "pinyin": "wú liáng",
+    "kr_reading": "없을 무, 양식 량",
+    "syntax": "[VP [V 無糧]] 서술어다.",
+    "meaning": "양식 없음",
+    "background": "‘우리 군중에 양식이 없음을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "無: 無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 糧: 米를 뜻으로, 量을 소리로 한 글자로 길 떠날 때의 곡식을 뜻한다.",
+    "simplified": "无粮"
    },
    {
     "g": "也。",
@@ -5267,16 +5387,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
   "trans": "수레 위에 실은 것은 반드시 띠풀 같은 불붙는 물건일 것이오.",
   "words": [
    {
-    "g": "車上裝載者，",
-    "pos": "명사",
-    "lemma": "車上裝載者",
-    "pinyin": "chē shàng zhuāng zài zhě",
-    "kr_reading": "수레 거, 위 상, 꾸릴 장, 실을 재, 놈 자",
-    "syntax": "[S [SUBJ 車上裝載者]] 주어다.",
-    "meaning": "수레 위에 실은 것은",
-    "background": "여기서는 ‘수레 위에 실은 것은’의 뜻으로 쓰였다.",
+    "g": "車上",
+    "pos": "부사",
+    "lemma": "車上",
+    "pinyin": "chē shàng",
+    "kr_reading": "수레 거, 위 상",
+    "syntax": "[NP [HEAD 車上]] 명사 성분이다.",
+    "meaning": "수레 위",
+    "background": "‘수레 위에 실은 것은’에 해당하는 구절의 한 성분이다.",
     "etymology": "車: 수레를 본뜬 글자다. 上: 기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다.",
-    "simplified": "车上装载者"
+    "simplified": "车上"
+   },
+   {
+    "g": "裝載者，",
+    "pos": "명사",
+    "lemma": "裝載者",
+    "pinyin": "zhuāng zài zhě",
+    "kr_reading": "꾸릴 장, 실을 재, 놈 자",
+    "syntax": "[S [SUBJ 裝載者]] 주어다.",
+    "meaning": "실은 것",
+    "background": "‘수레 위에 실은 것은’에 해당하는 구절의 한 성분이다.",
+    "etymology": "裝: 衣를 뜻으로 해 짐을 꾸림이다. 載: 載는 車와 𢦏(성부)의 형성자이다.",
+    "simplified": "装载者"
    },
    {
     "g": "必",
@@ -5303,16 +5435,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "是"
    },
    {
-    "g": "茅草引火之物。",
+    "g": "茅草",
     "pos": "명사",
-    "lemma": "茅草引火之物",
-    "pinyin": "máo cǎo yǐn huǒ zhī wù",
-    "kr_reading": "띠 모, 풀 초, 이끌 인, 불 화, 갈 지, 물건 물",
-    "syntax": "[VP  [OBJ 茅草引火之物]] 의 목적어다.",
-    "meaning": "띠풀 같은 불붙는 물건",
-    "background": "여기서는 ‘띠풀 같은 불붙는 물건’의 뜻으로 쓰였다.",
+    "lemma": "茅草",
+    "pinyin": "máo cǎo",
+    "kr_reading": "띠 모, 풀 초",
+    "syntax": "[S [SUBJ 茅草]] 주어다.",
+    "meaning": "띠풀",
+    "background": "‘띠풀 같은 불붙는 물건’에 해당하는 구절의 한 성분이다.",
     "etymology": "茅: 艸를 뜻으로, 矛를 소리로 한 띠풀이다. 草: 艸를 뜻으로, 早를 소리로 한 글자로 풀이다.",
-    "simplified": "茅草引火之物"
+    "simplified": "茅草"
+   },
+   {
+    "g": "引火",
+    "pos": "동사",
+    "lemma": "引火",
+    "pinyin": "yǐn huǒ",
+    "kr_reading": "이끌 인, 불 화",
+    "syntax": "[VP [V 引火]] 서술어다.",
+    "meaning": "불 붙일",
+    "background": "‘띠풀 같은 불붙는 물건’에 해당하는 구절의 한 성분이다.",
+    "etymology": "引: 引은 弓과 丨의 회의자로 활시위를 당겨 엶에서 이끌다로 확장되었다. 火: 火는 타오르는 불꽃의 상형자이다.",
+    "simplified": "引火"
+   },
+   {
+    "g": "之物。",
+    "pos": "명사",
+    "lemma": "之物",
+    "pinyin": "zhī wù",
+    "kr_reading": "갈 지, 물건 물",
+    "syntax": "[VP  [OBJ 之物]] 의 목적어다.",
+    "meaning": "물건",
+    "background": "‘띠풀 같은 불붙는 물건’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 物: 牛와 勿의 결합으로 얼룩소에서 ‘사물’이 되었다.",
+    "simplified": "之物"
    }
   ]
  },
@@ -5483,16 +5639,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "知"
    },
    {
-    "g": "吾軍去劫糧草，",
+    "g": "吾軍",
     "pos": "명사",
-    "lemma": "吾軍去劫糧草",
-    "pinyin": "wú jūn qù jié liáng cǎo",
-    "kr_reading": "나 오, 군사 군, 갈 거, 위협할 겁, 양식 량, 풀 초",
-    "syntax": "[VP  [OBJ 吾軍去劫糧草]] 의 목적어다.",
-    "meaning": "우리 군사가 양식 빼앗으러 감을",
-    "background": "여기서는 ‘우리 군사가 양식 빼앗으러 감을’의 뜻으로 쓰였다.",
+    "lemma": "吾軍",
+    "pinyin": "wú jūn",
+    "kr_reading": "나 오, 군사 군",
+    "syntax": "[S [SUBJ 吾軍]] 주어다.",
+    "meaning": "우리 군",
+    "background": "‘우리 군사가 양식 빼앗으러 감을’에 해당하는 구절의 한 성분이다.",
     "etymology": "吾: 五와 口의 결합으로 1인칭 대명사에 빌려 쓴다. 軍: 전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
-    "simplified": "吾军去劫粮草"
+    "simplified": "吾军"
+   },
+   {
+    "g": "去劫",
+    "pos": "동사",
+    "lemma": "去劫",
+    "pinyin": "qù jié",
+    "kr_reading": "갈 거, 위협할 겁",
+    "syntax": "[VP [V 去劫]] 서술어다.",
+    "meaning": "습격하러 감",
+    "background": "‘우리 군사가 양식 빼앗으러 감을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "去: 去는 大(사람)와 凵(그릇·덮개)의 회의자로 자리를 떠남을 뜻하며 《說文解字》(설문해자)에 '사람이 서로 어긋나 떠나다'로 풀이된다. 劫: 力과 去의 결합으로 힘으로 빼앗음이다.",
+    "simplified": "去劫"
+   },
+   {
+    "g": "糧草，",
+    "pos": "명사",
+    "lemma": "糧草",
+    "pinyin": "liáng cǎo",
+    "kr_reading": "양식 량, 풀 초",
+    "syntax": "[VP  [OBJ 糧草]] 의 목적어다.",
+    "meaning": "양초",
+    "background": "‘우리 군사가 양식 빼앗으러 감을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "糧: 米를 뜻으로, 量을 소리로 한 글자로 길 떠날 때의 곡식을 뜻한다. 草: 艸를 뜻으로, 早를 소리로 한 글자로 풀이다.",
+    "simplified": "粮草"
    },
    {
     "g": "必",
@@ -6953,16 +7133,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "看"
    },
    {
-    "g": "今夜山西火起，",
+    "g": "今夜",
     "pos": "명사",
-    "lemma": "今夜山西火起",
-    "pinyin": "jīn yè shān xī huǒ qǐ",
-    "kr_reading": "이제 금, 밤 야, 메 산, 서녘 서, 불 화, 일어날 기",
-    "syntax": "[VP  [OBJ 今夜山西火起]] 의 목적어다.",
-    "meaning": "오늘 밤 산 서쪽의 불을",
-    "background": "여기서는 ‘오늘 밤 산 서쪽의 불을’의 뜻으로 쓰였다.",
+    "lemma": "今夜",
+    "pinyin": "jīn yè",
+    "kr_reading": "이제 금, 밤 야",
+    "syntax": "[NP [ADV 今夜]] 때를 나타내는 말이다.",
+    "meaning": "오늘 밤",
+    "background": "‘오늘 밤 산 서쪽의 불을’에 해당하는 구절의 한 성분이다.",
     "etymology": "今: 今은 亼(모이다)과 𠃌의 결합으로 《說文解字》(설문해자)에 '지금(是時)'이라 풀이된다. 夜: 달이 겨드랑이 아래 있는 모양으로 밤을 뜻한다.",
-    "simplified": "今夜山西火起"
+    "simplified": "今夜"
+   },
+   {
+    "g": "山西",
+    "pos": "명사",
+    "lemma": "山西",
+    "pinyin": "shān xī",
+    "kr_reading": "메 산, 서녘 서",
+    "syntax": "[NP [HEAD 山西]] 명사 성분이다.",
+    "meaning": "산 서쪽",
+    "background": "‘오늘 밤 산 서쪽의 불을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "山: 봉우리 셋을 본뜬 상형자다. 西: 새 둥지 모양의 글자로, 해 질 때 새가 깃드는 방향인 서쪽을 나타내게 되었다.",
+    "simplified": "山西"
+   },
+   {
+    "g": "火起，",
+    "pos": "동사",
+    "lemma": "火起",
+    "pinyin": "huǒ qǐ",
+    "kr_reading": "불 화, 일어날 기",
+    "syntax": "[VP [V 火起]] 서술어다.",
+    "meaning": "불 남",
+    "background": "‘오늘 밤 산 서쪽의 불을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "火: 火는 타오르는 불꽃의 상형자이다. 起: 달릴 주(走)와 몸 기(己)가 결합한 형성자이다.",
+    "simplified": "火起"
    },
    {
     "g": "蜀兵",
@@ -12023,16 +12227,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "恐"
    },
    {
-    "g": "中敵人奸計。」",
+    "g": "中",
+    "pos": "동사",
+    "lemma": "中",
+    "pinyin": "zhōng",
+    "kr_reading": "가운데 중",
+    "syntax": "[VP [V 中]] 서술어다.",
+    "meaning": "걸림",
+    "background": "‘적의 간사한 계책에 걸릴까’에 해당하는 구절의 한 성분이다.",
+    "etymology": "깃대나 표적의 가운데를 그린 글자다. 중편을 가리키기도 한다.",
+    "simplified": "中"
+   },
+   {
+    "g": "敵人",
     "pos": "명사",
-    "lemma": "中敵人奸計",
-    "pinyin": "zhōng dí rén jiān jì",
-    "kr_reading": "가운데 중, 대적할 적, 사람 인, 간사할 간, 셈할 계",
-    "syntax": "[VP  [OBJ 中敵人奸計]] 의 목적어다.",
-    "meaning": "적의 간사한 계책에 걸릴까",
-    "background": "여기서는 ‘적의 간사한 계책에 걸릴까’의 뜻으로 쓰였다.",
-    "etymology": "中: 깃대나 표적의 가운데를 그린 글자다. 敵: 敵은 攴과 啇(성부)의 형성자로 맞서다·적을 뜻한다.",
-    "simplified": "中敌人奸计"
+    "lemma": "敵人",
+    "pinyin": "dí rén",
+    "kr_reading": "대적할 적, 사람 인",
+    "syntax": "[NP [MOD 敵人] ] 를 꾸미는 관형어다.",
+    "meaning": "적",
+    "background": "‘적의 간사한 계책에 걸릴까’에 해당하는 구절의 한 성분이다.",
+    "etymology": "敵: 敵은 攴과 啇(성부)의 형성자로 맞서다·적을 뜻한다. 人: 人은 사람의 상형자이다.",
+    "simplified": "敌人"
+   },
+   {
+    "g": "奸計。」",
+    "pos": "명사",
+    "lemma": "奸計",
+    "pinyin": "jiān jì",
+    "kr_reading": "간사할 간, 셈할 계",
+    "syntax": "[VP  [OBJ 奸計]] 의 목적어다.",
+    "meaning": "간계",
+    "background": "‘적의 간사한 계책에 걸릴까’에 해당하는 구절의 한 성분이다.",
+    "etymology": "奸: 干을 소리로 한 글자로 범하고 간사함이다. 計: 計는 言(말)과 十(열·수)의 회의자로 \"셈을 맞추다·계획을 의논하다\"가 본뜻이다.",
+    "simplified": "奸计"
    }
   ]
  },
@@ -25925,16 +26153,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo98'] = [
     "simplified": "只恐"
    },
    {
-    "g": "中原乘虛擊彼，",
-    "pos": "명사",
-    "lemma": "中原乘虛擊彼",
-    "pinyin": "zhōng yuán chéng xū jī bǐ",
-    "kr_reading": "가운데 중, 언덕 원, 탈 승, 빌 허, 칠 격, 저 피",
-    "syntax": "[VP  [OBJ 中原乘虛擊彼]] 의 목적어다.",
-    "meaning": "중원이 빈틈 타 자기를 칠까",
-    "background": "여기서는 ‘중원이 빈틈 타 자기를 칠까’의 뜻으로 쓰였다.",
-    "etymology": "中: 깃대나 표적의 가운데를 그린 글자다. 原: 벼랑 아래 샘물에서 ‘본래’가 되었다.",
-    "simplified": "中原乘虚击彼"
+    "g": "中原",
+    "pos": "고유명사",
+    "lemma": "中原",
+    "pinyin": "Zhōngyuán",
+    "kr_reading": "가운데 중, 언덕 원",
+    "syntax": "[VP  [OBJ 中原]] 의 목적어다.",
+    "meaning": "중원",
+    "background": "‘중원이 빈틈 타 자기를 칠까’에 해당하는 구절의 한 성분이다.",
+    "etymology": "中(가운데)과 原(들판)의 결합으로 황하 중하류의 중심 지역을 가리킨다.",
+    "simplified": "中原"
+   },
+   {
+    "g": "乘虛",
+    "pos": "동사",
+    "lemma": "乘虛",
+    "pinyin": "chéng xū",
+    "kr_reading": "탈 승, 빌 허",
+    "syntax": "[VP [V 乘虛]] 서술어다.",
+    "meaning": "틈타",
+    "background": "‘중원이 빈틈 타 자기를 칠까’에 해당하는 구절의 한 성분이다.",
+    "etymology": "乘: 乘은 나무에 오르는 회의자로 《說文解字》(설문해자)에 '덮어 타다(覆)'로 풀이된다. 虛: 큰 언덕에서 ‘비다, 거짓’이 되었다.",
+    "simplified": "乘虚"
+   },
+   {
+    "g": "擊彼，",
+    "pos": "동사",
+    "lemma": "擊彼",
+    "pinyin": "jī bǐ",
+    "kr_reading": "칠 격, 저 피",
+    "syntax": "[VP [V 擊彼]] 서술어다.",
+    "meaning": "그를 침",
+    "background": "‘중원이 빈틈 타 자기를 칠까’에 해당하는 구절의 한 성분이다.",
+    "etymology": "擊: 手를 뜻으로, 毄를 소리로 한 글자로 ‘치다’를 뜻한다. 彼: 彼는 彳(걷다)과 皮(성부)의 형성자에서 지시대명사로 가차되었다.",
+    "simplified": "击彼"
    },
    {
     "g": "故",

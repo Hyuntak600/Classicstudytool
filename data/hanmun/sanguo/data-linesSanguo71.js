@@ -1151,16 +1151,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo71'] = [
     "simplified": "壮"
    },
    {
-    "g": "我兵之聲勢，",
+    "g": "我兵",
     "pos": "명사",
-    "lemma": "我兵之聲勢",
-    "pinyin": "wǒ bīng zhī shēng shì",
-    "kr_reading": "나 아, 병사 병, 갈 지, 소리 성, 기세 세",
-    "syntax": "[VP  [OBJ 我兵之聲勢]] 의 목적어다.",
-    "meaning": "우리 군사의 기세를",
-    "background": "여기서는 ‘우리 군사의 기세를’의 뜻으로 쓰였다.",
-    "etymology": "我: 我는 1인칭 대명사이다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
-    "simplified": "我兵之声势"
+    "lemma": "我兵",
+    "pinyin": "wǒ bīng",
+    "kr_reading": "나 아, 군사 병",
+    "syntax": "[NP [MOD 我兵] ] 를 꾸미는 관형어다.",
+    "meaning": "우리 군",
+    "background": "‘우리 군사의 기세를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "我는 톱니 달린 창 상형에서 1인칭 대명사로 가차되었으며 Baxter-Sagart 상고음 *ŋˤajʔ로 재구된다.",
+    "simplified": "我兵"
+   },
+   {
+    "g": "之聲勢，",
+    "pos": "명사",
+    "lemma": "之聲勢",
+    "pinyin": "zhī shēng shì",
+    "kr_reading": "갈 지, 소리 성, 기세 세",
+    "syntax": "[VP  [OBJ 之聲勢]] 의 목적어다.",
+    "meaning": "기세",
+    "background": "‘우리 군사의 기세를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 聲: 경쇠를 치는 소리를 듣는 모양이다.",
+    "simplified": "之声势"
    },
    {
     "g": "令",

@@ -3761,16 +3761,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo81'] = [
     "simplified": "非"
    },
    {
-    "g": "所以重社稷",
+    "g": "所以",
     "pos": "명사",
-    "lemma": "所以重社稷",
-    "pinyin": "suǒ yǐ zhòng shè jì",
-    "kr_reading": "바 소, 써 이, 무거울 중, 모일 사, 기장 직",
-    "syntax": "[VP  [OBJ 所以重社稷]] 의 목적어다.",
-    "meaning": "사직을 무겁게 여기는 바가",
-    "background": "여기서는 ‘사직을 무겁게 여기는 바가’의 뜻으로 쓰였다.",
-    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
-    "simplified": "所以重社稷"
+    "lemma": "所以",
+    "pinyin": "suǒyǐ",
+    "kr_reading": "바 소, 써 이",
+    "syntax": "[S [SUBJ 所以]] 주어다.",
+    "meaning": "~하는 까닭",
+    "background": "‘사직을 무겁게 여기는 바가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "관계대사 所와 수단 개사 以가 결합해 이유나 수단을 나타내는 문언 고정 구문이 되었다. Schuessler는 所를 *srâʔ로 재구한다.",
+    "simplified": "所以"
+   },
+   {
+    "g": "重",
+    "pos": "동사",
+    "lemma": "重",
+    "pinyin": "zhòng",
+    "kr_reading": "무거울 중",
+    "syntax": "[VP [V 重]] 서술어다.",
+    "meaning": "중히 여김",
+    "background": "‘사직을 무겁게 여기는 바가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "사람이 무거운 자루를 진 모양의 글자로 ‘무겁다, 중대하다’를 뜻한다.",
+    "simplified": "重"
+   },
+   {
+    "g": "社稷",
+    "pos": "명사",
+    "lemma": "社稷",
+    "pinyin": "shèjì",
+    "kr_reading": "토지신 사, 곡식신 직",
+    "syntax": "[VP  [OBJ 社稷]] 의 목적어다.",
+    "meaning": "사직",
+    "background": "‘사직을 무겁게 여기는 바가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "국가를 가리키는 말이다.",
+    "simplified": "社稷"
    },
    {
     "g": "也。",
@@ -6881,16 +6905,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo81'] = [
     "simplified": "出"
    },
    {
-    "g": "此不利之言！」",
+    "g": "此",
+    "pos": "대명사",
+    "lemma": "此",
+    "pinyin": "cǐ",
+    "kr_reading": "이 차",
+    "syntax": "[NP [MOD 此] ] 를 꾸미는 관형어다.",
+    "meaning": "이",
+    "background": "‘이런 불길한 말을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 발이 멈춰 있는 가까운 지점을 가리킨다는 데서 근칭 지시대명사 '이, 이것'이라는 뜻이 나왔다. 오늘날에도 차후(此後), 여차(如此) 등의 단어에서 '이것'을 가리키는 지시 기능이 그대로 쓰인다.",
+    "simplified": "此"
+   },
+   {
+    "g": "不利",
+    "pos": "동사",
+    "lemma": "不利",
+    "pinyin": "bù lì",
+    "kr_reading": "아니 불, 이로울 리",
+    "syntax": "[NP [MOD 不利] ] 를 꾸미는 관형어다.",
+    "meaning": "불리한",
+    "background": "‘이런 불길한 말을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 利: 《說文解字》(설문해자)는 刀와 禾의 회의자로 낫으로 벼를 베듯 날카롭고 이로움을 뜻한다.",
+    "simplified": "不利"
+   },
+   {
+    "g": "之言！」",
     "pos": "명사",
-    "lemma": "此不利之言",
-    "pinyin": "cǐ bù lì zhī yán",
-    "kr_reading": "이 차, 아니 불, 이로울 리, 갈 지, 말씀 언",
-    "syntax": "[VP  [OBJ 此不利之言]] 의 목적어다.",
-    "meaning": "이런 불길한 말을",
-    "background": "여기서는 ‘이런 불길한 말을’의 뜻으로 쓰였다.",
-    "etymology": "此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 不: 부정을 나타내는 지사자이다.",
-    "simplified": "此不利之言"
+    "lemma": "之言",
+    "pinyin": "zhī yán",
+    "kr_reading": "갈 지, 말씀 언",
+    "syntax": "[VP  [OBJ 之言]] 의 목적어다.",
+    "meaning": "말",
+    "background": "‘이런 불길한 말을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 言: 입에서 말이 나가는 모양의 글자다.",
+    "simplified": "之言"
    }
   ]
  },
@@ -17921,16 +17969,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo81'] = [
     "simplified": "知"
    },
    {
-    "g": "人之生死吉凶，",
+    "g": "人之",
     "pos": "명사",
-    "lemma": "人之生死吉凶",
-    "pinyin": "rén zhī shēng sǐ jí xiōng",
-    "kr_reading": "사람 인, 갈 지, 날 생, 죽을 사, 길할 길, 흉할 흉",
-    "syntax": "[VP  [OBJ 人之生死吉凶]] 의 목적어다.",
-    "meaning": "사람의 생사와 길흉을",
-    "background": "여기서는 ‘사람의 생사와 길흉을’의 뜻으로 쓰였다.",
+    "lemma": "人之",
+    "pinyin": "rén zhī",
+    "kr_reading": "사람 인, 갈 지",
+    "syntax": "[NP [MOD 人之] ] 를 꾸미는 관형어다.",
+    "meaning": "사람의",
+    "background": "‘사람의 생사와 길흉을’에 해당하는 구절의 한 성분이다.",
     "etymology": "人: 人은 사람의 상형자이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
-    "simplified": "人之生死吉凶"
+    "simplified": "人之"
+   },
+   {
+    "g": "生死",
+    "pos": "명사",
+    "lemma": "生死",
+    "pinyin": "shēng sǐ",
+    "kr_reading": "날 생, 죽을 사",
+    "syntax": "[VP  [OBJ 生死]] 의 목적어다.",
+    "meaning": "생사",
+    "background": "‘사람의 생사와 길흉을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "生: 生은 초목 싹의 상형자이다. 死: 死는 歹(뼈)과 匕(사람)의 회의자로 사람이 뼈만 남는 모습이며 《說文解字》(설문해자)에 '다하다(澌)'로 풀이된다.",
+    "simplified": "生死"
+   },
+   {
+    "g": "吉凶，",
+    "pos": "명사",
+    "lemma": "吉凶",
+    "pinyin": "jí xiōng",
+    "kr_reading": "길할 길, 흉할 흉",
+    "syntax": "[VP  [OBJ 吉凶]] 의 목적어다.",
+    "meaning": "길흉",
+    "background": "‘사람의 생사와 길흉을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "吉: 士와 口를 합쳐 좋은 일이다. 凶: 함정에 빠진 모양에서 흉악함을 뜻한다.",
+    "simplified": "吉凶"
    },
    {
     "g": "乃",
@@ -17945,16 +18017,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo81'] = [
     "simplified": "乃"
    },
    {
-    "g": "當世之神仙",
+    "g": "當世",
     "pos": "명사",
-    "lemma": "當世之神仙",
-    "pinyin": "dāng shì zhī shén xiān",
-    "kr_reading": "마땅 당, 세상 세, 갈 지, 귀신 신, 신선 선",
-    "syntax": "[VP  [OBJ 當世之神仙]] 의 목적어다.",
-    "meaning": "당대의 신선",
-    "background": "여기서는 ‘당대의 신선’의 뜻으로 쓰였다.",
-    "etymology": "當: 田을 뜻으로, 尚을 소리로 한 글자로 밭끼리 맞먹음을 뜻한다. 世: 世는 十(열)을 셋 겹친 卅의 변형 지사자로 30년, 즉 한 세대를 뜻한다.",
-    "simplified": "当世之神仙"
+    "lemma": "當世",
+    "pinyin": "dāngshì",
+    "kr_reading": "마땅 당, 인간 세",
+    "syntax": "[NP [MOD 當世] ] 를 꾸미는 관형어다.",
+    "meaning": "당세",
+    "background": "‘당대의 신선’에 해당하는 구절의 한 성분이다.",
+    "etymology": "當(마주하다, 그때)과 世(세상)의 결합으로 ‘지금 세상’을 뜻한다.",
+    "simplified": "当世"
+   },
+   {
+    "g": "之神仙",
+    "pos": "명사",
+    "lemma": "之神仙",
+    "pinyin": "zhī shén xiān",
+    "kr_reading": "갈 지, 귀신 신, 신선 선",
+    "syntax": "[VP  [OBJ 之神仙]] 의 목적어다.",
+    "meaning": "신선",
+    "background": "‘당대의 신선’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 神: 示를 뜻으로, 申을 소리로 한 신령이다.",
+    "simplified": "之神仙"
    },
    {
     "g": "也。",

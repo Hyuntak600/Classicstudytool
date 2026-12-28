@@ -20303,16 +20303,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo17'] = [
     "simplified": "三日内"
    },
    {
-    "g": "不併力破城，",
+    "g": "不併力",
     "pos": "동사",
-    "lemma": "不併力破城",
-    "pinyin": "bù bìng lì pò chéng",
-    "kr_reading": "아니 불, 아우를 병, 힘 력, 깨뜨릴 파, 성 성",
-    "syntax": "[VP [V 不併力破城]] 서술어다.",
-    "meaning": "힘을 합쳐 성을 깨지 않으면",
-    "background": "함락 실패다.",
+    "lemma": "不併力",
+    "pinyin": "bù bìng lì",
+    "kr_reading": "아니 불, 아우를 병, 힘 력",
+    "syntax": "[VP [V 不併力]] 서술어다.",
+    "meaning": "힘 안 합치면",
+    "background": "‘힘을 합쳐 성을 깨지 않으면’에 해당하는 구절의 한 성분이다.",
     "etymology": "不: 부정을 나타내는 지사자이다. 併: 人을 뜻으로, 幷을 소리로 해 나란히 합침이다.",
-    "simplified": "不并力破城"
+    "simplified": "不并力"
+   },
+   {
+    "g": "破城，",
+    "pos": "명사",
+    "lemma": "破城",
+    "pinyin": "pò chéng",
+    "kr_reading": "깨뜨릴 파, 성 성",
+    "syntax": "[VP  [OBJ 破城]] 의 목적어다.",
+    "meaning": "성 깨기",
+    "background": "‘힘을 합쳐 성을 깨지 않으면’에 해당하는 구절의 한 성분이다.",
+    "etymology": "破: 돌이 깨짐이다. 城: 城은 土(흙)와 成(성부)의 형성자로 흙을 쌓아 방어벽을 이룸을 뜻한다.",
+    "simplified": "破城"
    },
    {
     "g": "皆",

@@ -19361,16 +19361,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo77'] = [
     "simplified": "刻"
    },
    {
-    "g": "一香木之軀",
+    "g": "一",
+    "pos": "수사",
+    "lemma": "一",
+    "pinyin": "yī",
+    "kr_reading": "한 일",
+    "syntax": "[NP [MOD 一] ] 를 꾸미는 관형어다.",
+    "meaning": "한",
+    "background": "‘향나무 몸 하나를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "하나의 가로 선을 그어 수를 나타낸 지사자이다.",
+    "simplified": "一"
+   },
+   {
+    "g": "香木",
     "pos": "명사",
-    "lemma": "一香木之軀",
-    "pinyin": "yī xiāng mù zhī qū",
-    "kr_reading": "한 일, 향기 향, 나무 목, 갈 지, 몸 구",
-    "syntax": "[VP  [OBJ 一香木之軀]] 의 목적어다.",
-    "meaning": "향나무 몸 하나를",
-    "background": "여기서는 ‘향나무 몸 하나를’의 뜻으로 쓰였다.",
-    "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 香: 기장의 향기를 본뜬 글자다.",
-    "simplified": "一香木之躯"
+    "lemma": "香木",
+    "pinyin": "xiāng mù",
+    "kr_reading": "향기 향, 나무 목",
+    "syntax": "[NP [MOD 香木] ] 를 꾸미는 관형어다.",
+    "meaning": "향나무",
+    "background": "‘향나무 몸 하나를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "香: 기장의 향기를 본뜬 글자다. 木: 나무의 줄기와 가지, 뿌리를 본뜬 상형자다.",
+    "simplified": "香木"
+   },
+   {
+    "g": "之軀",
+    "pos": "명사",
+    "lemma": "之軀",
+    "pinyin": "zhī qū",
+    "kr_reading": "갈 지, 몸 구",
+    "syntax": "[VP  [OBJ 之軀]] 의 목적어다.",
+    "meaning": "몸",
+    "background": "‘향나무 몸 하나를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 軀: 身을 뜻으로 한 몸이다.",
+    "simplified": "之躯"
    },
    {
     "g": "以",
@@ -22817,16 +22841,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo77'] = [
     "simplified": "具言"
    },
    {
-    "g": "水渰七軍之事。",
-    "pos": "명사",
-    "lemma": "水渰七軍之事",
-    "pinyin": "shuǐ yān qī jūn zhī shì",
-    "kr_reading": "물 수, 잠길 엄, 일곱 칠, 군사 군, 갈 지, 일 사",
-    "syntax": "[VP  [OBJ 水渰七軍之事]] 의 목적어다.",
-    "meaning": "물을 터뜨려 칠군을 잠기게 한 일을",
-    "background": "여기서는 ‘물을 터뜨려 칠군을 잠기게 한 일을’의 뜻으로 쓰였다.",
+    "g": "水渰",
+    "pos": "동사",
+    "lemma": "水渰",
+    "pinyin": "shuǐ yān",
+    "kr_reading": "물 수, 잠길 엄",
+    "syntax": "[VP [V 水渰]] 서술어다.",
+    "meaning": "물에 잠근",
+    "background": "‘물을 터뜨려 칠군을 잠기게 한 일을’에 해당하는 구절의 한 성분이다.",
     "etymology": "水: 水는 흐르는 물줄기의 상형자이다. 渰: 물 水와 弇 음이 결합해 물에 잠김을 뜻한다.",
-    "simplified": "水渰七军之事"
+    "simplified": "水渰"
+   },
+   {
+    "g": "七軍",
+    "pos": "명사",
+    "lemma": "七軍",
+    "pinyin": "qī jūn",
+    "kr_reading": "일곱 칠, 군사 군",
+    "syntax": "[VP  [OBJ 七軍]] 의 목적어다.",
+    "meaning": "칠군",
+    "background": "‘물을 터뜨려 칠군을 잠기게 한 일을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "七은 십자형 베는 표시의 지사자이고 軍은 수레와 진영의 회의자이다. 《說文解字》(설문해자)는 七을 陽之正也로 풀이한다.",
+    "simplified": "七军"
+   },
+   {
+    "g": "之事。",
+    "pos": "명사",
+    "lemma": "之事",
+    "pinyin": "zhī shì",
+    "kr_reading": "갈 지, 일 사",
+    "syntax": "[VP  [OBJ 之事]] 의 목적어다.",
+    "meaning": "일",
+    "background": "‘물을 터뜨려 칠군을 잠기게 한 일을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 事: 손에 깃발이나 문서를 든 모습을 그린 회의자로, 본래 관직에 있는 사람이 맡아 처리하는 직무를 뜻하는 글자였다.",
+    "simplified": "之事"
    }
   ]
  },

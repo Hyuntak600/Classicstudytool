@@ -6863,16 +6863,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo116'] = [
     "simplified": "以"
    },
    {
-    "g": "全副鞍馬鎧甲",
-    "pos": "명사",
-    "lemma": "全副鞍馬鎧甲",
-    "pinyin": "quán fù ān mǎ kǎi jiǎ",
-    "kr_reading": "온전할 전, 버금 부, 안장 안, 말 마, 갑옷 개, 갑옷 갑",
-    "syntax": "[PP  [NP 全副鞍馬鎧甲]] 전치사 의 목적어다.",
-    "meaning": "안마 갑옷 한 벌",
-    "background": "‘안마 갑옷 한 벌 내렸다’에 해당하는 구절의 한 성분이다.",
+    "g": "全副",
+    "pos": "부사",
+    "lemma": "全副",
+    "pinyin": "quán fù",
+    "kr_reading": "온전할 전, 버금 부",
+    "syntax": "[NP [MOD 全副] ] 를 꾸미는 관형어다.",
+    "meaning": "한 벌",
+    "background": "‘안마 갑옷 한 벌’에 해당하는 구절의 한 성분이다.",
     "etymology": "全: 흠 없는 옥에서 ‘온전히’가 되었다. 副: 刀를 뜻으로 해 둘로 가름에서 ‘버금’이 되었다.",
-    "simplified": "全副鞍马铠甲"
+    "simplified": "全副"
+   },
+   {
+    "g": "鞍馬",
+    "pos": "명사",
+    "lemma": "鞍馬",
+    "pinyin": "ān mǎ",
+    "kr_reading": "안장 안, 말 마",
+    "syntax": "[VP  [OBJ 鞍馬]] 의 목적어다.",
+    "meaning": "안장 말",
+    "background": "‘안마 갑옷 한 벌’에 해당하는 구절의 한 성분이다.",
+    "etymology": "鞍: 革과 安의 결합으로 말 안장이다. 馬: 馬는 말의 전신 상형자이다.",
+    "simplified": "鞍马"
+   },
+   {
+    "g": "鎧甲",
+    "pos": "명사",
+    "lemma": "鎧甲",
+    "pinyin": "kǎijiǎ",
+    "kr_reading": "갑옷 개, 갑옷 갑",
+    "syntax": "[VP  [OBJ 鎧甲]] 의 목적어다.",
+    "meaning": "갑옷",
+    "background": "‘안마 갑옷 한 벌’에 해당하는 구절의 한 성분이다.",
+    "etymology": "쇠미늘을 이은 갑옷이다.",
+    "simplified": "铠甲"
    },
    {
     "g": "賜之。",
@@ -11411,16 +11435,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo116'] = [
     "simplified": "惟有"
    },
    {
-    "g": "諸葛武侯之墓。」",
-    "pos": "명사",
-    "lemma": "諸葛武侯之墓",
-    "pinyin": "zhū gě wǔ hóu zhī mù",
-    "kr_reading": "모두 제, 칡 갈, 호반 무, 제후 후, 갈 지, 무덤 묘",
-    "syntax": "[VP  [OBJ 諸葛武侯之墓]] 의 목적어다.",
-    "meaning": "제갈무후의 무덤",
-    "background": "여기서는 ‘제갈무후의 무덤’의 뜻으로 쓰였다.",
+    "g": "諸葛武侯",
+    "pos": "고유명사",
+    "lemma": "諸葛武侯",
+    "pinyin": "zhū gě wǔ hóu",
+    "kr_reading": "모두 제, 칡 갈, 호반 무, 제후 후",
+    "syntax": "[NP [MOD 諸葛武侯] ] 를 꾸미는 관형어다.",
+    "meaning": "제갈무후",
+    "background": "‘제갈무후의 무덤’에 해당하는 구절의 한 성분이다.",
     "etymology": "諸: 言을 뜻으로, 者를 소리로 한 형성자다. 葛: 艸를 뜻으로 한 글자로 칡이며 성씨에 쓴다.",
-    "simplified": "诸葛武侯之墓"
+    "simplified": "诸葛武侯"
+   },
+   {
+    "g": "之墓。」",
+    "pos": "명사",
+    "lemma": "之墓",
+    "pinyin": "zhī mù",
+    "kr_reading": "갈 지, 무덤 묘",
+    "syntax": "[VP  [OBJ 之墓]] 의 목적어다.",
+    "meaning": "무덤",
+    "background": "‘제갈무후의 무덤’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 墓: 土를 뜻으로, 莫을 소리로 한 무덤이다.",
+    "simplified": "之墓"
    }
   ]
  },
@@ -14945,16 +14981,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo116'] = [
     "simplified": "已"
    },
    {
-    "g": "被鄧艾殺敗，",
+    "g": "被",
+    "pos": "전치사",
+    "lemma": "被",
+    "pinyin": "bèi",
+    "kr_reading": "입을 피",
+    "syntax": "[PP [P 被] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에게",
+    "background": "‘등애에게 패함’에 해당하는 구절의 한 성분이다.",
+    "etymology": "衣와 皮의 결합으로 덮는 이불을 뜻했고 ‘덮다, 미치다’가 되었다.",
+    "simplified": "被"
+   },
+   {
+    "g": "鄧艾",
+    "pos": "고유명사",
+    "lemma": "鄧艾",
+    "pinyin": "Dèng Ài",
+    "kr_reading": "나라 이름 등, 쑥 애",
+    "syntax": "[PP  [NP 鄧艾]] 전치사 의 목적어다.",
+    "meaning": "등애",
+    "background": "‘등애에게 패함’에 해당하는 구절의 한 성분이다.",
+    "etymology": "위의 명장이다.",
+    "simplified": "邓艾"
+   },
+   {
+    "g": "殺敗，",
     "pos": "동사",
-    "lemma": "被鄧艾殺敗",
-    "pinyin": "bèi Dèng Ài shā bài",
-    "kr_reading": "입을 피, 나라 등, 쑥 애, 죽일 살, 패할 패",
-    "syntax": "[VP [V 被鄧艾殺敗]] 서술어다.",
-    "meaning": "등애에게 패함",
-    "background": "‘이미 등애에게 패하고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "被: 衣와 皮의 결합으로 덮는 이불을 뜻했고 ‘덮다, 미치다’가 되었다. 鄧: 옛 나라 이름에서 온 성씨다.",
-    "simplified": "被邓艾杀败"
+    "lemma": "殺敗",
+    "pinyin": "shā bài",
+    "kr_reading": "죽일 살, 패할 패",
+    "syntax": "[VP [V 殺敗]] 서술어다.",
+    "meaning": "패함",
+    "background": "‘등애에게 패함’에 해당하는 구절의 한 성분이다.",
+    "etymology": "殺과 敗의 결과보어 결합이다.",
+    "simplified": "杀败"
    },
    {
     "g": "魏兵大隊",
@@ -18023,16 +18083,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo116'] = [
     "simplified": "已"
    },
    {
-    "g": "被鍾會所取。",
+    "g": "被",
+    "pos": "전치사",
+    "lemma": "被",
+    "pinyin": "bèi",
+    "kr_reading": "입을 피",
+    "syntax": "[PP [P 被] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "‘종회에 빼앗김’에 해당하는 구절의 한 성분이다.",
+    "etymology": "衣와 皮의 결합으로 덮는 이불을 뜻했고 ‘덮다, 미치다’가 되었다.",
+    "simplified": "被"
+   },
+   {
+    "g": "鍾會",
+    "pos": "고유명사",
+    "lemma": "鍾會",
+    "pinyin": "Zhōng Huì",
+    "kr_reading": "쇠북 종, 모일 회",
+    "syntax": "[PP  [NP 鍾會]] 전치사 의 목적어다.",
+    "meaning": "종회",
+    "background": "‘종회에 빼앗김’에 해당하는 구절의 한 성분이다.",
+    "etymology": "위의 모사다.",
+    "simplified": "钟会"
+   },
+   {
+    "g": "所取。",
     "pos": "동사",
-    "lemma": "被鍾會所取",
-    "pinyin": "bèi Zhōng huì suǒ qǔ",
-    "kr_reading": "입을 피, 쇠북 종, 모일 회, 바 소, 가질 취",
-    "syntax": "[VP [V 被鍾會所取]] 서술어다.",
-    "meaning": "종회에 빼앗김",
-    "background": "‘이미 종회에 빼앗김’에 해당하는 구절의 한 성분이다.",
-    "etymology": "被: 衣와 皮의 결합으로 덮는 이불을 뜻했고 ‘덮다, 미치다’가 되었다. 鍾: 金을 뜻으로 한 그릇이며 여기서는 종요의 성이다.",
-    "simplified": "被钟会所取"
+    "lemma": "所取",
+    "pinyin": "suǒ qǔ",
+    "kr_reading": "바 소, 가질 취",
+    "syntax": "[VP [V 所取]] 서술어다.",
+    "meaning": "빼앗김",
+    "background": "‘종회에 빼앗김’에 해당하는 구절의 한 성분이다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 取: 귀(耳)를 손(又)으로 잡는 모양의 글자로, 전공을 헤아리려 귀를 베던 데서 ‘가지다’가 되었다.",
+    "simplified": "所取"
    }
   ]
  },

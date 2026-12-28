@@ -24617,16 +24617,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo107'] = [
     "simplified": "李歆"
    },
    {
-    "g": "殺出城去了，",
+    "g": "殺出",
     "pos": "동사",
-    "lemma": "殺出城去了",
-    "pinyin": "shā chū chéng qù le",
-    "kr_reading": "죽일 살, 날 출, 성 성, 갈 거, 마칠 료",
-    "syntax": "[VP [V 殺出城去了]] 서술어다.",
-    "meaning": "성을 짓쳐 나감을",
-    "background": "‘이흠이 성 짓쳐 나감을 보고’에 해당하는 구절의 한 성분이다.",
+    "lemma": "殺出",
+    "pinyin": "shā chū",
+    "kr_reading": "죽일 살, 날 출",
+    "syntax": "[VP [V 殺出]] 서술어다.",
+    "meaning": "짓쳐 나",
+    "background": "‘성을 짓쳐 나감을’에 해당하는 구절의 한 성분이다.",
     "etymology": "殺: 殺은 죽음을 뜻하는 형성자이다. 出: 발(止)이 구덩이 밖으로 나가는 모양의 글자다.",
-    "simplified": "杀出城去了"
+    "simplified": "杀出"
+   },
+   {
+    "g": "城去了，",
+    "pos": "동사",
+    "lemma": "城去了",
+    "pinyin": "chéng qù le",
+    "kr_reading": "성 성, 갈 거, 마칠 료",
+    "syntax": "[VP [V 城去了]] 서술어다.",
+    "meaning": "성을 떠남",
+    "background": "‘성을 짓쳐 나감을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "城: 城은 土(흙)와 成(성부)의 형성자로 흙을 쌓아 방어벽을 이룸을 뜻한다. 去: 去는 大(사람)와 凵(그릇·덮개)의 회의자로 자리를 떠남을 뜻하며 《說文解字》(설문해자)에 '사람이 서로 어긋나 떠나다'로 풀이된다.",
+    "simplified": "城去了"
    },
    {
     "g": "乃",

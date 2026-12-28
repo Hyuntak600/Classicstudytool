@@ -15449,16 +15449,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo111'] = [
     "simplified": "乘"
    },
    {
-    "g": "父兄之基業，",
+    "g": "父兄",
     "pos": "명사",
-    "lemma": "父兄之基業",
-    "pinyin": "fù xiōng zhī jī yè",
-    "kr_reading": "아비 부, 형 형, 갈 지, 터 기, 업 업",
-    "syntax": "[VP  [OBJ 父兄之基業]] 의 목적어다.",
-    "meaning": "부형의 기업을",
-    "background": "‘부형의 기업 타고’에 해당하는 구절의 한 성분이다.",
+    "lemma": "父兄",
+    "pinyin": "fù xiōng",
+    "kr_reading": "아비 부, 형 형",
+    "syntax": "[NP [MOD 父兄] ] 를 꾸미는 관형어다.",
+    "meaning": "부형",
+    "background": "‘부형의 기업을’에 해당하는 구절의 한 성분이다.",
     "etymology": "父: 父는 손에 막대를 쥔 가장의 상형자이다. 兄: 兄은 口와 儿의 회의자이다.",
-    "simplified": "父兄之基业"
+    "simplified": "父兄"
+   },
+   {
+    "g": "之基業，",
+    "pos": "명사",
+    "lemma": "之基業",
+    "pinyin": "zhī jī yè",
+    "kr_reading": "갈 지, 터 기, 업 업",
+    "syntax": "[VP  [OBJ 之基業]] 의 목적어다.",
+    "meaning": "기업",
+    "background": "‘부형의 기업을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 基: 土를 뜻으로, 其를 소리로 한 글자로 담의 밑자리를 뜻한다.",
+    "simplified": "之基业"
    },
    {
     "g": "恩德",
@@ -15953,16 +15965,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo111'] = [
     "simplified": "以继"
    },
    {
-    "g": "先帝之遺意。」",
+    "g": "先帝",
     "pos": "명사",
-    "lemma": "先帝之遺意",
-    "pinyin": "xiān dì zhī yí yì",
-    "kr_reading": "먼저 선, 임금 제, 갈 지, 남길 유, 뜻 의",
-    "syntax": "[VP  [OBJ 先帝之遺意]] 의 목적어다.",
-    "meaning": "선제의 남긴 뜻을",
-    "background": "‘선제 남긴 뜻 이으시길’에 해당하는 구절의 한 성분이다.",
-    "etymology": "先: 발이 사람 앞에 있는 모양이다. 帝: 꽃자루 모양을 본뜬 상형자이다.",
-    "simplified": "先帝之遗意"
+    "lemma": "先帝",
+    "pinyin": "xiāndì",
+    "kr_reading": "먼저 선, 임금 제",
+    "syntax": "[NP [MOD 先帝] ] 를 꾸미는 관형어다.",
+    "meaning": "선제",
+    "background": "‘선제의 남긴 뜻을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "先(앞)과 帝(황제)의 결합으로 돌아가신 앞 황제를 높여 부르는 말이다. 帝는 갑골문에서 최고신을 뜻하다가 진(秦) 이후 황제의 칭호가 되었다.",
+    "simplified": "先帝"
+   },
+   {
+    "g": "之遺意。」",
+    "pos": "명사",
+    "lemma": "之遺意",
+    "pinyin": "zhī yí yì",
+    "kr_reading": "갈 지, 남길 유, 뜻 의",
+    "syntax": "[VP  [OBJ 之遺意]] 의 목적어다.",
+    "meaning": "남긴 뜻",
+    "background": "‘선제의 남긴 뜻을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 遺: 遺는 辶과 貴(소리)의 형성자로 《說文解字》(설문해자)에 '잃다·남기다(亡)'로 풀이된다.",
+    "simplified": "之遗意"
    }
   ]
  },

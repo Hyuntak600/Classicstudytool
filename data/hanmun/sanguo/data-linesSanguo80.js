@@ -2621,16 +2621,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo80'] = [
     "simplified": "也"
    },
    {
-    "g": "兩日並光上下移』，",
-    "pos": "명사",
-    "lemma": "兩日並光上下移",
-    "pinyin": "liǎng rì bìng guāng shàng xià yí",
-    "kr_reading": "두 량, 날 일, 아우를 병, 빛 광, 위 상, 아래 하, 옮길 이",
-    "syntax": "[S [SUBJ 兩日並光上下移]] 주어다.",
-    "meaning": "'두 해가 함께 빛나며 위아래로 옮긴다'는",
-    "background": "여기서는 ‘'두 해가 함께 빛나며 위아래로 옮긴다'는’의 뜻으로 쓰였다.",
+    "g": "兩日",
+    "pos": "부사",
+    "lemma": "兩日",
+    "pinyin": "liǎng rì",
+    "kr_reading": "두 량, 날 일",
+    "syntax": "[S [SUBJ 兩日]] 주어다.",
+    "meaning": "두 해",
+    "background": "‘'두 해가 함께 빛나며 위아래로 옮긴다'는’에 해당하는 구절의 한 성분이다.",
     "etymology": "兩: 수레의 두 멍에를 그린 글자에서 ‘둘’이 되었다. 日: 밝게 빛나는 태양의 둥근 모양을 그린 상형자로, 그 안의 점 또는 짧은 획은 태양 흑점이나 광채를 형상화한 것으로 해석된다.",
-    "simplified": "两日并光上下移"
+    "simplified": "两日"
+   },
+   {
+    "g": "並光",
+    "pos": "동사",
+    "lemma": "並光",
+    "pinyin": "bìng guāng",
+    "kr_reading": "아우를 병, 빛 광",
+    "syntax": "[VP [V 並光]] 서술어다.",
+    "meaning": "나란히 빛남",
+    "background": "‘'두 해가 함께 빛나며 위아래로 옮긴다'는’에 해당하는 구절의 한 성분이다.",
+    "etymology": "並: 두 사람이 나란히 서 있는 모습을 그린 회의자로, '나란히 하다, 아우르다'라는 뜻이 나왔다. 光: 사람 머리 위에 불이 있는 모양의 회의자다.",
+    "simplified": "并光"
+   },
+   {
+    "g": "上下移』，",
+    "pos": "동사",
+    "lemma": "上下移",
+    "pinyin": "shàng xià yí",
+    "kr_reading": "위 상, 아래 하, 옮길 이",
+    "syntax": "[VP [V 上下移]] 서술어다.",
+    "meaning": "아래위로 움직임",
+    "background": "‘'두 해가 함께 빛나며 위아래로 옮긴다'는’에 해당하는 구절의 한 성분이다.",
+    "etymology": "上: 기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다. 下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다.",
+    "simplified": "上下移"
    },
    {
     "g": "乃『",
@@ -2987,16 +3011,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo80'] = [
     "simplified": "舍"
    },
    {
-    "g": "祖宗之基業",
+    "g": "祖宗",
     "pos": "명사",
-    "lemma": "祖宗之基業",
-    "pinyin": "zǔ zōng zhī jī yè",
-    "kr_reading": "할아비 조, 마루 종, 갈 지, 터 기, 업 업",
-    "syntax": "[VP  [OBJ 祖宗之基業]] 의 목적어다.",
-    "meaning": "조종의 기업을",
-    "background": "여기서는 ‘조종의 기업을’의 뜻으로 쓰였다.",
+    "lemma": "祖宗",
+    "pinyin": "zǔ zōng",
+    "kr_reading": "할아비 조, 마루 종",
+    "syntax": "[NP [MOD 祖宗] ] 를 꾸미는 관형어다.",
+    "meaning": "조종",
+    "background": "‘조종의 기업을’에 해당하는 구절의 한 성분이다.",
     "etymology": "祖: 祖는 示(제사)와 且(위패·소리)의 형성자로 《說文解字》(설문해자)에 '시조의 사당(始廟)'이라 풀이된다. 宗: 집 안에 제단을 모신 모양으로 조상·종실이다.",
-    "simplified": "祖宗之基业"
+    "simplified": "祖宗"
+   },
+   {
+    "g": "之基業",
+    "pos": "명사",
+    "lemma": "之基業",
+    "pinyin": "zhī jī yè",
+    "kr_reading": "갈 지, 터 기, 업 업",
+    "syntax": "[VP  [OBJ 之基業]] 의 목적어다.",
+    "meaning": "기업",
+    "background": "‘조종의 기업을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 基: 土를 뜻으로, 其를 소리로 한 글자로 담의 밑자리를 뜻한다.",
+    "simplified": "之基业"
    },
    {
     "g": "乎？」",
@@ -4127,16 +4163,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo80'] = [
     "simplified": "为"
    },
    {
-    "g": "此亂逆之事",
+    "g": "此",
+    "pos": "동사",
+    "lemma": "此",
+    "pinyin": "cǐ",
+    "kr_reading": "이 차",
+    "syntax": "[VP [V 此]] 서술어다.",
+    "meaning": "이",
+    "background": "‘이런 난역의 일을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 발이 멈춰 있는 가까운 지점을 가리킨다는 데서 근칭 지시대명사 '이, 이것'이라는 뜻이 나왔다. 오늘날에도 차후(此後), 여차(如此) 등의 단어에서 '이것'을 가리키는 지시 기능이 그대로 쓰인다.",
+    "simplified": "此"
+   },
+   {
+    "g": "亂逆之事",
     "pos": "명사",
-    "lemma": "此亂逆之事",
-    "pinyin": "cǐ luàn nì zhī shì",
-    "kr_reading": "이 차, 어지러울 란, 거스를 역, 갈 지, 일 사",
-    "syntax": "[VP  [OBJ 此亂逆之事]] 의 목적어다.",
-    "meaning": "이런 난역의 일을",
-    "background": "여기서는 ‘이런 난역의 일을’의 뜻으로 쓰였다.",
-    "etymology": "此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 亂: 실타래를 뜻하는 요소와 손으로 다스리는 모습이 결합한 회의자로 본다.",
-    "simplified": "此乱逆之事"
+    "lemma": "亂逆之事",
+    "pinyin": "luàn nì zhī shì",
+    "kr_reading": "어지러울 란, 거스를 역, 갈 지, 일 사",
+    "syntax": "[VP  [OBJ 亂逆之事]] 의 목적어다.",
+    "meaning": "난역의 일",
+    "background": "‘이런 난역의 일을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "亂: 실타래를 뜻하는 요소와 손으로 다스리는 모습이 결합한 회의자로 본다. 逆: 辵에 거꾸로 선 사람을 더해 거스름을 뜻한다.",
+    "simplified": "乱逆之事"
    },
    {
     "g": "耶！」",
@@ -5303,16 +5351,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo80'] = [
     "simplified": "作"
    },
    {
-    "g": "此不臣之事？」",
+    "g": "此",
+    "pos": "동사",
+    "lemma": "此",
+    "pinyin": "cǐ",
+    "kr_reading": "이 차",
+    "syntax": "[VP [V 此]] 서술어다.",
+    "meaning": "이",
+    "background": "‘이런 신하답지 못한 일을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 발이 멈춰 있는 가까운 지점을 가리킨다는 데서 근칭 지시대명사 '이, 이것'이라는 뜻이 나왔다. 오늘날에도 차후(此後), 여차(如此) 등의 단어에서 '이것'을 가리키는 지시 기능이 그대로 쓰인다.",
+    "simplified": "此"
+   },
+   {
+    "g": "不臣",
+    "pos": "동사",
+    "lemma": "不臣",
+    "pinyin": "bù chén",
+    "kr_reading": "아니 불, 신하 신",
+    "syntax": "[NP [MOD 不臣] ] 를 꾸미는 관형어다.",
+    "meaning": "신하답지 못한",
+    "background": "‘이런 신하답지 못한 일을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 臣: 《說文解字》(설문해자)는 끌려온 사람이 몸을 굽힌 모양이라 하고, 갑골문은 세워 놓은 눈을 그렸다.",
+    "simplified": "不臣"
+   },
+   {
+    "g": "之事？」",
     "pos": "명사",
-    "lemma": "此不臣之事",
-    "pinyin": "cǐ bù chén zhī shì",
-    "kr_reading": "이 차, 아니 불, 신하 신, 갈 지, 일 사",
-    "syntax": "[VP  [OBJ 此不臣之事]] 의 목적어다.",
-    "meaning": "이런 신하답지 못한 일을",
-    "background": "여기서는 ‘이런 신하답지 못한 일을’의 뜻으로 쓰였다.",
-    "etymology": "此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 不: 부정을 나타내는 지사자이다.",
-    "simplified": "此不臣之事"
+    "lemma": "之事",
+    "pinyin": "zhī shì",
+    "kr_reading": "갈 지, 일 사",
+    "syntax": "[VP  [OBJ 之事]] 의 목적어다.",
+    "meaning": "일",
+    "background": "‘이런 신하답지 못한 일을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 事: 손에 깃발이나 문서를 든 모습을 그린 회의자로, 본래 관직에 있는 사람이 맡아 처리하는 직무를 뜻하는 글자였다.",
+    "simplified": "之事"
    }
   ]
  },
@@ -12479,16 +12551,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo80'] = [
     "simplified": "四百余员"
    },
    {
-    "g": "御林虎賁禁軍",
+    "g": "御林",
     "pos": "명사",
-    "lemma": "御林虎賁禁軍",
-    "pinyin": "yù lín hǔ bēn jìn jūn",
-    "kr_reading": "거느릴 어, 수풀 림, 범 호, 클 분, 금할 금, 군사 군",
-    "syntax": "[S [SUBJ 御林虎賁禁軍]] 주어다.",
-    "meaning": "어림, 호분, 금군",
-    "background": "여기서는 ‘어림, 호분, 금군’의 뜻으로 쓰였다.",
+    "lemma": "御林",
+    "pinyin": "yù lín",
+    "kr_reading": "거느릴 어, 수풀 림",
+    "syntax": "[NP [MOD 御林] ] 를 꾸미는 관형어다.",
+    "meaning": "어림",
+    "background": "‘어림, 호분, 금군’에 해당하는 구절의 한 성분이다.",
     "etymology": "御: 말을 몰듯이 다스림을 뜻한다. 林: 나무 두 그루로 숲을 나타낸 회의자다.",
-    "simplified": "御林虎贲禁军"
+    "simplified": "御林"
+   },
+   {
+    "g": "虎賁",
+    "pos": "명사",
+    "lemma": "虎賁",
+    "pinyin": "hǔbēn",
+    "kr_reading": "범 호, 클 분",
+    "syntax": "[NP [MOD 虎賁] ] 를 꾸미는 관형어다.",
+    "meaning": "호분",
+    "background": "‘어림, 호분, 금군’에 해당하는 구절의 한 성분이다.",
+    "etymology": "범처럼 날랜 호위 무사를 뜻한다.",
+    "simplified": "虎贲"
+   },
+   {
+    "g": "禁軍",
+    "pos": "명사",
+    "lemma": "禁軍",
+    "pinyin": "jìn jūn",
+    "kr_reading": "금할 금, 군사 군",
+    "syntax": "[S [SUBJ 禁軍]] 주어다.",
+    "meaning": "금군",
+    "background": "‘어림, 호분, 금군’에 해당하는 구절의 한 성분이다.",
+    "etymology": "禁: 보일 시(示)와 수풀 림(林)이 결합한 형성자이다. 軍: 전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
+    "simplified": "禁军"
    },
    {
     "g": "三十餘萬。",
@@ -13469,16 +13565,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo80'] = [
     "simplified": "恢"
    },
    {
-    "g": "文武之大業，",
+    "g": "文武",
     "pos": "명사",
-    "lemma": "文武之大業",
-    "pinyin": "wén wǔ zhī dà yè",
-    "kr_reading": "글월 문, 호반 무, 갈 지, 큰 대, 업 업",
-    "syntax": "[VP  [OBJ 文武之大業]] 의 목적어다.",
-    "meaning": "문왕과 무왕의 큰 업을",
-    "background": "여기서는 ‘문왕과 무왕의 큰 업을’의 뜻으로 쓰였다.",
-    "etymology": "文: 무늬를 새긴 사람 모양에서 글·문서가 되었다. 武: 그칠 止와 창 戈의 회의자이다.",
-    "simplified": "文武之大业"
+    "lemma": "文武",
+    "pinyin": "wénwǔ",
+    "kr_reading": "글월 문, 호반 무",
+    "syntax": "[NP [MOD 文武] ] 를 꾸미는 관형어다.",
+    "meaning": "문왕·무왕",
+    "background": "‘문왕과 무왕의 큰 업을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "文(무늬, 문덕)과 武(무력)의 결합으로 문무의 재능을 뜻한다.",
+    "simplified": "文武"
+   },
+   {
+    "g": "之大業，",
+    "pos": "명사",
+    "lemma": "之大業",
+    "pinyin": "zhī dà yè",
+    "kr_reading": "갈 지, 큰 대, 업 업",
+    "syntax": "[VP  [OBJ 之大業]] 의 목적어다.",
+    "meaning": "대업",
+    "background": "‘문왕과 무왕의 큰 업을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 大: 두 팔을 벌리고 선 사람을 본뜬 글자다.",
+    "simplified": "之大业"
    },
    {
     "g": "昭",
@@ -13493,16 +13601,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo80'] = [
     "simplified": "昭"
    },
    {
-    "g": "爾考之弘烈。",
+    "g": "爾考",
     "pos": "명사",
-    "lemma": "爾考之弘烈",
-    "pinyin": "ěr kǎo zhī Hóng liè",
-    "kr_reading": "너 이, 상고할 고, 갈 지, 클 홍, 매울 렬",
-    "syntax": "[VP  [OBJ 爾考之弘烈]] 의 목적어다.",
-    "meaning": "그대 아버지의 큰 공렬을",
-    "background": "여기서는 ‘그대 아버지의 큰 공렬을’의 뜻으로 쓰였다.",
+    "lemma": "爾考",
+    "pinyin": "ěr kǎo",
+    "kr_reading": "너 이, 상고할 고",
+    "syntax": "[NP [MOD 爾考] ] 를 꾸미는 관형어다.",
+    "meaning": "네 아버지",
+    "background": "‘그대 아버지의 큰 공렬을’에 해당하는 구절의 한 성분이다.",
     "etymology": "爾: 무늬 모양의 글자를 빌려 2인칭으로 쓴다. 考: 머리 긴 노인 모양에서 ‘살피다’로 가차되었다.",
-    "simplified": "尔考之弘烈"
+    "simplified": "尔考"
+   },
+   {
+    "g": "之弘烈。",
+    "pos": "명사",
+    "lemma": "之弘烈",
+    "pinyin": "zhī Hóng liè",
+    "kr_reading": "갈 지, 클 홍, 매울 렬",
+    "syntax": "[VP  [OBJ 之弘烈]] 의 목적어다.",
+    "meaning": "큰 공",
+    "background": "‘그대 아버지의 큰 공렬을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 弘: 弘은 弓과 厶의 형성자이다.",
+    "simplified": "之弘烈"
    }
   ]
  },
@@ -18281,16 +18401,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo80'] = [
     "simplified": "为"
    },
    {
-    "g": "不忠不義之人",
-    "pos": "명사",
-    "lemma": "不忠不義之人",
-    "pinyin": "bù zhōng bù yì zhī rén",
-    "kr_reading": "아니 불, 충성 충, 아니 불, 옳을 의, 갈 지, 사람 인",
-    "syntax": "[VP  [OBJ 不忠不義之人]] 의 목적어다.",
-    "meaning": "불충불의한 사람이",
-    "background": "여기서는 ‘불충불의한 사람이’의 뜻으로 쓰였다.",
+    "g": "不忠",
+    "pos": "형용사",
+    "lemma": "不忠",
+    "pinyin": "bù zhōng",
+    "kr_reading": "아니 불, 충성 충",
+    "syntax": "[NP [MOD 不忠] ] 를 꾸미는 관형어다.",
+    "meaning": "불충",
+    "background": "‘불충불의한 사람이’에 해당하는 구절의 한 성분이다.",
     "etymology": "不: 부정을 나타내는 지사자이다. 忠: 心과 中의 형성자로 마음을 다함을 뜻한다.",
-    "simplified": "不忠不义之人"
+    "simplified": "不忠"
+   },
+   {
+    "g": "不義",
+    "pos": "형용사",
+    "lemma": "不義",
+    "pinyin": "bù yì",
+    "kr_reading": "아니 불, 옳을 의",
+    "syntax": "[NP [MOD 不義] ] 를 꾸미는 관형어다.",
+    "meaning": "불의",
+    "background": "‘불충불의한 사람이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "不: 부정을 나타내는 지사자이다. 義: 義는 羊(아름다움·제물)과 我(성부·위엄)의 형성·회의자로 마땅한 도리를 뜻한다.",
+    "simplified": "不义"
+   },
+   {
+    "g": "之人",
+    "pos": "명사구",
+    "lemma": "之人",
+    "pinyin": "zhī rén",
+    "kr_reading": "갈 지, 사람 인",
+    "syntax": "[S [SUBJ 之人]] 주어다.",
+    "meaning": "사람",
+    "background": "‘불충불의한 사람이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之는 관형격 조사이고, 人은 사람의 상형자이다.",
+    "simplified": "之人"
    },
    {
     "g": "耶？」",

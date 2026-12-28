@@ -3527,16 +3527,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo14'] = [
     "simplified": "众望"
    },
    {
-    "g": "不世之略也。",
+    "g": "不世",
     "pos": "명사",
-    "lemma": "不世之略也",
-    "pinyin": "bù shì zhī lüè yě",
-    "kr_reading": "아니 불, 세상 세, 갈 지, 대략 략, 어조사 야",
-    "syntax": "[NP [HEAD 不世之略也]] 술어다.",
-    "meaning": "세상에 드문 계책입니다",
-    "background": "뛰어난 전략이다.",
+    "lemma": "不世",
+    "pinyin": "bù shì",
+    "kr_reading": "아니 불, 세상 세",
+    "syntax": "[NP [MOD 不世] ] 를 꾸미는 관형어다.",
+    "meaning": "세상에 드문",
+    "background": "‘세상에 드문 계책입니다’에 해당하는 구절의 한 성분이다.",
     "etymology": "不: 부정을 나타내는 지사자이다. 世: 世는 十(열)을 셋 겹친 卅의 변형 지사자로 30년, 즉 한 세대를 뜻한다.",
-    "simplified": "不世之略也"
+    "simplified": "不世"
+   },
+   {
+    "g": "之略",
+    "pos": "명사",
+    "lemma": "之略",
+    "pinyin": "zhī lüè",
+    "kr_reading": "갈 지, 대략 략",
+    "syntax": "[VP  [OBJ 之略]] 의 목적어다.",
+    "meaning": "계략",
+    "background": "‘세상에 드문 계책입니다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 略: 《說文解字》(설문해자)는 田과 各의 형성자로 밭 경계를 다스림에서 '대략'으로 파생되었다.",
+    "simplified": "之略"
+   },
+   {
+    "g": "也。",
+    "pos": "어조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[NP [HEAD 也]] 명사 성분이다.",
+    "meaning": "~이다",
+    "background": "‘세상에 드문 계책입니다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
   ]
  },

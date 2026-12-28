@@ -7331,16 +7331,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo16'] = [
     "simplified": "命"
    },
    {
-    "g": "提十萬之兵，",
+    "g": "提",
     "pos": "동사",
-    "lemma": "提十萬之兵",
-    "pinyin": "tí shí wàn zhī bīng",
-    "kr_reading": "끌 제, 열 십, 일만 만, 갈 지, 병사 병",
-    "syntax": "[VP [V 提十萬之兵]] 서술어다.",
-    "meaning": "십만의 병사를 이끌고",
-    "background": "통솔이다.",
-    "etymology": "提: 手와 是의 결합으로 손에 듦이다. 十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
-    "simplified": "提十万之兵"
+    "lemma": "提",
+    "pinyin": "tí",
+    "kr_reading": "끌 제",
+    "syntax": "[VP [V 提]] 서술어다.",
+    "meaning": "이끌고",
+    "background": "‘십만의 병사를 이끌고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "手와 是의 결합으로 손에 듦이다.",
+    "simplified": "提"
+   },
+   {
+    "g": "十萬",
+    "pos": "부사",
+    "lemma": "十萬",
+    "pinyin": "shí wàn",
+    "kr_reading": "열 십, 일만 만",
+    "syntax": "[NP [MOD 十萬] ] 를 꾸미는 관형어다.",
+    "meaning": "십만",
+    "background": "‘십만의 병사를 이끌고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다. 萬: 전갈을 본뜬 글자가 수 ‘만’으로 가차되었다.",
+    "simplified": "十万"
+   },
+   {
+    "g": "之兵，",
+    "pos": "명사",
+    "lemma": "之兵",
+    "pinyin": "zhī bīng",
+    "kr_reading": "갈 지, 병사 병",
+    "syntax": "[VP  [OBJ 之兵]] 의 목적어다.",
+    "meaning": "군",
+    "background": "‘십만의 병사를 이끌고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "之兵"
    },
    {
     "g": "專",
