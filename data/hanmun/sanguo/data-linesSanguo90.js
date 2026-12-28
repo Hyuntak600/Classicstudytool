@@ -11501,16 +11501,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo90'] = [
     "simplified": "只见"
    },
    {
-    "g": "蠻兵旗幟器械",
+    "g": "蠻兵",
     "pos": "명사",
-    "lemma": "蠻兵旗幟器械",
-    "pinyin": "mán bīng qí zhì qì xiè",
-    "kr_reading": "오랑캐 만, 병사 병, 기 기, 기 치, 그릇 기, 기계 계",
-    "syntax": "[S [SUBJ 蠻兵旗幟器械]] 주어다.",
-    "meaning": "오랑캐 군사의 깃발과 무기가",
-    "background": "여기서는 ‘오랑캐 군사의 깃발과 무기가’의 뜻으로 쓰였다.",
+    "lemma": "蠻兵",
+    "pinyin": "mán bīng",
+    "kr_reading": "오랑캐 만, 병사 병",
+    "syntax": "[NP [MOD 蠻兵] 旗幟器械] 旗幟器械를 꾸미는 관형어다.",
+    "meaning": "오랑캐 군사의",
+    "background": "‘오랑캐 군사의 깃발과 무기가’에 해당하는 구절의 한 성분이다.",
     "etymology": "蠻: 虫을 뜻으로, 䜌을 소리로 한 남쪽 이민족이다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
-    "simplified": "蛮兵旗帜器械"
+    "simplified": "蛮兵"
+   },
+   {
+    "g": "旗幟器械",
+    "pos": "명사",
+    "lemma": "旗幟器械",
+    "pinyin": "qí zhì qì xiè",
+    "kr_reading": "기 기, 기 치, 그릇 기, 기계 계",
+    "syntax": "[S [SUBJ 旗幟器械] [PRED 別]] 別의 주어다.",
+    "meaning": "깃발과 무기가",
+    "background": "‘오랑캐 군사의 깃발과 무기가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "旗: 깃발(㫃)과 其의 결합이다. 幟: 巾을 뜻으로 한 깃발이다.",
+    "simplified": "旗帜器械"
    },
    {
     "g": "皆",
@@ -14471,16 +14483,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo90'] = [
     "simplified": "吹"
    },
    {
-    "g": "彼陣中去了。",
-    "pos": "동사",
-    "lemma": "彼陣中去了",
-    "pinyin": "bǐ zhèn zhōng qù le",
-    "kr_reading": "저 피, 진칠 진, 가운데 중, 갈 거, 마칠 료",
-    "syntax": "[VP [V 彼陣中去了]] 서술어다.",
-    "meaning": "저쪽 진중으로 갔다",
-    "background": "여기서는 ‘저쪽 진중으로 갔다’의 뜻으로 쓰였다.",
+    "g": "彼陣",
+    "pos": "명사",
+    "lemma": "彼陣",
+    "pinyin": "bǐ zhèn",
+    "kr_reading": "저 피, 진칠 진",
+    "syntax": "[NP [MOD 彼陣] 中] 中를 꾸미는 관형어다.",
+    "meaning": "저쪽 진",
+    "background": "‘저쪽 진중으로 갔다’에 해당하는 구절의 한 성분이다.",
     "etymology": "彼: 彼는 彳(걷다)과 皮(성부)의 형성자에서 지시대명사로 가차되었다. 陣: 阜와 車의 결합으로 전차를 늘어놓은 진이다.",
-    "simplified": "彼阵中去了"
+    "simplified": "彼阵"
+   },
+   {
+    "g": "中",
+    "pos": "부사",
+    "lemma": "中",
+    "pinyin": "zhōng",
+    "kr_reading": "가운데 중",
+    "syntax": "[VP [ADV 中] 去] 서술어를 꾸미는 부사어다.",
+    "meaning": "속으로",
+    "background": "‘저쪽 진중으로 갔다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "깃대나 표적의 가운데를 그린 글자다. 중편을 가리키기도 한다.",
+    "simplified": "中"
+   },
+   {
+    "g": "去了。",
+    "pos": "동사",
+    "lemma": "去了",
+    "pinyin": "qù le",
+    "kr_reading": "갈 거, 마칠 료",
+    "syntax": "[VP [V 去了]] 서술어다.",
+    "meaning": "갔다",
+    "background": "‘저쪽 진중으로 갔다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "去와 완료 조사 了의 결합이다.",
+    "simplified": "去了"
    }
   ]
  },
@@ -15263,16 +15299,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo90'] = [
     "simplified": "报"
    },
    {
-    "g": "蠻王孟獲妻弟",
-    "pos": "고유명사",
-    "lemma": "蠻王孟獲妻弟",
-    "pinyin": "mán wáng Mèng huò qī dì",
-    "kr_reading": "오랑캐 만, 임금 왕, 맏 맹, 얻을 획, 아내 처, 아우 제",
-    "syntax": "[S [SUBJ 蠻王孟獲妻弟]] 주어다.",
-    "meaning": "만왕 맹획의 처남",
-    "background": "여기서는 ‘만왕 맹획의 처남’의 뜻으로 쓰였다.",
+    "g": "蠻王",
+    "pos": "명사",
+    "lemma": "蠻王",
+    "pinyin": "mán wáng",
+    "kr_reading": "오랑캐 만, 임금 왕",
+    "syntax": "[NP [MOD 蠻王] 孟獲] 孟獲를 꾸미는 관형어다.",
+    "meaning": "만왕",
+    "background": "‘만왕 맹획의 처남’에 해당하는 구절의 한 성분이다.",
     "etymology": "蠻: 虫을 뜻으로, 䜌을 소리로 한 남쪽 이민족이다. 王: 큰 도끼를 본뜬 글자로 임금이다.",
-    "simplified": "蛮王孟获妻弟"
+    "simplified": "蛮王"
+   },
+   {
+    "g": "孟獲",
+    "pos": "고유명사",
+    "lemma": "孟獲",
+    "pinyin": "Mèng huò",
+    "kr_reading": "맏 맹, 얻을 획",
+    "syntax": "[NP [MOD 孟獲] 妻弟] 妻弟를 꾸미는 관형어다.",
+    "meaning": "맹획의",
+    "background": "‘만왕 맹획의 처남’에 해당하는 구절의 한 성분이다.",
+    "etymology": "孟: 맏이를 뜻하는 글자이며 성씨로 쓴다. 獲: 獲은 犭(개)과 隻(소리·손에 새를 잡음)의 형성자로 《說文解字》(설문해자)에 '사냥해서 잡다'로 풀이된다.",
+    "simplified": "孟获"
+   },
+   {
+    "g": "妻弟",
+    "pos": "부사",
+    "lemma": "妻弟",
+    "pinyin": "qī dì",
+    "kr_reading": "아내 처, 아우 제",
+    "syntax": "[NP [HEAD 妻弟]] 명사 성분이다.",
+    "meaning": "처남",
+    "background": "‘만왕 맹획의 처남’에 해당하는 구절의 한 성분이다.",
+    "etymology": "妻: 머리를 손질하는 여인의 모양이다. 弟: 《說文解字》(설문해자)는 끈을 차례로 감은 모양(𢎘)에서 차서·아우의 뜻이 나왔다고 풀이한다.",
+    "simplified": "妻弟"
    },
    {
     "g": "帶來洞主，",
@@ -18269,16 +18329,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo90'] = [
     "simplified": "五谷"
    },
    {
-    "g": "以生蛇惡獸",
+    "g": "以",
     "pos": "전치사",
-    "lemma": "以生蛇惡獸",
-    "pinyin": "yǐ shēng shé è shòu",
-    "kr_reading": "써 이, 날 생, 뱀 사, 악할 악, 짐승 수",
-    "syntax": "[PP [P 以生蛇惡獸] [NP ]] 를 이끄는 전치사다.",
-    "meaning": "산 뱀과 사나운 짐승으로",
-    "background": "여기서는 ‘산 뱀과 사나운 짐승으로’의 뜻으로 쓰였다.",
-    "etymology": "以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다. 生: 生은 초목 싹의 상형자이다.",
-    "simplified": "以生蛇恶兽"
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[PP [P 以] [NP 生蛇惡獸]] 生蛇惡獸를 이끄는 전치사다.",
+    "meaning": "~으로",
+    "background": "‘산 뱀과 사나운 짐승으로’에 해당하는 구절의 한 성분이다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
+   },
+   {
+    "g": "生蛇",
+    "pos": "명사",
+    "lemma": "生蛇",
+    "pinyin": "shēng shé",
+    "kr_reading": "날 생, 뱀 사",
+    "syntax": "[PP 以 [NP 生蛇]] 전치사 以의 목적어다.",
+    "meaning": "산 뱀과",
+    "background": "‘산 뱀과 사나운 짐승으로’에 해당하는 구절의 한 성분이다.",
+    "etymology": "生: 生은 초목 싹의 상형자이다. 蛇: 파충류를 뜻하는 형성자이다.",
+    "simplified": "生蛇"
+   },
+   {
+    "g": "惡獸",
+    "pos": "명사",
+    "lemma": "惡獸",
+    "pinyin": "è shòu",
+    "kr_reading": "악할 악, 짐승 수",
+    "syntax": "[PP 以 [NP 惡獸]] 전치사 以의 목적어다.",
+    "meaning": "사나운 짐승을",
+    "background": "‘산 뱀과 사나운 짐승으로’에 해당하는 구절의 한 성분이다.",
+    "etymology": "惡: 心을 뜻으로, 亞를 소리로 한 글자다. 獸: 사냥 도구와 개를 더한 글자로 짐승이다.",
+    "simplified": "恶兽"
    },
    {
     "g": "為飯；",
@@ -18371,16 +18455,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo90'] = [
   "trans": "그 수하의 군사들은",
   "words": [
    {
-    "g": "其手下軍士。",
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[NP [MOD 其] 手下] 手下를 꾸미는 관형어다.",
+    "meaning": "그",
+    "background": "‘그 수하의 군사는’에 해당하는 구절의 한 성분이다.",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
+   },
+   {
+    "g": "手下",
     "pos": "명사",
-    "lemma": "其手下軍士",
-    "pinyin": "qí shǒu xià jūn shì",
-    "kr_reading": "그 기, 손 수, 아래 하, 군사 군, 선비 사",
-    "syntax": "[S [SUBJ 其手下軍士]] 주어다.",
-    "meaning": "그 수하의 군사는",
-    "background": "여기서는 ‘그 수하의 군사는’의 뜻으로 쓰였다.",
-    "etymology": "其: 대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 手: 손가락을 편 손을 본뜬 글자다.",
-    "simplified": "其手下军士"
+    "lemma": "手下",
+    "pinyin": "shǒu xià",
+    "kr_reading": "손 수, 아래 하",
+    "syntax": "[NP [MOD 手下] 軍士] 軍士를 꾸미는 관형어다.",
+    "meaning": "수하의",
+    "background": "‘그 수하의 군사는’에 해당하는 구절의 한 성분이다.",
+    "etymology": "手: 손가락을 편 손을 본뜬 글자다. 下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다.",
+    "simplified": "手下"
+   },
+   {
+    "g": "軍士。",
+    "pos": "명사",
+    "lemma": "軍士",
+    "pinyin": "jūnshì",
+    "kr_reading": "군사 군, 선비 사",
+    "syntax": "[S [SUBJ 軍士]] 주어다.",
+    "meaning": "군사는",
+    "background": "‘그 수하의 군사는’에 해당하는 구절의 한 성분이다.",
+    "etymology": "軍과 士의 결합으로 병사를 뜻한다.",
+    "simplified": "军士"
    }
   ]
  },
@@ -24983,16 +25091,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo90'] = [
     "simplified": "引"
    },
    {
-    "g": "本洞所降千人，",
-    "pos": "명사",
-    "lemma": "本洞所降千人",
-    "pinyin": "běn dòng suǒ xiáng qiān rén",
-    "kr_reading": "근본 본, 골 동, 바 소, 항복할 항, 일천 천, 사람 인",
-    "syntax": "[VP  [OBJ 本洞所降千人]] 의 목적어다.",
-    "meaning": "이 동에서 항복한 천 명을",
-    "background": "여기서는 ‘이 동에서 항복한 천 명을’의 뜻으로 쓰였다.",
+    "g": "本洞",
+    "pos": "부사",
+    "lemma": "本洞",
+    "pinyin": "běn dòng",
+    "kr_reading": "근본 본, 골 동",
+    "syntax": "[VP [ADV 本洞] 降] 서술어를 꾸미는 부사어다.",
+    "meaning": "이 동에서",
+    "background": "‘이 동에서 항복한 천 명을’에 해당하는 구절의 한 성분이다.",
     "etymology": "本: 本은 木(나무) 아래 뿌리에 한 획을 그은 지사자로 《說文解字》(설문해자)에 '나무 뿌리'라 풀이된다. 洞: 水를 뜻으로, 同을 소리로 한 깊은 곳이다.",
-    "simplified": "本洞所降千人"
+    "simplified": "本洞"
+   },
+   {
+    "g": "所降",
+    "pos": "명사",
+    "lemma": "所降",
+    "pinyin": "suǒ xiáng",
+    "kr_reading": "바 소, 항복할 항",
+    "syntax": "[NP [MOD 所降] 千人] 千人를 꾸미는 관형어다.",
+    "meaning": "항복한",
+    "background": "‘이 동에서 항복한 천 명을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "所: 본래 나무 베는 소리를 뜻한 글자로, ‘곳’과 결구 조사로 가차되었다. 降: 언덕에서 내려옴을 그린 글자로 ‘항복’일 때 xiáng이다.",
+    "simplified": "所降"
+   },
+   {
+    "g": "千人，",
+    "pos": "수량사",
+    "lemma": "千人",
+    "pinyin": "qiān rén",
+    "kr_reading": "일천 천, 사람 인",
+    "syntax": "[VP 引 [OBJ 千人]] 引의 목적어다.",
+    "meaning": "천 명을",
+    "background": "‘이 동에서 항복한 천 명을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "千: 人에 획을 더해 ‘천’을 나타냈다. 人: 人은 사람의 상형자이다.",
+    "simplified": "千人"
    },
    {
     "g": "如此",
@@ -31115,16 +31247,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo90'] = [
     "simplified": "围"
    },
    {
-    "g": "在盤蛇谷中",
+    "g": "在",
+    "pos": "전치사",
+    "lemma": "在",
+    "pinyin": "zài",
+    "kr_reading": "있을 재",
+    "syntax": "[PP [P 在] [NP 盤蛇谷中]] 盤蛇谷中를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "‘반사곡 안에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "才(싹)와 土로 이루어져 ‘있다’를 뜻한다.",
+    "simplified": "在"
+   },
+   {
+    "g": "盤蛇谷",
     "pos": "고유명사",
-    "lemma": "在盤蛇谷中",
-    "pinyin": "zài pán shé gǔ zhōng",
-    "kr_reading": "있을 재, 소반 반, 뱀 사, 골 곡, 가운데 중",
-    "syntax": "[VP [V 在盤蛇谷中]] 서술어다.",
-    "meaning": "반사곡 안에",
-    "background": "여기서는 ‘반사곡 안에’의 뜻으로 쓰였다.",
-    "etymology": "在: 才(싹)와 土로 이루어져 ‘있다’를 뜻한다. 盤: 皿을 뜻으로 한 쟁반이며 여기서는 노자를 뜻하는 말에 쓴다.",
-    "simplified": "在盘蛇谷中"
+    "lemma": "盤蛇谷",
+    "pinyin": "pán shé gǔ",
+    "kr_reading": "소반 반, 뱀 사, 골 곡",
+    "syntax": "[NP [MOD 盤蛇谷] 中] 中를 꾸미는 관형어다.",
+    "meaning": "반사곡",
+    "background": "‘반사곡 안에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "盤: 皿을 뜻으로 한 쟁반이며 여기서는 노자를 뜻하는 말에 쓴다. 蛇: 파충류를 뜻하는 형성자이다.",
+    "simplified": "盘蛇谷"
+   },
+   {
+    "g": "中",
+    "pos": "방위사",
+    "lemma": "中",
+    "pinyin": "zhōng",
+    "kr_reading": "가운데 중",
+    "syntax": "[PP 在 [NP 中]] 전치사 在의 목적어다.",
+    "meaning": "안",
+    "background": "‘반사곡 안에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "깃대나 표적의 가운데를 그린 글자다. 중편을 가리키기도 한다.",
+    "simplified": "中"
    },
    {
     "g": "了。",
@@ -33647,16 +33803,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo90'] = [
   "trans": "수레 안의 기름칠한 궤짝 속에는 모두 미리 만들어 둔 화포가 들어 있었는데 이름을 '지뢰'라 하오.",
   "words": [
    {
-    "g": "車中油櫃內，",
+    "g": "車中",
     "pos": "명사",
-    "lemma": "車中油櫃內",
-    "pinyin": "chē zhōng yóu guì nèi",
-    "kr_reading": "수레 거, 가운데 중, 기름 유, 궤 궤, 안 내",
-    "syntax": "[NP [HEAD 車中油櫃內]] 명사 성분이다.",
-    "meaning": "수레 속 기름칠 궤짝 안은",
-    "background": "여기서는 ‘수레 속 기름칠 궤짝 안은’의 뜻으로 쓰였다.",
-    "etymology": "車: 수레를 본뜬 글자다. 中: 깃대나 표적의 가운데를 그린 글자다.",
-    "simplified": "车中油柜内"
+    "lemma": "車中",
+    "pinyin": "chē zhōng",
+    "kr_reading": "수레 거, 가운데 중",
+    "syntax": "[NP [MOD 車中] 油櫃內] 油櫃內를 꾸미는 관형어다.",
+    "meaning": "수레 속",
+    "background": "‘수레 속 기름칠 궤짝 안은’에 해당하는 구절의 한 성분이다.",
+    "etymology": "車와 中의 결합이다.",
+    "simplified": "车中"
+   },
+   {
+    "g": "油櫃",
+    "pos": "명사",
+    "lemma": "油櫃",
+    "pinyin": "yóu guì",
+    "kr_reading": "기름 유, 궤 궤",
+    "syntax": "[NP [MOD 油櫃] 內] 內를 꾸미는 관형어다.",
+    "meaning": "기름칠 궤짝",
+    "background": "‘수레 속 기름칠 궤짝 안은’에 해당하는 구절의 한 성분이다.",
+    "etymology": "油: 水를 뜻으로, 由를 소리로 한 기름이다. 櫃: 木(나무)이 뜻을, 匱(음)가 소리를 나타낸다.",
+    "simplified": "油柜"
+   },
+   {
+    "g": "內，",
+    "pos": "부사",
+    "lemma": "內",
+    "pinyin": "nèi",
+    "kr_reading": "안 내",
+    "syntax": "[S [SUBJ 內]] 주어다.",
+    "meaning": "안은",
+    "background": "‘수레 속 기름칠 궤짝 안은’에 해당하는 구절의 한 성분이다.",
+    "etymology": "《說文解字》(설문해자)는 冂(경계)과 入의 회의자로 안으로 들어감을 뜻한다. Baxter-Sagart는 상고음 *nˤ[u]p-s를 재구한다.",
+    "simplified": "内"
    },
    {
     "g": "皆是",
