@@ -1001,16 +1001,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"혹시 간첩이 아니냐?\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "莫非是",
@@ -1421,16 +1433,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"내가 동오와 아침저녁으로 싸우려 하는데 네가 몰래 이곳에 왔으니 어찌 묻지 않겠느냐?\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "吾與東吳",
@@ -1727,16 +1751,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"글은 어디 있느냐?\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "書",
@@ -2795,16 +2831,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"어찌하여 사람을 알아보지 못하였다는 것이냐?\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "何",
@@ -2879,16 +2927,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"나는 어려서부터 병서를 익히 읽어 간사하고 거짓된 길을 깊이 안다.",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "吾",
@@ -3041,16 +3101,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"내가 너의 허점을 말해 주어 죽어도 원망이 없게 하겠다!",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "我",
@@ -3329,16 +3401,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"어찌하여 내가 배운 것이 없다는 것이냐?\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "何謂",
@@ -3437,16 +3521,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"그렇다면 내가 어떤 점이 그릇되었는지 말해 보아라.\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "你且說",
@@ -3551,16 +3647,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"네 말에 이치가 있다면 내가 마땅히 공경하고 탄복하겠다.\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "汝若說得有理，",
@@ -4169,16 +4277,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"편지를 가져와 보아라.\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "將書來看。」",
@@ -4337,16 +4457,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"수고스럽지만 선생께서 다시 강동으로 돌아가 황공복과 약속을 정하고 먼저 강 건너로 소식을 통해 주시오. 내가 군사로 맞이하겠소.\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "煩先生",
@@ -4499,16 +4631,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"다른 사람이 가면 일이 새어 나갈까 두렵소.\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "若他人去，",
@@ -8969,16 +9113,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"선생께서는 지나치게 칭찬하지 마시고 가르쳐 주시기 바라오.\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "先生勿得過譽，",
@@ -10271,16 +10427,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"선생께서 과연 큰 공을 이루신다면 이 조조가 천자께 아뢰어 삼공의 반열에 봉해 드리겠소.\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "先生果能成大功，",
@@ -10397,16 +10565,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"나는 하늘을 대신하여 도를 행하는데 어찌 차마 백성을 죽이겠소?\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "吾替天行道，",
@@ -10469,16 +10649,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo47'] = [
   "trans": "조조가 말하였다. \"선생의 가솔은 지금 어디에 사시오?\"",
   "words": [
    {
-    "g": "操曰：「",
+    "g": "操",
+    "pos": "고유명사",
+    "lemma": "操",
+    "pinyin": "Cāo",
+    "kr_reading": "잡을 조",
+    "syntax": "[S [SUBJ 操]] 주어다.",
+    "meaning": "조가",
+    "background": "조조다.",
+    "etymology": "操는 扌와 喿의 형성자이다.",
+    "simplified": "操"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "操曰",
-    "pinyin": "Cāo yuē",
-    "kr_reading": "잡을 조, 가로 왈",
-    "syntax": "[VP [V 操曰]] 서술어다.",
-    "meaning": "조가 말했다",
-    "background": "발언이다.",
-    "etymology": "操: 操는 扌와 喿의 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "操曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "先生家屬，",
