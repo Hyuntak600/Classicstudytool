@@ -20219,16 +20219,76 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi3'] = [
     "simplified": "者"
    },
    {
-    "g": "地有所必爭也。",
+    "g": "地",
+    "pos": "명사",
+    "lemma": "地",
+    "pinyin": "dì",
+    "kr_reading": "땅 지",
+    "syntax": "[S [SUBJ 地]] 주어다.",
+    "meaning": "땅에는",
+    "background": "지세를 말한다.",
+    "etymology": "地는 土와 也의 형성자이다.",
+    "simplified": "地"
+   },
+   {
+    "g": "有",
     "pos": "동사",
-    "lemma": "地有所必爭也",
-    "pinyin": "dì yǒu suǒ bì zhēng yě",
-    "kr_reading": "땅 지, 있을 유, 바 소, 반드시 필, 다툴 쟁, 어조사 야",
-    "syntax": "[VP [V 地有所必爭也]] 서술어다.",
-    "meaning": "땅에 반드시 다툴 곳이 있기 때문이다",
-    "background": "지리의 요해를 말한다.",
-    "etymology": "地: 地는 土와 也의 형성자이다. 有: 고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다.",
-    "simplified": "地有所必争也"
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有] [OBJ 所必爭]] 所必爭을 목적어로 하는 동사다.",
+    "meaning": "있다",
+    "background": "존재다.",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
+   },
+   {
+    "g": "所",
+    "pos": "조사",
+    "lemma": "所",
+    "pinyin": "suǒ",
+    "kr_reading": "바 소",
+    "syntax": "[NP [PART 所] 爭] 동사를 명사화한다.",
+    "meaning": "~하는 곳",
+    "background": "장소를 가리킨다.",
+    "etymology": "지게 호(戶)와 도끼 근(斤)이 결합한 회의자이다. 본래 도끼로 나무를 베는 곳, 곧 일정한 장소를 뜻하는 글자였으나, 이후 그 의미가 확장되어 '~하는 바, ~한 것'이라는 명사절을 만드는 조사, 나아가 피동 구문을 이루는 문법 요소로도 널리 쓰이게 되었다.",
+    "simplified": "所"
+   },
+   {
+    "g": "必",
+    "pos": "부사",
+    "lemma": "必",
+    "pinyin": "bì",
+    "kr_reading": "반드시 필",
+    "syntax": "[VP [ADV 必] 爭] 서술어를 꾸미는 부사어다.",
+    "meaning": "반드시",
+    "background": "필연이다.",
+    "etymology": "본래 마음 심(心)과 관련된 갈라진 나무 모양이 합쳐진 글자로 보는 설이 있으며, 이후 '반드시, 틀림없이'라는 확신의 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "必"
+   },
+   {
+    "g": "爭",
+    "pos": "동사",
+    "lemma": "爭",
+    "pinyin": "zhēng",
+    "kr_reading": "다툴 쟁",
+    "syntax": "[VP [V 爭]] 서술어다.",
+    "meaning": "다툴",
+    "background": "쟁탈이다.",
+    "etymology": "두 손이 한 물건을 끌어당기는 모양이다.",
+    "simplified": "争"
+   },
+   {
+    "g": "也。",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "것이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    }
   ]
  },

@@ -76607,16 +76607,64 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi14'] = [
     "simplified": "一"
    },
    {
-    "g": "以卻中國之兵，",
+    "g": "以",
+    "pos": "접속사",
+    "lemma": "以",
+    "pinyin": "yǐ",
+    "kr_reading": "써 이",
+    "syntax": "[ConjP [C 以]] 목적을 잇는 접속 성분이다.",
+    "meaning": "그로써",
+    "background": "목적을 이끈다.",
+    "etymology": "以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
+    "simplified": "以"
+   },
+   {
+    "g": "卻",
     "pos": "동사",
-    "lemma": "以卻中國之兵",
-    "pinyin": "yǐ què zhōng guó zhī bīng",
-    "kr_reading": "써 이, 물리칠 각, 가운데 중, 나라 국, 갈 지, 병사 병",
-    "syntax": "[VP [V 以卻中國之兵]] 서술어다.",
-    "meaning": "중원의 병사를 물리치고",
-    "background": "방어다.",
-    "etymology": "以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다. 卻: 卻은 역접 부사로 문법화되었다.",
-    "simplified": "以却中国之兵"
+    "lemma": "卻",
+    "pinyin": "què",
+    "kr_reading": "물리칠 각",
+    "syntax": "[VP [V 卻] [OBJ 兵]] 兵을 목적어로 하는 동사다.",
+    "meaning": "물리치고",
+    "background": "격퇴다.",
+    "etymology": "卻은 역접 부사로 문법화되었다.",
+    "simplified": "却"
+   },
+   {
+    "g": "中國",
+    "pos": "명사",
+    "lemma": "中國",
+    "pinyin": "Zhōngguó",
+    "kr_reading": "가운데 중, 나라 국",
+    "syntax": "[NP [MOD 中國] 兵] 兵을 꾸미는 관형어다.",
+    "meaning": "중원의",
+    "background": "위나라 쪽이다.",
+    "etymology": "中은 깃발이 중앙에 선 상형, 國은 영역으로 《說文解字》(설문해자)가 가운데 나라를 풀이한다. Baxter-Sagart는 中을 *truŋ으로 재구한다.",
+    "simplified": "中国"
+   },
+   {
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
+   },
+   {
+    "g": "兵，",
+    "pos": "명사",
+    "lemma": "兵",
+    "pinyin": "bīng",
+    "kr_reading": "병사 병",
+    "syntax": "[VP 卻 [OBJ 兵]] 卻의 목적어다.",
+    "meaning": "군사를",
+    "background": "군대다.",
+    "etymology": "兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다. 《說文解字》(설문해자)는 械也로 풀이하며, Baxter-Sagart 상고음은 /*praŋ/이다.",
+    "simplified": "兵"
    },
    {
     "g": "二",
