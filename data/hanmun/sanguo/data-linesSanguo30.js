@@ -2903,16 +2903,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo30'] = [
     "simplified": "一万"
    },
    {
-    "g": "伏於兩翼；",
+    "g": "伏",
     "pos": "동사",
-    "lemma": "伏於兩翼",
-    "pinyin": "fú yú liǎng Yì",
-    "kr_reading": "엎드릴 복, 어조사 어, 두 량, 날개 익",
-    "syntax": "[VP [V 伏於兩翼]] 서술어다.",
-    "meaning": "양 날개에 매복시키고",
+    "lemma": "伏",
+    "pinyin": "fú",
+    "kr_reading": "엎드릴 복",
+    "syntax": "[VP [V 伏] [OBJ 於兩翼；]] 於兩翼；를 목적어로 하는 동사다.",
+    "meaning": "매복시키고",
     "background": "복병이다.",
-    "etymology": "伏: 伏은 人(亻)과 犬의 회의자로 개가 사람 곁에 엎드린 모양에서 숨다·매복하다로 확장되었다. 於: 본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
-    "simplified": "伏于两翼"
+    "etymology": "伏은 人(亻)과 犬의 회의자로 개가 사람 곁에 엎드린 모양에서 숨다·매복하다로 확장되었다. 《說文解字》(설문해자)에 伏은 엎드려 지킴(司也)으로 풀이된다.",
+    "simplified": "伏"
+   },
+   {
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP 兩翼；]] 兩翼；를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
+   },
+   {
+    "g": "兩翼；",
+    "pos": "명사",
+    "lemma": "兩翼",
+    "pinyin": "liǎng Yì",
+    "kr_reading": "두 량, 날개 익",
+    "syntax": "[PP 於 [NP 兩翼]] 전치사 於의 목적어다.",
+    "meaning": "두 날개",
+    "background": "좌우 측면이다.",
+    "etymology": "兩: 수레의 두 멍에를 그린 글자에서 ‘둘’이 되었다. 翼: 28수의 하나다.",
+    "simplified": "两翼"
    },
    {
     "g": "弓箭手",
@@ -2939,16 +2963,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo30'] = [
     "simplified": "五千"
    },
    {
-    "g": "伏於門旗內，",
+    "g": "伏",
     "pos": "동사",
-    "lemma": "伏於門旗內",
-    "pinyin": "fú yú mén qí nèi",
-    "kr_reading": "엎드릴 복, 어조사 어, 문 문, 기 기, 안 내",
-    "syntax": "[VP [V 伏於門旗內]] 서술어다.",
-    "meaning": "문기 안에 매복시켜",
+    "lemma": "伏",
+    "pinyin": "fú",
+    "kr_reading": "엎드릴 복",
+    "syntax": "[VP [V 伏] [OBJ 於門旗內，]] 於門旗內，를 목적어로 하는 동사다.",
+    "meaning": "매복시켜",
     "background": "복병이다.",
-    "etymology": "伏: 伏은 人(亻)과 犬의 회의자로 개가 사람 곁에 엎드린 모양에서 숨다·매복하다로 확장되었다. 於: 본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
-    "simplified": "伏于门旗内"
+    "etymology": "伏은 人(亻)과 犬의 회의자로 개가 사람 곁에 엎드린 모양에서 숨다·매복하다로 확장되었다. 《說文解字》(설문해자)에 伏은 엎드려 지킴(司也)으로 풀이된다.",
+    "simplified": "伏"
+   },
+   {
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP 門旗內，]] 門旗內，를 이끄는 전치사다.",
+    "meaning": "~에",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
+   },
+   {
+    "g": "門旗",
+    "pos": "명사",
+    "lemma": "門旗",
+    "pinyin": "mén qí",
+    "kr_reading": "문 문, 기 기",
+    "syntax": "[NP [MOD 門旗] 內，] 內，를 꾸미는 관형어다.",
+    "meaning": "문기",
+    "background": "군문 깃발이다.",
+    "etymology": "門: 두 짝 문을 본뜬 글자다. 旗: 깃발(㫃)과 其의 결합이다.",
+    "simplified": "门旗"
+   },
+   {
+    "g": "內，",
+    "pos": "부사",
+    "lemma": "內",
+    "pinyin": "nèi",
+    "kr_reading": "안 내",
+    "syntax": "[PP 於 [NP 內]] 전치사 於의 목적어다.",
+    "meaning": "안",
+    "background": "내부다.",
+    "etymology": "《說文解字》(설문해자)는 冂(경계)과 入의 회의자로 안으로 들어감을 뜻한다. Baxter-Sagart는 상고음 *nˤ[u]p-s를 재구한다.",
+    "simplified": "内"
    },
    {
     "g": "約",
@@ -5591,16 +5651,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo30'] = [
     "simplified": "之"
    },
    {
-    "g": "於各寨內",
+    "g": "於",
+    "pos": "전치사",
+    "lemma": "於",
+    "pinyin": "yú",
+    "kr_reading": "어조사 어",
+    "syntax": "[PP [P 於] [NP 各寨內]] 各寨內를 이끄는 전치사다.",
+    "meaning": "~에서",
+    "background": "장소의 전치사다.",
+    "etymology": "본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다.",
+    "simplified": "于"
+   },
+   {
+    "g": "各寨",
+    "pos": "명사",
+    "lemma": "各寨",
+    "pinyin": "gè zhài",
+    "kr_reading": "각각 각, 목책 채",
+    "syntax": "[NP [MOD 各寨] 內] 內를 꾸미는 관형어다.",
+    "meaning": "각 영채",
+    "background": "진영마다다.",
+    "etymology": "各: 各은 夂(발)와 口(입·집)의 회의자로 본래 '이르다'였으나 분배 대명사·부사 '각각'으로 가차되었다. 寨: 목책을 두른 진영이다.",
+    "simplified": "各寨"
+   },
+   {
+    "g": "內",
     "pos": "부사",
-    "lemma": "於各寨內",
-    "pinyin": "yú gè zhài nèi",
-    "kr_reading": "어조사 어, 각각 각, 목책 채, 안 내",
-    "syntax": "[VP [ADV 於各寨內] 選精壯軍人，] 서술어를 꾸미는 부사어다.",
-    "meaning": "각 영채 안에서",
-    "background": "장소다.",
-    "etymology": "於: 본래 까마귀를 그린 상형자였다가, 소리를 빌려 처소·대상을 나타내는 허사(虛詞)로 가차되어 쓰이게 되었다. 各: 各은 夂(발)와 口(입·집)의 회의자로 본래 '이르다'였으나 분배 대명사·부사 '각각'으로 가차되었다.",
-    "simplified": "于各寨内"
+    "lemma": "內",
+    "pinyin": "nèi",
+    "kr_reading": "안 내",
+    "syntax": "[PP 於 [NP 內]] 전치사 於의 목적어다.",
+    "meaning": "안",
+    "background": "내부다.",
+    "etymology": "《說文解字》(설문해자)는 冂(경계)과 入의 회의자로 안으로 들어감을 뜻한다. Baxter-Sagart는 상고음 *nˤ[u]p-s를 재구한다.",
+    "simplified": "内"
    },
    {
     "g": "選",
@@ -5975,16 +6059,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo30'] = [
   "trans": "열흘 안에 흙산 오십여 개를 쌓고 그 위에 높은 망루를 세워 궁노수를 나누어 올려 보내 화살을 쏘게 하였다.",
   "words": [
    {
-    "g": "十日之內，",
-    "pos": "명사",
-    "lemma": "十日之內",
-    "pinyin": "shí rì zhī nèi",
-    "kr_reading": "열 십, 날 일, 갈 지, 안 내",
-    "syntax": "[NP [ADV 十日之內]] 때를 나타내는 말이다.",
-    "meaning": "열흘 안에",
+    "g": "十日",
+    "pos": "수량사",
+    "lemma": "十日",
+    "pinyin": "shí rì",
+    "kr_reading": "열 십, 날 일",
+    "syntax": "[NP [MOD 十日] 內，] 內，를 꾸미는 관형어다.",
+    "meaning": "열흘",
     "background": "기간이다.",
     "etymology": "十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다. 日: 밝게 빛나는 태양의 둥근 모양을 그린 상형자로, 그 안의 점 또는 짧은 획은 태양 흑점이나 광채를 형상화한 것으로 해석된다.",
-    "simplified": "十日之内"
+    "simplified": "十日"
+   },
+   {
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
+   },
+   {
+    "g": "內，",
+    "pos": "부사",
+    "lemma": "內",
+    "pinyin": "nèi",
+    "kr_reading": "안 내",
+    "syntax": "[NP [ADV 內]] 때를 나타내는 말이다.",
+    "meaning": "안에",
+    "background": "기간 안이다.",
+    "etymology": "《說文解字》(설문해자)는 冂(경계)과 入의 회의자로 안으로 들어감을 뜻한다. Baxter-Sagart는 상고음 *nˤ[u]p-s를 재구한다.",
+    "simplified": "内"
    },
    {
     "g": "築成",
@@ -11213,16 +11321,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo30'] = [
   "trans": "한창 가는데 산골짜기 안에서 서황과 사환이 군사를 이끌고 갈 길을 가로막자 한맹이 말을 달려와 싸웠다.",
   "words": [
    {
-    "g": "正走之間，",
+    "g": "正",
+    "pos": "부사",
+    "lemma": "正",
+    "pinyin": "zhèng",
+    "kr_reading": "바를 정",
+    "syntax": "[VP [ADV 正] 走之間，] 서술어를 꾸미는 부사어다.",
+    "meaning": "한창",
+    "background": "바로다.",
+    "etymology": "正은 진행 부사 '마침'으로 쓰인다.",
+    "simplified": "正"
+   },
+   {
+    "g": "走",
+    "pos": "동사",
+    "lemma": "走",
+    "pinyin": "zǒu",
+    "kr_reading": "달릴 주",
+    "syntax": "[NP [MOD 走] 間，] 間，를 꾸미는 관형어다.",
+    "meaning": "가는",
+    "background": "행군이다.",
+    "etymology": "팔을 휘저으며 발로 달리는 모양이다.",
+    "simplified": "走"
+   },
+   {
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
+   },
+   {
+    "g": "間，",
     "pos": "명사",
-    "lemma": "正走之間",
-    "pinyin": "zhèng zǒu zhī jiān",
-    "kr_reading": "바를 정, 달릴 주, 갈 지, 사이 간",
-    "syntax": "[NP [ADV 正走之間]] 때를 나타내는 말이다.",
-    "meaning": "한창 가는 사이에",
-    "background": "바로 그때다.",
-    "etymology": "正: 正은 진행 부사 '마침'으로 쓰인다. 走: 팔을 휘저으며 발로 달리는 모양이다.",
-    "simplified": "正走之间"
+    "lemma": "間",
+    "pinyin": "jiān",
+    "kr_reading": "사이 간",
+    "syntax": "[NP [ADV 間]] 때를 나타내는 말이다.",
+    "meaning": "사이에",
+    "background": "때다.",
+    "etymology": "문(門) 틈으로 달빛(月)이 비치는 모양의 閒에서 나온 글자다. 틈에서 ‘사이, 동안’의 뜻이 되었다.",
+    "simplified": "间"
    },
    {
     "g": "山谷內",
