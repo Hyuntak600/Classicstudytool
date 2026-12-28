@@ -24059,16 +24059,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi49'] = [
     "simplified": "郡"
    },
    {
-    "g": "二十餘年",
+    "g": "二十",
+    "pos": "수사",
+    "lemma": "二十",
+    "pinyin": "èr shí",
+    "kr_reading": "두 이, 열 십",
+    "syntax": "[NP [NUM 二十] 餘年] 햇수를 나타낸다.",
+    "meaning": "20",
+    "background": "수",
+    "etymology": "二와 十의 수사이다.",
+    "simplified": "二十"
+   },
+   {
+    "g": "餘",
+    "pos": "수사",
+    "lemma": "餘",
+    "pinyin": "yú",
+    "kr_reading": "남을 여",
+    "syntax": "[NP 二十 [MOD 餘] 年] 어림수다.",
+    "meaning": "남짓",
+    "background": "우수리",
+    "etymology": "食과 余의 결합으로 먹고 남음이다.",
+    "simplified": "余"
+   },
+   {
+    "g": "年",
     "pos": "명사",
-    "lemma": "二十餘年",
-    "pinyin": "èr shí yú nián",
-    "kr_reading": "두 이, 열 십, 남을 여, 해 년",
-    "syntax": "[VP [ADV 二十餘年] 無] 서술어를 꾸미는 부사어다.",
-    "meaning": "20여 년",
-    "background": "기간",
-    "etymology": "二: 가로 막대기 두 개를 나란히 그어 수량 '둘'을 나타낸 지사자이다. 十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
-    "simplified": "二十余年"
+    "lemma": "年",
+    "pinyin": "nián",
+    "kr_reading": "해 년",
+    "syntax": "[NP [HEAD 年]] 햇수의 단위다.",
+    "meaning": "년",
+    "background": "단위",
+    "etymology": "벼 화(禾)와 사람 인(人)이 결합한 형성자이다. 사람이 벼를 짊어지고 가는 모습, 곧 한 해 농사를 거두어들이는 장면을 형상화한 것으로, 곡식이 익어 수확하기까지의 한 주기, 즉 '한 해'를 가리키게 되었다. 농경사회에서 시간의 단위가 곧 수확의 주기와 직결되어 있었음을 보여주는 대표적 글자이다.",
+    "simplified": "年"
    },
    {
     "g": "疆埸",
@@ -28565,16 +28589,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi49'] = [
     "simplified": "郡"
    },
    {
-    "g": "四十餘歲，",
-    "pos": "명사",
-    "lemma": "四十餘歲",
-    "pinyin": "sì shí yú suì",
-    "kr_reading": "석 사 / 넉 사, 열 십, 남을 여, 해 세",
-    "syntax": "[NP [HEAD 四十餘歲]] 서술어",
-    "meaning": "40여 년",
-    "background": "재임 기간",
+    "g": "四十",
+    "pos": "수사",
+    "lemma": "四十",
+    "pinyin": "sì shí",
+    "kr_reading": "석 사 / 넉 사, 열 십",
+    "syntax": "[NP [NUM 四十] 餘歲] 햇수를 나타낸다.",
+    "meaning": "40",
+    "background": "수",
     "etymology": "四: 옛 갑골문에서는 가로획 네 개로 수를 나타냈으나, 이후 자형이 변화하여 입 구(口) 안에 사람이 나누어진 모습(현재의 자형)으로 굳어졌다는 설이 있다. 十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
-    "simplified": "四十余岁"
+    "simplified": "四十"
+   },
+   {
+    "g": "餘",
+    "pos": "수사",
+    "lemma": "餘",
+    "pinyin": "yú",
+    "kr_reading": "남을 여",
+    "syntax": "[NP 四十 [MOD 餘] 歲] 어림수다.",
+    "meaning": "남짓",
+    "background": "우수리",
+    "etymology": "食과 余의 결합으로 먹고 남음이다.",
+    "simplified": "余"
+   },
+   {
+    "g": "歲，",
+    "pos": "명사",
+    "lemma": "歲",
+    "pinyin": "suì",
+    "kr_reading": "해 세",
+    "syntax": "[NP [HEAD 歲]] 햇수의 단위다.",
+    "meaning": "해",
+    "background": "단위",
+    "etymology": "歲는 步(걷다)와 戌(도끼·소리)의 형성자로 《說文解字》(설문해자)에 '목성(歲星)'이라 풀이된다. Baxter-Sagart 상고음 *s-qʷʰat-s로 재구된다.",
+    "simplified": "岁"
    },
    {
     "g": "黃武",
