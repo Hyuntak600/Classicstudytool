@@ -16145,16 +16145,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi43'] = [
     "simplified": "绝域"
    },
    {
-    "g": "十有餘年，",
+    "g": "十",
+    "pos": "수사",
+    "lemma": "十",
+    "pinyin": "shí",
+    "kr_reading": "열 십",
+    "syntax": "[NP [NUM 十] 有 餘年] 햇수를 나타낸다.",
+    "meaning": "10",
+    "background": "수",
+    "etymology": "세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
+    "simplified": "十"
+   },
+   {
+    "g": "有",
+    "pos": "조사",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[NP 十 [PART 有] 餘] 정수와 끝수를 잇는다.",
+    "meaning": "하고도(又)",
+    "background": "有는 又의 뜻",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
+   },
+   {
+    "g": "餘",
+    "pos": "수사",
+    "lemma": "餘",
+    "pinyin": "yú",
+    "kr_reading": "남을 여",
+    "syntax": "[NP 十有 [MOD 餘] 年] 어림수를 나타낸다.",
+    "meaning": "남짓",
+    "background": "우수리",
+    "etymology": "食과 余의 결합으로 먹고 남음이다.",
+    "simplified": "余"
+   },
+   {
+    "g": "年，",
     "pos": "명사",
-    "lemma": "十有餘年",
-    "pinyin": "shí yǒu yú nián",
-    "kr_reading": "열 십, 있을 유, 남을 여, 해 년",
-    "syntax": "[NP [ADV 十有餘年]] 때를 나타내는 말이다.",
-    "meaning": "10여 년",
-    "background": "장기간",
-    "etymology": "十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다. 有: 고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다.",
-    "simplified": "十有余年"
+    "lemma": "年",
+    "pinyin": "nián",
+    "kr_reading": "해 년",
+    "syntax": "[NP [HEAD 年]] 햇수의 단위다.",
+    "meaning": "년",
+    "background": "기간",
+    "etymology": "벼 화(禾)와 사람 인(人)이 결합한 형성자이다. 사람이 벼를 짊어지고 가는 모습, 곧 한 해 농사를 거두어들이는 장면을 형상화한 것으로, 곡식이 익어 수확하기까지의 한 주기, 즉 '한 해'를 가리키게 되었다. 농경사회에서 시간의 단위가 곧 수확의 주기와 직결되어 있었음을 보여주는 대표적 글자이다.",
+    "simplified": "年"
    },
    {
     "g": "雍闓、",
@@ -29207,16 +29243,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi43'] = [
     "simplified": "郡"
    },
    {
-    "g": "八百餘里，",
-    "pos": "명사",
-    "lemma": "八百餘里",
-    "pinyin": "bā bǎi yú lǐ",
-    "kr_reading": "여덟 팔, 일백 백, 남을 여, 마을 리",
-    "syntax": "[NP [HEAD 八百餘里]] 보어",
-    "meaning": "8백여 리",
-    "background": "거리",
+    "g": "八百",
+    "pos": "수사",
+    "lemma": "八百",
+    "pinyin": "bā bǎi",
+    "kr_reading": "여덟 팔, 일백 백",
+    "syntax": "[NP [NUM 八百] 餘里] 수량을 나타낸다.",
+    "meaning": "8백",
+    "background": "수",
     "etymology": "八: 八은 사물이 양쪽으로 갈라진 형상의 지사자로 수사 8을 나타낸다. 百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다.",
-    "simplified": "八百余里"
+    "simplified": "八百"
+   },
+   {
+    "g": "餘",
+    "pos": "수사",
+    "lemma": "餘",
+    "pinyin": "yú",
+    "kr_reading": "남을 여",
+    "syntax": "[NP 八百 [MOD 餘] 里] 어림수를 나타낸다.",
+    "meaning": "남짓",
+    "background": "우수리",
+    "etymology": "食과 余의 결합으로 먹고 남음이다.",
+    "simplified": "余"
+   },
+   {
+    "g": "里，",
+    "pos": "명사",
+    "lemma": "里",
+    "pinyin": "lǐ",
+    "kr_reading": "마을 리",
+    "syntax": "[NP [HEAD 里]] 거리의 단위다.",
+    "meaning": "리",
+    "background": "거리",
+    "etymology": "田과 土의 결합으로 마을이며 거리 단위다.",
+    "simplified": "里"
    },
    {
     "g": "其",
@@ -29939,16 +29999,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi43'] = [
     "simplified": "种落"
    },
    {
-    "g": "三千餘戶",
-    "pos": "명사",
-    "lemma": "三千餘戶",
-    "pinyin": "sān qiān yú hù",
-    "kr_reading": "석 삼, 일천 천, 남을 여, 지게 호",
-    "syntax": "[NP [HEAD 三千餘戶]] 동격",
-    "meaning": "3천여 호",
-    "background": "가구 수",
+    "g": "三千",
+    "pos": "수사",
+    "lemma": "三千",
+    "pinyin": "sān qiān",
+    "kr_reading": "석 삼, 일천 천",
+    "syntax": "[NP [NUM 三千] 餘戶] 수량을 나타낸다.",
+    "meaning": "3천",
+    "background": "수",
     "etymology": "三: 《說文解字》(설문해자)는 하늘·땅·사람의 셋을 세 가로획으로 그린 지사자로 풀이한다. 千: 人에 획을 더해 ‘천’을 나타냈다.",
-    "simplified": "三千余户"
+    "simplified": "三千"
+   },
+   {
+    "g": "餘",
+    "pos": "수사",
+    "lemma": "餘",
+    "pinyin": "yú",
+    "kr_reading": "남을 여",
+    "syntax": "[NP 三千 [MOD 餘] 戶] 어림수를 나타낸다.",
+    "meaning": "남짓",
+    "background": "우수리",
+    "etymology": "食과 余의 결합으로 먹고 남음이다.",
+    "simplified": "余"
+   },
+   {
+    "g": "戶",
+    "pos": "명사",
+    "lemma": "戶",
+    "pinyin": "hù",
+    "kr_reading": "지게 호",
+    "syntax": "[NP [HEAD 戶]] 가구의 단위다.",
+    "meaning": "호",
+    "background": "가구",
+    "etymology": "외짝 문을 본뜬 글자로 가구를 세는 단위다.",
+    "simplified": "户"
    },
    {
     "g": "皆",
@@ -31529,16 +31613,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi43'] = [
     "simplified": "郡"
    },
    {
-    "g": "三百餘里，",
+    "g": "三百",
+    "pos": "수사",
+    "lemma": "三百",
+    "pinyin": "sān bǎi",
+    "kr_reading": "석 삼, 일백 백",
+    "syntax": "[NP [NUM 三百] 餘里] 수량을 나타낸다.",
+    "meaning": "3백",
+    "background": "수",
+    "etymology": "三: 《說文解字》(설문해자)는 하늘·땅·사람의 셋을 세 가로획으로 그린 지사자로 풀이한다. 百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다.",
+    "simplified": "三百"
+   },
+   {
+    "g": "餘",
+    "pos": "수사",
+    "lemma": "餘",
+    "pinyin": "yú",
+    "kr_reading": "남을 여",
+    "syntax": "[NP 三百 [MOD 餘] 里] 어림수를 나타낸다.",
+    "meaning": "남짓",
+    "background": "우수리",
+    "etymology": "食과 余의 결합으로 먹고 남음이다.",
+    "simplified": "余"
+   },
+   {
+    "g": "里，",
     "pos": "명사",
-    "lemma": "三百餘里",
-    "pinyin": "sānbǎiyúlǐ",
-    "kr_reading": "석 삼, 일백 백, 남을 여, 마을 리",
-    "syntax": "[NP [HEAD 三百餘里]] 보어",
-    "meaning": "3백여 리",
+    "lemma": "里",
+    "pinyin": "lǐ",
+    "kr_reading": "마을 리",
+    "syntax": "[NP [HEAD 里]] 거리의 단위다.",
+    "meaning": "리",
     "background": "거리",
-    "etymology": "餘는 食과 余의 형성자로 《說文解字》(설문해자)가 넉넉히 남음을 뜻한다고 풀이한다. Baxter-Sagart는 餘를 *la로 재구한다.",
-    "simplified": "三百余里"
+    "etymology": "田과 土의 결합으로 마을이며 거리 단위다.",
+    "simplified": "里"
    },
    {
     "g": "舊",
@@ -32717,16 +32825,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi43'] = [
     "simplified": "种类"
    },
    {
-    "g": "四千餘戶，",
-    "pos": "명사",
-    "lemma": "四千餘戶",
-    "pinyin": "sì qiān yú hù",
-    "kr_reading": "석 사 / 넉 사, 일천 천, 남을 여, 지게 호",
-    "syntax": "[NP [HEAD 四千餘戶]] 동격",
-    "meaning": "4천여 호",
-    "background": "가구 수",
+    "g": "四千",
+    "pos": "수사",
+    "lemma": "四千",
+    "pinyin": "sì qiān",
+    "kr_reading": "석 사 / 넉 사, 일천 천",
+    "syntax": "[NP [NUM 四千] 餘戶] 수량을 나타낸다.",
+    "meaning": "4천",
+    "background": "수",
     "etymology": "四: 옛 갑골문에서는 가로획 네 개로 수를 나타냈으나, 이후 자형이 변화하여 입 구(口) 안에 사람이 나누어진 모습(현재의 자형)으로 굳어졌다는 설이 있다. 千: 人에 획을 더해 ‘천’을 나타냈다.",
-    "simplified": "四千余户"
+    "simplified": "四千"
+   },
+   {
+    "g": "餘",
+    "pos": "수사",
+    "lemma": "餘",
+    "pinyin": "yú",
+    "kr_reading": "남을 여",
+    "syntax": "[NP 四千 [MOD 餘] 戶] 어림수를 나타낸다.",
+    "meaning": "남짓",
+    "background": "우수리",
+    "etymology": "食과 余의 결합으로 먹고 남음이다.",
+    "simplified": "余"
+   },
+   {
+    "g": "戶，",
+    "pos": "명사",
+    "lemma": "戶",
+    "pinyin": "hù",
+    "kr_reading": "지게 호",
+    "syntax": "[NP [HEAD 戶]] 가구의 단위다.",
+    "meaning": "호",
+    "background": "가구",
+    "etymology": "외짝 문을 본뜬 글자로 가구를 세는 단위다.",
+    "simplified": "户"
    },
    {
     "g": "其",
