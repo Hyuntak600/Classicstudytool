@@ -18380,82 +18380,213 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi53'] = [
  },
  {
   "ref": "정사삼국지 53권.118",
-  "trans": "",
+  "trans": "백성은 금수와 같아 어른과 아이의 구별이 없고, 몽치 상투에 맨발이며 머리를 꿰고 옷깃을 왼쪽으로 여미니, 장리를 두어도 비록 있으나 없는 것 같았습니다.",
   "words": [
    {
-    "g": "民"
+    "g": "民",
+    "pos": "명사",
+    "lemma": "民",
+    "pinyin": "mín",
+    "kr_reading": "백성 민",
+    "syntax": "[S [SUBJ 民] [PRED 如]] 如의 주어다.",
+    "meaning": "백성",
+    "background": "인민",
+    "etymology": "民은 송곳으로 눈을 찌른 포로 상형에서 백성으로 확장되었다. 《說文解字》(설문해자)는 眾萌也로 풀이하며, Baxter-Sagart 상고음은 /*mi[ŋ]/이다.",
+    "simplified": "民"
    },
    {
-    "g": "如"
+    "g": "如",
+    "pos": "동사",
+    "lemma": "如",
+    "pinyin": "rú",
+    "kr_reading": "같을 여",
+    "syntax": "[VP [V 如] [OBJ 禽獸]] 禽獸를 목적어로 하는 동사다.",
+    "meaning": "~와 같다",
+    "background": "비유",
+    "etymology": "如는 女와 口의 회의자로 《說文解字》(설문해자)에 '따르다·같다(從隨)'로 풀이된다.",
+    "simplified": "如"
    },
    {
-    "g": "禽"
+    "g": "禽獸，",
+    "pos": "명사",
+    "lemma": "禽獸",
+    "pinyin": "qín shòu",
+    "kr_reading": "사로잡을 금, 짐승 수",
+    "syntax": "[VP 如 [OBJ 禽獸]] 如의 목적어다.",
+    "meaning": "금수",
+    "background": "짐승",
+    "etymology": "禽: 擒과 통하며 사로잡음이다. 獸: 사냥 도구와 개를 더한 글자로 짐승이다.",
+    "simplified": "禽兽"
    },
    {
-    "g": "獸，"
+    "g": "長幼",
+    "pos": "명사",
+    "lemma": "長幼",
+    "pinyin": "zhǎng yòu",
+    "kr_reading": "어른 장, 어릴 유",
+    "syntax": "[S [SUBJ 長幼] [PRED 無]] 無의 주어다.",
+    "meaning": "어른과 아이",
+    "background": "장유",
+    "etymology": "長: 머리털이 긴 사람을 그린 글자다. 幼: 幺(작음)와 力의 결합으로 힘이 약한 나이다.",
+    "simplified": "长幼"
    },
    {
-    "g": "長"
+    "g": "無",
+    "pos": "동사",
+    "lemma": "無",
+    "pinyin": "wú",
+    "kr_reading": "없을 무",
+    "syntax": "[VP [V 無] [OBJ 別]] 別를 목적어로 하는 동사다.",
+    "meaning": "없다",
+    "background": "부재",
+    "etymology": "無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 《說文解字》(설문해자)에 원래 亡의 뜻으로 풀이되며 Schuessler는 상고음 *ma로 재구한다.",
+    "simplified": "无"
    },
    {
-    "g": "幼"
+    "g": "別，",
+    "pos": "형용사",
+    "lemma": "別",
+    "pinyin": "bié",
+    "kr_reading": "나눌 별",
+    "syntax": "[VP 無 [OBJ 別]] 無의 목적어다.",
+    "meaning": "구별",
+    "background": "분별",
+    "etymology": "뼈에서 살을 발라 나눔을 그린 글자로 ‘다른, 따로’를 뜻한다.",
+    "simplified": "别"
    },
    {
-    "g": "無"
+    "g": "椎結",
+    "pos": "동사",
+    "lemma": "椎結",
+    "pinyin": "chuíjié",
+    "kr_reading": "몽치 추, 맺을 결",
+    "syntax": "[VP [V 椎結]] 서술어다.",
+    "meaning": "몽치 상투",
+    "background": "상투를 틂",
+    "etymology": "몽치 모양 상투다.",
+    "simplified": "椎结"
    },
    {
-    "g": "別，"
+    "g": "徒跣，",
+    "pos": "동사",
+    "lemma": "徒跣",
+    "pinyin": "tú xiǎn",
+    "kr_reading": "무리 도, 맨발 선",
+    "syntax": "[VP [V 徒跣]] 서술어다.",
+    "meaning": "맨발이다",
+    "background": "맨발",
+    "etymology": "徒: 徒는 辵과 土의 형성자에서 무리·부류로 확장되었다. 跣: 足을 뜻으로, 先을 소리로 해 맨발이다.",
+    "simplified": "徒跣"
    },
    {
-    "g": "椎"
+    "g": "貫頭",
+    "pos": "동사",
+    "lemma": "貫頭",
+    "pinyin": "guàn tóu",
+    "kr_reading": "꿸 관, 머리 두",
+    "syntax": "[VP [V 貫頭]] 서술어다.",
+    "meaning": "머리를 꿰다",
+    "background": "관두의",
+    "etymology": "貫: 貫은 毌(끈으로 돈을 꿴 상형)과 貝(조개돈)의 회의자이다. 頭: 頁을 뜻으로, 豆를 소리로 한 글자다.",
+    "simplified": "贯头"
    },
    {
-    "g": "結"
+    "g": "左衽，",
+    "pos": "동사",
+    "lemma": "左衽",
+    "pinyin": "zuǒ rèn",
+    "kr_reading": "왼 좌, 옷깃 임",
+    "syntax": "[VP [V 左衽]] 서술어다.",
+    "meaning": "옷깃을 왼쪽으로 여미다",
+    "background": "좌임",
+    "etymology": "左: 왼손 모양에 工을 더한 글자다. 衽: 옷 衤과 壬 음이 결합해 옷섶을 뜻한다.",
+    "simplified": "左衽"
    },
    {
-    "g": "徒"
+    "g": "長吏",
+    "pos": "명사",
+    "lemma": "長吏",
+    "pinyin": "zhǎng lì",
+    "kr_reading": "어른 장, 벼슬아치 리",
+    "syntax": "[NP [MOD 長吏] 設] 設를 꾸미는 관형어다.",
+    "meaning": "장리",
+    "background": "지방 관리",
+    "etymology": "長(우두머리, zhǎng)과 吏(一+史 회의자, 행정 실무 관리)의 결합어이다. 《說文解字》(설문해자)는 吏를 治人者也로 풀이한다.",
+    "simplified": "长吏"
    },
    {
-    "g": "跣，"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "貫"
+    "g": "設，",
+    "pos": "동사",
+    "lemma": "設",
+    "pinyin": "shè",
+    "kr_reading": "베풀 설",
+    "syntax": "[NP [HEAD 設]] 주제",
+    "meaning": "둠",
+    "background": "설치",
+    "etymology": "設은 言과 殳의 회의자로 《說文解字》(설문해자)에 '베풀어 세우다(施陳)'로 풀이된다.",
+    "simplified": "设"
    },
    {
-    "g": "頭"
+    "g": "雖",
+    "pos": "부사",
+    "lemma": "雖",
+    "pinyin": "suī",
+    "kr_reading": "비록 수",
+    "syntax": "[VP [ADV 雖] 有] 서술어를 꾸미는 부사어다.",
+    "meaning": "비록",
+    "background": "양보",
+    "etymology": "《說文解字》(설문해자)는 본래 도마뱀류 벌레(虫·唯)에서 양보 접속사로 가차되었다. Baxter-Sagart는 상고음 *s.qʷij를 재구한다.",
+    "simplified": "虽"
    },
    {
-    "g": "左"
+    "g": "有",
+    "pos": "동사",
+    "lemma": "有",
+    "pinyin": "yǒu",
+    "kr_reading": "있을 유",
+    "syntax": "[VP [V 有]] 서술어다.",
+    "meaning": "있다",
+    "background": "존재",
+    "etymology": "고기 육(肉/月)을 손(又)으로 쥔 모습을 그린 회의자이다. 손에 고기를 쥐고 있다는 것은 곧 그것을 소유하고 있음을 뜻하므로, 여기서 '가지다, 있다'라는 존재·소유의 의미가 나왔다. 오늘날에도 소유(所有), 유무(有無) 등 '있음'을 나타내는 가장 기초적인 한자로 널리 쓰인다.",
+    "simplified": "有"
    },
    {
-    "g": "衽，"
+    "g": "若",
+    "pos": "동사",
+    "lemma": "若",
+    "pinyin": "ruò",
+    "kr_reading": "같을 약",
+    "syntax": "[VP [V 若] [OBJ 無]] 無를 목적어로 하는 동사다.",
+    "meaning": "~와 같다",
+    "background": "비유",
+    "etymology": "머리를 빗는 사람 모양이라는 글자로 ‘같다, 만약’의 뜻으로 쓴다.",
+    "simplified": "若"
    },
    {
-    "g": "長"
-   },
-   {
-    "g": "吏"
-   },
-   {
-    "g": "之"
-   },
-   {
-    "g": "設，"
-   },
-   {
-    "g": "雖"
-   },
-   {
-    "g": "有"
-   },
-   {
-    "g": "若"
-   },
-   {
-    "g": "無。"
+    "g": "無。",
+    "pos": "동사",
+    "lemma": "無",
+    "pinyin": "wú",
+    "kr_reading": "없을 무",
+    "syntax": "[VP 若 [OBJ 無]] 若의 목적어다.",
+    "meaning": "없는 것",
+    "background": "부재",
+    "etymology": "無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 《說文解字》(설문해자)에 원래 亡의 뜻으로 풀이되며 Schuessler는 상고음 *ma로 재구한다.",
+    "simplified": "无"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 53권.119",
