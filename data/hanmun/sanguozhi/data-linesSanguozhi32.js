@@ -6437,16 +6437,40 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi32'] = [
     "simplified": "使君"
    },
    {
-    "g": "不見聽許，",
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] 見] 서술어를 꾸미는 부사어다.",
+    "meaning": "않으면",
+    "background": "부정이다.",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
+   },
+   {
+    "g": "見",
+    "pos": "부사",
+    "lemma": "見",
+    "pinyin": "jiàn",
+    "kr_reading": "볼 견",
+    "syntax": "[VP [ADV 見] 聽許] 서술어를 꾸미는 부사어다.",
+    "meaning": "해 주지",
+    "background": "상대의 행위가 내게 미침을 나타낸다.",
+    "etymology": "눈을 크게 그린 사람 모양이다.",
+    "simplified": "见"
+   },
+   {
+    "g": "聽許，",
     "pos": "동사",
-    "lemma": "不見聽許",
-    "pinyin": "bù jiàn tīng xǔ",
-    "kr_reading": "아니 불, 볼 견, 들을 청, 허락할 허",
-    "syntax": "[VP [V 不見聽許]] 서술어다.",
-    "meaning": "들어주지 않으시면",
-    "background": "불허다.",
-    "etymology": "不: 부정을 나타내는 지사자이다. 見: 눈을 크게 그린 사람 모양이다.",
-    "simplified": "不见听许"
+    "lemma": "聽許",
+    "pinyin": "tīng xǔ",
+    "kr_reading": "들을 청, 허락할 허",
+    "syntax": "[VP [V 聽許]] 서술어다.",
+    "meaning": "들어주고 허락하지",
+    "background": "청허다.",
+    "etymology": "聽: 聽은 耳(귀)·壬·悳(곧은 마음)의 회의·형성자로 \"귀 기울여 듣다·받아들이다\"가 본뜻이다. 許: 《說文解字》(설문해자)는 言과 午의 형성자로 듣다·허락하다를 본의로 풀이한다.",
+    "simplified": "听许"
    },
    {
     "g": "登",
@@ -47604,7 +47628,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi32'] = [
    },
    {
     "g": "太中大夫",
-    "pos": "부사",
+    "pos": "명사",
     "lemma": "太中大夫",
     "pinyin": "tài zhōng dà fú",
     "kr_reading": "클 태, 가운데 중, 큰 대, 지아비 부",
