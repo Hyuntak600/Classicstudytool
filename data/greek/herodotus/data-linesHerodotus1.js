@@ -124557,7 +124557,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "about",
     "syntax": "[PP περὶ αὐτοῦ] 주제.",
     "background": "관하여 관련 어휘.",
-    "etymology": "PIE 재구형 *peri('~의 주위에, ~를 넘어서', cf. 산스크리트어 *pári, 라틴어 *per)에서 유래하며, 인도유럽어 전반에 널리 퍼진 전치사/부사 어근이다. Chantraine(DELG)과 LSJ에 따르면 이 형태는 공간적 의미에서 출발하여 점차 추상적 비교와 우월을 나타내는 의미로 확장되었다. 음운론적으로는 무성 파열음과 유음의 조합으로 이루어져 고대 그리스어의 음절 구조 속에서 안정적으로 보존되었으며, 호메로스 운율 속에서는 강세가 뒤로 이동하는 아나스트로페 현상을 빈번히 겪었다. 현대 그리스어에서도 접두사 및 전치사 형태(περι-)로 살아남아 '주위, 사방'을 뜻하는 수많은 파생어의 어원을 이룬다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "αὐτοῦ",
@@ -126709,7 +126709,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP τοῦδε εἵνεκεν] 원인.",
     "background": "때문에 관련 어휘.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ἀνεβίβασε",
@@ -127245,7 +127245,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "living",
     "syntax": "[NP ζωόντων] 속격.",
     "background": "살다.",
-    "etymology": "①PIE *gʷyeh₃- '살다'에서 유래한 어근이다. ②산스크리트어 jīvati, 라틴어 vīvus와 동계어이다. ③그리스어에서 장모음화와 축약이 발생했다. ④Beekes(EDG)에 따르면 인도유럽어 공통 어근에서 파생된 고대 어휘이다."
+    "etymology": "ζάω는 PIE *gʷyeh₃-(살다)에서 왔다. 산스크리트어 jī́vati, 라틴어 vivo, 영어 quick이 동계어다(Beekes, EDG)."
    },
    {
     "g": "ὄλβιον.",
@@ -131677,7 +131677,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἐκεῖνον]] 전치사구를 이끌며 지배어는 ἐκεῖνον다.",
     "background": "'그 주위의 사람들'이라는 관용구다.",
-    "etymology": "PIE 재구형 *peri('~의 주위에, ~를 넘어서', cf. 산스크리트어 *pári, 라틴어 *per)에서 유래하며, 인도유럽어 전반에 널리 퍼진 전치사/부사 어근이다. Chantraine(DELG)과 LSJ에 따르면 이 형태는 공간적 의미에서 출발하여 점차 추상적 비교와 우월을 나타내는 의미로 확장되었다. 음운론적으로는 무성 파열음과 유음의 조합으로 이루어져 고대 그리스어의 음절 구조 속에서 안정적으로 보존되었으며, 호메로스 운율 속에서는 강세가 뒤로 이동하는 아나스트로페 현상을 빈번히 겪었다. 현대 그리스어에서도 접두사 및 전치사 형태(περι-)로 살아남아 '주위, 사방'을 뜻하는 수많은 파생어의 어원을 이룬다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἐκεῖνον",
@@ -132069,7 +132069,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "be silent",
     "syntax": "[VP [HEAD χρή] [COMP σιγᾶν]] χρή의 내용을 채우는 부정사다.",
     "background": "말하기와 맞세운다.",
-    "etymology": "①PIE 어근 *seig-와 관련이 있을 가능성이 있다. ②σιγή(침묵)에서 파생된 동사이다. ③고대 그리스어에서 침묵을 지키라는 명령으로 흔히 쓰인다. ④Frisk(GEW)에 따르면 어원이 불분명하나 인도유럽어적 기원을 가진다."
+    "etymology": "σιγάω는 σιγή(침묵)에서 만든 동사다. 어원은 확실하지 않다. 독일어 schweigen과 잇는 설이 있다(Beekes, EDG)."
    },
    {
     "g": "ἐν",
@@ -132471,7 +132471,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "snatch away, plunder",
     "syntax": "[TP [VP διαρπάζει]] 이 절의 정동사다.",
     "background": "군대의 약탈 행위다.",
-    "etymology": "①PIE *h₂erp- '잡다'에서 유래한 접두사 διά와 동사 ἁρπάζω의 합성어이다. ②산스크리트어 'arpayati', 라틴어 'rapio'와 동계어이다. ③접두사 διά가 동작의 철저함을 강조하며 의미가 강화되었다. ④Beekes(EDG)에 따르면 그리스어 고유의 파생 과정을 거쳐 정착되었다."
+    "etymology": "διαρπάζω는 διά와 ἁρπάζω(낚아채다)의 합성어다. ἁρπάζω는 PIE *serp-/*rep-(낚아채다)에 잇는다. 라틴어 rapio와 견준다(Beekes, EDG)."
    },
    {
     "g": "καὶ",
@@ -132661,7 +132661,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "snatch away, plunder",
     "syntax": "[TP [VP διαρπάζει]] 이 절의 정동사다.",
     "background": "'내 것'이 아니라는 논리다.",
-    "etymology": "①PIE *h₂erp- '잡다'에서 유래한 접두사 διά와 동사 ἁρπάζω의 합성어이다. ②산스크리트어 'arpayati', 라틴어 'rapio'와 동계어이다. ③접두사 διά가 동작의 철저함을 강조하며 의미가 강화되었다. ④Beekes(EDG)에 따르면 그리스어 고유의 파생 과정을 거쳐 정착되었다."
+    "etymology": "διαρπάζω는 διά와 ἁρπάζω(낚아채다)의 합성어다. ἁρπάζω는 PIE *serp-/*rep-(낚아채다)에 잇는다. 라틴어 rapio와 견준다(Beekes, EDG)."
    },
    {
     "g": "οὐδὲν",
@@ -133362,7 +133362,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "snatch away, plunder",
     "syntax": "[NP [HEAD τούτους] [ADJUNCT διαρπάσαντας]] τούτους에 일치하는 분사로 상황을 덧붙인다.",
     "background": "병사들의 행동이다.",
-    "etymology": "①PIE *h₂erp- '잡다'에서 유래한 접두사 διά와 동사 ἁρπάζω의 합성어이다. ②산스크리트어 'arpayati', 라틴어 'rapio'와 동계어이다. ③접두사 διά가 동작의 철저함을 강조하며 의미가 강화되었다. ④Beekes(EDG)에 따르면 그리스어 고유의 파생 과정을 거쳐 정착되었다."
+    "etymology": "διαρπάζω는 διά와 ἁρπάζω(낚아채다)의 합성어다. ἁρπάζω는 PIE *serp-/*rep-(낚아채다)에 잇는다. 라틴어 rapio와 견준다(Beekes, EDG)."
    },
    {
     "g": "καὶ",
@@ -138211,7 +138211,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἡμιόνου]] 전치사구를 이끌며 뒤의 ἡμιόνου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἡμιόνου,",
@@ -139781,7 +139781,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "shield",
     "syntax": "[TP [DP ἀσπὶς] [VP ἐστὶ]] ἐστὶ의 주어다.",
     "background": "봉헌된 무구다.",
-    "etymology": "① PIE *speid-('보호하다, 덮다') 어근에서 파생된 것으로, 후두음 이론과 관련된 명확한 재구형은 논쟁적이나 *h₂* 계열의 기층 가능성이 제기된다. ② 동계어로 고대 고지 독일어 *spītan*('찌르다' 혹은 '방패' 관련)과의 연관성이 논의되나, Chantraine(DELG)은 이를 불확실한 가설로 분류한다. ③ 어원적으로는 '보호하는 것'이라는 의미에서 출발하여, 고대 그리스의 원형 방패(aspis)를 지칭하는 전문 용어로 의미가 고착되었다. ④ 현대 그리스어에서는 'ασπίδα'로 형태가 이어져, 오늘날에도 '방패'를 뜻하는 일상적 단어로 널리 사용되고 있다."
+    "etymology": "ἀσπίς는 둥근 방패다. 어원은 확실하지 않아 그리스 이전의 말로 본다(Beekes, EDG)."
    },
    {
     "g": "χρυσέη",
@@ -139927,7 +139927,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "have perished",
     "syntax": "[TP [VP ἐξαπόλωλε]] 이 절의 정동사다.",
     "background": "일부는 이미 없어졌다.",
-    "etymology": "①ἐκ(밖으로)과 ἀπόλλυμι(파괴하다)의 합성어 ②PIE *h₁el- '파괴하다'와 관련 ③라틴어 'abolere'와 어원적 연관성 논의 ④Beekes(EDG)는 이 동사가 호메로스에서 소멸의 의미로 정착되었음을 지적함."
+    "etymology": "ἐξαπόλλυμι는 ἐξ, ἀπό, ὄλλυμι(멸하다)의 합성어다. ὄλλυμι는 PIE *h₃elh₁-(멸하다)에서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῶν",
@@ -141295,7 +141295,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἀναθημάτων]] 전치사구를 이끌며 뒤의 ἀναθημάτων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "μὲν",
@@ -141579,7 +141579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to carry down",
     "syntax": "[NP [ADJUNCT καταφερομένου] [HEAD ψήγματος]] ψήγματος에 성·수·격을 맞춘 수식어다.",
     "background": "팍톨로스 강이 실어 나른다.",
-    "etymology": "①PIE *bʰer- '나르다' ②산스크리트어 bhárati, 라틴어 fero ③접두사 κατά+φέρω ④현대 그리스어 φέρνω - LSJ."
+    "etymology": "καταφέρω는 κατά(아래로)와 φέρω(나르다)의 합성어다. φέρω는 PIE *bʰer-에서 왔다. 라틴어 fero, 영어 bear가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ψήγματος.",
@@ -143862,7 +143862,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP αὐτῶν]] 전치사구를 이끌며 뒤의 αὐτῶν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "αὐτῶν",
@@ -146863,7 +146863,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP τὰ]] 전치사구를 이끌며 뒤의 τὰ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "Κῦρον",
@@ -146965,7 +146965,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to write",
     "syntax": "[TP [VP γράψω]] 이 절의 정동사다.",
     "background": "저자의 방법 선언이다.",
-    "etymology": "①PIE *gerbʰ- ②독일어 kerben ③어간 확장 ④현대 그리스어 γράφω (Beekes)"
+    "etymology": "γράφω는 긁다, 쓰다는 뜻이다. PIE *gerbʰ-(긁다)에서 왔다. 영어 carve가 동계어다. graphic이 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἐπιστάμενος",
@@ -146988,7 +146988,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP Κύρου]] 전치사구를 이끌며 뒤의 Κύρου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "Κύρου",
@@ -147295,7 +147295,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἐλευθερίης]] 전치사구를 이끌며 뒤의 ἐλευθερίης에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῆς",
@@ -149325,7 +149325,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "satisfaction",
     "syntax": "[TP [DP δίκας] [VP ἀποβαίνειν]] ἀποβαίνειν의 주어다.",
     "background": "그의 재판을 말한다.",
-    "etymology": "①PIE *dik- '가리키다, 보여주다'에서 유래하였다. ②라틴어 dicere '말하다', 고대 인도어 diś- '방향'과 동계어이다. ③어근 *deik-에서 파생되어 '관습, 판결, 정의'라는 의미로 발전하였다. ④Beekes(EDG)는 이 단어가 초기 그리스 사회에서 판결이나 관습법을 의미하는 핵심 용어였음을 강조한다."
+    "etymology": "δίκη는 PIE *deyḱ-(가리키다)에서 온 말로 관습, 정의, 재판을 뜻한다. δείκνυμι, 라틴어 dico가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ἀποβαίνειν",
@@ -149587,7 +149587,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "judgment",
     "syntax": "[VP [HEAD ἔφη] [COMP δίκαν]] ἔφη의 내용을 채우는 부정사다.",
     "background": "판결을 그만두겠다는 뜻.",
-    "etymology": "①PIE *dik- '가리키다, 보여주다'에서 유래하였다. ②라틴어 dicere '말하다', 고대 인도어 diś- '방향'과 동계어이다. ③어근 *deik-에서 파생되어 '관습, 판결, 정의'라는 의미로 발전하였다. ④Beekes(EDG)는 이 단어가 초기 그리스 사회에서 판결이나 관습법을 의미하는 핵심 용어였음을 강조한다."
+    "etymology": "δίκη는 PIE *deyḱ-(가리키다)에서 온 말로 관습, 정의, 재판을 뜻한다. δείκνυμι, 라틴어 dico가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ἔτι·",
@@ -150019,7 +150019,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP περὶ]] 전치사구를 이끌며 뒤의 περὶ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῶν",
@@ -151562,7 +151562,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "less",
     "syntax": "[VP [ADJUNCT ἧσσον] [HEAD ἐπιμέλεσθαι]] ἐπιμέλεσθαι에 걸리는 부사적 수식어다.",
     "background": "우선순위를 낮춘다.",
-    "etymology": "①PIE *seh₂- '충분하다'의 비교급 형태. ②고대 그리스어 ἥκιστα와 동계어. ③의미적으로 '힘이 덜한'으로 변화. ④직접 남은 형태 미확인."
+    "etymology": "ἥσσων은 더 약한, 못한이라는 비교급이다. ἦκα(약하게)와 잇는다. PIE *sek-를 세우는 설이 있다(Beekes, EDG)."
    },
    {
     "g": "ἐπιμέλεσθαι.",
@@ -153192,7 +153192,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP οἰκία]] 전치사구를 이끌며 뒤의 οἰκία에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὰ",
@@ -153814,7 +153814,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἑωυτὸν]] 전치사구를 이끌며 뒤의 ἑωυτὸν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἑωυτὸν",
@@ -154383,7 +154383,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "satisfaction",
     "syntax": "[VP [V ἐσπέμπεσκον] [OBJ δίκας]] ἐσπέμπεσκον의 직접목적어다.",
     "background": "송사는 문서로 올렸다.",
-    "etymology": "①PIE *dik- '가리키다, 보여주다'에서 유래하였다. ②라틴어 dicere '말하다', 고대 인도어 diś- '방향'과 동계어이다. ③어근 *deik-에서 파생되어 '관습, 판결, 정의'라는 의미로 발전하였다. ④Beekes(EDG)는 이 단어가 초기 그리스 사회에서 판결이나 관습법을 의미하는 핵심 용어였음을 강조한다."
+    "etymology": "δίκη는 PIE *deyḱ-(가리키다)에서 온 말로 관습, 정의, 재판을 뜻한다. δείκνυμι, 라틴어 dico가 동계어다(Beekes, EDG)."
    },
    {
     "g": "γράφοντες",
@@ -154395,7 +154395,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to write",
     "syntax": "[NP [HEAD ἐσπέμπεσκον] [ADJUNCT γράφοντες]] ἐσπέμπεσκον에 일치하는 분사로 상황을 덧붙인다.",
     "background": "문서 재판의 기록이다.",
-    "etymology": "①PIE *gerbʰ- ②독일어 kerben ③어간 확장 ④현대 그리스어 γράφω (Beekes)"
+    "etymology": "γράφω는 긁다, 쓰다는 뜻이다. PIE *gerbʰ-(긁다)에서 왔다. 영어 carve가 동계어다. graphic이 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἔσω",
@@ -154406,7 +154406,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "inside",
     "syntax": "[VP [ADJUNCT ἔσω] [HEAD ἐσπέμπεσκον]] ἐσπέμπεσκον에 걸리는 부사적 수식어다.",
     "background": "궁 안을 말한다.",
-    "etymology": "①PIE *h₁en- ②산스크리트어 antár, 라틴어 in ③그리스어 내부로의 이동을 의미 ④현대 그리스어 ἔσω(내부)로 잔존. LSJ/Chantraine/Beekes/Frisk/BDAG/Muraoka 참조."
+    "etymology": "ἔσω는 εἴσω(안으로)의 다른 꼴이다. εἰς와 같은 PIE *h₁en(안에)에서 왔다. eso-teric이 관련된다(Beekes, EDG)."
    },
    {
     "g": "παρʼ",
@@ -154509,7 +154509,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to send out",
     "syntax": "[TP [VP ἐκπέμπεσκε]] 이 절의 정동사다.",
     "background": "판결문이 밖으로 나간다.",
-    "etymology": "① PIE 어근 *pemp- 또는 *penkʷe('다섯')와의 연관성은 논쟁적이나, 별도의 동사 어근 *pemp-('보내다')에 기원한다. ② 동계어 형성은 고전 그리스어 내부의 파생이 풍부하다. ③ 전치사 ἐκ과 복합동사화하면서 성절 자음 및 아스피레이션 규칙을 거쳤다. ④ 영어 pomp, fanfare 등과 간접적 연관이 논의되며, LSJ와 Chantraine(DELG)이 그 어원을 논한다."
+    "etymology": "ἐκπέμπω는 ἐκ와 πέμπω(보내다)의 합성어다. πέμπω의 어원은 확실하지 않다. pomp가 πομπή를 거쳐 여기서 왔다(Beekes, EDG)."
    }
   ]
  },
@@ -154570,7 +154570,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "satisfaction",
     "syntax": "[PP [P κατὰ] [NP δίκας]] 전치사 κατὰ의 지배를 받는다.",
     "background": "재판 일이다.",
-    "etymology": "①PIE *dik- '가리키다, 보여주다'에서 유래하였다. ②라틴어 dicere '말하다', 고대 인도어 diś- '방향'과 동계어이다. ③어근 *deik-에서 파생되어 '관습, 판결, 정의'라는 의미로 발전하였다. ④Beekes(EDG)는 이 단어가 초기 그리스 사회에서 판결이나 관습법을 의미하는 핵심 용어였음을 강조한다."
+    "etymology": "δίκη는 PIE *deyḱ-(가리키다)에서 온 말로 관습, 정의, 재판을 뜻한다. δείκνυμι, 라틴어 dico가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ἐποίεε,",
@@ -159238,7 +159238,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to be marching",
     "syntax": "[VP [HEAD ἀποτράπει] [COMP πορεύεσθαι]] ἀποτράπει의 내용을 채우는 부정사다.",
     "background": "침공 저지를 말한다.",
-    "etymology": "①PIE *per- '할당하다'에서 유래한 완료형이다. ②산스크리트어 puru- '가득한', 고대 영어 feorh '생명'과 동계어이다. ③어근 *per-에서 파생된 명사 *pormo-가 그리스어에서 동사화되었다. ④Beekes(EDG)에 따르면 운명적 할당을 의미하는 고유한 그리스어 형성이다."
+    "etymology": "πορεύω는 πόρος(길, 통로)에서 만든 동사다. PIE *per-(건너다)에서 왔다. 영어 fare, ford가 동계어다(Beekes, EDG)."
    }
   ]
  },
@@ -159898,7 +159898,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "in Cythera",
     "syntax": "[PP [P ἐν] [NP Κυθήροισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "아프로디테 성지로 유명한 섬.",
-    "etymology": "①지명 기층어 ②키테라 섬의 고유 명칭 ③그리스어 내에서 어원 불명 ④Beekes(EDG)에 따르면 선그리스어 기층에서 유래한 지명임."
+    "etymology": "Κύθηρα는 펠로폰네소스 남쪽의 섬이다. 그리스 이전의 지명으로 보며 뜻은 알 수 없다. 아프로디테 숭배로 이름났다."
    },
    {
     "g": "Φοίνικές",
@@ -161936,7 +161936,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "sleep",
     "syntax": "[PP [P ἐν] [NP ὕπνῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "꿈속을 말한다.",
-    "etymology": "①PIE *swep- '잠자다'에서 유래한다. ②산스크리트어 svápnas, 라틴어 somnus와 동계어이다. ③어근 *swep-에 접미사 *-no-가 결합하여 명사화되었다. ④Chantraine(DELG)에 따르면 잠의 신격화는 호메로스 서사시에서 고유한 특징이다."
+    "etymology": "ὕπνος는 PIE *supnos(잠)에서 왔다. 라틴어 somnus, 산스크리트어 svápna-가 동계어다. hypnosis가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "οὐρῆσαι",
@@ -162670,7 +162670,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "calm",
     "syntax": "[NP [ADJUNCT ἡσυχίου] [HEAD δὲ]] δὲ에 성·수·격을 맞춘 수식어다.",
     "background": "야심 없어 안전하다는 판단.",
-    "etymology": "①PIE *swé- ②고대 그리스어 ἥσυχος, 산스크리트어 svadhā ③형용사에서 부사로 전성 ④LSJ 참조"
+    "etymology": "ἡσύχιος는 ἥσυχος(조용한)의 형용사다. 어원은 확실하지 않다. ἧμαι(앉아 있다)에 잇는 설이 있다(Beekes, EDG)."
    },
    {
     "g": "πολλῷ",
@@ -165603,7 +165603,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP πολλῶν]] 전치사구를 이끌며 뒤의 πολλῶν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "οὐ",
@@ -166222,7 +166222,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP ἀσφαλέος]] 전치사구를 이끌며 뒤의 ἀσφαλέος에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ἐμοὶ",
@@ -168706,7 +168706,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "about",
     "syntax": "[PP [P πέρι] [NP ἀλλήλων]] 전치사구를 이끌며 뒤의 ἀλλήλων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ὃ",
@@ -168750,7 +168750,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "childbirth",
     "syntax": "[VP [V ἀρρωδέων] [OBJ τόκου]] ἀρρωδέων의 직접목적어다.",
     "background": "아내의 해산을 걱정한다.",
-    "etymology": "①PIE *tek- '낳다'에서 유래하였다. ②산스크리트어 takman '자손', 고대 아일랜드어 tuistiu와 동계어이다. ③어근 *tek-에서 파생된 명사형이다. ④Frisk(GEW)에 따르면 생산과 출산을 의미하는 인도유럽어 어근에서 기원하였다."
+    "etymology": "τόκος는 τίκτω(낳다)의 명사로 출산, 자식, 이자를 뜻한다. PIE *tek-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῆς",
@@ -169420,7 +169420,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "house",
     "syntax": "[TP [DP οἶκος] [VP κατείχετο]] κατείχετο의 주어다.",
     "background": "주인의 집안이다.",
-    "etymology": "① PIE *weyko-('집, 거주지', e급 어간)에서 유래하며, 이는 '정착하다'를 뜻하는 어근 *weyk-에서 파생되었다. ② 동계어로 라틴어 *vicus*('마을, 거리')와 산스크리트어 *veśa*('집')가 있으며, 이들은 모두 정착 공동체를 의미한다. ③ 그리스어에서 *w*음(digamma)이 탈락하면서 *woikos > oikos*로 변화하였는데, 이는 고대 그리스어 음운 변화의 전형적인 사례이다. ④ 현대 그리스어 *οίκος*('집, 가문')로 그 형태가 유지되고 있으며, 학술적으로는 '생태학(ecology)'의 어원으로도 쓰인다. Chantraine(DELG)은 이 단어가 정착 생활을 시작한 인도유럽인들의 사회 구조를 반영하는 핵심 어휘임을 강조한다."
+    "etymology": "οἶκος는 PIE *weyḱ-(마을, 집)에서 왔다. 라틴어 vicus, 산스크리트어 veśá-가 동계어다. economy가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "μὲν",
@@ -169533,7 +169533,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "inside",
     "syntax": "[VP [ADJUNCT ἔσω] [HEAD ἤια]] ἤια에 걸리는 부사적 수식어다.",
     "background": "안쪽을 가리킨다.",
-    "etymology": "①PIE *h₁en- ②산스크리트어 antár, 라틴어 in ③그리스어 내부로의 이동을 의미 ④현대 그리스어 ἔσω(내부)로 잔존. LSJ/Chantraine/Beekes/Frisk/BDAG/Muraoka 참조."
+    "etymology": "ἔσω는 εἴσω(안으로)의 다른 꼴이다. εἰς와 같은 PIE *h₁en(안에)에서 왔다. eso-teric이 관련된다(Beekes, EDG)."
    }
   ]
  },
@@ -172470,7 +172470,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "life",
     "syntax": "[VP [V ἀπολέει] [OBJ ψυχήν]] ἀπολέει의 직접목적어다.",
     "background": "산 아이를 살리는 방안이다.",
-    "etymology": "① PIE 재구형 *bseh₂u-('숨쉬다, 불다') 또는 이와 유사한 호흡 관련 어근에서 파생된 것으로 추정되며, 후두음 *h₂가 관여했다. ② 산스크리트어 psā-('바람 불다') 및 관련 의성어 계열과 동계 관계를 형성한다. ③ 어간 교체와 접미사 결합을 거쳐 그리스어 독자적인 '숨, 생명' 의미장으로 정착했다. ④ 현대 영어의 psychology, psychiatry 및 현대 그리스어 ψυχή(마음, 영혼)에 직접적인 어휘적 흔적이 남아있다. Chantraine(DELG)은 이 단어가 원시 인도유럽인의 호흡 기반 생명관을 보여주는 핵심 증거라고 본다."
+    "etymology": "ψυχή는 ψύχω(숨을 불다)에서 온 말로 숨, 넋이다. PIE *bʰes-(불다)에 잇는 설이 있다. psychology가 여기서 왔다(Beekes, EDG)."
    }
   ]
  },
@@ -175497,7 +175497,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to come down",
     "syntax": "[NP [HEAD ἀποικτίζετο] [ADJUNCT κατελθὼν]] ἀποικτίζετο에 일치하는 분사로 상황을 덧붙인다.",
     "background": "산촌에서 시내로 간다.",
-    "etymology": "①PIE *h₁el- '가다'에서 파생된 ἔρχομαι와 전치사 κατά의 결합이다. ②산스크리트어 'ṛchati'와 동계어이다. ③접두사 κατά가 하강의 의미를 더하여 '내려오다'라는 뜻이 되었다. ④Chantraine(DELG)에 따르면 ἔρχομαι의 어원은 매우 복잡하며 여러 어근이 혼합된 형태이다."
+    "etymology": "κατέρχομαι는 κατά(아래로)와 ἔρχομαι(가다)의 합성어다. 아오리스트 ἦλθον은 PIE *h₁lewdʰ-에서 온다(Beekes, EDG)."
    },
    {
     "g": "δὲ",
@@ -176372,7 +176372,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP τιμῆς]] 전치사구를 이끌며 뒤의 τιμῆς에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "μετεπέμπετο",
@@ -176917,7 +176917,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "justly",
     "syntax": "[PP [P σὺν] [NP δίκῃ]] 전치사 σὺν의 지배를 받는다.",
     "background": "'σὺν δίκῃ'는 '정당하게'다.",
-    "etymology": "①PIE *dik- '가리키다, 보여주다'에서 유래하였다. ②라틴어 dicere '말하다', 고대 인도어 diś- '방향'과 동계어이다. ③어근 *deik-에서 파생되어 '관습, 판결, 정의'라는 의미로 발전하였다. ④Beekes(EDG)는 이 단어가 초기 그리스 사회에서 판결이나 관습법을 의미하는 핵심 용어였음을 강조한다."
+    "etymology": "δίκη는 PIE *deyḱ-(가리키다)에서 온 말로 관습, 정의, 재판을 뜻한다. δείκνυμι, 라틴어 dico가 동계어다(Beekes, EDG)."
    },
    {
     "g": "οἱ",
@@ -177417,7 +177417,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "satisfaction",
     "syntax": "[VP [V ἔλαβὲ] [OBJ δίκην]] ἔλαβὲ의 직접목적어다.",
     "background": "벌을 받은 대상이다.",
-    "etymology": "①PIE *dik- '가리키다, 보여주다'에서 유래하였다. ②라틴어 dicere '말하다', 고대 인도어 diś- '방향'과 동계어이다. ③어근 *deik-에서 파생되어 '관습, 판결, 정의'라는 의미로 발전하였다. ④Beekes(EDG)는 이 단어가 초기 그리스 사회에서 판결이나 관습법을 의미하는 핵심 용어였음을 강조한다."
+    "etymology": "δίκη는 PIE *deyḱ-(가리키다)에서 온 말로 관습, 정의, 재판을 뜻한다. δείκνυμι, 라틴어 dico가 동계어다(Beekes, EDG)."
    },
    {
     "g": "εἰ",
@@ -177472,7 +177472,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP τοῦδε]] 전치사구를 이끌며 뒤의 τοῦδε에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ἄξιός",
@@ -178137,7 +178137,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to send out",
     "syntax": "[VP [HEAD θέλων] [COMP ἐκπέμψαι]] θέλων의 내용을 채우는 부정사다.",
     "background": "증인을 떼어 놓으려는 것.",
-    "etymology": "① PIE 어근 *pemp- 또는 *penkʷe('다섯')와의 연관성은 논쟁적이나, 별도의 동사 어근 *pemp-('보내다')에 기원한다. ② 동계어 형성은 고전 그리스어 내부의 파생이 풍부하다. ③ 전치사 ἐκ과 복합동사화하면서 성절 자음 및 아스피레이션 규칙을 거쳤다. ④ 영어 pomp, fanfare 등과 간접적 연관이 논의되며, LSJ와 Chantraine(DELG)이 그 어원을 논한다."
+    "etymology": "ἐκπέμπω는 ἐκ와 πέμπω(보내다)의 합성어다. πέμπω의 어원은 확실하지 않다. pomp가 πομπή를 거쳐 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὸν",
@@ -178490,7 +178490,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "inside",
     "syntax": "[VP [ADJUNCT ἔσω] [HEAD ἦγον]] ἦγον에 걸리는 부사적 수식어다.",
     "background": "시종이 데려가는 모습이다.",
-    "etymology": "①PIE *h₁en- ②산스크리트어 antár, 라틴어 in ③그리스어 내부로의 이동을 의미 ④현대 그리스어 ἔσω(내부)로 잔존. LSJ/Chantraine/Beekes/Frisk/BDAG/Muraoka 참조."
+    "etymology": "ἔσω는 εἴσω(안으로)의 다른 꼴이다. εἰς와 같은 PIE *h₁en(안에)에서 왔다. eso-teric이 관련된다(Beekes, EDG)."
    },
    {
     "g": "οἱ",
@@ -181575,7 +181575,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP πρήγματος]] 전치사구를 이끌며 뒤의 πρήγματος에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τοῦ",
@@ -182810,7 +182810,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to belong to",
     "syntax": "[TP [VP προσκέεται]] 이 절의 정동사다.",
     "background": "신들의 몫이라는 말.",
-    "etymology": "①πρός(앞에)와 κεῖμαι(놓여 있다)의 합성어이다. ②PIE *ḱei- '눕다'에 기원을 둔다. ③라틴어 civis, 산스크리트어 śete와 어원이 같다. ④Chantraine(DELG)은 이 동사가 호메로스에서 상태를 나타내는 전형적인 표현임을 지적한다."
+    "etymology": "πρόσκειμαι는 πρός(~에게)와 κεῖμαι(놓여 있다)의 합성어다. κεῖμαι는 PIE *ḱey-(눕다)에서 왔다. 산스크리트어 śéte가 동계어다(Beekes, EDG)."
    },
    {
     "g": "πάρισθί",
@@ -183407,7 +183407,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to send out",
     "syntax": "[TP [VP ἐκπέμπεν]] 이 절의 정동사다.",
     "background": "직접 궁으로 보낸다.",
-    "etymology": "① PIE 어근 *pemp- 또는 *penkʷe('다섯')와의 연관성은 논쟁적이나, 별도의 동사 어근 *pemp-('보내다')에 기원한다. ② 동계어 형성은 고전 그리스어 내부의 파생이 풍부하다. ③ 전치사 ἐκ과 복합동사화하면서 성절 자음 및 아스피레이션 규칙을 거쳤다. ④ 영어 pomp, fanfare 등과 간접적 연관이 논의되며, LSJ와 Chantraine(DELG)이 그 어원을 논한다."
+    "etymology": "ἐκπέμπω는 ἐκ와 πέμπω(보내다)의 합성어다. πέμπω의 어원은 확실하지 않다. pomp가 πομπή를 거쳐 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἰέναι",
@@ -183645,7 +183645,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to happen",
     "syntax": "[VP [V φράζει] [OBJ συγκυρήσαντα]] φράζει의 직접목적어다.",
     "background": "왕의 말을 전한다.",
-    "etymology": "①PIE *kewr- ②산스크리트어 śūra, 라틴어 currus ③접두사 συν-과 κυρέω의 합성 ④Chantraine에 등재된 어휘."
+    "etymology": "συγκυρέω는 σύν과 κυρέω(마주치다)의 합성어다. κυρέω의 어원은 확실하지 않다(Beekes, EDG)."
    }
   ]
  },
@@ -184206,7 +184206,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to set before",
     "syntax": "[TP [VP παρετιθέατο]] 이 절의 정동사다.",
     "background": "상차림을 말한다.",
-    "etymology": "①παρά(곁에)와 τίθημι(두다)의 합성어이다. ②τίθημι는 PIE *dʰeh₁- '두다'에서 유래했다. ③산스크리트어 dadhāti, 라틴어 facere와 동계어이다. ④Chantraine(DELG)에 따르면 '곁에 두다'라는 물리적 의미가 '대접하다'라는 사회적 의미로 확장되었다."
+    "etymology": "παρατίθημι는 παρά(곁에)와 τίθημι(놓다)의 합성어다. PIE *dʰeh₁-(놓다)에서 왔다(Beekes, EDG)."
    },
    {
     "g": "τράπεζαι",
@@ -184793,7 +184793,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to serve",
     "syntax": "[TP [VP παρέφερον]] 이 절의 정동사다.",
     "background": "바구니를 내오는 장면.",
-    "etymology": "①PIE *bʰer- ②산스크리트어 bhárati, 라틴어 fero ③접두사 παρα-와 어근 결합 ④Chantraine 참조."
+    "etymology": "παραφέρω는 παρά(곁에)와 φέρω(나르다)의 합성어다. φέρω는 PIE *bʰer-에서 왔다(Beekes, EDG)."
    },
    {
     "g": "τοῖσι",
@@ -184816,7 +184816,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "lay near",
     "syntax": "[TP [VP προσέκειτο]] 이 절의 정동사다.",
     "background": "그 일을 맡은 시종들이다.",
-    "etymology": "①πρός(앞에)와 κεῖμαι(놓여 있다)의 합성어이다. ②PIE *ḱei- '눕다'에 기원을 둔다. ③라틴어 civis, 산스크리트어 śete와 어원이 같다. ④Chantraine(DELG)은 이 동사가 호메로스에서 상태를 나타내는 전형적인 표현임을 지적한다."
+    "etymology": "πρόσκειμαι는 πρός(~에게)와 κεῖμαι(놓여 있다)의 합성어다. κεῖμαι는 PIE *ḱey-(눕다)에서 왔다. 산스크리트어 śéte가 동계어다(Beekes, EDG)."
    },
    {
     "g": "τὴν",
@@ -185872,7 +185872,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "satisfaction",
     "syntax": "[VP [V ἐπέθηκε] [OBJ δίκην]] ἐπέθηκε의 직접목적어다.",
     "background": "형벌을 말한다.",
-    "etymology": "①PIE *dik- '가리키다, 보여주다'에서 유래하였다. ②라틴어 dicere '말하다', 고대 인도어 diś- '방향'과 동계어이다. ③어근 *deik-에서 파생되어 '관습, 판결, 정의'라는 의미로 발전하였다. ④Beekes(EDG)는 이 단어가 초기 그리스 사회에서 판결이나 관습법을 의미하는 핵심 용어였음을 강조한다."
+    "etymology": "δίκη는 PIE *deyḱ-(가리키다)에서 온 말로 관습, 정의, 재판을 뜻한다. δείκνυμι, 라틴어 dico가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ταύτην",
@@ -185928,7 +185928,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "about",
     "syntax": "[PP [P Κύρου] [NP πέρι]] 전치사 Κύρου의 지배를 받는다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "βουλεύων",
@@ -187210,7 +187210,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[VP [ADJUNCT εἵνεκα] [HEAD θάρσεέ]] θάρσεέ에 걸리는 부사적 수식어다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "καὶ",
@@ -188011,7 +188011,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "in the house, home",
     "syntax": "[VP [V ἀσφαλέστατα] [OBL οἴκῳ]] ἀσφαλέστατα에 걸리는 여격이다.",
     "background": "왕가를 말한다.",
-    "etymology": "① PIE *weyko-('집, 거주지', e급 어간)에서 유래하며, 이는 '정착하다'를 뜻하는 어근 *weyk-에서 파생되었다. ② 동계어로 라틴어 *vicus*('마을, 거리')와 산스크리트어 *veśa*('집')가 있으며, 이들은 모두 정착 공동체를 의미한다. ③ 그리스어에서 *w*음(digamma)이 탈락하면서 *woikos > oikos*로 변화하였는데, 이는 고대 그리스어 음운 변화의 전형적인 사례이다. ④ 현대 그리스어 *οίκος*('집, 가문')로 그 형태가 유지되고 있으며, 학술적으로는 '생태학(ecology)'의 어원으로도 쓰인다. Chantraine(DELG)은 이 단어가 정착 생활을 시작한 인도유럽인들의 사회 구조를 반영하는 핵심 어휘임을 강조한다."
+    "etymology": "οἶκος는 PIE *weyḱ-(마을, 집)에서 왔다. 라틴어 vicus, 산스크리트어 veśá-가 동계어다. economy가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τε",
@@ -188194,7 +188194,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP πολλοῦ]] 전치사구를 이끌며 뒤의 πολλοῦ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "πολλοῦ",
@@ -191532,7 +191532,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "lay near",
     "syntax": "[TP [VP προσέκειτο]] 이 절의 정동사다.",
     "background": "하르파고스의 공작이 시작된다.",
-    "etymology": "①πρός(앞에)와 κεῖμαι(놓여 있다)의 합성어이다. ②PIE *ḱei- '눕다'에 기원을 둔다. ③라틴어 civis, 산스크리트어 śete와 어원이 같다. ④Chantraine(DELG)은 이 동사가 호메로스에서 상태를 나타내는 전형적인 표현임을 지적한다."
+    "etymology": "πρόσκειμαι는 πρός(~에게)와 κεῖμαι(놓여 있다)의 합성어다. κεῖμαι는 PIE *ḱey-(눕다)에서 왔다. 산스크리트어 śéte가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ὁ",
@@ -192802,7 +192802,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "having scratched, having written",
     "syntax": "[NP [HEAD ἀπέστελλε] [ADJUNCT γράψας]] ἀπέστελλε에 일치하는 분사로 상황을 덧붙인다.",
     "background": "밀서를 작성한다.",
-    "etymology": "①PIE *gerbʰ- ②독일어 kerben ③어간 확장 ④현대 그리스어 γράφω (Beekes)"
+    "etymology": "γράφω는 긁다, 쓰다는 뜻이다. PIE *gerbʰ-(긁다)에서 왔다. 영어 carve가 동계어다. graphic이 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τά",
@@ -194104,7 +194104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP σέο]] 전치사구를 이끌며 뒤의 σέο에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ὡς",
@@ -195066,7 +195066,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "speed",
     "syntax": "[PP [P κατὰ] [NP τάχος]] 전치사 κατὰ의 지배를 받는다.",
     "background": "'κατὰ τάχος'는 '서둘러'다.",
-    "etymology": "①PIE *teh₂-k- ②산스크리트어 takvám, 라틴어 tacere ③어근 확장 ④빠름을 의미함(Beekes)."
+    "etymology": "τάχος는 ταχύς(빠른)의 명사다. PIE *dʰn̥gʰ-(빠른)에서 왔다고 본다. tachometer가 여기서 왔다(Beekes, EDG)."
    }
   ]
  },
@@ -195318,7 +195318,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "having scratched, having written",
     "syntax": "[NP [HEAD ἔφη] [ADJUNCT γράψας]] ἔφη에 일치하는 분사로 상황을 덧붙인다.",
     "background": "가짜 임명장을 꾸민다.",
-    "etymology": "①PIE *gerbʰ- ②독일어 kerben ③어간 확장 ④현대 그리스어 γράφω (Beekes)"
+    "etymology": "γράφω는 긁다, 쓰다는 뜻이다. PIE *gerbʰ-(긁다)에서 왔다. 영어 carve가 동계어다. graphic이 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἐς",
@@ -196386,7 +196386,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "ploughmen",
     "syntax": "[TP [VP εἰσί] [PRED ἀροτῆρες]] εἰσί의 서술 보어다.",
     "background": "정착해 농사짓는 부족이다.",
-    "etymology": "①PIE *h₂erh₃- '갈다'에서 파생된 명사 ②라틴어 arator, 고대 고지 독일어 arari ③PIE 어근 *h₂erh₃-가 그리스어에서 접미사 -τηρ와 결합 ④Chantraine(DELG)에 따르면 농경 어휘의 핵심적 파생어임."
+    "etymology": "ἀροτήρ는 ἀρόω(갈다)에서 만든 밭 가는 사람이다. PIE *h₂erh₃-(갈다)에서 왔다. 라틴어 aro, arator가 동계어다(Beekes, EDG)."
    },
    {
     "g": "εἰσί,",
@@ -201579,7 +201579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to write",
     "syntax": "[VP [HEAD ἔφη] [COMP γράψαι]] ἔφη의 내용을 채우는 부정사다.",
     "background": "밀서를 보낸 일이다.",
-    "etymology": "①PIE *gerbʰ- ②독일어 kerben ③어간 확장 ④현대 그리스어 γράφω (Beekes)"
+    "etymology": "γράφω는 긁다, 쓰다는 뜻이다. PIE *gerbʰ-(긁다)에서 왔다. 영어 carve가 동계어다. graphic이 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὸ",
@@ -205172,7 +205172,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP θεοὺς]] 전치사구를 이끌며 뒤의 θεοὺς에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τοὺς",
@@ -206145,7 +206145,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "grass",
     "syntax": "[VP [V ὑποπάσας] [OBJ ποίην]] ὑποπάσας의 직접목적어다.",
     "background": "신선한 풀이다.",
-    "etymology": "①PIE 어근 *peh₂- '먹이다'와 관련될 가능성이 있다. ②도리아어 poia와 비교된다. ③가축의 먹이가 되는 풀을 의미한다. ④현대 그리스어 ποίη(풀)로 이어진다."
+    "etymology": "πόα는 풀이다. PIE *poiwā-(풀)에서 왔다. 리투아니아어 píeva(풀밭)가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ὡς",
@@ -211389,7 +211389,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP τοῦδε]] 전치사구를 이끌며 뒤의 τοῦδε에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "τοῦτο",
@@ -211698,7 +211698,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP αἰτίης]] 전치사구를 이끌며 뒤의 αἰτίης에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "μήτε",
@@ -212823,7 +212823,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "debt",
     "syntax": "[VP [V ὀφείλειν] [OBJ χρέος]] ὀφείλειν의 직접목적어다.",
     "background": "돈 빌리는 일이다.",
-    "etymology": "①PIE *ghreh₁- '필요하다'에서 파생되었다. ②고대 그리스어 χράομαι와 어근을 공유한다. ③의미론적으로 '필요'에서 '채무'로 확장되었다. ④Beekes(EDG)는 이 단어가 미케네 그리스어에서부터 존재했음을 지적한다."
+    "etymology": "χρέος는 χρή(해야 한다)와 같은 계열의 빚, 필요다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "πολλῶν",
@@ -212878,7 +212878,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP πολλῶν]] 전치사구를 이끌며 뒤의 πολλῶν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "μάλιστα",
@@ -212911,7 +212911,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "necessity",
     "syntax": "[TP [VP εἶναι] [PRED ἀναγκαίην]] εἶναι의 서술 보어다.",
     "background": "거짓이 따를 수밖에 없다는 말이다.",
-    "etymology": "①PIE *h₂n-h₂nǵʰ- '좁은, 압박하는'에서 유래한 명사형이다. ②산스크리트어 aṃhas '고통', 라틴어 angustus '좁은'과 동계어이다. ③어근 *h₂nǵʰ-가 그리스어에서 '필연'의 의미로 확장되었다. ④Beekes(EDG)에 따르면 인도유럽어 공통 어근에서 파생된 명사이다."
+    "etymology": "ἀναγκαίη는 ἀνάγκη(강제, 필연)의 서사시·이오니아형이다. ἀνάγκη의 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "φασὶ",
@@ -214453,7 +214453,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP αὐτῶν]] 전치사구를 이끌며 뒤의 αὐτῶν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "αὐτῶν",
@@ -214589,7 +214589,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἀποθανόντος]] 전치사구를 이끌며 뒤의 ἀποθανόντος에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τοῦ",
@@ -216874,7 +216874,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP τῶνδε]] 전치사구를 이끌며 뒤의 τῶνδε에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ἔλεξε,",
@@ -221551,7 +221551,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἱρόν]] 전치사구를 이끌며 뒤의 ἱρόν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὸ",
@@ -221669,7 +221669,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "in the contest",
     "syntax": "[PP [P ἐτίθεσαν] [NP ἀγῶνι]] 전치사 ἐτίθεσαν의 지배를 받는다.",
     "background": "성소의 제전 경기다.",
-    "etymology": "①PIE *h₂eg- '몰다'에서 파생된 명사이다. ②산스크리트어 áji-, 라틴어 agō와 동계어이다. ③'몰아가는 곳'에서 '경연'이나 '집회'로 의미가 확장되었다. ④Chantraine(DELG)에 따르면 동사 ἄγω와 어근을 공유한다."
+    "etymology": "ἀγών은 ἄγω(몰다)에서 온 모임, 경기다. PIE *h₂eǵ-(몰다)에서 왔다. agony가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τοῦ",
@@ -222721,7 +222721,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP τοῦδε]] 전치사구를 이끌며 뒤의 τοῦδε에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ὅτι",
@@ -223806,7 +223806,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP ἐποιήσαντο]] 전치사구를 이끌며 뒤의 ἐποιήσαντο에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "καὶ",
@@ -224439,7 +224439,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "Pelasgians",
     "syntax": "[TP [DP Πελασγοὶ] [VP ἀναμεμίχαται]] ἀναμεμίχαται의 주어다.",
     "background": "그리스 이전의 주민이다.",
-    "etymology": "①선그리스어 기층 언어에서 유래한 고유명사이다. ②그리스어 내부의 어원적 분석이 불가능하다. ③역사적으로 펠라스고이 부족의 명칭과 연관된다. ④Beekes(EDG)에 따르면 인도-유럽어 이전의 지명/부족명에서 유래하였다."
+    "etymology": "Πελασγός는 그리스 이전의 주민을 가리키는 이름이다. 어원은 확실하지 않다. πέλαγος와 잇는 설이 있다."
    },
    {
     "g": "καὶ",
@@ -225211,7 +225211,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP τοῦδε]] 전치사구를 이끌며 뒤의 τοῦδε에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ὅτι",
@@ -229547,7 +229547,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "speed",
     "syntax": "[PP [P (κατὰ] [NP τάχος]] 전치사 (κατὰ의 지배를 받는다.",
     "background": "'κατὰ τάχος'는 '급히'다.",
-    "etymology": "①PIE *teh₂-k- ②산스크리트어 takvám, 라틴어 tacere ③어근 확장 ④빠름을 의미함(Beekes)."
+    "etymology": "τάχος는 ταχύς(빠른)의 명사다. PIE *dʰn̥gʰ-(빠른)에서 왔다고 본다. tachometer가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἦν",
@@ -234853,7 +234853,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "satisfaction",
     "syntax": "[VP [V δότω] [OBJ δίκην]] δότω의 직접목적어다.",
     "background": "처벌을 받게 하라는 말이다.",
-    "etymology": "①PIE *dik- '가리키다, 보여주다'에서 유래하였다. ②라틴어 dicere '말하다', 고대 인도어 diś- '방향'과 동계어이다. ③어근 *deik-에서 파생되어 '관습, 판결, 정의'라는 의미로 발전하였다. ④Beekes(EDG)는 이 단어가 초기 그리스 사회에서 판결이나 관습법을 의미하는 핵심 용어였음을 강조한다."
+    "etymology": "δίκη는 PIE *deyḱ-(가리키다)에서 온 말로 관습, 정의, 재판을 뜻한다. δείκνυμι, 라틴어 dico가 동계어다(Beekes, EDG)."
    }
   ]
  },
@@ -237613,7 +237613,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "about",
     "syntax": "[PP [P πέρι] [NP συμβουλῆς]] 전치사구를 이끌며 뒤의 συμβουλῆς에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἐς",
@@ -238078,7 +238078,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP Πακτύην]] 전치사구를 이끌며 뒤의 Πακτύην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "Πακτύην",
@@ -238750,7 +238750,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP Πακτύεω]] 전치사구를 이끌며 뒤의 Πακτύεω에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "Πακτύεω",
@@ -240697,7 +240697,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἱκετέων]] 전치사구를 이끌며 뒤의 ἱκετέων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἱκετέων",
@@ -246955,7 +246955,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP τούτου]] 전치사구를 이끌며 뒤의 τούτου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "πρὸς",
@@ -250613,7 +250613,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "gathering",
     "syntax": "[VP [V ἐπιστᾶσι] [OBJ ἀγῶνα]] ἐπιστᾶσι의 직접목적어다.",
     "background": "위령 경기다.",
-    "etymology": "①PIE *h₂eg- '몰다'에서 파생된 명사이다. ②산스크리트어 áji-, 라틴어 agō와 동계어이다. ③'몰아가는 곳'에서 '경연'이나 '집회'로 의미가 확장되었다. ④Chantraine(DELG)에 따르면 동사 ἄγω와 어근을 공유한다."
+    "etymology": "ἀγών은 ἄγω(몰다)에서 온 모임, 경기다. PIE *h₂eǵ-(몰다)에서 왔다. agony가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "γυμνικὸν",
@@ -251258,7 +251258,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "about",
     "syntax": "[PP [P πέρι] [NP Φωκαίης]] 전치사구를 이끌며 뒤의 Φωκαίης에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῆς",
@@ -252248,7 +252248,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἑωυτοῦ]] 전치사구를 이끌며 뒤의 ἑωυτοῦ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῆς",
@@ -253960,7 +253960,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "of Phoenix",
     "syntax": "[TP [VP ἐόντος] [PRED Φοίνικος]] ἐόντος의 서술 보어다.",
     "background": "페니키아계라는 전승이다.",
-    "etymology": "①PIE *bʰeh₂- '빛나다'에서 유래한 것으로 추정된다. ②라틴어 Poenus, 그리스어 φοῖνιξ와 동계어이다. ③색상(붉은색)과 관련된 어근이 인명으로 전용되었다. ④Beekes(EDG) 항목 참조."
+    "etymology": "Φοίνιξ는 페니키아인이다. φοινός(붉은)와 잇는 설이 있으나 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ὃς",
@@ -255663,7 +255663,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "shields",
     "syntax": "[PP [P ἐπὶ] [NP ἀσπίδας]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "문양을 넣는 방패다.",
-    "etymology": "① PIE *speid-('보호하다, 덮다') 어근에서 파생된 것으로, 후두음 이론과 관련된 명확한 재구형은 논쟁적이나 *h₂* 계열의 기층 가능성이 제기된다. ② 동계어로 고대 고지 독일어 *spītan*('찌르다' 혹은 '방패' 관련)과의 연관성이 논의되나, Chantraine(DELG)은 이를 불확실한 가설로 분류한다. ③ 어원적으로는 '보호하는 것'이라는 의미에서 출발하여, 고대 그리스의 원형 방패(aspis)를 지칭하는 전문 용어로 의미가 고착되었다. ④ 현대 그리스어에서는 'ασπίδα'로 형태가 이어져, 오늘날에도 '방패'를 뜻하는 일상적 단어로 널리 사용되고 있다."
+    "etymology": "ἀσπίς는 둥근 방패다. 어원은 확실하지 않아 그리스 이전의 말로 본다(Beekes, EDG)."
    },
    {
     "g": "τὰ",
@@ -255730,7 +255730,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "on the shields",
     "syntax": "[VP [V ποιησάμενοι] [OBL ἀσπίσι]] ποιησάμενοι에 걸리는 여격이다.",
     "background": "손잡이를 다는 곳이다.",
-    "etymology": "① PIE *speid-('보호하다, 덮다') 어근에서 파생된 것으로, 후두음 이론과 관련된 명확한 재구형은 논쟁적이나 *h₂* 계열의 기층 가능성이 제기된다. ② 동계어로 고대 고지 독일어 *spītan*('찌르다' 혹은 '방패' 관련)과의 연관성이 논의되나, Chantraine(DELG)은 이를 불확실한 가설로 분류한다. ③ 어원적으로는 '보호하는 것'이라는 의미에서 출발하여, 고대 그리스의 원형 방패(aspis)를 지칭하는 전문 용어로 의미가 고착되었다. ④ 현대 그리스어에서는 'ασπίδα'로 형태가 이어져, 오늘날에도 '방패'를 뜻하는 일상적 단어로 널리 사용되고 있다."
+    "etymology": "ἀσπίς는 둥근 방패다. 어원은 확실하지 않아 그리스 이전의 말로 본다(Beekes, EDG)."
    },
    {
     "g": "οὗτοι",
@@ -255865,7 +255865,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "shields",
     "syntax": "[VP [V ἐφόρεον] [OBJ ἀσπίδας]] ἐφόρεον의 직접목적어다.",
     "background": "손잡이 없이 메던 방패다.",
-    "etymology": "① PIE *speid-('보호하다, 덮다') 어근에서 파생된 것으로, 후두음 이론과 관련된 명확한 재구형은 논쟁적이나 *h₂* 계열의 기층 가능성이 제기된다. ② 동계어로 고대 고지 독일어 *spītan*('찌르다' 혹은 '방패' 관련)과의 연관성이 논의되나, Chantraine(DELG)은 이를 불확실한 가설로 분류한다. ③ 어원적으로는 '보호하는 것'이라는 의미에서 출발하여, 고대 그리스의 원형 방패(aspis)를 지칭하는 전문 용어로 의미가 고착되었다. ④ 현대 그리스어에서는 'ασπίδα'로 형태가 이어져, 오늘날에도 '방패'를 뜻하는 일상적 단어로 널리 사용되고 있다."
+    "etymology": "ἀσπίς는 둥근 방패다. 어원은 확실하지 않아 그리스 이전의 말로 본다(Beekes, EDG)."
    },
    {
     "g": "πάντες",
@@ -255921,7 +255921,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "on the shields",
     "syntax": "[VP [V χρᾶσθαι] [OBL ἀσπίσι]] χρᾶσθαι에 걸리는 여격이다.",
     "background": "당시 방패를 쓰던 방식이다.",
-    "etymology": "① PIE *speid-('보호하다, 덮다') 어근에서 파생된 것으로, 후두음 이론과 관련된 명확한 재구형은 논쟁적이나 *h₂* 계열의 기층 가능성이 제기된다. ② 동계어로 고대 고지 독일어 *spītan*('찌르다' 혹은 '방패' 관련)과의 연관성이 논의되나, Chantraine(DELG)은 이를 불확실한 가설로 분류한다. ③ 어원적으로는 '보호하는 것'이라는 의미에서 출발하여, 고대 그리스의 원형 방패(aspis)를 지칭하는 전문 용어로 의미가 고착되었다. ④ 현대 그리스어에서는 'ασπίδα'로 형태가 이어져, 오늘날에도 '방패'를 뜻하는 일상적 단어로 널리 사용되고 있다."
+    "etymology": "ἀσπίς는 둥근 방패다. 어원은 확실하지 않아 그리스 이전의 말로 본다(Beekes, EDG)."
    },
    {
     "g": "χρᾶσθαι,",
@@ -255978,7 +255978,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP αὐχέσι]] 전치사구를 이끌며 뒤의 αὐχέσι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τοῖσι",
@@ -258629,7 +258629,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP βασιληίης]] 전치사구를 이끌며 뒤의 βασιληίης에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῆς",
@@ -262350,7 +262350,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP τὰ]] 전치사구를 이끌며 뒤의 τὰ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τοὺς",
@@ -263388,7 +263388,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἀνδρῶν]] 전치사구를 이끌며 뒤의 ἀνδρῶν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "Καρίην",
@@ -271034,7 +271034,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP πύργους]] 전치사구를 이끌며 뒤의 πύργους에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "πάντας",
@@ -272895,7 +272895,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "inside",
     "syntax": "[PP [P ἔσω] [NP νηῷ]] 전치사구를 이끌며 뒤의 νηῷ에 걸린다.",
     "background": "신전 안에 머문다.",
-    "etymology": "①PIE *h₁en- ②산스크리트어 antár, 라틴어 in ③그리스어 내부로의 이동을 의미 ④현대 그리스어 ἔσω(내부)로 잔존. LSJ/Chantraine/Beekes/Frisk/BDAG/Muraoka 참조."
+    "etymology": "ἔσω는 εἴσω(안으로)의 다른 꼴이다. εἰς와 같은 PIE *h₁en(안에)에서 왔다. eso-teric이 관련된다(Beekes, EDG)."
    },
    {
     "g": "ἐν",
@@ -277804,7 +277804,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP αὐτὴν]] 전치사구를 이끌며 뒤의 αὐτὴν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "αὐτὴν",
@@ -278055,7 +278055,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἀγνύμενος]] 전치사구를 이끌며 뒤의 ἀγνύμενος에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "καμπὰς",
@@ -280568,7 +280568,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP τοῦδε]] 전치사구를 이끌며 뒤의 τοῦδε에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ἵνα",
@@ -280820,7 +280820,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP περὶ]] 전치사구를 이끌며 뒤의 περὶ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὴν",
@@ -282347,7 +282347,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "for the sake of",
     "syntax": "[PP [P εἵνεκα] [NP τοῦδε]] 전치사구를 이끌며 뒤의 τοῦδε에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "① *h₁en('안에') + *h₂ek-('끝, 가장자리')의 결합으로 추정된다. ② 동계어로 *h₁en은 라틴어 in('안에')과, *h₂ek-은 라틴어 acies('날카로움')와 연결된다. ③ Beekes(EDG)는 이 단어가 호메로스 그리스어에서 '이유'를 나타내는 전치사로 의미가 확장된 과정을 설명한다. ④ 현대 그리스어에서는 ἕνεκα('~를 위하여')라는 형태로 남아 고어적 표현으로 사용된다."
+    "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ὅτι",
@@ -283252,7 +283252,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to the house",
     "syntax": "[PP [P ἐξ] [NP οἴκου]] 전치사 ἐξ의 지배를 받는다.",
     "background": "본국을 말한다.",
-    "etymology": "① PIE *weyko-('집, 거주지', e급 어간)에서 유래하며, 이는 '정착하다'를 뜻하는 어근 *weyk-에서 파생되었다. ② 동계어로 라틴어 *vicus*('마을, 거리')와 산스크리트어 *veśa*('집')가 있으며, 이들은 모두 정착 공동체를 의미한다. ③ 그리스어에서 *w*음(digamma)이 탈락하면서 *woikos > oikos*로 변화하였는데, 이는 고대 그리스어 음운 변화의 전형적인 사례이다. ④ 현대 그리스어 *οίκος*('집, 가문')로 그 형태가 유지되고 있으며, 학술적으로는 '생태학(ecology)'의 어원으로도 쓰인다. Chantraine(DELG)은 이 단어가 정착 생활을 시작한 인도유럽인들의 사회 구조를 반영하는 핵심 어휘임을 강조한다."
+    "etymology": "οἶκος는 PIE *weyḱ-(마을, 집)에서 왔다. 라틴어 vicus, 산스크리트어 veśá-가 동계어다. economy가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "καὶ",
@@ -283822,7 +283822,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to march",
     "syntax": "[NP [HEAD Κῦρος] [ADJUNCT πορευόμενος]] Κῦρος에 일치하는 분사로 상황을 덧붙인다.",
     "background": "원정길에 오른다.",
-    "etymology": "①PIE *per- '할당하다'에서 유래한 완료형이다. ②산스크리트어 puru- '가득한', 고대 영어 feorh '생명'과 동계어이다. ③어근 *per-에서 파생된 명사 *pormo-가 그리스어에서 동사화되었다. ④Beekes(EDG)에 따르면 운명적 할당을 의미하는 고유한 그리스어 형성이다."
+    "etymology": "πορεύω는 πόρος(길, 통로)에서 만든 동사다. PIE *per-(건너다)에서 왔다. 영어 fare, ford가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ἐπὶ",
@@ -289220,7 +289220,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP περὶ]] 전치사구를 이끌며 뒤의 περὶ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὰ",
@@ -293043,7 +293043,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "olive",
     "syntax": "[VP [V φέρειν] [OBJ ἐλαίην]] φέρειν의 직접목적어다.",
     "background": "없는 과수다.",
-    "etymology": "①선그리스어 기층에서 유래한 어휘로 추정된다. ②라틴어 olea와 동계어이다. ③지중해 연안의 식물 명칭으로 고착되었다. ④Chantraine(DELG)에 따르면 지중해 기층 언어의 영향이 짙은 단어이다."
+    "etymology": "ἐλαία는 올리브나무와 그 열매다. 지중해권 차용어다. 라틴어 oliva가 여기서 왔고 영어 oil의 원천이다(Beekes, EDG)."
    },
    {
     "g": "τὸν",
@@ -294652,7 +294652,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "of Phoenix",
     "syntax": "[NP [DP φοίνικος] [HEAD καρπὸς]] καρπὸς에 걸리는 속격이다.",
     "background": "대추야자의 열매다.",
-    "etymology": "①PIE *bʰeh₂- '빛나다'에서 유래한 것으로 추정된다. ②라틴어 Poenus, 그리스어 φοῖνιξ와 동계어이다. ③색상(붉은색)과 관련된 어근이 인명으로 전용되었다. ④Beekes(EDG) 항목 참조."
+    "etymology": "Φοίνιξ는 페니키아인이다. φοινός(붉은)와 잇는 설이 있으나 확실하지 않다(Beekes, EDG)."
    },
    {
     "g": "ψῆνας",
@@ -295093,7 +295093,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to go",
     "syntax": "[NP [HEAD πλοῖα] [ADJUNCT πορευόμενα]] πλοῖα에 일치하는 분사로 상황을 덧붙인다.",
     "background": "강을 내려오는 배다.",
-    "etymology": "①PIE *per- '할당하다'에서 유래한 완료형이다. ②산스크리트어 puru- '가득한', 고대 영어 feorh '생명'과 동계어이다. ③어근 *per-에서 파생된 명사 *pormo-가 그리스어에서 동사화되었다. ④Beekes(EDG)에 따르면 운명적 할당을 의미하는 고유한 그리스어 형성이다."
+    "etymology": "πορεύω는 πόρος(길, 통로)에서 만든 동사다. PIE *per-(건너다)에서 왔다. 영어 fare, ford가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ἐς",
@@ -295934,7 +295934,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "inside",
     "syntax": "[VP [ADJUNCT ἔσω] [HEAD ἕλκει]] ἕλκει에 걸리는 부사적 수식어다.",
     "background": "사공의 동작이다.",
-    "etymology": "①PIE *h₁en- ②산스크리트어 antár, 라틴어 in ③그리스어 내부로의 이동을 의미 ④현대 그리스어 ἔσω(내부)로 잔존. LSJ/Chantraine/Beekes/Frisk/BDAG/Muraoka 참조."
+    "etymology": "ἔσω는 εἴσω(안으로)의 다른 꼴이다. εἰς와 같은 PIE *h₁en(안에)에서 왔다. eso-teric이 관련된다(Beekes, EDG)."
    },
    {
     "g": "ἕλκει",
@@ -298161,7 +298161,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP σῶμα]] 전치사구를 이끌며 뒤의 σῶμα에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὸ",
@@ -301370,7 +301370,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to carry out",
     "syntax": "[TP [VP ἐκφορέουσι]] 이 절의 정동사다.",
     "background": "환자를 광장에 눕힌다.",
-    "etymology": "①ἐκ(밖으로)과 φορέω(나르다)의 합성어이다. ②φορέω는 φέρω의 빈번형이다. ③PIE *bher- '나르다'에서 유래한다. ④Chantraine(DELG)에 따르면 그리스어 내에서 파생된 전형적인 합성 동사이다."
+    "etymology": "ἐκφορέω는 ἐκ(밖으로)와 φορέω(자주 나르다)의 합성어다. φέρω는 PIE *bʰer-에서 왔다(Beekes, EDG)."
    },
    {
     "g": "οὐ",
@@ -301506,7 +301506,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP νούσου]] 전치사구를 이끌며 뒤의 νούσου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῆς",
@@ -302267,7 +302267,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP θυμίημα]] 전치사구를 이끌며 뒤의 θυμίημα에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "θυμίημα",
@@ -303300,7 +303300,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP κεφαλῇσι]] 전치사구를 이끌며 뒤의 κεφαλῇσι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῇσι",
@@ -303446,7 +303446,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to go away",
     "syntax": "[TP [VP ἀπέρχονται]] 이 절의 정동사다.",
     "background": "들고 나는 사람이 끊이지 않는다.",
-    "etymology": "①전치사 ἀπό와 동사 ἔρχομαι의 합성어이다. ②PIE *h₂epo '멀리'와 *h₁er- '움직이다'의 결합이다. ③공간적 이탈을 의미하는 전형적인 그리스어 합성 동사이다. ④Chantraine(DELG)에 따르면 호메로스 시대부터 이동의 완료를 나타내는 표준적 표현이다."
+    "etymology": "ἀπέρχομαι는 ἀπό(떨어져)와 ἔρχομαι(가다)의 합성어다. 아오리스트 ἦλθον은 PIE *h₁lewdʰ-에서 온다(Beekes, EDG)."
    },
    {
     "g": "σχοινοτενέες",
@@ -313787,7 +313787,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "in the house, home",
     "syntax": "[VP [V ἐὸν] [OBL οἴκῳ]] ἐὸν에 걸리는 여격이다.",
     "background": "퀴로스의 왕가를 말한다.",
-    "etymology": "① PIE *weyko-('집, 거주지', e급 어간)에서 유래하며, 이는 '정착하다'를 뜻하는 어근 *weyk-에서 파생되었다. ② 동계어로 라틴어 *vicus*('마을, 거리')와 산스크리트어 *veśa*('집')가 있으며, 이들은 모두 정착 공동체를 의미한다. ③ 그리스어에서 *w*음(digamma)이 탈락하면서 *woikos > oikos*로 변화하였는데, 이는 고대 그리스어 음운 변화의 전형적인 사례이다. ④ 현대 그리스어 *οίκος*('집, 가문')로 그 형태가 유지되고 있으며, 학술적으로는 '생태학(ecology)'의 어원으로도 쓰인다. Chantraine(DELG)은 이 단어가 정착 생활을 시작한 인도유럽인들의 사회 구조를 반영하는 핵심 어휘임을 강조한다."
+    "etymology": "οἶκος는 PIE *weyḱ-(마을, 집)에서 왔다. 라틴어 vicus, 산스크리트어 veśá-가 동계어다. economy가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῷ",
@@ -314520,7 +314520,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP πρήγματος]] 전치사구를 이끌며 뒤의 πρήγματος에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τοῦ",
@@ -318480,7 +318480,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ὄψιος]] 전치사구를 이끌며 뒤의 ὄψιος에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τῆς",
@@ -319502,7 +319502,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "to go",
     "syntax": "[TP [VP πορεύεο]] 이 절의 정동사다.",
     "background": "본국으로 돌아가라는 명령이다.",
-    "etymology": "①PIE *per- '할당하다'에서 유래한 완료형이다. ②산스크리트어 puru- '가득한', 고대 영어 feorh '생명'과 동계어이다. ③어근 *per-에서 파생된 명사 *pormo-가 그리스어에서 동사화되었다. ④Beekes(EDG)에 따르면 운명적 할당을 의미하는 고유한 그리스어 형성이다."
+    "etymology": "πορεύω는 πόρος(길, 통로)에서 만든 동사다. PIE *per-(건너다)에서 왔다. 영어 fare, ford가 동계어다(Beekes, EDG)."
    },
    {
     "g": "ὀπίσω",
@@ -320589,7 +320589,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP σέο]] 전치사구를 이끌며 뒤의 σέο에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "σέο,",
@@ -321994,7 +321994,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὴν",
@@ -322061,7 +322061,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP τὸν]] 전치사구를 이끌며 뒤의 τὸν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὸν",
@@ -322179,7 +322179,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "from blood",
     "syntax": "[NP [DP αἵματος] [HEAD ἄπληστε]] ἄπληστε에 걸리는 속격이다.",
     "background": "유혈을 비난하는 말이다.",
-    "etymology": "① Chantraine(DELG)과 Beekes(EDG)는 이 단어를 선그리스어(Pre-Greek) 기층 어휘로 분류하며, 셈족어 유래설이나 불확실한 PIE 재구형 *hai-men- 대신 지중해 기층의 비인도유럽계 어근에서 유래한 것으로 본다. ② 셈조어 계통이나 히타이트어 등과의 직접적 동계어는 확실히 입증되지 않으며, 에게해 문명권의 독특한 신체·의례 어휘 계열에 속한다. ③ 그리스어 내부에서는 제2변화 격변화 체계로의 편입과 중성 명사로서의 어미 고정화를 겪었다. ④ 현대 그리스어에 'αίμα'(피)로 직계 계승되어 혈액, 혈통, 인종 등을 뜻하는 다양한 현대 파생어(예: αιμοδοσία 등)의 어원이 되었다."
+    "etymology": "αἷμα는 피다. 어원은 확실하지 않아 그리스 이전의 말로 보기도 한다. hemo-, anaemia가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "Κῦρε,",
@@ -323104,7 +323104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "from blood",
     "syntax": "[NP [DP αἵματος] [HEAD ἄπληστον]] ἄπληστον에 걸리는 속격이다.",
     "background": "탐하는 대상이다.",
-    "etymology": "① Chantraine(DELG)과 Beekes(EDG)는 이 단어를 선그리스어(Pre-Greek) 기층 어휘로 분류하며, 셈족어 유래설이나 불확실한 PIE 재구형 *hai-men- 대신 지중해 기층의 비인도유럽계 어근에서 유래한 것으로 본다. ② 셈조어 계통이나 히타이트어 등과의 직접적 동계어는 확실히 입증되지 않으며, 에게해 문명권의 독특한 신체·의례 어휘 계열에 속한다. ③ 그리스어 내부에서는 제2변화 격변화 체계로의 편입과 중성 명사로서의 어미 고정화를 겪었다. ④ 현대 그리스어에 'αίμα'(피)로 직계 계승되어 혈액, 혈통, 인종 등을 뜻하는 다양한 현대 파생어(예: αιμοδοσία 등)의 어원이 되었다."
+    "etymology": "αἷμα는 피다. 어원은 확실하지 않아 그리스 이전의 말로 보기도 한다. hemo-, anaemia가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "κορέσω.",
@@ -324843,7 +324843,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "from blood",
     "syntax": "[NP [DP αἵματος] [HEAD πλήσασα]] πλήσασα에 걸리는 속격이다.",
     "background": "여왕이 말한 피다.",
-    "etymology": "① Chantraine(DELG)과 Beekes(EDG)는 이 단어를 선그리스어(Pre-Greek) 기층 어휘로 분류하며, 셈족어 유래설이나 불확실한 PIE 재구형 *hai-men- 대신 지중해 기층의 비인도유럽계 어근에서 유래한 것으로 본다. ② 셈조어 계통이나 히타이트어 등과의 직접적 동계어는 확실히 입증되지 않으며, 에게해 문명권의 독특한 신체·의례 어휘 계열에 속한다. ③ 그리스어 내부에서는 제2변화 격변화 체계로의 편입과 중성 명사로서의 어미 고정화를 겪었다. ④ 현대 그리스어에 'αίμα'(피)로 직계 계승되어 혈액, 혈통, 인종 등을 뜻하는 다양한 현대 파생어(예: αιμοδοσία 등)의 어원이 되었다."
+    "etymology": "αἷμα는 피다. 어원은 확실하지 않아 그리스 이전의 말로 보기도 한다. hemo-, anaemia가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "ἀνθρωπηίου",
@@ -325399,7 +325399,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "from blood",
     "syntax": "[NP [DP αἵματος] [HEAD κορέσω]] κορέσω에 걸리는 속격이다.",
     "background": "복수의 수단이다.",
-    "etymology": "① Chantraine(DELG)과 Beekes(EDG)는 이 단어를 선그리스어(Pre-Greek) 기층 어휘로 분류하며, 셈족어 유래설이나 불확실한 PIE 재구형 *hai-men- 대신 지중해 기층의 비인도유럽계 어근에서 유래한 것으로 본다. ② 셈조어 계통이나 히타이트어 등과의 직접적 동계어는 확실히 입증되지 않으며, 에게해 문명권의 독특한 신체·의례 어휘 계열에 속한다. ③ 그리스어 내부에서는 제2변화 격변화 체계로의 편입과 중성 명사로서의 어미 고정화를 겪었다. ④ 현대 그리스어에 'αίμα'(피)로 직계 계승되어 혈액, 혈통, 인종 등을 뜻하는 다양한 현대 파생어(예: αιμοδοσία 등)의 어원이 되었다."
+    "etymology": "αἷμα는 피다. 어원은 확실하지 않아 그리스 이전의 말로 보기도 한다. hemo-, anaemia가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "κορέσω.",
@@ -326164,7 +326164,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP κεφαλὴν]] 전치사구를 이끌며 뒤의 κεφαλὴν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "κεφαλὴν",
@@ -326336,7 +326336,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP στέρνα]] 전치사구를 이끌며 뒤의 στέρνα에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τὰ",
@@ -326425,7 +326425,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP χαλινοὺς]] 전치사구를 이끌며 뒤의 χαλινοὺς에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
-    "etymology": "①PIE *dwey- '두려워하다'에서 유래한다. ②산스크리트어 dviṣ-와 관련이 있다. ③접두사 περί-가 결합하여 '주변에서 두려워하다'라는 의미를 강화한다. ④Chantraine(DELG)에 따르면 호메로스적 복합 동사의 전형적인 예이다."
+    "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
     "g": "τοὺς",
