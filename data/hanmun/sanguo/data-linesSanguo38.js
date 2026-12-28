@@ -4469,16 +4469,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo38'] = [
     "simplified": "吟"
    },
    {
-    "g": "詩曰：",
+    "g": "詩",
+    "pos": "명사",
+    "lemma": "詩",
+    "pinyin": "shī",
+    "kr_reading": "시 시",
+    "syntax": "[S [SUBJ 詩]] 주어다.",
+    "meaning": "시에",
+    "background": "읊은 작품이다.",
+    "etymology": "詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 《說文解字》(설문해자)는 志也로 풀이하며, Baxter-Sagart 상고음은 /*s.tə/이다.",
+    "simplified": "诗"
+   },
+   {
+    "g": "曰：",
     "pos": "동사",
-    "lemma": "詩曰",
-    "pinyin": "shī yuē",
-    "kr_reading": "시 시, 가로 왈",
-    "syntax": "[VP [V 詩曰]] 서술어다.",
-    "meaning": "시를 지어 말했다",
-    "background": "시작이다.",
-    "etymology": "詩: 詩는 言(말)과 寺(성부)의 형성자로 뜻을 담은 노래를 뜻한다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "诗曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    }
   ]
  },
@@ -25955,16 +25967,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo38'] = [
     "simplified": "嘱"
    },
    {
-    "g": "權曰：「",
+    "g": "權",
+    "pos": "고유명사",
+    "lemma": "權",
+    "pinyin": "quán",
+    "kr_reading": "권세 권",
+    "syntax": "[S [SUBJ 權]] 주어다.",
+    "meaning": "권이",
+    "background": "손권이다.",
+    "etymology": "나무 목(木)과 황새 관(雚)이 결합한 형성자이다. 본래 저울의 손잡이가 달린 추, 즉 물건의 무게 중심을 잡아주는 저울추를 가리키는 글자였다는 설이 있으며, 여기서 사물의 균형과 중심을 좌우하는 힘, 곧 '권세, 권력'이라는 추상적 의미가 파생되었다.",
+    "simplified": "权"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "權曰",
-    "pinyin": "quán yuē",
-    "kr_reading": "권세 권, 가로 왈",
-    "syntax": "[VP [V 權曰]] 서술어다.",
-    "meaning": "권에게 말했다",
-    "background": "발언이다.",
-    "etymology": "權: 나무 목(木)과 황새 관(雚)이 결합한 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "权曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "汝",
@@ -26969,16 +26993,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo38'] = [
     "simplified": "告"
    },
    {
-    "g": "權曰：「",
+    "g": "權",
+    "pos": "고유명사",
+    "lemma": "權",
+    "pinyin": "quán",
+    "kr_reading": "권세 권",
+    "syntax": "[S [SUBJ 權]] 주어다.",
+    "meaning": "권이",
+    "background": "손권이다.",
+    "etymology": "나무 목(木)과 황새 관(雚)이 결합한 형성자이다. 본래 저울의 손잡이가 달린 추, 즉 물건의 무게 중심을 잡아주는 저울추를 가리키는 글자였다는 설이 있으며, 여기서 사물의 균형과 중심을 좌우하는 힘, 곧 '권세, 권력'이라는 추상적 의미가 파생되었다.",
+    "simplified": "权"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "權曰",
-    "pinyin": "quán yuē",
-    "kr_reading": "권세 권, 가로 왈",
-    "syntax": "[VP [V 權曰]] 서술어다.",
-    "meaning": "권에게 말했다",
-    "background": "발언이다.",
-    "etymology": "權: 나무 목(木)과 황새 관(雚)이 결합한 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "权曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "某",
@@ -29675,16 +29711,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo38'] = [
     "simplified": "已毕"
    },
    {
-    "g": "權曰：「",
+    "g": "權",
+    "pos": "고유명사",
+    "lemma": "權",
+    "pinyin": "quán",
+    "kr_reading": "권세 권",
+    "syntax": "[S [SUBJ 權]] 주어다.",
+    "meaning": "권이",
+    "background": "손권이다.",
+    "etymology": "나무 목(木)과 황새 관(雚)이 결합한 형성자이다. 본래 저울의 손잡이가 달린 추, 즉 물건의 무게 중심을 잡아주는 저울추를 가리키는 글자였다는 설이 있으며, 여기서 사물의 균형과 중심을 좌우하는 힘, 곧 '권세, 권력'이라는 추상적 의미가 파생되었다.",
+    "simplified": "权"
+   },
+   {
+    "g": "曰：「",
     "pos": "동사",
-    "lemma": "權曰",
-    "pinyin": "quán yuē",
-    "kr_reading": "권세 권, 가로 왈",
-    "syntax": "[VP [V 權曰]] 서술어다.",
-    "meaning": "권이 말했다",
-    "background": "발언이다.",
-    "etymology": "權: 나무 목(木)과 황새 관(雚)이 결합한 형성자이다. 曰: 曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다.",
-    "simplified": "权曰"
+    "lemma": "曰",
+    "pinyin": "yuē",
+    "kr_reading": "가로 왈",
+    "syntax": "[VP [V 曰] [COMP 인용문]] 인용을 이끈다.",
+    "meaning": "말하다",
+    "background": "발화 내용이 이어진다.",
+    "etymology": "曰은 口(입) 위로 숨결·말이 나오는 지사자로 《說文解字》(설문해자)에 '말하다(詞)'로 풀이된다. Baxter-Sagart 상고음 *[ɢ]ʷat으로 재구된다.",
+    "simplified": "曰"
    },
    {
     "g": "興霸",
