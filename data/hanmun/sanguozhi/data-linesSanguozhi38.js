@@ -26474,94 +26474,261 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi38'] = [
  },
  {
   "ref": "정사삼국지 38권.141",
-  "trans": "",
+  "trans": "이중원 같은 이는 《법언》을 만나지 못했다면 좋은 이름이 반드시 묻혔을 것이니, 그에게 호랑이와 표범의 무늬(스스로 지은 글)가 없었기 때문입니다. 용에 매달리고 봉황에 붙은 자라 할 만합니다.",
   "words": [
    {
-    "g": "如"
+    "g": "如",
+    "pos": "동사",
+    "lemma": "如",
+    "pinyin": "rú",
+    "kr_reading": "같을 여",
+    "syntax": "[VP [V 如] [OBJ 李仲元]] 李仲元를 목적어로 하는 동사다.",
+    "meaning": "~와 같은 이",
+    "background": "예시",
+    "etymology": "如는 女와 口의 회의자로 《說文解字》(설문해자)에 '따르다·같다(從隨)'로 풀이된다.",
+    "simplified": "如"
    },
    {
-    "g": "李"
+    "g": "李仲元",
+    "pos": "고유명사",
+    "lemma": "李仲元",
+    "pinyin": "Lǐ Zhòng yuán",
+    "kr_reading": "오얏 리, 버금 중, 으뜸 원",
+    "syntax": "[VP 如 [OBJ 李仲元]] 如의 목적어다.",
+    "meaning": "이중원",
+    "background": "『법언』이 기린 촉의 현자",
+    "etymology": "李: 성씨다. 仲: 人과 中의 결합으로 둘째를 뜻한다.",
+    "simplified": "李仲元"
    },
    {
-    "g": "仲"
+    "g": "不",
+    "pos": "부사",
+    "lemma": "不",
+    "pinyin": "bù",
+    "kr_reading": "아니 불",
+    "syntax": "[VP [ADV 不] 遭] 서술어를 꾸미는 부사어다.",
+    "meaning": "못하다",
+    "background": "부정",
+    "etymology": "부정을 나타내는 지사자이다.",
+    "simplified": "不"
    },
    {
-    "g": "元"
+    "g": "遭《",
+    "pos": "동사",
+    "lemma": "遭",
+    "pinyin": "zāo",
+    "kr_reading": "만날 조",
+    "syntax": "[VP [V 遭] [OBJ 法言]] 法言를 목적어로 하는 동사다.",
+    "meaning": "만나다",
+    "background": "실림",
+    "etymology": "《說文解字》(설문해자)는 辵과 曹의 형성자로 길에서 마주 만나다를 뜻한다. 《廣韻》(광운)은 평성 豪운에 둔다.",
+    "simplified": "遭"
    },
    {
-    "g": "不"
+    "g": "法言》，",
+    "pos": "고유명사",
+    "lemma": "法言",
+    "pinyin": "fǎ yán",
+    "kr_reading": "법 법, 말씀 언",
+    "syntax": "[VP 遭 [OBJ 法言]] 遭의 목적어다.",
+    "meaning": "법언",
+    "background": "양웅의 저서",
+    "etymology": "法: 옛 자형 灋은 水·廌(해치)·去로 이루어져 공평한 판결을 상징한다. 言: 입에서 말이 나가는 모양의 글자다.",
+    "simplified": "法言"
    },
    {
-    "g": "遭《"
+    "g": "令名",
+    "pos": "명사",
+    "lemma": "令名",
+    "pinyin": "lìng míng",
+    "kr_reading": "하여금 령, 이름 명",
+    "syntax": "[S [SUBJ 令名] [PRED 淪]] 淪의 주어다.",
+    "meaning": "좋은 이름",
+    "background": "명성",
+    "etymology": "令: 집 아래 무릎 꿇은 사람을 그려 명령을 내림을 나타낸 글자다. 名: 名은 夕과 口의 회의자로 《說文解字》(설문해자)에 '이름 짓다'로 풀이된다.",
+    "simplified": "令名"
    },
    {
-    "g": "法"
+    "g": "必",
+    "pos": "부사",
+    "lemma": "必",
+    "pinyin": "bì",
+    "kr_reading": "반드시 필",
+    "syntax": "[VP [ADV 必] 淪] 서술어를 꾸미는 부사어다.",
+    "meaning": "반드시",
+    "background": "확신",
+    "etymology": "본래 마음 심(心)과 관련된 갈라진 나무 모양이 합쳐진 글자로 보는 설이 있으며, 이후 '반드시, 틀림없이'라는 확신의 뜻으로 가차되어 쓰이게 되었다.",
+    "simplified": "必"
    },
    {
-    "g": "言》，"
+    "g": "淪，",
+    "pos": "동사",
+    "lemma": "淪",
+    "pinyin": "lún",
+    "kr_reading": "빠질 륜",
+    "syntax": "[VP [V 淪]] 서술어다.",
+    "meaning": "가라앉다",
+    "background": "묻힘",
+    "etymology": "水를 뜻으로 해 가라앉음이다.",
+    "simplified": "沦"
    },
    {
-    "g": "令"
+    "g": "其",
+    "pos": "대명사",
+    "lemma": "其",
+    "pinyin": "qí",
+    "kr_reading": "그 기",
+    "syntax": "[NP [MOD 其] 文] 文를 꾸미는 관형어다.",
+    "meaning": "그에게",
+    "background": "이중원",
+    "etymology": "대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 본래 '키'라는 구체적 사물을 가리켰으나, 이후 그 형태와 무관하게 소리만 빌려 3인칭 소유격·지시대명사로 가차되어 쓰이게 되었다. 오늘날 '其' 자가 들어간 '키'라는 원래 의미는 완전히 사라지고, 문법적 기능어로서의 용법만 남아 있다.",
+    "simplified": "其"
    },
    {
-    "g": "名"
+    "g": "無",
+    "pos": "동사",
+    "lemma": "無",
+    "pinyin": "wú",
+    "kr_reading": "없을 무",
+    "syntax": "[VP [V 無] [OBJ 文]] 文를 목적어로 하는 동사다.",
+    "meaning": "없다",
+    "background": "부재",
+    "etymology": "無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 《說文解字》(설문해자)에 원래 亡의 뜻으로 풀이되며 Schuessler는 상고음 *ma로 재구한다.",
+    "simplified": "无"
    },
    {
-    "g": "必"
+    "g": "虎豹",
+    "pos": "명사",
+    "lemma": "虎豹",
+    "pinyin": "hǔ bào",
+    "kr_reading": "범 호, 표범 표",
+    "syntax": "[NP [MOD 虎豹] 文] 文를 꾸미는 관형어다.",
+    "meaning": "호랑이와 표범",
+    "background": "저술의 비유",
+    "etymology": "虎: 虎는 호랑이의 상형자이다. 豹: 豸를 뜻으로 한 표범이다.",
+    "simplified": "虎豹"
    },
    {
-    "g": "淪，"
+    "g": "之",
+    "pos": "조사",
+    "lemma": "之",
+    "pinyin": "zhī",
+    "kr_reading": "갈 지",
+    "syntax": "[NP [PART 之]] 수식어와 중심어를 잇는 관형 조사다.",
+    "meaning": "~의",
+    "background": "관형 관계를 표시한다.",
+    "etymology": "발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
+    "simplified": "之"
    },
    {
-    "g": "其"
+    "g": "文",
+    "pos": "명사",
+    "lemma": "文",
+    "pinyin": "wén",
+    "kr_reading": "글월 문",
+    "syntax": "[VP 無 [OBJ 文]] 無의 목적어다.",
+    "meaning": "무늬(글)",
+    "background": "저술",
+    "etymology": "무늬를 새긴 사람 모양에서 글·문서가 되었다.",
+    "simplified": "文"
    },
    {
-    "g": "無"
+    "g": "故",
+    "pos": "형용사",
+    "lemma": "故",
+    "pinyin": "gù",
+    "kr_reading": "연고 고",
+    "syntax": "[NP [HEAD 故]] 서술어",
+    "meaning": "까닭",
+    "background": "원인",
+    "etymology": "古와 攴의 결합으로 ‘까닭’을 뜻하며, ‘옛, 이전의’의 뜻으로도 쓴다.",
+    "simplified": "故"
    },
    {
-    "g": "虎"
+    "g": "也，",
+    "pos": "조사",
+    "lemma": "也",
+    "pinyin": "yě",
+    "kr_reading": "어조사 야",
+    "syntax": "[S [PART 也]] 판단·설명을 맺는 어기조사다.",
+    "meaning": "~이다",
+    "background": "단정의 어조를 더한다.",
+    "etymology": "也는 물주전자(匜)나 뱀 모양에서 문말 어조사로 가차되었으며 Baxter-Sagart 상고음 *lAjʔ로 재구된다.",
+    "simplified": "也"
    },
    {
-    "g": "豹"
+    "g": "可",
+    "pos": "부사",
+    "lemma": "可",
+    "pinyin": "kě",
+    "kr_reading": "옳을 가",
+    "syntax": "[VP [ADV 可] 謂] 서술어를 꾸미는 부사어다.",
+    "meaning": "~할 만하다",
+    "background": "평가",
+    "etymology": "可는 口와 丂의 형성자이다.",
+    "simplified": "可"
    },
    {
-    "g": "之"
+    "g": "謂",
+    "pos": "동사",
+    "lemma": "謂",
+    "pinyin": "wèi",
+    "kr_reading": "이를 위",
+    "syntax": "[VP [V 謂]] 서술어다.",
+    "meaning": "이르다",
+    "background": "평판",
+    "etymology": "謂는 言과 胃의 형성자이다. 《說文解字》(설문해자)에 '알려 말함(報也)'으로 풀이된다.",
+    "simplified": "谓"
    },
    {
-    "g": "文"
+    "g": "攀龍",
+    "pos": "동사",
+    "lemma": "攀龍",
+    "pinyin": "Pān lóng",
+    "kr_reading": "더위잡을 반, 용 룡",
+    "syntax": "[NP [MOD 攀龍] 者] 者를 꾸미는 관형어다.",
+    "meaning": "용에 매달리다",
+    "background": "힘입음",
+    "etymology": "攀: 손으로 붙들고 오름을 뜻하는 글자로 여기서는 이름이다. 龍: 용을 본뜬 상형자다.",
+    "simplified": "攀龙"
    },
    {
-    "g": "故"
+    "g": "附鳳",
+    "pos": "동사",
+    "lemma": "附鳳",
+    "pinyin": "fù fèng",
+    "kr_reading": "붙을 부, 봉새 봉",
+    "syntax": "[NP [MOD 附鳳] 者] 者를 꾸미는 관형어다.",
+    "meaning": "봉황에 붙다",
+    "background": "힘입음",
+    "etymology": "附: 阜와 付의 결합으로 붙좇음이다. 鳳: 볏과 긴 꼬리를 가진 새를 그린 글자다.",
+    "simplified": "附凤"
    },
    {
-    "g": "也，"
+    "g": "者",
+    "pos": "조사",
+    "lemma": "者",
+    "pinyin": "zhě",
+    "kr_reading": "놈 자",
+    "syntax": "[NP [PART 者]] 앞말을 명사화한다.",
+    "meaning": "~한 것, ~한 사람",
+    "background": "주제를 묶어 준다.",
+    "etymology": "者는 문언 명사화 허사로 《說文解字》(설문해자)에 '구별하는 말(別事詞)'로 풀이된다. Baxter-Sagart 상고음 *tAʔ로 재구된다.",
+    "simplified": "者"
    },
    {
-    "g": "可"
-   },
-   {
-    "g": "謂"
-   },
-   {
-    "g": "攀"
-   },
-   {
-    "g": "龍"
-   },
-   {
-    "g": "附"
-   },
-   {
-    "g": "鳳"
-   },
-   {
-    "g": "者"
-   },
-   {
-    "g": "矣。"
+    "g": "矣。",
+    "pos": "조사",
+    "lemma": "矣",
+    "pinyin": "yǐ",
+    "kr_reading": "어조사 의",
+    "syntax": "[S [PART 矣]] 변화·완료를 알리는 어기조사다.",
+    "meaning": "~게 되었다",
+    "background": "새 상황을 알린다.",
+    "etymology": "矣는 화살(矢)과 厶의 결합으로 《說文解字》(설문해자)에 '말을 마치는 어조사(語已詞)'로 풀이된다. Baxter-Sagart 상고음 *qəʔ로 재구된다.",
+    "simplified": "矣"
    }
-  ],
-  "plain": true
+  ]
  },
  {
   "ref": "정사삼국지 38권.142",
