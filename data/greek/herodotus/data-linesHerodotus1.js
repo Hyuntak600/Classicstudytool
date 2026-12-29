@@ -48534,7 +48534,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "ὄνειρον을 한정한다. [DP τὸν ὄνειρον]다. 대격이다.",
-    "background": "그 꿈이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -51062,7 +51062,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "Μυσῶν을 한정한다. [DP τῶν Μυσῶν]다. 속격이다.",
-    "background": "그 뮈시아인들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -51129,7 +51129,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "Μυσοὶ를 한정한다. [DP οἱ Μυσοὶ]다. 주격이다.",
-    "background": "그 뮈시아인들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 οἱ 항목 참조.)"
    },
    {
@@ -51348,7 +51348,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "Μυσῶν을 한정한다. [DP τῶν Μυσῶν]다. 속격이다.",
-    "background": "그 뮈시아인들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -51937,7 +51937,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "ὀνείρου를 한정한다. [DP τοῦ ὀνείρου]다. 속격이다.",
-    "background": "그 꿈이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -52571,7 +52571,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "Μυσῶν을 한정한다. [DP τῶν Μυσῶν]다. 속격이다.",
-    "background": "그 뮈시아인들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -52684,7 +52684,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "Μυσοί를 한정한다. [DP οἱ Μυσοί]다. 주격이다.",
-    "background": "그 뮈시아인들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 οἱ 항목 참조.)"
    },
    {
@@ -55110,7 +55110,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "ὄνειρον을 한정한다. [DP τὸ ὄνειρον]다. 부정사의 주어 대격이다.",
-    "background": "그 꿈이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -55891,7 +55891,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "ἐνυπνίου를 한정한다. [DP τοῦ ἐνυπνίου]다. 속격이다.",
-    "background": "그 꿈이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -58521,7 +58521,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "ὀνείρου를 한정한다. [DP τοῦ ὀνείρου]다. 속격이다.",
-    "background": "그 꿈이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -62018,7 +62018,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "μαντείων을 한정한다. [DP τῶν μαντείων]다. 속격이다.",
-    "background": "그 신탁소들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -62748,7 +62748,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "μαντηίων을 한정한다. [DP τῶν μαντηίων]다. 속격이다.",
-    "background": "그 신탁소들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -63082,7 +63082,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "χρηστηρίων을 한정한다. [DP τῶν χρηστηρίων]다. 속격이다.",
-    "background": "그 신탁소들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -63473,7 +63473,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "χρηστηρίων을 한정한다. [DP τῶν χρηστηρίων]다. 속격이다.",
-    "background": "그 신탁소들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -63625,7 +63625,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "χρηστηρίων을 한정한다. [DP τῶν χρηστηρίων]다. 속격이다.",
-    "background": "그 신탁소들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -65150,7 +65150,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "χρηστήρια를 한정한다. [DP τὰ χρηστήρια]다. 대격이다.",
-    "background": "그 신탁소들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -69002,7 +69002,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "τε에 응한다. [&P … καὶ ἀργύρεον]다. 등위다.",
-    "background": "짝의 연결이다. 병렬이다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 καὶ 항목 참조.)"
    },
    {
@@ -71176,7 +71176,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "χρηστηρίοισι를 한정한다. [DP τοῖσι χρηστηρίοισι]다. 여격이다.",
-    "background": "그 신탁소들이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -75382,7 +75382,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "τε에 응한다. [&P … καὶ Σκυλάκην]다. 등위다.",
-    "background": "짝의 연결이다. 병렬이다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 καὶ 항목 참조.)"
    },
    {
@@ -77136,7 +77136,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "τε에 응한다. [&P … καὶ διεσπασμένον]다. 등위다.",
-    "background": "짝의 연결이다. 병렬이다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 καὶ 항목 참조.)"
    },
    {
@@ -78738,7 +78738,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "τε에 응한다. [&P … καὶ ἡμιόνους]다. 등위다.",
-    "background": "짝의 연결이다. 병렬이다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 καὶ 항목 참조.)"
    },
    {
@@ -79942,7 +79942,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "τε에 응한다. [&P … καὶ εὖ]다. 등위다.",
-    "background": "짝의 연결이다. 병렬이다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 καὶ 항목 참조.)"
    },
    {
@@ -88750,7 +88750,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "πολέμῳ를 한정한다. [DP τῷ πολέμῳ]다. 여격이다.",
-    "background": "그 전쟁이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -92729,7 +92729,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "πολέμῳ를 한정한다. [DP τῷ πολέμῳ]다. 여격이다.",
-    "background": "그 전쟁이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -92825,7 +92825,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "πολέμῳ를 한정한다. [DP τῷ πολέμῳ]다. 여격이다.",
-    "background": "그 전쟁이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -92994,7 +92994,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "πολέμῳ를 한정한다. [DP τῷ πολέμῳ]다. 여격이다.",
-    "background": "그 전쟁이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -94378,7 +94378,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "ἐνιαυτόν을 한정한다. [DP τὸν ἐνιαυτόν]다. 대격이다.",
-    "background": "지시사와 함께 쓴다. 단순하다. 필수다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -94585,7 +94585,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "ἀνδρῶν을 한정한다. [DP τούτων τῶν ἀνδρῶν]다. 속격이다.",
-    "background": "지시사와 함께 쓴다. 단순하다. 필수다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -94742,7 +94742,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "χρόνον을 한정한다. [DP τὸν χρόνον]다. 대격이다.",
-    "background": "지시사와 함께 쓴다. 단순하다. 필수다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -95418,7 +95418,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "αὐλῇ를 한정한다. [DP τῇ αὐλῇ]다. 여격이다.",
-    "background": "지시사와 함께 쓴다. 단순하다. 필수다.",
+    "background": "",
     "etymology": "(1.1.1의 οἱ 항목 참조.)"
    },
    {
@@ -97201,7 +97201,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "χρόνου를 한정한다. [DP τοῦ χρόνου]다. 속격이다.",
-    "background": "지시사와 함께 쓴다. 단순하다. 필수다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -97279,7 +97279,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "πολέμῳ를 한정한다. [DP τῷ πολέμῳ]다. 여격이다.",
-    "background": "그 전쟁이다. 특정한다. 단순하다.",
+    "background": "",
     "etymology": "(1.1.1의 τὰ 항목 참조.)"
    },
    {
@@ -99572,7 +99572,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "κρητὴρ를 한정한다. [DP ὁ κρητὴρ]다. 주격이다.",
-    "background": "지시사와 함께 쓴다. 단순하다. 필수다.",
+    "background": "",
     "etymology": "(1.1.1의 οἱ 항목 참조.)"
    },
    {
@@ -100972,7 +100972,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "γνώμης를 한정한다. [DP τῆς γνώμης]다. 속격이다.",
-    "background": "지시사와 함께 쓴다. 단순하다. 필수다.",
+    "background": "",
     "etymology": "(1.1.1의 οἱ 항목 참조.)"
    },
    {
@@ -125561,7 +125561,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -125572,7 +125572,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "indeed / now",
     "syntax": "[고정] 이제 기능어.",
-    "background": "직전 어구나 절의 시점·확실성을 강조하는 소사이다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -125594,7 +125594,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "어구나 절을 긴밀하게 병렬 연결하는 전접 접속사이다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -125617,7 +125617,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -125628,7 +125628,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 따라",
     "gloss_en": "along",
     "syntax": "[PP κατʼ αὐτὸν] 동행.",
-    "background": "기능어.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -125639,7 +125639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그와 함께",
     "gloss_en": "him",
     "syntax": "[PP κατʼ αὐτὸν] 대격.",
-    "background": "대명사.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -125696,7 +125696,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -125729,7 +125729,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "indeed / now",
     "syntax": "[고정] 이제 기능어.",
-    "background": "직전 어구나 절의 시점·확실성을 강조하는 소사이다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -125751,7 +125751,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "어구나 절을 긴밀하게 병렬 연결하는 전접 접속사이다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -125774,7 +125774,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -125796,7 +125796,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τὸ ἄστυ] 주어.",
-    "background": "기능어.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -125847,7 +125847,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "him",
     "syntax": "[PP κατʼ αὐτὸν] 대격.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -125858,7 +125858,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 접속 δέ.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -125948,7 +125948,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또한",
     "gloss_en": "and",
     "syntax": "[고정] 접속 καί.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -125993,7 +125993,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand / indeed",
     "syntax": "[고정] 대비 μέν.",
-    "background": "후행하는 δέ 등과 호응해 대조·강조의 틀을 여는 후치 소사이다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -126037,7 +126037,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and / but",
     "syntax": "[고정] 대비 δέ.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -126048,7 +126048,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "안에",
     "gloss_en": "in / among",
     "syntax": "[고정] 전치사 ἐν.",
-    "background": "여격과 결합해 정지된 공간적 위치나 범위를 지정하는 전치사이다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -126059,7 +126059,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[PP ἐν τῇ παρελθούσῃ] 시간.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -126105,7 +126105,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP ὁ Κροῖσος] 주어.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -126149,7 +126149,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "into / to",
     "syntax": "[고정] ~로 기능어.",
-    "background": "대격과 결합해 동작의 도달점과 방향을 나타내는 전치사이다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -126194,7 +126194,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "어구나 절을 긴밀하게 병렬 연결하는 전접 접속사이다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -126217,7 +126217,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -126228,7 +126228,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "indeed / now",
     "syntax": "[고정] 이제 기능어.",
-    "background": "직전 어구나 절의 시점·확실성을 강조하는 소사이다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -126239,7 +126239,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또한",
     "gloss_en": "and",
     "syntax": "[고정] 또한 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -126250,7 +126250,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "into / to",
     "syntax": "[고정] ~로 기능어.",
-    "background": "대격과 결합해 동작의 도달점과 방향을 나타내는 전치사이다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -126335,7 +126335,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 접속 δέ.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -126582,7 +126582,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 접속 δέ.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -126672,7 +126672,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "in / among",
     "syntax": "[고정] 전치사 ἐν.",
-    "background": "여격과 결합해 정지된 공간적 위치나 범위를 지정하는 전치사이다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -126734,7 +126734,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "indeed / now",
     "syntax": "[고정] 이제 기능어.",
-    "background": "직전 어구나 절의 시점·확실성을 강조하는 소사이다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -126745,7 +126745,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τοῦ τείχεος] 속격.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -126880,7 +126880,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand / indeed",
     "syntax": "[고정] 한편 기능어.",
-    "background": "후행하는 δέ 등과 호응해 대조·강조의 틀을 여는 후치 소사이다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -126937,7 +126937,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τῆς παρεούσης] 속격.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127058,7 +127058,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP ὁ παῖς] 주어.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127069,7 +127069,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -127102,7 +127102,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP ὁ ἄφωνος] 동격.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127159,7 +127159,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τὸν Πέρσην] 목적.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127203,7 +127203,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "어구나 절을 긴밀하게 병렬 연결하는 전접 접속사이다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -127214,7 +127214,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또한",
     "gloss_en": "and",
     "syntax": "[고정] 또한 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -127271,7 +127271,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -127338,7 +127338,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand / indeed",
     "syntax": "[고정] 한편 기능어.",
-    "background": "후행하는 δέ 등과 호응해 대조·강조의 틀을 여는 후치 소사이다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -127349,7 +127349,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "indeed / now",
     "syntax": "[고정] 이제 기능어.",
-    "background": "직전 어구나 절의 시점·확실성을 강조하는 소사이다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -127405,7 +127405,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -127450,7 +127450,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τὸν πάντα χρόνον] 시간.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127483,7 +127483,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τῆς ζόης] 속격.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127522,7 +127522,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -127544,7 +127544,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τάς Σάρδις] 목적.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127555,7 +127555,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "어구나 절을 긴밀하게 병렬 연결하는 전접 접속사이다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -127566,7 +127566,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "indeed / now",
     "syntax": "[고정] 이제 기능어.",
-    "background": "직전 어구나 절의 시점·확실성을 강조하는 소사이다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -127600,7 +127600,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -127679,7 +127679,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -127735,7 +127735,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τὸ χρηστήριον] 목적.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127757,7 +127757,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "어구나 절을 긴밀하게 병렬 연결하는 전접 접속사이다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -127780,7 +127780,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τὴν ἀρχήν] 목적.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127836,7 +127836,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -127920,7 +127920,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "he",
     "syntax": "[NP ὁ δὲ] 주어.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -127931,7 +127931,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and / but",
     "syntax": "[고정] 접속 δέ.",
-    "background": "서사를 다음 동작이나 대조적 상황으로 전환하는 후치 접속사이다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -128010,7 +128010,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τὸν Κροῖσόν] 목적.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -128032,7 +128032,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "어구나 절을 긴밀하게 병렬 연결하는 전접 접속사이다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -128043,7 +128043,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "안에",
     "gloss_en": "in / among",
     "syntax": "[고정] 안에 기능어.",
-    "background": "여격과 결합해 정지된 공간적 위치나 범위를 지정하는 전치사이다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -128077,7 +128077,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[고정] 그리고 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -128154,7 +128154,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "안에",
     "gloss_en": "in / among",
     "syntax": "[고정] 안에 기능어.",
-    "background": "여격과 결합해 정지된 공간적 위치나 범위를 지정하는 전치사이다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -128199,7 +128199,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "indeed / now",
     "syntax": "[고정] 이제 기능어.",
-    "background": "직전 어구나 절의 시점·확실성을 강조하는 소사이다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -128266,7 +128266,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이든",
     "gloss_en": "indeed / now",
     "syntax": "[고정] 이든 기능어.",
-    "background": "직전 어구나 절의 시점·확실성을 강조하는 소사이다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -128288,7 +128288,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또는",
     "gloss_en": "and",
     "syntax": "[고정] 또는 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -128345,7 +128345,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또는",
     "gloss_en": "and",
     "syntax": "[고정] 또는 기능어.",
-    "background": "앞뒤 구나 절을 대등하게 연결하는 기본 접속사이다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -128368,7 +128368,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τὸν Κροῖσον] 목적.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -128458,7 +128458,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[NP τὴν πυρήν] 목적.",
-    "background": "그 관련 어휘.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132339,7 +132339,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP γῆν]] γῆν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132384,7 +132384,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 대신",
     "gloss_en": "instead of",
     "syntax": "[PP [P ἀντὶ] [NP φίλου]] 전치사구를 이끌며 지배어는 φίλου다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *h₂anti('~의 앞에, 맞서서', e급 어간, 후두음 *h₂ 포함)에서 유래하며, 공간적 대면 관계가 추상적 교체 관계로 의미 전이를 겪었다. 산스크리트어 anti('~의 앞에서') 및 라틴어 ante('~의 앞에')와 엄격한 동계어 관계를 이룬다. Beekes(EDG)는 이 형태가 인도유럽어족의 전형적인 전치사·부사 겸용 어근임을 확인한다. 현대 그리스어에서는 파생어들(예: αντί로 시작하는 복합어들)이나 대립을 뜻하는 숙어적 표현 속에 그 어원적 흔적이 남아 있다."
    },
    {
@@ -132406,7 +132406,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "나에게",
     "gloss_en": "to me",
     "syntax": "[VP [V καταστῆναι] [OBL ἐμοὶ]] καταστῆναι에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132429,7 +132429,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그는",
     "gloss_en": "the",
     "syntax": "[TP [DP ὁ] [VP εἶπε]] εἶπε의 주어다.",
-    "background": "크로이소스를 가리킨다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132440,7 +132440,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -132485,7 +132485,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "저는",
     "gloss_en": "I",
     "syntax": "[TP [DP ἐγὼ] [VP ἔπρηξα]] ἔπρηξα의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132519,7 +132519,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP εὐδαιμονίῃ]] εὐδαιμονίῃ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132530,7 +132530,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신의",
     "gloss_en": "your",
     "syntax": "[NP [ADJUNCT σῇ] [HEAD εὐδαιμονίῃ]] 성·수·격을 맞춰 εὐδαιμονίῃ을(를) 꾸민다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 2인칭 소유 형용사 재구형 *two-yo-s(영급 어간 *tw-에 파생 접미사 *-yo- 결합)에서 유래하였다. 그리스어 음운 변화 과정에서 어두의 음절성 원시 자음군 *tw-가 쉿소리 *s-로 바뀌고, 모음 간 약화 및 축약을 거쳐 단모음화되었다. Beekes(EDG)는 라틴어 tuus, 산스크리트어 tvíya-, 고대 로망스어 반사형(스페인어 tuyo, 포르투갈어 teu)의 동계 형태들과 함께 이 형태를 인도유럽조어 2인칭 대명사 어근 *te-/*twe-의 직접적 반영으로 본다. 현대 그리스어에서는 2인칭 소유 대명사 체계가 현대식 σος, σου 등으로 재편되었으나, 고전 소유 형용사의 굴절 틀은 호메로스 문법의 핵심적 특성으로 남아 있다."
    },
    {
@@ -132541,7 +132541,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편으로는",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -132563,7 +132563,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP κακοδαιμονίῃ]] κακοδαιμονίῃ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132574,7 +132574,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "나 자신의",
     "gloss_en": "my own",
     "syntax": "[NP [DP ἐμεωυτοῦ] [HEAD κακοδαιμονίῃ]] κακοδαιμονίῃ에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐμέ와 αὐτόν이 축약된 재귀형이다. 이오니아는 ἐμεωυτόν, 아티카는 ἐμαυτόν이다. 1인칭 어근은 PIE *h₁me-다. 현대 그리스어 εμαυτόν(문어)에 남아 있다(Beekes, EDG s.v. ἑαυτοῦ)."
    },
    {
@@ -132585,7 +132585,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "반면",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -132618,7 +132618,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -132629,7 +132629,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 일들의",
     "gloss_en": "these matters",
     "syntax": "[NP [DP τούτων] [HEAD αἴτιος]] αἴτιος에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -132652,7 +132652,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP θεὸς]] θεὸς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132697,7 +132697,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "나를",
     "gloss_en": "me",
     "syntax": "[VP [V ἐπαείρας] [OBJ ἐμὲ]] ἐπαείρας의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132737,7 +132737,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -132838,7 +132838,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 안에서는",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP τῇ]] 전치사구를 이끌며 지배어는 τῇ다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -132849,7 +132849,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -132860,7 +132860,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -132882,7 +132882,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~들이",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP παῖδες]] παῖδες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132904,7 +132904,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP πατέρας]] πατέρας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -132938,7 +132938,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 안에서는",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP τῷ]] 전치사구를 이끌며 지배어는 τῷ다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -132949,7 +132949,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -132971,7 +132971,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~들이",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP πατέρες]] πατέρες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -133015,7 +133015,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλὰ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -133026,7 +133026,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 일은",
     "gloss_en": "these things",
     "syntax": "[TP [DP ταῦτα] [VP γενέσθαι]] γενέσθαι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -133122,7 +133122,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -133167,7 +133167,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -133213,7 +133213,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -133246,7 +133246,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -133268,7 +133268,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 가운데",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP προμηθίῃ]] 전치사구를 이끌며 지배어는 προμηθίῃ다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -133325,7 +133325,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -133348,7 +133348,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -133370,7 +133370,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -133522,7 +133522,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -133545,7 +133545,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -133556,7 +133556,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -133579,7 +133579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP Πέρσας]] Πέρσας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -133602,7 +133602,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἄστυ]] ἄστυ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -133613,7 +133613,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Λυδῶν]] Λυδῶν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -133715,7 +133715,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP σὲ]] 전치사구를 이끌며 뒤의 σὲ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -133726,7 +133726,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신께",
     "gloss_en": "you",
     "syntax": "[PP [P πρὸς] [NP σὲ]] 전치사 πρὸς의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -133737,7 +133737,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것들을",
     "gloss_en": "the things",
     "syntax": "[VP [V λέγειν] [OBJ τὰ]] λέγειν의 직접목적어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -133795,7 +133795,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 안에서",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP παρεόντι]] 전치사구를 이끌며 뒤의 παρεόντι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -133806,7 +133806,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP παρεόντι]] παρεόντι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -133852,7 +133852,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δέ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -133863,7 +133863,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "him",
     "syntax": "[VP [V ἐκέλευε] [OBJ μιν]] ἐκέλευε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "호메로스 및 이오니아·도리스 방언의 3인칭 대격 대명사 μιν은 PIE 지시대명사/인칭대명사 어근 *me- / *mi- (혹은 지시어근 *i-에 대격 자음 *m-이 결합한 형태)에서 유래한 것으로 재구된다. 고대 아베스타어 im('이것을'), 고대 페르시아어 imam('이 사람을'), 라틴어 is/id의 대격 형태 등과 인도유럽어 대명사 어근 차원에서 동계 관계를 맺는다. Chantraine(DELG)과 Beekes(EDG)는 μιν이 아르카도-키프로스 방언 및 이오니아 방언 특유의 쇄클리틱 대격 형태로, 아티카 방언의 αὐτόν/νιν에 대응하는 서사시 고형(archaic form)이라고 설명한다. 현대 그리스어 일상어에서는 이 형태가 완벽히 소멸하고 현대 3인칭 대명사 τον/την/το 체계로 대체되었으나, 고전 문헌학 연구에서 서사시 전승의 방언적 기층을 증명하는 결정적 지표어로 남아 있다."
    },
    {
@@ -133910,7 +133910,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것은",
     "gloss_en": "what",
     "syntax": "[VP [V λέγειν] [OBJ ὅ]] λέγειν의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *s-yo- (지시 대명사 어근)와 *kʷi- (의문 대명사 어근)의 결합으로 형성되었다. Beekes(EDG)는 이 형태가 후두음이론상 *kʷi-의 영급(zero-grade) 어간에 접미사 -ti-가 결합한 것으로 보며, 그리스어 내부에서 ὅς와 τίς의 의미가 융합된 결과로 분석한다. 호메로스 방언에서 나타나는 -σσ-는 치조음군 *ty가 구개음화된 결과로, 아티카 방언의 -ττ-와 대응하는 음운 변화를 보여준다. 현대 그리스어에서는 ὅ,τι(무엇이든)라는 형태로 그 흔적이 남아 있으며, 고전어의 관계대명사 체계가 현대어의 복합 관계사로 진화했음을 보여주는 대표적 사례다."
    },
    {
@@ -133921,7 +133921,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "무엇이든",
     "gloss_en": "something",
     "syntax": "[VP [V βούλοιτο] [OBJ τι]] βούλοιτο의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -133944,7 +133944,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그는",
     "gloss_en": "the",
     "syntax": "[TP [DP ὁ] [VP εἰρώτα]] εἰρώτα의 주어다.",
-    "background": "크로이소스를 가리킨다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -133955,7 +133955,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -133966,7 +133966,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "himself",
     "syntax": "[VP [V εἰρώτα] [OBJ αὐτὸν]] εἰρώτα의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -134018,7 +134018,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP ὅμιλος]] ὅμιλος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134051,7 +134051,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "무엇을",
     "gloss_en": "what",
     "syntax": "[VP [V ἐργάζεται] [OBJ τί]] ἐργάζεται의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134062,7 +134062,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들을",
     "gloss_en": "these things",
     "syntax": "[NP [ADJUNCT ταῦτα] [HEAD τί]] τί에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -134107,7 +134107,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그는",
     "gloss_en": "the",
     "syntax": "[TP [DP ὁ] [VP εἶπε]] εἶπε의 주어다.",
-    "background": "퀴로스를 가리킨다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134118,7 +134118,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134152,7 +134152,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -134163,7 +134163,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP πόλιν]] πόλιν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134197,7 +134197,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -134219,7 +134219,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP χρήματα]] χρήματα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134230,7 +134230,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신의",
     "gloss_en": "your",
     "syntax": "[NP [ADJUNCT σὰ] [HEAD χρήματα]] χρήματα에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 2인칭 소유 형용사 재구형 *two-yo-s(영급 어간 *tw-에 파생 접미사 *-yo- 결합)에서 유래하였다. 그리스어 음운 변화 과정에서 어두의 음절성 원시 자음군 *tw-가 쉿소리 *s-로 바뀌고, 모음 간 약화 및 축약을 거쳐 단모음화되었다. Beekes(EDG)는 라틴어 tuus, 산스크리트어 tvíya-, 고대 로망스어 반사형(스페인어 tuyo, 포르투갈어 teu)의 동계 형태들과 함께 이 형태를 인도유럽조어 2인칭 대명사 어근 *te-/*twe-의 직접적 반영으로 본다. 현대 그리스어에서는 2인칭 소유 대명사 체계가 현대식 σος, σου 등으로 재편되었으나, 고전 소유 형용사의 굴절 틀은 호메로스 문법의 핵심적 특성으로 남아 있다."
    },
    {
@@ -134264,7 +134264,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134287,7 +134287,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니다",
     "gloss_en": "neither",
     "syntax": "[CP [C οὔτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -134309,7 +134309,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP πόλιν]] πόλιν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134331,7 +134331,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니다",
     "gloss_en": "neither",
     "syntax": "[CP [C οὔτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -134353,7 +134353,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP χρήματα]] χρήματα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134364,7 +134364,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "나의",
     "gloss_en": "my",
     "syntax": "[NP [ADJUNCT ἐμὰ] [HEAD χρήματα]] χρήματα에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *h₁me-('나', 대격 어간)에서 파생된 형용사형으로, Chantraine(DELG)은 이를 1인칭 단수 대명사 *h₁eǵ-의 변형과 연결한다. 라틴어 meus('나의')와 어원적으로 동계이며, PIE 어근 *h₁me-가 그리스어에서 소유 형용사로 분화되는 과정을 보여준다. 고대 그리스어에서 이 형태는 격변화에 따라 어미가 변하며, 현대 그리스어에서는 소유 대명사 ἐμός이 여전히 사용되나 격변화는 상당히 간소화되었다. Beekes(EDG)는 이 형태가 초기 그리스어의 대명사 체계 확립 과정에서 중요한 위치를 차지한다고 설명한다."
    },
    {
@@ -134387,7 +134387,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "아무것도",
     "gloss_en": "no one, nothing",
     "syntax": "[TP [DP οὐδὲν]] 이 절의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "οὐ('아니')와 δέ('그리고')와 ἕν('하나')의 합성어로, PIE 부정어 *ne('아니')와 수사 *oi-no-('하나')에서 유래한다. Beekes(EDG)는 이 단어가 그리스어의 부정 표현 체계에서 가장 강력한 강조를 나타내는 어휘임을 지적한다. Chantraine(DELG)은 이 단어가 호메로스 서사시에서 부정의 의미를 강조하는 데 필수적인 어휘임을 강조한다. 현대 그리스어의 οὐδέν('아무것도 아님')으로 그 형태와 의미가 그대로 계승되었다."
    },
    {
@@ -134398,7 +134398,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134409,7 +134409,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "내게는",
     "gloss_en": "to me",
     "syntax": "[VP [OBL ἐμοὶ]] 서술에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134431,7 +134431,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들 중",
     "gloss_en": "these matters",
     "syntax": "[NP [DP τούτων] [HEAD οὐδὲν]] οὐδὲν에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -134453,7 +134453,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "오히려",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλὰ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -134476,7 +134476,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -134487,7 +134487,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -134510,7 +134510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP σά]] σά에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134549,7 +134549,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134583,7 +134583,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~것들이",
     "gloss_en": "the things",
     "syntax": "[TP [DP τὰ] [VP ἐγένετο]] ἐγένετο의 주어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134629,7 +134629,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러고는",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134640,7 +134640,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP ἄλλους]] ἄλλους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134685,7 +134685,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것",
     "gloss_en": "what",
     "syntax": "[VP [V ἐνορῴη] [OBJ ὅ]] ἐνορῴη의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *s-yo- (지시 대명사 어근)와 *kʷi- (의문 대명사 어근)의 결합으로 형성되었다. Beekes(EDG)는 이 형태가 후두음이론상 *kʷi-의 영급(zero-grade) 어간에 접미사 -ti-가 결합한 것으로 보며, 그리스어 내부에서 ὅς와 τίς의 의미가 융합된 결과로 분석한다. 호메로스 방언에서 나타나는 -σσ-는 치조음군 *ty가 구개음화된 결과로, 아티카 방언의 -ττ-와 대응하는 음운 변화를 보여준다. 현대 그리스어에서는 ὅ,τι(무엇이든)라는 형태로 그 흔적이 남아 있으며, 고전어의 관계대명사 체계가 현대어의 복합 관계사로 진화했음을 보여주는 대표적 사례다."
    },
    {
@@ -134696,7 +134696,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "무엇이든",
     "gloss_en": "something",
     "syntax": "[VP [V ἐνορῴη] [OBJ τι]] ἐνορῴη의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134730,7 +134730,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 안에서",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP ποιευμένοισι]] 전치사구를 이끌며 뒤의 ποιευμένοισι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -134741,7 +134741,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῖσι] [NP ποιευμένοισι]] ποιευμένοισι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134764,7 +134764,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그는",
     "gloss_en": "the",
     "syntax": "[TP [DP ὁ] [VP εἶπε]] εἶπε의 주어다.",
-    "background": "크로이소스를 가리킨다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134775,7 +134775,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134809,7 +134809,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "나를",
     "gloss_en": "me",
     "syntax": "[VP [V ἔδωκαν] [OBJ με]] ἔδωκαν의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -134854,7 +134854,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신에게",
     "gloss_en": "for you",
     "syntax": "[VP [V ἔδωκαν] [OBL σοί]] ἔδωκαν에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134877,7 +134877,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "whether",
     "syntax": "[CP [C εἴ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "εἰ는 조건 접속사로 확정된 PIE 재구형이 없다. 지시 어근 *h₁ey-(이, 그렇게)에서 왔다는 설이 있고, 호메로스의 αἰ(αἴ κε)는 같은 소사의 이형으로 본다. 같은 어근을 라틴어 ita(그렇게)와 산스크리트어 itthā́(그렇게)에서 찾는 제안이 있으나 εἰ와의 직접 연결은 확정적이지 않다. 현대 그리스어 αν은 ἐάν(εἰ+ἄν)에서 이어져 ‘만약’을 뜻하고, εἰ는 ει δυνατόν 같은 고정 표현에 남아 있다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -134888,7 +134888,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "무언가를",
     "gloss_en": "something",
     "syntax": "[VP [V ἐνορέω] [OBJ τι]] ἐνορέω의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -134935,7 +134935,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신께",
     "gloss_en": "for you",
     "syntax": "[VP [V σημαίνειν] [OBL σοί]] σημαίνειν에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    }
   ]
@@ -135020,7 +135020,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "if",
     "syntax": "[CP [C ἢν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Beekes(EDG)와 Chantraine(DELG)은 이 단어가 가정법을 이끄는 전형적인 시원(Proto-Greek) 조건 접속사로서 부사적 요소 *ei와 조건 입자 *an의 결합에서 발전했다고 본다. PIE 재구형 *ei('만약')와 *an의 합성 과정에서 음운론적 압축과 모음 연쇄의 축약을 겪었으며, 방언에 따라 ἤν, ἐάν, ἄν 등으로 분화되었다. 인도유럽어족 내에서 직접적인 동계 어형을 넓게 찾기보다는 그리스어군 내부의 통사적 문법화(grammaticalization) 결과물로 형성된 성격이 짙다. 현대 그리스어에서는 조건 접속사 eán 또는 an으로 이어져 여전히 가정문을 구성하는 필수적인 문법 형태소로 기능하고 있다."
    },
    {
@@ -135031,7 +135031,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러므로",
     "gloss_en": "therefore",
     "syntax": "[CP [C ὦν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "어원은 다소 불확실하나, PIE 어근 *h₁eu- (비어있다) 또는 존재 동사 어근 *h₁es-의 분사/부사 파생형 *h₁s-ónt- / *h₁s-wn- (진실로 있는 것)에서 유래했다는 학설이 제기된다. 동계어 가능성으로 히타이트어 a-as-su(좋은, 참된) 또는 라틴어 sunt의 어근 요소가 논의된다. 그리스어 내부에서 명사적/분사적 성질이 소실되고 담화 표지(discourse marker) 및 결론·강조 소사로 문법화(grammaticalization)하는 어휘화 과정을 겪었다. Chantraine(DELG)은 서사시에서 ὡς οὖν, δὴ οὖν 등의 어셈블리로 사용되며 사실의 확정성을 표지하는 담화적 기능을 완성했다고 분석한다. 현대 그리스어에서도 문어체 표현 οὖν 및 대화체 담화 표지 등으로 그 흔적이 통용된다."
    },
    {
@@ -135042,7 +135042,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신이",
     "gloss_en": "you",
     "syntax": "[TP [DP σὺ] [VP περιίδῃς]] περιίδῃς의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -135088,7 +135088,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -135144,7 +135144,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신에게",
     "gloss_en": "to you",
     "syntax": "[VP [V γενέσθαι] [OBL τοὶ]] γενέσθαι에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -135155,7 +135155,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "from, by",
     "syntax": "[PP [P ἐξ] [NP αὐτῶν]] 전치사구를 이끌며 뒤의 αὐτῶν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -135166,7 +135166,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들",
     "gloss_en": "their",
     "syntax": "[PP [P ἐξ] [NP αὐτῶν]] 전치사 ἐξ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -135200,7 +135200,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 자는",
     "gloss_en": "which",
     "syntax": "[TP [DP ὃς] [VP κατάσχῃ]] κατάσχῃ의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -135211,7 +135211,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~든",
     "gloss_en": "would",
     "syntax": "[CP [C ἂν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -135222,7 +135222,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들 중",
     "gloss_en": "their",
     "syntax": "[NP [DP αὐτῶν] [HEAD πλεῖστα]] πλεῖστα에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -135256,7 +135256,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그 사람을",
     "gloss_en": "that",
     "syntax": "[VP [V προσδέκεσθαί] [OBJ τοῦτον]] προσδέκεσθαί의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -135279,7 +135279,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신에게",
     "gloss_en": "by you",
     "syntax": "[VP [V ἐπαναστησόμενον] [OBL τοι]] ἐπαναστησόμενον에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -135313,7 +135313,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러니",
     "gloss_en": "therefore",
     "syntax": "[CP [C ὦν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "어원은 다소 불확실하나, PIE 어근 *h₁eu- (비어있다) 또는 존재 동사 어근 *h₁es-의 분사/부사 파생형 *h₁s-ónt- / *h₁s-wn- (진실로 있는 것)에서 유래했다는 학설이 제기된다. 동계어 가능성으로 히타이트어 a-as-su(좋은, 참된) 또는 라틴어 sunt의 어근 요소가 논의된다. 그리스어 내부에서 명사적/분사적 성질이 소실되고 담화 표지(discourse marker) 및 결론·강조 소사로 문법화(grammaticalization)하는 어휘화 과정을 겪었다. Chantraine(DELG)은 서사시에서 ὡς οὖν, δὴ οὖν 등의 어셈블리로 사용되며 사실의 확정성을 표지하는 담화적 기능을 완성했다고 분석한다. 현대 그리스어에서도 문어체 표현 οὖν 및 대화체 담화 표지 등으로 그 흔적이 통용된다."
    },
    {
@@ -135347,7 +135347,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "whether",
     "syntax": "[CP [C εἲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "εἰ는 조건 접속사로 확정된 PIE 재구형이 없다. 지시 어근 *h₁ey-(이, 그렇게)에서 왔다는 설이 있고, 호메로스의 αἰ(αἴ κε)는 같은 소사의 이형으로 본다. 같은 어근을 라틴어 ita(그렇게)와 산스크리트어 itthā́(그렇게)에서 찾는 제안이 있으나 εἰ와의 직접 연결은 확정적이지 않다. 현대 그리스어 αν은 ἐάν(εἰ+ἄν)에서 이어져 ‘만약’을 뜻하고, εἰ는 ει δυνατόν 같은 고정 표현에 남아 있다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -135358,7 +135358,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신에게",
     "gloss_en": "by you",
     "syntax": "[VP [V ἀρέσκει] [OBL τοι]] ἀρέσκει에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -135381,7 +135381,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~것이",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP ἐγὼ]] ἐγὼ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -135392,7 +135392,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "내가",
     "gloss_en": "I",
     "syntax": "[TP [DP ἐγὼ] [VP λέγω]] λέγω의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -135433,7 +135433,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP δορυφόρων]] δορυφόρων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -135455,7 +135455,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP πύλῃσι]] 전치사구를 이끌며 뒤의 πύλῃσι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -135477,7 +135477,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "with the",
     "syntax": "[DP [D τῇσι] [NP πύλῃσι]] πύλῃσι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -135533,7 +135533,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP ἐκφέροντας]] 전치사구를 이끌며 뒤의 ἐκφέροντας에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -135544,7 +135544,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP ἐκφέροντας]] ἐκφέροντας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -135567,7 +135567,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP χρήματα]] χρήματα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -135658,7 +135658,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP Διί]] Διί에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -135680,7 +135680,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -135691,7 +135691,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신은",
     "gloss_en": "you",
     "syntax": "[TP [DP σύ] [VP ἀπεχθήσεαι]] ἀπεχθήσεαι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -135702,7 +135702,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "both",
     "syntax": "[CP [C τέ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -135770,7 +135770,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP χρήματα]] χρήματα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -135792,7 +135792,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -135803,7 +135803,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들은",
     "gloss_en": "those",
     "syntax": "[TP [DP ἐκεῖνοι] [VP προήσουσι]] προήσουσι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)는 이 단어를 PIE 지시 어근 *ḱe-/*ḱi-('이것')와 원칭 부사 어근 *eno-/*ono-('저것')가 결합한 형태인 *ḱe-eno-에서 유래한 것으로 본다. 그리스어 내부에서 어두 모음 접두화(prothesis)가 일어나 ἐκεῖνος가 되었으며, 호메로스 및 아티카 시문학에서는 어두 모음이 탈락한 κεῖνος 형태도 빈번히 교차 사용된다. 라틴어 cis('이쪽에') 및 고대 교회 슬라브어 onъ('저것') 등과 어원적으로 통상 대응한다. 현대 그리스어에서는 지시대명사 εκείνος(ekeinos)로 발전하여 '저것, 저 사람'이라는 원칭 지시 용법으로 계속 사용된다."
    },
    {
@@ -135838,7 +135838,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신이",
     "gloss_en": "you",
     "syntax": "[TP [DP σε] [VP ποιέειν]] ποιέειν의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -136382,7 +136382,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -136439,7 +136439,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "제게",
     "gloss_en": "me",
     "syntax": "[VP [V ἐάσας] [OBJ με]] ἐάσας의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -136473,7 +136473,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP θεὸν]] θεὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -136495,7 +136495,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Ἑλλήνων]] Ἑλλήνων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -136517,7 +136517,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 그 (신)",
     "gloss_en": "the",
     "syntax": "[VP [V ἐτίμησα] [OBJ τὸν]] ἐτίμησα의 직접목적어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -136528,7 +136528,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "내가",
     "gloss_en": "I",
     "syntax": "[TP [DP ἐγὼ] [VP ἐτίμησα]] ἐτίμησα의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -136597,7 +136597,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "as follows",
     "syntax": "[NP [ADJUNCT τάσδε] [HEAD πέδας]] πέδας에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 지시 대명사간 어근 *to-에 강조형 접미사 *-de가 결합한 형태이며, 원시인도유럽어의 원격/근격 지시 체계에 기원한다. Chantraine(DELG)은 이 지시사가 호메로스 시기부터 이미 관사적 용법과 대명사적 용법을 동시에 지니며 고대 그리스어 지시 체계의 축을 이뤘다고 설명한다. 동계어로 산스크리트어 tád('그것'), 고대 영어 þæt('that') 등이 있으며, 게르만어파와 그리스어 사이의 지시사 격변화 및 접미사 결합 양상을 잘 보여준다. 현대 그리스어의 지시사 체계에도 이 고대 지시 대명사의 파생 형태들이 다양한 통사적 환경에서 잔존해 있다."
    },
    {
@@ -136608,7 +136608,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὰς] [NP πέδας]] πέδας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -136653,7 +136653,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP ποιεῦντας]] ποιεῦντας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -136710,7 +136710,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "to himself",
     "syntax": "[VP [V ἐστί] [OBL οἱ]] ἐστί에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -136732,7 +136732,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -136755,7 +136755,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것",
     "gloss_en": "what",
     "syntax": "[VP [V εἴρετο] [OBJ ὅ]] εἴρετο의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *s-yo- (지시 대명사 어근)와 *kʷi- (의문 대명사 어근)의 결합으로 형성되었다. Beekes(EDG)는 이 형태가 후두음이론상 *kʷi-의 영급(zero-grade) 어간에 접미사 -ti-가 결합한 것으로 보며, 그리스어 내부에서 ὅς와 τίς의 의미가 융합된 결과로 분석한다. 호메로스 방언에서 나타나는 -σσ-는 치조음군 *ty가 구개음화된 결과로, 아티카 방언의 -ττ-와 대응하는 음운 변화를 보여준다. 현대 그리스어에서는 ὅ,τι(무엇이든)라는 형태로 그 흔적이 남아 있으며, 고전어의 관계대명사 체계가 현대어의 복합 관계사로 진화했음을 보여주는 대표적 사례다."
    },
    {
@@ -136766,7 +136766,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "무엇을",
     "gloss_en": "something",
     "syntax": "[VP [V ἐπηγορέων] [OBJ τι]] ἐπηγορέων의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -136777,7 +136777,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그가",
     "gloss_en": "the",
     "syntax": "[TP [DP οἱ] [VP παραιτέοιτο]] παραιτέοιτο의 주어다.",
-    "background": "크로이소스를 가리킨다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -136788,7 +136788,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것을",
     "gloss_en": "this",
     "syntax": "[VP [V παραιτέοιτο] [OBJ τοῦτο]] παραιτέοιτο의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -138614,7 +138614,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -138647,7 +138647,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이라면",
     "gloss_en": "would",
     "syntax": "[XP [HEAD γένοιτο] [ADJUNCT ἂν]] γένοιτο의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -138658,7 +138658,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "according to",
     "syntax": "[PP [P κατὰ] [NP παῖδας]] 전치사구를 이끌며 뒤의 παῖδας에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -138669,7 +138669,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP παῖδας]] παῖδας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -138691,7 +138691,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP Κροίσου]] Κροίσου에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -138725,7 +138725,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP πάθος]] πάθος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -138758,7 +138758,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -138780,7 +138780,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "in",
     "syntax": "[PP [P κατʼ] [NP Κροῖσον]] 전치사구를 이끌며 뒤의 Κροῖσον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -138791,7 +138791,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "himself",
     "syntax": "[NP [ADJUNCT αὐτὸν] [HEAD Κροῖσον]] Κροῖσον에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -138835,7 +138835,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -138898,7 +138898,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -138944,7 +138944,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -138955,7 +138955,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -138978,7 +138978,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "to himself",
     "syntax": "[VP [V ἐχαρίσατό] [OBL οἱ]] ἐχαρίσατό에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -139000,7 +139000,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -139034,7 +139034,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP ἅλωσιν]] ἅλωσιν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139067,7 +139067,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -139078,7 +139078,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것을",
     "gloss_en": "this",
     "syntax": "[VP [V ἐπιστάσθω] [OBJ τοῦτο]] ἐπιστάσθω의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -139112,7 +139112,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~임을",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP ἁλοὺς]] ἁλοὺς(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -139134,7 +139134,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "[NP [ADJUNCT τοῖσι] [HEAD ἔτεσι]] ἔτεσι에 성·수·격을 맞춘 수식어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139156,7 +139156,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "to these",
     "syntax": "[NP [ADJUNCT τούτοισι] [HEAD ἔτεσι]] ἔτεσι에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -139179,7 +139179,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP πεπρωμένης]] πεπρωμένης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139213,7 +139213,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -139224,7 +139224,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들 중",
     "gloss_en": "these matters",
     "syntax": "[XP [HEAD δευτέρα] [DP τούτων]] δευτέρα에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -139247,7 +139247,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그를",
     "gloss_en": "him",
     "syntax": "[VP [V ἐπήρκεσε] [OBL αὐτῷ]] ἐπήρκεσε에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -139287,7 +139287,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -139298,7 +139298,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP μαντήιον]] μαντήιον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139320,7 +139320,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP μαντήιον]] μαντήιον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139400,7 +139400,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -139411,7 +139411,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "to himself",
     "syntax": "[VP [V προηγόρευε] [OBL οἱ]] προηγόρευε에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -139433,7 +139433,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "if",
     "syntax": "[CP [C ἢν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Beekes(EDG)와 Chantraine(DELG)은 이 단어가 가정법을 이끄는 전형적인 시원(Proto-Greek) 조건 접속사로서 부사적 요소 *ei와 조건 입자 *an의 결합에서 발전했다고 본다. PIE 재구형 *ei('만약')와 *an의 합성 과정에서 음운론적 압축과 모음 연쇄의 축약을 겪었으며, 방언에 따라 ἤν, ἐάν, ἄν 등으로 분화되었다. 인도유럽어족 내에서 직접적인 동계 어형을 넓게 찾기보다는 그리스어군 내부의 통사적 문법화(grammaticalization) 결과물로 형성된 성격이 짙다. 현대 그리스어에서는 조건 접속사 eán 또는 an으로 이어져 여전히 가정문을 구성하는 필수적인 문법 형태소로 기능하고 있다."
    },
    {
@@ -139456,7 +139456,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 향해",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP Πέρσας]] 전치사구를 이끌며 뒤의 Πέρσας에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -139500,7 +139500,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그가",
     "gloss_en": "himself",
     "syntax": "[TP [DP αὐτὸν] [VP καταλύσειν]] καταλύσειν의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -139523,7 +139523,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 자는",
     "gloss_en": "the",
     "syntax": "[TP [DP τὸν] [VP ἐπειρέσθαι]] ἐπειρέσθαι의 주어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139534,7 +139534,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -139545,7 +139545,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 대해",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP ταῦτα]] 전치사구를 이끌며 뒤의 ταῦτα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -139556,7 +139556,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들",
     "gloss_en": "these things",
     "syntax": "[PP [P πρὸς] [NP ταῦτα]] 전치사 πρὸς의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -139649,7 +139649,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP ἀρχήν]] ἀρχήν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139660,7 +139660,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기 자신의",
     "gloss_en": "his own",
     "syntax": "[NP [DP ἑωυτοῦ] [HEAD ἀρχήν]] ἀρχήν에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἕ(3인칭 재귀)와 αὐτός의 융합이다. PIE *swe-('자신')로 라틴어 sē가 동계어다. '자기 자신을'이 뜻이다. 현대 그리스어 εαυτός에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -139671,7 +139671,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "아니면",
     "gloss_en": "or",
     "syntax": "[CP [C ἢ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἤ(또는, ~보다)는 확정된 PIE 재구형이 없는 접속사로, 호메로스의 ἠέ와 같은 계열이다. ἦ(참으로, 의문)와는 악센트와 뜻이 다른 별개 단어다. ‘또는’의 뜻과 비교급 뒤 ‘~보다’의 뜻을 한 단어가 맡는 것은 그리스어 안의 용법 발달이다. 다른 인도유럽어에서 분명한 동계어는 제시하기 어렵고, 현대 그리스어 ή(또는)가 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -139682,7 +139682,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP ἀρχήν]] ἀρχήν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139750,7 +139750,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -139761,7 +139761,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ῥηθὲν]] ῥηθὲν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139807,7 +139807,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기 자신을",
     "gloss_en": "himself",
     "syntax": "[VP [V ἀποφαινέτω] [OBJ ἑωυτὸν]] ἀποφαινέτω의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑο와 αὐτοῦ가 합쳐진 재귀형이다. 앞 요소는 PIE *swe('자기')로 라틴어 sē, 산스크리트어 sva-가 동계어다. 이오니아에서는 융합 모음이 ωυ로 적혔다. 현대 그리스어 εαυτός('자기')에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -139847,7 +139847,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의 (신탁)",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP χρηστηριαζομένῳ]] χρηστηριαζομένῳ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139858,7 +139858,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또한",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -139869,7 +139869,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP τελευταῖον]] τελευταῖον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -139926,7 +139926,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 대해",
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἡμιόνου]] 전치사구를 이끌며 뒤의 ἡμιόνου에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -139959,7 +139959,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것",
     "gloss_en": "this",
     "syntax": "[VP [V συνέλαβε] [OBJ τοῦτο]] συνέλαβε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -139994,7 +139994,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -140005,7 +140005,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD Κῦρος] [ADJUNCT δὴ]] Κῦρος의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -140016,7 +140016,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP Κῦρος]] Κῦρος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -140038,7 +140038,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "this",
     "syntax": "[NP [ADJUNCT οὗτος] [HEAD Κῦρος]] Κῦρος에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -140060,7 +140060,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP ὁμοεθνέων]] 전치사구를 이끌며 뒤의 ὁμοεθνέων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -140071,7 +140071,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -140160,7 +140160,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -142355,7 +142355,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP Πανταλέων]] Πανταλέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -142366,7 +142366,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -142411,7 +142411,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -142444,7 +142444,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -142499,7 +142499,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -142510,7 +142510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -142521,7 +142521,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP γυναικὸς]] 전치사구를 이끌며 뒤의 γυναικὸς에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -142588,7 +142588,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -142599,7 +142599,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "from, by",
     "syntax": "[PP [P ἐξ] [NP Ἰάδος]] 전치사구를 이끌며 뒤의 Ἰάδος에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -142627,7 +142627,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 뒤",
     "gloss_en": "as soon as",
     "syntax": "[CP [C ἐπείτε] [TP δόντος]] δόντος(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "시간절을 연다.",
+    "background": "",
     "etymology": "ἐπεί와 τε의 결합이다. ἐπεί는 ἐπί와 εἰ로 풀이되고 τε는 PIE *kʷe로 라틴어 -que와 같다. 헤로도토스에 특히 잦다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἐπεί)."
    },
    {
@@ -142638,7 +142638,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -142661,7 +142661,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP πατρὸς]] πατρὸς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -142695,7 +142695,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP ἀρχῆς]] ἀρχῆς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -142717,7 +142717,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP Κροῖσος]] Κροῖσος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -142739,7 +142739,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP ἄνθρωπον]] ἄνθρωπον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -142761,7 +142761,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하던 그",
     "gloss_en": "the",
     "syntax": "[NP [ADJUNCT τὸν] [HEAD ἄνθρωπον]] ἄνθρωπον에 성·수·격을 맞춘 수식어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -142784,7 +142784,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 위에",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP κνάφου]] 전치사구를 이끌며 뒤의 κνάφου에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -142830,7 +142830,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP οὐσίην]] οὐσίην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -142841,7 +142841,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -142863,7 +142863,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그의",
     "gloss_en": "he",
     "syntax": "[NP [DP αὐτοῦ] [HEAD οὐσίην]] οὐσίην에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -142930,7 +142930,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP τρόπῳ]] τρόπῳ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -142965,7 +142965,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -142976,7 +142976,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의 것들",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -142999,7 +142999,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -143010,7 +143010,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 관해서는",
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἀναθημάτων]] 전치사구를 이끌며 뒤의 ἀναθημάτων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -143021,7 +143021,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -143043,7 +143043,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 정도만",
     "gloss_en": "this much",
     "syntax": "[TP [VP εἰρήσθω] [PRED τοσαῦτα]] εἰρήσθω의 서술 보어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "지시 형용사 τόσος('그만큼의', < PIE *to-tyo-)와 οὗτος('이')가 결합한 강조 지시 형용사 τοσοῦτος(서사시 이중자음 τοσσοῦτος)다. 라틴어 tot('그만큼 많은'), tantus('그토록 큰'), 산스크리트어 táti('그만큼')와 동계다. 호메로스에서 거리나 크기가 앞선 것과 대등함을 강조할 때 쓰인다. 현대 그리스어 τοσούτος('그토록 많은')로 이어져 남아 있다. (LSJ, Chantraine DELG, Beekes EDG)"
    },
    {
@@ -143333,7 +143333,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -143400,7 +143400,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ἔργων]] ἔργων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143411,7 +143411,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -143444,7 +143444,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -143455,7 +143455,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Βαβυλωνίων]] Βαβυλωνίων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143511,7 +143511,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP Κροίσου]] Κροίσου에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143555,7 +143555,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의 그것의",
     "gloss_en": "the",
     "syntax": "[NP [DP τοῦ] [HEAD κρηπὶς]] κρηπὶς에 걸리는 속격이다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143566,7 +143566,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D ἡ] [NP κρηπὶς]] κρηπὶς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143588,7 +143588,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -143633,7 +143633,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP σῆμα]] σῆμα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143644,7 +143644,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -143655,7 +143655,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "나머지",
     "gloss_en": "other",
     "syntax": "[NP [ADJUNCT ἄλλο] [HEAD σῆμα]] σῆμα에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *al-yo-('다른', e급 어근 *al-)에서 유래하였으며, 어중 자음군 *-ly-의 구구조적 이화 및 이중자음화(gemination)를 거쳐 그리스어 ἄλλος가 되었다. 라틴어 alius('다른'), 라틴어 alter('둘 중 다른 하나'), 고대 영어 elles(현대 영어 else), 고대 아일랜드어 aile 등과 완벽한 동계어 관계를 둔다. Frisk(GEW)와 Chantraine(DELG)은 이 형용사가 타자와의 대립 및 잔여 집단을 지칭하는 Indo-European 어휘층의 공통 형태라고 명시한다. 현대 그리스어 άλλο(allo, '다른 것') 및 현대 영어의 차용어(예: allergy-알레르기, allopathy)에 그 어원이 풍부하게 보존되어 있다."
    },
    {
@@ -143711,7 +143711,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δέ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -143722,7 +143722,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그것을",
     "gloss_en": "him",
     "syntax": "[VP [V ἐξεργάσαντο] [OBJ μιν]] ἐξεργάσαντο의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "호메로스 및 이오니아·도리스 방언의 3인칭 대격 대명사 μιν은 PIE 지시대명사/인칭대명사 어근 *me- / *mi- (혹은 지시어근 *i-에 대격 자음 *m-이 결합한 형태)에서 유래한 것으로 재구된다. 고대 아베스타어 im('이것을'), 고대 페르시아어 imam('이 사람을'), 라틴어 is/id의 대격 형태 등과 인도유럽어 대명사 어근 차원에서 동계 관계를 맺는다. Chantraine(DELG)과 Beekes(EDG)는 μιν이 아르카도-키프로스 방언 및 이오니아 방언 특유의 쇄클리틱 대격 형태로, 아티카 방언의 αὐτόν/νιν에 대응하는 서사시 고형(archaic form)이라고 설명한다. 현대 그리스어 일상어에서는 이 형태가 완벽히 소멸하고 현대 3인칭 대명사 τον/την/το 체계로 대체되었으나, 고전 문헌학 연구에서 서사시 전승의 방언적 기층을 증명하는 결정적 지표어로 남아 있다."
    },
    {
@@ -143733,7 +143733,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP ἄνθρωποι]] ἄνθρωποι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143766,7 +143766,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -143777,7 +143777,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP χειρώνακτες]] χειρώνακτες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143799,7 +143799,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -143810,7 +143810,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D αἱ] [NP παιδίσκαι]] παιδίσκαι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143861,7 +143861,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -143906,7 +143906,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -143917,7 +143917,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~까지",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP ἐμὲ]] 전치사구를 이끌며 뒤의 ἐμὲ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -143951,7 +143951,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 위에",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP σήματος]] 전치사구를 이끌며 뒤의 σήματος에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -143962,7 +143962,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP σήματος]] σήματος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -143995,7 +143995,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καί]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -144006,7 +144006,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그것들에",
     "gloss_en": "to them",
     "syntax": "[VP [V ἐνεκεκόλαπτο] [OBL σφι]] ἐνεκεκόλαπτο에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -144040,7 +144040,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 바를",
     "gloss_en": "the things",
     "syntax": "[VP [V ἐνεκεκόλαπτο] [OBJ τὰ]] ἐνεκεκόλαπτο의 직접목적어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144074,7 +144074,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -144109,7 +144109,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἔργον]] ἔργον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144120,7 +144120,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP παιδισκέων]] παιδισκέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144182,7 +144182,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP δήμου]] δήμου에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144193,7 +144193,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -144204,7 +144204,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "실제로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD τοῦ] [ADJUNCT δὴ]] τοῦ의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -144237,7 +144237,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D αἱ] [NP θυγατέρες]] θυγατέρες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144294,7 +144294,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신들의",
     "gloss_en": "to themselves",
     "syntax": "[VP [V φερνάς] [OBL σφίσι]] φερνάς에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -144316,7 +144316,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~까지",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP τοῦτο]] 전치사구를 이끌며 뒤의 τοῦτο에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -144327,7 +144327,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그때",
     "gloss_en": "he",
     "syntax": "[PP [P ἐς] [NP ὃ]] 전치사 ἐς의 지배를 받는다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144338,7 +144338,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~할",
     "gloss_en": "would",
     "syntax": "[TP [VP ἂν]] 이 절의 정동사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -144361,7 +144361,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 일을",
     "gloss_en": "this",
     "syntax": "[VP [V ποιέουσαι] [OBJ τοῦτο]] ποιέουσαι의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -144396,7 +144396,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -144435,7 +144435,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ἡ] [NP περίοδος]] περίοδος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144446,7 +144446,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -144457,7 +144457,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "실로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD περίοδος] [ADJUNCT δὴ]] περίοδος의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -144479,7 +144479,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP σήματός]] σήματός에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144535,7 +144535,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -144568,7 +144568,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP εὖρος]] εὖρος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144579,7 +144579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -144635,7 +144635,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -144668,7 +144668,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -144691,7 +144691,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP σήματος]] σήματος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144724,7 +144724,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그것을",
     "gloss_en": "the",
     "syntax": "[VP [V εἶναι] [OBJ τὴν]] εἶναι의 직접목적어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -144793,7 +144793,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -144804,7 +144804,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것은",
     "gloss_en": "that one",
     "syntax": "[TP [DP αὕτη]] 이 절의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -144826,7 +144826,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것은",
     "gloss_en": "this",
     "syntax": "[TP [DP τοῦτο] [VP ἐστί]] ἐστί의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -144837,7 +144837,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -144848,7 +144848,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "실로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD τοιοῦτο] [ADJUNCT δὴ]] τοιοῦτο의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -145264,7 +145264,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -145275,7 +145275,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 자신들이",
     "gloss_en": "they themselves",
     "syntax": "[NP [ADJUNCT αὐτοὶ] [HEAD Λυδοὶ]] Λυδοὶ에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -145297,7 +145297,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또한",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -145308,7 +145308,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὰς] [NP παιγνίας]] παιγνίας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -145330,7 +145330,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "the",
     "syntax": "[DP [D τὰς] [NP παιγνίας]] παιγνίας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -145352,7 +145352,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신들에게",
     "gloss_en": "to themselves",
     "syntax": "[VP [V κατεστεώσας] [OBL σφίσι]] κατεστεώσας에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -145363,7 +145363,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -145374,7 +145374,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -145408,7 +145408,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기들의",
     "gloss_en": "of their own",
     "syntax": "[NP [DP ἑωυτῶν] [HEAD ἐξεύρημα]] ἐξεύρημα에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἕ(3인칭 재귀)와 αὐτός의 융합이다. PIE *swe-('자신')로 라틴어 sē가 동계어다. '자기 자신을'이 뜻이다. 현대 그리스어 εαυτός에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -145453,7 +145453,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -145475,7 +145475,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -145498,7 +145498,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "to the court of",
     "syntax": "[PP [P παρὰ] [NP σφίσι]] 전치사구를 이끌며 뒤의 σφίσι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -145509,7 +145509,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신들",
     "gloss_en": "to themselves",
     "syntax": "[PP [P παρὰ] [NP σφίσι]] 전치사 παρὰ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -145532,7 +145532,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -145577,7 +145577,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 관해",
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP αὐτῶν]] 전치사구를 이끌며 뒤의 αὐτῶν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -145588,7 +145588,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그것들",
     "gloss_en": "their",
     "syntax": "[PP [P περὶ] [NP αὐτῶν]] 전치사 περὶ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -146314,7 +146314,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -146336,7 +146336,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 대해",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP λιμὸν]] 전치사구를 이끌며 뒤의 λιμὸν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -146347,7 +146347,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP λιμὸν]] λιμὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -146381,7 +146381,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP τῶν]] τῶν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -146392,7 +146392,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -146414,7 +146414,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ἡμερέων]] ἡμερέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -146459,7 +146459,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하도록",
     "gloss_en": "so that",
     "syntax": "[CP [C ἵνα] [TP ζητέοιεν]] ζητέοιεν(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 선그리스어(Pre-Greek) 기층에서 유래했을 가능성이 높으며, PIE 재구형을 직접 설정하기는 음운론적·형태론적으로 난점이 많다. 호메로스 초기 단계에서는 장소 부사적 의미('거기에, ~하는 곳에')에서 목적·결과의 접속사로 문법화(grammaticalization)되는 과정을 겪었다. 고전 그리스어를 거쳐 코이네 그리스어에 이르러서는 명사절을 이끄는 보문사(complementizer) 기능까지 대폭 확장되는 통사적 변천을 거쳤다. 현대 그리스어의 미래조동사 ἵνα의 축약형인 να에 이르러 문장 구성의 핵심 기능을 오늘날까지 유지하고 있다."
    },
    {
@@ -146470,7 +146470,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ἵνα] [ADJUNCT δὴ]] ἵνα의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -146515,7 +146515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP ἑτέρην]] ἑτέρην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -146526,7 +146526,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -146572,7 +146572,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP παιγνιέων]] παιγνιέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -146628,7 +146628,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 동안",
     "gloss_en": "upon",
     "syntax": "[PP [P ἐπʼ] [NP ἔτεα]] 전치사구를 이끌며 뒤의 ἔτεα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -146690,7 +146690,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하자",
     "gloss_en": "as soon as",
     "syntax": "[CP [C ἐπείτε] [TP ἀνιέναι]] ἀνιέναι(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἐπεί와 τε의 결합이다. ἐπεί는 ἐπί와 εἰ로 풀이되고 τε는 PIE *kʷe로 라틴어 -que와 같다. 헤로도토스에 특히 잦다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἐπεί)."
    },
    {
@@ -146701,7 +146701,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -146735,7 +146735,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP κακὸν]] κακὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -146757,7 +146757,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "오히려",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -146779,7 +146779,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~으로",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ]] 전치사로 뒤의 말을 이끈다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -146824,7 +146824,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "마침내",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD οὕτω] [ADJUNCT δὴ]] οὕτω의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -146835,7 +146835,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP βασιλέα]] βασιλέα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -146857,7 +146857,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들의",
     "gloss_en": "their",
     "syntax": "[NP [DP αὐτῶν] [HEAD βασιλέα]] βασιλέα에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -146936,7 +146936,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν]] 뒤따르는 말에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -146947,7 +146947,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -146958,7 +146958,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 위해",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP μόνῃ]] 전치사구를 이끌며 뒤의 μόνῃ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -146980,7 +146980,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν]] 뒤따르는 말에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -146991,7 +146991,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -147002,7 +147002,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 위해",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP ἐξόδῳ]] 전치사구를 이끌며 뒤의 ἐξόδῳ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -147024,7 +147024,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP χώρης]] 전치사구를 이끌며 뒤의 χώρης에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -147035,7 +147035,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP χώρης]] χώρης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -147057,7 +147057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -147068,7 +147068,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP αὐτοῦ]] 전치사구를 이끌며 뒤의 αὐτοῦ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -147079,7 +147079,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -147090,7 +147090,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP λαγχανούσῃ]] λαγχανούσῃ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -147113,7 +147113,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "거기에",
     "gloss_en": "he",
     "syntax": "[VP [ADJUNCT αὐτοῦ] [HEAD μένειν]] μένειν에 걸리는 부사적 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -147136,7 +147136,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP μοιρέων]] μοιρέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -147169,7 +147169,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP βασιλέα]] βασιλέα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -147203,7 +147203,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP ἀπαλλασσομένῃ]] 전치사구를 이끌며 뒤의 ἀπαλλασσομένῃ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -147214,7 +147214,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -147225,7 +147225,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP ἀπαλλασσομένῃ]] ἀπαλλασσομένῃ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -147248,7 +147248,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP παῖδα]] παῖδα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -147259,7 +147259,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기의",
     "gloss_en": "his own",
     "syntax": "[NP [DP ἑωυτοῦ] [HEAD παῖδα]] παῖδα에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἕ(3인칭 재귀)와 αὐτός의 융합이다. PIE *swe-('자신')로 라틴어 sē가 동계어다. '자기 자신을'이 뜻이다. 현대 그리스어 εαυτός에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -147281,7 +147281,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "by the",
     "syntax": "[VP [V οὔνομα] [OBL τῷ]] οὔνομα에 걸리는 여격이다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -147888,7 +147888,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 대신",
     "gloss_en": "instead of",
     "syntax": "[PP [P ἀντὶ] [NP Λυδῶν]] 전치사구를 이끌며 뒤의 Λυδῶν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *h₂anti('~의 앞에, 맞서서', e급 어간, 후두음 *h₂ 포함)에서 유래하며, 공간적 대면 관계가 추상적 교체 관계로 의미 전이를 겪었다. 산스크리트어 anti('~의 앞에서') 및 라틴어 ante('~의 앞에')와 엄격한 동계어 관계를 이룬다. Beekes(EDG)는 이 형태가 인도유럽어족의 전형적인 전치사·부사 겸용 어근임을 확인한다. 현대 그리스어에서는 파생어들(예: αντί로 시작하는 복합어들)이나 대립을 뜻하는 숙어적 표현 속에 그 어원적 흔적이 남아 있다."
    },
    {
@@ -147899,7 +147899,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -147933,7 +147933,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들 자신을",
     "gloss_en": "they",
     "syntax": "[VP [V μετονομασθῆναι] [OBJ αὐτοὺς]] μετονομασθῆναι의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -147944,7 +147944,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의 (이름)을 따라",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP βασιλέος]] 전치사구를 이끌며 뒤의 βασιλέος에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -147955,7 +147955,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP βασιλέος]] βασιλέος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -147977,7 +147977,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP παιδός]] παιδός에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -147999,7 +147999,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그는",
     "gloss_en": "which",
     "syntax": "[TP [DP ὅς] [VP ἀνήγαγε]] ἀνήγαγε의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -148010,7 +148010,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들을",
     "gloss_en": "they",
     "syntax": "[VP [V ἀνήγαγε] [OBJ σφεας]] ἀνήγαγε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -148033,7 +148033,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP τούτου]] 전치사구를 이끌며 뒤의 τούτου에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -148044,7 +148044,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게서",
     "gloss_en": "this point",
     "syntax": "[PP [P ἐπὶ] [NP τούτου]] 전치사 ἐπὶ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -148055,7 +148055,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP ἐπωνυμίην]] ἐπωνυμίην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148123,7 +148123,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -148134,7 +148134,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ἐδεδούλωντο] [ADJUNCT δὴ]] ἐδεδούλωντο의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -148145,7 +148145,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "by",
     "syntax": "[PP [P ὑπὸ] [NP Πέρσῃσι]] 전치사구를 이끌며 뒤의 Πέρσῃσι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "조인도유럽어(PIE) 재구형 *upó('아래에서 위로, 아래에')에서 유래한 전치사로, 초기 인도유럽어의 시상·위치 부사적 기원을 잘 보여준다. 동계어로는 산스크리트어 upa('~쪽으로, ~아래에'), 라틴어 sub('~아래에', *sup-에서 발생한 음운 이형), 고대 고지 독일어 uf('위에') 등이 관찰되며 이들은 공간 지적 기능을 보존하고 있다. 그리스어 음운 변화 과정에서 어두 후두음 또는 마찰음 *s-가 이탈하면서 기식음(rough breathing) ὑ-로 전착되었고, 뒤따르는 어휘의 거친 기식(ὑπ᾽ Αἴαντος)에 영향받아 모음탈락(elision) 현상이 발생하였다. Frisk(GEW) 및 Chantraine(DELG)은 ὑπό가 하위 공간 지칭에서 격 지배를 통해 비유적 행위자 지목으로 의미 확장된 과정을 입증하며, 현대 라틴어 차용어를 통해 영어 prefix sub- 및 현대 그리스어 전치사 υπό에 그 형태가 선명히 유지되고 있다고 언급한다."
    },
    {
@@ -148197,7 +148197,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -148208,7 +148208,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ἐπιδίζηται] [ADJUNCT δὴ]] ἐπιδίζηται의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -148219,7 +148219,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP λόγος]] λόγος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148252,7 +148252,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP λόγος]] λόγος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148274,7 +148274,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τόν] [NP Κῦρον]] Κῦρον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148285,7 +148285,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -148330,7 +148330,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP ἀρχὴν]] ἀρχὴν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148375,7 +148375,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -148386,7 +148386,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP Πέρσας]] Πέρσας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148409,7 +148409,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "어떤",
     "gloss_en": "to whichever",
     "syntax": "[NP [ADJUNCT ὅτεῳ] [HEAD τρόπῳ]] τρόπῳ에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *s-yo- (지시 대명사 어근)와 *kʷi- (의문 대명사 어근)의 결합으로 형성되었다. Beekes(EDG)는 이 형태가 후두음이론상 *kʷi-의 영급(zero-grade) 어간에 접미사 -ti-가 결합한 것으로 보며, 그리스어 내부에서 ὅς와 τίς의 의미가 융합된 결과로 분석한다. 호메로스 방언에서 나타나는 -σσ-는 치조음군 *ty가 구개음화된 결과로, 아티카 방언의 -ττ-와 대응하는 음운 변화를 보여준다. 현대 그리스어에서는 ὅ,τι(무엇이든)라는 형태로 그 흔적이 남아 있으며, 고전어의 관계대명사 체계가 현대어의 복합 관계사로 진화했음을 보여주는 대표적 사례다."
    },
    {
@@ -148443,7 +148443,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP Ἀσίης]] Ἀσίης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148465,7 +148465,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~대로",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP λέγουσι]] λέγουσι(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -148476,7 +148476,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러므로",
     "gloss_en": "therefore",
     "syntax": "[CP [C ὦν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "어원은 다소 불확실하나, PIE 어근 *h₁eu- (비어있다) 또는 존재 동사 어근 *h₁es-의 분사/부사 파생형 *h₁s-ónt- / *h₁s-wn- (진실로 있는 것)에서 유래했다는 학설이 제기된다. 동계어 가능성으로 히타이트어 a-as-su(좋은, 참된) 또는 라틴어 sunt의 어근 요소가 논의된다. 그리스어 내부에서 명사적/분사적 성질이 소실되고 담화 표지(discourse marker) 및 결론·강조 소사로 문법화(grammaticalization)하는 어휘화 과정을 겪었다. Chantraine(DELG)은 서사시에서 ὡς οὖν, δὴ οὖν 등의 어셈블리로 사용되며 사실의 확정성을 표지하는 담화적 기능을 완성했다고 분석한다. 현대 그리스어에서도 문어체 표현 οὖν 및 대화체 담화 표지 등으로 그 흔적이 통용된다."
    },
    {
@@ -148521,7 +148521,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 이들",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP βουλόμενοι]] βουλόμενοι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148567,7 +148567,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의 것들",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP Κῦρον]] Κῦρον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148578,7 +148578,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 관한",
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἐόντα]] 전치사구를 이끌며 뒤의 ἐόντα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -148600,7 +148600,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "오히려",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλὰ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -148611,7 +148611,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP λόγον]] λόγον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -148657,7 +148657,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 따라",
     "gloss_en": "according to",
     "syntax": "[PP [P κατὰ] [NP ταῦτα]] 전치사구를 이끌며 뒤의 ταῦτα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -148703,7 +148703,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 관해",
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP Κύρου]] 전치사구를 이끌며 뒤의 Κύρου에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -148725,7 +148725,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -150417,7 +150417,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -150484,7 +150484,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP πολιητέων]] 전치사구를 이끌며 뒤의 πολιητέων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -150495,7 +150495,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP πολιητέων]] πολιητέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -150551,7 +150551,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 이들은",
     "gloss_en": "the",
     "syntax": "[TP [DP οἱ] [VP ἐφοίτων]] ἐφοίτων의 주어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -150562,7 +150562,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 있던",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP κώμῃσι]] 전치사구를 이끌며 뒤의 κώμῃσι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -150573,7 +150573,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "with the",
     "syntax": "[DP [D τῇσι] [NP κώμῃσι]] κώμῃσι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -150606,7 +150606,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~라는 것을",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP εἴη]] εἴη(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -150662,7 +150662,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 따라",
     "gloss_en": "according to",
     "syntax": "[PP [P κατὰ] [NP ὀρθὸν]] 전치사구를 이끌며 뒤의 ὀρθὸν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -150673,7 +150673,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ὀρθὸν]] ὀρθὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -150763,7 +150763,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하자",
     "gloss_en": "as soon as",
     "syntax": "[CP [C ἐπείτε] [TP ἤκουσαν]] ἤκουσαν(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἐπεί와 τε의 결합이다. ἐπεί는 ἐπί와 εἰ로 풀이되고 τε는 PIE *kʷe로 라틴어 -que와 같다. 헤로도토스에 특히 잦다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἐπεί)."
    },
    {
@@ -150809,7 +150809,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "to the court of",
     "syntax": "[PP [P παρὰ] [NP Δηιόκεα]] 전치사구를 이끌며 뒤의 Δηιόκεα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -150820,7 +150820,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP Δηιόκεα]] Δηιόκεα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -150842,7 +150842,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -150853,7 +150853,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들 자신도",
     "gloss_en": "they themselves",
     "syntax": "[TP [DP αὐτοὶ] [VP δικασόμενοι]] δικασόμενοι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -150887,7 +150887,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -150898,7 +150898,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "누구에게도 ~않고",
     "gloss_en": "to no one",
     "syntax": "[VP [V ἐπετράποντο] [OBL οὐδενὶ]] ἐπετράποντο에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "οὐ('아니')와 δέ('그리고')와 ἕν('하나')의 합성어로, PIE 부정어 *ne('아니')와 수사 *oi-no-('하나')에서 유래한다. Beekes(EDG)는 이 단어가 그리스어의 부정 표현 체계에서 가장 강력한 강조를 나타내는 어휘임을 지적한다. Chantraine(DELG)은 이 단어가 호메로스 서사시에서 부정의 의미를 강조하는 데 필수적인 어휘임을 강조한다. 현대 그리스어의 οὐδέν('아무것도 아님')으로 그 형태와 의미가 그대로 계승되었다."
    },
    {
@@ -150909,7 +150909,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "다른",
     "gloss_en": "other",
     "syntax": "[NP [ADJUNCT ἄλλῳ] [HEAD οὐδενὶ]] οὐδενὶ에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *al-yo-('다른', e급 어근 *al-)에서 유래하였으며, 어중 자음군 *-ly-의 구구조적 이화 및 이중자음화(gemination)를 거쳐 그리스어 ἄλλος가 되었다. 라틴어 alius('다른'), 라틴어 alter('둘 중 다른 하나'), 고대 영어 elles(현대 영어 else), 고대 아일랜드어 aile 등과 완벽한 동계어 관계를 둔다. Frisk(GEW)와 Chantraine(DELG)은 이 형용사가 타자와의 대립 및 잔여 집단을 지칭하는 Indo-European 어휘층의 공통 형태라고 명시한다. 현대 그리스어 άλλο(allo, '다른 것') 및 현대 영어의 차용어(예: allergy-알레르기, allopathy)에 그 어원이 풍부하게 보존되어 있다."
    },
    {
@@ -150949,7 +150949,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -150983,7 +150983,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP ἐπιφοιτέοντος]] ἐπιφοιτέοντος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -151029,7 +151029,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὰς] [NP δίκας]] δίκας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -151063,7 +151063,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~대로",
     "gloss_en": "according to",
     "syntax": "[PP [P κατὰ] [NP ἐόν]] 전치사구를 이끌며 뒤의 ἐόν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -151074,7 +151074,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἐόν]] ἐόν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -151109,7 +151109,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP Δηιόκης]] Δηιόκης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -151131,7 +151131,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP ἑωυτὸν]] 전치사구를 이끌며 뒤의 ἑωυτὸν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -151142,7 +151142,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기 자신",
     "gloss_en": "himself",
     "syntax": "[PP [P ἐς] [NP ἑωυτὸν]] 전치사 ἐς의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑο와 αὐτοῦ가 합쳐진 재귀형이다. 앞 요소는 PIE *swe('자기')로 라틴어 sē, 산스크리트어 sva-가 동계어다. 이오니아에서는 융합 모음이 ωυ로 적혔다. 현대 그리스어 εαυτός('자기')에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -151176,7 +151176,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니",
     "gloss_en": "neither",
     "syntax": "[CP [C οὔτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -151233,7 +151233,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ἔνθα] [ADJUNCT περ]] ἔνθα의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "PIE 어근 *per-('너머로, 접하여, 강조')에서 파생된 부사/소사 형태로서, 접두사 및 전치사 *per-와 동일 어원이다. 라틴어 per('~를 통해'), 고대 고지 독일어 fer('멀리'), 산스크리트어 pári('둘레에') 등과 동계어 관계를 공유한다. LSJ 및 Beekes(EDG)는 이 소사가 본래 위치적·방향적 접두사에서 발달하여 특정 단어나 관계사를 정밀하게 한정하는 강조 전속사(enclitic particle)로 기능 전환을 겪었다고 설명한다. 현대 그리스어에서는 독립된 소사로는 사라졌으나, 단어 내부의 합성 요소나 고전어 인용구 속에 그 어원적 형태가 잔재해 있다."
    },
    {
@@ -151279,7 +151279,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니",
     "gloss_en": "neither / nor",
     "syntax": "[CP [C οὔτʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -151335,7 +151335,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -151346,7 +151346,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신에게",
     "gloss_en": "to himself",
     "syntax": "[VP [V λυσιτελέειν] [OBL οἱ]] λυσιτελέειν에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -151369,7 +151369,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의 것들을",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ἑωυτοῦ]] ἑωυτοῦ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -151380,7 +151380,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기 일의",
     "gloss_en": "his own",
     "syntax": "[XP [HEAD ἐξημεληκότα] [DP ἑωυτοῦ]] ἐξημεληκότα에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἕ(3인칭 재귀)와 αὐτός의 융합이다. PIE *swe-('자신')로 라틴어 sē가 동계어다. '자기 자신을'이 뜻이다. 현대 그리스어 εαυτός에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -151403,7 +151403,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "the",
     "syntax": "[DP [D τοῖσι] [NP πέλας]] πέλας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -151425,7 +151425,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 내내",
     "gloss_en": "because of",
     "syntax": "[PP [P διʼ] [NP ἡμέρης]] 전치사구를 이끌며 뒤의 ἡμέρης에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 수사 어근 *dwis('둘로, 분리하여', 어근 *dwo- '둘'의 e급/영급 파생)에서 파생된 전치사적 어형 *dwi-a-에서 유래하였다. 라틴어 dis-('분리, 통과'), 산스크리트어 dvis('두 번'), 고대 고지 독일어 zwi-('둘의') 등과 어원적으로 동계이다. 어두 자음군 *dw-가 그리스어 초기 음운 변화를 거쳐 d-(δ-)로 단순화되었으며, '둘 사이를 갈라 통과함'이라는 의미에서 속격을 지배하는 전치사로 통사적 범주 전환이 일어났다; Beekes(EDG)는 이 어근이 수사 '2'에서 나와 '통과'와 '매개'의 의미장으로 분화되었음을 설명한다. 현대 영어의 차용 접두사 dia-(예: diameter '지름') 및 현대 그리스어 전치사 διά에 그 어원이 풍부하게 남아 있다."
    },
    {
@@ -151897,7 +151897,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -151908,7 +151908,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD οὐ] [ADJUNCT δὴ]] οὐ의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -151930,7 +151930,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP τρόπῳ]] τρόπῳ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -152000,7 +152000,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP χώρην]] χώρην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -152046,7 +152046,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "우리",
     "gloss_en": "us",
     "syntax": "[NP [DP ἡμέων] [HEAD αὐτῶν]] αὐτῶν에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -152057,7 +152057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "가운데서",
     "gloss_en": "their",
     "syntax": "[NP [DP αὐτῶν] [HEAD βασιλέα]] βασιλέα에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152079,7 +152079,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152101,7 +152101,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "which",
     "syntax": "[DP [D ἥ] [NP χώρη]] χώρη에 붙는 관사다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -152112,7 +152112,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -152146,7 +152146,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152157,7 +152157,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "우리 자신도",
     "gloss_en": "they themselves",
     "syntax": "[TP [DP αὐτοὶ] [VP τρεψόμεθα]] τρεψόμεθα의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152168,7 +152168,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP ἔργα]] 전치사구를 이끌며 뒤의 ἔργα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -152213,7 +152213,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 의해",
     "gloss_en": "by",
     "syntax": "[PP [P ὑπʼ] [NP ἀνομίης]] 전치사구를 이끌며 뒤의 ἀνομίης에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "조인도유럽어(PIE) 재구형 *upó('아래에서 위로, 아래에')에서 유래한 전치사로, 초기 인도유럽어의 시상·위치 부사적 기원을 잘 보여준다. 동계어로는 산스크리트어 upa('~쪽으로, ~아래에'), 라틴어 sub('~아래에', *sup-에서 발생한 음운 이형), 고대 고지 독일어 uf('위에') 등이 관찰되며 이들은 공간 지적 기능을 보존하고 있다. 그리스어 음운 변화 과정에서 어두 후두음 또는 마찰음 *s-가 이탈하면서 기식음(rough breathing) ὑ-로 전착되었고, 뒤따르는 어휘의 거친 기식(ὑπ᾽ Αἴαντος)에 영향받아 모음탈락(elision) 현상이 발생하였다. Frisk(GEW) 및 Chantraine(DELG)은 ὑπό가 하위 공간 지칭에서 격 지배를 통해 비유적 행위자 지목으로 의미 확장된 과정을 입증하며, 현대 라틴어 차용어를 통해 영어 prefix sub- 및 현대 그리스어 전치사 υπό에 그 형태가 선명히 유지되고 있다고 언급한다."
    },
    {
@@ -152258,7 +152258,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들을",
     "gloss_en": "these things",
     "syntax": "[VP [V λέγοντες] [OBJ ταῦτά]] λέγοντες의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -152344,7 +152344,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -152401,7 +152401,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP Δηιόκης]] Δηιόκης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -152446,7 +152446,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 의해",
     "gloss_en": "by",
     "syntax": "[PP [P ὑπὸ] [NP ἀνδρὸς]] 전치사구를 이끌며 뒤의 ἀνδρὸς에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "조인도유럽어(PIE) 재구형 *upó('아래에서 위로, 아래에')에서 유래한 전치사로, 초기 인도유럽어의 시상·위치 부사적 기원을 잘 보여준다. 동계어로는 산스크리트어 upa('~쪽으로, ~아래에'), 라틴어 sub('~아래에', *sup-에서 발생한 음운 이형), 고대 고지 독일어 uf('위에') 등이 관찰되며 이들은 공간 지적 기능을 보존하고 있다. 그리스어 음운 변화 과정에서 어두 후두음 또는 마찰음 *s-가 이탈하면서 기식음(rough breathing) ὑ-로 전착되었고, 뒤따르는 어휘의 거친 기식(ὑπ᾽ Αἴαντος)에 영향받아 모음탈락(elision) 현상이 발생하였다. Frisk(GEW) 및 Chantraine(DELG)은 ὑπό가 하위 공간 지칭에서 격 지배를 통해 비유적 행위자 지목으로 의미 확장된 과정을 입증하며, 현대 라틴어 차용어를 통해 영어 prefix sub- 및 현대 그리스어 전치사 υπό에 그 형태가 선명히 유지되고 있다고 언급한다."
    },
    {
@@ -152479,7 +152479,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152502,7 +152502,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152525,7 +152525,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~까지",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP τοῦτον]] 전치사구를 이끌며 뒤의 τοῦτον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -152547,7 +152547,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 사람을",
     "gloss_en": "that",
     "syntax": "[VP [V καταινέουσι] [OBJ τοῦτον]] καταινέουσι의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -152581,7 +152581,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신들에게",
     "gloss_en": "to themselves",
     "syntax": "[VP [V εἶναι] [OBL σφίσι]] εἶναι에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -152610,7 +152610,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "he",
     "syntax": "[CP [C ὃ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -152644,7 +152644,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "they",
     "syntax": "[VP [V ἐκέλευε] [OBJ αὐτοὺς]] ἐκέλευε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152666,7 +152666,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -152677,7 +152677,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신에게",
     "gloss_en": "himself",
     "syntax": "[VP [V ἄξια] [OBL ἑωυτῷ]] ἄξια에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑο와 αὐτοῦ가 합쳐진 재귀형이다. 앞 요소는 PIE *swe('자기')로 라틴어 sē, 산스크리트어 sva-가 동계어다. 이오니아에서는 융합 모음이 ωυ로 적혔다. 현대 그리스어 εαυτός('자기')에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -152699,7 +152699,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP βασιληίης]] βασιληίης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -152733,7 +152733,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152756,7 +152756,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신을",
     "gloss_en": "himself",
     "syntax": "[VP [V κρατῦναι] [OBJ αὐτὸν]] κρατῦναι의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152790,7 +152790,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "과연",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ποιεῦσι] [ADJUNCT δὴ]] ποιεῦσι의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -152801,7 +152801,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들을",
     "gloss_en": "these things",
     "syntax": "[VP [V ποιεῦσι] [OBJ ταῦτα]] ποιεῦσι의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -152812,7 +152812,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Μῆδοι]] Μῆδοι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -152846,7 +152846,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -152857,7 +152857,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -152868,7 +152868,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그를 위해",
     "gloss_en": "him",
     "syntax": "[VP [V οἰκοδομέουσί] [OBL αὐτῷ]] οἰκοδομέουσί에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152901,7 +152901,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -152912,7 +152912,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152934,7 +152934,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하는 곳에",
     "gloss_en": "so that",
     "syntax": "[CP [C ἵνα] [TP ἔφρασε]] ἔφρασε(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 선그리스어(Pre-Greek) 기층에서 유래했을 가능성이 높으며, PIE 재구형을 직접 설정하기는 음운론적·형태론적으로 난점이 많다. 호메로스 초기 단계에서는 장소 부사적 의미('거기에, ~하는 곳에')에서 목적·결과의 접속사로 문법화(grammaticalization)되는 과정을 겪었다. 고전 그리스어를 거쳐 코이네 그리스어에 이르러서는 명사절을 이끄는 보문사(complementizer) 기능까지 대폭 확장되는 통사적 변천을 거쳤다. 현대 그리스어의 미래조동사 ἵνα의 축약형인 να에 이르러 문장 구성의 핵심 기능을 오늘날까지 유지하고 있다."
    },
    {
@@ -152945,7 +152945,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그 자신이",
     "gloss_en": "he himself",
     "syntax": "[TP [DP αὐτὸς] [VP ἔφρασε]] ἔφρασε의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -152968,7 +152968,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP χώρης]] χώρης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -152990,7 +152990,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -153012,7 +153012,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "him",
     "syntax": "[VP [V ἐπιτρέπουσι] [OBL αὐτῷ]] ἐπιτρέπουσι에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -153035,7 +153035,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP πάντων]] 전치사구를 이끌며 뒤의 πάντων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -154553,7 +154553,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP κύκλων]] κύκλων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -154586,7 +154586,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP προμαχεῶνες]] προμαχεῶνες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -154654,7 +154654,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -154710,7 +154710,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -154733,7 +154733,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "다른 하나는",
     "gloss_en": "the",
     "syntax": "[TP [DP ὁ] [VP ἔχων]] ἔχων의 주어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -154779,7 +154779,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP προμαχεῶνας]] προμαχεῶνας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -155507,7 +155507,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들을",
     "gloss_en": "these things",
     "syntax": "[VP [V ἐσέμνυνε] [OBJ ταῦτα]] ἐσέμνυνε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -155518,7 +155518,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -155529,7 +155529,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 둘레에",
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἑωυτὸν]] 전치사구를 이끌며 뒤의 ἑωυτὸν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -155540,7 +155540,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기 자신",
     "gloss_en": "himself",
     "syntax": "[PP [P περὶ] [NP ἑωυτὸν]] 전치사 περὶ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑο와 αὐτοῦ가 합쳐진 재귀형이다. 앞 요소는 PIE *swe('자기')로 라틴어 sē, 산스크리트어 sva-가 동계어다. 이오니아에서는 융합 모음이 ωυ로 적혔다. 현대 그리스어 εαυτός('자기')에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -155563,7 +155563,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "다음의",
     "gloss_en": "these",
     "syntax": "[XP [ADJUNCT τῶνδε] [HEAD εἵνεκεν]] εἵνεκεν에 걸려 뜻을 보태는 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 지시 대명사간 어근 *to-에 강조형 접미사 *-de가 결합한 형태이며, 원시인도유럽어의 원격/근격 지시 체계에 기원한다. Chantraine(DELG)은 이 지시사가 호메로스 시기부터 이미 관사적 용법과 대명사적 용법을 동시에 지니며 고대 그리스어 지시 체계의 축을 이뤘다고 설명한다. 동계어로 산스크리트어 tád('그것'), 고대 영어 þæt('that') 등이 있으며, 게르만어파와 그리스어 사이의 지시사 격변화 및 접미사 결합 양상을 잘 보여준다. 현대 그리스어의 지시사 체계에도 이 고대 지시 대명사의 파생 형태들이 다양한 통사적 환경에서 잔존해 있다."
    },
    {
@@ -155585,7 +155585,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하도록",
     "gloss_en": "so that",
     "syntax": "[CP [C ὅκως] [TP δοκέοι]] δοκέοι(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "관계 어간 *yo-와 의문 어간 *kʷo-의 결합이다. 라틴어 quō와 산스크리트어 kathā́가 *kʷo-의 동계형이다. 이오니아는 κ, 아티카는 π를 보인다. 현대 그리스어 όπως에 남아 있다(Beekes, EDG s.v. πο-)."
    },
    {
@@ -155596,7 +155596,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~할",
     "gloss_en": "would",
     "syntax": "[XP [HEAD δοκέοι] [ADJUNCT ἂν]] δοκέοι의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -155630,7 +155630,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP ὁμήλικες]] ὁμήλικες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -155675,7 +155675,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -155686,7 +155686,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그와",
     "gloss_en": "as that one",
     "syntax": "[VP [V σύντροφοί] [OBL ἐκείνῳ]] σύντροφοί에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)는 이 단어를 PIE 지시 어근 *ḱe-/*ḱi-('이것')와 원칭 부사 어근 *eno-/*ono-('저것')가 결합한 형태인 *ḱe-eno-에서 유래한 것으로 본다. 그리스어 내부에서 어두 모음 접두화(prothesis)가 일어나 ἐκεῖνος가 되었으며, 호메로스 및 아티카 시문학에서는 어두 모음이 탈락한 κεῖνος 형태도 빈번히 교차 사용된다. 라틴어 cis('이쪽에') 및 고대 교회 슬라브어 onъ('저것') 등과 어원적으로 통상 대응한다. 현대 그리스어에서는 지시대명사 εκείνος(ekeinos)로 발전하여 '저것, 저 사람'이라는 원칭 지시 용법으로 계속 사용된다."
    },
    {
@@ -155697,7 +155697,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -155752,7 +155752,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP ἀνδραγαθίην]] 전치사구를 이끌며 뒤의 ἀνδραγαθίην에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -155798,7 +155798,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -155821,7 +155821,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "오히려",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -155843,7 +155843,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
     "syntax": "[VP [V δοκέοι] [OBL σφι]] δοκέοι에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -155907,7 +155907,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 뒤",
     "gloss_en": "as soon as",
     "syntax": "[CP [C ἐπείτε] [TP διεκόσμησε]] διεκόσμησε(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "시간절을 연다.",
+    "background": "",
     "etymology": "ἐπεί와 τε의 결합이다. ἐπεί는 ἐπί와 εἰ로 풀이되고 τε는 PIE *kʷe로 라틴어 -que와 같다. 헤로도토스에 특히 잦다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἐπεί)."
    },
    {
@@ -155918,7 +155918,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -155952,7 +155952,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -155975,7 +155975,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기 자신을",
     "gloss_en": "himself",
     "syntax": "[VP [V ἐκράτυνε] [OBJ ἑωυτὸν]] ἐκράτυνε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑο와 αὐτοῦ가 합쳐진 재귀형이다. 앞 요소는 PIE *swe('자기')로 라틴어 sē, 산스크리트어 sva-가 동계어다. 이오니아에서는 융합 모음이 ωυ로 적혔다. 현대 그리스어 εαυτός('자기')에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -155986,7 +155986,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~으로",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP τυραννίδι]] τυραννίδι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -156020,7 +156020,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP δίκαιον]] δίκαιον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -156065,7 +156065,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -156076,7 +156076,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τάς] [NP δίκας]] δίκας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -156087,7 +156087,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -156132,7 +156132,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "from",
     "syntax": "[PP [P παρʼ] [NP ἐκεῖνον]] 전치사구를 이끌며 뒤의 ἐκεῖνον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -156166,7 +156166,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러면",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -156177,7 +156177,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그는",
     "gloss_en": "that man",
     "syntax": "[TP [DP ἐκεῖνος] [VP ἐκπέμπεσκε]] ἐκπέμπεσκε의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)는 이 단어를 PIE 지시 어근 *ḱe-/*ḱi-('이것')와 원칭 부사 어근 *eno-/*ono-('저것')가 결합한 형태인 *ḱe-eno-에서 유래한 것으로 본다. 그리스어 내부에서 어두 모음 접두화(prothesis)가 일어나 ἐκεῖνος가 되었으며, 호메로스 및 아티카 시문학에서는 어두 모음이 탈락한 κεῖνος 형태도 빈번히 교차 사용된다. 라틴어 cis('이쪽에') 및 고대 교회 슬라브어 onъ('저것') 등과 어원적으로 통상 대응한다. 현대 그리스어에서는 지시대명사 εκείνος(ekeinos)로 발전하여 '저것, 저 사람'이라는 원칭 지시 용법으로 계속 사용된다."
    },
    {
@@ -156200,7 +156200,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὰς] [NP ἐσφερομένας]] ἐσφερομένας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -156662,7 +156662,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μέν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -156673,7 +156673,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "now",
     "syntax": "[CP [C νυν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "PIE *nu('지금')에서 왔다. 라틴어 num·nunc, 산스크리트어 nú, 영어 now가 동계어다. 접어형은 시간의 뜻을 잃고 추론의 소사가 되었다. 현대 그리스어 νυν(문어 '지금')에 남아 있다(Beekes, EDG s.v. νυ)."
    },
    {
@@ -156684,7 +156684,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἔθνος]] ἔθνος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -156740,7 +156740,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -156751,7 +156751,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 민족을",
     "gloss_en": "that",
     "syntax": "[VP [V ἦρξε] [OBJ τοῦτον]] ἦρξε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -156786,7 +156786,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -156907,7 +156907,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -156918,7 +156918,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "과연",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ἐστὶ] [ADJUNCT δὴ]] ἐστὶ의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -158724,7 +158724,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "this",
     "syntax": "[NP [ADJUNCT οὗτος] [HEAD ὁ]] ὁ에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -158735,7 +158735,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP ὁ]] ὁ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -158746,7 +158746,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~과",
     "gloss_en": "the",
     "syntax": "[DP [D τοῖσι] [NP Λυδοῖσι]] Λυδοῖσι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -158792,7 +158792,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그때",
     "gloss_en": "when",
     "syntax": "[CP [C ὅτε] [TP ἐγένετό]] ἐγένετό(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "시간절을 연다.",
+    "background": "",
     "etymology": "PIE 관계대명사 어근 *yo-('어떤, 그')의 중성 단수형 *yo-te에서 유래하며, Beekes(EDG)는 이를 PIE 시간적 지시어의 전형적인 발전으로 설명한다. Chantraine(DELG)은 이 단어가 인도유럽어 공통의 관계대명사적 기원을 공유하며, 그리스어에서 시간적 접속사로 전문화되었음을 강조한다. 동계어로는 산스크리트어 yata('어디로부터')가 있으며, 이는 초기 인도유럽어에서 관계적 의미가 시간과 장소로 분화되었음을 보여준다. 현대 그리스어에서는 ὅταν으로 형태가 확장되었으나, 고대 그리스어의 ὅτε는 문어체와 시어에서 여전히 그 원형적 기능을 유지한다."
    },
    {
@@ -158814,7 +158814,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D ἡ] [NP ἡμέρη]] ἡμέρη에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -158848,7 +158848,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
     "syntax": "[VP [V ἐγένετό] [OBL σφι]] ἐγένετό에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -158871,7 +158871,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -158882,7 +158882,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 사람",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP συστήσας]] συστήσας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -158893,7 +158893,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP πᾶσαν]] πᾶσαν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -158971,7 +158971,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신의 밑에",
     "gloss_en": "himself",
     "syntax": "[VP [V συστήσας] [OBL ἑωυτῷ]] συστήσας에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑο와 αὐτοῦ가 합쳐진 재귀형이다. 앞 요소는 PIE *swe('자기')로 라틴어 sē, 산스크리트어 sva-가 동계어다. 이오니아에서는 융합 모음이 ωυ로 적혔다. 현대 그리스어 εαυτός('자기')에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -158994,7 +158994,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -159005,7 +159005,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP ἀρχομένους]] ἀρχομένους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159016,7 +159016,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 아래",
     "gloss_en": "by",
     "syntax": "[PP [P ὑπʼ] [NP ἑωυτῷ]] 전치사구를 이끌며 뒤의 ἑωυτῷ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "조인도유럽어(PIE) 재구형 *upó('아래에서 위로, 아래에')에서 유래한 전치사로, 초기 인도유럽어의 시상·위치 부사적 기원을 잘 보여준다. 동계어로는 산스크리트어 upa('~쪽으로, ~아래에'), 라틴어 sub('~아래에', *sup-에서 발생한 음운 이형), 고대 고지 독일어 uf('위에') 등이 관찰되며 이들은 공간 지적 기능을 보존하고 있다. 그리스어 음운 변화 과정에서 어두 후두음 또는 마찰음 *s-가 이탈하면서 기식음(rough breathing) ὑ-로 전착되었고, 뒤따르는 어휘의 거친 기식(ὑπ᾽ Αἴαντος)에 영향받아 모음탈락(elision) 현상이 발생하였다. Frisk(GEW) 및 Chantraine(DELG)은 ὑπό가 하위 공간 지칭에서 격 지배를 통해 비유적 행위자 지목으로 의미 확장된 과정을 입증하며, 현대 라틴어 차용어를 통해 영어 prefix sub- 및 현대 그리스어 전치사 υπό에 그 형태가 선명히 유지되고 있다고 언급한다."
    },
    {
@@ -159027,7 +159027,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기",
     "gloss_en": "himself",
     "syntax": "[PP [P ὑπʼ] [NP ἑωυτῷ]] 전치사 ὑπʼ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑο와 αὐτοῦ가 합쳐진 재귀형이다. 앞 요소는 PIE *swe('자기')로 라틴어 sē, 산스크리트어 sva-가 동계어다. 이오니아에서는 융합 모음이 ωυ로 적혔다. 현대 그리스어 εαυτός('자기')에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -159073,7 +159073,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 향해",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP Νίνον]] 전치사구를 이끌며 뒤의 Νίνον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -159084,7 +159084,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Νίνον]] Νίνον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159118,7 +159118,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -159129,7 +159129,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP πατρὶ]] πατρὶ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159151,7 +159151,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -159162,7 +159162,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP πόλιν]] πόλιν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159225,7 +159225,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καί]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -159236,7 +159236,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "to himself",
     "syntax": "[VP [V ἐπῆλθε] [OBL οἱ]] ἐπῆλθε에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -159247,7 +159247,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~했을 때",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP ἐπῆλθε]] ἐπῆλθε(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -159282,7 +159282,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP Ἀσσυρίους]] Ἀσσυρίους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159316,7 +159316,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Νίνον]] Νίνον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159395,7 +159395,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -159406,7 +159406,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들을",
     "gloss_en": "they",
     "syntax": "[VP [V ἦγε] [OBJ αὐτοὺς]] ἦγε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -159428,7 +159428,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP βασιλεὺς]] βασιλεὺς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159483,7 +159483,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들은",
     "gloss_en": "who",
     "syntax": "[TP [DP οἳ] [VP ἀπίκοντο]] ἀπίκοντο의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -159506,7 +159506,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -159517,7 +159517,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Ἀσίην]] 전치사구를 이끌며 뒤의 Ἀσίην에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -159528,7 +159528,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Ἀσίην]] Ἀσίην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159573,7 +159573,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP Εὐρώπης]] 전치사구를 이끌며 뒤의 Εὐρώπης에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -159584,7 +159584,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP Εὐρώπης]] Εὐρώπης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159606,7 +159606,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이들을",
     "gloss_en": "to these",
     "syntax": "[VP [V ἐπισπόμενοι] [OBJ τούτοισι]] ἐπισπόμενοι의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -159617,7 +159617,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -159663,7 +159663,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP χώρην]] 전치사구를 이끌며 뒤의 χώρην에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -159674,7 +159674,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP χώρην]] χώρην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159737,7 +159737,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -159748,7 +159748,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἀπὸ] [NP λίμνης]] 전치사구를 이끌며 뒤의 λίμνης에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
    {
@@ -159759,7 +159759,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP λίμνης]] λίμνης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159781,7 +159781,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP Μαιήτιδος]] Μαιήτιδος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159803,7 +159803,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~까지",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP Φᾶσιν]] 전치사구를 이끌며 뒤의 Φᾶσιν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -159836,7 +159836,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -159847,7 +159847,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~까지",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Κόλχους]] 전치사구를 이끌며 뒤의 Κόλχους에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -159913,7 +159913,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP Κολχίδος]] 전치사구를 이끌며 뒤의 Κολχίδος에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -159924,7 +159924,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -159935,7 +159935,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP Κολχίδος]] Κολχίδος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -159991,7 +159991,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Μηδικήν]] 전치사구를 이끌며 뒤의 Μηδικήν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -160002,7 +160002,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Μηδικήν]] Μηδικήν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160024,7 +160024,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "오히려",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -160046,7 +160046,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἔθνος]] ἔθνος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160057,7 +160057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "through",
     "syntax": "[DP [D διὰ] [NP ἔθνος]] ἔθνος에 붙는 관사다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 수사 어근 *dwis('둘로, 분리하여', 어근 *dwo- '둘'의 e급/영급 파생)에서 파생된 전치사적 어형 *dwi-a-에서 유래하였다. 라틴어 dis-('분리, 통과'), 산스크리트어 dvis('두 번'), 고대 고지 독일어 zwi-('둘의') 등과 어원적으로 동계이다. 어두 자음군 *dw-가 그리스어 초기 음운 변화를 거쳐 d-(δ-)로 단순화되었으며, '둘 사이를 갈라 통과함'이라는 의미에서 속격을 지배하는 전치사로 통사적 범주 전환이 일어났다; Beekes(EDG)는 이 어근이 수사 '2'에서 나와 '통과'와 '매개'의 의미장으로 분화되었음을 설명한다. 현대 영어의 차용 접두사 dia-(예: diameter '지름') 및 현대 그리스어 전치사 διά에 그 어원이 풍부하게 남아 있다."
    },
    {
@@ -160090,7 +160090,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들 사이에",
     "gloss_en": "their",
     "syntax": "[NP [DP αὐτῶν] [HEAD ἔθνος]] ἔθνος에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -160124,7 +160124,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것을",
     "gloss_en": "this",
     "syntax": "[VP [V παραμειβομένοισι] [OBJ τοῦτο]] παραμειβομένοισι의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -160135,7 +160135,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -160170,7 +160170,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP Μηδικῇ]] 전치사구를 이끌며 뒤의 Μηδικῇ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -160181,7 +160181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP Μηδικῇ]] Μηδικῇ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160220,7 +160220,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "however",
     "syntax": "[CP [C μέντοι]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν과 τοι의 결합이다. μέν은 PIE *smen('참으로')설이 있고 τοι는 2인칭 여격에서 굳은 소사다. '다만, 그래도'가 뜻이다. 현대 그리스어 μέντοι(문어)에 남아 있다(Beekes, EDG s.v. μήν)."
    },
    {
@@ -160231,7 +160231,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한",
     "gloss_en": "who",
     "syntax": "[DP [D οἵ] [NP Σκύθαι]] Σκύθαι에 붙는 관사다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -160242,7 +160242,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "적어도",
     "gloss_en": "at least",
     "syntax": "[XP [HEAD Σκύθαι] [ADJUNCT γε]] Σκύθαι의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γε는 강조 후접 소사로 확정된 PIE 재구형이 없다. 산스크리트어 강조 소사 gha와 비교하는 제안이 있으나 확정적이지 않다. 앞의 한 단어를 한정해 ‘적어도, 참으로’의 뜻을 더하는 기능이 일관되어 어원보다 용법으로 설명된다. γάρ(γε+ἄρα), ἔγωγε(ἐγώ+γε) 같은 합성어에 들어 있고 현대 그리스어에는 독립 소사로 남지 않았다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -160287,7 +160287,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "오히려",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλὰ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -160298,7 +160298,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP ὁδὸν]] ὁδὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160365,7 +160365,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP δεξιῇ]] 전치사구를 이끌며 뒤의 δεξιῇ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -160399,7 +160399,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ὄρος]] ὄρος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160443,7 +160443,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Μῆδοι]] Μῆδοι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160454,7 +160454,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -160488,7 +160488,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~와",
     "gloss_en": "the",
     "syntax": "[DP [D τοῖσι] [NP Σκύθῃσι]] Σκύθῃσι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160510,7 +160510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -160533,7 +160533,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP μάχῃ]] μάχῃ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160555,7 +160555,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP ἀρχῆς]] ἀρχῆς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160589,7 +160589,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Σκύθαι]] Σκύθαι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -160600,7 +160600,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -160622,7 +160622,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Ἀσίην]] Ἀσίην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -161732,7 +161732,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "the",
     "syntax": "[DP [D τοῖσι] [NP συλήσασι]] συλήσασι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -161743,7 +161743,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -161754,7 +161754,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Σκυθέων]] Σκυθέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -161788,7 +161788,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἱρὸν]] ἱρὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -161810,7 +161810,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἱρὸν]] ἱρὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -161821,7 +161821,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 있는",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP Ἀσκάλωνι]] 전치사구를 이끌며 뒤의 Ἀσκάλωνι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -161843,7 +161843,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -161854,7 +161854,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "the",
     "syntax": "[DP [D τοῖσι] [NP ἐκγόνοισι]] ἐκγόνοισι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -161865,7 +161865,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이들의",
     "gloss_en": "these matters",
     "syntax": "[NP [DP τούτων] [HEAD ἐκγόνοισι]] ἐκγόνοισι에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -161910,7 +161910,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP θεὸς]] θεὸς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -161965,7 +161965,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~와 더불어",
     "gloss_en": "together with",
     "syntax": "[VP [ADJUNCT ἅμα] [HEAD λέγουσί]] λέγουσί에 걸리는 부사적 수식어다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형은 *sm̥-mō 또는 어근 *sem-('하나, 함께')의 영급(zero-grade) 형태 *sm̥-에 도구격/생격 어미가 결합한 형태로 재구되며, 후두음이론 관점에서는 어근 내 후두음 요소를 포함한다. 산스크리트어 samam('함께'), 라틴어 simul('동시에'), 고대 영어 sam-('함께') 등과 명확한 동계어 관계를 이룬다. 초기 그리스어 음운 변화에서 어두 유성 마찰음 *s-가 유성 기식음 h-(asper)로 약화(lenition)되고 영급 비음 *m̥가 모음 a로 음가 전환(vocalization)되어 ἅμα가 도출되었다. Chantraine(DELG)은 이 어근이 '하나로 합쳐짐'에서 '동시성'으로 의미 확장되었다고 분석하며, 현대 그리스어의 ἅμα('~할 때') 및 현대 영어의 same, assemble 등의 어휘 속에 그 고대 인도유럽어 어근이 보존되어 있다."
    },
    {
@@ -161988,7 +161988,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -161999,7 +161999,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Σκύθαι]] Σκύθαι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -162021,7 +162021,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 때문에",
     "gloss_en": "through",
     "syntax": "[PP [P διὰ] [NP τοῦτο]] 전치사구를 이끌며 뒤의 τοῦτο에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 수사 어근 *dwis('둘로, 분리하여', 어근 *dwo- '둘'의 e급/영급 파생)에서 파생된 전치사적 어형 *dwi-a-에서 유래하였다. 라틴어 dis-('분리, 통과'), 산스크리트어 dvis('두 번'), 고대 고지 독일어 zwi-('둘의') 등과 어원적으로 동계이다. 어두 자음군 *dw-가 그리스어 초기 음운 변화를 거쳐 d-(δ-)로 단순화되었으며, '둘 사이를 갈라 통과함'이라는 의미에서 속격을 지배하는 전치사로 통사적 범주 전환이 일어났다; Beekes(EDG)는 이 어근이 수사 '2'에서 나와 '통과'와 '매개'의 의미장으로 분화되었음을 설명한다. 현대 영어의 차용 접두사 dia-(예: diameter '지름') 및 현대 그리스어 전치사 διά에 그 어원이 풍부하게 남아 있다."
    },
    {
@@ -162032,7 +162032,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것",
     "gloss_en": "this",
     "syntax": "[PP [P διὰ] [NP τοῦτο]] 전치사 διὰ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -162043,7 +162043,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들이",
     "gloss_en": "themselves",
     "syntax": "[TP [DP σφέας] [VP νοσέειν]] νοσέειν의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -162066,7 +162066,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -162089,7 +162089,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "from",
     "syntax": "[PP [P παρʼ] [NP ἑωυτοῖσι]] 전치사구를 이끌며 뒤의 ἑωυτοῖσι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -162100,7 +162100,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신들",
     "gloss_en": "for themselves",
     "syntax": "[PP [P παρʼ] [NP ἑωυτοῖσι]] 전치사 παρʼ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἕ(3인칭 재귀)와 αὐτός의 융합이다. PIE *swe-('자신')로 라틴어 sē가 동계어다. '자기 자신을'이 뜻이다. 현대 그리스어 εαυτός에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -162111,7 +162111,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 이들을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP ἀπικνεομένους]] ἀπικνεομένους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -162134,7 +162134,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP χώρην]] 전치사구를 이끌며 뒤의 χώρην에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -162145,7 +162145,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP χώρην]] χώρην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -162178,7 +162178,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "어떻게",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP διακέαται]] διακέαται(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -162201,7 +162201,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 이들",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP Ἐνάρεας]] Ἐνάρεας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -162235,7 +162235,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Σκύθαι]] Σκύθαι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -166076,7 +166076,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -166121,7 +166121,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니",
     "gloss_en": "neither",
     "syntax": "[CP [C οὔτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -166199,7 +166199,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "아무것도",
     "gloss_en": "nothing",
     "syntax": "[NP [ADJUNCT οὐδέν] [HEAD ἄχαρι]] ἄχαρι에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "οὐ('아니')와 δέ('그리고')와 ἕν('하나')의 합성어로, PIE 부정어 *ne('아니')와 수사 *oi-no-('하나')에서 유래한다. Beekes(EDG)는 이 단어가 그리스어의 부정 표현 체계에서 가장 강력한 강조를 나타내는 어휘임을 지적한다. Chantraine(DELG)은 이 단어가 호메로스 서사시에서 부정의 의미를 강조하는 데 필수적인 어휘임을 강조한다. 현대 그리스어의 οὐδέν('아무것도 아님')으로 그 형태와 의미가 그대로 계승되었다."
    },
    {
@@ -166222,7 +166222,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -166233,7 +166233,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 대해",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP σὲ]] 전치사구를 이끌며 뒤의 σὲ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -166244,7 +166244,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신",
     "gloss_en": "you",
     "syntax": "[PP [P ἐς] [NP σὲ]] 전치사 ἐς의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -166255,7 +166255,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -166266,7 +166266,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 대해",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP χρόνον]] 전치사구를 이끌며 뒤의 χρόνον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -166277,7 +166277,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP χρόνον]] χρόνον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -166310,7 +166310,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "어떤 것도 ~않게",
     "gloss_en": "nothing",
     "syntax": "[VP [V ἐξαμαρτεῖν] [OBJ μηδὲν]] ἐξαμαρτεῖν의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "μηδέ('~조차 아니')와 ἕν('하나')의 결합이다. μή는 PIE *meh₁(금지의 부정)로 산스크리트어 mā́가 동계어이고 ἕν은 *sem-('하나')이다. '하나조차 아닌'이 뜻이다. 현대 그리스어 μηδέν('영')에 남아 있다(Beekes, EDG s.v. εἷς)."
    },
    {
@@ -166333,7 +166333,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -166344,7 +166344,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "whether",
     "syntax": "[CP [C εἲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "εἰ는 조건 접속사로 확정된 PIE 재구형이 없다. 지시 어근 *h₁ey-(이, 그렇게)에서 왔다는 설이 있고, 호메로스의 αἰ(αἴ κε)는 같은 소사의 이형으로 본다. 같은 어근을 라틴어 ita(그렇게)와 산스크리트어 itthā́(그렇게)에서 찾는 제안이 있으나 εἰ와의 직접 연결은 확정적이지 않다. 현대 그리스어 αν은 ἐάν(εἰ+ἄν)에서 이어져 ‘만약’을 뜻하고, εἰ는 ει δυνατόν 같은 고정 표현에 남아 있다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -166355,7 +166355,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신에게",
     "gloss_en": "by you",
     "syntax": "[VP [V φίλον] [OBL τοι]] φίλον에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -166377,7 +166377,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 일이",
     "gloss_en": "this",
     "syntax": "[TP [DP τοῦτο] [VP γίνεσθαι]] γίνεσθαι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -166388,7 +166388,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이렇게",
     "gloss_en": "thus",
     "syntax": "[VP [ADJUNCT οὕτω] [HEAD γίνεσθαι]] γίνεσθαι에 걸리는 부사적 수식어다.",
-    "background": "앞뒤 내용을 받아 방식을 말한다.",
+    "background": "",
     "etymology": "PIE 지시 대명사 어근 *so-('그')와 *to-('그')의 결합형에서 유래하며, '그와 같이'라는 의미로 정착되었다. Chantraine(DELG)은 이 단어가 그리스어의 지시 부사 체계에서 핵심적인 위치를 차지한다고 설명한다. 고대 인도어의 tadā('그때')와 동계어이며, 이는 인도유럽어 공통의 지시 대명사 체계에서 파생되었다. 현대 그리스어에서는 ἔτσι로 대체되었으나, 고전 문헌에서는 여전히 지시적 부사로 중요한 역할을 한다."
    },
    {
@@ -166423,7 +166423,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "과연",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ὑπηρετέεσθαι] [ADJUNCT δὴ]] ὑπηρετέεσθαι의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -166434,7 +166434,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τό] [NP ἐμὸν]] ἐμὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -166445,7 +166445,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "적어도",
     "gloss_en": "at least",
     "syntax": "[XP [HEAD ἐμὸν] [ADJUNCT γε]] ἐμὸν의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γε는 강조 후접 소사로 확정된 PIE 재구형이 없다. 산스크리트어 강조 소사 gha와 비교하는 제안이 있으나 확정적이지 않다. 앞의 한 단어를 한정해 ‘적어도, 참으로’의 뜻을 더하는 기능이 일관되어 어원보다 용법으로 설명된다. γάρ(γε+ἄρα), ἔγωγε(ἐγώ+γε) 같은 합성어에 들어 있고 현대 그리스어에는 독립 소사로 남지 않았다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -171839,7 +171839,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -171850,7 +171850,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "나는",
     "gloss_en": "I",
     "syntax": "[TP [DP ἐγὼ] [VP ἔφερον]] ἔφερον의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -171942,7 +171942,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않았다",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὐ] [HEAD κατέδοξα]] κατέδοξα에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -171964,7 +171964,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~텐데",
     "gloss_en": "would",
     "syntax": "[XP [HEAD κατέδοξα] [ADJUNCT ἂν]] κατέδοξα의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -172009,7 +172009,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "적어도",
     "gloss_en": "at least",
     "syntax": "[XP [HEAD ἔνθεν] [ADJUNCT γε]] ἔνθεν의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γε는 강조 후접 소사로 확정된 PIE 재구형이 없다. 산스크리트어 강조 소사 gha와 비교하는 제안이 있으나 확정적이지 않다. 앞의 한 단어를 한정해 ‘적어도, 참으로’의 뜻을 더하는 기능이 일관되어 어원보다 용법으로 설명된다. γάρ(γε+ἄρα), ἔγωγε(ἐγώ+γε) 같은 합성어에 들어 있고 현대 그리스어에는 독립 소사로 남지 않았다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -172078,7 +172078,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -172089,7 +172089,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -172123,7 +172123,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP κλαυθμὸν]] 전치사구를 이끌며 뒤의 κλαυθμὸν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -172134,7 +172134,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -172145,7 +172145,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -182092,7 +182092,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 뒤",
     "gloss_en": "as soon as",
     "syntax": "[CP [C ἐπείτε] [TP παρέλαβον]] παρέλαβον(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἐπεί와 τε의 결합이다. ἐπεί는 ἐπί와 εἰ로 풀이되고 τε는 PIE *kʷe로 라틴어 -que와 같다. 헤로도토스에 특히 잦다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἐπεί)."
    },
    {
@@ -182115,7 +182115,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP παιδίον]] παιδίον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -182161,7 +182161,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "어떻게 하면",
     "gloss_en": "so that",
     "syntax": "[CP [C ὅκως] [TP ποιήσω]] ποιήσω(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "관계 어간 *yo-와 의문 어간 *kʷo-의 결합이다. 라틴어 quō와 산스크리트어 kathā́가 *kʷo-의 동계형이다. 이오니아는 κ, 아티카는 π를 보인다. 현대 그리스어 όπως에 남아 있다(Beekes, EDG s.v. πο-)."
    },
    {
@@ -182172,7 +182172,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신에게",
     "gloss_en": "for you",
     "syntax": "[VP [V ποιήσω] [OBL σοί]] ποιήσω에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -182183,7 +182183,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -182206,7 +182206,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 맞게",
     "gloss_en": "according to",
     "syntax": "[PP [P κατὰ] [NP νόον]] 전치사구를 이끌며 뒤의 νόον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -182228,7 +182228,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -182239,7 +182239,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "저는",
     "gloss_en": "I",
     "syntax": "[TP [DP ἐγὼ] [VP εἴην]] εἴην의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -182250,7 +182250,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 대해",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP σὲ]] 전치사구를 이끌며 뒤의 σὲ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -182261,7 +182261,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신",
     "gloss_en": "you",
     "syntax": "[PP [P πρὸς] [NP σὲ]] 전치사 πρὸς의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -182295,7 +182295,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니게",
     "gloss_en": "neither",
     "syntax": "[CP [C μήτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 부정 어근 *mē(금지적 부정)와 첨사 *kʷe(및, 그리고)의 결합에서 유래하였다. Beekes(EDG)는 μή가 산스크리트어 mā, 아르메니아어 mi와 대응하는 인도유럽어족 공통의 금지용 부정어임을 지적한다. 음운론적으로는 후두음 h₁이 포함된 *meh₁로 재구되기도 하며, 그리스어 내에서 τε와의 결합은 매우 이른 시기부터 정형화된 상관 접속사 체계를 형성했다. 현대 그리스어에서도 mēte(μήτε)의 형태로 남아 '조차도 아니다'라는 의미의 부정 강조어로 활발히 사용된다."
    },
    {
@@ -182317,7 +182317,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP θυγατρὶ]] θυγατρὶ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -182328,7 +182328,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신의",
     "gloss_en": "your",
     "syntax": "[NP [ADJUNCT σῇ] [HEAD θυγατρὶ]] θυγατρὶ에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 2인칭 소유 형용사 재구형 *two-yo-s(영급 어간 *tw-에 파생 접미사 *-yo- 결합)에서 유래하였다. 그리스어 음운 변화 과정에서 어두의 음절성 원시 자음군 *tw-가 쉿소리 *s-로 바뀌고, 모음 간 약화 및 축약을 거쳐 단모음화되었다. Beekes(EDG)는 라틴어 tuus, 산스크리트어 tvíya-, 고대 로망스어 반사형(스페인어 tuyo, 포르투갈어 teu)의 동계 형태들과 함께 이 형태를 인도유럽조어 2인칭 대명사 어근 *te-/*twe-의 직접적 반영으로 본다. 현대 그리스어에서는 2인칭 소유 대명사 체계가 현대식 σος, σου 등으로 재편되었으나, 고전 소유 형용사의 굴절 틀은 호메로스 문법의 핵심적 특성으로 남아 있다."
    },
    {
@@ -182339,7 +182339,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니게",
     "gloss_en": "neither",
     "syntax": "[CP [C μήτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 부정 어근 *mē(금지적 부정)와 첨사 *kʷe(및, 그리고)의 결합에서 유래하였다. Beekes(EDG)는 μή가 산스크리트어 mā, 아르메니아어 mi와 대응하는 인도유럽어족 공통의 금지용 부정어임을 지적한다. 음운론적으로는 후두음 h₁이 포함된 *meh₁로 재구되기도 하며, 그리스어 내에서 τε와의 결합은 매우 이른 시기부터 정형화된 상관 접속사 체계를 형성했다. 현대 그리스어에서도 mēte(μήτε)의 형태로 남아 '조차도 아니다'라는 의미의 부정 강조어로 활발히 사용된다."
    },
    {
@@ -182350,7 +182350,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "him",
     "syntax": "[NP [ADJUNCT αὐτῷ] [HEAD σοὶ]] σοὶ에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -182361,7 +182361,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "당신에게도",
     "gloss_en": "for you",
     "syntax": "[VP [V εἴην] [OBL σοὶ]] εἴην에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -186808,7 +186808,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -186819,7 +186819,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP Ἅρπαγος]] Ἅρπαγος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -186841,7 +186841,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -186876,7 +186876,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP παιδὸς]] παιδὸς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -186898,7 +186898,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP λείμματα]] λείμματα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -186932,7 +186932,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -186943,7 +186943,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 않고",
     "gloss_en": "neither",
     "syntax": "[CP [C οὔτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -186966,7 +186966,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "안에",
     "gloss_en": "within, this side of",
     "syntax": "[PP [P ἐντός] [NP ἑωυτοῦ]] 전치사구를 이끌며 뒤의 ἑωυτοῦ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 ἐντὸς를 전치사 ἐν(안에)에서 파생된 부사로 보며, PIE 재구형 *h₁en('안에')와 연관 짓는다. 후두음 *h₁이 포함된 어근으로, 그리스어에서 모음의 변화를 유도하지 않고 그대로 보존되었다. 의미적으로는 공간적 내부를 나타내며, 고대 그리스어에서 위치를 나타내는 핵심 어휘로 자리 잡았다. 현대 그리스어에서도 ἐντός라는 형태로 쓰이며, 격식체나 문어체에서 공간적 내부를 나타내는 표현으로 그 흔적이 남아 있다."
    },
    {
@@ -186977,7 +186977,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -186988,7 +186988,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자기 자신",
     "gloss_en": "his own",
     "syntax": "[PP [P ἐντός] [NP ἑωυτοῦ]] 전치사 ἐντός의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἕ(3인칭 재귀)와 αὐτός의 융합이다. PIE *swe-('자신')로 라틴어 sē가 동계어다. '자기 자신을'이 뜻이다. 현대 그리스어 εαυτός에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -187023,7 +187023,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그런데",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -187034,7 +187034,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "himself",
     "syntax": "[VP [V εἴρετο] [OBJ αὐτὸν]] εἴρετο의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -187045,7 +187045,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP Ἀστυάγης]] Ἀστυάγης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -187067,7 +187067,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인지",
     "gloss_en": "if",
     "syntax": "[CP [C εἰ] [TP γινώσκοι]] γινώσκοι(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "εἰ는 조건 접속사로 확정된 PIE 재구형이 없다. 지시 어근 *h₁ey-(이, 그렇게)에서 왔다는 설이 있고, 호메로스의 αἰ(αἴ κε)는 같은 소사의 이형으로 본다. 같은 어근을 라틴어 ita(그렇게)와 산스크리트어 itthā́(그렇게)에서 찾는 제안이 있으나 εἰ와의 직접 연결은 확정적이지 않다. 현대 그리스어 αν은 ἐάν(εἰ+ἄν)에서 이어져 ‘만약’을 뜻하고, εἰ는 ει δυνατόν 같은 고정 표현에 남아 있다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -187090,7 +187090,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "어떤",
     "gloss_en": "whom",
     "syntax": "[NP [ADJUNCT ὅτευ] [HEAD θηρίου]] θηρίου에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *s-yo- (지시 대명사 어근)와 *kʷi- (의문 대명사 어근)의 결합으로 형성되었다. Beekes(EDG)는 이 형태가 후두음이론상 *kʷi-의 영급(zero-grade) 어간에 접미사 -ti-가 결합한 것으로 보며, 그리스어 내부에서 ὅς와 τίς의 의미가 융합된 결과로 분석한다. 호메로스 방언에서 나타나는 -σσ-는 치조음군 *ty가 구개음화된 결과로, 아티카 방언의 -ττ-와 대응하는 음운 변화를 보여준다. 현대 그리스어에서는 ὅ,τι(무엇이든)라는 형태로 그 흔적이 남아 있으며, 고전어의 관계대명사 체계가 현대어의 복합 관계사로 진화했음을 보여주는 대표적 사례다."
    },
    {
@@ -188633,7 +188633,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -188655,7 +188655,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP τί]] 전치사구를 이끌며 뒤의 τί에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -188677,7 +188677,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "너희에게",
     "gloss_en": "with you",
     "syntax": "[VP [V φαίνεται] [OBL ὑμῖν]] φαίνεται에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 2인칭 복수 대명사 어근 *yu- / *us-me-(원시 그리스어 *us-mē- > *huhm- > ὑμ-)에서 유래한 2인칭 복수 여격 대명사이다. 동계어로는 그리스어 ὑμεῖς(너희들), ὑμέτερος(너희들의), 산스크리트어 yuṣmán(너희를), 아베스타어 yūš(너희), 영어 you(너희·당신) 등이 있다. 원시 그리스어 내부 *sm이 탈락하면서 앞 모음 υ가 보상 장음화되어 ὑμῖν이 형성되었다. 현대 영어 you(당신)와 같은 2인칭 복수 어근의 그리스어 대응형이다(LSJ, Chantraine DELG, Beekes EDG)."
    },
    {
@@ -188688,7 +188688,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들이",
     "gloss_en": "these things",
     "syntax": "[TP [DP ταῦτα] [VP φαίνεται]] φαίνεται의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -188735,7 +188735,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Μάγοι]] Μάγοι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -188757,7 +188757,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "if",
     "syntax": "[CP [C εἰ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "εἰ는 조건 접속사로 확정된 PIE 재구형이 없다. 지시 어근 *h₁ey-(이, 그렇게)에서 왔다는 설이 있고, 호메로스의 αἰ(αἴ κε)는 같은 소사의 이형으로 본다. 같은 어근을 라틴어 ita(그렇게)와 산스크리트어 itthā́(그렇게)에서 찾는 제안이 있으나 εἰ와의 직접 연결은 확정적이지 않다. 현대 그리스어 αν은 ἐάν(εἰ+ἄν)에서 이어져 ‘만약’을 뜻하고, εἰ는 ει δυνατόν 같은 고정 표현에 남아 있다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -188768,7 +188768,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -188791,7 +188791,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -188802,7 +188802,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -188825,7 +188825,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP παῖς]] παῖς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -188847,7 +188847,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않고",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT μὴ] [HEAD προνοίης]] προνοίης에 걸리는 부사적 수식어다.",
-    "background": "의도·가정을 부정한다.",
+    "background": "",
     "etymology": "μή는 PIE 금지 부정사 *meh₁에서 온 것으로 설명되며, 사실을 부정하는 οὐ와 달리 금지·소망·조건 같은 비사실의 부정을 맡는 구분이 그리스어에서 발달했다. 동계어로 산스크리트어 mā́와 아베스타어 mā, 아르메니아어 mi가 같은 금지 부정사다. 변화로는 *meh₁의 *eh₁가 그리스어에서 장모음 η(*eh₁ > ē)로 이어진 것이다. 현대 그리스어 μη(ν)이 금지·부정의 뜻으로 그대로 이어지며 μηδέ, μήτε 같은 합성어에도 남아 있다. 이 어근은 LSJ와 Beekes(EDG)가 *meh₁로 다룬다."
    },
    {
@@ -188858,7 +188858,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP προνοίης]] 전치사구를 이끌며 뒤의 προνοίης에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -188903,7 +188903,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -188914,7 +188914,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 (일)",
     "gloss_en": "this point",
     "syntax": "[PP [P τούτου] [NP ἀγαθόν]] 전치사구를 이끌며 뒤의 ἀγαθόν에 걸린다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -188925,7 +188925,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "때문에",
     "gloss_en": "for the sake of",
     "syntax": "[VP [ADJUNCT εἵνεκα] [HEAD θάρσεέ]] θάρσεέ에 걸리는 부사적 수식어다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἵνεκα는 ἕνεκα(~ 때문에)의 이오니아형이다. *ἑν-ϝεκα로 분석하며 ἑκών(기꺼이)과 잇는 설이 있다. 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -188936,7 +188936,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -188981,7 +188981,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않기",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὐ] [HEAD ἄρχει]] ἄρχει에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -188992,7 +188992,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -189003,7 +189003,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "다시",
     "gloss_en": "still",
     "syntax": "[VP [ADJUNCT ἔτι] [HEAD ἄρχει]] ἄρχει에 걸리는 부사적 수식어다.",
-    "background": "지속이나 추가를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *eti('너머, 또한')에서 유래하며, 라틴어 et('그리고')와 동계어이다. Frisk(GEW)는 이 단어가 PIE 어근 *h₁eti('그 너머로')에서 파생되었음을 밝히며, 그리스어에서 '시간적 지속'으로 의미가 확장된 과정을 설명한다. Beekes(EDG)는 이 단어가 PIE *h₁e-의 지시적 성분과 연관될 가능성을 논하며, 다른 인도유럽어군과의 비교를 통해 그 어원적 안정성을 입증한다. 현대 그리스어에서도 ἔτι는 여전히 '아직'이라는 뜻의 일상어로 흔히 쓰이며, 고대부터 현대까지 그 형태와 의미가 거의 변하지 않은 대표적인 어휘다."
    },
    {
@@ -189014,7 +189014,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP δεύτερον]] δεύτερον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -189048,7 +189048,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "to the court of",
     "syntax": "[PP [P παρὰ] [NP σμικρὰ]] 전치사구를 이끌며 뒤의 σμικρὰ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -189070,7 +189070,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -189081,7 +189081,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -189092,7 +189092,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP λογίων]] λογίων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -189114,7 +189114,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "우리에게",
     "gloss_en": "us",
     "syntax": "[VP [V κεχώρηκε] [OBL ἡμῖν]] κεχώρηκε에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE *n̥s-me-('우리')에서 유래한 형태이다. Beekes(EDG)는 이 형태가 호메로스 방언의 특징적인 여격 복수형이라고 설명한다. 어원적으로는 PIE 1인칭 복수 대명사 어근에 기반한다. 현대 그리스어에서는 ἡμῖν이 사라지고 ἡμᾶς(대격)의 변형이나 다른 형태가 쓰이지만, 고전 그리스어의 문법적 흔적은 여전히 연구 대상이다."
    },
    {
@@ -189148,7 +189148,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -189159,7 +189159,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것들도",
     "gloss_en": "the things",
     "syntax": "[DP [D τά] [NP ἐχόμενα]] ἐχόμενα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -189170,7 +189170,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "적어도",
     "gloss_en": "at least",
     "syntax": "[XP [HEAD ἐχόμενα] [ADJUNCT γε]] ἐχόμενα의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γε는 강조 후접 소사로 확정된 PIE 재구형이 없다. 산스크리트어 강조 소사 gha와 비교하는 제안이 있으나 확정적이지 않다. 앞의 한 단어를 한정해 ‘적어도, 참으로’의 뜻을 더하는 기능이 일관되어 어원보다 용법으로 설명된다. γάρ(γε+ἄρα), ἔγωγε(ἐγώ+γε) 같은 합성어에 들어 있고 현대 그리스어에는 독립 소사로 남지 않았다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -189181,7 +189181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ὀνειράτων]] ὀνειράτων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -189226,7 +189226,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP ἀσθενὲς]] 전치사구를 이끌며 뒤의 ἀσθενὲς에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -194995,7 +194995,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -195006,7 +195006,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ἐγίνετο] [ADJUNCT δὴ]] ἐγίνετο의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -195017,7 +195017,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러니",
     "gloss_en": "therefore",
     "syntax": "[CP [C ὦν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "어원은 다소 불확실하나, PIE 어근 *h₁eu- (비어있다) 또는 존재 동사 어근 *h₁es-의 분사/부사 파생형 *h₁s-ónt- / *h₁s-wn- (진실로 있는 것)에서 유래했다는 학설이 제기된다. 동계어 가능성으로 히타이트어 a-as-su(좋은, 참된) 또는 라틴어 sunt의 어근 요소가 논의된다. 그리스어 내부에서 명사적/분사적 성질이 소실되고 담화 표지(discourse marker) 및 결론·강조 소사로 문법화(grammaticalization)하는 어휘화 과정을 겪었다. Chantraine(DELG)은 서사시에서 ὡς οὖν, δὴ οὖν 등의 어셈블리로 사용되며 사실의 확정성을 표지하는 담화적 기능을 완성했다고 분석한다. 현대 그리스어에서도 문어체 표현 οὖν 및 대화체 담화 표지 등으로 그 흔적이 통용된다."
    },
    {
@@ -195051,7 +195051,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -195062,7 +195062,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP Κῦρος]] Κῦρος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -195096,7 +195096,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP λαγὸν]] λαγὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -195142,7 +195142,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리고",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -195153,7 +195153,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 안에서",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP αὐτῷ]] 전치사구를 이끌며 뒤의 αὐτῷ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -195175,7 +195175,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP βυβλίον]] βυβλίον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -195233,7 +195233,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP γράμματα]] γράμματα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -195244,7 +195244,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -195322,7 +195322,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "너를",
     "gloss_en": "you",
     "syntax": "[VP [V ἐπορῶσι] [OBJ σὲ]] ἐπορῶσι의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -195333,7 +195333,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -195367,7 +195367,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않았을 것이다",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὐ] [HEAD ἀπίκευ]] ἀπίκευ에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -195378,7 +195378,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -195389,7 +195389,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이었다면",
     "gloss_en": "would",
     "syntax": "[XP [HEAD ἀπίκευ] [ADJUNCT ἂν]] ἀπίκευ의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -195411,7 +195411,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP τοσοῦτο]] 전치사구를 이끌며 뒤의 τοσοῦτο에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -195456,7 +195456,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "너는",
     "gloss_en": "you",
     "syntax": "[TP [DP σύ] [VP τῖσαι]] τῖσαι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -195489,7 +195489,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP φονέα]] φονέα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -195500,7 +195500,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "너 자신의",
     "gloss_en": "of yourself",
     "syntax": "[NP [DP σεωυτοῦ] [HEAD φονέα]] φονέα에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "σέ와 αὐτοῦ가 합친 재귀형이다. 이오니아는 σεωυτοῦ, 아티카는 σεαυτοῦ다. 2인칭 어근은 PIE *tu-다. 현대 그리스어 σεαυτόν(문어)에 남아 있다(Beekes, EDG s.v. ἑαυτοῦ)."
    },
    {
@@ -202075,7 +202075,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -202086,7 +202086,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Μάγων]] Μάγων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -202108,7 +202108,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP ὀνειροπόλους]] ὀνειροπόλους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -202130,7 +202130,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 그들은",
     "gloss_en": "who",
     "syntax": "[TP [DP οἵ] [VP ἀνέγνωσαν]] ἀνέγνωσαν의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -202141,7 +202141,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신을",
     "gloss_en": "him",
     "syntax": "[VP [V ἀνέγνωσαν] [OBJ μιν]] ἀνέγνωσαν의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "호메로스 및 이오니아·도리스 방언의 3인칭 대격 대명사 μιν은 PIE 지시대명사/인칭대명사 어근 *me- / *mi- (혹은 지시어근 *i-에 대격 자음 *m-이 결합한 형태)에서 유래한 것으로 재구된다. 고대 아베스타어 im('이것을'), 고대 페르시아어 imam('이 사람을'), 라틴어 is/id의 대격 형태 등과 인도유럽어 대명사 어근 차원에서 동계 관계를 맺는다. Chantraine(DELG)과 Beekes(EDG)는 μιν이 아르카도-키프로스 방언 및 이오니아 방언 특유의 쇄클리틱 대격 형태로, 아티카 방언의 αὐτόν/νιν에 대응하는 서사시 고형(archaic form)이라고 설명한다. 현대 그리스어 일상어에서는 이 형태가 완벽히 소멸하고 현대 3인칭 대명사 τον/την/το 체계로 대체되었으나, 고전 문헌학 연구에서 서사시 전승의 방언적 기층을 증명하는 결정적 지표어로 남아 있다."
    },
    {
@@ -202176,7 +202176,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP Κῦρον]] Κῦρον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -202198,7 +202198,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이들을",
     "gloss_en": "these",
     "syntax": "[VP [V ἀνεσκολόπισε] [OBJ τούτους]] ἀνεσκολόπισε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -202221,7 +202221,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그 뒤에",
     "gloss_en": "after",
     "syntax": "[VP [ADJUNCT μετὰ] [HEAD ὥπλισε]] ὥπλισε에 걸리는 부사적 수식어다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *me-t-uh₂ 또는 어근 *medʰi-('중간, 사이에', e급 어간)와 연관되며, 라틴어 medius, 고대 영어 mid, 고대 고지 독일어 mit('함께') 등과 직접 동계어 관계를 맺는다. 호메로스 언어에서 대격(acc.)을 지배할 때는 '~의 한가운데로, ~ 속으로'라는 이동과 방향의 의미를 띠고, 속격(gen.)과 쓰일 때는 '함께', 여격(dat.)과 쓰일 때는 '사이에'라는 정적인 의미를 지니는 격 지배 분화(case-governance differentiation)를 겪었다; 이 변화는 Chantraine(DELG)에 의해 세부 분석된 바 있다. 현대 그리스어에서도 메타(μετά)는 전치사 및 '너머, 변형'을 뜻하는 접두사(meta-)로 활발히 사용된다. 영어의 metabolism, metaphor 등에 접두사 형태의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -202232,7 +202232,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -202255,7 +202255,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP νέους]] νέους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -202278,7 +202278,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP ἄστεϊ]] 전치사구를 이끌며 뒤의 ἄστεϊ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -202289,7 +202289,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP ἄστεϊ]] ἄστεϊ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -202311,7 +202311,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Μήδων]] Μήδων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -202344,7 +202344,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -202355,7 +202355,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -204365,7 +204365,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μέν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -204376,7 +204376,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그리하여",
     "gloss_en": "now",
     "syntax": "[CP [C νυν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "PIE *nu('지금')에서 왔다. 라틴어 num·nunc, 산스크리트어 nú, 영어 now가 동계어다. 접어형은 시간의 뜻을 잃고 추론의 소사가 되었다. 현대 그리스어 νυν(문어 '지금')에 남아 있다(Beekes, EDG s.v. νυ)."
    },
    {
@@ -204399,7 +204399,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 동안",
     "gloss_en": "upon",
     "syntax": "[PP [P ἐπʼ] [NP ἔτεα]] 전치사구를 이끌며 뒤의 ἔτεα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -204432,7 +204432,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -204454,7 +204454,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이렇게",
     "gloss_en": "thus",
     "syntax": "[VP [ADJUNCT οὕτω] [HEAD κατεπαύσθη]] κατεπαύσθη에 걸리는 부사적 수식어다.",
-    "background": "앞뒤 내용을 받아 방식을 말한다.",
+    "background": "",
     "etymology": "PIE 지시 대명사 어근 *so-('그')와 *to-('그')의 결합형에서 유래하며, '그와 같이'라는 의미로 정착되었다. Chantraine(DELG)은 이 단어가 그리스어의 지시 부사 체계에서 핵심적인 위치를 차지한다고 설명한다. 고대 인도어의 tadā('그때')와 동계어이며, 이는 인도유럽어 공통의 지시 대명사 체계에서 파생되었다. 현대 그리스어에서는 ἔτσι로 대체되었으나, 고전 문헌에서는 여전히 지시적 부사로 중요한 역할을 한다."
    },
    {
@@ -204465,7 +204465,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "the",
     "syntax": "[PP [P τῆς] [NP βασιληίης]] 전치사구를 이끌며 뒤의 βασιληίης에 걸린다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -204510,7 +204510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -204544,7 +204544,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 때문에",
     "gloss_en": "through",
     "syntax": "[PP [P διὰ] [NP πικρότητα]] 전치사구를 이끌며 뒤의 πικρότητα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 수사 어근 *dwis('둘로, 분리하여', 어근 *dwo- '둘'의 e급/영급 파생)에서 파생된 전치사적 어형 *dwi-a-에서 유래하였다. 라틴어 dis-('분리, 통과'), 산스크리트어 dvis('두 번'), 고대 고지 독일어 zwi-('둘의') 등과 어원적으로 동계이다. 어두 자음군 *dw-가 그리스어 초기 음운 변화를 거쳐 d-(δ-)로 단순화되었으며, '둘 사이를 갈라 통과함'이라는 의미에서 속격을 지배하는 전치사로 통사적 범주 전환이 일어났다; Beekes(EDG)는 이 어근이 수사 '2'에서 나와 '통과'와 '매개'의 의미장으로 분화되었음을 설명한다. 현대 영어의 차용 접두사 dia-(예: diameter '지름') 및 현대 그리스어 전치사 διά에 그 어원이 풍부하게 남아 있다."
    },
    {
@@ -204555,7 +204555,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP πικρότητα]] πικρότητα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -204566,7 +204566,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그의",
     "gloss_en": "this point",
     "syntax": "[NP [DP τούτου] [HEAD πικρότητα]] πικρότητα에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -204600,7 +204600,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP Ἀσίης]] Ἀσίης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -204655,7 +204655,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 동안",
     "gloss_en": "upon",
     "syntax": "[PP [P ἐπʼ] [NP ἔτεα]] 전치사구를 이끌며 뒤의 ἔτεα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -204688,7 +204688,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -204733,7 +204733,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 제외하고",
     "gloss_en": "besides",
     "syntax": "[PP [P πάρεξ] [NP ὅσον]] 전치사구를 이끌며 뒤의 ὅσον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "παρά와 ἐξ의 결합 전치사다. 두 요소는 각각 산스크리트어 purā́, 라틴어 ex가 비교형이다. '옆으로 벗어나'가 '~외에'가 되었다. 현대 그리스어 παρεκτός가 같은 계열이다(LSJ s.v. παρέξ)."
    },
    {
@@ -204744,7 +204744,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한",
     "gloss_en": "or",
     "syntax": "[CP [C ἢ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἤ(또는, ~보다)는 확정된 PIE 재구형이 없는 접속사로, 호메로스의 ἠέ와 같은 계열이다. ἦ(참으로, 의문)와는 악센트와 뜻이 다른 별개 단어다. ‘또는’의 뜻과 비교급 뒤 ‘~보다’의 뜻을 한 단어가 맡는 것은 그리스어 안의 용법 발달이다. 다른 인도유럽어에서 분명한 동계어는 제시하기 어렵고, 현대 그리스어 ή(또는)가 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -204755,7 +204755,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만큼",
     "gloss_en": "as far as",
     "syntax": "[CP [C ὅσον] [TP ἦρχον]] ἦρχον(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *yot-ti- 또는 *yoti-s-('얼마나 많은')에서 파생된 수량/정도 관계형용사로, 상관대명사 *yo-(관계사 어근)와 수량 접미사의 결합으로 본다. 산스크리트어 yáti('얼마나 많이'), 라틴어 quot('몇개의') 등이 의미상·구조상 대응되는 동계어다. 어두의 *y-가 그리스어 기식음(rough breathing ἁ/ὁ)으로 변화하고 어중의 *-ti-/*-ki- 소리가 구개음화 및 중화(gemination)를 거쳐 이오니아-호메로스 방언의 ὅσσος, 아티카 방언의 ὅσος로 발전하였다; Beekes(EDG)는 이 구개음화 경로를 기식음 수반 음운 법칙으로 서술한다. 현대 그리스어 ὅσος, ὅσοι('~한 모든 사람')에 직접형이 그대로 남아 일상용어로 사용된다."
    },
    {
@@ -204766,7 +204766,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Σκύθαι]] Σκύθαι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -206502,7 +206502,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이들에게",
     "gloss_en": "to these",
     "syntax": "[VP [V θύουσι] [OBL τούτοισι]] θύουσι에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -206513,7 +206513,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -206524,7 +206524,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD θύουσι] [ADJUNCT δὴ]] θύουσι의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -206581,7 +206581,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -206592,7 +206592,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -206603,7 +206603,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP Οὐρανίῃ]] Οὐρανίῃ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -206637,7 +206637,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "to the court of",
     "syntax": "[PP [P παρά] [NP Ἀσσυρίων]] 전치사구를 이끌며 뒤의 Ἀσσυρίων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -206648,7 +206648,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -206682,7 +206682,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -206716,7 +206716,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -206738,7 +206738,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Ἀφροδίτην]] Ἀφροδίτην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -206782,7 +206782,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -206815,7 +206815,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209009,7 +209009,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209054,7 +209054,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209076,7 +209076,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -209087,7 +209087,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않게",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὐκ] [HEAD ἁλέσι]] ἁλέσι에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -209109,7 +209109,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -209120,7 +209120,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 때문에",
     "gloss_en": "through",
     "syntax": "[PP [P διὰ] [NP τοῦτο]] 전치사구를 이끌며 뒤의 τοῦτο에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 수사 어근 *dwis('둘로, 분리하여', 어근 *dwo- '둘'의 e급/영급 파생)에서 파생된 전치사적 어형 *dwi-a-에서 유래하였다. 라틴어 dis-('분리, 통과'), 산스크리트어 dvis('두 번'), 고대 고지 독일어 zwi-('둘의') 등과 어원적으로 동계이다. 어두 자음군 *dw-가 그리스어 초기 음운 변화를 거쳐 d-(δ-)로 단순화되었으며, '둘 사이를 갈라 통과함'이라는 의미에서 속격을 지배하는 전치사로 통사적 범주 전환이 일어났다; Beekes(EDG)는 이 어근이 수사 '2'에서 나와 '통과'와 '매개'의 의미장으로 분화되었음을 설명한다. 현대 영어의 차용 접두사 dia-(예: diameter '지름') 및 현대 그리스어 전치사 διά에 그 어원이 풍부하게 남아 있다."
    },
    {
@@ -209131,7 +209131,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것",
     "gloss_en": "this",
     "syntax": "[PP [P διὰ] [NP τοῦτο]] 전치사 διὰ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -209165,7 +209165,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP Ἕλληνας]] Ἕλληνας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -209223,7 +209223,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 때문이라고",
     "gloss_en": "because",
     "syntax": "[CP [C ὅτι] [TP παραφορέεται]] παραφορέεται(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 관계대명사 어근 *yo-에서 파생된 중성 주격/대격 형태 *yod와 접속사 *ti가 결합한 것으로, Beekes(EDG)는 이를 그리스어 내부의 문법화 과정으로 설명한다. Chantraine(DELG)은 이 단어가 초기에는 관계대명사적 의미를 지녔으나 점차 보문 접속사로 기능이 확장되었음을 지적한다. 현대 그리스어에서는 'ὅτι'가 여전히 'that'의 의미로 쓰이며, 고전기의 문법적 기능이 보존된 사례다. PIE 재구형 *yod-ti는 후두음이론상 *h₂yo-의 영급 어간에 기반하며, 굴절 과정에서 모음의 탈락과 재구조화를 겪었다."
    },
    {
@@ -209234,7 +209234,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
     "syntax": "[VP [V παραφορέεται] [OBL σφι]] παραφορέεται에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -209245,7 +209245,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἀπὸ] [NP δείπνου]] 전치사구를 이끌며 뒤의 δείπνου에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
    {
@@ -209279,7 +209279,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "아무것도",
     "gloss_en": "no one, nothing",
     "syntax": "[TP [DP οὐδὲν] [VP παραφορέεται]] παραφορέεται의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "οὐ('아니')와 δέ('그리고')와 ἕν('하나')의 합성어로, PIE 부정어 *ne('아니')와 수사 *oi-no-('하나')에서 유래한다. Beekes(EDG)는 이 단어가 그리스어의 부정 표현 체계에서 가장 강력한 강조를 나타내는 어휘임을 지적한다. Chantraine(DELG)은 이 단어가 호메로스 서사시에서 부정의 의미를 강조하는 데 필수적인 어휘임을 강조한다. 현대 그리스어의 οὐδέν('아무것도 아님')으로 그 형태와 의미가 그대로 계승되었다."
    },
    {
@@ -209312,7 +209312,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "if",
     "syntax": "[CP [C εἰ] [TP παραφέροιτο]] παραφέροιτο(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "εἰ는 조건 접속사로 확정된 PIE 재구형이 없다. 지시 어근 *h₁ey-(이, 그렇게)에서 왔다는 설이 있고, 호메로스의 αἰ(αἴ κε)는 같은 소사의 이형으로 본다. 같은 어근을 라틴어 ita(그렇게)와 산스크리트어 itthā́(그렇게)에서 찾는 제안이 있으나 εἰ와의 직접 연결은 확정적이지 않다. 현대 그리스어 αν은 ἐάν(εἰ+ἄν)에서 이어져 ‘만약’을 뜻하고, εἰ는 ει δυνατόν 같은 고정 표현에 남아 있다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -209323,7 +209323,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δέ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209334,7 +209334,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "무언가",
     "gloss_en": "a certain",
     "syntax": "[TP [DP τι] [VP παραφέροιτο]] παραφέροιτο의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209369,7 +209369,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~할 것이라고",
     "gloss_en": "would",
     "syntax": "[VP [ADJUNCT ἂν] [HEAD παύεσθαι]] παύεσθαι에 걸리는 부사적 수식어다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -209380,7 +209380,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않을",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὐ] [HEAD παύεσθαι]] παύεσθαι에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -209420,7 +209420,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209454,7 +209454,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καί]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -209465,7 +209465,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
     "syntax": "[VP [V ἔξεστι] [OBL σφι]] ἔξεστι에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -209476,7 +209476,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않고",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὐκ] [HEAD ἔξεστι]] ἔξεστι에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -209534,7 +209534,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "앞에서",
     "gloss_en": "facing",
     "syntax": "[PP [P ἀντίον] [NP ἄλλου]] 전치사구를 이끌며 뒤의 ἄλλου에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *h₂ant-('앞면, 이마, ~의 앞에', cf. ἄντα)에서 유래하며, 전치사 *h₂enti(～의 쪽에)의 파생 형용사 형태다. 동계어로 라틴어 ante('~의 앞에'), 산스크리트어 ánti('~의 근처에'), 고대 영어 and-가 있으며, 공간적 '앞'을 가리키는 매우 오래된 인도유럽어 어근을 반영한다. Chantraine(DELG)은 이 어근이 공간 전치사에서 출발해 명사(ἀντή) 및 형용사로 분화되었다고 설명한다. 현대 그리스어에는 부사적·전치사적 형태로 남아 ἀντί('~ 대신에') 등으로 변형되어 일상어에서 폭넓게 쓰인다."
    },
    {
@@ -209556,7 +209556,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들은",
     "gloss_en": "these things",
     "syntax": "[TP [DP ταῦτα] [VP φυλάσσεται]] φυλάσσεται의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -209567,7 +209567,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μέν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209578,7 +209578,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "now",
     "syntax": "[CP [C νυν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "PIE *nu('지금')에서 왔다. 라틴어 num·nunc, 산스크리트어 nú, 영어 now가 동계어다. 접어형은 시간의 뜻을 잃고 추론의 소사가 되었다. 현대 그리스어 νυν(문어 '지금')에 남아 있다(Beekes, EDG s.v. νυ)."
    },
    {
@@ -209589,7 +209589,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이렇게",
     "gloss_en": "thus",
     "syntax": "[VP [ADJUNCT οὕτω] [HEAD φυλάσσεται]] φυλάσσεται에 걸리는 부사적 수식어다.",
-    "background": "앞뒤 내용을 받아 방식을 말한다.",
+    "background": "",
     "etymology": "PIE 지시 대명사 어근 *so-('그')와 *to-('그')의 결합형에서 유래하며, '그와 같이'라는 의미로 정착되었다. Chantraine(DELG)은 이 단어가 그리스어의 지시 부사 체계에서 핵심적인 위치를 차지한다고 설명한다. 고대 인도어의 tadā('그때')와 동계어이며, 이는 인도유럽어 공통의 지시 대명사 체계에서 파생되었다. 현대 그리스어에서는 ἔτσι로 대체되었으나, 고전 문헌에서는 여전히 지시적 부사로 중요한 역할을 한다."
    },
    {
@@ -209624,7 +209624,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209659,7 +209659,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP σπουδαιέστατα]] σπουδαιέστατα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -209681,7 +209681,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP πρηγμάτων]] πρηγμάτων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -209709,7 +209709,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것",
     "gloss_en": "the",
     "syntax": "[VP [OBJ τὸ]] 동사의 직접목적어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -209720,7 +209720,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209731,7 +209731,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~라면",
     "gloss_en": "would",
     "syntax": "[XP [HEAD ἅδῃ] [ADJUNCT ἂν]] ἅδῃ의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -209754,7 +209754,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
     "syntax": "[VP [V ἅδῃ] [OBL σφι]] ἅδῃ에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -209777,7 +209777,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것을",
     "gloss_en": "this",
     "syntax": "[VP [V προτιθεῖ] [OBJ τοῦτο]] προτιθεῖ의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -209788,7 +209788,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP ὑστεραίῃ]] ὑστεραίῃ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -209834,7 +209834,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP στέγαρχος]] στέγαρχος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -209856,7 +209856,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν]] 전치사로 뒤의 말을 이끈다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -209867,7 +209867,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 (집)",
     "gloss_en": "the",
     "syntax": "[PP [P ἐν] [NP τοῦ]] 전치사 ἐν의 지배를 받는다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -209878,7 +209878,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~라면",
     "gloss_en": "would",
     "syntax": "[XP [HEAD βουλεύωνται] [ADJUNCT ἂν]] βουλεύωνται의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -209913,7 +209913,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -209924,7 +209924,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "if",
     "syntax": "[CP [C ἢν] [TP χρέωνται]] χρέωνται(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Beekes(EDG)와 Chantraine(DELG)은 이 단어가 가정법을 이끄는 전형적인 시원(Proto-Greek) 조건 접속사로서 부사적 요소 *ei와 조건 입자 *an의 결합에서 발전했다고 본다. PIE 재구형 *ei('만약')와 *an의 합성 과정에서 음운론적 압축과 모음 연쇄의 축약을 겪었으며, 방언에 따라 ἤν, ἐάν, ἄν 등으로 분화되었다. 인도유럽어족 내에서 직접적인 동계 어형을 넓게 찾기보다는 그리스어군 내부의 통사적 문법화(grammaticalization) 결과물로 형성된 성격이 짙다. 현대 그리스어에서는 조건 접속사 eán 또는 an으로 이어져 여전히 가정문을 구성하는 필수적인 문법 형태소로 기능하고 있다."
    },
    {
@@ -209935,7 +209935,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -209958,7 +209958,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -209993,7 +209993,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그것을",
     "gloss_en": "him",
     "syntax": "[VP [V χρέωνται] [OBJ αὐτῷ]] χρέωνται의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -210004,7 +210004,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "if",
     "syntax": "[CP [C ἢν] [TP μετιεῖσι]] μετιεῖσι(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Beekes(EDG)와 Chantraine(DELG)은 이 단어가 가정법을 이끄는 전형적인 시원(Proto-Greek) 조건 접속사로서 부사적 요소 *ei와 조건 입자 *an의 결합에서 발전했다고 본다. PIE 재구형 *ei('만약')와 *an의 합성 과정에서 음운론적 압축과 모음 연쇄의 축약을 겪었으며, 방언에 따라 ἤν, ἐάν, ἄν 등으로 분화되었다. 인도유럽어족 내에서 직접적인 동계 어형을 넓게 찾기보다는 그리스어군 내부의 통사적 문법화(grammaticalization) 결과물로 형성된 성격이 짙다. 현대 그리스어에서는 조건 접속사 eán 또는 an으로 이어져 여전히 가정문을 구성하는 필수적인 문법 형태소로 기능하고 있다."
    },
    {
@@ -210050,7 +210050,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것들은",
     "gloss_en": "the things",
     "syntax": "[VP [V ἐπιδιαγινώσκουσι] [OBJ τὰ]] ἐπιδιαγινώσκουσι의 직접목적어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -210061,7 +210061,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "and",
     "syntax": "[CP [C δʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -210072,7 +210072,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~라면",
     "gloss_en": "would",
     "syntax": "[XP [HEAD προβουλεύσωνται] [ADJUNCT ἂν]] προβουλεύσωνται의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -211227,7 +211227,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 시대에",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP Μήδων]] 전치사구를 이끌며 뒤의 Μήδων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -211238,7 +211238,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -211271,7 +211271,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ἔθνεα]] ἔθνεα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -211282,7 +211282,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -211305,7 +211305,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP ἔθνεα]] ἔθνεα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -211327,7 +211327,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "서로를",
     "gloss_en": "one another",
     "syntax": "[VP [V ἦρχε] [OBJ ἀλλήλων]] ἦρχε의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 어근 *al-('다른, 건너편의')에서 파생된 형용사 ἄλλος('다른')가 중복(reduplication) 및 합성된 형태인 *all-allo-에서 유래하였다. Chantraine(DELG)에 따르면, 이 상호 대명사는 본래 *ἄλλος ἄλλον('한 사람이 다른 사람을') 구문이 유합(coalescence)하여 형성된 어휘화(lexicalization)의 결과물이다. 라틴어 alius('다른') 및 고대 영어 elles('다른', 현대 영어 else)와 동계어이며, 원시 인도유럽어 단계의 e/o 애블라우트 교체 및 어두 모음 접두 양상을 보여준다. 현대 그리스어에서도 상호 대명사 ο ένας τον άλλο('서로를')의 고전적 대안 또는 문자적 문맥에서 동일 유래의 어휘가 사용되며, 영어의 alien, alter 등 라틴어 계통 차용어와 어원을 공유한다."
    },
    {
@@ -211349,7 +211349,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -211371,7 +211371,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -211382,7 +211382,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP οἰκεόντων]] οἰκεόντων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -211416,7 +211416,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신들에게",
     "gloss_en": "to themselves",
     "syntax": "[VP [OBL σφίσι]] 서술에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -211438,7 +211438,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -211449,7 +211449,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -211460,7 +211460,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ὁμούρων]] ὁμούρων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -211482,7 +211482,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들은",
     "gloss_en": "who",
     "syntax": "[TP [DP οἳ] [VP ἦρχε]] ἦρχε의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -211493,7 +211493,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -211515,7 +211515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ἐχομένων]] ἐχομένων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -211538,7 +211538,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 따라",
     "gloss_en": "according to",
     "syntax": "[PP [P κατὰ] [NP λόγον]] 전치사구를 이끌며 뒤의 λόγον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -211549,7 +211549,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP λόγον]] λόγον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -211560,7 +211560,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "같은",
     "gloss_en": "himself",
     "syntax": "[NP [ADJUNCT αὐτὸν] [HEAD λόγον]] λόγον에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -211571,7 +211571,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD τιμῶσι] [ADJUNCT δὴ]] τιμῶσι의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -211593,7 +211593,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -211604,7 +211604,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Πέρσαι]] Πέρσαι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -211650,7 +211650,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -211661,7 +211661,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD προέβαινε] [ADJUNCT δὴ]] προέβαινε의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -211672,7 +211672,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἔθνος]] ἔθνος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -211706,7 +211706,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -211717,7 +211717,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -219817,7 +219817,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니고",
     "gloss_en": "neither",
     "syntax": "[CP [C οὔτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -219828,7 +219828,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -219839,7 +219839,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP χωρία]] χωρία에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -219906,7 +219906,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP Ἰωνίῃ]] Ἰωνίῃ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -219928,7 +219928,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니고",
     "gloss_en": "neither",
     "syntax": "[CP [C οὔτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -219939,7 +219939,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP κάτω]] κάτω에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -219961,7 +219961,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니고",
     "gloss_en": "neither",
     "syntax": "[CP [C οὔτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -219972,7 +219972,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -219983,7 +219983,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 쪽의",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사구를 이끌며 뒤의 ἠῶ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -219994,7 +219994,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP ἠῶ]] ἠῶ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -220016,7 +220016,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도 아니고",
     "gloss_en": "neither",
     "syntax": "[CP [C οὔτε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "οὔτε는 부정 부사 οὐ와 접속 소사 τε가 합쳐진 합성어로 ‘~도 ~도 아니다’를 이룬다. 두 요소는 각각 οὐ·τε 항목에서 다루며, τε는 PIE *kʷe(그리고)에서 온 것으로 설명된다. 같은 방식으로 μήτε(μή+τε), εἴτε(εἰ+τε)가 만들어졌다. 현대 그리스어 ούτε가 ‘~도 아니다’의 뜻으로 그대로 쓰인다. 합성 구조는 LSJ에서 확인할 수 있다."
    },
    {
@@ -220027,7 +220027,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -220038,7 +220038,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 쪽의",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP ἑσπέρην]] 전치사구를 이끌며 뒤의 ἑσπέρην에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -220049,7 +220049,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP ἑσπέρην]] ἑσπέρην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -220071,7 +220071,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것들은",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP πιεζόμενα]] πιεζόμενα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -220082,7 +220082,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -220093,7 +220093,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 의해",
     "gloss_en": "by",
     "syntax": "[PP [P ὑπὸ] [NP ψυχροῦ]] 전치사구를 이끌며 뒤의 ψυχροῦ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "조인도유럽어(PIE) 재구형 *upó('아래에서 위로, 아래에')에서 유래한 전치사로, 초기 인도유럽어의 시상·위치 부사적 기원을 잘 보여준다. 동계어로는 산스크리트어 upa('~쪽으로, ~아래에'), 라틴어 sub('~아래에', *sup-에서 발생한 음운 이형), 고대 고지 독일어 uf('위에') 등이 관찰되며 이들은 공간 지적 기능을 보존하고 있다. 그리스어 음운 변화 과정에서 어두 후두음 또는 마찰음 *s-가 이탈하면서 기식음(rough breathing) ὑ-로 전착되었고, 뒤따르는 어휘의 거친 기식(ὑπ᾽ Αἴαντος)에 영향받아 모음탈락(elision) 현상이 발생하였다. Frisk(GEW) 및 Chantraine(DELG)은 ὑπό가 하위 공간 지칭에서 격 지배를 통해 비유적 행위자 지목으로 의미 확장된 과정을 입증하며, 현대 라틴어 차용어를 통해 영어 prefix sub- 및 현대 그리스어 전치사 υπό에 그 형태가 선명히 유지되고 있다고 언급한다."
    },
    {
@@ -220104,7 +220104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP ψυχροῦ]] ψυχροῦ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -220126,7 +220126,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -220137,7 +220137,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -220171,7 +220171,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것들은",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -220182,7 +220182,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -220193,7 +220193,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 의해",
     "gloss_en": "by",
     "syntax": "[PP [P ὑπὸ] [NP θερμοῦ]] 전치사구를 이끌며 뒤의 θερμοῦ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "조인도유럽어(PIE) 재구형 *upó('아래에서 위로, 아래에')에서 유래한 전치사로, 초기 인도유럽어의 시상·위치 부사적 기원을 잘 보여준다. 동계어로는 산스크리트어 upa('~쪽으로, ~아래에'), 라틴어 sub('~아래에', *sup-에서 발생한 음운 이형), 고대 고지 독일어 uf('위에') 등이 관찰되며 이들은 공간 지적 기능을 보존하고 있다. 그리스어 음운 변화 과정에서 어두 후두음 또는 마찰음 *s-가 이탈하면서 기식음(rough breathing) ὑ-로 전착되었고, 뒤따르는 어휘의 거친 기식(ὑπ᾽ Αἴαντος)에 영향받아 모음탈락(elision) 현상이 발생하였다. Frisk(GEW) 및 Chantraine(DELG)은 ὑπό가 하위 공간 지칭에서 격 지배를 통해 비유적 행위자 지목으로 의미 확장된 과정을 입증하며, 현대 라틴어 차용어를 통해 영어 prefix sub- 및 현대 그리스어 전치사 υπό에 그 형태가 선명히 유지되고 있다고 언급한다."
    },
    {
@@ -220204,7 +220204,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP θερμοῦ]] θερμοῦ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -220226,7 +220226,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -220237,7 +220237,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -220276,7 +220276,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -220287,7 +220287,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않고",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὐ] [HEAD νενομίκασι]] νενομίκασι에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -220298,7 +220298,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP αὐτὴν]] αὐτὴν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -220320,7 +220320,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이들은",
     "gloss_en": "these",
     "syntax": "[TP [DP οὗτοι] [VP νενομίκασι]] νενομίκασι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -220343,7 +220343,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "오히려",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλὰ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -220398,7 +220398,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -220409,7 +220409,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그 도시들 중",
     "gloss_en": "of them",
     "syntax": "[NP [DP αὐτέων] [HEAD πρώτη]] πρώτη에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -220454,7 +220454,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 쪽으로",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP μεσαμβρίην]] 전치사구를 이끌며 뒤의 μεσαμβρίην에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -220476,7 +220476,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 다음에",
     "gloss_en": "after",
     "syntax": "[PP [P μετὰ]] 전치사로 뒤의 말을 이끈다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *me-t-uh₂ 또는 어근 *medʰi-('중간, 사이에', e급 어간)와 연관되며, 라틴어 medius, 고대 영어 mid, 고대 고지 독일어 mit('함께') 등과 직접 동계어 관계를 맺는다. 호메로스 언어에서 대격(acc.)을 지배할 때는 '~의 한가운데로, ~ 속으로'라는 이동과 방향의 의미를 띠고, 속격(gen.)과 쓰일 때는 '함께', 여격(dat.)과 쓰일 때는 '사이에'라는 정적인 의미를 지니는 격 지배 분화(case-governance differentiation)를 겪었다; 이 변화는 Chantraine(DELG)에 의해 세부 분석된 바 있다. 현대 그리스어에서도 메타(μετά)는 전치사 및 '너머, 변형'을 뜻하는 접두사(meta-)로 활발히 사용된다. 영어의 metabolism, metaphor 등에 접두사 형태의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -220487,7 +220487,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -220509,7 +220509,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -220520,7 +220520,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -222911,7 +222911,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~처럼",
     "gloss_en": "according to",
     "syntax": "[CP [C κατά] [TP οἱ]] οἱ(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -222922,7 +222922,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD κατά] [ADJUNCT περ]] κατά의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "PIE 어근 *per-('너머로, 접하여, 강조')에서 파생된 부사/소사 형태로서, 접두사 및 전치사 *per-와 동일 어원이다. 라틴어 per('~를 통해'), 고대 고지 독일어 fer('멀리'), 산스크리트어 pári('둘레에') 등과 동계어 관계를 공유한다. LSJ 및 Beekes(EDG)는 이 소사가 본래 위치적·방향적 접두사에서 발달하여 특정 단어나 관계사를 정밀하게 한정하는 강조 전속사(enclitic particle)로 기능 전환을 겪었다고 설명한다. 현대 그리스어에서는 독립된 소사로는 사라졌으나, 단어 내부의 합성 요소나 고전어 인용구 속에 그 어원적 형태가 잔재해 있다."
    },
    {
@@ -222933,7 +222933,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Δωριέες]] Δωριέες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -222944,7 +222944,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP καλεομένης]] 전치사구를 이끌며 뒤의 καλεομένης에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -222955,7 +222955,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP πενταπόλιος]] πενταπόλιος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -222977,7 +222977,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "지금",
     "gloss_en": "now",
     "syntax": "[VP [ADJUNCT νῦν] [HEAD χώρης]] χώρης에 걸리는 부사적 수식어다.",
-    "background": "말하는 시점을 가리킨다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이 단어를 시간 부사 νῦν('이제')의 약화된 형태(enclitic)로 분석하며, PIE 어근 *nu('이제')에서 유래했다고 설명한다. Beekes(EDG)는 이 단어가 PIE 어근 *nu-의 시간적 의미가 양태적 강조로 전이된 사례임을 지적하며, 그리스어 특유의 소사 발달 과정을 설명한다. 동계어로 영어 *now('이제')와 산스크리트어 *nú('이제')가 있으며, 이는 PIE 시간 부사의 보편적 보존을 보여준다. 현대 그리스어에서는 νῦν이 고어적 표현으로 남아 있고, 일상어에서는 νυν(νυνί) 등으로 변형되어 사용되나, 호메로스식의 강조적 소사 기능은 고전 텍스트 인용에서만 그 맥락이 유지된다."
    },
    {
@@ -223010,7 +223010,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이전에",
     "gloss_en": "formerly",
     "syntax": "[VP [ADJUNCT πρότερον] [HEAD ἑξαπόλιος]] ἑξαπόλιος에 걸리는 부사적 수식어다.",
-    "background": "시간상 앞섬을 말한다.",
+    "background": "",
     "etymology": "PIE *pro-('앞으로')에 비교급 접미사 *-tero-가 결합한 *pro-tero-에서 유래하였다. Beekes(EDG)는 어근 *pro와 비교급 접사 *-tero-의 결합으로 형성된 대표적 비교급 형용사형으로 명시한다. 산스크리트어 prátara-('더 앞으로'), 라틴어 pro, 고대 영어 fora 등과 직접적인 동계어를 형성한다. 비교급 어미 *-tero-의 부가로 단순 방향 어휘에서 시간적/공간적 선후관계를 비교 규정하는 의미로 특수화되었다. 현대 그리스어에서는 문어체 표기나 학술 어휘(예: προτεραιότητα '우선순위') 속에 그 어근이 고스란히 남아 있다."
    },
    {
@@ -223021,7 +223021,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -223043,7 +223043,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP χώρης]] χώρης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -223054,7 +223054,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "같은",
     "gloss_en": "her",
     "syntax": "[NP [ADJUNCT αὐτῆς] [HEAD χώρης]] χώρης에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -223065,7 +223065,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로 이",
     "gloss_en": "that",
     "syntax": "[NP [ADJUNCT ταύτης] [HEAD χώρης]] χώρης에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -223100,7 +223100,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러므로",
     "gloss_en": "therefore",
     "syntax": "[CP [C ὦν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "어원은 다소 불확실하나, PIE 어근 *h₁eu- (비어있다) 또는 존재 동사 어근 *h₁es-의 분사/부사 파생형 *h₁s-ónt- / *h₁s-wn- (진실로 있는 것)에서 유래했다는 학설이 제기된다. 동계어 가능성으로 히타이트어 a-as-su(좋은, 참된) 또는 라틴어 sunt의 어근 요소가 논의된다. 그리스어 내부에서 명사적/분사적 성질이 소실되고 담화 표지(discourse marker) 및 결론·강조 소사로 문법화(grammaticalization)하는 어휘화 과정을 겪었다. Chantraine(DELG)은 서사시에서 ὡς οὖν, δὴ οὖν 등의 어셈블리로 사용되며 사실의 확정성을 표지하는 담화적 기능을 완성했다고 분석한다. 현대 그리스어에서도 문어체 표현 οὖν 및 대화체 담화 표지 등으로 그 흔적이 통용된다."
    },
    {
@@ -223134,7 +223134,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Δωριέων]] Δωριέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -223167,7 +223167,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP ἱρόν]] 전치사구를 이끌며 뒤의 ἱρόν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -223178,7 +223178,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἱρόν]] ἱρόν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -223211,7 +223211,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "오히려",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλὰ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -223222,7 +223222,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~조차",
     "gloss_en": "and",
     "syntax": "[VP [ADJUNCT καὶ] [HEAD ἐξεκλήισαν]] ἐξεκλήισαν에 걸리는 부사적 수식어다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -223233,7 +223233,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들",
     "gloss_en": "of them",
     "syntax": "[NP [DP σφέων] [HEAD τοὺς]] τοὺς에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -223255,7 +223255,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP ἀνομήσαντας]] ἀνομήσαντας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -223266,7 +223266,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 관해",
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP ἱρόν]] 전치사구를 이끌며 뒤의 ἱρόν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -223277,7 +223277,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἱρόν]] ἱρόν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -223323,7 +223323,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP μετοχῆς]] μετοχῆς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -229475,7 +229475,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -229565,7 +229565,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -229588,7 +229588,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP πατρίδος]] 전치사구를 이끌며 뒤의 πατρίδος에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -229599,7 +229599,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP πατρίδος]] πατρίδος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -229633,7 +229633,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그 뒤에",
     "gloss_en": "after",
     "syntax": "[VP [ADJUNCT μετὰ] [HEAD ἔσχον]] ἔσχον에 걸리는 부사적 수식어다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *me-t-uh₂ 또는 어근 *medʰi-('중간, 사이에', e급 어간)와 연관되며, 라틴어 medius, 고대 영어 mid, 고대 고지 독일어 mit('함께') 등과 직접 동계어 관계를 맺는다. 호메로스 언어에서 대격(acc.)을 지배할 때는 '~의 한가운데로, ~ 속으로'라는 이동과 방향의 의미를 띠고, 속격(gen.)과 쓰일 때는 '함께', 여격(dat.)과 쓰일 때는 '사이에'라는 정적인 의미를 지니는 격 지배 분화(case-governance differentiation)를 겪었다; 이 변화는 Chantraine(DELG)에 의해 세부 분석된 바 있다. 현대 그리스어에서도 메타(μετά)는 전치사 및 '너머, 변형'을 뜻하는 접두사(meta-)로 활발히 사용된다. 영어의 metabolism, metaphor 등에 접두사 형태의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -229644,7 +229644,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -229655,7 +229655,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP φυγάδες]] φυγάδες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -229677,7 +229677,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Κολοφωνίων]] Κολοφωνίων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -229711,7 +229711,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP Σμυρναίους]] Σμυρναίους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -229789,7 +229789,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὰς] [NP πύλας]] πύλας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -229835,7 +229835,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP πόλιν]] πόλιν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -230184,7 +230184,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들이",
     "gloss_en": "these",
     "syntax": "[TP [DP αὗται] [VP πόλιες]] πόλιες의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -230195,7 +230195,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μέν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -230206,7 +230206,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이제",
     "gloss_en": "now",
     "syntax": "[CP [C νυν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "PIE *nu('지금')에서 왔다. 라틴어 num·nunc, 산스크리트어 nú, 영어 now가 동계어다. 접어형은 시간의 뜻을 잃고 추론의 소사가 되었다. 현대 그리스어 νυν(문어 '지금')에 남아 있다(Beekes, EDG s.v. νυ)."
    },
    {
@@ -230217,7 +230217,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "the",
     "syntax": "[DP [D αἱ] [NP πόλιες]] πόλιες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -230272,7 +230272,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것들의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP οἰκημενέων]] οἰκημενέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -230283,7 +230283,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP Ἴδῃ]] 전치사구를 이끌며 뒤의 Ἴδῃ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -230294,7 +230294,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP Ἴδῃ]] Ἴδῃ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -230340,7 +230340,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -231654,7 +231654,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -231665,7 +231665,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않고",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὔ] [HEAD ἐσήκουον]] ἐσήκουον에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -231699,7 +231699,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "오히려",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -231722,7 +231722,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
     "syntax": "[VP [V ἀπέδοξέ] [OBL σφι]] ἀπέδοξέ에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -231733,7 +231733,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않는다는 것",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT μὴ] [HEAD τιμωρέειν]] τιμωρέειν에 걸리는 부사적 수식어다.",
-    "background": "의도·가정을 부정한다.",
+    "background": "",
     "etymology": "μή는 PIE 금지 부정사 *meh₁에서 온 것으로 설명되며, 사실을 부정하는 οὐ와 달리 금지·소망·조건 같은 비사실의 부정을 맡는 구분이 그리스어에서 발달했다. 동계어로 산스크리트어 mā́와 아베스타어 mā, 아르메니아어 mi가 같은 금지 부정사다. 변화로는 *meh₁의 *eh₁가 그리스어에서 장모음 η(*eh₁ > ē)로 이어진 것이다. 현대 그리스어 μη(ν)이 금지·부정의 뜻으로 그대로 이어지며 μηδέ, μήτε 같은 합성어에도 남아 있다. 이 어근은 LSJ와 Beekes(EDG)가 *meh₁로 다룬다."
    },
    {
@@ -231767,7 +231767,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들은",
     "gloss_en": "who",
     "syntax": "[TP [DP οἳ] [VP ἀπαλλάσσοντο]] ἀπαλλάσσοντο의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -231778,7 +231778,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -231789,7 +231789,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ἀπαλλάσσοντο] [ADJUNCT δὴ]] ἀπαλλάσσοντο의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -231823,7 +231823,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -231846,7 +231846,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ἀγγέλους]] ἀγγέλους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -231868,7 +231868,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP ἀγγέλους]] ἀγγέλους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -231935,7 +231935,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 바로는",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP δοκέει]] δοκέει(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -231946,7 +231946,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -231957,7 +231957,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "내게",
     "gloss_en": "to me",
     "syntax": "[VP [V δοκέει] [OBL ἐμοὶ]] δοκέει에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -231991,7 +231991,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP πρηγμάτων]] πρηγμάτων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -232002,7 +232002,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -232035,7 +232035,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -237303,7 +237303,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -237314,7 +237314,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ὑπετίθετο] [ADJUNCT δὴ]] ὑπετίθετο의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -237325,7 +237325,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들을",
     "gloss_en": "these things",
     "syntax": "[VP [V ὑπετίθετο] [OBJ ταῦτά]] ὑπετίθετο의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -237336,7 +237336,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "to himself",
     "syntax": "[VP [V ὑπετίθετο] [OBL οἱ]] ὑπετίθετο에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -237370,7 +237370,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들이",
     "gloss_en": "these things",
     "syntax": "[TP [DP ταῦτα] [VP εὑρίσκων]] εὑρίσκων의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -237404,7 +237404,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~보다",
     "gloss_en": "or",
     "syntax": "[CP [C ἢ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἤ(또는, ~보다)는 확정된 PIE 재구형이 없는 접속사로, 호메로스의 ἠέ와 같은 계열이다. ἦ(참으로, 의문)와는 악센트와 뜻이 다른 별개 단어다. ‘또는’의 뜻과 비교급 뒤 ‘~보다’의 뜻을 한 단어가 맡는 것은 그리스어 안의 용법 발달이다. 다른 인도유럽어에서 분명한 동계어는 제시하기 어렵고, 현대 그리스어 ή(또는)가 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -237439,7 +237439,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들이",
     "gloss_en": "themselves",
     "syntax": "[TP [DP σφέας] [VP πρηθῆναι]] πρηθῆναι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -237462,7 +237462,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~라는 것을",
     "gloss_en": "because",
     "syntax": "[CP [C ὅτι] [TP ἀναπείσει]] ἀναπείσει(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 관계대명사 어근 *yo-에서 파생된 중성 주격/대격 형태 *yod와 접속사 *ti가 결합한 것으로, Beekes(EDG)는 이를 그리스어 내부의 문법화 과정으로 설명한다. Chantraine(DELG)은 이 단어가 초기에는 관계대명사적 의미를 지녔으나 점차 보문 접속사로 기능이 확장되었음을 지적한다. 현대 그리스어에서는 'ὅτι'가 여전히 'that'의 의미로 쓰이며, 고전기의 문법적 기능이 보존된 사례다. PIE 재구형 *yod-ti는 후두음이론상 *h₂yo-의 영급 어간에 기반하며, 굴절 과정에서 모음의 탈락과 재구조화를 겪었다."
    },
    {
@@ -237473,7 +237473,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~면",
     "gloss_en": "if",
     "syntax": "[CP [C ἢν] [TP προτείνῃ]] προτείνῃ(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Beekes(EDG)와 Chantraine(DELG)은 이 단어가 가정법을 이끄는 전형적인 시원(Proto-Greek) 조건 접속사로서 부사적 요소 *ei와 조건 입자 *an의 결합에서 발전했다고 본다. PIE 재구형 *ei('만약')와 *an의 합성 과정에서 음운론적 압축과 모음 연쇄의 축약을 겪었으며, 방언에 따라 ἤν, ἐάν, ἄν 등으로 분화되었다. 인도유럽어족 내에서 직접적인 동계 어형을 넓게 찾기보다는 그리스어군 내부의 통사적 문법화(grammaticalization) 결과물로 형성된 성격이 짙다. 현대 그리스어에서는 조건 접속사 eán 또는 an으로 이어져 여전히 가정문을 구성하는 필수적인 문법 형태소로 기능하고 있다."
    },
    {
@@ -237484,7 +237484,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않는다",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT μὴ] [HEAD προτείνῃ]] προτείνῃ에 걸리는 부사적 수식어다.",
-    "background": "의도·가정을 부정한다.",
+    "background": "",
     "etymology": "μή는 PIE 금지 부정사 *meh₁에서 온 것으로 설명되며, 사실을 부정하는 οὐ와 달리 금지·소망·조건 같은 비사실의 부정을 맡는 구분이 그리스어에서 발달했다. 동계어로 산스크리트어 mā́와 아베스타어 mā, 아르메니아어 mi가 같은 금지 부정사다. 변화로는 *meh₁의 *eh₁가 그리스어에서 장모음 η(*eh₁ > ē)로 이어진 것이다. 현대 그리스어 μη(ν)이 금지·부정의 뜻으로 그대로 이어지며 μηδέ, μήτε 같은 합성어에도 남아 있다. 이 어근은 LSJ와 Beekes(EDG)가 *meh₁로 다룬다."
    },
    {
@@ -237529,7 +237529,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않으리라는",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὐκ] [HEAD ἀναπείσει]] ἀναπείσει에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -237552,7 +237552,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그를",
     "gloss_en": "him",
     "syntax": "[VP [V ἀναπείσει] [OBJ μιν]] ἀναπείσει의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "호메로스 및 이오니아·도리스 방언의 3인칭 대격 대명사 μιν은 PIE 지시대명사/인칭대명사 어근 *me- / *mi- (혹은 지시어근 *i-에 대격 자음 *m-이 결합한 형태)에서 유래한 것으로 재구된다. 고대 아베스타어 im('이것을'), 고대 페르시아어 imam('이 사람을'), 라틴어 is/id의 대격 형태 등과 인도유럽어 대명사 어근 차원에서 동계 관계를 맺는다. Chantraine(DELG)과 Beekes(EDG)는 μιν이 아르카도-키프로스 방언 및 이오니아 방언 특유의 쇄클리틱 대격 형태로, 아티카 방언의 αὐτόν/νιν에 대응하는 서사시 고형(archaic form)이라고 설명한다. 현대 그리스어 일상어에서는 이 형태가 완벽히 소멸하고 현대 3인칭 대명사 τον/την/το 체계로 대체되었으나, 고전 문헌학 연구에서 서사시 전승의 방언적 기층을 증명하는 결정적 지표어로 남아 있다."
    },
    {
@@ -237587,7 +237587,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -237598,7 +237598,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않을까",
     "gloss_en": "not",
     "syntax": "[CP [C μὴ] [TP ἀπόλωνται]] ἀπόλωνται(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "의도·가정을 부정한다.",
+    "background": "",
     "etymology": "μή는 PIE 금지 부정사 *meh₁에서 온 것으로 설명되며, 사실을 부정하는 οὐ와 달리 금지·소망·조건 같은 비사실의 부정을 맡는 구분이 그리스어에서 발달했다. 동계어로 산스크리트어 mā́와 아베스타어 mā, 아르메니아어 mi가 같은 금지 부정사다. 변화로는 *meh₁의 *eh₁가 그리스어에서 장모음 η(*eh₁ > ē)로 이어진 것이다. 현대 그리스어 μη(ν)이 금지·부정의 뜻으로 그대로 이어지며 μηδέ, μήτε 같은 합성어에도 남아 있다. 이 어근은 LSJ와 Beekes(EDG)가 *meh₁로 다룬다."
    },
    {
@@ -237609,7 +237609,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -237642,7 +237642,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Λυδοί]] Λυδοί에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -237664,7 +237664,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~면",
     "gloss_en": "if",
     "syntax": "[CP [C ἢν] [TP ὑπεκδράμωσι]] ὑπεκδράμωσι(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Beekes(EDG)와 Chantraine(DELG)은 이 단어가 가정법을 이끄는 전형적인 시원(Proto-Greek) 조건 접속사로서 부사적 요소 *ei와 조건 입자 *an의 결합에서 발전했다고 본다. PIE 재구형 *ei('만약')와 *an의 합성 과정에서 음운론적 압축과 모음 연쇄의 축약을 겪었으며, 방언에 따라 ἤν, ἐάν, ἄν 등으로 분화되었다. 인도유럽어족 내에서 직접적인 동계 어형을 넓게 찾기보다는 그리스어군 내부의 통사적 문법화(grammaticalization) 결과물로 형성된 성격이 짙다. 현대 그리스어에서는 조건 접속사 eán 또는 an으로 이어져 여전히 가정문을 구성하는 필수적인 문법 형태소로 기능하고 있다."
    },
    {
@@ -237675,7 +237675,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP παρεὸν]] παρεὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -237722,7 +237722,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "from",
     "syntax": "[PP [P ἀπὸ] [NP Περσέων]] 전치사구를 이끌며 뒤의 Περσέων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
    {
@@ -237733,7 +237733,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Περσέων]] Περσέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -240596,7 +240596,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -240607,7 +240607,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Βραγχίδας]] 전치사구를 이끌며 뒤의 Βραγχίδας에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -240641,7 +240641,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 대표해",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP πάντων]] 전치사구를 이끌며 뒤의 πάντων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -240686,7 +240686,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "다음과 같이",
     "gloss_en": "the following",
     "syntax": "[VP [V ἐπειρωτῶν] [OBJ τάδε]] ἐπειρωτῶν의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 지시 대명사간 어근 *to-에 강조형 접미사 *-de가 결합한 형태이며, 원시인도유럽어의 원격/근격 지시 체계에 기원한다. Chantraine(DELG)은 이 지시사가 호메로스 시기부터 이미 관사적 용법과 대명사적 용법을 동시에 지니며 고대 그리스어 지시 체계의 축을 이뤘다고 설명한다. 동계어로 산스크리트어 tád('그것'), 고대 영어 þæt('that') 등이 있으며, 게르만어파와 그리스어 사이의 지시사 격변화 및 접미사 결합 양상을 잘 보여준다. 현대 그리스어의 지시사 체계에도 이 고대 지시 대명사의 파생 형태들이 다양한 통사적 환경에서 잔존해 있다."
    },
    {
@@ -240720,7 +240720,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게",
     "gloss_en": "from",
     "syntax": "[PP [P παρʼ] [NP ἡμέας]] 전치사구를 이끌며 뒤의 ἡμέας에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -240764,7 +240764,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~인",
     "gloss_en": "the",
     "syntax": "[DP [D ὁ] [NP Λυδός]] Λυδός에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -240820,7 +240820,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP Περσέων]] 전치사구를 이끌며 뒤의 Περσέων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -240842,7 +240842,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들은",
     "gloss_en": "who",
     "syntax": "[TP [DP οἳ] [VP ἐξαιτέονται]] ἐξαιτέονται의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -240853,7 +240853,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δέ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -240864,7 +240864,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그를",
     "gloss_en": "him",
     "syntax": "[VP [V ἐξαιτέονται] [OBJ μιν]] ἐξαιτέονται의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "호메로스 및 이오니아·도리스 방언의 3인칭 대격 대명사 μιν은 PIE 지시대명사/인칭대명사 어근 *me- / *mi- (혹은 지시어근 *i-에 대격 자음 *m-이 결합한 형태)에서 유래한 것으로 재구된다. 고대 아베스타어 im('이것을'), 고대 페르시아어 imam('이 사람을'), 라틴어 is/id의 대격 형태 등과 인도유럽어 대명사 어근 차원에서 동계 관계를 맺는다. Chantraine(DELG)과 Beekes(EDG)는 μιν이 아르카도-키프로스 방언 및 이오니아 방언 특유의 쇄클리틱 대격 형태로, 아티카 방언의 αὐτόν/νιν에 대응하는 서사시 고형(archaic form)이라고 설명한다. 현대 그리스어 일상어에서는 이 형태가 완벽히 소멸하고 현대 3인칭 대명사 τον/την/το 체계로 대체되었으나, 고전 문헌학 연구에서 서사시 전승의 방언적 기층을 증명하는 결정적 지표어로 남아 있다."
    },
    {
@@ -240928,7 +240928,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "우리는",
     "gloss_en": "we",
     "syntax": "[TP [DP ἡμεῖς] [VP τετολμήκαμεν]] τετολμήκαμεν의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE *n̥s-me-('우리')에서 유래한 형태이다. Beekes(EDG)는 이 형태가 호메로스 방언의 특징적인 여격 복수형이라고 설명한다. 어원적으로는 PIE 1인칭 복수 대명사 어근에 기반한다. 현대 그리스어에서는 ἡμῖν이 사라지고 ἡμᾶς(대격)의 변형이나 다른 형태가 쓰이지만, 고전 그리스어의 문법적 흔적은 여전히 연구 대상이다."
    },
    {
@@ -240939,7 +240939,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -240962,7 +240962,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP δύναμιν]] δύναμιν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -240995,7 +240995,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP ἱκέτην]] ἱκέτην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -241017,7 +241017,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~까지",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP τόδε]] 전치사구를 이끌며 뒤의 τόδε에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -241039,7 +241039,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않았습니다",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT οὐ] [HEAD τετολμήκαμεν]] τετολμήκαμεν에 걸리는 부사적 수식어다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -241074,7 +241074,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 전에는",
     "gloss_en": "before",
     "syntax": "[CP [C πρὶν] [TP δηλωθῇ]] δηλωθῇ(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 재구형 *per-('앞으로, 건너서')에서 유래한 부사적 격형으로, 후두음이론상 *per-h₁-의 영급 어간에 기원한다. Beekes(EDG)는 이 단어가 그리스어 내에서 부사 및 접속사로 기능이 확장되었음을 지적하며, 산스크리트어 purā('이전에')와 동계어임을 명시한다. 의미적으로는 공간적 '앞'에서 시간적 '이전'으로 전이되었으며, 호메로스 서사시에서는 부정사구와 결합하여 선행 사건을 제한하는 용법으로 정착했다. 현대 그리스어에서도 πρίν으로 이어져 시간적 선후 관계를 나타내는 필수적인 접속사로 그 흔적이 남아 있다."
    },
    {
@@ -241085,7 +241085,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~라면",
     "gloss_en": "would",
     "syntax": "[XP [HEAD δηλωθῇ] [ADJUNCT ἂν]] δηλωθῇ의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -241096,7 +241096,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 것이",
     "gloss_en": "the",
     "syntax": "[TP [DP τὸ] [VP δηλωθῇ]] δηλωθῇ의 주어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -241107,7 +241107,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에게서",
     "gloss_en": "from",
     "syntax": "[PP [P ἀπὸ] [NP σεῦ]] 전치사구를 이끌며 뒤의 σεῦ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
    {
@@ -241118,7 +241118,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그대",
     "gloss_en": "you",
     "syntax": "[PP [P ἀπὸ] [NP σεῦ]] 전치사 ἀπὸ의 지배를 받는다.",
-    "background": "아폴론을 말한다.",
+    "background": "",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -241129,7 +241129,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "우리에게",
     "gloss_en": "us",
     "syntax": "[VP [V δηλωθῇ] [OBL ἡμῖν]] δηλωθῇ에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE *n̥s-me-('우리')에서 유래한 형태이다. Beekes(EDG)는 이 형태가 호메로스 방언의 특징적인 여격 복수형이라고 설명한다. 어원적으로는 PIE 1인칭 복수 대명사 어근에 기반한다. 현대 그리스어에서는 ἡμῖν이 사라지고 ἡμᾶς(대격)의 변형이나 다른 형태가 쓰이지만, 고전 그리스어의 문법적 흔적은 여전히 연구 대상이다."
    },
    {
@@ -241186,7 +241186,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그는",
     "gloss_en": "he",
     "syntax": "[TP [DP ὃ] [VP ἐπειρώτα]] ἐπειρώτα의 주어다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -241197,7 +241197,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -241208,7 +241208,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것을",
     "gloss_en": "these things",
     "syntax": "[VP [V ἐπειρώτα] [OBJ ταῦτα]] ἐπειρώτα의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -241242,7 +241242,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -241264,7 +241264,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP χρησμὸν]] χρησμὸν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -241275,7 +241275,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "같은",
     "gloss_en": "himself",
     "syntax": "[NP [ADJUNCT αὐτόν] [HEAD χρησμὸν]] χρησμὸν에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -241286,7 +241286,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
     "syntax": "[VP [V ἔφαινε] [OBL σφι]] ἔφαινε에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -243028,7 +243028,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -243039,7 +243039,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하자",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP ἔμαθον]] ἔμαθον(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -243062,7 +243062,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 일이",
     "gloss_en": "these things",
     "syntax": "[TP [DP ταῦτα] [VP πρησσόμενα]] πρησσόμενα의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -243085,7 +243085,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 의해",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP Μυτιληναίων]] 전치사구를 이끌며 뒤의 Μυτιληναίων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -243096,7 +243096,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Μυτιληναίων]] Μυτιληναίων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -243141,7 +243141,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Λέσβον]] 전치사구를 이끌며 뒤의 Λέσβον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -243186,7 +243186,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Χίον]] 전치사구를 이끌며 뒤의 Χίον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -243208,7 +243208,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "거기에서",
     "gloss_en": "from then on",
     "syntax": "[VP [ADJUNCT ἐνθεῦτεν] [HEAD ἐξεδόθη]] ἐξεδόθη에 걸리는 부사적 수식어다.",
-    "background": "앞서 말한 지점에서 이어 감을 말한다.",
+    "background": "",
     "etymology": "ἔνθα에 분리 접미 -θεν이 붙은 계열이다. 아티카 ἐντεῦθεν과는 기식의 이동(θ-τ)만 다르다. PIE *h₁en('안')이 바탕이며 라틴어 inde가 기능상 짝이다. 문어 εντεύθεν이 현대 그리스어에 남아 있다(Beekes, EDG s.v. ἔνθα)."
    },
    {
@@ -243219,7 +243219,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -243230,7 +243230,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from, by",
     "syntax": "[PP [P ἐξ] [NP ἱροῦ]] 전치사구를 이끌며 뒤의 ἱροῦ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -243286,7 +243286,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 의해",
     "gloss_en": "by",
     "syntax": "[PP [P ὑπὸ] [NP Χίων]] 전치사구를 이끌며 뒤의 Χίων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "조인도유럽어(PIE) 재구형 *upó('아래에서 위로, 아래에')에서 유래한 전치사로, 초기 인도유럽어의 시상·위치 부사적 기원을 잘 보여준다. 동계어로는 산스크리트어 upa('~쪽으로, ~아래에'), 라틴어 sub('~아래에', *sup-에서 발생한 음운 이형), 고대 고지 독일어 uf('위에') 등이 관찰되며 이들은 공간 지적 기능을 보존하고 있다. 그리스어 음운 변화 과정에서 어두 후두음 또는 마찰음 *s-가 이탈하면서 기식음(rough breathing) ὑ-로 전착되었고, 뒤따르는 어휘의 거친 기식(ὑπ᾽ Αἴαντος)에 영향받아 모음탈락(elision) 현상이 발생하였다. Frisk(GEW) 및 Chantraine(DELG)은 ὑπό가 하위 공간 지칭에서 격 지배를 통해 비유적 행위자 지목으로 의미 확장된 과정을 입증하며, 현대 라틴어 차용어를 통해 영어 prefix sub- 및 현대 그리스어 전치사 υπό에 그 형태가 선명히 유지되고 있다고 언급한다."
    },
    {
@@ -243332,7 +243332,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -243343,7 +243343,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Χῖοι]] Χῖοι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -243365,7 +243365,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 대가로",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP μισθῷ]] 전치사구를 이끌며 뒤의 μισθῷ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -243376,7 +243376,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP Ἀταρνέι]] Ἀταρνέι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -244848,7 +244848,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "this",
     "syntax": "[NP [ADJUNCT οὗτος] [HEAD ὡνὴρ]] ὡνὴρ에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -244881,7 +244881,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 의해",
     "gloss_en": "by",
     "syntax": "[PP [P ὑπὸ] [NP Κύρου]] 전치사구를 이끌며 뒤의 Κύρου에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "조인도유럽어(PIE) 재구형 *upó('아래에서 위로, 아래에')에서 유래한 전치사로, 초기 인도유럽어의 시상·위치 부사적 기원을 잘 보여준다. 동계어로는 산스크리트어 upa('~쪽으로, ~아래에'), 라틴어 sub('~아래에', *sup-에서 발생한 음운 이형), 고대 고지 독일어 uf('위에') 등이 관찰되며 이들은 공간 지적 기능을 보존하고 있다. 그리스어 음운 변화 과정에서 어두 후두음 또는 마찰음 *s-가 이탈하면서 기식음(rough breathing) ὑ-로 전착되었고, 뒤따르는 어휘의 거친 기식(ὑπ᾽ Αἴαντος)에 영향받아 모음탈락(elision) 현상이 발생하였다. Frisk(GEW) 및 Chantraine(DELG)은 ὑπό가 하위 공간 지칭에서 격 지배를 통해 비유적 행위자 지목으로 의미 확장된 과정을 입증하며, 현대 라틴어 차용어를 통해 영어 prefix sub- 및 현대 그리스어 전치사 υπό에 그 형태가 선명히 유지되고 있다고 언급한다."
    },
    {
@@ -244926,7 +244926,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하자",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP ἀπίκετο]] ἀπίκετο(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -244949,7 +244949,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Ἰωνίην]] 전치사구를 이끌며 뒤의 Ἰωνίην에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -244960,7 +244960,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Ἰωνίην]] Ἰωνίην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -244994,7 +244994,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὰς] [NP πόλιας]] πόλιας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -245027,7 +245027,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~할 때마다",
     "gloss_en": "so that",
     "syntax": "[CP [C ὅκως] [TP ἐπόρθεε]] ἐπόρθεε(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "관계 어간 *yo-와 의문 어간 *kʷo-의 결합이다. 라틴어 quō와 산스크리트어 kathā́가 *kʷo-의 동계형이다. 이오니아는 κ, 아티카는 π를 보인다. 현대 그리스어 όπως에 남아 있다(Beekes, EDG s.v. πο-)."
    },
    {
@@ -245038,7 +245038,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -245072,7 +245072,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἐνθεῦτεν]] ἐνθεῦτεν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -245083,7 +245083,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "다음에는",
     "gloss_en": "from then on",
     "syntax": "[VP [ADJUNCT ἐνθεῦτεν] [HEAD ἐπόρθεε]] ἐπόρθεε에 걸리는 부사적 수식어다.",
-    "background": "앞서 말한 지점에서 이어 감을 말한다.",
+    "background": "",
     "etymology": "ἔνθα에 분리 접미 -θεν이 붙은 계열이다. 아티카 ἐντεῦθεν과는 기식의 이동(θ-τ)만 다르다. PIE *h₁en('안')이 바탕이며 라틴어 inde가 기능상 짝이다. 문어 εντεύθεν이 현대 그리스어에 남아 있다(Beekes, EDG s.v. ἔνθα)."
    },
    {
@@ -245117,7 +245117,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP τείχεα]] 전치사구를 이끌며 뒤의 τείχεα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -245128,7 +245128,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP τείχεα]] τείχεα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -249409,7 +249409,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 외에",
     "gloss_en": "against",
     "syntax": "[VP [ADJUNCT πρὸς] [HEAD ὤμοσαν]] ὤμοσαν에 걸리는 부사적 수식어다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -249420,7 +249420,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -249442,7 +249442,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -249487,7 +249487,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -249510,7 +249510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않겠다고",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT μὴ] [HEAD ἥξειν]] ἥξειν에 걸리는 부사적 수식어다.",
-    "background": "의도·가정을 부정한다.",
+    "background": "",
     "etymology": "μή는 PIE 금지 부정사 *meh₁에서 온 것으로 설명되며, 사실을 부정하는 οὐ와 달리 금지·소망·조건 같은 비사실의 부정을 맡는 구분이 그리스어에서 발달했다. 동계어로 산스크리트어 mā́와 아베스타어 mā, 아르메니아어 mi가 같은 금지 부정사다. 변화로는 *meh₁의 *eh₁가 그리스어에서 장모음 η(*eh₁ > ē)로 이어진 것이다. 현대 그리스어 μη(ν)이 금지·부정의 뜻으로 그대로 이어지며 μηδέ, μήτε 같은 합성어에도 남아 있다. 이 어근은 LSJ와 Beekes(EDG)가 *meh₁로 다룬다."
    },
    {
@@ -249521,7 +249521,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 전에는",
     "gloss_en": "before",
     "syntax": "[VP [ADJUNCT πρὶν] [HEAD ἥξειν]] ἥξειν에 걸리는 부사적 수식어다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 재구형 *per-('앞으로, 건너서')에서 유래한 부사적 격형으로, 후두음이론상 *per-h₁-의 영급 어간에 기원한다. Beekes(EDG)는 이 단어가 그리스어 내에서 부사 및 접속사로 기능이 확장되었음을 지적하며, 산스크리트어 purā('이전에')와 동계어임을 명시한다. 의미적으로는 공간적 '앞'에서 시간적 '이전'으로 전이되었으며, 호메로스 서사시에서는 부정사구와 결합하여 선행 사건을 제한하는 용법으로 정착했다. 현대 그리스어에서도 πρίν으로 이어져 시간적 선후 관계를 나타내는 필수적인 접속사로 그 흔적이 남아 있다."
    },
    {
@@ -249532,7 +249532,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Φωκαίην]] 전치사구를 이끌며 뒤의 Φωκαίην에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -249566,7 +249566,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하기 전에는",
     "gloss_en": "before",
     "syntax": "[CP [C πρὶν] [TP ἀναφανῆναι]] ἀναφανῆναι(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 재구형 *per-('앞으로, 건너서')에서 유래한 부사적 격형으로, 후두음이론상 *per-h₁-의 영급 어간에 기원한다. Beekes(EDG)는 이 단어가 그리스어 내에서 부사 및 접속사로 기능이 확장되었음을 지적하며, 산스크리트어 purā('이전에')와 동계어임을 명시한다. 의미적으로는 공간적 '앞'에서 시간적 '이전'으로 전이되었으며, 호메로스 서사시에서는 부정사구와 결합하여 선행 사건을 제한하는 용법으로 정착했다. 현대 그리스어에서도 πρίν으로 이어져 시간적 선후 관계를 나타내는 필수적인 접속사로 그 흔적이 남아 있다."
    },
    {
@@ -249577,7 +249577,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~보다",
     "gloss_en": "or",
     "syntax": "[CP [C ἢ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἤ(또는, ~보다)는 확정된 PIE 재구형이 없는 접속사로, 호메로스의 ἠέ와 같은 계열이다. ἦ(참으로, 의문)와는 악센트와 뜻이 다른 별개 단어다. ‘또는’의 뜻과 비교급 뒤 ‘~보다’의 뜻을 한 단어가 맡는 것은 그리스어 안의 용법 발달이다. 다른 인도유럽어에서 분명한 동계어는 제시하기 어렵고, 현대 그리스어 ή(또는)가 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -249588,7 +249588,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP μύδρον]] μύδρον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -249610,7 +249610,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "that",
     "syntax": "[NP [ADJUNCT τοῦτον] [HEAD μύδρον]] μύδρον에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -249645,7 +249645,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -249656,7 +249656,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들이",
     "gloss_en": "their",
     "syntax": "[TP [DP αὐτῶν] [VP στελλομένων]] στελλομένων의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -249667,7 +249667,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "to",
     "syntax": "[PP [P ἐπὶ] [NP Κύρνον]] 전치사구를 이끌며 뒤의 Κύρνον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -249678,7 +249678,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Κύρνον]] Κύρνον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -249711,7 +249711,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ἀστῶν]] ἀστῶν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -249756,7 +249756,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -249767,7 +249767,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -249789,7 +249789,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 대한",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP πόλιος]] πόλιος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -249811,7 +249811,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -249822,7 +249822,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ἠθέων]] ἠθέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -249844,7 +249844,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP χώρης]] χώρης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -249877,7 +249877,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -249923,7 +249923,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Φωκαίην]] 전치사구를 이끌며 뒤의 Φωκαίην에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -249934,7 +249934,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Φωκαίην]] Φωκαίην에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -249967,7 +249967,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -249978,7 +249978,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들 중",
     "gloss_en": "their",
     "syntax": "[NP [DP αὐτῶν] [HEAD οἳ]] οἳ에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -249989,7 +249989,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ὅρκιον]] ὅρκιον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -250035,7 +250035,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP Οἰνουσσέων]] 전치사구를 이끌며 뒤의 Οἰνουσσέων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -250046,7 +250046,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP Οἰνουσσέων]] Οἰνουσσέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -250086,7 +250086,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 뒤에",
     "gloss_en": "as soon as",
     "syntax": "[CP [C ἐπείτε] [TP ἀπίκοντο]] ἀπίκοντο(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἐπεί와 τε의 결합이다. ἐπεί는 ἐπί와 εἰ로 풀이되고 τε는 PIE *kʷe로 라틴어 -que와 같다. 헤로도토스에 특히 잦다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἐπεί)."
    },
    {
@@ -250097,7 +250097,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -250108,7 +250108,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Κύρνον]] 전치사구를 이끌며 뒤의 Κύρνον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -250119,7 +250119,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Κύρνον]] Κύρνον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -250176,7 +250176,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~와 함께",
     "gloss_en": "after",
     "syntax": "[PP [P μετὰ] [NP ἀπικομένων]] 전치사구를 이끌며 뒤의 ἀπικομένων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *me-t-uh₂ 또는 어근 *medʰi-('중간, 사이에', e급 어간)와 연관되며, 라틴어 medius, 고대 영어 mid, 고대 고지 독일어 mit('함께') 등과 직접 동계어 관계를 맺는다. 호메로스 언어에서 대격(acc.)을 지배할 때는 '~의 한가운데로, ~ 속으로'라는 이동과 방향의 의미를 띠고, 속격(gen.)과 쓰일 때는 '함께', 여격(dat.)과 쓰일 때는 '사이에'라는 정적인 의미를 지니는 격 지배 분화(case-governance differentiation)를 겪었다; 이 변화는 Chantraine(DELG)에 의해 세부 분석된 바 있다. 현대 그리스어에서도 메타(μετά)는 전치사 및 '너머, 변형'을 뜻하는 접두사(meta-)로 활발히 사용된다. 영어의 metabolism, metaphor 등에 접두사 형태의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -250187,7 +250187,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP ἀπικομένων]] ἀπικομένων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -250198,7 +250198,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "먼저",
     "gloss_en": "formerly",
     "syntax": "[VP [ADJUNCT πρότερον] [HEAD ἀπικομένων]] ἀπικομένων에 걸리는 부사적 수식어다.",
-    "background": "시간상 앞섬을 말한다.",
+    "background": "",
     "etymology": "PIE *pro-('앞으로')에 비교급 접미사 *-tero-가 결합한 *pro-tero-에서 유래하였다. Beekes(EDG)는 어근 *pro와 비교급 접사 *-tero-의 결합으로 형성된 대표적 비교급 형용사형으로 명시한다. 산스크리트어 prátara-('더 앞으로'), 라틴어 pro, 고대 영어 fora 등과 직접적인 동계어를 형성한다. 비교급 어미 *-tero-의 부가로 단순 방향 어휘에서 시간적/공간적 선후관계를 비교 규정하는 의미로 특수화되었다. 현대 그리스어에서는 문어체 표기나 학술 어휘(예: προτεραιότητα '우선순위') 속에 그 어근이 고스란히 남아 있다."
    },
    {
@@ -250221,7 +250221,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 동안",
     "gloss_en": "upon",
     "syntax": "[PP [P ἐπʼ] [NP ἔτεα]] 전치사구를 이끌며 뒤의 ἔτεα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -250254,7 +250254,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -250288,7 +250288,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -250311,7 +250311,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -250322,7 +250322,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD ἦγον] [ADJUNCT δὴ]] ἦγον의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -250333,7 +250333,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -250356,7 +250356,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP ἅπαντας]] ἅπαντας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -250401,7 +250401,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그래서",
     "gloss_en": "therefore",
     "syntax": "[CP [C ὦν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "어원은 다소 불확실하나, PIE 어근 *h₁eu- (비어있다) 또는 존재 동사 어근 *h₁es-의 분사/부사 파생형 *h₁s-ónt- / *h₁s-wn- (진실로 있는 것)에서 유래했다는 학설이 제기된다. 동계어 가능성으로 히타이트어 a-as-su(좋은, 참된) 또는 라틴어 sunt의 어근 요소가 논의된다. 그리스어 내부에서 명사적/분사적 성질이 소실되고 담화 표지(discourse marker) 및 결론·강조 소사로 문법화(grammaticalization)하는 어휘화 과정을 겪었다. Chantraine(DELG)은 서사시에서 ὡς οὖν, δὴ οὖν 등의 어셈블리로 사용되며 사실의 확정성을 표지하는 담화적 기능을 완성했다고 분석한다. 현대 그리스어에서도 문어체 표현 οὖν 및 대화체 담화 표지 등으로 그 흔적이 통용된다."
    },
    {
@@ -250412,7 +250412,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 맞서",
     "gloss_en": "upon",
     "syntax": "[PP [P ἐπʼ] [NP αὐτοὺς]] 전치사구를 이끌며 뒤의 αὐτοὺς에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -250423,7 +250423,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들",
     "gloss_en": "they",
     "syntax": "[PP [P ἐπʼ] [NP αὐτοὺς]] 전치사 ἐπʼ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -250479,7 +250479,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -254173,7 +254173,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δέ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -254184,7 +254184,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~처럼",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP ἔρηται]] ἔρηται(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -254195,7 +254195,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -254206,7 +254206,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "앞서",
     "gloss_en": "former",
     "syntax": "[VP [ADJUNCT πρότερόν] [HEAD ἔρηται]] ἔρηται에 걸리는 부사적 수식어다.",
-    "background": "시간상 앞섬을 말한다.",
+    "background": "",
     "etymology": "PIE *pro-('앞으로')에 비교급 접미사 *-tero-가 결합한 *pro-tero-에서 유래하였다. Beekes(EDG)는 어근 *pro와 비교급 접사 *-tero-의 결합으로 형성된 대표적 비교급 형용사형으로 명시한다. 산스크리트어 prátara-('더 앞으로'), 라틴어 pro, 고대 영어 fora 등과 직접적인 동계어를 형성한다. 비교급 어미 *-tero-의 부가로 단순 방향 어휘에서 시간적/공간적 선후관계를 비교 규정하는 의미로 특수화되었다. 현대 그리스어에서는 문어체 표기나 학술 어휘(예: προτεραιότητα '우선순위') 속에 그 어근이 고스란히 남아 있다."
    },
    {
@@ -254217,7 +254217,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "내가",
     "gloss_en": "me",
     "syntax": "[VP [V ἔρηται] [OBL μοι]] ἔρηται에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -254240,7 +254240,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~과 직접",
     "gloss_en": "him",
     "syntax": "[VP [V ποιησάμενοι] [OBL αὐτῷ]] ποιησάμενοι에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -254308,7 +254308,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이리하여",
     "gloss_en": "thus",
     "syntax": "[VP [ADJUNCT οὕτω] [HEAD ἐδεδούλωτο]] ἐδεδούλωτο에 걸리는 부사적 수식어다.",
-    "background": "앞뒤 내용을 받아 방식을 말한다.",
+    "background": "",
     "etymology": "PIE 지시 대명사 어근 *so-('그')와 *to-('그')의 결합형에서 유래하며, '그와 같이'라는 의미로 정착되었다. Chantraine(DELG)은 이 단어가 그리스어의 지시 부사 체계에서 핵심적인 위치를 차지한다고 설명한다. 고대 인도어의 tadā('그때')와 동계어이며, 이는 인도유럽어 공통의 지시 대명사 체계에서 파생되었다. 현대 그리스어에서는 ἔτσι로 대체되었으나, 고전 문헌에서는 여전히 지시적 부사로 중요한 역할을 한다."
    },
    {
@@ -254319,7 +254319,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[PtclP δὴ] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -254330,7 +254330,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP δεύτερον]] δεύτερον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -254375,7 +254375,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하자",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP ὡς]] ὡς(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -254386,7 +254386,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -254397,7 +254397,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τοὺς] [NP Ἴωνας]] Ἴωνας에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -254408,7 +254408,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 있는",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP ἠπείρῳ]] 전치사구를 이끌며 뒤의 ἠπείρῳ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -254419,7 +254419,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "to the",
     "syntax": "[DP [D τῇ] [NP ἠπείρῳ]] ἠπείρῳ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -254475,7 +254475,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Ἴωνες]] Ἴωνες에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -254486,7 +254486,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὰς] [NP νήσους]] νήσους에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -254543,7 +254543,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 일을",
     "gloss_en": "these things",
     "syntax": "[VP [V καταρρωδήσαντες] [OBJ ταῦτα]] καταρρωδήσαντες의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -254554,7 +254554,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신들을",
     "gloss_en": "themselves",
     "syntax": "[VP [V ἔδοσαν] [OBJ σφέας]] ἔδοσαν의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -254565,7 +254565,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~직접",
     "gloss_en": "they",
     "syntax": "[AP αὐτοὺς] 홀로 쓰여 뜻을 보태는 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -254617,7 +254617,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -254639,7 +254639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -254662,7 +254662,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~않게",
     "gloss_en": "nothing",
     "syntax": "[VP [ADJUNCT οὐδὲν] [HEAD ἧσσον]] ἧσσον에 걸리는 부사적 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "οὐ('아니')와 δέ('그리고')와 ἕν('하나')의 합성어로, PIE 부정어 *ne('아니')와 수사 *oi-no-('하나')에서 유래한다. Beekes(EDG)는 이 단어가 그리스어의 부정 표현 체계에서 가장 강력한 강조를 나타내는 어휘임을 지적한다. Chantraine(DELG)은 이 단어가 호메로스 서사시에서 부정의 의미를 강조하는 데 필수적인 어휘임을 강조한다. 현대 그리스어의 οὐδέν('아무것도 아님')으로 그 형태와 의미가 그대로 계승되었다."
    },
    {
@@ -254684,7 +254684,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Πανιώνιον]] 전치사구를 이끌며 뒤의 Πανιώνιον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -254695,7 +254695,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἐς]] ἐς에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -254807,7 +254807,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한 그것에",
     "gloss_en": "to the",
     "syntax": "[VP [V ἐπείθοντο] [OBL τῇ]] ἐπείθοντο에 걸리는 여격이다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -254818,7 +254818,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "if",
     "syntax": "[CP [C εἰ] [TP ἐπείθοντο]] ἐπείθοντο(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "εἰ는 조건 접속사로 확정된 PIE 재구형이 없다. 지시 어근 *h₁ey-(이, 그렇게)에서 왔다는 설이 있고, 호메로스의 αἰ(αἴ κε)는 같은 소사의 이형으로 본다. 같은 어근을 라틴어 ita(그렇게)와 산스크리트어 itthā́(그렇게)에서 찾는 제안이 있으나 εἰ와의 직접 연결은 확정적이지 않다. 현대 그리스어 αν은 ἐάν(εἰ+ἄν)에서 이어져 ‘만약’을 뜻하고, εἰ는 ει δυνατόν 같은 고정 표현에 남아 있다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -254853,7 +254853,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~터이다",
     "gloss_en": "would",
     "syntax": "[XP [HEAD παρεῖχε] [ADJUNCT ἂν]] παρεῖχε의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
    {
@@ -254864,7 +254864,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
     "syntax": "[VP [V παρεῖχε] [OBL σφι]] παρεῖχε에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -264217,7 +264217,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ἡ] [NP Πυθίη]] Πυθίη에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -264228,7 +264228,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -264250,7 +264250,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들에게",
     "gloss_en": "to them",
     "syntax": "[VP [V χρᾷ] [OBL σφι]] χρᾷ에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -264261,7 +264261,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~처럼",
     "gloss_en": "when",
     "syntax": "[CP [C ὡς] [TP λέγουσι]] λέγουσι(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -264272,7 +264272,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "스스로",
     "gloss_en": "they themselves",
     "syntax": "[TP [DP αὐτοὶ] [VP λέγουσι]] λέγουσι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -264318,7 +264318,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~로",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP τόνῳ]] 전치사구를 이끌며 뒤의 τόνῳ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -264351,7 +264351,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "다음을",
     "gloss_en": "the following",
     "syntax": "[VP [V χρᾷ] [OBJ τάδε]] χρᾷ의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 지시 대명사간 어근 *to-에 강조형 접미사 *-de가 결합한 형태이며, 원시인도유럽어의 원격/근격 지시 체계에 기원한다. Chantraine(DELG)은 이 지시사가 호메로스 시기부터 이미 관사적 용법과 대명사적 용법을 동시에 지니며 고대 그리스어 지시 체계의 축을 이뤘다고 설명한다. 동계어로 산스크리트어 tád('그것'), 고대 영어 þæt('that') 등이 있으며, 게르만어파와 그리스어 사이의 지시사 격변화 및 접미사 결합 양상을 잘 보여준다. 현대 그리스어의 지시사 체계에도 이 고대 지시 대명사의 파생 형태들이 다양한 통사적 환경에서 잔존해 있다."
    },
    {
@@ -264373,7 +264373,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -264384,7 +264384,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~말라",
     "gloss_en": "not",
     "syntax": "[VP [ADJUNCT μὴ] [HEAD πυργοῦτε]] πυργοῦτε에 걸리는 부사적 수식어다.",
-    "background": "의도·가정을 부정한다.",
+    "background": "",
     "etymology": "μή는 PIE 금지 부정사 *meh₁에서 온 것으로 설명되며, 사실을 부정하는 οὐ와 달리 금지·소망·조건 같은 비사실의 부정을 맡는 구분이 그리스어에서 발달했다. 동계어로 산스크리트어 mā́와 아베스타어 mā, 아르메니아어 mi가 같은 금지 부정사다. 변화로는 *meh₁의 *eh₁가 그리스어에서 장모음 η(*eh₁ > ē)로 이어진 것이다. 현대 그리스어 μη(ν)이 금지·부정의 뜻으로 그대로 이어지며 μηδέ, μήτε 같은 합성어에도 남아 있다. 이 어근은 LSJ와 Beekes(EDG)가 *meh₁로 다룬다."
    },
    {
@@ -264441,7 +264441,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γάρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -264452,7 +264452,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~라면",
     "gloss_en": "(modal particle)",
     "syntax": "[XP [HEAD ἔθηκε] [ADJUNCT κʼ]] ἔθηκε의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "κε(ν)는 접속법·희구법·미래와 함께 가능성·조건을 더하는 후접 소사로, 아티카의 ἄν에 해당하는 호메로스 형태다. 확정된 PIE 재구형이 없고 ἄν과 같은 어원인지도 확정되지 않았다. 아이올리스·키프로스 방언의 κε·κα와 같은 계열로 보는 설이 있다. 다른 인도유럽어에서 분명한 동계어는 제시하기 어렵고, 고전기 이후에는 ἄν에 밀려 현대 그리스어에 남아 있지 않다. 용법은 Denniston(The Greek Particles)과 LSJ에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -264486,7 +264486,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만약",
     "gloss_en": "whether",
     "syntax": "[CP [C εἴ] [TP ἐβούλετο]] ἐβούλετο(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "εἰ는 조건 접속사로 확정된 PIE 재구형이 없다. 지시 어근 *h₁ey-(이, 그렇게)에서 왔다는 설이 있고, 호메로스의 αἰ(αἴ κε)는 같은 소사의 이형으로 본다. 같은 어근을 라틴어 ita(그렇게)와 산스크리트어 itthā́(그렇게)에서 찾는 제안이 있으나 εἰ와의 직접 연결은 확정적이지 않다. 현대 그리스어 αν은 ἐάν(εἰ+ἄν)에서 이어져 ‘만약’을 뜻하고, εἰ는 ει δυνατόν 같은 고정 표현에 남아 있다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -264497,7 +264497,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~라면",
     "gloss_en": "(modal particle)",
     "syntax": "[XP [HEAD ἐβούλετο] [ADJUNCT κʼ]] ἐβούλετο의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "κε(ν)는 접속법·희구법·미래와 함께 가능성·조건을 더하는 후접 소사로, 아티카의 ἄν에 해당하는 호메로스 형태다. 확정된 PIE 재구형이 없고 ἄν과 같은 어원인지도 확정되지 않았다. 아이올리스·키프로스 방언의 κε·κα와 같은 계열로 보는 설이 있다. 다른 인도유럽어에서 분명한 동계어는 제시하기 어렵고, 고전기 이후에는 ἄν에 밀려 현대 그리스어에 남아 있지 않다. 용법은 Denniston(The Greek Particles)과 LSJ에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -264537,7 +264537,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -264548,7 +264548,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것을",
     "gloss_en": "these things",
     "syntax": "[VP [V χρησάσης] [OBJ ταῦτα]] χρησάσης의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -264559,7 +264559,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~이",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP Πυθίης]] Πυθίης에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -264593,7 +264593,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP ὀρύγματος]] ὀρύγματος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -264604,7 +264604,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -264638,7 +264638,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -264672,7 +264672,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~와 함께",
     "gloss_en": "with",
     "syntax": "[PP [P σὺν] [NP ἐπιόντι]] 전치사구를 이끌며 뒤의 ἐπιόντι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 부사/전치사 어근 *k'om('함께, 근처에') 또는 별도의 어근 *ksun-에서 비롯된 형태다. Beekes(EDG)는 미케네 그리스어 ku-su-pa(ξύν-παντα) 자음군 검증을 통해 호메로스 방언의 ξύν/σύν 형태 이중성을 설명하며, 원시 그리스어 *ksun이 자음 단순화(simplification)를 거쳐 σύν이 되었다고 본다. 동계어로는 라틴어 cum('함께', PIE *k'om에서 유래), 고대 아베스타어 mat('함께') 등이 학자들에 의해 논의된다. Chantraine(DELG)은 이 전치사가 라틴어 cum을 통해 현대 로망스어군 및 접두사 syn-/sym-(예: syntax, sympathy) 형태의 어휘로 넓게 이식되었다고 설명한다."
    },
    {
@@ -264683,7 +264683,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP στρατῷ]] στρατῷ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -264716,7 +264716,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그들을",
     "gloss_en": "themselves",
     "syntax": "[VP [V παρέδοσαν] [OBJ σφέας]] παρέδοσαν의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
    {
@@ -264727,7 +264727,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신을",
     "gloss_en": "they",
     "syntax": "[NP [HEAD σφέας] [AppP αὐτοὺς]] σφέας에 대한 동격어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -268471,7 +268471,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD δεῖ] [ADJUNCT δή]] δεῖ의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -268482,7 +268482,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "내가",
     "gloss_en": "me",
     "syntax": "[TP [DP με] [VP φράσαι]] φράσαι의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -268493,7 +268493,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "against",
     "syntax": "[PP [P πρὸς] [NP τούτοισι]] 전치사구를 이끌며 뒤의 τούτοισι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -268504,7 +268504,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이것들",
     "gloss_en": "to these",
     "syntax": "[PP [P πρὸς] [NP τούτοισι]] 전치사 πρὸς의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -268515,7 +268515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "더",
     "gloss_en": "still",
     "syntax": "[VP [ADJUNCT ἔτι] [HEAD φράσαι]] φράσαι에 걸리는 부사적 수식어다.",
-    "background": "지속이나 추가를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *eti('너머, 또한')에서 유래하며, 라틴어 et('그리고')와 동계어이다. Frisk(GEW)는 이 단어가 PIE 어근 *h₁eti('그 너머로')에서 파생되었음을 밝히며, 그리스어에서 '시간적 지속'으로 의미가 확장된 과정을 설명한다. Beekes(EDG)는 이 단어가 PIE *h₁e-의 지시적 성분과 연관될 가능성을 논하며, 다른 인도유럽어군과의 비교를 통해 그 어원적 안정성을 입증한다. 현대 그리스어에서도 ἔτι는 여전히 '아직'이라는 뜻의 일상어로 흔히 쓰이며, 고대부터 현대까지 그 형태와 의미가 거의 변하지 않은 대표적인 어휘다."
    },
    {
@@ -268538,7 +268538,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하도록",
     "gloss_en": "so that",
     "syntax": "[CP [C ἵνα] [TP ἀναισιμώθη]] ἀναισιμώθη(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 선그리스어(Pre-Greek) 기층에서 유래했을 가능성이 높으며, PIE 재구형을 직접 설정하기는 음운론적·형태론적으로 난점이 많다. 호메로스 초기 단계에서는 장소 부사적 의미('거기에, ~하는 곳에')에서 목적·결과의 접속사로 문법화(grammaticalization)되는 과정을 겪었다. 고전 그리스어를 거쳐 코이네 그리스어에 이르러서는 명사절을 이끄는 보문사(complementizer) 기능까지 대폭 확장되는 통사적 변천을 거쳤다. 현대 그리스어의 미래조동사 ἵνα의 축약형인 να에 이르러 문장 구성의 핵심 기능을 오늘날까지 유지하고 있다."
    },
    {
@@ -268549,7 +268549,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C τε]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "τε는 PIE 접속사 *kʷe(그리고)에서 온 후접어로 설명된다. 순설연구개음 *kʷ가 e 앞에서 그리스어 τ로 바뀌어 *kʷe가 τε로 되었고, 같은 변화로 *kʷis가 τίς로 나타난다. 동계어로 라틴어 -que(neque, quisque)와 산스크리트어 ca가 같은 뜻의 후접어다. 현대 그리스어에서는 단독으로 거의 쓰이지 않고 οὔτε→ούτε, μήτε 같은 합성 접속사 안에 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *kʷe와 연결해 다룬다."
    },
    {
@@ -268560,7 +268560,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP τάφρου]] 전치사구를 이끌며 뒤의 τάφρου에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -268571,7 +268571,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP τάφρου]] τάφρου에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -268593,7 +268593,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ἡ] [NP γῆ]] γῆ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -268627,7 +268627,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -268638,7 +268638,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP τεῖχος]] τεῖχος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -268660,7 +268660,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "어떤",
     "gloss_en": "whoever",
     "syntax": "[NP [ADJUNCT ὅντινα] [HEAD τρόπον]] τρόπον에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 *s-yo- (지시 대명사 어근)와 *kʷi- (의문 대명사 어근)의 결합으로 형성되었다. Beekes(EDG)는 이 형태가 후두음이론상 *kʷi-의 영급(zero-grade) 어간에 접미사 -ti-가 결합한 것으로 보며, 그리스어 내부에서 ὅς와 τίς의 의미가 융합된 결과로 분석한다. 호메로스 방언에서 나타나는 -σσ-는 치조음군 *ty가 구개음화된 결과로, 아티카 방언의 -ττ-와 대응하는 음운 변화를 보여준다. 현대 그리스어에서는 ὅ,τι(무엇이든)라는 형태로 그 흔적이 남아 있으며, 고전어의 관계대명사 체계가 현대어의 복합 관계사로 진화했음을 보여주는 대표적 사례다."
    },
    {
@@ -268706,7 +268706,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "동시에",
     "gloss_en": "together with",
     "syntax": "[VP [ADJUNCT ἅμα] [HEAD ὀρύσσοντες]] ὀρύσσοντες에 걸리는 부사적 수식어다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형은 *sm̥-mō 또는 어근 *sem-('하나, 함께')의 영급(zero-grade) 형태 *sm̥-에 도구격/생격 어미가 결합한 형태로 재구되며, 후두음이론 관점에서는 어근 내 후두음 요소를 포함한다. 산스크리트어 samam('함께'), 라틴어 simul('동시에'), 고대 영어 sam-('함께') 등과 명확한 동계어 관계를 이룬다. 초기 그리스어 음운 변화에서 어두 유성 마찰음 *s-가 유성 기식음 h-(asper)로 약화(lenition)되고 영급 비음 *m̥가 모음 a로 음가 전환(vocalization)되어 ἅμα가 도출되었다. Chantraine(DELG)은 이 어근이 '하나로 합쳐짐'에서 '동시성'으로 의미 확장되었다고 분석하며, 현대 그리스어의 ἅμα('~할 때') 및 현대 영어의 same, assemble 등의 어휘 속에 그 고대 인도유럽어 어근이 보존되어 있다."
    },
    {
@@ -268717,7 +268717,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP τάφρον]] τάφρον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -268751,7 +268751,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP γῆν]] γῆν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -268773,7 +268773,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP γῆν]] γῆν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -268784,7 +268784,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "from",
     "syntax": "[PP [P ἐκ] [NP ὀρύγματος]] 전치사구를 이끌며 뒤의 ὀρύγματος에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
    {
@@ -268795,7 +268795,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ]] 뒤따르는 말에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -268841,7 +268841,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -268886,7 +268886,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그것들을",
     "gloss_en": "them",
     "syntax": "[VP [V ὤπτησαν] [OBJ αὐτὰς]] ὤπτησαν의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -268897,7 +268897,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에서",
     "gloss_en": "in",
     "syntax": "[PP [P ἐν] [NP καμίνοισι]] 전치사구를 이끌며 뒤의 καμίνοισι에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
    {
@@ -268925,7 +268925,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 뒤에",
     "gloss_en": "after",
     "syntax": "[VP [ADJUNCT μετὰ] [HEAD ἔδειμαν]] ἔδειμαν에 걸리는 부사적 수식어다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 재구형 *me-t-uh₂ 또는 어근 *medʰi-('중간, 사이에', e급 어간)와 연관되며, 라틴어 medius, 고대 영어 mid, 고대 고지 독일어 mit('함께') 등과 직접 동계어 관계를 맺는다. 호메로스 언어에서 대격(acc.)을 지배할 때는 '~의 한가운데로, ~ 속으로'라는 이동과 방향의 의미를 띠고, 속격(gen.)과 쓰일 때는 '함께', 여격(dat.)과 쓰일 때는 '사이에'라는 정적인 의미를 지니는 격 지배 분화(case-governance differentiation)를 겪었다; 이 변화는 Chantraine(DELG)에 의해 세부 분석된 바 있다. 현대 그리스어에서도 메타(μετά)는 전치사 및 '너머, 변형'을 뜻하는 접두사(meta-)로 활발히 사용된다. 영어의 metabolism, metaphor 등에 접두사 형태의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -268936,7 +268936,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -268992,7 +268992,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "또",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -269003,7 +269003,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~마다",
     "gloss_en": "through",
     "syntax": "[PP [P διὰ] [NP δόμων]] 전치사구를 이끌며 뒤의 δόμων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 수사 어근 *dwis('둘로, 분리하여', 어근 *dwo- '둘'의 e급/영급 파생)에서 파생된 전치사적 어형 *dwi-a-에서 유래하였다. 라틴어 dis-('분리, 통과'), 산스크리트어 dvis('두 번'), 고대 고지 독일어 zwi-('둘의') 등과 어원적으로 동계이다. 어두 자음군 *dw-가 그리스어 초기 음운 변화를 거쳐 d-(δ-)로 단순화되었으며, '둘 사이를 갈라 통과함'이라는 의미에서 속격을 지배하는 전치사로 통사적 범주 전환이 일어났다; Beekes(EDG)는 이 어근이 수사 '2'에서 나와 '통과'와 '매개'의 의미장으로 분화되었음을 설명한다. 현대 영어의 차용 접두사 dia-(예: diameter '지름') 및 현대 그리스어 전치사 διά에 그 어원이 풍부하게 남아 있다."
    },
    {
@@ -269104,7 +269104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "한편",
     "gloss_en": "on the one hand",
     "syntax": "[CP [C μὲν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -269115,7 +269115,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τῆς] [NP τάφου]] τάφου에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -269137,7 +269137,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the things",
     "syntax": "[DP [D τὰ] [NP χείλεα]] χείλεα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -269170,7 +269170,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -269181,7 +269181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자체의",
     "gloss_en": "it",
     "syntax": "[NP [ADJUNCT αὐτὸ] [HEAD τεῖχος]] τεῖχος에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -269192,7 +269192,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP τεῖχος]] τεῖχος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -269214,7 +269214,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP τρόπον]] τρόπον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -269225,7 +269225,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "같은",
     "gloss_en": "himself",
     "syntax": "[NP [ADJUNCT αὐτὸν] [HEAD τρόπον]] τρόπον에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -279429,7 +279429,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하자",
     "gloss_en": "as soon as",
     "syntax": "[CP [C ἐπείτε] [TP ὀρώρυκτο]] ὀρώρυκτο(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἐπεί와 τε의 결합이다. ἐπεί는 ἐπί와 εἰ로 풀이되고 τε는 PIE *kʷe로 라틴어 -que와 같다. 헤로도토스에 특히 잦다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἐπεί)."
    },
    {
@@ -279440,7 +279440,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δέ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -279451,7 +279451,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그에게",
     "gloss_en": "to himself",
     "syntax": "[VP [V ὀρώρυκτο] [OBL οἱ]] ὀρώρυκτο에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑ의 여격으로 *swoi에서 왔다. PIE *swe('자기')로 라틴어 sibi와 친척이다. 서사시에서 ϝοι였던 흔적이 있다. 현대 그리스어에는 남지 않았다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -279519,7 +279519,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "둘레에",
     "gloss_en": "concerning",
     "syntax": "[PP [P περὶ] [NP αὐτὴν]] 전치사구를 이끌며 뒤의 αὐτὴν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -279530,7 +279530,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그것",
     "gloss_en": "her",
     "syntax": "[PP [P περὶ] [NP αὐτὴν]] 전치사 περὶ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -282891,7 +282891,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D ἡ] [NP αὐτὴ]] αὐτὴ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -282902,7 +282902,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -282913,7 +282913,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로 이",
     "gloss_en": "herself",
     "syntax": "[NP [ADJUNCT αὐτὴ] [HEAD βασίλεια]] βασίλεια에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -282924,7 +282924,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "that one",
     "syntax": "[NP [ADJUNCT αὕτη] [HEAD βασίλεια]] βασίλεια에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -282946,7 +282946,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~도",
     "gloss_en": "and",
     "syntax": "[CP [C καὶ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "καί는 확정된 PIE 재구형이 없다. 키프로스 방언의 κάς와 같은 계열로 보는 설이 있고 전치사 κατά와 연결하려는 제안도 있으나 모두 확정적이지 않다. τε의 어원인 *kʷe에서 왔다는 설명은 음운 대응(*kʷ가 e 앞에서 τ가 됨)이 맞지 않아 받아들여지지 않는다. 다른 인도유럽어에서 분명한 동계어가 확인되지 않고 영어에도 직접 남은 단어가 없다. 현대 그리스어 και는 가장 흔한 등위접속사로 그대로 이어진다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -282979,7 +282979,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "어떤",
     "gloss_en": "each one",
     "syntax": "[NP [ADJUNCT τινὰ] [HEAD ἀπάτην]] ἀπάτην에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -283002,7 +283002,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 위에",
     "gloss_en": "on behalf of",
     "syntax": "[PP [P ὕπερ] [NP λεωφόρων]] 전치사구를 이끌며 뒤의 λεωφόρων에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "원시 인도유럽어 부사·전치사 재구형 *upér(‘위로, 너머로’)에서 직접 유래하였다. 라틴어 super, 산스크리트어 upári, 고트어 ufar, 영어 over와 완벽한 동계어 관계를 이룬다. 어두의 원시 모음 *u-에 기식(spiritus asper)이 결합하고 음절 말 자음이 보존되어 ὑπέρ가 확립되었다. Beekes(EDG s.v. ὑπέρ)는 인도유럽 조어의 공간 전치사가 그리스어에서 은유적 법률 위반의 영역으로 문법화된 경로를 명확히 제시한다. 현대 그리스어에서도 동일한 형태 υπέρ(iper)로 존속하여 ‘~을 찬성하여’ 또는 학술 접두사(hyper-)로 광범위하게 쓰인다."
    },
    {
@@ -283013,7 +283013,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP πυλέων]] πυλέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -283057,7 +283057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP ἄστεος]] ἄστεος에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -283090,7 +283090,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "자신의",
     "gloss_en": "to herself",
     "syntax": "[VP [V κατεσκευάσατο] [OBL ἑωυτῇ]] κατεσκευάσατο에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "3인칭 대명사 ἑο와 αὐτοῦ가 합쳐진 재귀형이다. 앞 요소는 PIE *swe('자기')로 라틴어 sē, 산스크리트어 sva-가 동계어다. 이오니아에서는 융합 모음이 ωυ로 적혔다. 현대 그리스어 εαυτός('자기')에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
    {
@@ -283135,7 +283135,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그",
     "gloss_en": "of them",
     "syntax": "[NP [ADJUNCT αὐτέων] [HEAD πυλέων]] πυλέων에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -283146,7 +283146,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP πυλέων]] πυλέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -283180,7 +283180,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -283191,7 +283191,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP τάφον]] 전치사구를 이끌며 뒤의 τάφον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -283202,7 +283202,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP τάφον]] τάφον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -283247,7 +283247,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "다음과 같이",
     "gloss_en": "the following",
     "syntax": "[VP [V λέγοντα] [OBJ τάδε]] λέγοντα의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 지시 대명사간 어근 *to-에 강조형 접미사 *-de가 결합한 형태이며, 원시인도유럽어의 원격/근격 지시 체계에 기원한다. Chantraine(DELG)은 이 지시사가 호메로스 시기부터 이미 관사적 용법과 대명사적 용법을 동시에 지니며 고대 그리스어 지시 체계의 축을 이뤘다고 설명한다. 동계어로 산스크리트어 tád('그것'), 고대 영어 þæt('that') 등이 있으며, 게르만어파와 그리스어 사이의 지시사 격변화 및 접미사 결합 양상을 잘 보여준다. 현대 그리스어의 지시사 체계에도 이 고대 지시 대명사의 파생 형태들이 다양한 통사적 환경에서 잔존해 있다."
    }
   ]
@@ -283264,7 +283264,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP βασιλέων]] βασιλέων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -283275,7 +283275,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "누구든",
     "gloss_en": "someone",
     "syntax": "[TP [DP τις] [VP σπανίσῃ]] σπανίσῃ의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -283286,7 +283286,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "나보다",
     "gloss_en": "my",
     "syntax": "[XP [HEAD ὕστερον] [DP ἐμεῦ]] ὕστερον에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -283342,7 +283342,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "만일",
     "gloss_en": "if",
     "syntax": "[CP [C ἢν] [TP σπανίσῃ]] σπανίσῃ(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "Beekes(EDG)와 Chantraine(DELG)은 이 단어가 가정법을 이끄는 전형적인 시원(Proto-Greek) 조건 접속사로서 부사적 요소 *ei와 조건 입자 *an의 결합에서 발전했다고 본다. PIE 재구형 *ei('만약')와 *an의 합성 과정에서 음운론적 압축과 모음 연쇄의 축약을 겪었으며, 방언에 따라 ἤν, ἐάν, ἄν 등으로 분화되었다. 인도유럽어족 내에서 직접적인 동계 어형을 넓게 찾기보다는 그리스어군 내부의 통사적 문법화(grammaticalization) 결과물로 형성된 성격이 짙다. 현대 그리스어에서는 조건 접속사 eán 또는 an으로 이어져 여전히 가정문을 구성하는 필수적인 문법 형태소로 기능하고 있다."
    },
    {
@@ -283388,7 +283388,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을",
     "gloss_en": "the",
     "syntax": "[DP [D τὸν] [NP τάφον]] τάφον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -283456,7 +283456,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 말라",
     "gloss_en": "not",
     "syntax": "[XP [HEAD ἀνοίξῃ] [ADJUNCT μὴ]] ἀνοίξῃ의 뜻을 강조·한정하는 소사다.",
-    "background": "의도·가정을 부정한다.",
+    "background": "",
     "etymology": "μή는 PIE 금지 부정사 *meh₁에서 온 것으로 설명되며, 사실을 부정하는 οὐ와 달리 금지·소망·조건 같은 비사실의 부정을 맡는 구분이 그리스어에서 발달했다. 동계어로 산스크리트어 mā́와 아베스타어 mā, 아르메니아어 mi가 같은 금지 부정사다. 변화로는 *meh₁의 *eh₁가 그리스어에서 장모음 η(*eh₁ > ē)로 이어진 것이다. 현대 그리스어 μη(ν)이 금지·부정의 뜻으로 그대로 이어지며 μηδέ, μήτε 같은 합성어에도 남아 있다. 이 어근은 LSJ와 Beekes(EDG)가 *meh₁로 다룬다."
    },
    {
@@ -283467,7 +283467,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "however",
     "syntax": "[CP [C μέντοι]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "μέν과 τοι의 결합이다. μέν은 PIE *smen('참으로')설이 있고 τοι는 2인칭 여격에서 굳은 소사다. '다만, 그래도'가 뜻이다. 현대 그리스어 μέντοι(문어)에 남아 있다(Beekes, EDG s.v. μήν)."
    },
    {
@@ -283478,7 +283478,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "적어도",
     "gloss_en": "at least",
     "syntax": "[XP [HEAD ἀνοίξῃ] [ADJUNCT γε]] ἀνοίξῃ의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γε는 강조 후접 소사로 확정된 PIE 재구형이 없다. 산스크리트어 강조 소사 gha와 비교하는 제안이 있으나 확정적이지 않다. 앞의 한 단어를 한정해 ‘적어도, 참으로’의 뜻을 더하는 기능이 일관되어 어원보다 용법으로 설명된다. γάρ(γε+ἄρα), ἔγωγε(ἐγώ+γε) 같은 합성어에 들어 있고 현대 그리스어에는 독립 소사로 남지 않았다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -283546,7 +283546,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 않기",
     "gloss_en": "not",
     "syntax": "[XP [HEAD ἄμεινον] [ADJUNCT οὐ]] ἄμεινον의 뜻을 강조·한정하는 소사다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -283557,7 +283557,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "왜냐하면",
     "gloss_en": "for",
     "syntax": "[CP [C γὰρ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "γάρ는 강조 소사 γε와 소사 ἄρα(그렇다면)가 합쳐진 *γε ἄρα에서 나온 것으로 설명된다. 즉 γε의 -ε와 ἄρα의 어두 α가 하나로 줄어들며 후치 소사 γάρ로 굳은 것으로 본다. 구성 요소 γε와 ἄρα 자체의 어원은 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 본래 강조·확인의 뜻이 이유를 덧붙이는 접속(왜냐하면)으로 넓어졌고, 현대 그리스어 구어에서는 γιατί 등으로 대체되어 γάρ는 격식 문어에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원은 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -289739,7 +289739,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -289750,7 +289750,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "this point",
     "syntax": "[NP [ADJUNCT τούτου] [HEAD τοιούτου]] τοιούτου에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -289761,7 +289761,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "일이",
     "gloss_en": "such",
     "syntax": "[XP [HEAD γενομένου] [DP τοιούτου]] γενομένου에 걸리는 속격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τοιαῦτα는 지시 대명사 τοῖος('그러한')와 중성 복수 어미 -α의 결합으로, PIE 지시 대명사 어근 *to-('그', cf. 영어 the, 라틴어 tam)에서 기원한다. Beekes(EDG)는 이 단어가 *to-와 *yo-(관계 대명사 어근)의 결합을 통해 성질을 지시하는 대명사로 발달했다고 본다. PIE 어근 *to-의 o급 어간에 후두음 *h₂가 포함된 형태가 그리스어에서 τοῖος로 분화되었다. 현대 그리스어에서는 τέτοιος('그러한')로 음운 변화를 겪으며 그 형태와 의미가 계승되고 있다."
    },
    {
@@ -289772,7 +289772,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D οἱ] [NP Πέρσαι]] Πέρσαι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -289794,7 +289794,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로 그",
     "gloss_en": "who",
     "syntax": "[TP [DP οἵ] [VP ἐτετάχατο]] ἐτετάχατο의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -289805,7 +289805,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한",
     "gloss_en": "indeed",
     "syntax": "[XP [HEAD οἵ] [ADJUNCT περ]] οἵ의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "PIE 어근 *per-('너머로, 접하여, 강조')에서 파생된 부사/소사 형태로서, 접두사 및 전치사 *per-와 동일 어원이다. 라틴어 per('~를 통해'), 고대 고지 독일어 fer('멀리'), 산스크리트어 pári('둘레에') 등과 동계어 관계를 공유한다. LSJ 및 Beekes(EDG)는 이 소사가 본래 위치적·방향적 접두사에서 발달하여 특정 단어나 관계사를 정밀하게 한정하는 강조 전속사(enclitic particle)로 기능 전환을 겪었다고 설명한다. 현대 그리스어에서는 독립된 소사로는 사라졌으나, 단어 내부의 합성 요소나 고전어 인용구 속에 그 어원적 형태가 잔재해 있다."
    },
    {
@@ -289828,7 +289828,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "upon",
     "syntax": "[PP [P ἐπʼ] [NP τούτῳ]] 전치사구를 이끌며 뒤의 τούτῳ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
    {
@@ -289839,7 +289839,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "him",
     "syntax": "[NP [ADJUNCT αὐτῷ] [HEAD τούτῳ]] τούτῳ에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -289850,7 +289850,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이 일",
     "gloss_en": "that",
     "syntax": "[PP [P ἐπʼ] [NP τούτῳ]] 전치사 ἐπʼ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -289861,7 +289861,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 따라",
     "gloss_en": "according to",
     "syntax": "[PP [P κατὰ] [NP ῥέεθρον]] 전치사구를 이끌며 뒤의 ῥέεθρον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -289872,7 +289872,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ῥέεθρον]] ῥέεθρον에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -289894,7 +289894,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP ποταμοῦ]] ποταμοῦ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -289950,7 +289950,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 정도로",
     "gloss_en": "when",
     "syntax": "[PP [P ὡς] [NP μέσον]] 전치사구를 이끌며 뒤의 μέσον에 걸린다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "PIE 지시대명사 어근 *só / *to-에서 파생된 주격-방향적 부사 재구형 *swōs(또는 e-급 어간 교체 형태인 *swō-s)에서 유래한 것으로 분석된다. 산스크리트어 svá-(자신의, 독자적인) 및 아베스타어 hva-와 동계어 관계를 맺으며, 지시적 의미에서 비교·양태의 연결 부사로 기능이 확장되었다. 음운론적으로 어두의 PIE *sw- 음소군이 고대 그리스어에서 기식음(rough breathing, /h-/)으로 약화되는 자음 변화를 겪었으며, 억양 및 접어(clitic) 조건에 따라 ὥς(어조 강화형)와 ὡς(무억양형)로 이형태 분화가 일어났다. Beekes(EDG)와 LSJ에 따르면 이 비교 부사 어형은 클래식 아티카 산문 및 현대 그리스어의 접속사 ὡς(~로서, ~하듯이)로 직계 계승되어 사용되고 있다."
    },
    {
@@ -289961,7 +289961,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~까지",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP μέσον]] 전치사구를 이끌며 뒤의 μέσον에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -290016,7 +290016,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 따라",
     "gloss_en": "according to",
     "syntax": "[PP [P κατὰ] [NP τοῦτο]] 전치사구를 이끌며 뒤의 τοῦτο에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -290027,7 +290027,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "this",
     "syntax": "[PP [P κατὰ] [NP τοῦτο]] 전치사 κατὰ의 지배를 받는다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
    {
@@ -290050,7 +290050,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~으로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP Βαβυλῶνα]] 전치사구를 이끌며 뒤의 Βαβυλῶνα에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -290061,7 +290061,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP Βαβυλῶνα]] Βαβυλῶνα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -309891,7 +309891,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~은",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP ἓν]] ἓν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -309902,7 +309902,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러자",
     "gloss_en": "and",
     "syntax": "[CP [C δὲ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "δέ는 확정된 PIE 재구형이 없는 후치 소사로, 방향을 나타내는 접미 -δε(οἶκόνδε 집으로, 미케네 그리스어의 -de)와 같은 요소에서 나왔다는 설이 있다. 이 경우 본래 지시·방향의 뜻이 절을 잇는 담화 표지(이행·대조·첨가)로 넓어진 것이 된다. 고대 교회 슬라브어 da를 비교하는 제안이 있으나 확정적이지 않다. 모음 앞에서는 어말 모음이 탈락해 δ᾽로 나타나고, 현대 그리스어 격식체의 μεν … δε 구문에 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
    {
@@ -309924,7 +309924,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "of the",
     "syntax": "[DP [D τῶν] [NP στομάτων]] στομάτων에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -309946,7 +309946,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP Ἀράξεω]] Ἀράξεω에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -309980,7 +309980,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~을 지나",
     "gloss_en": "through",
     "syntax": "[PP [P διὰ] [NP καθαροῦ]] 전치사구를 이끌며 뒤의 καθαροῦ에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "PIE 수사 어근 *dwis('둘로, 분리하여', 어근 *dwo- '둘'의 e급/영급 파생)에서 파생된 전치사적 어형 *dwi-a-에서 유래하였다. 라틴어 dis-('분리, 통과'), 산스크리트어 dvis('두 번'), 고대 고지 독일어 zwi-('둘의') 등과 어원적으로 동계이다. 어두 자음군 *dw-가 그리스어 초기 음운 변화를 거쳐 d-(δ-)로 단순화되었으며, '둘 사이를 갈라 통과함'이라는 의미에서 속격을 지배하는 전치사로 통사적 범주 전환이 일어났다; Beekes(EDG)는 이 어근이 수사 '2'에서 나와 '통과'와 '매개'의 의미장으로 분화되었음을 설명한다. 현대 영어의 차용 접두사 dia-(예: diameter '지름') 및 현대 그리스어 전치사 διά에 그 어원이 풍부하게 남아 있다."
    },
    {
@@ -310002,7 +310002,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~으로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사구를 이끌며 뒤의 θάλασσαν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -310013,7 +310013,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὴν] [NP θάλασσαν]] θάλασσαν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -323917,7 +323917,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "조금도 ~말라",
     "gloss_en": "nothing",
     "syntax": "[VP [V ἐπαερθῇς] [OBJ μηδὲν]] ἐπαερθῇς의 직접목적어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "μηδέ('~조차 아니')와 ἕν('하나')의 결합이다. μή는 PIE *meh₁(금지의 부정)로 산스크리트어 mā́가 동계어이고 ἕν은 *sem-('하나')이다. '하나조차 아닌'이 뜻이다. 현대 그리스어 μηδέν('영')에 남아 있다(Beekes, EDG s.v. εἷς)."
    },
    {
@@ -323940,7 +323940,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP πρήγματι]] πρήγματι에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -323963,7 +323963,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "이",
     "gloss_en": "this",
     "syntax": "[NP [ADJUNCT τῷδε] [HEAD πρήγματι]] πρήγματι에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 재구형 지시 대명사간 어근 *to-에 강조형 접미사 *-de가 결합한 형태이며, 원시인도유럽어의 원격/근격 지시 체계에 기원한다. Chantraine(DELG)은 이 지시사가 호메로스 시기부터 이미 관사적 용법과 대명사적 용법을 동시에 지니며 고대 그리스어 지시 체계의 축을 이뤘다고 설명한다. 동계어로 산스크리트어 tád('그것'), 고대 영어 þæt('that') 등이 있으며, 게르만어파와 그리스어 사이의 지시사 격변화 및 접미사 결합 양상을 잘 보여준다. 현대 그리스어의 지시사 체계에도 이 고대 지시 대명사의 파생 형태들이 다양한 통사적 환경에서 잔존해 있다."
    },
    {
@@ -323985,7 +323985,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~하다 해서",
     "gloss_en": "if",
     "syntax": "[CP [C εἰ] [TP δολώσας]] δολώσας(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "εἰ는 조건 접속사로 확정된 PIE 재구형이 없다. 지시 어근 *h₁ey-(이, 그렇게)에서 왔다는 설이 있고, 호메로스의 αἰ(αἴ κε)는 같은 소사의 이형으로 본다. 같은 어근을 라틴어 ita(그렇게)와 산스크리트어 itthā́(그렇게)에서 찾는 제안이 있으나 εἰ와의 직접 연결은 확정적이지 않다. 현대 그리스어 αν은 ἐάν(εἰ+ἄν)에서 이어져 ‘만약’을 뜻하고, εἰ는 ει δυνατόν 같은 고정 표현에 남아 있다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -324018,7 +324018,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "바로",
     "gloss_en": "by the",
     "syntax": "[DP [D τῷ] [NP καρπῷ]] καρπῷ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -324029,7 +324029,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~한",
     "gloss_en": "indeed",
     "syntax": "[PtclP περ] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
-    "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
+    "background": "",
     "etymology": "PIE 어근 *per-('너머로, 접하여, 강조')에서 파생된 부사/소사 형태로서, 접두사 및 전치사 *per-와 동일 어원이다. 라틴어 per('~를 통해'), 고대 고지 독일어 fer('멀리'), 산스크리트어 pári('둘레에') 등과 동계어 관계를 공유한다. LSJ 및 Beekes(EDG)는 이 소사가 본래 위치적·방향적 접두사에서 발달하여 특정 단어나 관계사를 정밀하게 한정하는 강조 전속사(enclitic particle)로 기능 전환을 겪었다고 설명한다. 현대 그리스어에서는 독립된 소사로는 사라졌으나, 단어 내부의 합성 요소나 고전어 인용구 속에 그 어원적 형태가 잔재해 있다."
    },
    {
@@ -324040,7 +324040,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "너희 자신이",
     "gloss_en": "they themselves",
     "syntax": "[TP [DP αὐτοὶ]] 이 절의 주어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -324075,7 +324075,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그렇게까지",
     "gloss_en": "thus",
     "syntax": "[AdvP οὕτω] 서술에 걸리는 부사적 수식어다.",
-    "background": "앞뒤 내용을 받아 방식을 말한다.",
+    "background": "",
     "etymology": "PIE 지시 대명사 어근 *so-('그')와 *to-('그')의 결합형에서 유래하며, '그와 같이'라는 의미로 정착되었다. Chantraine(DELG)은 이 단어가 그리스어의 지시 부사 체계에서 핵심적인 위치를 차지한다고 설명한다. 고대 인도어의 tadā('그때')와 동계어이며, 이는 인도유럽어 공통의 지시 대명사 체계에서 파생되었다. 현대 그리스어에서는 ἔτσι로 대체되었으나, 고전 문헌에서는 여전히 지시적 부사로 중요한 역할을 한다."
    },
    {
@@ -324086,7 +324086,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~할 만큼",
     "gloss_en": "so that",
     "syntax": "[CP [C ὥστε] [TP ἐπαναπλέειν]] ἐπαναπλέειν(이) 이끄는 절을 연결하는 접속사다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ὡς와 τε의 결합이다. ὡς는 관계 어간 *yo-의 부사이고 τε는 라틴어 -que에 대응한다. 두 접어가 굳어 한 접속사가 되었다. 현대 그리스어 ώστε에 그대로 남아 있다(Beekes, EDG s.v. ὡς)."
    },
    {
@@ -324109,7 +324109,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP οἴνου]] οἴνου에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -324131,7 +324131,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~으로",
     "gloss_en": "towards",
     "syntax": "[PP [P ἐς] [NP ὑμῖν]] 전치사구를 이끌며 뒤의 ὑμῖν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
    {
@@ -324142,7 +324142,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP σῶμα]] σῶμα에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -324176,7 +324176,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "너희에게",
     "gloss_en": "with you",
     "syntax": "[VP [V ἐπαναπλέειν] [OBL ὑμῖν]] ἐπαναπλέειν에 걸리는 여격이다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "PIE 2인칭 복수 대명사 어근 *yu- / *us-me-(원시 그리스어 *us-mē- > *huhm- > ὑμ-)에서 유래한 2인칭 복수 여격 대명사이다. 동계어로는 그리스어 ὑμεῖς(너희들), ὑμέτερος(너희들의), 산스크리트어 yuṣmán(너희를), 아베스타어 yūš(너희), 영어 you(너희·당신) 등이 있다. 원시 그리스어 내부 *sm이 탈락하면서 앞 모음 υ가 보상 장음화되어 ὑμῖν이 형성되었다. 현대 영어 you(당신)와 같은 2인칭 복수 어근의 그리스어 대응형이다(LSJ, Chantraine DELG, Beekes EDG)."
    },
    {
@@ -324209,7 +324209,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러한",
     "gloss_en": "such things",
     "syntax": "[NP [ADJUNCT τοιούτῳ] [HEAD φαρμάκῳ]] φαρμάκῳ에 성·수·격을 맞춘 수식어다.",
-    "background": "앞에 나온 대상을 가리킨다.",
+    "background": "",
     "etymology": "τοιαῦτα는 지시 대명사 τοῖος('그러한')와 중성 복수 어미 -α의 결합으로, PIE 지시 대명사 어근 *to-('그', cf. 영어 the, 라틴어 tam)에서 기원한다. Beekes(EDG)는 이 단어가 *to-와 *yo-(관계 대명사 어근)의 결합을 통해 성질을 지시하는 대명사로 발달했다고 본다. PIE 어근 *to-의 o급 어간에 후두음 *h₂가 포함된 형태가 그리스어에서 τοῖος로 분화되었다. 현대 그리스어에서는 τέτοιος('그러한')로 음운 변화를 겪으며 그 형태와 의미가 계승되고 있다."
    },
    {
@@ -324266,7 +324266,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τοῦ] [NP ἐμοῦ]] ἐμοῦ에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
@@ -324288,7 +324288,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "그러나",
     "gloss_en": "but",
     "syntax": "[CP [C ἀλλʼ]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "앞뒤 말을 이어 서술을 잇는다.",
+    "background": "",
     "etymology": "ἀλλά는 ἄλλος(다른)의 중성 복수 ἄλλα(다른 것들)에서 나온 접속사로, 악센트가 ἄλλα에서 ἀλλά로 옮겨 가며 뜻이 ‘그렇지 않고 다른 것은’에서 ‘그러나’로 굳은 것이다. ἄλλος는 PIE *h₂élyos(다른)에서 왔고 *-ly-가 그리스어에서 -λλ-로 동화되었다. 동계어로 라틴어 alius, 고트어 aljis, 고대 아일랜드어 aile가 같은 어근의 대응형이다. 영어 else(고대 영어 elles), alien(라틴어 alienus), alias가 이 어근의 후손이며 현대 그리스어 αλλά도 ‘그러나’로 그대로 쓰인다. 이 계열은 LSJ와 Beekes(EDG)가 *h₂élyos와 연결해 다룬다."
    },
    {
@@ -324299,7 +324299,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~ 아니라",
     "gloss_en": "not",
     "syntax": "[XP [HEAD μάχῃ] [ADJUNCT οὐ]] μάχῃ의 뜻을 강조·한정하는 소사다.",
-    "background": "사실을 부정한다.",
+    "background": "",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -324321,7 +324321,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~에 따라",
     "gloss_en": "according to",
     "syntax": "[PP [P κατὰ] [NP καρτερόν]] 전치사구를 이끌며 뒤의 καρτερόν에 걸린다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
    {
@@ -324332,7 +324332,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus1'] = [
     "gloss_kr": "~의",
     "gloss_en": "the",
     "syntax": "[DP [D τὸ] [NP καρτερόν]] καρτερόν에 붙는 관사다.",
-    "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
+    "background": "",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
    {
