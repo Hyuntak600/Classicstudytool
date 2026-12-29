@@ -9290,7 +9290,7 @@ function glossFullText(item) {
 /* ---------- 데이터 백업/복원 ---------- */
 // 단어장/시험 기록/메모/내 번역/글꼴 선택 등 이 앱이 localStorage에 저장하는 모든 값을 JSON 파일로 내보낸다
 // (그림 전시관의 사용자 그림 파일은 IndexedDB에 있어 백업 파일에 들어가지 않는다)
-const BACKUP_NEVER = ['__quota_probe__', 'sjDev'];   // sjDev: 기기 ID(암기 점수 시도 수를 기기별로 센다) — 다른 기기로 옮기면 안 됨
+const BACKUP_NEVER = ['__quota_probe__', 'sjDev', 'sjAppToken', 'sjAppFlow'];   // sjApp*: 휴대폰 앱의 로그인 토큰   // sjDev: 기기 ID(암기 점수 시도 수를 기기별로 센다) — 다른 기기로 옮기면 안 됨
 function collectBackupData() {
   const data = {};
   for (let i = 0; i < localStorage.length; i++) {
@@ -9399,7 +9399,7 @@ function importAllData(file) {
     const head = SJ_f('백업 파일: {0}\n내용: {1} ({2})', when, sum.text, fmtSize(sum.total)) + '\n\n';
     const merge = confirm(head + '[확인] 병합: 이 기기의 데이터는 그대로 두고 백업 내용을 합칩니다 (기기 간 옮길 때 추천)\n[취소] 다음 단계에서 "전체 대체"를 고를 수 있습니다');
     if (!merge && !confirm(head + '이 기기의 단어장·시험 기록·메모가 백업 파일 내용으로 모두 대체됩니다.\n(대체 전에 지금 데이터를 안전 백업 파일로 먼저 내려받아요.) 계속할까요?')) return;
-    const SKIP = ['theme', 'uiMotion', 'galleryBg', 'lastBackupAt', 'memoAmbigCleanup1'];
+    const SKIP = ['theme', 'uiMotion', 'galleryBg', 'lastBackupAt', 'memoAmbigCleanup1', 'sjAppToken'];
     let snap;
     try { snap = snapshotLS(); } catch (e) { SJ_notify('현재 데이터를 읽지 못해 가져오기를 중단했어요.'); return; }
     // 저장 공간 점검: 병합은 (현재 + 백업)이 상한, 전체 대체는 백업 크기만큼 필요하다. 넘칠 수 있으면 미리 알린다.
@@ -21666,7 +21666,7 @@ function merged(localV, serverV, v) {
     },
     // 2단계: Google·Facebook 로그인. 돌아오면 아래 sjLogin=ok 처리에서 동기화를 켠다
     // tv = 동의한 약관 버전. 서버는 tv 없는 로그인을 받지 않는다(동의 창을 거쳐야 함)
-    login: function (provider) { location.href = '/api/auth/' + encodeURIComponent(provider) + '/start?tv=' + TERMS_VER + '&return=' + encodeURIComponent(location.pathname + location.search); },
+    login: function (provider) { var u = '/api/auth/' + encodeURIComponent(provider) + '/start?tv=' + TERMS_VER + '&return=' + encodeURIComponent(location.pathname + location.search); if (window.SJ_appLogin) window.SJ_appLogin(u); else location.href = u; },   // 휴대폰 앱은 기기 브라우저에서(mobile/src)
     off: function () { rawRemove.call(LS, ON_KEY); clearTimeout(timer); return api('POST', '/api/auth/logout', {}); },
     logout: doLogout,
     markAll: markAll,
@@ -21935,7 +21935,7 @@ function merged(localV, serverV, v) {
         ['메모·내 번역·단어장·읽던 위치가 PC·태블릿·폰에서 이어져요.', '처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.', '이메일이나 이름은 받지 않아요. 로그인 업체의 고유 번호 하나만 써요.', '로그인하지 않아도 앱은 그대로 쓸 수 있고, 자료는 이 기기에 남아요.'].forEach(function (t) { ul.appendChild(el('li', '', t)); });
         var prov = (health && health.login) || [];
         var gl = el('section', 'sj-ac-sec'); gl.appendChild(el('h3', 'sj-ac-lbl', '로그인')); box.appendChild(gl);
-        var inApp = IN_APP.test(navigator.userAgent || '');
+        var inApp = !window.SJ_appLogin && IN_APP.test(navigator.userAgent || '');
         if (prov.indexOf('google') >= 0 && inApp) outsideStep(gl);
         else if (prov.indexOf('google') >= 0) gl.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
         // Facebook 로그인은 아직 연결이 안 돼 단추만 잠시 숨김(운영자 2026-12-23). 다시 켤 때는 FB_BTN 을 true 로
@@ -21965,7 +21965,7 @@ function merged(localV, serverV, v) {
         else if (!pro && left > 0) until = F('체험은 {0}에 끝나요.', day(me.trialEndsAt));
         if (until) ps.appendChild(el('p', 'sj-ac-note', until));
         if (pro) {
-          if (!me.dev) { var mb = el('button', 'sj-ac-act', '구독 관리'); mb.type = 'button'; mb.onclick = manage; ps.appendChild(mb); ps.appendChild(el('p', 'sj-ac-note', '해지와 결제 수단 변경은 구독 관리에서 할 수 있어요.')); }   // 개발자 계정은 결제가 없다
+          if (!me.dev) { var mb = el('button', 'sj-ac-act sj-ac-manage', '구독 관리'); mb.type = 'button'; mb.onclick = manage; ps.appendChild(mb); ps.appendChild(el('p', 'sj-ac-note sj-ac-manage', '해지와 결제 수단 변경은 구독 관리에서 할 수 있어요.')); }   // 개발자 계정은 결제가 없다
         } else if (billing) prices(ps, billing);
         // ③ 동기화
         var ss = sec('동기화');
