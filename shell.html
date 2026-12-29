@@ -27073,7 +27073,7 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
     try { fetch('/api/me/study-lang', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ lang: code }) }).catch(function () {}); } catch (e) {}
   }
 
-  function bookName() { var t = document.querySelector('#' + BOOK[lang] + ' > .shelf-head .work-title'); return t ? t.textContent.trim() : ''; }
+  function bookName() { var t = document.querySelector('#' + BOOK[lang] + ' > .shelf-head .work-title'); return t && t.firstChild ? t.firstChild.textContent.trim() : ''; }   // 뒤에 붙는 저자 이름은 뺀다
   function reading() { var v = $('.view.active'); return v && v.id !== 'view-hub' && v.querySelector('.greek-word') ? v : null; }
   function panel() { var b = pick('.info-panel .vocab-save-btn'); return b ? b.closest('.info-panel') : null; }
 
@@ -27100,7 +27100,7 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
       if (reading()) { step = 4; return look(); }
       var sh = document.getElementById(BOOK[lang]);
       if (!sh || !sh.classList.contains('open')) { step = 2; return look(); }
-      var tile = [].filter.call(sh.querySelectorAll('.mac-tile'), function (t) { return t.textContent.trim() === '1'; })[0];
+      var tile = sh.querySelector('.book-grid .mac-tile');   // 첫 칸이 1장. 삼국지연의처럼 칸에 회목이 함께 적히는 책이 있어 글자로 찾지 않는다
       return { key: 'chap', spot: [tile], ring: tile, title: T('1번 칸을 눌러 보세요'), lines: T('원문이 바로 열려요') };
     }
     if (step >= 4 && step <= 7) {
