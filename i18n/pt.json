@@ -2787,5 +2787,15 @@
   "띄어쓰기": "Espaçamento",
   "형태소별 띄어쓰기 켜짐 (클릭하여 붙여쓰기)": "Espaçamento por palavra ativado (clique para texto contínuo)",
   "원문 붙여쓰기 (클릭하여 형태소별 띄어쓰기)": "Texto contínuo (clique para espaçamento por palavra)",
-  "애니메이션": "Animações"
+  "애니메이션": "Animações",
+  "로그인 전 자료 {0}개. 올리면 이 기기에서는 지워져요.": "{0} itens de antes do login. Ao enviar, são apagados deste dispositivo.",
+  "{0} 사용 / 보통 약 5 MB까지": "{0} usados / normalmente até cerca de 5 MB",
+  "내 정보": "Meus dados",
+  "선호 언어": "Idioma preferido",
+  "연속 공부": "Sequência de estudo",
+  "{0}일째 공부하고 있어요": "Você estuda há {0} dias seguidos",
+  "오늘 공부하면 {0}일째예요": "Estude hoje e serão {0} dias",
+  "오늘부터 시작해 보세요": "Comece hoje",
+  "자료는 계정에 저장돼요. 파일로도 받아 둘 수 있어요.": "Seus dados ficam salvos na sua conta. Você também pode baixá-los em arquivo.",
+  "새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.": "Os dados novos ficam salvos só neste dispositivo. Faça backup em um arquivo."
 }

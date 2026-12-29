@@ -2787,5 +2787,15 @@
   "띄어쓰기": "Word spacing",
   "형태소별 띄어쓰기 켜짐 (클릭하여 붙여쓰기)": "Word spacing on (click for continuous text)",
   "원문 붙여쓰기 (클릭하여 형태소별 띄어쓰기)": "Continuous text (click for word spacing)",
-  "애니메이션": "Animations"
+  "애니메이션": "Animations",
+  "로그인 전 자료 {0}개. 올리면 이 기기에서는 지워져요.": "{0} items from before you signed in. Uploading removes them from this device.",
+  "{0} 사용 / 보통 약 5 MB까지": "{0} used / usually up to about 5 MB",
+  "내 정보": "My info",
+  "선호 언어": "Preferred language",
+  "연속 공부": "Study streak",
+  "{0}일째 공부하고 있어요": "Studying {0} days in a row",
+  "오늘 공부하면 {0}일째예요": "Study today to make it {0} days",
+  "오늘부터 시작해 보세요": "Start your streak today",
+  "자료는 계정에 저장돼요. 파일로도 받아 둘 수 있어요.": "Your data is saved in your account. You can also download a copy.",
+  "새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.": "New data is saved only on this device. Back it up to a file."
 }

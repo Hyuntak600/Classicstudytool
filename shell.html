@@ -5312,7 +5312,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
       <button class="vocab-backup-btn" id="vocabImportBtn" type="button">백업 파일 가져오기</button>
       <input type="file" id="vocabImportInput" accept="application/json" style="display:none;">
     </div>
-    <p class="vocab-backup-hint">단어장·시험 기록·메모·내 번역이 전부 이 브라우저에만 저장됩니다. 기기를 바꾸거나 캐시를 지우기 전에 내보내기로 백업해두세요.<br><span id="backupLast"></span></p>
+    <p class="vocab-backup-hint"><span id="backupHint">단어장·시험 기록·메모·내 번역이 전부 이 브라우저에만 저장됩니다. 기기를 바꾸거나 캐시를 지우기 전에 내보내기로 백업해두세요.</span><br><span id="backupLast"></span></p>
     <details class="storage-box" id="storageBox">
       <summary>저장 공간 <span id="stSummary"></span></summary>
       <div class="storage-body">
@@ -5329,10 +5329,6 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
             <p class="st-text" id="stText"></p>
             <ul class="st-list" id="stList"></ul>
           </div>
-        </div>
-        <div class="vocab-backup-row">
-          <button class="vocab-backup-btn" id="stProbeBtn" type="button">정확히 재기</button>
-          <button class="vocab-backup-btn" type="button" onclick="openMemoHome()">메모 모아보기</button>
         </div>
         <p class="vocab-backup-hint">모두 이 브라우저에만 저장돼요. 코딩·수정한 행은 IndexedDB, 단어장·메모·내 번역 등은 localStorage(위 % 기준)를 써요. 80%가 넘기 전에 위의 백업 파일로 내보내 두세요.</p>
       </div>
@@ -6137,7 +6133,15 @@ function resolveDataUrl(fileId) {
 }
 // 원문만 있는 작품·성경은 작품(성경은 책) 하나 = data/<lang>/<work>/data-book{name}.js 하나. 장별 파일(data-lines{name}{장}.js)이 있으면 그쪽이 우선
 // (해설을 넣어 내보낸 장 파일이 원문 묶음보다 먼저 읽힌다).
+// 같은 권을 동시에 두 번 부르면(미리 받기 + 누르기) 한 번의 읽기를 함께 쓴다. 따로 돌면 '변경분' 표시를 먼저 온 쪽이 지워 행이 빠진다(2026-12-29)
+const __chapterJobs = {};
 function loadChapterScript(fileId) {
+  if (__chapterJobs[fileId]) return __chapterJobs[fileId];
+  const p = __chapterJobs[fileId] = loadChapterScriptOnce(fileId), clear = () => { delete __chapterJobs[fileId]; };
+  p.then(clear, clear);
+  return p;
+}
+function loadChapterScriptOnce(fileId) {
   const b = HEB_BOOKS.concat(GNT_BOOKS, { name: 'Genesis' }, { name: 'Meta' }, { name: 'Lusiadas' }).find(x => new RegExp('^data-lines' + x.name + '\\d+$').test(fileId));
   if (!b) return loadScriptFile(fileId);
   const fromBook = () => {
@@ -6199,6 +6203,7 @@ function loadScriptFile(fileId) {
       .catch(() => viaTag());
   });
   __chapterScriptPromises[fileId] = p;
+  p.catch(() => { if (__chapterScriptPromises[fileId] === p) delete __chapterScriptPromises[fileId]; });   // 실패한 읽기는 남기지 않는다(다시 누르면 새로 받게)
   return p;
 }
 
@@ -9950,7 +9955,7 @@ function buildBookGrid(containerId, total, readyViewMap, workName, accentKey) {
     tile.type = 'button';
     const textOnly = isSrcBook(accentKey) || (accentKey === 'genesis' && n > 1);
     tile.className = 'mac-tile' + (textOnly ? ' src' : (isReady ? ' ready' : ''));
-    if (isReady && !textOnly) tile.dataset.view = readyViewMap[n];
+    if (isReady && !textOnly) tile.dataset.view = readyViewMap[n]; if (isReady) tile.dataset.pre = readyViewMap[n];
     tile.textContent = n;
     tile.setAttribute('aria-label', SJ_t(workName + ' ' + n + unit) + ' ' + SJ_t(textOnly ? '(원문)' : (isReady ? '(학습 가능)' : '(준비 중)')));
     tile.addEventListener('click', () => isReady ? showStudyView(readyViewMap[n]) : openBookFromFile(accentKey, n, workName, tile));
@@ -10400,7 +10405,7 @@ function renderStorage() {
   set('stRing', el => { el.setAttribute('aria-label', (window.SJ_t ? window.SJ_t('저장 공간') : '저장 공간') + ' ' + pct + '%'); });
   const T = (k, ...a) => (window.SJ_t ? window.SJ_t(k) : k).replace(/\{(\d)\}/g, (_, i) => a[i]);   // 숫자·크기를 끼워 넣는 문장은 틀째 번역한다
   set('stSummary', el => { el.textContent = '— ' + T(measured ? '{0}% 사용' : '{0}% 사용 (추정)', pct); });
-  set('stText', el => { el.textContent = measured ? T('{0} 사용 / 약 {1} 중 {2} 남음', fmtSize(u.total), fmtSize(limit), fmtSize(LS_FREE_MEASURED)) : T('{0} 사용 / 보통 약 5 MB까지 (정확히 재기로 확인)', fmtSize(u.total)); });
+  set('stText', el => { el.textContent = measured ? T('{0} 사용 / 약 {1} 중 {2} 남음', fmtSize(u.total), fmtSize(limit), fmtSize(LS_FREE_MEASURED)) : T('{0} 사용 / 보통 약 5 MB까지', fmtSize(u.total)); });
   set('stList', el => {
     el.textContent = '';
     Object.keys(LS_CAT_LABEL).filter(c => u.by[c] > 0).sort((a, b) => u.by[b] - u.by[a]).forEach(c => {
@@ -21945,7 +21950,7 @@ function merged(localV, serverV, v) {
         var dsec = sec('이 기기 자료'); dsec.hidden = true;
         deviceRows().then(function (rows) {
           if (!rows.length) return; dsec.hidden = false;
-          dsec.appendChild(el('p', 'sj-ac-note', F('로그인하기 전 이 기기에서 쓰던 자료가 {0}개 있어요. 올리면 계정으로 옮겨지고 이 기기에서는 지워져요.', rows.length)));
+          dsec.appendChild(el('p', 'sj-ac-note', F('로그인 전 자료 {0}개. 올리면 이 기기에서는 지워져요.', rows.length)));
           var ub = el('button', 'sj-ac-act', '계정에 올리기'); ub.type = 'button';
           var upNote = el('p', 'sj-ac-note', '올리는 중이에요. 다른 화면으로 가도 계속 올라가요. 창을 닫거나 새로 고치지는 마세요.'); upNote.hidden = true;
           function paintUb(p) {   // p: 진행 중이면 {n, t}, 끝났으면 null. false 를 돌려주면 이 단추는 화면에서 사라진 것이라 구독을 끊는다
@@ -21965,16 +21970,18 @@ function merged(localV, serverV, v) {
         hh.appendChild(el('span', 'sj-hero-b' + (pro ? ' pro' : ''), pro ? T('Pro 사용 중') : left > 0 ? F('체험 기간: {0}일 남음', left) : T('무료')));
         accountFoot(box, me);   // ④ 계정
       }
+      if (window.SJ_acctLayout) SJ_acctLayout(dlg, box, me);   // 검은 판 하나로 배치(운영자 2026-12-29, sj-acct-slab-js)
       // 이용약관·개인정보·환불·가격 링크는 페이지 맨 아래 푸터와 결제 직전 동의 칸에 있어서 이 창에서는 뺐다(운영자 2026-12-22)
     }
     if (!fetchMe && meCache !== null) { draw(meCache.me, meCache.health); return; }
-    box.appendChild(el('p', '', '확인 중…'));
+    box.classList.add('sj-ac-grid'); box.appendChild(window.SJ_skel ? SJ_skel('account', T('확인 중…')) : el('p', '', '확인 중…'));
+    var pg = window.SJ_prog ? SJ_prog() : function () {};
     // 메뉴를 열었을 때만 서버에 묻는다(비로그인 방문자는 이 화면을 열기 전까지 요청 0)
     Promise.all([api('GET', '/api/me'), api('GET', '/api/health'), api('GET', '/api/billing/config')]).then(function (r) {
       billing = r[2].__status === 200 && r[2].token ? r[2] : null;
-      meCache = { me: r[0].__status === 200 ? r[0] : null, health: r[1] };
+      pg(); meCache = { me: r[0].__status === 200 ? r[0] : null, health: r[1] };
       draw(meCache.me, meCache.health);
-    }, function () { draw(null, null); });
+    }, function () { pg(); draw(null, null); });
   }
   function addMenu() {
     var menu = document.getElementById('navMoreMenu');
@@ -27011,6 +27018,253 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
     show();
   });
   show();
+})();
+</script>
+<style id="sj-acct-slab-css">
+/* 내 계정(운영자 2026-12-29): 검은 판 하나. 제목 → 구독 → 내 정보·연속 공부 → 백업·동기화·기기 자료 → 로그아웃. 구획은 가는 줄로만 */
+#view-account :is(#sjAcct,#sjAcctStore,#sjAcctFoot){--text-main:#EDE9E2;--text-sub:#A8A299;--text-faint:#A8A299;--card-bg:#1b1a18;--border:rgba(255,255,255,.18);--border-soft:rgba(255,255,255,.12);--bad:#E3938A;color:#EDE9E2;background:#1b1a18}
+#view-account #sjAcct{border-radius:6px 6px 0 0;overflow:hidden}
+#view-account #sjAcct.sj-acct-pg h2{margin:0;border-radius:0}
+#view-account #sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid{border:0;border-radius:0;background:none}
+#view-account #sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid:not(.sj-ac-login){grid-template-columns:minmax(0,1fr)}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec{padding:4px 32px 24px!important}
+#view-account{word-break:auto-phrase}#view-account:lang(ko){word-break:keep-all;overflow-wrap:break-word}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid:not(.sj-ac-login)>.sj-ac-sec{grid-column:1/-1;margin:0 32px;padding:4px 0 24px;border:0}
+#view-account #sjAcct.sj-acct-pg>.sj-acct-row:not(.sj-ac-grid){background:none;border:0}
+#view-account #sjAcct.sj-acct-pg .sj-skel-account{padding:4px 32px 22px}
+#view-account #sjAcct.sj-acct-pg .sj-ac-sub>*{grid-column:1}
+#view-account #sjAcct.sj-acct-pg .sj-ac-sub>.sj-hero-b{justify-self:start;margin:0 0 10px;width:max-content;max-width:100%}
+#view-account #sjAcct.sj-acct-pg .sj-ac-sub .sj-ac-lbl{margin:0 0 10px}
+#view-account #sjAcct.sj-acct-pg .sj-plan{background:#252320}
+#view-account #sjAcct.sj-acct-pg .sj-ac-act{margin:12px 0 0}
+@media(min-width:700px){
+  #view-account #sjAcct.sj-acct-pg .sj-ac-sub:has(>.sj-plans){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);grid-template-rows:repeat(7,auto) 1fr;column-gap:32px;align-items:start}
+  #view-account #sjAcct.sj-acct-pg .sj-ac-sub>.sj-plans{grid-column:2;grid-row:1/span 8;margin:0}
+  #view-account #sjAcct.sj-acct-pg .sj-ac-sub:has(>.sj-ac-act){display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;align-items:start}
+  #view-account #sjAcct.sj-acct-pg .sj-ac-sub>.sj-ac-act{grid-column:2;grid-row:1/span 5;align-self:center;margin:0}
+}
+#view-account #sjAcctStore{margin:0;padding:0 32px;border-radius:0}
+#view-account #sjAcctStore:last-child{border-radius:0 0 6px 6px;padding-bottom:24px}
+#view-account #sjAcctStore>h3,#view-account #sjAcctMe h3{margin:0 0 12px;font:500 17px/1.4 var(--serif);letter-spacing:.02em;color:#EDE9E2}
+#view-account #sjAcctStore>h3{padding-top:22px;border-top:1px solid var(--border-soft)}
+#view-account #sjAcctMe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px 32px;padding:22px 0 20px;border-top:1px solid var(--border-soft)}
+#view-account #sjAcctMe[hidden]{display:none}
+#view-account #sjAcctMe.solo{grid-template-columns:minmax(0,1fr)}#view-account #sjAcctMe.solo ul{max-width:400px}
+#view-account #sjAcctMe dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin:0;font:13px/1.5 var(--sans)}
+#view-account #sjAcctMe dt{color:#A8A299}#view-account #sjAcctMe dd{margin:0;color:#EDE9E2;font-variant-numeric:tabular-nums}
+#view-account #sjAcctMe p{margin:0 0 10px;font:13px/1.5 var(--sans);color:#EDE9E2}
+#view-account #sjAcctMe ul{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;margin:0;padding:0;list-style:none}
+#view-account #sjAcctMe li{font:12px/1.4 var(--sans);text-align:center;color:#A8A299}
+#view-account #sjAcctMe li i{display:block;height:20px;margin-bottom:5px;box-sizing:border-box;border:1px solid rgba(255,255,255,.12);border-radius:3px;background:#252320}
+#view-account #sjAcctMe li.y i{background:#A8D5BA;border-color:#A8D5BA}#view-account #sjAcctMe li.t{color:#EDE9E2}
+#view-account #sjAcctStore .st-ring-row{flex-direction:row;align-items:center;gap:16px;margin:0;padding:0;background:none}
+#view-account #sjAcctStore .st-ring{width:56px;height:56px;margin:0}
+#view-account #sjAcctStore .st-ring .st-ring-c{font-size:15px}#view-account #sjAcctStore .st-ring .st-ring-c small{display:none}
+#view-account #sjAcctStore .st-text{margin:0 0 2px}
+#view-account #sjAcctStore .st-list{display:flex;flex-wrap:wrap;gap:0 16px}
+#view-account #sjAcctStore .st-list li{gap:6px;padding:0;border:0}
+#view-account #sjAcctStore #vhMore .vocab-backup-btn{min-height:36px;border:1px solid rgba(255,255,255,.18)!important}
+#view-account #sjAcctStore .vocab-backup-hint{line-height:1.6}
+/* 동기화·이 기기 자료: 한 줄씩 */
+#view-account #sjAcctSync{margin-top:18px;padding:8px 0 16px;border-top:1px solid var(--border-soft)}
+#view-account #sjAcctSync:empty{margin:0;padding:0 0 20px;border:0}
+#view-account #sjAcctSync .sj-ac-sec:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;min-height:48px;padding:4px 0}
+#view-account #sjAcctSync .sj-ac-sec[hidden]{display:none}
+#view-account #sjAcctSync .sj-ac-lbl{flex:none;width:112px;margin:0;font:600 12px/1.5 var(--sans);color:#A8A299}
+#view-account #sjAcctSync .sj-ac-sec>:is(p,.sj-ac-syncrow){flex:1 1 220px;min-width:0}
+#view-account #sjAcctSync p{margin:0;font:14px/1.5 var(--sans);color:#EDE9E2}#view-account #sjAcctSync p[hidden]{display:none}
+#view-account #sjAcctSync .sj-ac-syncrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+#view-account #sjAcctSync .sj-acct-other{flex:1 1 100%}
+#view-account #sjAcctSync :is(.sj-ac-act,.sj-ac-pill,.sj-acct-btn){flex:none;min-height:36px;padding:7px 14px;border:1px solid rgba(255,255,255,.18);border-radius:6px;background:rgba(255,255,255,.07);color:#EDE9E2;font:600 13px/1.4 var(--sans);cursor:pointer;transition:background-color .16s}
+#view-account #sjAcctSync :is(.sj-ac-act,.sj-ac-pill,.sj-acct-btn):hover{background:rgba(255,255,255,.14)}
+#view-account #sjAcctSync button:disabled{opacity:.6;cursor:default}
+/* 로그아웃은 붉은 단추, 계정 삭제는 옆에 작게 */
+#view-account #sjAcctFoot{padding:0 32px 22px;border-radius:0 0 6px 6px}
+#view-account #sjAcctFoot .sj-ac-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding-top:18px;border-top:1px solid var(--border-soft)}
+#view-account #sjAcctFoot button{min-height:44px;background:none;cursor:pointer;transition:background-color .16s,color .16s}
+#view-account #sjAcctFoot button:not(.danger){padding:0 20px;border:1px solid #E3938A;border-radius:6px;color:#E3938A;font:600 14px/1.4 var(--sans)}
+#view-account #sjAcctFoot button:not(.danger):hover{background:#E3938A;color:#1b1a18}
+#view-account #sjAcctFoot button.danger{padding:0 4px;border:0;color:#A8A299;font:400 13px/1.4 var(--sans)}
+#view-account #sjAcctFoot button.danger:hover{color:#E3938A;text-decoration:underline}
+#view-account :is(#sjAcct,#sjAcctStore,#sjAcctFoot) :is(button,a,input):focus-visible{outline:2px solid #7FA0FC!important;outline-offset:2px}
+@media(max-width:560px){
+  #view-account #sjAcct.sj-acct-pg .sj-ac-grid:not(.sj-ac-login)>.sj-ac-sec{margin:0 20px}
+  #view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec{padding:4px 20px 20px!important}
+  #view-account #sjAcctStore,#view-account #sjAcctFoot{padding-left:20px;padding-right:20px}
+  #view-account #sjAcct.sj-acct-pg .sj-skel-account{padding:4px 20px 22px}
+  #view-account #sjAcctMe{grid-template-columns:minmax(0,1fr)}
+  #view-account #sjAcctSync .sj-ac-lbl{width:100%}
+  #view-account #sjAcctSync .sj-ac-sec:not([hidden]){padding:8px 0}
+  #view-account :is(#sjAcctStore #vhMore .vocab-backup-btn,#sjAcctSync .sj-ac-act){min-height:44px}
+}
+</style>
+<script id="sj-acct-slab-js">
+/* 내 계정 배치. draw() 가 만든 칸을 옮겨 담기만 하고 로그인·결제 동작은 건드리지 않는다.
+   백업 칸(#sjAcctStore)은 #sjAcct 안에 넣지 않는다 — 결제·동의 단계가 그 안을 비울 때 같이 지워지기 때문 */
+(function () {
+  function T(k) { return window.SJ_t ? SJ_t(k) : k; }
+  function F(k, n) { return window.SJ_f ? SJ_f(k, n) : k.replace('{0}', n); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function put(id, parent, before) { var e = document.getElementById(id); if (!e) { e = el('div'); e.id = id; } if (e.parentNode !== parent) parent.insertBefore(e, before || null); return e; }
+  function words() { var n = 0, v = {}; try { v = loadVocabData(); } catch (e) {} for (var w in v) for (var b in v[w]) if (Array.isArray(v[w][b])) n += v[w][b].length; return n; }
+  function memos() { try { return collectMemos().length; } catch (e) { return 0; } }
+  function lang() { var L = window.UI_LANG || 'ko'; try { return new Intl.DisplayNames([L], { type: 'language' }).of(L); } catch (e) { return L; } }
+  function info(store, me) {
+    var box = put('sjAcctMe', store, store.firstChild), log = loadStudyLog(), did = function (d) { var r = log[dayKey(d)]; return !!(r && r[0] > 0); };
+    box.textContent = '';
+    if (store.firstChild !== box) store.insertBefore(box, store.firstChild);
+    box.className = me ? '' : 'solo';
+    if (me) {
+      var a = el('div'), dl = el('dl'); a.appendChild(el('h3', '', T('내 정보'))); a.appendChild(dl); box.appendChild(a);
+      [['저장한 단어', words()], ['메모', memos()], ['선호 언어', lang()]].forEach(function (r) { dl.appendChild(el('dt', '', T(r[0]))); var d = el('dd', '', String(r[1])); d.setAttribute('data-noi18n', ''); dl.appendChild(d); });
+    }
+    var n = studyStreak(), today = did(new Date()), b = el('div'), ul = el('ul'); b.appendChild(el('h3', '', T('연속 공부'))); box.appendChild(b);
+    b.appendChild(el('p', '', today ? F('{0}일째 공부하고 있어요', n) : n ? F('오늘 공부하면 {0}일째예요', n + 1) : T('오늘부터 시작해 보세요')));
+    ul.setAttribute('aria-hidden', 'true'); ul.setAttribute('data-noi18n', '');
+    for (var i = 13; i >= 0; i--) {
+      var d = new Date(); d.setDate(d.getDate() - i);
+      var li = el('li', (did(d) ? 'y' : '') + (i ? '' : ' t')), w = ''; try { w = d.toLocaleDateString(window.UI_LANG || 'ko', { weekday: 'narrow' }); } catch (e) {}
+      li.appendChild(el('i')); li.appendChild(document.createTextNode(w)); ul.appendChild(li);
+    }
+    b.appendChild(ul);
+  }
+  window.SJ_acctLayout = function (dlg, box, me) {
+    var view = document.getElementById('view-account'), store = document.getElementById('sjAcctStore');
+    if (!view || !store) return;
+    var ready = !!(me && me.idSet), sync = put('sjAcctSync', store), foot = document.getElementById('sjAcctFoot');
+    sync.textContent = ''; if (foot) foot.remove();
+    info(store, ready ? me : null);
+    var hint = document.getElementById('backupHint');
+    if (hint) hint.textContent = T(!ready ? '단어장·시험 기록·메모·내 번역이 전부 이 브라우저에만 저장됩니다. 기기를 바꾸거나 캐시를 지우기 전에 내보내기로 백업해두세요.' : me.canPush ? '자료는 계정에 저장돼요. 파일로도 받아 둘 수 있어요.' : '새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.');
+    if (!ready) return;
+    var secs = box.querySelectorAll(':scope > .sj-ac-sec'), sub = secs[0], pill = dlg.querySelector('h2 .sj-hero-b'), val = sub && sub.querySelector('.sj-ac-val');
+    for (var i = 1; i < secs.length; i++) sync.appendChild(secs[i]);
+    if (sub) {
+      sub.classList.add('sj-ac-sub');
+      if (pill) sub.insertBefore(pill, val);
+      var s = me.sub || {};   // 표시와 같은 말이면 한 번만. 해지 예정·결제 확인 필요처럼 다른 상태는 그대로 보인다
+      if (val && pill && (me.dev || me.plan !== 'pro' || !(s.cancelAt || s.status === 'trialing' || s.status === 'past_due'))) val.remove();
+    }
+    var f = box.querySelector('.sj-ac-foot');
+    if (f) { foot = el('div'); foot.id = 'sjAcctFoot'; foot.appendChild(f); view.insertBefore(foot, store.nextSibling); }
+  };
+})();
+</script>
+<style id="sj-load-css">
+/* 기다리는 화면(운영자 2026-12-29): 머리말 아래 진행 줄 + 글이 들어올 자리를 미리 그린 뼈대. docs/DESIGN.md 5장 */
+#sjProg{position:fixed;left:0;right:0;top:0;height:2px;z-index:10040;pointer-events:none;opacity:0;transition:opacity .16s}
+#sjProg.on{opacity:1}
+#sjProg i{display:block;height:100%;background:#123EB2;transform:scaleX(0);transform-origin:left}
+html[data-theme="dark"] #sjProg i{background:#7FA0FC}
+#sjProg.on i{transform:scaleX(.9);transition:transform 6s cubic-bezier(.08,.75,.2,1)}
+#sjProg.end i{transform:none;transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.sj-skel{text-align:start;opacity:0;animation:sjSkIn .24s .12s both}
+.sj-skel i{display:block;height:12px;border-radius:3px;background:color-mix(in srgb,var(--text-main) 11%,transparent);animation:sjSkPulse 1.1s ease-in-out infinite alternate}
+.sj-skel-row:nth-child(3n+1){--a:78%;--b:52%}.sj-skel-row:nth-child(3n+2){--a:66%;--b:61%}.sj-skel-row:nth-child(3n){--a:84%;--b:38%}
+.sj-skel-row i:nth-child(1){width:64px;height:9px;margin:5px 0 9px}
+/* 원문: 실제 행과 같은 칸(크기는 .greek-line 을 재서 맞춤) */
+.sj-skel-lines{container-type:inline-size}
+.sj-skel-lines .sj-skel-row{display:flow-root;margin-bottom:17px}
+.sj-skel-lines .sj-skel-row b{display:flex;flex-direction:column;justify-content:center;gap:12px;height:70px;padding:0 16px;border:1px solid var(--border-soft);border-radius:3px;background:color-mix(in srgb,var(--card-bg) 94%,transparent);box-sizing:border-box}
+.sj-skel-lines b i:nth-child(1){width:var(--a);height:16px;margin:0}
+.sj-skel-lines b i:nth-child(2){display:none}
+@media(max-width:560px){.sj-skel-lines .sj-skel-row{margin-inline:-10px}}
+@container (max-width:520px){.sj-skel-lines .sj-skel-row b{height:116px;gap:26px;padding:0 12px}.sj-skel-lines b i:nth-child(2){display:block;width:var(--b);height:16px}}
+/* 원문이 오면 숨기던 부제: 처음부터 숨겨 글이 들어올 때 화면이 튀지 않게 */
+.study-view .subtitle{display:none!important}
+/* 내 계정 */
+#sjAcct.sj-acct-pg .sj-skel-account{grid-column:1/-1;max-width:none!important;padding:22px 26px}
+.sj-skel-account .sj-skel-row{padding:4px 0 20px}.sj-skel-account .sj-skel-row+.sj-skel-row{padding-top:20px;border-top:1px solid var(--border-soft)}
+.sj-skel-account b{display:block}
+.sj-skel-account b i:nth-child(1){width:var(--b);height:15px;margin:0 0 10px}.sj-skel-account b i:nth-child(2){width:var(--a)}
+.sj-skel-vh{position:absolute!important;width:1px;height:1px;margin:0!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sj-state-loading:has(.sj-skel){padding:0}
+@keyframes sjSkIn{from{opacity:0}to{opacity:1}}
+@keyframes sjSkPulse{from{opacity:1}to{opacity:.45}}
+</style>
+<script id="sj-load-js">
+/* 진행 줄·뼈대·미리 받기. 원래 함수는 감싸기만 한다. 줄은 실제로 기다릴 때(0.12초 넘게)만 보인다 */
+(function () {
+  var bar = document.createElement('div'); bar.id = 'sjProg'; bar.setAttribute('aria-hidden', 'true'); bar.appendChild(document.createElement('i'));
+  document.body.appendChild(bar);
+  var n = 0, tShow = 0, tHide = 0, tap = 0;
+  function place() { var h = document.querySelector('.site-header'), b = h ? h.getBoundingClientRect().bottom : 0; bar.style.top = Math.max(0, Math.round(b) - 2) + 'px'; }
+  function start() {
+    var ended = false;
+    if (++n === 1) {
+      clearTimeout(tHide); clearTimeout(tShow);
+      tShow = setTimeout(function () { place(); bar.className = ''; void bar.offsetWidth; bar.className = 'on'; }, 120);
+    }
+    return function () {
+      if (ended) return; ended = true;
+      if (--n > 0) return;
+      clearTimeout(tShow);
+      if (!bar.classList.contains('on')) return;
+      clearTimeout(tHide);
+      bar.className = 'on end';
+      tHide = setTimeout(function () { bar.className = 'end'; tHide = setTimeout(function () { bar.className = ''; }, 180); }, 220);
+    };
+  }
+  window.SJ_prog = start;
+  window.SJ_skel = function (kind, label, rows) {
+    var w = document.createElement('div'); w.className = 'sj-skel sj-skel-' + kind;
+    if (label) { var p = document.createElement('p'); p.className = 'sj-skel-vh'; p.setAttribute('role', 'status'); p.textContent = label; w.appendChild(p); }
+    var g = document.createElement('div'); g.setAttribute('aria-hidden', 'true');
+    for (var k = 0; k < (rows || (kind === 'account' ? 3 : 7)); k++) {
+      var r = document.createElement('div'); r.className = 'sj-skel-row';
+      var c = document.createElement('b'); r.appendChild(document.createElement('i')); r.appendChild(c); c.appendChild(document.createElement('i')); c.appendChild(document.createElement('i'));
+      g.appendChild(r);
+    }
+    w.appendChild(g); return w;
+  };
+  // 누른 뒤 1초 안에 시작한 읽기만 줄로 보인다(뒤에서 조용히 받는 자료는 보이지 않는다)
+  ['click', 'keydown'].forEach(function (t) { document.addEventListener(t, function () { tap = Date.now(); }, true); });
+  function wrap(name, skip) {
+    var f = window[name]; if (typeof f !== 'function') return;
+    window[name] = function () {
+      if (Date.now() - tap > 1000 || (skip && skip.apply(null, arguments))) return f.apply(this, arguments);
+      var end = start(), p;
+      try { p = f.apply(this, arguments); } catch (e) { end(); throw e; }
+      Promise.resolve(p).then(end, end);
+      return p;
+    };
+  }
+  wrap('loadChapterData', function (v) { return !!window[v]; });
+  wrap('openBookFromFile');
+  // 원문 칸: 글자 한 줄 대신 행 모양 뼈대
+  var st = window.SJ_chapterState;
+  if (st) window.SJ_chapterState = function (box, kind) {
+    var r = st.apply(this, arguments);
+    var d = box && kind === 'loading' && box.querySelector('.sj-state-loading');
+    if (d) {
+      var ch = STUDY_CHAPTERS.find(function (c) { return c.containerId === box.id; }), p = d.querySelector('p');
+      if (p) p.className = 'sj-skel-vh';
+      var k = SJ_skel('lines'); if (ch && WORK_FONT_GROUP[ch.workKey] === 'hebrew') k.dir = 'rtl';
+      d.appendChild(k);
+    }
+    return r;
+  };
+  // 뼈대가 있던 자리에 글이 들어올 때만 부드럽게
+  var bl = window.buildLines;
+  if (typeof bl === 'function') window.buildLines = function (arr, id) {
+    var c = document.getElementById(id), was = c && c.querySelector('.sj-state-loading'), r = bl.apply(this, arguments);
+    if (was && c.animate) c.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 240, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    return r;
+  };
+  // 권 칸에 손이 닿으면 미리 받는다. 한 번에 하나, 데이터 절약 모드에서는 하지 않는다
+  var busy = false, tPre = 0, saver = navigator.connection && navigator.connection.saveData;
+  function pre(id) {
+    var ch = STUDY_CHAPTERS.find(function (c) { return c.viewId === id; }), f = ch && CHAPTER_DATA_IDS[ch.dataVar];
+    if (!f || busy || ch.built || window[ch.dataVar]) return;
+    busy = true; setTimeout(function () { busy = false; }, 20000);   // 답이 안 오는 읽기 하나가 미리 받기를 막지 않게
+    if (typeof loadFontGroup === 'function') loadFontGroup(ch.workKey);
+    loadChapterScript(f).then(function () { busy = false; }, function () { busy = false; delete __chapterScriptPromises[f]; });
+  }
+  if (!saver) {
+    var at = function (e) { var b = e.target.closest && e.target.closest('[data-pre]'); return b && b.dataset.pre; };
+    document.addEventListener('pointerover', function (e) { clearTimeout(tPre); var id = e.pointerType === 'mouse' && at(e); if (id) tPre = setTimeout(pre, 120, id); });
+    document.addEventListener('pointerdown', function (e) { var id = at(e); if (id) pre(id); });
+  }
 })();
 </script>
 </body>

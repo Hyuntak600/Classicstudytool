@@ -2787,5 +2787,15 @@
   "띄어쓰기": "Wortabstand",
   "형태소별 띄어쓰기 켜짐 (클릭하여 붙여쓰기)": "Wortabstand aktiv (klicken für fortlaufenden Text)",
   "원문 붙여쓰기 (클릭하여 형태소별 띄어쓰기)": "Fortlaufender Text (klicken für Wortabstand)",
-  "애니메이션": "Animationen"
+  "애니메이션": "Animationen",
+  "로그인 전 자료 {0}개. 올리면 이 기기에서는 지워져요.": "{0} Einträge von vor der Anmeldung. Nach dem Hochladen werden sie auf diesem Gerät gelöscht.",
+  "{0} 사용 / 보통 약 5 MB까지": "{0} belegt / meist bis etwa 5 MB",
+  "내 정보": "Meine Daten",
+  "선호 언어": "Bevorzugte Sprache",
+  "연속 공부": "Lernserie",
+  "{0}일째 공부하고 있어요": "Lerntage in Folge: {0}",
+  "오늘 공부하면 {0}일째예요": "Lerne heute für Tag {0} in Folge",
+  "오늘부터 시작해 보세요": "Fang heute an",
+  "자료는 계정에 저장돼요. 파일로도 받아 둘 수 있어요.": "Deine Daten sind in deinem Konto gespeichert. Du kannst sie auch als Datei herunterladen.",
+  "새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.": "Neue Daten werden nur auf diesem Gerät gespeichert. Sichere sie in einer Datei."
 }
