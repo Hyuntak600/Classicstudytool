@@ -455,28 +455,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo92'] = [
     "simplified": "乃"
    },
    {
-    "g": "膏粱",
+    "g": "膏粱子弟，",
     "pos": "명사",
-    "lemma": "膏粱",
-    "pinyin": "gāo liáng",
-    "kr_reading": "기름 고, 기장 량",
-    "syntax": "[NP [MOD 膏粱] ] 를 꾸미는 관형어다.",
-    "meaning": "부귀한 집",
-    "background": "‘기름진 음식 먹는 귀한 집 자제라’에 해당하는 구절의 한 성분이다.",
+    "lemma": "膏粱子弟",
+    "pinyin": "gāo liáng zǐ dì",
+    "kr_reading": "기름 고, 기장 량, 아들 자, 아우 제",
+    "syntax": "[VP  [OBJ 膏粱子弟]] 의 목적어다.",
+    "meaning": "기름진 음식 먹는 귀한 집 자제라",
+    "background": "여기서는 ‘기름진 음식 먹는 귀한 집 자제라’의 뜻으로 쓰였다.",
     "etymology": "膏: 肉을 뜻으로, 高를 소리로 한 살진 기름이다. 粱: 米를 뜻으로, 梁을 소리로 한 좋은 곡식이다.",
-    "simplified": "膏粱"
-   },
-   {
-    "g": "子弟，",
-    "pos": "명사",
-    "lemma": "子弟",
-    "pinyin": "zǐdì",
-    "kr_reading": "아들 자, 아우 제",
-    "syntax": "[VP  [OBJ 子弟]] 의 목적어다.",
-    "meaning": "자제",
-    "background": "‘기름진 음식 먹는 귀한 집 자제라’에 해당하는 구절의 한 성분이다.",
-    "etymology": "子(자식)와 弟(아우)의 결합으로 집안의 젊은이를 뜻한다.",
-    "simplified": "子弟"
+    "simplified": "膏粱子弟"
    },
    {
     "g": "懦弱",
@@ -19841,28 +19829,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo92'] = [
     "simplified": "可"
    },
    {
-    "g": "將計",
+    "g": "將計就計",
     "pos": "동사",
-    "lemma": "將計",
-    "pinyin": "jiāng jì",
-    "kr_reading": "장수 장, 셈할 계",
-    "syntax": "[VP [V 將計]] 서술어다.",
-    "meaning": "상대 계책",
-    "background": "‘저들의 계책을 역이용해’에 해당하는 구절의 한 성분이다.",
+    "lemma": "將計就計",
+    "pinyin": "jiāng jì jiù jì",
+    "kr_reading": "장수 장, 셈할 계, 나아갈 취, 셈할 계",
+    "syntax": "[VP [V 將計就計]] 서술어다.",
+    "meaning": "저들의 계책을 역이용해",
+    "background": "여기서는 ‘저들의 계책을 역이용해’의 뜻으로 쓰였다.",
     "etymology": "將: ‘장차 ~하려 하다’의 뜻을 나타내는 글자다. 計: 計는 言(말)과 十(열·수)의 회의자로 \"셈을 맞추다·계획을 의논하다\"가 본뜻이다.",
-    "simplified": "将计"
-   },
-   {
-    "g": "就計",
-    "pos": "동사",
-    "lemma": "就計",
-    "pinyin": "jiù jì",
-    "kr_reading": "나아갈 취, 셈할 계",
-    "syntax": "[VP [V 就計]] 서술어다.",
-    "meaning": "역이용",
-    "background": "‘저들의 계책을 역이용해’에 해당하는 구절의 한 성분이다.",
-    "etymology": "就: 就는 京과 尤의 형성자이다. 計: 計는 言(말)과 十(열·수)의 회의자로 \"셈을 맞추다·계획을 의논하다\"가 본뜻이다.",
-    "simplified": "就计"
+    "simplified": "将计就计"
    },
    {
     "g": "而",
@@ -20915,28 +20891,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo92'] = [
     "simplified": "城门"
    },
    {
-    "g": "裏應",
+    "g": "裏應外合。」",
     "pos": "동사",
-    "lemma": "裏應",
-    "pinyin": "lǐ yìng",
-    "kr_reading": "속 리, 응할 응",
-    "syntax": "[VP [V 裏應]] 서술어다.",
-    "meaning": "안팎에서",
-    "background": "‘안팎에서 호응하시오’에 해당하는 구절의 한 성분이다.",
+    "lemma": "裏應外合",
+    "pinyin": "lǐ yìng wài hé",
+    "kr_reading": "속 리, 응할 응, 바깥 외, 합할 합",
+    "syntax": "[VP [V 裏應外合]] 서술어다.",
+    "meaning": "안팎에서 호응하시오",
+    "background": "여기서는 ‘안팎에서 호응하시오’의 뜻으로 쓰였다.",
     "etymology": "裏: 衣와 里의 결합으로 옷의 안쪽에서 ‘속, 쪽’이 되었다. 應: 心을 뜻으로 해 마음으로 받아 대답함을 뜻한다.",
-    "simplified": "里应"
-   },
-   {
-    "g": "外合。」",
-    "pos": "동사",
-    "lemma": "外合",
-    "pinyin": "wài hé",
-    "kr_reading": "바깥 외, 합할 합",
-    "syntax": "[VP [V 外合]] 서술어다.",
-    "meaning": "호응해 합침",
-    "background": "‘안팎에서 호응하시오’에 해당하는 구절의 한 성분이다.",
-    "etymology": "外: 《說文解字》(설문해자)는 夕(저녁)과 卜(점침)의 회의자로 저녁에 점을 치는 바깥·이례에서 '바깥'이 되었다고 본다. 合: 그릇과 그 뚜껑이 맞아떨어지는 모습을 그린 상형·회의자로, 두 물건이 꼭 맞아 하나가 된다는 데서 '합하다'라는 뜻이 나왔다.",
-    "simplified": "外合"
+    "simplified": "里应外合"
    }
   ]
  },
@@ -22163,28 +22127,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo92'] = [
     "simplified": "要"
    },
    {
-    "g": "裏應",
+    "g": "裏應外合，",
     "pos": "동사",
-    "lemma": "裏應",
-    "pinyin": "lǐ yìng",
-    "kr_reading": "속 리, 응할 응",
-    "syntax": "[VP [V 裏應]] 서술어다.",
-    "meaning": "안팎에서",
-    "background": "‘안팎에서 호응하려’에 해당하는 구절의 한 성분이다.",
+    "lemma": "裏應外合",
+    "pinyin": "lǐ yìng wài hé",
+    "kr_reading": "속 리, 응할 응, 바깥 외, 합할 합",
+    "syntax": "[VP [V 裏應外合]] 서술어다.",
+    "meaning": "안팎에서 호응하려",
+    "background": "여기서는 ‘안팎에서 호응하려’의 뜻으로 쓰였다.",
     "etymology": "裏: 衣와 里의 결합으로 옷의 안쪽에서 ‘속, 쪽’이 되었다. 應: 心을 뜻으로 해 마음으로 받아 대답함을 뜻한다.",
-    "simplified": "里应"
-   },
-   {
-    "g": "外合，",
-    "pos": "동사",
-    "lemma": "外合",
-    "pinyin": "wài hé",
-    "kr_reading": "바깥 외, 합할 합",
-    "syntax": "[VP [V 外合]] 서술어다.",
-    "meaning": "호응해 합침",
-    "background": "‘안팎에서 호응하려’에 해당하는 구절의 한 성분이다.",
-    "etymology": "外: 《說文解字》(설문해자)는 夕(저녁)과 卜(점침)의 회의자로 저녁에 점을 치는 바깥·이례에서 '바깥'이 되었다고 본다. 合: 그릇과 그 뚜껑이 맞아떨어지는 모습을 그린 상형·회의자로, 두 물건이 꼭 맞아 하나가 된다는 데서 '합하다'라는 뜻이 나왔다.",
-    "simplified": "外合"
+    "simplified": "里应外合"
    },
    {
     "g": "且",
@@ -23069,28 +23021,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo92'] = [
     "simplified": "兴"
    },
    {
-    "g": "手起",
+    "g": "手起刀落，",
     "pos": "동사",
-    "lemma": "手起",
-    "pinyin": "shǒu qǐ",
-    "kr_reading": "손 수, 일어날 기",
-    "syntax": "[VP [V 手起]] 서술어다.",
-    "meaning": "손 들고",
-    "background": "‘손 들어 칼을 내리쳐’에 해당하는 구절의 한 성분이다.",
+    "lemma": "手起刀落",
+    "pinyin": "shǒu qǐ dāo luò",
+    "kr_reading": "손 수, 일어날 기, 칼 도, 떨어질 락",
+    "syntax": "[VP [V 手起刀落]] 서술어다.",
+    "meaning": "손 들어 칼을 내리쳐",
+    "background": "여기서는 ‘손 들어 칼을 내리쳐’의 뜻으로 쓰였다.",
     "etymology": "手: 손가락을 편 손을 본뜬 글자다. 起: 달릴 주(走)와 몸 기(己)가 결합한 형성자이다.",
-    "simplified": "手起"
-   },
-   {
-    "g": "刀落，",
-    "pos": "동사",
-    "lemma": "刀落",
-    "pinyin": "dāo luò",
-    "kr_reading": "칼 도, 떨어질 락",
-    "syntax": "[VP [V 刀落]] 서술어다.",
-    "meaning": "칼 내림",
-    "background": "‘손 들어 칼을 내리쳐’에 해당하는 구절의 한 성분이다.",
-    "etymology": "刀: 刀는 칼 상형자이다. 落: 艸와 洛의 결합으로 잎이 떨어짐이다.",
-    "simplified": "刀落"
+    "simplified": "手起刀落"
    },
    {
     "g": "斬",
@@ -24329,28 +24269,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo92'] = [
     "simplified": "欲"
    },
    {
-    "g": "將計",
+    "g": "將計就計",
     "pos": "동사",
-    "lemma": "將計",
-    "pinyin": "jiāng jì",
-    "kr_reading": "장수 장, 셈할 계",
-    "syntax": "[VP [V 將計]] 서술어다.",
-    "meaning": "상대 계책",
-    "background": "‘계책을 역이용해’에 해당하는 구절의 한 성분이다.",
+    "lemma": "將計就計",
+    "pinyin": "jiāng jì jiù jì",
+    "kr_reading": "장수 장, 셈할 계, 나아갈 취, 셈할 계",
+    "syntax": "[VP [V 將計就計]] 서술어다.",
+    "meaning": "계책을 역이용해",
+    "background": "여기서는 ‘계책을 역이용해’의 뜻으로 쓰였다.",
     "etymology": "將: ‘장차 ~하려 하다’의 뜻을 나타내는 글자다. 計: 計는 言(말)과 十(열·수)의 회의자로 \"셈을 맞추다·계획을 의논하다\"가 본뜻이다.",
-    "simplified": "将计"
-   },
-   {
-    "g": "就計",
-    "pos": "동사",
-    "lemma": "就計",
-    "pinyin": "jiù jì",
-    "kr_reading": "나아갈 취, 셈할 계",
-    "syntax": "[VP [V 就計]] 서술어다.",
-    "meaning": "역이용",
-    "background": "‘계책을 역이용해’에 해당하는 구절의 한 성분이다.",
-    "etymology": "就: 就는 京과 尤의 형성자이다. 計: 計는 言(말)과 十(열·수)의 회의자로 \"셈을 맞추다·계획을 의논하다\"가 본뜻이다.",
-    "simplified": "就计"
+    "simplified": "将计就计"
    },
    {
     "g": "而",
@@ -25067,28 +24995,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo92'] = [
     "simplified": "此"
    },
    {
-    "g": "出其",
+    "g": "出其不意",
     "pos": "동사",
-    "lemma": "出其",
-    "pinyin": "chū qí",
-    "kr_reading": "날 출, 그 기",
-    "syntax": "[VP [V 出其]] 서술어다.",
-    "meaning": "나아감",
-    "background": "‘뜻하지 않은 곳을 친 것’에 해당하는 구절의 한 성분이다.",
+    "lemma": "出其不意",
+    "pinyin": "chū qí bù yì",
+    "kr_reading": "날 출, 그 기, 아니 불, 뜻 의",
+    "syntax": "[VP [V 出其不意]] 서술어다.",
+    "meaning": "뜻하지 않은 곳을 친 것",
+    "background": "여기서는 ‘뜻하지 않은 곳을 친 것’의 뜻으로 쓰였다.",
     "etymology": "出: 발(止)이 구덩이 밖으로 나가는 모양의 글자다. 其: 대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다.",
-    "simplified": "出其"
-   },
-   {
-    "g": "不意",
-    "pos": "부사",
-    "lemma": "不意",
-    "pinyin": "bù yì",
-    "kr_reading": "아니 불, 뜻 의",
-    "syntax": "[VP  [OBJ 不意]] 의 목적어다.",
-    "meaning": "뜻 못한 데",
-    "background": "‘뜻하지 않은 곳을 친 것’에 해당하는 구절의 한 성분이다.",
-    "etymology": "不: 부정을 나타내는 지사자이다. 意: 意는 音과 心의 회의자이다.",
-    "simplified": "不意"
+    "simplified": "出其不意"
    },
    {
     "g": "也。」",
@@ -25817,28 +25733,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo92'] = [
     "simplified": "乃"
    },
    {
-    "g": "金枝",
+    "g": "金枝玉葉，",
     "pos": "명사",
-    "lemma": "金枝",
-    "pinyin": "jīn zhī",
-    "kr_reading": "쇠 금, 가지 지",
-    "syntax": "[NP [HEAD 金枝]] 명사 성분이다.",
-    "meaning": "금 가지",
-    "background": "‘금지옥엽이니’에 해당하는 구절의 한 성분이다.",
+    "lemma": "金枝玉葉",
+    "pinyin": "jīn zhī yù Shè",
+    "kr_reading": "쇠 금, 가지 지, 구슬 옥, 고을 이름 섭",
+    "syntax": "[VP  [OBJ 金枝玉葉]] 의 목적어다.",
+    "meaning": "금지옥엽이니",
+    "background": "여기서는 ‘금지옥엽이니’의 뜻으로 쓰였다.",
     "etymology": "金: 金은 흙(土) 속 광맥(丶丶)과 덮개(亼·今 성부)의 형성·회의자이다. 枝: 木과 支의 결합으로 가지며, 가는 것을 세는 말이다.",
-    "simplified": "金枝"
-   },
-   {
-    "g": "玉葉，",
-    "pos": "명사",
-    "lemma": "玉葉",
-    "pinyin": "yù Shè",
-    "kr_reading": "구슬 옥, 고을 이름 섭",
-    "syntax": "[NP [HEAD 玉葉]] 명사 성분이다.",
-    "meaning": "옥 잎",
-    "background": "‘금지옥엽이니’에 해당하는 구절의 한 성분이다.",
-    "etymology": "玉: 끈에 꿴 구슬 세 개를 본뜬 글자다. 葉: 본뜻은 잎이며 지명일 때는 섭으로 읽는다.",
-    "simplified": "玉叶"
+    "simplified": "金枝玉叶"
    },
    {
     "g": "倘",

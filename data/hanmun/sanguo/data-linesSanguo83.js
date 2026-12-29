@@ -719,28 +719,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo83'] = [
     "simplified": "乘"
    },
    {
-    "g": "千里",
-    "pos": "부사",
-    "lemma": "千里",
-    "pinyin": "qiānlǐ",
-    "kr_reading": "일천 천, 마을 리",
-    "syntax": "[NP [MOD 千里] ] 를 꾸미는 관형어다.",
-    "meaning": "천리의",
-    "background": "‘천리마를’에 해당하는 구절의 한 성분이다.",
-    "etymology": "千은 十과 人의 합자, 里는 《說文解字》(설문해자)에서 田과 土의 회의자로 주거지와 거리 단위를 뜻한다. Baxter-Sagart는 千을 *s.n̥ˤiŋ으로 재구한다.",
-    "simplified": "千里"
-   },
-   {
-    "g": "之馬，",
+    "g": "千里之馬，",
     "pos": "명사",
-    "lemma": "之馬",
-    "pinyin": "zhī mǎ",
-    "kr_reading": "갈 지, 말 마",
-    "syntax": "[VP  [OBJ 之馬]] 의 목적어다.",
-    "meaning": "말",
-    "background": "‘천리마를’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 馬: 馬는 말의 전신 상형자이다.",
-    "simplified": "之马"
+    "lemma": "千里之馬",
+    "pinyin": "qiān lǐ zhī mǎ",
+    "kr_reading": "일천 천, 마을 리, 갈 지, 말 마",
+    "syntax": "[VP  [OBJ 千里之馬]] 의 목적어다.",
+    "meaning": "천리마를",
+    "background": "여기서는 ‘천리마를’의 뜻으로 쓰였다.",
+    "etymology": "千: 人에 획을 더해 ‘천’을 나타냈다. 里: 田과 土의 결합으로 마을이며 거리 단위다.",
+    "simplified": "千里之马"
    },
    {
     "g": "未足",
@@ -19661,28 +19649,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo83'] = [
     "simplified": "范疆张达"
    },
    {
-    "g": "萬剮",
-    "pos": "부사",
-    "lemma": "萬剮",
-    "pinyin": "wàn guǎ",
-    "kr_reading": "일만 만, 살 바를 과",
-    "syntax": "[VP [ADV 萬剮] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "만 번 베어",
-    "background": "‘만 번 저며 능지처참해’에 해당하는 구절의 한 성분이다.",
-    "etymology": "萬: 전갈을 본뜬 글자가 수 ‘만’으로 가차되었다. 剮: 刂를 뜻으로 해 살을 발라냄이다.",
-    "simplified": "万剐"
-   },
-   {
-    "g": "凌遲，",
+    "g": "萬剮凌遲，",
     "pos": "동사",
-    "lemma": "凌遲",
-    "pinyin": "língchí",
-    "kr_reading": "업신여길 릉, 더딜 지",
-    "syntax": "[VP [V 凌遲]] 서술어다.",
-    "meaning": "능지",
-    "background": "‘만 번 저며 능지처참해’에 해당하는 구절의 한 성분이다.",
-    "etymology": "점점 쇠퇴하고 밀려남을 뜻한다.",
-    "simplified": "凌迟"
+    "lemma": "萬剮凌遲",
+    "pinyin": "wàn guǎ líng chí",
+    "kr_reading": "일만 만, 살 바를 과, 업신여길 릉, 더딜 지",
+    "syntax": "[VP [V 萬剮凌遲]] 서술어다.",
+    "meaning": "만 번 저며 능지처참해",
+    "background": "여기서는 ‘만 번 저며 능지처참해’의 뜻으로 쓰였다.",
+    "etymology": "萬: 전갈을 본뜬 글자가 수 ‘만’으로 가차되었다. 剮: 刂를 뜻으로 해 살을 발라냄이다.",
+    "simplified": "万剐凌迟"
    },
    {
     "g": "祭",
@@ -20891,28 +20867,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo83'] = [
     "simplified": "大惊"
    },
    {
-    "g": "舉止",
-    "pos": "명사",
-    "lemma": "舉止",
-    "pinyin": "jǔ zhǐ",
-    "kr_reading": "들 거, 그칠 지",
-    "syntax": "[S [SUBJ 舉止]] 주어다.",
-    "meaning": "거동",
-    "background": "‘어찌할 바를 모르는데’에 해당하는 구절의 한 성분이다.",
-    "etymology": "舉: 舉는 與와 手의 회의·형성자이다. 止: 止는 사람의 발바닥을 본뜬 상형자로 《說文解字》(설문해자)에 '발뿌리·머무르다'로 풀이된다.",
-    "simplified": "举止"
-   },
-   {
-    "g": "失措，",
+    "g": "舉止失措，",
     "pos": "동사",
-    "lemma": "失措",
-    "pinyin": "shī cuò",
-    "kr_reading": "잃을 실, 둘 조",
-    "syntax": "[VP [V 失措]] 서술어다.",
-    "meaning": "어쩔 줄 모름",
-    "background": "‘어찌할 바를 모르는데’에 해당하는 구절의 한 성분이다.",
-    "etymology": "失: 손에서 무엇이 빠져나가는 모양의 글자로 ‘잃음, 실수’를 뜻한다. 措: 手를 뜻으로, 昔을 소리로 해 손을 놓음이다.",
-    "simplified": "失措"
+    "lemma": "舉止失措",
+    "pinyin": "jǔ zhǐ shī cuò",
+    "kr_reading": "들 거, 그칠 지, 잃을 실, 둘 조",
+    "syntax": "[VP [V 舉止失措]] 서술어다.",
+    "meaning": "어찌할 바를 모르는데",
+    "background": "여기서는 ‘어찌할 바를 모르는데’의 뜻으로 쓰였다.",
+    "etymology": "舉: 舉는 與와 手의 회의·형성자이다. 止: 止는 사람의 발바닥을 본뜬 상형자로 《說文解字》(설문해자)에 '발뿌리·머무르다'로 풀이된다.",
+    "simplified": "举止失措"
    },
    {
     "g": "闞澤",

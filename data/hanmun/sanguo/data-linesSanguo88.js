@@ -10961,28 +10961,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo88'] = [
     "simplified": "英雄"
    },
    {
-    "g": "抵敵",
+    "g": "抵敵不住。」",
     "pos": "동사",
-    "lemma": "抵敵",
-    "pinyin": "dǐ dí",
-    "kr_reading": "막을 저, 대적할 적",
-    "syntax": "[VP [V 抵敵]] 서술어다.",
-    "meaning": "당해 내지",
-    "background": "‘당해 낼 수 없었습니다’에 해당하는 구절의 한 성분이다.",
+    "lemma": "抵敵不住",
+    "pinyin": "dǐ dí bù zhù",
+    "kr_reading": "막을 저, 대적할 적, 아니 불, 머무를 주",
+    "syntax": "[VP [V 抵敵不住]] 서술어다.",
+    "meaning": "당해 낼 수 없었습니다",
+    "background": "여기서는 ‘당해 낼 수 없었습니다’의 뜻으로 쓰였다.",
     "etymology": "抵: 手를 뜻으로 해 밀어 막음이다. 敵: 敵은 攴과 啇(성부)의 형성자로 맞서다·적을 뜻한다.",
-    "simplified": "抵敌"
-   },
-   {
-    "g": "不住。」",
-    "pos": "동사",
-    "lemma": "不住",
-    "pinyin": "bù zhù",
-    "kr_reading": "아니 불, 머무를 주",
-    "syntax": "[VP [V 不住]] 서술어다.",
-    "meaning": "못함",
-    "background": "‘당해 낼 수 없었습니다’에 해당하는 구절의 한 성분이다.",
-    "etymology": "不: 부정을 나타내는 지사자이다. 住: 住는 亻과 主(소리)의 형성자로 《說文解字》(설문해자)에 '서서 머무르다(立)'로 풀이된다.",
-    "simplified": "不住"
+    "simplified": "抵敌不住"
    }
   ]
  },

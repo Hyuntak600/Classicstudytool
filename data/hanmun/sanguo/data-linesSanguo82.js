@@ -12077,28 +12077,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo82'] = [
     "simplified": "无"
    },
    {
-    "g": "方寸",
+    "g": "方寸之刃",
     "pos": "명사",
-    "lemma": "方寸",
-    "pinyin": "fāngcùn",
-    "kr_reading": "모 방, 마디 촌",
-    "syntax": "[NP [MOD 方寸] ] 를 꾸미는 관형어다.",
-    "meaning": "마음속",
-    "background": "‘한 치의 칼날도’에 해당하는 구절의 한 성분이다.",
-    "etymology": "方과 寸의 합성어로 사방 한 치 크기의 심장·정신을 뜻한다. 《廣韻》(광운)은 寸을 거성 愿운에 둔다.",
-    "simplified": "方寸"
-   },
-   {
-    "g": "之刃",
-    "pos": "명사",
-    "lemma": "之刃",
-    "pinyin": "zhī rèn",
-    "kr_reading": "갈 지, 칼날 인",
-    "syntax": "[VP  [OBJ 之刃]] 의 목적어다.",
-    "meaning": "칼날",
-    "background": "‘한 치의 칼날도’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 刃: 칼에 날을 점으로 표시한 모양이다.",
-    "simplified": "之刃"
+    "lemma": "方寸之刃",
+    "pinyin": "fāng cùn zhī rèn",
+    "kr_reading": "바야흐로 방, 마디 촌, 갈 지, 칼날 인",
+    "syntax": "[VP  [OBJ 方寸之刃]] 의 목적어다.",
+    "meaning": "한 치의 칼날도",
+    "background": "여기서는 ‘한 치의 칼날도’의 뜻으로 쓰였다.",
+    "etymology": "方: 배 두 척을 나란히 묶어놓은 모습을 본뜬 상형자로 보는 견해가 있다. 寸: 손목에서 맥까지의 거리를 가리킨 지사자다.",
+    "simplified": "方寸之刃"
    },
    {
     "g": "耶？」",

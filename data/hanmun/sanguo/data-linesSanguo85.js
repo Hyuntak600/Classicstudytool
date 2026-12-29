@@ -13127,28 +13127,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "施"
    },
    {
-    "g": "犬馬",
+    "g": "犬馬之勞，",
     "pos": "명사",
-    "lemma": "犬馬",
-    "pinyin": "quǎn mǎ",
-    "kr_reading": "개 견, 말 마",
-    "syntax": "[NP [MOD 犬馬] ] 를 꾸미는 관형어다.",
-    "meaning": "개와 말의",
-    "background": "‘견마의 수고를’에 해당하는 구절의 한 성분이다.",
+    "lemma": "犬馬之勞",
+    "pinyin": "quǎn mǎ zhī láo",
+    "kr_reading": "개 견, 말 마, 갈 지, 일할 로",
+    "syntax": "[VP  [OBJ 犬馬之勞]] 의 목적어다.",
+    "meaning": "견마의 수고를",
+    "background": "여기서는 ‘견마의 수고를’의 뜻으로 쓰였다.",
     "etymology": "犬: 개를 본뜬 상형자다. 馬: 馬는 말의 전신 상형자이다.",
-    "simplified": "犬马"
-   },
-   {
-    "g": "之勞，",
-    "pos": "명사",
-    "lemma": "之勞",
-    "pinyin": "zhī láo",
-    "kr_reading": "갈 지, 일할 로",
-    "syntax": "[VP  [OBJ 之勞]] 의 목적어다.",
-    "meaning": "수고",
-    "background": "‘견마의 수고를’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 勞: 불(火) 아래서 힘써 일하는 모양이다.",
-    "simplified": "之劳"
+    "simplified": "犬马之劳"
    },
    {
     "g": "以",
@@ -13187,28 +13175,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "陛下"
    },
    {
-    "g": "知遇",
+    "g": "知遇之恩",
     "pos": "명사",
-    "lemma": "知遇",
-    "pinyin": "zhī yù",
-    "kr_reading": "알 지, 만날 우",
-    "syntax": "[NP [MOD 知遇] ] 를 꾸미는 관형어다.",
-    "meaning": "알아준",
-    "background": "‘알아주신 은혜에’에 해당하는 구절의 한 성분이다.",
+    "lemma": "知遇之恩",
+    "pinyin": "zhī yù zhī ēn",
+    "kr_reading": "알 지, 만날 우, 갈 지, 은혜 은",
+    "syntax": "[VP  [OBJ 知遇之恩]] 의 목적어다.",
+    "meaning": "알아주신 은혜에",
+    "background": "여기서는 ‘알아주신 은혜에’의 뜻으로 쓰였다.",
     "etymology": "知: 知는 矢(화살)와 口(입)의 회의자로 화살처럼 빠르고 정확히 말하고 앎을 뜻한다. 遇: 遇는 辶(가다)과 禺(소리)의 형성자로 《說文解字》(설문해자)에 '길에서 마주치다(逢)'로 풀이된다.",
-    "simplified": "知遇"
-   },
-   {
-    "g": "之恩",
-    "pos": "명사",
-    "lemma": "之恩",
-    "pinyin": "zhī ēn",
-    "kr_reading": "갈 지, 은혜 은",
-    "syntax": "[VP  [OBJ 之恩]] 의 목적어다.",
-    "meaning": "은혜",
-    "background": "‘알아주신 은혜에’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 恩: 恩은 心(마음)과 因(성부)의 형성자로 마음에서 우러나는 정과 은혜를 뜻한다.",
-    "simplified": "之恩"
+    "simplified": "知遇之恩"
    },
    {
     "g": "也。」",
@@ -14039,28 +14015,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "不竭"
    },
    {
-    "g": "股肱",
+    "g": "股肱之力，",
     "pos": "명사",
-    "lemma": "股肱",
-    "pinyin": "gǔgōng",
-    "kr_reading": "넓적다리 고, 팔뚝 굉",
-    "syntax": "[NP [MOD 股肱] ] 를 꾸미는 관형어다.",
-    "meaning": "팔다리의",
-    "background": "‘팔다리의 힘을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "임금의 손발 같은 신하다.",
-    "simplified": "股肱"
-   },
-   {
-    "g": "之力，",
-    "pos": "명사",
-    "lemma": "之力",
-    "pinyin": "zhī lì",
-    "kr_reading": "갈 지, 힘 력",
-    "syntax": "[VP  [OBJ 之力]] 의 목적어다.",
-    "meaning": "힘",
-    "background": "‘팔다리의 힘을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 力: 力은 쟁기(보습)를 본뜬 상형자로 농경의 힘에서 역량으로 의미가 넓어졌다.",
-    "simplified": "之力"
+    "lemma": "股肱之力",
+    "pinyin": "gǔ gōng zhī lì",
+    "kr_reading": "넓적다리 고, 팔뚝 굉, 갈 지, 힘 력",
+    "syntax": "[VP  [OBJ 股肱之力]] 의 목적어다.",
+    "meaning": "팔다리의 힘을",
+    "background": "여기서는 ‘팔다리의 힘을’의 뜻으로 쓰였다.",
+    "etymology": "股: 肉을 뜻으로 해 넓적다리며, 백화에서 기운의 갈래를 센다. 肱: 月을 뜻으로 한 위팔이다.",
+    "simplified": "股肱之力"
    },
    {
     "g": "效",
@@ -14735,28 +14699,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "报"
    },
    {
-    "g": "知遇",
+    "g": "知遇之恩",
     "pos": "명사",
-    "lemma": "知遇",
-    "pinyin": "zhī yù",
-    "kr_reading": "알 지, 만날 우",
-    "syntax": "[NP [MOD 知遇] ] 를 꾸미는 관형어다.",
-    "meaning": "알아준",
-    "background": "‘알아주신 은혜에’에 해당하는 구절의 한 성분이다.",
+    "lemma": "知遇之恩",
+    "pinyin": "zhī yù zhī ēn",
+    "kr_reading": "알 지, 만날 우, 갈 지, 은혜 은",
+    "syntax": "[VP  [OBJ 知遇之恩]] 의 목적어다.",
+    "meaning": "알아주신 은혜에",
+    "background": "여기서는 ‘알아주신 은혜에’의 뜻으로 쓰였다.",
     "etymology": "知: 知는 矢(화살)와 口(입)의 회의자로 화살처럼 빠르고 정확히 말하고 앎을 뜻한다. 遇: 遇는 辶(가다)과 禺(소리)의 형성자로 《說文解字》(설문해자)에 '길에서 마주치다(逢)'로 풀이된다.",
-    "simplified": "知遇"
-   },
-   {
-    "g": "之恩",
-    "pos": "명사",
-    "lemma": "之恩",
-    "pinyin": "zhī ēn",
-    "kr_reading": "갈 지, 은혜 은",
-    "syntax": "[VP  [OBJ 之恩]] 의 목적어다.",
-    "meaning": "은혜",
-    "background": "‘알아주신 은혜에’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 恩: 恩은 心(마음)과 因(성부)의 형성자로 마음에서 우러나는 정과 은혜를 뜻한다.",
-    "simplified": "之恩"
+    "simplified": "知遇之恩"
    },
    {
     "g": "也！」",
@@ -15461,28 +15413,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "不效"
    },
    {
-    "g": "犬馬",
+    "g": "犬馬之勞！」",
     "pos": "명사",
-    "lemma": "犬馬",
-    "pinyin": "quǎn mǎ",
-    "kr_reading": "개 견, 말 마",
-    "syntax": "[NP [MOD 犬馬] ] 를 꾸미는 관형어다.",
-    "meaning": "개와 말의",
-    "background": "‘견마의 수고를’에 해당하는 구절의 한 성분이다.",
+    "lemma": "犬馬之勞",
+    "pinyin": "quǎn mǎ zhī láo",
+    "kr_reading": "개 견, 말 마, 갈 지, 일할 로",
+    "syntax": "[VP  [OBJ 犬馬之勞]] 의 목적어다.",
+    "meaning": "견마의 수고를",
+    "background": "여기서는 ‘견마의 수고를’의 뜻으로 쓰였다.",
     "etymology": "犬: 개를 본뜬 상형자다. 馬: 馬는 말의 전신 상형자이다.",
-    "simplified": "犬马"
-   },
-   {
-    "g": "之勞！」",
-    "pos": "명사",
-    "lemma": "之勞",
-    "pinyin": "zhī láo",
-    "kr_reading": "갈 지, 일할 로",
-    "syntax": "[VP  [OBJ 之勞]] 의 목적어다.",
-    "meaning": "수고",
-    "background": "‘견마의 수고를’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 勞: 불(火) 아래서 힘써 일하는 모양이다.",
-    "simplified": "之劳"
+    "simplified": "犬马之劳"
    }
   ]
  },
@@ -18689,28 +18629,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "备"
    },
    {
-    "g": "知遇",
+    "g": "知遇之恩，",
     "pos": "명사",
-    "lemma": "知遇",
-    "pinyin": "zhī yù",
-    "kr_reading": "알 지, 만날 우",
-    "syntax": "[NP [MOD 知遇] ] 를 꾸미는 관형어다.",
-    "meaning": "알아준",
-    "background": "‘알아준 은혜에’에 해당하는 구절의 한 성분이다.",
+    "lemma": "知遇之恩",
+    "pinyin": "zhī yù zhī ēn",
+    "kr_reading": "알 지, 만날 우, 갈 지, 은혜 은",
+    "syntax": "[VP  [OBJ 知遇之恩]] 의 목적어다.",
+    "meaning": "알아준 은혜에",
+    "background": "여기서는 ‘알아준 은혜에’의 뜻으로 쓰였다.",
     "etymology": "知: 知는 矢(화살)와 口(입)의 회의자로 화살처럼 빠르고 정확히 말하고 앎을 뜻한다. 遇: 遇는 辶(가다)과 禺(소리)의 형성자로 《說文解字》(설문해자)에 '길에서 마주치다(逢)'로 풀이된다.",
-    "simplified": "知遇"
-   },
-   {
-    "g": "之恩，",
-    "pos": "명사",
-    "lemma": "之恩",
-    "pinyin": "zhī ēn",
-    "kr_reading": "갈 지, 은혜 은",
-    "syntax": "[VP  [OBJ 之恩]] 의 목적어다.",
-    "meaning": "은혜",
-    "background": "‘알아준 은혜에’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 恩: 恩은 心(마음)과 因(성부)의 형성자로 마음에서 우러나는 정과 은혜를 뜻한다.",
-    "simplified": "之恩"
+    "simplified": "知遇之恩"
    },
    {
     "g": "必",
@@ -28631,28 +28559,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo85'] = [
     "simplified": "结"
    },
    {
-    "g": "生死",
+    "g": "生死之交；",
     "pos": "명사",
-    "lemma": "生死",
-    "pinyin": "shēng sǐ",
-    "kr_reading": "날 생, 죽을 사",
-    "syntax": "[NP [MOD 生死] ] 를 꾸미는 관형어다.",
-    "meaning": "생사의",
-    "background": "‘생사의 사귐을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "生: 生은 초목 싹의 상형자이다. 死: 死는 歹(뼈)과 匕(사람)의 회의자로 사람이 뼈만 남는 모습이며 《說文解字》(설문해자)에 '다하다(澌)'로 풀이된다.",
-    "simplified": "生死"
-   },
-   {
-    "g": "之交；",
-    "pos": "명사",
-    "lemma": "之交",
-    "pinyin": "zhī jiāo",
-    "kr_reading": "갈 지, 사귈 교",
-    "syntax": "[VP  [OBJ 之交]] 의 목적어다.",
-    "meaning": "사귐",
-    "background": "‘생사의 사귐을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 交: 두 다리를 엇건 사람 모양이다.",
-    "simplified": "之交"
+    "lemma": "生死之交",
+    "pinyin": "shēng sǐ zhī jiāo",
+    "kr_reading": "날 생, 죽을 사, 갈 지, 사귈 교",
+    "syntax": "[VP  [OBJ 生死之交]] 의 목적어다.",
+    "meaning": "생사의 사귐을",
+    "background": "여기서는 ‘생사의 사귐을’의 뜻으로 쓰였다.",
+    "etymology": "生: 生은 초목 싹의 상형자이다. 死: 뼈 앞에 사람이 무릎 꿇은 모양이다.",
+    "simplified": "生死之交"
    },
    {
     "g": "臣",

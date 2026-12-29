@@ -8807,28 +8807,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "百姓"
    },
    {
-    "g": "攜男",
+    "g": "攜男抱女",
     "pos": "동사",
-    "lemma": "攜男",
-    "pinyin": "xié nán",
-    "kr_reading": "끌 휴, 사내 남",
-    "syntax": "[VP [V 攜男]] 서술어다.",
-    "meaning": "남자 끌고",
-    "background": "‘사내를 이끌고 계집아이를 안고’에 해당하는 구절의 한 성분이다.",
+    "lemma": "攜男抱女",
+    "pinyin": "xié nán bào nǚ",
+    "kr_reading": "끌 휴, 사내 남, 안을 포, 계집 녀",
+    "syntax": "[VP [V 攜男抱女]] 서술어다.",
+    "meaning": "사내를 이끌고 계집아이를 안고",
+    "background": "여기서는 ‘사내를 이끌고 계집아이를 안고’의 뜻으로 쓰였다.",
     "etymology": "攜: 手를 뜻으로 해 손에 지님이다. 男: 田과 力을 합해 밭에서 힘쓰는 사내를 뜻한다.",
-    "simplified": "携男"
-   },
-   {
-    "g": "抱女",
-    "pos": "동사",
-    "lemma": "抱女",
-    "pinyin": "bào nǚ",
-    "kr_reading": "안을 포, 계집 녀",
-    "syntax": "[VP [V 抱女]] 서술어다.",
-    "meaning": "여자 안고",
-    "background": "‘사내를 이끌고 계집아이를 안고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "抱: 抱는 手와 包(성부)의 형성자이다. 女: 女는 두 손을 모으고 무릎 꿇어 앉은 여인의 상형자이다.",
-    "simplified": "抱女"
+    "simplified": "携男抱女"
    },
    {
     "g": "而",
@@ -9893,28 +9881,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "姜维"
    },
    {
-    "g": "耀武",
+    "g": "耀武揚威，",
     "pos": "동사",
-    "lemma": "耀武",
-    "pinyin": "yào wǔ",
-    "kr_reading": "빛날 요, 호반 무",
-    "syntax": "[VP [V 耀武]] 서술어다.",
-    "meaning": "무용 뽐내고",
-    "background": "‘무용을 뽐내고 위세를 떨치며’에 해당하는 구절의 한 성분이다.",
+    "lemma": "耀武揚威",
+    "pinyin": "yào wǔ yáng wēi",
+    "kr_reading": "빛날 요, 호반 무, 날릴 양, 위엄 위",
+    "syntax": "[VP [V 耀武揚威]] 서술어다.",
+    "meaning": "무용을 뽐내고 위세를 떨치며",
+    "background": "여기서는 ‘무용을 뽐내고 위세를 떨치며’의 뜻으로 쓰였다.",
     "etymology": "耀: 光을 뜻으로 한 글자로 빛냄이다. 武: 그칠 止와 창 戈의 회의자이다.",
-    "simplified": "耀武"
-   },
-   {
-    "g": "揚威，",
-    "pos": "동사",
-    "lemma": "揚威",
-    "pinyin": "yáng wēi",
-    "kr_reading": "날릴 양, 위엄 위",
-    "syntax": "[VP [V 揚威]] 서술어다.",
-    "meaning": "위엄 떨침",
-    "background": "‘무용을 뽐내고 위세를 떨치며’에 해당하는 구절의 한 성분이다.",
-    "etymology": "揚: 手와 昜의 결합으로 들어 올림이다. 威: 威는 戌(도끼)과 女의 회의자로 위엄과 경외를 뜻한다.",
-    "simplified": "扬威"
+    "simplified": "耀武扬威"
    },
    {
     "g": "大叫",
@@ -11555,28 +11531,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "力穷"
    },
    {
-    "g": "抵敵",
+    "g": "抵敵不住，",
     "pos": "동사",
-    "lemma": "抵敵",
-    "pinyin": "dǐ dí",
-    "kr_reading": "막을 저, 대적할 적",
-    "syntax": "[VP [V 抵敵]] 서술어다.",
-    "meaning": "당해 내지",
-    "background": "‘당해 내지 못하고’에 해당하는 구절의 한 성분이다.",
+    "lemma": "抵敵不住",
+    "pinyin": "dǐ dí bù zhù",
+    "kr_reading": "막을 저, 대적할 적, 아니 불, 머무를 주",
+    "syntax": "[VP [V 抵敵不住]] 서술어다.",
+    "meaning": "당해 내지 못하고",
+    "background": "여기서는 ‘당해 내지 못하고’의 뜻으로 쓰였다.",
     "etymology": "抵: 手를 뜻으로 해 밀어 막음이다. 敵: 敵은 攴과 啇(성부)의 형성자로 맞서다·적을 뜻한다.",
-    "simplified": "抵敌"
-   },
-   {
-    "g": "不住，",
-    "pos": "동사",
-    "lemma": "不住",
-    "pinyin": "bù zhù",
-    "kr_reading": "아니 불, 머무를 주",
-    "syntax": "[VP [V 不住]] 서술어다.",
-    "meaning": "못함",
-    "background": "‘당해 내지 못하고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "不: 부정을 나타내는 지사자이다. 住: 住는 亻과 主(소리)의 형성자로 《說文解字》(설문해자)에 '서서 머무르다(立)'로 풀이된다.",
-    "simplified": "不住"
+    "simplified": "抵敌不住"
    },
    {
     "g": "奪路",
@@ -12911,28 +12875,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "维"
    },
    {
-    "g": "人困",
+    "g": "人困馬乏，",
     "pos": "동사",
-    "lemma": "人困",
-    "pinyin": "rén kùn",
-    "kr_reading": "사람 인, 곤할 곤",
-    "syntax": "[VP [V 人困]] 서술어다.",
-    "meaning": "사람 지치고",
-    "background": "‘사람과 말이 지쳐’에 해당하는 구절의 한 성분이다.",
+    "lemma": "人困馬乏",
+    "pinyin": "rén kùn mǎ fá",
+    "kr_reading": "사람 인, 곤할 곤, 말 마, 가난할 핍",
+    "syntax": "[VP [V 人困馬乏]] 서술어다.",
+    "meaning": "사람과 말이 지쳐",
+    "background": "여기서는 ‘사람과 말이 지쳐’의 뜻으로 쓰였다.",
     "etymology": "人: 人은 사람의 상형자이다. 困: 나무가 울타리 안에 갇힌 모양으로 곤궁함이다.",
-    "simplified": "人困"
-   },
-   {
-    "g": "馬乏，",
-    "pos": "동사",
-    "lemma": "馬乏",
-    "pinyin": "mǎ fá",
-    "kr_reading": "말 마, 가난할 핍",
-    "syntax": "[VP [V 馬乏]] 서술어다.",
-    "meaning": "말 곤함",
-    "background": "‘사람과 말이 지쳐’에 해당하는 구절의 한 성분이다.",
-    "etymology": "馬: 馬는 말의 전신 상형자이다. 乏: 正을 뒤집은 모양에서 모자람을 뜻한다.",
-    "simplified": "马乏"
+    "simplified": "人困马乏"
    },
    {
     "g": "不能",
@@ -21635,28 +21587,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "有"
    },
    {
-    "g": "累卵",
+    "g": "累卵之危，",
     "pos": "명사",
-    "lemma": "累卵",
-    "pinyin": "lěi luǎn",
-    "kr_reading": "묶을 루, 알 란",
-    "syntax": "[NP [MOD 累卵] ] 를 꾸미는 관형어다.",
-    "meaning": "알 쌓은 듯",
-    "background": "‘달걀 쌓은 듯한 위태로움이’에 해당하는 구절의 한 성분이다.",
+    "lemma": "累卵之危",
+    "pinyin": "lěi luǎn zhī wēi",
+    "kr_reading": "묶을 루, 알 란, 갈 지, 위태할 위",
+    "syntax": "[VP  [OBJ 累卵之危]] 의 목적어다.",
+    "meaning": "달걀 쌓은 듯한 위태로움이",
+    "background": "여기서는 ‘달걀 쌓은 듯한 위태로움이’의 뜻으로 쓰였다.",
     "etymology": "累: 糸를 뜻으로 해 겹쳐 쌓음이다. 卵: 물고기나 개구리의 알 모양이다.",
-    "simplified": "累卵"
-   },
-   {
-    "g": "之危，",
-    "pos": "명사",
-    "lemma": "之危",
-    "pinyin": "zhī wēi",
-    "kr_reading": "갈 지, 위태할 위",
-    "syntax": "[VP  [OBJ 之危]] 의 목적어다.",
-    "meaning": "위태",
-    "background": "‘달걀 쌓은 듯한 위태로움이’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 危: 《說文解字》(설문해자)는 높은 벼랑(厂) 위에 사람이 웅크린(卩) 회의자로 위태로움을 뜻한다.",
-    "simplified": "之危"
+    "simplified": "累卵之危"
    },
    {
     "g": "生靈",
@@ -21683,28 +21623,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "有"
    },
    {
-    "g": "倒懸",
+    "g": "倒懸之急。",
     "pos": "명사",
-    "lemma": "倒懸",
-    "pinyin": "dǎo xuán",
-    "kr_reading": "넘어질 도, 달 현",
-    "syntax": "[NP [MOD 倒懸] ] 를 꾸미는 관형어다.",
-    "meaning": "거꾸로 매달린",
-    "background": "‘거꾸로 매달린 급박함이’에 해당하는 구절의 한 성분이다.",
+    "lemma": "倒懸之急",
+    "pinyin": "dǎo xuán zhī jí",
+    "kr_reading": "넘어질 도, 달 현, 갈 지, 급할 급",
+    "syntax": "[VP  [OBJ 倒懸之急]] 의 목적어다.",
+    "meaning": "거꾸로 매달린 급박함이",
+    "background": "여기서는 ‘거꾸로 매달린 급박함이’의 뜻으로 쓰였다.",
     "etymology": "倒: 사람 인(亻)과 이를 도(到)가 결합한 형성자이다. 懸: 縣(매달다)에 心을 더해 ‘걸다’를 나타냈다.",
-    "simplified": "倒悬"
-   },
-   {
-    "g": "之急。",
-    "pos": "명사",
-    "lemma": "之急",
-    "pinyin": "zhī jí",
-    "kr_reading": "갈 지, 급할 급",
-    "syntax": "[VP  [OBJ 之急]] 의 목적어다.",
-    "meaning": "급함",
-    "background": "‘거꾸로 매달린 급박함이’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 急: 마음 심(心)과 미칠 급(及)이 결합한 형성자이다.",
-    "simplified": "之急"
+    "simplified": "倒悬之急"
    }
   ]
  },
@@ -21929,28 +21857,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "世祖文帝"
    },
    {
-    "g": "神聖",
-    "pos": "부사",
-    "lemma": "神聖",
-    "pinyin": "shén shèng",
-    "kr_reading": "귀신 신, 성인 성",
-    "syntax": "[VP [ADV 神聖] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "신성하고",
-    "background": "‘신성하고 문무를 갖추어’에 해당하는 구절의 한 성분이다.",
+    "g": "神聖文武，",
+    "pos": "동사",
+    "lemma": "神聖文武",
+    "pinyin": "shén shèng wén wǔ",
+    "kr_reading": "귀신 신, 성인 성, 글월 문, 호반 무",
+    "syntax": "[VP [V 神聖文武]] 서술어다.",
+    "meaning": "신성하고 문무를 갖추어",
+    "background": "여기서는 ‘신성하고 문무를 갖추어’의 뜻으로 쓰였다.",
     "etymology": "神: 示를 뜻으로, 申을 소리로 한 신령이다. 聖: 귀가 밝은 사람을 그린 데서 ‘성인’이 되었다.",
-    "simplified": "神圣"
-   },
-   {
-    "g": "文武，",
-    "pos": "부사",
-    "lemma": "文武",
-    "pinyin": "wénwǔ",
-    "kr_reading": "글월 문, 호반 무",
-    "syntax": "[VP [ADV 文武] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "문무 겸비",
-    "background": "‘신성하고 문무를 갖추어’에 해당하는 구절의 한 성분이다.",
-    "etymology": "文(무늬, 문덕)과 武(무력)의 결합으로 문무의 재능을 뜻한다.",
-    "simplified": "文武"
+    "simplified": "神圣文武"
    },
    {
     "g": "以膺",
@@ -21977,28 +21893,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "大统"
    },
    {
-    "g": "應天",
+    "g": "應天合人，",
     "pos": "동사",
-    "lemma": "應天",
-    "pinyin": "yìng tiān",
-    "kr_reading": "응할 응, 하늘 천",
-    "syntax": "[VP [V 應天]] 서술어다.",
-    "meaning": "하늘 응해",
-    "background": "‘하늘에 응하고 사람에 맞추어’에 해당하는 구절의 한 성분이다.",
+    "lemma": "應天合人",
+    "pinyin": "yìng tiān hé rén",
+    "kr_reading": "응할 응, 하늘 천, 합할 합, 사람 인",
+    "syntax": "[VP [V 應天合人]] 서술어다.",
+    "meaning": "하늘에 응하고 사람에 맞추어",
+    "background": "여기서는 ‘하늘에 응하고 사람에 맞추어’의 뜻으로 쓰였다.",
     "etymology": "應: 心을 뜻으로 해 마음으로 받아 대답함을 뜻한다. 天: 《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다.",
-    "simplified": "应天"
-   },
-   {
-    "g": "合人，",
-    "pos": "동사",
-    "lemma": "合人",
-    "pinyin": "hé rén",
-    "kr_reading": "합할 합, 사람 인",
-    "syntax": "[VP [V 合人]] 서술어다.",
-    "meaning": "사람 따름",
-    "background": "‘하늘에 응하고 사람에 맞추어’에 해당하는 구절의 한 성분이다.",
-    "etymology": "合: 그릇과 그 뚜껑이 맞아떨어지는 모습을 그린 상형·회의자로, 두 물건이 꼭 맞아 하나가 된다는 데서 '합하다'라는 뜻이 나왔다. 人: 人은 사람의 상형자이다.",
-    "simplified": "合人"
+    "simplified": "应天合人"
    },
    {
     "g": "法堯禪舜，",
@@ -22619,28 +22523,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "可"
    },
    {
-    "g": "倒戈",
+    "g": "倒戈卸甲，",
     "pos": "동사",
-    "lemma": "倒戈",
-    "pinyin": "dǎo gē",
-    "kr_reading": "넘어질 도, 창 과",
-    "syntax": "[VP [V 倒戈]] 서술어다.",
-    "meaning": "창 거꾸로",
-    "background": "‘창을 거꾸로 하고 갑옷을 벗고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "倒는 人과 到의 형성자이고 戈는 꺾창 상형자이다. 《說文解字》(설문해자)에 戈는 가로날이 달린 평두극(平頭戟)으로 풀이된다.",
-    "simplified": "倒戈"
-   },
-   {
-    "g": "卸甲，",
-    "pos": "동사",
-    "lemma": "卸甲",
-    "pinyin": "xiè jiǎ",
-    "kr_reading": "풀 사, 갑옷 갑",
-    "syntax": "[VP [V 卸甲]] 서술어다.",
-    "meaning": "갑옷 벗음",
-    "background": "‘창을 거꾸로 하고 갑옷을 벗고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "卸: 수레의 짐을 내리는 모양을 본떠 벗다, 풀다의 뜻이다. 甲: 十자 모양의 옛 글자로 씨의 껍질, 갑옷을 뜻하게 되었고 천간의 첫째로도 쓴다.",
-    "simplified": "卸甲"
+    "lemma": "倒戈卸甲",
+    "pinyin": "dǎo gē xiè jiǎ",
+    "kr_reading": "넘어질 도, 창 과, 풀 사, 갑옷 갑",
+    "syntax": "[VP [V 倒戈卸甲]] 서술어다.",
+    "meaning": "창을 거꾸로 하고 갑옷을 벗고",
+    "background": "여기서는 ‘창을 거꾸로 하고 갑옷을 벗고’의 뜻으로 쓰였다.",
+    "etymology": "倒: 사람 인(亻)과 이를 도(到)가 결합한 형성자이다. 戈: 자루 달린 창을 본뜬 글자다.",
+    "simplified": "倒戈卸甲"
    },
    {
     "g": "以禮",
@@ -22709,28 +22601,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
   "trans": "나라는 편안하고 백성은 즐거울 터이니 어찌 아름답지 않겠소!\"",
   "words": [
    {
-    "g": "國安",
+    "g": "國安民樂，",
     "pos": "동사",
-    "lemma": "國安",
-    "pinyin": "guó ān",
-    "kr_reading": "나라 국, 편안할 안",
-    "syntax": "[VP [V 國安]] 서술어다.",
-    "meaning": "나라 편안",
-    "background": "‘나라는 편안하고 백성은 즐거우니’에 해당하는 구절의 한 성분이다.",
+    "lemma": "國安民樂",
+    "pinyin": "guó ān mín lè",
+    "kr_reading": "나라 국, 편안할 안, 백성 민, 즐길 락",
+    "syntax": "[VP [V 國安民樂]] 서술어다.",
+    "meaning": "나라는 편안하고 백성은 즐거우니",
+    "background": "여기서는 ‘나라는 편안하고 백성은 즐거우니’의 뜻으로 쓰였다.",
     "etymology": "國: 國은 囗(성곽)과 或(창으로 지키는 영역)의 회의자이다. 安: 安은 宀(집) 아래 女(여자)가 있는 회의자로 《說文解字》(설문해자)에 '고요하고 평안함(靜)'이라 풀이된다.",
-    "simplified": "国安"
-   },
-   {
-    "g": "民樂，",
-    "pos": "동사",
-    "lemma": "民樂",
-    "pinyin": "mín lè",
-    "kr_reading": "백성 민, 즐길 락",
-    "syntax": "[VP [V 民樂]] 서술어다.",
-    "meaning": "백성 즐거움",
-    "background": "‘나라는 편안하고 백성은 즐거우니’에 해당하는 구절의 한 성분이다.",
-    "etymology": "民: 民은 송곳으로 눈을 찌른 포로 상형에서 백성으로 확장되었다. 樂: 악기 모양에서 음악·즐거움이 되었고 ‘즐겁다’일 때 lè다.",
-    "simplified": "民乐"
+    "simplified": "国安民乐"
    },
    {
     "g": "豈",
@@ -29147,28 +29027,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo93'] = [
     "simplified": "知"
    },
    {
-    "g": "自相",
-    "pos": "부사",
-    "lemma": "自相",
-    "pinyin": "zì Xiàng",
-    "kr_reading": "스스로 자, 서로 상",
-    "syntax": "[VP [ADV 自相] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "스스로",
-    "background": "‘저희끼리 짓밟았음을’에 해당하는 구절의 한 성분이다.",
+    "g": "自相踐踏。",
+    "pos": "명사",
+    "lemma": "自相踐踏",
+    "pinyin": "zì Xiàng jiàn tà",
+    "kr_reading": "스스로 자, 서로 상, 밟을 천, 밟을 답",
+    "syntax": "[VP  [OBJ 自相踐踏]] 의 목적어다.",
+    "meaning": "저희끼리 짓밟았음을",
+    "background": "여기서는 ‘저희끼리 짓밟았음을’의 뜻으로 쓰였다.",
     "etymology": "自: 사람의 코를 정면에서 그린 상형자이다. 相: 패국의 현 이름이다.",
-    "simplified": "自相"
-   },
-   {
-    "g": "踐踏。",
-    "pos": "동사",
-    "lemma": "踐踏",
-    "pinyin": "jiàn tà",
-    "kr_reading": "밟을 천, 밟을 답",
-    "syntax": "[VP [V 踐踏]] 서술어다.",
-    "meaning": "서로 짓밟음",
-    "background": "‘저희끼리 짓밟았음을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "踐: 足을 뜻으로 해 발로 밟음이다. 踏: 足을 뜻으로 해 발로 밟음이다.",
-    "simplified": "践踏"
+    "simplified": "自相践踏"
    }
   ]
  },

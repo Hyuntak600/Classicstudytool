@@ -9683,28 +9683,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo84'] = [
     "simplified": "聚"
    },
    {
-    "g": "大小",
+    "g": "大小將士",
     "pos": "명사",
-    "lemma": "大小",
-    "pinyin": "dàxiǎo",
-    "kr_reading": "큰 대, 작을 소",
-    "syntax": "[NP [MOD 大小] ] 를 꾸미는 관형어다.",
-    "meaning": "크고 작은",
-    "background": "‘크고 작은 장수와 군사를’에 해당하는 구절의 한 성분이다.",
-    "etymology": "大(크다)와 小(작다)의 반대말을 합쳐 ‘크고 작음, 모든 것’을 뜻한다. 현대어에서는 ‘크기’라는 뜻으로 쓴다.",
-    "simplified": "大小"
-   },
-   {
-    "g": "將士",
-    "pos": "명사",
-    "lemma": "將士",
-    "pinyin": "jiāng shì",
-    "kr_reading": "장수 장, 선비 사",
-    "syntax": "[S [SUBJ 將士]] 주어다.",
-    "meaning": "장병",
-    "background": "‘크고 작은 장수와 군사를’에 해당하는 구절의 한 성분이다.",
-    "etymology": "將: ‘장차 ~하려 하다’의 뜻을 나타내는 글자다. 士: 士는 도끼 상형에서 선비·무사로 확장되었다.",
-    "simplified": "将士"
+    "lemma": "大小將士",
+    "pinyin": "dà xiǎo jiāng shì",
+    "kr_reading": "큰 대, 작을 소, 장수 장, 선비 사",
+    "syntax": "[VP  [OBJ 大小將士]] 의 목적어다.",
+    "meaning": "크고 작은 장수와 군사를",
+    "background": "여기서는 ‘크고 작은 장수와 군사를’의 뜻으로 쓰였다.",
+    "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 小: 작은 점 셋으로 작음을 나타냈다.",
+    "simplified": "大小将士"
    },
    {
     "g": "聽令",
@@ -12545,28 +12533,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo84'] = [
     "simplified": "集"
    },
    {
-    "g": "大小",
+    "g": "大小將士",
     "pos": "명사",
-    "lemma": "大小",
-    "pinyin": "dàxiǎo",
-    "kr_reading": "큰 대, 작을 소",
-    "syntax": "[NP [MOD 大小] ] 를 꾸미는 관형어다.",
-    "meaning": "크고 작은",
-    "background": "‘크고 작은 장수와 군사를’에 해당하는 구절의 한 성분이다.",
-    "etymology": "大(크다)와 小(작다)의 반대말을 합쳐 ‘크고 작음, 모든 것’을 뜻한다. 현대어에서는 ‘크기’라는 뜻으로 쓴다.",
-    "simplified": "大小"
-   },
-   {
-    "g": "將士",
-    "pos": "명사",
-    "lemma": "將士",
-    "pinyin": "jiāng shì",
-    "kr_reading": "장수 장, 선비 사",
-    "syntax": "[S [SUBJ 將士]] 주어다.",
-    "meaning": "장병",
-    "background": "‘크고 작은 장수와 군사를’에 해당하는 구절의 한 성분이다.",
-    "etymology": "將: ‘장차 ~하려 하다’의 뜻을 나타내는 글자다. 士: 士는 도끼 상형에서 선비·무사로 확장되었다.",
-    "simplified": "将士"
+    "lemma": "大小將士",
+    "pinyin": "dà xiǎo jiāng shì",
+    "kr_reading": "큰 대, 작을 소, 장수 장, 선비 사",
+    "syntax": "[VP  [OBJ 大小將士]] 의 목적어다.",
+    "meaning": "크고 작은 장수와 군사를",
+    "background": "여기서는 ‘크고 작은 장수와 군사를’의 뜻으로 쓰였다.",
+    "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 小: 작은 점 셋으로 작음을 나타냈다.",
+    "simplified": "大小将士"
    },
    {
     "g": "聽令：",

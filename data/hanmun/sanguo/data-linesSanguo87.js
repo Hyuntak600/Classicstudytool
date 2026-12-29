@@ -14141,28 +14141,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo87'] = [
     "simplified": "结"
    },
    {
-    "g": "生死",
+    "g": "生死之交，",
     "pos": "명사",
-    "lemma": "生死",
-    "pinyin": "shēng sǐ",
-    "kr_reading": "날 생, 죽을 사",
-    "syntax": "[NP [MOD 生死] ] 를 꾸미는 관형어다.",
-    "meaning": "생사의",
-    "background": "‘생사의 사귐을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "生: 生은 초목 싹의 상형자이다. 死: 死는 歹(뼈)과 匕(사람)의 회의자로 사람이 뼈만 남는 모습이며 《說文解字》(설문해자)에 '다하다(澌)'로 풀이된다.",
-    "simplified": "生死"
-   },
-   {
-    "g": "之交，",
-    "pos": "명사",
-    "lemma": "之交",
-    "pinyin": "zhī jiāo",
-    "kr_reading": "갈 지, 사귈 교",
-    "syntax": "[VP  [OBJ 之交]] 의 목적어다.",
-    "meaning": "사귐",
-    "background": "‘생사의 사귐을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 交: 두 다리를 엇건 사람 모양이다.",
-    "simplified": "之交"
+    "lemma": "生死之交",
+    "pinyin": "shēng sǐ zhī jiāo",
+    "kr_reading": "날 생, 죽을 사, 갈 지, 사귈 교",
+    "syntax": "[VP  [OBJ 生死之交]] 의 목적어다.",
+    "meaning": "생사의 사귐을",
+    "background": "여기서는 ‘생사의 사귐을’의 뜻으로 쓰였다.",
+    "etymology": "生: 生은 초목 싹의 상형자이다. 死: 뼈 앞에 사람이 무릎 꿇은 모양이다.",
+    "simplified": "生死之交"
    },
    {
     "g": "豈肯",
@@ -32123,28 +32111,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo87'] = [
     "simplified": "定然"
    },
    {
-    "g": "割肚",
+    "g": "割肚牽腸，",
     "pos": "동사",
-    "lemma": "割肚",
-    "pinyin": "gē dù",
-    "kr_reading": "벨 할, 두",
-    "syntax": "[VP [V 割肚]] 서술어다.",
-    "meaning": "창자 끊기듯",
-    "background": "‘창자가 끊어지고’에 해당하는 구절의 한 성분이다.",
+    "lemma": "割肚牽腸",
+    "pinyin": "gē dù qiān cháng",
+    "kr_reading": "벨 할, 두, 끌 견, 창자 장",
+    "syntax": "[VP [V 割肚牽腸]] 서술어다.",
+    "meaning": "창자가 끊어지고",
+    "background": "여기서는 ‘창자가 끊어지고’의 뜻으로 쓰였다.",
     "etymology": "割: 割은 刀와 害의 형성자이다. 肚: 月(몸)과 土(흙)가 합쳐 음식을 담는 배를 뜻함",
-    "simplified": "割肚"
-   },
-   {
-    "g": "牽腸，",
-    "pos": "동사",
-    "lemma": "牽腸",
-    "pinyin": "qiān cháng",
-    "kr_reading": "끌 견, 창자 장",
-    "syntax": "[VP [V 牽腸]] 서술어다.",
-    "meaning": "걱정함",
-    "background": "‘창자가 끊어지고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "牽: 소를 끈으로 끄는 모양이다. 腸: 肉을 뜻으로, 昜을 소리로 한 창자다.",
-    "simplified": "牵肠"
+    "simplified": "割肚牵肠"
    },
    {
     "g": "眼中",

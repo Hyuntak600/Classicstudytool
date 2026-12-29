@@ -815,28 +815,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo81'] = [
     "simplified": "有"
    },
    {
-    "g": "切齒",
-    "pos": "동사",
-    "lemma": "切齒",
-    "pinyin": "qiè chǐ",
-    "kr_reading": "간절할 절, 이 치",
-    "syntax": "[NP [MOD 切齒] ] 를 꾸미는 관형어다.",
-    "meaning": "이 가는",
-    "background": "‘이를 가는 원수가’에 해당하는 구절의 한 성분이다.",
-    "etymology": "切: 절대로라는 강조의 뜻으로 쓴다. 齒: 이를 본뜬 글자로 ‘나란히 끼워 주다’의 뜻이 있다.",
-    "simplified": "切齿"
-   },
-   {
-    "g": "之讎；",
+    "g": "切齒之讎；",
     "pos": "명사",
-    "lemma": "之讎",
-    "pinyin": "zhī chóu",
-    "kr_reading": "갈 지, 원수 수",
-    "syntax": "[VP  [OBJ 之讎]] 의 목적어다.",
-    "meaning": "원한",
-    "background": "‘이를 가는 원수가’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 讎: 두 마리 새 사이에 言을 둔 글자로 ‘마주하다, 원수’다.",
-    "simplified": "之仇"
+    "lemma": "切齒之讎",
+    "pinyin": "qiè chǐ zhī chóu",
+    "kr_reading": "간절할 절, 이 치, 갈 지, 원수 수",
+    "syntax": "[VP  [OBJ 切齒之讎]] 의 목적어다.",
+    "meaning": "이를 가는 원수가",
+    "background": "여기서는 ‘이를 가는 원수가’의 뜻으로 쓰였다.",
+    "etymology": "切: 절대로라는 강조의 뜻으로 쓴다. 齒: 이를 본뜬 글자로 ‘나란히 끼워 주다’의 뜻이 있다.",
+    "simplified": "切齿之仇"
    },
    {
     "g": "啖",
@@ -8303,28 +8291,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo81'] = [
     "simplified": "秦宓"
    },
    {
-    "g": "金石",
+    "g": "金石之言，",
     "pos": "명사",
-    "lemma": "金石",
-    "pinyin": "jīn shí",
-    "kr_reading": "쇠 금, 돌 석",
-    "syntax": "[NP [MOD 金石] ] 를 꾸미는 관형어다.",
-    "meaning": "금석 같은",
-    "background": "‘쇠와 돌 같은 말을’에 해당하는 구절의 한 성분이다.",
+    "lemma": "金石之言",
+    "pinyin": "jīn shí zhī yán",
+    "kr_reading": "쇠 금, 돌 석, 갈 지, 말씀 언",
+    "syntax": "[VP  [OBJ 金石之言]] 의 목적어다.",
+    "meaning": "쇠와 돌 같은 말을",
+    "background": "여기서는 ‘쇠와 돌 같은 말을’의 뜻으로 쓰였다.",
     "etymology": "金: 金은 흙(土) 속 광맥(丶丶)과 덮개(亼·今 성부)의 형성·회의자이다. 石: 벼랑 아래 돌덩이를 그린 글자다.",
-    "simplified": "金石"
-   },
-   {
-    "g": "之言，",
-    "pos": "명사",
-    "lemma": "之言",
-    "pinyin": "zhī yán",
-    "kr_reading": "갈 지, 말씀 언",
-    "syntax": "[VP  [OBJ 之言]] 의 목적어다.",
-    "meaning": "말",
-    "background": "‘쇠와 돌 같은 말을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 言: 입에서 말이 나가는 모양의 글자다.",
-    "simplified": "之言"
+    "simplified": "金石之言"
    },
    {
     "g": "以",
@@ -20273,28 +20249,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo81'] = [
     "simplified": "结"
    },
    {
-    "g": "生死",
+    "g": "生死之交，",
     "pos": "명사",
-    "lemma": "生死",
-    "pinyin": "shēng sǐ",
-    "kr_reading": "날 생, 죽을 사",
-    "syntax": "[NP [MOD 生死] ] 를 꾸미는 관형어다.",
-    "meaning": "생사의",
-    "background": "‘생사를 함께하는 사귐을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "生: 生은 초목 싹의 상형자이다. 死: 死는 歹(뼈)과 匕(사람)의 회의자로 사람이 뼈만 남는 모습이며 《說文解字》(설문해자)에 '다하다(澌)'로 풀이된다.",
-    "simplified": "生死"
-   },
-   {
-    "g": "之交，",
-    "pos": "명사",
-    "lemma": "之交",
-    "pinyin": "zhī jiāo",
-    "kr_reading": "갈 지, 사귈 교",
-    "syntax": "[VP  [OBJ 之交]] 의 목적어다.",
-    "meaning": "사귐",
-    "background": "‘생사를 함께하는 사귐을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 交: 두 다리를 엇건 사람 모양이다.",
-    "simplified": "之交"
+    "lemma": "生死之交",
+    "pinyin": "shēng sǐ zhī jiāo",
+    "kr_reading": "날 생, 죽을 사, 갈 지, 사귈 교",
+    "syntax": "[VP  [OBJ 生死之交]] 의 목적어다.",
+    "meaning": "생사를 함께하는 사귐을",
+    "background": "여기서는 ‘생사를 함께하는 사귐을’의 뜻으로 쓰였다.",
+    "etymology": "生: 生은 초목 싹의 상형자이다. 死: 뼈 앞에 사람이 무릎 꿇은 모양이다.",
+    "simplified": "生死之交"
    },
    {
     "g": "三十餘年",

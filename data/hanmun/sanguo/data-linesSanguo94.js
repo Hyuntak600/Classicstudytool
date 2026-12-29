@@ -4511,28 +4511,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "胆寒"
    },
    {
-    "g": "抵敵",
+    "g": "抵敵不住，",
     "pos": "동사",
-    "lemma": "抵敵",
-    "pinyin": "dǐ dí",
-    "kr_reading": "막을 저, 대적할 적",
-    "syntax": "[VP [V 抵敵]] 서술어다.",
-    "meaning": "당해 내지",
-    "background": "‘당해 내지 못하고’에 해당하는 구절의 한 성분이다.",
+    "lemma": "抵敵不住",
+    "pinyin": "dǐ dí bù zhù",
+    "kr_reading": "막을 저, 대적할 적, 아니 불, 머무를 주",
+    "syntax": "[VP [V 抵敵不住]] 서술어다.",
+    "meaning": "당해 내지 못하고",
+    "background": "여기서는 ‘당해 내지 못하고’의 뜻으로 쓰였다.",
     "etymology": "抵: 手를 뜻으로 해 밀어 막음이다. 敵: 敵은 攴과 啇(성부)의 형성자로 맞서다·적을 뜻한다.",
-    "simplified": "抵敌"
-   },
-   {
-    "g": "不住，",
-    "pos": "동사",
-    "lemma": "不住",
-    "pinyin": "bù zhù",
-    "kr_reading": "아니 불, 머무를 주",
-    "syntax": "[VP [V 不住]] 서술어다.",
-    "meaning": "못함",
-    "background": "‘당해 내지 못하고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "不: 부정을 나타내는 지사자이다. 住: 住는 亻과 主(소리)의 형성자로 《說文解字》(설문해자)에 '서서 머무르다(立)'로 풀이된다.",
-    "simplified": "不住"
+    "simplified": "抵敌不住"
    },
    {
     "g": "望",
@@ -4907,28 +4895,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "越吉"
    },
    {
-    "g": "連人",
-    "pos": "동사",
-    "lemma": "連人",
-    "pinyin": "lián rén",
-    "kr_reading": "이을 련, 사람 인",
-    "syntax": "[VP [V 連人]] 서술어다.",
-    "meaning": "사람째",
-    "background": "‘사람과 말째로’에 해당하는 구절의 한 성분이다.",
+    "g": "連人帶馬，",
+    "pos": "부사",
+    "lemma": "連人帶馬",
+    "pinyin": "lián rén dài mǎ",
+    "kr_reading": "이을 련, 사람 인, 띠 대, 말 마",
+    "syntax": "[VP [ADV 連人帶馬] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "사람과 말째로",
+    "background": "여기서는 ‘사람과 말째로’의 뜻으로 쓰였다.",
     "etymology": "連: 《說文解字》(설문해자)의 車·辵 회의자로 이어짐을 뜻한다. 人: 人은 사람의 상형자이다.",
-    "simplified": "连人"
-   },
-   {
-    "g": "帶馬，",
-    "pos": "동사",
-    "lemma": "帶馬",
-    "pinyin": "dài mǎ",
-    "kr_reading": "띠 대, 말 마",
-    "syntax": "[VP [V 帶馬]] 서술어다.",
-    "meaning": "말째",
-    "background": "‘사람과 말째로’에 해당하는 구절의 한 성분이다.",
-    "etymology": "帶: 허리띠 모양에서 ‘지니다’가 되었다. 馬: 馬는 말의 전신 상형자이다.",
-    "simplified": "带马"
+    "simplified": "连人带马"
    },
    {
     "g": "平白地",
@@ -10355,28 +10331,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "如"
    },
    {
-    "g": "山崩",
-    "pos": "동사",
-    "lemma": "山崩",
-    "pinyin": "shān bēng",
-    "kr_reading": "메 산, 무너질 붕",
-    "syntax": "[VP [V 山崩]] 서술어다.",
-    "meaning": "산 무너지고",
-    "background": "‘산이 무너지고 땅이 꺼짐’에 해당하는 구절의 한 성분이다.",
+    "g": "山崩地陷，",
+    "pos": "명사",
+    "lemma": "山崩地陷",
+    "pinyin": "shān bēng dì xiàn",
+    "kr_reading": "메 산, 무너질 붕, 땅 지, 빠질 함",
+    "syntax": "[VP  [OBJ 山崩地陷]] 의 목적어다.",
+    "meaning": "산이 무너지고 땅이 꺼짐",
+    "background": "여기서는 ‘산이 무너지고 땅이 꺼짐’의 뜻으로 쓰였다.",
     "etymology": "山: 봉우리 셋을 본뜬 상형자다. 崩: 山이 무너짐에서 임금의 죽음을 뜻한다.",
-    "simplified": "山崩"
-   },
-   {
-    "g": "地陷，",
-    "pos": "동사",
-    "lemma": "地陷",
-    "pinyin": "dì xiàn",
-    "kr_reading": "땅 지, 빠질 함",
-    "syntax": "[VP [V 地陷]] 서술어다.",
-    "meaning": "땅 꺼짐",
-    "background": "‘산이 무너지고 땅이 꺼짐’에 해당하는 구절의 한 성분이다.",
-    "etymology": "地: 地는 土와 也의 형성자이다. 陷: 陷은 阝(언덕)과 臽(구덩이에 빠진 사람)의 형성자로 《說文解字》(설문해자)에 '높은 곳에서 떨어지다'로 풀이된다.",
-    "simplified": "地陷"
+    "simplified": "山崩地陷"
    },
    {
     "g": "羌兵",
@@ -10583,28 +10547,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "来"
    },
    {
-    "g": "自相",
-    "pos": "부사",
-    "lemma": "自相",
-    "pinyin": "zì Xiàng",
-    "kr_reading": "스스로 자, 서로 상",
-    "syntax": "[VP [ADV 自相] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "스스로",
-    "background": "‘저희끼리 짓밟았다’에 해당하는 구절의 한 성분이다.",
-    "etymology": "自: 사람의 코를 정면에서 그린 상형자이다. 相: 패국의 현 이름이다.",
-    "simplified": "自相"
-   },
-   {
-    "g": "踐踏。",
+    "g": "自相踐踏。",
     "pos": "동사",
-    "lemma": "踐踏",
-    "pinyin": "jiàn tà",
-    "kr_reading": "밟을 천, 밟을 답",
-    "syntax": "[VP [V 踐踏]] 서술어다.",
-    "meaning": "서로 짓밟음",
-    "background": "‘저희끼리 짓밟았다’에 해당하는 구절의 한 성분이다.",
-    "etymology": "踐: 足을 뜻으로 해 발로 밟음이다. 踏: 足을 뜻으로 해 발로 밟음이다.",
-    "simplified": "践踏"
+    "lemma": "自相踐踏",
+    "pinyin": "zì Xiàng jiàn tà",
+    "kr_reading": "스스로 자, 서로 상, 밟을 천, 밟을 답",
+    "syntax": "[VP [V 自相踐踏]] 서술어다.",
+    "meaning": "저희끼리 짓밟았다",
+    "background": "여기서는 ‘저희끼리 짓밟았다’의 뜻으로 쓰였다.",
+    "etymology": "自: 사람의 코를 정면에서 그린 상형자이다. 相: 패국의 현 이름이다.",
+    "simplified": "自相践踏"
    }
   ]
  },
@@ -14591,28 +14543,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "云"
    },
    {
-    "g": "知彼",
+    "g": "知彼知己，",
     "pos": "동사",
-    "lemma": "知彼",
-    "pinyin": "zhī bǐ",
-    "kr_reading": "알 지, 저 피",
-    "syntax": "[VP [V 知彼]] 서술어다.",
-    "meaning": "저 알고",
-    "background": "‘적을 알고 나를 알면’에 해당하는 구절의 한 성분이다.",
+    "lemma": "知彼知己",
+    "pinyin": "zhī bǐ zhī jǐ",
+    "kr_reading": "알 지, 저 피, 알 지, 몸 기",
+    "syntax": "[VP [V 知彼知己]] 서술어다.",
+    "meaning": "적을 알고 나를 알면",
+    "background": "여기서는 ‘적을 알고 나를 알면’의 뜻으로 쓰였다.",
     "etymology": "知: 知는 矢(화살)와 口(입)의 회의자로 화살처럼 빠르고 정확히 말하고 앎을 뜻한다. 彼: 彼는 彳(걷다)과 皮(성부)의 형성자에서 지시대명사로 가차되었다.",
-    "simplified": "知彼"
-   },
-   {
-    "g": "知己，",
-    "pos": "동사",
-    "lemma": "知己",
-    "pinyin": "zhī jǐ",
-    "kr_reading": "알 지, 몸 기",
-    "syntax": "[VP [V 知己]] 서술어다.",
-    "meaning": "나 앎",
-    "background": "‘적을 알고 나를 알면’에 해당하는 구절의 한 성분이다.",
-    "etymology": "知: 知는 矢(화살)와 口(입)의 회의자로 화살처럼 빠르고 정확히 말하고 앎을 뜻한다. 己: 새끼줄이 구부러진 모양이라는 글자로 ‘자기’를 뜻하게 되었다.",
-    "simplified": "知己"
+    "simplified": "知彼知己"
    },
    {
     "g": "百戰百勝。』",
@@ -15341,28 +15281,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "敢"
    },
    {
-    "g": "長驅",
+    "g": "長驅大進。",
     "pos": "동사",
-    "lemma": "長驅",
-    "pinyin": "zhǎng qū",
-    "kr_reading": "어른 장, 몰 구",
-    "syntax": "[VP [V 長驅]] 서술어다.",
-    "meaning": "멀리 몰아",
-    "background": "‘멀리 몰아 크게 나아왔습니다’에 해당하는 구절의 한 성분이다.",
+    "lemma": "長驅大進",
+    "pinyin": "zhǎng qū dà jìn",
+    "kr_reading": "어른 장, 몰 구, 큰 대, 나아갈 진",
+    "syntax": "[VP [V 長驅大進]] 서술어다.",
+    "meaning": "멀리 몰아 크게 나아왔습니다",
+    "background": "여기서는 ‘멀리 몰아 크게 나아왔습니다’의 뜻으로 쓰였다.",
     "etymology": "長: 머리털이 긴 사람을 그린 글자다. 驅: 馬와 區의 결합으로 말을 채찍질해 몲이다.",
-    "simplified": "长驱"
-   },
-   {
-    "g": "大進。",
-    "pos": "동사",
-    "lemma": "大進",
-    "pinyin": "dà jìn",
-    "kr_reading": "큰 대, 나아갈 진",
-    "syntax": "[VP [V 大進]] 서술어다.",
-    "meaning": "크게 나아감",
-    "background": "‘멀리 몰아 크게 나아왔습니다’에 해당하는 구절의 한 성분이다.",
-    "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 進: 進은 辵(걷다)과 隹(새·앞으로만 날아감)의 회의자로 나아감을 뜻한다.",
-    "simplified": "大进"
+    "simplified": "长驱大进"
    }
   ]
  },
@@ -21089,52 +21017,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "云"
    },
    {
-    "g": "攻其",
+    "g": "攻其不備，",
     "pos": "동사",
-    "lemma": "攻其",
-    "pinyin": "gōng qí",
-    "kr_reading": "칠 공, 그 기",
-    "syntax": "[VP [V 攻其]] 서술어다.",
-    "meaning": "침",
-    "background": "‘대비 없는 곳을 치고’에 해당하는 구절의 한 성분이다.",
+    "lemma": "攻其不備",
+    "pinyin": "gōng qí bù Bèi",
+    "kr_reading": "칠 공, 그 기, 아니 불, 갖출 비",
+    "syntax": "[VP [V 攻其不備]] 서술어다.",
+    "meaning": "대비 없는 곳을 치고",
+    "background": "여기서는 ‘대비 없는 곳을 치고’의 뜻으로 쓰였다.",
     "etymology": "攻: 工과 攴(치다)의 결합으로 ‘치다’를 뜻한다. 其: 대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다.",
-    "simplified": "攻其"
+    "simplified": "攻其不备"
    },
    {
-    "g": "不備，",
-    "pos": "명사",
-    "lemma": "不備",
-    "pinyin": "bù Bèi",
-    "kr_reading": "아니 불, 갖출 비",
-    "syntax": "[VP  [OBJ 不備]] 의 목적어다.",
-    "meaning": "무방비",
-    "background": "‘대비 없는 곳을 치고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "不: 부정을 나타내는 지사자이다. 備: 備는 人과 𤰇의 형성자이다.",
-    "simplified": "不备"
-   },
-   {
-    "g": "出其",
+    "g": "出其不意。』",
     "pos": "동사",
-    "lemma": "出其",
-    "pinyin": "chū qí",
-    "kr_reading": "날 출, 그 기",
-    "syntax": "[VP [V 出其]] 서술어다.",
-    "meaning": "나아감",
-    "background": "‘뜻하지 않은 때 나간다’에 해당하는 구절의 한 성분이다.",
+    "lemma": "出其不意",
+    "pinyin": "chū qí bù yì",
+    "kr_reading": "날 출, 그 기, 아니 불, 뜻 의",
+    "syntax": "[VP [V 出其不意]] 서술어다.",
+    "meaning": "뜻하지 않은 때 나간다",
+    "background": "여기서는 ‘뜻하지 않은 때 나간다’의 뜻으로 쓰였다.",
     "etymology": "出: 발(止)이 구덩이 밖으로 나가는 모양의 글자다. 其: 대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다.",
-    "simplified": "出其"
-   },
-   {
-    "g": "不意。』",
-    "pos": "부사",
-    "lemma": "不意",
-    "pinyin": "bù yì",
-    "kr_reading": "아니 불, 뜻 의",
-    "syntax": "[VP  [OBJ 不意]] 의 목적어다.",
-    "meaning": "뜻 못한 데",
-    "background": "‘뜻하지 않은 때 나간다’에 해당하는 구절의 한 성분이다.",
-    "etymology": "不: 부정을 나타내는 지사자이다. 意: 意는 音과 心의 회의자이다.",
-    "simplified": "不意"
+    "simplified": "出其不意"
    }
   ]
  },
@@ -28745,28 +28649,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "达"
    },
    {
-    "g": "人困",
+    "g": "人困馬乏，",
     "pos": "동사",
-    "lemma": "人困",
-    "pinyin": "rén kùn",
-    "kr_reading": "사람 인, 곤할 곤",
-    "syntax": "[VP [V 人困]] 서술어다.",
-    "meaning": "사람 지치고",
-    "background": "‘사람과 말이 지치고’에 해당하는 구절의 한 성분이다.",
+    "lemma": "人困馬乏",
+    "pinyin": "rén kùn mǎ fá",
+    "kr_reading": "사람 인, 곤할 곤, 말 마, 가난할 핍",
+    "syntax": "[VP [V 人困馬乏]] 서술어다.",
+    "meaning": "사람과 말이 지치고",
+    "background": "여기서는 ‘사람과 말이 지치고’의 뜻으로 쓰였다.",
     "etymology": "人: 人은 사람의 상형자이다. 困: 나무가 울타리 안에 갇힌 모양으로 곤궁함이다.",
-    "simplified": "人困"
-   },
-   {
-    "g": "馬乏，",
-    "pos": "동사",
-    "lemma": "馬乏",
-    "pinyin": "mǎ fá",
-    "kr_reading": "말 마, 가난할 핍",
-    "syntax": "[VP [V 馬乏]] 서술어다.",
-    "meaning": "말 곤함",
-    "background": "‘사람과 말이 지치고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "馬: 馬는 말의 전신 상형자이다. 乏: 正을 뒤집은 모양에서 모자람을 뜻한다.",
-    "simplified": "马乏"
+    "simplified": "人困马乏"
    },
    {
     "g": "措手不及，",
@@ -29567,28 +29459,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "之计"
    },
    {
-    "g": "悔之",
+    "g": "悔之無及！",
     "pos": "동사",
-    "lemma": "悔之",
-    "pinyin": "huǐ zhī",
-    "kr_reading": "뉘우칠 회, 갈 지",
-    "syntax": "[VP [V 悔之]] 서술어다.",
-    "meaning": "뉘우쳐도",
-    "background": "‘뉘우쳐도 미치지 못하오’에 해당하는 구절의 한 성분이다.",
+    "lemma": "悔之無及",
+    "pinyin": "huǐ zhī wú jí",
+    "kr_reading": "뉘우칠 회, 갈 지, 없을 무, 미칠 급",
+    "syntax": "[VP [V 悔之無及]] 서술어다.",
+    "meaning": "뉘우쳐도 미치지 못하오",
+    "background": "여기서는 ‘뉘우쳐도 미치지 못하오’의 뜻으로 쓰였다.",
     "etymology": "悔: 心을 뜻으로, 每를 소리로 해 마음으로 뉘우침이다. 之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다.",
-    "simplified": "悔之"
-   },
-   {
-    "g": "無及！",
-    "pos": "동사",
-    "lemma": "無及",
-    "pinyin": "wú jí",
-    "kr_reading": "없을 무, 미칠 급",
-    "syntax": "[VP [V 無及]] 서술어다.",
-    "meaning": "못 미침",
-    "background": "‘뉘우쳐도 미치지 못하오’에 해당하는 구절의 한 성분이다.",
-    "etymology": "無: 無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 及: 사람(人)을 손(又)으로 붙잡는 모양으로 ‘미치다’를 뜻한다.",
-    "simplified": "无及"
+    "simplified": "悔之无及"
    }
   ]
  },
@@ -29819,28 +29699,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo94'] = [
     "simplified": "恐"
    },
    {
-    "g": "往復",
-    "pos": "동사",
-    "lemma": "往復",
-    "pinyin": "wǎng fù",
-    "kr_reading": "갈 왕, 다시 부",
-    "syntax": "[VP [V 往復]] 서술어다.",
-    "meaning": "오가며",
-    "background": "‘오가다 늦어질까’에 해당하는 구절의 한 성분이다.",
+    "g": "往復遲滯，",
+    "pos": "명사",
+    "lemma": "往復遲滯",
+    "pinyin": "wǎng fù chí zhì",
+    "kr_reading": "갈 왕, 다시 부, 더딜 지, 막힐 체",
+    "syntax": "[VP  [OBJ 往復遲滯]] 의 목적어다.",
+    "meaning": "오가다 늦어질까",
+    "background": "여기서는 ‘오가다 늦어질까’의 뜻으로 쓰였다.",
     "etymology": "往: 彳을 뜻으로 해 어디로 감이다. 復: 復은 彳과 复의 형성자이다.",
-    "simplified": "往复"
-   },
-   {
-    "g": "遲滯，",
-    "pos": "동사",
-    "lemma": "遲滯",
-    "pinyin": "chí zhì",
-    "kr_reading": "더딜 지, 막힐 체",
-    "syntax": "[VP [V 遲滯]] 서술어다.",
-    "meaning": "늦어짐",
-    "background": "‘오가다 늦어질까’에 해당하는 구절의 한 성분이다.",
-    "etymology": "遲: 辵을 뜻으로 해 걸음이 느림이다. 滯: 水를 뜻으로 해 흐름이 막힘이다.",
-    "simplified": "迟滞"
+    "simplified": "往复迟滞"
    },
    {
     "g": "故",

@@ -743,28 +743,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "自然"
    },
    {
-    "g": "風恬",
+    "g": "風恬浪靜，",
     "pos": "동사",
-    "lemma": "風恬",
-    "pinyin": "fēng tián",
-    "kr_reading": "바람 풍, 편안할 념",
-    "syntax": "[VP [V 風恬]] 서술어다.",
-    "meaning": "바람 자고",
-    "background": "‘바람이 자고 물결이 잔잔하며’에 해당하는 구절의 한 성분이다.",
+    "lemma": "風恬浪靜",
+    "pinyin": "fēng tián làng jìng",
+    "kr_reading": "바람 풍, 편안할 념, 물결 랑, 고요할 정",
+    "syntax": "[VP [V 風恬浪靜]] 서술어다.",
+    "meaning": "바람이 자고 물결이 잔잔하며",
+    "background": "여기서는 ‘바람이 자고 물결이 잔잔하며’의 뜻으로 쓰였다.",
     "etymology": "風: 무릇 범(凡)과 벌레 충(虫)이 결합한 형성자로 본다. 恬: 心을 뜻으로 해 마음이 담담하고 편안함이다.",
-    "simplified": "风恬"
-   },
-   {
-    "g": "浪靜，",
-    "pos": "동사",
-    "lemma": "浪靜",
-    "pinyin": "làng jìng",
-    "kr_reading": "물결 랑, 고요할 정",
-    "syntax": "[VP [V 浪靜]] 서술어다.",
-    "meaning": "물결 고요",
-    "background": "‘바람이 자고 물결이 잔잔하며’에 해당하는 구절의 한 성분이다.",
-    "etymology": "浪: 水를 뜻으로, 良을 소리로 하며 여기서는 지명이다. 靜: 다툼이 없어 고요함을 뜻한다.",
-    "simplified": "浪静"
+    "simplified": "风恬浪静"
    },
    {
     "g": "更兼",
@@ -6143,52 +6131,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "但见"
    },
    {
-    "g": "雲散",
+    "g": "雲散霧收，",
     "pos": "동사",
-    "lemma": "雲散",
-    "pinyin": "yún sàn",
-    "kr_reading": "구름 운, 흩을 산",
-    "syntax": "[VP [V 雲散]] 서술어다.",
-    "meaning": "구름 흩어지고",
-    "background": "‘구름이 흩어지고 안개가 걷히며’에 해당하는 구절의 한 성분이다.",
+    "lemma": "雲散霧收",
+    "pinyin": "yún sàn wù shōu",
+    "kr_reading": "구름 운, 흩을 산, 안개 무, 거둘 수",
+    "syntax": "[VP [V 雲散霧收]] 서술어다.",
+    "meaning": "구름이 흩어지고 안개가 걷히며",
+    "background": "여기서는 ‘구름이 흩어지고 안개가 걷히며’의 뜻으로 쓰였다.",
     "etymology": "雲: 雲은 구름 상형자이다. 散: 흩어 놓음을 뜻하는 글자다.",
-    "simplified": "云散"
+    "simplified": "云散雾收"
    },
    {
-    "g": "霧收，",
+    "g": "風靜浪平。",
     "pos": "동사",
-    "lemma": "霧收",
-    "pinyin": "wù shōu",
-    "kr_reading": "안개 무, 거둘 수",
-    "syntax": "[VP [V 霧收]] 서술어다.",
-    "meaning": "안개 걷힘",
-    "background": "‘구름이 흩어지고 안개가 걷히며’에 해당하는 구절의 한 성분이다.",
-    "etymology": "霧: 雨를 뜻으로, 務를 소리로 한 안개다. 收: 收는 丩(소리·얽다)와 攵(치다)의 형성자로 《說文解字》(설문해자)에 '잡아들이다(捕)'로 풀이된다.",
-    "simplified": "雾收"
-   },
-   {
-    "g": "風靜",
-    "pos": "동사",
-    "lemma": "風靜",
-    "pinyin": "fēng jìng",
-    "kr_reading": "바람 풍, 고요할 정",
-    "syntax": "[VP [V 風靜]] 서술어다.",
-    "meaning": "바람 자고",
-    "background": "‘바람이 자고 물결이 잔잔함이’에 해당하는 구절의 한 성분이다.",
+    "lemma": "風靜浪平",
+    "pinyin": "fēng jìng làng píng",
+    "kr_reading": "바람 풍, 고요할 정, 물결 랑, 평평할 평",
+    "syntax": "[VP [V 風靜浪平]] 서술어다.",
+    "meaning": "바람이 자고 물결이 잔잔함이",
+    "background": "여기서는 ‘바람이 자고 물결이 잔잔함이’의 뜻으로 쓰였다.",
     "etymology": "風: 무릇 범(凡)과 벌레 충(虫)이 결합한 형성자로 본다. 靜: 다툼이 없어 고요함을 뜻한다.",
-    "simplified": "风静"
-   },
-   {
-    "g": "浪平。",
-    "pos": "동사",
-    "lemma": "浪平",
-    "pinyin": "làng píng",
-    "kr_reading": "물결 랑, 평평할 평",
-    "syntax": "[VP [V 浪平]] 서술어다.",
-    "meaning": "물결 평온",
-    "background": "‘바람이 자고 물결이 잔잔함이’에 해당하는 구절의 한 성분이다.",
-    "etymology": "浪: 水를 뜻으로, 良을 소리로 하며 여기서는 지명이다. 平: 《說文解字》(설문해자)의 어기가 고르게 펴지는 지사·회의자에서 평정을 뜻한다.",
-    "simplified": "浪平"
+    "simplified": "风静浪平"
    }
   ]
  },
@@ -14441,28 +14405,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "司马懿"
    },
    {
-    "g": "鷹視",
+    "g": "鷹視狼顧，",
     "pos": "동사",
-    "lemma": "鷹視",
-    "pinyin": "yīng shì",
-    "kr_reading": "매 응, 볼 시",
-    "syntax": "[VP [V 鷹視]] 서술어다.",
-    "meaning": "매처럼 보고",
-    "background": "‘매처럼 보고 이리처럼 돌아보니’에 해당하는 구절의 한 성분이다.",
+    "lemma": "鷹視狼顧",
+    "pinyin": "yīng shì láng gù",
+    "kr_reading": "매 응, 볼 시, 이리 랑, 돌아볼 고",
+    "syntax": "[VP [V 鷹視狼顧]] 서술어다.",
+    "meaning": "매처럼 보고 이리처럼 돌아보니",
+    "background": "여기서는 ‘매처럼 보고 이리처럼 돌아보니’의 뜻으로 쓰였다.",
     "etymology": "鷹: 鳥를 뜻으로 한 사냥 매다. 視: 見과 示의 결합으로 살펴봄이다.",
-    "simplified": "鹰视"
-   },
-   {
-    "g": "狼顧，",
-    "pos": "동사",
-    "lemma": "狼顧",
-    "pinyin": "láng gù",
-    "kr_reading": "이리 랑, 돌아볼 고",
-    "syntax": "[VP [V 狼顧]] 서술어다.",
-    "meaning": "이리처럼 돌아봄",
-    "background": "‘매처럼 보고 이리처럼 돌아보니’에 해당하는 구절의 한 성분이다.",
-    "etymology": "狼: 犬을 뜻으로, 良을 소리로 한 이리다. 顧: 頁(머리)을 뜻으로, 雇를 소리로 한 글자로 ‘고개를 돌려 봄’을 뜻한다.",
-    "simplified": "狼顾"
+    "simplified": "鹰视狼顾"
    },
    {
     "g": "不可",
@@ -17069,28 +17021,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "我君臣"
    },
    {
-    "g": "自相",
-    "pos": "부사",
-    "lemma": "自相",
-    "pinyin": "zì Xiàng",
-    "kr_reading": "스스로 자, 서로 상",
-    "syntax": "[VP [ADV 自相] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "스스로",
-    "background": "‘서로 해치게 하고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "自: 사람의 코를 정면에서 그린 상형자이다. 相: 패국의 현 이름이다.",
-    "simplified": "自相"
-   },
-   {
-    "g": "殘害，",
+    "g": "自相殘害，",
     "pos": "동사",
-    "lemma": "殘害",
-    "pinyin": "cán hài",
-    "kr_reading": "남을 잔, 해할 해",
-    "syntax": "[VP [V 殘害]] 서술어다.",
-    "meaning": "서로 해침",
-    "background": "‘서로 해치게 하고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "殘: 歹과 戔의 결합으로 해치고 남음이다. 害: 집 면(宀)과 입 구(口), 홰 개(丯)가 결합한 회의자로 보는 설이 있다.",
-    "simplified": "残害"
+    "lemma": "自相殘害",
+    "pinyin": "zì Xiàng cán hài",
+    "kr_reading": "스스로 자, 서로 상, 남을 잔, 해할 해",
+    "syntax": "[VP [V 自相殘害]] 서술어다.",
+    "meaning": "서로 해치게 하고",
+    "background": "여기서는 ‘서로 해치게 하고’의 뜻으로 쓰였다.",
+    "etymology": "自: 사람의 코를 정면에서 그린 상형자이다. 相: 패국의 현 이름이다.",
+    "simplified": "自相残害"
    },
    {
     "g": "彼",
@@ -19211,28 +19151,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "不宜"
    },
    {
-    "g": "妄自",
-    "pos": "부사",
-    "lemma": "妄自",
-    "pinyin": "wàngzì",
-    "kr_reading": "망령될 망, 스스로 자",
-    "syntax": "[VP [ADV 妄自] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "함부로 스스로",
-    "background": "‘함부로 스스로를 낮추고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "妄(함부로)과 自(스스로)의 결합이다. 自는 코를 그린 상형자에서 자기를 가리키게 되었으며, 근거 없이 스스로를 높이거나 낮출 때 쓴다.",
-    "simplified": "妄自"
-   },
-   {
-    "g": "菲薄，",
+    "g": "妄自菲薄，",
     "pos": "동사",
-    "lemma": "菲薄",
-    "pinyin": "fěibó",
-    "kr_reading": "엷을 비, 엷을 박",
-    "syntax": "[VP [V 菲薄]] 서술어다.",
-    "meaning": "낮춰 봄",
-    "background": "‘함부로 스스로를 낮추고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "菲는 본래 순무 종류의 나물, 薄은 풀이 빽빽이 모인 곳이었으나 둘 다 ‘얇고 하찮다’로 쓰였다. 겹쳐서 ‘하찮게 여기다’가 된다.",
-    "simplified": "菲薄"
+    "lemma": "妄自菲薄",
+    "pinyin": "wàng zì fěi bù",
+    "kr_reading": "망령될 망, 스스로 자, 엷을 비, 장부 부",
+    "syntax": "[VP [V 妄自菲薄]] 서술어다.",
+    "meaning": "함부로 스스로를 낮추고",
+    "background": "여기서는 ‘함부로 스스로를 낮추고’의 뜻으로 쓰였다.",
+    "etymology": "妄: 女와 亡의 형성자로 《說文解字》(설문해자)는 ‘어지러움’이라 풀었다. 自: 사람의 코를 정면에서 그린 상형자이다.",
+    "simplified": "妄自菲簿"
    },
    {
     "g": "引喻",
@@ -19373,28 +19301,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "一体"
    },
    {
-    "g": "陟罰",
-    "pos": "동사",
-    "lemma": "陟罰",
-    "pinyin": "zhìfá",
-    "kr_reading": "오를 척, 벌할 벌",
-    "syntax": "[VP [V 陟罰]] 서술어다.",
-    "meaning": "올리고 벌함",
-    "background": "‘벼슬 올리고 벌하며 잘잘못 가림에’에 해당하는 구절의 한 성분이다.",
-    "etymology": "陟은 언덕(阜)을 두 발로 올라감이고 罰은 죄를 꾸짖어 벌함이다. 여기서는 승진시키는 일과 벌주는 일을 아울러 이른다.",
-    "simplified": "陟罚"
-   },
-   {
-    "g": "臧否，",
-    "pos": "동사",
-    "lemma": "臧否",
-    "pinyin": "zāngpǐ",
-    "kr_reading": "착할 장, 막힐 비",
-    "syntax": "[NP [HEAD 臧否]] 명사 성분이다.",
-    "meaning": "좋고 나쁨",
-    "background": "‘벼슬 올리고 벌하며 잘잘못 가림에’에 해당하는 구절의 한 성분이다.",
-    "etymology": "臧은 ‘좋다’, 否는 ‘나쁘다’이다. 선악을 아울러 이르며 사람을 평하다의 뜻으로도 쓰여 臧否人物이라는 말이 있다.",
-    "simplified": "臧否"
+    "g": "陟罰臧否，",
+    "pos": "명사",
+    "lemma": "陟罰臧否",
+    "pinyin": "zhì fá Zāng fǒu",
+    "kr_reading": "오를 척, 벌할 벌, 착할 장, 아닐 부",
+    "syntax": "[NP [HEAD 陟罰臧否]] 명사 성분이다.",
+    "meaning": "벼슬 올리고 벌하며 잘잘못 가림에",
+    "background": "여기서는 ‘벼슬 올리고 벌하며 잘잘못 가림에’의 뜻으로 쓰였다.",
+    "etymology": "陟: 阜를 뜻으로, 步를 더해 언덕을 오름이다. 罰: 말로 꾸짖고 칼을 든 모양의 결합이다.",
+    "simplified": "陟罚臧否"
    },
    {
     "g": "不宜",
@@ -19451,28 +19367,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "有"
    },
    {
-    "g": "作奸",
-    "pos": "동사",
-    "lemma": "作奸",
-    "pinyin": "zuòjiān",
-    "kr_reading": "지을 작, 간사할 간",
-    "syntax": "[VP [V 作奸]] 서술어다.",
-    "meaning": "간악 저지르고",
-    "background": "‘간사한 짓으로 법을 범한 자’에 해당하는 구절의 한 성분이다.",
-    "etymology": "作(일으키다)과 奸(간사한 일)의 결합으로 ‘나쁜 짓을 하다’를 뜻한다. 作奸犯科라는 성어로 지금도 쓴다.",
-    "simplified": "作奸"
-   },
-   {
-    "g": "犯科，",
-    "pos": "동사",
-    "lemma": "犯科",
-    "pinyin": "fànkē",
-    "kr_reading": "범할 범, 과목 과",
-    "syntax": "[VP [V 犯科]] 서술어다.",
-    "meaning": "법 어김",
-    "background": "‘간사한 짓으로 법을 범한 자’에 해당하는 구절의 한 성분이다.",
-    "etymology": "犯(짐승이 덤벼듦에서 ‘어기다’)과 科(법령의 조목)의 결합이다. ‘법을 어기다’를 뜻한다.",
-    "simplified": "犯科"
+    "g": "作奸犯科，",
+    "pos": "명사",
+    "lemma": "作奸犯科",
+    "pinyin": "zuò jiān fàn kē",
+    "kr_reading": "지을 작, 간사할 간, 범할 범, 과목 과",
+    "syntax": "[VP  [OBJ 作奸犯科]] 의 목적어다.",
+    "meaning": "간사한 짓으로 법을 범한 자",
+    "background": "여기서는 ‘간사한 짓으로 법을 범한 자’의 뜻으로 쓰였다.",
+    "etymology": "作: 옷깃을 짓는 모양이라는 글자로 ‘만들다, 일으키다’를 뜻한다. 奸: 干을 소리로 한 글자로 범하고 간사함이다.",
+    "simplified": "作奸犯科"
    },
    {
     "g": "及",
@@ -20051,28 +19955,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "得"
    },
    {
-    "g": "裨補",
-    "pos": "동사",
-    "lemma": "裨補",
-    "pinyin": "bìbǔ",
-    "kr_reading": "도울 비, 기울 보",
-    "syntax": "[VP  [OBJ 裨補]] 의 목적어다.",
-    "meaning": "빠지고 샌 것",
-    "background": "‘빠지고 모자란 것을 보충함과’에 해당하는 구절의 한 성분이다.",
-    "etymology": "裨와 補는 모두 衣를 뜻으로 해 옷을 덧대어 깁는 데서 ‘보태어 돕다’가 되었다.",
-    "simplified": "裨补"
-   },
-   {
-    "g": "闕漏，",
-    "pos": "동사",
-    "lemma": "闕漏",
-    "pinyin": "quēlòu",
-    "kr_reading": "빠질 궐, 샐 루",
-    "syntax": "[VP [V 闕漏]] 서술어다.",
-    "meaning": "도와 기움",
-    "background": "‘빠지고 모자란 것을 보충함과’에 해당하는 구절의 한 성분이다.",
-    "etymology": "闕은 ‘빠지다’의 缺과 통하고 漏는 물이 샘이다. 겹쳐서 ‘빠지고 새는 허점’을 뜻한다.",
-    "simplified": "阙漏"
+    "g": "裨補闕漏，",
+    "pos": "명사",
+    "lemma": "裨補闕漏",
+    "pinyin": "pí bǔ quē lòu",
+    "kr_reading": "도울 비, 기울 보, 빠질 궐, 샐 루",
+    "syntax": "[VP  [OBJ 裨補闕漏]] 의 목적어다.",
+    "meaning": "빠지고 모자란 것을 보충함과",
+    "background": "여기서는 ‘빠지고 모자란 것을 보충함과’의 뜻으로 쓰였다.",
+    "etymology": "裨: 衣를 뜻으로, 卑를 소리로 해 덧대어 보탬이며 부장을 뜻한다. 補: 衣를 뜻으로 해 옷을 깁고 보탬이다.",
+    "simplified": "裨补阙漏"
    },
    {
     "g": "有所",
@@ -22487,28 +22379,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "至于"
    },
    {
-    "g": "斟酌",
-    "pos": "부사",
-    "lemma": "斟酌",
-    "pinyin": "zhēnzhuó",
-    "kr_reading": "짐작할 짐, 따를 작",
-    "syntax": "[VP [ADV 斟酌] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "헤아려",
-    "background": "‘득실을 헤아리고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "斟(국자로 뜨다)과 酌(술을 따르다)을 겹친 말로, 헤아려 알맞게 조절함을 뜻한다. 한국어 ‘짐작’의 어원이 되었다.",
-    "simplified": "斟酌"
-   },
-   {
-    "g": "損益，",
-    "pos": "동사",
-    "lemma": "損益",
-    "pinyin": "sǔnyì",
-    "kr_reading": "덜 손, 더할 익",
-    "syntax": "[VP [V 損益]] 서술어다.",
-    "meaning": "덜고 더함",
-    "background": "‘득실을 헤아리고’에 해당하는 구절의 한 성분이다.",
-    "etymology": "損(덜다)과 益(보태다)의 반대말 결합으로 ‘덜고 보태어 조절하다’를 뜻한다.",
-    "simplified": "损益"
+    "g": "斟酌損益，",
+    "pos": "명사",
+    "lemma": "斟酌損益",
+    "pinyin": "zhēn zhuó sǔn Yì",
+    "kr_reading": "따를 짐, 따를 작, 덜 손, 더할 익",
+    "syntax": "[PP  [NP 斟酌損益]] 전치사 의 목적어다.",
+    "meaning": "득실을 헤아리고",
+    "background": "여기서는 ‘득실을 헤아리고’의 뜻으로 쓰였다.",
+    "etymology": "斟: 斗를 뜻으로 해 국자로 술을 뜸이다. 酌: 酉를 뜻으로 해 술을 따름이다.",
+    "simplified": "斟酌损益"
    },
    {
     "g": "進",
@@ -23165,28 +23045,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "不胜"
    },
    {
-    "g": "受恩",
-    "pos": "동사",
-    "lemma": "受恩",
-    "pinyin": "shòu’ēn",
-    "kr_reading": "받을 수, 은혜 은",
-    "syntax": "[VP [V 受恩]] 서술어다.",
-    "meaning": "은혜 받아",
-    "background": "‘은혜 입은 감격을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "受(받다)와 恩(은혜)의 결합이다. 恩은 心을 뜻으로, 因을 소리로 한 글자다.",
-    "simplified": "受恩"
-   },
-   {
-    "g": "感激！",
-    "pos": "동사",
-    "lemma": "感激",
-    "pinyin": "gǎnjī",
-    "kr_reading": "느낄 감, 격할 격",
-    "syntax": "[VP [V 感激]] 서술어다.",
-    "meaning": "감격",
-    "background": "‘은혜 입은 감격을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "感(마음이 움직임)과 激(물결이 부딪쳐 솟음)의 결합으로 ‘마음이 북받치다’를 뜻한다.",
-    "simplified": "感激"
+    "g": "受恩感激！",
+    "pos": "명사",
+    "lemma": "受恩感激",
+    "pinyin": "shòu ēn gǎn jī",
+    "kr_reading": "받을 수, 은혜 은, 느낄 감, 과격할 격",
+    "syntax": "[VP  [OBJ 受恩感激]] 의 목적어다.",
+    "meaning": "은혜 입은 감격을",
+    "background": "여기서는 ‘은혜 입은 감격을’의 뜻으로 쓰였다.",
+    "etymology": "受: 위아래 두 손이 배 모양의 물건을 주고받는 글자로 ‘받다’를 뜻한다. 恩: 恩은 心(마음)과 因(성부)의 형성자로 마음에서 우러나는 정과 은혜를 뜻한다.",
+    "simplified": "受恩感激"
    }
   ]
  },
@@ -29165,28 +29033,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo91'] = [
     "simplified": "于汉中"
    },
    {
-    "g": "切齒",
-    "pos": "동사",
-    "lemma": "切齒",
-    "pinyin": "qiè chǐ",
-    "kr_reading": "간절할 절, 이 치",
-    "syntax": "[NP [MOD 切齒] ] 를 꾸미는 관형어다.",
-    "meaning": "이 가는",
-    "background": "‘이를 가는 한을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "切: 절대로라는 강조의 뜻으로 쓴다. 齒: 이를 본뜬 글자로 ‘나란히 끼워 주다’의 뜻이 있다.",
-    "simplified": "切齿"
-   },
-   {
-    "g": "之恨，",
+    "g": "切齒之恨，",
     "pos": "명사",
-    "lemma": "之恨",
-    "pinyin": "zhī hèn",
-    "kr_reading": "갈 지, 한할 한",
-    "syntax": "[VP  [OBJ 之恨]] 의 목적어다.",
-    "meaning": "한",
-    "background": "‘이를 가는 한을’에 해당하는 구절의 한 성분이다.",
-    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 恨: 恨은 心(忄)과 艮의 형성자이다.",
-    "simplified": "之恨"
+    "lemma": "切齒之恨",
+    "pinyin": "qiè chǐ zhī hèn",
+    "kr_reading": "간절할 절, 이 치, 갈 지, 한할 한",
+    "syntax": "[VP  [OBJ 切齒之恨]] 의 목적어다.",
+    "meaning": "이를 가는 한을",
+    "background": "여기서는 ‘이를 가는 한을’의 뜻으로 쓰였다.",
+    "etymology": "切: 절대로라는 강조의 뜻으로 쓴다. 齒: 이를 본뜬 글자로 ‘나란히 끼워 주다’의 뜻이 있다.",
+    "simplified": "切齿之恨"
    },
    {
     "g": "未嘗",
