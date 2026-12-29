@@ -1022,7 +1022,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.acc.f.",
     "gloss_kr": "자기 나라",
     "gloss_en": "their own",
-    "syntax": "[PP [P κατιόντας] [NP σφετέρην]] 전치사 κατιόντας의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP σφετέρην]] 전치사 ἐς의 지배를 받는다.",
     "background": "자기들의 땅이다.",
     "etymology": "σφέτερος는 σφεῖς의 '자기들의'다. PIE *swe-(자기)에서 왔다(Beekes, EDG)."
    },
@@ -1346,7 +1346,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "노예들.",
     "gloss_en": "slave",
-    "syntax": "[PP [P ἐφοίτεον] [NP δούλους]] 전치사 ἐφοίτεον의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP δούλους]] 전치사 παρὰ의 지배를 받는다.",
     "background": "종들이다.",
     "etymology": "δοῦλος는 '노예'다. 선그리스 또는 아나톨리아 차용어로 본다. 어원은 확실하지 않다(Beekes, EDG)."
    }
@@ -1665,7 +1665,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "음부",
     "gloss_en": "joint, genitals",
-    "syntax": "[PP [P ἐσθέντες] [NP ἄρθρα]] 전치사 ἐσθέντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἄρθρα]] 전치사 ἐς의 지배를 받는다.",
     "background": "암말의 생식기다.",
     "etymology": "ἄρθρον은 '관절, 생식기'다. PIE *h₂er-(맞추다)에서 왔다. arthritis가 동계다(Beekes, EDG)."
    },
@@ -2055,7 +2055,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "그릇",
     "gloss_en": "vessel",
-    "syntax": "[PP [P ἐσχέαντες] [NP ἀγγήια]] 전치사 ἐσχέαντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἀγγήια]] 전치사 ἐς의 지배를 받는다.",
     "background": "담는 그릇이다.",
     "etymology": "ἀγγήιον은 ἄγγος의 '그릇'이다. angio-가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -2122,7 +2122,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "그릇",
     "gloss_en": "vessel",
-    "syntax": "[PP [P περιστίξαντες] [NP ἀγγήια]] 전치사 περιστίξαντες의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP ἀγγήια]] 전치사 κατὰ의 지배를 받는다.",
     "background": "그릇이다.",
     "etymology": "ἀγγήιον은 ἄγγος의 '그릇'이다. angio-가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -2555,7 +2555,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "이들",
     "gloss_en": "these matters",
-    "syntax": "[PP [P ἐτράφη] [NP τούτων]] 전치사 ἐτράφη의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP τούτων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -2801,7 +2801,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "메디아.",
     "gloss_en": "of the Medes",
-    "syntax": "[PP [P κατιοῦσι] [NP Μήδων]] 전치사 κατιοῦσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Μήδων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "메디아 사람들이다.",
     "etymology": "Μῆδοι는 메디아 사람이다. 옛 페르시아어 Māda에서 왔다."
    }
@@ -2964,7 +2964,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "산",
     "gloss_en": "mountains",
-    "syntax": "[PP [P κατατείνουσαν] [NP ὀρέων]] 전치사 κατατείνουσαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP ὀρέων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "산이다.",
     "etymology": "ὄρος는 '산'이다. PIE *h₃er-(솟다)에서 왔다. oread, orography가 여기서 온다(Beekes, EDG)."
    },
@@ -3008,7 +3008,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "호수,",
     "gloss_en": "lake, marsh, pool",
-    "syntax": "[PP [P κατατείνουσαν] [NP λίμνην]] 전치사 κατατείνουσαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP λίμνην]] 전치사 ἐς의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수, 못'이다. limnology가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -3967,7 +3967,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.gen.m.",
     "gloss_kr": "대등한 이들",
     "gloss_en": "same",
-    "syntax": "[PP [P εἶναι] [NP ὁμοίων]] 전치사 εἶναι의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP ὁμοίων]] 전치사 ἐξ의 지배를 받는다.",
     "background": "같은 집안이다.",
     "etymology": "ὅμοιος는 ὁμός(같은)의 '한결같은'이다. PIE *sem-(하나)에서 왔다. homeo-가 여기서 왔다(Beekes, EDG)."
    },
@@ -4057,7 +4057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "무기",
     "gloss_en": "of the tackle, rigging",
-    "syntax": "[PP [P μάστιγας] [NP ὅπλων]] 전치사 μάστιγας의 지배를 받는다.",
+    "syntax": "[PP [P ἀντὶ] [NP ὅπλων]] 전치사 ἀντὶ의 지배를 받는다.",
     "background": "무기 대신이다.",
     "etymology": "ὅπλον은 '도구, 무기'다. hoplite, panoply가 여기서 온다. PIE *sep-(다루다)에서 왔다(Beekes, EDG)."
    },
@@ -4314,7 +4314,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pres.ptc.mid./pass. sg.dat.n.",
     "gloss_kr": "일어난 일,",
     "gloss_en": "to happen",
-    "syntax": "[PP [P ἐκπλαγέντες] [NP γινομένῳ]] 전치사 ἐκπλαγέντες의 지배를 받는다.",
+    "syntax": "[NP γινομένῳ] 전치사의 지배를 받는 말이다.",
     "background": "일어난 일에 놀란다.",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
@@ -4494,7 +4494,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv. (Ionic)",
     "gloss_kr": "다시",
     "gloss_en": "again",
-    "syntax": "[VP [ADJUNCT αὖτις] [HEAD αὖτις]] αὖτις에 걸리는 부사적 수식어다.",
+    "syntax": "[AdvP αὖτις] 서술에 걸리는 부사적 수식어다.",
     "background": "다시 돌아온다.",
     "etymology": "αὖτις는 αὖθις의 이오니아형 '다시'다. PIE *h₂ew에서 왔다(Beekes, EDG)."
    },
@@ -4516,7 +4516,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "메디아인,",
     "gloss_en": "of the Medes",
-    "syntax": "[PP [P ἐξελασθέντες] [NP Μήδων]] 전치사 ἐξελασθέντες의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP Μήδων]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "메디아인에게 몰린다.",
     "etymology": "Μῆδοι는 메디아 사람이다. 옛 페르시아어 Māda에서 왔다."
    },
@@ -4583,7 +4583,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.acc.f.",
     "gloss_kr": "자기 나라.",
     "gloss_en": "their own",
-    "syntax": "[PP [P κατῆλθον] [NP σφετέρην]] 전치사 κατῆλθον의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP σφετέρην]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "σφέτερος는 σφεῖς의 '자기들의'다. PIE *swe-(자기)에서 왔다(Beekes, EDG)."
    },
@@ -4685,7 +4685,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "그들",
     "gloss_en": "they",
-    "syntax": "[PP [P συνήγειρε] [NP αὐτοὺς]] 전치사 συνήγειρε의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP αὐτοὺς]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -4926,7 +4926,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "땅",
     "gloss_en": "land",
-    "syntax": "[PP [P γενέσθαι] [NP γῇ]] 전치사 γενέσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP γῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "PIE 재구형 *géh₂-('땅')에서 유래하며, 후두음 *h₂의 영향으로 그리스어에서 α로 모음화되었다. Beekes(EDG)는 이 단어가 선그리스어(Pre-Greek) 기층 어휘일 가능성을 배제하지 않으나, 인도유럽어 동계어인 히타이트어 te-e-kán('땅')과의 연관성을 통해 PIE 기원을 지지한다. 고대 그리스어에서 γῆ는 일반적인 '땅'을 의미하며, 현대 그리스어에서도 γη로 이어져 사용된다. 의미적으로는 농경지의 토양에서 신성한 대지 여신으로 그 영역이 확장되었다."
    },
@@ -5312,7 +5312,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "particle",
     "gloss_kr": "바로",
     "gloss_en": "indeed",
-    "syntax": "[XP [HEAD δὴ] [ADJUNCT δὴ]] δὴ의 뜻을 강조·한정하는 소사다.",
+    "syntax": "[PtclP δὴ] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
     "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -5507,7 +5507,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "이들이",
     "gloss_en": "these matters",
-    "syntax": "[PP [P ἀρχόντων] [NP τούτων]] 전치사 ἀρχόντων의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP τούτων]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -5552,7 +5552,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "하늘",
     "gloss_en": "heaven",
-    "syntax": "[PP [P φερομένα] [NP οὐρανοῦ]] 전치사 φερομένα의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP οὐρανοῦ]] 전치사 ἐκ의 지배를 받는다.",
     "background": "하늘이다.",
     "etymology": "οὐρανός는 '하늘'이다. uranium, Uranus가 여기서 온다. PIE *wers-(비를 내리다)에 잇는다(Beekes, EDG)."
    },
@@ -5719,7 +5719,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "스퀴타이 땅.",
     "gloss_en": "Scythia",
-    "syntax": "[PP [P πεσεῖν] [NP Σκυθικήν]] 전치사 πεσεῖν의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Σκυθικήν]] 전치사 ἐς의 지배를 받는다.",
     "background": "스퀴타이 땅이다.",
     "etymology": "Σκυθική는 스퀴타이 땅이다. 민족 이름 Σκύθης에서 왔다."
    },
@@ -6234,7 +6234,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~으로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP ἑωυτοῦ]] 전치사구를 이끌며 뒤의 ἑωυτοῦ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -6245,7 +6245,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "3rd.sg.gen.m. (Ionic)",
     "gloss_kr": "자기 (집).",
     "gloss_en": "his own",
-    "syntax": "[PP [P κομίσαι] [NP ἑωυτοῦ]] 전치사 κομίσαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἑωυτοῦ]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ἕ(3인칭 재귀)와 αὐτός의 융합이다. PIE *swe-('자신')로 라틴어 sē가 동계어다. '자기 자신을'이 뜻이다. 현대 그리스어 εαυτός에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
@@ -6300,7 +6300,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP ταῦτα]] 전치사구를 이끌며 뒤의 ταῦτα에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -6311,7 +6311,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "이것",
     "gloss_en": "these things",
-    "syntax": "[PP [P συγγνόντας] [NP ταῦτα]] 전치사 συγγνόντας의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ταῦτα]] 전치사 πρὸς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -6440,7 +6440,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "리폭사이스",
     "gloss_en": "Lipoxais",
-    "syntax": "[PP [P γεγονέναι] [NP Λιποξάιος]] 전치사 γεγονέναι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Λιποξάιος]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "맏아들이다.",
     "etymology": "Λιποξάις는 스퀴타이 시조의 아들이다. 이란어 이름이다."
    },
@@ -6585,7 +6585,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "아르폭사이스",
     "gloss_en": "Arpoxais",
-    "syntax": "[PP [P γεγονέναι] [NP Ἀρποξάιος]] 전치사 γεγονέναι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Ἀρποξάιος]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "둘째 아들이다.",
     "etymology": "Ἀρπόξαις는 시조의 둘째 아들이다. 이란어 이름이다."
    },
@@ -6696,7 +6696,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sup. sg.gen.m.",
     "gloss_kr": "막내",
     "gloss_en": "young",
-    "syntax": "[PP [P γεγονέναι] [NP νεωτάτου]] 전치사 γεγονέναι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP νεωτάτου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "막내아들이다.",
     "etymology": "νεώτατος는 νέος의 '가장 어린'이다. PIE *new-(새로운)에서 왔다. new, neo-가 동계다(Beekes, EDG)."
    },
@@ -7233,7 +7233,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m. (Ionic)",
     "gloss_kr": "그들",
     "gloss_en": "themselves",
-    "syntax": "[PP [P διάβασιν] [NP σφέας]] 전치사 διάβασιν의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP σφέας]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
@@ -7399,7 +7399,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~으로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP μάλιστα]] 전치사구를 이끌며 뒤의 μάλιστα에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP θυσίῃσι]] 전치사구를 이끌며 뒤의 θυσίῃσι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -7511,7 +7511,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "해.",
     "gloss_en": "year",
-    "syntax": "[PP [P μετέρχονται] [NP ἔτος]] 전치사 μετέρχονται의 지배를 받는다.",
+    "syntax": "[PP [P ἀνὰ] [NP ἔτος]] 전치사 ἀνὰ의 지배를 받는다.",
     "background": "해마다다.",
     "etymology": "ἔτος는 '해'다. PIE *wetes-(해)에서 왔다. veteran, veterinary가 동계다(Beekes, EDG)."
    }
@@ -7584,7 +7584,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "금",
     "gloss_en": "gold",
-    "syntax": "[PP [P ἔχων] [NP χρυσὸν]] 전치사 ἔχων의 지배를 받는다.",
+    "syntax": "[NP χρυσὸν] 전치사의 지배를 받는 말이다.",
     "background": "금이다.",
     "etymology": "χρυσός는 '금'이다. 셈어 ḫurāṣu에서 온 차용어다. chryso-, chrysalis가 여기서 왔다(Beekes, EDG)."
    },
@@ -7639,7 +7639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "축제",
     "gloss_en": "festival",
-    "syntax": "[PP [P κατακοιμηθῇ] [NP ὁρτῇ]] 전치사 κατακοιμηθῇ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ὁρτῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "축제다.",
     "etymology": "ὁρτή는 ἑορτή의 이오니아형 '축제'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -7707,7 +7707,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m. (Ionic)",
     "gloss_kr": "스퀴타이인,",
     "gloss_en": "Scythians",
-    "syntax": "[PP [P λέγεται] [NP Σκυθέων]] 전치사 λέγεται의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP Σκυθέων]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "스퀴타이 사람들이다.",
     "etymology": "Σκύθης는 흑해 북쪽의 유목민이다. 이란어 skudra(쏘는 이)와 관련된다는 설이 있다."
    },
@@ -7786,7 +7786,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "이것",
     "gloss_en": "this",
-    "syntax": "[PP [P δίδοσθαι] [NP τοῦτο]] 전치사 δίδοσθαι의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP τοῦτο]] 전치사 διὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -7841,7 +7841,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f. (Ionic)",
     "gloss_kr": "날에",
     "gloss_en": "day",
-    "syntax": "[PP [P περιελάσῃ] [NP ἡμέρῃ]] 전치사 περιελάσῃ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ἡμέρῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "하루다.",
     "etymology": "PIE 재구형 *h₁eh₁-('낮')에서 파생되었으며, 이는 *h₁es-('빛나다') 어근과 관련이 있다. Beekes(EDG)는 이 단어가 선그리스어 기층 어휘일 가능성을 배제하고 인도유럽어 공통 어근에서 기원했음을 강력히 지지한다. 산스크리트어 áhar('낮')와 고대 영어 dæg('낮')이 동계어 관계에 있다. 현대 그리스어 ἡμέρα로 이어지며, 일상적인 시간 단위로 정착하였다."
    },
@@ -7953,7 +7953,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὰς] [NP τὰς]] τὰς에 붙는 관사다.",
+    "syntax": "[DP [D τὰς] [NP βασιληίας]] βασιληίας에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -8098,7 +8098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τῇ]] 전치사구를 이끌며 뒤의 τῇ에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP χρυσὸν]] 전치사구를 이끌며 뒤의 χρυσὸν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -8109,7 +8109,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "~한 곳에서",
     "gloss_en": "to the",
-    "syntax": "[PP [P φυλάσσεσθαι] [NP τῇ]] 전치사 φυλάσσεσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP τῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -9080,7 +9080,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "폰토스",
     "gloss_en": "of the sea",
-    "syntax": "[PP [P ἔξω] [NP Πόντου]] 전치사 ἔξω의 지배를 받는다.",
+    "syntax": "[NP Πόντου] 전치사의 지배를 받는 말이다.",
     "background": "흑해 바깥이다.",
     "etymology": "πόντος는 '바다(길)'다. PIE *pent-(가다)에서 왔다. find, path가 관련된다(Beekes, EDG)."
    },
@@ -9225,7 +9225,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f.",
     "gloss_kr": "기둥들",
     "gloss_en": "pillar",
-    "syntax": "[PP [P ἔξω] [NP στηλέων]] 전치사 ἔξω의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP στηλέων]] 전치사 πρὸς의 지배를 받는다.",
     "background": "지브롤터 해협이다.",
     "etymology": "στήλη는 '돌기둥'이다. stele가 여기서 온다. PIE *stel-(세우다)에서 왔다(Beekes, EDG)."
    },
@@ -11902,7 +11902,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "허리띠",
     "gloss_en": "on the belt",
-    "syntax": "[PP [P τῳ] [NP ζωστῆρι]] 전치사 τῳ의 지배를 받는다.",
+    "syntax": "[NP ζωστῆρι] 전치사의 지배를 받는 말이다.",
     "background": "띠를 맨다.",
     "etymology": "ζωστήρ는 ζώννυμι의 '허리띠'다. zone이 동계다. PIE *yeh₃s-(띠를 매다)에서 왔다(Beekes, EDG)."
    },
@@ -12795,7 +12795,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "correlative particle",
     "gloss_kr": "~의 (것)",
     "gloss_en": "on the one hand",
-    "syntax": "[DP [D μὲν] [NP μὲν]] μὲν에 붙는 관사다.",
+    "syntax": "[DP [D μὲν]] 뒤따르는 말에 붙는 관사다.",
     "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
     "etymology": "μέν은 확정된 PIE 재구형이 없는 후치 소사로, 도리아 방언의 μάν 및 강조 소사 μήν(참으로)과 같은 계열의 이형으로 보는 것이 일반적이다. 본래 강조·확인의 뜻이던 것이 δέ와 짝을 이루는 대조 표지(한편으로 … 다른 한편으로)로 발달했다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않으며 다른 어파와의 비교 제안은 확정적이지 않다. 현대 그리스어 격식체의 μεν … δε 구문에 그 형태가 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -13613,7 +13613,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~한",
     "gloss_en": "the",
-    "syntax": "[DP [D τοὺς] [NP τοὺς]] τοὺς에 붙는 관사다.",
+    "syntax": "[DP [D τοὺς] [NP βασιλέας]] βασιλέας에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -14902,7 +14902,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "재",
     "gloss_en": "ashes",
-    "syntax": "[PP [P μένοντας] [NP σποδοῦ]] 전치사 μένοντας의 지배를 받는다.",
+    "syntax": "[PP [P πρὸ] [NP σποδοῦ]] 전치사 πρὸ의 지배를 받는다.",
     "background": "재로 변하는 것이다.",
     "etymology": "σποδός는 '재'다. spodo-가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -15596,7 +15596,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "조국",
     "gloss_en": "fatherland",
-    "syntax": "[PP [P φεύγοντας] [NP πατρίδος]] 전치사 φεύγοντας의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP πατρίδος]] 전치사 ἐκ의 지배를 받는다.",
     "background": "조국이다.",
     "etymology": "πατρίς는 πατήρ의 '조국'이다. PIE *ph₂tér-에서 왔다. father, patriot가 동계다(Beekes, EDG)."
    },
@@ -15939,7 +15939,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "강",
     "gloss_en": "river",
-    "syntax": "[PP [P ποταμὸν] [NP ποταμὸν]] 전치사 ποταμὸν의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP ποταμὸν]] 전치사 παρὰ의 지배를 받는다.",
     "background": "강이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -15950,7 +15950,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "튀라스",
     "gloss_en": "Tyras",
-    "syntax": "[PP [P Τύρην] [NP Τύρην]] 전치사 Τύρην의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP Τύρην]] 전치사 παρὰ의 지배를 받는다.",
     "background": "드네스트르 강이다.",
     "etymology": "Τύρης는 지금의 드네스트르 강이다. 이란어로 '빠른 강'이라 본다."
    },
@@ -16017,7 +16017,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D ὁ] [NP τάφος)]] τάφος)에 붙는 관사다.",
+    "syntax": "[DP [D ὁ] [NP τάφος]] τάφος에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -16117,7 +16117,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f. (Ionic)",
     "gloss_kr": "땅",
     "gloss_en": "land",
-    "syntax": "[PP [P ἔξοδον] [NP χώρης]] 전치사 ἔξοδον의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP χώρης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -16292,7 +16292,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.dat.f.",
     "gloss_kr": "스퀴티아",
     "gloss_en": "Scythian",
-    "syntax": "[PP [P ἔστι] [NP Σκυθικῇ]] 전치사 ἔστι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Σκυθικῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "스퀴티아 땅이다.",
     "etymology": "Σκυθικός는 Σκύθης의 형용사다. 이란어 *skuδa(궁수)에서 왔다. 흑해 북쪽의 유목민이다."
    },
@@ -16557,7 +16557,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~으로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τοὺς]] 전치사구를 이끌며 뒤의 τοὺς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Ἀσίην]] 전치사구를 이끌며 뒤의 Ἀσίην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -16668,7 +16668,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "~의 (곳)",
     "gloss_en": "to the",
-    "syntax": "[DP [D τῇ] [NP τῇ]] τῇ에 붙는 관사다.",
+    "syntax": "[DP [D τῇ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -17244,7 +17244,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "길로",
     "gloss_en": "of journey",
-    "syntax": "[PP [P μεσόγαιαν] [NP ὁδοῦ]] 전치사 μεσόγαιαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ὁδοῦ]] 전치사 ἐς의 지배를 받는다.",
     "background": "길이다.",
     "etymology": "ὁδός는 '길'이다. PIE *sed-(가다)에서 왔다. method, exodus가 여기서 왔다(Beekes, EDG)."
    },
@@ -17621,7 +17621,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "너머에",
     "gloss_en": "on behalf of",
-    "syntax": "[PP [P ὕπερ] [NP τοὺς]] 전치사구를 이끌며 뒤의 τοὺς에 걸린다.",
+    "syntax": "[PP [P ὕπερ] [NP τούτων]] 전치사구를 이끌며 뒤의 τούτων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "원시 인도유럽어 부사·전치사 재구형 *upér(‘위로, 너머로’)에서 직접 유래하였다. 라틴어 super, 산스크리트어 upári, 고트어 ufar, 영어 over와 완벽한 동계어 관계를 이룬다. 어두의 원시 모음 *u-에 기식(spiritus asper)이 결합하고 음절 말 자음이 보존되어 ὑπέρ가 확립되었다. Beekes(EDG s.v. ὑπέρ)는 인도유럽 조어의 공간 전치사가 그리스어에서 은유적 법률 위반의 영역으로 문법화된 경로를 명확히 제시한다. 현대 그리스어에서도 동일한 형태 υπέρ(iper)로 존속하여 ‘~을 찬성하여’ 또는 학술 접두사(hyper-)로 광범위하게 쓰인다."
    },
@@ -18775,7 +18775,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m. (Ionic)",
     "gloss_kr": "~에게",
     "gloss_en": "the",
-    "syntax": "[PP [P τοῖσι] [NP τῷ]] 전치사구를 이끌며 뒤의 τῷ에 걸린다.",
+    "syntax": "[PP [P τοῖσι] [NP προσήκουσι]] 전치사구를 이끌며 뒤의 προσήκουσι에 걸린다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -18860,7 +18860,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τοῦ] [NP τοῦ]] τοῦ에 붙는 관사다.",
+    "syntax": "[DP [D τοῦ] [NP λόγου]] λόγου에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -19355,7 +19355,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "빨래집",
     "gloss_en": "fuller's shop",
-    "syntax": "[PP [P παρεῖναι] [NP κναφήιον]] 전치사 παρεῖναι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP κναφήιον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "빨래집이다.",
     "etymology": "κναφήιον은 κνάπτω의 '빨래집'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -19587,7 +19587,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "중성 단수 여격",
     "gloss_kr": "해",
     "gloss_en": "in the year",
-    "syntax": "[PP [P ποιῆσαι] [NP ἔτει]] 전치사 ποιῆσαι의 지배를 받는다.",
+    "syntax": "[PP [P μετὰ] [NP ἔτει]] 전치사 μετὰ의 지배를 받는다.",
     "background": "해다.",
     "etymology": "ἔτος는 '해'다. PIE *wetes-(해)에서 왔다. veteran, veterinary가 동계다(Beekes, EDG)."
    },
@@ -19632,7 +19632,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "프로콘네소스",
     "gloss_en": "Proconnesus",
-    "syntax": "[PP [P ποιῆσαι] [NP Προκόννησον]] 전치사 ποιῆσαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Προκόννησον]] 전치사 ἐς의 지배를 받는다.",
     "background": "고향 섬이다.",
     "etymology": "Προκόννησος는 프로폰티스의 섬으로 지금 마르마라 섬이다. 그리스 이전 이름으로 본다."
    },
@@ -19975,7 +19975,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 뒤에",
     "gloss_en": "after",
-    "syntax": "[PP [P μετὰ] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P μετὰ] [NP ἀφάνισιν]] 전치사구를 이끌며 뒤의 ἀφάνισιν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 재구형 *me-t-uh₂ 또는 어근 *medʰi-('중간, 사이에', e급 어간)와 연관되며, 라틴어 medius, 고대 영어 mid, 고대 고지 독일어 mit('함께') 등과 직접 동계어 관계를 맺는다. 호메로스 언어에서 대격(acc.)을 지배할 때는 '~의 한가운데로, ~ 속으로'라는 이동과 방향의 의미를 띠고, 속격(gen.)과 쓰일 때는 '함께', 여격(dat.)과 쓰일 때는 '사이에'라는 정적인 의미를 지니는 격 지배 분화(case-governance differentiation)를 겪었다; 이 변화는 Chantraine(DELG)에 의해 세부 분석된 바 있다. 현대 그리스어에서도 메타(μετά)는 전치사 및 '너머, 변형'을 뜻하는 접두사(meta-)로 활발히 사용된다. 영어의 metabolism, metaphor 등에 접두사 형태의 흔적이 뚜렷이 남아 있다."
    },
@@ -19997,7 +19997,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "사라짐",
     "gloss_en": "disappearance",
-    "syntax": "[PP [P συγκυρήσαντα] [NP ἀφάνισιν]] 전치사 συγκυρήσαντα의 지배를 받는다.",
+    "syntax": "[PP [P μετὰ] [NP ἀφάνισιν]] 전치사 μετὰ의 지배를 받는다.",
     "background": "두 번째 사라짐이다.",
     "etymology": "ἀφάνισις는 ἀφανίζω의 '사라짐'이다. PIE *bʰeh₂-(빛나다)에서 왔다(Beekes, EDG)."
    },
@@ -20130,7 +20130,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "프로콘네소스",
     "gloss_en": "Proconnesus",
-    "syntax": "[PP [P εὕρισκον] [NP Προκοννήσῳ]] 전치사 εὕρισκον의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Προκοννήσῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "섬이다.",
     "etymology": "Προκόννησος는 프로폰티스의 섬으로 지금 마르마라 섬이다. 그리스 이전 이름으로 본다."
    },
@@ -20282,7 +20282,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "땅",
     "gloss_en": "place",
-    "syntax": "[PP [P φανέντα] [NP χώρην]] 전치사 φανέντα의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP χώρην]] 전치사 ἐς의 지배를 받는다.",
     "background": "그들의 땅이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -20428,7 +20428,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것",
     "gloss_en": "himself",
-    "syntax": "[PP [P ἱστάναι] [NP αὐτὸν]] 전치사 ἱστάναι의 지배를 받는다.",
+    "syntax": "[PP [P πὰρʼ] [NP αὐτὸν]] 전치사 πὰρʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -20574,7 +20574,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "땅,",
     "gloss_en": "place",
-    "syntax": "[PP [P ἀπικέσθαι] [NP χώρην]] 전치사 ἀπικέσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP χώρην]] 전치사 ἐς의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -20895,7 +20895,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "델포이",
     "gloss_en": "Delphi",
-    "syntax": "[PP [P πέμψαντας] [NP Δελφοὺς]] 전치사 πέμψαντας의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Δελφοὺς]] 전치사 ἐς의 지배를 받는다.",
     "background": "아폴론 신탁소다.",
     "etymology": "Δελφοί는 아폴론 신탁의 성지다. δελφύς(자궁)에 잇는 설이 있다(Beekes, EDG)."
    },
@@ -21352,7 +21352,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "신상",
     "gloss_en": "statue",
-    "syntax": "[PP [P ἔστηκε] [NP ἀγάλματι]] 전치사 ἔστηκε의 지배를 받는다.",
+    "syntax": "[PP [P παρʼ] [NP ἀγάλματι]] 전치사 παρʼ의 지배를 받는다.",
     "background": "아폴론의 상이다.",
     "etymology": "ἄγαλμα는 ἀγάλλω의 '영광을 드리는 상'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -21496,7 +21496,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "광장",
     "gloss_en": "in the assembly",
-    "syntax": "[PP [P ἵδρυται] [NP ἀγορῇ]] 전치사 ἵδρυται의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ἀγορῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "시장터다.",
     "etymology": "ἀγορή는 ἀγείρω의 '모이는 곳'이다. agora, category가 동계다. PIE *h₂ger-(모으다)에서 왔다(Beekes, EDG)."
    },
@@ -21636,7 +21636,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "postpositive prep. + gen.",
     "gloss_kr": "~에 관한",
     "gloss_en": "about",
-    "syntax": "[PP [P πέρι] [NP τῆς]] 전치사구를 이끌며 뒤의 τῆς에 걸린다.",
+    "syntax": "[PP [P πέρι]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
@@ -22085,7 +22085,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.n.",
     "gloss_kr": "서사시",
     "gloss_en": "verses",
-    "syntax": "[PP [P ποιέων] [NP ἔπεσι]] 전치사 ποιέων의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ἔπεσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "서사시다.",
     "etymology": "ἔπος는 '말, 서사시'다. epic이 여기서 온다. PIE *wekʷ-(말하다)에서 왔다. voice, vocal이 동계다(Beekes, EDG)."
    },
@@ -22459,7 +22459,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "교역항",
     "gloss_en": "trading port",
-    "syntax": "[PP [P Καλλιππίδαι] [NP ἐμπορίου]] 전치사 Καλλιππίδαι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ἐμπορίου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "무역 거점이다.",
     "etymology": "ἐμπόριον은 ἔμπορος의 '교역장'이다. emporium이 여기서 온다. PIE *per-(건너다)에서 왔다(Beekes, EDG)."
    },
@@ -22548,7 +22548,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τῆς] [NP Σκυθίης)]] Σκυθίης)에 붙는 관사다.",
+    "syntax": "[DP [D τῆς] [NP Σκυθίης]] Σκυθίης에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -22848,7 +22848,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "같은 것",
     "gloss_en": "the same",
-    "syntax": "[PP [P ταὐτὰ] [NP ταὐτὰ]] 전치사 ταὐτὰ의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP ταὐτὰ]] 전치사 κατὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ταὐτός는 ὁ αὐτός(같은 그)가 한 낱말로 융합된 꼴이다. αὐτός의 어원은 확정되지 않았다. 융합(crasis)은 Smyth가 설명한다. 영어 tautology가 이 말에서 왔다."
    },
@@ -23066,7 +23066,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "알라조네스",
     "gloss_en": "Alazones",
-    "syntax": "[PP [P οἰκέουσι] [NP Ἀλαζόνων]] 전치사 οἰκέουσι의 지배를 받는다.",
+    "syntax": "[PP [P ὕπερ] [NP Ἀλαζόνων]] 전치사 ὕπερ의 지배를 받는다.",
     "background": "알라조네스 너머다.",
     "etymology": "Ἀλαζόνες는 흑해 북쪽의 부족이다. 이란어 이름으로 본다."
    },
@@ -23144,7 +23144,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.f.",
     "gloss_kr": "먹기",
     "gloss_en": "eating",
-    "syntax": "[PP [P σπείρουσι] [NP σιτήσι]] 전치사 σπείρουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP σιτήσι]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "먹을 목적이다.",
     "etymology": "σίτησις는 σιτέομαι의 '먹는 것'이다. σῖτος에서 왔다(Beekes, EDG)."
    },
@@ -23211,7 +23211,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "판매.",
     "gloss_en": "selling",
-    "syntax": "[PP [P σπείρουσι] [NP πρήσι]] 전치사 σπείρουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP πρήσι]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "팔기 위해서다.",
     "etymology": "πρῆσις는 πέρνημι의 '판매'다. PIE *per-(건네다, 팔다)에서 왔다(Beekes, EDG)."
    },
@@ -23333,7 +23333,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "바람",
     "gloss_en": "wind",
-    "syntax": "[PP [P τὸ] [NP ἄνεμον]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἄνεμον]] 전치사 πρὸς의 지배를 받는다.",
     "background": "바람이다.",
     "etymology": "ἄνεμος는 '바람'이다. PIE *h₂enh₁-(숨 쉬다)에서 왔다. 라틴어 animus, anemometer가 동계다(Beekes, EDG)."
    },
@@ -23461,7 +23461,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "강",
     "gloss_en": "river",
-    "syntax": "[PP [P ἔθνεα] [NP ποταμὸν]] 전치사 ἔθνεα의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP ποταμὸν]] 전치사 παρὰ의 지배를 받는다.",
     "background": "강 이름이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -23506,7 +23506,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "서",
     "gloss_en": "west",
-    "syntax": "[PP [P ἔθνεα] [NP ἑσπέρης]] 전치사 ἔθνεα의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἑσπέρης]] 전치사 πρὸς의 지배를 받는다.",
     "background": "서쪽이다.",
     "etymology": "ἑσπέρη는 '저녁, 서쪽'이다. PIE *we-sperós(저녁)에서 왔다. Hesperus, vesper가 동계다(Beekes, EDG)."
    },
@@ -23595,7 +23595,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P πρῶτον] [NP θαλάσσης]] 전치사 πρῶτον의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP θαλάσσης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "바다에서다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -23606,7 +23606,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "형용사 중성 단수 대격",
     "gloss_kr": "먼저",
     "gloss_en": "first",
-    "syntax": "[VP [ADJUNCT πρῶτον] [HEAD πρῶτον]] πρῶτον에 걸리는 부사적 수식어다.",
+    "syntax": "[AdvP πρῶτον] 서술에 걸리는 부사적 수식어다.",
     "background": "첫 번째다.",
     "etymology": "PIE 최상급 접미사 *-m̥mo- 및 조어형 *pr̥h₁-tó-m̥(영급 *pr̥h₁- '앞, 최선두'에 후두음 *h₁ 포함)에서 유래한 최상급 형용사 형태이다. 동계어로는 산스크리트어 प्रथम(prathamá-, '첫 번째의'), 고대 슬라브어 prĭvŭ('첫 번째') 등 인도유럽어족 전반에 걸쳐 넓게 확인된다. PIE 영급 성절 음소 *r̥가 그리스어에서 vocalization을 거쳐 πρω- 형태로 발달하였으며, 이 과정에서 어간 모음의 장음화와 음운 변화가 일어났다. Beekes(EDG)는 이 어근을 PIE *per-('앞으로')의 영급 확장형으로 분석하며, 현대 그리스어의 πρώτος('첫 번째의') 및 영어의 접두사 proto-(예: prototype) 등에 그 형태적 흔적이 뚜렷이 남아 있다."
    },
@@ -23672,7 +23672,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "이곳",
     "gloss_en": "that",
-    "syntax": "[PP [P ἰόντι] [NP ταύτης]] 전치사 ἰόντι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ταύτης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -23818,7 +23818,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "강",
     "gloss_en": "river",
-    "syntax": "[PP [P οἰκέοντες] [NP ποταμῷ]] 전치사 οἰκέοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ποταμῷ]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "강이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -23991,7 +23991,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP ἐπὶ]] 전치사구를 이끌며 뒤의 ἐπὶ에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사구를 이끌며 뒤의 ἠῶ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -24013,7 +24013,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P μὲν] [NP ἠῶ]] 전치사 μὲν의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -24046,7 +24046,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "날의",
     "gloss_en": "days",
-    "syntax": "[PP [P ὁδοῦ] [NP ἡμέρας]] 전치사 ὁδοῦ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ἡμέρας]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "날이다.",
     "etymology": "PIE 재구형 *h₁eh₁-('낮')에서 파생되었으며, 이는 *h₁es-('빛나다') 어근과 관련이 있다. Beekes(EDG)는 이 단어가 선그리스어 기층 어휘일 가능성을 배제하고 인도유럽어 공통 어근에서 기원했음을 강력히 지지한다. 산스크리트어 áhar('낮')와 고대 영어 dæg('낮')이 동계어 관계에 있다. 현대 그리스어 ἡμέρα로 이어지며, 일상적인 시간 단위로 정착하였다."
    },
@@ -24091,7 +24091,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "강,",
     "gloss_en": "river",
-    "syntax": "[PP [P κατήκοντες] [NP ποταμὸν]] 전치사 κατήκοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ποταμὸν]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "강이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -24191,7 +24191,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "바람",
     "gloss_en": "wind",
-    "syntax": "[PP [P νέμονται] [NP ἄνεμον]] 전치사 νέμονται의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἄνεμον]] 전치사 πρὸς의 지배를 받는다.",
     "background": "바람이다.",
     "etymology": "ἄνεμος는 '바람'이다. PIE *h₂enh₁-(숨 쉬다)에서 왔다. 라틴어 animus, anemometer가 동계다(Beekes, EDG)."
    },
@@ -24235,7 +24235,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "보뤼스테네스",
     "gloss_en": "Borysthenes",
-    "syntax": "[PP [P πλόον] [NP Βορυσθένεα]] 전치사 πλόον의 지배를 받는다.",
+    "syntax": "[PP [P ἀνὰ] [NP Βορυσθένεα]] 전치사 ἀνὰ의 지배를 받는다.",
     "background": "드니프로다.",
     "etymology": "Βορυσθένης는 드니프로 강이다. 이란어로 '넓은 곳'이라 본다."
    },
@@ -24346,7 +24346,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에 걸쳐",
     "gloss_en": "to",
-    "syntax": "[PP [P ἐπὶ] [NP πολλὸν]] 전치사구를 이끌며 뒤의 πολλὸν에 걸린다.",
+    "syntax": "[PP [P ἐπὶ]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
@@ -24407,7 +24407,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "황무지",
     "gloss_en": "desolate",
-    "syntax": "[PP [P οἰκέουσι] [NP ἔρημον]] 전치사 οἰκέουσι의 지배를 받는다.",
+    "syntax": "[PP [P μετὰ] [NP ἔρημον]] 전치사 μετὰ의 지배를 받는다.",
     "background": "황무지다.",
     "etymology": "ἔρημος는 '빈, 황량한'이다. hermit이 여기서 온다. PIE *h₁reh₁-(떨어지다)에 잇는다(Beekes, EDG)."
    },
@@ -24713,7 +24713,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P νέμονται] [NP ἠῶ]] 전치사 νέμονται의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -25014,7 +25014,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "휠라이아.",
     "gloss_en": "Hylaea",
-    "syntax": "[PP [P ψιλή] [NP Ὑλαίης]] 전치사 ψιλή의 지배를 받는다.",
+    "syntax": "[PP [P πλήν] [NP Ὑλαίης]] 전치사 πλήν의 지배를 받는다.",
     "background": "숲 지방이다.",
     "etymology": "Ὑλαίη는 ὕλη의 '숲 지방'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -25102,7 +25102,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P νέμονται] [NP ἠῶ]] 전치사 νέμονται의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -25214,7 +25214,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "강",
     "gloss_en": "river",
-    "syntax": "[PP [P κατατείνουσαν] [NP ποταμὸν]] 전치사 κατατείνουσαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ποταμὸν]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "강 이름이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -25588,7 +25588,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "남",
     "gloss_en": "south",
-    "syntax": "[PP [P κατήκουσι] [NP μεσαμβρίην]] 전치사 κατήκουσι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP μεσαμβρίην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "남쪽이다.",
     "etymology": "μεσημβρία는 μέσος(가운데)와 ἡμέρα(낮)의 합성어다. '한낮', 곧 '남쪽'이다. μέσος는 PIE *medʰyos(가운데)에서 왔다. 라틴어 medius, 영어 middle이 동계어다(Beekes, EDG)."
    },
@@ -25621,7 +25621,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "타우리케,",
     "gloss_en": "Tauric land",
-    "syntax": "[PP [P κατήκουσι] [NP Ταυρικήν]] 전치사 κατήκουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ταυρικήν]] 전치사 ἐς의 지배를 받는다.",
     "background": "지금의 크림이다.",
     "etymology": "Ταυρική는 타우로이족의 땅으로 지금의 크림이다."
    },
@@ -25665,7 +25665,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P κατήκουσι] [NP ἠῶ]] 전치사 κατήκουσι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -25698,7 +25698,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "도랑,",
     "gloss_en": "trench",
-    "syntax": "[PP [P κατήκουσι] [NP τάφρον]] 전치사 κατήκουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπί] [NP τάφρον]] 전치사 ἐπί의 지배를 받는다.",
     "background": "방어용 도랑이다.",
     "etymology": "τάφρος는 '도랑'이다. PIE *dʰembʰ-(파다)에 잇는 설이 있다. epitaph의 taph-와 관련된다(Beekes, EDG)."
    },
@@ -25764,7 +25764,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.gen.m.",
     "gloss_kr": "눈먼 이들",
     "gloss_en": "blind",
-    "syntax": "[PP [P γενόμενοι] [NP τυφλῶν]] 전치사 γενόμενοι의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP τυφλῶν]] 전치사 ἐκ의 지배를 받는다.",
     "background": "눈먼 종이다.",
     "etymology": "τυφλός는 '눈먼'이다. PIE *dʰewbʰ-(흐리다)에서 왔다. deaf, dumb이 동계다(Beekes, EDG)."
    },
@@ -25876,7 +25876,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "교역항,",
     "gloss_en": "trading station",
-    "syntax": "[PP [P κατήκουσι] [NP ἐμπόριον]] 전치사 κατήκουσι의 지배를 받는다.",
+    "syntax": "[NP ἐμπόριον] 전치사의 지배를 받는 말이다.",
     "background": "무역 거점이다.",
     "etymology": "ἐμπόριον은 ἔμπορος의 '교역장'이다. emporium이 여기서 온다. PIE *per-(건너다)에서 왔다(Beekes, EDG)."
    },
@@ -25977,7 +25977,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "강",
     "gloss_en": "river",
-    "syntax": "[PP [P κατήκουσι] [NP ποταμὸν]] 전치사 κατήκουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ποταμὸν]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "강이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -26005,7 +26005,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의 (것)",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP οἰκέουσι]] οἰκέουσι에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -26060,7 +26060,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "바람,",
     "gloss_en": "wind",
-    "syntax": "[PP [P τὰ] [NP ἄνεμον]] 전치사 τὰ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἄνεμον]] 전치사 πρὸς의 지배를 받는다.",
     "background": "바람이다.",
     "etymology": "ἄνεμος는 '바람'이다. PIE *h₂enh₁-(숨 쉬다)에서 왔다. 라틴어 animus, anemometer가 동계다(Beekes, EDG)."
    },
@@ -26522,7 +26522,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "깊은 곳",
     "gloss_en": "inmost recess",
-    "syntax": "[PP [P ἀρξάμενοι] [NP μυχοῦ]] 전치사 ἀρξάμενοι의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP μυχοῦ]] 전치사 ἐκ의 지배를 받는다.",
     "background": "호수의 안쪽 끝이다.",
     "etymology": "μυχός는 '깊숙한 구석'이다. PIE *mewgʰ-(숨기다)에 잇는다(Beekes, EDG)."
    },
@@ -26623,7 +26623,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "바람",
     "gloss_en": "wind",
-    "syntax": "[PP [P νέμονται] [NP ἄνεμον]] 전치사 νέμονται의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἄνεμον]] 전치사 πρὸς의 지배를 받는다.",
     "background": "바람이다.",
     "etymology": "ἄνεμος는 '바람'이다. PIE *h₂enh₁-(숨 쉬다)에서 왔다. 라틴어 animus, anemometer가 동계다(Beekes, EDG)."
    },
@@ -26952,7 +26952,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "북",
     "gloss_en": "north",
-    "syntax": "[PP [P κατύπερθε] [NP βορέην]] 전치사 κατύπερθε의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍'이다. boreal이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -27041,7 +27041,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "길,",
     "gloss_en": "road",
-    "syntax": "[PP [P ἔρημος] [NP ὁδόν]] 전치사 ἔρημος의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP ὁδόν]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "거리다.",
     "etymology": "ὁδός는 '길'이다. PIE *sed-(가다)에서 왔다. method, exodus가 여기서 왔다(Beekes, EDG)."
    },
@@ -27130,7 +27130,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "동풍의",
     "gloss_en": "east wind",
-    "syntax": "[PP [P ἀποκλίνοντι] [NP ἀπηλιώτην]] 전치사 ἀποκλίνοντι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἀπηλιώτην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽에서 부는 바람이다.",
     "etymology": "ἀπηλιώτης는 ἀπό와 ἥλιος의 '해에서 오는 바람'이다. helio-가 동계다(Beekes, EDG)."
    },
@@ -27253,7 +27253,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "사냥.",
     "gloss_en": "of the hunt",
-    "syntax": "[PP [P ζῶσι] [NP θήρης]] 전치사 ζῶσι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP θήρης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "수렵 생활이다.",
     "etymology": "θήρη는 θήρ의 '사냥'이다. PIE *ǵʰwer-(들짐승)에서 왔다. fierce, feral이 동계다(Beekes, EDG)."
    }
@@ -27336,7 +27336,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "곳에",
     "gloss_en": "place",
-    "syntax": "[PP [P κατοικημένοι] [NP τόποισι]] 전치사 κατοικημένοι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP τόποισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "τόπος는 '장소'다. topic, topography가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -27449,7 +27449,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "사냥",
     "gloss_en": "of the hunt",
-    "syntax": "[PP [P ζῶντες] [NP θήρης]] 전치사 ζῶντες의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP θήρης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "사냥이다.",
     "etymology": "θήρη는 θήρ의 '사냥'이다. PIE *ǵʰwer-(들짐승)에서 왔다. fierce, feral이 동계다(Beekes, EDG)."
    },
@@ -27517,7 +27517,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "나무",
     "gloss_en": "tree",
-    "syntax": "[PP [P λοχᾷ] [NP δένδρεον]] 전치사 λοχᾷ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP δένδρεον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "나무다.",
     "etymology": "δένδρον은 '나무'다. rhododendron, tree가 동계다. PIE *deru-(나무)에서 왔다(Beekes, EDG)."
    },
@@ -27618,7 +27618,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "땅;",
     "gloss_en": "place",
-    "syntax": "[PP [P πυκνὰ] [NP χώρην]] 전치사 πυκνὰ의 지배를 받는다.",
+    "syntax": "[PP [P ἀνὰ] [NP χώρην]] 전치사 ἀνὰ의 지배를 받는다.",
     "background": "땅 전체다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -27685,7 +27685,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "배",
     "gloss_en": "belly",
-    "syntax": "[PP [P κεῖσθαι] [NP γαστέρα]] 전치사 κεῖσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP γαστέρα]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "배를 깔고 눕는다.",
     "etymology": "γαστήρ는 '배'다. gastro-가 여기서 온다. PIE *gras-(삼키다)에 잇는다(Beekes, EDG)."
    },
@@ -27853,7 +27853,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "나무,",
     "gloss_en": "tree",
-    "syntax": "[PP [P ἀπίδῃ] [NP δενδρέου]] 전치사 ἀπίδῃ의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP δενδρέου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "나무다.",
     "etymology": "δένδρον은 '나무'다. rhododendron, tree가 동계다. PIE *deru-(나무)에서 왔다(Beekes, EDG)."
    },
@@ -27910,7 +27910,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "말",
     "gloss_en": "horses, cavalry",
-    "syntax": "[PP [P ἐπιβὰς] [NP ἵππον]] 전치사 ἐπιβὰς의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ἵππον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "말이다.",
     "etymology": "PIE 재구형 *m-k'w-os(e-급 어간 *h₁ek̂wos, '말')에서 유래하였으며, Beekes(EDG)와 Chantraine(DELG) 모두 이 재구형을 지지한다. 라틴어 equus, 산스크리트어 áśva-, 고대 아일랜드어 ech가 직접적인 동계어이다. 초기 미케네 그리스어 선형B 문명 토판(Knossos/Pylos)에서는 i-qo 형태(이중모음 및 어두 기식화 이전 단계)로 출토된다. 두번째 어두 기식(rough breathing ἱ-)과 -ππ- 이중자음화는 어두 후두음 *h₁ 및 자음군 *-kw-의 이화 및 접합 과정에서 발생한 음운 변화이다. 현대 언어에서는 영어 hippo- (hippopotamus, hippodrome) 등의 상층 차용 어근으로 흔적이 남아 있다."
    },
@@ -28006,7 +28006,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "이들",
     "gloss_en": "these matters",
-    "syntax": "[PP [P Σκύθαι] [NP τούτων]] 전치사 Σκύθαι의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὲρ] [NP τούτων]] 전치사 ὑπὲρ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -28050,7 +28050,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P ἀποκλίνοντι] [NP ἠῶ]] 전치사 ἀποκλίνοντι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -28140,7 +28140,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m. (Ionic)",
     "gloss_kr": "스퀴타이",
     "gloss_en": "Scythians",
-    "syntax": "[PP [P ἀποστάντες] [NP Σκυθέων]] 전치사 ἀποστάντες의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Σκυθέων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "스퀴타이다.",
     "etymology": "Σκύθης는 스퀴타이 시조다. 이란어 *skuδa-(궁수)로 본다."
    },
@@ -28230,7 +28230,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "곳.",
     "gloss_en": "region",
-    "syntax": "[PP [P ἀπικόμενοι] [NP χῶρον]] 전치사 ἀπικόμενοι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP χῶρον]] 전치사 ἐς의 지배를 받는다.",
     "background": "그 땅이다.",
     "etymology": "χῶρος는 '곳'이다. choro-가 여기서 온다. PIE *ǵʰeh₁-(비다)에 잇는다(Beekes, EDG)."
    }
@@ -28324,7 +28324,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f. (Ionic)",
     "gloss_kr": "땅",
     "gloss_en": "land",
-    "syntax": "[PP [P ἐστὶ] [NP χώρης]] 전치사 ἐστὶ의 지배를 받는다.",
+    "syntax": "[NP χώρης] 전치사의 지배를 받는 말이다.",
     "background": "스퀴타이 사람들이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -28469,7 +28469,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "여기",
     "gloss_en": "this point",
-    "syntax": "[PP [P τὸ] [NP τούτου]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -28733,7 +28733,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "태생",
     "gloss_en": "birth",
-    "syntax": "[PP [P γινόμενοι] [NP γενετῆς]] 전치사 γινόμενοι의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP γενετῆς]] 전치사 ἐκ의 지배를 받는다.",
     "background": "태어날 때다.",
     "etymology": "γενετή는 γίγνομαι의 '태어남'이다. PIE *ǵenh₁-(낳다)에서 왔다. genetic이 동계다(Beekes, EDG)."
    },
@@ -29002,7 +29002,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "나무.",
     "gloss_en": "tree",
-    "syntax": "[PP [P ζῶντες] [NP δενδρέων]] 전치사 ζῶντες의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP δενδρέων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "나무다.",
     "etymology": "δένδρον은 '나무'다. rhododendron, tree가 동계다. PIE *deru-(나무)에서 왔다(Beekes, EDG)."
    }
@@ -29085,7 +29085,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "~한 (것)",
     "gloss_en": "whose",
-    "syntax": "[PP [P ζῶσι] [NP οὗ]] 전치사 ζῶσι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπʼ] [NP οὗ]] 전치사 ἀπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -29141,7 +29141,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "무화과나무",
     "gloss_en": "fig tree",
-    "syntax": "[PP [P δὲ] [NP συκέην]] 전치사 δὲ의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP συκέην]] 전치사 κατὰ의 지배를 받는다.",
     "background": "무화과나무다.",
     "etymology": "συκέη는 σῦκον의 '무화과나무'다. sycophant가 동계다. 지중해 차용어다(Beekes, EDG)."
    },
@@ -29366,7 +29366,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "그것",
     "gloss_en": "he",
-    "syntax": "[PP [P δὲ] [NP αὐτοῦ]] 전치사 δὲ의 지배를 받는다.",
+    "syntax": "[PP [P ἀπʼ] [NP αὐτοῦ]] 전치사 ἀπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -29624,7 +29624,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "찌꺼기로",
     "gloss_en": "lees",
-    "syntax": "[PP [P συντιθεῖσι] [NP τρυγὸς]] 전치사 συντιθεῖσι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τρυγὸς]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "가라앉은 것이다.",
     "etymology": "τρύξ는 '찌꺼기'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -29865,7 +29865,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "나무",
     "gloss_en": "on a tree",
-    "syntax": "[PP [P κατοίκηται] [NP δενδρέῳ]] 전치사 κατοίκηται의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP δενδρέῳ]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "나무다.",
     "etymology": "δένδρον은 '나무'다. rhododendron, tree가 동계다. PIE *deru-(나무)에서 왔다(Beekes, EDG)."
    },
@@ -30262,7 +30262,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m. (Ionic)",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τοῖσι] [NP περιοικέουσι]] περιοικέουσι에 붙는 관사다.",
+    "syntax": "[DP [D τοῖσι]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -30432,7 +30432,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "이들,",
     "gloss_en": "these",
-    "syntax": "[PP [P καταφύγῃ] [NP τούτους]] 전치사 καταφύγῃ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP τούτους]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -30454,7 +30454,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "누구에게도",
     "gloss_en": "no one",
-    "syntax": "[PP [P ἀδικέεται] [NP οὐδενὸς]] 전치사 ἀδικέεται의 지배를 받는다.",
+    "syntax": "[PP [P ὑπʼ] [NP οὐδενὸς]] 전치사 ὑπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "οὐδείς는 οὐδέ와 εἷς의 '하나도 ~ 않은'이다. PIE *sem-(하나)에서 왔다(Beekes, EDG)."
    },
@@ -30539,7 +30539,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~까지",
     "gloss_en": "up to",
-    "syntax": "[PP [P μέχρι] [NP τῶν]] 전치사구를 이끌며 뒤의 τῶν에 걸린다.",
+    "syntax": "[PP [P μέχρι] [NP φαλακρῶν]] 전치사구를 이끌며 뒤의 φαλακρῶν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE *meǵʰ- 계열의 '가까이, ~까지'와 잇는 설명이 있다. 아르메니아어 merj('가까이')가 대표적 비교형이고 그리스어 안의 ἄχρι가 짝이다. 부사에서 속격 지배 전치사로 문법화했다. 현대 그리스어 μέχρι에 그대로 남아 있다(Beekes, EDG s.v. μέχρι)."
    },
@@ -30583,7 +30583,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.gen.m.",
     "gloss_kr": "대머리들",
     "gloss_en": "bald",
-    "syntax": "[PP [P ἐστὶ] [NP φαλακρῶν]] 전치사 ἐστὶ의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP φαλακρῶν]] 전치사 μέχρι의 지배를 받는다.",
     "background": "대머리 부족이다.",
     "etymology": "φαλακρός는 '대머리의'다. PIE *bʰel-(빛나다)에서 왔다. blank, bald가 동계다(Beekes, EDG)."
    },
@@ -30772,7 +30772,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "그들,",
     "gloss_en": "they",
-    "syntax": "[PP [P ἀπικνέονται] [NP αὐτούς]] 전치사 ἀπικνέονται의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP αὐτούς]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -30906,7 +30906,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "교역항",
     "gloss_en": "trading port",
-    "syntax": "[PP [P τῶν] [NP ἐμπορίου]] 전치사 τῶν의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP ἐμπορίου]] 전치사 ἐκ의 지배를 받는다.",
     "background": "교역항이다.",
     "etymology": "ἐμπόριον은 ἔμπορος의 '교역장'이다. emporium이 여기서 온다. PIE *per-(건너다)에서 왔다(Beekes, EDG)."
    },
@@ -30961,7 +30961,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "교역항들;",
     "gloss_en": "trading post",
-    "syntax": "[PP [P τῶν] [NP ἐμπορίων]] 전치사 τῶν의 지배를 받는다.",
+    "syntax": "[NP ἐμπορίων] 전치사의 지배를 받는 말이다.",
     "background": "흑해의 무역항이다.",
     "etymology": "ἐμπόριον은 ἔμπορος의 '교역장'이다. emporium이 여기서 온다. PIE *per-(건너다)에서 왔다(Beekes, EDG)."
    },
@@ -31039,7 +31039,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "그들,",
     "gloss_en": "they",
-    "syntax": "[PP [P ἔλθωσι] [NP αὐτούς]] 전치사 ἔλθωσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP αὐτούς]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -31072,7 +31072,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "명사 남성 복수 속격",
     "gloss_kr": "통역",
     "gloss_en": "interpreters",
-    "syntax": "[PP [P διαπρήσσονται] [NP ἑρμηνέων]] 전치사 διαπρήσσονται의 지배를 받는다.",
+    "syntax": "[PP [P διʼ] [NP ἑρμηνέων]] 전치사 διʼ의 지배를 받는다.",
     "background": "통역이다.",
     "etymology": "ἑρμηνεύς는 '통역'이다. hermeneutics가 여기서 온다. 그리스 이전 말로 본다(Beekes, EDG)."
    },
@@ -31116,7 +31116,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f.",
     "gloss_kr": "언어",
     "gloss_en": "tongue",
-    "syntax": "[PP [P διαπρήσσονται] [NP γλωσσέων]] 전치사 διαπρήσσονται의 지배를 받는다.",
+    "syntax": "[PP [P διʼ] [NP γλωσσέων]] 전치사 διʼ의 지배를 받는다.",
     "background": "일곱 말을 거친다.",
     "etymology": "γλῶσσα는 '혀, 언어'다. glossary, polyglot이 여기서 온다. PIE *glōgʰ-(가시)에 잇는다(Beekes, EDG)."
    },
@@ -31178,7 +31178,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "여기",
     "gloss_en": "these matters",
-    "syntax": "[PP [P γινώσκεται] [NP τούτων]] 전치사 γινώσκεται의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP τούτων]] 전치사 μέχρι의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -31789,7 +31789,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P γινώσκεται] [NP ἠῶ]] 전치사 γινώσκεται의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -31856,7 +31856,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "이세도네스",
     "gloss_en": "Issedones",
-    "syntax": "[PP [P οἰκεόμενον] [NP Ἰσσηδόνων]] 전치사 οἰκεόμενον의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP Ἰσσηδόνων]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "이세도네스족이다.",
     "etymology": "Ἰσσηδόνες는 중앙아시아의 먼 부족이다. 어원은 알려져 있지 않다."
    },
@@ -31934,7 +31934,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "바람",
     "gloss_en": "wind",
-    "syntax": "[PP [P κατύπερθε] [NP ἄνεμον]] 전치사 κατύπερθε의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἄνεμον]] 전치사 πρὸς의 지배를 받는다.",
     "background": "바람이다.",
     "etymology": "ἄνεμος는 '바람'이다. PIE *h₂enh₁-(숨 쉬다)에서 왔다. 라틴어 animus, anemometer가 동계다(Beekes, EDG)."
    },
@@ -33763,7 +33763,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τοῖσι]] 전치사구를 이끌며 뒤의 τοῖσι에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP ὕδωρ]] 전치사구를 이끌며 뒤의 ὕδωρ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -33774,7 +33774,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m. (Ionic)",
     "gloss_kr": "그 (동안)",
     "gloss_en": "the",
-    "syntax": "[PP [P γίνεται] [NP τοῖσι]] 전치사 γίνεται의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP τοῖσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -34032,7 +34032,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "얼음",
     "gloss_en": "ice",
-    "syntax": "[PP [P στρατεύονται] [NP κρυστάλλου]] 전치사 στρατεύονται의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP κρυστάλλου]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "얼음이다.",
     "etymology": "κρύσταλλος는 κρύος의 '얼음'이다. crystal이 여기서 온다. PIE *krews-(얼다)에서 왔다(Beekes, EDG)."
    },
@@ -34507,7 +34507,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.n.",
     "gloss_kr": "지역들",
     "gloss_en": "place",
-    "syntax": "[PP [P τοῖσι] [NP χωρίοισι]] 전치사 τοῖσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP χωρίοισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "지역이다.",
     "etymology": "χωρίον은 χῶρος의 '지역'이다. PIE *ǵʰeh₁-(비다)에 잇는다(Beekes, EDG)."
    },
@@ -34770,7 +34770,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "다른 곳",
     "gloss_en": "in different directions",
-    "syntax": "[PP [P γίνονται] [NP ἄλλῃ]] 전치사 γίνονται의 지배를 받는다.",
+    "syntax": "[NP ἄλλῃ] 전치사의 지배를 받는 말이다.",
     "background": "다른 곳이다.",
     "etymology": "ἄλλος의 여격이 부사로 굳었다. PIE *h₂el-yo-로 라틴어 alius가 동계어다. '다른 길로'가 뜻이다. 영어 allo-와 현대 그리스어 αλλού('다른 곳에')에 남아 있다(Beekes, EDG s.v. ἄλλος)."
    },
@@ -35128,7 +35128,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.dat.f.",
     "gloss_kr": "스퀴티아,",
     "gloss_en": "Scythian",
-    "syntax": "[PP [P νενόμισται] [NP Σκυθικῇ]] 전치사 νενόμισται의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Σκυθικῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "스퀴타이 땅이다.",
     "etymology": "Σκυθικός는 Σκύθης의 '스퀴타이의'다. 이란어 *skuδa-에서 왔다."
    },
@@ -35347,7 +35347,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "다른 곳",
     "gloss_en": "in different directions",
-    "syntax": "[PP [P ἀνέχονται] [NP ἄλλῃ]] 전치사 ἀνέχονται의 지배를 받는다.",
+    "syntax": "[NP ἄλλῃ] 전치사의 지배를 받는 말이다.",
     "background": "다른 곳이다.",
     "etymology": "ἄλλος의 여격이 부사로 굳었다. PIE *h₂el-yo-로 라틴어 alius가 동계어다. '다른 길로'가 뜻이다. 영어 allo-와 현대 그리스어 αλλού('다른 곳에')에 남아 있다(Beekes, EDG s.v. ἄλλος)."
    },
@@ -35391,7 +35391,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "혹한",
     "gloss_en": "frost",
-    "syntax": "[PP [P ἑστεῶτες] [NP κρυμῷ]] 전치사 ἑστεῶτες의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP κρυμῷ]] 전치사 ἐν의 지배를 받는다.",
     "background": "추위다.",
     "etymology": "κρυμός는 '혹한'이다. PIE *krews-(얼다)에서 왔다. crystal이 동계다(Beekes, EDG)."
    },
@@ -35766,7 +35766,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "'오뒷세이아'",
     "gloss_en": "Odyssey",
-    "syntax": "[PP [P ἔπος] [NP Ὀδυσσείῃ]] 전치사 ἔπος의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Ὀδυσσείῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "서사시다.",
     "etymology": "Ὀδύσσεια는 Ὀδυσσεύς의 노래다. odyssey가 여기서 온다(Beekes, EDG)."
    },
@@ -35934,7 +35934,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.n.",
     "gloss_kr": "더운 곳",
     "gloss_en": "hot",
-    "syntax": "[PP [P παραγίνεσθαι] [NP θερμοῖσι]] 전치사 παραγίνεσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP θερμοῖσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "더운 지방이다.",
     "etymology": "θερμός는 '더운'이다. thermo-가 여기서 온다. PIE *gʷʰer-(덥다)에서 왔다. warm이 동계다(Beekes, EDG)."
    },
@@ -36034,7 +36034,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.n.",
     "gloss_kr": "추위",
     "gloss_en": "cold",
-    "syntax": "[PP [P φύειν] [NP ψύχεσι]] 전치사 φύειν의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ψύχεσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "추위다.",
     "etymology": "ψῦχος는 ψύχω의 '추위'다. psychro-가 동계다. PIE *bʰes-(불다)에서 왔다(Beekes, EDG)."
    },
@@ -36442,7 +36442,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f. (Ionic)",
     "gloss_kr": "땅",
     "gloss_en": "country",
-    "syntax": "[PP [P γίνεσθαι] [NP χώρῃ]] 전치사 γίνεσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP χώρῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -36666,7 +36666,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "저주",
     "gloss_en": "curse",
-    "syntax": "[PP [P γίνεσθαι] [NP κατάρης]] 전치사 γίνεσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP κατάρης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "저주 때문이다.",
     "etymology": "κατάρη는 κατά와 ἀρά의 '저주'다. PIE *h₂er-(기도하다)에 잇는다(Beekes, EDG)."
    },
@@ -36863,7 +36863,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.acc.m.",
     "gloss_kr": "이웃 나라들",
     "gloss_en": "neighbouring",
-    "syntax": "[PP [P ἐξελαύνουσι] [NP πλησιοχώρους]] 전치사 ἐξελαύνουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP πλησιοχώρους]] 전치사 ἐς의 지배를 받는다.",
     "background": "이웃이다.",
     "etymology": "πλησιόχωρος는 πλησίος와 χώρα의 '이웃한'이다. PIE *pleh₂-(닿다)에 잇는다(Beekes, EDG)."
    },
@@ -36918,7 +36918,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에서",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τῇ]] 전치사구를 이끌며 뒤의 τῇ에 걸린다.",
+    "syntax": "[PP [P ἐν]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -36951,7 +36951,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "이웃 (나라)",
     "gloss_en": "near",
-    "syntax": "[PP [P ἐπιεῖσι] [NP πέλας]] 전치사 ἐπιεῖσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP πέλας]] 전치사 ἐν의 지배를 받는다.",
     "background": "이웃 땅이다.",
     "etymology": "οἱ πέλας는 '이웃 사람들'이다. PIE *pelh₂-(가까이 가다)에서 왔다(Beekes, EDG)."
    },
@@ -37074,7 +37074,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "뱃속;",
     "gloss_en": "belly, stomach",
-    "syntax": "[PP [P σχῶσι] [NP γαστρί]] 전치사 σχῶσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP γαστρί]] 전치사 ἐν의 지배를 받는다.",
     "background": "뱃속이다.",
     "etymology": "γαστήρ는 '배'다. gastro-가 여기서 온다. PIE *gras-(삼키다)에 잇는다(Beekes, EDG)."
    },
@@ -37158,7 +37158,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "깃털",
     "gloss_en": "feather",
-    "syntax": "[PP [P γνώμην] [NP πτερῶν]] 전치사 γνώμην의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP πτερῶν]] 전치사 περὶ의 지배를 받는다.",
     "background": "깃털이다.",
     "etymology": "πτερόν은 '깃털'이다. PIE *peth₂-(날다)에서 왔다. feather, helicopter가 동계다(Beekes, EDG)."
    },
@@ -37450,7 +37450,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "그것들",
     "gloss_en": "their",
-    "syntax": "[PP [P γνώμην] [NP αὐτῶν]] 전치사 γνώμην의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP αὐτῶν]] 전치사 περὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -37859,7 +37859,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "때문에",
     "gloss_en": "through",
-    "syntax": "[PP [P διὰ] [NP τὸν]] 전치사구를 이끌며 뒤의 τὸν에 걸린다.",
+    "syntax": "[PP [P διὰ] [NP χειμῶνα]] 전치사구를 이끌며 뒤의 χειμῶνα에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 수사 어근 *dwis('둘로, 분리하여', 어근 *dwo- '둘'의 e급/영급 파생)에서 파생된 전치사적 어형 *dwi-a-에서 유래하였다. 라틴어 dis-('분리, 통과'), 산스크리트어 dvis('두 번'), 고대 고지 독일어 zwi-('둘의') 등과 어원적으로 동계이다. 어두 자음군 *dw-가 그리스어 초기 음운 변화를 거쳐 d-(δ-)로 단순화되었으며, '둘 사이를 갈라 통과함'이라는 의미에서 속격을 지배하는 전치사로 통사적 범주 전환이 일어났다; Beekes(EDG)는 이 어근이 수사 '2'에서 나와 '통과'와 '매개'의 의미장으로 분화되었음을 설명한다. 현대 영어의 차용 접두사 dia-(예: diameter '지름') 및 현대 그리스어 전치사 διά에 그 어원이 풍부하게 남아 있다."
    },
@@ -37881,7 +37881,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "겨울",
     "gloss_en": "winter",
-    "syntax": "[PP [P ἀνοίκητα] [NP χειμῶνα]] 전치사 ἀνοίκητα의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP χειμῶνα]] 전치사 διὰ의 지배를 받는다.",
     "background": "겨울이다.",
     "etymology": "χειμών은 '겨울, 폭풍'이다. PIE *ǵʰey-m-(겨울)에서 왔다. hibernate가 동계다(Beekes, EDG)."
    },
@@ -37959,7 +37959,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "북",
     "gloss_en": "north",
-    "syntax": "[PP [P ἀνοίκητα] [NP βορέην]] 전치사 ἀνοίκητα의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍'이다. boreal이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -38205,7 +38205,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의 (것)",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP λέγεται]] λέγεται에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -38257,7 +38257,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "휘페르보레오이",
     "gloss_en": "Hyperboreans",
-    "syntax": "[PP [P ἀνθρώπων] [NP Ὑπερβορέων]] 전치사 ἀνθρώπων의 지배를 받는다.",
+    "syntax": "[NP Ὑπερβορέων] 전치사의 지배를 받는 말이다.",
     "background": "휘페르보레오이족이다.",
     "etymology": "Ὑπερβόρεοι는 ὑπέρ와 βορέης의 '북풍 너머 사람들'이다. hyper-, boreal이 동계다(Beekes, EDG)."
    },
@@ -38647,7 +38647,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "외눈족",
     "gloss_en": "one-eyed",
-    "syntax": "[PP [P λέγουσι] [NP μουνοφθάλμων]] 전치사 λέγουσι의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP μουνοφθάλμων]] 전치사 περὶ의 지배를 받는다.",
     "background": "눈이 하나인 부족이다.",
     "etymology": "μουνόφθαλμος는 μόνος와 ὀφθαλμός의 '외눈의'다. mono-, ophthalmology가 동계다(Beekes, EDG)."
    },
@@ -38726,7 +38726,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "휘페르보레오이",
     "gloss_en": "Hyperboreans",
-    "syntax": "[PP [P εἰρημένα] [NP Ὑπερβορέων]] 전치사 εἰρημένα의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP Ὑπερβορέων]] 전치사 περὶ의 지배를 받는다.",
     "background": "먼 북쪽 사람들이다.",
     "etymology": "Ὑπερβόρεοι는 ὑπέρ와 βορέης의 '북풍 너머 사람들'이다. hyper-, boreal이 동계다(Beekes, EDG)."
    },
@@ -38805,7 +38805,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "'에피고노이',",
     "gloss_en": "Epigoni",
-    "syntax": "[PP [P εἰρημένα] [NP Ἐπιγόνοισι]] 전치사 εἰρημένα의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Ἐπιγόνοισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "서사시 제목이다.",
     "etymology": "Ἐπίγονοι는 '후손들'이라는 서사시 제목이다. epigone이 여기서 온다(Beekes, EDG)."
    },
@@ -38989,7 +38989,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "그들",
     "gloss_en": "their",
-    "syntax": "[PP [P λέγουσι] [NP αὐτῶν]] 전치사 λέγουσι의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP αὐτῶν]] 전치사 περὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -39069,7 +39069,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "짚,",
     "gloss_en": "straw",
-    "syntax": "[PP [P ἐνδεδεμένα] [NP καλάμῃ]] 전치사 ἐνδεδεμένα의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP καλάμῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "밀짚이다.",
     "etymology": "καλάμη는 '짚'이다. PIE *ḱolh₂mos(갈대)에서 왔다. haulm, calamus가 동계다(Beekes, EDG)."
    },
@@ -39102,7 +39102,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "휘페르보레오이",
     "gloss_en": "Hyperboreans",
-    "syntax": "[PP [P φερόμενα] [NP Ὑπερβορέων]] 전치사 φερόμενα의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP Ὑπερβορέων]] 전치사 ἐξ의 지배를 받는다.",
     "background": "휘페르보레오이다.",
     "etymology": "Ὑπερβόρεοι는 ὑπέρ와 βορέης의 '북풍 너머 사람들'이다. hyper-, boreal이 동계다(Beekes, EDG)."
    },
@@ -39148,7 +39148,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "스퀴타이,",
     "gloss_en": "Scythians",
-    "syntax": "[PP [P ἀπικνέεσθαι] [NP Σκύθας]] 전치사 ἀπικνέεσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Σκύθας]] 전치사 ἐς의 지배를 받는다.",
     "background": "스퀴타이 땅이다.",
     "etymology": "Σκύθης는 스퀴타이 시조다. 이란어 *skuδa-(궁수)로 본다."
    },
@@ -39181,7 +39181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m. (Ionic)",
     "gloss_kr": "스퀴타이",
     "gloss_en": "Scythians",
-    "syntax": "[PP [P δεκομένους] [NP Σκυθέων]] 전치사 δεκομένους의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Σκυθέων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "스퀴타이 사람들이다.",
     "etymology": "Σκύθης는 스퀴타이 시조다. 이란어 *skuδa-(궁수)로 본다."
    },
@@ -39304,7 +39304,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "서",
     "gloss_en": "west",
-    "syntax": "[PP [P κομίζειν] [NP ἑσπέρης]] 전치사 κομίζειν의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἑσπέρης]] 전치사 πρὸς의 지배를 받는다.",
     "background": "서쪽이다.",
     "etymology": "ἑσπέρη는 '저녁, 서쪽'이다. PIE *we-sperós(저녁)에서 왔다. Hesperus, vesper가 동계다(Beekes, EDG)."
    },
@@ -39398,7 +39398,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "남",
     "gloss_en": "south",
-    "syntax": "[PP [P προπεμπόμενα] [NP μεσαμβρίην]] 전치사 προπεμπόμενα의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP μεσαμβρίην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "남쪽이다.",
     "etymology": "μεσημβρία는 μέσος(가운데)와 ἡμέρα(낮)의 합성어다. '한낮', 곧 '남쪽'이다. μέσος는 PIE *medʰyos(가운데)에서 왔다. 라틴어 medius, 영어 middle이 동계어다(Beekes, EDG)."
    },
@@ -39488,7 +39488,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "이들",
     "gloss_en": "these matters",
-    "syntax": "[PP [P καταβαίνειν] [NP τούτων]] 전치사 καταβαίνειν의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -39544,7 +39544,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "만",
     "gloss_en": "bosom",
-    "syntax": "[PP [P καταβαίνειν] [NP κόλπον]] 전치사 καταβαίνειν의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP κόλπον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "만이다.",
     "etymology": "κόλπος는 '품, 만'이다. gulf가 여기서 온다. PIE *kʷelp-(둥글게 하다)에서 왔다(Beekes, EDG)."
    },
@@ -39589,7 +39589,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "에우보이아,",
     "gloss_en": "Euboea",
-    "syntax": "[PP [P διαπορεύεσθαι] [NP Εὔβοιαν]] 전치사 διαπορεύεσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Εὔβοιαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "큰 섬이다.",
     "etymology": "Εὔβοια는 εὖ와 βοῦς의 '소가 잘 자라는 땅'이다(Beekes, EDG)."
    },
@@ -39633,7 +39633,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "도시에",
     "gloss_en": "city",
-    "syntax": "[PP [P πέμπειν] [NP πόλιν]] 전치사 πέμπειν의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP πόλιν]] 전치사 ἐς의 지배를 받는다.",
     "background": "도시다.",
     "etymology": "πόλις는 도시와 시민 공동체를 뜻하는 명사다. PIE *tpolH-(요새)에서 왔다. 산스크리트어 púr-, 리투아니아어 pilìs가 동계어다. 영어 politics, police가 여기서 나왔다(Beekes, EDG)."
    },
@@ -39667,7 +39667,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "카뤼스토스,",
     "gloss_en": "Carystus",
-    "syntax": "[PP [P πέμπειν] [NP Καρύστου]] 전치사 πέμπειν의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP Καρύστου]] 전치사 μέχρι의 지배를 받는다.",
     "background": "에우보이아의 도시다.",
     "etymology": "Κάρυστος는 에우보이아 남단의 도시다. 그리스 이전 이름이다."
    },
@@ -39711,7 +39711,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "거기",
     "gloss_en": "that",
-    "syntax": "[PP [P ἐκλιπεῖν] [NP ταύτης]] 전치사 ἐκλιπεῖν의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ταύτης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -39813,7 +39813,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "테노스,",
     "gloss_en": "Tenos",
-    "syntax": "[PP [P κομίζοντας] [NP Τῆνον]] 전치사 κομίζοντας의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Τῆνον]] 전치사 ἐς의 지배를 받는다.",
     "background": "섬이다.",
     "etymology": "Τῆνος는 퀴클라데스의 섬이다. 그리스 이전 이름으로 본다."
    },
@@ -39857,7 +39857,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "델로스.",
     "gloss_en": "Delos",
-    "syntax": "[PP [P κομίζοντας] [NP Δῆλον]] 전치사 κομίζοντας의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Δῆλον]] 전치사 ἐς의 지배를 받는다.",
     "background": "아폴론의 섬이다.",
     "etymology": "Δῆλος는 아폴론의 성지인 섬이다. δῆλος(뚜렷한)와 같은 꼴이다(Beekes, EDG)."
    }
@@ -39975,7 +39975,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "델로스;",
     "gloss_en": "Delos",
-    "syntax": "[PP [P ἀπικνέεσθαι] [NP Δῆλον]] 전치사 ἀπικνέεσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Δῆλον]] 전치사 ἐς의 지배를 받는다.",
     "background": "섬이다.",
     "etymology": "Δῆλος는 아폴론의 성지인 섬이다. δῆλος(뚜렷한)와 같은 꼴이다(Beekes, EDG)."
    },
@@ -40421,7 +40421,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "델로스",
     "gloss_en": "in Delos",
-    "syntax": "[PP [P ἔχοντες] [NP Δήλῳ]] 전치사 ἔχοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Δήλῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "섬이다.",
     "etymology": "Δῆλος는 아폴론의 성지인 섬이다. δῆλος(뚜렷한)와 같은 꼴이다(Beekes, EDG)."
    },
@@ -40710,7 +40710,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "국경들",
     "gloss_en": "boundary",
-    "syntax": "[PP [P φέροντας] [NP οὔρους]] 전치사 φέροντας의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP οὔρους]] 전치사 ἐς의 지배를 받는다.",
     "background": "나라 경계다.",
     "etymology": "οὖρος는 ὅρος의 '경계'다. horizon이 여기서 온다. PIE *werw-(고랑)에 잇는다(Beekes, EDG)."
    },
@@ -40777,7 +40777,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "짚",
     "gloss_en": "straw",
-    "syntax": "[PP [P ἐνδεδεμένα] [NP καλάμῃ]] 전치사 ἐνδεδεμένα의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP καλάμῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "밀짚이다.",
     "etymology": "καλάμη는 '짚'이다. PIE *ḱolh₂mos(갈대)에서 왔다. haulm, calamus가 동계다(Beekes, EDG)."
    },
@@ -40868,7 +40868,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "3rd.pl.gen. (Ionic)",
     "gloss_kr": "자신들",
     "gloss_en": "of their own",
-    "syntax": "[PP [P προπέμπειν] [NP ἑωυτῶν]] 전치사 προπέμπειν의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ἑωυτῶν]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ἕ(3인칭 재귀)와 αὐτός의 융합이다. PIE *swe-('자신')로 라틴어 sē가 동계어다. '자기 자신을'이 뜻이다. 현대 그리스어 εαυτός에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
@@ -40901,7 +40901,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "부족.",
     "gloss_en": "people",
-    "syntax": "[PP [P προπέμπειν] [NP ἔθνος]] 전치사 προπέμπειν의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἔθνος]] 전치사 ἐς의 지배를 받는다.",
     "background": "부족이다.",
     "etymology": "ἔθνος는 '무리, 민족'이다. ethnic이 여기서 온다. PIE *swedʰ-(자기 것)에서 왔다(Beekes, EDG)."
    }
@@ -41009,7 +41009,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "델로스.",
     "gloss_en": "Delos",
-    "syntax": "[PP [P ἀπικνέεσθαι] [NP Δῆλον]] 전치사 ἀπικνέεσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Δῆλον]] 전치사 ἐς의 지배를 받는다.",
     "background": "섬이다.",
     "etymology": "Δῆλος는 아폴론의 성지인 섬이다. δῆλος(뚜렷한)와 같은 꼴이다(Beekes, EDG)."
    },
@@ -41287,7 +41287,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "짚",
     "gloss_en": "straw",
-    "syntax": "[PP [P καλάμης] [NP καλάμης]] 전치사 καλάμης의 지배를 받는다.",
+    "syntax": "[PP [P ἄνευ] [NP καλάμης]] 전치사 ἄνευ의 지배를 받는다.",
     "background": "짚이다.",
     "etymology": "καλάμη는 '짚'이다. PIE *ḱolh₂mos(갈대)에서 왔다. haulm, calamus가 동계다(Beekes, EDG)."
    },
@@ -41517,7 +41517,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "델로스",
     "gloss_en": "in Delos",
-    "syntax": "[PP [P τελευτησάσῃσι] [NP Δήλῳ]] 전치사 τελευτησάσῃσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Δήλῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "섬이다.",
     "etymology": "Δῆλος는 아폴론의 성지인 섬이다. δῆλος(뚜렷한)와 같은 꼴이다(Beekes, EDG)."
    },
@@ -41661,7 +41661,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "혼인",
     "gloss_en": "of the wedding",
-    "syntax": "[PP [P ἀποταμνόμεναι] [NP γάμου]] 전치사 ἀποταμνόμεναι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸ] [NP γάμου]] 전치사 πρὸ의 지배를 받는다.",
     "background": "혼인이다.",
     "etymology": "γάμος는 '혼인'이다. -gamy, bigamy가 여기서 온다. PIE *ǵem-(짝짓다)에서 왔다(Beekes, EDG)."
    },
@@ -41717,7 +41717,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "물렛가락",
     "gloss_en": "spindle",
-    "syntax": "[PP [P εἱλίξασαι] [NP ἄτρακτον]] 전치사 εἱλίξασαι의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP ἄτρακτον]] 전치사 περὶ의 지배를 받는다.",
     "background": "실 감는 막대다.",
     "etymology": "ἄτρακτος는 '물렛가락'이다. atrakto-가 여기서 온다. PIE *terkʷ-(비틀다)에서 왔다. torque가 동계다(Beekes, EDG)."
    },
@@ -41762,7 +41762,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "무덤",
     "gloss_en": "sign, omen",
-    "syntax": "[PP [P τιθεῖσι] [NP σῆμα]] 전치사 τιθεῖσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP σῆμα]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "무덤이다.",
     "etymology": "σῆμα는 '표지, 무덤'이다. semantic이 여기서 온다. PIE *dʰyeh₂-(보다)에 잇는다(Beekes, EDG)."
    },
@@ -41869,7 +41869,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "아르테미시온",
     "gloss_en": "sanctuary of Artemis",
-    "syntax": "[PP [P ἔσω] [NP Ἀρτεμίσιον]] 전치사 ἔσω의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ἀρτεμίσιον]] 전치사 ἐς의 지배를 받는다.",
     "background": "아르테미스 신전이다.",
     "etymology": "Ἀρτεμίσιον은 아르테미스의 신전이다. 여신 이름에서 왔다."
    },
@@ -42025,7 +42025,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "새 풀",
     "gloss_en": "green shoot",
-    "syntax": "[PP [P εἱλίξαντες] [NP χλόην]] 전치사 εἱλίξαντες의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP χλόην]] 전치사 περὶ의 지배를 받는다.",
     "background": "푸른 줄기다.",
     "etymology": "χλόη는 '새 풀'이다. chloro-가 여기서 온다. PIE *ǵʰelh₃-(푸르다, 누렇다)에서 왔다. yellow, gold가 동계다(Beekes, EDG)."
    },
@@ -42137,7 +42137,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "무덤.",
     "gloss_en": "sign, omen",
-    "syntax": "[PP [P τιθεῖσι] [NP σῆμα]] 전치사 τιθεῖσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP σῆμα]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "무덤이다.",
     "etymology": "σῆμα는 '표지, 무덤'이다. semantic이 여기서 온다. PIE *dʰyeh₂-(보다)에 잇는다(Beekes, EDG)."
    }
@@ -42254,7 +42254,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "주민들.",
     "gloss_en": "inhabitant",
-    "syntax": "[PP [P ἔχουσι] [NP οἰκητόρων]] 전치사 ἔχουσι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP οἰκητόρων]] 전치사 πρὸς의 지배를 받는다.",
     "background": "섬 사람들이다.",
     "etymology": "οἰκήτωρ는 οἰκέω의 '주민'이다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
@@ -42432,7 +42432,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "휘페르보레오이,",
     "gloss_en": "Hyperboreans",
-    "syntax": "[PP [P ἐούσας] [NP Ὑπερβορέων]] 전치사 ἐούσας의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP Ὑπερβορέων]] 전치사 ἐξ의 지배를 받는다.",
     "background": "북쪽 끝 부족이다.",
     "etymology": "Ὑπερβόρεοι는 ὑπέρ와 βορέης의 '북풍 너머 사람들'이다. hyper-, boreal이 동계다(Beekes, EDG)."
    },
@@ -42487,7 +42487,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "사람들을",
     "gloss_en": "people",
-    "syntax": "[PP [P πορευομένας] [NP ἀνθρώπους]] 전치사 πορευομένας의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP ἀνθρώπους]] 전치사 κατὰ의 지배를 받는다.",
     "background": "같은 민족들이다.",
     "etymology": "Chantraine(DELG)과 Beekes(EDG)는 이 단어를 확실한 PIE 재구가 어려운 선그리스어(Pre-Greek) 기층 어휘 또는 합성어로 본다. 전통적으로 ἄνω('위로') + τρέπω('향하다') + ὤψ('눈, 얼굴')의 결합으로 보아 '위를 바라보는 존재(인간)'라는 민간어원설이 제기되었으나, 현대 언어학에서는 이를 기층 언어 유산으로 처리한다. 고대 그리스어 내부에서 복수 속격 ἄνθρων 형태를 거쳐 아티카 및 호메로스 방언에서 ἄνθρώπων으로 정착하는 음운론적 형태 교체를 겪었다. 현대 영어의 anthropo- 접두사(anthropology 등) 및 현대 그리스어 ἄνθρωπος(안트로포스, '사람')로 오늘날까지 그 형태와 의미가 면면히 이어지고 있다."
    },
@@ -42533,7 +42533,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "델로스",
     "gloss_en": "Delos",
-    "syntax": "[PP [P ἀπικέσθαι] [NP Δῆλον]] 전치사 ἀπικέσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Δῆλον]] 전치사 ἐς의 지배를 받는다.",
     "background": "섬이다.",
     "etymology": "Δῆλος는 아폴론의 성지인 섬이다. δῆλος(뚜렷한)와 같은 꼴이다(Beekes, EDG)."
    },
@@ -42566,7 +42566,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "휘페로케",
     "gloss_en": "Hyperoche",
-    "syntax": "[PP [P πρότερον] [NP Ὑπερόχης]] 전치사 πρότερον의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ὑπερόχης]] 전치사 ἐς의 지배를 받는다.",
     "background": "처녀 이름이다.",
     "etymology": "Ὑπερόχη는 ὑπερέχω의 '뛰어남'이라는 여자 이름이다(Beekes, EDG)."
    },
@@ -42599,7 +42599,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "라오디케보다.",
     "gloss_en": "Laodice",
-    "syntax": "[PP [P πρότερον] [NP Λαοδίκης]] 전치사 πρότερον의 지배를 받는다.",
+    "syntax": "[NP Λαοδίκης] 전치사의 지배를 받는 말이다.",
     "background": "처녀 이름이다.",
     "etymology": "Λαοδίκη는 λαός와 δίκη의 여자 이름이다(Beekes, EDG)."
    }
@@ -42963,7 +42963,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "3rd.pl.gen. (Ionic)",
     "gloss_kr": "그들;",
     "gloss_en": "of them",
-    "syntax": "[PP [P δεδόσθαι] [NP σφέων]] 전치사 δεδόσθαι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP σφέων]] 전치사 πρὸς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    }
@@ -43103,7 +43103,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "찬가",
     "gloss_en": "hymn",
-    "syntax": "[PP [P ἐπονομαζούσας] [NP ὕμνῳ]] 전치사 ἐπονομαζούσας의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ὕμνῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "신을 기리는 노래다.",
     "etymology": "ὕμνος는 '찬가'다. hymn이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -43203,7 +43203,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "3rd.pl.gen. (Ionic)",
     "gloss_kr": "그들",
     "gloss_en": "of them",
-    "syntax": "[PP [P μαθόντας] [NP σφέων]] 전치사 μαθόντας의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP σφέων]] 전치사 παρὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
@@ -43505,7 +43505,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "뤼키아",
     "gloss_en": "Lycia",
-    "syntax": "[PP [P ἐποίησε] [NP Λυκίης]] 전치사 ἐποίησε의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Λυκίης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "소아시아의 지방이다.",
     "etymology": "Λυκίη는 소아시아 남서부다. 히타이트 문서의 Lukka와 잇는다."
    },
@@ -43562,7 +43562,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "델로스,",
     "gloss_en": "Delos",
-    "syntax": "[PP [P ἀειδομένους] [NP Δήλᾠ]] 전치사 ἀειδομένους의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Δήλᾠ]] 전치사 ἐν의 지배를 받는다.",
     "background": "아폴론의 섬이다.",
     "etymology": "Δῆλος는 아폴론의 성지인 섬이다. δῆλος(뚜렷한)와 같은 꼴이다(Beekes, EDG)."
    }
@@ -43646,7 +43646,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "제단",
     "gloss_en": "at/on the altar",
-    "syntax": "[PP [P καταγιζομένων] [NP βωμῷ]] 전치사 καταγιζομένων의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP βωμῷ]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "제단이다.",
     "etymology": "βωμός는 '제단'이다. βαίνω의 '올라서는 단'이다. PIE *gʷem-에서 왔다(Beekes, EDG)."
    },
@@ -43712,7 +43712,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "무덤",
     "gloss_en": "grave",
-    "syntax": "[PP [P ἀναισιμοῦσθαι] [NP θήκην]] 전치사 ἀναισιμοῦσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP θήκην]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "무덤이다.",
     "etymology": "θήκη는 τίθημι의 '두는 곳'이다. apothecary, theca가 동계다. PIE *dʰeh₁-에서 왔다(Beekes, EDG)."
    },
@@ -43880,7 +43880,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "아르테미시온,",
     "gloss_en": "sanctuary of Artemis",
-    "syntax": "[PP [P ἐστὶ] [NP Ἀρτεμισίου]] 전치사 ἐστὶ의 지배를 받는다.",
+    "syntax": "[NP Ἀρτεμισίου] 전치사의 지배를 받는 말이다.",
     "background": "아르테미스 신전이다.",
     "etymology": "Ἀρτεμίσιον은 아르테미스의 신전이다. 여신 이름에서 왔다."
    },
@@ -43902,7 +43902,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P τετραμμένη] [NP ἠῶ]] 전치사 τετραμμένη의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -44075,7 +44075,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "아바리스",
     "gloss_en": "Abaris",
-    "syntax": "[PP [P λόγον] [NP Ἀβάριος]] 전치사 λόγον의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP Ἀβάριος]] 전치사 περὶ의 지배를 받는다.",
     "background": "전설의 사람이다.",
     "etymology": "Ἄβαρις는 화살을 지니고 다녔다는 전설의 휘페르보레오이 사람이다."
    },
@@ -44233,7 +44233,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "땅",
     "gloss_en": "land",
-    "syntax": "[PP [P περιέφερε] [NP γῆν]] 전치사 περιέφερε의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP γῆν]] 전치사 κατὰ의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "PIE 재구형 *géh₂-('땅')에서 유래하며, 후두음 *h₂의 영향으로 그리스어에서 α로 모음화되었다. Beekes(EDG)는 이 단어가 선그리스어(Pre-Greek) 기층 어휘일 가능성을 배제하지 않으나, 인도유럽어 동계어인 히타이트어 te-e-kán('땅')과의 연관성을 통해 PIE 기원을 지지한다. 고대 그리스어에서 γῆ는 일반적인 '땅'을 의미하며, 현대 그리스어에서도 γη로 이어져 사용된다. 의미적으로는 농경지의 토양에서 신성한 대지 여신으로 그 영역이 확장되었다."
    },
@@ -44600,7 +44600,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "땅",
     "gloss_en": "land",
-    "syntax": "[PP [P Ὠκεανόν] [NP γῆν]] 전치사 Ὠκεανόν의 지배를 받는다.",
+    "syntax": "[NP γῆν] 전치사의 지배를 받는 말이다.",
     "background": "땅이다.",
     "etymology": "PIE 재구형 *géh₂-('땅')에서 유래하며, 후두음 *h₂의 영향으로 그리스어에서 α로 모음화되었다. Beekes(EDG)는 이 단어가 선그리스어(Pre-Greek) 기층 어휘일 가능성을 배제하지 않으나, 인도유럽어 동계어인 히타이트어 te-e-kán('땅')과의 연관성을 통해 PIE 기원을 지지한다. 고대 그리스어에서 γῆ는 일반적인 '땅'을 의미하며, 현대 그리스어에서도 γη로 이어져 사용된다. 의미적으로는 농경지의 토양에서 신성한 대지 여신으로 그 영역이 확장되었다."
    },
@@ -44656,7 +44656,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "컴퍼스,",
     "gloss_en": "compass, lathe",
-    "syntax": "[PP [P κυκλοτερέα] [NP τόρνου]] 전치사 κυκλοτερέα의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τόρνου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "컴퍼스다.",
     "etymology": "τόρνος는 '컴퍼스, 녹로'다. turn이 여기서 온다. PIE *terh₁-(문지르다)에서 왔다(Beekes, EDG)."
    },
@@ -44756,7 +44756,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.dat.m.",
     "gloss_kr": "몇 마디",
     "gloss_en": "few",
-    "syntax": "[PP [P δηλώσω] [NP ὀλίγοισι]] 전치사 δηλώσω의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ὀλίγοισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "짧은 말이다.",
     "etymology": "ὀλίγος는 '적은'이다. PIE *h₃leyg-(부족하다)에서 왔다. oligarchy가 여기서 왔다(Beekes, EDG)."
    },
@@ -44901,7 +44901,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "그림",
     "gloss_en": "drawing",
-    "syntax": "[PP [P ἐστὶ] [NP γραφὴν]] 전치사 ἐστὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP γραφὴν]] 전치사 ἐς의 지배를 받는다.",
     "background": "지도를 그릴 때의 모습이다.",
     "etymology": "γραφή는 γράφω의 '그림, 글'이다. -graphy가 여기서 온다. PIE *gerbʰ-에서 왔다(Beekes, EDG)."
    },
@@ -44997,7 +44997,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다,",
     "gloss_en": "sea",
-    "syntax": "[PP [P κατήκοντες] [NP θάλασσαν]] 전치사 κατήκοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP θάλασσαν]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -45098,7 +45098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "바람",
     "gloss_en": "wind",
-    "syntax": "[PP [P ὑπεροικέουσι] [NP ἄνεμον]] 전치사 ὑπεροικέουσι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἄνεμον]] 전치사 πρὸς의 지배를 받는다.",
     "background": "바람이다.",
     "etymology": "ἄνεμος는 '바람'이다. PIE *h₂enh₁-(숨 쉬다)에서 왔다. 라틴어 animus, anemometer가 동계다(Beekes, EDG)."
    },
@@ -45231,7 +45231,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다,",
     "gloss_en": "sea",
-    "syntax": "[PP [P κατήκοντες] [NP θάλασσαν]] 전치사 κατήκοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP θάλασσαν]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -45253,7 +45253,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὴν] [NP ἐκδιδοῖ]] ἐκδιδοῖ에 붙는 관사다.",
+    "syntax": "[DP [D τὴν]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -45354,7 +45354,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P οἰκέει] [NP θαλάσσης]] 전치사 οἰκέει의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP θαλάσσης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -45376,7 +45376,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다.",
     "gloss_en": "sea",
-    "syntax": "[PP [P οἰκέει] [NP θάλασσαν]] 전치사 οἰκέει의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    }
@@ -45437,7 +45437,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "서",
     "gloss_en": "west",
-    "syntax": "[PP [P ἀκταὶ] [NP ἑσπέρης]] 전치사 ἀκταὶ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἑσπέρης]] 전치사 πρὸς의 지배를 받는다.",
     "background": "서쪽이다.",
     "etymology": "ἑσπέρη는 '저녁, 서쪽'이다. PIE *we-sperós(저녁)에서 왔다. Hesperus, vesper가 동계다(Beekes, EDG)."
    },
@@ -45481,7 +45481,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "그것",
     "gloss_en": "her",
-    "syntax": "[PP [P κατατείνουσι] [NP αὐτῆς]] 전치사 κατατείνουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπʼ] [NP αὐτῆς]] 전치사 ἀπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -45515,7 +45515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다,",
     "gloss_en": "sea",
-    "syntax": "[PP [P κατατείνουσι] [NP θάλασσαν]] 전치사 κατατείνουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -45643,7 +45643,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사구를 이끌며 뒤의 βορέην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -45654,7 +45654,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "북",
     "gloss_en": "north",
-    "syntax": "[PP [P ἑτέρη] [NP βορέην]] 전치사 ἑτέρη의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍'이다. boreal이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -45676,7 +45676,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "파시스",
     "gloss_en": "Phasis",
-    "syntax": "[PP [P ἀρξαμένη] [NP Φάσιος]] 전치사 ἀρξαμένη의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Φάσιος]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "강이다.",
     "etymology": "Φᾶσις는 지금의 리오니 강이다. pheasant가 이 강 이름에서 온다."
    },
@@ -45722,7 +45722,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P παρατέταται] [NP θάλασσαν]] 전치사 παρατέταται의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -45766,7 +45766,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "폰토스",
     "gloss_en": "sea",
-    "syntax": "[PP [P παρατέταται] [NP Πόντον]] 전치사 παρατέταται의 지배를 받는다.",
+    "syntax": "[PP [P παρά] [NP Πόντον]] 전치사 παρά의 지배를 받는다.",
     "background": "흑해다.",
     "etymology": "πόντος는 '바다(길)'다. PIE *pent-(가다)에서 왔다. find, path가 관련된다(Beekes, EDG)."
    },
@@ -45799,7 +45799,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "헬레스폰토스",
     "gloss_en": "Hellespont",
-    "syntax": "[PP [P παρατέταται] [NP Ἑλλήσποντον]] 전치사 παρατέταται의 지배를 받는다.",
+    "syntax": "[NP Ἑλλήσποντον] 전치사의 지배를 받는 말이다.",
     "background": "다르다넬스 해협이다.",
     "etymology": "Ἑλλήσποντος는 '헬레의 바다'다. 지금 다르다넬스 해협이다."
    },
@@ -45821,7 +45821,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "시게이온",
     "gloss_en": "Sigeum",
-    "syntax": "[PP [P παρατέταται] [NP Σιγείου]] 전치사 παρατέταται의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP Σιγείου]] 전치사 μέχρι의 지배를 받는다.",
     "background": "트로이 근처의 곶이다.",
     "etymology": "Σίγειον은 트로아스의 곶이다. σιγή(고요)에 잇는 풀이도 있다."
    },
@@ -45876,7 +45876,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP νότου]] 전치사구를 이끌며 뒤의 νότου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -45887,7 +45887,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "남",
     "gloss_en": "south wind",
-    "syntax": "[PP [P τὰ] [NP νότου]] 전치사 τὰ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP νότου]] 전치사 πρὸς의 지배를 받는다.",
     "background": "남쪽이다.",
     "etymology": "νότος는 '남풍, 남쪽'이다. PIE *(s)neh₂-(흐르다, 젖다)에서 왔다. natation이 동계다(Beekes, EDG)."
    },
@@ -45942,7 +45942,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~에서",
     "gloss_en": "from",
-    "syntax": "[PP [P ἀπὸ] [NP τοῦ]] 전치사구를 이끌며 뒤의 τοῦ에 걸린다.",
+    "syntax": "[PP [P ἀπὸ] [NP Μυριανδικοῦ]] 전치사구를 이끌며 뒤의 Μυριανδικοῦ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
@@ -45975,7 +45975,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "만에서",
     "gloss_en": "gulf",
-    "syntax": "[PP [P τείνει] [NP κόλπου]] 전치사 τείνει의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP κόλπου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "시리아의 만이다.",
     "etymology": "κόλπος는 '품, 만'이다. gulf가 여기서 온다. PIE *kʷelp-(둥글게 하다)에서 왔다(Beekes, EDG)."
    },
@@ -46008,7 +46008,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "포이니케",
     "gloss_en": "Phoenicia",
-    "syntax": "[PP [P κειμένου] [NP Φοινίκῃ]] 전치사 κειμένου의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP Φοινίκῃ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "페니키아다.",
     "etymology": "Φοινίκη는 φοῖνιξ(자주색)에 잇는 페니키아다(Beekes, EDG)."
    },
@@ -46065,7 +46065,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P τείνει] [NP θάλασσαν]] 전치사 τείνει의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -46098,7 +46098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "곶.",
     "gloss_en": "cape",
-    "syntax": "[PP [P τείνει] [NP ἄκρης]] 전치사 τείνει의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP ἄκρης]] 전치사 μέχρι의 지배를 받는다.",
     "background": "곶이다.",
     "etymology": "ἄκρη는 '끝, 곶'이다. PIE *h₂eḱ-(뾰족한)에서 왔다. acro-가 여기서 왔다(Beekes, EDG)."
    },
@@ -46154,7 +46154,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "곶",
     "gloss_en": "headland, shore",
-    "syntax": "[PP [P οἰκέει] [NP ἀκτῇ]] 전치사 οἰκέει의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ἀκτῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "곶이다.",
     "etymology": "ἀκτή는 '곶, 해안'이다. Actium, Attica와 관련된다. PIE *h₂eḱ-(뾰족하다)에 잇는다(Beekes, EDG)."
    },
@@ -46347,7 +46347,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m. (Ionic)",
     "gloss_kr": "페르시아인",
     "gloss_en": "of the Persians",
-    "syntax": "[PP [P ἀρξαμένη] [NP Περσέων]] 전치사 ἀρξαμένη의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Περσέων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "페르시아인이다.",
     "etymology": "Πέρσης는 페르시아 사람이다. 고대 페르시아어 Pārsa에서 왔다."
    },
@@ -46415,7 +46415,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다,",
     "gloss_en": "sea",
-    "syntax": "[PP [P παρατέταται] [NP θάλασσαν]] 전치사 παρατέταται의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -46481,7 +46481,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "거기",
     "gloss_en": "that",
-    "syntax": "[PP [P ἐκδεκομένη] [NP ταύτης]] 전치사 ἐκδεκομένη의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ταύτης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -46548,7 +46548,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "아시리아",
     "gloss_en": "Assyria",
-    "syntax": "[PP [P Ἀραβίη] [NP Ἀσσυρίης]] 전치사 Ἀραβίη의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Ἀσσυρίης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "아시리아다.",
     "etymology": "Ἀσσυρία은(는) 아시리아 땅이다. 아카드어 Aššur에서 왔다."
    },
@@ -46693,7 +46693,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "만",
     "gloss_en": "bosom",
-    "syntax": "[PP [P λήγει] [NP κόλπον]] 전치사 λήγει의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP κόλπον]] 전치사 ἐς의 지배를 받는다.",
     "background": "만이다.",
     "etymology": "κόλπος는 '품, 만'이다. gulf가 여기서 온다. PIE *kʷelp-(둥글게 하다)에서 왔다(Beekes, EDG)."
    },
@@ -46726,7 +46726,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὸν]] 전치사구를 이끌며 뒤의 τὸν에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Νείλου]] 전치사구를 이끌며 뒤의 Νείλου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -46737,7 +46737,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "~한 (곳)",
     "gloss_en": "the",
-    "syntax": "[PP [P ἐσήγαγε] [NP τὸν]] 전치사 ἐσήγαγε의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP τὸν]] 전치사 ἐς의 지배를 받는다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -46781,7 +46781,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "나일",
     "gloss_en": "Nile",
-    "syntax": "[PP [P ἐσήγαγε] [NP Νείλου]] 전치사 ἐσήγαγε의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Νείλου]] 전치사 ἐκ의 지배를 받는다.",
     "background": "이집트의 강이다.",
     "etymology": "Νεῖλος는 나일 강이다. 셈어 nahal(강)에 잇기도 한다."
    },
@@ -46876,7 +46876,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m. (Ionic)",
     "gloss_kr": "페르시아인",
     "gloss_en": "of the Persians",
-    "syntax": "[PP [P νυν] [NP Περσέων]] 전치사 νυν의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Περσέων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "페르시아인이다.",
     "etymology": "Πέρσης는 페르시아 사람이다. 고대 페르시아어 Pārsa에서 왔다."
    },
@@ -46976,7 +46976,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "페니키아",
     "gloss_en": "of Phoenicia",
-    "syntax": "[PP [P τὸ] [NP Φοινίκης]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Φοινίκης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "페니키아다.",
     "etymology": "Φοινίκη는 φοῖνιξ(자주색)에 잇는 페니키아다(Beekes, EDG)."
    },
@@ -47032,7 +47032,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P παρήκει] [NP θαλάσσης]] 전치사 παρήκει의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP θαλάσσης]] 전치사 διὰ의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -47098,7 +47098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "시리아",
     "gloss_en": "Syria",
-    "syntax": "[PP [P παρήκει] [NP Συρίην]] 전치사 παρήκει의 지배를 받는다.",
+    "syntax": "[PP [P παρά] [NP Συρίην]] 전치사 παρά의 지배를 받는다.",
     "background": "지중해 동안 지역이다.",
     "etymology": "Συρίη는 Ἀσσυρίη가 줄어든 이름이다. 아카드어 Aššur에서 왔다."
    },
@@ -47153,7 +47153,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에서",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -47187,7 +47187,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τῇ]] 전치사구를 이끌며 뒤의 τῇ에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP τρία]] 전치사구를 이끌며 뒤의 τρία에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -47198,7 +47198,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "그것 (안)",
     "gloss_en": "to the",
-    "syntax": "[PP [P ἐστὶ] [NP τῇ]] 전치사 ἐστὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP τῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -47326,7 +47326,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "서",
     "gloss_en": "west",
-    "syntax": "[PP [P ἔχοντα] [NP ἑσπέρην]] 전치사 ἔχοντα의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἑσπέρην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "서쪽이다.",
     "etymology": "PIE *wekʷsperos('저녁')에서 왔다. 라틴어 vesper, 리투아니아어 vãkaras가 동계어다. '저녁, 서방'이 뜻이다. 영어 vespers·Hesperus와 현대 그리스어 εσπέρα에 남아 있다(Beekes, EDG s.v. ἕσπερος)."
    },
@@ -47504,7 +47504,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사구를 이끌며 뒤의 ἠῶ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -47515,7 +47515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P τὰ] [NP ἠῶ]] 전치사 τὰ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -47649,7 +47649,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "북",
     "gloss_en": "of the North Wind",
-    "syntax": "[PP [P παρήκει] [NP βορέω]] 전치사 παρήκει의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέω]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍, 북쪽'이다. PIE *gʷerH-(산)에 잇는 설이 있다. boreal이 여기서 온다(Beekes, EDG)."
    },
@@ -47782,7 +47782,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "해",
     "gloss_en": "sun",
-    "syntax": "[PP [P ῥέων] [NP ἥλιον]] 전치사 ῥέων의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἥλιον]] 전치사 πρὸς의 지배를 받는다.",
     "background": "태양이다.",
     "etymology": "ἥλιος는 '태양'이다. PIE *seh₂wel-에서 왔다. 라틴어 sol, 영어 sun이 동계어고 helium이 여기서 왔다(Beekes, EDG)."
    },
@@ -47844,7 +47844,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.gen.f.",
     "gloss_kr": "인도",
     "gloss_en": "Indian",
-    "syntax": "[PP [P οἰκέεται] [NP Ἰνδικῆς]] 전치사 οἰκέεται의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP Ἰνδικῆς]] 전치사 μέχρι의 지배를 받는다.",
     "background": "인더스 강 지역이다.",
     "etymology": "Ἰνδική는 인더스 강의 땅이다. 산스크리트 sindhu(강)에서 페르시아어를 거쳐 왔다."
    },
@@ -47911,7 +47911,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "이곳",
     "gloss_en": "that",
-    "syntax": "[PP [P ἤδη] [NP ταύτης]] 전치사 ἤδη의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ταύτης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -47955,7 +47955,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사구를 이끌며 뒤의 ἠῶ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -47977,7 +47977,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동,",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P τὸ] [NP ἠῶ]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -48218,7 +48218,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "곶",
     "gloss_en": "headland, shore",
-    "syntax": "[PP [P ἐστί] [NP ἀκτῇ]] 전치사 ἐστί의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ἀκτῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "곶이다.",
     "etymology": "ἀκτή는 '곶, 해안'이다. Actium, Attica와 관련된다. PIE *h₂eḱ-(뾰족하다)에 잇는다(Beekes, EDG)."
    },
@@ -48285,7 +48285,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "이집트",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P ἐκδέκεται] [NP Αἰγύπτου]] 전치사 ἐκδέκεται의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Αἰγύπτου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 이집트다. 이집트어 ḥwt-kꜣ-ptḥ(프타 신전)에서 왔다."
    },
@@ -48363,7 +48363,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "이집트",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P στεινή] [NP Αἴγυπτον]] 전치사 στεινή의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP Αἴγυπτον]] 전치사 κατὰ의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 이집트다. 이집트어 ḥwt-kꜣ-ptḥ(프타 신전)에서 왔다."
    },
@@ -48474,7 +48474,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P δέκα] [NP θαλάσσης]] 전치사 δέκα의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP θαλάσσης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -48518,7 +48518,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다까지",
     "gloss_en": "sea",
-    "syntax": "[PP [P δέκα] [NP θάλασσαν]] 전치사 δέκα의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -48685,7 +48685,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "좁은 곳",
     "gloss_en": "narrow part",
-    "syntax": "[PP [P τυγχάνει] [NP στεινοῦ]] 전치사 τυγχάνει의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP στεινοῦ]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "지협이다.",
     "etymology": "στεινόν은 στενός의 '좁은 곳'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -49073,7 +49073,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "둘 다",
     "gloss_en": "both",
-    "syntax": "[PP [P παρήκει] [NP ἀμφοτέρας]] 전치사 παρήκει의 지배를 받는다.",
+    "syntax": "[PP [P παρʼ] [NP ἀμφοτέρας]] 전치사 παρʼ의 지배를 받는다.",
     "background": "두 대륙이다.",
     "etymology": "ἀμφότερος는 ἄμφω의 '둘 다'다. PIE *h₂mbʰi-(양쪽)에서 왔다. ambi-가 동계다(Beekes, EDG)."
    },
@@ -49140,7 +49140,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "postpositive prep. + gen.",
     "gloss_kr": "~에 관해",
     "gloss_en": "about",
-    "syntax": "[PP [P πέρι] [NP δὲ]] 전치사구를 이끌며 뒤의 δὲ에 걸린다.",
+    "syntax": "[PP [P πέρι] [NP μοι]] 전치사구를 이끌며 뒤의 μοι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
@@ -49360,7 +49360,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "아시아",
     "gloss_en": "Asia",
-    "syntax": "[PP [P οὐρίζει] [NP Ἀσίην]] 전치사 οὐρίζει의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP Ἀσίην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "아시아다.",
     "etymology": "Ἀσίη는 아시아다. 히타이트 문헌의 Assuwa에서 왔다고 본다. 원래 소아시아 서부를 가리켰다."
    },
@@ -49585,7 +49585,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "나일",
     "gloss_en": "Nile",
-    "syntax": "[PP [P διέχουσαν] [NP Νείλου]] 전치사 διέχουσαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Νείλου]] 전치사 ἐκ의 지배를 받는다.",
     "background": "나일 강이다.",
     "etymology": "Νεῖλος는 나일 강이다. 셈어 nahal(강)에 잇기도 한다."
    },
@@ -49641,7 +49641,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "만,",
     "gloss_en": "bosom",
-    "syntax": "[PP [P διέχουσαν] [NP κόλπον]] 전치사 διέχουσαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP κόλπον]] 전치사 ἐς의 지배를 받는다.",
     "background": "만이다.",
     "etymology": "κόλπος는 '품, 만'이다. gulf가 여기서 온다. PIE *kʷelp-(둥글게 하다)에서 왔다(Beekes, EDG)."
    },
@@ -49709,7 +49709,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ὀπίσω]] 전치사구를 이끌며 뒤의 ὀπίσω에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Ἡρακλέων]] 전치사구를 이끌며 뒤의 Ἡρακλέων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -49764,7 +49764,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f.",
     "gloss_kr": "기둥들",
     "gloss_en": "pillar",
-    "syntax": "[PP [P ἐκπλέειν] [NP στηλέων]] 전치사 ἐκπλέειν의 지배를 받는다.",
+    "syntax": "[PP [P διʼ] [NP στηλέων]] 전치사 διʼ의 지배를 받는다.",
     "background": "지브롤터 해협이다.",
     "etymology": "στήλη는 '돌기둥'이다. stele가 여기서 온다. PIE *stel-(세우다)에서 왔다(Beekes, EDG)."
    },
@@ -49831,7 +49831,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P ἕως] [NP θάλασσαν]] 전치사 ἕως의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -49875,7 +49875,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "이집트",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P ἀπικνέεσθαι] [NP Αἴγυπτον]] 전치사 ἀπικνέεσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사 ἐς의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 이집트다. 이집트어 ḥwt-kꜣ-ptḥ(프타 신전)에서 왔다."
    },
@@ -49982,7 +49982,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P ὁρμηθέντες] [NP θαλάσσης]] 전치사 ὁρμηθέντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP θαλάσσης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -50451,7 +50451,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "이집트.",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P ἀπίκοντο] [NP Αἴγυπτον]] 전치사 ἀπίκοντο의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사 ἐς의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 이집트다. 이집트어 ḥwt-kꜣ-ptḥ(프타 신전)에서 왔다."
    },
@@ -50674,7 +50674,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "오른쪽.",
     "gloss_en": "right side",
-    "syntax": "[PP [P ἔσχον] [NP δεξιά]] 전치사 ἔσχον의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP δεξιά]] 전치사 ἐς의 지배를 받는다.",
     "background": "남반구에서 해가 북쪽에 있다.",
     "etymology": "δεξιός는 '오른쪽의'다. PIE *deḱs-(오른쪽)에서 왔다. dexterity가 동계다(Beekes, EDG)."
    }
@@ -50780,7 +50780,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.nom.m.",
     "gloss_kr": "카르타고인이",
     "gloss_en": "Carthaginian",
-    "syntax": "[PP [P ἐγνώσθη] [NP Καρχηδόνιοι]] 전치사 ἐγνώσθη의 지배를 받는다.",
+    "syntax": "[PP [P μετὰ] [NP Καρχηδόνιοι]] 전치사 μετὰ의 지배를 받는다.",
     "background": "카르타고 사람이다.",
     "etymology": "Καρχηδόνιος는 카르타고 사람이다. 페니키아어 Qart-ḥadašt(새 도시)에서 왔다."
    },
@@ -50959,7 +50959,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "이 (일)",
     "gloss_en": "this",
-    "syntax": "[PP [P πεμφθείς] [NP τοῦτο]] 전치사 πεμφθείς의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP τοῦτο]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -51357,7 +51357,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "죄목",
     "gloss_en": "charge",
-    "syntax": "[PP [P ἀνασκολοπιεῖσθαι] [NP αἰτίην]] 전치사 ἀνασκολοπιεῖσθαι의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP αἰτίην]] 전치사 διὰ의 지배를 받는다.",
     "background": "죄목이다.",
     "etymology": "αἰτίη는 '까닭'이다. PIE *h₂eyt-(몫)에서 왔다. etiology가 여기서 온다(Beekes, EDG)."
    },
@@ -51391,7 +51391,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "크세르크세스",
     "gloss_en": "Xerxes",
-    "syntax": "[PP [P ἀνασκολοπιεῖσθαι] [NP Ξέρξεω]] 전치사 ἀνασκολοπιεῖσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP Ξέρξεω]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "페르시아 왕이다.",
     "etymology": "Ξέρξης는 페르시아 왕이다. 고대 페르시아어 Xšayāršā(영웅들의 왕)에서 왔다."
    },
@@ -51779,7 +51779,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "만.",
     "gloss_en": "bosom",
-    "syntax": "[PP [P ἀπίκηται] [NP κόλπον]] 전치사 ἀπίκηται의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP κόλπον]] 전치사 ἐς의 지배를 받는다.",
     "background": "만이다.",
     "etymology": "κόλπος는 '품, 만'이다. gulf가 여기서 온다. PIE *kʷelp-(둥글게 하다)에서 왔다(Beekes, EDG)."
    },
@@ -51835,7 +51835,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.n. (Ionic)",
     "gloss_kr": "이것,",
     "gloss_en": "to these",
-    "syntax": "[PP [P ἔπλεε] [NP τούτοισι]] 전치사 ἔπλεε의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP τούτοισι]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -51891,7 +51891,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "이집트",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P ἀπικόμενος] [NP Αἴγυπτον]] 전치사 ἀπικόμενος의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사 ἐς의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 이집트다. 이집트어 ḥwt-kꜣ-ptḥ(프타 신전)에서 왔다."
    },
@@ -51980,7 +51980,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "그들",
     "gloss_en": "these matters",
-    "syntax": "[PP [P λαβὼν] [NP τούτων]] 전치사 λαβὼν의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP τούτων]] 전치사 παρὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -52025,7 +52025,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "기둥들;",
     "gloss_en": "pillars, stelae",
-    "syntax": "[PP [P ἔπλεε] [NP στήλας]] 전치사 ἔπλεε의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP στήλας]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "기둥이다.",
     "etymology": "στήλη는 '돌기둥'이다. stele가 여기서 온다. PIE *stel-(세우다)에서 왔다(Beekes, EDG)."
    }
@@ -52200,7 +52200,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "남;",
     "gloss_en": "south",
-    "syntax": "[PP [P ἔπλεε] [NP μεσαμβρίην]] 전치사 ἔπλεε의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP μεσαμβρίην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "남쪽이다.",
     "etymology": "μεσημβρία는 μέσος(가운데)와 ἡμέρα(낮)의 합성어다. '한낮', 곧 '남쪽'이다. μέσος는 PIE *medʰyos(가운데)에서 왔다. 라틴어 medius, 영어 middle이 동계어다(Beekes, EDG)."
    },
@@ -52278,7 +52278,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "달,",
     "gloss_en": "month",
-    "syntax": "[PP [P περήσας] [NP μησί]] 전치사 περήσας의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP μησί]] 전치사 ἐν의 지배를 받는다.",
     "background": "달이다.",
     "etymology": "μήν은 '달'이다. PIE *meh₁n̥s(달)에서 왔다. month, moon, menses가 동계다(Beekes, EDG)."
    },
@@ -52391,7 +52391,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "이집트.",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P ἀπέπλεε] [NP Αἴγυπτον]] 전치사 ἀπέπλεε의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사 ἐς의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 이집트다. 이집트어 ḥwt-kꜣ-ptḥ(프타 신전)에서 왔다."
    }
@@ -52430,7 +52430,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "그곳",
     "gloss_en": "that",
-    "syntax": "[PP [P ἔλεγε] [NP ταύτης]] 전치사 ἔλεγε의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP ταύτης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -52464,7 +52464,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "왕",
     "gloss_en": "king",
-    "syntax": "[PP [P ἀπικόμενος] [NP βασιλέα]] 전치사 ἀπικόμενος의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP βασιλέα]] 전치사 παρὰ의 지배를 받는다.",
     "background": "왕이다.",
     "etymology": "어원이 명확히 밝혀지지 않은 선그리스어(Pre-Greek) 차용어 기층 어휘로 분류된다. 미케네 선형B 문자 텍스트(PY Jn 431)에서 qa-si-re-u 형태(지역 제철 조합의 장 또는 지방 소군주)로 선구적 확인이 이루어진다. 비-인도유럽어족 기원 어근 *-eu- 명사 형성 접미사가 결합한 구조로, 음운적으로 호메로스 방언 특유의 장모음 대격 어미 -ῆα(아티카 방언의 -έα에 대응)가 보전되었다. Beekes(EDG)는 이 단어가 미케네 상층부 파괴 이후 왕권 체제 재편 과정에서 의미가 격상된 비-인도유럽계 기층 어휘임을 강조하며 Frisk(GEW)의 종래 PIE 재구 시도를 정면으로 비판한다."
    },
@@ -52656,7 +52656,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "배,",
     "gloss_en": "ship",
-    "syntax": "[PP [P καταγοίατο] [NP νηὶ]] 전치사 καταγοίατο의 지배를 받는다.",
+    "syntax": "[NP νηὶ] 전치사의 지배를 받는 말이다.",
     "background": "배다.",
     "etymology": "νηῦς는 '배'다. nautical이 동계다. PIE *neh₂u-(배)에서 왔다. navy, nave가 동계다(Beekes, EDG)."
    },
@@ -52701,7 +52701,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "중성 주격 복수",
     "gloss_kr": "산",
     "gloss_en": "mountains",
-    "syntax": "[PP [P φεύγεσκον] [NP ὄρεα]] 전치사 φεύγεσκον의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ὄρεα]] 전치사 πρὸς의 지배를 받는다.",
     "background": "산이다.",
     "etymology": "ὄρος는 '산'이다. oro-가 여기서 온다. PIE *h₃er-(솟다)에서 왔다(Beekes, EDG)."
    },
@@ -52847,7 +52847,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f. (Ionic)",
     "gloss_kr": "그것들",
     "gloss_en": "of them",
-    "syntax": "[PP [P βρωτὰ] [NP αὐτέων]] 전치사 βρωτὰ의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP αὐτέων]] 전치사 ἐξ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -53389,7 +53389,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "사모스,",
     "gloss_en": "Samos",
-    "syntax": "[PP [P ἀπέδρη] [NP Σάμον]] 전치사 ἀπέδρη의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Σάμον]] 전치사 ἐς의 지배를 받는다.",
     "background": "이오니아의 섬이다.",
     "etymology": "Σάμος는 이오니아의 섬이다. 옛말 '높은 곳'으로 본다."
    },
@@ -53900,7 +53900,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P τῇ] [NP θάλασσαν]] 전치사 τῇ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -54242,7 +54242,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "강",
     "gloss_en": "river",
-    "syntax": "[PP [P ἔπλεον] [NP ποταμὸν]] 전치사 ἔπλεον의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP ποταμὸν]] 전치사 κατὰ의 지배를 받는다.",
     "background": "강이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -54264,7 +54264,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P ἔπλεον] [NP ἠῶ]] 전치사 ἔπλεον의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -54330,7 +54330,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다,",
     "gloss_en": "sea",
-    "syntax": "[PP [P ἔπλεον] [NP θάλασσαν]] 전치사 ἔπλεον의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -54352,7 +54352,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P πλέοντες] [NP θαλάσσης]] 전치사 πλέοντες의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP θαλάσσης]] 전치사 διὰ의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -54385,7 +54385,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "서",
     "gloss_en": "west",
-    "syntax": "[PP [P πλέοντες] [NP ἑσπέρην]] 전치사 πλέοντες의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἑσπέρην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "서쪽이다.",
     "etymology": "PIE *wekʷsperos('저녁')에서 왔다. 라틴어 vesper, 리투아니아어 vãkaras가 동계어다. '저녁, 서방'이 뜻이다. 영어 vespers·Hesperus와 현대 그리스어 εσπέρα에 남아 있다(Beekes, EDG s.v. ἕσπερος)."
    },
@@ -54475,7 +54475,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "곳,",
     "gloss_en": "region",
-    "syntax": "[PP [P ἀπικνέονται] [NP χῶρον]] 전치사 ἀπικνέονται의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP χῶρον]] 전치사 ἐς의 지배를 받는다.",
     "background": "곳이다.",
     "etymology": "χῶρος는 '곳'이다. choro-가 여기서 온다. PIE *ǵʰeh₁-(비다)에 잇는다(Beekes, EDG)."
    },
@@ -54552,7 +54552,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~한",
     "gloss_en": "the",
-    "syntax": "[DP [D τοὺς] [NP εἶπα]] εἶπα에 붙는 관사다.",
+    "syntax": "[DP [D τοὺς]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -54649,7 +54649,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "이들이",
     "gloss_en": "these",
-    "syntax": "[PP [P κατεστρέψατο] [NP τούτους]] 전치사 κατεστρέψατο의 지배를 받는다.",
+    "syntax": "[PP [P μετὰ] [NP τούτους]] 전치사 μετὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -54850,7 +54850,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "해",
     "gloss_en": "sun",
-    "syntax": "[PP [P ἀνίσχοντα] [NP ἥλιον]] 전치사 ἀνίσχοντα의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἥλιον]] 전치사 πρὸς의 지배를 받는다.",
     "background": "태양이다.",
     "etymology": "ἥλιος는 '태양'이다. PIE *seh₂wel-에서 왔다. 라틴어 sol, 영어 sun이 동계어고 helium이 여기서 왔다(Beekes, EDG)."
    },
@@ -55081,7 +55081,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "해",
     "gloss_en": "sun",
-    "syntax": "[PP [P γινωσκομένη] [NP ἥλιον]] 전치사 γινωσκομένη의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἥλιον]] 전치사 πρὸς의 지배를 받는다.",
     "background": "태양이다.",
     "etymology": "ἥλιος는 '태양'이다. PIE *seh₂wel-에서 왔다. 라틴어 sol, 영어 sun이 동계어고 helium이 여기서 왔다(Beekes, EDG)."
    },
@@ -55126,7 +55126,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사구를 이끌며 뒤의 βορέην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -55137,7 +55137,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "북,",
     "gloss_en": "north",
-    "syntax": "[PP [P γινωσκομένη] [NP βορέην]] 전치사 γινωσκομένη의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍'이다. boreal이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -55216,7 +55216,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen. (elided)",
     "gloss_kr": "~을 따라",
     "gloss_en": "from",
-    "syntax": "[PP [P παρʼ] [NP παρʼ]] 전치사구를 이끌며 뒤의 παρʼ에 걸린다.",
+    "syntax": "[PP [P παρʼ] [NP ἀμφοτέρας]] 전치사구를 이끌며 뒤의 ἀμφοτέρας에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -55227,7 +55227,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "둘 다",
     "gloss_en": "both",
-    "syntax": "[PP [P παρήκουσα] [NP ἀμφοτέρας]] 전치사 παρήκουσα의 지배를 받는다.",
+    "syntax": "[PP [P παρʼ] [NP ἀμφοτέρας]] 전치사 παρʼ의 지배를 받는다.",
     "background": "둘 다다.",
     "etymology": "ἀμφότερος는 ἄμφω의 '둘 다'다. PIE *h₂mbʰi-(양쪽)에서 왔다. ambi-가 동계다(Beekes, EDG)."
    },
@@ -55302,7 +55302,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m. (Ionic)",
     "gloss_kr": "무엇",
     "gloss_en": "whom",
-    "syntax": "[PP [P συμβαλέσθαι] [NP ὅτευ]] 전치사 συμβαλέσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP ὅτευ]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ὅστις는 ὅς와 τις의 '누구든'이다. PIE *yo-와 *kʷis에서 왔다(Beekes, EDG)."
    },
@@ -55866,7 +55866,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "리뷔아",
     "gloss_en": "of Libya",
-    "syntax": "[PP [P Λιβύη] [NP Λιβύης]] 전치사 Λιβύη의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP Λιβύης]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "아프리카다.",
     "etymology": "Λιβύη는 북아프리카다. 이집트어 Rbw(부족 이름)에서 온 것으로 본다."
    },
@@ -55922,7 +55922,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "그리스인",
     "gloss_en": "of the Greeks",
-    "syntax": "[PP [P λέγεται] [NP Ἑλλήνων]] 전치사 λέγεται의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP Ἑλλήνων]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "그리스인이다.",
     "etymology": "Ἕλλην은 그리스인이다. 어원은 확실하지 않다. Hellenic이 여기서 왔다(Beekes, EDG)."
    },
@@ -56055,7 +56055,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "아내",
     "gloss_en": "a woman",
-    "syntax": "[PP [P Ἀσίη] [NP γυναικὸς]] 전치사 Ἀσίη의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP γυναικὸς]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "아내다.",
     "etymology": "PIE 재구형 *gʷénh₂-es-(e급 어근 *gʷénh₂ '여자' + 복수 어미 *-es)에서 유래하며, 후두음 *h₂가 그리스어에서 장모음화 없이 탈락하고 자음군이 변형되었다. Beekes(EDG)는 이 단어가 선그리스어 기층 어휘가 아닌 확실한 PIE 어원임을 강조하며, *gʷén- 어근이 산스크리트어 gnā('여신')와 동계임을 지적한다. Frisk(GEW)는 어근의 *gʷ-가 구개음화 과정을 거쳐 그리스어 γ-로 변했음을 설명하며, 이 과정에서 애블라우트 등급의 변화가 수반되었음을 언급한다. 현대 그리스어 γυναίκα('여자')로 그 형태와 의미가 직접 계승되어 일상어로 정착하였다."
    },
@@ -56189,7 +56189,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "아시에스",
     "gloss_en": "Asies",
-    "syntax": "[PP [P κεκλῆσθαι] [NP Ἀσίεω]] 전치사 κεκλῆσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP Ἀσίεω]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "전설의 인물이다.",
     "etymology": "Ἀσίης는 뤼디아의 전설적 인물이다. 아시아 이름의 시조로 말해진다."
    },
@@ -56333,7 +56333,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "아시에 (아내);",
     "gloss_en": "Asia",
-    "syntax": "[PP [P κεκλῆσθαι] [NP Ἀσίης]] 전치사 κεκλῆσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP Ἀσίης]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "아내 이름이다.",
     "etymology": "Ἀσίη는 아시아다. 히타이트 문헌의 Assuwa에서 왔다고 본다. 원래 소아시아 서부를 가리켰다."
    },
@@ -56355,7 +56355,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m. (Ionic)",
     "gloss_kr": "그",
     "gloss_en": "whom",
-    "syntax": "[PP [P κεκλῆσθαι] [NP ὅτευ]] 전치사 κεκλῆσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπʼ] [NP ὅτευ]] 전치사 ἀπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ὅστις는 ὅς와 τις의 '누구든'이다. PIE *yo-와 *kʷis에서 왔다(Beekes, EDG)."
    },
@@ -56562,7 +56562,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m. (Ionic)",
     "gloss_kr": "아무에게도",
     "gloss_en": "no one",
-    "syntax": "[PP [P γινώσκεται] [NP οὐδαμῶν]] 전치사 γινώσκεται의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP οὐδαμῶν]] 전치사 πρὸς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "οὐδαμός는 οὐδέ와 ἀμός(어떤)의 '아무도 ~ 않는'이다. PIE *sem-(하나)에서 왔다(Beekes, EDG)."
    },
@@ -57015,7 +57015,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "아시아",
     "gloss_en": "Asia",
-    "syntax": "[PP [P ἐοῦσα] [NP Ἀσίης]] 전치사 ἐοῦσα의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Ἀσίης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "아시아다.",
     "etymology": "Ἀσίη는 아시아다. 히타이트 문헌의 Assuwa에서 왔다고 본다. 원래 소아시아 서부를 가리켰다."
    },
@@ -57117,7 +57117,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "땅",
     "gloss_en": "land",
-    "syntax": "[PP [P ἀπικομένη] [NP γῆν]] 전치사 ἀπικομένη의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP γῆν]] 전치사 ἐς의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "PIE 재구형 *géh₂-('땅')에서 유래하며, 후두음 *h₂의 영향으로 그리스어에서 α로 모음화되었다. Beekes(EDG)는 이 단어가 선그리스어(Pre-Greek) 기층 어휘일 가능성을 배제하지 않으나, 인도유럽어 동계어인 히타이트어 te-e-kán('땅')과의 연관성을 통해 PIE 기원을 지지한다. 고대 그리스어에서 γῆ는 일반적인 '땅'을 의미하며, 현대 그리스어에서도 γη로 이어져 사용된다. 의미적으로는 농경지의 토양에서 신성한 대지 여신으로 그 영역이 확장되었다."
    },
@@ -57261,7 +57261,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "크레타,",
     "gloss_en": "Crete",
-    "syntax": "[PP [P ὅσον] [NP Κρήτην]] 전치사 ὅσον의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Κρήτην]] 전치사 ἐς의 지배를 받는다.",
     "background": "지중해의 큰 섬이다.",
     "etymology": "Κρήτη는 크레타 섬이다. 그리스 이전 이름으로 본다."
    },
@@ -57371,7 +57371,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "이만큼",
     "gloss_en": "so great, so much",
-    "syntax": "[PP [P εἰρήσθω] [NP τοσοῦτον]] 전치사 εἰρήσθω의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP τοσοῦτον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "이만큼이다.",
     "etymology": "τοσοῦτος는 '그만큼 큰'이다. PIE *to-(그)에서 온 상관어다(Beekes, EDG)."
    },
@@ -57523,7 +57523,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그곳",
     "gloss_en": "whom",
-    "syntax": "[PP [P ἐστρατεύετο] [NP ὃν]] 전치사 ἐστρατεύετο의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP ὃν]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -57603,7 +57603,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "~ 밖에",
     "gloss_en": "outside",
-    "syntax": "[PP [P ἔξω] [NP τοῦ]] 전치사구를 이끌며 뒤의 τοῦ에 걸린다.",
+    "syntax": "[PP [P ἔξω] [NP Σκυθικοῦ]] 전치사구를 이끌며 뒤의 Σκυθικοῦ에 걸린다.",
     "background": "바깥이다.",
     "etymology": "ἔξω는 ἐξ의 '밖에'다. exo-, exotic이 여기서 온다. PIE *h₁eǵʰs(Beekes, EDG)."
    },
@@ -57702,7 +57702,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "안쪽의",
     "gloss_en": "within, this side of",
-    "syntax": "[VP [ADJUNCT ἐντὸς] [HEAD ἐντὸς]] ἐντὸς에 걸리는 부사적 수식어다.",
+    "syntax": "[AdvP ἐντὸς] 서술에 걸리는 부사적 수식어다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐντός는 ἐν의 '안쪽에'다. PIE *h₁en(안)에서 왔다. ento-가 여기서 온다(Beekes, EDG)."
    },
@@ -57882,7 +57882,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n. (Ionic)",
     "gloss_kr": "부족",
     "gloss_en": "people",
-    "syntax": "[PP [P οἴδαμεν] [NP ἔθνεος]] 전치사 οἴδαμεν의 지배를 받는다.",
+    "syntax": "[PP [P πάρεξ] [NP ἔθνεος]] 전치사 πάρεξ의 지배를 받는다.",
     "background": "부족이다.",
     "etymology": "ἔθνος는 '무리, 민족'이다. ethnic이 여기서 온다. PIE *swedʰ-(자기 것)에서 왔다(Beekes, EDG)."
    },
@@ -57904,7 +57904,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "아나카르시스.",
     "gloss_en": "Anacharsis",
-    "syntax": "[PP [P οἴδαμεν] [NP Ἀναχάρσιος]] 전치사 οἴδαμεν의 지배를 받는다.",
+    "syntax": "[PP [P πάρεξ] [NP Ἀναχάρσιος]] 전치사 πάρεξ의 지배를 받는다.",
     "background": "스퀴타이의 현자다.",
     "etymology": "Ἀνάχαρσις는 스퀴타이 출신의 현자다. 이란어 이름이다."
    }
@@ -58301,7 +58301,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m. (Ionic)",
     "gloss_kr": "그들,",
     "gloss_en": "themselves",
-    "syntax": "[PP [P ἐπελθόντα] [NP σφέας]] 전치사 ἐπελθόντα의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP σφέας]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "원인구어 3인칭 반사/인칭대명사 어근 *swbʰi 또는 *spʰ- 계열의 사격 복수 파생형에서 기원하였다. 아베스타어 spā, 고대 프로이센어 subs 등 인도유럽조어의 3인칭/재귀 복수 어간 형태소와 친연성을 갖는다. 그리스어 내부에서 치음과 순음의 결합형 σφ-가 3인칭 복수 대명사 패러다임을 형성하였고, 접미소 -ιν(여격 표지)이 부가되었다. Chantraine(DELG, σφεῖς 항목)에 따르면 이 서사시적 형태는 후기 고전기 아티카 방언의 σφίσι(ν)에 앞서는 호메로스 특유의 고어적 격변화형이다. 현대 그리스어에서는 표준 인칭대명사 체계 개편으로 소멸하여 직접적인 계승형이 존재하지 않는다."
    },
@@ -58602,7 +58602,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen. (elided)",
     "gloss_kr": "~으로",
     "gloss_en": "from",
-    "syntax": "[PP [P ἀπʼ] [NP ἀπʼ]] 전치사구를 이끌며 뒤의 ἀπʼ에 걸린다.",
+    "syntax": "[PP [P ἀπʼ] [NP ἀρότου]] 전치사구를 이끌며 뒤의 ἀρότου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
@@ -58613,7 +58613,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "밭갈이",
     "gloss_en": "ploughing",
-    "syntax": "[PP [P ζῶντες] [NP ἀρότου]] 전치사 ζῶντες의 지배를 받는다.",
+    "syntax": "[PP [P ἀπʼ] [NP ἀρότου]] 전치사 ἀπʼ의 지배를 받는다.",
     "background": "농사를 짓지 않는다.",
     "etymology": "ἄροτος는 ἀρόω의 '밭갈이'다. PIE *h₂erh₃-(갈다)에서 왔다. arable이 동계다(Beekes, EDG)."
    },
@@ -58635,7 +58635,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~으로",
     "gloss_en": "from",
-    "syntax": "[PP [P ἀπὸ] [NP ἀπὸ]] 전치사구를 이끌며 뒤의 ἀπὸ에 걸린다.",
+    "syntax": "[PP [P ἀπὸ] [NP κτηνέων]] 전치사구를 이끌며 뒤의 κτηνέων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
@@ -58646,7 +58646,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "가축,",
     "gloss_en": "beast",
-    "syntax": "[PP [P ζῶντες] [NP κτηνέων]] 전치사 ζῶντες의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP κτηνέων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "가축이다.",
     "etymology": "κτῆνος는 κτάομαι의 '재산인 가축'이다. PIE *tek-(얻다)에 잇는다(Beekes, EDG)."
    },
@@ -58702,7 +58702,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "to",
-    "syntax": "[PP [P ἐπὶ] [NP ἐπὶ]] 전치사구를 이끌며 뒤의 ἐπὶ에 걸린다.",
+    "syntax": "[PP [P ἐπὶ] [NP ζευγέων]] 전치사구를 이끌며 뒤의 ζευγέων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
@@ -58713,7 +58713,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "수레 위,",
     "gloss_en": "yoke of beasts",
-    "syntax": "[PP [P ᾖ] [NP ζευγέων]] 전치사 ᾖ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ζευγέων]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "소가 끄는 수레다.",
     "etymology": "ζεῦγος는 ζεύγνυμι의 '멍에 멘 수레'다. PIE *yewg-(잇다)에서 왔다. yoke가 동계다(Beekes, EDG)."
    },
@@ -59177,7 +59177,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "그곳",
     "gloss_en": "her",
-    "syntax": "[PP [P ποταμοί] [NP αὐτῆς]] 전치사 ποταμοί의 지배를 받는다.",
+    "syntax": "[PP [P διʼ] [NP αὐτῆς]] 전치사 διʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -59277,7 +59277,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "남성 단수 여격",
     "gloss_kr": "이집트",
     "gloss_en": "to Egypt (the Nile)",
-    "syntax": "[PP [P τῶν] [NP Αἰγύπτῳ]] 전치사 τῶν의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Αἰγύπτῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 이집트다. 이집트어 ḥwt-kꜣ-ptḥ(프타 신전)에서 왔다."
    },
@@ -59405,7 +59405,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "바다,",
     "gloss_en": "sea",
-    "syntax": "[PP [P προσπλωτοὶ] [NP θαλάσσης]] 전치사 προσπλωτοὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP θαλάσσης]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -59693,7 +59693,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "다음과 같이.",
     "gloss_en": "the following",
-    "syntax": "[PP [P ῥέουσι] [NP τάδε]] 전치사 ῥέουσι의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP τάδε]] 전치사 κατὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "PIE 재구형 지시 대명사간 어근 *to-에 강조형 접미사 *-de가 결합한 형태이며, 원시인도유럽어의 원격/근격 지시 체계에 기원한다. Chantraine(DELG)은 이 지시사가 호메로스 시기부터 이미 관사적 용법과 대명사적 용법을 동시에 지니며 고대 그리스어 지시 체계의 축을 이뤘다고 설명한다. 동계어로 산스크리트어 tád('그것'), 고대 영어 þæt('that') 등이 있으며, 게르만어파와 그리스어 사이의 지시사 격변화 및 접미사 결합 양상을 잘 보여준다. 현대 그리스어의 지시사 체계에도 이 고대 지시 대명사의 파생 형태들이 다양한 통사적 환경에서 잔존해 있다."
    }
@@ -59777,7 +59777,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "~한",
     "gloss_en": "of the",
-    "syntax": "[DP [D τῶν] [NP ἴδμεν]] ἴδμεν에 붙는 관사다.",
+    "syntax": "[DP [D τῶν]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -59977,7 +59977,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τῇ]] 전치사구를 이끌며 뒤의 τῇ에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP Σκυθικῇ]] 전치사구를 이끌며 뒤의 Σκυθικῇ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -59988,7 +59988,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "~의",
     "gloss_en": "to the",
-    "syntax": "[DP [D τῇ] [NP τῇ]] τῇ에 붙는 관사다.",
+    "syntax": "[DP [D τῇ] [NP Σκυθικῇ]] Σκυθικῇ에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -59999,7 +59999,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.dat.f.",
     "gloss_kr": "스퀴티아",
     "gloss_en": "Scythian",
-    "syntax": "[PP [P τῶν] [NP Σκυθικῇ]] 전치사 τῶν의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Σκυθικῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "스퀴타이 땅이다.",
     "etymology": "Σκυθικός는 Σκύθης의 '스퀴타이의'다. 이란어 *skuδa-에서 왔다."
    },
@@ -60033,7 +60033,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "이런 것",
     "gloss_en": "such as this",
-    "syntax": "[PP [P μέγιστος] [NP τοιόνδε]] 전치사 μέγιστος의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP τοιόνδε]] 전치사 κατὰ의 지배를 받는다.",
     "background": "다음과 같은 까닭이다.",
     "etymology": "τοιόσδε는 '이러한'이다. PIE *to-(그)에서 온 지시어다(Beekes, EDG)."
    },
@@ -60635,7 +60635,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "동",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P ῥέων] [NP ἠῶ]] 전치사 ῥέων의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽, 동쪽'이다. PIE *h₂éwsōs(새벽)에서 왔다. east, aurora가 동계다(Beekes, EDG)."
    },
@@ -60681,7 +60681,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "이스트로스",
     "gloss_en": "Ister",
-    "syntax": "[PP [P ἀνακοινοῦται] [NP Ἴστρῳ]] 전치사 ἀνακοινοῦται의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP Ἴστρῳ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "도나우 강이다.",
     "etymology": "Ἴστρος는 도나우 강 하류다. PIE *h₁ish₂-ro-(세찬)에 잇기도 한다."
    },
@@ -60781,7 +60781,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "서",
     "gloss_en": "west",
-    "syntax": "[PP [P Τιάραντος] [NP ἑσπέρης]] 전치사 Τιάραντος의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἑσπέρης]] 전치사 πρὸς의 지배를 받는다.",
     "background": "서쪽이다.",
     "etymology": "ἑσπέρη는 '저녁, 서쪽'이다. PIE *we-sperós(저녁)에서 왔다. Hesperus, vesper가 동계다(Beekes, EDG)."
    },
@@ -61221,7 +61221,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "이스트로스,",
     "gloss_en": "Ister",
-    "syntax": "[PP [P συμμίσγεται] [NP Ἴστρῳ]] 전치사 συμμίσγεται의 지배를 받는다.",
+    "syntax": "[NP Ἴστρῳ] 전치사의 지배를 받는 말이다.",
     "background": "도나우 강이다.",
     "etymology": "Ἴστρος는 도나우 강 하류다. PIE *h₁ish₂-ro-(세찬)에 잇기도 한다."
    },
@@ -61343,7 +61343,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사구를 이끌며 뒤의 βορέην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -61354,7 +61354,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "북",
     "gloss_en": "north",
-    "syntax": "[PP [P ῥέοντες] [NP βορέην]] 전치사 ῥέοντες의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍'이다. boreal이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -61399,7 +61399,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것,",
     "gloss_en": "himself",
-    "syntax": "[PP [P ἐσβάλλουσι] [NP αὐτόν]] 전치사 ἐσβάλλουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP αὐτόν]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -61487,7 +61487,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "트라케",
     "gloss_en": "Thrace",
-    "syntax": "[PP [P ῥέοντες] [NP Θρηίκης]] 전치사 ῥέοντες의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP Θρηίκης]] 전치사 διὰ의 지배를 받는다.",
     "background": "그리스 북동이다.",
     "etymology": "Θρηίκη는 트라케 땅이다. 어원은 알려져 있지 않다."
    },
@@ -61531,7 +61531,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "크로뷔조이를",
     "gloss_en": "Crobyzi",
-    "syntax": "[PP [P ῥέοντες] [NP Κροβύζων]] 전치사 ῥέοντες의 지배를 받는다.",
+    "syntax": "[NP Κροβύζων] 전치사의 지배를 받는 말이다.",
     "background": "트라케의 부족이다.",
     "etymology": "Κρόβυζοι는 트라케의 부족이다. 어원은 알려져 있지 않다."
    },
@@ -61643,7 +61643,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "이스트로스;",
     "gloss_en": "Ister",
-    "syntax": "[PP [P ἐκδιδοῦσι] [NP Ἴστρον]] 전치사 ἐκδιδοῦσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ἴστρον]] 전치사 ἐς의 지배를 받는다.",
     "background": "도나우 강이다.",
     "etymology": "Ἴστρος는 도나우 강 하류다. PIE *h₁ish₂-ro-(세찬)에 잇기도 한다."
    },
@@ -61676,7 +61676,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "파이오네스",
     "gloss_en": "Paeonians",
-    "syntax": "[PP [P ποταμὸς] [NP Παιόνων]] 전치사 ποταμὸς의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Παιόνων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "북쪽 부족이다.",
     "etymology": "Παίονες는 마케도니아 북쪽의 부족이다. 어원은 알려져 있지 않다."
    },
@@ -61698,7 +61698,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n. (Ionic)",
     "gloss_kr": "산",
     "gloss_en": "mountain",
-    "syntax": "[PP [P ποταμὸς] [NP ὄρεος]] 전치사 ποταμὸς의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP ὄρεος]] 전치사 ἐκ의 지배를 받는다.",
     "background": "산이다.",
     "etymology": "ὄρος는 '산'이다. oro-가 여기서 온다. PIE *h₃er-(솟다)에서 왔다(Beekes, EDG)."
    },
@@ -61810,7 +61810,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것.",
     "gloss_en": "himself",
-    "syntax": "[PP [P ἐκδιδοῖ] [NP αὐτόν]] 전치사 ἐκδιδοῖ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP αὐτόν]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    }
@@ -61838,7 +61838,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "일뤼리아",
     "gloss_en": "Illyrians",
-    "syntax": "[PP [P ἐσβάλλει] [NP Ἰλλυριῶν]] 전치사 ἐσβάλλει의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP Ἰλλυριῶν]] 전치사 ἐξ의 지배를 받는다.",
     "background": "아드리아 동쪽이다.",
     "etymology": "Ἰλλυριοί는 아드리아 동쪽의 부족이다. 어원은 알려져 있지 않다."
    },
@@ -61872,7 +61872,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사구를 이끌며 뒤의 βορέην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -61883,7 +61883,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "북",
     "gloss_en": "north",
-    "syntax": "[PP [P ῥέων] [NP βορέην]] 전치사 ῥέων의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍'이다. boreal이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -61950,7 +61950,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "평야",
     "gloss_en": "plain",
-    "syntax": "[PP [P ἐσβάλλει] [NP πεδίον]] 전치사 ἐσβάλλει의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP πεδίον]] 전치사 ἐς의 지배를 받는다.",
     "background": "평야다.",
     "etymology": "πεδίον은 πέδον의 '평야'다. PIE *ped-(발)에서 왔다. foot, pedal이 동계다(Beekes, EDG)."
    },
@@ -62005,7 +62005,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "강",
     "gloss_en": "river",
-    "syntax": "[PP [P ἐσβάλλει] [NP ποταμὸν]] 전치사 ἐσβάλλει의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ποταμὸν]] 전치사 ἐς의 지배를 받는다.",
     "background": "강이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -62082,7 +62082,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "이스트로스;",
     "gloss_en": "Ister",
-    "syntax": "[PP [P δέκεται] [NP Ἴστρον]] 전치사 δέκεται의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ἴστρον]] 전치사 ἐς의 지배를 받는다.",
     "background": "도나우 강이다.",
     "etymology": "Ἴστρος는 도나우 강 하류다. PIE *h₁ish₂-ro-(세찬)에 잇기도 한다."
    },
@@ -62216,7 +62216,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f. (Ionic)",
     "gloss_kr": "땅",
     "gloss_en": "land",
-    "syntax": "[PP [P ποταμὸς] [NP χώρης]] 전치사 ποταμὸς의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP χώρης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -62315,7 +62315,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "북",
     "gloss_en": "north",
-    "syntax": "[PP [P ἐκδιδοῦσι] [NP βορέην]] 전치사 ἐκδιδοῦσι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍'이다. boreal이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -62394,7 +62394,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것;",
     "gloss_en": "himself",
-    "syntax": "[PP [P ἐκδιδοῦσι] [NP αὐτόν]] 전치사 ἐκδιδοῦσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP αὐτόν]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    }
@@ -62478,7 +62478,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "유럽을",
     "gloss_en": "Europe",
-    "syntax": "[PP [P ῥέει] [NP Εὐρώπης]] 전치사 ῥέει의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP Εὐρώπης]] 전치사 διὰ의 지배를 받는다.",
     "background": "유럽 대륙이다.",
     "etymology": "Εὐρώπη는 '넓은 얼굴'로 풀거나 셈어 '해 지는 곳'에 잇는다(Beekes, EDG)."
    },
@@ -62534,7 +62534,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "켈트,",
     "gloss_en": "Celts",
-    "syntax": "[PP [P ἀρξάμενος] [NP Κελτῶν]] 전치사 ἀρξάμενος의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Κελτῶν]] 전치사 ἐκ의 지배를 받는다.",
     "background": "켈트인이다.",
     "etymology": "Κελτοί는 켈트인이다. Celt가 여기서 온다. PIE *kel-(치다)에 잇는 설이 있다."
    },
@@ -62567,7 +62567,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP ἡλίου]] 전치사구를 이끌며 뒤의 ἡλίου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -62589,7 +62589,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f.",
     "gloss_kr": "지는 곳의",
     "gloss_en": "setting",
-    "syntax": "[PP [P οἰκέουσι] [NP δυσμέων]] 전치사 οἰκέουσι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP δυσμέων]] 전치사 πρὸς의 지배를 받는다.",
     "background": "해가 지는 방향이다.",
     "etymology": "δυσμή는 δύω의 '해 지는 곳'이다. PIE *dew-(들어가다)에 잇는다(Beekes, EDG)."
    },
@@ -62611,7 +62611,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "퀴네테스",
     "gloss_en": "Cynetes",
-    "syntax": "[PP [P οἰκέουσι] [NP Κύνητας]] 전치사 οἰκέουσι의 지배를 받는다.",
+    "syntax": "[PP [P μετὰ] [NP Κύνητας]] 전치사 μετὰ의 지배를 받는다.",
     "background": "이베리아의 부족이다.",
     "etymology": "Κύνητες는 이베리아 남서쪽의 부족이다. 어원은 알려져 있지 않다."
    },
@@ -62667,7 +62667,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.f.",
     "gloss_kr": "유럽;",
     "gloss_en": "Europe",
-    "syntax": "[PP [P ἔσχατοι] [NP Εὐρώπη]] 전치사 ἔσχατοι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Εὐρώπη]] 전치사 ἐν의 지배를 받는다.",
     "background": "유럽이다.",
     "etymology": "Εὐρώπη는 '넓은 얼굴'로 풀거나 셈어 '해 지는 곳'에 잇는다(Beekes, EDG)."
    },
@@ -62734,7 +62734,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "유럽을",
     "gloss_en": "Europe",
-    "syntax": "[PP [P ῥέων] [NP Εὐρώπης]] 전치사 ῥέων의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP Εὐρώπης]] 전치사 διὰ의 지배를 받는다.",
     "background": "유럽이다.",
     "etymology": "Εὐρώπη는 '넓은 얼굴'로 풀거나 셈어 '해 지는 곳'에 잇는다(Beekes, EDG)."
    },
@@ -62767,7 +62767,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "옆구리",
     "gloss_en": "sideways",
-    "syntax": "[PP [P ἐσβάλλει] [NP πλάγια]] 전치사 ἐσβάλλει의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP πλάγια]] 전치사 ἐς의 지배를 받는다.",
     "background": "옆쪽에서 들어온다.",
     "etymology": "πλάγιος는 '비스듬한, 옆의'다. plagio-가 여기서 온다. PIE *pleh₂k-(평평하다)에서 왔다(Beekes, EDG)."
    },
@@ -63052,7 +63052,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "하나",
     "gloss_en": "one",
-    "syntax": "[PP [P συμβάλλειν] [NP ἓν]] 전치사 συμβάλλειν의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἓν]] 전치사 πρὸς의 지배를 받는다.",
     "background": "하나씩 비교한다.",
     "etymology": "εἷς는 '하나'다. PIE *sem-(하나)에서 왔다. 라틴어 semel, 영어 same이 동계어다. hen-이 여기서 왔다(Beekes, EDG)."
    },
@@ -63153,7 +63153,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "이 (강)",
     "gloss_en": "that",
-    "syntax": "[PP [P ἐσδιδοῦσα] [NP τοῦτον]] 전치사 ἐσδιδοῦσα의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP τοῦτον]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -63242,7 +63242,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "수량",
     "gloss_en": "size",
-    "syntax": "[PP [P συμβάλλεται] [NP πλῆθός]] 전치사 συμβάλλεται의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP πλῆθός]] 전치사 ἐς의 지배를 받는다.",
     "background": "수량이다.",
     "etymology": "πλῆθος는 πίμπλημι의 '많음'이다. plethora가 여기서 온다. PIE *pleh₁-(채우다)에서 왔다(Beekes, EDG)."
    },
@@ -63349,7 +63349,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "여름",
     "gloss_en": "summer",
-    "syntax": "[PP [P ῥέει] [NP θέρει]] 전치사 ῥέει의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP θέρει]] 전치사 ἐν의 지배를 받는다.",
     "background": "여름이다.",
     "etymology": "θέρος는 '여름'이다. thermos가 동계다. PIE *gʷʰer-(덥다)에서 왔다. warm이 동계다(Beekes, EDG)."
    },
@@ -63371,7 +63371,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "겨울",
     "gloss_en": "storm",
-    "syntax": "[PP [P ῥέει] [NP χειμῶνι]] 전치사 ῥέει의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP χειμῶνι]] 전치사 ἐν의 지배를 받는다.",
     "background": "겨울이다.",
     "etymology": "χειμών은 '겨울, 폭풍'이다. PIE *ǵʰey-m-(겨울)에서 왔다. hibernate가 동계다(Beekes, EDG)."
    },
@@ -63426,7 +63426,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n. (enclitic)",
     "gloss_kr": "것,",
     "gloss_en": "something",
-    "syntax": "[PP [P ῥέει] [NP τι]] 전치사 ῥέει의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP τι]] 전치사 κατὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -63527,7 +63527,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "enclitic intensive",
     "gloss_kr": "바로",
     "gloss_en": "indeed",
-    "syntax": "[XP [HEAD περ] [ADJUNCT περ]] περ의 뜻을 강조·한정하는 소사다.",
+    "syntax": "[PtclP περ] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
     "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
     "etymology": "PIE 어근 *per-('너머로, 접하여, 강조')에서 파생된 부사/소사 형태로서, 접두사 및 전치사 *per-와 동일 어원이다. 라틴어 per('~를 통해'), 고대 고지 독일어 fer('멀리'), 산스크리트어 pári('둘레에') 등과 동계어 관계를 공유한다. LSJ 및 Beekes(EDG)는 이 소사가 본래 위치적·방향적 접두사에서 발달하여 특정 단어나 관계사를 정밀하게 한정하는 강조 전속사(enclitic particle)로 기능 전환을 겪었다고 설명한다. 현대 그리스어에서는 독립된 소사로는 사라졌으나, 단어 내부의 합성 요소나 고전어 인용구 속에 그 어원적 형태가 잔재해 있다."
    },
@@ -63845,7 +63845,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τῷ]] 전치사구를 이끌며 뒤의 τῷ에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP χειμῶνι]] 전치사구를 이끌며 뒤의 χειμῶνι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -63856,7 +63856,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "~의",
     "gloss_en": "by the",
-    "syntax": "[DP [D τῷ] [NP τῷ]] τῷ에 붙는 관사다.",
+    "syntax": "[DP [D τῷ] [NP χειμῶνι]] χειμῶνι에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -63867,7 +63867,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "겨울",
     "gloss_en": "storm",
-    "syntax": "[PP [P πεσοῦσα] [NP χειμῶνι]] 전치사 πεσοῦσα의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP χειμῶνι]] 전치사 ἐν의 지배를 받는다.",
     "background": "겨울이다.",
     "etymology": "χειμών은 '겨울, 폭풍'이다. PIE *ǵʰey-m-(겨울)에서 왔다. hibernate가 동계다(Beekes, EDG)."
    },
@@ -63970,7 +63970,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "이스트로스.",
     "gloss_en": "Ister",
-    "syntax": "[PP [P ἐσδιδοῖ] [NP Ἴστρον]] 전치사 ἐσδιδοῖ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ἴστρον]] 전치사 ἐς의 지배를 받는다.",
     "background": "도나우 강이다.",
     "etymology": "Ἴστρος는 도나우 강 하류다. PIE *h₁ish₂-ro-(세찬)에 잇기도 한다."
    },
@@ -64059,7 +64059,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것",
     "gloss_en": "himself",
-    "syntax": "[PP [P ἐσδιδοῦσα] [NP αὐτὸν]] 전치사 ἐσδιδοῦσα의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP αὐτὸν]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -64159,7 +64159,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "그것",
     "gloss_en": "same",
-    "syntax": "[PP [P ὄμβροι] [NP αὐτῇ]] 전치사 ὄμβροι의 지배를 받는다.",
+    "syntax": "[PP [P σὺν] [NP αὐτῇ]] 전치사 σὺν의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -64277,7 +64277,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "3rd.sg.acc.m. (Ionic)",
     "gloss_kr": "자신",
     "gloss_en": "himself",
-    "syntax": "[PP [P ἐπέλκεται] [NP ἑωυτὸν]] 전치사 ἐπέλκεται의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP ἑωυτὸν]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "3인칭 대명사 ἑο와 αὐτοῦ가 합쳐진 재귀형이다. 앞 요소는 PIE *swe('자기')로 라틴어 sē, 산스크리트어 sva-가 동계어다. 이오니아에서는 융합 모음이 ωυ로 적혔다. 현대 그리스어 εαυτός('자기')에 남아 있다(Beekes, EDG s.v. ἕ)."
    },
@@ -64355,7 +64355,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "여름에",
     "gloss_en": "summer",
-    "syntax": "[PP [P ἐπέλκεται] [NP θέρει]] 전치사 ἐπέλκεται의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP θέρει]] 전치사 ἐν의 지배를 받는다.",
     "background": "여름이다.",
     "etymology": "θέρος는 '여름'이다. thermos가 동계다. PIE *gʷʰer-(덥다)에서 왔다. warm이 동계다(Beekes, EDG)."
    },
@@ -64399,7 +64399,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "겨울,",
     "gloss_en": "storm",
-    "syntax": "[PP [P ἐπέλκεται] [NP χειμῶνι]] 전치사 ἐπέλκεται의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP χειμῶνι]] 전치사 ἐν의 지배를 받는다.",
     "background": "겨울이다.",
     "etymology": "χειμών은 '겨울, 폭풍'이다. PIE *ǵʰey-m-(겨울)에서 왔다. hibernate가 동계다(Beekes, EDG)."
    },
@@ -64819,7 +64819,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "이것",
     "gloss_en": "that",
-    "syntax": "[PP [P Τύρης] [NP τοῦτον]] 전치사 Τύρης의 지배를 받는다.",
+    "syntax": "[PP [P μετὰ] [NP τοῦτον]] 전치사 μετὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -64885,7 +64885,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "바람",
     "gloss_en": "of wind",
-    "syntax": "[PP [P ὁρμᾶται] [NP ἀνέμου]] 전치사 ὁρμᾶται의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ἀνέμου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "바람이다.",
     "etymology": "ἄνεμος는 '바람'이다. PIE *h₂enh₁-(숨 쉬다)에서 왔다. 라틴어 animus, anemometer가 동계다(Beekes, EDG)."
    },
@@ -64954,7 +64954,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "호수",
     "gloss_en": "lake, sea",
-    "syntax": "[PP [P ῥέων] [NP λίμνης]] 전치사 ῥέων의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP λίμνης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수, 늪'이다. limnology가 여기서 온다. PIE *(s)lei-(질척하다)에 잇는다(Beekes, EDG)."
    },
@@ -65098,7 +65098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "하구",
     "gloss_en": "mouth",
-    "syntax": "[PP [P κατοίκηνται] [NP στόματι]] 전치사 κατοίκηνται의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP στόματι]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "강 어귀다.",
     "etymology": "στόμα는 '입, 하구'다. stoma가 여기서 온다. PIE *stom-n̥(입)에서 왔다(Beekes, EDG)."
    },
@@ -65272,7 +65272,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.gen.f.",
     "gloss_kr": "스퀴티아,",
     "gloss_en": "Scythia",
-    "syntax": "[PP [P ὁρμᾶται] [NP Σκυθικῆς]] 전치사 ὁρμᾶται의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Σκυθικῆς]] 전치사 ἐκ의 지배를 받는다.",
     "background": "스퀴타이 땅이다.",
     "etymology": "Σκυθική는 스퀴타이 땅이다. 민족 이름 Σκύθης에서 왔다."
    },
@@ -65317,7 +65317,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "호수",
     "gloss_en": "lake, sea",
-    "syntax": "[PP [P ῥέει] [NP λίμνης]] 전치사 ῥέει의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP λίμνης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수, 늪'이다. limnology가 여기서 온다. PIE *(s)lei-(질척하다)에 잇는다(Beekes, EDG)."
    },
@@ -65512,7 +65512,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "이 (호수)",
     "gloss_en": "that",
-    "syntax": "[PP [P ἀνατέλλων] [NP ταύτης]] 전치사 ἀνατέλλων의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP ταύτης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -65635,7 +65635,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "뱃길",
     "gloss_en": "voyage, sailing",
-    "syntax": "[PP [P ῥέει] [NP πλόον]] 전치사 ῥέει의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP πλόον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "뱃길이다.",
     "etymology": "πλόος는 πλέω의 '항해'다. PIE *plew-(흐르다)에서 왔다. flow, pluvial이 동계다(Beekes, EDG)."
    },
@@ -65713,7 +65713,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "여기",
     "gloss_en": "this point",
-    "syntax": "[PP [P πικρὸς] [NP τούτου]] 전치사 πικρὸς의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -65735,7 +65735,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P πικρὸς] [NP θαλάσσης]] 전치사 πικρὸς의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP θαλάσσης]] 전치사 πρὸς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -65841,7 +65841,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것",
     "gloss_en": "himself",
-    "syntax": "[PP [P ἐκδιδοῖ] [NP αὐτὸν]] 전치사 ἐκδιδοῖ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP αὐτὸν]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -66043,7 +66043,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.dat.m.",
     "gloss_kr": "몇 안 되게",
     "gloss_en": "few",
-    "syntax": "[PP [P μέγαν] [NP ὀλίγοισι]] 전치사 μέγαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ὀλίγοισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "몇 안 된다.",
     "etymology": "ὀλίγος는 '적은'이다. PIE *h₃leyg-(부족하다)에서 왔다. oligarchy가 여기서 왔다(Beekes, EDG)."
    },
@@ -66132,7 +66132,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "경계",
     "gloss_en": "boundary",
-    "syntax": "[PP [P ἔστι] [NP οὔροισι]] 전치사 ἔστι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP οὔροισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "경계다.",
     "etymology": "ὅρος(이오니아 οὖρος)는 '경계'다. horizon이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -66397,7 +66397,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "말",
     "gloss_en": "language",
-    "syntax": "[PP [P ὁδοί] [NP γλῶσσαν]] 전치사 ὁδοί의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP γλῶσσαν]] 전치사 κατὰ의 지배를 받는다.",
     "background": "말이다.",
     "etymology": "γλῶσσα는 '혀, 언어'다. glossary, polyglot이 여기서 온다. PIE *glōgʰ-(가시)에 잇는다(Beekes, EDG)."
    },
@@ -66591,7 +66591,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~부터",
     "gloss_en": "from",
-    "syntax": "[PP [P ἀπὸ] [NP ἀπὸ]] 전치사구를 이끌며 뒤의 ἀπὸ에 걸린다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτου]] 전치사구를 이끌며 뒤의 τούτου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
@@ -66602,7 +66602,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "여기",
     "gloss_en": "this point",
-    "syntax": "[PP [P τὸ] [NP τούτου]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -66997,7 +66997,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "나일",
     "gloss_en": "Nile",
-    "syntax": "[PP [P μέγιστος] [NP Νείλου]] 전치사 μέγιστος의 지배를 받는다.",
+    "syntax": "[PP [P πλὴν] [NP Νείλου]] 전치사 πλὴν의 지배를 받는다.",
     "background": "나일 강이다.",
     "etymology": "Νεῖλος는 나일 강이다. 셈어 nahal(강)에 잇기도 한다."
    },
@@ -67450,7 +67450,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.dat.m.",
     "gloss_kr": "흐린 강들,",
     "gloss_en": "muddy",
-    "syntax": "[PP [P ῥέει] [NP θολεροῖσι]] 전치사 ῥέει의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP θολεροῖσι]] 전치사 παρὰ의 지배를 받는다.",
     "background": "다른 강은 탁하다.",
     "etymology": "θολερός는 θολός(진흙물)의 '흐린'이다. PIE *dʰel-(흐리다)에 잇는다(Beekes, EDG)."
    },
@@ -67494,7 +67494,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것",
     "gloss_en": "himself",
-    "syntax": "[PP [P σπόρος] [NP αὐτὸν]] 전치사 σπόρος의 지배를 받는다.",
+    "syntax": "[PP [P παρʼ] [NP αὐτὸν]] 전치사 παρʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -67667,7 +67667,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "하구",
     "gloss_en": "mouth",
-    "syntax": "[PP [P πήγνυνται] [NP στόματι]] 전치사 πήγνυνται의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP στόματι]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "강 어귀다.",
     "etymology": "στόμα는 '입, 하구'다. stoma가 여기서 온다. PIE *stom-n̥(입)에서 왔다(Beekes, EDG)."
    },
@@ -67824,7 +67824,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "소금 절임,",
     "gloss_en": "embalming",
-    "syntax": "[PP [P παρέχεται] [NP ταρίχευσιν]] 전치사 παρέχεται의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ταρίχευσιν]] 전치사 ἐς의 지배를 받는다.",
     "background": "저장 식품이다.",
     "etymology": "ταρίχευσις는 τάριχος의 '소금 절임'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -67941,7 +67941,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "곳,",
     "gloss_en": "area",
-    "syntax": "[PP [P γινώσκεται] [NP χώρου]] 전치사 γινώσκεται의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP χώρου]] 전치사 μέχρι의 지배를 받는다.",
     "background": "지방이다.",
     "etymology": "χῶρος는 '곳'이다. choro-가 여기서 온다. PIE *ǵʰeh₁-(비다)에 잇는다(Beekes, EDG)."
    },
@@ -68065,7 +68065,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "바람;",
     "gloss_en": "of wind",
-    "syntax": "[PP [P ῥέων] [NP ἀνέμου]] 전치사 ῥέων의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ἀνέμου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "바람이다.",
     "etymology": "ἄνεμος는 '바람'이다. PIE *h₂enh₁-(숨 쉬다)에서 왔다. 라틴어 animus, anemometer가 동계다(Beekes, EDG)."
    },
@@ -68143,7 +68143,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "사람들",
     "gloss_en": "human beings",
-    "syntax": "[PP [P ὧν] [NP ἀνθρώπων]] 전치사 ὧν의 지배를 받는다.",
+    "syntax": "[PP [P διʼ] [NP ἀνθρώπων]] 전치사 διʼ의 지배를 받는다.",
     "background": "사람들이다.",
     "etymology": "Chantraine(DELG)과 Beekes(EDG)는 이 단어를 확실한 PIE 재구가 어려운 선그리스어(Pre-Greek) 기층 어휘 또는 합성어로 본다. 전통적으로 ἄνω('위로') + τρέπω('향하다') + ὤψ('눈, 얼굴')의 결합으로 보아 '위를 바라보는 존재(인간)'라는 민간어원설이 제기되었으나, 현대 언어학에서는 이를 기층 언어 유산으로 처리한다. 고대 그리스어 내부에서 복수 속격 ἄνθρων 형태를 거쳐 아티카 및 호메로스 방언에서 ἄνθρώπων으로 정착하는 음운론적 형태 교체를 겪었다. 현대 영어의 anthropo- 접두사(anthropology 등) 및 현대 그리스어 ἄνθρωπος(안트로포스, '사람')로 오늘날까지 그 형태와 의미가 면면히 이어지고 있다."
    },
@@ -68235,7 +68235,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "빈 땅",
     "gloss_en": "desolate",
-    "syntax": "[PP [P ῥέων] [NP ἐρήμου]] 전치사 ῥέων의 지배를 받는다.",
+    "syntax": "[PP [P διʼ] [NP ἐρήμου]] 전치사 διʼ의 지배를 받는다.",
     "background": "사람 없는 곳이다.",
     "etymology": "ἔρημος는 '빈, 황량한'이다. hermit이 여기서 온다. PIE *h₁reh₁-(떨어지다)에 잇는다(Beekes, EDG)."
    },
@@ -68301,7 +68301,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "땅;",
     "gloss_en": "place",
-    "syntax": "[PP [P ῥέων] [NP χώρην]] 전치사 ῥέων의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP χώρην]] 전치사 ἐς의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -68367,7 +68367,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것",
     "gloss_en": "himself",
-    "syntax": "[PP [P νέμονται] [NP αὐτὸν]] 전치사 νέμονται의 지배를 받는다.",
+    "syntax": "[PP [P παρʼ] [NP αὐτὸν]] 전치사 παρʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -68411,7 +68411,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "뱃길",
     "gloss_en": "voyage, sailing",
-    "syntax": "[PP [P νέμονται] [NP πλόον]] 전치사 νέμονται의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP πλόον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "뱃길이다.",
     "etymology": "πλόος는 πλέω의 '항해'다. PIE *plew-(흐르다)에서 왔다. flow, pluvial이 동계다(Beekes, EDG)."
    },
@@ -68663,7 +68663,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P καὶ] [NP θαλάσσης]] 전치사 καὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἀγχοῦ] [NP θαλάσσης]] 전치사 ἀγχοῦ의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -68798,7 +68798,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "늪",
     "gloss_en": "Helos",
-    "syntax": "[PP [P ἐκδιδούς] [NP ἕλος]] 전치사 ἐκδιδούς의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἕλος]] 전치사 ἐς의 지배를 받는다.",
     "background": "바닷가의 늪이다.",
     "etymology": "ἕλος는 '늪'이다. helo-가 여기서 온다. PIE *sel-es-(늪)에서 왔다(Beekes, EDG)."
    },
@@ -68994,7 +68994,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "그곳,",
     "gloss_en": "him",
-    "syntax": "[PP [P ἐνίδρυται] [NP αὐτῷ]] 전치사 ἐνίδρυται의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP αὐτῷ]] 전치사 ἐν의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -69072,7 +69072,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n. (Ionic)",
     "gloss_kr": "신전",
     "gloss_en": "sanctuary",
-    "syntax": "[PP [P Βορυσθενεῗται] [NP ἱροῦ]] 전치사 Βορυσθενεῗται의 지배를 받는다.",
+    "syntax": "[NP ἱροῦ] 전치사의 지배를 받는 말이다.",
     "background": "신전이다.",
     "etymology": "ἱρόν은 ἱερός의 '신전'이다. hierarchy가 동계다(Beekes, EDG)."
    },
@@ -69105,7 +69105,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "휘파니스",
     "gloss_en": "Hypanis",
-    "syntax": "[PP [P κατοίκηνται] [NP Ὑπάνι]] 전치사 κατοίκηνται의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP Ὑπάνι]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "강이다.",
     "etymology": "Ὕπανις는 지금의 남부크 강이다. 이란어 이름으로 본다."
    },
@@ -69178,7 +69178,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~부터",
     "gloss_en": "from",
-    "syntax": "[PP [P ἀπὸ] [NP ἀπὸ]] 전치사구를 이끌며 뒤의 ἀπὸ에 걸린다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτων]] 전치사구를 이끌며 뒤의 τούτων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
@@ -69189,7 +69189,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "이들",
     "gloss_en": "these matters",
-    "syntax": "[PP [P τὰ] [NP τούτων]] 전치사 τὰ의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -69211,7 +69211,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "강,",
     "gloss_en": "of rivers",
-    "syntax": "[PP [P τούτων] [NP ποταμῶν]] 전치사 τούτων의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ποταμῶν]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "강이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -69377,7 +69377,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "북",
     "gloss_en": "of the North Wind",
-    "syntax": "[PP [P ῥέει] [NP βορέω]] 전치사 ῥέει의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP βορέω]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍, 북쪽'이다. PIE *gʷerH-(산)에 잇는 설이 있다. boreal이 여기서 온다(Beekes, EDG)."
    },
@@ -69421,7 +69421,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "호수,",
     "gloss_en": "lake, sea",
-    "syntax": "[PP [P ῥέει] [NP λίμνης]] 전치사 ῥέει의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP λίμνης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수, 늪'이다. limnology가 여기서 온다. PIE *(s)lei-(질척하다)에 잇는다(Beekes, EDG)."
    },
@@ -69610,7 +69610,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "휘블라이아,",
     "gloss_en": "Hylaea",
-    "syntax": "[PP [P ἐκδιδοῖ] [NP Ὑβλαίην]] 전치사 ἐκδιδοῖ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ὑβλαίην]] 전치사 ἐς의 지배를 받는다.",
     "background": "숲 지방 휠라이아다.",
     "etymology": "Ὑλαίη는 ὕλη의 '숲 지방'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -69784,7 +69784,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "호수,",
     "gloss_en": "lake, sea",
-    "syntax": "[PP [P ὁρμᾶται] [NP λίμνης]] 전치사 ὁρμᾶται의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP λίμνης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수, 늪'이다. limnology가 여기서 온다. PIE *(s)lei-(질척하다)에 잇는다(Beekes, EDG)."
    },
@@ -69850,7 +69850,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m. (Ionic)",
     "gloss_kr": "스퀴타이의",
     "gloss_en": "Scythians",
-    "syntax": "[PP [P μέσων] [NP Σκυθέων]] 전치사 μέσων의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP Σκυθέων]] 전치사 διὰ의 지배를 받는다.",
     "background": "스퀴타이 사람들이다.",
     "etymology": "Σκύθης는 스퀴타이 시조다. 이란어 *skuδa-(궁수)로 본다."
    },
@@ -69907,7 +69907,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "시,",
     "gloss_en": "city",
-    "syntax": "[PP [P ἐκδιδοῖ] [NP πόλιν]] 전치사 ἐκδιδοῖ의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP πόλιν]] 전치사 κατὰ의 지배를 받는다.",
     "background": "도시다.",
     "etymology": "πόλις는 도시와 시민 공동체를 뜻하는 명사다. PIE *tpolH-(요새)에서 왔다. 산스크리트어 púr-, 리투아니아어 pilìs가 동계어다. 영어 politics, police가 여기서 나왔다(Beekes, EDG)."
    },
@@ -69929,7 +69929,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.acc.f.",
     "gloss_kr": "오른쪽",
     "gloss_en": "right",
-    "syntax": "[PP [P ἀπέργων] [NP δεξιὴν]] 전치사 ἀπέργων의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP δεξιὴν]] 전치사 ἐς의 지배를 받는다.",
     "background": "오른쪽에 둔다.",
     "etymology": "δεξιός는 '오른쪽의'다. PIE *deḱs-(오른쪽)에서 왔다. dexterous가 동계다(Beekes, EDG)."
    },
@@ -70136,7 +70136,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "보뤼스테네스",
     "gloss_en": "Borysthenes",
-    "syntax": "[PP [P ἀπέσχισται] [NP Βορυσθένεος]] 전치사 ἀπέσχισται의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Βορυσθένεος]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "드니프로 강이다.",
     "etymology": "Βορυσθένης는 드니프로 강이다. 이란어로 '넓은 곳'이라 본다."
    },
@@ -70180,7 +70180,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f. (Ionic)",
     "gloss_kr": "곳",
     "gloss_en": "land",
-    "syntax": "[PP [P ἀπέσχισται] [NP χώρης]] 전치사 ἀπέσχισται의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP χώρης]] 전치사 κατὰ의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -70191,7 +70191,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP γινώσκεται]] 전치사구를 이끌며 뒤의 γινώσκεται에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -70314,7 +70314,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "곳,",
     "gloss_en": "area",
-    "syntax": "[PP [P ἀπέσχισται] [NP χώρου]] 전치사 ἀπέσχισται의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP χώρου]] 전치사 ἐκ의 지배를 받는다.",
     "background": "그 곳이다.",
     "etymology": "χῶρος는 '곳'이다. choro-가 여기서 온다. PIE *ǵʰeh₁-(비다)에 잇는다(Beekes, EDG)."
    },
@@ -70370,7 +70370,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "enclitic intensive",
     "gloss_kr": "바로",
     "gloss_en": "indeed",
-    "syntax": "[XP [HEAD περ] [ADJUNCT περ]] περ의 뜻을 강조·한정하는 소사다.",
+    "syntax": "[PtclP περ] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
     "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
     "etymology": "PIE 어근 *per-('너머로, 접하여, 강조')에서 파생된 부사/소사 형태로서, 접두사 및 전치사 *per-와 동일 어원이다. 라틴어 per('~를 통해'), 고대 고지 독일어 fer('멀리'), 산스크리트어 pári('둘레에') 등과 동계어 관계를 공유한다. LSJ 및 Beekes(EDG)는 이 소사가 본래 위치적·방향적 접두사에서 발달하여 특정 단어나 관계사를 정밀하게 한정하는 강조 전속사(enclitic particle)로 기능 전환을 겪었다고 설명한다. 현대 그리스어에서는 독립된 소사로는 사라졌으나, 단어 내부의 합성 요소나 고전어 인용구 속에 그 어원적 형태가 잔재해 있다."
    },
@@ -70459,7 +70459,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바다",
     "gloss_en": "sea",
-    "syntax": "[PP [P ῥέων] [NP θάλασσαν]] 전치사 ῥέων의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP θάλασσαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "바다다.",
     "etymology": "Beekes(EDG)는 θάλασσα를 인도유럽조어(PIE) 어근으로 설명할 수 없는 전형적인 선그리스어(Pre-Greek) 기층 어휘로 분류한다. 이중 자음 요소 *-ss- / *-tt- (θάλασσα / θάλαττα) 및 음운적 구조는 그리스인들이 에게해 지역에 진출하기 전 기존 기층 주민으로부터 바다 관련 명칭을 차용한 증거다. 동계어나 연관 형태로는 아나톨리아어파 및 그리스 기층의 지명·어휘 요소들(예: Ἀλικαρνασσός의 -σσ- 접미사)이 비인도유럽어 기층 대응물로 제시된다. 아티카 방언의 θάλαττα와 달리 이오니아 방언 표기인 θάλασσα가 유지되었으며, 속격 어미 -ης가 결합하여 θαλάσσης가 되었다. Chantraine(DELG)에 따르면 이 차용어는 그리스어 내부에서 기존 PIE 계열 해양 어휘(ποντός, πέλαγος)와 사분되어 특유의 '신비롭고 거대한 바다'를 뜻하게 되었다. 현대 그리스어에서 θάλασσα(thálassa, '바다')로 일상 생활에서 가장 흔히 쓰이며, 현대 영어의 thalassocracy(해양지배권)나 thalassemia(지중해빈혈) 등의 학술 용어로 남아 있다."
    },
@@ -70637,7 +70637,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "휘파퀴리스.",
     "gloss_en": "Hypacyris",
-    "syntax": "[PP [P ἐκδιδοῖ] [NP Ὑπάκυριν]] 전치사 ἐκδιδοῖ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ὑπάκυριν]] 전치사 ἐς의 지배를 받는다.",
     "background": "강 이름이다.",
     "etymology": "Ὑπάκυρις는 흑해 북쪽의 강이다. 이란어 이름으로 본다."
    }
@@ -70754,7 +70754,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "호수",
     "gloss_en": "lake, sea",
-    "syntax": "[PP [P ὁρμώμενος] [NP λίμνης]] 전치사 ὁρμώμενος의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP λίμνης]] 전치사 ἐκ의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수, 늪'이다. limnology가 여기서 온다. PIE *(s)lei-(질척하다)에 잇는다(Beekes, EDG)."
    },
@@ -70844,7 +70844,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "호수",
     "gloss_en": "lake, marsh, pool",
-    "syntax": "[PP [P ἐκδιδοῖ] [NP λίμνην]] 전치사 ἐκδιδοῖ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP λίμνην]] 전치사 ἐς의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수, 늪'이다. limnology가 여기서 온다. PIE *(s)lei-(질척하다)에 잇는다(Beekes, EDG)."
    },
@@ -70989,7 +70989,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "타나이스",
     "gloss_en": "Tanais",
-    "syntax": "[PP [P ἐσβάλλει] [NP Τάναϊν]] 전치사 ἐσβάλλει의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Τάναϊν]] 전치사 ἐς의 지배를 받는다.",
     "background": "강 이름이다.",
     "etymology": "Τάναϊς는 지금의 돈 강이다. 이란어 *dānu(강)에서 왔다. Don, Danube가 동계다."
    },
@@ -71307,7 +71307,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.dat.f.",
     "gloss_kr": "스퀴티아",
     "gloss_en": "Scythia",
-    "syntax": "[PP [P ἀναφυομένη] [NP Σκυθικῆ]] 전치사 ἀναφυομένη의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Σκυθικῆ]] 전치사 ἐν의 지배를 받는다.",
     "background": "스퀴타이 땅이다.",
     "etymology": "Σκυθική는 스퀴타이 땅이다. 민족 이름 Σκύθης에서 왔다."
    },
@@ -71662,7 +71662,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "다음과 같이",
     "gloss_en": "the following",
-    "syntax": "[PP [P διακέεται] [NP τάδε]] 전치사 διακέεται의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP τάδε]] 전치사 κατὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "PIE 재구형 지시 대명사간 어근 *to-에 강조형 접미사 *-de가 결합한 형태이며, 원시인도유럽어의 원격/근격 지시 체계에 기원한다. Chantraine(DELG)은 이 지시사가 호메로스 시기부터 이미 관사적 용법과 대명사적 용법을 동시에 지니며 고대 그리스어 지시 체계의 축을 이뤘다고 설명한다. 동계어로 산스크리트어 tád('그것'), 고대 영어 þæt('that') 등이 있으며, 게르만어파와 그리스어 사이의 지시사 격변화 및 접미사 결합 양상을 잘 보여준다. 현대 그리스어의 지시사 체계에도 이 고대 지시 대명사의 파생 형태들이 다양한 통사적 환경에서 잔존해 있다."
    },
@@ -71941,7 +71941,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "이들,",
     "gloss_en": "these",
-    "syntax": "[PP [P ἱλάσκονται] [NP τούτους]] 전치사 ἱλάσκονται의 지배를 받는다.",
+    "syntax": "[PP [P μετὰ] [NP τούτους]] 전치사 μετὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -72647,7 +72647,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "아레스에게.",
     "gloss_en": "to Ares",
-    "syntax": "[PP [P ποιέειν] [NP Ἄρεϊ]] 전치사 ποιέειν의 지배를 받는다.",
+    "syntax": "[PP [P πλὴν] [NP Ἄρεϊ]] 전치사 πλὴν의 지배를 받는다.",
     "background": "전쟁의 신이다.",
     "etymology": "Ἄρης는 전쟁의 신이다. ἀρή(파멸)에 잇는다. Areopagus가 동계다(Beekes, EDG)."
    },
@@ -73000,7 +73000,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "짐승의",
     "gloss_en": "beast",
-    "syntax": "[PP [P ὄπισθε] [NP κτήνεος]] 전치사 ὄπισθε의 지배를 받는다.",
+    "syntax": "[NP κτήνεος] 전치사의 지배를 받는 말이다.",
     "background": "짐승이다.",
     "etymology": "κτῆνος는 κτάομαι의 '재산인 가축'이다. PIE *tek-(얻다)에 잇는다(Beekes, EDG)."
    },
@@ -73528,7 +73528,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "삶기.",
     "gloss_en": "boiling",
-    "syntax": "[PP [P τρέπεται] [NP ἕψησιν]] 전치사 τρέπεται의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἕψησιν]] 전치사 πρὸς의 지배를 받는다.",
     "background": "고기를 삶는 일이다.",
     "etymology": "ἕψησις는 ἕψω의 '삶기'다. 어원은 확실하지 않다(Beekes, EDG)."
    }
@@ -73678,7 +73678,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "삶기",
     "gloss_en": "boiling",
-    "syntax": "[PP [P ἐξεύρηται] [NP ἕψησιν]] 전치사 ἐξεύρηται의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἕψησιν]] 전치사 ἐς의 지배를 받는다.",
     "background": "삶는 법이다.",
     "etymology": "ἕψησις는 ἕψω의 '삶기'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -73904,7 +73904,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "가마솥",
     "gloss_en": "cauldrons",
-    "syntax": "[PP [P ἐσβάλλουσι] [NP λέβητας]] 전치사 ἐσβάλλουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP λέβητας]] 전치사 ἐς의 지배를 받는다.",
     "background": "삶는 솥이다.",
     "etymology": "λέβης는 '가마솥'이다. lebes가 여기서 온다. 그리스 이전 말로 본다(Beekes, EDG)."
    },
@@ -74036,7 +74036,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "이것들",
     "gloss_en": "these",
-    "syntax": "[PP [P ἐσβάλλοντες] [NP τούτους]] 전치사 ἐσβάλλοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP τούτους]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -74249,7 +74249,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "위",
     "gloss_en": "belly",
-    "syntax": "[PP [P ἐσβάλλοντες] [NP γαστέρας]] 전치사 ἐσβάλλοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP γαστέρας]] 전치사 ἐς의 지배를 받는다.",
     "background": "짐승의 위다.",
     "etymology": "γαστήρ는 '배'다. gastro-가 여기서 온다. PIE *gras-(삼키다)에 잇는다(Beekes, EDG)."
    },
@@ -74838,7 +74838,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἔμπροσθε]] 전치사구를 이끌며 뒤의 ἔμπροσθε에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -75143,7 +75143,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "다음과 같이.",
     "gloss_en": "thus",
-    "syntax": "[PP [P θύουσι] [NP ὧδε]] 전치사 θύουσι의 지배를 받는다.",
+    "syntax": "[NP ὧδε] 전치사의 지배를 받는 말이다.",
     "background": "다른 방식이다.",
     "etymology": "PIE 지시 대명사 *so-/*to-의 격변화형에서 유래한 것으로, *s-/*t- 어근에 지시 부사 접미사 *-de가 결합한 형태이다. Beekes(EDG)는 이를 *so-/*to-의 중성 대격형 *tod에 방향 접미사가 붙은 것으로 분석하며, 후두음이론상 *s-/*t- 어근은 PIE *so-/*to-의 e급 어간으로 본다. 그리스어 내에서 ὧδε는 ὅδε(이 사람)와 동계이며, 호메로스 방언에서는 지시 대명사의 격변화와 연동되어 쓰인다. 현대 그리스어에서는 '여기에'를 뜻하는 ἐδώ로 의미가 전이되었으나, 고전기까지는 이와 같이 '이와 같이'라는 양태 부사로 널리 쓰였다."
    },
@@ -75165,7 +75165,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "구역",
     "gloss_en": "nome (district)",
-    "syntax": "[PP [P ἐσίδρυται] [NP νομοὺς]] 전치사 ἐσίδρυται의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP νομοὺς]] 전치사 κατὰ의 지배를 받는다.",
     "background": "지방 행정 구역이다.",
     "etymology": "νομός는 νέμω의 '나눈 구역'이다. PIE *nem-(나누다)에서 왔다. nome이 여기서 온다(Beekes, EDG)."
    },
@@ -75332,7 +75332,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "스타디온",
     "gloss_en": "stades",
-    "syntax": "[PP [P συννενέαται] [NP σταδίους]] 전치사 συννενέαται의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP σταδίους]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "거리 단위다.",
     "etymology": "στάδιον은 약 180m의 길이다. stadium이 여기서 온다. PIE *steh₂-(서다)에 잇는다(Beekes, EDG)."
    },
@@ -75609,7 +75609,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "한 (변)은",
     "gloss_en": "one",
-    "syntax": "[PP [P ἐπιβατόν] [NP ἓν]] 전치사 ἐπιβατόν의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP ἓν]] 전치사 κατὰ의 지배를 받는다.",
     "background": "한 면이다.",
     "etymology": "εἷς는 '하나'다. PIE *sem-(하나)에서 왔다. 라틴어 semel, 영어 same이 동계어다. hen-이 여기서 왔다(Beekes, EDG)."
    },
@@ -75804,7 +75804,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "겨울.",
     "gloss_en": "winter",
-    "syntax": "[PP [P ὑπονοστέει] [NP χειμώνων]] 전치사 ὑπονοστέει의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP χειμώνων]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "겨울 때문이다.",
     "etymology": "χειμών은 '겨울, 폭풍'이다. PIE *ǵʰey-m-(겨울)에서 왔다. hibernate가 동계다(Beekes, EDG)."
    },
@@ -75859,7 +75859,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "성역",
     "gloss_en": "enclosure",
-    "syntax": "[PP [P ἵδρυται] [NP σηκοῦ]] 전치사 ἵδρυται의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP σηκοῦ]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "신성한 단이다.",
     "etymology": "σηκός는 '울타리 친 성역'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -76226,7 +76226,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m. (Ionic)",
     "gloss_kr": "신들;",
     "gloss_en": "to the gods",
-    "syntax": "[PP [P τοῖσι] [NP θεοῖσι]] 전치사 τοῖσι의 지배를 받는다.",
+    "syntax": "[NP θεοῖσι] 전치사의 지배를 받는 말이다.",
     "background": "신들이다.",
     "etymology": "θεός는 확정된 PIE 재구형이 없는 명사로, *dʰeh₁s-(신성한 것)에서 왔다는 설이 있으며 이 경우 라틴어 fānum(신전)·fēstus(축제의)·fēriae(휴일)와 같은 어근이 된다. 이 어근을 *dʰeh₁-(놓다, 세우다)와 연결하는 설명도 있으나 모두 확정적이지 않다. 라틴어 deus는 θεός와 같은 어원이 아니라 *dyēus, 곧 Ζεύς 계열이므로 두 단어의 모양이 닮은 것은 우연으로 본다. 어두 *dʰ가 그리스어에서 무성 유기음 θ로 나타난 것이 이 설의 음운 근거이며, 여성형은 θεά다. 영어 theology(θεολογία), atheism(ἄθεος), enthusiasm(ἐνθουσιασμός), pantheon(πάνθειον)에 이 어간이 남아 있고 현대 그리스어 θεός로 그대로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    }
@@ -76332,7 +76332,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "남자 중",
     "gloss_en": "of men",
-    "syntax": "[PP [P ἄνδρα] [NP ἀνδρῶν]] 전치사 ἄνδρα의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP ἀνδρῶν]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "남자다.",
     "etymology": "PIE 어근 *h₂nḗr('남성, 사내, 힘 있는 자')에서 유래하였으며, 후두음 *h₂가 어두 모음 ἀ-로 음가화(vocalization)된 형태이다. 산스크리트어 nṛ('사내, 영웅') 및 아르메니아어 ayr('남성'), 라틴어 동계 어근 ner-(Nero 고유명사 원형)이 확고한 인도유럽어 동계어로 확인된다. Frisk(GEW) 및 Beekes(EDG)는 주격 단수 ἀνήρ에서 유래한 영급 어간 *h₂n-r-ó-s가 자음군 사이에 삽입음(epenthesis) -δ-를 발생시켜 속격 ἀνδρός로 변화한 음운 이화 및 삽음 법칙을 명시한다. 현대 그리스어 ανήρας, άνδρας('남자') 및 영어의 android(인조인간), Andrew(남자다운) 같은 학술어·인명 속 어원으로 널리 보존되어 있다."
    },
@@ -76510,7 +76510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "according to",
-    "syntax": "[PP [P κατὰ] [NP ἀποσφάζουσι]] 전치사구를 이끌며 뒤의 ἀποσφάζουσι에 걸린다.",
+    "syntax": "[PP [P κατὰ] [NP κεφαλέων]] 전치사구를 이끌며 뒤의 κεφαλέων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -76521,7 +76521,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "~의",
     "gloss_en": "of the",
-    "syntax": "[DP [D τῶν] [NP ἀποσφάζουσι]] ἀποσφάζουσι에 붙는 관사다.",
+    "syntax": "[DP [D τῶν]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -76532,7 +76532,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f.",
     "gloss_kr": "머리",
     "gloss_en": "from heads",
-    "syntax": "[PP [P ἐπισπείσωσι] [NP κεφαλέων]] 전치사 ἐπισπείσωσι의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP κεφαλέων]] 전치사 κατὰ의 지배를 받는다.",
     "background": "머리다.",
     "etymology": "κεφαλή는 '머리'다. PIE *gʰebʰ-(e)l-(머리)에서 왔다. cephalic이 여기서 왔다(Beekes, EDG)."
    },
@@ -76588,7 +76588,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "그릇",
     "gloss_en": "vessels",
-    "syntax": "[PP [P ἀποσφάζουσι] [NP ἄγγος]] 전치사 ἀποσφάζουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἄγγος]] 전치사 ἐς의 지배를 받는다.",
     "background": "피를 받는 통이다.",
     "etymology": "ἄγγος는 '그릇'이다. angio-가 여기서 온다. 그리스 이전 말로 본다(Beekes, EDG)."
    },
@@ -76666,7 +76666,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "더미",
     "gloss_en": "heap, mass",
-    "syntax": "[PP [P ἀνενείκαντες] [NP ὄγκον]] 전치사 ἀνενείκαντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ὄγκον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "나무 더미다.",
     "etymology": "ὄγκος는 '덩어리'다. oncology가 여기서 온다. PIE *h₁neḱ-(지다)에 잇는다(Beekes, EDG)."
    },
@@ -76861,7 +76861,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n. (Ionic)",
     "gloss_kr": "성소",
     "gloss_en": "sanctuary",
-    "syntax": "[PP [P ποιεῦσι] [NP ἱρὸν]] 전치사 ποιεῦσι의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP ἱρὸν]] 전치사 παρὰ의 지배를 받는다.",
     "background": "성소다.",
     "etymology": "ἱρόν은 ἱερός의 '신전'이다. hierarchy가 동계다(Beekes, EDG)."
    },
@@ -77007,7 +77007,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.f.",
     "gloss_kr": "손",
     "gloss_en": "hands",
-    "syntax": "[PP [P ἀποταμόντες] [NP χερσὶ]] 전치사 ἀποταμόντες의 지배를 받는다.",
+    "syntax": "[PP [P σὺν] [NP χερσὶ]] 전치사 σὺν의 지배를 받는다.",
     "background": "팔까지 함께 자른다.",
     "etymology": "χείρ는 '손'이다. chiro-, surgery가 여기서 온다. PIE *ǵʰes-r-(손)에서 왔다(Beekes, EDG)."
    },
@@ -77040,7 +77040,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "공중",
     "gloss_en": "mist",
-    "syntax": "[PP [P ἱεῖσι] [NP ἠέρα]] 전치사 ἱεῖσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἠέρα]] 전치사 ἐς의 지배를 받는다.",
     "background": "공중이다.",
     "etymology": "ἀήρ는 '안개, 공기'다. air, aero-가 여기서 온다. PIE *h₂wer-(들다)에 잇는다(Beekes, EDG)."
    },
@@ -77439,7 +77439,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f. (Ionic)",
     "gloss_kr": "땅",
     "gloss_en": "country",
-    "syntax": "[PP [P τρέφειν] [NP χώρῃ]] 전치사 τρέφειν의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP χώρῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -77523,7 +77523,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "전쟁",
     "gloss_en": "war",
-    "syntax": "[PP [P ἔχοντα] [NP πόλεμον]] 전치사 ἔχοντα의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP πόλεμον]] 전치사 ἐς의 지배를 받는다.",
     "background": "전쟁이다.",
     "etymology": "πόλεμος는 '전쟁'이다. polemic이 여기서 온다. PIE *pelh₁-(흔들다)에서 왔다(Beekes, EDG)."
    },
@@ -77759,7 +77759,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "싸움,",
     "gloss_en": "in battle",
-    "syntax": "[PP [P φονεύσῃ] [NP μάχῃ]] 전치사 φονεύσῃ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP μάχῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "싸움이다.",
     "etymology": "μάχη는 '싸움'이다. logomachy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -77916,7 +77916,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "~한",
     "gloss_en": "the",
-    "syntax": "[DP [D τὴν] [NP λάβωσι]] λάβωσι에 붙는 관사다.",
+    "syntax": "[DP [D τὴν]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -78102,7 +78102,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "귀",
     "gloss_en": "ears",
-    "syntax": "[PP [P περιταμὼν] [NP ὦτα]] 전치사 περιταμὼν의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP ὦτα]] 전치사 περὶ의 지배를 받는다.",
     "background": "귀다.",
     "etymology": "οὖς는 '귀'다. oto-가 여기서 온다. PIE *h₂ows-(귀)에서 왔다. ear, aural이 동계다(Beekes, EDG)."
    },
@@ -78170,7 +78170,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 뒤에",
     "gloss_en": "after",
-    "syntax": "[PP [P μετὰ] [NP μετὰ]] 전치사구를 이끌며 뒤의 μετὰ에 걸린다.",
+    "syntax": "[PP [P μετὰ] [NP βοὸς]] 전치사구를 이끌며 뒤의 βοὸς에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 재구형 *me-t-uh₂ 또는 어근 *medʰi-('중간, 사이에', e급 어간)와 연관되며, 라틴어 medius, 고대 영어 mid, 고대 고지 독일어 mit('함께') 등과 직접 동계어 관계를 맺는다. 호메로스 언어에서 대격(acc.)을 지배할 때는 '~의 한가운데로, ~ 속으로'라는 이동과 방향의 의미를 띠고, 속격(gen.)과 쓰일 때는 '함께', 여격(dat.)과 쓰일 때는 '사이에'라는 정적인 의미를 지니는 격 지배 분화(case-governance differentiation)를 겪었다; 이 변화는 Chantraine(DELG)에 의해 세부 분석된 바 있다. 현대 그리스어에서도 메타(μετά)는 전치사 및 '너머, 변형'을 뜻하는 접두사(meta-)로 활발히 사용된다. 영어의 metabolism, metaphor 등에 접두사 형태의 흔적이 뚜렷이 남아 있다."
    },
@@ -78361,7 +78361,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "고삐",
     "gloss_en": "bridle",
-    "syntax": "[PP [P ἐξάπτει] [NP χαλινῶν]] 전치사 ἐξάπτει의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP χαλινῶν]] 전치사 ἐκ의 지배를 받는다.",
     "background": "재갈이다.",
     "etymology": "χαλινός는 '재갈'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -78439,7 +78439,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "거기",
     "gloss_en": "this point",
-    "syntax": "[PP [P ἐξάπτει] [NP τούτου]] 전치사 ἐξάπτει의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP τούτου]] 전치사 ἐκ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -78669,7 +78669,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "벗긴 가죽",
     "gloss_en": "flayed skin",
-    "syntax": "[PP [P χλαίνας] [NP ἀποδερμάτων]] 전치사 χλαίνας의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP ἀποδερμάτων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "머릿가죽이다.",
     "etymology": "ἀπόδερμα는 ἀποδέρω의 '벗긴 가죽'이다. PIE *der-에서 왔다(Beekes, EDG)."
    },
@@ -79212,7 +79212,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "나무",
     "gloss_en": "of wood",
-    "syntax": "[PP [P διατείναντες] [NP ξύλων]] 전치사 διατείναντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ξύλων]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "나무다.",
     "etymology": "ξύλον은 '나무, 목재'다. 어원은 확실하지 않다. xylophone이 여기서 온다(Beekes, EDG)."
    },
@@ -79234,7 +79234,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "말",
     "gloss_en": "horses",
-    "syntax": "[PP [P περιφέρουσι] [NP ἵππων]] 전치사 περιφέρουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP ἵππων]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "말이다.",
     "etymology": "PIE 재구형 *m-k'w-os(e-급 어간 *h₁ek̂wos, '말')에서 유래하였으며, Beekes(EDG)와 Chantraine(DELG) 모두 이 재구형을 지지한다. 라틴어 equus, 산스크리트어 áśva-, 고대 아일랜드어 ech가 직접적인 동계어이다. 초기 미케네 그리스어 선형B 문명 토판(Knossos/Pylos)에서는 i-qo 형태(이중모음 및 어두 기식화 이전 단계)로 출토된다. 두번째 어두 기식(rough breathing ἱ-)과 -ππ- 이중자음화는 어두 후두음 *h₁ 및 자음군 *-kw-의 이화 및 접합 과정에서 발생한 음운 변화이다. 현대 언어에서는 영어 hippo- (hippopotamus, hippodrome) 등의 상층 차용 어근으로 흔적이 남아 있다."
    },
@@ -79363,7 +79363,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "머리,",
     "gloss_en": "heads",
-    "syntax": "[PP [P ἀποπρίσας] [NP κεφαλάς]] 전치사 ἀποπρίσας의 지배를 받는다.",
+    "syntax": "[NP κεφαλάς] 전치사의 지배를 받는 말이다.",
     "background": "머리다.",
     "etymology": "κεφαλή는 '머리'다. PIE *gʰebʰ-(e)l-(머리)에서 왔다. cephalic이 여기서 왔다(Beekes, EDG)."
    },
@@ -80485,7 +80485,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "구역",
     "gloss_en": "pasture, grazing land",
-    "syntax": "[PP [P τῷ] [NP νομῷ]] 전치사 τῷ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP νομῷ]] 전치사 ἐν의 지배를 받는다.",
     "background": "구역이다.",
     "etymology": "νομός는 νέμω의 '나눈 구역'이다. PIE *nem-(나누다)에서 왔다. nome이 여기서 온다(Beekes, EDG)."
    },
@@ -80541,7 +80541,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "그것",
     "gloss_en": "whose",
-    "syntax": "[PP [P κρητῆρα] [NP οὗ]] 전치사 κρητῆρα의 지배를 받는다.",
+    "syntax": "[PP [P ἀπʼ] [NP οὗ]] 전치사 ἀπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -81515,7 +81515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "하나",
     "gloss_en": "one",
-    "syntax": "[PP [P συντιθεῖσι] [NP μίαν]] 전치사 συντιθεῖσι의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP μίαν]] 전치사 κατὰ의 지배를 받는다.",
     "background": "하나다.",
     "etymology": "εἷς는 '하나'다. PIE *sem-(하나)에서 왔다. 라틴어 semel, 영어 same이 동계어다. hen-이 여기서 왔다(Beekes, EDG)."
    },
@@ -81891,7 +81891,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "손가락",
     "gloss_en": "finger",
-    "syntax": "[PP [P διαπλέκων] [NP δακτύλοισι]] 전치사 διαπλέκων의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP δακτύλοισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "손가락이다.",
     "etymology": "δάκτυλος는 '손가락'이다. dactyl, date가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -82508,7 +82508,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -82861,7 +82861,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "점술",
     "gloss_en": "divination",
-    "syntax": "[PP [P φαίνεται] [NP μαντικῇ]] 전치사 φαίνεται의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP μαντικῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "점술이다.",
     "etymology": "μαντική는 μάντις의 '점술'이다. PIE *men-(생각하다)에서 왔다(Beekes, EDG)."
    },
@@ -82927,7 +82927,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "이것",
     "gloss_en": "these things",
-    "syntax": "[PP [P φαίνεται] [NP ταῦτα]] 전치사 φαίνεται의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP ταῦτα]] 전치사 διὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -83260,7 +83260,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "점술",
     "gloss_en": "divination",
-    "syntax": "[PP [P ἐσορῶντες] [NP μαντικὴν]] 전치사 ἐσορῶντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP μαντικὴν]] 전치사 ἐς의 지배를 받는다.",
     "background": "점술이다.",
     "etymology": "μαντική는 μάντις의 '점술'이다. PIE *men-(생각하다)에서 왔다(Beekes, EDG)."
    },
@@ -84015,7 +84015,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP μέσα]] 전치사구를 이끌며 뒤의 μέσα에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -84048,7 +84048,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "마른 가지.",
     "gloss_en": "brushwood",
-    "syntax": "[PP [P κατεργνῦσι] [NP φρύγανα]] 전치사 κατεργνῦσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP φρύγανα]] 전치사 ἐς의 지배를 받는다.",
     "background": "땔감이다.",
     "etymology": "φρύγανον은 φρύγω의 '마른 잔가지'다. PIE *bʰer-(굽다)에 잇는다(Beekes, EDG)."
    },
@@ -84415,7 +84415,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "죄목",
     "gloss_en": "charges",
-    "syntax": "[PP [P κατακαίουσι] [NP αἰτίας]] 전치사 κατακαίουσι의 지배를 받는다.",
+    "syntax": "[PP [P διʼ] [NP αἰτίας]] 전치사 διʼ의 지배를 받는다.",
     "background": "죄목이다.",
     "etymology": "αἰτίη는 '탓, 까닭'이다. etiology가 여기서 온다. PIE *h₂ey-(몫)에서 왔다(Beekes, EDG)."
    },
@@ -84763,7 +84763,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에게",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP ἂν]] 전치사구를 이끌며 뒤의 ἂν에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP κύλικα]] 전치사구를 이끌며 뒤의 κύλικα에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -84774,7 +84774,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~한 이들",
     "gloss_en": "the",
-    "syntax": "[PP [P ὧδε] [NP τοὺς]] 전치사 ὧδε의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP τοὺς]] 전치사 πρὸς의 지배를 받는다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -84819,7 +84819,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "술잔",
     "gloss_en": "cup",
-    "syntax": "[PP [P ἐγχέαντες] [NP κύλικα]] 전치사 ἐγχέαντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP κύλικα]] 전치사 ἐς의 지배를 받는다.",
     "background": "술잔이다.",
     "etymology": "κύλιξ는 '술잔'이다. kylix가 여기서 온다. calix(성배)와 견주기도 한다(Beekes, EDG)."
    },
@@ -85089,7 +85089,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "술잔",
     "gloss_en": "cup",
-    "syntax": "[PP [P ἀποβάψαντες] [NP κύλικα]] 전치사 ἀποβάψαντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP κύλικα]] 전치사 ἐς의 지배를 받는다.",
     "background": "술잔이다.",
     "etymology": "κύλιξ는 '술잔'이다. kylix가 여기서 온다. calix(성배)와 견주기도 한다(Beekes, EDG)."
    },
@@ -85474,7 +85474,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "게르로이",
     "gloss_en": "Gerrhus",
-    "syntax": "[PP [P ταφαὶ] [NP Γέρροισι]] 전치사 ταφαὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Γέρροισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "왕릉이 있는 지방이다.",
     "etymology": "Γέρρος는 스퀴타이의 강이자 지역이다. 어원은 알려져 있지 않다."
    },
@@ -85497,7 +85497,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ὃ]] 전치사구를 이끌며 뒤의 ὃ에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -85508,7 +85508,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "~한 (곳)",
     "gloss_en": "he",
-    "syntax": "[DP [D ὃ] [NP ὃ]] ὃ에 붙는 관사다.",
+    "syntax": "[DP [D ὃ] [NP Βορυσθένης]] Βορυσθένης에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -86036,7 +86036,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "수레",
     "gloss_en": "wagon",
-    "syntax": "[PP [P κομίζουσι] [NP ἁμάξῃ]] 전치사 κομίζουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ἁμάξῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "수레다.",
     "etymology": "ἅμαξα는 ἅμα와 ἄξων의 '짐수레'다. PIE *h₂eḱs-(축)에서 왔다. axle, axis가 동계다(Beekes, EDG)."
    },
@@ -86069,7 +86069,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "부족.",
     "gloss_en": "people",
-    "syntax": "[PP [P κομίζουσι] [NP ἔθνος]] 전치사 κομίζουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἔθνος]] 전치사 ἐς의 지배를 받는다.",
     "background": "다른 부족이다.",
     "etymology": "ἔθνος는 '무리, 민족'이다. ethnic이 여기서 온다. PIE *swedʰ-(자기 것)에서 왔다(Beekes, EDG)."
    }
@@ -86486,7 +86486,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "수레",
     "gloss_en": "wagon",
-    "syntax": "[PP [P κομίζουσι] [NP ἀμάξῃ]] 전치사 κομίζουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ἀμάξῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "수레다.",
     "etymology": "ἅμαξα는 ἅμα와 ἄξων의 '짐수레'다. PIE *h₂eḱs-(축)에서 왔다. axle, axis가 동계다(Beekes, EDG)."
    },
@@ -86563,7 +86563,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "부족,",
     "gloss_en": "people",
-    "syntax": "[PP [P κομίζουσι] [NP ἔθνος]] 전치사 κομίζουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἔθνος]] 전치사 ἐς의 지배를 받는다.",
     "background": "부족이다.",
     "etymology": "ἔθνος는 '무리, 민족'이다. ethnic이 여기서 온다. PIE *swedʰ-(자기 것)에서 왔다(Beekes, EDG)."
    },
@@ -86642,7 +86642,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에게",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἦλθον]] 전치사구를 이끌며 뒤의 ἦλθον에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -86653,7 +86653,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~한 이들",
     "gloss_en": "the",
-    "syntax": "[PP [P ἦλθον] [NP τοὺς]] 전치사 ἦλθον의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP τοὺς]] 전치사 ἐς의 지배를 받는다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -86788,7 +86788,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "게르로이,",
     "gloss_en": "Gerrhus",
-    "syntax": "[PP [P εἰσὶ] [NP Γέρροισι]] 전치사 εἰσὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἔν] [NP Γέρροισι]] 전치사 ἔν의 지배를 받는다.",
     "background": "왕릉 지방이다.",
     "etymology": "Γέρρος는 스퀴타이의 강이자 지역이다. 어원은 알려져 있지 않다."
    },
@@ -86856,7 +86856,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "~의",
     "gloss_en": "of the",
-    "syntax": "[DP [D τῶν] [NP ἄρχουσι]] ἄρχουσι에 붙는 관사다.",
+    "syntax": "[DP [D τῶν]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -86912,7 +86912,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.f.",
     "gloss_kr": "무덤.",
     "gloss_en": "grave",
-    "syntax": "[PP [P εἰσὶ] [NP ταφῇσι]] 전치사 εἰσὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ταφῇσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "무덤이다.",
     "etymology": "ταφή는 θάπτω의 '장례, 무덤'이다. epitaph가 동계다. PIE *dʰembʰ-(파다)에 잇는다(Beekes, EDG)."
    }
@@ -87018,7 +87018,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.f.",
     "gloss_kr": "묘실",
     "gloss_en": "tomb",
-    "syntax": "[PP [P θέωσι] [NP θήκῃσι]] 전치사 θέωσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP θήκῃσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "묘실이다.",
     "etymology": "θήκη는 τίθημι의 '두는 곳'이다. apothecary, theca가 동계다. PIE *dʰeh₁-에서 왔다(Beekes, EDG)."
    },
@@ -87040,7 +87040,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "짚자리,",
     "gloss_en": "bed of leaves",
-    "syntax": "[PP [P θέωσι] [NP στιβάδος]] 전치사 θέωσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP στιβάδος]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "짚자리다.",
     "etymology": "στιβάς는 στείβω의 '풀을 다져 깐 자리'다. PIE *steyp-(뻣뻣하다, 다지다)에서 왔다(Beekes, EDG)."
    },
@@ -87241,7 +87241,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "빈자리",
     "gloss_en": "open space",
-    "syntax": "[PP [P θάπτουσι] [NP εὐρυχωρίῃ]] 전치사 θάπτουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP εὐρυχωρίῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "빈자리다.",
     "etymology": "εὐρυχωρίη는 εὐρύς와 χώρα의 '너른 빈자리'다. eury-가 동계다(Beekes, EDG)."
    },
@@ -88036,7 +88036,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "modal particle",
     "gloss_kr": "~라도",
     "gloss_en": "would",
-    "syntax": "[XP [HEAD ἂν] [ADJUNCT ἂν]] ἂν의 뜻을 강조·한정하는 소사다.",
+    "syntax": "[PtclP ἂν] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
     "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
     "etymology": "Chantraine(DELG)은 이를 공간 부사 *an-('위로, ~에')과의 연관성 속에서 설명하며, 게르만어파의 전치사적 부사들과 어원적 유사성을 지닌다. PIE 재구형의 정확한 단일 어원 확정은 어렵고, 고대 인도유럽어의 분리 가능한 방향·강세 부사에서 문법화(grammaticalization)된 것으로 평가된다. 그리스어 내부에서 가정법 및 희구법과 결합하여 잠재법(potential)과 조건절의 양상(modal)을 표시하는 고유의 문법 형태소로 진화했다. 헬레니즘 이후 코이네 그리스어와 중세 그리스어를 거쳐 현대 그리스어의 가정적 조동사 입자(na 등) 체계로 그 기능적 흔적이 분화되어 이어졌다."
    },
@@ -88451,7 +88451,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "to",
-    "syntax": "[PP [P ἐπὶ] [NP ἐπὶ]] 전치사구를 이끌며 뒤의 ἐπὶ에 걸린다.",
+    "syntax": "[PP [P ἐπὶ] [NP δύο]] 전치사구를 이끌며 뒤의 δύο에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
@@ -88473,7 +88473,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "나무",
     "gloss_en": "wood",
-    "syntax": "[PP [P ἥμισυ] [NP ξύλα]] 전치사 ἥμισυ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ξύλα]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "나무다.",
     "etymology": "ξύλον은 '나무, 목재'다. 어원은 확실하지 않다. xylophone이 여기서 온다(Beekes, EDG)."
    },
@@ -88595,7 +88595,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "acc.",
     "gloss_kr": "둘,",
     "gloss_en": "two",
-    "syntax": "[PP [P ἥμισυ] [NP δύο]] 전치사 ἥμισυ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP δύο]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "둘이다.",
     "etymology": "PIE 수사 어근 *dwóh₁ / *dwó(양수 표지 후두음 *h₁ 포함)에서 유래하며, Chantraine(DELG)과 Beekes(EDG)가 공히 명시하고 있다. 동계어로 라틴어 duo, 산스크리트어 dvā́, 고대 슬라브어 dъva, 영어 two 등이 완벽히 대응한다. 호메로스 고전 시가에서는 모음 교체 및 운율적 수용에 따라 음절 길이가 조정되어 δύω로 이형태화되었다. 현대 로망스어 및 영어의 dual, duo, double 등의 어휘에 고대 인도유럽어 어근의 자취가 뚜렷이 보존되어 있다."
    },
@@ -88717,7 +88717,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "길이",
     "gloss_en": "length",
-    "syntax": "[PP [P παχέα] [NP μήκεα]] 전치사 παχέα의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP μήκεα]] 전치사 κατὰ의 지배를 받는다.",
     "background": "몸길이다.",
     "etymology": "μῆκος는 '길이'다. PIE *meh₂ḱ-(길다)에서 왔다. macro-, meager가 동계다(Beekes, EDG)."
    },
@@ -88784,7 +88784,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "목,",
     "gloss_en": "neck",
-    "syntax": "[PP [P διελάσαντες] [NP τραχήλων]] 전치사 διελάσαντες의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP τραχήλων]] 전치사 μέχρι의 지배를 받는다.",
     "background": "목이다.",
     "etymology": "τράχηλος는 '목'이다. trachelo-가 여기서 온다. PIE *dʰregʰ-(돌다)에 잇는다(Beekes, EDG)."
    },
@@ -88840,7 +88840,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "바퀴 테;",
     "gloss_en": "wheel rim, arch",
-    "syntax": "[PP [P ἀναβιβάζουσι] [NP ἁψῖδας]] 전치사 ἀναβιβάζουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ἁψῖδας]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "바퀴 테다.",
     "etymology": "ἁψίς는 ἅπτω의 '바퀴 테, 둥근 틀'이다. apse가 여기서 온다(Beekes, EDG)."
    }
@@ -89034,7 +89034,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "넓적다리",
     "gloss_en": "thighs",
-    "syntax": "[PP [P ὑπολαμβάνουσι] [NP μηροὺς]] 전치사 ὑπολαμβάνουσι의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP μηροὺς]] 전치사 παρὰ의 지배를 받는다.",
     "background": "넓적다리다.",
     "etymology": "μηρός는 '넓적다리'다. PIE *mems-(살)에서 왔다. member가 동계다(Beekes, EDG)."
    },
@@ -89213,7 +89213,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "말,",
     "gloss_en": "horses",
-    "syntax": "[PP [P ἐμβαλόντες] [NP ἵππους]] 전치사 ἐμβαλόντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἵππους]] 전치사 ἐς의 지배를 받는다.",
     "background": "말이다.",
     "etymology": "PIE 재구형 *m-k'w-os(e-급 어간 *h₁ek̂wos, '말')에서 유래하였으며, Beekes(EDG)와 Chantraine(DELG) 모두 이 재구형을 지지한다. 라틴어 equus, 산스크리트어 áśva-, 고대 아일랜드어 ech가 직접적인 동계어이다. 초기 미케네 그리스어 선형B 문명 토판(Knossos/Pylos)에서는 i-qo 형태(이중모음 및 어두 기식화 이전 단계)로 출토된다. 두번째 어두 기식(rough breathing ἱ-)과 -ππ- 이중자음화는 어두 후두음 *h₁ 및 자음군 *-kw-의 이화 및 접합 과정에서 발생한 음운 변화이다. 현대 언어에서는 영어 hippo- (hippopotamus, hippodrome) 등의 상층 차용 어근으로 흔적이 남아 있다."
    },
@@ -89236,7 +89236,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP πρόσθε]] 전치사구를 이끌며 뒤의 πρόσθε에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP αὐτῶν]] 전치사구를 이끌며 뒤의 αὐτῶν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -89258,7 +89258,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "앞",
     "gloss_en": "previously",
-    "syntax": "[PP [P κατατείνουσι] [NP πρόσθε]] 전치사 κατατείνουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP πρόσθε]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞쪽이다.",
     "etymology": "πρόσθε는 πρός의 '앞쪽에'다. PIE *proti(~쪽)에서 왔다(Beekes, EDG)."
    },
@@ -89313,7 +89313,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "말뚝",
     "gloss_en": "peg",
-    "syntax": "[PP [P δέουσι] [NP πασσάλων]] 전치사 δέουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP πασσάλων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "말뚝이다.",
     "etymology": "πάσσαλος는 '말뚝'이다. PIE *peh₂ǵ-(박다)에서 왔다. pale, peg류가 관련된다(Beekes, EDG)."
    },
@@ -89487,7 +89487,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "말,",
     "gloss_en": "horses, cavalry",
-    "syntax": "[PP [P ἀναβιβάζουσι] [NP ἵππον]] 전치사 ἀναβιβάζουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ἵππον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "말이다.",
     "etymology": "PIE 재구형 *m-k'w-os(e-급 어간 *h₁ek̂wos, '말')에서 유래하였으며, Beekes(EDG)와 Chantraine(DELG) 모두 이 재구형을 지지한다. 라틴어 equus, 산스크리트어 áśva-, 고대 아일랜드어 ech가 직접적인 동계어이다. 초기 미케네 그리스어 선형B 문명 토판(Knossos/Pylos)에서는 i-qo 형태(이중모음 및 어두 기식화 이전 단계)로 출토된다. 두번째 어두 기식(rough breathing ἱ-)과 -ππ- 이중자음화는 어두 후두음 *h₁ 및 자음군 *-kw-의 이화 및 접합 과정에서 발생한 음운 변화이다. 현대 언어에서는 영어 hippo- (hippopotamus, hippodrome) 등의 상층 차용 어근으로 흔적이 남아 있다."
    },
@@ -89576,7 +89576,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "등뼈",
     "gloss_en": "spine",
-    "syntax": "[PP [P διελάσωσι] [NP ἄκανθαν]] 전치사 διελάσωσι의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP ἄκανθαν]] 전치사 παρὰ의 지배를 받는다.",
     "background": "등뼈다.",
     "etymology": "ἄκανθα는 '가시, 등뼈'다. acanthus가 여기서 온다. PIE *h₂eḱ-(뾰족하다)에서 왔다(Beekes, EDG)."
    },
@@ -89643,7 +89643,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "목;",
     "gloss_en": "neck",
-    "syntax": "[PP [P διελάσωσι] [NP τραχήλου]] 전치사 διελάσωσι의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP τραχήλου]] 전치사 μέχρι의 지배를 받는다.",
     "background": "목이다.",
     "etymology": "τράχηλος는 '목'이다. trachelo-가 여기서 온다. PIE *dʰregʰ-(돌다)에 잇는다(Beekes, EDG)."
    },
@@ -89743,7 +89743,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "구멍",
     "gloss_en": "socket",
-    "syntax": "[PP [P πηγνύουσι] [NP τόρμον]] 전치사 πηγνύουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP τόρμον]] 전치사 ἐς의 지배를 받는다.",
     "background": "구멍이다.",
     "etymology": "τόρμος는 '장부 구멍'이다. PIE *terh₁-(뚫다)에서 왔다. trepan류가 관련된다(Beekes, EDG)."
    },
@@ -89832,7 +89832,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "말.",
     "gloss_en": "cavalry",
-    "syntax": "[PP [P ξύλου] [NP ἵππου]] 전치사 ξύλου의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP ἵππου]] 전치사 διὰ의 지배를 받는다.",
     "background": "말이다.",
     "etymology": "PIE 재구형 *m-k'w-os(e-급 어간 *h₁ek̂wos, '말')에서 유래하였으며, Beekes(EDG)와 Chantraine(DELG) 모두 이 재구형을 지지한다. 라틴어 equus, 산스크리트어 áśva-, 고대 아일랜드어 ech가 직접적인 동계어이다. 초기 미케네 그리스어 선형B 문명 토판(Knossos/Pylos)에서는 i-qo 형태(이중모음 및 어두 기식화 이전 단계)로 출토된다. 두번째 어두 기식(rough breathing ἱ-)과 -ππ- 이중자음화는 어두 후두음 *h₁ 및 자음군 *-kw-의 이화 및 접합 과정에서 발생한 음운 변화이다. 현대 언어에서는 영어 hippo- (hippopotamus, hippodrome) 등의 상층 차용 어근으로 흔적이 남아 있다."
    },
@@ -90130,7 +90130,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "친구",
     "gloss_en": "friends",
-    "syntax": "[PP [P περιάγουσι] [NP φίλους]] 전치사 περιάγουσι의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP φίλους]] 전치사 κατὰ의 지배를 받는다.",
     "background": "친구다.",
     "etymology": "φίλος는 확정된 PIE 재구형이 없는 형용사로, 다른 인도유럽어에서 분명한 동계어가 확인되지 않는다. Émile Benveniste는 호메로스의 φίλος가 ‘사랑하는’보다 먼저 ‘자기 것의, 소중한’이라는 소유·재귀의 뜻이었다고 보았으나 이는 의미 발달에 관한 가설이다. 호메로스에는 φίλον ἦτορ(자기 마음), φίλα γούνατα처럼 신체 부위에 붙는 용법이 있어 이 설의 근거가 된다. 동사 φιλέω(사랑하다)와 φιλότης(우정)가 같은 어간에서 나왔다. 영어 philosophy(φιλοσοφία), philanthropy(φιλανθρωπία), bibliophile, Philip(Φίλιππος, ‘말을 사랑하는 자’)에 접두·접미로 남아 있고 현대 그리스어 φίλος(친구)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -90152,7 +90152,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.f.",
     "gloss_kr": "수레",
     "gloss_en": "wagon",
-    "syntax": "[PP [P κειμένους] [NP ἀμάξῃσι]] 전치사 κειμένους의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ἀμάξῃσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "수레다.",
     "etymology": "ἅμαξα는 ἅμα와 ἄξων의 '짐수레'다. PIE *h₂eḱs-(축)에서 왔다. axle, axis가 동계다(Beekes, EDG)."
    },
@@ -90632,7 +90632,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "몸",
     "gloss_en": "body",
-    "syntax": "[PP [P ποιεῦσι] [NP σῶμα]] 전치사 ποιεῦσι의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP σῶμα]] 전치사 περὶ의 지배를 받는다.",
     "background": "몸이다.",
     "etymology": "σῶμα는 '몸'이다. somatic이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -90710,7 +90710,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "서로",
     "gloss_en": "one another",
-    "syntax": "[PP [P στήσωσι] [NP ἄλληλα]] 전치사 στήσωσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἄλληλα]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ἀλλήλων은 ἄλλος의 겹침 '서로'다. allelo-가 여기서 온다. PIE *h₂el-(다른)에서 왔다(Beekes, EDG)."
    },
@@ -90744,7 +90744,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "이것",
     "gloss_en": "these things",
-    "syntax": "[PP [P περιτείνουσι] [NP ταῦτα]] 전치사 περιτείνουσι의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP ταῦτα]] 전치사 περὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -90856,7 +90856,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "불",
     "gloss_en": "fire",
-    "syntax": "[PP [P λίθους] [NP πυρὸς]] 전치사 λίθους의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP πυρὸς]] 전치사 ἐκ의 지배를 받는다.",
     "background": "불이다.",
     "etymology": "πῦρ는 '불'이다. pyro-가 여기서 온다. PIE *péh₂wr̥(불)에서 왔다. fire가 동계다(Beekes, EDG)."
    },
@@ -90901,7 +90901,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "통",
     "gloss_en": "trough",
-    "syntax": "[PP [P ἐσβάλλουσι] [NP σκάφην]] 전치사 ἐσβάλλουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP σκάφην]] 전치사 ἐς의 지배를 받는다.",
     "background": "통이다.",
     "etymology": "σκάφη는 σκάπτω의 '파낸 통'이다. scaphoid가 여기서 온다. PIE *(s)kep-(파다)에서 왔다(Beekes, EDG)."
    },
@@ -90935,7 +90935,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "가운데",
     "gloss_en": "middle",
-    "syntax": "[PP [P κειμένην] [NP μέσῳ]] 전치사 κειμένην의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP μέσῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "가운데다.",
     "etymology": "μέσος는 '가운데'다. PIE *medʰyos(가운데)에서 왔다. middle, medium, meso-가 동계다(Beekes, EDG)."
    },
@@ -91097,7 +91097,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f. (Ionic)",
     "gloss_kr": "땅,",
     "gloss_en": "country",
-    "syntax": "[PP [P φυομένη] [NP χώρῃ]] 전치사 φυομένη의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP χώρῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -91119,7 +91119,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "굵기와",
     "gloss_en": "thickness",
-    "syntax": "[PP [P κάνναβις] [NP παχύτητος]] 전치사 κάνναβις의 지배를 받는다.",
+    "syntax": "[PP [P πλὴν] [NP παχύτητος]] 전치사 πλὴν의 지배를 받는다.",
     "background": "굵기다.",
     "etymology": "παχύτης는 παχύς의 '걸쭉함'이다. PIE *bʰenǵʰ-에서 왔다(Beekes, EDG)."
    },
@@ -91141,7 +91141,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "키를 (빼면)",
     "gloss_en": "size",
-    "syntax": "[PP [P κάνναβις] [NP μεγάθεος]] 전치사 κάνναβις의 지배를 받는다.",
+    "syntax": "[PP [P πλὴν] [NP μεγάθεος]] 전치사 πλὴν의 지배를 받는다.",
     "background": "키다.",
     "etymology": "μέγαθος는 μέγεθος(크기)의 이오니아형이다. μέγας(큰)에서 왔다. PIE *meǵh₂-에서 온다. 라틴어 magnitudo와 어근이 같다(Beekes, EDG)."
    },
@@ -91342,7 +91342,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "그것",
     "gloss_en": "her",
-    "syntax": "[PP [P ποιεῦνται] [NP αὐτῆς]] 전치사 ποιεῦνται의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP αὐτῆς]] 전치사 ἐξ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -91874,7 +91874,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "펠트,",
     "gloss_en": "felt cap",
-    "syntax": "[PP [P ὑποδύνουσι] [NP πίλους]] 전치사 ὑποδύνουσι의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP πίλους]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "펠트다.",
     "etymology": "πῖλος는 '펠트'다. PIE *pil-(털)에서 왔다. pile, pilus가 동계로 거론된다(Beekes, EDG)."
    },
@@ -91974,7 +91974,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "돌",
     "gloss_en": "stones",
-    "syntax": "[PP [P σπέρμα] [NP λίθους]] 전치사 σπέρμα의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP λίθους]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "돌이다.",
     "etymology": "λίθος는 '돌'이다. 어원은 확실하지 않다. lithium, lithography가 여기서 왔다(Beekes, EDG)."
    },
@@ -92294,7 +92294,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "목욕",
     "gloss_en": "bath",
-    "syntax": "[PP [P τοῦτό] [NP λουτροῦ]] 전치사 τοῦτό의 지배를 받는다.",
+    "syntax": "[PP [P ἀντὶ] [NP λουτροῦ]] 전치사 ἀντὶ의 지배를 받는다.",
     "background": "목욕이다.",
     "etymology": "λουτρόν은 λούω의 '목욕'이다. PIE *lewh₃-(씻다)에서 왔다. lotion, lava가 동계다(Beekes, EDG)."
    },
@@ -92513,7 +92513,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "돌",
     "gloss_en": "stone",
-    "syntax": "[PP [P λίθον] [NP λίθον]] 전치사 λίθον의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP λίθον]] 전치사 περὶ의 지배를 받는다.",
     "background": "돌이다.",
     "etymology": "λίθος는 '돌'이다. 어원은 확실하지 않다. lithium, lithography가 여기서 왔다(Beekes, EDG)."
    },
@@ -93450,7 +93450,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -93870,7 +93870,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~대로",
     "gloss_en": "according to",
-    "syntax": "[PP [P κατὰ] [NP ὥρα]] 전치사구를 이끌며 뒤의 ὥρα에 걸린다.",
+    "syntax": "[PP [P κατὰ] [NP Κυζικηνοὺς]] 전치사구를 이끌며 뒤의 Κυζικηνοὺς에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -96653,7 +96653,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "자식들",
     "gloss_en": "sons",
-    "syntax": "[PP [P ἄλλων] [NP παίδων]] 전치사 ἄλλων의 지배를 받는다.",
+    "syntax": "[PP [P μετʼ] [NP παίδων]] 전치사 μετʼ의 지배를 받는다.",
     "background": "다른 아이들이다.",
     "etymology": "PIE 재구형 *peh₂w-('작은, 적은')에서 파생된 영급 어간 *ph₂w-에 접미사가 결합한 형태다. 동계어로 라틴어 puer('소년'), 산스크리트어 putrá-('아들')가 있으며, Beekes(EDG)는 이 단어가 PIE의 '작은 것'이라는 의미에서 '자식'이라는 의미로 전이된 전형적인 사례라고 설명한다. 고대 그리스어에서 이 단어는 '아이'라는 의미에서 '아들' 혹은 '노예'로 의미가 분화되었으며, 호메로스 시대에는 주로 혈연적 관계를 나타내는 데 사용되었다. 현대 그리스어에서는 παιδί('아이')로 의미가 고착되어 일상적으로 널리 쓰이고 있다."
    },
@@ -96708,7 +96708,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "여인",
     "gloss_en": "a woman",
-    "syntax": "[PP [P Ἰστριηνῆς] [NP γυναικὸς]] 전치사 Ἰστριηνῆς의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP γυναικὸς]] 전치사 ἐξ의 지배를 받는다.",
     "background": "여인이다.",
     "etymology": "PIE 재구형 *gʷénh₂-es-(e급 어근 *gʷénh₂ '여자' + 복수 어미 *-es)에서 유래하며, 후두음 *h₂가 그리스어에서 장모음화 없이 탈락하고 자음군이 변형되었다. Beekes(EDG)는 이 단어가 선그리스어 기층 어휘가 아닌 확실한 PIE 어원임을 강조하며, *gʷén- 어근이 산스크리트어 gnā('여신')와 동계임을 지적한다. Frisk(GEW)는 어근의 *gʷ-가 구개음화 과정을 거쳐 그리스어 γ-로 변했음을 설명하며, 이 과정에서 애블라우트 등급의 변화가 수반되었음을 언급한다. 현대 그리스어 γυναίκα('여자')로 그 형태와 의미가 직접 계승되어 일상어로 정착하였다."
    },
@@ -97556,7 +97556,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τῆς] [NP ἐπεπαίδευτο]] ἐπεπαίδευτο에 붙는 관사다.",
+    "syntax": "[DP [D τῆς]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -99453,7 +99453,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "그것을",
     "gloss_en": "the",
-    "syntax": "[PP [P πέριξ] [NP τὴν]] 전치사 πέριξ의 지배를 받는다.",
+    "syntax": "[NP τὴν] 전치사의 지배를 받는 말이다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -99464,7 +99464,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "둘러싸고",
     "gloss_en": "round about",
-    "syntax": "[PP [P πέριξ] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P πέριξ] [NP λευκοῦ]] 전치사구를 이끌며 뒤의 λευκοῦ에 걸린다.",
     "background": "둘레다.",
     "etymology": "πέριξ는 περί의 '둘레에'다. PIE *per-(넘어)에서 왔다. peri-가 동계다(Beekes, EDG)."
    },
@@ -105392,7 +105392,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~ 말고",
     "gloss_en": "besides",
-    "syntax": "[PP [P πάρεξ] [NP τῶν]] 전치사구를 이끌며 뒤의 τῶν에 걸린다.",
+    "syntax": "[PP [P πάρεξ] [NP ποταμῶν]] 전치사구를 이끌며 뒤의 ποταμῶν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πάρεξ는 παρά와 ἐξ의 '~를 빼고'다. PIE *h₁eǵʰs(밖으로)에서 왔다(Beekes, EDG)."
    },
@@ -106791,7 +106791,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D ὁ] [NP δὲ]] δὲ에 붙는 관사다.",
+    "syntax": "[DP [D ὁ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -107068,7 +107068,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D ὁ] [NP ἐκέλευσε]] ἐκέλευσε에 붙는 관사다.",
+    "syntax": "[DP [D ὁ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -108261,7 +108261,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc. (elided)",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P κατʼ] [NP ὃ]] 전치사구를 이끌며 뒤의 ὃ에 걸린다.",
+    "syntax": "[PP [P κατʼ]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -108835,7 +108835,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὸ] [NP καλέεται]] καλέεται에 붙는 관사다.",
+    "syntax": "[DP [D τὸ] [NP Αἰγαῖον]] Αἰγαῖον에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -109641,7 +109641,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "이것",
     "gloss_en": "this",
-    "syntax": "[PP [P (κατὰ] [NP τοῦτο]] 전치사 (κατὰ의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP τοῦτο]] 전치사 κατὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -110270,7 +110270,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "크게",
     "gloss_en": "much",
-    "syntax": "[VP [ADJUNCT πολλῷ] [HEAD πολλῷ]] πολλῷ에 걸리는 부사적 수식어다.",
+    "syntax": "[AdvP πολλῷ] 서술에 걸리는 부사적 수식어다.",
     "background": "크게다.",
     "etymology": "Chantraine(DELG)에 따르면 πολύς는 PIE 어근 *pelh₁-('채우다, 많다', e급 *pelh₁- / 영급 *pl̥h₁- 및 o급 *polh₁-)에서 유래하였다. 동계어로는 산스크리트어 purú('많은'), 라틴어 plūs('더 많은') 및 plebs('중생, 서민'), 고대 영어 feolu(현대 영어 full/many의 어원 계보) 등이 널리 확인된다. 어간 교체(heteroclisis) 현상에 의해 단수 주격/대격 남성·중성에서는 *polu- 어간이, 복수형에서는 *pol-y- > πολλ- 자음 동화 음운 변화를 거쳐 πολλοί 형태로 파생되었다. 현대 그리스어의 πολύς 및 현대 영어의 poly-(다수의-를 뜻하는 접두사)에 그 어형과 의미가 보존되어 있다."
    },
@@ -110934,7 +110934,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "~의",
     "gloss_en": "of the",
-    "syntax": "[DP [D τῶν] [NP ἦγε]] ἦγε에 붙는 관사다.",
+    "syntax": "[DP [D τῶν]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -111013,7 +111013,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.gen.n.",
     "gloss_kr": "해군,",
     "gloss_en": "naval",
-    "syntax": "[PP [P χωρὶς] [NP ναυτικοῦ]] 전치사 χωρὶς의 지배를 받는다.",
+    "syntax": "[NP ναυτικοῦ] 전치사의 지배를 받는 말이다.",
     "background": "수병이다.",
     "etymology": "ναυτικός는 ναύτης의 '해군의'다. nautical이 여기서 온다. PIE *néh₂us에서 왔다(Beekes, EDG)."
    },
@@ -111341,7 +111341,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "돌;",
     "gloss_en": "stone",
-    "syntax": "[PP [P χωρὶς] [NP λίθου]] 전치사 χωρὶς의 지배를 받는다.",
+    "syntax": "[NP λίθου] 전치사의 지배를 받는 말이다.",
     "background": "돌이다.",
     "etymology": "λίθος는 '돌'이다. 어원은 확실하지 않다. lithium, lithography가 여기서 왔다(Beekes, EDG)."
    },
@@ -111720,7 +111720,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "어귀",
     "gloss_en": "mouth",
-    "syntax": "[PP [P ἱροῦ] [NP στόματι]] 전치사 ἱροῦ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP στόματι]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "바다 입구다.",
     "etymology": "στόμα는 '입, 하구'다. stoma가 여기서 온다. PIE *stom-n̥(입)에서 왔다(Beekes, EDG)."
    },
@@ -111926,7 +111926,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen. (elided)",
     "gloss_kr": "~에서",
     "gloss_en": "from",
-    "syntax": "[PP [P ἀπʼ] [NP ὧν]] 전치사구를 이끌며 뒤의 ὧν에 걸린다.",
+    "syntax": "[PP [P ἀπʼ] [NP ἀπαρχὴν]] 전치사구를 이끌며 뒤의 ἀπαρχὴν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
@@ -112801,7 +112801,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "이스트로스",
     "gloss_en": "Ister",
-    "syntax": "[PP [P ποταμοῦ] [NP Ἴστρου]] 전치사 ποταμοῦ의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP Ἴστρου]] 전치사 μέχρι의 지배를 받는다.",
     "background": "도나우강이다.",
     "etymology": "Ἴστρος는 도나우 강 하류다. PIE *h₁ish₂-ro-(세찬)에 잇기도 한다."
    },
@@ -113353,7 +113353,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep.+gen.",
     "gloss_kr": "~에서",
     "gloss_en": "out of",
-    "syntax": "[PP [P ἔκ] [NP τοῦ]] 전치사구를 이끌며 뒤의 τοῦ에 걸린다.",
+    "syntax": "[PP [P ἔκ]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
@@ -116175,7 +116175,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "aor.mid.inf.",
     "gloss_kr": "닿기",
     "gloss_en": "to have arrived",
-    "syntax": "[PP [P πρὶν] [NP ἀπικέσθαι]] 전치사 πρὶν의 지배를 받는다.",
+    "syntax": "[NP ἀπικέσθαι] 전치사의 지배를 받는 말이다.",
     "background": "도착하기 전이다.",
     "etymology": "ἀπό(*h₂epo, '~로부터')와 ἱκ-(*seyk-, 영급 *sik-, '손을 뻗다, 닿다')의 합성이다. 리투아니아어 síekti('손을 뻗다')와 산스크리트어 접두 요소 ápa('떨어져')가 각 부분의 동계어다. 이오니아어의 기식 탈락(psilosis) 때문에 아티카어 ἀφ-와 달리 π가 보존된다. 현대 그리스어 αφικνούμαι(문어)와 άφιξη('도착')에 남아 있다(LSJ s.v. ἀφικνέομαι)."
    },
@@ -118305,7 +118305,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "헬레스폰토스에",
     "gloss_en": "Hellespont",
-    "syntax": "[PP [P οἰκεόντων] [NP Ἑλλήσποντον]] 전치사 οἰκεόντων의 지배를 받는다.",
+    "syntax": "[NP Ἑλλήσποντον] 전치사의 지배를 받는 말이다.",
     "background": "해협 연안이다.",
     "etymology": "Ἑλλήσποντος는 '헬레의 바다'다. 지금 다르다넬스 해협이다."
    },
@@ -118350,7 +118350,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "흑해에,",
     "gloss_en": "sea",
-    "syntax": "[PP [P οἰκεόντων] [NP Πόντον]] 전치사 οἰκεόντων의 지배를 받는다.",
+    "syntax": "[NP Πόντον] 전치사의 지배를 받는 말이다.",
     "background": "흑해 연안이다.",
     "etymology": "πόντος는 '바다(길)'다. PIE *pent-(가다)에서 왔다. find, path가 관련된다(Beekes, EDG)."
    },
@@ -118904,7 +118904,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "트라케인,",
     "gloss_en": "Thracian",
-    "syntax": "[PP [P ἢ] [NP Θρήικας]] 전치사 ἢ의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP Θρήικας]] 전치사 κατὰ의 지배를 받는다.",
     "background": "트라케 사람들이다.",
     "etymology": "Θρῆιξ는 트라케 사람이다. 어원은 알려져 있지 않다."
    },
@@ -120122,7 +120122,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP ἔλεγε]] ἔλεγε에 붙는 관사다.",
+    "syntax": "[DP [D τὰ] [NP ταῦτα]] ταῦτα에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -121170,7 +121170,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~에서",
     "gloss_en": "from",
-    "syntax": "[PP [P ἐκ] [NP τῶν]] 전치사구를 이끌며 뒤의 τῶν에 걸린다.",
+    "syntax": "[PP [P ἐκ] [NP νεῶν]] 전치사구를 이끌며 뒤의 νεῶν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
@@ -121646,7 +121646,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τῆς] [NP οὔτε]] οὔτε에 붙는 관사다.",
+    "syntax": "[DP [D τῆς]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -123586,7 +123586,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "이",
     "gloss_en": "this point",
-    "syntax": "[PP [P χρόνου] [NP τούτου]] 전치사 χρόνου의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -124208,7 +124208,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὸ]] 전치사구를 이끌며 뒤의 τὸ에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -125208,7 +125208,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Πόντον]] 전치사구를 이끌며 뒤의 Πόντον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -125397,7 +125397,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "동",
     "gloss_en": "east wind",
-    "syntax": "[PP [P ἀπηλιώτην] [NP ἀπηλιώτην]] 전치사 ἀπηλιώτην의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἀπηλιώτην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "해 뜨는 쪽이다.",
     "etymology": "ἀπηλιώτης는 ἀπό와 ἥλιος의 '해 뜨는 쪽, 동풍'이다. heliocentric이 동계다. PIE *sh₂wel-(해)에서 왔다(Beekes, EDG)."
    },
@@ -127062,7 +127062,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "호수",
     "gloss_en": "lake, sea",
-    "syntax": "[PP [P ἑσπέρης] [NP λίμνης]] 전치사 ἑσπέρης의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP λίμνης]] 전치사 πρὸς의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수, 늪'이다. limnology가 여기서 온다. PIE *(s)lei-(질척하다)에 잇는다(Beekes, EDG)."
    },
@@ -127106,7 +127106,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "타나이스",
     "gloss_en": "Tanais",
-    "syntax": "[PP [P Τανάιδος] [NP Τανάιδος]] 전치사 Τανάιδος의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP Τανάιδος]] 전치사 μέχρι의 지배를 받는다.",
     "background": "돈강이다.",
     "etymology": "Τάναϊς는 지금의 돈강이다. 이란어 dānu(강)에서 왔다."
    },
@@ -129680,7 +129680,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "벼랑",
     "gloss_en": "from the bank",
-    "syntax": "[PP [P (ἐπὶ] [NP κρημνοῦ]] 전치사 (ἐπὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP κρημνοῦ]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "낭떠러지 위다.",
     "etymology": "κρημνός는 κρεμάννυμι의 '매달린 벼랑'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -129703,7 +129703,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὸ] [NP ἱρόν)]] ἱρόν)에 붙는 관사다.",
+    "syntax": "[DP [D τὸ] [NP ἱρόν]] ἱρόν에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -130168,7 +130168,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τοὺς] [NP χειρώσωνται]] χειρώσωνται에 붙는 관사다.",
+    "syntax": "[DP [D τοὺς]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -131510,7 +131510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~할 때까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ὃ]] 전치사구를 이끌며 뒤의 ὃ에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Βουδίνων]] 전치사구를 이끌며 뒤의 Βουδίνων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -132605,7 +132605,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc. (elided)",
     "gloss_kr": "~에 따라",
     "gloss_en": "upon",
-    "syntax": "[PP [P ἐπʼ] [NP ὧν]] 전치사구를 이끌며 뒤의 ὧν에 걸린다.",
+    "syntax": "[PP [P ἐπʼ] [NP ἐπωνυμίας]] 전치사구를 이끌며 뒤의 ἐπωνυμίας에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
@@ -136379,7 +136379,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -137346,7 +137346,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP καὶ]] καὶ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -138504,7 +138504,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "particle",
     "gloss_kr": "바로",
     "gloss_en": "indeed",
-    "syntax": "[XP [HEAD δὴ] [ADJUNCT δὴ]] δὴ의 뜻을 강조·한정하는 소사다.",
+    "syntax": "[PtclP δὴ] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
     "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -139793,7 +139793,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "~의",
     "gloss_en": "to the",
-    "syntax": "[DP [D τῇ] [NP συνεμίχθη]] συνεμίχθη에 붙는 관사다.",
+    "syntax": "[DP [D τῇ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -140302,7 +140302,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "시간",
     "gloss_en": "time",
-    "syntax": "[PP [P ἔχωμεν] [NP χρόνον]] 전치사 ἔχωμεν의 지배를 받는다.",
+    "syntax": "[NP χρόνον] 전치사의 지배를 받는 말이다.",
     "background": "시간이다.",
     "etymology": "χρόνος는 '시간'이다. 어원은 확실하지 않다. chronology가 여기서 왔다(Beekes, EDG)."
    },
@@ -142345,7 +142345,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "타나이스",
     "gloss_en": "Tanais",
-    "syntax": "[PP [P ποταμὸν] [NP Τάναιν]] 전치사 ποταμὸν의 지배를 받는다.",
+    "syntax": "[NP Τάναιν] 전치사의 지배를 받는 말이다.",
     "background": "돈강이다.",
     "etymology": "Τάναϊς는 지금의 돈강이다. 이란어 dānu(강)에서 왔다."
    },
@@ -142786,7 +142786,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP νυν]] 전치사구를 이끌며 뒤의 νυν에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP τοῦτον]] 전치사구를 이끌며 뒤의 τοῦτον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -143115,7 +143115,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "남자,",
     "gloss_en": "of men",
-    "syntax": "[PP [P χωρὶς] [NP ἀνδρῶν]] 전치사 χωρὶς의 지배를 받는다.",
+    "syntax": "[NP ἀνδρῶν] 전치사의 지배를 받는 말이다.",
     "background": "남자다.",
     "etymology": "PIE 어근 *h₂nḗr('남성, 사내, 힘 있는 자')에서 유래하였으며, 후두음 *h₂가 어두 모음 ἀ-로 음가화(vocalization)된 형태이다. 산스크리트어 nṛ('사내, 영웅') 및 아르메니아어 ayr('남성'), 라틴어 동계 어근 ner-(Nero 고유명사 원형)이 확고한 인도유럽어 동계어로 확인된다. Frisk(GEW) 및 Beekes(EDG)는 주격 단수 ἀνήρ에서 유래한 영급 어간 *h₂n-r-ó-s가 자음군 사이에 삽입음(epenthesis) -δ-를 발생시켜 속격 ἀνδρός로 변화한 음운 이화 및 삽음 법칙을 명시한다. 현대 그리스어 ανήρας, άνδρας('남자') 및 영어의 android(인조인간), Andrew(남자다운) 같은 학술어·인명 속 어원으로 널리 보존되어 있다."
    },
@@ -143193,7 +143193,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὴν] [NP τὴν]] τὴν에 붙는 관사다.",
+    "syntax": "[DP [D τὴν] [NP αὐτὴν]] αὐτὴν에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -143456,7 +143456,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -144046,7 +144046,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -145801,7 +145801,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τοὺς] [NP ἡμεροῦται]] ἡμεροῦται에 붙는 관사다.",
+    "syntax": "[DP [D τοὺς] [NP γινομένους]] γινομένους에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -148619,7 +148619,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "강",
     "gloss_en": "river",
-    "syntax": "[PP [P ὑπάγειν] [NP ποταμοῦ]] 전치사 ὑπάγειν의 지배를 받는다.",
+    "syntax": "[NP ποταμοῦ] 전치사의 지배를 받는 말이다.",
     "background": "강이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -148889,7 +148889,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.f.",
     "gloss_kr": "~한",
     "gloss_en": "which",
-    "syntax": "[DP [D ἥ] [NP εἴρηται]] εἴρηται에 붙는 관사다.",
+    "syntax": "[DP [D ἥ]] 뒤따르는 말에 붙는 관사다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ὅς·ἥ·ὅ는 PIE 관계대명사 어근 *h₁yo-(남성·중성)와 *h₁yeh₂-(여성)에서 온 것으로 설명된다. 어두 *y-가 그리스어에서 기식음으로 바뀌어 *h₁yos가 ὅς가 되었고, 중성 ὅ는 *h₁yod에 대응한다. 동계어로 산스크리트어 관계대명사 yá-·yā́·yád와 아베스타어 ya-, 프리기아어 ios가 같은 어근의 대응형이다. 호메로스에서는 관사 ὁ와 달리 관계 용법이 중심이며, ὅτε·ὅτι·ὅστις·ὅς τε처럼 다른 요소와 결합한 합성형이 많다. 현대 그리스어 οποίος는 ὅς와 ποῖος가 결합한 ὁποῖος에서 나왔다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -150074,7 +150074,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τῇσι]] 전치사구를 이끌며 뒤의 τῇσι에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP σφι]] 전치사구를 이끌며 뒤의 σφι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -150352,7 +150352,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~와 함께",
     "gloss_en": "together with",
-    "syntax": "[PP [P ἅμα] [NP τῇσι]] 전치사구를 이끌며 뒤의 τῇσι에 걸린다.",
+    "syntax": "[PP [P ἅμα] [NP ἁμάξῃσι]] 전치사구를 이끌며 뒤의 ἁμάξῃσι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἅμα는 '함께'다. PIE *sem-(하나)에서 왔다. same, similar가 동계다(Beekes, EDG)."
    },
@@ -151016,7 +151016,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "자취",
     "gloss_en": "track",
-    "syntax": "[PP [P ἐπήισαν] [NP στίβον]] 전치사 ἐπήισαν의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP στίβον]] 전치사 κατὰ의 지배를 받는다.",
     "background": "발자국이다.",
     "etymology": "στίβος는 '발자국, 자취'다. στείβω(밟다)에서 왔다. PIE *steib-(밟다)에 잇는다(Beekes, EDG)."
    },
@@ -151072,7 +151072,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "(~ 때문에",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP μίαν]] 전치사구를 이끌며 뒤의 μίαν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -151127,7 +151127,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f.",
     "gloss_kr": "부대",
     "gloss_en": "portion",
-    "syntax": "[PP [P γὰρ] [NP μοιρέων]] 전치사 γὰρ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP μοιρέων]] 전치사 πρὸς의 지배를 받는다.",
     "background": "부대다.",
     "etymology": "μοῖρα는 μείρομαι의 '몫, 부분'이다. PIE *smer-(몫을 받다)에서 왔다(Beekes, EDG)."
    },
@@ -151369,7 +151369,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ὃ]] 전치사구를 이끌며 뒤의 ὃ에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Σαυροματέων]] 전치사구를 이끌며 뒤의 Σαυροματέων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -151459,7 +151459,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Βουδίνων]] 전치사구를 이끌며 뒤의 Βουδίνων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -152142,7 +152142,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "자취,",
     "gloss_en": "track",
-    "syntax": "[PP [P εἵποντο] [NP στίβον]] 전치사 εἵποντο의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP στίβον]] 전치사 κατὰ의 지배를 받는다.",
     "background": "발자국이다.",
     "etymology": "στίβος는 '발자국, 자취'다. στείβω(밟다)에서 왔다. PIE *steib-(밟다)에 잇는다(Beekes, EDG)."
    },
@@ -152153,7 +152153,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ὃ]] 전치사구를 이끌며 뒤의 ὃ에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP ταύτην]] 전치사구를 이끌며 뒤의 ταύτην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -152198,7 +152198,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP ἔρημον]] 전치사구를 이끌며 뒤의 ἔρημον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -152209,7 +152209,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὴν] [NP τὴν]] τὴν에 붙는 관사다.",
+    "syntax": "[DP [D τὴν]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -153215,7 +153215,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -153424,7 +153424,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Σκυθικήν]] 전치사구를 이끌며 뒤의 Σκυθικήν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -153435,7 +153435,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὴν] [NP τὴν]] τὴν에 붙는 관사다.",
+    "syntax": "[DP [D τὴν] [NP Σκυθικήν]] Σκυθικήν에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -153558,7 +153558,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "이렇게",
     "gloss_en": "thus",
-    "syntax": "[VP [ADJUNCT οὕτω] [HEAD οὕτω]] οὕτω에 걸리는 부사적 수식어다.",
+    "syntax": "[AdvP οὕτω] 서술에 걸리는 부사적 수식어다.",
     "background": "앞뒤 내용을 받아 방식을 말한다.",
     "etymology": "PIE 지시 대명사 어근 *so-('그')와 *to-('그')의 결합형에서 유래하며, '그와 같이'라는 의미로 정착되었다. Chantraine(DELG)은 이 단어가 그리스어의 지시 부사 체계에서 핵심적인 위치를 차지한다고 설명한다. 고대 인도어의 tadā('그때')와 동계어이며, 이는 인도유럽어 공통의 지시 대명사 체계에서 파생되었다. 현대 그리스어에서는 ἔτσι로 대체되었으나, 고전 문헌에서는 여전히 지시적 부사로 중요한 역할을 한다."
    },
@@ -154951,7 +154951,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m. (Ionic)",
     "gloss_kr": "스퀴타이인",
     "gloss_en": "Scythians",
-    "syntax": "[PP [P φεύγοντας] [NP Σκυθέων]] 전치사 φεύγοντας의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP Σκυθέων]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "스퀴타이 사람들이다.",
     "etymology": "Σκύθης는 흑해 북쪽 유목민이다. Scythian이 여기서 온다. 이란어에서 '궁수'로 푼다."
    },
@@ -155657,7 +155657,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~을 향해",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP βορέω]] 전치사구를 이끌며 뒤의 βορέω에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -155668,7 +155668,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "북",
     "gloss_en": "of the North Wind",
-    "syntax": "[PP [P τὸ] [NP βορέω]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέω]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍, 북쪽'이다. PIE *gʷerH-(산)에 잇는 설이 있다. boreal이 여기서 온다(Beekes, EDG)."
    },
@@ -157444,7 +157444,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "postpositive prep. + gen.",
     "gloss_kr": "~에 대해",
     "gloss_en": "about",
-    "syntax": "[PP [P πέρι] [NP τῶν]] 전치사구를 이끌며 뒤의 τῶν에 걸린다.",
+    "syntax": "[PP [P πέρι]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
@@ -158267,7 +158267,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὴν] [NP τὴν]] τὴν에 붙는 관사다.",
+    "syntax": "[DP [D τὴν] [NP βασίλειαν]] βασίλειαν에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -158502,7 +158502,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~ 대신에",
     "gloss_en": "instead of",
-    "syntax": "[PP [P ἀντὶ] [NP ὅτι]] 전치사구를 이끌며 뒤의 ὅτι에 걸린다.",
+    "syntax": "[PP [P ἀντὶ]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἀντί는 '~ 대신, 맞서'다. PIE *h₂enti(마주)에서 왔다. anti-, ante-가 동계다(Beekes, EDG)."
    },
@@ -158524,7 +158524,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τοῦ] [NP ὅτι]] ὅτι에 붙는 관사다.",
+    "syntax": "[DP [D τοῦ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -161201,7 +161201,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D οἱ] [NP δὲ]] δὲ에 붙는 관사다.",
+    "syntax": "[DP [D οἱ] [NP Σκύθαι]] Σκύθαι에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -164762,7 +164762,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "~ 밖에",
     "gloss_en": "outside",
-    "syntax": "[PP [P ἐκτὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P ἐκτὸς] [NP ἡμέων]] 전치사구를 이끌며 뒤의 ἡμέων에 걸린다.",
     "background": "밖에다.",
     "etymology": "ἐκτός는 ἐκ의 '밖에'다. PIE *h₁eǵʰs-(밖)에서 왔다. ecto-가 동계다(Beekes, EDG)."
    },
@@ -164784,7 +164784,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에게",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP πρὸς]] 전치사구를 이끌며 뒤의 πρὸς에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP ἡμέων]] 전치사구를 이끌며 뒤의 ἡμέων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -164795,7 +164795,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.",
     "gloss_kr": "우리;",
     "gloss_en": "us",
-    "syntax": "[PP [P ἐκτὸς] [NP ἡμέων]] 전치사 ἐκτὸς의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἡμέων]] 전치사 πρὸς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -164874,7 +164874,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "이때",
     "gloss_en": "this point",
-    "syntax": "[PP [P τὸ] [NP τούτου]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -165646,7 +165646,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에게",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP τούς]] 전치사구를 이끌며 뒤의 τούς에 걸린다.",
+    "syntax": "[PP [P πρὸς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -165657,7 +165657,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~한 (이)들,",
     "gloss_en": "the",
-    "syntax": "[PP [P εἶπε] [NP τούς]] 전치사 εἶπε의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP τούς]] 전치사 πρὸς의 지배를 받는다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -166949,7 +166949,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὸ] [NP τὸ]] τὸ에 붙는 관사다.",
+    "syntax": "[DP [D τὸ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -167393,7 +167393,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τῷ]] 전치사구를 이끌며 뒤의 τῷ에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP στρατοπέδω]] 전치사구를 이끌며 뒤의 στρατοπέδω에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -167404,7 +167404,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "~의",
     "gloss_en": "by the",
-    "syntax": "[DP [D τῷ] [NP τῷ]] τῷ에 붙는 관사다.",
+    "syntax": "[DP [D τῷ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -167710,7 +167710,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "구실은",
     "gloss_en": "pretext",
-    "syntax": "[PP [P τῆσδε] [NP προφάσιος]] 전치사 τῆσδε의 지배를 받는다.",
+    "syntax": "[PP [P εἵνεκεν] [NP προφάσιος]] 전치사 εἵνεκεν의 지배를 받는다.",
     "background": "구실이다.",
     "etymology": "πρόφασις는 πρό(앞)와 φαίνω(보이다)의 '구실'이다. PIE *bʰeh₂-에서 왔다(Beekes, EDG)."
    },
@@ -167787,7 +167787,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~와 함께",
     "gloss_en": "with",
-    "syntax": "[PP [P σὺν] [NP τῷ]] 전치사구를 이끌며 뒤의 τῷ에 걸린다.",
+    "syntax": "[PP [P σὺν] [NP καθαρῷ]] 전치사구를 이끌며 뒤의 καθαρῷ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 부사/전치사 어근 *k'om('함께, 근처에') 또는 별도의 어근 *ksun-에서 비롯된 형태다. Beekes(EDG)는 미케네 그리스어 ku-su-pa(ξύν-παντα) 자음군 검증을 통해 호메로스 방언의 ξύν/σύν 형태 이중성을 설명하며, 원시 그리스어 *ksun이 자음 단순화(simplification)를 거쳐 σύν이 되었다고 본다. 동계어로는 라틴어 cum('함께', PIE *k'om에서 유래), 고대 아베스타어 mat('함께') 등이 학자들에 의해 논의된다. Chantraine(DELG)은 이 전치사가 라틴어 cum을 통해 현대 로망스어군 및 접두사 syn-/sym-(예: syntax, sympathy) 형태의 어휘로 넓게 이식되었다고 설명한다."
    },
@@ -167798,7 +167798,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "~의",
     "gloss_en": "by the",
-    "syntax": "[DP [D τῷ] [NP τῷ]] τῷ에 붙는 관사다.",
+    "syntax": "[DP [D τῷ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -170381,7 +170381,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "헬레스폰토스,",
     "gloss_en": "Hellespont",
-    "syntax": "[PP [P τῶν] [NP Ἑλλησπόντῳ]] 전치사 τῶν의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Ἑλλησπόντῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "헬레스폰토스다.",
     "etymology": "Ἑλλήσποντος는 '헬레의 바다'다. 지금 다르다넬스 해협이다."
    },
@@ -171579,7 +171579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "헬레스폰토스,",
     "gloss_en": "Hellespont",
-    "syntax": "[PP [P οἱ] [NP Ἑλλησπόντου]] 전치사 οἱ의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP Ἑλλησπόντου]] 전치사 ἐξ의 지배를 받는다.",
     "background": "헬레스폰토스다.",
     "etymology": "Ἑλλήσποντος는 '헬레의 바다'다. 지금 다르다넬스 해협이다."
    },
@@ -172197,7 +172197,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "스퀴타이 (쪽)",
     "gloss_en": "Scythians",
-    "syntax": "[PP [P τὰ] [NP Σκύθας]] 전치사 τὰ의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP Σκύθας]] 전치사 κατὰ의 지배를 받는다.",
     "background": "스퀴타이인이다.",
     "etymology": "Σκύθης는 흑해 북쪽 유목민이다. Scythian이 여기서 온다. 이란어에서 '궁수'로 푼다."
    },
@@ -172583,7 +172583,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Σκυθικὴν]] 전치사구를 이끌며 뒤의 Σκυθικὴν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -172662,7 +172662,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~한 것을",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP ἐστὶ]] ἐστὶ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -177886,7 +177886,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "particle",
     "gloss_kr": "바로",
     "gloss_en": "indeed",
-    "syntax": "[XP [HEAD δὴ] [ADJUNCT δὴ]] δὴ의 뜻을 강조·한정하는 소사다.",
+    "syntax": "[PtclP δὴ] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
     "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -180661,7 +180661,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τοὺς] [NP ἂν]] ἂν에 붙는 관사다.",
+    "syntax": "[DP [D τοὺς]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -181627,7 +181627,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -181649,7 +181649,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "남성 단수 대격",
     "gloss_kr": "타위게톤 산.",
     "gloss_en": "Taygetus",
-    "syntax": "[PP [P αὖτις] [NP Τηΰγετον]] 전치사 αὖτις의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Τηΰγετον]] 전치사 ἐς의 지배를 받는다.",
     "background": "산이다.",
     "etymology": "그리스 펠로폰네소스 남부의 최고봉 산맥 이름으로, 선그리스(Pre-Greek) 기원 지명으로 추정된다. 신화에서는 플레이아데스 중 하나인 타위게테(Ταϋγέτη)와 연결된다. 그리스어에서 이오니아·서사시형 Τηΰγετος로 정착했다. 오늘날에도 그리스 라코니아 지방의 대표 산맥 이름으로 남아 있다 (LSJ, Chantraine DELG, Beekes EDG)."
    }
@@ -181832,7 +181832,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP ἀποικίην]] 전치사구를 이끌며 뒤의 ἀποικίην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -181854,7 +181854,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~에서",
     "gloss_en": "from",
-    "syntax": "[PP [P ἐκ] [NP ἐκ]] 전치사구를 이끌며 뒤의 ἐκ에 걸린다.",
+    "syntax": "[PP [P ἐκ] [NP Λακεδαίμονος]] 전치사구를 이끌며 뒤의 Λακεδαίμονος에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
@@ -182655,7 +182655,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "테라",
     "gloss_en": "Thera",
-    "syntax": "[PP [P νήσῳ] [NP Θήρῃ]] 전치사 νήσῳ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Θήρῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "섬 이름이다.",
     "etymology": "Θήρη는 지금의 산토리니다. 시조 테라스에서 온 이름이라 한다."
    },
@@ -182990,7 +182990,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "particle",
     "gloss_kr": "바로",
     "gloss_en": "indeed",
-    "syntax": "[XP [HEAD δή] [ADJUNCT δή]] δή의 뜻을 강조·한정하는 소사다.",
+    "syntax": "[PtclP δή] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
     "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -184397,7 +184397,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τοὺς]] 전치사구를 이끌며 뒤의 τοὺς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Παρωρεάτας]] 전치사구를 이끌며 뒤의 Παρωρεάτας에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -184408,7 +184408,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τοὺς] [NP τοὺς]] τοὺς에 붙는 관사다.",
+    "syntax": "[DP [D τοὺς] [NP Παρωρεάτας]] Παρωρεάτας에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -185073,7 +185073,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP ἐν]] 전치사구를 이끌며 뒤의 ἐν에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP λύκοισι]] 전치사구를 이끌며 뒤의 λύκοισι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -185084,7 +185084,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "늑대들.",
     "gloss_en": "wolf",
-    "syntax": "[PP [P ὄιν] [NP λύκοισι]] 전치사 ὄιν의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP λύκοισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "늑대다.",
     "etymology": "λύκος는 '늑대'다. lycanthrope가 여기서 온다. PIE *wĺ̥kʷos에서 왔다. wolf가 동계다(Beekes, EDG)."
    },
@@ -185385,7 +185385,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP ἐν]] 전치사구를 이끌며 뒤의 ἐν에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP Σπάρτῃ]] 전치사구를 이끌며 뒤의 Σπάρτῃ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -185396,7 +185396,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "스파르타.",
     "gloss_en": "Sparta",
-    "syntax": "[PP [P μεγάλη] [NP Σπάρτῃ]] 전치사 μεγάλη의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Σπάρτῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "도시다.",
     "etymology": "Σπάρτη는 라케다이몬의 중심 도시다. 선그리스 지명으로 본다."
    }
@@ -185457,7 +185457,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "부족",
     "gloss_en": "tribe",
-    "syntax": "[PP [P ἀνδράσι] [NP φυλῇ]] 전치사 ἀνδράσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP φυλῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "부족이다.",
     "etymology": "φυλή는 φύω의 '부족'이다. phylum, phylogeny가 여기서 온다. PIE *bʰuH-(되다)에서 왔다(Beekes, EDG)."
    },
@@ -187006,7 +187006,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὸν]] 전치사구를 이끌며 뒤의 τὸν에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Βάττον]] 전치사구를 이끌며 뒤의 Βάττον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -187410,7 +187410,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~한",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τοῖσι]] 전치사구를 이끌며 뒤의 τοῖσι에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP σφι]] 전치사구를 이끌며 뒤의 σφι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -187987,7 +187987,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Ἴτανον]] 전치사구를 이끌며 뒤의 Ἴτανον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -187998,7 +187998,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "이타노스",
     "gloss_en": "Itanus",
-    "syntax": "[PP [P πόλιν] [NP Ἴτανον]] 전치사 πόλιν의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ἴτανον]] 전치사 ἐς의 지배를 받는다.",
     "background": "크레타의 도시다.",
     "etymology": "Ἴτανος는 크레타 동쪽의 도시다. 선그리스 지명이다."
    },
@@ -188245,7 +188245,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Πλατέαν]] 전치사구를 이끌며 뒤의 Πλατέαν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -189914,7 +189914,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "소스트라토스,",
     "gloss_en": "Sostratus",
-    "syntax": "[PP [P ἐκέρδησαν] [NP Σώστρατον]] 전치사 ἐκέρδησαν의 지배를 받는다.",
+    "syntax": "[PP [P μετά] [NP Σώστρατον]] 전치사 μετά의 지배를 받는다.",
     "background": "아이기나의 상인이다.",
     "etymology": "Σώστρατος는 아이기나의 상인이다. σῶς와 στρατός의 '군대를 지키는 이'다."
    },
@@ -190723,7 +190723,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "섬",
     "gloss_en": "on an island",
-    "syntax": "[PP [P λιπόντες] [NP νήσῳ]] 전치사 λιπόντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP νήσῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "섬이다.",
     "etymology": "νῆσος는 '섬'이다. Peloponnesus가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -191016,7 +191016,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "지역",
     "gloss_en": "piece of land",
-    "syntax": "[PP [P λαγχάνοντα] [NP χώρων]] 전치사 λαγχάνοντα의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP χώρων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "지역이다.",
     "etymology": "χῶρος는 '곳'이다. choro-가 여기서 온다. PIE *ǵʰeh₁-(비다)에 잇는다(Beekes, EDG)."
    },
@@ -191580,7 +191580,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP ἐγένετο]] 전치사구를 이끌며 뒤의 ἐγένετο에 걸린다.",
+    "syntax": "[PP [P ἐν]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -191591,7 +191591,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "그곳",
     "gloss_en": "to the",
-    "syntax": "[PP [P πόλις] [NP τῇ]] 전치사 πόλις의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP τῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -191658,7 +191658,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "딸",
     "gloss_en": "to daughter",
-    "syntax": "[PP [P ταύτῃ] [NP θυγατρὶ]] 전치사 ταύτῃ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP θυγατρὶ]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "딸이다.",
     "etymology": "θυγάτηρ는 '딸'이다. PIE *dʰugh₂tḗr에서 왔다. daughter가 동계다(Beekes, EDG)."
    },
@@ -191736,7 +191736,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "이 (딸)",
     "gloss_en": "this way",
-    "syntax": "[PP [P γυναῖκα] [NP ταύτῃ]] 전치사 γυναῖκα의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ταύτῃ]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -191900,7 +191900,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "프로니메,",
     "gloss_en": "Phronime",
-    "syntax": "[PP [P μητρυιὴ] [NP Φρονίμῃ]] 전치사 μητρυιὴ의 지배를 받는다.",
+    "syntax": "[NP Φρονίμῃ] 전치사의 지배를 받는 말이다.",
     "background": "'슬기로운 여자'다.",
     "etymology": "Φρονίμη는 '슬기로운 여자'라는 뜻의 이름이다. φρήν에서 왔다."
    },
@@ -191978,7 +191978,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "그녀에게",
     "gloss_en": "same",
-    "syntax": "[PP [P πᾶν] [NP αὐτῇ]] 전치사 πᾶν의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP αὐτῇ]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -193845,7 +193845,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὴν] [NP ἔσχε]] ἔσχε에 붙는 관사다.",
+    "syntax": "[DP [D τὴν] [NP ἐπωνυμίην]] ἐπωνυμίην에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -194139,7 +194139,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f. (Ionic)",
     "gloss_kr": "리뷔에.",
     "gloss_en": "Libya",
-    "syntax": "[PP [P ἔσται] [NP Λιβύῃ]] 전치사 ἔσται의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Λιβύῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "리뷔에다.",
     "etymology": "Λιβύη는 북아프리카다. 이집트어 Rbw(부족 이름)에서 온 것으로 본다."
    }
@@ -194224,7 +194224,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "델포이",
     "gloss_en": "Delphi",
-    "syntax": "[PP [P ἦλθε] [NP Δελφοὺς]] 전치사 ἦλθε의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Δελφοὺς]] 전치사 ἐς의 지배를 받는다.",
     "background": "델포이다.",
     "etymology": "Δελφοί는 아폴론 신탁의 성지다. δελφύς(자궁)에 잇는 설이 있다(Beekes, EDG)."
    },
@@ -194235,7 +194235,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~에 대해",
     "gloss_en": "concerning",
-    "syntax": "[PP [P περὶ] [NP περὶ]] 전치사구를 이끌며 뒤의 περὶ에 걸린다.",
+    "syntax": "[PP [P περὶ] [NP φωνῆς]] 전치사구를 이끌며 뒤의 φωνῆς에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
@@ -194734,7 +194734,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "2nd.sg.acc.",
     "gloss_kr": "당신",
     "gloss_en": "you",
-    "syntax": "[PP [P ἦλθον] [NP σὲ]] 전치사 ἦλθον의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP σὲ]] 전치사 παρὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "σύ는 PIE 2인칭 단수 대명사 *tuh₂(너)에서 온 것으로 설명된다. 도리아 방언의 τύ와 호메로스의 τύνη가 어두 τ-를 보존한 옛 형태이고, 아티카·이오니아의 σύ는 *tw-로 시작하던 사격형(σέ, σοί, σός)의 σ-가 주격에 퍼진 결과로 본다. 이 변화는 어두 *tw-가 σ-가 되는 그리스어 음운 규칙에 따른 것으로, 예컨대 *twe가 σε로 나타난다. 동계어로 라틴어 tū, 산스크리트어 tvám, 고트어 þu가 대응하며, 게르만어에서는 그림 법칙으로 *t가 þ(th)로 바뀌어 영어 thou가 되었다. 현대 그리스어 εσύ는 σύ에 εγώ를 본뜬 ε-가 붙은 형태로 보인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -195424,7 +195424,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~에 대해",
     "gloss_en": "concerning",
-    "syntax": "[PP [P περὶ] [NP περὶ]] 전치사구를 이끌며 뒤의 περὶ에 걸린다.",
+    "syntax": "[PP [P περὶ] [NP παρεόντων]] 전치사구를 이끌며 뒤의 παρεόντων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
@@ -195435,7 +195435,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "~의",
     "gloss_en": "of the",
-    "syntax": "[DP [D τῶν] [NP τῶν]] τῶν에 붙는 관사다.",
+    "syntax": "[DP [D τῶν]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -195733,7 +195733,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -195879,7 +195879,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Θήρην]] 전치사구를 이끌며 뒤의 Θήρην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -197104,7 +197104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 곁의",
     "gloss_en": "around",
-    "syntax": "[PP [P ἀμφὶ] [NP τὸν]] 전치사구를 이끌며 뒤의 τὸν에 걸린다.",
+    "syntax": "[PP [P ἀμφὶ] [NP Βάττον]] 전치사구를 이끌며 뒤의 Βάττον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 재구형 *h₂mbʰi-('양쪽, 주위')에서 유래하며, 후두음 *h₂를 포함하는 어근이다. Chantraine(DELG)은 이 단어가 PIE *h₂mbʰi와 직접 대응하며, 라틴어 amb-('주위')와 동계어임을 지적한다. 어두의 후두음 *h₂는 그리스어에서 모음 a로 변화하였으며, 이는 후두음이론의 전형적인 음운 변화 사례이다. 현대 그리스어에서는 접두사 ἀμφι-('양쪽의')로 남아 ἀμφίβιος('양서류') 등의 단어에 흔적을 남겼다."
    },
@@ -197294,7 +197294,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP αὐτὴν]] 전치사구를 이끌며 뒤의 αὐτὴν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -197356,7 +197356,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP νῆσον]] 전치사구를 이끌며 뒤의 νῆσον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -197680,7 +197680,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "to",
-    "syntax": "[PP [P ἐπὶ] [NP ἐπὶ]] 전치사구를 이끌며 뒤의 ἐπὶ에 걸린다.",
+    "syntax": "[PP [P ἐπὶ] [NP θάτερα]] 전치사구를 이끌며 뒤의 θάτερα에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
@@ -197691,7 +197691,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "다른 쪽",
     "gloss_en": "other",
-    "syntax": "[PP [P τὰ] [NP θάτερα]] 전치사 τὰ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP θάτερα]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "다른 쪽이다.",
     "etymology": "ἕτερος는 '다른 쪽'이다. hetero-가 여기서 온다. PIE *sem-(하나)에서 왔다(Beekes, EDG)."
    },
@@ -198096,7 +198096,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "땅",
     "gloss_en": "piece of land",
-    "syntax": "[PP [P κάλλιστον] [NP χώρων]] 전치사 κάλλιστον의 지배를 받는다.",
+    "syntax": "[NP χώρων] 전치사의 지배를 받는 말이다.",
     "background": "땅이다.",
     "etymology": "χῶρος는 '곳'이다. choro-가 여기서 온다. PIE *ǵʰeh₁-(비다)에 잇는다(Beekes, EDG)."
    },
@@ -199192,7 +199192,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "땅",
     "gloss_en": "land",
-    "syntax": "[PP [P ἐπεκαλέοντο] [NP γῆς]] 전치사 ἐπεκαλέοντο의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP γῆς]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "γῆ는 '땅'이다. geo-가 여기서 온다. 그리스 이전 말로 본다(Beekes, EDG)."
    },
@@ -199203,7 +199203,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "재분배에.",
     "gloss_en": "redistribution",
-    "syntax": "[PP [P ἐπεκαλέοντο] [NP ἀναδασμῷ]] 전치사 ἐπεκαλέοντο의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ἀναδασμῷ]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "땅을 새로 나눈다.",
     "etymology": "ἀναδασμός는 ἀνά와 δατέομαι의 '다시 나누기'다. PIE *deh₂-(나누다)에서 왔다(Beekes, EDG)."
    }
@@ -199486,7 +199486,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τὴν]] 전치사구를 이끌며 뒤의 τὴν에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Κυρήνην]] 전치사구를 이끌며 뒤의 Κυρήνην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -200723,7 +200723,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ὅ]] 전치사구를 이끌며 뒤의 ὅ에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP μιν]] 전치사구를 이끌며 뒤의 μιν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -201358,7 +201358,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에게",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP τῶν]] 전치사구를 이끌며 뒤의 τῶν에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP ἠοίους]] 전치사구를 이끌며 뒤의 ἠοίους에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -203771,7 +203771,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~대로",
     "gloss_en": "according to",
-    "syntax": "[PP [P κατὰ] [NP τὰ]] 전치사구를 이끌며 뒤의 τὰ에 걸린다.",
+    "syntax": "[PP [P κατὰ]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -207156,7 +207156,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "탑",
     "gloss_en": "tower",
-    "syntax": "[PP [P πύργον] [NP πύργον]] 전치사 πύργον의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP πύργον]] 전치사 ἐς의 지배를 받는다.",
     "background": "탑이다.",
     "etymology": "πύργος는 '탑'이다. 그리스 이전 말로 본다. burg와 동계라는 설도 있다(Beekes, EDG)."
    },
@@ -210427,7 +210427,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "이집트의",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P στρατὸν] [NP Αἰγύπτου]] 전치사 στρατὸν의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP Αἰγύπτου]] 전치사 ἐξ의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 '이집트'다. 이집트 말 Ḥwt-kꜣ-Ptḥ(프타 신전)에서 왔다."
    },
@@ -212804,7 +212804,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "섬.",
     "gloss_en": "island",
-    "syntax": "[PP [P χώρηνμέχρι] [NP νήσου]] 전치사 χώρηνμέχρι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP νήσου]] 전치사 πρὸς의 지배를 받는다.",
     "background": "섬이다.",
     "etymology": "νῆσος는 '섬'이다. Peloponnesus가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -214194,7 +214194,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "타우케이라",
     "gloss_en": "Tauchira",
-    "syntax": "[PP [P Ταύχειρα] [NP Ταύχειρα]] 전치사 Ταύχειρα의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP Ταύχειρα]] 전치사 κατὰ의 지배를 받는다.",
     "background": "바르케의 도시다.",
     "etymology": "Ταύχειρα는 바르케 땅의 도시다. 토착 이름이다."
    },
@@ -214260,7 +214260,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m. (Ionic)",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τοῖσι] [NP δὲ]] δὲ에 붙는 관사다.",
+    "syntax": "[DP [D τοῖσι] [NP αὐτοῖσι]] αὐτοῖσι에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -214316,7 +214316,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.nom.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D οἱ] [NP οἱ]] οἱ에 붙는 관사다.",
+    "syntax": "[DP [D οἱ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -214612,7 +214612,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "땅,",
     "gloss_en": "region",
-    "syntax": "[PP [P Αὔγιλα] [NP χῶρον]] 전치사 Αὔγιλα의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP χῶρον]] 전치사 ἐς의 지배를 받는다.",
     "background": "지역이다.",
     "etymology": "χῶρος는 '곳'이다. choro-가 여기서 온다. PIE *ǵʰeh₁-(비다)에 잇는다(Beekes, EDG)."
    },
@@ -217792,7 +217792,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "전쟁",
     "gloss_en": "war",
-    "syntax": "[PP [P δὲ] [NP πόλεμον]] 전치사 δὲ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP πόλεμον]] 전치사 ἐς의 지배를 받는다.",
     "background": "전쟁이다.",
     "etymology": "πόλεμος는 '전쟁'이다. polemic이 여기서 온다. PIE *pelh₁-(흔들다)에서 왔다(Beekes, EDG)."
    },
@@ -219187,7 +219187,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "열매",
     "gloss_en": "produce",
-    "syntax": "[PP [P ποιεῦνται] [NP καρποῦ]] 전치사 ποιεῦνται의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP καρποῦ]] 전치사 ἐκ의 지배를 받는다.",
     "background": "열매다.",
     "etymology": "καρπός는 '열매'다. harvest가 동계다. PIE *kerp-(따다)에서 왔다(Beekes, EDG)."
    },
@@ -219292,7 +219292,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 곁의",
     "gloss_en": "to the court of",
-    "syntax": "[PP [P παρὰ] [NP ἔχονται]] 전치사구를 이끌며 뒤의 ἔχονται에 걸린다.",
+    "syntax": "[PP [P παρὰ] [NP θάλασσαν]] 전치사구를 이끌며 뒤의 θάλασσαν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -219437,7 +219437,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "~의",
     "gloss_en": "of the",
-    "syntax": "[DP [D τῶν] [NP τῶν]] τῶν에 붙는 관사다.",
+    "syntax": "[DP [D τῶν] [NP λεχθέντων]] λεχθέντων에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -219505,7 +219505,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "강",
     "gloss_en": "river",
-    "syntax": "[PP [P κατήκουσι] [NP ποταμὸν]] 전치사 κατήκουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ποταμὸν]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "트리톤강이다.",
     "etymology": "PIE 어근 *pet-/*pt-('날다, 떨어지다, 쏟아지다', 영급 *pt- 또는 e급 *pet-)에 파생 접미사가 결합한 형태로서, 본래 '급류로 쏟아져 내리는 물'을 뜻했다. 산스크리트어 pátati('날다, 떨어지다') 및 라틴어 peto('들이받다, 향하다'), 고대 그리스어 πέτομαι('날다')와 동계어 관계를 맺는다. Frisk(GEW)와 Beekes(EDG)는 이 명사가 *pot-amo- 형태의 o급 아블라우트 파생형일 가능성을 지지하며, 의미상 '가파르게 흘러내리는 강'에서 '강' 일반으로 확장되었다고 설명한다. 현대 그리스어에서도 ποταμός('강') 및 현대 한국어의 외래어 표기(예: 히포포타무스-하마, 메索포타미아) 속에 그 어근 형태가 남아 있다."
    },
@@ -219617,7 +219617,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "호수",
     "gloss_en": "lake, marsh, pool",
-    "syntax": "[PP [P ἐκδιδοῖ] [NP λίμνην]] 전치사 ἐκδιδοῖ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP λίμνην]] 전치사 ἐς의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수'다. limnology가 여기서 온다. PIE *lei-(흐르다)에 잇는다(Beekes, EDG)."
    },
@@ -219981,7 +219981,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "펠리온",
     "gloss_en": "Pelion",
-    "syntax": "[PP [P ἐξεργάσθη] [NP Πηλίῳ]] 전치사 ἐξεργάσθη의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὸ] [NP Πηλίῳ]] 전치사 ὑπὸ의 지배를 받는다.",
     "background": "테살리아의 산이다.",
     "etymology": "Πήλιον은 테살리아의 산이다. 그리스 이전 이름이다."
    },
@@ -220037,7 +220037,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "그 (배)",
     "gloss_en": "her",
-    "syntax": "[PP [P ἐσθέμενον] [NP αὐτὴν]] 전치사 ἐσθέμενον의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP αὐτὴν]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -220182,7 +220182,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "델포이",
     "gloss_en": "Delphi",
-    "syntax": "[PP [P ἀπικέσθαι] [NP Δελφοὺς]] 전치사 ἀπικέσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Δελφοὺς]] 전치사 ἐς의 지배를 받는다.",
     "background": "신탁의 땅이다.",
     "etymology": "Δελφοί는 아폴론 신탁의 성지다. δελφύς(자궁)에 잇는 설이 있다(Beekes, EDG)."
    },
@@ -220279,7 +220279,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "말레아",
     "gloss_en": "Malea",
-    "syntax": "[PP [P γενέσθαι] [NP Μαλέην]] 전치사 γενέσθαι의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP Μαλέην]] 전치사 κατὰ의 지배를 받는다.",
     "background": "펠로폰네소스의 곶이다.",
     "etymology": "Μαλέη는 펠로폰네소스 남동쪽 곶이다. 그리스 이전 이름이다."
    },
@@ -220369,7 +220369,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "여성 단수 대격",
     "gloss_kr": "리뷔에;",
     "gloss_en": "Libya",
-    "syntax": "[PP [P ἀποφέρειν] [NP Λιβύην]] 전치사 ἀποφέρειν의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP Λιβύην]] 전치사 πρὸς의 지배를 받는다.",
     "background": "리뷔아다.",
     "etymology": "Λιβύη는 북아프리카다. 토착 부족 이름에서 왔다."
    },
@@ -220447,7 +220447,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.n.",
     "gloss_kr": "여울",
     "gloss_en": "shallows",
-    "syntax": "[PP [P γενέσθαι] [NP βράχεσι]] 전치사 γενέσθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP βράχεσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "얕은 물이다.",
     "etymology": "βράχεα는 βραχύς의 '얕은 곳'이다. brachy-가 여기서 온다. PIE *mreǵʰu-(짧다)에서 왔다. brief가 동계다(Beekes, EDG)."
    },
@@ -221015,7 +221015,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τῷ]] 전치사구를 이끌며 뒤의 τῷ에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP ἑωυτοῦ]] 전치사구를 이끌며 뒤의 ἑωυτοῦ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -221048,7 +221048,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n. (Ionic)",
     "gloss_kr": "신전,",
     "gloss_en": "sanctuary",
-    "syntax": "[PP [P θεῖναι] [NP ἱρῷ]] 전치사 θεῖναι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ἱρῷ]] 전치사 ἐν의 지배를 받는다.",
     "background": "신의 집이다.",
     "etymology": "ἱρόν은 ἱερός의 '신전'이다. hierarchy가 동계다(Beekes, EDG)."
    },
@@ -221137,7 +221137,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m. (Homeric form)",
     "gloss_kr": "이아손",
     "gloss_en": "to/by Jason",
-    "syntax": "[PP [P τοῖσι] [NP Ἰήσονι]] 전치사 τοῖσι의 지배를 받는다.",
+    "syntax": "[PP [P σὺν] [NP Ἰήσονι]] 전치사 σὺν의 지배를 받는다.",
     "background": "아르고호의 영웅이다.",
     "etymology": "치료자를 뜻하는 ἰάομαι에서 유래한 고유명사로, 신화적 영웅 이아손의 이름을 가리킨다."
    },
@@ -221416,7 +221416,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "호수,",
     "gloss_en": "lake, marsh, pool",
-    "syntax": "[PP [P οἰκῆσαι] [NP λίμνην]] 전치사 οἰκῆσαι의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP λίμνην]] 전치사 περὶ의 지배를 받는다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수'다. limnology가 여기서 온다. PIE *lei-(흐르다)에 잇는다(Beekes, EDG)."
    },
@@ -221734,7 +221734,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "호수를",
     "gloss_en": "lake, marsh, pool",
-    "syntax": "[PP [P πέριξ] [NP λίμνην]] 전치사 πέριξ의 지배를 받는다.",
+    "syntax": "[NP λίμνην] 전치사의 지배를 받는 말이다.",
     "background": "호수다.",
     "etymology": "λίμνη는 '호수'다. limnology가 여기서 온다. PIE *lei-(흐르다)에 잇는다(Beekes, EDG)."
    },
@@ -222119,7 +222119,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "서로",
     "gloss_en": "each other",
-    "syntax": "[PP [P μάχονται] [NP ἀλλήλας]] 전치사 μάχονται의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἀλλήλας]] 전치사 πρὸς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ἀλλήλων은 ἄλλος의 겹침 '서로'다. allo-, alias가 동계다. PIE *h₂el-yo-(다른)에서 왔다(Beekes, EDG)."
    },
@@ -222365,7 +222365,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "상처",
     "gloss_en": "wound",
-    "syntax": "[PP [P ἀποθνησκούσας] [NP τρωμάτων]] 전치사 ἀποθνησκούσας의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP τρωμάτων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "싸움의 상처다.",
     "etymology": "τρῶμα는 τραῦμα의 이오니아형 '상처, 패배'다. trauma가 여기서 온다. PIE *terh₁-(뚫다)에서 왔다(Beekes, EDG)."
    },
@@ -222641,7 +222641,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "전차",
     "gloss_en": "chariot",
-    "syntax": "[PP [P ἀναβιβάσαντες] [NP ἅρμα]] 전치사 ἀναβιβάσαντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP ἅρμα]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "전차다.",
     "etymology": "ἅρμα는 '전차'다. harmony가 동계다. PIE *h₂er-(맞추다)에서 왔다(Beekes, EDG)."
    },
@@ -222737,7 +222737,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὸ] [NP ἐκόσμεον]] ἐκόσμεον에 붙는 관사다.",
+    "syntax": "[DP [D τὸ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -222985,7 +222985,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "이집트",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P ἀπῖχθαι] [NP Αἰγύπτου]] 전치사 ἀπῖχθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Αἰγύπτου]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 '이집트'다. 이집트 말 Ḥwt-kꜣ-Ptḥ(프타 신전)에서 왔다."
    },
@@ -223108,7 +223108,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "그리스인.",
     "gloss_en": "the Greeks",
-    "syntax": "[PP [P ἀπῖχθαι] [NP Ἕλληνας]] 전치사 ἀπῖχθαι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Ἕλληνας]] 전치사 ἐς의 지배를 받는다.",
     "background": "그리스다.",
     "etymology": "Ἕλλην은 그리스인이다. 어원은 확실하지 않다. Hellenic이 여기서 왔다(Beekes, EDG)."
    }
@@ -223703,7 +223703,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n. (Ionic crasis)",
     "gloss_kr": "같은 곳",
     "gloss_en": "the same thing",
-    "syntax": "[PP [P συμφοιτῶσι] [NP τὠυτὸ]] 전치사 συμφοιτῶσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP τὠυτὸ]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -223998,7 +223998,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "이들",
     "gloss_en": "these matters",
-    "syntax": "[PP [P ἐστὶ] [NP τούτων]] 전치사 ἐστὶ의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὲρ] [NP τούτων]] 전치사 ὑπὲρ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -224020,7 +224020,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "내륙",
     "gloss_en": "interior",
-    "syntax": "[PP [P ἐστὶ] [NP μεσόγαιαν]] 전치사 ἐστὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP μεσόγαιαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "내륙이다.",
     "etymology": "μεσόγαια는 μέσος와 γῆ의 '내륙'이다. meso-가 여기서 온다(Beekes, EDG)."
    },
@@ -224109,7 +224109,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.gen.f.",
     "gloss_kr": "짐승 많은 (곳)",
     "gloss_en": "full of wild beasts",
-    "syntax": "[PP [P ὀφρύη] [NP θηριώδεος]] 전치사 ὀφρύη의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὲρ] [NP θηριώδεος]] 전치사 ὑπὲρ의 지배를 받는다.",
     "background": "맹수의 지역이다.",
     "etymology": "θηριώδης는 θηρίον의 '짐승 많은'이다. PIE *ǵʰwer-(야생 짐승)에서 왔다(Beekes, EDG)."
    },
@@ -224177,7 +224177,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f. (Ionic)",
     "gloss_kr": "테베",
     "gloss_en": "of Thebes",
-    "syntax": "[PP [P παρατείνουσα] [NP Θηβέων]] 전치사 παρατείνουσα의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Θηβέων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "이집트의 도시다.",
     "etymology": "Θῆβαι는 이집트의 테베다. 이집트 말 Tꜣ-ipt를 그리스 이름에 맞춘 것이다."
    },
@@ -224232,7 +224232,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.f.",
     "gloss_kr": "기둥.",
     "gloss_en": "pillars, stelae",
-    "syntax": "[PP [P παρατείνουσα] [NP στήλας]] 전치사 παρατείνουσα의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP στήλας]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "지브롤터 해협이다.",
     "etymology": "στήλη는 '돌기둥'이다. stele가 여기서 온다. PIE *stel-(세우다)에서 왔다(Beekes, EDG)."
    }
@@ -224282,7 +224282,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "둔덕",
     "gloss_en": "ridge, brow",
-    "syntax": "[PP [P ἐστι] [NP ὀφρύῃ]] 전치사 ἐστι의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP ὀφρύῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "둔덕이다.",
     "etymology": "ὀφρύη는 ὀφρύς의 '눈썹 모양 둔덕'이다. brow가 동계다. PIE *h₃bʰruH-(눈썹)에서 왔다(Beekes, EDG)."
    },
@@ -224348,7 +224348,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "여정",
     "gloss_en": "of journey",
-    "syntax": "[PP [P μάλιστα] [NP ὁδοῦ]] 전치사 μάλιστα의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP ὁδοῦ]] 전치사 διὰ의 지배를 받는다.",
     "background": "길이다.",
     "etymology": "ὁδός는 '길, 여정'이다. odometer, method가 여기서 온다. PIE *sed-(가다)에 잇는다(Beekes, EDG)."
    },
@@ -224404,7 +224404,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "알갱이",
     "gloss_en": "lump",
-    "syntax": "[PP [P τρύφεα] [NP χόνδρους]] 전치사 τρύφεα의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP χόνδρους]] 전치사 κατὰ의 지배를 받는다.",
     "background": "소금 낱알이다.",
     "etymology": "χόνδρος는 '낱알, 덩이'다. cartilage를 뜻하는 chondro-가 여기서 온다(Beekes, EDG)."
    },
@@ -224437,7 +224437,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "언덕들,",
     "gloss_en": "hillock",
-    "syntax": "[PP [P τρύφεα] [NP κολωνοῖσι]] 전치사 τρύφεα의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP κολωνοῖσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "작은 언덕이다.",
     "etymology": "κολωνός는 '언덕'이다. PIE *kel-(솟다)에서 왔다. hill이 동계다(Beekes, EDG)."
    },
@@ -224470,7 +224470,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.f.",
     "gloss_kr": "꼭대기",
     "gloss_en": "on the peaks",
-    "syntax": "[PP [P ἀνακοντίζει] [NP κορυφῇσι]] 전치사 ἀνακοντίζει의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP κορυφῇσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "꼭대기다.",
     "etymology": "κορυφή는 '꼭대기'다. PIE *ḱer-(머리)에 잇는다(Beekes, EDG)."
    },
@@ -224537,7 +224537,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "한가운데",
     "gloss_en": "middle",
-    "syntax": "[PP [P ἀνακοντίζει] [NP μέσου]] 전치사 ἀνακοντίζει의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP μέσου]] 전치사 ἐκ의 지배를 받는다.",
     "background": "한가운데다.",
     "etymology": "μέσος는 '가운데'다. PIE *medʰyos(가운데)에서 왔다. middle, medium, meso-가 동계다(Beekes, EDG)."
    },
@@ -224636,7 +224636,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것",
     "gloss_en": "himself",
-    "syntax": "[PP [P οἰκέουσι] [NP αὐτὸν]] 전치사 οἰκέουσι의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP αὐτὸν]] 전치사 περὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -224703,7 +224703,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "사막",
     "gloss_en": "desolate",
-    "syntax": "[PP [P ἔσχατοι] [NP ἐρήμου]] 전치사 ἔσχατοι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἐρήμου]] 전치사 πρὸς의 지배를 받는다.",
     "background": "사막이다.",
     "etymology": "ἔρημος는 '사막, 외딴 곳'이다. hermit가 여기서 온다. PIE *h₁erh₁-(성기다)에서 왔다(Beekes, EDG)."
    },
@@ -224747,7 +224747,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.gen.f.",
     "gloss_kr": "짐승 많은 (곳),",
     "gloss_en": "full of wild beasts",
-    "syntax": "[PP [P ἔσχατοι] [NP θηριώδεος]] 전치사 ἔσχατοι의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὲρ] [NP θηριώδεος]] 전치사 ὑπὲρ의 지배를 받는다.",
     "background": "맹수의 지역이다.",
     "etymology": "θηριώδης는 θηρίον의 '짐승 많은'이다. PIE *ǵʰwer-(야생 짐승)에서 왔다(Beekes, EDG)."
    },
@@ -224791,7 +224791,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f. (Ionic)",
     "gloss_kr": "테베",
     "gloss_en": "of Thebes",
-    "syntax": "[PP [P Ἀμμώνιοι] [NP Θηβέων]] 전치사 Ἀμμώνιοι의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Θηβέων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "이집트의 도시다.",
     "etymology": "Θῆβαι는 이집트의 테베다. 이집트 말 Tꜣ-ipt를 그리스 이름에 맞춘 것이다."
    },
@@ -224835,7 +224835,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "여정",
     "gloss_en": "of journey",
-    "syntax": "[PP [P Ἀμμώνιοι] [NP ὁδοῦ]] 전치사 Ἀμμώνιοι의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP ὁδοῦ]] 전치사 διὰ의 지배를 받는다.",
     "background": "길이다.",
     "etymology": "ὁδός는 '길, 여정'이다. odometer, method가 여기서 온다. PIE *sed-(가다)에 잇는다(Beekes, EDG)."
    },
@@ -224924,7 +224924,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "제우스·",
     "gloss_en": "of Zeus",
-    "syntax": "[PP [P ἔχοντες] [NP Διός]] 전치사 ἔχοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP Διός]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "암몬 신이다.",
     "etymology": "Ζεύς는 PIE 천공신의 이름 *dyēus(하늘, 낮)에서 온 것으로 설명되며, 호격은 Ζεῦ, 대격은 Δία, 속격은 Διός로 어간이 교체된다. 어두 *dy-가 그리스어에서 ζ로 바뀌어 *dyēus가 Ζεύς가 되었고, 속격 Διός는 영급 *diw-os에서 와서 어간 모음이 줄어든 형태다. 동계어로 산스크리트어 Dyáuṣ, 라틴어 Iuppiter(Iū-pater)·Iovis, 히타이트어 šiu-(신), 고대 영어 Tīw가 같은 신명의 대응형이다. 영어 Tuesday(Tīw의 날)가 게르만어 후손이며, 라틴어 deus와 dies, 그리스어 δῖος(신적인, 빛나는)도 같은 어근 *dyew-에서 갈라진 단어다. 현대 그리스어에서는 Δίας가 신명으로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -224979,7 +224979,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.f. (Ionic)",
     "gloss_kr": "테베의,",
     "gloss_en": "Thebes",
-    "syntax": "[PP [P τὸ] [NP Θήβῃσι]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Θήβῃσι]] 전치사 ἐν의 지배를 받는다.",
     "background": "테베의 것이다.",
     "etymology": "Θῆβαι는 이집트의 테베다. 이집트 말 Tꜣ-ipt를 그리스 이름에 맞춘 것이다."
    },
@@ -225664,7 +225664,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 위로",
     "gloss_en": "to",
-    "syntax": "[PP [P ἐπὶ] [NP μᾶλλον]] 전치사구를 이끌며 뒤의 μᾶλλον에 걸린다.",
+    "syntax": "[PP [P ἐπὶ] [NP ἰὸν]] 전치사구를 이끌며 뒤의 ἰὸν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
@@ -225899,7 +225899,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~까지",
     "gloss_en": "up to",
-    "syntax": "[PP [P μέχρι] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P μέχρι] [NP ἠῶ]] 전치사구를 이끌며 뒤의 ἠῶ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE *meǵʰ- 계열의 '가까이, ~까지'와 잇는 설명이 있다. 아르메니아어 merj('가까이')가 대표적 비교형이고 그리스어 안의 ἄχρι가 짝이다. 부사에서 속격 지배 전치사로 문법화했다. 현대 그리스어 μέχρι에 그대로 남아 있다(Beekes, EDG s.v. μέχρι)."
    },
@@ -225910,7 +225910,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP ἠῶ]] 전치사구를 이끌며 뒤의 ἠῶ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -226292,7 +226292,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "그것",
     "gloss_en": "himself",
-    "syntax": "[PP [P ἄνθρωποι] [NP αὐτὸν]] 전치사 ἄνθρωποι의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP αὐτὸν]] 전치사 περὶ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -226698,7 +226698,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~대로",
     "gloss_en": "according to",
-    "syntax": "[PP [P κατά] [NP τοῖσι]] 전치사구를 이끌며 뒤의 τοῖσι에 걸린다.",
+    "syntax": "[PP [P κατά] [NP ἑτέροισι]] 전치사구를 이끌며 뒤의 ἑτέροισι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -227150,7 +227150,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τοῖσι]] 전치사구를 이끌며 뒤의 τοῖσι에 걸린다.",
+    "syntax": "[PP [P ἐν]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -227261,7 +227261,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.nom.n.",
     "gloss_kr": "이것",
     "gloss_en": "this",
-    "syntax": "[PP [P δὲ] [NP τόδε]] 전치사 δὲ의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP τόδε]] 전치사 διὰ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "PIE 재구형 지시 대명사간 어근 *to-에 강조형 접미사 *-de가 결합한 형태이며, 원시인도유럽어의 원격/근격 지시 체계에 기원한다. Chantraine(DELG)은 이 지시사가 호메로스 시기부터 이미 관사적 용법과 대명사적 용법을 동시에 지니며 고대 그리스어 지시 체계의 축을 이뤘다고 설명한다. 동계어로 산스크리트어 tád('그것'), 고대 영어 þæt('that') 등이 있으며, 게르만어파와 그리스어 사이의 지시사 격변화 및 접미사 결합 양상을 잘 보여준다. 현대 그리스어의 지시사 체계에도 이 고대 지시 대명사의 파생 형태들이 다양한 통사적 환경에서 잔존해 있다."
    },
@@ -227330,7 +227330,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἔμπροσθε]] 전치사구를 이끌며 뒤의 ἔμπροσθε에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -227426,7 +227426,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἔμπροσθε]] 전치사구를 이끌며 뒤의 ἔμπροσθε에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -228020,7 +228020,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "postpositive prep. + gen.",
     "gloss_kr": "~에 대해",
     "gloss_en": "about",
-    "syntax": "[PP [P πέρι] [NP τῶν]] 전치사구를 이끌며 뒤의 τῶν에 걸린다.",
+    "syntax": "[PP [P πέρι] [NP λόγους]] 전치사구를 이끌며 뒤의 λόγους에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
@@ -228322,7 +228322,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.nom.f.",
     "gloss_kr": "박쥐처럼.",
     "gloss_en": "bat",
-    "syntax": "[PP [P ἀλλὰ] [NP νυκτερίδες]] 전치사 ἀλλὰ의 지배를 받는다.",
+    "syntax": "[PP [P κατά] [NP νυκτερίδες]] 전치사 κατά의 지배를 받는다.",
     "background": "밤에 나는 짐승이다.",
     "etymology": "νυκτερίς는 νύξ의 '밤 짐승, 박쥐'다. nocturnal이 동계다(Beekes, EDG)."
    }
@@ -228925,7 +228925,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.n. (Ionic)",
     "gloss_kr": "이것들",
     "gloss_en": "to these",
-    "syntax": "[PP [P καὶ] [NP τούτοισι]] 전치사 καὶ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP τούτοισι]] 전치사 πρὸς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -229365,7 +229365,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "~의",
     "gloss_en": "by the",
-    "syntax": "[DP [D τῷ] [NP τῷ]] τῷ에 붙는 관사다.",
+    "syntax": "[DP [D τῷ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -230306,7 +230306,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "이들",
     "gloss_en": "these matters",
-    "syntax": "[PP [P τὸ] [NP τούτων]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P ἀπὸ] [NP τούτων]] 전치사 ἀπὸ의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "Beekes(EDG)에 따르면 PIE 지시 대명사 어근 *so-/*to-에 강조형 접사 *-tos가 결합한 형태로, 후두음이론 상 특수 후두음은 개입하지 않으며 e급 어간의 확장형으로 분석된다. 동계어로 산스크리트어 saḥ, 라틴어 iste/hic 계열의 지시 성분, 그리고 게르만어파의 the/this 대명사 체계가 모두 동일한 인도유럽어 지시어 계통에 속한다. 그리스어 내부에서 호메로스 시기부터 강력한 원격/근격 지시사로 확고하게 자리 잡았으며, 고대 그리스어 전 시기를 거쳐 코이네와 현대 그리스어의 οὗτος/αυτός 체계로 이어지는 핵심 지시 대명사로 생존했다. 현대 그리스어 'αυτός'(aftós)는 이 고대 지시사의 직접적인 음운론적·형태론적 반사형으로 오늘날에도 일상어에서 가장 흔하게 쓰이는 지시사이자 3인칭 대명사로 활발히 기능하고 있다."
    },
@@ -230439,7 +230439,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "바깥",
     "gloss_en": "outside",
-    "syntax": "[PP [P στηλέων] [NP ἔξω]] 전치사 στηλέων의 지배를 받는다.",
+    "syntax": "[PP [P μέχρι] [NP ἔξω]] 전치사 μέχρι의 지배를 받는다.",
     "background": "바깥이다.",
     "etymology": "ἔξω는 ἐξ의 '밖으로'다. PIE *h₁eǵʰs-(밖)에서 왔다. exo-가 동계다(Beekes, EDG)."
    },
@@ -231131,7 +231131,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "남",
     "gloss_en": "south wind",
-    "syntax": "[PP [P τὸ] [NP νότου]] 전치사 τὸ의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP νότου]] 전치사 πρὸς의 지배를 받는다.",
     "background": "남쪽이다.",
     "etymology": "νότος는 '남풍'이다. PIE *sneh₂-(헤엄치다, 젖다)에 잇는다. swim이 동계다(Beekes, EDG)."
    },
@@ -231164,7 +231164,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "내륙",
     "gloss_en": "interior",
-    "syntax": "[PP [P καὶ] [NP μεσόγαιαν]] 전치사 καὶ의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP μεσόγαιαν]] 전치사 ἐς의 지배를 받는다.",
     "background": "내륙이다.",
     "etymology": "μεσόγαια는 μέσος와 γῆ의 '내륙'이다. meso-가 여기서 온다(Beekes, EDG)."
    },
@@ -231876,7 +231876,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "남성 단수 여격",
     "gloss_kr": "이집트의",
     "gloss_en": "to Egypt (the Nile)",
-    "syntax": "[PP [P Ἶσιν] [NP Αἰγύπτῳ]] 전치사 Ἶσιν의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Αἰγύπτῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 '이집트'다. 이집트 말 Ḥwt-kꜣ-Ptḥ(프타 신전)에서 왔다."
    },
@@ -232193,7 +232193,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "서",
     "gloss_en": "west",
-    "syntax": "[PP [P ἑσπέρης] [NP ἑσπέρης]] 전치사 ἑσπέρης의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἑσπέρης]] 전치사 πρὸς의 지배를 받는다.",
     "background": "서쪽이다.",
     "etymology": "ἑσπέρη는 '저녁, 서쪽'이다. PIE *we-sperós(저녁)에서 왔다. Hesperus, vesper가 동계다(Beekes, EDG)."
    },
@@ -232371,7 +232371,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "아이들",
     "gloss_en": "child",
-    "syntax": "[PP [P ποιεῦντες] [NP παιδία]] 전치사 ποιεῦντες의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP παιδία]] 전치사 κατὰ의 지배를 받는다.",
     "background": "아이들이다.",
     "etymology": "παιδίον은 παῖς의 '아이'다. pedo-가 여기서 온다. PIE *peh₂w-(작다)에서 왔다(Beekes, EDG)."
    },
@@ -232814,7 +232814,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τῇσι]] 전치사구를 이끌며 뒤의 τῇσι에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP κορυφῇσι]] 전치사구를 이끌며 뒤의 κορυφῇσι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -232902,7 +232902,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τοῖσι]] 전치사구를 이끌며 뒤의 τοῖσι에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP κροτάφοισι]] 전치사구를 이끌며 뒤의 κροτάφοισι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -232924,7 +232924,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.dat.m.",
     "gloss_kr": "관자놀이의 (핏줄을),",
     "gloss_en": "at the temples",
-    "syntax": "[PP [P τὰς] [NP κροτάφοισι]] 전치사 τὰς의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP κροτάφοισι]] 전치사 ἐν의 지배를 받는다.",
     "background": "관자놀이다.",
     "etymology": "κρόταφος는 '관자놀이'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -234280,7 +234280,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.m.",
     "gloss_kr": "포세이돈에게.",
     "gloss_en": "Poseidon",
-    "syntax": "[PP [P Ποσειδέωνι] [NP Ποσειδέωνι]] 전치사 Ποσειδέωνι의 지배를 받는다.",
+    "syntax": "[NP Ποσειδέωνι] 전치사의 지배를 받는 말이다.",
     "background": "포세이돈이다.",
     "etymology": "Ποσειδέων은 바다의 신이다. 첫 요소 πόσις(주인)에 잇는다(Beekes, EDG)."
    }
@@ -234662,7 +234662,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f.",
     "gloss_kr": "염소 가죽",
     "gloss_en": "aegis, goatskin",
-    "syntax": "[PP [P θύσανοι] [NP αἰγίδων]] 전치사 θύσανοι의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP αἰγίδων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "염소 가죽이다.",
     "etymology": "αἰγίς는 아테나의 '산양 가죽 방패'다. aegis가 여기서 온다. αἴξ(염소)에 잇는다(Beekes, EDG)."
    },
@@ -235047,7 +235047,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "옷,",
     "gloss_en": "clothing",
-    "syntax": "[PP [P περιβάλλονται] [NP ἐσθῆτα]] 전치사 περιβάλλονται의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP ἐσθῆτα]] 전치사 περὶ의 지배를 받는다.",
     "background": "옷이다.",
     "etymology": "ἐσθής는 '옷'이다. vest가 동계다. PIE *wes-(입다)에서 왔다(Beekes, EDG)."
    },
@@ -235147,7 +235147,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f.",
     "gloss_kr": "염소 가죽",
     "gloss_en": "goatskin",
-    "syntax": "[PP [P μετωνόμασαν] [NP αἰγέων]] 전치사 μετωνόμασαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP αἰγέων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "염소 가죽이다.",
     "etymology": "αἰγέη는 αἴξ의 '염소 가죽'이다. PIE *h₂eyǵ-(염소)에서 왔다(Beekes, EDG)."
    },
@@ -235866,7 +235866,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "아스포델 줄기",
     "gloss_en": "asphodel stalks",
-    "syntax": "[PP [P σύμπηκτα] [NP ἀνθερίκων]] 전치사 σύμπηκτα의 지배를 받는다.",
+    "syntax": "[PP [P ἐξ] [NP ἀνθερίκων]] 전치사 ἐξ의 지배를 받는다.",
     "background": "아스포델 줄기다.",
     "etymology": "①PIE *h₂ent- '앞'에서 유래한 기층 어휘로 추정된다. ②고대 그리스어 ἀνθερῖκος와 관련이 있다. ③접미사 -ικος가 결합하여 식물의 형태를 지칭하게 되었다. ④Beekes(EDG)에 따르면 선그리스어 기층에서 유입된 것으로 보인다."
    },
@@ -235900,7 +235900,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "골풀",
     "gloss_en": "rush, reed",
-    "syntax": "[PP [P ἐνειρμένων] [NP σχοίνους]] 전치사 ἐνειρμένων의 지배를 받는다.",
+    "syntax": "[PP [P περὶ] [NP σχοίνους]] 전치사 περὶ의 지배를 받는다.",
     "background": "갈대 같은 풀이다.",
     "etymology": "σχοῖνος는 '골풀'이다. 어원은 확실하지 않다(Beekes, EDG)."
    },
@@ -236040,7 +236040,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~ 쪽",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP ἔχονται]] 전치사구를 이끌며 뒤의 ἔχονται에 걸린다.",
+    "syntax": "[PP [P πρὸς] [NP ἑσπέρης]] 전치사구를 이끌며 뒤의 ἑσπέρης에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -236353,7 +236353,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "왼쪽",
     "gloss_en": "left side",
-    "syntax": "[PP [P τὰ] [NP ἀριστερὰ]] 전치사 τὰ의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP ἀριστερὰ]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "왼편이다.",
     "etymology": "ἀριστερός는 '왼쪽의'다. ἄριστος(가장 좋은)에 완곡하게 잇는다(Beekes, EDG)."
    },
@@ -236854,7 +236854,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "새벽",
     "gloss_en": "Dawn",
-    "syntax": "[PP [P τὴν] [NP ἠῶ]] 전치사 τὴν의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP ἠῶ]] 전치사 πρὸς의 지배를 받는다.",
     "background": "동쪽이다.",
     "etymology": "ἠώς는 '새벽'이다. east, Aurora가 동계다. PIE *h₂ews-(새벽)에서 왔다(Beekes, EDG)."
    },
@@ -237076,7 +237076,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τὸ] [NP τὸ]] τὸ에 붙는 관사다.",
+    "syntax": "[DP [D τὸ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -237906,7 +237906,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.acc.m.",
     "gloss_kr": "유목민",
     "gloss_en": "nomadic",
-    "syntax": "[PP [P οὐδέν] [NP νομάδας]] 전치사 οὐδέν의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP νομάδας]] 전치사 κατὰ의 지배를 받는다.",
     "background": "유목민이다.",
     "etymology": "νομάς는 νέμω의 '유목민'이다. nomad가 여기서 온다. PIE *nem-(나누다)에서 왔다(Beekes, EDG)."
    },
@@ -238161,7 +238161,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "negative",
     "gloss_kr": "(~않는다",
     "gloss_en": "not",
-    "syntax": "[XP [HEAD πίνουσι)] [ADJUNCT οὐ]] πίνουσι)의 뜻을 강조·한정하는 소사다.",
+    "syntax": "[PtclP οὐ] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
     "background": "사실을 부정한다.",
     "etymology": "οὐ는 부정 부사로, 확정된 PIE 재구형이 없다. *h₂eu(떨어져, 멀리)와 연결하는 제안이 있고 이 어근은 라틴어 au-fero와 산스크리트어 áva에 보이나, 부정의 뜻으로 넘어간 경로는 확정되지 않았다. 형태는 뒤 단어의 첫 소리에 따라 οὐ(자음 앞), οὐκ(모음 앞), οὐχ(거센 기식음 앞)로 나뉜다. 비사실을 부정하는 μή와 달리 사실의 직설을 부정한다. 현대 그리스어의 부정사 δεν은 οὐδέν에서 나왔고, ου-는 ούτε·ουδείς 같은 합성어에 남아 있다. 어원 논의는 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -238383,7 +238383,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "소",
     "gloss_en": "ox",
-    "syntax": "[PP [P ἐστι)] [NP βοῦν]] 전치사 ἐστι)의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP βοῦν]] 전치사 κατὰ의 지배를 받는다.",
     "background": "소다.",
     "etymology": "βοῦς는 '소'다. bovine, cow가 동계다. PIE *gʷṓws(소)에서 왔다(Beekes, EDG)."
    },
@@ -238643,7 +238643,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.nom.m.",
     "gloss_kr": "세 완척의",
     "gloss_en": "three cubits long",
-    "syntax": "[PP [P κροκόδειλοι] [NP τριπήχεες]] 전치사 κροκόδειλοι의 지배를 받는다.",
+    "syntax": "[NP τριπήχεες] 전치사의 지배를 받는 말이다.",
     "background": "세 팔뚝 길이다.",
     "etymology": "τρίπηχυς는 τρεῖς와 πῆχυς의 '세 완척의'다. tri-가 동계다(Beekes, EDG)."
    },
@@ -238920,7 +238920,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adv.",
     "gloss_kr": "다른 곳에도,",
     "gloss_en": "in different directions",
-    "syntax": "[PP [P τῇ] [NP ἄλλῃ]] 전치사 τῇ의 지배를 받는다.",
+    "syntax": "[NP ἄλλῃ] 전치사의 지배를 받는 말이다.",
     "background": "다른 지역이다.",
     "etymology": "ἄλλος의 여격이 부사로 굳었다. PIE *h₂el-yo-로 라틴어 alius가 동계어다. '다른 길로'가 뜻이다. 영어 allo-와 현대 그리스어 αλλού('다른 곳에')에 남아 있다(Beekes, EDG s.v. ἄλλος)."
    },
@@ -239504,7 +239504,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "실피움 (밭)",
     "gloss_en": "silphium",
-    "syntax": "[PP [P γαλαῖ] [NP σιλφίῳ]] 전치사 γαλαῖ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP σιλφίῳ]] 전치사 ἐν의 지배를 받는다.",
     "background": "약초다.",
     "etymology": "σίλφιον은 퀴레네의 약초다. 리뷔아 말에서 빌린 것으로 본다(Beekes, EDG)."
    },
@@ -239716,7 +239716,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.acc.n. sup.",
     "gloss_kr": "가장 멀리",
     "gloss_en": "long",
-    "syntax": "[PP [P ἱστορέοντες] [NP μακρότατον]] 전치사 ἱστορέοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP μακρότατον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "되도록 멀리다.",
     "etymology": "μακρός는 '긴'이다. macro-가 여기서 온다. PIE *meh₂ḱ-(길다)에서 왔다. meager가 동계다(Beekes, EDG)."
    },
@@ -239986,7 +239986,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + dat.",
     "gloss_kr": "~에",
     "gloss_en": "in",
-    "syntax": "[PP [P ἐν] [NP τοῖσι]] 전치사구를 이끌며 뒤의 τοῖσι에 걸린다.",
+    "syntax": "[PP [P ἐν] [NP μέλι]] 전치사구를 이끌며 뒤의 μέλι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐν은 PIE 전치사·부사 *h₁en(안에)에서 온 것으로 설명된다. 호메로스의 ἐνί·εἰν은 같은 어근의 이형으로, ἐνί는 처격 접미 -i가 붙은 형태로 추정된다. 동계어로 라틴어 in, 고트어 in이 대응하며 영어 in도 같은 게르만어 계열이다. 영어 energy(ἐνέργεια), enthusiasm(ἐνθουσιασμός), endemic(ἔνδημος)이 접두 ἐν-을 보여 주고, 현대 그리스어에서는 εν τάξει 같은 굳은 표현에 남아 있다. Beekes(EDG) 등 표준 어원사전은 이 어근을 *h₁en으로 재구한다."
    },
@@ -240574,7 +240574,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "뭍,",
     "gloss_en": "mainland",
-    "syntax": "[PP [P διαβατὸν] [NP ἠπείρου]] 전치사 διαβατὸν의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP ἠπείρου]] 전치사 ἐκ의 지배를 받는다.",
     "background": "본토다.",
     "etymology": "ἤπειρος는 '뭍'이다. Epirus가 여기서 온다. PIE *h₂ep-er-(물가)에서 왔다. Ufer가 동계다(Beekes, EDG)."
    },
@@ -240702,7 +240702,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~에서",
     "gloss_en": "from",
-    "syntax": "[PP [P ἐκ] [NP τῆς]] 전치사구를 이끌며 뒤의 τῆς에 걸린다.",
+    "syntax": "[PP [P ἐκ] [NP ἐπιχωρίων]] 전치사구를 이끌며 뒤의 ἐπιχωρίων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
@@ -240959,7 +240959,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP λέγεται]] λέγεται에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -241127,7 +241127,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n.",
     "gloss_kr": "물",
     "gloss_en": "water",
-    "syntax": "[PP [P ὕδατος] [NP ὕδατος]] 전치사 ὕδατος의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP ὕδατος]] 전치사 ἐκ의 지배를 받는다.",
     "background": "물이다.",
     "etymology": "ὕδωρ는 '물'이다. hydro-가 여기서 온다. PIE *wódr̥(물)에서 왔다. water가 동계다(Beekes, EDG)."
    },
@@ -241614,7 +241614,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP δʼ]] δʼ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ] [NP ἄλλα]] ἄλλα에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -241725,7 +241725,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "구덩이",
     "gloss_en": "pit, cistern",
-    "syntax": "[PP [P ἐσχέουσι] [NP λάκκον]] 전치사 ἐσχέουσι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP λάκκον]] 전치사 ἐς의 지배를 받는다.",
     "background": "저장 구덩이다.",
     "etymology": "λάκκος는 '구덩이, 저수조'다. lake, lacuna가 동계다. PIE *lak-(고인 물)에서 왔다(Beekes, EDG)."
    },
@@ -242221,7 +242221,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP τὰ]] τὰ에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -242507,7 +242507,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.f.",
     "gloss_kr": "기둥",
     "gloss_en": "pillar",
-    "syntax": "[PP [P ἔξω] [NP στηλέων]] 전치사 ἔξω의 지배를 받는다.",
+    "syntax": "[NP στηλέων] 전치사의 지배를 받는 말이다.",
     "background": "지브롤터 해협이다.",
     "etymology": "στήλη는 '돌기둥'이다. stele가 여기서 온다. PIE *stel-(세우다)에서 왔다(Beekes, EDG)."
    },
@@ -242530,7 +242530,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP τοὺς]] 전치사구를 이끌며 뒤의 τοὺς에 걸린다.",
+    "syntax": "[PP [P ἐς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -244489,7 +244489,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "북",
     "gloss_en": "of the North Wind",
-    "syntax": "[PP [P οἰκέοντες] [NP βορέω]] 전치사 οἰκέοντες의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP βορέω]] 전치사 πρὸς의 지배를 받는다.",
     "background": "북쪽이다.",
     "etymology": "βορέης는 '북풍'이다. Boreas가 여기서 온다. PIE *gʷorH-(산)에 잇는다(Beekes, EDG)."
    },
@@ -244544,7 +244544,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "남",
     "gloss_en": "south wind",
-    "syntax": "[PP [P οἰκέοντες] [NP νότου]] 전치사 οἰκέοντες의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP νότου]] 전치사 πρὸς의 지배를 받는다.",
     "background": "남쪽이다.",
     "etymology": "νότος는 '남풍'이다. PIE *sneh₂-(헤엄치다, 젖다)에 잇는다. swim이 동계다(Beekes, EDG)."
    },
@@ -244840,7 +244840,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "키뉩스 (땅)",
     "gloss_en": "Cinyps",
-    "syntax": "[PP [P εἶναι] [NP Κίνυπος]] 전치사 εἶναι의 지배를 받는다.",
+    "syntax": "[PP [P πλὴν] [NP Κίνυπος]] 전치사 πλὴν의 지배를 받는다.",
     "background": "리뷔아의 강 유역이다.",
     "etymology": "Κῖνυψ는 리뷔아의 강과 그 땅이다. 토착 이름이다."
    },
@@ -245621,7 +245621,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. pl.acc.n.",
     "gloss_kr": "백 배",
     "gloss_en": "hundredth",
-    "syntax": "[PP [P ἐκφέρει] [NP ἑκατοστὰ]] 전치사 ἐκφέρει의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP ἑκατοστὰ]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "100배다.",
     "etymology": "ἑκατοστός는 ἑκατόν의 '백 배, 백 번째'다. hecto-가 동계다(Beekes, EDG)."
    },
@@ -245755,7 +245755,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "키뉩스",
     "gloss_en": "Cinyps",
-    "syntax": "[PP [P ἣ] [NP Κίνυπι]] 전치사 ἣ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP Κίνυπι]] 전치사 ἐν의 지배를 받는다.",
     "background": "리뷔아의 강 유역이다.",
     "etymology": "Κῖνυψ는 리뷔아의 강과 그 땅이다. 토착 이름이다."
    },
@@ -245777,7 +245777,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "num. pl.nom.n.",
     "gloss_kr": "삼백.",
     "gloss_en": "three hundred",
-    "syntax": "[PP [P ἐκφέρει] [NP τριηκόσια]] 전치사 ἐκφέρει의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP τριηκόσια]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "300배다.",
     "etymology": "τριηκόσιοι는 τρεῖς와 ἑκατόν의 '삼백'이다. tri-, hecto-가 동계다(Beekes, EDG)."
    }
@@ -246252,7 +246252,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "지역",
     "gloss_en": "piece of land",
-    "syntax": "[PP [P τὰ] [NP χώρων]] 전치사 τὰ의 지배를 받는다.",
+    "syntax": "[PP [P ὑπὲρ] [NP χώρων]] 전치사 ὑπὲρ의 지배를 받는다.",
     "background": "지역이다.",
     "etymology": "χῶρος는 '곳'이다. choro-가 여기서 온다. PIE *ǵʰeh₁-(비다)에 잇는다(Beekes, EDG)."
    },
@@ -246460,7 +246460,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "adj. sg.dat.f.",
     "gloss_kr": "가장 위쪽",
     "gloss_en": "highest",
-    "syntax": "[PP [P ὁ] [NP κατυπερτάτῃ]] 전치사 ὁ의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP κατυπερτάτῃ]] 전치사 ἐν의 지배를 받는다.",
     "background": "가장 높은 지대다.",
     "etymology": "κατυπέρτατος는 κατύπερθε의 '가장 위쪽'이다. super가 동계다. PIE *uper(위)에서 왔다(Beekes, EDG)."
    },
@@ -246707,7 +246707,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "달,",
     "gloss_en": "months",
-    "syntax": "[PP [P ἐπέχει] [NP μῆνας]] 전치사 ἐπέχει의 지배를 받는다.",
+    "syntax": "[PP [P ἐπʼ] [NP μῆνας]] 전치사 ἐπʼ의 지배를 받는다.",
     "background": "여덟 달이다.",
     "etymology": "PIE *meh₁n-('달, 측정하다')에서 유래하며, Beekes(EDG)는 '달(moon)'과 '달(month)'이 동일 어근에서 파생되었음을 지적한다. 후두음 *h₁을 포함하며, 라틴어 mensis, 영어 month와 동계어이다. 현대 그리스어 μήνας('달')로 의미와 형태가 그대로 유지되고 있다."
    },
@@ -247127,7 +247127,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "~의",
     "gloss_en": "of the",
-    "syntax": "[DP [D τῶν] [NP τῶν]] τῶν에 붙는 관사다.",
+    "syntax": "[DP [D τῶν]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -247334,7 +247334,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "달",
     "gloss_en": "months",
-    "syntax": "[PP [P ἐπολιόρκεον] [NP μῆνας]] 전치사 ἐπολιόρκεον의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP μῆνας]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "아홉 달이다.",
     "etymology": "PIE *meh₁n-('달, 측정하다')에서 유래하며, Beekes(EDG)는 '달(moon)'과 '달(month)'이 동일 어근에서 파생되었음을 지적한다. 후두음 *h₁을 포함하며, 라틴어 mensis, 영어 month와 동계어이다. 현대 그리스어 μήνας('달')로 의미와 형태가 그대로 유지되고 있다."
    },
@@ -247413,7 +247413,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP τεῖχος]] 전치사구를 이끌며 뒤의 τεῖχος에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -247810,7 +247810,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에 대해",
     "gloss_en": "against",
-    "syntax": "[PP [P πρὸς] [NP προσῖσχε]] 전치사구를 이끌며 뒤의 προσῖσχε에 걸린다.",
+    "syntax": "[PP [P πρὸς]] 전치사로 뒤의 말을 이끈다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "πρός(~쪽으로, ~에 대하여)는 PIE *proti(향하여)에서 온 것으로 설명되며, 호메로스의 προτί·ποτί는 같은 어근의 이형이다. 아티카에서 πρός로 일반화된 경위는 확정적이지 않다. 동계어로 산스크리트어 práti와 아베스타어 paiti가 같은 어근의 대응형이다. 영어 prosthesis(πρόσθεσις), proselyte(προσήλυτος), prosody(προσῳδία)가 접두 προς-를 보여 주고 현대 그리스어 προς도 전치사로 쓰인다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -247821,7 +247821,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "~의",
     "gloss_en": "the things",
-    "syntax": "[DP [D τὰ] [NP προσῖσχε]] προσῖσχε에 붙는 관사다.",
+    "syntax": "[DP [D τὰ]] 뒤따르는 말에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -248756,7 +248756,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.n.",
     "gloss_kr": "나무",
     "gloss_en": "of wood",
-    "syntax": "[PP [P ἐπεφόρησε] [NP ξύλων]] 전치사 ἐπεφόρησε의 지배를 받는다.",
+    "syntax": "[NP ξύλων] 전치사의 지배를 받는 말이다.",
     "background": "나무다.",
     "etymology": "ξύλον은 '나무, 몽둥이'다. xylophone이 여기서 온다. PIE *ksel-(재목)에 잇는다(Beekes, EDG)."
    },
@@ -248874,7 +248874,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f. (Ionic)",
     "gloss_kr": "날이 밝음과",
     "gloss_en": "day",
-    "syntax": "[PP [P προεκαλέετο] [NP ἡμέρῃ]] 전치사 προεκαλέετο의 지배를 받는다.",
+    "syntax": "[PP [P ἅμα] [NP ἡμέρῃ]] 전치사 ἅμα의 지배를 받는다.",
     "background": "날이 샌다.",
     "etymology": "PIE 재구형 *h₁eh₁-('낮')에서 파생되었으며, 이는 *h₁es-('빛나다') 어근과 관련이 있다. Beekes(EDG)는 이 단어가 선그리스어 기층 어휘일 가능성을 배제하고 인도유럽어 공통 어근에서 기원했음을 강력히 지지한다. 산스크리트어 áhar('낮')와 고대 영어 dæg('낮')이 동계어 관계에 있다. 현대 그리스어 ἡμέρα로 이어지며, 일상적인 시간 단위로 정착하였다."
    },
@@ -248997,7 +248997,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ὅ]] 전치사구를 이끌며 뒤의 ὅ에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP σφι]] 전치사구를 이끌며 뒤의 σφι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -249165,7 +249165,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "도랑",
     "gloss_en": "trench",
-    "syntax": "[PP [P τάμνοντες] [NP τάφρου]] 전치사 τάμνοντες의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP τάφρου]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "도랑이다.",
     "etymology": "τάφρος는 '도랑, 해자'다. θάπτω(묻다)에 잇는다(Beekes, EDG)."
    },
@@ -249323,7 +249323,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "자리,",
     "gloss_en": "place",
-    "syntax": "[PP [P μένειν] [NP χώρην]] 전치사 μένειν의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP χώρην]] 전치사 κατὰ의 지배를 받는다.",
     "background": "그 자리다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    },
@@ -249643,7 +249643,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n. (Ionic)",
     "gloss_kr": "성읍",
     "gloss_en": "town",
-    "syntax": "[PP [P ἐξῄσαν] [NP ἄστεος]] 전치사 ἐξῄσαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP ἄστεος]] 전치사 ἐκ의 지배를 받는다.",
     "background": "성읍이다.",
     "etymology": "ἄστυ는 '성읍'이다. PIE *wastu(거처)에서 왔다(Beekes, EDG)."
    },
@@ -249733,7 +249733,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.n.",
     "gloss_kr": "성벽",
     "gloss_en": "wall",
-    "syntax": "[PP [P παριέναι] [NP τεῖχος]] 전치사 παριέναι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP τεῖχος]] 전치사 ἐς의 지배를 받는다.",
     "background": "성벽이다.",
     "etymology": "τεῖχος는 '성벽'이다. PIE *dʰeyǵʰ-(반죽하다)에서 왔다. dough, dike가 동계다(Beekes, EDG)."
    },
@@ -250194,7 +250194,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "according to",
-    "syntax": "[PP [P κατὰ] [NP κατὰ]] 전치사구를 이끌며 뒤의 κατὰ에 걸린다.",
+    "syntax": "[PP [P κατὰ] [NP καταρρήξασι]] 전치사구를 이끌며 뒤의 καταρρήξασι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -250296,7 +250296,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에",
     "gloss_en": "according to",
-    "syntax": "[PP [P κατὰ] [NP κατὰ]] 전치사구를 이끌며 뒤의 κατὰ에 걸린다.",
+    "syntax": "[PP [P κατὰ] [NP χώρην]] 전치사구를 이끌며 뒤의 χώρην에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "κατά는 ‘아래로, ~을 따라’를 뜻하는 전치사로, 히타이트어 katta(아래에)와 비교되는 어근에서 왔다는 설이 있으나 확정된 PIE 재구형은 없다. 호메로스에서는 부사·접두 용법이 많고 모음 앞에서 κατ᾽이 되며 κὰδ δέ, κὰπ πεδίον처럼 다음 자음에 동화된다. 속격·대격을 지배하며 ‘아래로, ~에 맞서, ~을 따라, ~에 따라’로 뜻이 갈린다. 영어 catalog(κατάλογος), catastrophe(καταστροφή), cataract(καταράκτης)가 접두 κατα-를 보여 주고, 현대 그리스어 κατά가 전치사·접두로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -250307,7 +250307,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f. (Ionic)",
     "gloss_kr": "자리.",
     "gloss_en": "place",
-    "syntax": "[PP [P ἔμενε] [NP χώρην]] 전치사 ἔμενε의 지배를 받는다.",
+    "syntax": "[PP [P κατὰ] [NP χώρην]] 전치사 κατὰ의 지배를 받는다.",
     "background": "그 자리다.",
     "etymology": "χῶρος('공간')와 같은 계열로 PIE *ǵʰeh₁-('비다, 떠나다')와 잇는다. χῆρος('빈, 과부의')와 산스크리트어 jáhāti('버리다')가 동계로 거론된다. '빈터'가 '자리, 땅'이 되었다. 영어 chorography와 현대 그리스어 χώρα('나라')에 남아 있다(Beekes, EDG s.v. χώρα)."
    }
@@ -250456,7 +250456,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m. (Ionic)",
     "gloss_kr": "페르시아인",
     "gloss_en": "of the Persians",
-    "syntax": "[PP [P παρεδόθησαν] [NP Περσέων]] 전치사 παρεδόθησαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Περσέων]] 전치사 ἐκ의 지배를 받는다.",
     "background": "페르시아 사람이다.",
     "etymology": "Πέρσης는 여기서는 페르시아 왕 다리우스를 가리킨다. 이란어 Pārsa에서 왔다."
    },
@@ -250982,7 +250982,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.m.",
     "gloss_kr": "~의",
     "gloss_en": "the",
-    "syntax": "[DP [D τοὺς] [NP ὦν]] ὦν에 붙는 관사다.",
+    "syntax": "[DP [D τοὺς] [NP λοιποὺς]] λοιποὺς에 붙는 관사다.",
     "background": "뒤따르는 말의 성·수·격을 드러내는 관사다.",
     "etymology": "ὁ·ἡ·τό는 PIE 지시대명사 어근 *so(남성)·*seh₂(여성)·*tod(중성)에서 온 것으로 설명되며, 주격 ὁ·ἡ의 어두 기식음(h-)은 *s-가 약화된 것이고 τό의 τ-는 *t- 어근에서 온 것이다. 동계어로 산스크리트어 sá·sā́·tád와 고트어 sa·sō·þata가 같은 어근의 대응형이다. 호메로스에서는 아직 정관사보다 지시대명사(그, 이)로 쓰이는 경우가 많고, 고전기에 정관사로 굳어지는 문법화를 겪었다. 영어 that과 the(고대 영어 þæt·þe)는 같은 어근의 게르만어 후손이며, 현대 그리스어에서도 ο·η·το가 정관사로 쓰인다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -251160,7 +251160,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "도시",
     "gloss_en": "city",
-    "syntax": "[PP [P ἐπέστησαν] [NP πόλι]] 전치사 ἐπέστησαν의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP πόλι]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "도시다.",
     "etymology": "πόλις는 도시와 시민 공동체를 뜻하는 명사다. PIE *tpolH-(요새)에서 왔다. 산스크리트어 púr-, 리투아니아어 pilìs가 동계어다. 영어 politics, police가 여기서 나왔다(Beekes, EDG)."
    },
@@ -251284,7 +251284,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.n. (Ionic)",
     "gloss_kr": "성읍.",
     "gloss_en": "town",
-    "syntax": "[PP [P διεξῆκαν] [NP ἄστεος]] 전치사 διεξῆκαν의 지배를 받는다.",
+    "syntax": "[PP [P διὰ] [NP ἄστεος]] 전치사 διὰ의 지배를 받는다.",
     "background": "성읍이다.",
     "etymology": "ἄστυ는 '성읍'이다. PIE *wastu(거처)에서 왔다(Beekes, EDG)."
    }
@@ -251558,7 +251558,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "바르케",
     "gloss_en": "Barca",
-    "syntax": "[PP [P ἀποσταλῆναι] [NP Βάρκην]] 전치사 ἀποσταλῆναι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP Βάρκην]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "바르케다.",
     "etymology": "Βάρκη는 리뷔아의 도시다. 토착 이름으로 본다."
    },
@@ -251614,7 +251614,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "도시·",
     "gloss_en": "city",
-    "syntax": "[PP [P ἀποσταλῆναι] [NP πόλιν]] 전치사 ἀποσταλῆναι의 지배를 받는다.",
+    "syntax": "[NP πόλιν] 전치사의 지배를 받는 말이다.",
     "background": "도시다.",
     "etymology": "πόλις는 도시와 시민 공동체를 뜻하는 명사다. PIE *tpolH-(요새)에서 왔다. 산스크리트어 púr-, 리투아니아어 pilìs가 동계어다. 영어 politics, police가 여기서 나왔다(Beekes, EDG)."
    },
@@ -251625,7 +251625,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ὃ]] 전치사구를 이끌며 뒤의 ὃ에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP διεξελθοῦσι]] 전치사구를 이끌며 뒤의 διεξελθοῦσι에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -251715,7 +251715,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "언덕",
     "gloss_en": "mound",
-    "syntax": "[PP [P ἱζομένοισι] [NP ὄχθον]] 전치사 ἱζομένοισι의 지배를 받는다.",
+    "syntax": "[PP [P ἐπὶ] [NP ὄχθον]] 전치사 ἐπὶ의 지배를 받는다.",
     "background": "언덕이다.",
     "etymology": "ὄχθος는 '언덕, 둔덕'이다. 그리스 이전 말로 본다(Beekes, EDG)."
    },
@@ -251851,7 +251851,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP αὐτήν]] 전치사구를 이끌며 뒤의 αὐτήν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -251862,7 +251862,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "그 (도시)·",
     "gloss_en": "her",
-    "syntax": "[PP [P παριέναι] [NP αὐτήν]] 전치사 παριέναι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP αὐτήν]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "αὐτός는 확정된 PIE 재구형이 없는 대명사로, 부사 αὖ(다시, 한편)와 지시 어근 *to-(τός)의 결합으로 보는 설명이 있으나 확정적이지 않다. 이 경우 본래 ‘그것 자신’이라는 강조의 뜻에서 ‘스스로’(강조 용법), ‘그’(3인칭 대용), ‘같은’(관사 뒤 용법)이 갈라진 것이 된다. αὖ 자체의 어원도 확정적이지 않아 다른 인도유럽어의 분명한 동계어를 제시하기 어렵다. 호메로스에서는 강조 ‘~자신’의 뜻이 중심이고 단독 3인칭 대용은 아직 제한적이다. 영어 autonomy(αὐτονομία), automatic(αὐτόματος), autograph(αὐτόγραφος)에 접두 αὐτο-가 남아 있고 현대 그리스어 αυτός(이, 그)로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -252070,7 +252070,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.acc.n.",
     "gloss_kr": "스타디온",
     "gloss_en": "stade",
-    "syntax": "[PP [P ἵζοντο] [NP στάδια]] 전치사 ἵζοντο의 지배를 받는다.",
+    "syntax": "[NP στάδια] 전치사의 지배를 받는 말이다.",
     "background": "만큼이다.",
     "etymology": "στάδιος는 στάδιον의 '스타디온' 거리다. stadium이 여기서 온다(Beekes, EDG)."
    },
@@ -252172,7 +252172,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "아뤼안데스",
     "gloss_en": "Aryandes",
-    "syntax": "[PP [P ἄγγελος] [NP Ἀρυνάνδεω]] 전치사 ἄγγελος의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP Ἀρυνάνδεω]] 전치사 παρὰ의 지배를 받는다.",
     "background": "총독이다.",
     "etymology": "Ἀρυάνδης는 페르시아의 이집트 총독이다. 이란어 이름이다."
    },
@@ -252365,7 +252365,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사구를 이끌며 뒤의 Αἴγυπτον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -252387,7 +252387,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "이집트.",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P ἀπαλλάσσοντο] [NP Αἴγυπτον]] 전치사 ἀπαλλάσσοντο의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사 ἐς의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 '이집트'다. 이집트 말 Ḥwt-kꜣ-Ptḥ(프타 신전)에서 왔다."
    }
@@ -252617,7 +252617,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ὃ]] 전치사구를 이끌며 뒤의 ὃ에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사구를 이끌며 뒤의 Αἴγυπτον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -252639,7 +252639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사구를 이끌며 뒤의 Αἴγυπτον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -252661,7 +252661,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "이집트",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P ἐφόνευον] [NP Αἴγυπτον]] 전치사 ἐφόνευον의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사 ἐς의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 '이집트'다. 이집트 말 Ḥwt-kꜣ-Ptḥ(프타 신전)에서 왔다."
    },
@@ -252879,7 +252879,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~에서",
     "gloss_en": "from",
-    "syntax": "[PP [P ἐκ] [NP τῆς]] 전치사구를 이끌며 뒤의 τῆς에 걸린다.",
+    "syntax": "[PP [P ἐκ] [NP Αἰγύπτου]] 전치사구를 이끌며 뒤의 Αἰγύπτου에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
@@ -252901,7 +252901,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "이집트",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P τούτους] [NP Αἰγύπτου]] 전치사 τούτους의 지배를 받는다.",
+    "syntax": "[PP [P ἐκ] [NP Αἰγύπτου]] 전치사 ἐκ의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 '이집트'다. 이집트 말 Ḥwt-kꜣ-Ptḥ(프타 신전)에서 왔다."
    },
@@ -252935,7 +252935,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~에게",
     "gloss_en": "to the court of",
-    "syntax": "[PP [P παρὰ] [NP παρὰ]] 전치사구를 이끌며 뒤의 παρὰ에 걸린다.",
+    "syntax": "[PP [P παρὰ] [NP βασιλέα]] 전치사구를 이끌며 뒤의 βασιλέα에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "παρά(곁에)는 어근 *per-(앞으로, 넘어)의 영급 형태에서 왔다는 설명이 있고 산스크리트어 parā́(저쪽으로, 멀리)와 비교되나 확정적이지 않다. 호메로스에는 πάρ와 παραί 같은 이형이 보인다. 속격(~로부터), 여격(~곁에), 대격(~곁으로, ~를 넘어서)을 지배한다. 영어 parallel(παράλληλος), paradox(παράδοξος), parable(παραβολή)이 접두 παρα-를 보여 주고, 현대 그리스어 παρά가 ‘~에도 불구하고’ 등으로 이어진다. 어원은 LSJ와 Beekes(EDG)에서 확인할 수 있다."
    },
@@ -252946,7 +252946,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.m.",
     "gloss_kr": "왕,",
     "gloss_en": "king",
-    "syntax": "[PP [P τούτους] [NP βασιλέα]] 전치사 τούτους의 지배를 받는다.",
+    "syntax": "[PP [P παρὰ] [NP βασιλέα]] 전치사 παρὰ의 지배를 받는다.",
     "background": "페르시아 왕이다.",
     "etymology": "βασιλεύς는 '왕'이다. basil, basilica가 여기서 온다. 그리스 이전 말이다(Beekes, EDG)."
    },
@@ -253202,7 +253202,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~까지",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP ἐμὲ]] 전치사구를 이끌며 뒤의 ἐμὲ에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -253213,7 +253213,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "1st.sg.acc.",
     "gloss_kr": "나",
     "gloss_en": "me",
-    "syntax": "[PP [P ἔτι] [NP ἐμὲ]] 전치사 ἔτι의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP ἐμὲ]] 전치사 ἐς의 지배를 받는다.",
     "background": "앞에 나온 대상을 가리킨다.",
     "etymology": "ἐγώ는 PIE 1인칭 단수 대명사 *h₁eǵ(oH)(나)에서 온 것으로 설명되며, 끝 부분의 재구형은 학자마다 다르다. 어두 *h₁e-는 그리스어에서 ἐ-로 나타나고 켄툼어파인 그리스어에서 *ǵ는 γ로 남았다. 동계어로 라틴어 ego, 산스크리트어 ahám, 고트어 ik, 히타이트어 ūk가 같은 대명사의 대응형이다. 게르만어에서는 그림 법칙으로 *ǵ가 *g를 거쳐 k가 되어 고트어 ik와 고대 영어 ic이 생겼고, 이것이 영어 I로 이어진다. 호메로스에는 ἐγών이라는 이형이 있고 강조형 ἔγωγε(ἐγώ+γε)도 쓰이며, 현대 그리스어 εγώ가 그대로 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG) 같은 어원사전에서 확인할 수 있다."
    },
@@ -253259,7 +253259,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.dat.f.",
     "gloss_kr": "땅",
     "gloss_en": "land",
-    "syntax": "[PP [P οἰκεομένη] [NP γῇ]] 전치사 οἰκεομένη의 지배를 받는다.",
+    "syntax": "[PP [P ἐν] [NP γῇ]] 전치사 ἐν의 지배를 받는다.",
     "background": "땅이다.",
     "etymology": "γῆ는 '땅'이다. geo-가 여기서 온다. 그리스 이전 말로 본다(Beekes, EDG)."
    },
@@ -253442,7 +253442,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~에서",
     "gloss_en": "from",
-    "syntax": "[PP [P ἐκ] [NP τῆς]] 전치사구를 이끌며 뒤의 τῆς에 걸린다.",
+    "syntax": "[PP [P ἐκ] [NP Λιβύης]] 전치사구를 이끌며 뒤의 Λιβύης에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐκ(모음 앞 ἐξ)는 PIE *h₁eǵʰs(밖으로)에서 온 것으로 설명된다. 어말 군집 *ǵʰs가 그리스어에서 ξ(= ks)가 되어 ἐξ가 되고, 자음 앞에서는 -ς가 탈락한 ἐκ가 쓰인 것으로 본다. 동계어로 라틴어 ex와 리투아니아어 iš가 같은 어근에서 대응한다. 영어 exodus(ἔξοδος), eccentric(ἔκκεντρος)이 접두 ἐκ-·ἐξ-를 보여 주고, 현대 그리스어 έξοδος에도 이어진다. LSJ와 Beekes(EDG)가 이 형태를 *h₁eǵʰs와 연결해 다룬다."
    },
@@ -253521,7 +253521,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~로",
     "gloss_en": "towards",
-    "syntax": "[PP [P ἐς] [NP ἐς]] 전치사구를 이끌며 뒤의 ἐς에 걸린다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사구를 이끌며 뒤의 Αἴγυπτον에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "εἰς(ἐς)는 ἐν과 같은 어근에서 나온 ‘안으로’의 전치사로, PIE *h₁en에 방향의 -s가 붙은 *h₁en-s로 보는 설명이 있다. ἐνς에서 ν이 탈락하며 앞 모음이 길어져(대체연장) εἰς가 된 것으로 보며, ἐς는 호메로스와 이오니아 방언에 흔하고 εἰς는 아티카에서 일반화되었다. 동계어로 라틴어 in과 고트어 in은 ἐν 항목과 같은 어근이다. 영어 eisegesis(εἰσήγησις)가 접두 εἰς-를 보여 주고, 현대 그리스어에서는 σε로 대체되어 εις는 격식 표현에 남는다. 어원은 Beekes(EDG)와 LSJ에서 확인할 수 있다."
    },
@@ -253543,7 +253543,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "sg.acc.f.",
     "gloss_kr": "이집트,",
     "gloss_en": "Egypt",
-    "syntax": "[PP [P ἀπενόστησε] [NP Αἴγυπτον]] 전치사 ἀπενόστησε의 지배를 받는다.",
+    "syntax": "[PP [P ἐς] [NP Αἴγυπτον]] 전치사 ἐς의 지배를 받는다.",
     "background": "이집트다.",
     "etymology": "Αἴγυπτος는 '이집트'다. 이집트 말 Ḥwt-kꜣ-Ptḥ(프타 신전)에서 왔다."
    },
@@ -253711,7 +253711,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus4'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "신들",
     "gloss_en": "of gods",
-    "syntax": "[PP [P ἐπίφθονοι] [NP θεῶν]] 전치사 ἐπίφθονοι의 지배를 받는다.",
+    "syntax": "[PP [P πρὸς] [NP θεῶν]] 전치사 πρὸς의 지배를 받는다.",
     "background": "신이다.",
     "etymology": "θεός는 확정된 PIE 재구형이 없는 명사로, *dʰeh₁s-(신성한 것)에서 왔다는 설이 있으며 이 경우 라틴어 fānum(신전)·fēstus(축제의)·fēriae(휴일)와 같은 어근이 된다. 이 어근을 *dʰeh₁-(놓다, 세우다)와 연결하는 설명도 있으나 모두 확정적이지 않다. 라틴어 deus는 θεός와 같은 어원이 아니라 *dyēus, 곧 Ζεύς 계열이므로 두 단어의 모양이 닮은 것은 우연으로 본다. 어두 *dʰ가 그리스어에서 무성 유기음 θ로 나타난 것이 이 설의 음운 근거이며, 여성형은 θεά다. 영어 theology(θεολογία), atheism(ἄθεος), enthusiasm(ἐνθουσιασμός), pantheon(πάνθειον)에 이 어간이 남아 있고 현대 그리스어 θεός로 그대로 이어진다. 어원은 Chantraine(DELG)과 Beekes(EDG)에서 확인할 수 있다."
    },
