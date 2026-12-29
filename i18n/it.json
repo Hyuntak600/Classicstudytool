@@ -2829,5 +2829,12 @@
   "해설이 가려지고 빈칸이 나와요": "Le note si nascondono e compaiono i campi",
   "이어서 읽기": "Continua a leggere",
   "다음 권": "Successivo",
-  "이 권 단어 {0}개 복습": "Ripassa {0} parole"
+  "이 권 단어 {0}개 복습": "Ripassa {0} parole",
+  "오늘의 1행": "Verso del giorno",
+  "다른 문장 보기": "Altro verso",
+  "완독": "Letto",
+  "학습 달력": "Calendario di studio",
+  "최근 12주 {0}일": "{0} giorni in 12 sett.",
+  "적음": "Meno",
+  "많음": "Più"
 }

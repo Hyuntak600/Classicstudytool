@@ -2829,5 +2829,12 @@
   "해설이 가려지고 빈칸이 나와요": "Die Erklärung verschwindet, Felder erscheinen",
   "이어서 읽기": "Weiterlesen",
   "다음 권": "Nächstes",
-  "이 권 단어 {0}개 복습": "{0} Wörter üben"
+  "이 권 단어 {0}개 복습": "{0} Wörter üben",
+  "오늘의 1행": "Zeile des Tages",
+  "다른 문장 보기": "Andere Zeile",
+  "완독": "Gelesen",
+  "학습 달력": "Lernkalender",
+  "최근 12주 {0}일": "{0} Tage in 12 Wochen",
+  "적음": "Weniger",
+  "많음": "Mehr"
 }

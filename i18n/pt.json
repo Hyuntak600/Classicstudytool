@@ -2829,5 +2829,12 @@
   "해설이 가려지고 빈칸이 나와요": "As notas somem e surgem campos",
   "이어서 읽기": "Continuar lendo",
   "다음 권": "Próximo",
-  "이 권 단어 {0}개 복습": "Revisar {0} palavras"
+  "이 권 단어 {0}개 복습": "Revisar {0} palavras",
+  "오늘의 1행": "Verso do dia",
+  "다른 문장 보기": "Outro verso",
+  "완독": "Lido",
+  "학습 달력": "Calendário de estudo",
+  "최근 12주 {0}일": "{0} dias em 12 semanas",
+  "적음": "Menos",
+  "많음": "Mais"
 }

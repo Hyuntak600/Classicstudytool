@@ -2829,5 +2829,12 @@
   "해설이 가려지고 빈칸이 나와요": "The notes hide and blanks appear",
   "이어서 읽기": "Continue reading",
   "다음 권": "Next",
-  "이 권 단어 {0}개 복습": "Review {0} saved words"
+  "이 권 단어 {0}개 복습": "Review {0} saved words",
+  "오늘의 1행": "Daily Line",
+  "다른 문장 보기": "Another line",
+  "완독": "Finished",
+  "학습 달력": "Study calendar",
+  "최근 12주 {0}일": "{0} days in 12 weeks",
+  "적음": "Less",
+  "많음": "More"
 }
