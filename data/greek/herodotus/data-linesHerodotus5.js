@@ -248,7 +248,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되기를",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD βουλομένους] [COMP εἶναι]] βουλομένους의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -625,7 +625,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "공격하라,",
     "gloss_en": "to attack",
     "syntax": "[VP [HEAD ἐποίεον] [COMP ἐπιχειρέειν]] ἐποίεον의 내용을 채우는 부정사다.",
-    "background": "공격한다.",
+    "background": "",
     "etymology": "ἐπιχειρέω는 ἐπί와 χείρ의 '손을 대다, 공격하다'다. chiro-가 동계다(Beekes, EDG)."
    },
    {
@@ -693,7 +693,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "공격하라고,",
     "gloss_en": "to attack",
     "syntax": "[VP [HEAD ἐποίεον] [COMP ἐπιχειρέειν]] ἐποίεον의 내용을 채우는 부정사다.",
-    "background": "공격한다.",
+    "background": "",
     "etymology": "ἐπιχειρέω는 ἐπί와 χείρ의 '손을 대다, 공격하다'다. chiro-가 동계다(Beekes, EDG)."
    },
    {
@@ -705,7 +705,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행했으니",
     "gloss_en": "to make",
     "syntax": "[TP [VP ἐποίεον]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -1214,7 +1214,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD συνεβάλοντο] [COMP εἶναι]] συνεβάλοντο의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -1315,7 +1315,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있을 것이다",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -1669,7 +1669,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었다·",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -2098,7 +2098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는",
     "gloss_en": "dwelling",
     "syntax": "[NP [HEAD ἔθνος] [ADJUNCT οἰκημένων]] ἔθνος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -2273,7 +2273,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -2474,7 +2474,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -2696,7 +2696,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -2780,7 +2780,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지닌다",
     "gloss_en": "they are able",
     "syntax": "[TP [VP ἔχουσι]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -2891,7 +2891,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓴다",
     "gloss_en": "use",
     "syntax": "[TP [VP χρέωνται]] 이 절의 정동사다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "χράομαι는 '쓰다'다. PIE *ǵʰer-(바라다)에 잇는다. chresto-가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -3013,7 +3013,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는 이들.",
     "gloss_en": "dwelling",
     "syntax": "[PP [P πλὴν] [NP οἰκεόντων]] 전치사 πλὴν의 지배를 받는다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -3109,7 +3109,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하는데,",
     "gloss_en": "to do",
     "syntax": "[TP [VP ποιεῦσι]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -3121,7 +3121,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "to say",
     "syntax": "[TP [VP εἴρηταί]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -3265,7 +3265,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하나,",
     "gloss_en": "to perform",
     "syntax": "[TP [VP ἐπιτελέουσι]] 이 절의 정동사다.",
-    "background": "행한다.",
+    "background": "",
     "etymology": "ἐπιτελέω는 ἐπί와 τελέω의 '이루다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -3407,7 +3407,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "태어난 (아이)를",
     "gloss_en": "that had come",
     "syntax": "[VP [V ὀλοφύρονται] [OBJ γενόμενον]] ὀλοφύρονται의 직접목적어다.",
-    "background": "갓난아이다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -3488,7 +3488,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~해야 하는",
     "gloss_en": "one must",
     "syntax": "[TP [VP δεῖ]] 이 절의 정동사다.",
-    "background": "해야 한다.",
+    "background": "",
     "etymology": "δεῖ는 '~해야 한다'다. δέω(모자라다)에서 왔고 deontology가 동계다. PIE *dews-(모자라다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -3511,7 +3511,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "태어났으니",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "태어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -3846,7 +3846,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "(사람들은) 행한다",
     "gloss_en": "to do",
     "syntax": "[TP [VP ποιεῦσι]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -3869,7 +3869,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진다",
     "gloss_en": "has",
     "syntax": "[TP [VP ἔχει]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -3958,7 +3958,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽으면,",
     "gloss_en": "to die",
     "syntax": "[TP [VP ἀποθάνῃ]] 이 절의 정동사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "ἀποθνῄσκω는 ἀπό와 θνῄσκω의 '죽다'다. thanato-가 동계다. PIE *dʰenh₂-(사라지다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -3981,7 +3981,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생긴다",
     "gloss_en": "appears",
     "syntax": "[TP [VP γίνεται]] 이 절의 정동사다.",
-    "background": "생긴다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -4506,7 +4506,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여긴다·",
     "gloss_en": "to make",
     "syntax": "[TP [VP ποιεῦνται]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -4573,7 +4573,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되기에.",
     "gloss_en": "appears",
     "syntax": "[TP [VP γίνεται]] 이 절의 정동사다.",
-    "background": "그렇게 된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    }
   ]
@@ -4646,7 +4646,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -4860,7 +4860,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "동침하도록·",
     "gloss_en": "to mingle",
     "syntax": "[VP [HEAD ἐῶσι] [COMP μίσγεσθαι]] ἐῶσι의 내용을 채우는 부정사다.",
-    "background": "남자다.",
+    "background": "",
     "etymology": "μίγνυμι는 '섞다, 동침하다'다. mix가 동계다. PIE *meiḱ-(섞다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -5090,7 +5090,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "판정되고,",
     "gloss_en": "to judge, dispute",
     "syntax": "[TP [VP κέκριται]] 이 절의 정동사다.",
-    "background": "여겨진다.",
+    "background": "",
     "etymology": "κρίνω는 '가려 정하다'다. critic이 여기서 온다. PIE *krey-(가르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -5157,7 +5157,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인 것,",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD κάλλιστον] [COMP εἶναι]] κάλλιστον의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -5373,7 +5373,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며,",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσί]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -5640,7 +5640,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맹세하며",
     "gloss_en": "to swear",
     "syntax": "[TP [VP ὀμνύουσι]] 이 절의 정동사다.",
-    "background": "맹세한다.",
+    "background": "",
     "etymology": "ὄμνυμι는 '맹세하다'다. PIE *h₃emh₃-(단단히 잡다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -5685,7 +5685,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -5697,7 +5697,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "태어났다고",
     "gloss_en": "to become",
     "syntax": "[VP [HEAD λέγουσι] [COMP γεγονέναι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -5803,7 +5803,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -5995,7 +5995,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "묻는다",
     "gloss_en": "buried",
     "syntax": "[TP [VP θάπτουσι]] 이 절의 정동사다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "θάπτω는 '묻다'다. epitaph, cenotaph가 여기서 온다. PIE *dʰembʰ-(묻다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -6052,7 +6052,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "감추고,",
     "gloss_en": "having hidden",
     "syntax": "[XP [ADJUNCT κρύψαντες] [HEAD θάπτουσι]] θάπτουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "κρύπτω는 '감추다'다. crypt, apocrypha가 여기서 온다. PIE *krewbʰ-(덮다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -6276,7 +6276,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -6404,7 +6404,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~할 수",
     "gloss_en": "has",
     "syntax": "[TP [VP ἔχει]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -6461,7 +6461,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -6484,7 +6484,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는",
     "gloss_en": "to dwell",
     "syntax": "[NP [HEAD ἄνθρωποι] [ADJUNCT οἰκέοντες]] ἄνθρωποι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -6595,7 +6595,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "드러난다",
     "gloss_en": "appears",
     "syntax": "[TP [VP φαίνεται]] 이 절의 정동사다.",
-    "background": "그렇게 보인다.",
+    "background": "",
     "etymology": "φαίνω는 '드러내다, 나타나다'다. phenomenon이 여기서 온다. PIE *bʰeh₂-(빛나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -6607,7 +6607,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐοῦσα] [HEAD φαίνεται]] φαίνεται에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -6663,7 +6663,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~할 수",
     "gloss_en": "to be able",
     "syntax": "[TP [VP δύναμαι]] 이 절의 정동사다.",
-    "background": "할 수 있다.",
+    "background": "",
     "etymology": "δύναμαι는 '할 수 있다'다. dynamic이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -6687,7 +6687,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는",
     "gloss_en": "dwelling",
     "syntax": "[NP [HEAD ἀνθρώπους] [ADJUNCT οἰκέοντας]] ἀνθρώπους에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -6765,7 +6765,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라는",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD οὔνομα] [COMP εἶναι]] οὔνομα의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -6883,7 +6883,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD εἶναι] [COMP εἶναι]] εἶναι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -7150,7 +7150,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD εἶναι] [COMP εἶναι]] εἶναι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -7240,7 +7240,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿는다",
     "gloss_en": "to come down to",
     "syntax": "[VP [HEAD ἀγχοῦ] [COMP κατήκειν]] ἀγχοῦ의 내용을 채우는 부정사다.",
-    "background": "닿는다.",
+    "background": "",
     "etymology": "κατήκω는 κατά와 ἥκω의 '바닷가까지 닿다'다(Beekes, EDG)."
    },
    {
@@ -7368,7 +7368,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἀποίκους] [COMP εἶναι]] ἀποίκους의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -7424,7 +7424,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다.",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -7491,7 +7491,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었는지,",
     "gloss_en": "to become",
     "syntax": "[TP [VP γεγόνασι]] 이 절의 정동사다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -7536,7 +7536,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~할 수",
     "gloss_en": "I keep",
     "syntax": "[TP [VP ἔχω]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -7560,7 +7560,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "될 수",
     "gloss_en": "might become, might prove to be",
     "syntax": "[TP [VP γένοιτο]] 이 절의 정동사다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -7749,7 +7749,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는 (이들),",
     "gloss_en": "to dwell",
     "syntax": "[NP [HEAD Δίγυες] [AppP οἰκέοντες]] Δίγυες에 대한 동격어다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -7866,7 +7866,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하는,",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -7889,7 +7889,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "차지하고 있고",
     "gloss_en": "occupy",
     "syntax": "[TP [VP κατέχουσι]] 이 절의 정동사다.",
-    "background": "차지한다.",
+    "background": "",
     "etymology": "κατέχω는 κατά와 ἔχω의 '차지하다'다. PIE *seǵʰ-(쥐다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -7989,7 +7989,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~할 수",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD διελθεῖν] [COMP εἶναι]] διελθεῖν의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -8079,7 +8079,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하는 이들은",
     "gloss_en": "saying",
     "syntax": "[TP [DP λέγοντες] [VP δοκέουσι]] δοκέουσι의 주어다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -8091,7 +8091,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보인다",
     "gloss_en": "seem",
     "syntax": "[TP [VP δοκέουσι]] 이 절의 정동사다.",
-    "background": "여긴다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -8103,7 +8103,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하는 것처럼",
     "gloss_en": "to be speaking",
     "syntax": "[VP [HEAD δοκέουσι] [COMP λέγειν]] δοκέουσι의 내용을 채우는 부정사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -8182,7 +8182,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "드러난다",
     "gloss_en": "appears",
     "syntax": "[TP [VP φαίνεται]] 이 절의 정동사다.",
-    "background": "그렇게 보인다.",
+    "background": "",
     "etymology": "φαίνω는 '드러내다, 나타나다'다. phenomenon이 여기서 온다. PIE *bʰeh₂-(빛나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -8194,7 +8194,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인 것으로",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD φαίνεται] [COMP εἶναι]] φαίνεται의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -8294,7 +8294,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보인다",
     "gloss_en": "it seems",
     "syntax": "[TP [VP δοκέει]] 이 절의 정동사다.",
-    "background": "여겨진다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -8306,7 +8306,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD δοκέει] [COMP εἶναι]] δοκέει의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -8428,7 +8428,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말해진다·",
     "gloss_en": "is told",
     "syntax": "[TP [VP λέγεται]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -8528,7 +8528,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들었다.",
     "gloss_en": "carried out",
     "syntax": "[TP [VP ἐποίεε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    }
   ]
@@ -8579,7 +8579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너서",
     "gloss_en": "having crossed",
     "syntax": "[XP [ADJUNCT διαβὰς] [HEAD ἀπίκετο]] ἀπίκετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건넌다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다. PIE *gʷem-(가다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -8624,7 +8624,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿자",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκετο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "전치사 ἀπό와 어근 *ik-('도달하다')의 합성어로, PIE 재구형 차원에서 이동과 도달을 뜻하는 어근에 기초한다. 구체적인 음운 변화 과정에서 전치사와의 결합에 따른 모음 연장과 중복사 어간의 변형을 겪었다. Chantraine(DELG)은 이 동사가 호메로스 시문학에서 공간적 도달을 표현하는 가장 대표적인 시적 어휘 중 하나라고 논한다. 현대 그리스어에서는 직접적인 형태 대신 파생형들이 이동 동사의 자리를 대체하여 쓰이고 있다."
    },
    {
@@ -8964,7 +8964,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "참주 노릇하는",
     "gloss_en": "to be tyrant",
     "syntax": "[NP [HEAD Ἱστιαῖος] [ADJUNCT τυραννεύων]] Ἱστιαῖος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "참주다.",
+    "background": "",
     "etymology": "τυραννεύω는 τύραννος의 '참주 노릇을 하다'다. tyrant가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -9043,7 +9043,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청했으니",
     "gloss_en": "to ask for",
     "syntax": "[TP [VP αἰτέει]] 이 절의 정동사다.",
-    "background": "요청한다.",
+    "background": "",
     "etymology": "αἰτέω는 '청하다'다. PIE *h₂ey-(주다, 나누다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -9144,7 +9144,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세우기를.",
     "gloss_en": "to found",
     "syntax": "[VP [HEAD βουλόμενος] [COMP κτίσαι]] βουλόμενος의 내용을 채우는 부정사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "κτίζω는 '세우다'다. PIE *tḱey-(정착하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -9311,7 +9311,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인,",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD Κώης] [ADJUNCT ἐών]] Κώης에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -9323,7 +9323,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청했으니",
     "gloss_en": "to ask for",
     "syntax": "[TP [VP αἰτέει]] 이 절의 정동사다.",
-    "background": "요청한다.",
+    "background": "",
     "etymology": "αἰτέω는 '청하다'다. PIE *h₂ey-(주다, 나누다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -9454,7 +9454,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "향해 갔고,",
     "gloss_en": "turned to flight",
     "syntax": "[TP [VP ἐτράποντο]] 이 절의 정동사다.",
-    "background": "향한다.",
+    "background": "",
     "etymology": "τρέπω는 '돌리다'다. trophy, trope가 여기서 온다. PIE *trep-(돌리다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -9488,7 +9488,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어났으니",
     "gloss_en": "it happened",
     "syntax": "[TP [VP συνήνεικε]] 이 절의 정동사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "συμφέρω는 σύν과 φέρω의 '일어나다'다. symphora가 동계다(Beekes, EDG)."
    },
    {
@@ -9546,7 +9546,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명하게",
     "gloss_en": "to enjoin",
     "syntax": "[VP [HEAD ἐπιθυμῆσαι] [COMP ἐντείλασθαι]] ἐπιθυμῆσαι의 내용을 채우는 부정사다.",
-    "background": "명령한다.",
+    "background": "",
     "etymology": "ἐντέλλομαι는 ἐν과 τέλλω의 '명하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -9580,7 +9580,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "잡아",
     "gloss_en": "to take, choose",
     "syntax": "[NP [HEAD Μεγαβάζῳ] [ADJUNCT ἑλόντα]] Μεγαβάζῳ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "붙잡는다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다, 고르다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -9603,7 +9603,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들도록",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD ἐντείλασθαι] [COMP ποιῆσαι]] ἐντείλασθαι의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -9681,7 +9681,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있었으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -9781,7 +9781,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너",
     "gloss_en": "to cross",
     "syntax": "[TP [VP διέβη]] 이 절의 정동사다.",
-    "background": "건넌다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다. PIE *gʷem-(가다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -9837,7 +9837,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원하여",
     "gloss_en": "to wish",
     "syntax": "[NP [HEAD οἳ] [ADJUNCT ἐθέλοντες]] οἳ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "ἐθέλω는 '바라다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -10102,7 +10102,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행했으니",
     "gloss_en": "made",
     "syntax": "[TP [VP ἐποίησαν]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -10170,7 +10170,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "할 수 있는",
     "gloss_en": "held",
     "syntax": "[TP [VP εἶχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -10479,7 +10479,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었으니·",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "그렇게 된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -10524,7 +10524,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이었고",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -10569,7 +10569,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "한 일이",
     "gloss_en": "what was being done",
     "syntax": "[TP [DP ποιεύμενα] [VP ἦν]] ἦν의 주어다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -10780,7 +10780,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내며",
     "gloss_en": "sends",
     "syntax": "[TP [VP πέμπει]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -10792,7 +10792,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명하여",
     "gloss_en": "bidding",
     "syntax": "[XP [ADJUNCT κελεύων] [HEAD πέμπει]] πέμπει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -10944,7 +10944,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "따라갔다·",
     "gloss_en": "were following",
     "syntax": "[TP [VP εἵποντο]] 이 절의 정동사다.",
-    "background": "따라간다.",
+    "background": "",
     "etymology": "ἕπομαι는 '따르다'다. PIE *sekʷ-(따르다)에서 왔다. sequence, social이 동계다(Beekes, EDG)."
    },
    {
@@ -10989,7 +10989,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿자",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκετο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "전치사 ἀπό와 어근 *ik-('도달하다')의 합성어로, PIE 재구형 차원에서 이동과 도달을 뜻하는 어근에 기초한다. 구체적인 음운 변화 과정에서 전치사와의 결합에 따른 모음 연장과 중복사 어간의 변형을 겪었다. Chantraine(DELG)은 이 동사가 호메로스 시문학에서 공간적 도달을 표현하는 가장 대표적인 시적 어휘 중 하나라고 논한다. 현대 그리스어에서는 직접적인 형태 대신 파생형들이 이동 동사의 자리를 대체하여 쓰이고 있다."
    },
    {
@@ -11466,7 +11466,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고",
     "gloss_en": "he heard",
     "syntax": "[TP [VP ἤκουσε]] 이 절의 정동사다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
    {
@@ -11579,7 +11579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했다",
     "gloss_en": "was bidding",
     "syntax": "[TP [VP ἐκέλευε]] 이 절의 정동사다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -11758,7 +11758,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하고 있던",
     "gloss_en": "having",
     "syntax": "[NP [HEAD ἀδελφεοὶ] [ADJUNCT ἔχοντες]] ἀδελφεοὶ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -11781,7 +11781,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "묻자",
     "gloss_en": "to ask",
     "syntax": "[XP [ADJUNCT εἰρωτῶντος] [HEAD ἔφασαν]] ἔφασαν에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "εἰρωτάω는 ἐρωτάω의 이오니아형 '묻다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -11837,7 +11837,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인지,",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -11849,7 +11849,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "claimed",
     "syntax": "[TP [VP ἔφασαν]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -11883,7 +11883,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἔφασαν] [COMP εἶναι]] ἔφασαν의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -11928,7 +11928,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἔφασαν] [COMP εἶναι]] ἔφασαν의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -11990,7 +11990,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되물었다,",
     "gloss_en": "answered",
     "syntax": "[TP [VP ἀμείβετο]] 이 절의 정동사다.",
-    "background": "대답한다.",
+    "background": "",
     "etymology": "ἀμείβω는 '바꾸다, 대답하다'다. amoeba가 여기서 온다. PIE *h₂meygʷ-(바꾸다)에서 왔다. migrate가 동계다(Beekes, EDG)."
    },
    {
@@ -12057,7 +12057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -12102,7 +12102,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는지,",
     "gloss_en": "to dwell",
     "syntax": "[NP [HEAD Παίονες] [ADJUNCT οἰκημένοι]] Παίονες에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -12147,7 +12147,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라고",
     "gloss_en": "to wish",
     "syntax": "[NP [HEAD κεῖνοι] [ADJUNCT ἐθέλοντες]] κεῖνοι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "ἐθέλω는 '바라다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -12159,7 +12159,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왔는지",
     "gloss_en": "to come",
     "syntax": "[TP [VP ἔλθοιεν]] 이 절의 정동사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -12249,7 +12249,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왔고",
     "gloss_en": "to come",
     "syntax": "[TP [VP ἔλθοιεν]] 이 절의 정동사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -12317,7 +12317,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있으며",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -12495,7 +12495,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "would be",
     "syntax": "[TP [VP εἴησαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -12634,7 +12634,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했고,",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγον]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -12746,7 +12746,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인지",
     "gloss_en": "would be",
     "syntax": "[TP [VP εἴησαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -12824,7 +12824,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "claimed",
     "syntax": "[TP [VP ἔφασαν]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -12858,7 +12858,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "그렇다고·",
     "gloss_en": "to have",
     "syntax": "[VP [HEAD ἔφασαν] [COMP ἔχειν]] ἔφασαν의 내용을 채우는 부정사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -12936,7 +12936,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행해졌다.",
     "gloss_en": "had made",
     "syntax": "[TP [VP ἐποιέετο]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    }
   ]
@@ -13021,7 +13021,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "남겨 뒀던",
     "gloss_en": "left",
     "syntax": "[TP [VP ἔλιπε]] 이 절의 정동사다.",
-    "background": "남겨 둔다.",
+    "background": "",
     "etymology": "λείπω는 '남기다'다. eclipse가 여기서 온다. PIE *leikʷ-(남기다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -13077,7 +13077,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명하며",
     "gloss_en": "to command",
     "syntax": "[NP [HEAD Δαρεῖος] [ADJUNCT ἐντελλόμενος]] Δαρεῖος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "명령한다.",
+    "background": "",
     "etymology": "ἐντέλλομαι는 ἐν과 τέλλω의 '명하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -13587,7 +13587,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원정했다",
     "gloss_en": "used to campaign",
     "syntax": "[TP [VP ἐστρατεύετο]] 이 절의 정동사다.",
-    "background": "원정한다.",
+    "background": "",
     "etymology": "στρατεύω는 στρατός의 '원정하다'다. PIE *sterh₃-(펼치다)에서 왔다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -13638,7 +13638,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고서",
     "gloss_en": "having learned",
     "syntax": "[XP [ADJUNCT πυθόμενοι] [HEAD ἁλισθέντες]] ἁλισθέντες에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "소식을 듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -13727,7 +13727,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "온다는 것을,",
     "gloss_en": "to go",
     "syntax": "[VP [HEAD πυθόμενοι] [COMP ἰέναι]] πυθόμενοι의 내용을 채우는 부정사다.",
-    "background": "쳐들어온다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -13904,7 +13904,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였다",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -14017,7 +14017,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고서",
     "gloss_en": "having learned",
     "syntax": "[XP [ADJUNCT πυθόμενοι] [HEAD τρέπονται]] τρέπονται에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "소식을 듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -14130,7 +14130,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "데리고",
     "gloss_en": "having",
     "syntax": "[XP [ADJUNCT ἔχοντες] [HEAD τρέπονται]] τρέπονται에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -14243,7 +14243,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들이닥친다",
     "gloss_en": "to fall into",
     "syntax": "[TP [VP ἐσπίπτουσι]] 이 절의 정동사다.",
-    "background": "덮친다.",
+    "background": "",
     "etymology": "ἐσπίπτω는 εἰς와 πίπτω의 '들이닥치다'다. symptom이 동계다(Beekes, EDG)."
    },
    {
@@ -14299,7 +14299,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "existing",
     "syntax": "[NP [HEAD πόλιας] [ADJUNCT ἐούσας]] πόλιας에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -14389,7 +14389,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "장악했다.",
     "gloss_en": "to hold, occupy",
     "syntax": "[TP [VP κατέσχον]] 이 절의 정동사다.",
-    "background": "차지한다.",
+    "background": "",
     "etymology": "κατέχω는 κατά와 ἔχω의 '차지하다'다. PIE *seǵʰ-(쥐다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -14451,7 +14451,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣자",
     "gloss_en": "learned",
     "syntax": "[TP [VP ἐπύθοντο]] 이 절의 정동사다.",
-    "background": "소식을 듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -14553,7 +14553,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "향해 갔고",
     "gloss_en": "turned to flight",
     "syntax": "[TP [VP ἐτράποντο]] 이 절의 정동사다.",
-    "background": "향한다.",
+    "background": "",
     "etymology": "τρέπω는 '돌리다'다. trophy, trope가 여기서 온다. PIE *trep-(돌리다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -14809,7 +14809,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "끌려갔다",
     "gloss_en": "to marry",
     "syntax": "[TP [VP ἤγοντο]] 이 절의 정동사다.",
-    "background": "끌려간다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, act가 동계다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -15181,7 +15181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는 이들을",
     "gloss_en": "to dwell",
     "syntax": "[VP [V ἐξαιρέειν] [OBJ κατοικημένους]] ἐξαιρέειν의 직접목적어다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "κατοικέω는 κατά와 οἰκέω의 '자리 잡고 살다'다. economy가 동계다(Beekes, EDG)."
    },
    {
@@ -15383,7 +15383,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지닌,",
     "gloss_en": "having",
     "syntax": "[NP [HEAD ἴκρια] [ADJUNCT ἔχοντα]] ἴκρια에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -15545,7 +15545,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세웠고",
     "gloss_en": "they stood, they set up",
     "syntax": "[TP [VP ἔστησαν]] 이 절의 정동사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "ἵστημι는 '세우다'다. stand, station이 동계다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -15634,7 +15634,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "따르며",
     "gloss_en": "to use",
     "syntax": "[XP [ADJUNCT χρεώμενοι] [HEAD ἱστᾶσι]] ἱστᾶσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "χράομαι는 '쓰다'다. PIE *ǵʰer-(바라다)에 잇는다. chresto-가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -15646,7 +15646,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세운다",
     "gloss_en": "to stand",
     "syntax": "[TP [VP ἱστᾶσι]] 이 절의 정동사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "ἵστημι는 '세우다'다. stand, station이 동계다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -15669,7 +15669,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "날라 와서",
     "gloss_en": "to carry, return",
     "syntax": "[XP [ADJUNCT κομίζοντες] [HEAD ὑπίστησι]] ὑπίστησι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "나른다.",
+    "background": "",
     "etymology": "κομίζω는 '챙겨 가다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -15725,7 +15725,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -15900,7 +15900,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "산다",
     "gloss_en": "they inhabit",
     "syntax": "[TP [VP οἰκέουσι]] 이 절의 정동사다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -16223,7 +16223,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "묶는다",
     "gloss_en": "to lack, need",
     "syntax": "[TP [VP δέουσι]] 이 절의 정동사다.",
-    "background": "묶는다.",
+    "background": "",
     "etymology": "δέομαι는 '청하다, 필요로 하다'다. PIE *dews-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -16291,7 +16291,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "두려워하여.",
     "gloss_en": "to fear",
     "syntax": "[XP [ADJUNCT δειμαίνοντες] [HEAD δέουσι]] δέουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "두려워한다.",
+    "background": "",
     "etymology": "δειμαίνω는 δεῖμα의 '두려워하다'다. dino-saur의 δεινός가 동계다. PIE *dwey-(두려워하다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -16442,7 +16442,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -16676,7 +16676,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "기다렸다가",
     "gloss_en": "having poured out",
     "syntax": "[XP [ADJUNCT ἐπισχὼν] [HEAD ἀνασπᾷ]] ἀνασπᾷ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "기다린다.",
+    "background": "",
     "etymology": "ἐπέχω는 ἐπί와 ἔχω의 '멈춰 기다리다'다. epoch가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -16755,7 +16755,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -16800,7 +16800,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "그들이 부르는",
     "gloss_en": "they call",
     "syntax": "[TP [VP καλέουσι]] 이 절의 정동사다.",
-    "background": "그렇게 부른다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -16918,7 +16918,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "끌려갔다",
     "gloss_en": "to marry",
     "syntax": "[TP [VP ἤγοντο]] 이 절의 정동사다.",
-    "background": "끌려간다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, act가 동계다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -17152,7 +17152,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였다",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -17264,7 +17264,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하러",
     "gloss_en": "to ask for",
     "syntax": "[XP [ADJUNCT αἰτήσοντες] [HEAD δὲ]] δὲ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "요청한다.",
+    "background": "",
     "etymology": "αἰτέω는 '청하다'다. PIE *h₂ey-(주다, 나누다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -17348,7 +17348,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다",
     "gloss_en": "there are",
     "syntax": "[TP [VP ἔστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -17503,7 +17503,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이어져 있다",
     "gloss_en": "depends on, hangs from",
     "syntax": "[TP [VP ἔχεται]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -17658,7 +17658,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들어왔던,",
     "gloss_en": "was roaming, kept pacing up and down",
     "syntax": "[TP [VP ἐφοίτα]] 이 절의 정동사다.",
-    "background": "들어온다.",
+    "background": "",
     "etymology": "φοιτάω는 '자주 드나들다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -17725,7 +17725,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~라 불리는",
     "gloss_en": "called",
     "syntax": "[NP [HEAD ὄρος] [ADJUNCT καλεόμενον]] ὄρος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "산의 이름이다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -17760,7 +17760,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다는 것은",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἔστι] [COMP εἶναι]] ἔστι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -17911,7 +17911,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿자,",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -17923,7 +17923,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청했다",
     "gloss_en": "to ask for",
     "syntax": "[TP [VP αἴτεον]] 이 절의 정동사다.",
-    "background": "요청한다.",
+    "background": "",
     "etymology": "αἰτέω는 '청하다'다. PIE *h₂ey-(주다, 나누다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -17935,7 +17935,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가서",
     "gloss_en": "having come",
     "syntax": "[XP [ADJUNCT ἐλθόντες] [HEAD αἴτεον]] αἴτεον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "찾아간다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -18101,7 +18101,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "주었고",
     "gloss_en": "to give",
     "syntax": "[TP [VP ἐδίδου]] 이 절의 정동사다.",
-    "background": "내준다.",
+    "background": "",
     "etymology": "PIE 재구형 *deh₃-('주다')의 중복 현재형(reduplicated present) *di-deh₃-에서 유래하며, 영급 어간에 후두음 *h₃가 반영된 형태이다. Beekes(EDG)는 이 동사가 PIE의 전형적인 중복 현재형 동사임을 지적하며, 산스크리트어 dádāti('그가 준다')와 완벽한 형태론적 대응을 이룬다고 설명한다. 그리스어 내에서 이 동사는 아티카 방언의 규칙적인 어미 변화를 겪었으며, 현대 그리스어 δίνω('주다')로 의미와 형태가 계승되었다. PIE 애블라우트 등급상 영급 어간에 중복음이 결합된 형태가 고정된 것으로, 고대 인도유럽어의 동사 체계를 보여주는 대표적인 사례이다."
    },
    {
@@ -18169,7 +18169,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "마련하여",
     "gloss_en": "to prepare",
     "syntax": "[XP [ADJUNCT παρασκευασάμενος] [HEAD ἐδέκετο]] ἐδέκετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "준비한다.",
+    "background": "",
     "etymology": "παρασκευάζω는 παρά와 σκεῦος의 '마련하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -18309,7 +18309,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "끝났을 때,",
     "gloss_en": "became",
     "syntax": "[TP [VP ἐγένοντο]] 이 절의 정동사다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -18333,7 +18333,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "to say",
     "syntax": "[TP [VP εἶπαν]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -18422,7 +18422,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -18724,7 +18724,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "주며",
     "gloss_en": "you are giving",
     "syntax": "[TP [VP διδοῖς]] 이 절의 정동사다.",
-    "background": "내준다.",
+    "background": "",
     "etymology": "PIE 재구형 *deh₃-('주다')의 중복 현재형(reduplicated present) *di-deh₃-에서 유래하며, 영급 어간에 후두음 *h₃가 반영된 형태이다. Beekes(EDG)는 이 동사가 PIE의 전형적인 중복 현재형 동사임을 지적하며, 산스크리트어 dádāti('그가 준다')와 완벽한 형태론적 대응을 이룬다고 설명한다. 그리스어 내에서 이 동사는 아티카 방언의 규칙적인 어미 변화를 겪었으며, 현대 그리스어 δίνω('주다')로 의미와 형태가 계승되었다. PIE 애블라우트 등급상 영급 어간에 중복음이 결합된 형태가 고정된 것으로, 고대 인도유럽어의 동사 체계를 보여주는 대표적인 사례이다."
    },
    {
@@ -18864,7 +18864,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -18975,7 +18975,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -19087,7 +19087,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD ὑμεῖς] [ADJUNCT ἐόντες]] ὑμεῖς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -19178,7 +19178,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하고",
     "gloss_en": "having said",
     "syntax": "[XP [ADJUNCT εἴπας] [HEAD μετεπέμπετο]] μετεπέμπετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -19302,7 +19302,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "오자,",
     "gloss_en": "came",
     "syntax": "[TP [VP ἦλθον]] 이 절의 정동사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -19336,7 +19336,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "앉았다",
     "gloss_en": "they sat",
     "syntax": "[TP [VP ἵζοντο]] 이 절의 정동사다.",
-    "background": "앉는다.",
+    "background": "",
     "etymology": "ἵζω는 '앉다'다. sit이 동계다. PIE *sed-(앉다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -19409,7 +19409,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보고서",
     "gloss_en": "to see",
     "syntax": "[NP [HEAD Πέρσαι] [ADJUNCT ἰδόμενοι]] Πέρσαι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "εἶδον은 ὁράω의 아오리스트 '보았다'다. PIE *weyd-(보다)에서 왔다. 라틴어 video, 영어 wise가 동계다(Beekes, EDG)."
    },
    {
@@ -19443,7 +19443,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγον]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -19477,7 +19477,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "to say",
     "syntax": "[NP [HEAD Πέρσαι] [ADJUNCT φάμενοι]] Πέρσαι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -19500,7 +19500,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행해진",
     "gloss_en": "done",
     "syntax": "[NP [HEAD τοῦτο] [ADJUNCT ποιηθὲν]] τοῦτο에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -19534,7 +19534,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD φάμενοι] [COMP εἶναι]] φάμενοι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -19579,7 +19579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD φάμενοι] [COMP εἶναι]] φάμενοι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -19613,7 +19613,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "오는 것",
     "gloss_en": "to have come",
     "syntax": "[VP [HEAD εἶναι] [COMP ἐλθεῖν]] εἶναι의 내용을 채우는 부정사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -19715,7 +19715,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "앉는 것이",
     "gloss_en": "to sit",
     "syntax": "[VP [HEAD κρέσσον] [COMP ἵζεσθαι]] κρέσσον의 내용을 채우는 부정사다.",
-    "background": "앉는다.",
+    "background": "",
     "etymology": "ἵζω는 '앉다'다. sit이 동계다. PIE *sed-(앉다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -19811,7 +19811,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했다",
     "gloss_en": "was bidding",
     "syntax": "[TP [VP ἐκέλευε]] 이 절의 정동사다.",
-    "background": "명령한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -19835,7 +19835,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "복종한",
     "gloss_en": "to persuade",
     "syntax": "[NP [HEAD γυναικῶν] [ADJUNCT πειθομενέων]] γυναικῶν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "말을 듣는다.",
+    "background": "",
     "etymology": "πείθομαι는 '따르다, 믿다'다. PIE *bʰeidʰ-(믿다)에서 왔다. faith가 동계다(Beekes, EDG)."
    },
    {
@@ -20099,7 +20099,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보면서도",
     "gloss_en": "seeing",
     "syntax": "[XP [ADJUNCT ὁρέων] [HEAD εἶχε]] εἶχε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "ὁράω는 '보다'다. panorama가 여기서 온다. PIE *wer-(살피다)에서 왔다. ware가 동계다(Beekes, EDG)."
    },
    {
@@ -20280,7 +20280,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보면서",
     "gloss_en": "seeing",
     "syntax": "[XP [ADJUNCT ὁρέων] [HEAD εἶπε]] εἶπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "ὁράω는 '보다'다. panorama가 여기서 온다. PIE *wer-(살피다)에서 왔다. ware가 동계다(Beekes, EDG)."
    },
    {
@@ -20336,7 +20336,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이고",
     "gloss_en": "while being",
     "syntax": "[XP [ADJUNCT ἐὼν] [HEAD εἶπε]] εἶπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -20437,7 +20437,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니,",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -20494,7 +20494,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -20904,7 +20904,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벌이려",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD μέλλοι] [COMP πρήσσειν]] μέλλοι의 내용을 채우는 부정사다.",
-    "background": "일이다.",
+    "background": "",
     "etymology": "πρήσσω는 '행하다, 되어 가다'다. practice, pragmatic이 여기서 온다. PIE *per-(건너다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -20950,7 +20950,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "says",
     "syntax": "[TP [VP λέγει]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -21074,7 +21074,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "네가 바라는",
     "gloss_en": "to wish, to be willing",
     "syntax": "[TP [VP ἐθέλεις]] 이 절의 정동사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "ἐθέλω는 '바라다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -21109,7 +21109,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하려",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD ἐθέλεις] [COMP ποιέειν]] ἐθέλεις의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -21335,7 +21335,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어나는 일을·",
     "gloss_en": "what was being done",
     "syntax": "[VP [V ὁρέων] [OBJ ποιεύμενα]] ὁρέων의 직접목적어다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -21510,7 +21510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "says",
     "syntax": "[TP [VP λέγει]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -21621,7 +21621,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있습니다",
     "gloss_en": "there are",
     "syntax": "[TP [VP ἔστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -21711,7 +21711,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "동침하기를",
     "gloss_en": "to mingle",
     "syntax": "[VP [HEAD βούλεσθε] [COMP μίσγεσθαι]] βούλεσθε의 내용을 채우는 부정사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "μίγνυμι는 '섞다, 동침하다'다. mix가 동계다. PIE *meiḱ-(섞다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -21962,7 +21962,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있는 (것을)",
     "gloss_en": "having, possessing",
     "syntax": "[NP [HEAD ὑμέας] [ADJUNCT ἔχοντας]] ὑμέας에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -21985,7 +21985,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "내가 본다",
     "gloss_en": "I see",
     "syntax": "[TP [VP ὁρῶ]] 이 절의 정동사다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "ὁράω는 '보다'다. panorama가 여기서 온다. PIE *wer-(살피다)에서 왔다. ware가 동계다(Beekes, EDG)."
    },
    {
@@ -22063,7 +22063,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라면,",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστί]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -22151,7 +22151,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하고",
     "gloss_en": "having said",
     "syntax": "[XP [ADJUNCT εἴπας] [HEAD ἀπέπεμπε]] ἀπέπεμπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -22196,7 +22196,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -22497,7 +22497,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "주고서",
     "gloss_en": "to give",
     "syntax": "[XP [ADJUNCT δοὺς] [HEAD ἦγε]] ἦγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건넨다.",
+    "background": "",
     "etymology": "PIE 재구형 *deh₃-('주다')의 중복 현재형(reduplicated present) *di-deh₃-에서 유래하며, 영급 어간에 후두음 *h₃가 반영된 형태이다. Beekes(EDG)는 이 동사가 PIE의 전형적인 중복 현재형 동사임을 지적하며, 산스크리트어 dádāti('그가 준다')와 완벽한 형태론적 대응을 이룬다고 설명한다. 그리스어 내에서 이 동사는 아티카 방언의 규칙적인 어미 변화를 겪었으며, 현대 그리스어 δίνω('주다')로 의미와 형태가 계승되었다. PIE 애블라우트 등급상 영급 어간에 중복음이 결합된 형태가 고정된 것으로, 고대 인도유럽어의 동사 체계를 보여주는 대표적인 사례이다."
    },
    {
@@ -22509,7 +22509,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "데려갔고",
     "gloss_en": "was leading",
     "syntax": "[TP [VP ἦγε]] 이 절의 정동사다.",
-    "background": "데려간다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, act가 동계다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -22566,7 +22566,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -22807,7 +22807,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였던",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -22819,7 +22819,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "찾아내어",
     "gloss_en": "to invent",
     "syntax": "[XP [ADJUNCT ἐξευρόντας] [HEAD παρέχειν]] παρέχειν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "찾아낸다.",
+    "background": "",
     "etymology": "ἐξευρίσκω는 ἐκ와 εὑρίσκω의 '찾아내다'다. eureka, heuristic이 동계다(Beekes, EDG)."
    },
    {
@@ -23144,7 +23144,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "당신들이 ~인",
     "gloss_en": "you are",
     "syntax": "[TP [VP ἐστὲ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -23396,7 +23396,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하고",
     "gloss_en": "having said",
     "syntax": "[XP [ADJUNCT εἴπας] [HEAD παρίζει]] παρίζει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -23715,7 +23715,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽었으니,",
     "gloss_en": "to destroy",
     "syntax": "[TP [VP διεφθάρησαν]] 이 절의 정동사다.",
-    "background": "죽음이다.",
+    "background": "",
     "etymology": "διαφθείρω는 διά와 φθείρω의 '망가뜨리다'다. PIE *dʰgʷʰer-(스러지다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -24175,7 +24175,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벌어졌고,",
     "gloss_en": "came to be",
     "syntax": "[TP [VP ἐγίνετο]] 이 절의 정동사다.",
-    "background": "벌어진다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -24265,7 +24265,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "주고",
     "gloss_en": "to give",
     "syntax": "[XP [ADJUNCT δοὺς] [HEAD κατέλαβε]] κατέλαβε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건넨다.",
+    "background": "",
     "etymology": "PIE 재구형 *deh₃-('주다')의 중복 현재형(reduplicated present) *di-deh₃-에서 유래하며, 영급 어간에 후두음 *h₃가 반영된 형태이다. Beekes(EDG)는 이 동사가 PIE의 전형적인 중복 현재형 동사임을 지적하며, 산스크리트어 dádāti('그가 준다')와 완벽한 형태론적 대응을 이룬다고 설명한다. 그리스어 내에서 이 동사는 아티카 방언의 규칙적인 어미 변화를 겪었으며, 현대 그리스어 δίνω('주다')로 의미와 형태가 계승되었다. PIE 애블라우트 등급상 영급 어간에 중복음이 결합된 형태가 고정된 것으로, 고대 인도유럽어의 동사 체계를 보여주는 대표적인 사례이다."
    },
    {
@@ -24354,7 +24354,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였던",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -24686,7 +24686,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD λέγουσι] [COMP εἶναι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -24742,7 +24742,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "태어난 (이들),",
     "gloss_en": "to happen",
     "syntax": "[NP [HEAD τούτους] [AppP γεγονότας]] τούτους에 대한 동격어다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -24787,7 +24787,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하는,",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -24844,7 +24844,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알고 있으며",
     "gloss_en": "knowing",
     "syntax": "[XP [ADJUNCT ἐπιστάμενος] [HEAD τυγχάνω]] τυγχάνω에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "알고 있다.",
+    "background": "",
     "etymology": "ἐπίσταμαι는 ἐπί와 ἵστημι의 '할 줄 알다'다. epistemology가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -24956,7 +24956,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -25113,7 +25113,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고.",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἔγνωσαν] [COMP εἶναι]] ἔγνωσαν의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    }
   ]
@@ -25290,7 +25290,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하기를",
     "gloss_en": "to say",
     "syntax": "[XP [ADJUNCT φάμενοι] [HEAD ἐξεῖργόν]] ἐξεῖργόν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -25335,7 +25335,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD φάμενοι] [COMP εἶναι]] φάμενοι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -25447,7 +25447,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -25493,7 +25493,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἐκρίθη] [COMP εἶναι]] ἐκρίθη의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -25645,7 +25645,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어났다.",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -25713,7 +25713,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿았다",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκετο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "전치사 ἀπό와 어근 *ik-('도달하다')의 합성어로, PIE 재구형 차원에서 이동과 도달을 뜻하는 어근에 기초한다. 구체적인 음운 변화 과정에서 전치사와의 결합에 따른 모음 연장과 중복사 어간의 변형을 겪었다. Chantraine(DELG)은 이 동사가 호메로스 시문학에서 공간적 도달을 표현하는 가장 대표적인 시적 어휘 중 하나라고 논한다. 현대 그리스어에서는 직접적인 형태 대신 파생형들이 이동 동사의 자리를 대체하여 쓰이고 있다."
    },
    {
@@ -25769,7 +25769,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너가",
     "gloss_en": "to ferry across",
     "syntax": "[XP [ADJUNCT διαπεραιωθεὶς] [HEAD ἀπίκετο]] ἀπίκετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건너간다.",
+    "background": "",
     "etymology": "διαπεραιόω는 διά와 πέραν의 '건너가다'다. PIE *per-(건너다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -25781,7 +25781,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿았다",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκετο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "전치사 ἀπό와 어근 *ik-('도달하다')의 합성어로, PIE 재구형 차원에서 이동과 도달을 뜻하는 어근에 기초한다. 구체적인 음운 변화 과정에서 전치사와의 결합에 따른 모음 연장과 중복사 어간의 변형을 겪었다. Chantraine(DELG)은 이 동사가 호메로스 시문학에서 공간적 도달을 표현하는 가장 대표적인 시적 어휘 중 하나라고 논한다. 현대 그리스어에서는 직접적인 형태 대신 파생형들이 이동 동사의 자리를 대체하여 쓰이고 있다."
    },
    {
@@ -26016,7 +26016,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인데",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Μύρκινος] [ADJUNCT ἐόντος]] Μύρκινος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -26127,7 +26127,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -26150,7 +26150,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 되어",
     "gloss_en": "having learned",
     "syntax": "[XP [ADJUNCT μαθὼν] [HEAD ἔλεγε]] ἔλεγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "μανθάνω는 '배우다'다. mathematics가 여기서 온다. PIE *mn̥dʰeh₁-(마음에 두다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -26195,7 +26195,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행해지는 일을",
     "gloss_en": "to make",
     "syntax": "[VP [V μαθὼν] [OBJ ποιεύμενον]] μαθὼν의 직접목적어다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -26251,7 +26251,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔으니",
     "gloss_en": "came",
     "syntax": "[TP [VP ἦλθε]] 이 절의 정동사다.",
-    "background": "닿는다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -26341,7 +26341,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -26436,7 +26436,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "당신은 하셨습니까,",
     "gloss_en": "have you made",
     "syntax": "[TP [VP ἐποίησας]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -26514,7 +26514,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "주셔서",
     "gloss_en": "to give",
     "syntax": "[XP [ADJUNCT δοὺς] [HEAD ἐποίησας]] ἐποίησας에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건넨다.",
+    "background": "",
     "etymology": "PIE 재구형 *deh₃-('주다')의 중복 현재형(reduplicated present) *di-deh₃-에서 유래하며, 영급 어간에 후두음 *h₃가 반영된 형태이다. Beekes(EDG)는 이 동사가 PIE의 전형적인 중복 현재형 동사임을 지적하며, 산스크리트어 dádāti('그가 준다')와 완벽한 형태론적 대응을 이룬다고 설명한다. 그리스어 내에서 이 동사는 아티카 방언의 규칙적인 어미 변화를 겪었으며, 현대 그리스어 δίνω('주다')로 의미와 형태가 계승되었다. PIE 애블라우트 등급상 영급 어간에 중복음이 결합된 형태가 고정된 것으로, 고대 인도유럽어의 동사 체계를 보여주는 대표적인 사례이다."
    },
    {
@@ -26526,7 +26526,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "얻어 가지게",
     "gloss_en": "to acquire in",
     "syntax": "[VP [HEAD δοὺς] [COMP ἐγκτίσασθαι]] δοὺς의 내용을 채우는 부정사다.",
-    "background": "차지한다.",
+    "background": "",
     "etymology": "ἐγκτάομαι는 ἐν과 κτάομαι의 '(그곳에) 얻어 가지다'다. PIE *tk(e)h₁-(얻다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -26615,7 +26615,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -26826,7 +26826,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "붙잡아",
     "gloss_en": "to seize",
     "syntax": "[NP [HEAD τοῦτο] [ADJUNCT ἐπιλαβόμενοι]] τοῦτο에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "얻는다.",
+    "background": "",
     "etymology": "ἐπιλαμβάνω는 ἐπί와 λαμβάνω의 '붙잡다'다. epilepsy가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -26838,7 +26838,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "할 것입니다",
     "gloss_en": "to make",
     "syntax": "[TP [VP ποιήσουσι]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -26894,7 +26894,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "시키는 (것)",
     "gloss_en": "to direct",
     "syntax": "[TP [VP ἐξηγέηται]] 이 절의 정동사다.",
-    "background": "지시한다.",
+    "background": "",
     "etymology": "ἐξηγέομαι는 ἐκ와 ἡγέομαι의 '이끌어 시키다'다. exegesis가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -27034,7 +27034,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하는 것을,",
     "gloss_en": "to make",
     "syntax": "[XP [ADJUNCT ποιεῦντα] [HEAD παῦσον]] παῦσον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -27192,7 +27192,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "손에 넣으면,",
     "gloss_en": "to get hold of",
     "syntax": "[TP [VP περιλάβῃς]] 이 절의 정동사다.",
-    "background": "붙잡는다.",
+    "background": "",
     "etymology": "περιλαμβάνω는 περί와 λαμβάνω의 '손에 넣다'다(Beekes, EDG)."
    },
    {
@@ -27204,7 +27204,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하소서",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD παῦσον] [COMP ποιέειν]] παῦσον의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -27300,7 +27300,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "saying",
     "syntax": "[XP [ADJUNCT λέγων] [HEAD ἔπειθε]] ἔπειθε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -27425,7 +27425,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어날.",
     "gloss_en": "to happen",
     "syntax": "[VP [HEAD μέλλον] [COMP γίνεσθαι]] μέλλον의 내용을 채우는 부정사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -27459,7 +27459,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "having sent",
     "syntax": "[XP [ADJUNCT πέμψας] [HEAD ἔλεγε]] ἔλεγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -27537,7 +27537,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -27604,7 +27604,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다.",
     "gloss_en": "says",
     "syntax": "[TP [VP λέγει]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -27717,7 +27717,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD εὑρίσκω] [COMP εἶναι]] εὑρίσκω의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -27839,7 +27839,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "안다",
     "gloss_en": "I know",
     "syntax": "[TP [VP οἶδα]] 이 절의 정동사다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "οἶδα는 '알다'다. PIE *weyd-(보다)에서 왔다. wit, video가 동계다(Beekes, EDG)."
    },
    {
@@ -28015,7 +28015,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "상의하게.\"",
     "gloss_en": "to communicate",
     "syntax": "[TP [VP ὑπερθέωμαι]] 이 절의 정동사다.",
-    "background": "의논한다.",
+    "background": "",
     "etymology": "ὑπερτίθεμαι는 ὑπέρ와 τίθημι의 '내어놓고 상의하다'다. PIE *dʰeh₁-(놓다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -28161,7 +28161,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되는 것을,",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD ποιεύμενος] [COMP γενέσθαι]] ποιεύμενος의 내용을 채우는 부정사다.",
-    "background": "그렇게 된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -28173,7 +28173,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔다",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκετο]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "전치사 ἀπό와 어근 *ik-('도달하다')의 합성어로, PIE 재구형 차원에서 이동과 도달을 뜻하는 어근에 기초한다. 구체적인 음운 변화 과정에서 전치사와의 결합에 따른 모음 연장과 중복사 어간의 변형을 겪었다. Chantraine(DELG)은 이 동사가 호메로스 시문학에서 공간적 도달을 표현하는 가장 대표적인 시적 어휘 중 하나라고 논한다. 현대 그리스어에서는 직접적인 형태 대신 파생형들이 이동 동사의 자리를 대체하여 쓰이고 있다."
    },
    {
@@ -28258,7 +28258,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -28672,7 +28672,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알고 있어",
     "gloss_en": "to decide, recognize",
     "syntax": "[XP [ADJUNCT ἐγνωκὼς] [HEAD ἐπεζήτησα]] ἐπεζήτησα에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "γιγνώσκω는 '알아보다'다. gnostic, know가 동계다. PIE *ǵneh₃-(알다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -28717,7 +28717,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -28873,7 +28873,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갖고 있다",
     "gloss_en": "I keep",
     "syntax": "[TP [VP ἔχω]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -28991,7 +28991,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "네가 하였으니",
     "gloss_en": "have you made",
     "syntax": "[TP [VP ἐποίησας]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -29193,7 +29193,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "따라",
     "gloss_en": "to follow",
     "syntax": "[XP [ADJUNCT ἑπόμενος] [HEAD ἔχε]] ἔχε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "ἕπομαι는 '따르다'다. sequence, social이 동계다. PIE *sekʷ-(따르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -29227,7 +29227,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지녀라",
     "gloss_en": "take",
     "syntax": "[TP [VP ἔχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -29283,7 +29283,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진,",
     "gloss_en": "I keep",
     "syntax": "[TP [VP ἔχω]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -29328,7 +29328,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "while being",
     "syntax": "[XP [ADJUNCT ἐὼν] [HEAD ἔχε]] ἔχε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -29390,7 +29390,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하고,",
     "gloss_en": "having said",
     "syntax": "[XP [ADJUNCT εἴπας] [HEAD ἀπήλαυνε]] ἀπήλαυνε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -29413,7 +29413,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "임명하여",
     "gloss_en": "having placed",
     "syntax": "[XP [ADJUNCT καταστήσας] [HEAD ἀπήλαυνε]] ἀπήλαυνε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "임명한다.",
+    "background": "",
     "etymology": "καθίστημι는 κατά와 ἵστημι의 '바로 세우다, 정비하다'다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -29480,7 +29480,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD καταστήσας] [COMP εἶναι]] καταστήσας의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -29503,7 +29503,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "떠나갔다",
     "gloss_en": "marched back",
     "syntax": "[TP [VP ἀπήλαυνε]] 이 절의 정동사다.",
-    "background": "떠난다.",
+    "background": "",
     "etymology": "ἀπελαύνω는 ἀπό와 ἐλαύνω의 '떠나가다'다(Beekes, EDG)."
    },
    {
@@ -29593,7 +29593,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "임명하여",
     "gloss_en": "to mark out",
     "syntax": "[XP [ADJUNCT ἀποδέξας] [HEAD ἀπήλαυνε]] ἀπήλαυνε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "임명한다.",
+    "background": "",
     "etymology": "ἀποδείκνυμι는 ἀπό와 δείκνυμι의 '임명하다'다. apodictic이 여기서 온다. PIE *deiḱ-(가리키다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -29616,7 +29616,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἀποδέξας] [COMP εἶναι]] ἀποδέξας의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -29727,7 +29727,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되어 있던 (그를)",
     "gloss_en": "that had come",
     "syntax": "[NP [HEAD πατέρα] [ADJUNCT γενόμενον]] πατέρα에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "페르시아의 왕이다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -30064,7 +30064,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "앉아",
     "gloss_en": "to sit",
     "syntax": "[XP [ADJUNCT ἵζων] [HEAD ἐνέτεινε]] ἐνέτεινε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "앉는다.",
+    "background": "",
     "etymology": "ἵζω는 '앉다'다. sit이 동계다. PIE *sed-(앉다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -30139,7 +30139,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "임명했다",
     "gloss_en": "to appoint",
     "syntax": "[TP [VP ἀπέδεξε]] 이 절의 정동사다.",
-    "background": "임명한다.",
+    "background": "",
     "etymology": "ἀποδείκνυμι는 ἀπό와 δείκνυμι의 '임명하다'다. apodictic이 여기서 온다. PIE *deiḱ-(가리키다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -30162,7 +30162,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἀπέδεξε] [COMP εἶναι]] ἀπέδεξε의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -30286,7 +30286,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명하고",
     "gloss_en": "having instructed",
     "syntax": "[XP [ADJUNCT ἐντειλάμενός] [HEAD ἀπέδεξε]] ἀπέδεξε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "명령한다.",
+    "background": "",
     "etymology": "ἐντέλλομαι는 ἐν과 τέλλω의 '명하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -30343,7 +30343,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "앉아",
     "gloss_en": "to set sitting",
     "syntax": "[XP [ADJUNCT κατίζων] [HEAD δικάζει]] δικάζει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "앉는다.",
+    "background": "",
     "etymology": "κατίζω는 κατά와 ἵζω의 '앉히다'다. sit이 동계다. PIE *sed-(앉다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -30517,7 +30517,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되어",
     "gloss_en": "having lived",
     "syntax": "[XP [ADJUNCT γενόμενος] [HEAD εἷλε]] εἷλε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -30584,7 +30584,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령했고",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다, 고르다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -30618,7 +30618,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령했고",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다, 고르다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -30707,7 +30707,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령했고",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다, 고르다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -30741,7 +30741,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받아",
     "gloss_en": "having taken",
     "syntax": "[XP [ADJUNCT λαβὼν] [HEAD εἷλε]] εἷλε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "받는다.",
+    "background": "",
     "etymology": "λαμβάνω는 '받다, 쥐다'다. PIE *sleh₂gʷ-(붙잡다)에서 왔다. epilepsy가 동계다(Beekes, EDG)."
    },
    {
@@ -30797,7 +30797,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령했다",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다, 고르다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -30981,7 +30981,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "싸웠고",
     "gloss_en": "to fight",
     "syntax": "[TP [VP ἐμαχέσαντο]] 이 절의 정동사다.",
-    "background": "싸운다.",
+    "background": "",
     "etymology": "μάχομαι는 '싸우다'다. -machy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -31083,7 +31083,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살아남은 이들에게",
     "gloss_en": "to survive",
     "syntax": "[XP [ADJUNCT περιεοῦσι] [HEAD ἐπιστᾶσι]] ἐπιστᾶσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "살아남는다.",
+    "background": "",
     "etymology": "περίειμι는 περί와 εἰμί의 '살아남다'다. PIE *h₁es-(있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -31268,7 +31268,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "다스리다가",
     "gloss_en": "to begin",
     "syntax": "[XP [ADJUNCT ἄρχων] [HEAD τελευτᾷ]] τελευτᾷ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "총독이다.",
+    "background": "",
     "etymology": "ἄρχω는 '다스리다'다. archaic, monarch가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -31493,7 +31493,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "해쳤다고",
     "gloss_en": "to harm, plunder",
     "syntax": "[VP [HEAD αἰτιώμενος] [COMP σίνασθαι]] αἰτιώμενος의 내용을 채우는 부정사다.",
-    "background": "약탈한다.",
+    "background": "",
     "etymology": "σίνομαι는 '해치다, 약탈하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -31723,7 +31723,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였고,",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -31846,7 +31846,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생기기",
     "gloss_en": "to happen",
     "syntax": "[VP [HEAD ἤρχετο] [COMP γίνεσθαι]] ἤρχετο의 내용을 채우는 부정사다.",
-    "background": "생긴다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -32190,7 +32190,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였다",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -32575,7 +32575,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿자",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -32664,7 +32664,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보니",
     "gloss_en": "to see",
     "syntax": "[TP [VP ὥρων]] 이 절의 정동사다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "ὁράω는 '보다'다. panorama가 여기서 온다. PIE *wer-(살피다)에서 왔다. ware가 동계다(Beekes, EDG)."
    },
    {
@@ -32732,7 +32732,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "claimed",
     "syntax": "[TP [VP ἔφασαν]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -32801,7 +32801,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하면서",
     "gloss_en": "to make",
     "syntax": "[XP [ADJUNCT ποιεῦντες] [HEAD διεξιόντες]] διεξιόντες에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -32846,7 +32846,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지나가며",
     "gloss_en": "to go through",
     "syntax": "[XP [ADJUNCT διεξιόντες] [HEAD ἀπεγράφοντο]] ἀπεγράφοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "지나간다.",
+    "background": "",
     "etymology": "διέξειμι는 διά, ἐξ, εἶμι의 '지나가다'다. PIE *h₁ey-(가다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -33166,7 +33166,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "발견하고",
     "gloss_en": "having found",
     "syntax": "[XP [ADJUNCT εὑρόντες] [HEAD ἀπέδεξαν]] ἀπέδεξαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "찾아낸다.",
+    "background": "",
     "etymology": "εὑρίσκω는 '찾다, 얻다'다. eureka가 여기서 온다. PIE *werh₁-(찾다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -33267,7 +33267,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "열고",
     "gloss_en": "having had made",
     "syntax": "[XP [ADJUNCT ποιησάμενοι] [HEAD ἀπέδεξαν]] ἀπέδεξαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -33404,7 +33404,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여긴다고",
     "gloss_en": "to seem",
     "syntax": "[VP [HEAD ἔφασαν] [COMP δοκέειν]] ἔφασαν의 내용을 채우는 부정사다.",
-    "background": "여긴다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -33427,7 +33427,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "claimed",
     "syntax": "[TP [VP ἔφασαν]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -33639,7 +33639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했다",
     "gloss_en": "to arrange, impose",
     "syntax": "[TP [VP ἔταξαν]] 이 절의 정동사다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "τάσσω는 '배열하다, 정하다'다. tactic, syntax가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -33651,7 +33651,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "복종하도록.",
     "gloss_en": "believe",
     "syntax": "[VP [HEAD ἔταξαν] [COMP πείθεσθαι]] ἔταξαν의 내용을 채우는 부정사다.",
-    "background": "복종한다.",
+    "background": "",
     "etymology": "πείθομαι는 '따르다, 믿다'다. PIE *bʰeidʰ-(믿다)에서 왔다. faith가 동계다(Beekes, EDG)."
    }
   ]
@@ -33836,7 +33836,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생기기",
     "gloss_en": "to happen",
     "syntax": "[VP [HEAD ἤρχετο] [COMP γίνεσθαι]] ἤρχετο의 내용을 채우는 부정사다.",
-    "background": "생긴다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -33892,7 +33892,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "달아났으니",
     "gloss_en": "to shun",
     "syntax": "[TP [VP ἔφυγον]] 이 절의 정동사다.",
-    "background": "달아난다.",
+    "background": "",
     "etymology": "φεύγω는 '달아나다, 추방되다'다. fugitive가 동계다. PIE *bʰewg-(달아나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -33993,7 +33993,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿았다",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "닿는다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -34156,7 +34156,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~고",
     "gloss_en": "while being",
     "syntax": "[CP [C ἐὼν]] 앞 내용과 이어 주는 접속 성분이다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -34334,7 +34334,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였고",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -34413,7 +34413,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이",
     "gloss_en": "while being",
     "syntax": "[XP [ADJUNCT ἐὼν] [HEAD ἐτύγχανε]] ἐτύγχανε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -34480,7 +34480,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왔다",
     "gloss_en": "came",
     "syntax": "[TP [VP ἦλθον]] 이 절의 정동사다.",
-    "background": "찾아간다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -34514,7 +34514,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Νάξιοι] [ADJUNCT ἐόντες]] Νάξιοι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -34632,7 +34632,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청했으니",
     "gloss_en": "were asking",
     "syntax": "[TP [VP ἐδέοντο]] 이 절의 정동사다.",
-    "background": "부탁한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -34699,7 +34699,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "줄 수 있을지",
     "gloss_en": "to provide",
     "syntax": "[TP [VP παράσχοι]] 이 절의 정동사다.",
-    "background": "제공한다.",
+    "background": "",
     "etymology": "παρέχω는 παρά와 ἔχω의 '제공하다'다(Beekes, EDG)."
    },
    {
@@ -35057,7 +35057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "내놓았다.",
     "gloss_en": "to put to",
     "syntax": "[TP [VP προσέφερε]] 이 절의 정동사다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "προσφέρω는 πρός와 φέρω의 '(말을) 꺼내 놓다'다. PIE *bʰer-에서 왔다(Beekes, EDG)."
    }
   ]
@@ -35130,7 +35130,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다",
     "gloss_en": "I am",
     "syntax": "[TP [VP εἰμι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -35153,7 +35153,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "제공하기를",
     "gloss_en": "to provide, supply",
     "syntax": "[VP [HEAD φερέγγυός] [COMP παρασχεῖν]] φερέγγυός의 내용을 채우는 부정사다.",
-    "background": "병력이다.",
+    "background": "",
     "etymology": "παρέχω는 παρά와 ἔχω의 '제공하다'다(Beekes, EDG)."
    },
    {
@@ -35243,7 +35243,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진 (이들)",
     "gloss_en": "of those holding, dwelling in",
     "syntax": "[XP [HEAD κατάγειν] [DP ἐχόντων]] κατάγειν에 걸리는 속격이다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -35322,7 +35322,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD πυνθάνομαι] [COMP εἶναι]] πυνθάνομαι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -35423,7 +35423,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "기울여.",
     "gloss_en": "making a wonder",
     "syntax": "[XP [ADJUNCT ποιεύμενος] [HEAD μηχανήσομαι]] μηχανήσομαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    }
   ]
@@ -35509,7 +35509,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이",
     "gloss_en": "while being",
     "syntax": "[XP [ADJUNCT ἐὼν] [HEAD τυγχάνει]] τυγχάνει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -35598,7 +35598,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -35776,7 +35776,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가지고",
     "gloss_en": "being as he was",
     "syntax": "[XP [ADJUNCT ἔχων] [HEAD ἐστὶ]] ἐστὶ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -35876,7 +35876,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생각한다",
     "gloss_en": "I think",
     "syntax": "[TP [VP δοκέω]] 이 절의 정동사다.",
-    "background": "생각한다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -35910,7 +35910,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "해 주리라고",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD δοκέω] [COMP ποιήσειν]] δοκέω의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -36098,7 +36098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약속하라고",
     "gloss_en": "to promise",
     "syntax": "[VP [HEAD ἐκέλευον] [COMP ὑπίσχεσθαι]] ἐκέλευον의 내용을 채우는 부정사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "ὑπισχνέομαι는 ὑπό와 ἔχω의 '약속하다'다(Beekes, EDG)."
    },
    {
@@ -36233,7 +36233,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "품고,",
     "gloss_en": "having",
     "syntax": "[XP [ADJUNCT ἔχοντες] [HEAD ἐκέλευον]] ἐκέλευον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -36312,7 +36312,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "할 것이라고",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD ἐλπίδας] [COMP ποιήσειν]] ἐλπίδας의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -36545,7 +36545,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였다",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -36585,7 +36585,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿아",
     "gloss_en": "having arrived",
     "syntax": "[XP [ADJUNCT ἀπικόμενος] [HEAD λέγει]] λέγει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -36663,7 +36663,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "says",
     "syntax": "[TP [VP λέγει]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -36730,7 +36730,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~라고",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -37157,7 +37157,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하시면",
     "gloss_en": "to make",
     "syntax": "[NP [HEAD τοι] [ADJUNCT ποιήσαντι]] τοι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -37191,7 +37191,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있습니다",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -37403,7 +37403,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다·",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστί]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -37700,7 +37700,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "치실 것입니다",
     "gloss_en": "to attack",
     "syntax": "[TP [VP ἐπιθήσεαι]] 이 절의 정동사다.",
-    "background": "공격한다.",
+    "background": "",
     "etymology": "ἐπιτίθεμαι는 ἐπί와 τίθημι의 '공격하다'다. PIE *dʰeh₁-(놓다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -37844,7 +37844,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령할 수 있는.",
     "gloss_en": "to take",
     "syntax": "[VP [HEAD εὐπετέι] [COMP αἱρεθῆναι]] εὐπετέι의 내용을 채우는 부정사다.",
-    "background": "함락한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -38130,7 +38130,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "권하시오",
     "gloss_en": "to advise",
     "syntax": "[TP [VP παραινέεις]] 이 절의 정동사다.",
-    "background": "조언한다.",
+    "background": "",
     "etymology": "παραινέω는 παρά와 αἰνέω의 '권고하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -38285,7 +38285,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있을 것이오",
     "gloss_en": "will be",
     "syntax": "[TP [VP ἔσονται]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -38408,7 +38408,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이",
     "gloss_en": "to happen",
     "syntax": "[VP [HEAD δεῖ] [COMP γίνεσθαι]] δεῖ의 내용을 채우는 부정사다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    }
   ]
@@ -38492,7 +38492,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고,",
     "gloss_en": "he heard",
     "syntax": "[TP [VP ἤκουσε]] 이 절의 정동사다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
    {
@@ -38515,7 +38515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~하며",
     "gloss_en": "while being",
     "syntax": "[XP [ADJUNCT ἐὼν] [HEAD ἀπήιε]] ἀπήιε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -38527,7 +38527,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "떠나갔다",
     "gloss_en": "to go away",
     "syntax": "[TP [VP ἀπήιε]] 이 절의 정동사다.",
-    "background": "떠난다.",
+    "background": "",
     "etymology": "ἄπειμι는 ἀπό와 εἶμι의 '물러가다'다. exit가 동계다. PIE *h₁ei-(가다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -38616,7 +38616,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내",
     "gloss_en": "to send",
     "syntax": "[XP [ADJUNCT πέμψαντι] [HEAD ὑπερθέντι]] ὑπερθέντι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "사람을 보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -38773,7 +38773,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었으니,",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "동의한다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -38973,7 +38973,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "임명했다",
     "gloss_en": "to appoint",
     "syntax": "[TP [VP ἀπέδεξε]] 이 절의 정동사다.",
-    "background": "임명한다.",
+    "background": "",
     "etymology": "ἀποδείκνυμι는 ἀπό와 δείκνυμι의 '임명하다'다. apodictic이 여기서 온다. PIE *deiḱ-(가리키다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -39194,7 +39194,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~라면",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -39295,7 +39295,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "품고",
     "gloss_en": "having gained",
     "syntax": "[XP [ADJUNCT σχὼν] [HEAD ἡρμόσατο]] ἡρμόσατο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -39352,7 +39352,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "임명하고",
     "gloss_en": "to mark out",
     "syntax": "[XP [ADJUNCT ἀποδέξας] [HEAD ἀπέστειλε]] ἀπέστειλε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "임명한다.",
+    "background": "",
     "etymology": "ἀποδείκνυμι는 ἀπό와 δείκνυμι의 '임명하다'다. apodictic이 여기서 온다. PIE *deiḱ-(가리키다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -39408,7 +39408,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈다",
     "gloss_en": "to send off",
     "syntax": "[TP [VP ἀπέστειλε]] 이 절의 정동사다.",
-    "background": "파견한다.",
+    "background": "",
     "etymology": "ἀποστέλλω는 ἀπό와 στέλλω의 '파견하다'다. apostle이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -39669,7 +39669,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "항해했다",
     "gloss_en": "to sail",
     "syntax": "[TP [VP ἔπλεε]] 이 절의 정동사다.",
-    "background": "항해한다.",
+    "background": "",
     "etymology": "πλέω는 '배를 타고 가다'다. PIE *plew-(헤엄치다)에서 왔다. float, fleet이 동계다(Beekes, EDG)."
    },
    {
@@ -39770,7 +39770,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "대었다",
     "gloss_en": "got",
     "syntax": "[TP [VP ἔσχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -40056,7 +40056,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일이.",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD συνηνείχθη] [COMP γενέσθαι]] συνηνείχθη의 내용을 채우는 부정사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -40258,7 +40258,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겨",
     "gloss_en": "having built",
     "syntax": "[XP [ADJUNCT ποιησάμενος] [HEAD ἐκέλευσε]] ἐκέλευσε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -40270,7 +40270,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했다",
     "gloss_en": "commanded",
     "syntax": "[TP [VP ἐκέλευσε]] 이 절의 정동사다.",
-    "background": "명령한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -40393,7 +40393,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였던",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -40916,7 +40916,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청한 (것),",
     "gloss_en": "was begging",
     "syntax": "[TP [VP ἐδέετο]] 이 절의 정동사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -40963,7 +40963,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알고",
     "gloss_en": "having learned",
     "syntax": "[XP [ADJUNCT πυθόμενος] [HEAD ἐποιήσατο]] ἐποιήσατο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "소식을 듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -41008,7 +41008,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겼고",
     "gloss_en": "had made",
     "syntax": "[TP [VP ἐποιήσατο]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -41115,7 +41115,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -41204,7 +41204,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "상관이오?",
     "gloss_en": "it is",
     "syntax": "[TP [VP ἐστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -41238,7 +41238,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "to send off",
     "syntax": "[TP [VP ἀπέστειλε]] 이 절의 정동사다.",
-    "background": "파견한다.",
+    "background": "",
     "etymology": "ἀποστέλλω는 ἀπό와 στέλλω의 '파견하다'다. apostle이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -41340,7 +41340,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명하는?",
     "gloss_en": "urge",
     "syntax": "[TP [VP κελεύω]] 이 절의 정동사다.",
-    "background": "지시한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -41397,7 +41397,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -41510,7 +41510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈다",
     "gloss_en": "was sending",
     "syntax": "[TP [VP ἔπεμπε]] 이 절의 정동사다.",
-    "background": "사람을 보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -42216,7 +42216,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너",
     "gloss_en": "to cross over",
     "syntax": "[TP [VP διέβαλον]] 이 절의 정동사다.",
-    "background": "바다를 건넌다.",
+    "background": "",
     "etymology": "διαβάλλω는 διά와 βάλλω의 '건너다'다. PIE *gʷelh₁-(던지다)에서 왔다. devil이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -42446,7 +42446,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가지고",
     "gloss_en": "having",
     "syntax": "[NP [HEAD Πέρσαι] [ADJUNCT ἔχοντες]] Πέρσαι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -43427,7 +43427,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "반란하라고",
     "gloss_en": "to revolt",
     "syntax": "[VP [HEAD σημαίνοντα] [COMP ἀπίστασθαι]] σημαίνοντα의 내용을 채우는 부정사다.",
-    "background": "반란을 일으킨다.",
+    "background": "",
     "etymology": "ἀφίστημι는 ἀπό와 ἵστημι의 '떨어져 나오다'다. apostasy가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -43511,7 +43511,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "wishing",
     "syntax": "[NP [HEAD Ἱστιαῖος] [ADJUNCT βουλόμενος]] Ἱστιαῖος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -43557,7 +43557,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "반란하라고",
     "gloss_en": "to revolt",
     "syntax": "[VP [HEAD σημῆναι] [COMP ἀποστῆναι]] σημῆναι의 내용을 채우는 부정사다.",
-    "background": "반란을 일으킨다.",
+    "background": "",
     "etymology": "ἀφίστημι는 ἀπό와 ἵστημι의 '떨어져 나오다'다. apostasy가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -43602,7 +43602,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "없었으니",
     "gloss_en": "kept",
     "syntax": "[TP [VP εἶχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -43896,7 +43896,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "떠나보냈다",
     "gloss_en": "sent off",
     "syntax": "[TP [VP ἀπέπεμπε]] 이 절의 정동사다.",
-    "background": "사람을 보낸다.",
+    "background": "",
     "etymology": "ἀποπέμπω는 ἀπό와 πέμπω의 '내보내다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -43930,7 +43930,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "당부하여",
     "gloss_en": "having instructed",
     "syntax": "[XP [ADJUNCT ἐντειλάμενος] [HEAD ἀπέπεμπε]] ἀπέπεμπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "지시한다.",
+    "background": "",
     "etymology": "ἐντέλλομαι는 ἐν과 τέλλω의 '명하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -44008,7 +44008,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿으면",
     "gloss_en": "to arrive",
     "syntax": "[TP [VP ἀπίκηται]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -44042,7 +44042,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명하라고",
     "gloss_en": "ordered",
     "syntax": "[VP [HEAD ἐντειλάμενος] [COMP κελεύειν]] ἐντειλάμενος의 내용을 채우는 부정사다.",
-    "background": "명령한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -44317,7 +44317,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "했다",
     "gloss_en": "carried out",
     "syntax": "[TP [VP ἐποίεε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -44340,7 +44340,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여기며",
     "gloss_en": "making a wonder",
     "syntax": "[XP [ADJUNCT ποιεύμενος] [HEAD ἐποίεε]] ἐποίεε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -44474,7 +44474,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가졌으니",
     "gloss_en": "kept",
     "syntax": "[TP [VP εἶχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -44642,7 +44642,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갈 것이라고",
     "gloss_en": "to come",
     "syntax": "[VP [HEAD ἐλογίζετο] [COMP ἥξειν]] ἐλογίζετο의 내용을 채우는 부정사다.",
-    "background": "돌아간다.",
+    "background": "",
     "etymology": "ἥκω는 '와 있다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -44739,7 +44739,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "떠나보냈다",
     "gloss_en": "sent off",
     "syntax": "[TP [VP ἀπέπεμπε]] 이 절의 정동사다.",
-    "background": "사람을 보낸다.",
+    "background": "",
     "etymology": "ἀποπέμπω는 ἀπό와 πέμπω의 '내보내다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -45171,7 +45171,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "반란하라고·",
     "gloss_en": "to revolt",
     "syntax": "[VP [HEAD κελεύοντες] [COMP ἀπίστασθαι]] κελεύοντες의 내용을 채우는 부정사다.",
-    "background": "반란을 일으킨다.",
+    "background": "",
     "etymology": "ἀφίστημι는 ἀπό와 ἵστημι의 '떨어져 나오다'다. apostasy가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -45395,7 +45395,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "다스리던",
     "gloss_en": "was ruling",
     "syntax": "[TP [VP ἦρχε]] 이 절의 정동사다.",
-    "background": "다스린다.",
+    "background": "",
     "etymology": "ἄρχω는 '다스리다'다. archaic, monarch가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -45530,7 +45530,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하라고",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD συνεβούλευε] [COMP ποιέειν]] συνεβούλευε의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -45586,7 +45586,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "될 것.",
     "gloss_en": "will be",
     "syntax": "[TP [VP ἔσονται]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    }
   ]
@@ -45648,7 +45648,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔφη]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -45660,7 +45660,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "saying",
     "syntax": "[XP [ADJUNCT λέγων] [HEAD ἔφη]] ἔφη에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -45774,7 +45774,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~하다는 것을",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐοῦσαν] [HEAD ἐπίστασθαι]] ἐπίστασθαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -45997,7 +45997,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가졌다",
     "gloss_en": "kept",
     "syntax": "[TP [VP εἶχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -46098,7 +46098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가질 것이며",
     "gloss_en": "to hold",
     "syntax": "[VP [HEAD ἐλπίδας] [COMP ἕξειν]] ἐλπίδας의 내용을 채우는 부정사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -46132,7 +46132,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓸 것이고",
     "gloss_en": "to engage in",
     "syntax": "[VP [HEAD ἕξειν] [COMP χρᾶσθαι]] ἕξειν의 내용을 채우는 부정사다.",
-    "background": "사용한다.",
+    "background": "",
     "etymology": "χράομαι는 '쓰다'다. PIE *ǵʰer-(바라다)에 잇는다. chresto-가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -46250,7 +46250,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -46451,7 +46451,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겼으나",
     "gloss_en": "seemed",
     "syntax": "[TP [VP ἐδόκεε]] 이 절의 정동사다.",
-    "background": "여긴다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -46485,7 +46485,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "반란하기로,",
     "gloss_en": "to revolt",
     "syntax": "[VP [HEAD ἐδόκεε] [COMP ἀπίστασθαι]] ἐδόκεε의 내용을 채우는 부정사다.",
-    "background": "반란한다.",
+    "background": "",
     "etymology": "ἀφίστημι는 ἀπό와 ἵστημι의 '떨어져 나오다'다. apostasy가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -46530,7 +46530,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "항해해 가",
     "gloss_en": "to sail",
     "syntax": "[XP [ADJUNCT πλώσαντα] [HEAD συλλαμβάνειν]] συλλαμβάνειν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "배를 타고 간다.",
+    "background": "",
     "etymology": "πλέω는 '배를 타고 가다'다. PIE *plew-(헤엄치다)에서 왔다. float, fleet이 동계다(Beekes, EDG)."
    },
    {
@@ -46653,7 +46653,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD στρατόπεδον] [ADJUNCT ἐὸν]] στρατόπεδον에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -46676,7 +46676,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "붙잡기를",
     "gloss_en": "to seize",
     "syntax": "[VP [HEAD ἀπίστασθαι] [COMP συλλαμβάνειν]] ἀπίστασθαι의 내용을 채우는 부정사다.",
-    "background": "붙잡는다.",
+    "background": "",
     "etymology": "συλλαμβάνω는 σύν과 λαμβάνω의 '붙잡다'다. syllable이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -46688,7 +46688,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "꾀하도록",
     "gloss_en": "to try",
     "syntax": "[VP [HEAD συλλαμβάνειν] [COMP πειρᾶσθαι]] συλλαμβάνειν의 내용을 채우는 부정사다.",
-    "background": "시도한다.",
+    "background": "",
     "etymology": "πειράομαι는 πεῖρα의 '시도하다'다. pirate, empirical이 여기서 온다. PIE *per-(시도하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -47228,7 +47228,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "꾀하며.",
     "gloss_en": "to contrive",
     "syntax": "[XP [ADJUNCT μηχανώμενος] [HEAD ἀπεστήκεε]] ἀπεστήκεε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "꾀한다.",
+    "background": "",
     "etymology": "μηχανάομαι는 μηχανή의 '꾀를 내다'다. machine이 여기서 온다(Beekes, EDG)."
    }
   ]
@@ -47335,7 +47335,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세웠으니",
     "gloss_en": "carried out",
     "syntax": "[TP [VP ἐποίεε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -47546,7 +47546,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "했으니,",
     "gloss_en": "carried out",
     "syntax": "[TP [VP ἐποίεε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -47636,7 +47636,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "붙잡았던",
     "gloss_en": "did not grasp",
     "syntax": "[TP [VP ἔλαβε]] 이 절의 정동사다.",
-    "background": "붙잡는다.",
+    "background": "",
     "etymology": "λαμβάνω는 '받다, 쥐다'다. PIE *sleh₂gʷ-(붙잡다)에서 왔다. epilepsy가 동계다(Beekes, EDG)."
    },
    {
@@ -47770,7 +47770,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "wishing",
     "syntax": "[XP [ADJUNCT βουλόμενος] [HEAD ἐξεδίδου]] ἐξεδίδου에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -47782,7 +47782,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하기를",
     "gloss_en": "to make",
     "syntax": "[VP [HEAD βουλόμενος] [COMP ποιέεσθαι]] βουλόμενος의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -47816,7 +47816,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "넘겨 주었으니,",
     "gloss_en": "was giving up",
     "syntax": "[TP [VP ἐξεδίδου]] 이 절의 정동사다.",
-    "background": "넘겨준다.",
+    "background": "",
     "etymology": "ἐκδίδωμι는 ἐκ과 δίδωμι의 '내어주다'다. donation이 동계다(Beekes, EDG)."
    },
    {
@@ -47872,7 +47872,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "넘겨주며,",
     "gloss_en": "to hand over",
     "syntax": "[XP [ADJUNCT παραδιδούς] [HEAD ἐξεδίδου]] ἐξεδίδου에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "넘겨준다.",
+    "background": "",
     "etymology": "παραδίδωμι는 παρά와 δίδωμι의 '넘겨주다'다. tradition과 같은 구성이다(Beekes, EDG)."
    },
    {
@@ -47895,7 +47895,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이던",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -48410,7 +48410,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명하여",
     "gloss_en": "having commanded",
     "syntax": "[XP [ADJUNCT κελεύσας] [HEAD ἐγίνετο]] ἐγίνετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "지시한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -48511,7 +48511,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되어 갔다·",
     "gloss_en": "came to be",
     "syntax": "[TP [VP ἐγίνετο]] 이 절의 정동사다.",
-    "background": "건너간다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -48601,7 +48601,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "찾아내는 것이.",
     "gloss_en": "to invent",
     "syntax": "[VP [HEAD ἔδεε] [COMP ἐξευρεθῆναι]] ἔδεε의 내용을 채우는 부정사다.",
-    "background": "찾아낸다.",
+    "background": "",
     "etymology": "ἐξευρίσκω는 ἐκ과 εὑρίσκω의 '찾아내다'다. eureka가 동계다(Beekes, EDG)."
    }
   ]
@@ -48719,7 +48719,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "다스리던 것이",
     "gloss_en": "to be king",
     "syntax": "[TP [VP ἐβασίλευε]] 이 절의 정동사다.",
-    "background": "다스린다.",
+    "background": "",
     "etymology": "βασιλεύω는 βασιλεύς의 '왕이 되다'다. basilica가 동계다. 그리스 이전 말로 본다(Beekes, EDG)."
    },
    {
@@ -48798,7 +48798,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가지고 있었으니",
     "gloss_en": "kept",
     "syntax": "[TP [VP εἶχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -48865,7 +48865,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "얻은",
     "gloss_en": "having gained",
     "syntax": "[NP [HEAD Κλεομένης] [ADJUNCT σχὼν]] Κλεομένης에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "왕위에 오른다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -48932,7 +48932,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진",
     "gloss_en": "while having",
     "syntax": "[NP [HEAD Ἀναξανδρίδῃ] [ADJUNCT ἔχοντι]] Ἀναξανδρίδῃ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -48999,7 +48999,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인데",
     "gloss_en": "there being",
     "syntax": "[NP [HEAD οἱ] [ADJUNCT ἐούσης]] οἱ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -49117,7 +49117,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이자,",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντος] [HEAD εἶπαν]] εἶπαν에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -49151,7 +49151,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "to say",
     "syntax": "[TP [VP εἶπαν]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -49163,7 +49163,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불러",
     "gloss_en": "to summon",
     "syntax": "[XP [ADJUNCT ἐπικαλεσάμενοι] [HEAD εἶπαν]] εἶπαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "불러들인다.",
+    "background": "",
     "etymology": "ἐπικαλέω는 ἐπί와 καλέω의 '불러들이다'다. call과의 관계는 확실하지 않다. PIE *kelh₁-(부르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -49286,7 +49286,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -49353,7 +49353,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되는 것은",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD περιοπτέον] [COMP γενέσθαι]] περιοπτέον의 내용을 채우는 부정사다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -49420,7 +49420,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진",
     "gloss_en": "you hold",
     "syntax": "[TP [VP ἔχεις]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -49545,7 +49545,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하면",
     "gloss_en": "doing",
     "syntax": "[XP [ADJUNCT ποιέων] [HEAD ἁδήσεις]] ἁδήσεις에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -49613,7 +49613,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "대답했다",
     "gloss_en": "answered",
     "syntax": "[TP [VP ἀμείβετο]] 이 절의 정동사다.",
-    "background": "대답한다.",
+    "background": "",
     "etymology": "ἀμείβω는 '바꾸다, 대답하다'다. amoeba가 여기서 온다. PIE *h₂meygʷ-(바꾸다)에서 왔다. migrate가 동계다(Beekes, EDG)."
    },
    {
@@ -49625,7 +49625,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "saying",
     "syntax": "[XP [ADJUNCT φὰς] [HEAD ἀμείβετο]] ἀμείβετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -49659,7 +49659,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하겠다고,",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD φὰς] [COMP ποιήσειν]] φὰς의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -49715,7 +49715,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "조언하는 것이라고",
     "gloss_en": "to advise",
     "syntax": "[VP [HEAD φὰς] [COMP συμβουλεύειν]] φὰς의 내용을 채우는 부정사다.",
-    "background": "조언한다.",
+    "background": "",
     "etymology": "συμβουλεύω는 σύν과 βουλή의 '조언하다'다(Beekes, EDG)."
    },
    {
@@ -49750,7 +49750,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진",
     "gloss_en": "has",
     "syntax": "[TP [VP ἔχει]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -49773,7 +49773,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD γυναῖκα] [ADJUNCT ἐοῦσαν]] γυναῖκα에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -49970,7 +49970,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "의논한 뒤",
     "gloss_en": "to take counsel",
     "syntax": "[NP [HEAD Ἀναξανδρίδῃ] [ADJUNCT βουλευσάμενοι]] Ἀναξανδρίδῃ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "의논한다.",
+    "background": "",
     "etymology": "βουλεύω는 βουλή의 '의논하여 정하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -50095,7 +50095,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진",
     "gloss_en": "you hold",
     "syntax": "[TP [VP ἔχεις]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -50151,7 +50151,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하시오,",
     "gloss_en": "contrive",
     "syntax": "[TP [VP ποίεε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -50336,7 +50336,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진",
     "gloss_en": "you hold",
     "syntax": "[TP [VP ἔχεις]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -50605,7 +50605,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하자",
     "gloss_en": "to say",
     "syntax": "[XP [ADJUNCT λεγόντων] [HEAD συνεχώρησε]] συνεχώρησε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -50617,7 +50617,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "동의했고",
     "gloss_en": "to agree",
     "syntax": "[TP [VP συνεχώρησε]] 이 절의 정동사다.",
-    "background": "받아들인다.",
+    "background": "",
     "etymology": "συγχωρέω는 σύν과 χωρέω의 '양보하여 응하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -50684,7 +50684,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가지고",
     "gloss_en": "being as he was",
     "syntax": "[XP [ADJUNCT ἔχων] [HEAD οἴκεε]] οἴκεε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -50729,7 +50729,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "꾸렸으니,",
     "gloss_en": "dwelt",
     "syntax": "[TP [VP οἴκεε]] 이 절의 정동사다.",
-    "background": "산다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -50741,7 +50741,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하며",
     "gloss_en": "doing",
     "syntax": "[XP [ADJUNCT ποιέων] [HEAD οἴκεε]] οἴκεε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -50882,7 +50882,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "낳았으니",
     "gloss_en": "bring forth, bear young",
     "syntax": "[TP [VP τίκτει]] 이 절의 정동사다.",
-    "background": "낳는다.",
+    "background": "",
     "etymology": "τίκτω는 '낳다'다. PIE *tek-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -51104,7 +51104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다가",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐοῦσα] [HEAD ἐκύησε]] ἐκύησε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -51190,7 +51190,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진 (상태)를",
     "gloss_en": "holding",
     "syntax": "[XP [ADJUNCT ἔχουσαν] [HEAD ἐφύλαξαν]] ἐφύλαξαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -51302,7 +51302,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고서",
     "gloss_en": "having learned",
     "syntax": "[XP [ADJUNCT πυθόμενοι] [HEAD ὤχλεον]] ὤχλεον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "소식을 듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -51326,7 +51326,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "to say",
     "syntax": "[XP [ADJUNCT φάμενοι] [HEAD ὤχλεον]] ὤχλεον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -51372,7 +51372,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "to wish",
     "syntax": "[NP [HEAD αὐτὴν] [ADJUNCT βουλομένην]] αὐτὴν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -51418,7 +51418,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하자",
     "gloss_en": "to make",
     "syntax": "[NP [HEAD ἔφοροι] [ADJUNCT ποιεύντων]] ἔφοροι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -51717,7 +51717,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "잉태했다",
     "gloss_en": "holds, checks, restrains",
     "syntax": "[TP [VP ἴσχει]] 이 절의 정동사다.",
-    "background": "곧이다.",
+    "background": "",
     "etymology": "ἴσχω는 ἔχω의 중첩형 '갖다'다. PIE *seǵʰ-(쥐다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -51784,7 +51784,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -51829,7 +51829,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "태어났다고.",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD λέγουσι] [COMP γενέσθαι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "태어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -51919,7 +51919,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들어온",
     "gloss_en": "to come on",
     "syntax": "[NP [HEAD γυνή] [ADJUNCT ἐπελθοῦσα]] γυνή에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "들어온다.",
+    "background": "",
     "etymology": "ἐπέρχομαι는 ἐπί와 ἔρχομαι의 '다가오다'다. PIE *h₁ergʷʰ-(가다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -51942,7 +51942,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD γυνή] [ADJUNCT ἐοῦσα]] γυνή에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -52009,7 +52009,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "낳지",
     "gloss_en": "bore",
     "syntax": "[TP [VP ἔτικτε]] 이 절의 정동사다.",
-    "background": "낳는다.",
+    "background": "",
     "etymology": "τίκτω는 '낳다'다. PIE *tek-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -52104,7 +52104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "전하듯,",
     "gloss_en": "is told",
     "syntax": "[TP [VP λέγεται]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -52116,7 +52116,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였고",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -52216,7 +52216,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였고",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -52294,7 +52294,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알고 있었으니",
     "gloss_en": "knew how to",
     "syntax": "[TP [VP ἐπίστατο]] 이 절의 정동사다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "ἐπίσταμαι는 ἐπί와 ἵστημι의 '할 줄 알다'다. epistemology가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -52339,7 +52339,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "차지하리라고",
     "gloss_en": "to hold",
     "syntax": "[VP [HEAD ἐπίστατο] [COMP σχήσων]] ἐπίστατο의 내용을 채우는 부정사다.",
-    "background": "왕위를 잇는다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -52412,7 +52412,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생각하고,",
     "gloss_en": "thinking",
     "syntax": "[XP [ADJUNCT φρονέων] [HEAD ἀξιῶν]] ἀξιῶν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "생각한다.",
+    "background": "",
     "etymology": "φρονέω는 φρήν의 '마음먹다'다. phrenology가 동계다(Beekes, EDG)."
    },
    {
@@ -52468,7 +52468,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽고",
     "gloss_en": "died",
     "syntax": "[TP [VP ἀπέθανε]] 이 절의 정동사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "ἀποθνήσκω는 ἀπό와 θνήσκω(죽다)의 합성어다. PIE *dʰwenh₂-(사라지다)에서 왔다. thanatos가 관련된다(Beekes, EDG)."
    },
    {
@@ -52547,7 +52547,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세웠으니",
     "gloss_en": "to set up",
     "syntax": "[TP [VP ἐστήσαντο]] 이 절의 정동사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "ἵστημι는 '세우다'다. stand, station이 동계다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -52647,7 +52647,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여기며",
     "gloss_en": "making a wonder",
     "syntax": "[XP [ADJUNCT ποιεύμενος] [HEAD βαρέως]] βαρέως에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -52727,7 +52727,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하여",
     "gloss_en": "to ask for",
     "syntax": "[XP [ADJUNCT αἰτήσας] [HEAD ἦγε]] ἦγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "αἰτέω는 '청하다'다. PIE *h₂ey-(주다, 나누다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -52761,7 +52761,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이끌고",
     "gloss_en": "was leading",
     "syntax": "[TP [VP ἦγε]] 이 절의 정동사다.",
-    "background": "이끈다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, act가 동계다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -52907,7 +52907,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갈지,",
     "gloss_en": "may go",
     "syntax": "[TP [VP ἴῃ]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -52930,7 +52930,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하며",
     "gloss_en": "having made",
     "syntax": "[XP [ADJUNCT ποιήσας] [HEAD βαρέως]] βαρέως에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -53009,7 +53009,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "견디며,",
     "gloss_en": "bearing",
     "syntax": "[XP [ADJUNCT φέρων] [HEAD ἀπίει]] ἀπίει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "견딘다.",
+    "background": "",
     "etymology": "φέρω는 '나르다, (길이) 이어지다'다. PIE *bʰer-에서 왔다. bear, transfer가 동계다(Beekes, EDG)."
    },
    {
@@ -53021,7 +53021,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "떠나보냈으니",
     "gloss_en": "to let go",
     "syntax": "[TP [VP ἀπίει]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "ἀπίημι는 ἀπό와 ἵημι의 '내보내다'다(Beekes, EDG)."
    },
    {
@@ -53150,7 +53150,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿아",
     "gloss_en": "having arrived",
     "syntax": "[XP [ADJUNCT ἀπικόμενος] [HEAD οἴκισε]] οἴκισε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -53284,7 +53284,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓겨나",
     "gloss_en": "to drive out",
     "syntax": "[XP [ADJUNCT ἐξελασθεὶς] [HEAD ἀπίκετο]] ἀπίκετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "쫓겨난다.",
+    "background": "",
     "etymology": "ἐξελαύνω는 ἐκ과 ἐλαύνω의 '몰아내다'다. elastic과 동계일 수 있다(Beekes, EDG)."
    },
    {
@@ -53406,7 +53406,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿았다",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκετο]] 이 절의 정동사다.",
-    "background": "닿는다.",
+    "background": "",
     "etymology": "전치사 ἀπό와 어근 *ik-('도달하다')의 합성어로, PIE 재구형 차원에서 이동과 도달을 뜻하는 어근에 기초한다. 구체적인 음운 변화 과정에서 전치사와의 결합에 따른 모음 연장과 중복사 어간의 변형을 겪었다. Chantraine(DELG)은 이 동사가 호메로스 시문학에서 공간적 도달을 표현하는 가장 대표적인 시적 어휘 중 하나라고 논한다. 현대 그리스어에서는 직접적인 형태 대신 파생형들이 이동 동사의 자리를 대체하여 쓰이고 있다."
    },
    {
@@ -53512,7 +53512,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "조언했으니",
     "gloss_en": "advised",
     "syntax": "[TP [VP συνεβούλευσε]] 이 절의 정동사다.",
-    "background": "조언한다.",
+    "background": "",
     "etymology": "συμβουλεύω는 σύν과 βουλή의 '조언하다'다(Beekes, EDG)."
    },
    {
@@ -53624,7 +53624,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며,",
     "gloss_en": "saying",
     "syntax": "[XP [ADJUNCT φὰς] [HEAD συνεβούλευσε]] συνεβούλευσε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -53680,7 +53680,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD φὰς] [COMP εἶναι]] φὰς의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -53759,7 +53759,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고",
     "gloss_en": "having heard",
     "syntax": "[XP [ADJUNCT ἀκούσας] [HEAD οἴχετο]] οἴχετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
    {
@@ -53804,7 +53804,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔으니",
     "gloss_en": "was gone",
     "syntax": "[TP [VP οἴχετο]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "οἴχομαι는 '가 버리다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -53816,7 +53816,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물어보려고",
     "gloss_en": "to consult the oracle",
     "syntax": "[XP [ADJUNCT χρησόμενος] [HEAD οἴχετο]] οἴχετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "χράω는 '신탁을 내리다, 구하다'다. PIE *ǵʰer-(원하다)에 잇기도 한다(Beekes, EDG)."
    },
    {
@@ -53861,7 +53861,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락할",
     "gloss_en": "to take",
     "syntax": "[TP [VP αἱρέει]] 이 절의 정동사다.",
-    "background": "함락한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -53974,7 +53974,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락하리라고.",
     "gloss_en": "to take, to conquer",
     "syntax": "[VP [HEAD χρᾷ] [COMP αἱρήσειν]] χρᾷ의 내용을 채우는 부정사다.",
-    "background": "함락한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -54086,7 +54086,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이끌었던,",
     "gloss_en": "was leading",
     "syntax": "[TP [VP ἦγε]] 이 절의 정동사다.",
-    "background": "이끈다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, act가 동계다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -54098,7 +54098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너갔으니",
     "gloss_en": "to carry, return",
     "syntax": "[TP [VP ἐκομίζετο]] 이 절의 정동사다.",
-    "background": "건너간다.",
+    "background": "",
     "etymology": "κομίζομαι는 '건너가다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -54204,7 +54204,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하듯",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -54405,7 +54405,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되어",
     "gloss_en": "to become",
     "syntax": "[XP [ADJUNCT γενομένους] [HEAD δεηθῆναι]] δεηθῆναι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -54417,7 +54417,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하고",
     "gloss_en": "to bind",
     "syntax": "[VP [HEAD λέγουσι] [COMP δεηθῆναι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 '청하다, 필요로 하다'다. PIE *dews-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -54660,7 +54660,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -54672,7 +54672,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "했다고",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD λέγουσι] [COMP ποιῆσαι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -54794,7 +54794,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "they say",
     "syntax": "[TP [VP φασὶ]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -55072,7 +55072,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "온 것을",
     "gloss_en": "to have arrived",
     "syntax": "[VP [HEAD ἀποδράντα] [COMP ἀπικέσθαι]] ἀποδράντα의 내용을 채우는 부정사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -55257,7 +55257,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다.",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -55402,7 +55402,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있는",
     "gloss_en": "being",
     "syntax": "[NP [HEAD νηὸν] [ADJUNCT ἐόντα]] νηὸν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -55469,7 +55469,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세웠다고",
     "gloss_en": "to found",
     "syntax": "[VP [HEAD λέγουσι] [COMP ἱδρύσασθαι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "ἱδρύω는 ἕζομαι의 '자리 잡게 하다, 세우다'다. sit이 동계다(Beekes, EDG)."
    },
    {
@@ -55526,7 +55526,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -55659,7 +55659,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "삼으니,",
     "gloss_en": "to make",
     "syntax": "[TP [VP ποιεῦνται]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -55716,7 +55716,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하다가",
     "gloss_en": "doing",
     "syntax": "[XP [ADJUNCT ποιέων] [HEAD διεφθάρη]] διεφθάρη에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -55728,7 +55728,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽었다고·",
     "gloss_en": "to destroy",
     "syntax": "[TP [VP διεφθάρη]] 이 절의 정동사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "διαφθείρω는 διά와 φθείρω의 '망치다'다. PIE *dʰgʷʰer-(녹다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -55852,7 +55852,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행했더라면,",
     "gloss_en": "carried out",
     "syntax": "[TP [VP ἐποίεε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -55864,7 +55864,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령했을",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -55931,7 +55931,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령하여",
     "gloss_en": "having taken",
     "syntax": "[XP [ADJUNCT ἑλὼν] [HEAD κατέσχε]] κατέσχε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -55943,7 +55943,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지켰을 것이며,",
     "gloss_en": "to seize",
     "syntax": "[TP [VP κατέσχε]] 이 절의 정동사다.",
-    "background": "지킨다.",
+    "background": "",
     "etymology": "κατέχω는 κατά와 ἔχω의 '붙들어 두다'다. PIE *seǵʰ-(쥐다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -56216,7 +56216,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "주어진 것,",
     "gloss_en": "to give",
     "syntax": "[NP [HEAD ἐξαίρετα] [ADJUNCT δοθέντα]] ἐξαίρετα에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "받는다.",
+    "background": "",
     "etymology": "PIE 재구형 *deh₃-('주다')의 중복 현재형(reduplicated present) *di-deh₃-에서 유래하며, 영급 어간에 후두음 *h₃가 반영된 형태이다. Beekes(EDG)는 이 동사가 PIE의 전형적인 중복 현재형 동사임을 지적하며, 산스크리트어 dádāti('그가 준다')와 완벽한 형태론적 대응을 이룬다고 설명한다. 그리스어 내에서 이 동사는 아티카 방언의 규칙적인 어미 변화를 겪었으며, 현대 그리스어 δίνω('주다')로 의미와 형태가 계승되었다. PIE 애블라우트 등급상 영급 어간에 중복음이 결합된 형태가 고정된 것으로, 고대 인도유럽어의 동사 체계를 보여주는 대표적인 사례이다."
    },
    {
@@ -56913,7 +56913,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿은",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -57125,7 +57125,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살아남았다",
     "gloss_en": "to survive",
     "syntax": "[TP [VP περιεγένετο]] 이 절의 정동사다.",
-    "background": "살아남는다.",
+    "background": "",
     "etymology": "περιγίγνομαι는 περί와 γίγνομαι의 '살아남다'다(Beekes, EDG)."
    },
    {
@@ -57255,7 +57255,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령했으니",
     "gloss_en": "got",
     "syntax": "[TP [VP ἔσχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -57579,7 +57579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들고일어나",
     "gloss_en": "to rise against",
     "syntax": "[XP [ADJUNCT ἐπαναστάντες] [HEAD ἀπέκτειναν]] ἀπέκτειναν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "반란을 일으킨다.",
+    "background": "",
     "etymology": "ἐπανίσταμαι는 ἐπί, ἀνά, ἵστημι의 '들고일어나다'다(Beekes, EDG)."
    },
    {
@@ -57844,7 +57844,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "달아났으나",
     "gloss_en": "to flee",
     "syntax": "[TP [VP ἔφυγε]] 이 절의 정동사다.",
-    "background": "달아난다.",
+    "background": "",
     "etymology": "φεύγω는 '달아나다, 추방되다'다. fugitive가 동계다. PIE *bʰewg-(달아나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -57935,7 +57935,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "항해하여",
     "gloss_en": "sailing",
     "syntax": "[XP [ADJUNCT πλέων] [HEAD οἴχετο]] οἴχετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "항해한다.",
+    "background": "",
     "etymology": "πλέω는 '배를 타고 가다'다. PIE *plew-(헤엄치다)에서 왔다. float, fleet이 동계다(Beekes, EDG)."
    },
    {
@@ -58002,7 +58002,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "출발해",
     "gloss_en": "rushing out",
     "syntax": "[XP [ADJUNCT ὁρμώμενος] [HEAD συνέσπετο]] συνέσπετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "출발한다.",
+    "background": "",
     "etymology": "ὁρμάω는 ὁρμή의 '출발하다'다. hormone이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -58014,7 +58014,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "동행했으니",
     "gloss_en": "to accompany",
     "syntax": "[TP [VP συνέσπετο]] 이 절의 정동사다.",
-    "background": "따라간다.",
+    "background": "",
     "etymology": "συνέπομαι는 σύν과 ἕπομαι의 '함께 따르다'다. sequence가 동계다(Beekes, EDG)."
    },
    {
@@ -58504,7 +58504,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생을 마쳤다·",
     "gloss_en": "to die",
     "syntax": "[TP [VP ἐτελεύτησε]] 이 절의 정동사다.",
-    "background": "방식이다.",
+    "background": "",
     "etymology": "τελευτάω는 τελευτή의 '마치다, 죽다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -58629,7 +58629,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왕이 되었을",
     "gloss_en": "became king",
     "syntax": "[TP [VP ἐβασίλευσε]] 이 절의 정동사다.",
-    "background": "왕위에 오른다.",
+    "background": "",
     "etymology": "βασιλεύω는 βασιλεύς의 '왕으로 다스리다'다. basilica가 동계다(Beekes, EDG)."
    },
    {
@@ -58718,7 +58718,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "다스리지",
     "gloss_en": "came to power",
     "syntax": "[TP [VP ἦρξε]] 이 절의 정동사다.",
-    "background": "시간이다.",
+    "background": "",
     "etymology": "ἄρχω는 '다스리다'다. archaic, monarch가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -58763,7 +58763,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽었다",
     "gloss_en": "died",
     "syntax": "[TP [VP ἀπέθανε]] 이 절의 정동사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "ἀποθνήσκω는 ἀπό와 θνήσκω(죽다)의 합성어다. PIE *dʰwenh₂-(사라지다)에서 왔다. thanatos가 관련된다(Beekes, EDG)."
    },
    {
@@ -58808,7 +58808,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "남기고,",
     "gloss_en": "leaving",
     "syntax": "[XP [ADJUNCT λιπών] [HEAD ἀπέθανε]] ἀπέθανε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "남긴다.",
+    "background": "",
     "etymology": "λείπω는 '남기다'다. eclipse가 여기서 온다. PIE *leikʷ-(남기다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -58842,7 +58842,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였다",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -58871,7 +58871,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿는다",
     "gloss_en": "arrives",
     "syntax": "[TP [VP ἀπικνέεται]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -59082,7 +59082,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔으니,",
     "gloss_en": "came",
     "syntax": "[TP [VP ἤιε]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -59116,7 +59116,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하듯,",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -59128,7 +59128,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가지고",
     "gloss_en": "being as he was",
     "syntax": "[XP [ADJUNCT ἔχων] [HEAD ἤιε]] ἤιε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -59312,7 +59312,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이르러",
     "gloss_en": "to arrive",
     "syntax": "[XP [ADJUNCT ἀπικνεόμενος] [HEAD ἔλεγε]] ἔλεγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -59379,7 +59379,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -59569,7 +59569,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이니",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -59625,7 +59625,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되어 있는 것은",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD μὲν] [COMP εἶναι]] μὲν의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -60053,7 +60053,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이오·",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστί]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -60120,7 +60120,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며,",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσί]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -60309,7 +60309,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이니",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -60398,7 +60398,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "입고",
     "gloss_en": "having",
     "syntax": "[XP [ADJUNCT ἔχοντες] [HEAD ἔρχονται]] ἔρχονται에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -60550,7 +60550,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이오.",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσί]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -60562,7 +60562,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있소",
     "gloss_en": "there are",
     "syntax": "[TP [VP ἔστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -60651,7 +60651,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는 이들에게,",
     "gloss_en": "to possess, enjoy",
     "syntax": "[VP [V ἀγαθὰ] [OBL νεμομένοισι]] ἀγαθὰ에 걸리는 여격이다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "νέμω는 '나누어 가지다'다. nemesis, -nomy가 여기서 온다. PIE *nem-(나누다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -60895,7 +60895,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원하면",
     "gloss_en": "wishing",
     "syntax": "[XP [ADJUNCT βουλόμενοι] [HEAD ἔχοιτε]] ἔχοιτε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -60947,7 +60947,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살고 있소",
     "gloss_en": "to dwell",
     "syntax": "[TP [VP κατοίκηνται]] 이 절의 정동사다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "κατοικέω는 κατά와 οἶκος의 '살다'다. economy가 동계다(Beekes, EDG)."
    },
    {
@@ -60981,7 +60981,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이어져서,",
     "gloss_en": "to hold",
     "syntax": "[NP [HEAD Λυδοί] [ADJUNCT ἐχόμενοι]] Λυδοί에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -61082,7 +61082,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살고",
     "gloss_en": "to dwell",
     "syntax": "[NP [HEAD Λυδοί] [ADJUNCT οἰκέοντές]] Λυδοί에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -61149,7 +61149,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이오.",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Λυδοί] [ADJUNCT ἐόντες]] Λυδοί에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -61184,7 +61184,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -61352,7 +61352,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔφη]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -61364,7 +61364,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "saying",
     "syntax": "[XP [ADJUNCT λέγων] [HEAD ἔφη]] ἔφη에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -61409,7 +61409,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이어지오,",
     "gloss_en": "have, hold",
     "syntax": "[TP [VP ἔχονται]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -61498,7 +61498,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Φρύγες] [ADJUNCT ἐόντες]] Φρύγες에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -61543,7 +61543,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "아는,",
     "gloss_en": "I know",
     "syntax": "[TP [VP οἶδα]] 이 절의 정동사다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "οἶδα는 '알다'다. PIE *weyd-(보다)에서 왔다. wit, video가 동계다(Beekes, EDG)."
    },
    {
@@ -61605,7 +61605,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이어지오",
     "gloss_en": "have, hold",
     "syntax": "[TP [VP ἔχονται]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -61661,7 +61661,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "부르오.",
     "gloss_en": "to call",
     "syntax": "[TP [VP καλέομεν]] 이 절의 정동사다.",
-    "background": "부른다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -61717,7 +61717,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿아 있는",
     "gloss_en": "to reach down",
     "syntax": "[NP [HEAD Κίλικες] [ADJUNCT κατήκοντες]] Κίλικες에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "닿는다.",
+    "background": "",
     "etymology": "καθήκω는 κατά와 ἥκω의 '닿아 뻗다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -61817,7 +61817,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "놓여 있소·",
     "gloss_en": "to lie",
     "syntax": "[TP [VP κέεται]] 이 절의 정동사다.",
-    "background": "놓여 있다.",
+    "background": "",
     "etymology": "κεῖμαι는 '놓여 있다'다. PIE *ḱey-(눕다)에서 왔다. cemetery의 뿌리 κοιμάω가 관련된다(Beekes, EDG)."
    },
    {
@@ -61906,7 +61906,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바친다오.",
     "gloss_en": "to pay, fulfil",
     "syntax": "[TP [VP ἐπιτελεῦσι]] 이 절의 정동사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "ἐπιτελέω는 ἐπί와 τελέω의 '치르다, 이루다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -61951,7 +61951,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이어지오",
     "gloss_en": "have, hold",
     "syntax": "[TP [VP ἔχονται]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -62007,7 +62007,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "being",
     "syntax": "[NP [HEAD πολυπρόβατοι] [ADJUNCT ἐόντες]] πολυπρόβατοι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -62085,7 +62085,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가졌소.",
     "gloss_en": "having",
     "syntax": "[NP [HEAD Ματιηνοὶ] [ADJUNCT ἔχοντες]] Ματιηνοὶ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    }
   ]
@@ -62103,7 +62103,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이어지오",
     "gloss_en": "depends on, hangs from",
     "syntax": "[TP [VP ἔχεται]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -62247,7 +62247,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "놓여",
     "gloss_en": "lying",
     "syntax": "[TP [VP ἐστὶ] [PRED κείμενα]] ἐστὶ의 서술 보어다.",
-    "background": "놓여 있다.",
+    "background": "",
     "etymology": "κεῖμαι는 '놓여 있다'다. PIE *ḱey-(눕다)에서 왔다. cemetery의 뿌리 κοιμάω가 관련된다(Beekes, EDG)."
    },
    {
@@ -62259,7 +62259,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있소",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -62359,7 +62359,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "삼으며,",
     "gloss_en": "make",
     "syntax": "[TP [VP ποιέεται]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -62437,7 +62437,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있소·",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσί]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -62449,7 +62449,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령하면",
     "gloss_en": "having taken",
     "syntax": "[XP [ADJUNCT ἑλόντες] [HEAD ἐρίζετε]] ἐρίζετε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -62744,7 +62744,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하오",
     "gloss_en": "it is",
     "syntax": "[TP [VP ἐστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -62823,7 +62823,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Μεσσηνίους] [ADJUNCT ἐόντας]] Μεσσηνίους에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -62946,7 +62946,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있지",
     "gloss_en": "it is",
     "syntax": "[TP [VP ἐστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -63138,7 +63138,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "다스리기를",
     "gloss_en": "to rule",
     "syntax": "[VP [HEAD δὲ] [COMP ἄρχειν]] δὲ의 내용을 채우는 부정사다.",
-    "background": "쉽게다.",
+    "background": "",
     "etymology": "ἄρχω는 '다스리다'다. archaic, monarch가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -63234,7 +63234,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했고,",
     "gloss_en": "to say",
     "syntax": "[TP [VP ἔλεξε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -63268,7 +63268,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "대답했다",
     "gloss_en": "answered",
     "syntax": "[TP [VP ἀμείβετο]] 이 절의 정동사다.",
-    "background": "스파르타 왕이다.",
+    "background": "",
     "etymology": "ἀμείβω는 '바꾸다, 대답하다'다. amoeba가 여기서 온다. PIE *h₂meygʷ-(바꾸다)에서 왔다. migrate가 동계다(Beekes, EDG)."
    },
    {
@@ -63554,7 +63554,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔다",
     "gloss_en": "came",
     "syntax": "[TP [VP ἦλθον]] 이 절의 정동사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -63600,7 +63600,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물었다",
     "gloss_en": "asked",
     "syntax": "[TP [VP εἴρετο]] 이 절의 정동사다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "εἴρομαι는 '묻다'다. PIE *h₁rew-(묻다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -63817,7 +63817,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD σοφὸς] [ADJUNCT ἐὼν]] σοφὸς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -63963,7 +63963,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하지",
     "gloss_en": "to be speaking",
     "syntax": "[VP [HEAD χρὲον] [COMP λέγειν]] χρὲον의 내용을 채우는 부정사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -63986,7 +63986,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사실을,",
     "gloss_en": "being",
     "syntax": "[VP [V λέγειν] [OBJ ἐόν]] λέγειν의 직접목적어다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -63998,7 +63998,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라면서",
     "gloss_en": "to wish",
     "syntax": "[XP [ADJUNCT βουλόμενόν] [HEAD λέγειν]] λέγειν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -64133,7 +64133,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "saying",
     "syntax": "[XP [ADJUNCT φὰς] [HEAD λέγει]] λέγει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -64145,7 +64145,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD φὰς] [COMP εἶναι]] φὰς의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -64279,7 +64279,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하려 했던",
     "gloss_en": "to set out",
     "syntax": "[TP [VP ὥρμητο]] 이 절의 정동사다.",
-    "background": "하려 한다.",
+    "background": "",
     "etymology": "ὁρμάω는 ὁρμή의 '출발하다'다. hormone이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -64291,7 +64291,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하기를",
     "gloss_en": "to be speaking",
     "syntax": "[VP [HEAD ὥρμητο] [COMP λέγειν]] ὥρμητο의 내용을 채우는 부정사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -64336,7 +64336,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다.",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    }
   ]
@@ -64387,7 +64387,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "떠나시오",
     "gloss_en": "to depart",
     "syntax": "[TP [VP ἀπαλλάσσεο]] 이 절의 정동사다.",
-    "background": "떠난다.",
+    "background": "",
     "etymology": "ἀπαλλάσσω는 ἀπό와 ἀλλάσσω의 '떠나가다'다. ἄλλος에서 왔다(Beekes, EDG)."
    },
    {
@@ -64499,7 +64499,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하니",
     "gloss_en": "do you speak",
     "syntax": "[TP [VP λέγεις]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -64522,7 +64522,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "willing, wishing",
     "syntax": "[XP [ADJUNCT ἐθέλων] [HEAD λέγεις]] λέγεις에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "라케다이몬인이다.",
+    "background": "",
     "etymology": "ἐθέλω는 '바라다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -64600,7 +64600,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이끌기를.\"",
     "gloss_en": "to have taken",
     "syntax": "[VP [HEAD ἐθέλων] [COMP ἀγαγεῖν]] ἐθέλων의 내용을 채우는 부정사다.",
-    "background": "이끈다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, act가 동계다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -64662,7 +64662,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하고",
     "gloss_en": "having said",
     "syntax": "[XP [ADJUNCT εἴπας] [HEAD ἤιε]] ἤιε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -64674,7 +64674,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔고",
     "gloss_en": "came",
     "syntax": "[TP [VP ἤιε]] 이 절의 정동사다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -64775,7 +64775,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔으니",
     "gloss_en": "came",
     "syntax": "[TP [VP ἤιε]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -64820,7 +64820,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들어가",
     "gloss_en": "to enter",
     "syntax": "[XP [ADJUNCT ἐσελθὼν] [HEAD ἐκέλευε]] ἐκέλευε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "들어간다.",
+    "background": "",
     "etymology": "ἐσέρχομαι는 εἰς와 ἔρχομαι의 '들어가다'다(Beekes, EDG)."
    },
    {
@@ -64877,7 +64877,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣기를",
     "gloss_en": "to listen, to hear",
     "syntax": "[VP [HEAD ἐκέλευε] [COMP ἐπακοῦσαι]] ἐκέλευε의 내용을 채우는 부정사다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "ἐπακούω는 ἐπί와 ἀκούω의 '듣고 응하다'다. acoustic이 동계다(Beekes, EDG)."
    },
    {
@@ -64889,7 +64889,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청했으니",
     "gloss_en": "was bidding",
     "syntax": "[TP [VP ἐκέλευε]] 이 절의 정동사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -64923,7 +64923,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "내보내고",
     "gloss_en": "to send away",
     "syntax": "[NP [HEAD Κλεομένεα] [ADJUNCT ἀποπέμψαντα]] Κλεομένεα에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "내보낸다.",
+    "background": "",
     "etymology": "ἀποπέμπω는 ἀπό와 πέμπω의 '내보내다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -65057,7 +65057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -65158,7 +65158,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐὸν] [HEAD ἐτύγχανε]] ἐτύγχανε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -65247,7 +65247,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하기를",
     "gloss_en": "to be speaking",
     "syntax": "[VP [HEAD ἐκέλευε] [COMP λέγειν]] ἐκέλευε의 내용을 채우는 부정사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -65411,7 +65411,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "시작했으니",
     "gloss_en": "to rule",
     "syntax": "[TP [VP ἄρχετο]] 이 절의 정동사다.",
-    "background": "시작한다.",
+    "background": "",
     "etymology": "ἄρχω는 '다스리다'다. archaic, monarch가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -65456,7 +65456,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약속하며,",
     "gloss_en": "to promise",
     "syntax": "[XP [ADJUNCT ὑπισχνεόμενος] [HEAD ἄρχετο]] ἄρχετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "약속한다.",
+    "background": "",
     "etymology": "ὑπισχνέομαι는 ὑπό와 ἔχω의 '약속하다'다(Beekes, EDG)."
    },
    {
@@ -65513,7 +65513,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청한.",
     "gloss_en": "was begging",
     "syntax": "[TP [VP ἐδέετο]] 이 절의 정동사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -65693,7 +65693,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약속했고",
     "gloss_en": "to promise, receive",
     "syntax": "[TP [VP ὑπεδέδεκτο]] 이 절의 정동사다.",
-    "background": "약속한다.",
+    "background": "",
     "etymology": "ὑποδέκομαι는 ὑπό와 δέχομαι의 '떠맡다, 약속하다'다(Beekes, EDG)."
    },
    {
@@ -65958,7 +65958,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔고",
     "gloss_en": "came",
     "syntax": "[TP [VP ἤιε]] 이 절의 정동사다.",
-    "background": "클레오메네스다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -66036,7 +66036,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "떠나갔으니",
     "gloss_en": "would depart",
     "syntax": "[TP [VP ἀπαλλάσσετο]] 이 절의 정동사다.",
-    "background": "떠난다.",
+    "background": "",
     "etymology": "ἀπαλλάσσω는 ἀπό와 ἀλλάσσω의 '떠나가다'다. ἄλλος에서 왔다(Beekes, EDG)."
    },
    {
@@ -66148,7 +66148,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "더",
     "gloss_en": "I sailed",
     "syntax": "[PP [P ἐπὶ] [NP πλέον]] 전치사 ἐπὶ의 지배를 받는다.",
-    "background": "더다.",
+    "background": "",
     "etymology": "πλέω는 '배를 타고 가다'다. PIE *plew-(헤엄치다)에서 왔다. float, fleet이 동계다(Beekes, EDG)."
    },
    {
@@ -66255,7 +66255,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이렇다",
     "gloss_en": "has",
     "syntax": "[TP [VP ἔχει]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -66366,7 +66366,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있고",
     "gloss_en": "are, exist",
     "syntax": "[TP [VP εἰσι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -66611,7 +66611,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있으며,",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσί]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -66839,7 +66839,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있고,",
     "gloss_en": "to be upon",
     "syntax": "[TP [VP ἔπεισι]] 이 절의 정동사다.",
-    "background": "있다.",
+    "background": "",
     "etymology": "ἔπεισι는 '위에 있다'다. PIE *h₁es-(있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -66862,7 +66862,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "통과해",
     "gloss_en": "to ride through",
     "syntax": "[VP [HEAD ἀνάγκη] [COMP διεξελάσαι]] ἀνάγκη의 내용을 채우는 부정사다.",
-    "background": "지나간다.",
+    "background": "",
     "etymology": "διεξελαύνω는 διά, ἐκ, ἐλαύνω의 '두루 지나다'다. elastic이 동계일 수 있다(Beekes, EDG)."
    },
    {
@@ -66918,7 +66918,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너 지나",
     "gloss_en": "to pass through",
     "syntax": "[VP [HEAD ἀνάγκη] [COMP διεκπερᾶν]] ἀνάγκη의 내용을 채우는 부정사다.",
-    "background": "강을 건넌다.",
+    "background": "",
     "etymology": "διεκπεράω는 διά, ἐκ, περάω의 '건너 지나다'다. PIE *per-(건너다)에서 왔다. ferry가 동계다(Beekes, EDG)."
    },
    {
@@ -67007,7 +67007,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너",
     "gloss_en": "to cross",
     "syntax": "[XP [ADJUNCT διαβάντι] [HEAD πορευομένῳ]] πορευομένῳ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "강을 건넌다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -67085,7 +67085,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "나아가는 (이에게)",
     "gloss_en": "to travel",
     "syntax": "[XP [ADJUNCT πορευομένῳ] [HEAD εἰσὶ]] εἰσὶ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "길을 간다.",
+    "background": "",
     "etymology": "πορεύομαι는 πόρος의 '길 가다'다. pore, emporium이 동계다(Beekes, EDG)."
    },
    {
@@ -67175,7 +67175,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -67341,7 +67341,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "통과하게 되고",
     "gloss_en": "to ride through",
     "syntax": "[TP [VP διεξελᾷς]] 이 절의 정동사다.",
-    "background": "지나간다.",
+    "background": "",
     "etymology": "διεξελαύνω는 διά, ἐκ, ἐλαύνω의 '두루 지나다'다. elastic이 동계일 수 있다(Beekes, EDG)."
    },
    {
@@ -67386,7 +67386,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지나치게 되리라.",
     "gloss_en": "to pass by",
     "syntax": "[TP [VP παραμείψεαι]] 이 절의 정동사다.",
-    "background": "지나간다.",
+    "background": "",
     "etymology": "παραμείβομαι는 παρά와 ἀμείβω의 '지나치다'다. amoeba가 동계다(Beekes, EDG)."
    }
   ]
@@ -67426,7 +67426,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "통과한 (이에게)",
     "gloss_en": "to ride through",
     "syntax": "[VP [V σταθμοί] [OBL διεξελάσαντι]] σταθμοί에 걸리는 여격이다.",
-    "background": "지나간다.",
+    "background": "",
     "etymology": "διεξελαύνω는 διά, ἐκ, ἐλαύνω의 '두루 지나다'다. elastic이 동계일 수 있다(Beekes, EDG)."
    },
    {
@@ -67493,7 +67493,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가는 (이에게)",
     "gloss_en": "to do",
     "syntax": "[NP [HEAD σταθμοί] [ADJUNCT ποιευμένῳ]] σταθμοί에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -67516,7 +67516,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다",
     "gloss_en": "to be",
     "syntax": "[TP [VP εἱσι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -67660,7 +67660,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -67793,7 +67793,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있으며",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -68087,7 +68087,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있고",
     "gloss_en": "are, exist",
     "syntax": "[TP [VP εἰσι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -68275,7 +68275,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "흐르니,",
     "gloss_en": "to flow",
     "syntax": "[TP [VP ῥέουσι]] 이 절의 정동사다.",
-    "background": "흐른다.",
+    "background": "",
     "etymology": "ῥέω는 '흐르다'다. rheum, rhythm이 여기서 온다. PIE *srew-(흐르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -68320,7 +68320,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "나룻배로 건너는 것이",
     "gloss_en": "to ferry across",
     "syntax": "[VP [HEAD ἀνάγκη] [COMP διαπορθμεῦσαι]] ἀνάγκη의 내용을 채우는 부정사다.",
-    "background": "건넌다.",
+    "background": "",
     "etymology": "διαπορθμεύω는 διά와 πορθμός의 '나룻배로 건너다'다. ferry가 동계다(Beekes, EDG)."
    },
    {
@@ -68332,7 +68332,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다,",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστί]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -68454,7 +68454,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이름 불리는 (것),",
     "gloss_en": "to name",
     "syntax": "[NP [HEAD δεύτερός] [ADJUNCT ὀνομαζόμενος]] δεύτερός에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "이름이다.",
+    "background": "",
     "etymology": "ὀνομάζω는 ὄνομα의 '이름 부르다'다. onomatopoeia가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -68488,7 +68488,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD ποταμὸς] [ADJUNCT ἐὼν]] ποταμὸς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -68555,7 +68555,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "흐르는·",
     "gloss_en": "flowing",
     "syntax": "[NP [HEAD ποταμὸς] [ADJUNCT ῥέων]] ποταμὸς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "흐른다.",
+    "background": "",
     "etymology": "ῥέω는 '흐르다'다. rheum, rhythm이 여기서 온다. PIE *srew-(흐르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -68656,7 +68656,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "흐르고,",
     "gloss_en": "flows",
     "syntax": "[TP [VP ῥέει]] 이 절의 정동사다.",
-    "background": "흐른다.",
+    "background": "",
     "etymology": "ῥέω는 '흐르다'다. rheum, rhythm이 여기서 온다. PIE *srew-(흐르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -68795,7 +68795,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가지니",
     "gloss_en": "has",
     "syntax": "[TP [VP ἔχει]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -69112,7 +69112,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -69157,7 +69157,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD ποταμὸν] [ADJUNCT ἐόντα]] ποταμὸν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -69308,7 +69308,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다",
     "gloss_en": "are, exist",
     "syntax": "[TP [VP εἰσι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -69408,7 +69408,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있고,",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -69743,7 +69743,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -69888,7 +69888,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되니",
     "gloss_en": "those living",
     "syntax": "[XP [ADJUNCT ἐόντων] [HEAD ἐστὶ]] ἐστὶ에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -70128,7 +70128,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한 (그에게)",
     "gloss_en": "to say",
     "syntax": "[NP [HEAD Ἀρισταγόρῃ] [ADJUNCT εἴπαντι]] Ἀρισταγόρῃ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "원인구어 어근 *wekʷ-('말하다')의 중복 무매개 부정과거(reduplicated aorist) *e-we-wkʷ-e에서 유래하였다. 베다 산스크리트어 ávocat, 라틴어 vōx(목소리), vocō(부르다)와 직접적인 어원적 동계 관계를 이룬다. 어두와 어간 내부의 양순연구개 반모음 디감마(*w)가 모음 사이에서 탈락하면서 모음 연쇄가 발생하여 호메로스 서사시 고유의 미축약형 ἔειπε가 성립되었다. Chantraine(DELG, εἶπον 항목)은 이 형태가 디감마 소멸 이전의 음절 길이와 서사시적 운율을 생생하게 증언하는 가장 중요한 화석형 중 하나임을 규명한다. 현대 영어의 epic(서사시), voice, vocal 등 수많은 파생어가 이 원인구어 어근에 닿아 있다."
    },
    {
@@ -70184,7 +70184,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD εἴπαντι] [COMP εἶναι]] εἴπαντι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -70570,7 +70570,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하건대",
     "gloss_en": "I speak",
     "syntax": "[TP [VP λέγω]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -70593,7 +70593,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD λέγω] [COMP εἶναι]] λέγω의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -70737,7 +70737,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불린다),",
     "gloss_en": "is called",
     "syntax": "[TP [VP καλέεται]] 이 절의 정동사다.",
-    "background": "불린다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -70870,7 +70870,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있고",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -71099,7 +71099,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔고",
     "gloss_en": "came",
     "syntax": "[TP [VP ἤιε]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -71366,7 +71366,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽였고",
     "gloss_en": "they kill",
     "syntax": "[TP [VP κτείνουσι]] 이 절의 정동사다.",
-    "background": "죽인다.",
+    "background": "",
     "etymology": "κτείνω는 '죽이다'다. PIE *tken-(치다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -71422,7 +71422,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Ἀριστογείτων] [ADJUNCT ἐόντες]] Ἀριστογείτων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -71716,7 +71716,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였다",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -71805,7 +71805,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겼다",
     "gloss_en": "seemed",
     "syntax": "[TP [VP ἐδόκεε]] 이 절의 정동사다.",
-    "background": "여긴다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -71985,7 +71985,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "겪으며",
     "gloss_en": "having suffered",
     "syntax": "[XP [ADJUNCT παθὼν] [HEAD τλῆθι]] τλῆθι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "겪는다.",
+    "background": "",
     "etymology": "πάσχω는 '겪다'다. pathos가 여기서 온다. PIE *kʷendʰ-(겪다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -71997,7 +71997,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "굳게 견디는",
     "gloss_en": "enduring, steadfast",
     "syntax": "[NP [ADJUNCT τετληότι] [HEAD θυμῷ]] θυμῷ에 성·수·격을 맞춘 수식어다.",
-    "background": "견딘다.",
+    "background": "",
     "etymology": "τλῆναι는 '견디다'다. Atlas, talent가 동계다. PIE *telh₂-(들다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -72172,7 +72172,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였고",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -72392,7 +72392,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -72481,7 +72481,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하듯,",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -72606,7 +72606,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였고",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -72662,7 +72662,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "온",
     "gloss_en": "to arrive",
     "syntax": "[NP [HEAD Φοινίκων] [ADJUNCT ἀπικομένων]] Φοινίκων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -72740,7 +72740,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불리는 (곳),",
     "gloss_en": "called",
     "syntax": "[NP [HEAD γῆν] [ADJUNCT καλεομένην]] γῆν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "불린다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -72903,7 +72903,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓겨난 뒤",
     "gloss_en": "to drive from home",
     "syntax": "[NP [HEAD οὗτοι] [ADJUNCT ἐξαναστάντων]] οὗτοι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "쫓겨난다.",
+    "background": "",
     "etymology": "ἐξανίστημι는 ἐκ, ἀνά, ἵστημι의 '살던 곳에서 일어나 떠나게 하다'다(Beekes, EDG)."
    },
    {
@@ -73003,7 +73003,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓겨나",
     "gloss_en": "having been uprooted",
     "syntax": "[XP [ADJUNCT ἐξαναστάντες] [HEAD ἐτράποντο]] ἐτράποντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "쫓겨난다.",
+    "background": "",
     "etymology": "ἐξανίστημι는 ἐκ, ἀνά, ἵστημι의 '살던 곳에서 일어나 떠나게 하다'다(Beekes, EDG)."
    },
    {
@@ -73015,7 +73015,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "향했다",
     "gloss_en": "turned to flight",
     "syntax": "[TP [VP ἐτράποντο]] 이 절의 정동사다.",
-    "background": "향한다.",
+    "background": "",
     "etymology": "τρέπω는 '돌리다'다. trophy, tropic이 여기서 온다. PIE *trep-(돌리다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -73104,7 +73104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받아들였으니",
     "gloss_en": "accepted",
     "syntax": "[TP [VP ἐδέξαντο]] 이 절의 정동사다.",
-    "background": "받아들인다.",
+    "background": "",
     "etymology": "δέχομαι는 '받아들이다'다. PIE *deḱ-에서 왔다. decent가 동계다(Beekes, EDG)."
    },
    {
@@ -73138,7 +73138,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이게",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἐδέξαντο] [COMP εἶναι]] ἐδέξαντο의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -73323,7 +73323,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "온 (이들),",
     "gloss_en": "having arrived",
     "syntax": "[NP [HEAD Φοίνικες] [AppP ἀπικόμενοι]] Φοίνικες에 대한 동격어다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -73346,7 +73346,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였던",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -73569,7 +73569,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있지",
     "gloss_en": "being",
     "syntax": "[NP [HEAD γράμματα] [ADJUNCT ἐόντα]] γράμματα에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -73625,7 +73625,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보이기로는,",
     "gloss_en": "to seem",
     "syntax": "[VP [HEAD ἐόντα] [COMP δοκέειν]] ἐόντα의 내용을 채우는 부정사다.",
-    "background": "보인다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -73692,7 +73692,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓰는",
     "gloss_en": "use",
     "syntax": "[TP [VP χρέωνται]] 이 절의 정동사다.",
-    "background": "쓴다.",
+    "background": "",
     "etymology": "χράομαι는 '쓰다'다. PIE *ǵʰer-(바라다)에 잇는다. chresto-가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -73748,7 +73748,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "흐르면서",
     "gloss_en": "to go forward, advance",
     "syntax": "[XP [ADJUNCT προβαίνοντος] [HEAD μετέβαλλον]] μετέβαλλον에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "흐른다.",
+    "background": "",
     "etymology": "προβαίνω는 πρό와 βαίνω의 '나아가다'다. PIE *gʷem-(가다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -74010,7 +74010,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "넘겨받아",
     "gloss_en": "to take over",
     "syntax": "[XP [ADJUNCT παραλαβόντες] [HEAD ἐχρέωντο]] ἐχρέωντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "넘겨받는다.",
+    "background": "",
     "etymology": "παραλαμβάνω는 παρά와 λαμβάνω의 '넘겨받다'다(Beekes, EDG)."
    },
    {
@@ -74122,7 +74122,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "썼으며,",
     "gloss_en": "consulted",
     "syntax": "[TP [VP ἐχρέωντο]] 이 절의 정동사다.",
-    "background": "쓴다.",
+    "background": "",
     "etymology": "χράω는 '신탁을 내리다, 구하다'다. PIE *ǵʰer-(원하다)에 잇기도 한다(Beekes, EDG)."
    },
    {
@@ -74134,7 +74134,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓰면서",
     "gloss_en": "to use",
     "syntax": "[XP [ADJUNCT χρεώμενοι] [HEAD ἐφάτισαν]] ἐφάτισαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "쓴다.",
+    "background": "",
     "etymology": "χράομαι는 '쓰다'다. PIE *ǵʰer-(바라다)에 잇는다. chresto-가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -74157,7 +74157,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불렀으니,",
     "gloss_en": "to call, say",
     "syntax": "[TP [VP ἐφάτισαν]] 이 절의 정동사다.",
-    "background": "부른다.",
+    "background": "",
     "etymology": "φατίζω는 φάτις의 '부르다, 말하다'다. PIE *bʰeh₂-(말하다)에서 왔다. fame이 동계다(Beekes, EDG)."
    },
    {
@@ -74213,7 +74213,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가져오듯,",
     "gloss_en": "leads",
     "syntax": "[TP [VP ἔφερε]] 이 절의 정동사다.",
-    "background": "가져온다.",
+    "background": "",
     "etymology": "φέρω는 '나르다, (길이) 이어지다'다. PIE *bʰer-에서 왔다. bear, transfer가 동계다(Beekes, EDG)."
    },
    {
@@ -74292,7 +74292,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불린다고.",
     "gloss_en": "to be called",
     "syntax": "[VP [HEAD ἐφάτισαν] [COMP κεκλῆσθαι]] ἐφάτισαν의 내용을 채우는 부정사다.",
-    "background": "불린다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    }
   ]
@@ -74354,7 +74354,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "부른다",
     "gloss_en": "they call",
     "syntax": "[TP [VP καλέουσι]] 이 절의 정동사다.",
-    "background": "부른다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -74476,7 +74476,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "썼기",
     "gloss_en": "consulted",
     "syntax": "[TP [VP ἐχρέωντο]] 이 절의 정동사다.",
-    "background": "쓴다.",
+    "background": "",
     "etymology": "χράω는 '신탁을 내리다, 구하다'다. PIE *ǵʰer-(원하다)에 잇기도 한다(Beekes, EDG)."
    },
    {
@@ -74675,7 +74675,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓴다.",
     "gloss_en": "to write",
     "syntax": "[TP [VP γράφουσι]] 이 절의 정동사다.",
-    "background": "쓴다.",
+    "background": "",
     "etymology": "γράφω는 '새기다, 쓰다'다. graphic이 여기서 온다. PIE *gerbʰ-(긁다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -74959,7 +74959,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD γράμματα] [ADJUNCT ἐόντα]] γράμματα에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -75070,7 +75070,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가지고 있다.",
     "gloss_en": "has",
     "syntax": "[TP [VP ἔχει]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -75104,7 +75104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바쳤노라,",
     "gloss_en": "to dedicate",
     "syntax": "[TP [VP ἀνέθηκʼ]] 이 절의 정동사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "ἀνατίθημι는 ἀνά와 τίθημι(놓다)의 '바치다'다. PIE *dʰeh₁-에서 왔다. anathema가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -75171,7 +75171,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "될",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -75354,7 +75354,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다.",
     "gloss_en": "says",
     "syntax": "[TP [VP λέγει]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -75512,7 +75512,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일 것이다",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -75590,7 +75590,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라면",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -75680,7 +75680,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진",
     "gloss_en": "being as he was",
     "syntax": "[NP [HEAD ἄλλος] [ADJUNCT ἔχων]] ἄλλος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -75808,7 +75808,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하기를",
     "gloss_en": "says",
     "syntax": "[TP [VP λέγει]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -75931,7 +75931,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바쳤노라,",
     "gloss_en": "dedicated",
     "syntax": "[TP [VP ἀνέθηκε]] 이 절의 정동사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "ἀνατίθημι는 ἀνά와 τίθημι(놓다)의 '바치다'다. PIE *dʰeh₁-에서 왔다. anathema가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -76127,7 +76127,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "향한다",
     "gloss_en": "to turn",
     "syntax": "[TP [VP τρέπονται]] 이 절의 정동사다.",
-    "background": "떠난다.",
+    "background": "",
     "etymology": "τρέπω는 '돌리다'다. trophy, tropic이 여기서 온다. PIE *trep-(돌리다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -76317,7 +76317,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있으니",
     "gloss_en": "it is",
     "syntax": "[TP [VP ἐστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -76745,7 +76745,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였던",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -76813,7 +76813,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~해야 한다",
     "gloss_en": "one must",
     "syntax": "[TP [VP δεῖ]] 이 절의 정동사다.",
-    "background": "해야 한다.",
+    "background": "",
     "etymology": "δεῖ는 '~해야 한다'다. δέω(모자라다)에서 왔고 deontology가 동계다. PIE *dews-(모자라다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -76926,7 +76926,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하려고",
     "gloss_en": "to say",
     "syntax": "[XP [ADJUNCT λέξων] [HEAD ἤια]] ἤια에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -76971,7 +76971,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "풀려났는지",
     "gloss_en": "to set free",
     "syntax": "[TP [VP ἐλευθερώθησαν]] 이 절의 정동사다.",
-    "background": "해방된다.",
+    "background": "",
     "etymology": "ἐλευθερόω는 ἐλεύθερος의 '해방하다'다. liberty가 동계다(Beekes, EDG)."
    },
    {
@@ -77123,7 +77123,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Ἀλκμεωνίδαι] [ADJUNCT ἐόντες]] Ἀλκμεωνίδαι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -77157,7 +77157,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "피해 망명한",
     "gloss_en": "fleeing",
     "syntax": "[NP [HEAD Ἀλκμεωνίδαι] [ADJUNCT φεύγοντες]] Ἀλκμεωνίδαι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "참주 일가다.",
+    "background": "",
     "etymology": "φεύγω는 '달아나다, 추방되다'다. fugitive가 동계다. PIE *bʰewg-(달아나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -77257,7 +77257,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "꾀하던 (그들에게)",
     "gloss_en": "to try",
     "syntax": "[NP [HEAD σφι] [ADJUNCT πειρωμένοισι]] σφι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "꾀한다.",
+    "background": "",
     "etymology": "πειράομαι는 πεῖρα의 '시도하다'다. pirate, empirical이 여기서 온다. PIE *per-(시도하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -77583,7 +77583,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "꾀하며",
     "gloss_en": "to contrive",
     "syntax": "[XP [ADJUNCT μηχανώμενοι] [HEAD μισθοῦνται]] μισθοῦνται에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "꾀한다.",
+    "background": "",
     "etymology": "μηχανάομαι는 μηχανή의 '꾀를 내다'다. machine이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -77706,7 +77706,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있는,",
     "gloss_en": "being",
     "syntax": "[NP [HEAD νηὸν] [ADJUNCT ἐόντα]] νηὸν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -77847,7 +77847,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντες] [HEAD ἐξεργάσαντο]] ἐξεργάσαντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -78070,7 +78070,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "짓기로",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD συγκειμένου] [COMP ποιέειν]] συγκειμένου의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -78221,7 +78221,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하듯,",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -78457,7 +78457,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "내놓으라고",
     "gloss_en": "to bring up against",
     "syntax": "[VP [HEAD ἀνέπειθον] [COMP προφέρειν]] ἀνέπειθον의 내용을 채우는 부정사다.",
-    "background": "내놓는다.",
+    "background": "",
     "etymology": "προφέρω는 πρό와 φέρω의 '앞서다'다. PIE *bʰer-(나르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -78654,7 +78654,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Ἀγχιμόλιον] [ADJUNCT ἐόντα]] Ἀγχιμόλιον에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -78821,7 +78821,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Πεισιστρατίδας] [ADJUNCT ἐόντας]] Πεισιστρατίδας에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -78910,7 +78910,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겼으니",
     "gloss_en": "considered",
     "syntax": "[TP [VP ἐποιεῦντο]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -78966,7 +78966,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈다",
     "gloss_en": "to send",
     "syntax": "[TP [VP πέμπουσι]] 이 절의 정동사다.",
-    "background": "파견한다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -79196,7 +79196,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불러들였다",
     "gloss_en": "to call upon",
     "syntax": "[TP [VP ἐπεκαλέοντο]] 이 절의 정동사다.",
-    "background": "불러들인다.",
+    "background": "",
     "etymology": "ἐπικαλέω는 ἐπί와 καλέω의 '불러들이다'다. call과의 관계는 확실하지 않다. PIE *kelh₁-(부르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -79241,7 +79241,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맺어져 있었기에",
     "gloss_en": "had been made",
     "syntax": "[TP [VP ἐπεποίητο]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -79542,7 +79542,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "얻자",
     "gloss_en": "got",
     "syntax": "[TP [VP ἔσχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -79694,7 +79694,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들고",
     "gloss_en": "having done",
     "syntax": "[XP [ADJUNCT ποιήσαντες] [HEAD ἐπῆκαν]] ἐπῆκαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -79818,7 +79818,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽였고",
     "gloss_en": "to destroy",
     "syntax": "[TP [VP διέφθειρε]] 이 절의 정동사다.",
-    "background": "죽인다.",
+    "background": "",
     "etymology": "διαφθείρω는 διά와 φθείρω의 '망치다'다. PIE *dʰgʷʰer-(녹다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -79962,7 +79962,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살아남은 이들",
     "gloss_en": "to survive",
     "syntax": "[VP [V κατεῖρξαν] [OBJ περιγενομένους]] κατεῖρξαν의 직접목적어다.",
-    "background": "살아남는다.",
+    "background": "",
     "etymology": "περιγίγνομαι는 περί와 γίγνομαι의 '살아남다'다(Beekes, EDG)."
    },
    {
@@ -80152,7 +80152,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -80347,7 +80347,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈으니",
     "gloss_en": "to send off",
     "syntax": "[TP [VP ἀπέπεμψαν]] 이 절의 정동사다.",
-    "background": "파견한다.",
+    "background": "",
     "etymology": "ἀποπέμπω는 ἀπό와 πέμπω의 '보내다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -80687,7 +80687,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞붙었고",
     "gloss_en": "to engage",
     "syntax": "[TP [VP προσέμιξε]] 이 절의 정동사다.",
-    "background": "전투를 벌인다.",
+    "background": "",
     "etymology": "προσμίσγω는 πρός와 μείγνυμι의 '맞붙다'다. mix가 동계다. PIE *meyḱ-(섞다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -80777,7 +80777,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓰러졌다",
     "gloss_en": "fell into",
     "syntax": "[TP [VP ἔπεσον]] 이 절의 정동사다.",
-    "background": "쓰러진다.",
+    "background": "",
     "etymology": "πίπτω는 '떨어지다'다. PIE *peth₂-(날다, 떨어지다)에서 왔다. ptosis, symptom이 동계다(Beekes, EDG)."
    },
    {
@@ -80844,7 +80844,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살아남은 이들은",
     "gloss_en": "to survive",
     "syntax": "[TP [DP περιγενόμενοι] [VP ἀπαλλάσσοντο]] ἀπαλλάσσοντο의 주어다.",
-    "background": "살아남는다.",
+    "background": "",
     "etymology": "περιγίγνομαι는 περί와 γίγνομαι의 '살아남다'다(Beekes, EDG)."
    },
    {
@@ -80856,7 +80856,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물러갔다",
     "gloss_en": "withdrew",
     "syntax": "[TP [VP ἀπαλλάσσοντο]] 이 절의 정동사다.",
-    "background": "물러간다.",
+    "background": "",
     "etymology": "ἀπαλλάσσω는 ἀπό와 ἀλλάσσω의 '떠나가다'다. ἄλλος에서 왔다(Beekes, EDG)."
    },
    {
@@ -80879,7 +80879,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "할 수 있는,",
     "gloss_en": "held",
     "syntax": "[TP [VP εἶχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -80946,7 +80946,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿아",
     "gloss_en": "having arrived",
     "syntax": "[XP [ADJUNCT ἀπικόμενος] [HEAD ἐπολιόρκεε]] ἐπολιόρκεε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -81024,7 +81024,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라는,",
     "gloss_en": "to wish",
     "syntax": "[NP [HEAD τοῖσι] [ADJUNCT βουλομένοισι]] τοῖσι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -81036,7 +81036,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되기를",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD βουλομένοισι] [COMP εἶναι]] βουλομένοισι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -81059,7 +81059,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "포위했다",
     "gloss_en": "besieged",
     "syntax": "[TP [VP ἐπολιόρκεε]] 이 절의 정동사다.",
-    "background": "포위한다.",
+    "background": "",
     "etymology": "πολιορκέω는 πόλις와 ἕρκος의 '성을 에워싸다'다. police가 동계다(Beekes, EDG)."
    },
    {
@@ -81300,7 +81300,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하려고,",
     "gloss_en": "to make",
     "syntax": "[VP [HEAD ἐπενόεον] [COMP ποιήσασθαι]] ἐπενόεον의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -81457,7 +81457,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물러갔을 것",
     "gloss_en": "withdrew",
     "syntax": "[TP [VP ἀπαλλάσσοντο]] 이 절의 정동사다.",
-    "background": "물러간다.",
+    "background": "",
     "etymology": "ἀπαλλάσσω는 ἀπό와 ἀλλάσσω의 '떠나가다'다. ἄλλος에서 왔다(Beekes, EDG)."
    },
    {
@@ -81797,7 +81797,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어나",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -81954,7 +81954,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바랐던",
     "gloss_en": "they wished",
     "syntax": "[TP [VP ἐβούλοντο]] 이 절의 정동사다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -82283,7 +82283,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντες] [HEAD ἐξεχώρησαν]] ἐξεχώρησαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -82538,7 +82538,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으나",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντες] [HEAD ἐγένοντο]] ἐγένοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -82550,7 +82550,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었다",
     "gloss_en": "became",
     "syntax": "[TP [VP ἐγένοντο]] 이 절의 정동사다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -82701,7 +82701,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "붙이도록,",
     "gloss_en": "to make, to set, to establish",
     "syntax": "[VP [HEAD ἀπεμνημόνευσε] [COMP θέσθαι]] ἀπεμνημόνευσε의 내용을 채우는 부정사다.",
-    "background": "붙인다.",
+    "background": "",
     "etymology": "τίθημι는 '놓다'다. thesis가 여기서 온다. PIE *dʰeh₁-(놓다)에서 왔다. do가 동계다(Beekes, EDG)."
    },
    {
@@ -82779,7 +82779,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "삼아",
     "gloss_en": "making a wonder",
     "syntax": "[NP [HEAD Ἱπποκράτης] [ADJUNCT ποιεύμενος]] Ἱπποκράτης에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -82863,7 +82863,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벗어났다·",
     "gloss_en": "to depart",
     "syntax": "[TP [VP ἀπαλλάχθησαν]] 이 절의 정동사다.",
-    "background": "벗어난다.",
+    "background": "",
     "etymology": "ἀπαλλάσσω는 ἀπό와 ἀλλάσσω의 '떠나가다'다. ἄλλος에서 왔다(Beekes, EDG)."
    },
    {
@@ -82897,7 +82897,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "자유롭게 되어",
     "gloss_en": "to set free",
     "syntax": "[XP [ADJUNCT ἐλευθερωθέντες] [HEAD ἔρξαν]] ἔρξαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "해방된다.",
+    "background": "",
     "etymology": "ἐλευθερόω는 ἐλεύθερος의 '해방하다'다. liberty가 동계다(Beekes, EDG)."
    },
    {
@@ -82909,7 +82909,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하였거나",
     "gloss_en": "wrought",
     "syntax": "[TP [VP ἔρξαν]] 이 절의 정동사다.",
-    "background": "행한다.",
+    "background": "",
     "etymology": "ἔρδω는 ἔργον의 '하다'다. work가 동계다. PIE *werǵ-(일하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -82932,7 +82932,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "겪었거나",
     "gloss_en": "I have suffered",
     "syntax": "[TP [VP ἔπαθον]] 이 절의 정동사다.",
-    "background": "겪는다.",
+    "background": "",
     "etymology": "πάσχω는 '겪다'다. pathos, passion이 동계다. PIE *kʷendʰ-(겪다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -83010,7 +83010,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "반란하고",
     "gloss_en": "to revolt",
     "syntax": "[VP [HEAD ἔρξαν] [COMP ἀποστῆναι]] ἔρξαν의 내용을 채우는 부정사다.",
-    "background": "반란한다.",
+    "background": "",
     "etymology": "ἀφίστημι는 ἀπό와 ἵστημι의 '떨어져 나오다'다. apostasy가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -83088,7 +83088,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿아서",
     "gloss_en": "having arrived",
     "syntax": "[XP [ADJUNCT ἀπικόμενον] [HEAD χρηίσαι]] χρηίσαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -83122,7 +83122,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하기를",
     "gloss_en": "to desire",
     "syntax": "[VP [HEAD ἔρξαν] [COMP χρηίσαι]] ἔρξαν의 내용을 채우는 부정사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "χρηίζω는 χρή의 '바라다'다. PIE *ǵʰer-(원하다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -83145,7 +83145,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도우라고,",
     "gloss_en": "to bring aid",
     "syntax": "[VP [HEAD χρηίσαι] [COMP βοηθέειν]] χρηίσαι의 내용을 채우는 부정사다.",
-    "background": "돕는다.",
+    "background": "",
     "etymology": "βοηθέω는 βοή와 θέω의 '외침에 달려가 돕다'다(Beekes, EDG)."
    },
    {
@@ -83179,7 +83179,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하겠다.",
     "gloss_en": "to tell",
     "syntax": "[TP [VP φράσω]] 이 절의 정동사다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "φράζω는 '알려 주다'다. phrase가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    }
   ]
@@ -83208,7 +83208,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이던",
     "gloss_en": "to be",
     "syntax": "[XP [ADJUNCT ἐοῦσαι] [HEAD ἐγίνοντο]] ἐγίνοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -83287,7 +83287,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었다",
     "gloss_en": "were becoming",
     "syntax": "[TP [VP ἐγίνοντο]] 이 절의 정동사다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -83465,7 +83465,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣는 (자)이며",
     "gloss_en": "has",
     "syntax": "[TP [VP ἔχει]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -83566,7 +83566,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD Ἰσαγόρης] [ADJUNCT ἐὼν]] Ἰσαγόρης에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -83633,7 +83633,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~할 수",
     "gloss_en": "I keep",
     "syntax": "[TP [VP ἔχω]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -83920,7 +83920,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이던",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Ἀθηναίους] [ADJUNCT ἐόντας]] Ἀθηναίους에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -83954,7 +83954,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들었고,",
     "gloss_en": "had performed",
     "syntax": "[TP [VP ἐποίησε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -84276,7 +84276,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인데도",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντα] [HEAD προσέθετο]] προσέθετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -84328,7 +84328,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여기기로는",
     "gloss_en": "to seem",
     "syntax": "[VP [HEAD ἐμιμέετο] [COMP δοκέειν]] ἐμιμέετο의 내용을 채우는 부정사다.",
-    "background": "여겨진다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -84785,7 +84785,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있었고",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -84808,7 +84808,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다",
     "gloss_en": "there are",
     "syntax": "[TP [VP ἔστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -84930,7 +84930,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바랐으니",
     "gloss_en": "to desire",
     "syntax": "[TP [VP ἐπεθύμησε]] 이 절의 정동사다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "ἐπιθυμέω는 ἐπί와 θυμός의 '갈망하다'다. fume과 동계다(Beekes, EDG)."
    },
    {
@@ -84964,7 +84964,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντα] [HEAD ἐκβαλεῖν]] ἐκβαλεῖν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -85038,7 +85038,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가서",
     "gloss_en": "having come",
     "syntax": "[XP [ADJUNCT ἐλθὼν] [HEAD ἐχρηστηριάζετο]] ἐχρηστηριάζετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -85184,7 +85184,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "신탁을 내렸으니",
     "gloss_en": "proclaims",
     "syntax": "[TP [VP χρᾷ]] 이 절의 정동사다.",
-    "background": "신탁을 내린다.",
+    "background": "",
     "etymology": "χράω는 '신탁을 내리다, 구하다'다. PIE *ǵʰer-(원하다)에 잇기도 한다(Beekes, EDG)."
    },
    {
@@ -85196,7 +85196,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "to say",
     "syntax": "[XP [ADJUNCT φᾶσα] [HEAD χρᾷ]] χρᾷ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -85230,7 +85230,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD φᾶσα] [COMP εἶναι]] φᾶσα의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -85521,7 +85521,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "찾아낸 것으로",
     "gloss_en": "to find out",
     "syntax": "[VP [HEAD ἐδόκεε] [COMP ἐξευρῆσθαι]] ἐδόκεε의 내용을 채우는 부정사다.",
-    "background": "찾아낸다.",
+    "background": "",
     "etymology": "ἐξευρίσκω는 ἐκ과 εὑρίσκω의 '찾아내다'다. eureka가 동계다(Beekes, EDG)."
    },
    {
@@ -85533,7 +85533,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겨지자,",
     "gloss_en": "seemed",
     "syntax": "[TP [VP ἐδόκεε]] 이 절의 정동사다.",
-    "background": "여겨진다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -85545,7 +85545,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "having sent",
     "syntax": "[XP [ADJUNCT πέμψας] [HEAD ἔφη]] ἔφη에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "사람을 보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -85601,7 +85601,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔφη]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -85613,7 +85613,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원한다고",
     "gloss_en": "was willing",
     "syntax": "[VP [HEAD ἔφη] [COMP θέλειν]] ἔφη의 내용을 채우는 부정사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "ἐθέλω는 '바라다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -85703,7 +85703,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "내주었다.",
     "gloss_en": "gave",
     "syntax": "[TP [VP ἔδοσαν]] 이 절의 정동사다.",
-    "background": "내준다.",
+    "background": "",
     "etymology": "δίδωμι는 '주다'다. donation, dose가 동계다. PIE *deh₃-(주다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -86055,7 +86055,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~해야 한다",
     "gloss_en": "one must",
     "syntax": "[TP [VP δεῖ]] 이 절의 정동사다.",
-    "background": "해야 한다.",
+    "background": "",
     "etymology": "δεῖ는 '~해야 한다'다. δέω(모자라다)에서 왔고 deontology가 동계다. PIE *dews-(모자라다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -86101,7 +86101,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였기에",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Μελάνιππον] [ADJUNCT ἐόντα]] Μελάνιππον에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -86190,7 +86190,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽였던",
     "gloss_en": "to kill",
     "syntax": "[TP [VP ἀπεκτόνεε]] 이 절의 정동사다.",
-    "background": "죽인다.",
+    "background": "",
     "etymology": "ἀποκτείνω는 ἀπό와 κτείνω의 '죽이다'다. PIE *tken-(치다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -86386,7 +86386,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "주었다",
     "gloss_en": "gave",
     "syntax": "[TP [VP ἔδωκε]] 이 절의 정동사다.",
-    "background": "준다.",
+    "background": "",
     "etymology": "δίδωμι는 '주다'다. donation, dose가 동계다. PIE *deh₃-(주다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -86554,7 +86554,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -86621,7 +86621,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였고",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -86688,7 +86688,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽으며",
     "gloss_en": "to die",
     "syntax": "[XP [ADJUNCT τελευτῶν] [HEAD διδοῖ]] διδοῖ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "τελευτάω는 τελευτή의 '마치다, 죽다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -86700,7 +86700,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "주었다",
     "gloss_en": "he gives",
     "syntax": "[TP [VP διδοῖ]] 이 절의 정동사다.",
-    "background": "준다.",
+    "background": "",
     "etymology": "δίδωμι는 '주다'다. donation, dose가 동계다. PIE *deh₃-(주다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -87234,7 +87234,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행해졌고,",
     "gloss_en": "had been made",
     "syntax": "[TP [VP ἐπεποίητο]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -87345,7 +87345,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되",
     "gloss_en": "they may be",
     "syntax": "[TP [VP ἔωσι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -87412,7 +87412,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바꾸었으니",
     "gloss_en": "changed",
     "syntax": "[TP [VP μετέβαλε]] 이 절의 정동사다.",
-    "background": "바꾼다.",
+    "background": "",
     "etymology": "μεταβάλλω는 μετά와 βάλλω의 '바꾸다'다. metabolism이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -87612,7 +87612,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바꾸어 붙이며",
     "gloss_en": "to change",
     "syntax": "[XP [ADJUNCT μετατιθεὶς] [HEAD ἐπέθηκε]] ἐπέθηκε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바꾼다.",
+    "background": "",
     "etymology": "μετατίθημι는 μετά와 τίθημι의 '바꾸어 놓다'다. metathesis가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -87657,7 +87657,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "덧붙였으니,",
     "gloss_en": "put on",
     "syntax": "[TP [VP ἐπέθηκε]] 이 절의 정동사다.",
-    "background": "붙인다.",
+    "background": "",
     "etymology": "ἐπιτίθεμαι는 ἐπί와 τίθημι의 '공격하다'다. PIE *dʰeh₁-(놓다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -87801,7 +87801,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "붙였다.",
     "gloss_en": "he had laid down",
     "syntax": "[TP [VP ἔθετο]] 이 절의 정동사다.",
-    "background": "붙인다.",
+    "background": "",
     "etymology": "τίθημι는 '놓다'다. thesis가 여기서 온다. PIE *dʰeh₁-(놓다)에서 왔다. do가 동계다(Beekes, EDG)."
    },
    {
@@ -87857,7 +87857,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불렸고,",
     "gloss_en": "to call",
     "syntax": "[TP [VP ἐκαλέοντο]] 이 절의 정동사다.",
-    "background": "불린다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -88029,7 +88029,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "썼으니",
     "gloss_en": "consulted",
     "syntax": "[TP [VP ἐχρέωντο]] 이 절의 정동사다.",
-    "background": "쓴다.",
+    "background": "",
     "etymology": "χράω는 '신탁을 내리다, 구하다'다. PIE *ǵʰer-(원하다)에 잇기도 한다(Beekes, EDG)."
    },
    {
@@ -88096,7 +88096,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "다스릴 때",
     "gloss_en": "to begin",
     "syntax": "[NP [HEAD Κλεισθένεος] [ADJUNCT ἄρχοντος]] Κλεισθένεος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "다스린다.",
+    "background": "",
     "etymology": "ἄρχω는 '다스리다'다. archaic, monarch가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -88130,7 +88130,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽은 뒤",
     "gloss_en": "to die",
     "syntax": "[NP [HEAD Κλεισθένεος] [ADJUNCT τεθνεῶτος]] Κλεισθένεος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "θνῄσκω는 '죽다'다. thanato-가 동계다. PIE *dʰenh₂-(가다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -88230,7 +88230,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "나누고",
     "gloss_en": "having given",
     "syntax": "[XP [ADJUNCT δόντες] [HEAD μετέβαλον]] μετέβαλον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "의논한다.",
+    "background": "",
     "etymology": "δίδωμι는 '주다'다. donation, dose가 동계다. PIE *deh₃-(주다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -88242,7 +88242,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바꾸었으니",
     "gloss_en": "changed",
     "syntax": "[TP [VP μετέβαλον]] 이 절의 정동사다.",
-    "background": "바꾼다.",
+    "background": "",
     "etymology": "μεταβάλλω는 μετά와 βάλλω의 '바꾸다'다. metabolism이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -88453,7 +88453,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "삼아",
     "gloss_en": "to make",
     "syntax": "[XP [ADJUNCT ποιεύμενοι] [HEAD προσέθεντο]] προσέθεντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -88465,7 +88465,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불리도록",
     "gloss_en": "to be called",
     "syntax": "[VP [HEAD προσέθεντο] [COMP κεκλῆσθαι]] προσέθεντο의 내용을 채우는 부정사다.",
-    "background": "불린다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -88560,7 +88560,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행했던·",
     "gloss_en": "had made",
     "syntax": "[TP [VP ἐπεποιήκεε]] 이 절의 정동사다.",
-    "background": "행한다.",
+    "background": "",
     "etymology": "ποιέω는 만들다·행하다를 뜻하는 기본 동사다. 이오니아 방언의 완료 어형에 ἐπί가 결합해 일을 전부 이룬다는 뜻을 낸다. 어근은 인도유럽어 만들기 계열과 연결된다는 학설이 있다. 현대 그리스어 φτιάχνω가 이 의미를 이어받았다."
    },
    {
@@ -88627,7 +88627,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD θυγατριδέος] [ADJUNCT ἐὼν]] θυγατριδέος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -88738,7 +88738,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가졌으니,",
     "gloss_en": "being as he was",
     "syntax": "[XP [ADJUNCT ἔχων] [HEAD ἐμιμήσατο]] ἐμιμήσατο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -88750,7 +88750,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여기기로는",
     "gloss_en": "to seem",
     "syntax": "[VP [HEAD ἐμιμήσατο] [COMP δοκέειν]] ἐμιμήσατο의 내용을 채우는 부정사다.",
-    "background": "여겨진다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -88873,7 +88873,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되",
     "gloss_en": "they may be",
     "syntax": "[TP [VP ἔωσι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -89181,7 +89181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들었으니",
     "gloss_en": "had performed",
     "syntax": "[TP [VP ἐποίησε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -89292,7 +89292,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들었고,",
     "gloss_en": "had performed",
     "syntax": "[TP [VP ἐποίησε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -89393,7 +89393,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -89601,7 +89601,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불러들인다",
     "gloss_en": "to surname",
     "syntax": "[TP [VP ἐπικαλέεται]] 이 절의 정동사다.",
-    "background": "클레오메네스다.",
+    "background": "",
     "etymology": "ἐπικαλέω는 ἐπί와 καλέω의 '불러들이다'다. call과의 관계는 확실하지 않다. PIE *kelh₁-(부르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -89757,7 +89757,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사로잡고 있었으니",
     "gloss_en": "kept",
     "syntax": "[TP [VP εἶχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -89897,7 +89897,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "sending",
     "syntax": "[XP [ADJUNCT πέμπων] [HEAD ἐξέβαλλε]] ἐξέβαλλε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전령을 보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -90120,7 +90120,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "sending",
     "syntax": "[XP [ADJUNCT πέμπων] [HEAD ἔλεγε]] ἔλεγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전령을 보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -90132,7 +90132,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했으니",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -90276,7 +90276,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지고 있었으나",
     "gloss_en": "held",
     "syntax": "[TP [VP εἶχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -90494,7 +90494,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있었으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -90696,7 +90696,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "시도했으나,",
     "gloss_en": "to try",
     "syntax": "[TP [VP ἐπειρήθη]] 이 절의 정동사다.",
-    "background": "성채다.",
+    "background": "",
     "etymology": "πειράομαι는 πεῖρα의 '시도하다'다. pirate, empirical이 여기서 온다. PIE *per-(시도하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -90719,7 +90719,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~할 수",
     "gloss_en": "to be able",
     "syntax": "[XP [ADJUNCT δυνάμενος] [HEAD ἵζετο]] ἵζετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "할 수 없다.",
+    "background": "",
     "etymology": "δύναμαι는 '할 수 있다'다. dynamic이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -90765,7 +90765,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "앉았다",
     "gloss_en": "to sit down",
     "syntax": "[TP [VP ἵζετο]] 이 절의 정동사다.",
-    "background": "앉는다.",
+    "background": "",
     "etymology": "ἵζω는 '앉다'다. sit이 동계다. PIE *sed-(앉다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -90916,7 +90916,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "다스렸으니",
     "gloss_en": "were dividing",
     "syntax": "[TP [VP ἔνεμον]] 이 절의 정동사다.",
-    "background": "다스린다.",
+    "background": "",
     "etymology": "νέμω는 '나누어 가지다'다. nemesis, -nomy가 여기서 온다. PIE *nem-(나누다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -90994,7 +90994,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽였다는",
     "gloss_en": "to slay",
     "syntax": "[VP [HEAD ἔχει] [COMP φονεῦσαι]] ἔχει의 내용을 채우는 부정사다.",
-    "background": "죽인다.",
+    "background": "",
     "etymology": "φονεύω는 φόνος의 '죽이다'다. bane이 동계다. PIE *gʷʰen-(치다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -91039,7 +91039,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갖고 있다",
     "gloss_en": "has",
     "syntax": "[TP [VP ἔχει]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -91168,7 +91168,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "sending",
     "syntax": "[XP [ADJUNCT πέμπων] [HEAD ἐξέβαλλε]] ἐξέβαλλε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "사람을 보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -91180,7 +91180,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓아내려 하자",
     "gloss_en": "to cast out",
     "syntax": "[TP [VP ἐξέβαλλε]] 이 절의 정동사다.",
-    "background": "쫓아낸다.",
+    "background": "",
     "etymology": "ἐκβάλλω는 ἐκ과 βάλλω의 '내쫓다'다. ballistic이 동계다(Beekes, EDG)."
    },
    {
@@ -91325,7 +91325,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "와 있었으니",
     "gloss_en": "was present",
     "syntax": "[TP [VP παρῆν]] 이 절의 정동사다.",
-    "background": "와 있다.",
+    "background": "",
     "etymology": "πάρειμι는 παρά와 εἰμί의 '곁에 있다'다. PIE *h₁es-(있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -91436,7 +91436,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿아서",
     "gloss_en": "having arrived",
     "syntax": "[XP [ADJUNCT ἀπικόμενος] [HEAD ἀγηλατέει]] ἀγηλατέει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "병력이다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -91582,7 +91582,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하고",
     "gloss_en": "having made",
     "syntax": "[XP [ADJUNCT ποιήσας] [HEAD ἐπειρᾶτο]] ἐπειρᾶτο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -91639,7 +91639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "시도했고,",
     "gloss_en": "was trying",
     "syntax": "[TP [VP ἐπειρᾶτο]] 이 절의 정동사다.",
-    "background": "시도한다.",
+    "background": "",
     "etymology": "πειράομαι는 πεῖρα의 '시도하다'다. pirate, empirical이 여기서 온다. PIE *per-(시도하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -91728,7 +91728,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맡기려 했다.",
     "gloss_en": "to put into one's hands",
     "syntax": "[TP [VP ἐνεχείριζε]] 이 절의 정동사다.",
-    "background": "맡긴다.",
+    "background": "",
     "etymology": "ἐγχειρίζω는 ἐν과 χείρ의 '손에 맡기다'다. chiro-가 동계다(Beekes, EDG)."
    }
   ]
@@ -91813,7 +91813,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라지",
     "gloss_en": "to wish",
     "syntax": "[NP [HEAD βουλῆς] [ADJUNCT βουλομένης]] βουλῆς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -91825,7 +91825,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "복종하기를,",
     "gloss_en": "believe",
     "syntax": "[VP [HEAD βουλομένης] [COMP πείθεσθαι]] βουλομένης의 내용을 채우는 부정사다.",
-    "background": "복종한다.",
+    "background": "",
     "etymology": "πείθω는 '설득하다, 믿다'다. faith가 동계다. PIE *bʰeidʰ-(믿다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -92059,7 +92059,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "포위했다",
     "gloss_en": "to besiege",
     "syntax": "[TP [VP ἐπολιόρκεον]] 이 절의 정동사다.",
-    "background": "포위한다.",
+    "background": "",
     "etymology": "πολιορκέω는 πόλις와 ἕρκος의 '성을 에워싸다'다. police가 동계다(Beekes, EDG)."
    },
    {
@@ -92204,7 +92204,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였던",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -92333,7 +92333,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "올라가",
     "gloss_en": "went up, ascended",
     "syntax": "[TP [VP ἀνέβη]] 이 절의 정동사다.",
-    "background": "올라간다.",
+    "background": "",
     "etymology": "ἀναβαίνω는 ἀνά와 βαίνω의 '올라가다'다. anabasis가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -92378,7 +92378,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~하려",
     "gloss_en": "to be about to",
     "syntax": "[XP [ADJUNCT μέλλων] [HEAD ἤιε]] ἤιε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "하려 한다.",
+    "background": "",
     "etymology": "μέλλω는 '막 ~하려 하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -92412,7 +92412,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "차지하려,",
     "gloss_en": "to detain",
     "syntax": "[VP [HEAD μέλλων] [COMP κατασχήσειν]] μέλλων의 내용을 채우는 부정사다.",
-    "background": "차지한다.",
+    "background": "",
     "etymology": "κατέχω는 κατά와 ἔχω의 '붙들어 두다'다. PIE *seǵʰ-(쥐다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -92424,7 +92424,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔으니",
     "gloss_en": "came",
     "syntax": "[TP [VP ἤιε]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -92547,7 +92547,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어나",
     "gloss_en": "to drive from home",
     "syntax": "[XP [ADJUNCT ἐξαναστᾶσα] [HEAD εἶπε]] εἶπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "ἐξανίστημι는 ἐκ, ἀνά, ἵστημι의 '살던 곳에서 일어나 떠나게 하다'다(Beekes, EDG)."
    },
    {
@@ -92659,7 +92659,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -92715,7 +92715,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물러가라",
     "gloss_en": "to turn out, be possible",
     "syntax": "[TP [VP χώρεε]] 이 절의 정동사다.",
-    "background": "물러간다.",
+    "background": "",
     "etymology": "χωρέω는 χῶρος의 '자리를 내다, 가능하다'다. anchorite와 동계다(Beekes, EDG)."
    },
    {
@@ -92738,7 +92738,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들어오지",
     "gloss_en": "to enter",
     "syntax": "[TP [VP ἔσιθι]] 이 절의 정동사다.",
-    "background": "들어온다.",
+    "background": "",
     "etymology": "εἴσειμι는 εἰς와 εἶμι의 '들어가다'다(Beekes, EDG)."
    },
    {
@@ -92827,7 +92827,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들어오는 것이",
     "gloss_en": "to permit",
     "syntax": "[TP [DP παριέναι] [VP θεμιτὸν]] θεμιτὸν의 주어다.",
-    "background": "들어온다.",
+    "background": "",
     "etymology": "παρίημι는 παρά와 ἵημι의 '들여보내다'다. PIE *(H)yeh₁-(던지다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -92872,7 +92872,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -92939,7 +92939,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이",
     "gloss_en": "I am",
     "syntax": "[TP [VP εἰμι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -93113,7 +93113,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓겨났으니",
     "gloss_en": "to be driven out",
     "syntax": "[TP [VP ἐξέπιπτε]] 이 절의 정동사다.",
-    "background": "쫓겨난다.",
+    "background": "",
     "etymology": "ἐκπίπτω는 ἐκ과 πίπτω의 '쫓겨나다'다. symptom과 같은 뿌리다(Beekes, EDG)."
    },
    {
@@ -93202,7 +93202,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "묶었으니",
     "gloss_en": "they bound",
     "syntax": "[TP [VP κατέδησαν]] 이 절의 정동사다.",
-    "background": "묶는다.",
+    "background": "",
     "etymology": "καταδέω는 κατά와 δέω의 '묶다'다. diadem이 동계다(Beekes, EDG)."
    },
    {
@@ -93487,7 +93487,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽었다.",
     "gloss_en": "to end",
     "syntax": "[TP [VP ἐτελεύτησαν]] 이 절의 정동사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "τελευτάω는 τελευτή의 '마치다, 죽다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -93655,7 +93655,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈으니",
     "gloss_en": "to send",
     "syntax": "[TP [VP πέμπουσι]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -93711,7 +93711,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "wishing",
     "syntax": "[XP [ADJUNCT βουλόμενοι] [HEAD πέμπουσι]] πέμπουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -93723,7 +93723,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맺기를",
     "gloss_en": "to make",
     "syntax": "[VP [HEAD βουλόμενοι] [COMP ποιήσασθαι]] βουλόμενοι의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -93757,7 +93757,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알고 있었기에",
     "gloss_en": "to know",
     "syntax": "[TP [VP ἠπιστέατο]] 이 절의 정동사다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "ἐπίσταμαι는 ἐπί와 ἵσταμαι의 '잘 알다'다. epistemology가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -93842,7 +93842,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿은",
     "gloss_en": "to arrive",
     "syntax": "[NP [HEAD ἀγγέλων] [ADJUNCT ἀπικομένων]] ἀγγέλων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "닿는다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -93931,7 +93931,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하자",
     "gloss_en": "to say",
     "syntax": "[NP [HEAD ἀγγέλων] [ADJUNCT λεγόντων]] ἀγγέλων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -94021,7 +94021,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물었으니",
     "gloss_en": "asked",
     "syntax": "[TP [VP ἐπειρώτα]] 이 절의 정동사다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "ἐπειρωτάω는 ἐπί와 εἴρομαι의 '묻다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -94044,7 +94044,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD ἄνθρωποι] [ADJUNCT ἐόντες]] ἄνθρωποι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -94100,7 +94100,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는",
     "gloss_en": "to dwell",
     "syntax": "[NP [HEAD ἄνθρωποι] [ADJUNCT οἰκημένοι]] ἄνθρωποι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "산다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -94112,7 +94112,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하는가",
     "gloss_en": "to ask, need",
     "syntax": "[TP [VP δεοίατο]] 이 절의 정동사다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "δέομαι는 '청하다, 필요로 하다'다. PIE *dews-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -94146,7 +94146,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되기를,",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD Περσέων] [COMP γενέσθαι]] Περσέων의 내용을 채우는 부정사다.",
-    "background": "동맹이다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -94158,7 +94158,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고 나서",
     "gloss_en": "having learned",
     "syntax": "[XP [ADJUNCT πυθόμενος] [HEAD ἀπεκορύφου]] ἀπεκορύφου에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -94270,7 +94270,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바친다면",
     "gloss_en": "give",
     "syntax": "[TP [VP διδοῦσι]] 이 절의 정동사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "δίδωμι는 '주다'다. donation, dose가 동계다. PIE *deh₃-(주다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -94403,7 +94403,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맺겠고,",
     "gloss_en": "to make an agreement",
     "syntax": "[TP [VP συνετίθετο]] 이 절의 정동사다.",
-    "background": "약속한다.",
+    "background": "",
     "etymology": "συντίθεμαι는 σύν과 τίθημι의 '약속하다'다. synthesis가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -94460,7 +94460,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물러가라고",
     "gloss_en": "to depart",
     "syntax": "[VP [HEAD ἐκέλευε] [COMP ἀπαλλάσσεσθαι]] ἐκέλευε의 내용을 채우는 부정사다.",
-    "background": "물러간다.",
+    "background": "",
     "etymology": "ἀπαλλάσσω는 ἀπό와 ἀλλάσσω의 '떠나가다'다. ἄλλος에서 왔다(Beekes, EDG)."
    },
    {
@@ -94483,7 +94483,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했다.\"",
     "gloss_en": "was bidding",
     "syntax": "[TP [VP ἐκέλευε]] 이 절의 정동사다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    }
   ]
@@ -94579,7 +94579,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바치겠다고",
     "gloss_en": "to give",
     "syntax": "[VP [HEAD ἔφασαν] [COMP διδόναι]] ἔφασαν의 내용을 채우는 부정사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "δίδωμι는 '주다'다. donation, dose가 동계다. PIE *deh₃-(주다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -94591,7 +94591,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했으니,",
     "gloss_en": "claimed",
     "syntax": "[TP [VP ἔφασαν]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -94603,7 +94603,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "wishing",
     "syntax": "[XP [ADJUNCT βουλόμενοι] [HEAD ἔφασαν]] ἔφασαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -94637,7 +94637,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맺기를.",
     "gloss_en": "to make",
     "syntax": "[VP [HEAD βουλόμενοι] [COMP ποιήσασθαι]] βουλόμενοι의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -94682,7 +94682,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돌아가",
     "gloss_en": "to depart",
     "syntax": "[XP [ADJUNCT ἀπελθόντες] [HEAD εἶχον]] εἶχον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "돌아간다.",
+    "background": "",
     "etymology": "ἀπέρχομαι는 ἀπό와 ἔρχομαι의 '떠나가다'다. PIE *h₁ergʷʰ-(가다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -94749,7 +94749,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받았다.",
     "gloss_en": "held",
     "syntax": "[TP [VP εἶχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    }
   ]
@@ -94789,7 +94789,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알고",
     "gloss_en": "knowing",
     "syntax": "[XP [ADJUNCT ἐπιστάμενος] [HEAD συνέλεγε]] συνέλεγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "ἐπίσταμαι는 ἐπί와 ἵσταμαι의 '잘 알다'다. epistemology가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -94868,7 +94868,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "모았으니",
     "gloss_en": "to gather",
     "syntax": "[TP [VP συνέλεγε]] 이 절의 정동사다.",
-    "background": "모은다.",
+    "background": "",
     "etymology": "συλλέγω는 σύν과 λέγω의 '그러모으다'다. sylloge가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -94969,7 +94969,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "모으는,",
     "gloss_en": "to gather",
     "syntax": "[TP [VP συλλέγει]] 이 절의 정동사다.",
-    "background": "모은다.",
+    "background": "",
     "etymology": "συλλέγω는 σύν과 λέγω의 '그러모으다'다. sylloge가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -95004,7 +95004,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "willing, wishing",
     "syntax": "[XP [ADJUNCT ἐθέλων] [HEAD συνέλεγε]] συνέλεγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "ἐθέλω는 '바라다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -95082,7 +95082,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "wishing",
     "syntax": "[XP [ADJUNCT βουλόμενος] [HEAD συνέλεγε]] συνέλεγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -95105,7 +95105,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세우기를·",
     "gloss_en": "to appoint",
     "syntax": "[VP [HEAD βουλόμενος] [COMP καταστῆσαι]] βουλόμενος의 내용을 채우는 부정사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "καθίστημι는 κατά와 ἵστημι의 '세우다, 임명하다'다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -95256,7 +95256,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쳐들어왔고",
     "gloss_en": "made an incursion",
     "syntax": "[TP [VP ἐσέβαλε]] 이 절의 정동사다.",
-    "background": "쳐들어온다.",
+    "background": "",
     "etymology": "ἐσβάλλω는 ἐς(안으로)와 βάλλω(던지다)의 합성어다. PIE *gʷelH-(던지다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -95356,7 +95356,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령하며",
     "gloss_en": "to capture",
     "syntax": "[TP [VP αἱρέουσι]] 이 절의 정동사다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -95500,7 +95500,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약탈했으니",
     "gloss_en": "to harm, plunder",
     "syntax": "[TP [VP ἐσίνοντο]] 이 절의 정동사다.",
-    "background": "약탈한다.",
+    "background": "",
     "etymology": "σίνομαι는 '해치다, 약탈하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -95512,7 +95512,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쳐들어와",
     "gloss_en": "to be upon",
     "syntax": "[XP [ADJUNCT ἐπιόντες] [HEAD ἐσίνοντο]] ἐσίνοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "쳐들어온다.",
+    "background": "",
     "etymology": "ἔπεισι는 '위에 있다'다. PIE *h₁es-(있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -95601,7 +95601,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받았,",
     "gloss_en": "to hold",
     "syntax": "[NP [HEAD Ἀθηναῖοι] [ADJUNCT ἐχόμενοι]] Ἀθηναῖοι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -95679,7 +95679,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~하려 했고",
     "gloss_en": "were about to",
     "syntax": "[TP [VP ἔμελλον]] 이 절의 정동사다.",
-    "background": "하려 한다.",
+    "background": "",
     "etymology": "μέλλω는 '막 ~하려 하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -95736,7 +95736,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Πελοποννησίοισι] [ADJUNCT ἐοῦσι]] Πελοποννησίοισι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -95821,7 +95821,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~하려 하던",
     "gloss_en": "about to",
     "syntax": "[XP [ADJUNCT μελλόντων] [HEAD συνάψειν]] συνάψειν에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "하려 한다.",
+    "background": "",
     "etymology": "μέλλω는 '막 ~하려 하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -96057,7 +96057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물러갔고,",
     "gloss_en": "withdrew",
     "syntax": "[TP [VP ἀπαλλάσσοντο]] 이 절의 정동사다.",
-    "background": "물러간다.",
+    "background": "",
     "etymology": "ἀπαλλάσσω는 ἀπό와 ἀλλάσσω의 '떠나가다'다. ἄλλος에서 왔다(Beekes, EDG)."
    },
    {
@@ -96124,7 +96124,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD βασιλεὺς] [ADJUNCT ἐὼν]] βασιλεὺς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -96280,7 +96280,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이던",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD Δημάρητος] [ADJUNCT ἐὼν]] Δημάρητος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -96532,7 +96532,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "나갈 때",
     "gloss_en": "to go out",
     "syntax": "[NP [HEAD στρατιῆς] [ADJUNCT ἐξιούσης]] στρατιῆς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "출정한다.",
+    "background": "",
     "etymology": "ἐξέρχομαι는 ἐκ과 ἔρχομαι의 '나가다'다(Beekes, EDG)."
    },
    {
@@ -96656,7 +96656,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "남겨지고",
     "gloss_en": "to leave behind",
     "syntax": "[VP [HEAD νόμος] [COMP καταλείπεσθαι]] νόμος의 내용을 채우는 부정사다.",
-    "background": "남는다.",
+    "background": "",
     "etymology": "καταλείπω는 κατά와 λείπω의 '남겨 두다'다. eclipse가 동계다(Beekes, EDG)."
    },
    {
@@ -96822,7 +96822,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντες] [HEAD εἵποντο]] εἵποντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -96834,7 +96834,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "따랐다.",
     "gloss_en": "were following",
     "syntax": "[TP [VP εἵποντο]] 이 절의 정동사다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "ἕπομαι는 '따르다'다. sequence, social이 동계다. PIE *sekʷ-(따르다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -96907,7 +96907,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보고",
     "gloss_en": "seeing",
     "syntax": "[XP [ADJUNCT ὁρῶντες] [HEAD οἴχοντο]] οἴχοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "ὁράω는 '보다'다. panorama가 여기서 온다. PIE *wer-(지켜보다)에서 왔다. aware가 동계다(Beekes, EDG)."
    },
    {
@@ -97215,7 +97215,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿은 것이니",
     "gloss_en": "having arrived",
     "syntax": "[NP [HEAD Δωριέες] [ADJUNCT ἀπικόμενοι]] Δωριέες에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "닿는다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -97282,7 +97282,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쳐들어왔고",
     "gloss_en": "to invade",
     "syntax": "[NP [HEAD Δωριέες] [ADJUNCT ἐσβαλόντες]] Δωριέες에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "쳐들어온다.",
+    "background": "",
     "etymology": "ἐσβάλλω는 εἰς와 βάλλω의 '들어서다'다(Beekes, EDG)."
    },
    {
@@ -97504,7 +97504,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왕이던 때",
     "gloss_en": "reigning",
     "syntax": "[NP [HEAD Κόδρου] [ADJUNCT βασιλεύοντος]] Κόδρου에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "왕이다.",
+    "background": "",
     "etymology": "βασιλεύω는 βασιλεύς의 '왕으로 다스리다'다. basilica가 동계다(Beekes, EDG)."
    },
    {
@@ -97549,7 +97549,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불릴 것이다·",
     "gloss_en": "to summon",
     "syntax": "[TP [VP καλέοιτο]] 이 절의 정동사다.",
-    "background": "부른다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -97649,7 +97649,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "위해 출발해",
     "gloss_en": "having set out",
     "syntax": "[XP [ADJUNCT ὁρμηθέντες] [HEAD ἀπίκοντο]] ἀπίκοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "출발한다.",
+    "background": "",
     "etymology": "ὁρμάω는 ὁρμή의 '출발하다'다. hormone이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -97683,7 +97683,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿았고,",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "닿는다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -97772,7 +97772,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이끌고",
     "gloss_en": "leading, bringing",
     "syntax": "[XP [ADJUNCT ἄγων] [HEAD ἐσέβαλε]] ἐσέβαλε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "이끈다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, pedagogue가 여기서 온다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -97795,7 +97795,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쳐들어왔다.",
     "gloss_en": "made an incursion",
     "syntax": "[TP [VP ἐσέβαλε]] 이 절의 정동사다.",
-    "background": "쳐들어온다.",
+    "background": "",
     "etymology": "ἐσβάλλω는 ἐς(안으로)와 βάλλω(던지다)의 합성어다. PIE *gʷelH-(던지다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -97851,7 +97851,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쳐들어왔다",
     "gloss_en": "to invade",
     "syntax": "[TP [VP ἐσέβαλον]] 이 절의 정동사다.",
-    "background": "쳐들어온다.",
+    "background": "",
     "etymology": "ἐσβάλλω는 ἐς(안으로)와 βάλλω(던지다)의 합성어다. PIE *gʷelH-(던지다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -97992,7 +97992,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "wishing",
     "syntax": "[XP [ADJUNCT βουλόμενοι] [HEAD ποιεῦνται]] ποιεῦνται에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -98026,7 +98026,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하였으니",
     "gloss_en": "to make",
     "syntax": "[TP [VP ποιεῦνται]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -98104,7 +98104,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도우러",
     "gloss_en": "go to the rescue",
     "syntax": "[TP [VP βοηθέουσι]] 이 절의 정동사다.",
-    "background": "돕는다.",
+    "background": "",
     "etymology": "βοηθέω는 βοή와 θέω의 '외침에 달려가 돕다'다(Beekes, EDG)."
    },
    {
@@ -98171,7 +98171,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보고",
     "gloss_en": "to see",
     "syntax": "[NP [HEAD Ἀθηναίοισι] [ADJUNCT ἰδοῦσι]] Ἀθηναίοισι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "ὁράω는 '보다'다. panorama가 여기서 온다. PIE *wer-(지켜보다)에서 왔다. aware가 동계다(Beekes, EDG)."
    },
    {
@@ -98205,7 +98205,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "결정되었다",
     "gloss_en": "seemed",
     "syntax": "[TP [VP ἔδοξε]] 이 절의 정동사다.",
-    "background": "결정된다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -98301,7 +98301,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞붙었고",
     "gloss_en": "to engage in battle",
     "syntax": "[TP [VP συμβάλλουσί]] 이 절의 정동사다.",
-    "background": "전투를 벌인다.",
+    "background": "",
     "etymology": "συμβάλλω는 σύν과 βάλλω의 '맞붙다'다. symbol이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -98401,7 +98401,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이겼으며,",
     "gloss_en": "to get possession of",
     "syntax": "[TP [VP ἐκράτησαν]] 이 절의 정동사다.",
-    "background": "이긴다.",
+    "background": "",
     "etymology": "κρατέω는 κράτος의 '이기다'다. -cracy가 여기서 온다. PIE *kret-(힘)에서 왔다(Beekes, EDG)."
    },
    {
@@ -98446,7 +98446,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽이고",
     "gloss_en": "to murder",
     "syntax": "[XP [ADJUNCT φονεύσαντες] [HEAD ἐζώγρησαν]] ἐζώγρησαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "죽인다.",
+    "background": "",
     "etymology": "φονεύω는 φόνος의 '죽이다'다. bane이 동계다. PIE *gʷʰen-(치다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -98569,7 +98569,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너",
     "gloss_en": "to cross",
     "syntax": "[XP [ADJUNCT διαβάντες] [HEAD συμβάλλουσι]] συμβάλλουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건넌다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -98614,7 +98614,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞붙었고",
     "gloss_en": "to engage in battle",
     "syntax": "[TP [VP συμβάλλουσι]] 이 절의 정동사다.",
-    "background": "맞붙는다.",
+    "background": "",
     "etymology": "συμβάλλω는 σύν과 βάλλω의 '맞붙다'다. symbol이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -98659,7 +98659,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이기고",
     "gloss_en": "having won",
     "syntax": "[XP [ADJUNCT νικήσαντες] [HEAD λείπουσι]] λείπουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "이긴다.",
+    "background": "",
     "etymology": "νικάω는 νίκη의 '이기다'다. Nike, Nicholas가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -98781,7 +98781,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "남겨 두었다.",
     "gloss_en": "to leave",
     "syntax": "[TP [VP λείπουσι]] 이 절의 정동사다.",
-    "background": "남긴다.",
+    "background": "",
     "etymology": "λείπω는 '남기다'다. eclipse, loan이 동계다. PIE *leikʷ-(남기다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -98989,7 +98989,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "붙들어 두었으니",
     "gloss_en": "held",
     "syntax": "[TP [VP εἶχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -99045,7 +99045,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "묶어·",
     "gloss_en": "having bound",
     "syntax": "[XP [ADJUNCT δήσαντες] [HEAD εἶχον]] εἶχον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "묶는다.",
+    "background": "",
     "etymology": "δέομαι는 '청하다, 필요로 하다'다. PIE *dews-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -99314,7 +99314,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있었으니",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -99578,7 +99578,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바쳤으니",
     "gloss_en": "to dedicate",
     "syntax": "[TP [VP ἀνέθηκαν]] 이 절의 정동사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "ἀνατίθημι는 ἀνά와 τίθημι(놓다)의 '바치다'다. PIE *dʰeh₁-에서 왔다. anathema가 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -99590,7 +99590,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들어",
     "gloss_en": "having had made",
     "syntax": "[XP [ADJUNCT ποιησάμενοι] [HEAD ἀνέθηκαν]] ἀνέθηκαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -99691,7 +99691,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들어가는 (이에게)",
     "gloss_en": "as one enters",
     "syntax": "[VP [V ἕστηκε] [OBL ἐσιόντι]] ἕστηκε에 걸리는 여격이다.",
-    "background": "들어간다.",
+    "background": "",
     "etymology": "ἐς와 εἶμι('가다')의 합성이다. PIE *h₁ey-로 라틴어 eō, 산스크리트어 éti가 동계어다. '안으로 가다'가 뜻이다. 현대 그리스어 είσοδος의 계열은 ὁδός를 쓴다(Beekes, EDG s.v. εἶμι)."
    },
    {
@@ -100058,7 +100058,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바쳤노라.\"",
     "gloss_en": "they made, placed",
     "syntax": "[TP [VP ἔθεσαν]] 이 절의 정동사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "τίθημι는 '놓다, 제정하다'다. thesis, theme이 여기서 온다. PIE *dʰeh₁-(놓다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -100243,7 +100243,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다",
     "gloss_en": "there are",
     "syntax": "[TP [VP ἔστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -100378,7 +100378,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였다",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -100423,7 +100423,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벗어나자",
     "gloss_en": "to depart",
     "syntax": "[XP [ADJUNCT ἀπαλλαχθέντες] [HEAD ἐγένοντο]] ἐγένοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "해방된다.",
+    "background": "",
     "etymology": "ἀπαλλάσσω는 ἀπό와 ἀλλάσσω의 '떠나가다'다. ἄλλος에서 왔다(Beekes, EDG)."
    },
    {
@@ -100479,7 +100479,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었다.",
     "gloss_en": "became",
     "syntax": "[TP [VP ἐγένοντο]] 이 절의 정동사다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -100491,7 +100491,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보여 준다",
     "gloss_en": "to show",
     "syntax": "[TP [VP δηλοῖ]] 이 절의 정동사다.",
-    "background": "증거다.",
+    "background": "",
     "etymology": "δηλόω는 δῆλος의 '분명히 하다'다. psyche-delic이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -100605,7 +100605,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "해방되자",
     "gloss_en": "to set free",
     "syntax": "[XP [ADJUNCT ἐλευθερωθέντων] [HEAD προεθυμέετο]] προεθυμέετο에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "해방된다.",
+    "background": "",
     "etymology": "ἐλευθερόω는 ἐλεύθερος의 '해방하다'다. liberty가 동계다(Beekes, EDG)."
    },
    {
@@ -100735,7 +100735,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하고 있었다.",
     "gloss_en": "to exact",
     "syntax": "[TP [VP ἔπρησσον]] 이 절의 정동사다.",
-    "background": "행한다.",
+    "background": "",
     "etymology": "πρήσσω는 '행하다, 되어 가다'다. practice, pragmatic이 여기서 온다. PIE *per-(건너다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -100813,7 +100813,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈으니,",
     "gloss_en": "sent",
     "syntax": "[TP [VP ἔπεμπον]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -100825,7 +100825,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "wishing",
     "syntax": "[XP [ADJUNCT βουλόμενοι] [HEAD ἔπεμπον]] ἔπεμπον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -100948,7 +100948,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했으니",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔφη]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -100971,7 +100971,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있을",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἔφη] [COMP εἶναι]] ἔφη의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -101027,7 +101027,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알려",
     "gloss_en": "to declare",
     "syntax": "[NP [HEAD τῶν] [ADJUNCT ἐξενείκαντας]] τῶν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "알린다.",
+    "background": "",
     "etymology": "ἐκφέρω는 ἐκ과 φέρω의 '의견을 내놓다'다(Beekes, EDG)."
    },
    {
@@ -101039,7 +101039,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했다",
     "gloss_en": "was bidding",
     "syntax": "[TP [VP ἐκέλευε]] 이 절의 정동사다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -101073,7 +101073,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하라고.",
     "gloss_en": "to ask",
     "syntax": "[VP [HEAD ἐκέλευε] [COMP δέεσθαι]] ἐκέλευε의 내용을 채우는 부정사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -101091,7 +101091,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돌아오자",
     "gloss_en": "to depart",
     "syntax": "[PartP ἀπελθόντων] 속격 분사로 상황을 덧붙인다.",
-    "background": "돌아온다.",
+    "background": "",
     "etymology": "ἀπέρχομαι는 ἀπό와 ἔρχομαι의 '떠나가다'다. PIE *h₁ergʷʰ-(가다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -101136,7 +101136,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "내놓았고",
     "gloss_en": "they were carrying out (for burial)",
     "syntax": "[TP [VP ἐξέφερον]] 이 절의 정동사다.",
-    "background": "내놓는다.",
+    "background": "",
     "etymology": "ἐκφέρω는 ἐκ과 φέρω의 '의견을 내놓다'다(Beekes, EDG)."
    },
    {
@@ -101181,7 +101181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "열어·",
     "gloss_en": "having had made",
     "syntax": "[XP [ADJUNCT ποιησάμενοι] [HEAD ἐξέφερον]] ἐξέφερον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -101204,7 +101204,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들었을 때",
     "gloss_en": "were learning",
     "syntax": "[TP [VP ἐπυνθάνοντο]] 이 절의 정동사다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -101227,7 +101227,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하는 것을",
     "gloss_en": "to say",
     "syntax": "[XP [ADJUNCT λεγόντων] [HEAD ἐπυνθάνοντο]] ἐπυνθάνοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -101272,7 +101272,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하라고,",
     "gloss_en": "to ask",
     "syntax": "[VP [HEAD λεγόντων] [COMP δέεσθαι]] λεγόντων의 내용을 채우는 부정사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -101284,7 +101284,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "to say",
     "syntax": "[TP [VP εἶπαν]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -101318,7 +101318,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고",
     "gloss_en": "having heard",
     "syntax": "[XP [ADJUNCT ἀκούσαντες] [HEAD εἶπαν]] εἶπαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
    {
@@ -101385,7 +101385,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살고",
     "gloss_en": "they inhabit",
     "syntax": "[TP [VP οἰκέουσι]] 이 절의 정동사다.",
-    "background": "산다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -101529,7 +101529,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "싸우며",
     "gloss_en": "to fight",
     "syntax": "[XP [ADJUNCT μαχόμενοι] [HEAD συνδιαφέρουσι]] συνδιαφέρουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "싸운다.",
+    "background": "",
     "etymology": "μάχομαι는 '싸우다'다. -machy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -101597,7 +101597,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~해야 하는가",
     "gloss_en": "one must",
     "syntax": "[TP [VP δεῖ]] 이 절의 정동사다.",
-    "background": "해야 한다.",
+    "background": "",
     "etymology": "δεῖ는 '~해야 한다'다. δέω(모자라다)에서 왔고 deontology가 동계다. PIE *dews-(모자라다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -101631,7 +101631,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청해야?",
     "gloss_en": "to ask",
     "syntax": "[VP [HEAD δεῖ] [COMP δέεσθαι]] δεῖ의 내용을 채우는 부정사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -101698,7 +101698,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~일지",
     "gloss_en": "be",
     "syntax": "[TP [VP ᾖ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -101761,7 +101761,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -101840,7 +101840,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생각된다",
     "gloss_en": "I think",
     "syntax": "[TP [VP δοκέω]] 이 절의 정동사다.",
-    "background": "생각된다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -101875,7 +101875,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라는",
     "gloss_en": "wishes",
     "syntax": "[TP [VP θέλει]] 이 절의 정동사다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "ἐθέλω는 '바라다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -101887,7 +101887,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하기를",
     "gloss_en": "to be speaking",
     "syntax": "[VP [HEAD θέλει] [COMP λέγειν]] θέλει의 내용을 채우는 부정사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -101943,7 +101943,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말해진다",
     "gloss_en": "to say",
     "syntax": "[TP [VP λέγονται]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -101955,7 +101955,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "태어났다고",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD λέγονται] [COMP γενέσθαι]] λέγονται의 내용을 채우는 부정사다.",
-    "background": "태어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -102044,7 +102044,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이므로,",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐουσέων] [HEAD δέεσθαι]] δέεσθαι에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -102056,7 +102056,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생각하기에",
     "gloss_en": "I think",
     "syntax": "[TP [VP δοκέω]] 이 절의 정동사다.",
-    "background": "생각한다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -102090,7 +102090,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하라고",
     "gloss_en": "to ask",
     "syntax": "[VP [HEAD δοκέω] [COMP δέεσθαι]] δοκέω의 내용을 채우는 부정사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -102124,7 +102124,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "신탁을 내렸다",
     "gloss_en": "to consult, proclaim",
     "syntax": "[VP [HEAD δοκέω] [COMP χρῇσαι]] δοκέω의 내용을 채우는 부정사다.",
-    "background": "신탁을 내린다.",
+    "background": "",
     "etymology": "χράω는 '신탁을 내리다, 구하다'다. PIE *ǵʰer-(원하다)에 잇기도 한다(Beekes, EDG)."
    },
    {
@@ -102147,7 +102147,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되라고.\"",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD χρῇσαι] [COMP γενέσθαι]] χρῇσαι의 내용을 채우는 부정사다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    }
   ]
@@ -102242,7 +102242,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겨졌으니",
     "gloss_en": "seemed",
     "syntax": "[TP [VP ἐδόκεε]] 이 절의 정동사다.",
-    "background": "여겨진다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -102277,7 +102277,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "having sent",
     "syntax": "[XP [ADJUNCT πέμψαντες] [HEAD ἐδέοντο]] ἐδέοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -102289,7 +102289,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청했다",
     "gloss_en": "were asking",
     "syntax": "[TP [VP ἐδέοντο]] 이 절의 정동사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -102368,7 +102368,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도우라고,",
     "gloss_en": "to bring aid",
     "syntax": "[VP [HEAD ἐπικαλεόμενοι] [COMP βοηθέειν]] ἐπικαλεόμενοι의 내용을 채우는 부정사다.",
-    "background": "돕는다.",
+    "background": "",
     "etymology": "βοηθέω는 βοή와 θέω의 '외침에 달려가 돕다'다(Beekes, EDG)."
    },
    {
@@ -102391,7 +102391,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이니",
     "gloss_en": "those living",
     "syntax": "[XP [ADJUNCT ἐόντων] [HEAD βοηθέειν]] βοηθέειν에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -102447,7 +102447,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하는 (이들에게)",
     "gloss_en": "to ask",
     "syntax": "[VP [OBJ αἰτέουσι]] 동사의 직접목적어다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "αἰτέω는 '달라고 하다'다. etiology와의 관계는 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -102504,7 +102504,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다.",
     "gloss_en": "claimed",
     "syntax": "[TP [VP ἔφασαν]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    }
   ]
@@ -102722,7 +102722,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "having sent",
     "syntax": "[XP [ADJUNCT πέμψαντες] [HEAD ἐδέοντο]] ἐδέοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -102823,7 +102823,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청했다.",
     "gloss_en": "were asking",
     "syntax": "[TP [VP ἐδέοντο]] 이 절의 정동사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -103009,7 +103009,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청하자",
     "gloss_en": "to ask, need",
     "syntax": "[NP [HEAD Ἀθηναίοισι] [ADJUNCT δεηθέντων]] Ἀθηναίοισι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 '청하다, 필요로 하다'다. PIE *dews-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -103117,7 +103117,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "항해해 가",
     "gloss_en": "having sailed against",
     "syntax": "[XP [ADJUNCT ἐπιπλώσαντες] [HEAD ἔσυραν]] ἔσυραν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "항해한다.",
+    "background": "",
     "etymology": "어원: ἐπιπλώω('~위로 항해하다')는 전치사 ἐπί('~위로')와 동사 πλώω(πλέω '항해하다'의 장모음 변이형)의 합성어다(Chantraine DELG, LSJ). πλέω/πλώω는 PIE 어근 *plew-('흐르다·뜨다·항해하다')에서 유래하며 산스크리트어 plávate('헤엄치다·뜨다'), 라틴어 pluō('비가 오다'), 영어 flow('흐르다'), float('뜨다'), fleet('함대')가 동계어다(Beekes EDG). 호메로스에서는 o-등급 어근 *plō-에 무어간 부정과거 어미가 직접 붙은 ἐπέπλως가 운율에 맞춰 쓰였다. 현대 영어 'flow', 'float', 'pluvial(비의)' 등이 같은 어근에서 나왔다."
    },
    {
@@ -103206,7 +103206,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약탈했고",
     "gloss_en": "to sweep, plunder",
     "syntax": "[TP [VP ἔσυραν]] 이 절의 정동사다.",
-    "background": "약탈한다.",
+    "background": "",
     "etymology": "σύρω는 '쓸어 가다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -103306,7 +103306,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하면서",
     "gloss_en": "to make",
     "syntax": "[XP [ADJUNCT ποιεῦντες] [HEAD ἔσυραν]] ἔσυραν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -103491,7 +103491,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생겼으니",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "생긴다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -103680,7 +103680,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물었으니",
     "gloss_en": "consulted",
     "syntax": "[TP [VP ἐχρέωντο]] 이 절의 정동사다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "χράω는 '신탁을 내리다, 구하다'다. PIE *ǵʰer-(원하다)에 잇기도 한다(Beekes, EDG)."
    },
    {
@@ -103758,7 +103758,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했으니",
     "gloss_en": "was bidding",
     "syntax": "[TP [VP ἐκέλευε]] 이 절의 정동사다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -103825,7 +103825,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세우라고",
     "gloss_en": "to found",
     "syntax": "[VP [HEAD ἐκέλευε] [COMP ἱδρύσασθαι]] ἐκέλευε의 내용을 채우는 부정사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "ἱδρύω는 ἕζομαι의 '자리 잡게 하다, 세우다'다. sit이 동계다(Beekes, EDG)."
    },
    {
@@ -103859,7 +103859,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세우면",
     "gloss_en": "to found",
     "syntax": "[XP [ADJUNCT ἱδρυσαμένοισι] [HEAD συνοίσεσθαι]] συνοίσεσθαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "ἱδρύω는 ἕζομαι의 '자리 잡게 하다, 세우다'다. sit이 동계다(Beekes, EDG)."
    },
    {
@@ -103900,7 +103900,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물었다",
     "gloss_en": "to ask",
     "syntax": "[TP [VP ἐπειρώτεον]] 이 절의 정동사다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "ἐπειρωτάω는 ἐπί와 εἴρομαι의 '묻다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -104134,7 +104134,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "청했다",
     "gloss_en": "were asking",
     "syntax": "[TP [VP ἐδέοντο]] 이 절의 정동사다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "δέομαι는 δέω의 '아쉬워하다, 청하다'다. PIE *dew-(모자라다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -104269,7 +104269,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여기며",
     "gloss_en": "to believe",
     "syntax": "[XP [ADJUNCT νομίζοντες] [HEAD ἐδέοντο]] ἐδέοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "여긴다.",
+    "background": "",
     "etymology": "νομίζω는 νόμος의 '관습으로 삼다'다. nemesis가 동계다(Beekes, EDG)."
    },
    {
@@ -104281,7 +104281,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고.",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD νομίζοντες] [COMP εἶναι]] νομίζοντες의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -104510,7 +104510,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "주겠다고",
     "gloss_en": "would give",
     "syntax": "[VP [HEAD ἔφασαν] [COMP δώσειν]] ἔφασαν의 내용을 채우는 부정사다.",
-    "background": "준다.",
+    "background": "",
     "etymology": "δίδωμι는 '주다'다. donation, dose가 동계다. PIE *deh₃-(주다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -104522,7 +104522,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했으니",
     "gloss_en": "claimed",
     "syntax": "[TP [VP ἔφασαν]] 이 절의 정동사다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -104556,7 +104556,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바치겠다는",
     "gloss_en": "to lead back",
     "syntax": "[TP [VP ἀπάξουσι]] 이 절의 정동사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "ἀπάγω는 ἀπό와 ἄγω의 '바쳐야 할 것을 가져가다'다. agent가 동계다(Beekes, EDG)."
    },
    {
@@ -104689,7 +104689,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "동의한 뒤",
     "gloss_en": "to agree",
     "syntax": "[XP [ADJUNCT καταινέσαντες] [HEAD ἔτυχον]] ἔτυχον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "동의한다.",
+    "background": "",
     "etymology": "καταινέω는 κατά와 αἰνέω의 '동의하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -104790,7 +104790,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "얻었고",
     "gloss_en": "to happen",
     "syntax": "[TP [VP ἔτυχον]] 이 절의 정동사다.",
-    "background": "얻는다.",
+    "background": "",
     "etymology": "τυγχάνω는 '얻다, 마침 ~하다'다. PIE *dʰewgʰ-(쓸모 있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -104880,7 +104880,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세웠다·",
     "gloss_en": "to set up",
     "syntax": "[TP [VP ἱδρύσαντο]] 이 절의 정동사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "ἱδρύω는 ἕζομαι의 '자리 잡게 하다, 세우다'다. sit이 동계다(Beekes, EDG)."
    },
    {
@@ -104992,7 +104992,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "치렀다",
     "gloss_en": "to carry out",
     "syntax": "[TP [VP ἐπετέλεον]] 이 절의 정동사다.",
-    "background": "치른다.",
+    "background": "",
     "etymology": "ἐπιτελέω는 ἐπί와 τελέω의 '치르다, 이루다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -105143,7 +105143,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "따랐으니",
     "gloss_en": "to hear",
     "syntax": "[TP [VP ἤκουον]] 이 절의 정동사다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
    {
@@ -105210,7 +105210,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너가",
     "gloss_en": "to cross over",
     "syntax": "[XP [ADJUNCT διαβαίνοντες] [HEAD ἐδίδοσάν]] ἐδίδοσάν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건너간다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -105278,7 +105278,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받았으며",
     "gloss_en": "to take",
     "syntax": "[TP [VP ἐλάμβανον]] 이 절의 정동사다.",
-    "background": "받는다.",
+    "background": "",
     "etymology": "λαμβάνω는 '잡다, 받다'다. syllable, epilepsy가 여기서 온다. PIE *(s)lh₂gʷ-(쥐다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -105519,7 +105519,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이던",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντες] [HEAD ἐδηλέοντο]] ἐδηλέοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -105776,7 +105776,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가져갔으며",
     "gloss_en": "to convey",
     "syntax": "[TP [VP ἐκόμισάν]] 이 절의 정동사다.",
-    "background": "가져간다.",
+    "background": "",
     "etymology": "κομίζομαι는 '건너가다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -105810,7 +105810,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세웠으니",
     "gloss_en": "to set up",
     "syntax": "[TP [VP ἱδρύσαντο]] 이 절의 정동사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "ἱδρύω는 ἕζομαι의 '자리 잡게 하다, 세우다'다. sit이 동계다(Beekes, EDG)."
    },
    {
@@ -105921,7 +105921,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -106061,7 +106061,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세우고",
     "gloss_en": "to found",
     "syntax": "[XP [ADJUNCT ἱδρυσάμενοι] [HEAD ἱλάσκοντο]] ἱλάσκοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "ἱδρύω는 ἕζομαι의 '자리 잡게 하다, 세우다'다. sit이 동계다(Beekes, EDG)."
    },
    {
@@ -106228,7 +106228,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "임명되어",
     "gloss_en": "to point out",
     "syntax": "[NP [HEAD ἀνδρῶν] [ADJUNCT ἀποδεικνυμένων]] ἀνδρῶν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "임명한다.",
+    "background": "",
     "etymology": "ἀποδείκνυμι는 ἀπό와 δείκνυμι의 '보여 주다'다. diction이 동계다. PIE *deiḱ-(가리키다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -106317,7 +106317,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했으니",
     "gloss_en": "proclaimed",
     "syntax": "[TP [VP ἠγόρευον]] 이 절의 정동사다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "ἀγορεύω는 ἀγορά의 '말하다'다. category, allegory가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -106517,7 +106517,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -106724,7 +106724,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "치르고 있었다.",
     "gloss_en": "to carry out",
     "syntax": "[TP [VP ἐπετέλεον]] 이 절의 정동사다.",
-    "background": "치른다.",
+    "background": "",
     "etymology": "ἐπιτελέω는 ἐπί와 τελέω의 '치르다, 이루다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -106736,7 +106736,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "having sent",
     "syntax": "[XP [ADJUNCT πέμψαντες] [HEAD ἐμήνιον]] ἐμήνιον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "사람을 보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -106938,7 +106938,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가지고 있던",
     "gloss_en": "held",
     "syntax": "[TP [VP εἶχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -107005,7 +107005,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "치렀고",
     "gloss_en": "to carry out",
     "syntax": "[VP [HEAD ἀπέφαινον] [COMP ἐπιτελέειν]] ἀπέφαινον의 내용을 채우는 부정사다.",
-    "background": "치른다.",
+    "background": "",
     "etymology": "ἐπιτελέω는 ἐπί와 τελέω의 '치르다, 이루다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -107107,7 +107107,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἀπέφαινον] [COMP εἶναι]] ἀπέφαινον의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -107119,7 +107119,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바치는 것이",
     "gloss_en": "to bring back",
     "syntax": "[VP [HEAD εἶναι] [COMP ἀποφέρειν]] εἶναι의 내용을 채우는 부정사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "ἀποφέρω는 ἀπό와 φέρω의 '갚아 바치다'다(Beekes, EDG)."
    },
    {
@@ -107164,7 +107164,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진 (이들)",
     "gloss_en": "having, possessing",
     "syntax": "[VP [V πρήσσεσθαι] [OBJ ἔχοντας]] πρήσσεσθαι의 직접목적어다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -107210,7 +107210,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했다.",
     "gloss_en": "urged on, bade",
     "syntax": "[TP [VP ἐκέλευον]] 이 절의 정동사다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    }
   ]
@@ -107294,7 +107294,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "having sent",
     "syntax": "[XP [ADJUNCT πέμψαντες] [HEAD ἀπαίτεον]] ἀπαίτεον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -107373,7 +107373,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "claimed",
     "syntax": "[TP [VP ἔφασαν]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -107429,7 +107429,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἔφασαν] [COMP εἶναι]] ἔφασαν의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -107502,7 +107502,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -107681,7 +107681,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "닿아서",
     "gloss_en": "having arrived",
     "syntax": "[XP [ADJUNCT ἀπικόμενοι] [HEAD ἐπειρῶντο]] ἐπειρῶντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -107781,7 +107781,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD ἀγάλματα] [ADJUNCT ἐόντα]] ἀγάλματα에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -107793,7 +107793,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "시도했다",
     "gloss_en": "made trial",
     "syntax": "[TP [VP ἐπειρῶντο]] 이 절의 정동사다.",
-    "background": "시도한다.",
+    "background": "",
     "etymology": "πειράομαι는 πεῖρα의 '시도하다'다. pirate, empirical이 여기서 온다. PIE *per-(시도하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -107872,7 +107872,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도로 가져가려고.",
     "gloss_en": "to carry back",
     "syntax": "[TP [VP ἀνακομίσωνται]] 이 절의 정동사다.",
-    "background": "가져간다.",
+    "background": "",
     "etymology": "ἀνακομίζω는 ἀνά와 κομίζω의 '도로 실어 가다'다. 어원은 확실하지 않다(Beekes, EDG)."
    }
   ]
@@ -107901,7 +107901,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "할 수 없자",
     "gloss_en": "being able",
     "syntax": "[NP [HEAD τούτῳ] [ADJUNCT δυναμένους]] τούτῳ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "할 수 없다.",
+    "background": "",
     "etymology": "δύναμαι는 '할 수 있다'다. dynamic이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -108148,7 +108148,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어났다·",
     "gloss_en": "to happen to",
     "syntax": "[VP [HEAD ἕλκουσι] [COMP ἐπιγενέσθαι]] ἕλκουσι의 내용을 채우는 부정사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "ἐπιγίγνομαι는 ἐπί와 γίγνομαι의 '닥치다'다. gene이 동계다(Beekes, EDG)."
    },
    {
@@ -108250,7 +108250,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "겪고서",
     "gloss_en": "to suffer",
     "syntax": "[NP [HEAD ἀλλήλους] [ADJUNCT παθόντας]] ἀλλήλους에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "겪는다.",
+    "background": "",
     "etymology": "πάσχω는 '겪다'다. pathos, passion이 동계다. PIE *kʷendʰ-(겪다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -108284,7 +108284,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽였으니",
     "gloss_en": "to kill",
     "syntax": "[VP [HEAD ἀλλοφρονῆσαι] [COMP κτείνειν]] ἀλλοφρονῆσαι의 내용을 채우는 부정사다.",
-    "background": "죽인다.",
+    "background": "",
     "etymology": "κτείνω는 '죽이다'다. PIE *tken-(치다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -108384,7 +108384,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "남아",
     "gloss_en": "to leave",
     "syntax": "[NP [HEAD αὐτὸν] [ADJUNCT λειφθέντα]] αὐτὸν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "남는다.",
+    "background": "",
     "etymology": "λείπω는 '남기다'다. eclipse, loan이 동계다. PIE *leikʷ-(남기다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -108480,7 +108480,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어났다고",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD λέγουσι] [COMP γενέσθαι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -108492,7 +108492,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다,",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -108559,7 +108559,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "온 것이",
     "gloss_en": "to have arrived",
     "syntax": "[VP [HEAD δὲ] [COMP ἀπικέσθαι]] δὲ의 내용을 채우는 부정사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -108715,7 +108715,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있지",
     "gloss_en": "to be",
     "syntax": "[TP [VP ἐοῦσαι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -108805,7 +108805,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쳐들어왔고",
     "gloss_en": "to float on",
     "syntax": "[VP [HEAD δὲ] [COMP ἐπιπλέειν]] δὲ의 내용을 채우는 부정사다.",
-    "background": "배다.",
+    "background": "",
     "etymology": "ἐπιπλέω는 ἐπί와 πλέω의 '배에 타고 항해하다'다. flow가 동계다(Beekes, EDG)."
    },
    {
@@ -108957,7 +108957,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "할 수",
     "gloss_en": "they are able",
     "syntax": "[TP [VP ἔχουσι]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -109059,7 +109059,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD συγγινωσκόμενοι] [COMP εἶναι]] συγγινωσκόμενοι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -109149,7 +109149,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라고",
     "gloss_en": "wishing",
     "syntax": "[XP [ADJUNCT βουλόμενοι] [HEAD ποιῆσαι]] ποιῆσαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -109161,7 +109161,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하려고",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD βουλόμενοι] [COMP ποιῆσαι]] βουλόμενοι의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -109206,7 +109206,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "실제로 했다.",
     "gloss_en": "made",
     "syntax": "[TP [VP ἐποίησαν]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    }
   ]
@@ -109312,7 +109312,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞서 서자,",
     "gloss_en": "to appoint",
     "syntax": "[TP [VP κατίστατο]] 이 절의 정동사다.",
-    "background": "맞선다.",
+    "background": "",
     "etymology": "καθίστημι는 κατά와 ἵστημι의 '세우다, 임명하다'다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -109425,7 +109425,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "할 수 없자",
     "gloss_en": "being able",
     "syntax": "[XP [ADJUNCT δυναμένους] [HEAD ἕλκειν]] ἕλκειν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "할 수 없다.",
+    "background": "",
     "etymology": "δύναμαι는 '할 수 있다'다. dynamic이 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -109639,7 +109639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "했다고,",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD ἐς] [COMP ποιῆσαι]] ἐς의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -109695,7 +109695,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며,",
     "gloss_en": "saying",
     "syntax": "[XP [ADJUNCT λέγοντες] [HEAD ποιῆσαι]] ποιῆσαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -109885,7 +109885,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지녔다고.",
     "gloss_en": "having",
     "syntax": "[NP [HEAD αὐτὰ] [ADJUNCT ἔχοντα]] αὐτὰ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    }
   ]
@@ -109947,7 +109947,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "했다고·",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD λέγουσι] [COMP ποιέειν]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -109992,7 +109992,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -110049,7 +110049,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하려 한다",
     "gloss_en": "were about to",
     "syntax": "[TP [VP μέλλοιεν]] 이 절의 정동사다.",
-    "background": "하려 한다.",
+    "background": "",
     "etymology": "μέλλω는 '막 ~하려 하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -110083,7 +110083,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원정하려,",
     "gloss_en": "to make war",
     "syntax": "[VP [HEAD μέλλοιεν] [COMP στρατεύεσθαι]] μέλλοιεν의 내용을 채우는 부정사다.",
-    "background": "원정한다.",
+    "background": "",
     "etymology": "στρατεύομαι는 στρατός의 '원정하다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -110117,7 +110117,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들어 두었다고.",
     "gloss_en": "to make",
     "syntax": "[VP [HEAD λέγουσι] [COMP ποιέεσθαι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -110229,7 +110229,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왔으며",
     "gloss_en": "to arrive",
     "syntax": "[VP [HEAD λέγουσι] [COMP ἥκειν]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἥκω는 '와 있다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -110342,7 +110342,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너",
     "gloss_en": "to cross",
     "syntax": "[XP [ADJUNCT διαβάντας] [HEAD λαθεῖν]] λαθεῖν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건넌다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -110443,7 +110443,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "덮쳐",
     "gloss_en": "to fall upon",
     "syntax": "[VP [HEAD λέγουσι] [COMP ἐπιπεσεῖν]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "덮친다.",
+    "background": "",
     "etymology": "ἐπιπίπτω는 ἐπί와 πίπτω의 '덮치다'다. symptom과 같은 뿌리다(Beekes, EDG)."
    },
    {
@@ -110588,7 +110588,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어났고",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD λέγουσι] [COMP γενέσθαι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -110650,7 +110650,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말해진다",
     "gloss_en": "is told",
     "syntax": "[TP [VP λέγεται]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -110895,7 +110895,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돌아왔다고·",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD λέγεται] [COMP γενέσθαι]] λέγεται의 내용을 채우는 부정사다.",
-    "background": "돌아온다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    }
   ]
@@ -110946,7 +110946,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다",
     "gloss_en": "say",
     "syntax": "[TP [VP λέγουσι]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -111047,7 +111047,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살아남았다고,",
     "gloss_en": "to survive",
     "syntax": "[VP [HEAD λέγουσι] [COMP περιγενέσθαι]] λέγουσι의 내용을 채우는 부정사다.",
-    "background": "살아남는다.",
+    "background": "",
     "etymology": "περιγίγνομαι는 περί와 γίγνομαι의 '살아남다'다(Beekes, EDG)."
    },
    {
@@ -111103,7 +111103,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살아남았다",
     "gloss_en": "to survive",
     "syntax": "[VP [HEAD Ἀθηναῖοι] [COMP περιγενέσθαι]] Ἀθηναῖοι의 내용을 채우는 부정사다.",
-    "background": "살아남는다.",
+    "background": "",
     "etymology": "περιγίγνομαι는 περί와 γίγνομαι의 '살아남다'다(Beekes, EDG)."
    },
    {
@@ -111181,7 +111181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽었으니",
     "gloss_en": "to perish, to be destroyed",
     "syntax": "[VP [HEAD Ἀθηναῖοι] [COMP ἀπολέσθαι]] Ἀθηναῖοι의 내용을 채우는 부정사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "ἀπόλλυμαι는 ἀπό와 ὄλλυμι의 '망하다'다. Apollyon이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -111215,7 +111215,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돌아와",
     "gloss_en": "to convey",
     "syntax": "[NP [HEAD τὸ] [ADJUNCT κομισθεὶς]] τὸ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "돌아온다.",
+    "background": "",
     "etymology": "κομίζομαι는 '건너가다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -111305,7 +111305,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고서",
     "gloss_en": "to inquire",
     "syntax": "[XP [ADJUNCT πυθομένας] [HEAD ποιησαμένας]] ποιησαμένας에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -111383,7 +111383,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원정했던",
     "gloss_en": "to march against",
     "syntax": "[NP [HEAD ἀνδρῶν] [ADJUNCT στρατευσαμένων]] ἀνδρῶν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "원정한다.",
+    "background": "",
     "etymology": "στρατεύομαι는 στρατός의 '원정하다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -111428,7 +111428,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겨",
     "gloss_en": "to make",
     "syntax": "[XP [ADJUNCT ποιησαμένας] [HEAD λαβούσας]] λαβούσας에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -111540,7 +111540,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "붙잡아",
     "gloss_en": "to take",
     "syntax": "[XP [ADJUNCT λαβούσας] [HEAD κεντεύσας]] κεντεύσας에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "붙잡는다.",
+    "background": "",
     "etymology": "λαμβάνω는 '잡다, 받다'다. syllable, epilepsy가 여기서 온다. PIE *(s)lh₂gʷ-(쥐다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -111619,7 +111619,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물었다",
     "gloss_en": "to ask",
     "syntax": "[VP [HEAD ποιησαμένας] [COMP εἰρωτᾶν]] ποιησαμένας의 내용을 채우는 부정사다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "ἐρωτάω는 '묻다'를 뜻하는 동사로 이오니아형은 εἰρωτάω다. 호메로스의 ἔρομαι(묻다)와 같은 어근이다. PIE *h₁rewH- 계열과 잇는 설명이 있으나 확정되지 않았다. 영어 erotetic(의문의)이 이 말에서 나왔고 Chantraine(DELG)이 어군을 다룬다."
    },
    {
@@ -111664,7 +111664,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있느냐고",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -111848,7 +111848,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겨졌으니",
     "gloss_en": "it seemed good",
     "syntax": "[VP [HEAD δόξαι] [COMP δόξαι]] δόξαι의 내용을 채우는 부정사다.",
-    "background": "여겨진다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -111860,7 +111860,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD δόξαι] [COMP εἶναι]] δόξαι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -111960,7 +111960,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "할 수 없었으니",
     "gloss_en": "to have",
     "syntax": "[VP [HEAD δόξαι] [COMP ἔχειν]] δόξαι의 내용을 채우는 부정사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -112050,7 +112050,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바꾸었다",
     "gloss_en": "changed",
     "syntax": "[TP [VP μετέβαλον]] 이 절의 정동사다.",
-    "background": "옷이다.",
+    "background": "",
     "etymology": "μεταβάλλω는 μετά와 βάλλω의 '바꾸다'다. metabolism이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -112106,7 +112106,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "입었기에",
     "gloss_en": "used to carry",
     "syntax": "[TP [VP ἐφόρεον]] 이 절의 정동사다.",
-    "background": "입는다.",
+    "background": "",
     "etymology": "φορέω는 φέρω의 '늘 걸치다'다. -phore가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -112261,7 +112261,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바꾸었으니",
     "gloss_en": "changed",
     "syntax": "[TP [VP μετέβαλον]] 이 절의 정동사다.",
-    "background": "바꾼다.",
+    "background": "",
     "etymology": "μεταβάλλω는 μετά와 βάλλω의 '바꾸다'다. metabolism이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -112372,7 +112372,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓰지.",
     "gloss_en": "use",
     "syntax": "[TP [VP χρέωνται]] 이 절의 정동사다.",
-    "background": "쓴다.",
+    "background": "",
     "etymology": "χράομαι는 '쓰다'다. PIE *ǵʰer-(바라다)에 잇는다. chresto-가 여기서 온다(Beekes, EDG)."
    }
   ]
@@ -112390,7 +112390,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다",
     "gloss_en": "there are",
     "syntax": "[TP [VP ἔστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -112678,7 +112678,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -112723,7 +112723,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "우리가 부른다.",
     "gloss_en": "to call",
     "syntax": "[TP [VP καλέομεν]] 이 절의 정동사다.",
-    "background": "부른다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    }
   ]
@@ -112862,7 +112862,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "했으니,",
     "gloss_en": "to do",
     "syntax": "[TP [VP ποιῆσαι]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -112885,7 +112885,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ποιῆσαι] [COMP εἶναι]] ποιῆσαι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -112963,7 +112963,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들기로",
     "gloss_en": "to make",
     "syntax": "[VP [HEAD εἶναι] [COMP ποιέεσθαι]] εἶναι의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -113119,7 +113119,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바치는 것이",
     "gloss_en": "to dedicate",
     "syntax": "[VP [HEAD εἶναι] [COMP ἀνατιθέναι]] εἶναι의 내용을 채우는 부정사다.",
-    "background": "바친다.",
+    "background": "",
     "etymology": "ἀνατίθημι는 ἀνά와 τίθημι의 '바치다'다. anathema가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -113363,7 +113363,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD εἶναι] [COMP εἶναι]] εἶναι의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -113375,7 +113375,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "마시는 것이.",
     "gloss_en": "to drink",
     "syntax": "[VP [HEAD εἶναι] [COMP πίνειν]] εἶναι의 내용을 채우는 부정사다.",
-    "background": "마신다.",
+    "background": "",
     "etymology": "πίνω는 '마시다'다. potion이 동계다. PIE *peh₃-(마시다)에서 왔다(Beekes, EDG)."
    }
   ]
@@ -113792,7 +113792,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었다.",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -113837,7 +113837,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불러 청하자,",
     "gloss_en": "to invite",
     "syntax": "[NP [HEAD Αἰγινῆται] [ADJUNCT ἐπικαλεομένων]] Αἰγινῆται에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "청한다.",
+    "background": "",
     "etymology": "ἐπικαλέω는 ἐπί와 καλέω의 '불러들이다'다. call과의 관계는 확실하지 않다. PIE *kelh₁-(부르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -113904,7 +113904,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어난 것들을",
     "gloss_en": "having proved",
     "syntax": "[XP [HEAD ἀναμιμνησκόμενοι] [DP γενομένων]] ἀναμιμνησκόμενοι에 걸리는 속격이다.",
-    "background": "일어난 일이다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -113950,7 +113950,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도왔다",
     "gloss_en": "to hasten to help",
     "syntax": "[TP [VP ἐβοήθεον]] 이 절의 정동사다.",
-    "background": "돕는다.",
+    "background": "",
     "etymology": "βοηθέω는 βοή와 θέω의 '외침에 달려가 돕다'다(Beekes, EDG)."
    },
    {
@@ -114023,7 +114023,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약탈했고",
     "gloss_en": "to ravage",
     "syntax": "[TP [VP ἐδηίουν]] 이 절의 정동사다.",
-    "background": "약탈한다.",
+    "background": "",
     "etymology": "δηιόω는 δήιος의 '짓밟다, 약탈하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -114101,7 +114101,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~하려 하던",
     "gloss_en": "to set out",
     "syntax": "[NP [HEAD Ἀθηναίοισι] [ADJUNCT ὁρμημένοισι]] Ἀθηναίοισι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "하려 한다.",
+    "background": "",
     "etymology": "ὁρμάω는 ὁρμή의 '출발하다'다. hormone이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -114135,7 +114135,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원정하려,",
     "gloss_en": "to make war",
     "syntax": "[VP [HEAD ὁρμημένοισι] [COMP στρατεύεσθαι]] ὁρμημένοισι의 내용을 채우는 부정사다.",
-    "background": "원정한다.",
+    "background": "",
     "etymology": "στρατεύομαι는 στρατός의 '원정하다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -114147,7 +114147,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왔다",
     "gloss_en": "came",
     "syntax": "[TP [VP ἦλθε]] 이 절의 정동사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -114192,7 +114192,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "참고 기다려",
     "gloss_en": "to hold back, wait",
     "syntax": "[XP [ADJUNCT ἐπισχόντας] [HEAD ἀποδέξαντας]] ἀποδέξαντας에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "기다린다.",
+    "background": "",
     "etymology": "ἐπέχω는 ἐπί와 ἔχω의 '참고 기다리다'다. epoch가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -114348,7 +114348,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "시작하라고",
     "gloss_en": "to rule",
     "syntax": "[VP [HEAD ἦλθε] [COMP ἄρχεσθαι]] ἦλθε의 내용을 채우는 부정사다.",
-    "background": "시작한다.",
+    "background": "",
     "etymology": "ἄρχω는 '다스리다'다. archaic, monarch가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -114449,7 +114449,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라는·",
     "gloss_en": "to wish",
     "syntax": "[TP [VP βούλονται]] 이 절의 정동사다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -114494,7 +114494,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쳐들어가면,",
     "gloss_en": "to march against",
     "syntax": "[TP [VP ἐπιστρατεύωνται]] 이 절의 정동사다.",
-    "background": "쳐들어온다.",
+    "background": "",
     "etymology": "ἐπιστρατεύω는 ἐπί와 στρατός의 '쳐들어가다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -114594,7 +114594,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "겪을 것이며",
     "gloss_en": "will obey",
     "syntax": "[VP [HEAD ἦλθε] [COMP πείσεσθαι]] ἦλθε의 내용을 채우는 부정사다.",
-    "background": "겪는다.",
+    "background": "",
     "etymology": "πείθω는 '설득하다, 믿다'다. faith가 동계다. PIE *bʰeidʰ-(믿다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -114639,7 +114639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "할 것이나,",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD ἦλθε] [COMP ποιήσειν]] ἦλθε의 내용을 채우는 부정사다.",
-    "background": "행한다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -114725,7 +114725,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들었을 때",
     "gloss_en": "heard",
     "syntax": "[TP [VP ἤκουσαν]] 이 절의 정동사다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
    {
@@ -114949,7 +114949,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고서",
     "gloss_en": "having heard",
     "syntax": "[XP [ADJUNCT ἀκούσαντες] [HEAD ἀνέσχοντο]] ἀνέσχοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
    {
@@ -114983,7 +114983,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~일지",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -115007,7 +115007,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "겪은",
     "gloss_en": "to suffer",
     "syntax": "[XP [ADJUNCT πεπονθότας] [HEAD ἐπισχεῖν]] ἐπισχεῖν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "겪는다.",
+    "background": "",
     "etymology": "πάσχω는 '겪다'다. pathos, passion이 동계다. PIE *kʷendʰ-(겪다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -115091,7 +115091,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "준비하던",
     "gloss_en": "to prepare",
     "syntax": "[NP [HEAD ἐμπόδιον] [ADJUNCT παρασκευαζομένοισι]] ἐμπόδιον에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "준비한다.",
+    "background": "",
     "etymology": "παρασκευάζω는 παρά와 σκεῦος의 '준비하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -115147,7 +115147,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어난",
     "gloss_en": "to arouse",
     "syntax": "[NP [HEAD πρῆγμα] [ADJUNCT ἐγειρόμενον]] πρῆγμα에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "ἐγείρω는 '깨우다, 일으키다'다. PIE *h₁ger-(깨어 있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -115182,7 +115182,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알고서",
     "gloss_en": "having learned",
     "syntax": "[NP [HEAD Λακεδαιμόνιοι] [ADJUNCT πυθόμενοι]] Λακεδαιμόνιοι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -115437,7 +115437,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겼으니",
     "gloss_en": "considered",
     "syntax": "[TP [VP ἐποιεῦντο]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -115515,7 +115515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD ἄνδρας] [ADJUNCT ἐόντας]] ἄνδρας에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -115527,7 +115527,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓아냈고",
     "gloss_en": "to drive out",
     "syntax": "[TP [VP ἐξεληλάκεσαν]] 이 절의 정동사다.",
-    "background": "쫓아낸다.",
+    "background": "",
     "etymology": "ἐξελαύνω는 ἐκ과 ἐλαύνω의 '몰아내다'다. elastic과 동계일 수 있다(Beekes, EDG)."
    },
    {
@@ -115605,7 +115605,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행한 (자기들)에게",
     "gloss_en": "having done",
     "syntax": "[VP [V ἐφαίνετο] [OBL ποιήσασι]] ἐφαίνετο에 걸리는 여격이다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -115639,7 +115639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보였기에",
     "gloss_en": "appeared",
     "syntax": "[TP [VP ἐφαίνετο]] 이 절의 정동사다.",
-    "background": "보인다.",
+    "background": "",
     "etymology": "φαίνομαι는 '드러나 보이다'다. phantom, phase가 여기서 온다. PIE *bʰeh₂-(빛나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -115768,7 +115768,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하는",
     "gloss_en": "saying",
     "syntax": "[NP [HEAD χρησμοὶ] [ADJUNCT λέγοντες]] χρησμοὶ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -115824,7 +115824,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있을 것이라고",
     "gloss_en": "to be going to be",
     "syntax": "[VP [HEAD λέγοντες] [COMP ἔσεσθαι]] λέγοντες의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -115902,7 +115902,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으나",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -115958,7 +115958,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가져오자",
     "gloss_en": "to bring",
     "syntax": "[XP [ADJUNCT κομίσαντος] [HEAD ἐξέμαθον]] ἐξέμαθον에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "가져온다.",
+    "background": "",
     "etymology": "κομίζομαι는 '건너가다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -115992,7 +115992,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "확실히 알게 되었다.",
     "gloss_en": "to learn thoroughly",
     "syntax": "[TP [VP ἐξέμαθον]] 이 절의 정동사다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "ἐκμανθάνω는 ἐκ과 μανθάνω의 '확실히 알게 되다'다. math가 동계다(Beekes, EDG)."
    },
    {
@@ -116182,7 +116182,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓겨날 때",
     "gloss_en": "to drive out",
     "syntax": "[XP [ADJUNCT ἐξελαυνόμενοι] [HEAD ἔλιπον]] ἔλιπον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "쫓겨난다.",
+    "background": "",
     "etymology": "ἐξελαύνω는 ἐκ과 ἐλαύνω의 '몰아내다'다. elastic과 동계일 수 있다(Beekes, EDG)."
    },
    {
@@ -116205,7 +116205,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "남겨 두었던",
     "gloss_en": "left",
     "syntax": "[TP [VP ἔλιπον]] 이 절의 정동사다.",
-    "background": "남겨 둔다.",
+    "background": "",
     "etymology": "λείπω는 '남기다'다. eclipse, loan이 동계다. PIE *leikʷ-(남기다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -116295,7 +116295,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "집어 갔다.",
     "gloss_en": "to resume",
     "syntax": "[TP [VP ἀνέλαβε]] 이 절의 정동사다.",
-    "background": "가져간다.",
+    "background": "",
     "etymology": "ἀναλαμβάνω는 ἀνά와 λαμβάνω의 '다시 집어 들다'다(Beekes, EDG)."
    }
   ]
@@ -116435,7 +116435,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보았고",
     "gloss_en": "to see",
     "syntax": "[TP [VP ὥρων]] 이 절의 정동사다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "ὁράω는 '보다'다. panorama가 여기서 온다. PIE *wer-(지켜보다)에서 왔다. aware가 동계다(Beekes, EDG)."
    },
    {
@@ -116492,7 +116492,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντας] [HEAD αὐξομένους]] αὐξομένους에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -116504,7 +116504,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "복종할",
     "gloss_en": "believe",
     "syntax": "[VP [HEAD ἑτοίμους] [COMP πείθεσθαι]] ἑτοίμους의 내용을 채우는 부정사다.",
-    "background": "복종한다.",
+    "background": "",
     "etymology": "πείθω는 '설득하다, 믿다'다. faith가 동계다. PIE *bʰeidʰ-(믿다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -116583,7 +116583,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~일 때",
     "gloss_en": "being",
     "syntax": "[NP [HEAD ἰσόρροπον] [ADJUNCT ἐὸν]] ἰσόρροπον에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -116683,7 +116683,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "될 것이나,",
     "gloss_en": "to become",
     "syntax": "[TP [VP γίνοιτο]] 이 절의 정동사다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -116762,7 +116762,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "복종하기",
     "gloss_en": "to obey authority",
     "syntax": "[VP [HEAD ἕτοιμον] [COMP πειθαρχέεσθαι]] ἕτοιμον의 내용을 채우는 부정사다.",
-    "background": "복종한다.",
+    "background": "",
     "etymology": "πειθαρχέω는 πείθω와 ἀρχή의 '권위에 복종하다'다. faith가 동계다(Beekes, EDG)."
    },
    {
@@ -116785,7 +116785,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 되어",
     "gloss_en": "to learn",
     "syntax": "[XP [ADJUNCT μαθόντες] [HEAD μετεπέμποντο]] μετεπέμποντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "μανθάνω는 '배우다'다. mathematics가 여기서 온다. PIE *mn̥dʰeh₁-(마음에 두다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -116830,7 +116830,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불러들였으니",
     "gloss_en": "to send for",
     "syntax": "[TP [VP μετεπέμποντο]] 이 절의 정동사다.",
-    "background": "불러들인다.",
+    "background": "",
     "etymology": "μεταπέμπω는 μετά와 πέμπω의 '불러오다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -117048,7 +117048,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왔고,",
     "gloss_en": "had come",
     "syntax": "[TP [VP ἧκε]] 이 절의 정동사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἥκω는 '와 있다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -117060,7 +117060,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불러들이고 나서",
     "gloss_en": "to send for",
     "syntax": "[XP [ADJUNCT μεταπεμψάμενοι] [HEAD ἔλεγόν]] ἔλεγόν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "불러들인다.",
+    "background": "",
     "etymology": "μεταπέμπω는 μετά와 πέμπω의 '불러오다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -117127,7 +117127,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "to say",
     "syntax": "[TP [VP ἔλεγόν]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -117239,7 +117239,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행한 것이",
     "gloss_en": "having done",
     "syntax": "[XP [ADJUNCT ποιήσασι] [HEAD συγγινώσκομεν]] συγγινώσκομεν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -117329,7 +117329,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이던",
     "gloss_en": "being",
     "syntax": "[NP [HEAD ἄνδρας] [ADJUNCT ἐόντας]] ἄνδρας에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -117385,7 +117385,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약속하던",
     "gloss_en": "to undertake",
     "syntax": "[NP [HEAD ἄνδρας] [ADJUNCT ἀναδεκομένους]] ἄνδρας에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "약속한다.",
+    "background": "",
     "etymology": "ἀναδέκομαι는 ἀνά와 δέχομαι의 '떠맡다, 약속하다'다(Beekes, EDG)."
    },
    {
@@ -117486,7 +117486,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓아냈고,",
     "gloss_en": "to drive out",
     "syntax": "[TP [VP ἐξηλάσαμεν]] 이 절의 정동사다.",
-    "background": "쫓아낸다.",
+    "background": "",
     "etymology": "ἐξελαύνω는 ἐκ과 ἐλαύνω의 '몰아내다'다. elastic과 동계일 수 있다(Beekes, EDG)."
    },
    {
@@ -117520,7 +117520,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하고 나서",
     "gloss_en": "having done",
     "syntax": "[XP [ADJUNCT ποιήσαντες] [HEAD παρεδώκαμεν]] παρεδώκαμεν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -117565,7 +117565,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "넘겨주었으니",
     "gloss_en": "to hand over",
     "syntax": "[TP [VP παρεδώκαμεν]] 이 절의 정동사다.",
-    "background": "넘겨준다.",
+    "background": "",
     "etymology": "παραδίδωμι는 παρά와 δίδωμι의 '넘겨주다'다. tradition과 같은 구성이다(Beekes, EDG)."
    },
    {
@@ -117643,7 +117643,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "해방되어",
     "gloss_en": "to set free",
     "syntax": "[XP [ADJUNCT ἐλευθερωθεὶς] [HEAD ἀνέκυψε]] ἀνέκυψε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "해방된다.",
+    "background": "",
     "etymology": "ἐλευθερόω는 ἐλεύθερος의 '해방하다'다. liberty가 동계다(Beekes, EDG)."
    },
    {
@@ -117745,7 +117745,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓아냈으며,",
     "gloss_en": "to cast out",
     "syntax": "[TP [VP ἐξέβαλε]] 이 절의 정동사다.",
-    "background": "쫓아낸다.",
+    "background": "",
     "etymology": "ἐκβάλλω는 ἐκ과 βάλλω의 '내쫓다'다. ballistic이 동계다(Beekes, EDG)."
    },
    {
@@ -118031,7 +118031,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하여",
     "gloss_en": "having done",
     "syntax": "[XP [ADJUNCT ποιήσαντες] [HEAD ἡμάρτομεν]] ἡμάρτομεν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -118066,7 +118066,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "시도하겠소",
     "gloss_en": "to try",
     "syntax": "[TP [VP πειρησόμεθα]] 이 절의 정동사다.",
-    "background": "시도한다.",
+    "background": "",
     "etymology": "πειράομαι는 πεῖρα의 '시도하다'다. pirate, empirical이 여기서 온다. PIE *per-(시도하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -118111,7 +118111,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가서",
     "gloss_en": "having arrived",
     "syntax": "[XP [ADJUNCT ἀπικόμενοι] [HEAD πειρησόμεθα]] πειρησόμεθα에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -118212,7 +118212,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "우리가 불러들였고",
     "gloss_en": "to send for",
     "syntax": "[TP [VP μετεπεμψάμεθα]] 이 절의 정동사다.",
-    "background": "불러들인다.",
+    "background": "",
     "etymology": "μεταπέμπω는 μετά와 πέμπω의 '불러오다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -118356,7 +118356,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "데려다 놓고",
     "gloss_en": "to lead in",
     "syntax": "[XP [ADJUNCT ἐσαγαγόντες] [HEAD ἀποδῶμεν]] ἀποδῶμεν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "데려간다.",
+    "background": "",
     "etymology": "εἰσάγω는 εἰς와 ἄγω의 '들여오다'다. agent가 동계다(Beekes, EDG)."
    },
    {
@@ -118497,7 +118497,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했으나,",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγον]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -118575,7 +118575,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받아들였다",
     "gloss_en": "to accept",
     "syntax": "[TP [VP ἐνεδέκετο]] 이 절의 정동사다.",
-    "background": "받아들인다.",
+    "background": "",
     "etymology": "ἐνδέκομαι는 ἐνδέχομαι의 이오니아형 '받아들이다'다. ἐν과 δέχομαι(Beekes, EDG)."
    },
    {
@@ -118664,7 +118664,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지켰으나,",
     "gloss_en": "were bringing",
     "syntax": "[TP [VP ἦγον]] 이 절의 정동사다.",
-    "background": "지킨다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, pedagogue가 여기서 온다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -118709,7 +118709,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "to say",
     "syntax": "[TP [VP ἔλεξε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -118804,7 +118804,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있게 될 것이며",
     "gloss_en": "will be",
     "syntax": "[TP [VP ἔσται]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -118970,7 +118970,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가질 것이고",
     "gloss_en": "will have, will endure",
     "syntax": "[TP [VP ἕξουσι]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -119171,7 +119171,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "준비할 때,",
     "gloss_en": "to prepare",
     "syntax": "[TP [VP παρασκευάζεσθε]] 이 절의 정동사다.",
-    "background": "준비한다.",
+    "background": "",
     "etymology": "παρασκευάζω는 παρά와 σκεῦος의 '준비하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -119216,7 +119216,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있고",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -119344,7 +119344,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "여겨진다면",
     "gloss_en": "it seems",
     "syntax": "[TP [VP δοκέει]] 이 절의 정동사다.",
-    "background": "여겨진다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -119367,7 +119367,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD δοκέει] [COMP εἶναι]] δοκέει의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -119468,7 +119468,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세운 뒤",
     "gloss_en": "to set in order",
     "syntax": "[XP [ADJUNCT καταστησάμενοι] [HEAD δίζησθε]] δίζησθε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "καθίστημι는 κατά와 ἵστημι의 '세우다, 임명하다'다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -119569,7 +119569,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세우려.",
     "gloss_en": "to set up as",
     "syntax": "[VP [HEAD δίζησθε] [COMP κατιστάναι]] δίζησθε의 내용을 채우는 부정사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "καθίστημι는 κατά와 ἵστημι의 '세우다, 임명하다'다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -119636,7 +119636,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이면서,",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντες] [HEAD παραχρᾶσθε]] παραχρᾶσθε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -119737,7 +119737,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어나지,",
     "gloss_en": "to have been",
     "syntax": "[VP [HEAD φυλάσσοντες] [COMP γενέσθαι]] φυλάσσοντες의 내용을 채우는 부정사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -119950,7 +119950,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "내놓을",
     "gloss_en": "to compare, reckon",
     "syntax": "[VP [HEAD εἴχετε] [COMP συμβαλέσθαι]] εἴχετε의 내용을 채우는 부정사다.",
-    "background": "내놓는다.",
+    "background": "",
     "etymology": "συμβάλλω는 σύν과 βάλλω의 '맞붙다'다. symbol이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -120023,7 +120023,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있었으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -120068,7 +120068,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있었으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -120124,7 +120124,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불리며",
     "gloss_en": "to call",
     "syntax": "[XP [ADJUNCT καλεόμενοι] [HEAD ἔνεμον]] ἔνεμον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "불린다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -120136,7 +120136,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "다스렸고",
     "gloss_en": "were dividing",
     "syntax": "[TP [VP ἔνεμον]] 이 절의 정동사다.",
-    "background": "다스린다.",
+    "background": "",
     "etymology": "νέμω는 '나누어 가지다'다. nemesis, -nomy가 여기서 온다. PIE *nem-(나누다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -120260,7 +120260,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "what is true",
     "syntax": "[NP [HEAD Ἀμφίονι] [ADJUNCT ἐόντι]] Ἀμφίονι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -120305,7 +120305,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생겼으니",
     "gloss_en": "appears",
     "syntax": "[TP [VP γίνεται]] 이 절의 정동사다.",
-    "background": "태어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -120372,7 +120372,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -120439,7 +120439,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원하지",
     "gloss_en": "wished",
     "syntax": "[TP [VP ἤθελε]] 이 절의 정동사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "ἐθέλω는 '바라다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -120530,7 +120530,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD Ἠετίων] [ADJUNCT ἐὼν]] Ἠετίων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -120836,7 +120836,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들어가자",
     "gloss_en": "to enter",
     "syntax": "[XP [ADJUNCT ἐσιόντα] [HEAD προσαγορεύει]] προσαγορεύει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "들어간다.",
+    "background": "",
     "etymology": "εἴσειμι는 εἰς와 εἶμι의 '들어가다'다(Beekes, EDG)."
    },
    {
@@ -121004,7 +121004,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인데도.",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐόντα] [HEAD τίει]] τίει에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -121039,7 +121039,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "낳으리라",
     "gloss_en": "to bear",
     "syntax": "[TP [VP τέξει]] 이 절의 정동사다.",
-    "background": "낳는다.",
+    "background": "",
     "etymology": "τίκτω는 '낳다'다. PIE *tek-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -121348,7 +121348,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으나",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -121471,7 +121471,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하는",
     "gloss_en": "to say",
     "syntax": "[XP [ADJUNCT λέγον] [HEAD ἦν]] ἦν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -121539,7 +121539,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "낳으리라",
     "gloss_en": "to bear",
     "syntax": "[TP [VP τέξει]] 이 절의 정동사다.",
-    "background": "낳는다.",
+    "background": "",
     "etymology": "τίκτω는 '낳다'다. PIE *tek-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -121751,7 +121751,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "사는",
     "gloss_en": "to dwell",
     "syntax": "[TP [VP οἰκεῖτε]] 이 절의 정동사다.",
-    "background": "산다.",
+    "background": "",
     "etymology": "οἰκέω는 οἶκος의 '살다'다. economy, ecology가 여기서 온다. PIE *weyḱ-(마을)에서 왔다(Beekes, EDG)."
    },
    {
@@ -121880,7 +121880,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으나",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -121970,7 +121970,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 되었을 때,",
     "gloss_en": "learned",
     "syntax": "[TP [VP ἐπύθοντο]] 이 절의 정동사다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -122038,7 +122038,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라는 것을",
     "gloss_en": "being",
     "syntax": "[XP [ADJUNCT ἐὸν] [HEAD συνῆκαν]] συνῆκαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -122128,7 +122128,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가만히 있었으니",
     "gloss_en": "held",
     "syntax": "[TP [VP εἶχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -122162,7 +122162,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "바라며",
     "gloss_en": "to wish",
     "syntax": "[XP [ADJUNCT ἐθέλοντες] [HEAD εἶχον]] εἶχον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "바란다.",
+    "background": "",
     "etymology": "ἐθέλω는 '바라다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -122208,7 +122208,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "태어날",
     "gloss_en": "to happen",
     "syntax": "[VP [HEAD μέλλοντα] [COMP γίνεσθαι]] μέλλοντα의 내용을 채우는 부정사다.",
-    "background": "태어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -122265,7 +122265,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "낳았을 때",
     "gloss_en": "bore",
     "syntax": "[TP [VP ἔτεκε]] 이 절의 정동사다.",
-    "background": "낳는다.",
+    "background": "",
     "etymology": "τίκτω는 '낳다'다. PIE *tek-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -122310,7 +122310,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈으니",
     "gloss_en": "to send",
     "syntax": "[TP [VP πέμπουσι]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -124466,7 +124466,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인 (곳),",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἐφαίνετο] [COMP εἶναι]] ἐφαίνετο의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -124894,7 +124894,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명령했던.",
     "gloss_en": "to command",
     "syntax": "[TP [VP ἐνετείλαντο]] 이 절의 정동사다.",
-    "background": "지시를 내린다.",
+    "background": "",
     "etymology": "ἐντέλλομαι는 ἐν과 τέλλω의 '지시하다'다(Beekes, EDG)."
    },
    {
@@ -125237,7 +125237,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "신탁을 묻는",
     "gloss_en": "to prophesy",
     "syntax": "[NP [HEAD Κυψέλῳ] [ADJUNCT μαντευομένῳ]] Κυψέλῳ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "신탁을 구한다.",
+    "background": "",
     "etymology": "μαντεύομαι는 μάντις의 '신탁을 받다'다. -mancy가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -125451,7 +125451,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이었다.",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    }
   ]
@@ -125745,7 +125745,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이었고,",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -126220,7 +126220,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "된다.",
     "gloss_en": "appears",
     "syntax": "[TP [VP γίνεται]] 이 절의 정동사다.",
-    "background": "후계자다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -126298,7 +126298,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이었으나",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -126465,7 +126465,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었다",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "그렇게 된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -126505,7 +126505,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내어",
     "gloss_en": "having sent",
     "syntax": "[XP [ADJUNCT πέμψας] [HEAD ἐπυνθάνετο]] ἐπυνθάνετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전령을 보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -126729,7 +126729,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "온 (사람)을",
     "gloss_en": "having come",
     "syntax": "[VP [V ἐξῆγε] [OBJ ἐλθόντα]] ἐξῆγε의 직접목적어다.",
-    "background": "전령이다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -127111,7 +127111,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "볼 (때마다)",
     "gloss_en": "he had seen",
     "syntax": "[TP [VP ἴδοι]] 이 절의 정동사다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "ὁράω는 '보다'다. panorama가 여기서 온다. PIE *wer-(지켜보다)에서 왔다. aware가 동계다(Beekes, EDG)."
    },
    {
@@ -127455,7 +127455,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돌아온 (때)",
     "gloss_en": "having returned",
     "syntax": "[XP [ADJUNCT νοστήσαντος] [HEAD πυνθάνεσθαι]] πυνθάνεσθαι에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "돌아온다.",
+    "background": "",
     "etymology": "νοστέω는 νόστος의 '귀향하다'다. nostalgia가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -127533,7 +127533,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -127656,7 +127656,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다,",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔφη]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -127769,7 +127769,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈는지,",
     "gloss_en": "to send off",
     "syntax": "[TP [VP ἀποπέμψειε]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "ἀποπέμπω는 ἀπό와 πέμπω의 '보내다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -128258,7 +128258,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽이고",
     "gloss_en": "killing",
     "syntax": "[XP [ADJUNCT κτείνων] [HEAD ἀπέλιπε]] ἀπέλιπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "죽인다.",
+    "background": "",
     "etymology": "κτείνω는 '죽이다'다. PIE *tken-(치다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -128292,7 +128292,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓아내며,",
     "gloss_en": "pursuing",
     "syntax": "[XP [ADJUNCT διώκων] [HEAD ἀπέλιπε]] ἀπέλιπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "쫓아낸다.",
+    "background": "",
     "etymology": "διώκω는 '뒤쫓다, 내쫓다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -128488,7 +128488,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈을 때",
     "gloss_en": "to send",
     "syntax": "[XP [ADJUNCT πέμψαντι] [HEAD ῥιγοῦν]] ῥιγοῦν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "사절을 보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -128677,7 +128677,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했으니",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔφη]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -128858,7 +128858,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἔφη] [COMP εἶναι]] ἔφη의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -128948,7 +128948,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἔφη] [COMP εἶναι]] ἔφη의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -129027,7 +129027,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있다고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἔφη] [COMP εἶναι]] ἔφη의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -129072,7 +129072,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말한다는 (증거),",
     "gloss_en": "says",
     "syntax": "[TP [VP λέγει]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -129301,7 +129301,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -129357,7 +129357,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD νεκρῷ] [ADJUNCT ἐούσῃ]] νεκρῷ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -129458,7 +129458,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "내렸다",
     "gloss_en": "had made",
     "syntax": "[TP [VP ἐποιήσατο]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -129625,7 +129625,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔으니",
     "gloss_en": "were going",
     "syntax": "[TP [VP ἤισαν]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -129968,7 +129968,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행한 뒤",
     "gloss_en": "to make",
     "syntax": "[NP [HEAD οἱ] [ADJUNCT ποιήσαντι]] οἱ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -130013,7 +130013,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "(사절을) 보낸 뒤",
     "gloss_en": "to send",
     "syntax": "[NP [HEAD οἱ] [ADJUNCT πέμψαντι]] οἱ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -130103,7 +130103,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "놓아두었다",
     "gloss_en": "set down",
     "syntax": "[TP [VP κατέθηκε]] 이 절의 정동사다.",
-    "background": "장소다.",
+    "background": "",
     "etymology": "κατατίθημι는 κατά와 τίθημι의 '내려놓다'다. PIE *dʰeh₁-에서 왔다. do가 동계다(Beekes, EDG)."
    },
    {
@@ -130203,7 +130203,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이니",
     "gloss_en": "is",
     "syntax": "[TP [VP ἐστὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -130420,7 +130420,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "우리가 보았을 (때)",
     "gloss_en": "we may know",
     "syntax": "[TP [VP εἴδομεν]] 이 절의 정동사다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "PIE 어근 *weyd-('보다, 알다', e급)에서 유래하였다. Chantraine(DELG)은 이 어근이 PIE *weyd-('보다')와 관련이 있으며, 그리스어에서 '보다'와 '알다'라는 두 가지 의미로 분화되었다고 설명한다. 산스크리트어 veda, 라틴어 video와 동계어이다. 그리스어 내에서 aorist 형태인 εἶδον은 '보았다'는 의미로, 현재형은 '알다'는 의미로 고착되었다. 현대 그리스어의 είδα('보았다')에 그 흔적이 남아 있다."
    },
    {
@@ -130522,7 +130522,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하는 것을",
     "gloss_en": "to say",
     "syntax": "[XP [ADJUNCT λέγοντας] [HEAD θωμάζομεν]] θωμάζομεν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -130568,7 +130568,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불러 빌며",
     "gloss_en": "to summon",
     "syntax": "[XP [ADJUNCT ἐπικαλεόμενοι] [HEAD ἐπιμαρτυρόμεθά]] ἐπιμαρτυρόμεθά에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "부른다.",
+    "background": "",
     "etymology": "ἐπικαλέω는 ἐπί와 καλέω의 '불러 빌다'다. epiclesis가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -130635,7 +130635,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세우지",
     "gloss_en": "to set up as",
     "syntax": "[VP [HEAD ἐπικαλεόμενοι] [COMP κατιστάναι]] ἐπικαλεόμενοι의 내용을 채우는 부정사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "καθίστημι는 κατά와 ἵστημι의 '세우다, 임명하다'다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -130725,7 +130725,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "시도하겠습니까",
     "gloss_en": "will try",
     "syntax": "[TP [VP πειρήσεσθε]] 이 절의 정동사다.",
-    "background": "시도한다.",
+    "background": "",
     "etymology": "πειράομαι는 πεῖρα의 '시도하다'다. pirate, empirical이 여기서 온다. PIE *per-(시도하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -130793,7 +130793,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알아 두시오",
     "gloss_en": "you know",
     "syntax": "[TP [VP ἴστε]] 이 절의 정동사다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "οἶδα는 '알다'다. PIE *weyd-(보다)에서 왔다. wit, video가 동계다(Beekes, EDG)."
    },
    {
@@ -131265,7 +131265,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "대답했으니",
     "gloss_en": "he answered",
     "syntax": "[TP [VP ἀμείψατο]] 이 절의 정동사다.",
-    "background": "대답한다.",
+    "background": "",
     "etymology": "ἀμείβω는 '바꾸다, 넘어 지나가다'다. amoeba가 여기서 온다. PIE *h₂meygʷ-(바꾸다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -131522,7 +131522,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하는 것을",
     "gloss_en": "to say",
     "syntax": "[VP [V ἤκουσαν] [OBJ εἴπαντος]] ἤκουσαν의 직접목적어다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -131702,7 +131702,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하지",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD ἐπεμαρτυρέοντο] [COMP ποιέειν]] ἐπεμαρτυρέοντο의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -132212,7 +132212,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "세워",
     "gloss_en": "to appoint",
     "syntax": "[TP [VP κατέστησε]] 이 절의 정동사다.",
-    "background": "세운다.",
+    "background": "",
     "etymology": "καθίστημι는 κατά와 ἵστημι의 '세우다, 임명하다'다. PIE *steh₂-(서다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -132235,7 +132235,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이게 하였으니",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD κατέστησε] [COMP εἶναι]] κατέστησε의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -132302,7 +132302,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "태어난",
     "gloss_en": "to become",
     "syntax": "[NP [HEAD παῖδα] [ADJUNCT γεγονότα]] παῖδα에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -132403,7 +132403,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "넘겨받은",
     "gloss_en": "had received",
     "syntax": "[TP [VP παρέλαβε]] 이 절의 정동사다.",
-    "background": "넘겨받는다.",
+    "background": "",
     "etymology": "παραλαμβάνω는 παρά와 λαμβάνω의 '넘겨받다'다(Beekes, EDG)."
    },
    {
@@ -132995,7 +132995,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "싸우는 동안",
     "gloss_en": "to make war",
     "syntax": "[XP [ADJUNCT πολεμεόντων] [HEAD ἐγένετο]] ἐγένετο에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "싸운다.",
+    "background": "",
     "etymology": "πολεμέω는 πόλεμος의 '싸우다'다. polemic이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -133062,7 +133062,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벌어졌으니",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -133195,7 +133195,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벌어져",
     "gloss_en": "having come",
     "syntax": "[NP [HEAD συμβολῆς] [ADJUNCT γενομένης]] συμβολῆς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "벌어진다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -133218,7 +133218,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이기고 있을 때",
     "gloss_en": "to win",
     "syntax": "[NP [HEAD Ἀθηναίων] [ADJUNCT νικώντων]] Ἀθηναίων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "이긴다.",
+    "background": "",
     "etymology": "νικάω는 νίκη의 '이기다'다. Nike, Nicholas가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -133331,7 +133331,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "차지하였고",
     "gloss_en": "occupy",
     "syntax": "[TP [VP ἴσχουσι]] 이 절의 정동사다.",
-    "background": "차지한다.",
+    "background": "",
     "etymology": "ἴσχω는 ἔχω의 중첩형 '갖다'다. PIE *seǵʰ-(쥐다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -133515,7 +133515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "지어",
     "gloss_en": "having made",
     "syntax": "[XP [ADJUNCT ποιήσας] [HEAD ἐπιτιθεῖ]] ἐπιτιθεῖ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -133761,7 +133761,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맡겼으니·",
     "gloss_en": "to entrust",
     "syntax": "[TP [VP ἐπετράποντο]] 이 절의 정동사다.",
-    "background": "맡긴다.",
+    "background": "",
     "etymology": "ἐπιτρέπω는 ἐπί와 τρέπω의 '맡기다'다. trophy, tropic이 동계다. PIE *trep-(돌리다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -133807,7 +133807,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "살게 (하니)",
     "gloss_en": "to graze on",
     "syntax": "[VP [HEAD κατήλλαξε] [COMP νέμεσθαι]] κατήλλαξε의 내용을 채우는 부정사다.",
-    "background": "산다.",
+    "background": "",
     "etymology": "νέμω는 '나누어 가지다'다. nemesis, -nomy가 여기서 온다. PIE *nem-(나누다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -133903,7 +133903,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~되었다",
     "gloss_en": "happened",
     "syntax": "[TP [VP ἐγένετο]] 이 절의 정동사다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -133970,7 +133970,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이르러",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκετο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "전치사 ἀπό와 어근 *ik-('도달하다')의 합성어로, PIE 재구형 차원에서 이동과 도달을 뜻하는 어근에 기초한다. 구체적인 음운 변화 과정에서 전치사와의 결합에 따른 모음 연장과 중복사 어간의 변형을 겪었다. Chantraine(DELG)은 이 동사가 호메로스 시문학에서 공간적 도달을 표현하는 가장 대표적인 시적 어휘 중 하나라고 논한다. 현대 그리스어에서는 직접적인 형태 대신 파생형들이 이동 동사의 자리를 대체하여 쓰이고 있다."
    },
    {
@@ -134171,7 +134171,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "꾀하며",
     "gloss_en": "doing",
     "syntax": "[XP [ADJUNCT ποιέων] [HEAD ἐκίνεε]] ἐκίνεε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -134227,7 +134227,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~되게",
     "gloss_en": "they might become",
     "syntax": "[TP [VP γενοίατο]] 이 절의 정동사다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -134344,7 +134344,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행했고,",
     "gloss_en": "to do",
     "syntax": "[TP [VP ἔπρησσε]] 이 절의 정동사다.",
-    "background": "행한다.",
+    "background": "",
     "etymology": "πράσσω는 '행하다, 받아내다'다. practice, pragmatic이 여기서 온다. PIE *per-(건너다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -134389,7 +134389,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 되어",
     "gloss_en": "having learned",
     "syntax": "[XP [ADJUNCT πυθόμενοι] [HEAD πέμπουσι]] πέμπουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -134412,7 +134412,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내니",
     "gloss_en": "to send",
     "syntax": "[TP [VP πέμπουσι]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -134491,7 +134491,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "페르시아인들이",
     "gloss_en": "having sacked",
     "syntax": "[TP [DP Πέρσας] [VP πείθεσθαι]] πείθεσθαι의 주어다.",
-    "background": "페르시아 사람이다.",
+    "background": "",
     "etymology": "인도유럽조어 어근 *bʰerdʰ-('자르다, 파괴하다')에서 유래하는 고대 그리스어 서사시 동사 πέρθω('약탈하다, 파괴하다')의 시그마 부정과거 분사이다. 산스크리트어 bardhaka-('자르는 자') 및 그리스어 πτολίπορθος('성채 파괴자')와 동계·파생 관계에 있다. 치음 어간 περθ-와 -σα-가 결합해 πέρσαντες가 되었으며, 호메로스에서 트로이 함락을 가리키는 대표 동사이다. 현대어에 직접 계승되지는 않았으나 호메로스 서사 전쟁 어휘의 핵심이다(LSJ, Chantraine DELG, Beekes EDG)."
    },
    {
@@ -134503,7 +134503,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣기를",
     "gloss_en": "believe",
     "syntax": "[VP [HEAD ἐῶντες] [COMP πείθεσθαι]] ἐῶντες의 내용을 채우는 부정사다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "πείθω는 '설득하다, 믿다'다. faith가 동계다. PIE *bʰeidʰ-(믿다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -134581,7 +134581,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했다",
     "gloss_en": "was bidding",
     "syntax": "[TP [VP ἐκέλευε]] 이 절의 정동사다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "κελεύω는 '명하다'다. PIE *kel-(몰다)에 잇는다. celerity가 동계로 거론된다(Beekes, EDG)."
    },
    {
@@ -134615,7 +134615,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원한다면",
     "gloss_en": "to wish",
     "syntax": "[TP [VP βουλοίατο]] 이 절의 정동사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -134638,7 +134638,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이기를,",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD βουλοίατο] [COMP εἶναι]] βουλοίατο의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -134706,7 +134706,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받아들였다",
     "gloss_en": "to accept",
     "syntax": "[TP [VP ἐνεδέκοντο]] 이 절의 정동사다.",
-    "background": "받아들인다.",
+    "background": "",
     "etymology": "ἐνδέκομαι는 ἐνδέχομαι의 이오니아형 '받아들이다'다. ἐν과 δέχομαι(Beekes, EDG)."
    },
    {
@@ -134897,7 +134897,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되기로.",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἐδέδοκτο] [COMP εἶναι]] ἐδέδοκτο의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    }
   ]
@@ -135182,7 +135182,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착했다",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκετο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "전치사 ἀπό와 어근 *ik-('도달하다')의 합성어로, PIE 재구형 차원에서 이동과 도달을 뜻하는 어근에 기초한다. 구체적인 음운 변화 과정에서 전치사와의 결합에 따른 모음 연장과 중복사 어간의 변형을 겪었다. Chantraine(DELG)은 이 동사가 호메로스 시문학에서 공간적 도달을 표현하는 가장 대표적인 시적 어휘 중 하나라고 논한다. 현대 그리스어에서는 직접적인 형태 대신 파생형들이 이동 동사의 자리를 대체하여 쓰이고 있다."
    },
    {
@@ -135394,7 +135394,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했으니",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -135694,7 +135694,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~일 것이라는.",
     "gloss_en": "would be",
     "syntax": "[TP [VP εἴησαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    }
   ]
@@ -135745,7 +135745,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했고",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -135856,7 +135856,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이고",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -135913,7 +135913,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -136140,7 +136140,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD οἶκε] [COMP εἶναι]] οἶκε의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -136364,7 +136364,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "해냈다",
     "gloss_en": "had performed",
     "syntax": "[TP [VP ἐποίησε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -136517,7 +136517,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "임명하고서",
     "gloss_en": "to point out",
     "syntax": "[XP [ADJUNCT ἀποδέξαντες] [HEAD ἐψηφίσαντο]] ἐψηφίσαντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "임명한다.",
+    "background": "",
     "etymology": "ἀποδείκνυμι는 ἀπό와 δείκνυμι의 '보여 주다'다. diction이 동계다. PIE *deiḱ-(가리키다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -136540,7 +136540,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이게",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἀποδέξαντες] [COMP εἶναι]] ἀποδέξαντες의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -136596,7 +136596,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "being",
     "syntax": "[NP [HEAD Μελάνθιον] [ADJUNCT ἐόντα]] Μελάνθιον에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -136707,7 +136707,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었으니",
     "gloss_en": "became",
     "syntax": "[TP [VP ἐγένοντο]] 이 절의 정동사다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -136814,7 +136814,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착하여",
     "gloss_en": "having arrived",
     "syntax": "[XP [ADJUNCT ἀπικόμενος] [HEAD ἔπεμψε]] ἔπεμψε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -136960,7 +136960,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~일 것,",
     "gloss_en": "to be going to be",
     "syntax": "[VP [HEAD ἔμελλε] [COMP ἔσεσθαι]] ἔμελλε의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -137027,7 +137027,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행한 (것이)",
     "gloss_en": "carried out",
     "syntax": "[TP [VP ἐποίεε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -137095,7 +137095,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈으니",
     "gloss_en": "sent",
     "syntax": "[TP [VP ἔπεμψε]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -137239,7 +137239,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "된,",
     "gloss_en": "to become",
     "syntax": "[NP [HEAD Παίονας] [ADJUNCT γενομένους]] Παίονας에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -137406,7 +137406,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착했을 때",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκετο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "전치사 ἀπό와 어근 *ik-('도달하다')의 합성어로, PIE 재구형 차원에서 이동과 도달을 뜻하는 어근에 기초한다. 구체적인 음운 변화 과정에서 전치사와의 결합에 따른 모음 연장과 중복사 어간의 변형을 겪었다. Chantraine(DELG)은 이 동사가 호메로스 시문학에서 공간적 도달을 표현하는 가장 대표적인 시적 어휘 중 하나라고 논한다. 현대 그리스어에서는 직접적인 형태 대신 파생형들이 이동 동사의 자리를 대체하여 쓰이고 있다."
    },
    {
@@ -137451,7 +137451,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP ἔλεγε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -137502,7 +137502,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈소",
     "gloss_en": "to send",
     "syntax": "[TP [VP ἔπεμψέ]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "πέμπω는 '보내다'다. pomp가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -137625,7 +137625,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원한다면",
     "gloss_en": "to wish",
     "syntax": "[TP [VP βούλησθε]] 이 절의 정동사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -137637,7 +137637,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "따르기를.",
     "gloss_en": "believe",
     "syntax": "[VP [HEAD βούλησθε] [COMP πείθεσθαι]] βούλησθε의 내용을 채우는 부정사다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "πείθω는 '설득하다, 믿다'다. faith가 동계다. PIE *bʰeidʰ-(믿다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -137978,7 +137978,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고서",
     "gloss_en": "having heard",
     "syntax": "[XP [ADJUNCT ἀκούσαντες] [HEAD ἐποιήσαντο]] ἐποιήσαντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
    {
@@ -138045,7 +138045,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "삼았고",
     "gloss_en": "made",
     "syntax": "[TP [VP ἐποιήσαντο]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -138068,7 +138068,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "데리고",
     "gloss_en": "to take up",
     "syntax": "[XP [ADJUNCT ἀναλαβόντες] [HEAD ἀπεδίδρησκον]] ἀπεδίδρησκον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "데려간다.",
+    "background": "",
     "etymology": "ἀναλαμβάνω는 ἀνά와 λαμβάνω의 '다시 집어 들다'다(Beekes, EDG)."
    },
    {
@@ -138281,7 +138281,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착했을 때",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -138348,7 +138348,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너갔다.",
     "gloss_en": "did they cross",
     "syntax": "[TP [VP διέβησαν]] 이 절의 정동사다.",
-    "background": "건넌다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다(Beekes, EDG)."
    }
   ]
@@ -138366,7 +138366,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있을 때",
     "gloss_en": "those living",
     "syntax": "[XP [ADJUNCT ἐόντων] [HEAD ἐληλύθεε]] ἐληλύθεε에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -138444,7 +138444,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "와 있었으니",
     "gloss_en": "had come",
     "syntax": "[TP [VP ἐληλύθεε]] 이 절의 정동사다.",
-    "background": "와 있다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -138668,7 +138668,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돌아오게.",
     "gloss_en": "to depart",
     "syntax": "[TP [VP ἀπέλθοιεν]] 이 절의 정동사다.",
-    "background": "돌아간다.",
+    "background": "",
     "etymology": "ἀπέρχομαι는 ἀπό와 ἔρχομαι의 '떠나가다'다. PIE *h₁ergʷʰ-(가다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -138746,7 +138746,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받아들였으니,",
     "gloss_en": "to accept",
     "syntax": "[TP [VP ἐνεδέκοντο]] 이 절의 정동사다.",
-    "background": "받아들인다.",
+    "background": "",
     "etymology": "ἐνδέκομαι는 ἐνδέχομαι의 이오니아형 '받아들이다'다. ἐν과 δέχομαι(Beekes, EDG)."
    },
    {
@@ -138846,7 +138846,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "데려갔고,",
     "gloss_en": "led",
     "syntax": "[TP [VP ἤγαγον]] 이 절의 정동사다.",
-    "background": "데려간다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, pedagogue가 여기서 온다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -138959,7 +138959,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착했다",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -139065,7 +139065,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착했고",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -139110,7 +139110,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "데리고",
     "gloss_en": "to lead",
     "syntax": "[XP [ADJUNCT ἀγόμενοι] [HEAD ἀπίκοντο]] ἀπίκοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "데려온다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, pedagogue가 여기서 온다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -139210,7 +139210,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "출정한 것이",
     "gloss_en": "marched out",
     "syntax": "[TP [VP ἐστρατεύοντο]] 이 절의 정동사다.",
-    "background": "출정한다.",
+    "background": "",
     "etymology": "στρατεύομαι는 στρατός의 '원정하다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -139533,7 +139533,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도왔다·",
     "gloss_en": "to hasten to help",
     "syntax": "[TP [VP ἐβοήθεον]] 이 절의 정동사다.",
-    "background": "돕는다.",
+    "background": "",
     "etymology": "βοηθέω는 βοή와 θέω의 '외침에 달려가 돕다'다(Beekes, EDG)."
    },
    {
@@ -139589,7 +139589,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착했고",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -139645,7 +139645,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "와 있었을 때,",
     "gloss_en": "arrived",
     "syntax": "[TP [VP παρῆσαν]] 이 절의 정동사다.",
-    "background": "와 있다.",
+    "background": "",
     "etymology": "πάρειμι는 παρά와 εἰμί의 '곁에 있다'다. PIE *h₁es-(있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -139657,7 +139657,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벌였으니",
     "gloss_en": "had made",
     "syntax": "[TP [VP ἐποιέετο]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -139864,7 +139864,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "임명했으니",
     "gloss_en": "to appoint",
     "syntax": "[TP [VP ἀπέδεξε]] 이 절의 정동사다.",
-    "background": "임명한다.",
+    "background": "",
     "etymology": "ἀποδείκνυμι는 ἀπό와 δείκνυμι의 '보여 주다'다. diction이 동계다. PIE *deiḱ-(가리키다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -139887,7 +139887,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이게,",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἀπέδεξε] [COMP εἶναι]] ἀπέδεξε의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -140015,7 +140015,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착한",
     "gloss_en": "having arrived",
     "syntax": "[NP [HEAD Ἴωνες] [ADJUNCT ἀπικόμενοι]] Ἴωνες에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -140238,7 +140238,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "삼아",
     "gloss_en": "to make",
     "syntax": "[NP [HEAD αὐτοὶ] [ADJUNCT ποιεύμενοι]] αὐτοὶ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -140294,7 +140294,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "나아가면서",
     "gloss_en": "journeying",
     "syntax": "[NP [HEAD αὐτοὶ] [ADJUNCT πορευόμενοι]] αὐτοὶ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "πορεύομαι는 πόρος의 '길 가다'다. pore, emporium이 동계다(Beekes, EDG)."
    },
    {
@@ -140406,7 +140406,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착했을 때,",
     "gloss_en": "arrived",
     "syntax": "[TP [VP ἀπίκοντο]] 이 절의 정동사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -140418,7 +140418,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령하니",
     "gloss_en": "to capture",
     "syntax": "[TP [VP αἱρέουσι]] 이 절의 정동사다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -140475,7 +140475,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령했으나",
     "gloss_en": "to capture",
     "syntax": "[TP [VP αἱρέουσι]] 이 절의 정동사다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -140620,7 +140620,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "거느리고",
     "gloss_en": "being as he was",
     "syntax": "[NP [HEAD Ἀρταφρένης] [ADJUNCT ἔχων]] Ἀρταφρένης에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -140727,7 +140727,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "점령하고서",
     "gloss_en": "to take",
     "syntax": "[XP [ADJUNCT ἑλόντας] [HEAD λεηλατῆσαι]] λεηλατῆσαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "점령한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -140772,7 +140772,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "막은 것은",
     "gloss_en": "got",
     "syntax": "[TP [VP ἔσχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -140795,7 +140795,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -140950,7 +140950,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였던,",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -140973,7 +140973,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갖고 있었다",
     "gloss_en": "held",
     "syntax": "[TP [VP εἶχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -141503,7 +141503,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갖지",
     "gloss_en": "having",
     "syntax": "[XP [ADJUNCT ἔχοντες] [HEAD συνέρρεον]] συνέρρεον에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -141803,7 +141803,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "흐르고",
     "gloss_en": "flows",
     "syntax": "[TP [VP ῥέει]] 이 절의 정동사다.",
-    "background": "흐른다.",
+    "background": "",
     "etymology": "ῥέω는 '흐르다'다. rheum, rhythm이 여기서 온다. PIE *srew-(흐르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -141881,7 +141881,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "흘러들며,",
     "gloss_en": "empties",
     "syntax": "[TP [VP ἐκδιδοῖ]] 이 절의 정동사다.",
-    "background": "흘러든다.",
+    "background": "",
     "etymology": "ἐκδίδωμι는 ἐκ과 δίδωμι의 '내어주다'다. donation이 동계다(Beekes, EDG)."
    },
    {
@@ -142391,7 +142391,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불리는 (산),",
     "gloss_en": "called",
     "syntax": "[NP [HEAD ὄρος] [ADJUNCT καλεόμενον]] ὄρος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "그렇게 부른다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -142447,7 +142447,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물러갔다",
     "gloss_en": "withdrew",
     "syntax": "[TP [VP ἀπαλλάσσοντο]] 이 절의 정동사다.",
-    "background": "물러간다.",
+    "background": "",
     "etymology": "ἀπαλλάσσω는 ἀπό와 ἀλλάσσω의 '떠나가다'다. ἄλλος에서 왔다(Beekes, EDG)."
    },
    {
@@ -142842,7 +142842,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진 (이들이),",
     "gloss_en": "having",
     "syntax": "[NP [HEAD Πέρσαι] [ADJUNCT ἔχοντες]] Πέρσαι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -142900,7 +142900,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도왔다",
     "gloss_en": "to hasten to help",
     "syntax": "[TP [VP ἐβοήθεον]] 이 절의 정동사다.",
-    "background": "돕는다.",
+    "background": "",
     "etymology": "βοηθέω는 βοή와 θέω의 '외침에 달려가 돕다'다(Beekes, EDG)."
    },
    {
@@ -143305,7 +143305,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽였으니",
     "gloss_en": "to slay",
     "syntax": "[TP [VP φονεύουσι]] 이 절의 정동사다.",
-    "background": "죽인다.",
+    "background": "",
     "etymology": "φονεύω는 φόνος의 '죽이다'다. bane이 동계다(Beekes, EDG)."
    },
    {
@@ -144038,7 +144038,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~한 상태였으니",
     "gloss_en": "to be there",
     "syntax": "[TP [VP ὑπῆρχε]] 이 절의 정동사다.",
-    "background": "이렇게다.",
+    "background": "",
     "etymology": "ὑπάρχω는 ὑπό와 ἄρχω의 '먼저 시작하다'다. monarch가 동계다(Beekes, EDG)."
    },
    {
@@ -144491,7 +144491,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이게 하였으니·",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD προσεκτήσαντο] [COMP εἶναι]] προσεκτήσαντο의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -144867,7 +144867,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -145250,7 +145250,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 되었을 때",
     "gloss_en": "learned",
     "syntax": "[TP [VP ἐπύθετο]] 이 절의 정동사다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -145639,7 +145639,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "달아났고",
     "gloss_en": "fled",
     "syntax": "[TP [VP ἔφευγε]] 이 절의 정동사다.",
-    "background": "달아난다.",
+    "background": "",
     "etymology": "φεύγω는 '달아나다, 추방되다'다. fugitive가 동계다. PIE *bʰewg-(달아나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -145729,7 +145729,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "설득했다",
     "gloss_en": "persuade",
     "syntax": "[TP [VP ἀνέπειθε]] 이 절의 정동사다.",
-    "background": "설득한다.",
+    "background": "",
     "etymology": "ἀναπείθω는 ἀνά와 πείθω의 '설득해 넘기다'다. faith가 동계다(Beekes, EDG)."
    },
    {
@@ -145864,7 +145864,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원하지",
     "gloss_en": "to wish",
     "syntax": "[NP [HEAD Ἀμαθουσίους] [ADJUNCT βουλομένους]] Ἀμαθουσίους에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "원하지 않는다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -145887,7 +145887,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "따르기를",
     "gloss_en": "believe",
     "syntax": "[VP [HEAD βουλομένους] [COMP πείθεσθαι]] βουλομένους의 내용을 채우는 부정사다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "πείθω는 '설득하다, 믿다'다. faith가 동계다. PIE *bʰeidʰ-(믿다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -145962,7 +145962,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "포위하고 있었다",
     "gloss_en": "besieged",
     "syntax": "[TP [VP ἐπολιόρκεε]] 이 절의 정동사다.",
-    "background": "포위한다.",
+    "background": "",
     "etymology": "πολιορκέω는 πόλις와 ἕρκος의 '성을 에워싸다'다. police가 동계다(Beekes, EDG)."
    },
    {
@@ -146287,7 +146287,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말해진다",
     "gloss_en": "is told",
     "syntax": "[TP [VP λέγεται]] 이 절의 정동사다.",
-    "background": "전해지는 이야기다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -146321,7 +146321,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 되었을 때",
     "gloss_en": "learned",
     "syntax": "[TP [VP ἐπύθετο]] 이 절의 정동사다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -146377,7 +146377,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "하지",
     "gloss_en": "to make",
     "syntax": "[XP [ADJUNCT ποιησάμενον] [HEAD εἰρέσθαι]] εἰρέσθαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -146400,7 +146400,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알기에",
     "gloss_en": "knowing",
     "syntax": "[XP [ADJUNCT εἰδότα] [HEAD εἰρέσθαι]] εἰρέσθαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "οἶδα는 '알다'다. PIE *weyd-(보다)에서 왔다. wit, video가 동계다(Beekes, EDG)."
    },
    {
@@ -146468,7 +146468,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "반란하고서,",
     "gloss_en": "to revolt",
     "syntax": "[XP [ADJUNCT ἀποστάντες] [HEAD καταπροΐξονται]] καταπροΐξονται에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "반란한다.",
+    "background": "",
     "etymology": "ἀφίστημι는 ἀπό와 ἵστημι의 '떨어져 서다, 반란하다'다. apostasy가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -146480,7 +146480,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물었다고",
     "gloss_en": "to ask",
     "syntax": "[VP [HEAD λέγεται] [COMP εἰρέσθαι]] λέγεται의 내용을 채우는 부정사다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "PIE *h₁er-('묻다, 찾다')에서 유래한 것으로 보이며, 산스크리트어 pṛccháti와 라틴어 precari(간청하다)가 동계어다. Beekes(EDG)는 그리스어 형태가 모음 삽입을 거쳐 형성된 것으로 분석하며, 호메로스 언어에서 미완료 형태인 ἐρέον토가 나타나는 음운적 특징을 설명한다. 이 어근은 현대 영어의 pray나 precarious 같은 단어 속에 그 흔적이 남아 있다. Chantraine(DELG)은 이 동사가 주로 이온 방언과 서사시적 전통에서 보존되었음을 명시한다."
    },
    {
@@ -146503,7 +146503,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인지",
     "gloss_en": "might be",
     "syntax": "[TP [VP εἶεν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -146559,7 +146559,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고서",
     "gloss_en": "having learned",
     "syntax": "[NP [HEAD αὐτόν] [ADJUNCT πυθόμενον]] αὐτόν에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -146796,7 +146796,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다고.",
     "gloss_en": "said",
     "syntax": "[VP [HEAD λέγεται] [COMP εἰπεῖν]] λέγεται의 내용을 채우는 부정사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    }
   ]
@@ -146882,7 +146882,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하고서",
     "gloss_en": "to say",
     "syntax": "[XP [ADJUNCT εἴπαντα] [HEAD προστάξαι]] προστάξαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "원인구어 어근 *wekʷ-('말하다')의 중복 무매개 부정과거(reduplicated aorist) *e-we-wkʷ-e에서 유래하였다. 베다 산스크리트어 ávocat, 라틴어 vōx(목소리), vocō(부르다)와 직접적인 어원적 동계 관계를 이룬다. 어두와 어간 내부의 양순연구개 반모음 디감마(*w)가 모음 사이에서 탈락하면서 모음 연쇄가 발생하여 호메로스 서사시 고유의 미축약형 ἔειπε가 성립되었다. Chantraine(DELG, εἶπον 항목)은 이 형태가 디감마 소멸 이전의 음절 길이와 서사시적 운율을 생생하게 증언하는 가장 중요한 화석형 중 하나임을 규명한다. 현대 영어의 epic(서사시), voice, vocal 등 수많은 파생어가 이 원인구어 어근에 닿아 있다."
    },
    {
@@ -146916,7 +146916,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명했다",
     "gloss_en": "to order",
     "syntax": "[TP [VP προστάξαι]] 이 절의 정동사다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "προστάσσω는 πρός와 τάσσω의 '덧붙여 배치하다'다. tactics, syntax가 동계다(Beekes, EDG)."
    },
    {
@@ -147028,7 +147028,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하라고",
     "gloss_en": "said",
     "syntax": "[VP [HEAD προστάξαι] [COMP εἰπεῖν]] προστάξαι의 내용을 채우는 부정사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -147091,7 +147091,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명하고서",
     "gloss_en": "to attach to",
     "syntax": "[XP [ADJUNCT προστάξας] [HEAD εἶπε]] εἶπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "προστάσσω는 πρός와 τάσσω의 '덧붙여 배치하다'다. tactics, syntax가 동계다(Beekes, EDG)."
    },
    {
@@ -147125,7 +147125,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다,",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -147137,7 +147137,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불러",
     "gloss_en": "having called",
     "syntax": "[XP [ADJUNCT καλέσας] [HEAD εἶπε]] εἶπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "부른다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -147371,7 +147371,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맡겼던,",
     "gloss_en": "entrusted",
     "syntax": "[TP [VP ἐπέτρεψας]] 이 절의 정동사다.",
-    "background": "맡긴다.",
+    "background": "",
     "etymology": "ἐπιτρέπω는 ἐπί와 τρέπω의 '맡기다'다. trophy, tropic이 동계다. PIE *trep-(돌리다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -147628,7 +147628,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "저질렀던,",
     "gloss_en": "made",
     "syntax": "[TP [VP ἐποίησαν]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -147651,7 +147651,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "설득하여",
     "gloss_en": "to recognise",
     "syntax": "[NP [HEAD τούτους] [ADJUNCT ἀναγνώσας]] τούτους에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "설득한다.",
+    "background": "",
     "etymology": "ἀναγιγνώσκω는 여기서는 '설득하다'다. 이오니아 뜻이다. PIE *ǵneh₃-(알다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -147685,7 +147685,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "따르게 해,",
     "gloss_en": "to follow",
     "syntax": "[VP [HEAD τούτους] [COMP ἕπεσθαι]] τούτους의 내용을 채우는 부정사다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "ἕπομαι는 '따르다'다. sequence, social이 동계다. PIE *sekʷ-(따르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -147719,7 +147719,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "빼앗았다.",
     "gloss_en": "to rob",
     "syntax": "[TP [VP ἀπεστέρησε]] 이 절의 정동사다.",
-    "background": "도시다.",
+    "background": "",
     "etymology": "ἀποστερέω는 ἀπό와 στερέω의 '빼앗다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -147786,7 +147786,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보이느냐",
     "gloss_en": "appears",
     "syntax": "[TP [VP φαίνεται]] 이 절의 정동사다.",
-    "background": "그렇게 보인다.",
+    "background": "",
     "etymology": "φαίνομαι는 '드러나 보이다'다. phantom, phase가 여기서 온다. PIE *bʰeh₂-(빛나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -147798,7 +147798,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었다고",
     "gloss_en": "to have",
     "syntax": "[VP [HEAD φαίνεται] [COMP ἔχειν]] φαίνεται의 내용을 채우는 부정사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -148023,7 +148023,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -148090,7 +148090,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하셨습니까",
     "gloss_en": "to utter",
     "syntax": "[TP [VP ἐφθέγξαο]] 이 절의 정동사다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "φθέγγομαι는 '소리 내어 말하다'다. diphthong이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -148124,7 +148124,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "꾀했다니",
     "gloss_en": "to resolve",
     "syntax": "[VP [HEAD ἐφθέγξαο] [COMP βουλεῦσαι]] ἐφθέγξαο의 내용을 채우는 부정사다.",
-    "background": "꾀한다.",
+    "background": "",
     "etymology": "βουλεύω는 βουλή의 '의논하여 정하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -148258,7 +148258,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가져올;",
     "gloss_en": "to endure",
     "syntax": "[VP [HEAD ἔμελλε] [COMP ἀνασχήσειν]] ἔμελλε의 내용을 채우는 부정사다.",
-    "background": "가져온다.",
+    "background": "",
     "etymology": "ἀνέχομαι는 ἀνά와 ἔχω의 '참아 내다'다(Beekes, EDG)."
    },
    {
@@ -148315,7 +148315,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하겠",
     "gloss_en": "to make",
     "syntax": "[TP [VP ποιέοιμι]] 이 절의 정동사다.",
-    "background": "행한다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -148371,7 +148371,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있어,",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD ἐνδεὴς] [ADJUNCT ἐών]] ἐνδεὴς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -148394,7 +148394,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "곁에",
     "gloss_en": "is present",
     "syntax": "[TP [VP πάρα]] 이 절의 정동사다.",
-    "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
+    "background": "",
     "etymology": "πάρειμι는 παρά와 εἰμί의 '곁에 있다'다. PIE *h₁es-(있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -148516,7 +148516,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "귀 기울여 듣기를",
     "gloss_en": "to hear, be privy to",
     "syntax": "[VP [HEAD ἀξιοῦμαι] [COMP ἐπακούειν]] ἀξιοῦμαι의 내용을 채우는 부정사다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "ἐπακούω는 ἐπί와 ἀκούω의 '귀 기울여 듣다'다. acoustic이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -148623,7 +148623,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했던,",
     "gloss_en": "to say",
     "syntax": "[TP [VP εἴρηκας]] 이 절의 정동사다.",
-    "background": "발언이나 앞선 언급을 가리킨다.",
+    "background": "",
     "etymology": "εἴρω는 ἐρέω의 '말하다'다. rhetoric, word가 동계다. PIE *werh₁-(말하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -148635,7 +148635,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행한다면",
     "gloss_en": "to achieve",
     "syntax": "[TP [VP πρήσσει]] 이 절의 정동사다.",
-    "background": "행한다.",
+    "background": "",
     "etymology": "πρήσσω는 πράσσω의 '지내다'다. practice가 동계다. PIE *per-(건너다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -148680,7 +148680,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알아 두십시오",
     "gloss_en": "know",
     "syntax": "[TP [VP ἴσθι]] 이 절의 정동사다.",
-    "background": "안다.",
+    "background": "",
     "etymology": "οἶδα는 '알다'다. PIE *weyd-(보다)에서 왔다. wit, video가 동계다(Beekes, EDG)."
    },
    {
@@ -148793,7 +148793,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받아들이지",
     "gloss_en": "to accept",
     "syntax": "[TP [VP ἐνδέκομαι]] 이 절의 정동사다.",
-    "background": "받아들인다.",
+    "background": "",
     "etymology": "ἐνδέκομαι는 ἐνδέχομαι의 이오니아형 '받아들이다'다. ἐν과 δέχομαι(Beekes, EDG)."
    },
    {
@@ -148915,7 +148915,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행한다는",
     "gloss_en": "to do",
     "syntax": "[TP [VP πρήσσουσι]] 이 절의 정동사다.",
-    "background": "행한다.",
+    "background": "",
     "etymology": "πράσσω는 '행하다, 받아내다'다. practice, pragmatic이 여기서 온다. PIE *per-(건너다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -149026,7 +149026,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "그들이 한다면",
     "gloss_en": "to do",
     "syntax": "[TP [VP ποιεῦσι]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -149071,7 +149071,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "실제",
     "gloss_en": "being",
     "syntax": "[VP [V ἀκήκοας] [OBJ ἐὸν]] ἀκήκοας의 직접목적어다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -149083,7 +149083,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들었다면,",
     "gloss_en": "to hear",
     "syntax": "[TP [VP ἀκήκοας]] 이 절의 정동사다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "Chantraine(DELG)에 따르면 PIE 재구형 *h₂k-ous-('귀를 기울이다, 듣다' — *h₂ek'- '날카로운'과 *ous- '귀'의 합성)에서 유래하며, '귀를 뾰족하게 세우고 듣다'라는 원시적 의미를 담고 있다. 동계어로 라틴어 auscultāre('귀 기울여 듣다'), 영어 hear의 게르만어 계열 어근과 상통한다. 음운론적으로는 완료형의 아티카 재중복(Attic reduplication, ἀκήκοα) 같은 독특한 형태론적 변천을 거쳤으며, aorist 능동태 ἤκουσα에서 장음화와 증강(augment) 규칙을 보여준다. 현대 그리스어에서도 ακούω('듣다')로 발음과 의미가 완벽하게 이어지는 가장 생명력 있는 고대 그리스어 어휘 중 하나다."
    },
    {
@@ -149315,7 +149315,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행한 것,",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD οἴκασι] [COMP ποιῆσαι]] οἴκασι의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -149360,7 +149360,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갖고 있었던,",
     "gloss_en": "held",
     "syntax": "[TP [VP εἶχον]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -149405,7 +149405,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있었",
     "gloss_en": "being",
     "syntax": "[NP [HEAD ἐμέο] [ADJUNCT ἐόντος]] ἐμέο에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -149540,7 +149540,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가도록",
     "gloss_en": "to convey; go",
     "syntax": "[VP [HEAD ἄπες] [COMP πορευθῆναι]] ἄπες의 내용을 채우는 부정사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "πορεύω는 πόρος(길)의 '가게 하다'다. emporium이 동계다(Beekes, EDG)."
    },
    {
@@ -149847,7 +149847,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하고 나면,",
     "gloss_en": "having made",
     "syntax": "[XP [ADJUNCT ποιήσας] [HEAD ἐπόμνυμι]] ἐπόμνυμι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -149870,7 +149870,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맹세합니다",
     "gloss_en": "to swear by",
     "syntax": "[TP [VP ἐπόμνυμι]] 이 절의 정동사다.",
-    "background": "맹세한다.",
+    "background": "",
     "etymology": "ἐπόμνυμι는 ἐπί와 ὄμνυμι의 '걸고 맹세하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -150105,7 +150105,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들.",
     "gloss_en": "to do",
     "syntax": "[TP [VP ποιήσω]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    }
   ]
@@ -150145,7 +150145,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "saying",
     "syntax": "[XP [ADJUNCT λέγων] [HEAD διέβαλλε]] διέβαλλε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -150202,7 +150202,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "믿었고",
     "gloss_en": "was persuaded",
     "syntax": "[TP [VP ἐπείθετο]] 이 절의 정동사다.",
-    "background": "따른다.",
+    "background": "",
     "etymology": "πείθω는 '설득하다, 믿다'다. faith가 동계다. PIE *bʰeidʰ-(믿다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -150236,7 +150236,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보내 주었으니,",
     "gloss_en": "to let go",
     "syntax": "[TP [VP ἀπίει]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "ἀπίημι는 ἀφίημι의 이오니아형 '보내 주다, 쏘다'다(Beekes, EDG)."
    },
    {
@@ -150282,7 +150282,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약속했던",
     "gloss_en": "to promise",
     "syntax": "[TP [VP ὑπέσχετό]] 이 절의 정동사다.",
-    "background": "약속한다.",
+    "background": "",
     "etymology": "ὑπισχνέομαι는 ὑπό와 ἔχω의 '약속하다'다(Beekes, EDG)."
    },
    {
@@ -150316,7 +150316,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "만들면,",
     "gloss_en": "make",
     "syntax": "[TP [VP ποιήσῃ]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -150328,7 +150328,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돌아와",
     "gloss_en": "to come to",
     "syntax": "[VP [HEAD ἐντειλάμενος] [COMP παραγίνεσθαί]] ἐντειλάμενος의 내용을 채우는 부정사다.",
-    "background": "돌아온다.",
+    "background": "",
     "etymology": "παραγίγνομαι는 παρά와 γίγνομαι의 '곁에 이르다'다(Beekes, EDG)."
    },
    {
@@ -150600,7 +150600,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하고",
     "gloss_en": "having made",
     "syntax": "[XP [ADJUNCT ποιήσας] [HEAD ἦλθε]] ἦλθε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -150645,7 +150645,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔으며",
     "gloss_en": "came",
     "syntax": "[TP [VP ἦλθε]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -150713,7 +150713,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가고 있던 (동안),",
     "gloss_en": "to carry, return",
     "syntax": "[TP [VP ἐκομίζετο]] 이 절의 정동사다.",
-    "background": "길을 간다.",
+    "background": "",
     "etymology": "κομίζω는 κομέω의 '데려가다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -150802,7 +150802,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어났다",
     "gloss_en": "came to be",
     "syntax": "[TP [VP ἐγίνετο]] 이 절의 정동사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -150825,7 +150825,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "포위하고 있던",
     "gloss_en": "to besiege",
     "syntax": "[NP [HEAD Ὀνησίλῳ] [ADJUNCT πολιορκέοντι]] Ὀνησίλῳ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "포위한다.",
+    "background": "",
     "etymology": "πολιορκέω는 πόλις와 ἕρκος의 '성을 에워싸다'다. police가 동계다(Beekes, EDG)."
    },
    {
@@ -150926,7 +150926,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "데려오는 (이)",
     "gloss_en": "leading",
     "syntax": "[NP [HEAD Ἀρτύβιον] [ADJUNCT ἄγοντα]] Ἀρτύβιον에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "데려온다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, pedagogue가 여기서 온다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -151026,7 +151026,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고·",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD ἐξαγγέλλεται] [COMP εἶναι]] ἐξαγγέλλεται의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    }
   ]
@@ -151044,7 +151044,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고서",
     "gloss_en": "having learned",
     "syntax": "[XP [ADJUNCT πυθόμενος] [HEAD διέπεμπε]] διέπεμπε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -151111,7 +151111,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "두루 보냈으니",
     "gloss_en": "was sending around",
     "syntax": "[TP [VP διέπεμπε]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "διαπέμπω는 διά와 πέμπω의 '여러 곳으로 보내다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -151246,7 +151246,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왔다",
     "gloss_en": "to arrive",
     "syntax": "[TP [VP ἧκον]] 이 절의 정동사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἥκω는 '와 있다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -151313,7 +151313,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "와 있었고",
     "gloss_en": "arrived",
     "syntax": "[TP [VP παρῆσαν]] 이 절의 정동사다.",
-    "background": "와 있다.",
+    "background": "",
     "etymology": "πάρειμι는 παρά와 εἰμί의 '곁에 있다'다. PIE *h₁es-(있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -151402,7 +151402,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너",
     "gloss_en": "to cross",
     "syntax": "[XP [ADJUNCT διαβάντες] [HEAD ἤισαν]] ἤισαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건넌다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -151447,7 +151447,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "갔으니",
     "gloss_en": "were going",
     "syntax": "[TP [VP ἤισαν]] 이 절의 정동사다.",
-    "background": "간다.",
+    "background": "",
     "etymology": "εἶμι는 '가다'다. PIE *h₁ey-(가다)에서 왔다. ion, exit가 동계다(Beekes, EDG)."
    },
    {
@@ -151603,7 +151603,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불리는",
     "gloss_en": "to summon",
     "syntax": "[TP [VP καλεῦνται]] 이 절의 정동사다.",
-    "background": "그렇게 부른다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -151699,7 +151699,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했으니",
     "gloss_en": "to say",
     "syntax": "[TP [VP ἔλεξαν]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -151755,7 +151755,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "불러 모아",
     "gloss_en": "to summon together",
     "syntax": "[NP [HEAD τύραννοι] [ADJUNCT συγκαλέσαντες]] τύραννοι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "장군이다.",
+    "background": "",
     "etymology": "συγκαλέω는 σύν과 καλέω의 '불러 모으다'다. ecclesia가 동계다(Beekes, EDG)."
    },
    {
@@ -151855,7 +151855,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "줍니다",
     "gloss_en": "we give, we offer",
     "syntax": "[TP [VP δίδομεν]] 이 절의 정동사다.",
-    "background": "준다.",
+    "background": "",
     "etymology": "δίδωμι는 '주다'다. donation, dose가 동계다. PIE *deh₃-(주다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -151911,7 +151911,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원하는지",
     "gloss_en": "to wish",
     "syntax": "[TP [VP βούλεσθε]] 이 절의 정동사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -151923,7 +151923,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞서기를,",
     "gloss_en": "to resemble",
     "syntax": "[VP [HEAD βούλεσθε] [COMP προσφέρεσθαι]] βούλεσθε의 내용을 채우는 부정사다.",
-    "background": "맞선다.",
+    "background": "",
     "etymology": "προσφέρω는 πρός와 φέρω의 '맞서 다가가다'다. bear가 동계다(Beekes, EDG)."
    },
    {
@@ -152029,7 +152029,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원한다면",
     "gloss_en": "to wish",
     "syntax": "[TP [VP βούλεσθε]] 이 절의 정동사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -152098,7 +152098,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~일 것이니",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -152121,7 +152121,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "내려",
     "gloss_en": "to disembark",
     "syntax": "[XP [ADJUNCT ἐκβάντας] [HEAD τάσσεσθαι]] τάσσεσθαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "배다.",
+    "background": "",
     "etymology": "ἐκβαίνω는 ἐκ와 βαίνω의 '배에서 내리다'다. base가 동계다(Beekes, EDG)."
    },
    {
@@ -152345,7 +152345,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원한다면",
     "gloss_en": "to wish",
     "syntax": "[TP [VP βούλεσθε]] 이 절의 정동사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -152369,7 +152369,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하는 것이",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD χρεόν] [COMP ποιέειν]] χρεόν의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -152392,7 +152392,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이니",
     "gloss_en": "it is",
     "syntax": "[TP [VP ἐστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -152515,7 +152515,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되어야 한다",
     "gloss_en": "will be",
     "syntax": "[TP [VP ἔσται]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -152610,7 +152610,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "to say",
     "syntax": "[TP [VP εἶπαν]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -152677,7 +152677,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보냈습니다",
     "gloss_en": "sent off",
     "syntax": "[TP [VP ἀπέπεμψε]] 이 절의 정동사다.",
-    "background": "보낸다.",
+    "background": "",
     "etymology": "ἀποπέμπω는 ἀπό와 πέμπω의 '보내다'다. pomp가 동계다(Beekes, EDG)."
    },
    {
@@ -152833,7 +152833,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "넘겨주고",
     "gloss_en": "to hand over",
     "syntax": "[NP [HEAD αὐτοὶ] [ADJUNCT παραδόντες]] αὐτοὶ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "넘겨준다.",
+    "background": "",
     "etymology": "παραδίδωμι는 παρά와 δίδωμι의 '넘겨주다'다. tradition과 같은 구성이다(Beekes, EDG)."
    },
    {
@@ -152878,7 +152878,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞서라는 것이.",
     "gloss_en": "to bring against, attack",
     "syntax": "[TP [VP προσφερώμεθα]] 이 절의 정동사다.",
-    "background": "맞선다.",
+    "background": "",
     "etymology": "προσφέρω는 πρός와 φέρω의 '맞서 다가가다'다. bear가 동계다(Beekes, EDG)."
    },
    {
@@ -152980,7 +152980,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이기를",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD πειρησόμεθα] [COMP εἶναι]] πειρησόμεθα의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -153036,7 +153036,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이니",
     "gloss_en": "it is",
     "syntax": "[TP [VP ἐστι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -153071,7 +153071,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "겪었는지",
     "gloss_en": "to suffer",
     "syntax": "[TP [VP ἐπάσχετε]] 이 절의 정동사다.",
-    "background": "겪는다.",
+    "background": "",
     "etymology": "πάσχω는 '겪다'다. pathos, passion이 동계다. PIE *kʷendʰ-(겪다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -153201,7 +153201,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "대답했다·",
     "gloss_en": "to pass",
     "syntax": "[TP [VP ἀμείψαντο]] 이 절의 정동사다.",
-    "background": "대답한다.",
+    "background": "",
     "etymology": "ἀμείβω는 '바꾸다, 넘어 지나가다'다. amoeba가 여기서 온다. PIE *h₂meygʷ-(바꾸다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -153800,7 +153800,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "듣고서",
     "gloss_en": "having learned",
     "syntax": "[NP [HEAD Ὀνήσιλος] [ADJUNCT πυθόμενος]] Ὀνήσιλος에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "듣는다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -153856,7 +153856,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -154033,7 +154033,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -154264,7 +154264,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생각해 보고",
     "gloss_en": "to resolve",
     "syntax": "[XP [ADJUNCT βουλευσάμενος] [HEAD εἰπὲ]] εἰπὲ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "생각한다.",
+    "background": "",
     "etymology": "βουλεύω는 βουλή의 '의논하여 정하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -154276,7 +154276,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하라",
     "gloss_en": "tell",
     "syntax": "[TP [VP εἰπὲ]] 이 절의 정동사다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "원인구어 어근 *wekʷ-('말하다')의 중복 무매개 부정과거(reduplicated aorist) *e-we-wkʷ-e에서 유래하였다. 베다 산스크리트어 ávocat, 라틴어 vōx(목소리), vocō(부르다)와 직접적인 어원적 동계 관계를 이룬다. 어두와 어간 내부의 양순연구개 반모음 디감마(*w)가 모음 사이에서 탈락하면서 모음 연쇄가 발생하여 호메로스 서사시 고유의 미축약형 ἔειπε가 성립되었다. Chantraine(DELG, εἶπον 항목)은 이 형태가 디감마 소멸 이전의 음절 길이와 서사시적 운율을 생생하게 증언하는 가장 중요한 화석형 중 하나임을 규명한다. 현대 영어의 epic(서사시), voice, vocal 등 수많은 파생어가 이 원인구어 어근에 닿아 있다."
    },
    {
@@ -154310,7 +154310,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "네가 원하는지",
     "gloss_en": "you wish",
     "syntax": "[TP [VP βούλεαι]] 이 절의 정동사다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -154418,7 +154418,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했다",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -154540,7 +154540,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이니",
     "gloss_en": "I am",
     "syntax": "[TP [VP εἰμι]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -154552,7 +154552,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하기에",
     "gloss_en": "to do",
     "syntax": "[VP [HEAD ἕτοιμος] [COMP ποιέειν]] ἕτοιμος의 내용을 채우는 부정사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -154685,7 +154685,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "명하는 (것을)·",
     "gloss_en": "to impose",
     "syntax": "[TP [VP ἐπιτάσσῃς]] 이 절의 정동사다.",
-    "background": "명한다.",
+    "background": "",
     "etymology": "ἐπιτάσσω는 ἐπί와 τάσσω의 '의무로 지우다'다. tactics, syntax가 동계다(Beekes, EDG)."
    },
    {
@@ -154730,7 +154730,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보이는",
     "gloss_en": "it seems",
     "syntax": "[TP [VP δοκέει]] 이 절의 정동사다.",
-    "background": "보인다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -154742,7 +154742,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이기가",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD δοκέει] [COMP εἶναι]] δοκέει의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -154798,7 +154798,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하겠습니다.",
     "gloss_en": "to tell",
     "syntax": "[TP [VP φράσω]] 이 절의 정동사다.",
-    "background": "말한다.",
+    "background": "",
     "etymology": "φράζω는 '알려 주다'다. phrase가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    }
   ]
@@ -154871,7 +154871,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD φημὶ] [COMP εἶναι]] φημὶ의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -154883,7 +154883,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하니",
     "gloss_en": "say, claim, assert",
     "syntax": "[TP [VP φημὶ]] 이 절의 정동사다.",
-    "background": "발언을 이끄는 말이다.",
+    "background": "",
     "etymology": "원인구어 어근 *bʰeh₂-('말하다', '빛나다')의 무매개(athematic) 미완료형 *é-bʰh₂-n̥t 또는 3인칭 복수 축약형에서 유래하였다. 라틴어 fārī, fāma, 구교회슬라브어 bajati 등과 직접적인 동계 관계를 형성한다. 모음간 후두음 소멸과 장음화 과정을 거쳐 어간 φᾱ-가 형성되었고, 호메로스 이오니아-아티카 방언에서 모음전이(ē)가 일어나 ἔφαν(단모음화 단축형)으로 정착하였다. Beekes(EDG, φημί 항목)는 이 어근이 고대 인도유럽어족 전반에 걸쳐 신탁적이고 권위 있는 선언을 지칭하는 기본 어휘군으로 광범위하게 쓰였음을 명시한다. 현대 영어의 fame, fate, fable 등 라틴어 차용어군에 어근의 흔적이 뚜렷이 남아 있다."
    },
    {
@@ -154939,7 +154939,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞서는 것이.",
     "gloss_en": "to resemble",
     "syntax": "[VP [HEAD εἶναι] [COMP προσφέρεσθαι]] εἶναι의 내용을 채우는 부정사다.",
-    "background": "맞선다.",
+    "background": "",
     "etymology": "προσφέρω는 πρός와 φέρω의 '맞서 다가가다'다. bear가 동계다(Beekes, EDG)."
    },
    {
@@ -155129,7 +155129,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "일어나지,",
     "gloss_en": "might become, might prove to be",
     "syntax": "[TP [VP γένοιτο]] 이 절의 정동사다.",
-    "background": "일이나 상태가 생겨남을 말한다.",
+    "background": "",
     "etymology": "γίγνομαι는 '태어나다, 되다'다. genesis가 동계다. PIE *ǵenh₁-(낳다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -155174,7 +155174,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽는 것은",
     "gloss_en": "to die",
     "syntax": "[TP [DP ἀποθανεῖν] [VP συμφορή]] συμφορή의 주어다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "ἀποθνῄσκω는 ἀπό와 θνῄσκω의 '죽다'다. thanato-가 동계다(Beekes, EDG)."
    },
    {
@@ -155285,7 +155285,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞서는 것이 (마땅하며)",
     "gloss_en": "to resemble",
     "syntax": "[VP [HEAD φημὶ] [COMP προσφέρεσθαι]] φημὶ의 내용을 채우는 부정사다.",
-    "background": "맞선다.",
+    "background": "",
     "etymology": "προσφέρω는 πρός와 φέρω의 '맞서 다가가다'다. bear가 동계다(Beekes, EDG)."
    },
    {
@@ -155385,7 +155385,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "두려워하십시오·",
     "gloss_en": "to frighten",
     "syntax": "[TP [VP φοβηθῇς]] 이 절의 정동사다.",
-    "background": "두려워한다.",
+    "background": "",
     "etymology": "φοβέω는 φόβος의 '겁주다'다. phobia가 여기서 온다. PIE *bʰegʷ-(달아나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -155430,7 +155430,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약속합니다",
     "gloss_en": "to promise, undertake",
     "syntax": "[TP [VP ὑποδέκομαι]] 이 절의 정동사다.",
-    "background": "약속한다.",
+    "background": "",
     "etymology": "ὑποδέκομαι는 ὑπό와 δέκομαι의 '떠맡아 약속하다'다(Beekes, EDG)."
    },
    {
@@ -155548,7 +155548,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말했고,",
     "gloss_en": "said",
     "syntax": "[TP [VP εἶπε]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -155861,7 +155861,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞붙었을 때",
     "gloss_en": "to come together",
     "syntax": "[TP [VP συνῆλθε]] 이 절의 정동사다.",
-    "background": "맞붙는다.",
+    "background": "",
     "etymology": "συνέρχομαι는 σύν과 ἔρχομαι의 '한데 모이다'다(Beekes, EDG)."
    },
    {
@@ -155907,7 +155907,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "싸웠다.",
     "gloss_en": "fought",
     "syntax": "[TP [VP ἐμάχοντο]] 이 절의 정동사다.",
-    "background": "싸운다.",
+    "background": "",
     "etymology": "μάχομαι는 '싸우다'다. -machy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    }
   ]
@@ -155991,7 +155991,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벌어졌으니·",
     "gloss_en": "came to be",
     "syntax": "[TP [VP ἐγίνετο]] 이 절의 정동사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -156600,7 +156600,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓰러졌다",
     "gloss_en": "fall",
     "syntax": "[TP [VP πίπτει]] 이 절의 정동사다.",
-    "background": "쓰러진다.",
+    "background": "",
     "etymology": "πίπτω는 '떨어지다'다. symptom이 여기서 온다. PIE *peth₂-(날다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -156634,7 +156634,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "싸우는 동안",
     "gloss_en": "as they fought",
     "syntax": "[XP [ADJUNCT μαχομένων] [HEAD προδιδοῖ]] προδιδοῖ에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "싸운다.",
+    "background": "",
     "etymology": "μάχομαι는 '싸우다'다. -machy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -156712,7 +156712,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD Στησήνωρ] [ADJUNCT ἐὼν]] Στησήνωρ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -156747,7 +156747,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "거느리고",
     "gloss_en": "being as he was",
     "syntax": "[NP [HEAD Στησήνωρ] [ADJUNCT ἔχων]] Στησήνωρ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -156869,7 +156869,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말해진다",
     "gloss_en": "to say",
     "syntax": "[TP [VP λέγονται]] 이 절의 정동사다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -156881,7 +156881,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이라고",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD λέγονται] [COMP εἶναι]] λέγονται의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -157059,7 +157059,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행했다.",
     "gloss_en": "carried out",
     "syntax": "[TP [VP ἐποίεε]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -157071,7 +157071,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벌어지자",
     "gloss_en": "proving",
     "syntax": "[XP [ADJUNCT γινομένων] [HEAD ἦσαν]] ἦσαν에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "벌어진다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -157116,7 +157116,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되었다",
     "gloss_en": "were",
     "syntax": "[TP [VP ἦσαν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -157178,7 +157178,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "패주하자",
     "gloss_en": "to turn",
     "syntax": "[XP [ADJUNCT τετραμμένου] [HEAD ἔπεσον]] ἔπεσον에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "도망친다.",
+    "background": "",
     "etymology": "τρέπω는 '돌리다'다. trophy, tropic이 여기서 온다. PIE *trep-(돌리다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -157245,7 +157245,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓰러졌으니",
     "gloss_en": "fell into",
     "syntax": "[TP [VP ἔπεσον]] 이 절의 정동사다.",
-    "background": "쓰러진다.",
+    "background": "",
     "etymology": "πίπτω는 '떨어지다'다. symptom이 여기서 온다. PIE *peth₂-(날다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -157566,7 +157566,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "와서",
     "gloss_en": "having arrived",
     "syntax": "[NP [HEAD Σόλων] [ADJUNCT ἀπικόμενος]] Σόλων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -157774,7 +157774,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가져갔고",
     "gloss_en": "to carry",
     "syntax": "[TP [VP ἐκόμισαν]] 이 절의 정동사다.",
-    "background": "가져간다.",
+    "background": "",
     "etymology": "κομίζω는 κομέω의 '데려가다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -157942,7 +157942,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되어",
     "gloss_en": "there being",
     "syntax": "[XP [ADJUNCT ἐούσης] [HEAD κρεμαμένης]] κρεμαμένης에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -157987,7 +157987,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "들어가",
     "gloss_en": "to creep into",
     "syntax": "[XP [ADJUNCT ἐσδὺς] [HEAD ἐνέπλησε]] ἐνέπλησε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "들어간다.",
+    "background": "",
     "etymology": "ἐσδύνω는 εἰς와 δύω의 '속으로 들어가다'다(Beekes, EDG)."
    },
    {
@@ -158083,7 +158083,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벌어진",
     "gloss_en": "having passed",
     "syntax": "[NP [HEAD τοιούτου] [ADJUNCT γενομένου]] τοιούτου에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -158106,7 +158106,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "신탁을 구했으니",
     "gloss_en": "consulted",
     "syntax": "[TP [VP ἐχρέωντο]] 이 절의 정동사다.",
-    "background": "신탁을 구한다.",
+    "background": "",
     "etymology": "χράω는 '신탁을 내리다, 구하다'다. PIE *ǵʰer-(원하다)에 잇기도 한다(Beekes, EDG)."
    },
    {
@@ -158241,7 +158241,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "묻으라,",
     "gloss_en": "to bury",
     "syntax": "[VP [HEAD ἐμαντεύθη] [COMP θάψαι]] ἐμαντεύθη의 내용을 채우는 부정사다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "θάπτω는 '묻다'다. epitaph, cenotaph가 여기서 온다. PIE *dʰembʰ-(묻다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -158364,7 +158364,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행하면",
     "gloss_en": "to do",
     "syntax": "[PartP ποιεῦσι] 분사로 상황을 덧붙인다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -158449,7 +158449,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "행했다",
     "gloss_en": "to make",
     "syntax": "[TP [VP ἐποίευν]] 이 절의 정동사다.",
-    "background": "행위를 두루 가리키는 동사다.",
+    "background": "",
     "etymology": "ποιέω는 '만들다, 하다'다. PIE *kʷey-(쌓다)에서 왔다. poet, poem이 여기서 왔다(Beekes, EDG)."
    },
    {
@@ -158594,7 +158594,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 되었을 때",
     "gloss_en": "understood",
     "syntax": "[TP [VP ἔμαθον]] 이 절의 정동사다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "μανθάνω는 '배우다'다. mathematics가 여기서 온다. PIE *mn̥dʰeh₁-(마음에 두다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -158861,7 +158861,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "넘겨주었음을,",
     "gloss_en": "to hand over",
     "syntax": "[VP [HEAD μαθόντες] [COMP παραδόντας]] μαθόντες의 내용을 채우는 부정사다.",
-    "background": "넘겨준다.",
+    "background": "",
     "etymology": "παραδίδωμι는 παρά와 δίδωμι의 '넘겨주다'다. tradition과 같은 구성이다(Beekes, EDG)."
    },
    {
@@ -158884,7 +158884,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 되어",
     "gloss_en": "to learn",
     "syntax": "[NP [HEAD Ἴωνες] [ADJUNCT μαθόντες]] Ἴωνες에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "μανθάνω는 '배우다'다. mathematics가 여기서 온다. PIE *mn̥dʰeh₁-(마음에 두다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -158929,7 +158929,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "배를 타고 떠났다",
     "gloss_en": "to sail away",
     "syntax": "[TP [VP ἀπέπλεον]] 이 절의 정동사다.",
-    "background": "떠난다.",
+    "background": "",
     "etymology": "ἀποπλέω는 ἀπό와 πλέω의 '배 타고 떠나다'다. float가 동계다(Beekes, EDG)."
    },
    {
@@ -159181,7 +159181,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락시켰다",
     "gloss_en": "captured",
     "syntax": "[TP [VP εἷλον]] 이 절의 정동사다.",
-    "background": "함락시킨다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -159355,7 +159355,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~로 가진",
     "gloss_en": "being as he was",
     "syntax": "[NP [HEAD Δαυρίσης] [ADJUNCT ἔχων]] Δαυρίσης에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -159477,7 +159477,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진",
     "gloss_en": "having",
     "syntax": "[NP [HEAD στρατηγοί] [ADJUNCT ἔχοντες]] στρατηγοί에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -159578,7 +159578,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원정했던",
     "gloss_en": "to march against",
     "syntax": "[XP [ADJUNCT στρατευσαμένους] [HEAD ἐπιδιώξαντες]] ἐπιδιώξαντες에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "원정한다.",
+    "background": "",
     "etymology": "στρατεύομαι는 στρατός의 '원정하다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -159701,7 +159701,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이겼을 때,",
     "gloss_en": "to gain power",
     "syntax": "[TP [VP ἐπεκράτησαν]] 이 절의 정동사다.",
-    "background": "이긴다.",
+    "background": "",
     "etymology": "ἐπικρατέω는 ἐπί와 κράτος의 '이기다'다. -cracy가 동계다(Beekes, EDG)."
    },
    {
@@ -159735,7 +159735,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "나누어 맡아",
     "gloss_en": "to divide among themselves",
     "syntax": "[NP [HEAD τὰς] [ADJUNCT ἐπιδιελόμενοι]] τὰς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "나눈다.",
+    "background": "",
     "etymology": "ἐπιδιαιρέω는 ἐπί, διά, αἱρέω의 '나누어 맡다'다. diaeresis가 동계다(Beekes, EDG)."
    },
    {
@@ -159769,7 +159769,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "약탈해 갔다.",
     "gloss_en": "they used to destroy",
     "syntax": "[TP [VP ἐπόρθεον]] 이 절의 정동사다.",
-    "background": "약탈한다.",
+    "background": "",
     "etymology": "πορθέω는 πέρθω의 '짓밟아 약탈하다'다. 어원은 확실하지 않다(Beekes, EDG)."
    }
   ]
@@ -159809,7 +159809,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "방향을 돌려",
     "gloss_en": "to turn",
     "syntax": "[XP [ADJUNCT τραπόμενος] [HEAD εἷλε]] εἷλε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "향한다.",
+    "background": "",
     "etymology": "τρέπω는 '돌리다'다. trophy, tropic이 여기서 온다. PIE *trep-(돌리다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -159876,7 +159876,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락시켰으니",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "함락시킨다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -159910,7 +159910,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락시켰고",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "함락시킨다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -160121,7 +160121,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "진군하는",
     "gloss_en": "to drive, proceed",
     "syntax": "[NP [HEAD οἱ] [ADJUNCT ἐλαύνοντί]] οἱ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "진군한다.",
+    "background": "",
     "etymology": "ἐλαύνω는 '몰다, 나아가다'다. elastic이 동계일 수 있다. PIE *h₁el-(가다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -160177,7 +160177,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "왔으니",
     "gloss_en": "came",
     "syntax": "[TP [VP ἦλθε]] 이 절의 정동사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "ἔρχομαι는 '가다, 오다'다. PIE *h₁er-(움직이다)에서 왔다. proselyte의 ἤλυθον과 관련된다(Beekes, EDG)."
    },
    {
@@ -160256,7 +160256,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "반란했다는.",
     "gloss_en": "to revolt",
     "syntax": "[VP [HEAD ἀγγελίη] [COMP ἀπεστάναι]] ἀγγελίη의 내용을 채우는 부정사다.",
-    "background": "반란한다.",
+    "background": "",
     "etymology": "ἀφίστημι는 ἀπό와 ἵστημι의 '떨어져 서다, 반란하다'다. apostasy가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -160530,7 +160530,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "도착하기·",
     "gloss_en": "to have arrived",
     "syntax": "[VP [HEAD ἐξαγγέλθη] [COMP ἀπικέσθαι]] ἐξαγγέλθη의 내용을 채우는 부정사다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "ἀπικνέομαι는 ἀφικνέομαι의 '닿다'다. PIE *seik-(손을 뻗다)에 잇는다(Beekes, EDG)."
    },
    {
@@ -160542,7 +160542,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 된",
     "gloss_en": "having learned",
     "syntax": "[XP [ADJUNCT πυθόμενοι] [HEAD συνελέγοντο]] συνελέγοντο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -160643,7 +160643,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~라 불리는 (곳)",
     "gloss_en": "to call",
     "syntax": "[NP [HEAD στήλας] [ADJUNCT καλεομένας]] στήλας에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "그렇게 부른다.",
+    "background": "",
     "etymology": "καλέω는 '부르다'다. PIE *kelh₁-(부르다)에서 왔다. claim이 동계다(Beekes, EDG)."
    },
    {
@@ -160699,7 +160699,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "흘러서",
     "gloss_en": "flowing",
     "syntax": "[XP [ADJUNCT ῥέων] [HEAD ἐκδιδοῖ]] ἐκδιδοῖ에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "흐른다.",
+    "background": "",
     "etymology": "ῥέω는 '흐르다'다. rheum, rhythm이 여기서 온다. PIE *srew-(흐르다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -160788,7 +160788,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "흘러든다.",
     "gloss_en": "empties",
     "syntax": "[TP [VP ἐκδιδοῖ]] 이 절의 정동사다.",
-    "background": "흘러든다.",
+    "background": "",
     "etymology": "ἐκδίδωμι는 ἐκ과 δίδωμι의 '내어주다'다. donation이 동계다(Beekes, EDG)."
    }
   ]
@@ -160862,7 +160862,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생겼으니",
     "gloss_en": "were becoming",
     "syntax": "[TP [VP ἐγίνοντο]] 이 절의 정동사다.",
-    "background": "생긴다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -160951,7 +160951,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~인",
     "gloss_en": "to seem",
     "syntax": "[NP [HEAD ἀρίστη] [ADJUNCT δοκέουσα]] ἀρίστη에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "보인다.",
+    "background": "",
     "etymology": "δοκέω는 '여겨지다'다. dogma가 여기서 온다. PIE *deḱ-(받아들이다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -160963,7 +160963,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD δοκέουσα] [COMP εἶναι]] δοκέουσα의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -161186,7 +161186,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건너",
     "gloss_en": "to cross",
     "syntax": "[XP [ADJUNCT διαβάντας] [HEAD συμβάλλειν]] συμβάλλειν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "건넌다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -161275,7 +161275,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진 채",
     "gloss_en": "having, possessing",
     "syntax": "[XP [ADJUNCT ἔχοντας] [HEAD συμβάλλειν]] συμβάλλειν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -161320,7 +161320,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞붙어야 한다는,",
     "gloss_en": "to compare, reckon",
     "syntax": "[VP [HEAD ἔφερε] [COMP συμβάλλειν]] ἔφερε의 내용을 채우는 부정사다.",
-    "background": "맞붙는다.",
+    "background": "",
     "etymology": "συμβάλλω는 σύν과 βάλλω의 '맞붙다'다. symbol이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -161354,7 +161354,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "가진",
     "gloss_en": "having",
     "syntax": "[NP [HEAD οἱ] [ADJUNCT ἔχοντες]] οἱ에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -161377,7 +161377,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "달아날 (곳을),",
     "gloss_en": "flee",
     "syntax": "[VP [HEAD ἔχοντες] [COMP φεύγειν]] ἔχοντες의 내용을 채우는 부정사다.",
-    "background": "달아난다.",
+    "background": "",
     "etymology": "φεύγω는 '달아나다, 추방되다'다. fugitive가 동계다. PIE *bʰewg-(달아나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -161457,7 +161457,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "되게",
     "gloss_en": "to happen",
     "syntax": "[TP [VP γινοίατο]] 이 절의 정동사다.",
-    "background": "된다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -161774,7 +161774,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "생기고",
     "gloss_en": "may become",
     "syntax": "[TP [VP γένηται]] 이 절의 정동사다.",
-    "background": "일어난다.",
+    "background": "",
     "etymology": "PIE *ǵenh₁-('낳다', e급)에서 왔다. 라틴어 gignere('낳다')와 산스크리트어 jánati('낳다')가 동계어다. 현재형은 재중복 영급 *ǵi-ǵn̥h₁-이고 이오니아어에서 γν이 단순화해 γίνομαι가 되었다. 영어 genesis와 현대 그리스어 γίνομαι에 남아 있다(Beekes, EDG s.v. γίγνομαι)."
    },
    {
@@ -161853,7 +161853,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돌아가지 못하리라",
     "gloss_en": "to return home",
     "syntax": "[TP [VP ἀπονοστήσουσι]] 이 절의 정동사다.",
-    "background": "돌아간다.",
+    "background": "",
     "etymology": "ἀπονοστέω는 ἀπό와 νόστος의 '돌아오다'다. nostalgia가 동계다(Beekes, EDG)."
    },
    {
@@ -161938,7 +161938,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "온",
     "gloss_en": "being present",
     "syntax": "[NP [HEAD Περσέων] [ADJUNCT παρεόντων]] Περσέων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "도착한다.",
+    "background": "",
     "etymology": "πάρειμι는 παρά와 εἰμί의 '곁에 있다'다. PIE *h₁es-(있다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -161961,7 +161961,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "건넌",
     "gloss_en": "to cross",
     "syntax": "[NP [HEAD Περσέων] [ADJUNCT διαβάντων]] Περσέων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "건넌다.",
+    "background": "",
     "etymology": "διαβαίνω는 διά와 βαίνω의 '건너다'다. diabetes가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -162072,7 +162072,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞붙었고",
     "gloss_en": "to join battle",
     "syntax": "[TP [VP συνέβαλόν]] 이 절의 정동사다.",
-    "background": "맞붙는다.",
+    "background": "",
     "etymology": "συμβάλλω는 σύν과 βάλλω의 '맞붙다'다. symbol이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -162161,7 +162161,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "싸웠으니",
     "gloss_en": "to fight",
     "syntax": "[TP [VP ἐμαχέσαντο]] 이 절의 정동사다.",
-    "background": "싸운다.",
+    "background": "",
     "etymology": "μάχομαι는 '싸우다'다. -machy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -162317,7 +162317,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓰러졌으니",
     "gloss_en": "fell into",
     "syntax": "[TP [VP ἔπεσον]] 이 절의 정동사다.",
-    "background": "쓰러진다.",
+    "background": "",
     "etymology": "πίπτω는 '떨어지다'다. symptom이 여기서 온다. PIE *peth₂-(날다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -162445,7 +162445,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "벗어난",
     "gloss_en": "to escape",
     "syntax": "[XP [ADJUNCT διαφυγόντες] [HEAD κατειλήθησαν]] κατειλήθησαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "벗어난다.",
+    "background": "",
     "etymology": "διαφεύγω는 διά와 φεύγω의 '빠져나가다'다. fugitive가 동계다(Beekes, EDG)."
    },
    {
@@ -162679,7 +162679,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이다",
     "gloss_en": "are",
     "syntax": "[TP [VP εἰσὶ]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -162803,7 +162803,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "의논했으니",
     "gloss_en": "to deliberate",
     "syntax": "[TP [VP ἐβουλεύοντο]] 이 절의 정동사다.",
-    "background": "의논한다.",
+    "background": "",
     "etymology": "βουλεύω는 βουλή의 '의논하여 정하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -162859,7 +162859,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "넘겨주어",
     "gloss_en": "to hand over",
     "syntax": "[XP [ADJUNCT παραδόντες] [HEAD πρήξουσι]] πρήξουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "넘겨준다.",
+    "background": "",
     "etymology": "παραδίδωμι는 παρά와 δίδωμι의 '넘겨주다'다. tradition과 같은 구성이다(Beekes, EDG)."
    },
    {
@@ -162915,7 +162915,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "버리고 떠나",
     "gloss_en": "to leave",
     "syntax": "[XP [ADJUNCT ἐκλιπόντες] [HEAD πρήξουσι]] πρήξουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "떠난다.",
+    "background": "",
     "etymology": "ἐκλείπω는 ἐκ과 λείπω의 '버리고 떠나다'다. eclipse가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -163000,7 +163000,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "의논하는",
     "gloss_en": "to deliberate",
     "syntax": "[NP [HEAD σφι] [ADJUNCT βουλευομένοισι]] σφι에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "의논한다.",
+    "background": "",
     "etymology": "βουλεύω는 βουλή의 '의논하여 정하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -163045,7 +163045,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "온다",
     "gloss_en": "to arrive",
     "syntax": "[TP [VP παραγίνονται]] 이 절의 정동사다.",
-    "background": "온다.",
+    "background": "",
     "etymology": "παραγίγνομαι는 παρά와 γίγνομαι의 '곁에 이르다'다(Beekes, EDG)."
    },
    {
@@ -163057,7 +163057,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돕는 이들이",
     "gloss_en": "to help",
     "syntax": "[NP [HEAD Μιλήσιοί] [ADJUNCT βοηθέοντες]] Μιλήσιοί에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "돕는다.",
+    "background": "",
     "etymology": "βοηθέω는 βοή와 θέω의 '외침에 달려가 돕다'다(Beekes, EDG)."
    },
    {
@@ -163212,7 +163212,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "의논하던",
     "gloss_en": "to deliberate",
     "syntax": "[TP [VP ἐβουλεύοντο]] 이 절의 정동사다.",
-    "background": "의논한다.",
+    "background": "",
     "etymology": "βουλεύω는 βουλή의 '의논하여 정하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -163269,7 +163269,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "싸우기를",
     "gloss_en": "to make war",
     "syntax": "[VP [HEAD ἀρτέοντο] [COMP πολεμέειν]] ἀρτέοντο의 내용을 채우는 부정사다.",
-    "background": "싸운다.",
+    "background": "",
     "etymology": "πολεμέω는 πόλεμος의 '싸우다'다. polemic이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -163326,7 +163326,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "다가오는",
     "gloss_en": "to come against",
     "syntax": "[XP [ADJUNCT ἐπιοῦσί] [HEAD συμβάλλουσι]] συμβάλλουσι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "다가온다.",
+    "background": "",
     "etymology": "ἔπειμι는 ἐπί와 εἶμι의 '다가오다, 덤비다'다(Beekes, EDG)."
    },
    {
@@ -163371,7 +163371,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맞붙었고",
     "gloss_en": "to engage in battle",
     "syntax": "[TP [VP συμβάλλουσι]] 이 절의 정동사다.",
-    "background": "맞붙는다.",
+    "background": "",
     "etymology": "συμβάλλω는 σύν과 βάλλω의 '맞붙다'다. symbol이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -163394,7 +163394,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "싸워",
     "gloss_en": "to fight",
     "syntax": "[XP [ADJUNCT μαχεσάμενοι] [HEAD ἑσσώθησαν]] ἑσσώθησαν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "싸운다.",
+    "background": "",
     "etymology": "μάχομαι는 '싸우다'다. -machy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -163463,7 +163463,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쓰러진 (자 중)",
     "gloss_en": "having fallen",
     "syntax": "[XP [ADJUNCT πεσόντων] [HEAD ἐπλήγησαν]] ἐπλήγησαν에 덧붙는 속격 분사로 상황을 나타낸다.",
-    "background": "쓰러진다.",
+    "background": "",
     "etymology": "πίπτω는 '떨어지다'다. symptom이 여기서 온다. PIE *peth₂-(날다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -163716,7 +163716,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "진군하려",
     "gloss_en": "to make war",
     "syntax": "[VP [HEAD ὁρμέαται] [COMP στρατεύεσθαι]] ὁρμέαται의 내용을 채우는 부정사다.",
-    "background": "진군한다.",
+    "background": "",
     "etymology": "στρατεύομαι는 στρατός의 '원정하다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -163728,7 +163728,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "나선다는",
     "gloss_en": "to set in motion",
     "syntax": "[TP [VP ὁρμέαται]] 이 절의 정동사다.",
-    "background": "출정한다.",
+    "background": "",
     "etymology": "ὁρμάω는 ὁρμή의 '내닫다, 착수하다'다. hormone이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -164095,7 +164095,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽었다",
     "gloss_en": "died",
     "syntax": "[TP [VP ἀπέθανε]] 이 절의 정동사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "ἀποθνήσκω는 ἀπό와 θνήσκω(죽다)의 합성어다. PIE *dʰwenh₂-(사라지다)에서 왔다. thanatos가 관련된다(Beekes, EDG)."
    },
    {
@@ -164206,7 +164206,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -164334,7 +164334,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽임을 당했다·",
     "gloss_en": "to destroy",
     "syntax": "[TP [VP διεφθάρησαν]] 이 절의 정동사다.",
-    "background": "이렇게다.",
+    "background": "",
     "etymology": "διαφθείρω는 διά와 φθείρω의 '망치다'다. PIE *dʰgʷʰer-(녹다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -164390,7 +164390,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~이며",
     "gloss_en": "while being",
     "syntax": "[NP [HEAD Ὑμαίης] [ADJUNCT ἐὼν]] Ὑμαίης에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -164458,7 +164458,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원정했던",
     "gloss_en": "to march against",
     "syntax": "[NP [HEAD τοὺς] [ADJUNCT στρατευσαμένους]] τοὺς에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "원정한다.",
+    "background": "",
     "etymology": "στρατεύομαι는 στρατός의 '원정하다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -164526,7 +164526,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락시켰다",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "함락시킨다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -164599,7 +164599,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락시키고,",
     "gloss_en": "to set apart",
     "syntax": "[XP [ADJUNCT ἐξελών] [HEAD ἦγε]] ἦγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "함락시킨다.",
+    "background": "",
     "etymology": "ἐξαιρέω는 ἐκ과 αἱρέω의 '함락해 빼앗다'다. heresy가 동계다(Beekes, EDG)."
    },
    {
@@ -164622,7 +164622,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "알게 되었을 때",
     "gloss_en": "learned",
     "syntax": "[TP [VP ἐπύθετο]] 이 절의 정동사다.",
-    "background": "알게 된다.",
+    "background": "",
     "etymology": "πυνθάνομαι는 '알아보다'다. PIE *bʰewdʰ-(깨닫다)에서 왔다. Buddha가 동계다(Beekes, EDG)."
    },
    {
@@ -164656,7 +164656,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "떠났고",
     "gloss_en": "to leave",
     "syntax": "[VP [HEAD ἐπύθετο] [COMP ἐκλελοιπέναι]] ἐπύθετο의 내용을 채우는 부정사다.",
-    "background": "떠난다.",
+    "background": "",
     "etymology": "ἐκλείπω는 ἐκ과 λείπω의 '버리고 떠나다'다. eclipse가 여기서 온다(Beekes, EDG)."
    },
    {
@@ -164690,7 +164690,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "진군한다는 것을",
     "gloss_en": "to make war",
     "syntax": "[VP [HEAD ἐπύθετο] [COMP στρατεύεσθαι]] ἐπύθετο의 내용을 채우는 부정사다.",
-    "background": "진군한다.",
+    "background": "",
     "etymology": "στρατεύομαι는 στρατός의 '원정하다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -164724,7 +164724,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "남겨 두고",
     "gloss_en": "to leave behind, abandon",
     "syntax": "[XP [ADJUNCT καταλιπὼν] [HEAD ἦγε]] ἦγε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "남겨 둔다.",
+    "background": "",
     "etymology": "καταλείπω는 κατά와 λείπω의 '남겨 두다'다. eclipse가 동계다(Beekes, EDG)."
    },
    {
@@ -164791,7 +164791,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이끌었으니",
     "gloss_en": "was leading",
     "syntax": "[TP [VP ἦγε]] 이 절의 정동사다.",
-    "background": "이끈다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, pedagogue가 여기서 온다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -164836,7 +164836,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락시켰고",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "함락시킨다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -164914,7 +164914,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "거주하는 (이들),",
     "gloss_en": "graze",
     "syntax": "[TP [VP νέμονται]] 이 절의 정동사다.",
-    "background": "땅이다.",
+    "background": "",
     "etymology": "νέμω는 '나누어 가지다'다. nemesis, -nomy가 여기서 온다. PIE *nem-(나누다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -164926,7 +164926,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락시켰으며",
     "gloss_en": "took",
     "syntax": "[TP [VP εἷλε]] 이 절의 정동사다.",
-    "background": "거주한다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -165105,7 +165105,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽었다",
     "gloss_en": "dies",
     "syntax": "[TP [VP τελευτᾷ]] 이 절의 정동사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "τελευτάω는 τελευτή의 '마치다, 죽다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -165200,7 +165200,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽었고,",
     "gloss_en": "to die",
     "syntax": "[TP [VP ἐτελεύτησε]] 이 절의 정동사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "τελευτάω는 τελευτή의 '마치다, 죽다'다. teleo-가 동계다(Beekes, EDG)."
    },
    {
@@ -165411,7 +165411,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원정하도록.",
     "gloss_en": "to make war",
     "syntax": "[VP [HEAD ἐτάχθησαν] [COMP στρατεύεσθαι]] ἐτάχθησαν의 내용을 채우는 부정사다.",
-    "background": "원정한다.",
+    "background": "",
     "etymology": "στρατεύομαι는 στρατός의 '원정하다'다. strategy가 동계다(Beekes, EDG)."
    },
    {
@@ -165467,7 +165467,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "함락시켰고,",
     "gloss_en": "to capture",
     "syntax": "[TP [VP αἱρέουσι]] 이 절의 정동사다.",
-    "background": "함락시킨다.",
+    "background": "",
     "etymology": "αἱρέω는 '잡다'다. heresy가 여기서 온다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -165563,7 +165563,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -165788,7 +165788,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보고서",
     "gloss_en": "seeing",
     "syntax": "[XP [ADJUNCT ὁρέων] [HEAD ἐβούλευε]] ἐβούλευε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "본다.",
+    "background": "",
     "etymology": "ὁράω는 '보다'다. panorama가 여기서 온다. PIE *wer-(지켜보다)에서 왔다. aware가 동계다(Beekes, EDG)."
    },
    {
@@ -165866,7 +165866,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "보였다",
     "gloss_en": "appeared",
     "syntax": "[TP [VP ἐφάνη]] 이 절의 정동사다.",
-    "background": "보인다.",
+    "background": "",
     "etymology": "φαίνομαι는 '드러나 보이다'다. phantom, phase가 여기서 온다. PIE *bʰeh₂-(빛나다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -165900,7 +165900,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이기는 것이·",
     "gloss_en": "to surpass",
     "syntax": "[VP [HEAD ἀδύνατα] [COMP ὑπερβαλέσθαι]] ἀδύνατα의 내용을 채우는 부정사다.",
-    "background": "이긴다.",
+    "background": "",
     "etymology": "ὑπερβάλλω는 ὑπέρ와 βάλλω의 '넘어서다, 이기다'다. hyperbole가 여기서 온다(Beekes, EDG)."
    }
   ]
@@ -165996,7 +165996,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "의논했으니,",
     "gloss_en": "deliberated",
     "syntax": "[TP [VP ἐβουλεύετο]] 이 절의 정동사다.",
-    "background": "의논한다.",
+    "background": "",
     "etymology": "βουλεύω는 βουλή의 '의논하여 정하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -166008,7 +166008,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "말하며",
     "gloss_en": "saying",
     "syntax": "[XP [ADJUNCT λέγων] [HEAD ἐβουλεύετο]] ἐβουλεύετο에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "전하는 말을 이끈다.",
+    "background": "",
     "etymology": "PIE *leǵʰ-('눕다')에서 유래하며, 그리스어 λέγω('눕히다/잠자다')로 이어졌다. Beekes(EDG)는 이 어근이 *h₁leǵʰ-의 영급 어간에서 파생되었을 가능성을 시사하며, PIE *leǵʰ-('눕다')와 동계어인 고대 고지 독일어 *liggen('눕다')을 제시한다. 후두음이론에 따르면 *h₁leǵʰ-의 *h₁은 그리스어에서 소실되었으나, 어근의 모음 등급 변화(e급/o급/영급)를 통해 어형이 확립되었다. 현대 그리스어에서는 이 의미의 λέγω('눕다')는 사어화되었고, '말하다'를 뜻하는 동음이의어 λέγω(PIE *leǵ- '모으다/말하다')와 형태적으로 혼동되기도 한다."
    },
    {
@@ -166053,7 +166053,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~일 것,",
     "gloss_en": "there was",
     "syntax": "[TP [VP εἴη]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -166099,7 +166099,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "있는 것이,",
     "gloss_en": "to be",
     "syntax": "[VP [HEAD εἴη] [COMP εἶναι]] εἴη의 내용을 채우는 부정사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -166133,7 +166133,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓겨나게 되면",
     "gloss_en": "to thrust out",
     "syntax": "[TP [VP ἐξωθέωνται]] 이 절의 정동사다.",
-    "background": "쫓겨난다.",
+    "background": "",
     "etymology": "ἐξωθέω는 ἐκ과 ὠθέω의 '밀어내다'다. osmosis가 동계다(Beekes, EDG)."
    },
    {
@@ -166277,7 +166277,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "이끌",
     "gloss_en": "bring",
     "syntax": "[TP [VP ἄγοι]] 이 절의 정동사다.",
-    "background": "이끈다.",
+    "background": "",
     "etymology": "ἄγω는 '이끌다'다. agent, pedagogue가 여기서 온다. PIE *h₂eǵ-(몰다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -166433,7 +166433,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "받아.",
     "gloss_en": "having taken",
     "syntax": "[XP [ADJUNCT λαβών] [HEAD ἐτείχεε]] ἐτείχεε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "받는다.",
+    "background": "",
     "etymology": "λαμβάνω는 '잡다, 받다'다. syllable, epilepsy가 여기서 온다. PIE *(s)lh₂gʷ-(쥐다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -166456,7 +166456,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "물었다",
     "gloss_en": "asked",
     "syntax": "[TP [VP ἐπειρώτα]] 이 절의 정동사다.",
-    "background": "묻는다.",
+    "background": "",
     "etymology": "ἐπειρωτάω는 ἐπί와 εἴρομαι의 '묻다'다. 어원은 확실하지 않다(Beekes, EDG)."
    },
    {
@@ -166617,7 +166617,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "떠나는 것은",
     "gloss_en": "to set out, send",
     "syntax": "[VP [HEAD ἔφερε] [COMP στέλλειν]] ἔφερε의 내용을 채우는 부정사다.",
-    "background": "떠난다.",
+    "background": "",
     "etymology": "στέλλω는 '채비시켜 보내다'다. apostle, epistle이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -166775,7 +166775,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "쫓겨나게 되면",
     "gloss_en": "to be driven out",
     "syntax": "[TP [VP ἐκπέσῃ]] 이 절의 정동사다.",
-    "background": "쫓겨난다.",
+    "background": "",
     "etymology": "ἐκπίπτω는 ἐκ과 πίπτω의 '쫓겨나다'다. ptosis가 동계다(Beekes, EDG)."
    },
    {
@@ -166864,7 +166864,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "출발하여",
     "gloss_en": "setting out",
     "syntax": "[XP [ADJUNCT ὁρμώμενον] [HEAD κατελεύσεσθαι]] κατελεύσεσθαι에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "출발한다.",
+    "background": "",
     "etymology": "ὁρμάω는 ὁρμή의 '내닫다, 착수하다'다. hormone이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -166876,7 +166876,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "돌아오게 될 것이라고",
     "gloss_en": "to come back",
     "syntax": "[VP [HEAD ἔφερε] [COMP κατελεύσεσθαι]] ἔφερε의 내용을 채우는 부정사다.",
-    "background": "돌아온다.",
+    "background": "",
     "etymology": "κατέρχομαι는 κατά와 ἔρχομαι의 '돌아오다, 내려오다'다(Beekes, EDG)."
    },
    {
@@ -167049,7 +167049,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "~였으니",
     "gloss_en": "was",
     "syntax": "[TP [VP ἦν]] 이 절의 정동사다.",
-    "background": "존재·상태를 나타내는 계사다.",
+    "background": "",
     "etymology": "εἰμί는 PIE 어근 *h₁es-(있다)의 1인칭 단수 *h₁és-mi에서 온 것으로 설명된다. 어두 *h₁e-는 ἐ-가 되었고, ἐσμί의 -σμ-에서 σ가 탈락하며 앞 모음이 길어지는 대체연장(ἐ → εἰ)이 일어나 εἰμί가 되었다. 3인칭 ἐστί(*h₁és-ti)는 어근을 그대로 보존하며, 호메로스의 ἔσσι(2인칭)와 부정사 ἔμμεναι는 그리스어 안에 남은 옛 이형이다. 동계어로 라틴어 sum·est, 산스크리트어 ásmi·ásti, 고트어 im·ist가 대응하고 영어 is·am도 같은 어근의 후손이다. 현재분사 ὤν(ὄντος)는 영급 *h₁s-ónt-에서 와서 영어 ontology의 바탕이 되었고, 현대 그리스어 είμαι는 중간태형으로 이어졌다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있으며, ‘가다’의 εἶμι는 어근이 달라 이 항목이 아니다."
    },
    {
@@ -167094,7 +167094,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "데려가는 것.",
     "gloss_en": "to carry off",
     "syntax": "[VP [HEAD ἦν] [COMP ἀπάγειν]] ἦν의 내용을 채우는 부정사다.",
-    "background": "데려간다.",
+    "background": "",
     "etymology": "ἀπάγω는 ἀπό와 ἄγω의 '데려가다'다. agent가 동계다(Beekes, EDG)."
    },
    {
@@ -167150,7 +167150,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "맡기고",
     "gloss_en": "to entrust",
     "syntax": "[TP [VP ἐπιτράπει]] 이 절의 정동사다.",
-    "background": "맡긴다.",
+    "background": "",
     "etymology": "ἐπιτρέπω는 ἐπί와 τρέπω의 '맡기다'다. trophy, tropic이 동계다. PIE *trep-(돌리다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -167239,7 +167239,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "데리고",
     "gloss_en": "taking along",
     "syntax": "[XP [ADJUNCT παραλαβὼν] [HEAD ἔπλεε]] ἔπλεε에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "데려간다.",
+    "background": "",
     "etymology": "παραλαμβάνω는 παρά와 λαμβάνω의 '데리고 가다'다(Beekes, EDG)."
    },
    {
@@ -167273,7 +167273,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원하는",
     "gloss_en": "to wish",
     "syntax": "[XP [ADJUNCT βουλόμενον] [HEAD παραλαβὼν]] παραλαβὼν에 덧붙는 분사로 상황을 나타낸다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {
@@ -167285,7 +167285,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "항해해",
     "gloss_en": "to sail",
     "syntax": "[TP [VP ἔπλεε]] 이 절의 정동사다.",
-    "background": "항해한다.",
+    "background": "",
     "etymology": "πλέω는 '배를 타고 가다'다. PIE *plew-(헤엄치다)에서 왔다. float, fleet이 동계다(Beekes, EDG)."
    },
    {
@@ -167341,7 +167341,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "차지했으니",
     "gloss_en": "got",
     "syntax": "[TP [VP ἔσχε]] 이 절의 정동사다.",
-    "background": "가지거나 그런 상태에 있음을 말한다.",
+    "background": "",
     "etymology": "PIE *seɡ́ʰ-('붙잡다, 견디다, 지배하다')의 기본 어간 현재형에서 유래하였다. 원시 그리스어 *sekʰ-ō에서 어두 *s-가 모음 앞 약화에 의해 기식음 h-가 된 후, 뒤따르는 파열기식음 -kʰ-의 영향으로 그라스만의 법칙(Grassmann's Law)이 적용되어 어두의 기식이 탈락함으로써 *ekʰō > ἔχω가 도출되었다. 산스크리트어 sáhate('견디다, 제압하다') 및 게르만 조어 *segiz(고대 고지 독일어 sigu, 현대 독일어 Sieg '승리')와 동원어 관계를 맺는다(Chantraine, DELG, s.v. ἔχω). 현대 그리스어에서도 동일한 형태인 έχω로 존속하여 기본 소유 및 완료상 조동사 기능을 수행한다."
    },
    {
@@ -167460,7 +167460,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "죽는다",
     "gloss_en": "perishes",
     "syntax": "[TP [VP ἀπόλλυται]] 이 절의 정동사다.",
-    "background": "죽는다.",
+    "background": "",
     "etymology": "ἀπόλλυμι는 ἀπό와 ὄλλυμι의 '망치다, 죽다'다. Apollyon이 여기서 온다(Beekes, EDG)."
    },
    {
@@ -167616,7 +167616,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus5'] = [
     "gloss_kr": "원하던 때에",
     "gloss_en": "to wish",
     "syntax": "[NP [HEAD Θρηίκων] [ADJUNCT βουλομένων]] Θρηίκων에 일치하는 분사로 상황을 덧붙인다.",
-    "background": "원한다.",
+    "background": "",
     "etymology": "βούλομαι는 '원하다'다. PIE *gʷel-(원하다)에서 왔다(Beekes, EDG)."
    },
    {

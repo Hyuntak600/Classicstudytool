@@ -6720,7 +6720,9 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
   if (el) el.classList.add('active');
 
   let html;
-  if (w.background) {
+  // 해설이 있는 단어는 배경이 비어 있어도 같은 배치(주요형·원형 포함)로 그리고 '배경' 칸만 뺀다.
+  const coded = w.syntax && w.pos && w.gloss === undefined && (w.gloss_kr !== undefined || w.meaning !== undefined);
+  if (w.background || coded) {
     const isSanguo = vocabCtx && HAN_KEYS.has(vocabCtx.workKey);
     // principalParts는 항상 문자열(" – "로 구분된 한 줄)이어야 정상 동작한다.
     // 데이터 생성 과정에서 실수로 배열/숫자/빈 문자열 등으로 들어가면 .split()이 던지는
@@ -6743,10 +6745,8 @@ function renderInfo(w, panel, el, blockEl, memoKey, vocabCtx) {
       (w.meaning !== undefined
         ? '<p class="field-label">뜻</p><p class="field-val">' + w.meaning + '</p>'
         : '<p class="field-label">뜻</p><p class="field-val">' + w.gloss_kr + ' <span class="en">(' + w.gloss_en + ')</span></p>') +
-      '<p class="field-label">통사</p>' +
-      '<p class="field-val">' + w.syntax + '</p>' +
-      '<p class="field-label">배경</p>' +
-      '<p class="field-val bg">' + w.background + '</p>';
+      (w.syntax ? '<p class="field-label">통사</p><p class="field-val">' + w.syntax + '</p>' : '') +
+      (w.background ? '<p class="field-label">배경</p><p class="field-val bg">' + w.background + '</p>' : '');
     if (w.etymology) {
       html +=
         '<p class="field-label">어원</p>' +
