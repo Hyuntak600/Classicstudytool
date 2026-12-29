@@ -26959,5 +26959,12 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
 .vp-unreg-in::placeholder{opacity:.55}
 .vp-sc-un{filter:grayscale(1);opacity:.6}
 .vp-sc-un b{opacity:.8}</style>
+<style id="sj-select-css">
+/* 드래그해 고른 글자(운영자 2026-12-29): 예전 규칙이 글자를 늘 먹색으로 바꿔 먹색 판(로그인 안내·단어장·내 계정 머리판) 위에서 안 보였다.
+   글자는 자기 색 그대로, 바탕은 어느 판에서나 보이는 중간색. 흐린 보조 글자만 그 판의 본문색으로 */
+::selection{color:currentColor!important;background:rgba(140,127,104,.5)!important}
+#view-hub .uv-hub-sub::selection,#sjAcct.sj-acct-pg .sj-ac-sec :is(.sj-ac-lbl,li,p)::selection{color:var(--text-main)!important}
+:is(#sjAcctStore,#view-vocab #v3Works) :not(.go,.go *)::selection{color:#EDE9E2!important}
+</style>
 </body>
 </html>
