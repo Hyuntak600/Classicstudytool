@@ -21641,7 +21641,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus9'] = [
     "parse": "particle",
     "gloss_kr": "정말",
     "gloss_en": "indeed",
-    "syntax": "[XP [HEAD (ἐμήδιζον] [ADJUNCT δὴ]] (ἐμήδιζον의 뜻을 강조·한정하는 소사다.",
+    "syntax": "[PtclP δὴ] 앞뒤 말의 뜻을 강조·한정하는 소사다.",
     "background": "어조를 더해 앞뒤 흐름을 잡아 준다.",
     "etymology": "δή는 확정된 PIE 재구형이 없는 소사로, 도리아 방언의 δᾶ와 이형 관계로 본다. 본래 ‘지금, 이미’라는 시간·강조의 뜻에서 ‘참으로, 분명히’라는 확인의 표지로 넓어진 것으로 설명된다. 다른 인도유럽어에서 분명한 동계어는 확인되지 않아 비교 제안은 모두 불확실하다. ἤδη(벌써)·ἐπειδή(~이므로)·δῆτα 같은 합성어에 같은 소사가 들어 있고, 현대 그리스어에서도 ήδη(이미)에 남아 있다. 용법은 Denniston(The Greek Particles)에, 어원 논의는 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -21652,7 +21652,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus9'] = [
     "parse": "adv.",
     "gloss_kr": "몹시",
     "gloss_en": "strongly",
-    "syntax": "[VP [ADJUNCT σφόδρα] [HEAD (ἐμήδιζον]] (ἐμήδιζον에 걸리는 부사적 수식어다.",
+    "syntax": "[AdvP σφόδρα] 서술에 걸리는 부사적 수식어다.",
     "background": "아주라는 뜻이다.",
     "etymology": "σφόδρα는 '몹시'다. σφεδανός와 통한다(Beekes, EDG)."
    },
@@ -87514,7 +87514,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus9'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~에게서",
     "gloss_en": "from",
-    "syntax": "[PP [P ἀπὸ] [NP Λακεδαιμονίων)]] 전치사구를 이끌며 뒤의 Λακεδαιμονίων)에 걸린다.",
+    "syntax": "[PP [P ἀπὸ] [NP Λακεδαιμονίων]] 전치사구를 이끌며 뒤의 Λακεδαιμονίων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "PIE 부사/전치사 어근 *apo-('~로부터 멀어지는, 이탈의')에서 직접 유래하였다. 라틴어 ab / abs, 산스크리트어 apa('멀리, 이탈하여'), 고대 영어 of/off(현대 영어 off, of)가 모두 이에서 파생된 명확한 동계어들이다. 그리스어 내부에서는 어말 모음 탈락(apocope) 현상이 일부 합성어에서 일어나기도 하나 전치사 기본 형태 ἀπό를 유지하였다. Frisk(GEW) 및 Beekes(EDG)는 *apo가 인도유럽어 공간 지시 체계의 가장 오래된 기층 어휘 중 하나임을 보여주며, 현대 그리스어에서도 여전히 전치사 από(~로부터)로 사용되고 현대 영어 접두사 apo-(예: apocalypse, apogee)에 원형이 살아있다."
    },
@@ -93055,7 +93055,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus9'] = [
     "parse": "prep. + gen.",
     "gloss_kr": "~ 곁에",
     "gloss_en": "concerning",
-    "syntax": "[PP [P περὶ] [NP ἑωυτόν)]] 전치사구를 이끌며 뒤의 ἑωυτόν)에 걸린다.",
+    "syntax": "[PP [P περὶ] [NP ἑωυτόν]] 전치사구를 이끌며 뒤의 ἑωυτόν에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "περί는 PIE *per-i(둘레에, 너머로)에서 왔다. 산스크리트어 pári, 아베스타어 pairi가 동계어다. perimeter의 peri-가 여기서 왔다(Beekes, EDG)."
    },
@@ -120382,7 +120382,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus9'] = [
     "parse": "sg.dat.n.",
     "gloss_kr": "나라 전체",
     "gloss_en": "commonwealth",
-    "syntax": "[PP [P (σὺν] [NP κοινῷ]] 전치사 (σὺν의 지배를 받는다.",
+    "syntax": "[PP [P σὺν] [NP κοινῷ]] 전치사 σὺν의 지배를 받는다.",
     "background": "시 전체의 책임이라는 말이다.",
     "etymology": "κοινός는 '함께하는'이다. koine가 여기서 온다(Beekes, EDG)."
    },
@@ -141877,7 +141877,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus9'] = [
     "parse": "adv.",
     "gloss_kr": "(그렇게",
     "gloss_en": "thus",
-    "syntax": "[VP [ADJUNCT οὕτω] [HEAD τεταγμένοι)]] τεταγμένοι)에 걸리는 부사적 수식어다.",
+    "syntax": "[AdvP οὕτω] 서술에 걸리는 부사적 수식어다.",
     "background": "앞뒤 내용을 받아 방식을 말한다.",
     "etymology": "PIE 지시 대명사 어근 *so-('그')와 *to-('그')의 결합형에서 유래하며, '그와 같이'라는 의미로 정착되었다. Chantraine(DELG)은 이 단어가 그리스어의 지시 부사 체계에서 핵심적인 위치를 차지한다고 설명한다. 고대 인도어의 tadā('그때')와 동계어이며, 이는 인도유럽어 공통의 지시 대명사 체계에서 파생되었다. 현대 그리스어에서는 ἔτσι로 대체되었으나, 고전 문헌에서는 여전히 지시적 부사로 중요한 역할을 한다."
    },
@@ -141911,7 +141911,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus9'] = [
     "parse": "adv.",
     "gloss_kr": "잇달아",
     "gloss_en": "in succession",
-    "syntax": "[VP [ADJUNCT ἐπεξῆς] [HEAD τεταγμένοι)]] τεταγμένοι)에 걸리는 부사적 수식어다.",
+    "syntax": "[AdvP ἐπεξῆς] 서술에 걸리는 부사적 수식어다.",
     "background": "차례대로라는 말이다.",
     "etymology": "ἐπεξῆς는 ἐπί와 ἑξῆς(차례로)의 '연달아'다. PIE *seǵʰ-(잡다, 잇다)에서 왔다(Beekes, EDG)."
    },
@@ -148916,7 +148916,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus9'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~보다",
     "gloss_en": "to",
-    "syntax": "[PP [P ἐπὶ] [NP πλέον]] 전치사구를 이끌며 뒤의 πλέον에 걸린다.",
+    "syntax": "[PP [P ἐπὶ] [NP τούτων]] 전치사구를 이끌며 뒤의 τούτων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
@@ -166021,7 +166021,7 @@ window.__RAW_CHAPTER_DATA['data-linesHerodotus9'] = [
     "parse": "prep. + acc.",
     "gloss_kr": "~보다",
     "gloss_en": "to",
-    "syntax": "[PP [P ἐπὶ] [NP πλέον]] 전치사구를 이끌며 뒤의 πλέον에 걸린다.",
+    "syntax": "[PP [P ἐπὶ] [NP τούτων]] 전치사구를 이끌며 뒤의 τούτων에 걸린다.",
     "background": "뒤의 명사와 함께 위치·관계를 나타낸다.",
     "etymology": "ἐπί는 PIE *h₁epi(위에, 곁에)에서 온 전치사로 설명된다. 동계어로 산스크리트어 ápi(또한, ~위에)와 아베스타어 aipi가 같은 어근의 대응형이다. 속격·여격·대격을 지배하며 뜻이 갈리는 것은 그리스어 안에서 발달한 용법이다. 영어 epidermis(ἐπιδερμίς), episode(ἐπεισόδιον), epitaph(ἐπιτάφιος)가 접두 ἐπι-를 보여 주고, 현대 그리스어에도 επί가 전치사로 남아 있다. 이 계열은 LSJ와 Beekes(EDG)가 *h₁epi로 다룬다."
    },
