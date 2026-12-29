@@ -233,16 +233,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "并无"
    },
    {
-    "g": "一隻船筏。",
+    "g": "一隻",
     "pos": "명사",
-    "lemma": "一隻船筏",
-    "pinyin": "yī zhī chuán fá",
-    "kr_reading": "한 일, 외짝 척, 배 선, 뗏목 벌",
-    "syntax": "[VP  [OBJ 一隻船筏]] 의 목적어다.",
-    "meaning": "배나 뗏목 한 척도",
-    "background": "여기서는 ‘배나 뗏목 한 척도’의 뜻으로 쓰였다.",
+    "lemma": "一隻",
+    "pinyin": "yī zhī",
+    "kr_reading": "한 일, 외짝 척",
+    "syntax": "[NP [MOD 一隻] ] 를 꾸미는 관형어다.",
+    "meaning": "배 한 척",
+    "background": "‘배나 뗏목 한 척도’에 해당하는 구절의 한 성분이다.",
     "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 隻: 손에 새 한 마리를 쥔 모습으로 하나를 센다.",
-    "simplified": "一只船筏"
+    "simplified": "一只"
+   },
+   {
+    "g": "船筏。",
+    "pos": "명사",
+    "lemma": "船筏",
+    "pinyin": "chuán fá",
+    "kr_reading": "배 선, 뗏목 벌",
+    "syntax": "[NP [HEAD 船筏]] 명사 성분이다.",
+    "meaning": "뗏목",
+    "background": "‘배나 뗏목 한 척도’에 해당하는 구절의 한 성분이다.",
+    "etymology": "船: 船은 舟(배)와 㕣(성부)의 형성자이다. 筏: 대 竹과 伐 음이 결합해 나무를 엮은 뗏목을 뜻한다.",
+    "simplified": "船筏"
    }
   ]
  },
@@ -827,16 +839,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "于"
    },
    {
-    "g": "河面狹處，",
+    "g": "河面",
     "pos": "명사",
-    "lemma": "河面狹處",
-    "pinyin": "hé miàn xiá chù",
-    "kr_reading": "강 하, 낯 면, 좁을 협, 곳 처",
-    "syntax": "[PP  [NP 河面狹處]] 전치사 의 목적어다.",
-    "meaning": "강폭이 좁은 곳",
-    "background": "여기서는 ‘강폭이 좁은 곳’의 뜻으로 쓰였다.",
+    "lemma": "河面",
+    "pinyin": "hé miàn",
+    "kr_reading": "강 하, 낯 면",
+    "syntax": "[S [SUBJ 河面]] 주어다.",
+    "meaning": "강폭",
+    "background": "‘강폭이 좁은 곳’에 해당하는 구절의 한 성분이다.",
     "etymology": "河: 水와 可의 결합으로 본래 황하를 가리켰다. 面: 얼굴 윤곽 안에 눈을 그린 글자다.",
-    "simplified": "河面狭处"
+    "simplified": "河面"
+   },
+   {
+    "g": "狹處，",
+    "pos": "부사",
+    "lemma": "狹處",
+    "pinyin": "xiá chù",
+    "kr_reading": "좁을 협, 곳 처",
+    "syntax": "[NP [HEAD 狹處]] 명사 성분이다.",
+    "meaning": "좁은 곳",
+    "background": "‘강폭이 좁은 곳’에 해당하는 구절의 한 성분이다.",
+    "etymology": "狹: 犬을 뜻으로 해 좁음이다. 處: 걸터앉아 머무는 모양에서 ‘곳’이 되었다.",
+    "simplified": "狭处"
    },
    {
     "g": "搭起",
@@ -1073,16 +1097,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "为城"
    },
    {
-    "g": "過橋南岸，",
-    "pos": "명사",
-    "lemma": "過橋南岸",
-    "pinyin": "guò qiáo nán àn",
-    "kr_reading": "지날 과, 다리 교, 남녘 남, 언덕 안",
-    "syntax": "[NP [HEAD 過橋南岸]] 명사 성분이다.",
-    "meaning": "다리 건너 남쪽 기슭에",
-    "background": "여기서는 ‘다리 건너 남쪽 기슭에’의 뜻으로 쓰였다.",
+    "g": "過橋",
+    "pos": "동사",
+    "lemma": "過橋",
+    "pinyin": "guò qiáo",
+    "kr_reading": "지날 과, 다리 교",
+    "syntax": "[NP [HEAD 過橋]] 명사 성분이다.",
+    "meaning": "다리 남쪽",
+    "background": "‘다리 건너 남쪽 기슭에’에 해당하는 구절의 한 성분이다.",
     "etymology": "過: 辵을 뜻으로 해 지나감, 낫다의 뜻이다. 橋: 橋는 木(나무)과 喬(성부·높다)의 형성·회의자로 높은 나무다리를 뜻한다.",
-    "simplified": "过桥南岸"
+    "simplified": "过桥"
+   },
+   {
+    "g": "南岸，",
+    "pos": "동사",
+    "lemma": "南岸",
+    "pinyin": "nán àn",
+    "kr_reading": "남녘 남, 언덕 안",
+    "syntax": "[VP [V 南岸]] 서술어다.",
+    "meaning": "기슭 지남",
+    "background": "‘다리 건너 남쪽 기슭에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "南: 《說文解字》(설문해자)의 악기 상형에서 방위로 쓰였다. 岸: 山과 厂을 뜻으로 한 물가 언덕이다.",
+    "simplified": "南岸"
    },
    {
     "g": "一字",
@@ -2255,16 +2291,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "决"
    },
    {
-    "g": "一死戰爭！」",
-    "pos": "명사",
-    "lemma": "一死戰爭",
-    "pinyin": "yī sǐ zhàn zhēng",
-    "kr_reading": "한 일, 죽을 사, 싸움 전, 다툴 쟁",
-    "syntax": "[VP  [OBJ 一死戰爭]] 의 목적어다.",
-    "meaning": "죽기 살기 한바탕 싸움을",
-    "background": "여기서는 ‘죽기 살기 한바탕 싸움을’의 뜻으로 쓰였다.",
+    "g": "一死",
+    "pos": "부사",
+    "lemma": "一死",
+    "pinyin": "yī sǐ",
+    "kr_reading": "한 일, 죽을 사",
+    "syntax": "[VP [ADV 一死] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "죽기로",
+    "background": "‘죽기 살기 한바탕 싸움을’에 해당하는 구절의 한 성분이다.",
     "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 死: 뼈 앞에 사람이 무릎 꿇은 모양이다.",
-    "simplified": "一死战争"
+    "simplified": "一死"
+   },
+   {
+    "g": "戰爭！」",
+    "pos": "동사",
+    "lemma": "戰爭",
+    "pinyin": "zhàn zhēng",
+    "kr_reading": "싸움 전, 다툴 쟁",
+    "syntax": "[VP [V 戰爭]] 서술어다.",
+    "meaning": "싸움",
+    "background": "‘죽기 살기 한바탕 싸움을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "戰: 單(사냥 도구·무기)과 戈(창)의 결합으로 ‘싸우다’를 뜻한다. 爭: 두 손이 한 물건을 끌어당기는 모양이다.",
+    "simplified": "战争"
    }
   ]
  },
@@ -2381,16 +2429,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "曰"
    },
    {
-    "g": "蠻方之人，",
+    "g": "蠻方",
     "pos": "명사",
-    "lemma": "蠻方之人",
-    "pinyin": "mán fāng zhī rén",
-    "kr_reading": "오랑캐 만, 바야흐로 방, 갈 지, 사람 인",
-    "syntax": "[S [SUBJ 蠻方之人]] 주어다.",
-    "meaning": "오랑캐 땅의 사람은",
-    "background": "여기서는 ‘오랑캐 땅의 사람은’의 뜻으로 쓰였다.",
+    "lemma": "蠻方",
+    "pinyin": "mán fāng",
+    "kr_reading": "오랑캐 만, 바야흐로 방",
+    "syntax": "[NP [MOD 蠻方] ] 를 꾸미는 관형어다.",
+    "meaning": "만방의",
+    "background": "‘오랑캐 땅의 사람은’에 해당하는 구절의 한 성분이다.",
     "etymology": "蠻: 虫을 뜻으로, 䜌을 소리로 한 남쪽 이민족이다. 方: 배 두 척을 나란히 묶어놓은 모습을 본뜬 상형자로 보는 견해가 있다.",
-    "simplified": "蛮方之人"
+    "simplified": "蛮方"
+   },
+   {
+    "g": "之人，",
+    "pos": "명사구",
+    "lemma": "之人",
+    "pinyin": "zhī rén",
+    "kr_reading": "갈 지, 사람 인",
+    "syntax": "[VP  [OBJ 之人]] 의 목적어다.",
+    "meaning": "사람",
+    "background": "‘오랑캐 땅의 사람은’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之는 관형격 조사이고, 人은 사람의 상형자이다.",
+    "simplified": "之人"
    },
    {
     "g": "不遵",
@@ -4151,16 +4211,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "引"
    },
    {
-    "g": "大隊蠻兵",
+    "g": "大隊",
     "pos": "명사",
-    "lemma": "大隊蠻兵",
-    "pinyin": "dà duì mán bīng",
-    "kr_reading": "큰 대, 떼 대, 오랑캐 만, 병사 병",
-    "syntax": "[VP  [OBJ 大隊蠻兵]] 의 목적어다.",
-    "meaning": "오랑캐 대부대를",
-    "background": "여기서는 ‘오랑캐 대부대를’의 뜻으로 쓰였다.",
+    "lemma": "大隊",
+    "pinyin": "dà duì",
+    "kr_reading": "큰 대, 떼 대",
+    "syntax": "[NP [MOD 大隊] ] 를 꾸미는 관형어다.",
+    "meaning": "대부대",
+    "background": "‘오랑캐 대부대를’에 해당하는 구절의 한 성분이다.",
     "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 隊: 阜를 뜻으로 한 무리와 대오다.",
-    "simplified": "大队蛮兵"
+    "simplified": "大队"
+   },
+   {
+    "g": "蠻兵",
+    "pos": "명사",
+    "lemma": "蠻兵",
+    "pinyin": "mán bīng",
+    "kr_reading": "오랑캐 만, 병사 병",
+    "syntax": "[S [SUBJ 蠻兵]] 주어다.",
+    "meaning": "만병",
+    "background": "‘오랑캐 대부대를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "蠻: 虫을 뜻으로, 䜌을 소리로 한 남쪽 이민족이다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "蛮兵"
    },
    {
     "g": "逕",
@@ -4295,16 +4367,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "弃下"
    },
    {
-    "g": "糧草車仗",
+    "g": "糧草",
     "pos": "명사",
-    "lemma": "糧草車仗",
-    "pinyin": "liáng cǎo chē zhàng",
-    "kr_reading": "양식 량, 풀 초, 수레 거, 의장 장",
-    "syntax": "[S [SUBJ 糧草車仗]] 주어다.",
-    "meaning": "양식과 꼴 수레가",
-    "background": "여기서는 ‘양식과 꼴 수레가’의 뜻으로 쓰였다.",
+    "lemma": "糧草",
+    "pinyin": "liáng cǎo",
+    "kr_reading": "양식 량, 풀 초",
+    "syntax": "[S [SUBJ 糧草]] 주어다.",
+    "meaning": "양초와",
+    "background": "‘양식과 꼴 수레가’에 해당하는 구절의 한 성분이다.",
     "etymology": "糧: 米를 뜻으로, 量을 소리로 한 글자로 길 떠날 때의 곡식을 뜻한다. 草: 艸를 뜻으로, 早를 소리로 한 글자로 풀이다.",
-    "simplified": "粮草车仗"
+    "simplified": "粮草"
+   },
+   {
+    "g": "車仗",
+    "pos": "명사",
+    "lemma": "車仗",
+    "pinyin": "chē zhàng",
+    "kr_reading": "수레 거, 의장 장",
+    "syntax": "[S [SUBJ 車仗]] 주어다.",
+    "meaning": "수레",
+    "background": "‘양식과 꼴 수레가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "車: 수레를 본뜬 글자다. 仗: 人과 丈의 결합으로 지팡이·병기를 짚고 의지함이다.",
+    "simplified": "车仗"
    },
    {
     "g": "數百餘輛。",
@@ -4595,16 +4679,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "有"
    },
    {
-    "g": "緊急之事。",
-    "pos": "명사",
-    "lemma": "緊急之事",
-    "pinyin": "jǐn jí zhī shì",
-    "kr_reading": "긴할 긴, 급할 급, 갈 지, 일 사",
-    "syntax": "[VP  [OBJ 緊急之事]] 의 목적어다.",
-    "meaning": "급한 일이",
-    "background": "여기서는 ‘급한 일이’의 뜻으로 쓰였다.",
+    "g": "緊急",
+    "pos": "형용사",
+    "lemma": "緊急",
+    "pinyin": "jǐn jí",
+    "kr_reading": "긴할 긴, 급할 급",
+    "syntax": "[NP [MOD 緊急] ] 를 꾸미는 관형어다.",
+    "meaning": "긴급한",
+    "background": "‘급한 일이’에 해당하는 구절의 한 성분이다.",
     "etymology": "緊: 糸를 뜻으로 해 팽팽함이며 급함이다. 急: 마음 심(心)과 미칠 급(及)이 결합한 형성자이다.",
-    "simplified": "紧急之事"
+    "simplified": "紧急"
+   },
+   {
+    "g": "之事。",
+    "pos": "명사",
+    "lemma": "之事",
+    "pinyin": "zhī shì",
+    "kr_reading": "갈 지, 일 사",
+    "syntax": "[VP  [OBJ 之事]] 의 목적어다.",
+    "meaning": "일",
+    "background": "‘급한 일이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 事: 손에 깃발이나 문서를 든 모습을 그린 회의자로, 본래 관직에 있는 사람이 맡아 처리하는 직무를 뜻하는 글자였다.",
+    "simplified": "之事"
    }
   ]
  },
@@ -4961,28 +5057,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "望见"
    },
    {
-    "g": "河北岸下，",
-    "pos": "명사",
-    "lemma": "河北岸下",
-    "pinyin": "hé běi àn xià",
-    "kr_reading": "강 하, 북녘 북, 언덕 안, 아래 하",
-    "syntax": "[NP [HEAD 河北岸下]] 명사 성분이다.",
-    "meaning": "강 북쪽 기슭 아래에",
-    "background": "여기서는 ‘강 북쪽 기슭 아래에’의 뜻으로 쓰였다.",
+    "g": "河北",
+    "pos": "고유명사",
+    "lemma": "河北",
+    "pinyin": "hé běi",
+    "kr_reading": "강 하, 북녘 북",
+    "syntax": "[NP [MOD 河北] ] 를 꾸미는 관형어다.",
+    "meaning": "강 북쪽",
+    "background": "‘강 북쪽 기슭 아래에’에 해당하는 구절의 한 성분이다.",
     "etymology": "河: 水와 可의 결합으로 본래 황하를 가리켰다. 北: 《說文解字》(설문해자)는 두 사람이 등을 맞댄 회의자(背의 본자)에서 방위 '북쪽'으로 가차되었다.",
-    "simplified": "河北岸下"
+    "simplified": "河北"
    },
    {
-    "g": "寨中旗幟",
+    "g": "岸下，",
     "pos": "명사",
-    "lemma": "寨中旗幟",
-    "pinyin": "zhài zhōng qí zhì",
-    "kr_reading": "목책 채, 가운데 중, 기 기, 기 치",
-    "syntax": "[S [SUBJ 寨中旗幟]] 주어다.",
-    "meaning": "진채 안의 깃발이",
-    "background": "여기서는 ‘진채 안의 깃발이’의 뜻으로 쓰였다.",
+    "lemma": "岸下",
+    "pinyin": "àn xià",
+    "kr_reading": "언덕 안, 아래 하",
+    "syntax": "[NP [HEAD 岸下]] 명사 성분이다.",
+    "meaning": "기슭 아래",
+    "background": "‘강 북쪽 기슭 아래에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "岸: 山과 厂을 뜻으로 한 물가 언덕이다. 下: 기준선 아래에 점을 찍어 ‘아래’를 나타낸 지사자다.",
+    "simplified": "岸下"
+   },
+   {
+    "g": "寨中",
+    "pos": "명사",
+    "lemma": "寨中",
+    "pinyin": "zhài zhōng",
+    "kr_reading": "목책 채, 가운데 중",
+    "syntax": "[NP [MOD 寨中] ] 를 꾸미는 관형어다.",
+    "meaning": "진중의",
+    "background": "‘진채 안의 깃발이’에 해당하는 구절의 한 성분이다.",
     "etymology": "寨: 목책을 두른 진영이다. 中: 깃대나 표적의 가운데를 그린 글자다.",
-    "simplified": "寨中旗帜"
+    "simplified": "寨中"
+   },
+   {
+    "g": "旗幟",
+    "pos": "명사",
+    "lemma": "旗幟",
+    "pinyin": "qí zhì",
+    "kr_reading": "기 기, 기 치",
+    "syntax": "[VP  [OBJ 旗幟]] 의 목적어다.",
+    "meaning": "깃발",
+    "background": "‘진채 안의 깃발이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "旗: 깃발(㫃)과 其의 결합이다. 幟: 巾을 뜻으로 한 깃발이다.",
+    "simplified": "旗帜"
    },
    {
     "g": "整齊",
@@ -5009,28 +5129,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "如故"
    },
    {
-    "g": "燦若雲錦；",
+    "g": "燦若",
     "pos": "동사",
-    "lemma": "燦若雲錦",
-    "pinyin": "càn ruò yún jǐn",
-    "kr_reading": "빛날 찬, 같을 약, 구름 운, 비단 금",
-    "syntax": "[VP [V 燦若雲錦]] 서술어다.",
-    "meaning": "구름 비단처럼 찬란하며",
-    "background": "여기서는 ‘구름 비단처럼 찬란하며’의 뜻으로 쓰였다.",
+    "lemma": "燦若",
+    "pinyin": "càn ruò",
+    "kr_reading": "빛날 찬, 같을 약",
+    "syntax": "[VP [V 燦若]] 서술어다.",
+    "meaning": "빛남",
+    "background": "‘구름 비단처럼 찬란하며’에 해당하는 구절의 한 성분이다.",
     "etymology": "燦: 火를 뜻으로 해 눈부심이다. 若: 머리를 빗는 사람 모양이라는 글자로 ‘같다, 만약’의 뜻으로 쓴다.",
-    "simplified": "灿若云锦"
+    "simplified": "灿若"
    },
    {
-    "g": "沿河一帶，",
+    "g": "雲錦；",
     "pos": "명사",
-    "lemma": "沿河一帶",
-    "pinyin": "yán hé yī dài",
-    "kr_reading": "따를 연, 강 하, 한 일, 띠 대",
-    "syntax": "[NP [HEAD 沿河一帶]] 명사 성분이다.",
-    "meaning": "강 따라 한 줄로",
-    "background": "여기서는 ‘강 따라 한 줄로’의 뜻으로 쓰였다.",
+    "lemma": "雲錦",
+    "pinyin": "yún jǐn",
+    "kr_reading": "구름 운, 비단 금",
+    "syntax": "[NP [HEAD 雲錦]] 명사 성분이다.",
+    "meaning": "구름비단 같음",
+    "background": "‘구름 비단처럼 찬란하며’에 해당하는 구절의 한 성분이다.",
+    "etymology": "雲: 雲은 구름 상형자이다. 錦: 錦은 帛(비단)과 金(성부·귀함)의 형성·회의자이다.",
+    "simplified": "云锦"
+   },
+   {
+    "g": "沿河",
+    "pos": "동사",
+    "lemma": "沿河",
+    "pinyin": "yán hé",
+    "kr_reading": "따를 연, 강 하",
+    "syntax": "[VP [V 沿河]] 서술어다.",
+    "meaning": "강 따라",
+    "background": "‘강 따라 한 줄로’에 해당하는 구절의 한 성분이다.",
     "etymology": "沿: 물 氵이 낮은 데로 따라 흐름에서 가장자리를 따른다는 뜻이다. 河: 水와 可의 결합으로 본래 황하를 가리켰다.",
-    "simplified": "沿河一带"
+    "simplified": "沿河"
+   },
+   {
+    "g": "一帶，",
+    "pos": "명사",
+    "lemma": "一帶",
+    "pinyin": "yī dài",
+    "kr_reading": "한 일, 띠 대",
+    "syntax": "[NP [HEAD 一帶]] 명사 성분이다.",
+    "meaning": "일대",
+    "background": "‘강 따라 한 줄로’에 해당하는 구절의 한 성분이다.",
+    "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 帶: 허리띠 모양에서 ‘지니다’가 되었다.",
+    "simplified": "一带"
    },
    {
     "g": "又",
@@ -5567,16 +5711,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "将"
    },
    {
-    "g": "敢戰之兵，",
+    "g": "敢戰",
     "pos": "명사",
-    "lemma": "敢戰之兵",
-    "pinyin": "gǎn zhàn zhī bīng",
-    "kr_reading": "감히 감, 싸움 전, 갈 지, 병사 병",
-    "syntax": "[PP  [NP 敢戰之兵]] 전치사 의 목적어다.",
-    "meaning": "싸울 만한 군사",
-    "background": "여기서는 ‘싸울 만한 군사’의 뜻으로 쓰였다.",
+    "lemma": "敢戰",
+    "pinyin": "gǎn zhàn",
+    "kr_reading": "감히 감, 싸움 전",
+    "syntax": "[NP [MOD 敢戰] ] 를 꾸미는 관형어다.",
+    "meaning": "감히 싸우는",
+    "background": "‘싸울 만한 군사’에 해당하는 구절의 한 성분이다.",
     "etymology": "敢: 《說文解字》(설문해자)는 '나아가 취함'이라 풀며 금문은 손으로 무엇을 잡는 모습이다. 戰: 單(사냥 도구·무기)과 戈(창)의 결합으로 ‘싸우다’를 뜻한다.",
-    "simplified": "敢战之兵"
+    "simplified": "敢战"
+   },
+   {
+    "g": "之兵，",
+    "pos": "명사",
+    "lemma": "之兵",
+    "pinyin": "zhī bīng",
+    "kr_reading": "갈 지, 병사 병",
+    "syntax": "[VP  [OBJ 之兵]] 의 목적어다.",
+    "meaning": "군사",
+    "background": "‘싸울 만한 군사’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "之兵"
    },
    {
     "g": "皆",
@@ -5681,16 +5837,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "入"
    },
    {
-    "g": "自己之境。",
-    "pos": "명사",
-    "lemma": "自己之境",
-    "pinyin": "zì jǐ zhī jìng",
-    "kr_reading": "스스로 자, 몸 기, 갈 지, 지경 경",
-    "syntax": "[VP  [OBJ 自己之境]] 의 목적어다.",
-    "meaning": "자기 땅 안에",
-    "background": "여기서는 ‘자기 땅 안에’의 뜻으로 쓰였다.",
+    "g": "自己",
+    "pos": "대명사",
+    "lemma": "自己",
+    "pinyin": "zì jǐ",
+    "kr_reading": "스스로 자, 몸 기",
+    "syntax": "[NP [MOD 自己] ] 를 꾸미는 관형어다.",
+    "meaning": "자기의",
+    "background": "‘자기 땅 안에’에 해당하는 구절의 한 성분이다.",
     "etymology": "自: 사람의 코를 정면에서 그린 상형자이다. 己: 새끼줄이 구부러진 모양이라는 글자로 ‘자기’를 뜻하게 되었다.",
-    "simplified": "自己之境"
+    "simplified": "自己"
+   },
+   {
+    "g": "之境。",
+    "pos": "명사",
+    "lemma": "之境",
+    "pinyin": "zhī jìng",
+    "kr_reading": "갈 지, 지경 경",
+    "syntax": "[VP  [OBJ 之境]] 의 목적어다.",
+    "meaning": "경계",
+    "background": "‘자기 땅 안에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 境: 土를 뜻으로, 竟을 소리로 한 땅의 끝이다.",
+    "simplified": "之境"
    }
   ]
  },
@@ -5885,16 +6053,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "引"
    },
    {
-    "g": "宗族洞丁",
+    "g": "宗族",
     "pos": "명사",
-    "lemma": "宗族洞丁",
-    "pinyin": "zōng zú dòng Dīng",
-    "kr_reading": "마루 종, 겨레 족, 골 동, 고무래 정",
-    "syntax": "[VP  [OBJ 宗族洞丁]] 의 목적어다.",
-    "meaning": "종족과 동정을",
-    "background": "여기서는 ‘종족과 동정을’의 뜻으로 쓰였다.",
+    "lemma": "宗族",
+    "pinyin": "zōng zú",
+    "kr_reading": "마루 종, 겨레 족",
+    "syntax": "[S [SUBJ 宗族]] 주어다.",
+    "meaning": "종족과",
+    "background": "‘종족과 동정을’에 해당하는 구절의 한 성분이다.",
     "etymology": "宗: 집 안에 제단을 모신 모양으로 조상·종실이다. 族: 族은 㫃(깃발)과 矢(화살)의 회의자이다.",
-    "simplified": "宗族洞丁"
+    "simplified": "宗族"
+   },
+   {
+    "g": "洞丁",
+    "pos": "명사",
+    "lemma": "洞丁",
+    "pinyin": "dòng Dīng",
+    "kr_reading": "골 동, 고무래 정",
+    "syntax": "[S [SUBJ 洞丁]] 주어다.",
+    "meaning": "동의 장정",
+    "background": "‘종족과 동정을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "洞: 水를 뜻으로, 同을 소리로 한 깊은 곳이다. 丁: 못의 모양에서 온 글자로 여기서는 성씨다.",
+    "simplified": "洞丁"
    },
    {
     "g": "殺開",
@@ -6359,16 +6539,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "南北西三处"
    },
    {
-    "g": "塵頭火光，",
+    "g": "塵頭",
     "pos": "명사",
-    "lemma": "塵頭火光",
-    "pinyin": "chén tóu huǒ guāng",
-    "kr_reading": "티끌 진, 머리 두, 불 화, 빛 광",
-    "syntax": "[VP  [OBJ 塵頭火光]] 의 목적어다.",
-    "meaning": "흙먼지와 불빛을",
-    "background": "여기서는 ‘흙먼지와 불빛을’의 뜻으로 쓰였다.",
+    "lemma": "塵頭",
+    "pinyin": "chén tóu",
+    "kr_reading": "티끌 진, 머리 두",
+    "syntax": "[S [SUBJ 塵頭]] 주어다.",
+    "meaning": "흙먼지와",
+    "background": "‘흙먼지와 불빛을’에 해당하는 구절의 한 성분이다.",
     "etymology": "塵: 사슴 떼가 달리며 일으키는 흙먼지다. 頭: 頁을 뜻으로, 豆를 소리로 한 글자다.",
-    "simplified": "尘头火光"
+    "simplified": "尘头"
+   },
+   {
+    "g": "火光，",
+    "pos": "명사",
+    "lemma": "火光",
+    "pinyin": "huǒ guāng",
+    "kr_reading": "불 화, 빛 광",
+    "syntax": "[S [SUBJ 火光]] 주어다.",
+    "meaning": "불빛",
+    "background": "‘흙먼지와 불빛을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "火와 光의 합성어이다.",
+    "simplified": "火光"
    },
    {
     "g": "因此",
@@ -6545,16 +6737,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "之前"
    },
    {
-    "g": "數十從人，",
-    "pos": "명사",
-    "lemma": "數十從人",
-    "pinyin": "shù shí cóng rén",
-    "kr_reading": "셈 수, 열 십, 좇을 종, 사람 인",
-    "syntax": "[S [SUBJ 數十從人]] 주어다.",
-    "meaning": "따르는 사람 수십 명이",
-    "background": "여기서는 ‘따르는 사람 수십 명이’의 뜻으로 쓰였다.",
+    "g": "數十",
+    "pos": "수량사",
+    "lemma": "數十",
+    "pinyin": "shù shí",
+    "kr_reading": "셈 수, 열 십",
+    "syntax": "[NP [MOD 數十] ] 를 꾸미는 관형어다.",
+    "meaning": "수십",
+    "background": "‘따르는 사람 수십 명이’에 해당하는 구절의 한 성분이다.",
     "etymology": "數: 헤아림을 뜻하며 ‘몇’으로 쓴다. 十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
-    "simplified": "数十从人"
+    "simplified": "数十"
+   },
+   {
+    "g": "從人，",
+    "pos": "명사",
+    "lemma": "從人",
+    "pinyin": "cóng rén",
+    "kr_reading": "좇을 종, 사람 인",
+    "syntax": "[S [SUBJ 從人]] 주어다.",
+    "meaning": "종자",
+    "background": "‘따르는 사람 수십 명이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "從: 두 사람(人人)이 앞뒤로 나란히 뒤따라가는 모습을 그린 회의자이다. 人: 人은 사람의 상형자이다.",
+    "simplified": "从人"
    },
    {
     "g": "引",
@@ -6857,16 +7061,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "遭"
    },
    {
-    "g": "此人詭計，",
+    "g": "此人",
+    "pos": "명사구",
+    "lemma": "此人",
+    "pinyin": "cǐ rén",
+    "kr_reading": "이 차, 사람 인",
+    "syntax": "[NP [MOD 此人] ] 를 꾸미는 관형어다.",
+    "meaning": "이 사람의",
+    "background": "‘이 사람의 속임수에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "此와 人의 결합이다.",
+    "simplified": "此人"
+   },
+   {
+    "g": "詭計，",
     "pos": "명사",
-    "lemma": "此人詭計",
-    "pinyin": "cǐ rén guǐ jì",
-    "kr_reading": "이 차, 사람 인, 속일 궤, 셈할 계",
-    "syntax": "[VP  [OBJ 此人詭計]] 의 목적어다.",
-    "meaning": "이 사람의 속임수에",
-    "background": "여기서는 ‘이 사람의 속임수에’의 뜻으로 쓰였다.",
-    "etymology": "此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 人: 人은 사람의 상형자이다.",
-    "simplified": "此人诡计"
+    "lemma": "詭計",
+    "pinyin": "guǐ jì",
+    "kr_reading": "속일 궤, 셈할 계",
+    "syntax": "[VP  [OBJ 詭計]] 의 목적어다.",
+    "meaning": "속임수",
+    "background": "‘이 사람의 속임수에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "詭: 言을 뜻으로, 危를 소리로 해 말이 바르지 않음이다. 計: 計는 言(말)과 十(열·수)의 회의자로 \"셈을 맞추다·계획을 의논하다\"가 본뜻이다.",
+    "simplified": "诡计"
    },
    {
     "g": "受辱",
@@ -6995,16 +7211,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "前去"
    },
    {
-    "g": "連人帶車",
-    "pos": "부사",
-    "lemma": "連人帶車",
-    "pinyin": "lián rén dài chē",
-    "kr_reading": "이을 련, 사람 인, 띠 대, 수레 거",
-    "syntax": "[VP [ADV 連人帶車] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "사람과 수레째",
-    "background": "여기서는 ‘사람과 수레째’의 뜻으로 쓰였다.",
+    "g": "連人",
+    "pos": "동사",
+    "lemma": "連人",
+    "pinyin": "lián rén",
+    "kr_reading": "이을 련, 사람 인",
+    "syntax": "[VP [V 連人]] 서술어다.",
+    "meaning": "사람째",
+    "background": "‘사람과 수레째’에 해당하는 구절의 한 성분이다.",
     "etymology": "連: 《說文解字》(설문해자)의 車·辵 회의자로 이어짐을 뜻한다. 人: 人은 사람의 상형자이다.",
-    "simplified": "连人带车"
+    "simplified": "连人"
+   },
+   {
+    "g": "帶車",
+    "pos": "동사",
+    "lemma": "帶車",
+    "pinyin": "dài chē",
+    "kr_reading": "띠 대, 수레 거",
+    "syntax": "[VP [V 帶車]] 서술어다.",
+    "meaning": "수레째",
+    "background": "‘사람과 수레째’에 해당하는 구절의 한 성분이다.",
+    "etymology": "帶: 허리띠 모양에서 ‘지니다’가 되었다. 車: 수레를 본뜬 글자다.",
+    "simplified": "带车"
    },
    {
     "g": "砍",
@@ -7145,16 +7373,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "到"
    },
    {
-    "g": "大林之前，",
+    "g": "大林",
     "pos": "명사",
-    "lemma": "大林之前",
-    "pinyin": "dà lín zhī qián",
-    "kr_reading": "큰 대, 수풀 림, 갈 지, 앞 전",
-    "syntax": "[VP  [OBJ 大林之前]] 의 목적어다.",
-    "meaning": "큰 숲 앞에",
-    "background": "여기서는 ‘큰 숲 앞에’의 뜻으로 쓰였다.",
+    "lemma": "大林",
+    "pinyin": "dà lín",
+    "kr_reading": "큰 대, 수풀 림",
+    "syntax": "[NP [MOD 大林] ] 를 꾸미는 관형어다.",
+    "meaning": "큰 숲",
+    "background": "‘큰 숲 앞에’에 해당하는 구절의 한 성분이다.",
     "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 林: 나무 두 그루로 숲을 나타낸 회의자다.",
-    "simplified": "大林之前"
+    "simplified": "大林"
+   },
+   {
+    "g": "之前，",
+    "pos": "명사",
+    "lemma": "之前",
+    "pinyin": "zhī qián",
+    "kr_reading": "갈 지, 앞 전",
+    "syntax": "[NP [HEAD 之前]] 명사 성분이다.",
+    "meaning": "앞",
+    "background": "‘큰 숲 앞에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 前: 발(止)이 배(舟) 위에 있는 모양에서 나아감을 뜻했고 ‘앞’이 되었다.",
+    "simplified": "之前"
    },
    {
     "g": "趷踏",
@@ -7235,16 +7475,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
   "trans": "큰 숲 안에서 위연이 군사 수백 명을 이끌고 돌아 나와 하나하나 끌어내어 밧줄로 꽁꽁 묶었다.",
   "words": [
    {
-    "g": "大林之內，",
+    "g": "大林",
     "pos": "명사",
-    "lemma": "大林之內",
-    "pinyin": "dà lín zhī nèi",
-    "kr_reading": "큰 대, 수풀 림, 갈 지, 안 내",
-    "syntax": "[NP [HEAD 大林之內]] 명사 성분이다.",
-    "meaning": "큰 숲 안에서",
-    "background": "여기서는 ‘큰 숲 안에서’의 뜻으로 쓰였다.",
+    "lemma": "大林",
+    "pinyin": "dà lín",
+    "kr_reading": "큰 대, 수풀 림",
+    "syntax": "[NP [MOD 大林] ] 를 꾸미는 관형어다.",
+    "meaning": "큰 숲",
+    "background": "‘큰 숲 안에서’에 해당하는 구절의 한 성분이다.",
     "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 林: 나무 두 그루로 숲을 나타낸 회의자다.",
-    "simplified": "大林之内"
+    "simplified": "大林"
+   },
+   {
+    "g": "之內，",
+    "pos": "명사",
+    "lemma": "之內",
+    "pinyin": "zhī nèi",
+    "kr_reading": "갈 지, 안 내",
+    "syntax": "[NP [HEAD 之內]] 명사 성분이다.",
+    "meaning": "안",
+    "background": "‘큰 숲 안에서’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 內: 《說文解字》(설문해자)는 冂(경계)과 入의 회의자로 안으로 들어감을 뜻한다.",
+    "simplified": "之内"
    },
    {
     "g": "轉出",
@@ -7535,16 +7787,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "归"
    },
    {
-    "g": "本鄉去了，",
-    "pos": "동사",
-    "lemma": "本鄉去了",
-    "pinyin": "běn xiāng qù le",
-    "kr_reading": "근본 본, 시골 향, 갈 거, 마칠 료",
-    "syntax": "[VP [V 本鄉去了]] 서술어다.",
-    "meaning": "제 고향으로 갔고",
-    "background": "여기서는 ‘제 고향으로 갔고’의 뜻으로 쓰였다.",
+    "g": "本鄉",
+    "pos": "명사",
+    "lemma": "本鄉",
+    "pinyin": "běn xiāng",
+    "kr_reading": "근본 본, 시골 향",
+    "syntax": "[VP  [OBJ 本鄉]] 의 목적어다.",
+    "meaning": "본고장으로",
+    "background": "‘제 고향으로 갔고’에 해당하는 구절의 한 성분이다.",
     "etymology": "本: 本은 木(나무) 아래 뿌리에 한 획을 그은 지사자로 《說文解字》(설문해자)에 '나무 뿌리'라 풀이된다. 鄉: 두 사람이 음식 그릇을 마주한 모양에서 마을이 되었다.",
-    "simplified": "本乡去了"
+    "simplified": "本乡"
+   },
+   {
+    "g": "去了，",
+    "pos": "동사",
+    "lemma": "去了",
+    "pinyin": "qù le",
+    "kr_reading": "갈 거, 마칠 료",
+    "syntax": "[VP [V 去了]] 서술어다.",
+    "meaning": "갔다",
+    "background": "‘제 고향으로 갔고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "去와 완료 조사 了의 결합이다.",
+    "simplified": "去了"
    },
    {
     "g": "除",
@@ -9011,16 +9275,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "报"
    },
    {
-    "g": "四番之恨。」",
+    "g": "四番",
     "pos": "명사",
-    "lemma": "四番之恨",
-    "pinyin": "sì fān zhī hèn",
-    "kr_reading": "석 사 / 넉 사, 차례 번, 갈 지, 한할 한",
-    "syntax": "[VP  [OBJ 四番之恨]] 의 목적어다.",
-    "meaning": "네 번의 한을",
-    "background": "여기서는 ‘네 번의 한을’의 뜻으로 쓰였다.",
+    "lemma": "四番",
+    "pinyin": "sì fān",
+    "kr_reading": "석 사 / 넉 사, 차례 번",
+    "syntax": "[NP [MOD 四番] ] 를 꾸미는 관형어다.",
+    "meaning": "네 번의",
+    "background": "‘네 번의 한을’에 해당하는 구절의 한 성분이다.",
     "etymology": "四: 옛 갑골문에서는 가로획 네 개로 수를 나타냈으나, 이후 자형이 변화하여 입 구(口) 안에 사람이 나누어진 모습(현재의 자형)으로 굳어졌다는 설이 있다. 番: 짐승 발자국 모양에서 ‘번, 차례’가 되었다.",
-    "simplified": "四番之恨"
+    "simplified": "四番"
+   },
+   {
+    "g": "之恨。」",
+    "pos": "명사",
+    "lemma": "之恨",
+    "pinyin": "zhī hèn",
+    "kr_reading": "갈 지, 한할 한",
+    "syntax": "[VP  [OBJ 之恨]] 의 목적어다.",
+    "meaning": "한",
+    "background": "‘네 번의 한을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 恨: 恨은 心(忄)과 艮의 형성자이다.",
+    "simplified": "之恨"
    }
   ]
  },
@@ -9401,16 +9677,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "是"
    },
    {
-    "g": "化外之人，",
+    "g": "化外",
     "pos": "명사",
-    "lemma": "化外之人",
-    "pinyin": "huà wài zhī rén",
-    "kr_reading": "될 화, 바깥 외, 갈 지, 사람 인",
-    "syntax": "[VP  [OBJ 化外之人]] 의 목적어다.",
-    "meaning": "교화 밖의 사람",
-    "background": "여기서는 ‘교화 밖의 사람’의 뜻으로 쓰였다.",
+    "lemma": "化外",
+    "pinyin": "huà wài",
+    "kr_reading": "될 화, 바깥 외",
+    "syntax": "[NP [MOD 化外] ] 를 꾸미는 관형어다.",
+    "meaning": "교화 밖",
+    "background": "‘교화 밖의 사람’에 해당하는 구절의 한 성분이다.",
     "etymology": "化: 化는 바로 선 사람(亻)과 거꾸로 선 사람(匕)의 회의자로 《說文解字》(설문해자)에 '교화·변화하다'로 풀이된다. 外: 《說文解字》(설문해자)는 夕(저녁)과 卜(점침)의 회의자로 저녁에 점을 치는 바깥·이례에서 '바깥'이 되었다고 본다.",
-    "simplified": "化外之人"
+    "simplified": "化外"
+   },
+   {
+    "g": "之人，",
+    "pos": "명사구",
+    "lemma": "之人",
+    "pinyin": "zhī rén",
+    "kr_reading": "갈 지, 사람 인",
+    "syntax": "[VP  [OBJ 之人]] 의 목적어다.",
+    "meaning": "사람",
+    "background": "‘교화 밖의 사람’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之는 관형격 조사이고, 人은 사람의 상형자이다.",
+    "simplified": "之人"
    },
    {
     "g": "不似",
@@ -9821,16 +10109,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "献"
    },
    {
-    "g": "本洞之物",
+    "g": "本洞",
     "pos": "명사",
-    "lemma": "本洞之物",
-    "pinyin": "běn dòng zhī wù",
-    "kr_reading": "근본 본, 골 동, 갈 지, 물건 물",
-    "syntax": "[VP  [OBJ 本洞之物]] 의 목적어다.",
-    "meaning": "우리 동의 물건을",
-    "background": "여기서는 ‘우리 동의 물건을’의 뜻으로 쓰였다.",
+    "lemma": "本洞",
+    "pinyin": "běn dòng",
+    "kr_reading": "근본 본, 골 동",
+    "syntax": "[NP [MOD 本洞] ] 를 꾸미는 관형어다.",
+    "meaning": "본 동의",
+    "background": "‘우리 동의 물건을’에 해당하는 구절의 한 성분이다.",
     "etymology": "本: 本은 木(나무) 아래 뿌리에 한 획을 그은 지사자로 《說文解字》(설문해자)에 '나무 뿌리'라 풀이된다. 洞: 水를 뜻으로, 同을 소리로 한 깊은 곳이다.",
-    "simplified": "本洞之物"
+    "simplified": "本洞"
+   },
+   {
+    "g": "之物",
+    "pos": "명사",
+    "lemma": "之物",
+    "pinyin": "zhī wù",
+    "kr_reading": "갈 지, 물건 물",
+    "syntax": "[VP  [OBJ 之物]] 의 목적어다.",
+    "meaning": "물건",
+    "background": "‘우리 동의 물건을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 物: 牛와 勿의 결합으로 얼룩소에서 ‘사물’이 되었다.",
+    "simplified": "之物"
    },
    {
     "g": "犒軍，",
@@ -10031,16 +10331,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "聚得"
    },
    {
-    "g": "諸洞壯丁",
+    "g": "諸洞",
     "pos": "명사",
-    "lemma": "諸洞壯丁",
-    "pinyin": "zhū dòng zhuàng Dīng",
-    "kr_reading": "모두 제, 골 동, 씩씩할 장, 고무래 정",
-    "syntax": "[VP  [OBJ 諸洞壯丁]] 의 목적어다.",
-    "meaning": "여러 동의 장정",
-    "background": "여기서는 ‘여러 동의 장정’의 뜻으로 쓰였다.",
+    "lemma": "諸洞",
+    "pinyin": "zhū dòng",
+    "kr_reading": "모두 제, 골 동",
+    "syntax": "[NP [MOD 諸洞] ] 를 꾸미는 관형어다.",
+    "meaning": "여러 동의",
+    "background": "‘여러 동의 장정’에 해당하는 구절의 한 성분이다.",
     "etymology": "諸: 言을 뜻으로, 者를 소리로 한 형성자다. 洞: 水를 뜻으로, 同을 소리로 한 깊은 곳이다.",
-    "simplified": "诸洞壮丁"
+    "simplified": "诸洞"
+   },
+   {
+    "g": "壯丁",
+    "pos": "명사",
+    "lemma": "壯丁",
+    "pinyin": "zhuàng Dīng",
+    "kr_reading": "씩씩할 장, 고무래 정",
+    "syntax": "[VP  [OBJ 壯丁]] 의 목적어다.",
+    "meaning": "장정",
+    "background": "‘여러 동의 장정’에 해당하는 구절의 한 성분이다.",
+    "etymology": "壯: 壯은 士(남자)와 爿(성부)의 형성자로 크고 건장함을 뜻한다. 丁: 못의 모양에서 온 글자로 여기서는 성씨다.",
+    "simplified": "壮丁"
    },
    {
     "g": "數千人，",
@@ -10145,16 +10457,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "望见"
    },
    {
-    "g": "塵頭起處，",
+    "g": "塵頭",
     "pos": "명사",
-    "lemma": "塵頭起處",
-    "pinyin": "chén tóu qǐ chù",
-    "kr_reading": "티끌 진, 머리 두, 일어날 기, 곳 처",
-    "syntax": "[NP [HEAD 塵頭起處]] 명사 성분이다.",
-    "meaning": "흙먼지 이는 곳에",
-    "background": "여기서는 ‘흙먼지 이는 곳에’의 뜻으로 쓰였다.",
+    "lemma": "塵頭",
+    "pinyin": "chén tóu",
+    "kr_reading": "티끌 진, 머리 두",
+    "syntax": "[S [SUBJ 塵頭]] 주어다.",
+    "meaning": "흙먼지",
+    "background": "‘흙먼지 이는 곳에’에 해당하는 구절의 한 성분이다.",
     "etymology": "塵: 사슴 떼가 달리며 일으키는 흙먼지다. 頭: 頁을 뜻으로, 豆를 소리로 한 글자다.",
-    "simplified": "尘头起处"
+    "simplified": "尘头"
+   },
+   {
+    "g": "起處，",
+    "pos": "명사",
+    "lemma": "起處",
+    "pinyin": "qǐ chù",
+    "kr_reading": "일어날 기, 곳 처",
+    "syntax": "[NP [HEAD 起處]] 명사 성분이다.",
+    "meaning": "이는 곳",
+    "background": "‘흙먼지 이는 곳에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "起: 달릴 주(走)와 몸 기(己)가 결합한 형성자이다. 處: 걸터앉아 머무는 모양에서 ‘곳’이 되었다.",
+    "simplified": "起处"
    },
    {
     "g": "一隊兵",
@@ -10271,16 +10595,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
   "trans": "형제 두 사람은 서로 머리를 감싸 안고 울며 지난 일을 하소연하였다.",
   "words": [
    {
-    "g": "兄弟二人，",
+    "g": "兄弟",
     "pos": "명사",
-    "lemma": "兄弟二人",
-    "pinyin": "xiōng dì èr rén",
-    "kr_reading": "형 형, 아우 제, 두 이, 사람 인",
-    "syntax": "[S [SUBJ 兄弟二人]] 주어다.",
-    "meaning": "형제 두 사람은",
-    "background": "여기서는 ‘형제 두 사람은’의 뜻으로 쓰였다.",
-    "etymology": "兄: 兄은 口와 儿의 회의자이다. 弟: 《說文解字》(설문해자)는 끈을 차례로 감은 모양(𢎘)에서 차서·아우의 뜻이 나왔다고 풀이한다.",
-    "simplified": "兄弟二人"
+    "lemma": "兄弟",
+    "pinyin": "xiōng dì",
+    "kr_reading": "형 형, 아우 제",
+    "syntax": "[NP [HEAD 兄弟]] 명사 성분이다.",
+    "meaning": "형제",
+    "background": "‘형제 두 사람은’에 해당하는 구절의 한 성분이다.",
+    "etymology": "兄은 口와 儿의 회의자로 윗사람이 축원하는 데서 '형'을 뜻하고, 弟는 《說文解字》(설문해자)에 가죽끈을 차례로 감은 모양에서 '차례·아우' 뜻이 나왔다고 풀이된다.",
+    "simplified": "兄弟"
+   },
+   {
+    "g": "二人，",
+    "pos": "명사구",
+    "lemma": "二人",
+    "pinyin": "èr rén",
+    "kr_reading": "두 이, 사람 인",
+    "syntax": "[S [SUBJ 二人]] 주어다.",
+    "meaning": "두 사람",
+    "background": "‘형제 두 사람은’에 해당하는 구절의 한 성분이다.",
+    "etymology": "二는 숫자 둘 지사자이고 人은 사람 상형자이다. 《說文解字》(설문해자)에 人은 사람으로 풀이된다.",
+    "simplified": "二人"
    },
    {
     "g": "抱頭",
@@ -10409,16 +10745,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "屡胜"
    },
    {
-    "g": "難以抵當。",
-    "pos": "동사",
-    "lemma": "難以抵當",
-    "pinyin": "nàn yǐ dǐ dāng",
-    "kr_reading": "어려울 난, 써 이, 막을 저, 마땅 당",
-    "syntax": "[VP [V 難以抵當]] 서술어다.",
-    "meaning": "당해 내기 어렵습니다",
-    "background": "여기서는 ‘당해 내기 어렵습니다’의 뜻으로 쓰였다.",
+    "g": "難以",
+    "pos": "부사",
+    "lemma": "難以",
+    "pinyin": "nàn yǐ",
+    "kr_reading": "어려울 난, 써 이",
+    "syntax": "[VP  [OBJ 難以]] 의 목적어다.",
+    "meaning": "당해 내기",
+    "background": "‘당해 내기 어렵습니다’에 해당하는 구절의 한 성분이다.",
     "etymology": "難: 본래 새 이름 글자가 ‘어렵다, 난리’로 가차되었다. 以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
-    "simplified": "难以抵当"
+    "simplified": "难以"
+   },
+   {
+    "g": "抵當。",
+    "pos": "동사",
+    "lemma": "抵當",
+    "pinyin": "dǐ dāng",
+    "kr_reading": "막을 저, 마땅 당",
+    "syntax": "[VP [V 抵當]] 서술어다.",
+    "meaning": "어렵다",
+    "background": "‘당해 내기 어렵습니다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "抵: 手를 뜻으로 해 밀어 막음이다. 當: 田을 뜻으로, 尚을 소리로 한 글자로 밭끼리 맞먹음을 뜻한다.",
+    "simplified": "抵当"
    }
   ]
  },
@@ -10451,16 +10799,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "就"
    },
    {
-    "g": "山陰洞中，",
-    "pos": "명사",
-    "lemma": "山陰洞中",
-    "pinyin": "shān yīn dòng zhōng",
-    "kr_reading": "메 산, 그늘 음, 골 동, 가운데 중",
-    "syntax": "[VP  [OBJ 山陰洞中]] 의 목적어다.",
-    "meaning": "산그늘 동 안에",
-    "background": "여기서는 ‘산그늘 동 안에’의 뜻으로 쓰였다.",
+    "g": "山陰",
+    "pos": "고유명사",
+    "lemma": "山陰",
+    "pinyin": "shān yīn",
+    "kr_reading": "메 산, 그늘 음",
+    "syntax": "[NP [MOD 山陰] ] 를 꾸미는 관형어다.",
+    "meaning": "산 북쪽",
+    "background": "‘산그늘 동 안에’에 해당하는 구절의 한 성분이다.",
     "etymology": "山: 봉우리 셋을 본뜬 상형자다. 陰: 《說文解字》(설문해자)는 阜와 侌의 형성자로 산의 그늘진 북쪽에서 '은밀히'로 확장되었다.",
-    "simplified": "山阴洞中"
+    "simplified": "山阴"
+   },
+   {
+    "g": "洞中，",
+    "pos": "명사",
+    "lemma": "洞中",
+    "pinyin": "dòng zhōng",
+    "kr_reading": "골 동, 가운데 중",
+    "syntax": "[NP [HEAD 洞中]] 명사 성분이다.",
+    "meaning": "동굴 안",
+    "background": "‘산그늘 동 안에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "洞: 水를 뜻으로, 同을 소리로 한 깊은 곳이다. 中: 깃대나 표적의 가운데를 그린 글자다.",
+    "simplified": "洞中"
    },
    {
     "g": "退避",
@@ -11681,16 +12041,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "有"
    },
    {
-    "g": "百萬之眾，",
+    "g": "百萬",
+    "pos": "수량사",
+    "lemma": "百萬",
+    "pinyin": "bǎiwàn",
+    "kr_reading": "일백 백, 일만 만",
+    "syntax": "[NP [MOD 百萬] ] 를 꾸미는 관형어다.",
+    "meaning": "백만의",
+    "background": "‘백만 대군이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "百은 一과 白의 형성자, 萬은 《說文解字》(설문해자)에서 전갈 상형에서 만(10,000)의 수사로 가차되었다. Baxter-Sagart는 百을 *pˤrak, 萬을 *C.ma[n]-s로 재구한다.",
+    "simplified": "百万"
+   },
+   {
+    "g": "之眾，",
     "pos": "명사",
-    "lemma": "百萬之眾",
-    "pinyin": "bǎi wàn zhī zhòng",
-    "kr_reading": "일백 백, 일만 만, 갈 지, 무리 중",
-    "syntax": "[VP  [OBJ 百萬之眾]] 의 목적어다.",
-    "meaning": "백만 대군이",
-    "background": "여기서는 ‘백만 대군이’의 뜻으로 쓰였다.",
-    "etymology": "百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다. 萬: 전갈을 본뜬 글자가 수 ‘만’으로 가차되었다.",
-    "simplified": "百万之众"
+    "lemma": "之眾",
+    "pinyin": "zhī zhòng",
+    "kr_reading": "갈 지, 무리 중",
+    "syntax": "[VP  [OBJ 之眾]] 의 목적어다.",
+    "meaning": "무리",
+    "background": "‘백만 대군이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 眾: 眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다.",
+    "simplified": "之众"
    },
    {
     "g": "不能",
@@ -11891,28 +12263,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "藏"
    },
    {
-    "g": "毒蛇惡蝎；",
+    "g": "毒蛇",
     "pos": "명사",
-    "lemma": "毒蛇惡蝎",
-    "pinyin": "dú shé è xiē",
-    "kr_reading": "독 독, 뱀 사, 악할 악, 전갈 갈",
-    "syntax": "[VP  [OBJ 毒蛇惡蝎]] 의 목적어다.",
-    "meaning": "독사와 사나운 전갈이",
-    "background": "여기서는 ‘독사와 사나운 전갈이’의 뜻으로 쓰였다.",
+    "lemma": "毒蛇",
+    "pinyin": "dú shé",
+    "kr_reading": "독 독, 뱀 사",
+    "syntax": "[S [SUBJ 毒蛇]] 주어다.",
+    "meaning": "독사와",
+    "background": "‘독사와 사나운 전갈이’에 해당하는 구절의 한 성분이다.",
     "etymology": "毒: 毒은 屮(풀)과 毒(두터울 독·성부)의 형성·회의자로 해로운 독초를 뜻한다. 蛇: 파충류를 뜻하는 형성자이다.",
-    "simplified": "毒蛇恶蝎"
+    "simplified": "毒蛇"
    },
    {
-    "g": "黃昏時分，",
+    "g": "惡蝎；",
     "pos": "명사",
-    "lemma": "黃昏時分",
-    "pinyin": "Huáng hūn shí fēn",
-    "kr_reading": "누를 황, 어두울 혼, 때 시, 나눌 분",
-    "syntax": "[NP [ADV 黃昏時分]] 때를 나타내는 말이다.",
-    "meaning": "황혼 무렵이면",
-    "background": "여기서는 ‘황혼 무렵이면’의 뜻으로 쓰였다.",
+    "lemma": "惡蝎",
+    "pinyin": "è xiē",
+    "kr_reading": "악할 악, 전갈 갈",
+    "syntax": "[S [SUBJ 惡蝎]] 주어다.",
+    "meaning": "악한 전갈",
+    "background": "‘독사와 사나운 전갈이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "惡: 心을 뜻으로, 亞를 소리로 한 글자다. 蝎: 虫(벌레)이 뜻을, 曷(음)이 소리를 나타낸다.",
+    "simplified": "恶蝎"
+   },
+   {
+    "g": "黃昏",
+    "pos": "명사",
+    "lemma": "黃昏",
+    "pinyin": "Huáng hūn",
+    "kr_reading": "누를 황, 어두울 혼",
+    "syntax": "[NP [MOD 黃昏] ] 를 꾸미는 관형어다.",
+    "meaning": "해질",
+    "background": "‘황혼 무렵이면’에 해당하는 구절의 한 성분이다.",
     "etymology": "黃: 노란빛 패옥을 찬 사람 모양이라는 글자다. 昏: 해가 지는 모양에서 어두움을 뜻한다.",
-    "simplified": "黄昏时分"
+    "simplified": "黄昏"
+   },
+   {
+    "g": "時分，",
+    "pos": "명사",
+    "lemma": "時分",
+    "pinyin": "shí fēn",
+    "kr_reading": "때 시, 나눌 분",
+    "syntax": "[NP [HEAD 時分]] 명사 성분이다.",
+    "meaning": "무렵",
+    "background": "‘황혼 무렵이면’에 해당하는 구절의 한 성분이다.",
+    "etymology": "時: 날 일(日)과 갈 지(之) 등이 결합한 형성자(形聲字)로, 시간의 흐름인 '때'를 뜻한다. 分: 칼 도(刀)와 여덟 팔(八)이 결합한 회의자(會意字)로, 칼로 물건을 여덟(양쪽)으로 가른다는 데서 '나누다'라는 뜻이 나왔다.",
+    "simplified": "时分"
    },
    {
     "g": "煙瘴",
@@ -12137,16 +12533,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "有"
    },
    {
-    "g": "四個毒泉：",
-    "pos": "명사",
-    "lemma": "四個毒泉",
-    "pinyin": "sì gè dú quán",
-    "kr_reading": "석 사 / 넉 사, 낱 개, 독 독, 샘 천",
-    "syntax": "[VP  [OBJ 四個毒泉]] 의 목적어다.",
-    "meaning": "독한 샘 넷이",
-    "background": "여기서는 ‘독한 샘 넷이’의 뜻으로 쓰였다.",
+    "g": "四個",
+    "pos": "수량사",
+    "lemma": "四個",
+    "pinyin": "sì gè",
+    "kr_reading": "석 사 / 넉 사, 낱 개",
+    "syntax": "[NP [MOD 四個] ] 를 꾸미는 관형어다.",
+    "meaning": "네 곳의",
+    "background": "‘독한 샘 넷이’에 해당하는 구절의 한 성분이다.",
     "etymology": "四: 옛 갑골문에서는 가로획 네 개로 수를 나타냈으나, 이후 자형이 변화하여 입 구(口) 안에 사람이 나누어진 모습(현재의 자형)으로 굳어졌다는 설이 있다. 個: 個(箇)는 亻(또는 竹)과 固(소리)의 형성자로 원래 대나무 한 그루에서 일반 양사로 넓어졌다.",
-    "simplified": "四个毒泉"
+    "simplified": "四个"
+   },
+   {
+    "g": "毒泉：",
+    "pos": "명사",
+    "lemma": "毒泉",
+    "pinyin": "dú quán",
+    "kr_reading": "독 독, 샘 천",
+    "syntax": "[VP  [OBJ 毒泉]] 의 목적어다.",
+    "meaning": "독샘",
+    "background": "‘독한 샘 넷이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "毒: 毒은 屮(풀)과 毒(두터울 독·성부)의 형성·회의자로 해로운 독초를 뜻한다. 泉: 샘에서 물이 솟는 모양이다.",
+    "simplified": "毒泉"
    }
   ]
  },
@@ -13049,16 +13457,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "曾到"
    },
    {
-    "g": "自此以後，",
-    "pos": "명사",
-    "lemma": "自此以後",
-    "pinyin": "zì cǐ yǐ hòu",
-    "kr_reading": "스스로 자, 이 차, 써 이, 뒤 후",
-    "syntax": "[NP [ADV 自此以後]] 때를 나타내는 말이다.",
-    "meaning": "그 뒤로는",
-    "background": "여기서는 ‘그 뒤로는’의 뜻으로 쓰였다.",
+    "g": "自此",
+    "pos": "전치사",
+    "lemma": "自此",
+    "pinyin": "zì cǐ",
+    "kr_reading": "스스로 자, 이 차",
+    "syntax": "[PP [P 自此] [NP ]] 를 이끄는 전치사다.",
+    "meaning": "이로부터",
+    "background": "‘그 뒤로는’에 해당하는 구절의 한 성분이다.",
     "etymology": "自: 사람의 코를 정면에서 그린 상형자이다. 此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다.",
-    "simplified": "自此以后"
+    "simplified": "自此"
+   },
+   {
+    "g": "以後，",
+    "pos": "방위사",
+    "lemma": "以後",
+    "pinyin": "yǐ hòu",
+    "kr_reading": "써 이, 뒤 후",
+    "syntax": "[NP [ADV 以後]] 때를 나타내는 말이다.",
+    "meaning": "이후",
+    "background": "‘그 뒤로는’에 해당하는 구절의 한 성분이다.",
+    "etymology": "以와 後의 결합 시간사이다.",
+    "simplified": "以后"
    },
    {
     "g": "更",
@@ -13139,16 +13559,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "垒断"
    },
    {
-    "g": "東北大路，",
-    "pos": "명사",
-    "lemma": "東北大路",
-    "pinyin": "dōng běi dà lù",
-    "kr_reading": "동녘 동, 북녘 북, 큰 대, 길 로",
-    "syntax": "[VP  [OBJ 東北大路]] 의 목적어다.",
-    "meaning": "동북쪽 큰길을",
-    "background": "여기서는 ‘동북쪽 큰길을’의 뜻으로 쓰였다.",
+    "g": "東北",
+    "pos": "부사",
+    "lemma": "東北",
+    "pinyin": "dōng běi",
+    "kr_reading": "동녘 동, 북녘 북",
+    "syntax": "[NP [MOD 東北] ] 를 꾸미는 관형어다.",
+    "meaning": "동북쪽",
+    "background": "‘동북쪽 큰길을’에 해당하는 구절의 한 성분이다.",
     "etymology": "東: 東은 자루 양끝을 묶은 상형자 또는 나무(木) 뒤에 해(日)가 뜨는 회의자로 동쪽을 뜻한다. 北: 《說文解字》(설문해자)는 두 사람이 등을 맞댄 회의자(背의 본자)에서 방위 '북쪽'으로 가차되었다.",
-    "simplified": "东北大路"
+    "simplified": "东北"
+   },
+   {
+    "g": "大路，",
+    "pos": "명사",
+    "lemma": "大路",
+    "pinyin": "dà lù",
+    "kr_reading": "큰 대, 길 로",
+    "syntax": "[S [SUBJ 大路]] 주어다.",
+    "meaning": "큰길",
+    "background": "‘동북쪽 큰길을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 路: 足을 뜻으로, 各을 소리로 한 형성자다.",
+    "simplified": "大路"
    },
    {
     "g": "令",
@@ -13415,16 +13847,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "虽"
    },
    {
-    "g": "百萬之眾，",
+    "g": "百萬",
+    "pos": "수량사",
+    "lemma": "百萬",
+    "pinyin": "bǎiwàn",
+    "kr_reading": "일백 백, 일만 만",
+    "syntax": "[NP [MOD 百萬] ] 를 꾸미는 관형어다.",
+    "meaning": "백만의",
+    "background": "‘백만 대군이라도’에 해당하는 구절의 한 성분이다.",
+    "etymology": "百은 一과 白의 형성자, 萬은 《說文解字》(설문해자)에서 전갈 상형에서 만(10,000)의 수사로 가차되었다. Baxter-Sagart는 百을 *pˤrak, 萬을 *C.ma[n]-s로 재구한다.",
+    "simplified": "百万"
+   },
+   {
+    "g": "之眾，",
     "pos": "명사",
-    "lemma": "百萬之眾",
-    "pinyin": "bǎi wàn zhī zhòng",
-    "kr_reading": "일백 백, 일만 만, 갈 지, 무리 중",
-    "syntax": "[S [SUBJ 百萬之眾]] 주어다.",
-    "meaning": "백만 대군이라도",
-    "background": "여기서는 ‘백만 대군이라도’의 뜻으로 쓰였다.",
-    "etymology": "百: 흰 백(白)과 한 일(一)이 결합한 지사자로, 흰빛이 도는 태양이 하나 있는 모습에서 완전한 수, 곧 '백(100)'이라는 큰 수를 나타내게 되었다는 설이 있다. 萬: 전갈을 본뜬 글자가 수 ‘만’으로 가차되었다.",
-    "simplified": "百万之众"
+    "lemma": "之眾",
+    "pinyin": "zhī zhòng",
+    "kr_reading": "갈 지, 무리 중",
+    "syntax": "[VP  [OBJ 之眾]] 의 목적어다.",
+    "meaning": "무리",
+    "background": "‘백만 대군이라도’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 眾: 眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다.",
+    "simplified": "之众"
    },
    {
     "g": "皆",
@@ -13577,16 +14021,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "有"
    },
    {
-    "g": "容身之地！」",
-    "pos": "명사",
-    "lemma": "容身之地",
-    "pinyin": "róng shēn zhī dì",
-    "kr_reading": "얼굴 용, 몸 신, 갈 지, 땅 지",
-    "syntax": "[VP  [OBJ 容身之地]] 의 목적어다.",
-    "meaning": "몸 붙일 곳이",
-    "background": "여기서는 ‘몸 붙일 곳이’의 뜻으로 쓰였다.",
+    "g": "容身",
+    "pos": "동사",
+    "lemma": "容身",
+    "pinyin": "róng shēn",
+    "kr_reading": "얼굴 용, 몸 신",
+    "syntax": "[NP [MOD 容身] ] 를 꾸미는 관형어다.",
+    "meaning": "몸 둘",
+    "background": "‘몸 붙일 곳이’에 해당하는 구절의 한 성분이다.",
     "etymology": "容: 집(宀) 안에 물건을 담는 모양으로 ‘담다, 받아들이다’를 뜻한다. 身: 사람의 불룩한 몸통을 그린 글자다.",
-    "simplified": "容身之地"
+    "simplified": "容身"
+   },
+   {
+    "g": "之地！」",
+    "pos": "명사",
+    "lemma": "之地",
+    "pinyin": "zhī dì",
+    "kr_reading": "갈 지, 땅 지",
+    "syntax": "[VP  [OBJ 之地]] 의 목적어다.",
+    "meaning": "땅",
+    "background": "‘몸 붙일 곳이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 地: 地는 土와 也의 형성자이다.",
+    "simplified": "之地"
    }
   ]
  },
@@ -13691,16 +14147,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "神机妙算"
    },
    {
-    "g": "難以施設！",
+    "g": "難以",
     "pos": "동사",
-    "lemma": "難以施設",
-    "pinyin": "nàn yǐ shī shè",
-    "kr_reading": "어려울 난, 써 이, 베풀 시, 베풀 설",
-    "syntax": "[VP [V 難以施設]] 서술어다.",
-    "meaning": "손쓰기 어려우리라",
-    "background": "여기서는 ‘손쓰기 어려우리라’의 뜻으로 쓰였다.",
+    "lemma": "難以",
+    "pinyin": "nàn yǐ",
+    "kr_reading": "어려울 난, 써 이",
+    "syntax": "[VP [V 難以]] 서술어다.",
+    "meaning": "베풀기",
+    "background": "‘손쓰기 어려우리라’에 해당하는 구절의 한 성분이다.",
     "etymology": "難: 본래 새 이름 글자가 ‘어렵다, 난리’로 가차되었다. 以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다.",
-    "simplified": "难以施设"
+    "simplified": "难以"
+   },
+   {
+    "g": "施設！",
+    "pos": "동사",
+    "lemma": "施設",
+    "pinyin": "shī shè",
+    "kr_reading": "베풀 시, 베풀 설",
+    "syntax": "[VP [V 施設]] 서술어다.",
+    "meaning": "어려움",
+    "background": "‘손쓰기 어려우리라’에 해당하는 구절의 한 성분이다.",
+    "etymology": "施: 깃발(㫃)이 나부끼는 모양에서 ‘펼치다’가 되었다. 設: 設은 言과 殳의 회의자로 《說文解字》(설문해자)에 '베풀어 세우다(施陳)'로 풀이된다.",
+    "simplified": "施设"
    }
   ]
  },
@@ -13709,16 +14177,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
   "trans": "네 샘의 물이면 싸움에 진 한을 넉넉히 갚을 수 있겠다!\"",
   "words": [
    {
-    "g": "四泉之水，",
+    "g": "四泉",
     "pos": "명사",
-    "lemma": "四泉之水",
-    "pinyin": "sì quán zhī shuǐ",
-    "kr_reading": "석 사 / 넉 사, 샘 천, 갈 지, 물 수",
-    "syntax": "[S [SUBJ 四泉之水]] 주어다.",
-    "meaning": "네 샘의 물이면",
-    "background": "여기서는 ‘네 샘의 물이면’의 뜻으로 쓰였다.",
+    "lemma": "四泉",
+    "pinyin": "sì quán",
+    "kr_reading": "석 사 / 넉 사, 샘 천",
+    "syntax": "[NP [MOD 四泉] ] 를 꾸미는 관형어다.",
+    "meaning": "네 샘의",
+    "background": "‘네 샘의 물이면’에 해당하는 구절의 한 성분이다.",
     "etymology": "四: 옛 갑골문에서는 가로획 네 개로 수를 나타냈으나, 이후 자형이 변화하여 입 구(口) 안에 사람이 나누어진 모습(현재의 자형)으로 굳어졌다는 설이 있다. 泉: 샘에서 물이 솟는 모양이다.",
-    "simplified": "四泉之水"
+    "simplified": "四泉"
+   },
+   {
+    "g": "之水，",
+    "pos": "명사",
+    "lemma": "之水",
+    "pinyin": "zhī shuǐ",
+    "kr_reading": "갈 지, 물 수",
+    "syntax": "[VP  [OBJ 之水]] 의 목적어다.",
+    "meaning": "물",
+    "background": "‘네 샘의 물이면’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 水: 水는 흐르는 물줄기의 상형자이다.",
+    "simplified": "之水"
    },
    {
     "g": "足以",
@@ -13745,16 +14225,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "报"
    },
    {
-    "g": "敗兵之恨",
+    "g": "敗兵",
     "pos": "명사",
-    "lemma": "敗兵之恨",
-    "pinyin": "bài bīng zhī hèn",
-    "kr_reading": "패할 패, 병사 병, 갈 지, 한할 한",
-    "syntax": "[VP  [OBJ 敗兵之恨]] 의 목적어다.",
-    "meaning": "싸움에 진 한을",
-    "background": "여기서는 ‘싸움에 진 한을’의 뜻으로 쓰였다.",
+    "lemma": "敗兵",
+    "pinyin": "bài bīng",
+    "kr_reading": "패할 패, 병사 병",
+    "syntax": "[NP [MOD 敗兵] ] 를 꾸미는 관형어다.",
+    "meaning": "패한 군사의",
+    "background": "‘싸움에 진 한을’에 해당하는 구절의 한 성분이다.",
     "etymology": "敗: 조개나 솥을 쳐서 깨는 모양에서 ‘지다’가 되었다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
-    "simplified": "败兵之恨"
+    "simplified": "败兵"
+   },
+   {
+    "g": "之恨",
+    "pos": "명사",
+    "lemma": "之恨",
+    "pinyin": "zhī hèn",
+    "kr_reading": "갈 지, 한할 한",
+    "syntax": "[VP  [OBJ 之恨]] 의 목적어다.",
+    "meaning": "한",
+    "background": "‘싸움에 진 한을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 恨: 恨은 心(忄)과 艮의 형성자이다.",
+    "simplified": "之恨"
    },
    {
     "g": "也！」",
@@ -14075,16 +14567,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "正当"
    },
    {
-    "g": "六月炎天，",
+    "g": "六月",
     "pos": "명사",
-    "lemma": "六月炎天",
-    "pinyin": "liù yuè yán tiān",
-    "kr_reading": "여섯 륙, 달 월, 불꽃 염, 하늘 천",
-    "syntax": "[VP  [OBJ 六月炎天]] 의 목적어다.",
-    "meaning": "유월 한여름이라",
-    "background": "여기서는 ‘유월 한여름이라’의 뜻으로 쓰였다.",
-    "etymology": "六: 지붕을 덮은 집 모양의 글자가 수 ‘여섯’으로 가차되었다. 月: 밤하늘에 떠 있는 초승달의 굽은 모양을 그린 상형자이다.",
-    "simplified": "六月炎天"
+    "lemma": "六月",
+    "pinyin": "liù yuè",
+    "kr_reading": "여섯 륙, 달 월",
+    "syntax": "[NP [MOD 六月] ] 를 꾸미는 관형어다.",
+    "meaning": "유월의",
+    "background": "‘유월 한여름이라’에 해당하는 구절의 한 성분이다.",
+    "etymology": "六은 《說文解字》(설문해자)에서 음수(陰數)로 풀이되며 갑골문 지붕 모양에서 변천했다. Baxter-Sagart 상고음 *k.ruk으로 재구된다.",
+    "simplified": "六月"
+   },
+   {
+    "g": "炎天，",
+    "pos": "명사",
+    "lemma": "炎天",
+    "pinyin": "yán tiān",
+    "kr_reading": "불꽃 염, 하늘 천",
+    "syntax": "[VP  [OBJ 炎天]] 의 목적어다.",
+    "meaning": "뜨거운 날",
+    "background": "‘유월 한여름이라’에 해당하는 구절의 한 성분이다.",
+    "etymology": "炎: 火를 겹쳐 뜨거움이다. 天: 《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다.",
+    "simplified": "炎天"
    },
    {
     "g": "其熱",
@@ -14831,16 +15335,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "将"
    },
    {
-    "g": "洞口要路",
-    "pos": "명사",
-    "lemma": "洞口要路",
-    "pinyin": "dòng kǒu yào lù",
-    "kr_reading": "골 동, 입 구, 요긴할 요, 길 로",
-    "syntax": "[PP  [NP 洞口要路]] 전치사 의 목적어다.",
-    "meaning": "동 어귀의 요긴한 길",
-    "background": "여기서는 ‘동 어귀의 요긴한 길’의 뜻으로 쓰였다.",
+    "g": "洞口",
+    "pos": "고유명사",
+    "lemma": "洞口",
+    "pinyin": "dòng kǒu",
+    "kr_reading": "골 동, 입 구",
+    "syntax": "[NP [MOD 洞口] ] 를 꾸미는 관형어다.",
+    "meaning": "동 어귀",
+    "background": "‘동 어귀의 요긴한 길’에 해당하는 구절의 한 성분이다.",
     "etymology": "洞: 水를 뜻으로, 同을 소리로 한 깊은 곳이다. 口: 입을 본뜬 글자다.",
-    "simplified": "洞口要路"
+    "simplified": "洞口"
+   },
+   {
+    "g": "要路",
+    "pos": "명사",
+    "lemma": "要路",
+    "pinyin": "yào lù",
+    "kr_reading": "요긴할 요, 길 로",
+    "syntax": "[NP [HEAD 要路]] 명사 성분이다.",
+    "meaning": "요로",
+    "background": "‘동 어귀의 요긴한 길’에 해당하는 구절의 한 성분이다.",
+    "etymology": "要: 要는 의지 조동사로 백화에서 널리 쓰인다. 路: 足을 뜻으로, 各을 소리로 한 형성자다.",
+    "simplified": "要路"
    },
    {
     "g": "壘斷，",
@@ -15677,16 +16193,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "有"
    },
    {
-    "g": "復回之理？」",
+    "g": "復回",
+    "pos": "동사",
+    "lemma": "復回",
+    "pinyin": "fù huí",
+    "kr_reading": "다시 부, 돌아올 회",
+    "syntax": "[NP [MOD 復回] ] 를 꾸미는 관형어다.",
+    "meaning": "돌아올",
+    "background": "‘다시 돌아갈 이치가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "復은 彳과 复의 형성자로 《說文解字》(설문해자)에 '되돌아가다(往來)'로 풀이된다.",
+    "simplified": "复回"
+   },
+   {
+    "g": "之理？」",
     "pos": "명사",
-    "lemma": "復回之理",
-    "pinyin": "fù huí zhī lǐ",
-    "kr_reading": "다시 부, 돌아올 회, 갈 지, 다스릴 리",
-    "syntax": "[VP  [OBJ 復回之理]] 의 목적어다.",
-    "meaning": "다시 돌아갈 이치가",
-    "background": "여기서는 ‘다시 돌아갈 이치가’의 뜻으로 쓰였다.",
-    "etymology": "復: 復은 彳과 复의 형성자이다. 回: 回는 돌아감을 뜻한다.",
-    "simplified": "复回之理"
+    "lemma": "之理",
+    "pinyin": "zhī lǐ",
+    "kr_reading": "갈 지, 다스릴 리",
+    "syntax": "[VP  [OBJ 之理]] 의 목적어다.",
+    "meaning": "이치",
+    "background": "‘다시 돌아갈 이치가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 理: 理는 玉(옥)과 里(성부)의 형성자로 옥의 결을 다듬음에서 이치로 확장되었다.",
+    "simplified": "之理"
    }
   ]
  },
@@ -15803,16 +16331,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "教"
    },
    {
-    "g": "新降蠻兵",
+    "g": "新降",
     "pos": "명사",
-    "lemma": "新降蠻兵",
-    "pinyin": "xīn xiáng mán bīng",
-    "kr_reading": "새 신, 항복할 항, 오랑캐 만, 병사 병",
-    "syntax": "[VP  [OBJ 新降蠻兵]] 의 목적어다.",
-    "meaning": "새로 항복한 오랑캐 군사에게",
-    "background": "여기서는 ‘새로 항복한 오랑캐 군사에게’의 뜻으로 쓰였다.",
+    "lemma": "新降",
+    "pinyin": "xīn xiáng",
+    "kr_reading": "새 신, 항복할 항",
+    "syntax": "[NP [MOD 新降] ] 를 꾸미는 관형어다.",
+    "meaning": "새로 항복한",
+    "background": "‘새로 항복한 오랑캐 군사에게’에 해당하는 구절의 한 성분이다.",
     "etymology": "新: 斤(도끼)과 辛·木으로 이루어진 글자로 본래 나무를 베어 땔감을 마련함을 뜻했다. 降: 언덕에서 내려옴을 그린 글자로 ‘항복’일 때 xiáng이다.",
-    "simplified": "新降蛮兵"
+    "simplified": "新降"
+   },
+   {
+    "g": "蠻兵",
+    "pos": "명사",
+    "lemma": "蠻兵",
+    "pinyin": "mán bīng",
+    "kr_reading": "오랑캐 만, 병사 병",
+    "syntax": "[VP  [OBJ 蠻兵]] 의 목적어다.",
+    "meaning": "만병",
+    "background": "‘새로 항복한 오랑캐 군사에게’에 해당하는 구절의 한 성분이다.",
+    "etymology": "蠻: 虫을 뜻으로, 䜌을 소리로 한 남쪽 이민족이다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "蛮兵"
    },
    {
     "g": "引路，",
@@ -15839,16 +16379,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "寻"
    },
    {
-    "g": "西北小路",
-    "pos": "명사",
-    "lemma": "西北小路",
-    "pinyin": "xī běi xiǎo lù",
-    "kr_reading": "서녘 서, 북녘 북, 작을 소, 길 로",
-    "syntax": "[VP  [OBJ 西北小路]] 의 목적어다.",
-    "meaning": "서북쪽 오솔길을",
-    "background": "여기서는 ‘서북쪽 오솔길을’의 뜻으로 쓰였다.",
+    "g": "西北",
+    "pos": "방위사",
+    "lemma": "西北",
+    "pinyin": "xī běi",
+    "kr_reading": "서녘 서, 북녘 북",
+    "syntax": "[NP [MOD 西北] ] 를 꾸미는 관형어다.",
+    "meaning": "서북쪽",
+    "background": "‘서북쪽 오솔길을’에 해당하는 구절의 한 성분이다.",
     "etymology": "西: 새 둥지 모양의 글자로, 해 질 때 새가 깃드는 방향인 서쪽을 나타내게 되었다. 北: 《說文解字》(설문해자)는 두 사람이 등을 맞댄 회의자(背의 본자)에서 방위 '북쪽'으로 가차되었다.",
-    "simplified": "西北小路"
+    "simplified": "西北"
+   },
+   {
+    "g": "小路",
+    "pos": "명사",
+    "lemma": "小路",
+    "pinyin": "xiǎo lù",
+    "kr_reading": "작을 소, 길 로",
+    "syntax": "[S [SUBJ 小路]] 주어다.",
+    "meaning": "샛길",
+    "background": "‘서북쪽 오솔길을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "小: 작은 점 셋으로 작음을 나타냈다. 路: 足을 뜻으로, 各을 소리로 한 형성자다.",
+    "simplified": "小路"
    },
    {
     "g": "而",
@@ -16085,16 +16637,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "到"
    },
    {
-    "g": "大寨之時，",
+    "g": "大寨",
     "pos": "명사",
-    "lemma": "大寨之時",
-    "pinyin": "dà zhài zhī shí",
-    "kr_reading": "큰 대, 목책 채, 갈 지, 때 시",
-    "syntax": "[VP  [OBJ 大寨之時]] 의 목적어다.",
-    "meaning": "큰 진채에 이른 때",
-    "background": "여기서는 ‘큰 진채에 이른 때’의 뜻으로 쓰였다.",
+    "lemma": "大寨",
+    "pinyin": "dà zhài",
+    "kr_reading": "큰 대, 목책 채",
+    "syntax": "[NP [MOD 大寨] ] 를 꾸미는 관형어다.",
+    "meaning": "큰 진의",
+    "background": "‘큰 진채에 이른 때’에 해당하는 구절의 한 성분이다.",
     "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 寨: 목책을 두른 진영이다.",
-    "simplified": "大寨之时"
+    "simplified": "大寨"
+   },
+   {
+    "g": "之時，",
+    "pos": "명사",
+    "lemma": "之時",
+    "pinyin": "zhī shí",
+    "kr_reading": "갈 지, 때 시",
+    "syntax": "[VP  [OBJ 之時]] 의 목적어다.",
+    "meaning": "때",
+    "background": "‘큰 진채에 이른 때’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 時: 날 일(日)과 갈 지(之) 등이 결합한 형성자(形聲字)로, 시간의 흐름인 '때'를 뜻한다.",
+    "simplified": "之时"
    },
    {
     "g": "皆",
@@ -16343,16 +16907,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "见"
    },
    {
-    "g": "一潭清水，",
+    "g": "一潭",
     "pos": "명사",
-    "lemma": "一潭清水",
-    "pinyin": "yī tán qīng shuǐ",
-    "kr_reading": "한 일, 못 담, 맑을 청, 물 수",
-    "syntax": "[VP  [OBJ 一潭清水]] 의 목적어다.",
-    "meaning": "맑은 물 고인 못 하나가",
-    "background": "여기서는 ‘맑은 물 고인 못 하나가’의 뜻으로 쓰였다.",
+    "lemma": "一潭",
+    "pinyin": "yī tán",
+    "kr_reading": "한 일, 못 담",
+    "syntax": "[NP [MOD 一潭] ] 를 꾸미는 관형어다.",
+    "meaning": "한 못의",
+    "background": "‘맑은 물 고인 못 하나가’에 해당하는 구절의 한 성분이다.",
     "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 潭: 물 水와 覃 음이 결합해 깊은 못을 뜻한다.",
-    "simplified": "一潭清水"
+    "simplified": "一潭"
+   },
+   {
+    "g": "清水，",
+    "pos": "명사",
+    "lemma": "清水",
+    "pinyin": "qīng shuǐ",
+    "kr_reading": "맑을 청, 물 수",
+    "syntax": "[VP  [OBJ 清水]] 의 목적어다.",
+    "meaning": "맑은 물",
+    "background": "‘맑은 물 고인 못 하나가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "清: 水와 靑의 결합으로 물이 맑음이다. 水: 水는 흐르는 물줄기의 상형자이다.",
+    "simplified": "清水"
    },
    {
     "g": "深",
@@ -16493,16 +17069,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "望之"
    },
    {
-    "g": "四壁峰嶺，",
+    "g": "四壁",
     "pos": "명사",
-    "lemma": "四壁峰嶺",
-    "pinyin": "sì bì fēng lǐng",
-    "kr_reading": "석 사 / 넉 사, 벽 벽, 봉우리 봉, 고개 령",
-    "syntax": "[NP [HEAD 四壁峰嶺]] 명사 성분이다.",
-    "meaning": "사방의 봉우리와 고개에",
-    "background": "여기서는 ‘사방의 봉우리와 고개에’의 뜻으로 쓰였다.",
+    "lemma": "四壁",
+    "pinyin": "sì bì",
+    "kr_reading": "석 사 / 넉 사, 벽 벽",
+    "syntax": "[NP [MOD 四壁] ] 를 꾸미는 관형어다.",
+    "meaning": "사방 벽의",
+    "background": "‘사방의 봉우리와 고개에’에 해당하는 구절의 한 성분이다.",
     "etymology": "四: 옛 갑골문에서는 가로획 네 개로 수를 나타냈으나, 이후 자형이 변화하여 입 구(口) 안에 사람이 나누어진 모습(현재의 자형)으로 굳어졌다는 설이 있다. 壁: 土를 뜻으로, 辟을 소리로 해 흙담과 보루를 뜻한다.",
-    "simplified": "四壁峰岭"
+    "simplified": "四壁"
+   },
+   {
+    "g": "峰嶺，",
+    "pos": "명사",
+    "lemma": "峰嶺",
+    "pinyin": "fēng lǐng",
+    "kr_reading": "봉우리 봉, 고개 령",
+    "syntax": "[VP  [OBJ 峰嶺]] 의 목적어다.",
+    "meaning": "봉우리 고개",
+    "background": "‘사방의 봉우리와 고개에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "峰: 山을 뜻부로 하며 여기서는 鋒(칼끝 봉)의 뜻이다. 嶺: 山을 뜻으로, 領을 소리로 한 산고개다.",
+    "simplified": "峰岭"
    },
    {
     "g": "鳥雀",
@@ -16595,16 +17183,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "远远"
    },
    {
-    "g": "山岡之上，",
+    "g": "山岡",
     "pos": "명사",
-    "lemma": "山岡之上",
-    "pinyin": "shān gāng zhī shàng",
-    "kr_reading": "메 산, 산등성이 강, 갈 지, 위 상",
-    "syntax": "[NP [HEAD 山岡之上]] 명사 성분이다.",
-    "meaning": "산등성이 위에",
-    "background": "여기서는 ‘산등성이 위에’의 뜻으로 쓰였다.",
+    "lemma": "山岡",
+    "pinyin": "shān gāng",
+    "kr_reading": "메 산, 산등성이 강",
+    "syntax": "[NP [MOD 山岡] ] 를 꾸미는 관형어다.",
+    "meaning": "산언덕",
+    "background": "‘산등성이 위에’에 해당하는 구절의 한 성분이다.",
     "etymology": "山: 봉우리 셋을 본뜬 상형자다. 岡: 山과 网의 결합으로 산등성이다.",
-    "simplified": "山冈之上"
+    "simplified": "山冈"
+   },
+   {
+    "g": "之上，",
+    "pos": "명사",
+    "lemma": "之上",
+    "pinyin": "zhī shàng",
+    "kr_reading": "갈 지, 위 상",
+    "syntax": "[NP [HEAD 之上]] 명사 성분이다.",
+    "meaning": "위",
+    "background": "‘산등성이 위에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 上: 기준선 위에 점을 찍어 ‘위’를 나타낸 지사자다.",
+    "simplified": "之上"
    },
    {
     "g": "有",
@@ -17369,16 +17969,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "念"
    },
    {
-    "g": "本朝恩義，",
+    "g": "本朝",
     "pos": "명사",
-    "lemma": "本朝恩義",
-    "pinyin": "běn cháo ēn yì",
-    "kr_reading": "근본 본, 아침 조, 은혜 은, 옳을 의",
-    "syntax": "[VP  [OBJ 本朝恩義]] 의 목적어다.",
-    "meaning": "본조의 은의를",
-    "background": "여기서는 ‘본조의 은의를’의 뜻으로 쓰였다.",
+    "lemma": "本朝",
+    "pinyin": "běn cháo",
+    "kr_reading": "근본 본, 아침 조",
+    "syntax": "[NP [MOD 本朝] ] 를 꾸미는 관형어다.",
+    "meaning": "본조의",
+    "background": "‘본조의 은의를’에 해당하는 구절의 한 성분이다.",
     "etymology": "本: 本은 木(나무) 아래 뿌리에 한 획을 그은 지사자로 《說文解字》(설문해자)에 '나무 뿌리'라 풀이된다. 朝: 해와 달이 함께 보이는 아침이며 ‘조회하다’일 때 cháo다.",
-    "simplified": "本朝恩义"
+    "simplified": "本朝"
+   },
+   {
+    "g": "恩義，",
+    "pos": "명사",
+    "lemma": "恩義",
+    "pinyin": "ēn yì",
+    "kr_reading": "은혜 은, 옳을 의",
+    "syntax": "[VP  [OBJ 恩義]] 의 목적어다.",
+    "meaning": "은의",
+    "background": "‘본조의 은의를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "恩: 恩은 心(마음)과 因(성부)의 형성자로 마음에서 우러나는 정과 은혜를 뜻한다. 義: 義는 羊(아름다움·제물)과 我(성부·위엄)의 형성·회의자로 마땅한 도리를 뜻한다.",
+    "simplified": "恩义"
    },
    {
     "g": "通靈",
@@ -17957,16 +18569,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
   "trans": "오랑캐 땅의 사람들이 승상 덕분에 목숨을 많이 건져 모두 은혜에 감격함이 적지 않습니다.\"",
   "words": [
    {
-    "g": "蠻方之人，",
+    "g": "蠻方",
     "pos": "명사",
-    "lemma": "蠻方之人",
-    "pinyin": "mán fāng zhī rén",
-    "kr_reading": "오랑캐 만, 바야흐로 방, 갈 지, 사람 인",
-    "syntax": "[S [SUBJ 蠻方之人]] 주어다.",
-    "meaning": "오랑캐 땅의 사람이",
-    "background": "여기서는 ‘오랑캐 땅의 사람이’의 뜻으로 쓰였다.",
+    "lemma": "蠻方",
+    "pinyin": "mán fāng",
+    "kr_reading": "오랑캐 만, 바야흐로 방",
+    "syntax": "[NP [MOD 蠻方] ] 를 꾸미는 관형어다.",
+    "meaning": "만방의",
+    "background": "‘오랑캐 땅의 사람이’에 해당하는 구절의 한 성분이다.",
     "etymology": "蠻: 虫을 뜻으로, 䜌을 소리로 한 남쪽 이민족이다. 方: 배 두 척을 나란히 묶어놓은 모습을 본뜬 상형자로 보는 견해가 있다.",
-    "simplified": "蛮方之人"
+    "simplified": "蛮方"
+   },
+   {
+    "g": "之人，",
+    "pos": "명사구",
+    "lemma": "之人",
+    "pinyin": "zhī rén",
+    "kr_reading": "갈 지, 사람 인",
+    "syntax": "[VP  [OBJ 之人]] 의 목적어다.",
+    "meaning": "사람",
+    "background": "‘오랑캐 땅의 사람이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之는 관형격 조사이고, 人은 사람의 상형자이다.",
+    "simplified": "之人"
    },
    {
     "g": "多",
@@ -18083,16 +18707,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "问"
    },
    {
-    "g": "泉水之故。",
+    "g": "泉水",
     "pos": "명사",
-    "lemma": "泉水之故",
-    "pinyin": "quán shuǐ zhī gù",
-    "kr_reading": "샘 천, 물 수, 갈 지, 연고 고",
-    "syntax": "[VP  [OBJ 泉水之故]] 의 목적어다.",
-    "meaning": "샘물의 까닭을",
-    "background": "여기서는 ‘샘물의 까닭을’의 뜻으로 쓰였다.",
+    "lemma": "泉水",
+    "pinyin": "quán shuǐ",
+    "kr_reading": "샘 천, 물 수",
+    "syntax": "[NP [MOD 泉水] ] 를 꾸미는 관형어다.",
+    "meaning": "샘물의",
+    "background": "‘샘물의 까닭을’에 해당하는 구절의 한 성분이다.",
     "etymology": "泉: 샘에서 물이 솟는 모양이다. 水: 水는 흐르는 물줄기의 상형자이다.",
-    "simplified": "泉水之故"
+    "simplified": "泉水"
+   },
+   {
+    "g": "之故。",
+    "pos": "명사",
+    "lemma": "之故",
+    "pinyin": "zhī gù",
+    "kr_reading": "갈 지, 연고 고",
+    "syntax": "[VP  [OBJ 之故]] 의 목적어다.",
+    "meaning": "까닭",
+    "background": "‘샘물의 까닭을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 故: 古와 攴의 결합으로 ‘까닭’을 뜻하며, ‘옛, 이전의’의 뜻으로도 쓴다.",
+    "simplified": "之故"
    }
   ]
  },
@@ -18269,16 +18905,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
   "trans": "이 샘 말고도 또 세 샘이 있습니다.",
   "words": [
    {
-    "g": "此泉之外，",
+    "g": "此泉",
     "pos": "명사",
-    "lemma": "此泉之外",
-    "pinyin": "cǐ quán zhī wài",
-    "kr_reading": "이 차, 샘 천, 갈 지, 바깥 외",
-    "syntax": "[NP [HEAD 此泉之外]] 명사 성분이다.",
-    "meaning": "이 샘 밖에",
-    "background": "여기서는 ‘이 샘 밖에’의 뜻으로 쓰였다.",
+    "lemma": "此泉",
+    "pinyin": "cǐ quán",
+    "kr_reading": "이 차, 샘 천",
+    "syntax": "[NP [MOD 此泉] ] 를 꾸미는 관형어다.",
+    "meaning": "이 샘의",
+    "background": "‘이 샘 밖에’에 해당하는 구절의 한 성분이다.",
     "etymology": "此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 泉: 샘에서 물이 솟는 모양이다.",
-    "simplified": "此泉之外"
+    "simplified": "此泉"
+   },
+   {
+    "g": "之外，",
+    "pos": "명사",
+    "lemma": "之外",
+    "pinyin": "zhī wài",
+    "kr_reading": "갈 지, 바깥 외",
+    "syntax": "[NP [HEAD 之外]] 명사 성분이다.",
+    "meaning": "밖",
+    "background": "‘이 샘 밖에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 外: 《說文解字》(설문해자)는 夕(저녁)과 卜(점침)의 회의자로 저녁에 점을 치는 바깥·이례에서 '바깥'이 되었다고 본다.",
+    "simplified": "之外"
    },
    {
     "g": "又",
@@ -19127,16 +19775,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "往来"
    },
    {
-    "g": "餘者時辰，",
+    "g": "餘者",
     "pos": "명사",
-    "lemma": "餘者時辰",
-    "pinyin": "yú zhě shí chén",
-    "kr_reading": "남을 여, 놈 자, 때 시, 별 진",
-    "syntax": "[NP [ADV 餘者時辰]] 때를 나타내는 말이다.",
-    "meaning": "나머지 시각에는",
-    "background": "여기서는 ‘나머지 시각에는’의 뜻으로 쓰였다.",
+    "lemma": "餘者",
+    "pinyin": "yú zhě",
+    "kr_reading": "남을 여, 놈 자",
+    "syntax": "[NP [MOD 餘者] ] 를 꾸미는 관형어다.",
+    "meaning": "남은 때의",
+    "background": "‘나머지 시각에는’에 해당하는 구절의 한 성분이다.",
     "etymology": "餘: 食과 余의 결합으로 먹고 남음이다. 者: 者는 문언 명사화 허사로 《說文解字》(설문해자)에 '구별하는 말(別事詞)'로 풀이된다.",
-    "simplified": "余者时辰"
+    "simplified": "余者"
+   },
+   {
+    "g": "時辰，",
+    "pos": "명사",
+    "lemma": "時辰",
+    "pinyin": "shí chén",
+    "kr_reading": "때 시, 별 진",
+    "syntax": "[VP  [OBJ 時辰]] 의 목적어다.",
+    "meaning": "시각",
+    "background": "‘나머지 시각에는’에 해당하는 구절의 한 성분이다.",
+    "etymology": "時: 날 일(日)과 갈 지(之) 등이 결합한 형성자(形聲字)로, 시간의 흐름인 '때'를 뜻한다. 辰: 지지의 다섯째 글자다.",
+    "simplified": "时辰"
    },
    {
     "g": "皆",
@@ -20141,16 +20801,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
   "trans": "그 초암 뒤에 샘이 하나 있는데 이름을 안락천이라 합니다.",
   "words": [
    {
-    "g": "其草庵後",
+    "g": "其草",
     "pos": "명사",
-    "lemma": "其草庵後",
-    "pinyin": "qí cǎo ān hòu",
-    "kr_reading": "그 기, 풀 초, 암자 암, 뒤 후",
-    "syntax": "[NP [HEAD 其草庵後]] 명사 성분이다.",
-    "meaning": "그 초암 뒤에",
-    "background": "여기서는 ‘그 초암 뒤에’의 뜻으로 쓰였다.",
+    "lemma": "其草",
+    "pinyin": "qí cǎo",
+    "kr_reading": "그 기, 풀 초",
+    "syntax": "[NP [MOD 其草] ] 를 꾸미는 관형어다.",
+    "meaning": "그 초암",
+    "background": "‘그 초암 뒤에’에 해당하는 구절의 한 성분이다.",
     "etymology": "其: 대나무나 곡식을 까부르는 키의 모양을 본뜬 상형자로 보는 견해가 유력하다. 草: 艸를 뜻으로, 早를 소리로 한 글자로 풀이다.",
-    "simplified": "其草庵后"
+    "simplified": "其草"
+   },
+   {
+    "g": "庵後",
+    "pos": "명사",
+    "lemma": "庵後",
+    "pinyin": "ān hòu",
+    "kr_reading": "암자 암, 뒤 후",
+    "syntax": "[NP [HEAD 庵後]] 명사 성분이다.",
+    "meaning": "뒤",
+    "background": "‘그 초암 뒤에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "庵: 집 广과 奄 음이 결합해 작고 조촐한 초가를 뜻한다. 後: 길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다.",
+    "simplified": "庵后"
    },
    {
     "g": "有",
@@ -21071,16 +21743,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "开"
    },
    {
-    "g": "廟後石壁",
+    "g": "廟後",
     "pos": "명사",
-    "lemma": "廟後石壁",
-    "pinyin": "miào hòu shí bì",
-    "kr_reading": "사당 묘, 뒤 후, 돌 석, 벽 벽",
-    "syntax": "[VP  [OBJ 廟後石壁]] 의 목적어다.",
-    "meaning": "사당 뒤 돌벽을",
-    "background": "여기서는 ‘사당 뒤 돌벽을’의 뜻으로 쓰였다.",
+    "lemma": "廟後",
+    "pinyin": "miào hòu",
+    "kr_reading": "사당 묘, 뒤 후",
+    "syntax": "[NP [MOD 廟後] ] 를 꾸미는 관형어다.",
+    "meaning": "사당 뒤",
+    "background": "‘사당 뒤 돌벽을’에 해당하는 구절의 한 성분이다.",
     "etymology": "廟: 집(广)과 朝의 결합으로 조상의 신주를 모신 집이다. 後: 길을 뜻하는 요소와 발이 뒤처진 모습이 결합한 회의자로 보며, 걸음이 뒤에 처진다는 데서 '뒤, 나중'이라는 뜻이 나왔다.",
-    "simplified": "庙后石壁"
+    "simplified": "庙后"
+   },
+   {
+    "g": "石壁",
+    "pos": "명사",
+    "lemma": "石壁",
+    "pinyin": "shí bì",
+    "kr_reading": "돌 석, 벽 벽",
+    "syntax": "[NP [HEAD 石壁]] 명사 성분이다.",
+    "meaning": "석벽",
+    "background": "‘사당 뒤 돌벽을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "石: 벼랑 아래 돌덩이를 그린 글자다. 壁: 土를 뜻으로, 辟을 소리로 해 흙담과 보루를 뜻한다.",
+    "simplified": "石壁"
    },
    {
     "g": "而",
@@ -21275,16 +21959,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "备"
    },
    {
-    "g": "信香禮物，",
+    "g": "信香",
     "pos": "명사",
-    "lemma": "信香禮物",
-    "pinyin": "xìn xiāng lǐ wù",
-    "kr_reading": "믿을 신, 향기 향, 예도 례, 물건 물",
-    "syntax": "[VP  [OBJ 信香禮物]] 의 목적어다.",
-    "meaning": "향과 예물을",
-    "background": "여기서는 ‘향과 예물을’의 뜻으로 쓰였다.",
+    "lemma": "信香",
+    "pinyin": "xìn xiāng",
+    "kr_reading": "믿을 신, 향기 향",
+    "syntax": "[S [SUBJ 信香]] 주어다.",
+    "meaning": "믿음의 향",
+    "background": "‘향과 예물을’에 해당하는 구절의 한 성분이다.",
     "etymology": "信: 사람 인(亻)과 말씀 언(言)이 결합한 회의자이다. 香: 기장의 향기를 본뜬 글자다.",
-    "simplified": "信香礼物"
+    "simplified": "信香"
+   },
+   {
+    "g": "禮物，",
+    "pos": "명사",
+    "lemma": "禮物",
+    "pinyin": "lǐ wù",
+    "kr_reading": "예도 례, 물건 물",
+    "syntax": "[S [SUBJ 禮物]] 주어다.",
+    "meaning": "예물",
+    "background": "‘향과 예물을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "禮: 禮는 示(제단)와 豊(제기)의 회의·형성자로 제사 의례에서 예법·예우로 확장되었다. 物: 牛와 勿의 결합으로 얼룩소에서 ‘사물’이 되었다.",
+    "simplified": "礼物"
    },
    {
     "g": "引",
@@ -21449,16 +22145,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "入"
    },
    {
-    "g": "山谷小徑，",
-    "pos": "명사",
-    "lemma": "山谷小徑",
-    "pinyin": "shān gǔ xiǎo jìng",
-    "kr_reading": "메 산, 골 곡, 작을 소, 지름길 경",
-    "syntax": "[VP  [OBJ 山谷小徑]] 의 목적어다.",
-    "meaning": "산골짜기 오솔길에",
-    "background": "여기서는 ‘산골짜기 오솔길에’의 뜻으로 쓰였다.",
+    "g": "山谷",
+    "pos": "부사",
+    "lemma": "山谷",
+    "pinyin": "shān gǔ",
+    "kr_reading": "메 산, 골 곡",
+    "syntax": "[NP [MOD 山谷] ] 를 꾸미는 관형어다.",
+    "meaning": "산골",
+    "background": "‘산골짜기 오솔길에’에 해당하는 구절의 한 성분이다.",
     "etymology": "山: 봉우리 셋을 본뜬 상형자다. 谷: 골짜기 입구를 본뜬 글자다.",
-    "simplified": "山谷小径"
+    "simplified": "山谷"
+   },
+   {
+    "g": "小徑，",
+    "pos": "명사",
+    "lemma": "小徑",
+    "pinyin": "xiǎo jìng",
+    "kr_reading": "작을 소, 지름길 경",
+    "syntax": "[NP [HEAD 小徑]] 명사 성분이다.",
+    "meaning": "샛길",
+    "background": "‘산골짜기 오솔길에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "小: 작은 점 셋으로 작음을 나타냈다. 徑: 徑은 彳과 巠(성부)의 형성자이다.",
+    "simplified": "小径"
    },
    {
     "g": "約行",
@@ -21509,28 +22217,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "见"
    },
    {
-    "g": "長松大柏，",
+    "g": "長松",
     "pos": "명사",
-    "lemma": "長松大柏",
-    "pinyin": "zhǎng sōng dà bó",
-    "kr_reading": "어른 장, 소나무 송, 큰 대, 측백 백",
-    "syntax": "[VP  [OBJ 長松大柏]] 의 목적어다.",
-    "meaning": "키 큰 소나무와 큰 잣나무",
-    "background": "여기서는 ‘키 큰 소나무와 큰 잣나무’의 뜻으로 쓰였다.",
+    "lemma": "長松",
+    "pinyin": "zhǎng sōng",
+    "kr_reading": "어른 장, 소나무 송",
+    "syntax": "[S [SUBJ 長松]] 주어다.",
+    "meaning": "큰 솔과",
+    "background": "‘키 큰 소나무와 큰 잣나무’에 해당하는 구절의 한 성분이다.",
     "etymology": "長: 머리털이 긴 사람을 그린 글자다. 松: 木을 뜻으로, 公을 소리로 한 글자다.",
-    "simplified": "长松大柏"
+    "simplified": "长松"
    },
    {
-    "g": "茂竹奇花，",
+    "g": "大柏，",
     "pos": "명사",
-    "lemma": "茂竹奇花",
-    "pinyin": "mào zhú qí huā",
-    "kr_reading": "무성할 무, 대 죽, 기이할 기, 꽃 화",
-    "syntax": "[S [SUBJ 茂竹奇花]] 주어다.",
-    "meaning": "무성한 대와 기이한 꽃이",
-    "background": "여기서는 ‘무성한 대와 기이한 꽃이’의 뜻으로 쓰였다.",
+    "lemma": "大柏",
+    "pinyin": "dà bó",
+    "kr_reading": "큰 대, 측백 백",
+    "syntax": "[S [SUBJ 大柏]] 주어다.",
+    "meaning": "잣나무",
+    "background": "‘키 큰 소나무와 큰 잣나무’에 해당하는 구절의 한 성분이다.",
+    "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 柏: 木을 뜻으로, 白을 소리로 한 측백나무이며 지명에 쓴다.",
+    "simplified": "大柏"
+   },
+   {
+    "g": "茂竹",
+    "pos": "명사",
+    "lemma": "茂竹",
+    "pinyin": "mào zhú",
+    "kr_reading": "무성할 무, 대 죽",
+    "syntax": "[NP [HEAD 茂竹]] 명사 성분이다.",
+    "meaning": "무성한 대",
+    "background": "‘무성한 대와 기이한 꽃이’에 해당하는 구절의 한 성분이다.",
     "etymology": "茂: 艸를 뜻으로 해 우거지고 빼어남이다. 竹: 대나무 잎을 본뜬 글자다.",
-    "simplified": "茂竹奇花"
+    "simplified": "茂竹"
+   },
+   {
+    "g": "奇花，",
+    "pos": "명사",
+    "lemma": "奇花",
+    "pinyin": "qí huā",
+    "kr_reading": "기이할 기, 꽃 화",
+    "syntax": "[NP [HEAD 奇花]] 명사 성분이다.",
+    "meaning": "기이한 꽃",
+    "background": "‘무성한 대와 기이한 꽃이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "奇: 奇는 大와 可(소리)의 형성자로 《說文解字》(설문해자)에 '다르다·비범하다(異)'로 풀이된다. 花: 艸와 化의 결합으로 꽃이다.",
+    "simplified": "奇花"
    },
    {
     "g": "環繞",
@@ -21557,16 +22289,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "一庄"
    },
    {
-    "g": "蘺落之中，",
+    "g": "蘺落",
     "pos": "명사",
-    "lemma": "蘺落之中",
-    "pinyin": "lí luò zhī zhōng",
-    "kr_reading": "울타리 리, 천궁 리, 떨어질 락, 갈 지, 가운데 중",
-    "syntax": "[NP [HEAD 蘺落之中]] 명사 성분이다.",
-    "meaning": "울타리 안에",
-    "background": "여기서는 ‘울타리 안에’의 뜻으로 쓰였다.",
+    "lemma": "蘺落",
+    "pinyin": "lí luò",
+    "kr_reading": "울타리 리, 천궁 리, 떨어질 락",
+    "syntax": "[NP [MOD 蘺落] ] 를 꾸미는 관형어다.",
+    "meaning": "울타리",
+    "background": "‘울타리 안에’에 해당하는 구절의 한 성분이다.",
     "etymology": "蘺: 艹(풀)가 뜻을, 離(음)가 소리를 나타낸다. 落: 艸와 洛의 결합으로 잎이 떨어짐이다.",
-    "simplified": "篱落之中"
+    "simplified": "篱落"
+   },
+   {
+    "g": "之中，",
+    "pos": "명사",
+    "lemma": "之中",
+    "pinyin": "zhī zhōng",
+    "kr_reading": "갈 지, 가운데 중",
+    "syntax": "[NP [HEAD 之中]] 명사 성분이다.",
+    "meaning": "속",
+    "background": "‘울타리 안에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 中: 깃대나 표적의 가운데를 그린 글자다.",
+    "simplified": "之中"
    },
    {
     "g": "有",
@@ -21581,16 +22325,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "有"
    },
    {
-    "g": "數間茅屋，",
+    "g": "數間",
     "pos": "명사",
-    "lemma": "數間茅屋",
-    "pinyin": "shù jiān máo wū",
-    "kr_reading": "셈 수, 사이 간, 띠 모, 집 옥",
-    "syntax": "[VP  [OBJ 數間茅屋]] 의 목적어다.",
-    "meaning": "초가집 몇 칸이",
-    "background": "여기서는 ‘초가집 몇 칸이’의 뜻으로 쓰였다.",
+    "lemma": "數間",
+    "pinyin": "shù jiān",
+    "kr_reading": "셈 수, 사이 간",
+    "syntax": "[NP [MOD 數間] ] 를 꾸미는 관형어다.",
+    "meaning": "몇 칸",
+    "background": "‘초가집 몇 칸이’에 해당하는 구절의 한 성분이다.",
     "etymology": "數: 헤아림을 뜻하며 ‘몇’으로 쓴다. 間: 문(門) 틈으로 달빛(月)이 비치는 모양의 閒에서 나온 글자다.",
-    "simplified": "数间茅屋"
+    "simplified": "数间"
+   },
+   {
+    "g": "茅屋，",
+    "pos": "명사",
+    "lemma": "茅屋",
+    "pinyin": "máo wū",
+    "kr_reading": "띠 모, 집 옥",
+    "syntax": "[S [SUBJ 茅屋]] 주어다.",
+    "meaning": "띠집",
+    "background": "‘초가집 몇 칸이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "茅: 艸를 뜻으로, 矛를 소리로 한 띠풀이다. 屋: 지붕 아래 머무는 곳이다.",
+    "simplified": "茅屋"
    },
    {
     "g": "聞得",
@@ -21833,40 +22589,76 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "一人"
    },
    {
-    "g": "竹冠草履，",
+    "g": "竹冠",
     "pos": "동사",
-    "lemma": "竹冠草履",
-    "pinyin": "zhú guàn cǎo lǚ",
-    "kr_reading": "대 죽, 으뜸 관, 풀 초, 신 리",
-    "syntax": "[VP [V 竹冠草履]] 서술어다.",
-    "meaning": "대나무 관에 짚신을 신고",
-    "background": "여기서는 ‘대나무 관에 짚신을 신고’의 뜻으로 쓰였다.",
+    "lemma": "竹冠",
+    "pinyin": "zhú guàn",
+    "kr_reading": "대 죽, 으뜸 관",
+    "syntax": "[S [SUBJ 竹冠]] 주어다.",
+    "meaning": "대 갓과",
+    "background": "‘대나무 관에 짚신을 신고’에 해당하는 구절의 한 성분이다.",
     "etymology": "竹: 대나무 잎을 본뜬 글자다. 冠: 冠은 冖·元·寸의 회의자로 관을 씌우다에서 으뜸가다(guàn)로 분화되었다.",
-    "simplified": "竹冠草履"
+    "simplified": "竹冠"
    },
    {
-    "g": "白袍皂絛，",
-    "pos": "동사",
-    "lemma": "白袍皂絛",
-    "pinyin": "bái páo zào tāo",
-    "kr_reading": "흰 백, 도포 포, 검을 조, 끈 조",
-    "syntax": "[VP [V 白袍皂絛]] 서술어다.",
-    "meaning": "흰 도포에 검은 띠를 두르고",
-    "background": "여기서는 ‘흰 도포에 검은 띠를 두르고’의 뜻으로 쓰였다.",
+    "g": "草履，",
+    "pos": "명사",
+    "lemma": "草履",
+    "pinyin": "cǎo lǚ",
+    "kr_reading": "풀 초, 신 리",
+    "syntax": "[S [SUBJ 草履]] 주어다.",
+    "meaning": "짚신",
+    "background": "‘대나무 관에 짚신을 신고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "草: 艸를 뜻으로, 早를 소리로 한 글자로 풀이다. 履: 발에 신는 신발을 뜻한다.",
+    "simplified": "草履"
+   },
+   {
+    "g": "白袍",
+    "pos": "명사",
+    "lemma": "白袍",
+    "pinyin": "bái páo",
+    "kr_reading": "흰 백, 도포 포",
+    "syntax": "[NP [HEAD 白袍]] 명사 성분이다.",
+    "meaning": "흰 도포",
+    "background": "‘흰 도포에 검은 띠를 두르고’에 해당하는 구절의 한 성분이다.",
     "etymology": "白: ‘희다’의 글자며 ‘아뢰다’로도 쓴다. 袍: 衣를 뜻으로, 包를 소리로 한 긴 겉옷이다.",
-    "simplified": "白袍皂绦"
+    "simplified": "白袍"
    },
    {
-    "g": "碧眼黃髮，",
-    "pos": "동사",
-    "lemma": "碧眼黃髮",
-    "pinyin": "bì yǎn Huáng fà",
-    "kr_reading": "푸를 벽, 눈 안, 누를 황, 터럭 발",
-    "syntax": "[VP [V 碧眼黃髮]] 서술어다.",
-    "meaning": "푸른 눈에 누런 머리로",
-    "background": "여기서는 ‘푸른 눈에 누런 머리로’의 뜻으로 쓰였다.",
-    "etymology": "碧: 玉을 뜻으로 한 짙푸른 빛이다. 眼: 目과 艮의 결합으로 눈이다.",
-    "simplified": "碧眼黄发"
+    "g": "皂絛，",
+    "pos": "명사",
+    "lemma": "皂絛",
+    "pinyin": "zào tāo",
+    "kr_reading": "검을 조, 끈 조",
+    "syntax": "[NP [HEAD 皂絛]] 명사 성분이다.",
+    "meaning": "검은 띠",
+    "background": "‘흰 도포에 검은 띠를 두르고’에 해당하는 구절의 한 성분이다.",
+    "etymology": "皂: 도토리 모양에서 온 글자로 검은색을 뜻한다. 絛: 糸(실)이 뜻을, 條(음)의 생략형이 소리를 돕는다.",
+    "simplified": "皂绦"
+   },
+   {
+    "g": "碧眼",
+    "pos": "명사구",
+    "lemma": "碧眼",
+    "pinyin": "bì yǎn",
+    "kr_reading": "푸를 벽, 눈 안",
+    "syntax": "[NP [HEAD 碧眼]] 명사 성분이다.",
+    "meaning": "푸른 눈",
+    "background": "‘푸른 눈에 누런 머리로’에 해당하는 구절의 한 성분이다.",
+    "etymology": "碧은 玉·石·白(소리)의 형성자로 《說文解字》(설문해자)에 '아름다운 푸른 옥돌'이라 풀이된다. 眼은 目과 艮(소리)의 형성자이다.",
+    "simplified": "碧眼"
+   },
+   {
+    "g": "黃髮，",
+    "pos": "명사",
+    "lemma": "黃髮",
+    "pinyin": "Huáng fà",
+    "kr_reading": "누를 황, 터럭 발",
+    "syntax": "[NP [HEAD 黃髮]] 명사 성분이다.",
+    "meaning": "누런 머리",
+    "background": "‘푸른 눈에 누런 머리로’에 해당하는 구절의 한 성분이다.",
+    "etymology": "黃: 노란빛 패옥을 찬 사람 모양이라는 글자다. 髮: 머리털을 뜻하는 글자다.",
+    "simplified": "黄发"
    },
    {
     "g": "忻然",
@@ -22403,16 +23195,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "承"
    },
    {
-    "g": "嗣君聖旨，",
+    "g": "嗣君",
     "pos": "명사",
-    "lemma": "嗣君聖旨",
-    "pinyin": "sì jūn shèng zhǐ",
-    "kr_reading": "이을 사, 임금 군, 성인 성, 뜻 지",
-    "syntax": "[VP  [OBJ 嗣君聖旨]] 의 목적어다.",
-    "meaning": "뒤를 이은 임금의 성지를",
-    "background": "여기서는 ‘뒤를 이은 임금의 성지를’의 뜻으로 쓰였다.",
+    "lemma": "嗣君",
+    "pinyin": "sì jūn",
+    "kr_reading": "이을 사, 임금 군",
+    "syntax": "[NP [MOD 嗣君] ] 를 꾸미는 관형어다.",
+    "meaning": "새 임금의",
+    "background": "‘뒤를 이은 임금의 성지를’에 해당하는 구절의 한 성분이다.",
     "etymology": "嗣: 嗣는 冊(죽간)·口(말)·司(다스리다·성부)의 형성·회의자로 군주·제후의 뒤를 이어 통치함을 뜻한다. 君: 君은 尹(다스리는 손)과 口(명령)의 회의자로 《說文解字》(설문해자)에 '존귀한 이(尊)'라 풀이된다.",
-    "simplified": "嗣君圣旨"
+    "simplified": "嗣君"
+   },
+   {
+    "g": "聖旨，",
+    "pos": "명사",
+    "lemma": "聖旨",
+    "pinyin": "shèng zhǐ",
+    "kr_reading": "성인 성, 뜻 지",
+    "syntax": "[VP  [OBJ 聖旨]] 의 목적어다.",
+    "meaning": "성지",
+    "background": "‘뒤를 이은 임금의 성지를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "聖: 귀가 밝은 사람을 그린 데서 ‘성인’이 되었다. 旨: 맛있음을 뜻하다 ‘임금의 뜻’이 되었다.",
+    "simplified": "圣旨"
    },
    {
     "g": "領軍",
@@ -22817,16 +23621,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "以"
    },
    {
-    "g": "眾兵殘生。」",
-    "pos": "동사",
-    "lemma": "眾兵殘生",
-    "pinyin": "zhòng bīng cán shēng",
-    "kr_reading": "무리 중, 병사 병, 남을 잔, 날 생",
-    "syntax": "[VP [V 眾兵殘生]] 서술어다.",
-    "meaning": "군사들의 남은 목숨을 살려 주시오",
-    "background": "여기서는 ‘군사들의 남은 목숨을 살려 주시오’의 뜻으로 쓰였다.",
+    "g": "眾兵",
+    "pos": "명사",
+    "lemma": "眾兵",
+    "pinyin": "zhòng bīng",
+    "kr_reading": "무리 중, 병사 병",
+    "syntax": "[NP [MOD 眾兵] ] 를 꾸미는 관형어다.",
+    "meaning": "뭇 군사",
+    "background": "‘군사들의 남은 목숨을 살려 주시오’에 해당하는 구절의 한 성분이다.",
     "etymology": "眾: 眾(衆)은 세 사람이 모인 회의자로 《說文解字》(설문해자)에 '많다'로 풀이된다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
-    "simplified": "众兵残生"
+    "simplified": "众兵"
+   },
+   {
+    "g": "殘生。」",
+    "pos": "명사",
+    "lemma": "殘生",
+    "pinyin": "cán shēng",
+    "kr_reading": "남을 잔, 날 생",
+    "syntax": "[VP  [OBJ 殘生]] 의 목적어다.",
+    "meaning": "남은 목숨",
+    "background": "‘군사들의 남은 목숨을 살려 주시오’에 해당하는 구절의 한 성분이다.",
+    "etymology": "殘: 歹과 戔의 결합으로 해치고 남음이다. 生: 生은 초목 싹의 상형자이다.",
+    "simplified": "残生"
    }
   ]
  },
@@ -22883,16 +23699,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "老夫"
    },
    {
-    "g": "山野廢人，",
+    "g": "山野",
     "pos": "명사",
-    "lemma": "山野廢人",
-    "pinyin": "shān yě fèi rén",
-    "kr_reading": "메 산, 들 야, 폐할 폐, 사람 인",
-    "syntax": "[VP  [OBJ 山野廢人]] 의 목적어다.",
-    "meaning": "산야의 쓸모없는 사람인데",
-    "background": "여기서는 ‘산야의 쓸모없는 사람인데’의 뜻으로 쓰였다.",
+    "lemma": "山野",
+    "pinyin": "shān yě",
+    "kr_reading": "메 산, 들 야",
+    "syntax": "[NP [MOD 山野] ] 를 꾸미는 관형어다.",
+    "meaning": "산과 들의",
+    "background": "‘산야의 쓸모없는 사람인데’에 해당하는 구절의 한 성분이다.",
     "etymology": "山: 봉우리 셋을 본뜬 상형자다. 野: 里와 予의 결합으로 성 밖의 들을 뜻한다.",
-    "simplified": "山野废人"
+    "simplified": "山野"
+   },
+   {
+    "g": "廢人，",
+    "pos": "명사",
+    "lemma": "廢人",
+    "pinyin": "fèi rén",
+    "kr_reading": "폐할 폐, 사람 인",
+    "syntax": "[VP  [OBJ 廢人]] 의 목적어다.",
+    "meaning": "못 쓸 사람",
+    "background": "‘산야의 쓸모없는 사람인데’에 해당하는 구절의 한 성분이다.",
+    "etymology": "廢: 廢는 广(집)과 發(성부)의 형성자로 본뜻은 \"집이 무너져 버려지다\"에서 \"폐위하다\"로 확장되었다. 人: 人은 사람의 상형자이다.",
+    "simplified": "废人"
    },
    {
     "g": "何",
@@ -23105,16 +23933,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "等"
    },
    {
-    "g": "一起啞軍，",
-    "pos": "명사",
-    "lemma": "一起啞軍",
-    "pinyin": "yī qǐ yā jūn",
-    "kr_reading": "한 일, 일어날 기, 웃는 소리 액, 군사 군",
-    "syntax": "[VP  [OBJ 一起啞軍]] 의 목적어다.",
-    "meaning": "말 못 하는 군사 한 무리를",
-    "background": "여기서는 ‘말 못 하는 군사 한 무리를’의 뜻으로 쓰였다.",
+    "g": "一起",
+    "pos": "동사",
+    "lemma": "一起",
+    "pinyin": "yī qǐ",
+    "kr_reading": "한 일, 일어날 기",
+    "syntax": "[NP [MOD 一起] ] 를 꾸미는 관형어다.",
+    "meaning": "한 무리",
+    "background": "‘말 못 하는 군사 한 무리를’에 해당하는 구절의 한 성분이다.",
     "etymology": "一: 하나의 가로 선을 그어 수를 나타낸 지사자이다. 起: 달릴 주(走)와 몸 기(己)가 결합한 형성자이다.",
-    "simplified": "一起哑军"
+    "simplified": "一起"
+   },
+   {
+    "g": "啞軍，",
+    "pos": "명사",
+    "lemma": "啞軍",
+    "pinyin": "yā jūn",
+    "kr_reading": "웃는 소리 액, 군사 군",
+    "syntax": "[S [SUBJ 啞軍]] 주어다.",
+    "meaning": "벙어리 군사",
+    "background": "‘말 못 하는 군사 한 무리를’에 해당하는 구절의 한 성분이다.",
+    "etymology": "啞: 입 口와 亞 음이 결합해 소리 내어 웃는 모양을 나타낸다. 軍: 전차(車)로 둘러 진을 친 모양에서 ‘군대’를 뜻한다.",
+    "simplified": "哑军"
    },
    {
     "g": "來到",
@@ -23471,16 +24311,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "曰"
    },
    {
-    "g": "此間蠻洞",
+    "g": "此間",
     "pos": "명사",
-    "lemma": "此間蠻洞",
-    "pinyin": "cǐ jiān mán dòng",
-    "kr_reading": "이 차, 사이 간, 오랑캐 만, 골 동",
-    "syntax": "[NP [HEAD 此間蠻洞]] 명사 성분이다.",
-    "meaning": "이곳 오랑캐 동에는",
-    "background": "여기서는 ‘이곳 오랑캐 동에는’의 뜻으로 쓰였다.",
+    "lemma": "此間",
+    "pinyin": "cǐ jiān",
+    "kr_reading": "이 차, 사이 간",
+    "syntax": "[NP [MOD 此間] ] 를 꾸미는 관형어다.",
+    "meaning": "이곳의",
+    "background": "‘이곳 오랑캐 동에는’에 해당하는 구절의 한 성분이다.",
     "etymology": "此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다. 間: 문(門) 틈으로 달빛(月)이 비치는 모양의 閒에서 나온 글자다.",
-    "simplified": "此间蛮洞"
+    "simplified": "此间"
+   },
+   {
+    "g": "蠻洞",
+    "pos": "명사",
+    "lemma": "蠻洞",
+    "pinyin": "mán dòng",
+    "kr_reading": "오랑캐 만, 골 동",
+    "syntax": "[VP  [OBJ 蠻洞]] 의 목적어다.",
+    "meaning": "만동",
+    "background": "‘이곳 오랑캐 동에는’에 해당하는 구절의 한 성분이다.",
+    "etymology": "蠻: 虫을 뜻으로, 䜌을 소리로 한 남쪽 이민족이다. 洞: 水를 뜻으로, 同을 소리로 한 깊은 곳이다.",
+    "simplified": "蛮洞"
    },
    {
     "g": "多",
@@ -23495,16 +24347,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "多"
    },
    {
-    "g": "毒蛇惡蝎，",
+    "g": "毒蛇",
     "pos": "명사",
-    "lemma": "毒蛇惡蝎",
-    "pinyin": "dú shé è xiē",
-    "kr_reading": "독 독, 뱀 사, 악할 악, 전갈 갈",
-    "syntax": "[VP  [OBJ 毒蛇惡蝎]] 의 목적어다.",
-    "meaning": "독사와 사나운 전갈이",
-    "background": "여기서는 ‘독사와 사나운 전갈이’의 뜻으로 쓰였다.",
+    "lemma": "毒蛇",
+    "pinyin": "dú shé",
+    "kr_reading": "독 독, 뱀 사",
+    "syntax": "[S [SUBJ 毒蛇]] 주어다.",
+    "meaning": "독사와",
+    "background": "‘독사와 사나운 전갈이’에 해당하는 구절의 한 성분이다.",
     "etymology": "毒: 毒은 屮(풀)과 毒(두터울 독·성부)의 형성·회의자로 해로운 독초를 뜻한다. 蛇: 파충류를 뜻하는 형성자이다.",
-    "simplified": "毒蛇恶蝎"
+    "simplified": "毒蛇"
+   },
+   {
+    "g": "惡蝎，",
+    "pos": "명사",
+    "lemma": "惡蝎",
+    "pinyin": "è xiē",
+    "kr_reading": "악할 악, 전갈 갈",
+    "syntax": "[S [SUBJ 惡蝎]] 주어다.",
+    "meaning": "악한 전갈",
+    "background": "‘독사와 사나운 전갈이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "惡: 心을 뜻으로, 亞를 소리로 한 글자다. 蝎: 虫(벌레)이 뜻을, 曷(음)이 소리를 나타낸다.",
+    "simplified": "恶蝎"
    },
    {
     "g": "柳花",
@@ -23531,16 +24395,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "飘入"
    },
    {
-    "g": "溪泉之間，",
+    "g": "溪泉",
     "pos": "명사",
-    "lemma": "溪泉之間",
-    "pinyin": "xī quán zhī jiān",
-    "kr_reading": "시내 계, 샘 천, 갈 지, 사이 간",
-    "syntax": "[VP  [OBJ 溪泉之間]] 의 목적어다.",
-    "meaning": "시내와 샘 사이에",
-    "background": "여기서는 ‘시내와 샘 사이에’의 뜻으로 쓰였다.",
+    "lemma": "溪泉",
+    "pinyin": "xī quán",
+    "kr_reading": "시내 계, 샘 천",
+    "syntax": "[NP [MOD 溪泉] ] 를 꾸미는 관형어다.",
+    "meaning": "시내와 샘",
+    "background": "‘시내와 샘 사이에’에 해당하는 구절의 한 성분이다.",
     "etymology": "溪: 물 水와 奚 음이 결합해 산골 시내를 뜻한다. 泉: 샘에서 물이 솟는 모양이다.",
-    "simplified": "溪泉之间"
+    "simplified": "溪泉"
+   },
+   {
+    "g": "之間，",
+    "pos": "방위사",
+    "lemma": "之間",
+    "pinyin": "zhījiān",
+    "kr_reading": "갈 지, 사이 간",
+    "syntax": "[NP [HEAD 之間]] 명사 성분이다.",
+    "meaning": "사이",
+    "background": "‘시내와 샘 사이에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "間은 《說文解字》(설문해자)에서 門 틈 사이로 달(月→日)이 비치는 회의자로 틈·사이를 뜻한다. Baxter-Sagart는 *kˤre[n]을 재구한다.",
+    "simplified": "之间"
    },
    {
     "g": "水",
@@ -23867,16 +24743,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "求"
    },
    {
-    "g": "隱者姓名。",
+    "g": "隱者",
     "pos": "명사",
-    "lemma": "隱者姓名",
-    "pinyin": "yǐn zhě xìng míng",
-    "kr_reading": "숨을 은, 놈 자, 성 성, 이름 명",
-    "syntax": "[VP  [OBJ 隱者姓名]] 의 목적어다.",
-    "meaning": "은자의 성명을",
-    "background": "여기서는 ‘은자의 성명을’의 뜻으로 쓰였다.",
+    "lemma": "隱者",
+    "pinyin": "yǐn zhě",
+    "kr_reading": "숨을 은, 놈 자",
+    "syntax": "[NP [MOD 隱者] ] 를 꾸미는 관형어다.",
+    "meaning": "은자의",
+    "background": "‘은자의 성명을’에 해당하는 구절의 한 성분이다.",
     "etymology": "隱: 阜를 뜻으로 해 가려 숨김을 뜻한다. 者: 者는 문언 명사화 허사로 《說文解字》(설문해자)에 '구별하는 말(別事詞)'로 풀이된다.",
-    "simplified": "隐者姓名"
+    "simplified": "隐者"
+   },
+   {
+    "g": "姓名。",
+    "pos": "명사",
+    "lemma": "姓名",
+    "pinyin": "xìng míng",
+    "kr_reading": "성 성, 이름 명",
+    "syntax": "[VP  [OBJ 姓名]] 의 목적어다.",
+    "meaning": "성명",
+    "background": "‘은자의 성명을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "姓은 女(어머니)와 生(낳다)의 회의·형성자로 모계 씨족에서 유래했으며 《說文解字》(설문해자)에 '사람이 태어난 바'라 풀이된다.",
+    "simplified": "姓名"
    }
   ]
  },
@@ -24695,16 +25583,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "于"
    },
    {
-    "g": "丞相之前",
+    "g": "丞相",
     "pos": "명사",
-    "lemma": "丞相之前",
-    "pinyin": "chéng Xiàng zhī qián",
-    "kr_reading": "정승 승, 서로 상, 갈 지, 앞 전",
-    "syntax": "[PP  [NP 丞相之前]] 전치사 의 목적어다.",
-    "meaning": "승상의 앞",
-    "background": "여기서는 ‘승상의 앞’의 뜻으로 쓰였다.",
-    "etymology": "丞: 아래에서 두 손으로 떠받드는 모양이다. 相: 패국의 현 이름이다.",
-    "simplified": "丞相之前"
+    "lemma": "丞相",
+    "pinyin": "chéngxiàng",
+    "kr_reading": "정승 승, 도울 상",
+    "syntax": "[NP [MOD 丞相] ] 를 꾸미는 관형어다.",
+    "meaning": "승상의",
+    "background": "‘승상의 앞’에 해당하는 구절의 한 성분이다.",
+    "etymology": "丞은 아래에서 떠받들어 돕는 모양이고 相은 살피고 돕는다는 뜻이다. 진·한 이래 백관을 거느리는 최고 행정관의 이름이 되었다.",
+    "simplified": "丞相"
+   },
+   {
+    "g": "之前",
+    "pos": "명사",
+    "lemma": "之前",
+    "pinyin": "zhī qián",
+    "kr_reading": "갈 지, 앞 전",
+    "syntax": "[NP [HEAD 之前]] 명사 성분이다.",
+    "meaning": "앞",
+    "background": "‘승상의 앞’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 前: 발(止)이 배(舟) 위에 있는 모양에서 나아감을 뜻했고 ‘앞’이 되었다.",
+    "simplified": "之前"
    },
    {
     "g": "請罪。」",
@@ -25643,16 +26543,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "回到"
    },
    {
-    "g": "大寨之中，",
+    "g": "大寨",
     "pos": "명사",
-    "lemma": "大寨之中",
-    "pinyin": "dà zhài zhī zhōng",
-    "kr_reading": "큰 대, 목책 채, 갈 지, 가운데 중",
-    "syntax": "[VP  [OBJ 大寨之中]] 의 목적어다.",
-    "meaning": "큰 진채 안에",
-    "background": "여기서는 ‘큰 진채 안에’의 뜻으로 쓰였다.",
+    "lemma": "大寨",
+    "pinyin": "dà zhài",
+    "kr_reading": "큰 대, 목책 채",
+    "syntax": "[NP [MOD 大寨] ] 를 꾸미는 관형어다.",
+    "meaning": "큰 진",
+    "background": "‘큰 진채 안에’에 해당하는 구절의 한 성분이다.",
     "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 寨: 목책을 두른 진영이다.",
-    "simplified": "大寨之中"
+    "simplified": "大寨"
+   },
+   {
+    "g": "之中，",
+    "pos": "명사",
+    "lemma": "之中",
+    "pinyin": "zhī zhōng",
+    "kr_reading": "갈 지, 가운데 중",
+    "syntax": "[NP [HEAD 之中]] 명사 성분이다.",
+    "meaning": "속",
+    "background": "‘큰 진채 안에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 中: 깃대나 표적의 가운데를 그린 글자다.",
+    "simplified": "之中"
    },
    {
     "g": "令",
@@ -25955,16 +26867,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "仰承"
    },
    {
-    "g": "大漢之福，",
-    "pos": "명사",
-    "lemma": "大漢之福",
-    "pinyin": "dà hàn zhī fú",
-    "kr_reading": "큰 대, 한수 한, 갈 지, 복 복",
-    "syntax": "[VP  [OBJ 大漢之福]] 의 목적어다.",
-    "meaning": "대한의 복을",
-    "background": "여기서는 ‘대한의 복을’의 뜻으로 쓰였다.",
+    "g": "大漢",
+    "pos": "고유명사",
+    "lemma": "大漢",
+    "pinyin": "dà hàn",
+    "kr_reading": "큰 대, 한수 한",
+    "syntax": "[NP [MOD 大漢] ] 를 꾸미는 관형어다.",
+    "meaning": "대한의",
+    "background": "‘대한의 복을’에 해당하는 구절의 한 성분이다.",
     "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 漢: 본래 지금의 산시(陝西)를 흐르는 한수(漢水)라는 강 이름이었으며, 유방이 그 유역인 한중(漢中)에 봉해진 데서 나라 이름으로 쓰이게 되었다.",
-    "simplified": "大汉之福"
+    "simplified": "大汉"
+   },
+   {
+    "g": "之福，",
+    "pos": "명사",
+    "lemma": "之福",
+    "pinyin": "zhī fú",
+    "kr_reading": "갈 지, 복 복",
+    "syntax": "[VP  [OBJ 之福]] 의 목적어다.",
+    "meaning": "복",
+    "background": "‘대한의 복을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 福: 示를 뜻으로, 畐을 소리로 해 복을 줌이다.",
+    "simplified": "之福"
    },
    {
     "g": "受命",
@@ -26339,16 +27263,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "得"
    },
    {
-    "g": "滿井甘泉。",
-    "pos": "명사",
-    "lemma": "滿井甘泉",
-    "pinyin": "mǎn jǐng gān quán",
-    "kr_reading": "찰 만, 우물 정, 달 감, 샘 천",
-    "syntax": "[VP  [OBJ 滿井甘泉]] 의 목적어다.",
-    "meaning": "우물 가득 단 샘물을",
-    "background": "여기서는 ‘우물 가득 단 샘물을’의 뜻으로 쓰였다.",
+    "g": "滿井",
+    "pos": "동사",
+    "lemma": "滿井",
+    "pinyin": "mǎn jǐng",
+    "kr_reading": "찰 만, 우물 정",
+    "syntax": "[VP [V 滿井]] 서술어다.",
+    "meaning": "우물 가득",
+    "background": "‘우물 가득 단 샘물을’에 해당하는 구절의 한 성분이다.",
     "etymology": "滿: 水를 뜻으로 해 그릇에 물이 가득 참을 뜻한다. 井: 우물틀 모양의 글자다.",
-    "simplified": "满井甘泉"
+    "simplified": "满井"
+   },
+   {
+    "g": "甘泉。",
+    "pos": "명사",
+    "lemma": "甘泉",
+    "pinyin": "gān quán",
+    "kr_reading": "달 감, 샘 천",
+    "syntax": "[VP  [OBJ 甘泉]] 의 목적어다.",
+    "meaning": "단 샘물",
+    "background": "‘우물 가득 단 샘물을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "甘: 甘은 입(口) 안에 단 음식(一)을 머금은 지사자이다. 泉: 샘에서 물이 솟는 모양이다.",
+    "simplified": "甘泉"
    }
   ]
  },
@@ -26861,16 +27797,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "不染"
    },
    {
-    "g": "瘴疫之氣，",
+    "g": "瘴疫",
     "pos": "명사",
-    "lemma": "瘴疫之氣",
-    "pinyin": "zhàng yì zhī qì",
-    "kr_reading": "장기 장, 전염병 역, 갈 지, 기운 기",
-    "syntax": "[VP  [OBJ 瘴疫之氣]] 의 목적어다.",
-    "meaning": "독기와 역병의 기운에",
-    "background": "여기서는 ‘독기와 역병의 기운에’의 뜻으로 쓰였다.",
+    "lemma": "瘴疫",
+    "pinyin": "zhàng yì",
+    "kr_reading": "장기 장, 전염병 역",
+    "syntax": "[NP [MOD 瘴疫] ] 를 꾸미는 관형어다.",
+    "meaning": "장독의",
+    "background": "‘독기와 역병의 기운에’에 해당하는 구절의 한 성분이다.",
     "etymology": "瘴: 疒을 뜻으로, 章을 소리로 해 습하고 더운 땅의 독기다. 疫: 疒을 뜻으로 한 돌림병이다.",
-    "simplified": "瘴疫之气"
+    "simplified": "瘴疫"
+   },
+   {
+    "g": "之氣，",
+    "pos": "명사",
+    "lemma": "之氣",
+    "pinyin": "zhī qì",
+    "kr_reading": "갈 지, 기운 기",
+    "syntax": "[VP  [OBJ 之氣]] 의 목적어다.",
+    "meaning": "기운",
+    "background": "‘독기와 역병의 기운에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 氣: 본래 손님에게 보내는 곡식(米)을 뜻했고, 气(구름 기운)를 대신해 ‘기운’을 나타내게 되었다.",
+    "simplified": "之气"
    },
    {
     "g": "又",
@@ -26897,16 +27845,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "无"
    },
    {
-    "g": "枯渴之患，",
-    "pos": "명사",
-    "lemma": "枯渴之患",
-    "pinyin": "kū kě zhī huàn",
-    "kr_reading": "마를 고, 목마를 갈, 갈 지, 근심 환",
-    "syntax": "[VP  [OBJ 枯渴之患]] 의 목적어다.",
-    "meaning": "목마를 근심이",
-    "background": "여기서는 ‘목마를 근심이’의 뜻으로 쓰였다.",
+    "g": "枯渴",
+    "pos": "동사",
+    "lemma": "枯渴",
+    "pinyin": "kū kě",
+    "kr_reading": "마를 고, 목마를 갈",
+    "syntax": "[NP [MOD 枯渴] ] 를 꾸미는 관형어다.",
+    "meaning": "목마름의",
+    "background": "‘목마를 근심이’에 해당하는 구절의 한 성분이다.",
     "etymology": "枯: 木을 뜻으로, 古를 소리로 해 나무가 말라 죽음이다. 渴: 물 氵와 曷 음이 결합해 목마름을 뜻한다.",
-    "simplified": "枯渴之患"
+    "simplified": "枯渴"
+   },
+   {
+    "g": "之患，",
+    "pos": "명사",
+    "lemma": "之患",
+    "pinyin": "zhī huàn",
+    "kr_reading": "갈 지, 근심 환",
+    "syntax": "[VP  [OBJ 之患]] 의 목적어다.",
+    "meaning": "근심",
+    "background": "‘목마를 근심이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 患: 心을 뜻으로, 串을 소리로 한 글자로 ‘근심함’을 뜻한다.",
+    "simplified": "之患"
    },
    {
     "g": "諸泉",
@@ -27113,16 +28073,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "无事"
    },
    {
-    "g": "大桶小擔，",
-    "pos": "부사",
-    "lemma": "大桶小擔",
-    "pinyin": "dà tǒng xiǎo dān",
-    "kr_reading": "큰 대, 통 통, 작을 소, 멜 담",
-    "syntax": "[VP [ADV 大桶小擔] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "큰 통과 작은 멜대로",
-    "background": "여기서는 ‘큰 통과 작은 멜대로’의 뜻으로 쓰였다.",
+    "g": "大桶",
+    "pos": "명사",
+    "lemma": "大桶",
+    "pinyin": "dà tǒng",
+    "kr_reading": "큰 대, 통 통",
+    "syntax": "[NP [HEAD 大桶]] 명사 성분이다.",
+    "meaning": "큰 통",
+    "background": "‘큰 통과 작은 멜대로’에 해당하는 구절의 한 성분이다.",
     "etymology": "大: 두 팔을 벌리고 선 사람을 본뜬 글자다. 桶: 木과 甬의 결합으로 나무통이다.",
-    "simplified": "大桶小担"
+    "simplified": "大桶"
+   },
+   {
+    "g": "小擔，",
+    "pos": "명사",
+    "lemma": "小擔",
+    "pinyin": "xiǎo dān",
+    "kr_reading": "작을 소, 멜 담",
+    "syntax": "[NP [HEAD 小擔]] 명사 성분이다.",
+    "meaning": "작은 짐",
+    "background": "‘큰 통과 작은 멜대로’에 해당하는 구절의 한 성분이다.",
+    "etymology": "小: 작은 점 셋으로 작음을 나타냈다. 擔: 手를 뜻으로 해 어깨에 멤이다.",
+    "simplified": "小担"
    },
    {
     "g": "搬運",
@@ -28259,16 +29231,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "有"
    },
    {
-    "g": "精兵三萬，",
+    "g": "精兵",
     "pos": "명사",
-    "lemma": "精兵三萬",
-    "pinyin": "jīng bīng sān wàn",
-    "kr_reading": "정밀할 정, 병사 병, 석 삼, 일만 만",
-    "syntax": "[VP  [OBJ 精兵三萬]] 의 목적어다.",
-    "meaning": "정병 삼만이",
-    "background": "여기서는 ‘정병 삼만이’의 뜻으로 쓰였다.",
-    "etymology": "精: 精은 米와 青(성부)의 형성자로 잘 찧은 쌀에서 정예로 확장되었다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
-    "simplified": "精兵三万"
+    "lemma": "精兵",
+    "pinyin": "jīng bīng",
+    "kr_reading": "정할 정, 군사 병",
+    "syntax": "[NP [MOD 精兵] ] 를 꾸미는 관형어다.",
+    "meaning": "정예병",
+    "background": "‘정병 삼만이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "精은 米와 青(소리)의 형성자로 《說文解字》(설문해자)에 '고운 쌀·정예'로 풀이된다.",
+    "simplified": "精兵"
+   },
+   {
+    "g": "三萬，",
+    "pos": "수량사",
+    "lemma": "三萬",
+    "pinyin": "sānwàn",
+    "kr_reading": "석 삼, 일만 만",
+    "syntax": "[S [SUBJ 三萬]] 주어다.",
+    "meaning": "삼만",
+    "background": "‘정병 삼만이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "三과 萬의 수량구로 《廣韻》(광운) 평성 談운과 거성 願운에 속한다. Baxter-Sagart는 三을 *s.rum으로 재구한다.",
+    "simplified": "三万"
    },
    {
     "g": "皆",
@@ -28367,16 +29351,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "敌"
    },
    {
-    "g": "蜀兵百萬；",
-    "pos": "명사",
-    "lemma": "蜀兵百萬",
-    "pinyin": "Shǔ bīng bǎi wàn",
-    "kr_reading": "나라 촉, 병사 병, 일백 백, 일만 만",
-    "syntax": "[VP  [OBJ 蜀兵百萬]] 의 목적어다.",
-    "meaning": "촉의 군사 백만을",
-    "background": "여기서는 ‘촉의 군사 백만을’의 뜻으로 쓰였다.",
+    "g": "蜀兵",
+    "pos": "고유명사",
+    "lemma": "蜀兵",
+    "pinyin": "Shǔ bīng",
+    "kr_reading": "나라 촉, 병사 병",
+    "syntax": "[NP [MOD 蜀兵] ] 를 꾸미는 관형어다.",
+    "meaning": "촉병",
+    "background": "‘촉의 군사 백만을’에 해당하는 구절의 한 성분이다.",
     "etymology": "蜀: 눈이 큰 벌레를 그린 글자로 사천 지방의 이름이 되었다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
-    "simplified": "蜀兵百万"
+    "simplified": "蜀兵"
+   },
+   {
+    "g": "百萬；",
+    "pos": "수량사",
+    "lemma": "百萬",
+    "pinyin": "bǎiwàn",
+    "kr_reading": "일백 백, 일만 만",
+    "syntax": "[S [SUBJ 百萬]] 주어다.",
+    "meaning": "백만",
+    "background": "‘촉의 군사 백만을’에 해당하는 구절의 한 성분이다.",
+    "etymology": "百은 一과 白의 형성자, 萬은 《說文解字》(설문해자)에서 전갈 상형에서 만(10,000)의 수사로 가차되었다. Baxter-Sagart는 百을 *pˤrak, 萬을 *C.ma[n]-s로 재구한다.",
+    "simplified": "百万"
    },
    {
     "g": "我",
@@ -28559,16 +29555,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "皆"
    },
    {
-    "g": "彪軀虎體，",
+    "g": "彪軀",
     "pos": "명사",
-    "lemma": "彪軀虎體",
-    "pinyin": "biāo qū hǔ tǐ",
-    "kr_reading": "범 표, 몸 구, 범 호, 몸 체",
-    "syntax": "[VP  [OBJ 彪軀虎體]] 의 목적어다.",
-    "meaning": "표범 같은 몸에 범 같은 체구로",
-    "background": "여기서는 ‘표범 같은 몸에 범 같은 체구로’의 뜻으로 쓰였다.",
+    "lemma": "彪軀",
+    "pinyin": "biāo qū",
+    "kr_reading": "범 표, 몸 구",
+    "syntax": "[NP [HEAD 彪軀]] 명사 성분이다.",
+    "meaning": "표범 몸",
+    "background": "‘표범 같은 몸에 범 같은 체구로’에 해당하는 구절의 한 성분이다.",
     "etymology": "彪: 虎와 彡의 결합으로 범의 무늬며, 군대를 세는 말로도 쓴다. 軀: 身을 뜻으로 한 몸이다.",
-    "simplified": "彪躯虎体"
+    "simplified": "彪躯"
+   },
+   {
+    "g": "虎體，",
+    "pos": "명사",
+    "lemma": "虎體",
+    "pinyin": "hǔ tǐ",
+    "kr_reading": "범 호, 몸 체",
+    "syntax": "[NP [HEAD 虎體]] 명사 성분이다.",
+    "meaning": "범 몸집",
+    "background": "‘표범 같은 몸에 범 같은 체구로’에 해당하는 구절의 한 성분이다.",
+    "etymology": "虎: 虎는 호랑이의 상형자이다. 體: 骨을 뜻으로, 豊을 소리로 한 글자로 온몸의 각 부분을 뜻한다.",
+    "simplified": "虎体"
    },
    {
     "g": "威風",
@@ -28943,16 +29951,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "须臾"
    },
    {
-    "g": "數十蠻姑，",
-    "pos": "명사",
-    "lemma": "數十蠻姑",
-    "pinyin": "shù shí mán gū",
-    "kr_reading": "셈 수, 열 십, 오랑캐 만, 시어머니 고",
-    "syntax": "[S [SUBJ 數十蠻姑]] 주어다.",
-    "meaning": "오랑캐 여인 수십 명이",
-    "background": "여기서는 ‘오랑캐 여인 수십 명이’의 뜻으로 쓰였다.",
+    "g": "數十",
+    "pos": "수량사",
+    "lemma": "數十",
+    "pinyin": "shù shí",
+    "kr_reading": "셈 수, 열 십",
+    "syntax": "[NP [MOD 數十] ] 를 꾸미는 관형어다.",
+    "meaning": "수십 명",
+    "background": "‘오랑캐 여인 수십 명이’에 해당하는 구절의 한 성분이다.",
     "etymology": "數: 헤아림을 뜻하며 ‘몇’으로 쓴다. 十: 세로획에 점을 더한 옛 자형에서 ‘열’을 나타냈다.",
-    "simplified": "数十蛮姑"
+    "simplified": "数十"
+   },
+   {
+    "g": "蠻姑，",
+    "pos": "명사",
+    "lemma": "蠻姑",
+    "pinyin": "mán gū",
+    "kr_reading": "오랑캐 만, 시어머니 고",
+    "syntax": "[S [SUBJ 蠻姑]] 주어다.",
+    "meaning": "만녀",
+    "background": "‘오랑캐 여인 수십 명이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "蠻: 虫을 뜻으로, 䜌을 소리로 한 남쪽 이민족이다. 姑: ‘시어머니’의 글자를 ‘우선’의 뜻에 빌려 쓴다.",
+    "simplified": "蛮姑"
    },
    {
     "g": "皆",
@@ -29717,16 +30737,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "是"
    },
    {
-    "g": "各洞之主，",
+    "g": "各洞",
     "pos": "명사",
-    "lemma": "各洞之主",
-    "pinyin": "gè dòng zhī zhǔ",
-    "kr_reading": "각각 각, 골 동, 갈 지, 임금 주",
-    "syntax": "[VP  [OBJ 各洞之主]] 의 목적어다.",
-    "meaning": "각 동의 주인",
-    "background": "여기서는 ‘각 동의 주인’의 뜻으로 쓰였다.",
+    "lemma": "各洞",
+    "pinyin": "gè dòng",
+    "kr_reading": "각각 각, 골 동",
+    "syntax": "[NP [MOD 各洞] ] 를 꾸미는 관형어다.",
+    "meaning": "각 동의",
+    "background": "‘각 동의 주인’에 해당하는 구절의 한 성분이다.",
     "etymology": "各: 各은 夂(발)와 口(입·집)의 회의자로 본래 '이르다'였으나 분배 대명사·부사 '각각'으로 가차되었다. 洞: 水를 뜻으로, 同을 소리로 한 깊은 곳이다.",
-    "simplified": "各洞之主"
+    "simplified": "各洞"
+   },
+   {
+    "g": "之主，",
+    "pos": "명사",
+    "lemma": "之主",
+    "pinyin": "zhī zhǔ",
+    "kr_reading": "갈 지, 임금 주",
+    "syntax": "[VP  [OBJ 之主]] 의 목적어다.",
+    "meaning": "주인",
+    "background": "‘각 동의 주인’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 主: 主는 등잔불 심지의 상형자에서 주인·군주로 확장되었다.",
+    "simplified": "之主"
    },
    {
     "g": "往日",
@@ -29891,16 +30923,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "诸葛丞相活命之恩"
    },
    {
-    "g": "無可以報。",
-    "pos": "동사",
-    "lemma": "無可以報",
-    "pinyin": "wú kě yǐ bào",
-    "kr_reading": "없을 무, 옳을 가, 써 이, 알릴 보",
-    "syntax": "[VP [V 無可以報]] 서술어다.",
-    "meaning": "갚을 길이 없었소",
-    "background": "여기서는 ‘갚을 길이 없었소’의 뜻으로 쓰였다.",
+    "g": "無可",
+    "pos": "부사",
+    "lemma": "無可",
+    "pinyin": "wú kě",
+    "kr_reading": "없을 무, 옳을 가",
+    "syntax": "[VP  [OBJ 無可]] 의 목적어다.",
+    "meaning": "갚을 길",
+    "background": "‘갚을 길이 없었소’에 해당하는 구절의 한 성분이다.",
     "etymology": "無: 無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 可: 可는 口와 丂의 형성자이다.",
-    "simplified": "无可以报"
+    "simplified": "无可"
+   },
+   {
+    "g": "以報。",
+    "pos": "동사",
+    "lemma": "以報",
+    "pinyin": "yǐ bào",
+    "kr_reading": "써 이, 알릴 보",
+    "syntax": "[VP [V 以報]] 서술어다.",
+    "meaning": "없다",
+    "background": "‘갚을 길이 없었소’에 해당하는 구절의 한 성분이다.",
+    "etymology": "以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다. 報: 報는 幸과 𠬝의 회의자로 '답하다·알리다'로 널리 쓰인다.",
+    "simplified": "以报"
    }
   ]
  },
@@ -29999,16 +31043,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "于是"
    },
    {
-    "g": "各洞蠻兵，",
+    "g": "各洞",
     "pos": "명사",
-    "lemma": "各洞蠻兵",
-    "pinyin": "gè dòng mán bīng",
-    "kr_reading": "각각 각, 골 동, 오랑캐 만, 병사 병",
-    "syntax": "[S [SUBJ 各洞蠻兵]] 주어다.",
-    "meaning": "각 동의 오랑캐 군사가",
-    "background": "여기서는 ‘각 동의 오랑캐 군사가’의 뜻으로 쓰였다.",
+    "lemma": "各洞",
+    "pinyin": "gè dòng",
+    "kr_reading": "각각 각, 골 동",
+    "syntax": "[NP [MOD 各洞] ] 를 꾸미는 관형어다.",
+    "meaning": "각 동의",
+    "background": "‘각 동의 오랑캐 군사가’에 해당하는 구절의 한 성분이다.",
     "etymology": "各: 各은 夂(발)와 口(입·집)의 회의자로 본래 '이르다'였으나 분배 대명사·부사 '각각'으로 가차되었다. 洞: 水를 뜻으로, 同을 소리로 한 깊은 곳이다.",
-    "simplified": "各洞蛮兵"
+    "simplified": "各洞"
+   },
+   {
+    "g": "蠻兵，",
+    "pos": "명사",
+    "lemma": "蠻兵",
+    "pinyin": "mán bīng",
+    "kr_reading": "오랑캐 만, 병사 병",
+    "syntax": "[VP  [OBJ 蠻兵]] 의 목적어다.",
+    "meaning": "만병",
+    "background": "‘각 동의 오랑캐 군사가’에 해당하는 구절의 한 성분이다.",
+    "etymology": "蠻: 虫을 뜻으로, 䜌을 소리로 한 남쪽 이민족이다. 兵: 兵은 두 손(廾)으로 도끼(斤)를 잡은 회의자로 무기에서 군사로 확장되었다.",
+    "simplified": "蛮兵"
    },
    {
     "g": "皆",
@@ -30125,16 +31181,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "赴"
    },
    {
-    "g": "孔明寨來。",
+    "g": "孔明",
+    "pos": "고유명사",
+    "lemma": "孔明",
+    "pinyin": "Kǒngmíng",
+    "kr_reading": "구멍 공, 밝을 명",
+    "syntax": "[VP  [OBJ 孔明]] 의 목적어다.",
+    "meaning": "공명의 진",
+    "background": "‘공명의 진채로 왔다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "孔은 《說文解字》(설문해자)에서 乙과 子의 합자로 통달·매우를 뜻하고 明은 囧(창문)과 月의 회의자다. 《廣韻》(광운)에서 孔은 상성 董운, 明은 평성 庚운에 배속된다.",
+    "simplified": "孔明"
+   },
+   {
+    "g": "寨來。",
     "pos": "동사",
-    "lemma": "孔明寨來",
-    "pinyin": "Kǒng míng zhài lái",
-    "kr_reading": "구멍 공, 밝을 명, 목책 채, 올 래",
-    "syntax": "[VP [V 孔明寨來]] 서술어다.",
-    "meaning": "공명의 진채로 왔다",
-    "background": "여기서는 ‘공명의 진채로 왔다’의 뜻으로 쓰였다.",
-    "etymology": "孔: 성씨다. 明: 日(또는 창문)과 月을 합쳐 밝음을 나타낸다.",
-    "simplified": "孔明寨来"
+    "lemma": "寨來",
+    "pinyin": "zhài lái",
+    "kr_reading": "목책 채, 올 래",
+    "syntax": "[VP [V 寨來]] 서술어다.",
+    "meaning": "온다",
+    "background": "‘공명의 진채로 왔다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "寨: 목책을 두른 진영이다. 來: 來는 보리 이삭의 상형자에서 '오다'로 가차되었으며 Baxter-Sagart 상고음 *mə.rˤək으로 재구된다.",
+    "simplified": "寨来"
    }
   ]
  },
@@ -30305,16 +31373,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "感"
    },
    {
-    "g": "丞相恩德，",
+    "g": "丞相",
     "pos": "명사",
-    "lemma": "丞相恩德",
-    "pinyin": "chéng Xiàng ēn dé",
-    "kr_reading": "정승 승, 서로 상, 은혜 은, 큰 덕",
-    "syntax": "[VP  [OBJ 丞相恩德]] 의 목적어다.",
-    "meaning": "승상의 은덕에",
-    "background": "여기서는 ‘승상의 은덕에’의 뜻으로 쓰였다.",
-    "etymology": "丞: 아래에서 두 손으로 떠받드는 모양이다. 相: 패국의 현 이름이다.",
-    "simplified": "丞相恩德"
+    "lemma": "丞相",
+    "pinyin": "chéngxiàng",
+    "kr_reading": "정승 승, 도울 상",
+    "syntax": "[NP [MOD 丞相] ] 를 꾸미는 관형어다.",
+    "meaning": "승상의",
+    "background": "‘승상의 은덕에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "丞은 아래에서 떠받들어 돕는 모양이고 相은 살피고 돕는다는 뜻이다. 진·한 이래 백관을 거느리는 최고 행정관의 이름이 되었다.",
+    "simplified": "丞相"
+   },
+   {
+    "g": "恩德，",
+    "pos": "명사",
+    "lemma": "恩德",
+    "pinyin": "ēn dé",
+    "kr_reading": "은혜 은, 큰 덕",
+    "syntax": "[VP  [OBJ 恩德]] 의 목적어다.",
+    "meaning": "은덕",
+    "background": "‘승상의 은덕에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "恩: 恩은 心(마음)과 因(성부)의 형성자로 마음에서 우러나는 정과 은혜를 뜻한다. 德: 조금 걸을 척(彳)과 곧을 직(直), 마음 심(心)이 결합한 회의자이다.",
+    "simplified": "恩德"
    },
    {
     "g": "故",
@@ -30683,16 +31763,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "残害"
    },
    {
-    "g": "以致如此。",
+    "g": "以致",
     "pos": "동사",
-    "lemma": "以致如此",
-    "pinyin": "yǐ zhì rú cǐ",
-    "kr_reading": "써 이, 이를 치, 같을 여, 이 차",
-    "syntax": "[VP [V 以致如此]] 서술어다.",
-    "meaning": "이 지경에 이른 것이다",
-    "background": "여기서는 ‘이 지경에 이른 것이다’의 뜻으로 쓰였다.",
-    "etymology": "以: 以는 쟁기 상형에서 도구·대상 표지 개사로 문법화되었으며 《說文解字》(설문해자)에 '쓰다(用)'로 풀이된다. 致: 이를 지(至)와 뒤쳐져 갈 치(夂)가 결합한 회의자이다.",
-    "simplified": "以致如此"
+    "lemma": "以致",
+    "pinyin": "yǐ zhì",
+    "kr_reading": "써 이, 이를 치",
+    "syntax": "[VP [V 以致]] 서술어다.",
+    "meaning": "이에 이름",
+    "background": "‘이 지경에 이른 것이다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "以(이로써)와 致(이르게 하다)가 결합해 결과 접속사로 굳어졌다.",
+    "simplified": "以致"
+   },
+   {
+    "g": "如此。",
+    "pos": "부사",
+    "lemma": "如此",
+    "pinyin": "rú cǐ",
+    "kr_reading": "같을 여, 이 차",
+    "syntax": "[VP [ADV 如此] ] 서술어를 꾸미는 부사어다.",
+    "meaning": "이같이",
+    "background": "‘이 지경에 이른 것이다’에 해당하는 구절의 한 성분이다.",
+    "etymology": "如는 女와 口의 회의자이고 此는 止와 匕의 회의자이다. 《說文解字》(설문해자)에 如는 따름, 此는 이곳·이것으로 풀이된다.",
+    "simplified": "如此"
    }
   ]
  },
@@ -30839,16 +31931,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "入"
    },
    {
-    "g": "無水之地，",
-    "pos": "명사",
-    "lemma": "無水之地",
-    "pinyin": "wú shuǐ zhī dì",
-    "kr_reading": "없을 무, 물 수, 갈 지, 땅 지",
-    "syntax": "[VP  [OBJ 無水之地]] 의 목적어다.",
-    "meaning": "물 없는 땅에",
-    "background": "여기서는 ‘물 없는 땅에’의 뜻으로 쓰였다.",
+    "g": "無水",
+    "pos": "동사",
+    "lemma": "無水",
+    "pinyin": "wú shuǐ",
+    "kr_reading": "없을 무, 물 수",
+    "syntax": "[NP [MOD 無水] ] 를 꾸미는 관형어다.",
+    "meaning": "물 없는",
+    "background": "‘물 없는 땅에’에 해당하는 구절의 한 성분이다.",
     "etymology": "無: 無는 깃털을 들고 춤추는 상형자에서 '없다'로 가차되었다. 水: 水는 흐르는 물줄기의 상형자이다.",
-    "simplified": "无水之地"
+    "simplified": "无水"
+   },
+   {
+    "g": "之地，",
+    "pos": "명사",
+    "lemma": "之地",
+    "pinyin": "zhī dì",
+    "kr_reading": "갈 지, 땅 지",
+    "syntax": "[VP  [OBJ 之地]] 의 목적어다.",
+    "meaning": "땅",
+    "background": "‘물 없는 땅에’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 地: 地는 土와 也의 형성자이다.",
+    "simplified": "之地"
    },
    {
     "g": "更",
@@ -30923,16 +32027,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "柔泉"
    },
    {
-    "g": "如此之毒，",
-    "pos": "동사",
-    "lemma": "如此之毒",
-    "pinyin": "rú cǐ zhī dú",
-    "kr_reading": "같을 여, 이 차, 갈 지, 독 독",
-    "syntax": "[VP [V 如此之毒]] 서술어다.",
-    "meaning": "이러한 독이 있었는데",
-    "background": "여기서는 ‘이러한 독이 있었는데’의 뜻으로 쓰였다.",
-    "etymology": "如: 如는 女와 口의 회의자로 《說文解字》(설문해자)에 '따르다·같다(從隨)'로 풀이된다. 此: 발을 뜻하는 지(止)와 비수 비(匕)가 결합한 회의자로 본다.",
-    "simplified": "如此之毒"
+    "g": "如此",
+    "pos": "동사구",
+    "lemma": "如此",
+    "pinyin": "rú cǐ",
+    "kr_reading": "같을 여, 이 차",
+    "syntax": "[NP [MOD 如此] ] 를 꾸미는 관형어다.",
+    "meaning": "이같은",
+    "background": "‘이러한 독이 있었는데’에 해당하는 구절의 한 성분이다.",
+    "etymology": "如는 女와 口의 회의자이고 此는 止와 匕의 회의자이다. 《說文解字》(설문해자)에 如는 따름, 此는 이곳·이것으로 풀이된다.",
+    "simplified": "如此"
+   },
+   {
+    "g": "之毒，",
+    "pos": "명사",
+    "lemma": "之毒",
+    "pinyin": "zhī dú",
+    "kr_reading": "갈 지, 독 독",
+    "syntax": "[VP  [OBJ 之毒]] 의 목적어다.",
+    "meaning": "독",
+    "background": "‘이러한 독이 있었는데’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 毒: 毒은 屮(풀)과 毒(두터울 독·성부)의 형성·회의자로 해로운 독초를 뜻한다.",
+    "simplified": "之毒"
    },
    {
     "g": "吾軍",
@@ -31127,28 +32243,52 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
     "simplified": "有"
    },
    {
-    "g": "三江之險，",
-    "pos": "명사",
-    "lemma": "三江之險",
-    "pinyin": "sān jiāng zhī xiǎn",
-    "kr_reading": "석 삼, 강 강, 갈 지, 험할 험",
-    "syntax": "[VP  [OBJ 三江之險]] 의 목적어다.",
-    "meaning": "세 강의 험함과",
-    "background": "여기서는 ‘세 강의 험함과’의 뜻으로 쓰였다.",
+    "g": "三江",
+    "pos": "고유명사",
+    "lemma": "三江",
+    "pinyin": "sān jiāng",
+    "kr_reading": "석 삼, 강 강",
+    "syntax": "[NP [MOD 三江] ] 를 꾸미는 관형어다.",
+    "meaning": "삼강의",
+    "background": "‘세 강의 험함과’에 해당하는 구절의 한 성분이다.",
     "etymology": "三: 《說文解字》(설문해자)는 하늘·땅·사람의 셋을 세 가로획으로 그린 지사자로 풀이한다. 江: 江은 水와 工(성부)의 형성자로 장강을 뜻한다.",
-    "simplified": "三江之险"
+    "simplified": "三江"
    },
    {
-    "g": "重關之固。",
+    "g": "之險，",
     "pos": "명사",
-    "lemma": "重關之固",
-    "pinyin": "zhòng Guān zhī gù",
-    "kr_reading": "무거울 중, 빗장 관, 갈 지, 굳을 고",
-    "syntax": "[VP  [OBJ 重關之固]] 의 목적어다.",
-    "meaning": "겹겹 관문의 굳건함이",
-    "background": "여기서는 ‘겹겹 관문의 굳건함이’의 뜻으로 쓰였다.",
+    "lemma": "之險",
+    "pinyin": "zhī xiǎn",
+    "kr_reading": "갈 지, 험할 험",
+    "syntax": "[VP  [OBJ 之險]] 의 목적어다.",
+    "meaning": "험함",
+    "background": "‘세 강의 험함과’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 險: 阜를 뜻으로 해 가파른 지형을 가리킨다.",
+    "simplified": "之险"
+   },
+   {
+    "g": "重關",
+    "pos": "명사",
+    "lemma": "重關",
+    "pinyin": "zhòng Guān",
+    "kr_reading": "무거울 중, 빗장 관",
+    "syntax": "[NP [MOD 重關] ] 를 꾸미는 관형어다.",
+    "meaning": "겹 관문의",
+    "background": "‘겹겹 관문의 굳건함이’에 해당하는 구절의 한 성분이다.",
     "etymology": "重: 사람이 무거운 자루를 진 모양의 글자로 ‘무겁다, 중대하다’를 뜻한다. 關: 關은 門과 𢇇의 형성·회의자이다.",
-    "simplified": "重关之固"
+    "simplified": "重关"
+   },
+   {
+    "g": "之固。",
+    "pos": "명사",
+    "lemma": "之固",
+    "pinyin": "zhī gù",
+    "kr_reading": "갈 지, 굳을 고",
+    "syntax": "[VP  [OBJ 之固]] 의 목적어다.",
+    "meaning": "견고함",
+    "background": "‘겹겹 관문의 굳건함이’에 해당하는 구절의 한 성분이다.",
+    "etymology": "之: 발이 땅 위에 있는 모습을 그린 상형자에서 비롯되었으며, 본래 '가다'라는 동사였다가 이후 관형격·목적격 등을 표시하는 허사로 문법화되었다. 固: 둘러싼 성곽 모양에서 굳게 지킴을 뜻한다.",
+    "simplified": "之固"
    }
   ]
  },
@@ -31961,16 +33101,28 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo89'] = [
   "trans": "깊이 험한 땅에 들어간 것도 쉬운 일이 아니었는데, 다시 기이한 꾀를 펼친 것이 어찌 우연이랴?",
   "words": [
    {
-    "g": "深臨險地",
+    "g": "深臨",
     "pos": "동사",
-    "lemma": "深臨險地",
-    "pinyin": "shēn lín xiǎn dì",
-    "kr_reading": "깊을 심, 임할 림, 험할 험, 땅 지",
-    "syntax": "[VP [V 深臨險地]] 서술어다.",
-    "meaning": "깊이 험한 땅에 든 것은",
-    "background": "여기서는 ‘깊이 험한 땅에 든 것은’의 뜻으로 쓰였다.",
+    "lemma": "深臨",
+    "pinyin": "shēn lín",
+    "kr_reading": "깊을 심, 임할 림",
+    "syntax": "[VP [V 深臨]] 서술어다.",
+    "meaning": "깊이 들어감",
+    "background": "‘깊이 험한 땅에 든 것은’에 해당하는 구절의 한 성분이다.",
     "etymology": "深: 《說文解字》(설문해자)는 水와 𥥍의 형성자로 물이 깊음을 본의로 삼는다. 臨: 臨은 사람이 위에서 여러 물건을 내려다보는 회의자이다.",
-    "simplified": "深临险地"
+    "simplified": "深临"
+   },
+   {
+    "g": "險地",
+    "pos": "명사",
+    "lemma": "險地",
+    "pinyin": "xiǎn dì",
+    "kr_reading": "험할 험, 땅 지",
+    "syntax": "[VP  [OBJ 險地]] 의 목적어다.",
+    "meaning": "험지에",
+    "background": "‘깊이 험한 땅에 든 것은’에 해당하는 구절의 한 성분이다.",
+    "etymology": "險: 阜를 뜻으로 해 가파른 지형을 가리킨다. 地: 地는 土와 也의 형성자이다.",
+    "simplified": "险地"
    },
    {
     "g": "非",
