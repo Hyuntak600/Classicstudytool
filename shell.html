@@ -27816,5 +27816,113 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
   if (document.readyState === 'complete') setTimeout(start, 0); else window.addEventListener('load', function () { setTimeout(start, 0); });
 })();
 </script>
+<style id="sj-ux-flow-css">
+/* 2026-12-26: ① 서재 상단 '이어서 읽기' 바 ② 권 하단 '다음 권 / 이 권 단어 복습' 연결 바 */
+#sjResumeBar{display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:780px;margin:0 auto 18px;padding:13px 18px;border:1px solid var(--border);border-radius:10px;background:var(--card-bg);color:var(--text-main);cursor:pointer;text-align:left;width:100%;font-family:var(--sans);transition:border-color .2s ease,transform .15s ease,box-shadow .2s ease}
+#sjResumeBar[hidden]{display:none}
+#sjResumeBar:hover{border-color:var(--accent);box-shadow:var(--shadow-sm)}
+#sjResumeBar .sjr-left{display:flex;align-items:baseline;gap:10px;min-width:0;flex-wrap:wrap}
+#sjResumeBar .sjr-tag{font-size:12px;font-weight:600;color:var(--accent-dark);letter-spacing:.02em;flex:none}
+#sjResumeBar .sjr-title{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--text-main);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#sjResumeBar .sjr-meta{font-size:12px;color:var(--text-sub);flex:none}
+#sjResumeBar .sjr-arr{font-size:16px;color:var(--text-sub);flex:none;transition:transform .2s ease,color .2s ease}
+#sjResumeBar:hover .sjr-arr{transform:translateX(3px);color:var(--accent-dark)}
+.sj-end-flow{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px auto 14px;max-width:680px}
+.sj-end-flow[hidden]{display:none}
+.sj-end-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border:1px solid var(--border);border-radius:999px;background:var(--card-bg);color:var(--text-main);font:500 13.5px var(--sans);cursor:pointer;transition:border-color .2s ease,background-color .2s ease,color .2s ease}
+.sj-end-btn:hover{border-color:var(--accent);color:var(--accent-dark)}
+.sj-end-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.sj-end-btn.primary:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
+@media(max-width:560px){#sjResumeBar{padding:11px 14px;margin-bottom:14px}#sjResumeBar .sjr-title{font-size:15.5px}.sj-end-flow{flex-direction:column;align-items:stretch}.sj-end-btn{justify-content:center}}
+</style>
+<script id="sj-ux-flow-js">
+(function () {
+  var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  var F = function (k, a) { return window.SJ_f ? SJ_f(k, a) : String(k).replace('{0}', a); };
+  function findChapter(viewId) {
+    if (typeof STUDY_CHAPTERS === 'undefined' || !Array.isArray(STUDY_CHAPTERS)) return null;
+    for (var i = 0; i < STUDY_CHAPTERS.length; i++) if (STUDY_CHAPTERS[i].viewId === viewId) return STUDY_CHAPTERS[i];
+    return null;
+  }
+  function findNextChapter(ch) {
+    if (!ch || typeof STUDY_CHAPTERS === 'undefined') return null;
+    var same = STUDY_CHAPTERS.filter(function (c) { return c.workKey === ch.workKey; });
+    same.sort(function (a, b) { return (+a.book || 0) - (+b.book || 0); });
+    for (var i = 0; i < same.length - 1; i++) if (same[i].viewId === ch.viewId) return same[i + 1];
+    return null;
+  }
+  function renderResume() {
+    var hub = document.getElementById('view-hub'); if (!hub) return;
+    var shelf = hub.querySelector('.bookshelf'); if (!shelf) return;
+    var bar = document.getElementById('sjResumeBar');
+    if (!bar) {
+      bar = document.createElement('button'); bar.type = 'button'; bar.id = 'sjResumeBar'; bar.hidden = true;
+      bar.innerHTML = '<span class="sjr-left"><span class="sjr-tag"></span><span class="sjr-title"></span><span class="sjr-meta"></span></span><span class="sjr-arr" aria-hidden="true">→</span>';
+      shelf.parentNode.insertBefore(bar, shelf);
+    }
+    var rp = {}; try { rp = JSON.parse(localStorage.getItem('readPos') || '{}') || {}; } catch (e) {}
+    var bestId = '', bestT = -1, bestObj = null;
+    Object.keys(rp).forEach(function (vid) {
+      var o = rp[vid]; if (!o || typeof o !== 'object') return;
+      var t = Number(o.t) || 0;
+      if (t >= bestT && findChapter(vid)) { bestT = t; bestId = vid; bestObj = o; }
+    });
+    if (!bestId) { bar.hidden = true; return; }
+    var ch = findChapter(bestId);
+    var wName = (typeof vocabWorkName === 'function') ? vocabWorkName(ch.workKey) : ch.workKey;
+    var cLab = (typeof vocabChapLabel === 'function') ? vocabChapLabel(ch.workKey, ch.book) : String(ch.book);
+    bar.querySelector('.sjr-tag').textContent = T('이어서 읽기');
+    bar.querySelector('.sjr-title').textContent = T(wName) + ' · ' + T(cLab);
+    bar.querySelector('.sjr-meta').textContent = (bestObj && bestObj.idx > 0) ? F('{0}행', bestObj.idx + 1) : '';
+    bar.onclick = function () { if (typeof showStudyView === 'function') showStudyView(bestId); };
+    bar.hidden = false;
+  }
+  function renderEndFlow(viewEl) {
+    if (!viewEl || !viewEl.classList.contains('study-view')) return;
+    var ch = findChapter(viewEl.id); if (!ch) return;
+    var topBtn = viewEl.querySelector('.sj-top-btn'); if (!topBtn) return;
+    var wrap = viewEl.querySelector('.sj-end-flow');
+    if (!wrap) {
+      wrap = document.createElement('div'); wrap.className = 'sj-end-flow';
+      topBtn.parentNode.insertBefore(wrap, topBtn);
+    }
+    wrap.textContent = '';
+    var saved = (typeof getVocabList === 'function') ? getVocabList(ch.workKey, ch.book) : [];
+    var nextCh = findNextChapter(ch);
+    if (saved && saved.length > 0) {
+      var vb = document.createElement('button'); vb.type = 'button'; vb.className = 'sj-end-btn';
+      vb.textContent = F('이 권 단어 {0}개 복습', saved.length);
+      vb.onclick = function () {
+        if (typeof openVocabWords === 'function') {
+          var wn = (typeof vocabWorkName === 'function') ? vocabWorkName(ch.workKey) : ch.workKey;
+          var cl = (typeof vocabChapLabel === 'function') ? vocabChapLabel(ch.workKey, ch.book) : String(ch.book);
+          openVocabWords(ch.workKey, ch.book, wn, cl);
+        }
+      };
+      wrap.appendChild(vb);
+    }
+    if (nextCh) {
+      var nb = document.createElement('button'); nb.type = 'button'; nb.className = 'sj-end-btn primary';
+      nb.textContent = T('다음 권') + ' →';
+      nb.onclick = function () { if (typeof showStudyView === 'function') showStudyView(nextCh.viewId); };
+      wrap.appendChild(nb);
+    }
+    wrap.hidden = wrap.children.length === 0;
+  }
+  function syncActive() {
+    var hub = document.getElementById('view-hub');
+    if (hub && hub.classList.contains('active')) renderResume();
+    var sv = document.querySelector('.study-view.active');
+    if (sv) renderEndFlow(sv);
+  }
+  function init() {
+    syncActive();
+    if (typeof MutationObserver === 'function') {
+      new MutationObserver(function () { syncActive(); }).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['class'] });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
 </body>
 </html>

@@ -2826,5 +2826,8 @@
   "책벌레": "Rat de bibliothèque",
   "첫 단어를 눌러 보세요": "Touchez le premier mot",
   "품사와 뜻이 열려요": "Sa nature et son sens s’affichent",
-  "해설이 가려지고 빈칸이 나와요": "Les notes se masquent, des champs apparaissent"
+  "해설이 가려지고 빈칸이 나와요": "Les notes se masquent, des champs apparaissent",
+  "이어서 읽기": "Continuer la lecture",
+  "다음 권": "Suivant",
+  "이 권 단어 {0}개 복습": "Réviser {0} mots"
 }
