@@ -1319,28 +1319,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo102'] = [
     "simplified": "誓"
    },
    {
-    "g": "竭力",
+    "g": "竭力盡心，",
     "pos": "동사",
-    "lemma": "竭力",
-    "pinyin": "jié lì",
-    "kr_reading": "다할 갈, 힘 력",
-    "syntax": "[VP [V 竭力]] 서술어다.",
-    "meaning": "힘 다하고",
-    "background": "‘힘과 마음을 다해’에 해당하는 구절의 한 성분이다.",
+    "lemma": "竭力盡心",
+    "pinyin": "jié lì jìn xīn",
+    "kr_reading": "다할 갈, 힘 력, 다할 진, 마음 심",
+    "syntax": "[VP [V 竭力盡心]] 서술어다.",
+    "meaning": "힘과 마음을 다해",
+    "background": "여기서는 ‘힘과 마음을 다해’의 뜻으로 쓰였다.",
     "etymology": "竭: 《說文解字》(설문해자)는 立과 曷의 형성자로 '짐을 지고 들어 올림'이라 풀었다. 力: 力은 쟁기(보습)를 본뜬 상형자로 농경의 힘에서 역량으로 의미가 넓어졌다.",
-    "simplified": "竭力"
-   },
-   {
-    "g": "盡心，",
-    "pos": "동사",
-    "lemma": "盡心",
-    "pinyin": "jìn xīn",
-    "kr_reading": "다할 진, 마음 심",
-    "syntax": "[VP [V 盡心]] 서술어다.",
-    "meaning": "마음 다함",
-    "background": "‘힘과 마음을 다해’에 해당하는 구절의 한 성분이다.",
-    "etymology": "盡: 盡은 聿(손에 붓/막대)·火·皿(그릇)의 회의자로 그릇을 다 비운 데서 '다하다'를 뜻한다. 心: 心은 심장의 상형자이다.",
-    "simplified": "尽心"
+    "simplified": "竭力尽心"
    },
    {
     "g": "剿滅",
@@ -12743,28 +12731,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo102'] = [
     "simplified": "敢不"
    },
    {
-    "g": "竭力",
+    "g": "竭力盡心？",
     "pos": "동사",
-    "lemma": "竭力",
-    "pinyin": "jié lì",
-    "kr_reading": "다할 갈, 힘 력",
-    "syntax": "[VP [V 竭力]] 서술어다.",
-    "meaning": "힘 다하고",
-    "background": "‘힘과 마음을 다하지’에 해당하는 구절의 한 성분이다.",
+    "lemma": "竭力盡心",
+    "pinyin": "jié lì jìn xīn",
+    "kr_reading": "다할 갈, 힘 력, 다할 진, 마음 심",
+    "syntax": "[VP [V 竭力盡心]] 서술어다.",
+    "meaning": "힘과 마음을 다하지",
+    "background": "여기서는 ‘힘과 마음을 다하지’의 뜻으로 쓰였다.",
     "etymology": "竭: 《說文解字》(설문해자)는 立과 曷의 형성자로 '짐을 지고 들어 올림'이라 풀었다. 力: 力은 쟁기(보습)를 본뜬 상형자로 농경의 힘에서 역량으로 의미가 넓어졌다.",
-    "simplified": "竭力"
-   },
-   {
-    "g": "盡心？",
-    "pos": "동사",
-    "lemma": "盡心",
-    "pinyin": "jìn xīn",
-    "kr_reading": "다할 진, 마음 심",
-    "syntax": "[VP [V 盡心]] 서술어다.",
-    "meaning": "마음 다함",
-    "background": "‘힘과 마음을 다하지’에 해당하는 구절의 한 성분이다.",
-    "etymology": "盡: 盡은 聿(손에 붓/막대)·火·皿(그릇)의 회의자로 그릇을 다 비운 데서 '다하다'를 뜻한다. 心: 心은 심장의 상형자이다.",
-    "simplified": "尽心"
+    "simplified": "竭力尽心"
    }
   ]
  },
@@ -24785,28 +24761,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo102'] = [
     "simplified": "曰"
    },
    {
-    "g": "自古",
-    "pos": "부사",
-    "lemma": "自古",
-    "pinyin": "zìgǔ",
-    "kr_reading": "스스로 자, 예 고",
-    "syntax": "[VP [ADV 自古] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "예로부터",
-    "background": "‘예로부터 지금까지’에 해당하는 구절의 한 성분이다.",
-    "etymology": "自(~로부터)와 古(옛)의 결합이다.",
-    "simplified": "自古"
-   },
-   {
-    "g": "及今，",
-    "pos": "부사",
-    "lemma": "及今",
-    "pinyin": "jí jīn",
-    "kr_reading": "미칠 급, 이제 금",
-    "syntax": "[VP [ADV 及今] ] 서술어를 꾸미는 부사어다.",
-    "meaning": "지금까지",
-    "background": "‘예로부터 지금까지’에 해당하는 구절의 한 성분이다.",
-    "etymology": "及: 사람(人)을 손(又)으로 붙잡는 모양으로 ‘미치다’를 뜻한다. 今: 今은 亼(모이다)과 𠃌의 결합으로 《說文解字》(설문해자)에 '지금(是時)'이라 풀이된다.",
-    "simplified": "及今"
+    "g": "自古及今，",
+    "pos": "명사",
+    "lemma": "自古及今",
+    "pinyin": "zì gǔ jí jīn",
+    "kr_reading": "스스로 자, 예 고, 미칠 급, 이제 금",
+    "syntax": "[NP [ADV 自古及今]] 때를 나타내는 말이다.",
+    "meaning": "예로부터 지금까지",
+    "background": "여기서는 ‘예로부터 지금까지’의 뜻으로 쓰였다.",
+    "etymology": "自: 사람의 코를 정면에서 그린 상형자이다. 古: 십(十)과 口의 결합으로 전해 온 옛일이다.",
+    "simplified": "自古及今"
    },
    {
     "g": "未聞",

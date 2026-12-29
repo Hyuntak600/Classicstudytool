@@ -6239,28 +6239,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo83'] = [
     "simplified": "于"
    },
    {
-    "g": "天地",
+    "g": "天地之間！」",
     "pos": "명사",
-    "lemma": "天地",
-    "pinyin": "tiān dì",
-    "kr_reading": "하늘 천, 땅 지",
-    "syntax": "[NP [MOD 天地] ] 를 꾸미는 관형어다.",
-    "meaning": "하늘 땅의",
-    "background": "‘하늘과 땅 사이’에 해당하는 구절의 한 성분이다.",
-    "etymology": "天은 大 위의 하늘 지사자이고 地는 土와 也의 형성자이다. 《說文解字》(설문해자)에 地는 만물이 펴져 펼쳐지는 땅으로 풀이된다.",
-    "simplified": "天地"
-   },
-   {
-    "g": "之間！」",
-    "pos": "방위사",
-    "lemma": "之間",
-    "pinyin": "zhījiān",
-    "kr_reading": "갈 지, 사이 간",
-    "syntax": "[NP [HEAD 之間]] 명사 성분이다.",
-    "meaning": "사이",
-    "background": "‘하늘과 땅 사이’에 해당하는 구절의 한 성분이다.",
-    "etymology": "間은 《說文解字》(설문해자)에서 門 틈 사이로 달(月→日)이 비치는 회의자로 틈·사이를 뜻한다. Baxter-Sagart는 *kˤre[n]을 재구한다.",
-    "simplified": "之间"
+    "lemma": "天地之間",
+    "pinyin": "tiān dì zhī jiān",
+    "kr_reading": "하늘 천, 땅 지, 갈 지, 사이 간",
+    "syntax": "[PP  [NP 天地之間]] 전치사 의 목적어다.",
+    "meaning": "하늘과 땅 사이",
+    "background": "여기서는 ‘하늘과 땅 사이’의 뜻으로 쓰였다.",
+    "etymology": "天: 《說文解字》(설문해자)는 大 위에 一을 그어 지고한 하늘을 뜻한다. 地: 地는 土와 也의 형성자이다.",
+    "simplified": "天地之间"
    }
   ]
  },

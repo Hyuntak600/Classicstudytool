@@ -30551,28 +30551,16 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo101'] = [
     "simplified": "积草屯粮"
    },
    {
-    "g": "講陣",
+    "g": "講陣論武，",
     "pos": "동사",
-    "lemma": "講陣",
-    "pinyin": "jiǎng zhèn",
-    "kr_reading": "강론할 강, 진칠 진",
-    "syntax": "[VP [V 講陣]] 서술어다.",
-    "meaning": "진 강론하고",
-    "background": "‘진법 익히고 무예 논하며’에 해당하는 구절의 한 성분이다.",
+    "lemma": "講陣論武",
+    "pinyin": "jiǎng zhèn lùn wǔ",
+    "kr_reading": "강론할 강, 진칠 진, 논할 론, 호반 무",
+    "syntax": "[VP [V 講陣論武]] 서술어다.",
+    "meaning": "진법 익히고 무예 논하며",
+    "background": "여기서는 ‘진법 익히고 무예 논하며’의 뜻으로 쓰였다.",
     "etymology": "講: 言을 뜻으로 한 풀이와 강론이다. 陣: 阜와 車의 결합으로 전차를 늘어놓은 진이다.",
-    "simplified": "讲阵"
-   },
-   {
-    "g": "論武，",
-    "pos": "동사",
-    "lemma": "論武",
-    "pinyin": "lùn wǔ",
-    "kr_reading": "논할 론, 호반 무",
-    "syntax": "[VP [V 論武]] 서술어다.",
-    "meaning": "무예 논함",
-    "background": "‘진법 익히고 무예 논하며’에 해당하는 구절의 한 성분이다.",
-    "etymology": "論: 言과 侖(차례를 지어 묶음)의 형성자로 조리 있게 따져 말함을 뜻한다. 武: 그칠 止와 창 戈의 회의자이다.",
-    "simplified": "论武"
+    "simplified": "讲阵论武"
    },
    {
     "g": "整治",
