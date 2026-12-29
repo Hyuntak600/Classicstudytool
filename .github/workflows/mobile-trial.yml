@@ -61,3 +61,23 @@ jobs:
         run: npm ci && node build.mjs && npx cap sync ios
       - name: 시뮬레이터용 빌드
         run: xcodebuild -project mobile/ios/App/App.xcodeproj -scheme App -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+
+  # 휴대폰에서 로그인 없이 바로 받는 공개 링크(릴리스). 커밋 메시지에 [apk-link] 를 적은 push 에서만 올린다
+  release:
+    needs: android
+    if: contains(github.event.head_commit.message, '[apk-link]')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: unstolen-android-test
+      - name: 공개 다운로드 올리기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mv app-debug.apk unstolen-test.apk
+          gh release create android-test-1 unstolen-test.apk --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
+            --title "Unstolen 안드로이드 시험판 1" \
+            --notes "안드로이드 전용 시험판입니다. 정식 앱이 아니며 로그인·동기화는 시험 서버를 씁니다."
