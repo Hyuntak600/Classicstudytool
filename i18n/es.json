@@ -2786,5 +2786,10 @@
   "(참고용 학습 해설) · 전문 검수 전, 오류 가능 — 인용 전 사전·교감본으로 확인하세요": "(Nota de estudio) · Sin revisión experta, puede contener errores — compruébalo en un diccionario y una edición crítica antes de citar",
   "띄어쓰기": "Espaciado",
   "형태소별 띄어쓰기 켜짐 (클릭하여 붙여쓰기)": "Espaciado por palabra activo (clic para texto continuo)",
-  "원문 붙여쓰기 (클릭하여 형태소별 띄어쓰기)": "Texto continuo (clic para espaciado por palabra)"
+  "원문 붙여쓰기 (클릭하여 형태소별 띄어쓰기)": "Texto continuo (clic para espaciado por palabra)",
+  "내 답": "Mi respuesta",
+  "문맥 가리기": "Ocultar contexto",
+  "문맥 보기": "Ver contexto",
+  "Enter 또는 눌러서 정답 보기": "Pulsa Enter o toca para ver la respuesta",
+  "암기 점수": "Puntuación de memoria"
 }
