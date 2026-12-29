@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   android:
-    runs-on: ubuntu-latest
+    runs-on: macos-15   # ubuntu 실행기가 한참 대기해서(2026-12-29) 잠시 macOS 에서 만든다
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -66,7 +66,7 @@ jobs:
   release:
     needs: android
     if: contains(github.event.head_commit.message, '[apk-link]')
-    runs-on: ubuntu-latest
+    runs-on: macos-15
     permissions:
       contents: write
     steps:
