@@ -2797,5 +2797,10 @@
   "오늘 공부하면 {0}일째예요": "Studia oggi e saranno {0} giorni",
   "오늘부터 시작해 보세요": "Inizia oggi",
   "자료는 계정에 저장돼요. 파일로도 받아 둘 수 있어요.": "I dati sono salvati nel tuo account. Puoi anche scaricarli in un file.",
-  "새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.": "I nuovi dati sono salvati solo su questo dispositivo. Fai un backup su file."
+  "새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.": "I nuovi dati sono salvati solo su questo dispositivo. Fai un backup su file.",
+  "내 답": "La mia risposta",
+  "문맥 가리기": "Nascondi contesto",
+  "문맥 보기": "Mostra contesto",
+  "Enter 또는 눌러서 정답 보기": "Invio o tocca: mostra la risposta",
+  "암기 점수": "Punteggio di memoria"
 }

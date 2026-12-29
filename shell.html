@@ -5462,7 +5462,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
       <p class="quiz-result-score" style="font-size:32px;">✓</p>
       <p class="quiz-result-label" style="margin-bottom:22px;">모든 단어를 다 살펴봤어요.</p>
       <div class="vocab-flash-modal-nav">
-        <button class="vocab-flash-modal-nav-btn" id="vocabFlashModalRestartBtn">처음부터 다시</button>
+        <button class="vocab-flash-modal-nav-btn" id="vocabFlashModalRestartBtn" hidden>처음부터 다시</button>
         <button class="vocab-flash-modal-nav-btn primary" id="vocabFlashModalDoneCloseBtn">닫기</button>
       </div>
     </div>
@@ -6490,7 +6490,7 @@ async function loadChapterData(varName) {
 }
 // 화면 언어별 행 번역(AI 번역). 파일: data/trans/<언어>/<fileId>.js → window.__SJ_TR['<언어>:<fileId>'] = { 행번호: '번역', … }
 // 번역 파일을 새로 넣으면 아래 목록에 fileId 를 더한다. 한국어 화면은 data 의 trans 를 그대로 쓴다.
-const SJ_TR_AVAIL = { en: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16', 'data-linesIliad17', 'data-linesIliad18', 'data-linesIliad19', 'data-linesIliad20', 'data-linesIliad21', 'data-linesIliad22', 'data-linesIliad23', 'data-linesOdyssey1', 'data-linesOdyssey2', 'data-linesOdyssey3', 'data-linesOdyssey4', 'data-linesOdyssey5', 'data-linesOdyssey6', 'data-linesOdyssey7', 'data-linesOdyssey8', 'data-linesOdyssey9', 'data-linesOdyssey10', 'data-linesOdyssey11', 'data-linesOdyssey12', 'data-linesOdyssey13', 'data-linesOdyssey14', 'data-linesOdyssey15', 'data-linesOdyssey16', 'data-linesOdyssey17', 'data-linesOdyssey18', 'data-linesOdyssey19', 'data-linesOdyssey20', 'data-linesOdyssey21', 'data-linesOdyssey22', 'data-linesOdyssey23', 'data-linesOdyssey24', 'data-linesAeneid1', 'data-linesAeneid2', 'data-linesAeneid3', 'data-linesAeneid4', 'data-linesAeneid5', 'data-linesAeneid6', 'data-linesAeneid7', 'data-linesAeneid8', 'data-linesAeneid9', 'data-linesAeneid10', 'data-linesAeneid11', 'data-linesAeneid12'], es: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16', 'data-linesIliad17', 'data-linesIliad18', 'data-linesIliad19', 'data-linesIliad20', 'data-linesIliad21', 'data-linesIliad22', 'data-linesIliad23', 'data-linesOdyssey1', 'data-linesOdyssey2', 'data-linesOdyssey3', 'data-linesOdyssey4', 'data-linesOdyssey5', 'data-linesOdyssey6', 'data-linesOdyssey7', 'data-linesOdyssey8', 'data-linesOdyssey9', 'data-linesOdyssey10', 'data-linesOdyssey11', 'data-linesOdyssey12', 'data-linesOdyssey13', 'data-linesOdyssey14', 'data-linesOdyssey15', 'data-linesOdyssey16', 'data-linesOdyssey17', 'data-linesOdyssey18', 'data-linesOdyssey19', 'data-linesOdyssey20', 'data-linesOdyssey21', 'data-linesOdyssey22', 'data-linesOdyssey23', 'data-linesOdyssey24', 'data-linesAeneid1', 'data-linesAeneid2', 'data-linesAeneid3', 'data-linesAeneid4', 'data-linesAeneid5', 'data-linesAeneid6', 'data-linesAeneid7', 'data-linesAeneid8', 'data-linesAeneid9', 'data-linesAeneid10', 'data-linesAeneid11', 'data-linesAeneid12', 'data-linesApology1', 'data-linesCael1', 'data-linesCatil1', 'data-linesGallic1', 'data-linesMeta', 'data-linesOdes1', 'data-linesOedipus1', 'data-linesCatil2', 'data-linesGallic2', 'data-linesMeta2', 'data-linesOdes2', 'data-linesCatil3', 'data-linesGallic3', 'data-linesMeta3', 'data-linesOdes3', 'data-linesCatil4', 'data-linesGallic4', 'data-linesMeta4', 'data-linesOdes4', 'data-linesGallic5', 'data-linesMeta5', 'data-linesGallic6', 'data-linesMeta6', 'data-linesGallic7', 'data-linesMeta7', 'data-linesGallic8', 'data-linesMeta8', 'data-linesMeta9', 'data-linesMeta10', 'data-linesMeta11', 'data-linesMeta12', 'data-linesMeta13', 'data-linesMeta14', 'data-linesMeta15', 'data-linesHerodotus1', 'data-linesSymposium1', 'data-linesHerodotus2', 'data-linesHerodotus3', 'data-linesDidache1', 'data-linesConf1', 'data-linesConf2', 'data-linesConf3', 'data-linesConf4', 'data-linesConf5', 'data-linesConf6', 'data-linesConf7', 'data-linesConf8', 'data-linesConf9', 'data-linesConf10', 'data-linesConf11', 'data-linesConf12', 'data-linesConf13'], pt: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], de: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesDidache1', 'data-linesCatil1', 'data-linesCatil2', 'data-linesCatil3', 'data-linesCatil4', 'data-linesConf1', 'data-linesConf2', 'data-linesApology1', 'data-linesCael1', 'data-linesConf3', 'data-linesConf4', 'data-linesConf5', 'data-linesConf6', 'data-linesConf7', 'data-linesConf8', 'data-linesSymposium1', 'data-linesConf9'], fr: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], it: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16', 'data-linesIliad17', 'data-linesIliad18', 'data-linesIliad19', 'data-linesIliad20', 'data-linesIliad21', 'data-linesIliad22', 'data-linesIliad23', 'data-linesOdyssey1', 'data-linesOdyssey2', 'data-linesOdyssey3', 'data-linesOdyssey4', 'data-linesOdyssey5', 'data-linesOdyssey6', 'data-linesOdyssey7', 'data-linesOdyssey8', 'data-linesOdyssey9', 'data-linesOdyssey10', 'data-linesOdyssey11', 'data-linesOdyssey12', 'data-linesOdyssey13', 'data-linesOdyssey14', 'data-linesOdyssey15', 'data-linesOdyssey16', 'data-linesOdyssey17', 'data-linesOdyssey18', 'data-linesOdyssey19', 'data-linesOdyssey20', 'data-linesOdyssey21', 'data-linesOdyssey22', 'data-linesOdyssey23', 'data-linesOdyssey24', 'data-linesAeneid1', 'data-linesAeneid2', 'data-linesAeneid3', 'data-linesApology1', 'data-linesCael1', 'data-linesCatil1', 'data-linesGallic1', 'data-linesMeta', 'data-linesOdes1', 'data-linesOedipus1', 'data-linesCatil2', 'data-linesGallic2', 'data-linesMeta2', 'data-linesOdes2', 'data-linesCatil3', 'data-linesGallic3', 'data-linesMeta3', 'data-linesOdes3', 'data-linesCatil4', 'data-linesGallic4', 'data-linesMeta4', 'data-linesOdes4', 'data-linesGallic5', 'data-linesMeta5', 'data-linesGallic6', 'data-linesMeta6', 'data-linesGallic7', 'data-linesMeta7', 'data-linesGallic8', 'data-linesMeta8', 'data-linesMeta9', 'data-linesMeta10', 'data-linesMeta11', 'data-linesMeta12', 'data-linesMeta13', 'data-linesMeta14', 'data-linesMeta15', 'data-linesAeneid4', 'data-linesAeneid5', 'data-linesAeneid6', 'data-linesAeneid7', 'data-linesAeneid8', 'data-linesAeneid9', 'data-linesAeneid10', 'data-linesAeneid11', 'data-linesAeneid12', 'data-linesHerodotus1', 'data-linesSymposium1', 'data-linesHerodotus2', 'data-linesHerodotus3', 'data-linesDidache1', 'data-linesConf1', 'data-linesConf2', 'data-linesConf3', 'data-linesConf4', 'data-linesConf5', 'data-linesConf6', 'data-linesConf7', 'data-linesConf8', 'data-linesConf9', 'data-linesConf10', 'data-linesConf11', 'data-linesConf12', 'data-linesConf13'], ru: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hans': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hant': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'] };
+const SJ_TR_AVAIL = { en: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16', 'data-linesIliad17', 'data-linesIliad18', 'data-linesIliad19', 'data-linesIliad20', 'data-linesIliad21', 'data-linesIliad22', 'data-linesIliad23', 'data-linesOdyssey1', 'data-linesOdyssey2', 'data-linesOdyssey3', 'data-linesOdyssey4', 'data-linesOdyssey5', 'data-linesOdyssey6', 'data-linesOdyssey7', 'data-linesOdyssey8', 'data-linesOdyssey9', 'data-linesOdyssey10', 'data-linesOdyssey11', 'data-linesOdyssey12', 'data-linesOdyssey13', 'data-linesOdyssey14', 'data-linesOdyssey15', 'data-linesOdyssey16', 'data-linesOdyssey17', 'data-linesOdyssey18', 'data-linesOdyssey19', 'data-linesOdyssey20', 'data-linesOdyssey21', 'data-linesOdyssey22', 'data-linesOdyssey23', 'data-linesOdyssey24', 'data-linesAeneid1', 'data-linesAeneid2', 'data-linesAeneid3', 'data-linesAeneid4', 'data-linesAeneid5', 'data-linesAeneid6', 'data-linesAeneid7', 'data-linesAeneid8', 'data-linesAeneid9', 'data-linesAeneid10', 'data-linesAeneid11', 'data-linesAeneid12', 'data-linesHerodotus1', 'data-linesHerodotus2', 'data-linesHerodotus3', 'data-linesHerodotus4', 'data-linesHerodotus5', 'data-linesHerodotus6', 'data-linesHerodotus7', 'data-linesHerodotus8', 'data-linesHerodotus9'], es: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16', 'data-linesIliad17', 'data-linesIliad18', 'data-linesIliad19', 'data-linesIliad20', 'data-linesIliad21', 'data-linesIliad22', 'data-linesIliad23', 'data-linesOdyssey1', 'data-linesOdyssey2', 'data-linesOdyssey3', 'data-linesOdyssey4', 'data-linesOdyssey5', 'data-linesOdyssey6', 'data-linesOdyssey7', 'data-linesOdyssey8', 'data-linesOdyssey9', 'data-linesOdyssey10', 'data-linesOdyssey11', 'data-linesOdyssey12', 'data-linesOdyssey13', 'data-linesOdyssey14', 'data-linesOdyssey15', 'data-linesOdyssey16', 'data-linesOdyssey17', 'data-linesOdyssey18', 'data-linesOdyssey19', 'data-linesOdyssey20', 'data-linesOdyssey21', 'data-linesOdyssey22', 'data-linesOdyssey23', 'data-linesOdyssey24', 'data-linesAeneid1', 'data-linesAeneid2', 'data-linesAeneid3', 'data-linesAeneid4', 'data-linesAeneid5', 'data-linesAeneid6', 'data-linesAeneid7', 'data-linesAeneid8', 'data-linesAeneid9', 'data-linesAeneid10', 'data-linesAeneid11', 'data-linesAeneid12', 'data-linesApology1', 'data-linesCael1', 'data-linesCatil1', 'data-linesGallic1', 'data-linesMeta', 'data-linesOdes1', 'data-linesOedipus1', 'data-linesCatil2', 'data-linesGallic2', 'data-linesMeta2', 'data-linesOdes2', 'data-linesCatil3', 'data-linesGallic3', 'data-linesMeta3', 'data-linesOdes3', 'data-linesCatil4', 'data-linesGallic4', 'data-linesMeta4', 'data-linesOdes4', 'data-linesGallic5', 'data-linesMeta5', 'data-linesGallic6', 'data-linesMeta6', 'data-linesGallic7', 'data-linesMeta7', 'data-linesGallic8', 'data-linesMeta8', 'data-linesMeta9', 'data-linesMeta10', 'data-linesMeta11', 'data-linesMeta12', 'data-linesMeta13', 'data-linesMeta14', 'data-linesMeta15', 'data-linesHerodotus1', 'data-linesSymposium1', 'data-linesHerodotus2', 'data-linesHerodotus3', 'data-linesDidache1', 'data-linesConf1', 'data-linesConf2', 'data-linesConf3', 'data-linesConf4', 'data-linesConf5', 'data-linesConf6', 'data-linesConf7', 'data-linesConf8', 'data-linesConf9', 'data-linesConf10', 'data-linesConf11', 'data-linesConf12', 'data-linesConf13'], pt: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], de: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesDidache1', 'data-linesCatil1', 'data-linesCatil2', 'data-linesCatil3', 'data-linesCatil4', 'data-linesConf1', 'data-linesConf2', 'data-linesApology1', 'data-linesCael1', 'data-linesConf3', 'data-linesConf4', 'data-linesConf5', 'data-linesConf6', 'data-linesConf7', 'data-linesConf8', 'data-linesSymposium1', 'data-linesConf9'], fr: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], it: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24', 'data-linesIliad2', 'data-linesIliad3', 'data-linesIliad4', 'data-linesIliad5', 'data-linesIliad7', 'data-linesIliad8', 'data-linesIliad9', 'data-linesIliad10', 'data-linesIliad11', 'data-linesIliad12', 'data-linesIliad13', 'data-linesIliad14', 'data-linesIliad15', 'data-linesIliad16', 'data-linesIliad17', 'data-linesIliad18', 'data-linesIliad19', 'data-linesIliad20', 'data-linesIliad21', 'data-linesIliad22', 'data-linesIliad23', 'data-linesOdyssey1', 'data-linesOdyssey2', 'data-linesOdyssey3', 'data-linesOdyssey4', 'data-linesOdyssey5', 'data-linesOdyssey6', 'data-linesOdyssey7', 'data-linesOdyssey8', 'data-linesOdyssey9', 'data-linesOdyssey10', 'data-linesOdyssey11', 'data-linesOdyssey12', 'data-linesOdyssey13', 'data-linesOdyssey14', 'data-linesOdyssey15', 'data-linesOdyssey16', 'data-linesOdyssey17', 'data-linesOdyssey18', 'data-linesOdyssey19', 'data-linesOdyssey20', 'data-linesOdyssey21', 'data-linesOdyssey22', 'data-linesOdyssey23', 'data-linesOdyssey24', 'data-linesAeneid1', 'data-linesAeneid2', 'data-linesAeneid3', 'data-linesApology1', 'data-linesCael1', 'data-linesCatil1', 'data-linesGallic1', 'data-linesMeta', 'data-linesOdes1', 'data-linesOedipus1', 'data-linesCatil2', 'data-linesGallic2', 'data-linesMeta2', 'data-linesOdes2', 'data-linesCatil3', 'data-linesGallic3', 'data-linesMeta3', 'data-linesOdes3', 'data-linesCatil4', 'data-linesGallic4', 'data-linesMeta4', 'data-linesOdes4', 'data-linesGallic5', 'data-linesMeta5', 'data-linesGallic6', 'data-linesMeta6', 'data-linesGallic7', 'data-linesMeta7', 'data-linesGallic8', 'data-linesMeta8', 'data-linesMeta9', 'data-linesMeta10', 'data-linesMeta11', 'data-linesMeta12', 'data-linesMeta13', 'data-linesMeta14', 'data-linesMeta15', 'data-linesAeneid4', 'data-linesAeneid5', 'data-linesAeneid6', 'data-linesAeneid7', 'data-linesAeneid8', 'data-linesAeneid9', 'data-linesAeneid10', 'data-linesAeneid11', 'data-linesAeneid12', 'data-linesHerodotus1', 'data-linesSymposium1', 'data-linesHerodotus2', 'data-linesHerodotus3', 'data-linesDidache1', 'data-linesConf1', 'data-linesConf2', 'data-linesConf3', 'data-linesConf4', 'data-linesConf5', 'data-linesConf6', 'data-linesConf7', 'data-linesConf8', 'data-linesConf9', 'data-linesConf10', 'data-linesConf11', 'data-linesConf12', 'data-linesConf13'], ru: ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hans': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'], 'zh-Hant': ['data-linesIliad', 'data-linesIliad6', 'data-linesIliad24'] };
 // 성경처럼 장이 많은 책은 책 하나에 번역 파일 하나: data/trans/<언어>/data-book<책>.js 가 장마다 __SJ_TR['<언어>:data-lines<책><장>'] 을 채운다.
 const SJ_TR_BOOKS = { en: ['Acts', 'Amos', 'ChroniclesA', 'ChroniclesB', 'Colossians', 'CorinthiansA', 'CorinthiansB', 'Daniel', 'Deuteronomy', 'Ecclesiastes', 'Ephesians', 'Esther', 'Exodus', 'Ezekiel', 'Ezra', 'Galatians', 'Genesis', 'Habakkuk', 'Haggai', 'Hebrews', 'Hosea', 'Isaiah', 'James', 'Jeremiah', 'Job', 'Joel', 'John', 'JohnA', 'JohnB', 'Jonah', 'Joshua', 'Jude', 'Judges', 'KingsA', 'KingsB', 'Lamentations', 'Leviticus', 'Luke', 'Malachi', 'Mark', 'Matthew', 'Micah', 'Nahum', 'Nehemiah', 'Numbers', 'Obadiah', 'PeterA', 'PeterB', 'Philemon', 'Philippians', 'Proverbs', 'Psalms', 'Revelation', 'Romans', 'Ruth', 'SamuelA', 'SamuelB', 'Song', 'ThessaloniansA', 'ThessaloniansB', 'TimothyA', 'TimothyB', 'Titus', 'Zechariah', 'Zephaniah'], es: ['Acts', 'Amos', 'ChroniclesA', 'ChroniclesB', 'Colossians', 'CorinthiansA', 'CorinthiansB', 'Daniel', 'Deuteronomy', 'Ecclesiastes', 'Ephesians', 'Esther', 'Exodus', 'Ezekiel', 'Ezra', 'Galatians', 'Genesis', 'Habakkuk', 'Haggai', 'Hebrews', 'Hosea', 'Isaiah', 'James', 'Jeremiah', 'Job', 'Joel', 'John', 'JohnA', 'JohnB', 'JohnC', 'Jonah', 'Joshua', 'Jude', 'Judges', 'KingsA', 'KingsB', 'Lamentations', 'Leviticus', 'Luke', 'Malachi', 'Mark', 'Matthew', 'Micah', 'Nahum', 'Nehemiah', 'Numbers', 'Obadiah', 'PeterA', 'PeterB', 'Philemon', 'Philippians', 'Proverbs', 'Psalms', 'Revelation', 'Romans', 'Ruth', 'SamuelA', 'SamuelB', 'Song', 'ThessaloniansA', 'ThessaloniansB', 'TimothyA', 'TimothyB', 'Titus', 'Zechariah', 'Zephaniah'], it: ['Acts', 'Amos', 'ChroniclesA', 'ChroniclesB', 'Colossians', 'CorinthiansA', 'CorinthiansB', 'Daniel', 'Deuteronomy', 'Ecclesiastes', 'Ephesians', 'Esther', 'Exodus', 'Ezekiel', 'Ezra', 'Galatians', 'Genesis', 'Habakkuk', 'Haggai', 'Hebrews', 'Hosea', 'Isaiah', 'James', 'Jeremiah', 'Job', 'Joel', 'John', 'JohnA', 'JohnB', 'JohnC', 'Jonah', 'Joshua', 'Jude', 'Judges', 'KingsA', 'KingsB', 'Lamentations', 'Leviticus', 'Luke', 'Malachi', 'Mark', 'Matthew', 'Micah', 'Nahum', 'Nehemiah', 'Numbers', 'Obadiah', 'PeterA', 'PeterB', 'Philemon', 'Philippians', 'Proverbs', 'Psalms', 'Revelation', 'Romans', 'Ruth', 'SamuelA', 'SamuelB', 'Song', 'ThessaloniansA', 'ThessaloniansB', 'TimothyA', 'TimothyB', 'Titus', 'Zechariah', 'Zephaniah'] }, __sjTrBookDone = {};
 function SJ_attachLineTrans(fileId, lines) {
@@ -20040,25 +20040,57 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
   function build() {
     if (body) return;
     body = document.createElement('div'); body.className = 'fc'; body.id = 'fcBody';
+    body.classList.add('fc4');
     body.innerHTML = '<div class="fc-top"><span class="fc-prog" id="fcProg"></span><span aria-hidden="true">·</span><button type="button" class="fc-dir" id="fcDir"></button></div>'
-      + '<p class="fc-main" id="fcMain"></p><p class="fc-ref" id="fcRef"></p>'
-      + '<span class="sj-pf fc-kbd" id="fcKbd"><span class="sj-pf-l"></span></span>'
-      + '<div class="fc-sub" id="fcSub"><button type="button" class="fc-go" id="fcCheck"></button><button type="button" class="fc-lnk" id="fcSkip"></button></div>'
-      + '<div class="fc-res" id="fcRes" hidden><p class="fc-v" id="fcV"></p><p class="fc-a" id="fcA"></p><div id="fcX"></div><p class="fc-due" id="fcDue"></p>'
-      + '<div class="fc-sub"><button type="button" class="fc-go" id="fcNext"></button></div></div>'
-      + '<div class="fc-nav"><button type="button" class="fc-ar" id="fcPrev" aria-label="">←</button><button type="button" class="fc-ar" id="fcFwd" aria-label="">→</button></div>';
+      + '<div class="fc4-head" id="fcHead"><p class="fc-main" id="fcMain"></p>'
+      + '<span class="fc4-ring" id="fcRing" role="img"><svg viewBox="0 0 64 64" aria-hidden="true"><circle class="t" cx="32" cy="32" r="28"/><circle class="v" id="fcArc" cx="32" cy="32" r="28" transform="rotate(-90 32 32)"/></svg><b id="fcScore"></b></span></div>'
+      + '<div class="fc4-meta" id="fcMeta"><span class="fc-ref" id="fcRef"></span><button type="button" class="fc4-ctx" id="fcCtx"></button></div>'
+      + '<span class="sj-pf fc-kbd fc4-box" id="fcKbd"><span class="sj-pf-l fc4-lg"><span id="fcMineL"></span></span></span>'
+      + '<div class="fc4-box fc4-ans" id="fcAns"><span class="fc4-lg" id="fcAnsL"></span><button type="button" class="fc4-reveal" id="fcSkip"></button>'
+      + '<div class="fc-res" id="fcRes" hidden><p class="fc-v" id="fcV"></p><p class="fc-a" id="fcA"></p><div id="fcX"></div><p class="fc-due" id="fcDue"></p></div></div>'
+      + '<div class="fc-nav"><button type="button" class="fc-ar" id="fcPrev" aria-label="">←</button><button type="button" class="fc4-next" id="fcNext" hidden></button><button type="button" class="fc-ar" id="fcFwd" aria-label="">→</button></div>';
     var card = document.querySelector('.vocab-flash-modal-card'); card.insertBefore(body, $('vocabFlashModalDone'));
-    $('fcCheck').onclick = function () { check(false); };
-    $('fcSkip').onclick = function () { check(true); };
+    // 정답 칸을 누르면: 쓴 것이 있으면 채점, 없으면 '모르겠어요'
+    $('fcSkip').onclick = function () { var i = $('fcKbd').querySelector('.fc-in'); check(!(i && i.value.trim())); };
+    $('fcCtx').onclick = function () { setCtx(!ctxOn()); paintCtx(); };
     $('fcNext').onclick = next;
     $('fcPrev').onclick = function () { go(-1); };
     $('fcFwd').onclick = function () { go(1); };
     $('fcDir').onclick = function () { var s = currentFlashSession; if (!s) return; s.direction = s.direction === 'g2k' ? 'k2g' : 'g2k'; try { localStorage.setItem('sjFcDir', s.direction); } catch (e) {} render(); };
   }
+  function ctxOn() { try { return localStorage.getItem('sjFcCtx') !== '0'; } catch (e) { return true; } }
+  function setCtx(on) { try { localStorage.setItem('sjFcCtx', on ? '1' : '0'); } catch (e) {} }
+  function paintCtx() {
+    var on = ctxOn(), b = $('fcCtx'); body.classList.toggle('fc4-noctx', !on);
+    b.textContent = T(on ? '문맥 가리기' : '문맥 보기'); b.setAttribute('aria-pressed', on ? 'false' : 'true');
+  }
+  /* 암기 점수 둥근 그래프: 새 카드는 그대로, 채점한 뒤에는 새 점수까지 움직이며 맞음이면 톡, 틀림이면 흔들린다 */
+  var LEN = 2 * Math.PI * 28;
+  function paintRing(item, s, res) {
+    var v = typeof window.SJ_vocabScore === 'function' ? window.SJ_vocabScore({ wk: s.workKey, b: s.book, it: item }) : null;
+    var n = v == null ? null : Math.max(0, Math.min(100, Math.round(+v || 0)));
+    var arc = $('fcArc'), ring = $('fcRing');
+    if (!res) { arc.style.transition = 'none'; }
+    arc.style.strokeDasharray = LEN.toFixed(2);
+    arc.style.strokeDashoffset = (LEN * (1 - (n || 0) / 100)).toFixed(2);
+    if (!res) { try { arc.getBoundingClientRect(); } catch (e) {} arc.style.transition = ''; }
+    $('fcScore').textContent = n == null ? '—' : String(n);
+    ring.setAttribute('aria-label', T('암기 점수') + ' ' + (n == null ? '—' : n));
+    if (res && ring.animate) ring.animate(res.s === 1 ? [{ transform: 'scale(1)' }, { transform: 'scale(1.14)', offset: .4 }, { transform: 'scale(1)' }]
+      : [{ transform: 'none' }, { transform: 'translateX(-5px)' }, { transform: 'translateX(4px)' }, { transform: 'translateX(-2px)' }, { transform: 'none' }], { duration: 420, easing: 'ease-out' });
+  }
+  var shownAt = 0;
   function input(rtl) {
     var box = $('fcKbd'), old = box.querySelector('.fc-in'), inp = document.createElement('input');
     inp.className = 'fc-in'; inp.setAttribute('enterkeyhint', 'done'); inp.autocomplete = 'off'; if (rtl) inp.dir = 'rtl';
-    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); if (inp.readOnly) next(); else check(false); } });
+    inp.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter' || e.isComposing) return;
+      e.preventDefault(); e.stopPropagation(); if (e.repeat) return;
+      if (inp.readOnly) { next(); return; }
+      var empty = !inp.value.trim();
+      if (empty && Date.now() - shownAt < 600) return;   // 넘기려고 연달아 누른 Enter 가 새 카드를 '모름'으로 만들지 않게
+      check(empty);
+    });
     if (old) box.replaceChild(inp, old); else box.insertBefore(inp, box.firstChild);
     return inp;
   }
@@ -20068,7 +20100,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     if (s.index >= s.list.length) {
       body.style.display = 'none';
       var lab = document.querySelector('#vocabFlashModalDone .quiz-result-label');
-      if (lab) lab.textContent = (s.known || s.part || s.missed) ? F('맞음 {0} · 거의 맞음 {1} · 틀림 {2}', s.known, s.part || 0, s.missed) : T('모든 단어를 다 살펴봤어요.');
+      if (lab) lab.textContent = T('모든 단어를 다 살펴봤어요.');
       $('vocabFlashModalDone').classList.add('show'); return;
     }
     body.style.display = ''; $('vocabFlashModalDone').classList.remove('show');
@@ -20078,24 +20110,26 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     $('fcProg').textContent = (s.index + 1) + ' / ' + s.list.length;
     $('fcDir').textContent = T(g2k ? '원어 → 뜻' : '뜻 → 원어');
     var m = $('fcMain'); m.textContent = g2k ? item.g : glossFullText(item); m.classList.toggle('m', !g2k); m.dir = g2k && rtl ? 'rtl' : 'auto';
-    $('fcRef').textContent = fmtRef(item.ref, s.workKey, s.book) + ' · ' + T(srsStatusText(s.workKey, s.book, item, s.direction));
+    $('fcRef').textContent = fmtRef(item.ref, s.workKey, s.book);
+    $('fcMineL').textContent = T('내 답'); $('fcAnsL').textContent = T('정답'); paintCtx(); shownAt = Date.now();
     var inp = input(!g2k && rtl); inp.placeholder = T(g2k ? '뜻 입력' : '원어 입력'); inp.setAttribute('aria-label', inp.placeholder);
     inp.lang = g2k ? (window.UI_LANG || 'ko') : ({ grc: 'grc', la: 'la', hbo: 'he', lzh: 'zh-Hant', es: 'es', pt: 'pt' }[lang] || lang);   // 휴대폰 자판·맞춤법이 그 언어로 잡히게
     fields[0] = inp;
     if (!g2k && SJ_TL_HINT[lang]) {
       SJ_translitField(inp, lang);
-      if (kbdLang !== lang) { $('fcKbd').querySelector('.sj-pf-l').innerHTML = ''; SJ_translitToggle($('fcKbd'), lang, fields); kbdLang = lang; $('fcKbd').querySelectorAll('.sj-tl-ic').forEach(function (b) { b.dataset.l = T('자판'); }); }
-      $('fcKbd').querySelector('.sj-pf-l').hidden = false;
-    } else $('fcKbd').querySelector('.sj-pf-l').hidden = true;
-    $('fcCheck').textContent = T('확인'); $('fcSkip').textContent = T('모르겠어요'); $('fcNext').textContent = T(s.index === s.list.length - 1 ? '완료' : '다음 →');
+      if (kbdLang !== lang) { $('fcKbd').querySelectorAll('.sj-tl').forEach(function (x) { x.remove(); }); SJ_translitToggle($('fcKbd'), lang, fields); kbdLang = lang; }
+    }
+    var tl = $('fcKbd').querySelector('.sj-tl'); if (tl) tl.hidden = !(!g2k && SJ_TL_HINT[lang]);
+    $('fcSkip').textContent = T('Enter 또는 눌러서 정답 보기'); $('fcNext').textContent = T(s.index === s.list.length - 1 ? '완료' : '다음 →');
     $('fcPrev').disabled = s.index === 0; $('fcPrev').setAttribute('aria-label', T('이전')); $('fcFwd').setAttribute('aria-label', T('다음'));
     var done = s.graded && s.graded[s.index];
+    paintRing(item, s, null);
     if (done && done.dir === s.direction) { inp.value = done.v; show(done, item, s); }
-    else { $('fcRes').hidden = true; $('fcSub').hidden = false; inp.readOnly = false; setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) {} }, 30); }
+    else { $('fcRes').hidden = true; $('fcSkip').hidden = false; $('fcNext').hidden = true; inp.readOnly = false; setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) {} }, 30); }
   }
   function show(r, item, s) {
     var inp = $('fcKbd').querySelector('.fc-in'); inp.readOnly = true;
-    $('fcSub').hidden = true; $('fcRes').hidden = false;
+    $('fcSkip').hidden = true; $('fcRes').hidden = false; $('fcNext').hidden = false;
     var v = $('fcV'); v.className = 'fc-v ' + (r.s === 1 ? 'ok' : r.s ? 'part' : 'no');
     v.innerHTML = esc(T(r.s === 1 ? '맞음' : r.s ? '거의 맞음' : r.skip ? '정답' : '틀림')) + (r.why ? '<small>' + esc(T(r.why)) + '</small>' : '');
     var g2k = r.dir === 'g2k', gloss = glossFullText(item);
@@ -20105,7 +20139,6 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     if (item.parse) x += '<p class="fc-x"><b>' + esc(T('문법 분석')) + '</b>' + SJ_safeRich(gramL(item.parse)) + '</p>';
     if (item.principalParts) x += '<p class="fc-x"><b>' + esc(T('주요형')) + '</b>' + SJ_safeRich(gramL(item.principalParts)) + '</p>';
     $('fcX').innerHTML = x;
-    $('fcDue').textContent = r.iv ? F('{0}일 뒤 복습', r.iv) : r.s ? '' : T('오늘 다시 나와요');
     setTimeout(function () { try { $('fcNext').focus({ preventScroll: true }); } catch (e) {} }, 30);
   }
   function check(skip) {
@@ -20125,8 +20158,9 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     }
     (s.graded = s.graded || {})[s.index] = r;
     show(r, item, s);
+    paintRing(item, s, r);
     $('fcProg').textContent = (s.index + 1) + ' / ' + s.list.length;
-    if (r.s === 1) autoT = setTimeout(next, 900);   // 맞으면 잠깐 보여 주고 넘어간다
+    if (r.s === 1) autoT = setTimeout(next, 1400);   // 맞으면 빛과 그래프를 보여 주고 넘어간다
   }
   function next() { var s = currentFlashSession; if (!s) return; clearTimeout(autoT); s.index++; render(); }
   function go(d) { var s = currentFlashSession; if (!s) return; var n = s.index + d; if (n < 0 || n > s.list.length) return; clearTimeout(autoT); s.index = n; render(); }
@@ -22408,17 +22442,19 @@ html #view-vocab,html #view-vocab-work,html #view-vocab-practice{max-width:min(1
   function paint() {
     var s = currentFlashSession, ref = document.getElementById('fcRef'); if (!s || !ref || s.index >= s.list.length) return;
     var old = document.getElementById('fcSrc'); if (old) old.remove();
+    var cb = document.getElementById('fcCtx'); if (cb) cb.hidden = true;
     var item = s.list[s.index], res = document.getElementById('fcRes'), answered = res && !res.hidden;
-    if (s.direction !== 'g2k' && !answered) return;
+    var blank = s.direction !== 'g2k' && !answered;
     var my = ++seq;
     lineOf(s.workKey, s.book, item.ref).then(function (ln) {
       if (my !== seq || !ln || !ln.words || document.getElementById('fcSrc')) return;
       var nospace = SJ_workLang(s.workKey) === 'lzh';
-      var txt = ln.words.map(function (w, i) { var t = esc(w && w.g); return i === item.wIdx ? '<b>' + t + '</b>' : t; }).join(nospace ? '' : ' ');
+      var txt = ln.words.map(function (w, i) { var t = esc(w && w.g); if (blank && (i === item.wIdx || (w && w.g === item.g))) return '<b class="cz" aria-label="___">' + t.replace(/./g, ' ') + '</b>'; return i === item.wIdx ? '<b>' + t + '</b>' : t; }).join(nospace ? '' : ' ');
       var p = document.createElement('p'); p.className = 'fc-src'; p.id = 'fcSrc'; p.lang = SJ_workLang(s.workKey) || '';
       if (SJ_workLang(s.workKey) === 'hbo') p.dir = 'rtl';
-      p.innerHTML = txt + '<small>' + esc(fmtRef(item.ref, s.workKey, s.book)) + '</small>';
-      ref.parentNode.insertBefore(p, ref.nextSibling);
+      p.innerHTML = txt;
+      var meta = document.getElementById('fcMeta'); if (meta) meta.parentNode.insertBefore(p, meta);
+      if (cb) cb.hidden = false;
     });
   }
   function hook() {
@@ -26632,7 +26668,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
   });
   function feel(body, st) {
     if (body.__vqzSt === st) return; body.__vqzSt = st;
-    var inp = body.querySelector('.fc-in'); if (!st || !inp || !inp.animate) return;
+    var inp = body.querySelector('#fcKbd') || body.querySelector('.fc-in'); if (!st || !inp || !inp.animate) return;
     var c = st === 'no' ? '210,72,61' : st === 'part' ? '224,160,30' : '47,160,91';
     inp.animate([{ boxShadow: '0 0 0 0 rgba(' + c + ',.55),0 0 0 rgba(' + c + ',0)' }, { boxShadow: '0 0 0 6px rgba(' + c + ',.22),0 0 30px rgba(' + c + ',.45)', offset: .35 }, { boxShadow: '0 0 0 4px rgba(' + c + ',.16),0 0 22px rgba(' + c + ',.3)' }], { duration: 520, easing: 'ease-out' });
     if (st === 'no') inp.animate([{ transform: 'none' }, { transform: 'translateX(-9px)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(-6px)' }, { transform: 'translateX(4px)' }, { transform: 'translateX(-2px)' }, { transform: 'none' }], { duration: 420, easing: 'ease-out' });
@@ -26670,7 +26706,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     if (!bar) { bar = document.createElement('div'); bar.className = 'vqz-prog'; bar.setAttribute('aria-hidden', 'true'); bar.innerHTML = '<i class="fill"></i><i></i>'; top.parentNode.insertBefore(bar, top.nextSibling); }
     var m = /(\d+)\s*\/\s*(\d+)/.exec(pg.textContent || ''), f = m ? Math.min(1, +m[1] / Math.max(1, +m[2])) : 0;
     bar.firstChild.style.width = (f * 100).toFixed(2) + '%';
-    var key = pg.textContent; if (body.__idx !== key) { var first = body.__idx == null; body.__idx = key; if (!first) { var d = body.__swDir || 1; body.__swDir = 1; parts(body).forEach(function (c) { if (c.animate) c.animate([{ opacity: 0, transform: 'translateX(' + (48 * d) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.22,.9,.3,1)', fill: 'backwards' }); }); } }
+    var key = (pg.textContent || '').split('/')[0]; if (body.__idx !== key) { var first = body.__idx == null; body.__idx = key; if (!first) { var d = body.__swDir || 1; body.__swDir = 1; parts(body).forEach(function (c) { if (c.animate) c.animate([{ opacity: 0, transform: 'translateX(' + (48 * d) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.22,.9,.3,1)', fill: 'backwards' }); }); } }
     var v = $('fcV'), res = $('fcRes'), st = res && !res.hidden && v ? (v.classList.contains('ok') ? 'ok' : v.classList.contains('part') ? 'part' : 'no') : '';
     body.classList.toggle('vqz-ok', st === 'ok'); body.classList.toggle('vqz-part', st === 'part'); body.classList.toggle('vqz-no', st === 'no');
     feel(body, st);
@@ -26984,6 +27020,67 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
 .vp-unreg-in::placeholder{opacity:.55}
 .vp-sc-un{filter:grayscale(1);opacity:.6}
 .vp-sc-un b{opacity:.8}</style>
+<style id="sj-fc4-css">
+/* 단어 카드 v4(운영자 2026-12-29): 먹색 머리줄 그대로 · 단어 옆 큰 점수 원 · 문맥(가리기) · 출전 · '내 답'·'정답'은 칸 윗선 가운데.
+   단어·원·문맥·두 칸의 왼쪽·오른쪽 끝을 한 줄에 맞춘다 */
+#vocabFlashModalOverlay #fcBody.fc4>.fc4-head{order:1;display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px!important;margin-bottom:8px!important}
+#vocabFlashModalOverlay #fcBody.fc4 #fcMain{order:1!important;flex:1;min-width:0;margin:0!important;padding:0!important;font-size:48px!important;line-height:1.2!important}
+#vocabFlashModalOverlay #fcBody.fc4 #fcMain.m{font-size:26px!important;line-height:1.4!important;font-family:var(--sans)!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ring{order:2;position:relative;flex:none;width:80px;height:80px;display:grid;place-items:center}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ring svg{position:absolute;left:0;top:0;width:100%;height:100%}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ring circle{fill:none;stroke-width:6}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ring circle.t{stroke:color-mix(in srgb,var(--text-main) 12%,transparent)}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ring circle.v{stroke:var(--text-main);stroke-linecap:round;transition:stroke-dashoffset .9s cubic-bezier(.22,.61,.36,1)}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ring b{position:relative;font:600 21px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-main)}
+#vocabFlashModalOverlay #fcBody.fc4 .fc-src{order:2;margin-top:0!important;margin-bottom:4px!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;font-size:18px!important;line-height:1.7!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc-src b.cz{display:inline-block;min-width:2.6em;text-decoration:none!important;border-bottom:2px solid var(--text-main)}
+#vocabFlashModalOverlay #fcBody.fc4.fc4-noctx .fc-src{display:none!important}
+#vocabFlashModalOverlay #fcBody.fc4>.fc4-meta{order:3;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:0!important;margin-bottom:18px!important}
+#vocabFlashModalOverlay #fcBody.fc4 #fcRef{order:1!important;white-space:nowrap;margin:0!important;padding:0!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ctx{order:2;min-height:32px;margin-left:auto;padding:0;border:0;background:none;color:var(--text-sub);font:13px var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-box{position:relative;box-sizing:border-box;display:flex!important;align-items:center;width:auto!important;max-width:none!important;min-height:56px;padding:4px 0;border:1px solid var(--border);border-radius:8px;background:var(--card-bg)}
+#vocabFlashModalOverlay #fcBody.fc4 #fcKbd{order:4;margin-top:8px!important;margin-bottom:22px!important;transition:border-color .2s,background-color .2s,box-shadow .2s}
+#vocabFlashModalOverlay #fcBody.fc4>.fc4-ans{order:5;margin-top:0!important;margin-bottom:16px!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-lg{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:4px;order:0;margin:0!important;padding:0 10px!important;background:var(--card-bg);color:var(--text-sub);font:600 12px/1.4 var(--sans)!important;white-space:nowrap;z-index:2}
+#vocabFlashModalOverlay #fcBody.fc4 .sj-tl{position:static;display:inline-flex;align-items:center;margin-left:0}
+/* 먹색 띠는 머리줄 높이만큼만(예전 72px 띠가 머리줄 밑으로 비어져 나와 두꺼워 보였다) */
+#vocabFlashModalOverlay .vocab-flash-modal-card::before{height:50px}
+#vocabFlashModalOverlay .vocab-flash-modal-close{top:5px!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc-prog{white-space:nowrap}
+#vocabFlashModalOverlay #fcBody.fc4 .sj-tl[hidden]{display:none}
+#vocabFlashModalOverlay #fcBody.fc4 .sj-tl-ic{height:18px}
+#vocabFlashModalOverlay #fcBody.fc4 .sj-tl-tip{left:50%;right:auto;top:14px;transform:translateX(-50%);font-weight:400}
+#vocabFlashModalOverlay #fcBody.fc4 #fcKbd .fc-in{flex:1;width:100%;height:46px!important;padding:0 34px 0 14px!important;border:0!important;border-radius:8px!important;background:transparent!important;box-shadow:none!important;color:var(--text-main)!important;font-size:18px!important;text-align:left!important}
+#vocabFlashModalOverlay #fcBody.fc4 #fcKbd .fc-in::placeholder{font:13px var(--sans)!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-reveal{flex:1;min-height:46px;padding:0 14px;border:0;background:none;color:var(--text-sub);font:13px var(--sans);text-align:left;cursor:pointer}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-reveal[hidden]{display:none}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ans .fc-res{flex:1;min-width:0;margin:0!important;padding:6px 14px!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ans .fc-res .fc-a{margin:0!important;font-size:20px!important;line-height:1.45!important;overflow-wrap:anywhere}
+#vocabFlashModalOverlay #fcBody.fc4 #fcKbd::after{position:absolute;right:14px;top:50%;transform:translateY(-50%);font:700 17px var(--sans);pointer-events:none}
+#vocabFlashModalOverlay #fcBody.fc4.vqz-ok #fcKbd::after{content:"✓";color:#2F7D4B}
+#vocabFlashModalOverlay #fcBody.fc4.vqz-part #fcKbd::after{content:"~";color:#9A6A12}
+#vocabFlashModalOverlay #fcBody.fc4.vqz-no #fcKbd::after{content:"✕";color:#B5483D}
+#vocabFlashModalOverlay #fcBody.fc4.vqz-ok #fcKbd{border-color:#2FA05B;background:color-mix(in srgb,#2FA05B 7%,var(--card-bg));box-shadow:0 0 0 4px color-mix(in srgb,#2FA05B 16%,transparent)}
+#vocabFlashModalOverlay #fcBody.fc4.vqz-part #fcKbd{border-color:#E0A01E;background:color-mix(in srgb,#E0A01E 8%,var(--card-bg));box-shadow:0 0 0 4px color-mix(in srgb,#E0A01E 16%,transparent)}
+#vocabFlashModalOverlay #fcBody.fc4.vqz-no #fcKbd{border-color:#D2483D;background:color-mix(in srgb,#D2483D 7%,var(--card-bg));box-shadow:0 0 0 4px color-mix(in srgb,#D2483D 16%,transparent)}
+#vocabFlashModalOverlay #fcBody.fc4>.fc-nav{order:7;display:flex!important;align-items:center;justify-content:space-between}
+#vocabFlashModalOverlay #fcBody.fc4 .fc-nav button.fc-ar{border:0!important;background:transparent!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc-nav button.fc4-next{width:auto!important;height:36px!important;padding:0 14px;border:0;background:none;color:var(--text-main);font:600 14px var(--sans);cursor:pointer}
+#vocabFlashModalOverlay #fcBody.fc4 .fc-nav button.fc4-next[hidden]{display:block;visibility:hidden}
+#vocabFlashModalOverlay #fcBody.fc4.vqz-ok #fcKbd .fc4-lg{background-color:var(--card-bg)!important;background-image:linear-gradient(var(--card-bg) 50%,color-mix(in srgb,#2FA05B 7%,var(--card-bg)) 50%)}
+#vocabFlashModalOverlay #fcBody.fc4.vqz-part #fcKbd .fc4-lg{background-color:var(--card-bg)!important;background-image:linear-gradient(var(--card-bg) 50%,color-mix(in srgb,#E0A01E 8%,var(--card-bg)) 50%)}
+#vocabFlashModalOverlay #fcBody.fc4.vqz-no #fcKbd .fc4-lg{background-color:var(--card-bg)!important;background-image:linear-gradient(var(--card-bg) 50%,color-mix(in srgb,#D2483D 7%,var(--card-bg)) 50%)}
+:root[data-theme="dark"] #vocabFlashModalOverlay #fcBody.fc4.vqz-ok #fcKbd::after{color:#8fc0a0}
+:root[data-theme="dark"] #vocabFlashModalOverlay #fcBody.fc4.vqz-part #fcKbd::after{color:#E5B85A}
+:root[data-theme="dark"] #vocabFlashModalOverlay #fcBody.fc4.vqz-no #fcKbd::after{color:#e3938a}
+@media (max-width:560px){
+  #vocabFlashModalOverlay #fcBody.fc4>.fc4-head{margin-top:16px!important}
+  #vocabFlashModalOverlay #fcBody.fc4 #fcMain{font-size:40px!important}
+  #vocabFlashModalOverlay #fcBody.fc4 #fcMain.m{font-size:22px!important}
+  #vocabFlashModalOverlay #fcBody.fc4 .fc4-ring{width:72px;height:72px}
+  #vocabFlashModalOverlay #fcBody.fc4 .fc-src{font-size:17px!important}
+}
+</style>
 <style id="sj-select-css">
 /* 드래그해 고른 글자(운영자 2026-12-29): 예전 규칙이 글자를 늘 먹색으로 바꿔 먹색 판(로그인 안내·단어장·내 계정 머리판) 위에서 안 보였다.
    글자는 자기 색 그대로, 바탕은 어느 판에서나 보이는 중간색. 흐린 보조 글자만 그 판의 본문색으로 */

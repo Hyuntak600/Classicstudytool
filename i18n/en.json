@@ -2797,5 +2797,10 @@
   "오늘 공부하면 {0}일째예요": "Study today to make it {0} days",
   "오늘부터 시작해 보세요": "Start your streak today",
   "자료는 계정에 저장돼요. 파일로도 받아 둘 수 있어요.": "Your data is saved in your account. You can also download a copy.",
-  "새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.": "New data is saved only on this device. Back it up to a file."
+  "새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.": "New data is saved only on this device. Back it up to a file.",
+  "내 답": "My answer",
+  "문맥 가리기": "Hide context",
+  "문맥 보기": "Show context",
+  "Enter 또는 눌러서 정답 보기": "Press Enter or tap to see the answer",
+  "암기 점수": "Memory score"
 }
