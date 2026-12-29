@@ -19382,16 +19382,29 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
 /* 휴대폰(640px 이하)에서 행 번호 바: 스크롤할 때 보이고 1.2초 쉬면 사라짐. 바에 손가락·포인터가 있는 동안은 계속 보임 */
 (function () {
   var mq = window.matchMedia('(max-width:640px)'), root = document.documentElement, t = 0, hold = false;
-  function show(e) { if (!mq.matches) return; var g = e && e.target; if (g && g.closest && g.closest('.word-sheet,.info-panel,#navMoreMenu,[role="dialog"]')) return; root.classList.add('sj-jn-show'); clearTimeout(t); if (!hold) t = setTimeout(hide, 1200); }
+  function show(e) { if (!mq.matches) return; var g = e && e.target; if (g && g.closest && g.closest('.word-sheet,.info-panel,#navMoreMenu,[role="dialog"]')) return; if (!(g && g.closest && g.closest('.jump-nav')) && !place()) { if (!hold) root.classList.remove('sj-jn-show'); return; } root.classList.add('sj-jn-show'); clearTimeout(t); if (!hold) t = setTimeout(hide, 1200); }
   function hide() { if (!hold) root.classList.remove('sj-jn-show'); }
+  /* 컨트롤 줄(Aa)이 아직 아래에 있을 때(장 맨 위)는 번호 바를 그 밑으로 내린다. 자리가 너무 좁으면(false) 띄우지 않는다 */
+  function reset(n) { n.style.top = n.style.maxHeight = n.style.overflowY = ''; }
+  function place() {
+    var nav = document.querySelector('.view.active .jump-nav'), row = document.querySelector('.view.active .controls-row.sticky');
+    if (!nav || !row) return true;
+    var H = window.innerHeight, full = Math.min(nav.scrollHeight + 2, H * .6), min = row.getBoundingClientRect().bottom + 6;
+    if (min <= (H - full) / 2) { reset(nav); return true; }
+    var h = Math.min(full, H - min - 8);
+    if (h < Math.min(160, full)) return false;
+    nav.style.top = Math.round(min + h / 2) + 'px'; nav.style.maxHeight = Math.floor(h) + 'px'; nav.style.overflowY = 'auto';
+    return true;
+  }
   window.addEventListener('scroll', show, { passive: true, capture: true });
+  window.addEventListener('resize', function () { if (mq.matches && root.classList.contains('sj-jn-show') && !place() && !hold) root.classList.remove('sj-jn-show'); });   // 화면을 돌리면 자리를 다시 잰다
   function inNav(e) { return e.target && e.target.closest && e.target.closest('.jump-nav'); }
   document.addEventListener('pointerdown', function (e) { if (inNav(e)) { hold = true; clearTimeout(t); root.classList.add('sj-jn-show'); } }, true);
   function up() { if (hold) { hold = false; clearTimeout(t); t = setTimeout(hide, 1200); } }
   document.addEventListener('pointerup', up, true); document.addEventListener('pointercancel', up, true);
-  document.addEventListener('focusin', function (e) { if (inNav(e)) { clearTimeout(t); root.classList.add('sj-jn-show'); } });
+  document.addEventListener('focusin', function (e) { if (inNav(e)) { clearTimeout(t); if (mq.matches) place(); root.classList.add('sj-jn-show'); } });
   document.addEventListener('focusout', function (e) { if (inNav(e)) { clearTimeout(t); t = setTimeout(hide, 1200); } });
-  (mq.addEventListener ? mq.addEventListener('change', function () { if (!mq.matches) root.classList.remove('sj-jn-show'); }) : 0);
+  (mq.addEventListener ? mq.addEventListener('change', function () { if (!mq.matches) { root.classList.remove('sj-jn-show'); document.querySelectorAll('.jump-nav').forEach(reset); } }) : 0);
 })();
 </script>
 <style id="sj-panel-top-css">
