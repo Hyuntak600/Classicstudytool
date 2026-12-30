@@ -158,7 +158,7 @@ def grid(name, title, frames, w):
     for i, (label, f) in enumerate(frames):
         x = 16 + (i % cols) * (cw + 16); y = 60 + (i // cols) * (ch + 46)
         d.text((x, y), label, font=font(18), fill='white')
-        out.paste(Image.open(f).convert('RGB').resize((cw, ch)), (x, y + 30))
+        im = Image.open(f).convert('RGB'); im = im.resize((cw, round(im.height * cw / im.width))); out.paste(im.crop((0, 0, cw, min(ch, im.height))), (x, y + 30))
     out.save('%s/%s.jpg' % (OUT, name), quality=82)
 
 with sync_playwright() as pw:
@@ -175,10 +175,9 @@ with sync_playwright() as pw:
                               ('고치기 전: 서재', old['library'])])
     sheet('2-account', [('고친 뒤: 내 계정 (검은 판 하나, 연속 공부 남김)', now['account']), ('고치기 전 (새 안내도 넣기 전): 내 계정', old['account'])])
     sheet('3-vocab', [('고친 뒤: 단어장 (학습 달력 없음, Anki 단추 원래 자리)', now['vocab']), ('고치기 전: 단어장', old['vocab']), ('main (지금 사이트): 단어장', main['vocab'])])
-    gate = {}; login = {}; consent = {}
+    gate = {}; login = {}; consent = {}; card = {}; card2 = {}
     for w in SIZES:
         frames = tour(br, w)
-        grid('4-tour-%d' % w, '새 첫 안내 %dpx (확인용 가짜 계정)' % w, frames, w)
         try:
             c, p = open_page(br, NOW, w, seeded=False); p.evaluate("SJ_openAccount()"); p.wait_for_timeout(2500)
             login[w] = shot(p, 'login', w, True)
@@ -189,7 +188,14 @@ with sync_playwright() as pw:
             c, p = open_page(br, NOW, w, logged=True, idset=False); gate[w] = shot(p, 'gate', w); c.close()
         except Exception:
             report['errors'].append('gate %d %s' % (w, traceback.format_exc()[-500:]))
-    sheet('5-login', [('첫 로그인 흐름 1: 로그인 화면 (로그인 단추를 눌렀을 때)', login), ('첫 로그인 흐름 2: 약관 동의', consent),
-                      ('첫 로그인 흐름 3: 닉네임 정하기 (닉네임이 없는 분께만). 그다음이 4-tour', gate)])
+        path = [('가. 로그인 화면', login.get(w)), ('나. 약관 동의', consent.get(w)), ('다. 닉네임 정하기', gate.get(w))]
+        grid('4-first-login-%d' % w, '첫 로그인부터 Pro까지 순서대로 %dpx (서버는 흉내, Google 로그인 창은 빠짐)' % w, [x for x in path if x[1]] + frames, w)
+        try:
+            c, p = open_page(br, NOW, w, logged=True); p.evaluate("openVocabHome()"); p.wait_for_timeout(2000)
+            p.get_by_role('button', name='시작', exact=True).click(); p.wait_for_timeout(2000); card[w] = shot(p, 'card', w)
+            p.click('#fcSkip'); p.wait_for_timeout(2000); card2[w] = shot(p, 'card2', w); c.close()
+        except Exception:
+            report['errors'].append('card %d %s' % (w, traceback.format_exc()[-500:]))
+    sheet('5-word-card', [('단어 카드: 정답 보기 전', card), ('단어 카드: 정답 본 뒤', card2)])
     br.close()
 json.dump(report, open(OUT + '/report.json', 'w'), ensure_ascii=False, indent=1)
