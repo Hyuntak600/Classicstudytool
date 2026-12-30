@@ -42,3 +42,4 @@ docs/data-check.md
 .wrangler/
 .env.*
 !.env.example
+data/.batch-bg.json
