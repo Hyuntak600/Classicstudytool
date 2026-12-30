@@ -6,8 +6,14 @@ OUT = '.shots/out'; RAW = '/tmp/raw'
 os.makedirs(OUT, exist_ok=True); os.makedirs(RAW, exist_ok=True)
 NOW = 'http://127.0.0.1:8001/shell.html?lang=ko'
 BEFORE = 'http://127.0.0.1:8002/shell.html?lang=ko'
+MAIN = 'http://127.0.0.1:8003/shell.html?lang=ko'
 SIZES = {1280: 800, 768: 1024, 360: 780}
-report = {'errors': [], 'overflow': [], 'notes': []}
+report = {'errors': [], 'overflow': [], 'notes': [], 'steps': []}
+# 안내 고리 가운데를 눌렀을 때 실제로 눌리는 것이 안내 대상인지 (고리 밑에 대상 말고 고정 도구줄이 있으면 inside=false)
+HIT = """()=>{const r=document.querySelector('#sjTour .tr-ring'); if(!r||r.hidden) return null; const b=r.getBoundingClientRect();
+const e=document.elementFromPoint(b.x+b.width/2,b.y+b.height/2); if(!e) return null; const eb=e.getBoundingClientRect();
+const inside=eb.left>=b.left-2&&eb.right<=b.right+2&&eb.top>=b.top-2&&eb.bottom<=b.bottom+2 || e.contains(document.elementFromPoint(b.x+8,b.y+8))&&eb.width<=b.width+20;
+return {y:Math.round(b.y),h:Math.round(b.height),inside,hit:e.tagName+' '+String(e.className).slice(0,30)+' '+(e.textContent||'').trim().slice(0,20)}}"""
 
 PADDLE = """window.Paddle={Environment:{set(){}},Initialize(){},PricePreview:async()=>({data:{details:{lineItems:[
 {formattedTotals:{total:'US$5.99'},totals:{total:'599'}},{formattedTotals:{total:'US$55.00'},totals:{total:'5500'}}]}}})};"""
@@ -104,26 +110,38 @@ def tour(br, w):
     try:
         if p.locator('#sjGreet').count(): frames.append(('0 인사', shot(p, 'tour00', w)))
         p.wait_for_selector('#sjTour .tr-box:visible', timeout=30000)
-        last = None; same = 0
-        for i in range(40):
+        last = None; same = 0; hidden = 0
+        for i in range(60):
             p.wait_for_timeout(1300)
-            if not p.locator('#sjTour .tr-box:visible').count(): break
+            if not p.locator('#sjTour .tr-box:visible').count():
+                hidden += 1
+                if not p.locator('#sjTour').count(): report['notes'].append('%d: %s 다음에 안내가 사라짐' % (w, last)); break
+                if hidden >= 8:
+                    report['notes'].append('%d: %s 다음에 안내 상자가 10초 넘게 안 보임, 화면 %s' % (w, last, p.evaluate("(document.querySelector('.view.active')||{}).id")))
+                    shot(p, 'tour%02d' % len(frames), w); frames.append(('(안내 상자가 안 보임)', '%s/tour%02d-%d.png' % (RAW, len(frames), w))); break
+                continue
+            hidden = 0
             step = p.locator('.tr-box .tr-bar span').inner_text()
             title = p.locator('.tr-box .tr-h').inner_text()
             key = step + title
+            info = p.evaluate(HIT)
             if key != last:
                 frames.append(('%s %s' % (step, title), shot(p, 'tour%02d' % len(frames), w))); last = key; same = 0
+                report['steps'].append('%d %s %s' % (w, key, info))
+                if info and not info['inside']: report['notes'].append('%d: %s 에서 가리키는 곳이 다른 것에 가려짐 %s' % (w, key, info))
             else:
                 same += 1
-                if same >= 3: report['notes'].append('%d: 안내가 %s 에서 안 넘어감' % (w, key)); break
-            if p.locator('.tr-box .tr-end').count(): break
+                if same == 2 and info:
+                    p.evaluate("window.scrollBy(0, %d)" % (info['y'] - SIZES[w] // 2)); p.wait_for_timeout(600); report['notes'].append('%d: %s 에서 손으로 스크롤해 넘어감 %s' % (w, key, info))
+                if same >= 6: report['notes'].append('%d: 안내가 %s 에서 안 넘어감 %s' % (w, key, info)); break
+            if p.locator('.tr-box .tr-end').count() and not p.locator('.tr-box .tr-foot.go').count(): break
             n = step.split('/')[0].strip()
-            btn = p.locator('.tr-box button:not(.tr-skip):not(.tr-end)')
+            btn = p.locator('.tr-box button:not(.tr-skip)')
             if n == '1': p.click('#langGrc > .lang-head')
             elif btn.count(): btn.first.click()
             else:
-                b = p.locator('#sjTour .tr-ring').bounding_box()
-                if b: p.mouse.click(b['x'] + b['width'] / 2, b['y'] + b['height'] / 2)
+                bb = p.locator('#sjTour .tr-ring').bounding_box()
+                if bb: p.mouse.click(bb['x'] + bb['width'] / 2, bb['y'] + bb['height'] / 2)
     except Exception:
         report['errors'].append('tour %d %s' % (w, traceback.format_exc()[-500:]))
         shot(p, 'tourfail', w)
@@ -145,14 +163,18 @@ def grid(name, title, frames, w):
 
 with sync_playwright() as pw:
     br = pw.chromium.launch()
+    main = scenes(br, MAIN, 'main')
+    fp = {}
+    for w in SIZES:
+        c, p = open_page(br, BEFORE + '&first=preview', w, seeded=False); fp[w] = shot(p, 'oldpreview', w); c.close()
     now = scenes(br, NOW, '')
     old = scenes(br, BEFORE, 'old')
     sheet('1-first-library', [('고친 뒤: 처음 온 사람이 보는 첫 화면 (가리는 화면 없음)', now['first']),
-                              ('고치기 전: 첫 화면', old['first']),
+                              ('고치기 전: 첫 방문 시안 (?first=preview 주소에서 첫 화면을 가리던 것)', fp),
                               ('고친 뒤: 서재 (이어서 읽기만, 오늘의 1행 없음)', now['library']),
                               ('고치기 전: 서재', old['library'])])
-    sheet('2-account', [('고친 뒤: 내 계정 (검은 판 하나, 연속 공부 남김)', now['account']), ('고치기 전: 내 계정', old['account'])])
-    sheet('3-vocab', [('고친 뒤: 단어장 (학습 달력 없음, Anki 단추 원래 자리)', now['vocab']), ('고치기 전: 단어장', old['vocab'])])
+    sheet('2-account', [('고친 뒤: 내 계정 (검은 판 하나, 연속 공부 남김)', now['account']), ('고치기 전 (새 안내도 넣기 전): 내 계정', old['account'])])
+    sheet('3-vocab', [('고친 뒤: 단어장 (학습 달력 없음, Anki 단추 원래 자리)', now['vocab']), ('고치기 전: 단어장', old['vocab']), ('main (지금 사이트): 단어장', main['vocab'])])
     gate = {}
     for w in SIZES:
         frames = tour(br, w)

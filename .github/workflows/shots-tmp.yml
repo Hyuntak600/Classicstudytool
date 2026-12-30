@@ -16,6 +16,8 @@ jobs:
       - run: pip install playwright pillow && python -m playwright install --with-deps chromium
       - run: |
           git worktree add ../before 0842ea72~1
+          git worktree add --detach ../main origin/main
+          python -m http.server 8003 --directory ../main >/dev/null 2>&1 &
           python -m http.server 8001 --directory . >/dev/null 2>&1 &
           python -m http.server 8002 --directory ../before >/dev/null 2>&1 &
           sleep 3
