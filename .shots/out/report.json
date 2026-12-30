@@ -2,9 +2,7 @@
  "errors": [],
  "overflow": [],
  "notes": [
-  "1280: 6 / 11아는 만큼 써 보세요 에서 가리키는 곳이 다른 것에 가려짐 {'y': 91, 'h': 38, 'inside': False, 'hit': 'DIV controls-row sticky ←서재번역내 번역모든 단어 창 닫기모'}",
-  "1280: 4 / 11첫 단어를 눌러 보세요 에서 가리키는 곳이 다른 것에 가려짐 {'y': 19, 'h': 53, 'inside': False, 'hit': 'DIV site-header-inner Φ\\n      Unstolen\\n   '}",
-  "1280: 4 / 11첫 단어를 눌러 보세요 에서 손으로 스크롤해 넘어감 {'y': 19, 'h': 53, 'inside': False, 'hit': 'DIV site-header-inner Φ\\n      Unstolen\\n   '}"
+  "1280: 6 / 11아는 만큼 써 보세요 에서 가리키는 곳이 다른 것에 가려짐 {'y': 91, 'h': 38, 'inside': False, 'hit': 'DIV controls-row sticky ←서재번역내 번역모든 단어 창 닫기모'}"
  ],
  "steps": [
   "1280 1 / 11공부할 언어를 골라 주세요 None",
@@ -14,7 +12,7 @@
   "1280 4 / 11첫 단어를 눌러 보세요 {'y': 246, 'h': 53, 'inside': True, 'hit': 'SPAN greek-word μῆνιν'}",
   "1280 5 / 11⇄ 를 눌러 직접 써 보세요 {'y': 328, 'h': 38, 'inside': True, 'hit': 'svg [object SVGAnimatedString] '}",
   "1280 6 / 11아는 만큼 써 보세요 {'y': 91, 'h': 38, 'inside': False, 'hit': 'DIV controls-row sticky ←서재번역내 번역모든 단어 창 닫기모'}",
-  "1280 4 / 11첫 단어를 눌러 보세요 {'y': 19, 'h': 53, 'inside': False, 'hit': 'DIV site-header-inner Φ\\n      Unstolen\\n   '}",
+  "1280 4 / 11첫 단어를 눌러 보세요 {'y': 246, 'h': 53, 'inside': True, 'hit': 'SPAN greek-word μῆνιν'}",
   "1280 6 / 11아는 만큼 써 보세요 {'y': 328, 'h': 38, 'inside': True, 'hit': 'svg [object SVGAnimatedString] '}",
   "1280 7 / 11단어장에 저장해 보세요 {'y': 328, 'h': 37, 'inside': True, 'hit': 'BUTTON vocab-save-btn 단어장에 저장하기'}",
   "1280 8 / 11잘하셨어요 None",
@@ -28,11 +26,11 @@
   "768 3 / 111번 칸을 눌러 보세요 {'y': 731, 'h': 70, 'inside': True, 'hit': 'BUTTON mac-tile ready cv-full cv-prog 1'}",
   "768 4 / 11첫 단어를 눌러 보세요 {'y': 258, 'h': 53, 'inside': True, 'hit': 'SPAN greek-word μῆνιν'}",
   "768 5 / 11⇄ 를 눌러 직접 써 보세요 {'y': 339, 'h': 42, 'inside': True, 'hit': 'svg [object SVGAnimatedString] '}",
-  "768 6 / 11아는 만큼 써 보세요 {'y': 159, 'h': 42, 'inside': True, 'hit': 'svg [object SVGAnimatedString] '}",
-  "768 7 / 11단어장에 저장해 보세요 {'y': 161, 'h': 37, 'inside': True, 'hit': 'BUTTON vocab-save-btn 단어장에 저장하기'}",
+  "768 6 / 11아는 만큼 써 보세요 {'y': 161, 'h': 42, 'inside': True, 'hit': 'svg [object SVGAnimatedString] '}",
+  "768 7 / 11단어장에 저장해 보세요 {'y': 163, 'h': 37, 'inside': True, 'hit': 'BUTTON vocab-save-btn 단어장에 저장하기'}",
   "768 8 / 11잘하셨어요 None",
   "768 9 / 11마지막으로 내 계정을 볼게요 {'y': 11, 'h': 34, 'inside': True, 'hit': 'BUTTON sj-pro-pill on 체험 14일'}",
-  "768 10 / 11내 저장 공간이에요 {'y': 749, 'h': 150, 'inside': True, 'hit': 'DIV sj-store-bar '}",
+  "768 10 / 11내 저장 공간이에요 {'y': 487, 'h': 150, 'inside': True, 'hit': 'DIV sj-store-bar '}",
   "768 11 / 11Pro는 기기에 상관없이 None",
   "768 11 / 11Pro 체험 중이에요 None",
   "360 1 / 11공부할 언어를 골라 주세요 None",
