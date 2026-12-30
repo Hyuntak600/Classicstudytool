@@ -26,6 +26,16 @@ test('고른 공부 언어를 계정에 남긴다', async () => {
   assert.equal(e.DB.raw.prepare('SELECT study_lang FROM users').get().study_lang, 'he');
 });
 
+test('me 는 고른 적 없으면 null, 고르거나 닫으면 그 값을 준다(저장 공간도 함께)', async () => {
+  const e = env(), c = await login(e);
+  const me = async () => (await worker.fetch(new Request(`${ORIGIN}/api/me`, { headers: { cookie: c } }), e)).json();
+  const a = await me();
+  assert.equal(a.studyLang, null);
+  assert.equal(a.store.maxBytes, 50 * 1024 * 1024);
+  assert.equal((await post(e, { lang: 'none' }, c)).status, 200);
+  assert.equal((await me()).studyLang, 'none');
+});
+
 test('study_lang 칸이 아직 없어도 로그인과 앱은 그대로다', async () => {
   const e = env();
   e.DB.raw.exec('ALTER TABLE users DROP COLUMN study_lang');

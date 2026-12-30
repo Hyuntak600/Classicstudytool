@@ -25,6 +25,7 @@ async function signIn(A) {
   A.SJ_sync.devLogin();   // 다시 불러오느라 끝나지 않는 약속이라 기다리지 않는다
   for (let i = 0; i < 200 && !reloaded; i++) await new Promise(r => setTimeout(r, 5));
   if (!reloaded) throw new Error('다시 불러오기가 불리지 않음');
+  await A.__env.DB.prepare('UPDATE users SET nick_key = id WHERE nick_key IS NULL').run();   // 닉네임을 정한 계정으로(정하기 전에는 동기화 403)
   const nx = A.localStorage.getItem('sjSpaceNext'); if (nx) { A.localStorage.setItem('sjSyncState', nx); A.localStorage.removeItem('sjSpaceNext'); }
   A.localStorage.removeItem('sjAskUpload');
   // 이 시험 기기의 자료를 '계정 공간에 이미 있는 자료'처럼 서버에 올린다(동기화 규칙만 검사한다. 기기 공간→계정 공간 이동은 tests/space.test.mjs)
@@ -88,6 +89,7 @@ function makeDevice(env, jar, extra = {}) {
   };
   Object.assign(ctx, extra);
   ctx.window = ctx;
+  ctx.__env = env;
   ctx.__idb = idbData;   // 시험에서 기기 공간 IndexedDB 를 직접 채울 때 쓴다
   ctx.saveUserLines = o => { ctx.__ulStr = JSON.stringify(o); ctx.__ulVer++; return true; };
   vm.createContext(ctx);

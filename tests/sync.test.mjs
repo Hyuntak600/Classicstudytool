@@ -70,6 +70,7 @@ function req(method, p, { body, cookie, origin = ORIGIN } = {}) {
 async function login(e) {
   const r = await worker.fetch(req('POST', '/api/dev/login', { body: {} }), e);
   assert.equal(r.status, 200);
+  await e.DB.prepare('UPDATE users SET nick_key = id WHERE nick_key IS NULL').run();   // 닉네임을 정한 계정으로(정하기 전에는 동기화 403)
   return r.headers.get('set-cookie').split(';')[0];
 }
 
@@ -312,4 +313,13 @@ test('2단계 메모 묶기: resolveRow 가 메모별 타임스탬프(t) 기준�
   assert.equal(m['memoc::linesIliad::Iliad 1.4::0'].v, '서버 전용');
   assert.equal(res.keepMap['memoc::linesIliad::Iliad 1.1::0'], '서버 옛 메모');
   assert.equal(res.keepMap['memoc::linesIliad::Iliad 1.2::0'], '로컬 옛 메모');
+});
+
+test('닉네임을 정하기 전에는 동기화를 받지 않는다(올리기·받기 403)', async () => {
+  const e = env(), cookie = await login(e);
+  await e.DB.prepare('UPDATE users SET nick_key = NULL').run();
+  const p = await worker.fetch(req('POST', '/api/sync', { body: { items: [{ k: 'memo::a::0', v: 'x' }] }, cookie }), e);
+  assert.equal(p.status, 403);
+  assert.equal((await p.json()).error, 'nickname');
+  assert.equal((await worker.fetch(req('GET', '/api/sync?since=0', { cookie }), e)).status, 403);
 });
