@@ -6490,7 +6490,8 @@ function SJ_attachLineTrans(fileId, lines) {
     const m = window.__SJ_TR && window.__SJ_TR[k]; if (!m) return;
     lines.forEach(l => { const n = l && l.ref && String(l.ref).match(/(\d+(?:[-–]\d+)?)\s*$/); if (n && m[n[1]] != null) Object.defineProperty(l, '_tr', { value: m[n[1]], configurable: true, writable: true }); });
   };
-  if (window.__SJ_TR && window.__SJ_TR[k]) { put(); return Promise.resolve(); }
+  const notes = L === 'en' && /^data-linesHerodotus\d+$/.test(fileId) ? SJ_loadHdtNotes(lines) : null;
+  if (window.__SJ_TR && window.__SJ_TR[k]) { put(); return notes || Promise.resolve(); }
   const bkey = bk && (L + ':' + bk);
   if (bkey && __sjTrBookDone[bkey]) return __sjTrBookDone[bkey].then(put);
   const pr = new Promise(res => {
@@ -6500,7 +6501,18 @@ function SJ_attachLineTrans(fileId, lines) {
     document.head.appendChild(sc);
   });
   if (bkey) __sjTrBookDone[bkey] = pr;
-  return pr.then(put);
+  return notes ? Promise.all([pr.then(put), notes]) : pr.then(put);
+}
+// 헤로도토스 영어 화면의 통사·어원·배경 해설: data/notes_en/herodotus-{syn,etym,bg}.js. 단어에는 _hdt 표시만 한다(데이터는 건드리지 않음)
+let __sjHdtNotes;
+function SJ_loadHdtNotes(lines) {
+  lines.forEach(l => (l && l.words || []).forEach(w => { if (w && !w._hdt) Object.defineProperty(w, '_hdt', { value: true, configurable: true }); }));
+  return __sjHdtNotes || (__sjHdtNotes = Promise.all(['syn', 'etym', 'bg'].map(n => new Promise(res => {
+    const sc = document.createElement('script');
+    sc.src = 'data/notes_en/herodotus-' + n + '.js';
+    sc.onload = () => res(); sc.onerror = () => res();
+    document.head.appendChild(sc);
+  }))));
 }
 
 // 작품별 글꼴 묶음(사이트에 직접 올린 fonts/<묶음>.css — scripts/fetch_fonts.mjs, 2026-12-18 Google Fonts 요청 없앰) (기본 UI 폰트는 <head>에서 항상 로드, 나머지는 여기서 지연 로드)
@@ -16381,11 +16393,22 @@ function foreignPanel(panel, w, memoKey) {
      Syntax·배경·어원(+ 한문의 의미 해석, 영어 뜻이 없을 때의 뜻)은 한국어 글을 지우고 칸마다 따로 저장되는 빈 메모로 바꾼다. 훈음(한국어 읽기)은 뺀다.
      세 칸(Syntax·배경·어원)은 데이터에 없어도 늘 보인다. 저장 키: memof::<memoKey>::<칸>. 데이터는 건드리지 않는다 */
   var mk = memoKey || w.g;
+  var note = function (f) {   // 영어 해설이 준비된 작품(헤로도토스)만 값이 있다
+    if (!w._hdt || window.UI_LANG !== 'en') return '';
+    if (f === 'syntax') return window.SJ_HDT_SYN ? SJ_HDT_SYN(w.syntax) : '';
+    var m = f === 'etymology' ? window.SJ_HDT_ETYM : f === 'background' ? window.SJ_HDT_BG : null, k = f === 'etymology' ? w.lemma : w.background;
+    return m && k && Object.prototype.hasOwnProperty.call(m, k) ? m[k] : '';
+  };
+  var noteVal = function (text) { var p = document.createElement('p'); p.className = 'field-val'; p.lang = 'en'; p.setAttribute('data-noi18n', ''); p.textContent = text; return p; };
   [].slice.call(panel.querySelectorAll('.field-label')).forEach(function (lab) {
     var t = lab.textContent.trim(), v = lab.nextElementSibling; if (!v || !v.classList.contains('field-val')) return;
     if (t === '훈음(訓音)') { v.remove(); lab.remove(); return; }
     var f = FMEMO_FIELD[t];
-    if (f && (f !== 'meaning' || H.test(v.textContent))) { var fb = fmemoBox(mk, f, 1); v.replaceWith(fb); SJ_autoGrow(fb); }
+    if (f && (f !== 'meaning' || H.test(v.textContent))) {
+      var fb = fmemoBox(mk, f, 1), en = note(f);
+      if (en && !fb.value) { v.replaceWith(noteVal(en)); return; }   // 해설이 있으면 한국어 화면처럼 글만. 이미 적어 둔 내 메모가 있으면 그 아래에 남긴다
+      v.replaceWith(fb); if (en) fb.parentNode.insertBefore(noteVal(en), fb); SJ_autoGrow(fb);
+    }
   });
   [].forEach.call(panel.querySelectorAll('p.gloss'), function (g) { if (H.test(g.textContent)) { var l = document.createElement('p'); l.className = 'field-label'; l.textContent = '뜻'; g.replaceWith(l); var fb = fmemoBox(mk, 'meaning', 1); l.insertAdjacentElement('afterend', fb); SJ_autoGrow(fb); } });
   var memoLab = [].filter.call(panel.querySelectorAll('.field-label'), function (l) { return l.nextElementSibling && l.nextElementSibling.classList.contains('memo-box'); })[0];
@@ -16393,7 +16416,9 @@ function foreignPanel(panel, w, memoKey) {
     var has = [].some.call(panel.querySelectorAll('.field-label'), function (l) { return l.textContent.trim() === t; });
     if (has || !memoLab) return;
     var l = document.createElement('p'); l.className = 'field-label'; l.textContent = t;
-    memoLab.parentNode.insertBefore(l, memoLab); var fb = fmemoBox(mk, FMEMO_FIELD[t], 1); memoLab.parentNode.insertBefore(fb, memoLab); SJ_autoGrow(fb);
+    memoLab.parentNode.insertBefore(l, memoLab); var en = note(FMEMO_FIELD[t]), fb = fmemoBox(mk, FMEMO_FIELD[t], 1);
+    if (en) memoLab.parentNode.insertBefore(noteVal(en), memoLab);
+    if (!en || fb.value) { memoLab.parentNode.insertBefore(fb, memoLab); SJ_autoGrow(fb); }
   });
 }
 /* 단어장 저장 단추는 단어 옆 오른쪽 위로(운영자 2026-12-18: 그 자리를 품사·원형에 쓰게). 단추와 그 동작은 그대로 옮기기만 한다 */
