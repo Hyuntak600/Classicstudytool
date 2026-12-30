@@ -47,7 +47,7 @@ def open_page(br, url, w, logged=False, idset=True, seeded=True):
     p = ctx.new_page()
     p.on('pageerror', lambda e: report['errors'].append('%s %s: %s' % (url[-12:], w, str(e)[:200])))
     p.goto(url, wait_until='load')
-    p.wait_for_function("!/sj-boot/.test(document.documentElement.className)", timeout=30000)
+    p.wait_for_function("!document.documentElement.matches('.sj-boot, .sj-boot-out')", timeout=30000)
     p.wait_for_timeout(2500)
     return ctx, p
 
